@@ -33,3 +33,18 @@
 2. 游戏研究以剧情为起点还是机制为起点？哪些作品必须两条线并列？
 3. 每轮是“1 个深描 + 3 个并行探索”，还是“多个中等深度专题”？
 4. 需不需要建立面向浏览器的交互式思想地图？已有 Mermaid 可以先作为源数据。
+
+## 2026-10-21 执行进展（v0.3 附加）
+
+- **重点深描已写入**：[Stanley × 萨特／波伏娃／相容论／叙事权](../research/deep-dives/STANLEY_AGENCY_AND_SITUATION.md)，建立五层自由定义、四套理论解释、六组反例和四个可复现游戏测试情境。
+- **五条并行研究已写入**：[Disco 技能与意识形态](../research/parallel/DISCO_ELYSIUM_SKILLS_AND_IDEOLOGY.md)、[Papers, Please 制度责任](../research/parallel/PAPERS_PLEASE_RULES_AND_RESPONSIBILITY.md)、[非我与记忆](../research/parallel/NO_SELF_AND_MEMORY.md)、[尼采与重试](../research/parallel/NIETZSCHE_REPETITION_VERSUS_RETRY.md)、[艾尔登法环的合法性](../research/parallel/ELDEN_RING_ORDER_AS_LEGITIMACY.md)。
+- **证据制度**：[来源账本](../research/methods/SOURCE_LEDGER_2026-10-21.md)记录已核查的官网、学术综述及仅摘要材料，明确未实测范围。
+- **系统图**：[双向研究工作流](BIDIRECTIONAL_WORKFLOW_V0.3.md)。
+
+### 下一轮验收
+
+1. 收集《史丹利的寓言》2013 / 2022 两版至少一组相同场景，注明操作条件；没有可执行游戏环境时明确记录“缺少一手实测”。
+2. 选一段《存在与虚无》与《暧昧的伦理学》原文核对章节、译本及与摘要释义之间的差异。
+3. 从《极乐迪斯科》技能和《请出示文件》制度压力分别落实一个机制实验设计，严防把设计意图当作实测。
+4. 非我线明确一种具体佛教文献传统，拒绝“全东方哲学”泛化。
+5. 每个深化结论应写下可令其撤回的反例。
