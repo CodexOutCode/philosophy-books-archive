@@ -41,3 +41,13 @@
 4. 现实社会论证必须另找实证材料，不能只靠游戏寓言。
 
 **标注含义**：Q = 问题；O = 有定位的观察；I = 解释；T = 可修订判断。详见证据协议。
+
+## 新研究专题：崩坏：星穹铁道（2026-10-21）
+
+- [哲学与命途：HSR 专题索引](games/HSR_PHILOSOPHY_INDEX.md)
+- [虚无 / 秩序 / 神秘：第一轮深描](games/HSR_FIRST_PASS_ARGUMENTS.md)
+- [潜在哲学错谬与反论证矩阵](games/HSR_CLAIM_AUDIT.md)
+- [来源与证据复核清单](methods/HSR_SOURCE_LEDGER.md)
+- [Mermaid 研究工作流关联图](../docs/HSR_PHILOSOPHY_MAP.md)
+
+当前全部为**可修订探索草稿**：社区转录、哲学解释与游戏原文须区分；不以“角色论证不成立”直接推导“官方写错”。
