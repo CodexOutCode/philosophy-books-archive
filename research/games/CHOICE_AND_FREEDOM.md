@@ -50,3 +50,11 @@
 - https://plato.stanford.edu/entries/freewill/
 - https://plato.stanford.edu/entries/compatibilism/
 - https://www.stanleyparable.com/
+
+## 本轮深入研究
+
+本篇仍作为**双作品比较入口**，新增具有文献定位、争议整理与游戏实测方案的主专题：[《史丹利的寓言》× 处境自由 × 理由回应 × 叙事权](../deep-dives/STANLEY_AGENCY_AND_SITUATION.md)。
+
+针对《极乐迪斯科》内部技能/思想系统的独立支线见：[是谁在替我思考？](../parallel/DISCO_ELYSIUM_SKILLS_AND_IDEOLOGY.md)。
+
+**本次订正**：已有四层区分是概念分解，深描中扩展为五层（加入“叙事权力”，并拆开操作/结果/理由/诠释）；不能把概念表误读为玩家心理测量结果。
