@@ -98,3 +98,10 @@
 - **调查状态**：3.4材料是单一社区G2连续文本的多个场景，并非多个独立原版见证；已读尼采德文在线文本并不等于完成权威校勘；制作方微博认证账号2025-01-05的项目组采访预告已定位，不等于取得完整受访者对尼采的表态。仍需按 [#37](../../issues/37) 调查。
 
 **本轮真实纠错**：作品确实通过新旧白厄、那刻夏、赛飞儿、遐蝶、心中英雄提出内部反对；这既否定了“剧本从未批评救世”，也**不自动证明它充分解决了这场争论**。后续以场景行动和后果判断。
+
+
+## S1最新实际进展：德谬歌/昔涟角色成长与自由的七场反证
+
+- [PR #23 v1.1七场G2文本细读](https://github.com/Urizums/Philosophy-and-Storytelling/blob/research/nous-genius-evidence-v0-2/research/deep-dives/HSR_DEMIURGE_CYRENE_AGENCY_SCENE_AUDIT_V1.1.md)：从格式化过程里的关怀、保存与学习、花朵独立编故事、双向修改故事、角色请求自己的名字、提出不再做旁观者、终局询问与实际执行，区分**她自己做、他人说、游戏按钮、真正的后果**。
+- [七节点机器可读台账](https://github.com/Urizums/Philosophy-and-Storytelling/blob/research/nous-genius-evidence-v0-2/research/methods/HSR_DEMIURGE_AGENCY_G2_SCENE_LEDGER_V0.1.json)：暂时网页行号、角色归属、反证与升级所需G0/G1材料。
+- 重要阶段性修订：**“成长全靠旁人描述，德谬歌没有任何主动表现”**被多个G2情节反驳。但仍不能由“她会行动”自动推论她能真正拒绝继承使命、完全脱离昔涟价值教育或者能选择不以银河灭亡为代价的第三路。总体证据层级未升级；最新[阶段S1检查](../docs/STAGE_REVIEW_2026-10-21_OPEN_HORIZONS_V1.0.md)公开记录了这项撤回及后续实证工作。
