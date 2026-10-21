@@ -119,3 +119,12 @@ flowchart LR
 - **G1 中文/英文原句与博识尊准确对应：未通过**。
 - **G0 游戏版本、字幕、分支实测：0**。
 - 原《翁法罗斯》哲学论证：新的技术证据帮助**限制**过度推论，未证明任何星神/居民在伦理上已获自由或已被剥夺自由。
+
+
+## 6. 更新记录：更强的目标性证据已找到
+
+以上 S1—S6 依然是**可复现的不同场景分支取样**，但“尚未找到博识尊 5/5/2 的程序节点”已在同一研究日被新的精准检索推进，**不能再当成当前状态**。真正对应博识尊问题的文件已定位为 [`Story/Discussion/Mission/1043708/DS104370851.json`](https://github.com/DimbreathBot/TurnBasedGameData/blob/02b00aadbf73627920ce07e3254f939008f5fb8e/Story/Discussion/Mission/1043708/DS104370851.json)。
+
+使用固定 4.0.0 和 4.2.0 历史 commit **独立回查**后，已验证该段实际有完整 **2/5/5/2/2** 五组、16个选项：前四组分别在该 JSON 内同触发，最后一组先走两条不同 playable 再共同合流。详见 [v0.7](../deep-dives/HSR_NOUS_AMPHOREUS_SCRIPT_BRANCHES_V0.7.md) 与 [结构机器记录](HSR_NOUS_1043708_SCRIPT_PROOF_V0.1.json)。
+
+**证据评级**：3.7 主线目标段落的选择数量、`TalkSentenceID`、`TriggerCustomString`、`06/07.playable` 路线 = **局部 G1-structure**；具体中文和英文台词哈希及说话者、可播放镜头/语音、2025首发版本、实机 G0 **仍未完成**。本文件其它示例不能再被误称为博识尊本人问答对应的脚本。
