@@ -307,3 +307,18 @@ B站来源已从系列索引推进到独立BV号：“昔涟的爱是欺骗”BV
 
 ### 当前判断与下一步
 最精确的批评不再是笼统判定角色“好/坏”，而是追踪反对者的理由有没有改变长期策略，以及角色的行动有没有转化成独立价值与可拒绝的选择。下一阶段优先取得G0原版声画、G1首发文本哈希和关键节点时间码；没有新证据就不重复扩写理论。
+
+
+## 第二十八阶段｜口述思想如何成为“哲学文本”？（2026-10-22）
+
+新增[研究报告](../research/philosophers/ORUKA_HOUNTONDJI_TRANSLATION_AND_AUTHORITY_V0.2.md)与[证据台账](../research/methods/ORUKA_HOUNTONDJI_TRANSLATION_CLAIM_LEDGER_V0.1.json)。
+
+### 新增材料与实际判断
+- 重新核对 SEP《African Sage Philosophy》中 Akoko 与 Chaungo 的可定位节选，并阅读 Flikschuh 2024 年对 Hountondji 思想发展的学术回顾。
+- 新增 Tartaglia 2024 对 ethnophilosophy 的宽定义/普遍主义辩护，Irikefe 2024 的去殖民化辩护，以及 Wai 2025 对概念翻译与知识制度权力的批判。它们立场不同，不能写成统一的“非洲哲学观点”。
+- **修正旧有简化：** Hountondji 的早期批评与后期立场不能混为一谈；Oruka 的口述访谈也不能自动视为无中介的透明窗口。
+- 对 Akoko 的牲畜例子，区分互助、使用/收益分享与完全转移所有权；对 Chaungo 的瓶子例子，区分“符合论式解释”与完整的形式理论。两项均仍依赖 SEP 的二手呈现，未取得 Oruka 原书完整上下文。
+- 将翻译审计拆成四层：发言者/作者、原始媒介与语言、中介与编辑、解释与制度承认。
+
+### 当前阻塞与下一步
+Open Library / WorldCat 已确认 Oruka 1990 年《Sage Philosophy》的书目及馆藏/借阅路径，但本轮没有访问到全文。Issue #36 继续开放；优先核对第111、141页原访谈及上下文，然后对照 Hountondji 不同版本和 Irikefe 全文。若原始材料仍不可得，不把当前二手解释升级成原典结论，也不通过重复综述伪造进度。
