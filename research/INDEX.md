@@ -114,3 +114,11 @@
 - [上一版逐场台账的可追溯纠错](methods/HSR_AMPHOREUS_NOUS_SCENE_CLAIMS_V0.1.md)：「！」两个含义属于玩家解释选项，神自己并未同时作两条陈述；表达自由、符号解读权、程序分支和宇宙因果不能相互推出。
 - [只读游戏分支查验脚本](../tools/hsr_choice_branch_probe.py)：配合公开 StarRail_Dialogue_Browser 数据库，可审查 TextMap 哈希、TalkSentence、选项分组、分支触发和候选汇合；尚未实际接入含目标场景的数据库，本轮依然 G1=0、G0=0。
 - 与 [PR #23](https://github.com/Urizums/Philosophy-and-Storytelling/pull/23) 和 [Issue #33](https://github.com/Urizums/Philosophy-and-Storytelling/issues/33) 关联，继续 Draft，防止以“写了辅助工具”冒充“完成原始剧情复核”。
+
+
+## 第十一阶段：博识尊 3.7 首次 G1 局部流程取证（2026-10-21）
+
+- **[v0.7 原始提取脚本审查：神谕的选择、分支、汇合](deep-dives/HSR_NOUS_AMPHOREUS_SCRIPT_BRANCHES_V0.7.md)**：实际读取任务 `1043708` / `DS104370851.json`，直接确认五组选择 **2/5/5/2/2**、Q0—Q3 局部同目标合流、Q4 两条不同 playable 过渡后统一汇合。讨论话语自由／诠释自由／后果自由之别，列出反例。
+- **[可复核机器记录 JSON](methods/HSR_NOUS_1043708_SCRIPT_PROOF_V0.1.json)**：固定 2026-03-12 数据 4.0.0 与 2026-04-21 数据 4.2.0 的 commit、blob SHA、全部16选项 ID/触发目标；两版16个 `OptionIconType.EnumIndex` 由 11→20，但 TalkSentenceID、目标和后续流程未改变。字段意义仍待解释。
+- **[v0.6 注明证据升级](deep-dives/HSR_NOUS_AMPHOREUS_CHOICES_AND_TRANSLATION_V0.6.md)**：历史审计中 G1=0 是前一轮状态，本轮**只有局部脚本控制流**进入 G1；中英台词 hash / 原版说话者 / 3.7首发版差分 **仍未**取得 G1；实机 G0=0。
+- 该来源为**第三方公开提取数据**，不是官方签名游戏证据或独立实机录像；保留 [Issue #33](https://github.com/Urizums/Philosophy-and-Storytelling/issues/33)，[PR #23](https://github.com/Urizums/Philosophy-and-Storytelling/pull/23) 仍 Draft。
