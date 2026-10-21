@@ -85,3 +85,17 @@
 | W23 | “官方3.6补丁证明3.4该段被改写” | **不成立**：官方说明的其他任务语音调整不是本段的直接证据 | 取得明确对应条目或历史版本同段音频/文本差分 |
 
 理论参考仅用于设计分类：[Rennick & Roberts 2025](https://gamestudies.org/2502/articles/rennick_roberts_improving_optionality)、[Stang 2019](https://gamestudies.org/1901/articles/stang)、[Cardona-Rivera et al. 2014](https://ojs.aaai.org/index.php/AIIDE/article/view/12716)。不把它们误作本游戏的直接实证。
+
+
+## D工区：印度人格原典的新增闸门（2026-10-21）
+
+见[《内在主宰与非我》原典对读v0.2](../philosophers/INDIAN_SELF_PERSONHOOD_PRIMARY_COMPARISON_V0.2.md)。
+
+| ID | 需要防止的泛化 | 当前修订 |
+|---|---|---|
+| W24 | “印度哲学对自我/人格只有一个统一答案” | **已由原典与SEP定位反驳**：Bṛhadāraṇyaka Upaniṣad 3.7.22–23的内在主宰/不朽自我与SN 22.59对五蕴的非我论证存在真实张力；但两者不是已证的逐句直接辩论 |
+| W25 | “佛教无我=没有人格连续、因果责任或照护义务” | **不成立/尚未由SN 22.59单独支持**：此经对五蕴的执取作论证；责任与连续性还需研究后续佛教人格、业与因果理论 |
+| W26 | “梵语ātman和pudgala可统一翻译成当代西方person/self” | **术语风险**：SEP指出各传统用词和理论功能不同；必须按文本、学派和语境分别解释 |
+| W27 | “在线原文与译文对读已经完成批判版校勘” | **不成立**：目前仅完成可访问文本层的初读；未系统比较手稿、传本、异读或注疏 |
+
+来源层级说明：SuttaCentral提供SN 22.59巴利文本和Bhikkhu Bodhi/Sujato译本；《广林奥义书》使用可访问的梵文文本/线上译文及SEP的学术定位。Oruka 1990原书尚未取得，故其口述哲学访谈核验仍是独立阻塞，不能用本次印度文本对读代替。
