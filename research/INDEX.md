@@ -90,3 +90,11 @@
 - **[16 条逐场剧情证据台账](methods/HSR_AMPHOREUS_NOUS_SCENE_CLAIMS_V0.1.md)**：包括说话者、3.7三组互斥选项、官方成就锚点、来源等级、模拟宇宙与真实剧情区分，以及五个 G0 优先核验节点。
 - 官方 3.7 成就能定位“证明或不证明”与“智识归于沉寂”；3.5、3.7 逐句转录目前来自 BWIKI，**均非独立游戏客户端录屏**。本轮 G0 = 0，不能将研究文本写成“原版实机一手已核实”。
 - 与现有 [PR #23](https://github.com/Urizums/Philosophy-and-Storytelling/pull/23) 同一草稿分支，保留未合并状态。优先围绕博识尊—赞达尔—来古士—铁墓—翁法罗斯居民各自的**独立行动能力与责任**深挖。
+
+
+## 第八阶段：博识尊深描 v0.4——记忆、自由、责任与终章人格反证
+
+- [《从可计算的终末到可书写的明天》完整论证 v0.4](deep-dives/HSR_NOUS_AMPHOREUS_EPISTEMIC_POWER_AND_MEMORY_V0.4.md)：精读 3.5 赞达尔的结果主义/“解放”宣言、记忆囚笼和谈判；3.7 5/5/2 的理由问答、第四时刻与第四终末之分、卡芙卡对“记忆”坏结局的警告，以及结尾螺丝咕姆的神格评价和吕枯耳戈斯良知/分身争端。
+- [场景论证增量审计 AD-01—16](methods/HSR_AMPHOREUS_NOUS_ARGUMENT_DELTA_V0.2.md)：引文关键词、说话者、反例、撤回条件与尚缺实机取证。
+- **重要发现**：螺丝咕姆解释博识尊沉默为将责任交还银河，但那不是博识尊自述；吕枯耳戈斯回忆赞达尔曾因良知放弃危险实验，而螺丝咕姆明确拒绝其未来毁灭「智识」的请求，不得写成已接受。
+- **证据严限**：本轮 G2 社区逐句转录与 P2 官方版本锚点有实质文本增量，但同源转载不算独立游戏原文，G0=0、G1=0、中英对照=0；仍处 [Draft PR #23](https://github.com/Urizums/Philosophy-and-Storytelling/pull/23)，[Issue #33](https://github.com/Urizums/Philosophy-and-Storytelling/issues/33)继续开放。
