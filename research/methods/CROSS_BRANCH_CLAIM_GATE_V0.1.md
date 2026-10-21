@@ -70,3 +70,18 @@
 **本阶段对研究方式的推进**：从「剧本是否有批评」转为「批评有无动作、代价、长期改变、叙事承认」，并把系统管理员的实验放任与文学叙事评价分开。这是修正原仓库潜在的单纯英雄主义或单纯反英雄主义二分，**不等于审定制作组动机**。
 
 **证据缺口**：目前两任务是同一BWIKI平台的**社区G2而非两个独立G0来源**；系统数值不代表真实机器学习程序，仍待原版3.4/3.7同版声画、初版准确文本与完整结尾。
+
+
+## S1第四轮：对话选项的主体性主张（2026-10-21）
+
+[PR #23 v1.3](https://github.com/Urizums/Philosophy-and-Storytelling/blob/research/nous-genius-evidence-v0-2/research/deep-dives/HSR_PLAYER_AGENCY_ASSENT_ONLY_DIALOGUE_AUDIT_V1.3.md)新增PA-01/02/03三组玩家选项与[JSON台账](https://github.com/Urizums/Philosophy-and-Storytelling/blob/research/nous-genius-evidence-v0-2/research/methods/HSR_PLAYER_DIALOGUE_OPTIONALITY_LEDGER_V0.1.json)。
+
+| ID | 主张 | 当前状态 | 需要什么才升级 |
+|---|---|---|---|
+| W19 | “玩家选择全都只是假的，绝无任何后续差异” | **未验证；G2提示汇合，不是证明** | 同一版本/平台重玩每个选项，比较后续对白、任务标记、关系状态、成就与回访文本 |
+| W20 | “向玩家询问是否愿意承担，便提供了真实拒绝权” | **不能从问句推出**：转录选项均为肯定/承担型 | 检查是否存在拒绝、退出、拖延、谈判/更改条件路径 |
+| W21 | “线性主线的同意式选项就是糟糕写作” | **规范判断未证** | 证明实际选项承诺与玩家反馈失配，且有合理可行的设计替代；考虑其表达/角色扮演价值 |
+| W22 | “选择不改世界状态，就完全没有玩家主体性” | **过强** | 区分表达、角色解释、关系/状态、因果/路线；文本解释本身也可能有价值 |
+| W23 | “官方3.6补丁证明3.4该段被改写” | **不成立**：官方说明的其他任务语音调整不是本段的直接证据 | 取得明确对应条目或历史版本同段音频/文本差分 |
+
+理论参考仅用于设计分类：[Rennick & Roberts 2025](https://gamestudies.org/2502/articles/rennick_roberts_improving_optionality)、[Stang 2019](https://gamestudies.org/1901/articles/stang)、[Cardona-Rivera et al. 2014](https://ojs.aaai.org/index.php/AIIDE/article/view/12716)。不把它们误作本游戏的直接实证。
