@@ -190,7 +190,7 @@
 
 ## 第二十一阶段｜将B站接受史纳入德谬歌/白厄人物塑造研究（2026-10-21）
 
-新增[社区批评与人物锚定研究v0.1](../blob/research/nous-genius-evidence-v0-2/research/deep-dives/HSR_DEMIURGE_COMMUNITY_CRITIQUE_RECEPTION_V0.1.md)。
+新增[社区批评与人物锚定研究v0.1](https://github.com/Urizums/Philosophy-and-Storytelling/blob/research/nous-genius-evidence-v0-2/research/deep-dives/HSR_DEMIURGE_COMMUNITY_CRITIQUE_RECEPTION_V0.1.md)。
 
 ### 实际检索到的接受史线索
 - B站系列条目含“昔涟的爱是欺骗，这是理解剧情最关键的钥匙”这一哲学化解读标题，也含“看不懂星铁剧情，不是你文化水平不行，是文案又犯病了”的文案批评标题；目前仅检索到系列/章节摘要，未完整读到该视频正文，不能冒称核实其论证。
