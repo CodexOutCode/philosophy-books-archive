@@ -1,0 +1,104 @@
+{
+  "schema": "oruka_hountondji_translation_claim_ledger_v0.1",
+  "date": "2026-10-22",
+  "scope": "African sage philosophy, ethnophilosophy debate, conceptual translation and epistemic authority",
+  "evidence_policy": "Do not treat the SEP's quoted interview excerpts as direct reading of Oruka 1990; separate primary text, secondary interpretation, scholarly argument and this project's inference.",
+  "claims": [
+    {
+      "id": "OA-01",
+      "claim": "Oruka's Sage Philosophy project seeks to document individually attributable critical reflection among African sages and challenge assumptions that oral thought lacks philosophy.",
+      "source": "https://plato.stanford.edu/entries/african-sage/",
+      "source_type": "P3 academic reference entry summarizing a research project",
+      "status": "supported_as_summary",
+      "limit": "Does not prove the project is free from interviewer selection, translation or editorial effects.",
+      "falsifier": "Full primary records reveal that the quoted statements cannot be attributed to the named interlocutors or are heavily reconstructed."
+    },
+    {
+      "id": "OA-02",
+      "claim": "The SEP interprets Akoko's cattle-sharing example as cooperative communalism rather than complete transfer of property.",
+      "source": "https://plato.stanford.edu/entries/african-sage/",
+      "source_type": "P3 secondary presentation of an interview excerpt",
+      "status": "supported_as_SEP_interpretation",
+      "limit": "Cannot establish a comprehensive Luo property theory or a unanimous community worldview.",
+      "falsifier": "The full dialogue or original-language text substantially changes the meaning of the quoted exchange."
+    },
+    {
+      "id": "OA-03",
+      "claim": "The SEP reads Chaungo's bottle example as correspondence-like truth and links his remarks to moral dimensions of truthfulness.",
+      "source": "https://plato.stanford.edu/entries/african-sage/",
+      "source_type": "P3 secondary philosophical interpretation",
+      "status": "supported_as_interpretation_only",
+      "limit": "One short example does not establish a fully developed formal correspondence theory; original-language semantics remain unchecked.",
+      "falsifier": "Full context shows the bottle example serves a different distinction or depends on interviewer-provided framing."
+    },
+    {
+      "id": "OA-04",
+      "claim": "Hountondji's early critique targeted anonymous, static, unanimous collective worldviews and demanded critical, revisable philosophical discourse.",
+      "source": "https://doi.org/10.1017/asr.2024.65",
+      "source_type": "P3 2024 scholarly retrospective",
+      "status": "supported_with_scope",
+      "limit": "The source is a retrospective, not a substitute for Hountondji's own editions and arguments.",
+      "falsifier": "Direct comparison of editions shows the retrospective materially misrepresents the relevant passages."
+    },
+    {
+      "id": "OA-05",
+      "claim": "Hountondji's position later developed; his account of universality became more inclusive, dialogic and revisable, rather than a simple permanent rejection of oral traditions.",
+      "source": "https://doi.org/10.1017/asr.2024.65",
+      "source_type": "P3 2024 scholarly retrospective",
+      "status": "supported_as_scholarly_reconstruction",
+      "limit": "Needs verification against The Struggle for Meaning and the second-edition preface to reconstruct the development in detail.",
+      "falsifier": "Primary passages contradict the retrospective's account of revision."
+    },
+    {
+      "id": "OA-06",
+      "claim": "Tartaglia argues for a broad, universalist rehabilitation of ethnophilosophy as community philosophy or philosophizing inspired by community thought.",
+      "source": "https://onlinelibrary.wiley.com/doi/full/10.1111/meta.12678",
+      "source_type": "P3 open-access academic article",
+      "status": "authorial_thesis_verified",
+      "limit": "A definition broad enough to include many activities may blur the distinction between shared assumptions and critically defended arguments.",
+      "falsifier": "Close analysis of the article shows the report misstates his definition or the author's own limits."
+    },
+    {
+      "id": "OA-07",
+      "claim": "Irikefe argues that ethnophilosophy is a legitimate philosophical orientation and a form of epistemic decolonization, challenging what he sees as mischaracterizations by its critics.",
+      "source": "https://doi.org/10.1080/05568641.2024.2416459",
+      "source_type": "P3 open-access journal article; only abstract, introduction and visible section descriptions checked",
+      "status": "authorial_thesis_verified_at_abstract_intro_level",
+      "limit": "Full text has not been read in this pass; do not present detailed arguments as fully audited.",
+      "falsifier": "Full-text reading shows the abstract/visible introduction omits qualifications that change the thesis."
+    },
+    {
+      "id": "OA-08",
+      "claim": "Wai argues that epistemic translation reconstructs local knowledge through the categories and institutions of modern disciplines, and warns against neglecting material political-economic conditions.",
+      "source": "https://journals.codesria.org/index.php/codesriabulletin/article/view/6024",
+      "source_type": "P3 policy/intellectual keynote essay published by CODESRIA Bulletin",
+      "status": "supported_as_authorial_argument",
+      "limit": "This is a situated argumentative intervention, not an empirical law or consensus view among African scholars.",
+      "falsifier": "Contextual reading of the complete article shows the report omits qualifications or misstates the scope."
+    },
+    {
+      "id": "OA-09",
+      "claim": "The 1990 edition of Oruka's Sage Philosophy is bibliographically catalogued as a 281-page book with library/borrow options.",
+      "source": "https://openlibrary.org/books/OL1884147M/Sage_philosophy",
+      "source_type": "P4 bibliographic metadata",
+      "status": "catalog_verified_primary_text_not_accessed",
+      "limit": "Catalog information does not prove availability for this user and is not evidence of the book's arguments.",
+      "falsifier": "Catalog record is shown to describe a different edition or incorrect metadata."
+    },
+    {
+      "id": "OA-10",
+      "claim": "The project should treat philosophical status as an open, contestable judgement based on reconstructable argument, while auditing authorship, language, mediation and institutional recognition.",
+      "source": "Project synthesis of OA-01 through OA-09",
+      "source_type": "P5 methodological inference",
+      "status": "provisional_framework",
+      "limit": "This is a proposed research protocol, not a settled universal definition of philosophy.",
+      "falsifier": "A counterexample shows the framework systematically excludes valid reasoning or cannot distinguish philosophy from any cultural belief."
+    }
+  ],
+  "next_evidence_gates": [
+    "Acquire a lawful accessible copy of Oruka 1990 and compare pp. 111 and 141 with the SEP excerpts and surrounding interview context.",
+    "Compare Hountondji's early text and second-edition preface / The Struggle for Meaning before making detailed claims about evolution of his position.",
+    "Read Irikefe's full article and audit at least one primary text passage he analyzes.",
+    "For each translated passage, record original language, interviewer prompt, speaker, translator/editor, publication version and competing interpretation."
+  ]
+}
