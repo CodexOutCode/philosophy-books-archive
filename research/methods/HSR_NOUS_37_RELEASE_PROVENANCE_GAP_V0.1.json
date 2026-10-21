@@ -1,0 +1,115 @@
+{
+  "schema": "hsr_nous_temporal_provenance_audit_v1",
+  "research_date": "2026-10-21",
+  "provenance": "Read GitHub REST repository commit list and contents at specified full commit refs, not local original client",
+  "upstream": "DimbreathBot/TurnBasedGameData",
+  "mission_id": 1043708,
+  "official_release": {
+    "date": "2025-11-05",
+    "release": "3.7",
+    "source": "https://www.hoyoverse.com/en-us/news/160640"
+  },
+  "paths": {
+    "dialogue_script": "Story/Discussion/Mission/1043708/DS104370851.json",
+    "mission_metadata": "Config/Level/Mission/1043708/MissionInfo_1043708.json"
+  },
+  "historical_points": [
+    {
+      "ref": "e6c196e760dfd4fe20c62432e36e632e67838ef8",
+      "date": "2025-11-04T22:57:04Z",
+      "commit_message": "OSPRODWin3.7.0_D12611473_A12610978_L12576450",
+      "mission_file": "absent_GitHub_404",
+      "dialogue_directory": "absent_GitHub_404",
+      "note": "Pre/post release timezones require caution"
+    },
+    {
+      "ref": "ee78cbb0e7aa67f9fe0834e6361d96bb828f76a5",
+      "date": "2025-11-05T13:03:15Z",
+      "commit_message": "OSPRODWin3.7.0_D12639423_A12639229_L12640990",
+      "mission_file": "present",
+      "main_mission_id": 1043708,
+      "sub_mission_list_count": 25,
+      "start_sub_mission_list": [
+        104370821
+      ],
+      "finish_sub_mission_list": [
+        104370816
+      ],
+      "sub_mission_relation_list": "missing",
+      "dialogue_directory": "absent_GitHub_404",
+      "dialogue_script": "absent_GitHub_404"
+    },
+    {
+      "ref": "4b3374ad412ddafa108ddc47f7ba3160d8c93f1d",
+      "date": "2026-03-12T20:27:45Z",
+      "commit_message": "OSPRODWin4.0.0_D14205619_A14205619_L14113962",
+      "mission_file": "present",
+      "main_mission_id": 1043708,
+      "sub_mission_list_count": 25,
+      "start_sub_mission_list": [
+        104370821
+      ],
+      "finish_sub_mission_list": [
+        104370816
+      ],
+      "sub_mission_relation_list": [],
+      "dialogue_directory": "present",
+      "dialogue_script": "present",
+      "script_option_counts": [
+        2,
+        5,
+        5,
+        2,
+        2
+      ]
+    },
+    {
+      "ref": "02b00aadbf73627920ce07e3254f939008f5fb8e",
+      "date": "2026-04-21T22:41:46Z",
+      "commit_message": "OSPRODWin4.2.0_D14809204_A14793379_L14798030",
+      "mission_file": "present_but_SubMissionList_missing",
+      "main_mission_id": 1043708,
+      "sub_mission_list_count": null,
+      "start_sub_mission_list": [
+        104370821
+      ],
+      "finish_sub_mission_list": [
+        104370816
+      ],
+      "sub_mission_relation_list": [],
+      "dialogue_directory": "present",
+      "dialogue_script": "present",
+      "script_option_counts": [
+        2,
+        5,
+        5,
+        2,
+        2
+      ]
+    }
+  ],
+  "path_commit_history": {
+    "dialogue_script_first_indexed_change": {
+      "ref": "4b3374ad412ddafa108ddc47f7ba3160d8c93f1d",
+      "date": "2026-03-12T20:27:45Z"
+    },
+    "subsequent_indexed_change": {
+      "ref": "02b00aadbf73627920ce07e3254f939008f5fb8e",
+      "date": "2026-04-21T22:41:46Z"
+    },
+    "query": "GitHub commits?path=...&per_page=30; also until 2025-12-01 returns []"
+  },
+  "comparison": {
+    "release_3_7_vs_4_0": "SubMissionList count same =25; Start/Finish IDs same; 4.0 added SubMissionRelationList empty array; all other fields matched in recursive JSON object comparison performed this turn",
+    "4_0_vs_4_2": "4.2 no longer carries SubMissionList, despite retaining start/finish and having 3.7 story dialogue in another file",
+    "note": "Only per-file metadata comparisons. No proof game runtime mission was changed/unchanged."
+  },
+  "boundaries": {
+    "G1_mission_metadata": "partial_2025_snapshot_verified",
+    "G1_dialogue_script": "only_later_4_0_and_4_2_verified",
+    "G1_CHS_EN_TextMap": "not_verified_source_too_large_for_access",
+    "G0_client": "not_verified",
+    "absence_warning": "404 or missing directory in public third-party extract is not proof the game contained no dialogue."
+  },
+  "research_conclusion": "Temporal coverage differs by asset category; later dialogue control flow cannot be asserted identical to 3.7 day-one without release-era script or gameplay witness"
+}
