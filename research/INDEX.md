@@ -207,3 +207,6 @@
 - [白厄与尼采：从“超人/永劫轮回”标签到叙事兑现审计 v0.1](deep-dives/HSR_PHAINON_NIETZSCHE_RECEPTION_AND_NARRATIVE_EXECUTION_V0.1.md)：新增B站哲学化解读、英语社区对3.7节奏/篇幅/战斗兑现的批评与白厄粉丝社区的辩护；区分因果中心性、角色弧线、哲学准确度和制作意图。
 - [白厄/尼采跨社区接受史台账 v0.1](methods/HSR_PHAINON_NIETZSCHE_RECEPTION_LEDGER_V0.1.json)：6条社区样本 + 学术来源，明确哪些只是个体观点、哪些是制作传闻、哪些不可当作官方证据。
 - **尼采研究更新**：纳入Paul S. Loeb于2026年发表于Nietzsche-Studien的永恒轮回新解释，明确心理测试读法与较强宇宙论读法仍有学术争论；不把任何单一解释写成共识。
+
+- [《快乐的科学》§341不是“循环梗”：原典语境、生命审查与白厄的目标型轮回 v0.1](deep-dives/HSR_NIETZSCHE_GS341_EXAMEN_AND_PHAINON_REPETITION_V0.1.md)：新核读德文§341与Kaufmann英译，并把§276、§278、§340–342连成一条论证线；对读SEP 2025、Higgins 2025的Examen解释与Loeb 2026的宇宙论解释摘要，进一步区分白厄的目标型循环与尼采的完全同一重演。
+- **原典核读更新：** [尼采：永恒轮回是宇宙命题还是生存测试？](philosophers/NIETZSCHE_RECURRENCE.md)现已加入§341语境、学术争论与游戏比较。当前仍未完成完整德文批判版校勘，也未取得白厄/3.7的G0/G1游戏材料。
