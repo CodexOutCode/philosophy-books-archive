@@ -126,3 +126,12 @@
 - [《“无我”之内的争论：补特伽罗论与人格连续性》](philosophers/PUDGALAVADA_PERSONHOOD_INTERNAL_BUDDHIST_DEBATE_V0.1.md)：直接阅读《三弥底部论》T1649卷上的汉译辩难段落（包括第22–31、100–120、178–205、230–285行），并对读SN 22.22《重担经》的在线译文及平行文本信息。
 - 新的关键校准：SN 22.22把五取蕴称为“重担”、把有名有族姓的人称为“负担者”，但单凭此句无法判定人格是终极实有还是约定说法；Sujato将其解释为承担修行责任，SEP则将其列为部派争论的重要入口。
 - **不打勾的未完任务**：尚未完成《论事》Puggalakathā与世亲《俱舍论》相关破人格论证的原文对读；《三弥底部论》译者不详，尚未系统核对底本影像和异文。
+
+
+## 开放视野研究 VI：口述思想、翻译与哲学身份（2026-10-22）
+
+- [《口述思想如何成为“哲学文本”：Oruka、Hountondji与知识翻译的权力》](philosophers/ORUKA_HOUNTONDJI_TRANSLATION_AND_AUTHORITY_V0.2.md)：交叉核读 Oruka 的贤者哲学、Hountondji 的 ethnophilosophy 批评及其后期修正、2024 年 Tartaglia 与 Irikefe 的不同辩护、2025 年 Wai 对知识翻译与物质条件的批判。
+- 新的关键修正：Hountondji 不应被定格为永久排斥口述传统；Oruka 也不应被当作“非洲思想”的统一代言人。争论至少涉及哲学判准、个人作者身份、翻译中介、学术制度与普遍性如何形成。
+- 对 Akoko/Chaungo 两例做解释审计：SEP 的“合作共同性”和“符合论式真理”是有根据的二手解释，但在未核对 Oruka 原书完整访谈前，不把它们提升为完整理论或群体共识。
+- [可机读证据台账](methods/ORUKA_HOUNTONDJI_TRANSLATION_CLAIM_LEDGER_V0.1.json)：10项论断分别记录来源类型、能支持什么、不能支持什么与撤回条件。
+- **未完成**：Open Library 已定位 Oruka 1990 年书目与借阅/馆藏入口，但本轮没有取得/阅读全文；Issue #36 保持开放。下一步先核对第111、141页访谈上下文，再读 Hountondji 不同版本与 Irikefe 全文。
