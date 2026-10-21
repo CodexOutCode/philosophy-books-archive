@@ -190,3 +190,16 @@ A–D **并行保留**，但设置**工作中数量限制：每阶段1个主要�
 4. 对白厄的评价分为结果型成功、心理型转化、生命整体肯定。三者不可相互替代；德谬歌/昔涟是否有独立理由并改变因果链仍待G0/G1逐场核验。
 
 **后续研究：** 在没有新G0/G1材料时，不重复总结轮回定义；建立白厄/德谬歌的具体剧情节点矩阵，标注行动变化、价值变化、他人反对是否改变方案及证据等级。
+
+
+### 计划修订记录 I｜第二十七阶段：从“肯定”转向跨场景因果审计（2026-10-22）
+
+新增[第二十七阶段报告](https://github.com/Urizums/Philosophy-and-Storytelling/blob/research/nous-genius-evidence-v0-2/research/deep-dives/HSR_STAGE27_AFFIRMATION_VS_OPTIMIZATION_AND_AGENCY_CROSSWALK_V0.1.md)与[15节点机读矩阵](https://github.com/Urizums/Philosophy-and-Storytelling/blob/research/nous-genius-evidence-v0-2/research/methods/HSR_AFFIRMATION_AGENCY_CROSSWALK_V0.1.json)。
+
+本阶段将理论落到现有3.4/3.7 G2节点：
+1. 收缩“白厄从未试图保护同伴”的过强指控：日志记录了避免牺牲的权重调整、反编译/提权尝试；同时保留对长期策略是否真正受反对者影响的审查。
+2. 收缩“德谬歌完全被动”的过强指控：G2转录显示她参与记忆保存、故事创作/共写、自我命名和终局行动；价值自主、有效拒绝、替代方案和终局因果效力仍未证实。
+3. 明确尼采永恒轮回的“同一人生细节原样重演”与游戏反复调整策略的迭代求解并非同一概念。
+4. 用“结果型成功／心理型转化／生命整体肯定”三维逐场记账，不允许由成功或牺牲直接推出肯定。
+
+**证据门槛：** 当前均为G2社区剧情转录。下一步优先取得G0原版声画与G1首发文本哈希；未取得时继续标记不确定，不升级结论。
