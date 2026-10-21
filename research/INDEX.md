@@ -105,3 +105,10 @@
 - [PR #23 v1.1七场G2文本细读](https://github.com/Urizums/Philosophy-and-Storytelling/blob/research/nous-genius-evidence-v0-2/research/deep-dives/HSR_DEMIURGE_CYRENE_AGENCY_SCENE_AUDIT_V1.1.md)：从格式化过程里的关怀、保存与学习、花朵独立编故事、双向修改故事、角色请求自己的名字、提出不再做旁观者、终局询问与实际执行，区分**她自己做、他人说、游戏按钮、真正的后果**。
 - [七节点机器可读台账](https://github.com/Urizums/Philosophy-and-Storytelling/blob/research/nous-genius-evidence-v0-2/research/methods/HSR_DEMIURGE_AGENCY_G2_SCENE_LEDGER_V0.1.json)：暂时网页行号、角色归属、反证与升级所需G0/G1材料。
 - 重要阶段性修订：**“成长全靠旁人描述，德谬歌没有任何主动表现”**被多个G2情节反驳。但仍不能由“她会行动”自动推论她能真正拒绝继承使命、完全脱离昔涟价值教育或者能选择不以银河灭亡为代价的第三路。总体证据层级未升级；最新[阶段S1检查](../docs/STAGE_REVIEW_2026-10-21_OPEN_HORIZONS_V1.0.md)公开记录了这项撤回及后续实证工作。
+
+
+## S1第三轮：白厄反对者的真实后果、系统优化与责任层级
+
+- [主线PR #23 v1.2《说“不”的人真正改变了什么？》](https://github.com/Urizums/Philosophy-and-Storytelling/blob/research/nous-genius-evidence-v0-2/research/deep-dives/HSR_PHAINON_OPPOSITION_CAUSALITY_OPTIMIZATION_V1.2.md)：针对#134、#108642、#2003432等场景区分不同反对者的声音、行动、局部结果和对长期救世规划的真实影响；并审查实验日志中管理员明知心智风险却放任、关闭警告的责任。
+- [八节点可机读因果台账](https://github.com/Urizums/Philosophy-and-Storytelling/blob/research/nous-genius-evidence-v0-2/research/methods/HSR_PHAINON_OPPOSITION_CAUSAL_LEDGER_V0.1.json)与[本分支证据闸门扩展](methods/CROSS_BRANCH_CLAIM_GATE_V0.1.md)：**0.00018并非死亡概率/人格数值**，白厄在#108642仍谈及恻隐；不同轮回中赛飞儿/遐蝶帮助也不能自动擦掉之前轮次的反对。
+- [S1第三轮阶段结论](../docs/STAGE_REVIEW_2026-10-21_OPEN_HORIZONS_V1.0.md)：没有G0/G1新材料，仍为G2细读与[SEP Value Pluralism](https://plato.stanford.edu/entries/value-pluralism/)、[Goodhart失效分类](https://arxiv.org/abs/1803.04585)的**解释性类比**；继续按主计划一主两副推进。
