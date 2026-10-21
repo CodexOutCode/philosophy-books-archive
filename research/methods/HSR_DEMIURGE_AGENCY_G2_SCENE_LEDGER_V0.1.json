@@ -1,0 +1,119 @@
+{
+  "schema": "hsr_demiurge_scene_audit_v1",
+  "audit_date": "2026-10-21",
+  "scope": "Version 3.7, G2 community scene transcripts; no client verification",
+  "provenance": {
+    "source_type": "fan-maintained wiki transcript",
+    "source_reliability": "G2 not G0/G1",
+    "version_note": "wiki pages updated after 2025 initial release; URL anchors and line ranges are transient web extraction hints, not game TalkSentenceIDs",
+    "source_a": "https://wiki.biligame.com/sr/魔女的孤诣课题",
+    "source_b": "https://wiki.biligame.com/sr/落英啊，残芳纷飞留归躅"
+  },
+  "scenes": [
+    {
+      "id": "DM-01",
+      "source": "source_a",
+      "web_lines": "1070-1140",
+      "acts": "seed/young shoot notices or responds to formatting, expresses reassurance and logs memories",
+      "actor": "seed/young shoot, not narrator only",
+      "status": "G2-observed",
+      "caution": "system error is not proven volitional override",
+      "needs": "G0 visuals+audio and G1 branch/execution data"
+    },
+    {
+      "id": "DM-02",
+      "source": "source_a",
+      "web_lines": "1150-1270",
+      "acts": "young shoot hypothesizes new blank and resolves to preserve next Cyrene memories",
+      "actor": "young shoot speaks, player-facing save/learn interface also appears",
+      "status": "G2-observed",
+      "caution": "player UI command not proof of independent NPC button press",
+      "needs": "G0 UI/voice and state flags"
+    },
+    {
+      "id": "DM-03",
+      "source": "source_a",
+      "web_lines": "1271-1313",
+      "acts": "memory flower authors original crystal-flower story and asks Cyrene to co-write; Cyrene criticizes and revises interpretation",
+      "actor": "flower creates; Cyrene interprets",
+      "status": "G2-observed",
+      "caution": "mentorship may enable or constrain independent interpretation",
+      "needs": "G0 pacing and response routes"
+    },
+    {
+      "id": "DM-04",
+      "source": "source_a",
+      "web_lines": "1315-1359",
+      "acts": "system notes distinguish pattern recognition from emotional empathic experience; Cyrene narrates pity-love theory",
+      "actor": "system + Cyrene; flowering subject questions",
+      "status": "G2-observed",
+      "caution": "not proof of real-world AI consciousness or fixed developer philosophy",
+      "needs": "original version and contextualized speaker verification"
+    },
+    {
+      "id": "DM-05",
+      "source": "source_a",
+      "web_lines": "1363-1430",
+      "acts": "earlier Cyrene passes poetry/book/name; later Cyrene asks Trailblazer to call her Cyrene",
+      "actor": "gift giver then successor requesting name",
+      "status": "G2-observed",
+      "caution": "name/memory continuity not sufficient to settle numeric identity",
+      "needs": "G0 and narrative identity continuity"
+    },
+    {
+      "id": "DM-06",
+      "source": "source_a",
+      "web_lines": "1438-1471",
+      "acts": "later Cyrene says she wants to participate rather than remain silent spectator; multiple opposing forecasts from geniuses",
+      "actor": "successor expresses goal; other characters describe strategic role",
+      "status": "G2-observed",
+      "caution": "expressed intention != verified causal agency in final fight",
+      "needs": "trace subsequent actual interventions"
+    },
+    {
+      "id": "DM-07",
+      "source": "source_b",
+      "web_lines": "770-913",
+      "acts": "Cyrene asks consequence of failing to anchor, proceeds to place ceremonial sword, loses consciousness/memory",
+      "actor": "Cyrene inquires and executes; earlier ripple explains consequences",
+      "status": "G2-observed",
+      "caution": "volitional sacrifice under catastrophic constraint does not prove independent feasible alternatives were absent",
+      "needs": "G0 with CHS+EN and challenge to third option"
+    }
+  ],
+  "hypotheses": [
+    {
+      "id": "H-active",
+      "claim": "Demiurge/Cyrene is portrayed as purely passive learner whose growth is always narrated by others",
+      "status": "contradicted_by_scene_level_G2",
+      "counter_scenes": [
+        "DM-01",
+        "DM-02",
+        "DM-03",
+        "DM-05",
+        "DM-06",
+        "DM-07"
+      ]
+    },
+    {
+      "id": "H-authorship",
+      "claim": "She develops expressive autonomy by writing and disputing a story",
+      "status": "supported_at_G2_text_level",
+      "counter_condition": "If original scene does not show flower presenting her own independent story, downgrade"
+    },
+    {
+      "id": "H-values",
+      "claim": "Her adopted values are fully independently self-chosen",
+      "status": "unverified",
+      "counter_condition": "Need scenes of alternate values, dissent and reasons separate from teacher and predecessor"
+    },
+    {
+      "id": "H-sacrifice",
+      "claim": "Her final choice was informed and uncoerced with no feasible alternatives",
+      "status": "unverified",
+      "counter_condition": "Need independently verified feasible option set, timing, risk and control of harm"
+    }
+  ],
+  "critical_boundary": "Narrative character agency and moral status of real AI are unrelated evidential domains. No inference from fiction to real sentience.",
+  "planned_next": "G0 audiovisual and same-version Chinese/English dialogue hashes + scene timecodes; independent paths for refusal and later causal action."
+}
