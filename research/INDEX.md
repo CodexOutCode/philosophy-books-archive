@@ -214,3 +214,6 @@
 - [《论救赎》与《幻影与谜》：意志能否“向后意愿”，白厄能否让损失获得意义？ v0.1](deep-dives/HSR_NIETZSCHE_REDEMPTION_VISION_RIDDLE_AND_PHAINON_V0.1.md)：将“意志不能向后意愿”、怨恨/报复与永恒轮回并读；纳入2026年Chen关于瞬间/永恒双重读法的论文，并对主角赋予过去意义、他人主体性与残障隐喻提出双向批判。
 
 - [《康复者》与《七印》：肯定不是一句“是”，而是一场尚未完成的转化 v0.1](deep-dives/HSR_NIETZSCHE_CONVALESCENT_SEVEN_SEALS_AND_PHAINON_V0.1.md)：核读轮回思想带来的厌恶与七日康复、动物的宇宙之歌、肯定之歌的复沓形式；区分结果型成功、心理型转化和生命整体肯定，并将“最小的人也会重返”作为尼采式肯定的内部裂口。
+
+- [第二十七阶段｜肯定还是优化？白厄与德谬歌/昔涟的主体性跨场景审计 v0.1](deep-dives/HSR_STAGE27_AFFIRMATION_VS_OPTIMIZATION_AND_AGENCY_CROSSWALK_V0.1.md)：把结果型成功、心理型转化与生命整体肯定映射到3.4/3.7的15个G2节点；收缩“白厄从不保护同伴”和“德谬歌完全被动”两项过强指控，并明确尼采同一重返与游戏迭代求解的概念边界。
+- [跨场景肯定/主体性机读矩阵 v0.1](methods/HSR_AFFIRMATION_AGENCY_CROSSWALK_V0.1.json)：15个场景的结果、心理转化、生命肯定、行动主体性与反证条件台账。
