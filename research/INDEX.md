@@ -47,11 +47,11 @@
 
 | 研究节点 | 核心问题 | 讨论任务 |
 |---|---|---|
-| [维特根斯坦 × 极乐迪斯科：内声与规则](deep-dives/WITTGENSTEIN_DISCO_INNER_VOICES.md) | 内心言语的正确性如何被判断？ | [#19](../../issues/19) |
-| [阿伦特 × 请出示文件：规则与判断](deep-dives/ARENDT_PAPERS_PLEASE_JUDGMENT.md) | 规则约束能否免除判断的责任？ | [#20](../../issues/20) |
+| [维特根斯坦 × 极乐迪斯科：内声与规则](deep-dives/WITTGENSTEIN_DISCO_INNER_VOICES.md) | 内心言语的正确性如何被判断？ | [#19](https://github.com/Urizums/Philosophy-and-Storytelling/issues/19) |
+| [阿伦特 × 请出示文件：规则与判断](deep-dives/ARENDT_PAPERS_PLEASE_JUDGMENT.md) | 规则约束能否免除判断的责任？ | [#20](https://github.com/Urizums/Philosophy-and-Storytelling/issues/20) |
 
 - [研究流程 v0.4：论题矩阵、反证与可撤回结论](../docs/RESEARCH_PROTOCOL_V0.4.md)
-- [星穹铁道哲学专题的独立草稿 PR #18](../../pull/18) 尚未合并，避免将其内容误记为主分支完成成果。
+- [星穹铁道哲学专题的独立草稿 PR #18](https://github.com/Urizums/Philosophy-and-Storytelling/pull/18) 尚未合并，避免将其内容误记为主分支完成成果。
 - 新的两项研究均为概念分析与待验证的实验设计，不构成游戏现场实测。
 
 
