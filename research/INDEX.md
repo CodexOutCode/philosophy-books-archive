@@ -138,3 +138,12 @@
 - [目标场景 CHS/EN 本地只读核验工具](../tools/hsr_nous_localized_evidence_probe.py)：要求相同数据快照的 `DS104370851.json`、`TalkSentenceConfig.json` 和 `TextMapCHS/EN`，只显示16个选项的文本与人物姓名哈希、语言映射是否存在、源文件SHA256；可运行合成自测，不代表实机复核。
 - **严格核验现状**：确已从第三方游戏提取数据复取 Q0—Q4 `2/5/5/2/2` G1 局部脚本流程；受读取接口单次大小上限所限，80MB级 `TalkSentenceConfig` **尚未成功取得对应原文/说话者**，G1-content=0、G0=0。不能把方法改进误记为完成一手字幕或神格人格鉴定。
 - 关联 [Draft PR #23](https://github.com/Urizums/Philosophy-and-Storytelling/pull/23) / [Issue #33](https://github.com/Urizums/Philosophy-and-Storytelling/issues/33)。
+
+
+## 第十四阶段：3.7首发资源缺口与“谁有权发布宇宙答案” v0.9（2026-10-21）
+
+- [深描 v0.9：跨版本档案缺口、神谕与认识责任](deep-dives/HSR_NOUS_ARCHIVE_GAP_NARRATIVE_JUSTICE_V0.9.md)：新证据不是再次复述剧情，而是**独立对照3.7首发当日(2025-11-05)与4.0/4.2三期公开资源**；首次证明本提取库的3.7 1043708任务元数据已经包含25项子任务，但该任务的 `Story/Discussion` 对话目录在当期缺失；`DS104370851` 的路径提交历史始于2026-03-12。由此推翻“有2026分支就一定是2025首发分支”的过强推断。
+- [机器可读原始版本证据表 v0.1](methods/HSR_NOUS_37_RELEASE_PROVENANCE_GAP_V0.1.json)：提交SHA、UTC日期、文件存在、25子任务/起终点、4.2缺少 `SubMissionList`、来源/验证等级与具体反证门槛。
+- 同一 `MissionInfo` 中3.7与4.0的任务内容/起终点一致，4.0多一个空关系字段；到4.2该文件**缺少原25项列表**，但问答脚本仍有。这说明**归档源增减本身不能当游戏剧情事实**，不能据此说4.2在游戏里删除了25子任务。
+- 人格/伦理批判重构为**预测权—解释权—改写权—拒绝权**四种不同的权力，继续追问博识尊、黑塔、赞达尔、德谬歌在知情、可干预与可拒绝方面的责任；神格是否主动自限依然无足够原始证据。
+- **当前证据等级不偷换**：G1(3.7首发任务元数据) 有；G1(2026后续问答局部控制流) 有；G1(2025首发对应问答文件与CHS/EN字幕哈希)无；客户端G0=0。 [Issue #33](https://github.com/Urizums/Philosophy-and-Storytelling/issues/33)继续开放，[PR #23](https://github.com/Urizums/Philosophy-and-Storytelling/pull/23)继续Draft。
