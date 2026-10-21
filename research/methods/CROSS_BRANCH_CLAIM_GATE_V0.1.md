@@ -30,9 +30,9 @@
 | W10 | “制作组承认人物是尼采哲学化身” | 官方账号2025-01-05确发布翁法罗斯制作采访公告 | 公告≠完整采访内容；无对应明确发言 | **待验证 A** | 找到制作组原访谈逐字上下文 |
 | W11 | “原著里爱命运就是接受任何现实压迫不改变” | §276 Amor fati学习发现必然中的美 | 单句不能推出废除抵抗、不允许改变制度；§341另以思想实验发问 | **过强推断应拒绝 P** | 原著上下文、研究者意见对读 |
 | W12 | “白厄的受害者没有发声，所以编剧只歌颂救世主” | 一些片段美化牺牲与宏大循环 | 第134次赛飞儿、2,003,432次遐蝶对受伤害/裁决权提出尖锐反对 | **已反驳绝对版本 G2；效果待评 I** | 检查反对者后果、主角回应及后续 |
-| G01 | “Heaven's Vault翻译必然改变某一实际人物的生死” | 官方Press Kit仅描述猜测影响理解与情节 | 无项目游戏实测 | **待验证 A** | [#35](../../issues/35)双存档 |
-| G02 | “Citizen Sleeper的所有拒绝在资源压力下均虚假” | 官方商店说明体力/行动点和生存 | 尚无玩家拒绝路线/资源后果对照 | **待验证 A** | [#35](../../issues/35)三周期记录 |
-| C01 | “非洲哲学强调统一共同体，个别贤者无需署名” | 无有效通用事实前提 | Oruka研究特定贤者的独立对话与分歧 | **泛化不成立 S；原书待校** | [#36](../../issues/36)访谈原典 |
+| G01 | “Heaven's Vault翻译必然改变某一实际人物的生死” | 官方Press Kit仅描述猜测影响理解与情节 | 无项目游戏实测 | **待验证 A** | [#35](https://github.com/Urizums/Philosophy-and-Storytelling/issues/35)双存档 |
+| G02 | “Citizen Sleeper的所有拒绝在资源压力下均虚假” | 官方商店说明体力/行动点和生存 | 尚无玩家拒绝路线/资源后果对照 | **待验证 A** | [#35](https://github.com/Urizums/Philosophy-and-Storytelling/issues/35)三周期记录 |
+| C01 | “非洲哲学强调统一共同体，个别贤者无需署名” | 无有效通用事实前提 | Oruka研究特定贤者的独立对话与分歧 | **泛化不成立 S；原书待校** | [#36](https://github.com/Urizums/Philosophy-and-Storytelling/issues/36)访谈原典 |
 
 **一个审计制度改进**：每个“支持”须注明**到底支持哪个狭义命题**，同一段G2的4个场景不是4个独立上游来源；不同研究分支重复引用也不能提升来源独立性。
 
@@ -50,8 +50,8 @@
 
 - [第一轮实际核对](../deep-dives/PHILOSOPHY_CRITIQUE_FIRST_PASS_V0.1.md)（3.4 G2第1、134、4,000,001与2,003,432次＋尼采在线德文原文）
 - [跨库阶段总计划](../../docs/PHILOSOPHY_STAGED_MASTERPLAN_V1.0.md)
-- [主线创作审计 Issue #37](../../issues/37)、[博识尊原版证据 #33](../../issues/33)
-- [PR #23 翁法罗斯、博识尊](../../pull/23)、[PR #32 尼采/思想史](../../pull/32)、[PR #27 薇依/庄子/波伏娃](../../pull/27)、[PR #34 本计划/新方向](../../pull/34)
+- [主线创作审计 Issue #37](https://github.com/Urizums/Philosophy-and-Storytelling/issues/37)、[博识尊原版证据 #33](https://github.com/Urizums/Philosophy-and-Storytelling/issues/33)
+- [PR #23 翁法罗斯、博识尊](https://github.com/Urizums/Philosophy-and-Storytelling/pull/23)、[PR #32 尼采/思想史](https://github.com/Urizums/Philosophy-and-Storytelling/pull/32)、[PR #27 薇依/庄子/波伏娃](https://github.com/Urizums/Philosophy-and-Storytelling/pull/27)、[PR #34 本计划/新方向](https://github.com/Urizums/Philosophy-and-Storytelling/pull/34)
 
 
 ## S1第三轮补充：反对者因果、系统参数和跨轮回身份（2026-10-21）
