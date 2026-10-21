@@ -1,0 +1,133 @@
+{
+  "schema": "hsr_player_dialogue_optionality_v0.1",
+  "date": "2026-10-21",
+  "scope": "3.4 mission ending dialogue choices as represented in a community transcript; no original client replay",
+  "sources": [
+    {
+      "id": "G2",
+      "url": "https://wiki.biligame.com/sr/英雄啊，点燃那最初的骄阳",
+      "type": "community-edited transcript",
+      "page_updated": "2026-02-13",
+      "oldid_url": "https://wiki.biligame.com/sr/index.php?title=英雄啊，点燃那最初的骄阳&oldid=77796",
+      "reliability": "G2"
+    },
+    {
+      "id": "official-3.7",
+      "url": "https://www.hoyoverse.com/en-us/news/160640",
+      "type": "official publisher announcement",
+      "reliability": "publisher description, not a dialogue script"
+    },
+    {
+      "id": "official-3.6",
+      "url": "https://hsr.hoyoverse.com/en-us/news/159638",
+      "type": "official patch notes",
+      "reliability": "confirms some dialogue voice adjustments in story quests; not proof that these specific lines changed"
+    },
+    {
+      "id": "scholar-optional",
+      "url": "https://gamestudies.org/2502/articles/rennick_roberts_improving_optionality",
+      "type": "peer-reviewed game studies"
+    },
+    {
+      "id": "scholar-agency",
+      "url": "https://gamestudies.org/1901/articles/stang",
+      "type": "game studies article"
+    },
+    {
+      "id": "scholar-choice",
+      "url": "https://ojs.aaai.org/index.php/AIIDE/article/view/12716",
+      "type": "interactive narrative research"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "PA-01",
+      "transcript_location": "approximately lines 1763-1773",
+      "options": [
+        "我……被卷入了你的记忆",
+        "有什么是我能做的吗？"
+      ],
+      "classification": [
+        "expressive",
+        "possibly interpretive"
+      ],
+      "observed_followup": "White Ae acknowledges the Trailblazer was present; story continues into the Irontomb threat",
+      "refusal_available": "not shown",
+      "state_change": "not verified"
+    },
+    {
+      "id": "PA-02",
+      "transcript_location": "approximately lines 1801-1816",
+      "prompt": "asks whether Trailblazer will assume responsibility, return to the beginning and rewrite the ending",
+      "options": [
+        "我愿意",
+        "我会成为翁法罗斯的黎明",
+        "我会……阻止铁墓的完成"
+      ],
+      "classification": [
+        "assent-only in transcript",
+        "expressive/role-play"
+      ],
+      "observed_followup": "common affirmative continuation shown in transcript",
+      "refusal_available": "not shown",
+      "state_change": "not verified"
+    },
+    {
+      "id": "PA-03",
+      "transcript_location": "approximately lines 1818-1827",
+      "options": [
+        "去和未来抗争吧，白厄",
+        "把世界交给我吧，白厄",
+        "一起成为救世主吧，白厄"
+      ],
+      "classification": [
+        "expressive/role-play",
+        "possible relational framing"
+      ],
+      "observed_followup": "transcript lists a shared continuation",
+      "refusal_available": "not shown",
+      "state_change": "not verified"
+    }
+  ],
+  "claim_gates": [
+    {
+      "id": "C1",
+      "claim": "All three options at PA-02/03 are causally identical",
+      "status": "not_verified",
+      "evidence_needed": "same-version client replay of each route; compare dialogue, state variables, flags, achievements, future callbacks"
+    },
+    {
+      "id": "C2",
+      "claim": "The player has no way to refuse taking responsibility",
+      "status": "supported_only_as_transcript_observation",
+      "evidence_needed": "check all branches, exit paths, backtracking, and mission progression in client"
+    },
+    {
+      "id": "C3",
+      "claim": "The options are expressive rather than causal",
+      "status": "plausible_G2_hypothesis",
+      "evidence_needed": "state diffs and later scene comparison"
+    },
+    {
+      "id": "C4",
+      "claim": "The option design is poor writing",
+      "status": "normative_hypothesis_not_established",
+      "evidence_needed": "state intended function, player expectations, actual feedback, compare alternative game design under same constraints"
+    },
+    {
+      "id": "C5",
+      "claim": "The choices undermine the theme of rewriting fate",
+      "status": "contested_interpretation",
+      "strongest_defense": "linear main quest may use wording to role-play a fixed heroic avatar; authored convergence can be a deliberate narrative constraint",
+      "strongest_critique": "asking consent while offering only affirmations preselects agreement and may obscure the distinction between expressing assent and exercising refusal"
+    },
+    {
+      "id": "C6",
+      "claim": "Official patch notes prove this specific dialogue changed",
+      "status": "unsupported",
+      "evidence_needed": "exact changelog entry for these lines; current 3.6 patch note only establishes that some story voice lines were adjusted elsewhere"
+    }
+  ],
+  "next_action": "capture PA-01/02/03 in one recorded build, locale and platform; replay each choice and diff downstream lines/state; if no client access, keep G2 and do not upgrade claims",
+  "critical_note": "The transcript is from a nonofficial community wiki updated 2026-02-13 and is not an official script or original-version recording. No claim about developer intent is established."
+}
