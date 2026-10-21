@@ -73,3 +73,16 @@
 
 - [跨领域研究 v0.1：知识圆圈、孤波算法、天才研究伦理与模拟历史](games/HSR_NOUS_GENIUSES_SIMULATED_UNIVERSE_V0.1.md)：提出可检验的三段论证和八个研究节点，仍属 P1 草稿。
 - [补证与跨剧情任务](https://github.com/Urizums/Philosophy-and-Storytelling/issues/22)。
+
+
+## 研究阶段性总结与开放视野新路线（2026-10-21 · 独立 Draft 分支）
+
+> **这部分仍在独立研究PR，未合并主分支；哲学二手综述/制作方机制页已读，三款新增游戏均未取得本项目独立实机G0，不将假说写作已验证结局。**
+
+- [阶段性总复盘 v1.0：主分支与 #13/#18/#23/#27/#32 的真实状态、证据和反方](../docs/STAGE_REVIEW_2026-10-21_OPEN_HORIZONS_V1.0.md)：明确一个已合并基础PR、四个开放Draft及其证据缺口；引入双环+观察哨和阶段总结的“撤回条件”。
+- [翻译、历史和档案：Heaven's Vault × Pentiment × 博识尊的公开资源缺口](deep-dives/TRANSLATION_ARCHIVES_HEAVENS_VAULT_PENTIMENT_V0.1.md)：实际核读开发方/官网的非线性翻译与代际调查设计；四套竞争模型、两项双路线待执行测试。
+- [Citizen Sleeper：身体产权、劳动脆弱性、照护与人格](deep-dives/CITIZEN_SLEEPER_PRECARITY_PERSONHOOD_CARE_V0.1.md)：依据官方骰子/时钟/周期机制简介区分形式选择、有效能力、时间连续、照护关系和制度承认，提出三项可重复测试。
+- [Oruka 的 African Sage Philosophy 与印度人格论争](philosophers/ORUKA_INDIAN_PERSONHOOD_PLURALISM_V0.1.md)：把个体贤者的署名、口传/翻译的编辑中介和古典印度 self/person 的互斥学派争论作为**独立哲学对象**，不把“非西方”写成统一理论。原典本轮未校勘。
+- [主题雷达和研究闸门 v0.1](methods/HORIZON_SCOUT_AND_RESEARCH_GATES_V0.1.md)：新增艺术媒介、殖民史/档案、技术和宗教等观察哨；规定主题进入深描/冻结条件，避免版本号/引用数量充当研究进度。
+
+**与其他未合并研究的关系**：星穹三命途在 [PR #18](../../pull/18)；博识尊脚本证据在 [PR #23](../../pull/23)，G1部分、G0仍缺；庄子/薇依/波伏娃在 [PR #27](../../pull/27)；阿伦特/尼采/福柯在 [PR #32](../../pull/32)。跨分支引用是引用，不代表它们已经同时进入main。下一次应优先取得可失败的新实测/原典，而不是继续无限延长综述。
