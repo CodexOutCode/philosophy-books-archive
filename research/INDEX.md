@@ -62,3 +62,8 @@
 - [三专题论证深化 v0.2](games/HSR_ARGUMENT_REFINEMENT_V0.2.md)：不是新的游戏一手证据。
 - [缺口补证任务](https://github.com/Urizums/Philosophy-and-Storytelling/issues/21)。
 - PR #18 仍为未合并草稿。
+
+
+## HSR 第五阶段：可定位剧情线索与论证再审
+
+- [IX 混沌医师 / 迷思历史档案争议 / 星期日的核查界限 v0.3](games/HSR_SOURCE_GROUNDED_CASES_V0.3.md)：新增网页和任务级证据定位，但尚非客户端一级核验；六维验收仍未通过。
