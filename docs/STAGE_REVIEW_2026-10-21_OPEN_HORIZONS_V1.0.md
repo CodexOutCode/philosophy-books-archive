@@ -204,3 +204,12 @@
 主线研究新增四项可检验假说：CR07爱与操纵、CR08身份/理由/拒绝锚点、CR09白厄与德谬歌主体性是否对等、CR10哲学命题是否真正改变行动。既有G2场景报告已证明德谬歌并非全程被动；后续应验证价值自主、拒绝空间与因果后果，而不是重复“她有/没有主体性”的二分。
 
 **证据上限**：B站正文/字幕/弹幕未完整抓取；原版实机G0=0、原始数据G1=0。下一步必须取得可复核时间戳或字幕，优先比较一篇完整批评、一篇完整赞赏与原版关键场景；否则保留标题级线索，不扩写作者论点。
+
+
+## 第二十一阶段补充：爱情哲学与人物自主性
+
+新增研究报告：[德谬歌/昔涟与白厄的社区批评、哲学命题和人物锚定](https://github.com/Urizums/Philosophy-and-Storytelling/blob/research/nous-genius-evidence-v0-2/research/deep-dives/HSR_DEMIURGE_COMMUNITY_CRITIQUE_RECEPTION_V0.1.md)，以及[可机读B站接受史台账](https://github.com/Urizums/Philosophy-and-Storytelling/blob/research/nous-genius-evidence-v0-2/research/methods/HSR_DEMIURGE_BILIBILI_RECEPTION_LEDGER_V0.1.json)。
+
+新增理论参照：SEP《The Ethics of Manipulation》、SEP《Love》(2025)、IEP《Philosophy of Love》。将“爱是欺骗”拆为具体行为、伦理评价、普遍命题与文学解释；接下来检验信息披露、不同理由、拒绝空间、计划是否因角色反对而改变，以及结局是否承认关系成本。
+
+来源边界不变：B站正文/字幕未完整核读；社区标题不等于完整论证，游戏原版G0/G1仍缺。
