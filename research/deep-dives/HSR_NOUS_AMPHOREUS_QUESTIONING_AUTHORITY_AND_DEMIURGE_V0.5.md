@@ -8,7 +8,7 @@
 | 层级 | 引据（可追溯） | 能支撑的范围 | 不能冒称 |
 |---|---|---|---|
 | O：制作方正式回顾/公告 | [HoYoLAB 原账号《史诗成篇》（2025-11-12）](https://www.hoyolab.com/article/42304666)；[3.7 更新说明](https://www.hoyolab.com/article/42166551) | 制作方**公开选择怎样概括**主线、日期、官方的归因（不同于粉丝评论） | 不是每一段任务在客户端呈现的逐帧原件；官方回顾不是不可反驳的全知旁白 |
-| O′：正式回顾图卡的第三方文字转录 | [Fandom 对《Saga Composed》的英版逐图归档](https://honkai-star-rail.fandom.com/wiki/HoYoLAB/Articles/Saga_Composed:_`As_Tomorrow_Became_Yesterday`) | 官方发布图卡的**可定位译文整理**，可用来查谁被官方指认为某动作的执行者 | 转录依然是粉丝重新录入；英/中有无漏行、误植、字幕版次待直接对照原图 |
+| O′：正式回顾图卡的第三方文字转录 | [Fandom 对《Saga Composed》的英版逐图归档](https://honkai-star-rail.fandom.com/wiki/HoYoLAB/Articles/Saga_Composed%3A_%22As_Tomorrow_Became_Yesterday%22) | 官方发布图卡的**可定位译文整理**，可用来查谁被官方指认为某动作的执行者 | 转录依然是粉丝重新录入；英/中有无漏行、误植、字幕版次待直接对照原图 |
 | G2：在游戏内部出现的文本的社区转录 | [博识尊星神资料](https://wiki.biligame.com/sr/星神)（含 3.7 完成后解锁内容）；[2.6《神所期待的》](https://wiki.biligame.com/sr/神所期待的)；[大黑塔早期研究记录](https://wiki.biligame.com/sr/大黑塔)；[真理医生资料](https://wiki.biligame.com/sr/真理医生/资料) | 可核查**哪种说法被安放在某种角色/系统文本**；以其语境作证据 | 社区转载不能记为本人新录客户端 G0，模拟/角色发言不能自动代表客观历史 |
 | G2：任务剧情 | [3.5 任务](https://wiki.biligame.com/sr/囚人啊，踏过日影见沧溟)、[3.7 任务](https://wiki.biligame.com/sr/纸页啊，镌留记忆的涟漪) | 3.5 赞达尔有利害的指控、3.7 博识尊经黑塔转译发问及分支结构 | 双方真实意图/神格内心均不能只用字面语气推断 |
 | G1-candidate：公共游戏数据提取工具 | [DimbreathBot/TurnBasedGameData](https://github.com/DimbreathBot/TurnBasedGameData)、[M1k0t0/StarRail_Dialogue_Browser](https://github.com/M1k0t0/StarRail_Dialogue_Browser) | 已核到存在 CHS/EN 文本映射、Story/Mission 分级资源，及读取任务、说话者、分支的开源工具 | **本轮没有取出与3.5/3.7特定台词匹配的完整 hash-ID+Story/Mission 节点对：G1=0**；仅发现可用工具不叫验证成功 |
