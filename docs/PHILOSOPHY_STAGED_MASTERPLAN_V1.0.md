@@ -92,8 +92,8 @@ A–D **并行保留**，但设置**工作中数量限制：每阶段1个主要�
 本修订不替代v1.0，只更新下一步优先级与方法，避免把单一作品无限扩张。
 
 ### S1新增的已知问题
-- **对话选项审计**：新增[PA-01/02/03玩家主体性报告v1.3](../research/deep-dives/HSR_PLAYER_AGENCY_ASSENT_ONLY_DIALOGUE_AUDIT_V1.3.md)。下一步要通过同版G0实测区分表达型、角色解释型、关系/状态型和因果/路线型选择；社区转录显示肯定式选项，不等于已证明隐藏状态完全相同。
-- **反对者因果审计**：见[白厄反对者v1.2](../research/deep-dives/HSR_PHAINON_OPPOSITION_CAUSALITY_OPTIMIZATION_V1.2.md)。必须区分反对发言、行动、局部结果、主线策略变化和最终叙事承认；不能以跨轮回的后续帮助抵销早轮拒绝。
+- **对话选项审计**：新增[PA-01/02/03玩家主体性报告v1.3](https://github.com/Urizums/Philosophy-and-Storytelling/blob/research/nous-genius-evidence-v0-2/research/deep-dives/HSR_PLAYER_AGENCY_ASSENT_ONLY_DIALOGUE_AUDIT_V1.3.md)。下一步要通过同版G0实测区分表达型、角色解释型、关系/状态型和因果/路线型选择；社区转录显示肯定式选项，不等于已证明隐藏状态完全相同。
+- **反对者因果审计**：见[白厄反对者v1.2](https://github.com/Urizums/Philosophy-and-Storytelling/blob/research/nous-genius-evidence-v0-2/research/deep-dives/HSR_PHAINON_OPPOSITION_CAUSALITY_OPTIMIZATION_V1.2.md)。必须区分反对发言、行动、局部结果、主线策略变化和最终叙事承认；不能以跨轮回的后续帮助抵销早轮拒绝。
 - **版本溯源**：3.4剧情页是非官方、2026年更新的社区转录；官方补丁提到其他任务语音调整，并不能证明这几组台词改过。没有对应原版证据不得升级来源等级。
 
 ### D工区已实作而非仅排期
