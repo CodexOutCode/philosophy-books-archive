@@ -98,3 +98,11 @@
 - [场景论证增量审计 AD-01—16](methods/HSR_AMPHOREUS_NOUS_ARGUMENT_DELTA_V0.2.md)：引文关键词、说话者、反例、撤回条件与尚缺实机取证。
 - **重要发现**：螺丝咕姆解释博识尊沉默为将责任交还银河，但那不是博识尊自述；吕枯耳戈斯回忆赞达尔曾因良知放弃危险实验，而螺丝咕姆明确拒绝其未来毁灭「智识」的请求，不得写成已接受。
 - **证据严限**：本轮 G2 社区逐句转录与 P2 官方版本锚点有实质文本增量，但同源转载不算独立游戏原文，G0=0、G1=0、中英对照=0；仍处 [Draft PR #23](https://github.com/Urizums/Philosophy-and-Storytelling/pull/23)，[Issue #33](https://github.com/Urizums/Philosophy-and-Storytelling/issues/33)继续开放。
+
+
+## 第九阶段：博识尊长期人格与德谬歌选择 v0.5（2026-10-21）
+
+- **[跨版本深描：提问型星神与德谬歌的自主性](deep-dives/HSR_NOUS_AMPHOREUS_QUESTIONING_AUTHORITY_AND_DEMIURGE_V0.5.md)**：重新核对2024《不可知域》、旧模拟宇宙中阿哈假冒神谕、真理医生对天才认证的批评；以2025-11-12官方《史诗成篇》复盘修订黑塔/博识尊的行动归责；严肃分析德谬歌记忆成长与受强制条件塑造的牺牲选择。
+- **[13项官方/剧情锚点、来源依赖与游戏数据提取复核](methods/HSR_NOUS_OFFICIAL_QUEST_ANCHORS_V0.3.md)**：区分制作方原始回顾图、第三方图文转录、3.7任务文本、实机画面，明确确认了原始游戏数据提取工具与其 commit，但**尚未取得3.7指定台词 hash/任务脚本匹配，G1=0，G0=0**。
+- 核心改进：**博识尊的“只发问”不是3.7突然觉醒的温情人格**；官方复盘表明主要改写者为黑塔；“第四时刻可能涉及列神之战”不等于“第四种终末已实证”。要以真理医生反例防止神的“天才认定”被写成知识真理的唯一来源。
+- 关联 [PR #23](https://github.com/Urizums/Philosophy-and-Storytelling/pull/23) 仍为 Draft、[Issue #33](https://github.com/Urizums/Philosophy-and-Storytelling/issues/33) 一手录像/原始脚本待完成。
