@@ -16,7 +16,7 @@
 | **A 解释学/史学** | 不可靠翻译如何从私人猜测变成公共历史？ | [Heaven's Vault 官方 Press Kit](https://www.inklestudios.com/press/heavensvault/)、[Pentiment 官网](https://pentiment.obsidian.net/)、[SEP Hermeneutics](https://plato.stanford.edu/entries/hermeneutics/) | “所有历史都只是个人解释” | 有至少一对同起点假设与可观察叙事后果 |
 | **B 劳动/照护/身体** | 拒绝权在资源短缺下是否具有可行性？ | [Citizen Sleeper 官方介绍](https://www.playstation.com/en-us/games/citizen-sleeper/)、[SEP Feminist Bioethics](https://plato.stanford.edu/entries/feminist-bioethics/) | “资源少=绝对没有自主” | 某三周期的实测行动/资源轨迹与反例 |
 | **C 人格/意识哲学** | 没有恒常自我和没有道德地位是否可分？ | [SEP Personhood in Classical Indian Philosophy](https://plato.stanford.edu/entries/personhood-india/)、[SEP Ethics of AI](https://plato.stanford.edu/entries/ethics-ai/) | 以现实AI系统直接代替虚构有感受者 | 两派原典争论 + 一段游戏具体叙事证据 |
-| **D 非洲思想史/口述哲学** | 哲学的论证能否跨媒介而保留作者的主体性？ | [SEP African Sage Philosophy](https://plato.stanford.edu/entries/african-sage/)、Oruka 1990待借阅 | “非洲集体思想从来一致” | 验证 Oruka 源书中两位具体贤者与编辑对话结构 |
+| **D 非洲思想史/口述哲学** | 谁的口述论证被承认为哲学，翻译/访谈如何塑造“哲学家”身份？ | [SEP African Sage Philosophy](https://plato.stanford.edu/entries/african-sage/)、[Flikschuh 2024](https://doi.org/10.1017/asr.2024.65)、[Tartaglia 2024](https://onlinelibrary.wiley.com/doi/full/10.1111/meta.12678)、[Wai 2025](https://journals.codesria.org/index.php/codesriabulletin/article/view/6024)；Oruka 1990 仅确认书目/借阅路径 | “口述天然真实”/“书面才算哲学”/“非洲思想一致” | 取得源书后对照第111、141页与SEP节选，记录提问、语言、翻译、编辑及替代解释 |
 | **E 视觉艺术/媒介物质性** | 《Pentiment》的手抄本、印刷与字体是否改变玩家判断证言的可靠性？ | [Obsidian Pentiment 制作方介绍](https://www.obsidian.net/news/obsidian/obsidian-entertainment-announces-pentiment) | “风格像古书=它的哲学就是传统主义” | 一组同场可观察的艺术手法与证言权威效应 |
 | **F 科学技术/模型伦理** | 数据提取结构、模拟与实际剧情的差距如何影响我们推断“一个AI/神知道什么”？ | [SEP Philosophy of Technology](https://plato.stanford.edu/entries/technology/)、[PR #23](../../pull/23) | “代码有一个变量=角色有心理体验” | 至少一份固定脚本+同版实际音声/字幕反证 |
 | **G 帝国/殖民/档案权力** | 谁能保存证词，谁的历史被忽略？ | [SEP Colonialism](https://plato.stanford.edu/entries/colonialism/)、[SEP Philosophy of History](https://plato.stanford.edu/entries/history/) | 仅凭作品有一个帝国就称其为真实世界殖民史模型 | 区分真实档案、游戏史、创作者立场，含受影响者立场 |
@@ -41,7 +41,7 @@
 | A 翻译/历史 | 中（官方设计声明已读，G0=0） | 高 | 中（可设存档对比） | 第一轮玩同铭文A/B、检验后继；勿推定特定谜底 |
 | B 劳动/照护 | 中（官方机制已读，G0=0） | 高 | 中（骰子与行动轨迹可记） | 至少三周期同条件观测 |
 | C 自我/人格 | 中（SEP概述已读，原典缺） | 高 | 中（学派原文可对读） | 先写两派原典差异，不先挑虚构角色 |
-| D Oruka/非洲哲学 | 中（SEP学术综述，源书缺） | 高 | 中（原访谈可核） | 确认源书具体对话，避免“Oruka代表非洲” |
+| D Oruka/非洲哲学 | 中（SEP + 2024/2025 争论来源；原书未读） | 高 | 高（原书页码可定位，仍需合法取得与上下文核对） | 对照 Akoko/Chaungo 原访谈与 SEP，审查 Hountondji 的版本演变及反方 |
 | E 艺术形式 | 低至中（制作介绍） | 高 | 中 | 选定字体/图像/证言的一组实机可观测材料 |
 | F–I | 低/不均 | 中至高 | 待评估 | 保持Scout观察哨，不立刻扩张 PR |
 
@@ -72,3 +72,12 @@
 - 原典、实测及道德史料仍由具体 Issues 维护：#6、#10、#11、#24—#33。新探索成果若确有独立材料，再建其自己的 Issue，而不把所有愿望堆进一个无限清单。
 
 **本方法的底线**：研究需要打开新的世界，但成果越大，越应该知道哪些东西我们仍然不知道。
+
+
+### 2026-10-22 研究雷达更新｜口述思想与概念翻译
+
+新报告：[Oruka、Hountondji 与知识翻译的权力](../philosophers/ORUKA_HOUNTONDJI_TRANSLATION_AND_AUTHORITY_V0.2.md)，新台账：[10项论断的证据与撤回条件](ORUKA_HOUNTONDJI_TRANSLATION_CLAIM_LEDGER_V0.1.json)。
+
+本轮新材料不是“口述也能算哲学”的重复宣言，而是新增了三种互相竞争的解释：Hountondji 后期修正的对话普遍性；Tartaglia 对 ethnophilosophy 的宽定义和普遍主义辩护；Wai 对概念翻译与制度权力的批判。三者都不是共识，也不能互相代替。
+
+**门槛更新：** Oruka 1990 书目与借阅路径已定位，但原书全文尚未取得/阅读。当前不得把 SEP 引述称作本项目的原书核验。优先核对 pp.111/141 及其上下文；若不能取得原书，暂停对具体访谈作更强解释。
