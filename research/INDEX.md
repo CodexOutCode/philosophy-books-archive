@@ -210,3 +210,5 @@
 
 - [《快乐的科学》§341不是“循环梗”：原典语境、生命审查与白厄的目标型轮回 v0.1](deep-dives/HSR_NIETZSCHE_GS341_EXAMEN_AND_PHAINON_REPETITION_V0.1.md)：新核读德文§341与Kaufmann英译，并把§276、§278、§340–342连成一条论证线；对读SEP 2025、Higgins 2025的Examen解释与Loeb 2026的宇宙论解释摘要，进一步区分白厄的目标型循环与尼采的完全同一重演。
 - **原典核读更新：** [尼采：永恒轮回是宇宙命题还是生存测试？](philosophers/NIETZSCHE_RECURRENCE.md)现已加入§341语境、学术争论与游戏比较。当前仍未完成完整德文批判版校勘，也未取得白厄/3.7的G0/G1游戏材料。
+
+- [《论救赎》与《幻影与谜》：意志能否“向后意愿”，白厄能否让损失获得意义？ v0.1](deep-dives/HSR_NIETZSCHE_REDEMPTION_VISION_RIDDLE_AND_PHAINON_V0.1.md)：将“意志不能向后意愿”、怨恨/报复与永恒轮回并读；纳入2026年Chen关于瞬间/永恒双重读法的论文，并对主角赋予过去意义、他人主体性与残障隐喻提出双向批判。
