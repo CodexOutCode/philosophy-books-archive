@@ -1,0 +1,222 @@
+{
+  "schema": "hsr_affirmation_agency_crosswalk_v0.1",
+  "audit_date": "2026-10-22",
+  "purpose": "Crosswalk existing G2 scene ledgers against three separate narrative outcomes: result success, psychological transformation, and life affirmation. Prevents the inference that successful strategy equals ethical or existential transformation.",
+  "evidence_scope": {
+    "game_version": "HSR 3.4 and 3.7 plot transcripts",
+    "evidence_level": "G2 community-maintained wiki transcripts, with live page re-check in this pass",
+    "not_verified": [
+      "G0 original-client audiovisual capture",
+      "G1 first-release script/dialogue hashes",
+      "all available branches and counterfactual routes",
+      "full production intent"
+    ],
+    "source_independence_note": "The scene ledger and live wiki page may derive from the same community transcript; they are not independent corroborating sources."
+  },
+  "dimensions": {
+    "outcome_success": "Did the action achieve its immediate/local goal? This is not a moral verdict.",
+    "psychological_transformation": "Is a change in the character's stated reasons, interpretation, or relation to loss observable? Dialogue is evidence of expression, not proof of complete inner change.",
+    "life_affirmation": "Is there evidence of affirming the life/whole situation including unwanted parts, rather than merely optimizing toward a preferred ending? Do not infer from sacrifice or success alone.",
+    "agency_crosscheck": "Separate voice, initiated action, independent reasons, feasible refusal, and actual causal effect."
+  },
+  "sources": [
+    {
+      "id": "P-G2-34",
+      "url": "https://wiki.biligame.com/sr/index.php?title=英雄啊，点燃那最初的骄阳&oldid=77796",
+      "role": "3.4 cycle and experiment-log transcript; stable revision cited in prior ledger",
+      "level": "G2"
+    },
+    {
+      "id": "P-G2-37",
+      "url": "https://wiki.biligame.com/sr/英雄啊，归以凡身向侵晨",
+      "role": "3.7 later experiment records and reactions",
+      "level": "G2"
+    },
+    {
+      "id": "D-G2-37",
+      "url": "https://wiki.biligame.com/sr/魔女的孤诣课题",
+      "role": "3.7 Demiurge/Cyrene memory, story-writing, naming and action scenes",
+      "level": "G2"
+    },
+    {
+      "id": "NI-G3",
+      "url": "https://www.gutenberg.org/files/1998/1998-h/1998-h.htm",
+      "role": "Thomas Common historical English translation of Thus Spake Zarathustra, used as an interpretive lens only",
+      "level": "P1 translation"
+    }
+  ],
+  "crosswalk": [
+    {
+      "id": "EXP-3",
+      "actor": "Phainon / Khaslana",
+      "observation": "Log says he increases the decision weight for avoiding past companions' deaths; the experiment has no substantive effect.",
+      "outcome_success": "No local outcome change reported.",
+      "psychological_transformation": "A change in stated/recorded priority is visible; inner motivation and persistence are not fully established.",
+      "life_affirmation": "Not evidenced. Trying to protect companions is not equivalent to affirming all aspects of existence.",
+      "agency": "Goal-level adjustment is recorded; no result.",
+      "status": "G2 observation; interpretation provisional",
+      "counterevidence_needed": "G0/G1 evidence of log context, what the parameter means, and how the character understood it."
+    },
+    {
+      "id": "EXP-15",
+      "actor": "Phainon / Khaslana",
+      "observation": "He tries to decompile the Black Tide and escalate privileges to authorize intervention for selected targets.",
+      "outcome_success": "The wider experiment continues to reset; the attempt does not establish a successful long-term escape.",
+      "psychological_transformation": "Strategic adaptation is visible, but no complete ethical or existential transformation follows from the technical attempt.",
+      "life_affirmation": "Not evidenced.",
+      "agency": "Initiated countermeasure; local/long-term efficacy unconfirmed.",
+      "status": "G2 observation; interpretation provisional",
+      "counterevidence_needed": "Original route and execution details showing whether the attempt changes later strategy or options."
+    },
+    {
+      "id": "EXP-42-134",
+      "actor": "Phainon / experiment administrator",
+      "observation": "The log reports declining avoidance-of-sacrifice weight, repeated failed attacks, risk of mental-function damage, and an administrator's decision not to intervene and later suppress warnings.",
+      "outcome_success": "The repeated core attack fails; the experiment continues.",
+      "psychological_transformation": "The logs support deterioration/parameter drift as represented in the fiction, not a simple claim that all compassion disappears.",
+      "life_affirmation": "Not evidenced; the logs cannot establish philosophical affirmation.",
+      "agency": "Phainon keeps attempting interventions; the administrator's knowing non-intervention is a separate responsibility node.",
+      "status": "G2 observation; causal interpretation bounded",
+      "counterevidence_needed": "G0/G1 source, parameter definitions, and full administrator context. Do not equate 0.00018 with moral score or probability."
+    },
+    {
+      "id": "P-134",
+      "actor": "Phainon / Natchasha",
+      "observation": "Natchasha learns the truth and agrees to cooperate, entrusting the Reason Flame to Phainon; he continues through a cycle marked by repeated loss.",
+      "outcome_success": "Local acquisition/cooperation succeeds.",
+      "psychological_transformation": "Grief and loss are narrated; a lasting change in his relation to loss is not established by this scene alone.",
+      "life_affirmation": "Not evidenced.",
+      "agency": "Natchasha's agreement is a meaningful local choice; long-term consequences and informed-consent context need the full scene.",
+      "status": "G2 observation",
+      "counterevidence_needed": "Full scene and subsequent accountability for costs."
+    },
+    {
+      "id": "P-108642",
+      "actor": "Phainon / Mydei",
+      "observation": "Mydei fights; Phainon says he must remember compassion and that he once was human.",
+      "outcome_success": "The confrontation ends in loss while Phainon continues the mission.",
+      "psychological_transformation": "A self-reminder of compassion is explicit; whether it changes action or strategy is not shown here.",
+      "life_affirmation": "Not evidenced; a compassionate utterance alone is insufficient.",
+      "agency": "Mydei's opposition is active, not merely verbal.",
+      "status": "G2 observation",
+      "counterevidence_needed": "Subsequent actions showing whether the reminder changes decisions."
+    },
+    {
+      "id": "P-2003432",
+      "actor": "Phainon / Castorice",
+      "observation": "Castorice refuses the Fire Seed, argues that even gods cannot decide life and death alone, fights, and loses; Phainon obtains the seed.",
+      "outcome_success": "Phainon's local acquisition succeeds; Castorice's refusal does not prevent it.",
+      "psychological_transformation": "No confirmed revision of Phainon's long-run strategy is recorded.",
+      "life_affirmation": "Not evidenced.",
+      "agency": "Castorice has an independent articulated reason and active resistance; the refusal has local causal significance but no confirmed strategic effect.",
+      "status": "G2 observation",
+      "counterevidence_needed": "Full scene plus later narrative response to Castorice's reason and cost."
+    },
+    {
+      "id": "P-4000001",
+      "actor": "Inner Hero / Phainon",
+      "observation": "The Inner Hero raises the risk that a successor may refuse; no viable alternative plan is confirmed in the ledger.",
+      "outcome_success": "The objection identifies an unresolved risk.",
+      "psychological_transformation": "No subsequent change in reasons or plan is confirmed here.",
+      "life_affirmation": "Not evidenced.",
+      "agency": "A distinct dissenting reason is voiced; causal effect on the overall plan is unresolved.",
+      "status": "G2 observation",
+      "counterevidence_needed": "Full context and later scenes proving the objection changes or fails to change the plan."
+    },
+    {
+      "id": "P-7753021-and-P-10348765",
+      "actor": "Cipher / Castorice in different cycles",
+      "observation": "Different-cycle characters help Phainon advance or fight a pursuer.",
+      "outcome_success": "Local help is effective in those represented cycles.",
+      "psychological_transformation": "Cannot establish a single continuous character's transformation across different cycles without identity/continuity evidence.",
+      "life_affirmation": "Not evidenced.",
+      "agency": "These are meaningful local actions but cannot cancel or retroactively withdraw dissent in another cycle.",
+      "status": "G2 observation; cross-cycle inference restricted",
+      "counterevidence_needed": "Textual evidence of identity continuity and explicit relation between cycles."
+    },
+    {
+      "id": "DM-01",
+      "actor": "Memory seed / young shoot",
+      "observation": "The seed responds around formatting, reassures Cyrene and records memories; a system error is present.",
+      "outcome_success": "Some recording/response is depicted; extent of successful resistance is uncertain.",
+      "psychological_transformation": "Growth is narratively suggested, but a system error does not prove volitional rebellion.",
+      "life_affirmation": "Not evidenced.",
+      "agency": "Speech/action is attributed to the seed in G2 text; independent override is unverified.",
+      "status": "G2 observation",
+      "counterevidence_needed": "G0 audiovisual context and G1 execution/branch data."
+    },
+    {
+      "id": "DM-02",
+      "actor": "Memory young shoot",
+      "observation": "The young shoot reasons from the next blank to preserving Cyrene's memories; a player-facing save interface also appears.",
+      "outcome_success": "The memory-preservation intention is expressed; interface mechanics must not be misattributed to the NPC.",
+      "psychological_transformation": "A new inference and goal are expressed.",
+      "life_affirmation": "Not evidenced.",
+      "agency": "Goal-level reasoning is visible; player UI is not proof of an independent NPC button press.",
+      "status": "G2 observation",
+      "counterevidence_needed": "G0 UI/voice and state flags."
+    },
+    {
+      "id": "DM-03",
+      "actor": "Memory flower / Cyrene",
+      "observation": "The flower authors a crystal-flower story and invites co-writing; Cyrene challenges its claim that love makes the pair inseparable and revises the ending.",
+      "outcome_success": "A shared story is produced, but the meaning remains contested.",
+      "psychological_transformation": "Expressive development and willingness to learn are visible; full independent value formation is not established.",
+      "life_affirmation": "The story introduces imperfection and openness, but does not prove unconditional affirmation.",
+      "agency": "Strongest G2 evidence of expressive authorship and dialogic correction; teacher influence remains substantial.",
+      "status": "G2-supported interpretation",
+      "counterevidence_needed": "G0 timing and dialogue plus any alternate response routes or explicit independent reasons."
+    },
+    {
+      "id": "DM-04",
+      "actor": "System record / Cyrene / memory flower",
+      "observation": "System records distinguish intelligence-pattern recognition from consciousness/feeling; Cyrene and the flower respond from limited perspectives.",
+      "outcome_success": "No separate narrative objective is settled.",
+      "psychological_transformation": "The scene raises a question rather than proving the answer.",
+      "life_affirmation": "Not evidenced.",
+      "agency": "In-world system assertions are not automatically authorial proof of consciousness or its absence; fictional AI status cannot establish real-world AI sentience.",
+      "status": "Interpretive question",
+      "counterevidence_needed": "Full context, speaker attribution and production-level evidence if claiming authorial doctrine."
+    },
+    {
+      "id": "DM-05",
+      "actor": "Earlier Cyrene / successor Cyrene",
+      "observation": "Poetry, book and name are passed forward; successor requests to be called Cyrene and says the name includes her and the others.",
+      "outcome_success": "The requested name is acknowledged in the depicted interaction.",
+      "psychological_transformation": "Self-naming and negotiation of inherited identity are explicit.",
+      "life_affirmation": "Not evidenced.",
+      "agency": "A stated preference is clear; this alone does not settle numerical identity or full autonomy from inherited values.",
+      "status": "G2 observation",
+      "counterevidence_needed": "Further scenes where successor revises inherited values or refuses an expected role."
+    },
+    {
+      "id": "DM-06",
+      "actor": "Successor Cyrene",
+      "observation": "She says she wants to participate rather than remain a silent spectator; other characters describe her strategic importance.",
+      "outcome_success": "Intent is stated; subsequent independent causal effect is not yet traced in the ledger.",
+      "psychological_transformation": "A shift from observer toward participant is expressed.",
+      "life_affirmation": "Not evidenced.",
+      "agency": "Goal/voice agency is supported; causal efficacy in the final confrontation remains open.",
+      "status": "G2 observation",
+      "counterevidence_needed": "Trace specific later interventions and their causal consequences."
+    },
+    {
+      "id": "DM-07",
+      "actor": "Cyrene",
+      "observation": "She asks what happens if the anchoring fails, then places the ceremonial sword and loses consciousness/memory.",
+      "outcome_success": "The ritual/action is completed in the transcript, with severe personal cost.",
+      "psychological_transformation": "Commitment is observable; a fully informed and uncoerced choice is not established.",
+      "life_affirmation": "Not evidenced; sacrifice alone cannot prove affirmation.",
+      "agency": "She asks about consequences and acts, but feasible alternatives, coercion and control of harm remain unresolved.",
+      "status": "G2 observation; moral voluntariness unverified",
+      "counterevidence_needed": "G0 audiovisual evidence, complete risk/alternative set, timing, and evidence of refusal/third options."
+    }
+  ],
+  "synthesis": {
+    "phainon": "Evidence supports both genuine protective attempts and active opposition to his plan, while repeated failure and administrator non-intervention shape the causal chain. It is too strong to reduce him to a cold optimizer; it is also too strong to infer full psychological transformation or life affirmation from his words or success.",
+    "demiurge_cyrene": "Expressive and goal-level agency have concrete G2 support (memory preservation, story authorship/co-writing, self-naming, asking consequences and acting). Independent value formation, feasible refusal, voluntariness, and final causal efficacy remain unverified.",
+    "nietzsche_comparison": "Use The Convalescent and The Seven Seals as questions about the relation between strategy, aversion, and affirmation—not as a claim that a fictional loop equals Nietzsche's eternal recurrence. A reset-to-change-the-ending structure is not automatically the same as willing every detail of the same life to recur.",
+    "strongest_counterevidence_rule": "If G0/G1 shows Cyrene could refuse with a viable alternative and her independent reasons alter the final plan, narrow any tool-use/coercion critique. If G0/G1 confirms a specific Phainon decision changes after dissent, revise the claim that dissent lacks strategic effect.",
+    "next_bottleneck": "Obtain G0 audiovisual recordings and G1 first-release script/dialogue hashes; otherwise keep conclusions at G2 and do not repeat general theory."
+  }
+}
