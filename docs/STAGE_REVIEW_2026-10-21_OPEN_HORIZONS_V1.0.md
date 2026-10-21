@@ -223,3 +223,15 @@ B站来源已从系列索引推进到独立BV号：“昔涟的爱是欺骗”BV
 本阶段新增的核心限制：不能从“选择有极高代价”直接推出操纵，也不能从“角色说愿意并执行”推出充分知情同意；必须检查风险披露、可行替代、信息控制、拒绝成本和谁有义务探索方案。人格方面，数值同一性、心理连续、叙事身份与规范继承必须分开。
 
 **状态：** G2剧情转录与公开学术综述支持提出这些问题；原版G0=0、脚本G1=0、完整视频论证=0。下一阶段优先补原始证据，不再重复写抽象同义稿。
+
+
+## 第二十三阶段｜白厄/尼采接受史与3.7叙事兑现审计（2026-10-22）
+
+新增[白厄与尼采：从“超人/永劫轮回”标签到叙事兑现审计](https://github.com/Urizums/Philosophy-and-Storytelling/blob/research/nous-genius-evidence-v0-2/research/deep-dives/HSR_PHAINON_NIETZSCHE_RECEPTION_AND_NARRATIVE_EXECUTION_V0.1.md)及[跨社区接受史台账](https://github.com/Urizums/Philosophy-and-Storytelling/blob/research/nous-genius-evidence-v0-2/research/methods/HSR_PHAINON_NIETZSCHE_RECEPTION_LEDGER_V0.1.json)。
+
+新增材料：
+- B站2025-07-02“超人白厄/永劫轮回”解读，页面简介自称个人观点并列出尼采、雅斯贝尔斯、加缪等参考。只核到页面元数据/简介，尚未核读完整视频。
+- 2026年6月Loeb发表于Nietzsche-Studien的新论文摘要，挑战将永恒轮回弱化为纯心理思想实验的读法，要求保留宇宙论解释的认真可能。
+- Reddit 3.7长评：分别核读节奏/重复对白批评、写作与营销之争（同时肯定部分内容）、白厄粉丝社区对其因果中心性的辩护。均为个体接受史，不代表社区投票。
+
+**结论修订：** 白厄“尼采超人”是可定位的玩家解释，不是已证实官方意图；循环形式相似不等于哲学命题相同；角色因果重要性、人物发展、节奏与哲学准确度必须分开评估。制作组临时改稿/营销干预传闻没有一手证据，不作为事实。
