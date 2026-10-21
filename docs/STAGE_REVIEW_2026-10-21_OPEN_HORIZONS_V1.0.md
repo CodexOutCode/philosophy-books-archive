@@ -322,3 +322,19 @@ B站来源已从系列索引推进到独立BV号：“昔涟的爱是欺骗”BV
 
 ### 当前阻塞与下一步
 Open Library / WorldCat 已确认 Oruka 1990 年《Sage Philosophy》的书目及馆藏/借阅路径，但本轮没有访问到全文。Issue #36 继续开放；优先核对第111、141页原访谈及上下文，然后对照 Hountondji 不同版本和 Irikefe 全文。若原始材料仍不可得，不把当前二手解释升级成原典结论，也不通过重复综述伪造进度。
+
+
+## 第二十九阶段｜转录不是中性容器：Hountondji、Oruka与哲学方法（2026-10-22）
+
+新增[研究报告](../research/philosophers/ORUKA_HOUNTONDJI_TRANSCRIPTION_HINGE_AND_METHOD_CRITIQUE_V0.1.md)与[10项论断证据台账](../research/methods/ORUKA_HOUNTONDJI_TRANSCRIPTION_CLAIM_LEDGER_V0.1.json)。
+
+### 本轮真正的新证据
+- 直接核读 Hountondji《African Philosophy: Myth and Reality》1996 年第二版序言及第四章的相关论证，而非只靠 2024 年学术回顾重建其立场。
+- 修正上一阶段概括：Hountondji 仍坚持早期批评的核心；但他明确承认口头哲学表达并未被排除，也不认为口述文学本身低劣。他的关键主张是，转录与档案对于形成可累积、可跨代回应的批判性理论传统至关重要。
+- Hountondji 在序言中直接把系统转录与 Oruka 后来所称的哲学贤者研究联系起来。二者因此存在方法交集；分歧重点是个体表达、档案与公共理论传统的关系。
+- 以 IEP 和 Gail Presbey 的讨论检验 Oruka 方法：被归类为“民间贤者”的部分人物也会批判社群规范；采访者选人、提问、翻译和编辑仍影响材料；女性、青年、城市思想者与法律/政策语境中的异议需要独立审计。
+
+### 当前限制与下一步
+- Oruka 1990 原书第107–116页（Chaungo）与第135–148页（Akoko）完整访谈尚未取得可合法访问的全文，故不宣称直接核验其具体话语。
+- Hountondji 数字文本的版次与页码已通过 Indiana University Press 和 Wellcome/ACLS 目录交叉核对；正式出版前仍需使用授权/馆藏版复核 OCR 敏感措辞。
+- Issue #36 继续开放；优先取得 Oruka 访谈、比较 Hountondji 的 2002 年文本，并核对 S. M. Otieno 葬礼争议的庭审材料与竞争性习惯法来源。
