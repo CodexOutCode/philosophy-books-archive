@@ -1,6 +1,6 @@
 # 哲学×游戏×文案批评｜可执行阶段总计划 v1.0
 
-**制定日期：2026-10-21｜适用范围：Philosophy-and-Storytelling 全仓。** 本文件在 [Draft PR #34](../../pull/34)；它**不是**替代已存在的 #18/#23/#27/#32，也不自动完成它们的原始证据验收。新发现要敢于欣赏也敢于批判；**只以论点、事实和艺术效果评议作品，不推断创作者未披露的心理动机**。
+**制定日期：2026-10-21｜适用范围：Philosophy-and-Storytelling 全仓。** 本文件在 [Draft PR #34](https://github.com/Urizums/Philosophy-and-Storytelling/pull/34)；它**不是**替代已存在的 #18/#23/#27/#32，也不自动完成它们的原始证据验收。新发现要敢于欣赏也敢于批判；**只以论点、事实和艺术效果评议作品，不推断创作者未披露的心理动机**。
 
 ## 总目标与五个长期工区
 
@@ -16,7 +16,7 @@ A–D **并行保留**，但设置**工作中数量限制：每阶段1个主要�
 
 ### 阶段 S0｜审计存量与消除“先验接受”
 
-**目标**：确定研究过什么、仅说过什么、哪里判断过强。当前 PR #13 已合并；#18、#23、#27、#32 仍Draft；[#34](../../pull/34)是新视野/阶段总结草稿。
+**目标**：确定研究过什么、仅说过什么、哪里判断过强。当前 PR #13 已合并；#18、#23、#27、#32 仍Draft；[#34](https://github.com/Urizums/Philosophy-and-Storytelling/pull/34)是新视野/阶段总结草稿。
 
 **交付与动作**
 1. 建[跨分支研究状态与论断台账](../research/methods/CROSS_BRANCH_CLAIM_GATE_V0.1.md)：每条标注分支、源层级、已取得资料、撤回条件。
@@ -45,9 +45,9 @@ A–D **并行保留**，但设置**工作中数量限制：每阶段1个主要�
 
 ### 阶段 S2｜跨样本挑战、脱离熟悉解释模式
 
-**副线1：历史认识论与翻译**。[Heaven's Vault×Pentiment笔记](../research/deep-dives/TRANSLATION_ARCHIVES_HEAVENS_VAULT_PENTIMENT_V0.1.md)：译文正确性、错误证言与制度性记忆；必须真实双路线实测后才能说某结局如何变化。[#35](../../issues/35)。
+**副线1：历史认识论与翻译**。[Heaven's Vault×Pentiment笔记](../research/deep-dives/TRANSLATION_ARCHIVES_HEAVENS_VAULT_PENTIMENT_V0.1.md)：译文正确性、错误证言与制度性记忆；必须真实双路线实测后才能说某结局如何变化。[#35](https://github.com/Urizums/Philosophy-and-Storytelling/issues/35)。
 **副线2：脆弱劳动与照护**。[Citizen Sleeper笔记](../research/deep-dives/CITIZEN_SLEEPER_PRECARITY_PERSONHOOD_CARE_V0.1.md)：身体、劳动、资源和选择的关系；拒绝权不能只看UI，须看拒绝后的存续条件。
-**思想文化平衡**：[#27](../../pull/27)庄子/薇依/波伏娃、[#32](../../pull/32)阿伦特/尼采/福柯；新增 Oruka／印度人格论争原典任务 [#36](../../issues/36)。作品不必都为西方哲学作注释。
+**思想文化平衡**：[#27](https://github.com/Urizums/Philosophy-and-Storytelling/pull/27)庄子/薇依/波伏娃、[#32](https://github.com/Urizums/Philosophy-and-Storytelling/pull/32)阿伦特/尼采/福柯；新增 Oruka／印度人格论争原典任务 [#36](https://github.com/Urizums/Philosophy-and-Storytelling/issues/36)。作品不必都为西方哲学作注释。
 
 **退出门槛**：两条副线分别至少一个新实际文本/场景来源、一个可能使旧框架失败的反例；文化比较至少报告**同一传统内真实分歧**，禁止“东西方价值观对打”的纸板式比较。若拿不到 G0 则列为独立研究设计，绝不声称已实验。
 
@@ -67,8 +67,8 @@ A–D **并行保留**，但设置**工作中数量限制：每阶段1个主要�
 
 ## 责任/优先级与暂停机制
 
-- **P0 首要**：纠正已经有高度具体、容易被反例推翻的旧论断；对白厄“无反方”与“尼采小子”来源问题做证据清洗；对3.7 博识尊 G1局部与首发G0缺口继续跟进 [#33](../../issues/33)。
-- **P1 深描**：白厄 / 德谬歌 / 昔涟，3.4～3.7 的艺术价值和文案逻辑；[制作组审计 #37](../../issues/37)。
+- **P0 首要**：纠正已经有高度具体、容易被反例推翻的旧论断；对白厄“无反方”与“尼采小子”来源问题做证据清洗；对3.7 博识尊 G1局部与首发G0缺口继续跟进 [#33](https://github.com/Urizums/Philosophy-and-Storytelling/issues/33)。
+- **P1 深描**：白厄 / 德谬歌 / 昔涟，3.4～3.7 的艺术价值和文案逻辑；[制作组审计 #37](https://github.com/Urizums/Philosophy-and-Storytelling/issues/37)。
 - **P2 实证**：原版重放、源文字双语、制作方原始完整访谈、哲学家主要原著。
 - **P3 观察**：更多游戏、更多流行评论。每观察主题连续2次只增加同义概念、没新源或反例，则**冻结**，直至有可定位新证据。
 
