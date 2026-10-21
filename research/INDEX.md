@@ -130,3 +130,11 @@
 - [批判论文 v0.6：选择界面不是角色的自主同意](deep-dives/HSR_NOUS_AMPHOREUS_COERCED_CHOICE_AND_MODEL_LIMITS_V0.6.md)：拆开 F-ui、F-local、F-state、F-character，讨论博识尊的计算权威、黑塔的改写行动、德谬歌的因果闭环及结构性胁迫。末章已依据新发现的 `DS104370851` 2/5/5/2/2 补证。
 - [只读 JSON 选项图审计工具](../tools/audit_hsr_story_choice_graph.py)：可以对本地提取文件输出节点 ID、选项触发、`IsLoop`、`HideSelected`、播放节点和 sha256（不同于现有的数据库查询工具）。
 - **与第十一阶段衔接**：早期取样时对“未找到博识尊节点”的历史说明已追加补记；现已独立重取 4.0.0 与 4.2.0 的 `DS104370851` 并确认五组 16 个选项、末组两个 `06/07.playable` 过渡再汇合。**G1 仅部分流程成立，原文文本哈希/3.7首发/实际录屏 G0 仍缺。**
+
+
+## 第十三阶段：博识尊神谕通过黑塔接口的代理解释（2026-10-21）
+
+- [v0.8：《谁在替博识尊发声：神谕接口、认知代理与责任归属》](deep-dives/HSR_NOUS_ORACLE_INTERFACE_AND_EPISTEMIC_RESPONSIBILITY_V0.8.md)：新证据是固定 4.0.0 原始提取脚本 `DS104370850/851` **仅初始化 `Herta_00_C00` 资源**，与另一场 `TheHerta_00_C00` 不同；还逐项检查任务 `1043708` 的25条子任务配置，沿“神的计算/黑塔转译/玩家界面/二次诠释/伦理责任”建立六类可撤回归因测试。**这证明演出资产，不证明输出是假神谕，也不证明黑塔与神身份同一。**
+- [目标场景 CHS/EN 本地只读核验工具](../tools/hsr_nous_localized_evidence_probe.py)：要求相同数据快照的 `DS104370851.json`、`TalkSentenceConfig.json` 和 `TextMapCHS/EN`，只显示16个选项的文本与人物姓名哈希、语言映射是否存在、源文件SHA256；可运行合成自测，不代表实机复核。
+- **严格核验现状**：确已从第三方游戏提取数据复取 Q0—Q4 `2/5/5/2/2` G1 局部脚本流程；受读取接口单次大小上限所限，80MB级 `TalkSentenceConfig` **尚未成功取得对应原文/说话者**，G1-content=0、G0=0。不能把方法改进误记为完成一手字幕或神格人格鉴定。
+- 关联 [Draft PR #23](https://github.com/Urizums/Philosophy-and-Storytelling/pull/23) / [Issue #33](https://github.com/Urizums/Philosophy-and-Storytelling/issues/33)。
