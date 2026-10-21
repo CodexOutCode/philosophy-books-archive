@@ -85,7 +85,7 @@ Oruka 记录的贤者有独立判断，甚至批评所在社群的共同体观�
 - **本轮实际读取的学术二手综述**：[Stanford Encyclopedia — African Sage Philosophy](https://plato.stanford.edu/entries/african-sage/)，含源书1990对话部分定位以及 Hountondji 批判。
 - **本轮实际读取的学术二手综述**：[Stanford Encyclopedia — Personhood in Classical Indian Philosophy](https://plato.stanford.edu/entries/personhood-india/)，含奥义书、佛教、Jaina、Cārvāka 不同立场总览。
 - **辅助、不能代替原典**：[Stanford Encyclopedia — African Ethics](https://plato.stanford.edu/archives/Win2023/entries/african-ethics/)。
-- **项目链接**：[Issue #6：非我与记忆](../../issues/6)、[PR #27：庄子/薇依/波伏娃](../../pull/27)、[PR #32：尼采编辑史](../../pull/32)。
+- **项目链接**：[Issue #6：非我与记忆](https://github.com/Urizums/Philosophy-and-Storytelling/issues/6)、[PR #27：庄子/薇依/波伏娃](https://github.com/Urizums/Philosophy-and-Storytelling/pull/27)、[PR #32：尼采编辑史](https://github.com/Urizums/Philosophy-and-Storytelling/pull/32)。
 
 **本轮实质结论**：哲学研究需要追究谁有权被当作独立思想家及哪些原文支持其论证。这不仅拓宽地域，还修正整个仓库之前过于书面原典/欧洲哲学人物的取样策略。**尚未校勘 Oruka 原书和印度古典原典，切不可标为完成。**
 
