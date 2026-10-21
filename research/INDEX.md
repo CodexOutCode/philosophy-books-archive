@@ -122,3 +122,11 @@
 - **[可复核机器记录 JSON](methods/HSR_NOUS_1043708_SCRIPT_PROOF_V0.1.json)**：固定 2026-03-12 数据 4.0.0 与 2026-04-21 数据 4.2.0 的 commit、blob SHA、全部16选项 ID/触发目标；两版16个 `OptionIconType.EnumIndex` 由 11→20，但 TalkSentenceID、目标和后续流程未改变。字段意义仍待解释。
 - **[v0.6 注明证据升级](deep-dives/HSR_NOUS_AMPHOREUS_CHOICES_AND_TRANSLATION_V0.6.md)**：历史审计中 G1=0 是前一轮状态，本轮**只有局部脚本控制流**进入 G1；中英台词 hash / 原版说话者 / 3.7首发版差分 **仍未**取得 G1；实机 G0=0。
 - 该来源为**第三方公开提取数据**，不是官方签名游戏证据或独立实机录像；保留 [Issue #33](https://github.com/Urizums/Philosophy-and-Storytelling/issues/33)，[PR #23](https://github.com/Urizums/Philosophy-and-Storytelling/pull/23) 仍 Draft。
+
+
+## 第十二阶段补充：横向分支取样 × 德谬歌的被迫选择（2026-10-21）
+
+- [局部 G1 结构审计 v0.1：17 个 Story 文件 + 3 个 Discussion 文件](methods/HSR_37_G1_STORY_CHOICE_GRAPH_AUDIT_V0.1.md)：固定 DimbreathBot 资源快照 `74a7b96`，明确普通任务中存在“不同演出再汇合”“立即同触发”“循环选项（IsLoop+HideSelected）”等不同机制；`HeartofDemiurge` 可在 `DS104370301` 的场景资源初始化中精确定位，但**不证明**德谬歌有玩家同等的选择权。
+- [批判论文 v0.6：选择界面不是角色的自主同意](deep-dives/HSR_NOUS_AMPHOREUS_COERCED_CHOICE_AND_MODEL_LIMITS_V0.6.md)：拆开 F-ui、F-local、F-state、F-character，讨论博识尊的计算权威、黑塔的改写行动、德谬歌的因果闭环及结构性胁迫。末章已依据新发现的 `DS104370851` 2/5/5/2/2 补证。
+- [只读 JSON 选项图审计工具](../tools/audit_hsr_story_choice_graph.py)：可以对本地提取文件输出节点 ID、选项触发、`IsLoop`、`HideSelected`、播放节点和 sha256（不同于现有的数据库查询工具）。
+- **与第十一阶段衔接**：早期取样时对“未找到博识尊节点”的历史说明已追加补记；现已独立重取 4.0.0 与 4.2.0 的 `DS104370851` 并确认五组 16 个选项、末组两个 `06/07.playable` 过渡再汇合。**G1 仅部分流程成立，原文文本哈希/3.7首发/实际录屏 G0 仍缺。**
