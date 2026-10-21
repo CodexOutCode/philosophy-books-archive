@@ -1,0 +1,105 @@
+{
+  "schema": "oruka_hountondji_transcription_claim_ledger_v0.1",
+  "date": "2026-10-22",
+  "scope": "Hountondji 1996 second-edition text, Oruka sage-philosophy method, transcription, classification and public debate",
+  "evidence_policy": "Separate authorial primary-text claims from secondary scholarly reconstruction and project inference. Do not claim direct reading of Oruka's pp.107-116 or pp.135-148 without a complete, accessible version.",
+  "claims": [
+    {
+      "id": "TH-01",
+      "claim": "In the 1996 second-edition preface Hountondji states that he continues to defend the essentials of his earlier critique of ethnophilosophy.",
+      "source": "Hountondji, African Philosophy: Myth and Reality, 2nd ed. (1996), Preface to the Second Edition, pp. vii-viii; edition metadata at https://iupress.org/9780253210968/african-philosophy-second-edition/",
+      "source_type": "P1 authorial primary text; publisher metadata cross-check",
+      "status": "supported",
+      "limit": "This is Hountondji's self-description of his position, not proof that every element of his earlier argument is correct.",
+      "falsifier": "Authorized edition text or a more complete context shows the statement is qualified differently."
+    },
+    {
+      "id": "TH-02",
+      "claim": "Hountondji clarifies that his early text-based formulation was a polemical counterassertion, not a complete positive definition, and that oral philosophical literature was not excluded in principle.",
+      "source": "Hountondji 1996, Preface to the Second Edition, pp. viii-x; official edition metadata https://iupress.org/9780253210968/african-philosophy-second-edition/",
+      "source_type": "P1 authorial primary text",
+      "status": "supported",
+      "limit": "This does not mean Hountondji treats all oral traditions or collective beliefs as philosophy.",
+      "falsifier": "Authorized edition or French original contradicts the scope of this clarification."
+    },
+    {
+      "id": "TH-03",
+      "claim": "Hountondji regards transcription/archive as crucial for the development of a durable critical theoretical tradition, while conceding that lack of transcription does not intrinsically devalue an individual philosophical discourse.",
+      "source": "Hountondji 1996, ch. 4, especially pp. 102-107",
+      "source_type": "P1 authorial primary text",
+      "status": "supported_with_tension",
+      "limit": "His argument about media and critique is a philosophical hypothesis; it requires empirical comparison and should not be treated as a universal law.",
+      "falsifier": "Evidence of sustained, intergenerational oral criticism with robust correction and contestation weakens a categorical version of his hypothesis."
+    },
+    {
+      "id": "TH-04",
+      "claim": "Hountondji explicitly refers to Oruka's philosophical sagacity as an example of systematic transcription that can initiate critical discussion.",
+      "source": "Hountondji 1996, Preface to the Second Edition, p. ix; see also IEP https://iep.utm.edu/african-sage/",
+      "source_type": "P1 authorial primary text, contextualized by P3 scholarly reference",
+      "status": "supported",
+      "limit": "This establishes methodological overlap, not complete agreement between Hountondji and Oruka.",
+      "falsifier": "Authorized edition context shows the reference was used in a materially different sense."
+    },
+    {
+      "id": "TH-05",
+      "claim": "Oruka's method gives individual sages names and space to criticize communal norms, countering anonymous and unanimous descriptions of African thought.",
+      "source": "IEP, African Sage Philosophy, https://iep.utm.edu/african-sage/",
+      "source_type": "P3 scholarly reference entry",
+      "status": "supported_as_project_description",
+      "limit": "A stated method and selected published examples do not prove that every transcript or selection is unbiased.",
+      "falsifier": "Original records show that relevant dissent was systematically removed or that attributions are materially inaccurate."
+    },
+    {
+      "id": "TH-06",
+      "claim": "Some people classified as folk sages in Oruka's book reportedly express critical disagreement with prevailing communal beliefs, complicating a rigid folk/philosophic-sage binary.",
+      "source": "IEP, section 'Folk Sages and Philosophic Sages', https://iep.utm.edu/african-sage/",
+      "source_type": "P3 secondary synthesis of Oruka's examples",
+      "status": "supported_as_counterexample_to_rigid_classification",
+      "limit": "Individual counterexamples do not show that the distinction is useless for every analytical purpose.",
+      "falsifier": "Review of the complete passages shows the cited statements do not involve genuine critique or are misattributed."
+    },
+    {
+      "id": "TH-07",
+      "claim": "Researcher choice of interviewees, prompts, translation, editing and published excerpts shapes the resulting record.",
+      "source": "IEP, sections 'Criticisms of Sage Philosophy' and subsequent methodological studies, https://iep.utm.edu/african-sage/",
+      "source_type": "P3 methodological synthesis",
+      "status": "supported_as_methodological_risk",
+      "limit": "Researcher involvement does not automatically invalidate interviews; its effects need to be traced case by case.",
+      "falsifier": "A full protocol and complete independent records show that the particular inference was not shaped by the alleged intervention."
+    },
+    {
+      "id": "TH-08",
+      "claim": "Presbey argues that the category of sage should not remain restricted to rural elder men and should include attention to women, youth and urban thinkers; Oruka's later practice broadened the category.",
+      "source": "Gail Presbey, 'Who Counts as a Sage?', https://www.bu.edu/wcp/Papers/Afri/AfriPres.htm; IEP https://iep.utm.edu/african-sage/",
+      "source_type": "P3 scholarly argument and historical reconstruction",
+      "status": "supported_as_critique",
+      "limit": "Sample composition and later changes must be checked against Oruka's complete primary records.",
+      "falsifier": "Full primary sample data show that the report misstates the composition or scope of the project."
+    },
+    {
+      "id": "TH-09",
+      "claim": "Oruka's role in the S. M. Otieno burial dispute raises a testable question about whether descriptions of communal custom preserve internal dissent in legal and policy settings.",
+      "source": "IEP, African Sage Philosophy, https://iep.utm.edu/african-sage/",
+      "source_type": "P3 scholarly synthesis of historical controversy",
+      "status": "open_case_study",
+      "limit": "The case does not by itself prove bad faith or invalidate the wider project; court records and competing customary-law sources remain needed.",
+      "falsifier": "Full court records show that the criticism misstates the exchange or omits decisive context."
+    },
+    {
+      "id": "TH-10",
+      "claim": "A better method distinguishes an oral philosophical event, mediated transcript, critical uptake and public theoretical tradition rather than deciding the issue by medium alone.",
+      "source": "Project synthesis of TH-01 through TH-09",
+      "source_type": "P5 methodological inference",
+      "status": "provisional_framework",
+      "limit": "The model must be tested against cases with sustained oral debate and against archives that suppress or distort dissent.",
+      "falsifier": "Case studies show that the four stages fail to capture relevant forms of oral correction, public reasoning or archival critique."
+    }
+  ],
+  "next_evidence_gates": [
+    "Acquire a lawful complete copy of Oruka 1990 and verify pp.107-116 (Chaungo) and pp.135-148 (Akoko), including interview prompts, context, original-language information and editorial notes.",
+    "Use an authorized or library-access copy of Hountondji 1996 to recheck all quoted pagination and OCR-sensitive wording before formal publication.",
+    "Read Hountondji's The Struggle for Meaning (2002), especially the passages cited by the IEP concerning rooted individuality, and distinguish this from the claim about transcription and archival media.",
+    "Retrieve primary records and competing accounts for the S. M. Otieno burial dispute before making a stronger judgement about Oruka's expert testimony.",
+    "Test the four-stage model on at least one sustained oral public debate and one archive-based philosophical tradition."
+  ]
+}
