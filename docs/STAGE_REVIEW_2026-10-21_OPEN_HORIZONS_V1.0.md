@@ -254,3 +254,21 @@ B站来源已从系列索引推进到独立BV号：“昔涟的爱是欺骗”BV
 - 未取得游戏G0原版实机或G1原始剧情数据，不能完成最终剧情因果与演出核验。
 - 下一步对读《查拉图斯特拉如是说》“幻影与谜”，尤其是瞬间、回忆、轮回与超人的连接。
 - 不再重复扩写G2材料；若没有新游戏证据，就继续做原典对读并公开记录证据缺口。
+
+
+## 第二十五阶段｜《论救赎》与《幻影与谜》：过去、意志与赋义权（2026-10-22）
+
+新增[第二十五阶段深度报告](https://github.com/Urizums/Philosophy-and-Storytelling/blob/research/nous-genius-evidence-v0-2/research/deep-dives/HSR_NIETZSCHE_REDEMPTION_VISION_RIDDLE_AND_PHAINON_V0.1.md)，并更新[尼采轮回专题](https://github.com/Urizums/Philosophy-and-Storytelling/blob/research/nous-genius-evidence-v0-2/research/philosophers/NIETZSCHE_RECURRENCE.md)与研究索引。
+
+### 本阶段新增进展
+- 对读《查拉图斯特拉如是说》第二部《论救赎》与第三部《幻影与谜》的德文在线文本及Thomas Common英译。
+- 把“意志不能向后意愿”与怨恨/报复、重新承担过去联系起来；明确重新赋义不等于宣布一切过去都是好的。
+- 将“时间是圆”定位为矮人的说法而非全章的简单最终答案；研究瞬间、牧羊人与黑蛇意象如何把轮回问题转化为身体化的恐惧与转变。
+- 纳入Junze Chen 2026年论文《Reinterpreting the Highest Formula of Affirmation》摘要：提出实践性与宇宙论解释在《幻影与谜》中并存。准确标注为本科哲学期刊文章，不将其写成学界共识。
+- 新增对尼采本人的反向审查：残障身体作为精神碎片的隐喻值得伦理批判；经典文本不享有免检权。
+
+### 对游戏的研究增量
+将“改变未来结果”与“重新承担过去损失”分开；检查德谬歌/昔涟是否有独立理由、拒绝空间和改变因果链的能力。若他人只是被纳入主角的救世叙事，即使主角实现自我超克，作品仍可能有伦理失衡。
+
+### 当前证据限制与下一步
+游戏G0原版实机、G1原始剧情数据与完整逐场记录仍缺。下一步优先读《康复者》与“七印/肯定之歌”，并为角色伦理判断列出可推翻结论的场景证据。
