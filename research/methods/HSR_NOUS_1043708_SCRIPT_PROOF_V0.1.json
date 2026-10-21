@@ -1,0 +1,304 @@
+{
+  "schema": "hsr_nous_g1_flow_v1",
+  "mission_id": "1043708",
+  "source_repo": "DimbreathBot/TurnBasedGameData",
+  "path": "Story/Discussion/Mission/1043708/DS104370851.json",
+  "scope": "public_third_party_extracted_script_control_flow_only",
+  "versions": [
+    {
+      "version": "4.0.0",
+      "commit": "4b3374ad412ddafa108ddc47f7ba3160d8c93f1d",
+      "date": "2026-03-12",
+      "blob_sha": "236b05db53c1f8b1e6eb7ae35d8969946891ca60",
+      "option_groups": [
+        {
+          "index": 0,
+          "ids": [
+            146793506,
+            146793507
+          ],
+          "targets": [
+            "TalkSentence_146793508",
+            "TalkSentence_146793508"
+          ],
+          "icon_indexes": [
+            11,
+            11
+          ],
+          "icon_values": [
+            2,
+            2
+          ]
+        },
+        {
+          "index": 1,
+          "ids": [
+            146793516,
+            146793517,
+            146793518,
+            146793519,
+            146793520
+          ],
+          "targets": [
+            "TalkSentence_146793521",
+            "TalkSentence_146793521",
+            "TalkSentence_146793521",
+            "TalkSentence_146793521",
+            "TalkSentence_146793521"
+          ],
+          "icon_indexes": [
+            11,
+            11,
+            11,
+            11,
+            11
+          ],
+          "icon_values": [
+            2,
+            2,
+            2,
+            2,
+            2
+          ]
+        },
+        {
+          "index": 2,
+          "ids": [
+            146793525,
+            146793526,
+            146793527,
+            146793528,
+            146793529
+          ],
+          "targets": [
+            "TalkSentence_146793530",
+            "TalkSentence_146793530",
+            "TalkSentence_146793530",
+            "TalkSentence_146793530",
+            "TalkSentence_146793530"
+          ],
+          "icon_indexes": [
+            11,
+            11,
+            11,
+            11,
+            11
+          ],
+          "icon_values": [
+            2,
+            2,
+            2,
+            2,
+            2
+          ]
+        },
+        {
+          "index": 3,
+          "ids": [
+            146793538,
+            146793539
+          ],
+          "targets": [
+            "TalkSentence_146793540",
+            "TalkSentence_146793540"
+          ],
+          "icon_indexes": [
+            11,
+            11
+          ],
+          "icon_values": [
+            2,
+            2
+          ]
+        },
+        {
+          "index": 4,
+          "ids": [
+            146793543,
+            146793545
+          ],
+          "targets": [
+            "TalkSentence_146793544",
+            "TalkSentence_146793546"
+          ],
+          "icon_indexes": [
+            11,
+            11
+          ],
+          "icon_values": [
+            2,
+            2
+          ]
+        }
+      ],
+      "q4_branches": [
+        {
+          "wait": "TalkSentence_146793544",
+          "playable": "Story/Discussion/Mission/1043708/DS10437085106.playable",
+          "join": "TalkSentence_146793547"
+        },
+        {
+          "wait": "TalkSentence_146793546",
+          "playable": "Story/Discussion/Mission/1043708/DS10437085107.playable",
+          "join": "TalkSentence_146793547"
+        }
+      ],
+      "joined_timeline": "Story/Discussion/Mission/1043708/DS10437085108.playable"
+    },
+    {
+      "version": "4.2.0",
+      "commit": "02b00aadbf73627920ce07e3254f939008f5fb8e",
+      "date": "2026-04-21",
+      "blob_sha": "3802e90f26d27accbf17957ebca58d20935cfb2a",
+      "option_groups": [
+        {
+          "index": 0,
+          "ids": [
+            146793506,
+            146793507
+          ],
+          "targets": [
+            "TalkSentence_146793508",
+            "TalkSentence_146793508"
+          ],
+          "icon_indexes": [
+            20,
+            20
+          ],
+          "icon_values": [
+            2,
+            2
+          ]
+        },
+        {
+          "index": 1,
+          "ids": [
+            146793516,
+            146793517,
+            146793518,
+            146793519,
+            146793520
+          ],
+          "targets": [
+            "TalkSentence_146793521",
+            "TalkSentence_146793521",
+            "TalkSentence_146793521",
+            "TalkSentence_146793521",
+            "TalkSentence_146793521"
+          ],
+          "icon_indexes": [
+            20,
+            20,
+            20,
+            20,
+            20
+          ],
+          "icon_values": [
+            2,
+            2,
+            2,
+            2,
+            2
+          ]
+        },
+        {
+          "index": 2,
+          "ids": [
+            146793525,
+            146793526,
+            146793527,
+            146793528,
+            146793529
+          ],
+          "targets": [
+            "TalkSentence_146793530",
+            "TalkSentence_146793530",
+            "TalkSentence_146793530",
+            "TalkSentence_146793530",
+            "TalkSentence_146793530"
+          ],
+          "icon_indexes": [
+            20,
+            20,
+            20,
+            20,
+            20
+          ],
+          "icon_values": [
+            2,
+            2,
+            2,
+            2,
+            2
+          ]
+        },
+        {
+          "index": 3,
+          "ids": [
+            146793538,
+            146793539
+          ],
+          "targets": [
+            "TalkSentence_146793540",
+            "TalkSentence_146793540"
+          ],
+          "icon_indexes": [
+            20,
+            20
+          ],
+          "icon_values": [
+            2,
+            2
+          ]
+        },
+        {
+          "index": 4,
+          "ids": [
+            146793543,
+            146793545
+          ],
+          "targets": [
+            "TalkSentence_146793544",
+            "TalkSentence_146793546"
+          ],
+          "icon_indexes": [
+            20,
+            20
+          ],
+          "icon_values": [
+            2,
+            2
+          ]
+        }
+      ],
+      "q4_branches": [
+        {
+          "wait": "TalkSentence_146793544",
+          "playable": "Story/Discussion/Mission/1043708/DS10437085106.playable",
+          "join": "TalkSentence_146793547"
+        },
+        {
+          "wait": "TalkSentence_146793546",
+          "playable": "Story/Discussion/Mission/1043708/DS10437085107.playable",
+          "join": "TalkSentence_146793547"
+        }
+      ],
+      "joined_timeline": "Story/Discussion/Mission/1043708/DS10437085108.playable"
+    }
+  ],
+  "comparison": {
+    "control_flow_option_ids_and_targets_equal": true,
+    "total_options": 16,
+    "changed_option_icon_enum_index_count": 16,
+    "icon_enum_index_from": 11,
+    "icon_enum_index_to": 20,
+    "other_json_differences": 0
+  },
+  "unverified": [
+    "matching CHS/EN localized dialogue",
+    "speaker text hashes",
+    "3.7 initial release script",
+    "playable clip contents",
+    "client gameplay"
+  ]
+}
