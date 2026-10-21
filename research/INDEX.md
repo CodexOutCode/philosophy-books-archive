@@ -73,3 +73,16 @@
 
 - [跨领域研究 v0.1：知识圆圈、孤波算法、天才研究伦理与模拟历史](games/HSR_NOUS_GENIUSES_SIMULATED_UNIVERSE_V0.1.md)：提出可检验的三段论证和八个研究节点，仍属 P1 草稿。
 - [补证与跨剧情任务](https://github.com/Urizums/Philosophy-and-Storytelling/issues/22)。
+
+
+## 第八阶段：哲学家本人并行批判性研究 v0.5（2026-10-21）
+
+> 不把波伏娃个人争议作为整个项目唯一研究对象，也不因需要批评哲学家本人就停止原著与游戏研究。本次为独立草稿 PR 研究支线。
+
+- [阿伦特：艾希曼历史争议与“恶的平庸”的解释边界](philosophers/ARENDT_EICHMANN_JUDGMENT_AND_SOURCES_V0.1.md)：新增史学论断/伦理论断的区分，已有游戏规则研究继续保留。
+- [尼采：遗稿整理、《权力意志》和后世误读](philosophers/NIETZSCHE_ARCHIVE_POWER_AND_MISREADING_V0.1.md)：新增编辑史的实质争论，不重复永恒轮回基本介绍。
+- [福柯：规训权力、主体形成与游戏机制的反证](philosophers/FOUCAULT_DISCIPLINE_HISTORY_AND_GAMES_V0.1.md)：新增独立哲学家专题并引入韦伯竞争解释。
+- [跨哲学家争论：判断、权力、自由和知识条件](comparisons/JUDGMENT_POWER_FREEDOM_ACROSS_PHILOSOPHERS_V0.1.md)：六人比较，不把概念差异强行统一。
+- [研究工作流 v0.5 与 Mermaid 运作图](../docs/PHILOSOPHER_PARALLEL_WORKFLOW_V0.5.md)：人物史料、原典、争论、游戏与现实的双向核验。
+
+波伏娃/庄子/薇依继续在 [草稿 PR #27](https://github.com/Urizums/Philosophy-and-Storytelling/pull/27) 并行推进，其中波伏娃本人伦理批判在该 PR 的 `research/philosophers/BEAUVOIR_CONDUCT_POWER_AND_ETHICS_V0.1.md`。**本轮并未合并 PR #27 / #23；研究不能以文件数量代表已完成证据验收。**
