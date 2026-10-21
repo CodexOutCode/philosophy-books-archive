@@ -106,3 +106,11 @@
 - **[13项官方/剧情锚点、来源依赖与游戏数据提取复核](methods/HSR_NOUS_OFFICIAL_QUEST_ANCHORS_V0.3.md)**：区分制作方原始回顾图、第三方图文转录、3.7任务文本、实机画面，明确确认了原始游戏数据提取工具与其 commit，但**尚未取得3.7指定台词 hash/任务脚本匹配，G1=0，G0=0**。
 - 核心改进：**博识尊的“只发问”不是3.7突然觉醒的温情人格**；官方复盘表明主要改写者为黑塔；“第四时刻可能涉及列神之战”不等于“第四种终末已实证”。要以真理医生反例防止神的“天才认定”被写成知识真理的唯一来源。
 - 关联 [PR #23](https://github.com/Urizums/Philosophy-and-Storytelling/pull/23) 仍为 Draft、[Issue #33](https://github.com/Urizums/Philosophy-and-Storytelling/issues/33) 一手录像/原始脚本待完成。
+
+
+## 第十阶段：博识尊对话的真实交互结构与翻译审计 v0.6（2026-10-21）
+
+- [深描 v0.6：为什么神发问，玩家却不一定拥有结果主权](deep-dives/HSR_NOUS_AMPHOREUS_CHOICES_AND_TRANSLATION_V0.6.md)：实际核读 3.7 中/英连续 G2 转录，辨析“全知 vs 未知”、“我得 vs I was told”、博识尊[黑塔]的翻译中介；修订可见 UI 节点 Q0=2、Q1=5、Q2=5、Q3=2、Q4=2，并保留脚本结果未核验的限制。
+- [上一版逐场台账的可追溯纠错](methods/HSR_AMPHOREUS_NOUS_SCENE_CLAIMS_V0.1.md)：「！」两个含义属于玩家解释选项，神自己并未同时作两条陈述；表达自由、符号解读权、程序分支和宇宙因果不能相互推出。
+- [只读游戏分支查验脚本](../tools/hsr_choice_branch_probe.py)：配合公开 StarRail_Dialogue_Browser 数据库，可审查 TextMap 哈希、TalkSentence、选项分组、分支触发和候选汇合；尚未实际接入含目标场景的数据库，本轮依然 G1=0、G0=0。
+- 与 [PR #23](https://github.com/Urizums/Philosophy-and-Storytelling/pull/23) 和 [Issue #33](https://github.com/Urizums/Philosophy-and-Storytelling/issues/33) 关联，继续 Draft，防止以“写了辅助工具”冒充“完成原始剧情复核”。
