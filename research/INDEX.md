@@ -53,3 +53,12 @@
 - [研究流程 v0.4：论题矩阵、反证与可撤回结论](../docs/RESEARCH_PROTOCOL_V0.4.md)
 - [星穹铁道哲学专题的独立草稿 PR #18](../../pull/18) 尚未合并，避免将其内容误记为主分支完成成果。
 - 新的两项研究均为概念分析与待验证的实验设计，不构成游戏现场实测。
+
+
+## HSR 严格验收与新研究（2026-10-21）
+
+- [六维证据验收](../docs/HSR_SIX_DIMENSION_ACCEPTANCE_V0.2.md)：IX、星期日、迷思均未完整通过。
+- [证据门控工作流 v0.5](../docs/HSR_WORKFLOW_V0.5.md)。
+- [三专题论证深化 v0.2](games/HSR_ARGUMENT_REFINEMENT_V0.2.md)：不是新的游戏一手证据。
+- [缺口补证任务](https://github.com/Urizums/Philosophy-and-Storytelling/issues/21)。
+- PR #18 仍为未合并草稿。
