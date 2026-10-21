@@ -1,0 +1,172 @@
+{
+  "schema": "hsr_phainon_opposition_causality_v0.1",
+  "study_date": "2026-10-21",
+  "status": "G2 fan-maintained Chinese plot transcripts, independently checked within this pass; no playable G0, initial-version G1 or official authorship interview",
+  "sources": [
+    {
+      "id": "g2-a",
+      "url": "https://wiki.biligame.com/sr/英雄啊，点燃那最初的骄阳",
+      "role": "cycle #3 to #2003432 transcript and in-universe experiment log"
+    },
+    {
+      "id": "g2-b",
+      "url": "https://wiki.biligame.com/sr/英雄啊，回返那安宁的家乡",
+      "role": "cross-cycle terminal records #7753021 and #10348765"
+    },
+    {
+      "id": "s-value",
+      "url": "https://plato.stanford.edu/entries/value-pluralism/",
+      "role": "philosophical theory not game evidence"
+    },
+    {
+      "id": "s-goodhart",
+      "url": "https://arxiv.org/abs/1803.04585",
+      "role": "proxy optimization analogy only"
+    }
+  ],
+  "dimensions": {
+    "O": "voiced opposition",
+    "A": "active resistance or help",
+    "L": "local result in the represented cycle",
+    "S": "confirmed change to Phainon long-run strategy",
+    "R": "later narrative recognition, independent ethical account"
+  },
+  "scenes": [
+    {
+      "id": "EXP-3",
+      "source": "g2-a",
+      "text_lines": "1050-1054",
+      "claim": "Log says protection of past companions assigned higher decision weight, without major experiment effect",
+      "O": false,
+      "A": "Phainon adjusted strategy",
+      "L": "little experiment change reported",
+      "S": "yes, local reported revision",
+      "R": "unverified",
+      "limits": "in-universe journal; not program reverse engineering"
+    },
+    {
+      "id": "EXP-42-134",
+      "source": "g2-a",
+      "text_lines": "1057-1061;1267-1273",
+      "claim": "Log warns overfitting and possible mental injury; admin accepts destructive trajectory and later suppresses warning; avoidance weight approaches 0.00018 at cycle 134",
+      "O": "system warning and admin disregard",
+      "A": "several attempted core intrusions",
+      "L": "reported continuous failures",
+      "S": "reported weight drift; root causes unknown",
+      "R": "requires final narrative",
+      "limits": "0.00018 is not a measured probability or a complete objective function"
+    },
+    {
+      "id": "P-134",
+      "source": "g2-a",
+      "text_lines": "1195-1257",
+      "claim": "Natchasha first aids then questions, Cipher resists, imp/pilferer fights, Phainon retains fire seed and continues",
+      "O": true,
+      "A": true,
+      "L": "resistance, fighting and seizure of fire seed",
+      "S": "no confirmed rejection of overall plan",
+      "R": "some dissent dialogue; long-term story accountability open",
+      "limits": "cannot infer voiced objection caused optimization value"
+    },
+    {
+      "id": "P-108642",
+      "source": "g2-a",
+      "text_lines": "1310-1390",
+      "claim": "Mydei fights; Phainon says he must remember human compassion",
+      "O": true,
+      "A": true,
+      "L": "battle and loss",
+      "S": "continues mission",
+      "R": "honor paid to opponent",
+      "limits": "contradicts absolute extinction of emotion, not proof of unbroken ethical capacity"
+    },
+    {
+      "id": "P-2003432",
+      "source": "g2-a",
+      "text_lines": "1420-1504",
+      "claim": "Castorice refuses Fire Seed and argues even gods cannot alone decide life and death; she fights and loses",
+      "O": true,
+      "A": true,
+      "L": "Phainon obtains Death seed",
+      "S": "continues planned accumulation",
+      "R": "resistance addressed in dialogue but ultimate verdict open",
+      "limits": "not proof no other strategy existed anywhere in story"
+    },
+    {
+      "id": "P-4000001",
+      "source": "g2-a",
+      "text_lines": "1522-1575",
+      "claim": "Inner Hero raises successor's refusal risk; Phainon lacks a backup plan",
+      "O": true,
+      "A": "verbal confrontation",
+      "L": "ethical objection articulated",
+      "S": "no alternate plan confirmed locally",
+      "R": "further storyline verification necessary",
+      "limits": "may apply to narrower handoff plan than earlier cycle tensions"
+    },
+    {
+      "id": "P-7753021",
+      "source": "g2-b",
+      "text_lines": "plot summary 41, exact game text still unaligned",
+      "claim": "A different cycle's Cipher delays pursuer so Phainon can advance",
+      "O": "different context",
+      "A": "help",
+      "L": "temporary defense",
+      "S": "not proven",
+      "R": "supports multi-cycle diversity",
+      "limits": "not same continuing agent as P-134 proven"
+    },
+    {
+      "id": "P-10348765",
+      "source": "g2-b",
+      "text_lines": "plot summary 42",
+      "claim": "Different cycle's Castorice brings river-of-dead assistance against pursuer",
+      "O": "different context",
+      "A": "help",
+      "L": "material assistance",
+      "S": "not proven",
+      "R": "supports multi-cycle diversity",
+      "limits": "not evidence Castorice P-2003432 was convinced"
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "thesis": "All named dissenters merely talk",
+      "status": "contradicted_at_G2",
+      "reason": "P-134, P-108642, P-2003432 have material resistance"
+    },
+    {
+      "id": "C2",
+      "thesis": "Moral weight near zero proves all compassion absent",
+      "status": "contradicted_by_P-108642_at_G2",
+      "reason": "distinct parameter and expressed remembered compassion"
+    },
+    {
+      "id": "C3",
+      "thesis": "Different-cycle aid cancels prior-cycle resistance",
+      "status": "invalid_inference",
+      "reason": "persistent personal identity/cross-cycle continuity not established"
+    },
+    {
+      "id": "C4",
+      "thesis": "Administrators are merely passive reporters",
+      "status": "contradicted_at_G2",
+      "reason": "log describes warnings and intentional non-intervention/suppression"
+    },
+    {
+      "id": "C5",
+      "thesis": "The scene is an implemented Goodhart law failure",
+      "status": "unverified_analogy_only",
+      "reason": "fictional report lacks actual objective function and causal details"
+    },
+    {
+      "id": "C6",
+      "thesis": "The full production celebrates coercion uncritically",
+      "status": "unverified",
+      "reason": "need 3.7 full audiovisual narrative valuation and affected-party viewpoints"
+    }
+  ],
+  "next_bottleneck": "collect initial-release G0 dialogue and scene videos, exact original text and in-universe control identity before increasing evidence tier",
+  "notes": "Source web line ranges are non-stable extraction positions. Not game TalkSentenceIDs; do not imply independent sources where both story pages come from same wiki."
+}
