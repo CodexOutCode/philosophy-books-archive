@@ -180,3 +180,11 @@
 - **[8项场景/实验日志的可机读因果台账](methods/HSR_PHAINON_OPPOSITION_CAUSAL_LEDGER_V0.1.json)**：标注哪一层发生了实际行动、哪一层未核、6项可以失败的主张。**第7753021轮的赛飞儿、第10348765轮的遐蝶后来帮助白厄**，不能倒推早先不同轮回的反对者“被说服”，亦不能简化为一直反抗。
 - **竞争理论**：[SEP价值多元论](https://plato.stanford.edu/entries/value-pluralism/) vs [Manheim/Garrabrant 2018代理指标过度优化分类](https://arxiv.org/abs/1803.04585)；“救世最大化是否挤掉不牺牲同伴”是解释**类比**，绝非游戏代码真实实现Goodhart定律的证据。
 - **继续精确批判**：作品确实写了反抗、牺牲、管理者风险放任；但反对者改变局部战斗结局不自动意味着改变总计划。更要审查最终是否承认受伤害者与管理员分别的责任。G2社区转录仍不代表初版G0/G1，保留本Draft与[#37](https://github.com/Urizums/Philosophy-and-Storytelling/issues/37)补证。
+
+
+## 第二十阶段：改写命运与开拓者的同意式选项（2026-10-21）
+
+- [v1.3《玩家到底能选择什么？》](deep-dives/HSR_PLAYER_AGENCY_ASSENT_ONLY_DIALOGUE_AUDIT_V1.3.md)：核读3.4终局三个对话选择点，分开表达型、角色解释型、关系/状态型、因果/路线型选择。现有G2文本显示PA-02/03均列肯定式或承担型回应，随后继续同一主线；这支持“表达型选择”的暂定解释，**尚未通过同版实机重玩证明选项没有任何隐藏状态差异**。
+- [三组对话的可机读台账](methods/HSR_PLAYER_DIALOGUE_OPTIONALITY_LEDGER_V0.1.json)：列出选项原文、转录位置、目前看到的后续、可证伪门槛与需补G0/G1材料。
+- **本轮哲学增量**：若作品问“你愿意承担并改写命运吗”却只呈现同意式选项，便产生“表达同意”与“实际拥有拒绝权”之间的差别。但线性主线也可合理使用表达型选择；只有比较实机状态、反馈与同类游戏后，才能判断是否存在设计失配。对照 [Rennick & Roberts (2025)](https://gamestudies.org/2502/articles/rennick_roberts_improving_optionality)、[Stang (2019)](https://gamestudies.org/1901/articles/stang)、[Cardona-Rivera et al. (2014)](https://ojs.aaai.org/index.php/AIIDE/article/view/12716)。
+- **证据校准**：BWIKI页面自报非官方、2026-02-13更新并链接特定oldid；HoYoverse 3.7公告是宣传/制作方描述，不是官方逐字稿；3.6更新说明提到其他故事任务有语音调整，但不能据此声称PA场景改过。G2仍是本轮上限。
