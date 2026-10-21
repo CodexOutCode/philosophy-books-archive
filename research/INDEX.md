@@ -47,11 +47,11 @@
 
 | 研究节点 | 核心问题 | 讨论任务 |
 |---|---|---|
-| [维特根斯坦 × 极乐迪斯科：内声与规则](deep-dives/WITTGENSTEIN_DISCO_INNER_VOICES.md) | 内心言语的正确性如何被判断？ | [#19](../../issues/19) |
-| [阿伦特 × 请出示文件：规则与判断](deep-dives/ARENDT_PAPERS_PLEASE_JUDGMENT.md) | 规则约束能否免除判断的责任？ | [#20](../../issues/20) |
+| [维特根斯坦 × 极乐迪斯科：内声与规则](deep-dives/WITTGENSTEIN_DISCO_INNER_VOICES.md) | 内心言语的正确性如何被判断？ | [#19](https://github.com/Urizums/Philosophy-and-Storytelling/issues/19) |
+| [阿伦特 × 请出示文件：规则与判断](deep-dives/ARENDT_PAPERS_PLEASE_JUDGMENT.md) | 规则约束能否免除判断的责任？ | [#20](https://github.com/Urizums/Philosophy-and-Storytelling/issues/20) |
 
 - [研究流程 v0.4：论题矩阵、反证与可撤回结论](../docs/RESEARCH_PROTOCOL_V0.4.md)
-- [星穹铁道哲学专题的独立草稿 PR #18](../../pull/18) 尚未合并，避免将其内容误记为主分支完成成果。
+- [星穹铁道哲学专题的独立草稿 PR #18](https://github.com/Urizums/Philosophy-and-Storytelling/pull/18) 尚未合并，避免将其内容误记为主分支完成成果。
 - 新的两项研究均为概念分析与待验证的实验设计，不构成游戏现场实测。
 
 
@@ -85,7 +85,7 @@
 - [Oruka 的 African Sage Philosophy 与印度人格论争](philosophers/ORUKA_INDIAN_PERSONHOOD_PLURALISM_V0.1.md)：把个体贤者的署名、口传/翻译的编辑中介和古典印度 self/person 的互斥学派争论作为**独立哲学对象**，不把“非西方”写成统一理论。原典本轮未校勘。
 - [主题雷达和研究闸门 v0.1](methods/HORIZON_SCOUT_AND_RESEARCH_GATES_V0.1.md)：新增艺术媒介、殖民史/档案、技术和宗教等观察哨；规定主题进入深描/冻结条件，避免版本号/引用数量充当研究进度。
 
-**与其他未合并研究的关系**：星穹三命途在 [PR #18](../../pull/18)；博识尊脚本证据在 [PR #23](../../pull/23)，G1部分、G0仍缺；庄子/薇依/波伏娃在 [PR #27](../../pull/27)；阿伦特/尼采/福柯在 [PR #32](../../pull/32)。跨分支引用是引用，不代表它们已经同时进入main。下一次应优先取得可失败的新实测/原典，而不是继续无限延长综述。
+**与其他未合并研究的关系**：星穹三命途在 [PR #18](https://github.com/Urizums/Philosophy-and-Storytelling/pull/18)；博识尊脚本证据在 [PR #23](https://github.com/Urizums/Philosophy-and-Storytelling/pull/23)，G1部分、G0仍缺；庄子/薇依/波伏娃在 [PR #27](https://github.com/Urizums/Philosophy-and-Storytelling/pull/27)；阿伦特/尼采/福柯在 [PR #32](https://github.com/Urizums/Philosophy-and-Storytelling/pull/32)。跨分支引用是引用，不代表它们已经同时进入main。下一次应优先取得可失败的新实测/原典，而不是继续无限延长综述。
 
 
 ## 哲学研究总计划 v1.0：第零阶段已执行（2026-10-21）
@@ -95,7 +95,7 @@
 - **[四阶段/五工区的总计划及验收门槛](../docs/PHILOSOPHY_STAGED_MASTERPLAN_V1.0.md)**：并行保留哲学家、游戏哲学、制作组/文案、跨地域/学科、方法与阶段审计。设S0旧断言审计→S1原典/剧情/创作深描→S2异质样本反例→S3阶段性综合；每轮控制1主深描+2副线+3观察候选。
 - **[首次真正取材的批判报告：白厄的内部反对者 × 尼采德文§276/341 × 加缪的西西弗](deep-dives/PHILOSOPHY_CRITIQUE_FIRST_PASS_V0.1.md)**：逐场回看3.4社区转录中的**第1、134、2,003,432、4,000,001次**，把“作品没有质疑救世者”的旧过强推断撤回；提出更精确的“反对者能否改变后续行为”问题。核读尼采德语在线§276/341与2022德文评注可见页；eKGWB逐字校勘未完成，G0仍无。
 - **[跨分支15项论断与证据闸门](methods/CROSS_BRANCH_CLAIM_GATE_V0.1.md)**：逐条标已反驳/应限缩/待验证、上游依赖和反证触发；特别区分“白厄轮回”与尼采本人回归的条件思想实验，记录3.4推石滑落/加缪竞争解释，以及“尼采小子”未发现官方直接说法的状态。
-- **调查状态**：3.4材料是单一社区G2连续文本的多个场景，并非多个独立原版见证；已读尼采德文在线文本并不等于完成权威校勘；制作方微博认证账号2025-01-05的项目组采访预告已定位，不等于取得完整受访者对尼采的表态。仍需按 [#37](../../issues/37) 调查。
+- **调查状态**：3.4材料是单一社区G2连续文本的多个场景，并非多个独立原版见证；已读尼采德文在线文本并不等于完成权威校勘；制作方微博认证账号2025-01-05的项目组采访预告已定位，不等于取得完整受访者对尼采的表态。仍需按 [#37](https://github.com/Urizums/Philosophy-and-Storytelling/issues/37) 调查。
 
 **本轮真实纠错**：作品确实通过新旧白厄、那刻夏、赛飞儿、遐蝶、心中英雄提出内部反对；这既否定了“剧本从未批评救世”，也**不自动证明它充分解决了这场争论**。后续以场景行动和后果判断。
 
