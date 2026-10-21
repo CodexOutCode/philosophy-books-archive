@@ -2,42 +2,44 @@
   "schema": "hsr_demiurge_bilibili_reception_v0.1",
   "date": "2026-10-21",
   "scope": "Search-indexed Bilibili reception materials relating to Demiurge/Cyrene/Phainon, Amphoreus 3.7 writing, philosophical interpretation, and character portrayal.",
-  "method_limit": "Bilibili pages often return 412 to direct fetch. This ledger records searchable titles/snippets and metadata only where available. It does not claim the videos, full subtitles, comments, or danmaku were watched/read in full.",
+  "method_limit": "Bilibili search metadata has improved: exact standalone BV IDs are now identified for the 'love is deception' and 'writing went wrong' videos, and a separate long-form critique has been located. Direct Bilibili page fetches return 412, so no full transcript/comment/danmaku review is claimed.",
   "entries": [
     {
       "id": "BILI-01",
-      "url": "https://www.bilibili.com/video/BV1uFdwB4E1j/",
-      "title": "4.2剧情：作为本能的痛苦",
-      "creator": "老鬼梧桑",
-      "published": "2026-05-07",
-      "relevance": "The indexed series/playlist lists an item titled “昔涟的爱是欺骗，这是理解剧情最关键的钥匙” (28:11) and another titled “看不懂星铁剧情，不是你文化水平不行，是文案又犯病了” (07:26).",
-      "evidence_level": "title/playlist-index only",
+      "url": "https://www.bilibili.com/video/BV1uwCxBFEUR/",
+      "title": "昔涟的爱是欺骗，这是理解3.7剧情最关键的钥匙",
+      "creator": "Page result identifies a standalone Bilibili video; creator name not confidently extracted from search snippet",
+      "published": "2025-11-12",
+      "relevance": "Search result identifies a standalone video associated with a long-form critique of Amphoreus 3.7; snippet describes it as a '万字锐评翁法罗斯3.7剧情'.",
+      "evidence_level": "exact BV page and title/date metadata found; full video body/transcript unavailable (direct fetch returns 412)",
       "can_support": [
-        "There are public critical/interpretive framings about love-as-deception and writing clarity in this creator's indexed Star Rail series."
+        "A specific standalone critical interpretation exists, not merely a playlist item.",
+        "The title frames Cyrene's love as deception and treats that as a key to interpreting 3.7."
       ],
       "cannot_support": [
-        "The full arguments or whether they target Demiurge specifically in every respect",
-        "Any claim of community consensus"
+        "The creator's full argument or whether it accurately represents the game",
+        "That the creator claims love universally equals deception",
+        "That the title represents community consensus"
       ],
-      "next": "Find standalone video IDs or obtain a legal, timestamped transcript; record the author's premises and responses to counterexamples."
+      "next": "Obtain full transcript/timestamps and reconstruct argument, plot references, counterarguments, and falsifiers."
     },
     {
       "id": "BILI-02",
-      "url": "https://www.bilibili.com/video/BV11t23BdEAq/",
-      "title": "棉花鬼叔锐评：昔涟流水高和编剧没半毛钱关系，拥有二游顶级资源，就因为编剧那点小癖好，变成了一坨！崩铁3.7剧情",
-      "creator": "Search result indicates a third-party account '别回头我是阿漂'; title attributes the critique to 棉花鬼叔",
-      "published": "2025-11-07",
+      "url": "https://www.bilibili.com/video/BV1HZyuB6ES6/",
+      "title": "看不懂星铁剧情，不是你文化水平不行，是文案又犯病了",
+      "creator": "老鬼梧桑",
+      "published": "2025-11-18",
       "search_snapshot_views": 4685,
-      "evidence_level": "title/snippet only; likely a repost or clip rather than original long-form source",
+      "evidence_level": "exact BV page and title/date/creator metadata found; full video body/transcript unavailable (direct fetch returns 412)",
       "can_support": [
-        "A sharply negative framing separates character/marketing appeal from writing quality."
+        "There is a specific critique focused on writing clarity/quality rather than only character ethics."
       ],
       "cannot_support": [
-        "That the critique's detailed reasoning is sound",
-        "That the title accurately represents the original creator's full position",
-        "That it represents the player community"
+        "The actual argument, scope, or whether it specifically condemns all of 3.7",
+        "That the same creator's two titles are logically inconsistent without comparing their full contents"
       ],
-      "next": "Locate the original upload and compare its argument with this clip before citing claims."
+      "next": "Obtain transcript and classify claims as factual confusion, exposition/clarity, philosophical argument, pacing, or taste.",
+      "relevance": "Search result identifies a standalone video page; it appears in the same creator's Star Rail commentary series list as the 'love is deception' analysis, but is a separate video."
     },
     {
       "id": "BILI-03",
@@ -118,6 +120,25 @@
         "That the proposed identity theory is true or widely accepted"
       ],
       "next": "Record only hypotheses with a direct text anchor and a falsifier."
+    },
+    {
+      "id": "BILI-08",
+      "url": "https://www.bilibili.com/video/BV1eQkzBuEKT/",
+      "title": "〖万字锐评翁法罗斯3.7剧情〗不为昔涟而感动的人，是幸运的，应当珍惜",
+      "creator": "这里是既爱耽美又爱百合的黄油",
+      "published": "2025-11-11",
+      "search_snapshot_views": "约23.5万",
+      "relevance": "Search result exposes a standalone long-form critical video whose framing explicitly discusses Cyrene, the community response, anime/game fandom, narrative and love.",
+      "evidence_level": "exact BV page and title/date/creator/view metadata found; full video body/transcript unavailable (direct fetch not completed)",
+      "can_support": [
+        "A separate creator produced a long-form critical reading of the 3.7 story and Cyrene's affective impact.",
+        "The critique may be useful as a counter-position to positive readings, once the full argument is obtained."
+      ],
+      "cannot_support": [
+        "The video's detailed premises or whether its title is literal, ironic, or rhetorical",
+        "Any claim that its views represent the majority"
+      ],
+      "next": "Prioritize transcript/timestamp retrieval; map each thesis to exact scenes and check counterexamples."
     }
   ],
   "analysis_axes": [
