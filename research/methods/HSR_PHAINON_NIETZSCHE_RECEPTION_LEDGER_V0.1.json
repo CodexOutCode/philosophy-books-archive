@@ -1,0 +1,145 @@
+{
+  "schema": "hsr_phainon_nietzsche_reception_v0.1",
+  "study_date": "2026-10-22",
+  "scope": "Community reception and interpretation of Phainon/Nietzsche, Amphoreus 3.7 pacing, Cyrene/Demiurge characterization, and creator-intent rumors.",
+  "method_limit": "Web-indexed Bilibili metadata and readable Reddit posts/comments. No full transcript of the Bilibili Nietzsche video, no official developer interview proving Nietzsche intent, and no direct game client capture (G0). These are reception sources, not canon evidence.",
+  "entries": [
+    {
+      "id": "N-RECEPT-01",
+      "platform": "Bilibili",
+      "url": "https://www.bilibili.com/video/BV1b33xzwE3c/",
+      "title": "封神悲剧！“超人”白厄与“永劫轮回”，世界真相如此震撼人心〖佐料.星穹铁道〗",
+      "creator": "佐料.星穹铁道",
+      "published": "2025-07-02",
+      "evidence_level": "title/description/references metadata; full video not transcribed",
+      "description": "Description explicitly says personal opinion and lists Jaspers on Nietzsche, Nietzsche's Thus Spoke Zarathustra and The Gay Science, Camus's Myth of Sisyphus, plus Chinese-language research on eternal recurrence and amor fati.",
+      "can_support": [
+        "A sourced fan interpretation explicitly maps Phainon to Übermensch and eternal recurrence.",
+        "This is evidence of reception and philosophical framing, not official intent."
+      ],
+      "cannot_support": [
+        "That the full video accurately interprets Nietzsche or the game",
+        "That the game team intentionally encoded this interpretation"
+      ],
+      "next": "Acquire reliable subtitles/timestamps; list exact claims, quotations, source editions, and scenes."
+    },
+    {
+      "id": "N-RECEPT-02",
+      "platform": "Reddit r/HonkaiStarRail",
+      "url": "https://www.reddit.com/r/HonkaiStarRail/comments/1or0lkc/37_finale_thoughts_and_missed/",
+      "title": "3.7 Finale Thoughts (Pacing Issues and Missed Potential)",
+      "creator": "Berkili4",
+      "published": "2025-11-07",
+      "evidence_level": "full post text readable; individual opinion, small thread",
+      "description": "Critiques exposition and repeated character introspection/heart-to-heart conversations at the finale, says the main battle felt too brief and poetic dialogue became tiring; also praises setpiece design, puzzles and the IronTomb fight.",
+      "can_support": [
+        "A specific reception sample distinguishes setpiece strengths from pacing and repetition concerns.",
+        "Provides falsifiable craft criteria: information gain, scene placement, action/relationship changes."
+      ],
+      "cannot_support": [
+        "Community consensus or production-cost claims as fact"
+      ],
+      "next": "Use as a criticism sample and compare scene-by-scene with transcript/recording."
+    },
+    {
+      "id": "N-RECEPT-03",
+      "platform": "Reddit r/HonkaiStarRail",
+      "url": "https://www.reddit.com/r/HonkaiStarRail/comments/1opu0q9/37_story_felt_like_there_was_a_brawl_between_the/",
+      "title": "3.7 Story felt like there was a brawl between the writing and marketing department",
+      "creator": "melloba",
+      "published": "2025-11-06",
+      "evidence_level": "full post and selected comments readable; individual interpretation",
+      "description": "Author praises Genius Society, Aeon contact, several Chrysos heirs and the ending, but criticizes Cyrene/Demiurge dialogue volume and reduced space for IronTomb. Attributes the imbalance to marketing pressure, which is the author's inference rather than evidence of internal production decisions.",
+      "can_support": [
+        "A mixed evaluation exists: some plot/lore and ending choices praised, pacing and character-space distribution criticized.",
+        "Shows how players connect perceived marketing and writing effects."
+      ],
+      "cannot_support": [
+        "That marketing actually dictated story decisions",
+        "That this one post represents all players"
+      ],
+      "next": "Separate observable allocation/pace effects from unverifiable internal-cause attribution."
+    },
+    {
+      "id": "N-RECEPT-04",
+      "platform": "Reddit r/PhainonMainsHSR",
+      "url": "https://www.reddit.com/r/PhainonMainsHSR/comments/1op6as2/37_story_spoilers_thoughts_on_phainons_place_in/",
+      "title": "[3.7 Story Spoilers] Thoughts on Phainon's place in the story",
+      "creator": "Kappa_Mikey__",
+      "published": "2025-11-05",
+      "evidence_level": "full post and selected comments readable; individual fan defense",
+      "description": "Original post argues Phainon's resilience is causally central and he need not dominate every scene. Replies say the finale did not add enough new development and question whether Cyrene's story should have been seeded earlier.",
+      "can_support": [
+        "Narrative centrality and screen-time share are separate axes of evaluation.",
+        "The community debate contains both defense of Phainon's role and criticism of late character development."
+      ],
+      "cannot_support": [
+        "A definitive judgment on the character arc"
+      ],
+      "next": "Compare causal contribution, new information, value change and aftermath separately."
+    },
+    {
+      "id": "N-RECEPT-05",
+      "platform": "Reddit r/PhainonMainsHSR",
+      "url": "https://www.reddit.com/r/PhainonMainsHSR/comments/1oxmxpg/so_now_that_most_of_you_had_time_to_play_37/",
+      "title": "So, now that most of you had time to play 3.7...",
+      "creator": "WilloGT",
+      "published": "2025-11-15",
+      "evidence_level": "discussion thread readable; rumor debated, no official corroboration",
+      "description": "The post asks whether a rumor about Phainon originally being Demiurge and a late story rewrite is credible. Replies disagree; some speculate from design motifs or perceived pacing, while others say a rewrite of that scale is implausible.",
+      "can_support": [
+        "A production-rewrite rumor circulated and was contested in the fan community."
+      ],
+      "cannot_support": [
+        "That the alleged rewrite happened, the original plan, or the internal reasons"
+      ],
+      "next": "Keep rumor out of factual claims unless supported by a primary production source."
+    },
+    {
+      "id": "N-RECEPT-06",
+      "platform": "Reddit r/HonkaiStarRail",
+      "url": "https://www.reddit.com/r/HonkaiStarRail/comments/1ops0kd/me_scrolling_through_reddit_after_finishing_37/",
+      "title": "Me scrolling through Reddit after finishing 3.7",
+      "creator": "community meme/reception thread",
+      "published": "2025-11-06",
+      "evidence_level": "thread and selected comments readable; meme framing",
+      "description": "Discussion shows polarized reactions to Cyrene's portrayal: some defend her development and criticize premature 'character assassination' claims; others object to romantic framing, marketing emphasis, or perceived loss of the original Cyrene.",
+      "can_support": [
+        "Cyrene/Demiurge reception was polarized across character identity, romance, marketing and writing concerns."
+      ],
+      "cannot_support": [
+        "A representative sample or settled consensus"
+      ],
+      "next": "Classify comments by specific claim and check each against scenes rather than using reaction counts as proof."
+    }
+  ],
+  "philosophy_sources": [
+    {
+      "url": "https://plato.stanford.edu/archives/fall2013/entries/nietzsche/",
+      "role": "SEP archived Nietzsche overview; describes eternal recurrence as same life replayed in all detail and notes interpretive uncertainty about metaphysical vs practical readings."
+    },
+    {
+      "url": "https://plato.stanford.edu/entries/nietzsche-moral-political/",
+      "role": "SEP entry revised 2024; value creation/perfectionism and cautions about Nietzsche's anti-egalitarian, illiberal positions."
+    },
+    {
+      "url": "https://digitalcommons.denison.edu/episteme/vol19/iss1/2/",
+      "role": "Dugas, 2008, psychological-test interpretation of eternal recurrence."
+    },
+    {
+      "url": "https://doi.org/10.1080/0020174X.2019.1669976",
+      "role": "Jenkins, 2020, eternal recurrence as life affirmation opposed to pessimism."
+    },
+    {
+      "url": "https://doi.org/10.1515/nietzstu-2026-0008",
+      "role": "Loeb, 2026, argues against deflating eternal recurrence to a mere counterfactual thought experiment; takes cosmological claims seriously."
+    }
+  ],
+  "current_findings": [
+    "Strong evidence exists for a player-created Nietzsche/Phainon reading, not for an official designation or creator intent.",
+    "Nietzsche's eternal recurrence has genuine interpretive disagreement; do not reduce it to one uncontested psychological-test reading.",
+    "3.7 community criticism can be split into pacing/repetition, battle-scale payoff, character focus, philosophical interpretation, and speculative marketing/rewrite claims.",
+    "Screen-time share, causal centrality, character development, and philosophical fidelity are distinct criteria."
+  ],
+  "next_gate": "Acquire the Bilibili video's full transcript/timestamps; compare primary Nietzsche passages and G2/G0 scenes; exclude production rumors absent primary sources."
+}
