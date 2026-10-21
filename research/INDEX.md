@@ -203,3 +203,7 @@
 - [自主性与反事实效力七维审计 v0.1](deep-dives/HSR_DEMIURGE_AUTONOMY_COUNTERFACTUAL_EFFECT_V0.1.md)：将行动发起、认识自主、价值自主、拒绝能力、反事实效力、关系承认、叙事后果分开，重审DM-01至DM-07。
 - **B站来源定位修订**：已找到“昔涟的爱是欺骗”独立BV号 BV1uwCxBFEUR、“文案又犯病了”独立BV号 BV1HZyuB6ES6，并新增长篇锐评 BV1eQkzBuEKT。可定位不等于已读完整论证；B站正文抓取仍受412限制。
 - **新证据纪律**：区分“页面/标题已核实”“完整视频论证已核实”“剧情原版G0已核实”三个等级，不因来源定位成功就升级论证结论。
+
+- [白厄与尼采：从“超人/永劫轮回”标签到叙事兑现审计 v0.1](deep-dives/HSR_PHAINON_NIETZSCHE_RECEPTION_AND_NARRATIVE_EXECUTION_V0.1.md)：新增B站哲学化解读、英语社区对3.7节奏/篇幅/战斗兑现的批评与白厄粉丝社区的辩护；区分因果中心性、角色弧线、哲学准确度和制作意图。
+- [白厄/尼采跨社区接受史台账 v0.1](methods/HSR_PHAINON_NIETZSCHE_RECEPTION_LEDGER_V0.1.json)：6条社区样本 + 学术来源，明确哪些只是个体观点、哪些是制作传闻、哪些不可当作官方证据。
+- **尼采研究更新**：纳入Paul S. Loeb于2026年发表于Nietzsche-Studien的永恒轮回新解释，明确心理测试读法与较强宇宙论读法仍有学术争论；不把任何单一解释写成共识。
