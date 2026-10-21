@@ -1,0 +1,131 @@
+{
+  "schema": "hsr_demiurge_bilibili_reception_v0.1",
+  "date": "2026-10-21",
+  "scope": "Search-indexed Bilibili reception materials relating to Demiurge/Cyrene/Phainon, Amphoreus 3.7 writing, philosophical interpretation, and character portrayal.",
+  "method_limit": "Bilibili pages often return 412 to direct fetch. This ledger records searchable titles/snippets and metadata only where available. It does not claim the videos, full subtitles, comments, or danmaku were watched/read in full.",
+  "entries": [
+    {
+      "id": "BILI-01",
+      "url": "https://www.bilibili.com/video/BV1uFdwB4E1j/",
+      "title": "4.2剧情：作为本能的痛苦",
+      "creator": "老鬼梧桑",
+      "published": "2026-05-07",
+      "relevance": "The indexed series/playlist lists an item titled “昔涟的爱是欺骗，这是理解剧情最关键的钥匙” (28:11) and another titled “看不懂星铁剧情，不是你文化水平不行，是文案又犯病了” (07:26).",
+      "evidence_level": "title/playlist-index only",
+      "can_support": [
+        "There are public critical/interpretive framings about love-as-deception and writing clarity in this creator's indexed Star Rail series."
+      ],
+      "cannot_support": [
+        "The full arguments or whether they target Demiurge specifically in every respect",
+        "Any claim of community consensus"
+      ],
+      "next": "Find standalone video IDs or obtain a legal, timestamped transcript; record the author's premises and responses to counterexamples."
+    },
+    {
+      "id": "BILI-02",
+      "url": "https://www.bilibili.com/video/BV11t23BdEAq/",
+      "title": "棉花鬼叔锐评：昔涟流水高和编剧没半毛钱关系，拥有二游顶级资源，就因为编剧那点小癖好，变成了一坨！崩铁3.7剧情",
+      "creator": "Search result indicates a third-party account '别回头我是阿漂'; title attributes the critique to 棉花鬼叔",
+      "published": "2025-11-07",
+      "search_snapshot_views": 4685,
+      "evidence_level": "title/snippet only; likely a repost or clip rather than original long-form source",
+      "can_support": [
+        "A sharply negative framing separates character/marketing appeal from writing quality."
+      ],
+      "cannot_support": [
+        "That the critique's detailed reasoning is sound",
+        "That the title accurately represents the original creator's full position",
+        "That it represents the player community"
+      ],
+      "next": "Locate the original upload and compare its argument with this clip before citing claims."
+    },
+    {
+      "id": "BILI-03",
+      "url": "https://www.bilibili.com/video/BV1FjCdBwEEF/",
+      "title": "为什么说3.7是翁星最好的剧情，如我所书是什么意思",
+      "creator": "老鬼z9",
+      "published": "2025-11-16",
+      "search_snapshot_views": "约51.4万",
+      "evidence_level": "title/snippet metadata; full argument not transcribed",
+      "can_support": [
+        "A high-circulation positive interpretation exists and must be treated as a serious counter-position."
+      ],
+      "cannot_support": [
+        "That most players agree or that every argument in the video is correct"
+      ],
+      "next": "Read/watch fully and extract the strongest case for structural closure, character payoff and thematic integration."
+    },
+    {
+      "id": "BILI-04",
+      "url": "https://www.bilibili.com/video/BV1X9ZiBNEec/",
+      "title": "未竟之书！我给你带来毁灭了！",
+      "creator": "秋名FD3s",
+      "published": "2026-02-19",
+      "search_snapshot_views": 1397,
+      "evidence_level": "parody/fan-edit page metadata and snippet",
+      "can_support": [
+        "OOC/character-definition jokes circulate in fandom discourse around this arc."
+      ],
+      "cannot_support": [
+        "A direct assessment of official canon; parody is not a systematic review"
+      ],
+      "next": "Use only as reception context; do not use it as canon evidence."
+    },
+    {
+      "id": "BILI-05",
+      "url": "https://www.bilibili.com/video/BV1HM1pBLEjN/",
+      "title": "「德谬歌」的诞生始末！基于「昔涟」而生的「无名之心」爱上开拓者！",
+      "creator": "档案Archivare",
+      "published": "2025-11-05",
+      "search_snapshot_views": "约14.1万",
+      "evidence_level": "title/snippet/description",
+      "can_support": [
+        "Community theories distinguish the original Cyrene from later Demiurge-related manifestations and connect identity construction with affection for the Trailblazer."
+      ],
+      "cannot_support": [
+        "That this interpretation is official or textually conclusive"
+      ],
+      "next": "Compare each claim against G2 plot text and mark which lines are direct canon versus theory."
+    },
+    {
+      "id": "BILI-06",
+      "url": "https://www.bilibili.com/video/BV1sgnVz1E25/",
+      "title": "德谬歌到底是啥？是谁？灰白色的黎明最强伏笔揭晓！",
+      "creator": "托比昂首挺胸",
+      "published": "2025-09-26",
+      "search_snapshot_views": "约46.4万",
+      "evidence_level": "pre-finale speculation title/snippet",
+      "can_support": [
+        "Demiurge became a major subject of pre-3.7 lore/foreshadowing speculation."
+      ],
+      "cannot_support": [
+        "A verdict on the completed 3.7 character arc; the video predates the finale"
+      ],
+      "next": "Use as evidence of expectation formation, not post-finale evaluation."
+    },
+    {
+      "id": "BILI-07",
+      "url": "https://www.bilibili.com/video/BV1FfAiz8EL8/",
+      "title": "昔涟偷了白厄德谬歌的身份？！昔涟的德谬歌设定到底从何而来？为什么昔涟会是浮黎？以及那未尽的神圣婚礼仪式……",
+      "creator": "星语_祈愿",
+      "published": "2026-03-01",
+      "search_snapshot_views": "约5.8万",
+      "evidence_level": "title/snippet/description",
+      "can_support": [
+        "There are post-finale identity/relationship readings; the author explicitly frames it as personal speculation and discourages attacking official spaces."
+      ],
+      "cannot_support": [
+        "That the proposed identity theory is true or widely accepted"
+      ],
+      "next": "Record only hypotheses with a direct text anchor and a falsifier."
+    }
+  ],
+  "analysis_axes": [
+    "CR07: love as care/creation versus manipulation and value imposition",
+    "CR08: action agency versus value autonomy and the right to refuse",
+    "CR09: whether Demiurge and Phainon receive comparable narrative subjectivity",
+    "CR10: whether philosophical language changes reasoning/actions or only dignifies a predetermined sacrifice"
+  ],
+  "current_result": "No basis to claim a Bilibili consensus against Demiurge. The discoverable material contains critical framings, positive interpretations, lore speculation and parody. Current source level is reception-lead metadata, not full video argument.",
+  "next_gate": "Upgrade an entry only after obtaining the full source or a reliable timestamped transcript; extract thesis, premises, cited scenes, counterarguments, and falsifiers."
+}
