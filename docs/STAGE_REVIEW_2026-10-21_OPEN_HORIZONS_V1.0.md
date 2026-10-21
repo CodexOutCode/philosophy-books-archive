@@ -147,3 +147,21 @@
 **继续S1，但不再仅增加同义理论文章**：优先获取#134日志/万敌/遐蝶场景的初版G0音画与G1字幕；查3.7剧情最终如何分别追责实验管理员与强迫性取火种者，及受影响者是否有真正后续立场。若下轮没G0、G1或新反例，暂停该分支大段理论版本的增长并转向来源补证。**S2仍保持**#35新游戏分支观测与#36非洲/印度原典，避免视野被HSR单独占满。
 
 **证据封顶仍为G2**：两任务来自同一BWIKI编辑体系；后续轮回帮助可能是真实叙事变化，但不是两份独立剧情原版实测，也不能自动宣布作品文案已解决伦理争论。
+
+
+## S1第四轮阶段复盘：把“选择”本身作为可批判的文本机制（2026-10-21）
+
+**本轮新增**：[开拓者对话主体性v1.3](https://github.com/Urizums/Philosophy-and-Storytelling/blob/research/nous-genius-evidence-v0-2/research/deep-dives/HSR_PLAYER_AGENCY_ASSENT_ONLY_DIALOGUE_AUDIT_V1.3.md)与[三组选择台账](https://github.com/Urizums/Philosophy-and-Storytelling/blob/research/nous-genius-evidence-v0-2/research/methods/HSR_PLAYER_DIALOGUE_OPTIONALITY_LEDGER_V0.1.json)。
+
+**新观察（G2）**：3.4结尾询问开拓者是否愿意接过“全世”职责、阻止铁墓并改写结局，转录列出“我愿意/成为翁法罗斯的黎明/阻止铁墓的完成”等肯定式回应；稍后又列出“去和未来抗争/把世界交给我/一起成为救世主”等表达型选项。现有转录显示其后接同一主线继续，但并未验证所有游戏状态/隐藏标记。
+
+**双向结论**：
+- 批判：向玩家提出类似征求同意的问题，却没有显式拒绝选项，可能把“表达同意”误作“实际拥有拒绝权”；若不同承担关系从不在后续获得反馈，角色关系承诺可能只停留在语气层。
+- 欣赏：线性主线并不必然承诺多结局；表达型选项可帮助玩家扮演固定主角，且“把世界交给我”与“一起承担”有不同角色含义。汇合本身不能证明设计失败。
+- **禁止越界**：当前只能称为“G2中呈现同意式选项与汇合叙事的强迹象”，不能称为“已实测无分支”“制作组故意欺骗”或“作品主题自相矛盾”。
+
+**研究方法增量**：将选择分成表达、角色解释、关系/状态、因果/路线四类；用[Rennick & Roberts 2025](https://gamestudies.org/2502/articles/rennick_roberts_improving_optionality)、[Stang 2019](https://gamestudies.org/1901/articles/stang)、[Cardona-Rivera等2014](https://ojs.aaai.org/index.php/AIIDE/article/view/12716)作对话可选性和玩家主体性理论参照。将相同标准用于[Issue #35](https://github.com/Urizums/Philosophy-and-Storytelling/issues/35)三款对照游戏，而非只苛刻审查HSR。
+
+**来源版本纠错**：当前BWIKI剧情页自报2026-02-13更新、非官方社区维护，并给出特定oldid；HoYoverse官方3.7公告只确认篇章定位与角色简介，非逐字剧本；官方3.6说明确实记录其他任务的部分语音调整，但**不能据此声称PA选项改过**。本轮仍为G2，没有G0/G1升级。
+
+**下一工作包**：如果不能取得可比的原版实机操作，就先不把该判断升级成最终文案批评；把四类选择作为#35的统一观测表，并继续完成印度/非洲原典工区，避免单一作品占满所有研究时间。
