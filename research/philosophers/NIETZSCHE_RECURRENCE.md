@@ -54,3 +54,24 @@
 参考入口：
 - https://plato.stanford.edu/entries/nietzsche/
 - https://www.gutenberg.org/ebooks/52881 （需核验对应语言及章节，不能拿网页索引冒充校勘）
+
+
+## 第二十四阶段更新（2026-10-22）：§341的原典语境与白厄的目标型轮回
+
+新增深度报告：[《快乐的科学》§341不是“循环梗”：原典语境、生命审查与白厄的目标型轮回](../deep-dives/HSR_NIETZSCHE_GS341_EXAMEN_AND_PHAINON_REPETITION_V0.1.md)。
+
+### 原典语境
+- 已对读德文[§341《Das größte Schwergewicht》](https://www.textlog.de/nietzsche/schriften/froehliche-wissenschaft/das-groesste-schwergewicht)与Walter Kaufmann英译本。
+- 将§341放回§276（amor fati的愿望）、§278（死亡的思想）、§340（尼采对苏格拉底临终话的修辞性解读）、§342（Incipit tragoedia）的连续结构。
+- 关键区别：§341不是简单问“能不能忍”，而是问是否愿意让整段生活连同每个细节原样重来无数次；这比一般的坚强、接受或再试一次更强。
+- 学术层面并列实践性解释、宇宙论解释与Mark Higgins 2025年的Examen解释。Higgins的“灵修审查/宇宙论”读法是有文本依据的具体论证，不是共识；Loeb 2026年论文本轮仅核到摘要。
+
+### 白厄比较的修正
+按现有G2剧情转录，白厄的轮回具有目标、记忆、策略调整和对结果的干预意图，故更像**目标型循环/反复求解系统**，而不是§341所设定的完全同一重演。二者可形成哲学对话，但不应因“重复”形式相似就直接等同。
+
+**当前开放问题：** 白厄最终是重新审查目标与损失的意义，还是把一切损失继续转换为达成目标的成本？须用G0原版演出、G1原始文本与他人反对理由是否改变方案来核验。
+
+### 来源入口
+- [SEP Nietzsche（Summer 2025）§6.3](https://plato.stanford.edu/archives/sum2025/entries/nietzsche/#TheEteRecTheSam)
+- [Mark Higgins, “Nietzsche at the Deathbed…” (2025)](https://doi.org/10.1111/heyj.70010)
+- [Paul S. Loeb, “New Interpretations…” (2026)](https://doi.org/10.1515/nietzstu-2026-0008) — 本轮仅核读摘要
