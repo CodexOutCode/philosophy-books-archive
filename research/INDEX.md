@@ -73,3 +73,12 @@
 
 - [跨领域研究 v0.1：知识圆圈、孤波算法、天才研究伦理与模拟历史](games/HSR_NOUS_GENIUSES_SIMULATED_UNIVERSE_V0.1.md)：提出可检验的三段论证和八个研究节点，仍属 P1 草稿。
 - [补证与跨剧情任务](https://github.com/Urizums/Philosophy-and-Storytelling/issues/22)。
+
+## 第六阶段草稿｜博识尊—天才—模拟宇宙：跨库深描
+
+**本节尚在草稿 PR 中，若在 main 阅读应经 PR 分支打开；不代表已合并。**
+- [帕提维娅—黑塔：知识分工、知识圆圈与权杖层次 v0.2](deep-dives/HSR_PATAVIA_HERTA_KNOWLEDGE_LABOR_V0.2.md)：UD-013/016/017/018/019/020 事件六环、四组论证、强反方与撤回条件。
+- [阮·梅—螺丝咕姆：创造者义务与机器主体性 v0.1](deep-dives/HSR_RUANMEI_SCREWLLUM_CREATION_ETHICS_V0.1.md)：1.6 任务和异宠拾遗具体线索、三个伦理模型及负向对照。
+- [15 条证据审计台账 v0.2](methods/HSR_NOUS_CLAIM_LEDGER_V0.2.md)：最小断言、来源等级、反证、独立性检查。
+- [研究闭环 v0.6](../docs/HSR_RESEARCH_WORKFLOW_V0.6.md)：六维验收、红队反证和跨库来源纪律。
+- 总体仍为 P1+。原版客户端核验为 0；不得把二手任务转录、研究卡或模型中“发生的故事”当作真实宇宙必定如此。
