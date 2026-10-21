@@ -135,3 +135,12 @@
 - 对 Akoko/Chaungo 两例做解释审计：SEP 的“合作共同性”和“符合论式真理”是有根据的二手解释，但在未核对 Oruka 原书完整访谈前，不把它们提升为完整理论或群体共识。
 - [可机读证据台账](methods/ORUKA_HOUNTONDJI_TRANSLATION_CLAIM_LEDGER_V0.1.json)：10项论断分别记录来源类型、能支持什么、不能支持什么与撤回条件。
 - **未完成**：Open Library 已定位 Oruka 1990 年书目与借阅/馆藏入口，但本轮没有取得/阅读全文；Issue #36 保持开放。下一步先核对第111、141页访谈上下文，再读 Hountondji 不同版本与 Irikefe 全文。
+
+
+## 开放视野研究 VII：转录不是中性容器——Hountondji、Oruka与哲学方法（2026-10-22）
+
+- [《转录不是中性容器：Hountondji、Oruka与哲学方法的双重难题》](philosophers/ORUKA_HOUNTONDJI_TRANSCRIPTION_HINGE_AND_METHOD_CRITIQUE_V0.1.md)：直接对读 Hountondji《African Philosophy: Myth and Reality》1996 第二版序言及第四章，聚焦“个体哲学表达”与“可累积的公共理论传统”的区别。
+- 新发现：Hountondji 一方面承认口头哲学表达并未被排除，并在序言中直接将系统转录与 Oruka 的哲学贤者研究联系起来；另一方面仍主张书写/档案对于批判性哲学传统的累积至关重要。因此，不能把他简单写成“口述不算哲学”，也不能说他已全面撤回书写/档案的中心论点。
+- 对 Oruka 方法加入具体反向审计：民间贤者/哲学贤者二分可能过硬；研究者选择、提问、翻译、编辑和呈现会塑造材料；性别、年龄、城乡样本及法律证言中的传统描述都需独立核查。
+- [10项论断证据台账](methods/ORUKA_HOUNTONDJI_TRANSCRIPTION_CLAIM_LEDGER_V0.1.json)为每条论断列出证据类型、局限与可推翻条件。
+- **未完成**：Oruka 1990 原书相关访谈页仍未取得可合法访问的完整文本；没有把二手呈现冒称原书核验。Issue #36 继续开放。
