@@ -112,3 +112,10 @@
 - [主线PR #23 v1.2《说“不”的人真正改变了什么？》](https://github.com/Urizums/Philosophy-and-Storytelling/blob/research/nous-genius-evidence-v0-2/research/deep-dives/HSR_PHAINON_OPPOSITION_CAUSALITY_OPTIMIZATION_V1.2.md)：针对#134、#108642、#2003432等场景区分不同反对者的声音、行动、局部结果和对长期救世规划的真实影响；并审查实验日志中管理员明知心智风险却放任、关闭警告的责任。
 - [八节点可机读因果台账](https://github.com/Urizums/Philosophy-and-Storytelling/blob/research/nous-genius-evidence-v0-2/research/methods/HSR_PHAINON_OPPOSITION_CAUSAL_LEDGER_V0.1.json)与[本分支证据闸门扩展](methods/CROSS_BRANCH_CLAIM_GATE_V0.1.md)：**0.00018并非死亡概率/人格数值**，白厄在#108642仍谈及恻隐；不同轮回中赛飞儿/遐蝶帮助也不能自动擦掉之前轮次的反对。
 - [S1第三轮阶段结论](../docs/STAGE_REVIEW_2026-10-21_OPEN_HORIZONS_V1.0.md)：没有G0/G1新材料，仍为G2细读与[SEP Value Pluralism](https://plato.stanford.edu/entries/value-pluralism/)、[Goodhart失效分类](https://arxiv.org/abs/1803.04585)的**解释性类比**；继续按主计划一主两副推进。
+
+
+## 开放视野研究 IV：印度人格原典对读（2026-10-21）
+
+- [《内在主宰与非我：两份印度哲学原典的有限对读》](philosophers/INDIAN_SELF_PERSONHOOD_PRIMARY_COMPARISON_V0.2.md)：初步核对《广林奥义书》3.7.22–23与《相应部》SN 22.59《无我相经》的梵/巴利文本和可访问译文，分开常住ātman的内在主宰论与五蕴无我论证。
+- 与 [Oruka/印度人格论争草稿](philosophers/ORUKA_INDIAN_PERSONHOOD_PLURALISM_V0.1.md)共同阅读；本轮**已实际完成文本层对读**，但没有完成批判版/手稿异文校勘，也未取得Oruka 1990原书。Issue #36继续开放。
+- 对游戏研究的意义仅是提供互相竞争的问题：记忆/名字/身体的连续不自动等于同一性，否定恒常自我也不自动否定因果责任或道德地位。**没有证据说明星穹铁道创作者引用这些印度文本。**
