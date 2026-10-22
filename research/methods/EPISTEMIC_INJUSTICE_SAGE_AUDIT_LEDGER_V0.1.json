@@ -1,0 +1,104 @@
+{
+  "schema": "epistemic_injustice_sage_audit_ledger_v0.1",
+  "date": "2026-10-22",
+  "scope": "Epistemic injustice as a testable framework for Oruka's sage philosophy and the mediated Socrates comparison",
+  "evidence_policy": "Conceptual framework is not itself proof of injustice. Separate primary-source uncertainty, warranted criticism, credibility prejudice, interpretive exclusion and institutional uptake. Do not infer author intent from outcomes alone.",
+  "claims": [
+    {
+      "id": "EJ-01",
+      "claim": "Testimonial injustice concerns a credibility deficit caused by identity prejudice, not merely disagreement or a negative evaluation.",
+      "source": "Miranda Fricker, Epistemic Injustice (2007), https://global.oup.com/academic/product/epistemic-injustice-9780198237907",
+      "source_type": "P3 established philosophical framework; original book is cited as a source but not reread chapter-by-chapter in this pass",
+      "status": "framework_definition",
+      "limit": "Must establish a relevant prejudice and its role in the credibility judgement; cannot be inferred from disagreement alone.",
+      "falsifier": "Case analysis shows credibility was reduced for independent, relevant evidence reasons and comparable standards were applied consistently."
+    },
+    {
+      "id": "EJ-02",
+      "claim": "Hermeneutical injustice concerns structural gaps in shared interpretive resources that unfairly disadvantage people in making their experience intelligible.",
+      "source": "Fricker, Epistemic Injustice (2007), publisher entry above",
+      "source_type": "P3 established philosophical framework",
+      "status": "framework_definition",
+      "limit": "A translation problem or unfamiliar concept is not automatically structural hermeneutical injustice.",
+      "falsifier": "Evidence shows the interpretive gap is temporary and not tied to unequal participation or systematic disadvantage."
+    },
+    {
+      "id": "EJ-03",
+      "claim": "Dotson's work on epistemic violence and silencing motivates distinguishing absence of speech, misinterpretation, non-uptake and constraints on speaking.",
+      "source": "Kristie Dotson, 'Tracking Epistemic Violence, Tracking Practices of Silencing' (2011), https://doi.org/10.1111/j.1527-2001.2011.01177.x",
+      "source_type": "P3 scholarly article; cited as conceptual source, not fully reread in this pass",
+      "status": "framework_extension",
+      "limit": "Do not infer deliberate suppression from a missing passage without records of the communication process.",
+      "falsifier": "Full case evidence shows the missing material was never expressed or the alleged mechanism is absent."
+    },
+    {
+      "id": "EJ-04",
+      "claim": "Oruka's named interviews were designed in part to counter anonymous and unanimous accounts of African thought and to preserve individual reasoning.",
+      "source": "SEP, African Sage Philosophy, https://plato.stanford.edu/entries/african-sage/; IEP, https://iep.utm.edu/afr-sage/",
+      "source_type": "P3 scholarly reference accounts",
+      "status": "supported_as_project_aim",
+      "limit": "A project's aim does not prove it was achieved in every interview or publication.",
+      "falsifier": "Primary materials show the relevant publication did not preserve individual attribution or critical differences."
+    },
+    {
+      "id": "EJ-05",
+      "claim": "Oruka's folk-sage/philosophic-sage distinction and academic selection/translation practices may themselves create thresholds of recognized philosophical agency.",
+      "source": "IEP, African Sage Philosophy, https://iep.utm.edu/afr-sage/",
+      "source_type": "P3 scholarly overview plus project inference",
+      "status": "plausible_methodological_risk",
+      "limit": "Classification can be analytically useful and need not be unjust if applied transparently, locally and revisably.",
+      "falsifier": "Full records show categories are provisional, context-specific, open to correction, and do not erase counterexamples."
+    },
+    {
+      "id": "EJ-06",
+      "claim": "Socrates' canonical reception rests on mediated and conflicting sources, but these sources differ materially from interview transcripts of living sages.",
+      "source": "SEP, Socrates, https://plato.stanford.edu/entries/socrates/; SEP, African Sage Philosophy, https://plato.stanford.edu/entries/african-sage/",
+      "source_type": "P3 scholarly reference accounts",
+      "status": "supported_with_non-equivalence",
+      "limit": "Shared mediation alone does not establish a double standard; historical context and genres differ.",
+      "falsifier": "Detailed source comparison shows the claimed shared mediation issue is not present in one of the cases."
+    },
+    {
+      "id": "EJ-07",
+      "claim": "Current evidence does not establish a universal double standard in how academic philosophy treats canonical Greek and African sage materials.",
+      "source": "Project synthesis of SEP/IEP accounts and the methodological distinctions in this ledger",
+      "source_type": "P5 project inference",
+      "status": "not_proven; retain_as_hypothesis",
+      "limit": "The absence of proof in this pass is not proof that no such asymmetry exists.",
+      "falsifier": "A systematic corpus of comparable syllabi, peer-reviewed evaluations and citations shows persistent asymmetric criteria after controlling for source type and context."
+    },
+    {
+      "id": "EJ-08",
+      "claim": "A useful audit should separate attribution, credibility reasoning, translation/classification, interpretive participation, uptake, and counterevidence rather than collapse them into one bias score.",
+      "source": "Project method proposal based on EJ-01 through EJ-07",
+      "source_type": "P5 methodological proposal",
+      "status": "provisional_protocol",
+      "limit": "Must be tested on positive and negative cases to ensure it does not treat every critique as injustice.",
+      "falsifier": "Pilot coding shows the categories fail to distinguish warranted criticism from identity-based credibility discount or cannot be applied consistently."
+    },
+    {
+      "id": "EJ-09",
+      "claim": "The framework itself can be misused to immunize a favored tradition from critique or to infer motives from unequal outcomes.",
+      "source": "Project methodological caution; compare Fricker and Medina framework literature",
+      "source_type": "P5 methodological inference",
+      "status": "risk_control",
+      "limit": "This caution does not imply all claims of epistemic injustice are overstatements.",
+      "falsifier": "Not applicable as a universal claim; each alleged misuse must be demonstrated in context."
+    },
+    {
+      "id": "EJ-10",
+      "claim": "The next useful empirical step is a matched close reading of one Socrates attribution study and one Oruka sage-interview evaluation, including negative cases on both sides.",
+      "source": "Project research design",
+      "source_type": "P5 research plan",
+      "status": "open",
+      "limit": "If the sources are not sufficiently comparable, report the mismatch instead of forcing a numerical comparison.",
+      "falsifier": "A source search finds no adequate pair; then retain the hypothesis and redesign the comparison."
+    }
+  ],
+  "next_evidence_gates": [
+    "Select one scholarly discussion that carefully limits claims about the historical Socrates and one that evaluates the philosophical quality or method of an Oruka interview; code both with the same qualitative categories.",
+    "Include a negative case where a canonical source is criticized for weak attribution and a negative case where a marginalized source receives a well-supported criticism.",
+    "Retrieve Oruka 1990 original interview context before upgrading claims about specific sages.",
+    "If comparable scholarly-evaluation records cannot be found, do not infer a systemic double standard from encyclopedia status or historical canon position alone."
+  ]
+}
