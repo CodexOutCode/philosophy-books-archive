@@ -1,0 +1,87 @@
+{
+  "schema": "socrates_oruka_mediation_claim_ledger_v0.1",
+  "date": "2026-10-22",
+  "scope": "Comparative audit of mediated speech, attribution, canon formation, and philosophy status",
+  "evidence_policy": "The SEP and IEP entries are secondary scholarly references. Their quotations from Oruka do not equal independent verification of Oruka's full original pages. Do not equate Plato's literary dialogues with verbatim interview transcripts.",
+  "claims": [
+    {
+      "id": "SO-01",
+      "claim": "Socrates wrote no surviving philosophical works, and our knowledge of him comes from second-hand sources whose representations are disputed.",
+      "source": "https://plato.stanford.edu/entries/socrates/",
+      "source_type": "P3 scholarly reference entry",
+      "status": "supported_as_scholarly_summary",
+      "limit": "Does not establish which specific Platonic statement is historically authentic without case-by-case analysis.",
+      "falsifier": "A newly authenticated primary text by Socrates is discovered, or the SEP account is shown to misstate the source base."
+    },
+    {
+      "id": "SO-02",
+      "claim": "The historical Socrates, Plato's literary-philosophical Socrates, Xenophon's Socrates, and Aristophanes's comic Socrates must not be treated as identical without argument.",
+      "source": "https://plato.stanford.edu/entries/socrates/",
+      "source_type": "P3 scholarly reference entry",
+      "status": "supported",
+      "limit": "Differences in genre do not make every source equally unreliable; specific claims need separate evaluation.",
+      "falsifier": "Detailed source analysis shows that the selected disputed claim is independently and consistently attested."
+    },
+    {
+      "id": "SO-03",
+      "claim": "Oruka explicitly compared the later recognition of Greek sages' sayings through commentary with the marginalization of African sages' sayings, and compared his dialogic method with early Platonic dialogues.",
+      "source": "https://plato.stanford.edu/entries/african-sage/",
+      "source_type": "P3 SEP account quoting/summarizing Oruka 1990",
+      "status": "supported_as_reported_by_SEP",
+      "limit": "Oruka's original argument and exact context have not been independently checked in this pass.",
+      "falsifier": "Full Oruka text shows the SEP paraphrase materially misstates his claim or context."
+    },
+    {
+      "id": "SO-04",
+      "claim": "The similarity between mediated Socratic and sage-philosophy materials raises a testable question about asymmetric standards of philosophical attribution and admission to the canon.",
+      "source": "Project inference based on SO-01 to SO-03",
+      "source_type": "P5 methodological hypothesis",
+      "status": "open_hypothesis",
+      "limit": "Surface similarity alone does not prove a general Eurocentric double standard; genres, evidence, preservation, historical context and institutions differ.",
+      "falsifier": "Comparative review of actual scholarship shows that relevant works apply equivalent standards and the apparent difference is explained by source-specific evidence."
+    },
+    {
+      "id": "SO-05",
+      "claim": "Historical attribution confidence and philosophical argument quality should be recorded as separate dimensions.",
+      "source": "Project methodological proposal",
+      "source_type": "P5 framework",
+      "status": "provisional",
+      "limit": "Some questions of argument quality depend on authorial context; the dimensions are analytically distinct but not wholly independent.",
+      "falsifier": "Test cases show the distinction consistently obscures relevant evidence rather than clarifying it."
+    },
+    {
+      "id": "SO-06",
+      "claim": "A person's capacity for philosophical reflection, a particular work containing philosophical argument, and the existence of a systematic philosophical tradition are three distinct claims.",
+      "source": "SEP on African Sage Philosophy and the reported Bodunrin critique; project synthesis",
+      "source_type": "P3 secondary source plus P5 inference",
+      "status": "supported_as_analytical_distinction",
+      "limit": "The boundaries between the three claims require argument in individual cases.",
+      "falsifier": "A clear case shows that the distinctions cannot be meaningfully separated for the question under review."
+    },
+    {
+      "id": "SO-07",
+      "claim": "The Socrates comparison cannot be used to dismiss all methodological criticism of Oruka's interviews.",
+      "source": "Project synthesis",
+      "source_type": "P5 counterargument",
+      "status": "provisional_guardrail",
+      "limit": "Must be tested against actual primary transcripts and specific critiques.",
+      "falsifier": "None in the abstract; this is a constraint on inference, not an empirical claim."
+    },
+    {
+      "id": "SO-08",
+      "claim": "A defensible test of unequal standards needs concrete comparative materials such as textbooks, peer-reviewed analyses, attribution arguments, translation histories and curricula.",
+      "source": "Project research design",
+      "source_type": "P5 method",
+      "status": "next_evidence_gate",
+      "limit": "Citation counts alone cannot establish bias because preservation, language access, age, publication infrastructure and field size also matter.",
+      "falsifier": "A validated alternative research design measures the alleged asymmetry more directly."
+    }
+  ],
+  "next_evidence_gates": [
+    "Acquire a lawful complete copy of Oruka 1990 and verify pp.111 and 141 in context.",
+    "Select a disputed claim about historical Socrates and compare Plato, Xenophon and Aristophanes, separating genre and attribution confidence.",
+    "Pair one scholarly treatment of a pre-Socratic fragment with one scholarly treatment of an Oruka sage interview and code the standards each uses.",
+    "Test a counterexample where a Western oral/mediated tradition is treated strictly and an African sage text is treated with sustained scholarly engagement.",
+    "If no comparable evaluation texts are available, retain the claim as a hypothesis and do not generalize."
+  ]
+}
