@@ -13,3 +13,6 @@
 - evidence-map.svg：现代证据适配关系，不把所有边都叫证伪。
 - claim-workbench.canvas：按JSON Canvas 1.0字段导出可编辑节点/边；本轮已做结构检查，尚未在Obsidian等第三方应用导入测试，不声称应用兼容性实测通过。
 - DOT文件可用Graphviz编辑重绘；软件候选与官方许可见TOOL-CANDIDATES.md。
+
+## 句级精读样例
+sentence-close-reading.pdf 为3组11完整句的12页读本，每句原文与六维批注分开；正文源数据在02-annotations/sentence-samples/，SHA/字符区间可复核。它不替代原定30观点，也不声明全书逐句覆盖。

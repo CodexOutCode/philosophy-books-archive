@@ -1,0 +1,15 @@
+{
+  "claims": 30,
+  "context_records_including_repeats": 202,
+  "sentence_groups": 3,
+  "sentences": 11,
+  "full_reader_pages": 32,
+  "sentence_reader_pages": 12,
+  "sentence_sha256": "e4d043de034c650c5e191cac9a1cccb2dfa2325ba0eff2b000fbad785c156d9c",
+  "sentence_pdf_sha256": "3d03a809e232e91667fc699dec135e1c1db835a0730599755768781614181283",
+  "relative_markdown_links_broken": [],
+  "python_syntax": "pass",
+  "scope": "First-round delivery acceptance; not full-book sentence coverage or a systematic empirical review.",
+  "source_path_base": "books/le-bon-1895",
+  "source_card_fragment": "removed invalid automatic anchor"
+}
