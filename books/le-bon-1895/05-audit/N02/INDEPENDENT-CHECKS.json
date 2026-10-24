@@ -1,0 +1,12 @@
+{
+  "target_contexts_checked": 18,
+  "historical_files_unchanged": 12,
+  "json_markdown_fields_equal": true,
+  "graph_nodes": 40,
+  "graph_edges": 86,
+  "canvas_matching": true,
+  "pdf_pages": 32,
+  "pdf_m09_m10_doi_links": true,
+  "pdf_sha256": "8916eef34b3ff84a9c5b2a1f42de5c0fcc041f565a052c3e29bc06da4b5c94d0",
+  "limits": "Independent read-only consistency check, not statistical reproduction or remote Git audit."
+}

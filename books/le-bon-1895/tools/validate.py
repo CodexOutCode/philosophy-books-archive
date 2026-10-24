@@ -1,6 +1,8 @@
 """Local integrity checks. Does not assert empirical truth, peer review, or GitHub CI success."""
 from pathlib import Path
-import json,hashlib
+import json,hashlib,argparse
+parser=argparse.ArgumentParser();parser.add_argument("--output",help="New report path relative to book root; refuses to replace existing files")
+args=parser.parse_args()
 B=Path(__file__).resolve().parents[1]
 A=json.loads((B/'02-annotations/annotations.json').read_text())
 I={p['id']:p for p in json.loads((B/'01-sources/paragraph-index.json').read_text())}
@@ -12,7 +14,7 @@ for c in A:
  for p in c['primary_context']:
   assert hashlib.sha256(p['text'].encode()).hexdigest()==p['sha256']==I[p['id']]['sha256'],p['id']
 G=json.loads((B/'04-visuals/argument-network-complete.json').read_text());N={n['id'] for n in G['nodes']}
-assert len(N)==len(G['nodes'])==38
+assert len(N)==len(G['nodes'])==40
 for n in G['nodes']:
  if n['kind']=='annotation':
   c=next(x for x in A if x['id']==n['id']);assert n['verdict']==c['verdict'] and n['label']==c['title'] and n['anchors']==c['anchors']
@@ -27,4 +29,9 @@ assert len({e['id'] for e in C['edges']})==len(C['edges'])
 assert all(n['width']>0 and n['height']>0 for n in C['nodes'])
 assert all(n['type'] in {'text','link'} for n in C['nodes'])
 report={'claims':len(A),'all_quotes_exact':True,'all_context_hashes_match_index':True,'all_anchors_resolve':True,'revision_triggers':30,'graph_nodes':len(N),'graph_edges':len(G['edges']),'canvas_structure_checks':True,'pdf_sha256':hashlib.sha256((B/'04-visuals/annotated-reader-30.pdf').read_bytes()).hexdigest(),'limits':'Local integrity only. Canvas not tested inside third-party apps; source truth and visual layout require separate review. No external CI claim.'}
-(B/'05-audit/CHECKS-N01.json').write_text(json.dumps(report,ensure_ascii=False,indent=2));print(json.dumps(report,ensure_ascii=False))
+if args.output:
+ p=(B/args.output).resolve()
+ if not p.is_relative_to((B/'05-audit').resolve()):raise ValueError('Report must be within 05-audit')
+ if p.exists():raise FileExistsError('Refusing to overwrite an existing audit report')
+ p.parent.mkdir(parents=True,exist_ok=True);p.write_text(json.dumps(report,ensure_ascii=False,indent=2))
+print(json.dumps(report,ensure_ascii=False))

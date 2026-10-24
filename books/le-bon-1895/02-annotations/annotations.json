@@ -285,24 +285,37 @@
     "id": "LB-08",
     "title": "从共有普通品质推到智力必然下降",
     "anchors": [
+      "B1C1-P004",
+      "B1C1-P011",
       "B1C1-P017",
       "B1C1-P018",
       "B1C1-P019",
+      "B1C1-P020",
       "B1C1-P030"
     ],
     "quote_fr": "la foule est toujours intellectuellement inférieure à l'homme isolé",
     "translation_zh": "群体在智力上总是低于孤立的个人。（自译，节引）",
-    "argument_reconstruction": "成员相似的情感本能被共享，个人专业能力消失，所以集体不能做需要高智力的事。",
-    "critical_annotation": "共享情感不蕴含无法交换互补信息；“何种个人”作为基线也未固定：最好成员、平均成员还是同一成员独自完成同一任务？作者在本章同时限定完全组织状态，不能用任意专家团队反例草率驳倒，但把所有有利反例改称“非群体”也会形成免疫。",
-    "conditions_and_alternative": "需先定任务、正确性标准、相同时间资源、人数和信息条件，再比较。现代集体智慧研究待扩展，不在没有读取数据时声称已定量证伪。",
-    "verdict": "普遍降智结论缺少操作化和排他推理；不是对一切群体表现的已证定律。",
-    "confidence": "高（定义/推理缺口）；具体任务效应待证。",
+    "argument_reconstruction": "作者由共享情感本能推到个人智力特长消失，但P020承认仅共享普通品质只会平均，尚需解释新特征。其心理群体有状态限定，本章主要考察完全组织阶段，不能泛指任意多人团队。",
+    "critical_annotation": "共享品质不排除互补信息整合。关键是与哪个个人相比：平均人、这组最强成员，还是独立个体抽样形成的最好基线？现代互动解题研究允许交流组合理由，但独立样本的最佳基线不是同组成员实测前测；另一类任务中，分散信息下的讨论未充分纠正初始偏好。两者都不能直接推出街头群众智力高低。",
+    "conditions_and_alternative": "先定心理状态、任务与正确性指标；区分钟表时间、总人时、人数机会和信息配置。唯一答案任务的解题轮次不是智商或实际速度；信息互补也不保证被分享或采纳。不能见表现好就事后把样本改称非群体。",
+    "verdict": "全称降智缺少固定基线；互动既可改善也可失效，不能据窄任务裁定一切心理群体。",
+    "confidence": "高（基线与论域区分）；现代结果只适配所测任务，非全称实证裁决。",
     "related_claims": [
       6,
       7,
       10
     ],
     "primary_context": [
+      {
+        "id": "B1C1-P004",
+        "text": "Au point de vue psychologique, l'expression foule [p. 12] prend une signification tout autre. Dans certaines circonstances données, et seulement dans ces circonstances, une agglomération d'hommes possède des caractères nouveaux fort différents de ceux des individus composant cette agglomération. La personnalité consciente s'évanouit, les sentiments et les idées de toutes les unités sont orientés dans une même direction. Il se forme une âme collective, transitoire sans doute, mais présentant des caractères très nets. La collectivité est alors devenue ce que, faute d'une expression meilleure, j'appellerai une foule organisée, ou, si l'on préfère, une foule psychologique. Elle forme un seul être et se trouve soumise à la loi de l'unité mentale des foules.",
+        "sha256": "e092055db16b2423612f11afc30e38149ca6a44fdecd25c10ed78a75f3958a54"
+      },
+      {
+        "id": "B1C1-P011",
+        "text": "Ne pouvant étudier ici tous les degrés d'organisation des foules, nous les envisagerons surtout ces dernières dans leur phase de complète organisation. Nous verrons ainsi ce qu'elles peuvent devenir mais non ce qu'elles sont toujours. C'est seulement à cette phase avancée d'organisation que, sur le fonds invariable et dominant de la race, se superposent certains caractères nouveaux et spéciaux, et que se produit l'orientation de tous les sentiments et pensées de la collectivité dans une direction identique. C'est alors seulement que se manifeste ce que j'ai nommé plus haut, la loi psychologique de l'unité mentale des foules.",
+        "sha256": "b543eab1f47f214df05cebb926945d7e6f493bcd5699835b5bca2f3e6c9c4302"
+      },
       {
         "id": "B1C1-P017",
         "text": "C'est surtout par les éléments inconscients qui forment l'âme d'une race, que se ressemblent tous les individus de cette race, et c'est principalement par les éléments conscients, fruits de l'éducation mais surtout d'une hérédité exceptionnelle, qu'ils diffèrent. Les hommes les plus dissemblables par leur intelligence ont des instincts, des passions, des sentiments fort semblables. Dans tout ce qui est matière de sentiment: religion, politique, morale, affections et antipathies, etc., [p. 17] les hommes les plus éminents ne dépassent que bien rarement le niveau des individus les plus ordinaires. Entre un grand mathématicien et son bottier il peut exister un abîme au point de vue intellectuel, mais au point de vue du caractère la différence est le plus souvent nulle ou très faible.",
@@ -319,16 +332,24 @@
         "sha256": "ef589b04895d554adf80354f7374a52f6855aa91d520537d5788a4ff7d0dfb7b"
       },
       {
+        "id": "B1C1-P020",
+        "text": "Mais si les individus en foule se bornaient à mettre en commun les qualités ordinaires dont chacun d'eux a sa part, il y aurait simplement moyenne, et non, comme nous l'avons dit, création de caractères nouveaux. [p. 18] Comment s'établissent ces caractères nouveaux? C'est ce que nous devons rechercher maintenant.",
+        "sha256": "eaa5c2d35297bc0f516af826385558206540fe7090a246d891d2233242ca71f0"
+      },
+      {
         "id": "B1C1-P030",
         "text": "Concluons de ce qui précède, que la foule est toujours intellectuellement inférieure à l'homme isolé, mais que, au point de vue des sentiments et des actes que ces sentiments provoquent, elle peut, suivant les circonstances, être meilleure ou pire. Tout dépend de la façon dont la foule est suggestionnée. C'est là ce qu'ont parfaitement méconnu les écrivains qui n'ont étudié les foules qu'au point de vue criminel. La foule est souvent criminelle, sans doute, mais souvent aussi elle est héroïque. Ce sont surtout les foules qu'on amène à se faire tuer pour le triomphe d'une croyance ou d'une idée, qu'on enthousiasme pour la gloire et l'honneur, [p. 22] qu'on entraîne presque sans pain et sans armes comme à l'âge des croisades, pour délivrer de l'infidèle le tombeau d'un Dieu, ou comme en 93, pour défendre le sol de la patrie. Héroïsmes un peu inconscients, sans doute, mais c'est avec ces héroïsmes-là que se fait l'histoire. S'il ne fallait mettre à l'actif des peuples que les grandes actions froidement raisonnées, les annales du monde en enregistreraient bien peu.",
         "sha256": "62e57e6349a6369b0b31cca73271f3a918ea2f0c6b174cae37a205e417e2e48f"
       }
     ],
     "source": "S01",
-    "review_status": "独立内容复核通过；已随PR #1/#2合并并核main",
-    "empirical_scope": "本条首先完成文本与论证审查；现代证据另列，未核材料不冒作实证裁决。",
-    "revision_trigger": "若同任务同资源、事先定义的心理群体相对明确个体基线持续劣化，支持该任务范围结论；若可靠改善且不能事后排除样本，则限制全称降智论。",
-    "modern_sources": []
+    "review_status": "N02独立内容/视觉审核通过，待正常合并并核main；旧阶段审计保留",
+    "empirical_scope": "M09比较讨论组与独立个体构成的名义最佳基线；M10比较共享/分散资料下的组间选择，非群体对个人，其优选候选人不是逻辑唯一正确答案。均未直接测作者心理群体状态。",
+    "revision_trigger": "事先定义的心理状态、同任务与明确资源基线若可重复产生损害或改善，才支持该条件判断；不能由一次有利成绩定义群体不存在。",
+    "modern_sources": [
+      "M09",
+      "M10"
+    ]
   },
   {
     "id": "LB-09",
@@ -1800,6 +1821,7 @@
     "id": "LB-29",
     "title": "议会不是时刻都像群众：作者自己的重要限缩",
     "anchors": [
+      "B3C5-P004",
       "B3C5-P008",
       "B3C5-P009",
       "B3C5-P010",
@@ -1814,8 +1836,8 @@
     "quote_fr": "Elles ne sont foules qu'à certains moments.",
     "translation_zh": "它们只在某些时刻才是群体。（本项目自译。）",
     "argument_reconstruction": "议会章列举情绪激烈、意见简化和领袖影响，随后作两重限定：地方利益使议员立场难被现场演说改变；许多时候议员仍保留个性，议会能够形成优秀技术法律。作者还明确称议会是各民族已找到的最佳治理和抵御个人专制的办法。",
-    "critical_annotation": "这些限定不是可省略的小注，它们表明作者并未声称任何多人议事都必然失去判断。问题在于他一面承认优良立法，一面把好结果全部归给独处的专家，把糟糕修正归给集体，并断言集体作品永远更差。若是否“成为群体”由结果好坏倒推，规律便难受反例检验。议员根据选区利益投票，被一律称作此前“暗示”，也可能遮蔽明确激励与有意代表。P019甚至说若考虑实际服务便不再是群体，更显概念边界需要外部标准。",
-    "conditions_and_alternative": "先定义可观察的激动程度、讨论规则和参与结构，再比较独立起草、委员会审查、公开辩论及表决的各自贡献；不能只把最后成文算作一人作品。可保留“议会行为随议题和情境变化”的贡献，同时让协作能改进或损害草案两种结果都进入检验。",
+    "critical_annotation": "这些限定表明作者未说任何多人议事都必然丧失判断。作者将这里的优秀技术法律归于独处专家，却把坏修订归给集体。若按结果倒推是否成为群体，就难受反例检验。现代任务实验不足以裁定议会绩效；应分别比较独立起草、交换信息、纠错与采纳，不预设功过归属。",
+    "conditions_and_alternative": "先以激动程度、讨论规则和参与结构定义情境，再评独立起草、委员会审查和表决。专家提出方案，不保证其他人接触、理解或采纳；也不能把最终改善全部归单人。保留作者制度比较中的议会优点。",
     "verdict": "情境限定与现实制度比较应保留；用定义排除理性协作、把功归个体而过归群体会削弱理论。",
     "confidence": "高（明确限定及归因不对称）；未裁定任何现实议会的整体绩效。",
     "related_claims": [
@@ -1829,6 +1851,11 @@
       28
     ],
     "primary_context": [
+      {
+        "id": "B3C5-P004",
+        "text": "Le régime parlementaire représente d'ailleurs l'idéal de tous les peuples civilisés modernes. Il traduit cette idée, psychologiquement erronée mais généralement admise, que beaucoup d'hommes réunis sont bien plus capables qu'un petit nombre de prendre une décision sage et indépendante sur un sujet donné.",
+        "sha256": "9af0721308716a7d100b31e31db514cb4d1db759f251e3d3083b230055e3fba6"
+      },
       {
         "id": "B3C5-P008",
         "text": "Les foules parlementaires sont très suggestibles; et, comme pour toutes les foules, la suggestion émane de meneurs possédant du prestige; mais, dans les assemblées parlementaires, la suggestibilité a des limites très nettes qu'il importe de marquer.",
@@ -1881,10 +1908,13 @@
       }
     ],
     "source": "S01",
-    "review_status": "独立内容复核通过；已随PR #1/#2合并并核main",
-    "empirical_scope": "本条完成原典与论证层面的候选批注。现代实证尚未在本条核读，不以当代术语代替作者概念，也不把逻辑质疑写成已完成的经验反证。",
+    "review_status": "N02独立内容/视觉审核通过，待正常合并并核main；旧阶段审计保留",
+    "empirical_scope": "M09/M10仅提供任务与信息基线的有限方法参照，不直接检验议会、法案质量或政治治理；不能把实验中的正确答案套在价值冲突问题上。",
     "revision_trigger": "若在事先定义的群体状态下，协作持续损害同质任务结果，可支持条件性下降；经过审查改进的草案应计入集体贡献，不能自动改称个人作品。",
-    "modern_sources": []
+    "modern_sources": [
+      "M09",
+      "M10"
+    ]
   },
   {
     "id": "LB-30",

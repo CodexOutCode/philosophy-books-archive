@@ -124,3 +124,7 @@ Postmes, T., & Spears, R. (1998). *Deindividuation and Antinormative Behavior: A
 
 ## N01增补索引
 M07（Gabbert等2003）与M08（Vredeveldt等2017）见[N01证言源卡](N01-WITNESS-EVIDENCE.md)，两篇完整方法核读；原先六张源卡不被重写为系统综述。
+
+
+## N02源卡索引
+新增M09（Laughlin等2006）和M10（Stasser与Titus1985）见[N02共同任务证据](N02-GROUP-EVIDENCE.md)，全文方法/基线/指标/表注争议单列；现代完整源卡现10项，仍非系统综述。

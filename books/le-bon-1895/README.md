@@ -15,3 +15,7 @@ PDF/网图提供辅助阅读，不替代原典与正文。首轮固定30条；�
 
 ## N01证言深化
 首轮已验收100/100。N01是单独有界阶段，见[计划与验收](00-control/N01-PLAN.md)、[证言源卡](01-sources/N01-WITNESS-EVIDENCE.md)、[原句与机制对照](03-comparisons/N01-WITNESS-DEPENDENCE.md)。现代来源现8项、完整图38节点82关系；先前阶段数据保留在审核文件及Git历史，不混为当时已完成内容。
+
+
+## N02共同任务深化
+N01已通过PR #4验收100。N02另立口径，见[计划](00-control/N02-PLAN.md)、[互动任务源卡](01-sources/N02-GROUP-EVIDENCE.md)、[原典与基线细读](03-comparisons/N02-GROUP-TASKS.md)。当前完整版图40节点86关系，读本仍32页；各阶段历史计数以对应审计和提交为准。

@@ -1,0 +1,19 @@
+{
+  "base_main": "dfd8be764f0ba4f52e25fba312b4dc56d60a342a",
+  "all_unchanged": true,
+  "existing_report_write_rejected": true,
+  "frozen_reports": {
+    "05-audit/REVIEW-INTEGRATION.md": "0e2f2a9eaabefb43898d53d354efc507d0e36f3a3a34e2c199adae16d12880e0",
+    "05-audit/CHECKS-INTEGRATION.json": "eb786e97fe3ef9b654658b3cc400252796eb18c805fd26326256ecd5a3154014",
+    "05-audit/CHECKS-N01.json": "43680f49701aa0ffc2f5e8340754aec6e8ff92793eea56744797b894a8257efa",
+    "05-audit/CHECKS-02.json": "5e2b8a5f7579952d9a6313ecd4928d88173fefa73d62a32e27713676770193cb",
+    "05-audit/REVIEW-02.md": "93d06e041fe2db983ed157a988061c427580593e2aee95b29fc8a7fd576c9d54",
+    "05-audit/REVIEW-N01.md": "71c2547ddf0c805987c00a2e547124708327551e5aa8aa6d89287f3994b97b9a",
+    "05-audit/VISUAL-02.md": "b35a9f180142659300076415c8949f524edd75ab7b3d0e9474834200d87334a4",
+    "05-audit/CHECKS-01.json": "d9c9ebf2f97427c14770904dd2bdfcc75b6e64a370ae5a710e170a106c374a56",
+    "05-audit/REVIEW-01.md": "ed4864a024427feb469fe06cf62780c7c1be41c867689cb2afc68a33679eb8ab",
+    "05-audit/REVIEW-SENTENCES.md": "6c70b2bb97fa36b786470397af2420a02714cb4068d20ec78202ae7d46f3de29",
+    "05-audit/N01-CHANGELOG.md": "8212c3e07b462226aa4ccacc43c914b7887f857c805614edb2a99a27436c4db9",
+    "05-audit/REVIEW-MODERN.md": "241ff49f8ff4ee2eb3ef2def8f490560fa59989ab681480e437acec33940cf59"
+  }
+}

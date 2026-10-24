@@ -70,7 +70,7 @@
       "y": 2100,
       "width": 560,
       "height": 250,
-      "text": "LB-08 从共有普通品质推到智力必然下降\n\n普遍降智结论缺少操作化和排他推理；不是对一切群体表现的已证定律。\n\n原典：B1C1-P017, B1C1-P018, B1C1-P019, B1C1-P030\n\n详情：books/le-bon-1895/02-annotations/annotations.json"
+      "text": "LB-08 从共有普通品质推到智力必然下降\n\n全称降智缺少固定基线；互动既可改善也可失效，不能据窄任务裁定一切心理群体。\n\n原典：B1C1-P004, B1C1-P011, B1C1-P017, B1C1-P018, B1C1-P019, B1C1-P020, B1C1-P030\n\n详情：books/le-bon-1895/02-annotations/annotations.json"
     },
     {
       "id": "LB-09",
@@ -259,7 +259,7 @@
       "y": 2400,
       "width": 560,
       "height": 250,
-      "text": "LB-29 议会不是时刻都像群众：作者自己的重要限缩\n\n情境限定与现实制度比较应保留；用定义排除理性协作、把功归个体而过归群体会削弱理论。\n\n原典：B3C5-P008, B3C5-P009, B3C5-P010, B3C5-P011, B3C5-P012, B3C5-P019, B3C5-P022, B3C5-P041, B3C5-P048, B3C5-P049\n\n详情：books/le-bon-1895/02-annotations/annotations.json"
+      "text": "LB-29 议会不是时刻都像群众：作者自己的重要限缩\n\n情境限定与现实制度比较应保留；用定义排除理性协作、把功归个体而过归群体会削弱理论。\n\n原典：B3C5-P004, B3C5-P008, B3C5-P009, B3C5-P010, B3C5-P011, B3C5-P012, B3C5-P019, B3C5-P022, B3C5-P041, B3C5-P048, B3C5-P049\n\n详情：books/le-bon-1895/02-annotations/annotations.json"
     },
     {
       "id": "LB-30",
@@ -341,6 +341,24 @@
       "width": 520,
       "height": 210,
       "url": "https://doi.org/10.1111/lcrp.12097"
+    },
+    {
+      "id": "M09",
+      "type": "link",
+      "x": 1900,
+      "y": 2400,
+      "width": 520,
+      "height": 210,
+      "url": "https://doi.org/10.1037/0022-3514.90.4.644"
+    },
+    {
+      "id": "M10",
+      "type": "link",
+      "x": 1900,
+      "y": 2700,
+      "width": 520,
+      "height": 210,
+      "url": "https://doi.org/10.1037/0022-3514.48.6.1467"
     }
   ],
   "edges": [
@@ -1081,6 +1099,42 @@
       "toSide": "left",
       "toEnd": "arrow",
       "label": "error-correction-condition"
+    },
+    {
+      "id": "e082",
+      "fromNode": "M09",
+      "toNode": "LB-08",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "conditional-task-comparison"
+    },
+    {
+      "id": "e083",
+      "fromNode": "M10",
+      "toNode": "LB-08",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "information-distribution"
+    },
+    {
+      "id": "e084",
+      "fromNode": "M09",
+      "toNode": "LB-29",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "limited-method-reference"
+    },
+    {
+      "id": "e085",
+      "fromNode": "M10",
+      "toNode": "LB-29",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "limited-method-reference"
     }
   ]
 }
