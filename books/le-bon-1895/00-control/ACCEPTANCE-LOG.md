@@ -66,3 +66,6 @@ PR #6普通合并，main 658ae3a48f98797d6836a93c0aba33a4c43db4cd；90/90文件S
 
 ## N13 / PR #17远端闭环与恢复
 合并main cc1ce45454223c86f096de1d822ef71947340e10，已审head91fc8648c1295465e2c617da2f7ffa75e4a01b2d与main同tree3c8af0e1da479f537a463dd39c88be91da46fb54，260文件，评论6383388438。拒绝记录6382266434保留；新具体授权后先核状态未变，只重试一次普通merge成功。未改保护/检查。新运行旧目录不可见，先远端整树比对闭环，再恢复260文件逐blob一致，原HTML SHA46a176c2bb9bd69e058bc793fa83041d0a88dbd510854d78b5816ff07a7a4442一致，旧校验器通过；不是对旧PDF重新排版。
+
+## N14 / PR #18远端闭环
+main fb3527aa7fe182e83afb9fc6a8a774e2c44c4cf8，tree a35be188b564cad6cd76d3931dddc684c67a2342，已审head d6533856b087d6b9d9264d42b097ad2ede721eca；278/278文件一致，验收6383592017，N14固定100。PDF SHA256 8132056581423731e88ee1e94146cfd7be3a3fe5287e62b7c6ba3a07db47021a；360独审检查、12页及图实渲染通过，无内容返修。

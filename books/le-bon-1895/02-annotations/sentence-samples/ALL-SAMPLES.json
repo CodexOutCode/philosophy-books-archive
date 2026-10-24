@@ -1,7 +1,7 @@
 {
   "scope": "Selected complete-sentence close readings, not full-book sentence coverage",
-  "dossier_count": 14,
-  "complete_sentence_count": 169,
+  "dossier_count": 15,
+  "complete_sentence_count": 180,
   "full_book_sentence_coverage": false,
   "sets": [
     {
@@ -92,6 +92,14 @@
       "dossiers": 1,
       "complete_sentences": 10,
       "sha256": "512b36a3a226313f545b76944a6e5ea928ff2e55d8ccdba74d6d3442f1090997"
+    },
+    {
+      "stage": "N15",
+      "path": "N15-morality-conditions-units.json",
+      "reader": "../../04-visuals/N15-morality-conditions-reading.pdf",
+      "dossiers": 1,
+      "complete_sentences": 11,
+      "sha256": "5b6cd2d30d4011e0e9cc9d585259cc8ef1f6f0c85b2a684949aac37c03f52832"
     }
   ]
 }

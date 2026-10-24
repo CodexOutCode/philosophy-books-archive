@@ -458,6 +458,15 @@
       "width": 500,
       "height": 200,
       "text": "N14：推理命名/加工/影响，10完整句\n相关LB20/LB14，169精选非全书\n02-annotations/sentence-samples/N14-reasoning-boundaries-reading.md"
+    },
+    {
+      "id": "D-N15-MORALITY",
+      "type": "text",
+      "x": 0,
+      "y": 7750,
+      "width": 500,
+      "height": 200,
+      "text": "N15：道德定义与评价条件，11完整句\n相关LB10，180精选非全书\n02-annotations/sentence-samples/N15-morality-conditions-reading.md"
     }
   ],
   "edges": [
@@ -1312,6 +1321,12 @@
       "fromNode": "D-N14-REASONING",
       "toNode": "LB-20",
       "label": "连续句级深化"
+    },
+    {
+      "id": "E-N15-LB10",
+      "fromNode": "D-N15-MORALITY",
+      "toNode": "LB-10",
+      "label": "两组句级深化"
     }
   ]
 }

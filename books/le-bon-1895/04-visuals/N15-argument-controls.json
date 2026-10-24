@@ -1,0 +1,242 @@
+{
+  "title": "N15 道德定义与评价条件",
+  "not_causal_estimates": true,
+  "nodes": [
+    {
+      "id": "N15-STABLE",
+      "label": "持续惯例/冲动抑制的条件定义",
+      "kind": "definition",
+      "anchors": [
+        "B1C2-P055"
+      ],
+      "source_id": "S01",
+      "status": "editorial_argument_analysis_not_empirical_finding",
+      "revision_trigger": "依原句定义、频率和规范标准修订；不把牺牲程度直接判为目标正当或不当"
+    },
+    {
+      "id": "N15-MOMENT",
+      "label": "瞬时品质的另一评价尺度",
+      "kind": "definition",
+      "anchors": [
+        "B1C2-P055"
+      ],
+      "source_id": "S01",
+      "status": "editorial_argument_analysis_not_empirical_finding",
+      "revision_trigger": "依原句定义、频率和规范标准修订；不把牺牲程度直接判为目标正当或不当"
+    },
+    {
+      "id": "N15-FREQUENT",
+      "label": "非恒常而经常：频率仍需证据",
+      "kind": "qualification",
+      "anchors": [
+        "B1C2-P060"
+      ],
+      "source_id": "S01",
+      "status": "editorial_argument_analysis_not_empirical_finding",
+      "revision_trigger": "依原句定义、频率和规范标准修订；不把牺牲程度直接判为目标正当或不当"
+    },
+    {
+      "id": "N15-THEATRE",
+      "label": "礼俗表态不直接等于实际德行",
+      "kind": "measurement_boundary",
+      "anchors": [
+        "B1C2-P060"
+      ],
+      "source_id": "S01",
+      "status": "editorial_argument_analysis_not_empirical_finding",
+      "revision_trigger": "依原句定义、频率和规范标准修订；不把牺牲程度直接判为目标正当或不当"
+    },
+    {
+      "id": "N15-BOTH",
+      "label": "承认有时高尚，不能制造只恶论",
+      "kind": "counterexample",
+      "anchors": [
+        "B1C2-P061"
+      ],
+      "source_id": "S01",
+      "status": "editorial_argument_analysis_not_empirical_finding",
+      "revision_trigger": "依原句定义、频率和规范标准修订；不把牺牲程度直接判为目标正当或不当"
+    },
+    {
+      "id": "N15-CONDITION",
+      "label": "若这些是美德，才谈比较程度",
+      "kind": "normative_condition",
+      "anchors": [
+        "B1C2-P061"
+      ],
+      "source_id": "S01",
+      "status": "editorial_argument_analysis_not_empirical_finding",
+      "revision_trigger": "依原句定义、频率和规范标准修订；不把牺牲程度直接判为目标正当或不当"
+    },
+    {
+      "id": "N15-GOAL",
+      "label": "牺牲程度不直接判目标正误",
+      "kind": "ethical_boundary",
+      "anchors": [
+        "B1C2-P061"
+      ],
+      "source_id": "S01",
+      "status": "editorial_argument_analysis_not_empirical_finding",
+      "revision_trigger": "依原句定义、频率和规范标准修订；不把牺牲程度直接判为目标正当或不当"
+    },
+    {
+      "id": "N15-UNCONSCIOUS",
+      "label": "无意识不重要是评价判断",
+      "kind": "normative_shift",
+      "anchors": [
+        "B1C2-P061"
+      ],
+      "source_id": "S01",
+      "status": "editorial_argument_analysis_not_empirical_finding",
+      "revision_trigger": "依原句定义、频率和规范标准修订；不把牺牲程度直接判为目标正当或不当"
+    },
+    {
+      "id": "N15-TOLERANCE",
+      "label": "不必过分抱怨≠全面免批评",
+      "kind": "scope",
+      "anchors": [
+        "B1C2-P061"
+      ],
+      "source_id": "S01",
+      "status": "editorial_argument_analysis_not_empirical_finding",
+      "revision_trigger": "依原句定义、频率和规范标准修订；不把牺牲程度直接判为目标正当或不当"
+    },
+    {
+      "id": "N15-HISTORY",
+      "label": "文明反事实保留也许仍待桥梁",
+      "kind": "counterfactual",
+      "anchors": [
+        "B1C2-P061"
+      ],
+      "source_id": "S01",
+      "status": "editorial_argument_analysis_not_empirical_finding",
+      "revision_trigger": "依原句定义、频率和规范标准修订；不把牺牲程度直接判为目标正当或不当"
+    }
+  ],
+  "edges": [
+    {
+      "id": "N15-E01",
+      "source": "N15-STABLE",
+      "target": "N15-MOMENT",
+      "relation": "尺度不同可相容，不抹定义条件",
+      "anchors": [
+        "B1C2-P055"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "编辑逻辑关系非实证因果；按具体原句与证据层级修订"
+    },
+    {
+      "id": "N15-E02",
+      "source": "N15-MOMENT",
+      "target": "N15-FREQUENT",
+      "relation": "有可能不等经常",
+      "anchors": [
+        "B1C2-P055",
+        "B1C2-P060"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "编辑逻辑关系非实证因果；按具体原句与证据层级修订"
+    },
+    {
+      "id": "N15-E03",
+      "source": "N15-FREQUENT",
+      "target": "N15-THEATRE",
+      "relation": "跨场景需同一结果指标",
+      "anchors": [
+        "B1C2-P060"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "编辑逻辑关系非实证因果；按具体原句与证据层级修订"
+    },
+    {
+      "id": "N15-E04",
+      "source": "N15-THEATRE",
+      "target": "N15-BOTH",
+      "relation": "表态与实际行为不能互换",
+      "anchors": [
+        "B1C2-P060",
+        "B1C2-P061"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "编辑逻辑关系非实证因果；按具体原句与证据层级修订"
+    },
+    {
+      "id": "N15-E05",
+      "source": "N15-BOTH",
+      "target": "N15-CONDITION",
+      "relation": "双面评价后转条件比较",
+      "anchors": [
+        "B1C2-P061"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "编辑逻辑关系非实证因果；按具体原句与证据层级修订"
+    },
+    {
+      "id": "N15-E06",
+      "source": "N15-CONDITION",
+      "target": "N15-GOAL",
+      "relation": "品质程度与目标内容分层",
+      "anchors": [
+        "B1C2-P061"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "编辑逻辑关系非实证因果；按具体原句与证据层级修订"
+    },
+    {
+      "id": "N15-E07",
+      "source": "N15-GOAL",
+      "target": "N15-UNCONSCIOUS",
+      "relation": "道德尺度还涉及理解与自主",
+      "anchors": [
+        "B1C2-P061"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "编辑逻辑关系非实证因果；按具体原句与证据层级修订"
+    },
+    {
+      "id": "N15-E08",
+      "source": "N15-UNCONSCIOUS",
+      "target": "N15-TOLERANCE",
+      "relation": "机制描述转评价劝告",
+      "anchors": [
+        "B1C2-P061"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "编辑逻辑关系非实证因果；按具体原句与证据层级修订"
+    },
+    {
+      "id": "N15-E09",
+      "source": "N15-TOLERANCE",
+      "target": "N15-HISTORY",
+      "relation": "历史反事实作为劝告理由",
+      "anchors": [
+        "B1C2-P061"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "编辑逻辑关系非实证因果；按具体原句与证据层级修订"
+    },
+    {
+      "id": "N15-E10",
+      "source": "N15-HISTORY",
+      "target": "N15-CONDITION",
+      "relation": "文明效果不自动证明伦理前提",
+      "anchors": [
+        "B1C2-P061"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "编辑逻辑关系非实证因果；按具体原句与证据层级修订"
+    },
+    {
+      "id": "N15-E11",
+      "source": "N15-MOMENT",
+      "target": "N15-BOTH",
+      "relation": "保留作者自身的高尚行为承认",
+      "anchors": [
+        "B1C2-P055",
+        "B1C2-P061"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "编辑逻辑关系非实证因果；按具体原句与证据层级修订"
+    }
+  ]
+}
