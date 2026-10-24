@@ -431,6 +431,15 @@
       "width": 500,
       "height": 200,
       "text": "N11：命名/义务感/自动机前提，15句。\n02-annotations/sentence-samples/N11-responsibility-reading.md\n精选非全书，故事未独立核实。"
+    },
+    {
+      "id": "D-N12-JURY-EVIDENCE",
+      "type": "text",
+      "x": 0,
+      "y": 6700,
+      "width": 500,
+      "height": 200,
+      "text": "N12：构成代理指标/比较/解释竞争\n16完整句+3省略引文单元，未独核历史统计\n02-annotations/sentence-samples/N12-jury-evidence-reading.md"
     }
   ],
   "edges": [
@@ -1267,6 +1276,12 @@
       "fromNode": "D-N11-RESPONSIBILITY",
       "toNode": "LB-26",
       "label": "句级深化，非新增观点"
+    },
+    {
+      "id": "E-N12-LB27",
+      "fromNode": "D-N12-JURY-EVIDENCE",
+      "toNode": "LB-27",
+      "label": "连续句精读，非新增观点"
     }
   ]
 }

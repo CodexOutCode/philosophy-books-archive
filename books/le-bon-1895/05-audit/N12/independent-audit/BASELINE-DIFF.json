@@ -1,0 +1,2121 @@
+{
+  "baseline": [
+    {
+      "path": "README.md",
+      "sha": "b6ef28fd7609561ad4560ee4246f9807ba385ccb",
+      "size": 3724,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/00-control/ACCEPTANCE-LOG.md",
+      "sha": "c1f18c6160cc70bb710ca62578b6a85a88d6cab2",
+      "size": 6767,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/00-control/CHARTER.md",
+      "sha": "f1f03d66e286e56be32f5c65bae5a42deef855b2",
+      "size": 3242,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/00-control/DELIVERY-MANIFEST.json",
+      "sha": "727a3c1e5dd439010353ff397b590deb60bd5ae2",
+      "size": 9508,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/00-control/HANDOFF.md",
+      "sha": "539aea29a05d27b4d088ad694f3570f17a4fc18d",
+      "size": 1361,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/00-control/N01-MANIFEST.json",
+      "sha": "6bdbc2cb3102ca3bd54d757ddf31e56f2a2a5ed8",
+      "size": 10942,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/00-control/N01-PLAN.md",
+      "sha": "c68eb1722cd6f3be02f4ab36e289c0990f496b2e",
+      "size": 1096,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/00-control/N02-MANIFEST.json",
+      "sha": "f6499bfc412ff6e42057084ffc58b0dfaff62ee8",
+      "size": 12552,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/00-control/N02-PLAN.md",
+      "sha": "4257a8ede77308d5a15f33e453119d44f55ce6fc",
+      "size": 1159,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/00-control/N03-PROGRESS-CORRECTION.md",
+      "sha": "7bdfdf3563c997882da68c4e8a9e69a9afba1079",
+      "size": 4062,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/00-control/N04-MANIFEST.json",
+      "sha": "99186e5f51c594c1d601fc2c053f2c990efbc6d5",
+      "size": 16345,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/00-control/N04-PLAN.md",
+      "sha": "bbd8838ce5a38bf31bc3d314fafd49755c261e16",
+      "size": 1674,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/00-control/N05-PLAN.md",
+      "sha": "692a177ff66bbdbc740d8656a13f4613df8fab44",
+      "size": 2037,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/00-control/N06-PLAN.md",
+      "sha": "eb58c690f10aff4fcb8e03b5534da15408651d66",
+      "size": 909,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/00-control/N07-PLAN.md",
+      "sha": "3f0f2525571b1d0d21411875dee9f0733e25da48",
+      "size": 1006,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/00-control/N08-PLAN.md",
+      "sha": "f795dc99f0ed6c05a1520b53010801adbf0f80db",
+      "size": 912,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/00-control/N09-PLAN.md",
+      "sha": "6b9b333e8e4807c455809b479676b8827ae3bd49",
+      "size": 775,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/00-control/N10-PLAN.md",
+      "sha": "38f1942dde041da4340063d5407869b48be985e6",
+      "size": 867,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/00-control/N11-PLAN.md",
+      "sha": "40f6734211a967cb1d75ea7da9e95a8fa5658538",
+      "size": 788,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/00-control/TODO.md",
+      "sha": "60d6deab1cc691347fc7f7af6b405ddb09d36c30",
+      "size": 2674,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/01-sources/CHAPTERS.md",
+      "sha": "cf35c9ddebd1199f7ddafa3ed40b316e65ac5aa0",
+      "size": 2184,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/01-sources/MODERN-EVIDENCE.md",
+      "sha": "db0c3fcdef99237b397f22352e897db6f2930d84",
+      "size": 14275,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/01-sources/N01-WITNESS-EVIDENCE.md",
+      "sha": "1f84c1b97339f768108259a112dfbfb3173379dd",
+      "size": 3849,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/01-sources/N02-GROUP-EVIDENCE.md",
+      "sha": "4f8e8f27f990362229f49af5e9e642587e31b9ca",
+      "size": 3976,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/01-sources/N03-LATER-EDITION/INDEPENDENT-1895-HOLDING.md",
+      "sha": "5d0fcefdbc280c53c378558c94741993e0de0318",
+      "size": 4839,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/01-sources/N03-LATER-EDITION/PROVENANCE.json",
+      "sha": "0ffe42d711c17e22eb49f90067eba73b1c15c36a",
+      "size": 1139,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/01-sources/N03-LATER-EDITION/SOURCE-SEARCH-AND-LATER-EDITION.md",
+      "sha": "3bb12be2557827b904ab63856ea85c9cf6cc7b17",
+      "size": 7394,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/01-sources/N03-LATER-EDITION/leeds_1906_11ed_print80_pdf98.png",
+      "sha": "95edf725fb7481323c3a58ef2405da31a649e7f4",
+      "size": 579086,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/01-sources/N03-LATER-EDITION/leeds_title_pdf7.png",
+      "sha": "872a91f82851f10033e60e98b45896db474569d2",
+      "size": 220899,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/01-sources/N03-LATER-EDITION/number-region-render.png",
+      "sha": "9bd74dcca832d91d58026686d43d790485cf4391",
+      "size": 282401,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/01-sources/N04-HISTORICAL-CONTEXT.md",
+      "sha": "5937f11170fc4d1132c6a0ab7af6b0dd967a52bd",
+      "size": 2228,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/01-sources/N05-GUILLOT/NUMERIC-CHECKS.json",
+      "sha": "a04d5d5f398142f791c5ae47a53df9e8c616792d",
+      "size": 1298,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/01-sources/N05-GUILLOT/PROVENANCE.json",
+      "sha": "53894c6f9630fa66a83ed898255f8d37ab89de92",
+      "size": 1805,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/01-sources/N05-GUILLOT/SOURCE-CHAIN.md",
+      "sha": "7235b50083446d3ec6799911df068b4556c53b3a",
+      "size": 8067,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/01-sources/N05-GUILLOT/SOURCE-NETWORK.json",
+      "sha": "0797f319c6ed9d0f3f18a8f4dd873fa424a197e1",
+      "size": 1299,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/01-sources/N05-GUILLOT/dupuy-p456.jpg",
+      "sha": "5c6eef47439a1ada7dac6d812670fae0e484becd",
+      "size": 243462,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/01-sources/N05-GUILLOT/dupuy-p457.jpg",
+      "sha": "5aab482b22eaa1daaec6a074106524e4ddda0ceb",
+      "size": 257267,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/01-sources/N05-GUILLOT/guillot-leaf16.jpg",
+      "sha": "e0ff6a4d3d3d1475db3c5efae4b58dccb79146b9",
+      "size": 107265,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/01-sources/N05-GUILLOT/guillot-leaf341.jpg",
+      "sha": "05446d2641851e520d1c9f338641b3af81f5dfbc",
+      "size": 36243,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/01-sources/N05-GUILLOT/guillot-leaf342.jpg",
+      "sha": "f4d3a0bf8725bd490b78ba9815c11722372b14f2",
+      "size": 280043,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/01-sources/N06-CONTEXT-BOUNDARIES.md",
+      "sha": "530d351f767bde1de86aaa990d164a28eafc631e",
+      "size": 1679,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/01-sources/N07-EVIDENCE-LEVELS.md",
+      "sha": "5e331a2b497e8500bb99a8dc9280842c1d5dec30",
+      "size": 1133,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/01-sources/N08-TERMS-AND-EVIDENCE.md",
+      "sha": "754b3f55189395bb29e15d78f2964fd0bcc51828",
+      "size": 1075,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/01-sources/N10-CLASSIFICATION-TABLE.json",
+      "sha": "c525f68e38056b0118017e7b3ecb0883ced08cf9",
+      "size": 2889,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/01-sources/SOURCES.md",
+      "sha": "5fe29d858ed2d4b493513b112c23671237320d20",
+      "size": 3559,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/01-sources/TEXTUAL-VARIANTS.md",
+      "sha": "fca1e5acf7e66b29c26fb8b1f08e5d8e2ec663bf",
+      "size": 2430,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/01-sources/classification-table.json",
+      "sha": "968ecfae083716febb2789df59855127b9b98ab8",
+      "size": 680,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/01-sources/paragraph-index.json",
+      "sha": "90f0d75411d4435b7c6fb8a273cda9de70e0e4be",
+      "size": 132199,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/02-annotations/01-foundations.md",
+      "sha": "d7dd3411b19b1605db04c2fb26d076ffb3fcea73",
+      "size": 15478,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/02-annotations/02-beliefs-and-institutions.md",
+      "sha": "33f2ab7caff1561d658599e967c32316c52de9ea",
+      "size": 46245,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/02-annotations/annotations.json",
+      "sha": "06fa24940a0fbb9cea548f95702985f61d8d7fd4",
+      "size": 256626,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/02-annotations/sentence-samples/ALL-SAMPLES.json",
+      "sha": "5bc4fa071b680b0d09e8a6db6900dc0de5fd2683",
+      "size": 2434,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/02-annotations/sentence-samples/ALL-SAMPLES.md",
+      "sha": "29b195c1e375877fe0513274e7ef4121a9ff03c7",
+      "size": 2493,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/02-annotations/sentence-samples/N04-institution-reading.md",
+      "sha": "a696c0b69a56234e89aaace63c940f8f6ff201b7",
+      "size": 51620,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/02-annotations/sentence-samples/N04-institution-units.json",
+      "sha": "b946a5e0fdba8e59e4b7d63d3c39c07c5845b6c0",
+      "size": 71279,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/02-annotations/sentence-samples/N06-hierarchy-reading.md",
+      "sha": "fad4fddf486cca25a16bcaaa48e4f119d0c4f8d3",
+      "size": 26958,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/02-annotations/sentence-samples/N06-hierarchy-units.json",
+      "sha": "89e08748ec9ff399c48946ecdc00d9e549a0fede",
+      "size": 37439,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/02-annotations/sentence-samples/N07-observation-reading.md",
+      "sha": "a38c200d656421ac2a81e206e26f69b93a3340ca",
+      "size": 30249,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/02-annotations/sentence-samples/N07-observation-units.json",
+      "sha": "150e2216f9ee111aeac040e0540a2dee4d23a327",
+      "size": 43623,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/02-annotations/sentence-samples/N08-repetition-reading.md",
+      "sha": "8f969edeb69538776f32cf81fd7097abc42b3c0a",
+      "size": 26213,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/02-annotations/sentence-samples/N08-repetition-units.json",
+      "sha": "ae9a3e9078e7ceb89bbeb48668eb7c7a7a4669b4",
+      "size": 37780,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/02-annotations/sentence-samples/N09-prestige-reading.md",
+      "sha": "fd3b9aab7886215ae7af9171e7494c5f3e8cee40",
+      "size": 26492,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/02-annotations/sentence-samples/N09-prestige-units.json",
+      "sha": "1beb0fbc749abafc9c6e0bbcdd4cdd6617c8ae9b",
+      "size": 36959,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/02-annotations/sentence-samples/N10-classification-reading.md",
+      "sha": "64d27c4464f2eaa0346e97a634ca25d74e2dc4a8",
+      "size": 22149,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/02-annotations/sentence-samples/N10-classification-units.json",
+      "sha": "67674020aa3aabe234388c52971a5aeb71db0bc0",
+      "size": 32061,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/02-annotations/sentence-samples/N11-responsibility-reading.md",
+      "sha": "73e6fcc33787bc36289c36f1910b12a0d500a585",
+      "size": 16984,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/02-annotations/sentence-samples/N11-responsibility-units.json",
+      "sha": "6ff107bec4d6849ce0a5dd8dc150f231bcd75222",
+      "size": 33734,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/02-annotations/sentence-samples/README.md",
+      "sha": "9ddab2fcc9cabb92895f791e23b499fe1d224e2b",
+      "size": 9553,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/02-annotations/sentence-samples/sentence-units.json",
+      "sha": "8ce0255d1f19300817422f855b014cfa5ece082c",
+      "size": 19076,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/03-comparisons/METHODS-AND-CONTRIBUTIONS.md",
+      "sha": "1324162a6389fb7cbe595fd9a7ef53be8f6f25be",
+      "size": 2844,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/03-comparisons/N01-WITNESS-DEPENDENCE.md",
+      "sha": "2ff014a801ee20d59c543ecf1e4b7edb159b7d4d",
+      "size": 4813,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/03-comparisons/N02-GROUP-TASKS.md",
+      "sha": "de1fea2f880b65b86df18c6feaa61b230df8865c",
+      "size": 4161,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/03-comparisons/N04-INSTITUTION-DEFENCE.md",
+      "sha": "496aea8851ed1108493d72139cfbe3db1c74827e",
+      "size": 2917,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/03-comparisons/N06-ARGUMENT-REVIEW.md",
+      "sha": "848bd7d7cd86de3e66e964f14fd191cf8c4b1ece",
+      "size": 2385,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/03-comparisons/N07-ARGUMENT-REVIEW.md",
+      "sha": "b936b3f6070f8c1afa618883386073da3098377b",
+      "size": 2360,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/03-comparisons/N08-ARGUMENT-REVIEW.md",
+      "sha": "9ae8a0a8f59b4e255a1913e0e4e0e8e38ac4139a",
+      "size": 2297,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/03-comparisons/N09-ARGUMENT-REVIEW.md",
+      "sha": "8e91d5f1920d77a6587b89c7dd25b302e6dffbe9",
+      "size": 1617,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/03-comparisons/N10-ARGUMENT-REVIEW.md",
+      "sha": "6a4ef4f34731159557d388eb3bd8a9004873e0df",
+      "size": 2384,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/03-comparisons/N11-ARGUMENT-REVIEW.md",
+      "sha": "594cf1b16e020827cb63297cc44c0f8da89f86fe",
+      "size": 1245,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/04-visuals/N04-institution-close-reading.pdf",
+      "sha": "33f078f34d03423df7d29b52423d29de3e82d4d4",
+      "size": 83350,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/04-visuals/N04-institution-map.dot",
+      "sha": "1993be207bf320f4f8d78d48ab55e5350e60a46d",
+      "size": 1068,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/04-visuals/N04-institution-map.json",
+      "sha": "e4444efdfbc180501b13628e1803a9e276f1c8eb",
+      "size": 1960,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/04-visuals/N04-institution-map.svg",
+      "sha": "af8bb6167024215ae3ed25901aced1ec654dd561",
+      "size": 6345,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/04-visuals/N06-argument-controls.canvas",
+      "sha": "5c8ac87678866e58bd509ef0214a76d5466cd1b0",
+      "size": 5032,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/04-visuals/N06-argument-controls.dot",
+      "sha": "ac3990eb7f3f2f7467b63abf07036e54436c0e74",
+      "size": 1962,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/04-visuals/N06-argument-controls.json",
+      "sha": "e1c843fdac2395ea03f54590ad486d22f1181d19",
+      "size": 9504,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/04-visuals/N06-argument-controls.svg",
+      "sha": "f268af047cb9a905f492b2f6ca6c4741eec7dc80",
+      "size": 14289,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/04-visuals/N06-hierarchy-reading.pdf",
+      "sha": "a8d6c40480c47fc551292fec94e598f5522cfda8",
+      "size": 55572,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/04-visuals/N07-argument-controls.canvas",
+      "sha": "853a905864104adad463e5279e92588706998743",
+      "size": 4832,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/04-visuals/N07-argument-controls.dot",
+      "sha": "1cc7fcc83856e9e02e758df3347f68d21369a708",
+      "size": 2141,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/04-visuals/N07-argument-controls.json",
+      "sha": "271ccc5910efa2d94048b0871a1d2aad8b286e9d",
+      "size": 9574,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/04-visuals/N07-argument-controls.svg",
+      "sha": "489eddaf2f19a81e658a56f52909495ca0fc75bd",
+      "size": 14831,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/04-visuals/N07-observation-reading.pdf",
+      "sha": "e7c9a156ebed99a22b935cb4f00fd27822bab07b",
+      "size": 64274,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/04-visuals/N08-argument-controls.canvas",
+      "sha": "e0886a8aa9b521bd70b938b117fa5a00935d8d5c",
+      "size": 4746,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/04-visuals/N08-argument-controls.dot",
+      "sha": "8ccdaf4e00284da2d8d49d3e1f0414223e27da8a",
+      "size": 2032,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/04-visuals/N08-argument-controls.json",
+      "sha": "dd50d9542e3177b3aa266e611677a6db6df64aee",
+      "size": 9157,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/04-visuals/N08-argument-controls.svg",
+      "sha": "32582ddd652d1dbfc704ea364df3eb57323a5a01",
+      "size": 14275,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/04-visuals/N08-repetition-reading.pdf",
+      "sha": "a9b1f8cc597073e6fb268c0e103c83c105e6e141",
+      "size": 60481,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/04-visuals/N09-argument-controls.canvas",
+      "sha": "6cc0ea54eaf21e6bddf712620929c0d8caff240e",
+      "size": 4613,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/04-visuals/N09-argument-controls.dot",
+      "sha": "4f02f8faed020ce467ec5689841c25c103333861",
+      "size": 2073,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/04-visuals/N09-argument-controls.json",
+      "sha": "443c46f0dd07d3956e84bcabedf7022067cee82a",
+      "size": 9334,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/04-visuals/N09-argument-controls.svg",
+      "sha": "7f3262338329de1a1f0ab4899a1dd4a814faee5a",
+      "size": 14512,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/04-visuals/N09-prestige-reading.pdf",
+      "sha": "2e69ad4020df74503ca403b377cf40b1dfd80f46",
+      "size": 55391,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/04-visuals/N10-argument-controls.canvas",
+      "sha": "35f0fca26b70020734cc1c164f4795d234024c41",
+      "size": 4623,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/04-visuals/N10-argument-controls.dot",
+      "sha": "5b358cc9d88512ce2c255988c51c1dd486614988",
+      "size": 2116,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/04-visuals/N10-argument-controls.json",
+      "sha": "978bf9b6afb73f0fce7d90513f018ea1d5f4d410",
+      "size": 9192,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/04-visuals/N10-argument-controls.svg",
+      "sha": "e26fa7ed4b95cc60ac952688981d49e56f09d0d3",
+      "size": 14095,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/04-visuals/N10-classification-reading.pdf",
+      "sha": "764305f712dafeefc28b700760e8a1cdc0226e23",
+      "size": 53089,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/04-visuals/N11-argument-controls.canvas",
+      "sha": "4636c00fab94935a1e77969bb5848a478fd9cafc",
+      "size": 4738,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/04-visuals/N11-argument-controls.dot",
+      "sha": "781047827d0dacdb596bf2e7e282aba407e4f79d",
+      "size": 1621,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/04-visuals/N11-argument-controls.json",
+      "sha": "71d253a89226ed753c6ff0f7be44da3bbbb282b2",
+      "size": 9357,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/04-visuals/N11-argument-controls.svg",
+      "sha": "43a0addad1077c3e26c45deb3cc4652754c825c8",
+      "size": 13559,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/04-visuals/N11-responsibility-reading.pdf",
+      "sha": "8a74bfaa9add772de5c79eca6c532920678a464e",
+      "size": 55942,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/04-visuals/README.md",
+      "sha": "24bbe70856f707b439c23e608cbd06b0900fac0c",
+      "size": 2820,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/04-visuals/TOOL-CANDIDATES.md",
+      "sha": "6517006a7a0db4193e2e2b6b92336b9b95060208",
+      "size": 2043,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/04-visuals/annotated-reader-30.pdf",
+      "sha": "fb3c791cee5bd4dde8ba92aea287fe5798d8dd83",
+      "size": 109459,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/04-visuals/annotated-reader-first10.pdf",
+      "sha": "59465df4a694d559817e77beed55e85a60948208",
+      "size": 46662,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/04-visuals/argument-network-complete.json",
+      "sha": "3014ed9ee0db7a77c0def78c0eb8427ee3c036e6",
+      "size": 40797,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/04-visuals/argument-network.dot",
+      "sha": "6af3b0f8259f11eb10bfc52eb1c9ca4068f628d2",
+      "size": 1632,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/04-visuals/argument-network.json",
+      "sha": "06cbc42c618492bddc26b959a43a8844deaf54ed",
+      "size": 3668,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/04-visuals/argument-network.svg",
+      "sha": "66a28d4b93377e299f3b814ed1e9524a6670f0f5",
+      "size": 11367,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/04-visuals/claim-workbench.canvas",
+      "sha": "af411e661fbda2681ab2095881bb9545423811dd",
+      "size": 36538,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/04-visuals/evidence-map.dot",
+      "sha": "81fc55564da2063692b5f96c56b5dcee8c4c0dfb",
+      "size": 2678,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/04-visuals/evidence-map.svg",
+      "sha": "f9b227a3c3b22f508023df5ea82042930cb1af27",
+      "size": 19550,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/04-visuals/map-1.dot",
+      "sha": "26badd8468ec9fb2161ef9ad142026bf531fa24c",
+      "size": 1318,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/04-visuals/map-1.svg",
+      "sha": "6364722be22d2de8a301d7ab3ed0c6b395a1da50",
+      "size": 9052,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/04-visuals/map-2.dot",
+      "sha": "3e8e6c4c5151b44d9e0dc522e275c98758f49392",
+      "size": 1488,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/04-visuals/map-2.svg",
+      "sha": "bb9acadfc525055bd094c93e035096b8f9ba2af5",
+      "size": 9748,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/04-visuals/map-3.dot",
+      "sha": "8b5a9d104b3b1eb5d20e08cd4dbfe9c7a71980e5",
+      "size": 1572,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/04-visuals/map-3.svg",
+      "sha": "b7c9f1c4ab4a61292c6b32845094ca257230f64c",
+      "size": 10728,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/04-visuals/sentence-close-reading.pdf",
+      "sha": "7161b456e476da4ec644ee6e47bc9212b78bacef",
+      "size": 44914,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/CHECKS-01.json",
+      "sha": "f70f4b4ad1373fa777f82e68f1d531f832b16a8e",
+      "size": 366,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/CHECKS-02.json",
+      "sha": "dbc28b4d4f9aa4e0314c103e67b74e9424d45a0b",
+      "size": 465,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/CHECKS-INTEGRATION.json",
+      "sha": "3a0d303915591944b1df7266f3e12a0915a12a75",
+      "size": 630,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/CHECKS-N01.json",
+      "sha": "1f4db83a201bbf76ef3cdc3722ff73689ea1adf7",
+      "size": 465,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N01-CHANGELOG.md",
+      "sha": "15c3239087fe0f32252cbb1a644e21adf623fc18",
+      "size": 1420,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N02/CHANGELOG.md",
+      "sha": "dc428995fb1b0e1d7a669e5cad5eea7cb41758f5",
+      "size": 1473,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N02/CHECKS.json",
+      "sha": "97fba5f3edec9410d30bee25c3bf046e7e609779",
+      "size": 465,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N02/HISTORICAL-HASH-GUARD.json",
+      "sha": "66fd987bf19f7d8911089d6dd81fc9e9200d8a90",
+      "size": 1361,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N02/INDEPENDENT-CHECKS.json",
+      "sha": "0481fb8a72843b3125b9fa4381aab821cbcab1bb",
+      "size": 421,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N02/REVIEW.md",
+      "sha": "be2b2cc65cfdd322803d8ccefecc19985f8c5001",
+      "size": 5924,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N03/INTEGRATION.md",
+      "sha": "fbf4f97e6ef54c80dbf60407a25c4328a4b50866",
+      "size": 1442,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N03/LATER-EDITION-REVIEW.md",
+      "sha": "a0077d3353d2f1432ead0e1800bdf0054a0a4fb9",
+      "size": 6199,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N03/PROGRESS-CORRECTION-REVIEW-ADDENDUM.md",
+      "sha": "91117b70cc95c5cfcd8f1425c3691883f0935914",
+      "size": 3359,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N03/PROGRESS-CORRECTION-REVIEW.md",
+      "sha": "1b067b0ce0283330f679b34d977906e9ae621db4",
+      "size": 6982,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N04/CHANGELOG.md",
+      "sha": "f12514fca9396b17abe3cf15df90ac16dcae4331",
+      "size": 1848,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N04/DELIVERY-AUTHORIZATION-CHECK.md",
+      "sha": "071f251553ea8b953722ed06effb01192f9b5ace",
+      "size": 1191,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N04/GRAPH-CHECKS.json",
+      "sha": "7e1bf0e2a0b96dbc9e2bfe060ba5451cfd81e9f2",
+      "size": 465,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N04/INDEPENDENT-CHECKS.json",
+      "sha": "2ad4bb16c666f4557c0cb684e3e1c7997b02f02c",
+      "size": 7505,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N04/REVIEW.md",
+      "sha": "346d2fda0b663694baeaf1fe0ccf8b83dbefa21a",
+      "size": 10280,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N04/SENTENCE-CHECKS.json",
+      "sha": "330a94ebb394db17d960f156d00c2c68fb73342f",
+      "size": 485,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N05/APPENDIX-REVIEW.md",
+      "sha": "a0273e4b98f2c88f91c59a2a451b557aef4ee2e1",
+      "size": 5961,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N06/HISTORICAL-GUARD.json",
+      "sha": "3470d1521c83f2674c09a59b712916421dfcda4b",
+      "size": 4815,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N06/INDEPENDENT-CHECKS.json",
+      "sha": "abeffe8a303d796aeb70c4ff793f799c2f175980",
+      "size": 10594,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N06/INDEPENDENT-REVIEW.md",
+      "sha": "5905851e47deb3ea9bf4ac5ac4c5ed3d5e2ada07",
+      "size": 7171,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N06/INTEGRITY.json",
+      "sha": "55b1bb75d693caf12d1a66a8e3aff4165cd2429e",
+      "size": 465,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N06/SENTENCE-INTEGRITY.json",
+      "sha": "efe35d078c6c2df90afe8decf1d326524e06fa11",
+      "size": 282,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N07/FINAL-SENTENCE-INTEGRITY.json",
+      "sha": "e550cf96a545b48f20dddce095e040b4659e87b4",
+      "size": 318,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N07/HISTORICAL-GUARD.json",
+      "sha": "68f104a44fc7f64c313415df8ee13da2ed0aa0cc",
+      "size": 6778,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N07/INDEPENDENT-CHECKS.json",
+      "sha": "27e27b8dc6a83e010f8699f3547074ab1084b13d",
+      "size": 5074,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N07/INDEPENDENT-REVIEW.md",
+      "sha": "a49eed6c9184bc2309d67431158b829f680420e7",
+      "size": 6922,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N07/INTEGRITY.json",
+      "sha": "910f353e447a20ad45d2483fbd6e4396f118a280",
+      "size": 465,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N07/SENTENCE-INTEGRITY.json",
+      "sha": "05d5fb52fcc679be52e17c2741c57526ff74b6b0",
+      "size": 282,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N08/HISTORICAL-GUARD.json",
+      "sha": "99e08185ff5cbe300fb6b2eefce183f2354840ba",
+      "size": 8221,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N08/INDEPENDENT-CHECKS.json",
+      "sha": "2c7f85674eb7418cfc05e2d55c795436b43bdbba",
+      "size": 58427,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N08/INDEPENDENT-REVIEW.md",
+      "sha": "df6ed653f78f162d1fed764326137e9027bbb58c",
+      "size": 6944,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N08/INTEGRITY.json",
+      "sha": "684bf8998caaa2cba46228997fb2b9efc272b5dd",
+      "size": 465,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N08/SENTENCE-INTEGRITY.json",
+      "sha": "b1d9515f355ee1ef477704c56d384d00cc29f053",
+      "size": 318,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N09/HISTORICAL-GUARD.json",
+      "sha": "f1d1ae60046358288d0a821672f6b1da7a7bb16d",
+      "size": 9499,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N09/INDEPENDENT-CHECKS.json",
+      "sha": "7264856b9b4bbcc4588ea0fb46b020907120fbf1",
+      "size": 28892,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N09/INDEPENDENT-REVIEW.md",
+      "sha": "d79d1b37fb1afd176fc7f4986b9dd6736301b811",
+      "size": 6136,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N09/INTEGRITY.json",
+      "sha": "d9afd2b0ecda39109ecf54233eabb197e9f3a4cb",
+      "size": 465,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N09/SENTENCE-INTEGRITY.json",
+      "sha": "a09655a3accaae40b7a26139118dd326dd97c01a",
+      "size": 320,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N10/HISTORICAL-GUARD.json",
+      "sha": "5a9bd2a32e3792bcda65de4b052985abddafa0d5",
+      "size": 11078,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N10/INDEPENDENT-CHECKS.json",
+      "sha": "7b87f37ce442062cfeeb1c27ab70a5d8f7081eaf",
+      "size": 50467,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N10/INDEPENDENT-REVIEW.md",
+      "sha": "d014b337e1555c3d4bfe922259838413d089d39a",
+      "size": 6947,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N10/INTEGRITY.json",
+      "sha": "891ae448f8311c239bf114e00f32df8209b99268",
+      "size": 465,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N10/SENTENCE-INTEGRITY.json",
+      "sha": "e1b982e89374a7eaa81fa4a46ea4070dd3100a44",
+      "size": 320,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N11/HISTORICAL-GUARD.json",
+      "sha": "c12d0e82be953b96f6035fdd5376b529abf9f9f6",
+      "size": 12367,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N11/INDEPENDENT-CHECKS.json",
+      "sha": "a3e56ff03e9f8b0ad697ded253541aaa55820900",
+      "size": 31138,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N11/INDEPENDENT-REVIEW.md",
+      "sha": "78bd44994cbb601a732fd414d9c9f7c9a23e4a66",
+      "size": 9617,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N11/INTEGRITY.json",
+      "sha": "ee15d23b67277526e679ababae470bdf2fc7a22c",
+      "size": 465,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N11/SENTENCE-INTEGRITY.json",
+      "sha": "20b31de5b071524b35e75f166d84a4374054697e",
+      "size": 320,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/REVIEW-01.md",
+      "sha": "f114d927bc99824e4d1d2fea068ab7e083c07d7a",
+      "size": 4856,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/REVIEW-02.md",
+      "sha": "7f4eab14c26dccf345de009bffc951d2bd04994c",
+      "size": 9253,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/REVIEW-INTEGRATION.md",
+      "sha": "0ee74e61168459dcf557d58dda6cf9650f20c71d",
+      "size": 4682,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/REVIEW-MODERN.md",
+      "sha": "d3409462f871ce9bbae8a84af221f6b6e193c2ce",
+      "size": 4418,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/REVIEW-N01.md",
+      "sha": "a3478861abb49783d396f2430f709655f8718eba",
+      "size": 5040,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/REVIEW-SENTENCES.md",
+      "sha": "266b68ec312a631c2d91e3958707226a86b40fe8",
+      "size": 6537,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/VISUAL-02.md",
+      "sha": "d08efd38e3925be465f90ce97f58cf88b3ecb196",
+      "size": 5500,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/READING-ROUTE.md",
+      "sha": "60477f89648a305f312d496280cdf0ebd1fd48b8",
+      "size": 6195,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/README.md",
+      "sha": "03bc78562a591716439878b276f35f477416c3b8",
+      "size": 2790,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/tools/README.md",
+      "sha": "49bfc782589bf68f16c9f466a80636dc79e4af78",
+      "size": 2850,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/tools/extract_primary.py",
+      "sha": "ff1137e508ed56f3124dd2ecfe3cc7881ca9e98b",
+      "size": 1185,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/tools/render_classification_reader.py",
+      "sha": "d91887ab7955e4250abd2d06f8d6e8d207ef7b44",
+      "size": 5015,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/tools/render_complete_reader.py",
+      "sha": "c998763c403bc5b003e1685c93e1efd8a040ed19",
+      "size": 5331,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/tools/render_evidence_map.py",
+      "sha": "7e224915e0cd8dd51ab5e6d8f764a37ddde9dd3f",
+      "size": 1883,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/tools/render_hierarchy_reader.py",
+      "sha": "31d77fb856cb3fc2bbd2aad405ae2bc40591b0d5",
+      "size": 4264,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/tools/render_institution_reader.py",
+      "sha": "74d4743a0e8cf8e65618d049aa79cfc295346228",
+      "size": 4794,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/tools/render_observation_reader.py",
+      "sha": "902ff6751ce91a15313168974eaa9d75cc7c3e43",
+      "size": 3973,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/tools/render_prestige_reader.py",
+      "sha": "5f4a19ae0d488c4b28a8219b396a8ca5a2f72367",
+      "size": 4023,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/tools/render_reader.py",
+      "sha": "53b5f148bc0d00e62df5d175d2cdc094ed5be63a",
+      "size": 4791,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/tools/render_repetition_reader.py",
+      "sha": "cd9a83512475476fe74ede8ee486566b78ff5ab3",
+      "size": 3922,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/tools/render_responsibility_reader.py",
+      "sha": "2bc9cecf5160608e43e2666aebd6997449587f43",
+      "size": 3880,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/tools/render_sentence_reader.py",
+      "sha": "0be623777047bebf1dd7baaae8a42be54c233367",
+      "size": 3345,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/tools/sync_network.py",
+      "sha": "029eab050b6bbaf571d5edeffe58a0ddc6e5dda0",
+      "size": 823,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/tools/validate.py",
+      "sha": "97ccef0a5c2b25129a1fb4e1088f9c4fe6fcb81a",
+      "size": 2715,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/tools/validate_institution_sentences.py",
+      "sha": "e97fcce40e95cfc1375a9d4549e2eaacd6898971",
+      "size": 2375,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/tools/validate_n06.py",
+      "sha": "67a860d551b84b90a776881d8d126120d9ed07a1",
+      "size": 2298,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/tools/validate_n07.py",
+      "sha": "8fd0f46154c405b254f0d75ae292df22e7022d5c",
+      "size": 2302,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/tools/validate_n08.py",
+      "sha": "602e48a1ad8ea0acc1d2f76aad9cf4efa29fc496",
+      "size": 2300,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/tools/validate_n09.py",
+      "sha": "7134ea26bbfeade69acf98b64736742b53f64327",
+      "size": 2298,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/tools/validate_n10.py",
+      "sha": "77988e85a96400252393a7a8732040731450b140",
+      "size": 2899,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/tools/validate_n11.py",
+      "sha": "4c2932b8cc47bcf4ea787406921b3ee1ae31835a",
+      "size": 2310,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N11/independent_check.py",
+      "sha": "48bb70b52a08bb6f1c80c5db7d7833607b46dbab",
+      "size": 8273,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N11/PDF-RASTER-COMPARISON.json",
+      "sha": "c7aa9dfc6d1bd112b7e9ac7ddf89f74554d2599c",
+      "size": 2392,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N11/PDF-FINAL-RASTER-COMPARISON.json",
+      "sha": "645f8774e90feb14fc616e5038c950be07397194",
+      "size": 2799,
+      "mode": "100644",
+      "type": "blob"
+    }
+  ],
+  "changed_old_files": [
+    {
+      "path": "README.md",
+      "expected_git_blob": "b6ef28fd7609561ad4560ee4246f9807ba385ccb",
+      "actual_git_blob": "ab5411ecb9a481ecb577b9092dc96a02d917b620",
+      "unchanged": false
+    },
+    {
+      "path": "books/le-bon-1895/00-control/ACCEPTANCE-LOG.md",
+      "expected_git_blob": "c1f18c6160cc70bb710ca62578b6a85a88d6cab2",
+      "actual_git_blob": "b5f1240e811a64653d4b23eaf7d1c82a39c572a1",
+      "unchanged": false
+    },
+    {
+      "path": "books/le-bon-1895/00-control/HANDOFF.md",
+      "expected_git_blob": "539aea29a05d27b4d088ad694f3570f17a4fc18d",
+      "actual_git_blob": "9ec9b58cbe5c283c04d0262a6dc410486993fd37",
+      "unchanged": false
+    },
+    {
+      "path": "books/le-bon-1895/00-control/TODO.md",
+      "expected_git_blob": "60d6deab1cc691347fc7f7af6b405ddb09d36c30",
+      "actual_git_blob": "a0004cee9379790802e115a7e046127308b67c59",
+      "unchanged": false
+    },
+    {
+      "path": "books/le-bon-1895/02-annotations/sentence-samples/ALL-SAMPLES.json",
+      "expected_git_blob": "5bc4fa071b680b0d09e8a6db6900dc0de5fd2683",
+      "actual_git_blob": "99c07407fb6a771f4495722ee2a45995b3e43253",
+      "unchanged": false
+    },
+    {
+      "path": "books/le-bon-1895/02-annotations/sentence-samples/ALL-SAMPLES.md",
+      "expected_git_blob": "29b195c1e375877fe0513274e7ef4121a9ff03c7",
+      "actual_git_blob": "ef3021111ed5b0adfc4b0deedd3f97c6befee8a8",
+      "unchanged": false
+    },
+    {
+      "path": "books/le-bon-1895/04-visuals/argument-network-complete.json",
+      "expected_git_blob": "3014ed9ee0db7a77c0def78c0eb8427ee3c036e6",
+      "actual_git_blob": "3222fd405b2b1c406af07e3cf69d4ff84cf31fd5",
+      "unchanged": false
+    },
+    {
+      "path": "books/le-bon-1895/04-visuals/claim-workbench.canvas",
+      "expected_git_blob": "af411e661fbda2681ab2095881bb9545423811dd",
+      "actual_git_blob": "961a826186df36a1422b2d6be1b637d0e8fe1835",
+      "unchanged": false
+    },
+    {
+      "path": "books/le-bon-1895/READING-ROUTE.md",
+      "expected_git_blob": "60477f89648a305f312d496280cdf0ebd1fd48b8",
+      "actual_git_blob": "0ecfd00a8fafec79b6a69063abee581fabd5aea9",
+      "unchanged": false
+    },
+    {
+      "path": "books/le-bon-1895/tools/validate.py",
+      "expected_git_blob": "97ccef0a5c2b25129a1fb4e1088f9c4fe6fcb81a",
+      "actual_git_blob": "92ff8479b85370d7a4724503f6feb37026715393",
+      "unchanged": false
+    }
+  ],
+  "protected_files": [
+    {
+      "path": "books/le-bon-1895/02-annotations/annotations.json",
+      "expected_git_blob": "06fa24940a0fbb9cea548f95702985f61d8d7fd4",
+      "actual_git_blob": "06fa24940a0fbb9cea548f95702985f61d8d7fd4",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/02-annotations/sentence-samples/N04-institution-reading.md",
+      "expected_git_blob": "a696c0b69a56234e89aaace63c940f8f6ff201b7",
+      "actual_git_blob": "a696c0b69a56234e89aaace63c940f8f6ff201b7",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/02-annotations/sentence-samples/N04-institution-units.json",
+      "expected_git_blob": "b946a5e0fdba8e59e4b7d63d3c39c07c5845b6c0",
+      "actual_git_blob": "b946a5e0fdba8e59e4b7d63d3c39c07c5845b6c0",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/02-annotations/sentence-samples/N06-hierarchy-reading.md",
+      "expected_git_blob": "fad4fddf486cca25a16bcaaa48e4f119d0c4f8d3",
+      "actual_git_blob": "fad4fddf486cca25a16bcaaa48e4f119d0c4f8d3",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/02-annotations/sentence-samples/N06-hierarchy-units.json",
+      "expected_git_blob": "89e08748ec9ff399c48946ecdc00d9e549a0fede",
+      "actual_git_blob": "89e08748ec9ff399c48946ecdc00d9e549a0fede",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/02-annotations/sentence-samples/N07-observation-reading.md",
+      "expected_git_blob": "a38c200d656421ac2a81e206e26f69b93a3340ca",
+      "actual_git_blob": "a38c200d656421ac2a81e206e26f69b93a3340ca",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/02-annotations/sentence-samples/N07-observation-units.json",
+      "expected_git_blob": "150e2216f9ee111aeac040e0540a2dee4d23a327",
+      "actual_git_blob": "150e2216f9ee111aeac040e0540a2dee4d23a327",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/02-annotations/sentence-samples/N08-repetition-reading.md",
+      "expected_git_blob": "8f969edeb69538776f32cf81fd7097abc42b3c0a",
+      "actual_git_blob": "8f969edeb69538776f32cf81fd7097abc42b3c0a",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/02-annotations/sentence-samples/N08-repetition-units.json",
+      "expected_git_blob": "ae9a3e9078e7ceb89bbeb48668eb7c7a7a4669b4",
+      "actual_git_blob": "ae9a3e9078e7ceb89bbeb48668eb7c7a7a4669b4",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/02-annotations/sentence-samples/N09-prestige-reading.md",
+      "expected_git_blob": "fd3b9aab7886215ae7af9171e7494c5f3e8cee40",
+      "actual_git_blob": "fd3b9aab7886215ae7af9171e7494c5f3e8cee40",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/02-annotations/sentence-samples/N09-prestige-units.json",
+      "expected_git_blob": "1beb0fbc749abafc9c6e0bbcdd4cdd6617c8ae9b",
+      "actual_git_blob": "1beb0fbc749abafc9c6e0bbcdd4cdd6617c8ae9b",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/02-annotations/sentence-samples/N10-classification-reading.md",
+      "expected_git_blob": "64d27c4464f2eaa0346e97a634ca25d74e2dc4a8",
+      "actual_git_blob": "64d27c4464f2eaa0346e97a634ca25d74e2dc4a8",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/02-annotations/sentence-samples/N10-classification-units.json",
+      "expected_git_blob": "67674020aa3aabe234388c52971a5aeb71db0bc0",
+      "actual_git_blob": "67674020aa3aabe234388c52971a5aeb71db0bc0",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/02-annotations/sentence-samples/N11-responsibility-reading.md",
+      "expected_git_blob": "73e6fcc33787bc36289c36f1910b12a0d500a585",
+      "actual_git_blob": "73e6fcc33787bc36289c36f1910b12a0d500a585",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/02-annotations/sentence-samples/N11-responsibility-units.json",
+      "expected_git_blob": "6ff107bec4d6849ce0a5dd8dc150f231bcd75222",
+      "actual_git_blob": "6ff107bec4d6849ce0a5dd8dc150f231bcd75222",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/02-annotations/sentence-samples/README.md",
+      "expected_git_blob": "9ddab2fcc9cabb92895f791e23b499fe1d224e2b",
+      "actual_git_blob": "9ddab2fcc9cabb92895f791e23b499fe1d224e2b",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/02-annotations/sentence-samples/sentence-units.json",
+      "expected_git_blob": "8ce0255d1f19300817422f855b014cfa5ece082c",
+      "actual_git_blob": "8ce0255d1f19300817422f855b014cfa5ece082c",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/04-visuals/N04-institution-close-reading.pdf",
+      "expected_git_blob": "33f078f34d03423df7d29b52423d29de3e82d4d4",
+      "actual_git_blob": "33f078f34d03423df7d29b52423d29de3e82d4d4",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/04-visuals/N06-hierarchy-reading.pdf",
+      "expected_git_blob": "a8d6c40480c47fc551292fec94e598f5522cfda8",
+      "actual_git_blob": "a8d6c40480c47fc551292fec94e598f5522cfda8",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/04-visuals/N07-observation-reading.pdf",
+      "expected_git_blob": "e7c9a156ebed99a22b935cb4f00fd27822bab07b",
+      "actual_git_blob": "e7c9a156ebed99a22b935cb4f00fd27822bab07b",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/04-visuals/N08-repetition-reading.pdf",
+      "expected_git_blob": "a9b1f8cc597073e6fb268c0e103c83c105e6e141",
+      "actual_git_blob": "a9b1f8cc597073e6fb268c0e103c83c105e6e141",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/04-visuals/N09-prestige-reading.pdf",
+      "expected_git_blob": "2e69ad4020df74503ca403b377cf40b1dfd80f46",
+      "actual_git_blob": "2e69ad4020df74503ca403b377cf40b1dfd80f46",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/04-visuals/N10-classification-reading.pdf",
+      "expected_git_blob": "764305f712dafeefc28b700760e8a1cdc0226e23",
+      "actual_git_blob": "764305f712dafeefc28b700760e8a1cdc0226e23",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/04-visuals/N11-responsibility-reading.pdf",
+      "expected_git_blob": "8a74bfaa9add772de5c79eca6c532920678a464e",
+      "actual_git_blob": "8a74bfaa9add772de5c79eca6c532920678a464e",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/04-visuals/annotated-reader-30.pdf",
+      "expected_git_blob": "fb3c791cee5bd4dde8ba92aea287fe5798d8dd83",
+      "actual_git_blob": "fb3c791cee5bd4dde8ba92aea287fe5798d8dd83",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/04-visuals/annotated-reader-first10.pdf",
+      "expected_git_blob": "59465df4a694d559817e77beed55e85a60948208",
+      "actual_git_blob": "59465df4a694d559817e77beed55e85a60948208",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/04-visuals/sentence-close-reading.pdf",
+      "expected_git_blob": "7161b456e476da4ec644ee6e47bc9212b78bacef",
+      "actual_git_blob": "7161b456e476da4ec644ee6e47bc9212b78bacef",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/CHECKS-01.json",
+      "expected_git_blob": "f70f4b4ad1373fa777f82e68f1d531f832b16a8e",
+      "actual_git_blob": "f70f4b4ad1373fa777f82e68f1d531f832b16a8e",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/CHECKS-02.json",
+      "expected_git_blob": "dbc28b4d4f9aa4e0314c103e67b74e9424d45a0b",
+      "actual_git_blob": "dbc28b4d4f9aa4e0314c103e67b74e9424d45a0b",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/CHECKS-INTEGRATION.json",
+      "expected_git_blob": "3a0d303915591944b1df7266f3e12a0915a12a75",
+      "actual_git_blob": "3a0d303915591944b1df7266f3e12a0915a12a75",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/CHECKS-N01.json",
+      "expected_git_blob": "1f4db83a201bbf76ef3cdc3722ff73689ea1adf7",
+      "actual_git_blob": "1f4db83a201bbf76ef3cdc3722ff73689ea1adf7",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N01-CHANGELOG.md",
+      "expected_git_blob": "15c3239087fe0f32252cbb1a644e21adf623fc18",
+      "actual_git_blob": "15c3239087fe0f32252cbb1a644e21adf623fc18",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N02/CHANGELOG.md",
+      "expected_git_blob": "dc428995fb1b0e1d7a669e5cad5eea7cb41758f5",
+      "actual_git_blob": "dc428995fb1b0e1d7a669e5cad5eea7cb41758f5",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N02/CHECKS.json",
+      "expected_git_blob": "97fba5f3edec9410d30bee25c3bf046e7e609779",
+      "actual_git_blob": "97fba5f3edec9410d30bee25c3bf046e7e609779",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N02/HISTORICAL-HASH-GUARD.json",
+      "expected_git_blob": "66fd987bf19f7d8911089d6dd81fc9e9200d8a90",
+      "actual_git_blob": "66fd987bf19f7d8911089d6dd81fc9e9200d8a90",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N02/INDEPENDENT-CHECKS.json",
+      "expected_git_blob": "0481fb8a72843b3125b9fa4381aab821cbcab1bb",
+      "actual_git_blob": "0481fb8a72843b3125b9fa4381aab821cbcab1bb",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N02/REVIEW.md",
+      "expected_git_blob": "be2b2cc65cfdd322803d8ccefecc19985f8c5001",
+      "actual_git_blob": "be2b2cc65cfdd322803d8ccefecc19985f8c5001",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N03/INTEGRATION.md",
+      "expected_git_blob": "fbf4f97e6ef54c80dbf60407a25c4328a4b50866",
+      "actual_git_blob": "fbf4f97e6ef54c80dbf60407a25c4328a4b50866",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N03/LATER-EDITION-REVIEW.md",
+      "expected_git_blob": "a0077d3353d2f1432ead0e1800bdf0054a0a4fb9",
+      "actual_git_blob": "a0077d3353d2f1432ead0e1800bdf0054a0a4fb9",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N03/PROGRESS-CORRECTION-REVIEW-ADDENDUM.md",
+      "expected_git_blob": "91117b70cc95c5cfcd8f1425c3691883f0935914",
+      "actual_git_blob": "91117b70cc95c5cfcd8f1425c3691883f0935914",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N03/PROGRESS-CORRECTION-REVIEW.md",
+      "expected_git_blob": "1b067b0ce0283330f679b34d977906e9ae621db4",
+      "actual_git_blob": "1b067b0ce0283330f679b34d977906e9ae621db4",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N04/CHANGELOG.md",
+      "expected_git_blob": "f12514fca9396b17abe3cf15df90ac16dcae4331",
+      "actual_git_blob": "f12514fca9396b17abe3cf15df90ac16dcae4331",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N04/DELIVERY-AUTHORIZATION-CHECK.md",
+      "expected_git_blob": "071f251553ea8b953722ed06effb01192f9b5ace",
+      "actual_git_blob": "071f251553ea8b953722ed06effb01192f9b5ace",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N04/GRAPH-CHECKS.json",
+      "expected_git_blob": "7e1bf0e2a0b96dbc9e2bfe060ba5451cfd81e9f2",
+      "actual_git_blob": "7e1bf0e2a0b96dbc9e2bfe060ba5451cfd81e9f2",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N04/INDEPENDENT-CHECKS.json",
+      "expected_git_blob": "2ad4bb16c666f4557c0cb684e3e1c7997b02f02c",
+      "actual_git_blob": "2ad4bb16c666f4557c0cb684e3e1c7997b02f02c",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N04/REVIEW.md",
+      "expected_git_blob": "346d2fda0b663694baeaf1fe0ccf8b83dbefa21a",
+      "actual_git_blob": "346d2fda0b663694baeaf1fe0ccf8b83dbefa21a",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N04/SENTENCE-CHECKS.json",
+      "expected_git_blob": "330a94ebb394db17d960f156d00c2c68fb73342f",
+      "actual_git_blob": "330a94ebb394db17d960f156d00c2c68fb73342f",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N05/APPENDIX-REVIEW.md",
+      "expected_git_blob": "a0273e4b98f2c88f91c59a2a451b557aef4ee2e1",
+      "actual_git_blob": "a0273e4b98f2c88f91c59a2a451b557aef4ee2e1",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N06/HISTORICAL-GUARD.json",
+      "expected_git_blob": "3470d1521c83f2674c09a59b712916421dfcda4b",
+      "actual_git_blob": "3470d1521c83f2674c09a59b712916421dfcda4b",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N06/INDEPENDENT-CHECKS.json",
+      "expected_git_blob": "abeffe8a303d796aeb70c4ff793f799c2f175980",
+      "actual_git_blob": "abeffe8a303d796aeb70c4ff793f799c2f175980",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N06/INDEPENDENT-REVIEW.md",
+      "expected_git_blob": "5905851e47deb3ea9bf4ac5ac4c5ed3d5e2ada07",
+      "actual_git_blob": "5905851e47deb3ea9bf4ac5ac4c5ed3d5e2ada07",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N06/INTEGRITY.json",
+      "expected_git_blob": "55b1bb75d693caf12d1a66a8e3aff4165cd2429e",
+      "actual_git_blob": "55b1bb75d693caf12d1a66a8e3aff4165cd2429e",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N06/SENTENCE-INTEGRITY.json",
+      "expected_git_blob": "efe35d078c6c2df90afe8decf1d326524e06fa11",
+      "actual_git_blob": "efe35d078c6c2df90afe8decf1d326524e06fa11",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N07/FINAL-SENTENCE-INTEGRITY.json",
+      "expected_git_blob": "e550cf96a545b48f20dddce095e040b4659e87b4",
+      "actual_git_blob": "e550cf96a545b48f20dddce095e040b4659e87b4",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N07/HISTORICAL-GUARD.json",
+      "expected_git_blob": "68f104a44fc7f64c313415df8ee13da2ed0aa0cc",
+      "actual_git_blob": "68f104a44fc7f64c313415df8ee13da2ed0aa0cc",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N07/INDEPENDENT-CHECKS.json",
+      "expected_git_blob": "27e27b8dc6a83e010f8699f3547074ab1084b13d",
+      "actual_git_blob": "27e27b8dc6a83e010f8699f3547074ab1084b13d",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N07/INDEPENDENT-REVIEW.md",
+      "expected_git_blob": "a49eed6c9184bc2309d67431158b829f680420e7",
+      "actual_git_blob": "a49eed6c9184bc2309d67431158b829f680420e7",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N07/INTEGRITY.json",
+      "expected_git_blob": "910f353e447a20ad45d2483fbd6e4396f118a280",
+      "actual_git_blob": "910f353e447a20ad45d2483fbd6e4396f118a280",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N07/SENTENCE-INTEGRITY.json",
+      "expected_git_blob": "05d5fb52fcc679be52e17c2741c57526ff74b6b0",
+      "actual_git_blob": "05d5fb52fcc679be52e17c2741c57526ff74b6b0",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N08/HISTORICAL-GUARD.json",
+      "expected_git_blob": "99e08185ff5cbe300fb6b2eefce183f2354840ba",
+      "actual_git_blob": "99e08185ff5cbe300fb6b2eefce183f2354840ba",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N08/INDEPENDENT-CHECKS.json",
+      "expected_git_blob": "2c7f85674eb7418cfc05e2d55c795436b43bdbba",
+      "actual_git_blob": "2c7f85674eb7418cfc05e2d55c795436b43bdbba",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N08/INDEPENDENT-REVIEW.md",
+      "expected_git_blob": "df6ed653f78f162d1fed764326137e9027bbb58c",
+      "actual_git_blob": "df6ed653f78f162d1fed764326137e9027bbb58c",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N08/INTEGRITY.json",
+      "expected_git_blob": "684bf8998caaa2cba46228997fb2b9efc272b5dd",
+      "actual_git_blob": "684bf8998caaa2cba46228997fb2b9efc272b5dd",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N08/SENTENCE-INTEGRITY.json",
+      "expected_git_blob": "b1d9515f355ee1ef477704c56d384d00cc29f053",
+      "actual_git_blob": "b1d9515f355ee1ef477704c56d384d00cc29f053",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N09/HISTORICAL-GUARD.json",
+      "expected_git_blob": "f1d1ae60046358288d0a821672f6b1da7a7bb16d",
+      "actual_git_blob": "f1d1ae60046358288d0a821672f6b1da7a7bb16d",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N09/INDEPENDENT-CHECKS.json",
+      "expected_git_blob": "7264856b9b4bbcc4588ea0fb46b020907120fbf1",
+      "actual_git_blob": "7264856b9b4bbcc4588ea0fb46b020907120fbf1",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N09/INDEPENDENT-REVIEW.md",
+      "expected_git_blob": "d79d1b37fb1afd176fc7f4986b9dd6736301b811",
+      "actual_git_blob": "d79d1b37fb1afd176fc7f4986b9dd6736301b811",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N09/INTEGRITY.json",
+      "expected_git_blob": "d9afd2b0ecda39109ecf54233eabb197e9f3a4cb",
+      "actual_git_blob": "d9afd2b0ecda39109ecf54233eabb197e9f3a4cb",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N09/SENTENCE-INTEGRITY.json",
+      "expected_git_blob": "a09655a3accaae40b7a26139118dd326dd97c01a",
+      "actual_git_blob": "a09655a3accaae40b7a26139118dd326dd97c01a",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N10/HISTORICAL-GUARD.json",
+      "expected_git_blob": "5a9bd2a32e3792bcda65de4b052985abddafa0d5",
+      "actual_git_blob": "5a9bd2a32e3792bcda65de4b052985abddafa0d5",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N10/INDEPENDENT-CHECKS.json",
+      "expected_git_blob": "7b87f37ce442062cfeeb1c27ab70a5d8f7081eaf",
+      "actual_git_blob": "7b87f37ce442062cfeeb1c27ab70a5d8f7081eaf",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N10/INDEPENDENT-REVIEW.md",
+      "expected_git_blob": "d014b337e1555c3d4bfe922259838413d089d39a",
+      "actual_git_blob": "d014b337e1555c3d4bfe922259838413d089d39a",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N10/INTEGRITY.json",
+      "expected_git_blob": "891ae448f8311c239bf114e00f32df8209b99268",
+      "actual_git_blob": "891ae448f8311c239bf114e00f32df8209b99268",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N10/SENTENCE-INTEGRITY.json",
+      "expected_git_blob": "e1b982e89374a7eaa81fa4a46ea4070dd3100a44",
+      "actual_git_blob": "e1b982e89374a7eaa81fa4a46ea4070dd3100a44",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N11/HISTORICAL-GUARD.json",
+      "expected_git_blob": "c12d0e82be953b96f6035fdd5376b529abf9f9f6",
+      "actual_git_blob": "c12d0e82be953b96f6035fdd5376b529abf9f9f6",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N11/INDEPENDENT-CHECKS.json",
+      "expected_git_blob": "a3e56ff03e9f8b0ad697ded253541aaa55820900",
+      "actual_git_blob": "a3e56ff03e9f8b0ad697ded253541aaa55820900",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N11/INDEPENDENT-REVIEW.md",
+      "expected_git_blob": "78bd44994cbb601a732fd414d9c9f7c9a23e4a66",
+      "actual_git_blob": "78bd44994cbb601a732fd414d9c9f7c9a23e4a66",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N11/INTEGRITY.json",
+      "expected_git_blob": "ee15d23b67277526e679ababae470bdf2fc7a22c",
+      "actual_git_blob": "ee15d23b67277526e679ababae470bdf2fc7a22c",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N11/SENTENCE-INTEGRITY.json",
+      "expected_git_blob": "20b31de5b071524b35e75f166d84a4374054697e",
+      "actual_git_blob": "20b31de5b071524b35e75f166d84a4374054697e",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/REVIEW-01.md",
+      "expected_git_blob": "f114d927bc99824e4d1d2fea068ab7e083c07d7a",
+      "actual_git_blob": "f114d927bc99824e4d1d2fea068ab7e083c07d7a",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/REVIEW-02.md",
+      "expected_git_blob": "7f4eab14c26dccf345de009bffc951d2bd04994c",
+      "actual_git_blob": "7f4eab14c26dccf345de009bffc951d2bd04994c",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/REVIEW-INTEGRATION.md",
+      "expected_git_blob": "0ee74e61168459dcf557d58dda6cf9650f20c71d",
+      "actual_git_blob": "0ee74e61168459dcf557d58dda6cf9650f20c71d",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/REVIEW-MODERN.md",
+      "expected_git_blob": "d3409462f871ce9bbae8a84af221f6b6e193c2ce",
+      "actual_git_blob": "d3409462f871ce9bbae8a84af221f6b6e193c2ce",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/REVIEW-N01.md",
+      "expected_git_blob": "a3478861abb49783d396f2430f709655f8718eba",
+      "actual_git_blob": "a3478861abb49783d396f2430f709655f8718eba",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/REVIEW-SENTENCES.md",
+      "expected_git_blob": "266b68ec312a631c2d91e3958707226a86b40fe8",
+      "actual_git_blob": "266b68ec312a631c2d91e3958707226a86b40fe8",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/VISUAL-02.md",
+      "expected_git_blob": "d08efd38e3925be465f90ce97f58cf88b3ecb196",
+      "actual_git_blob": "d08efd38e3925be465f90ce97f58cf88b3ecb196",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N11/independent_check.py",
+      "expected_git_blob": "48bb70b52a08bb6f1c80c5db7d7833607b46dbab",
+      "actual_git_blob": "48bb70b52a08bb6f1c80c5db7d7833607b46dbab",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N11/PDF-RASTER-COMPARISON.json",
+      "expected_git_blob": "c7aa9dfc6d1bd112b7e9ac7ddf89f74554d2599c",
+      "actual_git_blob": "c7aa9dfc6d1bd112b7e9ac7ddf89f74554d2599c",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N11/PDF-FINAL-RASTER-COMPARISON.json",
+      "expected_git_blob": "645f8774e90feb14fc616e5038c950be07397194",
+      "actual_git_blob": "645f8774e90feb14fc616e5038c950be07397194",
+      "unchanged": true
+    }
+  ]
+}

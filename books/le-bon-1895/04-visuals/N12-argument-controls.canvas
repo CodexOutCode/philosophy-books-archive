@@ -1,0 +1,186 @@
+{
+  "nodes": [
+    {
+      "id": "N12-SCOPE",
+      "type": "text",
+      "x": 0,
+      "y": 0,
+      "width": 380,
+      "height": 180,
+      "text": "只考察重罪法庭这一类\nB3C3-P003\n编辑关系，历史统计未独核"
+    },
+    {
+      "id": "N12-CLASS",
+      "type": "text",
+      "x": 430,
+      "y": 0,
+      "width": 380,
+      "height": 180,
+      "text": "类别命名不能自证心理特征\nB3C3-P003\n编辑关系，历史统计未独核"
+    },
+    {
+      "id": "N12-WEAK",
+      "type": "text",
+      "x": 860,
+      "y": 0,
+      "width": 380,
+      "height": 180,
+      "text": "影响小与零作用不是同强度\nB3C3-P004\n编辑关系，历史统计未独核"
+    },
+    {
+      "id": "N12-PROXY",
+      "type": "text",
+      "x": 0,
+      "y": 230,
+      "width": 380,
+      "height": 180,
+      "text": "职业/阶层不能直接替代能力\nB3C3-P004\n编辑关系，历史统计未独核"
+    },
+    {
+      "id": "N12-COMPARE",
+      "type": "text",
+      "x": 430,
+      "y": 230,
+      "width": 380,
+      "height": 180,
+      "text": "跨时期构成与结果：比较条件\nB3C3-P004\n编辑关系，历史统计未独核"
+    },
+    {
+      "id": "N12-IDENTICAL",
+      "type": "text",
+      "x": 860,
+      "y": 230,
+      "width": 380,
+      "height": 180,
+      "text": "所谓相同：指标未定义\nB3C3-P004\n编辑关系，历史统计未独核"
+    },
+    {
+      "id": "N12-WITNESS",
+      "type": "text",
+      "x": 0,
+      "y": 460,
+      "width": 380,
+      "height": 180,
+      "text": "反立场证言仍需来源独立性\nB3C3-P004\n编辑关系，历史统计未独核"
+    },
+    {
+      "id": "N12-VOICE",
+      "type": "text",
+      "x": 430,
+      "y": 460,
+      "width": 380,
+      "height": 180,
+      "text": "省略引文中的角色/热忱解释\nB3C3-P005\n编辑关系，历史统计未独核"
+    },
+    {
+      "id": "N12-SELECT",
+      "type": "text",
+      "x": 860,
+      "y": 460,
+      "width": 380,
+      "height": 180,
+      "text": "采结论拒解释可合理但须理由\nB3C3-P006\n编辑关系，历史统计未独核"
+    },
+    {
+      "id": "N12-EXPERT",
+      "type": "text",
+      "x": 0,
+      "y": 690,
+      "width": 380,
+      "height": 180,
+      "text": "不同意解释≠无相关知识\nB3C3-P006\n编辑关系，历史统计未独核"
+    },
+    {
+      "id": "N12-PRACTICE",
+      "type": "text",
+      "x": 430,
+      "y": 690,
+      "width": 380,
+      "height": 180,
+      "text": "放弃策略≠已证明零效用\nB3C3-P006\n编辑关系，历史统计未独核"
+    },
+    {
+      "id": "N12-QUALITY",
+      "type": "text",
+      "x": 860,
+      "y": 690,
+      "width": 380,
+      "height": 180,
+      "text": "不变与不更好/坏需区分\nB3C3-P006\n编辑关系，历史统计未独核"
+    }
+  ],
+  "edges": [
+    {
+      "id": "N12-E01",
+      "fromNode": "N12-SCOPE",
+      "toNode": "N12-CLASS",
+      "label": "N12-E01 / 对象限定再分类"
+    },
+    {
+      "id": "N12-E02",
+      "fromNode": "N12-CLASS",
+      "toNode": "N12-WEAK",
+      "label": "N12-E02 / 心理特征转到构成作用"
+    },
+    {
+      "id": "N12-E03",
+      "fromNode": "N12-WEAK",
+      "toNode": "N12-PROXY",
+      "label": "N12-E03 / 强弱判断需能力指标"
+    },
+    {
+      "id": "N12-E04",
+      "fromNode": "N12-PROXY",
+      "toNode": "N12-COMPARE",
+      "label": "N12-E04 / 代理映射之外还需可比性"
+    },
+    {
+      "id": "N12-E05",
+      "fromNode": "N12-COMPARE",
+      "toNode": "N12-IDENTICAL",
+      "label": "N12-E05 / 输出相同未给单位/精度"
+    },
+    {
+      "id": "N12-E06",
+      "fromNode": "N12-IDENTICAL",
+      "toNode": "N12-WITNESS",
+      "label": "N12-E06 / 诉诸反立场证言"
+    },
+    {
+      "id": "N12-E07",
+      "fromNode": "N12-WITNESS",
+      "toNode": "N12-VOICE",
+      "label": "N12-E07 / 署名引文并非独立数表"
+    },
+    {
+      "id": "N12-E08",
+      "fromNode": "N12-VOICE",
+      "toNode": "N12-SELECT",
+      "label": "N12-E08 / 保留候选机制再审否定理由"
+    },
+    {
+      "id": "N12-E09",
+      "fromNode": "N12-SELECT",
+      "toNode": "N12-EXPERT",
+      "label": "N12-E09 / 知识资格评价需独立依据"
+    },
+    {
+      "id": "N12-E10",
+      "fromNode": "N12-EXPERT",
+      "toNode": "N12-PRACTICE",
+      "label": "N12-E10 / 策略故事未充分诊断知识"
+    },
+    {
+      "id": "N12-E11",
+      "fromNode": "N12-PRACTICE",
+      "toNode": "N12-QUALITY",
+      "label": "N12-E11 / 停止/不变到零效用的桥"
+    },
+    {
+      "id": "N12-E12",
+      "fromNode": "N12-QUALITY",
+      "toNode": "N12-IDENTICAL",
+      "label": "N12-E12 / 质量与分布不是同一指标"
+    }
+  ]
+}
