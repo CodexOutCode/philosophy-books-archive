@@ -1,0 +1,23 @@
+digraph G {graph [rankdir=TB,bgcolor="white"];node [shape=box,style="rounded,filled",fillcolor="#eaf4f4",fontname="Noto Sans CJK SC"];edge [fontname="Noto Sans CJK SC",fontsize=10];
+"N24-DOMINANCE" [label="不占主导不等从无革命行为\nB1C2-P053"];
+"N24-TIME" [label="爆发短暂不独证后果短暂\nB1C2-P053"];
+"N24-HEREDITY" [label="无意识到遗传再到保守需桥梁\nB1C2-P053"];
+"N24-SUBMISSION" [label="厌倦无序不必自愿奴役\nB1C2-P053"];
+"N24-EXAMPLE" [label="个案叙述不独证全部群体\nB1C2-P053"];
+"N24-SUBSTANCE" [label="实质与回归须事前判准\nB1C2-P054"];
+"N24-HIERARCHY" [label="等级类比不代独立机制证据\nB1C2-P054"];
+"N24-NOVELTY" [label="反对变化不独证绝对恐惧\nB1C2-P054"];
+"N24-COUNTERFACTUAL" [label="不可能或巨大代价两路须保留\nB1C2-P054"];
+"N24-VALUE" [label="文明幸运评价依赖上句假设\nB1C2-P054"];
+"N24-DOMINANCE" -> "N24-TIME" [label="N24-E01"];
+"N24-TIME" -> "N24-SUBSTANCE" [label="N24-E02"];
+"N24-HEREDITY" -> "N24-SUBSTANCE" [label="N24-E03"];
+"N24-SUBMISSION" -> "N24-EXAMPLE" [label="N24-E04"];
+"N24-EXAMPLE" -> "N24-DOMINANCE" [label="N24-E05"];
+"N24-SUBSTANCE" -> "N24-HIERARCHY" [label="N24-E06"];
+"N24-HIERARCHY" -> "N24-NOVELTY" [label="N24-E07"];
+"N24-NOVELTY" -> "N24-COUNTERFACTUAL" [label="N24-E08"];
+"N24-COUNTERFACTUAL" -> "N24-VALUE" [label="N24-E09"];
+"N24-VALUE" -> "N24-TIME" [label="N24-E10"];
+"N24-SUBSTANCE" -> "N24-COUNTERFACTUAL" [label="N24-E11"];
+}

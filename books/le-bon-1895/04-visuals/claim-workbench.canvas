@@ -539,6 +539,15 @@
       "width": 500,
       "height": 200,
       "text": "N23：制度生成/反馈/情境价值12句\n267精选24组，联系LB17与旧LB02\n02-annotations/sentence-samples/N23-institution-origins-reading.md"
+    },
+    {
+      "id": "D-N24-REVOLUTION",
+      "type": "text",
+      "x": 0,
+      "y": 10900,
+      "width": 500,
+      "height": 200,
+      "text": "N24：革命/保守/技术反事实13句\n280精选25组，关联LB13既有判断\n02-annotations/sentence-samples/N24-revolution-conservatism-reading.md"
     }
   ],
   "edges": [
@@ -1447,6 +1456,12 @@
       "fromNode": "D-N23-INSTITUTIONS",
       "toNode": "LB-17",
       "label": "来源/作用/评价分层"
+    },
+    {
+      "id": "E-N24-LB13",
+      "fromNode": "D-N24-REVOLUTION",
+      "toNode": "LB-13",
+      "label": "时间尺度/实质/反事实分层"
     }
   ]
 }

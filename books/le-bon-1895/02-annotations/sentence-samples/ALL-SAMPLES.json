@@ -1,7 +1,7 @@
 {
   "scope": "Selected complete-sentence close readings, not full-book sentence coverage",
-  "dossier_count": 24,
-  "complete_sentence_count": 267,
+  "dossier_count": 25,
+  "complete_sentence_count": 280,
   "full_book_sentence_coverage": false,
   "sets": [
     {
@@ -164,6 +164,14 @@
       "dossiers": 1,
       "complete_sentences": 12,
       "sha256": "94dbefe9923cbb6c653de4ac245bb5d0d1840c89b0f2741355f0d3e62f86f553"
+    },
+    {
+      "stage": "N24",
+      "path": "N24-revolution-conservatism-units.json",
+      "reader": "../../04-visuals/N24-revolution-conservatism-reading.pdf",
+      "dossiers": 1,
+      "complete_sentences": 13,
+      "sha256": "a83ea9b47336c6e199f053ada668eebda85409b5ec8de374c3057c85b1e013df"
     }
   ]
 }

@@ -68,3 +68,6 @@
 
 ## N23：制度起源与效力条件
 [原书顺序阅读路线](books/le-bon-1895/READING-ROUTE.md)｜[12句正文](books/le-bon-1895/02-annotations/sentence-samples/N23-institution-origins-reading.md)｜[14页读本](books/le-bon-1895/04-visuals/N23-institution-origins-reading.pdf)。267精选/24组，旧30主张保持，新增细读与原有反馈界限连接。
+
+## N24：革命行动与保守实质
+[原书阅读路线](books/le-bon-1895/READING-ROUTE.md)｜[13句正文](books/le-bon-1895/02-annotations/sentence-samples/N24-revolution-conservatism-reading.md)｜[15页读本](books/le-bon-1895/04-visuals/N24-revolution-conservatism-reading.pdf)。280精选/25组，连接LB13旧问题与跨章条件，不新增第31观点。
