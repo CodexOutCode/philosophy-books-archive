@@ -1,7 +1,7 @@
 {
   "scope": "Selected complete-sentence close readings, not full-book sentence coverage",
-  "dossier_count": 5,
-  "complete_sentence_count": 33,
+  "dossier_count": 6,
+  "complete_sentence_count": 47,
   "full_book_sentence_coverage": false,
   "sets": [
     {
@@ -19,6 +19,14 @@
       "dossiers": 2,
       "complete_sentences": 22,
       "sha256": "cdf0538191a5edf9548e5fb956f865652b317d222addc16f8b0f58c1d6727601"
+    },
+    {
+      "stage": "N06",
+      "path": "N06-hierarchy-units.json",
+      "reader": "../../04-visuals/N06-hierarchy-reading.pdf",
+      "dossiers": 1,
+      "complete_sentences": 14,
+      "sha256": "855cde9e970796c27baa3f14b3d356b990fbdbd149475cde2ed5a37bfb9fbbb5"
     }
   ]
 }

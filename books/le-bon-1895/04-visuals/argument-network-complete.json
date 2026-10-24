@@ -573,6 +573,19 @@
         "B3C4-P026"
       ],
       "path": "../02-annotations/sentence-samples/N04-institution-units.json"
+    },
+    {
+      "id": "D-N06-HIERARCHY",
+      "label": "连续14句：等级类比与举证豁免",
+      "kind": "close_reading",
+      "anchors": [
+        "B1C2-P003",
+        "B1C2-P004",
+        "B1C2-P005",
+        "B1C2-P006",
+        "B1C2-P007"
+      ],
+      "path": "02-annotations/sentence-samples/N06-hierarchy-units.json"
     }
   ],
   "edges": [
@@ -1191,6 +1204,34 @@
       "type": "continuous-close-reading",
       "direction": "forward",
       "note": "原句/规范与事实层次分开，非新增经验验证；原22句与邻文见N04。"
+    },
+    {
+      "source": "D-N06-HIERARCHY",
+      "target": "LB-11",
+      "type": "deepens_sentence_precision_not_new_claim",
+      "anchors": [
+        "B1C2-P003",
+        "B1C2-P004",
+        "B1C2-P005",
+        "B1C2-P006",
+        "B1C2-P007"
+      ],
+      "source_id": "S01",
+      "status": "editorial_inference_not_empirical_causality"
+    },
+    {
+      "source": "D-N06-HIERARCHY",
+      "target": "LB-10",
+      "type": "preserves_positive_and_negative_outcomes",
+      "anchors": [
+        "B1C2-P003",
+        "B1C2-P004",
+        "B1C2-P005",
+        "B1C2-P006",
+        "B1C2-P007"
+      ],
+      "source_id": "S01",
+      "status": "editorial_inference_not_empirical_causality"
     }
   ]
 }

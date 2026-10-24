@@ -1,0 +1,294 @@
+{
+  "title": "N06 argument controls",
+  "not_causal_estimates": true,
+  "nodes": [
+    {
+      "id": "N06-OPEN",
+      "label": "篇章承诺：从概要进入细节",
+      "kind": "framing",
+      "anchors": [
+        "B1C2-P003"
+      ],
+      "source_id": "S01",
+      "status": "editorial_analysis_of_text",
+      "revision_trigger": "原句、范围或新证据可改变节点解释；保留git历史，不推私人动机"
+    },
+    {
+      "id": "N06-SIM",
+      "label": "声称若干负面特征相似",
+      "kind": "claim",
+      "anchors": [
+        "B1C2-P004"
+      ],
+      "source_id": "S01",
+      "status": "editorial_analysis_of_text",
+      "revision_trigger": "原句、范围或新证据可改变节点解释；保留git历史，不推私人动机"
+    },
+    {
+      "id": "N06-RANK",
+      "label": "预设女人/儿童/所谓野蛮人较低",
+      "kind": "rank_premise",
+      "anchors": [
+        "B1C2-P004"
+      ],
+      "source_id": "S01",
+      "status": "editorial_analysis_of_text",
+      "revision_trigger": "原句、范围或新证据可改变节点解释；保留git历史，不推私人动机"
+    },
+    {
+      "id": "N06-DEFER",
+      "label": "举证超出范围；受众分组免证",
+      "kind": "evidence_gap",
+      "anchors": [
+        "B1C2-P004"
+      ],
+      "source_id": "S01",
+      "status": "editorial_analysis_of_text",
+      "revision_trigger": "原句、范围或新证据可改变节点解释；保留git历史，不推私人动机"
+    },
+    {
+      "id": "N06-MOST",
+      "label": "限定：大多数群体",
+      "kind": "scope",
+      "anchors": [
+        "B1C2-P005"
+      ],
+      "source_id": "S01",
+      "status": "editorial_analysis_of_text",
+      "revision_trigger": "原句、范围或新证据可改变节点解释；保留git历史，不推私人动机"
+    },
+    {
+      "id": "N06-UNC",
+      "label": "几乎完全无意识",
+      "kind": "claim",
+      "anchors": [
+        "B1C2-P006"
+      ],
+      "source_id": "S01",
+      "status": "editorial_analysis_of_text",
+      "revision_trigger": "原句、范围或新证据可改变节点解释；保留git历史，不推私人动机"
+    },
+    {
+      "id": "N06-NEURAL",
+      "label": "脊髓>大脑：行为到器官桥未证",
+      "kind": "mechanism_gap",
+      "anchors": [
+        "B1C2-P006"
+      ],
+      "source_id": "S01",
+      "status": "editorial_analysis_of_text",
+      "revision_trigger": "原句、范围或新证据可改变节点解释；保留git历史，不推私人动机"
+    },
+    {
+      "id": "N06-ALL",
+      "label": "所有刺激/无反射控制能力",
+      "kind": "strong_quantifier",
+      "anchors": [
+        "B1C2-P006"
+      ],
+      "source_id": "S01",
+      "status": "editorial_analysis_of_text",
+      "revision_trigger": "原句、范围或新证据可改变节点解释；保留git历史，不推私人动机"
+    },
+    {
+      "id": "N06-ISO",
+      "label": "孤立者不屈从：对照理想化",
+      "kind": "comparison_gap",
+      "anchors": [
+        "B1C2-P006"
+      ],
+      "source_id": "S01",
+      "status": "editorial_analysis_of_text",
+      "revision_trigger": "原句、范围或新证据可改变节点解释；保留git历史，不推私人动机"
+    },
+    {
+      "id": "N06-DUAL",
+      "label": "慷慨或残酷、英雄或怯懦",
+      "kind": "qualification",
+      "anchors": [
+        "B1C2-P007"
+      ],
+      "source_id": "S01",
+      "status": "editorial_analysis_of_text",
+      "revision_trigger": "原句、范围或新证据可改变节点解释；保留git历史，不推私人动机"
+    },
+    {
+      "id": "N06-SELF",
+      "label": "总压倒自利/自保",
+      "kind": "strong_quantifier",
+      "anchors": [
+        "B1C2-P007"
+      ],
+      "source_id": "S01",
+      "status": "editorial_analysis_of_text",
+      "revision_trigger": "原句、范围或新证据可改变节点解释；保留git历史，不推私人动机"
+    },
+    {
+      "id": "N06-TEST",
+      "label": "预定条件下拒绝/协商/纠错可限制强断言",
+      "kind": "countercondition",
+      "anchors": [
+        "B1C2-P005",
+        "B1C2-P006",
+        "B1C2-P007"
+      ],
+      "source_id": "S01",
+      "status": "editorial_analysis_of_text",
+      "revision_trigger": "原句、范围或新证据可改变节点解释；保留git历史，不推私人动机"
+    }
+  ],
+  "edges": [
+    {
+      "id": "N06-E01",
+      "source": "N06-OPEN",
+      "target": "N06-SIM",
+      "type": "引入",
+      "status": "editorial_inference_not_empirical_causality",
+      "anchors": [
+        "B1C2-P003",
+        "B1C2-P004"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "若精确原句、范围或反例条件修订，重审此编辑关系；不是原文直接明说的因果边。"
+    },
+    {
+      "id": "N06-E02",
+      "source": "N06-SIM",
+      "target": "N06-RANK",
+      "type": "并置，不等于证明",
+      "status": "editorial_inference_not_empirical_causality",
+      "anchors": [
+        "B1C2-P004"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "若精确原句、范围或反例条件修订，重审此编辑关系；不是原文直接明说的因果边。"
+    },
+    {
+      "id": "N06-E03",
+      "source": "N06-RANK",
+      "target": "N06-DEFER",
+      "type": "所需举证被推迟",
+      "status": "editorial_inference_not_empirical_causality",
+      "anchors": [
+        "B1C2-P004"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "若精确原句、范围或反例条件修订，重审此编辑关系；不是原文直接明说的因果边。"
+    },
+    {
+      "id": "N06-E04",
+      "source": "N06-MOST",
+      "target": "N06-ALL",
+      "type": "范围张力，非自动形式矛盾",
+      "status": "editorial_inference_not_empirical_causality",
+      "anchors": [
+        "B1C2-P005",
+        "B1C2-P006"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "若精确原句、范围或反例条件修订，重审此编辑关系；不是原文直接明说的因果边。"
+    },
+    {
+      "id": "N06-E05",
+      "source": "N06-UNC",
+      "target": "N06-NEURAL",
+      "type": "缺少定位桥",
+      "status": "editorial_inference_not_empirical_causality",
+      "anchors": [
+        "B1C2-P006"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "若精确原句、范围或反例条件修订，重审此编辑关系；不是原文直接明说的因果边。"
+    },
+    {
+      "id": "N06-E06",
+      "source": "N06-NEURAL",
+      "target": "N06-RANK",
+      "type": "再作原始性类比",
+      "status": "editorial_inference_not_empirical_causality",
+      "anchors": [
+        "B1C2-P004",
+        "B1C2-P006"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "若精确原句、范围或反例条件修订，重审此编辑关系；不是原文直接明说的因果边。"
+    },
+    {
+      "id": "N06-E07",
+      "source": "N06-NEURAL",
+      "target": "N06-ALL",
+      "type": "结构到能力跃迁",
+      "status": "editorial_inference_not_empirical_causality",
+      "anchors": [
+        "B1C2-P006"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "若精确原句、范围或反例条件修订，重审此编辑关系；不是原文直接明说的因果边。"
+    },
+    {
+      "id": "N06-E08",
+      "source": "N06-ISO",
+      "target": "N06-ALL",
+      "type": "个体/群体二分",
+      "status": "editorial_inference_not_empirical_causality",
+      "anchors": [
+        "B1C2-P006"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "若精确原句、范围或反例条件修订，重审此编辑关系；不是原文直接明说的因果边。"
+    },
+    {
+      "id": "N06-E09",
+      "source": "N06-DUAL",
+      "target": "N06-ALL",
+      "type": "道德方向不等于反思机制",
+      "status": "editorial_inference_not_empirical_causality",
+      "anchors": [
+        "B1C2-P006",
+        "B1C2-P007"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "若精确原句、范围或反例条件修订，重审此编辑关系；不是原文直接明说的因果边。"
+    },
+    {
+      "id": "N06-E10",
+      "source": "N06-DUAL",
+      "target": "N06-SELF",
+      "type": "让步后强结论",
+      "status": "editorial_inference_not_empirical_causality",
+      "anchors": [
+        "B1C2-P007"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "若精确原句、范围或反例条件修订，重审此编辑关系；不是原文直接明说的因果边。"
+    },
+    {
+      "id": "N06-E11",
+      "source": "N06-TEST",
+      "target": "N06-ALL",
+      "type": "可限制全称，尚未实施实验",
+      "status": "editorial_inference_not_empirical_causality",
+      "anchors": [
+        "B1C2-P005",
+        "B1C2-P006",
+        "B1C2-P007"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "若精确原句、范围或反例条件修订，重审此编辑关系；不是原文直接明说的因果边。"
+    },
+    {
+      "id": "N06-E12",
+      "source": "N06-TEST",
+      "target": "N06-SELF",
+      "type": "可限制总是，非全部反驳",
+      "status": "editorial_inference_not_empirical_causality",
+      "anchors": [
+        "B1C2-P005",
+        "B1C2-P006",
+        "B1C2-P007"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "若精确原句、范围或反例条件修订，重审此编辑关系；不是原文直接明说的因果边。"
+    }
+  ]
+}

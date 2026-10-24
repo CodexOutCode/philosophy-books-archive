@@ -1,0 +1,275 @@
+{
+  "review_date_utc": "2026-10-24",
+  "scope": "N06 complete five paragraphs; independent text/visual audit, not new empirical research or initial-edition scan collation",
+  "paragraph_counts": {
+    "B1C2-P003": 1,
+    "B1C2-P004": 3,
+    "B1C2-P005": 1,
+    "B1C2-P006": 8,
+    "B1C2-P007": 1
+  },
+  "errors": [],
+  "context_paragraphs": 15,
+  "sets": [
+    {
+      "file": "sentence-units.json",
+      "count": 11,
+      "hash_matches_manifest": true,
+      "overlap_prior": []
+    },
+    {
+      "file": "N04-institution-units.json",
+      "count": 22,
+      "hash_matches_manifest": true,
+      "overlap_prior": []
+    },
+    {
+      "file": "N06-hierarchy-units.json",
+      "count": 14,
+      "hash_matches_manifest": true,
+      "overlap_prior": []
+    }
+  ],
+  "selected_complete_sentence_count": 47,
+  "selected_unique_sentence_count": 47,
+  "full_book_coverage": false,
+  "pdf_page_count": 16,
+  "markdown_fields_match": 112,
+  "pdf_expected_page_fields_match": 112,
+  "expected_fields": 112,
+  "graph_counts": {
+    "module_nodes": 12,
+    "module_edges": 12,
+    "network_nodes": 43,
+    "network_edges": 90
+  },
+  "module_all_anchors": true,
+  "module_all_editorial_status": true,
+  "canvas_node_ids_match": true,
+  "canvas_edge_endpoints_match": true,
+  "new_network_edges": [
+    {
+      "source": "D-N06-HIERARCHY",
+      "target": "LB-11",
+      "type": "deepens_sentence_precision_not_new_claim",
+      "anchors": [
+        "B1C2-P003",
+        "B1C2-P004",
+        "B1C2-P005",
+        "B1C2-P006",
+        "B1C2-P007"
+      ],
+      "source_id": "S01",
+      "status": "editorial_inference_not_empirical_causality"
+    },
+    {
+      "source": "D-N06-HIERARCHY",
+      "target": "LB-10",
+      "type": "preserves_positive_and_negative_outcomes",
+      "anchors": [
+        "B1C2-P003",
+        "B1C2-P004",
+        "B1C2-P005",
+        "B1C2-P006",
+        "B1C2-P007"
+      ],
+      "source_id": "S01",
+      "status": "editorial_inference_not_empirical_causality"
+    }
+  ],
+  "historical_hashes": {
+    "05-audit/REVIEW-INTEGRATION.md": {
+      "expected": "0e2f2a9eaabefb43898d53d354efc507d0e36f3a3a34e2c199adae16d12880e0",
+      "actual": "0e2f2a9eaabefb43898d53d354efc507d0e36f3a3a34e2c199adae16d12880e0",
+      "unchanged": true
+    },
+    "05-audit/CHECKS-INTEGRATION.json": {
+      "expected": "eb786e97fe3ef9b654658b3cc400252796eb18c805fd26326256ecd5a3154014",
+      "actual": "eb786e97fe3ef9b654658b3cc400252796eb18c805fd26326256ecd5a3154014",
+      "unchanged": true
+    },
+    "05-audit/CHECKS-N01.json": {
+      "expected": "43680f49701aa0ffc2f5e8340754aec6e8ff92793eea56744797b894a8257efa",
+      "actual": "43680f49701aa0ffc2f5e8340754aec6e8ff92793eea56744797b894a8257efa",
+      "unchanged": true
+    },
+    "05-audit/CHECKS-02.json": {
+      "expected": "5e2b8a5f7579952d9a6313ecd4928d88173fefa73d62a32e27713676770193cb",
+      "actual": "5e2b8a5f7579952d9a6313ecd4928d88173fefa73d62a32e27713676770193cb",
+      "unchanged": true
+    },
+    "05-audit/REVIEW-02.md": {
+      "expected": "93d06e041fe2db983ed157a988061c427580593e2aee95b29fc8a7fd576c9d54",
+      "actual": "93d06e041fe2db983ed157a988061c427580593e2aee95b29fc8a7fd576c9d54",
+      "unchanged": true
+    },
+    "05-audit/REVIEW-N01.md": {
+      "expected": "71c2547ddf0c805987c00a2e547124708327551e5aa8aa6d89287f3994b97b9a",
+      "actual": "71c2547ddf0c805987c00a2e547124708327551e5aa8aa6d89287f3994b97b9a",
+      "unchanged": true
+    },
+    "05-audit/VISUAL-02.md": {
+      "expected": "b35a9f180142659300076415c8949f524edd75ab7b3d0e9474834200d87334a4",
+      "actual": "b35a9f180142659300076415c8949f524edd75ab7b3d0e9474834200d87334a4",
+      "unchanged": true
+    },
+    "05-audit/CHECKS-01.json": {
+      "expected": "d9c9ebf2f97427c14770904dd2bdfcc75b6e64a370ae5a710e170a106c374a56",
+      "actual": "d9c9ebf2f97427c14770904dd2bdfcc75b6e64a370ae5a710e170a106c374a56",
+      "unchanged": true
+    },
+    "05-audit/REVIEW-01.md": {
+      "expected": "ed4864a024427feb469fe06cf62780c7c1be41c867689cb2afc68a33679eb8ab",
+      "actual": "ed4864a024427feb469fe06cf62780c7c1be41c867689cb2afc68a33679eb8ab",
+      "unchanged": true
+    },
+    "05-audit/REVIEW-SENTENCES.md": {
+      "expected": "6c70b2bb97fa36b786470397af2420a02714cb4068d20ec78202ae7d46f3de29",
+      "actual": "6c70b2bb97fa36b786470397af2420a02714cb4068d20ec78202ae7d46f3de29",
+      "unchanged": true
+    },
+    "05-audit/N01-CHANGELOG.md": {
+      "expected": "8212c3e07b462226aa4ccacc43c914b7887f857c805614edb2a99a27436c4db9",
+      "actual": "8212c3e07b462226aa4ccacc43c914b7887f857c805614edb2a99a27436c4db9",
+      "unchanged": true
+    },
+    "05-audit/REVIEW-MODERN.md": {
+      "expected": "241ff49f8ff4ee2eb3ef2def8f490560fa59989ab681480e437acec33940cf59",
+      "actual": "241ff49f8ff4ee2eb3ef2def8f490560fa59989ab681480e437acec33940cf59",
+      "unchanged": true
+    },
+    "05-audit/N02/CHANGELOG.md": {
+      "expected": "426a91812ee56f1400874cb479dcc844c93427b0462267dd81642e9bd31706aa",
+      "actual": "426a91812ee56f1400874cb479dcc844c93427b0462267dd81642e9bd31706aa",
+      "unchanged": true
+    },
+    "05-audit/N02/INDEPENDENT-CHECKS.json": {
+      "expected": "8619fd980bad4d06f57e55721bc75d93af4228699466e3853123a99c71720955",
+      "actual": "8619fd980bad4d06f57e55721bc75d93af4228699466e3853123a99c71720955",
+      "unchanged": true
+    },
+    "05-audit/N02/CHECKS.json": {
+      "expected": "8a40d3ef89502748c3a4032980f894eefae9efc7c2ace5642300145a548f4f26",
+      "actual": "8a40d3ef89502748c3a4032980f894eefae9efc7c2ace5642300145a548f4f26",
+      "unchanged": true
+    },
+    "05-audit/N02/REVIEW.md": {
+      "expected": "ff993765d21310a5b7fbdf3ac8e29bc934838b9fe2d6e36e5b108c60db82ec2e",
+      "actual": "ff993765d21310a5b7fbdf3ac8e29bc934838b9fe2d6e36e5b108c60db82ec2e",
+      "unchanged": true
+    },
+    "05-audit/N02/HISTORICAL-HASH-GUARD.json": {
+      "expected": "343aefae03d4d3954daffc667c0f3d01c86f4b99ce24d4cf5b3be230bf6d5ef8",
+      "actual": "343aefae03d4d3954daffc667c0f3d01c86f4b99ce24d4cf5b3be230bf6d5ef8",
+      "unchanged": true
+    },
+    "02-annotations/sentence-samples/sentence-units.json": {
+      "expected": "e4d043de034c650c5e191cac9a1cccb2dfa2325ba0eff2b000fbad785c156d9c",
+      "actual": "e4d043de034c650c5e191cac9a1cccb2dfa2325ba0eff2b000fbad785c156d9c",
+      "unchanged": true
+    },
+    "02-annotations/sentence-samples/README.md": {
+      "expected": "68552f1990073a11b4ff0dc8b393d3f96a1fe3b3ce7bf5be911f9df367b03deb",
+      "actual": "68552f1990073a11b4ff0dc8b393d3f96a1fe3b3ce7bf5be911f9df367b03deb",
+      "unchanged": true
+    },
+    "04-visuals/sentence-close-reading.pdf": {
+      "expected": "3d03a809e232e91667fc699dec135e1c1db835a0730599755768781614181283",
+      "actual": "3d03a809e232e91667fc699dec135e1c1db835a0730599755768781614181283",
+      "unchanged": true
+    }
+  },
+  "prior_artifact_hashes": {
+    "02-annotations/sentence-samples/N04-institution-units.json": {
+      "expected": "cdf0538191a5edf9548e5fb956f865652b317d222addc16f8b0f58c1d6727601",
+      "actual": "cdf0538191a5edf9548e5fb956f865652b317d222addc16f8b0f58c1d6727601",
+      "unchanged": true
+    },
+    "02-annotations/sentence-samples/N04-institution-reading.md": {
+      "expected": "f882ee093d9c34ab9d4155e6882a9247dd7465da417892b604310d463b6ba2ba",
+      "actual": "f882ee093d9c34ab9d4155e6882a9247dd7465da417892b604310d463b6ba2ba",
+      "unchanged": true
+    },
+    "04-visuals/N04-institution-close-reading.pdf": {
+      "expected": "b42a1f9289ae59e639d4b43e62cc3bee06348c4b3f55c7dfb5c49ed8d9128df0",
+      "actual": "b42a1f9289ae59e639d4b43e62cc3bee06348c4b3f55c7dfb5c49ed8d9128df0",
+      "unchanged": true
+    },
+    "04-visuals/annotated-reader-30.pdf": {
+      "expected": "e6b7b0353cec1b91b7e9d9433dcaccae8ba275094d166c215ddbb3c8e94f0e6f",
+      "actual": "e6b7b0353cec1b91b7e9d9433dcaccae8ba275094d166c215ddbb3c8e94f0e6f",
+      "unchanged": true
+    },
+    "04-visuals/N04-institution-map.svg": {
+      "expected": "3de0a74f7a1a332476da58cc828d391e1febcd322d3b91b8740c4f558ba37e58",
+      "actual": "3de0a74f7a1a332476da58cc828d391e1febcd322d3b91b8740c4f558ba37e58",
+      "unchanged": true
+    },
+    "04-visuals/N04-institution-map.json": {
+      "expected": "ab2159e00d3db427bfe82b4caf56fc073a48f8f033b4f0a54cb81b3bbbb99def",
+      "actual": "ab2159e00d3db427bfe82b4caf56fc073a48f8f033b4f0a54cb81b3bbbb99def",
+      "unchanged": true
+    }
+  },
+  "current_artifact_hashes": {
+    "02-annotations/sentence-samples/N06-hierarchy-units.json": "855cde9e970796c27baa3f14b3d356b990fbdbd149475cde2ed5a37bfb9fbbb5",
+    "02-annotations/sentence-samples/N06-hierarchy-reading.md": "adb153287040821bc2849559c2b69078ef90ae0cde0b6b71eb03626073f49e6b",
+    "04-visuals/N06-hierarchy-reading.pdf": "bef7f994f49219ebc40ef5761fcd676b8f41e827d4dea507992bd06a6f9c4c5f",
+    "04-visuals/N06-argument-controls.json": "8847c79549aa9ab62d0789c4d35840aef22c31455a3cf57847144e550c3a803a",
+    "04-visuals/N06-argument-controls.canvas": "65a6d6bbbc7a54e03a623cdedc760851660b6c003b4b021962e207720ef8f34e",
+    "04-visuals/N06-argument-controls.svg": "61a9088e4d4d5ed5637d4aeea4d855cf41277cacb605e8bfc95a08b714dfb36a"
+  },
+  "github_or_main_verified": false,
+  "original_scan_collation_complete": false,
+  "verdict": "PASS within N06 content and visual scope; remote 10 not verified",
+  "score": {
+    "original_text_and_boundaries": 20,
+    "sentence_analysis": 40,
+    "editable_graph_and_visual_reader": 20,
+    "independent_audit": 10,
+    "verified_subtotal": 90,
+    "remote_merge_main": {
+      "points": 10,
+      "verified": false,
+      "awarded": 0
+    }
+  },
+  "new_pdf_pages_actually_viewed": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "final_changed_body_pages_actually_rechecked": [
+    11,
+    16
+  ],
+  "final_all_page_layouts_contact_sheet_reviewed": true,
+  "final_all_16_footers_actually_rechecked": true,
+  "final_svg_actually_rasterized_and_viewed": true,
+  "canvas_third_party_import_tested": false,
+  "remaining_content_visual_blockers": [],
+  "remediations_verified": [
+    "P004-S03 weak conviction vs refusal and temporary audience condition",
+    "P006-S05 separate quantification domains",
+    "All 12 module edges source anchors and editorial status",
+    "All 16 PDF footer missing glyph fixed",
+    "Standalone SVG non-causal legend",
+    "Canvas edge IDs visibly traceable to JSON",
+    "Two new overall-network edges editorial non-causal status",
+    "Final review wording does not imply external expert review"
+  ],
+  "historical_88_network_edges_reaudited": false
+}
