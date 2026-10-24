@@ -86,3 +86,6 @@
 
 ## N29：承诺与证据责任
 [原书路线](books/le-bon-1895/READING-ROUTE.md)｜[21句正文](books/le-bon-1895/02-annotations/sentence-samples/N29-election-promises-reading.md)｜[23页读本](books/le-bon-1895/04-visuals/N29-election-promises-reading.pdf)。367精选30组，批评工具性建议和监督全称，不转现实竞选策略。
+
+## N30：财政互惠与行政自由
+[原书路线](books/le-bon-1895/READING-ROUTE.md)｜[30句级单位](books/le-bon-1895/02-annotations/sentence-samples/N30-fiscal-administration-reading.md)｜[32页读本](books/le-bon-1895/04-visuals/N30-fiscal-administration-reading.pdf)。397精选31组，含一冒号完整引入句；知成本不等失能，职能范围不等实际全能。
