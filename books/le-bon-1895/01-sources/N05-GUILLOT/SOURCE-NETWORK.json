@@ -1,0 +1,55 @@
+{
+  "nodes": [
+    {
+      "id": "LB",
+      "label": "Le Bon 1895 transcription",
+      "status": "names Guillot, no title/page"
+    },
+    {
+      "id": "G01",
+      "label": "Guillot 1890 book",
+      "status": "title/p315 image; p314 OCR only"
+    },
+    {
+      "id": "G02",
+      "label": "Dupuy 1890 pp456-457",
+      "status": "two page images inspected"
+    },
+    {
+      "id": "G03",
+      "label": "Reville 1890 pp520-527",
+      "status": "catalog candidate; not read"
+    },
+    {
+      "id": "TABLE",
+      "label": "cited tableau XIX (report identity unverified)",
+      "status": "year and original table unresolved"
+    }
+  ],
+  "edges": [
+    {
+      "from": "LB",
+      "to": "G01",
+      "type": "candidate_not_established",
+      "evidence": "LB only names author; no work identified"
+    },
+    {
+      "from": "G02",
+      "to": "G01",
+      "type": "explicit_named_book",
+      "evidence": "Dupuy p456 names book"
+    },
+    {
+      "from": "G02",
+      "to": "G03",
+      "type": "explicit_report_of_review",
+      "evidence": "Dupuy p456 names Reville/Revue bleue; catalog supplies pages"
+    },
+    {
+      "from": "G01",
+      "to": "TABLE",
+      "type": "OCR_reference_unverified_page",
+      "evidence": "p314 OCR says tableau XIX; original year unknown"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "status": "OCR-only Guillot p314; no original-page visual confirmation",
+  "rows": [
+    {
+      "category": "assassinats",
+      "illiterate": 73,
+      "literate_or_higher": 218
+    },
+    {
+      "category": "parricides",
+      "illiterate": 5,
+      "literate_or_higher": 14
+    },
+    {
+      "category": "infanticides",
+      "illiterate": 67,
+      "literate_or_higher": 113
+    },
+    {
+      "category": "attentats aux moeurs",
+      "illiterate": 214,
+      "literate_or_higher": 610
+    },
+    {
+      "category": "avortements",
+      "illiterate": 15,
+      "literate_or_higher": 56
+    },
+    {
+      "category": "vols qualifies",
+      "illiterate": 411,
+      "literate_or_higher": 1216
+    }
+  ],
+  "sum_left": 785,
+  "sum_right": 2227,
+  "dupuy_original_image_totals": [
+    785,
+    2227
+  ],
+  "calculation": {
+    "illiterate_per_million_if_5_2m": 150.96153846153845,
+    "literate_per_million_if_34m": 65.5,
+    "literate_per_million_if_34_8m": 63.99425287356323,
+    "case_decline_percent": 15.109666937449228,
+    "accused_decline_percent": 12.174643157010916,
+    "LeBon_growth_percent_same_denominator": 143.1718061674009
+  },
+  "warning": "Numerical correspondence does not establish Le Bon quotation lineage, original official table year or causal identification."
+}
