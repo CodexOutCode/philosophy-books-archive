@@ -521,6 +521,15 @@
       "width": 500,
       "height": 200,
       "text": "N21：两组7句，定义排除/反馈/责任\n243精选22组，非全书\n02-annotations/sentence-samples/N21-leader-feedback-reading.md"
+    },
+    {
+      "id": "D-N22-EDUCATION",
+      "type": "text",
+      "x": 0,
+      "y": 10200,
+      "width": 500,
+      "height": 200,
+      "text": "N22：教育用途/背诵/社会地位评价，12句\n255精选23组，非全书\n02-annotations/sentence-samples/N22-education-mobility-reading.md"
     }
   ],
   "edges": [
@@ -1417,6 +1426,12 @@
       "fromNode": "D-N21-FEEDBACK",
       "toNode": "LB-29",
       "label": "定义/机制/责任分层"
+    },
+    {
+      "id": "E-N22-LB18",
+      "fromNode": "D-N22-EDUCATION",
+      "toNode": "LB-18",
+      "label": "教育类型/因果/价值精读"
     }
   ]
 }

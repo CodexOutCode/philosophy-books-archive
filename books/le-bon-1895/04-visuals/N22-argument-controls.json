@@ -1,0 +1,243 @@
+{
+  "title": "N22 教育用途、背诵与地位评价",
+  "not_causal_estimates": true,
+  "nodes": [
+    {
+      "id": "N22-USE",
+      "label": "承认职业用途：可能非保证",
+      "kind": "qualification",
+      "anchors": [
+        "B2C1-P032"
+      ],
+      "source_id": "S01",
+      "status": "textual_analysis_no_new_education_experiment",
+      "revision_trigger": "教育类型/结局/选择与价值标准分别补证，数字旁支只限相关断言"
+    },
+    {
+      "id": "N22-LABEL",
+      "label": "拉丁体系与权威名单不独证",
+      "kind": "evidence_boundary",
+      "anchors": [
+        "B2C1-P032"
+      ],
+      "source_id": "S01",
+      "status": "textual_analysis_no_new_education_experiment",
+      "revision_trigger": "教育类型/结局/选择与价值标准分别补证，数字旁支只限相关断言"
+    },
+    {
+      "id": "N22-ENEMY",
+      "label": "教育造敌人：因果与政治标签",
+      "kind": "causal_normative",
+      "anchors": [
+        "B2C1-P032"
+      ],
+      "source_id": "S01",
+      "status": "textual_analysis_no_new_education_experiment",
+      "revision_trigger": "教育类型/结局/选择与价值标准分别补证，数字旁支只限相关断言"
+    },
+    {
+      "id": "N22-MEMORY",
+      "label": "背诵与智力训练不能等同",
+      "kind": "mechanism",
+      "anchors": [
+        "B2C1-P033"
+      ],
+      "source_id": "S01",
+      "status": "textual_analysis_no_new_education_experiment",
+      "revision_trigger": "教育类型/结局/选择与价值标准分别补证，数字旁支只限相关断言"
+    },
+    {
+      "id": "N22-NEVER",
+      "label": "全阶段从未练判断：强概括",
+      "kind": "generalization",
+      "anchors": [
+        "B2C1-P033"
+      ],
+      "source_id": "S01",
+      "status": "textual_analysis_no_new_education_experiment",
+      "revision_trigger": "教育类型/结局/选择与价值标准分别补证，数字旁支只限相关断言"
+    },
+    {
+      "id": "N22-OBEY",
+      "label": "背诵/服从/教师无误不同变量",
+      "kind": "mechanism_boundary",
+      "anchors": [
+        "B2C1-P033"
+      ],
+      "source_id": "S01",
+      "status": "textual_analysis_no_new_education_experiment",
+      "revision_trigger": "教育类型/结局/选择与价值标准分别补证，数字旁支只限相关断言"
+    },
+    {
+      "id": "N22-CURRIC",
+      "label": "课程无用评价须目标/比较",
+      "kind": "evaluation",
+      "anchors": [
+        "B2C1-P034"
+      ],
+      "source_id": "S01",
+      "status": "textual_analysis_no_new_education_experiment",
+      "revision_trigger": "教育类型/结局/选择与价值标准分别补证，数字旁支只限相关断言"
+    },
+    {
+      "id": "N22-MOBILITY",
+      "label": "离开出生地位不自动危险",
+      "kind": "normative_bridge",
+      "anchors": [
+        "B2C1-P034"
+      ],
+      "source_id": "S01",
+      "status": "textual_analysis_no_new_education_experiment",
+      "revision_trigger": "教育类型/结局/选择与价值标准分别补证，数字旁支只限相关断言"
+    },
+    {
+      "id": "N22-JOBS",
+      "label": "官职导向与岗位能力须分开",
+      "kind": "causal_chain",
+      "anchors": [
+        "B2C1-P034"
+      ],
+      "source_id": "S01",
+      "status": "textual_analysis_no_new_education_experiment",
+      "revision_trigger": "教育类型/结局/选择与价值标准分别补证，数字旁支只限相关断言"
+    },
+    {
+      "id": "N22-CLASS",
+      "label": "阶层群像不是教育因果证据",
+      "kind": "aggregation",
+      "anchors": [
+        "B2C1-P034"
+      ],
+      "source_id": "S01",
+      "status": "textual_analysis_no_new_education_experiment",
+      "revision_trigger": "教育类型/结局/选择与价值标准分别补证，数字旁支只限相关断言"
+    }
+  ],
+  "edges": [
+    {
+      "id": "N22-E01",
+      "source": "N22-USE",
+      "target": "N22-LABEL",
+      "relation": "承认用途与特定体系批评可共存",
+      "anchors": [
+        "B2C1-P032"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "编辑关系非已证因果；保留原词条件与可反证范围"
+    },
+    {
+      "id": "N22-E02",
+      "source": "N22-LABEL",
+      "target": "N22-ENEMY",
+      "relation": "权威与自引不代多数因果证据",
+      "anchors": [
+        "B2C1-P032"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "编辑关系非已证因果；保留原词条件与可反证范围"
+    },
+    {
+      "id": "N22-E03",
+      "source": "N22-ENEMY",
+      "target": "N22-MOBILITY",
+      "relation": "政治不满不等犯罪/道德下降",
+      "anchors": [
+        "B2C1-P032",
+        "B2C1-P034"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "编辑关系非已证因果；保留原词条件与可反证范围"
+    },
+    {
+      "id": "N22-E04",
+      "source": "N22-USE",
+      "target": "N22-MEMORY",
+      "relation": "职业收益与认知任务分层",
+      "anchors": [
+        "B2C1-P032",
+        "B2C1-P033"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "编辑关系非已证因果；保留原词条件与可反证范围"
+    },
+    {
+      "id": "N22-E05",
+      "source": "N22-MEMORY",
+      "target": "N22-NEVER",
+      "relation": "局部机制到全体系须举证",
+      "anchors": [
+        "B2C1-P033"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "编辑关系非已证因果；保留原词条件与可反证范围"
+    },
+    {
+      "id": "N22-E06",
+      "source": "N22-NEVER",
+      "target": "N22-OBEY",
+      "relation": "行为形式不独证信从机制",
+      "anchors": [
+        "B2C1-P033"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "编辑关系非已证因果；保留原词条件与可反证范围"
+    },
+    {
+      "id": "N22-E07",
+      "source": "N22-OBEY",
+      "target": "N22-CURRIC",
+      "relation": "训练方式与内容价值不同",
+      "anchors": [
+        "B2C1-P033",
+        "B2C1-P034"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "编辑关系非已证因果；保留原词条件与可反证范围"
+    },
+    {
+      "id": "N22-E08",
+      "source": "N22-CURRIC",
+      "target": "N22-MOBILITY",
+      "relation": "由无用到危险显价值跃迁",
+      "anchors": [
+        "B2C1-P034"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "编辑关系非已证因果；保留原词条件与可反证范围"
+    },
+    {
+      "id": "N22-E09",
+      "source": "N22-MOBILITY",
+      "target": "N22-JOBS",
+      "relation": "离开出身与只求官职非同一事",
+      "anchors": [
+        "B2C1-P034"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "编辑关系非已证因果；保留原词条件与可反证范围"
+    },
+    {
+      "id": "N22-E10",
+      "source": "N22-JOBS",
+      "target": "N22-CLASS",
+      "relation": "岗位结构不能归因于泛称群像",
+      "anchors": [
+        "B2C1-P034"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "编辑关系非已证因果；保留原词条件与可反证范围"
+    },
+    {
+      "id": "N22-E11",
+      "source": "N22-CLASS",
+      "target": "N22-ENEMY",
+      "relation": "分层可检验，不按政治标签定教育失败",
+      "anchors": [
+        "B2C1-P034",
+        "B2C1-P032"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "编辑关系非已证因果；保留原词条件与可反证范围"
+    }
+  ]
+}
