@@ -14,7 +14,7 @@ for c in A:
  for p in c['primary_context']:
   assert hashlib.sha256(p['text'].encode()).hexdigest()==p['sha256']==I[p['id']]['sha256'],p['id']
 G=json.loads((B/'04-visuals/argument-network-complete.json').read_text());N={n['id'] for n in G['nodes']}
-assert len(N)==len(G['nodes'])==57
+assert len(N)==len(G['nodes'])==58
 for n in G['nodes']:
  if n['kind']=='annotation':
   c=next(x for x in A if x['id']==n['id']);assert n['verdict']==c['verdict'] and n['label']==c['title'] and n['anchors']==c['anchors']

@@ -791,6 +791,18 @@
       "path": "../02-annotations/sentence-samples/N20-technical-institutions-reading.md",
       "status": "selected_text_analysis",
       "revision_trigger": "人员/心理状态/程序/制度比较分开，旧LB29范围保留"
+    },
+    {
+      "id": "D-N21-FEEDBACK",
+      "kind": "sentence_dossier",
+      "label": "两组7句：定义排除、领袖反馈与责任",
+      "anchors": [
+        "B3C5-P019",
+        "B3C5-P022"
+      ],
+      "path": "../02-annotations/sentence-samples/N21-leader-feedback-reading.md",
+      "status": "selected_text_analysis_two_separate_blocks",
+      "revision_trigger": "适用条件对齐再比，因果不代责任；不新增观点"
     }
   ],
   "edges": [
@@ -1572,6 +1584,13 @@
       "target": "LB-29",
       "type": "sentence_precision",
       "revision_trigger": "归因与条件深化，未新增观点"
+    },
+    {
+      "id": "E-N21-LB29",
+      "source": "D-N21-FEEDBACK",
+      "target": "LB-29",
+      "type": "sentence_precision",
+      "revision_trigger": "机制与责任分层，不重复计观点"
     }
   ]
 }
