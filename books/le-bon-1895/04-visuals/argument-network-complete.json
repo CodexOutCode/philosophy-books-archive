@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "scope": "30 original-text annotations + eight modern-source cards; not a causal graph or systematic review",
+  "scope": "30 original-text annotations + ten modern-source cards; not a causal graph or systematic review",
   "nodes": [
     {
       "id": "LB-01",
@@ -89,12 +89,15 @@
       "kind": "annotation",
       "label": "从共有普通品质推到智力必然下降",
       "anchors": [
+        "B1C1-P004",
+        "B1C1-P011",
         "B1C1-P017",
         "B1C1-P018",
         "B1C1-P019",
+        "B1C1-P020",
         "B1C1-P030"
       ],
-      "verdict": "普遍降智结论缺少操作化和排他推理；不是对一切群体表现的已证定律。",
+      "verdict": "全称降智缺少固定基线；互动既可改善也可失效，不能据窄任务裁定一切心理群体。",
       "path": "../02-annotations/annotations.json"
     },
     {
@@ -438,6 +441,7 @@
       "kind": "annotation",
       "label": "议会不是时刻都像群众：作者自己的重要限缩",
       "anchors": [
+        "B3C5-P004",
         "B3C5-P008",
         "B3C5-P009",
         "B3C5-P010",
@@ -530,6 +534,20 @@
       "label": "协作访谈与条件性纠错",
       "url": "https://doi.org/10.1111/lcrp.12097",
       "path": "../01-sources/N01-WITNESS-EVIDENCE.md"
+    },
+    {
+      "id": "M09",
+      "kind": "modern-evidence",
+      "label": "互动解题与名义最佳基线",
+      "url": "https://doi.org/10.1037/0022-3514.90.4.644",
+      "path": "../01-sources/N02-GROUP-EVIDENCE.md"
+    },
+    {
+      "id": "M10",
+      "kind": "modern-evidence",
+      "label": "共享/分散资料下的选择",
+      "url": "https://doi.org/10.1037/0022-3514.48.6.1467",
+      "path": "../01-sources/N02-GROUP-EVIDENCE.md"
     }
   ],
   "edges": [
@@ -1106,6 +1124,34 @@
       "type": "error-correction-condition",
       "direction": "forward",
       "note": "具体任务与结果边界见N01源卡；不是人数效应、现场幻觉或一般证词真伪的检验。"
+    },
+    {
+      "source": "M09",
+      "target": "LB-08",
+      "type": "conditional-task-comparison",
+      "direction": "forward",
+      "note": "任务/基线方法参照，不直接验证心理群众或议会表现；详见N02源卡。"
+    },
+    {
+      "source": "M10",
+      "target": "LB-08",
+      "type": "information-distribution",
+      "direction": "forward",
+      "note": "任务/基线方法参照，不直接验证心理群众或议会表现；详见N02源卡。"
+    },
+    {
+      "source": "M09",
+      "target": "LB-29",
+      "type": "limited-method-reference",
+      "direction": "forward",
+      "note": "任务/基线方法参照，不直接验证心理群众或议会表现；详见N02源卡。"
+    },
+    {
+      "source": "M10",
+      "target": "LB-29",
+      "type": "limited-method-reference",
+      "direction": "forward",
+      "note": "任务/基线方法参照，不直接验证心理群众或议会表现；详见N02源卡。"
     }
   ]
 }

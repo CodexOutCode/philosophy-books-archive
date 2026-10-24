@@ -1,0 +1,12 @@
+{
+  "claims": 30,
+  "all_quotes_exact": true,
+  "all_context_hashes_match_index": true,
+  "all_anchors_resolve": true,
+  "revision_triggers": 30,
+  "graph_nodes": 40,
+  "graph_edges": 86,
+  "canvas_structure_checks": true,
+  "pdf_sha256": "8916eef34b3ff84a9c5b2a1f42de5c0fcc041f565a052c3e29bc06da4b5c94d0",
+  "limits": "Local integrity only. Canvas not tested inside third-party apps; source truth and visual layout require separate review. No external CI claim."
+}
