@@ -1,0 +1,23 @@
+digraph G {graph [rankdir=TB,bgcolor="white"];node [shape=box,style="rounded,filled",fillcolor="#eaf4f4",fontname="Noto Sans CJK SC"];edge [fontname="Noto Sans CJK SC",fontsize=10];
+"N31-LIMIT" [label="似乎/若干/截至目前仍有限定\nB3C5-P060,B3C5-P061,INTRO-P015"];
+"N31-QUANTIFIER" [label="经常重演不等全部必然\nB3C5-P061,B3C5-P068"];
+"N31-CATEGORY" [label="共同体/暂时群体有明示分层\nB3C5-P065,B3C5-P067"];
+"N31-HEREDITY" [label="环境共同性不自动遗传固定\nB3C5-P065"];
+"N31-IDEAL" [label="不同结果的必要/充分不互逆\nB3C5-P066,B3C5-P067"];
+"N31-CREATION" [label="创造/破坏范围仍未全澄清\nB3C5-P067,INTRO-P014,PREF-P010,INTRO-P017"];
+"N31-DECAY" [label="不增长/衰老/毁灭不可同义\nB3C5-P068,B3C5-P069"];
+"N31-INDIVIDUAL" [label="个人能力与集体协作可分\nB3C5-P070"];
+"N31-INSTITUTION" [label="人工维系也是作用而非零效力\nB3C5-P070,B3C5-P071"];
+"N31-CYCLE" [label="按结局定类会使循环免疫\nB3C5-P071,B3C5-P072,INTRO-P015"];
+"N31-LIMIT" -> "N31-QUANTIFIER" [label="N31-E01"];
+"N31-QUANTIFIER" -> "N31-CATEGORY" [label="N31-E02"];
+"N31-CATEGORY" -> "N31-HEREDITY" [label="N31-E03"];
+"N31-HEREDITY" -> "N31-IDEAL" [label="N31-E04"];
+"N31-CATEGORY" -> "N31-CREATION" [label="N31-E05"];
+"N31-IDEAL" -> "N31-DECAY" [label="N31-E06"];
+"N31-DECAY" -> "N31-INDIVIDUAL" [label="N31-E07"];
+"N31-INDIVIDUAL" -> "N31-INSTITUTION" [label="N31-E08"];
+"N31-INSTITUTION" -> "N31-CYCLE" [label="N31-E09"];
+"N31-CREATION" -> "N31-CYCLE" [label="N31-E10"];
+"N31-CYCLE" -> "N31-LIMIT" [label="N31-E11"];
+}

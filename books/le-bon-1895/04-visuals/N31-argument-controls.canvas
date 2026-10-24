@@ -1,0 +1,162 @@
+{
+  "nodes": [
+    {
+      "id": "N31-LIMIT",
+      "type": "text",
+      "x": 0,
+      "y": 0,
+      "width": 380,
+      "height": 200,
+      "text": "似乎/若干/截至目前仍有限定\nB3C5-P060,B3C5-P061,INTRO-P015"
+    },
+    {
+      "id": "N31-QUANTIFIER",
+      "type": "text",
+      "x": 430,
+      "y": 0,
+      "width": 380,
+      "height": 200,
+      "text": "经常重演不等全部必然\nB3C5-P061,B3C5-P068"
+    },
+    {
+      "id": "N31-CATEGORY",
+      "type": "text",
+      "x": 860,
+      "y": 0,
+      "width": 380,
+      "height": 200,
+      "text": "共同体/暂时群体有明示分层\nB3C5-P065,B3C5-P067"
+    },
+    {
+      "id": "N31-HEREDITY",
+      "type": "text",
+      "x": 0,
+      "y": 250,
+      "width": 380,
+      "height": 200,
+      "text": "环境共同性不自动遗传固定\nB3C5-P065"
+    },
+    {
+      "id": "N31-IDEAL",
+      "type": "text",
+      "x": 430,
+      "y": 250,
+      "width": 380,
+      "height": 200,
+      "text": "不同结果的必要/充分不互逆\nB3C5-P066,B3C5-P067"
+    },
+    {
+      "id": "N31-CREATION",
+      "type": "text",
+      "x": 860,
+      "y": 250,
+      "width": 380,
+      "height": 200,
+      "text": "创造/破坏范围仍未全澄清\nB3C5-P067,INTRO-P014,PREF-P010,INTRO-P017"
+    },
+    {
+      "id": "N31-DECAY",
+      "type": "text",
+      "x": 0,
+      "y": 500,
+      "width": 380,
+      "height": 200,
+      "text": "不增长/衰老/毁灭不可同义\nB3C5-P068,B3C5-P069"
+    },
+    {
+      "id": "N31-INDIVIDUAL",
+      "type": "text",
+      "x": 430,
+      "y": 500,
+      "width": 380,
+      "height": 200,
+      "text": "个人能力与集体协作可分\nB3C5-P070"
+    },
+    {
+      "id": "N31-INSTITUTION",
+      "type": "text",
+      "x": 860,
+      "y": 500,
+      "width": 380,
+      "height": 200,
+      "text": "人工维系也是作用而非零效力\nB3C5-P070,B3C5-P071"
+    },
+    {
+      "id": "N31-CYCLE",
+      "type": "text",
+      "x": 0,
+      "y": 750,
+      "width": 380,
+      "height": 200,
+      "text": "按结局定类会使循环免疫\nB3C5-P071,B3C5-P072,INTRO-P015"
+    }
+  ],
+  "edges": [
+    {
+      "id": "N31-E01",
+      "fromNode": "N31-LIMIT",
+      "toNode": "N31-QUANTIFIER",
+      "label": "N31-E01 / 保限定再审量词跃迁"
+    },
+    {
+      "id": "N31-E02",
+      "fromNode": "N31-QUANTIFIER",
+      "toNode": "N31-CATEGORY",
+      "label": "N31-E02 / 样本类别需独立定义"
+    },
+    {
+      "id": "N31-E03",
+      "fromNode": "N31-CATEGORY",
+      "toNode": "N31-HEREDITY",
+      "label": "N31-E03 / 改名不等形成机制已证"
+    },
+    {
+      "id": "N31-E04",
+      "fromNode": "N31-HEREDITY",
+      "toNode": "N31-IDEAL",
+      "label": "N31-E04 / 形成共同性与理想统一不同"
+    },
+    {
+      "id": "N31-E05",
+      "fromNode": "N31-CATEGORY",
+      "toNode": "N31-CREATION",
+      "label": "N31-E05 / 明确分层仅部分修复旧疑"
+    },
+    {
+      "id": "N31-E06",
+      "fromNode": "N31-IDEAL",
+      "toNode": "N31-DECAY",
+      "label": "N31-E06 / 旧理想失去不等无替代理想"
+    },
+    {
+      "id": "N31-E07",
+      "fromNode": "N31-DECAY",
+      "toNode": "N31-INDIVIDUAL",
+      "label": "N31-E07 / 不同层衰弱不能混为智力衰减"
+    },
+    {
+      "id": "N31-E08",
+      "fromNode": "N31-INDIVIDUAL",
+      "toNode": "N31-INSTITUTION",
+      "label": "N31-E08 / 分歧不独证无法自治"
+    },
+    {
+      "id": "N31-E09",
+      "fromNode": "N31-INSTITUTION",
+      "toNode": "N31-CYCLE",
+      "label": "N31-E09 / 暂时维系须给时限"
+    },
+    {
+      "id": "N31-E10",
+      "fromNode": "N31-CREATION",
+      "toNode": "N31-CYCLE",
+      "label": "N31-E10 / 破坏角色与全文明周期不同"
+    },
+    {
+      "id": "N31-E11",
+      "fromNode": "N31-CYCLE",
+      "toNode": "N31-LIMIT",
+      "label": "N31-E11 / 未来未知与强周期需并读"
+    }
+  ]
+}

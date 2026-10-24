@@ -89,3 +89,6 @@
 
 ## N30：财政互惠与行政自由
 [原书路线](books/le-bon-1895/READING-ROUTE.md)｜[30句级单位](books/le-bon-1895/02-annotations/sentence-samples/N30-fiscal-administration-reading.md)｜[32页读本](books/le-bon-1895/04-visuals/N30-fiscal-administration-reading.pdf)。397精选31组，含一冒号完整引入句；知成本不等失能，职能范围不等实际全能。
+
+## N31：文明周期与旧判断回修
+[原书路线](books/le-bon-1895/READING-ROUTE.md)｜[37原典单位](books/le-bon-1895/02-annotations/sentence-samples/N31-civilisation-cycle-reading.md)｜[39页读本](books/le-bon-1895/04-visuals/N31-civilisation-cycle-reading.pdf)｜[LB04修订记录](books/le-bon-1895/02-annotations/revisions/N31-CLAIM-REVISIONS.json)。434精选32组，书末明确分层促旧批评部分收窄，余范围疑点保留。
