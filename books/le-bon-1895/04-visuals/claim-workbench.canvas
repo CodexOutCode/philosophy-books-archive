@@ -395,6 +395,15 @@
       "width": 400,
       "height": 230,
       "text": "N07 观察故事到机制归因\nB1C2-P018–P024连续20句\n深化LB-12，故事史实未核；见N07模块，不是因果已证"
+    },
+    {
+      "id": "D-N08-REPETITION",
+      "type": "text",
+      "x": 900,
+      "y": 6000,
+      "width": 400,
+      "height": 230,
+      "text": "N08 断言与重复条件\nB2C3-P021–P024连续18句\n深化LB-22，不把作者机制当现代定律；见N08模块"
     }
   ],
   "edges": [
@@ -1206,6 +1215,12 @@
       "id": "E-N07-LB12",
       "fromNode": "D-N07-OBSERVATION",
       "toNode": "LB-12",
+      "label": "句级精度深化"
+    },
+    {
+      "id": "E-N08-LB22",
+      "fromNode": "D-N08-REPETITION",
+      "toNode": "LB-22",
       "label": "句级精度深化"
     }
   ]

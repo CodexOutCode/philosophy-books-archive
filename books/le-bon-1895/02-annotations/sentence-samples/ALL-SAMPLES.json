@@ -1,7 +1,7 @@
 {
   "scope": "Selected complete-sentence close readings, not full-book sentence coverage",
-  "dossier_count": 7,
-  "complete_sentence_count": 67,
+  "dossier_count": 8,
+  "complete_sentence_count": 85,
   "full_book_sentence_coverage": false,
   "sets": [
     {
@@ -35,6 +35,14 @@
       "dossiers": 1,
       "complete_sentences": 20,
       "sha256": "eeaedb804cda09c95deb0916b10b16bccc78cea1c47f15b1e427c559cbfd5eae"
+    },
+    {
+      "stage": "N08",
+      "path": "N08-repetition-units.json",
+      "reader": "../../04-visuals/N08-repetition-reading.pdf",
+      "dossiers": 1,
+      "complete_sentences": 18,
+      "sha256": "da680caaf0ff3fa169087fbc70061236940bf932f2e5fd65c5115f993ad1cead"
     }
   ]
 }
