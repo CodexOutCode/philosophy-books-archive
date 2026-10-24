@@ -71,3 +71,6 @@
 
 ## N24：革命行动与保守实质
 [原书阅读路线](books/le-bon-1895/READING-ROUTE.md)｜[13句正文](books/le-bon-1895/02-annotations/sentence-samples/N24-revolution-conservatism-reading.md)｜[15页读本](books/le-bon-1895/04-visuals/N24-revolution-conservatism-reading.pdf)。280精选/25组，连接LB13旧问题与跨章条件，不新增第31观点。
+
+## N25：整体性质、心灵与类比
+[原书顺序入口](books/le-bon-1895/READING-ROUTE.md)｜[7句正文](books/le-bon-1895/02-annotations/sentence-samples/N25-collective-analogy-reading.md)｜[9页读本](books/le-bon-1895/04-visuals/N25-collective-analogy-reading.pdf)。287精选26组，观察与原因分层，联系LB07旧判断。

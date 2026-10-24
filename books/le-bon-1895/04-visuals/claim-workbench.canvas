@@ -548,6 +548,15 @@
       "width": 500,
       "height": 200,
       "text": "N24：革命/保守/技术反事实13句\n280精选25组，关联LB13既有判断\n02-annotations/sentence-samples/N24-revolution-conservatism-reading.md"
+    },
+    {
+      "id": "D-N25-COLLECTIVE",
+      "type": "text",
+      "x": 0,
+      "y": 11250,
+      "width": 500,
+      "height": 200,
+      "text": "N25：整体/心灵/类比7句\n287精选26组，关联LB07既有判断\n02-annotations/sentence-samples/N25-collective-analogy-reading.md"
     }
   ],
   "edges": [
@@ -1462,6 +1471,12 @@
       "fromNode": "D-N24-REVOLUTION",
       "toNode": "LB-13",
       "label": "时间尺度/实质/反事实分层"
+    },
+    {
+      "id": "E-N25-LB07",
+      "fromNode": "D-N25-COLLECTIVE",
+      "toNode": "LB-07",
+      "label": "观察/原因与类比边界"
     }
   ]
 }
