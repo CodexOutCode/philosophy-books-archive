@@ -586,6 +586,22 @@
         "B1C2-P007"
       ],
       "path": "02-annotations/sentence-samples/N06-hierarchy-units.json"
+    },
+    {
+      "id": "D-N07-OBSERVATION",
+      "label": "N07 / 观察故事到机制归因 / 20连续句",
+      "kind": "close_reading_dossier",
+      "anchors": [
+        "B1C2-P018",
+        "B1C2-P019",
+        "B1C2-P020",
+        "B1C2-P021",
+        "B1C2-P022",
+        "B1C2-P023",
+        "B1C2-P024"
+      ],
+      "source_id": "S01",
+      "path": "02-annotations/sentence-samples/N07-observation-reading.md"
     }
   ],
   "edges": [
@@ -1229,6 +1245,23 @@
         "B1C2-P005",
         "B1C2-P006",
         "B1C2-P007"
+      ],
+      "source_id": "S01",
+      "status": "editorial_inference_not_empirical_causality"
+    },
+    {
+      "id": "E-N07-LB12",
+      "source": "D-N07-OBSERVATION",
+      "target": "LB-12",
+      "type": "deepens_sentence_precision",
+      "anchors": [
+        "B1C2-P018",
+        "B1C2-P019",
+        "B1C2-P020",
+        "B1C2-P021",
+        "B1C2-P022",
+        "B1C2-P023",
+        "B1C2-P024"
       ],
       "source_id": "S01",
       "status": "editorial_inference_not_empirical_causality"

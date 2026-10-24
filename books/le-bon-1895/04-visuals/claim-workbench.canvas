@@ -386,6 +386,15 @@
       "width": 520,
       "height": 240,
       "text": "N06连续14句，深化LB-11\n保大多数/双向结果，区分等级预设、举证豁免、器官机制跳跃与反例。\n详图：N06-argument-controls.canvas\n原句：B1C2-P003–P007"
+    },
+    {
+      "id": "D-N07-OBSERVATION",
+      "type": "text",
+      "x": 450,
+      "y": 6000,
+      "width": 400,
+      "height": 230,
+      "text": "N07 观察故事到机制归因\nB1C2-P018–P024连续20句\n深化LB-12，故事史实未核；见N07模块，不是因果已证"
     }
   ],
   "edges": [
@@ -1192,6 +1201,12 @@
       "fromNode": "D-N06-HIERARCHY",
       "toNode": "LB-10",
       "label": "保留正负双向"
+    },
+    {
+      "id": "E-N07-LB12",
+      "fromNode": "D-N07-OBSERVATION",
+      "toNode": "LB-12",
+      "label": "句级精度深化"
     }
   ]
 }

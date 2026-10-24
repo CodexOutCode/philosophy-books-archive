@@ -18,3 +18,6 @@
 
 ## N06连续论证细读
 [阶段回顾](books/le-bon-1895/03-comparisons/N06-ARGUMENT-REVIEW.md)｜[14句正文](books/le-bon-1895/02-annotations/sentence-samples/N06-hierarchy-reading.md)｜[16页句册](books/le-bon-1895/04-visuals/N06-hierarchy-reading.pdf)｜[论证关系图](books/le-bon-1895/04-visuals/N06-argument-controls.svg)｜[可编辑数据](books/le-bon-1895/04-visuals/N06-argument-controls.json)。总47精选完整句，非全书逐句覆盖。
+
+## N07观察故事与机制归因
+[阶段回顾](books/le-bon-1895/03-comparisons/N07-ARGUMENT-REVIEW.md)｜[20句正文](books/le-bon-1895/02-annotations/sentence-samples/N07-observation-reading.md)｜[22页句册](books/le-bon-1895/04-visuals/N07-observation-reading.pdf)｜[编辑论证图](books/le-bon-1895/04-visuals/N07-argument-controls.svg)。67精选句不等于全书逐句覆盖，故事史实未独立核证。

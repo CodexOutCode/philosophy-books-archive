@@ -1,0 +1,490 @@
+{
+  "schema_version": "1.0",
+  "title_zh": "从观察故事到机制确证：七段连续阅读",
+  "source": {
+    "id": "S01",
+    "url": "https://www.gutenberg.org/files/24007/24007-h/24007-h.htm",
+    "kind": "法文电子转录暂用；故事史实未独立核证"
+  },
+  "coverage": {
+    "new_complete_sentences": 20,
+    "previous_complete_sentences": 47,
+    "total_selected_complete_sentences": 67,
+    "full_book_coverage": false
+  },
+  "dossiers": [
+    {
+      "id": "N07-LB12-CONTINUOUS",
+      "parent_annotation_id": "LB-12",
+      "paragraph_anchors": [
+        "B1C2-P018",
+        "B1C2-P019",
+        "B1C2-P020",
+        "B1C2-P021",
+        "B1C2-P022",
+        "B1C2-P023",
+        "B1C2-P024"
+      ],
+      "paragraph_sha256_by_anchor": {
+        "B1C2-P018": "4ea13e3134a62699c2e720df01aaa17a45d313a66be1f814eee30276710350bc",
+        "B1C2-P019": "573f8132922dd4ba5f81e2b50818d43cea94a7c6aaedc8b88b807f3a3bc78afd",
+        "B1C2-P020": "5b5846ebbea6ae84aba5a33c34c2d79029b0fa1cdd509aedd84f39aeb541f99f",
+        "B1C2-P021": "b9fe7b0d292b45a13a5c5bd9f633fa997afc9047879f458381038126afe390bc",
+        "B1C2-P022": "7753f242c7ab098c717b1fce0f88242cdf52766b463e4c56c7ee32f150d1490b",
+        "B1C2-P023": "0d5f9f89a1cd7edce9275d379ca8f6ae5380ec840f10234a8352653150bf654e",
+        "B1C2-P024": "7b7a18bd1776ac0db63ca5bcfdc3c1d2405a85f9a2e9691abb6833dd95b9cc0a"
+      },
+      "sentence_count": 20,
+      "sentences": [
+        {
+          "translation_zh": "这些在历史上如此频繁的集体幻觉，其机制总是如此；它们似乎具有真实性的全部经典特征，因为这些现象经过成千上万人见证。",
+          "referents_zh": "Tel回指P017首个误认经暗示/传染被接受的过程；ces限于所说集体幻觉，不是所有多人事件。",
+          "quantifiers_connectives_zh": "toujours作用于这类幻觉的机制；semblent把真实性限定为表面，不是承认现象确实真实。",
+          "inference_and_hidden_bridge_zh": "同意并非独立证据的警告成立于依赖条件；但全部此类幻觉都由单一传播链产生仍需排除共同模糊刺激、各自推断等解释。",
+          "descriptive_to_normative_zh": "真/幻分类在此先给定；不能先把难解释事件标幻觉，再拿分类当机制证明。",
+          "context_and_counterevidence_zh": "P017首人→全体的例子未在本轮核史料。P035更广的最多人观察最可疑，不能倒灌成本句量化范围。",
+          "modern_testability_zh": "预先定义集体误认与独立核验，比较信息传播时序；同一误认可以有多种生成路径。",
+          "sentence_id": "B1C2-P018-S01-4ea13e3134a6",
+          "paragraph_anchor": "B1C2-P018",
+          "ordinal_in_paragraph": 1,
+          "exact_text_fr": "Tel est toujours le mécanisme de ces hallucinations collectives si fréquentes dans l'histoire, et qui semblent avoir toutes les caractères classiques de l'authenticité, puisqu'il s'agit de phénomènes constatés par des milliers de personnes.",
+          "sha256": "4ea13e3134a62699c2e720df01aaa17a45d313a66be1f814eee30276710350bc",
+          "span_codepoints": {
+            "start_inclusive": 0,
+            "end_exclusive": 240
+          },
+          "source_id": "S01"
+        },
+        {
+          "translation_zh": "若要反驳前述说法，不应把构成群体的个人的心智能力拿来论说。",
+          "referents_zh": "ce qui précède回指机制/集体幻觉；qualité mentale先是宽泛心智品质，本段末句再以无知/学识对照。",
+          "quantifiers_connectives_zh": "ne faudrait pas是一项论证中的排除要求，不是已报告的实验零效应。",
+          "inference_and_hidden_bridge_zh": "预先排除个体差异会缩窄反证入口；但排除学历保证绝不出错，不等于排除一切能力效应。",
+          "descriptive_to_normative_zh": "作者规定何种反驳不算数；应区分合理拒绝身份权威与无根据取消调节变量。",
+          "context_and_counterevidence_zh": "P025另外保留专业之外限定，说明学识与任务相关专业知识不能混称一个变量。",
+          "modern_testability_zh": "明确被反驳的是绝不出错保证、平均差异还是交互作用；一则学者出错故事只能直接否定保证。",
+          "sentence_id": "B1C2-P019-S01-b95bc6d421e7",
+          "paragraph_anchor": "B1C2-P019",
+          "ordinal_in_paragraph": 1,
+          "exact_text_fr": "Il ne faudrait pas, pour combattre ce qui précède, faire intervenir la qualité mentale des individus dont se compose la foule.",
+          "sha256": "b95bc6d421e7ee1db6f7bf7354da18e5070c25d479e8bc3fca830607594a3516",
+          "span_codepoints": {
+            "start_inclusive": 0,
+            "end_exclusive": 126
+          },
+          "source_id": "S01"
+        },
+        {
+          "translation_zh": "这种心智能力无关紧要。",
+          "referents_zh": "Cette qualité承接上句的qualité mentale；本句未给出独立指标。",
+          "quantifiers_connectives_zh": "sans importance没有通常或程度限定；在当前讨论范围内是强无关断言。",
+          "inference_and_hidden_bridge_zh": "存在不同受教育程度者同犯错，只能证明此失误不限于一种人，不能证明差异对概率、速度或纠错都无影响。",
+          "descriptive_to_normative_zh": "不把智力或学历当个人价值；此处批判的是推论强度，不是争论哪类人更优越。",
+          "context_and_counterevidence_zh": "与P019下一句的无知者/学者同样不能观察相连，但P025的任务领域限定会缩小适用。",
+          "modern_testability_zh": "用同任务及信息条件比较错误率、信心与纠错率；不同指标可能给出不同效应。",
+          "sentence_id": "B1C2-P019-S02-d24ee3b570d0",
+          "paragraph_anchor": "B1C2-P019",
+          "ordinal_in_paragraph": 2,
+          "exact_text_fr": "Cette qualité est sans importance.",
+          "sha256": "d24ee3b570d0103c8279df302c34bf64b1d81f84dc2d66c04712f8e37f86aea5",
+          "span_codepoints": {
+            "start_inclusive": 127,
+            "end_exclusive": 161
+          },
+          "source_id": "S01"
+        },
+        {
+          "translation_zh": "一旦他们处于群体之中，无知者和学者便同样不能观察。",
+          "referents_zh": "ils指组成群体的个人；ignorant/savant是作者类别而非精确测量组。",
+          "quantifiers_connectives_zh": "Du moment条件化于在群体中；également incapables是能力的强二分，但未明确写永久或终身。",
+          "inference_and_hidden_bridge_zh": "从一次共同误认推到同样无观察能力，需跨表现/能力桥梁；在群体的定义若按错误结果事后重定，断言会不可反证。",
+          "descriptive_to_normative_zh": "不能替作者加永久失能，再以纠错推倒；可批评其未明确哪些时段、任务和群体状态构成条件。",
+          "context_and_counterevidence_zh": "P023接近后幻觉消失可限制持续失能强读法，也可与情境变化兼容；救援艇是原人群子集，不保证整个群体状态未变。",
+          "modern_testability_zh": "分别指定单次判断、相同人员随时间变化与群体组织状态；观察纠错不自动否定较早时段的错误。",
+          "sentence_id": "B1C2-P019-S03-22dccc117463",
+          "paragraph_anchor": "B1C2-P019",
+          "ordinal_in_paragraph": 3,
+          "exact_text_fr": "Du moment qu'ils sont en foule, l'ignorant et le savant sont également incapables d'observation.",
+          "sha256": "22dccc11746391549bcb1aff69f6cc7b160648d3c612d672839aef9362919570",
+          "span_codepoints": {
+            "start_inclusive": 162,
+            "end_exclusive": 258
+          },
+          "source_id": "S01"
+        },
+        {
+          "translation_zh": "这一论题可能显得悖于常识。",
+          "referents_zh": "La thèse指此前群体状态下个体心智品质不起作用的强论题。",
+          "quantifiers_connectives_zh": "peut sembler是读者感受的可能，不是逻辑自相矛盾的承认。",
+          "inference_and_hidden_bridge_zh": "令人意外不增加真假概率，不能把作者预知读者疑惑当作证据或诡辩的充分判据。",
+          "descriptive_to_normative_zh": "paradoxale此处宜理解反常/悖常，不误译为已证悖论。",
+          "context_and_counterevidence_zh": "P020下一句承诺彻底论证需大量历史事实，P021再转少数例证。",
+          "modern_testability_zh": "本句检验层次是论证定位，不需要另做心理实验。",
+          "sentence_id": "B1C2-P020-S01-fa228b2dce9a",
+          "paragraph_anchor": "B1C2-P020",
+          "ordinal_in_paragraph": 1,
+          "exact_text_fr": "La thèse peut sembler paradoxale.",
+          "sha256": "fa228b2dce9ae88fba5fc64b2292bf50d57db7cc26f645000ec799c37f0d9511",
+          "span_codepoints": {
+            "start_inclusive": 0,
+            "end_exclusive": 33
+          },
+          "source_id": "S01"
+        },
+        {
+          "translation_zh": "要彻底证明这一论题，需要重新考察大量历史事实，而好几卷书也不足以容纳。",
+          "referents_zh": "la仍指论题；faits historiques指拟使用的事实材料，尚未列出其抽样边界。",
+          "quantifiers_connectives_zh": "à fond区分彻底证明与下文举例；conditionnel表示所需工作，不等于它已完成。",
+          "inference_and_hidden_bridge_zh": "材料很多的声明不能替代可审查证据库；但也不能因为篇幅限制就认定没有任何相关证据。",
+          "descriptive_to_normative_zh": "多卷不足具有论据丰沛的修辞效果，实际可靠性仍须按已展示内容评估。",
+          "context_and_counterevidence_zh": "与P021仅给quelques例子联读，作者承认本处不是穷尽论证。",
+          "modern_testability_zh": "要求可复核的案例总体、纳入条件与反例处理；未提供的材料保持未知，不自动判不存在。",
+          "sentence_id": "B1C2-P020-S02-5aef108a3fc7",
+          "paragraph_anchor": "B1C2-P020",
+          "ordinal_in_paragraph": 2,
+          "exact_text_fr": "Pour la démontrer à fond, il faudrait reprendre un grand nombre de faits historiques, et plusieurs volumes n'y suffiraient pas.",
+          "sha256": "5aef108a3fc78dd06556e42d5231f65e1f29db78e51187ef9a62154b870a6409",
+          "span_codepoints": {
+            "start_inclusive": 34,
+            "end_exclusive": 161
+          },
+          "source_id": "S01"
+        },
+        {
+          "translation_zh": "不过，我不愿让读者留下无证断言的印象，便从可列举的成堆材料中随手取几个例子给他。",
+          "referents_zh": "je是作者的论证安排；lecteur为受众；ceux回指例子。",
+          "quantifiers_connectives_zh": "quelques限定数量；pris au hasard日常语义为随举，不等同按已定义样本框随机抽样。",
+          "inference_and_hidden_bridge_zh": "自称随机不建立代表性或失误基率；挑选符合结论的少数例子可说明可能性，不能估计普遍性。",
+          "descriptive_to_normative_zh": "作者明说不愿无证，是书面意图陈述；不能据此证其诚实或欺骗的私人动机。",
+          "context_and_counterevidence_zh": "P022立即说最典型且基于成员多样性选择，随举与典型可有修辞张力，但非必然逻辑矛盾。",
+          "modern_testability_zh": "区分说明例、反例及概率推断；若要频率结论，需要记录未失误案例和选择流程。",
+          "sentence_id": "B1C2-P021-S01-b9fe7b0d292b",
+          "paragraph_anchor": "B1C2-P021",
+          "ordinal_in_paragraph": 1,
+          "exact_text_fr": "Ne voulant pas cependant laisser le lecteur sous l'impression d'assertions sans preuves, je vais lui donner quelques exemples pris au hasard parmi les monceaux de ceux que l'on pourrait citer.",
+          "sha256": "b9fe7b0d292b45a13a5c5bd9f633fa997afc9047879f458381038126afe390bc",
+          "span_codepoints": {
+            "start_inclusive": 0,
+            "end_exclusive": 192
+          },
+          "source_id": "S01"
+        },
+        {
+          "translation_zh": "下面的事例是最典型的之一，因为它取自一场发生在成员形形色色、既有最无知者又有最有学识者的群体中的集体幻觉。",
+          "referents_zh": "Le fait指下文船上故事；人群多样性是作者选择典型的明示理由。",
+          "quantifiers_connectives_zh": "un des plus typiques是典型性最高级；toutes sortes是叙述性概括，不是人口构成统计。",
+          "inference_and_hidden_bridge_zh": "成员异质能挑战只有某一类人会错，但不代表跨场景外部效度，也不能单独证明各类错误倾向相等。",
+          "descriptive_to_normative_zh": "最无知/最有学识是作者等级用语；本项目不把职级直接当智力。",
+          "context_and_counterevidence_zh": "故事写军官与水手，并未逐人给学历或能力数据，不能代作者补样本表。",
+          "modern_testability_zh": "核案例分类和个体信息是否真的足以支撑比较；本轮只析叙述，不声称这些信息已独立取得。",
+          "sentence_id": "B1C2-P022-S01-cac101192893",
+          "paragraph_anchor": "B1C2-P022",
+          "ordinal_in_paragraph": 1,
+          "exact_text_fr": "Le fait suivant est un des plus typiques, parce qu'il est choisi parmi des hallucinations collectives sévissant sur une foule où se trouvaient des individus de toutes sortes, les plus ignorants comme les plus instruits.",
+          "sha256": "cac1011928932c2cd6e905586359050cc5542a0fd6506b71e418b07f57e1878a",
+          "span_codepoints": {
+            "start_inclusive": 0,
+            "end_exclusive": 219
+          },
+          "source_id": "S01"
+        },
+        {
+          "translation_zh": "海军上尉朱利安·费利克斯曾在其海流著作中顺带记述此事，过去《科学评论》也转载过。",
+          "referents_zh": "Il指故事；原句给人名、主题与期刊名，但不给本处可唯一定位的页码/期号。",
+          "quantifiers_connectives_zh": "incidemment表示顺带；reproduit表示再刊，不是第二独立见证。",
+          "inference_and_hidden_bridge_zh": "两出版载体可能共用一条叙述来源，不能把引用次数当事件独立复核；作者转述层与亲历层须分开。",
+          "descriptive_to_normative_zh": "身份头衔是出处线索，不足以替代叙述准确性的验证。",
+          "context_and_counterevidence_zh": "本项目暂未核费利克斯原书或期刊原页，所有接下来事件细节均标Le Bon书内叙述。",
+          "modern_testability_zh": "若未来获得两载体，先核转引关系与改写，不为此阶段扩展船史考据。",
+          "sentence_id": "B1C2-P022-S02-9528a7279606",
+          "paragraph_anchor": "B1C2-P022",
+          "ordinal_in_paragraph": 2,
+          "exact_text_fr": "Il est rapporté incidemment par le lieutenant de vaisseau Julien Félix dans son livre sur les courants de la mer, et a été autrefois reproduit dans la Revue Scientifique.",
+          "sha256": "9528a727960614aa88a6be2f4e8e05504b160d7a18ab83df7712ef625cf53799",
+          "span_codepoints": {
+            "start_inclusive": 220,
+            "end_exclusive": 390
+          },
+          "source_id": "S01"
+        },
+        {
+          "translation_zh": "“美丽母鸡”号护卫舰在海上巡航，寻找因猛烈风暴而与它分离的“摇篮”号轻型军舰。",
+          "referents_zh": "elle指Belle-Poule；两舰法文名保留以免自译名称冒充通行译名。",
+          "quantifiers_connectives_zh": "因风暴分离是叙述前情，未给日期或独立航海记录。",
+          "inference_and_hidden_bridge_zh": "寻找失散船只可能构成期待背景，但由背景推出具体知觉偏误仍需过程证据。",
+          "descriptive_to_normative_zh": "背景提供故事连贯性，不等于实证控制变量。",
+          "context_and_counterevidence_zh": "P024以attention expectante回收这一背景；这是作者机制解释的一部分。",
+          "modern_testability_zh": "可比较有无搜索期待、同一模糊对象条件，但本故事没有设置这种对照。",
+          "sentence_id": "B1C2-P023-S01-f05da41c3e77",
+          "paragraph_anchor": "B1C2-P023",
+          "ordinal_in_paragraph": 1,
+          "exact_text_fr": "La frégate la Belle-Poule croisait en mer pour retrouver la corvette le Berceau dont elle avait été séparée par un violent orage.",
+          "sha256": "f05da41c3e77454a2ce1c248f54930b055bace15126f54fb7532c0293bfda5ba",
+          "span_codepoints": {
+            "start_inclusive": 0,
+            "end_exclusive": 129
+          },
+          "source_id": "S01"
+        },
+        {
+          "translation_zh": "当时正是大白天，阳光充足。",
+          "referents_zh": "On为场景无人称表述，不是新增观察者。",
+          "quantifiers_connectives_zh": "plein重复强化光照良好，没有距离/海况/对比度数值。",
+          "inference_and_hidden_bridge_zh": "充足日光不等于目标易辨；远距、运动、雾气等可影响知觉，但本项目不能据未提变量编造现场。",
+          "descriptive_to_normative_zh": "强调好光照提高故事惊异性，使误认显得难归因于黑暗。",
+          "context_and_counterevidence_zh": "P023后文接近后改判与此并不矛盾：光照和距离是不同条件。",
+          "modern_testability_zh": "区分已述光照与未述距离/能见度；不把未知条件填成确定原因。",
+          "sentence_id": "B1C2-P023-S02-3e9014fe6ea6",
+          "paragraph_anchor": "B1C2-P023",
+          "ordinal_in_paragraph": 2,
+          "exact_text_fr": "On était en plein jour et en plein soleil.",
+          "sha256": "3e9014fe6ea6b475161fbeaff64a2d809bef1fe27c19c9741f05446499560a15",
+          "span_codepoints": {
+            "start_inclusive": 130,
+            "end_exclusive": 172
+          },
+          "source_id": "S01"
+        },
+        {
+          "translation_zh": "突然，瞭望员报告有一艘失去行动能力的船只。",
+          "referents_zh": "la vigie指瞭望员/瞭望岗位发出的报告；信号内容不是后文木筏载人的全部细节。",
+          "quantifiers_connectives_zh": "signale是报告动作；[p.31]为电子转录页标，不属于事件。",
+          "inference_and_hidden_bridge_zh": "先有提示后有集体观察符合传播时序，但先后关系不独证暗示造成知觉内容。",
+          "descriptive_to_normative_zh": "不把救援报告本身写成恶意误导；此句没有动机证据。",
+          "context_and_counterevidence_zh": "P024把报告明确解释为suggestion；应把叙事动作和作者机制命名分栏。",
+          "modern_testability_zh": "需独立记录提示内容、前后各人判断和未听提示者；本段没有这些对照。",
+          "sentence_id": "B1C2-P023-S03-834c7b2d2e50",
+          "paragraph_anchor": "B1C2-P023",
+          "ordinal_in_paragraph": 3,
+          "exact_text_fr": "Tout à coup la vigie signale une embarcation [p. 31] désemparée.",
+          "sha256": "834c7b2d2e50a04c353f5ae5de40ee89c47d388bf144c06d38ce68cb72ceb65c",
+          "span_codepoints": {
+            "start_inclusive": 173,
+            "end_exclusive": 237
+          },
+          "source_id": "S01"
+        },
+        {
+          "translation_zh": "船员朝所报方向望去，所有人，包括军官和水手，都清楚看到一只载人的木筏，由挂着求救信号的船只拖带。",
+          "referents_zh": "tout le monde后用officiers et matelots说明成员；aperçoit为叙述中的共同知觉报告，不是本项目逐人核录。",
+          "quantifiers_connectives_zh": "tout/ nettement分别加强一致性与清晰感，不给判断置信度量表或人数。",
+          "inference_and_hidden_bridge_zh": "共同方向、共享对象和报告可能共同作用；没有个体独立初报就无法分解知觉与口头附和。",
+          "descriptive_to_normative_zh": "鲜明细节提高真实感；这可与实际误认并存，不能用清晰主观感等同外部准确性。",
+          "context_and_counterevidence_zh": "船员叙述范围比后来救援艇范围大；纠错时不能默认每名原观察者都再次被测。",
+          "modern_testability_zh": "需要人数、各人原话、未公开回答与事实核验，才能判断全体是否真的独立看到相同细节。",
+          "sentence_id": "B1C2-P023-S04-bf859d264ff1",
+          "paragraph_anchor": "B1C2-P023",
+          "ordinal_in_paragraph": 4,
+          "exact_text_fr": "L'équipage dirige ses regards vers le point signalé, et tout le monde, officiers et matelots, aperçoit nettement un radeau chargé d'hommes remorqué par des embarcations sur lesquelles flottaient des signaux de détresse.",
+          "sha256": "bf859d264ff1f06c52b53a9d6bdd7003d25bcce45d16e0c641304acf146e198b",
+          "span_codepoints": {
+            "start_inclusive": 238,
+            "end_exclusive": 457
+          },
+          "source_id": "S01"
+        },
+        {
+          "translation_zh": "然而，那不过是一场集体幻觉。",
+          "referents_zh": "Ce回收前述看到救难场面的说法。",
+          "quantifiers_connectives_zh": "pourtant标与清晰感反转；ne...que把所见归为幻觉。",
+          "inference_and_hidden_bridge_zh": "分类依赖后文枝叶发现，不是当场实验诊断；现实模糊物误认与严格无外界刺激的幻觉概念不可未经说明等同。",
+          "descriptive_to_normative_zh": "本项目保留作者hallucination术语，不对当事人作医学诊断。",
+          "context_and_counterevidence_zh": "可在叙述中认定原救难解释被否，但不能因此认为作者所有心理机制都被证实。",
+          "modern_testability_zh": "先明确定义所检验的是误认、记忆错报、附和还是幻觉；不同机制需要不同证据。",
+          "sentence_id": "B1C2-P023-S05-b2e871a7a464",
+          "paragraph_anchor": "B1C2-P023",
+          "ordinal_in_paragraph": 5,
+          "exact_text_fr": "Ce n'était pourtant qu'une hallucination collective.",
+          "sha256": "b2e871a7a46406f6efe3748e0ec4acfe5e41774d7c1a6af17b0e756cbf9077ea",
+          "span_codepoints": {
+            "start_inclusive": 458,
+            "end_exclusive": 510
+          },
+          "source_id": "S01"
+        },
+        {
+          "translation_zh": "德福塞海军上将命人备好一艘小船，赶去救助遇难者。",
+          "referents_zh": "Desfossés是书中命令者，naufragés按当时误认命名；小船不是原舰整体。",
+          "quantifiers_connectives_zh": "fit armer说明组织并派遣行动，不直接证明所有船员同一心理状态。",
+          "inference_and_hidden_bridge_zh": "行为可由审慎救援策略触发，即使有不确定性也合理；不能仅由出动倒推百分百相信。",
+          "descriptive_to_normative_zh": "积极救助行为在此不是群体作恶；有益行动目的与判断准确性分开。",
+          "context_and_counterevidence_zh": "下一句转向小船上的军官/水手子集，正是前后比较的身份边界。",
+          "modern_testability_zh": "核谁去、谁留、其判断是否改变；本段未列名单，不假定全体配对样本。",
+          "sentence_id": "B1C2-P023-S06-756b8a6640ed",
+          "paragraph_anchor": "B1C2-P023",
+          "ordinal_in_paragraph": 6,
+          "exact_text_fr": "L'amiral Desfossés fit armer une embarcation pour voler au secours des naufragés.",
+          "sha256": "756b8a6640edef9dcbdba4d185eb2176f7f7d6ad595ead96f81f98fa22824794",
+          "span_codepoints": {
+            "start_inclusive": 511,
+            "end_exclusive": 592
+          },
+          "source_id": "S01"
+        },
+        {
+          "translation_zh": "靠近时，小船上的水手和军官看到“许多人在动、伸手”，并听到许多声音发出的低沉混杂声响。",
+          "referents_zh": "qui la montaient限定小船乘员；引号是作者所引的描述，本轮未核更早载体逐字性。",
+          "quantifiers_connectives_zh": "En approchant是途中，不等于已到目标；视觉与听觉两种内容同被叙述。",
+          "inference_and_hidden_bridge_zh": "多感官一致可加强主观确信，但不提供独立源的自动乘法；声音来源和记录时点未知。",
+          "descriptive_to_normative_zh": "不能把引文作为已审音视频证据，或以未解声响推断伪造。",
+          "context_and_counterevidence_zh": "此时仍误认，与下一句抵达后纠错组成时间序列，不是同一瞬间自相矛盾。",
+          "modern_testability_zh": "需要分段距离/时点和各感官记录；当前只能区分叙述阶段，不估计纠错阈值。",
+          "sentence_id": "B1C2-P023-S07-74678cfaadcc",
+          "paragraph_anchor": "B1C2-P023",
+          "ordinal_in_paragraph": 7,
+          "exact_text_fr": "En approchant, les matelots et les officiers qui la montaient voyaient «des masses d'hommes s'agiter, tendre les mains, et entendaient le bruit sourd et confus d'un grand nombre de voix».",
+          "sha256": "74678cfaadcc764e077e284713ac774f6d3cc8ef66f2152d9d6b976a7335c510",
+          "span_codepoints": {
+            "start_inclusive": 593,
+            "end_exclusive": 780
+          },
+          "source_id": "S01"
+        },
+        {
+          "translation_zh": "小船抵达时，人们面对的只是一些从邻近海岸被扯下、带叶的树枝。",
+          "referents_zh": "on在到达小船的场景中，不自动包括远处原舰所有船员。",
+          "quantifiers_connectives_zh": "Quand到达时、simplement只是，形成改判和对象落差。",
+          "inference_and_hidden_bridge_zh": "对象被重新辨认为枝叶，为叙事内外部核验转折；其物理身份未由本项目额外来源验证。",
+          "descriptive_to_normative_zh": "作者并非声称所有观察永远不可信，他用近察结果作为叙述的较强证据。",
+          "context_and_counterevidence_zh": "初始与最终条件改变，可能涉及距离/人员/互动；书中不能区分哪项最关键。",
+          "modern_testability_zh": "允许故事内部把最终识别作为校正，不将其升级为独立史实已证；检验需明确核验可靠性。",
+          "sentence_id": "B1C2-P023-S08-111f5e8b43f8",
+          "paragraph_anchor": "B1C2-P023",
+          "ordinal_in_paragraph": 8,
+          "exact_text_fr": "Quand l'embarcation fut arrivée, on se trouva simplement devant quelques branches d'arbres couvertes de feuilles arrachées à la côte voisine.",
+          "sha256": "111f5e8b43f889e7a270c718752b724efebb5cc5800b2fb9987d6ea3d68bdf28",
+          "span_codepoints": {
+            "start_inclusive": 781,
+            "end_exclusive": 922
+          },
+          "source_id": "S01"
+        },
+        {
+          "translation_zh": "面对如此确凿的证据，幻觉消失了。",
+          "referents_zh": "l’hallucination回指前述误认；语法没有逐人列表，不假称全部原舰观察者立即改口。",
+          "quantifiers_connectives_zh": "s’évanouit是消失的结果；aussi palpable把核验描述为强证据，不给时长。",
+          "inference_and_hidden_bridge_zh": "叙述承认可纠错，足以限制永久失能式误读；但P019只写处于群体条件，未明说永久，故这不构成已证明的形式矛盾。",
+          "descriptive_to_normative_zh": "对作者较强批评应是条件未说明，不是强行归咎自打脸。",
+          "context_and_counterevidence_zh": "若小船仍是心理群体则可挑战群体完全无观察能力；若状态/任务已变可兼容，必须有独立群体判准而非事后救论。",
+          "modern_testability_zh": "预定义群体状态和时间窗，看同一批人在仍满足条件时是否校正；不能因校正就倒定义退出群体。",
+          "sentence_id": "B1C2-P023-S09-669ff079113c",
+          "paragraph_anchor": "B1C2-P023",
+          "ordinal_in_paragraph": 9,
+          "exact_text_fr": "Devant une évidence aussi palpable, l'hallucination s'évanouit.",
+          "sha256": "669ff079113c897a7eaba24b4582dabfbaad1ab7bd4906ee490493ee610b5371",
+          "span_codepoints": {
+            "start_inclusive": 923,
+            "end_exclusive": 986
+          },
+          "source_id": "S01"
+        },
+        {
+          "translation_zh": "在这个例子中，我们很清楚地看到集体幻觉的机制按照前面的解释展开。",
+          "referents_zh": "cet exemple只指船上叙述；nous回收作者与读者的共同判断。",
+          "quantifiers_connectives_zh": "bien clairement加强机制确证语气；tel que回扣先前理论，不是新增观测。",
+          "inference_and_hidden_bridge_zh": "符合预测不等于排除替代解释；同一故事可与共享模糊刺激、共同期待、传播或混合机制兼容。",
+          "descriptive_to_normative_zh": "自我确认式讲解使读者易感因果完整，审计须把图里的解释边标为待检验。",
+          "context_and_counterevidence_zh": "P023纠错作为同一故事结尾未在此句机制总结中展开，其条件仍欠说明。",
+          "modern_testability_zh": "用能区分候选机制的时序/对照，而非仅重复一致结果；不因此认定传播完全无作用。",
+          "sentence_id": "B1C2-P024-S01-ca4f2489a2d9",
+          "paragraph_anchor": "B1C2-P024",
+          "ordinal_in_paragraph": 1,
+          "exact_text_fr": "Dans cet exemple on voit se dérouler bien clairement le mécanisme de l'hallucination collective tel que nous l'avons expliqué.",
+          "sha256": "ca4f2489a2d92273d9d355e9eebb9acb7c4e540ae5517e1e188bb0a03b8de69e",
+          "span_codepoints": {
+            "start_inclusive": 0,
+            "end_exclusive": 126
+          },
+          "source_id": "S01"
+        },
+        {
+          "translation_zh": "一方面是处于期待性注意中的群体，另一方面是瞭望员报告海上失能船只所给的暗示；这暗示经传染，被所有在场者接受，无论军官还是水手。",
+          "referents_zh": "suggestion为作者对报告的机制解释；tous les assistants在总结中称所有在场者，前段已有tout le monde，不能确定是否扩大范围，也不等于已得逐人记录。",
+          "quantifiers_connectives_zh": "d’un côté/de l’autre并列条件；par voie de明确因果途径；tous是接受范围全称。",
+          "inference_and_hidden_bridge_zh": "期待+报告+一致的叙事可提出传播假说，但报告接受、知觉改变和真实事件错误是三层，不能由一层代证全部。",
+          "descriptive_to_normative_zh": "非需追船史才能指出论证欠缺；也不以欠缺证明事件不存在或作者撒谎。",
+          "context_and_counterevidence_zh": "P025继续扩到少数人和学者专业之外；本轮保留该邻文，不把条件遗漏改写为所有领域永久失败。",
+          "modern_testability_zh": "分别测量期待、实际听到报告、原先可见信息和独立判断；新图对此保持可撤销而非用箭头制造因果已证。",
+          "sentence_id": "B1C2-P024-S02-1b046260f268",
+          "paragraph_anchor": "B1C2-P024",
+          "ordinal_in_paragraph": 2,
+          "exact_text_fr": "D'un côté, une foule en état d'attention expectante; de l'autre, une suggestion faite par la vigie signalant un bâtiment désemparé en mer, suggestion qui, par voie de contagion, fut acceptée par tous les assistants, officiers ou matelots.",
+          "sha256": "1b046260f268d8c0e2d539fd4424519db0bd5428461255a8ffa344e7cefa28a0",
+          "span_codepoints": {
+            "start_inclusive": 127,
+            "end_exclusive": 365
+          },
+          "source_id": "S01"
+        }
+      ]
+    }
+  ],
+  "complete_context_paragraphs": [
+    {
+      "id": "B1C2-P016",
+      "text": "[p. 29]La création des légendes qui circulent si aisément dans les foules n'est pas déterminée seulement par une crédulité complète. Elle l'est encore par les déformations prodigieuses que subissent les événements dans l'imagination de gens assemblés. L'événement le plus simple vu par la foule est bientôt un événement transformé. Elle pense par images, et l'image évoquée en évoque elle-même une série d'autres n'ayant aucun lien logique avec la première. Nous concevons aisément cet état en songeant aux bizarres successions d'idées où nous sommes parfois conduits par l'évocation d'un fait quelconque. La raison nous montre ce que dans ces images il y a d'incohérence, mais la foule ne le voit guère; et ce que son imagination déformante ajoute à l'événement réel, elle le confondra avec lui. La foule ne sépare guère le subjectif de l'objectif. Elle admet comme réelles les images évoquées dans son esprit, et qui le plus souvent n'ont qu'une parenté lointaine avec le fait observé.",
+      "sha256": "628fb810d42a73d8b0e749487553c96696dcd7c7eb92523780a3d925ab64bc1a"
+    },
+    {
+      "id": "B1C2-P017",
+      "text": "Les déformations qu'une foule fait subir à un événement quelconque dont elle est témoin devraient, semble-t-il, être innombrables et de sens divers, puisque les individus qui la composent sont de tempéraments fort différents. Mais il n'en est rien. Par suite de la contagion, les déformations sont de même nature et de même sens pour tous les individus. La première déformation perçue par un des individus de la collectivité est le noyau de la suggestion contagieuse. Avant d'apparaître sur les murs de Jérusalem à tous les croisés, saint [p. 30] Georges ne fut certainement aperçu que par un des assistants. Par voie de suggestion et de contagion le miracle signalé par un seul fut immédiatement accepté par tous.",
+      "sha256": "81f656d3d8f4406969fe2951dc2276fe6eb032fd4f9c0e31fb38ddef27eaafe6"
+    },
+    {
+      "id": "B1C2-P018",
+      "text": "Tel est toujours le mécanisme de ces hallucinations collectives si fréquentes dans l'histoire, et qui semblent avoir toutes les caractères classiques de l'authenticité, puisqu'il s'agit de phénomènes constatés par des milliers de personnes.",
+      "sha256": "4ea13e3134a62699c2e720df01aaa17a45d313a66be1f814eee30276710350bc"
+    },
+    {
+      "id": "B1C2-P019",
+      "text": "Il ne faudrait pas, pour combattre ce qui précède, faire intervenir la qualité mentale des individus dont se compose la foule. Cette qualité est sans importance. Du moment qu'ils sont en foule, l'ignorant et le savant sont également incapables d'observation.",
+      "sha256": "573f8132922dd4ba5f81e2b50818d43cea94a7c6aaedc8b88b807f3a3bc78afd"
+    },
+    {
+      "id": "B1C2-P020",
+      "text": "La thèse peut sembler paradoxale. Pour la démontrer à fond, il faudrait reprendre un grand nombre de faits historiques, et plusieurs volumes n'y suffiraient pas.",
+      "sha256": "5b5846ebbea6ae84aba5a33c34c2d79029b0fa1cdd509aedd84f39aeb541f99f"
+    },
+    {
+      "id": "B1C2-P021",
+      "text": "Ne voulant pas cependant laisser le lecteur sous l'impression d'assertions sans preuves, je vais lui donner quelques exemples pris au hasard parmi les monceaux de ceux que l'on pourrait citer.",
+      "sha256": "b9fe7b0d292b45a13a5c5bd9f633fa997afc9047879f458381038126afe390bc"
+    },
+    {
+      "id": "B1C2-P022",
+      "text": "Le fait suivant est un des plus typiques, parce qu'il est choisi parmi des hallucinations collectives sévissant sur une foule où se trouvaient des individus de toutes sortes, les plus ignorants comme les plus instruits. Il est rapporté incidemment par le lieutenant de vaisseau Julien Félix dans son livre sur les courants de la mer, et a été autrefois reproduit dans la Revue Scientifique.",
+      "sha256": "7753f242c7ab098c717b1fce0f88242cdf52766b463e4c56c7ee32f150d1490b"
+    },
+    {
+      "id": "B1C2-P023",
+      "text": "La frégate la Belle-Poule croisait en mer pour retrouver la corvette le Berceau dont elle avait été séparée par un violent orage. On était en plein jour et en plein soleil. Tout à coup la vigie signale une embarcation [p. 31] désemparée. L'équipage dirige ses regards vers le point signalé, et tout le monde, officiers et matelots, aperçoit nettement un radeau chargé d'hommes remorqué par des embarcations sur lesquelles flottaient des signaux de détresse. Ce n'était pourtant qu'une hallucination collective. L'amiral Desfossés fit armer une embarcation pour voler au secours des naufragés. En approchant, les matelots et les officiers qui la montaient voyaient «des masses d'hommes s'agiter, tendre les mains, et entendaient le bruit sourd et confus d'un grand nombre de voix». Quand l'embarcation fut arrivée, on se trouva simplement devant quelques branches d'arbres couvertes de feuilles arrachées à la côte voisine. Devant une évidence aussi palpable, l'hallucination s'évanouit.",
+      "sha256": "0d5f9f89a1cd7edce9275d379ca8f6ae5380ec840f10234a8352653150bf654e"
+    },
+    {
+      "id": "B1C2-P024",
+      "text": "Dans cet exemple on voit se dérouler bien clairement le mécanisme de l'hallucination collective tel que nous l'avons expliqué. D'un côté, une foule en état d'attention expectante; de l'autre, une suggestion faite par la vigie signalant un bâtiment désemparé en mer, suggestion qui, par voie de contagion, fut acceptée par tous les assistants, officiers ou matelots.",
+      "sha256": "7b7a18bd1776ac0db63ca5bcfdc3c1d2405a85f9a2e9691abb6833dd95b9cc0a"
+    },
+    {
+      "id": "B1C2-P025",
+      "text": "Il n'est pas besoin qu'une foule soit nombreuse pour que la faculté de voir correctement ce qui se passe devant elle soit détruite, et les faits réels remplacés par des hallucinations sans parenté avec eux. Dès que quelques individus sont réunis, ils constituent une foule, et, alors même qu'ils seraient des savants distingués, ils prennent tous les caractères des foules pour ce qui est en dehors de leur spécialité. La faculté d'observation et l'esprit critique possédés par chacun d'eux s'évanouissent aussitôt. Un psychologue ingénieux, M. Davey, nous en fournit un bien curieux exemple, récemment [p. 32] rapporté par les Annales des Sciences psychiques, et qui mérite d'être relaté ici. M. Davey ayant convoqué une réunion d'observateurs distingués, parmi lesquels un des premiers savants de l'Angleterre, M. Wallace, exécuta devant eux, et après leur avoir laissé examiner les objets et poser des cachets où ils voulaient, tous les phénomènes classiques des spirites: matérialisation des esprits, écriture sur des ardoises, etc. Ayant ensuite obtenu de ces observateurs distingués des rapports écrits affirmant que les phénomènes observés n'avaient pu être obtenus que par des moyens surnaturels, il leur révéla qu'ils étaient le résultat de supercheries très simples. «Le plus étonnant de l'investigation de M. Davey, écrit l'auteur de la relation, n'est pas la merveille des tours en eux-mêmes, mais l'extrême faiblesse des rapports qu'en ont faits les témoins non initiés. Donc dit-il, les témoins peuvent faire de nombreux et positifs récits qui sont complètement erronés, mais dont le résultat est que, si l'on accepte leurs descriptions comme exactes, les phénomènes qu'ils décrivent sont inexplicables par la supercherie. Les méthodes inventées par M. Davey étaient si simples qu'on est étonné qu'il ait eu la hardiesse de les employer; mais il avait un tel pouvoir sur l'esprit de la foule qu'il pouvait lui persuader qu'elle voyait ce qu'elle ne voyait pas.» C'est toujours le pouvoir de l'hypnotiseur sur l'hypnotisé. Mais quand on voit ce pouvoir s'exercer sur des esprits supérieurs, préalablement mis en défiance pourtant, on conçoit à quel point il est facile d'illusionner les foules ordinaires.",
+      "sha256": "4a8443634e5f0e5143e033f6b44d3fd1f6a73d7f0e796c01be59f642c849c68f"
+    },
+    {
+      "id": "B1C2-P034",
+      "text": "Pour en revenir aux observations faites par les foules, nous conclurons que ses observations collectives sont les plus erronées de toutes et que le plus souvent elles représentent simplement l'illusion d'un individu qui, par voie de contagion, a suggestionné les autres. On pourrait multiplier à l'infini les faits prouvant qu'il faut avoir la plus complète défiance du témoignage des foules. Des milliers d'hommes ont assisté, il y a vingt-cinq ans, à la célèbre charge de cavalerie de la bataille de Sedan, et pourtant il est impossible, en présence des témoignages visuels les plus contradictoires, de savoir par qui elle fut commandée. Dans un livre récent, le général anglais Wolseley a prouvé que l'on avait commis jusqu'ici les plus graves erreurs sur les faits les plus considérables de la bataille de Waterloo, faits que des centaines de témoins avaient cependant attestés4.",
+      "sha256": "0f20a0a29ca9f510f1ce63b42ae2dfb27b5f926c94649c04d8766e7e044c275f"
+    },
+    {
+      "id": "B1C2-P035",
+      "text": "De tels faits nous montrent ce que valent les témoignages des foules. Les traités de logique font rentrer [p. 36] l'unanimité de nombreux témoins dans la catégorie des preuves les plus solides qu'on puisse invoquer pour prouver l'exactitude d'un fait. Mais ce que nous savons de la psychologie des foules montre que les traités de logique sont à refaire entièrement sur ce point. Les événements les plus douteux sont certainement ceux qui ont été observés par le plus grand nombre de personnes. Dire qu'un fait a été simultanément constaté par des milliers de témoins, c'est dire le plus souvent que le fait réel est fort différent du récit adopté.",
+      "sha256": "45757b5a397a8aff7b764069be55a2a76f743f6b41c72d4371e68e2553b43a7a"
+    },
+    {
+      "id": "B1C2-P036",
+      "text": "Il découle clairement de ce qui précède qu'il faut considérer comme des ouvrages d'imagination pure les livres d'histoire. Ce sont des récits fantaisistes de faits mal observés, accompagnés d'explications faites après coup. Gâcher du plâtre est faire œuvre bien plus utile que de perdre son temps à écrire de tels livres. Si le passé ne nous avait pas légué ses œuvres littéraires, artistiques et monumentales, nous ne saurions absolument rien de réel sur ce passé. Connaissons-nous un seul mot de vrai concernant la vie des grands hommes qui ont joué les rôles prépondérants dans l'humanité, tels que Hercule, Bouddha, Jésus ou Mahomet? Très probablement non. Au fond d'ailleurs, leur vie réelle nous importe fort peu. Ce que nous avons intérêt à connaître, ce sont les grands hommes tels que la légende populaire les a fabriqués. Ce sont les héros légendaires, et pas du tout les héros réels, qui ont impressionné l'âme des foules.",
+      "sha256": "9c303d4de7be3e01c1bc94fe250ad0460f206711010411be091f6a55fd268783"
+    }
+  ],
+  "limits_zh": "只新增20句精度，不增30观点；P019未明说永久，纠错需区分人员/状态/时间；不把故事当实验或已核史实。"
+}

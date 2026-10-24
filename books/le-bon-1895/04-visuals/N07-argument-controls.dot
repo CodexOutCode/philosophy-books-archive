@@ -1,0 +1,27 @@
+digraph G { rankdir=TB; graph [label="N07 编辑论证关系，非实证因果\n故事未独立核证；详见同名 JSON 源锚",labelloc="t",fontname="Noto Sans CJK SC",fontsize=14,bgcolor="white",pad="0.3",nodesep="0.3",ranksep="0.6"]; node [shape=box,style="rounded,filled",fillcolor="#eef6f7",fontname="Noto Sans CJK SC",fontsize=11]; edge [fontname="Noto Sans CJK SC",fontsize=9,color="#64748b"];
+"N07-MECH" [label="始终机制：限于这类集体幻觉\nB1C2-P018"];
+"N07-EQUAL" [label="群体条件下学识无关/同样无能力\nB1C2-P019"];
+"N07-PROOF" [label="彻底证明需多卷；这里只随举\nB1C2-P020, B1C2-P021"];
+"N07-TYPICAL" [label="成员多样被当典型理由\nB1C2-P022"];
+"N07-CHAIN" [label="原书/再刊出处：非独立双证\nB1C2-P022"];
+"N07-EXPECT" [label="寻找失散舰：期待背景\nB1C2-P023"];
+"N07-SIGNAL" [label="瞭望报告先于共同注视\nB1C2-P023"];
+"N07-SEEN" [label="所有人清楚所见：未有逐人原录\nB1C2-P023"];
+"N07-SUBSET" [label="救援艇：人员子集和条件变化\nB1C2-P023"];
+"N07-CORRECT" [label="到达后枝叶核验/误认消失\nB1C2-P023"];
+"N07-INFER" [label="期待+暗示+传染的解释归因\nB1C2-P024"];
+"N07-LIMIT" [label="不能加永久失能；先定义状态/时间\nB1C2-P019"];
+"N07-MECH" -> "N07-EQUAL" [label="机制论转入个体差异排除"];
+"N07-EQUAL" -> "N07-PROOF" [label="强断言待举证"];
+"N07-PROOF" -> "N07-TYPICAL" [label="少数选例非总体频率"];
+"N07-TYPICAL" -> "N07-CHAIN" [label="典型性与来源独立不同"];
+"N07-CHAIN" -> "N07-EXPECT" [label="以下均为转述故事"];
+"N07-EXPECT" -> "N07-SIGNAL" [label="叙事顺序，非因果识别"];
+"N07-SIGNAL" -> "N07-SEEN" [label="提示先于注视"];
+"N07-SEEN" -> "N07-SUBSET" [label="观察者集合缩小"];
+"N07-SUBSET" -> "N07-CORRECT" [label="途中仍误认；到达后改判"];
+"N07-SEEN" -> "N07-INFER" [label="作者据故事归机制"];
+"N07-CORRECT" -> "N07-LIMIT" [label="校正限制强读法"];
+"N07-EQUAL" -> "N07-LIMIT" [label="只写群体条件，未写永久"];
+"N07-LIMIT" -> "N07-INFER" [label="对照替代机制与状态"];
+}
