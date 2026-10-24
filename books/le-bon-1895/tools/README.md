@@ -11,3 +11,8 @@
 修改annotations.json中的结论后须运行`python tools/sync_network.py`再运行validate，避免网图/Canvas保留旧结论；第二批审计曾发现此缺陷并已修复。
 
 句级12页样例运行`python tools/render_sentence_reader.py`。用独立句ID、哈希与段内字符区间校验；不要把示例句数除以未知全书句数伪报百分比。
+
+## N01增量
+当前完整图为38节点82关系。`render_evidence_map.py`从完整图JSON读取类型边并渲染；`sync_network.py`同步批注节点和Canvas，`validate.py`输出新阶段`05-audit/CHECKS-N01.json`，不能覆盖首轮CHECKS-02历史报告。PDF重生成须重新检查受影响页；不要仅凭相同页数推定排版通过。
+
+`00-control/DELIVERY-MANIFEST.json`是PR #3历史快照；N01清单另存，历史PDF哈希以对应提交和审计为准。

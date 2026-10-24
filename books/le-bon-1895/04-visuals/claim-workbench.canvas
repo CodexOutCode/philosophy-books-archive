@@ -106,7 +106,7 @@
       "y": 300,
       "width": 560,
       "height": 250,
-      "text": "LB-12 证人一致可能不是独立证据，但人数越多就越可疑吗\n\n证据依赖的警告值得保留；人数反转规律及历史虚构总论不成立于现有论证。\n\n原典：B1C2-P017, B1C2-P023, B1C2-P024, B1C2-P026, B1C2-P034, B1C2-P035, B1C2-P036\n\n详情：books/le-bon-1895/02-annotations/annotations.json"
+      "text": "LB-12 证人一致未必独立：最多人观察就最可疑吗\n\n证言依赖警告获有限实证适配；最多人观察最可疑及历史虚构总论仍无现有材料的充分支持。\n\n原典：B1C2-P017, B1C2-P023, B1C2-P024, B1C2-P025, B1C2-P026, B1C2-P034, B1C2-P035, B1C2-P036\n\n详情：books/le-bon-1895/02-annotations/annotations.json"
     },
     {
       "id": "LB-13",
@@ -323,6 +323,24 @@
       "width": 520,
       "height": 210,
       "url": "https://doi.org/10.1016/j.cognition.2019.104054"
+    },
+    {
+      "id": "M07",
+      "type": "link",
+      "x": 1900,
+      "y": 1800,
+      "width": 520,
+      "height": 210,
+      "url": "https://doi.org/10.1002/acp.885"
+    },
+    {
+      "id": "M08",
+      "type": "link",
+      "x": 1900,
+      "y": 2100,
+      "width": 520,
+      "height": 210,
+      "url": "https://doi.org/10.1111/lcrp.12097"
     }
   ],
   "edges": [
@@ -1045,6 +1063,24 @@
       "toSide": "left",
       "toEnd": "arrow",
       "label": "boundary-condition"
+    },
+    {
+      "id": "e080",
+      "fromNode": "M07",
+      "toNode": "LB-12",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "source-dependence"
+    },
+    {
+      "id": "e081",
+      "fromNode": "M08",
+      "toNode": "LB-12",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "error-correction-condition"
     }
   ]
 }

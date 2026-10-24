@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "scope": "30 original-text annotations + six modern-source cards; not a causal graph or systematic review",
+  "scope": "30 original-text annotations + eight modern-source cards; not a causal graph or systematic review",
   "nodes": [
     {
       "id": "LB-01",
@@ -138,17 +138,18 @@
     {
       "id": "LB-12",
       "kind": "annotation",
-      "label": "证人一致可能不是独立证据，但人数越多就越可疑吗",
+      "label": "证人一致未必独立：最多人观察就最可疑吗",
       "anchors": [
         "B1C2-P017",
         "B1C2-P023",
         "B1C2-P024",
+        "B1C2-P025",
         "B1C2-P026",
         "B1C2-P034",
         "B1C2-P035",
         "B1C2-P036"
       ],
-      "verdict": "证据依赖的警告值得保留；人数反转规律及历史虚构总论不成立于现有论证。",
+      "verdict": "证言依赖警告获有限实证适配；最多人观察最可疑及历史虚构总论仍无现有材料的充分支持。",
       "path": "../02-annotations/annotations.json"
     },
     {
@@ -515,6 +516,20 @@
       "label": "准确性焦点的边界",
       "url": "https://doi.org/10.1016/j.cognition.2019.104054",
       "path": "../01-sources/MODERN-EVIDENCE.md"
+    },
+    {
+      "id": "M07",
+      "kind": "modern-evidence",
+      "label": "讨论后跨视角信息混入",
+      "url": "https://doi.org/10.1002/acp.885",
+      "path": "../01-sources/N01-WITNESS-EVIDENCE.md"
+    },
+    {
+      "id": "M08",
+      "kind": "modern-evidence",
+      "label": "协作访谈与条件性纠错",
+      "url": "https://doi.org/10.1111/lcrp.12097",
+      "path": "../01-sources/N01-WITNESS-EVIDENCE.md"
     }
   ],
   "edges": [
@@ -1077,6 +1092,20 @@
       "type": "boundary-condition",
       "direction": "forward",
       "note": "具体操作化/外推边界见源卡与对照表，不代表整套理论的验证。"
+    },
+    {
+      "source": "M07",
+      "target": "LB-12",
+      "type": "source-dependence",
+      "direction": "forward",
+      "note": "具体任务与结果边界见N01源卡；不是人数效应、现场幻觉或一般证词真伪的检验。"
+    },
+    {
+      "source": "M08",
+      "target": "LB-12",
+      "type": "error-correction-condition",
+      "direction": "forward",
+      "note": "具体任务与结果边界见N01源卡；不是人数效应、现场幻觉或一般证词真伪的检验。"
     }
   ]
 }

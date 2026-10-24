@@ -477,11 +477,12 @@
   },
   {
     "id": "LB-12",
-    "title": "证人一致可能不是独立证据，但人数越多就越可疑吗",
+    "title": "证人一致未必独立：最多人观察就最可疑吗",
     "anchors": [
       "B1C2-P017",
       "B1C2-P023",
       "B1C2-P024",
+      "B1C2-P025",
       "B1C2-P026",
       "B1C2-P034",
       "B1C2-P035",
@@ -489,11 +490,11 @@
     ],
     "quote_fr": "Les événements les plus douteux sont certainement ceux qui ont été observés par le plus grand nombre de personnes.",
     "translation_zh": "最可疑的事件，肯定就是被最多人观察过的事件。（本项目自译。）",
-    "argument_reconstruction": "瞭望员先报“遇难船”，其他人随之把树枝看成载人木筏；尸体误认也被解释为首个证人的说法感染后来者。作者由此质疑大量证言的一致性，进而提出人数越多事件越可疑，并把历史书概括为想象作品。",
-    "critical_annotation": "洞见在于多份证言可能共享同一错误来源，一致不等于相互独立的印证。更精确地说，重复同一来源不会自动增加同等分量的证据。但这既不推出证人越多可靠性必越低，也不推出所有共同观察都已被暗示污染。书中水手接近物体后纠正错觉，反而说明观察距离和复核可改变结果；色当例证又是证词互相矛盾，不是“一致误认”，须分开解释。最后对历史著作的全面否定，超过这些选例所能支持的范围，也会反噬作者大量依靠的历史叙述。",
-    "conditions_and_alternative": "将主张限定为“交流之后形成的一致证词，不能按人数当成独立复证”。核查应区分初始独立记录、相互讨论、观察条件及外部物证；多人在可复查条件下分别观察，不能仅因人数众多即贬值。书中个案转述仍需追索原始报告，其真实性不因被本书引用就已核实。",
-    "verdict": "证据依赖的警告值得保留；人数反转规律及历史虚构总论不成立于现有论证。",
-    "confidence": "高（逻辑边界）；中（作者个案的史料细节尚未独立核证）。",
+    "argument_reconstruction": "作者把最初暗示后的同意解释为传染，由选例推出“最多人观察的事件最可疑”，再扩展为历史书是想象。他同时说少数人已可构成群体，学者一例限于专业之外；不能把全章简化成纯人数定律。",
+    "critical_annotation": "一致不等于独立复证，这是有价值的警告。但“最多人观察最可疑”是未经比较支持的最高级断言，不能改写成书中已定义的逐人递增数学规律。船员接近后纠错，说明观察条件与核查也重要；色当证词相互矛盾，不等于一致误认。现代研究须分清本人未见的信息混入与事件事实错误，不能拿前者直接证明后一种群体幻觉。",
+    "conditions_and_alternative": "分别记录各人原先可见信息、交流内容、后续报告及外部核验。讨论可能带来来源混入，也可能排除错误，不能只按人数或是否交流判真假。双人研究与作者少数人亦可构成群体的说法相关，但并未操作化其心理群体整体概念。",
+    "verdict": "证言依赖警告获有限实证适配；最多人观察最可疑及历史虚构总论仍无现有材料的充分支持。",
+    "confidence": "高（原句范围与论证区分）；实验适配限于具体任务，历史个案未独立核实。",
     "related_claims": [
       9,
       11
@@ -513,6 +514,11 @@
         "id": "B1C2-P024",
         "text": "Dans cet exemple on voit se dérouler bien clairement le mécanisme de l'hallucination collective tel que nous l'avons expliqué. D'un côté, une foule en état d'attention expectante; de l'autre, une suggestion faite par la vigie signalant un bâtiment désemparé en mer, suggestion qui, par voie de contagion, fut acceptée par tous les assistants, officiers ou matelots.",
         "sha256": "7b7a18bd1776ac0db63ca5bcfdc3c1d2405a85f9a2e9691abb6833dd95b9cc0a"
+      },
+      {
+        "id": "B1C2-P025",
+        "text": "Il n'est pas besoin qu'une foule soit nombreuse pour que la faculté de voir correctement ce qui se passe devant elle soit détruite, et les faits réels remplacés par des hallucinations sans parenté avec eux. Dès que quelques individus sont réunis, ils constituent une foule, et, alors même qu'ils seraient des savants distingués, ils prennent tous les caractères des foules pour ce qui est en dehors de leur spécialité. La faculté d'observation et l'esprit critique possédés par chacun d'eux s'évanouissent aussitôt. Un psychologue ingénieux, M. Davey, nous en fournit un bien curieux exemple, récemment [p. 32] rapporté par les Annales des Sciences psychiques, et qui mérite d'être relaté ici. M. Davey ayant convoqué une réunion d'observateurs distingués, parmi lesquels un des premiers savants de l'Angleterre, M. Wallace, exécuta devant eux, et après leur avoir laissé examiner les objets et poser des cachets où ils voulaient, tous les phénomènes classiques des spirites: matérialisation des esprits, écriture sur des ardoises, etc. Ayant ensuite obtenu de ces observateurs distingués des rapports écrits affirmant que les phénomènes observés n'avaient pu être obtenus que par des moyens surnaturels, il leur révéla qu'ils étaient le résultat de supercheries très simples. «Le plus étonnant de l'investigation de M. Davey, écrit l'auteur de la relation, n'est pas la merveille des tours en eux-mêmes, mais l'extrême faiblesse des rapports qu'en ont faits les témoins non initiés. Donc dit-il, les témoins peuvent faire de nombreux et positifs récits qui sont complètement erronés, mais dont le résultat est que, si l'on accepte leurs descriptions comme exactes, les phénomènes qu'ils décrivent sont inexplicables par la supercherie. Les méthodes inventées par M. Davey étaient si simples qu'on est étonné qu'il ait eu la hardiesse de les employer; mais il avait un tel pouvoir sur l'esprit de la foule qu'il pouvait lui persuader qu'elle voyait ce qu'elle ne voyait pas.» C'est toujours le pouvoir de l'hypnotiseur sur l'hypnotisé. Mais quand on voit ce pouvoir s'exercer sur des esprits supérieurs, préalablement mis en défiance pourtant, on conçoit à quel point il est facile d'illusionner les foules ordinaires.",
+        "sha256": "4a8443634e5f0e5143e033f6b44d3fd1f6a73d7f0e796c01be59f642c849c68f"
       },
       {
         "id": "B1C2-P026",
@@ -536,10 +542,13 @@
       }
     ],
     "source": "S01",
-    "review_status": "独立内容复核通过；已随PR #1/#2合并并核main",
-    "empirical_scope": "本条完成原典与论证层面的候选批注。现代实证尚未在本条核读，不以当代术语代替作者概念，也不把逻辑质疑写成已完成的经验反证。",
-    "revision_trigger": "若证言的初始独立性和共同错误来源有记录，应调整其证据权重；独立、多条件复核仍高度一致的实例会直接限制人数越多越可疑的强说法。",
-    "modern_sources": []
+    "review_status": "N01独立内容/视觉复核通过，待本阶段PR正常合并并核main；首轮历史见PR #1/#2/#3",
+    "empirical_scope": "M07检验讨论后个人报告的跨视角信息混入，不能据此推出整体准确率下降；M08比较三次访谈每对去重累计产出的错误差异，不证明所有协作都纠错。两篇均未识别人数效应，也未证明现场幻觉或记忆痕迹改变。",
+    "revision_trigger": "若来源独立性、交流过程、事实真伪及人数被分别测量，可重估特定条件的证据权重；需要有比较总体的证据才能检验最高级与“往往”频率断言。",
+    "modern_sources": [
+      "M07",
+      "M08"
+    ]
   },
   {
     "id": "LB-13",

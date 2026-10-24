@@ -3,7 +3,7 @@ graph [rankdir=LR,bgcolor="#f8fafc",pad=0.4,fontsize=22,fontname="Noto Sans CJK 
 node [shape=box,style="rounded,filled",fillcolor="white",color="#0e7490",fontname="Noto Sans CJK SC",fontsize=13];
 edge [color="#94a3b8"];
 "LB-11" [label="LB-11\n“女性、野蛮人和儿童”：等级预设如何代替解释"];
-"LB-12" [label="LB-12\n证人一致可能不是独立证据，但人数越多就越可疑吗"];
+"LB-12" [label="LB-12\n证人一致未必独立：最多人观察就最可疑吗"];
 "LB-13" [label="LB-13\n群体革命而保守：分层解释，还是把反例移到“表面”"];
 "LB-14" [label="LB-14\n鲜明形象胜过分散数字：有用的问题，不是“群体只看图像”"];
 "LB-15" [label="LB-15\n把政治信念叫作“宗教”，解释了什么，又预设了什么"];
