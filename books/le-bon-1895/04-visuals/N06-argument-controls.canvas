@@ -1,0 +1,186 @@
+{
+  "nodes": [
+    {
+      "id": "N06-OPEN",
+      "type": "text",
+      "x": 0,
+      "y": 0,
+      "width": 390,
+      "height": 210,
+      "text": "篇章承诺：从概要进入细节\n\nframing\n原文：B1C2-P003\n\n编辑判断，可修订；非作者动机诊断"
+    },
+    {
+      "id": "N06-SIM",
+      "type": "text",
+      "x": 430,
+      "y": 0,
+      "width": 390,
+      "height": 210,
+      "text": "声称若干负面特征相似\n\nclaim\n原文：B1C2-P004\n\n编辑判断，可修订；非作者动机诊断"
+    },
+    {
+      "id": "N06-RANK",
+      "type": "text",
+      "x": 860,
+      "y": 0,
+      "width": 390,
+      "height": 210,
+      "text": "预设女人/儿童/所谓野蛮人较低\n\nrank_premise\n原文：B1C2-P004\n\n编辑判断，可修订；非作者动机诊断"
+    },
+    {
+      "id": "N06-DEFER",
+      "type": "text",
+      "x": 0,
+      "y": 260,
+      "width": 390,
+      "height": 210,
+      "text": "举证超出范围；受众分组免证\n\nevidence_gap\n原文：B1C2-P004\n\n编辑判断，可修订；非作者动机诊断"
+    },
+    {
+      "id": "N06-MOST",
+      "type": "text",
+      "x": 430,
+      "y": 260,
+      "width": 390,
+      "height": 210,
+      "text": "限定：大多数群体\n\nscope\n原文：B1C2-P005\n\n编辑判断，可修订；非作者动机诊断"
+    },
+    {
+      "id": "N06-UNC",
+      "type": "text",
+      "x": 860,
+      "y": 260,
+      "width": 390,
+      "height": 210,
+      "text": "几乎完全无意识\n\nclaim\n原文：B1C2-P006\n\n编辑判断，可修订；非作者动机诊断"
+    },
+    {
+      "id": "N06-NEURAL",
+      "type": "text",
+      "x": 0,
+      "y": 520,
+      "width": 390,
+      "height": 210,
+      "text": "脊髓>大脑：行为到器官桥未证\n\nmechanism_gap\n原文：B1C2-P006\n\n编辑判断，可修订；非作者动机诊断"
+    },
+    {
+      "id": "N06-ALL",
+      "type": "text",
+      "x": 430,
+      "y": 520,
+      "width": 390,
+      "height": 210,
+      "text": "所有刺激/无反射控制能力\n\nstrong_quantifier\n原文：B1C2-P006\n\n编辑判断，可修订；非作者动机诊断"
+    },
+    {
+      "id": "N06-ISO",
+      "type": "text",
+      "x": 860,
+      "y": 520,
+      "width": 390,
+      "height": 210,
+      "text": "孤立者不屈从：对照理想化\n\ncomparison_gap\n原文：B1C2-P006\n\n编辑判断，可修订；非作者动机诊断"
+    },
+    {
+      "id": "N06-DUAL",
+      "type": "text",
+      "x": 0,
+      "y": 780,
+      "width": 390,
+      "height": 210,
+      "text": "慷慨或残酷、英雄或怯懦\n\nqualification\n原文：B1C2-P007\n\n编辑判断，可修订；非作者动机诊断"
+    },
+    {
+      "id": "N06-SELF",
+      "type": "text",
+      "x": 430,
+      "y": 780,
+      "width": 390,
+      "height": 210,
+      "text": "总压倒自利/自保\n\nstrong_quantifier\n原文：B1C2-P007\n\n编辑判断，可修订；非作者动机诊断"
+    },
+    {
+      "id": "N06-TEST",
+      "type": "text",
+      "x": 860,
+      "y": 780,
+      "width": 390,
+      "height": 210,
+      "text": "预定条件下拒绝/协商/纠错可限制强断言\n\ncountercondition\n原文：B1C2-P005,B1C2-P006,B1C2-P007\n\n编辑判断，可修订；非作者动机诊断"
+    }
+  ],
+  "edges": [
+    {
+      "id": "N06-E01",
+      "fromNode": "N06-OPEN",
+      "toNode": "N06-SIM",
+      "label": "N06-E01 / 引入"
+    },
+    {
+      "id": "N06-E02",
+      "fromNode": "N06-SIM",
+      "toNode": "N06-RANK",
+      "label": "N06-E02 / 并置，不等于证明"
+    },
+    {
+      "id": "N06-E03",
+      "fromNode": "N06-RANK",
+      "toNode": "N06-DEFER",
+      "label": "N06-E03 / 所需举证被推迟"
+    },
+    {
+      "id": "N06-E04",
+      "fromNode": "N06-MOST",
+      "toNode": "N06-ALL",
+      "label": "N06-E04 / 范围张力，非自动形式矛盾"
+    },
+    {
+      "id": "N06-E05",
+      "fromNode": "N06-UNC",
+      "toNode": "N06-NEURAL",
+      "label": "N06-E05 / 缺少定位桥"
+    },
+    {
+      "id": "N06-E06",
+      "fromNode": "N06-NEURAL",
+      "toNode": "N06-RANK",
+      "label": "N06-E06 / 再作原始性类比"
+    },
+    {
+      "id": "N06-E07",
+      "fromNode": "N06-NEURAL",
+      "toNode": "N06-ALL",
+      "label": "N06-E07 / 结构到能力跃迁"
+    },
+    {
+      "id": "N06-E08",
+      "fromNode": "N06-ISO",
+      "toNode": "N06-ALL",
+      "label": "N06-E08 / 个体/群体二分"
+    },
+    {
+      "id": "N06-E09",
+      "fromNode": "N06-DUAL",
+      "toNode": "N06-ALL",
+      "label": "N06-E09 / 道德方向不等于反思机制"
+    },
+    {
+      "id": "N06-E10",
+      "fromNode": "N06-DUAL",
+      "toNode": "N06-SELF",
+      "label": "N06-E10 / 让步后强结论"
+    },
+    {
+      "id": "N06-E11",
+      "fromNode": "N06-TEST",
+      "toNode": "N06-ALL",
+      "label": "N06-E11 / 可限制全称，尚未实施实验"
+    },
+    {
+      "id": "N06-E12",
+      "fromNode": "N06-TEST",
+      "toNode": "N06-SELF",
+      "label": "N06-E12 / 可限制总是，非全部反驳"
+    }
+  ]
+}

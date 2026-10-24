@@ -377,6 +377,15 @@
       "width": 540,
       "height": 270,
       "text": "普选保留：连续18句\n\nB3C4-P024, B3C4-P025, B3C4-P026\n\n实用保留/制衡不等于认知优越；连续句与邻文见N04-institution-units.json。"
+    },
+    {
+      "id": "D-N06-HIERARCHY",
+      "type": "text",
+      "x": 0,
+      "y": 6000,
+      "width": 520,
+      "height": 240,
+      "text": "N06连续14句，深化LB-11\n保大多数/双向结果，区分等级预设、举证豁免、器官机制跳跃与反例。\n详图：N06-argument-controls.canvas\n原句：B1C2-P003–P007"
     }
   ],
   "edges": [
@@ -1171,6 +1180,18 @@
       "toSide": "left",
       "toEnd": "arrow",
       "label": "continuous-close-reading"
+    },
+    {
+      "id": "E-N06-LB11",
+      "fromNode": "D-N06-HIERARCHY",
+      "toNode": "LB-11",
+      "label": "深化句级精度"
+    },
+    {
+      "id": "E-N06-LB10",
+      "fromNode": "D-N06-HIERARCHY",
+      "toNode": "LB-10",
+      "label": "保留正负双向"
     }
   ]
 }

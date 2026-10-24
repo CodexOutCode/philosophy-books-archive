@@ -15,3 +15,6 @@
 - [长期Todo/验收口径](books/le-bon-1895/00-control/TODO.md) / [交接](books/le-bon-1895/00-control/HANDOFF.md)
 
 观点覆盖与句级精度分开记录。首轮固定30项不等于全书每一句已完成注释，长期来源与接受史缺口也不因首轮验收自动消失。后续其他书使用独立层级，不混用原文、版本和证据。
+
+## N06连续论证细读
+[阶段回顾](books/le-bon-1895/03-comparisons/N06-ARGUMENT-REVIEW.md)｜[14句正文](books/le-bon-1895/02-annotations/sentence-samples/N06-hierarchy-reading.md)｜[16页句册](books/le-bon-1895/04-visuals/N06-hierarchy-reading.pdf)｜[论证关系图](books/le-bon-1895/04-visuals/N06-argument-controls.svg)｜[可编辑数据](books/le-bon-1895/04-visuals/N06-argument-controls.json)。总47精选完整句，非全书逐句覆盖。
