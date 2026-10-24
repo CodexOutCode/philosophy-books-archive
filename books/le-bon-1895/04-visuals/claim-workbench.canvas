@@ -557,6 +557,15 @@
       "width": 500,
       "height": 200,
       "text": "N25：整体/心灵/类比7句\n287精选26组，关联LB07既有判断\n02-annotations/sentence-samples/N25-collective-analogy-reading.md"
+    },
+    {
+      "id": "D-N26-UNCONSCIOUS",
+      "type": "text",
+      "x": 0,
+      "y": 11600,
+      "width": 500,
+      "height": 200,
+      "text": "N26：无意识/遗传/共同品质14句\n301精选27组，关联LB08及N02旧分析\n02-annotations/sentence-samples/N26-unconscious-heredity-reading.md"
     }
   ],
   "edges": [
@@ -1477,6 +1486,12 @@
       "fromNode": "D-N25-COLLECTIVE",
       "toNode": "LB-07",
       "label": "观察/原因与类比边界"
+    },
+    {
+      "id": "E-N26-LB08",
+      "fromNode": "D-N26-UNCONSCIOUS",
+      "toNode": "LB-08",
+      "label": "历史机制/认识层次与比较边界"
     }
   ]
 }

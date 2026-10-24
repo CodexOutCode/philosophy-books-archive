@@ -1,7 +1,7 @@
 # 可视化入口与历史快照
 
-## 当前入口（N25）
-当前完整可编辑关系以argument-network-complete.json（62节点/109边）及claim-workbench.canvas为准，30观点节点与当前annotations.json一致；旧LB14/LB29修订由N19前后记录追溯。N25-collective-analogy-reading.pdf为本轮9页读本，N25-argument-controls.svg为本轮实际渲染图；N19-parliament-limits-reading.pdf作为N19历史阶段原注25与LB29修订页入口保留。
+## 当前入口（N26）
+当前完整可编辑关系以argument-network-complete.json（63节点/110边）及claim-workbench.canvas为准，30观点节点与当前annotations.json一致；旧LB14/LB29修订由N19前后记录追溯。N26-unconscious-heredity-reading.pdf为本轮16页读本，N26-argument-controls.svg为本轮实际渲染图；N19-parliament-limits-reading.pdf作为N19历史阶段原注25与LB29修订页入口保留。
 
 下方阶段计数是历史交付，不是当前总数；旧annotated-reader-30.pdf、map-1/2/3.svg和evidence-map.svg保留对应阶段的静态快照，不宣称已经包含所有后续细句/观点修订。当前主文字见../02-annotations/annotations.json和../READING-ROUTE.md，各Nxx图须与同名JSON配读。Canvas仍仅结构核验，未声称第三方应用导入实测。
 
@@ -53,3 +53,6 @@ sentence-close-reading.pdf 为3组11完整句的12页读本，每句原文与六
 
 ## N25 / 整体与类比
 [图](N25-argument-controls.svg)、[JSON](N25-argument-controls.json)、[Canvas](N25-argument-controls.canvas)、[9页读本](N25-collective-analogy-reading.pdf)。10节点11边模块，主图62/109；箭头是可修订论证关系，不是新实验证据；应用内导入未实测。
+
+## N26 / 原因链与收敛覆盖
+[论证图](N26-argument-controls.svg)、[JSON](N26-argument-controls.json)、[Canvas](N26-argument-controls.canvas)、[16页读本](N26-unconscious-heredity-reading.pdf)。模块10/11，主图63/110。另有[覆盖图](enhancement-coverage.svg)及[可编辑数据](../03-comparisons/ENHANCEMENT-COVERAGE.json)：固定N25已验收快照，颜色是直接主句册有无，不是质量分或现代证实率；N26是独立待验增量。应用内导入仍未实测。

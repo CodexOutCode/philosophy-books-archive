@@ -1,0 +1,244 @@
+{
+  "title": "N26 无意识、遗传与共同品质原因链",
+  "not_causal_estimates": true,
+  "nodes": [
+    {
+      "id": "N26-BACKGROUND",
+      "label": "一般无意识重要不独证群体差异",
+      "kind": "scope",
+      "anchors": [
+        "B1C1-P016"
+      ],
+      "source_id": "S01",
+      "status": "historical_text_analysis_not_modern_mechanism_validation",
+      "revision_trigger": "若另有明确的群体/孤立对照及差异机制证据，调整仅一般背景的判断。"
+    },
+    {
+      "id": "N26-RATIO",
+      "label": "少量意识不等小因果作用",
+      "kind": "measurement",
+      "anchors": [
+        "B1C1-P016"
+      ],
+      "source_id": "S01",
+      "status": "historical_text_analysis_not_modern_mechanism_validation",
+      "revision_trigger": "若原文或独立测量区分活动占比与因果贡献，重核比例推论的缺口。"
+    },
+    {
+      "id": "N26-INTROSPECTION",
+      "label": "自知有限不独证遗传来源",
+      "kind": "evidence_boundary",
+      "anchors": [
+        "B1C1-P016"
+      ],
+      "source_id": "S01",
+      "status": "historical_text_analysis_not_modern_mechanism_validation",
+      "revision_trigger": "若有独立来源识别而非仅自省局限，重核遗传来源判断。"
+    },
+    {
+      "id": "N26-HEREDITY",
+      "label": "历史遗传不等现代同名机制",
+      "kind": "concept_boundary",
+      "anchors": [
+        "B1C1-P016"
+      ],
+      "source_id": "S01",
+      "status": "historical_text_analysis_not_modern_mechanism_validation",
+      "revision_trigger": "若历史原文更清楚界定遗传的传递过程，按其本义修订概念边界。"
+    },
+    {
+      "id": "N26-HIDDEN",
+      "label": "未承认与本人不知不同",
+      "kind": "epistemic_states",
+      "anchors": [
+        "B1C1-P016"
+      ],
+      "source_id": "S01",
+      "status": "historical_text_analysis_not_modern_mechanism_validation",
+      "revision_trigger": "若原文明确表明不承认的意愿或区分已知未说/未知，修订认识状态归属。"
+    },
+    {
+      "id": "N26-DIFFERENCE",
+      "label": "同源可解释异同但须独立标准",
+      "kind": "explanatory_test",
+      "anchors": [
+        "B1C1-P017"
+      ],
+      "source_id": "S01",
+      "status": "historical_text_analysis_not_modern_mechanism_validation",
+      "revision_trigger": "若共同/例外遗传有预先独立分类标准，调整事后解释风险。"
+    },
+    {
+      "id": "N26-COMPARISON",
+      "label": "智力/情感/性格尺度分开",
+      "kind": "comparison",
+      "anchors": [
+        "B1C1-P017"
+      ],
+      "source_id": "S01",
+      "status": "historical_text_analysis_not_modern_mechanism_validation",
+      "revision_trigger": "若给出同一尺度与实际比较样本，调整跨维度跳跃的判断。"
+    },
+    {
+      "id": "N26-COMMON",
+      "label": "共有不等只能利用共有品质",
+      "kind": "mechanism",
+      "anchors": [
+        "B1C1-P018"
+      ],
+      "source_id": "S01",
+      "status": "historical_text_analysis_not_modern_mechanism_validation",
+      "revision_trigger": "若证据显示群体条件使独有信息无法使用，重核共有不排互补的适用范围。"
+    },
+    {
+      "id": "N26-ERASURE",
+      "label": "能力消退到个体性消退需桥",
+      "kind": "inference",
+      "anchors": [
+        "B1C1-P018"
+      ],
+      "source_id": "S01",
+      "status": "historical_text_analysis_not_modern_mechanism_validation",
+      "revision_trigger": "若原文界定个体性并证明其随能力消退的依赖，调整该推论缺桥判断。"
+    },
+    {
+      "id": "N26-LIMIT",
+      "label": "无意识主导不等有意识活动全无",
+      "kind": "qualification",
+      "anchors": [
+        "B1C1-P018"
+      ],
+      "source_id": "S01",
+      "status": "historical_text_analysis_not_modern_mechanism_validation",
+      "revision_trigger": "若原文另有限定有意识活动是否仍在及何种主导程度，修订强弱命题划分。"
+    }
+  ],
+  "edges": [
+    {
+      "id": "N26-E01",
+      "source": "N26-BACKGROUND",
+      "target": "N26-RATIO",
+      "relation": "存在与比例不是差异原因",
+      "anchors": [
+        "B1C1-P016"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "若该边所连两个命题的原文范围、独立证据或桥接条件改变，重新核对是否仍能作此关系；不因节点共现直接认定因果。"
+    },
+    {
+      "id": "N26-E02",
+      "source": "N26-RATIO",
+      "target": "N26-INTROSPECTION",
+      "relation": "自知不足不测总体比例",
+      "anchors": [
+        "B1C1-P016"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "若该边所连两个命题的原文范围、独立证据或桥接条件改变，重新核对是否仍能作此关系；不因节点共现直接认定因果。"
+    },
+    {
+      "id": "N26-E03",
+      "source": "N26-INTROSPECTION",
+      "target": "N26-HEREDITY",
+      "relation": "认识局限不决定来源",
+      "anchors": [
+        "B1C1-P016"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "若该边所连两个命题的原文范围、独立证据或桥接条件改变，重新核对是否仍能作此关系；不因节点共现直接认定因果。"
+    },
+    {
+      "id": "N26-E04",
+      "source": "N26-HEREDITY",
+      "target": "N26-HIDDEN",
+      "relation": "遗传与动机可知性不同",
+      "anchors": [
+        "B1C1-P016"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "若该边所连两个命题的原文范围、独立证据或桥接条件改变，重新核对是否仍能作此关系；不因节点共现直接认定因果。"
+    },
+    {
+      "id": "N26-E05",
+      "source": "N26-HEREDITY",
+      "target": "N26-DIFFERENCE",
+      "relation": "共同/例外不能仅由结果倒推",
+      "anchors": [
+        "B1C1-P016",
+        "B1C1-P017"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "若该边所连两个命题的原文范围、独立证据或桥接条件改变，重新核对是否仍能作此关系；不因节点共现直接认定因果。"
+    },
+    {
+      "id": "N26-E06",
+      "source": "N26-HIDDEN",
+      "target": "N26-DIFFERENCE",
+      "relation": "潜在层次不是异同指标",
+      "anchors": [
+        "B1C1-P016",
+        "B1C1-P017"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "若该边所连两个命题的原文范围、独立证据或桥接条件改变，重新核对是否仍能作此关系；不因节点共现直接认定因果。"
+    },
+    {
+      "id": "N26-E07",
+      "source": "N26-DIFFERENCE",
+      "target": "N26-COMPARISON",
+      "relation": "比较维度不能互换",
+      "anchors": [
+        "B1C1-P017"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "若该边所连两个命题的原文范围、独立证据或桥接条件改变，重新核对是否仍能作此关系；不因节点共现直接认定因果。"
+    },
+    {
+      "id": "N26-E08",
+      "source": "N26-COMPARISON",
+      "target": "N26-COMMON",
+      "relation": "某维度相似不排互补",
+      "anchors": [
+        "B1C1-P017",
+        "B1C1-P018"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "若该边所连两个命题的原文范围、独立证据或桥接条件改变，重新核对是否仍能作此关系；不因节点共现直接认定因果。"
+    },
+    {
+      "id": "N26-E09",
+      "source": "N26-COMMON",
+      "target": "N26-ERASURE",
+      "relation": "共同化不独证能力消失",
+      "anchors": [
+        "B1C1-P018"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "若该边所连两个命题的原文范围、独立证据或桥接条件改变，重新核对是否仍能作此关系；不因节点共现直接认定因果。"
+    },
+    {
+      "id": "N26-E10",
+      "source": "N26-ERASURE",
+      "target": "N26-LIMIT",
+      "relation": "消退强句与主导弱句须同读",
+      "anchors": [
+        "B1C1-P018"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "若该边所连两个命题的原文范围、独立证据或桥接条件改变，重新核对是否仍能作此关系；不因节点共现直接认定因果。"
+    },
+    {
+      "id": "N26-E11",
+      "source": "N26-LIMIT",
+      "target": "N26-BACKGROUND",
+      "relation": "P020另承认平均不足解释新性状",
+      "anchors": [
+        "B1C1-P018",
+        "B1C1-P016",
+        "B1C1-P020"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "若该边所连两个命题的原文范围、独立证据或桥接条件改变，重新核对是否仍能作此关系；不因节点共现直接认定因果。"
+    }
+  ]
+}
