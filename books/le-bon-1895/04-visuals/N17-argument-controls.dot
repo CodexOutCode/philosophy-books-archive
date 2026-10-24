@@ -1,0 +1,23 @@
+digraph G { graph [rankdir=TB,bgcolor="white"];node [shape=box,style="rounded,filled",fillcolor="#eaf4f4",fontname="Noto Sans CJK SC"];edge [fontname="Noto Sans CJK SC",fontsize=10];
+"N17-ONLY" [label="只能图像思考→只受图像影响\nB1C3-P022"];
+"N17-OUTCOMES" [label="恐惧/吸引/行动不是同一结果\nB1C3-P022"];
+"N17-THEATRE" [label="混合媒介不能隔离唯一图像机制\nB1C3-P023"];
+"N17-BREAD" [label="格言式历史背景不是需求普查\nB1C3-P023"];
+"N17-STRONGEST" [label="跨类别最强需要比较尺度\nB1C3-P023"];
+"N17-KNOW" [label="明知虚构可以与真实情绪共存\nB1C3-P023"];
+"N17-ACT" [label="有时趋于行动不等必然已行动\nB1C3-P023"];
+"N17-STORY" [label="故事多次讲述≠独立事件样本\nB1C3-P023"];
+"N17-INDEX" [label="我认为是迹象：竞争解释仍开放\nB1C3-P023"];
+"N17-DIFFER" [label="作用近似不直接证明信念混同\nB1C3-P023"];
+"N17-ONLY" -> "N17-OUTCOMES" [label="N17-E01"];
+"N17-OUTCOMES" -> "N17-THEATRE" [label="N17-E02"];
+"N17-THEATRE" -> "N17-BREAD" [label="N17-E03"];
+"N17-BREAD" -> "N17-STRONGEST" [label="N17-E04"];
+"N17-STRONGEST" -> "N17-KNOW" [label="N17-E05"];
+"N17-KNOW" -> "N17-ACT" [label="N17-E06"];
+"N17-ACT" -> "N17-STORY" [label="N17-E07"];
+"N17-STORY" -> "N17-INDEX" [label="N17-E08"];
+"N17-INDEX" -> "N17-DIFFER" [label="N17-E09"];
+"N17-DIFFER" -> "N17-KNOW" [label="N17-E10"];
+"N17-DIFFER" -> "N17-ONLY" [label="N17-E11"];
+}

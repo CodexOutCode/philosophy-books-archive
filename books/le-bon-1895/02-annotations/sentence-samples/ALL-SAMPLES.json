@@ -1,7 +1,7 @@
 {
   "scope": "Selected complete-sentence close readings, not full-book sentence coverage",
-  "dossier_count": 16,
-  "complete_sentence_count": 190,
+  "dossier_count": 17,
+  "complete_sentence_count": 202,
   "full_book_sentence_coverage": false,
   "sets": [
     {
@@ -108,6 +108,14 @@
       "dossiers": 1,
       "complete_sentences": 10,
       "sha256": "95873d5e5044b21d60e3b1c81271cfbaf56e9778e8aeaff8e8a9677304a01955"
+    },
+    {
+      "stage": "N17",
+      "path": "N17-theatre-recognition-units.json",
+      "reader": "../../04-visuals/N17-theatre-recognition-reading.pdf",
+      "dossiers": 1,
+      "complete_sentences": 12,
+      "sha256": "72cd7436563160d650409869e7ac3ef7f981bf366bbe31c018fe17d10aab54e5"
     }
   ]
 }

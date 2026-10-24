@@ -733,6 +733,18 @@
       "path": "../02-annotations/sentence-samples/N16-religious-form-reading.md",
       "status": "selected_text_analysis_not_religious_group_diagnosis",
       "revision_trigger": "区分扩展定义、经验必要性与同源解释，保留条件"
+    },
+    {
+      "id": "D-N17-THEATRE",
+      "kind": "sentence_dossier",
+      "label": "图像排他性与剧场识别：12句",
+      "anchors": [
+        "B1C3-P022",
+        "B1C3-P023"
+      ],
+      "path": "../02-annotations/sentence-samples/N17-theatre-recognition-reading.md",
+      "status": "selected_text_analysis_not_empirical_finding",
+      "revision_trigger": "信念、情绪、行动与时间条件分开，未核故事不当实验"
     }
   ],
   "edges": [
@@ -1486,6 +1498,13 @@
       "target": "LB-15",
       "type": "sentence_precision",
       "revision_trigger": "旧LB15已有概括，增加精度不新增观点"
+    },
+    {
+      "id": "E-N17-LB14",
+      "source": "D-N17-THEATRE",
+      "target": "LB-14",
+      "type": "sentence_precision",
+      "revision_trigger": "旧LB14已有概括，增加精度不新增观点"
     }
   ]
 }

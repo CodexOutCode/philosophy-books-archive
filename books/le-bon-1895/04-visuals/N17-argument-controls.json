@@ -1,0 +1,241 @@
+{
+  "title": "N17 图像、识别与情绪行动",
+  "not_causal_estimates": true,
+  "nodes": [
+    {
+      "id": "N17-ONLY",
+      "label": "只能图像思考→只受图像影响",
+      "kind": "exclusion",
+      "anchors": [
+        "B1C3-P022"
+      ],
+      "source_id": "S01",
+      "status": "editorial_analysis_not_empirical_diagnosis",
+      "revision_trigger": "按图像词义、时段和信念/情绪/行动层级修订；未核故事不升格实验"
+    },
+    {
+      "id": "N17-OUTCOMES",
+      "label": "恐惧/吸引/行动不是同一结果",
+      "kind": "outcome_layers",
+      "anchors": [
+        "B1C3-P022"
+      ],
+      "source_id": "S01",
+      "status": "editorial_analysis_not_empirical_diagnosis",
+      "revision_trigger": "按图像词义、时段和信念/情绪/行动层级修订；未核故事不升格实验"
+    },
+    {
+      "id": "N17-THEATRE",
+      "label": "混合媒介不能隔离唯一图像机制",
+      "kind": "causal_control",
+      "anchors": [
+        "B1C3-P023"
+      ],
+      "source_id": "S01",
+      "status": "editorial_analysis_not_empirical_diagnosis",
+      "revision_trigger": "按图像词义、时段和信念/情绪/行动层级修订；未核故事不升格实验"
+    },
+    {
+      "id": "N17-BREAD",
+      "label": "格言式历史背景不是需求普查",
+      "kind": "evidence_level",
+      "anchors": [
+        "B1C3-P023"
+      ],
+      "source_id": "S01",
+      "status": "editorial_analysis_not_empirical_diagnosis",
+      "revision_trigger": "按图像词义、时段和信念/情绪/行动层级修订；未核故事不升格实验"
+    },
+    {
+      "id": "N17-STRONGEST",
+      "label": "跨类别最强需要比较尺度",
+      "kind": "comparison",
+      "anchors": [
+        "B1C3-P023"
+      ],
+      "source_id": "S01",
+      "status": "editorial_analysis_not_empirical_diagnosis",
+      "revision_trigger": "按图像词义、时段和信念/情绪/行动层级修订；未核故事不升格实验"
+    },
+    {
+      "id": "N17-KNOW",
+      "label": "明知虚构可以与真实情绪共存",
+      "kind": "recognition",
+      "anchors": [
+        "B1C3-P023"
+      ],
+      "source_id": "S01",
+      "status": "editorial_analysis_not_empirical_diagnosis",
+      "revision_trigger": "按图像词义、时段和信念/情绪/行动层级修订；未核故事不升格实验"
+    },
+    {
+      "id": "N17-ACT",
+      "label": "有时趋于行动不等必然已行动",
+      "kind": "qualification",
+      "anchors": [
+        "B1C3-P023"
+      ],
+      "source_id": "S01",
+      "status": "editorial_analysis_not_empirical_diagnosis",
+      "revision_trigger": "按图像词义、时段和信念/情绪/行动层级修订；未核故事不升格实验"
+    },
+    {
+      "id": "N17-STORY",
+      "label": "故事多次讲述≠独立事件样本",
+      "kind": "source_status",
+      "anchors": [
+        "B1C3-P023"
+      ],
+      "source_id": "S01",
+      "status": "editorial_analysis_not_empirical_diagnosis",
+      "revision_trigger": "按图像词义、时段和信念/情绪/行动层级修订；未核故事不升格实验"
+    },
+    {
+      "id": "N17-INDEX",
+      "label": "我认为是迹象：竞争解释仍开放",
+      "kind": "inference",
+      "anchors": [
+        "B1C3-P023"
+      ],
+      "source_id": "S01",
+      "status": "editorial_analysis_not_empirical_diagnosis",
+      "revision_trigger": "按图像词义、时段和信念/情绪/行动层级修订；未核故事不升格实验"
+    },
+    {
+      "id": "N17-DIFFER",
+      "label": "作用近似不直接证明信念混同",
+      "kind": "bridge_gap",
+      "anchors": [
+        "B1C3-P023"
+      ],
+      "source_id": "S01",
+      "status": "editorial_analysis_not_empirical_diagnosis",
+      "revision_trigger": "按图像词义、时段和信念/情绪/行动层级修订；未核故事不升格实验"
+    }
+  ],
+  "edges": [
+    {
+      "id": "N17-E01",
+      "source": "N17-ONLY",
+      "target": "N17-OUTCOMES",
+      "relation": "能力前提与作用结果分层",
+      "anchors": [
+        "B1C3-P022"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "编辑箭头非实验因果；按原句限定与故事证据等级修订"
+    },
+    {
+      "id": "N17-E02",
+      "source": "N17-OUTCOMES",
+      "target": "N17-THEATRE",
+      "relation": "剧场混合输入不能识别排他性",
+      "anchors": [
+        "B1C3-P022",
+        "B1C3-P023"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "编辑箭头非实验因果；按原句限定与故事证据等级修订"
+    },
+    {
+      "id": "N17-E03",
+      "source": "N17-THEATRE",
+      "target": "N17-BREAD",
+      "relation": "历史背景非机制测量",
+      "anchors": [
+        "B1C3-P023"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "编辑箭头非实验因果；按原句限定与故事证据等级修订"
+    },
+    {
+      "id": "N17-E04",
+      "source": "N17-BREAD",
+      "target": "N17-STRONGEST",
+      "relation": "跨时代熟语不证明跨类别最强",
+      "anchors": [
+        "B1C3-P023"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "编辑箭头非实验因果；按原句限定与故事证据等级修订"
+    },
+    {
+      "id": "N17-E05",
+      "source": "N17-STRONGEST",
+      "target": "N17-KNOW",
+      "relation": "共同感动不等真假误认",
+      "anchors": [
+        "B1C3-P023"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "编辑箭头非实验因果；按原句限定与故事证据等级修订"
+    },
+    {
+      "id": "N17-E06",
+      "source": "N17-KNOW",
+      "target": "N17-ACT",
+      "relation": "识别与行为可能随条件变化",
+      "anchors": [
+        "B1C3-P023"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "编辑箭头非实验因果；按原句限定与故事证据等级修订"
+    },
+    {
+      "id": "N17-E07",
+      "source": "N17-ACT",
+      "target": "N17-STORY",
+      "relation": "有时倾向与转述事件分层",
+      "anchors": [
+        "B1C3-P023"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "编辑箭头非实验因果；按原句限定与故事证据等级修订"
+    },
+    {
+      "id": "N17-E08",
+      "source": "N17-STORY",
+      "target": "N17-INDEX",
+      "relation": "重复传述不提高独立证明力",
+      "anchors": [
+        "B1C3-P023"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "编辑箭头非实验因果；按原句限定与故事证据等级修订"
+    },
+    {
+      "id": "N17-E09",
+      "source": "N17-INDEX",
+      "target": "N17-DIFFER",
+      "relation": "机制解释需区分备选",
+      "anchors": [
+        "B1C3-P023"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "编辑箭头非实验因果；按原句限定与故事证据等级修订"
+    },
+    {
+      "id": "N17-E10",
+      "source": "N17-DIFFER",
+      "target": "N17-KNOW",
+      "relation": "相同反应可能保留信念区分",
+      "anchors": [
+        "B1C3-P023"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "编辑箭头非实验因果；按原句限定与故事证据等级修订"
+    },
+    {
+      "id": "N17-E11",
+      "source": "N17-DIFFER",
+      "target": "N17-ONLY",
+      "relation": "行为表现不能直接判能力上限",
+      "anchors": [
+        "B1C3-P023",
+        "B1C3-P022"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "编辑箭头非实验因果；按原句限定与故事证据等级修订"
+    }
+  ]
+}
