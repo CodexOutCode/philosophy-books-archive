@@ -34,7 +34,7 @@
       "y": 900,
       "width": 560,
       "height": 250,
-      "text": "LB-04 群体只会破坏，与群体创造语言是否矛盾\n\n未经区分的全称命题与书内材料紧张；可通过缩窄范围修复而非自动成立。\n\n原典：INTRO-P014, INTRO-P017, PREF-P010\n\n详情：books/le-bon-1895/02-annotations/annotations.json"
+      "text": "LB-04 群体只会破坏，与群体创造语言是否矛盾\n\n书末已有明确对象与时间分层线索，原疑点应部分收窄；导论破坏与序言文化创造的适用范围仍未完全澄清。\n\n原典：INTRO-P014, INTRO-P017, PREF-P010, B3C5-P065, B3C5-P067\n\n详情：books/le-bon-1895/02-annotations/annotations.json"
     },
     {
       "id": "LB-05",
@@ -602,6 +602,15 @@
       "width": 500,
       "height": 200,
       "text": "N30：财政互惠/行政自由30句\n397精选31组，关联LB30旧分析\n02-annotations/sentence-samples/N30-fiscal-administration-reading.md"
+    },
+    {
+      "id": "D-N31-CYCLE",
+      "type": "text",
+      "x": 0,
+      "y": 13350,
+      "width": 500,
+      "height": 200,
+      "text": "N31：文明周期/群体命名37单位\n434精选32组，LB04已实质回修\n02-annotations/sentence-samples/N31-civilisation-cycle-reading.md"
     }
   ],
   "edges": [
@@ -1552,6 +1561,18 @@
       "fromNode": "D-N30-FISCAL",
       "toNode": "LB-30",
       "label": "成本/受益/法律/能力各层桥接"
+    },
+    {
+      "id": "E-N31-LB30",
+      "fromNode": "D-N31-CYCLE",
+      "toNode": "LB-30",
+      "label": "阶段/机制/必然律边界"
+    },
+    {
+      "id": "E-N31-LB04",
+      "fromNode": "D-N31-CYCLE",
+      "toNode": "LB-04",
+      "label": "明确分层已促部分修订，非彻底自洽"
     }
   ]
 }

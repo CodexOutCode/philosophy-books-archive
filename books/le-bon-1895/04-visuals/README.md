@@ -1,7 +1,7 @@
 # 可视化入口与历史快照
 
-## 当前入口（N30）
-当前完整可编辑关系以argument-network-complete.json（67节点/114边）及claim-workbench.canvas为准，30观点节点与当前annotations.json一致；旧LB14/LB29修订由N19前后记录追溯。N30-fiscal-administration-reading.pdf为本轮32页读本，N30-argument-controls.svg为本轮实际渲染图；N19-parliament-limits-reading.pdf作为N19历史阶段原注25与LB29修订页入口保留。
+## 当前入口（N31）
+当前完整可编辑关系以argument-network-complete.json（68节点/116边）及claim-workbench.canvas为准，30观点节点与当前annotations.json一致；旧LB14/LB29修订由N19前后记录追溯。N31-civilisation-cycle-reading.pdf为本轮39页读本，N31-argument-controls.svg为本轮实际渲染图；N19-parliament-limits-reading.pdf作为N19历史阶段原注25与LB29修订页入口保留。
 
 下方阶段计数是历史交付，不是当前总数；旧annotated-reader-30.pdf、map-1/2/3.svg和evidence-map.svg保留对应阶段的静态快照，不宣称已经包含所有后续细句/观点修订。当前主文字见../02-annotations/annotations.json和../READING-ROUTE.md，各Nxx图须与同名JSON配读。Canvas仍仅结构核验，未声称第三方应用导入实测。
 
@@ -68,3 +68,6 @@ sentence-close-reading.pdf 为3组11完整句的12页读本，每句原文与六
 
 ## N30 / 财政互惠与行政自由
 [图](N30-argument-controls.svg)、[JSON](N30-argument-controls.json)、[Canvas](N30-argument-controls.canvas)、[32页读本](N30-fiscal-administration-reading.pdf)。模块10/11，主图67/114；完整关系及证据触发看JSON，第三方应用导入未验收，旧覆盖快照不改。
+
+## N31 / 周期与命名
+[图](N31-argument-controls.svg)、[JSON](N31-argument-controls.json)、[Canvas](N31-argument-controls.canvas)、[39页读本](N31-civilisation-cycle-reading.pdf)。模块10/11，主图68/116；新增连LB30及LB04，旧LB04锚/结论同步实质修订，不能称纯追加。应用内导入仍未验收。

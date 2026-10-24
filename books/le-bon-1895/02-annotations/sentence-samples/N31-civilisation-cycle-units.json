@@ -1,0 +1,903 @@
+{
+  "schema_version": "1.0",
+  "title_zh": "文明循环、理想与群体命名边界",
+  "source": {
+    "id": "S01",
+    "url": "https://www.gutenberg.org/files/24007/24007-h/24007-h.htm",
+    "kind": "公版法文电子转录；历史文明及群体命名的论证批注，非史实全验证"
+  },
+  "coverage": {
+    "new_complete_sentences": 37,
+    "previous_complete_sentences": 397,
+    "total_selected_complete_sentences": 434,
+    "full_book_coverage": false,
+    "unit_counts": {
+      "complete_sentence": 36,
+      "nominal_statement_ending_period": 1
+    },
+    "legacy_count_field_note": "new_complete_sentences/complete_sentences are legacy keys counting selected original-text units, not all finite-verb clauses."
+  },
+  "dossiers": [
+    {
+      "id": "N31-CIVILISATION-CYCLE",
+      "parent_annotation_id": "LB-30",
+      "related_annotation_ids": [
+        "LB-04",
+        "LB-16",
+        "LB-03",
+        "LB-17"
+      ],
+      "paragraph_anchors": [
+        "B3C5-P060",
+        "B3C5-P061",
+        "B3C5-P062",
+        "B3C5-P063",
+        "B3C5-P064",
+        "B3C5-P065",
+        "B3C5-P066",
+        "B3C5-P067",
+        "B3C5-P068",
+        "B3C5-P069",
+        "B3C5-P070",
+        "B3C5-P071",
+        "B3C5-P072"
+      ],
+      "paragraph_sha256_by_anchor": {
+        "B3C5-P060": "84c27722c64b3350ff88b66ac1f74713b0d5c8715d4c0777f6d4b1d64144c947",
+        "B3C5-P061": "7c5eb41ddf8e37eae0cdf4739c81633482901a81f964b760433ef3259e5480bd",
+        "B3C5-P062": "445f78c242c79cc47f8e272d793af2b67a2ace7993f8d854939321490c780557",
+        "B3C5-P063": "91a21ba7509346bbbbceef0edcda326b698815e3e6aecb4640ccc4f33e722e67",
+        "B3C5-P064": "798301b065d30e5c7dae696a72445e7d90ef04b654fc76ea02ffaf0ff668795b",
+        "B3C5-P065": "3c7bb7342e35b6b7469d2fcd0efea27261608c44c20bdbfcd1fde7f88a6c1293",
+        "B3C5-P066": "7466778df4ccab950e0132a7283c9d056dc504e53228a1740dc7eaa96c52ae81",
+        "B3C5-P067": "7352699bdada9b8d1f548430121bad045d7c29599969ed0a0624b92f3582cfc3",
+        "B3C5-P068": "e5efd99df940e3d6af2559b92ad343cbf325a061c9384d7e9b2e80c652e93f62",
+        "B3C5-P069": "6f9d8fceb5a63b9b83139abf68e382103c4a8eb9bfa3ac396ac636251d2d886d",
+        "B3C5-P070": "f4fa58253eef3a9164254aa9d8d48d32a67ffe24371094fdcaf5a540be233c81",
+        "B3C5-P071": "6302efea43557253e9dac1e8270cadd0c5d207fbc76157eecd4babc74b3bc35c",
+        "B3C5-P072": "eec7ab24bb084d98d37d131108193f41d66e0f728e3470e0f738a5649dff2aaa"
+      },
+      "sentence_count": 37,
+      "sentences": [
+        {
+          "translation_zh": "某些民族的一切自由逐渐受限，尽管外表的放纵使他们误以为仍拥有自由；作者说，这似乎同样是其衰老的结果，而不只是某一种政体的结果。",
+          "referents_zh": "leur回某些民族，licence是放纵/不受拘束的外表，不应不加解释同义化为自由。",
+          "quantifiers_connectives_zh": "certains、semble均限定，tout autant并列解释，不等已排除政体原因。",
+          "inference_and_hidden_bridge_zh": "衰老是否独立定义，决定它是替代原因还是把自由减少重新命名；两因并列不说明各自贡献。",
+          "descriptive_to_normative_zh": "作者把外表自在称幻觉，这是其评价，须与实际行动空间分别核。",
+          "context_and_counterevidence_zh": "N30财政行政链不可在此被改成唯一原因；P060此前完整辅助，本轮新增句级精度不算首次发现。",
+          "modern_testability_zh": "先定年龄/衰老指标且不以限制结果反推，再比较政体和其他条件，不从本句设现代历史定律。",
+          "sentence_id": "B3C5-P060-S01-7df35c9d633f",
+          "paragraph_anchor": "B3C5-P060",
+          "ordinal_in_paragraph": 1,
+          "exact_text_fr": "Cette restriction progressive de toutes les libertés chez certains peuples, malgré une licence extérieure qui leur donne l'illusion de les posséder, semble être une conséquence de leur vieillesse tout autant que celle d'un régime quelconque.",
+          "sha256": "7df35c9d633f1a060c0228faa6a3bfbaece607986ba5077d9e778a26430c714b",
+          "span_codepoints": {
+            "start_inclusive": 0,
+            "end_exclusive": 241
+          },
+          "source_id": "S01",
+          "unit_type": "complete_sentence"
+        },
+        {
+          "translation_zh": "它是衰败阶段的先兆之一，而直到目前，没有任何文明能逃过该阶段。",
+          "referents_zh": "Elle指上述自由限制，un des为征兆之一；文明不是前句每个个体。",
+          "quantifiers_connectives_zh": "jusqu'ici限定已知过去，aucune文明全称；先兆表示时间前后但未必因果。",
+          "inference_and_hidden_bridge_zh": "同一限制若既定义衰败又证明衰败来临，会循环；没有过去例外也不独证未来必然。",
+          "descriptive_to_normative_zh": "衰败标签需要价值与事实尺度，不能把不合作者理想的制度变化都判衰败。",
+          "context_and_counterevidence_zh": "下一段把经常重复推向所有民族必经，须看量词如何升级，不删本句截至目前。",
+          "modern_testability_zh": "允许限制与繁荣共存、理想转换后稳定等候选反例，需独立指标而非用结局改判类别。",
+          "sentence_id": "B3C5-P060-S02-e43ee5126f67",
+          "paragraph_anchor": "B3C5-P060",
+          "ordinal_in_paragraph": 2,
+          "exact_text_fr": "Elle constitue un des symptômes précurseurs de cette phase de décadence à laquelle aucune civilisation n'a pu échapper jusqu'ici.",
+          "sha256": "e43ee5126f67e0db0cc683e9425d9202d347c5a1a6a20c047cdb7c6926deb675",
+          "span_codepoints": {
+            "start_inclusive": 242,
+            "end_exclusive": 371
+          },
+          "source_id": "S01",
+          "unit_type": "complete_sentence"
+        },
+        {
+          "translation_zh": "如果依据过去的教训和四处显露的征兆判断，我们若干现代文明已进入衰败之前的极度衰老阶段。",
+          "referents_zh": "nos为作者所处时代，非本项目当前社会；symptômes未在本句列完整观察标准。",
+          "quantifiers_connectives_zh": "Si条件判断、plusieurs若干，不能翻成所有现代文明都已衰亡。",
+          "inference_and_hidden_bridge_zh": "由被选征兆判阶段，需要鉴别非衰老情形是否也出现同样征兆及样本选择。",
+          "descriptive_to_normative_zh": "时代忧虑是可分析立场，不能把其警告直接当实际末日事实。",
+          "context_and_counterevidence_zh": "前句截至目前与本句若干限定保留；后句才作全民族阶段论。",
+          "modern_testability_zh": "把十九世纪诊断与现代现状隔开，若要核其当时判断需独立历史指标，当前不扩泛历史。",
+          "sentence_id": "B3C5-P061-S01-99002d2e9412",
+          "paragraph_anchor": "B3C5-P061",
+          "ordinal_in_paragraph": 1,
+          "exact_text_fr": "Si l'on en juge par les enseignements du passé et par des symptômes qui éclatent de toutes parts, plusieurs de nos civilisations modernes sont arrivées à cette phase d'extrême vieillesse qui précède la décadence.",
+          "sha256": "99002d2e941237678a5e7f611dc5ec783d1b89a2ea62f647895cedafe018bc1f",
+          "span_codepoints": {
+            "start_inclusive": 0,
+            "end_exclusive": 212
+          },
+          "source_id": "S01",
+          "unit_type": "complete_sentence"
+        },
+        {
+          "translation_zh": "相同的阶段似乎是所有民族的必然命运，因为历史如此经常重演这一过程。",
+          "referents_zh": "cours指阶段进程，fatal是宿命/不可避免，不只是坏结果。",
+          "quantifiers_connectives_zh": "semble仍带不确定，但tous与fatales仍强；si souvent是经常而不是无例外。",
+          "inference_and_hidden_bridge_zh": "经常重复到全体必然存在量词跃迁；保似乎并不能自动填补样本与机制缺口。",
+          "descriptive_to_normative_zh": "不能因作者用了似乎就免除强理论的证据责任，也不能把它删掉说作者毫无保留。",
+          "context_and_counterevidence_zh": "P061两句从若干当时诊断升到所有民族，完整连读比孤引必然更准确。",
+          "modern_testability_zh": "给明确反例条件与阶段界线，允许不同路径，不以任何变化都叫同一循环。",
+          "sentence_id": "B3C5-P061-S02-d8d99a253039",
+          "paragraph_anchor": "B3C5-P061",
+          "ordinal_in_paragraph": 2,
+          "exact_text_fr": "Il semble que des phases identiques soient fatales pour tous les peuples, puisque l'on voit si souvent l'histoire en répéter le cours.",
+          "sha256": "d8d99a253039202f1cf7493e3ab95dd24c4b32b1b3d0574ea604ec1b73796c04",
+          "span_codepoints": {
+            "start_inclusive": 213,
+            "end_exclusive": 347
+          },
+          "source_id": "S01",
+          "unit_type": "complete_sentence"
+        },
+        {
+          "translation_zh": "这些文明总体演进的阶段很容易概略标出，本书将以其概要作结。",
+          "referents_zh": "ces phases回上段所称阶段，sommairement明确是简述，不是完整历史数据。",
+          "quantifiers_connectives_zh": "facile为易概述，不能当容易证明；générale是总体框架而非逐案例方法。",
+          "inference_and_hidden_bridge_zh": "能给有序叙述不等该序列已获验证，简述的省略会影响因果说明。",
+          "descriptive_to_normative_zh": "结尾组织选择可服务论旨，不自动说明作者恶意删证；缺口需具体标出。",
+          "context_and_counterevidence_zh": "下一句只说也许照亮当前群体权力原因，保其自述解释意图。",
+          "modern_testability_zh": "将叙事结构、解释框架与历史检验分开，不按章节结论的流畅度判证据强度。",
+          "sentence_id": "B3C5-P062-S01-32034da354d5",
+          "paragraph_anchor": "B3C5-P062",
+          "ordinal_in_paragraph": 1,
+          "exact_text_fr": "Ces phases d'évolution générale des civilisations, il est facile de les marquer sommairement, et c'est avec leur résumé que se terminera notre ouvrage.",
+          "sha256": "32034da354d5d29a1b09382ba0be0c5cbc9129c7b30ba0d73a8201ce6f207460",
+          "span_codepoints": {
+            "start_inclusive": 0,
+            "end_exclusive": 151
+          },
+          "source_id": "S01",
+          "unit_type": "complete_sentence"
+        },
+        {
+          "translation_zh": "这幅简短图景也许能略微说明当前群体势力的原因。",
+          "referents_zh": "tableau为概略图景，actuelle指作者时代；causes开始承担解释而非纯编年。",
+          "quantifiers_connectives_zh": "peut-être与quelques lueurs均保谦抑，非声称穷尽所有原因。",
+          "inference_and_hidden_bridge_zh": "尽管目的谦抑，后面具体必然句仍须逐一检验，不能用总前言免责或反向强化它。",
+          "descriptive_to_normative_zh": "试图解释不等赞成群体崛起或希望压制，不能由主题推私人意图。",
+          "context_and_counterevidence_zh": "本句是理解后文功能的提示，防止仅按科学定律或纯文学任一端归类。",
+          "modern_testability_zh": "可问框架对未见情况有何区别性预测，否则只在已知结局后增叙事连贯。",
+          "sentence_id": "B3C5-P062-S02-41e34eeab3da",
+          "paragraph_anchor": "B3C5-P062",
+          "ordinal_in_paragraph": 2,
+          "exact_text_fr": "Ce rapide tableau jettera peut-être quelques lueurs sur les causes de la puissance actuelle des foules.",
+          "sha256": "41e34eeab3dadc6777fdabe080fe77386beab5c52f4506c57192ac21f30649bd",
+          "span_codepoints": {
+            "start_inclusive": 152,
+            "end_exclusive": 255
+          },
+          "source_id": "S01",
+          "unit_type": "complete_sentence"
+        },
+        {
+          "translation_zh": "如果大体考察先于我们的各文明，其盛大与衰败是如何生成的，我们会看见什么？",
+          "referents_zh": "notre为作者时代文明；问句为后文历史模型设框，而非已列样本名单。",
+          "quantifiers_connectives_zh": "grandes lignes再次限概略，civilisations qui ont précédé不自动包含仍延续或不同边界的文明。",
+          "inference_and_hidden_bridge_zh": "只看已经被认定为过去文明的案例，可能把结束结果写入样本选择；须界定存续与转型。",
+          "descriptive_to_normative_zh": "可批评回溯选择，不无证断言作者故意造假或排除了具体反例。",
+          "context_and_counterevidence_zh": "后段以一套统一起源回答本问，须区分示意叙事与逐例归纳。",
+          "modern_testability_zh": "预先给文明单位和纳入规则，避免只有衰亡者被算作一个完整文明。",
+          "sentence_id": "B3C5-P063-S01-91a21ba75093",
+          "paragraph_anchor": "B3C5-P063",
+          "ordinal_in_paragraph": 1,
+          "exact_text_fr": "Si nous envisageons dans leurs grandes lignes la genèse de la grandeur et de la décadence des civilisations qui ont précédé la nôtre, que voyons-nous?",
+          "sha256": "91a21ba7509346bbbbceef0edcda326b698815e3e6aecb4640ccc4f33e722e67",
+          "span_codepoints": {
+            "start_inclusive": 0,
+            "end_exclusive": 150
+          },
+          "source_id": "S01",
+          "unit_type": "complete_sentence"
+        },
+        {
+          "translation_zh": "在这些文明的黎明，是由迁徙、入侵与征服的偶然汇成、来源各异的一盘散沙般的人群。",
+          "referents_zh": "这是句号结束的名词性陈述，省略限定动词；poussière为碎散比喻，不是人口测量。",
+          "quantifiers_connectives_zh": "origines variées、hasards限定来源与偶然聚合，不是已给所有文明起源共同资料。",
+          "inference_and_hidden_bridge_zh": "以分散碎片作为起点让后续统一显得必需，但起点共同性本身需要案例支持。",
+          "descriptive_to_normative_zh": "散沙和文明黎明的修辞含组织价值判断，不可用于贬损现实民族。",
+          "context_and_counterevidence_zh": "本单位明确标nominal_statement，不假称含完整主谓；段内其后继续列共同联系和群体特征。",
+          "modern_testability_zh": "检验初始组织、交换与共同规范是否已存在，不能以未成作者理想国家就判毫无联系。",
+          "sentence_id": "B3C5-P064-S01-0ba213718271",
+          "paragraph_anchor": "B3C5-P064",
+          "ordinal_in_paragraph": 1,
+          "exact_text_fr": "À l'aurore de ces civilisations une poussière d'hommes, d'origines variées, réunie par les hasards des migrations, des invasions et des conquêtes.",
+          "sha256": "0ba213718271be462f7e11d948b3ec7ef3d8c07ff2fb20a76fb4df10b6c4967b",
+          "span_codepoints": {
+            "start_inclusive": 0,
+            "end_exclusive": 146
+          },
+          "source_id": "S01",
+          "unit_type": "nominal_statement_ending_period"
+        },
+        {
+          "translation_zh": "这些血缘、语言和信仰各异的人，唯一共同纽带是对一位首领之法的半认可。",
+          "referents_zh": "ces hommes回前句聚合者；sangs是作者历史血统措辞，不现代生物类别背书；页标保留。",
+          "quantifiers_connectives_zh": "ne...que排他，à demi为不充分认可，不等完全无法无天。",
+          "inference_and_hidden_bridge_zh": "差异多不独证只有首领之法能维系，可能存在不同层共同关系，原句未排除。",
+          "descriptive_to_normative_zh": "语言与信仰多样性不本身意味着低等或注定不稳，作者需额外机制。",
+          "context_and_counterevidence_zh": "这处已有首领和法律，不能把起点概述成完全无人组织；随后说毫不稳定是更强判断。",
+          "modern_testability_zh": "分别核共享规则、实际合作和认可程度，别用身份差异直接测心理混乱。",
+          "sentence_id": "B3C5-P064-S02-81bdfa7a26fd",
+          "paragraph_anchor": "B3C5-P064",
+          "ordinal_in_paragraph": 2,
+          "exact_text_fr": "De sangs divers, de langues et de croyances également diverses, ces hommes [p. 189] n'ont de lien commun que la loi à demi reconnue d'un chef.",
+          "sha256": "81bdfa7a26fdd23a5bde5d4fe1e61f37f005fc37426ed3314e20614af932d608",
+          "span_codepoints": {
+            "start_inclusive": 147,
+            "end_exclusive": 289
+          },
+          "source_id": "S01",
+          "unit_type": "complete_sentence"
+        },
+        {
+          "translation_zh": "在这些混杂集合中，可以看到群体心理特征达到最高程度。",
+          "referents_zh": "ces agglomérations为所设早期集合，confuses是评价；不能直接当已按心理指标独立定类。",
+          "quantifiers_connectives_zh": "au plus haut degré为最高强度，不是一般有相似处。",
+          "inference_and_hidden_bridge_zh": "先以不稳命名群体，再从群体解释不稳会循环，需类别外指标和比较。",
+          "descriptive_to_normative_zh": "混合来源与最高群体性不应被默认为事实关联，更不成为民族等级证明。",
+          "context_and_counterevidence_zh": "N10分类/N25集合整体特性已区分；此处是文明叙事中的类别应用，不重造心理群体定义。",
+          "modern_testability_zh": "必须区分混合构成、临时组织和心理方向，防止同名foule掩盖对象变化。",
+          "sentence_id": "B3C5-P064-S03-17a1b91728e1",
+          "paragraph_anchor": "B3C5-P064",
+          "ordinal_in_paragraph": 3,
+          "exact_text_fr": "Dans ces agglomérations confuses se retrouvent au plus haut degré les caractères psychologiques des foules.",
+          "sha256": "17a1b91728e1044cecc0987226ba5b0c498d96ce4860c69d990c1e8bbe12af3d",
+          "span_codepoints": {
+            "start_inclusive": 290,
+            "end_exclusive": 397
+          },
+          "source_id": "S01",
+          "unit_type": "complete_sentence"
+        },
+        {
+          "translation_zh": "它们具有群体暂时的凝聚、英雄行为、弱点、冲动和暴力。",
+          "referents_zh": "Elles指混杂集合，en指群体的特征；清单明确包括英雄行为。",
+          "quantifiers_connectives_zh": "momentanée只直接修凝聚；多项并列不说明同一时刻每项齐备。",
+          "inference_and_hidden_bridge_zh": "清单相似不独证共同因果机制，英雄行为也不能单独证目标正当。",
+          "descriptive_to_normative_zh": "不能把作者改写成只承认犯罪群体；也不因承认英雄就免除其他全称评价。",
+          "context_and_counterevidence_zh": "与INTRO-P017有德/英雄群体相照，保正反双向；下一句仍提出无任何稳定的强断言。",
+          "modern_testability_zh": "逐项给行为和时间判准，允许短期凝聚形成长期组织而非自动归零。",
+          "sentence_id": "B3C5-P064-S04-da69ba57f669",
+          "paragraph_anchor": "B3C5-P064",
+          "ordinal_in_paragraph": 4,
+          "exact_text_fr": "Elles en ont la cohésion momentanée, les héroïsmes, les faiblesses, les impulsions et les violences.",
+          "sha256": "da69ba57f6696c999fdf92bd9e2ee2efb4eb9caaabcf448b3265f399fdd50549",
+          "span_codepoints": {
+            "start_inclusive": 398,
+            "end_exclusive": 498
+          },
+          "source_id": "S01",
+          "unit_type": "complete_sentence"
+        },
+        {
+          "translation_zh": "其中没有任何东西是稳定的。",
+          "referents_zh": "elles仍是这些集合，不是全部历史人类关系；rien为全无。",
+          "quantifiers_connectives_zh": "稳定对象和时间窗未定义，不能软译成较不稳定。",
+          "inference_and_hidden_bridge_zh": "短暂凝聚不独证所有纽带/制度/习惯都不稳定，强零值需更多证据。",
+          "descriptive_to_normative_zh": "稳定不是唯一价值，变化也不必是道德堕落，规范与状态区分。",
+          "context_and_counterevidence_zh": "前句法半认可和英雄行为本身不直接证稳定，也不能被忽略而用一句总括替代细节。",
+          "modern_testability_zh": "任何持续纽带都要求限定rien范围，但需同对象同时间而不是任意举后世例子。",
+          "sentence_id": "B3C5-P064-S05-76f707beba00",
+          "paragraph_anchor": "B3C5-P064",
+          "ordinal_in_paragraph": 5,
+          "exact_text_fr": "Rien n'est stable en elles.",
+          "sha256": "76f707beba008e1ee9acefe99004f1eecd2c3a8a1d2b1a82aa84060a0523f99d",
+          "span_codepoints": {
+            "start_inclusive": 499,
+            "end_exclusive": 526
+          },
+          "source_id": "S01",
+          "unit_type": "complete_sentence"
+        },
+        {
+          "translation_zh": "这些是野蛮人。",
+          "referents_zh": "Ce指该人群；barbares是作者文明等级命名，不是本项目采纳的群体本质。",
+          "quantifiers_connectives_zh": "短句作断定，未给独立分类标准，易把前述不稳定和混杂打包成标签。",
+          "inference_and_hidden_bridge_zh": "若野蛮由没有作者式统一定义，再以野蛮解释没有统一，解释力有限。",
+          "descriptive_to_normative_zh": "可明确批评等级化修辞及未证归类，不无证推作者一切历史论证都因此必错。",
+          "context_and_counterevidence_zh": "后段会将同一群体重命名为民族，分类转换机制需要连续读而非只截辱称。",
+          "modern_testability_zh": "先给可观察组织条件，允许不同制度形态，避免以文化差异当文明缺失。",
+          "sentence_id": "B3C5-P064-S06-695bf5c5a5df",
+          "paragraph_anchor": "B3C5-P064",
+          "ordinal_in_paragraph": 6,
+          "exact_text_fr": "Ce sont des barbares.",
+          "sha256": "695bf5c5a5df56460f6319f9b706c9745caf2ce0f9b1d98aeeed3a0448237a80",
+          "span_codepoints": {
+            "start_inclusive": 527,
+            "end_exclusive": 548
+          },
+          "source_id": "S01",
+          "unit_type": "complete_sentence"
+        },
+        {
+          "translation_zh": "随后，时间完成它的工作。",
+          "referents_zh": "temps被拟人化为行动者，œuvre尚未说明具体机制。",
+          "quantifiers_connectives_zh": "Puis只给先后，不独证时间本身有因果力。",
+          "inference_and_hidden_bridge_zh": "经历时间可以让其他过程累积，但流逝不是充分解释，需要后句的环境/生活条件。",
+          "descriptive_to_normative_zh": "时间拟人能让发展显得自然，不意味着此路径规范上最佳。",
+          "context_and_counterevidence_zh": "下一句列较具体过程，不能只截本句说作者完全没有机制。",
+          "modern_testability_zh": "区分持续时长和期间发生的传递、组织、学习，不以越久越好作默认规律。",
+          "sentence_id": "B3C5-P065-S01-44ca504ff2d5",
+          "paragraph_anchor": "B3C5-P065",
+          "ordinal_in_paragraph": 1,
+          "exact_text_fr": "Puis le temps accomplit son œuvre.",
+          "sha256": "44ca504ff2d5597a4b4af82786a312ea42ceaaae800134ba16b7c5ae91b23a27",
+          "span_codepoints": {
+            "start_inclusive": 0,
+            "end_exclusive": 34
+          },
+          "source_id": "S01",
+          "unit_type": "complete_sentence"
+        },
+        {
+          "translation_zh": "相同环境、反复混合，以及共同生活的需要，缓慢地发生作用。",
+          "referents_zh": "milieux为环境条件，croisements在作者语境带血统混合含义，不可直接换成仅文化交流。",
+          "quantifiers_connectives_zh": "lentement给速度而未给统一时限，三因素并列未给贡献排序。",
+          "inference_and_hidden_bridge_zh": "共同生活和混合到心理相同性，仍需具体传递机制；环境同不保证所有成员同感。",
+          "descriptive_to_normative_zh": "可以保留共同生活塑造关系的研究问题，同时批评把社会传递自然化的风险。",
+          "context_and_counterevidence_zh": "N27远因排序已读，此处具体形成过程能限制把race当永远先在不变实体的读法。",
+          "modern_testability_zh": "分社会学习、制度共同经历与生物遗传，不用现代同名概念替作者论证背书。",
+          "sentence_id": "B3C5-P065-S02-8c02dd3fd1e0",
+          "paragraph_anchor": "B3C5-P065",
+          "ordinal_in_paragraph": 2,
+          "exact_text_fr": "L'identité des milieux, la répétition des croisements, les nécessités d'une vie commune, agissent lentement.",
+          "sha256": "8c02dd3fd1e0d101caf3feefae51e41b7e84435a6393f79c5f430559a841d9d7",
+          "span_codepoints": {
+            "start_inclusive": 35,
+            "end_exclusive": 143
+          },
+          "source_id": "S01",
+          "unit_type": "complete_sentence"
+        },
+        {
+          "translation_zh": "不同单位的集合开始融合，形成一个race，作者将其解释为具有共同特征和感情的聚合体，而遗传将使这些共同性越来越固定。",
+          "referents_zh": "c’est-à-dire为作者局部定义；race保历史原词并释其义，不直接当今天单一生物种族。",
+          "quantifiers_connectives_zh": "commence是开始，de plus en plus是渐增；原句没有说明每项共同性已完全固定。",
+          "inference_and_hidden_bridge_zh": "从共享特征到遗传固定不是定义自动推出，需要区别社会习惯跨代延续与生物传递。",
+          "descriptive_to_normative_zh": "历史词义复杂不能成为等级偏见免责，也不能因词旧就跳过实际因果主张。",
+          "context_and_counterevidence_zh": "LB16已段级指出这一形成模型，本批只细化连接与范围，不重称新发现。",
+          "modern_testability_zh": "共同性须能在待解释制度/行为外识别，否则由结果定义灵魂再解释结果会循环。",
+          "sentence_id": "B3C5-P065-S03-ed54af138072",
+          "paragraph_anchor": "B3C5-P065",
+          "ordinal_in_paragraph": 3,
+          "exact_text_fr": "L'agglomération d'unités dissemblables commence à se fusionner et à former une race, c'est-à-dire un agrégat possédant des caractères et des sentiments communs, que l'hérédité va fixer de plus en plus.",
+          "sha256": "ed54af1380721082898e2d5cf59ee9278e6561d06371b74d2b23d21df1bd60d2",
+          "span_codepoints": {
+            "start_inclusive": 144,
+            "end_exclusive": 345
+          },
+          "source_id": "S01",
+          "unit_type": "complete_sentence"
+        },
+        {
+          "translation_zh": "群体已成为一个民族，而这个民族将能够走出野蛮状态。",
+          "referents_zh": "foule与peuple在此明确作分类转换，非一直同一心理状态；barbarie为作者等级用语。",
+          "quantifiers_connectives_zh": "va pouvoir表示获得可能，不是已经完全完成文明化。",
+          "inference_and_hidden_bridge_zh": "共同特征形成如何达到民族类别门槛未定；改名不能独证新因果机制成立。",
+          "descriptive_to_normative_zh": "组织凝聚与文明价值不是一回事，不能以有共同性直接推道德优越。",
+          "context_and_counterevidence_zh": "这为LB04创造/破坏对象区分提供书内线索，但还未直接界定导论所有群体和长期语言创造的范围。",
+          "modern_testability_zh": "须给不依文明成败反推的分类标准，允许持续合作却仍多样的社会形式。",
+          "sentence_id": "B3C5-P065-S04-681f8cac9fb2",
+          "paragraph_anchor": "B3C5-P065",
+          "ordinal_in_paragraph": 4,
+          "exact_text_fr": "La foule est devenue un peuple, et ce peuple va pouvoir sortir de la barbarie.",
+          "sha256": "681f8cac9fb2503de0f5b4595e364675958a9b676b0f13e9f54dfaed6d935b32",
+          "span_codepoints": {
+            "start_inclusive": 346,
+            "end_exclusive": 424
+          },
+          "source_id": "S01",
+          "unit_type": "complete_sentence"
+        },
+        {
+          "translation_zh": "不过，只有在长久努力、不断斗争与无数次重新开始之后获得一个理想，它才会完全摆脱野蛮。",
+          "referents_zh": "Il指该民族，en回野蛮；idéal是共同理想而非特指善的目标。",
+          "quantifiers_connectives_zh": "ne...que给必要条件，tout à fait为完全，innombrables强化反复而非可核次数。",
+          "inference_and_hidden_bridge_zh": "理想必要性不能仅从成功社会拥有理想倒推；应与组织、资源及不同程度合作区分。",
+          "descriptive_to_normative_zh": "共享理想是否正当与它是否促进团结不同，不能以团结抹平目标价值。",
+          "context_and_counterevidence_zh": "此处理想是完全脱离野蛮的必要条件；下一句则把它当同思同感的充分条件。两句因变量不同，不是同一命题的直接逆推。",
+          "modern_testability_zh": "若多元目标下仍有稳健合作，需收窄单一理想必要性，但应先明确何谓理想与文明。",
+          "sentence_id": "B3C5-P066-S01-94a73b562637",
+          "paragraph_anchor": "B3C5-P066",
+          "ordinal_in_paragraph": 1,
+          "exact_text_fr": "Il n'en sortira tout à fait pourtant que quand, après de longs efforts, des luttes sans cesse répétées et d'innombrables recommencements, il aura acquis un idéal.",
+          "sha256": "94a73b562637abccab3a2b8d780845921aa805beeaa5be922f7414d06d6a33e9",
+          "span_codepoints": {
+            "start_inclusive": 0,
+            "end_exclusive": 162
+          },
+          "source_id": "S01",
+          "unit_type": "complete_sentence"
+        },
+        {
+          "translation_zh": "理想是什么性质并不重要，无论崇奉罗马、雅典的强盛或安拉的胜利，它都足以让正在形成的race的所有成员在情感与思想上完全统一。",
+          "referents_zh": "例子均为作者比较中的理想对象，不是本项目对宗教或民族的赞贬；il回理想。",
+          "quantifiers_connectives_zh": "Peu importe与suffira、tous、parfaite共同形成很强充分性和全称。",
+          "inference_and_hidden_bridge_zh": "理想存在到每个人完全同思同感还需传播、认同和异议条件；动员共同目标不等意见完全一致。",
+          "descriptive_to_normative_zh": "对凝聚功能而言性质可相似，不代表伦理价值相等或不重要；不能把功能解释转规范许可。",
+          "context_and_counterevidence_zh": "前句谈完全脱离野蛮的必要条件，本句谈完全同思同感的充分条件，不能仅凭必要/充分词面认作直接逻辑升级。P067文明可能诞生又是另一结果。",
+          "modern_testability_zh": "比较同理想下异议、不同理想下合作，不能以不一致者不属于race排除反例。",
+          "sentence_id": "B3C5-P066-S02-8e2222b31bdc",
+          "paragraph_anchor": "B3C5-P066",
+          "ordinal_in_paragraph": 2,
+          "exact_text_fr": "Peu importe la nature de cet idéal, que ce soit le culte de Rome, la puissance d'Athènes ou le triomphe d'Allah, il suffira pour donner à tous les individus de la race en voie de formation une parfaite unité de sentiments et de pensées.",
+          "sha256": "8e2222b31bdc5b72539e0216d72afb20f0f64820e2422be70fb530d34ed12c63",
+          "span_codepoints": {
+            "start_inclusive": 163,
+            "end_exclusive": 399
+          },
+          "source_id": "S01",
+          "unit_type": "complete_sentence"
+        },
+        {
+          "translation_zh": "这时，一种带有自身制度、信仰和艺术的新文明才可能诞生。",
+          "referents_zh": "alors承接理想/统一条件，ses回新文明。",
+          "quantifiers_connectives_zh": "peut为可能，不是每个理想统一的群体都必然产出同类文明。",
+          "inference_and_hidden_bridge_zh": "可能成立仍不说明制度、艺术分别如何形成，也不能从时间先后直接得充分因果。",
+          "descriptive_to_normative_zh": "文明诞生是作者积极评价，但未评每项制度的公正或艺术质量。",
+          "context_and_counterevidence_zh": "书末先改称民族再谈创造，提示对象区分；不宜直接判为同对象的形式矛盾。",
+          "modern_testability_zh": "保留组织条件和尺度解释，不把明确改名当已证明所有创造只能由精英完成。",
+          "sentence_id": "B3C5-P067-S01-8ac255ce3d64",
+          "paragraph_anchor": "B3C5-P067",
+          "ordinal_in_paragraph": 1,
+          "exact_text_fr": "C'est alors que peut naître une civilisation nouvelle avec ses institutions, ses croyances et ses arts.",
+          "sha256": "8ac255ce3d64db228ea6c24d7dbe2f53910fba88702806d368535b2b83f78ac1",
+          "span_codepoints": {
+            "start_inclusive": 0,
+            "end_exclusive": 103
+          },
+          "source_id": "S01",
+          "unit_type": "complete_sentence"
+        },
+        {
+          "translation_zh": "在其梦想驱动下，这个race将陆续获得一切带来光彩、力量和伟大的东西。",
+          "referents_zh": "son rêve回共同理想；grandeur为综合价值词，不等预定量化成果。",
+          "quantifiers_connectives_zh": "tout与acquerra把前句可能推进为全面未来成就，successivement仅给顺序。",
+          "inference_and_hidden_bridge_zh": "共同理想的动力不独证所有成功要素都会出现；可能到预测的升级要另证。",
+          "descriptive_to_normative_zh": "动员强度不能代替成就正当性，也不应把耀眼强大等于伦理优越。",
+          "context_and_counterevidence_zh": "P066称理想性质不重要，本句赞成就并不解决目标善恶问题。",
+          "modern_testability_zh": "分别识别资源、制度和成果，允许理想强而结果有限，避免失败者事后被说无真理想。",
+          "sentence_id": "B3C5-P067-S02-c7e2fb23de4c",
+          "paragraph_anchor": "B3C5-P067",
+          "ordinal_in_paragraph": 2,
+          "exact_text_fr": "Entraînée par son rêve, la race acquerra successivement tout ce qui donne l'éclat, la force et la grandeur.",
+          "sha256": "c7e2fb23de4c25a45f9dff38d1f5ee2be720e444812a05329bc5c65bed1e4721",
+          "span_codepoints": {
+            "start_inclusive": 104,
+            "end_exclusive": 211
+          },
+          "source_id": "S01",
+          "unit_type": "complete_sentence"
+        },
+        {
+          "translation_zh": "它无疑仍会在某些时刻成为群体，但在群体变动不居的特征背后，会有坚实的race之魂，严格限制民族摇摆的幅度并调节偶然。",
+          "referents_zh": "Elle回形成中的race/民族；substratum是作者所设底层共同性，并非本项目接受的实体。",
+          "quantifiers_connectives_zh": "à certaines heures明确暂时，limite étroitement强限制；不是从此永不成群体。",
+          "inference_and_hidden_bridge_zh": "心理状态与较长期共同体可分层，但灵魂若由稳定结果倒推便不能再独立解释稳定。",
+          "descriptive_to_normative_zh": "稳定是否可取须另评，不把集体传统存在视为天然高等。",
+          "context_and_counterevidence_zh": "此句明确同民族在某些时刻成群体，强化LB04可以区分尺度的书内证据；仍不足直接抹去导论未限定的破坏全称。",
+          "modern_testability_zh": "需独立底层特征与预先时间窗，允许传统改变或摇摆超界，不能把一切波动事后归暂时。",
+          "sentence_id": "B3C5-P067-S03-cc2e01101da3",
+          "paragraph_anchor": "B3C5-P067",
+          "ordinal_in_paragraph": 3,
+          "exact_text_fr": "Elle sera foule encore sans doute à certaines heures, mais alors, derrière les caractères mobiles et changeants des foules, se trouvera ce substratum solide, l'âme de la race, qui limite étroitement l'étendue des oscillations d'un peuple et règle le hasard.",
+          "sha256": "cc2e01101da382be3049050d3d8d91d9f9fb7525d09b4dd875bbfd68a590821d",
+          "span_codepoints": {
+            "start_inclusive": 212,
+            "end_exclusive": 469
+          },
+          "source_id": "S01",
+          "unit_type": "complete_sentence"
+        },
+        {
+          "translation_zh": "然而，在完成创造作用后，时间开始那种连神与人都无法逃脱的毁灭工作。",
+          "referents_zh": "temps继续拟人；ni les dieux ni les hommes为修辞普遍化，不是本项目宗教事实断言。",
+          "quantifiers_connectives_zh": "après只给先后，n’échappent强化不可逃；未说明具体破坏机制。",
+          "inference_and_hidden_bridge_zh": "时间流逝能伴随损耗但不独证文明必毁，先后与必然不同。",
+          "descriptive_to_normative_zh": "壮丽修辞可以制造命运感，不能代替历史检验或解释个体行为责任。",
+          "context_and_counterevidence_zh": "此前创造/统一由若干条件解释，此处拟人化时间不能把这些条件的可变性抹去。",
+          "modern_testability_zh": "需辨资源、冲突、组织等机制及可能修复，而非把任何后续损失都归时间。",
+          "sentence_id": "B3C5-P068-S01-593b60b14fb3",
+          "paragraph_anchor": "B3C5-P068",
+          "ordinal_in_paragraph": 1,
+          "exact_text_fr": "Mais, après avoir exercé son action créatrice, le temps [p. 190] commence cette œuvre de destruction à laquelle n'échappent ni les dieux ni les hommes.",
+          "sha256": "593b60b14fb3120394e955c883b620038b13c071e1f3d81f7181b3cde3a18a4a",
+          "span_codepoints": {
+            "start_inclusive": 0,
+            "end_exclusive": 151
+          },
+          "source_id": "S01",
+          "unit_type": "complete_sentence"
+        },
+        {
+          "translation_zh": "文明达到一定力量和复杂程度后便停止成长；一旦不再成长，它就注定很快衰退。",
+          "referents_zh": "un certain niveau未给门槛，grandir可指规模、能力或文化成就，不能自动同一指标。",
+          "quantifiers_connectives_zh": "dès que近乎即时触发，condamnée与bientôt强必然/速度。",
+          "inference_and_hidden_bridge_zh": "停止增长不必等衰退；若门槛只在衰退后才判达到，则把结局写入预测。",
+          "descriptive_to_normative_zh": "持续增长是否唯一价值另需讨论，稳定阶段不天然低劣。",
+          "context_and_counterevidence_zh": "P060/061有似乎和截至目前，本句更强；完整读应呈张力而非用任一层覆盖其余。",
+          "modern_testability_zh": "预先界定增长和衰退，允许停稳、转型、复兴或不同维度变化，不以总名词代测量。",
+          "sentence_id": "B3C5-P068-S02-c494269a138d",
+          "paragraph_anchor": "B3C5-P068",
+          "ordinal_in_paragraph": 2,
+          "exact_text_fr": "Arrivée à un certain niveau de puissance et de complexité, la civilisation cesse de grandir, et, dès qu'elle ne grandit plus, elle est condamnée à décliner bientôt.",
+          "sha256": "c494269a138d3aea0218119ff6068a97637a31caeeab7e9f9a1f10a3f35de410",
+          "span_codepoints": {
+            "start_inclusive": 152,
+            "end_exclusive": 316
+          },
+          "source_id": "S01",
+          "unit_type": "complete_sentence"
+        },
+        {
+          "translation_zh": "它的衰老时刻即将到来。",
+          "referents_zh": "elle指文明，vieillesse为生物生命历程类比。",
+          "quantifiers_connectives_zh": "va给即将，未给可复查时间窗。",
+          "inference_and_hidden_bridge_zh": "把文明当生物体并不自动继承个体生命终点，类比需说明对应机制。",
+          "descriptive_to_normative_zh": "衰老隐喻不应成为贬低真实老年人的价值判断，本批对象是作者文明模型。",
+          "context_and_counterevidence_zh": "下一句以理想衰弱作征兆，必须核是否独立于衰老定义。",
+          "modern_testability_zh": "若没有时间窗和先验指标，即将可以无限延期，预测难被反驳。",
+          "sentence_id": "B3C5-P068-S03-1cd2edd0bd34",
+          "paragraph_anchor": "B3C5-P068",
+          "ordinal_in_paragraph": 3,
+          "exact_text_fr": "L'heure de la vieillesse va sonner pour elle.",
+          "sha256": "1cd2edd0bd3470ce1e3a1e713a1eafe4a5ba291b5c10789fb911d915ea7e268a",
+          "span_codepoints": {
+            "start_inclusive": 317,
+            "end_exclusive": 362
+          },
+          "source_id": "S01",
+          "unit_type": "complete_sentence"
+        },
+        {
+          "translation_zh": "这个不可避免的时刻，总以支撑race之魂的理想减弱为标志。",
+          "referents_zh": "idéal回共同理想，âme仍作者所设共同性，非独立实测实体。",
+          "quantifiers_connectives_zh": "inévitable、toujours双强；marquée是标志不等唯一原因。",
+          "inference_and_hidden_bridge_zh": "若理想减弱定义衰老，再拿它证明衰老，就循环；因果方向也未由标志关系确定。",
+          "descriptive_to_normative_zh": "理念转型不必是道德衰败，要区分旧理想减弱与没有任何共同规范。",
+          "context_and_counterevidence_zh": "前文说理想性质无关，这里旧理想持久又成关键，需说明替代理想的可能性。",
+          "modern_testability_zh": "分别测理想认同、共同性与制度稳定，允许新理想接续而不全盘归零。",
+          "sentence_id": "B3C5-P069-S01-431c2448de15",
+          "paragraph_anchor": "B3C5-P069",
+          "ordinal_in_paragraph": 1,
+          "exact_text_fr": "Cette heure inévitable est toujours marquée par l'affaiblissement de l'idéal qui soutenait l'âme de la race.",
+          "sha256": "431c2448de157c5480e3929fe25171f5506f02b6aeb948c752ffce0362465d90",
+          "span_codepoints": {
+            "start_inclusive": 0,
+            "end_exclusive": 108
+          },
+          "source_id": "S01",
+          "unit_type": "complete_sentence"
+        },
+        {
+          "translation_zh": "随着这个理想褪色，所有由它启发的宗教、政治或社会结构都开始动摇。",
+          "referents_zh": "dont限定受该理想启发的结构，不是无条件指一切制度。",
+          "quantifiers_connectives_zh": "tous在限定集合内全称，commencent是开始，非已全部崩塌。",
+          "inference_and_hidden_bridge_zh": "认同变弱可能影响制度，但组织资源、规则调整或替代信念可能维系；原句未排除。",
+          "descriptive_to_normative_zh": "制度动摇不必全是坏事，也不等旧理想内容正当，效果和价值分开。",
+          "context_and_counterevidence_zh": "宗教例子只是结构类别，不评价现实宗教群体本质；勿把所有宗教衰败当本项目结论。",
+          "modern_testability_zh": "检查哪些结构依赖该理想及如何受影响，不以同时变化直接确立单因。",
+          "sentence_id": "B3C5-P069-S02-04e37bcaa410",
+          "paragraph_anchor": "B3C5-P069",
+          "ordinal_in_paragraph": 2,
+          "exact_text_fr": "À mesure que cet idéal pâlit, tous les édifices religieux, politiques ou sociaux dont il était l'inspirateur commencent à s'ébranler.",
+          "sha256": "04e37bcaa4104298d0e7ee3164491ab82d0c7e190649334ec0b2210e97d5f4ee",
+          "span_codepoints": {
+            "start_inclusive": 109,
+            "end_exclusive": 242
+          },
+          "source_id": "S01",
+          "unit_type": "complete_sentence"
+        },
+        {
+          "translation_zh": "随着理想逐渐消退，这个race也越来越失去原有的凝聚、统一与力量。",
+          "referents_zh": "ce qui faisait含支撑这些特征的因素，不只标签本身。",
+          "quantifiers_connectives_zh": "progressif/de plus en plus是渐减，未在本句达到全零。",
+          "inference_and_hidden_bridge_zh": "理想和凝聚可能互相影响或有共同原因，需与后面的全无结论分阶段。",
+          "descriptive_to_normative_zh": "统一程度与正当性不是同一尺度，多元化不能默认等于无力。",
+          "context_and_counterevidence_zh": "前句结构动摇与本句群体力量是不同对象，不把两句当独立重复证据。",
+          "modern_testability_zh": "对共同活动、分歧和执行能力分别测，允许分歧增加但合作仍有效。",
+          "sentence_id": "B3C5-P070-S01-91b9e821510c",
+          "paragraph_anchor": "B3C5-P070",
+          "ordinal_in_paragraph": 1,
+          "exact_text_fr": "Avec l'évanouissement progressif de son idéal, la race perd de plus en plus ce qui faisait sa cohésion, son unité et sa force.",
+          "sha256": "91b9e821510c4769e7f9ac603b52587839a8c12ea4be464585002d3e9a29762f",
+          "span_codepoints": {
+            "start_inclusive": 0,
+            "end_exclusive": 126
+          },
+          "source_id": "S01",
+          "unit_type": "complete_sentence"
+        },
+        {
+          "translation_zh": "个人的人格与智力可能增长，但与此同时，race的集体利己会被过度发展的个人利己取代，并伴随性格衰弱和行动能力降低。",
+          "referents_zh": "personnalité不是人格价值高低；égoïsme collectif和individuel分别指集体/个人利益取向。",
+          "quantifiers_connectives_zh": "peut保个人增长可能，excessif带评价，amoindrissement为降低而非全无。",
+          "inference_and_hidden_bridge_zh": "个体认知增强与集体协作减弱可以并存，不是形式矛盾；原文也未明说智力增长导致个人利己或行动减弱。并置关系及各自机制仍待说明。",
+          "descriptive_to_normative_zh": "作者偏好集体方向的价值前提应显露，不把个人独立直接等同不道德。",
+          "context_and_counterevidence_zh": "此句承认个人可能更聪明，不能概述成衰败期人人智力下降；与群体失能模型要区分层次。",
+          "modern_testability_zh": "分别看个体能力、协调规则和共同任务结果，不以价值标签解释价值标签。",
+          "sentence_id": "B3C5-P070-S02-67e8f0328bbc",
+          "paragraph_anchor": "B3C5-P070",
+          "ordinal_in_paragraph": 2,
+          "exact_text_fr": "L'individu peut croître en personnalité et en intelligence, mais en même temps aussi l'égoïsme collectif de la race est remplacé par un développement excessif de l'égoïsme individuel accompagné par l'affaissement du caractère et par l'amoindrissement de l'aptitude à l'action.",
+          "sha256": "67e8f0328bbc35ea5dc5fc16ac428d147daacb051ade6692db76f8dd76f5aea4",
+          "span_codepoints": {
+            "start_inclusive": 127,
+            "end_exclusive": 403
+          },
+          "source_id": "S01",
+          "unit_type": "complete_sentence"
+        },
+        {
+          "translation_zh": "原来构成一个民族、一个整体、一个团块的东西，最终变成缺乏凝聚的个人集合，只靠传统和制度再人为维持一段时间。",
+          "referents_zh": "que的保持者是traditions/institutions；artificiellement是作者对维系方式的评价。",
+          "quantifiers_connectives_zh": "finit形成终局，quelque temps encore只说暂维持，未定时限。",
+          "inference_and_hidden_bridge_zh": "制度仍能维系说明它不只是被动结果；把这种效果叫人为不等解释其为何必短暂。",
+          "descriptive_to_normative_zh": "人为组织不必低于自然共同性，不能靠天然/人工二分取消制度价值。",
+          "context_and_counterevidence_zh": "与LB17/N23制度仅结果的强读有反馈张力，旧LB30已指出，新增句级证据不重复计新发现。",
+          "modern_testability_zh": "若制度调整能长期协作，应限制暂时维系命题；须预先界定长期而非事后延期。",
+          "sentence_id": "B3C5-P070-S03-4ff829d55885",
+          "paragraph_anchor": "B3C5-P070",
+          "ordinal_in_paragraph": 3,
+          "exact_text_fr": "Ce qui formait un peuple, une unité, un bloc, finit par devenir une agglomération d'individualités sans cohésion et que maintiennent artificiellement pour quelque temps encore les traditions et les institutions.",
+          "sha256": "4ff829d55885aa0c1505259445379849a90aea2af51125c0723358bf261c6391",
+          "span_codepoints": {
+            "start_inclusive": 404,
+            "end_exclusive": 615
+          },
+          "source_id": "S01",
+          "unit_type": "complete_sentence"
+        },
+        {
+          "translation_zh": "于是，人们因利益与愿望分裂、已不会自治，便要求连最细小的行动也被指挥，而国家施展其吞没性的影响。",
+          "referents_zh": "les hommes为前述人群，句中divisé形态不擅自校改原转录；État是国家层。",
+          "quantifiers_connectives_zh": "moindres扩至小事，ne sachant plus设失去自治能力，不只是尚未达成一致。",
+          "inference_and_hidden_bridge_zh": "利益分歧不独证不会自治，求协调不独证欲受全面支配；需分制度机会、资源与偏好。",
+          "descriptive_to_normative_zh": "可批评控制扩张，但不把所有公共协助等同吞没个人。",
+          "context_and_counterevidence_zh": "N30已经分析外部补偿到政府全包，本句嵌入文明周期，是同机制的新上下文精度而非独立实证。",
+          "modern_testability_zh": "允许多元自治、有限授权或互助反例，不以不合作者统一理想就判无自治能力。",
+          "sentence_id": "B3C5-P070-S04-af616a7b562b",
+          "paragraph_anchor": "B3C5-P070",
+          "ordinal_in_paragraph": 4,
+          "exact_text_fr": "C'est alors que, divisé par leurs intérêts et leurs aspirations, ne sachant plus se gouverner, les hommes demandent à être dirigés dans leurs moindres actes, et que l'État exerce son influence absorbante.",
+          "sha256": "af616a7b562b9f2cf4908963013f7984485aca0a8bdbd5d36bd7fa79d5d9e95a",
+          "span_codepoints": {
+            "start_inclusive": 616,
+            "end_exclusive": 820
+          },
+          "source_id": "S01",
+          "unit_type": "complete_sentence"
+        },
+        {
+          "translation_zh": "旧理想最终丧失后，这个race终至完全失去其魂，只剩孤立个人的尘埃，回到起点：群体。",
+          "referents_zh": "ancien限定旧理想，elle回race；foule作循环终点命名。",
+          "quantifiers_connectives_zh": "définitive、entièrement、ne...que把消退推进全无，起点回返暗含同一状态。",
+          "inference_and_hidden_bridge_zh": "旧理想失去不独证没有新共同性；若群体被定义为失魂终点，再用群体证明衰败便循环。",
+          "descriptive_to_normative_zh": "孤立散尘形象强烈贬抑，不能替代真实成员关系和价值判断。",
+          "context_and_counterevidence_zh": "P065/067明确民族与暂时群体不同，本句又回群体，须核同名词在心理/长期组织两层是否滑动。",
+          "modern_testability_zh": "比较旧理想终止、新规范生成及关系网络，不能只以旧形式消失判全部联系消亡。",
+          "sentence_id": "B3C5-P071-S01-93a40866db25",
+          "paragraph_anchor": "B3C5-P071",
+          "ordinal_in_paragraph": 1,
+          "exact_text_fr": "Avec la perte définitive de l'idéal ancien, la race finit par perdre entièrement son âme; elle n'est plus qu'une poussière d'individus isolés et redevient ce qu'elle était à son point de départ: une foule.",
+          "sha256": "93a40866db259f8f1a55816d51337c2efd2f45acf1da6fa538c27fa3d0464d83",
+          "span_codepoints": {
+            "start_inclusive": 0,
+            "end_exclusive": 205
+          },
+          "source_id": "S01",
+          "unit_type": "complete_sentence"
+        },
+        {
+          "translation_zh": "它具备群体全部短暂、缺乏稳固性且没有未来的特征。",
+          "referents_zh": "Elle仍是回到群体的集合，en回群体特征；sans lendemain有无持久后续的修辞意味。",
+          "quantifiers_connectives_zh": "tous总括，sans两项强否定，不等仅较松散。",
+          "inference_and_hidden_bridge_zh": "若以无未来定义该类别，则未来灭亡预测已藏于分类；需独立于结局的识别。",
+          "descriptive_to_normative_zh": "短暂集会并不必无意义，不能以不持久直接判参与者无价值。",
+          "context_and_counterevidence_zh": "本章早期群体也有英雄行为，结尾负面总结不能悄删书内双向性。",
+          "modern_testability_zh": "允许短暂行动留下长期制度或文化效果，须区分组织持续与影响持续。",
+          "sentence_id": "B3C5-P071-S02-fec8cc463fde",
+          "paragraph_anchor": "B3C5-P071",
+          "ordinal_in_paragraph": 2,
+          "exact_text_fr": "Elle en a tous les caractères transitoires sans consistance et sans lendemain.",
+          "sha256": "fec8cc463fdedf3fdf3733c79d7b97bfc02a14466b2afff365c96707e8dab866",
+          "span_codepoints": {
+            "start_inclusive": 206,
+            "end_exclusive": 284
+          },
+          "source_id": "S01",
+          "unit_type": "complete_sentence"
+        },
+        {
+          "translation_zh": "文明不再有任何稳定性，听任一切偶然摆布。",
+          "referents_zh": "civilisation为整体对象，hasards可指偶然冲击，不给具体危险清单。",
+          "quantifiers_connectives_zh": "aucune/tous双全称，把前面局部衰弱升为完全无支撑。",
+          "inference_and_hidden_bridge_zh": "易受冲击不等没有任何稳定，且不同制度领域可能不同步。",
+          "descriptive_to_normative_zh": "脆弱性描述不自动证明原共同理想应不惜代价恢复。",
+          "context_and_counterevidence_zh": "下一句以平民/野蛮人形象接续，不能用社会身份标签补脆弱性证据。",
+          "modern_testability_zh": "须有独立韧性和持续性指标，允许局部失序与其他领域稳定并存。",
+          "sentence_id": "B3C5-P071-S03-3b3131a8832e",
+          "paragraph_anchor": "B3C5-P071",
+          "ordinal_in_paragraph": 3,
+          "exact_text_fr": "La civilisation n'a plus aucune fixité et est à la [p. 191] merci de tous les hasards.",
+          "sha256": "3b3131a8832ea08537cc07d7e1bb2ff6b4eb3b79eb7dd9facd4750bdf743934d",
+          "span_codepoints": {
+            "start_inclusive": 285,
+            "end_exclusive": 371
+          },
+          "source_id": "S01",
+          "unit_type": "complete_sentence"
+        },
+        {
+          "translation_zh": "平民群众称王，野蛮人向前推进。",
+          "referents_zh": "plèbe带阶层化称呼，barbares是作者等级命名；不是本项目对现实群体称谓。",
+          "quantifiers_connectives_zh": "简短并列把权力转换与外来推进并置，未明确因果连接。",
+          "inference_and_hidden_bridge_zh": "并置可制造前者导致后者的阅读效果，却不能替代历史机制和具体证据。",
+          "descriptive_to_normative_zh": "可以批评精英等级修辞，不因此臆测作者所有私人行为或否认任何真实侵害。",
+          "context_and_counterevidence_zh": "与导论衰败文明被群体终结相照，只是作者叙事回环，未独立核各次历史。",
+          "modern_testability_zh": "需要时须按具体事件分辨，而本轮仅标叙述推断边界，不扩侵略史考据。",
+          "sentence_id": "B3C5-P071-S04-ed14aaf76d81",
+          "paragraph_anchor": "B3C5-P071",
+          "ordinal_in_paragraph": 4,
+          "exact_text_fr": "La plèbe est reine et les barbares avancent.",
+          "sha256": "ed14aaf76d811c62c76ed74ec03f88c0723e49192622233b56d9dab4b61cb610",
+          "span_codepoints": {
+            "start_inclusive": 372,
+            "end_exclusive": 416
+          },
+          "source_id": "S01",
+          "unit_type": "complete_sentence"
+        },
+        {
+          "translation_zh": "文明看上去仍可能光辉，因为还保有漫长过去建成的外表；但实际上它已是没有任何东西支撑的朽屋，会在第一场风暴中倒塌。",
+          "referents_zh": "façade/édifice/orage为建筑气象比喻，不是实际房屋工程判断。",
+          "quantifiers_connectives_zh": "peut sembler保外观可能，rien与premier强无支撑/首冲击必倒。",
+          "inference_and_hidden_bridge_zh": "外显成就被判只剩外壳，需独立腐朽尺度；若成功表象一律排除，可使衰败命题免疫。",
+          "descriptive_to_normative_zh": "外观与内在可分，但不能仅以不认同其文化就判空洞。",
+          "context_and_counterevidence_zh": "此处回导论P014朽屋比喻，同时INTRO-P015承认现代结果尚未知，须保不确定和强预测的张力。",
+          "modern_testability_zh": "给冲击强度及失败条件，允许韧性和修复，不把未倒塌都解释为风暴还不是真风暴。",
+          "sentence_id": "B3C5-P071-S05-8a46d797b945",
+          "paragraph_anchor": "B3C5-P071",
+          "ordinal_in_paragraph": 5,
+          "exact_text_fr": "La civilisation peut sembler brillante encore parce qu'elle possède la façade extérieure qu'un long passé a créée, mais c'est en réalité un édifice vermoulu que rien ne soutient plus et qui s'effondrera au premier orage.",
+          "sha256": "8a46d797b945ba8136f035770d7f2f6cf7e1bcab5a3f14d1e297a1af1589850d",
+          "span_codepoints": {
+            "start_inclusive": 417,
+            "end_exclusive": 637
+          },
+          "source_id": "S01",
+          "unit_type": "complete_sentence"
+        },
+        {
+          "translation_zh": "追逐一个梦想，从野蛮进入文明；一旦梦想失去力量，便衰退而死去，这就是一个民族的生命循环。",
+          "referents_zh": "tel总结此前过程，rêve回共同理想，vie以有机生命类比总括。",
+          "quantifiers_connectives_zh": "dès que给强触发；un peuple泛指类型，不明样本与时间窗。",
+          "inference_and_hidden_bridge_zh": "叙事闭环不等必然律，必须避免以成败定义梦想强弱和文明边界后再反向预测。",
+          "descriptive_to_normative_zh": "共同信念可有组织作用，不证明任何理想都值得追求或失去旧理想必属伦理堕落。",
+          "context_and_counterevidence_zh": "LB30旧判断已批宿命升级；本轮补连续37单位及导论限定，非新发现周期说。",
+          "modern_testability_zh": "保留局部可检验机制，周期总论需独立定义、完整样本和允许转型/复兴的反证条件。",
+          "sentence_id": "B3C5-P072-S01-eec7ab24bb08",
+          "paragraph_anchor": "B3C5-P072",
+          "ordinal_in_paragraph": 1,
+          "exact_text_fr": "Passer de la barbarie à la civilisation en poursuivant un rêve, puis décliner et mourir dès que ce rêve a perdu sa force, tel est le cycle de la vie d'un peuple.",
+          "sha256": "eec7ab24bb084d98d37d131108193f41d66e0f728e3470e0f738a5649dff2aaa",
+          "span_codepoints": {
+            "start_inclusive": 0,
+            "end_exclusive": 161
+          },
+          "source_id": "S01",
+          "unit_type": "complete_sentence"
+        }
+      ]
+    }
+  ],
+  "complete_context_paragraphs": [
+    {
+      "id": "B3C5-P059",
+      "text": "Mais alors les ressorts que l'homme ne trouve plus en lui-même, il est bien forcé de les chercher hors de lui-même. Avec l'indifférence et l'impuissance croissantes des citoyens, le rôle des gouvernements est obligé de grandir encore. Ce sont eux qui doivent avoir forcément l'esprit d'initiative, d'entreprise et de conduite que les [p. 188] particuliers n'ont plus. Il leur faut tout entreprendre, tout diriger, tout protéger. L'État devient un dieu tout-puissant. Mais l'expérience enseigne que le pouvoir de tels dieux ne fut jamais ni bien durable, ni bien fort.",
+      "sha256": "7c1f12e3789717074c94dbd84aa92217ce918069ac6cc3d993acaed2a91ddb99"
+    },
+    {
+      "id": "B3C5-P060",
+      "text": "Cette restriction progressive de toutes les libertés chez certains peuples, malgré une licence extérieure qui leur donne l'illusion de les posséder, semble être une conséquence de leur vieillesse tout autant que celle d'un régime quelconque. Elle constitue un des symptômes précurseurs de cette phase de décadence à laquelle aucune civilisation n'a pu échapper jusqu'ici.",
+      "sha256": "84c27722c64b3350ff88b66ac1f74713b0d5c8715d4c0777f6d4b1d64144c947"
+    },
+    {
+      "id": "B3C5-P061",
+      "text": "Si l'on en juge par les enseignements du passé et par des symptômes qui éclatent de toutes parts, plusieurs de nos civilisations modernes sont arrivées à cette phase d'extrême vieillesse qui précède la décadence. Il semble que des phases identiques soient fatales pour tous les peuples, puisque l'on voit si souvent l'histoire en répéter le cours.",
+      "sha256": "7c5eb41ddf8e37eae0cdf4739c81633482901a81f964b760433ef3259e5480bd"
+    },
+    {
+      "id": "B3C5-P062",
+      "text": "Ces phases d'évolution générale des civilisations, il est facile de les marquer sommairement, et c'est avec leur résumé que se terminera notre ouvrage. Ce rapide tableau jettera peut-être quelques lueurs sur les causes de la puissance actuelle des foules.",
+      "sha256": "445f78c242c79cc47f8e272d793af2b67a2ace7993f8d854939321490c780557"
+    },
+    {
+      "id": "B3C5-P063",
+      "text": "Si nous envisageons dans leurs grandes lignes la genèse de la grandeur et de la décadence des civilisations qui ont précédé la nôtre, que voyons-nous?",
+      "sha256": "91a21ba7509346bbbbceef0edcda326b698815e3e6aecb4640ccc4f33e722e67"
+    },
+    {
+      "id": "B3C5-P064",
+      "text": "À l'aurore de ces civilisations une poussière d'hommes, d'origines variées, réunie par les hasards des migrations, des invasions et des conquêtes. De sangs divers, de langues et de croyances également diverses, ces hommes [p. 189] n'ont de lien commun que la loi à demi reconnue d'un chef. Dans ces agglomérations confuses se retrouvent au plus haut degré les caractères psychologiques des foules. Elles en ont la cohésion momentanée, les héroïsmes, les faiblesses, les impulsions et les violences. Rien n'est stable en elles. Ce sont des barbares.",
+      "sha256": "798301b065d30e5c7dae696a72445e7d90ef04b654fc76ea02ffaf0ff668795b"
+    },
+    {
+      "id": "B3C5-P065",
+      "text": "Puis le temps accomplit son œuvre. L'identité des milieux, la répétition des croisements, les nécessités d'une vie commune, agissent lentement. L'agglomération d'unités dissemblables commence à se fusionner et à former une race, c'est-à-dire un agrégat possédant des caractères et des sentiments communs, que l'hérédité va fixer de plus en plus. La foule est devenue un peuple, et ce peuple va pouvoir sortir de la barbarie.",
+      "sha256": "3c7bb7342e35b6b7469d2fcd0efea27261608c44c20bdbfcd1fde7f88a6c1293"
+    },
+    {
+      "id": "B3C5-P066",
+      "text": "Il n'en sortira tout à fait pourtant que quand, après de longs efforts, des luttes sans cesse répétées et d'innombrables recommencements, il aura acquis un idéal. Peu importe la nature de cet idéal, que ce soit le culte de Rome, la puissance d'Athènes ou le triomphe d'Allah, il suffira pour donner à tous les individus de la race en voie de formation une parfaite unité de sentiments et de pensées.",
+      "sha256": "7466778df4ccab950e0132a7283c9d056dc504e53228a1740dc7eaa96c52ae81"
+    },
+    {
+      "id": "B3C5-P067",
+      "text": "C'est alors que peut naître une civilisation nouvelle avec ses institutions, ses croyances et ses arts. Entraînée par son rêve, la race acquerra successivement tout ce qui donne l'éclat, la force et la grandeur. Elle sera foule encore sans doute à certaines heures, mais alors, derrière les caractères mobiles et changeants des foules, se trouvera ce substratum solide, l'âme de la race, qui limite étroitement l'étendue des oscillations d'un peuple et règle le hasard.",
+      "sha256": "7352699bdada9b8d1f548430121bad045d7c29599969ed0a0624b92f3582cfc3"
+    },
+    {
+      "id": "B3C5-P068",
+      "text": "Mais, après avoir exercé son action créatrice, le temps [p. 190] commence cette œuvre de destruction à laquelle n'échappent ni les dieux ni les hommes. Arrivée à un certain niveau de puissance et de complexité, la civilisation cesse de grandir, et, dès qu'elle ne grandit plus, elle est condamnée à décliner bientôt. L'heure de la vieillesse va sonner pour elle.",
+      "sha256": "e5efd99df940e3d6af2559b92ad343cbf325a061c9384d7e9b2e80c652e93f62"
+    },
+    {
+      "id": "B3C5-P069",
+      "text": "Cette heure inévitable est toujours marquée par l'affaiblissement de l'idéal qui soutenait l'âme de la race. À mesure que cet idéal pâlit, tous les édifices religieux, politiques ou sociaux dont il était l'inspirateur commencent à s'ébranler.",
+      "sha256": "6f9d8fceb5a63b9b83139abf68e382103c4a8eb9bfa3ac396ac636251d2d886d"
+    },
+    {
+      "id": "B3C5-P070",
+      "text": "Avec l'évanouissement progressif de son idéal, la race perd de plus en plus ce qui faisait sa cohésion, son unité et sa force. L'individu peut croître en personnalité et en intelligence, mais en même temps aussi l'égoïsme collectif de la race est remplacé par un développement excessif de l'égoïsme individuel accompagné par l'affaissement du caractère et par l'amoindrissement de l'aptitude à l'action. Ce qui formait un peuple, une unité, un bloc, finit par devenir une agglomération d'individualités sans cohésion et que maintiennent artificiellement pour quelque temps encore les traditions et les institutions. C'est alors que, divisé par leurs intérêts et leurs aspirations, ne sachant plus se gouverner, les hommes demandent à être dirigés dans leurs moindres actes, et que l'État exerce son influence absorbante.",
+      "sha256": "f4fa58253eef3a9164254aa9d8d48d32a67ffe24371094fdcaf5a540be233c81"
+    },
+    {
+      "id": "B3C5-P071",
+      "text": "Avec la perte définitive de l'idéal ancien, la race finit par perdre entièrement son âme; elle n'est plus qu'une poussière d'individus isolés et redevient ce qu'elle était à son point de départ: une foule. Elle en a tous les caractères transitoires sans consistance et sans lendemain. La civilisation n'a plus aucune fixité et est à la [p. 191] merci de tous les hasards. La plèbe est reine et les barbares avancent. La civilisation peut sembler brillante encore parce qu'elle possède la façade extérieure qu'un long passé a créée, mais c'est en réalité un édifice vermoulu que rien ne soutient plus et qui s'effondrera au premier orage.",
+      "sha256": "6302efea43557253e9dac1e8270cadd0c5d207fbc76157eecd4babc74b3bc35c"
+    },
+    {
+      "id": "B3C5-P072",
+      "text": "Passer de la barbarie à la civilisation en poursuivant un rêve, puis décliner et mourir dès que ce rêve a perdu sa force, tel est le cycle de la vie d'un peuple.",
+      "sha256": "eec7ab24bb084d98d37d131108193f41d66e0f728e3470e0f738a5649dff2aaa"
+    },
+    {
+      "id": "INTRO-P013",
+      "text": "D'universels symptômes, visibles chez toutes les nations, nous montrent l'accroissement rapide de la puissance des foules, et ne nous permettent pas de supposer que cette puissance doive cesser bientôt de grandir. Quoi qu'elle nous apporte, nous devrons le subir. [p. 6] Toute dissertation contre elle ne représente que vaines paroles. Certes il est possible que l'avènement des foules marque une des dernières étapes des civilisations de l'Occident, un retour complet vers ces périodes d'anarchie confuse qui semblent devoir toujours précéder l'éclosion de chaque société nouvelle. Mais comment l'empêcherions-nous?",
+      "sha256": "e104f1f8e17a44aea7fdbfc8d71023afa4d17e66dedbaa563394a6d2f481bb58"
+    },
+    {
+      "id": "INTRO-P014",
+      "text": "Jusqu'ici ces grandes destructions de civilisations trop vieilles ont constitué le rôle le plus clair des foules. Ce n'est pas, en effet, d'aujourd'hui seulement que ce rôle apparaît dans le monde. L'histoire nous dit qu'au moment où les forces morales sur lesquelles reposait une civilisation ont perdu leur empire, la dissolution finale est effectuée par ces foules inconscientes et brutales assez justement qualifiées de barbares. Les civilisations n'ont été créées et guidées jusqu'ici que par une petite aristocratie intellectuelle, jamais par les foules. Les foules n'ont de puissance que pour détruire. Leur domination représente toujours une phase de barbarie. Une civilisation implique des règles fixes, une discipline, le passage de l'instinctif au rationnel, la prévoyance de l'avenir, un degré élevé de culture, conditions que les foules, abandonnées à elles-mêmes, se sont toujours montrées absolument incapables de réaliser. Par leur puissance uniquement destructive, elles agissent comme ces microbes qui activent la dissolution des corps débilités ou des cadavres. Quand l'édifice d'une civilisation est vermoulu, ce sont toujours les foules qui en amènent l'écroulement. C'est alors qu'apparaît leur principal rôle, et que, pour un instant, la philosophie du nombre semble la seule philosophie de l'histoire.",
+      "sha256": "c19471196d942a5a2d014475ae196637a78e1352f3250efb5ed774a6713dad66"
+    },
+    {
+      "id": "INTRO-P015",
+      "text": "En sera-t-il de même pour notre civilisation? C'est ce [p. 7] que nous pouvons craindre, mais c'est ce que nous ne pouvons encore savoir.",
+      "sha256": "92325363d81522e19a6e69f52c8ddfcc90299e849b795d2d29e5f7fdd987f6fd"
+    },
+    {
+      "id": "INTRO-P017",
+      "text": "Ces foules, dont on commence à tant parler, nous les connaissons bien peu. Les psychologues professionnels, ayant vécu loin d'elles, les ont toujours ignorées, et quand ils s'en sont occupés, dans ces derniers temps, ce n'a été qu'au point de vue des crimes qu'elles peuvent commettre. Sans doute il existe des foules criminelles, mais il existe aussi des foules vertueuses, des foules héroïques, et encore bien d'autres. Les crimes des foules ne constituent qu'un cas particulier de leur psychologie, et on ne connaît pas plus la constitution mentale des foules en étudiant seulement leurs crimes, qu'on ne connaîtrait celle d'un individu en décrivant seulement ses vices.",
+      "sha256": "31aae61155d693a2b6b52049662ab5839e4015e7e37e4059695c19f1fbfab7b2"
+    },
+    {
+      "id": "PREF-P010",
+      "text": "D'autres motifs encore contribuent à lui dicter cette réserve. La complexité des faits sociaux est telle qu'il est impossible de les embrasser dans leur ensemble, et de prévoir les effets de leur influence réciproque. Il semble aussi que derrière les faits visibles se cachent parfois des milliers de causes invisibles. Les phénomènes sociaux visibles paraissent être la résultante d'un immense travail inconscient, inaccessible le plus souvent à notre analyse. On peut comparer les phénomènes perceptibles aux vagues qui viennent traduire à la surface de l'océan les bouleversements souterrains dont il est le siège, et que nous ne connaissons pas. Observées dans la plupart de leurs actes, les foules font preuve le plus souvent d'une mentalité singulièrement inférieure; mais il est d'autres actes aussi où elles paraissent guidées par ces forces mystérieuses que les anciens appelaient destin, nature, providence, que nous appelons voix des morts, et dont nous ne saurions méconnaître la puissance, bien que nous ignorions leur [p. VI] essence. Il semblerait parfois que dans le sein des nations se trouvent des forces latentes qui les guident. Qu'y a-t-il, par exemple, de plus compliqué, de plus logique, de plus merveilleux qu'une langue? Et d'où sort cependant cette chose si bien organisée et si subtile, sinon de l'âme inconsciente des foules? Les académies les plus savantes, les grammairiens les plus estimés ne font qu'enregistrer péniblement les lois qui régissent ces langues, et seraient totalement incapables de les créer. Même pour les idées de génie des grands hommes, sommes-nous bien certains qu'elles soient exclusivement leur œuvre? Sans doute elles sont toujours créées par des esprits solitaires; mais les milliers de grains de poussière qui forment l'alluvion où ces idées ont germé, n'est-ce pas l'âme des foules qui les a formés?",
+      "sha256": "8e842979fd922d1201549a490b604ef76c92321536f56ed7e6a88d04180c7233"
+    }
+  ],
+  "limits_zh": "P060–072连续十三段37个原典句级单位，含P064-S01句号结尾名词性陈述，独立标unit_type，不冒称有完整限定动词。P059、INTRO-P013–015/P017及PREF-P010完整辅助不重计；本轮397+37=434精选，非全文。LB30/LB04/LB16旧段级分析和既有辅助段不重算。文明/种族等级措辞均归作者，历史周期和宗教例子未独立通史核验。"
+}
