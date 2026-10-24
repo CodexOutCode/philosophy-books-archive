@@ -901,6 +901,22 @@
       "path": "../02-annotations/sentence-samples/N28-leadership-dependence-reading.md",
       "status": "selected_text_analysis",
       "revision_trigger": "若独立偏好、及时替代或自主协调证据改变类型/角色依赖/求奴役的桥接，则回修对应句析及LB21条件，不以阶段编号代判断。"
+    },
+    {
+      "id": "D-N29-ELECTION",
+      "kind": "sentence_dossier",
+      "label": "承诺/证据责任/监督：21句",
+      "anchors": [
+        "B3C4-P003",
+        "B3C4-P004",
+        "B3C4-P005",
+        "B3C4-P006",
+        "B3C4-P007",
+        "B3C4-P008"
+      ],
+      "path": "../02-annotations/sentence-samples/N29-election-promises-reading.md",
+      "status": "selected_text_analysis",
+      "revision_trigger": "若独立监督、责任约束或证据回应反例改变全称适用范围，回修对应句析及LB28条件并保旧记录。"
     }
   ],
   "edges": [
@@ -1738,6 +1754,13 @@
       "target": "LB-21",
       "type": "sentence_precision",
       "revision_trigger": "若已排除威慑和资源中断的领袖缺席证据支持角色依赖，或自主协调反例限制普遍依赖，重核本句册是否需实质修订LB21，保旧判定记录。"
+    },
+    {
+      "id": "E-N29-LB28",
+      "source": "D-N29-ELECTION",
+      "target": "LB-28",
+      "type": "sentence_precision",
+      "revision_trigger": "若原文话语归属或独立监督材料改变承诺/从不监督链，评估LB28是否需实质修订；制度保留不自动验证心理命题。"
     }
   ]
 }

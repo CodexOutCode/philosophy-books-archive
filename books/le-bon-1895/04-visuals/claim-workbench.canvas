@@ -584,6 +584,15 @@
       "width": 500,
       "height": 200,
       "text": "N28：信念/组织依赖/求奴役26句\n346精选29组，关联LB21旧分析\n02-annotations/sentence-samples/N28-leadership-dependence-reading.md"
+    },
+    {
+      "id": "D-N29-ELECTION",
+      "type": "text",
+      "x": 0,
+      "y": 12650,
+      "width": 500,
+      "height": 200,
+      "text": "N29：承诺/证据责任/监督21句\n367精选30组，关联LB28旧分析\n02-annotations/sentence-samples/N29-election-promises-reading.md"
     }
   ],
   "edges": [
@@ -1522,6 +1531,12 @@
       "fromNode": "D-N28-LEADERSHIP",
       "toNode": "LB-21",
       "label": "类型与组织条件不等天性需要"
+    },
+    {
+      "id": "E-N29-LB28",
+      "fromNode": "D-N29-ELECTION",
+      "toNode": "LB-28",
+      "label": "工具性建议/事实证据/制度取舍分层"
     }
   ]
 }

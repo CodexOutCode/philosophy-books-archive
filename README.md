@@ -83,3 +83,6 @@
 
 ## N28：信念与组织依赖
 [原书路线](books/le-bon-1895/READING-ROUTE.md)｜[26句正文](books/le-bon-1895/02-annotations/sentence-samples/N28-leadership-dependence-reading.md)｜[28页读本](books/le-bon-1895/04-visuals/N28-leadership-dependence-reading.pdf)。346精选29组，保类型例外与替代条件，行为不能直接证明求奴役偏好。
+
+## N29：承诺与证据责任
+[原书路线](books/le-bon-1895/READING-ROUTE.md)｜[21句正文](books/le-bon-1895/02-annotations/sentence-samples/N29-election-promises-reading.md)｜[23页读本](books/le-bon-1895/04-visuals/N29-election-promises-reading.pdf)。367精选30组，批评工具性建议和监督全称，不转现实竞选策略。
