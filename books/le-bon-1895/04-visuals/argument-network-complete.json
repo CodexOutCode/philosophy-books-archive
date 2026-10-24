@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "scope": "30 claim annotations + ten empirical sources + two N04 sentence dossiers; editorial relations, not a causal graph",
+  "scope": "30 original claims with later evidence and selected-sentence dossiers; editorial relations, not a causal graph",
   "nodes": [
     {
       "id": "LB-01",
@@ -649,6 +649,22 @@
       "status": "editorial_close_reading_not_new_empirical_evidence",
       "revision_trigger": "原文/表或比较指标证据可修订",
       "path": "02-annotations/sentence-samples/N10-classification-reading.md"
+    },
+    {
+      "id": "D-N11-RESPONSIBILITY",
+      "kind": "sentence_dossier",
+      "label": "命名、义务感与自动机前提：15句",
+      "anchors": [
+        "B3C2-P003",
+        "B3C2-P004",
+        "B3C2-P005",
+        "B3C2-P006",
+        "B3C2-P007",
+        "B3C2-P008"
+      ],
+      "path": "../02-annotations/sentence-samples/N11-responsibility-reading.md",
+      "status": "selected_text_analysis_not_full_book",
+      "revision_trigger": "核时间/意识状态/引用归属，保留多种解释"
     }
   ],
   "edges": [
@@ -1359,6 +1375,14 @@
       "source_id": "S01",
       "status": "editorial_inference_not_empirical_causality",
       "revision_trigger": "若未深化或归属改变，修订关联"
+    },
+    {
+      "id": "E-N11-LB26",
+      "source": "D-N11-RESPONSIBILITY",
+      "target": "LB-26",
+      "relation": "deepens_sentence_precision",
+      "revision_trigger": "不重算观点；按新证据修订具体解释",
+      "type": "sentence_precision"
     }
   ]
 }
