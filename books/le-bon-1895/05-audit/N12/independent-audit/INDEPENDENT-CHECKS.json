@@ -1,0 +1,936 @@
+{
+  "scope": "Independent local HTML, complete-sentence/excerpt, content, full-page visual, graph and frozen-artifact audit. Not remote verification or external peer review.",
+  "checked_at_utc": "2026-10-24T08:39:18.336281+00:00",
+  "source": {
+    "parser": "independent Python HTMLParser, not project extractor",
+    "encoding": "ISO-8859-1",
+    "html_sha256": "46a176c2bb9bd69e058bc793fa83041d0a88dbd510854d78b5816ff07a7a4442",
+    "all_533_paragraph_hashes_match_index": true
+  },
+  "units": {
+    "complete_sentences": 16,
+    "noncounted_quote_segments": 3,
+    "original_ellipses": 2,
+    "reading_order_units": 19,
+    "checks": [
+      {
+        "id": "B3C3-P003-S01-cfaf0d8fcf3b",
+        "type": "complete_sentence",
+        "exact_html_span": true,
+        "sha_matches": true,
+        "id_suffix_matches": true,
+        "seven_analysis_fields": true,
+        "span": {
+          "start_inclusive": 0,
+          "end_exclusive": 133
+        }
+      },
+      {
+        "id": "B3C3-P003-S02-572dd0c36569",
+        "type": "complete_sentence",
+        "exact_html_span": true,
+        "sha_matches": true,
+        "id_suffix_matches": true,
+        "seven_analysis_fields": true,
+        "span": {
+          "start_inclusive": 134,
+          "end_exclusive": 209
+        }
+      },
+      {
+        "id": "B3C3-P003-S03-650237ec5298",
+        "type": "complete_sentence",
+        "exact_html_span": true,
+        "sha_matches": true,
+        "id_suffix_matches": true,
+        "seven_analysis_fields": true,
+        "span": {
+          "start_inclusive": 210,
+          "end_exclusive": 357
+        }
+      },
+      {
+        "id": "B3C3-P003-S04-c8ae2b9c8415",
+        "type": "complete_sentence",
+        "exact_html_span": true,
+        "sha_matches": true,
+        "id_suffix_matches": true,
+        "seven_analysis_fields": true,
+        "span": {
+          "start_inclusive": 358,
+          "end_exclusive": 529
+        }
+      },
+      {
+        "id": "B3C3-P004-S01-492edbf3976f",
+        "type": "complete_sentence",
+        "exact_html_span": true,
+        "sha_matches": true,
+        "id_suffix_matches": true,
+        "seven_analysis_fields": true,
+        "span": {
+          "start_inclusive": 0,
+          "end_exclusive": 187
+        }
+      },
+      {
+        "id": "B3C3-P004-S02-77287232f843",
+        "type": "complete_sentence",
+        "exact_html_span": true,
+        "sha_matches": true,
+        "id_suffix_matches": true,
+        "seven_analysis_fields": true,
+        "span": {
+          "start_inclusive": 188,
+          "end_exclusive": 582
+        }
+      },
+      {
+        "id": "B3C3-P004-S03-f9e80677c9ad",
+        "type": "complete_sentence",
+        "exact_html_span": true,
+        "sha_matches": true,
+        "id_suffix_matches": true,
+        "seven_analysis_fields": true,
+        "span": {
+          "start_inclusive": 583,
+          "end_exclusive": 808
+        }
+      },
+      {
+        "id": "B3C3-P004-S04-1b5e42212ce7",
+        "type": "complete_sentence",
+        "exact_html_span": true,
+        "sha_matches": true,
+        "id_suffix_matches": true,
+        "seven_analysis_fields": true,
+        "span": {
+          "start_inclusive": 809,
+          "end_exclusive": 909
+        }
+      },
+      {
+        "id": "B3C3-P004-S05-39dd84b4e54d",
+        "type": "complete_sentence",
+        "exact_html_span": true,
+        "sha_matches": true,
+        "id_suffix_matches": true,
+        "seven_analysis_fields": true,
+        "span": {
+          "start_inclusive": 910,
+          "end_exclusive": 1063
+        }
+      },
+      {
+        "id": "B3C3-P004-S06-6d7950116e65",
+        "type": "complete_sentence",
+        "exact_html_span": true,
+        "sha_matches": true,
+        "id_suffix_matches": true,
+        "seven_analysis_fields": true,
+        "span": {
+          "start_inclusive": 1064,
+          "end_exclusive": 1187
+        }
+      },
+      {
+        "id": "B3C3-P004-S07-2a6b8b7b016e",
+        "type": "complete_sentence",
+        "exact_html_span": true,
+        "sha_matches": true,
+        "id_suffix_matches": true,
+        "seven_analysis_fields": true,
+        "span": {
+          "start_inclusive": 1188,
+          "end_exclusive": 1304
+        }
+      },
+      {
+        "id": "B3C3-P006-S01-5909029085b8",
+        "type": "complete_sentence",
+        "exact_html_span": true,
+        "sha_matches": true,
+        "id_suffix_matches": true,
+        "seven_analysis_fields": true,
+        "span": {
+          "start_inclusive": 0,
+          "end_exclusive": 126
+        }
+      },
+      {
+        "id": "B3C3-P006-S02-7396e7857fb4",
+        "type": "complete_sentence",
+        "exact_html_span": true,
+        "sha_matches": true,
+        "id_suffix_matches": true,
+        "seven_analysis_fields": true,
+        "span": {
+          "start_inclusive": 127,
+          "end_exclusive": 325
+        }
+      },
+      {
+        "id": "B3C3-P006-S03-39ec66c63eab",
+        "type": "complete_sentence",
+        "exact_html_span": true,
+        "sha_matches": true,
+        "id_suffix_matches": true,
+        "seven_analysis_fields": true,
+        "span": {
+          "start_inclusive": 326,
+          "end_exclusive": 580
+        }
+      },
+      {
+        "id": "B3C3-P006-S04-7d6f6dc9acaf",
+        "type": "complete_sentence",
+        "exact_html_span": true,
+        "sha_matches": true,
+        "id_suffix_matches": true,
+        "seven_analysis_fields": true,
+        "span": {
+          "start_inclusive": 581,
+          "end_exclusive": 677
+        }
+      },
+      {
+        "id": "B3C3-P006-S05-a2631ce45ef9",
+        "type": "complete_sentence",
+        "exact_html_span": true,
+        "sha_matches": true,
+        "id_suffix_matches": true,
+        "seven_analysis_fields": true,
+        "span": {
+          "start_inclusive": 678,
+          "end_exclusive": 902
+        }
+      },
+      {
+        "id": "B3C3-P005-Q01-cda4f5a84abb",
+        "type": "quoted_excerpt_segment",
+        "exact_html_span": true,
+        "sha_matches": true,
+        "id_suffix_matches": true,
+        "seven_analysis_fields": true,
+        "span": {
+          "start_inclusive": 0,
+          "end_exclusive": 215
+        }
+      },
+      {
+        "id": "B3C3-P005-Q02-b89a8bfe319b",
+        "type": "quoted_excerpt_segment",
+        "exact_html_span": true,
+        "sha_matches": true,
+        "id_suffix_matches": true,
+        "seven_analysis_fields": true,
+        "span": {
+          "start_inclusive": 216,
+          "end_exclusive": 363
+        }
+      },
+      {
+        "id": "B3C3-P005-Q03-a546546d5a24",
+        "type": "quoted_excerpt_segment",
+        "exact_html_span": true,
+        "sha_matches": true,
+        "id_suffix_matches": true,
+        "seven_analysis_fields": true,
+        "span": {
+          "start_inclusive": 364,
+          "end_exclusive": 641
+        }
+      }
+    ]
+  },
+  "paragraph_checks": [
+    {
+      "id": "B3C3-P003",
+      "unit_count": 4,
+      "reconstructs_entire_paragraph": true,
+      "nonoverlapping_ordered_spans": true
+    },
+    {
+      "id": "B3C3-P004",
+      "unit_count": 7,
+      "reconstructs_entire_paragraph": true,
+      "nonoverlapping_ordered_spans": true
+    },
+    {
+      "id": "B3C3-P005",
+      "unit_count": 3,
+      "reconstructs_entire_paragraph": true,
+      "nonoverlapping_ordered_spans": true
+    },
+    {
+      "id": "B3C3-P006",
+      "unit_count": 5,
+      "reconstructs_entire_paragraph": true,
+      "nonoverlapping_ordered_spans": true
+    }
+  ],
+  "context_checks": [
+    {
+      "id": "B3C3-P002",
+      "exact_html_text": true,
+      "sha_matches_index": true
+    },
+    {
+      "id": "B3C3-P003",
+      "exact_html_text": true,
+      "sha_matches_index": true
+    },
+    {
+      "id": "B3C3-P004",
+      "exact_html_text": true,
+      "sha_matches_index": true
+    },
+    {
+      "id": "B3C3-P005",
+      "exact_html_text": true,
+      "sha_matches_index": true
+    },
+    {
+      "id": "B3C3-P006",
+      "exact_html_text": true,
+      "sha_matches_index": true
+    },
+    {
+      "id": "B3C3-P007",
+      "exact_html_text": true,
+      "sha_matches_index": true
+    },
+    {
+      "id": "B3C3-P008",
+      "exact_html_text": true,
+      "sha_matches_index": true
+    },
+    {
+      "id": "B3C3-P009",
+      "exact_html_text": true,
+      "sha_matches_index": true
+    },
+    {
+      "id": "B3C3-P015",
+      "exact_html_text": true,
+      "sha_matches_index": true
+    },
+    {
+      "id": "B3C3-P016",
+      "exact_html_text": true,
+      "sha_matches_index": true
+    }
+  ],
+  "aggregate": {
+    "sets": [
+      {
+        "stage": "R03",
+        "actual_complete_sentences": 11,
+        "recorded_complete_sentences": 11,
+        "sha_matches": true,
+        "dossiers": 3
+      },
+      {
+        "stage": "N04",
+        "actual_complete_sentences": 22,
+        "recorded_complete_sentences": 22,
+        "sha_matches": true,
+        "dossiers": 2
+      },
+      {
+        "stage": "N06",
+        "actual_complete_sentences": 14,
+        "recorded_complete_sentences": 14,
+        "sha_matches": true,
+        "dossiers": 1
+      },
+      {
+        "stage": "N07",
+        "actual_complete_sentences": 20,
+        "recorded_complete_sentences": 20,
+        "sha_matches": true,
+        "dossiers": 1
+      },
+      {
+        "stage": "N08",
+        "actual_complete_sentences": 18,
+        "recorded_complete_sentences": 18,
+        "sha_matches": true,
+        "dossiers": 1
+      },
+      {
+        "stage": "N09",
+        "actual_complete_sentences": 15,
+        "recorded_complete_sentences": 15,
+        "sha_matches": true,
+        "dossiers": 1
+      },
+      {
+        "stage": "N10",
+        "actual_complete_sentences": 13,
+        "recorded_complete_sentences": 13,
+        "sha_matches": true,
+        "dossiers": 1
+      },
+      {
+        "stage": "N11",
+        "actual_complete_sentences": 15,
+        "recorded_complete_sentences": 15,
+        "sha_matches": true,
+        "dossiers": 1
+      },
+      {
+        "stage": "N12",
+        "actual_complete_sentences": 16,
+        "recorded_complete_sentences": 16,
+        "sha_matches": true,
+        "dossiers": 1
+      }
+    ],
+    "old_complete_sentences": 128,
+    "new_complete_sentences": 16,
+    "total_unique_complete_sentences": 144,
+    "new_vs_old_duplicate_hashes": 0,
+    "dossiers": 12,
+    "full_book_coverage": false
+  },
+  "pdf": {
+    "pages": 21,
+    "sha256": "4d7b6da4076c802fb240b94288c03bdd27b9895b622e07efdad23dc9aca3d589",
+    "unit_pages": [
+      {
+        "page": 2,
+        "id": "B3C3-P003-S01-cfaf0d8fcf3b",
+        "correct_unit_id": true,
+        "complete_french_text": true,
+        "all_analysis_fields": true,
+        "png_exists": true
+      },
+      {
+        "page": 3,
+        "id": "B3C3-P003-S02-572dd0c36569",
+        "correct_unit_id": true,
+        "complete_french_text": true,
+        "all_analysis_fields": true,
+        "png_exists": true
+      },
+      {
+        "page": 4,
+        "id": "B3C3-P003-S03-650237ec5298",
+        "correct_unit_id": true,
+        "complete_french_text": true,
+        "all_analysis_fields": true,
+        "png_exists": true
+      },
+      {
+        "page": 5,
+        "id": "B3C3-P003-S04-c8ae2b9c8415",
+        "correct_unit_id": true,
+        "complete_french_text": true,
+        "all_analysis_fields": true,
+        "png_exists": true
+      },
+      {
+        "page": 6,
+        "id": "B3C3-P004-S01-492edbf3976f",
+        "correct_unit_id": true,
+        "complete_french_text": true,
+        "all_analysis_fields": true,
+        "png_exists": true
+      },
+      {
+        "page": 7,
+        "id": "B3C3-P004-S02-77287232f843",
+        "correct_unit_id": true,
+        "complete_french_text": true,
+        "all_analysis_fields": true,
+        "png_exists": true
+      },
+      {
+        "page": 8,
+        "id": "B3C3-P004-S03-f9e80677c9ad",
+        "correct_unit_id": true,
+        "complete_french_text": true,
+        "all_analysis_fields": true,
+        "png_exists": true
+      },
+      {
+        "page": 9,
+        "id": "B3C3-P004-S04-1b5e42212ce7",
+        "correct_unit_id": true,
+        "complete_french_text": true,
+        "all_analysis_fields": true,
+        "png_exists": true
+      },
+      {
+        "page": 10,
+        "id": "B3C3-P004-S05-39dd84b4e54d",
+        "correct_unit_id": true,
+        "complete_french_text": true,
+        "all_analysis_fields": true,
+        "png_exists": true
+      },
+      {
+        "page": 11,
+        "id": "B3C3-P004-S06-6d7950116e65",
+        "correct_unit_id": true,
+        "complete_french_text": true,
+        "all_analysis_fields": true,
+        "png_exists": true
+      },
+      {
+        "page": 12,
+        "id": "B3C3-P004-S07-2a6b8b7b016e",
+        "correct_unit_id": true,
+        "complete_french_text": true,
+        "all_analysis_fields": true,
+        "png_exists": true
+      },
+      {
+        "page": 13,
+        "id": "B3C3-P005-Q01-cda4f5a84abb",
+        "correct_unit_id": true,
+        "complete_french_text": true,
+        "all_analysis_fields": true,
+        "png_exists": true
+      },
+      {
+        "page": 14,
+        "id": "B3C3-P005-Q02-b89a8bfe319b",
+        "correct_unit_id": true,
+        "complete_french_text": true,
+        "all_analysis_fields": true,
+        "png_exists": true
+      },
+      {
+        "page": 15,
+        "id": "B3C3-P005-Q03-a546546d5a24",
+        "correct_unit_id": true,
+        "complete_french_text": true,
+        "all_analysis_fields": true,
+        "png_exists": true
+      },
+      {
+        "page": 16,
+        "id": "B3C3-P006-S01-5909029085b8",
+        "correct_unit_id": true,
+        "complete_french_text": true,
+        "all_analysis_fields": true,
+        "png_exists": true
+      },
+      {
+        "page": 17,
+        "id": "B3C3-P006-S02-7396e7857fb4",
+        "correct_unit_id": true,
+        "complete_french_text": true,
+        "all_analysis_fields": true,
+        "png_exists": true
+      },
+      {
+        "page": 18,
+        "id": "B3C3-P006-S03-39ec66c63eab",
+        "correct_unit_id": true,
+        "complete_french_text": true,
+        "all_analysis_fields": true,
+        "png_exists": true
+      },
+      {
+        "page": 19,
+        "id": "B3C3-P006-S04-7d6f6dc9acaf",
+        "correct_unit_id": true,
+        "complete_french_text": true,
+        "all_analysis_fields": true,
+        "png_exists": true
+      },
+      {
+        "page": 20,
+        "id": "B3C3-P006-S05-a2631ce45ef9",
+        "correct_unit_id": true,
+        "complete_french_text": true,
+        "all_analysis_fields": true,
+        "png_exists": true
+      }
+    ],
+    "all_21_pages_rendered_and_visually_inspected": true,
+    "visual_defects_found": 0,
+    "render_dpi": 100,
+    "final_render_directory": "render-final",
+    "final_changed_pages": [
+      14
+    ],
+    "other_20_pages_pixel_identical": true,
+    "final_page_14_reinspected": true,
+    "module_svg_rendered_and_visually_inspected": true
+  },
+  "graph": {
+    "module_nodes": 12,
+    "module_edges": 12,
+    "canvas_labels_endpoints_and_relationships_match": true,
+    "svg_node_edge_counts_match": true,
+    "all_anchors_source_ids_and_revision_triggers_present": true,
+    "main_nodes": 49,
+    "main_edges": 96,
+    "not_causal_estimates": true,
+    "third_party_app_import_tested": false
+  },
+  "history": {
+    "baseline_main": "d2073ae0515d9fb88d8af88a291973b22b97aa5a",
+    "baseline_files": 217,
+    "unchanged_baseline_files": 207,
+    "changed_baseline_files": 10,
+    "baseline_source": "Parent-supplied previously verified GitHub blob listing; auditor did not newly verify remote.",
+    "protected_old_files_checked": 89,
+    "all_protected_old_files_unchanged": true,
+    "changed_old_paths": [
+      {
+        "path": "README.md",
+        "expected_git_blob": "b6ef28fd7609561ad4560ee4246f9807ba385ccb",
+        "actual_git_blob": "ab5411ecb9a481ecb577b9092dc96a02d917b620",
+        "unchanged": false
+      },
+      {
+        "path": "books/le-bon-1895/00-control/ACCEPTANCE-LOG.md",
+        "expected_git_blob": "c1f18c6160cc70bb710ca62578b6a85a88d6cab2",
+        "actual_git_blob": "b5f1240e811a64653d4b23eaf7d1c82a39c572a1",
+        "unchanged": false
+      },
+      {
+        "path": "books/le-bon-1895/00-control/HANDOFF.md",
+        "expected_git_blob": "539aea29a05d27b4d088ad694f3570f17a4fc18d",
+        "actual_git_blob": "9ec9b58cbe5c283c04d0262a6dc410486993fd37",
+        "unchanged": false
+      },
+      {
+        "path": "books/le-bon-1895/00-control/TODO.md",
+        "expected_git_blob": "60d6deab1cc691347fc7f7af6b405ddb09d36c30",
+        "actual_git_blob": "a0004cee9379790802e115a7e046127308b67c59",
+        "unchanged": false
+      },
+      {
+        "path": "books/le-bon-1895/02-annotations/sentence-samples/ALL-SAMPLES.json",
+        "expected_git_blob": "5bc4fa071b680b0d09e8a6db6900dc0de5fd2683",
+        "actual_git_blob": "99c07407fb6a771f4495722ee2a45995b3e43253",
+        "unchanged": false
+      },
+      {
+        "path": "books/le-bon-1895/02-annotations/sentence-samples/ALL-SAMPLES.md",
+        "expected_git_blob": "29b195c1e375877fe0513274e7ef4121a9ff03c7",
+        "actual_git_blob": "ef3021111ed5b0adfc4b0deedd3f97c6befee8a8",
+        "unchanged": false
+      },
+      {
+        "path": "books/le-bon-1895/04-visuals/argument-network-complete.json",
+        "expected_git_blob": "3014ed9ee0db7a77c0def78c0eb8427ee3c036e6",
+        "actual_git_blob": "3222fd405b2b1c406af07e3cf69d4ff84cf31fd5",
+        "unchanged": false
+      },
+      {
+        "path": "books/le-bon-1895/04-visuals/claim-workbench.canvas",
+        "expected_git_blob": "af411e661fbda2681ab2095881bb9545423811dd",
+        "actual_git_blob": "961a826186df36a1422b2d6be1b637d0e8fe1835",
+        "unchanged": false
+      },
+      {
+        "path": "books/le-bon-1895/READING-ROUTE.md",
+        "expected_git_blob": "60477f89648a305f312d496280cdf0ebd1fd48b8",
+        "actual_git_blob": "0ecfd00a8fafec79b6a69063abee581fabd5aea9",
+        "unchanged": false
+      },
+      {
+        "path": "books/le-bon-1895/tools/validate.py",
+        "expected_git_blob": "97ccef0a5c2b25129a1fb4e1088f9c4fe6fcb81a",
+        "actual_git_blob": "92ff8479b85370d7a4724503f6feb37026715393",
+        "unchanged": false
+      }
+    ]
+  },
+  "local_links": [
+    {
+      "file": "READING-ROUTE.md",
+      "target": "04-visuals/annotated-reader-30.pdf",
+      "exists": true
+    },
+    {
+      "file": "READING-ROUTE.md",
+      "target": "02-annotations/sentence-samples/README.md",
+      "exists": true
+    },
+    {
+      "file": "READING-ROUTE.md",
+      "target": "02-annotations/sentence-samples/N06-hierarchy-reading.md",
+      "exists": true
+    },
+    {
+      "file": "READING-ROUTE.md",
+      "target": "02-annotations/sentence-samples/N07-observation-reading.md",
+      "exists": true
+    },
+    {
+      "file": "READING-ROUTE.md",
+      "target": "02-annotations/sentence-samples/N08-repetition-reading.md",
+      "exists": true
+    },
+    {
+      "file": "READING-ROUTE.md",
+      "target": "02-annotations/sentence-samples/N09-prestige-reading.md",
+      "exists": true
+    },
+    {
+      "file": "READING-ROUTE.md",
+      "target": "02-annotations/sentence-samples/N04-institution-reading.md",
+      "exists": true
+    },
+    {
+      "file": "READING-ROUTE.md",
+      "target": "02-annotations/sentence-samples/N10-classification-reading.md",
+      "exists": true
+    },
+    {
+      "file": "READING-ROUTE.md",
+      "target": "01-sources/classification-table.json",
+      "exists": true
+    },
+    {
+      "file": "READING-ROUTE.md",
+      "target": "01-sources/N10-CLASSIFICATION-TABLE.json",
+      "exists": true
+    },
+    {
+      "file": "READING-ROUTE.md",
+      "target": "02-annotations/sentence-samples/N11-responsibility-reading.md",
+      "exists": true
+    },
+    {
+      "file": "READING-ROUTE.md",
+      "target": "04-visuals/N11-responsibility-reading.pdf",
+      "exists": true
+    },
+    {
+      "file": "READING-ROUTE.md",
+      "target": "02-annotations/sentence-samples/N12-jury-evidence-reading.md",
+      "exists": true
+    },
+    {
+      "file": "READING-ROUTE.md",
+      "target": "04-visuals/N12-jury-evidence-reading.pdf",
+      "exists": true
+    },
+    {
+      "file": "READING-ROUTE.md",
+      "target": "02-annotations/sentence-samples/ALL-SAMPLES.json",
+      "exists": true
+    },
+    {
+      "file": "READING-ROUTE.md",
+      "target": "02-annotations/sentence-samples/ALL-SAMPLES.md",
+      "exists": true
+    },
+    {
+      "file": "READING-ROUTE.md",
+      "target": "01-sources/",
+      "exists": true
+    },
+    {
+      "file": "READING-ROUTE.md",
+      "target": "05-audit/",
+      "exists": true
+    },
+    {
+      "file": "READING-ROUTE.md",
+      "target": "00-control/TODO.md",
+      "exists": true
+    },
+    {
+      "file": "READING-ROUTE.md",
+      "target": "00-control/HANDOFF.md",
+      "exists": true
+    },
+    {
+      "file": "00-control/TODO.md",
+      "target": "../READING-ROUTE.md",
+      "exists": true
+    },
+    {
+      "file": "02-annotations/sentence-samples/ALL-SAMPLES.md",
+      "target": "README.md",
+      "exists": true
+    },
+    {
+      "file": "02-annotations/sentence-samples/ALL-SAMPLES.md",
+      "target": "N04-institution-reading.md",
+      "exists": true
+    },
+    {
+      "file": "02-annotations/sentence-samples/ALL-SAMPLES.md",
+      "target": "N04-institution-units.json",
+      "exists": true
+    },
+    {
+      "file": "02-annotations/sentence-samples/ALL-SAMPLES.md",
+      "target": "../../04-visuals/N04-institution-close-reading.pdf",
+      "exists": true
+    },
+    {
+      "file": "02-annotations/sentence-samples/ALL-SAMPLES.md",
+      "target": "ALL-SAMPLES.json",
+      "exists": true
+    },
+    {
+      "file": "02-annotations/sentence-samples/ALL-SAMPLES.md",
+      "target": "N06-hierarchy-reading.md",
+      "exists": true
+    },
+    {
+      "file": "02-annotations/sentence-samples/ALL-SAMPLES.md",
+      "target": "N06-hierarchy-units.json",
+      "exists": true
+    },
+    {
+      "file": "02-annotations/sentence-samples/ALL-SAMPLES.md",
+      "target": "../../04-visuals/N06-hierarchy-reading.pdf",
+      "exists": true
+    },
+    {
+      "file": "02-annotations/sentence-samples/ALL-SAMPLES.md",
+      "target": "N07-observation-reading.md",
+      "exists": true
+    },
+    {
+      "file": "02-annotations/sentence-samples/ALL-SAMPLES.md",
+      "target": "N07-observation-units.json",
+      "exists": true
+    },
+    {
+      "file": "02-annotations/sentence-samples/ALL-SAMPLES.md",
+      "target": "../../04-visuals/N07-observation-reading.pdf",
+      "exists": true
+    },
+    {
+      "file": "02-annotations/sentence-samples/ALL-SAMPLES.md",
+      "target": "N08-repetition-reading.md",
+      "exists": true
+    },
+    {
+      "file": "02-annotations/sentence-samples/ALL-SAMPLES.md",
+      "target": "N08-repetition-units.json",
+      "exists": true
+    },
+    {
+      "file": "02-annotations/sentence-samples/ALL-SAMPLES.md",
+      "target": "../../04-visuals/N08-repetition-reading.pdf",
+      "exists": true
+    },
+    {
+      "file": "02-annotations/sentence-samples/ALL-SAMPLES.md",
+      "target": "N09-prestige-reading.md",
+      "exists": true
+    },
+    {
+      "file": "02-annotations/sentence-samples/ALL-SAMPLES.md",
+      "target": "N09-prestige-units.json",
+      "exists": true
+    },
+    {
+      "file": "02-annotations/sentence-samples/ALL-SAMPLES.md",
+      "target": "../../04-visuals/N09-prestige-reading.pdf",
+      "exists": true
+    },
+    {
+      "file": "02-annotations/sentence-samples/ALL-SAMPLES.md",
+      "target": "../../READING-ROUTE.md",
+      "exists": true
+    },
+    {
+      "file": "02-annotations/sentence-samples/ALL-SAMPLES.md",
+      "target": "N10-classification-reading.md",
+      "exists": true
+    },
+    {
+      "file": "02-annotations/sentence-samples/ALL-SAMPLES.md",
+      "target": "N10-classification-units.json",
+      "exists": true
+    },
+    {
+      "file": "02-annotations/sentence-samples/ALL-SAMPLES.md",
+      "target": "../../04-visuals/N10-classification-reading.pdf",
+      "exists": true
+    },
+    {
+      "file": "02-annotations/sentence-samples/ALL-SAMPLES.md",
+      "target": "N11-responsibility-reading.md",
+      "exists": true
+    },
+    {
+      "file": "02-annotations/sentence-samples/ALL-SAMPLES.md",
+      "target": "N11-responsibility-units.json",
+      "exists": true
+    },
+    {
+      "file": "02-annotations/sentence-samples/ALL-SAMPLES.md",
+      "target": "../../04-visuals/N11-responsibility-reading.pdf",
+      "exists": true
+    },
+    {
+      "file": "02-annotations/sentence-samples/ALL-SAMPLES.md",
+      "target": "N12-jury-evidence-reading.md",
+      "exists": true
+    },
+    {
+      "file": "02-annotations/sentence-samples/ALL-SAMPLES.md",
+      "target": "N12-jury-evidence-units.json",
+      "exists": true
+    },
+    {
+      "file": "02-annotations/sentence-samples/ALL-SAMPLES.md",
+      "target": "../../04-visuals/N12-jury-evidence-reading.pdf",
+      "exists": true
+    }
+  ],
+  "reviewed_file_sha256": {
+    "00-control/N12-PLAN.md": "8efb004ff5496aa1a59adb60ccc6cb58eebf87152543fd202ee429dbcfdf1c89",
+    "00-control/HANDOFF.md": "ad30492610464a1bf60c1b856ec93914668bea88b99e08ab7235e15b7a5ab968",
+    "00-control/TODO.md": "41f06a38d1384181bdbad09b6f288aa457163b95e7ade30e689f5f5de800b742",
+    "READING-ROUTE.md": "3e0ec935760d67a7e4ea2cfe9cc9c75b52fb7351b86318c42e6e761524ad2aa4",
+    "02-annotations/annotations.json": "3f701b85f70821c0aeddffbfabf5f666440ccc6df11ae605588f2604c5022ea2",
+    "01-sources/paragraph-index.json": "dd2cea3179de09c5f5e5cce2c919f38c390a168fa84b81e6e5e5631ada5c9c0d",
+    "02-annotations/sentence-samples/N12-jury-evidence-units.json": "be062c48c9d6ebe4bb7290a1c99a8939edbaef3c64b6022451c1736eca64fc72",
+    "02-annotations/sentence-samples/N12-jury-evidence-reading.md": "8ceea85ad60a78503f584474d3bd2c5bf9808fc924f9802ccfa198dc72759e4e",
+    "02-annotations/sentence-samples/ALL-SAMPLES.json": "71e04aae1362b4b84018781093e203a1be8b731827115afd9237da61f1a53350",
+    "02-annotations/sentence-samples/ALL-SAMPLES.md": "4528d59ca5a9c53958ba3e81a558c78b6581bf603f2be937b8f26dc9049754bb",
+    "03-comparisons/N12-ARGUMENT-REVIEW.md": "a0ddbc3e76fde20423c6321289209035813339b383a007d19a1c1bbeb572a54f",
+    "04-visuals/N12-argument-controls.json": "99baa48f0a197622d31549b5e9a16e2ebca13baeebab23c371b71cb82bd34027",
+    "04-visuals/N12-argument-controls.canvas": "6ec097e5fd5a55bbae05da352a1861f2c8c8e470f7df8eabfa96034dd85ff1ad",
+    "04-visuals/N12-argument-controls.dot": "515fb4f7660a8ead3c7581093bec816f5024a047b5407e111a7d6accf5bf46d4",
+    "04-visuals/N12-argument-controls.svg": "eac6efcc43446dbf31ba6145872a029eb05a4868f4297b472fd931d6542c5ee3",
+    "04-visuals/N12-jury-evidence-reading.pdf": "4d7b6da4076c802fb240b94288c03bdd27b9895b622e07efdad23dc9aca3d589",
+    "04-visuals/argument-network-complete.json": "e464ca83d3793928257bc1d7c6108b028ff4578318cb62d9fbd77663376df0ba",
+    "04-visuals/claim-workbench.canvas": "8df835cb4a47c91de5d21f4413cb2c74ff6078d0e84109d24108c2bc58ba5ef7",
+    "tools/validate_n12.py": "a0697a4899c9b22f12a569bc69796d56f0f26b0a2a0b3d0c300c49558a35cae8",
+    "tools/render_jury_evidence_reader.py": "d74a0ad9257cc7f2f64d419fa2f7d89a76c67a9341acd6906e6a4335d0559622"
+  },
+  "resolved_findings": [
+    {
+      "id": "N12-A01",
+      "description": "P005-Q01 named absent ils; corrected to original qui/leur in JSON, Markdown and rendered page 13.",
+      "resolved": true
+    },
+    {
+      "id": "N12-A02",
+      "description": "P005-Q02 translated moins importants as commercial size. Refined to less prominent merchants while preserving possible status/scale interpretation in analysis; JSON/Markdown/PDF synchronized. Final page 14 reinspected; the other 20 pages are raster-identical.",
+      "resolved": true
+    }
+  ],
+  "unresolved_blocking_findings": [],
+  "local_acceptance": {
+    "passed": true,
+    "local_score": 90,
+    "local_possible": 90,
+    "remote_possible": 10,
+    "remote_verified": false
+  },
+  "limits": [
+    "No independent verification of quoted memoir or historical jury statistics.",
+    "No contemporary legal advice, causal empirical validation, external peer review or third-party Canvas application compatibility claim.",
+    "The 3 quote units deliberately do not count as complete sentences; 144 is selected reading coverage, not full-book progress."
+  ]
+}

@@ -1,0 +1,276 @@
+{
+  "title": "N12 陪审构成与解释竞争",
+  "not_causal_estimates": true,
+  "nodes": [
+    {
+      "id": "N12-SCOPE",
+      "label": "只考察重罪法庭这一类",
+      "kind": "scope",
+      "anchors": [
+        "B3C3-P003"
+      ],
+      "source_id": "S01",
+      "status": "editorial_reading_historical_statistics_unverified",
+      "revision_trigger": "核原文范围/指标与独立比较材料，不以未知补造统计或全错结论"
+    },
+    {
+      "id": "N12-CLASS",
+      "label": "类别命名不能自证心理特征",
+      "kind": "classification",
+      "anchors": [
+        "B3C3-P003"
+      ],
+      "source_id": "S01",
+      "status": "editorial_reading_historical_statistics_unverified",
+      "revision_trigger": "核原文范围/指标与独立比较材料，不以未知补造统计或全错结论"
+    },
+    {
+      "id": "N12-WEAK",
+      "label": "影响小与零作用不是同强度",
+      "kind": "quantifier",
+      "anchors": [
+        "B3C3-P004"
+      ],
+      "source_id": "S01",
+      "status": "editorial_reading_historical_statistics_unverified",
+      "revision_trigger": "核原文范围/指标与独立比较材料，不以未知补造统计或全错结论"
+    },
+    {
+      "id": "N12-PROXY",
+      "label": "职业/阶层不能直接替代能力",
+      "kind": "proxy_gap",
+      "anchors": [
+        "B3C3-P004"
+      ],
+      "source_id": "S01",
+      "status": "editorial_reading_historical_statistics_unverified",
+      "revision_trigger": "核原文范围/指标与独立比较材料，不以未知补造统计或全错结论"
+    },
+    {
+      "id": "N12-COMPARE",
+      "label": "跨时期构成与结果：比较条件",
+      "kind": "comparison",
+      "anchors": [
+        "B3C3-P004"
+      ],
+      "source_id": "S01",
+      "status": "editorial_reading_historical_statistics_unverified",
+      "revision_trigger": "核原文范围/指标与独立比较材料，不以未知补造统计或全错结论"
+    },
+    {
+      "id": "N12-IDENTICAL",
+      "label": "所谓相同：指标未定义",
+      "kind": "measurement",
+      "anchors": [
+        "B3C3-P004"
+      ],
+      "source_id": "S01",
+      "status": "editorial_reading_historical_statistics_unverified",
+      "revision_trigger": "核原文范围/指标与独立比较材料，不以未知补造统计或全错结论"
+    },
+    {
+      "id": "N12-WITNESS",
+      "label": "反立场证言仍需来源独立性",
+      "kind": "evidence",
+      "anchors": [
+        "B3C3-P004"
+      ],
+      "source_id": "S01",
+      "status": "editorial_reading_historical_statistics_unverified",
+      "revision_trigger": "核原文范围/指标与独立比较材料，不以未知补造统计或全错结论"
+    },
+    {
+      "id": "N12-VOICE",
+      "label": "省略引文中的角色/热忱解释",
+      "kind": "source_voice",
+      "anchors": [
+        "B3C3-P005"
+      ],
+      "source_id": "S01",
+      "status": "editorial_reading_historical_statistics_unverified",
+      "revision_trigger": "核原文范围/指标与独立比较材料，不以未知补造统计或全错结论"
+    },
+    {
+      "id": "N12-SELECT",
+      "label": "采结论拒解释可合理但须理由",
+      "kind": "mechanism_choice",
+      "anchors": [
+        "B3C3-P006"
+      ],
+      "source_id": "S01",
+      "status": "editorial_reading_historical_statistics_unverified",
+      "revision_trigger": "核原文范围/指标与独立比较材料，不以未知补造统计或全错结论"
+    },
+    {
+      "id": "N12-EXPERT",
+      "label": "不同意解释≠无相关知识",
+      "kind": "circularity_risk",
+      "anchors": [
+        "B3C3-P006"
+      ],
+      "source_id": "S01",
+      "status": "editorial_reading_historical_statistics_unverified",
+      "revision_trigger": "核原文范围/指标与独立比较材料，不以未知补造统计或全错结论"
+    },
+    {
+      "id": "N12-PRACTICE",
+      "label": "放弃策略≠已证明零效用",
+      "kind": "inference",
+      "anchors": [
+        "B3C3-P006"
+      ],
+      "source_id": "S01",
+      "status": "editorial_reading_historical_statistics_unverified",
+      "revision_trigger": "核原文范围/指标与独立比较材料，不以未知补造统计或全错结论"
+    },
+    {
+      "id": "N12-QUALITY",
+      "label": "不变与不更好/坏需区分",
+      "kind": "outcome_boundary",
+      "anchors": [
+        "B3C3-P006"
+      ],
+      "source_id": "S01",
+      "status": "editorial_reading_historical_statistics_unverified",
+      "revision_trigger": "核原文范围/指标与独立比较材料，不以未知补造统计或全错结论"
+    }
+  ],
+  "edges": [
+    {
+      "id": "N12-E01",
+      "source": "N12-SCOPE",
+      "target": "N12-CLASS",
+      "relation": "对象限定再分类",
+      "anchors": [
+        "B3C3-P003"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "据原文/独立指标修订关系，编辑箭头非实证因果"
+    },
+    {
+      "id": "N12-E02",
+      "source": "N12-CLASS",
+      "target": "N12-WEAK",
+      "relation": "心理特征转到构成作用",
+      "anchors": [
+        "B3C3-P003",
+        "B3C3-P004"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "据原文/独立指标修订关系，编辑箭头非实证因果"
+    },
+    {
+      "id": "N12-E03",
+      "source": "N12-WEAK",
+      "target": "N12-PROXY",
+      "relation": "强弱判断需能力指标",
+      "anchors": [
+        "B3C3-P004"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "据原文/独立指标修订关系，编辑箭头非实证因果"
+    },
+    {
+      "id": "N12-E04",
+      "source": "N12-PROXY",
+      "target": "N12-COMPARE",
+      "relation": "代理映射之外还需可比性",
+      "anchors": [
+        "B3C3-P004"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "据原文/独立指标修订关系，编辑箭头非实证因果"
+    },
+    {
+      "id": "N12-E05",
+      "source": "N12-COMPARE",
+      "target": "N12-IDENTICAL",
+      "relation": "输出相同未给单位/精度",
+      "anchors": [
+        "B3C3-P004"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "据原文/独立指标修订关系，编辑箭头非实证因果"
+    },
+    {
+      "id": "N12-E06",
+      "source": "N12-IDENTICAL",
+      "target": "N12-WITNESS",
+      "relation": "诉诸反立场证言",
+      "anchors": [
+        "B3C3-P004"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "据原文/独立指标修订关系，编辑箭头非实证因果"
+    },
+    {
+      "id": "N12-E07",
+      "source": "N12-WITNESS",
+      "target": "N12-VOICE",
+      "relation": "署名引文并非独立数表",
+      "anchors": [
+        "B3C3-P004",
+        "B3C3-P005"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "据原文/独立指标修订关系，编辑箭头非实证因果"
+    },
+    {
+      "id": "N12-E08",
+      "source": "N12-VOICE",
+      "target": "N12-SELECT",
+      "relation": "保留候选机制再审否定理由",
+      "anchors": [
+        "B3C3-P005",
+        "B3C3-P006"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "据原文/独立指标修订关系，编辑箭头非实证因果"
+    },
+    {
+      "id": "N12-E09",
+      "source": "N12-SELECT",
+      "target": "N12-EXPERT",
+      "relation": "知识资格评价需独立依据",
+      "anchors": [
+        "B3C3-P006"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "据原文/独立指标修订关系，编辑箭头非实证因果"
+    },
+    {
+      "id": "N12-E10",
+      "source": "N12-EXPERT",
+      "target": "N12-PRACTICE",
+      "relation": "策略故事未充分诊断知识",
+      "anchors": [
+        "B3C3-P006"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "据原文/独立指标修订关系，编辑箭头非实证因果"
+    },
+    {
+      "id": "N12-E11",
+      "source": "N12-PRACTICE",
+      "target": "N12-QUALITY",
+      "relation": "停止/不变到零效用的桥",
+      "anchors": [
+        "B3C3-P006"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "据原文/独立指标修订关系，编辑箭头非实证因果"
+    },
+    {
+      "id": "N12-E12",
+      "source": "N12-QUALITY",
+      "target": "N12-IDENTICAL",
+      "relation": "质量与分布不是同一指标",
+      "anchors": [
+        "B3C3-P006",
+        "B3C3-P004"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "据原文/独立指标修订关系，编辑箭头非实证因果"
+    }
+  ]
+}

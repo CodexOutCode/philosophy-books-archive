@@ -665,6 +665,20 @@
       "path": "../02-annotations/sentence-samples/N11-responsibility-reading.md",
       "status": "selected_text_analysis_not_full_book",
       "revision_trigger": "核时间/意识状态/引用归属，保留多种解释"
+    },
+    {
+      "id": "D-N12-JURY-EVIDENCE",
+      "kind": "sentence_dossier",
+      "label": "陪审构成与解释竞争：16句+3引文单元",
+      "anchors": [
+        "B3C3-P003",
+        "B3C3-P004",
+        "B3C3-P005",
+        "B3C3-P006"
+      ],
+      "path": "../02-annotations/sentence-samples/N12-jury-evidence-reading.md",
+      "status": "selected_text_analysis_not_full_book",
+      "revision_trigger": "原始统计或引文核验可修订具体桥梁，不改强弱范围"
     }
   ],
   "edges": [
@@ -1383,6 +1397,13 @@
       "relation": "deepens_sentence_precision",
       "revision_trigger": "不重算观点；按新证据修订具体解释",
       "type": "sentence_precision"
+    },
+    {
+      "id": "E-N12-LB27",
+      "source": "D-N12-JURY-EVIDENCE",
+      "target": "LB-27",
+      "type": "sentence_precision",
+      "revision_trigger": "不重算观点，按独立证据修订解释"
     }
   ]
 }
