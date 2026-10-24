@@ -1,0 +1,162 @@
+{
+  "nodes": [
+    {
+      "id": "N25-SPECIAL",
+      "type": "text",
+      "x": 0,
+      "y": 0,
+      "width": 380,
+      "height": 180,
+      "text": "共有/专属须独立比较条件\nB1C1-P012"
+    },
+    {
+      "id": "N25-SELECT",
+      "type": "text",
+      "x": 430,
+      "y": 0,
+      "width": 380,
+      "height": 180,
+      "text": "研究次序不等重要性已证\nB1C1-P012"
+    },
+    {
+      "id": "N25-STATE",
+      "type": "text",
+      "x": 860,
+      "y": 0,
+      "width": 380,
+      "height": 180,
+      "text": "转化条件不宜以结果循环定义\nB1C1-P013"
+    },
+    {
+      "id": "N25-SOUL",
+      "type": "text",
+      "x": 0,
+      "y": 230,
+      "width": 380,
+      "height": 180,
+      "text": "某种心灵的描述与因果用法分开\nB1C1-P013"
+    },
+    {
+      "id": "N25-ACTION",
+      "type": "text",
+      "x": 430,
+      "y": 230,
+      "width": 380,
+      "height": 180,
+      "text": "产生观念与转成行动不同\nB1C1-P013"
+    },
+    {
+      "id": "N25-CELLS",
+      "type": "text",
+      "x": 860,
+      "y": 230,
+      "width": 380,
+      "height": 180,
+      "text": "细胞示例不独证心理机制\nB1C1-P013"
+    },
+    {
+      "id": "N25-CHEMISTRY",
+      "type": "text",
+      "x": 0,
+      "y": 460,
+      "width": 380,
+      "height": 180,
+      "text": "化学组合不独证实际心理关系\nB1C1-P014"
+    },
+    {
+      "id": "N25-AVERAGE",
+      "type": "text",
+      "x": 430,
+      "y": 460,
+      "width": 380,
+      "height": 180,
+      "text": "非相加解释不等所有汇总无用\nB1C1-P014"
+    },
+    {
+      "id": "N25-SPENCER",
+      "type": "text",
+      "x": 860,
+      "y": 460,
+      "width": 380,
+      "height": 180,
+      "text": "对手归属未独核不先判错误\nB1C1-P014"
+    },
+    {
+      "id": "N25-CAUSE",
+      "type": "text",
+      "x": 0,
+      "y": 690,
+      "width": 380,
+      "height": 180,
+      "text": "观察差异与发现原因不同\nB1C1-P015"
+    }
+  ],
+  "edges": [
+    {
+      "id": "N25-E01",
+      "fromNode": "N25-SPECIAL",
+      "toNode": "N25-SELECT",
+      "label": "N25-E01 / 专属对象选择不自动证重要"
+    },
+    {
+      "id": "N25-E02",
+      "fromNode": "N25-SELECT",
+      "toNode": "N25-STATE",
+      "label": "N25-E02 / 观察特征须不预设结论"
+    },
+    {
+      "id": "N25-E03",
+      "fromNode": "N25-STATE",
+      "toNode": "N25-SOUL",
+      "label": "N25-E03 / 状态定义与因果命名分开"
+    },
+    {
+      "id": "N25-E04",
+      "fromNode": "N25-SOUL",
+      "toNode": "N25-ACTION",
+      "label": "N25-E04 / 总体描述不抹个体过程"
+    },
+    {
+      "id": "N25-E05",
+      "fromNode": "N25-ACTION",
+      "toNode": "N25-CELLS",
+      "label": "N25-E05 / 不同层次不能凭比拟合一"
+    },
+    {
+      "id": "N25-E06",
+      "fromNode": "N25-CELLS",
+      "toNode": "N25-CHEMISTRY",
+      "label": "N25-E06 / 两例说明可能不独证心理机制"
+    },
+    {
+      "id": "N25-E07",
+      "fromNode": "N25-CHEMISTRY",
+      "toNode": "N25-AVERAGE",
+      "label": "N25-E07 / 组合机制与统计汇总不同"
+    },
+    {
+      "id": "N25-E08",
+      "fromNode": "N25-SPENCER",
+      "toNode": "N25-AVERAGE",
+      "label": "N25-E08 / 先核原命题再判相加框架"
+    },
+    {
+      "id": "N25-E09",
+      "fromNode": "N25-AVERAGE",
+      "toNode": "N25-CAUSE",
+      "label": "N25-E09 / 否定简单解释不等已有替代机制"
+    },
+    {
+      "id": "N25-E10",
+      "fromNode": "N25-CAUSE",
+      "toNode": "N25-SOUL",
+      "label": "N25-E10 / 作者承认原因难知限制命名解释"
+    },
+    {
+      "id": "N25-E11",
+      "fromNode": "N25-CAUSE",
+      "toNode": "N25-SPECIAL",
+      "label": "N25-E11 / 观察容易仍需特征/基线证据"
+    }
+  ]
+}

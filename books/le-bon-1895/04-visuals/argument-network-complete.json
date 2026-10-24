@@ -840,6 +840,20 @@
       "path": "../02-annotations/sentence-samples/N24-revolution-conservatism-reading.md",
       "status": "selected_text_analysis",
       "revision_trigger": "回看LB13旧问题，强全称与反事实条件须可检验"
+    },
+    {
+      "id": "D-N25-COLLECTIVE",
+      "kind": "sentence_dossier",
+      "label": "整体性质与类比边界：7句",
+      "anchors": [
+        "B1C1-P012",
+        "B1C1-P013",
+        "B1C1-P014",
+        "B1C1-P015"
+      ],
+      "path": "../02-annotations/sentence-samples/N25-collective-analogy-reading.md",
+      "status": "selected_text_analysis",
+      "revision_trigger": "回看LB07旧问题，观察与原因/示例与证明不混同"
     }
   ],
   "edges": [
@@ -1649,6 +1663,13 @@
       "target": "LB-13",
       "type": "sentence_precision",
       "revision_trigger": "短时行为/长时结果/制度实质分层"
+    },
+    {
+      "id": "E-N25-LB07",
+      "source": "D-N25-COLLECTIVE",
+      "target": "LB-07",
+      "type": "sentence_precision",
+      "revision_trigger": "整体描述/机制与类比分层"
     }
   ]
 }

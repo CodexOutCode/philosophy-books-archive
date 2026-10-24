@@ -1,0 +1,244 @@
+{
+  "title": "N25 整体性质、类比与原因边界",
+  "not_causal_estimates": true,
+  "nodes": [
+    {
+      "id": "N25-SPECIAL",
+      "label": "共有/专属须独立比较条件",
+      "kind": "scope",
+      "anchors": [
+        "B1C1-P012"
+      ],
+      "source_id": "S01",
+      "status": "textual_analysis_not_modern_emergence_proof",
+      "revision_trigger": "区分描述/机制/示例，独立界定群体与个体比较条件"
+    },
+    {
+      "id": "N25-SELECT",
+      "label": "研究次序不等重要性已证",
+      "kind": "research_selection",
+      "anchors": [
+        "B1C1-P012"
+      ],
+      "source_id": "S01",
+      "status": "textual_analysis_not_modern_emergence_proof",
+      "revision_trigger": "区分描述/机制/示例，独立界定群体与个体比较条件"
+    },
+    {
+      "id": "N25-STATE",
+      "label": "转化条件不宜以结果循环定义",
+      "kind": "definition",
+      "anchors": [
+        "B1C1-P013"
+      ],
+      "source_id": "S01",
+      "status": "textual_analysis_not_modern_emergence_proof",
+      "revision_trigger": "区分描述/机制/示例，独立界定群体与个体比较条件"
+    },
+    {
+      "id": "N25-SOUL",
+      "label": "某种心灵的描述与因果用法分开",
+      "kind": "concept_boundary",
+      "anchors": [
+        "B1C1-P013"
+      ],
+      "source_id": "S01",
+      "status": "textual_analysis_not_modern_emergence_proof",
+      "revision_trigger": "区分描述/机制/示例，独立界定群体与个体比较条件"
+    },
+    {
+      "id": "N25-ACTION",
+      "label": "产生观念与转成行动不同",
+      "kind": "mechanism",
+      "anchors": [
+        "B1C1-P013"
+      ],
+      "source_id": "S01",
+      "status": "textual_analysis_not_modern_emergence_proof",
+      "revision_trigger": "区分描述/机制/示例，独立界定群体与个体比较条件"
+    },
+    {
+      "id": "N25-CELLS",
+      "label": "细胞示例不独证心理机制",
+      "kind": "analogy",
+      "anchors": [
+        "B1C1-P013"
+      ],
+      "source_id": "S01",
+      "status": "textual_analysis_not_modern_emergence_proof",
+      "revision_trigger": "区分描述/机制/示例，独立界定群体与个体比较条件"
+    },
+    {
+      "id": "N25-CHEMISTRY",
+      "label": "化学组合不独证实际心理关系",
+      "kind": "analogy",
+      "anchors": [
+        "B1C1-P014"
+      ],
+      "source_id": "S01",
+      "status": "textual_analysis_not_modern_emergence_proof",
+      "revision_trigger": "区分描述/机制/示例，独立界定群体与个体比较条件"
+    },
+    {
+      "id": "N25-AVERAGE",
+      "label": "非相加解释不等所有汇总无用",
+      "kind": "measurement",
+      "anchors": [
+        "B1C1-P014"
+      ],
+      "source_id": "S01",
+      "status": "textual_analysis_not_modern_emergence_proof",
+      "revision_trigger": "区分描述/机制/示例，独立界定群体与个体比较条件"
+    },
+    {
+      "id": "N25-SPENCER",
+      "label": "对手归属未独核不先判错误",
+      "kind": "attribution",
+      "anchors": [
+        "B1C1-P014"
+      ],
+      "source_id": "S01",
+      "status": "textual_analysis_not_modern_emergence_proof",
+      "revision_trigger": "区分描述/机制/示例，独立界定群体与个体比较条件"
+    },
+    {
+      "id": "N25-CAUSE",
+      "label": "观察差异与发现原因不同",
+      "kind": "epistemic_boundary",
+      "anchors": [
+        "B1C1-P015"
+      ],
+      "source_id": "S01",
+      "status": "textual_analysis_not_modern_emergence_proof",
+      "revision_trigger": "区分描述/机制/示例，独立界定群体与个体比较条件"
+    }
+  ],
+  "edges": [
+    {
+      "id": "N25-E01",
+      "source": "N25-SPECIAL",
+      "target": "N25-SELECT",
+      "relation": "专属对象选择不自动证重要",
+      "anchors": [
+        "B1C1-P012"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "可撤销编辑关系，不是新因果实证"
+    },
+    {
+      "id": "N25-E02",
+      "source": "N25-SELECT",
+      "target": "N25-STATE",
+      "relation": "观察特征须不预设结论",
+      "anchors": [
+        "B1C1-P012",
+        "B1C1-P013"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "可撤销编辑关系，不是新因果实证"
+    },
+    {
+      "id": "N25-E03",
+      "source": "N25-STATE",
+      "target": "N25-SOUL",
+      "relation": "状态定义与因果命名分开",
+      "anchors": [
+        "B1C1-P013"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "可撤销编辑关系，不是新因果实证"
+    },
+    {
+      "id": "N25-E04",
+      "source": "N25-SOUL",
+      "target": "N25-ACTION",
+      "relation": "总体描述不抹个体过程",
+      "anchors": [
+        "B1C1-P013"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "可撤销编辑关系，不是新因果实证"
+    },
+    {
+      "id": "N25-E05",
+      "source": "N25-ACTION",
+      "target": "N25-CELLS",
+      "relation": "不同层次不能凭比拟合一",
+      "anchors": [
+        "B1C1-P013"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "可撤销编辑关系，不是新因果实证"
+    },
+    {
+      "id": "N25-E06",
+      "source": "N25-CELLS",
+      "target": "N25-CHEMISTRY",
+      "relation": "两例说明可能不独证心理机制",
+      "anchors": [
+        "B1C1-P013",
+        "B1C1-P014"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "可撤销编辑关系，不是新因果实证"
+    },
+    {
+      "id": "N25-E07",
+      "source": "N25-CHEMISTRY",
+      "target": "N25-AVERAGE",
+      "relation": "组合机制与统计汇总不同",
+      "anchors": [
+        "B1C1-P014"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "可撤销编辑关系，不是新因果实证"
+    },
+    {
+      "id": "N25-E08",
+      "source": "N25-SPENCER",
+      "target": "N25-AVERAGE",
+      "relation": "先核原命题再判相加框架",
+      "anchors": [
+        "B1C1-P014"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "可撤销编辑关系，不是新因果实证"
+    },
+    {
+      "id": "N25-E09",
+      "source": "N25-AVERAGE",
+      "target": "N25-CAUSE",
+      "relation": "否定简单解释不等已有替代机制",
+      "anchors": [
+        "B1C1-P014",
+        "B1C1-P015"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "可撤销编辑关系，不是新因果实证"
+    },
+    {
+      "id": "N25-E10",
+      "source": "N25-CAUSE",
+      "target": "N25-SOUL",
+      "relation": "作者承认原因难知限制命名解释",
+      "anchors": [
+        "B1C1-P015",
+        "B1C1-P013"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "可撤销编辑关系，不是新因果实证"
+    },
+    {
+      "id": "N25-E11",
+      "source": "N25-CAUSE",
+      "target": "N25-SPECIAL",
+      "relation": "观察容易仍需特征/基线证据",
+      "anchors": [
+        "B1C1-P015",
+        "B1C1-P012"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "可撤销编辑关系，不是新因果实证"
+    }
+  ]
+}

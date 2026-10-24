@@ -1,7 +1,7 @@
 {
   "scope": "Selected complete-sentence close readings, not full-book sentence coverage",
-  "dossier_count": 25,
-  "complete_sentence_count": 280,
+  "dossier_count": 26,
+  "complete_sentence_count": 287,
   "full_book_sentence_coverage": false,
   "sets": [
     {
@@ -172,6 +172,14 @@
       "dossiers": 1,
       "complete_sentences": 13,
       "sha256": "a83ea9b47336c6e199f053ada668eebda85409b5ec8de374c3057c85b1e013df"
+    },
+    {
+      "stage": "N25",
+      "path": "N25-collective-analogy-units.json",
+      "reader": "../../04-visuals/N25-collective-analogy-reading.pdf",
+      "dossiers": 1,
+      "complete_sentences": 7,
+      "sha256": "59bd2cef6594db1ab22a5d4128142224f7bb1c09468e33fa6a7c48383d8bfbcf"
     }
   ]
 }
