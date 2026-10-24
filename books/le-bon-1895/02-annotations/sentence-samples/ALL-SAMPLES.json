@@ -1,7 +1,7 @@
 {
   "scope": "Selected complete-sentence close readings, not full-book sentence coverage",
-  "dossier_count": 10,
-  "complete_sentence_count": 113,
+  "dossier_count": 11,
+  "complete_sentence_count": 128,
   "full_book_sentence_coverage": false,
   "sets": [
     {
@@ -59,6 +59,14 @@
       "dossiers": 1,
       "complete_sentences": 13,
       "sha256": "625a101ecefb52f1d8cf564ad7d5eafdc2a2e028dcf6ccb2781e3b3e13a1c6a7"
+    },
+    {
+      "stage": "N11",
+      "path": "N11-responsibility-units.json",
+      "reader": "../../04-visuals/N11-responsibility-reading.pdf",
+      "dossiers": 1,
+      "complete_sentences": 15,
+      "sha256": "416b3558aa843428bb80ae92ef461b20f242003fedba62faa2cf2b1c70ced7e7"
     }
   ]
 }

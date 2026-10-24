@@ -422,6 +422,15 @@
       "width": 400,
       "height": 230,
       "text": "N10 分类/责任感/本书范围\nB3C1-P015–P020连续13句+原分类表\n深化LB-25，表行不计句数"
+    },
+    {
+      "id": "D-N11-RESPONSIBILITY",
+      "type": "text",
+      "x": 0,
+      "y": 6350,
+      "width": 500,
+      "height": 200,
+      "text": "N11：命名/义务感/自动机前提，15句。\n02-annotations/sentence-samples/N11-responsibility-reading.md\n精选非全书，故事未独立核实。"
     }
   ],
   "edges": [
@@ -1252,6 +1261,12 @@
       "fromNode": "D-N10-CLASSIFICATION",
       "toNode": "LB-25",
       "label": "句级精度深化与原表补充"
+    },
+    {
+      "id": "E-N11-LB26",
+      "fromNode": "D-N11-RESPONSIBILITY",
+      "toNode": "LB-26",
+      "label": "句级深化，非新增观点"
     }
   ]
 }

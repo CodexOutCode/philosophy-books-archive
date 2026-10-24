@@ -34,3 +34,6 @@
 
 ## N10分类与责任感
 [13句正文](books/le-bon-1895/02-annotations/sentence-samples/N10-classification-reading.md)｜[16页读本含既有原表](books/le-bon-1895/04-visuals/N10-classification-reading.pdf)。113精选句，表行不计句数；B3C1-T01早已存在，本轮仅增强来源证据。
+
+## N11：命名、义务感与自动机前提
+[六段15句正文](books/le-bon-1895/02-annotations/sentence-samples/N11-responsibility-reading.md)与[17页读本](books/le-bon-1895/04-visuals/N11-responsibility-reading.pdf)。当前128精选句，非全书覆盖率；含必要历史暴力原句，不扩写，不作现代法律个案判断。

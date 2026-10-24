@@ -1,0 +1,87 @@
+[
+  {
+    "page": 1,
+    "same_raster": true,
+    "final_png_sha256": "406c603a41c807296c5d85012b7b91025ff6c261cc3718f635d2dc1573de3d99"
+  },
+  {
+    "page": 2,
+    "same_raster": true,
+    "final_png_sha256": "01f3febf89192551d585e2376ef01b03791b9a011157942a4c301d34119e5af1"
+  },
+  {
+    "page": 3,
+    "same_raster": true,
+    "final_png_sha256": "3f998132d261f9e318e923500163d8cc963c23f839dcc1a19368ec7570ac3792"
+  },
+  {
+    "page": 4,
+    "same_raster": true,
+    "final_png_sha256": "a6610918a4088a1c0db4d359b955610b09f4eecb101883235c57fe3fa2c0c2b3"
+  },
+  {
+    "page": 5,
+    "same_raster": true,
+    "final_png_sha256": "c1cbafa496b55dd30d829a725c95487f174b446fda7c7635a95aabb806a29ca9"
+  },
+  {
+    "page": 6,
+    "same_raster": false,
+    "final_png_sha256": "f035fcdcf71f8624616d1e0ce77118ef22bb31d8cb23f94b60942c3078d873e8"
+  },
+  {
+    "page": 7,
+    "same_raster": true,
+    "final_png_sha256": "50619448bb246cf492889af29d37ed37ba7815d702e97d9f5fc8e36102b6f30a"
+  },
+  {
+    "page": 8,
+    "same_raster": true,
+    "final_png_sha256": "9dcf3a290a1bd240c9361926631f3dd83e8be628f10afc9b2f34c11c933ac02e"
+  },
+  {
+    "page": 9,
+    "same_raster": true,
+    "final_png_sha256": "798c61a8965070e1ccc5a3198ecb1af280f90f8bd8b3542ef04d2a1eaf2117f6"
+  },
+  {
+    "page": 10,
+    "same_raster": true,
+    "final_png_sha256": "a8dbdf69b7f8c04e7ff6f8f28332efa839296df8a1b030c4d47688ed0e3d41e7"
+  },
+  {
+    "page": 11,
+    "same_raster": true,
+    "final_png_sha256": "84cb011170b8f59a231ed70944eebdab88b5c5d7e8ae29370f8a6705eaf055ee"
+  },
+  {
+    "page": 12,
+    "same_raster": true,
+    "final_png_sha256": "c627b6b0310701a49a5695747f3bda2486f96424e3eb6ef19449d4a3a86f35ef"
+  },
+  {
+    "page": 13,
+    "same_raster": true,
+    "final_png_sha256": "2a6d6b1162522cfb66b1af3110552161a80acffab12f53c9e7e0400faacd797d"
+  },
+  {
+    "page": 14,
+    "same_raster": false,
+    "final_png_sha256": "bb3248369150ff0a30cc2a3ac6ab120d3427e60dbd07e2eb86efc0d0520be8a3"
+  },
+  {
+    "page": 15,
+    "same_raster": true,
+    "final_png_sha256": "c9a27f108b5846f3bddc15dafc8c0f160810f9c6211bd7b0f1811f3abe8343e4"
+  },
+  {
+    "page": 16,
+    "same_raster": true,
+    "final_png_sha256": "000f74abff5b6243d9de2442bcb47de5e5a0f919c03f47c4fba4dcf86a3a3e74"
+  },
+  {
+    "page": 17,
+    "same_raster": true,
+    "final_png_sha256": "364d0bae0ce2fcf76640388e3680b34bdfce4e275068e747978a887c36971645"
+  }
+]
