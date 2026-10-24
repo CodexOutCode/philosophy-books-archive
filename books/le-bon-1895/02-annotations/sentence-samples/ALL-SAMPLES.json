@@ -1,7 +1,7 @@
 {
   "scope": "Selected complete-sentence close readings, not full-book sentence coverage",
-  "dossier_count": 17,
-  "complete_sentence_count": 202,
+  "dossier_count": 18,
+  "complete_sentence_count": 213,
   "full_book_sentence_coverage": false,
   "sets": [
     {
@@ -116,6 +116,14 @@
       "dossiers": 1,
       "complete_sentences": 12,
       "sha256": "72cd7436563160d650409869e7ac3ef7f981bf366bbe31c018fe17d10aab54e5"
+    },
+    {
+      "stage": "N18",
+      "path": "N18-belief-decline-units.json",
+      "reader": "../../04-visuals/N18-belief-decline-reading.pdf",
+      "dossiers": 1,
+      "complete_sentences": 11,
+      "sha256": "07fd248575445dbad5913eb1f27fbf0cbab550a71b3fbbeadd2442abf3b648ce"
     }
   ]
 }

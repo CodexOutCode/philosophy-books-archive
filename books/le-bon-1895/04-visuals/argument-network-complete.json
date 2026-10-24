@@ -745,6 +745,19 @@
       "path": "../02-annotations/sentence-samples/N17-theatre-recognition-reading.md",
       "status": "selected_text_analysis_not_empirical_finding",
       "revision_trigger": "信念、情绪、行动与时间条件分开，未核故事不当实验"
+    },
+    {
+      "id": "D-N18-DECLINE",
+      "kind": "sentence_dossier",
+      "label": "信念衰退与制度滞后：11句",
+      "anchors": [
+        "B2C4-P007",
+        "B2C4-P008",
+        "B2C4-P009"
+      ],
+      "path": "../02-annotations/sentence-samples/N18-belief-decline-reading.md",
+      "status": "selected_text_analysis_not_historical_verification",
+      "revision_trigger": "条件、观测指标与预测分开，保留近乎/完全与时间限制"
     }
   ],
   "edges": [
@@ -1505,6 +1518,13 @@
       "target": "LB-14",
       "type": "sentence_precision",
       "revision_trigger": "旧LB14已有概括，增加精度不新增观点"
+    },
+    {
+      "id": "E-N18-LB24",
+      "source": "D-N18-DECLINE",
+      "target": "LB-24",
+      "type": "sentence_precision",
+      "revision_trigger": "旧LB13/LB24已有概括，新增精度非新观点"
     }
   ]
 }

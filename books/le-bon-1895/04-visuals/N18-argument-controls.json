@@ -1,0 +1,243 @@
+{
+  "title": "N18 信念衰退与制度滞后",
+  "not_causal_estimates": true,
+  "nodes": [
+    {
+      "id": "N18-LAYERS",
+      "label": "短暂/持久与形成/消除难度分开",
+      "kind": "classification",
+      "anchors": [
+        "B2C4-P007"
+      ],
+      "source_id": "S01",
+      "status": "editorial_analysis_not_historical_verification",
+      "revision_trigger": "按条件/指标/预测分层修订，不擅设量化阈值，不将隐喻当已测状态"
+    },
+    {
+      "id": "N18-USUALLY",
+      "label": "通常必要代价不等每次必然",
+      "kind": "qualification",
+      "anchors": [
+        "B2C4-P007"
+      ],
+      "source_id": "S01",
+      "status": "editorial_analysis_not_historical_verification",
+      "revision_trigger": "按条件/指标/预测分层修订，不擅设量化阈值，不将隐喻当已测状态"
+    },
+    {
+      "id": "N18-DECLINE",
+      "label": "近乎失力是前提，不从成功倒推",
+      "kind": "condition",
+      "anchors": [
+        "B2C4-P007"
+      ],
+      "source_id": "S01",
+      "status": "editorial_analysis_not_historical_verification",
+      "revision_trigger": "按条件/指标/预测分层修订，不擅设量化阈值，不将隐喻当已测状态"
+    },
+    {
+      "id": "N18-RESIDUE",
+      "label": "接受衰退与习俗残留可能分层",
+      "kind": "mechanism_hypothesis",
+      "anchors": [
+        "B2C4-P007"
+      ],
+      "source_id": "S01",
+      "status": "editorial_analysis_not_historical_verification",
+      "revision_trigger": "按条件/指标/预测分层修订，不擅设量化阈值，不将隐喻当已测状态"
+    },
+    {
+      "id": "N18-APHORISM",
+      "label": "革命始/信念终是压缩解释",
+      "kind": "rhetorical_summary",
+      "anchors": [
+        "B2C4-P007"
+      ],
+      "source_id": "S01",
+      "status": "editorial_analysis_not_historical_verification",
+      "revision_trigger": "按条件/指标/预测分层修订，不擅设量化阈值，不将隐喻当已测状态"
+    },
+    {
+      "id": "N18-MARKER",
+      "label": "价值受争议是死亡预兆主张",
+      "kind": "prediction",
+      "anchors": [
+        "B2C4-P008"
+      ],
+      "source_id": "S01",
+      "status": "editorial_analysis_not_historical_verification",
+      "revision_trigger": "按条件/指标/预测分层修订，不擅设量化阈值，不将隐喻当已测状态"
+    },
+    {
+      "id": "N18-FICTION",
+      "label": "虚构标签不能自证经不起审查",
+      "kind": "epistemic_bridge",
+      "anchors": [
+        "B2C4-P008"
+      ],
+      "source_id": "S01",
+      "status": "editorial_analysis_not_historical_verification",
+      "revision_trigger": "按条件/指标/预测分层修订，不擅设量化阈值，不将隐喻当已测状态"
+    },
+    {
+      "id": "N18-LAG",
+      "label": "信念动摇与制度仍强可不同步",
+      "kind": "lag",
+      "anchors": [
+        "B2C4-P009"
+      ],
+      "source_id": "S01",
+      "status": "editorial_analysis_not_historical_verification",
+      "revision_trigger": "按条件/指标/预测分层修订，不擅设量化阈值，不将隐喻当已测状态"
+    },
+    {
+      "id": "N18-COLLAPSE",
+      "label": "完全失力与很快崩塌需独立识别",
+      "kind": "causal_prediction",
+      "anchors": [
+        "B2C4-P009"
+      ],
+      "source_id": "S01",
+      "status": "editorial_analysis_not_historical_verification",
+      "revision_trigger": "按条件/指标/预测分层修订，不擅设量化阈值，不将隐喻当已测状态"
+    },
+    {
+      "id": "N18-ALL",
+      "label": "尚未例外不等未来不可能",
+      "kind": "historical_scope",
+      "anchors": [
+        "B2C4-P009"
+      ],
+      "source_id": "S01",
+      "status": "editorial_analysis_not_historical_verification",
+      "revision_trigger": "按条件/指标/预测分层修订，不擅设量化阈值，不将隐喻当已测状态"
+    }
+  ],
+  "edges": [
+    {
+      "id": "N18-E01",
+      "source": "N18-LAYERS",
+      "target": "N18-USUALLY",
+      "relation": "持久不按定义必需暴力改变",
+      "anchors": [
+        "B2C4-P007"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "编辑箭头非因果估计，阈值不由分析者擅定"
+    },
+    {
+      "id": "N18-E02",
+      "source": "N18-USUALLY",
+      "target": "N18-DECLINE",
+      "relation": "革命作用还受前置衰退条件",
+      "anchors": [
+        "B2C4-P007"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "编辑箭头非因果估计，阈值不由分析者擅定"
+    },
+    {
+      "id": "N18-E03",
+      "source": "N18-DECLINE",
+      "target": "N18-RESIDUE",
+      "relation": "几乎与完全之间容有残余",
+      "anchors": [
+        "B2C4-P007"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "编辑箭头非因果估计，阈值不由分析者擅定"
+    },
+    {
+      "id": "N18-E04",
+      "source": "N18-RESIDUE",
+      "target": "N18-APHORISM",
+      "relation": "修辞压缩不能抹前述限定",
+      "anchors": [
+        "B2C4-P007"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "编辑箭头非因果估计，阈值不由分析者擅定"
+    },
+    {
+      "id": "N18-E05",
+      "source": "N18-APHORISM",
+      "target": "N18-MARKER",
+      "relation": "变化过程与可识别预兆不同层",
+      "anchors": [
+        "B2C4-P007",
+        "B2C4-P008"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "编辑箭头非因果估计，阈值不由分析者擅定"
+    },
+    {
+      "id": "N18-E06",
+      "source": "N18-MARKER",
+      "target": "N18-FICTION",
+      "relation": "价值争议与审查存续另需桥",
+      "anchors": [
+        "B2C4-P008"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "编辑箭头非因果估计，阈值不由分析者擅定"
+    },
+    {
+      "id": "N18-E07",
+      "source": "N18-FICTION",
+      "target": "N18-LAG",
+      "relation": "认识标签不决定制度时间",
+      "anchors": [
+        "B2C4-P008",
+        "B2C4-P009"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "编辑箭头非因果估计，阈值不由分析者擅定"
+    },
+    {
+      "id": "N18-E08",
+      "source": "N18-LAG",
+      "target": "N18-COLLAPSE",
+      "relation": "强烈动摇与完全失力非同义",
+      "anchors": [
+        "B2C4-P009"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "编辑箭头非因果估计，阈值不由分析者擅定"
+    },
+    {
+      "id": "N18-E09",
+      "source": "N18-COLLAPSE",
+      "target": "N18-ALL",
+      "relation": "支撑物全部到文明全部范围扩大",
+      "anchors": [
+        "B2C4-P009"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "编辑箭头非因果估计，阈值不由分析者擅定"
+    },
+    {
+      "id": "N18-E10",
+      "source": "N18-COLLAPSE",
+      "target": "N18-DECLINE",
+      "relation": "条件不能由结局循环定义",
+      "anchors": [
+        "B2C4-P009",
+        "B2C4-P007"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "编辑箭头非因果估计，阈值不由分析者擅定"
+    },
+    {
+      "id": "N18-E11",
+      "source": "N18-MARKER",
+      "target": "N18-COLLAPSE",
+      "relation": "预示将死不是已经崩塌",
+      "anchors": [
+        "B2C4-P008",
+        "B2C4-P009"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "编辑箭头非因果估计，阈值不由分析者擅定"
+    }
+  ]
+}

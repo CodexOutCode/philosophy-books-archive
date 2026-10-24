@@ -1,0 +1,279 @@
+{
+  "schema_version": "1.0",
+  "title_zh": "信念衰退、讨论预兆与制度滞后",
+  "source": {
+    "id": "S01",
+    "url": "https://www.gutenberg.org/files/24007/24007-h/24007-h.htm",
+    "kind": "公版法文电子转录；历史总论未独立核实，不补造量化阈值"
+  },
+  "coverage": {
+    "new_complete_sentences": 11,
+    "previous_complete_sentences": 202,
+    "total_selected_complete_sentences": 213,
+    "full_book_coverage": false
+  },
+  "dossiers": [
+    {
+      "id": "N18-LB24-BELIEF-DECLINE",
+      "parent_annotation_id": "LB-24",
+      "related_annotation_ids": [
+        "LB-13"
+      ],
+      "paragraph_anchors": [
+        "B2C4-P007",
+        "B2C4-P008",
+        "B2C4-P009"
+      ],
+      "paragraph_sha256_by_anchor": {
+        "B2C4-P007": "4f7466e000ab1ec64614e9e94a6f7a3f7333d109c28579ae4b1144188f352f70",
+        "B2C4-P008": "08fee1eaa44eeb8d8e8f0caf540988ad2f86b37416d83033abb14cb2c45a5856",
+        "B2C4-P009": "39c9c0e10f029cab753c05ae5a2caa8fb64d2d92b8d10fec91a9e29a76e294a1"
+      },
+      "sentence_count": 11,
+      "sentences": [
+        {
+          "translation_zh": "在群体心中建立一种短暂意见十分容易，但建立一种持久信念却十分困难。",
+          "referents_zh": "y回指群体心中；opinion passagère与croyance durable按作者区分，不自动等同真假两类。",
+          "quantifiers_connectives_zh": "très facile/très difficile为强程度比较；passagère/durable指持续性，未给具体时长界限。",
+          "inference_and_hidden_bridge_zh": "短暂与持久可构成有用分层，但持续较久不按定义就必难建立；形成成本、持续时间和传播范围是不同变量。",
+          "descriptive_to_normative_zh": "持久不直接证明正确或道德优越，短暂也不直接等轻率虚假。",
+          "context_and_counterevidence_zh": "P005已列两类，P006把一般信念视为文明骨架；这些是模型背景，不是本句形成难度的独立证据。",
+          "modern_testability_zh": "需区分新生、接受和保持，提出识别问题而非擅设现代时间/人数阈值；本轮不补造数据。",
+          "sentence_id": "B2C4-P007-S01-a63a06582365",
+          "paragraph_anchor": "B2C4-P007",
+          "ordinal_in_paragraph": 1,
+          "exact_text_fr": "Il est très facile d'établir une opinion passagère dans [p. 130] l'âme des foules, mais il est très difficile d'y établir une croyance durable.",
+          "sha256": "a63a06582365f58e164f7a7a1218ad65a04e4e4a5c1ce60a9ba50f58e293dc4c",
+          "span_codepoints": {
+            "start_inclusive": 0,
+            "end_exclusive": 143
+          },
+          "source_id": "S01"
+        },
+        {
+          "translation_zh": "这种持久信念一旦建立起来，也同样很难摧毁。",
+          "referents_zh": "cette dernière指上一句持久信念，不是短暂意见；elle在条件从句仍指该信念。",
+          "quantifiers_connectives_zh": "lorsqu’elle a été établie限定已建立后；fort difficile不等绝对不能改变。",
+          "inference_and_hidden_bridge_zh": "形成难与消除难是两项比较主张，不能由其中一项自动推出另一项；需要不同阶段的证据。",
+          "descriptive_to_normative_zh": "不把难改变转成应该保存，抗改变性不等正当性。",
+          "context_and_counterevidence_zh": "后文承认衰退与消亡，故不能用一项信念变迁就反驳作者“不可能改变”的未说命题。",
+          "modern_testability_zh": "需要清楚何谓建立/摧毁，并允许部分改变和替代；不自行把任何修订都计为消亡或存续。",
+          "sentence_id": "B2C4-P007-S02-34eb4997ca9c",
+          "paragraph_anchor": "B2C4-P007",
+          "ordinal_in_paragraph": 2,
+          "exact_text_fr": "Il est également fort difficile de détruire cette dernière lorsqu'elle a été établie.",
+          "sha256": "34eb4997ca9c5a5bd6b8a21146631812e991850b3f796429c13b63e273a65cbe",
+          "span_codepoints": {
+            "start_inclusive": 144,
+            "end_exclusive": 229
+          },
+          "source_id": "S01"
+        },
+        {
+          "translation_zh": "通常，只有付出暴力革命的代价，才可能改变它。",
+          "referents_zh": "la指该持久信念；on为泛称行动者，不特指政府或所有个人。",
+          "quantifiers_connectives_zh": "le plus souvent保留通常而非总是；ne...que强调该范围内代价条件，不保证革命必使信念改变。",
+          "inference_and_hidden_bridge_zh": "把暴力革命提出为通常必要路径，需要比较非暴力变化及其他过程；即使常共现，也不能单靠共现判因果必要。",
+          "descriptive_to_normative_zh": "这是作者的历史/因果断言，不是本项目的政治行动建议或暴力正当化。",
+          "context_and_counterevidence_zh": "下一句又给革命发挥作用的前置衰退条件，不能把此句读成革命任意制造信念变化。",
+          "modern_testability_zh": "分别问变迁前后时序、有没有可比替代过程；个别例外不直接推翻有通常限定的句子，但频率仍需证据。",
+          "sentence_id": "B2C4-P007-S03-e1be759a1fd0",
+          "paragraph_anchor": "B2C4-P007",
+          "ordinal_in_paragraph": 3,
+          "exact_text_fr": "Ce n'est, le plus souvent, qu'au prix de révolutions violentes qu'on peut la changer.",
+          "sha256": "e1be759a1fd0f1be7dd4a01f2f2ceb157ab758787295b4862342582c5939f708",
+          "span_codepoints": {
+            "start_inclusive": 230,
+            "end_exclusive": 315
+          },
+          "source_id": "S01"
+        },
+        {
+          "translation_zh": "革命也只有在这种信念对心灵的支配几乎完全丧失时，才有这种改变能力。",
+          "referents_zh": "ce pouvoir回指改变持久信念的能力；la croyance仍同一对象，les âmes是被支配者的转喻。",
+          "quantifiers_connectives_zh": "ne...que lorsque是必要前提；presque entièrement是几乎完全，不是已彻底消失。",
+          "inference_and_hidden_bridge_zh": "先大幅衰退再移除残余可以是相容过程，不必指控“已消失还消灭”的矛盾；但衰退程度必须独立识别，不能只从革命成功倒推。",
+          "descriptive_to_normative_zh": "解释某条件不等主张应制造它；不转成现实政治策略。",
+          "context_and_counterevidence_zh": "下句明确习俗留下未完全抛弃的残余，为前后阶段差别提供作者自己的说明，需公平保留。",
+          "modern_testability_zh": "需区分实际相信、公开服从与制度惯性，提出观测问题而不替作者规定某个百分比就是几乎丧失。",
+          "sentence_id": "B2C4-P007-S04-7a7f2c17e99b",
+          "paragraph_anchor": "B2C4-P007",
+          "ordinal_in_paragraph": 4,
+          "exact_text_fr": "Les révolutions n'ont même ce pouvoir que lorsque la croyance a perdu presque entièrement son empire sur les âmes.",
+          "sha256": "7a7f2c17e99b1f600a7f426c769511a9cae2b7072d3baaf83036fc7750442b8b",
+          "span_codepoints": {
+            "start_inclusive": 316,
+            "end_exclusive": 430
+          },
+          "source_id": "S01"
+        },
+        {
+          "translation_zh": "于是，革命最后扫除那些其实几乎早已被抛弃、却因习俗的束缚而未能彻底抛弃的东西。",
+          "referents_zh": "alors接前句条件；ce qui/ce que指残留之物，原文未逐一列明它是内心信念、惯例还是制度。",
+          "quantifiers_connectives_zh": "finalement、déjà表前后阶段；à peu près与entièrement形成程度差，不可省成早已完全没有。",
+          "inference_and_hidden_bridge_zh": "可读作内在接受衰退而外在惯例残留；这是一种可能机制，不应未经证据直接确认作者已测到两个独立过程。",
+          "descriptive_to_normative_zh": "习俗被称为束缚是作者修辞评价，不等所有传统都不合理或必须清除。",
+          "context_and_counterevidence_zh": "P009制度仍有力量且缓慢消退呼应残留问题；但对象层次不能因相似词就自动视为同一变量。",
+          "modern_testability_zh": "需说明残留的具体对象和行为证据，否则把所有反例移到表面残余会形成不可反驳的解释。",
+          "sentence_id": "B2C4-P007-S05-5b933aa64bfa",
+          "paragraph_anchor": "B2C4-P007",
+          "ordinal_in_paragraph": 5,
+          "exact_text_fr": "Les révolutions servent alors à balayer finalement ce qui était à peu près abandonné déjà, mais ce que le joug de la coutume empêchait d'abandonner entièrement.",
+          "sha256": "5b933aa64bfab423975be7663d311adeef642f1e7f58b3d158c628082f2aadd4",
+          "span_codepoints": {
+            "start_inclusive": 431,
+            "end_exclusive": 591
+          },
+          "source_id": "S01"
+        },
+        {
+          "translation_zh": "开始的革命，实际上就是走向终结的信念。",
+          "referents_zh": "两边为革命与信念的复数集合，格言式对应不等把二者当同一实体。",
+          "quantifiers_connectives_zh": "en réalité强化解释确信；commencent/finissent是过程动词，未给同一确切日期。",
+          "inference_and_hidden_bridge_zh": "把革命视为信念终结的表现，可提出观察方向；若当一一对应或唯一因果，须另给证据，不能靠对仗句完成证明。",
+          "descriptive_to_normative_zh": "描述性格言不构成革命价值评判，也不是赞成或反对任何现实行动。",
+          "context_and_counterevidence_zh": "前几句有通常、几乎与条件；本句压缩时没有重述，但解读需回到这些限制，不单句孤立无限强化。",
+          "modern_testability_zh": "检查哪些具体事件/信念满足前述条件，而不是为一句修辞造现代判定公式。",
+          "sentence_id": "B2C4-P007-S06-e9869b3c7ff3",
+          "paragraph_anchor": "B2C4-P007",
+          "ordinal_in_paragraph": 6,
+          "exact_text_fr": "Les révolutions qui commencent sont en réalité des croyances qui finissent.",
+          "sha256": "e9869b3c7ff34f60a2c59f6eba9ea45f08e469d0e9a10205aeb299eb957fab19",
+          "span_codepoints": {
+            "start_inclusive": 592,
+            "end_exclusive": 667
+          },
+          "source_id": "S01"
+        },
+        {
+          "translation_zh": "一种重大信念被标记为将要消亡的确切日子，很容易辨认：那就是它的价值开始受到争议的日子。",
+          "referents_zh": "sa valeur指该信念的价值，不只它的事实真假；discutée在此偏向受到争议/质疑，不是仅被提及；c’est celui中的celui回指日子。",
+          "quantifiers_connectives_zh": "jour précis与facile为强可识别主张；marquée pour mourir是预示将死，不是当天已经死亡；commence标起始。",
+          "inference_and_hidden_bridge_zh": "把价值开始受到争议当不可逆衰亡的预兆，需要说明讨论、衰退与后续命运的联系；批评可能伴随修正、巩固或分化，不能预先按结局给讨论分类。",
+          "descriptive_to_normative_zh": "允许讨论是否可取与讨论后是否衰亡是不同问题，不能从预测直接得出禁讨论的规范结论。",
+          "context_and_counterevidence_zh": "P007的大幅衰退与此处开始讨论之间未给测量桥，不能把两者默认同一时刻或等同阈值。",
+          "modern_testability_zh": "应问何种范围/方式的质疑与争论才是作者指的起点，而不是由本项目强行规定投票比例或媒体数量；本轮未给历史验证。",
+          "sentence_id": "B2C4-P008-S01-172a43025182",
+          "paragraph_anchor": "B2C4-P008",
+          "ordinal_in_paragraph": 1,
+          "exact_text_fr": "Le jour précis où une grande croyance est marquée pour mourir est facile à reconnaître; c'est celui où sa valeur commence à être discutée.",
+          "sha256": "172a43025182f4be6d69878766ef8d20e5ee4b30a512e9310b5a93801fbc731b",
+          "span_codepoints": {
+            "start_inclusive": 0,
+            "end_exclusive": 138
+          },
+          "source_id": "S01"
+        },
+        {
+          "translation_zh": "一般信念几乎不过是一种虚构，因此只有不受到审查，才可能存续。",
+          "referents_zh": "Toute croyance générale为一般信念类别；条件n’être pas soumise主体仍是信念，examen比随口提及更偏审查。",
+          "quantifiers_connectives_zh": "guère qu’une fiction保留几乎不过的限定，但Toute仍广；ne saurait...qu’à la condition表达存续的必要条件。",
+          "inference_and_hidden_bridge_zh": "由被称虚构到经不起审查并非自动成立，需辨虚构指事实不真、象征建构或规范愿景；不同含义对审查结果不同。",
+          "descriptive_to_normative_zh": "即使某信念功能依赖不审查，也不能据此断言禁止审查正当；认识价值与社会维系功能分层。",
+          "context_and_counterevidence_zh": "N16扩展命名与经验必要性已分开，此处也不能用fiction标签代替对每种一般信念的举证。",
+          "modern_testability_zh": "需独立识别审查与存续，允许内容修订/群体分化等结果；不能把任何受审查仍存在的信念事后排除为非一般信念。",
+          "sentence_id": "B2C4-P008-S02-054a4fbe762a",
+          "paragraph_anchor": "B2C4-P008",
+          "ordinal_in_paragraph": 2,
+          "exact_text_fr": "Toute croyance générale n'étant guère qu'une fiction ne saurait subsister qu'à la condition de n'être pas soumise à l'examen.",
+          "sha256": "054a4fbe762ad9ca9efe4e07f8566823d1eb396752a98634029dba13084e3a74",
+          "span_codepoints": {
+            "start_inclusive": 139,
+            "end_exclusive": 264
+          },
+          "source_id": "S01"
+        },
+        {
+          "translation_zh": "不过，即使一种信念已受到强烈动摇，由它衍生的制度仍保持力量，只是缓慢消退。",
+          "referents_zh": "qui en dérivent中的en指信念；conservent/ne s’effacent主语为制度，不是信念本身。",
+          "quantifiers_connectives_zh": "Mais alors même保留让步；fortement不等完全失去力量；lentement描述时间过程，不等永存。",
+          "inference_and_hidden_bridge_zh": "信念与制度可不同步，这是可保留的分层观察；但衍生关系和持续机制不能由同现自动确认。",
+          "descriptive_to_normative_zh": "制度仍强不直接证明信念真或制度善；信念衰弱也不直接证明制度应立即废弃。",
+          "context_and_counterevidence_zh": "与P007习俗残留相接，而下一句换成信念彻底失力；不要把强烈动摇和完全失力同义化制造矛盾。",
+          "modern_testability_zh": "需独立观察信念和制度的力量与时间序列，不用制度尚存就自动判信念未失，也不反向循环判定。",
+          "sentence_id": "B2C4-P009-S01-ac6ed39ce1ca",
+          "paragraph_anchor": "B2C4-P009",
+          "ordinal_in_paragraph": 1,
+          "exact_text_fr": "Mais alors même qu'une croyance est fortement ébranlée, les institutions qui en dérivent conservent leur puissance et ne s'effacent que lentement.",
+          "sha256": "ac6ed39ce1caffd9378b07672b960033730c122c5e99dedc92ba20a686754326",
+          "span_codepoints": {
+            "start_inclusive": 0,
+            "end_exclusive": 146
+          },
+          "source_id": "S01"
+        },
+        {
+          "translation_zh": "当这种信念终于完全失去力量时，它所支撑的一切很快就会崩塌。",
+          "referents_zh": "elle指信念；tout ce qu’elle soutenait为它所支撑的全部对象，不能无条件改成社会所有事物。",
+          "quantifiers_connectives_zh": "enfin/complètement设最终状态；bientôt是不精确的很快，不能擅给年数阈值；tout范围仍受所支撑限定。",
+          "inference_and_hidden_bridge_zh": "从完全失力到全部支撑物很快崩塌是强因果预测；如果完全失力只用崩塌来识别，就不能独立验证这条关系。",
+          "descriptive_to_normative_zh": "预测崩塌不是主张要促成或阻止某制度变化；不把分析变现实行动处方。",
+          "context_and_counterevidence_zh": "前句制度缓慢消退与此句快崩可按衰退阶段相容；这种可能一致性不等预测已有证据。",
+          "modern_testability_zh": "应明确不同力量/支撑关系的观察材料，保留时间词不确定性，而不是以现代模型替作者补出量化阈值。",
+          "sentence_id": "B2C4-P009-S02-683f430cabfe",
+          "paragraph_anchor": "B2C4-P009",
+          "ordinal_in_paragraph": 2,
+          "exact_text_fr": "Lorsqu'elle a enfin perdu complètement son pouvoir, tout ce qu'elle soutenait s'écroule bientôt.",
+          "sha256": "683f430cabfed77c17882e27ce1b66dbf00f55b790a6bb8580870468b11cdfa0",
+          "span_codepoints": {
+            "start_inclusive": 147,
+            "end_exclusive": 243
+          },
+          "source_id": "S01"
+        },
+        {
+          "translation_zh": "还从未有一个民族能够改变自己的信念，而不立即被迫去改变其文明的一切要素。",
+          "referents_zh": "Il n’a pas...donné为非人称结构；un peuple是主体对象，ses/sa指其信念和文明。原转录condamnée保持原字，不静默校改或因此重开版本旁支。",
+          "quantifiers_connectives_zh": "pas encore限定截至作者论述时的历史概括，不是未来逻辑不可能；aussitôt修饰陷入必须改变的局面，未必说全部改变已经瞬间完成。",
+          "inference_and_hidden_bridge_zh": "从信念变迁扩到文明所有要素的必然改造，需要说明哪些关系与替代条件；不把全面后果当定义上的当然结论。",
+          "descriptive_to_normative_zh": "被迫改变的修辞不等变迁必然好或坏；描述历史约束与政治价值判断分别分析。",
+          "context_and_counterevidence_zh": "与前句支撑物崩塌范围不同，本句进一步说文明所有要素；不能把更强扩展悄悄缩回较易支持的局部变化。",
+          "modern_testability_zh": "可以核历史反例及文明要素的定义，但本轮只定位证据负担，不声称做完跨文明比较，也不扩革命史考据。",
+          "sentence_id": "B2C4-P009-S03-1516c36cbaf5",
+          "paragraph_anchor": "B2C4-P009",
+          "ordinal_in_paragraph": 3,
+          "exact_text_fr": "Il n'a pas encore été donné à un peuple de pouvoir changer ses croyances sans être aussitôt condamnée à transformer tous les éléments de sa civilisation.",
+          "sha256": "1516c36cbaf555225bdf36be355970133722f9da58a6af290c67c6dc0eadd5dd",
+          "span_codepoints": {
+            "start_inclusive": 244,
+            "end_exclusive": 397
+          },
+          "source_id": "S01"
+        }
+      ]
+    }
+  ],
+  "complete_context_paragraphs": [
+    {
+      "id": "B2C4-P005",
+      "text": "Les croyances et les opinions des foules forment donc deux classes bien distinctes. D'une part, les grandes croyances permanentes, qui durent plusieurs siècles, et sur lesquelles une civilisation entière repose, telles, par exemple, autrefois, la conception féodale, les idées chrétiennes, celles de la Réforme; tels de nos jours, le principe des nationalités, les idées démocratiques et sociales. D'autre part, les opinions momentanées et changeantes, dérivées le plus souvent des conceptions générales, que chaque âge voit naître et mourir: telles sont les théories qui guident les arts et la littérature à certains moments, celles, par exemple, qui ont produit le romantisme, le naturalisme, le mysticisme, etc. Elles sont aussi superficielles, le plus souvent, que la mode, et changent comme elle. Ce sont les petites vagues qui naissent et s'évanouissent sans cesse à la surface d'un lac aux eaux profondes.",
+      "sha256": "9b612af730412ea26c69fb445587da7368ed58bf48f1ebca187191fd0be979d9"
+    },
+    {
+      "id": "B2C4-P006",
+      "text": "Les grandes croyances générales sont en nombre fort restreint. Leur naissance et leur mort forment pour chaque race historique les points culminants de son histoire. Elles constituent la vraie charpente des civilisations.",
+      "sha256": "ef0fef23e921949a9838d84109f0758da8eb387c71fbcf1b903012e476df7d95"
+    },
+    {
+      "id": "B2C4-P007",
+      "text": "Il est très facile d'établir une opinion passagère dans [p. 130] l'âme des foules, mais il est très difficile d'y établir une croyance durable. Il est également fort difficile de détruire cette dernière lorsqu'elle a été établie. Ce n'est, le plus souvent, qu'au prix de révolutions violentes qu'on peut la changer. Les révolutions n'ont même ce pouvoir que lorsque la croyance a perdu presque entièrement son empire sur les âmes. Les révolutions servent alors à balayer finalement ce qui était à peu près abandonné déjà, mais ce que le joug de la coutume empêchait d'abandonner entièrement. Les révolutions qui commencent sont en réalité des croyances qui finissent.",
+      "sha256": "4f7466e000ab1ec64614e9e94a6f7a3f7333d109c28579ae4b1144188f352f70"
+    },
+    {
+      "id": "B2C4-P008",
+      "text": "Le jour précis où une grande croyance est marquée pour mourir est facile à reconnaître; c'est celui où sa valeur commence à être discutée. Toute croyance générale n'étant guère qu'une fiction ne saurait subsister qu'à la condition de n'être pas soumise à l'examen.",
+      "sha256": "08fee1eaa44eeb8d8e8f0caf540988ad2f86b37416d83033abb14cb2c45a5856"
+    },
+    {
+      "id": "B2C4-P009",
+      "text": "Mais alors même qu'une croyance est fortement ébranlée, les institutions qui en dérivent conservent leur puissance et ne s'effacent que lentement. Lorsqu'elle a enfin perdu complètement son pouvoir, tout ce qu'elle soutenait s'écroule bientôt. Il n'a pas encore été donné à un peuple de pouvoir changer ses croyances sans être aussitôt condamnée à transformer tous les éléments de sa civilisation.",
+      "sha256": "39c9c0e10f029cab753c05ae5a2caa8fb64d2d92b8d10fec91a9e29a76e294a1"
+    },
+    {
+      "id": "B2C4-P010",
+      "text": "Il les transforme jusqu'à ce qu'il ait trouvé une nouvelle croyance générale qui soit acceptée; et jusque-là il vit forcément dans l'anarchie. Les croyances générales sont les supports nécessaires des civilisations; elles impriment une orientation aux idées. Elles seules peuvent inspirer la foi et créer le devoir.",
+      "sha256": "a7f17eb222483b313f770ab7fb7716d143932e7ee4350409b3d533c9b1e75f60"
+    }
+  ],
+  "limits_zh": "三段连续11句；旧LB13/LB24已有层次模型概括，本轮细条件/指标/预测，不新增观点，史实未核不阻逻辑批注。"
+}
