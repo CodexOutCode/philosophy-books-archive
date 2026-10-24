@@ -1,0 +1,162 @@
+{
+  "nodes": [
+    {
+      "id": "N29-SCOPE",
+      "type": "text",
+      "x": 0,
+      "y": 0,
+      "width": 380,
+      "height": 200,
+      "text": "单一任务/部分特征不等同质心理\nB3C4-P003"
+    },
+    {
+      "id": "N29-SUCCESS",
+      "type": "text",
+      "x": 430,
+      "y": 0,
+      "width": 380,
+      "height": 200,
+      "text": "成功手法不能直接倒证心理\nB3C4-P004"
+    },
+    {
+      "id": "N29-PRESTIGE",
+      "type": "text",
+      "x": 860,
+      "y": 0,
+      "width": 380,
+      "height": 200,
+      "text": "必要/优先不等充分\nB3C4-P005,B3C4-P006,B3C4-P007"
+    },
+    {
+      "id": "N29-CLASS",
+      "type": "text",
+      "x": 0,
+      "y": 250,
+      "width": 380,
+      "height": 200,
+      "text": "少选同类不独证零威望\nB3C4-P006"
+    },
+    {
+      "id": "N29-MEANS",
+      "type": "text",
+      "x": 430,
+      "y": 250,
+      "width": 380,
+      "height": 200,
+      "text": "工具性建议不等规范许可\nB3C4-P007"
+    },
+    {
+      "id": "N29-EVIDENCE",
+      "type": "text",
+      "x": 860,
+      "y": 250,
+      "width": 380,
+      "height": 200,
+      "text": "指控反复不等罪行真实\nB3C4-P007"
+    },
+    {
+      "id": "N29-ZERO",
+      "type": "text",
+      "x": 0,
+      "y": 500,
+      "width": 380,
+      "height": 200,
+      "text": "论据回应不等机会必为零\nB3C4-P007"
+    },
+    {
+      "id": "N29-MEDIUM",
+      "type": "text",
+      "x": 430,
+      "y": 500,
+      "width": 380,
+      "height": 200,
+      "text": "口头/书面不同不等免问责\nB3C4-P008"
+    },
+    {
+      "id": "N29-TIME",
+      "type": "text",
+      "x": 860,
+      "y": 500,
+      "width": 380,
+      "height": 200,
+      "text": "即时效果不独证未来无约束\nB3C4-P008"
+    },
+    {
+      "id": "N29-OVERSIGHT",
+      "type": "text",
+      "x": 0,
+      "y": 750,
+      "width": 380,
+      "height": 200,
+      "text": "从未关心不等无法制裁\nB3C4-P008,B3C4-P024"
+    }
+  ],
+  "edges": [
+    {
+      "id": "N29-E01",
+      "fromNode": "N29-SCOPE",
+      "toNode": "N29-SUCCESS",
+      "label": "N29-E01 / 对象限制约束反推范围"
+    },
+    {
+      "id": "N29-E02",
+      "fromNode": "N29-SUCCESS",
+      "toNode": "N29-PRESTIGE",
+      "label": "N29-E02 / 由结果判威望可能循环"
+    },
+    {
+      "id": "N29-E03",
+      "fromNode": "N29-PRESTIGE",
+      "toNode": "N29-CLASS",
+      "label": "N29-E03 / 选同类例外须纳入解释"
+    },
+    {
+      "id": "N29-E04",
+      "fromNode": "N29-CLASS",
+      "toNode": "N29-MEANS",
+      "label": "N29-E04 / 阶层推偏好需另证"
+    },
+    {
+      "id": "N29-E05",
+      "fromNode": "N29-MEANS",
+      "toNode": "N29-EVIDENCE",
+      "label": "N29-E05 / 成功理由不免证据责任"
+    },
+    {
+      "id": "N29-E06",
+      "fromNode": "N29-EVIDENCE",
+      "toNode": "N29-ZERO",
+      "label": "N29-E06 / 无证传播不独证论据必败"
+    },
+    {
+      "id": "N29-E07",
+      "fromNode": "N29-ZERO",
+      "toNode": "N29-MEDIUM",
+      "label": "N29-E07 / 取胜与可追责性不同"
+    },
+    {
+      "id": "N29-E08",
+      "fromNode": "N29-MEDIUM",
+      "toNode": "N29-TIME",
+      "label": "N29-E08 / 媒介差异不独证后果差异"
+    },
+    {
+      "id": "N29-E09",
+      "fromNode": "N29-TIME",
+      "toNode": "N29-OVERSIGHT",
+      "label": "N29-E09 / 一类监督不等全部约束"
+    },
+    {
+      "id": "N29-E10",
+      "fromNode": "N29-OVERSIGHT",
+      "toNode": "N29-SUCCESS",
+      "label": "N29-E10 / 关心/能力/结果需分别测"
+    },
+    {
+      "id": "N29-E11",
+      "fromNode": "N29-MEANS",
+      "toNode": "N29-OVERSIGHT",
+      "label": "N29-E11 / 脱责建议倚赖监督全称"
+    }
+  ]
+}

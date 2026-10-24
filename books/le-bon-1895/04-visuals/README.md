@@ -1,7 +1,7 @@
 # 可视化入口与历史快照
 
-## 当前入口（N28）
-当前完整可编辑关系以argument-network-complete.json（65节点/112边）及claim-workbench.canvas为准，30观点节点与当前annotations.json一致；旧LB14/LB29修订由N19前后记录追溯。N28-leadership-dependence-reading.pdf为本轮28页读本，N28-argument-controls.svg为本轮实际渲染图；N19-parliament-limits-reading.pdf作为N19历史阶段原注25与LB29修订页入口保留。
+## 当前入口（N29）
+当前完整可编辑关系以argument-network-complete.json（66节点/113边）及claim-workbench.canvas为准，30观点节点与当前annotations.json一致；旧LB14/LB29修订由N19前后记录追溯。N29-election-promises-reading.pdf为本轮23页读本，N29-argument-controls.svg为本轮实际渲染图；N19-parliament-limits-reading.pdf作为N19历史阶段原注25与LB29修订页入口保留。
 
 下方阶段计数是历史交付，不是当前总数；旧annotated-reader-30.pdf、map-1/2/3.svg和evidence-map.svg保留对应阶段的静态快照，不宣称已经包含所有后续细句/观点修订。当前主文字见../02-annotations/annotations.json和../READING-ROUTE.md，各Nxx图须与同名JSON配读。Canvas仍仅结构核验，未声称第三方应用导入实测。
 
@@ -62,3 +62,6 @@ sentence-close-reading.pdf 为3组11完整句的12页读本，每句原文与六
 
 ## N28 / 组织条件与动机推论
 [图](N28-argument-controls.svg)、[JSON](N28-argument-controls.json)、[Canvas](N28-argument-controls.canvas)、[28页读本](N28-leadership-dependence-reading.pdf)。模块10/11，主图65/112；完整关系与边锚查JSON，第三方应用导入仍未实测。旧覆盖图固定N25，不混当前完成率。
+
+## N29 / 效果、证据与责任
+[图](N29-argument-controls.svg)、[JSON](N29-argument-controls.json)、[Canvas](N29-argument-controls.canvas)、[23页读本](N29-election-promises-reading.pdf)。模块10/11，主图66/113；完整关系和触发条件查JSON，应用内导入仍未实测，旧覆盖快照不改。

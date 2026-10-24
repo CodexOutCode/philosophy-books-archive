@@ -1,7 +1,7 @@
 {
   "scope": "Selected complete-sentence close readings, not full-book sentence coverage",
-  "dossier_count": 29,
-  "complete_sentence_count": 346,
+  "dossier_count": 30,
+  "complete_sentence_count": 367,
   "full_book_sentence_coverage": false,
   "sets": [
     {
@@ -204,6 +204,14 @@
       "dossiers": 1,
       "complete_sentences": 26,
       "sha256": "299a79269f69256b6aea09bc50ef419a975bc163f315a57a0ee571310cca5337"
+    },
+    {
+      "stage": "N29",
+      "path": "N29-election-promises-units.json",
+      "reader": "../../04-visuals/N29-election-promises-reading.pdf",
+      "dossiers": 1,
+      "complete_sentences": 21,
+      "sha256": "993a135129d8a8fcb4d656d8af857b681da03e4e9a3a8557a6fa71b948de314b"
     }
   ]
 }

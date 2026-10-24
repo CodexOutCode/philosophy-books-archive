@@ -1,0 +1,255 @@
+{
+  "title": "N29 承诺、证据责任与监督全称",
+  "not_causal_estimates": true,
+  "nodes": [
+    {
+      "id": "N29-SCOPE",
+      "label": "单一任务/部分特征不等同质心理",
+      "kind": "argument_boundary",
+      "anchors": [
+        "B3C4-P003"
+      ],
+      "source_id": "S01",
+      "status": "historical_critical_reading_not_campaign_guidance",
+      "revision_trigger": "若独立心理状态指标而非任务标签解释选择，调整本章对象范围。"
+    },
+    {
+      "id": "N29-SUCCESS",
+      "label": "成功手法不能直接倒证心理",
+      "kind": "argument_boundary",
+      "anchors": [
+        "B3C4-P004"
+      ],
+      "source_id": "S01",
+      "status": "historical_critical_reading_not_campaign_guidance",
+      "revision_trigger": "若包含失败样本并分离制度/资源影响，重核成功到心理的推断。"
+    },
+    {
+      "id": "N29-PRESTIGE",
+      "label": "必要/优先不等充分",
+      "kind": "argument_boundary",
+      "anchors": [
+        "B3C4-P005",
+        "B3C4-P006",
+        "B3C4-P007"
+      ],
+      "source_id": "S01",
+      "status": "historical_critical_reading_not_campaign_guidance",
+      "revision_trigger": "若有无威望成功或有威望失败的独立判准，分别重核必要性和充分性。"
+    },
+    {
+      "id": "N29-CLASS",
+      "label": "少选同类不独证零威望",
+      "kind": "argument_boundary",
+      "anchors": [
+        "B3C4-P006"
+      ],
+      "source_id": "S01",
+      "status": "historical_critical_reading_not_campaign_guidance",
+      "revision_trigger": "若控制候选供给和制度资源后仍有独立威望差异，调整原因解释。"
+    },
+    {
+      "id": "N29-MEANS",
+      "label": "工具性建议不等规范许可",
+      "kind": "argument_boundary",
+      "anchors": [
+        "B3C4-P007"
+      ],
+      "source_id": "S01",
+      "status": "historical_critical_reading_not_campaign_guidance",
+      "revision_trigger": "若邻文明确改变建议/讽刺归属，修订话语性质；效果材料不自动解除真实性义务。"
+    },
+    {
+      "id": "N29-EVIDENCE",
+      "label": "指控反复不等罪行真实",
+      "kind": "argument_boundary",
+      "anchors": [
+        "B3C4-P007"
+      ],
+      "source_id": "S01",
+      "status": "historical_critical_reading_not_campaign_guidance",
+      "revision_trigger": "若出现独立事实证据，另行核事实；不能只以传播规模改判真实性。"
+    },
+    {
+      "id": "N29-ZERO",
+      "label": "论据回应不等机会必为零",
+      "kind": "argument_boundary",
+      "anchors": [
+        "B3C4-P007"
+      ],
+      "source_id": "S01",
+      "status": "historical_critical_reading_not_campaign_guidance",
+      "revision_trigger": "若同类情境的证据回应成功，则限制零机会命题；失败也需排其他因素。"
+    },
+    {
+      "id": "N29-MEDIUM",
+      "label": "口头/书面不同不等免问责",
+      "kind": "argument_boundary",
+      "anchors": [
+        "B3C4-P008"
+      ],
+      "source_id": "S01",
+      "status": "historical_critical_reading_not_campaign_guidance",
+      "revision_trigger": "若存在口头记录/对质/追索材料，修订口头不受约束的范围。"
+    },
+    {
+      "id": "N29-TIME",
+      "label": "即时效果不独证未来无约束",
+      "kind": "argument_boundary",
+      "anchors": [
+        "B3C4-P008"
+      ],
+      "source_id": "S01",
+      "status": "historical_critical_reading_not_campaign_guidance",
+      "revision_trigger": "若后续制度或对手制约与当下支持并存，拆分时间和约束对象。"
+    },
+    {
+      "id": "N29-OVERSIGHT",
+      "label": "从未关心不等无法制裁",
+      "kind": "argument_boundary",
+      "anchors": [
+        "B3C4-P008",
+        "B3C4-P024"
+      ],
+      "source_id": "S01",
+      "status": "historical_critical_reading_not_campaign_guidance",
+      "revision_trigger": "若有兑现追问/监督但制裁失败的记录，否定把无制裁直接当不关心；制度保留不替心理全称作证。"
+    }
+  ],
+  "edges": [
+    {
+      "id": "N29-E01",
+      "source": "N29-SCOPE",
+      "target": "N29-SUCCESS",
+      "relation": "对象限制约束反推范围",
+      "anchors": [
+        "B3C4-P003",
+        "B3C4-P004"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "若成功样本只含部分会议参与者，缩小向全部选民的外推。"
+    },
+    {
+      "id": "N29-E02",
+      "source": "N29-SUCCESS",
+      "target": "N29-PRESTIGE",
+      "relation": "由结果判威望可能循环",
+      "anchors": [
+        "B3C4-P004",
+        "B3C4-P005",
+        "B3C4-P006",
+        "B3C4-P007"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "若事前威望测量与获胜分离，调整循环识别风险。"
+    },
+    {
+      "id": "N29-E03",
+      "source": "N29-PRESTIGE",
+      "target": "N29-CLASS",
+      "relation": "选同类例外须纳入解释",
+      "anchors": [
+        "B3C4-P005",
+        "B3C4-P006",
+        "B3C4-P007"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "若同阶层候选有独立威望仍少当选，削弱零威望单因解释。"
+    },
+    {
+      "id": "N29-E04",
+      "source": "N29-CLASS",
+      "target": "N29-MEANS",
+      "relation": "阶层推偏好需另证",
+      "anchors": [
+        "B3C4-P006",
+        "B3C4-P007"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "若同职业群体回应不同，不能凭身份导出一套必需手段。"
+    },
+    {
+      "id": "N29-E05",
+      "source": "N29-MEANS",
+      "target": "N29-EVIDENCE",
+      "relation": "成功理由不免证据责任",
+      "anchors": [
+        "B3C4-P007"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "若作者明确要求真证或否定无证攻击，应修订建议归属；效果本身不是正当理由。"
+    },
+    {
+      "id": "N29-E06",
+      "source": "N29-EVIDENCE",
+      "target": "N29-ZERO",
+      "relation": "无证传播不独证论据必败",
+      "anchors": [
+        "B3C4-P007"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "若可靠证据回应改变选择，重核反断言被视为唯一取胜路径的断言。"
+    },
+    {
+      "id": "N29-E07",
+      "source": "N29-ZERO",
+      "target": "N29-MEDIUM",
+      "relation": "取胜与可追责性不同",
+      "anchors": [
+        "B3C4-P007",
+        "B3C4-P008"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "若可追责承诺的可信性对支持有独立贡献，重核作者以避免对手后续质疑为由的书面/口头区分；单例成功不足直接推翻工具性建议。"
+    },
+    {
+      "id": "N29-E08",
+      "source": "N29-MEDIUM",
+      "target": "N29-TIME",
+      "relation": "媒介差异不独证后果差异",
+      "anchors": [
+        "B3C4-P008"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "若口头承诺被存档并追索，则限制从媒介到未来无约束的桥。"
+    },
+    {
+      "id": "N29-E09",
+      "source": "N29-TIME",
+      "target": "N29-OVERSIGHT",
+      "relation": "一类监督不等全部约束",
+      "anchors": [
+        "B3C4-P008",
+        "B3C4-P024"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "若选民不问责而制度/对手仍约束，缩小未来毫无约束命题。"
+    },
+    {
+      "id": "N29-E10",
+      "source": "N29-OVERSIGHT",
+      "target": "N29-SUCCESS",
+      "relation": "关心/能力/结果需分别测",
+      "anchors": [
+        "B3C4-P008",
+        "B3C4-P024",
+        "B3C4-P004"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "若监督受阻而非不关心，不能用最后选举结果回证心理冷漠。"
+    },
+    {
+      "id": "N29-E11",
+      "source": "N29-MEANS",
+      "target": "N29-OVERSIGHT",
+      "relation": "脱责建议倚赖监督全称",
+      "anchors": [
+        "B3C4-P007",
+        "B3C4-P008",
+        "B3C4-P024"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "若选民实际追问兑现，重新审视以不监督支撑夸大许诺的理由。"
+    }
+  ]
+}
