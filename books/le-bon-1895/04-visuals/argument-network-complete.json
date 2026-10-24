@@ -867,6 +867,24 @@
       "path": "../02-annotations/sentence-samples/N26-unconscious-heredity-reading.md",
       "status": "selected_text_analysis",
       "revision_trigger": "回看LB08/N02旧问题，仅增句级原因链精度"
+    },
+    {
+      "id": "D-N27-FACTORS",
+      "kind": "sentence_dossier",
+      "label": "远因/近因/race优先：19句",
+      "anchors": [
+        "B2C1-P004",
+        "B2C1-P005",
+        "B2C1-P006",
+        "B2C1-P007",
+        "B2C1-P008",
+        "B2C1-P009",
+        "B2C1-P010",
+        "B2C1-P011"
+      ],
+      "path": "../02-annotations/sentence-samples/N27-remote-immediate-reading.md",
+      "status": "selected_text_analysis",
+      "revision_trigger": "回看LB16旧分析，新增句级范围/条件与跨书证成边界"
     }
   ],
   "edges": [
@@ -1690,6 +1708,13 @@
       "target": "LB-08",
       "type": "sentence_precision",
       "revision_trigger": "原因/范围/比较与推论分层"
+    },
+    {
+      "id": "E-N27-LB16",
+      "source": "D-N27-FACTORS",
+      "target": "LB-16",
+      "type": "sentence_precision",
+      "revision_trigger": "原文或被引证据改变时重核背景/触发/排序条件"
     }
   ]
 }

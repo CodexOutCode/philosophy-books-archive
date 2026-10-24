@@ -1,0 +1,162 @@
+{
+  "nodes": [
+    {
+      "id": "N27-ORDERS",
+      "type": "text",
+      "x": 0,
+      "y": 0,
+      "width": 380,
+      "height": 200,
+      "text": "背景与触发是框架，不独证穷尽\nB2C1-P004"
+    },
+    {
+      "id": "N27-CAPACITY",
+      "type": "text",
+      "x": 430,
+      "y": 0,
+      "width": 380,
+      "height": 200,
+      "text": "能够接受不等必然；不能更强\nB2C1-P005"
+    },
+    {
+      "id": "N27-APPEARANCE",
+      "type": "text",
+      "x": 860,
+      "y": 0,
+      "width": 380,
+      "height": 200,
+      "text": "显现突然不独证指定前史\nB2C1-P005"
+    },
+    {
+      "id": "N27-NECESSITY",
+      "type": "text",
+      "x": 0,
+      "y": 250,
+      "width": 380,
+      "height": 200,
+      "text": "长期准备必要不等单独充分\nB2C1-P006"
+    },
+    {
+      "id": "N27-GENERAL",
+      "type": "text",
+      "x": 430,
+      "y": 250,
+      "width": 380,
+      "height": 200,
+      "text": "一例不能独证一切重大事件\nB2C1-P007"
+    },
+    {
+      "id": "N27-RANK",
+      "type": "text",
+      "x": 860,
+      "y": 250,
+      "width": 380,
+      "height": 200,
+      "text": "两层框架不推出race首位\nB2C1-P004,B2C1-P008,B2C1-P010"
+    },
+    {
+      "id": "N27-REFERENCE",
+      "type": "text",
+      "x": 0,
+      "y": 500,
+      "width": 380,
+      "height": 200,
+      "text": "跨书证成指引不等本轮已核\nB2C1-P010,B2C1-P047"
+    },
+    {
+      "id": "N27-FORMATION",
+      "type": "text",
+      "x": 430,
+      "y": 500,
+      "width": 380,
+      "height": 200,
+      "text": "形成后条件与表现循环须区分\nB2C1-P010,B3C5-P065"
+    },
+    {
+      "id": "N27-TEMPORARY",
+      "type": "text",
+      "x": 860,
+      "y": 500,
+      "width": 380,
+      "height": 200,
+      "text": "当下不等短暂；相反才总暂时\nB2C1-P010"
+    },
+    {
+      "id": "N27-COUNTRIES",
+      "type": "text",
+      "x": 0,
+      "y": 750,
+      "width": 380,
+      "height": 200,
+      "text": "跨国差异不独证race因果\nB2C1-P011"
+    }
+  ],
+  "edges": [
+    {
+      "id": "N27-E01",
+      "fromNode": "N27-ORDERS",
+      "toNode": "N27-CAPACITY",
+      "label": "N27-E01 / 两类定义含不同强度"
+    },
+    {
+      "id": "N27-E02",
+      "fromNode": "N27-CAPACITY",
+      "toNode": "N27-APPEARANCE",
+      "label": "N27-E02 / 可能性与历史证据分开"
+    },
+    {
+      "id": "N27-E03",
+      "fromNode": "N27-APPEARANCE",
+      "toNode": "N27-NECESSITY",
+      "label": "N27-E03 / 前史候选不独证必要"
+    },
+    {
+      "id": "N27-E04",
+      "fromNode": "N27-NECESSITY",
+      "toNode": "N27-GENERAL",
+      "label": "N27-E04 / 条件解释与全称覆盖分开"
+    },
+    {
+      "id": "N27-E05",
+      "fromNode": "N27-GENERAL",
+      "toNode": "N27-RANK",
+      "label": "N27-E05 / 历史例子不独证排序"
+    },
+    {
+      "id": "N27-E06",
+      "fromNode": "N27-RANK",
+      "toNode": "N27-REFERENCE",
+      "label": "N27-E06 / 证成转交前书需标明"
+    },
+    {
+      "id": "N27-E07",
+      "fromNode": "N27-REFERENCE",
+      "toNode": "N27-FORMATION",
+      "label": "N27-E07 / 被引命题要与当前限定一致"
+    },
+    {
+      "id": "N27-E08",
+      "fromNode": "N27-FORMATION",
+      "toNode": "N27-TEMPORARY",
+      "label": "N27-E08 / 来源解释不能直接决定持续"
+    },
+    {
+      "id": "N27-E09",
+      "fromNode": "N27-TEMPORARY",
+      "toNode": "N27-COUNTRIES",
+      "label": "N27-E09 / 持续与跨国差异非同一指标"
+    },
+    {
+      "id": "N27-E10",
+      "fromNode": "N27-COUNTRIES",
+      "toNode": "N27-ORDERS",
+      "label": "N27-E10 / 共同框架不等条件结果相同"
+    },
+    {
+      "id": "N27-E11",
+      "fromNode": "N27-RANK",
+      "toNode": "N27-TEMPORARY",
+      "label": "N27-E11 / 环境重大与相反暂时并读"
+    }
+  ]
+}

@@ -77,3 +77,6 @@
 
 ## N26：原因链细读与有限收尾
 [原书阅读路线](books/le-bon-1895/READING-ROUTE.md)｜[14句正文](books/le-bon-1895/02-annotations/sentence-samples/N26-unconscious-heredity-reading.md)｜[16页读本](books/le-bon-1895/04-visuals/N26-unconscious-heredity-reading.pdf)｜[三十观点覆盖](books/le-bon-1895/03-comparisons/ENHANCEMENT-COVERAGE.md)。301精选27组；按既定N27–32六批收敛，N32整合后关闭当前增强轮，非全书逐句完成。
+
+## N27：远近因与解释排序
+[原书路线](books/le-bon-1895/READING-ROUTE.md)｜[19句正文](books/le-bon-1895/02-annotations/sentence-samples/N27-remote-immediate-reading.md)｜[21页读本](books/le-bon-1895/04-visuals/N27-remote-immediate-reading.pdf)。320精选28组，必要/充分、范围和跨书证成分层，固定N32整合终点不变。

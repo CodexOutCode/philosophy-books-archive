@@ -1,0 +1,259 @@
+{
+  "title": "N27 远因、近因与历史种族优先",
+  "not_causal_estimates": true,
+  "nodes": [
+    {
+      "id": "N27-ORDERS",
+      "label": "背景与触发是框架，不独证穷尽",
+      "kind": "classification",
+      "anchors": [
+        "B2C1-P004"
+      ],
+      "source_id": "S01",
+      "status": "historical_text_analysis_not_modern_validation",
+      "revision_trigger": "若原文给出覆盖范围与排他判准，调整二分的适用边界。"
+    },
+    {
+      "id": "N27-CAPACITY",
+      "label": "能够接受不等必然；不能更强",
+      "kind": "modality",
+      "anchors": [
+        "B2C1-P005"
+      ],
+      "source_id": "S01",
+      "status": "historical_text_analysis_not_modern_validation",
+      "revision_trigger": "若有预先界定的信念集合与无法接受机制，重核绝对排除判断。"
+    },
+    {
+      "id": "N27-APPEARANCE",
+      "label": "显现突然不独证指定前史",
+      "kind": "evidence",
+      "anchors": [
+        "B2C1-P005"
+      ],
+      "source_id": "S01",
+      "status": "historical_text_analysis_not_modern_validation",
+      "revision_trigger": "若获得事件之前的准备证据，修订此前只能作解释候选的地位。"
+    },
+    {
+      "id": "N27-NECESSITY",
+      "label": "长期准备必要不等单独充分",
+      "kind": "causal_condition",
+      "anchors": [
+        "B2C1-P006"
+      ],
+      "source_id": "S01",
+      "status": "historical_text_analysis_not_modern_validation",
+      "revision_trigger": "若有准备/触发分离的反事实或对照证据，重核必要充分关系。"
+    },
+    {
+      "id": "N27-GENERAL",
+      "label": "一例不能独证一切重大事件",
+      "kind": "scope",
+      "anchors": [
+        "B2C1-P007"
+      ],
+      "source_id": "S01",
+      "status": "historical_text_analysis_not_modern_validation",
+      "revision_trigger": "若有独立事件样本与不符合记录，调整全称覆盖的证据判断。"
+    },
+    {
+      "id": "N27-RANK",
+      "label": "两层框架不推出race首位",
+      "kind": "ranking",
+      "anchors": [
+        "B2C1-P004",
+        "B2C1-P008",
+        "B2C1-P010"
+      ],
+      "source_id": "S01",
+      "status": "historical_text_analysis_not_modern_validation",
+      "revision_trigger": "若另有统一重要性指标与独立识别，重新评价排序支持。"
+    },
+    {
+      "id": "N27-REFERENCE",
+      "label": "跨书证成指引不等本轮已核",
+      "kind": "source_boundary",
+      "anchors": [
+        "B2C1-P010",
+        "B2C1-P047"
+      ],
+      "source_id": "S01",
+      "status": "historical_text_analysis_not_modern_validation",
+      "revision_trigger": "实际核读前书四章后，按是否支持同一命题修订来源等级。"
+    },
+    {
+      "id": "N27-FORMATION",
+      "label": "形成后条件与表现循环须区分",
+      "kind": "concept",
+      "anchors": [
+        "B2C1-P010",
+        "B3C5-P065"
+      ],
+      "source_id": "S01",
+      "status": "historical_text_analysis_not_modern_validation",
+      "revision_trigger": "若给出独立形成和传递机制，不依赖待解释表现识别，重核循环风险。"
+    },
+    {
+      "id": "N27-TEMPORARY",
+      "label": "当下不等短暂；相反才总暂时",
+      "kind": "temporal_condition",
+      "anchors": [
+        "B2C1-P010"
+      ],
+      "source_id": "S01",
+      "status": "historical_text_analysis_not_modern_validation",
+      "revision_trigger": "若有独立祖先倾向及可检验时间窗，重新判定暂时性命题是否可反证。"
+    },
+    {
+      "id": "N27-COUNTRIES",
+      "label": "跨国差异不独证race因果",
+      "kind": "unit_and_cause",
+      "anchors": [
+        "B2C1-P011"
+      ],
+      "source_id": "S01",
+      "status": "historical_text_analysis_not_modern_validation",
+      "revision_trigger": "若区分国家/历史种族/制度并控制比较条件，重核原因归属。"
+    }
+  ],
+  "edges": [
+    {
+      "id": "N27-E01",
+      "source": "N27-ORDERS",
+      "target": "N27-CAPACITY",
+      "relation": "两类定义含不同强度",
+      "anchors": [
+        "B2C1-P004",
+        "B2C1-P005"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "若两端原文范围、独立证据或桥接条件改变，则重核该关系；共现不是因果证明。"
+    },
+    {
+      "id": "N27-E02",
+      "source": "N27-CAPACITY",
+      "target": "N27-APPEARANCE",
+      "relation": "可能性与历史证据分开",
+      "anchors": [
+        "B2C1-P005"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "若两端原文范围、独立证据或桥接条件改变，则重核该关系；共现不是因果证明。"
+    },
+    {
+      "id": "N27-E03",
+      "source": "N27-APPEARANCE",
+      "target": "N27-NECESSITY",
+      "relation": "前史候选不独证必要",
+      "anchors": [
+        "B2C1-P005",
+        "B2C1-P006"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "若两端原文范围、独立证据或桥接条件改变，则重核该关系；共现不是因果证明。"
+    },
+    {
+      "id": "N27-E04",
+      "source": "N27-NECESSITY",
+      "target": "N27-GENERAL",
+      "relation": "条件解释与全称覆盖分开",
+      "anchors": [
+        "B2C1-P006",
+        "B2C1-P007"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "若两端原文范围、独立证据或桥接条件改变，则重核该关系；共现不是因果证明。"
+    },
+    {
+      "id": "N27-E05",
+      "source": "N27-GENERAL",
+      "target": "N27-RANK",
+      "relation": "历史例子不独证排序",
+      "anchors": [
+        "B2C1-P007",
+        "B2C1-P004",
+        "B2C1-P008",
+        "B2C1-P010"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "若两端原文范围、独立证据或桥接条件改变，则重核该关系；共现不是因果证明。"
+    },
+    {
+      "id": "N27-E06",
+      "source": "N27-RANK",
+      "target": "N27-REFERENCE",
+      "relation": "证成转交前书需标明",
+      "anchors": [
+        "B2C1-P004",
+        "B2C1-P008",
+        "B2C1-P010",
+        "B2C1-P047"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "若两端原文范围、独立证据或桥接条件改变，则重核该关系；共现不是因果证明。"
+    },
+    {
+      "id": "N27-E07",
+      "source": "N27-REFERENCE",
+      "target": "N27-FORMATION",
+      "relation": "被引命题要与当前限定一致",
+      "anchors": [
+        "B2C1-P010",
+        "B2C1-P047",
+        "B3C5-P065"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "若两端原文范围、独立证据或桥接条件改变，则重核该关系；共现不是因果证明。"
+    },
+    {
+      "id": "N27-E08",
+      "source": "N27-FORMATION",
+      "target": "N27-TEMPORARY",
+      "relation": "来源解释不能直接决定持续",
+      "anchors": [
+        "B2C1-P010",
+        "B3C5-P065"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "若两端原文范围、独立证据或桥接条件改变，则重核该关系；共现不是因果证明。"
+    },
+    {
+      "id": "N27-E09",
+      "source": "N27-TEMPORARY",
+      "target": "N27-COUNTRIES",
+      "relation": "持续与跨国差异非同一指标",
+      "anchors": [
+        "B2C1-P010",
+        "B2C1-P011"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "若两端原文范围、独立证据或桥接条件改变，则重核该关系；共现不是因果证明。"
+    },
+    {
+      "id": "N27-E10",
+      "source": "N27-COUNTRIES",
+      "target": "N27-ORDERS",
+      "relation": "共同框架不等条件结果相同",
+      "anchors": [
+        "B2C1-P011",
+        "B2C1-P004"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "若两端原文范围、独立证据或桥接条件改变，则重核该关系；共现不是因果证明。"
+    },
+    {
+      "id": "N27-E11",
+      "source": "N27-RANK",
+      "target": "N27-TEMPORARY",
+      "relation": "环境重大与相反暂时并读",
+      "anchors": [
+        "B2C1-P004",
+        "B2C1-P008",
+        "B2C1-P010"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "若两端原文范围、独立证据或桥接条件改变，则重核该关系；共现不是因果证明。"
+    }
+  ]
+}
