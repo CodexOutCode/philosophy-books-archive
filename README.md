@@ -62,3 +62,6 @@
 
 ## N21：定义排除、领袖反馈与责任
 [两处7句正文](books/le-bon-1895/02-annotations/sentence-samples/N21-leader-feedback-reading.md)｜[9页读本](books/le-bon-1895/04-visuals/N21-leader-feedback-reading.pdf)｜[可编辑图](books/le-bon-1895/04-visuals/N21-argument-controls.json)。243精选/22组，30观点；两处完整段不等四段全部逐句。
+
+## N22：教育用途、背诵与地位评价
+[12句正文](books/le-bon-1895/02-annotations/sentence-samples/N22-education-mobility-reading.md)｜[14页读本](books/le-bon-1895/04-visuals/N22-education-mobility-reading.pdf)｜[可编辑图](books/le-bon-1895/04-visuals/N22-argument-controls.json)。255精选/23组，教育统计局部缺口不阻主体；30旧观点保持。

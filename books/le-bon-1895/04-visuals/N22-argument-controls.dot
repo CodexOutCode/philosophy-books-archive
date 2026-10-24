@@ -1,0 +1,23 @@
+digraph G {graph [rankdir=TB,bgcolor="white"];node [shape=box,style="rounded,filled",fillcolor="#eaf4f4",fontname="Noto Sans CJK SC"];edge [fontname="Noto Sans CJK SC",fontsize=10];
+"N22-USE" [label="承认职业用途：可能非保证\nB2C1-P032"];
+"N22-LABEL" [label="拉丁体系与权威名单不独证\nB2C1-P032"];
+"N22-ENEMY" [label="教育造敌人：因果与政治标签\nB2C1-P032"];
+"N22-MEMORY" [label="背诵与智力训练不能等同\nB2C1-P033"];
+"N22-NEVER" [label="全阶段从未练判断：强概括\nB2C1-P033"];
+"N22-OBEY" [label="背诵/服从/教师无误不同变量\nB2C1-P033"];
+"N22-CURRIC" [label="课程无用评价须目标/比较\nB2C1-P034"];
+"N22-MOBILITY" [label="离开出生地位不自动危险\nB2C1-P034"];
+"N22-JOBS" [label="官职导向与岗位能力须分开\nB2C1-P034"];
+"N22-CLASS" [label="阶层群像不是教育因果证据\nB2C1-P034"];
+"N22-USE" -> "N22-LABEL" [label="N22-E01"];
+"N22-LABEL" -> "N22-ENEMY" [label="N22-E02"];
+"N22-ENEMY" -> "N22-MOBILITY" [label="N22-E03"];
+"N22-USE" -> "N22-MEMORY" [label="N22-E04"];
+"N22-MEMORY" -> "N22-NEVER" [label="N22-E05"];
+"N22-NEVER" -> "N22-OBEY" [label="N22-E06"];
+"N22-OBEY" -> "N22-CURRIC" [label="N22-E07"];
+"N22-CURRIC" -> "N22-MOBILITY" [label="N22-E08"];
+"N22-MOBILITY" -> "N22-JOBS" [label="N22-E09"];
+"N22-JOBS" -> "N22-CLASS" [label="N22-E10"];
+"N22-CLASS" -> "N22-ENEMY" [label="N22-E11"];
+}

@@ -803,6 +803,19 @@
       "path": "../02-annotations/sentence-samples/N21-leader-feedback-reading.md",
       "status": "selected_text_analysis_two_separate_blocks",
       "revision_trigger": "适用条件对齐再比，因果不代责任；不新增观点"
+    },
+    {
+      "id": "D-N22-EDUCATION",
+      "kind": "sentence_dossier",
+      "label": "教育用途、背诵与地位评价：12句",
+      "anchors": [
+        "B2C1-P032",
+        "B2C1-P033",
+        "B2C1-P034"
+      ],
+      "path": "../02-annotations/sentence-samples/N22-education-mobility-reading.md",
+      "status": "selected_text_analysis",
+      "revision_trigger": "认知/职业/政治不满/价值分层，旧统计局部开放"
     }
   ],
   "edges": [
@@ -1591,6 +1604,13 @@
       "target": "LB-29",
       "type": "sentence_precision",
       "revision_trigger": "机制与责任分层，不重复计观点"
+    },
+    {
+      "id": "E-N22-LB18",
+      "source": "D-N22-EDUCATION",
+      "target": "LB-18",
+      "type": "sentence_precision",
+      "revision_trigger": "补精度不新增观点，无必要不改旧判断"
     }
   ]
 }
