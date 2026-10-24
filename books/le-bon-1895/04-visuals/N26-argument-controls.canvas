@@ -1,0 +1,162 @@
+{
+  "nodes": [
+    {
+      "id": "N26-BACKGROUND",
+      "type": "text",
+      "x": 0,
+      "y": 0,
+      "width": 380,
+      "height": 180,
+      "text": "一般无意识重要不独证群体差异\nB1C1-P016"
+    },
+    {
+      "id": "N26-RATIO",
+      "type": "text",
+      "x": 430,
+      "y": 0,
+      "width": 380,
+      "height": 180,
+      "text": "少量意识不等小因果作用\nB1C1-P016"
+    },
+    {
+      "id": "N26-INTROSPECTION",
+      "type": "text",
+      "x": 860,
+      "y": 0,
+      "width": 380,
+      "height": 180,
+      "text": "自知有限不独证遗传来源\nB1C1-P016"
+    },
+    {
+      "id": "N26-HEREDITY",
+      "type": "text",
+      "x": 0,
+      "y": 230,
+      "width": 380,
+      "height": 180,
+      "text": "历史遗传不等现代同名机制\nB1C1-P016"
+    },
+    {
+      "id": "N26-HIDDEN",
+      "type": "text",
+      "x": 430,
+      "y": 230,
+      "width": 380,
+      "height": 180,
+      "text": "未承认与本人不知不同\nB1C1-P016"
+    },
+    {
+      "id": "N26-DIFFERENCE",
+      "type": "text",
+      "x": 860,
+      "y": 230,
+      "width": 380,
+      "height": 180,
+      "text": "同源可解释异同但须独立标准\nB1C1-P017"
+    },
+    {
+      "id": "N26-COMPARISON",
+      "type": "text",
+      "x": 0,
+      "y": 460,
+      "width": 380,
+      "height": 180,
+      "text": "智力/情感/性格尺度分开\nB1C1-P017"
+    },
+    {
+      "id": "N26-COMMON",
+      "type": "text",
+      "x": 430,
+      "y": 460,
+      "width": 380,
+      "height": 180,
+      "text": "共有不等只能利用共有品质\nB1C1-P018"
+    },
+    {
+      "id": "N26-ERASURE",
+      "type": "text",
+      "x": 860,
+      "y": 460,
+      "width": 380,
+      "height": 180,
+      "text": "能力消退到个体性消退需桥\nB1C1-P018"
+    },
+    {
+      "id": "N26-LIMIT",
+      "type": "text",
+      "x": 0,
+      "y": 690,
+      "width": 380,
+      "height": 180,
+      "text": "无意识主导不等有意识活动全无\nB1C1-P018"
+    }
+  ],
+  "edges": [
+    {
+      "id": "N26-E01",
+      "fromNode": "N26-BACKGROUND",
+      "toNode": "N26-RATIO",
+      "label": "N26-E01 / 存在与比例不是差异原因"
+    },
+    {
+      "id": "N26-E02",
+      "fromNode": "N26-RATIO",
+      "toNode": "N26-INTROSPECTION",
+      "label": "N26-E02 / 自知不足不测总体比例"
+    },
+    {
+      "id": "N26-E03",
+      "fromNode": "N26-INTROSPECTION",
+      "toNode": "N26-HEREDITY",
+      "label": "N26-E03 / 认识局限不决定来源"
+    },
+    {
+      "id": "N26-E04",
+      "fromNode": "N26-HEREDITY",
+      "toNode": "N26-HIDDEN",
+      "label": "N26-E04 / 遗传与动机可知性不同"
+    },
+    {
+      "id": "N26-E05",
+      "fromNode": "N26-HEREDITY",
+      "toNode": "N26-DIFFERENCE",
+      "label": "N26-E05 / 共同/例外不能仅由结果倒推"
+    },
+    {
+      "id": "N26-E06",
+      "fromNode": "N26-HIDDEN",
+      "toNode": "N26-DIFFERENCE",
+      "label": "N26-E06 / 潜在层次不是异同指标"
+    },
+    {
+      "id": "N26-E07",
+      "fromNode": "N26-DIFFERENCE",
+      "toNode": "N26-COMPARISON",
+      "label": "N26-E07 / 比较维度不能互换"
+    },
+    {
+      "id": "N26-E08",
+      "fromNode": "N26-COMPARISON",
+      "toNode": "N26-COMMON",
+      "label": "N26-E08 / 某维度相似不排互补"
+    },
+    {
+      "id": "N26-E09",
+      "fromNode": "N26-COMMON",
+      "toNode": "N26-ERASURE",
+      "label": "N26-E09 / 共同化不独证能力消失"
+    },
+    {
+      "id": "N26-E10",
+      "fromNode": "N26-ERASURE",
+      "toNode": "N26-LIMIT",
+      "label": "N26-E10 / 消退强句与主导弱句须同读"
+    },
+    {
+      "id": "N26-E11",
+      "fromNode": "N26-LIMIT",
+      "toNode": "N26-BACKGROUND",
+      "label": "N26-E11 / P020另承认平均不足解释新性状"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+digraph G {graph [rankdir=TB,bgcolor="white"];node [shape=box,style="rounded,filled",fillcolor="#eaf4f4",fontname="Noto Sans CJK SC"];edge [fontname="Noto Sans CJK SC",fontsize=10];
+"N26-BACKGROUND" [label="一般无意识重要不独证群体差异\nB1C1-P016"];
+"N26-RATIO" [label="少量意识不等小因果作用\nB1C1-P016"];
+"N26-INTROSPECTION" [label="自知有限不独证遗传来源\nB1C1-P016"];
+"N26-HEREDITY" [label="历史遗传不等现代同名机制\nB1C1-P016"];
+"N26-HIDDEN" [label="未承认与本人不知不同\nB1C1-P016"];
+"N26-DIFFERENCE" [label="同源可解释异同但须独立标准\nB1C1-P017"];
+"N26-COMPARISON" [label="智力/情感/性格尺度分开\nB1C1-P017"];
+"N26-COMMON" [label="共有不等只能利用共有品质\nB1C1-P018"];
+"N26-ERASURE" [label="能力消退到个体性消退需桥\nB1C1-P018"];
+"N26-LIMIT" [label="无意识主导不等有意识活动全无\nB1C1-P018"];
+"N26-BACKGROUND" -> "N26-RATIO" [label="N26-E01"];
+"N26-RATIO" -> "N26-INTROSPECTION" [label="N26-E02"];
+"N26-INTROSPECTION" -> "N26-HEREDITY" [label="N26-E03"];
+"N26-HEREDITY" -> "N26-HIDDEN" [label="N26-E04"];
+"N26-HEREDITY" -> "N26-DIFFERENCE" [label="N26-E05"];
+"N26-HIDDEN" -> "N26-DIFFERENCE" [label="N26-E06"];
+"N26-DIFFERENCE" -> "N26-COMPARISON" [label="N26-E07"];
+"N26-COMPARISON" -> "N26-COMMON" [label="N26-E08"];
+"N26-COMMON" -> "N26-ERASURE" [label="N26-E09"];
+"N26-ERASURE" -> "N26-LIMIT" [label="N26-E10"];
+"N26-LIMIT" -> "N26-BACKGROUND" [label="N26-E11"];
+}

@@ -74,3 +74,6 @@
 
 ## N25：整体性质、心灵与类比
 [原书顺序入口](books/le-bon-1895/READING-ROUTE.md)｜[7句正文](books/le-bon-1895/02-annotations/sentence-samples/N25-collective-analogy-reading.md)｜[9页读本](books/le-bon-1895/04-visuals/N25-collective-analogy-reading.pdf)。287精选26组，观察与原因分层，联系LB07旧判断。
+
+## N26：原因链细读与有限收尾
+[原书阅读路线](books/le-bon-1895/READING-ROUTE.md)｜[14句正文](books/le-bon-1895/02-annotations/sentence-samples/N26-unconscious-heredity-reading.md)｜[16页读本](books/le-bon-1895/04-visuals/N26-unconscious-heredity-reading.pdf)｜[三十观点覆盖](books/le-bon-1895/03-comparisons/ENHANCEMENT-COVERAGE.md)。301精选27组；按既定N27–32六批收敛，N32整合后关闭当前增强轮，非全书逐句完成。

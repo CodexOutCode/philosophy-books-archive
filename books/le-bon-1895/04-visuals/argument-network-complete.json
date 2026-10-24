@@ -854,6 +854,19 @@
       "path": "../02-annotations/sentence-samples/N25-collective-analogy-reading.md",
       "status": "selected_text_analysis",
       "revision_trigger": "回看LB07旧问题，观察与原因/示例与证明不混同"
+    },
+    {
+      "id": "D-N26-UNCONSCIOUS",
+      "kind": "sentence_dossier",
+      "label": "无意识/遗传/共同品质：14句",
+      "anchors": [
+        "B1C1-P016",
+        "B1C1-P017",
+        "B1C1-P018"
+      ],
+      "path": "../02-annotations/sentence-samples/N26-unconscious-heredity-reading.md",
+      "status": "selected_text_analysis",
+      "revision_trigger": "回看LB08/N02旧问题，仅增句级原因链精度"
     }
   ],
   "edges": [
@@ -1670,6 +1683,13 @@
       "target": "LB-07",
       "type": "sentence_precision",
       "revision_trigger": "整体描述/机制与类比分层"
+    },
+    {
+      "id": "E-N26-LB08",
+      "source": "D-N26-UNCONSCIOUS",
+      "target": "LB-08",
+      "type": "sentence_precision",
+      "revision_trigger": "原因/范围/比较与推论分层"
     }
   ]
 }

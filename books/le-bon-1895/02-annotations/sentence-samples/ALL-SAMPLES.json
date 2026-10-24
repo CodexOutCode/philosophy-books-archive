@@ -1,7 +1,7 @@
 {
   "scope": "Selected complete-sentence close readings, not full-book sentence coverage",
-  "dossier_count": 26,
-  "complete_sentence_count": 287,
+  "dossier_count": 27,
+  "complete_sentence_count": 301,
   "full_book_sentence_coverage": false,
   "sets": [
     {
@@ -180,6 +180,14 @@
       "dossiers": 1,
       "complete_sentences": 7,
       "sha256": "59bd2cef6594db1ab22a5d4128142224f7bb1c09468e33fa6a7c48383d8bfbcf"
+    },
+    {
+      "stage": "N26",
+      "path": "N26-unconscious-heredity-units.json",
+      "reader": "../../04-visuals/N26-unconscious-heredity-reading.pdf",
+      "dossiers": 1,
+      "complete_sentences": 14,
+      "sha256": "47605ed8211e23205f1d8c8f2448f26bd99de98fc97e6d2c9eb06268141a00e7"
     }
   ]
 }
