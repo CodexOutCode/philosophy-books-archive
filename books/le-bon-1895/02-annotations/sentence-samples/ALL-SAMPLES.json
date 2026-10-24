@@ -1,7 +1,7 @@
 {
   "scope": "Selected complete-sentence close readings, not full-book sentence coverage",
-  "dossier_count": 28,
-  "complete_sentence_count": 320,
+  "dossier_count": 29,
+  "complete_sentence_count": 346,
   "full_book_sentence_coverage": false,
   "sets": [
     {
@@ -196,6 +196,14 @@
       "dossiers": 1,
       "complete_sentences": 19,
       "sha256": "f0f0b9ceb02341558fe57b0b1dbdb229252f73121918611e79594f8e7c6b99f3"
+    },
+    {
+      "stage": "N28",
+      "path": "N28-leadership-dependence-units.json",
+      "reader": "../../04-visuals/N28-leadership-dependence-reading.pdf",
+      "dossiers": 1,
+      "complete_sentences": 26,
+      "sha256": "299a79269f69256b6aea09bc50ef419a975bc163f315a57a0ee571310cca5337"
     }
   ]
 }

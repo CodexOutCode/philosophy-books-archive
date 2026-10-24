@@ -1,0 +1,162 @@
+{
+  "nodes": [
+    {
+      "id": "N28-TYPES",
+      "type": "text",
+      "x": 0,
+      "y": 0,
+      "width": 380,
+      "height": 200,
+      "text": "非所有领袖深信，强度不等时长\nB2C3-P008"
+    },
+    {
+      "id": "N28-FAITH",
+      "type": "text",
+      "x": 430,
+      "y": 0,
+      "width": 380,
+      "height": 200,
+      "text": "先相信不独证影响机制或正当\nB2C3-P008,B2C3-P009"
+    },
+    {
+      "id": "N28-SCALE",
+      "type": "text",
+      "x": 860,
+      "y": 0,
+      "width": 380,
+      "height": 200,
+      "text": "移山/十倍/伟大类型须分层\nB2C3-P009,B2C3-P010"
+    },
+    {
+      "id": "N28-ORGANIZATION",
+      "type": "text",
+      "x": 0,
+      "y": 250,
+      "width": 380,
+      "height": 200,
+      "text": "非独处不自动等心理群体\nB2C3-P011,B2C3-P005"
+    },
+    {
+      "id": "N28-SPECIALTY",
+      "type": "text",
+      "x": 430,
+      "y": 250,
+      "width": 380,
+      "height": 200,
+      "text": "专长外判断不足不等不能处事\nB2C3-P011"
+    },
+    {
+      "id": "N28-MEDIA",
+      "type": "text",
+      "x": 860,
+      "y": 250,
+      "width": 380,
+      "height": 200,
+      "text": "报刊替代限制强个人不可缺\nB2C3-P011"
+    },
+    {
+      "id": "N28-DESPOTISM",
+      "type": "text",
+      "x": 0,
+      "y": 500,
+      "width": 380,
+      "height": 200,
+      "text": "权威与专制共现不独证唯一因果\nB2C3-P012,B2C3-P013"
+    },
+    {
+      "id": "N28-REPLACEMENT",
+      "type": "text",
+      "x": 430,
+      "y": 500,
+      "width": 380,
+      "height": 200,
+      "text": "未及时替代是组织条件\nB2C3-P013"
+    },
+    {
+      "id": "N28-ARREST",
+      "type": "text",
+      "x": 860,
+      "y": 500,
+      "width": 380,
+      "height": 200,
+      "text": "逮捕同时改变协调和风险\nB2C3-P013"
+    },
+    {
+      "id": "N28-SERVITUDE",
+      "type": "text",
+      "x": 0,
+      "y": 750,
+      "width": 380,
+      "height": 200,
+      "text": "服从/依赖不独证求奴役\nB2C3-P013,B3C5-P022"
+    }
+  ],
+  "edges": [
+    {
+      "id": "N28-E01",
+      "fromNode": "N28-TYPES",
+      "toNode": "N28-FAITH",
+      "label": "N28-E01 / 类型限定不能化约全部"
+    },
+    {
+      "id": "N28-E02",
+      "fromNode": "N28-FAITH",
+      "toNode": "N28-SCALE",
+      "label": "N28-E02 / 力量描述与量化分开"
+    },
+    {
+      "id": "N28-E03",
+      "fromNode": "N28-SCALE",
+      "toNode": "N28-ORGANIZATION",
+      "label": "N28-E03 / 罕见大领袖不代表所有集合"
+    },
+    {
+      "id": "N28-E04",
+      "fromNode": "N28-ORGANIZATION",
+      "toNode": "N28-SPECIALTY",
+      "label": "N28-E04 / 集合到能力判断需桥"
+    },
+    {
+      "id": "N28-E05",
+      "fromNode": "N28-SPECIALTY",
+      "toNode": "N28-MEDIA",
+      "label": "N28-E05 / 指引功能容许不同载体"
+    },
+    {
+      "id": "N28-E06",
+      "fromNode": "N28-MEDIA",
+      "toNode": "N28-DESPOTISM",
+      "label": "N28-E06 / 功能替代不独证专制必要"
+    },
+    {
+      "id": "N28-E07",
+      "fromNode": "N28-DESPOTISM",
+      "toNode": "N28-REPLACEMENT",
+      "label": "N28-E07 / 权威来源与组织依赖分开"
+    },
+    {
+      "id": "N28-E08",
+      "fromNode": "N28-REPLACEMENT",
+      "toNode": "N28-ARREST",
+      "label": "N28-E08 / 失去且未换是复合条件"
+    },
+    {
+      "id": "N28-E09",
+      "fromNode": "N28-ARREST",
+      "toNode": "N28-SERVITUDE",
+      "label": "N28-E09 / 个案行为不足直接推需要"
+    },
+    {
+      "id": "N28-E10",
+      "fromNode": "N28-TYPES",
+      "toNode": "N28-DESPOTISM",
+      "label": "N28-E10 / 不同类型不能统一单因"
+    },
+    {
+      "id": "N28-E11",
+      "fromNode": "N28-SERVITUDE",
+      "toNode": "N28-FAITH",
+      "label": "N28-E11 / 自己的梦想与外在主人不同"
+    }
+  ]
+}

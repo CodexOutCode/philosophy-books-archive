@@ -575,6 +575,15 @@
       "width": 500,
       "height": 200,
       "text": "N27：远因/近因/race优先19句\n320精选28组，关联LB16旧分析\n02-annotations/sentence-samples/N27-remote-immediate-reading.md"
+    },
+    {
+      "id": "D-N28-LEADERSHIP",
+      "type": "text",
+      "x": 0,
+      "y": 12300,
+      "width": 500,
+      "height": 200,
+      "text": "N28：信念/组织依赖/求奴役26句\n346精选29组，关联LB21旧分析\n02-annotations/sentence-samples/N28-leadership-dependence-reading.md"
     }
   ],
   "edges": [
@@ -1507,6 +1516,12 @@
       "fromNode": "D-N27-FACTORS",
       "toNode": "LB-16",
       "label": "背景触发/排序与跨书证成边界"
+    },
+    {
+      "id": "E-N28-LB21",
+      "fromNode": "D-N28-LEADERSHIP",
+      "toNode": "LB-21",
+      "label": "类型与组织条件不等天性需要"
     }
   ]
 }
