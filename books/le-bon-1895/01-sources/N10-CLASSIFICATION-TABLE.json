@@ -1,0 +1,54 @@
+{
+  "id": "B3C1-T01",
+  "between": [
+    "B3C1-P007",
+    "B3C1-P008"
+  ],
+  "source_id": "S01",
+  "source_url": "https://www.gutenberg.org/files/24007/24007-h/24007-h.htm",
+  "source_encoding": "iso-8859-1 declared in HTML",
+  "source_file_sha256": "46a176c2bb9bd69e058bc793fa83041d0a88dbd510854d78b5816ff07a7a4442",
+  "raw_html_utf8_sha256": "038095c3cd0e3f458c1259e630df73af6638e684f0c0a71d4d72e84b8cf47b55",
+  "raw_html": "<table summary=\"\" border=\"0\" cellpadding=\"4\" cellspacing=\"0\">\r\n\r\n  <tbody>\r\n\r\n    <tr>\r\n\r\n      <td align=\"left\"><i>A.</i> Foules\r\nhétérogènes.</td>\r\n\r\n      <td align=\"left\">1<sup>o</sup> <i>Anonymes.</i> (Foules\r\ndes rues, par exemple.)</td>\r\n\r\n    </tr>\r\n\r\n    <tr>\r\n\r\n      <td align=\"left\"></td>\r\n\r\n      <td align=\"left\">2<sup>o</sup> <i>Non\r\nanonymes.</i> (Jurys, assemblées parlementaires, etc.)</td>\r\n\r\n    </tr>\r\n\r\n    <tr>\r\n\r\n      <td align=\"left\"><i>B.</i> Foules\r\nhomogènes.</td>\r\n\r\n      <td align=\"left\">1<sup>o</sup> <i>Sectes.</i>\r\n(Sectes politiques, Sectes religieuses, etc.)</td>\r\n\r\n    </tr>\r\n\r\n    <tr>\r\n\r\n      <td align=\"left\"></td>\r\n\r\n      <td align=\"left\">2<sup>o</sup> <i>Castes.</i>(Caste\r\nmilitaire, caste sacerdotale, castes ouvrières, etc.)</td>\r\n\r\n    </tr>\r\n\r\n    <tr>\r\n\r\n      <td align=\"left\"></td>\r\n\r\n      <td align=\"left\">3<sup>o</sup> <i>Classe.</i>(Classe\r\nbourgeoise, classes des paysans, etc.)</td>\r\n\r\n    </tr>\r\n\r\n  </tbody>\r\n</table>",
+  "rows": [
+    {
+      "id": "B3C1-T01-R01",
+      "cells_exact_whitespace_normalized": [
+        "A. Foules hétérogènes.",
+        "1o Anonymes. (Foules des rues, par exemple.)"
+      ]
+    },
+    {
+      "id": "B3C1-T01-R02",
+      "cells_exact_whitespace_normalized": [
+        "",
+        "2o Non anonymes. (Jurys, assemblées parlementaires, etc.)"
+      ]
+    },
+    {
+      "id": "B3C1-T01-R03",
+      "cells_exact_whitespace_normalized": [
+        "B. Foules homogènes.",
+        "1o Sectes. (Sectes politiques, Sectes religieuses, etc.)"
+      ]
+    },
+    {
+      "id": "B3C1-T01-R04",
+      "cells_exact_whitespace_normalized": [
+        "",
+        "2o Castes.(Caste militaire, caste sacerdotale, castes ouvrières, etc.)"
+      ]
+    },
+    {
+      "id": "B3C1-T01-R05",
+      "cells_exact_whitespace_normalized": [
+        "",
+        "3o Classe.(Classe bourgeoise, classes des paysans, etc.)"
+      ]
+    }
+  ],
+  "editorial_note_zh": "空左单元格为原排版；展示时承接同组A/B仅为表结构解释，不补作原文字。表行不计完整句；段索引仅p元素，不能据此声称全书内容或句数覆盖。",
+  "extends_existing_file": "classification-table.json",
+  "existing_file_sha256": "47ebd0ac3a2c29948f8805108a387a605647f0d45210109bc1e8570a12fe803b",
+  "not_new_table_or_new_anchor": true
+}

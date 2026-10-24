@@ -31,3 +31,6 @@
 
 ## N09威望定义与解释
 [15句正文](books/le-bon-1895/02-annotations/sentence-samples/N09-prestige-reading.md)｜[17页读本](books/le-bon-1895/04-visuals/N09-prestige-reading.pdf)｜[编辑图](books/le-bon-1895/04-visuals/N09-argument-controls.svg)。累计100精选句是数量，非全书100%完成率。
+
+## N10分类与责任感
+[13句正文](books/le-bon-1895/02-annotations/sentence-samples/N10-classification-reading.md)｜[16页读本含既有原表](books/le-bon-1895/04-visuals/N10-classification-reading.pdf)。113精选句，表行不计句数；B3C1-T01早已存在，本轮仅增强来源证据。

@@ -1,7 +1,7 @@
 {
   "scope": "Selected complete-sentence close readings, not full-book sentence coverage",
-  "dossier_count": 9,
-  "complete_sentence_count": 100,
+  "dossier_count": 10,
+  "complete_sentence_count": 113,
   "full_book_sentence_coverage": false,
   "sets": [
     {
@@ -51,6 +51,14 @@
       "dossiers": 1,
       "complete_sentences": 15,
       "sha256": "2f51da6092115b8c4c013439ec8d6d43922e8077a0aa6605d0afcdd329cd593a"
+    },
+    {
+      "stage": "N10",
+      "path": "N10-classification-units.json",
+      "reader": "../../04-visuals/N10-classification-reading.pdf",
+      "dossiers": 1,
+      "complete_sentences": 13,
+      "sha256": "625a101ecefb52f1d8cf564ad7d5eafdc2a2e028dcf6ccb2781e3b3e13a1c6a7"
     }
   ]
 }

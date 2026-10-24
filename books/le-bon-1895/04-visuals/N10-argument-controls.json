@@ -1,0 +1,309 @@
+{
+  "title": "N10 argument controls",
+  "not_causal_estimates": true,
+  "nodes": [
+    {
+      "id": "N10-IDENTITY",
+      "label": "匿名/非匿名：角色与程序可能混合",
+      "kind": "classification",
+      "anchors": [
+        "B3C1-P015"
+      ],
+      "source_id": "S01",
+      "status": "editorial_reading_not_modern_validated_taxonomy",
+      "revision_trigger": "原文范围、分类指标或独立比较证据可修订"
+    },
+    {
+      "id": "N10-FEELING",
+      "label": "责任感为零：心理非法律责任",
+      "kind": "zero_claim",
+      "anchors": [
+        "B3C1-P015"
+      ],
+      "source_id": "S01",
+      "status": "editorial_reading_not_modern_validated_taxonomy",
+      "revision_trigger": "原文范围、分类指标或独立比较证据可修订"
+    },
+    {
+      "id": "N10-DIRECTION",
+      "label": "行动往往不同：常见非必然",
+      "kind": "conditional_effect",
+      "anchors": [
+        "B3C1-P015"
+      ],
+      "source_id": "S01",
+      "status": "editorial_reading_not_modern_validated_taxonomy",
+      "revision_trigger": "原文范围、分类指标或独立比较证据可修订"
+    },
+    {
+      "id": "N10-TABLE",
+      "label": "原分类表：独立键，不重排段锚",
+      "kind": "source_structure",
+      "anchors": [
+        "B3C1-T01"
+      ],
+      "source_id": "S01",
+      "status": "editorial_reading_not_modern_validated_taxonomy",
+      "revision_trigger": "原文范围、分类指标或独立比较证据可修订"
+    },
+    {
+      "id": "N10-HOMO",
+      "label": "同质依联结维度，非背景全同",
+      "kind": "scope",
+      "anchors": [
+        "B3C1-P016",
+        "B3C1-P017"
+      ],
+      "source_id": "S01",
+      "status": "editorial_reading_not_modern_validated_taxonomy",
+      "revision_trigger": "原文范围、分类指标或独立比较证据可修订"
+    },
+    {
+      "id": "N10-SECT",
+      "label": "信念唯一联结：定义或事实？",
+      "kind": "definition_boundary",
+      "anchors": [
+        "B3C1-P017"
+      ],
+      "source_id": "S01",
+      "status": "editorial_reading_not_modern_validated_taxonomy",
+      "revision_trigger": "原文范围、分类指标或独立比较证据可修订"
+    },
+    {
+      "id": "N10-RANK",
+      "label": "职业群体最高组织：量尺未给",
+      "kind": "ranking",
+      "anchors": [
+        "B3C1-P018"
+      ],
+      "source_id": "S01",
+      "status": "editorial_reading_not_modern_validated_taxonomy",
+      "revision_trigger": "原文范围、分类指标或独立比较证据可修订"
+    },
+    {
+      "id": "N10-BRIDGE",
+      "label": "同职业→教育环境大体相似",
+      "kind": "inference",
+      "anchors": [
+        "B3C1-P018"
+      ],
+      "source_id": "S01",
+      "status": "editorial_reading_not_modern_validated_taxonomy",
+      "revision_trigger": "原文范围、分类指标或独立比较证据可修订"
+    },
+    {
+      "id": "N10-CLASS",
+      "label": "利益/生活习惯：类型可交叠",
+      "kind": "overlap",
+      "anchors": [
+        "B3C1-P019"
+      ],
+      "source_id": "S01",
+      "status": "editorial_reading_not_modern_validated_taxonomy",
+      "revision_trigger": "原文范围、分类指标或独立比较证据可修订"
+    },
+    {
+      "id": "N10-WORDS",
+      "label": "农民/农业例：保留词差",
+      "kind": "textual_difference",
+      "anchors": [
+        "B3C1-T01",
+        "B3C1-P019"
+      ],
+      "source_id": "S01",
+      "status": "editorial_reading_not_modern_validated_taxonomy",
+      "revision_trigger": "原文范围、分类指标或独立比较证据可修订"
+    },
+    {
+      "id": "N10-LIMIT",
+      "label": "本书限异质，另卷未核出版",
+      "kind": "research_scope",
+      "anchors": [
+        "B3C1-P020"
+      ],
+      "source_id": "S01",
+      "status": "editorial_reading_not_modern_validated_taxonomy",
+      "revision_trigger": "原文范围、分类指标或独立比较证据可修订"
+    },
+    {
+      "id": "N10-TYPES",
+      "label": "后续选典型，非随机总体",
+      "kind": "selection",
+      "anchors": [
+        "B3C1-P020"
+      ],
+      "source_id": "S01",
+      "status": "editorial_reading_not_modern_validated_taxonomy",
+      "revision_trigger": "原文范围、分类指标或独立比较证据可修订"
+    }
+  ],
+  "edges": [
+    {
+      "id": "N10-E01",
+      "source": "N10-IDENTITY",
+      "target": "N10-FEELING",
+      "label": "分类不独证心理零值",
+      "type": "editorial_argument_relation",
+      "anchors": [
+        "B3C1-P015"
+      ],
+      "source_id": "S01",
+      "status": "not_empirical_causality",
+      "revision_trigger": "依据正文/表实际内容与独立比较修订"
+    },
+    {
+      "id": "N10-E02",
+      "source": "N10-FEELING",
+      "target": "N10-DIRECTION",
+      "label": "感受→行为需独立证据",
+      "type": "editorial_argument_relation",
+      "anchors": [
+        "B3C1-P015"
+      ],
+      "source_id": "S01",
+      "status": "not_empirical_causality",
+      "revision_trigger": "依据正文/表实际内容与独立比较修订"
+    },
+    {
+      "id": "N10-E03",
+      "source": "N10-TABLE",
+      "target": "N10-IDENTITY",
+      "label": "表A补正文上下文",
+      "type": "editorial_argument_relation",
+      "anchors": [
+        "B3C1-P015",
+        "B3C1-T01"
+      ],
+      "source_id": "S01",
+      "status": "not_empirical_causality",
+      "revision_trigger": "依据正文/表实际内容与独立比较修订"
+    },
+    {
+      "id": "N10-E04",
+      "source": "N10-TABLE",
+      "target": "N10-HOMO",
+      "label": "表B按共同联结细分",
+      "type": "editorial_argument_relation",
+      "anchors": [
+        "B3C1-P016",
+        "B3C1-P017",
+        "B3C1-T01"
+      ],
+      "source_id": "S01",
+      "status": "not_empirical_causality",
+      "revision_trigger": "依据正文/表实际内容与独立比较修订"
+    },
+    {
+      "id": "N10-E05",
+      "source": "N10-HOMO",
+      "target": "N10-SECT",
+      "label": "同质性不是背景全同",
+      "type": "editorial_argument_relation",
+      "anchors": [
+        "B3C1-P016",
+        "B3C1-P017"
+      ],
+      "source_id": "S01",
+      "status": "not_empirical_causality",
+      "revision_trigger": "依据正文/表实际内容与独立比较修订"
+    },
+    {
+      "id": "N10-E06",
+      "source": "N10-SECT",
+      "target": "N10-RANK",
+      "label": "第一级到最高级需标准",
+      "type": "editorial_argument_relation",
+      "anchors": [
+        "B3C1-P017",
+        "B3C1-P018"
+      ],
+      "source_id": "S01",
+      "status": "not_empirical_causality",
+      "revision_trigger": "依据正文/表实际内容与独立比较修订"
+    },
+    {
+      "id": "N10-E07",
+      "source": "N10-RANK",
+      "target": "N10-BRIDGE",
+      "label": "职业共同不逻辑保证经历相近",
+      "type": "editorial_argument_relation",
+      "anchors": [
+        "B3C1-P018"
+      ],
+      "source_id": "S01",
+      "status": "not_empirical_causality",
+      "revision_trigger": "依据正文/表实际内容与独立比较修订"
+    },
+    {
+      "id": "N10-E08",
+      "source": "N10-HOMO",
+      "target": "N10-CLASS",
+      "label": "第三类仍需交叠判准",
+      "type": "editorial_argument_relation",
+      "anchors": [
+        "B3C1-P016",
+        "B3C1-P017",
+        "B3C1-P019"
+      ],
+      "source_id": "S01",
+      "status": "not_empirical_causality",
+      "revision_trigger": "依据正文/表实际内容与独立比较修订"
+    },
+    {
+      "id": "N10-E09",
+      "source": "N10-TABLE",
+      "target": "N10-WORDS",
+      "label": "表例词不擅自统一",
+      "type": "editorial_argument_relation",
+      "anchors": [
+        "B3C1-P019",
+        "B3C1-T01"
+      ],
+      "source_id": "S01",
+      "status": "not_empirical_causality",
+      "revision_trigger": "依据正文/表实际内容与独立比较修订"
+    },
+    {
+      "id": "N10-E10",
+      "source": "N10-CLASS",
+      "target": "N10-WORDS",
+      "label": "正文农业与表农民范围待区分",
+      "type": "editorial_argument_relation",
+      "anchors": [
+        "B3C1-P019",
+        "B3C1-T01"
+      ],
+      "source_id": "S01",
+      "status": "not_empirical_causality",
+      "revision_trigger": "依据正文/表实际内容与独立比较修订"
+    },
+    {
+      "id": "N10-E11",
+      "source": "N10-LIMIT",
+      "target": "N10-HOMO",
+      "label": "只简述，不普遍外推",
+      "type": "editorial_argument_relation",
+      "anchors": [
+        "B3C1-P016",
+        "B3C1-P017",
+        "B3C1-P020"
+      ],
+      "source_id": "S01",
+      "status": "not_empirical_causality",
+      "revision_trigger": "依据正文/表实际内容与独立比较修订"
+    },
+    {
+      "id": "N10-E12",
+      "source": "N10-LIMIT",
+      "target": "N10-TYPES",
+      "label": "选型范围限制案例推广",
+      "type": "editorial_argument_relation",
+      "anchors": [
+        "B3C1-P020"
+      ],
+      "source_id": "S01",
+      "status": "not_empirical_causality",
+      "revision_trigger": "依据正文/表实际内容与独立比较修订"
+    }
+  ]
+}
