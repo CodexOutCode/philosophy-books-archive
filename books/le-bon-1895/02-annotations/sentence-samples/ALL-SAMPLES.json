@@ -1,7 +1,7 @@
 {
   "scope": "Selected complete-sentence close readings, not full-book sentence coverage",
-  "dossier_count": 32,
-  "complete_sentence_count": 434,
+  "dossier_count": 35,
+  "complete_sentence_count": 458,
   "full_book_sentence_coverage": false,
   "sets": [
     {
@@ -228,6 +228,14 @@
       "dossiers": 1,
       "complete_sentences": 37,
       "sha256": "f430450b85d1b3311daf7e7806e81e22a9b12261d713042934097e2ddaf5b4a6"
+    },
+    {
+      "stage": "N32",
+      "path": "N32-method-range-units.json",
+      "reader": "../../04-visuals/N32-method-range-reading.pdf",
+      "dossiers": 3,
+      "complete_sentences": 24,
+      "sha256": "bd71e82ab77c42b0beb48ec6937450eed8317290162dcef2b3b46167e5e7108e"
     }
   ]
 }

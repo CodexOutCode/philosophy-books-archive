@@ -1,0 +1,211 @@
+{
+  "title": "N32 方法与对象范围审查",
+  "not_causal_estimates": true,
+  "nodes": [
+    {
+      "id": "N32-METHOD",
+      "label": "自述科学方法不等已经执行",
+      "kind": "argument_boundary",
+      "anchors": [
+        "PREF-P004"
+      ],
+      "source_id": "S01",
+      "status": "textual_analysis_not_empirical_validation",
+      "revision_trigger": "若能给预定选例、比较程序及撤回结论的条件，再提高具体方法可信度。"
+    },
+    {
+      "id": "N32-NEUTRAL",
+      "label": "不依学派不保证无偏见",
+      "kind": "argument_boundary",
+      "anchors": [
+        "PREF-P004"
+      ],
+      "source_id": "S01",
+      "status": "textual_analysis_not_empirical_validation",
+      "revision_trigger": "若独立证据质量而非归属决定判断，应取消以无归属作为免审资格。"
+    },
+    {
+      "id": "N32-OBSERVE",
+      "label": "可见事实与隐藏原因须分层",
+      "kind": "argument_boundary",
+      "anchors": [
+        "PREF-P012"
+      ],
+      "source_id": "S01",
+      "status": "textual_analysis_not_empirical_validation",
+      "revision_trigger": "若因果推断有独立可检验结果可增强；不可见不自动无效，也不免除证据义务。"
+    },
+    {
+      "id": "N32-PRACTICAL",
+      "label": "心理描述与制度风险是两层",
+      "kind": "argument_boundary",
+      "anchors": [
+        "PREF-P005"
+      ],
+      "source_id": "S01",
+      "status": "textual_analysis_not_empirical_validation",
+      "revision_trigger": "若风险、收益和替代方案可比较，再评价行动建议；低评价不独证应该改制度。"
+    },
+    {
+      "id": "N32-DEFINITION",
+      "label": "日常集合不等心理群体",
+      "kind": "argument_boundary",
+      "anchors": [
+        "B1C1-P003",
+        "B1C1-P004"
+      ],
+      "source_id": "S01",
+      "status": "textual_analysis_not_empirical_validation",
+      "revision_trigger": "若案例只有聚集人数却无心理条件，应撤回法则适用，不偷换对象。"
+    },
+    {
+      "id": "N32-CIRCULAR",
+      "label": "定义特征不能重复当发现",
+      "kind": "argument_boundary",
+      "anchors": [
+        "B1C1-P004"
+      ],
+      "source_id": "S01",
+      "status": "textual_analysis_not_empirical_validation",
+      "revision_trigger": "若独立入组后可预测未用作分类的结果，才增加经验内容，而非定义自证。"
+    },
+    {
+      "id": "N32-COLOCATE",
+      "label": "共处不是单独充分或总必要",
+      "kind": "argument_boundary",
+      "anchors": [
+        "B1C1-P005",
+        "B1C1-P006"
+      ],
+      "source_id": "S01",
+      "status": "textual_analysis_not_empirical_validation",
+      "revision_trigger": "若既有情绪条件被删去造成表面矛盾，应恢复条件；若满足条件仍无预测行为则限缩结论。"
+    },
+    {
+      "id": "N32-TIME",
+      "label": "初始特征与完整组织态有别",
+      "kind": "argument_boundary",
+      "anchors": [
+        "B1C1-P006",
+        "B1C1-P011"
+      ],
+      "source_id": "S01",
+      "status": "textual_analysis_not_empirical_validation",
+      "revision_trigger": "若初始同向不继续形成统一行为，应保阶段区别，不把可能状态说永恒人格。"
+    },
+    {
+      "id": "N32-BOUNDARY",
+      "label": "整个民族也须独立识别成员差异",
+      "kind": "argument_boundary",
+      "anchors": [
+        "B1C1-P006",
+        "B3C5-P067"
+      ],
+      "source_id": "S01",
+      "status": "textual_analysis_not_empirical_validation",
+      "revision_trigger": "若分歧者只被事后排出对象，需降低全体命题可检验性；不以民族标签代替测量。"
+    }
+  ],
+  "edges": [
+    {
+      "id": "N32-E01",
+      "source": "N32-METHOD",
+      "target": "N32-NEUTRAL",
+      "relation": "程序证据不由身份替代",
+      "anchors": [
+        "PREF-P004"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "若学派归属与证据质量分开评价，应回修身份担保读法。"
+    },
+    {
+      "id": "N32-E02",
+      "source": "N32-METHOD",
+      "target": "N32-OBSERVE",
+      "relation": "按自述标准核推论",
+      "anchors": [
+        "PREF-P004",
+        "PREF-P012"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "若隐藏原因具有可观察后果，不能仅因不可直接看见就判其全错。"
+    },
+    {
+      "id": "N32-E03",
+      "source": "N32-OBSERVE",
+      "target": "N32-PRACTICAL",
+      "relation": "推论限度不独证不行动",
+      "anchors": [
+        "PREF-P012",
+        "PREF-P005"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "若行动和不行动后果均比较，应收窄从复杂性到保守建议的批评。"
+    },
+    {
+      "id": "N32-E04",
+      "source": "N32-DEFINITION",
+      "target": "N32-CIRCULAR",
+      "relation": "名称不再充当独立证据",
+      "anchors": [
+        "B1C1-P003",
+        "B1C1-P004"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "若心理统一只是入组条件，必须另给独立预测才能称法则经验支持。"
+    },
+    {
+      "id": "N32-E05",
+      "source": "N32-CIRCULAR",
+      "target": "N32-COLOCATE",
+      "relation": "排除一个条件不证明另一机制",
+      "anchors": [
+        "B1C1-P004",
+        "B1C1-P005",
+        "B1C1-P006"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "若刺激已独立界定并有反例窗口，增强解释而非任意补条件。"
+    },
+    {
+      "id": "N32-E06",
+      "source": "N32-COLOCATE",
+      "target": "N32-TIME",
+      "relation": "先行情绪限定立即行为预测",
+      "anchors": [
+        "B1C1-P005",
+        "B1C1-P006",
+        "B1C1-P011"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "若已准备者相聚后仍无同向行为，限制充分性而非抹掉前提。"
+    },
+    {
+      "id": "N32-E07",
+      "source": "N32-TIME",
+      "target": "N32-BOUNDARY",
+      "relation": "群体态不等永恒共同体本性",
+      "anchors": [
+        "B1C1-P006",
+        "B1C1-P011",
+        "B3C5-P067"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "若同一成员随时段进出状态，应将结论限制到相应阶段。"
+    },
+    {
+      "id": "N32-E08",
+      "source": "N32-BOUNDARY",
+      "target": "N32-DEFINITION",
+      "relation": "对象外延须可独立判断",
+      "anchors": [
+        "B1C1-P006",
+        "B3C5-P067",
+        "B1C1-P003",
+        "B1C1-P004"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "若所有不符者被定义排除，则不能以剩余样本证明全体同质。"
+    }
+  ]
+}

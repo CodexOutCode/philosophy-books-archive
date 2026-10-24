@@ -1,0 +1,1107 @@
+{
+  "snapshot": "N32 current closing projection; remote completion only after corresponding PR acceptance and main verification",
+  "selected_units": 458,
+  "dossiers": 35,
+  "sets": 29,
+  "core_claims": 30,
+  "primary_dossier_parent_coverage": 29,
+  "exception": "LB04由N31关联句册及可逆实质修订覆盖，无独立主要归属句册",
+  "claims_with_modern_source_citations": 9,
+  "citation_is_not_empirical_confirmation": true,
+  "full_book_sentence_coverage": false,
+  "all_claims_modern_empirical_review": false,
+  "historical_N25_snapshot_unchanged": true,
+  "round_endpoint": "N32, no automatic new numbered batch",
+  "rows": [
+    {
+      "id": "LB-01",
+      "title": "“不依附学派”是否足以保证科学中立",
+      "current_verdict": "方法自述有价值；仅凭不依附学派不能保证中立，须逐命题核验。",
+      "annotation_file": "../02-annotations/01-foundations.md",
+      "primary_annotation_and_conditions": true,
+      "all_core_fields_projected": true,
+      "main_graph_canvas_current": true,
+      "direct_sentence_dossiers": [
+        {
+          "stage": "N32",
+          "dossier": "N32-METHOD",
+          "path": "../02-annotations/sentence-samples/N32-method-range-units.json",
+          "reader": "../04-visuals/N32-method-range-reading.pdf",
+          "sentences": 7
+        }
+      ],
+      "related_sentence_dossiers": [
+        {
+          "stage": "N32",
+          "dossier": "N32-OBSERVATION",
+          "path": "../02-annotations/sentence-samples/N32-method-range-units.json"
+        },
+        {
+          "stage": "N32",
+          "dossier": "N32-RANGE",
+          "path": "../02-annotations/sentence-samples/N32-method-range-units.json"
+        }
+      ],
+      "modern_source_ids": [],
+      "empirical_limit": "本条首先完成文本与论证审查；现代证据另列，未核材料不冒作实证裁决。",
+      "revision_trigger": "若正文提供预先明确的选例规则、可重复测量或使作者撤回结论的反例记录，应上调其具体方法可信度；不以组织归属本身加减分。",
+      "core_remaining_this_round": false,
+      "limits": "句册归属/现代引用存在，不等整条命题已经验验证或全章已逐句。"
+    },
+    {
+      "id": "LB-02",
+      "title": "制度源于民族性，所以不能改变民族性？",
+      "current_verdict": "强式结论未由前提推出；弱式路径依赖假说值得保留。",
+      "annotation_file": "../02-annotations/01-foundations.md",
+      "primary_annotation_and_conditions": true,
+      "all_core_fields_projected": true,
+      "main_graph_canvas_current": true,
+      "direct_sentence_dossiers": [
+        {
+          "stage": "R03",
+          "dossier": "LB-02-SENT",
+          "path": "../02-annotations/sentence-samples/sentence-units.json",
+          "reader": "../04-visuals/sentence-close-reading.pdf",
+          "sentences": 4
+        }
+      ],
+      "related_sentence_dossiers": [
+        {
+          "stage": "N23",
+          "dossier": "N23-INSTITUTION-ORIGINS",
+          "path": "../02-annotations/sentence-samples/N23-institution-origins-units.json"
+        },
+        {
+          "stage": "N24",
+          "dossier": "N24-REVOLUTION-CONSERVATISM",
+          "path": "../02-annotations/sentence-samples/N24-revolution-conservatism-units.json"
+        }
+      ],
+      "modern_source_ids": [],
+      "empirical_limit": "本条首先完成文本与论证审查；现代证据另列，未核材料不冒作实证裁决。",
+      "revision_trigger": "若把民族性和制度结果分别操作化，并有排除混淆的纵向证据显示制度无反馈，才支持该限定领域内的零反馈；出现可靠反馈则直接限制强结论。",
+      "core_remaining_this_round": false,
+      "limits": "句册归属/现代引用存在，不等整条命题已经验验证或全章已逐句。"
+    },
+    {
+      "id": "LB-03",
+      "title": "社会复杂性与实践后果：合理警告如何变成保守结论",
+      "current_verdict": "不确定性警告合理；单向保守政策推论不足。",
+      "annotation_file": "../02-annotations/01-foundations.md",
+      "primary_annotation_and_conditions": true,
+      "all_core_fields_projected": true,
+      "main_graph_canvas_current": true,
+      "direct_sentence_dossiers": [
+        {
+          "stage": "N32",
+          "dossier": "N32-OBSERVATION",
+          "path": "../02-annotations/sentence-samples/N32-method-range-units.json",
+          "reader": "../04-visuals/N32-method-range-reading.pdf",
+          "sentences": 2
+        }
+      ],
+      "related_sentence_dossiers": [
+        {
+          "stage": "N27",
+          "dossier": "N27-REMOTE-IMMEDIATE-FACTORS",
+          "path": "../02-annotations/sentence-samples/N27-remote-immediate-units.json"
+        },
+        {
+          "stage": "N30",
+          "dossier": "N30-FISCAL-ADMINISTRATION",
+          "path": "../02-annotations/sentence-samples/N30-fiscal-administration-units.json"
+        },
+        {
+          "stage": "N31",
+          "dossier": "N31-CIVILISATION-CYCLE",
+          "path": "../02-annotations/sentence-samples/N31-civilisation-cycle-units.json"
+        },
+        {
+          "stage": "N32",
+          "dossier": "N32-METHOD",
+          "path": "../02-annotations/sentence-samples/N32-method-range-units.json"
+        },
+        {
+          "stage": "N32",
+          "dossier": "N32-RANGE",
+          "path": "../02-annotations/sentence-samples/N32-method-range-units.json"
+        }
+      ],
+      "modern_source_ids": [],
+      "empirical_limit": "本条首先完成文本与论证审查；现代证据另列，未核材料不冒作实证裁决。",
+      "revision_trigger": "若同一情境下比较改革与维持现状的风险、时间跨度及可逆性，能够一致支持后者，则可支持具体审慎政策，仍非所有改革有害。",
+      "core_remaining_this_round": false,
+      "limits": "句册归属/现代引用存在，不等整条命题已经验验证或全章已逐句。"
+    },
+    {
+      "id": "LB-04",
+      "title": "群体只会破坏，与群体创造语言是否矛盾",
+      "current_verdict": "书末已有明确对象与时间分层线索，原疑点应部分收窄；导论破坏与序言文化创造的适用范围仍未完全澄清。",
+      "annotation_file": "../02-annotations/01-foundations.md",
+      "primary_annotation_and_conditions": true,
+      "all_core_fields_projected": true,
+      "main_graph_canvas_current": true,
+      "direct_sentence_dossiers": [],
+      "related_sentence_dossiers": [
+        {
+          "stage": "N31",
+          "dossier": "N31-CIVILISATION-CYCLE",
+          "path": "../02-annotations/sentence-samples/N31-civilisation-cycle-units.json"
+        },
+        {
+          "stage": "N32",
+          "dossier": "N32-METHOD",
+          "path": "../02-annotations/sentence-samples/N32-method-range-units.json"
+        },
+        {
+          "stage": "N32",
+          "dossier": "N32-OBSERVATION",
+          "path": "../02-annotations/sentence-samples/N32-method-range-units.json"
+        },
+        {
+          "stage": "N32",
+          "dossier": "N32-RANGE",
+          "path": "../02-annotations/sentence-samples/N32-method-range-units.json"
+        }
+      ],
+      "modern_source_ids": [],
+      "empirical_limit": "本条首先完成文本与论证审查；现代证据另列，未核材料不冒作实证裁决。",
+      "revision_trigger": "若原文进一步明确哪类群体、何种时间尺度可创造或只能破坏，应继续缩小范围疑点；若同对象同尺度的排他断言仍与创造材料并立，则保留张力。现有书末分层已作为部分修订证据，不能重复当未来未出现条件。",
+      "core_remaining_this_round": false,
+      "limits": "句册归属/现代引用存在，不等整条命题已经验验证或全章已逐句。"
+    },
+    {
+      "id": "LB-05",
+      "title": "心理群体不等于人群密度",
+      "current_verdict": "概念区分有启发性；心理统一与人格消失仍需分别证明。",
+      "annotation_file": "../02-annotations/01-foundations.md",
+      "primary_annotation_and_conditions": true,
+      "all_core_fields_projected": true,
+      "main_graph_canvas_current": true,
+      "direct_sentence_dossiers": [
+        {
+          "stage": "N32",
+          "dossier": "N32-RANGE",
+          "path": "../02-annotations/sentence-samples/N32-method-range-units.json",
+          "reader": "../04-visuals/N32-method-range-reading.pdf",
+          "sentences": 15
+        }
+      ],
+      "related_sentence_dossiers": [
+        {
+          "stage": "N25",
+          "dossier": "N25-COLLECTIVE-ANALOGY",
+          "path": "../02-annotations/sentence-samples/N25-collective-analogy-units.json"
+        },
+        {
+          "stage": "N32",
+          "dossier": "N32-METHOD",
+          "path": "../02-annotations/sentence-samples/N32-method-range-units.json"
+        },
+        {
+          "stage": "N32",
+          "dossier": "N32-OBSERVATION",
+          "path": "../02-annotations/sentence-samples/N32-method-range-units.json"
+        }
+      ],
+      "modern_source_ids": [],
+      "empirical_limit": "本条首先完成文本与论证审查；现代证据另列，未核材料不冒作实证裁决。",
+      "revision_trigger": "若存在不以一致行动为入组条件的心理群体测量，并预测出共处人数不能解释的结果，可加强概念效度；否则保留概念启发但不认作独立经验发现。",
+      "core_remaining_this_round": false,
+      "limits": "句册归属/现代引用存在，不等整条命题已经验验证或全章已逐句。"
+    },
+    {
+      "id": "LB-06",
+      "title": "只选“完全组织”状态是否让统一规律不可反驳",
+      "current_verdict": "范围限制值得保留；经验规律与定义之间需进一步拆分。",
+      "annotation_file": "../02-annotations/01-foundations.md",
+      "primary_annotation_and_conditions": true,
+      "all_core_fields_projected": true,
+      "main_graph_canvas_current": true,
+      "direct_sentence_dossiers": [
+        {
+          "stage": "R03",
+          "dossier": "LB-06-SENT",
+          "path": "../02-annotations/sentence-samples/sentence-units.json",
+          "reader": "../04-visuals/sentence-close-reading.pdf",
+          "sentences": 4
+        }
+      ],
+      "related_sentence_dossiers": [
+        {
+          "stage": "N20",
+          "dossier": "N20-LB29-TECHNICAL",
+          "path": "../02-annotations/sentence-samples/N20-technical-institutions-units.json"
+        },
+        {
+          "stage": "N25",
+          "dossier": "N25-COLLECTIVE-ANALOGY",
+          "path": "../02-annotations/sentence-samples/N25-collective-analogy-units.json"
+        },
+        {
+          "stage": "N26",
+          "dossier": "N26-UNCONSCIOUS-HEREDITY",
+          "path": "../02-annotations/sentence-samples/N26-unconscious-heredity-units.json"
+        }
+      ],
+      "modern_source_ids": [],
+      "empirical_limit": "本条首先完成文本与论证审查；现代证据另列，未核材料不冒作实证裁决。",
+      "revision_trigger": "若在研究开始前独立识别完全组织状态，而成员仍有系统分歧，应限制统一规律；不能事后仅因分歧而改称非心理群体。",
+      "core_remaining_this_round": false,
+      "limits": "句册归属/现代引用存在，不等整条命题已经验验证或全章已逐句。"
+    },
+    {
+      "id": "LB-07",
+      "title": "涌现类比能否证明单一“集体灵魂”",
+      "current_verdict": "涌现直觉可保留；类比不能承担机制证明。",
+      "annotation_file": "../02-annotations/01-foundations.md",
+      "primary_annotation_and_conditions": true,
+      "all_core_fields_projected": true,
+      "main_graph_canvas_current": true,
+      "direct_sentence_dossiers": [
+        {
+          "stage": "N25",
+          "dossier": "N25-COLLECTIVE-ANALOGY",
+          "path": "../02-annotations/sentence-samples/N25-collective-analogy-units.json",
+          "reader": "../04-visuals/N25-collective-analogy-reading.pdf",
+          "sentences": 7
+        }
+      ],
+      "related_sentence_dossiers": [
+        {
+          "stage": "N26",
+          "dossier": "N26-UNCONSCIOUS-HEREDITY",
+          "path": "../02-annotations/sentence-samples/N26-unconscious-heredity-units.json"
+        }
+      ],
+      "modern_source_ids": [],
+      "empirical_limit": "本条首先完成文本与论证审查；现代证据另列，未核材料不冒作实证裁决。",
+      "revision_trigger": "若有对照研究区分单纯人数、信息交换和互动规则，并识别新性质来源，则可把涌现从类比推进到机制解释；并不由此证明单一意识。",
+      "core_remaining_this_round": false,
+      "limits": "句册归属/现代引用存在，不等整条命题已经验验证或全章已逐句。"
+    },
+    {
+      "id": "LB-08",
+      "title": "从共有普通品质推到智力必然下降",
+      "current_verdict": "全称降智缺少固定基线；互动既可改善也可失效，不能据窄任务裁定一切心理群体。",
+      "annotation_file": "../02-annotations/01-foundations.md",
+      "primary_annotation_and_conditions": true,
+      "all_core_fields_projected": true,
+      "main_graph_canvas_current": true,
+      "direct_sentence_dossiers": [
+        {
+          "stage": "N26",
+          "dossier": "N26-UNCONSCIOUS-HEREDITY",
+          "path": "../02-annotations/sentence-samples/N26-unconscious-heredity-units.json",
+          "reader": "../04-visuals/N26-unconscious-heredity-reading.pdf",
+          "sentences": 14
+        }
+      ],
+      "related_sentence_dossiers": [
+        {
+          "stage": "N25",
+          "dossier": "N25-COLLECTIVE-ANALOGY",
+          "path": "../02-annotations/sentence-samples/N25-collective-analogy-units.json"
+        },
+        {
+          "stage": "N30",
+          "dossier": "N30-FISCAL-ADMINISTRATION",
+          "path": "../02-annotations/sentence-samples/N30-fiscal-administration-units.json"
+        }
+      ],
+      "modern_source_ids": [
+        "M09",
+        "M10"
+      ],
+      "empirical_limit": "M09比较讨论组与独立个体构成的名义最佳基线；M10比较共享/分散资料下的组间选择，非群体对个人，其优选候选人不是逻辑唯一正确答案。均未直接测作者心理群体状态。",
+      "revision_trigger": "事先定义的心理状态、同任务与明确资源基线若可重复产生损害或改善，才支持该条件判断；不能由一次有利成绩定义群体不存在。",
+      "core_remaining_this_round": false,
+      "limits": "句册归属/现代引用存在，不等整条命题已经验验证或全章已逐句。"
+    },
+    {
+      "id": "LB-09",
+      "title": "匿名意味着责任完全消失？",
+      "current_verdict": "若干机制候选值得检验；匿名→完全无责任的必然链条不成立为已证推断。",
+      "annotation_file": "../02-annotations/01-foundations.md",
+      "primary_annotation_and_conditions": true,
+      "all_core_fields_projected": true,
+      "main_graph_canvas_current": true,
+      "direct_sentence_dossiers": [
+        {
+          "stage": "R03",
+          "dossier": "LB-09-SENT",
+          "path": "../02-annotations/sentence-samples/sentence-units.json",
+          "reader": "../04-visuals/sentence-close-reading.pdf",
+          "sentences": 3
+        }
+      ],
+      "related_sentence_dossiers": [],
+      "modern_source_ids": [
+        "M01"
+      ],
+      "empirical_limit": "M01限制匿名必然失去规范的普遍化；只涉及先凸显共享身份的小型电脑讨论，不是所有匿名现场人群。 详细样本、操作化和限制只在01-sources/MODERN-EVIDENCE.md集中说明。",
+      "revision_trigger": "若匿名与可追责、规范内容分别操纵后仍出现责任感完全消失，才支持强链条；若匿名增强特定责任规范，则应转向条件性机制。",
+      "core_remaining_this_round": false,
+      "limits": "句册归属/现代引用存在，不等整条命题已经验验证或全章已逐句。"
+    },
+    {
+      "id": "LB-10",
+      "title": "群体可更有德：不能用互助案例反驳作者未说的话",
+      "current_verdict": "道德双向性是原著确有的让步；机制解释仍待证，必须防稻草人。",
+      "annotation_file": "../02-annotations/01-foundations.md",
+      "primary_annotation_and_conditions": true,
+      "all_core_fields_projected": true,
+      "main_graph_canvas_current": true,
+      "direct_sentence_dossiers": [
+        {
+          "stage": "N15",
+          "dossier": "N15-LB10-MORALITY",
+          "path": "../02-annotations/sentence-samples/N15-morality-conditions-units.json",
+          "reader": "../04-visuals/N15-morality-conditions-reading.pdf",
+          "sentences": 11
+        }
+      ],
+      "related_sentence_dossiers": [],
+      "modern_source_ids": [
+        "M02",
+        "M03"
+      ],
+      "empirical_limit": "M02/M03与原著承认道德双向性并不矛盾；可比较共享身份的机制，但不能用互助证明群体智力较高。 详细样本、操作化和限制只在01-sources/MODERN-EVIDENCE.md集中说明。",
+      "revision_trigger": "若现场/模拟材料能区分暗示、共同身份与协商过程，才可比较互助机制；仅多发现一例英雄或暴行，不改变文本已承认道德双向性的判断。",
+      "core_remaining_this_round": false,
+      "limits": "句册归属/现代引用存在，不等整条命题已经验验证或全章已逐句。"
+    },
+    {
+      "id": "LB-11",
+      "title": "“女性、野蛮人和儿童”：等级预设如何代替解释",
+      "current_verdict": "类比中的等级前提和跨群体因果推断未获本书支持；可疑证词须个别核验，不据身份全盘排除。",
+      "annotation_file": "../02-annotations/02-beliefs-and-institutions.md",
+      "primary_annotation_and_conditions": true,
+      "all_core_fields_projected": true,
+      "main_graph_canvas_current": true,
+      "direct_sentence_dossiers": [
+        {
+          "stage": "N06",
+          "dossier": "N06-LB11-CONTINUOUS",
+          "path": "../02-annotations/sentence-samples/N06-hierarchy-units.json",
+          "reader": "../04-visuals/N06-hierarchy-reading.pdf",
+          "sentences": 14
+        }
+      ],
+      "related_sentence_dossiers": [
+        {
+          "stage": "N22",
+          "dossier": "N22-EDUCATION",
+          "path": "../02-annotations/sentence-samples/N22-education-mobility-units.json"
+        },
+        {
+          "stage": "N23",
+          "dossier": "N23-INSTITUTION-ORIGINS",
+          "path": "../02-annotations/sentence-samples/N23-institution-origins-units.json"
+        },
+        {
+          "stage": "N24",
+          "dossier": "N24-REVOLUTION-CONSERVATISM",
+          "path": "../02-annotations/sentence-samples/N24-revolution-conservatism-units.json"
+        },
+        {
+          "stage": "N26",
+          "dossier": "N26-UNCONSCIOUS-HEREDITY",
+          "path": "../02-annotations/sentence-samples/N26-unconscious-heredity-units.json"
+        },
+        {
+          "stage": "N27",
+          "dossier": "N27-REMOTE-IMMEDIATE-FACTORS",
+          "path": "../02-annotations/sentence-samples/N27-remote-immediate-units.json"
+        }
+      ],
+      "modern_source_ids": [],
+      "empirical_limit": "本条完成原典与论证层面的候选批注。现代实证尚未在本条核读，不以当代术语代替作者概念，也不把逻辑质疑写成已完成的经验反证。",
+      "revision_trigger": "若有同条件、可复核并界定特定能力的比较材料，可重新评估具体经验差异；任何局部差异不能推出群体整体等级或人格价值高低，身份刻板印象和个案误认不构成证据。",
+      "core_remaining_this_round": false,
+      "limits": "句册归属/现代引用存在，不等整条命题已经验验证或全章已逐句。"
+    },
+    {
+      "id": "LB-12",
+      "title": "证人一致未必独立：最多人观察就最可疑吗",
+      "current_verdict": "证言依赖警告获有限实证适配；最多人观察最可疑及历史虚构总论仍无现有材料的充分支持。",
+      "annotation_file": "../02-annotations/02-beliefs-and-institutions.md",
+      "primary_annotation_and_conditions": true,
+      "all_core_fields_projected": true,
+      "main_graph_canvas_current": true,
+      "direct_sentence_dossiers": [
+        {
+          "stage": "N07",
+          "dossier": "N07-LB12-CONTINUOUS",
+          "path": "../02-annotations/sentence-samples/N07-observation-units.json",
+          "reader": "../04-visuals/N07-observation-reading.pdf",
+          "sentences": 20
+        }
+      ],
+      "related_sentence_dossiers": [],
+      "modern_source_ids": [
+        "M07",
+        "M08"
+      ],
+      "empirical_limit": "M07检验讨论后个人报告的跨视角信息混入，不能据此推出整体准确率下降；M08比较三次访谈每对去重累计产出的错误差异，不证明所有协作都纠错。两篇均未识别人数效应，也未证明现场幻觉或记忆痕迹改变。",
+      "revision_trigger": "若来源独立性、交流过程、事实真伪及人数被分别测量，可重估特定条件的证据权重；需要有比较总体的证据才能检验最高级与“往往”频率断言。",
+      "core_remaining_this_round": false,
+      "limits": "句册归属/现代引用存在，不等整条命题已经验验证或全章已逐句。"
+    },
+    {
+      "id": "LB-13",
+      "title": "群体革命而保守：分层解释，还是把反例移到“表面”",
+      "current_verdict": "多时间尺度的解释有用；把一切实质变化排除在外的遗传决定论论证不足。",
+      "annotation_file": "../02-annotations/02-beliefs-and-institutions.md",
+      "primary_annotation_and_conditions": true,
+      "all_core_fields_projected": true,
+      "main_graph_canvas_current": true,
+      "direct_sentence_dossiers": [
+        {
+          "stage": "N24",
+          "dossier": "N24-REVOLUTION-CONSERVATISM",
+          "path": "../02-annotations/sentence-samples/N24-revolution-conservatism-units.json",
+          "reader": "../04-visuals/N24-revolution-conservatism-reading.pdf",
+          "sentences": 13
+        }
+      ],
+      "related_sentence_dossiers": [
+        {
+          "stage": "N18",
+          "dossier": "N18-LB24-BELIEF-DECLINE",
+          "path": "../02-annotations/sentence-samples/N18-belief-decline-units.json"
+        },
+        {
+          "stage": "N26",
+          "dossier": "N26-UNCONSCIOUS-HEREDITY",
+          "path": "../02-annotations/sentence-samples/N26-unconscious-heredity-units.json"
+        },
+        {
+          "stage": "N27",
+          "dossier": "N27-REMOTE-IMMEDIATE-FACTORS",
+          "path": "../02-annotations/sentence-samples/N27-remote-immediate-units.json"
+        }
+      ],
+      "modern_source_ids": [],
+      "empirical_limit": "本条完成原典与论证层面的候选批注。现代实证尚未在本条核读，不以当代术语代替作者概念，也不把逻辑质疑写成已完成的经验反证。",
+      "revision_trigger": "若能预先定义制度实质，并证明革命后相关权利、权力和习俗均恢复原状，可提高特定案例的连续性判断；持续且可辨识的实质改变会削弱总论。",
+      "core_remaining_this_round": false,
+      "limits": "句册归属/现代引用存在，不等整条命题已经验验证或全章已逐句。"
+    },
+    {
+      "id": "LB-14",
+      "title": "鲜明形象胜过分散数字：有用的问题，不是“群体只看图像”",
+      "current_verdict": "值得保留的传播与注意假说；不能据此确立群体普遍无推理能力。",
+      "annotation_file": "../02-annotations/02-beliefs-and-institutions.md",
+      "primary_annotation_and_conditions": true,
+      "all_core_fields_projected": true,
+      "main_graph_canvas_current": true,
+      "direct_sentence_dossiers": [
+        {
+          "stage": "N17",
+          "dossier": "N17-LB14-THEATRE",
+          "path": "../02-annotations/sentence-samples/N17-theatre-recognition-units.json",
+          "reader": "../04-visuals/N17-theatre-recognition-reading.pdf",
+          "sentences": 12
+        }
+      ],
+      "related_sentence_dossiers": [
+        {
+          "stage": "N14",
+          "dossier": "N14-LB20-CONTINUOUS",
+          "path": "../02-annotations/sentence-samples/N14-reasoning-boundaries-units.json"
+        },
+        {
+          "stage": "N29",
+          "dossier": "N29-ELECTION-PROMISES",
+          "path": "../02-annotations/sentence-samples/N29-election-promises-units.json"
+        }
+      ],
+      "modern_source_ids": [],
+      "empirical_limit": "本条完成原典与论证层面的候选批注。现代实证尚未在本条核读，不以当代术语代替作者概念，也不把逻辑质疑写成已完成的经验反证。",
+      "revision_trigger": "若在损害规模、报道量与相关性相近时，仅改变呈现方式仍产生差异，可增强弱假说；数字沟通有效或观众明辨虚构的情形限制其排他版本。",
+      "core_remaining_this_round": false,
+      "limits": "句册归属/现代引用存在，不等整条命题已经验验证或全章已逐句。"
+    },
+    {
+      "id": "LB-15",
+      "title": "把政治信念叫作“宗教”，解释了什么，又预设了什么",
+      "current_verdict": "相似性框架有启发；普遍化与单因解释没有被所举材料充分支持。",
+      "annotation_file": "../02-annotations/02-beliefs-and-institutions.md",
+      "primary_annotation_and_conditions": true,
+      "all_core_fields_projected": true,
+      "main_graph_canvas_current": true,
+      "direct_sentence_dossiers": [
+        {
+          "stage": "N16",
+          "dossier": "N16-LB15-RELIGIOUS-FORM",
+          "path": "../02-annotations/sentence-samples/N16-religious-form-units.json",
+          "reader": "../04-visuals/N16-religious-form-reading.pdf",
+          "sentences": 10
+        }
+      ],
+      "related_sentence_dossiers": [
+        {
+          "stage": "N28",
+          "dossier": "N28-LEADERSHIP-DEPENDENCE",
+          "path": "../02-annotations/sentence-samples/N28-leadership-dependence-units.json"
+        }
+      ],
+      "modern_source_ids": [],
+      "empirical_limit": "本条完成原典与论证层面的候选批注。现代实证尚未在本条核读，不以当代术语代替作者概念，也不把逻辑质疑写成已完成的经验反证。",
+      "revision_trigger": "若各类坚定信念经独立标准识别后，确均伴随迫害与不容讨论，可增强普遍性主张；有明确反例则须放弃“一切真正深信者”的封闭定义。",
+      "core_remaining_this_round": false,
+      "limits": "句册归属/现代引用存在，不等整条命题已经验验证或全章已逐句。"
+    },
+    {
+      "id": "LB-16",
+      "title": "远因与近因的区分可取，“种族灵魂”却承担了过多解释",
+      "current_verdict": "多层原因框架有贡献；“种族因素压倒其余一切”的排序未在本书建立。",
+      "annotation_file": "../02-annotations/02-beliefs-and-institutions.md",
+      "primary_annotation_and_conditions": true,
+      "all_core_fields_projected": true,
+      "main_graph_canvas_current": true,
+      "direct_sentence_dossiers": [
+        {
+          "stage": "N27",
+          "dossier": "N27-REMOTE-IMMEDIATE-FACTORS",
+          "path": "../02-annotations/sentence-samples/N27-remote-immediate-units.json",
+          "reader": "../04-visuals/N27-remote-immediate-reading.pdf",
+          "sentences": 19
+        }
+      ],
+      "related_sentence_dossiers": [
+        {
+          "stage": "N23",
+          "dossier": "N23-INSTITUTION-ORIGINS",
+          "path": "../02-annotations/sentence-samples/N23-institution-origins-units.json"
+        },
+        {
+          "stage": "N31",
+          "dossier": "N31-CIVILISATION-CYCLE",
+          "path": "../02-annotations/sentence-samples/N31-civilisation-cycle-units.json"
+        },
+        {
+          "stage": "N32",
+          "dossier": "N32-METHOD",
+          "path": "../02-annotations/sentence-samples/N32-method-range-units.json"
+        },
+        {
+          "stage": "N32",
+          "dossier": "N32-OBSERVATION",
+          "path": "../02-annotations/sentence-samples/N32-method-range-units.json"
+        },
+        {
+          "stage": "N32",
+          "dossier": "N32-RANGE",
+          "path": "../02-annotations/sentence-samples/N32-method-range-units.json"
+        }
+      ],
+      "modern_source_ids": [],
+      "empirical_limit": "本条完成原典与论证层面的候选批注。现代实证尚未在本条核读，不以当代术语代替作者概念，也不把逻辑质疑写成已完成的经验反证。",
+      "revision_trigger": "若“种族灵魂”可在待解释行为之外独立识别，并提出区别于社会传递的预测，才增加其解释权重；只有事后相似性则不算新增支持。",
+      "core_remaining_this_round": false,
+      "limits": "句册归属/现代引用存在，不等整条命题已经验验证或全章已逐句。"
+    },
+    {
+      "id": "LB-17",
+      "title": "制度同名而结果不同，不能证明制度完全无效",
+      "current_verdict": "形式与实际的区分成立；零效应与必然内战等强结论超出比较例证。",
+      "annotation_file": "../02-annotations/02-beliefs-and-institutions.md",
+      "primary_annotation_and_conditions": true,
+      "all_core_fields_projected": true,
+      "main_graph_canvas_current": true,
+      "direct_sentence_dossiers": [
+        {
+          "stage": "N23",
+          "dossier": "N23-INSTITUTION-ORIGINS",
+          "path": "../02-annotations/sentence-samples/N23-institution-origins-units.json",
+          "reader": "../04-visuals/N23-institution-origins-reading.pdf",
+          "sentences": 12
+        }
+      ],
+      "related_sentence_dossiers": [
+        {
+          "stage": "N24",
+          "dossier": "N24-REVOLUTION-CONSERVATISM",
+          "path": "../02-annotations/sentence-samples/N24-revolution-conservatism-units.json"
+        },
+        {
+          "stage": "N27",
+          "dossier": "N27-REMOTE-IMMEDIATE-FACTORS",
+          "path": "../02-annotations/sentence-samples/N27-remote-immediate-units.json"
+        },
+        {
+          "stage": "N31",
+          "dossier": "N31-CIVILISATION-CYCLE",
+          "path": "../02-annotations/sentence-samples/N31-civilisation-cycle-units.json"
+        }
+      ],
+      "modern_source_ids": [],
+      "empirical_limit": "本条完成原典与论证层面的候选批注。现代实证尚未在本条核读，不以当代术语代替作者概念，也不把逻辑质疑写成已完成的经验反证。",
+      "revision_trigger": "若比较细化到制度运行，预设观察期限及实质效应阈值，且估计范围足够窄地排除该阈值，才支持局部近零；统计不显著不等于精确零，更不证明所有制度无效。",
+      "core_remaining_this_round": false,
+      "limits": "句册归属/现代引用存在，不等整条命题已经验验证或全章已逐句。"
+    },
+    {
+      "id": "LB-18",
+      "title": "教育会增加犯罪？先问人数的分母和教育的类型",
+      "current_verdict": "反机械教学的论点值得保留；教育致罪和文凭必致反叛未由所列数据证明。",
+      "annotation_file": "../02-annotations/02-beliefs-and-institutions.md",
+      "primary_annotation_and_conditions": true,
+      "all_core_fields_projected": true,
+      "main_graph_canvas_current": true,
+      "direct_sentence_dossiers": [
+        {
+          "stage": "N22",
+          "dossier": "N22-EDUCATION",
+          "path": "../02-annotations/sentence-samples/N22-education-mobility-units.json",
+          "reader": "../04-visuals/N22-education-mobility-reading.pdf",
+          "sentences": 12
+        }
+      ],
+      "related_sentence_dossiers": [],
+      "modern_source_ids": [],
+      "empirical_limit": "本条完成原典与论证层面的候选批注。现代实证尚未在本条核读，不以当代术语代替作者概念，也不把逻辑质疑写成已完成的经验反证。",
+      "revision_trigger": "若原始资料补齐教育组人口、年龄和案件口径，才可比较犯罪风险；能区分教学模式和选择因素的资料会改变教育因果判断。",
+      "core_remaining_this_round": false,
+      "limits": "句册归属/现代引用存在，不等整条命题已经验验证或全章已逐句。"
+    },
+    {
+      "id": "LB-19",
+      "title": "词语的力量依赖语境，不等于与意义毫无关系",
+      "current_verdict": "语境化的词义分析有价值；词语力量与所有意义无关、改名即可可靠操纵的强式说法不足。",
+      "annotation_file": "../02-annotations/02-beliefs-and-institutions.md",
+      "primary_annotation_and_conditions": true,
+      "all_core_fields_projected": true,
+      "main_graph_canvas_current": true,
+      "direct_sentence_dossiers": [
+        {
+          "stage": "N13",
+          "dossier": "N13-LB19-CONTINUOUS",
+          "path": "../02-annotations/sentence-samples/N13-word-meaning-units.json",
+          "reader": "../04-visuals/N13-word-meaning-reading.pdf",
+          "sentences": 15
+        }
+      ],
+      "related_sentence_dossiers": [
+        {
+          "stage": "N29",
+          "dossier": "N29-ELECTION-PROMISES",
+          "path": "../02-annotations/sentence-samples/N29-election-promises-units.json"
+        }
+      ],
+      "modern_source_ids": [],
+      "empirical_limit": "本条完成原典与论证层面的候选批注。现代实证尚未在本条核读，不以当代术语代替作者概念，也不把逻辑质疑写成已完成的经验反证。",
+      "revision_trigger": "若同一措施仅更名即稳定改变接受程度，可提高特定更名效应可信度；若事实解释、政策变化或既有信任才决定反应，就须缩小词语的独立作用。",
+      "core_remaining_this_round": false,
+      "limits": "句册归属/现代引用存在，不等整条命题已经验验证或全章已逐句。"
+    },
+    {
+      "id": "LB-20",
+      "title": "经验能教会群体而推理全无作用：边界不能省略",
+      "current_verdict": "沟通需顾及情绪与学习条件的提醒可取；经验近乎唯一、逻辑推理零效应的普遍化未获充分支持。",
+      "annotation_file": "../02-annotations/02-beliefs-and-institutions.md",
+      "primary_annotation_and_conditions": true,
+      "all_core_fields_projected": true,
+      "main_graph_canvas_current": true,
+      "direct_sentence_dossiers": [
+        {
+          "stage": "N14",
+          "dossier": "N14-LB20-CONTINUOUS",
+          "path": "../02-annotations/sentence-samples/N14-reasoning-boundaries-units.json",
+          "reader": "../04-visuals/N14-reasoning-boundaries-reading.pdf",
+          "sentences": 10
+        }
+      ],
+      "related_sentence_dossiers": [
+        {
+          "stage": "N15",
+          "dossier": "N15-LB10-MORALITY",
+          "path": "../02-annotations/sentence-samples/N15-morality-conditions-units.json"
+        },
+        {
+          "stage": "N17",
+          "dossier": "N17-LB14-THEATRE",
+          "path": "../02-annotations/sentence-samples/N17-theatre-recognition-units.json"
+        }
+      ],
+      "modern_source_ids": [],
+      "empirical_limit": "本条完成原典与论证层面的候选批注。现代实证尚未在本条核读，不以当代术语代替作者概念，也不把逻辑质疑写成已完成的经验反证。",
+      "revision_trigger": "若能比较相近受众与情境中的说理和情绪策略，并追踪长期学习，才可评估各自效力；有效的推理或代际知识传递将反驳零作用版本。",
+      "core_remaining_this_round": false,
+      "limits": "句册归属/现代引用存在，不等整条命题已经验验证或全章已逐句。"
+    },
+    {
+      "id": "LB-21",
+      "title": "领袖也先被理念引领：不能把领导等同于群众天性求奴役",
+      "current_verdict": "对信念与组织的关注有益；群体普遍必需统领、天然渴望奴役未被给出的例证建立。",
+      "annotation_file": "../02-annotations/02-beliefs-and-institutions.md",
+      "primary_annotation_and_conditions": true,
+      "all_core_fields_projected": true,
+      "main_graph_canvas_current": true,
+      "direct_sentence_dossiers": [
+        {
+          "stage": "N28",
+          "dossier": "N28-LEADERSHIP-DEPENDENCE",
+          "path": "../02-annotations/sentence-samples/N28-leadership-dependence-units.json",
+          "reader": "../04-visuals/N28-leadership-dependence-reading.pdf",
+          "sentences": 26
+        }
+      ],
+      "related_sentence_dossiers": [
+        {
+          "stage": "N16",
+          "dossier": "N16-LB15-RELIGIOUS-FORM",
+          "path": "../02-annotations/sentence-samples/N16-religious-form-units.json"
+        },
+        {
+          "stage": "N19",
+          "dossier": "N19-LB29-PARLIAMENT",
+          "path": "../02-annotations/sentence-samples/N19-parliament-limits-units.json"
+        },
+        {
+          "stage": "N20",
+          "dossier": "N20-LB29-TECHNICAL",
+          "path": "../02-annotations/sentence-samples/N20-technical-institutions-units.json"
+        },
+        {
+          "stage": "N21",
+          "dossier": "N21-B3C5-P019",
+          "path": "../02-annotations/sentence-samples/N21-leader-feedback-units.json"
+        },
+        {
+          "stage": "N21",
+          "dossier": "N21-B3C5-P022",
+          "path": "../02-annotations/sentence-samples/N21-leader-feedback-units.json"
+        }
+      ],
+      "modern_source_ids": [
+        "M04"
+      ],
+      "empirical_limit": "M04测量领袖魅力评价而非实际服从，只支持关系性解释的可能性，不直接检验领袖不可缺。 详细样本、操作化和限制只在01-sources/MODERN-EVIDENCE.md集中说明。",
+      "revision_trigger": "若能排除逮捕威慑和资源中断，且领导缺席本身使组织瓦解，可加强该案例的协调解释；自主而持久的集体行动会限制普遍依赖论。",
+      "core_remaining_this_round": false,
+      "limits": "句册归属/现代引用存在，不等整条命题已经验验证或全章已逐句。"
+    },
+    {
+      "id": "LB-22",
+      "title": "断言、重复与传播：熟悉不等于证实，也不保证人人相信",
+      "current_verdict": "重复与来源问题是有价值的研究线索；无条件必信及跨现象统一机制未获证成。",
+      "annotation_file": "../02-annotations/02-beliefs-and-institutions.md",
+      "primary_annotation_and_conditions": true,
+      "all_core_fields_projected": true,
+      "main_graph_canvas_current": true,
+      "direct_sentence_dossiers": [
+        {
+          "stage": "N08",
+          "dossier": "N08-LB22-CONTINUOUS",
+          "path": "../02-annotations/sentence-samples/N08-repetition-units.json",
+          "reader": "../04-visuals/N08-repetition-reading.pdf",
+          "sentences": 18
+        }
+      ],
+      "related_sentence_dossiers": [
+        {
+          "stage": "N28",
+          "dossier": "N28-LEADERSHIP-DEPENDENCE",
+          "path": "../02-annotations/sentence-samples/N28-leadership-dependence-units.json"
+        },
+        {
+          "stage": "N29",
+          "dossier": "N29-ELECTION-PROMISES",
+          "path": "../02-annotations/sentence-samples/N29-election-promises-units.json"
+        }
+      ],
+      "modern_source_ids": [
+        "M05",
+        "M06"
+      ],
+      "empirical_limit": "M05支持重复影响个体真确评分的窄命题；M06补知识与初次准确性焦点的边界，不能概括为人人必信。 详细样本、操作化和限制只在01-sources/MODERN-EVIDENCE.md集中说明。",
+      "revision_trigger": "若控制来源、既有态度和竞争信息后，重复仍改变信念，可加强具体机制；只有记忆增强而无相信或行动变化，就须收窄结论。",
+      "core_remaining_this_round": false,
+      "limits": "句册归属/现代引用存在，不等整条命题已经验验证或全章已逐句。"
+    },
+    {
+      "id": "LB-23",
+      "title": "威望的解释力：不要用“能令人服从”解释“为何令人服从”",
+      "current_verdict": "概念区分及成功反馈有启发；威望不可讨论与支配万能论易循环，须增加独立指标。",
+      "annotation_file": "../02-annotations/02-beliefs-and-institutions.md",
+      "primary_annotation_and_conditions": true,
+      "all_core_fields_projected": true,
+      "main_graph_canvas_current": true,
+      "direct_sentence_dossiers": [
+        {
+          "stage": "N09",
+          "dossier": "N09-LB23-CONTINUOUS",
+          "path": "../02-annotations/sentence-samples/N09-prestige-units.json",
+          "reader": "../04-visuals/N09-prestige-reading.pdf",
+          "sentences": 15
+        }
+      ],
+      "related_sentence_dossiers": [
+        {
+          "stage": "N28",
+          "dossier": "N28-LEADERSHIP-DEPENDENCE",
+          "path": "../02-annotations/sentence-samples/N28-leadership-dependence-units.json"
+        },
+        {
+          "stage": "N29",
+          "dossier": "N29-ELECTION-PROMISES",
+          "path": "../02-annotations/sentence-samples/N29-election-promises-units.json"
+        }
+      ],
+      "modern_source_ids": [
+        "M04"
+      ],
+      "empirical_limit": "M04是代表性与措辞影响魅力评价的证据，不把评价分数等同政治统治或服从行为。 详细样本、操作化和限制只在01-sources/MODERN-EVIDENCE.md集中说明。",
+      "revision_trigger": "若有独立于服从结果的威望指标，并能预测其后判断变化，可减少循环；失败后持续或讨论后增强的权威，应纳入而非按定义剔除。",
+      "core_remaining_this_round": false,
+      "limits": "句册归属/现代引用存在，不等整条命题已经验验证或全章已逐句。"
+    },
+    {
+      "id": "LB-24",
+      "title": "固定信念与流动意见：有层次的模型，也要允许变化真发生",
+      "current_verdict": "层次与时间尺度的划分可用；关于固定性、媒体单向反映及必然冷漠的总论证据不足。",
+      "annotation_file": "../02-annotations/02-beliefs-and-institutions.md",
+      "primary_annotation_and_conditions": true,
+      "all_core_fields_projected": true,
+      "main_graph_canvas_current": true,
+      "direct_sentence_dossiers": [
+        {
+          "stage": "N18",
+          "dossier": "N18-LB24-BELIEF-DECLINE",
+          "path": "../02-annotations/sentence-samples/N18-belief-decline-units.json",
+          "reader": "../04-visuals/N18-belief-decline-reading.pdf",
+          "sentences": 11
+        }
+      ],
+      "related_sentence_dossiers": [
+        {
+          "stage": "N24",
+          "dossier": "N24-REVOLUTION-CONSERVATISM",
+          "path": "../02-annotations/sentence-samples/N24-revolution-conservatism-units.json"
+        }
+      ],
+      "modern_source_ids": [],
+      "empirical_limit": "本条完成原典与论证层面的候选批注。现代实证尚未在本条核读，不以当代术语代替作者概念，也不把逻辑质疑写成已完成的经验反证。",
+      "revision_trigger": "若预先划定深层信念并连续追踪同一人群，可验证稳定度；若竞争媒体未使意见抵消，或持久改变触及所谓根本信念，模型须相应修改。",
+      "core_remaining_this_round": false,
+      "limits": "句册归属/现代引用存在，不等整条命题已经验验证或全章已逐句。"
+    },
+    {
+      "id": "LB-25",
+      "title": "群体分类提供差异，不能又把差异全部交给“种族”",
+      "current_verdict": "有助于限定研究对象；分类不是优劣证明，责任程度与遗传排名仍需独立论证。",
+      "annotation_file": "../02-annotations/02-beliefs-and-institutions.md",
+      "primary_annotation_and_conditions": true,
+      "all_core_fields_projected": true,
+      "main_graph_canvas_current": true,
+      "direct_sentence_dossiers": [
+        {
+          "stage": "N10",
+          "dossier": "N10-LB25-CONTINUOUS",
+          "path": "../02-annotations/sentence-samples/N10-classification-units.json",
+          "reader": "../04-visuals/N10-classification-reading.pdf",
+          "sentences": 13
+        }
+      ],
+      "related_sentence_dossiers": [],
+      "modern_source_ids": [
+        "M01"
+      ],
+      "empirical_limit": "M01所指局部规范并非社会道德规范；不能从群内规范增强推出群体更善良。 详细样本、操作化和限制只在01-sources/MODERN-EVIDENCE.md集中说明。",
+      "revision_trigger": "若分类能独立预测相似任务中的行为差异，可提高其用途；具责任感的匿名群体或无责任感的实名组织，将限制零与非零的二分。",
+      "core_remaining_this_round": false,
+      "limits": "句册归属/现代引用存在，不等整条命题已经验验证或全章已逐句。"
+    },
+    {
+      "id": "LB-26",
+      "title": "“心理上不犯罪”混淆了自觉正当、意识与行为责任",
+      "current_verdict": "暴力与规范感并存的观察有价值；由此推出完全无意识、心理上非犯罪并不充分。",
+      "annotation_file": "../02-annotations/02-beliefs-and-institutions.md",
+      "primary_annotation_and_conditions": true,
+      "all_core_fields_projected": true,
+      "main_graph_canvas_current": true,
+      "direct_sentence_dossiers": [
+        {
+          "stage": "N11",
+          "dossier": "N11-LB26-CONTINUOUS",
+          "path": "../02-annotations/sentence-samples/N11-responsibility-units.json",
+          "reader": "../04-visuals/N11-responsibility-reading.pdf",
+          "sentences": 15
+        }
+      ],
+      "related_sentence_dossiers": [],
+      "modern_source_ids": [],
+      "empirical_limit": "本条完成原典与论证层面的候选批注。现代实证尚未在本条核读，不以当代术语代替作者概念，也不把逻辑质疑写成已完成的经验反证。",
+      "revision_trigger": "若原始材料证明参与者不理解行为、无法控制行动，才增加无意识解释权重；有预谋、拒绝或规则协商的材料要求保留主体判断与差异。",
+      "core_remaining_this_round": false,
+      "limits": "句册归属/现代引用存在，不等整条命题已经验验证或全章已逐句。"
+    },
+    {
+      "id": "LB-27",
+      "title": "陪审团的组成“无关紧要”？保留制衡理由，重审统计推论",
+      "current_verdict": "制衡与比较制度的理由有价值；组成完全无效和所有错案单向归责证据不足。",
+      "annotation_file": "../02-annotations/02-beliefs-and-institutions.md",
+      "primary_annotation_and_conditions": true,
+      "all_core_fields_projected": true,
+      "main_graph_canvas_current": true,
+      "direct_sentence_dossiers": [
+        {
+          "stage": "N04",
+          "dossier": "LB-27-SENT-N04",
+          "path": "../02-annotations/sentence-samples/N04-institution-units.json",
+          "reader": "../04-visuals/N04-institution-close-reading.pdf",
+          "sentences": 4
+        },
+        {
+          "stage": "N12",
+          "dossier": "N12-LB27-CONTINUOUS",
+          "path": "../02-annotations/sentence-samples/N12-jury-evidence-units.json",
+          "reader": "../04-visuals/N12-jury-evidence-reading.pdf",
+          "sentences": 16
+        }
+      ],
+      "related_sentence_dossiers": [],
+      "modern_source_ids": [],
+      "empirical_limit": "N04逐句核P016四句及P015完整语境，保留指代、certaines与条件式；未重建历史错案率或案卷，不作现代法律事实。",
+      "revision_trigger": "需可比案件/程序与纠错数据来检验制度差异；法官实际无罪或纠正实例会限制零机会全称，但不独自证明陪审应废除。",
+      "core_remaining_this_round": false,
+      "limits": "句册归属/现代引用存在，不等整条命题已经验验证或全章已逐句。"
+    },
+    {
+      "id": "LB-28",
+      "title": "选举操纵论不等于取消普选论",
+      "current_verdict": "实用保留与群众批评不必形式矛盾；其中等级前提、全称与当下不可撼动及唯时间论仍需独立论证。",
+      "annotation_file": "../02-annotations/02-beliefs-and-institutions.md",
+      "primary_annotation_and_conditions": true,
+      "all_core_fields_projected": true,
+      "main_graph_canvas_current": true,
+      "direct_sentence_dossiers": [
+        {
+          "stage": "N04",
+          "dossier": "LB-28-SENT-N04",
+          "path": "../02-annotations/sentence-samples/N04-institution-units.json",
+          "reader": "../04-visuals/N04-institution-close-reading.pdf",
+          "sentences": 18
+        },
+        {
+          "stage": "N29",
+          "dossier": "N29-ELECTION-PROMISES",
+          "path": "../02-annotations/sentence-samples/N29-election-promises-units.json",
+          "reader": "../04-visuals/N29-election-promises-reading.pdf",
+          "sentences": 21
+        }
+      ],
+      "related_sentence_dossiers": [
+        {
+          "stage": "N30",
+          "dossier": "N30-FISCAL-ADMINISTRATION",
+          "path": "../02-annotations/sentence-samples/N30-fiscal-administration-units.json"
+        }
+      ],
+      "modern_source_ids": [],
+      "empirical_limit": "N04连续精读P024–026的18完整句，P027–029完整邻文保留；宗教审判问句是作者假设类比，不冒作已核史例。未新增现代选举实证或党派建议。",
+      "revision_trigger": "若能区分现实可行性、替代制度后果与权利理由，可检验其实用比较；信条可经讨论或制度改革变化的证据会限制唯时间论，不自动裁定普选去留。",
+      "core_remaining_this_round": false,
+      "limits": "句册归属/现代引用存在，不等整条命题已经验验证或全章已逐句。"
+    },
+    {
+      "id": "LB-29",
+      "title": "议会不是时刻都像群众：作者自己的重要限缩",
+      "current_verdict": "情境限定与现实制度比较应保留；用定义排除理性协作、把功归个体而过归群体会削弱理论。 稳定投票不能直接证明意见不变。",
+      "annotation_file": "../02-annotations/02-beliefs-and-institutions.md",
+      "primary_annotation_and_conditions": true,
+      "all_core_fields_projected": true,
+      "main_graph_canvas_current": true,
+      "direct_sentence_dossiers": [
+        {
+          "stage": "N19",
+          "dossier": "N19-LB29-PARLIAMENT",
+          "path": "../02-annotations/sentence-samples/N19-parliament-limits-units.json",
+          "reader": "../04-visuals/N19-parliament-limits-reading.pdf",
+          "sentences": 11
+        },
+        {
+          "stage": "N20",
+          "dossier": "N20-LB29-TECHNICAL",
+          "path": "../02-annotations/sentence-samples/N20-technical-institutions-units.json",
+          "reader": "../04-visuals/N20-technical-institutions-reading.pdf",
+          "sentences": 12
+        },
+        {
+          "stage": "N21",
+          "dossier": "N21-B3C5-P019",
+          "path": "../02-annotations/sentence-samples/N21-leader-feedback-units.json",
+          "reader": "../04-visuals/N21-leader-feedback-reading.pdf",
+          "sentences": 4
+        },
+        {
+          "stage": "N21",
+          "dossier": "N21-B3C5-P022",
+          "path": "../02-annotations/sentence-samples/N21-leader-feedback-units.json",
+          "reader": "../04-visuals/N21-leader-feedback-reading.pdf",
+          "sentences": 3
+        }
+      ],
+      "related_sentence_dossiers": [
+        {
+          "stage": "N28",
+          "dossier": "N28-LEADERSHIP-DEPENDENCE",
+          "path": "../02-annotations/sentence-samples/N28-leadership-dependence-units.json"
+        },
+        {
+          "stage": "N30",
+          "dossier": "N30-FISCAL-ADMINISTRATION",
+          "path": "../02-annotations/sentence-samples/N30-fiscal-administration-units.json"
+        }
+      ],
+      "modern_source_ids": [
+        "M09",
+        "M10"
+      ],
+      "empirical_limit": "M09/M10仅提供任务与信息基线的有限方法参照，不直接检验议会、法案质量或政治治理；不能把实验中的正确答案套在价值冲突问题上。",
+      "revision_trigger": "若在事先定义的群体状态下，协作持续损害同质任务结果，可支持条件性下降；经过审查改进的草案应计入集体贡献，不能自动改称个人作品。 对意见变化与投票稳定分离的材料，应分别记录；若取得脚注引语原始来源，只修该来源层级，不自动外推全部议会。",
+      "core_remaining_this_round": false,
+      "limits": "句册归属/现代引用存在，不等整条命题已经验验证或全章已逐句。"
+    },
+    {
+      "id": "LB-30",
+      "title": "议会支出与文明衰落：具体机制不能直接升格为命运",
+      "current_verdict": "局部制度机制有研究价值；不可据此确立支出必坏、法规必损自由及文明宿命论。",
+      "annotation_file": "../02-annotations/02-beliefs-and-institutions.md",
+      "primary_annotation_and_conditions": true,
+      "all_core_fields_projected": true,
+      "main_graph_canvas_current": true,
+      "direct_sentence_dossiers": [
+        {
+          "stage": "N30",
+          "dossier": "N30-FISCAL-ADMINISTRATION",
+          "path": "../02-annotations/sentence-samples/N30-fiscal-administration-units.json",
+          "reader": "../04-visuals/N30-fiscal-administration-reading.pdf",
+          "sentences": 30
+        },
+        {
+          "stage": "N31",
+          "dossier": "N31-CIVILISATION-CYCLE",
+          "path": "../02-annotations/sentence-samples/N31-civilisation-cycle-units.json",
+          "reader": "../04-visuals/N31-civilisation-cycle-reading.pdf",
+          "sentences": 37
+        }
+      ],
+      "related_sentence_dossiers": [
+        {
+          "stage": "N27",
+          "dossier": "N27-REMOTE-IMMEDIATE-FACTORS",
+          "path": "../02-annotations/sentence-samples/N27-remote-immediate-units.json"
+        }
+      ],
+      "modern_source_ids": [],
+      "empirical_limit": "本条完成原典与论证层面的候选批注。现代实证尚未在本条核读，不以当代术语代替作者概念，也不把逻辑质疑写成已完成的经验反证。",
+      "revision_trigger": "若财政收益与成本、行政扩张和公民行动之间有可辨认因果链，可增强局部警告；持续增长、法规扩大实际自由或理想转型后复兴都要求修订宿命论。",
+      "core_remaining_this_round": false,
+      "limits": "句册归属/现代引用存在，不等整条命题已经验验证或全章已逐句。"
+    }
+  ]
+}
