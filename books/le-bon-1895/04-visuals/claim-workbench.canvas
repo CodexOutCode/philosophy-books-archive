@@ -503,6 +503,15 @@
       "width": 500,
       "height": 200,
       "text": "N19：议会边界/脚注/旧观点回修，11句\nLB29，224精选非全书\n02-annotations/sentence-samples/N19-parliament-limits-reading.md"
+    },
+    {
+      "id": "D-N20-TECHNICAL",
+      "type": "text",
+      "x": 0,
+      "y": 9500,
+      "width": 500,
+      "height": 200,
+      "text": "N20：技术法律、心理群体与制度比较，12句\n236精选非全书\n02-annotations/sentence-samples/N20-technical-institutions-reading.md"
     }
   ],
   "edges": [
@@ -1387,6 +1396,12 @@
       "fromNode": "D-N19-PARLIAMENT",
       "toNode": "LB-29",
       "label": "句级深化并回修观点"
+    },
+    {
+      "id": "E-N20-LB29",
+      "fromNode": "D-N20-TECHNICAL",
+      "toNode": "LB-29",
+      "label": "条件与归因精读"
     }
   ]
 }

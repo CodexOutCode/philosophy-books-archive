@@ -1,7 +1,7 @@
 # 可视化入口与历史快照
 
-## 当前入口（N19）
-当前完整可编辑关系以argument-network-complete.json（56节点/103边）及claim-workbench.canvas为准，30观点节点与当前annotations.json一致；旧LB14/LB29修订由N19前后记录追溯。N19-parliament-limits-reading.pdf含原注25与当前LB29修订页，N19-argument-controls.svg是本轮实际渲染图。
+## 当前入口（N20）
+当前完整可编辑关系以argument-network-complete.json（57节点/104边）及claim-workbench.canvas为准，30观点节点与当前annotations.json一致；旧LB14/LB29修订由N19前后记录追溯。N20-technical-institutions-reading.pdf为本轮14页读本，N20-argument-controls.svg为本轮实际渲染图；N19-parliament-limits-reading.pdf作为上一阶段原注25与LB29修订页入口保留。
 
 下方阶段计数是历史交付，不是当前总数；旧annotated-reader-30.pdf、map-1/2/3.svg和evidence-map.svg保留对应阶段的静态快照，不宣称已经包含所有后续细句/观点修订。当前主文字见../02-annotations/annotations.json和../READING-ROUTE.md，各Nxx图须与同名JSON配读。Canvas仍仅结构核验，未声称第三方应用导入实测。
 
@@ -35,3 +35,6 @@ sentence-close-reading.pdf 为3组11完整句的12页读本，每句原文与六
 
 ## N04新增连续句群
 原11句JSON/Markdown/12页句册原样保留；N04新增2组22句独立成册，合计5组33句而非全书覆盖。完整图现42节点88边，含两句群节点；N04另有可编辑JSON/DOT与6节点5边解释图，显示实用保留、制衡、强前提和张力，不作因果估计。32页全读本只变封面及LB-27/28（1/28/29页），另外29页同尺寸PNG与N02字节一致。新句册必须全页视觉检查，不沿用旧册验收。
+
+## N20 / 技术法律与制度比较
+[N20图](N20-argument-controls.svg)、[JSON](N20-argument-controls.json)、[Canvas](N20-argument-controls.canvas)、[14页读本](N20-technical-institutions-reading.pdf)。模块10节点11边，主图57/104；结构检查不等应用导入实测。旧PDF和静态图保持历史快照，新节点连旧LB29，不新增观点。
