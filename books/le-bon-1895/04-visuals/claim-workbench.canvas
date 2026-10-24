@@ -241,7 +241,7 @@
       "y": 1800,
       "width": 560,
       "height": 250,
-      "text": "LB-27 陪审团的组成“无关紧要”？保留制衡理由，重审统计推论\n\n制衡与比较制度的理由有价值；组成完全无效和所有错案单向归责证据不足。\n\n原典：B3C3-P003, B3C3-P004, B3C3-P005, B3C3-P006, B3C3-P007, B3C3-P009, B3C3-P013, B3C3-P015, B3C3-P016\n\n详情：books/le-bon-1895/02-annotations/annotations.json"
+      "text": "LB-27 陪审团的组成“无关紧要”？保留制衡理由，重审统计推论\n\n制衡与比较制度的理由有价值；组成完全无效和所有错案单向归责证据不足。\n\n原典：B3C1-P016, B3C1-P018, B3C1-P019, B3C3-P003, B3C3-P004, B3C3-P005, B3C3-P006, B3C3-P007, B3C3-P009, B3C3-P013, B3C3-P015, B3C3-P016\n\n详情：books/le-bon-1895/02-annotations/annotations.json"
     },
     {
       "id": "LB-28",
@@ -250,7 +250,7 @@
       "y": 2100,
       "width": 560,
       "height": 250,
-      "text": "LB-28 选举操纵论不等于取消普选论\n\n反对精英资格自动带来政治优越的提醒可取；选民全受操纵、毫无追责等绝对说法不充分。\n\n原典：B3C4-P003, B3C4-P005, B3C4-P006, B3C4-P007, B3C4-P008, B3C4-P011, B3C4-P018, B3C4-P021, B3C4-P024, B3C4-P026, B3C4-P028, B3C4-P029\n\n详情：books/le-bon-1895/02-annotations/annotations.json"
+      "text": "LB-28 选举操纵论不等于取消普选论\n\n实用保留与群众批评不必形式矛盾；其中等级前提、全称与当下不可撼动及唯时间论仍需独立论证。\n\n原典：B3C4-P003, B3C4-P005, B3C4-P006, B3C4-P007, B3C4-P008, B3C4-P011, B3C4-P018, B3C4-P021, B3C4-P024, B3C4-P025, B3C4-P026, B3C4-P027, B3C4-P028, B3C4-P029\n\n详情：books/le-bon-1895/02-annotations/annotations.json"
     },
     {
       "id": "LB-29",
@@ -359,6 +359,24 @@
       "width": 520,
       "height": 210,
       "url": "https://doi.org/10.1037/0022-3514.48.6.1467"
+    },
+    {
+      "id": "D-N04-JURY",
+      "type": "text",
+      "x": 2500,
+      "y": 0,
+      "width": 540,
+      "height": 270,
+      "text": "陪审制度：连续4句\n\nB3C3-P016\n\n实用保留/制衡不等于认知优越；连续句与邻文见N04-institution-units.json。"
+    },
+    {
+      "id": "D-N04-SUFFRAGE",
+      "type": "text",
+      "x": 2500,
+      "y": 400,
+      "width": 540,
+      "height": 270,
+      "text": "普选保留：连续18句\n\nB3C4-P024, B3C4-P025, B3C4-P026\n\n实用保留/制衡不等于认知优越；连续句与邻文见N04-institution-units.json。"
     }
   ],
   "edges": [
@@ -1135,6 +1153,24 @@
       "toSide": "left",
       "toEnd": "arrow",
       "label": "limited-method-reference"
+    },
+    {
+      "id": "e086",
+      "fromNode": "D-N04-JURY",
+      "toNode": "LB-27",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "continuous-close-reading"
+    },
+    {
+      "id": "e087",
+      "fromNode": "D-N04-SUFFRAGE",
+      "toNode": "LB-28",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "continuous-close-reading"
     }
   ]
 }

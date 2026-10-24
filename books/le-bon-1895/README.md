@@ -19,3 +19,9 @@ PDF/网图提供辅助阅读，不替代原典与正文。首轮固定30条；�
 
 ## N02共同任务深化
 N01已通过PR #4验收100。N02另立口径，见[计划](00-control/N02-PLAN.md)、[互动任务源卡](01-sources/N02-GROUP-EVIDENCE.md)、[原典与基线细读](03-comparisons/N02-GROUP-TASKS.md)。当前完整版图40节点86关系，读本仍32页；各阶段历史计数以对应审计和提交为准。
+
+
+## N04连续句群
+[N04计划](00-control/N04-PLAN.md)固定陪审4句与普选连续18句，完整保留反对前提及前后语境；[制度论证对照](03-comparisons/N04-INSTITUTION-DEFENCE.md)区分事实、制度比较与规范理由。原3组11句不覆盖，新两组另册；N03仍未完成，不以跳号伪装解决。
+
+[全部句级样例总索引](02-annotations/sentence-samples/ALL-SAMPLES.md)连接原11句和新增22句；新组逐句含项目自译与六维分析，前后原段完整保留。

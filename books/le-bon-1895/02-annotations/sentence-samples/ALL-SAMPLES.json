@@ -1,0 +1,24 @@
+{
+  "scope": "Selected complete-sentence close readings, not full-book sentence coverage",
+  "dossier_count": 5,
+  "complete_sentence_count": 33,
+  "full_book_sentence_coverage": false,
+  "sets": [
+    {
+      "stage": "R03",
+      "path": "sentence-units.json",
+      "reader": "../../04-visuals/sentence-close-reading.pdf",
+      "dossiers": 3,
+      "complete_sentences": 11,
+      "sha256": "e4d043de034c650c5e191cac9a1cccb2dfa2325ba0eff2b000fbad785c156d9c"
+    },
+    {
+      "stage": "N04",
+      "path": "N04-institution-units.json",
+      "reader": "../../04-visuals/N04-institution-close-reading.pdf",
+      "dossiers": 2,
+      "complete_sentences": 22,
+      "sha256": "cdf0538191a5edf9548e5fb956f865652b317d222addc16f8b0f58c1d6727601"
+    }
+  ]
+}
