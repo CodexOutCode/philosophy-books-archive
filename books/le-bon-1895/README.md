@@ -6,5 +6,8 @@
 
 PDF/网图提供辅助阅读，不替代原典与正文。首轮固定30条；长期扩展另列Backlog，不把不断扩题变成永远没有验收的进度条。
 
-## 第二批在审
-[后20条](02-annotations/02-beliefs-and-institutions.md)、[现代证据源卡](01-sources/MODERN-EVIDENCE.md)、[贡献与机制对照](03-comparisons/METHODS-AND-CONTRIBUTIONS.md)、[完整批注读本](04-visuals/annotated-reader-30.pdf)、[开放编辑工作台](04-visuals/claim-workbench.canvas)。图/读本均有实际生成产物；是否完成以审计和Todo为准。
+## 完整首轮交付
+[后20条](02-annotations/02-beliefs-and-institutions.md)、[现代证据源卡](01-sources/MODERN-EVIDENCE.md)、[贡献与机制对照](03-comparisons/METHODS-AND-CONTRIBUTIONS.md)、[完整批注读本](04-visuals/annotated-reader-30.pdf)、[开放编辑工作台](04-visuals/claim-workbench.canvas)。图/读本均有实际生成产物；首轮完成条件与下一轮缺口见审计和Todo。
+
+## 句级精度样例（与覆盖率分开）
+[3组11完整句的六维精读](02-annotations/sentence-samples/README.md)及[12页可视化读本](04-visuals/sentence-close-reading.pdf)。逐句给出原句ID、指代、量词/连接词、推理桥梁、规范跃迁、邻文与反证和检验边界；不是全书逐句覆盖。

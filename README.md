@@ -2,8 +2,16 @@
 
 哲学与社会思想原典的分书阅读、证据批注与可视化研究。
 
-## 当前项目
+## 《乌合之众》
 
-- 《乌合之众》（Gustave Le Bon, *Psychologie des foules*, 1895）：首轮 30 项观点的文本定位、论证重构和证据批评，正在建立。
+入口：[分书研究首页](books/le-bon-1895/README.md)。
 
-本提交仅为原为空仓建立 PR 基线，不代表研究完成。实质成果、验收口径、来源及交接记录将在独立研究分支经 PR 交付；不以目录或模板充当研究成果。
+- [30项原典论证批注与结构化数据](books/le-bon-1895/02-annotations/annotations.json)
+- [首10条](books/le-bon-1895/02-annotations/01-foundations.md) / [后20条](books/le-bon-1895/02-annotations/02-beliefs-and-institutions.md)
+- [32页完整批注读本](books/le-bon-1895/04-visuals/annotated-reader-30.pdf)
+- [现代证据及适用边界](books/le-bon-1895/01-sources/MODERN-EVIDENCE.md)
+- [可编辑观点工作台](books/le-bon-1895/04-visuals/claim-workbench.canvas)
+- [3组11句精读样例](books/le-bon-1895/02-annotations/sentence-samples/README.md) / [12页句级读本](books/le-bon-1895/04-visuals/sentence-close-reading.pdf)
+- [长期Todo/验收口径](books/le-bon-1895/00-control/TODO.md) / [交接](books/le-bon-1895/00-control/HANDOFF.md)
+
+观点覆盖与句级精度分开记录。首轮固定30项不等于全书每一句已完成注释，长期来源与接受史缺口也不因首轮验收自动消失。后续其他书使用独立层级，不混用原文、版本和证据。
