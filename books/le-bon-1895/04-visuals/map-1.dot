@@ -1,0 +1,26 @@
+graph claims {
+graph [rankdir=LR,bgcolor="#f8fafc",pad=0.4,fontsize=22,fontname="Noto Sans CJK SC",label="阅读关联：LB-01 至 LB-10（非因果图）",labelloc=t];
+node [shape=box,style="rounded,filled",fillcolor="white",color="#0e7490",fontname="Noto Sans CJK SC",fontsize=13];
+edge [color="#94a3b8"];
+"LB-01" [label="LB-01\n“不依附学派”是否足以保证科学中立"];
+"LB-02" [label="LB-02\n制度源于民族性，所以不能改变民族性？"];
+"LB-03" [label="LB-03\n社会复杂性与实践后果：合理警告如何变成保守结论"];
+"LB-04" [label="LB-04\n群体只会破坏，与群体创造语言是否矛盾"];
+"LB-05" [label="LB-05\n心理群体不等于人群密度"];
+"LB-06" [label="LB-06\n只选“完全组织”状态是否让统一规律不可反驳"];
+"LB-07" [label="LB-07\n涌现类比能否证明单一“集体灵魂”"];
+"LB-08" [label="LB-08\n从共有普通品质推到智力必然下降"];
+"LB-09" [label="LB-09\n匿名意味着责任完全消失？"];
+"LB-10" [label="LB-10\n群体可更有德：不能用互助案例反驳作者未说的话"];
+"LB-01" -- "LB-06";
+"LB-02" -- "LB-03";
+"LB-03" -- "LB-04";
+"LB-04" -- "LB-10";
+"LB-05" -- "LB-06";
+"LB-05" -- "LB-07";
+"LB-06" -- "LB-08";
+"LB-07" -- "LB-08";
+"LB-07" -- "LB-09";
+"LB-08" -- "LB-10";
+"LB-09" -- "LB-10";
+}

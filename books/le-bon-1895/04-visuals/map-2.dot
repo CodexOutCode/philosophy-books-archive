@@ -1,0 +1,27 @@
+graph claims {
+graph [rankdir=LR,bgcolor="#f8fafc",pad=0.4,fontsize=22,fontname="Noto Sans CJK SC",label="阅读关联：LB-11 至 LB-20（非因果图）",labelloc=t];
+node [shape=box,style="rounded,filled",fillcolor="white",color="#0e7490",fontname="Noto Sans CJK SC",fontsize=13];
+edge [color="#94a3b8"];
+"LB-11" [label="LB-11\n“女性、野蛮人和儿童”：等级预设如何代替解释"];
+"LB-12" [label="LB-12\n证人一致可能不是独立证据，但人数越多就越可疑吗"];
+"LB-13" [label="LB-13\n群体革命而保守：分层解释，还是把反例移到“表面”"];
+"LB-14" [label="LB-14\n鲜明形象胜过分散数字：有用的问题，不是“群体只看图像”"];
+"LB-15" [label="LB-15\n把政治信念叫作“宗教”，解释了什么，又预设了什么"];
+"LB-16" [label="LB-16\n远因与近因的区分可取，“种族灵魂”却承担了过多解释"];
+"LB-17" [label="LB-17\n制度同名而结果不同，不能证明制度完全无效"];
+"LB-18" [label="LB-18\n教育会增加犯罪？先问人数的分母和教育的类型"];
+"LB-19" [label="LB-19\n词语的力量依赖语境，不等于与意义毫无关系"];
+"LB-20" [label="LB-20\n经验能教会群体而推理全无作用：边界不能省略"];
+"LB-11" -- "LB-12";
+"LB-11" -- "LB-16";
+"LB-14" -- "LB-19";
+"LB-14" -- "LB-20";
+"LB-13" -- "LB-16";
+"LB-16" -- "LB-17";
+"LB-11" -- "LB-18";
+"LB-16" -- "LB-18";
+"LB-17" -- "LB-18";
+"LB-17" -- "LB-19";
+"LB-12" -- "LB-20";
+"LB-19" -- "LB-20";
+}

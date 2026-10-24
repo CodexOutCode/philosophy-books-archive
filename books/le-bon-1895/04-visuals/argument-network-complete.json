@@ -1,0 +1,1082 @@
+{
+  "schema_version": "1.0",
+  "scope": "30 original-text annotations + six modern-source cards; not a causal graph or systematic review",
+  "nodes": [
+    {
+      "id": "LB-01",
+      "kind": "annotation",
+      "label": "“不依附学派”是否足以保证科学中立",
+      "anchors": [
+        "PREF-P004",
+        "PREF-P012"
+      ],
+      "verdict": "方法自述有价值；仅凭不依附学派不能保证中立，须逐命题核验。",
+      "path": "../02-annotations/annotations.json"
+    },
+    {
+      "id": "LB-02",
+      "kind": "annotation",
+      "label": "制度源于民族性，所以不能改变民族性？",
+      "anchors": [
+        "PREF-P006"
+      ],
+      "verdict": "强式结论未由前提推出；弱式路径依赖假说值得保留。",
+      "path": "../02-annotations/annotations.json"
+    },
+    {
+      "id": "LB-03",
+      "kind": "annotation",
+      "label": "社会复杂性与实践后果：合理警告如何变成保守结论",
+      "anchors": [
+        "PREF-P006",
+        "PREF-P007",
+        "PREF-P010"
+      ],
+      "verdict": "不确定性警告合理；单向保守政策推论不足。",
+      "path": "../02-annotations/annotations.json"
+    },
+    {
+      "id": "LB-04",
+      "kind": "annotation",
+      "label": "群体只会破坏，与群体创造语言是否矛盾",
+      "anchors": [
+        "INTRO-P014",
+        "INTRO-P017",
+        "PREF-P010"
+      ],
+      "verdict": "未经区分的全称命题与书内材料紧张；可通过缩窄范围修复而非自动成立。",
+      "path": "../02-annotations/annotations.json"
+    },
+    {
+      "id": "LB-05",
+      "kind": "annotation",
+      "label": "心理群体不等于人群密度",
+      "anchors": [
+        "B1C1-P003",
+        "B1C1-P004",
+        "B1C1-P005",
+        "B1C1-P006"
+      ],
+      "verdict": "概念区分有启发性；心理统一与人格消失仍需分别证明。",
+      "path": "../02-annotations/annotations.json"
+    },
+    {
+      "id": "LB-06",
+      "kind": "annotation",
+      "label": "只选“完全组织”状态是否让统一规律不可反驳",
+      "anchors": [
+        "B1C1-P004",
+        "B1C1-P010",
+        "B1C1-P011"
+      ],
+      "verdict": "范围限制值得保留；经验规律与定义之间需进一步拆分。",
+      "path": "../02-annotations/annotations.json"
+    },
+    {
+      "id": "LB-07",
+      "kind": "annotation",
+      "label": "涌现类比能否证明单一“集体灵魂”",
+      "anchors": [
+        "B1C1-P013",
+        "B1C1-P014",
+        "B1C1-P020"
+      ],
+      "verdict": "涌现直觉可保留；类比不能承担机制证明。",
+      "path": "../02-annotations/annotations.json"
+    },
+    {
+      "id": "LB-08",
+      "kind": "annotation",
+      "label": "从共有普通品质推到智力必然下降",
+      "anchors": [
+        "B1C1-P017",
+        "B1C1-P018",
+        "B1C1-P019",
+        "B1C1-P030"
+      ],
+      "verdict": "普遍降智结论缺少操作化和排他推理；不是对一切群体表现的已证定律。",
+      "path": "../02-annotations/annotations.json"
+    },
+    {
+      "id": "LB-09",
+      "kind": "annotation",
+      "label": "匿名意味着责任完全消失？",
+      "anchors": [
+        "B1C1-P021",
+        "B1C1-P022",
+        "B1C1-P023",
+        "B1C1-P024"
+      ],
+      "verdict": "若干机制候选值得检验；匿名→完全无责任的必然链条不成立为已证推断。",
+      "path": "../02-annotations/annotations.json"
+    },
+    {
+      "id": "LB-10",
+      "kind": "annotation",
+      "label": "群体可更有德：不能用互助案例反驳作者未说的话",
+      "anchors": [
+        "INTRO-P017",
+        "B1C1-P029",
+        "B1C1-P030"
+      ],
+      "verdict": "道德双向性是原著确有的让步；机制解释仍待证，必须防稻草人。",
+      "path": "../02-annotations/annotations.json"
+    },
+    {
+      "id": "LB-11",
+      "kind": "annotation",
+      "label": "“女性、野蛮人和儿童”：等级预设如何代替解释",
+      "anchors": [
+        "B1C2-P004",
+        "B1C2-P012",
+        "B1C2-P033",
+        "B1C2-P040"
+      ],
+      "verdict": "类比中的等级前提和跨群体因果推断未获本书支持；可疑证词须个别核验，不据身份全盘排除。",
+      "path": "../02-annotations/annotations.json"
+    },
+    {
+      "id": "LB-12",
+      "kind": "annotation",
+      "label": "证人一致可能不是独立证据，但人数越多就越可疑吗",
+      "anchors": [
+        "B1C2-P017",
+        "B1C2-P023",
+        "B1C2-P024",
+        "B1C2-P026",
+        "B1C2-P034",
+        "B1C2-P035",
+        "B1C2-P036"
+      ],
+      "verdict": "证据依赖的警告值得保留；人数反转规律及历史虚构总论不成立于现有论证。",
+      "path": "../02-annotations/annotations.json"
+    },
+    {
+      "id": "LB-13",
+      "kind": "annotation",
+      "label": "群体革命而保守：分层解释，还是把反例移到“表面”",
+      "anchors": [
+        "B1C2-P053",
+        "B1C2-P054",
+        "B2C1-P016",
+        "B2C1-P018",
+        "B2C4-P007"
+      ],
+      "verdict": "多时间尺度的解释有用；把一切实质变化排除在外的遗传决定论论证不足。",
+      "path": "../02-annotations/annotations.json"
+    },
+    {
+      "id": "LB-14",
+      "kind": "annotation",
+      "label": "鲜明形象胜过分散数字：有用的问题，不是“群体只看图像”",
+      "anchors": [
+        "B1C3-P016",
+        "B1C3-P018",
+        "B1C3-P023",
+        "B1C3-P027",
+        "B1C3-P028"
+      ],
+      "verdict": "值得保留的传播与注意假说；不能据此确立群体普遍无推理能力。",
+      "path": "../02-annotations/annotations.json"
+    },
+    {
+      "id": "LB-15",
+      "kind": "annotation",
+      "label": "把政治信念叫作“宗教”，解释了什么，又预设了什么",
+      "anchors": [
+        "B1C4-P004",
+        "B1C4-P005",
+        "B1C4-P007",
+        "B1C4-P008",
+        "B1C4-P012",
+        "B1C4-P013",
+        "B1C4-P014"
+      ],
+      "verdict": "相似性框架有启发；普遍化与单因解释没有被所举材料充分支持。",
+      "path": "../02-annotations/annotations.json"
+    },
+    {
+      "id": "LB-16",
+      "kind": "annotation",
+      "label": "远因与近因的区分可取，“种族灵魂”却承担了过多解释",
+      "anchors": [
+        "B2C1-P004",
+        "B2C1-P005",
+        "B2C1-P006",
+        "B2C1-P007",
+        "B2C1-P010",
+        "B2C1-P011",
+        "B3C5-P065"
+      ],
+      "verdict": "多层原因框架有贡献；“种族因素压倒其余一切”的排序未在本书建立。",
+      "path": "../02-annotations/annotations.json"
+    },
+    {
+      "id": "LB-17",
+      "kind": "annotation",
+      "label": "制度同名而结果不同，不能证明制度完全无效",
+      "anchors": [
+        "B2C1-P024",
+        "B2C1-P025",
+        "B2C1-P026",
+        "B2C1-P027",
+        "B2C1-P028",
+        "B2C1-P029"
+      ],
+      "verdict": "形式与实际的区分成立；零效应与必然内战等强结论超出比较例证。",
+      "path": "../02-annotations/annotations.json"
+    },
+    {
+      "id": "LB-18",
+      "kind": "annotation",
+      "label": "教育会增加犯罪？先问人数的分母和教育的类型",
+      "anchors": [
+        "B2C1-P030",
+        "B2C1-P031",
+        "B2C1-P032",
+        "B2C1-P033",
+        "B2C1-P034",
+        "B2C1-P035",
+        "B2C1-P042",
+        "B2C1-P046",
+        "B2C1-P054"
+      ],
+      "verdict": "反机械教学的论点值得保留；教育致罪和文凭必致反叛未由所列数据证明。",
+      "path": "../02-annotations/annotations.json"
+    },
+    {
+      "id": "LB-19",
+      "kind": "annotation",
+      "label": "词语的力量依赖语境，不等于与意义毫无关系",
+      "anchors": [
+        "B2C2-P005",
+        "B2C2-P006",
+        "B2C2-P008",
+        "B2C2-P009",
+        "B2C2-P010",
+        "B2C2-P013",
+        "B2C2-P014",
+        "B2C2-P015",
+        "B2C2-P017"
+      ],
+      "verdict": "语境化的词义分析有价值；词语力量与所有意义无关、改名即可可靠操纵的强式说法不足。",
+      "path": "../02-annotations/annotations.json"
+    },
+    {
+      "id": "LB-20",
+      "kind": "annotation",
+      "label": "经验能教会群体而推理全无作用：边界不能省略",
+      "anchors": [
+        "B1C3-P016",
+        "B1C3-P018",
+        "B2C2-P022",
+        "B2C2-P024",
+        "B2C2-P025",
+        "B2C2-P026",
+        "B2C2-P035"
+      ],
+      "verdict": "沟通需顾及情绪与学习条件的提醒可取；经验近乎唯一、逻辑推理零效应的普遍化未获充分支持。",
+      "path": "../02-annotations/annotations.json"
+    },
+    {
+      "id": "LB-21",
+      "kind": "annotation",
+      "label": "领袖也先被理念引领：不能把领导等同于群众天性求奴役",
+      "anchors": [
+        "B2C3-P004",
+        "B2C3-P005",
+        "B2C3-P006",
+        "B2C3-P007",
+        "B2C3-P008",
+        "B2C3-P011",
+        "B2C3-P012",
+        "B2C3-P013",
+        "B3C5-P022"
+      ],
+      "verdict": "对信念与组织的关注有益；群体普遍必需统领、天然渴望奴役未被给出的例证建立。",
+      "path": "../02-annotations/annotations.json"
+    },
+    {
+      "id": "LB-22",
+      "kind": "annotation",
+      "label": "断言、重复与传播：熟悉不等于证实，也不保证人人相信",
+      "anchors": [
+        "B2C3-P020",
+        "B2C3-P021",
+        "B2C3-P022",
+        "B2C3-P023",
+        "B2C3-P024",
+        "B2C3-P025",
+        "B2C3-P026",
+        "B2C3-P031"
+      ],
+      "verdict": "重复与来源问题是有价值的研究线索；无条件必信及跨现象统一机制未获证成。",
+      "path": "../02-annotations/annotations.json"
+    },
+    {
+      "id": "LB-23",
+      "kind": "annotation",
+      "label": "威望的解释力：不要用“能令人服从”解释“为何令人服从”",
+      "anchors": [
+        "B2C3-P034",
+        "B2C3-P035",
+        "B2C3-P036",
+        "B2C3-P037",
+        "B2C3-P038",
+        "B2C3-P039",
+        "B2C3-P049",
+        "B2C3-P051",
+        "B2C3-P054",
+        "B2C3-P055"
+      ],
+      "verdict": "概念区分及成功反馈有启发；威望不可讨论与支配万能论易循环，须增加独立指标。",
+      "path": "../02-annotations/annotations.json"
+    },
+    {
+      "id": "LB-24",
+      "kind": "annotation",
+      "label": "固定信念与流动意见：有层次的模型，也要允许变化真发生",
+      "anchors": [
+        "B2C4-P003",
+        "B2C4-P004",
+        "B2C4-P005",
+        "B2C4-P007",
+        "B2C4-P008",
+        "B2C4-P012",
+        "B2C4-P023",
+        "B2C4-P027",
+        "B2C4-P031",
+        "B2C4-P035",
+        "B2C4-P036"
+      ],
+      "verdict": "层次与时间尺度的划分可用；关于固定性、媒体单向反映及必然冷漠的总论证据不足。",
+      "path": "../02-annotations/annotations.json"
+    },
+    {
+      "id": "LB-25",
+      "kind": "annotation",
+      "label": "群体分类提供差异，不能又把差异全部交给“种族”",
+      "anchors": [
+        "B3C1-P003",
+        "B3C1-P005",
+        "B3C1-P006",
+        "B3C1-P010",
+        "B3C1-P013",
+        "B3C1-P014",
+        "B3C1-P015",
+        "B3C1-P016",
+        "B3C1-P017",
+        "B3C1-P018",
+        "B3C1-P019",
+        "B3C1-P020"
+      ],
+      "verdict": "有助于限定研究对象；分类不是优劣证明，责任程度与遗传排名仍需独立论证。",
+      "path": "../02-annotations/annotations.json"
+    },
+    {
+      "id": "LB-26",
+      "kind": "annotation",
+      "label": "“心理上不犯罪”混淆了自觉正当、意识与行为责任",
+      "anchors": [
+        "B3C2-P003",
+        "B3C2-P004",
+        "B3C2-P006",
+        "B3C2-P007",
+        "B3C2-P008",
+        "B3C2-P010",
+        "B3C2-P011",
+        "B3C2-P012",
+        "B3C2-P013",
+        "B3C2-P015",
+        "B3C2-P017"
+      ],
+      "verdict": "暴力与规范感并存的观察有价值；由此推出完全无意识、心理上非犯罪并不充分。",
+      "path": "../02-annotations/annotations.json"
+    },
+    {
+      "id": "LB-27",
+      "kind": "annotation",
+      "label": "陪审团的组成“无关紧要”？保留制衡理由，重审统计推论",
+      "anchors": [
+        "B3C3-P003",
+        "B3C3-P004",
+        "B3C3-P005",
+        "B3C3-P006",
+        "B3C3-P007",
+        "B3C3-P009",
+        "B3C3-P013",
+        "B3C3-P015",
+        "B3C3-P016"
+      ],
+      "verdict": "制衡与比较制度的理由有价值；组成完全无效和所有错案单向归责证据不足。",
+      "path": "../02-annotations/annotations.json"
+    },
+    {
+      "id": "LB-28",
+      "kind": "annotation",
+      "label": "选举操纵论不等于取消普选论",
+      "anchors": [
+        "B3C4-P003",
+        "B3C4-P005",
+        "B3C4-P006",
+        "B3C4-P007",
+        "B3C4-P008",
+        "B3C4-P011",
+        "B3C4-P018",
+        "B3C4-P021",
+        "B3C4-P024",
+        "B3C4-P026",
+        "B3C4-P028",
+        "B3C4-P029"
+      ],
+      "verdict": "反对精英资格自动带来政治优越的提醒可取；选民全受操纵、毫无追责等绝对说法不充分。",
+      "path": "../02-annotations/annotations.json"
+    },
+    {
+      "id": "LB-29",
+      "kind": "annotation",
+      "label": "议会不是时刻都像群众：作者自己的重要限缩",
+      "anchors": [
+        "B3C5-P008",
+        "B3C5-P009",
+        "B3C5-P010",
+        "B3C5-P011",
+        "B3C5-P012",
+        "B3C5-P019",
+        "B3C5-P022",
+        "B3C5-P041",
+        "B3C5-P048",
+        "B3C5-P049"
+      ],
+      "verdict": "情境限定与现实制度比较应保留；用定义排除理性协作、把功归个体而过归群体会削弱理论。",
+      "path": "../02-annotations/annotations.json"
+    },
+    {
+      "id": "LB-30",
+      "kind": "annotation",
+      "label": "议会支出与文明衰落：具体机制不能直接升格为命运",
+      "anchors": [
+        "B3C5-P049",
+        "B3C5-P050",
+        "B3C5-P051",
+        "B3C5-P052",
+        "B3C5-P053",
+        "B3C5-P056",
+        "B3C5-P057",
+        "B3C5-P058",
+        "B3C5-P059",
+        "B3C5-P060",
+        "B3C5-P065",
+        "B3C5-P068",
+        "B3C5-P070",
+        "B3C5-P072"
+      ],
+      "verdict": "局部制度机制有研究价值；不可据此确立支出必坏、法规必损自由及文明宿命论。",
+      "path": "../02-annotations/annotations.json"
+    },
+    {
+      "id": "M01",
+      "kind": "modern-evidence",
+      "label": "匿名与局部规范",
+      "url": "https://doi.org/10.1177/01461672012710001",
+      "path": "../01-sources/MODERN-EVIDENCE.md"
+    },
+    {
+      "id": "M02",
+      "kind": "modern-evidence",
+      "label": "爆炸幸存者的互助叙述",
+      "url": "https://doi.org/10.1177/028072700902700104",
+      "path": "../01-sources/MODERN-EVIDENCE.md"
+    },
+    {
+      "id": "M03",
+      "kind": "modern-evidence",
+      "label": "模拟疏散与身份条件",
+      "url": "https://doi.org/10.3758/BRM.41.3.957",
+      "path": "../01-sources/MODERN-EVIDENCE.md"
+    },
+    {
+      "id": "M04",
+      "kind": "modern-evidence",
+      "label": "代表性与魅力评价",
+      "url": "https://doi.org/10.1348/014466605X41986",
+      "path": "../01-sources/MODERN-EVIDENCE.md"
+    },
+    {
+      "id": "M05",
+      "kind": "modern-evidence",
+      "label": "重复与真确评分",
+      "url": "https://doi.org/10.1037/xge0000098",
+      "path": "../01-sources/MODERN-EVIDENCE.md"
+    },
+    {
+      "id": "M06",
+      "kind": "modern-evidence",
+      "label": "准确性焦点的边界",
+      "url": "https://doi.org/10.1016/j.cognition.2019.104054",
+      "path": "../01-sources/MODERN-EVIDENCE.md"
+    }
+  ],
+  "edges": [
+    {
+      "source": "LB-01",
+      "target": "LB-06",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-02",
+      "target": "LB-03",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-02",
+      "target": "LB-20",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-03",
+      "target": "LB-04",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-04",
+      "target": "LB-10",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-05",
+      "target": "LB-06",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-05",
+      "target": "LB-07",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-06",
+      "target": "LB-08",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-07",
+      "target": "LB-08",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-07",
+      "target": "LB-09",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-08",
+      "target": "LB-10",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-09",
+      "target": "LB-10",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-08",
+      "target": "LB-11",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-11",
+      "target": "LB-12",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-11",
+      "target": "LB-16",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-09",
+      "target": "LB-12",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-02",
+      "target": "LB-13",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-03",
+      "target": "LB-13",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-13",
+      "target": "LB-24",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-08",
+      "target": "LB-14",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-14",
+      "target": "LB-19",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-14",
+      "target": "LB-20",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-15",
+      "target": "LB-21",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-15",
+      "target": "LB-24",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-15",
+      "target": "LB-26",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-03",
+      "target": "LB-16",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-13",
+      "target": "LB-16",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-16",
+      "target": "LB-30",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-02",
+      "target": "LB-17",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-03",
+      "target": "LB-17",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-16",
+      "target": "LB-17",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-17",
+      "target": "LB-30",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-11",
+      "target": "LB-18",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-16",
+      "target": "LB-18",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-17",
+      "target": "LB-18",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-17",
+      "target": "LB-19",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-19",
+      "target": "LB-22",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-19",
+      "target": "LB-28",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-12",
+      "target": "LB-20",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-19",
+      "target": "LB-20",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-21",
+      "target": "LB-22",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-21",
+      "target": "LB-23",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-21",
+      "target": "LB-29",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-12",
+      "target": "LB-22",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-22",
+      "target": "LB-24",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-19",
+      "target": "LB-23",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-22",
+      "target": "LB-23",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-23",
+      "target": "LB-29",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-16",
+      "target": "LB-24",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-05",
+      "target": "LB-25",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-09",
+      "target": "LB-25",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-11",
+      "target": "LB-25",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-16",
+      "target": "LB-25",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-25",
+      "target": "LB-27",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-25",
+      "target": "LB-29",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-09",
+      "target": "LB-26",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-10",
+      "target": "LB-26",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-21",
+      "target": "LB-26",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-08",
+      "target": "LB-27",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-17",
+      "target": "LB-27",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-27",
+      "target": "LB-28",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-27",
+      "target": "LB-29",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-08",
+      "target": "LB-28",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-21",
+      "target": "LB-28",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-28",
+      "target": "LB-29",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-05",
+      "target": "LB-29",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-06",
+      "target": "LB-29",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-08",
+      "target": "LB-29",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-02",
+      "target": "LB-30",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-03",
+      "target": "LB-30",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-24",
+      "target": "LB-30",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-29",
+      "target": "LB-30",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "M01",
+      "target": "LB-09",
+      "type": "scope-limitation",
+      "direction": "forward",
+      "note": "具体操作化/外推边界见源卡与对照表，不代表整套理论的验证。"
+    },
+    {
+      "source": "M01",
+      "target": "LB-25",
+      "type": "mechanism-refinement",
+      "direction": "forward",
+      "note": "具体操作化/外推边界见源卡与对照表，不代表整套理论的验证。"
+    },
+    {
+      "source": "M02",
+      "target": "LB-10",
+      "type": "compatible-with-qualification",
+      "direction": "forward",
+      "note": "具体操作化/外推边界见源卡与对照表，不代表整套理论的验证。"
+    },
+    {
+      "source": "M03",
+      "target": "LB-10",
+      "type": "alternative-mechanism",
+      "direction": "forward",
+      "note": "具体操作化/外推边界见源卡与对照表，不代表整套理论的验证。"
+    },
+    {
+      "source": "M04",
+      "target": "LB-21",
+      "type": "limited-analogy",
+      "direction": "forward",
+      "note": "具体操作化/外推边界见源卡与对照表，不代表整套理论的验证。"
+    },
+    {
+      "source": "M04",
+      "target": "LB-23",
+      "type": "relational-refinement",
+      "direction": "forward",
+      "note": "具体操作化/外推边界见源卡与对照表，不代表整套理论的验证。"
+    },
+    {
+      "source": "M05",
+      "target": "LB-22",
+      "type": "narrow-support",
+      "direction": "forward",
+      "note": "具体操作化/外推边界见源卡与对照表，不代表整套理论的验证。"
+    },
+    {
+      "source": "M06",
+      "target": "LB-22",
+      "type": "boundary-condition",
+      "direction": "forward",
+      "note": "具体操作化/外推边界见源卡与对照表，不代表整套理论的验证。"
+    }
+  ]
+}

@@ -5,3 +5,11 @@
 - argument-network.json：可编辑节点及类型化关系；节点标签对应批注ID。
 
 图中线条为示意导航，完整关系含义见JSON；现代证据尚未接入首图，不能把此图视为全书完工。原典、数据与文字是主参考，图与模板只辅助。
+
+## 全30条版
+- annotated-reader-30.pdf：32页（首页、30条、来源页），不是整本逐句批注。
+- argument-network-complete.json：36节点（30批注+6现代源），80关系；普通阅读关联无因果方向，证据边区分窄支持/边界/替代机制等。
+- map-1.svg、map-2.svg、map-3.svg：每图10条的阅读关联；跨组关系完整保留在JSON，不因分图遗漏而删除。
+- evidence-map.svg：现代证据适配关系，不把所有边都叫证伪。
+- claim-workbench.canvas：按JSON Canvas 1.0字段导出可编辑节点/边；本轮已做结构检查，尚未在Obsidian等第三方应用导入测试，不声称应用兼容性实测通过。
+- DOT文件可用Graphviz编辑重绘；软件候选与官方许可见TOOL-CANDIDATES.md。

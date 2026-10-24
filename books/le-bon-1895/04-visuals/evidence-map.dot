@@ -1,0 +1,25 @@
+digraph evidence {
+graph [rankdir=LR,bgcolor="#f8fafc",pad=0.4,fontsize=22,fontname="Noto Sans CJK SC",label="现代证据适配：不是全书证伪/证实",labelloc=t];
+node [shape=box,style="rounded,filled",fillcolor="white",fontname="Noto Sans CJK SC",fontsize=14];
+edge [fontname="Noto Sans CJK SC",fontsize=12,color="#64748b"];
+"LB-09" [label="LB-09\n匿名意味着责任完全消失？",color="#0e7490"];
+"LB-10" [label="LB-10\n群体可更有德：不能用互助案例反驳作者未说的话",color="#0e7490"];
+"LB-21" [label="LB-21\n领袖也先被理念引领：不能把领导等同于群众天性求奴役",color="#0e7490"];
+"LB-22" [label="LB-22\n断言、重复与传播：熟悉不等于证实，也不保证人人相信",color="#0e7490"];
+"LB-23" [label="LB-23\n威望的解释力：不要用“能令人服从”解释“为何令人服从”",color="#0e7490"];
+"LB-25" [label="LB-25\n群体分类提供差异，不能又把差异全部交给“种族”",color="#0e7490"];
+"M01" [label="M01\n匿名与局部规范",color="#7c3aed"];
+"M02" [label="M02\n爆炸幸存者的互助叙述",color="#7c3aed"];
+"M03" [label="M03\n模拟疏散与身份条件",color="#7c3aed"];
+"M04" [label="M04\n代表性与魅力评价",color="#7c3aed"];
+"M05" [label="M05\n重复与真确评分",color="#7c3aed"];
+"M06" [label="M06\n准确性焦点的边界",color="#7c3aed"];
+"M01" -> "LB-09" [label="限制强命题"];
+"M01" -> "LB-25" [label="机制细化"];
+"M02" -> "LB-10" [label="与让步相容"];
+"M03" -> "LB-10" [label="替代机制"];
+"M04" -> "LB-21" [label="有限类比"];
+"M04" -> "LB-23" [label="关系性细化"];
+"M05" -> "LB-22" [label="支持窄命题"];
+"M06" -> "LB-22" [label="边界条件"];
+}

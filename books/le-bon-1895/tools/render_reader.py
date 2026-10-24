@@ -8,7 +8,7 @@ from reportlab.pdfbase.ttfonts import TTFont
 from reportlab.platypus import Paragraph,SimpleDocTemplate,PageBreak,Spacer
 from reportlab.lib.styles import ParagraphStyle
 from reportlab.lib import colors
-B=Path(__file__).resolve().parents[1]; V=B/'04-visuals';A=json.loads((B/'02-annotations/annotations.json').read_text())
+B=Path(__file__).resolve().parents[1]; V=B/'04-visuals';A=json.loads((B/'02-annotations/annotations.json').read_text())[:10]
 pdfmetrics.registerFont(UnicodeCIDFont('STSong-Light'))
 pdfmetrics.registerFont(TTFont('Latin','/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf'))
 body=ParagraphStyle('body',fontName='STSong-Light',fontSize=11,leading=18,spaceAfter=10,wordWrap='CJK',textColor=colors.HexColor('#243747'))
