@@ -1,0 +1,241 @@
+{
+  "title": "N23 制度生成、反馈与情境价值",
+  "not_causal_estimates": true,
+  "nodes": [
+    {
+      "id": "N23-BUNDLE",
+      "label": "制度补救/进步归因/法令改变不同命题",
+      "kind": "scope",
+      "anchors": [
+        "B2C1-P024"
+      ],
+      "source_id": "S01",
+      "status": "textual_analysis_no_new_institutional_evidence",
+      "revision_trigger": "分别核来源/作用/时间/评价，不能重定义条件以免反证"
+    },
+    {
+      "id": "N23-PROVE",
+      "label": "未说服与未证明不能互换",
+      "kind": "evidence_boundary",
+      "anchors": [
+        "B2C1-P025"
+      ],
+      "source_id": "S01",
+      "status": "textual_analysis_no_new_institutional_evidence",
+      "revision_trigger": "分别核来源/作用/时间/评价，不能重定义条件以免反证"
+    },
+    {
+      "id": "N23-ORIGIN",
+      "label": "来自习俗不独证无反馈",
+      "kind": "causal_direction",
+      "anchors": [
+        "B2C1-P025"
+      ],
+      "source_id": "S01",
+      "status": "textual_analysis_no_new_institutional_evidence",
+      "revision_trigger": "分别核来源/作用/时间/评价，不能重定义条件以免反证"
+    },
+    {
+      "id": "N23-CHOICE",
+      "label": "不随意选择不等完全无力",
+      "kind": "qualification",
+      "anchors": [
+        "B2C1-P025"
+      ],
+      "source_id": "S01",
+      "status": "textual_analysis_no_new_institutional_evidence",
+      "revision_trigger": "分别核来源/作用/时间/评价，不能重定义条件以免反证"
+    },
+    {
+      "id": "N23-ANALOGY",
+      "label": "眼发颜色类比不能替制度机制",
+      "kind": "analogy",
+      "anchors": [
+        "B2C1-P025"
+      ],
+      "source_id": "S01",
+      "status": "textual_analysis_no_new_institutional_evidence",
+      "revision_trigger": "分别核来源/作用/时间/评价，不能重定义条件以免反证"
+    },
+    {
+      "id": "N23-RACE",
+      "label": "生物/文化/历史概念不可偷换",
+      "kind": "concept_boundary",
+      "anchors": [
+        "B2C1-P025"
+      ],
+      "source_id": "S01",
+      "status": "textual_analysis_no_new_institutional_evidence",
+      "revision_trigger": "分别核来源/作用/时间/评价，不能重定义条件以免反证"
+    },
+    {
+      "id": "N23-EPOCH",
+      "label": "时代产物与塑造时代可共存",
+      "kind": "feedback_possibility",
+      "anchors": [
+        "B2C1-P025"
+      ],
+      "source_id": "S01",
+      "status": "textual_analysis_no_new_institutional_evidence",
+      "revision_trigger": "分别核来源/作用/时间/评价，不能重定义条件以免反证"
+    },
+    {
+      "id": "N23-TIME",
+      "label": "世纪尺度须独立界定何谓改变",
+      "kind": "time_condition",
+      "anchors": [
+        "B2C1-P025"
+      ],
+      "source_id": "S01",
+      "status": "textual_analysis_no_new_institutional_evidence",
+      "revision_trigger": "分别核来源/作用/时间/评价，不能重定义条件以免反证"
+    },
+    {
+      "id": "N23-VALUE",
+      "label": "无内在普遍好坏不等作用为零",
+      "kind": "evaluation_vs_causation",
+      "anchors": [
+        "B2C1-P025"
+      ],
+      "source_id": "S01",
+      "status": "textual_analysis_no_new_institutional_evidence",
+      "revision_trigger": "分别核来源/作用/时间/评价，不能重定义条件以免反证"
+    },
+    {
+      "id": "N23-OTHER",
+      "label": "另民族的可能差异，非必败",
+      "kind": "conditional_comparison",
+      "anchors": [
+        "B2C1-P025"
+      ],
+      "source_id": "S01",
+      "status": "textual_analysis_no_new_institutional_evidence",
+      "revision_trigger": "分别核来源/作用/时间/评价，不能重定义条件以免反证"
+    }
+  ],
+  "edges": [
+    {
+      "id": "N23-E01",
+      "source": "N23-BUNDLE",
+      "target": "N23-PROVE",
+      "relation": "先界定哪一分命题被反驳",
+      "anchors": [
+        "B2C1-P024",
+        "B2C1-P025"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "编辑关联可修订，非现代因果估计"
+    },
+    {
+      "id": "N23-E02",
+      "source": "N23-PROVE",
+      "target": "N23-ORIGIN",
+      "relation": "引用权威不代机制比较",
+      "anchors": [
+        "B2C1-P025"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "编辑关联可修订，非现代因果估计"
+    },
+    {
+      "id": "N23-E03",
+      "source": "N23-ORIGIN",
+      "target": "N23-EPOCH",
+      "relation": "来源与后续作用不是二择",
+      "anchors": [
+        "B2C1-P025"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "编辑关联可修订，非现代因果估计"
+    },
+    {
+      "id": "N23-E04",
+      "source": "N23-CHOICE",
+      "target": "N23-ANALOGY",
+      "relation": "身体比喻不独证选择范围",
+      "anchors": [
+        "B2C1-P025"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "编辑关联可修订，非现代因果估计"
+    },
+    {
+      "id": "N23-E05",
+      "source": "N23-ANALOGY",
+      "target": "N23-RACE",
+      "relation": "跨生物/制度层需独立桥",
+      "anchors": [
+        "B2C1-P025"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "编辑关联可修订，非现代因果估计"
+    },
+    {
+      "id": "N23-E06",
+      "source": "N23-RACE",
+      "target": "N23-EPOCH",
+      "relation": "历史与文化不等生物必然",
+      "anchors": [
+        "B2C1-P025"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "编辑关联可修订，非现代因果估计"
+    },
+    {
+      "id": "N23-E07",
+      "source": "N23-EPOCH",
+      "target": "N23-TIME",
+      "relation": "反馈有无与持续多久不同",
+      "anchors": [
+        "B2C1-P025"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "编辑关联可修订，非现代因果估计"
+    },
+    {
+      "id": "N23-E08",
+      "source": "N23-TIME",
+      "target": "N23-CHOICE",
+      "relation": "慢改变不自动等应放弃行动",
+      "anchors": [
+        "B2C1-P025"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "编辑关联可修订，非现代因果估计"
+    },
+    {
+      "id": "N23-E09",
+      "source": "N23-ORIGIN",
+      "target": "N23-VALUE",
+      "relation": "生成来源不裁价值或全部效力",
+      "anchors": [
+        "B2C1-P025"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "编辑关联可修订，非现代因果估计"
+    },
+    {
+      "id": "N23-E10",
+      "source": "N23-VALUE",
+      "target": "N23-OTHER",
+      "relation": "情境差异本身保可能而非必然",
+      "anchors": [
+        "B2C1-P025"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "编辑关联可修订，非现代因果估计"
+    },
+    {
+      "id": "N23-E11",
+      "source": "N23-OTHER",
+      "target": "N23-BUNDLE",
+      "relation": "无普遍最佳不等任何制度无用",
+      "anchors": [
+        "B2C1-P025",
+        "B2C1-P024"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "编辑关联可修订，非现代因果估计"
+    }
+  ]
+}

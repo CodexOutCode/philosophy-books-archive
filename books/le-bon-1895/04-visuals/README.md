@@ -1,7 +1,7 @@
 # 可视化入口与历史快照
 
-## 当前入口（N22）
-当前完整可编辑关系以argument-network-complete.json（59节点/106边）及claim-workbench.canvas为准，30观点节点与当前annotations.json一致；旧LB14/LB29修订由N19前后记录追溯。N22-education-mobility-reading.pdf为本轮14页读本，N22-argument-controls.svg为本轮实际渲染图；N19-parliament-limits-reading.pdf作为N19历史阶段原注25与LB29修订页入口保留。
+## 当前入口（N23）
+当前完整可编辑关系以argument-network-complete.json（60节点/107边）及claim-workbench.canvas为准，30观点节点与当前annotations.json一致；旧LB14/LB29修订由N19前后记录追溯。N23-institution-origins-reading.pdf为本轮14页读本，N23-argument-controls.svg为本轮实际渲染图；N19-parliament-limits-reading.pdf作为N19历史阶段原注25与LB29修订页入口保留。
 
 下方阶段计数是历史交付，不是当前总数；旧annotated-reader-30.pdf、map-1/2/3.svg和evidence-map.svg保留对应阶段的静态快照，不宣称已经包含所有后续细句/观点修订。当前主文字见../02-annotations/annotations.json和../READING-ROUTE.md，各Nxx图须与同名JSON配读。Canvas仍仅结构核验，未声称第三方应用导入实测。
 
@@ -44,3 +44,6 @@ sentence-close-reading.pdf 为3组11完整句的12页读本，每句原文与六
 
 ## N22 / 教育与地位评价
 [图](N22-argument-controls.svg)、[JSON](N22-argument-controls.json)、[Canvas](N22-argument-controls.canvas)、[14页读本](N22-education-mobility-reading.pdf)。10节点11边模块、主图59/106，论证关系非新实验证明；Canvas应用导入未实测。
+
+## N23 / 制度起源与效力
+[图](N23-argument-controls.svg)、[JSON](N23-argument-controls.json)、[Canvas](N23-argument-controls.canvas)、[14页读本](N23-institution-origins-reading.pdf)。10节点11边模块，主图60/107；箭头为可修订论证关系，非新实验证明；应用内导入未实测。

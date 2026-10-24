@@ -65,3 +65,6 @@
 
 ## N22：教育用途、背诵与地位评价
 [12句正文](books/le-bon-1895/02-annotations/sentence-samples/N22-education-mobility-reading.md)｜[14页读本](books/le-bon-1895/04-visuals/N22-education-mobility-reading.pdf)｜[可编辑图](books/le-bon-1895/04-visuals/N22-argument-controls.json)。255精选/23组，教育统计局部缺口不阻主体；30旧观点保持。
+
+## N23：制度起源与效力条件
+[原书顺序阅读路线](books/le-bon-1895/READING-ROUTE.md)｜[12句正文](books/le-bon-1895/02-annotations/sentence-samples/N23-institution-origins-reading.md)｜[14页读本](books/le-bon-1895/04-visuals/N23-institution-origins-reading.pdf)。267精选/24组，旧30主张保持，新增细读与原有反馈界限连接。

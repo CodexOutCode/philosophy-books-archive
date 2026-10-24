@@ -816,6 +816,18 @@
       "path": "../02-annotations/sentence-samples/N22-education-mobility-reading.md",
       "status": "selected_text_analysis",
       "revision_trigger": "认知/职业/政治不满/价值分层，旧统计局部开放"
+    },
+    {
+      "id": "D-N23-INSTITUTIONS",
+      "kind": "sentence_dossier",
+      "label": "制度生成、反馈与情境价值：12句",
+      "anchors": [
+        "B2C1-P024",
+        "B2C1-P025"
+      ],
+      "path": "../02-annotations/sentence-samples/N23-institution-origins-reading.md",
+      "status": "selected_text_analysis",
+      "revision_trigger": "联系旧LB02/LB17，不把既有反馈问题包装首次发现"
     }
   ],
   "edges": [
@@ -1611,6 +1623,13 @@
       "target": "LB-18",
       "type": "sentence_precision",
       "revision_trigger": "补精度不新增观点，无必要不改旧判断"
+    },
+    {
+      "id": "E-N23-LB17",
+      "source": "D-N23-INSTITUTIONS",
+      "target": "LB-17",
+      "type": "sentence_precision",
+      "revision_trigger": "来源/作用/评价边界精读，不新增观点"
     }
   ]
 }

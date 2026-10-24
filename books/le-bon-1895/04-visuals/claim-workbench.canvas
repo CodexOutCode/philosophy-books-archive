@@ -530,6 +530,15 @@
       "width": 500,
       "height": 200,
       "text": "N22：教育用途/背诵/社会地位评价，12句\n255精选23组，非全书\n02-annotations/sentence-samples/N22-education-mobility-reading.md"
+    },
+    {
+      "id": "D-N23-INSTITUTIONS",
+      "type": "text",
+      "x": 0,
+      "y": 10550,
+      "width": 500,
+      "height": 200,
+      "text": "N23：制度生成/反馈/情境价值12句\n267精选24组，联系LB17与旧LB02\n02-annotations/sentence-samples/N23-institution-origins-reading.md"
     }
   ],
   "edges": [
@@ -1432,6 +1441,12 @@
       "fromNode": "D-N22-EDUCATION",
       "toNode": "LB-18",
       "label": "教育类型/因果/价值精读"
+    },
+    {
+      "id": "E-N23-LB17",
+      "fromNode": "D-N23-INSTITUTIONS",
+      "toNode": "LB-17",
+      "label": "来源/作用/评价分层"
     }
   ]
 }
