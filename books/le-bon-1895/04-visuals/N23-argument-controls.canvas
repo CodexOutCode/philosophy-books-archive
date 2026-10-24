@@ -1,0 +1,162 @@
+{
+  "nodes": [
+    {
+      "id": "N23-BUNDLE",
+      "type": "text",
+      "x": 0,
+      "y": 0,
+      "width": 380,
+      "height": 180,
+      "text": "制度补救/进步归因/法令改变不同命题\nB2C1-P024"
+    },
+    {
+      "id": "N23-PROVE",
+      "type": "text",
+      "x": 430,
+      "y": 0,
+      "width": 380,
+      "height": 180,
+      "text": "未说服与未证明不能互换\nB2C1-P025"
+    },
+    {
+      "id": "N23-ORIGIN",
+      "type": "text",
+      "x": 860,
+      "y": 0,
+      "width": 380,
+      "height": 180,
+      "text": "来自习俗不独证无反馈\nB2C1-P025"
+    },
+    {
+      "id": "N23-CHOICE",
+      "type": "text",
+      "x": 0,
+      "y": 230,
+      "width": 380,
+      "height": 180,
+      "text": "不随意选择不等完全无力\nB2C1-P025"
+    },
+    {
+      "id": "N23-ANALOGY",
+      "type": "text",
+      "x": 430,
+      "y": 230,
+      "width": 380,
+      "height": 180,
+      "text": "眼发颜色类比不能替制度机制\nB2C1-P025"
+    },
+    {
+      "id": "N23-RACE",
+      "type": "text",
+      "x": 860,
+      "y": 230,
+      "width": 380,
+      "height": 180,
+      "text": "生物/文化/历史概念不可偷换\nB2C1-P025"
+    },
+    {
+      "id": "N23-EPOCH",
+      "type": "text",
+      "x": 0,
+      "y": 460,
+      "width": 380,
+      "height": 180,
+      "text": "时代产物与塑造时代可共存\nB2C1-P025"
+    },
+    {
+      "id": "N23-TIME",
+      "type": "text",
+      "x": 430,
+      "y": 460,
+      "width": 380,
+      "height": 180,
+      "text": "世纪尺度须独立界定何谓改变\nB2C1-P025"
+    },
+    {
+      "id": "N23-VALUE",
+      "type": "text",
+      "x": 860,
+      "y": 460,
+      "width": 380,
+      "height": 180,
+      "text": "无内在普遍好坏不等作用为零\nB2C1-P025"
+    },
+    {
+      "id": "N23-OTHER",
+      "type": "text",
+      "x": 0,
+      "y": 690,
+      "width": 380,
+      "height": 180,
+      "text": "另民族的可能差异，非必败\nB2C1-P025"
+    }
+  ],
+  "edges": [
+    {
+      "id": "N23-E01",
+      "fromNode": "N23-BUNDLE",
+      "toNode": "N23-PROVE",
+      "label": "N23-E01 / 先界定哪一分命题被反驳"
+    },
+    {
+      "id": "N23-E02",
+      "fromNode": "N23-PROVE",
+      "toNode": "N23-ORIGIN",
+      "label": "N23-E02 / 引用权威不代机制比较"
+    },
+    {
+      "id": "N23-E03",
+      "fromNode": "N23-ORIGIN",
+      "toNode": "N23-EPOCH",
+      "label": "N23-E03 / 来源与后续作用不是二择"
+    },
+    {
+      "id": "N23-E04",
+      "fromNode": "N23-CHOICE",
+      "toNode": "N23-ANALOGY",
+      "label": "N23-E04 / 身体比喻不独证选择范围"
+    },
+    {
+      "id": "N23-E05",
+      "fromNode": "N23-ANALOGY",
+      "toNode": "N23-RACE",
+      "label": "N23-E05 / 跨生物/制度层需独立桥"
+    },
+    {
+      "id": "N23-E06",
+      "fromNode": "N23-RACE",
+      "toNode": "N23-EPOCH",
+      "label": "N23-E06 / 历史与文化不等生物必然"
+    },
+    {
+      "id": "N23-E07",
+      "fromNode": "N23-EPOCH",
+      "toNode": "N23-TIME",
+      "label": "N23-E07 / 反馈有无与持续多久不同"
+    },
+    {
+      "id": "N23-E08",
+      "fromNode": "N23-TIME",
+      "toNode": "N23-CHOICE",
+      "label": "N23-E08 / 慢改变不自动等应放弃行动"
+    },
+    {
+      "id": "N23-E09",
+      "fromNode": "N23-ORIGIN",
+      "toNode": "N23-VALUE",
+      "label": "N23-E09 / 生成来源不裁价值或全部效力"
+    },
+    {
+      "id": "N23-E10",
+      "fromNode": "N23-VALUE",
+      "toNode": "N23-OTHER",
+      "label": "N23-E10 / 情境差异本身保可能而非必然"
+    },
+    {
+      "id": "N23-E11",
+      "fromNode": "N23-OTHER",
+      "toNode": "N23-BUNDLE",
+      "label": "N23-E11 / 无普遍最佳不等任何制度无用"
+    }
+  ]
+}
