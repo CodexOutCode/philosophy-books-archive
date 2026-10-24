@@ -706,6 +706,19 @@
       "path": "../02-annotations/sentence-samples/N14-reasoning-boundaries-reading.md",
       "status": "selected_text_analysis_not_full_book",
       "revision_trigger": "按命名与经验能力分层修订，保留未核故事边界"
+    },
+    {
+      "id": "D-N15-MORALITY",
+      "kind": "sentence_dossier",
+      "label": "道德定义、瞬时德行、文明反事实：11句",
+      "anchors": [
+        "B1C2-P055",
+        "B1C2-P060",
+        "B1C2-P061"
+      ],
+      "path": "../02-annotations/sentence-samples/N15-morality-conditions-reading.md",
+      "status": "selected_text_analysis_not_full_book",
+      "revision_trigger": "区分定义/频率/比较与规范条件，保留高尚行为承认"
     }
   ],
   "edges": [
@@ -1445,6 +1458,13 @@
       "target": "LB-20",
       "type": "sentence_precision",
       "revision_trigger": "新增精度非新增观点，相关LB14同需保留"
+    },
+    {
+      "id": "E-N15-LB10",
+      "source": "D-N15-MORALITY",
+      "target": "LB-10",
+      "type": "sentence_precision",
+      "revision_trigger": "新增精度非新增观点，不用存在互助反驳作者未说的只恶论"
     }
   ]
 }

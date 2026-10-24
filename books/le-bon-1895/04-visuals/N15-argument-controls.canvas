@@ -1,0 +1,162 @@
+{
+  "nodes": [
+    {
+      "id": "N15-STABLE",
+      "type": "text",
+      "x": 0,
+      "y": 0,
+      "width": 380,
+      "height": 180,
+      "text": "持续惯例/冲动抑制的条件定义\nB1C2-P055\n文本分析，非实验结论"
+    },
+    {
+      "id": "N15-MOMENT",
+      "type": "text",
+      "x": 430,
+      "y": 0,
+      "width": 380,
+      "height": 180,
+      "text": "瞬时品质的另一评价尺度\nB1C2-P055\n文本分析，非实验结论"
+    },
+    {
+      "id": "N15-FREQUENT",
+      "type": "text",
+      "x": 860,
+      "y": 0,
+      "width": 380,
+      "height": 180,
+      "text": "非恒常而经常：频率仍需证据\nB1C2-P060\n文本分析，非实验结论"
+    },
+    {
+      "id": "N15-THEATRE",
+      "type": "text",
+      "x": 0,
+      "y": 230,
+      "width": 380,
+      "height": 180,
+      "text": "礼俗表态不直接等于实际德行\nB1C2-P060\n文本分析，非实验结论"
+    },
+    {
+      "id": "N15-BOTH",
+      "type": "text",
+      "x": 430,
+      "y": 230,
+      "width": 380,
+      "height": 180,
+      "text": "承认有时高尚，不能制造只恶论\nB1C2-P061\n文本分析，非实验结论"
+    },
+    {
+      "id": "N15-CONDITION",
+      "type": "text",
+      "x": 860,
+      "y": 230,
+      "width": 380,
+      "height": 180,
+      "text": "若这些是美德，才谈比较程度\nB1C2-P061\n文本分析，非实验结论"
+    },
+    {
+      "id": "N15-GOAL",
+      "type": "text",
+      "x": 0,
+      "y": 460,
+      "width": 380,
+      "height": 180,
+      "text": "牺牲程度不直接判目标正误\nB1C2-P061\n文本分析，非实验结论"
+    },
+    {
+      "id": "N15-UNCONSCIOUS",
+      "type": "text",
+      "x": 430,
+      "y": 460,
+      "width": 380,
+      "height": 180,
+      "text": "无意识不重要是评价判断\nB1C2-P061\n文本分析，非实验结论"
+    },
+    {
+      "id": "N15-TOLERANCE",
+      "type": "text",
+      "x": 860,
+      "y": 460,
+      "width": 380,
+      "height": 180,
+      "text": "不必过分抱怨≠全面免批评\nB1C2-P061\n文本分析，非实验结论"
+    },
+    {
+      "id": "N15-HISTORY",
+      "type": "text",
+      "x": 0,
+      "y": 690,
+      "width": 380,
+      "height": 180,
+      "text": "文明反事实保留也许仍待桥梁\nB1C2-P061\n文本分析，非实验结论"
+    }
+  ],
+  "edges": [
+    {
+      "id": "N15-E01",
+      "fromNode": "N15-STABLE",
+      "toNode": "N15-MOMENT",
+      "label": "N15-E01 / 尺度不同可相容，不抹定义条件"
+    },
+    {
+      "id": "N15-E02",
+      "fromNode": "N15-MOMENT",
+      "toNode": "N15-FREQUENT",
+      "label": "N15-E02 / 有可能不等经常"
+    },
+    {
+      "id": "N15-E03",
+      "fromNode": "N15-FREQUENT",
+      "toNode": "N15-THEATRE",
+      "label": "N15-E03 / 跨场景需同一结果指标"
+    },
+    {
+      "id": "N15-E04",
+      "fromNode": "N15-THEATRE",
+      "toNode": "N15-BOTH",
+      "label": "N15-E04 / 表态与实际行为不能互换"
+    },
+    {
+      "id": "N15-E05",
+      "fromNode": "N15-BOTH",
+      "toNode": "N15-CONDITION",
+      "label": "N15-E05 / 双面评价后转条件比较"
+    },
+    {
+      "id": "N15-E06",
+      "fromNode": "N15-CONDITION",
+      "toNode": "N15-GOAL",
+      "label": "N15-E06 / 品质程度与目标内容分层"
+    },
+    {
+      "id": "N15-E07",
+      "fromNode": "N15-GOAL",
+      "toNode": "N15-UNCONSCIOUS",
+      "label": "N15-E07 / 道德尺度还涉及理解与自主"
+    },
+    {
+      "id": "N15-E08",
+      "fromNode": "N15-UNCONSCIOUS",
+      "toNode": "N15-TOLERANCE",
+      "label": "N15-E08 / 机制描述转评价劝告"
+    },
+    {
+      "id": "N15-E09",
+      "fromNode": "N15-TOLERANCE",
+      "toNode": "N15-HISTORY",
+      "label": "N15-E09 / 历史反事实作为劝告理由"
+    },
+    {
+      "id": "N15-E10",
+      "fromNode": "N15-HISTORY",
+      "toNode": "N15-CONDITION",
+      "label": "N15-E10 / 文明效果不自动证明伦理前提"
+    },
+    {
+      "id": "N15-E11",
+      "fromNode": "N15-MOMENT",
+      "toNode": "N15-BOTH",
+      "label": "N15-E11 / 保留作者自身的高尚行为承认"
+    }
+  ]
+}

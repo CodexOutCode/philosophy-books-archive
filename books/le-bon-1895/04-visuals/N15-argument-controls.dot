@@ -1,0 +1,23 @@
+digraph G { graph [rankdir=TB,bgcolor="white"];node [shape=box,style="rounded,filled",fillcolor="#eaf4f4",fontname="Noto Sans CJK SC"];edge [fontname="Noto Sans CJK SC",fontsize=10];
+"N15-STABLE" [label="持续惯例/冲动抑制的条件定义\nB1C2-P055"];
+"N15-MOMENT" [label="瞬时品质的另一评价尺度\nB1C2-P055"];
+"N15-FREQUENT" [label="非恒常而经常：频率仍需证据\nB1C2-P060"];
+"N15-THEATRE" [label="礼俗表态不直接等于实际德行\nB1C2-P060"];
+"N15-BOTH" [label="承认有时高尚，不能制造只恶论\nB1C2-P061"];
+"N15-CONDITION" [label="若这些是美德，才谈比较程度\nB1C2-P061"];
+"N15-GOAL" [label="牺牲程度不直接判目标正误\nB1C2-P061"];
+"N15-UNCONSCIOUS" [label="无意识不重要是评价判断\nB1C2-P061"];
+"N15-TOLERANCE" [label="不必过分抱怨≠全面免批评\nB1C2-P061"];
+"N15-HISTORY" [label="文明反事实保留也许仍待桥梁\nB1C2-P061"];
+"N15-STABLE" -> "N15-MOMENT" [label="N15-E01"];
+"N15-MOMENT" -> "N15-FREQUENT" [label="N15-E02"];
+"N15-FREQUENT" -> "N15-THEATRE" [label="N15-E03"];
+"N15-THEATRE" -> "N15-BOTH" [label="N15-E04"];
+"N15-BOTH" -> "N15-CONDITION" [label="N15-E05"];
+"N15-CONDITION" -> "N15-GOAL" [label="N15-E06"];
+"N15-GOAL" -> "N15-UNCONSCIOUS" [label="N15-E07"];
+"N15-UNCONSCIOUS" -> "N15-TOLERANCE" [label="N15-E08"];
+"N15-TOLERANCE" -> "N15-HISTORY" [label="N15-E09"];
+"N15-HISTORY" -> "N15-CONDITION" [label="N15-E10"];
+"N15-MOMENT" -> "N15-BOTH" [label="N15-E11"];
+}
