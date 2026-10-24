@@ -1,0 +1,35 @@
+{
+  "edition": "1906 Onzième édition; IA metadata date1907",
+  "holding": "University of Leeds Library; 30106005042782; b11404085",
+  "source": "https://archive.org/details/b21523812",
+  "pdf": "https://archive.org/download/b21523812/b21523812.pdf",
+  "pages": {
+    "title_pdf_1based": 7,
+    "text_pdf_1based": 98,
+    "printed": 80,
+    "IA_leafNum": 98
+  },
+  "files": [
+    {
+      "path": "SOURCE-SEARCH-AND-LATER-EDITION.md",
+      "bytes": 7394,
+      "sha256": "2fb21f9e5af4efd7ee56bfe191bbdac7ca0e6e8ea1f84020ffc2c37535633589"
+    },
+    {
+      "path": "leeds_1906_11ed_print80_pdf98.png",
+      "bytes": 579086,
+      "sha256": "b543e88d5fa411150d0efd460c1f11fcbb87e8167634f1307dbf5194c30e4ac5"
+    },
+    {
+      "path": "leeds_title_pdf7.png",
+      "bytes": 220899,
+      "sha256": "cb66a8bc4ca18d8e7ae6c73cc24f380f3bfa50c95fba4e7edad86c15e0423482"
+    },
+    {
+      "path": "number-region-render.png",
+      "bytes": 282401,
+      "sha256": "a85e0ec270f6e7342aed17d66e8fdc2ec90f37dc4bcdc22ff019761638bb16ab"
+    }
+  ],
+  "N03_original1895_status": "0/blocked; later-edition evidence not original-edition verification"
+}
