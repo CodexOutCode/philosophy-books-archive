@@ -1,3 +1,7 @@
+# 《乌合之众》批注研究
+
+从[统一阅读路线](books/le-bon-1895/READING-ROUTE.md)进入原文与研究，再按需查[当前Todo](books/le-bon-1895/00-control/TODO.md)。正文优先，控制文件不替代阅读。
+
 # Philosophy book adaptation
 
 哲学与社会思想原典的分书阅读、证据批注与可视化研究。
@@ -24,3 +28,6 @@
 
 ## N08断言、重复与条件
 [分析回顾](books/le-bon-1895/03-comparisons/N08-ARGUMENT-REVIEW.md)｜[18句正文](books/le-bon-1895/02-annotations/sentence-samples/N08-repetition-reading.md)｜[20页读本](books/le-bon-1895/04-visuals/N08-repetition-reading.pdf)｜[编辑图](books/le-bon-1895/04-visuals/N08-argument-controls.svg)。85精选完整句非全书覆盖；影响效果不等证成，不是现实操纵指南。
+
+## N09威望定义与解释
+[15句正文](books/le-bon-1895/02-annotations/sentence-samples/N09-prestige-reading.md)｜[17页读本](books/le-bon-1895/04-visuals/N09-prestige-reading.pdf)｜[编辑图](books/le-bon-1895/04-visuals/N09-argument-controls.svg)。累计100精选句是数量，非全书100%完成率。

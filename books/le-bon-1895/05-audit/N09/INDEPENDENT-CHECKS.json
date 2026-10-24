@@ -1,0 +1,947 @@
+{
+  "scope": "Independent local-only review. No repository modification or external write. Remote 10 points excluded.",
+  "sentence_count": 15,
+  "counts_by_paragraph": {
+    "B2C3-P034": 1,
+    "B2C3-P035": 5,
+    "B2C3-P036": 5,
+    "B2C3-P037": 4
+  },
+  "seven_fields_per_sentence": true,
+  "sentence_checks": [
+    {
+      "id": "B2C3-P034-S01-0e9ab6deefda",
+      "sha256": true,
+      "id_hash_suffix": true,
+      "span": true,
+      "nonempty_seven_fields": true,
+      "md_original_once": true,
+      "md_fields_present": true,
+      "paragraph_exact_in_html": true
+    },
+    {
+      "id": "B2C3-P035-S01-94794fab41f1",
+      "sha256": true,
+      "id_hash_suffix": true,
+      "span": true,
+      "nonempty_seven_fields": true,
+      "md_original_once": true,
+      "md_fields_present": true,
+      "paragraph_exact_in_html": true
+    },
+    {
+      "id": "B2C3-P035-S02-a96baaf6a57a",
+      "sha256": true,
+      "id_hash_suffix": true,
+      "span": true,
+      "nonempty_seven_fields": true,
+      "md_original_once": true,
+      "md_fields_present": true,
+      "paragraph_exact_in_html": true
+    },
+    {
+      "id": "B2C3-P035-S03-78abd201c021",
+      "sha256": true,
+      "id_hash_suffix": true,
+      "span": true,
+      "nonempty_seven_fields": true,
+      "md_original_once": true,
+      "md_fields_present": true,
+      "paragraph_exact_in_html": true
+    },
+    {
+      "id": "B2C3-P035-S04-b0e1db18da67",
+      "sha256": true,
+      "id_hash_suffix": true,
+      "span": true,
+      "nonempty_seven_fields": true,
+      "md_original_once": true,
+      "md_fields_present": true,
+      "paragraph_exact_in_html": true
+    },
+    {
+      "id": "B2C3-P035-S05-cd0f0d4125d8",
+      "sha256": true,
+      "id_hash_suffix": true,
+      "span": true,
+      "nonempty_seven_fields": true,
+      "md_original_once": true,
+      "md_fields_present": true,
+      "paragraph_exact_in_html": true
+    },
+    {
+      "id": "B2C3-P036-S01-b3f2a0ddb1f3",
+      "sha256": true,
+      "id_hash_suffix": true,
+      "span": true,
+      "nonempty_seven_fields": true,
+      "md_original_once": true,
+      "md_fields_present": true,
+      "paragraph_exact_in_html": true
+    },
+    {
+      "id": "B2C3-P036-S02-dae685e364db",
+      "sha256": true,
+      "id_hash_suffix": true,
+      "span": true,
+      "nonempty_seven_fields": true,
+      "md_original_once": true,
+      "md_fields_present": true,
+      "paragraph_exact_in_html": true
+    },
+    {
+      "id": "B2C3-P036-S03-d18c441e042b",
+      "sha256": true,
+      "id_hash_suffix": true,
+      "span": true,
+      "nonempty_seven_fields": true,
+      "md_original_once": true,
+      "md_fields_present": true,
+      "paragraph_exact_in_html": true
+    },
+    {
+      "id": "B2C3-P036-S04-9eaa088e8dda",
+      "sha256": true,
+      "id_hash_suffix": true,
+      "span": true,
+      "nonempty_seven_fields": true,
+      "md_original_once": true,
+      "md_fields_present": true,
+      "paragraph_exact_in_html": true
+    },
+    {
+      "id": "B2C3-P036-S05-d4179faae810",
+      "sha256": true,
+      "id_hash_suffix": true,
+      "span": true,
+      "nonempty_seven_fields": true,
+      "md_original_once": true,
+      "md_fields_present": true,
+      "paragraph_exact_in_html": true
+    },
+    {
+      "id": "B2C3-P037-S01-2babe281adfb",
+      "sha256": true,
+      "id_hash_suffix": true,
+      "span": true,
+      "nonempty_seven_fields": true,
+      "md_original_once": true,
+      "md_fields_present": true,
+      "paragraph_exact_in_html": true
+    },
+    {
+      "id": "B2C3-P037-S02-e82386627555",
+      "sha256": true,
+      "id_hash_suffix": true,
+      "span": true,
+      "nonempty_seven_fields": true,
+      "md_original_once": true,
+      "md_fields_present": true,
+      "paragraph_exact_in_html": true
+    },
+    {
+      "id": "B2C3-P037-S03-76a09ab39f35",
+      "sha256": true,
+      "id_hash_suffix": true,
+      "span": true,
+      "nonempty_seven_fields": true,
+      "md_original_once": true,
+      "md_fields_present": true,
+      "paragraph_exact_in_html": true
+    },
+    {
+      "id": "B2C3-P037-S04-eab08c708ae2",
+      "sha256": true,
+      "id_hash_suffix": true,
+      "span": true,
+      "nonempty_seven_fields": true,
+      "md_original_once": true,
+      "md_fields_present": true,
+      "paragraph_exact_in_html": true
+    }
+  ],
+  "paragraph_checks": [
+    {
+      "anchor": "B2C3-P034",
+      "reassembly": true,
+      "ordered_ordinals": true,
+      "paragraph_sha256": true
+    },
+    {
+      "anchor": "B2C3-P035",
+      "reassembly": true,
+      "ordered_ordinals": true,
+      "paragraph_sha256": true
+    },
+    {
+      "anchor": "B2C3-P036",
+      "reassembly": true,
+      "ordered_ordinals": true,
+      "paragraph_sha256": true
+    },
+    {
+      "anchor": "B2C3-P037",
+      "reassembly": true,
+      "ordered_ordinals": true,
+      "paragraph_sha256": true
+    }
+  ],
+  "context_checks": [
+    {
+      "anchor": "B2C3-P034",
+      "exact_against_index": true,
+      "sha256": true,
+      "exact_against_primary_html": true,
+      "present_in_md": true
+    },
+    {
+      "anchor": "B2C3-P035",
+      "exact_against_index": true,
+      "sha256": true,
+      "exact_against_primary_html": true,
+      "present_in_md": true
+    },
+    {
+      "anchor": "B2C3-P036",
+      "exact_against_index": true,
+      "sha256": true,
+      "exact_against_primary_html": true,
+      "present_in_md": true
+    },
+    {
+      "anchor": "B2C3-P037",
+      "exact_against_index": true,
+      "sha256": true,
+      "exact_against_primary_html": true,
+      "present_in_md": true
+    },
+    {
+      "anchor": "B2C3-P038",
+      "exact_against_index": true,
+      "sha256": true,
+      "exact_against_primary_html": true,
+      "present_in_md": true
+    },
+    {
+      "anchor": "B2C3-P039",
+      "exact_against_index": true,
+      "sha256": true,
+      "exact_against_primary_html": true,
+      "present_in_md": true
+    },
+    {
+      "anchor": "B2C3-P049",
+      "exact_against_index": true,
+      "sha256": true,
+      "exact_against_primary_html": true,
+      "present_in_md": true
+    },
+    {
+      "anchor": "B2C3-P050",
+      "exact_against_index": true,
+      "sha256": true,
+      "exact_against_primary_html": true,
+      "present_in_md": true
+    },
+    {
+      "anchor": "B2C3-P051",
+      "exact_against_index": true,
+      "sha256": true,
+      "exact_against_primary_html": true,
+      "present_in_md": true
+    },
+    {
+      "anchor": "B2C3-P052",
+      "exact_against_index": true,
+      "sha256": true,
+      "exact_against_primary_html": true,
+      "present_in_md": true
+    },
+    {
+      "anchor": "B2C3-P053",
+      "exact_against_index": true,
+      "sha256": true,
+      "exact_against_primary_html": true,
+      "present_in_md": true
+    },
+    {
+      "anchor": "B2C3-P054",
+      "exact_against_index": true,
+      "sha256": true,
+      "exact_against_primary_html": true,
+      "present_in_md": true
+    },
+    {
+      "anchor": "B2C3-P055",
+      "exact_against_index": true,
+      "sha256": true,
+      "exact_against_primary_html": true,
+      "present_in_md": true
+    }
+  ],
+  "manuscript_sha256": {
+    "02-annotations/sentence-samples/N09-prestige-units.json": "2f51da6092115b8c4c013439ec8d6d43922e8077a0aa6605d0afcdd329cd593a",
+    "02-annotations/sentence-samples/N09-prestige-reading.md": "a5fb075eeabf1399e8b0a1d7d4f9231482159b4f19ca4d5f18c88d73fda4d7a0"
+  },
+  "aggregate": {
+    "sets": [
+      {
+        "stage": "R03",
+        "actual_count": 11,
+        "declared_count": 11,
+        "count_matches": true,
+        "sha256_matches": true
+      },
+      {
+        "stage": "N04",
+        "actual_count": 22,
+        "declared_count": 22,
+        "count_matches": true,
+        "sha256_matches": true
+      },
+      {
+        "stage": "N06",
+        "actual_count": 14,
+        "declared_count": 14,
+        "count_matches": true,
+        "sha256_matches": true
+      },
+      {
+        "stage": "N07",
+        "actual_count": 20,
+        "declared_count": 20,
+        "count_matches": true,
+        "sha256_matches": true
+      },
+      {
+        "stage": "N08",
+        "actual_count": 18,
+        "declared_count": 18,
+        "count_matches": true,
+        "sha256_matches": true
+      },
+      {
+        "stage": "N09",
+        "actual_count": 15,
+        "declared_count": 15,
+        "count_matches": true,
+        "sha256_matches": true
+      }
+    ],
+    "actual_total": 100,
+    "declared_total": 100,
+    "full_book_sentence_coverage": false,
+    "old_new_id_overlap": []
+  },
+  "preliminary_data_pass": true,
+  "visual_status": "passed 17/17 pages and N09 graph",
+  "reading_route_status": "passed after book README entry corrected",
+  "graph_checks": {
+    "nodes": 12,
+    "edges": 12,
+    "valid_endpoints": true,
+    "source_anchor_and_revisability_every_node_edge": true,
+    "not_causal_estimates": true,
+    "canvas_nodes_match": true,
+    "canvas_edges_match": true,
+    "main_nodes": 46,
+    "main_edges": 93,
+    "new_main_revisions": [
+      {
+        "id": "D-N09-PRESTIGE",
+        "valid_anchors_and_revision": true
+      },
+      {
+        "id": "E-N09-LB23",
+        "valid_anchors_and_revision": true
+      }
+    ],
+    "svg_rebuilt_from_dot_byte_equal": true,
+    "actual_png_visual_review": "pass; full graph inspected, readable nodes and edge labels; no clipping or overlaps",
+    "svg_direct_rasterization": "not used; optional ImageMagick path lacked rsvg-convert; Graphviz PNG inspected and regenerated SVG byte-equal to submitted SVG"
+  },
+  "pdf_checks": {
+    "page_count": 17,
+    "exact_originals_ignore_layout_whitespace": true,
+    "all_seven_fields_ignore_layout_whitespace": true,
+    "actual_visual_pages_reviewed": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+    ],
+    "visual_findings": "No clipped content, overlapping text, missing glyphs, broken accents, or incorrect page numbering. One sentence per page, plus cover and review. Complete context lives in MD/JSON, not all reproduced in PDF."
+  },
+  "reading_route_checks": {
+    "five_substantive_questions": true,
+    "readme_starts_with_route": true,
+    "links": [
+      {
+        "file": "READING-ROUTE.md",
+        "target": "04-visuals/annotated-reader-30.pdf",
+        "exists": true
+      },
+      {
+        "file": "READING-ROUTE.md",
+        "target": "02-annotations/sentence-samples/README.md",
+        "exists": true
+      },
+      {
+        "file": "READING-ROUTE.md",
+        "target": "02-annotations/sentence-samples/N06-hierarchy-reading.md",
+        "exists": true
+      },
+      {
+        "file": "READING-ROUTE.md",
+        "target": "02-annotations/sentence-samples/N07-observation-reading.md",
+        "exists": true
+      },
+      {
+        "file": "READING-ROUTE.md",
+        "target": "02-annotations/sentence-samples/N08-repetition-reading.md",
+        "exists": true
+      },
+      {
+        "file": "READING-ROUTE.md",
+        "target": "02-annotations/sentence-samples/N09-prestige-reading.md",
+        "exists": true
+      },
+      {
+        "file": "READING-ROUTE.md",
+        "target": "02-annotations/sentence-samples/N04-institution-reading.md",
+        "exists": true
+      },
+      {
+        "file": "READING-ROUTE.md",
+        "target": "02-annotations/sentence-samples/ALL-SAMPLES.json",
+        "exists": true
+      },
+      {
+        "file": "READING-ROUTE.md",
+        "target": "02-annotations/sentence-samples/ALL-SAMPLES.md",
+        "exists": true
+      },
+      {
+        "file": "READING-ROUTE.md",
+        "target": "01-sources/",
+        "exists": true
+      },
+      {
+        "file": "READING-ROUTE.md",
+        "target": "05-audit/",
+        "exists": true
+      },
+      {
+        "file": "READING-ROUTE.md",
+        "target": "00-control/TODO.md",
+        "exists": true
+      },
+      {
+        "file": "READING-ROUTE.md",
+        "target": "00-control/HANDOFF.md",
+        "exists": true
+      },
+      {
+        "file": "README.md",
+        "target": "READING-ROUTE.md",
+        "exists": true
+      },
+      {
+        "file": "README.md",
+        "target": "01-sources/CHAPTERS.md",
+        "exists": true
+      },
+      {
+        "file": "README.md",
+        "target": "02-annotations/annotations.json",
+        "exists": true
+      },
+      {
+        "file": "README.md",
+        "target": "00-control/TODO.md",
+        "exists": true
+      },
+      {
+        "file": "README.md",
+        "target": "02-annotations/02-beliefs-and-institutions.md",
+        "exists": true
+      },
+      {
+        "file": "README.md",
+        "target": "01-sources/MODERN-EVIDENCE.md",
+        "exists": true
+      },
+      {
+        "file": "README.md",
+        "target": "03-comparisons/METHODS-AND-CONTRIBUTIONS.md",
+        "exists": true
+      },
+      {
+        "file": "README.md",
+        "target": "04-visuals/annotated-reader-30.pdf",
+        "exists": true
+      },
+      {
+        "file": "README.md",
+        "target": "04-visuals/claim-workbench.canvas",
+        "exists": true
+      },
+      {
+        "file": "README.md",
+        "target": "02-annotations/sentence-samples/README.md",
+        "exists": true
+      },
+      {
+        "file": "README.md",
+        "target": "04-visuals/sentence-close-reading.pdf",
+        "exists": true
+      },
+      {
+        "file": "README.md",
+        "target": "00-control/N01-PLAN.md",
+        "exists": true
+      },
+      {
+        "file": "README.md",
+        "target": "01-sources/N01-WITNESS-EVIDENCE.md",
+        "exists": true
+      },
+      {
+        "file": "README.md",
+        "target": "03-comparisons/N01-WITNESS-DEPENDENCE.md",
+        "exists": true
+      },
+      {
+        "file": "README.md",
+        "target": "00-control/N02-PLAN.md",
+        "exists": true
+      },
+      {
+        "file": "README.md",
+        "target": "01-sources/N02-GROUP-EVIDENCE.md",
+        "exists": true
+      },
+      {
+        "file": "README.md",
+        "target": "03-comparisons/N02-GROUP-TASKS.md",
+        "exists": true
+      },
+      {
+        "file": "README.md",
+        "target": "00-control/N04-PLAN.md",
+        "exists": true
+      },
+      {
+        "file": "README.md",
+        "target": "03-comparisons/N04-INSTITUTION-DEFENCE.md",
+        "exists": true
+      },
+      {
+        "file": "README.md",
+        "target": "02-annotations/sentence-samples/ALL-SAMPLES.md",
+        "exists": true
+      },
+      {
+        "file": "00-control/TODO.md",
+        "target": "../READING-ROUTE.md",
+        "exists": true
+      },
+      {
+        "file": "00-control/HANDOFF.md",
+        "target": "../READING-ROUTE.md",
+        "exists": true
+      },
+      {
+        "file": "02-annotations/sentence-samples/ALL-SAMPLES.md",
+        "target": "README.md",
+        "exists": true
+      },
+      {
+        "file": "02-annotations/sentence-samples/ALL-SAMPLES.md",
+        "target": "N04-institution-reading.md",
+        "exists": true
+      },
+      {
+        "file": "02-annotations/sentence-samples/ALL-SAMPLES.md",
+        "target": "N04-institution-units.json",
+        "exists": true
+      },
+      {
+        "file": "02-annotations/sentence-samples/ALL-SAMPLES.md",
+        "target": "../../04-visuals/N04-institution-close-reading.pdf",
+        "exists": true
+      },
+      {
+        "file": "02-annotations/sentence-samples/ALL-SAMPLES.md",
+        "target": "ALL-SAMPLES.json",
+        "exists": true
+      },
+      {
+        "file": "02-annotations/sentence-samples/ALL-SAMPLES.md",
+        "target": "N06-hierarchy-reading.md",
+        "exists": true
+      },
+      {
+        "file": "02-annotations/sentence-samples/ALL-SAMPLES.md",
+        "target": "N06-hierarchy-units.json",
+        "exists": true
+      },
+      {
+        "file": "02-annotations/sentence-samples/ALL-SAMPLES.md",
+        "target": "../../04-visuals/N06-hierarchy-reading.pdf",
+        "exists": true
+      },
+      {
+        "file": "02-annotations/sentence-samples/ALL-SAMPLES.md",
+        "target": "N07-observation-reading.md",
+        "exists": true
+      },
+      {
+        "file": "02-annotations/sentence-samples/ALL-SAMPLES.md",
+        "target": "N07-observation-units.json",
+        "exists": true
+      },
+      {
+        "file": "02-annotations/sentence-samples/ALL-SAMPLES.md",
+        "target": "../../04-visuals/N07-observation-reading.pdf",
+        "exists": true
+      },
+      {
+        "file": "02-annotations/sentence-samples/ALL-SAMPLES.md",
+        "target": "N08-repetition-reading.md",
+        "exists": true
+      },
+      {
+        "file": "02-annotations/sentence-samples/ALL-SAMPLES.md",
+        "target": "N08-repetition-units.json",
+        "exists": true
+      },
+      {
+        "file": "02-annotations/sentence-samples/ALL-SAMPLES.md",
+        "target": "../../04-visuals/N08-repetition-reading.pdf",
+        "exists": true
+      },
+      {
+        "file": "02-annotations/sentence-samples/ALL-SAMPLES.md",
+        "target": "N09-prestige-reading.md",
+        "exists": true
+      },
+      {
+        "file": "02-annotations/sentence-samples/ALL-SAMPLES.md",
+        "target": "N09-prestige-units.json",
+        "exists": true
+      },
+      {
+        "file": "02-annotations/sentence-samples/ALL-SAMPLES.md",
+        "target": "../../04-visuals/N09-prestige-reading.pdf",
+        "exists": true
+      },
+      {
+        "file": "02-annotations/sentence-samples/ALL-SAMPLES.md",
+        "target": "../../READING-ROUTE.md",
+        "exists": true
+      }
+    ],
+    "all_local_links_exist": true,
+    "old_vs_new_findings_distinguished": true,
+    "n06_n09_and_n04_integrated_without_empirical_overclaim": true,
+    "remaining_tasks_preserved": [
+      "N03 partial/1895 glyph unresolved",
+      "N05 appendix delivered/source chain open/frozen expansion",
+      "X01 prior bounded task complete",
+      "X02 sentence precision complete/broad historical context not started",
+      "X03 reception history not started",
+      "X04 Chinese edition unavailable",
+      "X05 A111 unresolved",
+      "X06 external app import/export not validated"
+    ]
+  },
+  "historical_guard_checks": {
+    "count": 61,
+    "all_match": true,
+    "scope": "Independent local blob recomputation against supplied historical guard; remote baseline not independently fetched in this audit.",
+    "files": [
+      {
+        "path": "books/le-bon-1895/02-annotations/sentence-samples/N04-institution-reading.md",
+        "git_blob_matches_recorded_guard": true
+      },
+      {
+        "path": "books/le-bon-1895/02-annotations/sentence-samples/N04-institution-units.json",
+        "git_blob_matches_recorded_guard": true
+      },
+      {
+        "path": "books/le-bon-1895/02-annotations/sentence-samples/N06-hierarchy-reading.md",
+        "git_blob_matches_recorded_guard": true
+      },
+      {
+        "path": "books/le-bon-1895/02-annotations/sentence-samples/N06-hierarchy-units.json",
+        "git_blob_matches_recorded_guard": true
+      },
+      {
+        "path": "books/le-bon-1895/02-annotations/sentence-samples/N07-observation-reading.md",
+        "git_blob_matches_recorded_guard": true
+      },
+      {
+        "path": "books/le-bon-1895/02-annotations/sentence-samples/N07-observation-units.json",
+        "git_blob_matches_recorded_guard": true
+      },
+      {
+        "path": "books/le-bon-1895/02-annotations/sentence-samples/N08-repetition-reading.md",
+        "git_blob_matches_recorded_guard": true
+      },
+      {
+        "path": "books/le-bon-1895/02-annotations/sentence-samples/N08-repetition-units.json",
+        "git_blob_matches_recorded_guard": true
+      },
+      {
+        "path": "books/le-bon-1895/02-annotations/sentence-samples/README.md",
+        "git_blob_matches_recorded_guard": true
+      },
+      {
+        "path": "books/le-bon-1895/02-annotations/sentence-samples/sentence-units.json",
+        "git_blob_matches_recorded_guard": true
+      },
+      {
+        "path": "books/le-bon-1895/04-visuals/N04-institution-close-reading.pdf",
+        "git_blob_matches_recorded_guard": true
+      },
+      {
+        "path": "books/le-bon-1895/04-visuals/N06-hierarchy-reading.pdf",
+        "git_blob_matches_recorded_guard": true
+      },
+      {
+        "path": "books/le-bon-1895/04-visuals/N07-observation-reading.pdf",
+        "git_blob_matches_recorded_guard": true
+      },
+      {
+        "path": "books/le-bon-1895/04-visuals/N08-repetition-reading.pdf",
+        "git_blob_matches_recorded_guard": true
+      },
+      {
+        "path": "books/le-bon-1895/04-visuals/annotated-reader-30.pdf",
+        "git_blob_matches_recorded_guard": true
+      },
+      {
+        "path": "books/le-bon-1895/04-visuals/annotated-reader-first10.pdf",
+        "git_blob_matches_recorded_guard": true
+      },
+      {
+        "path": "books/le-bon-1895/04-visuals/sentence-close-reading.pdf",
+        "git_blob_matches_recorded_guard": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/CHECKS-01.json",
+        "git_blob_matches_recorded_guard": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/CHECKS-02.json",
+        "git_blob_matches_recorded_guard": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/CHECKS-INTEGRATION.json",
+        "git_blob_matches_recorded_guard": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/CHECKS-N01.json",
+        "git_blob_matches_recorded_guard": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N01-CHANGELOG.md",
+        "git_blob_matches_recorded_guard": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N02/CHANGELOG.md",
+        "git_blob_matches_recorded_guard": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N02/CHECKS.json",
+        "git_blob_matches_recorded_guard": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N02/HISTORICAL-HASH-GUARD.json",
+        "git_blob_matches_recorded_guard": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N02/INDEPENDENT-CHECKS.json",
+        "git_blob_matches_recorded_guard": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N02/REVIEW.md",
+        "git_blob_matches_recorded_guard": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N03/INTEGRATION.md",
+        "git_blob_matches_recorded_guard": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N03/LATER-EDITION-REVIEW.md",
+        "git_blob_matches_recorded_guard": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N03/PROGRESS-CORRECTION-REVIEW-ADDENDUM.md",
+        "git_blob_matches_recorded_guard": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N03/PROGRESS-CORRECTION-REVIEW.md",
+        "git_blob_matches_recorded_guard": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N04/CHANGELOG.md",
+        "git_blob_matches_recorded_guard": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N04/DELIVERY-AUTHORIZATION-CHECK.md",
+        "git_blob_matches_recorded_guard": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N04/GRAPH-CHECKS.json",
+        "git_blob_matches_recorded_guard": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N04/INDEPENDENT-CHECKS.json",
+        "git_blob_matches_recorded_guard": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N04/REVIEW.md",
+        "git_blob_matches_recorded_guard": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N04/SENTENCE-CHECKS.json",
+        "git_blob_matches_recorded_guard": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N05/APPENDIX-REVIEW.md",
+        "git_blob_matches_recorded_guard": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N06/HISTORICAL-GUARD.json",
+        "git_blob_matches_recorded_guard": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N06/INDEPENDENT-CHECKS.json",
+        "git_blob_matches_recorded_guard": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N06/INDEPENDENT-REVIEW.md",
+        "git_blob_matches_recorded_guard": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N06/INTEGRITY.json",
+        "git_blob_matches_recorded_guard": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N06/SENTENCE-INTEGRITY.json",
+        "git_blob_matches_recorded_guard": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N07/FINAL-SENTENCE-INTEGRITY.json",
+        "git_blob_matches_recorded_guard": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N07/HISTORICAL-GUARD.json",
+        "git_blob_matches_recorded_guard": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N07/INDEPENDENT-CHECKS.json",
+        "git_blob_matches_recorded_guard": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N07/INDEPENDENT-REVIEW.md",
+        "git_blob_matches_recorded_guard": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N07/INTEGRITY.json",
+        "git_blob_matches_recorded_guard": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N07/SENTENCE-INTEGRITY.json",
+        "git_blob_matches_recorded_guard": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N08/HISTORICAL-GUARD.json",
+        "git_blob_matches_recorded_guard": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N08/INDEPENDENT-CHECKS.json",
+        "git_blob_matches_recorded_guard": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N08/INDEPENDENT-REVIEW.md",
+        "git_blob_matches_recorded_guard": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N08/INTEGRITY.json",
+        "git_blob_matches_recorded_guard": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N08/SENTENCE-INTEGRITY.json",
+        "git_blob_matches_recorded_guard": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/REVIEW-01.md",
+        "git_blob_matches_recorded_guard": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/REVIEW-02.md",
+        "git_blob_matches_recorded_guard": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/REVIEW-INTEGRATION.md",
+        "git_blob_matches_recorded_guard": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/REVIEW-MODERN.md",
+        "git_blob_matches_recorded_guard": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/REVIEW-N01.md",
+        "git_blob_matches_recorded_guard": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/REVIEW-SENTENCES.md",
+        "git_blob_matches_recorded_guard": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/VISUAL-02.md",
+        "git_blob_matches_recorded_guard": true
+      }
+    ]
+  },
+  "frozen_files_sha256": {
+    "02-annotations/sentence-samples/N09-prestige-units.json": "2f51da6092115b8c4c013439ec8d6d43922e8077a0aa6605d0afcdd329cd593a",
+    "02-annotations/sentence-samples/N09-prestige-reading.md": "a5fb075eeabf1399e8b0a1d7d4f9231482159b4f19ca4d5f18c88d73fda4d7a0",
+    "02-annotations/sentence-samples/ALL-SAMPLES.json": "4f912c0d024359bede7be68185cb953bcd26848d072d50c0a0395ac3879d254d",
+    "02-annotations/sentence-samples/ALL-SAMPLES.md": "46b0cc67d80182a059b6a06d8e6c2ac6b95ebac3587383318611285ed51ccede",
+    "04-visuals/N09-prestige-reading.pdf": "7d1fdd855986d0b48b0ff15b40a2c66b158a1252d91591933767e13666da931e",
+    "04-visuals/N09-argument-controls.json": "80502e8758a69113010a0ccd3bbee76fa3499ec2368835ca599746c8dfc86508",
+    "04-visuals/N09-argument-controls.svg": "ab0f4211d6fc19cb4bc4fabbfce519213e7bc3a937a5ab61d7e53ef2a681268c",
+    "04-visuals/N09-argument-controls.dot": "5f9e6b1aba609c58b904ce171300519e8ed18771bbe0fec151e5796f92838d54",
+    "04-visuals/N09-argument-controls.canvas": "c4525e0e53b5fa7d1cef32d7bb70681300b1dac47d4ac9487da380ec5111bb6b",
+    "04-visuals/argument-network-complete.json": "08ce51bff015c4f26872e6479afb9e1a18c49570d9defbe9fcd8b185a246d479",
+    "READING-ROUTE.md": "e7bfee6e3e7698386de47712575a0633cf8f4bafb690502badffcafc824f8be9",
+    "README.md": "ff6c484f5ad027f37de9f6804dda2c5d4fa9716b9eea2d2478d6eb0aa5fcff36",
+    "00-control/TODO.md": "c1892a5e4300a3d311e811a60bea554156b646504ba71c4e576f93dd7674086a",
+    "00-control/HANDOFF.md": "aa005033256284099b063e627e569c38cc1e9ce52bbe40dcdd4a888537214d28",
+    "03-comparisons/N09-ARGUMENT-REVIEW.md": "f7aadf488048f0f5411e27478943695df0a755e0ad7cece8cb8a2249be9605cf"
+  },
+  "local_acceptance": "90/100 eligible under N09 plan; remote merge/main verification 10 pending and outside this audit",
+  "unresolved_blocking_findings": [],
+  "resolved_findings": [
+    "P037/P038 identity/title anchor corrected",
+    "principales no longer treated as proof of third category",
+    "Book README now prioritizes route over control documents"
+  ]
+}

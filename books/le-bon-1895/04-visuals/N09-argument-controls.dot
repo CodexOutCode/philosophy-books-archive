@@ -1,0 +1,26 @@
+digraph G { rankdir=TB; graph [label="N09 定义、预测与解释\n编辑关系非实证因果；未操作化不等全错",labelloc="t",fontname="Noto Sans CJK SC",fontsize=14,bgcolor="white",pad="0.3",nodesep="0.3",ranksep="0.6"]; node [shape=box,style="rounded,filled",fillcolor="#eef6f7",fontname="Noto Sans CJK SC",fontsize=11]; edge [fontname="Noto Sans CJK SC",fontsize=9,color="#64748b"];
+"N09-GAIN" [label="传播思想获得威望：新增解释层\nB2C3-P034"];
+"N09-MAIN" [label="主要力量与不可抗拒的张力\nB2C3-P035"];
+"N09-DIFF" [label="定义困难≠概念无效\nB2C3-P035"];
+"N09-EMOTION" [label="赞赏/恐惧可有、非必要\nB2C3-P035"];
+"N09-EXAMPLE" [label="死者/异文化例的受众边界\nB2C3-P035"];
+"N09-DEFINE" [label="定义为心智支配\nB2C3-P036"];
+"N09-CRITIC" [label="全部批判瘫痪：定义还是预测\nB2C3-P036"];
+"N09-ANALOGY" [label="催眠同类：类比未代机制\nB2C3-P036"];
+"N09-NECESSARY" [label="无它不能统治：必要非充分\nB2C3-P036"];
+"N09-TYPES" [label="主要两类，可以共存\nB2C3-P037"];
+"N09-ACQUIRED" [label="姓名/财富/名声：候选独立线索\nB2C3-P037"];
+"N09-PERSONAL" [label="共存/强化/可无：个人性仍待界定\nB2C3-P037"];
+"N09-GAIN" -> "N09-MAIN" [label="由传播转向一般支配"];
+"N09-MAIN" -> "N09-DIFF" [label="强主张仍需清晰对象"];
+"N09-DIFF" -> "N09-EMOTION" [label="排除简化为两种情感"];
+"N09-EMOTION" -> "N09-EXAMPLE" [label="示例未必成功排除情感"];
+"N09-DIFF" -> "N09-DEFINE" [label="后续给工作定义"];
+"N09-DEFINE" -> "N09-CRITIC" [label="效果回填定义有循环风险"];
+"N09-CRITIC" -> "N09-ANALOGY" [label="同类比拟非独立证明"];
+"N09-DEFINE" -> "N09-NECESSARY" [label="定义不能自动证必要性"];
+"N09-DEFINE" -> "N09-TYPES" [label="分类可增加分析价值"];
+"N09-TYPES" -> "N09-ACQUIRED" [label="社会标识可能独立测量"];
+"N09-TYPES" -> "N09-PERSONAL" [label="允许重叠与来源可分"];
+"N09-ACQUIRED" -> "N09-PERSONAL" [label="可能独立不等统计独立"];
+}

@@ -404,6 +404,15 @@
       "width": 400,
       "height": 230,
       "text": "N08 断言与重复条件\nB2C3-P021–P024连续18句\n深化LB-22，不把作者机制当现代定律；见N08模块"
+    },
+    {
+      "id": "D-N09-PRESTIGE",
+      "type": "text",
+      "x": 1350,
+      "y": 6000,
+      "width": 400,
+      "height": 230,
+      "text": "N09 威望定义/预测/类型\nB2C3-P034–P037连续15句\n深化LB-23，未操作化不等全错，见N09模块"
     }
   ],
   "edges": [
@@ -1221,6 +1230,12 @@
       "id": "E-N08-LB22",
       "fromNode": "D-N08-REPETITION",
       "toNode": "LB-22",
+      "label": "句级精度深化"
+    },
+    {
+      "id": "E-N09-LB23",
+      "fromNode": "D-N09-PRESTIGE",
+      "toNode": "LB-23",
       "label": "句级精度深化"
     }
   ]

@@ -1,0 +1,186 @@
+{
+  "nodes": [
+    {
+      "id": "N09-GAIN",
+      "type": "text",
+      "x": 0,
+      "y": 0,
+      "width": 380,
+      "height": 180,
+      "text": "传播思想获得威望：新增解释层\nB2C3-P034\n编辑关系，非实证因果"
+    },
+    {
+      "id": "N09-MAIN",
+      "type": "text",
+      "x": 430,
+      "y": 0,
+      "width": 380,
+      "height": 180,
+      "text": "主要力量与不可抗拒的张力\nB2C3-P035\n编辑关系，非实证因果"
+    },
+    {
+      "id": "N09-DIFF",
+      "type": "text",
+      "x": 860,
+      "y": 0,
+      "width": 380,
+      "height": 180,
+      "text": "定义困难≠概念无效\nB2C3-P035\n编辑关系，非实证因果"
+    },
+    {
+      "id": "N09-EMOTION",
+      "type": "text",
+      "x": 0,
+      "y": 230,
+      "width": 380,
+      "height": 180,
+      "text": "赞赏/恐惧可有、非必要\nB2C3-P035\n编辑关系，非实证因果"
+    },
+    {
+      "id": "N09-EXAMPLE",
+      "type": "text",
+      "x": 430,
+      "y": 230,
+      "width": 380,
+      "height": 180,
+      "text": "死者/异文化例的受众边界\nB2C3-P035\n编辑关系，非实证因果"
+    },
+    {
+      "id": "N09-DEFINE",
+      "type": "text",
+      "x": 860,
+      "y": 230,
+      "width": 380,
+      "height": 180,
+      "text": "定义为心智支配\nB2C3-P036\n编辑关系，非实证因果"
+    },
+    {
+      "id": "N09-CRITIC",
+      "type": "text",
+      "x": 0,
+      "y": 460,
+      "width": 380,
+      "height": 180,
+      "text": "全部批判瘫痪：定义还是预测\nB2C3-P036\n编辑关系，非实证因果"
+    },
+    {
+      "id": "N09-ANALOGY",
+      "type": "text",
+      "x": 430,
+      "y": 460,
+      "width": 380,
+      "height": 180,
+      "text": "催眠同类：类比未代机制\nB2C3-P036\n编辑关系，非实证因果"
+    },
+    {
+      "id": "N09-NECESSARY",
+      "type": "text",
+      "x": 860,
+      "y": 460,
+      "width": 380,
+      "height": 180,
+      "text": "无它不能统治：必要非充分\nB2C3-P036\n编辑关系，非实证因果"
+    },
+    {
+      "id": "N09-TYPES",
+      "type": "text",
+      "x": 0,
+      "y": 690,
+      "width": 380,
+      "height": 180,
+      "text": "主要两类，可以共存\nB2C3-P037\n编辑关系，非实证因果"
+    },
+    {
+      "id": "N09-ACQUIRED",
+      "type": "text",
+      "x": 430,
+      "y": 690,
+      "width": 380,
+      "height": 180,
+      "text": "姓名/财富/名声：候选独立线索\nB2C3-P037\n编辑关系，非实证因果"
+    },
+    {
+      "id": "N09-PERSONAL",
+      "type": "text",
+      "x": 860,
+      "y": 690,
+      "width": 380,
+      "height": 180,
+      "text": "共存/强化/可无：个人性仍待界定\nB2C3-P037\n编辑关系，非实证因果"
+    }
+  ],
+  "edges": [
+    {
+      "id": "N09-E01",
+      "fromNode": "N09-GAIN",
+      "toNode": "N09-MAIN",
+      "label": "N09-E01 / 由传播转向一般支配"
+    },
+    {
+      "id": "N09-E02",
+      "fromNode": "N09-MAIN",
+      "toNode": "N09-DIFF",
+      "label": "N09-E02 / 强主张仍需清晰对象"
+    },
+    {
+      "id": "N09-E03",
+      "fromNode": "N09-DIFF",
+      "toNode": "N09-EMOTION",
+      "label": "N09-E03 / 排除简化为两种情感"
+    },
+    {
+      "id": "N09-E04",
+      "fromNode": "N09-EMOTION",
+      "toNode": "N09-EXAMPLE",
+      "label": "N09-E04 / 示例未必成功排除情感"
+    },
+    {
+      "id": "N09-E05",
+      "fromNode": "N09-DIFF",
+      "toNode": "N09-DEFINE",
+      "label": "N09-E05 / 后续给工作定义"
+    },
+    {
+      "id": "N09-E06",
+      "fromNode": "N09-DEFINE",
+      "toNode": "N09-CRITIC",
+      "label": "N09-E06 / 效果回填定义有循环风险"
+    },
+    {
+      "id": "N09-E07",
+      "fromNode": "N09-CRITIC",
+      "toNode": "N09-ANALOGY",
+      "label": "N09-E07 / 同类比拟非独立证明"
+    },
+    {
+      "id": "N09-E08",
+      "fromNode": "N09-DEFINE",
+      "toNode": "N09-NECESSARY",
+      "label": "N09-E08 / 定义不能自动证必要性"
+    },
+    {
+      "id": "N09-E09",
+      "fromNode": "N09-DEFINE",
+      "toNode": "N09-TYPES",
+      "label": "N09-E09 / 分类可增加分析价值"
+    },
+    {
+      "id": "N09-E10",
+      "fromNode": "N09-TYPES",
+      "toNode": "N09-ACQUIRED",
+      "label": "N09-E10 / 社会标识可能独立测量"
+    },
+    {
+      "id": "N09-E11",
+      "fromNode": "N09-TYPES",
+      "toNode": "N09-PERSONAL",
+      "label": "N09-E11 / 允许重叠与来源可分"
+    },
+    {
+      "id": "N09-E12",
+      "fromNode": "N09-ACQUIRED",
+      "toNode": "N09-PERSONAL",
+      "label": "N09-E12 / 可能独立不等统计独立"
+    }
+  ]
+}
