@@ -632,6 +632,23 @@
       "status": "editorial_close_reading_not_new_empirical_evidence",
       "revision_trigger": "原文定义或独立证据可修订",
       "path": "02-annotations/sentence-samples/N09-prestige-reading.md"
+    },
+    {
+      "id": "D-N10-CLASSIFICATION",
+      "label": "N10 / 分类责任与范围 / 13连续句+原表",
+      "kind": "close_reading_dossier",
+      "anchors": [
+        "B3C1-P015",
+        "B3C1-P016",
+        "B3C1-P017",
+        "B3C1-P018",
+        "B3C1-P019",
+        "B3C1-P020"
+      ],
+      "source_id": "S01",
+      "status": "editorial_close_reading_not_new_empirical_evidence",
+      "revision_trigger": "原文/表或比较指标证据可修订",
+      "path": "02-annotations/sentence-samples/N10-classification-reading.md"
     }
   ],
   "edges": [
@@ -1325,6 +1342,23 @@
       "source_id": "S01",
       "status": "editorial_inference_not_empirical_causality",
       "revision_trigger": "若未实质深化或归属改变，修订关联"
+    },
+    {
+      "id": "E-N10-LB25",
+      "source": "D-N10-CLASSIFICATION",
+      "target": "LB-25",
+      "type": "deepens_sentence_precision",
+      "anchors": [
+        "B3C1-P015",
+        "B3C1-P016",
+        "B3C1-P017",
+        "B3C1-P018",
+        "B3C1-P019",
+        "B3C1-P020"
+      ],
+      "source_id": "S01",
+      "status": "editorial_inference_not_empirical_causality",
+      "revision_trigger": "若未深化或归属改变，修订关联"
     }
   ]
 }

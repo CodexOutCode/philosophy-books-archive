@@ -413,6 +413,15 @@
       "width": 400,
       "height": 230,
       "text": "N09 威望定义/预测/类型\nB2C3-P034–P037连续15句\n深化LB-23，未操作化不等全错，见N09模块"
+    },
+    {
+      "id": "D-N10-CLASSIFICATION",
+      "type": "text",
+      "x": 1800,
+      "y": 6000,
+      "width": 400,
+      "height": 230,
+      "text": "N10 分类/责任感/本书范围\nB3C1-P015–P020连续13句+原分类表\n深化LB-25，表行不计句数"
     }
   ],
   "edges": [
@@ -1237,6 +1246,12 @@
       "fromNode": "D-N09-PRESTIGE",
       "toNode": "LB-23",
       "label": "句级精度深化"
+    },
+    {
+      "id": "E-N10-LB25",
+      "fromNode": "D-N10-CLASSIFICATION",
+      "toNode": "LB-25",
+      "label": "句级精度深化与原表补充"
     }
   ]
 }
