@@ -566,6 +566,15 @@
       "width": 500,
       "height": 200,
       "text": "N26：无意识/遗传/共同品质14句\n301精选27组，关联LB08及N02旧分析\n02-annotations/sentence-samples/N26-unconscious-heredity-reading.md"
+    },
+    {
+      "id": "D-N27-FACTORS",
+      "type": "text",
+      "x": 0,
+      "y": 11950,
+      "width": 500,
+      "height": 200,
+      "text": "N27：远因/近因/race优先19句\n320精选28组，关联LB16旧分析\n02-annotations/sentence-samples/N27-remote-immediate-reading.md"
     }
   ],
   "edges": [
@@ -1492,6 +1501,12 @@
       "fromNode": "D-N26-UNCONSCIOUS",
       "toNode": "LB-08",
       "label": "历史机制/认识层次与比较边界"
+    },
+    {
+      "id": "E-N27-LB16",
+      "fromNode": "D-N27-FACTORS",
+      "toNode": "LB-16",
+      "label": "背景触发/排序与跨书证成边界"
     }
   ]
 }

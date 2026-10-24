@@ -1,0 +1,23 @@
+digraph G {graph [rankdir=TB,bgcolor="white"];node [shape=box,style="rounded,filled",fillcolor="#eaf4f4",fontname="Noto Sans CJK SC"];edge [fontname="Noto Sans CJK SC",fontsize=10];
+"N27-ORDERS" [label="背景与触发是框架，不独证穷尽\nB2C1-P004"];
+"N27-CAPACITY" [label="能够接受不等必然；不能更强\nB2C1-P005"];
+"N27-APPEARANCE" [label="显现突然不独证指定前史\nB2C1-P005"];
+"N27-NECESSITY" [label="长期准备必要不等单独充分\nB2C1-P006"];
+"N27-GENERAL" [label="一例不能独证一切重大事件\nB2C1-P007"];
+"N27-RANK" [label="两层框架不推出race首位\nB2C1-P004,B2C1-P008,B2C1-P010"];
+"N27-REFERENCE" [label="跨书证成指引不等本轮已核\nB2C1-P010,B2C1-P047"];
+"N27-FORMATION" [label="形成后条件与表现循环须区分\nB2C1-P010,B3C5-P065"];
+"N27-TEMPORARY" [label="当下不等短暂；相反才总暂时\nB2C1-P010"];
+"N27-COUNTRIES" [label="跨国差异不独证race因果\nB2C1-P011"];
+"N27-ORDERS" -> "N27-CAPACITY" [label="N27-E01"];
+"N27-CAPACITY" -> "N27-APPEARANCE" [label="N27-E02"];
+"N27-APPEARANCE" -> "N27-NECESSITY" [label="N27-E03"];
+"N27-NECESSITY" -> "N27-GENERAL" [label="N27-E04"];
+"N27-GENERAL" -> "N27-RANK" [label="N27-E05"];
+"N27-RANK" -> "N27-REFERENCE" [label="N27-E06"];
+"N27-REFERENCE" -> "N27-FORMATION" [label="N27-E07"];
+"N27-FORMATION" -> "N27-TEMPORARY" [label="N27-E08"];
+"N27-TEMPORARY" -> "N27-COUNTRIES" [label="N27-E09"];
+"N27-COUNTRIES" -> "N27-ORDERS" [label="N27-E10"];
+"N27-RANK" -> "N27-TEMPORARY" [label="N27-E11"];
+}

@@ -1,7 +1,7 @@
 {
   "scope": "Selected complete-sentence close readings, not full-book sentence coverage",
-  "dossier_count": 27,
-  "complete_sentence_count": 301,
+  "dossier_count": 28,
+  "complete_sentence_count": 320,
   "full_book_sentence_coverage": false,
   "sets": [
     {
@@ -188,6 +188,14 @@
       "dossiers": 1,
       "complete_sentences": 14,
       "sha256": "47605ed8211e23205f1d8c8f2448f26bd99de98fc97e6d2c9eb06268141a00e7"
+    },
+    {
+      "stage": "N27",
+      "path": "N27-remote-immediate-units.json",
+      "reader": "../../04-visuals/N27-remote-immediate-reading.pdf",
+      "dossiers": 1,
+      "complete_sentences": 19,
+      "sha256": "f0f0b9ceb02341558fe57b0b1dbdb229252f73121918611e79594f8e7c6b99f3"
     }
   ]
 }
