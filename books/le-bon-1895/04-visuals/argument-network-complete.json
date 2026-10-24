@@ -617,6 +617,21 @@
       "path": "02-annotations/sentence-samples/N08-repetition-reading.md",
       "status": "editorial_close_reading_not_new_empirical_evidence",
       "revision_trigger": "原文范围、独立复核及新比较证据可修订"
+    },
+    {
+      "id": "D-N09-PRESTIGE",
+      "label": "N09 / 威望定义和解释 / 15连续句",
+      "kind": "close_reading_dossier",
+      "anchors": [
+        "B2C3-P034",
+        "B2C3-P035",
+        "B2C3-P036",
+        "B2C3-P037"
+      ],
+      "source_id": "S01",
+      "status": "editorial_close_reading_not_new_empirical_evidence",
+      "revision_trigger": "原文定义或独立证据可修订",
+      "path": "02-annotations/sentence-samples/N09-prestige-reading.md"
     }
   ],
   "edges": [
@@ -1295,6 +1310,21 @@
       "source_id": "S01",
       "status": "editorial_inference_not_empirical_causality",
       "revision_trigger": "若本细读未实质深化LB-22或原文归属变更，修订关联"
+    },
+    {
+      "id": "E-N09-LB23",
+      "source": "D-N09-PRESTIGE",
+      "target": "LB-23",
+      "type": "deepens_sentence_precision",
+      "anchors": [
+        "B2C3-P034",
+        "B2C3-P035",
+        "B2C3-P036",
+        "B2C3-P037"
+      ],
+      "source_id": "S01",
+      "status": "editorial_inference_not_empirical_causality",
+      "revision_trigger": "若未实质深化或归属改变，修订关联"
     }
   ]
 }

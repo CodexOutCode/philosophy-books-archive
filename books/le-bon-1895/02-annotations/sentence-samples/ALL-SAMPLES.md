@@ -1,6 +1,6 @@
 # 连续句样例总索引
 
-合计8组85完整句，不是全书逐句覆盖率。原3组11句的JSON/正文/12页PDF保持历史原字节；N04另有2组22句与24页新册。新增2组没有跳过普选反对意见P025，完整相邻原段在新JSON/正文中保留，但不计22句精读数。
+合计9组100完整句（句数，不是100%全书覆盖），不是全书逐句覆盖率。原3组11句的JSON/正文/12页PDF保持历史原字节；N04另有2组22句与24页新册。新增2组没有跳过普选反对意见P025，完整相邻原段在新JSON/正文中保留，但不计22句精读数。
 
 - [原3组11句](README.md)：制度反馈、组织状态、匿名责任。
 - [N04新2组22句](N04-institution-reading.md)：陪审P016；普选P024–026。
@@ -16,3 +16,6 @@
 - [N07数据](N07-observation-units.json)与[22页句册](../../04-visuals/N07-observation-reading.pdf)。原故事未独立核实；新增句级精度，不重复计N01已知纠错发现。
 
 - [N08四段18句](N08-repetition-reading.md)：必要/充分、证成感、来源与不同结果；[结构数据](N08-repetition-units.json)及[20页句册](../../04-visuals/N08-repetition-reading.pdf)。分析原书机制，不是现实操纵指南。
+
+- [N09四段15句](N09-prestige-reading.md)：定义/预测/解释与两类威望；[数据](N09-prestige-units.json)、[17页句册](../../04-visuals/N09-prestige-reading.pdf)。
+- 以[统一阅读路线](../../READING-ROUTE.md)串联实质问题，不必先读控制文件。
