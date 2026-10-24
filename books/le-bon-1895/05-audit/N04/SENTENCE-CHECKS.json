@@ -1,0 +1,16 @@
+{
+  "new_dossiers": 2,
+  "new_complete_sentences": 22,
+  "prior_complete_sentences_preserved": 11,
+  "combined_count": 33,
+  "full_book_coverage": false,
+  "paragraph_counts": {
+    "B3C3-P016": 4,
+    "B3C4-P024": 2,
+    "B3C4-P025": 5,
+    "B3C4-P026": 11
+  },
+  "exact_quotes_hashes_spans_complete": true,
+  "seven_analysis_translation_fields_present": true,
+  "limits": "Coverage and integrity only; translation, inference, history and PDF appearance require independent review."
+}

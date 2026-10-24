@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "scope": "30 original-text annotations + ten modern-source cards; not a causal graph or systematic review",
+  "scope": "30 claim annotations + ten empirical sources + two N04 sentence dossiers; editorial relations, not a causal graph",
   "nodes": [
     {
       "id": "LB-01",
@@ -402,6 +402,9 @@
       "kind": "annotation",
       "label": "陪审团的组成“无关紧要”？保留制衡理由，重审统计推论",
       "anchors": [
+        "B3C1-P016",
+        "B3C1-P018",
+        "B3C1-P019",
         "B3C3-P003",
         "B3C3-P004",
         "B3C3-P005",
@@ -429,11 +432,13 @@
         "B3C4-P018",
         "B3C4-P021",
         "B3C4-P024",
+        "B3C4-P025",
         "B3C4-P026",
+        "B3C4-P027",
         "B3C4-P028",
         "B3C4-P029"
       ],
-      "verdict": "反对精英资格自动带来政治优越的提醒可取；选民全受操纵、毫无追责等绝对说法不充分。",
+      "verdict": "实用保留与群众批评不必形式矛盾；其中等级前提、全称与当下不可撼动及唯时间论仍需独立论证。",
       "path": "../02-annotations/annotations.json"
     },
     {
@@ -548,6 +553,26 @@
       "label": "共享/分散资料下的选择",
       "url": "https://doi.org/10.1037/0022-3514.48.6.1467",
       "path": "../01-sources/N02-GROUP-EVIDENCE.md"
+    },
+    {
+      "id": "D-N04-JURY",
+      "kind": "sentence-dossier",
+      "label": "陪审制度：连续4句",
+      "anchors": [
+        "B3C3-P016"
+      ],
+      "path": "../02-annotations/sentence-samples/N04-institution-units.json"
+    },
+    {
+      "id": "D-N04-SUFFRAGE",
+      "kind": "sentence-dossier",
+      "label": "普选保留：连续18句",
+      "anchors": [
+        "B3C4-P024",
+        "B3C4-P025",
+        "B3C4-P026"
+      ],
+      "path": "../02-annotations/sentence-samples/N04-institution-units.json"
     }
   ],
   "edges": [
@@ -1152,6 +1177,20 @@
       "type": "limited-method-reference",
       "direction": "forward",
       "note": "任务/基线方法参照，不直接验证心理群众或议会表现；详见N02源卡。"
+    },
+    {
+      "source": "D-N04-JURY",
+      "target": "LB-27",
+      "type": "continuous-close-reading",
+      "direction": "forward",
+      "note": "原句/规范与事实层次分开，非新增经验验证；原22句与邻文见N04。"
+    },
+    {
+      "source": "D-N04-SUFFRAGE",
+      "target": "LB-28",
+      "type": "continuous-close-reading",
+      "direction": "forward",
+      "note": "原句/规范与事实层次分开，非新增经验验证；原22句与邻文见N04。"
     }
   ]
 }

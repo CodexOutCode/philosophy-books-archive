@@ -1641,6 +1641,9 @@
     "id": "LB-27",
     "title": "陪审团的组成“无关紧要”？保留制衡理由，重审统计推论",
     "anchors": [
+      "B3C1-P016",
+      "B3C1-P018",
+      "B3C1-P019",
       "B3C3-P003",
       "B3C3-P004",
       "B3C3-P005",
@@ -1654,8 +1657,8 @@
     "quote_fr": "Gardons précieusement le jury.",
     "translation_zh": "让我们珍重地保留陪审团。（本项目自译。）",
     "argument_reconstruction": "作者声称陪审员从受教育精英变为小商人等，裁决统计仍相同，所以成员智力无关。他批评其易受情感、威望和少数领头者影响，却主张保留陪审团，因为它可制衡封闭的司法职业集团，并顾及法律未照顾的个案处境。",
-    "critical_annotation": "不能只取负面段落，得出勒庞想取消陪审制。他的比较提醒是：发现某制度有错，还需问替代者是否更糟。不过引用的回忆录并未在本章展示统计口径；不同历史时期的总体裁决相似，不等于同类案件、同份证据和同样程序下，组成变化没有作用。教育和职业也不能直接当作“智力”。说陪审团错误“总先是法官错误”，忽略起诉、交付审判与最终定罪可承担不同判断任务，不能据前序程序断言后续裁决毫无独立责任。",
-    "conditions_and_alternative": "把知识构成、案件构成、程序规则与裁决标准分开，并同时比较错误、偏见、纠正渠道和权力集中风险。保留“制度评价必须比较现实替代方案”的方法；不要把作者对温情裁决的赞许变为所有情感判断都正确，也不要用一则体谅陪审员被阳光刺眼的轶事证明辩护只须讨好。",
+    "critical_annotation": "批评陪审员不等于主张取消陪审制：作者比较的是制度替代与权力风险，不只判断能力。但裁决总体相似不证明成员组成无效；前序判断也不自动消除后续责任。P016的条件式个人偏好不是无罪率统计，“法官下无一次机会”及集团“从不动摇”仍是过强断言。作者把职业集团也归为群体，不能将此处简化成群体对个人。",
+    "conditions_and_alternative": "分开成员构成、案件、程序、错误与纠正渠道，并核替代制度。相对制衡理由可与认知批评相容，却不自动证明比较事实真实；情感上的宽容也不保证每种裁决正确。castes此处按书内定义指职业集团，非泛指所有阶级或印度种姓。",
     "verdict": "制衡与比较制度的理由有价值；组成完全无效和所有错案单向归责证据不足。",
     "confidence": "高（作者主张及推理问题）；所谓统计与各司法情节尚待原始材料复核。",
     "related_claims": [
@@ -1666,6 +1669,21 @@
       29
     ],
     "primary_context": [
+      {
+        "id": "B3C1-P016",
+        "text": "Les foules homogènes comprennent: 1o les sectes; 2o les castes; 3o les classes.",
+        "sha256": "68b7c86e2a25de12576f05c2cb8f58806892449572a3c55bc7514ab1906014c5"
+      },
+      {
+        "id": "B3C1-P018",
+        "text": "La caste représente le plus haut degré d'organisation dont la foule soit susceptible. Alors que la secte comprend des individus de professions, d'éducation, de milieux fort différents et rattachés seulement par la communauté des croyances, la caste ne comprend que des individus de même profession et par conséquent d'éducation et de milieux à peu près semblables. Telles sont la caste militaire et la caste sacerdotale, par exemple.",
+        "sha256": "3d71bdf33ed2fbb4167c3f9f1d499a102da3891518e1ad3d5ff1de5c8c38ec3a"
+      },
+      {
+        "id": "B3C1-P019",
+        "text": "La classe est formée par des individus d'origines diverses réunis, non par la communauté des croyances, comme le sont les membres d'une secte, ni par la communauté des occupations professionnelles, comme le sont les membres d'une caste, mais par certains intérêts, certaines habitudes de vie et d'éducation fort semblables. Telles sont, par exemple, la classe bourgeoise, la classe agricole, etc.",
+        "sha256": "b5f22703236fe6fb7fa8bdedafc6c4db20e109bc52df1eba8a47306a7ef9ad8e"
+      },
       {
         "id": "B3C3-P003",
         "text": "Ne pouvant étudier ici toutes les catégories de jurés, j'examinerai seulement la plus importante, celle des jurés de cours d'assises. Ces jurés constituent un excellent exemple de foule hétérogène non anonyme. Nous y retrouvons la suggestibilité, la prédominance des sentiments inconscients, la faible aptitude au raisonnement, l'influence des meneurs, etc. En les étudiant nous aurons l'occasion d'observer d'intéressants spécimens des erreurs que peuvent commettre les personnes non initiées à la psychologie des collectivités.",
@@ -1713,9 +1731,9 @@
       }
     ],
     "source": "S01",
-    "review_status": "独立内容复核通过；已随PR #1/#2合并并核main",
-    "empirical_scope": "本条完成原典与论证层面的候选批注。现代实证尚未在本条核读，不以当代术语代替作者概念，也不把逻辑质疑写成已完成的经验反证。",
-    "revision_trigger": "若原始统计匹配案件与程序，并预设有意义的裁决差异界限，可检验局部近似等效；不显著不等于组成精确无效，且总比例相近不能排除错判对象不同。",
+    "review_status": "N04独立内容/视觉审核通过，待正常合并并核main；旧阶段保持独立",
+    "empirical_scope": "N04逐句核P016四句及P015完整语境，保留指代、certaines与条件式；未重建历史错案率或案卷，不作现代法律事实。",
+    "revision_trigger": "需可比案件/程序与纠错数据来检验制度差异；法官实际无罪或纠正实例会限制零机会全称，但不独自证明陪审应废除。",
     "modern_sources": []
   },
   {
@@ -1731,16 +1749,18 @@
       "B3C4-P018",
       "B3C4-P021",
       "B3C4-P024",
+      "B3C4-P025",
       "B3C4-P026",
+      "B3C4-P027",
       "B3C4-P028",
       "B3C4-P029"
     ],
     "quote_fr": "Aussi ne tirerai-je de ce qui précède aucune conclusion contre le suffrage universel.",
     "translation_zh": "因此，我不会从前面的论述得出任何反对普选的结论。（本项目自译。）",
     "argument_reconstruction": "作者把选民描述为受威望、口号、许诺和选举委员会支配，甚至说从不追究当选者是否履诺。但他保留普选：一因群众主权已成强大信条，二因把投票限于有学识者不会改善一般公共问题上的判断，反会增加职业集团专制。",
-    "critical_annotation": "“专业知识不自动转化为所有公共问题上的洞察”是重要提醒，也不能把保留普选误说成基于平等权利的规范辩护。另一方面，混乱竞选集会只是部分信息场景，不等于所有选民在投票前都从不思考；成功的宣传策略也不能单独反推出人群全部心理。精英存在分歧不等于各种判断质量完全相等。“选民从不追究承诺”还须与议会章所说议员长期害怕选民、受地方要求约束相互核对。",
-    "conditions_and_alternative": "将集会表达、私下形成意见、候选人选择和任后追责分开，逐项查证；考察委员会的资源和组织作用，不把中介存在直接等同毫无自主性。对普选的评价还应区分决策质量、利益代表、权利与权力制衡，作者的认知论证并未穷尽这些标准。",
-    "verdict": "反对精英资格自动带来政治优越的提醒可取；选民全受操纵、毫无追责等绝对说法不充分。",
+    "critical_annotation": "P024保留普选并未撤回P025的精英等级前提；P026把理论反对让位给信条的现实力量，邻文再比较限制选举的后果。这是实用保留，不是完整平等权利辩护。两种立场可在不同评价维度上相容，却不证明其等级、危险预测及“仅时间改变”的经验前提。不能只摘支持句替作者善意改写。",
+    "conditions_and_alternative": "区分判断质量、权利、利益代表、权力制衡及可行替代。制度难以改变不自动使其正当；理论批评也不直接推出废除。1895的普选语境不等于今日不分性别的成年投票权，历史范围另见N04背景注。",
+    "verdict": "实用保留与群众批评不必形式矛盾；其中等级前提、全称与当下不可撼动及唯时间论仍需独立论证。",
     "confidence": "高（文本立场与内部张力）；本条未验证当代投票行为或给出党派建议。",
     "related_claims": [
       8,
@@ -1796,9 +1816,19 @@
         "sha256": "280a3a03bf81488c7f6ca12a0fbf43134fcbe68cdedc29a34f79ab2db21683e4"
       },
       {
+        "id": "B3C4-P025",
+        "text": "Sans doute, les inconvénients du suffrage universel sont trop visibles pour être méconnus. On ne saurait contester que les civilisations ont été l'œuvre d'une petite minorité d'esprits supérieurs constituant la pointe d'une [p. 168] pyramide, dont les étages, s'élargissant à mesure que décroît la valeur mentale, représentent les couches profondes d'une nation. Ce n'est pas assurément du suffrage d'éléments inférieurs, n'ayant pour eux que le nombre, que la grandeur d'une civilisation peut dépendre. Sans doute encore les suffrages des foules sont souvent bien dangereux. Ils nous ont déjà coûté plusieurs invasions; et, avec le triomphe du socialisme, qu'ils préparent, il est probable que les fantaisies de la souveraineté populaire nous coûteront beaucoup plus cher encore.",
+        "sha256": "13e346fe83579f535195c650f76b46b09ab40c3a2359016d745e503700eefe84"
+      },
+      {
         "id": "B3C4-P026",
         "text": "Mais ces objections théoriquement excellentes perdent pratiquement toute force, si l'on veut se souvenir de la puissance invincible des idées transformées en dogmes. Le dogme de la souveraineté des foules est, au point de vue philosophique, aussi peu défendable que les dogmes religieux du moyen âge, mais il en a aujourd'hui l'absolue puissance. Il est donc aussi inattaquable que le furent jadis nos idées religieuses. Supposez un libre-penseur moderne, transporté par un pouvoir magique en plein moyen âge. Croyez-vous qu'après avoir constaté la puissance souveraine des idées religieuses qui régnaient alors il eût tenté de les combattre? Tombé dans les mains d'un juge voulant le faire brûler sous l'imputation d'avoir conclu un pacte avec le diable, ou d'avoir été au sabbat, eût-il songé à contester l'existence du diable et du sabbat? On ne discute pas plus avec les croyances des foules qu'avec les cyclones. Le dogme du suffrage universel possède aujourd'hui le pouvoir qu'eurent jadis les dogmes chrétiens. Orateurs et écrivains en parlent avec un respect et des adulations que n'a pas connus Louis XIV. Il faut donc se conduire [p. 169] à son égard comme à l'égard de tous les dogmes religieux. Le temps seul agit sur eux.",
         "sha256": "65382fa00bca66616b470fced49660e72ef4bb63da882b0b0aa0580c499623b3"
+      },
+      {
+        "id": "B3C4-P027",
+        "text": "Il serait d'ailleurs d'autant plus inutile d'essayer d'ébranler ce dogme qu'il a des raisons apparentes pour lui: «Dans les temps d'égalité, dit justement Tocqueville, les hommes n'ont aucune foi les uns dans les autres, à cause de leur similitude; mais cette même similitude leur donne une confiance presque illimitée dans le jugement du public; car il ne leur paraît pas vraisemblable, qu'ayant tous des lumières pareilles, la vérité ne se rencontre pas du côté du plus grand nombre.»",
+        "sha256": "d5ed5ab1ee9681e21a8f069c0d2efe9958d9132c0231e31a05f318c584d71d9c"
       },
       {
         "id": "B3C4-P028",
@@ -1812,9 +1842,9 @@
       }
     ],
     "source": "S01",
-    "review_status": "独立内容复核通过；已随PR #1/#2合并并核main",
-    "empirical_scope": "本条完成原典与论证层面的候选批注。现代实证尚未在本条核读，不以当代术语代替作者概念，也不把逻辑质疑写成已完成的经验反证。",
-    "revision_trigger": "若系统记录显示同一批选民长期不回应履诺与表现，可支持局部追责薄弱说；能追踪的反向投票或自主判断，将限制“从不”与“全受支配”。",
+    "review_status": "N04独立内容/视觉审核通过，待正常合并并核main；旧阶段保持独立",
+    "empirical_scope": "N04连续精读P024–026的18完整句，P027–029完整邻文保留；宗教审判问句是作者假设类比，不冒作已核史例。未新增现代选举实证或党派建议。",
+    "revision_trigger": "若能区分现实可行性、替代制度后果与权利理由，可检验其实用比较；信条可经讨论或制度改革变化的证据会限制唯时间论，不自动裁定普选去留。",
     "modern_sources": []
   },
   {
