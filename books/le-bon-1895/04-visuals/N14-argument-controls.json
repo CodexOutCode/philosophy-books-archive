@@ -1,0 +1,243 @@
+{
+  "title": "N14 推理命名、加工与影响",
+  "not_causal_estimates": true,
+  "nodes": [
+    {
+      "id": "N14-RESERVE",
+      "label": "不能绝对否认：保留两类可能",
+      "kind": "qualification",
+      "anchors": [
+        "B1C3-P016"
+      ],
+      "source_id": "S01",
+      "status": "editorial_argument_analysis_not_group_diagnosis",
+      "revision_trigger": "明确定义/量词/独立能力证据后可修订，未核故事不作民族心理事实"
+    },
+    {
+      "id": "N14-NAME",
+      "label": "逻辑标准收窄推理名称",
+      "kind": "definition",
+      "anchors": [
+        "B1C3-P016"
+      ],
+      "source_id": "S01",
+      "status": "editorial_argument_analysis_not_group_diagnosis",
+      "revision_trigger": "明确定义/量词/独立能力证据后可修订，未核故事不作民族心理事实"
+    },
+    {
+      "id": "N14-ASSOC",
+      "label": "共同联想基础不定有效性",
+      "kind": "distinction",
+      "anchors": [
+        "B1C3-P017"
+      ],
+      "source_id": "S01",
+      "status": "editorial_argument_analysis_not_group_diagnosis",
+      "revision_trigger": "明确定义/量词/独立能力证据后可修订，未核故事不作民族心理事实"
+    },
+    {
+      "id": "N14-EXAMPLES",
+      "label": "故事的形式错误≠人群能力证据",
+      "kind": "evidence_gap",
+      "anchors": [
+        "B1C3-P017"
+      ],
+      "source_id": "S01",
+      "status": "editorial_argument_analysis_not_group_diagnosis",
+      "revision_trigger": "明确定义/量词/独立能力证据后可修订，未核故事不作民族心理事实"
+    },
+    {
+      "id": "N14-GENERAL",
+      "label": "个案泛化与总体特征的桥",
+      "kind": "scope",
+      "anchors": [
+        "B1C3-P018"
+      ],
+      "source_id": "S01",
+      "status": "editorial_argument_analysis_not_group_diagnosis",
+      "revision_trigger": "明确定义/量词/独立能力证据后可修订，未核故事不作民族心理事实"
+    },
+    {
+      "id": "N14-ONLY",
+      "label": "总采用/唯一有效是两强主张",
+      "kind": "quantifier",
+      "anchors": [
+        "B1C3-P018"
+      ],
+      "source_id": "S01",
+      "status": "editorial_argument_analysis_not_group_diagnosis",
+      "revision_trigger": "明确定义/量词/独立能力证据后可修订，未核故事不作民族心理事实"
+    },
+    {
+      "id": "N14-ABILITY",
+      "label": "完全不理解不能靠命名证明",
+      "kind": "ability_claim",
+      "anchors": [
+        "B1C3-P018"
+      ],
+      "source_id": "S01",
+      "status": "editorial_argument_analysis_not_group_diagnosis",
+      "revision_trigger": "明确定义/量词/独立能力证据后可修订，未核故事不作民族心理事实"
+    },
+    {
+      "id": "N14-CONTEXT",
+      "label": "现场影响与书面论据评价",
+      "kind": "context",
+      "anchors": [
+        "B1C3-P018"
+      ],
+      "source_id": "S01",
+      "status": "editorial_argument_analysis_not_group_diagnosis",
+      "revision_trigger": "明确定义/量词/独立能力证据后可修订，未核故事不作民族心理事实"
+    },
+    {
+      "id": "N14-IMAGE",
+      "label": "唤起图像能力需独立识别",
+      "kind": "mechanism_claim",
+      "anchors": [
+        "B1C3-P018"
+      ],
+      "source_id": "S01",
+      "status": "editorial_argument_analysis_not_group_diagnosis",
+      "revision_trigger": "明确定义/量词/独立能力证据后可修订，未核故事不作民族心理事实"
+    },
+    {
+      "id": "N14-GOAL",
+      "label": "若成功则达目的，不等真/善",
+      "kind": "outcome_boundary",
+      "anchors": [
+        "B1C3-P018"
+      ],
+      "source_id": "S01",
+      "status": "editorial_argument_analysis_not_group_diagnosis",
+      "revision_trigger": "明确定义/量词/独立能力证据后可修订，未核故事不作民族心理事实"
+    }
+  ],
+  "edges": [
+    {
+      "id": "N14-E01",
+      "source": "N14-RESERVE",
+      "target": "N14-NAME",
+      "relation": "命名区分是可能一致解释",
+      "anchors": [
+        "B1C3-P016"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "按原句与证据层级修订，编辑箭头非实证因果"
+    },
+    {
+      "id": "N14-E02",
+      "source": "N14-NAME",
+      "target": "N14-ASSOC",
+      "relation": "共同加工仍可有规范差异",
+      "anchors": [
+        "B1C3-P016",
+        "B1C3-P017"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "按原句与证据层级修订，编辑箭头非实证因果"
+    },
+    {
+      "id": "N14-E03",
+      "source": "N14-ASSOC",
+      "target": "N14-EXAMPLES",
+      "relation": "例子说明需分相关属性",
+      "anchors": [
+        "B1C3-P017"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "按原句与证据层级修订，编辑箭头非实证因果"
+    },
+    {
+      "id": "N14-E04",
+      "source": "N14-EXAMPLES",
+      "target": "N14-GENERAL",
+      "relation": "由例到全类另需代表性",
+      "anchors": [
+        "B1C3-P017",
+        "B1C3-P018"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "按原句与证据层级修订，编辑箭头非实证因果"
+    },
+    {
+      "id": "N14-E05",
+      "source": "N14-GENERAL",
+      "target": "N14-ONLY",
+      "relation": "特征总结加强为排除性",
+      "anchors": [
+        "B1C3-P018"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "按原句与证据层级修订，编辑箭头非实证因果"
+    },
+    {
+      "id": "N14-E06",
+      "source": "N14-ONLY",
+      "target": "N14-ABILITY",
+      "relation": "策略选择不证明能力上限",
+      "anchors": [
+        "B1C3-P018"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "按原句与证据层级修订，编辑箭头非实证因果"
+    },
+    {
+      "id": "N14-E07",
+      "source": "N14-ABILITY",
+      "target": "N14-NAME",
+      "relation": "名称规则不能自证经验断言",
+      "anchors": [
+        "B1C3-P018",
+        "B1C3-P016"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "按原句与证据层级修订，编辑箭头非实证因果"
+    },
+    {
+      "id": "N14-E08",
+      "source": "N14-ABILITY",
+      "target": "N14-CONTEXT",
+      "relation": "影响大小与逻辑评价不同层",
+      "anchors": [
+        "B1C3-P018"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "按原句与证据层级修订，编辑箭头非实证因果"
+    },
+    {
+      "id": "N14-E09",
+      "source": "N14-CONTEXT",
+      "target": "N14-IMAGE",
+      "relation": "现场描述引入图像解释",
+      "anchors": [
+        "B1C3-P018"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "按原句与证据层级修订，编辑箭头非实证因果"
+    },
+    {
+      "id": "N14-E10",
+      "source": "N14-IMAGE",
+      "target": "N14-GOAL",
+      "relation": "条件成功不识别唯一机制",
+      "anchors": [
+        "B1C3-P018"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "按原句与证据层级修订，编辑箭头非实证因果"
+    },
+    {
+      "id": "N14-E11",
+      "source": "N14-GOAL",
+      "target": "N14-RESERVE",
+      "relation": "效果尺度不替真值或能力尺度",
+      "anchors": [
+        "B1C3-P018",
+        "B1C3-P016"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "按原句与证据层级修订，编辑箭头非实证因果"
+    }
+  ]
+}

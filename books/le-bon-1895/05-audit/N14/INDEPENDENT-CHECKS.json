@@ -1,0 +1,1529 @@
+{
+  "scope": "Independent local N14 audit against the supplied source and supplied baseline; not a remote main verification, not external peer review, not empirical validation.",
+  "source_sha256": "46a176c2bb9bd69e058bc793fa83041d0a88dbd510854d78b5816ff07a7a4442",
+  "independent_html_paragraphs": 533,
+  "baseline": {
+    "entries": 260,
+    "unchanged": 250,
+    "changed": [
+      "README.md",
+      "books/le-bon-1895/00-control/ACCEPTANCE-LOG.md",
+      "books/le-bon-1895/00-control/HANDOFF.md",
+      "books/le-bon-1895/00-control/TODO.md",
+      "books/le-bon-1895/02-annotations/sentence-samples/ALL-SAMPLES.json",
+      "books/le-bon-1895/02-annotations/sentence-samples/ALL-SAMPLES.md",
+      "books/le-bon-1895/04-visuals/argument-network-complete.json",
+      "books/le-bon-1895/04-visuals/claim-workbench.canvas",
+      "books/le-bon-1895/READING-ROUTE.md",
+      "books/le-bon-1895/tools/validate.py"
+    ],
+    "missing": [],
+    "preexisting_audit_files": 83,
+    "provenance": "Supplied BASE-MAIN-260.json; not independently fetched."
+  },
+  "counts": {
+    "old_selected_sentences": 159,
+    "new_selected_sentences": 10,
+    "total_selected_sentences": 169,
+    "excluded_excerpt_units": 3,
+    "dossiers": 14,
+    "set_counts": {
+      "R03": 11,
+      "N04": 22,
+      "N06": 14,
+      "N07": 20,
+      "N08": 18,
+      "N09": 15,
+      "N10": 13,
+      "N11": 15,
+      "N12": 16,
+      "N13": 15,
+      "N14": 10
+    }
+  },
+  "visual_review": {
+    "pdf_pages_all_directly_rendered_and_visually_reviewed": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "pdf_sha256": "8132056581423731e88ee1e94146cfd7be3a3fe5287e62b7c6ba3a07db47021a",
+    "pdf_renderer": "pdftoppm -scale-to 1600 -png",
+    "pdf_findings": "All 12 pages readable; no observed overlap, cut-off, missing glyphs, accidental blank pages or footer intrusion. Large whitespace is intentional one-sentence-per-page design.",
+    "svg_sha256": "2fb260f6423791f2b8aaca6eaf417d095b3128b380800536bb6bba6c94b8198f",
+    "svg_renderer": "PyMuPDF opened the existing SVG and rendered at matrix 2x2",
+    "svg_direct_visual_review": true,
+    "svg_findings": "All 10 node labels and anchors and all 11 edge IDs readable. Semantic edge relations are indexed in JSON/Canvas, not expanded in this compact SVG. No third-party Canvas app import test."
+  },
+  "check_count": 360,
+  "passed": 360,
+  "failed": [],
+  "checks": [
+    {
+      "check": "original_html_sha256",
+      "pass": true,
+      "detail": "46a176c2bb9bd69e058bc793fa83041d0a88dbd510854d78b5816ff07a7a4442"
+    },
+    {
+      "check": "context_exact_range",
+      "pass": true
+    },
+    {
+      "check": "html_context_B1C3-P015",
+      "pass": true
+    },
+    {
+      "check": "context_hash_B1C3-P015",
+      "pass": true
+    },
+    {
+      "check": "secondary_paragraphs_match_B1C3-P015",
+      "pass": true
+    },
+    {
+      "check": "html_context_B1C3-P016",
+      "pass": true
+    },
+    {
+      "check": "context_hash_B1C3-P016",
+      "pass": true
+    },
+    {
+      "check": "secondary_paragraphs_match_B1C3-P016",
+      "pass": true
+    },
+    {
+      "check": "html_context_B1C3-P017",
+      "pass": true
+    },
+    {
+      "check": "context_hash_B1C3-P017",
+      "pass": true
+    },
+    {
+      "check": "secondary_paragraphs_match_B1C3-P017",
+      "pass": true
+    },
+    {
+      "check": "html_context_B1C3-P018",
+      "pass": true
+    },
+    {
+      "check": "context_hash_B1C3-P018",
+      "pass": true
+    },
+    {
+      "check": "secondary_paragraphs_match_B1C3-P018",
+      "pass": true
+    },
+    {
+      "check": "html_context_B1C3-P019",
+      "pass": true
+    },
+    {
+      "check": "context_hash_B1C3-P019",
+      "pass": true
+    },
+    {
+      "check": "secondary_paragraphs_match_B1C3-P019",
+      "pass": true
+    },
+    {
+      "check": "new_sentence_count",
+      "pass": true
+    },
+    {
+      "check": "dossier_anchor_range",
+      "pass": true
+    },
+    {
+      "check": "paragraph_sentence_distribution",
+      "pass": true
+    },
+    {
+      "check": "pdf_page_count",
+      "pass": true
+    },
+    {
+      "check": "complete_paragraph_reconstruction_B1C3-P016",
+      "pass": true
+    },
+    {
+      "check": "independent_sentence_boundaries_B1C3-P016",
+      "pass": true
+    },
+    {
+      "check": "complete_paragraph_in_md_B1C3-P016",
+      "pass": true
+    },
+    {
+      "check": "complete_paragraph_reconstruction_B1C3-P017",
+      "pass": true
+    },
+    {
+      "check": "independent_sentence_boundaries_B1C3-P017",
+      "pass": true
+    },
+    {
+      "check": "complete_paragraph_in_md_B1C3-P017",
+      "pass": true
+    },
+    {
+      "check": "complete_paragraph_reconstruction_B1C3-P018",
+      "pass": true
+    },
+    {
+      "check": "independent_sentence_boundaries_B1C3-P018",
+      "pass": true
+    },
+    {
+      "check": "complete_paragraph_in_md_B1C3-P018",
+      "pass": true
+    },
+    {
+      "check": "span_B1C3-P016-S01-5cfa4286e88f",
+      "pass": true
+    },
+    {
+      "check": "hash_identity_B1C3-P016-S01-5cfa4286e88f",
+      "pass": true
+    },
+    {
+      "check": "seven_nonempty_fields_B1C3-P016-S01-5cfa4286e88f",
+      "pass": true
+    },
+    {
+      "check": "correct_pdf_page_B1C3-P016-S01-5cfa4286e88f",
+      "pass": true
+    },
+    {
+      "check": "md_field_B1C3-P016-S01-5cfa4286e88f_exact_text_fr",
+      "pass": true
+    },
+    {
+      "check": "pdf_field_B1C3-P016-S01-5cfa4286e88f_exact_text_fr",
+      "pass": true
+    },
+    {
+      "check": "md_field_B1C3-P016-S01-5cfa4286e88f_translation_zh",
+      "pass": true
+    },
+    {
+      "check": "pdf_field_B1C3-P016-S01-5cfa4286e88f_translation_zh",
+      "pass": true
+    },
+    {
+      "check": "md_field_B1C3-P016-S01-5cfa4286e88f_referents_zh",
+      "pass": true
+    },
+    {
+      "check": "pdf_field_B1C3-P016-S01-5cfa4286e88f_referents_zh",
+      "pass": true
+    },
+    {
+      "check": "md_field_B1C3-P016-S01-5cfa4286e88f_quantifiers_connectives_zh",
+      "pass": true
+    },
+    {
+      "check": "pdf_field_B1C3-P016-S01-5cfa4286e88f_quantifiers_connectives_zh",
+      "pass": true
+    },
+    {
+      "check": "md_field_B1C3-P016-S01-5cfa4286e88f_inference_and_hidden_bridge_zh",
+      "pass": true
+    },
+    {
+      "check": "pdf_field_B1C3-P016-S01-5cfa4286e88f_inference_and_hidden_bridge_zh",
+      "pass": true
+    },
+    {
+      "check": "md_field_B1C3-P016-S01-5cfa4286e88f_descriptive_to_normative_zh",
+      "pass": true
+    },
+    {
+      "check": "pdf_field_B1C3-P016-S01-5cfa4286e88f_descriptive_to_normative_zh",
+      "pass": true
+    },
+    {
+      "check": "md_field_B1C3-P016-S01-5cfa4286e88f_context_and_counterevidence_zh",
+      "pass": true
+    },
+    {
+      "check": "pdf_field_B1C3-P016-S01-5cfa4286e88f_context_and_counterevidence_zh",
+      "pass": true
+    },
+    {
+      "check": "md_field_B1C3-P016-S01-5cfa4286e88f_modern_testability_zh",
+      "pass": true
+    },
+    {
+      "check": "pdf_field_B1C3-P016-S01-5cfa4286e88f_modern_testability_zh",
+      "pass": true
+    },
+    {
+      "check": "span_B1C3-P016-S02-196d76a1a16f",
+      "pass": true
+    },
+    {
+      "check": "hash_identity_B1C3-P016-S02-196d76a1a16f",
+      "pass": true
+    },
+    {
+      "check": "seven_nonempty_fields_B1C3-P016-S02-196d76a1a16f",
+      "pass": true
+    },
+    {
+      "check": "correct_pdf_page_B1C3-P016-S02-196d76a1a16f",
+      "pass": true
+    },
+    {
+      "check": "md_field_B1C3-P016-S02-196d76a1a16f_exact_text_fr",
+      "pass": true
+    },
+    {
+      "check": "pdf_field_B1C3-P016-S02-196d76a1a16f_exact_text_fr",
+      "pass": true
+    },
+    {
+      "check": "md_field_B1C3-P016-S02-196d76a1a16f_translation_zh",
+      "pass": true
+    },
+    {
+      "check": "pdf_field_B1C3-P016-S02-196d76a1a16f_translation_zh",
+      "pass": true
+    },
+    {
+      "check": "md_field_B1C3-P016-S02-196d76a1a16f_referents_zh",
+      "pass": true
+    },
+    {
+      "check": "pdf_field_B1C3-P016-S02-196d76a1a16f_referents_zh",
+      "pass": true
+    },
+    {
+      "check": "md_field_B1C3-P016-S02-196d76a1a16f_quantifiers_connectives_zh",
+      "pass": true
+    },
+    {
+      "check": "pdf_field_B1C3-P016-S02-196d76a1a16f_quantifiers_connectives_zh",
+      "pass": true
+    },
+    {
+      "check": "md_field_B1C3-P016-S02-196d76a1a16f_inference_and_hidden_bridge_zh",
+      "pass": true
+    },
+    {
+      "check": "pdf_field_B1C3-P016-S02-196d76a1a16f_inference_and_hidden_bridge_zh",
+      "pass": true
+    },
+    {
+      "check": "md_field_B1C3-P016-S02-196d76a1a16f_descriptive_to_normative_zh",
+      "pass": true
+    },
+    {
+      "check": "pdf_field_B1C3-P016-S02-196d76a1a16f_descriptive_to_normative_zh",
+      "pass": true
+    },
+    {
+      "check": "md_field_B1C3-P016-S02-196d76a1a16f_context_and_counterevidence_zh",
+      "pass": true
+    },
+    {
+      "check": "pdf_field_B1C3-P016-S02-196d76a1a16f_context_and_counterevidence_zh",
+      "pass": true
+    },
+    {
+      "check": "md_field_B1C3-P016-S02-196d76a1a16f_modern_testability_zh",
+      "pass": true
+    },
+    {
+      "check": "pdf_field_B1C3-P016-S02-196d76a1a16f_modern_testability_zh",
+      "pass": true
+    },
+    {
+      "check": "span_B1C3-P017-S01-0dc946e5629f",
+      "pass": true
+    },
+    {
+      "check": "hash_identity_B1C3-P017-S01-0dc946e5629f",
+      "pass": true
+    },
+    {
+      "check": "seven_nonempty_fields_B1C3-P017-S01-0dc946e5629f",
+      "pass": true
+    },
+    {
+      "check": "correct_pdf_page_B1C3-P017-S01-0dc946e5629f",
+      "pass": true
+    },
+    {
+      "check": "md_field_B1C3-P017-S01-0dc946e5629f_exact_text_fr",
+      "pass": true
+    },
+    {
+      "check": "pdf_field_B1C3-P017-S01-0dc946e5629f_exact_text_fr",
+      "pass": true
+    },
+    {
+      "check": "md_field_B1C3-P017-S01-0dc946e5629f_translation_zh",
+      "pass": true
+    },
+    {
+      "check": "pdf_field_B1C3-P017-S01-0dc946e5629f_translation_zh",
+      "pass": true
+    },
+    {
+      "check": "md_field_B1C3-P017-S01-0dc946e5629f_referents_zh",
+      "pass": true
+    },
+    {
+      "check": "pdf_field_B1C3-P017-S01-0dc946e5629f_referents_zh",
+      "pass": true
+    },
+    {
+      "check": "md_field_B1C3-P017-S01-0dc946e5629f_quantifiers_connectives_zh",
+      "pass": true
+    },
+    {
+      "check": "pdf_field_B1C3-P017-S01-0dc946e5629f_quantifiers_connectives_zh",
+      "pass": true
+    },
+    {
+      "check": "md_field_B1C3-P017-S01-0dc946e5629f_inference_and_hidden_bridge_zh",
+      "pass": true
+    },
+    {
+      "check": "pdf_field_B1C3-P017-S01-0dc946e5629f_inference_and_hidden_bridge_zh",
+      "pass": true
+    },
+    {
+      "check": "md_field_B1C3-P017-S01-0dc946e5629f_descriptive_to_normative_zh",
+      "pass": true
+    },
+    {
+      "check": "pdf_field_B1C3-P017-S01-0dc946e5629f_descriptive_to_normative_zh",
+      "pass": true
+    },
+    {
+      "check": "md_field_B1C3-P017-S01-0dc946e5629f_context_and_counterevidence_zh",
+      "pass": true
+    },
+    {
+      "check": "pdf_field_B1C3-P017-S01-0dc946e5629f_context_and_counterevidence_zh",
+      "pass": true
+    },
+    {
+      "check": "md_field_B1C3-P017-S01-0dc946e5629f_modern_testability_zh",
+      "pass": true
+    },
+    {
+      "check": "pdf_field_B1C3-P017-S01-0dc946e5629f_modern_testability_zh",
+      "pass": true
+    },
+    {
+      "check": "span_B1C3-P017-S02-c65173af4d82",
+      "pass": true
+    },
+    {
+      "check": "hash_identity_B1C3-P017-S02-c65173af4d82",
+      "pass": true
+    },
+    {
+      "check": "seven_nonempty_fields_B1C3-P017-S02-c65173af4d82",
+      "pass": true
+    },
+    {
+      "check": "correct_pdf_page_B1C3-P017-S02-c65173af4d82",
+      "pass": true
+    },
+    {
+      "check": "md_field_B1C3-P017-S02-c65173af4d82_exact_text_fr",
+      "pass": true
+    },
+    {
+      "check": "pdf_field_B1C3-P017-S02-c65173af4d82_exact_text_fr",
+      "pass": true
+    },
+    {
+      "check": "md_field_B1C3-P017-S02-c65173af4d82_translation_zh",
+      "pass": true
+    },
+    {
+      "check": "pdf_field_B1C3-P017-S02-c65173af4d82_translation_zh",
+      "pass": true
+    },
+    {
+      "check": "md_field_B1C3-P017-S02-c65173af4d82_referents_zh",
+      "pass": true
+    },
+    {
+      "check": "pdf_field_B1C3-P017-S02-c65173af4d82_referents_zh",
+      "pass": true
+    },
+    {
+      "check": "md_field_B1C3-P017-S02-c65173af4d82_quantifiers_connectives_zh",
+      "pass": true
+    },
+    {
+      "check": "pdf_field_B1C3-P017-S02-c65173af4d82_quantifiers_connectives_zh",
+      "pass": true
+    },
+    {
+      "check": "md_field_B1C3-P017-S02-c65173af4d82_inference_and_hidden_bridge_zh",
+      "pass": true
+    },
+    {
+      "check": "pdf_field_B1C3-P017-S02-c65173af4d82_inference_and_hidden_bridge_zh",
+      "pass": true
+    },
+    {
+      "check": "md_field_B1C3-P017-S02-c65173af4d82_descriptive_to_normative_zh",
+      "pass": true
+    },
+    {
+      "check": "pdf_field_B1C3-P017-S02-c65173af4d82_descriptive_to_normative_zh",
+      "pass": true
+    },
+    {
+      "check": "md_field_B1C3-P017-S02-c65173af4d82_context_and_counterevidence_zh",
+      "pass": true
+    },
+    {
+      "check": "pdf_field_B1C3-P017-S02-c65173af4d82_context_and_counterevidence_zh",
+      "pass": true
+    },
+    {
+      "check": "md_field_B1C3-P017-S02-c65173af4d82_modern_testability_zh",
+      "pass": true
+    },
+    {
+      "check": "pdf_field_B1C3-P017-S02-c65173af4d82_modern_testability_zh",
+      "pass": true
+    },
+    {
+      "check": "span_B1C3-P018-S01-79d5a5228b31",
+      "pass": true
+    },
+    {
+      "check": "hash_identity_B1C3-P018-S01-79d5a5228b31",
+      "pass": true
+    },
+    {
+      "check": "seven_nonempty_fields_B1C3-P018-S01-79d5a5228b31",
+      "pass": true
+    },
+    {
+      "check": "correct_pdf_page_B1C3-P018-S01-79d5a5228b31",
+      "pass": true
+    },
+    {
+      "check": "md_field_B1C3-P018-S01-79d5a5228b31_exact_text_fr",
+      "pass": true
+    },
+    {
+      "check": "pdf_field_B1C3-P018-S01-79d5a5228b31_exact_text_fr",
+      "pass": true
+    },
+    {
+      "check": "md_field_B1C3-P018-S01-79d5a5228b31_translation_zh",
+      "pass": true
+    },
+    {
+      "check": "pdf_field_B1C3-P018-S01-79d5a5228b31_translation_zh",
+      "pass": true
+    },
+    {
+      "check": "md_field_B1C3-P018-S01-79d5a5228b31_referents_zh",
+      "pass": true
+    },
+    {
+      "check": "pdf_field_B1C3-P018-S01-79d5a5228b31_referents_zh",
+      "pass": true
+    },
+    {
+      "check": "md_field_B1C3-P018-S01-79d5a5228b31_quantifiers_connectives_zh",
+      "pass": true
+    },
+    {
+      "check": "pdf_field_B1C3-P018-S01-79d5a5228b31_quantifiers_connectives_zh",
+      "pass": true
+    },
+    {
+      "check": "md_field_B1C3-P018-S01-79d5a5228b31_inference_and_hidden_bridge_zh",
+      "pass": true
+    },
+    {
+      "check": "pdf_field_B1C3-P018-S01-79d5a5228b31_inference_and_hidden_bridge_zh",
+      "pass": true
+    },
+    {
+      "check": "md_field_B1C3-P018-S01-79d5a5228b31_descriptive_to_normative_zh",
+      "pass": true
+    },
+    {
+      "check": "pdf_field_B1C3-P018-S01-79d5a5228b31_descriptive_to_normative_zh",
+      "pass": true
+    },
+    {
+      "check": "md_field_B1C3-P018-S01-79d5a5228b31_context_and_counterevidence_zh",
+      "pass": true
+    },
+    {
+      "check": "pdf_field_B1C3-P018-S01-79d5a5228b31_context_and_counterevidence_zh",
+      "pass": true
+    },
+    {
+      "check": "md_field_B1C3-P018-S01-79d5a5228b31_modern_testability_zh",
+      "pass": true
+    },
+    {
+      "check": "pdf_field_B1C3-P018-S01-79d5a5228b31_modern_testability_zh",
+      "pass": true
+    },
+    {
+      "check": "span_B1C3-P018-S02-7eb332292eb9",
+      "pass": true
+    },
+    {
+      "check": "hash_identity_B1C3-P018-S02-7eb332292eb9",
+      "pass": true
+    },
+    {
+      "check": "seven_nonempty_fields_B1C3-P018-S02-7eb332292eb9",
+      "pass": true
+    },
+    {
+      "check": "correct_pdf_page_B1C3-P018-S02-7eb332292eb9",
+      "pass": true
+    },
+    {
+      "check": "md_field_B1C3-P018-S02-7eb332292eb9_exact_text_fr",
+      "pass": true
+    },
+    {
+      "check": "pdf_field_B1C3-P018-S02-7eb332292eb9_exact_text_fr",
+      "pass": true
+    },
+    {
+      "check": "md_field_B1C3-P018-S02-7eb332292eb9_translation_zh",
+      "pass": true
+    },
+    {
+      "check": "pdf_field_B1C3-P018-S02-7eb332292eb9_translation_zh",
+      "pass": true
+    },
+    {
+      "check": "md_field_B1C3-P018-S02-7eb332292eb9_referents_zh",
+      "pass": true
+    },
+    {
+      "check": "pdf_field_B1C3-P018-S02-7eb332292eb9_referents_zh",
+      "pass": true
+    },
+    {
+      "check": "md_field_B1C3-P018-S02-7eb332292eb9_quantifiers_connectives_zh",
+      "pass": true
+    },
+    {
+      "check": "pdf_field_B1C3-P018-S02-7eb332292eb9_quantifiers_connectives_zh",
+      "pass": true
+    },
+    {
+      "check": "md_field_B1C3-P018-S02-7eb332292eb9_inference_and_hidden_bridge_zh",
+      "pass": true
+    },
+    {
+      "check": "pdf_field_B1C3-P018-S02-7eb332292eb9_inference_and_hidden_bridge_zh",
+      "pass": true
+    },
+    {
+      "check": "md_field_B1C3-P018-S02-7eb332292eb9_descriptive_to_normative_zh",
+      "pass": true
+    },
+    {
+      "check": "pdf_field_B1C3-P018-S02-7eb332292eb9_descriptive_to_normative_zh",
+      "pass": true
+    },
+    {
+      "check": "md_field_B1C3-P018-S02-7eb332292eb9_context_and_counterevidence_zh",
+      "pass": true
+    },
+    {
+      "check": "pdf_field_B1C3-P018-S02-7eb332292eb9_context_and_counterevidence_zh",
+      "pass": true
+    },
+    {
+      "check": "md_field_B1C3-P018-S02-7eb332292eb9_modern_testability_zh",
+      "pass": true
+    },
+    {
+      "check": "pdf_field_B1C3-P018-S02-7eb332292eb9_modern_testability_zh",
+      "pass": true
+    },
+    {
+      "check": "span_B1C3-P018-S03-00a5572f36b4",
+      "pass": true
+    },
+    {
+      "check": "hash_identity_B1C3-P018-S03-00a5572f36b4",
+      "pass": true
+    },
+    {
+      "check": "seven_nonempty_fields_B1C3-P018-S03-00a5572f36b4",
+      "pass": true
+    },
+    {
+      "check": "correct_pdf_page_B1C3-P018-S03-00a5572f36b4",
+      "pass": true
+    },
+    {
+      "check": "md_field_B1C3-P018-S03-00a5572f36b4_exact_text_fr",
+      "pass": true
+    },
+    {
+      "check": "pdf_field_B1C3-P018-S03-00a5572f36b4_exact_text_fr",
+      "pass": true
+    },
+    {
+      "check": "md_field_B1C3-P018-S03-00a5572f36b4_translation_zh",
+      "pass": true
+    },
+    {
+      "check": "pdf_field_B1C3-P018-S03-00a5572f36b4_translation_zh",
+      "pass": true
+    },
+    {
+      "check": "md_field_B1C3-P018-S03-00a5572f36b4_referents_zh",
+      "pass": true
+    },
+    {
+      "check": "pdf_field_B1C3-P018-S03-00a5572f36b4_referents_zh",
+      "pass": true
+    },
+    {
+      "check": "md_field_B1C3-P018-S03-00a5572f36b4_quantifiers_connectives_zh",
+      "pass": true
+    },
+    {
+      "check": "pdf_field_B1C3-P018-S03-00a5572f36b4_quantifiers_connectives_zh",
+      "pass": true
+    },
+    {
+      "check": "md_field_B1C3-P018-S03-00a5572f36b4_inference_and_hidden_bridge_zh",
+      "pass": true
+    },
+    {
+      "check": "pdf_field_B1C3-P018-S03-00a5572f36b4_inference_and_hidden_bridge_zh",
+      "pass": true
+    },
+    {
+      "check": "md_field_B1C3-P018-S03-00a5572f36b4_descriptive_to_normative_zh",
+      "pass": true
+    },
+    {
+      "check": "pdf_field_B1C3-P018-S03-00a5572f36b4_descriptive_to_normative_zh",
+      "pass": true
+    },
+    {
+      "check": "md_field_B1C3-P018-S03-00a5572f36b4_context_and_counterevidence_zh",
+      "pass": true
+    },
+    {
+      "check": "pdf_field_B1C3-P018-S03-00a5572f36b4_context_and_counterevidence_zh",
+      "pass": true
+    },
+    {
+      "check": "md_field_B1C3-P018-S03-00a5572f36b4_modern_testability_zh",
+      "pass": true
+    },
+    {
+      "check": "pdf_field_B1C3-P018-S03-00a5572f36b4_modern_testability_zh",
+      "pass": true
+    },
+    {
+      "check": "span_B1C3-P018-S04-8ea61c790db1",
+      "pass": true
+    },
+    {
+      "check": "hash_identity_B1C3-P018-S04-8ea61c790db1",
+      "pass": true
+    },
+    {
+      "check": "seven_nonempty_fields_B1C3-P018-S04-8ea61c790db1",
+      "pass": true
+    },
+    {
+      "check": "correct_pdf_page_B1C3-P018-S04-8ea61c790db1",
+      "pass": true
+    },
+    {
+      "check": "md_field_B1C3-P018-S04-8ea61c790db1_exact_text_fr",
+      "pass": true
+    },
+    {
+      "check": "pdf_field_B1C3-P018-S04-8ea61c790db1_exact_text_fr",
+      "pass": true
+    },
+    {
+      "check": "md_field_B1C3-P018-S04-8ea61c790db1_translation_zh",
+      "pass": true
+    },
+    {
+      "check": "pdf_field_B1C3-P018-S04-8ea61c790db1_translation_zh",
+      "pass": true
+    },
+    {
+      "check": "md_field_B1C3-P018-S04-8ea61c790db1_referents_zh",
+      "pass": true
+    },
+    {
+      "check": "pdf_field_B1C3-P018-S04-8ea61c790db1_referents_zh",
+      "pass": true
+    },
+    {
+      "check": "md_field_B1C3-P018-S04-8ea61c790db1_quantifiers_connectives_zh",
+      "pass": true
+    },
+    {
+      "check": "pdf_field_B1C3-P018-S04-8ea61c790db1_quantifiers_connectives_zh",
+      "pass": true
+    },
+    {
+      "check": "md_field_B1C3-P018-S04-8ea61c790db1_inference_and_hidden_bridge_zh",
+      "pass": true
+    },
+    {
+      "check": "pdf_field_B1C3-P018-S04-8ea61c790db1_inference_and_hidden_bridge_zh",
+      "pass": true
+    },
+    {
+      "check": "md_field_B1C3-P018-S04-8ea61c790db1_descriptive_to_normative_zh",
+      "pass": true
+    },
+    {
+      "check": "pdf_field_B1C3-P018-S04-8ea61c790db1_descriptive_to_normative_zh",
+      "pass": true
+    },
+    {
+      "check": "md_field_B1C3-P018-S04-8ea61c790db1_context_and_counterevidence_zh",
+      "pass": true
+    },
+    {
+      "check": "pdf_field_B1C3-P018-S04-8ea61c790db1_context_and_counterevidence_zh",
+      "pass": true
+    },
+    {
+      "check": "md_field_B1C3-P018-S04-8ea61c790db1_modern_testability_zh",
+      "pass": true
+    },
+    {
+      "check": "pdf_field_B1C3-P018-S04-8ea61c790db1_modern_testability_zh",
+      "pass": true
+    },
+    {
+      "check": "span_B1C3-P018-S05-70dac69e294a",
+      "pass": true
+    },
+    {
+      "check": "hash_identity_B1C3-P018-S05-70dac69e294a",
+      "pass": true
+    },
+    {
+      "check": "seven_nonempty_fields_B1C3-P018-S05-70dac69e294a",
+      "pass": true
+    },
+    {
+      "check": "correct_pdf_page_B1C3-P018-S05-70dac69e294a",
+      "pass": true
+    },
+    {
+      "check": "md_field_B1C3-P018-S05-70dac69e294a_exact_text_fr",
+      "pass": true
+    },
+    {
+      "check": "pdf_field_B1C3-P018-S05-70dac69e294a_exact_text_fr",
+      "pass": true
+    },
+    {
+      "check": "md_field_B1C3-P018-S05-70dac69e294a_translation_zh",
+      "pass": true
+    },
+    {
+      "check": "pdf_field_B1C3-P018-S05-70dac69e294a_translation_zh",
+      "pass": true
+    },
+    {
+      "check": "md_field_B1C3-P018-S05-70dac69e294a_referents_zh",
+      "pass": true
+    },
+    {
+      "check": "pdf_field_B1C3-P018-S05-70dac69e294a_referents_zh",
+      "pass": true
+    },
+    {
+      "check": "md_field_B1C3-P018-S05-70dac69e294a_quantifiers_connectives_zh",
+      "pass": true
+    },
+    {
+      "check": "pdf_field_B1C3-P018-S05-70dac69e294a_quantifiers_connectives_zh",
+      "pass": true
+    },
+    {
+      "check": "md_field_B1C3-P018-S05-70dac69e294a_inference_and_hidden_bridge_zh",
+      "pass": true
+    },
+    {
+      "check": "pdf_field_B1C3-P018-S05-70dac69e294a_inference_and_hidden_bridge_zh",
+      "pass": true
+    },
+    {
+      "check": "md_field_B1C3-P018-S05-70dac69e294a_descriptive_to_normative_zh",
+      "pass": true
+    },
+    {
+      "check": "pdf_field_B1C3-P018-S05-70dac69e294a_descriptive_to_normative_zh",
+      "pass": true
+    },
+    {
+      "check": "md_field_B1C3-P018-S05-70dac69e294a_context_and_counterevidence_zh",
+      "pass": true
+    },
+    {
+      "check": "pdf_field_B1C3-P018-S05-70dac69e294a_context_and_counterevidence_zh",
+      "pass": true
+    },
+    {
+      "check": "md_field_B1C3-P018-S05-70dac69e294a_modern_testability_zh",
+      "pass": true
+    },
+    {
+      "check": "pdf_field_B1C3-P018-S05-70dac69e294a_modern_testability_zh",
+      "pass": true
+    },
+    {
+      "check": "span_B1C3-P018-S06-c4eecc63909a",
+      "pass": true
+    },
+    {
+      "check": "hash_identity_B1C3-P018-S06-c4eecc63909a",
+      "pass": true
+    },
+    {
+      "check": "seven_nonempty_fields_B1C3-P018-S06-c4eecc63909a",
+      "pass": true
+    },
+    {
+      "check": "correct_pdf_page_B1C3-P018-S06-c4eecc63909a",
+      "pass": true
+    },
+    {
+      "check": "md_field_B1C3-P018-S06-c4eecc63909a_exact_text_fr",
+      "pass": true
+    },
+    {
+      "check": "pdf_field_B1C3-P018-S06-c4eecc63909a_exact_text_fr",
+      "pass": true
+    },
+    {
+      "check": "md_field_B1C3-P018-S06-c4eecc63909a_translation_zh",
+      "pass": true
+    },
+    {
+      "check": "pdf_field_B1C3-P018-S06-c4eecc63909a_translation_zh",
+      "pass": true
+    },
+    {
+      "check": "md_field_B1C3-P018-S06-c4eecc63909a_referents_zh",
+      "pass": true
+    },
+    {
+      "check": "pdf_field_B1C3-P018-S06-c4eecc63909a_referents_zh",
+      "pass": true
+    },
+    {
+      "check": "md_field_B1C3-P018-S06-c4eecc63909a_quantifiers_connectives_zh",
+      "pass": true
+    },
+    {
+      "check": "pdf_field_B1C3-P018-S06-c4eecc63909a_quantifiers_connectives_zh",
+      "pass": true
+    },
+    {
+      "check": "md_field_B1C3-P018-S06-c4eecc63909a_inference_and_hidden_bridge_zh",
+      "pass": true
+    },
+    {
+      "check": "pdf_field_B1C3-P018-S06-c4eecc63909a_inference_and_hidden_bridge_zh",
+      "pass": true
+    },
+    {
+      "check": "md_field_B1C3-P018-S06-c4eecc63909a_descriptive_to_normative_zh",
+      "pass": true
+    },
+    {
+      "check": "pdf_field_B1C3-P018-S06-c4eecc63909a_descriptive_to_normative_zh",
+      "pass": true
+    },
+    {
+      "check": "md_field_B1C3-P018-S06-c4eecc63909a_context_and_counterevidence_zh",
+      "pass": true
+    },
+    {
+      "check": "pdf_field_B1C3-P018-S06-c4eecc63909a_context_and_counterevidence_zh",
+      "pass": true
+    },
+    {
+      "check": "md_field_B1C3-P018-S06-c4eecc63909a_modern_testability_zh",
+      "pass": true
+    },
+    {
+      "check": "pdf_field_B1C3-P018-S06-c4eecc63909a_modern_testability_zh",
+      "pass": true
+    },
+    {
+      "check": "baseline_entry_count",
+      "pass": true
+    },
+    {
+      "check": "baseline_no_missing_files",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "check": "only_expected_baseline_files_changed",
+      "pass": true,
+      "detail": [
+        "README.md",
+        "books/le-bon-1895/00-control/ACCEPTANCE-LOG.md",
+        "books/le-bon-1895/00-control/HANDOFF.md",
+        "books/le-bon-1895/00-control/TODO.md",
+        "books/le-bon-1895/02-annotations/sentence-samples/ALL-SAMPLES.json",
+        "books/le-bon-1895/02-annotations/sentence-samples/ALL-SAMPLES.md",
+        "books/le-bon-1895/04-visuals/argument-network-complete.json",
+        "books/le-bon-1895/04-visuals/claim-workbench.canvas",
+        "books/le-bon-1895/READING-ROUTE.md",
+        "books/le-bon-1895/tools/validate.py"
+      ]
+    },
+    {
+      "check": "all_preexisting_audit_files_frozen",
+      "pass": true,
+      "detail": {
+        "count": 83
+      }
+    },
+    {
+      "check": "index_file_hash_R03",
+      "pass": true
+    },
+    {
+      "check": "index_actual_count_R03",
+      "pass": true
+    },
+    {
+      "check": "index_actual_dossiers_R03",
+      "pass": true
+    },
+    {
+      "check": "reader_exists_R03",
+      "pass": true
+    },
+    {
+      "check": "old_selected_file_frozen_R03",
+      "pass": true
+    },
+    {
+      "check": "index_file_hash_N04",
+      "pass": true
+    },
+    {
+      "check": "index_actual_count_N04",
+      "pass": true
+    },
+    {
+      "check": "index_actual_dossiers_N04",
+      "pass": true
+    },
+    {
+      "check": "reader_exists_N04",
+      "pass": true
+    },
+    {
+      "check": "old_selected_file_frozen_N04",
+      "pass": true
+    },
+    {
+      "check": "index_file_hash_N06",
+      "pass": true
+    },
+    {
+      "check": "index_actual_count_N06",
+      "pass": true
+    },
+    {
+      "check": "index_actual_dossiers_N06",
+      "pass": true
+    },
+    {
+      "check": "reader_exists_N06",
+      "pass": true
+    },
+    {
+      "check": "old_selected_file_frozen_N06",
+      "pass": true
+    },
+    {
+      "check": "index_file_hash_N07",
+      "pass": true
+    },
+    {
+      "check": "index_actual_count_N07",
+      "pass": true
+    },
+    {
+      "check": "index_actual_dossiers_N07",
+      "pass": true
+    },
+    {
+      "check": "reader_exists_N07",
+      "pass": true
+    },
+    {
+      "check": "old_selected_file_frozen_N07",
+      "pass": true
+    },
+    {
+      "check": "index_file_hash_N08",
+      "pass": true
+    },
+    {
+      "check": "index_actual_count_N08",
+      "pass": true
+    },
+    {
+      "check": "index_actual_dossiers_N08",
+      "pass": true
+    },
+    {
+      "check": "reader_exists_N08",
+      "pass": true
+    },
+    {
+      "check": "old_selected_file_frozen_N08",
+      "pass": true
+    },
+    {
+      "check": "index_file_hash_N09",
+      "pass": true
+    },
+    {
+      "check": "index_actual_count_N09",
+      "pass": true
+    },
+    {
+      "check": "index_actual_dossiers_N09",
+      "pass": true
+    },
+    {
+      "check": "reader_exists_N09",
+      "pass": true
+    },
+    {
+      "check": "old_selected_file_frozen_N09",
+      "pass": true
+    },
+    {
+      "check": "index_file_hash_N10",
+      "pass": true
+    },
+    {
+      "check": "index_actual_count_N10",
+      "pass": true
+    },
+    {
+      "check": "index_actual_dossiers_N10",
+      "pass": true
+    },
+    {
+      "check": "reader_exists_N10",
+      "pass": true
+    },
+    {
+      "check": "old_selected_file_frozen_N10",
+      "pass": true
+    },
+    {
+      "check": "index_file_hash_N11",
+      "pass": true
+    },
+    {
+      "check": "index_actual_count_N11",
+      "pass": true
+    },
+    {
+      "check": "index_actual_dossiers_N11",
+      "pass": true
+    },
+    {
+      "check": "reader_exists_N11",
+      "pass": true
+    },
+    {
+      "check": "old_selected_file_frozen_N11",
+      "pass": true
+    },
+    {
+      "check": "index_file_hash_N12",
+      "pass": true
+    },
+    {
+      "check": "index_actual_count_N12",
+      "pass": true
+    },
+    {
+      "check": "index_actual_dossiers_N12",
+      "pass": true
+    },
+    {
+      "check": "reader_exists_N12",
+      "pass": true
+    },
+    {
+      "check": "old_selected_file_frozen_N12",
+      "pass": true
+    },
+    {
+      "check": "index_file_hash_N13",
+      "pass": true
+    },
+    {
+      "check": "index_actual_count_N13",
+      "pass": true
+    },
+    {
+      "check": "index_actual_dossiers_N13",
+      "pass": true
+    },
+    {
+      "check": "reader_exists_N13",
+      "pass": true
+    },
+    {
+      "check": "old_selected_file_frozen_N13",
+      "pass": true
+    },
+    {
+      "check": "index_file_hash_N14",
+      "pass": true
+    },
+    {
+      "check": "index_actual_count_N14",
+      "pass": true
+    },
+    {
+      "check": "index_actual_dossiers_N14",
+      "pass": true
+    },
+    {
+      "check": "reader_exists_N14",
+      "pass": true
+    },
+    {
+      "check": "old_159_actual_count",
+      "pass": true
+    },
+    {
+      "check": "selected_169_actual_count",
+      "pass": true
+    },
+    {
+      "check": "dossier_14_actual_count",
+      "pass": true
+    },
+    {
+      "check": "n12_three_excerpts_excluded",
+      "pass": true
+    },
+    {
+      "check": "all_complete_sentence_ids_unique",
+      "pass": true
+    },
+    {
+      "check": "all_complete_sentence_hashes_unique",
+      "pass": true
+    },
+    {
+      "check": "new_no_overlap_old_hash",
+      "pass": true
+    },
+    {
+      "check": "new_no_overlap_old_anchor_span",
+      "pass": true
+    },
+    {
+      "check": "not_full_book",
+      "pass": true
+    },
+    {
+      "check": "module_10_nodes_11_edges",
+      "pass": true
+    },
+    {
+      "check": "module_canvas_ids",
+      "pass": true
+    },
+    {
+      "check": "module_canvas_label_N14-RESERVE",
+      "pass": true
+    },
+    {
+      "check": "module_node_source_bounds_N14-RESERVE",
+      "pass": true
+    },
+    {
+      "check": "module_canvas_label_N14-NAME",
+      "pass": true
+    },
+    {
+      "check": "module_node_source_bounds_N14-NAME",
+      "pass": true
+    },
+    {
+      "check": "module_canvas_label_N14-ASSOC",
+      "pass": true
+    },
+    {
+      "check": "module_node_source_bounds_N14-ASSOC",
+      "pass": true
+    },
+    {
+      "check": "module_canvas_label_N14-EXAMPLES",
+      "pass": true
+    },
+    {
+      "check": "module_node_source_bounds_N14-EXAMPLES",
+      "pass": true
+    },
+    {
+      "check": "module_canvas_label_N14-GENERAL",
+      "pass": true
+    },
+    {
+      "check": "module_node_source_bounds_N14-GENERAL",
+      "pass": true
+    },
+    {
+      "check": "module_canvas_label_N14-ONLY",
+      "pass": true
+    },
+    {
+      "check": "module_node_source_bounds_N14-ONLY",
+      "pass": true
+    },
+    {
+      "check": "module_canvas_label_N14-ABILITY",
+      "pass": true
+    },
+    {
+      "check": "module_node_source_bounds_N14-ABILITY",
+      "pass": true
+    },
+    {
+      "check": "module_canvas_label_N14-CONTEXT",
+      "pass": true
+    },
+    {
+      "check": "module_node_source_bounds_N14-CONTEXT",
+      "pass": true
+    },
+    {
+      "check": "module_canvas_label_N14-IMAGE",
+      "pass": true
+    },
+    {
+      "check": "module_node_source_bounds_N14-IMAGE",
+      "pass": true
+    },
+    {
+      "check": "module_canvas_label_N14-GOAL",
+      "pass": true
+    },
+    {
+      "check": "module_node_source_bounds_N14-GOAL",
+      "pass": true
+    },
+    {
+      "check": "module_canvas_edge_N14-E01",
+      "pass": true
+    },
+    {
+      "check": "module_edge_source_bounds_N14-E01",
+      "pass": true
+    },
+    {
+      "check": "module_canvas_edge_N14-E02",
+      "pass": true
+    },
+    {
+      "check": "module_edge_source_bounds_N14-E02",
+      "pass": true
+    },
+    {
+      "check": "module_canvas_edge_N14-E03",
+      "pass": true
+    },
+    {
+      "check": "module_edge_source_bounds_N14-E03",
+      "pass": true
+    },
+    {
+      "check": "module_canvas_edge_N14-E04",
+      "pass": true
+    },
+    {
+      "check": "module_edge_source_bounds_N14-E04",
+      "pass": true
+    },
+    {
+      "check": "module_canvas_edge_N14-E05",
+      "pass": true
+    },
+    {
+      "check": "module_edge_source_bounds_N14-E05",
+      "pass": true
+    },
+    {
+      "check": "module_canvas_edge_N14-E06",
+      "pass": true
+    },
+    {
+      "check": "module_edge_source_bounds_N14-E06",
+      "pass": true
+    },
+    {
+      "check": "module_canvas_edge_N14-E07",
+      "pass": true
+    },
+    {
+      "check": "module_edge_source_bounds_N14-E07",
+      "pass": true
+    },
+    {
+      "check": "module_canvas_edge_N14-E08",
+      "pass": true
+    },
+    {
+      "check": "module_edge_source_bounds_N14-E08",
+      "pass": true
+    },
+    {
+      "check": "module_canvas_edge_N14-E09",
+      "pass": true
+    },
+    {
+      "check": "module_edge_source_bounds_N14-E09",
+      "pass": true
+    },
+    {
+      "check": "module_canvas_edge_N14-E10",
+      "pass": true
+    },
+    {
+      "check": "module_edge_source_bounds_N14-E10",
+      "pass": true
+    },
+    {
+      "check": "module_canvas_edge_N14-E11",
+      "pass": true
+    },
+    {
+      "check": "module_edge_source_bounds_N14-E11",
+      "pass": true
+    },
+    {
+      "check": "module_noncausal",
+      "pass": true
+    },
+    {
+      "check": "dot_node_identity_labels",
+      "pass": true
+    },
+    {
+      "check": "dot_edge_identity_endpoints",
+      "pass": true
+    },
+    {
+      "check": "svg_node_labels_and_anchors",
+      "pass": true
+    },
+    {
+      "check": "svg_edge_identity_endpoints",
+      "pass": true
+    },
+    {
+      "check": "main_graph_51_98",
+      "pass": true
+    },
+    {
+      "check": "main_canvas_51_98",
+      "pass": true
+    },
+    {
+      "check": "main_canvas_node_parity",
+      "pass": true
+    },
+    {
+      "check": "main_canvas_endpoint_parity",
+      "pass": true
+    },
+    {
+      "check": "main_graph_endpoints_resolve",
+      "pass": true
+    },
+    {
+      "check": "main_n14_edge",
+      "pass": true
+    },
+    {
+      "check": "old_annotations_frozen",
+      "pass": true
+    },
+    {
+      "check": "old_claims_still_30",
+      "pass": true
+    },
+    {
+      "check": "old_lb14_lb20_already_contain_context",
+      "pass": true
+    },
+    {
+      "check": "ten_question_route",
+      "pass": true
+    },
+    {
+      "check": "aggregate_169_READING-ROUTE.md",
+      "pass": true
+    },
+    {
+      "check": "aggregate_169_00-control/TODO.md",
+      "pass": true
+    },
+    {
+      "check": "aggregate_169_00-control/HANDOFF.md",
+      "pass": true
+    },
+    {
+      "check": "aggregate_169_02-annotations/sentence-samples/ALL-SAMPLES.md",
+      "pass": true
+    }
+  ]
+}

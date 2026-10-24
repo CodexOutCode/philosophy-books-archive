@@ -43,3 +43,6 @@
 
 ## N13：词义、图像唤起与失效条件
 [四段15句正文](books/le-bon-1895/02-annotations/sentence-samples/N13-word-meaning-reading.md)与[17页读本](books/le-bon-1895/04-visuals/N13-word-meaning-reading.pdf)。当前159精选完整句，另3引文片段不计；保留有时/某些/暂时/耗损，不将修辞变成万能操纵机制。
+
+## N14：推理命名、加工与影响能力
+[三段10句正文](books/le-bon-1895/02-annotations/sentence-samples/N14-reasoning-boundaries-reading.md)与[12页读本](books/le-bon-1895/04-visuals/N14-reasoning-boundaries-reading.pdf)。累计169精选，另3片段不计；名称规则不能替经验能力举证，历史故事不作族群定性。

@@ -1,0 +1,255 @@
+{
+  "schema_version": "1.0",
+  "title_zh": "推理的名称、加工与影响能力",
+  "source": {
+    "id": "S01",
+    "url": "https://www.gutenberg.org/files/24007/24007-h/24007-h.htm",
+    "kind": "法文电子转录；族群故事未核，不自然化历史贬称/不提供操纵指南"
+  },
+  "coverage": {
+    "new_complete_sentences": 10,
+    "previous_complete_sentences": 159,
+    "total_selected_complete_sentences": 169,
+    "full_book_coverage": false
+  },
+  "dossiers": [
+    {
+      "id": "N14-LB20-CONTINUOUS",
+      "parent_annotation_id": "LB-20",
+      "related_annotation_ids": [
+        "LB-14"
+      ],
+      "paragraph_anchors": [
+        "B1C3-P016",
+        "B1C3-P017",
+        "B1C3-P018"
+      ],
+      "paragraph_sha256_by_anchor": {
+        "B1C3-P016": "66a70e2f9a2d3e1be133ae54cfb7f6f18462396fc9ddea55e0d0fedda14264ab",
+        "B1C3-P017": "f174d986d92f7cc7b112f34b62ced89e939932e97c9eb9b0d7bed40972eaf5e2",
+        "B1C3-P018": "a4fc758cb672718ccc3587f8998482ecfa37149b1707f55f948ccfd118ce9e99"
+      },
+      "sentence_count": 10,
+      "sentences": [
+        {
+          "translation_zh": "不能十分绝对地说，群体不推理，也不可能受到推理影响。",
+          "referents_zh": "On为泛称；les foules是对象；前半是自身推理，后半是被他人推理影响，不是同一个心理过程。",
+          "quantifiers_connectives_zh": "ne peut...tout à fait absolue拒绝绝对表述；不把它强读为作者承认群体在所有情形都能正确推理。",
+          "inference_and_hidden_bridge_zh": "限制绝对否认具有价值，但还需说明何种推理与影响得到保留；这与后文“完全不可理解”需要逐层对照。",
+          "descriptive_to_normative_zh": "这里承认某种加工/影响可能性，不自动承认任何结论合理或任何制度应被采纳。",
+          "context_and_counterevidence_zh": "旧LB20已记录强弱措辞，本轮不是首次发现张力；下一句马上把严格推理名称收窄。",
+          "modern_testability_zh": "分别观察加工、逻辑有效性与受论证影响；用其中一层的存在不能代替另外两层。",
+          "sentence_id": "B1C3-P016-S01-5cfa4286e88f",
+          "paragraph_anchor": "B1C3-P016",
+          "ordinal_in_paragraph": 1,
+          "exact_text_fr": "On ne peut dire d'une façon tout à fait absolue que les foules ne raisonnent pas et ne sont pas influençables par des raisonnements.",
+          "sha256": "5cfa4286e88f776400f5f774c94da56c85932345692b7956b2e82dba5631180e",
+          "span_codepoints": {
+            "start_inclusive": 0,
+            "end_exclusive": 132
+          },
+          "source_id": "S01"
+        },
+        {
+          "translation_zh": "但无论是他们使用的论据，还是能够对他们起作用的论据，从逻辑上说等级都如此低，以至只能借类比把它们称为推理。",
+          "referents_zh": "elles指群体；ceux指arguments；les qualifier对象是所述论据，不是给人贴法律/医学身份。",
+          "quantifiers_connectives_zh": "au point de vue logique限定评价标准；tellement...que引出命名降格；seulement保留排除力度。",
+          "inference_and_hidden_bridge_zh": "一种可能一致的读法是有心理加工但不配严格逻辑名称；这种术语区分不能本身证明所有群体论据都低劣。",
+          "descriptive_to_normative_zh": "逻辑评价不等人群价值排序，不以作者命名权代替逐论据检验。",
+          "context_and_counterevidence_zh": "P016首句保留加工，P018又说逻辑链完全不能理解；需区分概念规范与经验能力，不先判全篇自洽或矛盾。",
+          "modern_testability_zh": "应给低劣/合格推理的独立标准和实际材料；错误结论不等从未推理，能加工也不等推理有效。",
+          "sentence_id": "B1C3-P016-S02-196d76a1a16f",
+          "paragraph_anchor": "B1C3-P016",
+          "ordinal_in_paragraph": 2,
+          "exact_text_fr": "Mais les arguments qu'elles emploient et ceux qui peuvent agir sur elles sont, au point de vue logique, d'un ordre tellement inférieur que c'est seulement par voie d'analogie qu'on peut les qualifier de raisonnements.",
+          "sha256": "196d76a1a16fa86dc9a6b54bc25809b5b0de07642221732a04e0b522b98de7f1",
+          "span_codepoints": {
+            "start_inclusive": 133,
+            "end_exclusive": 350
+          },
+          "source_id": "S01"
+        },
+        {
+          "translation_zh": "群体的低级推理同高级推理一样，以联想为基础；但群体所联结的观念之间，只有表面上的类似或先后关系。",
+          "referents_zh": "comme连接高低两类的共同基础；les idées对象是群体联结的观念；作者并非说一切联想都低级。",
+          "quantifiers_connectives_zh": "ne...que把群体关联限制为表面关系；类比与先后只是关系形式，未自动等于错误。",
+          "inference_and_hidden_bridge_zh": "联想这一共同基础不能推出有效性差异；须说明哪些相关属性或因果联系缺失，而非只因形式像类比就判不合理。",
+          "descriptive_to_normative_zh": "高低术语属于作者的逻辑/价值框架，本项目不把它自然化成人群等级。",
+          "context_and_counterevidence_zh": "后句提供三个故事式例子，可说明某些错误形式，但群体专属性与全称范围仍待证。",
+          "modern_testability_zh": "用同样逻辑标准审个体和群体，区分例子确有错误、出现频率与能力上限，不能由其一推出全部。",
+          "sentence_id": "B1C3-P017-S01-0dc946e5629f",
+          "paragraph_anchor": "B1C3-P017",
+          "ordinal_in_paragraph": 1,
+          "exact_text_fr": "Les raisonnements inférieurs des foules sont, comme les raisonnements élevés, basés sur des associations; [p. 54] mais les idées associées par les foules n'ont entre elles que des liens apparents d'analogie ou de succession.",
+          "sha256": "0dc946e5629f634c68ea1962dc550e83ff7d093566269d1cdaae78ed02aaced4",
+          "span_codepoints": {
+            "start_inclusive": 0,
+            "end_exclusive": 224
+          },
+          "source_id": "S01"
+        },
+        {
+          "translation_zh": "这些观念的串联，就像作者称为Esquimau的那个人，凭经验知道透明的冰会在口中融化，便推断同样透明的玻璃也应在口中融化；又像被作者称为“野蛮人”的人，以为吃下勇敢敌人的心就会得到勇气；还像一个受某雇主剥削的工人，立刻认定所有雇主都是剥削者。",
+          "referents_zh": "Elles回指观念；原书族群称谓及贬称明确归作者，不把故事当相关人群的实际能力记录。",
+          "quantifiers_connectives_zh": "comme举类比；un patron到tous les patrons为由单例直推全称；immédiatement标未经展开的推断。",
+          "inference_and_hidden_bridge_zh": "例中缺少相关性质/因果桥或总体证据，能作为形式分析对象；但原文未证这些情节真实发生、代表某族群或专属群体状态。",
+          "descriptive_to_normative_zh": "必要原句含历史偏见与伤害意象，仅用于审论证，不扩描写，不认可其人群评价。",
+          "context_and_counterevidence_zh": "单雇主故事的推导不足，不意味着所有关于制度性剥削的主张都假；其他资料可支持系统论断，本段未给不替作者补造。",
+          "modern_testability_zh": "分别核例子来源、推理结构、群体/个体条件和代表性；不能把虚构或未核例子直接充当心理实验。",
+          "sentence_id": "B1C3-P017-S02-c65173af4d82",
+          "paragraph_anchor": "B1C3-P017",
+          "ordinal_in_paragraph": 2,
+          "exact_text_fr": "Elles s'enchaînent comme celles de l'Esquimau qui, sachant par expérience que la glace, corps transparent, fond dans la bouche, en conclut que le verre, corps également transparent, doit fondre aussi dans la bouche; ou celles du sauvage qui se figure qu'en mangeant le cœur d'un ennemi courageux, il acquiert sa bravoure; ou encore de l'ouvrier qui, ayant été exploité par un patron, en conclut immédiatement que tous les patrons sont des exploiteurs.",
+          "sha256": "c65173af4d82dfc30beac29c8d9709e48a349c9ff245e931965da977b0dca6e5",
+          "span_codepoints": {
+            "start_inclusive": 225,
+            "end_exclusive": 676
+          },
+          "source_id": "S01"
+        },
+        {
+          "translation_zh": "把彼此不同、只有表面关系的事物联结起来，以及立刻从个别事例泛化，这就是群体推理的特征。",
+          "referents_zh": "telles回指两项特征；cas particuliers是个案，不是已有代表性总体资料。",
+          "quantifiers_connectives_zh": "généralisation immédiate批评的是直接泛化，不宜改为所有概括都不合法；caractéristiques未独立给出现频率。",
+          "inference_and_hidden_bridge_zh": "这是对前例的归纳性总结；若定义群体推理只收错误实例，再用这类别解释群体必错，会有选择/循环风险。",
+          "descriptive_to_normative_zh": "批评具体推理形式不等给整类人永久定性。",
+          "context_and_counterevidence_zh": "P017故事只能说明这些错误怎样可能，不能单靠重复列举证明全部群体的特征。",
+          "modern_testability_zh": "需要对照同类任务的有效与错误推理及选择规则，不能只采符合标签的材料。",
+          "sentence_id": "B1C3-P018-S01-79d5a5228b31",
+          "paragraph_anchor": "B1C3-P018",
+          "ordinal_in_paragraph": 1,
+          "exact_text_fr": "Association de choses dissemblables, n'ayant entre elles que des rapports apparents, et généralisation immédiate de cas particuliers, telles sont les caractéristiques des raisonnements des foules.",
+          "sha256": "79d5a5228b310ce2caa2e451000ef9041b055177a5178b2b6c82ecbf8d002dc8",
+          "span_codepoints": {
+            "start_inclusive": 0,
+            "end_exclusive": 196
+          },
+          "source_id": "S01"
+        },
+        {
+          "translation_zh": "那些懂得左右群体的人，总向他们提出这种推理；唯有这种推理才能影响他们。",
+          "referents_zh": "leur明确指群体；ceux指所述施加影响者；les manier按邻文主要回指群体，不能由此虚构具体身份。",
+          "quantifiers_connectives_zh": "toujours与les seuls很强；前半是说话者行为全称，后半是可影响路径的排除，两者证据负担不同。",
+          "inference_and_hidden_bridge_zh": "某类话语曾奏效不证明它是唯一可能路径；即使熟练说话者常采用它，也不能由策略选择推出受众能力上限。",
+          "descriptive_to_normative_zh": "只研究排除性论证，不提供现实群体操纵方法或受众定向建议。",
+          "context_and_counterevidence_zh": "P016拒绝绝对不受推理影响，可以与低标准命名相容，但本句对其他路径的排除仍需独立支持。",
+          "modern_testability_zh": "需区分使用频率、成功率、与其他方式的比较和是否存在例外；未试某方法不证明它不可能有效。",
+          "sentence_id": "B1C3-P018-S02-7eb332292eb9",
+          "paragraph_anchor": "B1C3-P018",
+          "ordinal_in_paragraph": 2,
+          "exact_text_fr": "Ce sont des raisonnements de cet ordre que leur présentent toujours ceux qui savent les manier; ce sont les seuls qui peuvent les influencer.",
+          "sha256": "7eb332292eb96095c6be3cf4cc7a016fbc6eeb6985beed708dceac162ab00c45",
+          "span_codepoints": {
+            "start_inclusive": 197,
+            "end_exclusive": 338
+          },
+          "source_id": "S01"
+        },
+        {
+          "translation_zh": "一条逻辑推理链对群体完全不可理解，所以可以说他们不推理或推理错误，也不能受推理影响。",
+          "referents_zh": "c’est pourquoi把能力判断接到命名许可；elles仍指群体；最后un raisonnement没有在本句再明写逻辑限定。",
+          "quantifiers_connectives_zh": "totalement是强能力排除；ne raisonnent pas或raisonnent faux是不同命题，不能抹平成同义。",
+          "inference_and_hidden_bridge_zh": "若推理被严格定义为合格逻辑链，错误加工可被排除在名称外；但“完全不能理解”是经验能力主张，不能靠定义证明。",
+          "descriptive_to_normative_zh": "错误、无加工与无理解能力分别评价；不将其用作现实群体的能力诊断。",
+          "context_and_counterevidence_zh": "P016的限制无法自动消除这里的强断言；也不能只看到用词变化就断言形式矛盾，先辨各句推理含义是否变换。",
+          "modern_testability_zh": "要测链条理解需具体难度、时间、信息与反馈条件；一次失败不识别永久或所有情境的上限。",
+          "sentence_id": "B1C3-P018-S03-00a5572f36b4",
+          "paragraph_anchor": "B1C3-P018",
+          "ordinal_in_paragraph": 3,
+          "exact_text_fr": "Une chaîne de raisonnements logiques est totalement incompréhensible aux foules, et c'est pourquoi il est permis de dire qu'elles ne raisonnent pas ou raisonnent faux, et ne sont pas influençables par un raisonnement.",
+          "sha256": "00a5572f36b43adfeb007f590ecb1c79026e0fbc2edb69dc58be1770861aebcc",
+          "span_codepoints": {
+            "start_inclusive": 339,
+            "end_exclusive": 556
+          },
+          "source_id": "S01"
+        },
+        {
+          "translation_zh": "读到某些演说时，人们有时会惊讶于它们的薄弱，尽管它们曾对听众产生巨大影响；但人们忘了，它们原是为带动集体而作，不是为让哲学家阅读。",
+          "referents_zh": "ils指discours；les écoutaient的les也指演说，群体是听者；不要将说话者与评者混同。",
+          "quantifiers_connectives_zh": "parfois/certains保留有时/某些；非为哲学家阅读说明目的差异，不证明书面审查不适用。",
+          "inference_and_hidden_bridge_zh": "现场沟通与脱离情境阅读有不同输入和目标，这是可保留的观察；目标差异不使逻辑真实性或伦理责任无关。",
+          "descriptive_to_normative_zh": "影响巨大不等论证正确，也不因书面看似薄弱便否认它的历史作用。",
+          "context_and_counterevidence_zh": "N13已区分传播力量与意义/真值；本句提供另一种效果和规范评价分层。",
+          "modern_testability_zh": "若比较需同时保留现场信息、受众目标和文本论据，不由一种评估结果包办所有维度。",
+          "sentence_id": "B1C3-P018-S04-8ea61c790db1",
+          "paragraph_anchor": "B1C3-P018",
+          "ordinal_in_paragraph": 4,
+          "exact_text_fr": "On s'étonne parfois, à la lecture, de la faiblesse de certains discours qui ont eu pourtant une influence énorme sur les foules qui les écoutaient; mais on oublie qu'ils furent faits pour entraîner des collectivités, et non pour être lus par des philosophes.",
+          "sha256": "8ea61c790db1d2b7370054a23a546aeea30059ee77519fa02172df6749c0c651",
+          "span_codepoints": {
+            "start_inclusive": 557,
+            "end_exclusive": 815
+          },
+          "source_id": "S01"
+        },
+        {
+          "translation_zh": "与群体密切沟通的演说者，懂得唤起吸引他们的图像。",
+          "referents_zh": "la在la séduisent指la foule；les images是唤起对象，sait是作者归给演说者的能力。",
+          "quantifiers_connectives_zh": "communication intime说明作者设定的关系，未操作化；本句未独自保证每次都成功。",
+          "inference_and_hidden_bridge_zh": "形象吸引力可解释一部分效果，但成功演说者若仅按吸引成功来识别，再以其能力解释成功，会有循环风险。",
+          "descriptive_to_normative_zh": "不是本项目向现实演说者提供操控方案；仅审作者的解释变量。",
+          "context_and_counterevidence_zh": "下一句明确条件式“若成功”，应保留，不能把本句扩成任何图像总能说服。",
+          "modern_testability_zh": "需独立识别关系、图像和结果，并与内容、身份、情境等解释区分；本轮不声称已有这类控制数据。",
+          "sentence_id": "B1C3-P018-S05-70dac69e294a",
+          "paragraph_anchor": "B1C3-P018",
+          "ordinal_in_paragraph": 5,
+          "exact_text_fr": "L'orateur, en communication intime avec la foule, sait évoquer les images qui la séduisent.",
+          "sha256": "70dac69e294a3dc80c524b531ab8ba4b860719fda4b8a61af189076c18207125",
+          "span_codepoints": {
+            "start_inclusive": 816,
+            "end_exclusive": 907
+          },
+          "source_id": "S01"
+        },
+        {
+          "translation_zh": "如果他成功了，他的目的就达到了；二十卷演说集，这些总在事后编成的东西，也比不上那几句真正传到需要说服者头脑中的话。",
+          "referents_zh": "il/son指演说者；harangues指演说辞，事后编成不必等于逐句造假；cerveaux为受众的转喻。",
+          "quantifiers_connectives_zh": "S’il保留成功条件；toujours修饰事后编成，vingt volumes为强比较修辞，不当实测数量阈值。",
+          "inference_and_hidden_bridge_zh": "若成功按达到影响目的定义，前半近于目的重述；它不证明达成目的的理由真、手段正当或唯一机制已找到。",
+          "descriptive_to_normative_zh": "实用价值与论证价值不同；不能据作者此处目标尺度取消伦理/真值判断。",
+          "context_and_counterevidence_zh": "与P018前句的场景差别相接，后续P019却推无批判能力；这类跨层推论应另外承担证据。",
+          "modern_testability_zh": "可明确评估即时动员、持续理解、纠错和文本可检验性等不同结果，不用一个成功标签掩盖多目标差异。",
+          "sentence_id": "B1C3-P018-S06-c4eecc63909a",
+          "paragraph_anchor": "B1C3-P018",
+          "ordinal_in_paragraph": 6,
+          "exact_text_fr": "S'il réussit, son but a été atteint; et vingt volumes de harangues—toujours fabriquées après coup—ne valent pas les quelques phrases arrivées jusqu'aux cerveaux qu'il fallait convaincre.",
+          "sha256": "c4eecc63909a70f2991475f4e2ea7108923b283c4b54ac9f111fb772497eb6cb",
+          "span_codepoints": {
+            "start_inclusive": 908,
+            "end_exclusive": 1094
+          },
+          "source_id": "S01"
+        }
+      ]
+    }
+  ],
+  "complete_context_paragraphs": [
+    {
+      "id": "B1C3-P015",
+      "text": "Il leur faut bien longtemps, aux idées, pour s'établir dans l'âme des foules, mais il ne leur faut pas moins de temps pour en sortir. Aussi les foules sont-elles toujours, au point de vue des idées, en retard de plusieurs générations sur les savants et les philosophes. Tous les hommes d'État savent bien aujourd'hui ce que contiennent d'erroné les idées fondamentales que je citais à l'instant, mais comme leur influence est très puissante encore, ils sont obligés de gouverner suivant des principes à la vérité desquels ils ne croient plus.",
+      "sha256": "aa052559f41ee8d3153f47f01ad6fab002503710467686fda6886e9ba879c170"
+    },
+    {
+      "id": "B1C3-P016",
+      "text": "On ne peut dire d'une façon tout à fait absolue que les foules ne raisonnent pas et ne sont pas influençables par des raisonnements. Mais les arguments qu'elles emploient et ceux qui peuvent agir sur elles sont, au point de vue logique, d'un ordre tellement inférieur que c'est seulement par voie d'analogie qu'on peut les qualifier de raisonnements.",
+      "sha256": "66a70e2f9a2d3e1be133ae54cfb7f6f18462396fc9ddea55e0d0fedda14264ab"
+    },
+    {
+      "id": "B1C3-P017",
+      "text": "Les raisonnements inférieurs des foules sont, comme les raisonnements élevés, basés sur des associations; [p. 54] mais les idées associées par les foules n'ont entre elles que des liens apparents d'analogie ou de succession. Elles s'enchaînent comme celles de l'Esquimau qui, sachant par expérience que la glace, corps transparent, fond dans la bouche, en conclut que le verre, corps également transparent, doit fondre aussi dans la bouche; ou celles du sauvage qui se figure qu'en mangeant le cœur d'un ennemi courageux, il acquiert sa bravoure; ou encore de l'ouvrier qui, ayant été exploité par un patron, en conclut immédiatement que tous les patrons sont des exploiteurs.",
+      "sha256": "f174d986d92f7cc7b112f34b62ced89e939932e97c9eb9b0d7bed40972eaf5e2"
+    },
+    {
+      "id": "B1C3-P018",
+      "text": "Association de choses dissemblables, n'ayant entre elles que des rapports apparents, et généralisation immédiate de cas particuliers, telles sont les caractéristiques des raisonnements des foules. Ce sont des raisonnements de cet ordre que leur présentent toujours ceux qui savent les manier; ce sont les seuls qui peuvent les influencer. Une chaîne de raisonnements logiques est totalement incompréhensible aux foules, et c'est pourquoi il est permis de dire qu'elles ne raisonnent pas ou raisonnent faux, et ne sont pas influençables par un raisonnement. On s'étonne parfois, à la lecture, de la faiblesse de certains discours qui ont eu pourtant une influence énorme sur les foules qui les écoutaient; mais on oublie qu'ils furent faits pour entraîner des collectivités, et non pour être lus par des philosophes. L'orateur, en communication intime avec la foule, sait évoquer les images qui la séduisent. S'il réussit, son but a été atteint; et vingt volumes de harangues—toujours fabriquées après coup—ne valent pas les quelques phrases arrivées jusqu'aux cerveaux qu'il fallait convaincre.",
+      "sha256": "a4fc758cb672718ccc3587f8998482ecfa37149b1707f55f948ccfd118ce9e99"
+    },
+    {
+      "id": "B1C3-P019",
+      "text": "[p. 55]Il serait superflu d'ajouter que l'impuissance des foules à raisonner juste les empêche d'avoir aucune trace d'esprit critique, c'est-à-dire d'être aptes à discerner la vérité de l'erreur, à porter un jugement précis sur quoi que ce soit. Les jugements que les foules acceptent ne sont que des jugements imposés et jamais des jugements discutés. À ce point de vue, nombreux sont les hommes qui ne s'élèvent pas au-dessus de la foule. La facilité avec laquelle certaines opinions deviennent générales tient surtout à l'impossibilité où sont la plupart des hommes de se former une opinion particulière basée sur leurs propres raisonnements.",
+      "sha256": "2a2347649de006473b3d6931a6510a02a3142730722a4f1bd5fe42ab6a1f25a3"
+    }
+  ],
+  "limits_zh": "旧LB14/LB20已有强弱张力；新增精度不新增观点。形式错误的例子不证明族群/群体能力，名称规则不能代替经验检验。"
+}
