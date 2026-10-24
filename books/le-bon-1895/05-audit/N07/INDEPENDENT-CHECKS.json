@@ -1,0 +1,155 @@
+{
+  "errors": [],
+  "new_pdf_page_count": 22,
+  "new_pdf_fields_matched": 160,
+  "expected_fields": 160,
+  "module_nodes": 12,
+  "module_edges": 13,
+  "module_source_anchors_noncausal_status_revision_fields_present": true,
+  "canvas_nodes_and_edges_match": true,
+  "network_nodes": 44,
+  "network_edges": 91,
+  "new_network_edges": [
+    {
+      "id": "E-N07-LB12",
+      "source": "D-N07-OBSERVATION",
+      "target": "LB-12",
+      "type": "deepens_sentence_precision",
+      "anchors": [
+        "B1C2-P018",
+        "B1C2-P019",
+        "B1C2-P020",
+        "B1C2-P021",
+        "B1C2-P022",
+        "B1C2-P023",
+        "B1C2-P024"
+      ],
+      "source_id": "S01",
+      "status": "editorial_inference_not_empirical_causality"
+    }
+  ],
+  "annotations_count": 30,
+  "selected_sentences": 67,
+  "dossiers": 7,
+  "full_book_coverage": false,
+  "historical_guard_local_blob_checks": 44,
+  "historical_guard_local_blob_matches": 44,
+  "prior_locally_snapshotted_hash_count": 39,
+  "prior_locally_snapshotted_changed": [],
+  "final_hashes": {
+    "02-annotations/sentence-samples/N07-observation-units.json": "eeaedb804cda09c95deb0916b10b16bccc78cea1c47f15b1e427c559cbfd5eae",
+    "02-annotations/sentence-samples/N07-observation-reading.md": "02e4ff5b83e673fcc1fc408da7ac9e4b6692444e3fa3f4bad2badf562174cab2",
+    "04-visuals/N07-observation-reading.pdf": "64c88fc89476b355f1227a426d504179fc77f4a573a53895a7fe063f5c6e74e1",
+    "04-visuals/N07-argument-controls.json": "588eb4c30dad853c48643515e3ba345a5841a9d538d1560cd845ab1dc85ff112",
+    "04-visuals/N07-argument-controls.canvas": "8c617d05946ed9e363b72105a921444db082d31cea950b33cf69ae3c4e9f8f9f",
+    "04-visuals/N07-argument-controls.svg": "43ce41faa70ee8273954df62617bf98d0abeef18f563ffce80dbf16070b10cf0"
+  },
+  "remote_git_verified": false,
+  "canvas_third_party_import_tested": false,
+  "scan_collation_complete": false,
+  "original_text_checks": {
+    "scope": "Independent read-only source/structure audit, not remote audit or scan collation",
+    "errors": [],
+    "html_seven_paragraph_sequence_matches": true,
+    "new_sentence_counts_by_paragraph": {
+      "B1C2-P018": 1,
+      "B1C2-P019": 3,
+      "B1C2-P020": 2,
+      "B1C2-P021": 1,
+      "B1C2-P022": 2,
+      "B1C2-P023": 9,
+      "B1C2-P024": 2
+    },
+    "required_fields_per_sentence": [
+      "translation_zh",
+      "referents_zh",
+      "quantifiers_connectives_zh",
+      "inference_and_hidden_bridge_zh",
+      "descriptive_to_normative_zh",
+      "context_and_counterevidence_zh",
+      "modern_testability_zh"
+    ],
+    "old_sentences": 47,
+    "new_sentences": 20,
+    "cumulative_selected_sentences": 67,
+    "overlapping_sentence_ids": [],
+    "overlapping_character_spans": [],
+    "complete_context_paragraphs_verified": 13,
+    "historical_file_guards": [
+      {
+        "file": "sentence-units.json",
+        "sha256": "e4d043de034c650c5e191cac9a1cccb2dfa2325ba0eff2b000fbad785c156d9c",
+        "matches_saved_manifest": true,
+        "count": 11
+      },
+      {
+        "file": "N04-institution-units.json",
+        "sha256": "cdf0538191a5edf9548e5fb956f865652b317d222addc16f8b0f58c1d6727601",
+        "matches_saved_manifest": true,
+        "count": 22
+      },
+      {
+        "file": "N06-hierarchy-units.json",
+        "sha256": "855cde9e970796c27baa3f14b3d356b990fbdbd149475cde2ed5a37bfb9fbbb5",
+        "matches_saved_manifest": true,
+        "count": 14
+      }
+    ],
+    "checked_files_sha256": {
+      "02-annotations/sentence-samples/N07-observation-units.json": "eeaedb804cda09c95deb0916b10b16bccc78cea1c47f15b1e427c559cbfd5eae",
+      "02-annotations/sentence-samples/N07-observation-reading.md": "02e4ff5b83e673fcc1fc408da7ac9e4b6692444e3fa3f4bad2badf562174cab2"
+    },
+    "all_samples_manifest_at_audit": 67
+  },
+  "new_pdf_pages_actually_viewed": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22
+  ],
+  "final_changed_pdf_pages_actually_rechecked": [
+    10
+  ],
+  "final_other_21_pages_pixel_identical_to_viewed_render": true,
+  "new_svg_actually_rasterized_and_viewed": true,
+  "remediations_verified": [
+    "P019-S01 referent points to paragraph-final sentence, not next sentence",
+    "P024-S02 does not assert larger population than P023",
+    "PROOF node cites P020 and P021",
+    "Correction edge distinguishes approaching from arrived",
+    "Source-chain node does not imply independently verified publication lineage",
+    "Page 10 U+00B7 middle dot rendered via embedded Latin font without changing text"
+  ],
+  "score": {
+    "original_text_and_boundaries": 20,
+    "sentence_analysis_and_evidence_levels": 40,
+    "editable_graph_and_visual_reader": 20,
+    "independent_audit_and_remediation": 10,
+    "verified_subtotal": 90,
+    "remote_merge_main": {
+      "points": 10,
+      "verified": false,
+      "awarded": 0
+    }
+  },
+  "verdict": "PASS within N07 text, graph and complete-new-reader visual scope; remote 10 unverified",
+  "remaining_content_visual_blockers": []
+}
