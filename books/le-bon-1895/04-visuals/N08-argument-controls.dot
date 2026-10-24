@@ -1,0 +1,26 @@
+digraph G { rankdir=TB; graph [label="N08 编辑论证关系，非实证因果\n效果不等于证成；不是现实操纵指南",labelloc="t",fontname="Noto Sans CJK SC",fontsize=14,bgcolor="white",pad="0.3",nodesep="0.3",ranksep="0.6"]; node [shape=box,style="rounded,filled",fillcolor="#eef6f7",fontname="Noto Sans CJK SC",fontsize=11]; edge [fontname="Noto Sans CJK SC",fontsize=9,color="#64748b"];
+"N08-TASK" [label="任务切换：短时行动→信念\nB2C3-P020, B2C3-P021"];
+"N08-MAIN" [label="主要三办法，不是只有\nB2C3-P021"];
+"N08-DURABLE" [label="一旦产生才称持久\nB2C3-P021"];
+"N08-AUTH" [label="越无证外观越权威：比较未给\nB2C3-P022"];
+"N08-NEC" [label="重复被设必要条件，非充分\nB2C3-P023"];
+"N08-QUOTE" [label="je crois：引语归属未定\nB2C3-P023"];
+"N08-PROOF" [label="被当作已证明，不等于真证明\nB2C3-P023"];
+"N08-FORGET" [label="来源遗忘≠多源归因\nB2C3-P024"];
+"N08-CERTAIN" [label="巧克力例：确信，非客观最佳\nB2C3-P024"];
+"N08-INTENT" [label="面粉例：想试用，非使用/治愈\nB2C3-P024"];
+"N08-COUNTER" [label="反向意见例外，不保证准确\nB2C3-P024"];
+"N08-ONLY" [label="只有两力能抗衡：排他未证\nB2C3-P024"];
+"N08-TASK" -> "N08-MAIN" [label="先界定目标差别"];
+"N08-MAIN" -> "N08-DURABLE" [label="成功后效果与成功概率不同"];
+"N08-MAIN" -> "N08-AUTH" [label="作者转向无证断言权威"];
+"N08-AUTH" -> "N08-NEC" [label="下段追加条件"];
+"N08-QUOTE" -> "N08-NEC" [label="名言不能代验证"];
+"N08-NEC" -> "N08-PROOF" [label="接触到证成感需桥梁"];
+"N08-PROOF" -> "N08-FORGET" [label="被信与忘来源分开"];
+"N08-FORGET" -> "N08-CERTAIN" [label="多来源归因是额外一步"];
+"N08-CERTAIN" -> "N08-INTENT" [label="两个示例结果不同"];
+"N08-COUNTER" -> "N08-CERTAIN" [label="例外限制结果推广"];
+"N08-COUNTER" -> "N08-ONLY" [label="相抗例不足排除其他方式"];
+"N08-MAIN" -> "N08-ONLY" [label="主要与只有强度不同"];
+}

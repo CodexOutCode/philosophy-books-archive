@@ -21,3 +21,6 @@
 
 ## N07观察故事与机制归因
 [阶段回顾](books/le-bon-1895/03-comparisons/N07-ARGUMENT-REVIEW.md)｜[20句正文](books/le-bon-1895/02-annotations/sentence-samples/N07-observation-reading.md)｜[22页句册](books/le-bon-1895/04-visuals/N07-observation-reading.pdf)｜[编辑论证图](books/le-bon-1895/04-visuals/N07-argument-controls.svg)。67精选句不等于全书逐句覆盖，故事史实未独立核证。
+
+## N08断言、重复与条件
+[分析回顾](books/le-bon-1895/03-comparisons/N08-ARGUMENT-REVIEW.md)｜[18句正文](books/le-bon-1895/02-annotations/sentence-samples/N08-repetition-reading.md)｜[20页读本](books/le-bon-1895/04-visuals/N08-repetition-reading.pdf)｜[编辑图](books/le-bon-1895/04-visuals/N08-argument-controls.svg)。85精选完整句非全书覆盖；影响效果不等证成，不是现实操纵指南。

@@ -1,0 +1,302 @@
+{
+  "title": "N08 argument controls",
+  "not_causal_estimates": true,
+  "nodes": [
+    {
+      "id": "N08-TASK",
+      "label": "任务切换：短时行动→信念",
+      "kind": "scope",
+      "anchors": [
+        "B2C3-P020",
+        "B2C3-P021"
+      ],
+      "source_id": "S01",
+      "status": "textual_or_editorial_not_modern_validated_law",
+      "revision_trigger": "原句范围、定义或比较证据可改变解释；不把效果当规范建议"
+    },
+    {
+      "id": "N08-MAIN",
+      "label": "主要三办法，不是只有",
+      "kind": "qualification",
+      "anchors": [
+        "B2C3-P021"
+      ],
+      "source_id": "S01",
+      "status": "textual_or_editorial_not_modern_validated_law",
+      "revision_trigger": "原句范围、定义或比较证据可改变解释；不把效果当规范建议"
+    },
+    {
+      "id": "N08-DURABLE",
+      "label": "一旦产生才称持久",
+      "kind": "conditional_effect",
+      "anchors": [
+        "B2C3-P021"
+      ],
+      "source_id": "S01",
+      "status": "textual_or_editorial_not_modern_validated_law",
+      "revision_trigger": "原句范围、定义或比较证据可改变解释；不把效果当规范建议"
+    },
+    {
+      "id": "N08-AUTH",
+      "label": "越无证外观越权威：比较未给",
+      "kind": "claim",
+      "anchors": [
+        "B2C3-P022"
+      ],
+      "source_id": "S01",
+      "status": "textual_or_editorial_not_modern_validated_law",
+      "revision_trigger": "原句范围、定义或比较证据可改变解释；不把效果当规范建议"
+    },
+    {
+      "id": "N08-NEC",
+      "label": "重复被设必要条件，非充分",
+      "kind": "necessary_condition",
+      "anchors": [
+        "B2C3-P023"
+      ],
+      "source_id": "S01",
+      "status": "textual_or_editorial_not_modern_validated_law",
+      "revision_trigger": "原句范围、定义或比较证据可改变解释；不把效果当规范建议"
+    },
+    {
+      "id": "N08-QUOTE",
+      "label": "je crois：引语归属未定",
+      "kind": "source_uncertainty",
+      "anchors": [
+        "B2C3-P023"
+      ],
+      "source_id": "S01",
+      "status": "textual_or_editorial_not_modern_validated_law",
+      "revision_trigger": "原句范围、定义或比较证据可改变解释；不把效果当规范建议"
+    },
+    {
+      "id": "N08-PROOF",
+      "label": "被当作已证明，不等于真证明",
+      "kind": "epistemic_distinction",
+      "anchors": [
+        "B2C3-P023"
+      ],
+      "source_id": "S01",
+      "status": "textual_or_editorial_not_modern_validated_law",
+      "revision_trigger": "原句范围、定义或比较证据可改变解释；不把效果当规范建议"
+    },
+    {
+      "id": "N08-FORGET",
+      "label": "来源遗忘≠多源归因",
+      "kind": "mechanism_gap",
+      "anchors": [
+        "B2C3-P024"
+      ],
+      "source_id": "S01",
+      "status": "textual_or_editorial_not_modern_validated_law",
+      "revision_trigger": "原句范围、定义或比较证据可改变解释；不把效果当规范建议"
+    },
+    {
+      "id": "N08-CERTAIN",
+      "label": "巧克力例：确信，非客观最佳",
+      "kind": "outcome",
+      "anchors": [
+        "B2C3-P024"
+      ],
+      "source_id": "S01",
+      "status": "textual_or_editorial_not_modern_validated_law",
+      "revision_trigger": "原句范围、定义或比较证据可改变解释；不把效果当规范建议"
+    },
+    {
+      "id": "N08-INTENT",
+      "label": "面粉例：想试用，非使用/治愈",
+      "kind": "outcome",
+      "anchors": [
+        "B2C3-P024"
+      ],
+      "source_id": "S01",
+      "status": "textual_or_editorial_not_modern_validated_law",
+      "revision_trigger": "原句范围、定义或比较证据可改变解释；不把效果当规范建议"
+    },
+    {
+      "id": "N08-COUNTER",
+      "label": "反向意见例外，不保证准确",
+      "kind": "exception",
+      "anchors": [
+        "B2C3-P024"
+      ],
+      "source_id": "S01",
+      "status": "textual_or_editorial_not_modern_validated_law",
+      "revision_trigger": "原句范围、定义或比较证据可改变解释；不把效果当规范建议"
+    },
+    {
+      "id": "N08-ONLY",
+      "label": "只有两力能抗衡：排他未证",
+      "kind": "unsupported_exclusivity",
+      "anchors": [
+        "B2C3-P024"
+      ],
+      "source_id": "S01",
+      "status": "textual_or_editorial_not_modern_validated_law",
+      "revision_trigger": "原句范围、定义或比较证据可改变解释；不把效果当规范建议"
+    }
+  ],
+  "edges": [
+    {
+      "id": "N08-E01",
+      "source": "N08-TASK",
+      "target": "N08-MAIN",
+      "label": "先界定目标差别",
+      "type": "editorial_argument_relation",
+      "anchors": [
+        "B2C3-P020",
+        "B2C3-P021"
+      ],
+      "source_id": "S01",
+      "status": "not_empirical_causality",
+      "revision_trigger": "源段限定与新的比较证据可修订"
+    },
+    {
+      "id": "N08-E02",
+      "source": "N08-MAIN",
+      "target": "N08-DURABLE",
+      "label": "成功后效果与成功概率不同",
+      "type": "editorial_argument_relation",
+      "anchors": [
+        "B2C3-P021"
+      ],
+      "source_id": "S01",
+      "status": "not_empirical_causality",
+      "revision_trigger": "源段限定与新的比较证据可修订"
+    },
+    {
+      "id": "N08-E03",
+      "source": "N08-MAIN",
+      "target": "N08-AUTH",
+      "label": "作者转向无证断言权威",
+      "type": "editorial_argument_relation",
+      "anchors": [
+        "B2C3-P021",
+        "B2C3-P022"
+      ],
+      "source_id": "S01",
+      "status": "not_empirical_causality",
+      "revision_trigger": "源段限定与新的比较证据可修订"
+    },
+    {
+      "id": "N08-E04",
+      "source": "N08-AUTH",
+      "target": "N08-NEC",
+      "label": "下段追加条件",
+      "type": "editorial_argument_relation",
+      "anchors": [
+        "B2C3-P022",
+        "B2C3-P023"
+      ],
+      "source_id": "S01",
+      "status": "not_empirical_causality",
+      "revision_trigger": "源段限定与新的比较证据可修订"
+    },
+    {
+      "id": "N08-E05",
+      "source": "N08-QUOTE",
+      "target": "N08-NEC",
+      "label": "名言不能代验证",
+      "type": "editorial_argument_relation",
+      "anchors": [
+        "B2C3-P023"
+      ],
+      "source_id": "S01",
+      "status": "not_empirical_causality",
+      "revision_trigger": "源段限定与新的比较证据可修订"
+    },
+    {
+      "id": "N08-E06",
+      "source": "N08-NEC",
+      "target": "N08-PROOF",
+      "label": "接触到证成感需桥梁",
+      "type": "editorial_argument_relation",
+      "anchors": [
+        "B2C3-P023"
+      ],
+      "source_id": "S01",
+      "status": "not_empirical_causality",
+      "revision_trigger": "源段限定与新的比较证据可修订"
+    },
+    {
+      "id": "N08-E07",
+      "source": "N08-PROOF",
+      "target": "N08-FORGET",
+      "label": "被信与忘来源分开",
+      "type": "editorial_argument_relation",
+      "anchors": [
+        "B2C3-P023",
+        "B2C3-P024"
+      ],
+      "source_id": "S01",
+      "status": "not_empirical_causality",
+      "revision_trigger": "源段限定与新的比较证据可修订"
+    },
+    {
+      "id": "N08-E08",
+      "source": "N08-FORGET",
+      "target": "N08-CERTAIN",
+      "label": "多来源归因是额外一步",
+      "type": "editorial_argument_relation",
+      "anchors": [
+        "B2C3-P024"
+      ],
+      "source_id": "S01",
+      "status": "not_empirical_causality",
+      "revision_trigger": "源段限定与新的比较证据可修订"
+    },
+    {
+      "id": "N08-E09",
+      "source": "N08-CERTAIN",
+      "target": "N08-INTENT",
+      "label": "两个示例结果不同",
+      "type": "editorial_argument_relation",
+      "anchors": [
+        "B2C3-P024"
+      ],
+      "source_id": "S01",
+      "status": "not_empirical_causality",
+      "revision_trigger": "源段限定与新的比较证据可修订"
+    },
+    {
+      "id": "N08-E10",
+      "source": "N08-COUNTER",
+      "target": "N08-CERTAIN",
+      "label": "例外限制结果推广",
+      "type": "editorial_argument_relation",
+      "anchors": [
+        "B2C3-P024"
+      ],
+      "source_id": "S01",
+      "status": "not_empirical_causality",
+      "revision_trigger": "源段限定与新的比较证据可修订"
+    },
+    {
+      "id": "N08-E11",
+      "source": "N08-COUNTER",
+      "target": "N08-ONLY",
+      "label": "相抗例不足排除其他方式",
+      "type": "editorial_argument_relation",
+      "anchors": [
+        "B2C3-P024"
+      ],
+      "source_id": "S01",
+      "status": "not_empirical_causality",
+      "revision_trigger": "源段限定与新的比较证据可修订"
+    },
+    {
+      "id": "N08-E12",
+      "source": "N08-MAIN",
+      "target": "N08-ONLY",
+      "label": "主要与只有强度不同",
+      "type": "editorial_argument_relation",
+      "anchors": [
+        "B2C3-P021",
+        "B2C3-P024"
+      ],
+      "source_id": "S01",
+      "status": "not_empirical_causality",
+      "revision_trigger": "源段限定与新的比较证据可修订"
+    }
+  ]
+}
