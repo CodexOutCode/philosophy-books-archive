@@ -1,0 +1,242 @@
+{
+  "title": "N24 革命行动、保守实质与技术反事实",
+  "not_causal_estimates": true,
+  "nodes": [
+    {
+      "id": "N24-DOMINANCE",
+      "label": "不占主导不等从无革命行为",
+      "kind": "scope",
+      "anchors": [
+        "B1C2-P053"
+      ],
+      "source_id": "S01",
+      "status": "textual_analysis_no_new_historical_verification",
+      "revision_trigger": "先固定时间/制度实质/群体单位及比较条件，保留作者弱限定"
+    },
+    {
+      "id": "N24-TIME",
+      "label": "爆发短暂不独证后果短暂",
+      "kind": "time_scale",
+      "anchors": [
+        "B1C2-P053"
+      ],
+      "source_id": "S01",
+      "status": "textual_analysis_no_new_historical_verification",
+      "revision_trigger": "先固定时间/制度实质/群体单位及比较条件，保留作者弱限定"
+    },
+    {
+      "id": "N24-HEREDITY",
+      "label": "无意识到遗传再到保守需桥梁",
+      "kind": "causal_bridge",
+      "anchors": [
+        "B1C2-P053"
+      ],
+      "source_id": "S01",
+      "status": "textual_analysis_no_new_historical_verification",
+      "revision_trigger": "先固定时间/制度实质/群体单位及比较条件，保留作者弱限定"
+    },
+    {
+      "id": "N24-SUBMISSION",
+      "label": "厌倦无序不必自愿奴役",
+      "kind": "mechanism_alternatives",
+      "anchors": [
+        "B1C2-P053"
+      ],
+      "source_id": "S01",
+      "status": "textual_analysis_no_new_historical_verification",
+      "revision_trigger": "先固定时间/制度实质/群体单位及比较条件，保留作者弱限定"
+    },
+    {
+      "id": "N24-EXAMPLE",
+      "label": "个案叙述不独证全部群体",
+      "kind": "evidence_boundary",
+      "anchors": [
+        "B1C2-P053"
+      ],
+      "source_id": "S01",
+      "status": "textual_analysis_no_new_historical_verification",
+      "revision_trigger": "先固定时间/制度实质/群体单位及比较条件，保留作者弱限定"
+    },
+    {
+      "id": "N24-SUBSTANCE",
+      "label": "实质与回归须事前判准",
+      "kind": "falsifiability",
+      "anchors": [
+        "B1C2-P054"
+      ],
+      "source_id": "S01",
+      "status": "textual_analysis_no_new_historical_verification",
+      "revision_trigger": "先固定时间/制度实质/群体单位及比较条件，保留作者弱限定"
+    },
+    {
+      "id": "N24-HIERARCHY",
+      "label": "等级类比不代独立机制证据",
+      "kind": "analogy",
+      "anchors": [
+        "B1C2-P054"
+      ],
+      "source_id": "S01",
+      "status": "textual_analysis_no_new_historical_verification",
+      "revision_trigger": "先固定时间/制度实质/群体单位及比较条件，保留作者弱限定"
+    },
+    {
+      "id": "N24-NOVELTY",
+      "label": "反对变化不独证绝对恐惧",
+      "kind": "measurement",
+      "anchors": [
+        "B1C2-P054"
+      ],
+      "source_id": "S01",
+      "status": "textual_analysis_no_new_historical_verification",
+      "revision_trigger": "先固定时间/制度实质/群体单位及比较条件，保留作者弱限定"
+    },
+    {
+      "id": "N24-COUNTERFACTUAL",
+      "label": "不可能或巨大代价两路须保留",
+      "kind": "counterfactual",
+      "anchors": [
+        "B1C2-P054"
+      ],
+      "source_id": "S01",
+      "status": "textual_analysis_no_new_historical_verification",
+      "revision_trigger": "先固定时间/制度实质/群体单位及比较条件，保留作者弱限定"
+    },
+    {
+      "id": "N24-VALUE",
+      "label": "文明幸运评价依赖上句假设",
+      "kind": "normative_bridge",
+      "anchors": [
+        "B1C2-P054"
+      ],
+      "source_id": "S01",
+      "status": "textual_analysis_no_new_historical_verification",
+      "revision_trigger": "先固定时间/制度实质/群体单位及比较条件，保留作者弱限定"
+    }
+  ],
+  "edges": [
+    {
+      "id": "N24-E01",
+      "source": "N24-DOMINANCE",
+      "target": "N24-TIME",
+      "relation": "倾向占比与事件时长不同",
+      "anchors": [
+        "B1C2-P053"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "可撤销编辑关系，不是新因果实证"
+    },
+    {
+      "id": "N24-E02",
+      "source": "N24-TIME",
+      "target": "N24-SUBSTANCE",
+      "relation": "短事件不能独证实质不变",
+      "anchors": [
+        "B1C2-P053",
+        "B1C2-P054"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "可撤销编辑关系，不是新因果实证"
+    },
+    {
+      "id": "N24-E03",
+      "source": "N24-HEREDITY",
+      "target": "N24-SUBSTANCE",
+      "relation": "传承与必返不是同一事实",
+      "anchors": [
+        "B1C2-P053",
+        "B1C2-P054"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "可撤销编辑关系，不是新因果实证"
+    },
+    {
+      "id": "N24-E04",
+      "source": "N24-SUBMISSION",
+      "target": "N24-EXAMPLE",
+      "relation": "例子须核人物时点和支持对象",
+      "anchors": [
+        "B1C2-P053"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "可撤销编辑关系，不是新因果实证"
+    },
+    {
+      "id": "N24-E05",
+      "source": "N24-EXAMPLE",
+      "target": "N24-DOMINANCE",
+      "relation": "极端个案不自动覆盖全称",
+      "anchors": [
+        "B1C2-P053"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "可撤销编辑关系，不是新因果实证"
+    },
+    {
+      "id": "N24-E06",
+      "source": "N24-SUBSTANCE",
+      "target": "N24-HIERARCHY",
+      "relation": "等级类比不能补实质定义",
+      "anchors": [
+        "B1C2-P054"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "可撤销编辑关系，不是新因果实证"
+    },
+    {
+      "id": "N24-E07",
+      "source": "N24-HIERARCHY",
+      "target": "N24-NOVELTY",
+      "relation": "不可消除不是独立测量",
+      "anchors": [
+        "B1C2-P054"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "可撤销编辑关系，不是新因果实证"
+    },
+    {
+      "id": "N24-E08",
+      "source": "N24-NOVELTY",
+      "target": "N24-COUNTERFACTUAL",
+      "relation": "全称恐惧不能直接证历史反事实",
+      "anchors": [
+        "B1C2-P054"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "可撤销编辑关系，不是新因果实证"
+    },
+    {
+      "id": "N24-E09",
+      "source": "N24-COUNTERFACTUAL",
+      "target": "N24-VALUE",
+      "relation": "幸运评价不是独立反事实证据",
+      "anchors": [
+        "B1C2-P054"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "可撤销编辑关系，不是新因果实证"
+    },
+    {
+      "id": "N24-E10",
+      "source": "N24-VALUE",
+      "target": "N24-TIME",
+      "relation": "先后顺序不决定反向条件结局",
+      "anchors": [
+        "B1C2-P054",
+        "B1C2-P053"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "可撤销编辑关系，不是新因果实证"
+    },
+    {
+      "id": "N24-E11",
+      "source": "N24-SUBSTANCE",
+      "target": "N24-COUNTERFACTUAL",
+      "relation": "现实条件须先界定再推未发生世界",
+      "anchors": [
+        "B1C2-P054"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "可撤销编辑关系，不是新因果实证"
+    }
+  ]
+}

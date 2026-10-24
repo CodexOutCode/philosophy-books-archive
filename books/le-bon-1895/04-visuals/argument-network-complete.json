@@ -828,6 +828,18 @@
       "path": "../02-annotations/sentence-samples/N23-institution-origins-reading.md",
       "status": "selected_text_analysis",
       "revision_trigger": "联系旧LB02/LB17，不把既有反馈问题包装首次发现"
+    },
+    {
+      "id": "D-N24-REVOLUTION",
+      "kind": "sentence_dossier",
+      "label": "革命行动与保守实质：13句",
+      "anchors": [
+        "B1C2-P053",
+        "B1C2-P054"
+      ],
+      "path": "../02-annotations/sentence-samples/N24-revolution-conservatism-reading.md",
+      "status": "selected_text_analysis",
+      "revision_trigger": "回看LB13旧问题，强全称与反事实条件须可检验"
     }
   ],
   "edges": [
@@ -1630,6 +1642,13 @@
       "target": "LB-17",
       "type": "sentence_precision",
       "revision_trigger": "来源/作用/评价边界精读，不新增观点"
+    },
+    {
+      "id": "E-N24-LB13",
+      "source": "D-N24-REVOLUTION",
+      "target": "LB-13",
+      "type": "sentence_precision",
+      "revision_trigger": "短时行为/长时结果/制度实质分层"
     }
   ]
 }
