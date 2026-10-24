@@ -1,0 +1,23 @@
+digraph G {graph [rankdir=TB,bgcolor="white"];node [shape=box,style="rounded,filled",fillcolor="#eaf4f4",fontname="Noto Sans CJK SC"];edge [fontname="Noto Sans CJK SC",fontsize=10];
+"N30-COST" [label="支出/受益/浪费不同\nB3C5-P050,B3C5-P051,B3C5-P074"];
+"N30-INCENTIVE" [label="知成本但受激励不等失能\nB3C5-P051"];
+"N30-RECIPROCITY" [label="互惠可能不等唯一必要\nB3C5-P052"];
+"N30-LAW" [label="法律数量不等自由净损\nB3C5-P053,B3C5-P057"];
+"N30-BEST" [label="最佳案例失败不独证必然\nB3C5-P054"];
+"N30-QUOTE" [label="转引归属/基线须独立核\nB3C5-P054,B3C5-P055"];
+"N30-BUREAU" [label="人数/权力/影响/问责分层\nB3C5-P056"];
+"N30-HABIT" [label="习惯/偏好/能力全无不同\nB3C5-P057,B3C5-P058"];
+"N30-FEEDBACK" [label="外部支持不唯政府全包\nB3C5-P059"];
+"N30-POWER" [label="全能范围/实际强度不混同\nB3C5-P059,B3C5-P060"];
+"N30-COST" -> "N30-INCENTIVE" [label="N30-E01"];
+"N30-INCENTIVE" -> "N30-RECIPROCITY" [label="N30-E02"];
+"N30-RECIPROCITY" -> "N30-COST" [label="N30-E03"];
+"N30-LAW" -> "N30-BEST" [label="N30-E04"];
+"N30-BEST" -> "N30-QUOTE" [label="N30-E05"];
+"N30-QUOTE" -> "N30-BUREAU" [label="N30-E06"];
+"N30-BUREAU" -> "N30-LAW" [label="N30-E07"];
+"N30-LAW" -> "N30-HABIT" [label="N30-E08"];
+"N30-HABIT" -> "N30-FEEDBACK" [label="N30-E09"];
+"N30-FEEDBACK" -> "N30-POWER" [label="N30-E10"];
+"N30-POWER" -> "N30-BEST" [label="N30-E11"];
+}

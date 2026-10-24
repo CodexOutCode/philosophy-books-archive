@@ -1,0 +1,265 @@
+{
+  "title": "N30 财政互惠、行政扩张与自由损耗",
+  "not_causal_estimates": true,
+  "nodes": [
+    {
+      "id": "N30-COST",
+      "label": "支出/受益/浪费不同",
+      "kind": "argument_boundary",
+      "anchors": [
+        "B3C5-P050",
+        "B3C5-P051",
+        "B3C5-P074"
+      ],
+      "source_id": "S01",
+      "status": "historical_critical_reading_not_fiscal_policy_advice",
+      "revision_trigger": "若支出具有独立公共收益，须重核从金额到浪费的价值及事实桥。"
+    },
+    {
+      "id": "N30-INCENTIVE",
+      "label": "知成本但受激励不等失能",
+      "kind": "argument_boundary",
+      "anchors": [
+        "B3C5-P051"
+      ],
+      "source_id": "S01",
+      "status": "historical_critical_reading_not_fiscal_policy_advice",
+      "revision_trigger": "若代表知晓成本且讨论替代，应限制心理完全失能解释；激励强不自动证明必赞成。"
+    },
+    {
+      "id": "N30-RECIPROCITY",
+      "label": "互惠可能不等唯一必要",
+      "kind": "argument_boundary",
+      "anchors": [
+        "B3C5-P052"
+      ],
+      "source_id": "S01",
+      "status": "historical_critical_reading_not_fiscal_policy_advice",
+      "revision_trigger": "若有不交换仍获得资源的同类程序，缩小唯有让步才能取得的必要条件。"
+    },
+    {
+      "id": "N30-LAW",
+      "label": "法律数量不等自由净损",
+      "kind": "argument_boundary",
+      "anchors": [
+        "B3C5-P053",
+        "B3C5-P057"
+      ],
+      "source_id": "S01",
+      "status": "historical_critical_reading_not_fiscal_policy_advice",
+      "revision_trigger": "若规则保护免受任意侵犯的选择，需要拆公民/行为及净变化，修订总限制命题。"
+    },
+    {
+      "id": "N30-BEST",
+      "label": "最佳案例失败不独证必然",
+      "kind": "argument_boundary",
+      "anchors": [
+        "B3C5-P054"
+      ],
+      "source_id": "S01",
+      "status": "historical_critical_reading_not_fiscal_policy_advice",
+      "revision_trigger": "若所谓最佳缺乏其他保护条件，不能用其失败排除全部可避免情境。"
+    },
+    {
+      "id": "N30-QUOTE",
+      "label": "转引归属/基线须独立核",
+      "kind": "argument_boundary",
+      "anchors": [
+        "B3C5-P054",
+        "B3C5-P055"
+      ],
+      "source_id": "S01",
+      "status": "historical_critical_reading_not_fiscal_policy_advice",
+      "revision_trigger": "若Spencer原作语境改变日期或自由定义，回修转引解读，不把本书节引作原书全论证。"
+    },
+    {
+      "id": "N30-BUREAU",
+      "label": "人数/权力/影响/问责分层",
+      "kind": "argument_boundary",
+      "anchors": [
+        "B3C5-P056"
+      ],
+      "source_id": "S01",
+      "status": "historical_critical_reading_not_fiscal_policy_advice",
+      "revision_trigger": "若人数增加而实际权力受限，分离三个增长指标；若存在追责，限制不负责任的排他命题。"
+    },
+    {
+      "id": "N30-HABIT",
+      "label": "习惯/偏好/能力全无不同",
+      "kind": "argument_boundary",
+      "anchors": [
+        "B3C5-P057",
+        "B3C5-P058"
+      ],
+      "source_id": "S01",
+      "status": "historical_critical_reading_not_fiscal_policy_advice",
+      "revision_trigger": "若接受约束仅为资源适应且仍主动抵抗，否定由接受直接推偏好与全部能力归零。"
+    },
+    {
+      "id": "N30-FEEDBACK",
+      "label": "外部支持不唯政府全包",
+      "kind": "argument_boundary",
+      "anchors": [
+        "B3C5-P059"
+      ],
+      "source_id": "S01",
+      "status": "historical_critical_reading_not_fiscal_policy_advice",
+      "revision_trigger": "若非政府协作能补能力或政府职责扩大而能力未增，限制从需要到政府必须全能的桥。"
+    },
+    {
+      "id": "N30-POWER",
+      "label": "全能范围/实际强度不混同",
+      "kind": "argument_boundary",
+      "anchors": [
+        "B3C5-P059",
+        "B3C5-P060"
+      ],
+      "source_id": "S01",
+      "status": "historical_critical_reading_not_fiscal_policy_advice",
+      "revision_trigger": "若全能只指职能范围，可与执行脆弱相容；若原文当实能，则保内在张力待解。"
+    }
+  ],
+  "edges": [
+    {
+      "id": "N30-E01",
+      "source": "N30-COST",
+      "target": "N30-INCENTIVE",
+      "relation": "社会成本与代表后果不同",
+      "anchors": [
+        "B3C5-P050",
+        "B3C5-P051",
+        "B3C5-P074"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "若代表承担长期财政后果，需重核远成本/近选票压力的错配条件。"
+    },
+    {
+      "id": "N30-E02",
+      "source": "N30-INCENTIVE",
+      "target": "N30-RECIPROCITY",
+      "relation": "个体激励与联盟交换不同",
+      "anchors": [
+        "B3C5-P051",
+        "B3C5-P052"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "若同一赞成票来自公开预算判断而非交换，不能由结果直接归互惠机制。"
+    },
+    {
+      "id": "N30-E03",
+      "source": "N30-RECIPROCITY",
+      "target": "N30-COST",
+      "relation": "地方受益不能独证浪费",
+      "anchors": [
+        "B3C5-P052",
+        "B3C5-P050",
+        "B3C5-P051",
+        "B3C5-P074"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "若项目存在跨地收益或分配理由，须重核纯地方/无公共利益标签。"
+    },
+    {
+      "id": "N30-E04",
+      "source": "N30-LAW",
+      "target": "N30-BEST",
+      "relation": "被选案例不能包办全称",
+      "anchors": [
+        "B3C5-P053",
+        "B3C5-P057",
+        "B3C5-P054"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "若自由基线或代表独立指标不一致，最佳案例外推失去共同比较基础。"
+    },
+    {
+      "id": "N30-E05",
+      "source": "N30-BEST",
+      "target": "N30-QUOTE",
+      "relation": "权威转引不能替代证明",
+      "anchors": [
+        "B3C5-P054",
+        "B3C5-P055"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "若引用仅重申论题而未给方法，不计为独立经验证成。"
+    },
+    {
+      "id": "N30-E06",
+      "source": "N30-QUOTE",
+      "target": "N30-BUREAU",
+      "relation": "Le Bon扩展需另举证",
+      "anchors": [
+        "B3C5-P054",
+        "B3C5-P055",
+        "B3C5-P056"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "若官僚扩张机制不在引文证据中，不能借Spencer权威为新增因果背书。"
+    },
+    {
+      "id": "N30-E07",
+      "source": "N30-BUREAU",
+      "target": "N30-LAW",
+      "relation": "实施能力与限制效果可分",
+      "anchors": [
+        "B3C5-P056",
+        "B3C5-P053",
+        "B3C5-P057"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "若执行能力强化权利保障而非任意限制，则细分法律对象及自由变化。"
+    },
+    {
+      "id": "N30-E08",
+      "source": "N30-LAW",
+      "target": "N30-HABIT",
+      "relation": "手续负担不独证意志归零",
+      "anchors": [
+        "B3C5-P053",
+        "B3C5-P057",
+        "B3C5-P058"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "若受负担者仍组织抵抗或恢复主动性，收窄全部能力丧失的断言，并区分当时失能与后续可恢复性。"
+    },
+    {
+      "id": "N30-E09",
+      "source": "N30-HABIT",
+      "target": "N30-FEEDBACK",
+      "relation": "依赖形成需排替代渠道",
+      "anchors": [
+        "B3C5-P057",
+        "B3C5-P058",
+        "B3C5-P059"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "若社会互助可补内部资源，政府全包不是唯一出路。"
+    },
+    {
+      "id": "N30-E10",
+      "source": "N30-FEEDBACK",
+      "target": "N30-POWER",
+      "relation": "职责增大不等实际全能",
+      "anchors": [
+        "B3C5-P059",
+        "B3C5-P060"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "若承担任务增多而执行能力下降，必须把范围与强度拆分而非形式矛盾。"
+    },
+    {
+      "id": "N30-E11",
+      "source": "N30-POWER",
+      "target": "N30-BEST",
+      "relation": "失败/脆弱需独立类型标准",
+      "anchors": [
+        "B3C5-P059",
+        "B3C5-P060",
+        "B3C5-P054"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "若失败才被划入全能国家类型，则不能再用全类型失败证预言；应先独立定类。"
+    }
+  ]
+}

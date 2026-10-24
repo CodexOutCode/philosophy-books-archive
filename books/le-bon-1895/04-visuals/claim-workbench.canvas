@@ -593,6 +593,15 @@
       "width": 500,
       "height": 200,
       "text": "N29：承诺/证据责任/监督21句\n367精选30组，关联LB28旧分析\n02-annotations/sentence-samples/N29-election-promises-reading.md"
+    },
+    {
+      "id": "D-N30-FISCAL",
+      "type": "text",
+      "x": 0,
+      "y": 13000,
+      "width": 500,
+      "height": 200,
+      "text": "N30：财政互惠/行政自由30句\n397精选31组，关联LB30旧分析\n02-annotations/sentence-samples/N30-fiscal-administration-reading.md"
     }
   ],
   "edges": [
@@ -1537,6 +1546,12 @@
       "fromNode": "D-N29-ELECTION",
       "toNode": "LB-28",
       "label": "工具性建议/事实证据/制度取舍分层"
+    },
+    {
+      "id": "E-N30-LB30",
+      "fromNode": "D-N30-FISCAL",
+      "toNode": "LB-30",
+      "label": "成本/受益/法律/能力各层桥接"
     }
   ]
 }

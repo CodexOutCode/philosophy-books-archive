@@ -1,0 +1,162 @@
+{
+  "nodes": [
+    {
+      "id": "N30-COST",
+      "type": "text",
+      "x": 0,
+      "y": 0,
+      "width": 380,
+      "height": 200,
+      "text": "支出/受益/浪费不同\nB3C5-P050,B3C5-P051,B3C5-P074"
+    },
+    {
+      "id": "N30-INCENTIVE",
+      "type": "text",
+      "x": 430,
+      "y": 0,
+      "width": 380,
+      "height": 200,
+      "text": "知成本但受激励不等失能\nB3C5-P051"
+    },
+    {
+      "id": "N30-RECIPROCITY",
+      "type": "text",
+      "x": 860,
+      "y": 0,
+      "width": 380,
+      "height": 200,
+      "text": "互惠可能不等唯一必要\nB3C5-P052"
+    },
+    {
+      "id": "N30-LAW",
+      "type": "text",
+      "x": 0,
+      "y": 250,
+      "width": 380,
+      "height": 200,
+      "text": "法律数量不等自由净损\nB3C5-P053,B3C5-P057"
+    },
+    {
+      "id": "N30-BEST",
+      "type": "text",
+      "x": 430,
+      "y": 250,
+      "width": 380,
+      "height": 200,
+      "text": "最佳案例失败不独证必然\nB3C5-P054"
+    },
+    {
+      "id": "N30-QUOTE",
+      "type": "text",
+      "x": 860,
+      "y": 250,
+      "width": 380,
+      "height": 200,
+      "text": "转引归属/基线须独立核\nB3C5-P054,B3C5-P055"
+    },
+    {
+      "id": "N30-BUREAU",
+      "type": "text",
+      "x": 0,
+      "y": 500,
+      "width": 380,
+      "height": 200,
+      "text": "人数/权力/影响/问责分层\nB3C5-P056"
+    },
+    {
+      "id": "N30-HABIT",
+      "type": "text",
+      "x": 430,
+      "y": 500,
+      "width": 380,
+      "height": 200,
+      "text": "习惯/偏好/能力全无不同\nB3C5-P057,B3C5-P058"
+    },
+    {
+      "id": "N30-FEEDBACK",
+      "type": "text",
+      "x": 860,
+      "y": 500,
+      "width": 380,
+      "height": 200,
+      "text": "外部支持不唯政府全包\nB3C5-P059"
+    },
+    {
+      "id": "N30-POWER",
+      "type": "text",
+      "x": 0,
+      "y": 750,
+      "width": 380,
+      "height": 200,
+      "text": "全能范围/实际强度不混同\nB3C5-P059,B3C5-P060"
+    }
+  ],
+  "edges": [
+    {
+      "id": "N30-E01",
+      "fromNode": "N30-COST",
+      "toNode": "N30-INCENTIVE",
+      "label": "N30-E01 / 社会成本与代表后果不同"
+    },
+    {
+      "id": "N30-E02",
+      "fromNode": "N30-INCENTIVE",
+      "toNode": "N30-RECIPROCITY",
+      "label": "N30-E02 / 个体激励与联盟交换不同"
+    },
+    {
+      "id": "N30-E03",
+      "fromNode": "N30-RECIPROCITY",
+      "toNode": "N30-COST",
+      "label": "N30-E03 / 地方受益不能独证浪费"
+    },
+    {
+      "id": "N30-E04",
+      "fromNode": "N30-LAW",
+      "toNode": "N30-BEST",
+      "label": "N30-E04 / 被选案例不能包办全称"
+    },
+    {
+      "id": "N30-E05",
+      "fromNode": "N30-BEST",
+      "toNode": "N30-QUOTE",
+      "label": "N30-E05 / 权威转引不能替代证明"
+    },
+    {
+      "id": "N30-E06",
+      "fromNode": "N30-QUOTE",
+      "toNode": "N30-BUREAU",
+      "label": "N30-E06 / Le Bon扩展需另举证"
+    },
+    {
+      "id": "N30-E07",
+      "fromNode": "N30-BUREAU",
+      "toNode": "N30-LAW",
+      "label": "N30-E07 / 实施能力与限制效果可分"
+    },
+    {
+      "id": "N30-E08",
+      "fromNode": "N30-LAW",
+      "toNode": "N30-HABIT",
+      "label": "N30-E08 / 手续负担不独证意志归零"
+    },
+    {
+      "id": "N30-E09",
+      "fromNode": "N30-HABIT",
+      "toNode": "N30-FEEDBACK",
+      "label": "N30-E09 / 依赖形成需排替代渠道"
+    },
+    {
+      "id": "N30-E10",
+      "fromNode": "N30-FEEDBACK",
+      "toNode": "N30-POWER",
+      "label": "N30-E10 / 职责增大不等实际全能"
+    },
+    {
+      "id": "N30-E11",
+      "fromNode": "N30-POWER",
+      "toNode": "N30-BEST",
+      "label": "N30-E11 / 失败/脆弱需独立类型标准"
+    }
+  ]
+}

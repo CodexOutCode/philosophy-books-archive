@@ -917,6 +917,26 @@
       "path": "../02-annotations/sentence-samples/N29-election-promises-reading.md",
       "status": "selected_text_analysis",
       "revision_trigger": "若独立监督、责任约束或证据回应反例改变全称适用范围，回修对应句析及LB28条件并保旧记录。"
+    },
+    {
+      "id": "D-N30-FISCAL",
+      "kind": "sentence_dossier",
+      "label": "财政互惠/行政自由：30句",
+      "anchors": [
+        "B3C5-P050",
+        "B3C5-P051",
+        "B3C5-P052",
+        "B3C5-P053",
+        "B3C5-P054",
+        "B3C5-P055",
+        "B3C5-P056",
+        "B3C5-P057",
+        "B3C5-P058",
+        "B3C5-P059"
+      ],
+      "path": "../02-annotations/sentence-samples/N30-fiscal-administration-reading.md",
+      "status": "selected_text_analysis",
+      "revision_trigger": "若公共收益、真实问责或非政府补偿条件改变成本/依赖链，回修对应句析及LB30条件并保旧记录。"
     }
   ],
   "edges": [
@@ -1761,6 +1781,13 @@
       "target": "LB-28",
       "type": "sentence_precision",
       "revision_trigger": "若原文话语归属或独立监督材料改变承诺/从不监督链，评估LB28是否需实质修订；制度保留不自动验证心理命题。"
+    },
+    {
+      "id": "E-N30-LB30",
+      "source": "D-N30-FISCAL",
+      "target": "LB-30",
+      "type": "sentence_precision",
+      "revision_trigger": "若原文自由指标或实际反例改变法规到能力全无的桥，评估LB30是否实质修订；批评强前提不否定所有行政风险。"
     }
   ]
 }

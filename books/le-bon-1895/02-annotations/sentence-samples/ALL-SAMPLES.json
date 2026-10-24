@@ -1,7 +1,7 @@
 {
   "scope": "Selected complete-sentence close readings, not full-book sentence coverage",
-  "dossier_count": 30,
-  "complete_sentence_count": 367,
+  "dossier_count": 31,
+  "complete_sentence_count": 397,
   "full_book_sentence_coverage": false,
   "sets": [
     {
@@ -212,6 +212,14 @@
       "dossiers": 1,
       "complete_sentences": 21,
       "sha256": "993a135129d8a8fcb4d656d8af857b681da03e4e9a3a8557a6fa71b948de314b"
+    },
+    {
+      "stage": "N30",
+      "path": "N30-fiscal-administration-units.json",
+      "reader": "../../04-visuals/N30-fiscal-administration-reading.pdf",
+      "dossiers": 1,
+      "complete_sentences": 30,
+      "sha256": "8b5d4b741fa45cabae16bb602d372e484a9efb00d7242ce464e57bdb9e83698d"
     }
   ]
 }
