@@ -962,6 +962,23 @@
       "path": "../02-annotations/sentence-samples/N31-civilisation-cycle-reading.md",
       "status": "selected_text_analysis_with_LB04_revision",
       "revision_trigger": "若独立文明定义、转型反例或创造/破坏明确范围改变结论，回修句册及LB30/LB04，保留原判断记录。"
+    },
+    {
+      "id": "D-N32-METHOD",
+      "kind": "sentence_dossier",
+      "label": "方法自述/对象范围：24句",
+      "anchors": [
+        "PREF-P004",
+        "PREF-P005",
+        "PREF-P012",
+        "B1C1-P003",
+        "B1C1-P004",
+        "B1C1-P005",
+        "B1C1-P006"
+      ],
+      "path": "../02-annotations/sentence-samples/N32-method-range-reading.md",
+      "status": "bounded_round_closing",
+      "revision_trigger": "若独立方法程序、对象判准或预测反例改变文本解释，修对应LB01/03/05；本轮关闭不等开放问题消失。"
     }
   ],
   "edges": [
@@ -1827,6 +1844,27 @@
       "target": "LB-04",
       "type": "evidence_based_revision",
       "revision_trigger": "书末共同体/暂时态已触发部分修订；余创造/破坏范围若有明确限定，继续收窄而非重复称新发现。"
+    },
+    {
+      "id": "E-N32-LB01",
+      "source": "D-N32-METHOD",
+      "target": "LB-01",
+      "type": "sentence_precision",
+      "revision_trigger": "以方法证据与明确对象范围约束结论；若独立预测或文本限定改变判断，保留旧证据再修订。"
+    },
+    {
+      "id": "E-N32-LB03",
+      "source": "D-N32-METHOD",
+      "target": "LB-03",
+      "type": "sentence_precision",
+      "revision_trigger": "以方法证据与明确对象范围约束结论；若独立预测或文本限定改变判断，保留旧证据再修订。"
+    },
+    {
+      "id": "E-N32-LB05",
+      "source": "D-N32-METHOD",
+      "target": "LB-05",
+      "type": "sentence_precision",
+      "revision_trigger": "以方法证据与明确对象范围约束结论；若独立预测或文本限定改变判断，保留旧证据再修订。"
     }
   ]
 }

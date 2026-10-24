@@ -611,6 +611,15 @@
       "width": 500,
       "height": 200,
       "text": "N31：文明周期/群体命名37单位\n434精选32组，LB04已实质回修\n02-annotations/sentence-samples/N31-civilisation-cycle-reading.md"
+    },
+    {
+      "id": "D-N32-METHOD",
+      "type": "text",
+      "x": 0,
+      "y": 13700,
+      "width": 500,
+      "height": 200,
+      "text": "N32：方法与对象范围24句\n458精选35组，本轮整合关闭\n02-annotations/sentence-samples/N32-method-range-reading.md"
     }
   ],
   "edges": [
@@ -1573,6 +1582,24 @@
       "fromNode": "D-N31-CYCLE",
       "toNode": "LB-04",
       "label": "明确分层已促部分修订，非彻底自洽"
+    },
+    {
+      "id": "E-N32-LB01",
+      "fromNode": "D-N32-METHOD",
+      "toNode": "LB-01",
+      "label": "方法/范围句级核查，非全部实证"
+    },
+    {
+      "id": "E-N32-LB03",
+      "fromNode": "D-N32-METHOD",
+      "toNode": "LB-03",
+      "label": "方法/范围句级核查，非全部实证"
+    },
+    {
+      "id": "E-N32-LB05",
+      "fromNode": "D-N32-METHOD",
+      "toNode": "LB-05",
+      "label": "方法/范围句级核查，非全部实证"
     }
   ]
 }
