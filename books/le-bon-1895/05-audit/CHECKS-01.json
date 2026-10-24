@@ -1,0 +1,13 @@
+{
+  "claims": 10,
+  "unique_claim_ids": 10,
+  "quotes_match": true,
+  "anchors_resolve": true,
+  "context_hashes_match": true,
+  "revision_triggers": true,
+  "index_unique_ids": 533,
+  "total_index_elements": 533,
+  "graph_edges_resolve": true,
+  "graph_nodes_match_claims": true,
+  "ci_note": "Local structural checks only; not GitHub CI or external peer review."
+}
