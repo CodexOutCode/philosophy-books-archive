@@ -1,0 +1,23 @@
+digraph G { graph [rankdir=TB,bgcolor="white"];node [shape=box,style="rounded,filled",fillcolor="#eaf4f4",fontname="Noto Sans CJK SC"];edge [fontname="Noto Sans CJK SC",fontsize=10];
+"N16-OBS" [label="总有同一形式：观察主张另待证\nB1C4-P004"];
+"N16-NAME" [label="作者的扩展命名非日常唯一词义\nB1C4-P004"];
+"N16-FEATURES" [label="联合特征足够，逐项必要性/阈值未明\nB1C4-P005"];
+"N16-CONDITION" [label="跨对象分类须保留前述条件\nB1C4-P005"];
+"N16-DEGREE" [label="相似形式不证明同等程度\nB1C4-P005"];
+"N16-POWER" [label="无意识赋权与反馈要独立识别\nB1C4-P005"];
+"N16-TOTAL" [label="三次全部：普通投入不等彻底顺服\nB1C4-P006"];
+"N16-NECESSARY" [label="定义内必有与经验必要性分开\nB1C4-P007"];
+"N16-ALL" [label="所有被信念激起者：保留条件审泛化\nB1C4-P007"];
+"N16-SOURCE" [label="同一类别不自动证明同一原因\nB1C4-P007"];
+"N16-OBS" -> "N16-NAME" [label="N16-E01"];
+"N16-NAME" -> "N16-FEATURES" [label="N16-E02"];
+"N16-FEATURES" -> "N16-CONDITION" [label="N16-E03"];
+"N16-CONDITION" -> "N16-DEGREE" [label="N16-E04"];
+"N16-DEGREE" -> "N16-POWER" [label="N16-E05"];
+"N16-POWER" -> "N16-TOTAL" [label="N16-E06"];
+"N16-TOTAL" -> "N16-NECESSARY" [label="N16-E07"];
+"N16-NECESSARY" -> "N16-ALL" [label="N16-E08"];
+"N16-ALL" -> "N16-SOURCE" [label="N16-E09"];
+"N16-SOURCE" -> "N16-FEATURES" [label="N16-E10"];
+"N16-CONDITION" -> "N16-NECESSARY" [label="N16-E11"];
+}

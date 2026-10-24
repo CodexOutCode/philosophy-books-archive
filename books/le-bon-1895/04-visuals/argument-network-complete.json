@@ -719,6 +719,20 @@
       "path": "../02-annotations/sentence-samples/N15-morality-conditions-reading.md",
       "status": "selected_text_analysis_not_full_book",
       "revision_trigger": "区分定义/频率/比较与规范条件，保留高尚行为承认"
+    },
+    {
+      "id": "D-N16-RELIGIOUS",
+      "kind": "sentence_dossier",
+      "label": "宗教形式、定义与必要性：10句",
+      "anchors": [
+        "B1C4-P004",
+        "B1C4-P005",
+        "B1C4-P006",
+        "B1C4-P007"
+      ],
+      "path": "../02-annotations/sentence-samples/N16-religious-form-reading.md",
+      "status": "selected_text_analysis_not_religious_group_diagnosis",
+      "revision_trigger": "区分扩展定义、经验必要性与同源解释，保留条件"
     }
   ],
   "edges": [
@@ -1465,6 +1479,13 @@
       "target": "LB-10",
       "type": "sentence_precision",
       "revision_trigger": "新增精度非新增观点，不用存在互助反驳作者未说的只恶论"
+    },
+    {
+      "id": "E-N16-LB15",
+      "source": "D-N16-RELIGIOUS",
+      "target": "LB-15",
+      "type": "sentence_precision",
+      "revision_trigger": "旧LB15已有概括，增加精度不新增观点"
     }
   ]
 }

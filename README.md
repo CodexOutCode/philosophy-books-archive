@@ -48,3 +48,5 @@
 [三段10句正文](books/le-bon-1895/02-annotations/sentence-samples/N14-reasoning-boundaries-reading.md)与[12页读本](books/le-bon-1895/04-visuals/N14-reasoning-boundaries-reading.pdf)。累计169精选，另3片段不计；名称规则不能替经验能力举证，历史故事不作族群定性。
 
 - N15：[道德定义与评价条件](books/le-bon-1895/02-annotations/sentence-samples/N15-morality-conditions-reading.md)，两组11句与13页读本。
+
+- N16：[宗教形式的定义与必要性](books/le-bon-1895/02-annotations/sentence-samples/N16-religious-form-reading.md)，四段10句与12页读本。
