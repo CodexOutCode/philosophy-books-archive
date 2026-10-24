@@ -80,3 +80,6 @@
 
 ## N27：远近因与解释排序
 [原书路线](books/le-bon-1895/READING-ROUTE.md)｜[19句正文](books/le-bon-1895/02-annotations/sentence-samples/N27-remote-immediate-reading.md)｜[21页读本](books/le-bon-1895/04-visuals/N27-remote-immediate-reading.pdf)。320精选28组，必要/充分、范围和跨书证成分层，固定N32整合终点不变。
+
+## N28：信念与组织依赖
+[原书路线](books/le-bon-1895/READING-ROUTE.md)｜[26句正文](books/le-bon-1895/02-annotations/sentence-samples/N28-leadership-dependence-reading.md)｜[28页读本](books/le-bon-1895/04-visuals/N28-leadership-dependence-reading.pdf)。346精选29组，保类型例外与替代条件，行为不能直接证明求奴役偏好。

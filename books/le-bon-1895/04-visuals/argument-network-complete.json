@@ -885,6 +885,22 @@
       "path": "../02-annotations/sentence-samples/N27-remote-immediate-reading.md",
       "status": "selected_text_analysis",
       "revision_trigger": "回看LB16旧分析，新增句级范围/条件与跨书证成边界"
+    },
+    {
+      "id": "D-N28-LEADERSHIP",
+      "kind": "sentence_dossier",
+      "label": "信念/组织依赖/求奴役：26句",
+      "anchors": [
+        "B2C3-P008",
+        "B2C3-P009",
+        "B2C3-P010",
+        "B2C3-P011",
+        "B2C3-P012",
+        "B2C3-P013"
+      ],
+      "path": "../02-annotations/sentence-samples/N28-leadership-dependence-reading.md",
+      "status": "selected_text_analysis",
+      "revision_trigger": "若独立偏好、及时替代或自主协调证据改变类型/角色依赖/求奴役的桥接，则回修对应句析及LB21条件，不以阶段编号代判断。"
     }
   ],
   "edges": [
@@ -1715,6 +1731,13 @@
       "target": "LB-16",
       "type": "sentence_precision",
       "revision_trigger": "原文或被引证据改变时重核背景/触发/排序条件"
+    },
+    {
+      "id": "E-N28-LB21",
+      "source": "D-N28-LEADERSHIP",
+      "target": "LB-21",
+      "type": "sentence_precision",
+      "revision_trigger": "若已排除威慑和资源中断的领袖缺席证据支持角色依赖，或自主协调反例限制普遍依赖，重核本句册是否需实质修订LB21，保旧判定记录。"
     }
   ]
 }
