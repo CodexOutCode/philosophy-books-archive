@@ -639,7 +639,7 @@
     "quote_fr": "Ce ne sont donc pas les faits en eux-mêmes qui frappent l'imagination populaire, mais bien la façon dont ils sont répartis et présentés.",
     "translation_zh": "所以，触动大众想象的不是事实本身，而是事实被分布和呈现的方式。（本项目自译。）",
     "argument_reconstruction": "作者比较分散发生的流感死亡、船只损失与集中可见的灾难：后者更容易形成鲜明形象，因而引发更强关注。这被嵌入其一般命题，即群体只会形象思维、不能理解连续推理；艾菲尔铁塔坍塌在这里明确是假想例，不是历史事件。",
-    "critical_annotation": "把事件规模与呈现方式分开，是可研究且颇有价值的贡献。问题是原段的死亡数字、新闻关注和假想反应并非受控比较，事件集中程度还伴随突发性、可预防性、报道量及个人相关性差异。由“呈现方式影响关注”到“事实本身不重要”仍然过强；由一些观众迁怒演员到全部群体不能辨别虚构，也被作者自己的说明限制：多数观众正因知道戏剧是假象才不把情绪付诸行动。",
+    "critical_annotation": "把事件规模与呈现方式分开，是可研究且颇有价值的贡献。问题是原段的死亡数字、新闻关注和假想反应并非受控比较，事件集中程度还伴随突发性、可预防性、报道量及个人相关性差异。由“呈现方式影响关注”到“事实本身不重要”仍然过强；由一些观众迁怒演员到全部群体不能辨别虚构，也被作者自己的说明限制：作者的一般叙述中，观众正因知道戏剧是假象而未立即把情绪付诸行动；原文没有给出“多数”的人数比例。",
     "conditions_and_alternative": "善意版本应为“同等损害未必获得同等注意，集中的可视呈现可能加强情绪”。分别检验注意、事实判断和行动，不把三者当成一回事；数字若配以清楚比较也未必毫无作用。批注不把这段直接冠以任何现代效应名称，须待相应研究核读后比较机制与边界。",
     "verdict": "值得保留的传播与注意假说；不能据此确立群体普遍无推理能力。",
     "confidence": "高（原段比较结构）；经验效应强度及其普遍性未评定。",
@@ -1861,14 +1861,15 @@
       "B3C5-P022",
       "B3C5-P041",
       "B3C5-P048",
-      "B3C5-P049"
+      "B3C5-P049",
+      "B3C5-P073"
     ],
     "quote_fr": "Elles ne sont foules qu'à certains moments.",
     "translation_zh": "它们只在某些时刻才是群体。（本项目自译。）",
-    "argument_reconstruction": "议会章列举情绪激烈、意见简化和领袖影响，随后作两重限定：地方利益使议员立场难被现场演说改变；许多时候议员仍保留个性，议会能够形成优秀技术法律。作者还明确称议会是各民族已找到的最佳治理和抵御个人专制的办法。",
-    "critical_annotation": "这些限定表明作者未说任何多人议事都必然丧失判断。作者将这里的优秀技术法律归于独处专家，却把坏修订归给集体。若按结果倒推是否成为群体，就难受反例检验。现代任务实验不足以裁定议会绩效；应分别比较独立起草、交换信息、纠错与采纳，不预设功过归属。",
-    "conditions_and_alternative": "先以激动程度、讨论规则和参与结构定义情境，再评独立起草、委员会审查和表决。专家提出方案，不保证其他人接触、理解或采纳；也不能把最终改善全部归单人。保留作者制度比较中的议会优点。",
-    "verdict": "情境限定与现实制度比较应保留；用定义排除理性协作、把功归个体而过归群体会削弱理论。",
+    "argument_reconstruction": "议会章列举情绪激烈、意见简化和领袖影响，随后作两重限定：地方利益使议员立场难被现场演说改变；许多时候议员仍保留个性，议会能够形成优秀技术法律。作者还明确称议会是各民族已找到的最佳治理和抵御个人专制的办法。 N19补充：正文以地方利益、先前选民影响限制现场领袖作用；原注25另引一位未具名议员，称少数演说改变意见而无一改变投票，显示意见与表决应分别处理。",
+    "critical_annotation": "这些限定表明作者未说任何多人议事都必然丧失判断。作者将这里的优秀技术法律归于独处专家，却把坏修订归给集体。若按结果倒推是否成为群体，就难受反例检验。现代任务实验不足以裁定议会绩效；应分别比较独立起草、交换信息、纠错与采纳，不预设功过归属。 原注25不能直接证成正文“绝对意见固定”：它自身区分少量意见变化与零投票变化。稳定投票可能与意见更新并存，议题归类、代表责任或其他约束需独立识别；不能仅由投票不变证明无理性暗示。引语身份与真实性尚未核，不将它当议会总体实证反证。",
+    "conditions_and_alternative": "先以激动程度、讨论规则和参与结构定义情境，再评独立起草、委员会审查和表决。专家提出方案，不保证其他人接触、理解或采纳；也不能把最终改善全部归单人。保留作者制度比较中的议会优点。 同时分别定位个人意见、公开立场与表决，并辨选民先前影响和现场领袖作用的时间与议题条件；不以结果反定义“地方问题”或“尚无既定意见”。",
+    "verdict": "情境限定与现实制度比较应保留；用定义排除理性协作、把功归个体而过归群体会削弱理论。 稳定投票不能直接证明意见不变。",
     "confidence": "高（明确限定及归因不对称）；未裁定任何现实议会的整体绩效。",
     "related_claims": [
       5,
@@ -1935,15 +1936,27 @@
         "id": "B3C5-P049",
         "text": "Malgré toutes les difficultés de leur fonctionnement, les assemblées parlementaires représentent ce que les peuples ont encore trouvé de meilleur pour se gouverner et surtout pour se soustraire le plus possible au joug des tyrannies personnelles. Elles sont certainement l'idéal d'un gouvernement, au moins pour les philosophes, les penseurs, les écrivains, les artistes et les savants, en un mot pour tout ce qui constitue le sommet d'une civilisation.",
         "sha256": "42726748b065422c62eb4ab867e701f041c56254e4a8ed37e48a41745f9a6fc4"
+      },
+      {
+        "id": "B3C5-P073",
+        "text": "25 C'est à ces opinions antérieurement fixées et rendues irréductibles par des nécessités électorales, que s'applique sans doute cette réflexion d'un vieux parlementaire anglais: «Depuis cinquante ans que je siège à Westminster, j'ai entendu des milliers de discours; il en est peu qui aient changé mon opinion; mais pas un seul n'a changé mon vote.»",
+        "sha256": "fc259d2e0ee7072adc3b9dde696c9deafae9429548f0b1f36f5681f47817daf8"
       }
     ],
     "source": "S01",
-    "review_status": "N02独立内容/视觉审核通过，待正常合并并核main；旧阶段审计保留",
+    "review_status": "N02为历史独审记录，已随PR #5完成远端闭环；N19补充的审核与远端状态见05-audit/N19及阶段PR，不以此字段宣称新阶段已合并。",
     "empirical_scope": "M09/M10仅提供任务与信息基线的有限方法参照，不直接检验议会、法案质量或政治治理；不能把实验中的正确答案套在价值冲突问题上。",
-    "revision_trigger": "若在事先定义的群体状态下，协作持续损害同质任务结果，可支持条件性下降；经过审查改进的草案应计入集体贡献，不能自动改称个人作品。",
+    "revision_trigger": "若在事先定义的群体状态下，协作持续损害同质任务结果，可支持条件性下降；经过审查改进的草案应计入集体贡献，不能自动改称个人作品。 对意见变化与投票稳定分离的材料，应分别记录；若取得脚注引语原始来源，只修该来源层级，不自动外推全部议会。",
     "modern_sources": [
       "M09",
       "M10"
+    ],
+    "revision_history": [
+      {
+        "stage": "N19",
+        "record": "revisions/N19-CLAIM-REVISIONS.json",
+        "scope": "脚注25、意见/投票分层及历史review_status澄清"
+      }
     ]
   },
   {

@@ -1,4 +1,11 @@
-# 首批可视化
+# 可视化入口与历史快照
+
+## 当前入口（N19）
+当前完整可编辑关系以argument-network-complete.json（56节点/103边）及claim-workbench.canvas为准，30观点节点与当前annotations.json一致；旧LB14/LB29修订由N19前后记录追溯。N19-parliament-limits-reading.pdf含原注25与当前LB29修订页，N19-argument-controls.svg是本轮实际渲染图。
+
+下方阶段计数是历史交付，不是当前总数；旧annotated-reader-30.pdf、map-1/2/3.svg和evidence-map.svg保留对应阶段的静态快照，不宣称已经包含所有后续细句/观点修订。当前主文字见../02-annotations/annotations.json和../READING-ROUTE.md，各Nxx图须与同名JSON配读。Canvas仍仅结构核验，未声称第三方应用导入实测。
+
+## 首批可视化
 
 - annotated-reader-first10.pdf：真实生成的11页阅读批注，首页+10条。不是对用户未提供中文PDF的页内编辑，而是章段可追溯批注读本。
 - argument-network.svg：首10条阅读关联图；箭头仅供论证导航，不是实测因果。

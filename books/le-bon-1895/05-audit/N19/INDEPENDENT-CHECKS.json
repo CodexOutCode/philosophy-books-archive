@@ -1,0 +1,2632 @@
+{
+  "status": "pass",
+  "scope": "N19 source, sentence, all-224 registry/hash/span, graph, PDF text and frozen-history audit; semantic and rendered visual review recorded separately in AUDIT.md",
+  "source_html": {
+    "sha256": "46a176c2bb9bd69e058bc793fa83041d0a88dbd510854d78b5816ff07a7a4442",
+    "encoding_from_meta": "iso-8859-1",
+    "normalization": "HTML entities decoded; visible paragraph text retained including page spans; whitespace runs collapsed",
+    "seven_consecutive_context_paragraphs_plus_original_footnote_match": true,
+    "original_footnote_stable_index_anchor": "B3C5-P073"
+  },
+  "contexts": [
+    {
+      "anchor": "B3C5-P007",
+      "sha256": "d4e149e2cd2dbff640387fee683d11d075aaf9987e136ef6d76da2ed098ede78",
+      "codepoints": 820,
+      "html_p_index_zero_based": 484,
+      "exact_match": true
+    },
+    {
+      "anchor": "B3C5-P008",
+      "sha256": "abdab687523a050a9f1aa36d6c3629f575bd28644367a70e95c1fdae2206b793",
+      "codepoints": 249,
+      "html_p_index_zero_based": 485,
+      "exact_match": true
+    },
+    {
+      "anchor": "B3C5-P009",
+      "sha256": "eb52c31068f65ab7a4b94b55331033b6a3d420138527f8b41b2081db309008e1",
+      "codepoints": 538,
+      "html_p_index_zero_based": 486,
+      "exact_match": true
+    },
+    {
+      "anchor": "B3C5-P010",
+      "sha256": "8940ef718589886e0b9701f22cda4633261f5e2fcc51904f5b44514931143213",
+      "codepoints": 690,
+      "html_p_index_zero_based": 487,
+      "exact_match": true
+    },
+    {
+      "anchor": "B3C5-P011",
+      "sha256": "45effbc2f68baef037924bde19719f4c38a8af5fef7ec0bab7bb2f9d3e7288fa",
+      "codepoints": 352,
+      "html_p_index_zero_based": 488,
+      "exact_match": true
+    },
+    {
+      "anchor": "B3C5-P012",
+      "sha256": "3760ee8280ee28dbfa9f726f093360eb36dd1db25d34d0c34b1ac83f8c3d958d",
+      "codepoints": 181,
+      "html_p_index_zero_based": 489,
+      "exact_match": true
+    },
+    {
+      "anchor": "B3C5-P013",
+      "sha256": "fab83a3ae5f72a7af8b2cf38078e076a913d187106edbcb9f4a3f573ab0a6e0f",
+      "codepoints": 361,
+      "html_p_index_zero_based": 490,
+      "exact_match": true
+    },
+    {
+      "anchor": "B3C5-P073",
+      "sha256": "fc259d2e0ee7072adc3b9dde696c9deafae9429548f0b1f36f5681f47817daf8",
+      "codepoints": 350,
+      "html_p_index_zero_based": 550,
+      "exact_match": true
+    }
+  ],
+  "sentences": [
+    {
+      "id": "B3C5-P008-S01-abdab687523a",
+      "sha256": "abdab687523a050a9f1aa36d6c3629f575bd28644367a70e95c1fdae2206b793",
+      "span": {
+        "start_inclusive": 0,
+        "end_exclusive": 249
+      },
+      "seven_dimensions": true
+    },
+    {
+      "id": "B3C5-P009-S01-f128f50d571d",
+      "sha256": "f128f50d571d375707421c0b59b51c93992a3133a0adcd32700b6b112afa8579",
+      "span": {
+        "start_inclusive": 0,
+        "end_exclusive": 169
+      },
+      "seven_dimensions": true
+    },
+    {
+      "id": "B3C5-P009-S02-738c682f1874",
+      "sha256": "738c682f18747598eb45bee507393ea1ecfcebb8efe695ed7719a076075d9df4",
+      "span": {
+        "start_inclusive": 170,
+        "end_exclusive": 383
+      },
+      "seven_dimensions": true
+    },
+    {
+      "id": "B3C5-P009-S03-24b8597bc4b6",
+      "sha256": "24b8597bc4b6c8208516c1f3fc42108525908797240e83541eed3e1c5f7f71f8",
+      "span": {
+        "start_inclusive": 384,
+        "end_exclusive": 538
+      },
+      "seven_dimensions": true
+    },
+    {
+      "id": "B3C5-P010-S01-bc9ad4bf1e92",
+      "sha256": "bc9ad4bf1e9295bea30ddc546db9b30b1d2ea1802c6f6c33646be5d5c5dbf4d3",
+      "span": {
+        "start_inclusive": 0,
+        "end_exclusive": 238
+      },
+      "seven_dimensions": true
+    },
+    {
+      "id": "B3C5-P010-S02-f201ce165e2b",
+      "sha256": "f201ce165e2be26784f42b5fb535452ece66651cfb116c97283909355ed10819",
+      "span": {
+        "start_inclusive": 239,
+        "end_exclusive": 303
+      },
+      "seven_dimensions": true
+    },
+    {
+      "id": "B3C5-P010-S03-535ea4b66cb0",
+      "sha256": "535ea4b66cb01d66b60fbd4557d2ef6859c99e2eb4510c52bd329feb6e58ca42",
+      "span": {
+        "start_inclusive": 304,
+        "end_exclusive": 411
+      },
+      "seven_dimensions": true
+    },
+    {
+      "id": "B3C5-P010-S04-cb7071fe670e",
+      "sha256": "cb7071fe670edad9c6141e7596537348a2860c09f5f49ee69bf5d077b55c1c61",
+      "span": {
+        "start_inclusive": 412,
+        "end_exclusive": 690
+      },
+      "seven_dimensions": true
+    },
+    {
+      "id": "B3C5-P011-S01-78c40d5a4be3",
+      "sha256": "78c40d5a4be3e2c671eb7e7f306f7e32fe7df90186f6eb40a6b515d7e9e247a2",
+      "span": {
+        "start_inclusive": 0,
+        "end_exclusive": 115
+      },
+      "seven_dimensions": true
+    },
+    {
+      "id": "B3C5-P011-S02-b0b6e7388678",
+      "sha256": "b0b6e738867893a2dc9334bffbc62b8173543e8bfbd8d030e239f971ebc373cb",
+      "span": {
+        "start_inclusive": 116,
+        "end_exclusive": 352
+      },
+      "seven_dimensions": true
+    },
+    {
+      "id": "B3C5-P012-S01-3760ee8280ee",
+      "sha256": "3760ee8280ee28dbfa9f726f093360eb36dd1db25d34d0c34b1ac83f8c3d958d",
+      "span": {
+        "start_inclusive": 0,
+        "end_exclusive": 181
+      },
+      "seven_dimensions": true
+    }
+  ],
+  "new_complete_sentences": 11,
+  "old_complete_sentences": 213,
+  "total_unique_complete_sentences": 224,
+  "dossiers": 19,
+  "all_sample_source_paragraphs_checked": 66,
+  "n12_omitted_excerpt_segments_not_counted": 3,
+  "sample_registry": [
+    {
+      "stage": "R03",
+      "sentences": 11,
+      "dossiers": 3,
+      "file_sha256": "e4d043de034c650c5e191cac9a1cccb2dfa2325ba0eff2b000fbad785c156d9c",
+      "file_sha256_matches": true
+    },
+    {
+      "stage": "N04",
+      "sentences": 22,
+      "dossiers": 2,
+      "file_sha256": "cdf0538191a5edf9548e5fb956f865652b317d222addc16f8b0f58c1d6727601",
+      "file_sha256_matches": true
+    },
+    {
+      "stage": "N06",
+      "sentences": 14,
+      "dossiers": 1,
+      "file_sha256": "855cde9e970796c27baa3f14b3d356b990fbdbd149475cde2ed5a37bfb9fbbb5",
+      "file_sha256_matches": true
+    },
+    {
+      "stage": "N07",
+      "sentences": 20,
+      "dossiers": 1,
+      "file_sha256": "eeaedb804cda09c95deb0916b10b16bccc78cea1c47f15b1e427c559cbfd5eae",
+      "file_sha256_matches": true
+    },
+    {
+      "stage": "N08",
+      "sentences": 18,
+      "dossiers": 1,
+      "file_sha256": "da680caaf0ff3fa169087fbc70061236940bf932f2e5fd65c5115f993ad1cead",
+      "file_sha256_matches": true
+    },
+    {
+      "stage": "N09",
+      "sentences": 15,
+      "dossiers": 1,
+      "file_sha256": "2f51da6092115b8c4c013439ec8d6d43922e8077a0aa6605d0afcdd329cd593a",
+      "file_sha256_matches": true
+    },
+    {
+      "stage": "N10",
+      "sentences": 13,
+      "dossiers": 1,
+      "file_sha256": "625a101ecefb52f1d8cf564ad7d5eafdc2a2e028dcf6ccb2781e3b3e13a1c6a7",
+      "file_sha256_matches": true
+    },
+    {
+      "stage": "N11",
+      "sentences": 15,
+      "dossiers": 1,
+      "file_sha256": "416b3558aa843428bb80ae92ef461b20f242003fedba62faa2cf2b1c70ced7e7",
+      "file_sha256_matches": true
+    },
+    {
+      "stage": "N12",
+      "sentences": 16,
+      "dossiers": 1,
+      "file_sha256": "be062c48c9d6ebe4bb7290a1c99a8939edbaef3c64b6022451c1736eca64fc72",
+      "file_sha256_matches": true
+    },
+    {
+      "stage": "N13",
+      "sentences": 15,
+      "dossiers": 1,
+      "file_sha256": "b93968b3965acde70981f408703892b068b0c1a3138c35811ccc6ebea30581f1",
+      "file_sha256_matches": true
+    },
+    {
+      "stage": "N14",
+      "sentences": 10,
+      "dossiers": 1,
+      "file_sha256": "512b36a3a226313f545b76944a6e5ea928ff2e55d8ccdba74d6d3442f1090997",
+      "file_sha256_matches": true
+    },
+    {
+      "stage": "N15",
+      "sentences": 11,
+      "dossiers": 1,
+      "file_sha256": "5b6cd2d30d4011e0e9cc9d585259cc8ef1f6f0c85b2a684949aac37c03f52832",
+      "file_sha256_matches": true
+    },
+    {
+      "stage": "N16",
+      "sentences": 10,
+      "dossiers": 1,
+      "file_sha256": "95873d5e5044b21d60e3b1c81271cfbaf56e9778e8aeaff8e8a9677304a01955",
+      "file_sha256_matches": true
+    },
+    {
+      "stage": "N17",
+      "sentences": 12,
+      "dossiers": 1,
+      "file_sha256": "72cd7436563160d650409869e7ac3ef7f981bf366bbe31c018fe17d10aab54e5",
+      "file_sha256_matches": true
+    },
+    {
+      "stage": "N18",
+      "sentences": 11,
+      "dossiers": 1,
+      "file_sha256": "07fd248575445dbad5913eb1f27fbf0cbab550a71b3fbbeadd2442abf3b648ce",
+      "file_sha256_matches": true
+    },
+    {
+      "stage": "N19",
+      "sentences": 11,
+      "dossiers": 1,
+      "file_sha256": "38c164538592ba3bf871d8757438f05ab5d4c58bae07e5a94e155e10210cce4f",
+      "file_sha256_matches": true
+    }
+  ],
+  "all_sentence_hashes": [
+    {
+      "stage": "R03",
+      "id": "PREF-P006-S04-5c3005129c8f",
+      "sha256": "5c3005129c8f8c22fa367b9d1d5b386ce2be4a13c4a5e494ed8f94a548d609cf",
+      "source_span_match": true
+    },
+    {
+      "stage": "R03",
+      "id": "PREF-P006-S05-bcfbb89897ff",
+      "sha256": "bcfbb89897ff41e3bd56a9f514d705fe41bbb33ba4ae8250ceda66aa2b82524f",
+      "source_span_match": true
+    },
+    {
+      "stage": "R03",
+      "id": "PREF-P006-S06-4a89ada078ea",
+      "sha256": "4a89ada078ea53e3bfe9ddb9f35aa05511debf9953a828bc71f6fc7520597b4a",
+      "source_span_match": true
+    },
+    {
+      "stage": "R03",
+      "id": "PREF-P006-S07-e34824dd8b59",
+      "sha256": "e34824dd8b5913b5c381c2e503e51891aa146320f43cb75c538fa48def7ec8ef",
+      "source_span_match": true
+    },
+    {
+      "stage": "R03",
+      "id": "B1C1-P011-S01-3bb7f051f6a6",
+      "sha256": "3bb7f051f6a64141a626d581a6de855df30e01894cab00de1e1d76eb2df2de95",
+      "source_span_match": true
+    },
+    {
+      "stage": "R03",
+      "id": "B1C1-P011-S02-81567f92f0f4",
+      "sha256": "81567f92f0f46d9bf161f35f34b3771e4ecdc4aad279a465a36c5434d3c7f0ad",
+      "source_span_match": true
+    },
+    {
+      "stage": "R03",
+      "id": "B1C1-P011-S03-3254bd90bdd3",
+      "sha256": "3254bd90bdd388ffae3ac3f5baab5a135895fb6cc40e47530b8222b36437af8e",
+      "source_span_match": true
+    },
+    {
+      "stage": "R03",
+      "id": "B1C1-P011-S04-40de7a9fcf50",
+      "sha256": "40de7a9fcf501e0764827afb22c84d0c6de96d74f7e86b2466d82531ff1d18bf",
+      "source_span_match": true
+    },
+    {
+      "stage": "R03",
+      "id": "B1C1-P021-S01-89438237be32",
+      "sha256": "89438237be326f3add6a2cf8746edf0d79143c31437e2dc93be2957d388f2bdc",
+      "source_span_match": true
+    },
+    {
+      "stage": "R03",
+      "id": "B1C1-P021-S02-e374710190e9",
+      "sha256": "e374710190e9e25003bec45180cb7ff54fce5f9f57e385b7375120e2beb33b1a",
+      "source_span_match": true
+    },
+    {
+      "stage": "R03",
+      "id": "B1C1-P021-S03-2a2d67323728",
+      "sha256": "2a2d673237286917b30f107721ecf805f8ff0c5b969362d80f8c092b490d0bb0",
+      "source_span_match": true
+    },
+    {
+      "stage": "N04",
+      "id": "B3C3-P016-S01-3896d9f57d04",
+      "sha256": "3896d9f57d04424af8df10f064644aab456d406e89e36343554d7351d45f47bb",
+      "source_span_match": true
+    },
+    {
+      "stage": "N04",
+      "id": "B3C3-P016-S02-d2748a7c059f",
+      "sha256": "d2748a7c059fbfb9922f784c547215f02d4f740cc8c655856292f03a2c25d387",
+      "source_span_match": true
+    },
+    {
+      "stage": "N04",
+      "id": "B3C3-P016-S03-5382cb3c1aff",
+      "sha256": "5382cb3c1affa2bbadae9f205bfe931ac90e45f05785ba5e0875cc3e736e03fa",
+      "source_span_match": true
+    },
+    {
+      "stage": "N04",
+      "id": "B3C3-P016-S04-d756e4f19de7",
+      "sha256": "d756e4f19de73766d357cd67bb04cf40d87c8d1227c6b20a721c1b59f46596ec",
+      "source_span_match": true
+    },
+    {
+      "stage": "N04",
+      "id": "B3C4-P024-S01-c6ef157dcfcb",
+      "sha256": "c6ef157dcfcbf3132b68418862584fea3602869a05b187a4d113ca43f6d97901",
+      "source_span_match": true
+    },
+    {
+      "stage": "N04",
+      "id": "B3C4-P024-S02-ec31a09b98db",
+      "sha256": "ec31a09b98db4f386d5e32fe4822aeb51557f2017acc4a6f34cc0c2b3b362383",
+      "source_span_match": true
+    },
+    {
+      "stage": "N04",
+      "id": "B3C4-P025-S01-4b9c4ce97a45",
+      "sha256": "4b9c4ce97a45379e0e545a0017fb0a3f0c784b70d25562ac1de215bee19b7f1a",
+      "source_span_match": true
+    },
+    {
+      "stage": "N04",
+      "id": "B3C4-P025-S02-6d304f472c40",
+      "sha256": "6d304f472c40bcfbcfa8753797e178efa1bea699333cc9296223a413b42b50ed",
+      "source_span_match": true
+    },
+    {
+      "stage": "N04",
+      "id": "B3C4-P025-S03-51ef841d9908",
+      "sha256": "51ef841d99085b1f0b64c2b569623e1c703d403aacac89d29f129ce654da7473",
+      "source_span_match": true
+    },
+    {
+      "stage": "N04",
+      "id": "B3C4-P025-S04-b4a34556372f",
+      "sha256": "b4a34556372fc5a03401fc6ef8d3b12e393f3d2f0c6c27d716a65a699d5e63f2",
+      "source_span_match": true
+    },
+    {
+      "stage": "N04",
+      "id": "B3C4-P025-S05-c5c5b706fd20",
+      "sha256": "c5c5b706fd207a5c428e851c24d738ff5fb7c8151857818e4572d8e974188c1a",
+      "source_span_match": true
+    },
+    {
+      "stage": "N04",
+      "id": "B3C4-P026-S01-268ce7247cf3",
+      "sha256": "268ce7247cf3752452089ba931c6f224e5a3ff5b73e6ef3886f900b68abcab8c",
+      "source_span_match": true
+    },
+    {
+      "stage": "N04",
+      "id": "B3C4-P026-S02-c4cefe788421",
+      "sha256": "c4cefe7884213859ebe65205a94ebc180c6ccbb2d36cdc907f7778f08ce55f87",
+      "source_span_match": true
+    },
+    {
+      "stage": "N04",
+      "id": "B3C4-P026-S03-308b0b1a4e51",
+      "sha256": "308b0b1a4e518287aafd867fbf2a186080740ac162002ed28e49e8d3c54438e8",
+      "source_span_match": true
+    },
+    {
+      "stage": "N04",
+      "id": "B3C4-P026-S04-7bb2000835a0",
+      "sha256": "7bb2000835a0420c464cffb6020b5637dd8dd44d4cda449253b2b19f1a785e95",
+      "source_span_match": true
+    },
+    {
+      "stage": "N04",
+      "id": "B3C4-P026-S05-04476a1f3824",
+      "sha256": "04476a1f382434e821eec921f36f816cfa772f06bbae73ea3c9513bc3d9e842b",
+      "source_span_match": true
+    },
+    {
+      "stage": "N04",
+      "id": "B3C4-P026-S06-d2e5c82d01a8",
+      "sha256": "d2e5c82d01a86c973696abaedbe9cdb16033c909a3988995a06db116b26f2a0b",
+      "source_span_match": true
+    },
+    {
+      "stage": "N04",
+      "id": "B3C4-P026-S07-2a15dbafd07f",
+      "sha256": "2a15dbafd07fd6d53a182bec16b78dcb52423c1bb57c87836ee02bb417df703c",
+      "source_span_match": true
+    },
+    {
+      "stage": "N04",
+      "id": "B3C4-P026-S08-66424946d2cc",
+      "sha256": "66424946d2cc2b070011c81b5a12cfe2f1c1e7400cbc8df63c59abe697aa2986",
+      "source_span_match": true
+    },
+    {
+      "stage": "N04",
+      "id": "B3C4-P026-S09-cc80054bb230",
+      "sha256": "cc80054bb230dfadf72de3dd2d34fbe095c2073dce55544cf8ab667d85748889",
+      "source_span_match": true
+    },
+    {
+      "stage": "N04",
+      "id": "B3C4-P026-S10-e3611f9f3ae0",
+      "sha256": "e3611f9f3ae0ffe42c8f95252cd323ad86727a8a89c85ada0e6f3966dee4ae98",
+      "source_span_match": true
+    },
+    {
+      "stage": "N04",
+      "id": "B3C4-P026-S11-d020ac355486",
+      "sha256": "d020ac355486a5443678ee964aa3a5d8c38377fe0a0ab7c3cf503e03551f3fd2",
+      "source_span_match": true
+    },
+    {
+      "stage": "N06",
+      "id": "B1C2-P003-S01-0404afdabfb7",
+      "sha256": "0404afdabfb730c2c840eab9c21b0ba5a5102727f3c41af93fe546034fe4bbc0",
+      "source_span_match": true
+    },
+    {
+      "stage": "N06",
+      "id": "B1C2-P004-S01-3f2ca890f0ce",
+      "sha256": "3f2ca890f0ce6868709462a68ebb16a3516d47ba0e1f04b8e98c852c065d8fbe",
+      "source_span_match": true
+    },
+    {
+      "stage": "N06",
+      "id": "B1C2-P004-S02-8c208b7812bc",
+      "sha256": "8c208b7812bc52c957686bd1ea055ff3b7b69bce340d2ffab733ba289b8700c2",
+      "source_span_match": true
+    },
+    {
+      "stage": "N06",
+      "id": "B1C2-P004-S03-0d4fe93ce303",
+      "sha256": "0d4fe93ce30313232e5fcc3159d984d07cebe7e8497fbeb3e459c2c87d4e9312",
+      "source_span_match": true
+    },
+    {
+      "stage": "N06",
+      "id": "B1C2-P005-S01-13867d8dee19",
+      "sha256": "13867d8dee196088aab5613a11332fdeb7297e845b7e5bcfc2e14198f97ff40c",
+      "source_span_match": true
+    },
+    {
+      "stage": "N06",
+      "id": "B1C2-P006-S01-2ee0a1d25dc5",
+      "sha256": "2ee0a1d25dc56641dae7198b2cfab97690e6257c00c3c36e7fb8e480403a1436",
+      "source_span_match": true
+    },
+    {
+      "stage": "N06",
+      "id": "B1C2-P006-S02-2938406a295c",
+      "sha256": "2938406a295cf01a0ba9bf0ab6a74168aea627d97da6518cda277953879ddb7a",
+      "source_span_match": true
+    },
+    {
+      "stage": "N06",
+      "id": "B1C2-P006-S03-1a711c36e131",
+      "sha256": "1a711c36e1311049bba5f7c547cd6f5b457afb4248a8e84be1bb344bf3bbc780",
+      "source_span_match": true
+    },
+    {
+      "stage": "N06",
+      "id": "B1C2-P006-S04-900db4e2f96d",
+      "sha256": "900db4e2f96d6544061de93ee00a05219b753df73590c9b4895ee9a89a9723f8",
+      "source_span_match": true
+    },
+    {
+      "stage": "N06",
+      "id": "B1C2-P006-S05-35b07e268a63",
+      "sha256": "35b07e268a633ce6682c2cd1a5a2eacf526c7008545cefe434c6b1e0a2cc89e4",
+      "source_span_match": true
+    },
+    {
+      "stage": "N06",
+      "id": "B1C2-P006-S06-ef82c77ffe34",
+      "sha256": "ef82c77ffe341608321618d852e91784721887aa4fb3da037c37d543772d2230",
+      "source_span_match": true
+    },
+    {
+      "stage": "N06",
+      "id": "B1C2-P006-S07-da982ae9aacf",
+      "sha256": "da982ae9aacff563b5401c16b3285e5690c81ffff691fb80dd83a9316f676859",
+      "source_span_match": true
+    },
+    {
+      "stage": "N06",
+      "id": "B1C2-P006-S08-63cad1527dda",
+      "sha256": "63cad1527dda8ae726d93bb6c3981ed2b5306adffb9f38884b888265cf11857b",
+      "source_span_match": true
+    },
+    {
+      "stage": "N06",
+      "id": "B1C2-P007-S01-16b522dc0cf9",
+      "sha256": "16b522dc0cf9857a51674a8a0d44360a4b0d537b44a647aadf496a60b8cdba46",
+      "source_span_match": true
+    },
+    {
+      "stage": "N07",
+      "id": "B1C2-P018-S01-4ea13e3134a6",
+      "sha256": "4ea13e3134a62699c2e720df01aaa17a45d313a66be1f814eee30276710350bc",
+      "source_span_match": true
+    },
+    {
+      "stage": "N07",
+      "id": "B1C2-P019-S01-b95bc6d421e7",
+      "sha256": "b95bc6d421e7ee1db6f7bf7354da18e5070c25d479e8bc3fca830607594a3516",
+      "source_span_match": true
+    },
+    {
+      "stage": "N07",
+      "id": "B1C2-P019-S02-d24ee3b570d0",
+      "sha256": "d24ee3b570d0103c8279df302c34bf64b1d81f84dc2d66c04712f8e37f86aea5",
+      "source_span_match": true
+    },
+    {
+      "stage": "N07",
+      "id": "B1C2-P019-S03-22dccc117463",
+      "sha256": "22dccc11746391549bcb1aff69f6cc7b160648d3c612d672839aef9362919570",
+      "source_span_match": true
+    },
+    {
+      "stage": "N07",
+      "id": "B1C2-P020-S01-fa228b2dce9a",
+      "sha256": "fa228b2dce9ae88fba5fc64b2292bf50d57db7cc26f645000ec799c37f0d9511",
+      "source_span_match": true
+    },
+    {
+      "stage": "N07",
+      "id": "B1C2-P020-S02-5aef108a3fc7",
+      "sha256": "5aef108a3fc78dd06556e42d5231f65e1f29db78e51187ef9a62154b870a6409",
+      "source_span_match": true
+    },
+    {
+      "stage": "N07",
+      "id": "B1C2-P021-S01-b9fe7b0d292b",
+      "sha256": "b9fe7b0d292b45a13a5c5bd9f633fa997afc9047879f458381038126afe390bc",
+      "source_span_match": true
+    },
+    {
+      "stage": "N07",
+      "id": "B1C2-P022-S01-cac101192893",
+      "sha256": "cac1011928932c2cd6e905586359050cc5542a0fd6506b71e418b07f57e1878a",
+      "source_span_match": true
+    },
+    {
+      "stage": "N07",
+      "id": "B1C2-P022-S02-9528a7279606",
+      "sha256": "9528a727960614aa88a6be2f4e8e05504b160d7a18ab83df7712ef625cf53799",
+      "source_span_match": true
+    },
+    {
+      "stage": "N07",
+      "id": "B1C2-P023-S01-f05da41c3e77",
+      "sha256": "f05da41c3e77454a2ce1c248f54930b055bace15126f54fb7532c0293bfda5ba",
+      "source_span_match": true
+    },
+    {
+      "stage": "N07",
+      "id": "B1C2-P023-S02-3e9014fe6ea6",
+      "sha256": "3e9014fe6ea6b475161fbeaff64a2d809bef1fe27c19c9741f05446499560a15",
+      "source_span_match": true
+    },
+    {
+      "stage": "N07",
+      "id": "B1C2-P023-S03-834c7b2d2e50",
+      "sha256": "834c7b2d2e50a04c353f5ae5de40ee89c47d388bf144c06d38ce68cb72ceb65c",
+      "source_span_match": true
+    },
+    {
+      "stage": "N07",
+      "id": "B1C2-P023-S04-bf859d264ff1",
+      "sha256": "bf859d264ff1f06c52b53a9d6bdd7003d25bcce45d16e0c641304acf146e198b",
+      "source_span_match": true
+    },
+    {
+      "stage": "N07",
+      "id": "B1C2-P023-S05-b2e871a7a464",
+      "sha256": "b2e871a7a46406f6efe3748e0ec4acfe5e41774d7c1a6af17b0e756cbf9077ea",
+      "source_span_match": true
+    },
+    {
+      "stage": "N07",
+      "id": "B1C2-P023-S06-756b8a6640ed",
+      "sha256": "756b8a6640edef9dcbdba4d185eb2176f7f7d6ad595ead96f81f98fa22824794",
+      "source_span_match": true
+    },
+    {
+      "stage": "N07",
+      "id": "B1C2-P023-S07-74678cfaadcc",
+      "sha256": "74678cfaadcc764e077e284713ac774f6d3cc8ef66f2152d9d6b976a7335c510",
+      "source_span_match": true
+    },
+    {
+      "stage": "N07",
+      "id": "B1C2-P023-S08-111f5e8b43f8",
+      "sha256": "111f5e8b43f889e7a270c718752b724efebb5cc5800b2fb9987d6ea3d68bdf28",
+      "source_span_match": true
+    },
+    {
+      "stage": "N07",
+      "id": "B1C2-P023-S09-669ff079113c",
+      "sha256": "669ff079113c897a7eaba24b4582dabfbaad1ab7bd4906ee490493ee610b5371",
+      "source_span_match": true
+    },
+    {
+      "stage": "N07",
+      "id": "B1C2-P024-S01-ca4f2489a2d9",
+      "sha256": "ca4f2489a2d92273d9d355e9eebb9acb7c4e540ae5517e1e188bb0a03b8de69e",
+      "source_span_match": true
+    },
+    {
+      "stage": "N07",
+      "id": "B1C2-P024-S02-1b046260f268",
+      "sha256": "1b046260f268d8c0e2d539fd4424519db0bd5428461255a8ffa344e7cefa28a0",
+      "source_span_match": true
+    },
+    {
+      "stage": "N08",
+      "id": "B2C3-P021-S01-12172d3dde69",
+      "sha256": "12172d3dde6969df63613b75f09bf69a529dcc605dfa319d8aa4afb899993788",
+      "source_span_match": true
+    },
+    {
+      "stage": "N08",
+      "id": "B2C3-P021-S02-5fb0dd29895a",
+      "sha256": "5fb0dd29895a118eb9b8214453aaac364e5ab29adb8733fba770b1b29e4bb3a8",
+      "source_span_match": true
+    },
+    {
+      "stage": "N08",
+      "id": "B2C3-P021-S03-c7b183192006",
+      "sha256": "c7b1831920068d6fcf389030ce3c5314a1e2c8434a9a2f572bbb4b6229a6ce39",
+      "source_span_match": true
+    },
+    {
+      "stage": "N08",
+      "id": "B2C3-P022-S01-dc4cf83ef63a",
+      "sha256": "dc4cf83ef63a9f811a18358abb66f0d35586899cadb2775f547dc24458387f03",
+      "source_span_match": true
+    },
+    {
+      "stage": "N08",
+      "id": "B2C3-P022-S02-fed68f8b0826",
+      "sha256": "fed68f8b082659e1ddc9b602d6004ac7ce144b57014590f4652b71c3fe21a770",
+      "source_span_match": true
+    },
+    {
+      "stage": "N08",
+      "id": "B2C3-P022-S03-405d86a0b7af",
+      "sha256": "405d86a0b7af2279754c435304f36db749f3295b6c41d2d3cfe408cf3b82ba0d",
+      "source_span_match": true
+    },
+    {
+      "stage": "N08",
+      "id": "B2C3-P022-S04-aff47a7954ff",
+      "sha256": "aff47a7954ff0088f0a07993978ab37f79f99db868f158bdbef4b970da069bfc",
+      "source_span_match": true
+    },
+    {
+      "stage": "N08",
+      "id": "B2C3-P023-S01-64d0489f78ce",
+      "sha256": "64d0489f78ce39f08f0cd09e258c9d9b567a5cd1586c414bbfe21fecb213813c",
+      "source_span_match": true
+    },
+    {
+      "stage": "N08",
+      "id": "B2C3-P023-S02-2bb75bf4af1c",
+      "sha256": "2bb75bf4af1c3828c4d5d2c0409b905d45265a5c65e002893f1f26d850c1a920",
+      "source_span_match": true
+    },
+    {
+      "stage": "N08",
+      "id": "B2C3-P023-S03-6ec46bbe27fb",
+      "sha256": "6ec46bbe27fbe8ca4b8f928cc99768abca25f066567c44efbd3d5c6992cb0d1b",
+      "source_span_match": true
+    },
+    {
+      "stage": "N08",
+      "id": "B2C3-P024-S01-12568784285a",
+      "sha256": "12568784285ae613dd9053b05e179e529f3fe43ab84d337f6fb56891bc2d720c",
+      "source_span_match": true
+    },
+    {
+      "stage": "N08",
+      "id": "B2C3-P024-S02-9605283de693",
+      "sha256": "9605283de693fa52237384721430d4851076396c4fdbdbed5dab3779f8a03856",
+      "source_span_match": true
+    },
+    {
+      "stage": "N08",
+      "id": "B2C3-P024-S03-3489301b0f25",
+      "sha256": "3489301b0f250b242b66ec29cbf2d9972ec8ba9aae8bf55e629d25b481203726",
+      "source_span_match": true
+    },
+    {
+      "stage": "N08",
+      "id": "B2C3-P024-S04-cd509e69487f",
+      "sha256": "cd509e69487f7a59cfb2ce8a0219a0bd2d7694cb0a408532ff712f97a55b2c19",
+      "source_span_match": true
+    },
+    {
+      "stage": "N08",
+      "id": "B2C3-P024-S05-261315908f7f",
+      "sha256": "261315908f7fd61e747091acd8616b8f075b1463adc3122267a41340cb9d9e81",
+      "source_span_match": true
+    },
+    {
+      "stage": "N08",
+      "id": "B2C3-P024-S06-23745c8e09e4",
+      "sha256": "23745c8e09e4a678b8bbef339d43b969fcc4b1111a0dbcdd3e83c8fb89cdb4cc",
+      "source_span_match": true
+    },
+    {
+      "stage": "N08",
+      "id": "B2C3-P024-S07-ae6acf39496c",
+      "sha256": "ae6acf39496cd91c1955c032249232f8c55b8e4faa20e33983fa6637e5b61eac",
+      "source_span_match": true
+    },
+    {
+      "stage": "N08",
+      "id": "B2C3-P024-S08-020fb6d930cc",
+      "sha256": "020fb6d930ccb51dab956425ebf668a96e73fb389884601fcc0d3519a5f026c6",
+      "source_span_match": true
+    },
+    {
+      "stage": "N09",
+      "id": "B2C3-P034-S01-0e9ab6deefda",
+      "sha256": "0e9ab6deefda7e91c05c40d8676ee4a72f111f002f8b57bddf01046f8b6bae0f",
+      "source_span_match": true
+    },
+    {
+      "stage": "N09",
+      "id": "B2C3-P035-S01-94794fab41f1",
+      "sha256": "94794fab41f1cd3e62d77c0aa9f195141c6193597c08f216b6e41e461a409c3d",
+      "source_span_match": true
+    },
+    {
+      "stage": "N09",
+      "id": "B2C3-P035-S02-a96baaf6a57a",
+      "sha256": "a96baaf6a57aad0224e9a38ed11552cc13812b0c032d4e0307a7880fb0937f2e",
+      "source_span_match": true
+    },
+    {
+      "stage": "N09",
+      "id": "B2C3-P035-S03-78abd201c021",
+      "sha256": "78abd201c021b8876772d8fa904be7442ec1fb7872c10a163eedaff87b2bc62d",
+      "source_span_match": true
+    },
+    {
+      "stage": "N09",
+      "id": "B2C3-P035-S04-b0e1db18da67",
+      "sha256": "b0e1db18da67dda17f7c5b71b6a86a27a0896297af955cbb961149086782553c",
+      "source_span_match": true
+    },
+    {
+      "stage": "N09",
+      "id": "B2C3-P035-S05-cd0f0d4125d8",
+      "sha256": "cd0f0d4125d8d7d81261dae863a2d43ac957a8daf8f3ec97a84c092026e34b91",
+      "source_span_match": true
+    },
+    {
+      "stage": "N09",
+      "id": "B2C3-P036-S01-b3f2a0ddb1f3",
+      "sha256": "b3f2a0ddb1f33292a91b9bbcf05ed8b6d6b7221914c6b4b6b74cfef2269798a7",
+      "source_span_match": true
+    },
+    {
+      "stage": "N09",
+      "id": "B2C3-P036-S02-dae685e364db",
+      "sha256": "dae685e364db102221f62f9367df448c02888741b7b55ef5a9bc9b846ff487a5",
+      "source_span_match": true
+    },
+    {
+      "stage": "N09",
+      "id": "B2C3-P036-S03-d18c441e042b",
+      "sha256": "d18c441e042bcdf371fb5d224e6d8423f8f168c5cf693871f1482250ec9f176f",
+      "source_span_match": true
+    },
+    {
+      "stage": "N09",
+      "id": "B2C3-P036-S04-9eaa088e8dda",
+      "sha256": "9eaa088e8dda14eec76a3b650bd6bf68e8abee2d4b7d41c5c7f934b703107c1a",
+      "source_span_match": true
+    },
+    {
+      "stage": "N09",
+      "id": "B2C3-P036-S05-d4179faae810",
+      "sha256": "d4179faae810cb53459f0865ac7d883250a346adad8004ae23375a9e6dd988c2",
+      "source_span_match": true
+    },
+    {
+      "stage": "N09",
+      "id": "B2C3-P037-S01-2babe281adfb",
+      "sha256": "2babe281adfbc79fc37229599f5f2179ad17189defc142767465a19b4653b85c",
+      "source_span_match": true
+    },
+    {
+      "stage": "N09",
+      "id": "B2C3-P037-S02-e82386627555",
+      "sha256": "e823866275559b5d9294776b46147fe425cc41384a96a11e4703c2048dca5530",
+      "source_span_match": true
+    },
+    {
+      "stage": "N09",
+      "id": "B2C3-P037-S03-76a09ab39f35",
+      "sha256": "76a09ab39f3555b5f4f4d7fc9dbc57e1ec89ed426648c9e8ebf6a4a5009bc6f7",
+      "source_span_match": true
+    },
+    {
+      "stage": "N09",
+      "id": "B2C3-P037-S04-eab08c708ae2",
+      "sha256": "eab08c708ae2c0c2d177a3cc57062a67238e26c1b39386aac406a4b3d4629767",
+      "source_span_match": true
+    },
+    {
+      "stage": "N10",
+      "id": "B3C1-P015-S01-1787cca30857",
+      "sha256": "1787cca308575e7e1d86a1bddc06c3839eaaa42841947ce2c8c4385a45e21d31",
+      "source_span_match": true
+    },
+    {
+      "stage": "N10",
+      "id": "B3C1-P015-S02-51e4b0dc0c3f",
+      "sha256": "51e4b0dc0c3f32e5869fca175fb4751994b622a24c02c3ec8c13632c235d94a8",
+      "source_span_match": true
+    },
+    {
+      "stage": "N10",
+      "id": "B3C1-P016-S01-68b7c86e2a25",
+      "sha256": "68b7c86e2a25de12576f05c2cb8f58806892449572a3c55bc7514ab1906014c5",
+      "source_span_match": true
+    },
+    {
+      "stage": "N10",
+      "id": "B3C1-P017-S01-b53e84bd5bd4",
+      "sha256": "b53e84bd5bd4a31812023199d90832fd4cb7d0ee74bec643d0699e4c847e8751",
+      "source_span_match": true
+    },
+    {
+      "stage": "N10",
+      "id": "B3C1-P017-S02-ec18b9c750c7",
+      "sha256": "ec18b9c750c7976f48eff233b26d789e613c08b41da611ada455563f6bec6b55",
+      "source_span_match": true
+    },
+    {
+      "stage": "N10",
+      "id": "B3C1-P017-S03-5d521638c40e",
+      "sha256": "5d521638c40e830ccf4cae6c0f9cc66dfdbeca1192e79873fe8401740a0261d3",
+      "source_span_match": true
+    },
+    {
+      "stage": "N10",
+      "id": "B3C1-P018-S01-afde14099877",
+      "sha256": "afde14099877bad8b490d1d8d9f5725bb75de11ea96473dd4c8823320b22c4e9",
+      "source_span_match": true
+    },
+    {
+      "stage": "N10",
+      "id": "B3C1-P018-S02-4cba4358f67e",
+      "sha256": "4cba4358f67ebe238ca8ed40b52c36fb4e69b4348f509a98828ce4c4d67d80b0",
+      "source_span_match": true
+    },
+    {
+      "stage": "N10",
+      "id": "B3C1-P018-S03-8f7a424af955",
+      "sha256": "8f7a424af955b6b9fd58e2625b123ab61bebdb167807d71df022ceb9ea4e7a86",
+      "source_span_match": true
+    },
+    {
+      "stage": "N10",
+      "id": "B3C1-P019-S01-f22e2536e50a",
+      "sha256": "f22e2536e50a4c90b028b750b2b5c950be5c7f67e900810111d6473fe4fe82d4",
+      "source_span_match": true
+    },
+    {
+      "stage": "N10",
+      "id": "B3C1-P019-S02-10b6ce139a4b",
+      "sha256": "10b6ce139a4b1fcade8902ef169ddb8ca888f0516abb6e1992c27f2a341dfd7e",
+      "source_span_match": true
+    },
+    {
+      "stage": "N10",
+      "id": "B3C1-P020-S01-f0ac8ecf7820",
+      "sha256": "f0ac8ecf7820858afc27b87663327f7da2d85d22dee71bd225bbedb279b7018f",
+      "source_span_match": true
+    },
+    {
+      "stage": "N10",
+      "id": "B3C1-P020-S02-7fcb5ee1fc2e",
+      "sha256": "7fcb5ee1fc2ed5f2b278699749a02f81077731de8e69355739c6b832c9ed76af",
+      "source_span_match": true
+    },
+    {
+      "stage": "N11",
+      "id": "B3C2-P003-S01-e6b425928fe6",
+      "sha256": "e6b425928fe64ae150b2cbc4f7ce55e0a994746ab910201858fc42e76bdbba1f",
+      "source_span_match": true
+    },
+    {
+      "stage": "N11",
+      "id": "B3C2-P003-S02-132435d23b01",
+      "sha256": "132435d23b01a3899c41a376e55d499113172bb093a917b276fc3937fd4414f7",
+      "source_span_match": true
+    },
+    {
+      "stage": "N11",
+      "id": "B3C2-P003-S03-a3382b7741d4",
+      "sha256": "a3382b7741d4b75014ca63525ec9a2826e97e200dad0fe465bba90f68b4826e4",
+      "source_span_match": true
+    },
+    {
+      "stage": "N11",
+      "id": "B3C2-P004-S01-25eed18fa0cb",
+      "sha256": "25eed18fa0cb0ae2d6a4533c9b6c56c843eceb1725ce37ab1fbb0431ec1d3392",
+      "source_span_match": true
+    },
+    {
+      "stage": "N11",
+      "id": "B3C2-P005-S01-da15007f5125",
+      "sha256": "da15007f5125dbf52faeca212e8f3e0b7a4f31ab15c485da8139c7622f77ea6f",
+      "source_span_match": true
+    },
+    {
+      "stage": "N11",
+      "id": "B3C2-P006-S01-c83ad8cbe9fd",
+      "sha256": "c83ad8cbe9fd7d76f6d01cc182ddadbe9ef0d889e4347d91e956e8b2c7381119",
+      "source_span_match": true
+    },
+    {
+      "stage": "N11",
+      "id": "B3C2-P006-S02-3ccaa049876b",
+      "sha256": "3ccaa049876b458bec93124427eb9c6b97c01d5429c26befca44c5faf863cd3d",
+      "source_span_match": true
+    },
+    {
+      "stage": "N11",
+      "id": "B3C2-P006-S03-24376a6c4d55",
+      "sha256": "24376a6c4d5599af8f6bdc536901c3c542da366695c5830a4d183f765e3d794d",
+      "source_span_match": true
+    },
+    {
+      "stage": "N11",
+      "id": "B3C2-P006-S04-1a0d55e5ca28",
+      "sha256": "1a0d55e5ca2861f99c1b4d500803f5680dc18b123147c67a77c1b1ca09b7a04a",
+      "source_span_match": true
+    },
+    {
+      "stage": "N11",
+      "id": "B3C2-P006-S05-50bfa51c446d",
+      "sha256": "50bfa51c446deaf1fcbc77a5b11de5898b6000c125b6f20f3e48a4961c46087d",
+      "source_span_match": true
+    },
+    {
+      "stage": "N11",
+      "id": "B3C2-P007-S01-32bcd88a33ee",
+      "sha256": "32bcd88a33eeb3f9a783478af2b2c62cb4256dbf188186bfb411a220a03a263f",
+      "source_span_match": true
+    },
+    {
+      "stage": "N11",
+      "id": "B3C2-P007-S02-bf36e9c5dc25",
+      "sha256": "bf36e9c5dc253fb147aa3dd17cbd4ce014576b9d6c42a249b3383cf3953cc8b0",
+      "source_span_match": true
+    },
+    {
+      "stage": "N11",
+      "id": "B3C2-P008-S01-50cd589221e0",
+      "sha256": "50cd589221e002af15332857c297edbc8227924a86090726a402aec511620620",
+      "source_span_match": true
+    },
+    {
+      "stage": "N11",
+      "id": "B3C2-P008-S02-628a70a27abe",
+      "sha256": "628a70a27abe6f7e7d71e5b70e3e85167250e487b08ac067613e869edf33c3a9",
+      "source_span_match": true
+    },
+    {
+      "stage": "N11",
+      "id": "B3C2-P008-S03-47adbc797da7",
+      "sha256": "47adbc797da7a231ad163472815d152c35160a865e6cfc899c3741d13cd6aa22",
+      "source_span_match": true
+    },
+    {
+      "stage": "N12",
+      "id": "B3C3-P003-S01-cfaf0d8fcf3b",
+      "sha256": "cfaf0d8fcf3bd565f1cdc64a71c66c106aa0a7ede0900064d28fc688c10435d4",
+      "source_span_match": true
+    },
+    {
+      "stage": "N12",
+      "id": "B3C3-P003-S02-572dd0c36569",
+      "sha256": "572dd0c36569942eabf21ea79bafebde51bf2c08605e5a79568ec92a10b45a59",
+      "source_span_match": true
+    },
+    {
+      "stage": "N12",
+      "id": "B3C3-P003-S03-650237ec5298",
+      "sha256": "650237ec5298632593413532da3aaa15168f42a8c7337956a085e5ebfea7b36d",
+      "source_span_match": true
+    },
+    {
+      "stage": "N12",
+      "id": "B3C3-P003-S04-c8ae2b9c8415",
+      "sha256": "c8ae2b9c8415315f112a9de29de3b1845266bdb0f4feaf5a91486053191cc3fd",
+      "source_span_match": true
+    },
+    {
+      "stage": "N12",
+      "id": "B3C3-P004-S01-492edbf3976f",
+      "sha256": "492edbf3976f70ef113f25c1e78f59b5d874b57430afb400682d9b69ca6ea9c2",
+      "source_span_match": true
+    },
+    {
+      "stage": "N12",
+      "id": "B3C3-P004-S02-77287232f843",
+      "sha256": "77287232f84399184f1cdeeb57ee12fc86dff25cb0081d05404889d42e89aa94",
+      "source_span_match": true
+    },
+    {
+      "stage": "N12",
+      "id": "B3C3-P004-S03-f9e80677c9ad",
+      "sha256": "f9e80677c9ad95ef5b6c9587f849243951fe9780f7f6e2f6e857a40a9757aedd",
+      "source_span_match": true
+    },
+    {
+      "stage": "N12",
+      "id": "B3C3-P004-S04-1b5e42212ce7",
+      "sha256": "1b5e42212ce788a8ba4e99e9bc5ff5a9ea2ae46aa8a1914006a40b48bbb8e46d",
+      "source_span_match": true
+    },
+    {
+      "stage": "N12",
+      "id": "B3C3-P004-S05-39dd84b4e54d",
+      "sha256": "39dd84b4e54dcb73d163b220ffb0a9490d697396b765ea803b706743c9b6b911",
+      "source_span_match": true
+    },
+    {
+      "stage": "N12",
+      "id": "B3C3-P004-S06-6d7950116e65",
+      "sha256": "6d7950116e654e43f36c2c03d5d9e21dff34480424ab6fd11ceef70c529a5304",
+      "source_span_match": true
+    },
+    {
+      "stage": "N12",
+      "id": "B3C3-P004-S07-2a6b8b7b016e",
+      "sha256": "2a6b8b7b016e8ddc697ff8f0acbad2e81feb0d3ae163c17cd88c6328b89df393",
+      "source_span_match": true
+    },
+    {
+      "stage": "N12",
+      "id": "B3C3-P006-S01-5909029085b8",
+      "sha256": "5909029085b8c9a806a4c003af796052d6f7d61606a1c304fb60ad9abe38d128",
+      "source_span_match": true
+    },
+    {
+      "stage": "N12",
+      "id": "B3C3-P006-S02-7396e7857fb4",
+      "sha256": "7396e7857fb4758213ab3d5dd36d554cdd9df1af7d641d55df2fc8136464387d",
+      "source_span_match": true
+    },
+    {
+      "stage": "N12",
+      "id": "B3C3-P006-S03-39ec66c63eab",
+      "sha256": "39ec66c63eabfad85f82ccdf39c01fc71a8f2bd30c106dfb2ad3b099a04b4ba2",
+      "source_span_match": true
+    },
+    {
+      "stage": "N12",
+      "id": "B3C3-P006-S04-7d6f6dc9acaf",
+      "sha256": "7d6f6dc9acaff5e196ed7f23e4fc21b70ffe2d72e0572fe1f12635dd51411de0",
+      "source_span_match": true
+    },
+    {
+      "stage": "N12",
+      "id": "B3C3-P006-S05-a2631ce45ef9",
+      "sha256": "a2631ce45ef9169256efc82da8edf97c8c9191f4edf6178e2feda03f4994d8eb",
+      "source_span_match": true
+    },
+    {
+      "stage": "N13",
+      "id": "B2C2-P006-S01-f178822eaf74",
+      "sha256": "f178822eaf745234e95063b98f9ce5d2186a07f40171344dca521013c55e7a45",
+      "source_span_match": true
+    },
+    {
+      "stage": "N13",
+      "id": "B2C2-P006-S02-6710c1a8c91d",
+      "sha256": "6710c1a8c91d7b96ad24cb7ccb39192ea34e93756be51152838b134ab52b1b75",
+      "source_span_match": true
+    },
+    {
+      "stage": "N13",
+      "id": "B2C2-P006-S03-70b1a56ea463",
+      "sha256": "70b1a56ea4639f84df6cf5d679738d1f0bf8a0c87398e81aca334039191e62c5",
+      "source_span_match": true
+    },
+    {
+      "stage": "N13",
+      "id": "B2C2-P006-S04-ab6b7e808c68",
+      "sha256": "ab6b7e808c68a18fca5462188359a1c4d6ad38d840a2d8c495574dfc2534ac34",
+      "source_span_match": true
+    },
+    {
+      "stage": "N13",
+      "id": "B2C2-P006-S05-f158c3a91b44",
+      "sha256": "f158c3a91b443ffbe11bf447f17b19e752b7e30d674308a4aaa72e6d49434ec0",
+      "source_span_match": true
+    },
+    {
+      "stage": "N13",
+      "id": "B2C2-P007-S01-c13e5cec48a6",
+      "sha256": "c13e5cec48a6a10cf5295f99915dacdb9355abc7876f46751fe53a8bec94f747",
+      "source_span_match": true
+    },
+    {
+      "stage": "N13",
+      "id": "B2C2-P007-S02-eba2234e89d4",
+      "sha256": "eba2234e89d4f8d965e30cd30dc25898b246bced2b8242f861b7447abd91811f",
+      "source_span_match": true
+    },
+    {
+      "stage": "N13",
+      "id": "B2C2-P007-S03-ab386c1ee993",
+      "sha256": "ab386c1ee9933e0200607faad231a086896ccf4156e401b71510912a2d04187b",
+      "source_span_match": true
+    },
+    {
+      "stage": "N13",
+      "id": "B2C2-P007-S04-4c62d0e4a561",
+      "sha256": "4c62d0e4a56174c6c1f3cab009da754b8b51f604e191423539b33993a83f11e8",
+      "source_span_match": true
+    },
+    {
+      "stage": "N13",
+      "id": "B2C2-P007-S05-779e053b4416",
+      "sha256": "779e053b44162e7506044ac463576d6a8f0d4787245cc29438e1993d35aa506b",
+      "source_span_match": true
+    },
+    {
+      "stage": "N13",
+      "id": "B2C2-P008-S01-a29713fe9293",
+      "sha256": "a29713fe9293b2408c88cb356063db9a16bc460fe49b33402d0b465d15740adb",
+      "source_span_match": true
+    },
+    {
+      "stage": "N13",
+      "id": "B2C2-P008-S02-8949a90cb8d8",
+      "sha256": "8949a90cb8d893a94cc8648faec398326545e1968aee49e686cfce9583b8e518",
+      "source_span_match": true
+    },
+    {
+      "stage": "N13",
+      "id": "B2C2-P009-S01-e9a8246933b4",
+      "sha256": "e9a8246933b410284e0682da6ea111309e20510b333e4e27e3db4184d5bd4466",
+      "source_span_match": true
+    },
+    {
+      "stage": "N13",
+      "id": "B2C2-P009-S02-3ad6e1e92ae7",
+      "sha256": "3ad6e1e92ae7c14585bf979891c731ebf61dc3d062e360995aa5de866c122d75",
+      "source_span_match": true
+    },
+    {
+      "stage": "N13",
+      "id": "B2C2-P009-S03-3f066c5c8a70",
+      "sha256": "3f066c5c8a7060edd878f963a769ec1312591813b72885a2cedd9f28791b8d78",
+      "source_span_match": true
+    },
+    {
+      "stage": "N14",
+      "id": "B1C3-P016-S01-5cfa4286e88f",
+      "sha256": "5cfa4286e88f776400f5f774c94da56c85932345692b7956b2e82dba5631180e",
+      "source_span_match": true
+    },
+    {
+      "stage": "N14",
+      "id": "B1C3-P016-S02-196d76a1a16f",
+      "sha256": "196d76a1a16fa86dc9a6b54bc25809b5b0de07642221732a04e0b522b98de7f1",
+      "source_span_match": true
+    },
+    {
+      "stage": "N14",
+      "id": "B1C3-P017-S01-0dc946e5629f",
+      "sha256": "0dc946e5629f634c68ea1962dc550e83ff7d093566269d1cdaae78ed02aaced4",
+      "source_span_match": true
+    },
+    {
+      "stage": "N14",
+      "id": "B1C3-P017-S02-c65173af4d82",
+      "sha256": "c65173af4d82dfc30beac29c8d9709e48a349c9ff245e931965da977b0dca6e5",
+      "source_span_match": true
+    },
+    {
+      "stage": "N14",
+      "id": "B1C3-P018-S01-79d5a5228b31",
+      "sha256": "79d5a5228b310ce2caa2e451000ef9041b055177a5178b2b6c82ecbf8d002dc8",
+      "source_span_match": true
+    },
+    {
+      "stage": "N14",
+      "id": "B1C3-P018-S02-7eb332292eb9",
+      "sha256": "7eb332292eb96095c6be3cf4cc7a016fbc6eeb6985beed708dceac162ab00c45",
+      "source_span_match": true
+    },
+    {
+      "stage": "N14",
+      "id": "B1C3-P018-S03-00a5572f36b4",
+      "sha256": "00a5572f36b43adfeb007f590ecb1c79026e0fbc2edb69dc58be1770861aebcc",
+      "source_span_match": true
+    },
+    {
+      "stage": "N14",
+      "id": "B1C3-P018-S04-8ea61c790db1",
+      "sha256": "8ea61c790db1d2b7370054a23a546aeea30059ee77519fa02172df6749c0c651",
+      "source_span_match": true
+    },
+    {
+      "stage": "N14",
+      "id": "B1C3-P018-S05-70dac69e294a",
+      "sha256": "70dac69e294a3dc80c524b531ab8ba4b860719fda4b8a61af189076c18207125",
+      "source_span_match": true
+    },
+    {
+      "stage": "N14",
+      "id": "B1C3-P018-S06-c4eecc63909a",
+      "sha256": "c4eecc63909a70f2991475f4e2ea7108923b283c4b54ac9f111fb772497eb6cb",
+      "source_span_match": true
+    },
+    {
+      "stage": "N15",
+      "id": "B1C2-P055-S01-42aee20a9795",
+      "sha256": "42aee20a9795cc7eaf0b0af145ac846232c18b5b3731ffa45244e94b8eeac0ae",
+      "source_span_match": true
+    },
+    {
+      "stage": "N15",
+      "id": "B1C2-P055-S02-493461436754",
+      "sha256": "49346143675441bd8e57f3bab4a32d9ecd0a231b1ef4891038ef826943e31e33",
+      "source_span_match": true
+    },
+    {
+      "stage": "N15",
+      "id": "B1C2-P060-S01-86d596702c2d",
+      "sha256": "86d596702c2d25f1e84a0640bcb282aebb564d31d06f58e06facd746cfc5a4c0",
+      "source_span_match": true
+    },
+    {
+      "stage": "N15",
+      "id": "B1C2-P060-S02-53695722f0f9",
+      "sha256": "53695722f0f9e58c4fd0901f252b3be0fa4aa40d916307c8bd8a0fde118ae06f",
+      "source_span_match": true
+    },
+    {
+      "stage": "N15",
+      "id": "B1C2-P060-S03-1a2ac14f87db",
+      "sha256": "1a2ac14f87dbebdb925fedfd46e2a1597eba45185b4cf227d5a7dc0e7bcccc0d",
+      "source_span_match": true
+    },
+    {
+      "stage": "N15",
+      "id": "B1C2-P060-S04-da04a3b3b3a3",
+      "sha256": "da04a3b3b3a3f9f3886241ef36d085744b43434fbd6bc874e962c8056921189c",
+      "source_span_match": true
+    },
+    {
+      "stage": "N15",
+      "id": "B1C2-P061-S01-8efa0ec76885",
+      "sha256": "8efa0ec76885c24eb52a8bb563733087e542a0c74180c48debf7ebb1a9b89573",
+      "source_span_match": true
+    },
+    {
+      "stage": "N15",
+      "id": "B1C2-P061-S02-3bfd89e97b43",
+      "sha256": "3bfd89e97b43a641f9f1823ab295c59e671c3184d361154780661aa58b661150",
+      "source_span_match": true
+    },
+    {
+      "stage": "N15",
+      "id": "B1C2-P061-S03-3f4df81d4228",
+      "sha256": "3f4df81d42284215d09d5d9ac0002e5fe0ee9f4dea82d17b82d6a5c61a9b161e",
+      "source_span_match": true
+    },
+    {
+      "stage": "N15",
+      "id": "B1C2-P061-S04-69b1bfa64538",
+      "sha256": "69b1bfa645380fe08b3d6a18f403c9265fef29af5e7296b3a800eb458950012b",
+      "source_span_match": true
+    },
+    {
+      "stage": "N15",
+      "id": "B1C2-P061-S05-32a64539b422",
+      "sha256": "32a64539b4228586f16e39d8b92e21f8bed108dd9dda9507fdfa99982aa90e7d",
+      "source_span_match": true
+    },
+    {
+      "stage": "N16",
+      "id": "B1C4-P004-S01-61dcf55e78b2",
+      "sha256": "61dcf55e78b23b64d01dec63792c00a2a6409e8df1371ccda9f8bd40551e0e60",
+      "source_span_match": true
+    },
+    {
+      "stage": "N16",
+      "id": "B1C4-P005-S01-4fc0141a13f4",
+      "sha256": "4fc0141a13f422a2fa3178577d1e01a6dc41aa662b185f4f51edee5fe11f999f",
+      "source_span_match": true
+    },
+    {
+      "stage": "N16",
+      "id": "B1C4-P005-S02-e6515804cd7d",
+      "sha256": "e6515804cd7d2da6797f1966aba1d03031dddfc7430c0a02689f977e55a83904",
+      "source_span_match": true
+    },
+    {
+      "stage": "N16",
+      "id": "B1C4-P005-S03-9403fe1585ea",
+      "sha256": "9403fe1585ea47fa889389b63a95b76a7efa41a68075507f2fa9892b76a3339b",
+      "source_span_match": true
+    },
+    {
+      "stage": "N16",
+      "id": "B1C4-P005-S04-fa1b48cf147e",
+      "sha256": "fa1b48cf147ed54143c90191e120f4b960412919b54252ddfb3ab749a2ae8a8f",
+      "source_span_match": true
+    },
+    {
+      "stage": "N16",
+      "id": "B1C4-P006-S01-5757162f8903",
+      "sha256": "5757162f8903a16647c060c4450cd815a19e7e0a71fb6bfe6edc33c084bc32ea",
+      "source_span_match": true
+    },
+    {
+      "stage": "N16",
+      "id": "B1C4-P007-S01-4c3dee5fb506",
+      "sha256": "4c3dee5fb506830de2887ba2b825c9c8ace5bc3bab7d1082a7ae745e66fb4736",
+      "source_span_match": true
+    },
+    {
+      "stage": "N16",
+      "id": "B1C4-P007-S02-6995f0fc0e8e",
+      "sha256": "6995f0fc0e8e7501025694b4591f85f30523121cf1dc6eca06967ab5a8e5a02c",
+      "source_span_match": true
+    },
+    {
+      "stage": "N16",
+      "id": "B1C4-P007-S03-731c2ee73f81",
+      "sha256": "731c2ee73f81cac81ead67f9144e2d148cd9b008fa678e96f59c1e187ee09e44",
+      "source_span_match": true
+    },
+    {
+      "stage": "N16",
+      "id": "B1C4-P007-S04-15346ade2bca",
+      "sha256": "15346ade2bcaaf0feb97eb003a4cba46c2437d4ce474846418c498ddb2353ec4",
+      "source_span_match": true
+    },
+    {
+      "stage": "N17",
+      "id": "B1C3-P022-S01-fb84a1bcccd0",
+      "sha256": "fb84a1bcccd09ce8241f4f3ce0a7c0bc9cae402285e81b0684273ad8ee312a88",
+      "source_span_match": true
+    },
+    {
+      "stage": "N17",
+      "id": "B1C3-P022-S02-0d9d57f4c35e",
+      "sha256": "0d9d57f4c35e026644c0bbbad7da0fb69fc509d860752454a5f6c45bf0602c4e",
+      "source_span_match": true
+    },
+    {
+      "stage": "N17",
+      "id": "B1C3-P023-S01-4e5c274a9089",
+      "sha256": "4e5c274a9089cf9ed8eef859cd4e0a09ee5bb045ccfe3e371623907b795bf3ec",
+      "source_span_match": true
+    },
+    {
+      "stage": "N17",
+      "id": "B1C3-P023-S02-f5505d002b04",
+      "sha256": "f5505d002b046b5fc15708aeab98570b7a0b21e3a160fbc2cb0337d946eaec4d",
+      "source_span_match": true
+    },
+    {
+      "stage": "N17",
+      "id": "B1C3-P023-S03-fc8116525158",
+      "sha256": "fc811652515809abfec01712157090b59ce21400cbc2d1f8cf368c65886ddbb3",
+      "source_span_match": true
+    },
+    {
+      "stage": "N17",
+      "id": "B1C3-P023-S04-9456f26252a5",
+      "sha256": "9456f26252a5f3d29b714f1d16cbd18e251044031464ba7e99c1a3a2a714ff0b",
+      "source_span_match": true
+    },
+    {
+      "stage": "N17",
+      "id": "B1C3-P023-S05-b0dbfd662de3",
+      "sha256": "b0dbfd662de3d297e4953c36f77ff119a3d870c549af5039328fe1849390d1f9",
+      "source_span_match": true
+    },
+    {
+      "stage": "N17",
+      "id": "B1C3-P023-S06-1b04cf810cfa",
+      "sha256": "1b04cf810cfa5694bd6d5f86afc81d2e67ef687d3c4f46e09ae5e46cc7857c8b",
+      "source_span_match": true
+    },
+    {
+      "stage": "N17",
+      "id": "B1C3-P023-S07-af7225841eff",
+      "sha256": "af7225841effcd2c3eb12cc55816068aa714b20698caa15ef1325c51365bea0e",
+      "source_span_match": true
+    },
+    {
+      "stage": "N17",
+      "id": "B1C3-P023-S08-249c06aa47a3",
+      "sha256": "249c06aa47a3f56f0d1199ed3c5d95695fce57ded090a2ab6a8698fe641caf0a",
+      "source_span_match": true
+    },
+    {
+      "stage": "N17",
+      "id": "B1C3-P023-S09-c91f580c3c2c",
+      "sha256": "c91f580c3c2cb09212977e0bb0bfb5593d9d0e48a570d4ccf51d146faa4f8e4a",
+      "source_span_match": true
+    },
+    {
+      "stage": "N17",
+      "id": "B1C3-P023-S10-0329f193fd8d",
+      "sha256": "0329f193fd8db4f0b82c21f1aa102fd0b72171b2994787c6b7b085669c173da7",
+      "source_span_match": true
+    },
+    {
+      "stage": "N18",
+      "id": "B2C4-P007-S01-a63a06582365",
+      "sha256": "a63a06582365f58e164f7a7a1218ad65a04e4e4a5c1ce60a9ba50f58e293dc4c",
+      "source_span_match": true
+    },
+    {
+      "stage": "N18",
+      "id": "B2C4-P007-S02-34eb4997ca9c",
+      "sha256": "34eb4997ca9c5a5bd6b8a21146631812e991850b3f796429c13b63e273a65cbe",
+      "source_span_match": true
+    },
+    {
+      "stage": "N18",
+      "id": "B2C4-P007-S03-e1be759a1fd0",
+      "sha256": "e1be759a1fd0f1be7dd4a01f2f2ceb157ab758787295b4862342582c5939f708",
+      "source_span_match": true
+    },
+    {
+      "stage": "N18",
+      "id": "B2C4-P007-S04-7a7f2c17e99b",
+      "sha256": "7a7f2c17e99b1f600a7f426c769511a9cae2b7072d3baaf83036fc7750442b8b",
+      "source_span_match": true
+    },
+    {
+      "stage": "N18",
+      "id": "B2C4-P007-S05-5b933aa64bfa",
+      "sha256": "5b933aa64bfab423975be7663d311adeef642f1e7f58b3d158c628082f2aadd4",
+      "source_span_match": true
+    },
+    {
+      "stage": "N18",
+      "id": "B2C4-P007-S06-e9869b3c7ff3",
+      "sha256": "e9869b3c7ff34f60a2c59f6eba9ea45f08e469d0e9a10205aeb299eb957fab19",
+      "source_span_match": true
+    },
+    {
+      "stage": "N18",
+      "id": "B2C4-P008-S01-172a43025182",
+      "sha256": "172a43025182f4be6d69878766ef8d20e5ee4b30a512e9310b5a93801fbc731b",
+      "source_span_match": true
+    },
+    {
+      "stage": "N18",
+      "id": "B2C4-P008-S02-054a4fbe762a",
+      "sha256": "054a4fbe762ad9ca9efe4e07f8566823d1eb396752a98634029dba13084e3a74",
+      "source_span_match": true
+    },
+    {
+      "stage": "N18",
+      "id": "B2C4-P009-S01-ac6ed39ce1ca",
+      "sha256": "ac6ed39ce1caffd9378b07672b960033730c122c5e99dedc92ba20a686754326",
+      "source_span_match": true
+    },
+    {
+      "stage": "N18",
+      "id": "B2C4-P009-S02-683f430cabfe",
+      "sha256": "683f430cabfed77c17882e27ce1b66dbf00f55b790a6bb8580870468b11cdfa0",
+      "source_span_match": true
+    },
+    {
+      "stage": "N18",
+      "id": "B2C4-P009-S03-1516c36cbaf5",
+      "sha256": "1516c36cbaf555225bdf36be355970133722f9da58a6af290c67c6dc0eadd5dd",
+      "source_span_match": true
+    },
+    {
+      "stage": "N19",
+      "id": "B3C5-P008-S01-abdab687523a",
+      "sha256": "abdab687523a050a9f1aa36d6c3629f575bd28644367a70e95c1fdae2206b793",
+      "source_span_match": true
+    },
+    {
+      "stage": "N19",
+      "id": "B3C5-P009-S01-f128f50d571d",
+      "sha256": "f128f50d571d375707421c0b59b51c93992a3133a0adcd32700b6b112afa8579",
+      "source_span_match": true
+    },
+    {
+      "stage": "N19",
+      "id": "B3C5-P009-S02-738c682f1874",
+      "sha256": "738c682f18747598eb45bee507393ea1ecfcebb8efe695ed7719a076075d9df4",
+      "source_span_match": true
+    },
+    {
+      "stage": "N19",
+      "id": "B3C5-P009-S03-24b8597bc4b6",
+      "sha256": "24b8597bc4b6c8208516c1f3fc42108525908797240e83541eed3e1c5f7f71f8",
+      "source_span_match": true
+    },
+    {
+      "stage": "N19",
+      "id": "B3C5-P010-S01-bc9ad4bf1e92",
+      "sha256": "bc9ad4bf1e9295bea30ddc546db9b30b1d2ea1802c6f6c33646be5d5c5dbf4d3",
+      "source_span_match": true
+    },
+    {
+      "stage": "N19",
+      "id": "B3C5-P010-S02-f201ce165e2b",
+      "sha256": "f201ce165e2be26784f42b5fb535452ece66651cfb116c97283909355ed10819",
+      "source_span_match": true
+    },
+    {
+      "stage": "N19",
+      "id": "B3C5-P010-S03-535ea4b66cb0",
+      "sha256": "535ea4b66cb01d66b60fbd4557d2ef6859c99e2eb4510c52bd329feb6e58ca42",
+      "source_span_match": true
+    },
+    {
+      "stage": "N19",
+      "id": "B3C5-P010-S04-cb7071fe670e",
+      "sha256": "cb7071fe670edad9c6141e7596537348a2860c09f5f49ee69bf5d077b55c1c61",
+      "source_span_match": true
+    },
+    {
+      "stage": "N19",
+      "id": "B3C5-P011-S01-78c40d5a4be3",
+      "sha256": "78c40d5a4be3e2c671eb7e7f306f7e32fe7df90186f6eb40a6b515d7e9e247a2",
+      "source_span_match": true
+    },
+    {
+      "stage": "N19",
+      "id": "B3C5-P011-S02-b0b6e7388678",
+      "sha256": "b0b6e738867893a2dc9334bffbc62b8173543e8bfbd8d030e239f971ebc373cb",
+      "source_span_match": true
+    },
+    {
+      "stage": "N19",
+      "id": "B3C5-P012-S01-3760ee8280ee",
+      "sha256": "3760ee8280ee28dbfa9f726f093360eb36dd1db25d34d0c34b1ac83f8c3d958d",
+      "source_span_match": true
+    }
+  ],
+  "main_graph": {
+    "nodes": 56,
+    "edges": 103,
+    "json_canvas_endpoint_multiplicity_parity": true
+  },
+  "claim_revision_audit": {
+    "base_annotations_git_blob_verified": "06fa24940a0fbb9cea548f95702985f61d8d7fd4",
+    "changed_ids": [
+      "LB-14",
+      "LB-29"
+    ],
+    "changed_fields": {
+      "LB-14": [
+        "critical_annotation"
+      ],
+      "LB-29": [
+        "anchors",
+        "argument_reconstruction",
+        "conditions_and_alternative",
+        "critical_annotation",
+        "primary_context",
+        "review_status",
+        "revision_history",
+        "revision_trigger",
+        "verdict"
+      ]
+    },
+    "unchanged_other_claims": 28,
+    "before_after_records_exact": true,
+    "all_thirty_current_json_graph_canvas_labels_anchors_verdicts_match": true,
+    "all_thirty_primary_contexts_checked_against_html": true,
+    "current_lb14_lb29_prose_fields_match": [
+      "title",
+      "quote_fr",
+      "translation_zh",
+      "argument_reconstruction",
+      "critical_annotation",
+      "conditions_and_alternative",
+      "verdict",
+      "confidence",
+      "revision_trigger",
+      "empirical_scope"
+    ],
+    "old_pdf_current_snapshot_labels_present": true,
+    "six_recent_claims_reviewed": [
+      "LB-10",
+      "LB-14",
+      "LB-15",
+      "LB-20",
+      "LB-24",
+      "LB-29"
+    ]
+  },
+  "module_graph": {
+    "nodes": 10,
+    "edges": 11,
+    "json_canvas_dot_svg_id_endpoint_node_label_parity": true,
+    "canvas_relation_labels_match_json": true,
+    "dot_svg_edge_labels_are_ids_with_relations_in_json_canvas": true
+  },
+  "pdf": {
+    "pages": 15,
+    "sha256": "f90a0f4801b4e11813bb6dfb70046641287a8e5c8249c9d11de3544c6b28f311",
+    "all_eleven_units_and_seven_dimensions_present": true,
+    "page13_full_footnote_translation_analysis": true,
+    "page14_current_lb29_fields_match": true,
+    "page15_global_review_present": true
+  },
+  "baseline": {
+    "files": 350,
+    "historical_frozen_files": 165,
+    "author_guard_files": 165,
+    "all_historical_unchanged": true,
+    "historical_checks": [
+      {
+        "path": "books/le-bon-1895/05-audit/N01-CHANGELOG.md",
+        "git_blob_sha1": "15c3239087fe0f32252cbb1a644e21adf623fc18",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/CHECKS-01.json",
+        "git_blob_sha1": "f70f4b4ad1373fa777f82e68f1d531f832b16a8e",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/REVIEW-MODERN.md",
+        "git_blob_sha1": "d3409462f871ce9bbae8a84af221f6b6e193c2ce",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/REVIEW-INTEGRATION.md",
+        "git_blob_sha1": "0ee74e61168459dcf557d58dda6cf9650f20c71d",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/CHECKS-02.json",
+        "git_blob_sha1": "dbc28b4d4f9aa4e0314c103e67b74e9424d45a0b",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/REVIEW-02.md",
+        "git_blob_sha1": "7f4eab14c26dccf345de009bffc951d2bd04994c",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/VISUAL-02.md",
+        "git_blob_sha1": "d08efd38e3925be465f90ce97f58cf88b3ecb196",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/CHECKS-N01.json",
+        "git_blob_sha1": "1f4db83a201bbf76ef3cdc3722ff73689ea1adf7",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/REVIEW-N01.md",
+        "git_blob_sha1": "a3478861abb49783d396f2430f709655f8718eba",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/REVIEW-SENTENCES.md",
+        "git_blob_sha1": "266b68ec312a631c2d91e3958707226a86b40fe8",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/REVIEW-01.md",
+        "git_blob_sha1": "f114d927bc99824e4d1d2fea068ab7e083c07d7a",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/CHECKS-INTEGRATION.json",
+        "git_blob_sha1": "3a0d303915591944b1df7266f3e12a0915a12a75",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/04-visuals/N15-morality-conditions-reading.pdf",
+        "git_blob_sha1": "7cf205213f3e8c70362df2ae732e673f8d6f08f9",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/04-visuals/sentence-close-reading.pdf",
+        "git_blob_sha1": "7161b456e476da4ec644ee6e47bc9212b78bacef",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/04-visuals/N17-theatre-recognition-reading.pdf",
+        "git_blob_sha1": "cd02677e2dd12735a9ac439dc6192963bc30eada",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/04-visuals/N08-repetition-reading.pdf",
+        "git_blob_sha1": "a9b1f8cc597073e6fb268c0e103c83c105e6e141",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/04-visuals/N09-prestige-reading.pdf",
+        "git_blob_sha1": "2e69ad4020df74503ca403b377cf40b1dfd80f46",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/04-visuals/N13-word-meaning-reading.pdf",
+        "git_blob_sha1": "89f7b1338b35f92215dca658725bc4261eb52fdd",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/04-visuals/N04-institution-close-reading.pdf",
+        "git_blob_sha1": "33f078f34d03423df7d29b52423d29de3e82d4d4",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/04-visuals/N14-reasoning-boundaries-reading.pdf",
+        "git_blob_sha1": "05a1c599e4634ebdb9c2c050f218b7e54cc552c3",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/04-visuals/N18-belief-decline-reading.pdf",
+        "git_blob_sha1": "2da7ae256c094c6053ad8a1ca58f118c78c19cb7",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/04-visuals/N07-observation-reading.pdf",
+        "git_blob_sha1": "e7c9a156ebed99a22b935cb4f00fd27822bab07b",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/04-visuals/N16-religious-form-reading.pdf",
+        "git_blob_sha1": "2031342795c9f22c23ca4f7723e7734523b88aff",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/04-visuals/N11-responsibility-reading.pdf",
+        "git_blob_sha1": "8a74bfaa9add772de5c79eca6c532920678a464e",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/04-visuals/annotated-reader-first10.pdf",
+        "git_blob_sha1": "59465df4a694d559817e77beed55e85a60948208",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/04-visuals/annotated-reader-30.pdf",
+        "git_blob_sha1": "fb3c791cee5bd4dde8ba92aea287fe5798d8dd83",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/04-visuals/N06-hierarchy-reading.pdf",
+        "git_blob_sha1": "a8d6c40480c47fc551292fec94e598f5522cfda8",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/04-visuals/N12-jury-evidence-reading.pdf",
+        "git_blob_sha1": "1a94640bff7c0490b0723d55d3dc6ad57449a52b",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/04-visuals/N10-classification-reading.pdf",
+        "git_blob_sha1": "764305f712dafeefc28b700760e8a1cdc0226e23",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/02-annotations/sentence-samples/N13-word-meaning-units.json",
+        "git_blob_sha1": "8e8f45431671d58377e150d9cd4fc7ca23b29e80",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/02-annotations/sentence-samples/N10-classification-reading.md",
+        "git_blob_sha1": "64d27c4464f2eaa0346e97a634ca25d74e2dc4a8",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/02-annotations/sentence-samples/N06-hierarchy-units.json",
+        "git_blob_sha1": "89e08748ec9ff399c48946ecdc00d9e549a0fede",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/02-annotations/sentence-samples/N18-belief-decline-units.json",
+        "git_blob_sha1": "4a761a501aa105e5d8274816a5bddb8bf4151a46",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/02-annotations/sentence-samples/N15-morality-conditions-reading.md",
+        "git_blob_sha1": "4e9d8921a7c773e8d3dd73609990855a88a44793",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/02-annotations/sentence-samples/N07-observation-reading.md",
+        "git_blob_sha1": "a38c200d656421ac2a81e206e26f69b93a3340ca",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/02-annotations/sentence-samples/N16-religious-form-units.json",
+        "git_blob_sha1": "426dd50eb64976fc516faf4a65d9252be5115358",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/02-annotations/sentence-samples/N17-theatre-recognition-reading.md",
+        "git_blob_sha1": "7d743788a65b9a3fac1e3dd963e664cecf31f3dd",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/02-annotations/sentence-samples/N10-classification-units.json",
+        "git_blob_sha1": "67674020aa3aabe234388c52971a5aeb71db0bc0",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/02-annotations/sentence-samples/N12-jury-evidence-units.json",
+        "git_blob_sha1": "ddef1a3a7046f6748b21a5baeb14f2d6cf22aecc",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/02-annotations/sentence-samples/N14-reasoning-boundaries-reading.md",
+        "git_blob_sha1": "e08c68c17a1aa93d038f59224d0d272e66f570d9",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/02-annotations/sentence-samples/N15-morality-conditions-units.json",
+        "git_blob_sha1": "17d27a7a85614b93647dc62ad76d779a1ca46d4e",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/02-annotations/sentence-samples/N08-repetition-units.json",
+        "git_blob_sha1": "ae9a3e9078e7ceb89bbeb48668eb7c7a7a4669b4",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/02-annotations/sentence-samples/sentence-units.json",
+        "git_blob_sha1": "8ce0255d1f19300817422f855b014cfa5ece082c",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/02-annotations/sentence-samples/N07-observation-units.json",
+        "git_blob_sha1": "150e2216f9ee111aeac040e0540a2dee4d23a327",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/02-annotations/sentence-samples/N04-institution-units.json",
+        "git_blob_sha1": "b946a5e0fdba8e59e4b7d63d3c39c07c5845b6c0",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/02-annotations/sentence-samples/N16-religious-form-reading.md",
+        "git_blob_sha1": "f0580bb4383fdf794425b39e093b5a8b5e167339",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/02-annotations/sentence-samples/README.md",
+        "git_blob_sha1": "9ddab2fcc9cabb92895f791e23b499fe1d224e2b",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/02-annotations/sentence-samples/N06-hierarchy-reading.md",
+        "git_blob_sha1": "fad4fddf486cca25a16bcaaa48e4f119d0c4f8d3",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/02-annotations/sentence-samples/N12-jury-evidence-reading.md",
+        "git_blob_sha1": "0af05ebcf469c302e160a80971c67f387b89cc79",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/02-annotations/sentence-samples/N04-institution-reading.md",
+        "git_blob_sha1": "a696c0b69a56234e89aaace63c940f8f6ff201b7",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/02-annotations/sentence-samples/N18-belief-decline-reading.md",
+        "git_blob_sha1": "67d7577da813768797cee6bed20a30f6ef0abb46",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/02-annotations/sentence-samples/N11-responsibility-reading.md",
+        "git_blob_sha1": "73e6fcc33787bc36289c36f1910b12a0d500a585",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/02-annotations/sentence-samples/N13-word-meaning-reading.md",
+        "git_blob_sha1": "57760dd4cc025b9a59a6d957d05d87a2105c4b43",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/02-annotations/sentence-samples/N09-prestige-units.json",
+        "git_blob_sha1": "1beb0fbc749abafc9c6e0bbcdd4cdd6617c8ae9b",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/02-annotations/sentence-samples/N14-reasoning-boundaries-units.json",
+        "git_blob_sha1": "632b4c86199186af9b6acb44c5515d2b725f6e54",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/02-annotations/sentence-samples/N08-repetition-reading.md",
+        "git_blob_sha1": "8f969edeb69538776f32cf81fd7097abc42b3c0a",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/02-annotations/sentence-samples/N11-responsibility-units.json",
+        "git_blob_sha1": "6ff107bec4d6849ce0a5dd8dc150f231bcd75222",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/02-annotations/sentence-samples/N09-prestige-reading.md",
+        "git_blob_sha1": "fd3b9aab7886215ae7af9171e7494c5f3e8cee40",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/02-annotations/sentence-samples/N17-theatre-recognition-units.json",
+        "git_blob_sha1": "e3a90dc47e28b76f33a49e6d73108a8aae813ec5",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N06/HISTORICAL-GUARD.json",
+        "git_blob_sha1": "3470d1521c83f2674c09a59b712916421dfcda4b",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N06/INDEPENDENT-CHECKS.json",
+        "git_blob_sha1": "abeffe8a303d796aeb70c4ff793f799c2f175980",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N06/INTEGRITY.json",
+        "git_blob_sha1": "55b1bb75d693caf12d1a66a8e3aff4165cd2429e",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N06/INDEPENDENT-REVIEW.md",
+        "git_blob_sha1": "5905851e47deb3ea9bf4ac5ac4c5ed3d5e2ada07",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N06/SENTENCE-INTEGRITY.json",
+        "git_blob_sha1": "efe35d078c6c2df90afe8decf1d326524e06fa11",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N08/HISTORICAL-GUARD.json",
+        "git_blob_sha1": "99e08185ff5cbe300fb6b2eefce183f2354840ba",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N08/INDEPENDENT-CHECKS.json",
+        "git_blob_sha1": "2c7f85674eb7418cfc05e2d55c795436b43bdbba",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N08/INTEGRITY.json",
+        "git_blob_sha1": "684bf8998caaa2cba46228997fb2b9efc272b5dd",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N08/INDEPENDENT-REVIEW.md",
+        "git_blob_sha1": "df6ed653f78f162d1fed764326137e9027bbb58c",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N08/SENTENCE-INTEGRITY.json",
+        "git_blob_sha1": "b1d9515f355ee1ef477704c56d384d00cc29f053",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N16/HISTORICAL-GUARD.json",
+        "git_blob_sha1": "642f0262c6c8756adef868bc9979760d91a7f2e1",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N16/AUDITED-ARTIFACTS.json",
+        "git_blob_sha1": "ef85c0085183795b8c277a19502acae0d5f57fe8",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N16/INDEPENDENT-CHECKS.json",
+        "git_blob_sha1": "75b5dc72819a8ea5d8186abd8b555fdfac608081",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N16/INTEGRITY.json",
+        "git_blob_sha1": "c14ebbdd8ba56333df833cdd93957f0b85a19b0b",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N16/INDEPENDENT-REVIEW.md",
+        "git_blob_sha1": "ef4d9e060785b4d2eef0606ffc56261f29e551f7",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N16/independent_check.py",
+        "git_blob_sha1": "059938d0bf5a6f3b27952c2ed7d6b287917296a5",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N16/SENTENCE-INTEGRITY.json",
+        "git_blob_sha1": "2ee854e49697fc921d13a479fdc60eeb80b1806f",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N11/HISTORICAL-GUARD.json",
+        "git_blob_sha1": "c12d0e82be953b96f6035fdd5376b529abf9f9f6",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N11/INDEPENDENT-CHECKS.json",
+        "git_blob_sha1": "a3e56ff03e9f8b0ad697ded253541aaa55820900",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N11/PDF-FINAL-RASTER-COMPARISON.json",
+        "git_blob_sha1": "645f8774e90feb14fc616e5038c950be07397194",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N11/INTEGRITY.json",
+        "git_blob_sha1": "ee15d23b67277526e679ababae470bdf2fc7a22c",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N11/PDF-RASTER-COMPARISON.json",
+        "git_blob_sha1": "c7aa9dfc6d1bd112b7e9ac7ddf89f74554d2599c",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N11/INDEPENDENT-REVIEW.md",
+        "git_blob_sha1": "78bd44994cbb601a732fd414d9c9f7c9a23e4a66",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N11/independent_check.py",
+        "git_blob_sha1": "48bb70b52a08bb6f1c80c5db7d7833607b46dbab",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N11/SENTENCE-INTEGRITY.json",
+        "git_blob_sha1": "20b31de5b071524b35e75f166d84a4374054697e",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N09/HISTORICAL-GUARD.json",
+        "git_blob_sha1": "f1d1ae60046358288d0a821672f6b1da7a7bb16d",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N09/INDEPENDENT-CHECKS.json",
+        "git_blob_sha1": "7264856b9b4bbcc4588ea0fb46b020907120fbf1",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N09/INTEGRITY.json",
+        "git_blob_sha1": "d9afd2b0ecda39109ecf54233eabb197e9f3a4cb",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N09/INDEPENDENT-REVIEW.md",
+        "git_blob_sha1": "d79d1b37fb1afd176fc7f4986b9dd6736301b811",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N09/SENTENCE-INTEGRITY.json",
+        "git_blob_sha1": "a09655a3accaae40b7a26139118dd326dd97c01a",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N10/HISTORICAL-GUARD.json",
+        "git_blob_sha1": "5a9bd2a32e3792bcda65de4b052985abddafa0d5",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N10/INDEPENDENT-CHECKS.json",
+        "git_blob_sha1": "7b87f37ce442062cfeeb1c27ab70a5d8f7081eaf",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N10/INTEGRITY.json",
+        "git_blob_sha1": "891ae448f8311c239bf114e00f32df8209b99268",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N10/INDEPENDENT-REVIEW.md",
+        "git_blob_sha1": "d014b337e1555c3d4bfe922259838413d089d39a",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N10/SENTENCE-INTEGRITY.json",
+        "git_blob_sha1": "e1b982e89374a7eaa81fa4a46ea4070dd3100a44",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N02/CHANGELOG.md",
+        "git_blob_sha1": "dc428995fb1b0e1d7a669e5cad5eea7cb41758f5",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N02/REVIEW.md",
+        "git_blob_sha1": "be2b2cc65cfdd322803d8ccefecc19985f8c5001",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N02/INDEPENDENT-CHECKS.json",
+        "git_blob_sha1": "0481fb8a72843b3125b9fa4381aab821cbcab1bb",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N02/HISTORICAL-HASH-GUARD.json",
+        "git_blob_sha1": "66fd987bf19f7d8911089d6dd81fc9e9200d8a90",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N02/CHECKS.json",
+        "git_blob_sha1": "97fba5f3edec9410d30bee25c3bf046e7e609779",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N15/HISTORICAL-GUARD.json",
+        "git_blob_sha1": "03b58324904944829739e7b8a784dbc3b4ab9016",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N15/AUDITED-ARTIFACTS.json",
+        "git_blob_sha1": "6d29dbf634e0866a81753eb6b726de70afb8f16b",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N15/INDEPENDENT-CHECKS.json",
+        "git_blob_sha1": "510d4ab22ec5e57a98335c8210b9e7b7d3e2e982",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N15/INTEGRITY.json",
+        "git_blob_sha1": "6fabf9a65b7ea8fc35f6f8ed1f24634c982c2f73",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N15/INDEPENDENT-REVIEW.md",
+        "git_blob_sha1": "3e30183e1466c84ba4e4adf0ac82e3a0d33f40f2",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N15/independent_check.py",
+        "git_blob_sha1": "d6d4b35ad98e258b679cea3682849d95fb011f4a",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N15/SENTENCE-INTEGRITY.json",
+        "git_blob_sha1": "43a3417fa84520b4965477fd0a4ede16784aa8f7",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N03/LATER-EDITION-REVIEW.md",
+        "git_blob_sha1": "a0077d3353d2f1432ead0e1800bdf0054a0a4fb9",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N03/INTEGRATION.md",
+        "git_blob_sha1": "fbf4f97e6ef54c80dbf60407a25c4328a4b50866",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N03/PROGRESS-CORRECTION-REVIEW.md",
+        "git_blob_sha1": "1b067b0ce0283330f679b34d977906e9ae621db4",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N03/PROGRESS-CORRECTION-REVIEW-ADDENDUM.md",
+        "git_blob_sha1": "91117b70cc95c5cfcd8f1425c3691883f0935914",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N07/HISTORICAL-GUARD.json",
+        "git_blob_sha1": "68f104a44fc7f64c313415df8ee13da2ed0aa0cc",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N07/INDEPENDENT-CHECKS.json",
+        "git_blob_sha1": "27e27b8dc6a83e010f8699f3547074ab1084b13d",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N07/INTEGRITY.json",
+        "git_blob_sha1": "910f353e447a20ad45d2483fbd6e4396f118a280",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N07/FINAL-SENTENCE-INTEGRITY.json",
+        "git_blob_sha1": "e550cf96a545b48f20dddce095e040b4659e87b4",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N07/INDEPENDENT-REVIEW.md",
+        "git_blob_sha1": "a49eed6c9184bc2309d67431158b829f680420e7",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N07/SENTENCE-INTEGRITY.json",
+        "git_blob_sha1": "05d5fb52fcc679be52e17c2741c57526ff74b6b0",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N12/HISTORICAL-GUARD.json",
+        "git_blob_sha1": "22c4a22e90c74823ff3e28c444c0b4273880c23c",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N12/INTEGRITY.json",
+        "git_blob_sha1": "a127665e092b27cebd6bf4e312dfeeccef851145",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N12/INDEPENDENT-REVIEW.md",
+        "git_blob_sha1": "2c00b62344fcc21096a4339373b7b2be4def90af",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N12/SENTENCE-INTEGRITY.json",
+        "git_blob_sha1": "ee7a2b926c3854677e2389f9f4d4a11152242d5b",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N05/APPENDIX-REVIEW.md",
+        "git_blob_sha1": "a0273e4b98f2c88f91c59a2a451b557aef4ee2e1",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N18/HISTORICAL-GUARD.json",
+        "git_blob_sha1": "17457ac812eff22bf9feb008f04e2af718a739b7",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N18/AUDITED-ARTIFACTS.json",
+        "git_blob_sha1": "f1e66f8c8914537844f9346de971c8a8cf72a3b9",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N18/INDEPENDENT-CHECKS.json",
+        "git_blob_sha1": "0cc42db1915b7e1aac3d7ae2873be8b538af315d",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N18/INTEGRITY.json",
+        "git_blob_sha1": "d4cf3f9d0b0b40c2106737cd5f32e5c107fd8410",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N18/INDEPENDENT-REVIEW.md",
+        "git_blob_sha1": "cbf121a88940b3f0767887a50ea8e66a37ecb4e5",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N18/independent_check.py",
+        "git_blob_sha1": "7348253d721224051ce9b5bdd2c4dae6b0dec5ba",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N18/SENTENCE-INTEGRITY.json",
+        "git_blob_sha1": "223fedf77b37d0b3ece3b59d6b26d5189c9799d5",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N14/HISTORICAL-GUARD.json",
+        "git_blob_sha1": "f6d9602ed6c7c5156d1769f520bb6704b9410521",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N14/AUDITED-ARTIFACTS.json",
+        "git_blob_sha1": "0099731d47e0890c855c7b4e55a3dc7a39db2d5c",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N14/INDEPENDENT-CHECKS.json",
+        "git_blob_sha1": "24f4bc26936d121bc7c03caa9ba85259846095fd",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N14/INTEGRITY.json",
+        "git_blob_sha1": "50f0bbabaef6204216b958a5ca4ca08f3914a058",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N14/INDEPENDENT-REVIEW.md",
+        "git_blob_sha1": "1899254a4862b08140adf31d6c5f2a405f072b42",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N14/independent_check.py",
+        "git_blob_sha1": "d99fefbb90f34f20eb62314b7d1d5c67830c7d5f",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N14/SENTENCE-INTEGRITY.json",
+        "git_blob_sha1": "6d07eaa22b0c0f1bb5b1d6a354770b80279165bd",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N04/SENTENCE-CHECKS.json",
+        "git_blob_sha1": "330a94ebb394db17d960f156d00c2c68fb73342f",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N04/CHANGELOG.md",
+        "git_blob_sha1": "f12514fca9396b17abe3cf15df90ac16dcae4331",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N04/REVIEW.md",
+        "git_blob_sha1": "346d2fda0b663694baeaf1fe0ccf8b83dbefa21a",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N04/INDEPENDENT-CHECKS.json",
+        "git_blob_sha1": "2ad4bb16c666f4557c0cb684e3e1c7997b02f02c",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N04/DELIVERY-AUTHORIZATION-CHECK.md",
+        "git_blob_sha1": "071f251553ea8b953722ed06effb01192f9b5ace",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N04/GRAPH-CHECKS.json",
+        "git_blob_sha1": "7e1bf0e2a0b96dbc9e2bfe060ba5451cfd81e9f2",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N13/HISTORICAL-GUARD.json",
+        "git_blob_sha1": "6fa7755e26e94f4a173bb5f8bb1f34cfe8ce4ea7",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N13/INTEGRITY.json",
+        "git_blob_sha1": "792b71514421aa96a098a002c995cf3dddda771b",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N13/INDEPENDENT-REVIEW.md",
+        "git_blob_sha1": "62932cac3ea33397ff461727be23731f5b40195b",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N13/SENTENCE-INTEGRITY.json",
+        "git_blob_sha1": "d247818ffd1b82f6cd896823bfddc680567b7537",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N17/HISTORICAL-GUARD.json",
+        "git_blob_sha1": "093a97a63d66d2e03aa0e02fef3e03ed97641f63",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N17/AUDITED-ARTIFACTS.json",
+        "git_blob_sha1": "a7b9f307f9a4edab639bdacb5edf2d702ff5b051",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N17/INDEPENDENT-CHECKS.json",
+        "git_blob_sha1": "aa2d976e16c106e3a7ca79e6dd023891680c0115",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N17/INTEGRITY.json",
+        "git_blob_sha1": "9683c5906045387117ced4b3875bb74f911ca1d8",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N17/INDEPENDENT-REVIEW.md",
+        "git_blob_sha1": "ecb88953cdcca8da700a1d38844870988d3480ac",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N17/independent_check.py",
+        "git_blob_sha1": "24070dd16a37a8efdee30354eb96eb6386ede326",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N17/SENTENCE-INTEGRITY.json",
+        "git_blob_sha1": "c2febd073a5179dacdb4ea3e8dc98eb27602e360",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N12/independent-audit/BASELINE-DIFF.json",
+        "git_blob_sha1": "5af3d06027a11886f10da825c3650851fcf3610a",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N12/independent-audit/VALIDATE-GENERAL.json",
+        "git_blob_sha1": "b12cb0c2ad64f0429350f2968ce55a56d23f7cb2",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N12/independent-audit/INDEPENDENT-CHECKS.json",
+        "git_blob_sha1": "9b29794886edc9343319eda6e21d4b913c4c0f8f",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N12/independent-audit/VALIDATE-N12.json",
+        "git_blob_sha1": "ee7a2b926c3854677e2389f9f4d4a11152242d5b",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N12/independent-audit/PDF-FINAL-RASTER-COMPARISON.json",
+        "git_blob_sha1": "3f7fac31beefb062a8814094959dba40d7612a1f",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N12/independent-audit/independent_check.py",
+        "git_blob_sha1": "5198af6dfa7b4cd16a2b6594d69f0116773b77b2",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N13/audit_independent/checks.json",
+        "git_blob_sha1": "363feeac155a674d07a866fcfce481c406d32ec9",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N13/audit_independent/artifact-parity.json",
+        "git_blob_sha1": "a82f96fe49d9a1e4e9bedd3dcc8265adc9745afc",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N13/audit_independent/render-comparison.json",
+        "git_blob_sha1": "28843fa4a97153ecac48e2e3e4dba3b0b1ef7646",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N13/audit_independent/check.py",
+        "git_blob_sha1": "5bfc55b6262ff27fb75c85312be8b8ba9d469592",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N13/audit_independent/validator-n13-final.json",
+        "git_blob_sha1": "d247818ffd1b82f6cd896823bfddc680567b7537",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N13/audit_independent/validator-main-final.json",
+        "git_blob_sha1": "7ac3a1ecc5fa98604003f26125f4990b689ca345",
+        "unchanged": true
+      },
+      {
+        "path": "books/le-bon-1895/05-audit/N13/audit_independent/final-artifacts-manifest.json",
+        "git_blob_sha1": "9f7e88574e5192369dcae13e49b029050526aaaa",
+        "unchanged": true
+      }
+    ],
+    "baseline_changed_paths": [
+      "README.md",
+      "books/le-bon-1895/README.md",
+      "books/le-bon-1895/READING-ROUTE.md",
+      "books/le-bon-1895/00-control/ACCEPTANCE-LOG.md",
+      "books/le-bon-1895/00-control/HANDOFF.md",
+      "books/le-bon-1895/00-control/TODO.md",
+      "books/le-bon-1895/02-annotations/02-beliefs-and-institutions.md",
+      "books/le-bon-1895/02-annotations/annotations.json",
+      "books/le-bon-1895/01-sources/SOURCES.md",
+      "books/le-bon-1895/tools/validate.py",
+      "books/le-bon-1895/04-visuals/claim-workbench.canvas",
+      "books/le-bon-1895/04-visuals/argument-network-complete.json",
+      "books/le-bon-1895/04-visuals/README.md",
+      "books/le-bon-1895/02-annotations/sentence-samples/ALL-SAMPLES.json",
+      "books/le-bon-1895/02-annotations/sentence-samples/ALL-SAMPLES.md"
+    ],
+    "entire_book_tree_unchanged_by_validator_runs": true
+  },
+  "validators_read_only_stdout": {
+    "validate.py": {
+      "claims": 30,
+      "all_quotes_exact": true,
+      "all_context_hashes_match_index": true,
+      "all_anchors_resolve": true,
+      "revision_triggers": 30,
+      "graph_nodes": 56,
+      "graph_edges": 103,
+      "canvas_structure_checks": true,
+      "pdf_sha256": "e6b7b0353cec1b91b7e9d9433dcaccae8ba275094d166c215ddbb3c8e94f0e6f",
+      "limits": "Local integrity only. Canvas not tested inside third-party apps; source truth and visual layout require separate review. No external CI claim."
+    },
+    "validate_n18.py": {
+      "new_complete_sentences": 11,
+      "stage_selected_total": 213,
+      "current_selected_total": 224,
+      "continuous_paragraphs": 3,
+      "complete_context_paragraphs": 6,
+      "new_module_nodes": 10,
+      "new_module_edges": 11,
+      "pdf_pages": 13,
+      "sentence_hash_spans": true,
+      "limits": "Structural checks, not automatic semantic or visual proof."
+    },
+    "validate_n19.py": {
+      "new_complete_sentences": 11,
+      "stage_selected_total": 224,
+      "current_selected_total": 224,
+      "continuous_paragraphs": 5,
+      "complete_context_paragraphs": 8,
+      "new_module_nodes": 10,
+      "new_module_edges": 11,
+      "pdf_pages": 15,
+      "sentence_hash_spans": true,
+      "limits": "Structural checks, not automatic semantic or visual proof."
+    }
+  },
+  "audited_artifact_count": 30,
+  "audited_artifact_hashes_match": {
+    "02-annotations/sentence-samples/N19-parliament-limits-units.json": true,
+    "02-annotations/sentence-samples/N19-parliament-limits-reading.md": true,
+    "00-control/N19-PLAN.md": true,
+    "03-comparisons/N19-ARGUMENT-REVIEW.md": true,
+    "04-visuals/N19-parliament-limits-reading.pdf": true,
+    "04-visuals/N19-argument-controls.json": true,
+    "04-visuals/N19-argument-controls.canvas": true,
+    "04-visuals/N19-argument-controls.dot": true,
+    "04-visuals/N19-argument-controls.svg": true,
+    "04-visuals/argument-network-complete.json": true,
+    "04-visuals/claim-workbench.canvas": true,
+    "02-annotations/sentence-samples/ALL-SAMPLES.json": true,
+    "02-annotations/sentence-samples/ALL-SAMPLES.md": true,
+    "READING-ROUTE.md": true,
+    "00-control/TODO.md": true,
+    "00-control/HANDOFF.md": true,
+    "tools/validate_n19.py": true,
+    "tools/validate.py": true,
+    "tools/render_parliament_limits_reader.py": true,
+    "02-annotations/annotations.json": true,
+    "02-annotations/revisions/N19-CLAIM-REVISIONS.json": true,
+    "02-annotations/02-beliefs-and-institutions.md": true,
+    "README.md": true,
+    "01-sources/SOURCES.md": true,
+    "00-control/ACCEPTANCE-LOG.md": true,
+    "../../README.md": true,
+    "05-audit/N19/HISTORICAL-GUARD.json": true,
+    "05-audit/N19/INTEGRITY.json": true,
+    "05-audit/N19/SENTENCE-INTEGRITY.json": true,
+    "04-visuals/README.md": true
+  },
+  "limits": [
+    "Not a scan collation of the 1895 edition",
+    "No independent attribution or factual verification of the unnamed parliamentary quotation, legislative example, or tax law",
+    "Canvas structural interoperability only; no third-party app import test",
+    "No publication, merge, GitHub CI or main-tree acceptance claimed"
+  ]
+}

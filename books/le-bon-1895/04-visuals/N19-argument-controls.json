@@ -1,0 +1,246 @@
+{
+  "title": "N19 议会影响边界与意见/投票",
+  "not_causal_estimates": true,
+  "nodes": [
+    {
+      "id": "N19-LIMIT",
+      "label": "作者明示议会暗示有界限",
+      "kind": "qualification",
+      "anchors": [
+        "B3C5-P008"
+      ],
+      "source_id": "S01",
+      "status": "editorial_analysis_unverified_historical_quote",
+      "revision_trigger": "按意见/投票/议题/时间层级修订，脚注引语未独核不升格总体实证"
+    },
+    {
+      "id": "N19-LOCAL",
+      "label": "地方议题意见绝对固定的强词",
+      "kind": "generalization",
+      "anchors": [
+        "B3C5-P009"
+      ],
+      "source_id": "S01",
+      "status": "editorial_analysis_unverified_historical_quote",
+      "revision_trigger": "按意见/投票/议题/时间层级修订，脚注引语未独核不升格总体实证"
+    },
+    {
+      "id": "N19-VOTE",
+      "label": "投票不变与意见不变不同层",
+      "kind": "variable_distinction",
+      "anchors": [
+        "B3C5-P009"
+      ],
+      "source_id": "S01",
+      "status": "editorial_analysis_unverified_historical_quote",
+      "revision_trigger": "按意见/投票/议题/时间层级修订，脚注引语未独核不升格总体实证"
+    },
+    {
+      "id": "N19-PRIOR",
+      "label": "先前选民影响不等无意识被动",
+      "kind": "mechanism_boundary",
+      "anchors": [
+        "B3C5-P009"
+      ],
+      "source_id": "S01",
+      "status": "editorial_analysis_unverified_historical_quote",
+      "revision_trigger": "按意见/投票/议题/时间层级修订，脚注引语未独核不升格总体实证"
+    },
+    {
+      "id": "N19-PARTIES",
+      "label": "多领袖有时同等、影响相反",
+      "kind": "competition",
+      "anchors": [
+        "B3C5-P010"
+      ],
+      "source_id": "S01",
+      "status": "editorial_analysis_unverified_historical_quote",
+      "revision_trigger": "按意见/投票/议题/时间层级修订，脚注引语未独核不升格总体实证"
+    },
+    {
+      "id": "N19-HESITATE",
+      "label": "相反影响不自动等必然犹豫",
+      "kind": "causal_claim",
+      "anchors": [
+        "B3C5-P010"
+      ],
+      "source_id": "S01",
+      "status": "editorial_analysis_unverified_historical_quote",
+      "revision_trigger": "按意见/投票/议题/时间层级修订，脚注引语未独核不升格总体实证"
+    },
+    {
+      "id": "N19-AGG",
+      "label": "机构多议题不等个人同题矛盾",
+      "kind": "aggregation",
+      "anchors": [
+        "B3C5-P011"
+      ],
+      "source_id": "S01",
+      "status": "editorial_analysis_unverified_historical_quote",
+      "revision_trigger": "按意见/投票/议题/时间层级修订，脚注引语未独核不升格总体实证"
+    },
+    {
+      "id": "N19-COND",
+      "label": "未有既定意见是作用前提",
+      "kind": "condition",
+      "anchors": [
+        "B3C5-P012"
+      ],
+      "source_id": "S01",
+      "status": "editorial_analysis_unverified_historical_quote",
+      "revision_trigger": "按意见/投票/议题/时间层级修订，脚注引语未独核不升格总体实证"
+    },
+    {
+      "id": "N19-NOTE25",
+      "label": "原注：少数改意见、无一改投票",
+      "kind": "textual_counterevidence",
+      "anchors": [
+        "B3C5-P073"
+      ],
+      "source_id": "S01",
+      "status": "editorial_analysis_unverified_historical_quote",
+      "revision_trigger": "按意见/投票/议题/时间层级修订，脚注引语未独核不升格总体实证"
+    },
+    {
+      "id": "N19-BRIDGE",
+      "label": "修订LB29，不能用行为代信念",
+      "kind": "revision",
+      "anchors": [
+        "B3C5-P073"
+      ],
+      "source_id": "S01",
+      "status": "editorial_analysis_unverified_historical_quote",
+      "revision_trigger": "按意见/投票/议题/时间层级修订，脚注引语未独核不升格总体实证"
+    }
+  ],
+  "edges": [
+    {
+      "id": "N19-E01",
+      "source": "N19-LIMIT",
+      "target": "N19-LOCAL",
+      "relation": "限制不免强全称举证",
+      "anchors": [
+        "B3C5-P008",
+        "B3C5-P009"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "编辑关系非因果估计；原注支持范围与历史真实性分开"
+    },
+    {
+      "id": "N19-E02",
+      "source": "N19-LOCAL",
+      "target": "N19-VOTE",
+      "relation": "行为与内在判断不能互换",
+      "anchors": [
+        "B3C5-P009"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "编辑关系非因果估计；原注支持范围与历史真实性分开"
+    },
+    {
+      "id": "N19-E03",
+      "source": "N19-VOTE",
+      "target": "N19-PRIOR",
+      "relation": "稳定行为不能独证心理机制",
+      "anchors": [
+        "B3C5-P009"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "编辑关系非因果估计；原注支持范围与历史真实性分开"
+    },
+    {
+      "id": "N19-E04",
+      "source": "N19-PRIOR",
+      "target": "N19-NOTE25",
+      "relation": "作者援引脚注须核实际支持范围",
+      "anchors": [
+        "B3C5-P009",
+        "B3C5-P073"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "编辑关系非因果估计；原注支持范围与历史真实性分开"
+    },
+    {
+      "id": "N19-E05",
+      "source": "N19-NOTE25",
+      "target": "N19-BRIDGE",
+      "relation": "原引语支持分层，不证绝对意见固定",
+      "anchors": [
+        "B3C5-P073"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "编辑关系非因果估计；原注支持范围与历史真实性分开"
+    },
+    {
+      "id": "N19-E06",
+      "source": "N19-BRIDGE",
+      "target": "N19-LOCAL",
+      "relation": "将新细读落实旧观点修订",
+      "anchors": [
+        "B3C5-P073",
+        "B3C5-P009"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "编辑关系非因果估计；原注支持范围与历史真实性分开"
+    },
+    {
+      "id": "N19-E07",
+      "source": "N19-LIMIT",
+      "target": "N19-PARTIES",
+      "relation": "议会不像单一来源的简单群体",
+      "anchors": [
+        "B3C5-P008",
+        "B3C5-P010"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "编辑关系非因果估计；原注支持范围与历史真实性分开"
+    },
+    {
+      "id": "N19-E08",
+      "source": "N19-PARTIES",
+      "target": "N19-HESITATE",
+      "relation": "有时相等与必然犹豫需桥",
+      "anchors": [
+        "B3C5-P010"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "编辑关系非因果估计；原注支持范围与历史真实性分开"
+    },
+    {
+      "id": "N19-E09",
+      "source": "N19-HESITATE",
+      "target": "N19-AGG",
+      "relation": "个人状态与机构结果分开",
+      "anchors": [
+        "B3C5-P010",
+        "B3C5-P011"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "编辑关系非因果估计；原注支持范围与历史真实性分开"
+    },
+    {
+      "id": "N19-E10",
+      "source": "N19-AGG",
+      "target": "N19-COND",
+      "relation": "不同议题/既定意见条件保留",
+      "anchors": [
+        "B3C5-P011",
+        "B3C5-P012"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "编辑关系非因果估计；原注支持范围与历史真实性分开"
+    },
+    {
+      "id": "N19-E11",
+      "source": "N19-COND",
+      "target": "N19-PRIOR",
+      "relation": "前置状态不能只由领袖胜出倒推",
+      "anchors": [
+        "B3C5-P012",
+        "B3C5-P009"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "编辑关系非因果估计；原注支持范围与历史真实性分开"
+    }
+  ]
+}
