@@ -1,0 +1,162 @@
+{
+  "nodes": [
+    {
+      "id": "N19-LIMIT",
+      "type": "text",
+      "x": 0,
+      "y": 0,
+      "width": 380,
+      "height": 180,
+      "text": "作者明示议会暗示有界限\nB3C5-P008\n意见/表决与来源分层"
+    },
+    {
+      "id": "N19-LOCAL",
+      "type": "text",
+      "x": 430,
+      "y": 0,
+      "width": 380,
+      "height": 180,
+      "text": "地方议题意见绝对固定的强词\nB3C5-P009\n意见/表决与来源分层"
+    },
+    {
+      "id": "N19-VOTE",
+      "type": "text",
+      "x": 860,
+      "y": 0,
+      "width": 380,
+      "height": 180,
+      "text": "投票不变与意见不变不同层\nB3C5-P009\n意见/表决与来源分层"
+    },
+    {
+      "id": "N19-PRIOR",
+      "type": "text",
+      "x": 0,
+      "y": 230,
+      "width": 380,
+      "height": 180,
+      "text": "先前选民影响不等无意识被动\nB3C5-P009\n意见/表决与来源分层"
+    },
+    {
+      "id": "N19-PARTIES",
+      "type": "text",
+      "x": 430,
+      "y": 230,
+      "width": 380,
+      "height": 180,
+      "text": "多领袖有时同等、影响相反\nB3C5-P010\n意见/表决与来源分层"
+    },
+    {
+      "id": "N19-HESITATE",
+      "type": "text",
+      "x": 860,
+      "y": 230,
+      "width": 380,
+      "height": 180,
+      "text": "相反影响不自动等必然犹豫\nB3C5-P010\n意见/表决与来源分层"
+    },
+    {
+      "id": "N19-AGG",
+      "type": "text",
+      "x": 0,
+      "y": 460,
+      "width": 380,
+      "height": 180,
+      "text": "机构多议题不等个人同题矛盾\nB3C5-P011\n意见/表决与来源分层"
+    },
+    {
+      "id": "N19-COND",
+      "type": "text",
+      "x": 430,
+      "y": 460,
+      "width": 380,
+      "height": 180,
+      "text": "未有既定意见是作用前提\nB3C5-P012\n意见/表决与来源分层"
+    },
+    {
+      "id": "N19-NOTE25",
+      "type": "text",
+      "x": 860,
+      "y": 460,
+      "width": 380,
+      "height": 180,
+      "text": "原注：少数改意见、无一改投票\nB3C5-P073\n意见/表决与来源分层"
+    },
+    {
+      "id": "N19-BRIDGE",
+      "type": "text",
+      "x": 0,
+      "y": 690,
+      "width": 380,
+      "height": 180,
+      "text": "修订LB29，不能用行为代信念\nB3C5-P073\n意见/表决与来源分层"
+    }
+  ],
+  "edges": [
+    {
+      "id": "N19-E01",
+      "fromNode": "N19-LIMIT",
+      "toNode": "N19-LOCAL",
+      "label": "N19-E01 / 限制不免强全称举证"
+    },
+    {
+      "id": "N19-E02",
+      "fromNode": "N19-LOCAL",
+      "toNode": "N19-VOTE",
+      "label": "N19-E02 / 行为与内在判断不能互换"
+    },
+    {
+      "id": "N19-E03",
+      "fromNode": "N19-VOTE",
+      "toNode": "N19-PRIOR",
+      "label": "N19-E03 / 稳定行为不能独证心理机制"
+    },
+    {
+      "id": "N19-E04",
+      "fromNode": "N19-PRIOR",
+      "toNode": "N19-NOTE25",
+      "label": "N19-E04 / 作者援引脚注须核实际支持范围"
+    },
+    {
+      "id": "N19-E05",
+      "fromNode": "N19-NOTE25",
+      "toNode": "N19-BRIDGE",
+      "label": "N19-E05 / 原引语支持分层，不证绝对意见固定"
+    },
+    {
+      "id": "N19-E06",
+      "fromNode": "N19-BRIDGE",
+      "toNode": "N19-LOCAL",
+      "label": "N19-E06 / 将新细读落实旧观点修订"
+    },
+    {
+      "id": "N19-E07",
+      "fromNode": "N19-LIMIT",
+      "toNode": "N19-PARTIES",
+      "label": "N19-E07 / 议会不像单一来源的简单群体"
+    },
+    {
+      "id": "N19-E08",
+      "fromNode": "N19-PARTIES",
+      "toNode": "N19-HESITATE",
+      "label": "N19-E08 / 有时相等与必然犹豫需桥"
+    },
+    {
+      "id": "N19-E09",
+      "fromNode": "N19-HESITATE",
+      "toNode": "N19-AGG",
+      "label": "N19-E09 / 个人状态与机构结果分开"
+    },
+    {
+      "id": "N19-E10",
+      "fromNode": "N19-AGG",
+      "toNode": "N19-COND",
+      "label": "N19-E10 / 不同议题/既定意见条件保留"
+    },
+    {
+      "id": "N19-E11",
+      "fromNode": "N19-COND",
+      "toNode": "N19-PRIOR",
+      "label": "N19-E11 / 前置状态不能只由领袖胜出倒推"
+    }
+  ]
+}

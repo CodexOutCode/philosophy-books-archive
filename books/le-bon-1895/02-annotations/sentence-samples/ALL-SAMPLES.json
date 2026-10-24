@@ -1,7 +1,7 @@
 {
   "scope": "Selected complete-sentence close readings, not full-book sentence coverage",
-  "dossier_count": 18,
-  "complete_sentence_count": 213,
+  "dossier_count": 19,
+  "complete_sentence_count": 224,
   "full_book_sentence_coverage": false,
   "sets": [
     {
@@ -124,6 +124,14 @@
       "dossiers": 1,
       "complete_sentences": 11,
       "sha256": "07fd248575445dbad5913eb1f27fbf0cbab550a71b3fbbeadd2442abf3b648ce"
+    },
+    {
+      "stage": "N19",
+      "path": "N19-parliament-limits-units.json",
+      "reader": "../../04-visuals/N19-parliament-limits-reading.pdf",
+      "dossiers": 1,
+      "complete_sentences": 11,
+      "sha256": "38c164538592ba3bf871d8757438f05ab5d4c58bae07e5a94e155e10210cce4f"
     }
   ]
 }

@@ -181,7 +181,9 @@
         "B1C3-P028"
       ],
       "verdict": "值得保留的传播与注意假说；不能据此确立群体普遍无推理能力。",
-      "path": "../02-annotations/annotations.json"
+      "path": "../02-annotations/annotations.json",
+      "revision_path": "../02-annotations/revisions/N19-CLAIM-REVISIONS.json",
+      "revision_note": "N19逐句回看落实旧观点，保留前后记录"
     },
     {
       "id": "LB-15",
@@ -456,10 +458,13 @@
         "B3C5-P022",
         "B3C5-P041",
         "B3C5-P048",
-        "B3C5-P049"
+        "B3C5-P049",
+        "B3C5-P073"
       ],
-      "verdict": "情境限定与现实制度比较应保留；用定义排除理性协作、把功归个体而过归群体会削弱理论。",
-      "path": "../02-annotations/annotations.json"
+      "verdict": "情境限定与现实制度比较应保留；用定义排除理性协作、把功归个体而过归群体会削弱理论。 稳定投票不能直接证明意见不变。",
+      "path": "../02-annotations/annotations.json",
+      "revision_path": "../02-annotations/revisions/N19-CLAIM-REVISIONS.json",
+      "revision_note": "N19逐句回看落实旧观点，保留前后记录"
     },
     {
       "id": "LB-30",
@@ -758,6 +763,22 @@
       "path": "../02-annotations/sentence-samples/N18-belief-decline-reading.md",
       "status": "selected_text_analysis_not_historical_verification",
       "revision_trigger": "条件、观测指标与预测分开，保留近乎/完全与时间限制"
+    },
+    {
+      "id": "D-N19-PARLIAMENT",
+      "kind": "sentence_dossier",
+      "label": "议会边界、原注25与观点回修：11句",
+      "anchors": [
+        "B3C5-P008",
+        "B3C5-P009",
+        "B3C5-P010",
+        "B3C5-P011",
+        "B3C5-P012",
+        "B3C5-P073"
+      ],
+      "path": "../02-annotations/sentence-samples/N19-parliament-limits-reading.md",
+      "status": "selected_text_analysis_with_traced_claim_revision",
+      "revision_trigger": "意见/投票分层，原注不当总体实证，需修旧观点时同步"
     }
   ],
   "edges": [
@@ -1525,6 +1546,13 @@
       "target": "LB-24",
       "type": "sentence_precision",
       "revision_trigger": "旧LB13/LB24已有概括，新增精度非新观点"
+    },
+    {
+      "id": "E-N19-LB29",
+      "source": "D-N19-PARLIAMENT",
+      "target": "LB-29",
+      "type": "sentence_precision_and_revision",
+      "revision_trigger": "新增精度并回修旧观点，观点总数仍30"
     }
   ]
 }

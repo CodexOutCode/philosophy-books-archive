@@ -54,3 +54,5 @@
 - N17：[图像、剧场识别与情绪行动](books/le-bon-1895/02-annotations/sentence-samples/N17-theatre-recognition-reading.md)，两段12句与14页读本。
 
 - N18：[信念衰退与制度滞后](books/le-bon-1895/02-annotations/sentence-samples/N18-belief-decline-reading.md)，三段11句与13页读本。
+
+- N19：[议会影响边界与原注25](books/le-bon-1895/02-annotations/sentence-samples/N19-parliament-limits-reading.md)，11句/15页，已将细读需要落实为LB29、LB14可追溯修订，旧PDF标历史快照。
