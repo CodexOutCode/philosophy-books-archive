@@ -1,0 +1,8 @@
+{
+  "all_passed": true,
+  "failures": [],
+  "MD_and_PDF_fields_matched": 105,
+  "N13_graph_labels_matched": 12,
+  "N13_graph_edges_matched": 12,
+  "scope": "Content parity checks, not third-party Canvas import/export proof."
+}

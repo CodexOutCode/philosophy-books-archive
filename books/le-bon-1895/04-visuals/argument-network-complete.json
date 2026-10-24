@@ -679,6 +679,20 @@
       "path": "../02-annotations/sentence-samples/N12-jury-evidence-reading.md",
       "status": "selected_text_analysis_not_full_book",
       "revision_trigger": "原始统计或引文核验可修订具体桥梁，不改强弱范围"
+    },
+    {
+      "id": "D-N13-WORD-MEANING",
+      "kind": "sentence_dossier",
+      "label": "词义/图像/失效条件：15完整句",
+      "anchors": [
+        "B2C2-P006",
+        "B2C2-P007",
+        "B2C2-P008",
+        "B2C2-P009"
+      ],
+      "path": "../02-annotations/sentence-samples/N13-word-meaning-reading.md",
+      "status": "selected_text_analysis_not_full_book",
+      "revision_trigger": "意义定义、条件与主体归属可修订，非操纵教程"
     }
   ],
   "edges": [
@@ -1404,6 +1418,13 @@
       "target": "LB-27",
       "type": "sentence_precision",
       "revision_trigger": "不重算观点，按独立证据修订解释"
+    },
+    {
+      "id": "E-N13-LB19",
+      "source": "D-N13-WORD-MEANING",
+      "target": "LB-19",
+      "type": "sentence_precision",
+      "revision_trigger": "新增精度非新增观点，保留原文限制"
     }
   ]
 }

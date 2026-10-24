@@ -1,0 +1,92 @@
+[
+  {
+    "path": "00-control/HANDOFF.md",
+    "size": 1249,
+    "sha256": "3e5ce92b64bb89a1ab5bcfb8348a416ceb1bd2757905f477989c521c0b24ffa9"
+  },
+  {
+    "path": "00-control/N13-PLAN.md",
+    "size": 803,
+    "sha256": "b12cd6c0f35331224bea1854a177c206f2f12487617bf15ce04ccab62a2e4f50"
+  },
+  {
+    "path": "00-control/TODO.md",
+    "size": 2641,
+    "sha256": "9950506fde6204a9df7d8f3cf19947b8d7ac114974ce29f1f8df60cd2c3a0edd"
+  },
+  {
+    "path": "02-annotations/sentence-samples/ALL-SAMPLES.json",
+    "size": 3046,
+    "sha256": "dca7cb2994949ef0a6338ddcffe53a2038622e4cba48eff70ea3519057ec9e08"
+  },
+  {
+    "path": "02-annotations/sentence-samples/ALL-SAMPLES.md",
+    "size": 3086,
+    "sha256": "4bf7aa0b2373c68349848219b747d19645cc6ccdb111378ee2d8c6054238ce71"
+  },
+  {
+    "path": "02-annotations/sentence-samples/N13-word-meaning-reading.md",
+    "size": 23212,
+    "sha256": "6b086762fcd6bf251b29576534f8b1c3744870814334ca31af281539af0fccb2"
+  },
+  {
+    "path": "02-annotations/sentence-samples/N13-word-meaning-units.json",
+    "size": 33122,
+    "sha256": "b93968b3965acde70981f408703892b068b0c1a3138c35811ccc6ebea30581f1"
+  },
+  {
+    "path": "03-comparisons/N13-ARGUMENT-REVIEW.md",
+    "size": 1341,
+    "sha256": "8f51261792d2af81af168c6ce39841c73b63572e93c477375ca1ca69b6a193df"
+  },
+  {
+    "path": "04-visuals/N13-argument-controls.canvas",
+    "size": 4681,
+    "sha256": "b842cefbb2a3c75dd0ebc3dcda267000efffc18739a78f69d33569c01b855844"
+  },
+  {
+    "path": "04-visuals/N13-argument-controls.dot",
+    "size": 1604,
+    "sha256": "c96a5ee4a005f40949fd258889fef3dcb2e1af9214dc5a104b9127383eed5f93"
+  },
+  {
+    "path": "04-visuals/N13-argument-controls.json",
+    "size": 8675,
+    "sha256": "0f693202bebaf7a838362df3056f2d43e87619e6014d22c4d63147157a582b71"
+  },
+  {
+    "path": "04-visuals/N13-argument-controls.svg",
+    "size": 13238,
+    "sha256": "9dc1b9c51dc4256bcb8f08a19426eb77fdc1c3dc8210614cdc3dc9ba52cbe311"
+  },
+  {
+    "path": "04-visuals/N13-word-meaning-reading.pdf",
+    "size": 55454,
+    "sha256": "d593617b794f62ce97a87d2c5a55e52989a22ccde49e55aa9a71a583a81810b4"
+  },
+  {
+    "path": "04-visuals/argument-network-complete.json",
+    "size": 42200,
+    "sha256": "27b6f3ddfea82971c7619f54a333eccbdf93c5a235f8940761b21984b3ee8e21"
+  },
+  {
+    "path": "04-visuals/claim-workbench.canvas",
+    "size": 37472,
+    "sha256": "1445630743b559369f14354de31dc4273c25d2e7b641bd259935ce6101776163"
+  },
+  {
+    "path": "READING-ROUTE.md",
+    "size": 7799,
+    "sha256": "e9fcd7b565ddd39af6fb071f396f0719dca311d859ad2befdcf475df442fa12a"
+  },
+  {
+    "path": "tools/validate.py",
+    "size": 2715,
+    "sha256": "9f5cdb2e4efdfd63fef3e4062ecad52e5fd0d4e75c621a575b289d56f7bea4a7"
+  },
+  {
+    "path": "tools/validate_n13.py",
+    "size": 2306,
+    "sha256": "627a9d10ab6a60b51331e23fb8e44f94e27cf83b348c55ca1109c17c31e0e476"
+  }
+]
