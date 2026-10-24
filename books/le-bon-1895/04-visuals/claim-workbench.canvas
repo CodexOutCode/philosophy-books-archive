@@ -449,6 +449,15 @@
       "width": 500,
       "height": 200,
       "text": "N13：词义/图像/失效条件15句\n159精选非全书覆盖，N12另3片段不计\n02-annotations/sentence-samples/N13-word-meaning-reading.md"
+    },
+    {
+      "id": "D-N14-REASONING",
+      "type": "text",
+      "x": 0,
+      "y": 7400,
+      "width": 500,
+      "height": 200,
+      "text": "N14：推理命名/加工/影响，10完整句\n相关LB20/LB14，169精选非全书\n02-annotations/sentence-samples/N14-reasoning-boundaries-reading.md"
     }
   ],
   "edges": [
@@ -1297,6 +1306,12 @@
       "fromNode": "D-N13-WORD-MEANING",
       "toNode": "LB-19",
       "label": "句级精度，不重算观点"
+    },
+    {
+      "id": "E-N14-LB20",
+      "fromNode": "D-N14-REASONING",
+      "toNode": "LB-20",
+      "label": "连续句级深化"
     }
   ]
 }

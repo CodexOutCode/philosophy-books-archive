@@ -693,6 +693,19 @@
       "path": "../02-annotations/sentence-samples/N13-word-meaning-reading.md",
       "status": "selected_text_analysis_not_full_book",
       "revision_trigger": "意义定义、条件与主体归属可修订，非操纵教程"
+    },
+    {
+      "id": "D-N14-REASONING",
+      "kind": "sentence_dossier",
+      "label": "推理命名/加工/影响：10句",
+      "anchors": [
+        "B1C3-P016",
+        "B1C3-P017",
+        "B1C3-P018"
+      ],
+      "path": "../02-annotations/sentence-samples/N14-reasoning-boundaries-reading.md",
+      "status": "selected_text_analysis_not_full_book",
+      "revision_trigger": "按命名与经验能力分层修订，保留未核故事边界"
     }
   ],
   "edges": [
@@ -1425,6 +1438,13 @@
       "target": "LB-19",
       "type": "sentence_precision",
       "revision_trigger": "新增精度非新增观点，保留原文限制"
+    },
+    {
+      "id": "E-N14-LB20",
+      "source": "D-N14-REASONING",
+      "target": "LB-20",
+      "type": "sentence_precision",
+      "revision_trigger": "新增精度非新增观点，相关LB14同需保留"
     }
   ]
 }
