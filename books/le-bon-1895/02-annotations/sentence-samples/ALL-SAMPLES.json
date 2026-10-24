@@ -1,7 +1,7 @@
 {
   "scope": "Selected complete-sentence close readings, not full-book sentence coverage",
-  "dossier_count": 19,
-  "complete_sentence_count": 224,
+  "dossier_count": 20,
+  "complete_sentence_count": 236,
   "full_book_sentence_coverage": false,
   "sets": [
     {
@@ -132,6 +132,14 @@
       "dossiers": 1,
       "complete_sentences": 11,
       "sha256": "38c164538592ba3bf871d8757438f05ab5d4c58bae07e5a94e155e10210cce4f"
+    },
+    {
+      "stage": "N20",
+      "path": "N20-technical-institutions-units.json",
+      "reader": "../../04-visuals/N20-technical-institutions-reading.pdf",
+      "dossiers": 1,
+      "complete_sentences": 12,
+      "sha256": "8a4d586c29304e4bd495b2b20a47726f8b46d494c777090c6f32724efdcfe029"
     }
   ]
 }

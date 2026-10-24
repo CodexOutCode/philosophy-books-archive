@@ -1,0 +1,241 @@
+{
+  "title": "N20 技术法律、心理群体与制度比较",
+  "not_causal_estimates": true,
+  "nodes": [
+    {
+      "id": "N20-TIME",
+      "label": "只有某些时刻是心理群体",
+      "kind": "qualification",
+      "anchors": [
+        "B3C5-P048"
+      ],
+      "source_id": "S01",
+      "status": "textual_analysis_not_modern_empirical_verification",
+      "revision_trigger": "原句条件与比较层次有新证据才修，不按结果倒分群体"
+    },
+    {
+      "id": "N20-PERSON",
+      "label": "保个人性：可有好技术法律",
+      "kind": "condition",
+      "anchors": [
+        "B3C5-P048"
+      ],
+      "source_id": "S01",
+      "status": "textual_analysis_not_modern_empirical_verification",
+      "revision_trigger": "原句条件与比较层次有新证据才修，不按结果倒分群体"
+    },
+    {
+      "id": "N20-DRAFT",
+      "label": "一人起草不等程序零贡献",
+      "kind": "attribution",
+      "anchors": [
+        "B3C5-P048"
+      ],
+      "source_id": "S01",
+      "status": "textual_analysis_not_modern_empirical_verification",
+      "revision_trigger": "原句条件与比较层次有新证据才修，不按结果倒分群体"
+    },
+    {
+      "id": "N20-BEST",
+      "label": "最好需要独立比较标准",
+      "kind": "evaluation",
+      "anchors": [
+        "B3C5-P048"
+      ],
+      "source_id": "S01",
+      "status": "textual_analysis_not_modern_empirical_verification",
+      "revision_trigger": "原句条件与比较层次有新证据才修，不按结果倒分群体"
+    },
+    {
+      "id": "N20-AMEND",
+      "label": "坏修订条件不等集体必坏",
+      "kind": "necessary_condition",
+      "anchors": [
+        "B3C5-P048"
+      ],
+      "source_id": "S01",
+      "status": "textual_analysis_not_modern_empirical_verification",
+      "revision_trigger": "原句条件与比较层次有新证据才修，不按结果倒分群体"
+    },
+    {
+      "id": "N20-ALL",
+      "label": "处处时时较差：强普遍比较",
+      "kind": "universal_claim",
+      "anchors": [
+        "B3C5-P048"
+      ],
+      "source_id": "S01",
+      "status": "textual_analysis_not_modern_empirical_verification",
+      "revision_trigger": "原句条件与比较层次有新证据才修，不按结果倒分群体"
+    },
+    {
+      "id": "N20-EXPERT",
+      "label": "专家暂时领袖不独证作用机制",
+      "kind": "role_vs_mechanism",
+      "anchors": [
+        "B3C5-P048"
+      ],
+      "source_id": "S01",
+      "status": "textual_analysis_not_modern_empirical_verification",
+      "revision_trigger": "原句条件与比较层次有新证据才修，不按结果倒分群体"
+    },
+    {
+      "id": "N20-ONEWAY",
+      "label": "单向作用须排除反馈",
+      "kind": "causal_claim",
+      "anchors": [
+        "B3C5-P048"
+      ],
+      "source_id": "S01",
+      "status": "textual_analysis_not_modern_empirical_verification",
+      "revision_trigger": "原句条件与比较层次有新证据才修，不按结果倒分群体"
+    },
+    {
+      "id": "N20-INSTIT",
+      "label": "机构防专制价值与任务质量分层",
+      "kind": "institutional_comparison",
+      "anchors": [
+        "B3C5-P049"
+      ],
+      "source_id": "S01",
+      "status": "textual_analysis_not_modern_empirical_verification",
+      "revision_trigger": "原句条件与比较层次有新证据才修，不按结果倒分群体"
+    },
+    {
+      "id": "N20-ELITE",
+      "label": "至少对精英理想：视角范围",
+      "kind": "normative_scope",
+      "anchors": [
+        "B3C5-P049"
+      ],
+      "source_id": "S01",
+      "status": "textual_analysis_not_modern_empirical_verification",
+      "revision_trigger": "原句条件与比较层次有新证据才修，不按结果倒分群体"
+    }
+  ],
+  "edges": [
+    {
+      "id": "N20-E01",
+      "source": "N20-TIME",
+      "target": "N20-PERSON",
+      "relation": "机构成员仍在而心理状态有变",
+      "anchors": [
+        "B3C5-P048"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "论证关系可修订，不是实证因果估计"
+    },
+    {
+      "id": "N20-E02",
+      "source": "N20-PERSON",
+      "target": "N20-DRAFT",
+      "relation": "可制定与作者归属需分层",
+      "anchors": [
+        "B3C5-P048"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "论证关系可修订，不是实证因果估计"
+    },
+    {
+      "id": "N20-E03",
+      "source": "N20-DRAFT",
+      "target": "N20-BEST",
+      "relation": "归属不独证最优",
+      "anchors": [
+        "B3C5-P048"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "论证关系可修订，不是实证因果估计"
+    },
+    {
+      "id": "N20-E04",
+      "source": "N20-BEST",
+      "target": "N20-AMEND",
+      "relation": "坏修订不能代全部协作",
+      "anchors": [
+        "B3C5-P048"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "论证关系可修订，不是实证因果估计"
+    },
+    {
+      "id": "N20-E05",
+      "source": "N20-AMEND",
+      "target": "N20-ALL",
+      "relation": "局部限定到时空全称跨度",
+      "anchors": [
+        "B3C5-P048"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "论证关系可修订，不是实证因果估计"
+    },
+    {
+      "id": "N20-E06",
+      "source": "N20-ALL",
+      "target": "N20-TIME",
+      "relation": "先独立定群体状态再比较",
+      "anchors": [
+        "B3C5-P048"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "论证关系可修订，不是实证因果估计"
+    },
+    {
+      "id": "N20-E07",
+      "source": "N20-DRAFT",
+      "target": "N20-EXPERT",
+      "relation": "专家贡献与领袖角色不同解释",
+      "anchors": [
+        "B3C5-P048"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "论证关系可修订，不是实证因果估计"
+    },
+    {
+      "id": "N20-E08",
+      "source": "N20-EXPERT",
+      "target": "N20-ONEWAY",
+      "relation": "暂时角色不独证零反馈",
+      "anchors": [
+        "B3C5-P048"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "论证关系可修订，不是实证因果估计"
+    },
+    {
+      "id": "N20-E09",
+      "source": "N20-ONEWAY",
+      "target": "N20-INSTIT",
+      "relation": "技术作用不决定制度全部价值",
+      "anchors": [
+        "B3C5-P048",
+        "B3C5-P049"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "论证关系可修订，不是实证因果估计"
+    },
+    {
+      "id": "N20-E10",
+      "source": "N20-INSTIT",
+      "target": "N20-ELITE",
+      "relation": "宽制度推荐保至少对象限定",
+      "anchors": [
+        "B3C5-P049"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "论证关系可修订，不是实证因果估计"
+    },
+    {
+      "id": "N20-E11",
+      "source": "N20-ELITE",
+      "target": "N20-BEST",
+      "relation": "不同标准不自动等整体正当",
+      "anchors": [
+        "B3C5-P049",
+        "B3C5-P048"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "论证关系可修订，不是实证因果估计"
+    }
+  ]
+}

@@ -12,7 +12,7 @@
 
 - [30项原典论证批注与结构化数据](books/le-bon-1895/02-annotations/annotations.json)
 - [首10条](books/le-bon-1895/02-annotations/01-foundations.md) / [后20条](books/le-bon-1895/02-annotations/02-beliefs-and-institutions.md)
-- [32页完整批注读本](books/le-bon-1895/04-visuals/annotated-reader-30.pdf)
+- [32页历史批注读本（最新修订见统一阅读路线）](books/le-bon-1895/04-visuals/annotated-reader-30.pdf)
 - [现代证据及适用边界](books/le-bon-1895/01-sources/MODERN-EVIDENCE.md)
 - [可编辑观点工作台](books/le-bon-1895/04-visuals/claim-workbench.canvas)
 - [3组11句精读样例](books/le-bon-1895/02-annotations/sentence-samples/README.md) / [12页句级读本](books/le-bon-1895/04-visuals/sentence-close-reading.pdf)
@@ -56,3 +56,6 @@
 - N18：[信念衰退与制度滞后](books/le-bon-1895/02-annotations/sentence-samples/N18-belief-decline-reading.md)，三段11句与13页读本。
 
 - N19：[议会影响边界与原注25](books/le-bon-1895/02-annotations/sentence-samples/N19-parliament-limits-reading.md)，11句/15页，已将细读需要落实为LB29、LB14可追溯修订，旧PDF标历史快照。
+
+## N20：技术法律与制度比较
+[12句正文](books/le-bon-1895/02-annotations/sentence-samples/N20-technical-institutions-reading.md)｜[14页读本](books/le-bon-1895/04-visuals/N20-technical-institutions-reading.pdf)｜[可编辑论证图](books/le-bon-1895/04-visuals/N20-argument-controls.json)。236精选/20组，非全书覆盖；人员、心理状态与制度价值分层，30旧观点本轮不改。

@@ -1,0 +1,162 @@
+{
+  "nodes": [
+    {
+      "id": "N20-TIME",
+      "type": "text",
+      "x": 0,
+      "y": 0,
+      "width": 380,
+      "height": 180,
+      "text": "只有某些时刻是心理群体\nB3C5-P048"
+    },
+    {
+      "id": "N20-PERSON",
+      "type": "text",
+      "x": 430,
+      "y": 0,
+      "width": 380,
+      "height": 180,
+      "text": "保个人性：可有好技术法律\nB3C5-P048"
+    },
+    {
+      "id": "N20-DRAFT",
+      "type": "text",
+      "x": 860,
+      "y": 0,
+      "width": 380,
+      "height": 180,
+      "text": "一人起草不等程序零贡献\nB3C5-P048"
+    },
+    {
+      "id": "N20-BEST",
+      "type": "text",
+      "x": 0,
+      "y": 230,
+      "width": 380,
+      "height": 180,
+      "text": "最好需要独立比较标准\nB3C5-P048"
+    },
+    {
+      "id": "N20-AMEND",
+      "type": "text",
+      "x": 430,
+      "y": 230,
+      "width": 380,
+      "height": 180,
+      "text": "坏修订条件不等集体必坏\nB3C5-P048"
+    },
+    {
+      "id": "N20-ALL",
+      "type": "text",
+      "x": 860,
+      "y": 230,
+      "width": 380,
+      "height": 180,
+      "text": "处处时时较差：强普遍比较\nB3C5-P048"
+    },
+    {
+      "id": "N20-EXPERT",
+      "type": "text",
+      "x": 0,
+      "y": 460,
+      "width": 380,
+      "height": 180,
+      "text": "专家暂时领袖不独证作用机制\nB3C5-P048"
+    },
+    {
+      "id": "N20-ONEWAY",
+      "type": "text",
+      "x": 430,
+      "y": 460,
+      "width": 380,
+      "height": 180,
+      "text": "单向作用须排除反馈\nB3C5-P048"
+    },
+    {
+      "id": "N20-INSTIT",
+      "type": "text",
+      "x": 860,
+      "y": 460,
+      "width": 380,
+      "height": 180,
+      "text": "机构防专制价值与任务质量分层\nB3C5-P049"
+    },
+    {
+      "id": "N20-ELITE",
+      "type": "text",
+      "x": 0,
+      "y": 690,
+      "width": 380,
+      "height": 180,
+      "text": "至少对精英理想：视角范围\nB3C5-P049"
+    }
+  ],
+  "edges": [
+    {
+      "id": "N20-E01",
+      "fromNode": "N20-TIME",
+      "toNode": "N20-PERSON",
+      "label": "N20-E01 / 机构成员仍在而心理状态有变"
+    },
+    {
+      "id": "N20-E02",
+      "fromNode": "N20-PERSON",
+      "toNode": "N20-DRAFT",
+      "label": "N20-E02 / 可制定与作者归属需分层"
+    },
+    {
+      "id": "N20-E03",
+      "fromNode": "N20-DRAFT",
+      "toNode": "N20-BEST",
+      "label": "N20-E03 / 归属不独证最优"
+    },
+    {
+      "id": "N20-E04",
+      "fromNode": "N20-BEST",
+      "toNode": "N20-AMEND",
+      "label": "N20-E04 / 坏修订不能代全部协作"
+    },
+    {
+      "id": "N20-E05",
+      "fromNode": "N20-AMEND",
+      "toNode": "N20-ALL",
+      "label": "N20-E05 / 局部限定到时空全称跨度"
+    },
+    {
+      "id": "N20-E06",
+      "fromNode": "N20-ALL",
+      "toNode": "N20-TIME",
+      "label": "N20-E06 / 先独立定群体状态再比较"
+    },
+    {
+      "id": "N20-E07",
+      "fromNode": "N20-DRAFT",
+      "toNode": "N20-EXPERT",
+      "label": "N20-E07 / 专家贡献与领袖角色不同解释"
+    },
+    {
+      "id": "N20-E08",
+      "fromNode": "N20-EXPERT",
+      "toNode": "N20-ONEWAY",
+      "label": "N20-E08 / 暂时角色不独证零反馈"
+    },
+    {
+      "id": "N20-E09",
+      "fromNode": "N20-ONEWAY",
+      "toNode": "N20-INSTIT",
+      "label": "N20-E09 / 技术作用不决定制度全部价值"
+    },
+    {
+      "id": "N20-E10",
+      "fromNode": "N20-INSTIT",
+      "toNode": "N20-ELITE",
+      "label": "N20-E10 / 宽制度推荐保至少对象限定"
+    },
+    {
+      "id": "N20-E11",
+      "fromNode": "N20-ELITE",
+      "toNode": "N20-BEST",
+      "label": "N20-E11 / 不同标准不自动等整体正当"
+    }
+  ]
+}

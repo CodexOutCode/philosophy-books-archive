@@ -779,6 +779,18 @@
       "path": "../02-annotations/sentence-samples/N19-parliament-limits-reading.md",
       "status": "selected_text_analysis_with_traced_claim_revision",
       "revision_trigger": "意见/投票分层，原注不当总体实证，需修旧观点时同步"
+    },
+    {
+      "id": "D-N20-TECHNICAL",
+      "kind": "sentence_dossier",
+      "label": "技术法律与制度比较：12句",
+      "anchors": [
+        "B3C5-P048",
+        "B3C5-P049"
+      ],
+      "path": "../02-annotations/sentence-samples/N20-technical-institutions-reading.md",
+      "status": "selected_text_analysis",
+      "revision_trigger": "人员/心理状态/程序/制度比较分开，旧LB29范围保留"
     }
   ],
   "edges": [
@@ -1553,6 +1565,13 @@
       "target": "LB-29",
       "type": "sentence_precision_and_revision",
       "revision_trigger": "新增精度并回修旧观点，观点总数仍30"
+    },
+    {
+      "id": "E-N20-LB29",
+      "source": "D-N20-TECHNICAL",
+      "target": "LB-29",
+      "type": "sentence_precision",
+      "revision_trigger": "归因与条件深化，未新增观点"
     }
   ]
 }
