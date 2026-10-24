@@ -1,9 +1,10 @@
 digraph evidence {
-graph [rankdir=LR,bgcolor="#f8fafc",pad=0.4,fontsize=22,fontname="Noto Sans CJK SC",label="现代证据适配：不是全书证伪/证实",labelloc=t];
+graph [rankdir=LR,bgcolor="#f8fafc",pad=0.4,nodesep=0.5,ranksep=1.1,fontsize=22,fontname="Noto Sans CJK SC",label="现代证据适配：不是全书证伪/证实",labelloc=t];
 node [shape=box,style="rounded,filled",fillcolor="white",fontname="Noto Sans CJK SC",fontsize=14];
 edge [fontname="Noto Sans CJK SC",fontsize=12,color="#64748b"];
 "LB-09" [label="LB-09\n匿名意味着责任完全消失？",color="#0e7490"];
 "LB-10" [label="LB-10\n群体可更有德：不能用互助案例反驳作者未说的话",color="#0e7490"];
+"LB-12" [label="LB-12\n证人一致未必独立：最多人观察就最可疑吗",color="#0e7490"];
 "LB-21" [label="LB-21\n领袖也先被理念引领：不能把领导等同于群众天性求奴役",color="#0e7490"];
 "LB-22" [label="LB-22\n断言、重复与传播：熟悉不等于证实，也不保证人人相信",color="#0e7490"];
 "LB-23" [label="LB-23\n威望的解释力：不要用“能令人服从”解释“为何令人服从”",color="#0e7490"];
@@ -14,6 +15,8 @@ edge [fontname="Noto Sans CJK SC",fontsize=12,color="#64748b"];
 "M04" [label="M04\n代表性与魅力评价",color="#7c3aed"];
 "M05" [label="M05\n重复与真确评分",color="#7c3aed"];
 "M06" [label="M06\n准确性焦点的边界",color="#7c3aed"];
+"M07" [label="M07\n讨论后跨视角信息混入",color="#7c3aed"];
+"M08" [label="M08\n协作访谈与条件性纠错",color="#7c3aed"];
 "M01" -> "LB-09" [label="限制强命题"];
 "M01" -> "LB-25" [label="机制细化"];
 "M02" -> "LB-10" [label="与让步相容"];
@@ -22,4 +25,6 @@ edge [fontname="Noto Sans CJK SC",fontsize=12,color="#64748b"];
 "M04" -> "LB-23" [label="关系性细化"];
 "M05" -> "LB-22" [label="支持窄命题"];
 "M06" -> "LB-22" [label="边界条件"];
+"M07" -> "LB-12" [label="来源依赖/非整体记忆退化"];
+"M08" -> "LB-12" [label="条件性纠错/非普遍可靠"];
 }

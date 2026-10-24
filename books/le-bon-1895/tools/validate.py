@@ -12,7 +12,7 @@ for c in A:
  for p in c['primary_context']:
   assert hashlib.sha256(p['text'].encode()).hexdigest()==p['sha256']==I[p['id']]['sha256'],p['id']
 G=json.loads((B/'04-visuals/argument-network-complete.json').read_text());N={n['id'] for n in G['nodes']}
-assert len(N)==len(G['nodes'])==36
+assert len(N)==len(G['nodes'])==38
 for n in G['nodes']:
  if n['kind']=='annotation':
   c=next(x for x in A if x['id']==n['id']);assert n['verdict']==c['verdict'] and n['label']==c['title'] and n['anchors']==c['anchors']
@@ -27,4 +27,4 @@ assert len({e['id'] for e in C['edges']})==len(C['edges'])
 assert all(n['width']>0 and n['height']>0 for n in C['nodes'])
 assert all(n['type'] in {'text','link'} for n in C['nodes'])
 report={'claims':len(A),'all_quotes_exact':True,'all_context_hashes_match_index':True,'all_anchors_resolve':True,'revision_triggers':30,'graph_nodes':len(N),'graph_edges':len(G['edges']),'canvas_structure_checks':True,'pdf_sha256':hashlib.sha256((B/'04-visuals/annotated-reader-30.pdf').read_bytes()).hexdigest(),'limits':'Local integrity only. Canvas not tested inside third-party apps; source truth and visual layout require separate review. No external CI claim.'}
-(B/'05-audit/CHECKS-02.json').write_text(json.dumps(report,ensure_ascii=False,indent=2));print(json.dumps(report,ensure_ascii=False))
+(B/'05-audit/CHECKS-N01.json').write_text(json.dumps(report,ensure_ascii=False,indent=2));print(json.dumps(report,ensure_ascii=False))

@@ -11,3 +11,7 @@ PDF/网图提供辅助阅读，不替代原典与正文。首轮固定30条；�
 
 ## 句级精度样例（与覆盖率分开）
 [3组11完整句的六维精读](02-annotations/sentence-samples/README.md)及[12页可视化读本](04-visuals/sentence-close-reading.pdf)。逐句给出原句ID、指代、量词/连接词、推理桥梁、规范跃迁、邻文与反证和检验边界；不是全书逐句覆盖。
+
+
+## N01证言深化
+首轮已验收100/100。N01是单独有界阶段，见[计划与验收](00-control/N01-PLAN.md)、[证言源卡](01-sources/N01-WITNESS-EVIDENCE.md)、[原句与机制对照](03-comparisons/N01-WITNESS-DEPENDENCE.md)。现代来源现8项、完整图38节点82关系；先前阶段数据保留在审核文件及Git历史，不混为当时已完成内容。
