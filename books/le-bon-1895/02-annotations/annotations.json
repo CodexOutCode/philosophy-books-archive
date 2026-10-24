@@ -1,0 +1,414 @@
+[
+  {
+    "id": "LB-01",
+    "title": "“不依附学派”是否足以保证科学中立",
+    "anchors": [
+      "PREF-P004",
+      "PREF-P012"
+    ],
+    "quote_fr": "Appartenir à une école, c'est en épouser nécessairement les préjugés et les partis pris.",
+    "translation_zh": "加入一个学派，就必然接受它的偏见和预设立场。（本项目自译；此处弯引号为排版规范化。）",
+    "argument_reconstruction": "作者先以有方法、排除意见来界定科学，再以不属于任何学派支持自己的独立性。须分开“研究者意图保持独立”和“具体结论已排除偏差”。",
+    "critical_annotation": "从组织归属不能直接推出命题真假或方法质量：有学派者能执行可复核检验，无学派者仍会选样。序言末段要求谨慎下结论是实质方法承诺，应据此反查正文的“总是”“从不”，而不是因作者自称科学就全盘接受，亦不能因其政治立场就跳过逐条核证。",
+    "conditions_and_alternative": "把“科学”转化为可检查问题：例证选择规则、反例能否改变判断、概念是否独立于结论定义。1895年的方法标准与今天有别，但这不使任何历史命题自动正确。",
+    "verdict": "方法自述有价值；仅凭不依附学派不能保证中立，须逐命题核验。",
+    "confidence": "高：可直接从序言推理结构核对。",
+    "related_claims": [
+      6
+    ],
+    "primary_context": [
+      {
+        "id": "PREF-P004",
+        "text": "[p. II]J'ai essayé d'aborder le difficile problème des foules avec des procédés exclusivement scientifiques, c'est-à-dire en tâchant d'avoir une méthode et en laissant de côté les opinions, les théories et les doctrines. C'est là, je crois, le seul moyen d'arriver à découvrir quelques parcelles de vérité, surtout quand il s'agit, comme ici, d'une question passionnant vivement les esprits. Le savant, qui cherche à constater un phénomène, n'a pas à s'occuper des intérêts que ses constatations peuvent heurter. Dans une publication récente, un éminent penseur, M. Goblet d'Alviela, faisait observer que, n'appartenant à aucune des écoles contemporaines, je me trouvais parfois en opposition avec certaines conclusions de toutes ces écoles. Ce nouveau travail méritera, je l'espère, la même observation. Appartenir à une école, c'est en épouser nécessairement les préjugés et les partis pris.",
+        "sha256": "65759731c27505af4a1cbe8581a9351d7809df0bed6a1d4594742d039d8563b8"
+      },
+      {
+        "id": "PREF-P012",
+        "text": "Si donc nous voulons rester dans les limites étroites mais sûres des choses que la science peut connaître, et ne pas errer dans le domaine des conjectures vagues et des vaines hypothèses, il nous faut constater simplement les phénomènes qui nous sont accessibles, et nous borner à cette constatation. Toute conclusion tirée de nos observations est le plus souvent prématurée, car, derrière les phénomènes que nous voyons bien, il en est d'autres que nous voyons mal, et peut-être même, derrière ces derniers, d'autres encore que nous ne voyons pas.",
+        "sha256": "1be3ac1cf5b685d49f07d739c2b1fab0da1020f2de938a298cd89e86ee8dfba7"
+      }
+    ],
+    "source": "S01",
+    "review_status": "首轮独审修正完成，待远端整合",
+    "empirical_scope": "本条首先完成文本与论证审查；现代证据另列，未核材料不冒作实证裁决。",
+    "revision_trigger": "若正文提供预先明确的选例规则、可重复测量或使作者撤回结论的反例记录，应上调其具体方法可信度；不以组织归属本身加减分。"
+  },
+  {
+    "id": "LB-02",
+    "title": "制度源于民族性，所以不能改变民族性？",
+    "anchors": [
+      "PREF-P006"
+    ],
+    "quote_fr": "Procédant de cette âme, institutions et lois ne sauraient la changer.",
+    "translation_zh": "既然制度和法律出自这种灵魂，它们就不能改变它。（自译）",
+    "argument_reconstruction": "前提是制度由既有观念习俗产生；结论是制度不能反过来改变观念习俗。中间隐含“起源依赖排除反馈影响”。",
+    "critical_annotation": "这是从产生关系到无反馈关系的跳跃。即使A产生B，B仍可能影响后续A；必须另外证实反馈为零。原段还从复杂性与不可瞬间改变，滑向只有时间能改变，未给出何种制度、何种时间尺度或可观察指标。指出推理无效，不等于任何改革都有效。",
+    "conditions_and_alternative": "可保留“制度移植受既有规范约束、短期效果有限”的条件命题；把制度、行为激励、习俗和时间尺度分开。要实证反驳还需纵向或比较制度研究，本批不伪造案例。",
+    "verdict": "强式结论未由前提推出；弱式路径依赖假说值得保留。",
+    "confidence": "高（逻辑）；未评定具体制度因果效应。",
+    "related_claims": [
+      3,
+      20
+    ],
+    "primary_context": [
+      {
+        "id": "PREF-P006",
+        "text": "[p. III]C'est que l'observation la plus attentive des faits de l'histoire m'a toujours montré que les organismes sociaux étant aussi compliqués que ceux de tous les êtres, il n'est pas du tout en notre pouvoir de leur faire subir brusquement des transformations profondes. La nature est radicale parfois, mais jamais comme nous l'entendons, et c'est pourquoi la manie des grandes réformes est ce qu'il y a de plus funeste pour un peuple, quelque excellentes que ces réformes puissent théoriquement paraître. Elles ne seraient utiles que s'il était possible de changer instantanément l'âme des nations. Or le temps seul possède un tel pouvoir. Ce qui gouverne les hommes, ce sont les idées, les sentiments et les mœurs, choses qui sont en nous-mêmes. Les institutions et les lois sont la manifestation de notre âme, l'expression de ses besoins. Procédant de cette âme, institutions et lois ne sauraient la changer.",
+        "sha256": "7133a4cf79ee417acfc820e8c74030739c08b2c60ee3ba6dffc98e54e1e2f1f7"
+      }
+    ],
+    "source": "S01",
+    "review_status": "首轮独审修正完成，待远端整合",
+    "empirical_scope": "本条首先完成文本与论证审查；现代证据另列，未核材料不冒作实证裁决。",
+    "revision_trigger": "若把民族性和制度结果分别操作化，并有排除混淆的纵向证据显示制度无反馈，才支持该限定领域内的零反馈；出现可靠反馈则直接限制强结论。"
+  },
+  {
+    "id": "LB-03",
+    "title": "社会复杂性与实践后果：合理警告如何变成保守结论",
+    "anchors": [
+      "PREF-P006",
+      "PREF-P007",
+      "PREF-P010"
+    ],
+    "quote_fr": "La complexité des faits sociaux est telle qu'il est impossible de les embrasser dans leur ensemble",
+    "translation_zh": "社会事实如此复杂，以至不可能把它们整体尽收眼底。（自译，节引）",
+    "argument_reconstruction": "社会存在不可见原因和互动，所以预测改革后果困难；作者据此反对骤然深度变革，并强调现象的实践相对性。",
+    "critical_annotation": "复杂性确实要求限定预测，但不能单凭复杂性证明不改变最安全：维持现状也有风险和不可见后果。批评目标是风险比较缺席，而非嘲笑审慎本身。序言用语言的集体生成说明超越个体的组织性，又同时贬低群体智力，须检视“群体”是否在跨世代文化过程与当场行动之间变换。",
+    "conditions_and_alternative": "比较干预、渐进试验和不干预的同一结果指标；明确不确定区间和可逆性。跨世代语言形成不能不经论证直接代表一场集会的认知。",
+    "verdict": "不确定性警告合理；单向保守政策推论不足。",
+    "confidence": "高（论证范围）；政策优劣本批不作裁决。",
+    "related_claims": [
+      2,
+      4
+    ],
+    "primary_context": [
+      {
+        "id": "PREF-P006",
+        "text": "[p. III]C'est que l'observation la plus attentive des faits de l'histoire m'a toujours montré que les organismes sociaux étant aussi compliqués que ceux de tous les êtres, il n'est pas du tout en notre pouvoir de leur faire subir brusquement des transformations profondes. La nature est radicale parfois, mais jamais comme nous l'entendons, et c'est pourquoi la manie des grandes réformes est ce qu'il y a de plus funeste pour un peuple, quelque excellentes que ces réformes puissent théoriquement paraître. Elles ne seraient utiles que s'il était possible de changer instantanément l'âme des nations. Or le temps seul possède un tel pouvoir. Ce qui gouverne les hommes, ce sont les idées, les sentiments et les mœurs, choses qui sont en nous-mêmes. Les institutions et les lois sont la manifestation de notre âme, l'expression de ses besoins. Procédant de cette âme, institutions et lois ne sauraient la changer.",
+        "sha256": "7133a4cf79ee417acfc820e8c74030739c08b2c60ee3ba6dffc98e54e1e2f1f7"
+      },
+      {
+        "id": "PREF-P007",
+        "text": "L'étude des phénomènes sociaux ne peut être séparée de celle des peuples chez lesquels ils se sont produits. Philosophiquement, ces phénomènes peuvent avoir une valeur absolue; pratiquement ils n'ont qu'une valeur relative.",
+        "sha256": "5ffcea906d7db674a4f0b265deff5a4df4bac639a81b7f8a6de9bbbfafa926cf"
+      },
+      {
+        "id": "PREF-P010",
+        "text": "D'autres motifs encore contribuent à lui dicter cette réserve. La complexité des faits sociaux est telle qu'il est impossible de les embrasser dans leur ensemble, et de prévoir les effets de leur influence réciproque. Il semble aussi que derrière les faits visibles se cachent parfois des milliers de causes invisibles. Les phénomènes sociaux visibles paraissent être la résultante d'un immense travail inconscient, inaccessible le plus souvent à notre analyse. On peut comparer les phénomènes perceptibles aux vagues qui viennent traduire à la surface de l'océan les bouleversements souterrains dont il est le siège, et que nous ne connaissons pas. Observées dans la plupart de leurs actes, les foules font preuve le plus souvent d'une mentalité singulièrement inférieure; mais il est d'autres actes aussi où elles paraissent guidées par ces forces mystérieuses que les anciens appelaient destin, nature, providence, que nous appelons voix des morts, et dont nous ne saurions méconnaître la puissance, bien que nous ignorions leur [p. VI] essence. Il semblerait parfois que dans le sein des nations se trouvent des forces latentes qui les guident. Qu'y a-t-il, par exemple, de plus compliqué, de plus logique, de plus merveilleux qu'une langue? Et d'où sort cependant cette chose si bien organisée et si subtile, sinon de l'âme inconsciente des foules? Les académies les plus savantes, les grammairiens les plus estimés ne font qu'enregistrer péniblement les lois qui régissent ces langues, et seraient totalement incapables de les créer. Même pour les idées de génie des grands hommes, sommes-nous bien certains qu'elles soient exclusivement leur œuvre? Sans doute elles sont toujours créées par des esprits solitaires; mais les milliers de grains de poussière qui forment l'alluvion où ces idées ont germé, n'est-ce pas l'âme des foules qui les a formés?",
+        "sha256": "8e842979fd922d1201549a490b604ef76c92321536f56ed7e6a88d04180c7233"
+      }
+    ],
+    "source": "S01",
+    "review_status": "首轮独审修正完成，待远端整合",
+    "empirical_scope": "本条首先完成文本与论证审查；现代证据另列，未核材料不冒作实证裁决。",
+    "revision_trigger": "若同一情境下比较改革与维持现状的风险、时间跨度及可逆性，能够一致支持后者，则可支持具体审慎政策，仍非所有改革有害。"
+  },
+  {
+    "id": "LB-04",
+    "title": "群体只会破坏，与群体创造语言是否矛盾",
+    "anchors": [
+      "INTRO-P014",
+      "INTRO-P017",
+      "PREF-P010"
+    ],
+    "quote_fr": "Les foules n'ont de puissance que pour détruire.",
+    "translation_zh": "群体只有破坏的力量。（自译）",
+    "argument_reconstruction": "导论用文明由少数精英创造、群体使衰败文明瓦解支持破坏命题；序言却把语言及思想生长的土壤归于群体。",
+    "critical_annotation": "可见文本张力，但不能直接把两句剪贴成形式矛盾。最强善意解释是破坏指政治支配或行动群体，创造指长期文化积累；然而原文未在此明确标定量词和层次。导论又主动承认英雄和有德群体，故“他只看犯罪群体”是误读。",
+    "conditions_and_alternative": "若区分时间尺度、组织形态和创造的判准，可保留精英与集体相互依赖问题；若坚持同一对象的“只会破坏”，序言构成作者自己的限制证据。",
+    "verdict": "未经区分的全称命题与书内材料紧张；可通过缩窄范围修复而非自动成立。",
+    "confidence": "高：张力可定位；中：作者隐含对象是否不同。",
+    "related_claims": [
+      3,
+      10
+    ],
+    "primary_context": [
+      {
+        "id": "INTRO-P014",
+        "text": "Jusqu'ici ces grandes destructions de civilisations trop vieilles ont constitué le rôle le plus clair des foules. Ce n'est pas, en effet, d'aujourd'hui seulement que ce rôle apparaît dans le monde. L'histoire nous dit qu'au moment où les forces morales sur lesquelles reposait une civilisation ont perdu leur empire, la dissolution finale est effectuée par ces foules inconscientes et brutales assez justement qualifiées de barbares. Les civilisations n'ont été créées et guidées jusqu'ici que par une petite aristocratie intellectuelle, jamais par les foules. Les foules n'ont de puissance que pour détruire. Leur domination représente toujours une phase de barbarie. Une civilisation implique des règles fixes, une discipline, le passage de l'instinctif au rationnel, la prévoyance de l'avenir, un degré élevé de culture, conditions que les foules, abandonnées à elles-mêmes, se sont toujours montrées absolument incapables de réaliser. Par leur puissance uniquement destructive, elles agissent comme ces microbes qui activent la dissolution des corps débilités ou des cadavres. Quand l'édifice d'une civilisation est vermoulu, ce sont toujours les foules qui en amènent l'écroulement. C'est alors qu'apparaît leur principal rôle, et que, pour un instant, la philosophie du nombre semble la seule philosophie de l'histoire.",
+        "sha256": "c19471196d942a5a2d014475ae196637a78e1352f3250efb5ed774a6713dad66"
+      },
+      {
+        "id": "INTRO-P017",
+        "text": "Ces foules, dont on commence à tant parler, nous les connaissons bien peu. Les psychologues professionnels, ayant vécu loin d'elles, les ont toujours ignorées, et quand ils s'en sont occupés, dans ces derniers temps, ce n'a été qu'au point de vue des crimes qu'elles peuvent commettre. Sans doute il existe des foules criminelles, mais il existe aussi des foules vertueuses, des foules héroïques, et encore bien d'autres. Les crimes des foules ne constituent qu'un cas particulier de leur psychologie, et on ne connaît pas plus la constitution mentale des foules en étudiant seulement leurs crimes, qu'on ne connaîtrait celle d'un individu en décrivant seulement ses vices.",
+        "sha256": "31aae61155d693a2b6b52049662ab5839e4015e7e37e4059695c19f1fbfab7b2"
+      },
+      {
+        "id": "PREF-P010",
+        "text": "D'autres motifs encore contribuent à lui dicter cette réserve. La complexité des faits sociaux est telle qu'il est impossible de les embrasser dans leur ensemble, et de prévoir les effets de leur influence réciproque. Il semble aussi que derrière les faits visibles se cachent parfois des milliers de causes invisibles. Les phénomènes sociaux visibles paraissent être la résultante d'un immense travail inconscient, inaccessible le plus souvent à notre analyse. On peut comparer les phénomènes perceptibles aux vagues qui viennent traduire à la surface de l'océan les bouleversements souterrains dont il est le siège, et que nous ne connaissons pas. Observées dans la plupart de leurs actes, les foules font preuve le plus souvent d'une mentalité singulièrement inférieure; mais il est d'autres actes aussi où elles paraissent guidées par ces forces mystérieuses que les anciens appelaient destin, nature, providence, que nous appelons voix des morts, et dont nous ne saurions méconnaître la puissance, bien que nous ignorions leur [p. VI] essence. Il semblerait parfois que dans le sein des nations se trouvent des forces latentes qui les guident. Qu'y a-t-il, par exemple, de plus compliqué, de plus logique, de plus merveilleux qu'une langue? Et d'où sort cependant cette chose si bien organisée et si subtile, sinon de l'âme inconsciente des foules? Les académies les plus savantes, les grammairiens les plus estimés ne font qu'enregistrer péniblement les lois qui régissent ces langues, et seraient totalement incapables de les créer. Même pour les idées de génie des grands hommes, sommes-nous bien certains qu'elles soient exclusivement leur œuvre? Sans doute elles sont toujours créées par des esprits solitaires; mais les milliers de grains de poussière qui forment l'alluvion où ces idées ont germé, n'est-ce pas l'âme des foules qui les a formés?",
+        "sha256": "8e842979fd922d1201549a490b604ef76c92321536f56ed7e6a88d04180c7233"
+      }
+    ],
+    "source": "S01",
+    "review_status": "首轮独审修正完成，待远端整合",
+    "empirical_scope": "本条首先完成文本与论证审查；现代证据另列，未核材料不冒作实证裁决。",
+    "revision_trigger": "若作者在相关段明确区分文化共同体与行动群体、并分别限定创造和破坏的量词，应降低矛盾评价，改为范围澄清；若同一对象同一尺度仍两断言并立，则张力更强。"
+  },
+  {
+    "id": "LB-05",
+    "title": "心理群体不等于人群密度",
+    "anchors": [
+      "B1C1-P003",
+      "B1C1-P004",
+      "B1C1-P005",
+      "B1C1-P006"
+    ],
+    "quote_fr": "Mille individus accidentellement réunis sur une place publique sans aucun but déterminé, ne constituent nullement une foule au point de vue psychologique.",
+    "translation_zh": "一千人偶然聚在广场上而无确定目的，并不构成心理学意义的群体。（自译）",
+    "argument_reconstruction": "作者区分日常集合与特定条件下心理统一的人群，并允许分散的人或少数人形成心理群体。",
+    "critical_annotation": "这比“人一多就必然愚蠢”的通俗转述严格。研究单位不是简单人数；但触发条件尚待说明，不能从观察到一致行动直接推断意识人格消失。少数与远距离例外也意味着实际人数不能作为理论唯一检验指标。",
+    "conditions_and_alternative": "可把共同事件、共享身份、互动方向当作候选变量，但不能宣称作者已提出现代社会认同理论。须独立测量心理群体形成与结果，避免用结果定义样本。",
+    "verdict": "概念区分有启发性；心理统一与人格消失仍需分别证明。",
+    "confidence": "高：原文明示。",
+    "related_claims": [
+      6,
+      7
+    ],
+    "primary_context": [
+      {
+        "id": "B1C1-P003",
+        "text": "Au sens ordinaire le mot foule représente une réunion d'individus quelconques, quels que soient leur nationalité, leur profession ou leur sexe, et quels que soient aussi les hasards qui les rassemblent.",
+        "sha256": "64ec532758df8db29cef1d27643f3864722c1cff082caf0f471b9f0b768413aa"
+      },
+      {
+        "id": "B1C1-P004",
+        "text": "Au point de vue psychologique, l'expression foule [p. 12] prend une signification tout autre. Dans certaines circonstances données, et seulement dans ces circonstances, une agglomération d'hommes possède des caractères nouveaux fort différents de ceux des individus composant cette agglomération. La personnalité consciente s'évanouit, les sentiments et les idées de toutes les unités sont orientés dans une même direction. Il se forme une âme collective, transitoire sans doute, mais présentant des caractères très nets. La collectivité est alors devenue ce que, faute d'une expression meilleure, j'appellerai une foule organisée, ou, si l'on préfère, une foule psychologique. Elle forme un seul être et se trouve soumise à la loi de l'unité mentale des foules.",
+        "sha256": "e092055db16b2423612f11afc30e38149ca6a44fdecd25c10ed78a75f3958a54"
+      },
+      {
+        "id": "B1C1-P005",
+        "text": "Il est visible que ce n'est pas par le fait seul que beaucoup d'individus se trouvent accidentellement côte à côte, qu'ils acquièrent les caractères d'une foule organisée. Mille individus accidentellement réunis sur une place publique sans aucun but déterminé, ne constituent nullement une foule au point de vue psychologique. Pour en acquérir les caractères spéciaux, il faut l'influence de certains excitants dont nous aurons à déterminer la nature.",
+        "sha256": "a8d8c240111825c8f8aac59e24000ec51bbb73e3d98cc683bcad35d6da610f94"
+      },
+      {
+        "id": "B1C1-P006",
+        "text": "L'évanouissement de la personnalité consciente et l'orientation des sentiments et des pensées dans un sens déterminé, qui sont les premiers traits de la foule en voie de s'organiser, n'impliquent pas toujours la présence simultanée de plusieurs individus sur un seul point. Des milliers d'individus séparés peuvent à certains moments, sous l'influence de certaines émotions violentes, un grand événement national par exemple, acquérir les caractères d'une foule psychologique. Il suffira alors qu'un hasard quelconque les réunisse [p. 13] pour que leurs actes revêtent aussitôt les caractères spéciaux aux actes des foules. À certains moments, une demi-douzaine d'hommes peuvent constituer une foule psychologique, tandis que des centaines d'hommes réunis par hasard peuvent ne pas la constituer. D'autre part, un peuple entier, sans qu'il y ait agglomération visible, peut devenir foule sous l'action de certaines influences.",
+        "sha256": "11a1a99ef0c678043b8894662fadf20efa5d6dfc8165e35f740e63ce68f917b6"
+      }
+    ],
+    "source": "S01",
+    "review_status": "首轮独审修正完成，待远端整合",
+    "empirical_scope": "本条首先完成文本与论证审查；现代证据另列，未核材料不冒作实证裁决。",
+    "revision_trigger": "若存在不以一致行动为入组条件的心理群体测量，并预测出共处人数不能解释的结果，可加强概念效度；否则保留概念启发但不认作独立经验发现。"
+  },
+  {
+    "id": "LB-06",
+    "title": "只选“完全组织”状态是否让统一规律不可反驳",
+    "anchors": [
+      "B1C1-P004",
+      "B1C1-P010",
+      "B1C1-P011"
+    ],
+    "quote_fr": "Nous verrons ainsi ce qu'elles peuvent devenir mais non ce qu'elles sont toujours.",
+    "translation_zh": "我们看到的是它们可能变成什么，而不是它们始终是什么。（自译）",
+    "argument_reconstruction": "作者承认环境和刺激造成差异，本书着重完全组织阶段；随后以所有情感思想同向界定精神统一。",
+    "critical_annotation": "这段明确限制研究范围，批评必须保留。问题在于若先把“不统一的集合”排除，再宣告“心理群体必统一”，结论可能主要来自分类规则而非发现；但并非所有定义性命题都无用，关键是有无独立识别条件及可预测结果。",
+    "conditions_and_alternative": "预先定义心理群体的入组条件，再观察分歧、变化与一致程度；区分典型/极端状态模型与普遍人口规律。不得把“可成为”改写为“所有时候必如此”。",
+    "verdict": "范围限制值得保留；经验规律与定义之间需进一步拆分。",
+    "confidence": "高：范围文字；中：可检验性评价取决于操作化。",
+    "related_claims": [
+      1,
+      5,
+      8
+    ],
+    "primary_context": [
+      {
+        "id": "B1C1-P004",
+        "text": "Au point de vue psychologique, l'expression foule [p. 12] prend une signification tout autre. Dans certaines circonstances données, et seulement dans ces circonstances, une agglomération d'hommes possède des caractères nouveaux fort différents de ceux des individus composant cette agglomération. La personnalité consciente s'évanouit, les sentiments et les idées de toutes les unités sont orientés dans une même direction. Il se forme une âme collective, transitoire sans doute, mais présentant des caractères très nets. La collectivité est alors devenue ce que, faute d'une expression meilleure, j'appellerai une foule organisée, ou, si l'on préfère, une foule psychologique. Elle forme un seul être et se trouve soumise à la loi de l'unité mentale des foules.",
+        "sha256": "e092055db16b2423612f11afc30e38149ca6a44fdecd25c10ed78a75f3958a54"
+      },
+      {
+        "id": "B1C1-P010",
+        "text": "Il n'est pas facile de décrire avec exactitude l'âme [p. 14] des foules, parce que son organisation varie non seulement suivant la race et la composition des collectivités, mais encore suivant la nature et le degré des excitants auxquels ces collectivités sont soumises. Mais la même difficulté se présente dans l'étude psychologique d'un individu quelconque. Ce n'est que dans les romans qu'on voit les individus traverser la vie avec un caractère constant. Seule l'uniformité des milieux crée l'uniformité apparente des caractères. J'ai montré ailleurs que toutes les constitutions mentales contiennent des possibilités de caractère qui peuvent se manifester dès que le milieu change brusquement. C'est ainsi que, parmi les Conventionnels les plus féroces se trouvaient d'inoffensifs bourgeois, qui, dans les circonstances ordinaires, eussent été de pacifiques notaires ou de vertueux magistrats. L'orage passé, ils reprirent leur caractère normal de bourgeois pacifiques. Napoléon trouva parmi eux ses plus dociles serviteurs.",
+        "sha256": "775a9e6889bad8b618c0b50b9cea7eff45cb1a6f06711fdef4c537c925e28282"
+      },
+      {
+        "id": "B1C1-P011",
+        "text": "Ne pouvant étudier ici tous les degrés d'organisation des foules, nous les envisagerons surtout ces dernières dans leur phase de complète organisation. Nous verrons ainsi ce qu'elles peuvent devenir mais non ce qu'elles sont toujours. C'est seulement à cette phase avancée d'organisation que, sur le fonds invariable et dominant de la race, se superposent certains caractères nouveaux et spéciaux, et que se produit l'orientation de tous les sentiments et pensées de la collectivité dans une direction identique. C'est alors seulement que se manifeste ce que j'ai nommé plus haut, la loi psychologique de l'unité mentale des foules.",
+        "sha256": "b543eab1f47f214df05cebb926945d7e6f493bcd5699835b5bca2f3e6c9c4302"
+      }
+    ],
+    "source": "S01",
+    "review_status": "首轮独审修正完成，待远端整合",
+    "empirical_scope": "本条首先完成文本与论证审查；现代证据另列，未核材料不冒作实证裁决。",
+    "revision_trigger": "若在研究开始前独立识别完全组织状态，而成员仍有系统分歧，应限制统一规律；不能事后仅因分歧而改称非心理群体。"
+  },
+  {
+    "id": "LB-07",
+    "title": "涌现类比能否证明单一“集体灵魂”",
+    "anchors": [
+      "B1C1-P013",
+      "B1C1-P014",
+      "B1C1-P020"
+    ],
+    "quote_fr": "il y a combinaison et création de nouveaux caractères",
+    "translation_zh": "存在结合，并产生新的特性。（自译，节引）",
+    "argument_reconstruction": "作者反对把群体看作成员心理的简单和或平均，借细胞与化学结合说明涌现性质；P020又承认仅共同化普通特征还解释不了新性质。",
+    "critical_annotation": "反对简单平均是可研究的问题，类比本身却不证明群体拥有单一意识或特定神经机制。细胞和化学反应有可识别机制，社会互动也需要相应证据。作者自觉提出解释缺口，应与后续匿名、传染、暗示是否填补缺口分别判断。",
+    "conditions_and_alternative": "可以研究沟通、分工、规范、信息汇总产生的群体效应，既可能改善也可能损害。检验对象应为过程与任务表现，而非把“集体灵魂”当已观测实体。",
+    "verdict": "涌现直觉可保留；类比不能承担机制证明。",
+    "confidence": "高（论证类型）；新性质的具体方向依任务而定。",
+    "related_claims": [
+      8,
+      9
+    ],
+    "primary_context": [
+      {
+        "id": "B1C1-P013",
+        "text": "Le fait le plus frappant que présente une foule psychologique est le suivant: quels que soient les individus qui la composent, quelque semblables ou dissemblables que soient leur genre de vie, leurs occupations, leur caractère ou leur intelligence, par le fait seul qu'ils sont transformés en foule, ils possèdent une sorte d'âme collective qui les fait sentir, penser, et agir d'une façon tout à fait différente de celle dont sentirait, penserait et agirait chacun d'eux isolément. Il y a des idées, des sentiments qui ne surgissent ou ne se transforment en actes que chez les individus en foule. La foule psychologique est un être provisoire, formé d'éléments hétérogènes qui pour un instant se sont soudés, absolument comme les cellules qui constituent un corps vivant forment par leur réunion un être nouveau manifestant des caractères fort différents de ceux que chacune de ces cellules possède.",
+        "sha256": "8a6fed4ef7f3c0f033a87513f79772de5837dfcc9aac09923c6a002e81d01c1b"
+      },
+      {
+        "id": "B1C1-P014",
+        "text": "Contrairement à une opinion qu'on s'étonne de trouver sous la plume d'un philosophe aussi pénétrant qu'Herbert Spencer, dans l'agrégat qui constitue une foule, il n'y a nullement somme et moyenne des éléments, il y a combinaison et création de nouveaux caractères, de même qu'en chimie certains éléments mis en présence, les bases et les acides par exemple, se combinent pour former un corps nouveau possédant des propriétés tout à fait différentes de celle des corps ayant servi à le constituer.",
+        "sha256": "b6eeedc5259814a614e2eeede2a9969b996bb7b500c02bafa41c17822046fcf2"
+      },
+      {
+        "id": "B1C1-P020",
+        "text": "Mais si les individus en foule se bornaient à mettre en commun les qualités ordinaires dont chacun d'eux a sa part, il y aurait simplement moyenne, et non, comme nous l'avons dit, création de caractères nouveaux. [p. 18] Comment s'établissent ces caractères nouveaux? C'est ce que nous devons rechercher maintenant.",
+        "sha256": "eaa5c2d35297bc0f516af826385558206540fe7090a246d891d2233242ca71f0"
+      }
+    ],
+    "source": "S01",
+    "review_status": "首轮独审修正完成，待远端整合",
+    "empirical_scope": "本条首先完成文本与论证审查；现代证据另列，未核材料不冒作实证裁决。",
+    "revision_trigger": "若有对照研究区分单纯人数、信息交换和互动规则，并识别新性质来源，则可把涌现从类比推进到机制解释；并不由此证明单一意识。"
+  },
+  {
+    "id": "LB-08",
+    "title": "从共有普通品质推到智力必然下降",
+    "anchors": [
+      "B1C1-P017",
+      "B1C1-P018",
+      "B1C1-P019",
+      "B1C1-P030"
+    ],
+    "quote_fr": "la foule est toujours intellectuellement inférieure à l'homme isolé",
+    "translation_zh": "群体在智力上总是低于孤立的个人。（自译，节引）",
+    "argument_reconstruction": "成员相似的情感本能被共享，个人专业能力消失，所以集体不能做需要高智力的事。",
+    "critical_annotation": "共享情感不蕴含无法交换互补信息；“何种个人”作为基线也未固定：最好成员、平均成员还是同一成员独自完成同一任务？作者在本章同时限定完全组织状态，不能用任意专家团队反例草率驳倒，但把所有有利反例改称“非群体”也会形成免疫。",
+    "conditions_and_alternative": "需先定任务、正确性标准、相同时间资源、人数和信息条件，再比较。现代集体智慧研究待扩展，不在没有读取数据时声称已定量证伪。",
+    "verdict": "普遍降智结论缺少操作化和排他推理；不是对一切群体表现的已证定律。",
+    "confidence": "高（定义/推理缺口）；具体任务效应待证。",
+    "related_claims": [
+      6,
+      7,
+      10
+    ],
+    "primary_context": [
+      {
+        "id": "B1C1-P017",
+        "text": "C'est surtout par les éléments inconscients qui forment l'âme d'une race, que se ressemblent tous les individus de cette race, et c'est principalement par les éléments conscients, fruits de l'éducation mais surtout d'une hérédité exceptionnelle, qu'ils diffèrent. Les hommes les plus dissemblables par leur intelligence ont des instincts, des passions, des sentiments fort semblables. Dans tout ce qui est matière de sentiment: religion, politique, morale, affections et antipathies, etc., [p. 17] les hommes les plus éminents ne dépassent que bien rarement le niveau des individus les plus ordinaires. Entre un grand mathématicien et son bottier il peut exister un abîme au point de vue intellectuel, mais au point de vue du caractère la différence est le plus souvent nulle ou très faible.",
+        "sha256": "2f03c4fb265e26b0cada307b7912ac27530e36cd4ed71a755955b92506fbbfb3"
+      },
+      {
+        "id": "B1C1-P018",
+        "text": "Or ce sont précisément ces qualités générales du caractère, régies par l'inconscient et que la plupart des individus normaux d'une race possèdent à peu près au même degré, qui, dans les foules, sont mises en commun. Dans l'âme collective, les aptitudes intellectuelles des individus, et par conséquent leur individualité, s'effacent. L'hétérogène se noie dans l'homogène, et les qualités inconscientes dominent.",
+        "sha256": "7a023ad46c270089d0066a183521e92c2c36c27f0f5dff3e04b22ce425e9ce7a"
+      },
+      {
+        "id": "B1C1-P019",
+        "text": "C'est justement cette mise en commun de qualités ordinaires qui nous explique pourquoi les foules ne sauraient jamais accomplir d'actes exigeant une intelligence élevée. Les décisions d'intérêt général prises par une assemblée d'hommes distingués, mais de spécialités différentes, ne sont pas sensiblement supérieures aux décisions que prendrait une réunion d'imbéciles. Ils ne peuvent mettre en commun en effet que ces qualités médiocres que tout le monde possède. Dans les foules, c'est la bêtise et non l'esprit, qui s'accumule. Ce n'est pas tout le monde, comme on le répète si souvent, qui a plus d'esprit que Voltaire, c'est certainement Voltaire qui a plus d'esprit que tout le monde, si par «tout le monde» il faut entendre les foules.",
+        "sha256": "ef589b04895d554adf80354f7374a52f6855aa91d520537d5788a4ff7d0dfb7b"
+      },
+      {
+        "id": "B1C1-P030",
+        "text": "Concluons de ce qui précède, que la foule est toujours intellectuellement inférieure à l'homme isolé, mais que, au point de vue des sentiments et des actes que ces sentiments provoquent, elle peut, suivant les circonstances, être meilleure ou pire. Tout dépend de la façon dont la foule est suggestionnée. C'est là ce qu'ont parfaitement méconnu les écrivains qui n'ont étudié les foules qu'au point de vue criminel. La foule est souvent criminelle, sans doute, mais souvent aussi elle est héroïque. Ce sont surtout les foules qu'on amène à se faire tuer pour le triomphe d'une croyance ou d'une idée, qu'on enthousiasme pour la gloire et l'honneur, [p. 22] qu'on entraîne presque sans pain et sans armes comme à l'âge des croisades, pour délivrer de l'infidèle le tombeau d'un Dieu, ou comme en 93, pour défendre le sol de la patrie. Héroïsmes un peu inconscients, sans doute, mais c'est avec ces héroïsmes-là que se fait l'histoire. S'il ne fallait mettre à l'actif des peuples que les grandes actions froidement raisonnées, les annales du monde en enregistreraient bien peu.",
+        "sha256": "62e57e6349a6369b0b31cca73271f3a918ea2f0c6b174cae37a205e417e2e48f"
+      }
+    ],
+    "source": "S01",
+    "review_status": "首轮独审修正完成，待远端整合",
+    "empirical_scope": "本条首先完成文本与论证审查；现代证据另列，未核材料不冒作实证裁决。",
+    "revision_trigger": "若同任务同资源、事先定义的心理群体相对明确个体基线持续劣化，支持该任务范围结论；若可靠改善且不能事后排除样本，则限制全称降智论。"
+  },
+  {
+    "id": "LB-09",
+    "title": "匿名意味着责任完全消失？",
+    "anchors": [
+      "B1C1-P021",
+      "B1C1-P022",
+      "B1C1-P023",
+      "B1C1-P024"
+    ],
+    "quote_fr": "la foule étant anonyme, et par conséquent irresponsable",
+    "translation_zh": "由于群体是匿名的，因而不必承担责任。（作者的推断；自译，节引）",
+    "argument_reconstruction": "人数带来力量感；匿名使责任感消失；传染与更根本的暗示使行动同向。",
+    "critical_annotation": "匿名、不可追责、主观责任和行为规范是不同变量。公众匿名仍可能对同伴负责；可追责也未必代表主观道德。原文称传染容易看到但未解释，并把它归为暗示效应，不能把三项名单误当三条各自独立证实的因果机制。催眠类比和脊髓控制缺乏本章测量支持。",
+    "conditions_and_alternative": "应区分对外不可识别、群内可识别、共享规范内容及责任对象。现代去个体化证据将单列源卡，对其边界作检验，不把今天术语直接赋给作者。",
+    "verdict": "若干机制候选值得检验；匿名→完全无责任的必然链条不成立为已证推断。",
+    "confidence": "高（变量混淆）；效应大小待核研究。",
+    "related_claims": [
+      7,
+      10
+    ],
+    "primary_context": [
+      {
+        "id": "B1C1-P021",
+        "text": "Diverses causes déterminent l'apparition de ces caractères spéciaux aux foules, et que les individus isolés ne possèdent pas. La première est que l'individu en foule acquiert, par le fait seul du nombre, un sentiment de puissance invincible qui lui permet de céder à des instincts que, seul, il eût forcément refrénés. Il sera d'autant moins porté à les refréner que, la foule étant anonyme, et par conséquent irresponsable, le sentiment de la responsabilité, qui retient toujours les individus, disparaît entièrement.",
+        "sha256": "5aac19fd7c6e877d2a2ffb5cb0ee90ee33192836307faa14bd0d9a6b29bf5bac"
+      },
+      {
+        "id": "B1C1-P022",
+        "text": "Une seconde cause, la contagion, intervient également pour déterminer chez les foules la manifestation de caractères spéciaux et en même temps leur orientation. La contagion est un phénomène aisé à constater, mais non expliqué, et qu'il faut rattacher aux phénomènes d'ordre hypnotique que nous étudierons dans un instant. Dans une foule, tout sentiment, tout acte est contagieux, et contagieux à ce point que l'individu sacrifie très facilement son intérêt personnel à l'intérêt collectif. C'est là une aptitude fort contraire à sa nature, et dont l'homme n'est guère capable que lorsqu'il fait partie d'une foule.",
+        "sha256": "5d7e7d210749b3bf174238f9ca1b9da94079aa136e38ec2acb0a3c9628aea271"
+      },
+      {
+        "id": "B1C1-P023",
+        "text": "Une troisième cause, et celle-là est de beaucoup la plus importante, détermine dans les individus en foule des caractères spéciaux parfois tout à fait contraires à ceux de l'individu isolé. Je veux parler de la suggestibilité, dont la contagion mentionnée plus haut n'est d'ailleurs qu'un effet.",
+        "sha256": "2e9d27f09286aaab7902d1c5732e65db67efcb94d78647fbf1b82c50b30a90ab"
+      },
+      {
+        "id": "B1C1-P024",
+        "text": "Pour comprendre ce phénomène, il faut avoir présentes à l'esprit certaines découvertes récentes de la [p. 19] physiologie. Nous savons aujourd'hui que, par des procédés variés, un individu peut être placé dans un état tel, qu'ayant perdu toute sa personnalité consciente, il obéisse à toutes les suggestions de l'opérateur qui la lui a fait perdre, et commette les actes les plus contraires à son caractère et à ses habitudes. Or les observations les plus attentives paraissent prouver que l'individu plongé depuis quelque temps au sein d'une foule agissante, se trouve bientôt placé—par suite des effluves qui s'en dégagent, ou pour toute autre cause que nous ne connaissons pas—dans un état particulier, qui se rapproche beaucoup de l'état de fascination où se trouve l'hypnotisé dans les mains de son hypnotiseur. La vie du cerveau étant paralysée chez le sujet hypnotisé, celui-ci devient l'esclave de toutes les activités inconscientes de sa moelle épinière, que l'hypnotiseur dirige à son gré. La personnalité consciente est entièrement évanouie, la volonté et le discernement sont perdus. Tous les sentiments et les pensées sont orientés dans le sens déterminé par l'hypnotiseur.",
+        "sha256": "399589fa8fea871ac80649c2955a82b99cac7a6ee8a564b2f07bcfd75c29e249"
+      }
+    ],
+    "source": "S01",
+    "review_status": "首轮独审修正完成，待远端整合",
+    "empirical_scope": "本条首先完成文本与论证审查；现代证据另列，未核材料不冒作实证裁决。",
+    "revision_trigger": "若匿名与可追责、规范内容分别操纵后仍出现责任感完全消失，才支持强链条；若匿名增强特定责任规范，则应转向条件性机制。"
+  },
+  {
+    "id": "LB-10",
+    "title": "群体可更有德：不能用互助案例反驳作者未说的话",
+    "anchors": [
+      "INTRO-P017",
+      "B1C1-P029",
+      "B1C1-P030"
+    ],
+    "quote_fr": "elle peut, suivant les circonstances, être meilleure ou pire",
+    "translation_zh": "视情境而定，它可以更好，也可以更坏。（自译，节引）",
+    "argument_reconstruction": "作者把智力判断和道德/情感行动分开：前者始终较低，后者随暗示可成为犯罪或英雄；甚至个体利益能被牺牲。",
+    "critical_annotation": "群体互助能反对“群众只会自私慌乱”的简化版本，却不能单凭存在互助就反驳本书。真正可争点是互助是否一定源自无意识暗示、是否排除协商计划与共享身份。道德赞美也不能抵消同段把群体视为低智的经验断言。",
+    "conditions_and_alternative": "逐一拆开行为好坏、认知质量、行动机制和观察者价值判断。比较同一情境的合作、拒绝危险建议、信息协商，而不是只统计有没有英雄行为。",
+    "verdict": "道德双向性是原著确有的让步；机制解释仍待证，必须防稻草人。",
+    "confidence": "高：文本直接支持；现代解释的比较待后续源卡。",
+    "related_claims": [
+      4,
+      8,
+      9
+    ],
+    "primary_context": [
+      {
+        "id": "INTRO-P017",
+        "text": "Ces foules, dont on commence à tant parler, nous les connaissons bien peu. Les psychologues professionnels, ayant vécu loin d'elles, les ont toujours ignorées, et quand ils s'en sont occupés, dans ces derniers temps, ce n'a été qu'au point de vue des crimes qu'elles peuvent commettre. Sans doute il existe des foules criminelles, mais il existe aussi des foules vertueuses, des foules héroïques, et encore bien d'autres. Les crimes des foules ne constituent qu'un cas particulier de leur psychologie, et on ne connaît pas plus la constitution mentale des foules en étudiant seulement leurs crimes, qu'on ne connaîtrait celle d'un individu en décrivant seulement ses vices.",
+        "sha256": "31aae61155d693a2b6b52049662ab5839e4015e7e37e4059695c19f1fbfab7b2"
+      },
+      {
+        "id": "B1C1-P029",
+        "text": "Et ce n'est pas seulement par ses actes que l'individu en foule diffère essentiellement de lui-même. Avant même qu'il ait perdu toute indépendance, ses idées et ses sentiments se sont transformés, et la transformation est profonde au point de changer l'avare en prodigue, le sceptique en croyant, l'honnête homme en criminel, le poltron en héros. La renonciation à tous ses privilèges que, dans un moment d'enthousiasme, la noblesse vota pendant la fameuse nuit du 4 août 1789, n'eût certes jamais été acceptée par aucun de ses membres pris isolément.",
+        "sha256": "6b8a3499520de029956664d011745c7b6ffd5a16031496519cebc13ac1a17a32"
+      },
+      {
+        "id": "B1C1-P030",
+        "text": "Concluons de ce qui précède, que la foule est toujours intellectuellement inférieure à l'homme isolé, mais que, au point de vue des sentiments et des actes que ces sentiments provoquent, elle peut, suivant les circonstances, être meilleure ou pire. Tout dépend de la façon dont la foule est suggestionnée. C'est là ce qu'ont parfaitement méconnu les écrivains qui n'ont étudié les foules qu'au point de vue criminel. La foule est souvent criminelle, sans doute, mais souvent aussi elle est héroïque. Ce sont surtout les foules qu'on amène à se faire tuer pour le triomphe d'une croyance ou d'une idée, qu'on enthousiasme pour la gloire et l'honneur, [p. 22] qu'on entraîne presque sans pain et sans armes comme à l'âge des croisades, pour délivrer de l'infidèle le tombeau d'un Dieu, ou comme en 93, pour défendre le sol de la patrie. Héroïsmes un peu inconscients, sans doute, mais c'est avec ces héroïsmes-là que se fait l'histoire. S'il ne fallait mettre à l'actif des peuples que les grandes actions froidement raisonnées, les annales du monde en enregistreraient bien peu.",
+        "sha256": "62e57e6349a6369b0b31cca73271f3a918ea2f0c6b174cae37a205e417e2e48f"
+      }
+    ],
+    "source": "S01",
+    "review_status": "首轮独审修正完成，待远端整合",
+    "empirical_scope": "本条首先完成文本与论证审查；现代证据另列，未核材料不冒作实证裁决。",
+    "revision_trigger": "若现场/模拟材料能区分暗示、共同身份与协商过程，才可比较互助机制；仅多发现一例英雄或暴行，不改变文本已承认道德双向性的判断。"
+  }
+]

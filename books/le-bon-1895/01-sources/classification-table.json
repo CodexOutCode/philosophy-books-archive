@@ -1,0 +1,28 @@
+{
+  "id": "B3C1-T01",
+  "location": "between B3C1-P007 and B3C1-P008",
+  "source": "S01",
+  "note": "Independent table anchor; not counted in paragraph-index.json.",
+  "rows": [
+    [
+      "A. Foules\nhétérogènes.",
+      "1o Anonymes. (Foules\ndes rues, par exemple.)"
+    ],
+    [
+      "",
+      "2o Non\nanonymes. (Jurys, assemblées parlementaires, etc.)"
+    ],
+    [
+      "B. Foules\nhomogènes.",
+      "1o Sectes.\n(Sectes politiques, Sectes religieuses, etc.)"
+    ],
+    [
+      "",
+      "2o Castes.(Caste\nmilitaire, caste sacerdotale, castes ouvrières, etc.)"
+    ],
+    [
+      "",
+      "3o Classe.(Classe\nbourgeoise, classes des paysans, etc.)"
+    ]
+  ]
+}

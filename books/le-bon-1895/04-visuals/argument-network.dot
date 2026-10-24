@@ -1,0 +1,25 @@
+digraph claims {
+graph [rankdir=LR, bgcolor="#f8fafc", pad=0.5, nodesep=0.5, ranksep=0.8, label="首批10条观点关系：阅读关联，不是实测因果", labelloc=t, fontsize=24, fontname="Noto Sans CJK SC"];
+node [shape=box,style="rounded,filled",fillcolor="white",color="#0e7490",fontname="Noto Sans CJK SC",fontsize=14,margin="0.15,0.12"];
+edge [color="#64748b",fontname="Noto Sans CJK SC",fontsize=11];
+"LB-01" [label="LB-01\n“不依附学派”是否足以保证科学中立"];
+"LB-02" [label="LB-02\n制度源于民族性，所以不能改变民族性？"];
+"LB-03" [label="LB-03\n社会复杂性与实践后果：合理警告如何变成保守结论"];
+"LB-04" [label="LB-04\n群体只会破坏，与群体创造语言是否矛盾"];
+"LB-05" [label="LB-05\n心理群体不等于人群密度"];
+"LB-06" [label="LB-06\n只选“完全组织”状态是否让统一规律不可反驳"];
+"LB-07" [label="LB-07\n涌现类比能否证明单一“集体灵魂”"];
+"LB-08" [label="LB-08\n从共有普通品质推到智力必然下降"];
+"LB-09" [label="LB-09\n匿名意味着责任完全消失？"];
+"LB-10" [label="LB-10\n群体可更有德：不能用互助案例反驳作者未说的话"];
+"LB-01" -> "LB-06" [label="方法检验"];
+"LB-02" -> "LB-03" [label="范围修正"];
+"LB-03" -> "LB-04" [label="范围张力"];
+"LB-04" -> "LB-10" [label="文本让步"];
+"LB-05" -> "LB-06" [label="定义范围"];
+"LB-06" -> "LB-08" [label="可检验性"];
+"LB-07" -> "LB-08" [label="推理依赖"];
+"LB-07" -> "LB-09" [label="机制缺口"];
+"LB-09" -> "LB-10" [label="替代机制"];
+"LB-08" -> "LB-10" [label="维度区分"];
+}
