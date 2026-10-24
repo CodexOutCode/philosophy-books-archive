@@ -1,0 +1,162 @@
+{
+  "nodes": [
+    {
+      "id": "N18-LAYERS",
+      "type": "text",
+      "x": 0,
+      "y": 0,
+      "width": 380,
+      "height": 180,
+      "text": "短暂/持久与形成/消除难度分开\nB2C4-P007\n条件/指标/预测分层"
+    },
+    {
+      "id": "N18-USUALLY",
+      "type": "text",
+      "x": 430,
+      "y": 0,
+      "width": 380,
+      "height": 180,
+      "text": "通常必要代价不等每次必然\nB2C4-P007\n条件/指标/预测分层"
+    },
+    {
+      "id": "N18-DECLINE",
+      "type": "text",
+      "x": 860,
+      "y": 0,
+      "width": 380,
+      "height": 180,
+      "text": "近乎失力是前提，不从成功倒推\nB2C4-P007\n条件/指标/预测分层"
+    },
+    {
+      "id": "N18-RESIDUE",
+      "type": "text",
+      "x": 0,
+      "y": 230,
+      "width": 380,
+      "height": 180,
+      "text": "接受衰退与习俗残留可能分层\nB2C4-P007\n条件/指标/预测分层"
+    },
+    {
+      "id": "N18-APHORISM",
+      "type": "text",
+      "x": 430,
+      "y": 230,
+      "width": 380,
+      "height": 180,
+      "text": "革命始/信念终是压缩解释\nB2C4-P007\n条件/指标/预测分层"
+    },
+    {
+      "id": "N18-MARKER",
+      "type": "text",
+      "x": 860,
+      "y": 230,
+      "width": 380,
+      "height": 180,
+      "text": "价值受争议是死亡预兆主张\nB2C4-P008\n条件/指标/预测分层"
+    },
+    {
+      "id": "N18-FICTION",
+      "type": "text",
+      "x": 0,
+      "y": 460,
+      "width": 380,
+      "height": 180,
+      "text": "虚构标签不能自证经不起审查\nB2C4-P008\n条件/指标/预测分层"
+    },
+    {
+      "id": "N18-LAG",
+      "type": "text",
+      "x": 430,
+      "y": 460,
+      "width": 380,
+      "height": 180,
+      "text": "信念动摇与制度仍强可不同步\nB2C4-P009\n条件/指标/预测分层"
+    },
+    {
+      "id": "N18-COLLAPSE",
+      "type": "text",
+      "x": 860,
+      "y": 460,
+      "width": 380,
+      "height": 180,
+      "text": "完全失力与很快崩塌需独立识别\nB2C4-P009\n条件/指标/预测分层"
+    },
+    {
+      "id": "N18-ALL",
+      "type": "text",
+      "x": 0,
+      "y": 690,
+      "width": 380,
+      "height": 180,
+      "text": "尚未例外不等未来不可能\nB2C4-P009\n条件/指标/预测分层"
+    }
+  ],
+  "edges": [
+    {
+      "id": "N18-E01",
+      "fromNode": "N18-LAYERS",
+      "toNode": "N18-USUALLY",
+      "label": "N18-E01 / 持久不按定义必需暴力改变"
+    },
+    {
+      "id": "N18-E02",
+      "fromNode": "N18-USUALLY",
+      "toNode": "N18-DECLINE",
+      "label": "N18-E02 / 革命作用还受前置衰退条件"
+    },
+    {
+      "id": "N18-E03",
+      "fromNode": "N18-DECLINE",
+      "toNode": "N18-RESIDUE",
+      "label": "N18-E03 / 几乎与完全之间容有残余"
+    },
+    {
+      "id": "N18-E04",
+      "fromNode": "N18-RESIDUE",
+      "toNode": "N18-APHORISM",
+      "label": "N18-E04 / 修辞压缩不能抹前述限定"
+    },
+    {
+      "id": "N18-E05",
+      "fromNode": "N18-APHORISM",
+      "toNode": "N18-MARKER",
+      "label": "N18-E05 / 变化过程与可识别预兆不同层"
+    },
+    {
+      "id": "N18-E06",
+      "fromNode": "N18-MARKER",
+      "toNode": "N18-FICTION",
+      "label": "N18-E06 / 价值争议与审查存续另需桥"
+    },
+    {
+      "id": "N18-E07",
+      "fromNode": "N18-FICTION",
+      "toNode": "N18-LAG",
+      "label": "N18-E07 / 认识标签不决定制度时间"
+    },
+    {
+      "id": "N18-E08",
+      "fromNode": "N18-LAG",
+      "toNode": "N18-COLLAPSE",
+      "label": "N18-E08 / 强烈动摇与完全失力非同义"
+    },
+    {
+      "id": "N18-E09",
+      "fromNode": "N18-COLLAPSE",
+      "toNode": "N18-ALL",
+      "label": "N18-E09 / 支撑物全部到文明全部范围扩大"
+    },
+    {
+      "id": "N18-E10",
+      "fromNode": "N18-COLLAPSE",
+      "toNode": "N18-DECLINE",
+      "label": "N18-E10 / 条件不能由结局循环定义"
+    },
+    {
+      "id": "N18-E11",
+      "fromNode": "N18-MARKER",
+      "toNode": "N18-COLLAPSE",
+      "label": "N18-E11 / 预示将死不是已经崩塌"
+    }
+  ]
+}

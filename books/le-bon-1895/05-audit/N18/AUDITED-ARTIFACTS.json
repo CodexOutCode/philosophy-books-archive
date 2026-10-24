@@ -1,0 +1,21 @@
+{
+  "02-annotations/sentence-samples/N18-belief-decline-units.json": "07fd248575445dbad5913eb1f27fbf0cbab550a71b3fbbeadd2442abf3b648ce",
+  "02-annotations/sentence-samples/N18-belief-decline-reading.md": "dd2230aa42a46fc5886901bdc87a7c3ad5f53f74e05f4d7cebeb84b595761721",
+  "00-control/N18-PLAN.md": "16f6e096589e21eb4258b95cef89255f507cc72a54615c7e846de1f4ce2bba70",
+  "03-comparisons/N18-ARGUMENT-REVIEW.md": "52ff2ca26dfcf278e91a0b58be1dda48f4458adb67eef66e4633bd6a50503b18",
+  "04-visuals/N18-belief-decline-reading.pdf": "bab1a5090a178342b296bd67ec9cb8ed9ab5c81f2019a6614cf0dc6886925d45",
+  "04-visuals/N18-argument-controls.json": "f772c4c85278fb75385d4773275e151328a96003e11e7f3095ddf93c6236f2c8",
+  "04-visuals/N18-argument-controls.canvas": "8d8e64600af3ae0e14856f9ad66b1098a5a142c545d576eae76fe53b502ba422",
+  "04-visuals/N18-argument-controls.dot": "5d314cb41442e17102b6ded327deac8ff1ebec69eaee6805e8a43aefe821caad",
+  "04-visuals/N18-argument-controls.svg": "1e164c0c881f33e402c394ee404d699b96fd4c28508a798c292194b62add0597",
+  "04-visuals/argument-network-complete.json": "9fde19f8511d0c76c4f769bba0c5fbc368c6cf08def28e892df07729a9b1ddc9",
+  "04-visuals/claim-workbench.canvas": "3b7c5ee0239cbe408651f3c2919e83a6fb111ff43fc5dd1833b9dccff2f91ac6",
+  "02-annotations/sentence-samples/ALL-SAMPLES.json": "82418bde52735bbd7364d897eae3dd4ce3926a31ba8b532a584d2bac0bfee6aa",
+  "02-annotations/sentence-samples/ALL-SAMPLES.md": "7bfe19c88506344e99c4348081b82115b10f47e25cca0c17aa5a9a970bc110b3",
+  "READING-ROUTE.md": "0fb258244c5b50ad152d08b82af6a3ffac77c6ab50019a7001b67fe768a0320e",
+  "00-control/TODO.md": "83492448cda26315924bc97f4b22a117d97afed276ef01f23c3cc666a93473a7",
+  "00-control/HANDOFF.md": "50c8de35f4652f271bf3aab532018703d5723ce2dcb69839d066c53356b7054a",
+  "tools/validate_n18.py": "e442fddf4c0d92191f3aed58edbc2e98dea75f2420525d9ecff629d27d85003e",
+  "tools/validate.py": "3c9d120524f8114e915fb9a266d73810e37ca6331cb8251c745bf11fe9259219",
+  "tools/render_belief_decline_reader.py": "c7aa4ccae664d021e2a5524683283920b7bd4ef7c9876a137790a9a41d1d42a3"
+}

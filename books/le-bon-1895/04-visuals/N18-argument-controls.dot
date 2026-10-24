@@ -1,0 +1,23 @@
+digraph G { graph [rankdir=TB,bgcolor="white"];node [shape=box,style="rounded,filled",fillcolor="#eaf4f4",fontname="Noto Sans CJK SC"];edge [fontname="Noto Sans CJK SC",fontsize=10];
+"N18-LAYERS" [label="短暂/持久与形成/消除难度分开\nB2C4-P007"];
+"N18-USUALLY" [label="通常必要代价不等每次必然\nB2C4-P007"];
+"N18-DECLINE" [label="近乎失力是前提，不从成功倒推\nB2C4-P007"];
+"N18-RESIDUE" [label="接受衰退与习俗残留可能分层\nB2C4-P007"];
+"N18-APHORISM" [label="革命始/信念终是压缩解释\nB2C4-P007"];
+"N18-MARKER" [label="价值受争议是死亡预兆主张\nB2C4-P008"];
+"N18-FICTION" [label="虚构标签不能自证经不起审查\nB2C4-P008"];
+"N18-LAG" [label="信念动摇与制度仍强可不同步\nB2C4-P009"];
+"N18-COLLAPSE" [label="完全失力与很快崩塌需独立识别\nB2C4-P009"];
+"N18-ALL" [label="尚未例外不等未来不可能\nB2C4-P009"];
+"N18-LAYERS" -> "N18-USUALLY" [label="N18-E01"];
+"N18-USUALLY" -> "N18-DECLINE" [label="N18-E02"];
+"N18-DECLINE" -> "N18-RESIDUE" [label="N18-E03"];
+"N18-RESIDUE" -> "N18-APHORISM" [label="N18-E04"];
+"N18-APHORISM" -> "N18-MARKER" [label="N18-E05"];
+"N18-MARKER" -> "N18-FICTION" [label="N18-E06"];
+"N18-FICTION" -> "N18-LAG" [label="N18-E07"];
+"N18-LAG" -> "N18-COLLAPSE" [label="N18-E08"];
+"N18-COLLAPSE" -> "N18-ALL" [label="N18-E09"];
+"N18-COLLAPSE" -> "N18-DECLINE" [label="N18-E10"];
+"N18-MARKER" -> "N18-COLLAPSE" [label="N18-E11"];
+}

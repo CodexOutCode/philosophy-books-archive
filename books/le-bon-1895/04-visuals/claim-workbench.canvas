@@ -485,6 +485,15 @@
       "width": 500,
       "height": 200,
       "text": "N17：图像与剧场识别，12完整句\n相关LB14，202精选非全书\n02-annotations/sentence-samples/N17-theatre-recognition-reading.md"
+    },
+    {
+      "id": "D-N18-DECLINE",
+      "type": "text",
+      "x": 0,
+      "y": 8800,
+      "width": 500,
+      "height": 200,
+      "text": "N18：信念衰退/制度滞后，11句\nLB24/LB13，213精选非全书\n02-annotations/sentence-samples/N18-belief-decline-reading.md"
     }
   ],
   "edges": [
@@ -1357,6 +1366,12 @@
       "fromNode": "D-N17-THEATRE",
       "toNode": "LB-14",
       "label": "两段连续句级深化"
+    },
+    {
+      "id": "E-N18-LB24",
+      "fromNode": "D-N18-DECLINE",
+      "toNode": "LB-24",
+      "label": "三段连续句级深化"
     }
   ]
 }
