@@ -1,0 +1,309 @@
+{
+  "status": "pass",
+  "scope": "N17 source, sentence, registry, four-format graph, PDF text and historical immutability checks; semantic and rendered visual review separately recorded in AUDIT.md",
+  "source_html": {
+    "sha256": "46a176c2bb9bd69e058bc793fa83041d0a88dbd510854d78b5816ff07a7a4442",
+    "encoding_from_meta": "iso-8859-1",
+    "normalization": "HTML entities decoded; paragraph text content retained including page spans; whitespace runs collapsed",
+    "five_consecutive_paragraphs_match": true
+  },
+  "contexts": [
+    {
+      "anchor": "B1C3-P020",
+      "sha256": "2e9c765110ce11f2c19a478574dbfe544a943ede9867a9be912b1daaeb0c23a8",
+      "html_p_index_zero_based": 171,
+      "exact_match": true
+    },
+    {
+      "anchor": "B1C3-P021",
+      "sha256": "9dc1463b4c6418004ad1ee84aff6d30772cd62682f2304cb0717a6b7a93ece97",
+      "html_p_index_zero_based": 172,
+      "exact_match": true
+    },
+    {
+      "anchor": "B1C3-P022",
+      "sha256": "655b5e2d56f1e76e29cbc8ea63f45f17f6fc0d8672d1c60273cb3cbb001756cb",
+      "html_p_index_zero_based": 173,
+      "exact_match": true
+    },
+    {
+      "anchor": "B1C3-P023",
+      "sha256": "ea9f1efc8c24226ae6789b822c4b181d8426d9c2b27b547bd3ef188cde423f7c",
+      "html_p_index_zero_based": 174,
+      "exact_match": true
+    },
+    {
+      "anchor": "B1C3-P024",
+      "sha256": "e2a33031ac9b9132f74a4d71caa23df5cd7d7da8a6ad72eab71b6ccaf1c7fab9",
+      "html_p_index_zero_based": 175,
+      "exact_match": true
+    }
+  ],
+  "sentences": [
+    {
+      "id": "B1C3-P022-S01-fb84a1bcccd0",
+      "sha256": "fb84a1bcccd09ce8241f4f3ce0a7c0bc9cae402285e81b0684273ad8ee312a88",
+      "span": {
+        "start_inclusive": 0,
+        "end_exclusive": 94
+      },
+      "seven_dimensions": true
+    },
+    {
+      "id": "B1C3-P022-S02-0d9d57f4c35e",
+      "sha256": "0d9d57f4c35e026644c0bbbad7da0fb69fc509d860752454a5f6c45bf0602c4e",
+      "span": {
+        "start_inclusive": 95,
+        "end_exclusive": 181
+      },
+      "seven_dimensions": true
+    },
+    {
+      "id": "B1C3-P023-S01-4e5c274a9089",
+      "sha256": "4e5c274a9089cf9ed8eef859cd4e0a09ee5bb045ccfe3e371623907b795bf3ec",
+      "span": {
+        "start_inclusive": 0,
+        "end_exclusive": 155
+      },
+      "seven_dimensions": true
+    },
+    {
+      "id": "B1C3-P023-S02-f5505d002b04",
+      "sha256": "f5505d002b046b5fc15708aeab98570b7a0b21e3a160fbc2cb0337d946eaec4d",
+      "span": {
+        "start_inclusive": 156,
+        "end_exclusive": 278
+      },
+      "seven_dimensions": true
+    },
+    {
+      "id": "B1C3-P023-S03-fc8116525158",
+      "sha256": "fc811652515809abfec01712157090b59ce21400cbc2d1f8cf368c65886ddbb3",
+      "span": {
+        "start_inclusive": 279,
+        "end_exclusive": 332
+      },
+      "seven_dimensions": true
+    },
+    {
+      "id": "B1C3-P023-S04-9456f26252a5",
+      "sha256": "9456f26252a5f3d29b714f1d16cbd18e251044031464ba7e99c1a3a2a714ff0b",
+      "span": {
+        "start_inclusive": 333,
+        "end_exclusive": 439
+      },
+      "seven_dimensions": true
+    },
+    {
+      "id": "B1C3-P023-S05-b0dbfd662de3",
+      "sha256": "b0dbfd662de3d297e4953c36f77ff119a3d870c549af5039328fe1849390d1f9",
+      "span": {
+        "start_inclusive": 440,
+        "end_exclusive": 699
+      },
+      "seven_dimensions": true
+    },
+    {
+      "id": "B1C3-P023-S06-1b04cf810cfa",
+      "sha256": "1b04cf810cfa5694bd6d5f86afc81d2e67ef687d3c4f46e09ae5e46cc7857c8b",
+      "span": {
+        "start_inclusive": 700,
+        "end_exclusive": 848
+      },
+      "seven_dimensions": true
+    },
+    {
+      "id": "B1C3-P023-S07-af7225841eff",
+      "sha256": "af7225841effcd2c3eb12cc55816068aa714b20698caa15ef1325c51365bea0e",
+      "span": {
+        "start_inclusive": 849,
+        "end_exclusive": 1151
+      },
+      "seven_dimensions": true
+    },
+    {
+      "id": "B1C3-P023-S08-249c06aa47a3",
+      "sha256": "249c06aa47a3f56f0d1199ed3c5d95695fce57ded090a2ab6a8698fe641caf0a",
+      "span": {
+        "start_inclusive": 1152,
+        "end_exclusive": 1306
+      },
+      "seven_dimensions": true
+    },
+    {
+      "id": "B1C3-P023-S09-c91f580c3c2c",
+      "sha256": "c91f580c3c2cb09212977e0bb0bfb5593d9d0e48a570d4ccf51d146faa4f8e4a",
+      "span": {
+        "start_inclusive": 1307,
+        "end_exclusive": 1364
+      },
+      "seven_dimensions": true
+    },
+    {
+      "id": "B1C3-P023-S10-0329f193fd8d",
+      "sha256": "0329f193fd8db4f0b82c21f1aa102fd0b72171b2994787c6b7b085669c173da7",
+      "span": {
+        "start_inclusive": 1365,
+        "end_exclusive": 1423
+      },
+      "seven_dimensions": true
+    }
+  ],
+  "new_complete_sentences": 12,
+  "old_complete_sentences": 190,
+  "total_unique_complete_sentences": 202,
+  "dossiers": 17,
+  "n12_omitted_excerpt_segments_not_counted": 3,
+  "sample_registry": [
+    {
+      "stage": "R03",
+      "sentences": 11,
+      "dossiers": 3,
+      "file_sha256_matches": true
+    },
+    {
+      "stage": "N04",
+      "sentences": 22,
+      "dossiers": 2,
+      "file_sha256_matches": true
+    },
+    {
+      "stage": "N06",
+      "sentences": 14,
+      "dossiers": 1,
+      "file_sha256_matches": true
+    },
+    {
+      "stage": "N07",
+      "sentences": 20,
+      "dossiers": 1,
+      "file_sha256_matches": true
+    },
+    {
+      "stage": "N08",
+      "sentences": 18,
+      "dossiers": 1,
+      "file_sha256_matches": true
+    },
+    {
+      "stage": "N09",
+      "sentences": 15,
+      "dossiers": 1,
+      "file_sha256_matches": true
+    },
+    {
+      "stage": "N10",
+      "sentences": 13,
+      "dossiers": 1,
+      "file_sha256_matches": true
+    },
+    {
+      "stage": "N11",
+      "sentences": 15,
+      "dossiers": 1,
+      "file_sha256_matches": true
+    },
+    {
+      "stage": "N12",
+      "sentences": 16,
+      "dossiers": 1,
+      "file_sha256_matches": true
+    },
+    {
+      "stage": "N13",
+      "sentences": 15,
+      "dossiers": 1,
+      "file_sha256_matches": true
+    },
+    {
+      "stage": "N14",
+      "sentences": 10,
+      "dossiers": 1,
+      "file_sha256_matches": true
+    },
+    {
+      "stage": "N15",
+      "sentences": 11,
+      "dossiers": 1,
+      "file_sha256_matches": true
+    },
+    {
+      "stage": "N16",
+      "sentences": 10,
+      "dossiers": 1,
+      "file_sha256_matches": true
+    },
+    {
+      "stage": "N17",
+      "sentences": 12,
+      "dossiers": 1,
+      "file_sha256_matches": true
+    }
+  ],
+  "main_graph": {
+    "nodes": 54,
+    "edges": 101,
+    "json_canvas_endpoint_parity": true
+  },
+  "module_graph": {
+    "nodes": 10,
+    "edges": 11,
+    "json_canvas_dot_svg_id_endpoint_label_parity": true
+  },
+  "pdf": {
+    "pages": 14,
+    "sha256": "b5b5f4010d5a1022151dc04940104b001bb0730c9a29da1c0a17c31e8f40d7d6",
+    "all_twelve_units_and_seven_dimensions_present": true
+  },
+  "baseline": {
+    "files": 314,
+    "historical_frozen_files": 145,
+    "author_guard_files": 131,
+    "all_historical_unchanged": true,
+    "baseline_changed_paths": [
+      "README.md",
+      "books/le-bon-1895/READING-ROUTE.md",
+      "books/le-bon-1895/00-control/ACCEPTANCE-LOG.md",
+      "books/le-bon-1895/00-control/HANDOFF.md",
+      "books/le-bon-1895/00-control/TODO.md",
+      "books/le-bon-1895/tools/validate.py",
+      "books/le-bon-1895/04-visuals/claim-workbench.canvas",
+      "books/le-bon-1895/04-visuals/argument-network-complete.json",
+      "books/le-bon-1895/02-annotations/sentence-samples/ALL-SAMPLES.json",
+      "books/le-bon-1895/02-annotations/sentence-samples/ALL-SAMPLES.md"
+    ],
+    "no_historical_mutation_from_validator_runs": true
+  },
+  "validators_read_only_stdout": {
+    "validate.py": {
+      "claims": 30,
+      "all_quotes_exact": true,
+      "all_context_hashes_match_index": true,
+      "all_anchors_resolve": true,
+      "revision_triggers": 30,
+      "graph_nodes": 54,
+      "graph_edges": 101,
+      "canvas_structure_checks": true,
+      "pdf_sha256": "e6b7b0353cec1b91b7e9d9433dcaccae8ba275094d166c215ddbb3c8e94f0e6f",
+      "limits": "Local integrity only. Canvas not tested inside third-party apps; source truth and visual layout require separate review. No external CI claim."
+    },
+    "validate_n17.py": {
+      "new_complete_sentences": 12,
+      "stage_selected_total": 202,
+      "current_selected_total": 202,
+      "continuous_paragraphs": 2,
+      "complete_context_paragraphs": 5,
+      "new_module_nodes": 10,
+      "new_module_edges": 11,
+      "pdf_pages": 14,
+      "sentence_hash_spans": true,
+      "limits": "Structural checks, not automatic semantic or visual proof."
+    }
+  },
+  "limits": [
+    "Not a scan collation of the 1895 edition",
+    "No new empirical experiment or independent historical theatre verification",
+    "Canvas structural interoperability only; no third-party app import test",
+    "No publication, merge, GitHub CI or main-tree acceptance claimed"
+  ]
+}

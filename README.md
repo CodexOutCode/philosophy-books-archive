@@ -50,3 +50,5 @@
 - N15：[道德定义与评价条件](books/le-bon-1895/02-annotations/sentence-samples/N15-morality-conditions-reading.md)，两组11句与13页读本。
 
 - N16：[宗教形式的定义与必要性](books/le-bon-1895/02-annotations/sentence-samples/N16-religious-form-reading.md)，四段10句与12页读本。
+
+- N17：[图像、剧场识别与情绪行动](books/le-bon-1895/02-annotations/sentence-samples/N17-theatre-recognition-reading.md)，两段12句与14页读本。

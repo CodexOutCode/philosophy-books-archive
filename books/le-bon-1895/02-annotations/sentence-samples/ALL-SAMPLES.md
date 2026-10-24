@@ -1,6 +1,6 @@
 # 连续句样例总索引
 
-合计16组190完整句（精选句数，非全书覆盖率），不是全书逐句覆盖率。原3组11句的JSON/正文/12页PDF保持历史原字节；N04另有2组22句与24页新册。新增2组没有跳过普选反对意见P025，完整相邻原段在新JSON/正文中保留，但不计22句精读数。
+合计17组202完整句（精选句数，非全书覆盖率），不是全书逐句覆盖率。原3组11句的JSON/正文/12页PDF保持历史原字节；N04另有2组22句与24页新册。新增2组没有跳过普选反对意见P025，完整相邻原段在新JSON/正文中保留，但不计22句精读数。
 
 - [原3组11句](README.md)：制度反馈、组织状态、匿名责任。
 - [N04新2组22句](N04-institution-reading.md)：陪审P016；普选P024–026。
@@ -35,3 +35,6 @@
 
 - [N16四段10句](N16-religious-form-reading.md)：P004–007，扩展定义、必要性、程度与同源解释。
 - [N16句级数据](N16-religious-form-units.json)与[12页句册](../../04-visuals/N16-religious-form-reading.pdf)。
+
+- [N17两段12句](N17-theatre-recognition-reading.md)：图像排他性、明知虚构、情绪与行动。
+- [N17句级数据](N17-theatre-recognition-units.json)与[14页句册](../../04-visuals/N17-theatre-recognition-reading.pdf)。

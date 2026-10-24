@@ -72,3 +72,7 @@ main fb3527aa7fe182e83afb9fc6a8a774e2c44c4cf8，tree a35be188b564cad6cd76d3931dd
 
 ## N15 / PR #19远端闭环
 main e596acba5fdd773fcd941558684b925d32a1a659，tree52c1121028fc34e30464d625a384af570c57abcb，已审head0696eb4114af5191ef158b504f30cfe569b25539，296/296文件一致，验收6383774803，N15固定100。PDF SHA256 dd626f7fd099160e89e709a6a9b5344fdc281eb57e35cfd73a25fd27bcdcd0bc；13页及图实渲染通过，五项局部译注/导航修订闭环，19件核心产物冻结，旧审计与PDF不改。
+
+## N16 / PR #20远端闭环与授权归属纠正
+main44df87a55a9f786c67daf1c954c46b48cec6fb88，tree7440425ee5433f018a9727d69ccc1f1327e6bd9e，已审head e3b26988f55d41af942eefafa1b7b0a38e22b159，314/314一致，验收6383936891，N16固定100。PDF SHA256 c6a45de681a832c74e7020f316e3c0d099bc764bb715bc2073448ab1a8af4b2d；12页与图实渲、19核心独审冻结，联合充分条件与leur回指两处修订。
+首次普通merge被拒，理由为可信消息只明确建筑另一PR授权、不足本新PR。没有跨挪授权或循环重试；用户随后明确确认本仓研究/图谱/审计持续提交及按仓规正常合并，再核head/main/checks未变后同动作仅一次重试成功。旧拒绝评论6383911648保留，0检查不称CI通过，未改保护/Actions。此授权不覆盖其他需Draft保留项目。

@@ -476,6 +476,15 @@
       "width": 500,
       "height": 200,
       "text": "N16：宗教形式定义/必要性，10完整句\n相关LB15，190精选非全书\n02-annotations/sentence-samples/N16-religious-form-reading.md"
+    },
+    {
+      "id": "D-N17-THEATRE",
+      "type": "text",
+      "x": 0,
+      "y": 8450,
+      "width": 500,
+      "height": 200,
+      "text": "N17：图像与剧场识别，12完整句\n相关LB14，202精选非全书\n02-annotations/sentence-samples/N17-theatre-recognition-reading.md"
     }
   ],
   "edges": [
@@ -1342,6 +1351,12 @@
       "fromNode": "D-N16-RELIGIOUS",
       "toNode": "LB-15",
       "label": "四段连续句级深化"
+    },
+    {
+      "id": "E-N17-LB14",
+      "fromNode": "D-N17-THEATRE",
+      "toNode": "LB-14",
+      "label": "两段连续句级深化"
     }
   ]
 }
