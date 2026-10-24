@@ -1,7 +1,7 @@
 {
   "scope": "Selected complete-sentence close readings, not full-book sentence coverage",
-  "dossier_count": 15,
-  "complete_sentence_count": 180,
+  "dossier_count": 16,
+  "complete_sentence_count": 190,
   "full_book_sentence_coverage": false,
   "sets": [
     {
@@ -100,6 +100,14 @@
       "dossiers": 1,
       "complete_sentences": 11,
       "sha256": "5b6cd2d30d4011e0e9cc9d585259cc8ef1f6f0c85b2a684949aac37c03f52832"
+    },
+    {
+      "stage": "N16",
+      "path": "N16-religious-form-units.json",
+      "reader": "../../04-visuals/N16-religious-form-reading.pdf",
+      "dossiers": 1,
+      "complete_sentences": 10,
+      "sha256": "95873d5e5044b21d60e3b1c81271cfbaf56e9778e8aeaff8e8a9677304a01955"
     }
   ]
 }

@@ -467,6 +467,15 @@
       "width": 500,
       "height": 200,
       "text": "N15：道德定义与评价条件，11完整句\n相关LB10，180精选非全书\n02-annotations/sentence-samples/N15-morality-conditions-reading.md"
+    },
+    {
+      "id": "D-N16-RELIGIOUS",
+      "type": "text",
+      "x": 0,
+      "y": 8100,
+      "width": 500,
+      "height": 200,
+      "text": "N16：宗教形式定义/必要性，10完整句\n相关LB15，190精选非全书\n02-annotations/sentence-samples/N16-religious-form-reading.md"
     }
   ],
   "edges": [
@@ -1327,6 +1336,12 @@
       "fromNode": "D-N15-MORALITY",
       "toNode": "LB-10",
       "label": "两组句级深化"
+    },
+    {
+      "id": "E-N16-LB15",
+      "fromNode": "D-N16-RELIGIOUS",
+      "toNode": "LB-15",
+      "label": "四段连续句级深化"
     }
   ]
 }
