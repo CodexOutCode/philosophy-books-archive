@@ -512,6 +512,15 @@
       "width": 500,
       "height": 200,
       "text": "N20：技术法律、心理群体与制度比较，12句\n236精选非全书\n02-annotations/sentence-samples/N20-technical-institutions-reading.md"
+    },
+    {
+      "id": "D-N21-FEEDBACK",
+      "type": "text",
+      "x": 0,
+      "y": 9850,
+      "width": 500,
+      "height": 200,
+      "text": "N21：两组7句，定义排除/反馈/责任\n243精选22组，非全书\n02-annotations/sentence-samples/N21-leader-feedback-reading.md"
     }
   ],
   "edges": [
@@ -1402,6 +1411,12 @@
       "fromNode": "D-N20-TECHNICAL",
       "toNode": "LB-29",
       "label": "条件与归因精读"
+    },
+    {
+      "id": "E-N21-LB29",
+      "fromNode": "D-N21-FEEDBACK",
+      "toNode": "LB-29",
+      "label": "定义/机制/责任分层"
     }
   ]
 }

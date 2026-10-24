@@ -1,0 +1,132 @@
+{
+  "nodes": [
+    {
+      "id": "N21-FACT",
+      "type": "text",
+      "x": 0,
+      "y": 0,
+      "width": 380,
+      "height": 180,
+      "text": "采事实拒解释：原则可行但需比较\nB3C5-P019"
+    },
+    {
+      "id": "N21-DISMISS",
+      "type": "text",
+      "x": 430,
+      "y": 0,
+      "width": 380,
+      "height": 180,
+      "text": "心理学低劣：评价不独证\nB3C5-P019"
+    },
+    {
+      "id": "N21-EXCLUDE",
+      "type": "text",
+      "x": 860,
+      "y": 0,
+      "width": 380,
+      "height": 180,
+      "text": "考虑服务即非群体：分类排除\nB3C5-P019"
+    },
+    {
+      "id": "N21-ONLY",
+      "type": "text",
+      "x": 0,
+      "y": 230,
+      "width": 380,
+      "height": 180,
+      "text": "威望作用不独证利益感谢全无\nB3C5-P019"
+    },
+    {
+      "id": "N21-BLAME",
+      "type": "text",
+      "x": 430,
+      "y": 230,
+      "width": 380,
+      "height": 180,
+      "text": "不要太责怪：因果与责任不同\nB3C5-P022"
+    },
+    {
+      "id": "N21-FOLLOW",
+      "type": "text",
+      "x": 860,
+      "y": 230,
+      "width": 380,
+      "height": 180,
+      "text": "影响很大部分来自跟随意见\nB3C5-P022"
+    },
+    {
+      "id": "N21-RARE",
+      "type": "text",
+      "x": 0,
+      "y": 460,
+      "width": 380,
+      "height": 180,
+      "text": "罕见/几乎保留例外\nB3C5-P022"
+    },
+    {
+      "id": "N21-CONTEXT",
+      "type": "text",
+      "x": 430,
+      "y": 460,
+      "width": 380,
+      "height": 180,
+      "text": "不同情境时间不直接判矛盾\nB3C5-P022"
+    }
+  ],
+  "edges": [
+    {
+      "id": "N21-E01",
+      "fromNode": "N21-FACT",
+      "toNode": "N21-DISMISS",
+      "label": "N21-E01 / 允许择解释但评价不代证明"
+    },
+    {
+      "id": "N21-E02",
+      "fromNode": "N21-DISMISS",
+      "toNode": "N21-EXCLUDE",
+      "label": "N21-E02 / 看后续理由而非只截贬词"
+    },
+    {
+      "id": "N21-E03",
+      "fromNode": "N21-EXCLUDE",
+      "toNode": "N21-ONLY",
+      "label": "N21-E03 / 定义不能独证排他心理机制"
+    },
+    {
+      "id": "N21-E04",
+      "fromNode": "N21-ONLY",
+      "toNode": "N21-FOLLOW",
+      "label": "N21-E04 / 服从机制与权力来源分层"
+    },
+    {
+      "id": "N21-E05",
+      "fromNode": "N21-FOLLOW",
+      "toNode": "N21-BLAME",
+      "label": "N21-E05 / 原因分担不自动推出减责"
+    },
+    {
+      "id": "N21-E06",
+      "fromNode": "N21-FOLLOW",
+      "toNode": "N21-RARE",
+      "label": "N21-E06 / 很大部分与几乎非全部"
+    },
+    {
+      "id": "N21-E07",
+      "fromNode": "N21-RARE",
+      "toNode": "N21-CONTEXT",
+      "label": "N21-E07 / 例外和领域不能抹除"
+    },
+    {
+      "id": "N21-E08",
+      "fromNode": "N21-CONTEXT",
+      "toNode": "N21-ONLY",
+      "label": "N21-E08 / 先对齐条件再判断冲突"
+    },
+    {
+      "id": "N21-E09",
+      "fromNode": "N21-FACT",
+      "toNode": "N21-FOLLOW",
+      "label": "N21-E09 / 引用事实均非本项目史实核验"
+    }
+  ]
+}

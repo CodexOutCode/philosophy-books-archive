@@ -59,3 +59,6 @@
 
 ## N20：技术法律与制度比较
 [12句正文](books/le-bon-1895/02-annotations/sentence-samples/N20-technical-institutions-reading.md)｜[14页读本](books/le-bon-1895/04-visuals/N20-technical-institutions-reading.pdf)｜[可编辑论证图](books/le-bon-1895/04-visuals/N20-argument-controls.json)。236精选/20组，非全书覆盖；人员、心理状态与制度价值分层，30旧观点本轮不改。
+
+## N21：定义排除、领袖反馈与责任
+[两处7句正文](books/le-bon-1895/02-annotations/sentence-samples/N21-leader-feedback-reading.md)｜[9页读本](books/le-bon-1895/04-visuals/N21-leader-feedback-reading.pdf)｜[可编辑图](books/le-bon-1895/04-visuals/N21-argument-controls.json)。243精选/22组，30观点；两处完整段不等四段全部逐句。

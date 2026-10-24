@@ -1,7 +1,7 @@
 {
   "scope": "Selected complete-sentence close readings, not full-book sentence coverage",
-  "dossier_count": 20,
-  "complete_sentence_count": 236,
+  "dossier_count": 22,
+  "complete_sentence_count": 243,
   "full_book_sentence_coverage": false,
   "sets": [
     {
@@ -140,6 +140,14 @@
       "dossiers": 1,
       "complete_sentences": 12,
       "sha256": "8a4d586c29304e4bd495b2b20a47726f8b46d494c777090c6f32724efdcfe029"
+    },
+    {
+      "stage": "N21",
+      "path": "N21-leader-feedback-units.json",
+      "reader": "../../04-visuals/N21-leader-feedback-reading.pdf",
+      "dossiers": 2,
+      "complete_sentences": 7,
+      "sha256": "044fb79b8181ab5bbc5388edac2529673c6cf71f0b728e44effdb24a15a5f897"
     }
   ]
 }
