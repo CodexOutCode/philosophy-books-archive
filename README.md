@@ -40,3 +40,6 @@
 
 ## N12：陪审构成、裁决稳定与解释竞争
 [连续四段正文](books/le-bon-1895/02-annotations/sentence-samples/N12-jury-evidence-reading.md)与[21页读本](books/le-bon-1895/04-visuals/N12-jury-evidence-reading.pdf)：16完整句+3省略引文单元，累计144精选句非全书覆盖。历史统计与原回忆录未独核，结论与机制需分别审。
+
+## N13：词义、图像唤起与失效条件
+[四段15句正文](books/le-bon-1895/02-annotations/sentence-samples/N13-word-meaning-reading.md)与[17页读本](books/le-bon-1895/04-visuals/N13-word-meaning-reading.pdf)。当前159精选完整句，另3引文片段不计；保留有时/某些/暂时/耗损，不将修辞变成万能操纵机制。

@@ -440,6 +440,15 @@
       "width": 500,
       "height": 200,
       "text": "N12：构成代理指标/比较/解释竞争\n16完整句+3省略引文单元，未独核历史统计\n02-annotations/sentence-samples/N12-jury-evidence-reading.md"
+    },
+    {
+      "id": "D-N13-WORD-MEANING",
+      "type": "text",
+      "x": 0,
+      "y": 7050,
+      "width": 500,
+      "height": 200,
+      "text": "N13：词义/图像/失效条件15句\n159精选非全书覆盖，N12另3片段不计\n02-annotations/sentence-samples/N13-word-meaning-reading.md"
     }
   ],
   "edges": [
@@ -1282,6 +1291,12 @@
       "fromNode": "D-N12-JURY-EVIDENCE",
       "toNode": "LB-27",
       "label": "连续句精读，非新增观点"
+    },
+    {
+      "id": "E-N13-LB19",
+      "fromNode": "D-N13-WORD-MEANING",
+      "toNode": "LB-19",
+      "label": "句级精度，不重算观点"
     }
   ]
 }

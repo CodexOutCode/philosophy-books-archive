@@ -1,0 +1,850 @@
+{
+  "scope": "Independent local checks only; baseline list supplied by author, not independently fetched remotely. PDF/graph semantic and visual inspection recorded separately.",
+  "html_raw_sha256": "46a176c2bb9bd69e058bc793fa83041d0a88dbd510854d78b5816ff07a7a4442",
+  "paragraph_sentence_counts": {
+    "B2C2-P006": 5,
+    "B2C2-P007": 5,
+    "B2C2-P008": 2,
+    "B2C2-P009": 3
+  },
+  "old_complete_sentences": 144,
+  "new_complete_sentences": 15,
+  "total_selected_complete_sentences": 159,
+  "not_full_book_coverage": true,
+  "N12_excerpts_not_counted": 3,
+  "duplicates_by_id": {},
+  "duplicates_by_text": {},
+  "baseline_changed_paths": [
+    "README.md",
+    "books/le-bon-1895/00-control/ACCEPTANCE-LOG.md",
+    "books/le-bon-1895/00-control/HANDOFF.md",
+    "books/le-bon-1895/00-control/TODO.md",
+    "books/le-bon-1895/02-annotations/sentence-samples/ALL-SAMPLES.json",
+    "books/le-bon-1895/02-annotations/sentence-samples/ALL-SAMPLES.md",
+    "books/le-bon-1895/04-visuals/argument-network-complete.json",
+    "books/le-bon-1895/04-visuals/claim-workbench.canvas",
+    "books/le-bon-1895/READING-ROUTE.md",
+    "books/le-bon-1895/tools/validate.py"
+  ],
+  "baseline_missing_paths": [],
+  "frozen_files": [
+    {
+      "path": "books/le-bon-1895/02-annotations/sentence-samples/N04-institution-reading.md",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/02-annotations/sentence-samples/N04-institution-units.json",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/02-annotations/sentence-samples/N06-hierarchy-reading.md",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/02-annotations/sentence-samples/N06-hierarchy-units.json",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/02-annotations/sentence-samples/N07-observation-reading.md",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/02-annotations/sentence-samples/N07-observation-units.json",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/02-annotations/sentence-samples/N08-repetition-reading.md",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/02-annotations/sentence-samples/N08-repetition-units.json",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/02-annotations/sentence-samples/N09-prestige-reading.md",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/02-annotations/sentence-samples/N09-prestige-units.json",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/02-annotations/sentence-samples/N10-classification-reading.md",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/02-annotations/sentence-samples/N10-classification-units.json",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/02-annotations/sentence-samples/N11-responsibility-reading.md",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/02-annotations/sentence-samples/N11-responsibility-units.json",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/02-annotations/sentence-samples/N12-jury-evidence-reading.md",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/02-annotations/sentence-samples/N12-jury-evidence-units.json",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/02-annotations/sentence-samples/sentence-units.json",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/04-visuals/N04-institution-close-reading.pdf",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/04-visuals/N06-hierarchy-reading.pdf",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/04-visuals/N07-observation-reading.pdf",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/04-visuals/N08-repetition-reading.pdf",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/04-visuals/N09-prestige-reading.pdf",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/04-visuals/N10-classification-reading.pdf",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/04-visuals/N11-responsibility-reading.pdf",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/04-visuals/N12-jury-evidence-reading.pdf",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/04-visuals/annotated-reader-30.pdf",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/04-visuals/annotated-reader-first10.pdf",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/04-visuals/sentence-close-reading.pdf",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/CHECKS-01.json",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/CHECKS-02.json",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/CHECKS-INTEGRATION.json",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/CHECKS-N01.json",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N01-CHANGELOG.md",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N02/CHANGELOG.md",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N02/CHECKS.json",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N02/HISTORICAL-HASH-GUARD.json",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N02/INDEPENDENT-CHECKS.json",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N02/REVIEW.md",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N03/INTEGRATION.md",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N03/LATER-EDITION-REVIEW.md",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N03/PROGRESS-CORRECTION-REVIEW-ADDENDUM.md",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N03/PROGRESS-CORRECTION-REVIEW.md",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N04/CHANGELOG.md",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N04/DELIVERY-AUTHORIZATION-CHECK.md",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N04/GRAPH-CHECKS.json",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N04/INDEPENDENT-CHECKS.json",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N04/REVIEW.md",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N04/SENTENCE-CHECKS.json",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N05/APPENDIX-REVIEW.md",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N06/HISTORICAL-GUARD.json",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N06/INDEPENDENT-CHECKS.json",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N06/INDEPENDENT-REVIEW.md",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N06/INTEGRITY.json",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N06/SENTENCE-INTEGRITY.json",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N07/FINAL-SENTENCE-INTEGRITY.json",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N07/HISTORICAL-GUARD.json",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N07/INDEPENDENT-CHECKS.json",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N07/INDEPENDENT-REVIEW.md",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N07/INTEGRITY.json",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N07/SENTENCE-INTEGRITY.json",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N08/HISTORICAL-GUARD.json",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N08/INDEPENDENT-CHECKS.json",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N08/INDEPENDENT-REVIEW.md",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N08/INTEGRITY.json",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N08/SENTENCE-INTEGRITY.json",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N09/HISTORICAL-GUARD.json",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N09/INDEPENDENT-CHECKS.json",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N09/INDEPENDENT-REVIEW.md",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N09/INTEGRITY.json",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N09/SENTENCE-INTEGRITY.json",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N10/HISTORICAL-GUARD.json",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N10/INDEPENDENT-CHECKS.json",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N10/INDEPENDENT-REVIEW.md",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N10/INTEGRITY.json",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N10/SENTENCE-INTEGRITY.json",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N11/HISTORICAL-GUARD.json",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N11/INDEPENDENT-CHECKS.json",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N11/INDEPENDENT-REVIEW.md",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N11/INTEGRITY.json",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N11/PDF-FINAL-RASTER-COMPARISON.json",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N11/PDF-RASTER-COMPARISON.json",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N11/SENTENCE-INTEGRITY.json",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N11/independent_check.py",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N12/HISTORICAL-GUARD.json",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N12/INDEPENDENT-REVIEW.md",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N12/INTEGRITY.json",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N12/SENTENCE-INTEGRITY.json",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N12/independent-audit/BASELINE-DIFF.json",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N12/independent-audit/INDEPENDENT-CHECKS.json",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N12/independent-audit/PDF-FINAL-RASTER-COMPARISON.json",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N12/independent-audit/VALIDATE-GENERAL.json",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N12/independent-audit/VALIDATE-N12.json",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N12/independent-audit/independent_check.py",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/REVIEW-01.md",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/REVIEW-02.md",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/REVIEW-INTEGRATION.md",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/REVIEW-MODERN.md",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/REVIEW-N01.md",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/REVIEW-SENTENCES.md",
+      "unchanged": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/VISUAL-02.md",
+      "unchanged": true
+    }
+  ],
+  "sets": [
+    {
+      "stage": "R03",
+      "count": 11,
+      "path": "/workspace/shared/lebon_project/repo/books/le-bon-1895/02-annotations/sentence-samples/sentence-units.json",
+      "sha256": "e4d043de034c650c5e191cac9a1cccb2dfa2325ba0eff2b000fbad785c156d9c"
+    },
+    {
+      "stage": "N04",
+      "count": 22,
+      "path": "/workspace/shared/lebon_project/repo/books/le-bon-1895/02-annotations/sentence-samples/N04-institution-units.json",
+      "sha256": "cdf0538191a5edf9548e5fb956f865652b317d222addc16f8b0f58c1d6727601"
+    },
+    {
+      "stage": "N06",
+      "count": 14,
+      "path": "/workspace/shared/lebon_project/repo/books/le-bon-1895/02-annotations/sentence-samples/N06-hierarchy-units.json",
+      "sha256": "855cde9e970796c27baa3f14b3d356b990fbdbd149475cde2ed5a37bfb9fbbb5"
+    },
+    {
+      "stage": "N07",
+      "count": 20,
+      "path": "/workspace/shared/lebon_project/repo/books/le-bon-1895/02-annotations/sentence-samples/N07-observation-units.json",
+      "sha256": "eeaedb804cda09c95deb0916b10b16bccc78cea1c47f15b1e427c559cbfd5eae"
+    },
+    {
+      "stage": "N08",
+      "count": 18,
+      "path": "/workspace/shared/lebon_project/repo/books/le-bon-1895/02-annotations/sentence-samples/N08-repetition-units.json",
+      "sha256": "da680caaf0ff3fa169087fbc70061236940bf932f2e5fd65c5115f993ad1cead"
+    },
+    {
+      "stage": "N09",
+      "count": 15,
+      "path": "/workspace/shared/lebon_project/repo/books/le-bon-1895/02-annotations/sentence-samples/N09-prestige-units.json",
+      "sha256": "2f51da6092115b8c4c013439ec8d6d43922e8077a0aa6605d0afcdd329cd593a"
+    },
+    {
+      "stage": "N10",
+      "count": 13,
+      "path": "/workspace/shared/lebon_project/repo/books/le-bon-1895/02-annotations/sentence-samples/N10-classification-units.json",
+      "sha256": "625a101ecefb52f1d8cf564ad7d5eafdc2a2e028dcf6ccb2781e3b3e13a1c6a7"
+    },
+    {
+      "stage": "N11",
+      "count": 15,
+      "path": "/workspace/shared/lebon_project/repo/books/le-bon-1895/02-annotations/sentence-samples/N11-responsibility-units.json",
+      "sha256": "416b3558aa843428bb80ae92ef461b20f242003fedba62faa2cf2b1c70ced7e7"
+    },
+    {
+      "stage": "N12",
+      "count": 16,
+      "path": "/workspace/shared/lebon_project/repo/books/le-bon-1895/02-annotations/sentence-samples/N12-jury-evidence-units.json",
+      "sha256": "be062c48c9d6ebe4bb7290a1c99a8939edbaef3c64b6022451c1736eca64fc72"
+    },
+    {
+      "stage": "N13",
+      "count": 15,
+      "path": "/workspace/shared/lebon_project/repo/books/le-bon-1895/02-annotations/sentence-samples/N13-word-meaning-units.json",
+      "sha256": "b93968b3965acde70981f408703892b068b0c1a3138c35811ccc6ebea30581f1"
+    }
+  ],
+  "pdf_sha256": "d593617b794f62ce97a87d2c5a55e52989a22ccde49e55aa9a71a583a81810b4",
+  "checks": [
+    {
+      "check": "B2C2-P005 independent HTML paragraph",
+      "passed": true,
+      "detail": [
+        254
+      ]
+    },
+    {
+      "check": "B2C2-P005 hash and paragraph corpus",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "B2C2-P006 independent HTML paragraph",
+      "passed": true,
+      "detail": [
+        255
+      ]
+    },
+    {
+      "check": "B2C2-P006 hash and paragraph corpus",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "B2C2-P007 independent HTML paragraph",
+      "passed": true,
+      "detail": [
+        256
+      ]
+    },
+    {
+      "check": "B2C2-P007 hash and paragraph corpus",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "B2C2-P008 independent HTML paragraph",
+      "passed": true,
+      "detail": [
+        257
+      ]
+    },
+    {
+      "check": "B2C2-P008 hash and paragraph corpus",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "B2C2-P009 independent HTML paragraph",
+      "passed": true,
+      "detail": [
+        258
+      ]
+    },
+    {
+      "check": "B2C2-P009 hash and paragraph corpus",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "B2C2-P010 independent HTML paragraph",
+      "passed": true,
+      "detail": [
+        259
+      ]
+    },
+    {
+      "check": "B2C2-P010 hash and paragraph corpus",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "B2C2-P011 independent HTML paragraph",
+      "passed": true,
+      "detail": [
+        260
+      ]
+    },
+    {
+      "check": "B2C2-P011 hash and paragraph corpus",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "B2C2-P012 independent HTML paragraph",
+      "passed": true,
+      "detail": [
+        261
+      ]
+    },
+    {
+      "check": "B2C2-P012 hash and paragraph corpus",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "B2C2-P013 independent HTML paragraph",
+      "passed": true,
+      "detail": [
+        262
+      ]
+    },
+    {
+      "check": "B2C2-P013 hash and paragraph corpus",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "B2C2-P006-S01-f178822eaf74 fields/span/hash",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "B2C2-P006-S02-6710c1a8c91d fields/span/hash",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "B2C2-P006-S03-70b1a56ea463 fields/span/hash",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "B2C2-P006-S04-ab6b7e808c68 fields/span/hash",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "B2C2-P006-S05-f158c3a91b44 fields/span/hash",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "B2C2-P007-S01-c13e5cec48a6 fields/span/hash",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "B2C2-P007-S02-eba2234e89d4 fields/span/hash",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "B2C2-P007-S03-ab386c1ee993 fields/span/hash",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "B2C2-P007-S04-4c62d0e4a561 fields/span/hash",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "B2C2-P007-S05-779e053b4416 fields/span/hash",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "B2C2-P008-S01-a29713fe9293 fields/span/hash",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "B2C2-P008-S02-8949a90cb8d8 fields/span/hash",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "B2C2-P009-S01-e9a8246933b4 fields/span/hash",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "B2C2-P009-S02-3ad6e1e92ae7 fields/span/hash",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "B2C2-P009-S03-3f066c5c8a70 fields/span/hash",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "B2C2-P006 independent sentence ends",
+      "passed": true,
+      "detail": [
+        115,
+        204,
+        360,
+        518,
+        616
+      ]
+    },
+    {
+      "check": "B2C2-P006 full paragraph reconstruction",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "B2C2-P007 independent sentence ends",
+      "passed": true,
+      "detail": [
+        90,
+        240,
+        326,
+        458,
+        573
+      ]
+    },
+    {
+      "check": "B2C2-P007 full paragraph reconstruction",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "B2C2-P008 independent sentence ends",
+      "passed": true,
+      "detail": [
+        138,
+        260
+      ]
+    },
+    {
+      "check": "B2C2-P008 full paragraph reconstruction",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "B2C2-P009 independent sentence ends",
+      "passed": true,
+      "detail": [
+        187,
+        315,
+        518
+      ]
+    },
+    {
+      "check": "B2C2-P009 full paragraph reconstruction",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "R03 count/index sha",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "N04 count/index sha",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "N06 count/index sha",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "N07 count/index sha",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "N08 count/index sha",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "N09 count/index sha",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "N10 count/index sha",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "N11 count/index sha",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "N12 count/index sha",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "N13 count/index sha",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "old 144 and new 15 total 159",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sentence identity deduplication",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "exact sentence text deduplication",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "new/old text separation",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "N12 three excerpts separate from count",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "N13 graph 12/12 unique IDs",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "N13 graph and Canvas correspondence",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "graph anchors/source/revision triggers",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "main graph 50/97",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "17 page PDF order",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "baseline 238 paths retained",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "old audit/readers/sentence artifacts frozen",
+      "passed": true,
+      "detail": 100
+    }
+  ],
+  "all_passed": true
+}
