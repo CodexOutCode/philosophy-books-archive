@@ -4,9 +4,9 @@
 
 |编号/优先级|具体问题与依赖|产物与验收|状态/证据/下一步|
 |---|---|---|---|
-|CIV-01 P0|SAP-01五卡，依赖版本定位与独审修订|正文、来源、JSON/SVG一致，独审PASS_BOUNDED|本地G1–G3完成；[独审](harari-sapiens/05-audit/INDEPENDENT-REVIEW.md)，远端另核|
-|CIV-02 P0|DUR-01六卡，依赖卷一合法选段与独审修订|六卡、版本/来源、图义及量词一致|本地G1–G3完成；[独审](durant-story-of-civilization/05-audit/INDEPENDENT-REVIEW.md)，远端另核|
-|CIV-03 P0|同一分支联合发布，依赖两书独审与冻结|Draft PR、逐件远端blob核回、Crowd611文件守卫及根README仅追加|待发布；本提交冻结时不提前认定G4完成；不自动合并|
+|CIV-01 P0|SAP-01五卡，依赖版本定位与独审修订|正文、来源、JSON/SVG一致，独审PASS_BOUNDED|首批G1–G4完成100%；[独审](harari-sapiens/05-audit/INDEPENDENT-REVIEW.md)；远端已核见[PR37远端验收](https://github.com/Urizums/edit-Philosophy-book-adaptation/pull/37#issuecomment-6393465765)|
+|CIV-02 P0|DUR-01六卡，依赖卷一合法选段与独审修订|六卡、版本/来源、图义及量词一致|首批G1–G4完成100%；[独审](durant-story-of-civilization/05-audit/INDEPENDENT-REVIEW.md)；远端已核见[PR37远端验收](https://github.com/Urizums/edit-Philosophy-book-adaptation/pull/37#issuecomment-6393465765)|
+|CIV-03 P0|同一分支联合发布，依赖两书独审与冻结|Draft PR、逐件远端blob核回、Crowd611文件守卫及根README仅追加|已完成首批Draft交付；[PR37远端验收](https://github.com/Urizums/edit-Philosophy-book-adaptation/pull/37#issuecomment-6393465765)。不自动合并|
 |CIV-04 P1|两书所用中文版本未取得|版次/译者/ISBN与具体节段映射，不猜页码|受阻；不阻英文合法材料中的有界研究|
 |CIV-05 P1|Sapiens33个研究簇与现代来源全文缺口|按每项依赖、产物、验收与反例条件独立推进|[唯一细表](harari-sapiens/00-control/TODO.md)及[结构化表](harari-sapiens/00-control/TODO.json)；优先补出生机制/动物合作方法|
 |CIV-06 P1|Durant32个研究簇及11卷版权页/正文缺口|先脚注来源和版本差异，再划定第二章小批；余卷逐卷取得|[唯一细表](durant-story-of-civilization/00-control/TODO.md)；各卷初版年不冒已查版权页|

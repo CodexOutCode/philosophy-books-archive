@@ -12,4 +12,4 @@
 - [阶段验收](05-audit/ACCEPTANCE.md)
 - [接续说明](HANDOFF.md)
 
-状态：SAP-01首稿及独立审查已完成，G1–G3已过，四门进度75%；G4仓库远端核回待办。五项局部分析不是五章完成，更不是全书定论。
+状态：SAP-01首稿及独立审查已完成，G1–G4已过，首批交付100%；[PR37远端验收](https://github.com/Urizums/edit-Philosophy-book-adaptation/pull/37#issuecomment-6393465765)。PR仍Draft，未合并。五项局部分析不是五章完成，更不是全书定论。
