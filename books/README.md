@@ -21,3 +21,5 @@ N32增强轮已关闭；其长期开放项仍按原表管理。本次新书不�
 [两书长期任务总入口](TODO.md)｜[共享方法](SHARED-WORKFLOW.md)｜[接续说明](HANDOFF.md)
 
 首批各自按G1来源定位、G2实质内容/图谱、G3独立审查、G4远端核回四门验收，每门25%。该分母只属于有界首批，不是全书覆盖率。两书首批G1–G4已完成100%，证据见[PR37远端验收](https://github.com/Urizums/edit-Philosophy-book-adaptation/pull/37#issuecomment-6393465765)；Draft不等合并，长期研究继续开放。
+
+杜兰特有界续读：[DUR-02脚注与来源链](durant-story-of-civilization/02-annotations/DUR-02-footnote-iii.md)。聚焦同号注防误接及逻辑/证据分层，不扩大11卷已读范围。

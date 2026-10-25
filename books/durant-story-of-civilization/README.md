@@ -23,3 +23,8 @@
 - [验收](00-control/ACCEPTANCE.md) / [交接](HANDOFF.md)
 
 没有下载或上传整本书，没有登录、订阅或绕过付费。引用限短语；中文分析均为本项目原创，不能冒作译本。
+
+## DUR-02有界续读
+[正文与脚注的逻辑边界](02-annotations/DUR-02-footnote-iii.md)｜[同号注与版本来源链](01-sources/DUR-02-source-chain.md)｜[独审](05-audit/DUR-02-INDEPENDENT-REVIEW.md)｜[停止与接续条件](00-control/DUR-02-HANDOFF.md)
+
+新增DUR-C007不代表扩大已读卷数。第一章注III在可见预览中没有明确外引；序言同号注不能移接。1935仅得书目，未做版本文本校勘。

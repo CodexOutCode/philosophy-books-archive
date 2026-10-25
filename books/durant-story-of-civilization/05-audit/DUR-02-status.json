@@ -1,0 +1,43 @@
+{
+  "batch": "DUR-02",
+  "date": "2026-10-25",
+  "scope": "Volume I Chapter I footnote III, its attached paragraph and necessary neighboring qualifications",
+  "claim_ids": [
+    "DUR-C007"
+  ],
+  "continues_claim_ids": [
+    "DUR-C005"
+  ],
+  "source_ids_reused": [
+    "S01",
+    "S02"
+  ],
+  "source_ids_added": [
+    "S09",
+    "S10"
+  ],
+  "tasks_advanced": [
+    "DUR-T005",
+    "DUR-T007"
+  ],
+  "tasks_closed": [],
+  "substantive_draft_complete": true,
+  "independent_review_complete": true,
+  "footnote_iii_complete_in_legal_preview": true,
+  "identifiable_external_reference_in_visible_footnote": false,
+  "end_notes_full_text_obtained": false,
+  "edition_1935_original_pages_obtained": false,
+  "edition_1935_first_impression_verified": false,
+  "edition_2011_copyright_page_obtained": false,
+  "edition_1935_2011_text_collation_complete": false,
+  "full_book_downloaded_or_stored": false,
+  "new_visuals_or_pdf": false,
+  "remote_mutation_performed": false,
+  "notes": [
+    "The absence of a visible citation is local to the legal preview and is not a claim that the whole book has no sources.",
+    "Preface footnote III and Chapter I footnote III are distinct; the Carter printing-history reference belongs to the former.",
+    "Bibliographic records do not identify the first printing or prove textual equivalence."
+  ],
+  "review_result": "PASS_BOUNDED",
+  "publication_state": "PR37 Draft增量；远端核回证据见PR37本批验收评论，不表示合并"
+}
