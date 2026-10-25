@@ -1,0 +1,203 @@
+{
+  "batch": "DUR-01",
+  "nodes": [
+    {
+      "id": "definition",
+      "x": 530,
+      "y": 130,
+      "w": 380,
+      "h": 100,
+      "kind": "definition",
+      "lines": [
+        "C001 定义层：秩序与创造",
+        "不能用定义充当因果证据",
+        "U001 · S02"
+      ]
+    },
+    {
+      "id": "geo",
+      "x": 50,
+      "y": 300,
+      "w": 410,
+      "h": 110,
+      "kind": "text",
+      "lines": [
+        "C002 环境约束",
+        "热带概括须区分强弱量词",
+        "U002 · S02"
+      ]
+    },
+    {
+      "id": "food",
+      "x": 515,
+      "y": 300,
+      "w": 410,
+      "h": 110,
+      "kind": "text",
+      "lines": [
+        "C003 供食 → 专门化？",
+        "泛称延寿，不是人人必然改善",
+        "U003 · S02"
+      ]
+    },
+    {
+      "id": "city",
+      "x": 980,
+      "y": 300,
+      "w": 410,
+      "h": 110,
+      "kind": "text",
+      "lines": [
+        "C004 创造只在城镇开花？",
+        "作者已承认乡村投入及代价",
+        "U004 · S02；排他量词待检验"
+      ]
+    },
+    {
+      "id": "angkor",
+      "x": 50,
+      "y": 480,
+      "w": 410,
+      "h": 110,
+      "kind": "evidence",
+      "lines": [
+        "S05 吴哥激光考古（2013）",
+        "限制热带排除/紧凑城市模型",
+        "未估计气候的净因果效应"
+      ]
+    },
+    {
+      "id": "farmers",
+      "x": 515,
+      "y": 480,
+      "w": 410,
+      "h": 110,
+      "kind": "evidence",
+      "lines": [
+        "S06 欧洲167名史前个体",
+        "身高与遗传预期 → 健康代理",
+        "不是寿命或全球农业样本"
+      ]
+    },
+    {
+      "id": "network",
+      "x": 980,
+      "y": 480,
+      "w": 410,
+      "h": 110,
+      "kind": "open",
+      "lines": [
+        "待检验：密度还是连通性？",
+        "城乡边界/征收/赞助/传播",
+        "须补资源流与工坊材料"
+      ]
+    },
+    {
+      "id": "race",
+      "x": 50,
+      "y": 690,
+      "w": 410,
+      "h": 110,
+      "kind": "text",
+      "lines": [
+        "C005 正文与脚注的张力",
+        "反种族门槛 ≠ 排除遗传等级",
+        "U005 · S02；S07仅作背景"
+      ]
+    },
+    {
+      "id": "learning",
+      "x": 515,
+      "y": 690,
+      "w": 410,
+      "h": 110,
+      "kind": "text",
+      "lines": [
+        "C006 代际学习与传承",
+        "共同信仰带“或许”限定",
+        "U006 · S02；中断可能致终结"
+      ]
+    },
+    {
+      "id": "limits",
+      "x": 980,
+      "y": 690,
+      "w": 410,
+      "h": 110,
+      "kind": "open",
+      "lines": [
+        "全批边界",
+        "不覆盖其余10卷正文",
+        "不作人格或文明优劣总判"
+      ]
+    },
+    {
+      "id": "open",
+      "x": 285,
+      "y": 865,
+      "w": 870,
+      "h": 90,
+      "kind": "open",
+      "lines": [
+        "下一批：核原注、版本差异与具体反例",
+        "书目树 → 卷/时地 → 主张 → 原文/外证 → 改判条件；32项Todo，不是32项定罪"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "definition",
+      "to": "geo",
+      "type": "classify",
+      "label": ""
+    },
+    {
+      "from": "definition",
+      "to": "food",
+      "type": "classify",
+      "label": ""
+    },
+    {
+      "from": "definition",
+      "to": "city",
+      "type": "classify",
+      "label": ""
+    },
+    {
+      "from": "angkor",
+      "to": "geo",
+      "type": "limit",
+      "label": "限制"
+    },
+    {
+      "from": "farmers",
+      "to": "food",
+      "type": "limit",
+      "label": "检验"
+    },
+    {
+      "from": "city",
+      "to": "network",
+      "type": "candidate",
+      "label": "待识别"
+    },
+    {
+      "from": "race",
+      "to": "open",
+      "type": "candidate",
+      "label": "原注待核"
+    },
+    {
+      "from": "learning",
+      "to": "open",
+      "type": "candidate",
+      "label": "机制待证"
+    },
+    {
+      "from": "limits",
+      "to": "open",
+      "type": "classify",
+      "label": "范围约束"
+    }
+  ]
+}

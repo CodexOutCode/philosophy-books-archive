@@ -1,0 +1,180 @@
+{
+  "schema_version": "1.0",
+  "title": "SAP-01 argument map",
+  "node_types": [
+    "事实",
+    "解释",
+    "价值",
+    "假设",
+    "证据",
+    "条件"
+  ],
+  "edge_types": [
+    "支持",
+    "限制",
+    "解释",
+    "替代",
+    "不蕴含"
+  ],
+  "contradiction_rule": "Only same object, scale, time and sense with mutually exclusive assertions. No contradiction edge established in this batch.",
+  "nodes": [
+    {
+      "id": "B1",
+      "type": "解释",
+      "ref": "SAP-C002",
+      "label": "Pelvic constraint",
+      "detail": "Selected causal account",
+      "x": 70,
+      "y": 110
+    },
+    {
+      "id": "B2",
+      "type": "假设",
+      "ref": "SAP-C002",
+      "label": "Earlier birth",
+      "detail": "Historical selection bridge",
+      "x": 430,
+      "y": 110
+    },
+    {
+      "id": "B3",
+      "type": "事实",
+      "ref": "SAP-C002",
+      "label": "Infant dependency",
+      "detail": "Does not identify its cause",
+      "x": 790,
+      "y": 110
+    },
+    {
+      "id": "E1",
+      "type": "证据",
+      "ref": "SAP-S005",
+      "label": "Locomotor measurements",
+      "detail": "Limits one mechanical link",
+      "x": 70,
+      "y": 290
+    },
+    {
+      "id": "E2",
+      "type": "假设",
+      "ref": "SAP-S004",
+      "label": "Maternal energetics",
+      "detail": "Competing mechanism",
+      "x": 430,
+      "y": 290
+    },
+    {
+      "id": "C1",
+      "type": "条件",
+      "ref": "SAP-C002",
+      "label": "Sample / period / load",
+      "detail": "Modern data is not prehistory",
+      "x": 790,
+      "y": 290
+    },
+    {
+      "id": "M1",
+      "type": "解释",
+      "ref": "SAP-C003",
+      "label": "Shared narratives",
+      "detail": "Candidate cooperation mechanism",
+      "x": 70,
+      "y": 510
+    },
+    {
+      "id": "M2",
+      "type": "假设",
+      "ref": "SAP-C003",
+      "label": "Large-scale coordination",
+      "detail": "Universality not established",
+      "x": 430,
+      "y": 510
+    },
+    {
+      "id": "M3",
+      "type": "条件",
+      "ref": "SAP-C003",
+      "label": "Enforcement / resources",
+      "detail": "Analytical alternatives to test",
+      "x": 790,
+      "y": 510
+    },
+    {
+      "id": "M4",
+      "type": "解释",
+      "ref": "SAP-C004",
+      "label": "Social construction",
+      "detail": "Constitutive dependence",
+      "x": 70,
+      "y": 690
+    },
+    {
+      "id": "M5",
+      "type": "价值",
+      "ref": "SAP-C004",
+      "label": "Legitimacy / justice",
+      "detail": "Needs an ethical premise",
+      "x": 430,
+      "y": 690
+    },
+    {
+      "id": "M6",
+      "type": "证据",
+      "ref": "SAP-S007",
+      "label": "Bonobo out-group ties",
+      "detail": "C005 only: a separate comparison",
+      "x": 790,
+      "y": 690
+    }
+  ],
+  "edges": [
+    {
+      "source": "B1",
+      "target": "B2",
+      "type": "解释",
+      "label": "Hypothesized bridge"
+    },
+    {
+      "source": "B2",
+      "target": "B3",
+      "type": "解释",
+      "label": "Not uniquely identifying"
+    },
+    {
+      "source": "E1",
+      "target": "B1",
+      "type": "限制",
+      "label": "Tests a narrower link"
+    },
+    {
+      "source": "E2",
+      "target": "B2",
+      "type": "替代",
+      "label": "Alternative constraint"
+    },
+    {
+      "source": "C1",
+      "target": "E1",
+      "type": "限制",
+      "label": "Scope of inference"
+    },
+    {
+      "source": "M1",
+      "target": "M2",
+      "type": "解释",
+      "label": "Candidate mechanism"
+    },
+    {
+      "source": "M3",
+      "target": "M2",
+      "type": "限制",
+      "label": "Conditions to test"
+    },
+    {
+      "source": "M4",
+      "target": "M5",
+      "type": "不蕴含",
+      "label": "No automatic ought"
+    }
+  ]
+}

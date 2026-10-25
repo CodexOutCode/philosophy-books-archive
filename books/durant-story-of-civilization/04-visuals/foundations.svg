@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1080" viewBox="0 0 1440 1080" role="img" aria-labelledby="title desc">
+<title id="title">DUR-01 文明条件的论证与证据图</title><desc id="desc">六个原文命题的层次、候选因果、外证限制与开放问题，不是文明排名。</desc>
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#65748b"/></marker></defs>
+<rect width="1440" height="1080" fill="#f3f5f7"/>
+<text x="50" y="55" font-family="Noto Sans CJK SC,sans-serif" font-size="30" fill="#17283c">DUR-01  文明条件：从原命题到可检验问题</text>
+<text x="50" y="91" font-family="Noto Sans CJK SC,sans-serif" font-size="18" fill="#17283c">只覆盖卷一第一章选段；箭头不是全书已证定律。英文版2011，ISBN 9781451646689。</text>
+<path d="M720.0,230 L255.0,300" stroke="#65748b" stroke-width="2" fill="none" marker-end="url(#a)" />
+<path d="M720.0,230 L720.0,300" stroke="#65748b" stroke-width="2" fill="none" marker-end="url(#a)" />
+<path d="M720.0,230 L1185.0,300" stroke="#65748b" stroke-width="2" fill="none" marker-end="url(#a)" />
+<path d="M255.0,480 L255.0,410" stroke="#65748b" stroke-width="2" fill="none" marker-end="url(#a)" />
+<text x="264.0" y="433.0" font-family="Noto Sans CJK SC,sans-serif" font-size="14" fill="#17283c">限制</text>
+<path d="M720.0,480 L720.0,410" stroke="#65748b" stroke-width="2" fill="none" marker-end="url(#a)" />
+<text x="729.0" y="433.0" font-family="Noto Sans CJK SC,sans-serif" font-size="14" fill="#17283c">检验</text>
+<path d="M1185.0,410 L1185.0,480" stroke="#65748b" stroke-width="2" fill="none" marker-end="url(#a)" stroke-dasharray="7 5"/>
+<text x="1194.0" y="433.0" font-family="Noto Sans CJK SC,sans-serif" font-size="14" fill="#17283c">待识别</text>
+<path d="M255.0,800 L720.0,865" stroke="#65748b" stroke-width="2" fill="none" marker-end="url(#a)" stroke-dasharray="7 5"/>
+<text x="496.5" y="820.5" font-family="Noto Sans CJK SC,sans-serif" font-size="14" fill="#17283c">原注待核</text>
+<path d="M720.0,800 L720.0,865" stroke="#65748b" stroke-width="2" fill="none" marker-end="url(#a)" stroke-dasharray="7 5"/>
+<text x="729.0" y="820.5" font-family="Noto Sans CJK SC,sans-serif" font-size="14" fill="#17283c">机制待证</text>
+<path d="M1185.0,800 L720.0,865" stroke="#65748b" stroke-width="2" fill="none" marker-end="url(#a)" />
+<text x="961.5" y="820.5" font-family="Noto Sans CJK SC,sans-serif" font-size="14" fill="#17283c">范围约束</text>
+<rect x="530" y="130" width="380" height="100" rx="10" fill="#eae3f6" stroke="#96a6b6"/>
+<text x="548" y="160" font-family="Noto Sans CJK SC,sans-serif" font-size="19" fill="#17283c">C001 定义层：秩序与创造</text>
+<text x="548" y="189" font-family="Noto Sans CJK SC,sans-serif" font-size="17" fill="#17283c">不能用定义充当因果证据</text>
+<text x="548" y="218" font-family="Noto Sans CJK SC,sans-serif" font-size="17" fill="#17283c">U001 · S02</text>
+<rect x="50" y="300" width="410" height="110" rx="10" fill="#e3edf8" stroke="#96a6b6"/>
+<text x="68" y="330" font-family="Noto Sans CJK SC,sans-serif" font-size="19" fill="#17283c">C002 环境约束</text>
+<text x="68" y="359" font-family="Noto Sans CJK SC,sans-serif" font-size="17" fill="#17283c">热带概括须区分强弱量词</text>
+<text x="68" y="388" font-family="Noto Sans CJK SC,sans-serif" font-size="17" fill="#17283c">U002 · S02</text>
+<rect x="515" y="300" width="410" height="110" rx="10" fill="#e3edf8" stroke="#96a6b6"/>
+<text x="533" y="330" font-family="Noto Sans CJK SC,sans-serif" font-size="19" fill="#17283c">C003 供食 → 专门化？</text>
+<text x="533" y="359" font-family="Noto Sans CJK SC,sans-serif" font-size="17" fill="#17283c">泛称延寿，不是人人必然改善</text>
+<text x="533" y="388" font-family="Noto Sans CJK SC,sans-serif" font-size="17" fill="#17283c">U003 · S02</text>
+<rect x="980" y="300" width="410" height="110" rx="10" fill="#e3edf8" stroke="#96a6b6"/>
+<text x="998" y="330" font-family="Noto Sans CJK SC,sans-serif" font-size="19" fill="#17283c">C004 创造只在城镇开花？</text>
+<text x="998" y="359" font-family="Noto Sans CJK SC,sans-serif" font-size="17" fill="#17283c">作者已承认乡村投入及代价</text>
+<text x="998" y="388" font-family="Noto Sans CJK SC,sans-serif" font-size="17" fill="#17283c">U004 · S02；排他量词待检验</text>
+<rect x="50" y="480" width="410" height="110" rx="10" fill="#dbefe5" stroke="#96a6b6"/>
+<text x="68" y="510" font-family="Noto Sans CJK SC,sans-serif" font-size="19" fill="#17283c">S05 吴哥激光考古（2013）</text>
+<text x="68" y="539" font-family="Noto Sans CJK SC,sans-serif" font-size="17" fill="#17283c">限制热带排除/紧凑城市模型</text>
+<text x="68" y="568" font-family="Noto Sans CJK SC,sans-serif" font-size="17" fill="#17283c">未估计气候的净因果效应</text>
+<rect x="515" y="480" width="410" height="110" rx="10" fill="#dbefe5" stroke="#96a6b6"/>
+<text x="533" y="510" font-family="Noto Sans CJK SC,sans-serif" font-size="19" fill="#17283c">S06 欧洲167名史前个体</text>
+<text x="533" y="539" font-family="Noto Sans CJK SC,sans-serif" font-size="17" fill="#17283c">身高与遗传预期 → 健康代理</text>
+<text x="533" y="568" font-family="Noto Sans CJK SC,sans-serif" font-size="17" fill="#17283c">不是寿命或全球农业样本</text>
+<rect x="980" y="480" width="410" height="110" rx="10" fill="#fff0ce" stroke="#96a6b6"/>
+<text x="998" y="510" font-family="Noto Sans CJK SC,sans-serif" font-size="19" fill="#17283c">待检验：密度还是连通性？</text>
+<text x="998" y="539" font-family="Noto Sans CJK SC,sans-serif" font-size="17" fill="#17283c">城乡边界/征收/赞助/传播</text>
+<text x="998" y="568" font-family="Noto Sans CJK SC,sans-serif" font-size="17" fill="#17283c">须补资源流与工坊材料</text>
+<rect x="50" y="690" width="410" height="110" rx="10" fill="#e3edf8" stroke="#96a6b6"/>
+<text x="68" y="720" font-family="Noto Sans CJK SC,sans-serif" font-size="19" fill="#17283c">C005 正文与脚注的张力</text>
+<text x="68" y="749" font-family="Noto Sans CJK SC,sans-serif" font-size="17" fill="#17283c">反种族门槛 ≠ 排除遗传等级</text>
+<text x="68" y="778" font-family="Noto Sans CJK SC,sans-serif" font-size="17" fill="#17283c">U005 · S02；S07仅作背景</text>
+<rect x="515" y="690" width="410" height="110" rx="10" fill="#e3edf8" stroke="#96a6b6"/>
+<text x="533" y="720" font-family="Noto Sans CJK SC,sans-serif" font-size="19" fill="#17283c">C006 代际学习与传承</text>
+<text x="533" y="749" font-family="Noto Sans CJK SC,sans-serif" font-size="17" fill="#17283c">共同信仰带“或许”限定</text>
+<text x="533" y="778" font-family="Noto Sans CJK SC,sans-serif" font-size="17" fill="#17283c">U006 · S02；中断可能致终结</text>
+<rect x="980" y="690" width="410" height="110" rx="10" fill="#fff0ce" stroke="#96a6b6"/>
+<text x="998" y="720" font-family="Noto Sans CJK SC,sans-serif" font-size="19" fill="#17283c">全批边界</text>
+<text x="998" y="749" font-family="Noto Sans CJK SC,sans-serif" font-size="17" fill="#17283c">不覆盖其余10卷正文</text>
+<text x="998" y="778" font-family="Noto Sans CJK SC,sans-serif" font-size="17" fill="#17283c">不作人格或文明优劣总判</text>
+<rect x="285" y="865" width="870" height="90" rx="10" fill="#fff0ce" stroke="#96a6b6"/>
+<text x="303" y="895" font-family="Noto Sans CJK SC,sans-serif" font-size="19" fill="#17283c">下一批：核原注、版本差异与具体反例</text>
+<text x="303" y="924" font-family="Noto Sans CJK SC,sans-serif" font-size="17" fill="#17283c">书目树 → 卷/时地 → 主张 → 原文/外证 → 改判条件；32项Todo，不是32项定罪</text>
+<text x="50" y="1000" font-family="Noto Sans CJK SC,sans-serif" font-size="19" fill="#17283c">图例：蓝＝原文主张位置　绿＝实际核读外证　黄＝未解/识别条件　紫＝定义层</text>
+<text x="50" y="1035" font-family="Noto Sans CJK SC,sans-serif" font-size="17" fill="#17283c">实线＝分类/限制关系；虚线＝候选/待验证关系。来源及样本边界详见正文，数据可编辑但未作第三方导入验证。</text>
+</svg>
