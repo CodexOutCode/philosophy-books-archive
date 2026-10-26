@@ -13,7 +13,7 @@
 - 建立 A/B 差异登记表：\`01-sources/a-b-difference-ledger.csv\`。
 - 建立先验演绎试验备忘录：\`02-research/pilot-b-transcendental-deduction.md\`。
 - 已找到可读的两版文本入口：A 版 Wikisource（全文、逐页链接、标注经两次校对）、DTA A 版数字文本/元数据、B 版 Bonner Kant-Korpus AA III、以及 Project Gutenberg 的 1787 文本（只作搜索辅助）。
-- 已进行先验演绎的第一轮转录核对：A 版 A84 起先以法律正当性问题解释 Deduktion，并将领会、再生、认取三种综合明确分节；B 版 AA III pp.107–109 的 §15–16 以结合/综合和统觉的原初综合统一组织开头。
+- 已进行先验演绎的第一轮转录核对：A 版 A84 起与 B 版 AA III p.99 的 §13 都有 quid iuris / quid facti 法律类比；B 版 AA III p.104 的 §14 是过渡；A 版随后明确分列领会、再生、认取三种综合，B 版 AA III pp.107–109 的 §15–16 转入结合/综合与统觉统一。结构差异必须从共同开场之后追踪。
 - 主要依据还包括 BBAW Kant-Edition、SEP “Kant’s Transcendental Idealism”、SEP “Kant’s Transcendental Arguments” 和 Cambridge Edition 的编辑导论。二手研究帮助定位，不等于已核验原版图像。
 
 ## 必须记住的证据边界
@@ -31,7 +31,7 @@
 ## 下一步唯一主任务
 
 执行 Pilot B 的原文核验：先取得可持续访问的 A/B 原版页面或可靠学术转录，逐段核对 A84–130 与 B116–169 的结构、术语和论证功能。先做段落级结构，不急着翻译大段正文。优先解决：
-1. A 版综合三环节（领会、再生、认取）及其与对象/统觉的连接，并与 B 版重新组织的节点对应；
+1. 先核对 A84–A88 与 B §13（AA III 99）是否逐字相同或有轻微异文，再核对 A/B 过渡段；之后再比较 A 版综合三环节与 B §15–§27 的功能对应；
 2. B 版 §§15–20 与 §§21、24、26 的功能关系；
 3. “从上而下／从下而上”是否是有用描述而非唯一结构；
 4. 统觉统一是否被证明为对象经验的必要条件或充分条件；
