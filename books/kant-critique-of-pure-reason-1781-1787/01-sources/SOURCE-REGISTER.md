@@ -130,3 +130,34 @@ URL：https://plato.stanford.edu/entries/kant-transcendental/
 - §22–26 相关范围：AA III 117–123：https://www.korpora.org/kant/aa03/117.html、https://www.korpora.org/kant/aa03/118.html、https://www.korpora.org/kant/aa03/119.html、https://www.korpora.org/kant/aa03/120.html、https://www.korpora.org/kant/aa03/121.html、https://www.korpora.org/kant/aa03/123.html
 
 宏观功能映射详见 [Pilot B 论证结构交叉表](../02-research/pilot-b-argument-crosswalk.md)。
+
+
+## S15｜Robert Brian Tracz, *Kant's Theory of Images* (2021)
+
+URL：https://escholarship.org/uc/item/1cc6870k
+
+2021 年 UC San Diego 哲学博士论文。相关章节讨论 A102 与 B152、再生/生产性想象力的区别，以及这些活动是否主要按活动类型还是按支配法则区分。本文提供一种明确的解释路线，但不是学界共识；项目只将其作为检验“功能重分配但未必完全断裂”的竞争解释。
+
+## S16｜Susan Scott, “The Synthesis of Production and Reproduction in the Imagination”
+
+URL：https://aporia.byu.edu/pdfs/scott-the_synthesis_of_production_and_reproduction.pdf
+
+论文 PDF 的开头说明作者试图区分 A 版「再生综合」一节中经验性综合与更根本的生产性综合，并据此解释朱砂与画线例子。PDF 说明该文与 1994 年 David H. Yam contest 有关；完整出版刊物、卷期和正式出版年份尚未核实。作为竞争解释使用，不据此冻结 A 版段落的唯一读法。
+
+## S17｜Stanford Encyclopedia of Philosophy, “Kant’s View of the Mind and Consciousness of Self”
+
+URL：https://plato.stanford.edu/entries/kant-mind/
+
+页面标示首次发表于 2004 年、实质修订于 2020 年。其相关小节讨论领会、再生与认取三种综合，以及领会与再生的不可分离关系。属于综合性二手解释，须与 A/B 原文并读。
+
+## S18｜Alexander Stoltzfus Host, “Kant's Schematisms” (2025)
+
+URL：https://doi.org/10.1111/ejop.13055
+
+*European Journal of Philosophy* 33(3), 2025, pp. 890–909。该文将 §24 的形象综合放入图式论与知性/想象力分工的历史变化中讨论。它有助于解释 B 版的理论重组，但不是 A/B 逐字校勘装置。
+
+## S19｜Michael Pendlebury, “Imaginative Synthesis and the Basic Function of the Second Part of Kant's Transcendental Deduction in B” (2025)
+
+URL：https://doi.org/10.1111/ejop.70016
+
+*European Journal of Philosophy* 34(1), 2025, pp. 33–50。该文提出对 B 版先验演绎第二部分基本任务的替代解释，重点涉及 §§24、26 与想象力综合和判断中知性综合的关系。项目保留该解释作为竞争路线，不视为既定共识。
