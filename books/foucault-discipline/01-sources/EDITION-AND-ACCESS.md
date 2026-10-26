@@ -17,6 +17,9 @@
 - [2019 中文修订译本：西南财经大学天府学院图书馆目录](https://jp.tfswufe.edu.cn/opac/book/1bcfcb03be49b958983716d1d9bba2c7)
 - [英译本 1995 版：Google Books 有限预览](https://books.google.com/books/about/Discipline_and_Punish.html?id=AVzuf-r22eoC)
 - [英译本电子版：Open Library / Internet Archive 记录](https://openlibrary.org/books/OL35442701M/Discipline_and_punish)（页面注明访问受授权机构限制）
+- [英译本正式电子书：Google Play Books](https://play.google.com/store/books/details/Michel_Foucault_Discipline_and_Punish?id=6rfP0H5TSmYC)（提供免费样章，完整电子书需购买；页面当前价格可能因地区而异）
+- [出版社 Penguin Random House 书目](https://www.penguinrandomhouse.com/books/55026/discipline-and-punish-by-michel-foucault-and-alan-sheridan/9780307819291/)
+- [OverDrive / Libby 图书馆借阅入口](https://www.overdrive.com/media/848745)（是否可借取决于参与图书馆的馆藏和许可）
 - [Internet Encyclopedia of Philosophy：Foucault](https://iep.utm.edu/foucault/)
 - [Stanford Encyclopedia of Philosophy 历史版：Foucault](https://plato.stanford.edu/archives/spr2012/entries/foucault/)
 
@@ -29,7 +32,7 @@
 - 目录、页码、章节标题和必要的段首/段尾定位；
 - 任何 OCR、转录或网页版本的校正状态与文本指纹。
 
-若法文底本无法稳定合法取得，可以暂时用合法英译本建立结构研究，但所有相关结果都须标记为“英译本研究”，不可伪称已经核对法文原文。不得通过盗版镜像、绕过付费或访问控制来补齐文本。
+若法文底本无法稳定合法取得，可以暂时用合法英译本建立结构研究，但所有相关结果都须标记为“英译本研究”，不可伪称已经核对法文原文。英译本的正式购买和图书馆借阅入口已找到，但本项目尚未取得用户账户或图书馆的访问授权，也尚未打开完整电子文本。不得通过盗版镜像、绕过付费或访问控制来补齐文本。
 
 ## 3. 中文译本策略
 
