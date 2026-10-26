@@ -192,3 +192,9 @@ A115 的转折侧重整合三种认识来源；B §21 的转折侧重划出第�
 - D8 图谱 JSON 可解析：13 个节点、10 条边；无重复节点/边 ID、无缺失端点、所有 source_refs 均存在于来源登记。
 - README、HANDOFF、TODO、ACCEPTANCE-LOG、SOURCE-REGISTER 与 GRAPH-SCHEMA 的本地 Markdown 链接检查未发现失效目标。
 - PR #40 当前为 Open + Draft，32 个文件全部在独立项目目录。上一 head 曾返回 mergeable=true / clean，但后续控制文档提交后，最新 REST 再次返回 mergeable_state=unknown / mergeable=null；compare 仍 behind 0，merge base 与 PR base 相同。status API 为 pending、计数 0，workflow runs 为 0。可合并状态尚未稳定；这不是已确认冲突，也不是 CI 通过证据。
+
+## D10｜反例测试：统一的层次与反例标准（2026-10-27）
+
+- D10 已追加至主备忘录，交叉表新增 RC-13，研究矩阵新增 H1/H2/H3 三条解释路线与反例标准。
+- 结论不是“§26 已被反驳”，而是把潜在反例标准说清楚：纯粹空间直观可能具有非范畴统一，这会挑战“所有直观统一都是范畴统一”的过强释义；但它本身不足以反驳更窄的主张——所有经验对象认识都依赖范畴综合。
+- 下一步需要检验是否存在一个具有客观时空关系、却不依赖范畴综合的经验对象认识案例；同时取得 McLear 2015 全文或合法作者稿。当前只有摘要与元数据，不能声称已完成全文审读。
