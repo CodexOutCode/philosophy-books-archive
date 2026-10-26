@@ -18,6 +18,9 @@
 | LIT-12 | Jacques Léonard (1977), “L’historien et le philosophe : À propos de *Surveiller et punir. Naissance de la prison*.” [Persée 开放页面](https://www.persee.fr/doc/ahrf_0003-4436_1977_num_228_1_4050) | 直接核读法国历史学界对福柯的原始评论；避免仅依赖后来的综述概括争论 | 开放页面；本轮直接核读印刷页 163–164 的可见文本，尚未完成 163–181 页全文阅读。开头承认福柯的研究贡献，也说明作者无法裁决全书全部主张 | 继续逐页读取文章可访问文本，记录其具体批评、肯定与证据范围；再与福柯《尘埃与云》及 1978 年圆桌讨论对读 |
 | LIT-13 | Bernard Sonnet, “Les prisons de Dijon aux XVIIIe et XIXe siècles,” *Mémoires de la Commission des Antiquités de la Côte-d’Or*, t. XXXIX (2000–2001), pp. 231–251. [第戎市图书馆开放 PDF](https://bm.dijon.fr/documents/MEMOIRES%20CACO/1832-2001/2000-2001-039-13-231-251-1964185.pdf) | 为“1841 设计—1853 政策变化—1855/56 工程调整”建立地方监狱案例；提供 Côte-d’Or 档案馆编号 | 本轮已直接读取 PDF 相关章节（印刷页 249–251）；作者指出第戎方案遵循 1841 年通告、含 200 间牢房与中央观察位置，后续工程受 1853 年制度改变影响。被引 A.D.C.O. 4N4/128、8M 档案尚未直接调阅；属于二手研究，不替代原始档案 | 先查 4N4/128 与 8M 的档案目录/可访问数字化件；再选一个条件可比的第二机构，避免仅凭一篇地方史论文定案 |
 
+| LIT-14 | Christian Carlier, “La construction des prisons en France au XIXe siècle : de longues hésitations.” [Criminocorpus 开放文章](https://criminocorpus.org/en/expositions/anciennes/prisons/histoire-des-prisons-de-lille/articles/la-construction-des-prisons-en-france-au-19e-de-longues-hesitations/) | 核查 1853 年政策背景、1854 年后续通告、建筑方案与执行限制 | 开放全文；已直接读取 1853–1854 年相关章节。属于监狱建筑史综合研究，不能代替通告原件或地方档案 | 追查其脚注对应的法令汇编与原始文本；特别核对 1854 年 5 月 13 日、8 月 10 日及 1860 年 7 月 10 日文件 |
+| LIT-15 | Christian Carlier, “La maison d’arrêt de Loos.” [Criminocorpus 开放文章](https://criminocorpus.org/en/expositions/anciennes/prisons/histoire-des-prisons-de-lille/articles/maison-darret/) | 建立 Nord 省 1853–1856 年地方政策/财政/建筑案例，定位省议会记录和监狱工程档案 | 开放全文；已直接读取相关章节和脚注。二手文章指向 ADN 1 N 95、1 N 96、1 N 97、1 N 100、4 N 299、4 N 310；本项目尚未直接调阅这些档案 | 先核查 1 N 95（1853 年 8 月 31 日议会反应）与 1 N 96（1854 年 Avesnes 方案），再补充 1855–56 年财政与改建记录；与第戎案例比较 |
+
 ## 引用与状态规则
 
 - “开放获取”表示来源页面标明可公开阅读，不等于本项目已逐页读完。
