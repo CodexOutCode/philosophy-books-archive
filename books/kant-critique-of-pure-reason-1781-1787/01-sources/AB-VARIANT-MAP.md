@@ -44,3 +44,7 @@ variant_id；A/B 原版锚；印刷页和扫描页；必要原文短引/文本�
 - A 版三种综合的分节入口：https://de.wikisource.org/wiki/Wikisource%3AB%C3%BCcher/Critik_der_reinen_Vernunft_1781
 - B 版 AA III 107–109：https://www.korpora.org/Kant/aa03/107.html、https://www.korpora.org/Kant/aa03/108.html、https://www.korpora.org/Kant/aa03/109.html
 - 结构化记录：[A/B 差异账本](a-b-difference-ledger.csv)；[Pilot B 研究备忘录](../02-research/pilot-b-transcendental-deduction.md)。
+
+### 校正说明｜共同开场与实质重组（2026-10-26）
+
+不能把先验演绎的法律类比视为 A 版独有。A 版 A84 起与 B 版 AA III p.99 的 §13 都使用 quid iuris / quid facti 区分；B 版 AA III p.104 的 §14 继续承担过渡功能。应先把 A84–A88 与 B §13 对照，再比较 A 版三种综合的分节与 B §15 起的结合/统觉统一安排。当前是转录层初核，逐字异文与原版图像核验仍待完成。
