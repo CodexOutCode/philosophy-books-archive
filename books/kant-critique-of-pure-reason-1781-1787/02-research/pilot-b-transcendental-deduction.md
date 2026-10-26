@@ -128,3 +128,56 @@ B 版序言中康德对自己改动范围的说明，与演绎部分实际发生
 - BBAW Kant-Edition，A/B 原版扫描与并置入口： https://kant.bbaw.de/de/abt-i/die-drei-kritiken
 
 本备忘录现阶段由上述学术来源支持；A/B 原版扫描的逐段核验尚未完成，必须保留此限制。
+
+## 9. 第一轮原文转录核对：已能确认的具体结构事实
+
+本节将“已读到可靠转录”与“已亲自目验原版扫描”分开。A 版的 Wikisource 页面注明其文本已根据来源校对两次，并提供逐页入口；B 版使用波恩 Kant-Korpus 的《学院版》卷 III 转录。当前已检查这些转录的具体段落，但还没有亲自逐图比对 BBAW 原版扫描。
+
+### 9.1 A 版的开场：先提出法律正当性问题
+
+A 版先以法律语境中的 *quid iuris*（权利/正当性问题）与 *quid facti*（事实问题）作区分，再将先验演绎界定为解释先天概念如何能够关联对象；经验演绎则说明概念如何通过经验获得，关乎其获得的事实而不是使用正当性。
+
+这一段直接支持我们对 *Deduktion* 的处理：不能只把它读成形式逻辑推导或概念来源的心理描述。译文应保留“先验演绎”这一传统术语，同时用注释解释其正当性证明的法律语义。
+
+原文转录入口（A 版，印刷页 A84 起）：
+- [A 版：先验演绎的一般原则](https://de.wikisource.org/wiki/Critik_der_reinen_Vernunft_(1781)/Erster_Abschnitt._Von_den_Principien_einer_Transscendent._Deduction_%C3%BCberhaupt)
+- [A 版：知性与对象的关系及先天认识的可能性](https://de.wikisource.org/wiki/Critik_der_reinen_Vernunft_(1781)/Dritter_Abschnitt._Von_dem_Verh%C3%A4ltnisse_des_Verstandes_zu_Gegenst%C3%A4nden_%C3%BCberhaupt_und_der_M%C3%B6glichkeit_diese_a_priori_zu_erkennen)
+
+### 9.2 A 版显式展开的三种综合
+
+A 版把“经验可能性的先天根据”拆成明确的步骤，包括：
+1. 直观中的领会综合（Synthesis der Apprehension in der Anschauung）；
+2. 想象中的再生综合（Synthesis der Reproduction in der Einbildung）；
+3. 概念中的认取综合（Synthesis der Recognition im Begriffe）。
+
+它随后另有“范畴作为先天认识何以可能”的初步解释、知性与对象的关系，以及总结演绎有效性与唯一可能性的部分。由此可见，A 版不是仅仅多几段旧文字；它把认识活动的几个环节明确组织为一条论证路线。
+
+原文目录可核查：  
+[A 版完整目录及分节入口](https://de.wikisource.org/wiki/Wikisource%3AB%C3%BCcher/Critik_der_reinen_Vernunft_1781)
+
+### 9.3 B 版从“结合”与“统觉的统一”重新组织开头
+
+波恩 Kant-Korpus 的《学院版》卷 III（B 版文本）显示：
+- **AA III, p.107，§15**以“结合的可能性”为题，先区分感性给予杂多与知性进行结合；结合不是感官直接给出的内容，而是主体认识能力的自发活动，康德称之为综合。
+- **AA III, pp.108–109，§16**转向“统觉的原初综合统一”，提出“我思”必须能够伴随我的一切表象，并把不同表象属于同一自我意识的条件与综合活动联系起来。
+
+原文入口：
+- [B 版 AA III，第 107 页](https://www.korpora.org/Kant/aa03/107.html)
+- [B 版 AA III，第 108 页](https://www.korpora.org/Kant/aa03/108.html)
+- [B 版 AA III，第 109 页](https://www.korpora.org/Kant/aa03/109.html)
+- [B 版完整目录](https://www.korpora.org/Kant/aa03/)
+
+### 9.4 目前可以作出的有限比较
+
+**已经可以确认：A/B 两版在先验演绎的论证组织上存在结构性差异。** A 版先明确界定演绎的法律正当性任务，再将经验可能性的先天根据分为三种综合，并继续展开其与对象的关系；B 版则以结合的可能性与统觉统一作为显著的起始节点，重新安排论证。
+
+目前还不能据此直接下结论说 B 版“抛弃”了 A 版的综合理论，或反过来说二者理论完全相同。必须继续比较各段功能：A 版中被单独展开的综合环节，在 B 版中是否被吸收、重构、缩减，或转移到别处；B 版的第二步又是否提供了 A 版相同或不同的证明任务。
+
+### 9.5 下一步原文核验顺序
+
+1. 将 A 版 A84–A130 分节与 B 版 B116–B169（并列参考 AA III 相应页）逐段建表。
+2. 每段记录：段落功能、前提、结论、关键术语、与前后段依赖关系、A/B 对应类型。
+3. 标记 A 独有、B 独有、功能重组、近似保留四种关系；禁止强行一对一对齐。
+4. 选一小段分别制作 A、B 两份译文样稿，并让独立审查者检查是否遗漏了论证前提或把解释混入正文。
+
+**核验限制：** 本节所述为原文转录的初步阅读，不等于已完成原版图像校勘。关键读法、删改和印刷异文仍须回到扫描页或可靠校勘装置核验。
