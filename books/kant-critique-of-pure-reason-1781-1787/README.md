@@ -118,3 +118,8 @@ D8｜§26 缺口审计补充：
 - [D8 局部论证图（13 节点/10 条边，未渲染）](04-visuals/pilot-b-d8-argument-map.json)
 - [竞争解释矩阵](03-comparisons/RESEARCH-MATRIX.md) 新增 §26 形式直观与客观有效性争议。
 - 来源登记新增 A116–A130 页图样本、B AA III 115–129 转录及两份 SEP 解释综述；BBAW B 版原版页图仍未目视核验。
+
+D9｜§26 逐项论证审计：
+- [§26 前提—桥梁—结论审计表（11 行）](01-sources/pilot-b-section26-premise-bridge-audit.csv)
+- [D8 局部论证图（13 节点/10 条边，未渲染）](04-visuals/pilot-b-d8-argument-map.json)
+- Dufour（2003）镜像全文已读；McLear（2015）仅核对摘要与元数据，全文待取得。详见来源登记与竞争解释矩阵。
