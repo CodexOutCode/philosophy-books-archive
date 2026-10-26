@@ -84,3 +84,26 @@
 ## 2026-10-26｜D4：校正 A 版过渡的印刷页锚点
 
 查阅 A 版 Wikisource 第 92–95 页后，确认“过渡到范畴的先验演绎”标题出现在 A92；A93–A94 延续过渡论证；A95 已进入第二节“经验可能性的先天根据”。因此，先前宏观交叉表中把 A95–A98 当作过渡范围的写法已更正为 A92–A94。此修正是印刷页锚点校正，不改变本轮仍为转录层初核、原版扫描逐页核验待完成的状态。
+
+
+## 2026-10-26｜D5：再生综合比较与数据完整性复检（未验收）
+
+### 研究交付
+- 新增 02-research/pilot-b-reproduction-synthesis-vs-b24.md：比较 A100–A107、B §24/B150–153 与 B §26/B159–163；明确区分经验联想、纯粹先验再现、生产性/形象综合和范畴制约的领会综合。
+- 新增 01-sources/pilot-b-reproduction-b24-crosswalk.csv：6 项段落功能映射与竞争解释。
+- 更新 TODO、HANDOFF、PILOT-PLAN、来源登记、术语候选、竞争解释矩阵、Pilot B 备忘录、交叉表与 README。
+
+### 数据完整性问题及修复
+- a-b-difference-ledger.csv：删除重复的 D-012，新增 D-013。
+- pilot-b-argument-crosswalk.csv：修复 XW-07 的字段数不一致，新增 XW-08。
+- source-register.csv：将重复的 KCPR-012–016 重新编号为 KCPR-027–031，并新增 KCPR-032–036。
+- 复检结果：5 份 CSV 的每条记录字段数均与表头一致，没有重复 ID 或未闭合引号；argument-sample.json 可成功解析。此为文件结构检查，不等于学术内容独立审查。
+
+### Git / PR 状态
+- PR #40 仍为 Open + Draft，未合并；当前变更文件 28 个，head SHA：1b4411fea729ff3409f0ba192cf8fca29d917ad0。
+- compare main...research/kant-critique-a-b-plan 返回 ahead 110 / behind 0，merge base 与 PR base SHA 均为 52f398b2c077d2f2b2c9ebac5d53c6d066fc89fc。
+- 但 PR 元数据当前返回 mergeable=false。这与分支比较结果存在异常/不一致；在查明之前保持 Draft，不合并，也不声称 PR 已通过合并检查。
+- 当前没有返回 workflow runs 或 status checks，因此不能声称 CI 通过。
+
+### 未完成
+原版扫描逐页目验、完整逐句 A/B 校勘、译文样稿审查、真实论证图渲染与独立内容审查仍未完成。
