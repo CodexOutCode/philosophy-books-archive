@@ -107,3 +107,28 @@
 
 ### 未完成
 原版扫描逐页目验、完整逐句 A/B 校勘、译文样稿审查、真实论证图渲染与独立内容审查仍未完成。
+
+## 2026-10-26｜D6：A 版认取综合与 B §§16–20（初稿，未验收）
+
+### 本轮新增交付
+- `02-research/pilot-b-recognition-vs-b16-b20.md`：A103–A107 与 B §§16–20 的论证依赖审计。
+- `01-sources/pilot-b-recognition-b16-b20-crosswalk.csv`：5 条结构化功能映射，允许与 A110–A115 重叠，不强配排他的一对一对应。
+- 更新来源 CSV、来源说明、文本访问状态、README、唯一 TODO 与 HANDOFF。
+
+### 证据检查
+- A100–A107：本轮实际打开并目视检查 Wikisource 链接的 1781 A 版印刷页扫描图像；页面转录标记已两次依据来源校对。该检查支持本批页码、标题、段落边界与主要措辞核对，但不等于完整外交式校勘，也不等于 BBAW 馆藏文件的完整检查。
+- B 版：已核读 Bonner Kant-Korpus 的 AA III pp.108–115，覆盖 §§16–20 与 §21 注。BBAW 1787 原版扫描阅读器仍返回 JavaScript 提示，本轮未目视核验 B 版原版页图。
+- 文本分析结论：A 的认取综合将连续再现、规则、对象 = X 与先验统觉连成连续论证；B 把相关功能分配到统觉、对象性、客观/主观统一、判断和范畴等节点。B §21 注提醒 §§16–20 只构成演绎开端，§26 还需完成对我们感性直观的适用说明。
+- 这些是有界文本研究与论证重构，不是完整 A/B 逐字校勘；独立内容审查尚未执行。
+
+### PR / 文件结构复核
+- 本轮开始前的最新回读：PR #40 Open + Draft，30 个变更文件均在独立项目目录，base/main 的 merge base 与 PR base SHA 相同，compare 为 ahead 121 / behind 0。
+- GitHub REST 返回 `mergeable_state=unknown`、`mergeable=null`；早先 connector 曾返回 `mergeable=false`。此状态不一致尚未解释，因此不合并、不声称合并检查通过。
+- 当时 status API 为 pending、status count=0；workflow runs 为空。没有已发现的失败 workflow，但也没有 CI 通过证据。
+- 5 份既有 CSV 均通过结构检查（列数一致、无重复 ID、无未闭合引号）；既有 JSON 图谱样例可解析。D6 新增 CSV 须纳入下一轮完整复检。
+
+### 未完成 / 下一步
+1. 对 A103–A107 与 B §§16–20 的映射做独立审查，并与 A110–A115 / B §§17–21 连读，避免重复或遗漏功能。
+2. 继续核验 B §21 的限制与 §26 的完成任务，检查 §17 对象性推理是否有充分桥接前提。
+3. B 版原版页图核验、完整 A/B 异文校勘、译文样稿和独立审查仍未完成。
+4. 更新 PR 描述后再次回读实时 head SHA、文件数、mergeable 状态、workflow runs 与 status checks；PR 保持 Draft。
