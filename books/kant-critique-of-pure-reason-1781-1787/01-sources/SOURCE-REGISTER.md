@@ -53,3 +53,41 @@ B：版本基础清楚的学术校本，且实际校核范围已登记。
 C：元数据、目录、搜索摘要、二手转述或尚未打开的入口。
 
 当前来源多为 C 级入口/元数据，关键试验文本尚未达到 A 级核验门槛。
+
+
+## S09｜Wikisource：A 版逐页转录与扫描入口
+
+URL：https://de.wikisource.org/wiki/Critik_der_reinen_Vernunft_(1781)
+
+页面标记 A 版文本已完成并两次根据来源校对，逐页链接可用于回查原页。已用其定位 A84 起的先验演绎开场及三种综合分节。当前为转录层初核，尚未亲自目验所有对应扫描图；重要异文仍须图像复核。
+
+## S10｜Bonner Kant-Korpus：B 版《学院版》卷 III
+
+URL：https://www.korpora.org/Kant/aa03/
+
+卷目明确标记为《纯粹理性批判》第二版（1787）的《学院版》卷 III 文本。已初步读取 AA III pp.107–109：§15 结合/综合，§16 统觉的原初综合统一。该页码是 AA 卷页，不是 B 版印刷页码；引用时应同时保留 B 页锚与 AA 3:页码。学术转录不是原版 1787 扫描。
+
+## S11｜Project Gutenberg：1787 版便捷搜索文本
+
+URL：https://www.gutenberg.org/ebooks/6343
+
+页面标明第二版（1787），并说明文本来自 Projekt Gutenberg DE 的 HTML 文件；书目栏标 Felix Meiner Verlag 1990。可作全文检索与交叉检查，不默认其为 1787 原版的外交式转录。
+
+## S12｜MDZ/BSB：Kehrbach 历史异文版
+
+URL：https://www.digitale-sammlungen.de/de/details/bsb11173057
+
+Karl Kehrbach 编，Reclam，约 1878 年，题名说明以 1781 版为正文并附 1787 版全部差异。可研究历史编辑者如何呈现 A/B 变体；由于编辑方案较早且具有自身决策，不作为原版校勘裁判。
+
+## S13｜Kant-Edition 新数字版的当前范围
+
+URL：https://kant-digital.bbaw.de/start.html
+
+页面说明当前已开放的是学院版第一卷的全部文本；《纯粹理性批判》在学院版卷 III（B）与卷 IV（A），故该新 TEI 数字版目前不能当作本书完整 A/B 全文来源。官方页面给出的相关文本/材料上线目标为 2027 年底；未来需重新检查发布状态。
+
+## 先验演绎试验的已读范围
+
+- A 版 A84 起：法律语境的 quid iuris / quid facti 区分与正当性任务；三种综合的分节结构。
+- B 版 AA III pp.107–109：§15–16 的结合/综合与统觉统一开篇。
+- 以上是有限转录阅读，不是原版扫描逐页校勘，不代表整个先验演绎段落已读完。
+- 详细入口与限制见 [原文访问路径与来源状态](text-access-status.md) 和 [A/B 差异账本](a-b-difference-ledger.csv)。
