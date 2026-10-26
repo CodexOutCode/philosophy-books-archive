@@ -121,3 +121,30 @@ SEP 对先验观念论的综述指出：学界普遍认为 B 版修订至少部�
 - SEP, “Changes in the B Edition” 及其先验感性论、谬误推理、反驳唯心论和现象/本体小节： https://plato.stanford.edu/entries/kant-transcendental-idealism/
 - Paul Guyer, “The Deduction of the Categories: The Metaphysical and Transcendental Deductions,” Cambridge Companion： https://www.cambridge.org/core/books/abs/cambridge-companion-to-kants-critique-of-pure-reason/deduction-of-the-categories-the-metaphysical-and-transcendental-deductions/259238582B5D20CACC5D72AA6E306ADD
 - BBAW Kant-Edition 的 A/B 并置说明与原版扫描： https://kant.bbaw.de/de/abt-i/die-drei-kritiken
+
+
+## 9. 已从 BBAW 官方项目页确认的版本元数据
+
+BBAW Kant-Edition 的官方项目页明确给出以下书目描述：
+
+- **A 版（1781）**：Riga, J. F. Hartknoch；题名页、2 张奉献页、8 张序言页、856 页；8 开本。该数字图像依据柏林自由大学图书馆藏本，馆藏号 2 G 18。
+- **B 版（1787）**：Riga, J. F. Hartknoch；XLIV（罗马数字前置页）+ 884 页；8 开本。数字图像依据柏林自由大学图书馆藏本，馆藏号 G 18 <2>。
+- **数字校勘界面**：官方说明将康德大幅修订的文本部分首次完整地安排在对页上，便于直接观察两个出版状态。
+
+官方入口与具体扫描入口：
+- 项目说明：https://kant.bbaw.de/de/abt-i/die-drei-kritiken
+- A 版数字图像阅读器：https://digilib.bbaw.de/digilib/jquery/digicat.html?fn=/silo10/KANT/CrVA_1781/
+- B 版数字图像阅读器：https://digilib.bbaw.de/digilib/jquery/digicat.html?fn=/silo10/KANT/CrvB_1787/
+
+**访问状态必须如实记录：** 官方项目页与书目元数据可读取；数字图像阅读器由 JavaScript 驱动，本轮的文本读取接口只返回“请启用 JavaScript”的提示，因此目前没有完成题名页和正文页面的视觉核验。这不是证据表明扫描不可访问；后续应通过支持交互式页面的浏览器打开，或寻找同一馆藏的替代图像入口。
+
+## 10. 版本呈现方式的编辑史比较
+
+Cambridge Edition 的编辑说明提供了一个值得借鉴、但不应机械照搬的折中方案：
+
+- 对序言、导论、先验感性论、先验演绎、现象/本体章节、谬误推理等大幅重写部分，分别呈现 A 与 B 两种文本。
+- 对保持不变或大体不变的段落，尽可能同时提供 A/B 页码定位。
+- 对只有较小变动的部分，以 B 版作为连续主文，并在校记中记录 A 版差异。
+- 这样既不把 A/B 当作互不相关的两本书，也不让单一 B 版主文掩盖 A 版整体的阅读面貌。
+
+对本项目的建议：底层档案始终保留完整 A 文本与完整 B 文本；研究展示层对大幅重写区采用双栏/双节完整对照，对轻微变体用校记；最终面向读者的中文呈现方式仍由试验批次决定。无论界面如何设计，底层不得删除任何一版的独有正文。
