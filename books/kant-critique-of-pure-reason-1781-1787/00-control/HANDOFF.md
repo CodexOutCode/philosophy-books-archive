@@ -44,3 +44,15 @@
 3. 读 \`01-sources/a-b-difference-ledger.csv\`，只选一个差异区域继续。
 4. 更新文件与来源登记；在 PR #40 中保持 Draft，直到有真实原文核验和独立审查。
 5. 每次只认定一个有界批次完成；不得因为上下文变化而重做或忘掉之前的决定。
+
+## 接续时优先阅读的既有控制文件
+
+除本 HANDOFF 外，必须同时检查：
+- [CHARTER.md](CHARTER.md)：范围与证据纪律；
+- [PILOT-PLAN.md](PILOT-PLAN.md)：首批范围与交付；
+- [ACCEPTANCE-LOG.md](ACCEPTANCE-LOG.md)：已做事项与未验收边界；
+- [EDITION-POLICY.md](../01-sources/EDITION-POLICY.md)：尚未冻结的呈现建议；
+- [AB-VARIANT-MAP.md](../01-sources/AB-VARIANT-MAP.md) 与 [a-b-difference-ledger.csv](../01-sources/a-b-difference-ledger.csv)：宏观区域与具体差异状态；
+- [SOURCE-REGISTER.md](../01-sources/SOURCE-REGISTER.md) 与 [text-access-status.md](../01-sources/text-access-status.md)：可访问文本和证据限制。
+
+不要把补充研究 memo 当作新的总控文件，也不要把转录层初核误报为原版扫描校勘。
