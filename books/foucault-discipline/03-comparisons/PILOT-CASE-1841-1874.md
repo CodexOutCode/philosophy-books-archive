@@ -44,13 +44,30 @@
 - [ENAP 调查门户与卷目](https://www.enap.justice.fr/histoire/enquete-parlementaire-sur-le-systeme-penitentiaire-1872)
 
 本轮直接核读的选定部分包括：
-1. **政策转向：** 已直接核读 [1853 年 8 月 17 日 Persigny 通告](https://criminocorpus.org/en/landmarks/textes-juridiques-lois-decre/textes-relatifs-aux/p/de-la-monarchie-de-juillet-a-1/circulaire-du-17-aout-1853/)。原文回指 5 月 4 日通告，列出 396 所部门监狱的分类分隔情况，并明确从一般细胞式监禁转向按类别分区、保留特殊隔离室。第六卷引言提到的 4 月 19 日仍待核验；不能把时间线简化为 4 月与 8 月的二选一。
+1. **政策时间线：** 已直接核读 [1853 年 8 月 17 日 Persigny 通告](https://criminocorpus.org/en/legislation/textes-juridiques-lois-decre/textes-relatifs-aux/p/de-la-monarchie-de-juillet-a-1/circulaire-du-17-aout-1853/)。它回指 5 月 4 日通告，并将 1836、1841、1849 年的既有细胞式政策列为背景。此前工作稿记录的“1853 年 4 月 19 日通告”尚未找到独立原文，暂作为待核转录线索。Christian Carlier 的开放研究与官方《Code des prisons》汇编 OCR 还指向 1854 年 5 月 13 日、8 月 10 日两份后续指示；当前尚未直接核读两份原件。
 2. **执行落差：** d’Haussonville 第六卷印刷页 77–78（PDF 页 74–76）称，部分原本为单人监禁设计的牢房后来被用作共同工场或多人寝室；持续实行隔离的地点只剩若干机构/类别。该结论仍需回到具体地方报告核验。
 3. **行政分割：** 第六卷印刷页 40–41 讨论内政、海军、战争及阿尔及利亚的不同管理路径，并指出阿尔及利亚民事监狱不在内政部一般督察体系之内。这说明“统一规训系统”不能被当作未经检验的前提。
 4. **短期拘留的另一个层次：** 第六卷印刷页 55–57 报告 1869 年有 2,281 处临时拘留场所/安全室，相关拘留日数 200,554 天、看守 627 人；报告批评部分大城市设施拥挤、不同法律身份者混合。该类设施不应与服刑监狱混算。
 5. **改革倡导者的证据边界：** Bérenger 第七卷印刷页 55–56 用死亡率比较支持单人监禁，同时承认早期比较材料不完整、时间跨度有限。它是支持改革的论证，不是独立医学裁决。
 
 另一个可用的地方案例入口是第戎：Bernard Sonnet 的开放论文提供 1841 年设计、1853 年制度变化与 1855–56 年施工调整的时间链，并列出待查的 Côte-d’Or 档案编号；这只是二手研究线索，尚未直接调阅档案。详细证据、来源偏向与推论限制见 [案例证据账](CASE-EVIDENCE-1841-1874.md) 和 [一手史料线索](../01-sources/PRIMARY-SOURCE-LEADS.md)。
+
+## 4A. 地方政策与工程的对照候选
+
+### Nord 省：Avesnes、Cambrai、Valenciennes
+
+[Christian Carlier 的《洛斯监狱》](https://criminocorpus.org/en/expositions/anciennes/prisons/histoire-des-prisons-de-lille/articles/maison-darret/) 提供了以下档案检索路径：1853 年 8 月 31 日省议会反应（ADN 1 N 95）；1854 年 Avesnes 重建预算与否决（ADN 1 N 96）；1855–56 年财政/项目修改（ADN 1 N 97、1 N 100）；Valenciennes 的改善争议（ADN 4 N 299）；Avesnes 建成线索（ADN 4 N 310）。以上目前均为**二手文章所引档案号，尚未直接调阅档案**。
+
+### 第戎：仍在建/调整中的细胞式项目
+
+Bernard Sonnet 的 [第戎监狱史论文](https://bm.dijon.fr/documents/MEMOIRES%20CACO/1832-2001/2000-2001-039-13-231-251-1964185.pdf) 提供 A.D.C.O. 4N4/128、8M 的档案线索，记录 1841 年设计、1852 年施工合同与 1855–56 年工程调整。其原始档案也尚未直接调阅。
+
+### 比较设计与限制
+
+- **核心比较：** Avesnes 作为旧监狱重建/改建项目，如何在分类分隔、人员、预算与施工之间协商；第戎作为遵循细胞式方案、在 1853 年政策变化前后持续施工的项目，如何调整原有设计。
+- **不对称性：** 两个案例并非完全同类。比较的对象是政策转向下的地方决策链，而不是直接把两座监狱的结果当作同一指标排名。
+- **最低证据门：** 逐一回读 Carlier/Sonnet 的具体段落；取得至少一份地方会议记录与一份工程/预算记录的档案影像或正式转录；记录档案访问日期、页码/叶码、文件类型和可推论范围。
+- **停止条件：** 若档案目录不可在线读取，就明确记录访问限制，改用其他合法可访问的地方议会出版物或官方汇编；不得把二手论文写成一手档案已核验。
 
 ## 5. 证据矩阵
 
