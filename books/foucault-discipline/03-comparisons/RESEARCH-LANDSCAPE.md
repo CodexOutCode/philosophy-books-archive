@@ -112,12 +112,14 @@ Jeremy Dennis（2025 年在线发表，后列入相关卷期）的论文摘要�
 
 更详细的证据、页码、偏向和限制见 [案例证据账](CASE-EVIDENCE-1841-1874.md) 与 [一手史料线索](../01-sources/PRIMARY-SOURCE-LEADS.md)。
 
-### I. 1853 年政策原件与第戎地方案例让试做更具体
+### I. 1853–1854 年政策链与两个地方案例
 
-- **中央政策原件：** [1853 年 8 月 17 日 Persigny 通告全文](https://criminocorpus.org/en/landmarks/textes-juridiques-lois-decre/textes-relatifs-aux/p/de-la-monarchie-de-juillet-a-1/circulaire-du-17-aout-1853/) 直接提及 5 月 4 日通告，并报告 396 所部门监狱的分类分隔状况：除细胞式监狱外，只有 60 所达到分隔要求、166 所分隔不完整、其余没有分隔。它将高成本、地方财政能力、法律合规、道德/纪律与宗教设施放进同一政策文本。
-- **地方案例候选：** Bernard Sonnet 的 [第戎监狱史开放论文](https://bm.dijon.fr/documents/MEMOIRES%20CACO/1832-2001/2000-2001-039-13-231-251-1964185.pdf) 记录 1841 年设计、1852 年施工合同、1855–56 年工程变化，并指向 A.D.C.O. 4N4/128 与 8M 档案。论文已直接读取，但其引用的地方档案尚未直接调阅。
-- **时间线修正：** 第六卷引言中的 4 月 19 日与官方 8 月 17 日通告并非已证明的日期冲突，因为 8 月 17 日通告明确回指 5 月 4 日。4 月 19 日所指仍未核实，应保留为待查问题。
-- **下一步：** 先核查 4 月 19 日文件的来源，再查第戎地方档案，并寻找一个在规模/制度类型上可比较的第二案例；不得把二手地方史文章或中央通告当作地方执行已被独立证实。
+- **中央政策原件：** [1853 年 8 月 17 日 Persigny 通告全文](https://criminocorpus.org/fr/legislation/textes-juridiques-lois-decre/textes-relatifs-aux/p/de-la-monarchie-de-juillet-a-1/circulaire-du-17-aout-1853/) 回指 5 月 4 日通告，并将 1836、1841、1849 年的细胞式政策列为背景。它报告 396 所机构的分类分隔状况，并将成本、地方财政、法律合规、道德/纪律与宗教设施放在同一政策文本中。
+- **政策澄清：** Christian Carlier 的开放研究与 [*Code des prisons*, 1862–1869 汇编](https://criminocorpus.org/media/filer_public/8e/5d/8e5d72c9-1235-44df-95e7-c26d7654d08a/04_cp_1862-1869.pdf) 指向 1854 年 5 月 13 日与 8 月 10 日后续指示：既有/在建细胞式监狱并非一律停工，必要时增设共同房间。两份 1854 年原件尚未直接核读。
+- **Nord 地方案例：** [《洛斯监狱》](https://criminocorpus.org/en/expositions/anciennes/prisons/histoire-des-prisons-de-lille/articles/maison-darret/) 提供 ADN 1 N 95、1 N 96、1 N 97、1 N 100、4 N 299、4 N 310 等可查档案号，追踪 1853 年省议会反应、Avesnes 预算争议及后续工程；地方档案仍未直接调阅。
+- **第戎地方案例：** [Sonnet 的第戎监狱史](https://bm.dijon.fr/documents/MEMOIRES%20CACO/1832-2001/2000-2001-039-13-231-251-1964185.pdf) 提供 1841 年设计、1852 年施工合同与 1855–56 年调整的链条，并指向 A.D.C.O. 4N4/128、8M。它可与 Avesnes 做“在建细胞式项目 vs 旧监狱改建”的过程比较，但两者并非完全对称。
+- **日期纪律：** 此前工作稿中的“1853 年 4 月 19 日通告”未找到独立原文；暂不作为已确认节点。需要回查第六卷原页影像，避免把 OCR/转录问题变成研究事实。
+- **下一步：** 优先核查 ADN 1 N 95 与 1 N 96 的档案目录/影像，再追 A.D.C.O. 4N4/128、8M；同时取得 1854 年后续通告的可靠文本。所有地方结论在原始档案核读前均标为二手线索。
 
 ## 四、首轮阅读优先级
 

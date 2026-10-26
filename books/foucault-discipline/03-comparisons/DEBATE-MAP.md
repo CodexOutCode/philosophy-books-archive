@@ -34,13 +34,15 @@
 
 本轮直接读取的 1841 年通告、d’Haussonville 第六卷和 Bérenger 第七卷则提供了更具体的核验点：1853 年政策转向、地方保留例外、牢房用途改变、行政分割、财政成本与执行差距。详见 [案例证据账](CASE-EVIDENCE-1841-1874.md)。
 
-### D-02 / D-05：1853 年政策转向已有可直接核读的中央通告
+### D-02 / D-05：1853 年转向与 1854 年澄清必须一起审查
 
-[Persigny 1853 年 8 月 17 日通告](https://criminocorpus.org/en/landmarks/textes-juridiques-lois-decre/textes-relatifs-aux/p/de-la-monarchie-de-juillet-a-1/circulaire-du-17-aout-1853/) 明确称，它依据对 5 月 4 日通告的答复作出；报告 396 所部门监狱中分类分隔的实施状况，并称政府将一般制度从细胞式监禁转向按类别分区，同时允许特殊隔离室。原文把成本、地方财政能力、法定分隔未落实、道德/纪律和礼拜堂安排并列。
+[Persigny 1853 年 8 月 17 日通告](https://criminocorpus.org/fr/legislation/textes-juridiques-lois-decre/textes-relatifs-aux/p/de-la-monarchie-de-juillet-a-1/circulaire-du-17-aout-1853/) 回指 5 月 4 日通告，并将 1836、1841、1849 年的细胞式政策列为背景。它报告 396 所机构的分类分隔状况，并将成本、地方财政能力、法律合规、道德/纪律与礼拜堂安排并列。
 
-这强化了“方案—政策—实践”必须分层的判断，也修正了此前过于简单的“4 月 19 日与 8 月 17 日日期冲突”说法。4 月 19 日的具体文件仍未核实；不能据此断言它与 5 月 4 日通告相同或不同。
+Carlier 的开放研究与 [*Code des prisons*, 1862–1869 汇编](https://criminocorpus.org/media/filer_public/8e/5d/8e5d72c9-1235-44df-95e7-c26d7654d08a/04_cp_1862-1869.pdf) 指向 1854 年 5 月 13 日、8 月 10 日的后续指示，说明 1853 年转向不应写成“所有细胞式监狱立即停建/被禁止”：已建或在建项目可能继续，增设共同房间也成为应对容量问题的措施。两份 1854 年原件尚未独立核读。
 
-第戎案例为该问题提供了地方追踪路径：Bernard Sonnet 的开放研究指出第戎监狱设计遵循 1841 年通告，后来工程调整与 1853 年制度有关，但被引地方档案尚未直接调阅。见 [案例证据账](CASE-EVIDENCE-1841-1874.md)。
+此前工作稿提到的“1853 年 4 月 19 日通告”尚未找到独立原文，不再与已确认的 5 月 4 日、8 月 17 日节点并列为确定事实。需回查 d’Haussonville 第六卷的原页影像，排除 OCR/转录误差。
+
+Nord 省案例提供了政策落实的可追踪路径：Carlier 的[地方监狱史](https://criminocorpus.org/en/expositions/anciennes/prisons/histoire-des-prisons-de-lille/articles/maison-darret/) 指向 ADN 1 N 95（1853 年 8 月 31 日省议会反应）、1 N 96（1854 年 Avesnes 方案）、1 N 97/1 N 100（后续财政和工程变化）。第戎案例提供另一条在建细胞式项目的调整路径。两组地方档案尚未直接调阅，现阶段是二手来源引导的检索计划。详见 [案例证据账](CASE-EVIDENCE-1841-1874.md)。
 
 ### D-08 / D-09：行动者、行政分割与经济条件
 
