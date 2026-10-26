@@ -26,4 +26,4 @@ id、from、to、relation、status、version_scope、anchor、warrant、alternat
 - 当前包含 13 个节点、10 条边，覆盖 A116–A130、B §§21–27，以及 §26 形式直观脚注的解释争议。
 - 顶层状态标记为 PARTIAL_ARGUMENT_MAP_TEXT_CHECKED_NOT_INDEPENDENTLY_AUDITED_OR_RENDERED；它是有界研究图，不是已通过独立审计的完整论证图。
 - 原文文本状态、研究者重构与竞争解释必须分开；B 节点当前根据学院版转录核读，不代表 BBAW 原版页图已核验。
-- JSON 结构复检已通过：节点与边 ID 无重复，所有边的端点存在。真实渲染与视觉审查仍未完成。
+- JSON 结构复检已通过：节点与边 ID 无重复，所有边的端点存在。详细的 11 行推论审计另见 01-sources/pilot-b-section26-premise-bridge-audit.csv。真实渲染与视觉审查仍未完成。
