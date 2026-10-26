@@ -15,6 +15,7 @@
 | LIT-09 | David Garland (1986), “Foucault’s Discipline and Punish: An Exposition and Critique.” [Wiley](https://onlinelibrary.wiley.com/doi/10.1111/j.1747-4469.1986.tb00270.x) | 对全书理论结构的系统阐释与批评 | 本轮确认书目与页面信息；未完成全文阅读 | 优先寻找机构访问或作者可分享版本；不从标题推断全文结论 |
 | LIT-10 | Jeremy Dennis (2025 年在线发表), “Policing Black Data: The Semiology of Carcerality and Slavery in Michel Foucault’s Discipline and Punish.” [SAGE 期刊页](https://journals.sagepub.com/doi/10.1177/21533687251377229) | 检查奴隶制、种族化监禁与 Walnut Street Prison 的历史语境 | 本轮仅读取摘要和书目信息；全文访问状态待核 | 先定位《规训与惩罚》相关段落，再检验批评者所说的遗漏及其后果 |
 | LIT-11 | “Prisons on the Edge: Perspectives on the Late Medieval and Early Modern History of Confinement in the Francosphere.” [Oxford Academic](https://academic.oup.com/ehr/article/139/598-599/868/7721071) | 较新的监禁史研究，回看福柯模式、刑罚并存与 Spierenburg 的替代时间线 | 本轮核对了相关页面可见段落；全文访问状态待核 | 抽取其引用的具体历史研究，判断哪些能直接检验福柯的分期 |
+| LIT-12 | Jacques Léonard (1977), “L’historien et le philosophe : À propos de *Surveiller et punir. Naissance de la prison*.” [Persée 开放页面](https://www.persee.fr/doc/ahrf_0003-4436_1977_num_228_1_4050) | 直接核读法国历史学界对福柯的原始评论；避免仅依赖后来的综述概括争论 | 开放页面；本轮直接核读印刷页 163–164 的可见文本，尚未完成 163–181 页全文阅读。开头承认福柯的研究贡献，也说明作者无法裁决全书全部主张 | 继续逐页读取文章可访问文本，记录其具体批评、肯定与证据范围；再与福柯《尘埃与云》及 1978 年圆桌讨论对读 |
 
 ## 引用与状态规则
 
