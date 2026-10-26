@@ -55,3 +55,22 @@
 - [Stanford Encyclopedia of Philosophy：Kant’s Transcendental Arguments](https://plato.stanford.edu/entries/kant-transcendental/)
 - [Cambridge Edition：Kant, Critique of Pure Reason，第二版（2025）](https://www.cambridge.org/core/books/kant-critique-of-pure-reason/A71F058D16B9EEFDA4DAF22897CD415A)
 - [Wikisource：1781 年德文 A 版转录](https://de.wikisource.org/wiki/Critik_der_reinen_Vernunft_(1781))
+
+## 工作台控制文件（PR #40 新增）
+
+- [研究章程](00-control/CHARTER.md)
+- [唯一状态表](00-control/TODO.md)
+- [交接说明](00-control/HANDOFF.md)
+- [首轮试验计划](00-control/PILOT-PLAN.md)
+- [阶段验收日志](00-control/ACCEPTANCE-LOG.md)
+- [来源登记与实际阅读范围](01-sources/SOURCE-REGISTER.md)
+- [底本与引用政策（建议稿，未冻结）](01-sources/EDITION-POLICY.md)
+- [A/B 差异地图](01-sources/AB-VARIANT-MAP.md)
+- [全书结构与定位](01-sources/STRUCTURE.md)
+- [术语候选表](02-annotations/TERMS.md)
+- [论证架构草图](02-annotations/ARGUMENT-ARCHITECTURE.md)
+- [竞争解释矩阵](03-comparisons/RESEARCH-MATRIX.md)
+- [图谱规范与样例](04-visuals/GRAPH-SCHEMA.md)
+- [独立审计与验收标准](05-audit/ACCEPTANCE-CRITERIA.md)
+
+**当前边界状态：** 研究范围与工作流已有可执行草案；底本政策与 Pilot B 的精确 A/B 锚仍未冻结，因为关键原版页尚未逐页目视核验。现有 A/B 差异账本和先验演绎备忘录中的二手来源定位不能冒充原典校勘。
