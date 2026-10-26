@@ -124,7 +124,7 @@
 - 最新一次回读时，30 个变更文件均位于 `books/kant-critique-of-pure-reason-1781-1787/` 独立目录。D6 新增研究文档和 CSV，并更新来源登记、访问状态、README、TODO 与验收日志；每次提交后都应重新读取实时 PR 文件数和 head SHA。
 - GitHub REST 此次返回 `mergeable_state=unknown`、`mergeable=null`；比较 `main...research/kant-critique-a-b-plan` 为 ahead 121 / behind 0，merge base 与 PR base 相同。早先的 connector 响应曾给出 `mergeable=false`，但与 REST 的 unknown 状态不一致，故不将其解释为已确认冲突，也不冒险合并。
 - 当前没有 workflow runs 或 status checks，status API 返回 pending 且 count=0。这不代表 CI 通过，也不是已发现的失败工作流；应保持 Draft，直到远端状态可确认。
-- 所有 CSV 结构复检通过（5 份 CSV 字段数一致、无重复 ID/未闭合引号）；图谱样例 JSON 可解析。D6 新增 CSV 也须纳入下一轮复检。
+- 6 份 CSV（含 D6 新增交叉表）均已复检通过：字段数一致、无重复 ID、无未闭合引号；图谱样例 JSON 可解析。README、HANDOFF、TODO 的本地 Markdown 链接检查未发现失效目标。
 
 ### 下一步唯一主线
 连读 A103–A107 与 A110–A115，再对照 B §§17–21，检查对象性、判断与范畴桥梁是否需要额外前提；之后再回到 B §26 的完成条件。独立审查与 B 版原版页图核验仍未完成，不能冻结底本政策或宣布 Pilot B 验收通过。
