@@ -36,3 +36,16 @@
 - Dieter Henrich, “The Proof-Structure of Kant’s Transcendental Deduction”（1969；书目信息和页码待核）。
 
 列入候选清单只代表研究入口，不代表已读全文或接受其观点。
+
+## Pilot B 新增解释分叉（2026-10-26）
+
+| 争议 | 解释 A | 解释 B | 原文锚点 | 当前项目纪律 |
+|---|---|---|---|---|
+| §17 的对象性论证 | 统觉统一与对象表象互为条件；统觉统一不仅必要，也足以构成对象性（常以 Allison 的 reciprocity thesis 表述） | 统觉统一只建立对象表象的必要条件；从“结合需要统一”推到“统一构成对象关系”可能不充分（Ameriks 等路线） | B137；AA III 111 起；SEP “Kant’s Transcendental Arguments” §§1.2 | 两种解释都保留；检查 §17 的前提与结论是否真正支持充分性，不以概述代替证明 |
+| B 版第一步/第二步与 A 主观/客观演绎的关系 | 将 B §§15–20 与 §§21–27 分别对应为不同证明任务 | 不直接等同 A 序言的 subjective/objective 两面；B §21/§26 说的是证明步骤和范畴适用范围，解释者对其关系有分歧 | B144–145；AA III §21/§26 对应段落；SEP §1.5 | “两步”可作为 B 文本导航，不可未经论证直接命名为主观/客观演绎 |
+| 三种综合在 B 版中的地位 | A 的三种综合不再作为同样的独立章节框架，相关功能被重新组织 | 领会综合、想象力、统觉/认取相关功能在 B 版不同位置继续发挥作用，尤其 §§24、26 | A98–110；B §§15–16、24、26；IEP “Kant: Philosophy of Mind” | 不用术语是否出现来判定理论是否保留；按推理功能逐项映射 |
+
+参考入口：
+- SEP（页面标示 2026-10-24 修订）：https://plato.stanford.edu/entries/kant-transcendental/
+- IEP，Kant: Philosophy of Mind：https://iep.utm.edu/kantmind/
+- [Pilot B 论证结构交叉表](../02-research/pilot-b-argument-crosswalk.md)
