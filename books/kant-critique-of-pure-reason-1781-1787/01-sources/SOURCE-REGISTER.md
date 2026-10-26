@@ -204,3 +204,19 @@ URL：https://doi.org/10.1111/ejop.70016
 - KCPR-043：SEP《Kantian Conceptualism/Nonconceptualism》存档版 §5.5，整理智性主义/范畴概念论与非概念论等解释路线。
 
 两项均为二手研究导航，不是原文证据，也不代表学界已达成共识。下一步须核读 Dufour（2003）、McLear（2015）等代表性原始论文，再决定如何在项目中描述争论。
+
+## KCPR-044｜Dufour（2003）：Cohen 与 Heidegger 对 §26 注的解释
+
+书目：Éric Dufour, “Remarques sur la note du paragraphe 26 de l’Analytique transcendantale. Les interprétations de Cohen et de Heidegger”, Kant-Studien 94 (2003), 69–79。
+
+本轮读到 Scribd 用户上传镜像中的全文。文章将该注释定位为感性之被动给予与知性之主动综合之间的核心问题，并比较 Cohen 与 Heidegger 的解释。文末倾向于在这一特定争论中支持 Cohen 的解释；不能将这一结论扩大成对所有范畴概念论主张的背书。
+
+限制：当前可见全文是镜像，不是出版方托管页面；最终引用前仍须核对正式出版版本。
+
+## KCPR-045｜McLear（2015）：两种统一
+
+书目：Colin McLear, “Two Kinds of Unity in the Critique of Pure Reason”, Journal of the History of Philosophy 53(1) (2015), 79–110, DOI 10.1353/hph.2015.0011。
+
+本轮只核对了论文书目信息与摘要。摘要区分智性主义与感性论，并提出两种统一的分析路线：直观作为客观表象可以独立于综合，而构成科学知识基础的客观表象需要范畴综合。这是一个值得测试的中间方案，可能避免把“直观统一”与“范畴统一”合并成同一层次。
+
+限制：ResearchGate 页面未提供全文，本轮没有读到全文论证和脚注；在取得可合法访问的全文或作者稿前，不把摘要当成完整文献审读。
