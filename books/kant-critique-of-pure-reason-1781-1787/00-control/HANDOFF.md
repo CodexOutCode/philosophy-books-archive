@@ -56,3 +56,7 @@
 - [SOURCE-REGISTER.md](../01-sources/SOURCE-REGISTER.md) 与 [text-access-status.md](../01-sources/text-access-status.md)：可访问文本和证据限制。
 
 不要把补充研究 memo 当作新的总控文件，也不要把转录层初核误报为原版扫描校勘。
+
+## 重要校正（2026-10-26）
+
+先验演绎的法律类比不是 A 版独有。A 版 A84 起与 B 版 AA III p.99（§13）都使用 quid iuris / quid facti 区分；B 版 AA III p.104 是 §14 过渡，AA III pp.107–109 才进入 §15–16 的结合/综合与统觉统一。后续会话必须先核对共同开场与过渡，再比较 A 版三种综合与 B 版 §15–§27 的结构，不能把 B §15 当作整个演绎部分的开头。
