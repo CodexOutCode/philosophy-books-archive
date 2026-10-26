@@ -19,7 +19,7 @@
 | K13 | P1 | 完成 Pilot B 原典研究 | K01-K05 | pilot dossier、差异卡、自译、图谱 | A/B 原文可复核；完整论证与竞争解释分层；范围内所有交付经独立审查 | OPEN | 已有转录层结构交叉表和竞争解释分叉；A100–A107 页图已目视检查，B AA III 转录已核读；B 原版页图、完整 A/B 逐句校勘、译文样稿及独立审查仍未完成 | 连读 A103–A115 与 B §§16–21，再回到 §26 检验论证完成条件 |
 | K14 | P2 | 执行独立内容审计 | K13 | 独立审查记录 | 审查者未参与起草，实际阅读原文、译文、论证和来源 | OPEN | 尚未执行 | Pilot B 样稿完成后安排 |
 | K15 | P2 | 视觉审查 | K13 | 图谱渲染和视觉审查记录 | 真实渲染、实际查看；修订后重看受影响部分 | OPEN | 目前只有 JSON schema 示例，没有真实图谱渲染 | 仅在真实图谱完成后执行 |
-| K16 | P0 | Draft PR 更新与远端核验 | K01-K12 | PR #40、验收日志 | PR 文件清单、状态与未完成项一致；不自动合并 | IN_PROGRESS | 最新回读为 Open + Draft、30 个变更文件且全部位于独立项目目录；compare main...head ahead 124 / behind 0，merge base 与 PR base 相同；REST 返回 mergeable_state=unknown / mergeable=null，先前 connector 的 false 状态不一致；workflow runs 与 status checks 均为 0 | 保持 Draft；不把 unknown 解释为失败或通过；下一次提交后重读实时状态，待状态可确认且独立审查完成后再决定是否转 Ready |
+| K16 | P0 | Draft PR 更新与远端核验 | K01-K12 | PR #40、验收日志 | PR 文件清单、状态与未完成项一致；不自动合并 | IN_PROGRESS | 最近一次完整检查时 PR 为 Open + Draft、30 个变更文件且全部位于独立项目目录；compare main...head 为 ahead / behind 0，merge base 与 PR base 相同；REST 返回 mergeable_state=unknown / mergeable=null，先前 connector 的 false 状态不一致；workflow runs 与 status checks 均为 0。提交会改变 ahead 计数和 head SHA | 保持 Draft；不把 unknown 解释为失败或通过；下一次提交后重读实时状态，待状态可确认且独立审查完成后再决定是否转 Ready |
 | K17 | P2 | 比较最终中文呈现方案 | K13,K14 | 方案评估记录 | 以可读性、完整性、版本透明度、可核查性比较方案 | OPEN | 目前不选最终全书排版方式 | Pilot B 验收后再比较 |
 | K18 | P1 | 建立先验演绎 A/B 论证结构交叉表 | K13 | pilot-b-argument-crosswalk.md、pilot-b-argument-crosswalk.csv、pilot-b-opening-close-reading.md | 每个映射注明 A/B/AA 锚、功能、证据等级、解释争议和待核点；不强配段落 | IN_PROGRESS | 宏观、开场和再生综合交叉表已建立；A100–A107 页图已目视检查，B §§24、26 为学院版转录核读；完整逐句对照、B 原版页图和独立审查仍待完成 | D5 初稿已完成；下一步审计 A103–A107 与 B §§16–20 的重叠映射，并继续核对 A110–A115 与 B §§17–21，避免把功能映射误写成排他的一对一对应 |
 
