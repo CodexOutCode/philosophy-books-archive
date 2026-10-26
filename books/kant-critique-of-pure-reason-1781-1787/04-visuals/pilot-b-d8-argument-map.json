@@ -201,14 +201,16 @@
       "rationale": "§26 注称直观形式给出杂多而形式直观给出表象统一；该统一先于概念，却预设不属于感官的综合，形成智性主义与非概念论/感性论解释的争点。",
       "source_refs": [
         "KCPR-042",
-        "KCPR-043"
+        "KCPR-043",
+        "KCPR-044",
+        "KCPR-045"
       ],
       "revision_trigger": "比较智性主义、非概念论/感性论与多种统一解释，不把某一派写成共识"
     },
     {
       "id": "S-D8-01",
       "kind": "SOURCE",
-      "label": "SEP 对 B 演绎第二步与 §26 注的解释争议综述",
+      "label": "SEP、Dufour 与 McLear 对 §26 注释的解释资料（证据等级不同）",
       "version": "secondary",
       "anchors": [
         "SEP §1.5",
@@ -216,10 +218,12 @@
       ],
       "status": "verified-text",
       "evidence_type": "C",
-      "rationale": "二手来源用于定位竞争解释和批评，不替代康德原文。",
+      "rationale": "SEP 用于定位争论；Dufour 2003 的镜像全文已读但正式出版方版本待核；McLear 2015 仅核对摘要/元数据。二手来源用于解释分歧，不替代康德原文，也不代表共识。",
       "source_refs": [
         "KCPR-042",
-        "KCPR-043"
+        "KCPR-043",
+        "KCPR-044",
+        "KCPR-045"
       ],
       "revision_trigger": "后续阅读所引代表性论文原文并核对出版信息"
     }
