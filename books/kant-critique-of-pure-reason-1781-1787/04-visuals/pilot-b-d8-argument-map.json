@@ -58,11 +58,11 @@
       "label": "范畴是现象法则性与可能经验的先天条件",
       "version": "A",
       "anchors": [
-        "A126-A129"
+        "A126-A130"
       ],
       "status": "reconstruction",
       "evidence_type": "T",
-      "rationale": "A126-A128 讨论知性对自然的法则性、特殊经验法则仍需经验；A129 对演绎作总结。",
+      "rationale": "A126-A128 讨论范畴对现象法则性的先天作用及具体经验法则仍需经验；A129-A130 延续并总结演绎，A130 同页随后开始《原理分析论》。",
       "source_refs": [
         "KCPR-040"
       ],
@@ -71,7 +71,7 @@
     {
       "id": "A-D8-05",
       "kind": "TEXT_ANCHOR",
-      "label": "A130 开始先验分析论第二书《原理分析论》",
+      "label": "A130 在总结演绎后开始先验分析论第二书《原理分析论》",
       "version": "A",
       "anchors": [
         "A130"
@@ -260,7 +260,7 @@
       "relation": "SUPPORTS",
       "status": "reconstruction",
       "version_scope": "A",
-      "anchor": "A120-A129",
+      "anchor": "A120-A130",
       "warrant": "从经验综合的条件推进到范畴作为经验形式统一与自然法则性的条件。",
       "alternatives": [
         "需检验是否存在未明说的桥接前提"
