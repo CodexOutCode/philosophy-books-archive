@@ -29,3 +29,18 @@
 variant_id；A/B 原版锚；印刷页和扫描页；必要原文短引/文本指纹；差异类别；论证功能；对翻译/解释的潜在影响；证据等级与核验者；学术解释来源；开放问题与改判条件。
 
 文本事实与哲学意义必须分栏。二手概述不能证明某处发生了具体改写；“未发现差异”只适用于已经对照的范围。
+
+
+## V04 更新｜先验演绎的第一轮转录核对（2026-10-26）
+
+当前状态从“仅待核”细化为：**转录层初核；原版图像核验与完整段落交叉表仍待做。**
+
+- **A 版 A84 起**：先用 quid iuris / quid facti 区分提出先天概念使用的正当性问题；之后在经验可能性的先天根据部分，明确分列领会综合、想象中的再生综合、概念中的认取综合，并继续讨论知性与对象的关系。
+- **B 版 B116 起**：AA III pp.107–109 的转录中，§15 从结合的可能性与综合活动开篇，§16 转向统觉的原初综合统一与“我思”。
+- **解释边界**：这确认两版在论证组织上存在结构差异，但不能单凭结构差异断言理论完全改变或完全不变。
+
+定位来源：
+- A 版 A84 起：https://de.wikisource.org/wiki/Critik_der_reinen_Vernunft_(1781)/Erster_Abschnitt._Von_den_Principien_einer_Transscendent._Deduction_%C3%BCberhaupt
+- A 版三种综合的分节入口：https://de.wikisource.org/wiki/Wikisource%3AB%C3%BCcher/Critik_der_reinen_Vernunft_1781
+- B 版 AA III 107–109：https://www.korpora.org/Kant/aa03/107.html、https://www.korpora.org/Kant/aa03/108.html、https://www.korpora.org/Kant/aa03/109.html
+- 结构化记录：[A/B 差异账本](a-b-difference-ledger.csv)；[Pilot B 研究备忘录](../02-research/pilot-b-transcendental-deduction.md)。
