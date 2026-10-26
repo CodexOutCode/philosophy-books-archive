@@ -95,3 +95,13 @@
 - B 版 §17（AA III 111 起）：https://www.korpora.org/kant/aa03/111.html
 - Stanford Encyclopedia of Philosophy, “Kant’s Transcendental Arguments” (revised 24 Oct 2026): https://plato.stanford.edu/entries/kant-transcendental/
 - Internet Encyclopedia of Philosophy, “Kant: Philosophy of Mind”: https://iep.utm.edu/kantmind/
+
+
+## D3 refinement｜A/B opening and section-boundary migration
+
+The close reading in [pilot-b-opening-close-reading.md](pilot-b-opening-close-reading.md) refines the macro map:
+
+- The opening legal analogy at A84 and B §13 is highly parallel in the available transcriptions; visible differences are primarily old/new spelling and punctuation. This is not yet a complete collation of §13.
+- The transition beginning with the two possible relations between representation and object is highly parallel in A and B §14.
+- Thematically related material on Locke’s empirical derivation and the status of causal necessity is organized across section boundaries differently: A places relevant discussion before its transition heading, while B’s related critique continues after §14 has begun. Therefore the section map must permit cross-boundary correspondences rather than equating A section I with B §13 only.
+- The A/B difference is presently best described as a mixture of near-verbatim shared formulations and structural reorganization; exact variants and the effect of moving passages remain open.
