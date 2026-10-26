@@ -94,3 +94,30 @@ Cambridge Edition 的第二版（2025）介绍称，其编辑装置记录了 178
 - Cambridge Edition, Critique of Pure Reason, 2nd ed.： https://www.cambridge.org/core/books/kant-critique-of-pure-reason/A71F058D16B9EEFDA4DAF22897CD415A
 - Cambridge Companion to Kant’s Critique of Pure Reason： https://www.cambridge.org/core/books/cambridge-companion-to-kants-critique-of-pure-reason/B317B04E22B2BB20871F583CD7C24BA1/listing
 - German Wikisource, A edition (1781)： https://de.wikisource.org/wiki/Critik_der_reinen_Vernunft_(1781)
+
+## 8. 已从学术研究中定位的具体差异线索
+
+以下是进入原版逐页核验时的优先线索，不是对 A/B 全部异文的穷尽列表。
+
+| 位置 | 目前可定位的差异 | 理论相关性 | 原文核验任务 |
+|---|---|---|---|
+| B 版序言 | B 序言加入若干常被解释为反对“把现象当作幻觉”的论述 | 影响读者如何理解先验观念论与经验实在性 | 逐段记录 A 序言与 B 序言各自的论证任务，不把 B 序言视为对 A 序言的简单替换 |
+| 先验感性论末尾 | B 版新增约 B66–69 的数页说明，明确区分现象与单纯幻觉，并回应早期批评 | 直接关系到康德是否被误读为否认外部对象 | 对照 A 版该部分结尾与 B 版新增段落，记录新段落的前提、反驳对象和结论 |
+| 先验演绎 | B 版大幅重写；标准定位常写 A84–130 与 B116–169 | 影响范畴客观有效性、统觉统一、综合与对象经验之间的论证顺序 | 不能只做句子对齐；要先重建 A 版和 B 版各自的论证结构，再比较功能对应 |
+| 谬误推理 | B 版彻底重写该部分；B 版四个谬误推理均不能与 A 版第四谬误推理作精确一一对应 | A 版第四谬误推理是先验观念论与现象论解释争议的重要文本来源 | 逐项标记 A 版被删除、替换或移位的论证，保留 A 版独有材料 |
+| B 版“反驳唯心论” | B 版在“经验思维公设”部分新增独立的反驳唯心论论证；SEP 指出它与 A 版第四谬误推理有论证关联，但位置和论证形式不同 | 关系到外部对象、内感、自我意识及时间经验之间的依赖关系 | 单独翻译和分析 B 版论证，不将它简单当作 A 版第四谬误推理的改名版本 |
+| B 版“经验原则总注” | B 版在经验原则处增加总注，尤其 B291–294 常被用于讨论外部直观与自我认识的限制 | 影响我们如何解释内在意识是否足以支持自我认识，以及外部经验的地位 | 核对完整上下文，避免只截取几句来支持单一解释 |
+| 现象与本体区分 | B 版对“所有对象区分为现象与本体的根据”一节作了大幅修订 | 直接影响现象、物自身、本体及认识界限的概念关系 | 建立段落级交叉表，区分术语变化、论证增补与章节结构变化 |
+| 二律背反中的相关脚注 | SEP 指出 B 版在 A491/B519 附近补入对“先验观念论”名称的反思，提示或许称为“批判的观念论”更合适 | 说明 B 版并非只改写开头几章；后文也有与版本解释相关的细小修订 | 将该脚注作为反例，避免把“谬误推理之后毫无重要修改”写成绝对断言 |
+
+### 对“理论变化还是表达改进”的处理
+
+SEP 对先验观念论的综述指出：学界普遍认为 B 版修订至少部分回应了早期评论造成的误解；但有学者认为康德因此调整了理论，也有学者认为核心立场基本不变，变化主要在表达和论证呈现。这个争议必须作为开放问题保留。
+
+特别是先验演绎，Cambridge Companion 的相关章节记录了一个重要张力：康德在 B 版序言中声称没有改变全书命题及其证明根据，但先验演绎本身却被大幅重写。项目应把康德的自我说明、实际文本差异与后世解释分开保存，而不是以其中任何一项直接取消另外两项。
+
+### 本节依据
+
+- SEP, “Changes in the B Edition” 及其先验感性论、谬误推理、反驳唯心论和现象/本体小节： https://plato.stanford.edu/entries/kant-transcendental-idealism/
+- Paul Guyer, “The Deduction of the Categories: The Metaphysical and Transcendental Deductions,” Cambridge Companion： https://www.cambridge.org/core/books/abs/cambridge-companion-to-kants-critique-of-pure-reason/deduction-of-the-categories-the-metaphysical-and-transcendental-deductions/259238582B5D20CACC5D72AA6E306ADD
+- BBAW Kant-Edition 的 A/B 并置说明与原版扫描： https://kant.bbaw.de/de/abt-i/die-drei-kritiken
