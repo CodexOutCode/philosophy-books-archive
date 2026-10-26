@@ -100,3 +100,18 @@ URL：https://kant-digital.bbaw.de/start.html
 - B 版 AA III p.104，§14：https://www.korpora.org/Kant/aa03/104.html
 
 初步观察：A84 起与 B §13 都用 quid iuris / quid facti 法律类比；B §14 有过渡段。该开场的逐字差异仍待核验，当前不能标为 SAME，也不能标为 A-only。
+
+## S14｜Stanford Encyclopedia of Philosophy：B 版演绎的论证结构与解释争议
+
+URL：https://plato.stanford.edu/entries/kant-transcendental/
+
+本轮使用的页面版本标示 substantive revision 为 2026-10-24。它将 B 演绎的 §§15–20 与 §§21–27 区分为不同证明阶段，并记录多个解释争议：§17 的统觉统一是否足以构成对象性；§19 的判断与客观统一；§20 从判断形式到范畴的连接；§21/§26 对后续步骤的说明。该页面是二手哲学解释，不是康德原文或 A/B 校勘装置，必须与文本锚点并列使用。
+
+本轮直接阅读的 B 版原文定位：
+- §13：AA III 99–104：https://www.korpora.org/kant/aa03/099.html、https://www.korpora.org/kant/aa03/104.html
+- §15–16：AA III 107–110：https://www.korpora.org/kant/aa03/107.html、https://www.korpora.org/kant/aa03/108.html、https://www.korpora.org/kant/aa03/109.html、https://www.korpora.org/kant/aa03/110.html
+- §17：AA III 111–112：https://www.korpora.org/kant/aa03/111.html、https://www.korpora.org/kant/aa03/112.html
+- §19：AA III 114：https://www.korpora.org/kant/aa03/114.html
+- §22–26 相关范围：AA III 117–123：https://www.korpora.org/kant/aa03/117.html、https://www.korpora.org/kant/aa03/118.html、https://www.korpora.org/kant/aa03/119.html、https://www.korpora.org/kant/aa03/120.html、https://www.korpora.org/kant/aa03/121.html、https://www.korpora.org/kant/aa03/123.html
+
+宏观功能映射详见 [Pilot B 论证结构交叉表](../02-research/pilot-b-argument-crosswalk.md)。
