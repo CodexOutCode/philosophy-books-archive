@@ -121,7 +121,7 @@
 
 ### PR 安全状态（D6）
 - PR #40 仍为 Open + Draft；本轮没有合并、关闭或改变分支保护/Actions 设置。
-- 最新一次回读时，30 个变更文件均位于 `books/kant-critique-of-pure-reason-1781-1787/` 独立目录。D6 新增研究文档和 CSV，并更新来源登记、访问状态、README 与 TODO；完成后必须再读实时 PR 文件数和 head SHA。
+- 最新一次回读时，30 个变更文件均位于 `books/kant-critique-of-pure-reason-1781-1787/` 独立目录。D6 新增研究文档和 CSV，并更新来源登记、访问状态、README、TODO 与验收日志；每次提交后都应重新读取实时 PR 文件数和 head SHA。
 - GitHub REST 此次返回 `mergeable_state=unknown`、`mergeable=null`；比较 `main...research/kant-critique-a-b-plan` 为 ahead 121 / behind 0，merge base 与 PR base 相同。早先的 connector 响应曾给出 `mergeable=false`，但与 REST 的 unknown 状态不一致，故不将其解释为已确认冲突，也不冒险合并。
 - 当前没有 workflow runs 或 status checks，status API 返回 pending 且 count=0。这不代表 CI 通过，也不是已发现的失败工作流；应保持 Draft，直到远端状态可确认。
 - 所有 CSV 结构复检通过（5 份 CSV 字段数一致、无重复 ID/未闭合引号）；图谱样例 JSON 可解析。D6 新增 CSV 也须纳入下一轮复检。
