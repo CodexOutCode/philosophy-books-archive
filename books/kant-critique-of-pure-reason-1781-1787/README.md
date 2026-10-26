@@ -22,6 +22,7 @@
 - [官方 A/B 版书目元数据、扫描入口与呈现策略说明](01-sources/a-b-edition-comparison.md#9-已从-bbaw-官方项目页确认的版本元数据)
 - [全书内容概述与理论问题地图](02-research/content-and-theory-map.md)
 - [先验演绎试验研究备忘录](02-research/pilot-b-transcendental-deduction.md)
+- [原文访问路径与来源状态](01-sources/text-access-status.md)
 - [来源登记表](01-sources/source-register.csv)
 - [唯一 TODO 与验收门槛](00-control/TODO.md)
 - [长上下文接续 HANDOFF](00-control/HANDOFF.md)
