@@ -19,7 +19,7 @@
 | K13 | P1 | 完成 Pilot B 原典研究 | K01-K05 | pilot dossier、差异卡、自译、图谱 | A/B 原文可复核；完整论证与竞争解释分层；范围内所有交付经独立审查 | OPEN | 已有转录层结构交叉表和竞争解释分叉；原版页图逐页核验、段落级全文交叉表、译文样稿及独立审查仍未完成 | 优先核验三种综合与 B §§15–20、§§24–26 的功能映射 |
 | K14 | P2 | 执行独立内容审计 | K13 | 独立审查记录 | 审查者未参与起草，实际阅读原文、译文、论证和来源 | OPEN | 尚未执行 | Pilot B 样稿完成后安排 |
 | K15 | P2 | 视觉审查 | K13 | 图谱渲染和视觉审查记录 | 真实渲染、实际查看；修订后重看受影响部分 | OPEN | 目前只有 JSON schema 示例，没有真实图谱渲染 | 仅在真实图谱完成后执行 |
-| K16 | P0 | Draft PR 更新与远端核验 | K01-K12 | PR #40、验收日志 | PR 文件清单、head SHA、状态与未完成项一致；不自动合并 | IN_PROGRESS | PR #40 已打开且为 Draft；当前分支已新增控制/审计文档 | 更新 PR 说明并回读远端状态 |
+| K16 | P0 | Draft PR 更新与远端核验 | K01-K12 | PR #40、验收日志 | PR 文件清单、head SHA、状态与未完成项一致；不自动合并 | IN_PROGRESS | PR #40 仍为 Open + Draft，28 个变更文件，head SHA `1b4411fea729ff3409f0ba192cf8fca29d917ad0`；compare main 显示 ahead 110 / behind 0，但 PR 元数据当前返回 mergeable=false，需重新核对；当前无 workflow run/status check，不能声称 CI 通过 | 保持 Draft；确认 GitHub 页面上的可合并状态与最终 diff，再决定是否进入独立审查 |
 | K17 | P2 | 比较最终中文呈现方案 | K13,K14 | 方案评估记录 | 以可读性、完整性、版本透明度、可核查性比较方案 | OPEN | 目前不选最终全书排版方式 | Pilot B 验收后再比较 |
 | K18 | P1 | 建立先验演绎 A/B 论证结构交叉表 | K13 | pilot-b-argument-crosswalk.md、pilot-b-argument-crosswalk.csv、pilot-b-opening-close-reading.md | 每个映射注明 A/B/AA 锚、功能、证据等级、解释争议和待核点；不强配段落 | IN_PROGRESS | 宏观与开场段落交叉表已建立；新增 A100–A107 / B §§24、26 功能映射初稿；完整逐句对照与原版扫描核验仍待完成 | 完成 A100–A107 与 B §§24、26 的逐段前提—结论映射，再比较 A 认取综合与 B §§16–20 |
 
