@@ -1,0 +1,20 @@
+# 可编辑论证图谱规范 v0.1
+
+## 节点字段
+id（永久唯一）；kind；label；version（A/B/A+B/secondary）；anchors（A/B 页码、项目段落 ID、必要 AA 定位）；status（verified-text/reconstruction/contested/open）；evidence_type（T/TR/A/I/C/H/E）；rationale；source_refs；revision_trigger。
+
+节点类型：CLAIM、PREMISE、IMPLICIT_PREMISE、BRIDGE、CONCLUSION、DEFINITION、COUNTEREXAMPLE、OBJECTION、REPLY、OPEN_QUESTION、TEXT_ANCHOR、INTERPRETATION、SOURCE。
+
+## 边字段
+id、from、to、relation、status、version_scope、anchor、warrant、alternatives、revision_trigger。
+
+关系类型：SUPPORTS、REQUIRES、INFERRED_BY、QUALIFIES、CONTRADICTS、REPLIES_TO、INTERPRETS、ANCHORED_IN、VARIANT_OF、DEPENDS_ON。
+
+## 图例纪律
+- 原文明确关系与研究者重构用不同样式。
+- “支持”不默认等于演绎蕴含；溯因、类比、解释、条件必须明示。
+- A/B 差异用 VARIANT_OF 连接不同文本节点，不合并成同一原文节点。
+- 未核页节点不得标为 verified-text。
+- 反对意见与回应分别建节点。
+- 每条关键边都回链原文或具体二手来源。
+- 样例图谱必须注明是 schema demo 还是已核验论证，避免把占位节点当成研究结果。
