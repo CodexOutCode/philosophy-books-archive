@@ -104,6 +104,8 @@
 - [A/B 版先验演绎论证结构交叉表](02-research/pilot-b-argument-crosswalk.md)
 - [A84–A98 与 B §§13–14 近距离阅读](02-research/pilot-b-opening-close-reading.md)
 - [A/B 开场段落交叉表 CSV](01-sources/pilot-b-opening-paragraph-crosswalk.csv)
+- [A 版再生综合与 B §24/§26 研究备忘录](02-research/pilot-b-reproduction-synthesis-vs-b24.md)
+- [再生综合段落功能交叉表 CSV](01-sources/pilot-b-reproduction-b24-crosswalk.csv)
 - [A/B 版先验演绎结构交叉表 CSV](01-sources/pilot-b-argument-crosswalk.csv)
 
 补充研究文档用于深化既有工作台，不替代章程、唯一 TODO、底本政策或验收日志。
