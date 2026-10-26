@@ -75,3 +75,31 @@
 - [独立审计与验收标准](05-audit/ACCEPTANCE-CRITERIA.md)
 
 **当前边界状态：** 研究范围与工作流已有可执行草案；底本政策与 Pilot B 的精确 A/B 锚仍未冻结，因为关键原版页尚未逐页目视核验。现有 A/B 差异账本和先验演绎备忘录中的二手来源定位不能冒充原典校勘。
+
+
+## 主工作台入口
+
+- [研究章程](00-control/CHARTER.md)
+- [唯一 TODO](00-control/TODO.md)
+- [首轮有界试验计划](00-control/PILOT-PLAN.md)
+- [阶段验收日志](00-control/ACCEPTANCE-LOG.md)
+- [长上下文接续 HANDOFF](00-control/HANDOFF.md)
+- [底本与引用政策](01-sources/EDITION-POLICY.md)
+- [全书结构与稳定定位](01-sources/STRUCTURE.md)
+- [A/B 差异地图](01-sources/AB-VARIANT-MAP.md)
+- [来源登记（人类可读）](01-sources/SOURCE-REGISTER.md)
+- [来源登记（CSV）](01-sources/source-register.csv)
+- [原文访问路径与来源状态](01-sources/text-access-status.md)
+- [全书论证架构](02-annotations/ARGUMENT-ARCHITECTURE.md)
+- [核心术语表](02-annotations/TERMS.md)
+- [竞争解释矩阵](03-comparisons/RESEARCH-MATRIX.md)
+- [图谱规范与审计标准](04-visuals/GRAPH-SCHEMA.md) · [独立验收标准](05-audit/ACCEPTANCE-CRITERIA.md)
+
+## 本轮补充研究
+
+- [A/B 版比较与学术版本选择研究](01-sources/a-b-edition-comparison.md)
+- [A/B 差异账本](01-sources/a-b-difference-ledger.csv)
+- [内容概述与理论问题地图](02-research/content-and-theory-map.md)
+- [先验演绎 Pilot B 研究备忘录](02-research/pilot-b-transcendental-deduction.md)
+
+补充研究文档用于深化既有工作台，不替代章程、唯一 TODO、底本政策或验收日志。
