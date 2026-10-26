@@ -187,4 +187,4 @@
 - §26 的文本任务与论证充分性仍分开评价。
 - McLear 全文、独立内容审查、B 版原版页图、完整 A/B 校勘和真实图谱渲染未完成。
 - D9 后已复检 7 份 CSV：字段数一致、无重复 ID、无未闭合引号；§26 审计表 11 行。D8 图谱 JSON 可解析，13 节点/10 边，无重复 ID、无缺失端点，source_refs 全部有效。README/HANDOFF/TODO/ACCEPTANCE-LOG/SOURCE-REGISTER/GRAPH-SCHEMA 本地链接检查未发现失效目标。
-- PR #40 实时回读为 Open + Draft、32 个变更文件，全部位于康德项目目录；mergeable=true、mergeable_state=clean，main...head ahead 167 / behind 0。status API 仍为 pending、count=0，workflow runs=0；没有 CI 通过证据。
+- PR #40 实时回读为 Open + Draft、32 个变更文件，全部位于康德项目目录。上一 head 曾返回 mergeable=true / clean，但最新控制文档提交后 REST 返回 mergeable_state=unknown / mergeable=null；compare behind 0、merge base 与 PR base 相同。status API 为 pending、count=0，workflow runs=0；没有 CI 通过证据。
