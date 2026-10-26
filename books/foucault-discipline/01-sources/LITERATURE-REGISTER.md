@@ -21,6 +21,8 @@
 | LIT-14 | Christian Carlier, “La construction des prisons en France au XIXe siècle : de longues hésitations.” [Criminocorpus 开放文章](https://criminocorpus.org/en/expositions/anciennes/prisons/histoire-des-prisons-de-lille/articles/la-construction-des-prisons-en-france-au-19e-de-longues-hesitations/) | 核查 1853 年政策背景、1854 年后续通告、建筑方案与执行限制 | 开放全文；已直接读取 1853–1854 年相关章节。属于监狱建筑史综合研究，不能代替通告原件或地方档案 | 追查其脚注对应的法令汇编与原始文本；特别核对 1854 年 5 月 13 日、8 月 10 日及 1860 年 7 月 10 日文件 |
 | LIT-15 | Christian Carlier, “La maison d’arrêt de Loos.” [Criminocorpus 开放文章](https://criminocorpus.org/en/expositions/anciennes/prisons/histoire-des-prisons-de-lille/articles/maison-darret/) | 建立 Nord 省 1853–1856 年地方政策/财政/建筑案例，定位省议会记录和监狱工程档案 | 开放全文；已直接读取相关章节和脚注。二手文章指向 ADN 1 N 95、1 N 96、1 N 97、1 N 100、4 N 299、4 N 310；本项目尚未直接调阅这些档案 | 先核查 1 N 95（1853 年 8 月 31 日议会反应）与 1 N 96（1854 年 Avesnes 方案），再补充 1855–56 年财政与改建记录；与第戎案例比较 |
 
+| LIT-16 | ENAP, “Statistiques pénitentiaires au 19ème siècle.” [官方统计门户](https://www.enap.justice.fr/histoire/statistiques-penitentiaires-au-19eme-siecle) | 核验 1852–1900 年部门监狱/中央监狱统计、年度报告与配套法规；为 1853、1854、1869 年的数量线索提供官方原始数据入口 | 官方机构门户已直接读取；1853 年报告 PDF（35 页）与 1854 年报告 PDF（26 页）链接已打开，但尚未逐页核读；门户中 1869 年表格入口已定位 | 逐页核读 1853/54 年报告及对应部门监狱表格；从门户打开 1869 年表格，记录表头、定义、单位和统计范围；不要将门户可访问等同于数据已验证 |
+
 ## 引用与状态规则
 
 - “开放获取”表示来源页面标明可公开阅读，不等于本项目已逐页读完。
