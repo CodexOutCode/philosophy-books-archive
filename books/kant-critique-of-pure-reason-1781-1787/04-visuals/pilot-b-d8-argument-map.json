@@ -1,0 +1,371 @@
+{
+  "schema_version": "0.1",
+  "status": "PARTIAL_ARGUMENT_MAP_TEXT_CHECKED_NOT_INDEPENDENTLY_AUDITED_OR_RENDERED",
+  "note": "D8 的有界论证图。A 版 A116-A130 页图已目视检查；B 版 AA III 115-129 为学术转录核读，BBAW B 版原版页图未目视核验。边标记为原文关系或解释性重构；不代表独立审查或视觉验收完成。",
+  "nodes": [
+    {
+      "id": "A-D8-01",
+      "kind": "TEXT_ANCHOR",
+      "label": "A 版第三节：统觉与纯粹想象力综合构成经验可能性的先天根据",
+      "version": "A",
+      "anchors": [
+        "A115-A117"
+      ],
+      "status": "verified-text",
+      "evidence_type": "T",
+      "rationale": "页图支持章节边界与主要措辞；A115 开始第三节，A116-A117 将纯粹统觉与想象力综合放入经验可能性的论证。",
+      "source_refs": [
+        "KCPR-039",
+        "KCPR-040"
+      ],
+      "revision_trigger": "完整逐字校勘时逐页记录标点、异文和脚注"
+    },
+    {
+      "id": "A-D8-02",
+      "kind": "CLAIM",
+      "label": "纯粹想象力综合的先天统一与统觉相关，并通向范畴",
+      "version": "A",
+      "anchors": [
+        "A118-A119"
+      ],
+      "status": "reconstruction",
+      "evidence_type": "T",
+      "rationale": "A118-A119 将先验统觉、纯粹想象力综合与知性/范畴联系起来；这是对段落推理的压缩重构。",
+      "source_refs": [
+        "KCPR-040"
+      ],
+      "revision_trigger": "逐句拆分前提与结论并与 A 版先前三种综合对读"
+    },
+    {
+      "id": "A-D8-03",
+      "kind": "CLAIM",
+      "label": "领会、再生、联想、认取与亲和性组成经验综合的论证链",
+      "version": "A",
+      "anchors": [
+        "A120-A125"
+      ],
+      "status": "reconstruction",
+      "evidence_type": "T",
+      "rationale": "该范围说明知觉如何需要领会、再生如何受规则制约、表象亲和性如何与统觉统一相关，并将范畴联系到经验的形式统一。",
+      "source_refs": [
+        "KCPR-040"
+      ],
+      "revision_trigger": "将关联/再生/领会各自的因果与规范作用分开标注"
+    },
+    {
+      "id": "A-D8-04",
+      "kind": "CLAIM",
+      "label": "范畴是现象法则性与可能经验的先天条件",
+      "version": "A",
+      "anchors": [
+        "A126-A129"
+      ],
+      "status": "reconstruction",
+      "evidence_type": "T",
+      "rationale": "A126-A128 讨论知性对自然的法则性、特殊经验法则仍需经验；A129 对演绎作总结。",
+      "source_refs": [
+        "KCPR-040"
+      ],
+      "revision_trigger": "核对 A129 总结与 B §27 的每项功能差异"
+    },
+    {
+      "id": "A-D8-05",
+      "kind": "TEXT_ANCHOR",
+      "label": "A130 开始先验分析论第二书《原理分析论》",
+      "version": "A",
+      "anchors": [
+        "A130"
+      ],
+      "status": "verified-text",
+      "evidence_type": "T",
+      "rationale": "印刷页图显示本页开始新的书/部分，标记当前先验演绎试验的范围边界。",
+      "source_refs": [
+        "KCPR-040"
+      ],
+      "revision_trigger": "在结构表中与 B169 的章节边界并列核验"
+    },
+    {
+      "id": "B-D8-01",
+      "kind": "TEXT_ANCHOR",
+      "label": "§21 注：前一证明只是演绎的开端，杂多如何先于知性综合而被给予仍未说明",
+      "version": "B",
+      "anchors": [
+        "B144-B145",
+        "AA III 115-116"
+      ],
+      "status": "verified-text",
+      "evidence_type": "T",
+      "rationale": "Bonner Kant-Korpus 的学院版转录明确标出证明尚未完成，并预告 §26 将解释经验直观在感性中被给予的方式。",
+      "source_refs": [
+        "KCPR-038",
+        "KCPR-041"
+      ],
+      "revision_trigger": "取得 B 版原版页图后复核该注的版面与标点"
+    },
+    {
+      "id": "B-D8-02",
+      "kind": "CLAIM",
+      "label": "§§22-23：思考对象不等于认识对象；范畴的认识用途限于可能经验",
+      "version": "B",
+      "anchors": [
+        "B146-B149",
+        "AA III 116-119"
+      ],
+      "status": "verified-text",
+      "evidence_type": "T",
+      "rationale": "转录将概念与直观的双重条件及范畴对经验认识的限制放在 §26 之前，限制结论的适用范围。",
+      "source_refs": [
+        "KCPR-041"
+      ],
+      "revision_trigger": "与 A 版相应段落逐句比较限制语与条件句"
+    },
+    {
+      "id": "B-D8-03",
+      "kind": "CLAIM",
+      "label": "§§24-25：想象力作为感性与知性之间的综合中介；自我只按内感形式被认识",
+      "version": "B",
+      "anchors": [
+        "B150-B156",
+        "AA III 119-124"
+      ],
+      "status": "verified-text",
+      "evidence_type": "T",
+      "rationale": "转录强调想象力的先验/形象综合功能，并区分“我思”的存在意识与对自我的直观认识。",
+      "source_refs": [
+        "KCPR-041"
+      ],
+      "revision_trigger": "细分 §24 的综合类型与 §25 的自我认识限制"
+    },
+    {
+      "id": "B-D8-04",
+      "kind": "CLAIM",
+      "label": "§26：从空间、时间中的经验直观与领会综合，说明范畴对感官对象的先天有效性",
+      "version": "B",
+      "anchors": [
+        "B159-B163",
+        "AA III 124-128"
+      ],
+      "status": "verified-text",
+      "evidence_type": "T",
+      "rationale": "转录包含房屋与水冻结的例子，主张使知觉成为可能的一切综合都处于范畴之下，并明确说演绎目的到此才完全达到。",
+      "source_refs": [
+        "KCPR-041"
+      ],
+      "revision_trigger": "独立检验从纯粹直观形式到范畴统一的桥接前提，特别是 §26 注"
+    },
+    {
+      "id": "B-D8-05",
+      "kind": "CLAIM",
+      "label": "§27：将范畴演绎概括为范畴、经验与统觉统一之间的依赖，并反对纯粹主观预成论",
+      "version": "B",
+      "anchors": [
+        "B164-B168",
+        "AA III 129"
+      ],
+      "status": "verified-text",
+      "evidence_type": "T",
+      "rationale": "§27 的简要总结将范畴呈现为经验可能性的原则，并用 epigenesis/preformation 对比说明为何范畴不能仅是任意主观预置。",
+      "source_refs": [
+        "KCPR-041"
+      ],
+      "revision_trigger": "与 A129 总结逐项对照，避免将概念术语相似当作逐字等同"
+    },
+    {
+      "id": "I-D8-01",
+      "kind": "INTERPRETATION",
+      "label": "文本层面的结论：康德明确声称 §26 补足 §21 留下的演绎任务",
+      "version": "B",
+      "anchors": [
+        "B144-B145",
+        "B159-B163"
+      ],
+      "status": "reconstruction",
+      "evidence_type": "I",
+      "rationale": "§21 预告 §26，§26 重述目标并宣称完成；这足以支持“康德认为自己已完成”的文本判断，但不单独证明推理有效。",
+      "source_refs": [
+        "KCPR-041"
+      ],
+      "revision_trigger": "检查 §26 每个推论是否真正由前提推出"
+    },
+    {
+      "id": "I-D8-02",
+      "kind": "OPEN_QUESTION",
+      "label": "形式直观的统一如何既先于概念、又依赖非感性的综合？范畴有效性是否由此得到非循环证明？",
+      "version": "B",
+      "anchors": [
+        "B160-B161 footnote",
+        "AA III 125 footnote"
+      ],
+      "status": "contested",
+      "evidence_type": "I",
+      "rationale": "§26 注称直观形式给出杂多而形式直观给出表象统一；该统一先于概念，却预设不属于感官的综合，形成智性主义与非概念论/感性论解释的争点。",
+      "source_refs": [
+        "KCPR-042",
+        "KCPR-043"
+      ],
+      "revision_trigger": "比较智性主义、非概念论/感性论与多种统一解释，不把某一派写成共识"
+    },
+    {
+      "id": "S-D8-01",
+      "kind": "SOURCE",
+      "label": "SEP 对 B 演绎第二步与 §26 注的解释争议综述",
+      "version": "secondary",
+      "anchors": [
+        "SEP §1.5",
+        "SEP Kantian Conceptualism/Nonconceptualism §5.5"
+      ],
+      "status": "verified-text",
+      "evidence_type": "C",
+      "rationale": "二手来源用于定位竞争解释和批评，不替代康德原文。",
+      "source_refs": [
+        "KCPR-042",
+        "KCPR-043"
+      ],
+      "revision_trigger": "后续阅读所引代表性论文原文并核对出版信息"
+    }
+  ],
+  "edges": [
+    {
+      "id": "A-D8-E01",
+      "from": "A-D8-01",
+      "to": "A-D8-02",
+      "relation": "SUPPORTS",
+      "status": "reconstruction",
+      "version_scope": "A",
+      "anchor": "A116-A119",
+      "warrant": "第三节先确立纯粹统觉与想象力综合，再说明其先天统一与知性/范畴的关系。",
+      "alternatives": [
+        "相关段落并非单一线性推导，需按句拆分"
+      ],
+      "revision_trigger": "逐句论证重构"
+    },
+    {
+      "id": "A-D8-E02",
+      "from": "A-D8-02",
+      "to": "A-D8-03",
+      "relation": "SUPPORTS",
+      "status": "reconstruction",
+      "version_scope": "A",
+      "anchor": "A118-A125",
+      "warrant": "先天综合统一为后续领会、再生、认取及亲和性说明提供共同框架。",
+      "alternatives": [
+        "部分功能可能在 A 版前文已先行论证"
+      ],
+      "revision_trigger": "与 A95-A115 对读"
+    },
+    {
+      "id": "A-D8-E03",
+      "from": "A-D8-03",
+      "to": "A-D8-04",
+      "relation": "SUPPORTS",
+      "status": "reconstruction",
+      "version_scope": "A",
+      "anchor": "A120-A129",
+      "warrant": "从经验综合的条件推进到范畴作为经验形式统一与自然法则性的条件。",
+      "alternatives": [
+        "需检验是否存在未明说的桥接前提"
+      ],
+      "revision_trigger": "逐项标出推论与隐含前提"
+    },
+    {
+      "id": "A-D8-E04",
+      "from": "A-D8-04",
+      "to": "B-D8-05",
+      "relation": "VARIANT_OF",
+      "status": "reconstruction",
+      "version_scope": "A+B",
+      "anchor": "A129; AA III 129 / B §27",
+      "warrant": "两者承担总结演绎与经验可能性条件的相近功能，但术语、前提和结构未逐句对齐。",
+      "alternatives": [
+        "相近总结功能不等于文本或理论完全等价"
+      ],
+      "revision_trigger": "建立 A129/B §27 逐句对照"
+    },
+    {
+      "id": "B-D8-E01",
+      "from": "B-D8-01",
+      "to": "B-D8-04",
+      "relation": "REQUIRES",
+      "status": "verified-text",
+      "version_scope": "B",
+      "anchor": "§21 note; §26; AA III 115-128",
+      "warrant": "§21 明确把未解决的感性给予方式问题留给 §26。",
+      "alternatives": [
+        "§26 是否充分解决仍是解释问题"
+      ],
+      "revision_trigger": "检验 §26 的每个桥接步骤"
+    },
+    {
+      "id": "B-D8-E02",
+      "from": "B-D8-02",
+      "to": "B-D8-04",
+      "relation": "QUALIFIES",
+      "status": "verified-text",
+      "version_scope": "B",
+      "anchor": "§§22-23; §26",
+      "warrant": "§§22-23 限定范畴的对象认识用途，使 §26 的结论指向可能经验中的感官对象，而非物自身。",
+      "alternatives": [
+        "范畴仍可有不等同于对象认识的其他理性用途"
+      ],
+      "revision_trigger": "区分思考用途与对象认识用途"
+    },
+    {
+      "id": "B-D8-E03",
+      "from": "B-D8-03",
+      "to": "B-D8-04",
+      "relation": "SUPPORTS",
+      "status": "reconstruction",
+      "version_scope": "B",
+      "anchor": "§24; §26",
+      "warrant": "§24 对想象力综合与内感的说明为 §26 对经验直观之综合的论证提供机制背景。",
+      "alternatives": [
+        "§24 的中介说明是否为 §26 证明不可缺少，仍需细读"
+      ],
+      "revision_trigger": "检验 §24 与 §26 的实际推理依赖"
+    },
+    {
+      "id": "B-D8-E04",
+      "from": "B-D8-04",
+      "to": "I-D8-01",
+      "relation": "SUPPORTS",
+      "status": "verified-text",
+      "version_scope": "B",
+      "anchor": "§21 note; §26",
+      "warrant": "§26 明确说演绎目的到此才完全达到，文本上宣称完成。",
+      "alternatives": [
+        "文本自我评价不等于独立有效性证明"
+      ],
+      "revision_trigger": "保持文本事实与有效性评价分开"
+    },
+    {
+      "id": "B-D8-E05",
+      "from": "B-D8-04",
+      "to": "I-D8-02",
+      "relation": "QUALIFIES",
+      "status": "contested",
+      "version_scope": "B",
+      "anchor": "B160-B161 footnote; AA III 125 footnote",
+      "warrant": "形式直观脚注提出统一既先于概念又预设非感性综合的张力，影响 §26 桥接论证的解释。",
+      "alternatives": [
+        "严格范畴概念论",
+        "非概念论/感性论",
+        "统一有多种类型"
+      ],
+      "revision_trigger": "比较不同解释的原文依据"
+    },
+    {
+      "id": "S-D8-E01",
+      "from": "I-D8-02",
+      "to": "S-D8-01",
+      "relation": "ANCHORED_IN",
+      "status": "verified-text",
+      "version_scope": "B+secondary",
+      "anchor": "SEP §1.5; SEP §5.5",
+      "warrant": "SEP 明确记录了形式直观注释及第二步演绎的多种解释路线。",
+      "alternatives": [
+        "SEP 是综述，不代表争论已解决"
+      ],
+      "revision_trigger": "阅读代表性原始论文"
+    }
+  ]
+}
