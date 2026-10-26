@@ -1,6 +1,6 @@
 # 版本、来源与访问边界
 
-状态：书目规划已启动；实际使用的底本尚未确认。本文不声称已经读取全书正文。
+状态：书目与全文访问检索已启动；尚未确认可合法、稳定访问的完整电子文本。本文不声称已经读取全书正文。完整检索记录见 [版本与全文访问检索日志](ACCESS-SEARCH-LOG.md)。
 
 ## 1. 目前可核的书目线索
 
@@ -8,11 +8,15 @@
 - Gallimard 教育目录页面列出该书的出版日期、ISBN 9782070291793 与当前商品页的页数信息。
 - BnF 记录与出版社当前商品页的页数、ISBN 信息并不完全相同。它们可能对应不同印次或产品记录；在逐一核对具体版本前，不得将它们合并为同一底本，也不得据页数差异直接断言正文有实质改动。
 - 英译本：Alan Sheridan 译本于 1977 年出版；可作为翻译对照的候选，但不能替代法文原文，也不能在未核版本前用英译本页码代替法文页码。
-- 中文译本：用户当前使用的版本未知。本项目不预设译者、出版社、版次、ISBN 或页码。
+- 中文译本：用户明确表示没有现成版本。当前首选候选为三联书店 2025 年修订译本（刘北成、杨远婴译，ISBN 9787108079473），但全文访问和实际版本信息尚未确认。2019、2012、2003 年版的馆藏记录作为版本对照线索；不预设各版译文完全相同。
 
 书目来源：
 - [法国国家图书馆 BnF 目录记录](https://catalogue.bnf.fr/ark:/12148/cb345652494)
 - [Gallimard 教育目录：Surveiller et punir](https://www.cercle-enseignement.com/Ouvrages/Gallimard/Bibliotheque-des-Histoires/Surveiller-et-punir)
+- [2025 中文修订译本：对外经济贸易大学图书馆目录](https://opac.lib.uibe.edu.cn/opac/book/aba39438bb7ebe09a32ee7881a233894)
+- [2019 中文修订译本：西南财经大学天府学院图书馆目录](https://jp.tfswufe.edu.cn/opac/book/1bcfcb03be49b958983716d1d9bba2c7)
+- [英译本 1995 版：Google Books 有限预览](https://books.google.com/books/about/Discipline_and_Punish.html?id=AVzuf-r22eoC)
+- [英译本电子版：Open Library / Internet Archive 记录](https://openlibrary.org/books/OL35442701M/Discipline_and_punish)（页面注明访问受授权机构限制）
 - [Internet Encyclopedia of Philosophy：Foucault](https://iep.utm.edu/foucault/)
 - [Stanford Encyclopedia of Philosophy 历史版：Foucault](https://plato.stanford.edu/archives/spr2012/entries/foucault/)
 
@@ -29,7 +33,7 @@
 
 ## 3. 中文译本策略
 
-如果用户希望结合自己正在读的中文版本，请在台账中记录封面/版权页可见的书目信息、译者、版次和 ISBN。必要时可由用户提供少量相关页的照片或文字以便核对，但不要求上传整本书。
+用户没有现成版本，因此项目先以 2025 年三联修订译本作为中文候选，并继续核查合法全文访问渠道。若后续能取得该版本，须从封面/版权页记录书目信息、译者、版次和 ISBN；如需核对细微翻译差异，可使用用户提供的少量相关页或合法可读版本，不要求上传整本书。
 
 对每条中文引文，必须区分：
 1. 已出版译文：注明译者、版次和具体页码；
@@ -37,7 +41,7 @@
 3. 英译转译：明确标注“经英译本转译”，不能冒充直接法译；
 4. 暂定译法：标注待核，不能用于依赖细微措辞的强结论。
 
-未确认中文版本时，优先用章节/小节和法文稳定锚定位，不猜测用户手中书的页码。
+未取得选定中文版本全文前，优先用可核的章节/小节与法文稳定锚定位，不猜测中文页码。版本候选和全文访问状态以 [检索日志](ACCESS-SEARCH-LOG.md) 为准。
 
 ## 4. 来源等级与阅读层级
 
