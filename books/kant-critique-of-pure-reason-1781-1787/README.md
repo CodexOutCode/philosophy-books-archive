@@ -101,5 +101,7 @@
 - [A/B 差异账本](01-sources/a-b-difference-ledger.csv)
 - [内容概述与理论问题地图](02-research/content-and-theory-map.md)
 - [先验演绎 Pilot B 研究备忘录](02-research/pilot-b-transcendental-deduction.md)
+- [A/B 版先验演绎论证结构交叉表](02-research/pilot-b-argument-crosswalk.md)
+- [A/B 版先验演绎结构交叉表 CSV](01-sources/pilot-b-argument-crosswalk.csv)
 
 补充研究文档用于深化既有工作台，不替代章程、唯一 TODO、底本政策或验收日志。
