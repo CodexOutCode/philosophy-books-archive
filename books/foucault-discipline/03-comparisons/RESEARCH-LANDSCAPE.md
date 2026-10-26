@@ -101,16 +101,16 @@ Jeremy Dennis（2025 年在线发表，后列入相关卷期）的论文摘要�
 
 这条线值得纳入，但必须具体核查原书相关段落、美国监狱史、奴隶制与种族化刑罚的研究，不能只凭摘要就宣布福柯“忽视种族”或“整个理论失效”。[论文页面与摘要](https://journals.sagepub.com/doi/10.1177/21533687251377229)。
 
-### H. 一手史料已经出现一个可操作的试做入口
+### H. 一手史料已从“访问入口”推进到“选定章节直读”
 
-本轮发现两组来自法国司法史数字资源 Criminocorpus/ENAP 的史料入口：
+- **1841 年 8 月 9 日监狱建筑通告**：[Criminocorpus 全文](https://criminocorpus.org/fr/legislation/textes-juridiques-lois-decre/textes-relatifs-aux-p/de-la-monarchie-de-juillet-a-1/9-aout-1841-circulaire-pour-l/)。已核读相关全文条款：单人监禁被同时解释为候审者的保护/“道德自由”和防止囚犯相互腐化的制度手段；通告规定牢房隔离、观察与中央检查，同时提及财政与地方执行条件。
+- **d’Haussonville 第六卷（1874）**：[直接读取 PDF](https://data.decalog.net/enap1/liens/fonds/F16053_001.pdf)。已核读引言、行政结构、分类与执行、临时拘留场所等选定部分。报告记载 1853 年中央政策转向，并声称分区共同监禁未形成稳定、全面的实践，部分原有单人牢房后来被用于共同劳动或多人寝室。它也显示不同机构行政归属不一，并记录短期拘留场所的拥挤问题。
+- **Bérenger 第七卷**：[直接读取 PDF](https://data.decalog.net/enap1/liens/fonds/F16054.pdf)。已核读政策转向、成本、单人监禁健康/死亡率争论等选定部分。报告主张推广单人监禁，但同时承认早期比较资料有局限；它应作为改革倡议材料来审读，而非中立的最终裁决。
+- **原始争论文本**：Jacques Léonard 1977 年文章已在 [Persée 开放页面](https://www.persee.fr/doc/ahrf_0003-4436_1977_num_228_1_4050)找到；本轮只核读开头印刷页 163–164 的可见文本。开头明确承认福柯给历史研究带来新问题，也承认作者无法在短评中裁决全书所有主张，不能把他预设为单纯的“反福柯派”。福柯的《尘埃与云》及 1978 年圆桌讨论目前确认了书目/目录入口，但尚未取得可稳定阅读的全文。
 
-- **1841 年 8 月 9 日监狱建筑通告**：[Criminocorpus 全文](https://criminocorpus.org/fr/legislation/textes-juridiques-lois-decre/textes-relatifs-aux-p/de-la-monarchie-de-juillet-a-1/9-aout-1841-circulaire-pour-l/)。本轮已直接核读 HTML 正文。通告同时以候审者的保护/“道德自由”来说明单人监禁，又规定中央检查室、不可见的观察与对囚犯和看守的监督；它也限制秘密监视的授权，并明确提到地方财政、机构规模和方案适用范围。这份文件能证明一种官方方案及其正当化语言，不能单独证明各地实际普及。
-- **1872 年启动的议会监狱调查**：[Criminocorpus：d’Haussonville 1874 年报告第六卷](https://criminocorpus.org/fr/ref/113/488/)，以及 [ENAP 调查介绍](https://www.enap.justice.fr/histoire/enquete-parlementaire-sur-le-systeme-penitentiaire-1872)。数字化原件入口标示完整扫描卷；本轮 PDF 解析未成功，因此尚未核读报告正文。ENAP 的导读描述了调查的范围和材料类型，但只能作为二手导航。
+**当前可成立的有界结论：** 1841 年存在明确的官方方案；1853 年发生政策转向；1872 年调查报告描述了显著的执行差距、地方差异与行政分割。这反对“法国监狱已经普遍、均一地成为全景敞视机器”的过强经验断言，但不能单凭这些材料否定福柯关于纪律技术或权力/知识关系的解释。
 
-两组材料可以构成一个有界的历史研究问题：**官方方案所设想的监禁、监督和个体化，如何在不同机构的实际运行中被实现、调整或落空？** 这条路径可以具体检验“规训计划”与“制度实践”之间的差距，不必先假设法国所有监狱都等同于全景敞视模型。
-
-详细的来源访问状态和限制见 [一手史料线索](../01-sources/PRIMARY-SOURCE-LEADS.md)；试做设计见 [1841–1874 案例计划](PILOT-CASE-1841-1874.md)。
+更详细的证据、页码、偏向和限制见 [案例证据账](CASE-EVIDENCE-1841-1874.md) 与 [一手史料线索](../01-sources/PRIMARY-SOURCE-LEADS.md)。
 
 ## 四、首轮阅读优先级
 
