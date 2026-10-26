@@ -188,3 +188,10 @@
 - McLear 全文、独立内容审查、B 版原版页图、完整 A/B 校勘和真实图谱渲染未完成。
 - D9 后已复检 7 份 CSV：字段数一致、无重复 ID、无未闭合引号；§26 审计表 11 行。D8 图谱 JSON 可解析，13 节点/10 边，无重复 ID、无缺失端点，source_refs 全部有效。README/HANDOFF/TODO/ACCEPTANCE-LOG/SOURCE-REGISTER/GRAPH-SCHEMA 本地链接检查未发现失效目标。
 - PR #40 实时回读为 Open + Draft、32 个变更文件，全部位于康德项目目录。上一 head 曾返回 mergeable=true / clean，但最新控制文档提交后 REST 返回 mergeable_state=unknown / mergeable=null；compare behind 0、merge base 与 PR base 相同。status API 为 pending、count=0，workflow runs=0；没有 CI 通过证据。
+
+## 2026-10-27｜D10：§26 反例测试与统一层次（初稿，未验收）
+
+- 主备忘录新增 D10，交叉表新增 RC-13，竞争解释矩阵新增 H1 单一范畴统一、H2 两种统一、H3 想象力中介三条路线。
+- 当前未找到足以直接推翻 §26 的决定性反例。发现的是一条重要限制：非范畴的纯粹直观统一若成立，会挑战“所有直观统一都是范畴统一”的过强读法，但不自动反驳范畴对经验对象认识的适用。
+- McLear 2015 全文仍未取得；只核对摘要/元数据。下一步是寻找合法全文/作者稿，再逐条比较其论证与 Dufour（2003）对 Cohen/Heidegger 的分析。
+- 论证图仍未独立审查或真实渲染；PR 继续保持 Draft。
