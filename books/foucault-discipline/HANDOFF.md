@@ -4,7 +4,7 @@
 
 - 著作已选定：《规训与惩罚》。
 - 当前分支：[research/foucault-discipline-plan-01](https://github.com/Urizums/edit-Philosophy-book-adaptation/tree/research/foucault-discipline-plan-01)。
-- 规划 PR：[PR #39](https://github.com/Urizums/edit-Philosophy-book-adaptation/pull/39)，当前为 Draft、未合并；已检查 12 个新增文件及 14 条本地 Markdown 链接，未发现断链。
+- 规划 PR：[PR #39](https://github.com/Urizums/edit-Philosophy-book-adaptation/pull/39)，当前为 Draft、未合并；已检查 18 个新增文件及 41 条本地 Markdown 链接，未发现断链。
 - 当前工作：项目章程、专用工作流、来源策略、定位方案、批注模板、比较协议、图谱规范、验收和阅读路线；本轮新增研究史地图、争论矩阵与文献台账。
 - 已新增 [版本与全文访问检索日志](01-sources/ACCESS-SEARCH-LOG.md)：找到 2025 三联中文修订译本候选（ISBN 9787108079473）、多个旧版馆藏记录、Google Books 英译本有限预览、正式英译电子书销售页及 OverDrive/Libby 借阅入口。完整电子文本仍需经购买或参与图书馆借阅取得；法文 Google Books 仅有片段预览，BNFA 是有资格限制的无障碍馆藏；目前没有对所有公众免费开放的全文。
 - 已新增 [研究史地图](03-comparisons/RESEARCH-LANDSCAPE.md)、[争论地图](03-comparisons/DEBATE-MAP.md) 与 [文献台账](01-sources/LITERATURE-REGISTER.md)。本轮已核读 2025 年法国监狱史学争论综述的关键部分、Jouet 开放论文的相关章节，以及 Brunon-Ernst 开放论文的前半与核心论点；若干受限来源目前仅读摘要，均在台账标注。
