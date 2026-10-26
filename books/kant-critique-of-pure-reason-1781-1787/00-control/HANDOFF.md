@@ -105,4 +105,4 @@
 ### PR 安全检查
 - PR #40 仍保持 Open + Draft；本轮未合并、未关闭，也未修改分支保护或 Actions 设置。
 - 先前发现的 CSV 完整性问题已修复：删除重复 D-012、修正 XW-07 列数并补入 XW-08、为重复来源编号重新编号。
-- CSV/JSON 复检已完成：5 份 CSV 字段数一致、无重复 ID/未闭合引号，argument-sample.json 可解析。PR head SHA 为 1b4411fea729ff3409f0ba192cf8fca29d917ad0，变更文件 28 个；compare main 显示 ahead 110 / behind 0，但 PR 元数据目前返回 mergeable=false，与 base/merge-base 同为 52f398b2c077d2f2b2c9ebac5d53c6d066fc89fc 的比较结果不一致。保持 Draft、不合并，后续须重新核对 GitHub 页面上的可合并状态。当前无 workflow run / status check 返回，不能声称 CI 通过。
+- CSV/JSON 复检已完成：5 份 CSV 字段数一致、无重复 ID/未闭合引号，argument-sample.json 可解析。PR #40 有 28 个变更文件；compare main 显示 ahead 110 / behind 0，但 PR 元数据目前返回 mergeable=false，与 base/merge-base 相同的比较结果不一致。保持 Draft、不合并，后续须重新核对 GitHub 页面上的可合并状态。由于每次提交都会改变 head SHA，交接时应从 PR 页面重新读取实时 SHA，而不依赖文档内的旧值。当前无 workflow run / status check 返回，不能声称 CI 通过。
