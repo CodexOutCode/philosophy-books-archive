@@ -3,7 +3,8 @@
 ## 当前状态
 
 - 著作已选定：《规训与惩罚》。
-- 当前分支：research/foucault-discipline-plan-01。
+- 当前分支：[research/foucault-discipline-plan-01](https://github.com/Urizums/edit-Philosophy-book-adaptation/tree/research/foucault-discipline-plan-01)。
+- 规划 PR：[PR #39](https://github.com/Urizums/edit-Philosophy-book-adaptation/pull/39)，当前为 Draft、未合并；已检查 12 个新增文件及 14 条本地 Markdown 链接，未发现断链。
 - 当前工作：项目章程、专用工作流、来源策略、定位方案、批注模板、比较协议、图谱规范、验收和阅读路线。
 - 尚未完成：具体底本选择、中文译本映射、最终目录核对、原典试读、历史史料核验、图谱实测和独立审查。
 - 本计划分支的文件与 PR 未完成远端验收前，不应称为已合并的正式主分支状态。
