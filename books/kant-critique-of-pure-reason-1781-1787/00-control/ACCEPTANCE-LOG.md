@@ -125,7 +125,7 @@
 - 本轮开始前的最新回读：PR #40 Open + Draft，30 个变更文件均在独立项目目录，base/main 的 merge base 与 PR base SHA 相同，compare 为 ahead 121 / behind 0。
 - GitHub REST 返回 `mergeable_state=unknown`、`mergeable=null`；早先 connector 曾返回 `mergeable=false`。此状态不一致尚未解释，因此不合并、不声称合并检查通过。
 - 当时 status API 为 pending、status count=0；workflow runs 为空。没有已发现的失败 workflow，但也没有 CI 通过证据。
-- 5 份既有 CSV 均通过结构检查（列数一致、无重复 ID、无未闭合引号）；既有 JSON 图谱样例可解析。D6 新增 CSV 须纳入下一轮完整复检。
+- 5 份既有 CSV 均通过结构检查（列数一致、无重复 ID、无未闭合引号）；既有 JSON 图谱样例可解析。D6 新增 CSV 已纳入复检：6 份 CSV 均字段数一致、无重复 ID、无未闭合引号；JSON 图谱样例可解析，README/HANDOFF/TODO 本地链接检查未发现失效目标。
 
 ### 未完成 / 下一步
 1. 对 A103–A107 与 B §§16–20 的映射做独立审查，并与 A110–A115 / B §§17–21 连读，避免重复或遗漏功能。
