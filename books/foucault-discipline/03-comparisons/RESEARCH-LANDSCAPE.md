@@ -101,6 +101,17 @@ Jeremy Dennis（2025 年在线发表，后列入相关卷期）的论文摘要�
 
 这条线值得纳入，但必须具体核查原书相关段落、美国监狱史、奴隶制与种族化刑罚的研究，不能只凭摘要就宣布福柯“忽视种族”或“整个理论失效”。[论文页面与摘要](https://journals.sagepub.com/doi/10.1177/21533687251377229)。
 
+### H. 一手史料已经出现一个可操作的试做入口
+
+本轮发现两组来自法国司法史数字资源 Criminocorpus/ENAP 的史料入口：
+
+- **1841 年 8 月 9 日监狱建筑通告**：[Criminocorpus 全文](https://criminocorpus.org/fr/legislation/textes-juridiques-lois-decre/textes-relatifs-aux-p/de-la-monarchie-de-juillet-a-1/9-aout-1841-circulaire-pour-l/)。本轮已直接核读 HTML 正文。通告同时以候审者的保护/“道德自由”来说明单人监禁，又规定中央检查室、不可见的观察与对囚犯和看守的监督；它也限制秘密监视的授权，并明确提到地方财政、机构规模和方案适用范围。这份文件能证明一种官方方案及其正当化语言，不能单独证明各地实际普及。
+- **1872 年启动的议会监狱调查**：[Criminocorpus：d’Haussonville 1874 年报告第六卷](https://criminocorpus.org/fr/ref/113/488/)，以及 [ENAP 调查介绍](https://www.enap.justice.fr/histoire/enquete-parlementaire-sur-le-systeme-penitentiaire-1872)。数字化原件入口标示完整扫描卷；本轮 PDF 解析未成功，因此尚未核读报告正文。ENAP 的导读描述了调查的范围和材料类型，但只能作为二手导航。
+
+两组材料可以构成一个有界的历史研究问题：**官方方案所设想的监禁、监督和个体化，如何在不同机构的实际运行中被实现、调整或落空？** 这条路径可以具体检验“规训计划”与“制度实践”之间的差距，不必先假设法国所有监狱都等同于全景敞视模型。
+
+详细的来源访问状态和限制见 [一手史料线索](../01-sources/PRIMARY-SOURCE-LEADS.md)；试做设计见 [1841–1874 案例计划](PILOT-CASE-1841-1874.md)。
+
 ## 四、首轮阅读优先级
 
 1. **优先一：** 2025 年开放获取的法国监狱史学争论综述。它把原始批评与福柯的回应放在同一材料链中，可帮助我们避免只读批评者或只读支持者。
