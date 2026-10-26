@@ -16,13 +16,15 @@
 - [全书论证架构](02-annotations/ARGUMENT-ARCHITECTURE.md)
 - [研究单位模板](02-annotations/UNIT-TEMPLATE.md)
 - [论证图谱规范](04-visuals/GRAPH-SPEC.md)
+- [微样本图谱 JSON](04-visuals/pilot/KG-P001-argument-network.json)
+- [微样本图谱 SVG](04-visuals/pilot/KG-P001-argument-network.svg)
 - [解释争议矩阵](03-comparisons/RESEARCH-MATRIX.md)
 - [验收标准](05-audit/ACCEPTANCE-CRITERIA.md)
 - [接手说明](00-control/HANDOFF.md)
 
 ## 初始微样本
 
-[KG-P001：善良意志开篇](02-annotations/pilot/KG-P001-good-will-opening.md)是方法试验的工作稿，使用 AA 4:393 的可读转录作为初始定位。它尚未完成 1785 初版交叉核对、独立内容审查或图谱视觉验收，不能当作冻结译文。
+[KG-P001：善良意志开篇](02-annotations/pilot/KG-P001-good-will-opening.md)是方法试验的工作稿，使用 AA 4:393 的可读转录作为初始定位。它已与另一份连续转录作初步对照，但尚未完成 1785 初版扫描交叉核对、独立内容审查或图谱独立视觉审查，不能当作冻结译文。
 
 ## 研究原则
 
