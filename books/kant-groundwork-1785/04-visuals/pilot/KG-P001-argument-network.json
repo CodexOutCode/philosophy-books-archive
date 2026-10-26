@@ -1,0 +1,121 @@
+{
+  "schema_version": "0.1",
+  "work": "Grundlegung zur Metaphysik der Sitten",
+  "unit_id": "KG-P001",
+  "status": "draft",
+  "source_anchors": [
+    {
+      "source_id": "K-PRI-01",
+      "edition": "Akademie-Ausgabe",
+      "location": "AA 4:393",
+      "url": "https://korpora.org/Kant/aa04/393.html",
+      "verification": "page and opening paragraph spot-checked; not full edition collation"
+    },
+    {
+      "source_id": "K-PRI-04",
+      "edition": "Project Gutenberg transcription",
+      "location": "First section opening",
+      "url": "https://projekt-gutenberg.org/authors/immanuel-kant/books/grundlegung-zur-metaphysik-der-sitten/chapter/3/",
+      "verification": "opening and surrounding text compared; spelling normalized"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "KG-P001-N1",
+      "type": "text_claim",
+      "label": "善良意志的特殊地位",
+      "statement": "康德在开篇提出，善良意志是唯一能够不受限制地被认为是善的对象。",
+      "status": "under_review",
+      "source_anchors": ["K-PRI-01:AA4:393"],
+      "unit_ids": ["KG-P001"],
+      "notes": "此处记录文本主张，不代表本项目已判定其论证成功。"
+    },
+    {
+      "id": "KG-P001-N2",
+      "type": "text_claim",
+      "label": "才能与幸运条件",
+      "statement": "才能、性情和幸运条件在某些方面有价值或可取。",
+      "status": "under_review",
+      "source_anchors": ["K-PRI-01:AA4:393"],
+      "unit_ids": ["KG-P001"],
+      "notes": "须与下一节点一起阅读，不能孤立成康德否定一切能力或幸福。"
+    },
+    {
+      "id": "KG-P001-N3",
+      "type": "text_claim",
+      "label": "价值的条件性",
+      "statement": "当意志不善时，上述才能、性情和幸运条件可能变得极坏或有害。",
+      "status": "under_review",
+      "source_anchors": ["K-PRI-01:AA4:393"],
+      "unit_ids": ["KG-P001"],
+      "notes": "这是开篇的比较材料之一，不应被扩张为任何能力都必然有害。"
+    },
+    {
+      "id": "KG-P001-N4",
+      "type": "implicit_premise",
+      "label": "条件性价值的推理桥梁",
+      "statement": "如果某物的价值会随意志如何使用它而转为有害，那么它不具备善良意志被赋予的那种无条件价值。",
+      "status": "draft",
+      "source_anchors": ["K-PRI-01:AA4:393"],
+      "unit_ids": ["KG-P001"],
+      "notes": "这是研究者的初步重构，不是康德在该处逐字陈述的前提；须测试其是否足以支持唯一性主张。"
+    },
+    {
+      "id": "KG-P001-N5",
+      "type": "open_question",
+      "label": "唯一性是否得到充分支持",
+      "statement": "从才能、性情与幸运条件的例子，是否足以推出善良意志是唯一无条件的善？",
+      "status": "draft",
+      "source_anchors": ["K-PRI-01:AA4:393"],
+      "unit_ids": ["KG-P001"],
+      "notes": "需要结合整段论证和后文，而不是只凭开篇一句定论。"
+    }
+  ],
+  "edges": [
+    {
+      "id": "KG-P001-E1",
+      "from": "KG-P001-N2",
+      "to": "KG-P001-N4",
+      "type": "supports",
+      "rationale": "提供被比较对象在一定方面有价值的背景。",
+      "source_anchors": ["K-PRI-01:AA4:393"],
+      "status": "draft",
+      "scope_note": "单独不足以建立价值的条件性。"
+    },
+    {
+      "id": "KG-P001-E2",
+      "from": "KG-P001-N3",
+      "to": "KG-P001-N4",
+      "type": "supports",
+      "rationale": "说明上述对象的价值可能因意志不善而变为有害。",
+      "source_anchors": ["K-PRI-01:AA4:393"],
+      "status": "draft",
+      "scope_note": "文本例子与研究者重构的桥梁必须分开。"
+    },
+    {
+      "id": "KG-P001-E3",
+      "from": "KG-P001-N4",
+      "to": "KG-P001-N1",
+      "type": "supports",
+      "rationale": "将条件性价值与善良意志的无条件价值进行比较。",
+      "source_anchors": ["K-PRI-01:AA4:393"],
+      "status": "draft",
+      "scope_note": "此关系尚未证明该推理足以支持“唯一性”。"
+    },
+    {
+      "id": "KG-P001-E4",
+      "from": "KG-P001-N5",
+      "to": "KG-P001-N4",
+      "type": "objects_to",
+      "rationale": "质疑从有限比较例子到强唯一性结论之间的推理是否充分。",
+      "source_anchors": ["K-PRI-01:AA4:393"],
+      "status": "draft",
+      "scope_note": "这是待审问题，不是已经解决的反驳。"
+    }
+  ],
+  "notes": [
+    "This graph is a draft derived from the pilot note, not an independently audited interpretation.",
+    "Graph edges are argument-reconstruction hypotheses, not causal relations.",
+    "Do not count this micro-sample as completion of AA 4:393-400 or of the first section."
+  ]
+}
