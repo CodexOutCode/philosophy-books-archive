@@ -96,3 +96,12 @@ A/B 共同开场的暂定译法：
 2. 将 A 版过渡段与 B §14 的 Locke/Hume 相关部分建立交叉表，专门记录跨节边界移动。
 3. 再进入 A 的“再生综合”与 B §24 的生产性想象力比较。
 4. 对关键差异回到原版扫描，未核验前保持 OPEN 状态。
+
+
+## 8. 页码边界校正（2026-10-26）
+
+逐页核对 A 版图像链接后的印刷页转录，确认：A92 页出现“过渡到范畴的先验演绎”标题；A93–A94 继续该过渡；A95 已开始第二节“经验可能性的先天根据”。因此，本项目的正确宏观锚点是 A84–A91（A92 为过渡标题起点）对应 B §13 的主要功能，A92–A94 对应 B §14；A95 起进入 A 版第二节。不能再将 A95–A98 写成过渡段。A92、A93、A94、A95 的逐页入口分别见 Wikisource：
+- https://de.wikisource.org/wiki/Seite:Kant_Critik_der_reinen_Vernunft_092.png
+- https://de.wikisource.org/wiki/Seite:Kant_Critik_der_reinen_Vernunft_093.png
+- https://de.wikisource.org/wiki/Seite:Kant_Critik_der_reinen_Vernunft_094.png
+- https://de.wikisource.org/wiki/Seite:Kant_Critik_der_reinen_Vernunft_095.png
