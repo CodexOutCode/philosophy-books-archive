@@ -12,15 +12,17 @@
 4. [版本与来源政策](01-sources/EDITION-AND-ACCESS.md)：版本差异、来源层级、合法访问边界。
 5. [版本与全文访问检索日志](01-sources/ACCESS-SEARCH-LOG.md)：中文版本候选、英译本预览与访问状态。
 6. [文献台账](01-sources/LITERATURE-REGISTER.md)：来源用途、实际访问层级与下一步。
-7. [暂定章节结构与定位规则](01-sources/STRUCTURE-AND-LOCATORS.md)：先有可复核的定位，再有批注。
-8. [批注数据规范](02-annotations/ANNOTATION-SCHEMA.md)：所有研究卡使用统一字段。
-9. [历史与理论审查协议](03-comparisons/CRITIQUE-PROTOCOL.md)：历史命题、概念命题、因果推论分别检验。
-10. [研究史地图](03-comparisons/RESEARCH-LANDSCAPE.md)：当前主要争论、开放研究与证据边界。
-11. [争论地图](03-comparisons/DEBATE-MAP.md)：逐项核验问题、竞争解释和所需证据。
-12. [论证图规范](04-visuals/GRAPH-SPEC.md)：可编辑图源、节点/边语义与渲染验收。
-13. [独立验收规范](05-audit/ACCEPTANCE.md)：G1–G4 四门，不把局部完成冒充全书完成。
-14. [阅读路线](READING-ROUTE.md)：按原书论证顺序阅读，而非按提交批次阅读。
-15. [交接记录](HANDOFF.md)：当前状态与下一步。
+7. [一手史料线索](01-sources/PRIMARY-SOURCE-LEADS.md)：1841 年监狱建筑通告与 1872 年议会调查。
+8. [暂定章节结构与定位规则](01-sources/STRUCTURE-AND-LOCATORS.md)：先有可复核的定位，再有批注。
+9. [批注数据规范](02-annotations/ANNOTATION-SCHEMA.md)：所有研究卡使用统一字段。
+10. [历史与理论审查协议](03-comparisons/CRITIQUE-PROTOCOL.md)：历史命题、概念命题、因果推论分别检验。
+11. [研究史地图](03-comparisons/RESEARCH-LANDSCAPE.md)：当前主要争论、开放研究与证据边界。
+12. [争论地图](03-comparisons/DEBATE-MAP.md)：逐项核验问题、竞争解释和所需证据。
+13. [试做案例：1841–1874](03-comparisons/PILOT-CASE-1841-1874.md)：用官方方案和议会调查区分计划与实践。
+14. [论证图规范](04-visuals/GRAPH-SPEC.md)：可编辑图源、节点/边语义与渲染验收。
+15. [独立验收规范](05-audit/ACCEPTANCE.md)：G1–G4 四门，不把局部完成冒充全书完成。
+16. [阅读路线](READING-ROUTE.md)：按原书论证顺序阅读，而非按提交批次阅读。
+17. [交接记录](HANDOFF.md)：当前状态与下一步。
 
 ## 本项目的基本承诺
 
