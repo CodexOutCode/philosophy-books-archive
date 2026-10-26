@@ -109,3 +109,7 @@
 - [A/B 版先验演绎结构交叉表 CSV](01-sources/pilot-b-argument-crosswalk.csv)
 
 补充研究文档用于深化既有工作台，不替代章程、唯一 TODO、底本政策或验收日志。
+- [A103–A107 认取综合与 B §§16–20 论证依赖审计](02-research/pilot-b-recognition-vs-b16-b20.md)
+- [认取综合功能交叉表 CSV](01-sources/pilot-b-recognition-b16-b20-crosswalk.csv)
+
+D6 来源状态补充：A100–A107 的 Wikisource 印刷页图像已目视检查；B 版 AA III pp.108–115 转录已核读。BBAW B 版原版扫描仍未目视核验。详见 [来源登记](01-sources/SOURCE-REGISTER.md) 与 [原文访问状态](01-sources/text-access-status.md)。
