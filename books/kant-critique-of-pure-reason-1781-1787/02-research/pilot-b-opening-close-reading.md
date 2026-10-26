@@ -105,3 +105,15 @@ A/B 共同开场的暂定译法：
 - https://de.wikisource.org/wiki/Seite:Kant_Critik_der_reinen_Vernunft_093.png
 - https://de.wikisource.org/wiki/Seite:Kant_Critik_der_reinen_Vernunft_094.png
 - https://de.wikisource.org/wiki/Seite:Kant_Critik_der_reinen_Vernunft_095.png
+
+
+## 9. 段落级交叉表（当前版本）
+
+机器可读账本已建立：[A/B 开场段落交叉表 CSV](../01-sources/pilot-b-opening-paragraph-crosswalk.csv)。本轮按实际印刷页边界进一步细分：
+- A84 的法律类比开场 ↔ B §13 / AA III 99；
+- A85 对先验演绎与经验获得说明的区分 ↔ B §13 / AA III 100–101；
+- A86–A91 的经验获得史、空间/时间与范畴的区别、范畴客观有效性问题 ↔ B §13 及相关材料；
+- A92 页出现过渡标题，A92–A94 是过渡段 ↔ B §14 / AA III 104–106；
+- A95 已进入第二节，先提出可能经验的先天条件；B §15 则从结合的自发性开始。
+
+这里有一个重要边界：B §13 本身已包含对经验性来源说明的批评，B §14 又继续出现 Locke/Hume 相关的历史评述；因此不能把它简化成“Locke 讨论整体从 A 第一节搬到 B §14”。更稳妥的结论是：两版的相关论述在节边界、段落组织和论证铺陈上存在差异，具体对应关系仍待逐段核验。
