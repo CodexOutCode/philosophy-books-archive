@@ -33,7 +33,7 @@
 
 ### 本轮直接核读得到的内容
 
-1. **1853 年政策转向及执行后果。** 第六卷引言回顾，1853 年一份内政部通告要求放弃单人监禁，改用分区共同监禁。印刷页 77–78（PDF 页 74–76）进一步声称，分区制度没有被稳定、认真地普遍落实，原先建成的单人牢房却逐渐改作共同工场或多人寝室；拥挤时有牢房容纳两人甚至三人的情况。
+1. **1853 年政策转向及执行后果。** 第六卷引言回顾 1853 年中央政策转向；印刷页 77–78（PDF 页 74–76）声称，分区制度没有被稳定、全面落实，部分原本为单人监禁设计的牢房后来改作共同工场或多人寝室，拥挤时甚至容纳两三人。现已找到并直接核读 [1853 年 8 月 17 日 Persigny 通告全文](https://criminocorpus.org/en/landmarks/textes-juridiques-lois-decre/textes-relatifs-aux/p/de-la-monarchie-de-juillet-a-1/circulaire-du-17-aout-1853/)，可将第六卷的回顾与政策原文对读。
 2. **单人隔离的实际范围有限且不均。** 同一部分称，调查时持续实施隔离的只剩若干特定机构或特定类别，例如 Mazas、Conciergerie、La Santé 的部分类别，以及 Tours 的女性区。该名单是委员会的报告判断，仍需对照各机构原始报告，不应当作已完成的全国普查。
 3. **行政体系并非完全统一。** 印刷页 40–41（PDF 页 38–39）讨论不同监狱机构分属内政、海军、战争部门及阿尔及利亚的独立管理路径；报告特别指出，阿尔及利亚的民事监狱不受内政部一般监狱督察体系管理，中央当局难以了解其实际管理情况。
 4. **临时拘留场所必须与服刑监狱分开统计。** 印刷页 55–57（PDF 页 53–55）称，1869 年有 2,281 处 *dépôts ou chambres de sûreté*，相关拘留日数为 200,554 天、所列看守人数为 627；相关费用数字不包含巴黎警察总局的大型拘留场所。报告还批评部分大城市临时拘留空间拥挤、设施简陋、不同法律身份者被混在一起。这些场所不是服刑监狱，极端场景也不能自动代表全部机构。
@@ -47,8 +47,8 @@
 
 ### 本轮直接核读得到的内容
 
-1. **1853 年政策的财政解释。** 印刷页 23–25（PDF 页 23–25）转录了一份由 Persigny 于 1853 年 8 月 17 日发给各省长的通告，理由包括单人监禁建设成本高、许多省份无法独立负担，因此政府转向按区域分隔的共同监禁。
-2. **政策日期需要回查原件。** d’Haussonville 第六卷引言另提到 1853 年 4 月 19 日的通告。现阶段不能假定 4 月与 8 月是同一份文件；需要分别寻找原始通告并核对效力和适用对象。
+1. **1853 年政策的财政与行政解释。** 印刷页 23–25（PDF 页 23–25）转录了 Persigny 于 1853 年 8 月 17 日发给各省长的通告。其原文现可在 [Criminocorpus 逐字文本](https://criminocorpus.org/en/landmarks/textes-juridiques-lois-decre/textes-relatifs-aux/p/de-la-monarchie-de-juillet-a-1/circulaire-du-17-aout-1853/) 与 [ENAP 扫描原件](https://www.enap.justice.fr/sites/default/files/histoire_parcours_10_encellulement_circulaire_17aout1853_de_persigny.pdf)核对。通告明确提到此前的 **1853 年 5 月 4 日通告**，并称多数省份无力独自承担细胞式监禁的成本；政府决定一般转向按类别分区，但仍允许在特殊情形下使用隔离牢房。
+2. **4 月 19 日的引用仍未解决。** d’Haussonville 第六卷引言另提到 1853 年 4 月 19 日。由于 8 月 17 日通告明确回指 5 月 4 日通告，时间线至少包含 5 月与 8 月两个节点；4 月 19 日究竟是另一份文件、不同政策阶段还是报告中的日期/转录问题，仍需回查第六卷对应原文及同期法令汇编，不能直接把它当作与 8 月 17 日互相矛盾的日期。
 3. **地方反对并非不存在。** 第七卷记载塞纳省和塞纳-瓦兹省等地方机构仍支持单人监禁，并保留/继续建设部分相关设施。此类例外意味着中央政策变化并没有让地方实践同步、整齐地改变。
 4. **健康与死亡率争论。** 印刷页 55–56（PDF 页 54–55）使用 Mazas、La Roquette、La Santé 等机构的死亡率比较，主张单人监禁有较好的卫生表现；报告同时承认早期比较材料不完整、时间跨度较短。该卷本身是支持改革的论证，需回读统计表、样本、收押人群、机构条件与统计定义，不能直接把其结论当作现代医学意义上的因果证明。
 5. **来源性质与限制。** Bérenger 的报告是政策论证的一部分，而非中立的最终裁决。它既提供当时改革者如何使用统计与卫生话语的证据，也需要接受证据质量审查。
@@ -59,14 +59,27 @@
 
 ENAP 说明，该调查包含大量报告、证词、法院答复和调查问卷，并提供分卷目录及全文 PDF。页面的概览同时出现“六卷”和“八卷”两种卷数描述，因此引用时应以具体卷册题名和数字化文件为准，不要未经核对就把不同目录说法合并。
 
-## PS-05：原始历史争论——Jacques Léonard 1977 年评论
+## PS-05：1853 年 8 月 17 日 Persigny 通告——政策转向的一手文本
+
+**原文题名：** *Circulaire relative à la construction et à l’appropriation des prisons départementales. Questions et programme à soumettre aux conseils généraux à ce sujet*, signée F. de Persigny, ministre de l’Intérieur, 17 août 1853.  
+**来源：** [Criminocorpus 逐字文本](https://criminocorpus.org/en/landmarks/textes-juridiques-lois-decre/textes-relatifs-aux/p/de-la-monarchie-de-juillet-a-1/circulaire-du-17-aout-1853/) · [ENAP 扫描 PDF](https://www.enap.justice.fr/sites/default/files/histoire_parcours_10_encellulement_circulaire_17aout1853_de_persigny.pdf) · [Criminocorpus 历史背景说明](https://criminocorpus.org/en/expositions/anciennes/prisons/histoire-des-prisons-de-lille/articles/la-construction-des-prisons-en-france-au-19e-de-longues-hesitations/)
+
+### 本轮直接核读得到的内容
+
+1. **文件自身确认了更早的 5 月 4 日通告。** 8 月 17 日文本开头说，它依据年度监狱督察报告以及“对我上月 4 日通告的答复”作出。因而，8 月 17 日并非唯一政策节点；d’Haussonville 第六卷引言提到的 4 月 19 日仍需单独核对。
+2. **原文给出全国机构的分类隔离状况。** 通告称，在 396 所 *maisons d’arrêt, de justice et de correction* 中，除细胞式监狱外，只有 60 所实现了法律所要求的分类分隔；166 所的分区隔离不完整，其余机构则完全没有分隔。这里的“60 所”是“除细胞式监狱以外”实现分隔的机构数，不能误读为全国细胞式监狱总数。
+3. **政策改变不是“所有牢房立即废除”。** 原文称政府放弃将细胞式监禁作为一般制度，转而采用按类别分区的方式；同时允许在特殊情况下保留少数单人隔离室。
+4. **正当化理由并不单一。** 通告将成本高昂、许多省份无法独立承担费用、长期未能完成法定分隔、道德与纪律要求以及宗教设施不足放在同一政策文本中。它同时要求各省立即推进分区改善并考虑设置礼拜堂。
+5. **证据边界。** 这是中央政府的规范性文件，所列 396 所机构的状况来自督察报告与地方答复；它可以直接证明中央政府在 1853 年如何诊断问题和调整政策，却不是对每所监狱的独立现场核验。要判断执行结果，仍须核对地方机构材料与后来的议会调查。
+
+## PS-06：原始历史争论——Jacques Léonard 1977 年评论
 
 **文献：** Jacques Léonard, “L’historien et le philosophe : À propos de *Surveiller et punir. Naissance de la prison*,” *Annales historiques de la Révolution française*, no. 228 (1977), pp. 163–181。  
 **来源：** [Persée 开放页面与全文检索入口](https://www.persee.fr/doc/ahrf_0003-4436_1977_num_228_1_4050)
 
 本轮直接核读了文章开头（印刷页 163–164 的可见文本）。Léonard 明确承认福柯的作品给历史研究带来新的问题，并表示自己无法在一篇短评中裁决全书所有主张；他计划列举专业历史学家可能提出的批评，同时总结这本书的积极贡献。因此不能把他的文章预先简化成“历史学家否定福柯”。当前尚未完成全文逐页阅读。
 
-## PS-06：福柯的回应及 1978 年圆桌讨论
+## PS-07：福柯的回应及 1978 年圆桌讨论
 
 **书目入口：** Michelle Perrot (ed.), *L’Impossible prison: recherches sur le système pénitentiaire au XIXe siècle* (Paris: Seuil, 1980)。Google Books 目录将 Michel Foucault 的 “La poussière et le nuage” 列于第 29–39 页，1978 年 5 月 20 日圆桌讨论列于第 40–56 页。  
 **入口：** [Google Books 书目与目录](https://books.google.com/books/about/L_impossible_prison.html?id=J-FRAQAAIAAJ)
