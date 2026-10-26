@@ -105,3 +105,17 @@ The close reading in [pilot-b-opening-close-reading.md](pilot-b-opening-close-re
 - The transition beginning with the two possible relations between representation and object is highly parallel in A and B §14.
 - Thematically related material on Locke’s empirical derivation and the status of causal necessity is organized across section boundaries differently: A places relevant discussion before its transition heading, while B’s related critique continues after §14 has begun. Therefore the section map must permit cross-boundary correspondences rather than equating A section I with B §13 only.
 - The A/B difference is presently best described as a mixture of near-verbatim shared formulations and structural reorganization; exact variants and the effect of moving passages remain open.
+
+
+## D5 refinement｜A100–A107 与 B §§24、26
+
+新增 [再生综合与生产性想象力研究备忘录](pilot-b-reproduction-synthesis-vs-b24.md) 及 [CSV 交叉表](../01-sources/pilot-b-reproduction-b24-crosswalk.csv)。
+
+宏观映射需作如下细化：
+- A100–A101：经验联想及其对现象规则性的预设；
+- A101–A102：纯粹先验的再生/再现条件、线/时间/数的连续表象；
+- A103–A107：认取、对象概念与规则；
+- B §24：生产性/形象综合与经验性再生想象力的明确区分；
+- B §26：经验领会综合、知觉与范畴条件。
+
+当前映射标记为“结构性重分配假说”。A 的纯粹先验再生综合与 B 的生产性想象力之间是否逐项等同，仍属开放问题；§26 也不能被简单视为 A 再生综合的替代章节。
