@@ -10,13 +10,14 @@
 2. [专用工作流](00-control/WORKFLOW.md)：从底本、定位、细读到独审与发布。
 3. [唯一长期 TODO](00-control/TODO.md)：任务依赖、状态、交付与验收。
 4. [版本与来源政策](01-sources/EDITION-AND-ACCESS.md)：版本差异、来源层级、合法访问边界。
-5. [暂定章节结构与定位规则](01-sources/STRUCTURE-AND-LOCATORS.md)：先有可复核的定位，再有批注。
-6. [批注数据规范](02-annotations/ANNOTATION-SCHEMA.md)：所有研究卡使用统一字段。
-7. [历史与理论审查协议](03-comparisons/CRITIQUE-PROTOCOL.md)：历史命题、概念命题、因果推论分别检验。
-8. [论证图规范](04-visuals/GRAPH-SPEC.md)：可编辑图源、节点/边语义与渲染验收。
-9. [独立验收规范](05-audit/ACCEPTANCE.md)：G1–G4 四门，不把局部完成冒充全书完成。
-10. [阅读路线](READING-ROUTE.md)：按原书论证顺序阅读，而非按提交批次阅读。
-11. [交接记录](HANDOFF.md)：当前状态与下一步。
+5. [版本与全文访问检索日志](01-sources/ACCESS-SEARCH-LOG.md)：中文版本候选、英译本预览与访问状态。
+6. [暂定章节结构与定位规则](01-sources/STRUCTURE-AND-LOCATORS.md)：先有可复核的定位，再有批注。
+7. [批注数据规范](02-annotations/ANNOTATION-SCHEMA.md)：所有研究卡使用统一字段。
+8. [历史与理论审查协议](03-comparisons/CRITIQUE-PROTOCOL.md)：历史命题、概念命题、因果推论分别检验。
+9. [论证图规范](04-visuals/GRAPH-SPEC.md)：可编辑图源、节点/边语义与渲染验收。
+10. [独立验收规范](05-audit/ACCEPTANCE.md)：G1–G4 四门，不把局部完成冒充全书完成。
+11. [阅读路线](READING-ROUTE.md)：按原书论证顺序阅读，而非按提交批次阅读。
+12. [交接记录](HANDOFF.md)：当前状态与下一步。
 
 ## 本项目的基本承诺
 
