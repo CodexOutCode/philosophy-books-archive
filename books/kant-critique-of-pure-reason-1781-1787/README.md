@@ -113,3 +113,8 @@
 - [认取综合功能交叉表 CSV](01-sources/pilot-b-recognition-b16-b20-crosswalk.csv)
 
 D6 来源状态补充：A100–A107 的 Wikisource 印刷页图像已目视检查；B 版 AA III pp.108–115 转录已核读。BBAW B 版原版扫描仍未目视核验。详见 [来源登记](01-sources/SOURCE-REGISTER.md) 与 [原文访问状态](01-sources/text-access-status.md)。
+
+D8｜§26 缺口审计补充：
+- [D8 局部论证图（13 节点/10 条边，未渲染）](04-visuals/pilot-b-d8-argument-map.json)
+- [竞争解释矩阵](03-comparisons/RESEARCH-MATRIX.md) 新增 §26 形式直观与客观有效性争议。
+- 来源登记新增 A116–A130 页图样本、B AA III 115–129 转录及两份 SEP 解释综述；BBAW B 版原版页图仍未目视核验。
