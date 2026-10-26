@@ -186,3 +186,9 @@ A115 的转折侧重整合三种认识来源；B §21 的转折侧重划出第�
 
 ### 下一步
 取得 McLear 全文或合法作者稿，比较其两种统一方案与 Dufour 的解释；对“即使承认时空形式和领会综合，是否仍可能存在不依赖范畴的直观统一”做反例测试。BBAW B 版原版页图、完整 A/B 逐句校勘、独立内容审查和真实图谱渲染仍未完成。
+
+### D9 验证回读（2026-10-27）
+- 7 份 CSV 全部结构有效：字段数一致、无重复 ID、无未闭合引号；新建 §26 审计表为 11 行。
+- D8 图谱 JSON 可解析：13 个节点、10 条边；无重复节点/边 ID、无缺失端点、所有 source_refs 均存在于来源登记。
+- README、HANDOFF、TODO、ACCEPTANCE-LOG、SOURCE-REGISTER 与 GRAPH-SCHEMA 的本地 Markdown 链接检查未发现失效目标。
+- PR #40 当前 REST 状态为 Open + Draft，32 个文件全部在独立项目目录；mergeable=true、mergeable_state=clean，main...head ahead 167 / behind 0。status API 仍为 pending、计数 0；workflow runs 为 0。故“clean”只表示 GitHub 当前可合并性判断，不代表 CI 已通过或内容已验收。
