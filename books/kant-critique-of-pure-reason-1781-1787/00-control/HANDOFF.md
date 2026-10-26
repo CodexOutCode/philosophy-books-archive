@@ -191,4 +191,4 @@ A115 的转折侧重整合三种认识来源；B §21 的转折侧重划出第�
 - 7 份 CSV 全部结构有效：字段数一致、无重复 ID、无未闭合引号；新建 §26 审计表为 11 行。
 - D8 图谱 JSON 可解析：13 个节点、10 条边；无重复节点/边 ID、无缺失端点、所有 source_refs 均存在于来源登记。
 - README、HANDOFF、TODO、ACCEPTANCE-LOG、SOURCE-REGISTER 与 GRAPH-SCHEMA 的本地 Markdown 链接检查未发现失效目标。
-- PR #40 当前 REST 状态为 Open + Draft，32 个文件全部在独立项目目录；mergeable=true、mergeable_state=clean，main...head ahead 167 / behind 0。status API 仍为 pending、计数 0；workflow runs 为 0。故“clean”只表示 GitHub 当前可合并性判断，不代表 CI 已通过或内容已验收。
+- PR #40 当前为 Open + Draft，32 个文件全部在独立项目目录。上一 head 曾返回 mergeable=true / clean，但后续控制文档提交后，最新 REST 再次返回 mergeable_state=unknown / mergeable=null；compare 仍 behind 0，merge base 与 PR base 相同。status API 为 pending、计数 0，workflow runs 为 0。可合并状态尚未稳定；这不是已确认冲突，也不是 CI 通过证据。
