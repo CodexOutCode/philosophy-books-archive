@@ -15,10 +15,3 @@
 电子转录可作为暂用研究底本。原页数字异文仅限制局部断言，不阻主体阅读；指定中文版本/页35未提供，不假对齐。N32远端验收后结束本轮，不默认无限新编号；长期未完事项明确保留。
 
 发布状态：本提交是合并前冻结快照，不表示研究仍在后台运行。最终远端验收请在本仓库标题为“N32：方法与对象范围24句及本轮最终整合”的PR查看验收评论；完成正常合并和main全文件核验后本轮关闭。只保留明确编号的开放事项，不自动开始新阶段。
-
-## 福柯《规训与惩罚》研究工作台
-
-[项目入口](books/foucault-discipline/README.md)｜[项目章程](books/foucault-discipline/00-control/PROJECT-CHARTER.md)｜[专用工作流](books/foucault-discipline/00-control/WORKFLOW.md)｜[长期 TODO](books/foucault-discipline/00-control/TODO.md)｜[阅读路线](books/foucault-discipline/READING-ROUTE.md)
-
-状态：已选定《规训与惩罚》，目前处于立项与方法设计阶段。底本、中文译本和实际阅读范围尚待确认；当前目录是研究计划，不代表原典细读或历史核验已经完成。此项目与《乌合之众》保持独立，继承证据纪律但使用适合福柯历史叙述、概念分析和史学争论的专用工作流。
-
