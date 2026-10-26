@@ -106,3 +106,25 @@
 - PR #40 仍保持 Open + Draft；本轮未合并、未关闭，也未修改分支保护或 Actions 设置。
 - 先前发现的 CSV 完整性问题已修复：删除重复 D-012、修正 XW-07 列数并补入 XW-08、为重复来源编号重新编号。
 - CSV/JSON 复检已完成：5 份 CSV 字段数一致、无重复 ID/未闭合引号，argument-sample.json 可解析。PR #40 有 28 个变更文件；compare main 显示 ahead 110 / behind 0，但 PR 元数据目前返回 mergeable=false，与 base/merge-base 相同的比较结果不一致。保持 Draft、不合并，后续须重新核对 GitHub 页面上的可合并状态。由于每次提交都会改变 head SHA，交接时应从 PR 页面重新读取实时 SHA，而不依赖文档内的旧值。当前无 workflow run / status check 返回，不能声称 CI 通过。
+
+## D6｜A 版认取综合与 B §§16–20（2026-10-26）
+
+新增：
+- [认取综合与 B §§16–20 论证依赖审计](../02-research/pilot-b-recognition-vs-b16-b20.md)
+- [认取综合功能交叉表 CSV](../01-sources/pilot-b-recognition-b16-b20-crosswalk.csv)
+
+本轮实际核对：
+- A100–A107 的 Wikisource 印刷页扫描图像已逐页打开并目视检查。A103 标题进入“概念中的认取综合”；A104–A106 讨论对象 = X、规则、必要再现与概念；A107 区分经验性内感状态与先验统觉。
+- B 版《学院版》卷 III pp.108–115 的转录已核读，覆盖 §§16–20 与 §21 注。B 版原版扫描页图仍未目视核验。
+- 论证映射的关键发现：A 的认取综合将连续再现、对象规则与统觉统一放在一段连续论证中；B 把相关任务拆分到 §§16–20 的统觉、对象性、判断与范畴。此映射与 A110–A115 存在功能重叠，不能强行设为排他的一对一对应。
+- B §21 注把前述证明称为演绎的开端，并指向 §26 对我们感性直观中经验综合的后续说明；不可把 B §20 当成完整演绎终点。
+
+### PR 安全状态（D6）
+- PR #40 仍为 Open + Draft；本轮没有合并、关闭或改变分支保护/Actions 设置。
+- 最新一次回读时，30 个变更文件均位于 `books/kant-critique-of-pure-reason-1781-1787/` 独立目录。D6 新增研究文档和 CSV，并更新来源登记、访问状态、README 与 TODO；完成后必须再读实时 PR 文件数和 head SHA。
+- GitHub REST 此次返回 `mergeable_state=unknown`、`mergeable=null`；比较 `main...research/kant-critique-a-b-plan` 为 ahead 121 / behind 0，merge base 与 PR base 相同。早先的 connector 响应曾给出 `mergeable=false`，但与 REST 的 unknown 状态不一致，故不将其解释为已确认冲突，也不冒险合并。
+- 当前没有 workflow runs 或 status checks，status API 返回 pending 且 count=0。这不代表 CI 通过，也不是已发现的失败工作流；应保持 Draft，直到远端状态可确认。
+- 所有 CSV 结构复检通过（5 份 CSV 字段数一致、无重复 ID/未闭合引号）；图谱样例 JSON 可解析。D6 新增 CSV 也须纳入下一轮复检。
+
+### 下一步唯一主线
+连读 A103–A107 与 A110–A115，再对照 B §§17–21，检查对象性、判断与范畴桥梁是否需要额外前提；之后再回到 B §26 的完成条件。独立审查与 B 版原版页图核验仍未完成，不能冻结底本政策或宣布 Pilot B 验收通过。
