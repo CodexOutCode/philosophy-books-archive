@@ -16,6 +16,7 @@
 | LIT-10 | Jeremy Dennis (2025 年在线发表), “Policing Black Data: The Semiology of Carcerality and Slavery in Michel Foucault’s Discipline and Punish.” [SAGE 期刊页](https://journals.sagepub.com/doi/10.1177/21533687251377229) | 检查奴隶制、种族化监禁与 Walnut Street Prison 的历史语境 | 本轮仅读取摘要和书目信息；全文访问状态待核 | 先定位《规训与惩罚》相关段落，再检验批评者所说的遗漏及其后果 |
 | LIT-11 | “Prisons on the Edge: Perspectives on the Late Medieval and Early Modern History of Confinement in the Francosphere.” [Oxford Academic](https://academic.oup.com/ehr/article/139/598-599/868/7721071) | 较新的监禁史研究，回看福柯模式、刑罚并存与 Spierenburg 的替代时间线 | 本轮核对了相关页面可见段落；全文访问状态待核 | 抽取其引用的具体历史研究，判断哪些能直接检验福柯的分期 |
 | LIT-12 | Jacques Léonard (1977), “L’historien et le philosophe : À propos de *Surveiller et punir. Naissance de la prison*.” [Persée 开放页面](https://www.persee.fr/doc/ahrf_0003-4436_1977_num_228_1_4050) | 直接核读法国历史学界对福柯的原始评论；避免仅依赖后来的综述概括争论 | 开放页面；本轮直接核读印刷页 163–164 的可见文本，尚未完成 163–181 页全文阅读。开头承认福柯的研究贡献，也说明作者无法裁决全书全部主张 | 继续逐页读取文章可访问文本，记录其具体批评、肯定与证据范围；再与福柯《尘埃与云》及 1978 年圆桌讨论对读 |
+| LIT-13 | Bernard Sonnet, “Les prisons de Dijon aux XVIIIe et XIXe siècles,” *Mémoires de la Commission des Antiquités de la Côte-d’Or*, t. XXXIX (2000–2001), pp. 231–251. [第戎市图书馆开放 PDF](https://bm.dijon.fr/documents/MEMOIRES%20CACO/1832-2001/2000-2001-039-13-231-251-1964185.pdf) | 为“1841 设计—1853 政策变化—1855/56 工程调整”建立地方监狱案例；提供 Côte-d’Or 档案馆编号 | 本轮已直接读取 PDF 相关章节（印刷页 249–251）；作者指出第戎方案遵循 1841 年通告、含 200 间牢房与中央观察位置，后续工程受 1853 年制度改变影响。被引 A.D.C.O. 4N4/128、8M 档案尚未直接调阅；属于二手研究，不替代原始档案 | 先查 4N4/128 与 8M 的档案目录/可访问数字化件；再选一个条件可比的第二机构，避免仅凭一篇地方史论文定案 |
 
 ## 引用与状态规则
 
