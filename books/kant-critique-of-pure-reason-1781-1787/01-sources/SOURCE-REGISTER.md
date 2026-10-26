@@ -91,3 +91,12 @@ URL：https://kant-digital.bbaw.de/start.html
 - B 版 AA III pp.107–109：§15–16 的结合/综合与统觉统一开篇。
 - 以上是有限转录阅读，不是原版扫描逐页校勘，不代表整个先验演绎段落已读完。
 - 详细入口与限制见 [原文访问路径与来源状态](text-access-status.md) 和 [A/B 差异账本](a-b-difference-ledger.csv)。
+
+### 补充核对范围｜A84 与 B AA III 99/104
+
+本轮另读取：
+- A 版 A84 起法律类比转录：https://de.wikisource.org/wiki/Critik_der_reinen_Vernunft_(1781)/Erster_Abschnitt._Von_den_Principien_einer_Transscendent._Deduction_%C3%BCberhaupt
+- B 版 AA III p.99，§13：https://www.korpora.org/Kant/aa03/099.html
+- B 版 AA III p.104，§14：https://www.korpora.org/Kant/aa03/104.html
+
+初步观察：A84 起与 B §13 都用 quid iuris / quid facti 法律类比；B §14 有过渡段。该开场的逐字差异仍待核验，当前不能标为 SAME，也不能标为 A-only。
