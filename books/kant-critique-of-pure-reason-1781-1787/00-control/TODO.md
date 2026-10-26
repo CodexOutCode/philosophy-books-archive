@@ -14,18 +14,20 @@
 | K08 | P1 | 术语体系候选表 | K01 | TERMS.md | 每项有语境、备选、风险、状态和回链 | READY_FOR_REVIEW | 当前为候选词表，不是冻结词典 | 在 Pilot B 逐项验证 |
 | K09 | P1 | 全书论证架构草图 | K01 | ARGUMENT-ARCHITECTURE.md | 主线标为假说；关键桥梁、开放争议明确 | READY_FOR_REVIEW | 仅为导航，不是已证明的全书推导 | 由 Pilot B 逐边验证 |
 | K10 | P1 | 竞争解释矩阵 | K04 | RESEARCH-MATRIX.md | 区分原文解释、额外前提、竞争解释、批评、后期重述、当代讨论和接受史 | READY_FOR_REVIEW | 候选文献未全部核对具体章节/页码 | 试验范围冻结后做最小文献包 |
-| K11 | P1 | 可编辑图谱规范与样例 | K09 | GRAPH-SCHEMA.md、argument-sample.json | JSON 可解析；节点/边类型、语义、锚和状态明确 | READY_FOR_REVIEW | 样例明确标记为结构示例，不是已核验论证 | 内容研究完成后替换为真实小样 |
+| K11 | P1 | 可编辑图谱规范与样例 | K09 | GRAPH-SCHEMA.md、argument-sample.json、pilot-b-d8-argument-map.json | JSON 可解析；节点/边类型、语义、锚和状态明确 | IN_PROGRESS | D8 已建立 13 节点/10 条边的 §21—§26 局部论证图，标记为部分文本核对、未独立审查、未渲染 | 复检图谱结构与边的锚点；随后真实渲染并做视觉审查 |
 | K12 | P1 | 独立审计与验收标准 | 无 | ACCEPTANCE-CRITERIA.md | 原文、译文、论证、图谱、视觉、独立审计、Git 分开验收 | READY_FOR_REVIEW | 当前是规范文件，尚无试验通过记录 | 由首轮审查校准标准 |
 | K13 | P1 | 完成 Pilot B 原典研究 | K01-K05 | pilot dossier、差异卡、自译、图谱 | A/B 原文可复核；完整论证与竞争解释分层；范围内所有交付经独立审查 | OPEN | 已有转录层结构交叉表和竞争解释分叉；A100–A107 与 A110、A112–A115 的部分页图已目视检查（A111 图像待核）；B AA III 转录已核读；B 原版页图、完整 A/B 逐句校勘、译文样稿及独立审查仍未完成 | 连读 A115–A130 与 B §§21–27，检验 B §26 如何处理 §21 明确留下的“杂多如何先于知性综合而被给予”，并核对 A 第三节如何整合三种主观来源 |
 | K14 | P2 | 执行独立内容审计 | K13 | 独立审查记录 | 审查者未参与起草，实际阅读原文、译文、论证和来源 | OPEN | 尚未执行 | Pilot B 样稿完成后安排 |
 | K15 | P2 | 视觉审查 | K13 | 图谱渲染和视觉审查记录 | 真实渲染、实际查看；修订后重看受影响部分 | OPEN | 目前只有 JSON schema 示例，没有真实图谱渲染 | 仅在真实图谱完成后执行 |
 | K16 | P0 | Draft PR 更新与远端核验 | K01-K12 | PR #40、验收日志 | PR 文件清单、状态与未完成项一致；不自动合并 | IN_PROGRESS | 最近一次完整检查时 PR 为 Open + Draft、30 个变更文件且全部位于独立项目目录；compare main...head 为 ahead / behind 0，merge base 与 PR base 相同；REST 返回 mergeable_state=unknown / mergeable=null，先前 connector 的 false 状态不一致；workflow runs 与 status checks 均为 0。提交会改变 ahead 计数和 head SHA | 保持 Draft；不把 unknown 解释为失败或通过；下一次提交后重读实时状态，待状态可确认且独立审查完成后再决定是否转 Ready |
 | K17 | P2 | 比较最终中文呈现方案 | K13,K14 | 方案评估记录 | 以可读性、完整性、版本透明度、可核查性比较方案 | OPEN | 目前不选最终全书排版方式 | Pilot B 验收后再比较 |
-| K18 | P1 | 建立先验演绎 A/B 论证结构交叉表 | K13 | pilot-b-argument-crosswalk.md、pilot-b-argument-crosswalk.csv、pilot-b-opening-close-reading.md | 每个映射注明 A/B/AA 锚、功能、证据等级、解释争议和待核点；不强配段落 | IN_PROGRESS | 宏观、开场、再生综合与认取综合交叉表已建立；A100–A107、A110、A112–A115 页图已目视检查（A111 图像未核）；B AA III 转录已核读；完整逐句对照、B 原版页图和独立审查仍待完成 | D5 初稿已完成；下一步审计 A103–A107 与 B §§16–20 的重叠映射，并继续核对 A110–A115 与 B §§17–21，避免把功能映射误写成排他的一对一对应 |
+| K18 | P1 | 建立先验演绎 A/B 论证结构交叉表 | K13 | pilot-b-argument-crosswalk.md、pilot-b-argument-crosswalk.csv、pilot-b-opening-close-reading.md | 每个映射注明 A/B/AA 锚、功能、证据等级、解释争议和待核点；不强配段落 | IN_PROGRESS | 宏观、开场、再生综合与认取综合交叉表已建立；A100–A107、A110–A130 页图已目视检查（A111 已补核）；B AA III 115–129 转录已核读；完整逐句对照、B 原版页图和独立审查仍待完成 | D8 已完成 A116–A130 页图核验并核读 B AA III 115–129；§26 文本上明确声称补足 §21 缺口，但形式直观脚注与客观有效性桥接仍需独立审计 |
 
-| K19 | P1 | 比较 A 版再生综合与 B §§24、26 | K18 | pilot-b-reproduction-synthesis-vs-b24.md、pilot-b-reproduction-b24-crosswalk.csv | 分清经验联想、纯粹先验再现、生产性/形象综合与范畴制约的领会综合；记录竞争解释，不强配一对一 | IN_PROGRESS | D5 对照初稿已建立，A100–A107 页图已目视检查；B 版为 AA III 转录核读，B 原版页图与独立审查仍待完成 | 继续审查 A 第三节与 B §§21–27 的功能对应，检验 §26 是否完成 §21 的限制性承诺；保留对想象力/领会综合解释的竞争路线 |
+| K19 | P1 | 比较 A 版再生综合与 B §§24、26 | K18 | pilot-b-reproduction-synthesis-vs-b24.md、pilot-b-reproduction-b24-crosswalk.csv | 分清经验联想、纯粹先验再现、生产性/形象综合与范畴制约的领会综合；记录竞争解释，不强配一对一 | IN_PROGRESS | D5 对照初稿已建立，A100–A107 页图已目视检查；B 版为 AA III 转录核读，B 原版页图与独立审查仍待完成 | 继续审查 A116–A130 与 B §§22–27 的逐段功能对应，重点审计 §26 的空间/时间—领会综合—范畴有效性桥接；保留竞争解释 |
 
-| K20 | P1 | 审计 A103–A107 认取综合与 B §§16–20 | K18,K19 | pilot-b-recognition-vs-b16-b20.md、pilot-b-recognition-b16-b20-crosswalk.csv | 区分认取、统觉、对象性、判断和范畴；记录前提/结论与争议；允许与 A110–A115 重叠，不强配一对一 | IN_PROGRESS | 交叉表初稿已写入；A100–A107 页图已目视检查，B AA III 108–115 转录已核读；B 原版页图、完整 A/B 校勘和独立审查仍待完成 | D7 已连读 A110–A115 与 B §§17–21，确认 A115 是整合三种主观来源的章节转折，B §21 则明确标出第一步的边界；下一步读 A115–A130 与 B §§21–27，重点核验 §26 |
+| K20 | P1 | 审计 A103–A107 认取综合与 B §§16–20 | K18,K19 | pilot-b-recognition-vs-b16-b20.md、pilot-b-recognition-b16-b20-crosswalk.csv | 区分认取、统觉、对象性、判断和范畴；记录前提/结论与争议；允许与 A110–A115 重叠，不强配一对一 | IN_PROGRESS | A100–A107、A110–A130 页图已目视检查；B AA III 108–129 转录已核读，B 原版页图、完整 A/B 校勘和独立审查仍待完成 | D8 已确认 §21 明确标记证明缺口、§26 明确声称补足；下一步独立审计形式直观脚注和从时空直观到范畴客观有效性的推论 |
+
+| K21 | P1 | 审计 B §26 对 §21 缺口的补足及形式直观脚注 | K13,K18-K20 | D8 研究备忘录、RC-08–RC-10、pilot-b-d8-argument-map.json、RESEARCH-MATRIX.md | 分开判断文本上的完成声明与论证有效性；逐项标注空间/时间形式、领会综合、范畴统一、客观有效性桥梁；保留智性主义/非概念论分歧 | IN_PROGRESS | D8 文本层映射完成；形式直观脚注的推理充分性、代表性文献原文核对、独立审查与图谱渲染未完成 | 阅读 Dufour 2003、McLear 2015 及 SEP 所引相关研究原文，制作 §26 前提—桥梁—结论审计表 |
 
 ## 固定阶段终点
 本阶段目标是建立研究工作台和明确下一项原典核验任务；不宣称完成全书校勘、全书翻译或现代研究系统综述。遇到新问题时新增 TODO，不扩大已冻结批次。
