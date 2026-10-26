@@ -68,3 +68,7 @@ https://kant-digital.bbaw.de/start.html
 3. 对影响解释的句子、否定、条件、脚注、增删和章节边界，回到原版图像或高质量校勘装置。
 4. 每个差异记录状态：SECONDARY_LOCATED、TRANSCRIPTION_CHECKED、SCAN_IMAGE_VERIFIED 或 UNRESOLVED。
 5. 不把“转录中没发现差异”当作“原版没有差异”。
+
+## 校正｜A/B 共同开场（2026-10-26）
+
+在 B 版《学院版》卷 III 中，§13 位于 p.99，保留与 A 版 A84 起功能平行的 quid iuris / quid facti 法律类比；§14 位于 p.104，承担过渡；§15 才在 p.107 转入结合/综合问题，§16 跨 pp.108–109 讨论统觉的原初综合统一。因此，差异研究必须将 A84–A88 与 B §13 先做共同文本/轻微异文核验，再将 A 版三种综合与 B §15–§27 的结构重组进行比较。不能把法律类比标成 A-only，也不能把 B §15 当成整章开头。
