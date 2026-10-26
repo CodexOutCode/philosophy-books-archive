@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="520" viewBox="0 0 1100 520" role="img" aria-labelledby="title desc">
+  <title id="title">KG-P001 善良意志开篇论证图（待审）</title>
+  <desc id="desc">把康德原文主张、文本材料、研究者重构的推理桥梁和开放问题分开表示。</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L0,6 L9,3 z" fill="#475569"/></marker>
+    <marker id="arrow-dashed" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L0,6 L9,3 z" fill="#b45309"/></marker>
+  </defs>
+  <rect width="1100" height="520" fill="#ffffff"/>
+  <text x="36" y="38" font-family="Noto Sans CJK SC, sans-serif" font-size="23" font-weight="700" fill="#0f172a">KG-P001｜善良意志开篇：论证结构草图</text>
+  <text x="36" y="64" font-family="Noto Sans CJK SC, sans-serif" font-size="13" fill="#475569">AA 4:393 · 工作稿，非冻结解释 · 箭头表示待审的论证关系，不代表形式证明已成立</text>
+  <g font-family="Noto Sans CJK SC, sans-serif">
+    <rect x="36" y="115" width="292" height="118" rx="12" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.6"/>
+    <text x="54" y="142" font-size="13" font-weight="700" fill="#075985">文本主张</text>
+    <text x="54" y="171" font-size="17" font-weight="700" fill="#0f172a">善良意志被提出为</text>
+    <text x="54" y="197" font-size="17" font-weight="700" fill="#0f172a">唯一不受限制的善</text>
+    <text x="54" y="218" font-size="11" fill="#334155">来源：AA 4:393</text>
+    <rect x="398" y="96" width="286" height="100" rx="12" fill="#f1f5f9" stroke="#64748b" stroke-width="1.4"/>
+    <text x="416" y="121" font-size="13" font-weight="700" fill="#334155">文本材料 A</text>
+    <text x="416" y="148" font-size="15" fill="#0f172a">才能、性情、幸运条件</text>
+    <text x="416" y="172" font-size="15" fill="#0f172a">在某些方面可取</text>
+    <rect x="748" y="96" width="316" height="100" rx="12" fill="#f1f5f9" stroke="#64748b" stroke-width="1.4"/>
+    <text x="766" y="121" font-size="13" font-weight="700" fill="#334155">文本材料 B</text>
+    <text x="766" y="148" font-size="15" fill="#0f172a">意志不善时，它们可能</text>
+    <text x="766" y="172" font-size="15" fill="#0f172a">转为恶或造成伤害</text>
+    <rect x="398" y="286" width="286" height="112" rx="12" fill="#fef3c7" stroke="#b45309" stroke-width="1.6"/>
+    <text x="416" y="312" font-size="13" font-weight="700" fill="#92400e">研究者重构的桥梁</text>
+    <text x="416" y="339" font-size="15" fill="#0f172a">价值若依赖使用条件，</text>
+    <text x="416" y="362" font-size="15" fill="#0f172a">就未必是无条件的善</text>
+    <text x="416" y="385" font-size="11" fill="#78350f">不是康德在此处逐字陈述的前提</text>
+    <rect x="748" y="286" width="316" height="112" rx="12" fill="#fff7ed" stroke="#c2410c" stroke-width="1.6" stroke-dasharray="5 4"/>
+    <text x="766" y="312" font-size="13" font-weight="700" fill="#9a3412">开放问题 / 压力测试</text>
+    <text x="766" y="339" font-size="15" fill="#0f172a">这些比较例子是否足以</text>
+    <text x="766" y="362" font-size="15" fill="#0f172a">支持“唯一性”这一强主张？</text>
+    <text x="766" y="385" font-size="11" fill="#9a3412">需结合邻文与后续论证</text>
+  </g>
+  <g fill="none" stroke="#475569" stroke-width="1.8" marker-end="url(#arrow)">
+    <path d="M541 196 L541 278"/>
+    <path d="M812 196 C780 244 710 260 680 314"/>
+    <path d="M398 342 C352 330 350 250 328 210"/>
+  </g>
+  <path d="M748 343 C722 343 710 343 689 343" fill="none" stroke="#b45309" stroke-width="1.8" stroke-dasharray="6 5" marker-end="url(#arrow-dashed)"/>
+  <text x="36" y="455" font-family="Noto Sans CJK SC, sans-serif" font-size="12" fill="#475569">实线：待审的支持/重构关系　　虚线：开放问题对推理桥梁提出压力</text>
+  <text x="36" y="480" font-family="Noto Sans CJK SC, sans-serif" font-size="12" fill="#475569">此图只覆盖开篇微样本；不表示整段、整节或全书已经通过审查。</text>
+</svg>
