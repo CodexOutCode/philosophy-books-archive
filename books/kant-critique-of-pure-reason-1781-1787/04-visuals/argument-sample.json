@@ -1,0 +1,66 @@
+{
+  "schema_version": "0.1",
+  "status": "SCHEMA_EXAMPLE_NOT_VERIFIED_ARGUMENT",
+  "note": "仅示范图谱字段，不代表已核验的康德论证或已完成的 A/B 对照。",
+  "nodes": [
+    {
+      "id": "EX-A-001",
+      "kind": "TEXT_ANCHOR",
+      "label": "A 版候选锚点（待原页核验）",
+      "version": "A",
+      "anchors": ["A95-110 candidate range"],
+      "status": "open",
+      "evidence_type": "T",
+      "source_refs": ["S01", "S02"],
+      "revision_trigger": "核对原版页图并确定真实起止页和段落"
+    },
+    {
+      "id": "EX-B-001",
+      "kind": "TEXT_ANCHOR",
+      "label": "B 版候选锚点（待原页核验）",
+      "version": "B",
+      "anchors": ["B129-143 candidate range"],
+      "status": "open",
+      "evidence_type": "T",
+      "source_refs": ["S01"],
+      "revision_trigger": "核对原版页图并确定真实起止页和段落"
+    },
+    {
+      "id": "EX-REL-001",
+      "kind": "OPEN_QUESTION",
+      "label": "A/B 论证功能是否相同，仍待比较",
+      "version": "A+B",
+      "anchors": ["EX-A-001", "EX-B-001"],
+      "status": "open",
+      "evidence_type": "I",
+      "source_refs": [],
+      "revision_trigger": "完成逐段对照并分别重构两版论证"
+    }
+  ],
+  "edges": [
+    {
+      "id": "EX-E-001",
+      "from": "EX-A-001",
+      "to": "EX-REL-001",
+      "relation": "VARIANT_OF",
+      "status": "open",
+      "version_scope": "A+B",
+      "anchor": "Not yet established",
+      "warrant": "Only after text comparison establishes a functional relation",
+      "alternatives": ["Different argumentative functions", "Partial overlap only"],
+      "revision_trigger": "A/B passage comparison"
+    },
+    {
+      "id": "EX-E-002",
+      "from": "EX-B-001",
+      "to": "EX-REL-001",
+      "relation": "VARIANT_OF",
+      "status": "open",
+      "version_scope": "A+B",
+      "anchor": "Not yet established",
+      "warrant": "Only after text comparison establishes a functional relation",
+      "alternatives": ["Different argumentative functions", "Partial overlap only"],
+      "revision_trigger": "A/B passage comparison"
+    }
+  ]
+}
