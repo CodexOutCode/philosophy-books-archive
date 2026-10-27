@@ -1,0 +1,50 @@
+# 初版与再版原始扫描：精准访问与核验协议（2026-10-28）
+
+**状态：原版扫描馆藏和IIIF入口已定位，尚未看到可用于逐字校勘的图像。** 该文献列出可复核的访问路径、优先核验页与工具阻碍；**不能**把“找到Canvas”当作“核实该Canvas里的德文”。
+
+## 实际检查的原始馆藏
+
+### 1785第一版：BSB / Münchener DigitalisierungsZentrum
+- 书目与馆藏（确已打开）：https://www.digitale-sammlungen.de/en/details/bsb10926990
+- 德文全书：Riga: Johann Friedrich Hartknoch, 1785；8叶前置，128印页，152图像；馆藏权利提示 No Copyright - Non-Commercial Use Only。
+- **官方IIIF Presentation v2的API构造规则**：https://api.digitale-sammlungen.de/iiif/presentation/v2/{object_id}/manifest（[馆方接口说明](https://www.digitale-sammlungen.de/de/schnittstellen)）。
+- 因此可尝试的特定请求：https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10926990/manifest ；但**当前网页读取直接请求失败**，没有获得序列和单页Image服务，绝不可按假定的图像序号拼凑或声称看过第13印页。
+- 待核：找到manifest后，先解析Canvas标签和图像服务URI，逐页确认印页13、14、17，另核题名页及第一部分开篇。印页与数字图索引必须分开。
+
+### 1786第二版：帕德博恩大学图书馆
+- 实际打开的馆藏页：https://digital.ub.uni-paderborn.de/eab/content/titleinfo/8074371
+- 书目确认“Zweyte Auflage”，Riga: Hartknoch, 1786；8叶前置、128页正文。馆方提供CC BY 4.0图像许可。
+- **确已通过网站链接打开的IIIF Manifest**：https://digital.ub.uni-paderborn.de/i3f/v20/8074371/manifest
+- Manifest 的 First Section Range 为 `8078921`，其Canvas依次从 `8078922`（印页1，推定）至 `8078945`（印页24，推定），共24张。下表是由该有序范围**推导**的“待看画布地址”，**尚未查看画布实际图像或页码印字**。
+
+|预期印页|Canvas ID（manifest中确有）|Canvas查询入口|优先目的|
+|---|---|---|---|
+|13|8078934|https://digital.ub.uni-paderborn.de/i3f/v20/8074371/canvas/8078934|V-003：第二命题显式Maxime|
+|14|8078935|https://digital.ub.uni-paderborn.de/i3f/v20/8074371/canvas/8078935|V-004：Wirkung / Thätigkeit|
+|15|8078936|https://digital.ub.uni-paderborn.de/i3f/v20/8074371/canvas/8078936|第三命题邻文与敬重|
+|16|8078937|https://digital.ub.uni-paderborn.de/i3f/v20/8074371/canvas/8078937|敬重及长脚注|
+|17|8078938|https://digital.ub.uni-paderborn.de/i3f/v20/8074371/canvas/8078938|V-005：通过练习趋近法则的附文|
+
+- 当前访问环境可以打开Manifest文本，但直接打开单一Canvas地址时返回不可访问；全书PDF约40MB，被网页提取器按大小拒绝。**以上序号在视觉检查前不能说“已和原版扫描对上”。**
+- 若将来获取图像，应在真实网页浏览器从Canvas的 annotation `resource.service.@id` 找图像URI，并按馆方IIIF Image API请求单页，勿一次批量下载整本。
+
+## 第三种候选及临时工作文本
+
+- 1785原版Google Books馆藏：https://books.google.de/books?id=DtNRAAAAcAAJ （馆藏元数据已核，PDF/图像在当前环境不可读）。
+- 1792第三版（仅辅助，不替代1785）：https://www.e-rara.ch/zut/doi/10.3931/e-rara-25009。
+- **用于先行研究**：Stephen Orr 的1785与1786分版德文数字转录、印页行号与差异清单。证据等级D1（转录），不等于D3（原始图像），详见 [异文观察清单](EDITION-VARIANT-WATCHLIST.md)。
+
+## 可移交的三页人工验收卡（按优先级）
+
+1. **P0 / V-003**：在1785第13印页与1786第13印页确认“und er”/“sondern in der Maxime”之间真正的文字差异，记录上下文与行断。参照转录13.14–20。
+2. **P0 / V-004**：在两版第14印页确认“meines Willens”/“und nicht Thätigkeit eines Willens”，核对代词 `sie` 的指代，尤其区分1786原版与1786v编辑改字 `es`。
+3. **P1 / V-005**：在第17印页敬重脚注相应处查1786加的括号文字；不要把一段新增文本自动解释成康德的规范性理论发生根本转向。
+
+每张验收卡需保存：馆藏永久地址、IIIF Canvas URL、画布显示的印刷页、原文短引（两版）、核验日期、审稿人及疑难字形说明。无图像就留下 **blocked / image-unverified**，不将D1提成D3。权限条件优先于技术便利性：此项目不把扫描页或版权现代译本整份传GitHub。
+
+## 本轮明确的阻碍记录
+
+- 容器网络域名解析失败，不能直接取得IIIF JSON和图像文件。
+- 网页可取得帕德博恩完整manifest但在读取特定Canvas URI时返回不可访问。
+- BSB manifest直接网页请求失败；网站viewer为JavaScript应用，文字工具不能看完整画面。
+- 1786全书PDF（约40MB）超出网页工具抓取上限。没有进行OCR，也没有凭空推断影像内容。
