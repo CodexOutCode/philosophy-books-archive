@@ -101,3 +101,11 @@ Onof 认为 Rosefeldt 的路线有价值：确实需要解释空间整体的显�
 ## D24 回查：A524/B552 的有界空间必须纳入
 
 新增 [D24 有界空间与无限空间的三论域审计](d24-bounded-space-vs-infinite-space-domain-transfer.md) 与 [R24-01–R24-05 假说账本](../01-sources/d24-bounded-space-domain-transfer-ledger.csv)。A524/B552 明确将无限可分性用于**有界的空间区域**，A525/B553 将有界物体可分性建立在空间可分性上。因此不能泛称“分解性综合完全不能用于空间”。Onof 的最强反对仍在于：从有界空间区域的无限可分性跳到无界、唯一的无限空间整体作为直观被给予，需要额外论证。A/B 原版影像核验与 Rosefeldt 正式全文仍未完成。
+
+## D26 补注｜不能把 Rosefeldt 简化为“只有分解”
+
+2026-10-24 修订的 Derk Pereboom《Kant's Transcendental Arguments》（SEP §1.5）对 Rosefeldt（2022）提供了更完整的**二手文献重构**：分解综合显现有限区域/无限视域，随后构成性综合既用于已经被区别的有限区域的统一，也用于将这些可能部分表象为一个整体的 **world-unity**。因此，不能把他的方案描绘成“仅靠分解即完成一切空间统一和范畴演绎”。
+
+但这一增强版本留下三条分离的证明负担：不确定无限视域如何能成为有限主体构成综合的对象；构成综合为什么必然受范畴规定；这种范畴统一又如何充分涵盖 B164 的全部可能知觉连接。Onof 的给定界限与整体—部分条件方向异议仍值得检验，不能被“既然也有构成综合”简单排除。
+
+详见 [D26 两种综合与 world-unity 专题](d26-rosefeldt-world-unity-two-syntheses.md) 与 [R26 可否证账本](../01-sources/d26-world-unity-and-composing-synthesis-ledger.csv)。**证据等级：SEP 2026 HTML §1.5 已直读；Rosefeldt 2022 出版社 galley 被访问保护挡住，正式全文仍未直读。**
