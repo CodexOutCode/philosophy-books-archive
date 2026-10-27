@@ -212,4 +212,4 @@
 - 仍未找到 McLear 2015 全文；Kim 的文章不是替代品。
 - B 版原版扫描、独立审查、真实图谱渲染与完整 A/B 逐句校勘仍未完成。
 - D11 后已复检 7 份 CSV：字段数一致、无重复 ID、无未闭合引号；§26 审计表 15 行、交叉表 15 行、来源登记 47 条。图谱 JSON 为 14 节点/12 边，无重复 ID、缺失端点或未知来源引用；本地 Markdown 链接检查未发现失效目标。
-- 最新 PR head db773f63a556ee4f4de03901a6fdfea62563b390 为 Open + Draft，32 个文件全部在康德项目目录；mergeable=true / mergeable_state=clean，ahead 191 / behind 0，merge base 与 PR base 相同。该 head 的 status API 为 pending/count=0，workflow runs=0。clean 不代表 CI 通过或内容验收。
+- 2026-10-27 对 head db773f63 的回读曾为 mergeable=true / clean；后续控制文档提交后，head cf314239 回读为 mergeable_state=unknown / mergeable=null，ahead 194 / behind 0，merge base 与 PR base 相同。该 head 的 status API 为 pending/count=0、workflow runs=0。旧 head 的 clean 不能套用到新 head；unknown 不等于冲突，也不等于 CI 通过。
