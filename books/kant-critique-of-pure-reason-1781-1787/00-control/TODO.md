@@ -47,7 +47,9 @@
 
 | K31 | P1 | D21 知觉全称域与连接限定的三模型压力测试 | K21,K27,K28,K30 | d21-b160-b164-quantifier-domain-countermodels.md、AA III 124/126/127、KCPR-053 | 将直接个别化、领会综合、范畴符合与对象判断分开；对三个模型分别写出可否证条件，特别核验 B164 全称量词和 ihrer Verbindung nach 的语义 | IN_PROGRESS | 已建立模型 A（个别化位于技术性领会之外）、B（普遍知觉中按连接方面受范畴规定）、C（强泛概念论）；B 暂列优先检验假说，尚未证明 | 目视核验 B160/B162/B164 原版；用 §24/§27 做语义反驳测试，并交独立审查 |
 
-| K32 | P1 | D22 分解性综合与无限空间：域转换、组成桥梁及全称范围压力测试 | K27,K29,K31 | d22-decomposing-synthesis-infinite-space.md、d22-decomposing-synthesis-hypothesis-ledger.csv、KCPR-054 | 分清 A505/B533 的给定现象分解与 B160 空间整体；区分分解/构成综合、先于概念与范畴统一；分别核验 R1–R4 | IN_PROGRESS | Rosefeldt 2022 摘要/机构书目与 SEP 详细综述已读；原论文正式全文受访问限制，Onof 2023 提出明确域转换异议。5 项假说已入账，尚未独立验收 | 取得可验证的合法全文，核 A505/B533 与 A523–526/B551–554，并对照 B160–164 和 D21 A/B/C 模型逐项尝试否证 |
+| K32 | P1 | D22 分解性综合与无限空间：域转换、组成桥梁及全称范围压力测试 | K27,K29,K31 | d22-decomposing-synthesis-infinite-space.md、d22-decomposing-synthesis-hypothesis-ledger.csv、KCPR-054 | 分清 A505/B533 的给定现象分解与 B160 空间整体；区分分解/构成综合、先于概念与范畴统一；分别核验 R1–R4 | IN_PROGRESS | Rosefeldt 2022 摘要/机构书目与 SEP 详细综述已读；原论文正式全文受访问限制，Onof 2023 提出明确域转换异议。5 项假说已入账，尚未独立验收 | 取得可验证的合法全文；并与 D23 Wells 的必要性挑战分开检查，核 A505/B533 与 A523–526/B551–554，并对照 B160–164 和 D21 A/B/C 模型逐项尝试否证 |
+
+| K33 | P1 | D23 Wells 分解综合不可替代性、几何构造与无限性四目标压力测试 | K31,K32 | d23-wells-decomposition-necessity-test.md、d23-infinity-decomposition-necessity-ledger.csv、KCPR-055、A25/B39、A163/B204、B160–164 | 分开无限被给予 G、空间视域 H、潜在可扩展 P 与范畴连接 C；分别测试 Wells 的必要性挑战与 Onof 的域转换异议；每项有反证条件与访问等级 | IN_PROGRESS | 已核读 Wells 作者研究说明和会议摘要，未直接完成草稿 PDF 全文审读；新增 R23-01–R23-06 与 N1/N2/N3 竞争模型；Rosefeldt 正式全文也尚未直读核实 | 获得可核验作者稿；逐句核 A25/B39–40、A163/B204、A505/B533、B160–164 的原版/学术转录；判断组合构造只解释 P 还是也解释 G/H，保持 PR Draft |
 
 ## 固定阶段终点
 
