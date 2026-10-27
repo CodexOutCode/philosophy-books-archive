@@ -23,7 +23,7 @@ id、from、to、relation、status、version_scope、anchor、warrant、alternat
 
 新增文件：pilot-b-d8-argument-map.json。
 
-- 当前包含 49 个节点、61 条边，覆盖 A116–A130、B §§21–27，以及 §26 形式直观脚注的解释争议。
+- 当前包含 72 个节点、89 条边，覆盖 A116–A130、B §§21–27，以及 §26 形式直观脚注的解释争议。
 - 顶层状态标记为 PARTIAL_ARGUMENT_MAP_TEXT_CHECKED_NOT_INDEPENDENTLY_AUDITED_OR_RENDERED；它是有界研究图，不是已通过独立审计的完整论证图。
 - 原文文本状态、研究者重构与竞争解释必须分开；B 节点当前根据学院版转录核读，不代表 BBAW 原版页图已核验。
 - JSON 结构复检已通过：节点与边 ID 无重复，所有边的端点存在。详细的 39 行推论审计另见 01-sources/pilot-b-section26-premise-bridge-audit.csv。D11 新增 Kim 2023 的三任务解释节点，并明确统一争论与证明结构争论分属不同分析轴。真实渲染与视觉审查仍未完成。
@@ -44,3 +44,8 @@ id、from、to、relation、status、version_scope、anchor、warrant、alternat
 - The graph includes §27 nodes distinguishing thinking an object from cognizing a thought object, and an open question about Laiho's direct particularization.
 - Current structure: 68 nodes / 84 edges; structural checks passed, but rendering and independent review remain pending.
 - Treat §27 as a boundary text, not a decisive verdict for conceptualism or nonconceptualism.
+
+
+## D22：分解性综合竞争解释（未视觉验收）
+
+新增 I-D22/O-D22/Q-D22 节点与 I-D22-E01–E05 关系，将 A505/B533、B160–161、B164 三组原文定位区分开，并标明 Rosefeldt 2022 **只有书目/摘要及 SEP 详细综述核读，原论文全文未直接核实**。图谱目前 72 节点/89 边。结构检查通过不等于真实渲染或独立哲学内容审查；图谱仍为研究中版本。
