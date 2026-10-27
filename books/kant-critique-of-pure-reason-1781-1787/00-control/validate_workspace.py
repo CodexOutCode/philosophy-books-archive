@@ -1,0 +1,172 @@
+#!/usr/bin/env python3
+"""Non-mutating structural preflight for the Kant A/B research workspace.
+
+Run from any directory:
+    python3 books/kant-critique-of-pure-reason-1781-1787/00-control/validate_workspace.py
+
+This validates structural consistency only. It does NOT certify a critical edition,
+facsimile collation, scholarly arguments, PR mergeability, or GitHub Actions status.
+No network access or third-party dependencies are required.
+"""
+from __future__ import annotations
+
+import csv
+import json
+import re
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+SOURCE_DIR = ROOT / "01-sources"
+CHECKED_CSVS = (
+    "source-register.csv",
+    "pilot-b-section26-premise-bridge-audit.csv",
+    "pilot-b-recognition-b16-b20-crosswalk.csv",
+    "pilot-b-section26-three-route-comparison.csv",
+    "d22-decomposing-synthesis-hypothesis-ledger.csv",
+)
+GRAPH = ROOT / "04-visuals" / "pilot-b-d8-argument-map.json"
+TODO = ROOT / "00-control" / "TODO.md"
+
+
+def read_csv(filename: str, errors: list[str]) -> tuple[list[dict[str, str]], list[str]]:
+    path = SOURCE_DIR / filename
+    if not path.is_file():
+        errors.append(f"missing CSV: {path.relative_to(ROOT)}")
+        return [], []
+    try:
+        with path.open("r", encoding="utf-8-sig", newline="") as fh:
+            reader = csv.reader(fh, strict=True)
+            rows = list(reader)
+    except (OSError, UnicodeError, csv.Error) as exc:
+        errors.append(f"{filename}: cannot parse CSV: {exc}")
+        return [], []
+    if not rows:
+        errors.append(f"{filename}: empty CSV")
+        return [], []
+    header = rows[0]
+    if not header or not header[0].strip():
+        errors.append(f"{filename}: no valid first header")
+        return [], []
+    if len(header) != len(set(header)):
+        errors.append(f"{filename}: duplicate column names")
+    result = []
+    seen: set[str] = set()
+    for line, row in enumerate(rows[1:], 2):
+        if not row or (len(row) == 1 and not row[0]):
+            continue
+        if len(row) != len(header):
+            errors.append(
+                f"{filename}, row {line}: {len(row)} columns; expected {len(header)}"
+            )
+            continue
+        record = dict(zip(header, row))
+        primary = row[0].strip()
+        if not primary:
+            errors.append(f"{filename}, row {line}: blank primary ID")
+        elif primary in seen:
+            errors.append(f"{filename}, row {line}: duplicate ID {primary}")
+        seen.add(primary)
+        result.append(record)
+    return result, header
+
+
+def validate_graph(source_ids: set[str], errors: list[str]) -> dict[str, int]:
+    if not GRAPH.is_file():
+        errors.append("missing argument map JSON")
+        return {"nodes": 0, "edges": 0}
+    try:
+        graph = json.loads(GRAPH.read_text(encoding="utf-8"))
+    except (OSError, UnicodeError, json.JSONDecodeError) as exc:
+        errors.append(f"argument map invalid JSON: {exc}")
+        return {"nodes": 0, "edges": 0}
+    if not isinstance(graph, dict):
+        errors.append("argument map root must be an object")
+        return {"nodes": 0, "edges": 0}
+    nodes, edges = graph.get("nodes"), graph.get("edges")
+    if not isinstance(nodes, list) or not isinstance(edges, list):
+        errors.append("argument map nodes and edges must both be arrays")
+        return {"nodes": 0, "edges": 0}
+    node_ids: set[str] = set()
+    for idx, node in enumerate(nodes):
+        if not isinstance(node, dict):
+            errors.append(f"node #{idx}: not an object")
+            continue
+        node_id = node.get("id")
+        if not isinstance(node_id, str) or not node_id:
+            errors.append(f"node #{idx}: missing ID")
+            continue
+        if node_id in node_ids:
+            errors.append(f"duplicate graph node ID {node_id}")
+        node_ids.add(node_id)
+        refs = node.get("source_refs", [])
+        if not isinstance(refs, list):
+            errors.append(f"{node_id}: source_refs must be an array")
+            continue
+        for ref in refs:
+            if ref not in source_ids:
+                errors.append(f"{node_id}: unregistered source ref {ref}")
+    edge_ids: set[str] = set()
+    allowed_relations = {
+        "SUPPORTS", "REQUIRES", "INFERRED_BY", "QUALIFIES",
+        "CONTRADICTS", "REPLIES_TO", "INTERPRETS",
+        "ANCHORED_IN", "VARIANT_OF", "DEPENDS_ON",
+    }
+    for idx, edge in enumerate(edges):
+        if not isinstance(edge, dict):
+            errors.append(f"edge #{idx}: not an object")
+            continue
+        edge_id = edge.get("id")
+        if not isinstance(edge_id, str) or not edge_id:
+            errors.append(f"edge #{idx}: missing ID")
+            continue
+        if edge_id in edge_ids:
+            errors.append(f"duplicate graph edge ID {edge_id}")
+        edge_ids.add(edge_id)
+        for endpoint in ("from", "to"):
+            if edge.get(endpoint) not in node_ids:
+                errors.append(f"{edge_id}: unknown {endpoint} endpoint {edge.get(endpoint)}")
+        if edge.get("relation") not in allowed_relations:
+            errors.append(f"{edge_id}: unknown relation {edge.get('relation')}")
+    return {"nodes": len(nodes), "edges": len(edges)}
+
+
+def validate_todo(errors: list[str]) -> int:
+    if not TODO.is_file():
+        errors.append("missing canonical TODO.md")
+        return 0
+    lines = TODO.read_text(encoding="utf-8").splitlines()
+    ids = re.findall(r"^\|\s*(K[0-9]+)\s*\|", "\n".join(lines), re.M)
+    seen: set[str] = set()
+    for key in ids:
+        if key in seen:
+            errors.append(f"duplicate TODO key {key}")
+        seen.add(key)
+    return len(ids)
+
+
+def main() -> int:
+    errors: list[str] = []
+    csv_counts: dict[str, int] = {}
+    source_ids: set[str] = set()
+    for filename in CHECKED_CSVS:
+        records, header = read_csv(filename, errors)
+        csv_counts[filename] = len(records)
+        if filename == "source-register.csv" and header:
+            source_ids = {r[header[0]] for r in records}
+    graph_count = validate_graph(source_ids, errors)
+    todo_count = validate_todo(errors)
+    print(json.dumps(
+        {"ok": not errors, "csv_records": csv_counts, "graph": graph_count,
+         "todo_tasks": todo_count, "errors": errors},
+        indent=2, ensure_ascii=False
+    ))
+    if errors:
+        print("Structural preflight FAILED (no repository files were changed).", file=sys.stderr)
+        return 1
+    print("Structural preflight passed. This is NOT CI or scholarly acceptance.")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
