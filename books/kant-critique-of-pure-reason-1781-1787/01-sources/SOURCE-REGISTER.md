@@ -261,3 +261,12 @@ Onof 提出一种广义概念论解释：通过形象综合，空间可以作为
 书目：Christian Onof and Dennis Schulting, “Space as Form of Intuition and as Formal Intuition: On the Note to B160 in Kant's Critique of Pure Reason,” *Philosophical Review* 124(1) (2015), 1–58；DOI 10.1215/00318108-2812650。
 
 本轮核对了元数据与摘要。摘要提出：空间的“唯一性”（unicity）可被理解为非概念性的直观统一；知性通过范畴规定杂多的概念性统一则构成另一层面。该观点是重要竞争解释，但本轮未核读权威全文，因此不得把摘要概述当成完整论证审查。
+
+
+## KCPR-051｜1787 第二版原始扫描入口（BBAW）
+
+柏林—勃兰登堡科学院的 Kant-Edition 页面确认提供 1787 年第二版《Critik der reinen Vernunft》的数字影像（所用藏本来自柏林自由大学图书馆，架位 G 18 <2>）。当前文本接口只能确认扫描入口，无法通过 JavaScript 图像查看器目视页图。因此状态为“扫描入口已找到，页图核验待完成”，不能声称 B152、B160–164 已完成原页审查。
+
+## KCPR-052｜AA III 第119–121、125–127页逐行转录
+
+Korpora.org 提供 AA III 的逐行转录，可核对 §24 的 B150–152 与 §26 的 B160–164 关键措辞。此为转录层证据，不等同于 1787 原版扫描；须与 KCPR-051 交叉核验后才能完成页级验收。
