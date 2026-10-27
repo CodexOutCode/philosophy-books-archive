@@ -227,3 +227,13 @@ A115 的转折侧重整合三种认识来源；B §21 的转折侧重划出第�
 - 在提交控制文档前，head db773f63a556ee4f4de03901a6fdfea62563b390 曾返回 mergeable=true / clean。
 - 后续控制文档提交后，检查 head cf31423951d65e4844394ae80e06d3dc0a65d479 返回 mergeable_state=unknown / mergeable=null。compare 为 ahead 194 / behind 0，merge base 与 PR base 相同；status API pending/count=0，workflow runs=0。
 - 这是不同 head 的状态回读，不应将旧 head 的 clean 状态套用到新 head。unknown 不是已确认冲突，也不是通过检查；新 head 状态需以 PR 页面最新回读为准。
+
+## D12｜Kim 证明结构的逐段原文审计（2026-10-27）
+
+新增研究文件：[`d12-kim-structure-primary-text-audit.md`](../02-research/d12-kim-structure-primary-text-audit.md)。
+
+- §§21–27 的功能交织：§21 明确提出 §20 尚未完成；§§22–23 限定范畴用途；§24 给出形象综合／生产性想象力的正面应用说明；§25 限制自我认识；§26 集中完成正面证明；§27 讨论范畴必要性、经验可能性与反预成论。Kim 的任务标签有文本基础，但不是互斥分区。
+- Kim 对边界限制先于 §26 的解释明确是推测：他承认原因并不完全清楚，随后猜测康德可能想阻止理性主义式越界。不能把该推测写成康德明示的写作意图。
+- §26 的形式直观注释仍是关键桥接；文本确实提出统一只能是依范畴连接杂多的统一，但尚需区分断言与充分推导。
+- 房屋／数量与水冻结／因果例子是例示，不单独证明全部范畴对所有可能经验对象的普遍有效性。
+- 当前未发现决定性反例；也未把循环论证判定为已成立。K25 进入 IN_PROGRESS。
