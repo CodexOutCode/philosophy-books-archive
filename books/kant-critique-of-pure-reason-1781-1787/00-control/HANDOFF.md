@@ -399,3 +399,17 @@ Pendlebury 对“仅仅预设另一种综合并不能继承它的所有属性”
 新增 \`00-control/validate_workspace.py\`（Python 标准库，无外部依赖），只读检查 CSV 结构、ID、图谱端点和来源引用、TODO 编号。在仓库根目录执行 \`python3 books/kant-critique-of-pure-reason-1781-1787/00-control/validate_workspace.py\`。
 
 本轮已通过独立的远端文件内容结构复检：来源登记 54 条、S26 审计 46 条、RC 交叉表 31 条、三路线表 6 条、D22 假说账本 5 条；论证图 72 节点/89 边、TODO 32 项，未发现 CSV 字段不匹配、重复 ID、缺失边端点、失效 source_refs 或非法关系类型。此结果不等于 Python 脚本已经在 GitHub CI 中运行。**PR 不自动转 Ready、不合并；正式工作流状态需对最新 head 单独核实。**
+
+
+## D23｜Wells 对分解性综合必要性的挑战（2026-10-28）
+
+新增：
+- [D23 研究备忘录](../02-research/d23-wells-decomposition-necessity-test.md)
+- [R23-01–R23-06 假说账本](../01-sources/d23-infinity-decomposition-necessity-ledger.csv)
+- 来源 KCPR-055：Aaron Wells 2024 会议草稿的书目/摘要及作者第一人称研究介绍。
+
+**重要突破**：D22 的 Onof 域转换异议与 D23 的 Wells 非必要性异议须分别处理。Wells 用任意大圆和线段的组合构造质疑“分解”对于潜在无限 P 的必要性；但 P 并不自动等于 A25/B39 的无限被给予 G，也不自动等于开放视域 H，更不等于 B164 的范畴连接 C。
+
+访问纪律：Wells 作者说明与摘要已读，会议稿 PDF 在当前接口受限，不能标全文已读；Rosefeldt 正式全文仍未独立直读。Onof 2023 的开放全文此前已读。新增 N1（仅组合构造）、N2（分解视域加后续概念判断）、N3（感性整体与构成综合分工），三模型均未验收。
+
+K32 继续研究域转换；K33 专门研究必要性。必须继续 K29 的原版扫描任务。运行 validator 时新增检查 D23 CSV；PR #40 继续 Draft，结构检查不等于 CI 或学术审查。
