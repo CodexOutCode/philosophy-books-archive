@@ -137,9 +137,9 @@ D12｜Kim 证明结构审计：
 
 D13｜形式直观注释与想象力综合的竞争解释：
 - [D13 研究备忘录](02-research/d13-formal-intuition-vs-imaginative-synthesis.md)
-- [来源登记 KCPR-048：Pendlebury（开放全文）](01-sources/source-register.csv)
-- [§26 审计表（23 行）](01-sources/pilot-b-section26-premise-bridge-audit.csv)
-- [交叉表 RC-20–RC-23](01-sources/pilot-b-recognition-b16-b20-crosswalk.csv)
+- [来源登记 KCPR-048：Pendlebury（开放全文）；KCPR-049：Onof 2023（开放全文）](01-sources/source-register.csv)
+- [§26 审计表（27 行）](01-sources/pilot-b-section26-premise-bridge-audit.csv)
+- [交叉表 RC-20–RC-27](01-sources/pilot-b-recognition-b16-b20-crosswalk.csv)
 - 当前判断：形式直观注释的证明角色与想象力综合的必要依赖是两条不同的开放问题；尚未选定最终解释。
 
 
@@ -147,4 +147,4 @@ D14｜形式直观、同一自发性与普遍范围：
 - [D14 研究备忘录](02-research/d14-b160-161-bridge-universal-scope-audit.md)
 - [§26 前提—桥梁—结论审计表（27 行）](01-sources/pilot-b-section26-premise-bridge-audit.csv)
 - [竞争解释交叉表（RC-24–RC-27）](01-sources/pilot-b-recognition-b16-b20-crosswalk.csv)
-- 当前判断：AA III 126 的“同一种自发性”提供重要桥接，但不自动证明范畴必然性；两种统一与科学范围路线均作为竞争解释保留。
+- 当前判断：AA III 126 的“同一种自发性”提供重要桥接，但不自动证明范畴必然性；两种统一与科学范围路线均作为竞争解释保留。来源登记 50 条，论证图 34 节点/39 边（尚未视觉验收）。
