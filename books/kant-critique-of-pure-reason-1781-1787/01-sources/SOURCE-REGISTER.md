@@ -270,3 +270,14 @@ Onof 提出一种广义概念论解释：通过形象综合，空间可以作为
 ## KCPR-052｜AA III 第119–121、125–127页逐行转录
 
 Korpora.org 提供 AA III 的逐行转录，可核对 §24 的 B150–152 与 §26 的 B160–164 关键措辞。此为转录层证据，不等同于 1787 原版扫描；须与 KCPR-051 交叉核验后才能完成页级验收。
+
+
+## KCPR-054｜Rosefeldt（2022）：分解性综合与无限空间
+
+Tobias Rosefeldt, “Kant on Decomposing Synthesis and the Intuition of Infinite Space,” *Philosophers' Imprint* 22(1), 2022, DOI 10.3998/phimp.2122。
+
+入口：https://philpapers.org/rec/ROSKOD；机构资料：https://www.human-abilities.de/publications/rosefeldt2022_kantinfinitespace/index.html
+
+**本轮访问等级：书目、摘要、机构记录已核；SEP《Kant's Transcendental Arguments》的详细二手解读已阅读；出版社页面因访问限制未核验正式全文。** 因此不可把 Rosefeldt 的分解/构成综合两段桥接记为“原论文全文已独立审读”。
+
+与 Onof 2023（KCPR-049）及康德 A505/B533、B160–161、B164 进行有界比较；重点审查“给定经验现象之分解 → 无限空间之直观”的域转换与“空间视域 → 一切可能经验连接的范畴必然性”的普遍化，不将竞争解释标为康德原文。
