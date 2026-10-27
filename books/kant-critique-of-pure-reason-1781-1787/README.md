@@ -141,3 +141,10 @@ D13｜形式直观注释与想象力综合的竞争解释：
 - [§26 审计表（23 行）](01-sources/pilot-b-section26-premise-bridge-audit.csv)
 - [交叉表 RC-20–RC-23](01-sources/pilot-b-recognition-b16-b20-crosswalk.csv)
 - 当前判断：形式直观注释的证明角色与想象力综合的必要依赖是两条不同的开放问题；尚未选定最终解释。
+
+
+D14｜形式直观、同一自发性与普遍范围：
+- [D14 研究备忘录](02-research/d14-b160-161-bridge-universal-scope-audit.md)
+- [§26 前提—桥梁—结论审计表（27 行）](01-sources/pilot-b-section26-premise-bridge-audit.csv)
+- [竞争解释交叉表（RC-24–RC-27）](01-sources/pilot-b-recognition-b16-b20-crosswalk.csv)
+- 当前判断：AA III 126 的“同一种自发性”提供重要桥接，但不自动证明范畴必然性；两种统一与科学范围路线均作为竞争解释保留。
