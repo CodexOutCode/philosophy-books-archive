@@ -37,3 +37,10 @@ id、from、to、relation、status、version_scope、anchor、warrant、alternat
 - The graph includes J/A/M/E/L text-anchor nodes and Laiho's distinction between immediate particularization and successive apprehensive synthesis.
 - Current structure: 64 nodes / 79 edges; duplicate IDs and edge endpoints were checked by script, but source-by-source review, rendering, and independent audit remain pending.
 - Scope discipline: do not equate nonconceptual content with noncategorial synthesis; preserve both the universal wording of B164 and its 'insofar as connected' qualifier.
+
+
+## D20 scope extension (not yet visually accepted)
+
+- The graph includes §27 nodes distinguishing thinking an object from cognizing a thought object, and an open question about Laiho's direct particularization.
+- Current structure: 68 nodes / 84 edges; structural checks passed, but rendering and independent review remain pending.
+- Treat §27 as a boundary text, not a decisive verdict for conceptualism or nonconceptualism.
