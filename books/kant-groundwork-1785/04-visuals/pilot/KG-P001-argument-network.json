@@ -1,22 +1,30 @@
 {
-  "schema_version": "0.1",
+  "schema_version": "0.2",
   "work": "Grundlegung zur Metaphysik der Sitten",
   "unit_id": "KG-P001",
   "status": "draft",
+  "scope": "AA 4:393-397",
   "source_anchors": [
     {
       "source_id": "K-PRI-01",
       "edition": "Akademie-Ausgabe",
-      "location": "AA 4:393",
+      "location": "AA 4:393-397",
       "url": "https://korpora.org/Kant/aa04/393.html",
-      "verification": "page and opening paragraph spot-checked; not full edition collation"
+      "verification": "AA pages 393 through 397 were read as page-linked text; this is not image collation of the 1785 first edition."
     },
     {
       "source_id": "K-PRI-04",
       "edition": "Project Gutenberg transcription",
-      "location": "First section opening",
+      "location": "First section, opening and surrounding argument",
       "url": "https://projekt-gutenberg.org/authors/immanuel-kant/books/grundlegung-zur-metaphysik-der-sitten/chapter/3/",
-      "verification": "opening and surrounding text compared; spelling normalized"
+      "verification": "Continuous text read and compared; spelling is modernized."
+    },
+    {
+      "source_id": "K-PRI-05",
+      "edition": "Google Books record for 1785 Hartknoch edition",
+      "location": "Bibliographic metadata and table of contents",
+      "url": "https://books.google.de/books?id=DtNRAAAAcAAJ",
+      "verification": "Metadata verified; page images and PDF contents were not inspected."
     }
   ],
   "nodes": [
@@ -26,96 +34,202 @@
       "label": "善良意志的特殊地位",
       "statement": "康德在开篇提出，善良意志是唯一能够不受限制地被认为是善的对象。",
       "status": "under_review",
-      "source_anchors": ["K-PRI-01:AA4:393"],
-      "unit_ids": ["KG-P001"],
-      "notes": "此处记录文本主张，不代表本项目已判定其论证成功。"
+      "source_anchors": [
+        "K-PRI-01:AA4:393"
+      ],
+      "unit_ids": [
+        "KG-P001"
+      ],
+      "notes": "记录文本主张，不代表本项目已判定其论证成功。"
     },
     {
       "id": "KG-P001-N2",
       "type": "text_claim",
-      "label": "才能与幸运条件",
-      "statement": "才能、性情和幸运条件在某些方面有价值或可取。",
+      "label": "比较材料与条件性价值",
+      "statement": "才能、性情和幸运条件在某些方面可取，但可能在意志不善时转为有害。",
       "status": "under_review",
-      "source_anchors": ["K-PRI-01:AA4:393"],
-      "unit_ids": ["KG-P001"],
-      "notes": "须与下一节点一起阅读，不能孤立成康德否定一切能力或幸福。"
+      "source_anchors": [
+        "K-PRI-01:AA4:393-394"
+      ],
+      "unit_ids": [
+        "KG-P001"
+      ],
+      "notes": "不能扩大为康德否定一切能力、幸福或同情。"
     },
     {
       "id": "KG-P001-N3",
       "type": "text_claim",
-      "label": "价值的条件性",
-      "statement": "当意志不善时，上述才能、性情和幸运条件可能变得极坏或有害。",
+      "label": "善良意志的内在价值",
+      "statement": "善良意志的价值不由效果或实现预定目的的能力决定；效用或徒劳不能增减其价值。",
       "status": "under_review",
-      "source_anchors": ["K-PRI-01:AA4:393"],
-      "unit_ids": ["KG-P001"],
-      "notes": "这是开篇的比较材料之一，不应被扩张为任何能力都必然有害。"
+      "source_anchors": [
+        "K-PRI-01:AA4:394"
+      ],
+      "unit_ids": [
+        "KG-P001"
+      ],
+      "notes": "康德同时排除“仅仅愿望”的解释，要求动用行为者能够支配的手段。"
     },
     {
       "id": "KG-P001-N4",
-      "type": "implicit_premise",
-      "label": "条件性价值的推理桥梁",
-      "statement": "如果某物的价值会随意志如何使用它而转为有害，那么它不具备善良意志被赋予的那种无条件价值。",
-      "status": "draft",
-      "source_anchors": ["K-PRI-01:AA4:393"],
-      "unit_ids": ["KG-P001"],
-      "notes": "这是研究者的初步重构，不是康德在该处逐字陈述的前提；须测试其是否足以支持唯一性主张。"
+      "type": "objection",
+      "label": "无效用价值的疑问",
+      "statement": "若评价时完全不计效用，单纯意志的绝对价值是否只是高蹈幻想或对自然目的的误解？",
+      "status": "under_review",
+      "source_anchors": [
+        "K-PRI-01:AA4:394-395"
+      ],
+      "unit_ids": [
+        "KG-P001"
+      ],
+      "notes": "这是康德文本内部明确提出的疑问，不是外部批评者的转述。"
     },
     {
       "id": "KG-P001-N5",
+      "type": "premise",
+      "label": "自然合目的性前提",
+      "statement": "康德提出一个原则：自然赋予有组织生命的工具应适合其目的。",
+      "status": "under_review",
+      "source_anchors": [
+        "K-PRI-01:AA4:395"
+      ],
+      "unit_ids": [
+        "KG-P001"
+      ],
+      "notes": "这是康德明示的目的论前提；项目没有把它当成已证实的经验事实。"
+    },
+    {
+      "id": "KG-P001-N6",
+      "type": "inference_step",
+      "label": "幸福与理性的工具适配",
+      "statement": "若幸福是自然赋予理性存在者的真正目的，本能本应比理性更可靠地指导其行为。",
+      "status": "under_review",
+      "source_anchors": [
+        "K-PRI-01:AA4:395-396"
+      ],
+      "unit_ids": [
+        "KG-P001"
+      ],
+      "notes": "这是反事实比较；它本身尚不能单独证明理性的唯一或全部目的。"
+    },
+    {
+      "id": "KG-P001-N7",
+      "type": "text_claim",
+      "label": "理性的真正目的与最高善",
+      "statement": "康德推断理性的真正实践目的在于产生本身为善的意志；善良意志是最高善及其他善的条件，但不是唯一且全部的善。",
+      "status": "under_review",
+      "source_anchors": [
+        "K-PRI-01:AA4:396-397"
+      ],
+      "unit_ids": [
+        "KG-P001"
+      ],
+      "notes": "必须保留康德的限制语，不能将其概括为否定幸福。"
+    },
+    {
+      "id": "KG-P001-N8",
       "type": "open_question",
-      "label": "唯一性是否得到充分支持",
-      "statement": "从才能、性情与幸运条件的例子，是否足以推出善良意志是唯一无条件的善？",
+      "label": "自然目的论证的充分性",
+      "statement": "从自然合目的性、理性不是可靠的幸福工具，是否充分推出理性的真正目的在于产生善良意志？",
       "status": "draft",
-      "source_anchors": ["K-PRI-01:AA4:393"],
-      "unit_ids": ["KG-P001"],
-      "notes": "需要结合整段论证和后文，而不是只凭开篇一句定论。"
+      "source_anchors": [
+        "K-PRI-01:AA4:395-397"
+      ],
+      "unit_ids": [
+        "KG-P001"
+      ],
+      "notes": "须拆分明示前提、反事实比较和研究者补出的推理桥。"
     }
   ],
   "edges": [
     {
       "id": "KG-P001-E1",
       "from": "KG-P001-N2",
-      "to": "KG-P001-N4",
+      "to": "KG-P001-N1",
       "type": "supports",
-      "rationale": "提供被比较对象在一定方面有价值的背景。",
-      "source_anchors": ["K-PRI-01:AA4:393"],
+      "rationale": "比较材料说明其他可取之物并非在任何条件下都可被无保留地称善。",
+      "source_anchors": [
+        "K-PRI-01:AA4:393-394"
+      ],
       "status": "draft",
-      "scope_note": "单独不足以建立价值的条件性。"
+      "scope_note": "这些例子是否充分支持唯一性，仍需审查。"
     },
     {
       "id": "KG-P001-E2",
-      "from": "KG-P001-N3",
-      "to": "KG-P001-N4",
+      "from": "KG-P001-N2",
+      "to": "KG-P001-N3",
       "type": "supports",
-      "rationale": "说明上述对象的价值可能因意志不善而变为有害。",
-      "source_anchors": ["K-PRI-01:AA4:393"],
+      "rationale": "比较其他条件的价值依赖意志状况，为善良意志的特殊价值作铺垫。",
+      "source_anchors": [
+        "K-PRI-01:AA4:393-394"
+      ],
       "status": "draft",
-      "scope_note": "文本例子与研究者重构的桥梁必须分开。"
+      "scope_note": "铺垫不是形式证明。"
     },
     {
       "id": "KG-P001-E3",
       "from": "KG-P001-N4",
-      "to": "KG-P001-N1",
-      "type": "supports",
-      "rationale": "将条件性价值与善良意志的无条件价值进行比较。",
-      "source_anchors": ["K-PRI-01:AA4:393"],
+      "to": "KG-P001-N3",
+      "type": "objects_to",
+      "rationale": "文本中的疑问直接挑战不计效用的绝对价值观是否可信。",
+      "source_anchors": [
+        "K-PRI-01:AA4:394-395"
+      ],
       "status": "draft",
-      "scope_note": "此关系尚未证明该推理足以支持“唯一性”。"
+      "scope_note": "这是待回应的疑问，不是已解决的反驳。"
     },
     {
       "id": "KG-P001-E4",
       "from": "KG-P001-N5",
-      "to": "KG-P001-N4",
-      "type": "objects_to",
-      "rationale": "质疑从有限比较例子到强唯一性结论之间的推理是否充分。",
-      "source_anchors": ["K-PRI-01:AA4:393"],
+      "to": "KG-P001-N6",
+      "type": "supports",
+      "rationale": "自然工具应适合其目的这一前提，为幸福/本能/理性的反事实比较提供结构。",
+      "source_anchors": [
+        "K-PRI-01:AA4:395-396"
+      ],
       "status": "draft",
-      "scope_note": "这是待审问题，不是已经解决的反驳。"
+      "scope_note": "该前提的正当性仍可争论。"
+    },
+    {
+      "id": "KG-P001-E5",
+      "from": "KG-P001-N6",
+      "to": "KG-P001-N7",
+      "type": "supports",
+      "rationale": "理性不适合作为幸福的可靠工具，被用来支持理性的另一实践目的。",
+      "source_anchors": [
+        "K-PRI-01:AA4:395-397"
+      ],
+      "status": "draft",
+      "scope_note": "从工具不适配到真正目的仍需要检验推理桥。"
+    },
+    {
+      "id": "KG-P001-E6",
+      "from": "KG-P001-N8",
+      "to": "KG-P001-N7",
+      "type": "objects_to",
+      "rationale": "开放问题检验自然目的论证是否足以支持文本结论。",
+      "source_anchors": [
+        "K-PRI-01:AA4:395-397"
+      ],
+      "status": "draft",
+      "scope_note": "问题尚未解决。"
+    },
+    {
+      "id": "KG-P001-E7",
+      "from": "KG-P001-N7",
+      "to": "KG-P001-N1",
+      "type": "qualifies",
+      "rationale": "后续结论说明善良意志是最高善和其他善的条件，但不是唯一且全部的善。",
+      "source_anchors": [
+        "K-PRI-01:AA4:396-397"
+      ],
+      "status": "draft",
+      "scope_note": "此限定不能反向抹掉开篇“唯一无条件善”的主张；需区分两个问题。"
     }
   ],
   "notes": [
-    "This graph is a draft derived from the pilot note, not an independently audited interpretation.",
-    "Graph edges are argument-reconstruction hypotheses, not causal relations.",
-    "Do not count this micro-sample as completion of AA 4:393-400 or of the first section."
+    "Graph is a draft and is not independently audited.",
+    "AA page text was read; 1785 first-edition scan images were not inspected.",
+    "Do not equate conditional value, unconditional value, absolute value, and highest good solely because the terms are related."
   ]
 }

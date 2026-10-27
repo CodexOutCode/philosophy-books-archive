@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="760" viewBox="0 0 800 760" role="img" aria-labelledby="title desc">
+<title id="title">KG-P002 义务与道德价值</title>
+<desc id="desc">从商人、保全生命、行善案例重构合乎义务与出于义务的区别，并连接第二和第三命题。</desc>
+<defs><marker id="arr" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="#475569"/></marker><marker id="arr-warn" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="#b45309"/></marker></defs>
+<rect width="800" height="760" fill="#fff"/>
+<g font-family="Noto Sans CJK SC, Noto Sans, sans-serif" fill="#0f172a">
+<text x="28" y="36" font-size="21" font-weight="700">KG-P002｜义务与道德价值</text>
+<text x="28" y="62" font-size="12" fill="#475569">AA 4:397–400 · 工作稿 · 案例支持的是初步区分，不自动解决所有动机争议</text>
+<rect x="28" y="95" width="340" height="110" rx="10" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.5"/>
+<text x="44" y="120" font-size="13" font-weight="700" fill="#075985">N1｜案例组的初步结论 · 重构</text>
+<text x="44" y="148" font-size="14">仅仅合乎义务不足以证明</text><text x="44" y="170" font-size="14">行动是出于义务并具有道德价值</text>
+<rect x="420" y="95" width="350" height="110" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="1.4"/>
+<text x="436" y="120" font-size="13" font-weight="700" fill="#334155">N2｜商人案例 · AA 4:397</text>
+<text x="436" y="148" font-size="14">公平定价符合义务，但若只因</text><text x="436" y="170" font-size="14">自利，也不能据此认定出于义务</text>
+<rect x="28" y="255" width="340" height="110" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="1.4"/>
+<text x="44" y="280" font-size="13" font-weight="700" fill="#334155">N3｜保全生命 · AA 4:397–398</text>
+<text x="44" y="308" font-size="14">自然求生倾向与在厌生时仍</text><text x="44" y="330" font-size="14">出于义务保全生命形成对照</text>
+<rect x="420" y="255" width="350" height="110" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="1.4"/>
+<text x="436" y="280" font-size="13" font-weight="700" fill="#334155">N4｜行善案例 · AA 4:398–399</text>
+<text x="436" y="308" font-size="14">同情带来的愉悦与在同情消退后</text><text x="436" y="330" font-size="14">仍因义务行善形成对照</text>
+<rect x="28" y="415" width="340" height="110" rx="10" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+<text x="44" y="440" font-size="13" font-weight="700" fill="#166534">N5｜第二命题 · AA 4:399–400</text>
+<text x="44" y="468" font-size="14">出于义务的行动，其道德价值</text><text x="44" y="490" font-size="14">不在预期目的，而在行动准则</text>
+<rect x="420" y="415" width="350" height="110" rx="10" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+<text x="436" y="440" font-size="13" font-weight="700" fill="#166534">N6｜第三命题 · AA 4:400</text>
+<text x="436" y="468" font-size="14">义务是出于对法则的敬重</text><text x="436" y="490" font-size="14">而行动的必然性（候选译法）</text>
+<rect x="28" y="575" width="340" height="110" rx="10" fill="#fff7ed" stroke="#b45309" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="44" y="600" font-size="13" font-weight="700" fill="#92400e">N7｜开放争议</text>
+<text x="44" y="628" font-size="14">道德价值是否要求没有任何</text><text x="44" y="650" font-size="14">倾向，还是要求义务是决定根据？</text>
+<rect x="420" y="575" width="350" height="110" rx="10" fill="#fff7ed" stroke="#b45309" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="436" y="600" font-size="13" font-weight="700" fill="#92400e">N8｜术语压力测试</text>
+<text x="436" y="628" font-size="14">Maxime 是主观意志原则；</text><text x="436" y="650" font-size="14">Achtung 不能简单等同普通敬佩</text>
+</g>
+<g fill="none" stroke="#475569" stroke-width="1.7" marker-end="url(#arr)">
+<path d="M420 150 L375 150"/>
+<path d="M200 255 L200 210"/>
+<path d="M420 310 C390 260 390 220 368 180"/>
+<path d="M200 365 C200 390 220 400 250 415"/>
+<path d="M590 365 C590 390 500 400 350 430"/>
+<path d="M368 470 L415 470"/>
+</g>
+<g fill="none" stroke="#b45309" stroke-width="1.7" stroke-dasharray="5 4" marker-end="url(#arr-warn)">
+<path d="M200 575 C200 550 200 540 200 530"/>
+<path d="M590 575 L590 530"/>
+</g>
+<text x="28" y="727" font-family="Noto Sans CJK SC, Noto Sans, sans-serif" font-size="11" fill="#475569">实线：案例与命题的关系；虚线：尚未解决的解释问题。本文未预设“倾向与义务”争议已解决。</text>
+</svg>

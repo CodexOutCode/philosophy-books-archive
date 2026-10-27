@@ -1,6 +1,6 @@
 # 康德《道德形而上学奠基》原典研究
 
-状态：规划与底本核验阶段；首个微样本为待核工作稿。尚未开始全书翻译，也未宣称完成任何章节研究。
+状态：规划与底本核验阶段；AA 4:393–400 两个微样本为待审工作稿。尚未开始全书翻译，也未宣称完成任何章节研究。
 
 ## 当前入口
 
@@ -16,18 +16,24 @@
 - [全书论证架构](02-annotations/ARGUMENT-ARCHITECTURE.md)
 - [研究单位模板](02-annotations/UNIT-TEMPLATE.md)
 - [论证图谱规范](04-visuals/GRAPH-SPEC.md)
-- [微样本图谱 JSON](04-visuals/pilot/KG-P001-argument-network.json)
-- [微样本图谱 SVG](04-visuals/pilot/KG-P001-argument-network.svg)
+- [P001 图谱 JSON](04-visuals/pilot/KG-P001-argument-network.json)
+- [P001 图谱 SVG](04-visuals/pilot/KG-P001-argument-network.svg)
+- [P002 义务与道德价值研究卡](02-annotations/pilot/KG-P002-duty-and-moral-worth.md)
+- [P002 图谱 JSON](04-visuals/pilot/KG-P002-duty-argument-network.json)
+- [P002 图谱 SVG](04-visuals/pilot/KG-P002-duty-argument-network.svg)
 - [解释争议矩阵](03-comparisons/RESEARCH-MATRIX.md)
 - [验收标准](05-audit/ACCEPTANCE-CRITERIA.md)
 - [接手说明](00-control/HANDOFF.md)
 
-## 初始微样本
+## 首轮微样本
 
-[KG-P001：善良意志开篇](02-annotations/pilot/KG-P001-good-will-opening.md)是方法试验的工作稿，使用 AA 4:393 的可读转录作为初始定位。它已与另一份连续转录作初步对照，但尚未完成 1785 初版扫描交叉核对、独立内容审查或图谱独立视觉审查，不能当作冻结译文。
+- [KG-P001：善良意志与理性的目的，AA 4:393–397](02-annotations/pilot/KG-P001-good-will-opening.md)
+- [KG-P002：义务与道德价值，AA 4:397–400](02-annotations/pilot/KG-P002-duty-and-moral-worth.md)
+
+二者已与另一份连续德文转录作初步对照，但尚未完成 1785 初版扫描交叉核对、独立内容审查或图谱独立视觉审查，不能当作冻结译文。
 
 ## 研究原则
 
 原文观察、康德的论证、研究者的解释和批判性判断必须分开。原典能证明康德写了什么，不能单独证明该命题为真；现代研究、解释史与反对意见必须按其实际读过的材料登记。所有中文术语暂定，须经语境检验后才能冻结。
 
-先核验底本，再完成有界微试验；微试验通过后用第二部分公式关系压力测试 Flow。只有两项都通过独立审查，才扩展全书长线工作。
+先核验底本，再完成 AA 4:393–400 有界微试验；微试验通过后用第二部分公式关系压力测试 Flow。只有两项都通过独立审查，才扩展全书长线工作。

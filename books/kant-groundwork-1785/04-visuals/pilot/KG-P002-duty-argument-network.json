@@ -1,0 +1,237 @@
+{
+  "schema_version": "0.1",
+  "work": "Grundlegung zur Metaphysik der Sitten",
+  "unit_id": "KG-P002",
+  "status": "draft",
+  "scope": "AA 4:397-400",
+  "source_anchors": [
+    {
+      "source_id": "K-PRI-01",
+      "edition": "Akademie-Ausgabe",
+      "location": "AA 4:397-400",
+      "url": "https://korpora.org/Kant/aa04/397.html",
+      "verification": "Page-linked text of pages 397-400 read; not first-edition image collation."
+    },
+    {
+      "source_id": "K-PRI-04",
+      "edition": "Project Gutenberg transcription",
+      "location": "First section, duty and moral worth discussion",
+      "url": "https://projekt-gutenberg.org/authors/immanuel-kant/books/grundlegung-zur-metaphysik-der-sitten/chapter/3/",
+      "verification": "Continuous text read and compared; spelling modernized."
+    },
+    {
+      "source_id": "K-SEC-01",
+      "edition": "Stanford Encyclopedia of Philosophy",
+      "location": "Kant’s Moral Philosophy, section 2, relevant paragraphs",
+      "url": "https://plato.stanford.edu/entries/kant-moral/",
+      "verification": "Used to identify the interpretive dispute; not a substitute for specialist literature."
+    }
+  ],
+  "nodes": [
+    {
+      "id": "KG-P002-N1",
+      "type": "interpretation",
+      "label": "案例组的初步结论",
+      "statement": "仅仅合乎义务不足以证明行动出于义务并具有道德价值。",
+      "status": "under_review",
+      "source_anchors": [
+        "K-PRI-01:AA4:397-399"
+      ],
+      "unit_ids": [
+        "KG-P002"
+      ],
+      "notes": "这是从案例组重构的初步命题；康德在此处没有把它单独标为第一命题。"
+    },
+    {
+      "id": "KG-P002-N2",
+      "type": "example",
+      "label": "商人案例",
+      "statement": "公平定价符合义务，但商人可能仅因自利而这样做。",
+      "status": "under_review",
+      "source_anchors": [
+        "K-PRI-01:AA4:397"
+      ],
+      "unit_ids": [
+        "KG-P002"
+      ],
+      "notes": "行为符合义务，不足以证明其动机是义务。"
+    },
+    {
+      "id": "KG-P002-N3",
+      "type": "example",
+      "label": "保全生命",
+      "statement": "康德把自然求生倾向与在失去对生命的喜爱后仍出于义务保全生命作对照。",
+      "status": "under_review",
+      "source_anchors": [
+        "K-PRI-01:AA4:397-398"
+      ],
+      "unit_ids": [
+        "KG-P002"
+      ],
+      "notes": "思想实验须在文本语境中分析，不直接转化为对现实痛苦者的道德评价。"
+    },
+    {
+      "id": "KG-P002-N4",
+      "type": "example",
+      "label": "行善与同情",
+      "statement": "康德把出于同情的行善与同情消退后仍出于义务行善作对照。",
+      "status": "under_review",
+      "source_anchors": [
+        "K-PRI-01:AA4:398-399"
+      ],
+      "unit_ids": [
+        "KG-P002"
+      ],
+      "notes": "不能简化成同情本身不道德；关键问题是倾向是否为决定根据。"
+    },
+    {
+      "id": "KG-P002-N5",
+      "type": "text_claim",
+      "label": "第二命题",
+      "statement": "出于义务的行动，其道德价值不在预期目的，而在据以决定行动的准则。",
+      "status": "under_review",
+      "source_anchors": [
+        "K-PRI-01:AA4:399-400"
+      ],
+      "unit_ids": [
+        "KG-P002"
+      ],
+      "notes": "不能由此直接推出结果在所有实践判断中都毫无相关性。"
+    },
+    {
+      "id": "KG-P002-N6",
+      "type": "text_claim",
+      "label": "第三命题",
+      "statement": "义务是出于对法则的敬重而行动的必然性；康德称此为前两个命题的推论。",
+      "status": "under_review",
+      "source_anchors": [
+        "K-PRI-01:AA4:400"
+      ],
+      "unit_ids": [
+        "KG-P002"
+      ],
+      "notes": "Achtung 的译法与概念地位仍需检验。"
+    },
+    {
+      "id": "KG-P002-N7",
+      "type": "open_question",
+      "label": "倾向与义务的关系",
+      "statement": "道德价值是否要求行动者完全没有倾向，还是要求义务成为决定行动的根据？",
+      "status": "draft",
+      "source_anchors": [
+        "K-PRI-01:AA4:397-399",
+        "K-SEC-01:section-2"
+      ],
+      "unit_ids": [
+        "KG-P002"
+      ],
+      "notes": "当前仅以 SEP 综述发现问题；尚未审读足够的专题学术论证。"
+    },
+    {
+      "id": "KG-P002-N8",
+      "type": "definition",
+      "label": "准则与实践法则",
+      "statement": "AA 4:400 脚注把 Maxime 定义为意志的主观原则，把实践法则说明为客观原则。",
+      "status": "under_review",
+      "source_anchors": [
+        "K-PRI-01:AA4:400-footnote"
+      ],
+      "unit_ids": [
+        "KG-P002"
+      ],
+      "notes": "不得把主观准则与客观法则混为一谈。"
+    }
+  ],
+  "edges": [
+    {
+      "id": "KG-P002-E1",
+      "from": "KG-P002-N2",
+      "to": "KG-P002-N1",
+      "type": "exemplifies",
+      "rationale": "商人行为外在合规，但自利动机使其不能被直接认定为出于义务。",
+      "source_anchors": [
+        "K-PRI-01:AA4:397"
+      ],
+      "status": "draft",
+      "scope_note": "这是案例支持的区分，不是对所有商业行为的普遍结论。"
+    },
+    {
+      "id": "KG-P002-E2",
+      "from": "KG-P002-N3",
+      "to": "KG-P002-N1",
+      "type": "exemplifies",
+      "rationale": "保全生命案例区分自然倾向与出于义务的行动。",
+      "source_anchors": [
+        "K-PRI-01:AA4:397-398"
+      ],
+      "status": "draft",
+      "scope_note": "思想实验的适用范围仍需审查。"
+    },
+    {
+      "id": "KG-P002-E3",
+      "from": "KG-P002-N4",
+      "to": "KG-P002-N1",
+      "type": "exemplifies",
+      "rationale": "行善案例区分同情带来的倾向与义务作为行动根据。",
+      "source_anchors": [
+        "K-PRI-01:AA4:398-399"
+      ],
+      "status": "draft",
+      "scope_note": "不能据此简单宣布情感性行动没有道德价值。"
+    },
+    {
+      "id": "KG-P002-E4",
+      "from": "KG-P002-N1",
+      "to": "KG-P002-N5",
+      "type": "supports",
+      "rationale": "案例组把道德价值问题从外在合规/预期效果推进到行动的准则。",
+      "source_anchors": [
+        "K-PRI-01:AA4:397-400"
+      ],
+      "status": "draft",
+      "scope_note": "第一命题为研究者重构；第二命题是康德明示的命题。"
+    },
+    {
+      "id": "KG-P002-E5",
+      "from": "KG-P002-N5",
+      "to": "KG-P002-N6",
+      "type": "depends_on",
+      "rationale": "康德明确称第三命题是前两个命题的推论；当前图只显式呈现了案例重构与第二命题。",
+      "source_anchors": [
+        "K-PRI-01:AA4:399-400"
+      ],
+      "status": "draft",
+      "scope_note": "尚须把前述第一命题的精确结构独立形式化。"
+    },
+    {
+      "id": "KG-P002-E6",
+      "from": "KG-P002-N7",
+      "to": "KG-P002-N1",
+      "type": "objects_to",
+      "rationale": "检验案例组对倾向与道德价值的结论是否被过度概括。",
+      "source_anchors": [
+        "K-PRI-01:AA4:397-399",
+        "K-SEC-01:section-2"
+      ],
+      "status": "draft",
+      "scope_note": "这是待审问题，不是已经解决的反驳。"
+    },
+    {
+      "id": "KG-P002-E7",
+      "from": "KG-P002-N8",
+      "to": "KG-P002-N6",
+      "type": "clarifies",
+      "rationale": "脚注区分主观准则与客观实践法则，有助于解释义务与敬重的关系。",
+      "source_anchors": [
+        "K-PRI-01:AA4:400-footnote"
+      ],
+      "status": "draft",
+      "scope_note": "术语译法仍为候选。"
+    }
+  ],
+  "notes": [
+    "Graph is a draft and is not independently audited.",
+    "The reconstructed first proposition is not presented as an explicitly numbered sentence in this range.",
+    "Do not infer that sympathy is immoral or that inclination/duty controversy has been settled."
+  ]
+}
