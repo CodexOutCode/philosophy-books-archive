@@ -51,7 +51,9 @@
 
 | K33 | P1 | D23 Wells 分解综合不可替代性、几何构造与无限性四目标压力测试 | K31,K32 | d23-wells-decomposition-necessity-test.md、d23-infinity-decomposition-necessity-ledger.csv、KCPR-055、A25/B39、A163/B204、B160–164 | 分开无限被给予 G、空间视域 H、潜在可扩展 P 与范畴连接 C；分别测试 Wells 的必要性挑战与 Onof 的域转换异议；每项有反证条件与访问等级 | IN_PROGRESS | 已核读 Wells 作者研究说明和会议摘要，未直接完成草稿 PDF 全文审读；新增 R23-01–R23-06 与 N1/N2/N3 竞争模型；Rosefeldt 正式全文也尚未直读核实 | 获得可核验作者稿；逐句核 A25/B39–40、A163/B204、A505/B533、B160–164 的原版/学术转录；判断组合构造只解释 P 还是也解释 G/H，保持 PR Draft |
 
-| K34 | P1 | D24 有界空间与无限空间的三论域转移审计 | K29,K32,K33 | d24-bounded-space-vs-infinite-space-domain-transfer.md、d24-bounded-space-domain-transfer-ledger.csv、KCPR-056 | 以 A505、A513、A523–526 原文分别标明经验物体 D1、有界空间区域 D2、无限纯空间整体 D3；明确 T1/T2/T3/T4 的许可证、反对意见、否证条件和证据等级 | IN_PROGRESS | 直接核读 A524/B552 有界空间无限可分、A525/B553 身体可分性依赖空间：修正“分解不能用于空间”的过强表述；仍未证明有界区域分割→无限空间整体被给予，也未解决 B164 范畴普遍性 | 独立审查 T2 与 R22-01 的范围限定；仍需 Rosefeldt 正式全文、B 原版页图、全链充分性验收；不自动合并 PR |
+| K34 | P1 | D24 有界空间与无限空间的三论域转移审计 | K29,K32,K33 | d24-bounded-space-vs-infinite-space-domain-transfer.md、d24-bounded-space-domain-transfer-ledger.csv、KCPR-056 | 以 A505、A513、A523–526 分别标明经验物体 D1、有界空间区域 D2、无限纯空间整体 D3；检验有界给定和整体—部分条件方向两个不同的 Onof 异议 | IN_PROGRESS | A524/B552 直接支持有界空间无限可分；D25 补核 Onof 2023 的第二层异议（部分作为分解中的条件 vs 空间整体先于部分）；现有账本 R24-01–R24-06，T2 仍未证成 | 进一步核 Rosefeldt 正式全文和 B 原版页图，并检验操作优先、表象优先和先验条件优先是否被偷换 |
+
+| K35 | P1 | D25 分解综合的整体—部分优先关系与三反模型测试 | K32,K33,K34 | d25-part-whole-priority-vs-decomposition.md、d25-priority-and-decomposition-countermodel-ledger.csv、R25-01–R25-06、Onof 2023 | 区分有界区域无限可分、无限外延与无限给定空间；分别检验 Onof 的界限前提及部分作为条件的方向；P25-A/B/C 有可否证条件 | IN_PROGRESS | 核读 Onof 2023 开放全文和 A513、A524–526 校对转录；建立 P25-A（有界可分）、B（构图背景）、C（分解+构成+范畴）三个竞争模型，均未证明 | 取得 Rosefeldt 正式全文、逐句核对 A513/B541 的条件词组，验证 P25 模型有无独立非循环桥接；与 K29 原版页图和独立审查衔接 |
 
 ## 固定阶段终点
 
