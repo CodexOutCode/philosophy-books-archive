@@ -215,5 +215,11 @@ D23｜分解性综合是否不可替代（Wells 2024 挑战）：
 
 D24｜有界空间区域与无限空间整体：
 - [原典三论域与推论审计](02-research/d24-bounded-space-vs-infinite-space-domain-transfer.md)
-- [R24-01–R24-05 可否证假说账本](01-sources/d24-bounded-space-domain-transfer-ledger.csv)
+- [R24-01–R24-06 可否证假说账本](01-sources/d24-bounded-space-domain-transfer-ledger.csv)
 - A524/B552 支持**有界空间区域**可无限分割，不自动证明无界无限空间作为整体被给予，更不直接完成 B164 范畴普遍性演绎。Rosefeldt 全文、B 原版图像和独立审查仍未完成。
+
+D25｜整体—部分优先关系与无限空间的三反模型：
+- [D25 原典与论证审计](02-research/d25-part-whole-priority-vs-decomposition.md)
+- [R25-01–R25-06 反证账本](01-sources/d25-priority-and-decomposition-countermodel-ledger.csv)
+- Onof 2023 的反对不只针对有界给定：还有 A513/B541 中“部分作为整体之条件”的方向问题。A524/B552 的有界空间可分性不自动解决无限空间的先天整体统一。
+- P25-A/B/C 均为待反证模型，不能当成完成的空间无限性或范畴演绎。
