@@ -223,3 +223,9 @@ D25｜整体—部分优先关系与无限空间的三反模型：
 - [R25-01–R25-06 反证账本](01-sources/d25-priority-and-decomposition-countermodel-ledger.csv)
 - Onof 2023 的反对不只针对有界给定：还有 A513/B541 中“部分作为整体之条件”的方向问题。A524/B552 的有界空间可分性不自动解决无限空间的先天整体统一。
 - P25-A/B/C 均为待反证模型，不能当成完成的空间无限性或范畴演绎。
+
+D26｜Rosefeldt 双综合与 world-unity：
+- [D26 研究备忘录](02-research/d26-rosefeldt-world-unity-two-syntheses.md)
+- [R26-01–R26-07 可否证推论账本](01-sources/d26-world-unity-and-composing-synthesis-ledger.csv)
+- [来源 KCPR-057：SEP《Kant's Transcendental Arguments》，2026-10-24 实质修订版](01-sources/source-register.csv)
+- 新校正：Rosefeldt 2022 的二手重构有分解使 H 显现、构成综合负责 U-local/U-world，以及通向范畴的后续推论。出版社原论文全文访问受阻，不能报 FULL_TEXT_READ；K36 IN_PROGRESS。
