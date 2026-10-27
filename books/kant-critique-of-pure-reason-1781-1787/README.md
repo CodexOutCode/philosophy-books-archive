@@ -206,3 +206,9 @@ D22｜分解性综合、无限空间与 B160–161：
 - 在仓库根目录执行：\`python3 books/kant-critique-of-pure-reason-1781-1787/00-control/validate_workspace.py\`
 - 检查指定 CSV 的列数、重复编号与引号解析；论证图节点/边 ID、端点、source_refs、关系类型，以及 TODO 编号重复。
 - D22 提交后已使用独立的仓库数据复检逻辑验证同一批结构约束，结果为零错误；**尚未声称 GitHub Actions 或 Python 脚本在 CI 中实际运行**。影像校勘、翻译和论证内容仍须独立验收。
+
+
+D23｜分解性综合是否不可替代（Wells 2024 挑战）：
+- [D23 研究备忘录](02-research/d23-wells-decomposition-necessity-test.md)
+- [D23 假说账本 R23-01–R23-06](01-sources/d23-infinity-decomposition-necessity-ledger.csv)
+- 本轮区分 Onof 的论域转换异议与 Wells 的必要性异议，另区分无限被给予、开放视域、潜在无限与范畴连接四个目标；所有竞争模型暂不验收。
