@@ -250,6 +250,80 @@
         "KCPR-047"
       ],
       "revision_trigger": "逐项核对 §§21-27 的文本功能；若原文或其他主要解释路线不支持三任务分配，应修订节点及其与 §26 的关系。"
+    },
+    {
+      "id": "I-D12-01",
+      "kind": "INTERPRETATION",
+      "label": "§§21–27 的论证功能交织；Kim 的三任务应作为可重叠功能标签，而非互斥段落分类",
+      "version": "B",
+      "anchors": [
+        "B144–169",
+        "AA III 115–129",
+        "Kim 2023 §8"
+      ],
+      "status": "reconstruction",
+      "evidence_type": "I",
+      "rationale": "§§22–23 与 §25 限定范畴的越界使用；§24 提供形象综合的正面应用说明；§26 是正面证明中心；§27 还处理预成论与客观必要性。Kim 的映射有文本基础，但段落功能不互斥。",
+      "source_refs": [
+        "KCPR-041",
+        "KCPR-046"
+      ],
+      "revision_trigger": "若逐段原文或其他主要解释路线显示任务分配无法解释关键过渡，修订该功能图。"
+    },
+    {
+      "id": "I-D12-02",
+      "kind": "OPEN_QUESTION",
+      "label": "Kim 对边界限制先于 §26 的解释明确是推测：是否有证据支持预防理性主义误读这一写作动机？",
+      "version": "B+secondary",
+      "anchors": [
+        "B144–159",
+        "Kim 2023 §8"
+      ],
+      "status": "contested",
+      "evidence_type": "I",
+      "rationale": "Kim 先承认原因不完全清楚，再提出康德或许想防止读者从范畴纯粹起源推出物自身知识。文本顺序是事实，动机解释不是康德明示的意图。",
+      "source_refs": [
+        "KCPR-041",
+        "KCPR-046"
+      ],
+      "revision_trigger": "检验康德文本、章节结构与其他研究者解释；没有更强证据前保持为假说。"
+    },
+    {
+      "id": "I-D12-03",
+      "kind": "OPEN_QUESTION",
+      "label": "B160–161 形式直观注释如何充分证明直观统一必为范畴规定的统一，而不预设范畴依赖？",
+      "version": "B",
+      "anchors": [
+        "B160–161 footnote",
+        "AA III 125"
+      ],
+      "status": "contested",
+      "evidence_type": "I",
+      "rationale": "康德明确把时空直观中的统一与依范畴连接杂多的统一识别起来；但论证审计仍须区分该认定与排除其他可能统一的充分论证。",
+      "source_refs": [
+        "KCPR-041",
+        "KCPR-045",
+        "KCPR-047"
+      ],
+      "revision_trigger": "逐句列出前提、隐含桥梁、最强反对意见和可能回应；若发现决定性反例，更新节点状态。"
+    },
+    {
+      "id": "O-D12-01",
+      "kind": "OBJECTION",
+      "label": "房屋／数量与水冻结／因果的例子能说明两类范畴的应用，但不能单独证明全部范畴对所有可能经验对象普遍有效",
+      "version": "B",
+      "anchors": [
+        "B159–163",
+        "AA III 124–128"
+      ],
+      "status": "reconstruction",
+      "evidence_type": "I",
+      "rationale": "康德用具体例子说明领会综合如何按数量或因果关系进行，随后将结论推广到所有可能知觉与经验。普遍性需依赖一般条件论证，而非仅靠两个例子。",
+      "source_refs": [
+        "KCPR-041",
+        "KCPR-046"
+      ],
+      "revision_trigger": "检验普遍化步骤是否由一般领会综合、范畴表与经验定义充分支持。"
     }
   ],
   "edges": [
@@ -424,6 +498,104 @@
         "§§21-23 与 §25 是无关插曲"
       ],
       "revision_trigger": "如果逐段原文审计显示 Kim 的任务映射不能解释关键过渡，则调整结构性解释。"
+    },
+    {
+      "id": "I-D12-E01",
+      "from": "S-D8-01",
+      "to": "I-D12-01",
+      "relation": "INTERPRETS",
+      "status": "reconstruction",
+      "version_scope": "B+secondary",
+      "anchor": "Kim 2023 §8; AA III 117–129",
+      "warrant": "Kim 提供三任务框架；原文显示相关段落功能交织，支持将任务标签作为解释工具而非排他分类。",
+      "alternatives": [
+        "每节只承担一种任务的线性分类"
+      ],
+      "revision_trigger": "逐段对照原文并检查其他解释路线。"
+    },
+    {
+      "id": "I-D12-E02",
+      "from": "I-D12-01",
+      "to": "I-D8-01",
+      "relation": "QUALIFIES",
+      "status": "reconstruction",
+      "version_scope": "B",
+      "anchor": "B144–169",
+      "warrant": "§26 是正面有效性证明中心，但 §§21–25 与 §27 也共同承担范围限制和客观必要性论证。",
+      "alternatives": [
+        "§26 单独承担整个第二步所有功能"
+      ],
+      "revision_trigger": "若逐段文本审计显示某段没有跨任务作用，收窄该表述。"
+    },
+    {
+      "id": "I-D12-E03",
+      "from": "S-D8-01",
+      "to": "I-D12-02",
+      "relation": "INTERPRETS",
+      "status": "contested",
+      "version_scope": "B+secondary",
+      "anchor": "Kim 2023 §8",
+      "warrant": "Kim 明确把预防理性主义误读作为可能解释，并承认顺序原因不完全清楚。",
+      "alternatives": [
+        "边界限制的顺序有其他结构性或教学性原因"
+      ],
+      "revision_trigger": "取得更强文本或学术史证据前保留为假说。"
+    },
+    {
+      "id": "I-D12-E04",
+      "from": "I-D12-02",
+      "to": "I-D12-01",
+      "relation": "QUALIFIES",
+      "status": "contested",
+      "version_scope": "B+secondary",
+      "anchor": "B144–159; Kim 2023 §8",
+      "warrant": "章节顺序的解释动机不确定，故任务图不应暗示康德明示了该三任务编排。",
+      "alternatives": [
+        "将任务结构视为康德明示的章节计划"
+      ],
+      "revision_trigger": "若有直接作者证据再调整。"
+    },
+    {
+      "id": "I-D12-E05",
+      "from": "B-D8-04",
+      "to": "I-D12-03",
+      "relation": "QUALIFIES",
+      "status": "contested",
+      "version_scope": "B",
+      "anchor": "B160–161 footnote; AA III 125",
+      "warrant": "§26 的形式直观注释是从时空统一过渡到范畴统一的核心桥梁，也正因此需要独立充分性审计。",
+      "alternatives": [
+        "将康德明确断言视为无需进一步桥接的完整证明"
+      ],
+      "revision_trigger": "完成前提—桥梁—异议—回应审计。"
+    },
+    {
+      "id": "I-D12-E06",
+      "from": "B-D8-04",
+      "to": "O-D12-01",
+      "relation": "SUPPORTS",
+      "status": "reconstruction",
+      "version_scope": "B",
+      "anchor": "B159–163; AA III 124–128",
+      "warrant": "原文举房屋与水冻结等具体例子，随后推出关于所有可能知觉与经验的普遍结论。",
+      "alternatives": [
+        "两个例子本身足以证明所有范畴的普遍有效性"
+      ],
+      "revision_trigger": "检验从例子到一般结论的逻辑依赖。"
+    },
+    {
+      "id": "I-D12-E07",
+      "from": "O-D12-01",
+      "to": "I-D8-01",
+      "relation": "QUALIFIES",
+      "status": "reconstruction",
+      "version_scope": "B",
+      "anchor": "B159–163",
+      "warrant": "例子支持说明性解释，但普遍有效性仍依赖更一般的先验推论。",
+      "alternatives": [
+        "把实例化直接当作全体范畴的完整演绎"
+      ],
+      "revision_trigger": "若一般条件论证足够明确，记录其具体推论结构。"
     }
   ]
 }
