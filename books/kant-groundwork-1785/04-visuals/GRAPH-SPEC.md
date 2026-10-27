@@ -53,6 +53,13 @@
 - status：draft / under_review / accepted_bounded / disputed / withdrawn。
 - scope_note：这条边不能证明什么。
 
+## 2026-10-28：强制边对应及离线校验
+
+- 所有SVG有向箭头的 `path` 必须标注 `data-edge-id` 与 `data-edge-type`，对应JSON的边ID和type。SVG不得含未登记箭头，也不得缺少JSON已采纳的关系。
+- SVG所有节点显示稳定的 N1、N2 等编号，读者能将视觉图回链到JSON和研究卡。
+- 本阶段SVG仍由作者手动维护，**不能宣称实现了JSON自动生成SVG**；每次双格式修改须用 `python3 05-audit/validate_argument_graphs.py` 检查结构一致性。
+- 已修正P002曾发生的 `7 JSON edges / 9 SVG arrows` 偏差，详见 `05-audit/GRAPH-CORRESPONDENCE-AUDIT.md`。脚本验证元数据一致性，不验证曲线路径真实指向或论证有效性。
+
 ## 版本与视觉
 
 - 先维护结构化 JSON，再生成 SVG；禁止正文、JSON、SVG 三套手工独立改写。
