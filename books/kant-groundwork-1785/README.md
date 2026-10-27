@@ -20,6 +20,7 @@
 - [P001 图谱 JSON](04-visuals/pilot/KG-P001-argument-network.json)
 - [P001 图谱 SVG](04-visuals/pilot/KG-P001-argument-network.svg)
 - [P002 义务与道德价值研究卡](02-annotations/pilot/KG-P002-duty-and-moral-worth.md)
+- [P002 AA 4:401–402 邻文边界核验](02-annotations/pilot/KG-P002-NEIGHBOR-CHECK-401-402.md)
 - [P002 图谱 JSON](04-visuals/pilot/KG-P002-duty-argument-network.json)
 - [P002 图谱 SVG](04-visuals/pilot/KG-P002-duty-argument-network.svg)
 - [解释争议矩阵](03-comparisons/RESEARCH-MATRIX.md)
