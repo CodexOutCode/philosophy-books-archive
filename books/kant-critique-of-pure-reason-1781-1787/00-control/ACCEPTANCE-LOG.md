@@ -254,3 +254,9 @@
 - 新增 RC-28：三路线综合行。竞争解释交叉表现 28 行；§26 前提—桥梁—结论审计表仍为 27 行。
 - 核心结论：三路线解决的问题层次不同，可以尝试互补，但不能互相替代。McLear 的范畴必然性问题仍未完成；Onof 的空间对象表象解释不能单独证明所有经验对象的范畴有效性；Pendlebury 的想象力—知性依赖仍需必要性桥梁。
 - K27 继续 IN_PROGRESS；不将任一路线标记为最终答案。McLear 的来源授权仍未核实，Onof & Schulting 的全文仍未核读。
+
+
+### PR 检查边界（D15 交付后）
+- 最新一次检查时 PR #40 为 Open + Draft、未合并；GitHub 元数据返回 mergeable=false，而分支比较显示 ahead 266 / behind 0 且 base/merge-base 相同。
+- 这是待复核状态，不应直接解释为已确认冲突或已可合并。提交改变 head 后必须重新读取 PR 状态。
+- 没有返回 status checks 或 workflow runs；CI 状态未知，不得标记通过。
