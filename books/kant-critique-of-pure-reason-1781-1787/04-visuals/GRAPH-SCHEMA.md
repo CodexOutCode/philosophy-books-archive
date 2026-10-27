@@ -30,3 +30,10 @@ id、from、to、relation、status、version_scope、anchor、warrant、alternat
 - D12 新增节点：任务功能交织、章节顺序解释的推测性、形式直观桥接与例子到普遍结论的推广风险；图谱仍未独立审查或真实渲染。
 - D13 新增 Pendlebury 竞争解释节点：区分 M 段形式直观推理与 L 段想象力综合推理；图谱仍未独立审查或真实渲染。
 - D14 新增节点：AA III 126“同一种自发性”、McLear 两种统一、Onof 内容／生成条件区分与 Kim 的普遍范围压力测试；D16 审计依赖语义、统一规则依赖与非循环性，D17 细分 J/A/M/E/L 并重构前提链。当前图谱仍未真实渲染或独立验收。
+
+
+## D19 scope extension (not yet visually accepted)
+
+- The graph includes J/A/M/E/L text-anchor nodes and Laiho's distinction between immediate particularization and successive apprehensive synthesis.
+- Current structure: 64 nodes / 79 edges; duplicate IDs and edge endpoints were checked by script, but source-by-source review, rendering, and independent audit remain pending.
+- Scope discipline: do not equate nonconceptual content with noncategorial synthesis; preserve both the universal wording of B164 and its 'insofar as connected' qualifier.
