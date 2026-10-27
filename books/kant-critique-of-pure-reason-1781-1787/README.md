@@ -148,3 +148,10 @@ D14｜形式直观、同一自发性与普遍范围：
 - [§26 前提—桥梁—结论审计表（27 行）](01-sources/pilot-b-section26-premise-bridge-audit.csv)
 - [竞争解释交叉表（RC-24–RC-27）](01-sources/pilot-b-recognition-b16-b20-crosswalk.csv)
 - 当前判断：AA III 126 的“同一种自发性”提供重要桥接，但不自动证明范畴必然性；两种统一与科学范围路线均作为竞争解释保留。来源登记 50 条，论证图 34 节点/39 边（尚未视觉验收）。
+
+
+D15｜McLear、Onof 与 Pendlebury 三路线比较：
+- [D15 研究备忘录](02-research/d15-mclear-onof-pendlebury-comparison.md)
+- [三路线比较 CSV](01-sources/pilot-b-section26-three-route-comparison.csv)
+- [竞争解释交叉表（新增 RC-28）](01-sources/pilot-b-recognition-b16-b20-crosswalk.csv)
+- 当前判断：三条路线分别解释统一层次、形式直观生成与整体证明结构；可以尝试互补，但普遍范畴有效性的必要性仍开放。
