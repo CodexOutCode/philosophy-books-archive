@@ -123,3 +123,8 @@ D9｜§26 逐项论证审计：
 - [§26 前提—桥梁—结论审计表（11 行）](01-sources/pilot-b-section26-premise-bridge-audit.csv)
 - [D8 局部论证图（13 节点/10 条边，未渲染）](04-visuals/pilot-b-d8-argument-map.json)
 - Dufour（2003）镜像全文已读；McLear（2015）仅核对摘要与元数据，全文待取得。详见来源登记与竞争解释矩阵。
+
+D11｜证明结构审计：
+- [§26 前提—桥梁—结论审计表（现含 15 行，覆盖 §§21–27 的边界上下文）](01-sources/pilot-b-section26-premise-bridge-audit.csv)
+- [D8/D11 局部论证图（14 节点/12 条边，未渲染）](04-visuals/pilot-b-d8-argument-map.json)
+- 新增 Kim（2023）开放获取全文，区分起源任务、分析任务、辩证任务；另记录 SEP Fall 2025 对形式直观与概念论争议的限制。证明结构争论与统一争论不得混为一谈。
