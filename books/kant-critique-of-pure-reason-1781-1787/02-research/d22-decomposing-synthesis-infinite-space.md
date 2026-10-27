@@ -97,3 +97,7 @@ Onof 认为 Rosefeldt 的路线有价值：确实需要解释空间整体的显�
 ## D23 后续｜即使分解能奏效，是否仍不可替代？
 
 新增 [D23 Wells 必要性挑战](d23-wells-decomposition-necessity-test.md) 及 [R23 假说账本](../01-sources/d23-infinity-decomposition-necessity-ledger.csv)。D22 主要问经验物体分解能否用于纯空间；D23 则问组合性几何构造（任意大圆、可延长线段）能否在无需分解活动的情况下解释*潜在无限性*。后者不能自动解释 A25/B39 的“无限被给予”或 Rosefeldt 所说的开放视域，也不能完成 B164 的范畴普遍有效性证明。Wells 2024 会议稿尚未完成权威全文核读；不得据作者概述宣布 Rosefeldt 解释已被推翻。
+
+## D24 回查：A524/B552 的有界空间必须纳入
+
+新增 [D24 有界空间与无限空间的三论域审计](d24-bounded-space-vs-infinite-space-domain-transfer.md) 与 [R24-01–R24-05 假说账本](../01-sources/d24-bounded-space-domain-transfer-ledger.csv)。A524/B552 明确将无限可分性用于**有界的空间区域**，A525/B553 将有界物体可分性建立在空间可分性上。因此不能泛称“分解性综合完全不能用于空间”。Onof 的最强反对仍在于：从有界空间区域的无限可分性跳到无界、唯一的无限空间整体作为直观被给予，需要额外论证。A/B 原版影像核验与 Rosefeldt 正式全文仍未完成。
