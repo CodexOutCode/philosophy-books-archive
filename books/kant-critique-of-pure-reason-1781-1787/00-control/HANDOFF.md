@@ -1,6 +1,6 @@
 # HANDOFF — 康德《纯粹理性批判》A/B 版工作台
 
-最后更新：2026-10-26。当前工作分支：\`research/kant-critique-a-b-plan\`。对应 Draft PR：[#40](https://github.com/Urizums/edit-Philosophy-book-adaptation/pull/40)。
+最后更新：2026-10-27。当前工作分支：\`research/kant-critique-a-b-plan\`。对应 Draft PR：[#40](https://github.com/Urizums/edit-Philosophy-book-adaptation/pull/40)。
 
 ## 项目目标（不要丢失）
 
@@ -215,3 +215,10 @@ A115 的转折侧重整合三种认识来源；B §21 的转折侧重划出第�
 - McLear 2015 全文仍未取得；ResearchGate 明示无全文，PhilArchive 路径无法读取。Kim 2023 的开放全文可支撑继续研究，但不能替代 McLear 本人论证。
 - BBAW 1787 原版页图、独立内容审查、完整 A/B 逐句校勘与图谱真实渲染仍未完成。
 - 继续对照 Kim 的三任务解释与 §§21–27 原文，特别解释边界限制为何先于 §26 的正面证明出现。
+
+### D11 结构复检与最新 PR 状态（2026-10-27）
+- 7 份 CSV 全部结构有效：字段数一致、无重复 ID、无未闭合引号；审计表现为 15 行，交叉表 15 行，来源登记 47 条记录。
+- 论证图 JSON 可解析：14 个节点、12 条边；无重复节点/边 ID、无缺失端点、所有 source_refs 均存在于来源登记。
+- README、HANDOFF、TODO、ACCEPTANCE-LOG、SOURCE-REGISTER、GRAPH-SCHEMA 的本地 Markdown 链接检查未发现失效目标。
+- 最新 PR head 为 db773f63a556ee4f4de03901a6fdfea62563b390；PR #40 为 Open + Draft + 未合并，32 个变更文件全部位于康德项目独立目录。当前 REST 返回 mergeable=true / mergeable_state=clean；main...head ahead 191 / behind 0，merge base 与 PR base 相同。
+- 对该准确 head SHA 的 status API 返回 pending、count=0，workflow runs=0。故 GitHub 当前报告 clean，但没有 CI 通过证据；仍需独立内容审查、B 原版页图核验与真实图谱渲染。
