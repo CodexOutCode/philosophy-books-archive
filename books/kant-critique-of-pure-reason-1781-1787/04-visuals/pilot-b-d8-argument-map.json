@@ -324,6 +324,99 @@
         "KCPR-046"
       ],
       "revision_trigger": "检验普遍化步骤是否由一般领会综合、范畴表与经验定义充分支持。"
+    },
+    {
+      "id": "S-D13-01",
+      "kind": "SOURCE",
+      "label": "Michael Pendlebury (2025 online/2026 issue): imaginative synthesis and the basic function of BD2",
+      "version": "B",
+      "anchors": [
+        "B144–164",
+        "B160–161n.",
+        "B152",
+        "B163–164"
+      ],
+      "status": "checked",
+      "evidence_type": "S",
+      "rationale": "Open-access competing interpretation: BD2 may explain the general relation between intuitive synthesis and pure categories; the formal-intuition note may be supplementary rather than the main proof. The author leaves the nature of imagination's dependence on understanding underexplained.",
+      "source_refs": [
+        "KCPR-048"
+      ],
+      "revision_trigger": "Read against B152, B159–164, and the Schematism; do not treat as consensus."
+    },
+    {
+      "id": "I-D13-01",
+      "kind": "INTERPRETATION",
+      "label": "Competing thesis: BD2's basic function may be to explain why intuitions in general must fall under pure categories via imaginative-synthesis dependence, not primarily via human spatiotemporal form",
+      "version": "B+secondary",
+      "anchors": [
+        "B144–164",
+        "B152",
+        "B159–164",
+        "Pendlebury 2025/2026"
+      ],
+      "status": "reconstruction",
+      "evidence_type": "I",
+      "rationale": "Pendlebury argues that the Deduction primarily establishes the right to use pure categories; the Schematism later explains detailed spatiotemporal conditions. Spatial examples may be heuristic links to other parts of the Critique.",
+      "source_refs": [
+        "KCPR-048",
+        "KCPR-041"
+      ],
+      "revision_trigger": "Test whether this reading explains §26's explicit references to space/time and objects of our senses without downgrading them too far."
+    },
+    {
+      "id": "O-D13-01",
+      "kind": "OBJECTION",
+      "label": "M段的依赖推理存在属性传递缺口：一种综合依赖另一种综合，不足以推出前者继承后者的范畴规定",
+      "version": "B",
+      "anchors": [
+        "B160–163",
+        "AA III 125–127"
+      ],
+      "status": "contested",
+      "evidence_type": "I",
+      "rationale": "If apprehension synthesis presupposes formal-intuition unity and that unity presupposes category-guided synthesis, the categorical property does not automatically transfer across the dependency relation. An additional bridge premise is needed.",
+      "source_refs": [
+        "KCPR-048"
+      ],
+      "revision_trigger": "Check whether the surrounding text or L paragraph supplies the missing bridge; keep the criticism scoped to this reconstruction unless the full proof is shown to depend on it."
+    },
+    {
+      "id": "I-D13-02",
+      "kind": "INTERPRETATION",
+      "label": "Pendlebury's alternative locates the main explanatory work in §26后段：领会综合依赖形象综合，形象综合与知性的判断统一功能相联系",
+      "version": "B+secondary",
+      "anchors": [
+        "B152",
+        "B163–164",
+        "AA III 119–129"
+      ],
+      "status": "reconstruction",
+      "evidence_type": "I",
+      "rationale": "The final portion of §26 explicitly connects possible perception, apprehension synthesis, transcendental synthesis of imagination, and categories. Pendlebury treats this as the central explanation, while M is supplementary/heuristic.",
+      "source_refs": [
+        "KCPR-048",
+        "KCPR-041"
+      ],
+      "revision_trigger": "Verify the exact necessity of each dependency and why this is not merely a restatement of the category claim."
+    },
+    {
+      "id": "O-D13-02",
+      "kind": "OPEN_QUESTION",
+      "label": "将证明负担转向想象力—知性关系后，仍须解释这种功能依赖为何必然且非循环",
+      "version": "B",
+      "anchors": [
+        "B152",
+        "B163–164"
+      ],
+      "status": "contested",
+      "evidence_type": "I",
+      "rationale": "Pendlebury acknowledges that Kant does not fully clarify why apprehension depends on figurative synthesis or the nature of imaginative synthesis's dependence on understanding. Simply calling it an effect of understanding could presuppose what is to be explained.",
+      "source_refs": [
+        "KCPR-048",
+        "KCPR-041"
+      ],
+      "revision_trigger": "Analyze whether §24 and §26 give a non-circular functional account, and distinguish necessary conditions from a merely plausible cognitive-system analogy."
     }
   ],
   "edges": [
@@ -596,6 +689,90 @@
         "把实例化直接当作全体范畴的完整演绎"
       ],
       "revision_trigger": "若一般条件论证足够明确，记录其具体推论结构。"
+    },
+    {
+      "id": "I-D13-E01",
+      "from": "S-D13-01",
+      "to": "I-D13-01",
+      "relation": "INTERPRETS",
+      "status": "reconstruction",
+      "version_scope": "B+secondary",
+      "anchor": "Pendlebury 2025/2026 §§1–4",
+      "warrant": "The paper explicitly proposes a general account of why intuitions fall under pure categories via the dependence of imaginative synthesis on intellectual synthesis.",
+      "alternatives": [
+        "The main task of BD2 is specifically to derive categories from human spatiotemporal form"
+      ],
+      "revision_trigger": "Test against §§21–27 and later Schematism/Principles."
+    },
+    {
+      "id": "I-D13-E02",
+      "from": "I-D13-01",
+      "to": "I-D12-03",
+      "relation": "QUALIFIES",
+      "status": "contested",
+      "version_scope": "B+secondary",
+      "anchor": "B160–164; Pendlebury §3.2",
+      "warrant": "If M is supplementary or heuristic rather than the main proof, the formal-intuition bridge remains important but should not be treated as the sole proof burden.",
+      "alternatives": [
+        "B160–161 footnote is the indispensable main proof"
+      ],
+      "revision_trigger": "Compare M's conclusion with the explicit task at B159–160 and final explanation at B163–164."
+    },
+    {
+      "id": "I-D13-E03",
+      "from": "B-D8-04",
+      "to": "O-D13-01",
+      "relation": "QUALIFIES",
+      "status": "contested",
+      "version_scope": "B",
+      "anchor": "B160–163; AA III 125–127",
+      "warrant": "The textual sequence links formal-intuition unity and apprehension synthesis, but a dependency relation alone does not transmit every property.",
+      "alternatives": [
+        "The text's identification of unity with category-governed synthesis already supplies a sufficient bridge"
+      ],
+      "revision_trigger": "Identify whether an additional premise is explicit or inferable from context."
+    },
+    {
+      "id": "I-D13-E04",
+      "from": "I-D13-01",
+      "to": "I-D13-02",
+      "relation": "SUPPORTS",
+      "status": "reconstruction",
+      "version_scope": "B+secondary",
+      "anchor": "B152; B163–164",
+      "warrant": "The alternative thesis assigns the core explanation to the relation between apprehension and figurative synthesis rather than to spatial unity alone.",
+      "alternatives": [
+        "The last paragraph only summarizes a result established by M"
+      ],
+      "revision_trigger": "Test the paragraph sequence and Kant's statement of the task at B159–160."
+    },
+    {
+      "id": "I-D13-E05",
+      "from": "I-D13-02",
+      "to": "O-D13-02",
+      "relation": "QUALIFIES",
+      "status": "contested",
+      "version_scope": "B",
+      "anchor": "B152; B163–164",
+      "warrant": "The imagination-based account relocates the main burden to a necessary relation between sensibility's synthesis and understanding's unity functions.",
+      "alternatives": [
+        "Calling figurative synthesis an effect of understanding is already sufficient"
+      ],
+      "revision_trigger": "State the functional dependence precisely without assuming category application."
+    },
+    {
+      "id": "I-D13-E06",
+      "from": "O-D13-02",
+      "to": "I-D8-02",
+      "relation": "SUPPORTS",
+      "status": "contested",
+      "version_scope": "B",
+      "anchor": "B152; B160–164",
+      "warrant": "Both routes leave a bridge requiring explanation: formal-intuition unity to categorical unity, or imaginative synthesis to category conformity.",
+      "alternatives": [
+        "Either route has already conclusively resolved the Deduction"
+      ],
+      "revision_trigger": "Maintain two independent open questions until a text-based bridge is defended."
     }
   ]
 }
