@@ -82,3 +82,14 @@
 - Kim：数学、一般自然科学与范畴有效性之间的科学解释。
 
 目标是区分“活动连续性”“范畴必然性”“对所有可能经验对象的普遍适用”三个推论目标。详见 [D14 研究备忘录](../02-research/d14-b160-161-bridge-universal-scope-audit.md) 和 [S26-24–S26-27 审计表](../01-sources/pilot-b-section26-premise-bridge-audit.csv)。本子任务不替代 D13 的 Pendlebury M/L 路线，也不把任何一条二手解释当成共识。
+
+
+### D15 子任务｜三路线比较与综合条件
+
+对照 McLear、Onof 与 Pendlebury，分别记录：
+- 他们各自回答的是统一性质、形式直观的生成条件，还是 BD2 的整体证明任务；
+- B160–161 注释、B163–164 想象力综合段落各自承担什么证明负担；
+- 从“同一种自发性”到“范畴必然性”再到“所有可能经验对象”的每一步是否有独立原文支持；
+- 来源访问状态与论证证据等级是否清楚区分。
+
+交付：[D15 比较备忘录](../02-research/d15-mclear-onof-pendlebury-comparison.md)、[三路线比较 CSV](../01-sources/pilot-b-section26-three-route-comparison.csv)、RC-28。当前任务仍为研究中，不冻结最终解释。
