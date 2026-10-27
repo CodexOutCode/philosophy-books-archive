@@ -36,7 +36,7 @@ AA 4:400 第三命题：
 
 AA 4:400 附近的敬重论证亦有版本措辞差别：1785（初版14.18–19）侧重“我的意志的效果”，1786加入“效果而非意志的活动”的对照。后续应至少提供**分别忠实于1785及1786的候选译句**，不能只保留一个省略版本差异的中文译法。
 
-证据等级D1：同一编辑整理的分版转录及对照均已核；1785/1786原始影像并排校对（D3）仍待办。出处见 [异文清单](../../01-sources/EDITION-VARIANT-WATCHLIST.md) 与 [JSON登记](../../01-sources/variant-register.json)。
+本轮新增两版分别翻译的候选及其所依赖的论证桥：[版别译文与 close-reading](KG-P002-VERSIONED-CLOSE-READING.md)。证据等级D1：同一编辑整理的分版转录及对照均已核；1785/1786原始影像并排校对（D3）仍待办。出处见 [异文清单](../../01-sources/EDITION-VARIANT-WATCHLIST.md) 与 [JSON登记](../../01-sources/variant-register.json)。
 
 ## 案例顺序与初步重构
 

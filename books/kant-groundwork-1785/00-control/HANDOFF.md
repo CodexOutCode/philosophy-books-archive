@@ -24,6 +24,14 @@
 - Groundlaying 1786v是编辑性改字版本，不是康德另一份原版。其整理成果以 CC BY-NC-SA 3.0授权，不复制整本源文件。
 - PR #38 继续维持Draft；独立来源审查/内容审查与原版图像核验未完成。
 
+## 本轮断点｜2026-10-28 精准影像定位与版本化论证
+
+- 官方BSB IIIF Presentation v2端点已根据馆方文档定位：`https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10926990/manifest`；**当前请求未成功读取**，不得虚构Canvas号。
+- Paderborn 1786第二版馆方IIIF Manifest已实际取得网页文本，第一部分共24个有序Canvas（8078922–8078945）；按顺序**推定**第13–17印页的Canvas IDs为8078934–8078938，但**实际单页Canvas/image尚未打开成功**。详见 `01-sources/FACSIMILE-ACCESS-PLAN.md`。
+- AA 4:399–400的1785与1786第二命题分版本候选自译及V-004敬重附近句子已建立 `02-annotations/pilot/KG-P002-VERSIONED-CLOSE-READING.md`。这份稿基于Groundlaying D1数字转录，不是原版图像D3校勘。
+- 新增 `05-audit/PILOT-ARGUMENT-VALIDITY-CHECK.md` 作者侧论证审查：唯一性、自然目的论的H1/H2、合规/道德价值之别、形式原则的排他性与充分性；不是独立哲学审查。
+- 本轮已再次从1785转录的连续上下文核对第二命题和“敬重”段落；不能把“外在后果非价值根据”当成“道德判断中永不考虑后果”。
+
 ## 首要动作
 
 1. 优先用BSB/Google Books 1785初版与Paderborn 1786第二版的图像，并排核对V-003、V-004、V-005三个关键点；图像页链接、印页与数字索引分开登记。不要因D1级转录证词存在就把D3影像门直接标为通过。

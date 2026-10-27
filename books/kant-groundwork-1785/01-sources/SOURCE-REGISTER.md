@@ -69,6 +69,14 @@
 - 许可证：整理网站的加工成果有署名、非商业、相同方式共享条件；只保留极短定位词与自己的研究摘要，不整库复制其文本/TEI。
 - 详见 [EDITION-VARIANT-WATCHLIST.md](EDITION-VARIANT-WATCHLIST.md) 和 [variant-register.json](variant-register.json)。
 
+### K-PRI-09｜馆藏官方IIIF接口与原始扫描画布定位
+
+- [BSB/MDZ Presentation API规则](https://www.digitale-sammlungen.de/de/schnittstellen)：公开官方端点模式 `/iiif/presentation/v2/{object_id}/manifest`，以及从Canvas的image service定位页图的方法。
+- [Paderborn 1786版IIIF Manifest](https://digital.ub.uni-paderborn.de/i3f/v20/8074371/manifest)：本轮实际取得可读Manifest，看到第一部分有序24张Canvas（8078922–8078945），按顺序推定印页13–17对应Canvas IDs 8078934–8078938。
+- 证据等级：只证明**manifest列表可读、目标扫描已定位到预计画布**；未得到原版图像的可读内容，尚不可将任何单条1785/1786异文认定为影像校勘完成。
+- 当前阻碍：BSB manifest直连不可访问；Paderborn单Canvas打开失败，整本约40MB PDF因抓取大小受限；容器网络DNS受限。
+- 操作说明：见 [FACSIMILE-ACCESS-PLAN.md](FACSIMILE-ACCESS-PLAN.md)，它有版本与印页/Canvas双坐标、访问失败记录和人工验收优先级。
+
 ## 二手研究与解释史
 
 ### K-SEC-01｜Stanford Encyclopedia of Philosophy：Kant’s Moral Philosophy
