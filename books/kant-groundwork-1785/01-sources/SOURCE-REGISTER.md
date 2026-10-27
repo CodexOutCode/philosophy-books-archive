@@ -45,6 +45,19 @@
 - 状态：比单纯馆藏目录更具体的初版访问候选，但目前仍只核验元数据，不能写成已读初版或完成校勘。
 - 下一步：在可用的常规浏览器中尝试查看题名页、印刷页 1–4、AA 4:393–394 对应段、各部分起始和结尾；若无法读取图像，保留阻碍记录并继续使用 AA 与连续转录作暂用工作文本。
 
+### K-PRI-06｜帕德博恩大学图书馆的 1786 年第二版
+
+- https://digital.ub.uni-paderborn.de/eab/content/titleinfo/8074371
+- 1786 年 Riga / Hartknoch，馆藏明示 Zweyte Auflage，8叶前置材料+128页正文。数字化于2025年上线；提供 38.17 MB PDF、IIIF Manifest、章节结构；页面标示 CC BY 4.0。
+- 本轮核验层级：馆藏元数据、章节列表和IIIF入口；当前网页读取整本 PDF 因约40MB而受工具大小限制，**未实际查看扫描页面**。
+- 用途：可获取的第二版实物对照候选；不等同1785初版。
+
+### K-PRI-07｜ETH Zürich 的 1792 年第三版
+
+- https://www.e-rara.ch/zut/doi/10.3931/e-rara-25009
+- 1792 年 Riga / Hartknoch，第三版，128页；ETH Zürich Rar 6413；标注 Public Domain Mark。
+- 本轮核验层级：馆藏与权利/数字资源信息；没有实际查看扫描图像。用途仅为辅助见证，不得偷换为初版。
+
 ## 二手研究与解释史
 
 ### K-SEC-01｜Stanford Encyclopedia of Philosophy：Kant’s Moral Philosophy
@@ -77,19 +90,35 @@
 - 用途：定言令式各公式关系的候选专题研究。
 - 限制：不能把摘要当成论证审查结果。
 
-### K-SEC-05｜P. Satne, “Reliability of Motivation and the Moral Value of Actions” (2013，候选)
+### K-SEC-05｜Paula Satne (2013), Reliability of Motivation and the Moral Value of Actions
 
-- 入口：https://philarchive.org/archive/SATROM
-- 本轮实际阅读层级：搜索结果标题、作者缩写、年份和摘要片段；打开全文时当前访问环境返回 403。
-- 用途：与“行动动机的可靠性”和“道德价值”相关的专题研究候选，可能适用于 KG-P002。
-- 限制：尚未取得全文和完整书目元数据；不得把搜索摘要当作已审读论证，也不得在未核全文前归纳作者的完整立场。
+- 出版记录：https://research.manchester.ac.uk/en/publications/reliability-of-motivation-and-the-moral-value-of-actions
+- 书目信息：*Studia Kantiana* 14 (2013), 5–33，作者 Paula Satne；曼彻斯特大学标明同行评议期刊论文。
+- 可读摘要：https://philpapers.org/rec/SATROM
+- 本轮实际阅读层级：大学出版记录与 PhilPapers 搜索索引中可见的**作者摘要**；尝试获取 PDF（PhilPapers、大学下载）仍被403阻挡，**未完成全文审读**。
+- **只据摘要**：作者反对把“非偶然的义务行为”直接理解为动机可靠性，提出另一解释，并把行为的道德允许性与道德价值分成不同评估层次。
+- 用途：P002 动机与行为价值专题。不能把摘要中提到的结论写成已通过本项目论证复核。
 
-### K-SEC-06｜S. Kahn, “Rethinking Kant on Duty” (2021，候选)
+### K-SEC-06｜Samuel Kahn (2021), Rethinking Kant on Duty
 
-- 入口：https://scholarworks.indianapolis.iu.edu/bitstreams/9b44e3ce-4c71-48e6-a1e8-bd5bda2f8b55/download
-- 本轮实际阅读层级：搜索结果标题/作者/年份和摘要片段；尝试读取仓储 PDF 时当前访问环境超时。
-- 用途：作为“义务”及其常见解释的专题候选；搜索摘要提示该文涉及行善是否可以成为义务的问题。
-- 限制：未读全文；不得将摘要片段当作完整论证或已核实结论。下一步应尝试获取仓储记录页、DOI/出版信息和可读全文。
+- 出版核验：https://www.jstor.org/stable/e27068310；https://philpapers.org/versions/KAHRKO
+- 完整书目：*The Review of Metaphysics* 74, no. 4 (296), 497–526 (2021)，DOI 10.1353/rvm.2021.0001。
+- 阅读层级：期次/出版书目与存档条目；**未成功获取正文**。
+- 用途：关于 duty 的专题候选；不凭题名推断文章具体论点。
+
+### K-SEC-07｜带1785/1786校注的现代英译研究文本
+
+- URL：https://web.stanford.edu/~jsabol/certainty/readings/kant_groundwork.pdf
+- 访问层级：已查看 PDF 的部分文本页与页面图像，重点是 AA 4:393–401 所对应的脚注与正文；未对全文进行系统审读。
+- 功用：识别值得回到1785/1786实物扫描检查的异文，以及康德没有单独标号“第一命题”的编辑提示。
+- 局限：二手校注报告，不是本项目独立完成的原版校勘；英文译文不作为项目自译的拼接来源。
+- 指向文件：[EDITION-VARIANT-WATCHLIST](EDITION-VARIANT-WATCHLIST.md)。
+
+### K-SEC-08｜Michael Weber, The Motive of Duty and the Nature of Emotions
+
+- 出版/摘要页：https://www.cambridge.org/core/journals/canadian-journal-of-philosophy/article/abs/motive-of-duty-and-the-nature-of-emotions-kantian-reflections-on-moral-worth1/534AC812322C9356E37054F4A47755D3
+- 阅读层级：出版页和 extract；未审读全文。
+- 用途：对“支持性倾向能否与道德价值共存”的典型解释做文献检索；不能仅据 extract 归纳作者最终立场。
 
 ## 来源登记规则
 

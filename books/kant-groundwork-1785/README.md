@@ -12,6 +12,7 @@
 - [试验批次计划](00-control/PILOT-PLAN.md)
 - [版本与引用政策](01-sources/EDITION-POLICY.md)
 - [来源登记及已核范围](01-sources/SOURCE-REGISTER.md)
+- [1785/1786 异文观察清单](01-sources/EDITION-VARIANT-WATCHLIST.md)
 - [初始术语表](02-annotations/TERMS.md)
 - [全书论证架构](02-annotations/ARGUMENT-ARCHITECTURE.md)
 - [研究单位模板](02-annotations/UNIT-TEMPLATE.md)
@@ -22,6 +23,8 @@
 - [P002 图谱 JSON](04-visuals/pilot/KG-P002-duty-argument-network.json)
 - [P002 图谱 SVG](04-visuals/pilot/KG-P002-duty-argument-network.svg)
 - [解释争议矩阵](03-comparisons/RESEARCH-MATRIX.md)
+- [动机、可靠性与道德价值专题](03-comparisons/MOTIVATION-AND-MORAL-WORTH.md)
+- [第一轮作者侧反方压力审查](05-audit/PILOT-ADVERSARIAL-REVIEW-01.md)
 - [验收标准](05-audit/ACCEPTANCE-CRITERIA.md)
 - [接手说明](00-control/HANDOFF.md)
 
