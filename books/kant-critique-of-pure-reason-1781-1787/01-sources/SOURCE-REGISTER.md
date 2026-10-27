@@ -215,11 +215,11 @@ URL：https://doi.org/10.1111/ejop.70016
 
 ## KCPR-045｜McLear（2015）：两种统一
 
-书目：Colin McLear, “Two Kinds of Unity in the Critique of Pure Reason”, Journal of the History of Philosophy 53(1) (2015), 79–110, DOI 10.1353/hph.2015.0011。
+书目：Colin McLear, “Two Kinds of Unity in the Critique of Pure Reason”, *Journal of the History of Philosophy* 53(1) (2015), 79–110, DOI 10.1353/hph.2015.0011。元数据与摘要可由 [PhilPapers/PhilArchive 记录](https://philpapers.org/rec/MCLTKO) 核对。
 
-本轮只核对了论文书目信息与摘要。摘要区分智性主义与感性论，并提出两种统一的分析路线：直观作为客观表象可以独立于综合，而构成科学知识基础的客观表象需要范畴综合。这是一个值得测试的中间方案，可能避免把“直观统一”与“范畴统一”合并成同一层次。
+本轮进一步读取了可检索的全文文本镜像中关于 B160–161、§26 与“两种统一”的相关段落。McLear 区分感性直观的 aesthetic unity 与知性综合产生的 discursive unity；他认为直观可以在尚未被范畴综合成“对象作为对象”时已有自身的客观表象地位，而对象认识与科学知识需要论述性统一。
 
-限制：ResearchGate 页面未提供全文，本轮没有读到全文论证和脚注；在取得可合法访问的全文或作者稿前，不把摘要当成完整文献审读。
+重要限制：PhilPapers/PhilArchive 的 PDF 入口在当前读取接口返回 403；可读全文文本来自第三方镜像，授权和版本来源尚未核实。因此本项目不声称已取得合法作者稿，也不将该镜像当作权威版本。McLear 本人也承认范畴对经验的必然适用性仍需进一步论证；这条路线可帮助区分统一层次，不能单独作为 §26 成功的证明。
 
 ## KCPR-046｜Hyoung Sung Kim（2023）：先验演绎的证明结构
 
@@ -242,3 +242,22 @@ Kim 认为“不充分论”（Allison）、“方面论”（Gomes）与“充�
 本轮核读 Stanford Encyclopedia of Philosophy Fall 2025 存档版第 5.5–5.6 节。该综述提醒：如果把直观预先定义为依赖知性，那么演绎要证明直观受范畴制约的任务可能变得过于容易，甚至出现论证预设结论的风险。与此同时，“统一先于概念”也不自动等于“完全不依赖任何知性活动”；必须区分概念内容、综合活动、直观统一与经验对象认识。
 
 这项提醒与 D10 的反例纪律一致：不要把“纯粹直观可能具有非范畴统一”直接推成“经验对象认识不需要范畴”，也不要把范畴依赖预先写进直观定义后，再把它当成演绎已证明的结论。
+
+
+## KCPR-048｜Pendlebury（2025 online / 2026 issue）：想象力综合与 B 版第二部分演绎
+
+书目：Michael Pendlebury, “Imaginative Synthesis and the Basic Function of the Second Part of Kant's Transcendental Deduction in B,” *European Journal of Philosophy* 34(1) (2026), 33–50；online 2025-08-04；DOI 10.1111/ejop.70016。开放获取全文已核读。
+
+Pendlebury 认为 B160–161 形式直观注释可能主要是补充／启发性说明；§26 后段关于领会综合、形象综合和知性关系的论述可能承担更核心的解释工作。此为竞争性解释，不是共识；作者也承认想象力—知性依赖的性质仍未充分解释。
+
+## KCPR-049｜Onof（2023）：空间的唯一性、无限性与统一性
+
+书目：Christian Onof, “The Unicity, Infinity and Unity of Space,” *Kantian Review* 28(2) (2023), 273–295；DOI 10.1017/S1369415423000109。Cambridge Core 开放获取全文已核读，文章采用 CC BY 4.0 许可。
+
+Onof 提出一种广义概念论解释：通过形象综合，空间可以作为对象／视域被表象；但空间内容仍保留非概念性特征。这一路线区分表象的生成条件与内容的性质，有助于解释 B160–161 注释的张力，但不自动证明范畴对所有可能经验对象的普遍有效性。
+
+## KCPR-050｜Onof & Schulting（2015）：形式直观与直观形式
+
+书目：Christian Onof and Dennis Schulting, “Space as Form of Intuition and as Formal Intuition: On the Note to B160 in Kant's Critique of Pure Reason,” *Philosophical Review* 124(1) (2015), 1–58；DOI 10.1215/00318108-2812650。
+
+本轮核对了元数据与摘要。摘要提出：空间的“唯一性”（unicity）可被理解为非概念性的直观统一；知性通过范畴规定杂多的概念性统一则构成另一层面。该观点是重要竞争解释，但本轮未核读权威全文，因此不得把摘要概述当成完整论证审查。
