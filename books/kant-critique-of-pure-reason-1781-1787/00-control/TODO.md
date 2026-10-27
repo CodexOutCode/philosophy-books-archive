@@ -43,4 +43,8 @@
 | K28 | P1 | 审计 B152—B164 中想象力综合依赖知性的语义及非循环性 | K21,K25,K26,K27 | d16-b152-b164-dependency-semantics-audit.md、d18-gemaess-conformity-not-identity-audit.md、d19-laiho-perception-scope-and-category-conformity.md、pilot-b-dependency-semantics-audit.csv、S26-28–S26-43、RC-29–RC-30 | 明确区分一般前提依赖、统一规则依赖、必要符合、综合身份与知觉范围；检查必要性桥梁是否有文本根据且非循环 | IN_PROGRESS | AA III 126 明示必要符合；D18 修正身份偷换；D19 说明范围争议。充分性与非循环性仍需独立审查 | 核对 B152、B162 脚注、B164，并让独立审查者同时检查规则依赖和知觉范围 |
 
 | K29 | P1 | 目视核验 BBAW 1787 原版 B152、B159–164 页图 | K21,K26,K27,K28 | KCPR-051、KCPR-052、D16、D17、D18、D19 | 逐页记录原版页图与 B 页码对应；核对“mit (nicht in)”、B162 脚注和 B163–164 末段句法；将影像证据与转录证据分开 | OPEN | 官方扫描入口已确认，但查看器需要 JavaScript；尚未完成原版页图目视验收 | 使用可交互的 BBAW 数字阅览器或可验证图像端点，记录稳定图像链接/编号后再更新来源状态 |
+| K30 | P1 | 审计 Laiho 对“直接个别化/连续领会综合”的知觉范围解释 | K21,K25,K26,K27 | d19-laiho-perception-scope-and-category-conformity.md、KCPR-053、S26-40–S26-43、RC-30、图谱 D19 节点/边 | 分清 §26 的技术性知觉定义、必要符合主张、B164 全称量词与“就其连接而言”的限定；区分非概念性内容与非范畴综合 | IN_PROGRESS | 已核读图尔库大学开放博士论文相关章节；该路线是竞争解释，不是决定性反例；B 原版页图未核验 | 让独立审查者测试 Laiho 的区分能否在 §26 内部成立，并与 McLear/Pendlebury 的证明范围比较 |
+
+## 固定阶段终点
+
 本阶段目标是建立研究工作台和明确下一项原典核验任务；不宣称完成全书校勘、全书翻译或现代研究系统综述。遇到新问题时新增 TODO，不扩大已冻结批次。
