@@ -240,3 +240,14 @@ A115 的转折侧重整合三种认识来源；B §21 的转折侧重划出第�
 
 ### PR 状态记录的时效性
 本文件内的 commit SHA、ahead/behind 和 mergeability 结果是各次检查时的历史快照。因为任何后续文件更新都会改变 PR head，接手者必须在实际工作批次结束后重新读取 PR #40 当前状态；不得把旧 head 的 `clean` 或 `unknown` 直接当作当前状态。status checks 或 workflow runs 为零不等于 CI 通过。
+
+## D13｜形式直观注释与想象力综合的竞争解释（2026-10-27）
+
+新增文件：[`d13-formal-intuition-vs-imaginative-synthesis.md`](../02-research/d13-formal-intuition-vs-imaginative-synthesis.md)。
+
+- 新增 KCPR-048：Michael Pendlebury, “Imaginative Synthesis and the Basic Function of the Second Part of Kant's Transcendental Deduction in B,” *European Journal of Philosophy* 34(1) (2026), first published online 2025-08-04, DOI 10.1111/ejop.70016。开放全文已核读。
+- 竞争性结论：B160–161 注释不应预先假定为 §26 唯一或主要证明。Pendlebury 认为 M 段可能补充／启发，L 段 B163–164 关于领会综合、形象综合和知性关系的说明更接近核心解释。
+- M 段审计：综合之间的依赖不自动传递范畴属性；若按这种形式重构，推论需要额外桥接前提。
+- L 段审计：从领会综合依赖形象综合，再到形象综合依赖知性／范畴，必要性仍未充分解释；作者也承认依赖关系的性质尚待说明。
+- 新增 RC-20–RC-23、S26-20–S26-23；审计表与交叉表均现 23 行，图谱现 23 节点/25 边。
+- 不将 Pendlebury 定为最终解释。接手者应同时审查 B152、B159–164、B175–177，并把“形式直观桥接”与“想象力综合必要依赖”作为两条相关但独立的开放问题。
