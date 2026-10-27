@@ -222,3 +222,8 @@ A115 的转折侧重整合三种认识来源；B §21 的转折侧重划出第�
 - README、HANDOFF、TODO、ACCEPTANCE-LOG、SOURCE-REGISTER、GRAPH-SCHEMA 的本地 Markdown 链接检查未发现失效目标。
 - 最新 PR head 为 db773f63a556ee4f4de03901a6fdfea62563b390；PR #40 为 Open + Draft + 未合并，32 个变更文件全部位于康德项目独立目录。当前 REST 返回 mergeable=true / mergeable_state=clean；main...head ahead 191 / behind 0，merge base 与 PR base 相同。
 - 对该准确 head SHA 的 status API 返回 pending、count=0，workflow runs=0。故 GitHub 当前报告 clean，但没有 CI 通过证据；仍需独立内容审查、B 原版页图核验与真实图谱渲染。
+
+### PR 状态变化记录（2026-10-27）
+- 在提交控制文档前，head db773f63a556ee4f4de03901a6fdfea62563b390 曾返回 mergeable=true / clean。
+- 后续控制文档提交后，检查 head cf31423951d65e4844394ae80e06d3dc0a65d479 返回 mergeable_state=unknown / mergeable=null。compare 为 ahead 194 / behind 0，merge base 与 PR base 相同；status API pending/count=0，workflow runs=0。
+- 这是不同 head 的状态回读，不应将旧 head 的 clean 状态套用到新 head。unknown 不是已确认冲突，也不是通过检查；新 head 状态需以 PR 页面最新回读为准。
