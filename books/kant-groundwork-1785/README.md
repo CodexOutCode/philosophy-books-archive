@@ -14,6 +14,8 @@
 - [来源登记及已核范围](01-sources/SOURCE-REGISTER.md)
 - [1785/1786/1903 异文观察清单（含重要编辑异文）](01-sources/EDITION-VARIANT-WATCHLIST.md)
 - [机器可读异文登记](01-sources/variant-register.json)
+- [异文登记离线结构校验器](05-audit/validate_variant_register.py)
+- [校验使用说明及测试范围](05-audit/VARIANT-CHECK.md)
 - [初始术语表](02-annotations/TERMS.md)
 - [全书论证架构](02-annotations/ARGUMENT-ARCHITECTURE.md)
 - [研究单位模板](02-annotations/UNIT-TEMPLATE.md)
