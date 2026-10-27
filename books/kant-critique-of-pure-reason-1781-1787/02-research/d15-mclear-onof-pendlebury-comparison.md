@@ -90,3 +90,8 @@ Pendlebury 的一般认知解释要求检查：演绎是否先证明纯范畴的
 - Pendlebury (2025 online / 2026 issue), “Imaginative Synthesis and the Basic Function of the Second Part of Kant's Transcendental Deduction in B,” *European Journal of Philosophy* 34(1):33–50. DOI: https://doi.org/10.1111/ejop.70016
 - Kim (2023), “Revisiting the Proof-Structure of Kant’s Transcendental Deduction,” *Kantian Review* 28(1):81–103. DOI: https://doi.org/10.1017/S1369415422000449
 - Kant, B152, B159–164, B175–177; Academy Edition III 125–129.
+
+
+## D16 后续链接｜原文依赖关系与非循环性
+
+D16 将比较推进到原文句法层面：AA III 126 脚注明确主张必要符合；AA III 127 区分知性对统一的依赖与感性对杂多的依赖。详见 [D16 依赖语义审计](d16-b152-b164-dependency-semantics-audit.md) 与 [结构化审计 CSV](../01-sources/pilot-b-dependency-semantics-audit.csv)。
