@@ -190,3 +190,6 @@ D20｜B §27 的边界：对象思考、对象认识与知觉：
 - [§26 审计表](01-sources/pilot-b-section26-premise-bridge-audit.csv)：新增 S26-44–S26-46。
 - [竞争解释交叉表](01-sources/pilot-b-recognition-b16-b20-crosswalk.csv)：新增 RC-31。
 - 当前判断：§27 是边界文本，不是一键裁决。分层的连接论值得继续检验，但尚未证明。
+
+
+D21｜[B160—B164 全称范围与连接限定的三模型压力测试](02-research/d21-b160-b164-quantifier-domain-countermodels.md)：新增可否证条件，检验直接个别化、经验领会综合与范畴统一规则的关系；尚未形成最终裁决。
