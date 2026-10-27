@@ -32,10 +32,10 @@
 <text x="436" y="628" font-size="14">自然目的论证能否充分推出</text><text x="436" y="650" font-size="14">道德结论？哪些桥梁仍需辩护？</text>
 </g>
 <g fill="none" stroke="#475569" stroke-width="1.7" marker-end="url(#arr)">
-<path d="M420 150 L375 150"/><path d="M500 205 C480 225 400 235 340 255"/><path d="M368 470 L415 470"/><path d="M590 525 C575 550 430 560 350 575"/>
+<path d="M420 150 L375 150" data-edge-id="KG-P001-E1" data-edge-type="supports"/><path d="M500 205 C480 225 400 235 340 255" data-edge-id="KG-P001-E2" data-edge-type="supports"/><path d="M368 470 L415 470" data-edge-id="KG-P001-E4" data-edge-type="supports"/><path d="M590 525 C575 550 430 560 350 575" data-edge-id="KG-P001-E5" data-edge-type="supports"/>
 </g>
 <g fill="none" stroke="#b45309" stroke-width="1.7" stroke-dasharray="5 4" marker-end="url(#arr-warn)">
-<path d="M420 310 L375 310"/><path d="M420 630 L375 630"/>
+<path d="M420 310 L375 310" data-edge-id="KG-P001-E3" data-edge-type="objects_to"/><path d="M420 630 L375 630" data-edge-id="KG-P001-E6" data-edge-type="objects_to"/>
 </g>
 <text x="28" y="727" font-family="Noto Sans CJK SC, Noto Sans, sans-serif" font-size="11" fill="#475569">实线：支持/推理重构；虚线：疑问或反向压力。善良意志不是唯一且全部的善，而是最高善及其他善的条件。</text>
 </svg>
