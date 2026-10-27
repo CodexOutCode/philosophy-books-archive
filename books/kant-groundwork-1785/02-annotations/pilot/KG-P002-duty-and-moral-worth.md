@@ -7,6 +7,7 @@
 - 学院版定位：[AA 4:397](https://korpora.org/Kant/aa04/397.html)、[398](https://korpora.org/Kant/aa04/398.html)、[399](https://korpora.org/Kant/aa04/399.html)、[400](https://korpora.org/Kant/aa04/400.html)。
 - 连续德文转录：https://projekt-gutenberg.org/authors/immanuel-kant/books/grundlegung-zur-metaphysik-der-sitten/chapter/3/
 - 解释问题发现来源：Stanford Encyclopedia of Philosophy, “Kant’s Moral Philosophy,” 第 2 节相关段落：https://plato.stanford.edu/entries/kant-moral/
+- 专题文献候选：P. Satne, “Reliability of Motivation and the Moral Value of Actions” (2013)，https://philarchive.org/archive/SATROM；S. Kahn, “Rethinking Kant on Duty” (2021)，https://scholarworks.indianapolis.iu.edu/bitstreams/9b44e3ce-4c71-48e6-a1e8-bd5bda2f8b55/download。当前访问环境分别返回 403 和超时；两者均未完成全文阅读，不作为实质论证证据。
 - 版本限制：AA 页面文本已核，Gutenberg 采用现代化拼写；1785 年初版图像尚未实际查看。
 
 ## 项目自译（候选）
@@ -54,7 +55,7 @@ AA 4:400 第三命题：
 - 行动是否出于义务；
 - 康德在此处对道德价值作出的判定。
 
-“是否必须完全没有任何倾向”与“义务是否必须是决定行动的根据”属于后续学术争议；目前只用 SEP 综述发现问题，尚未审读足够的专题文献来裁定。
+“是否必须完全没有任何倾向”与“义务是否必须是决定行动的根据”属于后续学术争议。SEP 综述可帮助发现问题，但专题研究尚未完成全文审读。
 
 ### 5. 自身幸福与实践之爱（AA 4:399）
 
@@ -98,7 +99,7 @@ AA 4:397–400 通过案例区分外在行为的合规与行动的道德根据�
 
 ## 下一步
 
+- 通过可用界面尝试读取 Satne (2013) 与 Kahn (2021) 的完整文本或稳定出版记录；在读到正文之前只保留为候选。
 - 对每个案例补齐精确的句法、邻文与术语回链。
-- 查阅关于动机、倾向与道德价值的专题学术论证，记录实际读过的页码。
 - 检查 JSON/SVG 是否准确表示案例到命题的关系，并保留开放争议。
 - 交独立审查，记录修订前后差异。
