@@ -58,6 +58,17 @@
 - 1792 年 Riga / Hartknoch，第三版，128页；ETH Zürich Rar 6413；标注 Public Domain Mark。
 - 本轮核验层级：馆藏与权利/数字资源信息；没有实际查看扫描图像。用途仅为辅助见证，不得偷换为初版。
 
+### K-PRI-08｜Stephen Orr: Groundlaying 多版本德文数字转录与校勘工具
+
+- 入口：https://groundlaying.appspot.com/；[1785版](https://groundlaying.appspot.com/html/gms1785_table.html)、[1786版](https://groundlaying.appspot.com/html/gms1786_table.html)、[1903学院版](https://groundlaying.appspot.com/html/gms1903_table.html)。
+- 对照：[1785与1786逐行差异](https://groundlaying.appspot.com/html/diff8586.html)；[代表性异文及解释](https://groundlaying.appspot.com/html/diffNotes.html)；[文件地图与TEI下载](https://groundlaying.appspot.com/sitemap.html)。
+- 制作者 Stephen Orr，网站说明其目标是保留原始分页、行号与对应版本互引；页面标示 CC BY-NC-SA 3.0。1786v 是编订后的1786转录，**不属于康德本人出版的另一个1786原版**。
+- 本轮实际核验：已直接读1785、1786、1903网页转录的相关位置与逐行异文表，特别是初版2.16、6.6–8、7.27、11.4、13.16–17、14.18–19、17.25–26，以及学院版4:436相关条目，形成8个机器可读异文卡。
+- 重要差异：第二命题中二版增加对“准则”的明确短语；敬重附近二版把“我的意志的效果”扩为“效果而非意志的活动”；1903版在4:436将1785/1786的 Maxime 校改为 Materie。
+- **证据级别 D1**：同一编校人的分版数字转录已交叉核，但不是独立两人影像校勘；原始扫描尚未并排看过。TEI资源已定位，但本轮网页工具不支持MIME类型，未宣称已解析XML。
+- 许可证：整理网站的加工成果有署名、非商业、相同方式共享条件；只保留极短定位词与自己的研究摘要，不整库复制其文本/TEI。
+- 详见 [EDITION-VARIANT-WATCHLIST.md](EDITION-VARIANT-WATCHLIST.md) 和 [variant-register.json](variant-register.json)。
+
 ## 二手研究与解释史
 
 ### K-SEC-01｜Stanford Encyclopedia of Philosophy：Kant’s Moral Philosophy

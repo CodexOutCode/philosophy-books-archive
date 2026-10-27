@@ -12,7 +12,8 @@
 - [试验批次计划](00-control/PILOT-PLAN.md)
 - [版本与引用政策](01-sources/EDITION-POLICY.md)
 - [来源登记及已核范围](01-sources/SOURCE-REGISTER.md)
-- [1785/1786 异文观察清单](01-sources/EDITION-VARIANT-WATCHLIST.md)
+- [1785/1786/1903 异文观察清单（含重要编辑异文）](01-sources/EDITION-VARIANT-WATCHLIST.md)
+- [机器可读异文登记](01-sources/variant-register.json)
 - [初始术语表](02-annotations/TERMS.md)
 - [全书论证架构](02-annotations/ARGUMENT-ARCHITECTURE.md)
 - [研究单位模板](02-annotations/UNIT-TEMPLATE.md)
@@ -34,7 +35,7 @@
 - [KG-P001：善良意志与理性的目的，AA 4:393–397](02-annotations/pilot/KG-P001-good-will-opening.md)
 - [KG-P002：义务与道德价值，AA 4:397–400](02-annotations/pilot/KG-P002-duty-and-moral-worth.md)
 
-二者已与另一份连续德文转录作初步对照，但尚未完成 1785 初版扫描交叉核对、独立内容审查或图谱独立视觉审查，不能当作冻结译文。
+二者已补充1785/1786分版数字转录的局部异文对照，但尚未完成 1785 初版与1786第二版扫描图像并排核对、独立内容审查或图谱独立视觉审查，不能当作冻结译文。
 
 ## 研究原则
 
