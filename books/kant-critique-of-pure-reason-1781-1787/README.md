@@ -167,10 +167,10 @@ D16｜B152—B164 依赖关系与非循环性审计：
 
 
 D17｜B152—B164 段落分层与前提链审计：
-- [D16 研究备忘录](02-research/d17-b152-b159-164-premise-dependency-audit.md)
-- [§26 前提—桥梁—结论审计表（新增 S26-28–S26-39，现 39 行）](01-sources/pilot-b-section26-premise-bridge-audit.csv)
-- [竞争解释交叉表（新增 RC-29，现 29 行）](01-sources/pilot-b-recognition-b16-b20-crosswalk.csv)
-- 当前判断：M 段排他性桥梁与 L 段依赖链均仍需独立审查；图谱现 49 节点/61 边，BBAW 原版页图核验尚未完成。
+- [D17 研究备忘录](02-research/d17-b152-b159-164-premise-dependency-audit.md)
+- [§26 前提—桥梁—结论审计表（新增 S26-28–S26-46，现 46 行）](01-sources/pilot-b-section26-premise-bridge-audit.csv)
+- [竞争解释交叉表（新增 RC-29–RC-31，现 31 行）](01-sources/pilot-b-recognition-b16-b20-crosswalk.csv)
+- 当前判断：M 段排他性桥梁与 L 段依赖链均仍需独立审查；图谱现 68 节点/84 边，BBAW 原版页图核验尚未完成。
 
 
 D18｜必要符合关系与综合身份：
@@ -183,3 +183,10 @@ D19｜Laiho 的知觉范围挑战：
 - [§26 前提—桥梁—结论审计表](01-sources/pilot-b-section26-premise-bridge-audit.csv)：新增 S26-40–S26-43。
 - [竞争解释交叉表](01-sources/pilot-b-recognition-b16-b20-crosswalk.csv)：新增 RC-30。
 - 研究状态：Laiho 的区分是范围挑战；不把非概念性内容自动等同于非范畴综合，不把该解释视为决定性反例。
+
+
+D20｜B §27 的边界：对象思考、对象认识与知觉：
+- [D20 研究备忘录](02-research/d20-b27-object-thinking-and-perception-scope.md)
+- [§26 审计表](01-sources/pilot-b-section26-premise-bridge-audit.csv)：新增 S26-44–S26-46。
+- [竞争解释交叉表](01-sources/pilot-b-recognition-b16-b20-crosswalk.csv)：新增 RC-31。
+- 当前判断：§27 是边界文本，不是一键裁决。分层的连接论值得继续检验，但尚未证明。
