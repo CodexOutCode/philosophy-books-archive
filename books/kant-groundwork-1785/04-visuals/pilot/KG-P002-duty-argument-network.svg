@@ -5,7 +5,7 @@
 <rect width="800" height="760" fill="#fff"/>
 <g font-family="Noto Sans CJK SC, Noto Sans, sans-serif" fill="#0f172a">
 <text x="28" y="36" font-size="21" font-weight="700">KG-P002｜义务与道德价值</text>
-<text x="28" y="62" font-size="12" fill="#475569">AA 4:397–400 · 工作稿 · 案例支持的是初步区分，不自动解决所有动机争议</text>
+<text x="28" y="62" font-size="12" fill="#475569">AA 4:397–400 · 工作稿 · N5按1785/1786区分，1786原版印13已核</text>
 <rect x="28" y="95" width="340" height="110" rx="10" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.5"/>
 <text x="44" y="120" font-size="13" font-weight="700" fill="#075985">N1｜案例组的初步结论 · 重构</text>
 <text x="44" y="148" font-size="14">仅仅合乎义务不足以证明</text><text x="44" y="170" font-size="14">行动是出于义务并具有道德价值</text>
@@ -20,7 +20,7 @@
 <text x="436" y="308" font-size="14">同情带来的愉悦与在同情消退后</text><text x="436" y="330" font-size="14">仍因义务行善形成对照</text>
 <rect x="28" y="415" width="340" height="110" rx="10" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
 <text x="44" y="440" font-size="13" font-weight="700" fill="#166534">N5｜第二命题 · AA 4:399–400</text>
-<text x="44" y="468" font-size="14">出于义务的行动，其道德价值</text><text x="44" y="490" font-size="14">不在预期目的，而在行动准则</text>
+<text x="44" y="468" font-size="14">两版均否认预期目的构成价值根据</text><text x="44" y="490" font-size="14">1786版在此句明确补入准则短语</text>
 <rect x="420" y="415" width="350" height="110" rx="10" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
 <text x="436" y="440" font-size="13" font-weight="700" fill="#166534">N6｜第三命题 · AA 4:400</text>
 <text x="436" y="468" font-size="14">义务是出于对法则的敬重</text><text x="436" y="490" font-size="14">而行动的必然性（候选译法）</text>
@@ -43,5 +43,5 @@
 <path d="M200 575 C200 550 200 540 200 530"/>
 <path d="M590 575 L590 530"/>
 </g>
-<text x="28" y="727" font-family="Noto Sans CJK SC, Noto Sans, sans-serif" font-size="11" fill="#475569">实线：案例与命题的关系；虚线：尚未解决的解释问题。本文未预设“倾向与义务”争议已解决。</text>
+<text x="28" y="727" font-family="Noto Sans CJK SC, Noto Sans, sans-serif" font-size="11" fill="#475569">实线：案例与命题的关系；虚线：尚未解决的解释问题。N5的1785版本读法仍仅数字转录级。</text>
 </svg>

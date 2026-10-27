@@ -88,15 +88,18 @@
       "id": "KG-P002-N5",
       "type": "text_claim",
       "label": "第二命题",
-      "statement": "出于义务的行动，其道德价值不在预期目的，而在据以决定行动的准则。",
+      "statement": "出于义务的行动，道德价值不在预期目的；1785版以意志原则表述其根据，1786版在此句明确补入据以决定行动的准则。",
       "status": "under_review",
       "source_anchors": [
-        "K-PRI-01:AA4:399-400"
+        "K-PRI-01:AA4:399-400",
+        "K-PRI-08:1785:13.16-17",
+        "K-PRI-08:1786:13.16-18",
+        "K-PRI-10:1786:printed-page-13"
       ],
       "unit_ids": [
         "KG-P002"
       ],
-      "notes": "不能由此直接推出结果在所有实践判断中都毫无相关性。"
+      "notes": "1786版此句显式Maxime短语已由原版印页13核；1785版缺此短语目前仅由数字转录对照核定。不得把1786版词句冒作1785版原句。"
     },
     {
       "id": "KG-P002-N6",
@@ -184,12 +187,12 @@
       "from": "KG-P002-N1",
       "to": "KG-P002-N5",
       "type": "supports",
-      "rationale": "案例组把道德价值问题从外在合规/预期效果推进到行动的准则。",
+      "rationale": "案例组把道德价值问题从外在合规/预期效果推进到意志原则；1786版在第二命题此句显式补入Maxime。",
       "source_anchors": [
         "K-PRI-01:AA4:397-400"
       ],
       "status": "draft",
-      "scope_note": "第一命题为研究者重构；第二命题是康德明示的命题。"
+      "scope_note": "该关系尚属研究者解释；1785该句读法未获原版扫描独立核对。"
     },
     {
       "id": "KG-P002-E5",
@@ -232,6 +235,13 @@
   "notes": [
     "Graph is a draft and is not independently audited.",
     "The reconstructed first proposition is not presented as an explicitly numbered sentence in this range.",
-    "Do not infer that sympathy is immoral or that inclination/duty controversy has been settled."
-  ]
+    "Do not infer that sympathy is immoral or that inclination/duty controversy has been settled.",
+    "Version split: 1786 N5 Maxime phrase is confirmed on original printed page 13; 1785 N5 is supported by transcription only."
+  ],
+  "edition_verification": {
+    "facsimile_1786_p13": "checked",
+    "facsimile_1785_p13": "not_checked",
+    "source": "https://digital.ub.uni-paderborn.de/download/pdf/8078921.pdf",
+    "two_edition_collation_complete": false
+  }
 }
