@@ -199,3 +199,10 @@ D22｜分解性综合、无限空间与 B160–161：
 - [D22 研究备忘录](02-research/d22-decomposing-synthesis-infinite-space.md)
 - [R22-01–R22-05 假说账本 CSV](01-sources/d22-decomposing-synthesis-hypothesis-ledger.csv)
 - 研究边界：Rosefeldt 2022 原论文正式全文尚未核读；竞争解释保留，不能把空间视域解释等同于全部范畴先验演绎证明。
+
+
+结构预检（仅验证数据结构，不证明哲学结论或 CI 状态）：
+- 脚本：[validate_workspace.py](00-control/validate_workspace.py)
+- 在仓库根目录执行：\`python3 books/kant-critique-of-pure-reason-1781-1787/00-control/validate_workspace.py\`
+- 检查指定 CSV 的列数、重复编号与引号解析；论证图节点/边 ID、端点、source_refs、关系类型，以及 TODO 编号重复。
+- D22 提交后已使用独立的仓库数据复检逻辑验证同一批结构约束，结果为零错误；**尚未声称 GitHub Actions 或 Python 脚本在 CI 中实际运行**。影像校勘、翻译和论证内容仍须独立验收。
