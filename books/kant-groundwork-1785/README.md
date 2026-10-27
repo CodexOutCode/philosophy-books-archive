@@ -22,6 +22,8 @@
 - [全书论证架构](02-annotations/ARGUMENT-ARCHITECTURE.md)
 - [研究单位模板](02-annotations/UNIT-TEMPLATE.md)
 - [论证图谱规范](04-visuals/GRAPH-SPEC.md)
+- [论证图JSON/SVG边对应校验器](05-audit/validate_argument_graphs.py)
+- [P001/P002图谱结构漂移修复审计](05-audit/GRAPH-CORRESPONDENCE-AUDIT.md)
 - [P001 图谱 JSON](04-visuals/pilot/KG-P001-argument-network.json)
 - [P001 图谱 SVG](04-visuals/pilot/KG-P001-argument-network.svg)
 - [P002 义务与道德价值研究卡](02-annotations/pilot/KG-P002-duty-and-moral-worth.md)
