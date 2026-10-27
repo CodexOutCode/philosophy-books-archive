@@ -171,3 +171,15 @@ D17｜B152—B164 段落分层与前提链审计：
 - [§26 前提—桥梁—结论审计表（新增 S26-28–S26-39，现 39 行）](01-sources/pilot-b-section26-premise-bridge-audit.csv)
 - [竞争解释交叉表（新增 RC-29，现 29 行）](01-sources/pilot-b-recognition-b16-b20-crosswalk.csv)
 - 当前判断：M 段排他性桥梁与 L 段依赖链均仍需独立审查；图谱现 49 节点/61 边，BBAW 原版页图核验尚未完成。
+
+
+D18｜必要符合关系与综合身份：
+- [D18 研究备忘录](02-research/d18-gemaess-conformity-not-identity-audit.md)
+- 当前修正：*gemäß sein* 明示必要符合，但不等于经验综合与先验综合的严格身份。
+
+D19｜Laiho 的知觉范围挑战：
+- [D19 研究备忘录](02-research/d19-laiho-perception-scope-and-category-conformity.md)
+- [来源登记](01-sources/source-register.csv)：KCPR-053 为 Hemmo Laiho 2012 年图尔库大学博士论文（相关章节已读，整篇未逐页审计）。
+- [§26 前提—桥梁—结论审计表](01-sources/pilot-b-section26-premise-bridge-audit.csv)：新增 S26-40–S26-43。
+- [竞争解释交叉表](01-sources/pilot-b-recognition-b16-b20-crosswalk.csv)：新增 RC-30。
+- 研究状态：Laiho 的区分是范围挑战；不把非概念性内容自动等同于非范畴综合，不把该解释视为决定性反例。
