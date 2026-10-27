@@ -103,3 +103,9 @@ B164/AA III 127 的论证目标不是“空间无限”，而是可能进入经�
 - D24 [三论域审计](d24-bounded-space-vs-infinite-space-domain-transfer.md)，[证据表](../01-sources/d24-bounded-space-domain-transfer-ledger.csv)
 - D22 [分解综合框架](d22-decomposing-synthesis-infinite-space.md)
 - D23 [Wells 的必要性反模型](d23-wells-decomposition-necessity-test.md)
+
+## D26 补注｜最强 Rosefeldt 版本还包括 world-unity 的构成综合
+
+Rosefeldt 不只是提议由分解活动使开放背景 H 显现。据 2026-10-24 更新的 SEP §1.5，他还把**有限区域的统一**以及**无限空间整体的 world-unity** 交给构成性综合解释。本文件 P25-C 可以容纳这种两层综合，但必须将 local-unity 和 world-unity 分开，并对 world-unity 的不确定对象、范畴桥接与全称有效性继续设立检验条件。
+
+不得以 P25-A/B/C 是我们自己的反模型，就断言 Rosefeldt 没有提供构成综合路线；亦不能因为他引入构成综合，就认定已解决 Onof 的「部分作为条件」异议。参见 [D26](d26-rosefeldt-world-unity-two-syntheses.md) 与 [R26](../01-sources/d26-world-unity-and-composing-synthesis-ledger.csv)。
