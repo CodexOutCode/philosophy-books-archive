@@ -32,16 +32,16 @@
 <text x="436" y="628" font-size="14">Maxime 是主观意志原则；</text><text x="436" y="650" font-size="14">Achtung 不能简单等同普通敬佩</text>
 </g>
 <g fill="none" stroke="#475569" stroke-width="1.7" marker-end="url(#arr)">
-<path d="M420 150 L375 150"/>
-<path d="M200 255 L200 210"/>
-<path d="M420 310 C390 260 390 220 368 180"/>
-<path d="M200 365 C200 390 220 400 250 415"/><path d="M368 185 C395 250 395 350 368 450"/>
-<path d="M590 365 C590 390 500 400 350 430"/>
-<path d="M368 470 L415 470"/>
+<path d="M420 150 L375 150" data-edge-id="KG-P002-E1" data-edge-type="exemplifies"/>
+<path d="M200 255 L200 210" data-edge-id="KG-P002-E2" data-edge-type="exemplifies"/>
+<path d="M420 310 C390 260 390 220 368 180" data-edge-id="KG-P002-E3" data-edge-type="exemplifies"/>
+<path d="M368 185 C395 250 395 350 368 450" data-edge-id="KG-P002-E4" data-edge-type="supports"/>
+
+<path d="M368 470 L415 470" data-edge-id="KG-P002-E5" data-edge-type="depends_on"/>
 </g>
 <g fill="none" stroke="#b45309" stroke-width="1.7" stroke-dasharray="5 4" marker-end="url(#arr-warn)">
-<path d="M200 575 C200 550 200 540 200 530"/>
-<path d="M590 575 L590 530"/>
+<path d="M200 575 C200 550 200 540 200 530" data-edge-id="KG-P002-E6" data-edge-type="objects_to"/>
+<path d="M590 575 L590 530" data-edge-id="KG-P002-E7" data-edge-type="clarifies"/>
 </g>
 <text x="28" y="727" font-family="Noto Sans CJK SC, Noto Sans, sans-serif" font-size="11" fill="#475569">实线：案例与命题的关系；虚线：尚未解决的解释问题。N5的1785版本读法仍仅数字转录级。</text>
 </svg>
