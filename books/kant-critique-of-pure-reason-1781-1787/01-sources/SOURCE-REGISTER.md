@@ -281,3 +281,10 @@ Tobias Rosefeldt, “Kant on Decomposing Synthesis and the Intuition of Infinite
 **本轮访问等级：书目、摘要、机构记录已核；SEP《Kant's Transcendental Arguments》的详细二手解读已阅读；出版社页面因访问限制未核验正式全文。** 因此不可把 Rosefeldt 的分解/构成综合两段桥接记为“原论文全文已独立审读”。
 
 与 Onof 2023（KCPR-049）及康德 A505/B533、B160–161、B164 进行有界比较；重点审查“给定经验现象之分解 → 无限空间之直观”的域转换与“空间视域 → 一切可能经验连接的范畴必然性”的普遍化，不将竞争解释标为康德原文。
+
+
+## KCPR-055｜Wells（2024）：分解综合必要性的反对意见
+
+Aaron Wells, *Kant, Infinite Space, and Decomposing Synthesis*, 第 14 届国际康德大会（2024）报告草稿；PhilPapers 书目/摘要：https://philpapers.org/rec/WELKIS 。作者第一人称的研究介绍由 Paderborn University 的 History of Women Philosophers and Scientists 网站刊载：https://historyofwomenphilosophers.org/journals/journal/kant-infinite-space-and-geometry/ 。
+
+**直接访问等级：作者研究说明和会议草稿摘要已读；草稿 PDF 在当前网页接口返回 403，未独立完整审读；不要称为经同行评审的正式论文。** Wells 分别质疑：缺少可见边界是否能正面证明空间无限；无限的确定性是否需要概念；组合性几何构造（任意大圆、延长线段）是否足以说明潜在无限性，从而使分解性综合不再不可替代。这与 Onof 对经验物体分解机制向纯空间推广的“论域转换”异议不同。D23 负责记录并测试两者的不同失败模式。
