@@ -552,6 +552,76 @@
         "KCPR-050"
       ],
       "revision_trigger": "独立审查 D14 与 S26-24–S26-27 后，明确哪条路线最贴合原文，或保留多路线未决状态。"
+    },
+    {
+      "id": "S-D13-02",
+      "kind": "SOURCE",
+      "label": "Christian Onof (2023): The Unicity, Infinity and Unity of Space",
+      "version": "B",
+      "anchors": [
+        "B37–40/A25",
+        "B160–161n.",
+        "B203/A162",
+        "B176–177/A137–138"
+      ],
+      "status": "checked",
+      "evidence_type": "S",
+      "rationale": "Open-access account distinguishes nonconceptual spatial content from the representation of space as formal intuition; argues that this representation's unity requires figurative synthesis while addressing unicity, infinity and geometry.",
+      "source_refs": [
+        "KCPR-049"
+      ],
+      "revision_trigger": "Compare the spatial unity argument with Pendlebury's broader account of BD2 and test whether it supports universal category application."
+    },
+    {
+      "id": "I-D13-03",
+      "kind": "INTERPRETATION",
+      "label": "Onof's content/representation route: spatial content remains nonconceptual while representing space as an object requires figurative synthesis and unified formal intuition",
+      "version": "B+secondary",
+      "anchors": [
+        "B160–161n.",
+        "B152",
+        "B176–177/A137–138",
+        "Onof 2023 §§3–4"
+      ],
+      "status": "reconstruction",
+      "evidence_type": "I",
+      "rationale": "The form of space gives possibilities of spatial relations; figurative synthesis actualizes relations in a determinate representation of space as an object. Distinguishing content from representation avoids treating the same unity as both wholly pre-synthetic and synthetic in the same respect.",
+      "source_refs": [
+        "KCPR-049"
+      ],
+      "revision_trigger": "Test whether the account explains why synthesis is required without assuming the full category conclusion, and whether it supports universal category application beyond spatial representation."
+    },
+    {
+      "id": "S-D13-03",
+      "kind": "SOURCE",
+      "label": "Onof & Schulting (2015): Space as Form of Intuition and as Formal Intuition — abstract/metadata only",
+      "version": "B",
+      "anchors": [
+        "B160–161n."
+      ],
+      "status": "partial",
+      "evidence_type": "S",
+      "rationale": "Metadata and abstract checked; authoritative full text not read in this round. Abstract presents a nonconceptual-unicity account distinguishing space's nonconceptual unity from the conceptual unity of formal intuition.",
+      "source_refs": [
+        "KCPR-050"
+      ],
+      "revision_trigger": "Do not rely on abstract as a full argument audit; seek an authorized full text if this distinction becomes decisive."
+    },
+    {
+      "id": "I-D13-04",
+      "kind": "INTERPRETATION",
+      "label": "Onof–Schulting (2015) abstract: nonconceptual unicity of space is distinct from the categorial unity of formal intuition",
+      "version": "B+secondary",
+      "anchors": [
+        "B160–161n."
+      ],
+      "status": "reconstruction",
+      "evidence_type": "I",
+      "rationale": "The abstract argues that space's nonconceptual unity defines spatial properties independently of understanding's categorical determination, while the conceptual unity of formal intuition applies categories to the manifold. This is an abstract-level summary only.",
+      "source_refs": [
+        "KCPR-050"
+      ],
+      "revision_trigger": "Verify against full article before treating the distinction or its objections as fully audited."
     }
   ],
   "edges": [
@@ -1034,6 +1104,76 @@
         "把普遍范围理解为特殊规律的先天推导"
       ],
       "revision_trigger": "与后续《原理分析论》研究交叉检查。"
+    },
+    {
+      "id": "I-D13-E07",
+      "from": "S-D13-02",
+      "to": "I-D13-03",
+      "relation": "INTERPRETS",
+      "status": "reconstruction",
+      "version_scope": "B+secondary",
+      "anchor": "Onof 2023 §§3–4; B160–161n.",
+      "warrant": "Onof explains the unity of formal intuition through figurative synthesis while distinguishing the content of space from the representation of space as object.",
+      "alternatives": [
+        "The unity of space is a brute given independent of any synthesis"
+      ],
+      "revision_trigger": "Check whether the content/representation distinction is textually supported and whether the synthesis is non-circular."
+    },
+    {
+      "id": "I-D13-E08",
+      "from": "I-D13-03",
+      "to": "I-D13-01",
+      "relation": "QUALIFIES",
+      "status": "contested",
+      "version_scope": "B+secondary",
+      "anchor": "B160–164; Onof 2023; Pendlebury 2025/2026",
+      "warrant": "Onof treats the note as important to the spatial unity/geometry problem; Pendlebury asks whether it is supplementary to BD2's broader category–intuition proof.",
+      "alternatives": [
+        "Both accounts assign exactly the same proof role to the note"
+      ],
+      "revision_trigger": "Compare the authors' explanatory targets before classifying their emphasis as contradiction."
+    },
+    {
+      "id": "I-D13-E09",
+      "from": "I-D13-03",
+      "to": "I-D12-03",
+      "relation": "QUALIFIES",
+      "status": "reconstruction",
+      "version_scope": "B+secondary",
+      "anchor": "B160–161n.; Onof 2023 §§3–4",
+      "warrant": "Separating spatial content from the act of representing space as a unified object may clarify how nonconceptual content can coexist with synthetic unity of representation.",
+      "alternatives": [
+        "Any synthesis of representation automatically proves universal category application"
+      ],
+      "revision_trigger": "Keep the local spatial explanation distinct from the universal deduction of all categories."
+    },
+    {
+      "id": "I-D13-E10",
+      "from": "S-D13-03",
+      "to": "I-D13-04",
+      "relation": "INTERPRETS",
+      "status": "reconstruction",
+      "version_scope": "B+secondary",
+      "anchor": "Onof & Schulting 2015 abstract; B160–161n.",
+      "warrant": "The abstract distinguishes nonconceptual unity of space from the categorial unity of formal intuition.",
+      "alternatives": [
+        "Treat the abstract as establishing the complete article's argument"
+      ],
+      "revision_trigger": "Seek authorized full text before full scholarly reliance."
+    },
+    {
+      "id": "I-D13-E11",
+      "from": "I-D13-04",
+      "to": "I-D13-03",
+      "relation": "VARIANT_OF",
+      "status": "reconstruction",
+      "version_scope": "B+secondary",
+      "anchor": "Onof & Schulting 2015 abstract; Onof 2023",
+      "warrant": "The 2023 account develops a content/representation distinction related to the earlier nonconceptual-unicity proposal, while refining how figurative synthesis generates formal intuition.",
+      "alternatives": [
+        "The two accounts are identical in every argumentative commitment"
+      ],
+      "revision_trigger": "Compare the full 2015 article before making strong claims about continuity or revision."
     }
   ]
 }
