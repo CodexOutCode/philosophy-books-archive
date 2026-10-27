@@ -212,3 +212,8 @@ D23｜分解性综合是否不可替代（Wells 2024 挑战）：
 - [D23 研究备忘录](02-research/d23-wells-decomposition-necessity-test.md)
 - [D23 假说账本 R23-01–R23-06](01-sources/d23-infinity-decomposition-necessity-ledger.csv)
 - 本轮区分 Onof 的论域转换异议与 Wells 的必要性异议，另区分无限被给予、开放视域、潜在无限与范畴连接四个目标；所有竞争模型暂不验收。
+
+D24｜有界空间区域与无限空间整体：
+- [原典三论域与推论审计](02-research/d24-bounded-space-vs-infinite-space-domain-transfer.md)
+- [R24-01–R24-05 可否证假说账本](01-sources/d24-bounded-space-domain-transfer-ledger.csv)
+- A524/B552 支持**有界空间区域**可无限分割，不自动证明无界无限空间作为整体被给予，更不直接完成 B164 范畴普遍性演绎。Rosefeldt 全文、B 原版图像和独立审查仍未完成。
