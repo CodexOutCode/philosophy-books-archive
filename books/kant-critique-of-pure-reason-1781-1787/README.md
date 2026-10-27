@@ -155,3 +155,12 @@ D15｜McLear、Onof 与 Pendlebury 三路线比较：
 - [三路线比较 CSV](01-sources/pilot-b-section26-three-route-comparison.csv)
 - [竞争解释交叉表（新增 RC-28）](01-sources/pilot-b-recognition-b16-b20-crosswalk.csv)
 - 当前判断：三条路线分别解释统一层次、形式直观生成与整体证明结构；可以尝试互补，但普遍范畴有效性的必要性仍开放。
+
+
+D16｜B152—B164 依赖关系与非循环性审计：
+- [D16 研究备忘录](02-research/d16-b152-b164-dependency-semantics-audit.md)
+- [D16 依赖语义结构化审计表](01-sources/pilot-b-dependency-semantics-audit.csv)
+- [§26 前提—桥梁—结论审计表（30 行）](01-sources/pilot-b-section26-premise-bridge-audit.csv)
+- [竞争解释交叉表（新增 RC-29）](01-sources/pilot-b-recognition-b16-b20-crosswalk.csv)
+- [来源登记](01-sources/source-register.csv)：KCPR-051 为 BBAW 1787 扫描入口，KCPR-052 为 AA III 逐行转录。
+- 当前判断：康德明示必要符合主张；统一规则依赖是有文本根据的候选解释，但其充分性与非循环性仍开放。
