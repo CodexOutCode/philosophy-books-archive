@@ -213,18 +213,6 @@
       ],
       "status": "draft",
       "scope_note": "问题尚未解决。"
-    },
-    {
-      "id": "KG-P001-E7",
-      "from": "KG-P001-N7",
-      "to": "KG-P001-N1",
-      "type": "qualifies",
-      "rationale": "后续结论说明善良意志是最高善和其他善的条件，但不是唯一且全部的善。",
-      "source_anchors": [
-        "K-PRI-01:AA4:396-397"
-      ],
-      "status": "draft",
-      "scope_note": "此限定不能反向抹掉开篇“唯一无条件善”的主张；需区分两个问题。"
     }
   ],
   "notes": [

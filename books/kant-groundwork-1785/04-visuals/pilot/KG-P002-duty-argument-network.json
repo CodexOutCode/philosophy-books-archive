@@ -206,9 +206,9 @@
     {
       "id": "KG-P002-E6",
       "from": "KG-P002-N7",
-      "to": "KG-P002-N1",
+      "to": "KG-P002-N5",
       "type": "objects_to",
-      "rationale": "检验案例组对倾向与道德价值的结论是否被过度概括。",
+      "rationale": "检验案例组对倾向与道德价值的结论是否被过度概括，并对第二命题的适用范围提出压力。",
       "source_anchors": [
         "K-PRI-01:AA4:397-399",
         "K-SEC-01:section-2"
