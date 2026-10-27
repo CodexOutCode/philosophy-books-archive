@@ -431,3 +431,12 @@ K32 继续研究域转换；K33 专门研究必要性。必须继续 K29 的原�
 D24 的 A524/B552 显示有界空间区域可无限分割，因此“分解综合不可能用于任何空间”过强。但 Onof（2023）另有一个独立异议：A513/B541 的分解回溯将部分作为给定整体的内部条件，而空间整体作为单一先天直观又具有整体先于确定部分的表象优先关系。两种“先后/条件”可能分属不同层级，因此不能只凭“术语不同”宣称矛盾成立，也不能只凭 A524 认为 Onof 已被驳倒。
 
 P25-A 有界可分、P25-B 构图视域、P25-C 分解+构成+范畴连接都是**可否证候选**；H（开放背景）≠ G（无限整体给定）≠ C（范畴普遍有效）。K35 新增为 IN_PROGRESS；K29 仍 OPEN；Rosefeldt 正式全文和 Wells 会议稿全文尚未独立核读。工作台结构校验不代表独立学术审查或 CI。
+
+## D26｜Rosefeldt 双综合与 world-unity（2026-10-28）
+
+- 本轮已读 Derk Pereboom 的 SEP《Kant’s Transcendental Arguments》**2026-10-24 实质修订版** §1.5；来源 KCPR-057。此系**权威二手综合解读**，不是 Rosefeldt 2022 正式全文。
+- 重要校正：Rosefeldt 的增强方案不只有分解综合。分解使有限区域/无限视域区分；**构成性综合**同时需要解释被区别的局部区域之统一与整个无定无限空间的 **world-unity**。随后才需论证构成综合的范畴结构与 B164 经验对象的普遍有效性。
+- 新文件：[D26 研究](../02-research/d26-rosefeldt-world-unity-two-syntheses.md)、[R26-01–07 反证表](../01-sources/d26-world-unity-and-composing-synthesis-ledger.csv)；更新 D22 与 D25 的局部描述及来源等级，图谱增加 D26 4 节点/6 边。
+- **重点未解 X1–X4：** 视域→整体；局部→世界；构成综合→范畴；范畴→所有可能知觉之连接。Sutherland 2021 第 5 章仅经 SEP 提及，本项目未读；Wells PDF 仍无法直接下载。
+- 出版商 galley <https://journals.publishing.umich.edu/phimp/article/2122/galley/623/view/> 可被搜索收录，但浏览器实际返回访问保护页，不能宣称 Rosefeldt 原论文 FULL_TEXT_READ。
+- K36 为 IN_PROGRESS，PR #40 继续 Draft；当前原版页图、独立哲学审查及图谱视觉验收仍未完成。所有计数是特定提交快照，下一轮按准确 head 重新核验。
