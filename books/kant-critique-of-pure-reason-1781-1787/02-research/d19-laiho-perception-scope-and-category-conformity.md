@@ -105,3 +105,8 @@ D18 纠正了“必要符合 = 综合身份”的偷换。D19 则指出另一个
 - Hemmo Laiho, *Perception in Kant’s Model of Experience*, Reports from the Department of Philosophy 26, University of Turku, 2012，相关章节印刷页 132–139、172–173、240–241。 [大学资料库全文](https://www.utupub.fi/bitstream/handle/10024/84883/diss2012Laiho.pdf?isAllowed=y&sequence=1)。论文版权属作者；本项目只记录论证与页码，不复制整篇内容。
 - [D18｜“gemäß sein”不是“同一”](d18-gemaess-conformity-not-identity-audit.md)。
 - [D16 依赖语义审计表](../01-sources/pilot-b-dependency-semantics-audit.csv)。
+
+
+## D20 follow-up｜§27 的边界作用
+
+D20 已将 §27 作为范围边界进行下一轮压力测试：它区分思考对象与认识被思考对象的条件，但不单独证明每一种知觉都概念性，也不证明 Laiho 的直接个别化必然落在 §26 的全称范围之外。见 [D20 备忘录](d20-b27-object-thinking-and-perception-scope.md)。当前分层的连接论仍是工作假设。
