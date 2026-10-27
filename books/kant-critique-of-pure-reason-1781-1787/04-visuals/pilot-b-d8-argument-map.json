@@ -1,7 +1,7 @@
 {
   "schema_version": "0.1",
   "status": "PARTIAL_ARGUMENT_MAP_TEXT_CHECKED_NOT_INDEPENDENTLY_AUDITED_OR_RENDERED",
-  "note": "D8 的有界论证图。A 版 A116-A130 页图已目视检查；B 版 AA III 115-129 为学术转录核读，BBAW B 版原版页图未目视核验。边标记为原文关系或解释性重构；不代表独立审查或视觉验收完成。",
+  "note": "D8 的有界论证图。A 版 A116-A130 页图已目视检查；B 版 AA III 115-129 为学术转录核读，BBAW B 版原版页图未目视核验。边标记为原文关系或解释性重构；不代表独立审查或视觉验收完成。 D14 supplements the D13 Pendlebury route with the AA III 126 same-spontaneity footnote, McLear's two-unity reading, Onof's content/genesis distinction, and the universal-scope test. The graph remains unrendered and independently unaudited.",
   "nodes": [
     {
       "id": "A-D8-01",
@@ -417,6 +417,141 @@
         "KCPR-041"
       ],
       "revision_trigger": "Analyze whether §24 and §26 give a non-circular functional account, and distinguish necessary conditions from a merely plausible cognitive-system analogy."
+    },
+    {
+      "id": "P-D14-01",
+      "kind": "PREMISE",
+      "label": "AA III 126 脚注：领会综合与统觉综合是同一种自发性在不同功能关系下的表现",
+      "version": "B",
+      "anchors": [
+        "B161–162 footnote",
+        "AA III 126 footnote"
+      ],
+      "status": "verified-text",
+      "evidence_type": "T",
+      "rationale": "原文明确说，想象力与知性名义下的联结活动涉及同一种自发性；这支持活动连续性，但不自动证明规则、功能与范畴运用完全同一。",
+      "source_refs": [
+        "KCPR-041"
+      ],
+      "revision_trigger": "对照 B 版原页图核验措辞，并与 §§20–21 的范畴推论依赖逐句比较。"
+    },
+    {
+      "id": "I-D14-01",
+      "kind": "INTERPRETATION",
+      "label": "McLear：感性/审美统一与论述性统一可以分层，范畴综合针对对象作为对象的认识",
+      "version": "B+secondary",
+      "anchors": [
+        "B160–161",
+        "AA III 125–127",
+        "McLear 2015 §§2–3"
+      ],
+      "status": "reconstruction",
+      "evidence_type": "I",
+      "rationale": "该解释避免把直观的任何统一都预先等同于范畴统一；但 McLear 本人承认范畴对经验的必然适用性仍需进一步论证。全文文本来自授权未核实的第三方镜像。",
+      "source_refs": [
+        "KCPR-045",
+        "KCPR-047"
+      ],
+      "revision_trigger": "取得合法作者稿/机构版本后核对完整脚注；检查该读法与康德关于所有可能知觉的普遍范围主张是否一致。"
+    },
+    {
+      "id": "I-D14-02",
+      "kind": "INTERPRETATION",
+      "label": "Onof：区分空间内容的非概念性特征与形式直观作为对象性表象的生成条件",
+      "version": "B+secondary",
+      "anchors": [
+        "B160–161 footnote",
+        "AA III 125",
+        "Onof 2023"
+      ],
+      "status": "reconstruction",
+      "evidence_type": "I",
+      "rationale": "Onof 的广义概念论路线以形象综合说明空间作为对象/视域的表象生成，同时保留内容的非概念性特征；这是一种解释方案，不是共识。",
+      "source_refs": [
+        "KCPR-049",
+        "KCPR-050"
+      ],
+      "revision_trigger": "将内容、生成条件、范畴统一三层分别映射到原文，检验其是否支持 §26 的普遍范围。"
+    },
+    {
+      "id": "O-D14-01",
+      "kind": "OBJECTION",
+      "label": "同一种自发性不自动推出领会综合在所有方面都受同一范畴规则规定",
+      "version": "B",
+      "anchors": [
+        "AA III 126 footnote",
+        "B160–163"
+      ],
+      "status": "contested",
+      "evidence_type": "C",
+      "rationale": "AA III 126 提供活动连续性，但还需证明从同一种自发性到范畴规定的必然性；否则桥接可能停留在功能相似或共同来源。",
+      "source_refs": [
+        "KCPR-041",
+        "KCPR-045",
+        "KCPR-046"
+      ],
+      "revision_trigger": "检验 §20 的判断功能/范畴论证是否与 §24、§26 的形象综合形成非循环的必要依赖。"
+    },
+    {
+      "id": "O-D14-02",
+      "kind": "OBJECTION",
+      "label": "科学中的客观有效性尚不自动推出所有可能经验对象的普遍范畴有效性",
+      "version": "B+secondary",
+      "anchors": [
+        "B161–164",
+        "B175–177",
+        "AA III 125–127",
+        "Kim 2023 §8"
+      ],
+      "status": "contested",
+      "evidence_type": "C",
+      "rationale": "Kim 的科学路线连接数学范畴、动力学范畴与经验科学，但仍需明示从特权科学案例到所有可能经验对象的普遍化前提。",
+      "source_refs": [
+        "KCPR-041",
+        "KCPR-046",
+        "KCPR-048"
+      ],
+      "revision_trigger": "对照 §26 的全称量词与 §27 的形式法则/特殊经验法则区分，检验科学路线是否覆盖全部经验对象。"
+    },
+    {
+      "id": "I-D14-03",
+      "kind": "INTERPRETATION",
+      "label": "普遍范畴有效性应理解为经验对象连接与自然一般法则性的形式条件，不是推导每条特殊经验法则",
+      "version": "B",
+      "anchors": [
+        "AA III 126–127",
+        "B162–164"
+      ],
+      "status": "reconstruction",
+      "evidence_type": "I",
+      "rationale": "康德在 §26 区分自然的一般法则性与须经经验认识的特殊法则；这一限定既保留普遍范围，也防止把范畴误解为特殊自然科学规律的演绎机器。",
+      "source_refs": [
+        "KCPR-041",
+        "KCPR-046"
+      ],
+      "revision_trigger": "核对 B 版原页并与《原理分析论》的图型论、原理论交叉验证。"
+    },
+    {
+      "id": "Q-D14-01",
+      "kind": "OPEN_QUESTION",
+      "label": "能否同时保留直观统一的独立性、范畴对对象认识的必要性与 §26 的全称范围，而不预设结论？",
+      "version": "B",
+      "anchors": [
+        "B160–164",
+        "AA III 125–127"
+      ],
+      "status": "contested",
+      "evidence_type": "H",
+      "rationale": "McLear 与 Onof 提供不同的两层统一路线；Kim 提供科学解释路线；这些路线分别澄清目标、生成条件或科学有效性，但普遍必然性的桥接仍需审计。",
+      "source_refs": [
+        "KCPR-045",
+        "KCPR-046",
+        "KCPR-047",
+        "KCPR-048",
+        "KCPR-049",
+        "KCPR-050"
+      ],
+      "revision_trigger": "独立审查 D14 与 S26-24–S26-27 后，明确哪条路线最贴合原文，或保留多路线未决状态。"
     }
   ],
   "edges": [
@@ -773,6 +908,132 @@
         "Either route has already conclusively resolved the Deduction"
       ],
       "revision_trigger": "Maintain two independent open questions until a text-based bridge is defended."
+    },
+    {
+      "id": "B-D14-E01",
+      "from": "B-D8-04",
+      "to": "P-D14-01",
+      "relation": "SUPPORTS",
+      "status": "reconstruction",
+      "version_scope": "B",
+      "anchor": "§26 footnote; AA III 126",
+      "warrant": "康德在脚注明确将想象力与知性名义下的联结归于同一种自发性；这为 §26 的桥接提供文本根据，但不单独证明范畴必然性。",
+      "alternatives": [
+        "将想象力与知性视为完全不同且无共同活动的能力"
+      ],
+      "revision_trigger": "核验 B 原页并检验其与 §§20–21 的依赖关系。"
+    },
+    {
+      "id": "I-D14-E01",
+      "from": "P-D14-01",
+      "to": "O-D14-01",
+      "relation": "QUALIFIES",
+      "status": "reconstruction",
+      "version_scope": "B",
+      "anchor": "AA III 126 footnote",
+      "warrant": "同一种自发性支持活动连续性，但不自动推出同一规则、同一范畴运用或普遍有效性。",
+      "alternatives": [
+        "把同一自发性直接视为全部范畴适用的充分证明"
+      ],
+      "revision_trigger": "补齐从活动同一到规则必要性的推论。"
+    },
+    {
+      "id": "I-D14-E02",
+      "from": "I-D14-01",
+      "to": "Q-D14-01",
+      "relation": "INTERPRETS",
+      "status": "reconstruction",
+      "version_scope": "B+secondary",
+      "anchor": "McLear 2015 §§2–3; B160–164",
+      "warrant": "两种统一的区分让直观的独立贡献与对象认识中的范畴综合能够分层分析。",
+      "alternatives": [
+        "所有直观统一都已是范畴统一"
+      ],
+      "revision_trigger": "核实全文合法来源，并检查该读法对普遍范围的承诺。"
+    },
+    {
+      "id": "I-D14-E03",
+      "from": "I-D14-02",
+      "to": "Q-D14-01",
+      "relation": "INTERPRETS",
+      "status": "reconstruction",
+      "version_scope": "B+secondary",
+      "anchor": "Onof 2023; B160–161 footnote",
+      "warrant": "区分内容的非概念性与形式直观的生成条件，可提供另一种解释 B160–161 注释的路线。",
+      "alternatives": [
+        "把空间内容与其对象性表象的生成条件完全合并"
+      ],
+      "revision_trigger": "检验是否避免把范畴依赖预先定义进直观。"
+    },
+    {
+      "id": "I-D14-E04",
+      "from": "O-D14-02",
+      "to": "Q-D14-01",
+      "relation": "SUPPORTS",
+      "status": "contested",
+      "version_scope": "B+secondary",
+      "anchor": "B161–164; Kim 2023 §8; AA III 127",
+      "warrant": "科学解释与全称范围之间仍有需明示的桥接前提，因此普遍化问题保持开放。",
+      "alternatives": [
+        "成熟科学的成功足以直接证明所有可能经验对象受范畴支配"
+      ],
+      "revision_trigger": "写出并审查普遍量化步骤。"
+    },
+    {
+      "id": "I-D14-E05",
+      "from": "I-D14-03",
+      "to": "O-D14-02",
+      "relation": "QUALIFIES",
+      "status": "reconstruction",
+      "version_scope": "B",
+      "anchor": "AA III 126–127",
+      "warrant": "康德对特殊经验法则的限制说明普遍范畴有效性针对的是经验连接与一般法则性的形式条件，而非每条经验规律。",
+      "alternatives": [
+        "范畴直接推导所有特殊自然法则"
+      ],
+      "revision_trigger": "与图型论及原理分析论核对。"
+    },
+    {
+      "id": "I-D14-E06",
+      "from": "I-D14-01",
+      "to": "O-D14-01",
+      "relation": "REPLIES_TO",
+      "status": "reconstruction",
+      "version_scope": "B+secondary",
+      "anchor": "McLear 2015; B160–164",
+      "warrant": "把直观统一与对象作为对象的论述性统一分开，可避免预先将所有直观统一定义为范畴统一；但它仍未完成范畴必然性证明。",
+      "alternatives": [
+        "两种统一完全不可调和"
+      ],
+      "revision_trigger": "检查其与 §26 技术术语“知觉”的一致性。"
+    },
+    {
+      "id": "I-D14-E07",
+      "from": "I-D14-02",
+      "to": "O-D14-01",
+      "relation": "REPLIES_TO",
+      "status": "reconstruction",
+      "version_scope": "B+secondary",
+      "anchor": "Onof 2023; AA III 125",
+      "warrant": "区分空间内容与形式直观生成条件可解释为什么统一既归属于空间/时间，又预设非感性的综合；但不直接证明全部范畴的普遍适用。",
+      "alternatives": [
+        "认为注释必然自相矛盾"
+      ],
+      "revision_trigger": "逐句核对内容、生成条件与范畴统一的不同层次。"
+    },
+    {
+      "id": "I-D14-E08",
+      "from": "I-D14-03",
+      "to": "Q-D14-01",
+      "relation": "QUALIFIES",
+      "status": "reconstruction",
+      "version_scope": "B",
+      "anchor": "AA III 126–127",
+      "warrant": "普遍有效性与特殊经验规律的区分有助于精确限定结论范围，但不独立证明范畴必要性。",
+      "alternatives": [
+        "把普遍范围理解为特殊规律的先天推导"
+      ],
+      "revision_trigger": "与后续《原理分析论》研究交叉检查。"
     }
   ]
 }
