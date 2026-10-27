@@ -71,3 +71,14 @@
 - B §26 / B159–163 / AA III 125–128：经验领会综合、知觉与范畴条件。
 
 目标不是以关键词建立一对一对应，而是为每个段落记录前提、结论、论证功能、依赖关系、译词风险和竞争解释。当前转录层初步结论是“先验解释职责的结构性重分配”；是否完整保留 A 版纯粹先验再生综合的时间连续性功能仍待论证。详细记录见 [研究备忘录](../02-research/pilot-b-reproduction-synthesis-vs-b24.md) 与 [CSV 交叉表](../01-sources/pilot-b-reproduction-b24-crosswalk.csv)。
+
+
+### D14 子任务｜同一自发性与普遍范围
+
+在 D13 Pendlebury 的 M/L 分段审计之外，增加一条互补路线：
+- AA III 126 脚注：领会综合与统觉综合被说成同一种自发性；
+- McLear：感性/审美统一与论述性统一的区别；
+- Onof/Schulting 与 Onof 2023：空间内容的非概念性与形式直观的生成条件；
+- Kim：数学、一般自然科学与范畴有效性之间的科学解释。
+
+目标是区分“活动连续性”“范畴必然性”“对所有可能经验对象的普遍适用”三个推论目标。详见 [D14 研究备忘录](../02-research/d14-b160-161-bridge-universal-scope-audit.md) 和 [S26-24–S26-27 审计表](../01-sources/pilot-b-section26-premise-bridge-audit.csv)。本子任务不替代 D13 的 Pendlebury M/L 路线，也不把任何一条二手解释当成共识。
