@@ -128,3 +128,9 @@ D11｜证明结构审计：
 - [§26 前提—桥梁—结论审计表（现含 15 行，覆盖 §§21–27 的边界上下文）](01-sources/pilot-b-section26-premise-bridge-audit.csv)
 - [D8/D11 局部论证图（14 节点/12 条边，未渲染）](04-visuals/pilot-b-d8-argument-map.json)
 - 新增 Kim（2023）开放获取全文，区分起源任务、分析任务、辩证任务；另记录 SEP Fall 2025 对形式直观与概念论争议的限制。证明结构争论与统一争论不得混为一谈。
+
+D12｜Kim 证明结构审计：
+- [逐段原文审计备忘录](02-research/d12-kim-structure-primary-text-audit.md)
+- [§26 前提—桥梁—结论审计表（现 19 行）](01-sources/pilot-b-section26-premise-bridge-audit.csv)
+- [跨版本／竞争解释交叉表（现新增 RC-16–RC-19）](01-sources/pilot-b-recognition-b16-b20-crosswalk.csv)
+- 结论限定：Kim 的三任务分类有文本依据但不是互斥分区；他对章节顺序的解释是推测；形式直观桥接与从例子到普遍结论的推广仍待验收。
