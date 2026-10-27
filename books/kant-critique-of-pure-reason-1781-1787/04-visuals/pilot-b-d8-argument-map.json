@@ -1414,6 +1414,83 @@
         "KCPR-056"
       ],
       "revision_trigger": "逐项否证 H/G/P/C 解释目标，检验 T2/T3/T4/T5，确认 Rosefeldt/Wells 原文证据等级。"
+    },
+    {
+      "id": "S-D26-01",
+      "kind": "SOURCE",
+      "label": "Pereboom SEP 2026-10-24 §1.5: Rosefeldt 局部统一与 world-unity 均需构成综合",
+      "version": "B+secondary",
+      "anchors": [
+        "SEP Kant's Transcendental Arguments §1.5, revised 2026-10-24",
+        "Rosefeldt 2022 secondary reconstruction"
+      ],
+      "status": "secondary_read",
+      "evidence_type": "S",
+      "rationale": "正式 SEP HTML 已直读，明确 local parts 与 world-unity 两层构成综合；Rosefeldt 原出版社 PDF 无法直读，证据等级不能升为原论文全文核读。",
+      "source_refs": [
+        "KCPR-057",
+        "KCPR-054"
+      ],
+      "revision_trigger": "直接合法获取 Rosefeldt 2022 正式全文后比对。"
+    },
+    {
+      "id": "I-D26-01",
+      "kind": "INTERPRETATION",
+      "label": "分解综合→无限背景 H；构成性综合→局部统一 U-local 与世界统一 U-world；不能将二者混为一个步骤",
+      "version": "B+secondary",
+      "anchors": [
+        "A505/B533",
+        "A524/B552",
+        "B160–161n.",
+        "SEP 2026 §1.5"
+      ],
+      "status": "reconstruction",
+      "evidence_type": "I",
+      "rationale": "对 Rosefeldt 的增强版二手重构避免其只有分解综合的稻草人，同时保留每步独立证明义务。",
+      "source_refs": [
+        "KCPR-057",
+        "KCPR-054"
+      ],
+      "revision_trigger": "比对原论文后核对 world-unity 与 composing synthesis 的关系。"
+    },
+    {
+      "id": "Q-D26-01",
+      "kind": "OPEN_QUESTION",
+      "label": "如何对无限不定的空间整体执行构成综合而不预设一个已经完成的无限对象？",
+      "version": "B+secondary",
+      "anchors": [
+        "SEP 2026 §1.5",
+        "Rosefeldt 2022:16n.5 (indirect)",
+        "Sutherland 2021 ch.5 (not read)"
+      ],
+      "status": "open",
+      "evidence_type": "I",
+      "rationale": "SEP 引出世界统一和未定对象的构成综合；本项目未核读 Sutherland 2021，故不能将其充作解决方案。",
+      "source_refs": [
+        "KCPR-057"
+      ],
+      "revision_trigger": "合法核读 Rosefeldt 原论文及 Sutherland 相关论证；检验对象未定与综合有限性的兼容性。"
+    },
+    {
+      "id": "Q-D26-02",
+      "kind": "OPEN_QUESTION",
+      "label": "world-unity 的构成综合为什么必须有范畴结构，且为何足以推出 B164 一切可能知觉就连接而言的范畴有效性？",
+      "version": "B+secondary",
+      "anchors": [
+        "B §§17–20",
+        "B §24",
+        "B §26",
+        "B164/AA III 127"
+      ],
+      "status": "open",
+      "evidence_type": "I",
+      "rationale": "不得将构成性综合定义为范畴综合然后把范畴必然性作为推论结论；范畴与知觉全称域还要单独核验。",
+      "source_refs": [
+        "KCPR-052",
+        "KCPR-057",
+        "KCPR-053"
+      ],
+      "revision_trigger": "严格列出非循环桥接与反例，结合 D21 全称域对读。"
     }
   ],
   "edges": [
@@ -2767,6 +2844,90 @@
         "四种无限含义等同"
       ],
       "revision_trigger": "逐项检查独立原典依据。"
+    },
+    {
+      "id": "I-D26-E01",
+      "from": "S-D26-01",
+      "to": "I-D26-01",
+      "relation": "INTERPRETS",
+      "status": "secondary_reconstruction",
+      "version_scope": "B+secondary",
+      "anchor": "SEP revised 2026 §1.5",
+      "warrant": "SEP 明确区分分解显现背景与构成综合承担 local 和 world unity。",
+      "alternatives": [
+        "Rosefeldt 只有分解性综合"
+      ],
+      "revision_trigger": "核原论文完整证据。"
+    },
+    {
+      "id": "I-D26-E02",
+      "from": "I-D26-01",
+      "to": "I-D22-01",
+      "relation": "QUALIFIES",
+      "status": "reconstruction",
+      "version_scope": "B+secondary",
+      "anchor": "SEP 2026 §1.5",
+      "warrant": "D22 的 Rosefeldt 节点必须加入构成综合的两项统一任务。",
+      "alternatives": [
+        "单一分解操作解释一切"
+      ],
+      "revision_trigger": "与原著严格比对。"
+    },
+    {
+      "id": "I-D26-E03",
+      "from": "I-D26-01",
+      "to": "Q-D26-01",
+      "relation": "REQUIRES",
+      "status": "open",
+      "version_scope": "B+secondary",
+      "anchor": "Rosefeldt 2022:16n.5 (SEP reference)",
+      "warrant": "world-unity 的对象无界且不确定，需解释有限主体对其实施必要统一何以可能。",
+      "alternatives": [
+        "将继续分割可能性直接当成完成整体综合"
+      ],
+      "revision_trigger": "核读 Sutherland 2021 被引用论证。"
+    },
+    {
+      "id": "I-D26-E04",
+      "from": "I-D26-01",
+      "to": "Q-D26-02",
+      "relation": "REQUIRES",
+      "status": "open",
+      "version_scope": "B",
+      "anchor": "B160–164",
+      "warrant": "world-unity 与构成综合存在不能直接推出范畴结构及所有经验对象的普遍适用。",
+      "alternatives": [
+        "将任意构成性综合直接等同范畴综合"
+      ],
+      "revision_trigger": "从 §§17–20、24、26 中独立推导前提。"
+    },
+    {
+      "id": "I-D26-E05",
+      "from": "O-D25-01",
+      "to": "Q-D26-01",
+      "relation": "QUALIFIES",
+      "status": "contested",
+      "version_scope": "A+B+secondary",
+      "anchor": "A513/B541; Onof 2023",
+      "warrant": "有界分解的部分条件次序仍可能与无限空间整体的表象优先关系紧张。",
+      "alternatives": [
+        "两种优先属于不同层级而兼容"
+      ],
+      "revision_trigger": "严格测试优先性层级。"
+    },
+    {
+      "id": "I-D26-E06",
+      "from": "Q-D26-02",
+      "to": "Q-D20-01",
+      "relation": "REQUIRES",
+      "status": "open",
+      "version_scope": "B",
+      "anchor": "B164; B §27",
+      "warrant": "空间整体之范畴统一与知觉连接的全称域需要独立检验。",
+      "alternatives": [
+        "由局部构图可直接推出所有感性内容已范畴化"
+      ],
+      "revision_trigger": "对照 D21 与 §27 范围限定。"
     }
   ]
 }
