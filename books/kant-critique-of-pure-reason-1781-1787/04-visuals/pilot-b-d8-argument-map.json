@@ -1180,6 +1180,86 @@
         "KCPR-053"
       ],
       "revision_trigger": "Compare the three primary-text anchors and ask an independent reviewer to assess whether the proposed distinction is locally textually warranted."
+    },
+    {
+      "id": "P-D20-01",
+      "kind": "PREMISE",
+      "label": "B §27 distinguishes thinking an object through categories from cognizing a thought object through corresponding intuitions",
+      "version": "B",
+      "anchors": [
+        "B164–165",
+        "AA III 127–128"
+      ],
+      "status": "transcription-checked-facsimile-pending",
+      "evidence_type": "T",
+      "rationale": "The opening result of §27 concerns the conditions of object-thinking and object-cognition; it is not by itself a claim that every perceptual content is conceptual.",
+      "source_refs": [
+        "KCPR-041",
+        "KCPR-052"
+      ],
+      "revision_trigger": "Verify B164–165 against the original page images."
+    },
+    {
+      "id": "I-D20-01",
+      "kind": "INTERPRETATION",
+      "label": "§27 is a boundary text for Laiho's scope challenge: it separates object-thinking and object-cognition without automatically deciding whether direct particularization is nonconceptual",
+      "version": "B+secondary",
+      "anchors": [
+        "B160–165",
+        "AA III 124–128",
+        "Laiho 2012"
+      ],
+      "status": "reconstruction",
+      "evidence_type": "I",
+      "rationale": "This reading avoids both expanding §27 into a claim that all perceptual contents are concepts and using it to erase §26's universal claim about connected perceptions.",
+      "source_refs": [
+        "KCPR-041",
+        "KCPR-052",
+        "KCPR-053"
+      ],
+      "revision_trigger": "Check the transition from §26 to §27 and compare the relevant terms in the B original."
+    },
+    {
+      "id": "O-D20-01",
+      "kind": "OBJECTION",
+      "label": "Laiho's immediate particularization must be shown not to amount to object-cognition or to the technical perception defined through apprehension at B160",
+      "version": "B+secondary",
+      "anchors": [
+        "B160",
+        "B164–165",
+        "Laiho 2012 pp. 138–139,172–173"
+      ],
+      "status": "contested",
+      "evidence_type": "C",
+      "rationale": "The distinction may be valid, but §27 alone does not establish that primitive particularization lies outside §26's universal quantifier.",
+      "source_refs": [
+        "KCPR-041",
+        "KCPR-052",
+        "KCPR-053"
+      ],
+      "revision_trigger": "Specify whether direct particularization is a perceptual presentation, connected apprehension, or cognition of an object."
+    },
+    {
+      "id": "Q-D20-01",
+      "kind": "OPEN_QUESTION",
+      "label": "Can direct particularization be nonconceptual while §26's necessary category-conformity and universal claim about connected perception remain intact?",
+      "version": "B+secondary",
+      "anchors": [
+        "B160",
+        "B162 footnote",
+        "B164–165",
+        "AA III 124,126–128"
+      ],
+      "status": "open",
+      "evidence_type": "H",
+      "rationale": "The best current reconciliation is layered, but it must explain the scope of Wahrnehmung and distinguish particularization from connected apprehension and object-cognition.",
+      "source_refs": [
+        "KCPR-041",
+        "KCPR-047",
+        "KCPR-052",
+        "KCPR-053"
+      ],
+      "revision_trigger": "Compare Laiho, McLear and Pendlebury against the same B160/B162/B164/B165 textual sequence."
     }
   ],
   "edges": [
@@ -2295,6 +2375,76 @@
         "Treat all perceptual acts as identical to intellectual synthesis"
       ],
       "revision_trigger": "Test the rule-conformity interpretation for non-circularity."
+    },
+    {
+      "id": "I-D20-E01",
+      "from": "P-D20-01",
+      "to": "I-D20-01",
+      "relation": "SUPPORTS",
+      "status": "reconstruction",
+      "version_scope": "B",
+      "anchor": "B164–165; AA III 127–128",
+      "warrant": "The text directly distinguishes the category condition for thinking an object from the intuition condition for cognizing a thought object.",
+      "alternatives": [
+        "Read §27 as a blanket claim that every perceptual content is conceptual"
+      ],
+      "revision_trigger": "Check the surrounding proof and B-page layout."
+    },
+    {
+      "id": "I-D20-E02",
+      "from": "I-D20-01",
+      "to": "O-D20-01",
+      "relation": "QUALIFIES",
+      "status": "contested",
+      "version_scope": "B+secondary",
+      "anchor": "B160–165; Laiho 2012",
+      "warrant": "§27 provides a conceptual boundary but does not itself prove that Laiho's direct particularization falls outside §26's technical sense.",
+      "alternatives": [
+        "Treat §27 as decisive for either conceptualism or nonconceptualism"
+      ],
+      "revision_trigger": "Define the relevant sense of perception and object-cognition."
+    },
+    {
+      "id": "I-D20-E03",
+      "from": "O-D20-01",
+      "to": "Q-D20-01",
+      "relation": "SUPPORTS",
+      "status": "reconstruction",
+      "version_scope": "B+secondary",
+      "anchor": "B160, B164–165",
+      "warrant": "The open question turns on whether direct particularization is outside or inside the scope of perception as defined at B160 and quantified at B164.",
+      "alternatives": [
+        "Assume all senses of perception are interchangeable"
+      ],
+      "revision_trigger": "Compare B160's definition with B164's conclusion."
+    },
+    {
+      "id": "I-D20-E04",
+      "from": "P-D19-03",
+      "to": "Q-D20-01",
+      "relation": "SUPPORTS",
+      "status": "reconstruction",
+      "version_scope": "B",
+      "anchor": "B164; AA III 127",
+      "warrant": "B164 preserves a universal quantifier but limits the respect in which appearances stand under categories to their connection.",
+      "alternatives": [
+        "Ignore the universal quantifier or ignore the qualifier"
+      ],
+      "revision_trigger": "Inspect the original page image."
+    },
+    {
+      "id": "I-D20-E05",
+      "from": "I-D20-01",
+      "to": "Q-D19-01",
+      "relation": "QUALIFIES",
+      "status": "reconstruction",
+      "version_scope": "B+secondary",
+      "anchor": "B164–165; AA III 127–128",
+      "warrant": "§27 adds a distinction between object-thinking and object-cognition, but leaves open whether primitive particularization lies within §26's universal scope.",
+      "alternatives": [
+        "Treat §27 as closing the D19 question"
+      ],
+      "revision_trigger": "Independent review of the layered model."
     }
   ]
 }
