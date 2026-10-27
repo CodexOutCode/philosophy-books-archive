@@ -25,6 +25,7 @@ CHECKED_CSVS = (
     "pilot-b-section26-three-route-comparison.csv",
     "d22-decomposing-synthesis-hypothesis-ledger.csv",
     "d23-infinity-decomposition-necessity-ledger.csv",
+    "d24-bounded-space-domain-transfer-ledger.csv",
 )
 GRAPH = ROOT / "04-visuals" / "pilot-b-d8-argument-map.json"
 TODO = ROOT / "00-control" / "TODO.md"
