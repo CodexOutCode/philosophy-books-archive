@@ -1,0 +1,171 @@
+{
+  "schema_version": "0.2",
+  "project": "kant-groundwork-1785",
+  "last_checked": "2026-10-28",
+  "verification_level": "D1_parallel_digital_transcriptions_only",
+  "original_facsimiles_inspected": false,
+  "sources": {
+    "ORR_1785": "https://groundlaying.appspot.com/html/gms1785_table.html",
+    "ORR_1786": "https://groundlaying.appspot.com/html/gms1786_table.html",
+    "ORR_1903": "https://groundlaying.appspot.com/html/gms1903_table.html",
+    "ORR_DIFF": "https://groundlaying.appspot.com/html/diff8586.html",
+    "ORR_NOTES": "https://groundlaying.appspot.com/html/diffNotes.html",
+    "BSB_1785": "https://www.digitale-sammlungen.de/en/details/bsb10926990",
+    "PADERBORN_1786": "https://digital.ub.uni-paderborn.de/eab/content/titleinfo/8074371"
+  },
+  "records": [
+    {
+      "id": "V-001",
+      "location": "AA 4:393-394",
+      "line_1785": "2.16",
+      "line_1786": "2.16",
+      "reading_1785": "Schätzung",
+      "reading_1786": "Hochschätzung",
+      "impact": "value-appraisal-intensity",
+      "priority": "P2",
+      "verification": {
+        "digital_transcription": "checked",
+        "original_facsimile": "not_checked",
+        "independent_editor": "not_checked"
+      },
+      "readings_are_from": [
+        "Stephen Orr 1785 and 1786/1903 parallel transcription"
+      ],
+      "notes": "哲学影响只作研究命题；不得视为已证明的作者修订意图。"
+    },
+    {
+      "id": "V-002",
+      "location": "AA 4:398",
+      "line_1785": "11.4",
+      "line_1786": "11.4",
+      "reading_1785": "wäre",
+      "reading_1786": "ist",
+      "impact": "narrative-modality",
+      "priority": "P2",
+      "verification": {
+        "digital_transcription": "checked",
+        "original_facsimile": "not_checked",
+        "independent_editor": "not_checked"
+      },
+      "readings_are_from": [
+        "Stephen Orr 1785 and 1786/1903 parallel transcription"
+      ],
+      "notes": "哲学影响只作研究命题；不得视为已证明的作者修订意图。"
+    },
+    {
+      "id": "V-003",
+      "location": "AA 4:399-400",
+      "line_1785": "13.16-17",
+      "line_1786": "13.16-18",
+      "reading_1785": "und er hängt also nicht",
+      "reading_1786": "sondern in der Maxime, nach der sie beschlossen wird, hängt also nicht",
+      "impact": "moral-worth-maxim-explicitness",
+      "priority": "P0",
+      "verification": {
+        "digital_transcription": "checked",
+        "original_facsimile": "not_checked",
+        "independent_editor": "not_checked"
+      },
+      "readings_are_from": [
+        "Stephen Orr 1785 and 1786/1903 parallel transcription"
+      ],
+      "notes": "哲学影响只作研究命题；不得视为已证明的作者修订意图。"
+    },
+    {
+      "id": "V-004",
+      "location": "AA 4:400",
+      "line_1785": "14.18-19",
+      "line_1786": "14.18-19",
+      "reading_1785": "eine Wirkung meines Willens",
+      "reading_1786": "eine Wirkung und nicht Thätigkeit eines Willens",
+      "impact": "effect-versus-activity-of-will",
+      "priority": "P0",
+      "verification": {
+        "digital_transcription": "checked",
+        "original_facsimile": "not_checked",
+        "independent_editor": "not_checked"
+      },
+      "readings_are_from": [
+        "Stephen Orr 1785 and 1786/1903 parallel transcription"
+      ],
+      "notes": "哲学影响只作研究命题；不得视为已证明的作者修订意图。"
+    },
+    {
+      "id": "V-005",
+      "location": "AA 4:401",
+      "line_1785": "17.25-26",
+      "line_1786": "17.25-26",
+      "reading_1785": "ohne Übungs-Klammer",
+      "reading_1786": "ihr durch Uebung hierin ähnlich zu werden",
+      "impact": "respect-and-practical-emulation",
+      "priority": "P1",
+      "verification": {
+        "digital_transcription": "checked",
+        "original_facsimile": "not_checked",
+        "independent_editor": "not_checked"
+      },
+      "readings_are_from": [
+        "Stephen Orr 1785 and 1786/1903 parallel transcription"
+      ],
+      "notes": "哲学影响只作研究命题；不得视为已证明的作者修订意图。"
+    },
+    {
+      "id": "V-006",
+      "location": "AA 4:395-396",
+      "line_1785": "7.27",
+      "line_1786": "7.27",
+      "reading_1785": "Erfüllung des Zwecks",
+      "reading_1786": "Erfüllung eines Zwecks",
+      "impact": "teleology-reference",
+      "priority": "P1",
+      "verification": {
+        "digital_transcription": "checked",
+        "original_facsimile": "not_checked",
+        "independent_editor": "not_checked"
+      },
+      "readings_are_from": [
+        "Stephen Orr 1785 and 1786/1903 parallel transcription"
+      ],
+      "notes": "哲学影响只作研究命题；不得视为已证明的作者修订意图。"
+    },
+    {
+      "id": "V-007",
+      "location": "AA 4:395",
+      "line_1785": "6.6-8",
+      "line_1786": "6.6-8",
+      "reading_1785": "scheint; an Mühseligkeit ... als Glückseligkeit",
+      "reading_1786": "scheinen; Mühseligkeit ... als an Glückseligkeit",
+      "impact": "grammar-comparative",
+      "priority": "P2",
+      "verification": {
+        "digital_transcription": "checked",
+        "original_facsimile": "not_checked",
+        "independent_editor": "not_checked"
+      },
+      "readings_are_from": [
+        "Stephen Orr 1785 and 1786/1903 parallel transcription"
+      ],
+      "notes": "哲学影响只作研究命题；不得视为已证明的作者修订意图。"
+    },
+    {
+      "id": "V-008",
+      "location": "AA 4:436",
+      "line_1785": "80.7",
+      "line_1786": "80.7",
+      "reading_1785": "eine Maxime",
+      "reading_1786": "eine Maxime",
+      "reading_1903": "eine Materie",
+      "impact": "form-matter-categorical-imperative",
+      "priority": "P1-next-stage",
+      "verification": {
+        "digital_transcription": "checked",
+        "original_facsimile": "not_checked",
+        "independent_editor": "not_checked"
+      },
+      "readings_are_from": [
+        "Stephen Orr 1785 and 1786/1903 parallel transcription"
+      ],
+      "notes": "哲学影响只作研究命题；不得视为已证明的作者修订意图。"
+    }
+  ]
+}
