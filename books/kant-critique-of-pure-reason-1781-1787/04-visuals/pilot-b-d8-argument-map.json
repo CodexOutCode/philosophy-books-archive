@@ -1,7 +1,7 @@
 {
   "schema_version": "0.1",
   "status": "PARTIAL_ARGUMENT_MAP_TEXT_CHECKED_NOT_INDEPENDENTLY_AUDITED_OR_RENDERED",
-  "note": "D8 的有界论证图。A 版 A116-A130 页图已目视检查；B 版 AA III 115-129 为学术转录核读，BBAW B 版原版页图未目视核验。边标记为原文关系或解释性重构；不代表独立审查或视觉验收完成。 D14 supplements the D13 Pendlebury route with the AA III 126 same-spontaneity footnote, McLear's two-unity reading, Onof's content/genesis distinction, and the universal-scope test. The graph remains unrendered and independently unaudited. D16 adds a primary-text dependency-semantics audit: the B162 footnote explicitly claims to prove necessary conformity; AA III 127 specifies understanding-dependence for unity and sensibility-dependence for manifold. The graph distinguishes this candidate rule-governance reading from generic property transfer and circularity risks. Source evidence is transcription-level; BBAW facsimile review remains pending. D16 refines the broad M/L labels into J/A/M/E/L, audits the exclusive formal-intuition bridge separately from the imagination-understanding dependency, and records the universal-scope and circularity risks. The graph remains unrendered and independently unaudited.",
+  "note": "D8 的有界论证图。A 版 A116-A130 页图已目视检查；B 版 AA III 115-129 为学术转录核读，BBAW B 版原版页图未目视核验。边标记为原文关系或解释性重构；不代表独立审查或视觉验收完成。 D14 supplements the D13 Pendlebury route with the AA III 126 same-spontaneity footnote, McLear's two-unity reading, Onof's content/genesis distinction, and the universal-scope test. The graph remains unrendered and independently unaudited. D16 adds a primary-text dependency-semantics audit: the B162 footnote explicitly claims to prove necessary conformity; AA III 127 specifies understanding-dependence for unity and sensibility-dependence for manifold. The graph distinguishes this candidate rule-governance reading from generic property transfer and circularity risks. Source evidence is transcription-level; BBAW facsimile review remains pending. D17 refines the broad M/L labels into J/A/M/E/L, audits the exclusive formal-intuition bridge separately from the imagination-understanding dependency, and records the universal-scope and circularity risks. The graph remains unrendered and independently unaudited. D17's J/A/M/E/L segmentation is now represented by text-anchor nodes. D19 adds Laiho's scope challenge: immediate particularization vs successive apprehensive synthesis; the universal category claim remains explicit but is qualified by 'insofar as connected'. The graph is still not rendered or independently audited.",
   "nodes": [
     {
       "id": "A-D8-01",
@@ -830,7 +830,7 @@
     {
       "id": "O-D16-05",
       "kind": "OBJECTION",
-      "label": "从经验领会综合普遍实例化先验形象综合到所有可能知觉的量化桥梁仍需说明",
+      "label": "从领会综合必然符合先验综合，到全称结论的规则/范围桥梁仍需说明；不要偷换为严格的综合身份。",
       "version": "B",
       "anchors": [
         "B160",
@@ -839,7 +839,7 @@
       ],
       "status": "contested",
       "evidence_type": "C",
-      "rationale": "普遍结论依赖每个可能知觉都必然符合相应的先天综合形式，而非只在熟悉的人类例子中如此。",
+      "rationale": "必要符合是文本明示；剩余问题在于符合关系的规则语义与普遍范围，而非简单假定每个经验综合是同一个先验综合事件。",
       "source_refs": [
         "KCPR-041",
         "KCPR-048"
@@ -898,6 +898,288 @@
         "KCPR-048"
       ],
       "revision_trigger": "对照 M 段的“只能是”与“因此”推论、脚注的“以此证明”措辞及 L 段的“谜底”措辞。"
+    },
+    {
+      "id": "I-D17-01",
+      "kind": "INTERPRETATION",
+      "label": "J/A/M/E/L 是对 §26 的工作性分段，用于分离任务陈述、领会综合、形式直观推论、例子/脚注与末段依赖链；不是康德正式分段",
+      "version": "B+secondary",
+      "anchors": [
+        "B159–164",
+        "AA III 124–127",
+        "D17"
+      ],
+      "status": "reconstruction",
+      "evidence_type": "I",
+      "rationale": "段落分层用于定位不同推论负担，避免将 Pendlebury 的窄义 M/L 标签与项目宽口径中段标签混淆。",
+      "source_refs": [
+        "KCPR-041",
+        "KCPR-048",
+        "KCPR-052"
+      ],
+      "revision_trigger": "B 原版页图核验后检查段落边界、脚注和句法连接。"
+    },
+    {
+      "id": "T-D17-J",
+      "kind": "TEXT_ANCHOR",
+      "label": "J：B159–160，§26 任务陈述——解释范畴对感官对象连接法则的先天有效性",
+      "version": "B",
+      "anchors": [
+        "B159–160",
+        "AA III 124"
+      ],
+      "status": "transcription-checked-facsimile-pending",
+      "evidence_type": "T",
+      "rationale": "界定待解释的有效性问题，不等于已证明范畴普遍有效。",
+      "source_refs": [
+        "KCPR-041",
+        "KCPR-052"
+      ],
+      "revision_trigger": "目视核验 B 原版页图。"
+    },
+    {
+      "id": "T-D17-A",
+      "kind": "TEXT_ANCHOR",
+      "label": "A：B160–161，领会综合定义与空间/时间先天形式",
+      "version": "B",
+      "anchors": [
+        "B160–161",
+        "AA III 124–125"
+      ],
+      "status": "transcription-checked-facsimile-pending",
+      "evidence_type": "T",
+      "rationale": "确定经验领会综合及技术性知觉的局部定义。",
+      "source_refs": [
+        "KCPR-041",
+        "KCPR-052"
+      ],
+      "revision_trigger": "核验 B160 的定义与其后“形式直观”段落。"
+    },
+    {
+      "id": "T-D17-M",
+      "kind": "TEXT_ANCHOR",
+      "label": "M：B161–162，形式直观统一被识别为范畴统一的排他性推论",
+      "version": "B",
+      "anchors": [
+        "B161–162",
+        "AA III 125–126"
+      ],
+      "status": "transcription-checked-facsimile-pending",
+      "evidence_type": "T",
+      "rationale": "这一段的核心负担是说明为何形式直观的统一“只能是”范畴规定的统一。",
+      "source_refs": [
+        "KCPR-041",
+        "KCPR-048",
+        "KCPR-052"
+      ],
+      "revision_trigger": "核验“mit (nicht in)”与排他性推论。"
+    },
+    {
+      "id": "T-D17-E",
+      "kind": "TEXT_ANCHOR",
+      "label": "E：B162–163，房屋/数量与水冻结/因果例子，以及同一种自发性脚注",
+      "version": "B",
+      "anchors": [
+        "B162–163",
+        "AA III 126"
+      ],
+      "status": "transcription-checked-facsimile-pending",
+      "evidence_type": "T",
+      "rationale": "例子展示数量与因果，脚注明示经验领会综合的必要符合关系。",
+      "source_refs": [
+        "KCPR-041",
+        "KCPR-052"
+      ],
+      "revision_trigger": "核验脚注原版标记与例子的段落位置。"
+    },
+    {
+      "id": "T-D17-L",
+      "kind": "TEXT_ANCHOR",
+      "label": "L：B163–164，想象力在统一方面依赖知性、在杂多方面依赖感性，并给出普遍结论",
+      "version": "B",
+      "anchors": [
+        "B163–164",
+        "AA III 127"
+      ],
+      "status": "transcription-checked-facsimile-pending",
+      "evidence_type": "T",
+      "rationale": "此段明示普遍范围，但依赖关系如何说明规则必然性仍待审查。",
+      "source_refs": [
+        "KCPR-041",
+        "KCPR-048",
+        "KCPR-052"
+      ],
+      "revision_trigger": "核验末段句法与“就其连接而言”的范围限定。"
+    },
+    {
+      "id": "S-D19-01",
+      "kind": "SOURCE",
+      "label": "Hemmo Laiho (2012), Perception in Kant’s Model of Experience — relevant sections read, full thesis not page-by-page audited",
+      "version": "secondary",
+      "anchors": [
+        "University of Turku repository PDF",
+        "printed pp. 138–139, 172–173, 240–241"
+      ],
+      "status": "relevant-sections-read",
+      "evidence_type": "I",
+      "rationale": "Provides a scope challenge distinguishing immediate particularization from successive apprehensive grasping; this is a nonconceptualist interpretation, not consensus.",
+      "source_refs": [
+        "KCPR-053"
+      ],
+      "revision_trigger": "Read the surrounding chapter argument and bibliography before relying on the interpretation beyond the cited sections."
+    },
+    {
+      "id": "P-D19-01",
+      "kind": "DEFINITION",
+      "label": "B160 defines apprehension synthesis as composing the manifold in empirical intuition so that perception, as empirical consciousness of it as appearance, becomes possible",
+      "version": "B",
+      "anchors": [
+        "B160",
+        "AA III 124"
+      ],
+      "status": "transcription-checked-facsimile-pending",
+      "evidence_type": "T",
+      "rationale": "The local definition connects technical perception in §26 with apprehension synthesis.",
+      "source_refs": [
+        "KCPR-041",
+        "KCPR-052"
+      ],
+      "revision_trigger": "Check whether B164 retains this technical sense of Wahrnehmung."
+    },
+    {
+      "id": "P-D19-02",
+      "kind": "PREMISE",
+      "label": "B162 footnote explicitly requires necessary conformity (gemäß sein) between empirical apprehension synthesis and intellectual apperception synthesis",
+      "version": "B",
+      "anchors": [
+        "B162 footnote",
+        "AA III 126"
+      ],
+      "status": "transcription-checked-facsimile-pending",
+      "evidence_type": "T",
+      "rationale": "The necessity claim is explicit; the kind and scope of conformity remain interpretive questions.",
+      "source_refs": [
+        "KCPR-041",
+        "KCPR-052"
+      ],
+      "revision_trigger": "Inspect the original footnote and distinguish conformity from identity."
+    },
+    {
+      "id": "P-D19-03",
+      "kind": "CONCLUSION",
+      "label": "B164 says all possible perceptions and appearances of nature stand under categories insofar as they are connected",
+      "version": "B",
+      "anchors": [
+        "B164",
+        "AA III 127"
+      ],
+      "status": "transcription-checked-facsimile-pending",
+      "evidence_type": "T",
+      "rationale": "The universal quantifier is explicit, and the connection qualifier constrains the respect in which the conclusion holds.",
+      "source_refs": [
+        "KCPR-041",
+        "KCPR-052"
+      ],
+      "revision_trigger": "Inspect original page and test the scope of 'all possible perceptions' against B160's definition."
+    },
+    {
+      "id": "I-D19-01",
+      "kind": "INTERPRETATION",
+      "label": "Laiho distinguishes immediate particularization of a singular object from successive apprehensive grasping and composition",
+      "version": "secondary",
+      "anchors": [
+        "Laiho 2012, printed pp. 138–139, 172–173, 240–241"
+      ],
+      "status": "competing-interpretation",
+      "evidence_type": "I",
+      "rationale": "The distinction can explain how nonconceptual object-presentation might coexist with category-governed synthesis, but it is a broader interpretation of Kant's model.",
+      "source_refs": [
+        "KCPR-053"
+      ],
+      "revision_trigger": "Check whether Laiho's distinction is textually warranted inside §26 rather than imported from the wider corpus."
+    },
+    {
+      "id": "O-D19-01",
+      "kind": "OBJECTION",
+      "label": "The universal quantifier in B164 may not cover every broad sense of perception, if §26 uses Wahrnehmung technically for empirical consciousness through apprehension synthesis",
+      "version": "B+secondary",
+      "anchors": [
+        "B160",
+        "B164",
+        "AA III 124,127"
+      ],
+      "status": "contested",
+      "evidence_type": "C",
+      "rationale": "Laiho's scope objection challenges the move from necessary conformity of apprehension synthesis to categorial governance of every kind of perceptual particularization.",
+      "source_refs": [
+        "KCPR-041",
+        "KCPR-052",
+        "KCPR-053"
+      ],
+      "revision_trigger": "Determine whether B160's local definition governs the quantifier at B164 and whether immediate particularization falls outside it."
+    },
+    {
+      "id": "I-D19-02",
+      "kind": "INTERPRETATION",
+      "label": "Possible reconciliation: category conformity governs the unity/connection of technical perception, without making every perceptual content or immediate particularization explicitly conceptual",
+      "version": "B+secondary",
+      "anchors": [
+        "B160",
+        "B162 footnote",
+        "B164",
+        "Laiho 2012"
+      ],
+      "status": "reconstruction",
+      "evidence_type": "I",
+      "rationale": "This preserves Kant's universal claim about connected appearances while distinguishing it from the claim that all perceptual content is conceptually constituted.",
+      "source_refs": [
+        "KCPR-041",
+        "KCPR-048",
+        "KCPR-052",
+        "KCPR-053"
+      ],
+      "revision_trigger": "Test against the technical definition of perception, the universal quantifier, and the difference between nonconceptual content and noncategorial synthesis."
+    },
+    {
+      "id": "O-D19-02",
+      "kind": "OBJECTION",
+      "label": "Nonconceptual content or direct particularization does not by itself establish noncategorial synthesis",
+      "version": "B+secondary",
+      "anchors": [
+        "B160–164",
+        "Laiho 2012"
+      ],
+      "status": "contested",
+      "evidence_type": "C",
+      "rationale": "A representation may lack an empirical concept while its synthesis or connectedness remains subject to categorial rules; the levels must not be conflated.",
+      "source_refs": [
+        "KCPR-041",
+        "KCPR-052",
+        "KCPR-053"
+      ],
+      "revision_trigger": "Specify whether the target claim concerns content, reference to a particular, perceptual composition, object-as-object recognition, or experience."
+    },
+    {
+      "id": "Q-D19-01",
+      "kind": "OPEN_QUESTION",
+      "label": "Does §26's technical definition restrict 'all possible perceptions' to apprehensive synthesis, and is Laiho's preconceptual particularization compatible with the universal connection claim?",
+      "version": "B+secondary",
+      "anchors": [
+        "B160",
+        "B162 footnote",
+        "B164",
+        "AA III 124,126–127"
+      ],
+      "status": "open",
+      "evidence_type": "H",
+      "rationale": "This scope question can refine the universal deduction without either weakening Kant's explicit quantifier or assuming every perceptual content is conceptual.",
+      "source_refs": [
+        "KCPR-041",
+        "KCPR-048",
+        "KCPR-052",
+        "KCPR-053"
+      ],
+      "revision_trigger": "Compare the three primary-text anchors and ask an independent reviewer to assess whether the proposed distinction is locally textually warranted."
     }
   ],
   "edges": [
@@ -1761,6 +2043,258 @@
         "M 与 L 只能有一个具论证作用"
       ],
       "revision_trigger": "完成 B 原版页图核验与独立内容审查。"
+    },
+    {
+      "id": "I-D17-E01",
+      "from": "I-D17-01",
+      "to": "T-D17-J",
+      "relation": "ANCHORED_IN",
+      "status": "reconstruction",
+      "version_scope": "B",
+      "anchor": "B159–160",
+      "warrant": "J marks the task statement that sets the scope of §26.",
+      "alternatives": [
+        "Treat J as merely contextual"
+      ],
+      "revision_trigger": "Verify the B-page boundary."
+    },
+    {
+      "id": "I-D17-E02",
+      "from": "I-D17-01",
+      "to": "T-D17-A",
+      "relation": "ANCHORED_IN",
+      "status": "reconstruction",
+      "version_scope": "B",
+      "anchor": "B160–161",
+      "warrant": "A marks the definition of apprehension synthesis and the sensible forms.",
+      "alternatives": [
+        "Merge A into the formal-intuition paragraph"
+      ],
+      "revision_trigger": "Verify the exact transition."
+    },
+    {
+      "id": "I-D17-E03",
+      "from": "I-D17-01",
+      "to": "T-D17-M",
+      "relation": "ANCHORED_IN",
+      "status": "reconstruction",
+      "version_scope": "B",
+      "anchor": "B161–162",
+      "warrant": "M isolates the formal-intuition unity inference and its exclusivity claim.",
+      "alternatives": [
+        "Treat the entire middle as one undifferentiated M section"
+      ],
+      "revision_trigger": "Verify paragraph and footnote placement."
+    },
+    {
+      "id": "I-D17-E04",
+      "from": "I-D17-01",
+      "to": "T-D17-E",
+      "relation": "ANCHORED_IN",
+      "status": "reconstruction",
+      "version_scope": "B",
+      "anchor": "B162–163",
+      "warrant": "E isolates the examples and necessary-conformity footnote from the formal-intuition inference.",
+      "alternatives": [
+        "Treat examples as the complete proof"
+      ],
+      "revision_trigger": "Check the original page layout."
+    },
+    {
+      "id": "I-D17-E05",
+      "from": "I-D17-01",
+      "to": "T-D17-L",
+      "relation": "ANCHORED_IN",
+      "status": "reconstruction",
+      "version_scope": "B",
+      "anchor": "B163–164",
+      "warrant": "L isolates the asymmetric dependency claim and universal conclusion.",
+      "alternatives": [
+        "Treat L as a mere summary without inferential force"
+      ],
+      "revision_trigger": "Verify syntax and transition to §27."
+    },
+    {
+      "id": "I-D17-E06",
+      "from": "I-D17-01",
+      "to": "Q-D16-02",
+      "relation": "QUALIFIES",
+      "status": "reconstruction",
+      "version_scope": "B+secondary",
+      "anchor": "B159–164; Pendlebury §§3–4",
+      "warrant": "J/A/M/E/L segmentation makes the competing M/L roles more precise without deciding whether M is the main proof.",
+      "alternatives": [
+        "Assume M and L are mutually exclusive explanations"
+      ],
+      "revision_trigger": "Reassess after facsimile review."
+    },
+    {
+      "id": "I-D19-E01",
+      "from": "S-D19-01",
+      "to": "I-D19-01",
+      "relation": "SUPPORTS",
+      "status": "reconstruction",
+      "version_scope": "secondary",
+      "anchor": "Laiho 2012, printed pp. 138–139, 172–173, 240–241",
+      "warrant": "The cited sections explicitly distinguish immediate particularization from successive apprehensive grasping.",
+      "alternatives": [
+        "Treat the distinction as already established by Kant's §26"
+      ],
+      "revision_trigger": "Read surrounding chapter and check cited Kant passages."
+    },
+    {
+      "id": "I-D19-E02",
+      "from": "P-D19-01",
+      "to": "O-D19-01",
+      "relation": "QUALIFIES",
+      "status": "contested",
+      "version_scope": "B",
+      "anchor": "B160; AA III 124",
+      "warrant": "The local definition may narrow the technical sense of perception relevant to the later universal claim.",
+      "alternatives": [
+        "Assume B160 defines every use of Wahrnehmung in Kant"
+      ],
+      "revision_trigger": "Check the continuity of technical usage through B164."
+    },
+    {
+      "id": "I-D19-E03",
+      "from": "P-D19-02",
+      "to": "Q-D19-01",
+      "relation": "SUPPORTS",
+      "status": "reconstruction",
+      "version_scope": "B",
+      "anchor": "B162 footnote; AA III 126",
+      "warrant": "Necessary conformity is explicit, but its scope and rule semantics need separate interpretation.",
+      "alternatives": [
+        "Equate conformity with identity or explicit judgment"
+      ],
+      "revision_trigger": "Cross-check B162 against B160 and B164."
+    },
+    {
+      "id": "I-D19-E04",
+      "from": "P-D19-03",
+      "to": "I-D19-02",
+      "relation": "QUALIFIES",
+      "status": "reconstruction",
+      "version_scope": "B",
+      "anchor": "B164; AA III 127",
+      "warrant": "The phrase 'insofar as their connection' limits the respect in which the universal conclusion holds.",
+      "alternatives": [
+        "Read the qualifier as removing the universal force altogether"
+      ],
+      "revision_trigger": "Inspect B164 page image."
+    },
+    {
+      "id": "I-D19-E05",
+      "from": "I-D19-01",
+      "to": "O-D19-01",
+      "relation": "INTERPRETS",
+      "status": "reconstruction",
+      "version_scope": "B+secondary",
+      "anchor": "B160–164; Laiho 2012",
+      "warrant": "Laiho's two-level model creates a challenge about whether the quantifier covers direct particularization.",
+      "alternatives": [
+        "Treat Laiho as a decisive refutation"
+      ],
+      "revision_trigger": "Test against the local definition and full §26 sequence."
+    },
+    {
+      "id": "I-D19-E06",
+      "from": "O-D19-01",
+      "to": "Q-D19-01",
+      "relation": "SUPPORTS",
+      "status": "reconstruction",
+      "version_scope": "B+secondary",
+      "anchor": "B160; B164; AA III 124,127",
+      "warrant": "The distinction between broad perception and perception-as-apprehension determines the scope of the universal claim.",
+      "alternatives": [
+        "Assume all senses of perception are interchangeable"
+      ],
+      "revision_trigger": "Compare local and broader uses of Wahrnehmung."
+    },
+    {
+      "id": "I-D19-E07",
+      "from": "O-D19-02",
+      "to": "Q-D19-01",
+      "relation": "SUPPORTS",
+      "status": "reconstruction",
+      "version_scope": "B+secondary",
+      "anchor": "B160–164; Laiho 2012",
+      "warrant": "Nonconceptuality of content or reference does not automatically imply that the synthesis of connected appearances is noncategorial.",
+      "alternatives": [
+        "Treat nonconceptualism as proof of noncategorial synthesis"
+      ],
+      "revision_trigger": "Separate content, reference, composition and object-cognition."
+    },
+    {
+      "id": "I-D19-E08",
+      "from": "I-D19-02",
+      "to": "C-D16-01",
+      "relation": "QUALIFIES",
+      "status": "reconstruction",
+      "version_scope": "B+secondary",
+      "anchor": "B164; AA III 127",
+      "warrant": "The reconciliation preserves the universal conclusion about appearances insofar as connected while leaving primitive particularization open.",
+      "alternatives": [
+        "Extend the conclusion to every feature of every perceptual act"
+      ],
+      "revision_trigger": "Independent review of the scope distinction."
+    },
+    {
+      "id": "I-D19-E09",
+      "from": "I-D19-01",
+      "to": "O-D19-02",
+      "relation": "SUPPORTS",
+      "status": "contested",
+      "version_scope": "secondary",
+      "anchor": "Laiho 2012, printed pp. 172–173, 240–241",
+      "warrant": "Laiho's nonconceptualist reading distinguishes perceptual particulars and composites from object-as-composite recognition.",
+      "alternatives": [
+        "Infer noncategoriality from nonconceptual content alone"
+      ],
+      "revision_trigger": "Check whether the distinction targets content, synthesis or recognition."
+    },
+    {
+      "id": "I-D19-E10",
+      "from": "I-D19-02",
+      "to": "Q-D19-01",
+      "relation": "QUALIFIES",
+      "status": "reconstruction",
+      "version_scope": "B+secondary",
+      "anchor": "B160–164",
+      "warrant": "The reconciliation is a candidate model, not a settled interpretation; it must preserve both the universal quantifier and its connection qualifier.",
+      "alternatives": [
+        "Choose a simple conceptualist or nonconceptualist label as a substitute for the argument"
+      ],
+      "revision_trigger": "Compare McLear, Pendlebury and Laiho under the same scope test."
+    },
+    {
+      "id": "I-D19-E11",
+      "from": "P-D19-01",
+      "to": "P-D19-03",
+      "relation": "REQUIRES",
+      "status": "reconstruction",
+      "version_scope": "B",
+      "anchor": "B160; B164",
+      "warrant": "The local definition of perception should be checked against the later universal use before deciding whether the quantifier is narrowed.",
+      "alternatives": [
+        "Assume the same term must have exactly the same sense throughout"
+      ],
+      "revision_trigger": "Trace the term and argument transition from B160 to B164."
+    },
+    {
+      "id": "I-D19-E12",
+      "from": "P-D19-02",
+      "to": "I-D19-02",
+      "relation": "SUPPORTS",
+      "status": "reconstruction",
+      "version_scope": "B+secondary",
+      "anchor": "B162 footnote; AA III 126",
+      "warrant": "A conformity relation can be universal with respect to synthesis rules without implying token identity or conceptually determined content in every respect.",
+      "alternatives": [
+        "Treat all perceptual acts as identical to intellectual synthesis"
+      ],
+      "revision_trigger": "Test the rule-conformity interpretation for non-circularity."
     }
   ]
 }
