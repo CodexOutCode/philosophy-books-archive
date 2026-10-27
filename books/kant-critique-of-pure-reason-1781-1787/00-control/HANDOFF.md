@@ -296,3 +296,9 @@ K27：以 AA III 126 的“同一种自发性”为中心，区分活动连续�
 - Pendlebury（2025 online / 2026 issue）开放全文已读。
 
 当前图谱最近复检为 34 节点/39 边；真实渲染与独立审查仍未完成。D15 不裁定最终解释，K27 继续 IN_PROGRESS。
+
+
+### PR 状态复核（最后一次 API 检查；提交前状态可能变化）
+- PR #40 仍为 Open + Draft，未合并；最近一次读取的 head SHA 为 11b8a892d281d7c9c663247268d58651eb59d36c。
+- GitHub PR 元数据返回 mergeable=false，但分支比较为 ahead 266 / behind 0，base 与 merge-base 一致；该状态不一致仍需在最终 head 上复核。
+- 当前未返回 status checks 或 workflow runs；不得称 CI 通过。保持 Draft，不自动合并。
