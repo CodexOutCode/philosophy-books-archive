@@ -193,3 +193,9 @@ D20｜B §27 的边界：对象思考、对象认识与知觉：
 
 
 D21｜[B160—B164 全称范围与连接限定的三模型压力测试](02-research/d21-b160-b164-quantifier-domain-countermodels.md)：新增可否证条件，检验直接个别化、经验领会综合与范畴统一规则的关系；尚未形成最终裁决。
+
+
+D22｜分解性综合、无限空间与 B160–161：
+- [D22 研究备忘录](02-research/d22-decomposing-synthesis-infinite-space.md)
+- [R22-01–R22-05 假说账本 CSV](01-sources/d22-decomposing-synthesis-hypothesis-ledger.csv)
+- 研究边界：Rosefeldt 2022 原论文正式全文尚未核读；竞争解释保留，不能把空间视域解释等同于全部范畴先验演绎证明。
