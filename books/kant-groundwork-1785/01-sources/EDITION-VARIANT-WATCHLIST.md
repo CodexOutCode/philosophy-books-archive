@@ -1,6 +1,6 @@
 # 《奠基》1785 / 1786 / 1903 异文研究清单 v0.2
 
-**当前门槛：两种数字德文转录间的逐行对照已核查；1785与1786年实物扫描尚未逐字对勘。** 这是从旧版“只有现代英译校注报告”升一级的证据，不等于完成初版影像校勘。优先解释有论证意义的字词，忽略仅拼写或换行差别。
+**当前门槛：D1数字转录逐行对照已核，且已直接阅读1786版原始扫描印页12–17，V-003/004/005拥有D3-1786单侧证据；1785初版扫描仍未看见，因此双向实物校勘未完成。** 这是从旧版“只有现代英译校注报告”升一级的证据，不等于完成初版影像校勘。优先解释有论证意义的字词，忽略仅拼写或换行差别。
 
 ## 两套坐标必须同时保留
 
@@ -13,7 +13,7 @@
 
 1. **D1 转录对照已核**：Stephen Orr 的 [1785初版转录](https://groundlaying.appspot.com/html/gms1785_table.html)、[1786第二版转录](https://groundlaying.appspot.com/html/gms1786_table.html)、[1903学院版转录](https://groundlaying.appspot.com/html/gms1903_table.html)，以及[1785→1786逐行对照](https://groundlaying.appspot.com/html/diff8586.html)与[重要异文说明](https://groundlaying.appspot.com/html/diffNotes.html)。这些提供**可复核的多版本数字证词**，但由同一整理者制作，**不能当成两个完全独立的原版抄校人**。
 2. **D2 编辑报告**：[现代英译脚注](https://web.stanford.edu/~jsabol/certainty/readings/kant_groundwork.pdf)，前轮查阅的局部注释。可辅助发现异文，但不是原版影像。
-3. **D3 影像证实：未达成**。[BSB 1785初版](https://www.digitale-sammlungen.de/en/details/bsb10926990)、[Google Books 1785](https://books.google.de/books?id=DtNRAAAAcAAJ)、[Paderborn 1786二版](https://digital.ub.uni-paderborn.de/eab/content/titleinfo/8074371)。扫描目录和许可已核，**本轮仍未完成逐页影像并排核验**。
+3. **D3-1786 单侧影像已达成（V-003/004/005），D3双版校勘未达成**。[BSB 1785初版](https://www.digitale-sammlungen.de/en/details/bsb10926990)、[Google Books 1785](https://books.google.de/books?id=DtNRAAAAcAAJ)、[Paderborn 1786二版](https://digital.ub.uni-paderborn.de/eab/content/titleinfo/8074371)。扫描目录和许可已核，**本轮仍未完成两版影像并排核验**。
 4. Groundlaying 的 TEI 源码：[1785](https://groundlaying.appspot.com/tei/gms1785_tei.xml)、[1786](https://groundlaying.appspot.com/tei/gms1786_tei.xml)、[1903](https://groundlaying.appspot.com/tei/gms1903_tei.xml)，当前网页工具不支持其 `application/tei+xml` 类型，尚未实际完成本地解析。
 
 ## 核心异文（论证影响为研究者判断，不等于已经证明的修订意图）
@@ -22,9 +22,9 @@
 |---|---|---|---|---|
 |V-001|AA 4:393–394，初版 2.16|Schätzung|Hochschätzung|对才能/性情的价值评价有语气差别，优先译法回归；**D1**|
 |V-002|AA 4:398，同情示例，初版 11.4|wäre|ist|由虚拟式转成直陈，可能改变假设人物的叙事模态，不直接说明道德价值判准改变；**D1**|
-|V-003|AA 4:399→400，第二命题，初版 13.16–17|在预期目的之后直接接“und er hängt also nicht …”|补入“sondern in der Maxime, nach der sie beschlossen wird”，随后仍有“hängt also nicht …”|**实质差别**：二版更明确把价值置于行动的决定准则。旧版将其误写为仅增加“因此”，本轮正式更正；**D1，优先图像核验**|
-|V-004|AA 4:400，敬重前后，初版 14.18–19|“eine Wirkung meines Willens”|“eine Wirkung und nicht Thätigkeit eines Willens”|**实质差别**：二版明确区分意志的效果与活动；影响对 Achtung、效果与价值根据的分析。1786v另将“sie”改为“es”，属于编辑性改字；**D1，优先图像核验**|
-|V-005|AA 4:401 敬重长注脚，初版 17.25–26|无练习趋近法则范例的括号语|加入“ihr durch Uebung hierin ähnlich zu werden”|敬重与道德榜样/训练的连接变得显明；现代学院版也保留括号语。不能由此断言“初版不重视练习”；**D1，优先图像核验**|
+|V-003|AA 4:399→400，第二命题，初版 13.16–17|在预期目的之后直接接“und er hängt also nicht …”|补入“sondern in der Maxime, nach der sie beschlossen wird”，随后仍有“hängt also nicht …”|**实质差别**：二版更明确把价值置于行动的决定准则。旧版将其误写为仅增加“因此”，本轮正式更正；**D1双方转录 + D3-1786图像实核；1785图像待核**|
+|V-004|AA 4:400，敬重前后，初版 14.18–19|“eine Wirkung meines Willens”|“eine Wirkung und nicht Thätigkeit eines Willens”|**实质差别**：二版明确区分意志的效果与活动；影响对 Achtung、效果与价值根据的分析。1786v另将“sie”改为“es”，属于编辑性改字；**D1双方转录 + D3-1786图像实核；1785图像待核**|
+|V-005|AA 4:401 敬重长注脚，初版 17.25–26|无练习趋近法则范例的括号语|加入“ihr durch Uebung hierin ähnlich zu werden”|敬重与道德榜样/训练的连接变得显明；现代学院版也保留括号语。不能由此断言“初版不重视练习”；**D1双方转录 + D3-1786图像实核；1785图像待核**|
 |V-006|AA 4:395–396，自然目的论，初版 7.27|“Erfüllung des Zwecks”|“Erfüllung eines Zwecks”|指称从特定目的到一个目的；需要检验对理性目的论证的量词/指代影响；**D1**|
 |V-007|AA 4:395，自然目的论，初版 6.6–8|“scheint”/“an Mühseligkeit … als Glückseligkeit”|“scheinen”/“Mühseligkeit … als an Glückseligkeit”|句法一致性与“痛苦/幸福”的比较表达有调整，未能据此说论证改变；**D1**|
 |V-008|AA 4:436，超出本轮研究，初版 80.7|1785、1786均为“eine Maxime”|1903学院版为“eine Materie”|**跨版编辑重大预警**：原版的措辞是 Maxime，1903采用 Materie，1786v也采用编辑性改字。涉及定言令式的形式/质料论证；交第二部分公式压力测试，不能把学院版读法等同康德两版一致的原句。**D1，暂不纳入P001/P002**|
@@ -48,3 +48,6 @@
 5. 任何版本差异的哲学后果必须再做论证和译文回归检查，版本存在不同并不证明康德有某种确定的修订意图。
 
 **许可证注意**：Grundlaying 项目整理成果声明 CC BY-NC-SA 3.0；仓库只保留必要短引、独立研究摘要和可复核链接，不复制整个整理版/TEI/翻译或改称公共领域数字整理成果。
+## 2026-10-28 单侧影像验收补充
+
+已成功打开 [Paderborn 第一部分25页扫描PDF](https://digital.ub.uni-paderborn.de/download/pdf/8078921.pdf) 并检查印页12–17。上述 V-003（印13）、V-004（印14）、V-005（印17）的**1786读法**获得图像级核验。印页15的 Maxime 脚注、印页16的 Achtung 脚注同样已肉眼检查。详情见 [FACSIMILE-1786-VERIFIED-13-17.md](FACSIMILE-1786-VERIFIED-13-17.md) 及 [variant-register.json](variant-register.json) schema 0.3。**1785读法仍仅 D1，不能称两版影像差异最终验收通过。**

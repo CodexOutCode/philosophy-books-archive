@@ -1,6 +1,6 @@
 # 初版与再版原始扫描：精准访问与核验协议（2026-10-28）
 
-**状态：原版扫描馆藏和IIIF入口已定位，尚未看到可用于逐字校勘的图像。** 该文献列出可复核的访问路径、优先核验页与工具阻碍；**不能**把“找到Canvas”当作“核实该Canvas里的德文”。
+**状态更新（2026-10-28）：已成功取得1786年第二版第一部分的分章PDF，并肉眼检查印页12–17的扫描图像；1785年初版仍未取得可见影像。** 该文献列出可复核的访问路径、优先核验页与工具阻碍；**不能**把“找到Canvas”当作“核实该Canvas里的德文”。
 
 ## 实际检查的原始馆藏
 
@@ -15,6 +15,7 @@
 - 实际打开的馆藏页：https://digital.ub.uni-paderborn.de/eab/content/titleinfo/8074371
 - 书目确认“Zweyte Auflage”，Riga: Hartknoch, 1786；8叶前置、128页正文。馆方提供CC BY 4.0图像许可。
 - **确已通过网站链接打开的IIIF Manifest**：https://digital.ub.uni-paderborn.de/i3f/v20/8074371/manifest
+- 此前的IIIF障碍已有部分解决：馆藏内容目录的第一部分单章PDF可打开，网址为 https://digital.ub.uni-paderborn.de/download/pdf/8078921.pdf 。PDF索引13/14/17对应印页13/14/17，已肉眼核验V-003/004/005，详见 [1786影像实核记录](FACSIMILE-1786-VERIFIED-13-17.md)。
 - Manifest 的 First Section Range 为 `8078921`，其Canvas依次从 `8078922`（印页1，推定）至 `8078945`（印页24，推定），共24张。下表是由该有序范围**推导**的“待看画布地址”，**尚未查看画布实际图像或页码印字**。
 
 |预期印页|Canvas ID（manifest中确有）|Canvas查询入口|优先目的|
@@ -25,7 +26,7 @@
 |16|8078937|https://digital.ub.uni-paderborn.de/i3f/v20/8074371/canvas/8078937|敬重及长脚注|
 |17|8078938|https://digital.ub.uni-paderborn.de/i3f/v20/8074371/canvas/8078938|V-005：通过练习趋近法则的附文|
 
-- 当前访问环境可以打开Manifest文本，但直接打开单一Canvas地址时返回不可访问；全书PDF约40MB，被网页提取器按大小拒绝。**以上序号在视觉检查前不能说“已和原版扫描对上”。**
+- 当前单Canvas接口仍无法访问，整本约40MB PDF仍不可提取；**但单章PDF可以截图，印页12–17已经按印刷页码与PDF索引核对，不能继续将1786版全部写成“图像尚未查看”**。
 - 若将来获取图像，应在真实网页浏览器从Canvas的 annotation `resource.service.@id` 找图像URI，并按馆方IIIF Image API请求单页，勿一次批量下载整本。
 
 ## 第三种候选及临时工作文本
@@ -47,4 +48,4 @@
 - 容器网络域名解析失败，不能直接取得IIIF JSON和图像文件。
 - 网页可取得帕德博恩完整manifest但在读取特定Canvas URI时返回不可访问。
 - BSB manifest直接网页请求失败；网站viewer为JavaScript应用，文字工具不能看完整画面。
-- 1786全书PDF（约40MB）超出网页工具抓取上限。没有进行OCR，也没有凭空推断影像内容。
+- 1786全书PDF（约40MB）超出网页工具抓取上限；**已改从第一部分25页分章PDF实际逐页截图印页12–17**。尚未执行OCR，未下载全书或复制扫描入仓库。

@@ -1,9 +1,8 @@
 {
-  "schema_version": "0.2",
+  "schema_version": "0.3",
   "project": "kant-groundwork-1785",
   "last_checked": "2026-10-28",
   "verification_level": "D1_parallel_digital_transcriptions_only",
-  "original_facsimiles_inspected": false,
   "sources": {
     "ORR_1785": "https://groundlaying.appspot.com/html/gms1785_table.html",
     "ORR_1786": "https://groundlaying.appspot.com/html/gms1786_table.html",
@@ -11,7 +10,8 @@
     "ORR_DIFF": "https://groundlaying.appspot.com/html/diff8586.html",
     "ORR_NOTES": "https://groundlaying.appspot.com/html/diffNotes.html",
     "BSB_1785": "https://www.digitale-sammlungen.de/en/details/bsb10926990",
-    "PADERBORN_1786": "https://digital.ub.uni-paderborn.de/eab/content/titleinfo/8074371"
+    "PADERBORN_1786": "https://digital.ub.uni-paderborn.de/eab/content/titleinfo/8074371",
+    "PADERBORN_1786_SECTION1_PDF": "https://digital.ub.uni-paderborn.de/download/pdf/8078921.pdf"
   },
   "records": [
     {
@@ -25,8 +25,9 @@
       "priority": "P2",
       "verification": {
         "digital_transcription": "checked",
-        "original_facsimile": "not_checked",
-        "independent_editor": "not_checked"
+        "independent_editor": "not_checked",
+        "facsimile_1785": "not_checked",
+        "facsimile_1786": "not_checked"
       },
       "readings_are_from": [
         "Stephen Orr 1785 and 1786/1903 parallel transcription"
@@ -44,8 +45,9 @@
       "priority": "P2",
       "verification": {
         "digital_transcription": "checked",
-        "original_facsimile": "not_checked",
-        "independent_editor": "not_checked"
+        "independent_editor": "not_checked",
+        "facsimile_1785": "not_checked",
+        "facsimile_1786": "not_checked"
       },
       "readings_are_from": [
         "Stephen Orr 1785 and 1786/1903 parallel transcription"
@@ -63,13 +65,24 @@
       "priority": "P0",
       "verification": {
         "digital_transcription": "checked",
-        "original_facsimile": "not_checked",
-        "independent_editor": "not_checked"
+        "independent_editor": "not_checked",
+        "facsimile_1785": "not_checked",
+        "facsimile_1786": "checked"
       },
       "readings_are_from": [
         "Stephen Orr 1785 and 1786/1903 parallel transcription"
       ],
-      "notes": "哲学影响只作研究命题；不得视为已证明的作者修订意图。"
+      "notes": "哲学影响只作研究命题；不得视为已证明的作者修订意图。",
+      "facsimile_1786_evidence": {
+        "source_id": "PADERBORN_1786_SECTION1_PDF",
+        "url": "https://digital.ub.uni-paderborn.de/download/pdf/8078921.pdf",
+        "date_checked": "2026-10-28",
+        "printed_page": 13,
+        "pdf_page_index": 13,
+        "confirmed_short_reading": "sondern in der Maxime, nach der sie beschlossen wird",
+        "comment": "Full 1786 printed page 13 image checked. This phrase appears immediately after the purpose clause in second proposition.",
+        "scope": "1786 facsimile only; comparison to 1785 facsimile remains pending"
+      }
     },
     {
       "id": "V-004",
@@ -82,13 +95,24 @@
       "priority": "P0",
       "verification": {
         "digital_transcription": "checked",
-        "original_facsimile": "not_checked",
-        "independent_editor": "not_checked"
+        "independent_editor": "not_checked",
+        "facsimile_1785": "not_checked",
+        "facsimile_1786": "checked"
       },
       "readings_are_from": [
         "Stephen Orr 1785 and 1786/1903 parallel transcription"
       ],
-      "notes": "哲学影响只作研究命题；不得视为已证明的作者修订意图。"
+      "notes": "哲学影响只作研究命题；不得视为已证明的作者修订意图。",
+      "facsimile_1786_evidence": {
+        "source_id": "PADERBORN_1786_SECTION1_PDF",
+        "url": "https://digital.ub.uni-paderborn.de/download/pdf/8078921.pdf",
+        "date_checked": "2026-10-28",
+        "printed_page": 14,
+        "pdf_page_index": 14,
+        "confirmed_short_reading": "eine Wirkung und nicht Thätigkeit eines Willens",
+        "comment": "Printed page 14 visible in the discussion introducing respect for law.",
+        "scope": "1786 facsimile only; comparison to 1785 facsimile remains pending"
+      }
     },
     {
       "id": "V-005",
@@ -101,13 +125,24 @@
       "priority": "P1",
       "verification": {
         "digital_transcription": "checked",
-        "original_facsimile": "not_checked",
-        "independent_editor": "not_checked"
+        "independent_editor": "not_checked",
+        "facsimile_1785": "not_checked",
+        "facsimile_1786": "checked"
       },
       "readings_are_from": [
         "Stephen Orr 1785 and 1786/1903 parallel transcription"
       ],
-      "notes": "哲学影响只作研究命题；不得视为已证明的作者修订意图。"
+      "notes": "哲学影响只作研究命题；不得视为已证明的作者修订意图。",
+      "facsimile_1786_evidence": {
+        "source_id": "PADERBORN_1786_SECTION1_PDF",
+        "url": "https://digital.ub.uni-paderborn.de/download/pdf/8078921.pdf",
+        "date_checked": "2026-10-28",
+        "printed_page": 17,
+        "pdf_page_index": 17,
+        "confirmed_short_reading": "ihr durch Uebung hierin ähnlich zu werden",
+        "comment": "Printed page 17 footnote visibly contains the bracketed phrase.",
+        "scope": "1786 facsimile only; comparison to 1785 facsimile remains pending"
+      }
     },
     {
       "id": "V-006",
@@ -120,8 +155,9 @@
       "priority": "P1",
       "verification": {
         "digital_transcription": "checked",
-        "original_facsimile": "not_checked",
-        "independent_editor": "not_checked"
+        "independent_editor": "not_checked",
+        "facsimile_1785": "not_checked",
+        "facsimile_1786": "not_checked"
       },
       "readings_are_from": [
         "Stephen Orr 1785 and 1786/1903 parallel transcription"
@@ -139,8 +175,9 @@
       "priority": "P2",
       "verification": {
         "digital_transcription": "checked",
-        "original_facsimile": "not_checked",
-        "independent_editor": "not_checked"
+        "independent_editor": "not_checked",
+        "facsimile_1785": "not_checked",
+        "facsimile_1786": "not_checked"
       },
       "readings_are_from": [
         "Stephen Orr 1785 and 1786/1903 parallel transcription"
@@ -159,13 +196,18 @@
       "priority": "P1-next-stage",
       "verification": {
         "digital_transcription": "checked",
-        "original_facsimile": "not_checked",
-        "independent_editor": "not_checked"
+        "independent_editor": "not_checked",
+        "facsimile_1785": "not_checked",
+        "facsimile_1786": "not_checked"
       },
       "readings_are_from": [
         "Stephen Orr 1785 and 1786/1903 parallel transcription"
       ],
       "notes": "哲学影响只作研究命题；不得视为已证明的作者修订意图。"
     }
-  ]
+  ],
+  "two_edition_facsimile_collation_completed": false,
+  "facsimile_1785_inspected": false,
+  "facsimile_1786_key_pages_inspected": true,
+  "facsimile_status_note": "Actual original printed 1786 pages 12–17 inspected visually in Paderborn first-section PDF; 1785 counterpart images not inspected. Three variant records verified on 1786 image only."
 }
