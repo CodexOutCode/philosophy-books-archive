@@ -166,8 +166,8 @@ D16｜B152—B164 依赖关系与非循环性审计：
 - 当前判断：康德明示必要符合主张；统一规则依赖是有文本根据的候选解释，但其充分性与非循环性仍开放。
 
 
-D16｜B152—B164 依赖链审计：
-- [D16 研究备忘录](02-research/d16-b152-b159-164-premise-dependency-audit.md)
+D17｜B152—B164 段落分层与前提链审计：
+- [D16 研究备忘录](02-research/d17-b152-b159-164-premise-dependency-audit.md)
 - [§26 前提—桥梁—结论审计表（新增 S26-28–S26-39，现 39 行）](01-sources/pilot-b-section26-premise-bridge-audit.csv)
 - [竞争解释交叉表（新增 RC-29，现 29 行）](01-sources/pilot-b-recognition-b16-b20-crosswalk.csv)
-- 当前判断：M 段排他性桥梁与 L 段依赖链均仍需独立审查；BBAW 原版页图核验尚未完成。
+- 当前判断：M 段排他性桥梁与 L 段依赖链均仍需独立审查；图谱现 49 节点/61 边，BBAW 原版页图核验尚未完成。
