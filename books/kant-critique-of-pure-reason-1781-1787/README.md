@@ -134,3 +134,10 @@ D12｜Kim 证明结构审计：
 - [§26 前提—桥梁—结论审计表（现 19 行）](01-sources/pilot-b-section26-premise-bridge-audit.csv)
 - [跨版本／竞争解释交叉表（现新增 RC-16–RC-19）](01-sources/pilot-b-recognition-b16-b20-crosswalk.csv)
 - 结论限定：Kim 的三任务分类有文本依据但不是互斥分区；他对章节顺序的解释是推测；形式直观桥接与从例子到普遍结论的推广仍待验收。
+
+D13｜形式直观注释与想象力综合的竞争解释：
+- [D13 研究备忘录](02-research/d13-formal-intuition-vs-imaginative-synthesis.md)
+- [来源登记 KCPR-048：Pendlebury（开放全文）](01-sources/source-register.csv)
+- [§26 审计表（23 行）](01-sources/pilot-b-section26-premise-bridge-audit.csv)
+- [交叉表 RC-20–RC-23](01-sources/pilot-b-recognition-b16-b20-crosswalk.csv)
+- 当前判断：形式直观注释的证明角色与想象力综合的必要依赖是两条不同的开放问题；尚未选定最终解释。
