@@ -14,7 +14,7 @@
 | K08 | P1 | 术语体系候选表 | K01 | TERMS.md | 每项有语境、备选、风险、状态和回链 | READY_FOR_REVIEW | 当前为候选词表，不是冻结词典 | 在 Pilot B 逐项验证 |
 | K09 | P1 | 全书论证架构草图 | K01 | ARGUMENT-ARCHITECTURE.md | 主线标为假说；关键桥梁、开放争议明确 | READY_FOR_REVIEW | 仅为导航，不是已证明的全书推导 | 由 Pilot B 逐边验证 |
 | K10 | P1 | 竞争解释矩阵 | K04 | RESEARCH-MATRIX.md | 区分原文解释、额外前提、竞争解释、批评、后期重述、当代讨论和接受史 | READY_FOR_REVIEW | 候选文献未全部核对具体章节/页码 | 试验范围冻结后做最小文献包 |
-| K11 | P1 | 可编辑图谱规范与样例 | K09 | GRAPH-SCHEMA.md、argument-sample.json、pilot-b-d8-argument-map.json、pilot-b-section26-premise-bridge-audit.csv | JSON 可解析；节点/边类型、语义、锚和状态明确 | IN_PROGRESS | D14 扩展后图谱为 30 节点/34 边；§26 审计表 27 行；图谱仍未独立审查或真实渲染 | 复检图谱结构与每条新边的锚点；随后真实渲染并做视觉审查 |
+| K11 | P1 | 可编辑图谱规范与样例 | K09 | GRAPH-SCHEMA.md、argument-sample.json、pilot-b-d8-argument-map.json、pilot-b-section26-premise-bridge-audit.csv | JSON 可解析；节点/边类型、语义、锚和状态明确 | IN_PROGRESS | D14 及并行补充后图谱为 34 节点/39 边；§26 审计表 27 行；图谱仍未独立审查或真实渲染 | 复检图谱结构与每条新边的锚点；随后真实渲染并做视觉审查 |
 | K12 | P1 | 独立审计与验收标准 | 无 | ACCEPTANCE-CRITERIA.md | 原文、译文、论证、图谱、视觉、独立审计、Git 分开验收 | READY_FOR_REVIEW | 当前是规范文件，尚无试验通过记录 | 由首轮审查校准标准 |
 | K13 | P1 | 完成 Pilot B 原典研究 | K01-K05 | pilot dossier、差异卡、自译、图谱 | A/B 原文可复核；完整论证与竞争解释分层；范围内所有交付经独立审查 | OPEN | 已有转录层结构交叉表和竞争解释分叉；A100–A107、A110–A130 页图已目视检查（A111 已在 D8 补核）；B AA III 115–129 转录已核读；B 原版页图、完整 A/B 逐句校勘、译文样稿及独立审查仍未完成 | D8 已完成 A116–A130 页图核验并核读 B AA III 115–129；§26 文本上明确声称补足 §21 缺口，但形式直观脚注与客观有效性桥接仍需独立审计 |
 | K14 | P2 | 执行独立内容审计 | K13 | 独立审查记录 | 审查者未参与起草，实际阅读原文、译文、论证和来源 | OPEN | 尚未执行 | Pilot B 样稿完成后安排 |
