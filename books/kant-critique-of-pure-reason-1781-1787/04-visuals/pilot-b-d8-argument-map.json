@@ -210,22 +210,46 @@
     {
       "id": "S-D8-01",
       "kind": "SOURCE",
-      "label": "SEP、Dufour 与 McLear 对 §26 注释的解释资料（证据等级不同）",
+      "label": "SEP、Kim、Dufour 与 McLear 对 §26 脚注及 B 版演绎结构的解释资料（证据等级不同）",
       "version": "secondary",
       "anchors": [
         "SEP §1.5",
-        "SEP Kantian Conceptualism/Nonconceptualism §5.5"
+        "SEP Fall 2025 §§5.5-5.6",
+        "Kim 2023 §§2-9",
+        "Dufour 2003",
+        "McLear 2015 abstract"
       ],
       "status": "verified-text",
       "evidence_type": "C",
-      "rationale": "SEP 用于定位争论；Dufour 2003 的镜像全文已读但正式出版方版本待核；McLear 2015 仅核对摘要/元数据。二手来源用于解释分歧，不替代康德原文，也不代表共识。",
+      "rationale": "Kim 2023 开放全文用于证明结构的三任务解释；SEP 用于定位概念论与非概念论争议；Dufour 为镜像全文；McLear 仅摘要/元数据。二手来源证据等级不同，不能替代康德原文，也不代表共识。",
       "source_refs": [
         "KCPR-042",
         "KCPR-043",
         "KCPR-044",
-        "KCPR-045"
+        "KCPR-045",
+        "KCPR-046",
+        "KCPR-047"
       ],
       "revision_trigger": "后续阅读所引代表性论文原文并核对出版信息"
+    },
+    {
+      "id": "I-D11-01",
+      "kind": "INTERPRETATION",
+      "label": "B版演绎须分开审查范畴权威的起源、在可能经验中的合法应用，以及超出经验的越界限制；证明结构争论与统一争论是相关但不等同的两条轴",
+      "version": "B",
+      "anchors": [
+        "B144-B169",
+        "§§21-27",
+        "Kim 2023 §§2-9"
+      ],
+      "status": "reconstruction",
+      "evidence_type": "I",
+      "rationale": "Kim 2023 将演绎解释为起源任务、分析任务与辩证任务；SEP Fall 2025 同时警告，不能把范畴依赖预先写进直观定义，再把它当作演绎已证明的结论。这是结构性解释方案，不是康德明示的章节标签或学界共识。",
+      "source_refs": [
+        "KCPR-046",
+        "KCPR-047"
+      ],
+      "revision_trigger": "逐项核对 §§21-27 的文本功能；若原文或其他主要解释路线不支持三任务分配，应修订节点及其与 §26 的关系。"
     }
   ],
   "edges": [
@@ -370,6 +394,36 @@
         "SEP 是综述，不代表争论已解决"
       ],
       "revision_trigger": "阅读代表性原始论文"
+    },
+    {
+      "id": "I-D11-E01",
+      "from": "S-D8-01",
+      "to": "I-D11-01",
+      "relation": "INTERPRETS",
+      "status": "reconstruction",
+      "version_scope": "B+secondary",
+      "anchor": "Kim 2023 §§2-9; SEP Fall 2025 §§5.5-5.6",
+      "warrant": "Kim 的开放全文提供三任务证明结构解释；SEP 提供关于形式直观、智性主义及预设范畴依赖风险的综述性校验。",
+      "alternatives": [
+        "将 §26 视为孤立的完整证明",
+        "把统一问题与两步证明结构问题合并为同一分类"
+      ],
+      "revision_trigger": "与 B 版 §§21-27 原文及其他证明结构解释进行逐段比较。"
+    },
+    {
+      "id": "I-D11-E02",
+      "from": "I-D11-01",
+      "to": "I-D8-01",
+      "relation": "QUALIFIES",
+      "status": "reconstruction",
+      "version_scope": "B",
+      "anchor": "B144-B169; Kim 2023 §§8-9",
+      "warrant": "§26 的正面经验有效性论证处于更广泛的第二步中；前后段落也限定范畴合法使用的边界，故不宜把 §26 当作全部证明结构。",
+      "alternatives": [
+        "§26 单独完成所有正面与边界任务",
+        "§§21-23 与 §25 是无关插曲"
+      ],
+      "revision_trigger": "如果逐段原文审计显示 Kim 的任务映射不能解释关键过渡，则调整结构性解释。"
     }
   ]
 }
