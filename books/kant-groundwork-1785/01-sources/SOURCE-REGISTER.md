@@ -1,6 +1,6 @@
 # 来源登记与证据范围
 
-状态：已完成初步书目、定位与 AA 4:393–400 连续论证核验；尚未冻结唯一主底本。严格区分实际检查过的网页文本、书目元数据、搜索结果摘要与尚未查看的扫描图像。
+状态：已完成AA 4:393–400转录阅读，并于2026-10-28首次实际检视1786第二版印页12–17图像。**1785初版图像仍未核验，故双版底本未冻结。** 原典图像、转录、书目与现代研究严格分层。
 
 ## 主原典与版本定位
 
@@ -69,12 +69,20 @@
 - 许可证：整理网站的加工成果有署名、非商业、相同方式共享条件；只保留极短定位词与自己的研究摘要，不整库复制其文本/TEI。
 - 详见 [EDITION-VARIANT-WATCHLIST.md](EDITION-VARIANT-WATCHLIST.md) 和 [variant-register.json](variant-register.json)。
 
+### K-PRI-10｜1786第二版原始影像：第一部分分章PDF（已亲自查阅）
+
+- 正式PDF：https://digital.ub.uni-paderborn.de/download/pdf/8078921.pdf
+- 实际检查：PDF索引12–17，肉眼确认每页上印着12、13、14、15、16、17。该分章PDF来自馆藏第二版且有25个PDF页面（第0页封面）。
+- V-003（13页）、V-004（14页）、V-005（17页）对应的**1786印文**已经通过原版扫描核验。15页Maxime脚注、16页Achtung注脚亦经阅读。
+- 范围限制：1785原版扫描还未取得，因此不能升级为1785/1786“双版影像校勘完成”；源出处与精确短引见 [核验记录](FACSIMILE-1786-VERIFIED-13-17.md) 和 [JSON](variant-register.json)。
+- 版权：馆藏标示扫描影像CC BY 4.0；仓库只放准确页码和短文本锚，不复制长篇PDF或整幅扫描。
+
 ### K-PRI-09｜馆藏官方IIIF接口与原始扫描画布定位
 
 - [BSB/MDZ Presentation API规则](https://www.digitale-sammlungen.de/de/schnittstellen)：公开官方端点模式 `/iiif/presentation/v2/{object_id}/manifest`，以及从Canvas的image service定位页图的方法。
 - [Paderborn 1786版IIIF Manifest](https://digital.ub.uni-paderborn.de/i3f/v20/8074371/manifest)：本轮实际取得可读Manifest，看到第一部分有序24张Canvas（8078922–8078945），按顺序推定印页13–17对应Canvas IDs 8078934–8078938。
-- 证据等级：只证明**manifest列表可读、目标扫描已定位到预计画布**；未得到原版图像的可读内容，尚不可将任何单条1785/1786异文认定为影像校勘完成。
-- 当前阻碍：BSB manifest直连不可访问；Paderborn单Canvas打开失败，整本约40MB PDF因抓取大小受限；容器网络DNS受限。
+- 证据等级：只证明**manifest列表可读、目标扫描已定位到预计画布**；此处旧Canvas链接未直接返回图像，**但已通过独立分章PDF实核1786图像**；1785/1786双侧异文尚未影像校勘完成。
+- 当前阻碍：BSB manifest直连不可访问；Paderborn单Canvas仍打不开且整本约40MB PDF过大（但25页第一部分的分章PDF已经成功查看）；容器网络DNS受限。
 - 操作说明：见 [FACSIMILE-ACCESS-PLAN.md](FACSIMILE-ACCESS-PLAN.md)，它有版本与印页/Canvas双坐标、访问失败记录和人工验收优先级。
 
 ## 二手研究与解释史

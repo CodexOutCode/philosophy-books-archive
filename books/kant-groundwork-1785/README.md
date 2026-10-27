@@ -15,6 +15,7 @@
 - [1785/1786/1903 异文观察清单（含重要编辑异文）](01-sources/EDITION-VARIANT-WATCHLIST.md)
 - [机器可读异文登记](01-sources/variant-register.json)
 - [1785/1786原版影像精确定位及访问阻碍](01-sources/FACSIMILE-ACCESS-PLAN.md)
+- [1786第二版印页12–17原始图像实际核验记录](01-sources/FACSIMILE-1786-VERIFIED-13-17.md)
 - [异文登记离线结构校验器](05-audit/validate_variant_register.py)
 - [校验使用说明及测试范围](05-audit/VARIANT-CHECK.md)
 - [初始术语表](02-annotations/TERMS.md)
@@ -40,7 +41,7 @@
 - [KG-P001：善良意志与理性的目的，AA 4:393–397](02-annotations/pilot/KG-P001-good-will-opening.md)
 - [KG-P002：义务与道德价值，AA 4:397–400](02-annotations/pilot/KG-P002-duty-and-moral-worth.md)
 
-二者已补充1785/1786分版数字转录的局部异文对照，但尚未完成 1785 初版与1786第二版扫描图像并排核对、独立内容审查或图谱独立视觉审查，不能当作冻结译文。
+二者已补充1785/1786分版数字转录的局部异文对照；**1786第二版原版印页12–17已实际图像核验**，但1785初版影像尚未取得，所以仍未完成两版原版扫描并排校勘、独立内容审查或图谱独立视觉审查，不能当作冻结译文。
 
 ## 研究原则
 
