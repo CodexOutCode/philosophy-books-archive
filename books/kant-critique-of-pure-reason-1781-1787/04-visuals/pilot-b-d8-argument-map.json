@@ -1,7 +1,7 @@
 {
   "schema_version": "0.1",
   "status": "PARTIAL_ARGUMENT_MAP_TEXT_CHECKED_NOT_INDEPENDENTLY_AUDITED_OR_RENDERED",
-  "note": "D8 的有界论证图。A 版 A116-A130 页图已目视检查；B 版 AA III 115-129 为学术转录核读，BBAW B 版原版页图未目视核验。边标记为原文关系或解释性重构；不代表独立审查或视觉验收完成。 D14 supplements the D13 Pendlebury route with the AA III 126 same-spontaneity footnote, McLear's two-unity reading, Onof's content/genesis distinction, and the universal-scope test. The graph remains unrendered and independently unaudited. D16 adds a primary-text dependency-semantics audit: the B162 footnote explicitly claims to prove necessary conformity; AA III 127 specifies understanding-dependence for unity and sensibility-dependence for manifold. The graph distinguishes this candidate rule-governance reading from generic property transfer and circularity risks. Source evidence is transcription-level; BBAW facsimile review remains pending.",
+  "note": "D8 的有界论证图。A 版 A116-A130 页图已目视检查；B 版 AA III 115-129 为学术转录核读，BBAW B 版原版页图未目视核验。边标记为原文关系或解释性重构；不代表独立审查或视觉验收完成。 D14 supplements the D13 Pendlebury route with the AA III 126 same-spontaneity footnote, McLear's two-unity reading, Onof's content/genesis distinction, and the universal-scope test. The graph remains unrendered and independently unaudited. D16 adds a primary-text dependency-semantics audit: the B162 footnote explicitly claims to prove necessary conformity; AA III 127 specifies understanding-dependence for unity and sensibility-dependence for manifold. The graph distinguishes this candidate rule-governance reading from generic property transfer and circularity risks. Source evidence is transcription-level; BBAW facsimile review remains pending. D16 refines the broad M/L labels into J/A/M/E/L, audits the exclusive formal-intuition bridge separately from the imagination-understanding dependency, and records the universal-scope and circularity risks. The graph remains unrendered and independently unaudited.",
   "nodes": [
     {
       "id": "A-D8-01",
@@ -735,6 +735,169 @@
         "KCPR-052"
       ],
       "revision_trigger": "完成原版扫描核验和独立内容审查后，再判断该桥梁是否充分或存在循环。"
+    },
+    {
+      "id": "P-D16-04",
+      "kind": "PREMISE",
+      "label": "B164：想象力连接直观杂多，依赖知性提供智性综合的统一，也依赖感性提供领会的杂多",
+      "version": "B",
+      "anchors": [
+        "B163–164",
+        "AA III 127"
+      ],
+      "status": "verified-text",
+      "evidence_type": "T",
+      "rationale": "末段明确陈述想象力与知性、感性的依赖关系，并据此提出普遍结论。",
+      "source_refs": [
+        "KCPR-041",
+        "KCPR-048"
+      ],
+      "revision_trigger": "核对依赖关系的德文句法，并区分构成性、功能性与因果性解释。"
+    },
+    {
+      "id": "C-D16-01",
+      "kind": "CONCLUSION",
+      "label": "所有可能知觉与自然现象就其连接而言都处于范畴之下",
+      "version": "B",
+      "anchors": [
+        "B163–164",
+        "AA III 127"
+      ],
+      "status": "verified-text",
+      "evidence_type": "T",
+      "rationale": "这是康德明示的全称结论；本节点标记文本结论，不预先判定其证明充分性。",
+      "source_refs": [
+        "KCPR-041",
+        "KCPR-048"
+      ],
+      "revision_trigger": "独立审查从领会综合到先验形象综合、再到范畴的必要性桥梁。"
+    },
+    {
+      "id": "O-D16-02",
+      "kind": "OBJECTION",
+      "label": "同一种自发性不等于规则同一或全部范畴对所有经验对象的普遍有效性",
+      "version": "B",
+      "anchors": [
+        "B162 footnote",
+        "AA III 126"
+      ],
+      "status": "contested",
+      "evidence_type": "C",
+      "rationale": "脚注强力支持活动连续性，但规则身份与普遍范围仍需论证。",
+      "source_refs": [
+        "KCPR-041",
+        "KCPR-048"
+      ],
+      "revision_trigger": "与 D14 的 S26-24 及 AA III 126 逐句核对。"
+    },
+    {
+      "id": "O-D16-03",
+      "kind": "OPEN_QUESTION",
+      "label": "形象综合依赖知性的具体性质是什么，且为何必然具有范畴规则形式？",
+      "version": "B+secondary",
+      "anchors": [
+        "B152",
+        "B163–164",
+        "Pendlebury §4"
+      ],
+      "status": "open",
+      "evidence_type": "H",
+      "rationale": "Pendlebury 明确承认依赖关系的性质尚未充分说明，并只提出功能性／整体认知系统的可能解释。",
+      "source_refs": [
+        "KCPR-048"
+      ],
+      "revision_trigger": "分别检验因果、构成、功能与规则依赖，不允许以同义改写代替必要性证明。"
+    },
+    {
+      "id": "O-D16-04",
+      "kind": "OBJECTION",
+      "label": "若将形象综合定义为已把直观归摄于范畴，演绎会预设待证结论",
+      "version": "B+secondary",
+      "anchors": [
+        "B152",
+        "B163–164",
+        "Pendlebury §4"
+      ],
+      "status": "contested",
+      "evidence_type": "C",
+      "rationale": "直接把范畴归摄写进形象综合的定义会形成循环；功能性解释也须独立证明其必然性。",
+      "source_refs": [
+        "KCPR-048",
+        "KCPR-047"
+      ],
+      "revision_trigger": "审查功能依赖解释是否真正说明规则必然性，还是只重述范畴适用的目标。"
+    },
+    {
+      "id": "O-D16-05",
+      "kind": "OBJECTION",
+      "label": "从经验领会综合普遍实例化先验形象综合到所有可能知觉的量化桥梁仍需说明",
+      "version": "B",
+      "anchors": [
+        "B160",
+        "B163–164",
+        "AA III 124,127"
+      ],
+      "status": "contested",
+      "evidence_type": "C",
+      "rationale": "普遍结论依赖每个可能知觉都必然符合相应的先天综合形式，而非只在熟悉的人类例子中如此。",
+      "source_refs": [
+        "KCPR-041",
+        "KCPR-048"
+      ],
+      "revision_trigger": "写出全称前提并检验其依据是否在 B152、§20 与 §26 中独立建立。"
+    },
+    {
+      "id": "O-D16-06",
+      "kind": "OBJECTION",
+      "label": "房屋与水冻结只例示数量和因果，不能独自证明完整范畴表的普遍适用",
+      "version": "B",
+      "anchors": [
+        "B162–163",
+        "AA III 126"
+      ],
+      "status": "contested",
+      "evidence_type": "C",
+      "rationale": "例子说明两类范畴的用途；普遍性仍需依赖范畴一般结构与 §20 的论证。",
+      "source_refs": [
+        "KCPR-041",
+        "KCPR-046"
+      ],
+      "revision_trigger": "核对完整范畴表与 §20 的判断功能—范畴桥接。"
+    },
+    {
+      "id": "I-D16-02",
+      "kind": "INTERPRETATION",
+      "label": "§26 的结论范围是经验连接的一般法则性，不是先天推导所有特殊自然规律",
+      "version": "B",
+      "anchors": [
+        "B164",
+        "AA III 127"
+      ],
+      "status": "verified-text",
+      "evidence_type": "T",
+      "rationale": "康德明确说特殊经验法则不能完全由范畴推导，须由经验认识。",
+      "source_refs": [
+        "KCPR-041"
+      ],
+      "revision_trigger": "与《原理分析论》对自然一般法则与特殊法则的区分交叉核对。"
+    },
+    {
+      "id": "Q-D16-02",
+      "kind": "OPEN_QUESTION",
+      "label": "M 段是否提供独立的时空／形式直观证明，还是主要补充 L 段的核心解释？",
+      "version": "B+secondary",
+      "anchors": [
+        "B160–164",
+        "AA III 125–127"
+      ],
+      "status": "open",
+      "evidence_type": "H",
+      "rationale": "Pendlebury 的结构性读法有文本依据，但 M 段明确给出普遍结论，故其证明角色仍有争议。",
+      "source_refs": [
+        "KCPR-041",
+        "KCPR-048"
+      ],
+      "revision_trigger": "对照 M 段的“只能是”与“因此”推论、脚注的“以此证明”措辞及 L 段的“谜底”措辞。"
     }
   ],
   "edges": [
@@ -1373,6 +1536,231 @@
         "仅凭“同一种自发性”即可完成整个演绎"
       ],
       "revision_trigger": "结合 B143、§24 和 §26 全段检验规则依赖的必然性。"
+    },
+    {
+      "id": "I-D16-E01",
+      "from": "B-D8-04",
+      "to": "P-D16-01",
+      "relation": "SUPPORTS",
+      "status": "reconstruction",
+      "version_scope": "B",
+      "anchor": "B159–160; AA III 124",
+      "warrant": "§26 明确提出范畴对感官对象连接法则的先天有效性为待解释目标。",
+      "alternatives": [
+        "将任务理解为从时空形式直接推导所有类别"
+      ],
+      "revision_trigger": "核对原版页图及 laws of combination 的上下文。"
+    },
+    {
+      "id": "I-D16-E02",
+      "from": "I-D16-01",
+      "to": "P-D16-01",
+      "relation": "INTERPRETS",
+      "status": "reconstruction",
+      "version_scope": "B+secondary",
+      "anchor": "B159–160; Pendlebury §§2–3",
+      "warrant": "Pendlebury 将连接法则解释为想象力综合的形式，而非后来证明的具体自然法则。",
+      "alternatives": [
+        "把连接法则读成《原理分析论》的先天自然规律"
+      ],
+      "revision_trigger": "逐段比较 §26 任务陈述与《原理分析论》的章节功能。"
+    },
+    {
+      "id": "I-D16-E03",
+      "from": "P-D16-02",
+      "to": "P-D16-04",
+      "relation": "SUPPORTS",
+      "status": "reconstruction",
+      "version_scope": "B",
+      "anchor": "B160; B163–164",
+      "warrant": "若知觉依赖经验领会综合，则 L 段的普遍链条需要说明这种综合如何依赖先验综合。",
+      "alternatives": [
+        "将经验知觉理解为无需综合的单纯接收"
+      ],
+      "revision_trigger": "对照康德的技术定义与 §22–24 的直观/知觉区别。"
+    },
+    {
+      "id": "I-D16-E04",
+      "from": "P-D16-03",
+      "to": "P-D16-04",
+      "relation": "REQUIRES",
+      "status": "reconstruction",
+      "version_scope": "B",
+      "anchor": "B152; B163–164",
+      "warrant": "Pendlebury 用 B152 的形象综合解释 L 段为何把想象力的综合与知性联系起来。",
+      "alternatives": [
+        "将两处文本视为彼此无关的论述"
+      ],
+      "revision_trigger": "核对 B152 与 B164 的术语及依赖关系。"
+    },
+    {
+      "id": "I-D16-E05",
+      "from": "P-D16-04",
+      "to": "C-D16-01",
+      "relation": "SUPPORTS",
+      "status": "reconstruction",
+      "version_scope": "B",
+      "anchor": "B163–164; AA III 127",
+      "warrant": "L 段从想象力的双重依赖过渡到一切可能知觉的普遍结论。",
+      "alternatives": [
+        "将末段仅理解为心理学描述，不含演绎性推论"
+      ],
+      "revision_trigger": "审查“da nun … so müssen”句法是否承载必然推论及其隐含前提。"
+    },
+    {
+      "id": "I-D16-E06",
+      "from": "P-D16-03",
+      "to": "O-D16-04",
+      "relation": "QUALIFIES",
+      "status": "contested",
+      "version_scope": "B+secondary",
+      "anchor": "B152; Pendlebury §4",
+      "warrant": "若把“依范畴”理解为形象综合本身已经进行范畴归摄，证明会预设待证结论。",
+      "alternatives": [
+        "把形象综合视为与知性完全无关的心理事件"
+      ],
+      "revision_trigger": "检验功能依赖是否可在不预设范畴适用的前提下说明。"
+    },
+    {
+      "id": "I-D16-E07",
+      "from": "O-D16-01",
+      "to": "Q-D16-02",
+      "relation": "SUPPORTS",
+      "status": "reconstruction",
+      "version_scope": "B",
+      "anchor": "B160–162; AA III 125–126",
+      "warrant": "M 段的排他性桥梁需要独立理由；这影响其是否足以单独承担证明。",
+      "alternatives": [
+        "认定形式直观的统一显然只能是范畴统一"
+      ],
+      "revision_trigger": "回接 §§17–20 与 §24，并核验原版页图。"
+    },
+    {
+      "id": "I-D16-E08",
+      "from": "O-D16-02",
+      "to": "P-D14-01",
+      "relation": "QUALIFIES",
+      "status": "reconstruction",
+      "version_scope": "B",
+      "anchor": "B162 footnote; AA III 126",
+      "warrant": "“同一种自发性”支持活动连续性，但不等于规则同一或普遍范围已经证明。",
+      "alternatives": [
+        "将同一自发性视为所有范畴有效性的充分条件"
+      ],
+      "revision_trigger": "与 D14 的 S26-24 及 §§19–20 交叉检查。"
+    },
+    {
+      "id": "I-D16-E09",
+      "from": "O-D16-03",
+      "to": "Q-D16-01",
+      "relation": "SUPPORTS",
+      "status": "reconstruction",
+      "version_scope": "B+secondary",
+      "anchor": "B164; Pendlebury §4",
+      "warrant": "Pendlebury 明确承认依赖关系的性质未被充分说明，故应将其单独列为开放问题。",
+      "alternatives": [
+        "把“依赖”当作无需说明的原文自明关系"
+      ],
+      "revision_trigger": "区分功能、构成、因果与规则依赖。"
+    },
+    {
+      "id": "I-D16-E10",
+      "from": "O-D16-04",
+      "to": "Q-D16-01",
+      "relation": "SUPPORTS",
+      "status": "reconstruction",
+      "version_scope": "B+secondary",
+      "anchor": "B152; Pendlebury §4",
+      "warrant": "循环风险要求依赖关系在不假定范畴归摄的前提下被说明。",
+      "alternatives": [
+        "直接把形象综合定义为范畴化直观"
+      ],
+      "revision_trigger": "检查功能解释是否提供独立的必要性根据。"
+    },
+    {
+      "id": "I-D16-E11",
+      "from": "O-D16-05",
+      "to": "C-D16-01",
+      "relation": "QUALIFIES",
+      "status": "contested",
+      "version_scope": "B",
+      "anchor": "B160; B163–164",
+      "warrant": "普遍结论需要每个可能知觉都必然实例化先验形象综合的全称前提。",
+      "alternatives": [
+        "以房屋与冻结水的两个例子代表所有可能经验"
+      ],
+      "revision_trigger": "明确写出并审查全称前提。"
+    },
+    {
+      "id": "I-D16-E12",
+      "from": "O-D16-06",
+      "to": "C-D16-01",
+      "relation": "QUALIFIES",
+      "status": "contested",
+      "version_scope": "B",
+      "anchor": "B162–163; AA III 126",
+      "warrant": "两个例子说明数量与因果，但不能独自证明完整范畴表。",
+      "alternatives": [
+        "从两例直接归纳全部范畴"
+      ],
+      "revision_trigger": "回接 §20 的判断功能与范畴表。"
+    },
+    {
+      "id": "I-D16-E13",
+      "from": "I-D16-02",
+      "to": "C-D16-01",
+      "relation": "QUALIFIES",
+      "status": "reconstruction",
+      "version_scope": "B",
+      "anchor": "B164; AA III 127",
+      "warrant": "结论限定于现象的连接与一般法则性，不包括从范畴完全推导所有特殊经验法则。",
+      "alternatives": [
+        "将结论扩展为先天推导全部经验物理学规律"
+      ],
+      "revision_trigger": "与《原理分析论》的法则区分交叉核对。"
+    },
+    {
+      "id": "I-D16-E14",
+      "from": "I-D16-01",
+      "to": "Q-D16-02",
+      "relation": "INTERPRETS",
+      "status": "reconstruction",
+      "version_scope": "B+secondary",
+      "anchor": "B161–164; Pendlebury §§3.2–4",
+      "warrant": "Pendlebury 把核心解释工作分配给 L 段，但 M 段仍有显式推论和普遍结论。",
+      "alternatives": [
+        "M 段必然是唯一主证明",
+        "M 段必然只是无关插图"
+      ],
+      "revision_trigger": "逐句比较 M 的排他性推论与 L 的“谜底”措辞。"
+    },
+    {
+      "id": "I-D16-E15",
+      "from": "Q-D16-01",
+      "to": "O-D13-02",
+      "relation": "QUALIFIES",
+      "status": "reconstruction",
+      "version_scope": "B+secondary",
+      "anchor": "B152; B163–164",
+      "warrant": "想象力—知性依赖仍是 D13 已标记的开放缺口，D16 将其拆成具体依赖类型与非循环条件。",
+      "alternatives": [
+        "把功能依赖视为已经充分解释必要性"
+      ],
+      "revision_trigger": "在后续研究中提出可反驳的依赖模型。"
+    },
+    {
+      "id": "I-D16-E16",
+      "from": "Q-D16-02",
+      "to": "I-D12-03",
+      "relation": "QUALIFIES",
+      "status": "reconstruction",
+      "version_scope": "B",
+      "anchor": "B160–164; AA III 125–127",
+      "warrant": "形式直观桥接与想象力依赖应分别审计，不能以 L 段重排证明负担为由直接删除 M 段的问题。",
+      "alternatives": [
+        "M 与 L 只能有一个具论证作用"
+      ],
+      "revision_trigger": "完成 B 原版页图核验与独立内容审查。"
     }
   ]
 }
