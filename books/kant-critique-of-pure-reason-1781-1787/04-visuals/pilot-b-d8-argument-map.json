@@ -1,7 +1,7 @@
 {
   "schema_version": "0.1",
   "status": "PARTIAL_ARGUMENT_MAP_TEXT_CHECKED_NOT_INDEPENDENTLY_AUDITED_OR_RENDERED",
-  "note": "D8 的有界论证图。A 版 A116-A130 页图已目视检查；B 版 AA III 115-129 为学术转录核读，BBAW B 版原版页图未目视核验。边标记为原文关系或解释性重构；不代表独立审查或视觉验收完成。 D14 supplements the D13 Pendlebury route with the AA III 126 same-spontaneity footnote, McLear's two-unity reading, Onof's content/genesis distinction, and the universal-scope test. The graph remains unrendered and independently unaudited.",
+  "note": "D8 的有界论证图。A 版 A116-A130 页图已目视检查；B 版 AA III 115-129 为学术转录核读，BBAW B 版原版页图未目视核验。边标记为原文关系或解释性重构；不代表独立审查或视觉验收完成。 D14 supplements the D13 Pendlebury route with the AA III 126 same-spontaneity footnote, McLear's two-unity reading, Onof's content/genesis distinction, and the universal-scope test. The graph remains unrendered and independently unaudited. D16 adds a primary-text dependency-semantics audit: the B162 footnote explicitly claims to prove necessary conformity; AA III 127 specifies understanding-dependence for unity and sensibility-dependence for manifold. The graph distinguishes this candidate rule-governance reading from generic property transfer and circularity risks. Source evidence is transcription-level; BBAW facsimile review remains pending.",
   "nodes": [
     {
       "id": "A-D8-01",
@@ -622,6 +622,119 @@
         "KCPR-050"
       ],
       "revision_trigger": "Verify against full article before treating the distinction or its objections as fully audited."
+    },
+    {
+      "id": "P-D16-01",
+      "kind": "PREMISE",
+      "label": "B152：形象综合区别于知性综合，但想象力的自发性依统觉统一先天地规定感性形式",
+      "version": "B",
+      "anchors": [
+        "B150–152",
+        "AA III 119–120"
+      ],
+      "status": "verified-transcription",
+      "evidence_type": "T",
+      "rationale": "§24 把形象综合置于感性与自发性之间，并称其为知性对感性的作用；这建立了连接，但仍需解释其范畴依赖是否非循环。",
+      "source_refs": [
+        "KCPR-052",
+        "KCPR-048"
+      ],
+      "revision_trigger": "核对 BBAW 原页；与 B143 的范畴/判断功能论证逐句对照。"
+    },
+    {
+      "id": "P-D16-02",
+      "kind": "PREMISE",
+      "label": "B162 脚注明确宣称：经验领会综合必然符合统觉综合；理由涉及同一种自发性",
+      "version": "B",
+      "anchors": [
+        "B162 footnote",
+        "AA III 126 footnote"
+      ],
+      "status": "verified-transcription",
+      "evidence_type": "T",
+      "rationale": "原文先写“Auf solche Weise wird bewiesen”，再说想象力与知性名义下结合杂多的是同一种自发性；不能把它弱化为单纯共同来源。",
+      "source_refs": [
+        "KCPR-052",
+        "KCPR-051"
+      ],
+      "revision_trigger": "核对 B162 原版脚注版面，并审查共同自发性如何支撑统一规则的必然符合。"
+    },
+    {
+      "id": "P-D16-03",
+      "kind": "PREMISE",
+      "label": "B164：想象力在统一方面依赖知性、在领会杂多方面依赖感性；全称结论限定为现象的连接",
+      "version": "B",
+      "anchors": [
+        "B163–164",
+        "AA III 127"
+      ],
+      "status": "verified-transcription",
+      "evidence_type": "T",
+      "rationale": "原文给出非对称依赖结构，随后从所有可能知觉依赖领会综合、领会综合依赖先验综合推出范畴的普遍范围。",
+      "source_refs": [
+        "KCPR-052",
+        "KCPR-048"
+      ],
+      "revision_trigger": "检验“依赖”是构成性的统一规则依赖，还是较弱的功能/前提关系。"
+    },
+    {
+      "id": "I-D16-01",
+      "kind": "INTERPRETATION",
+      "label": "统一规则依赖：感性提供杂多，想象力联结杂多，而范畴相关的统一形式依赖知性",
+      "version": "B+secondary",
+      "anchors": [
+        "B152",
+        "B162 footnote",
+        "B164"
+      ],
+      "status": "reconstruction",
+      "evidence_type": "I",
+      "rationale": "此读法比“两个综合只是同一活动来源”更能解释康德的必然性主张，也不把知性的全部属性转移给想象力；但必须证明该规则依赖确实非循环且必然。",
+      "source_refs": [
+        "KCPR-048",
+        "KCPR-052"
+      ],
+      "revision_trigger": "独立检查这一读法是否忠实于 AA III 127 的句法，是否偷偷预设经验直观已被范畴规定。"
+    },
+    {
+      "id": "O-D16-01",
+      "kind": "OBJECTION",
+      "label": "一般前提依赖不足以推出规则继承；若形象综合已被定义为范畴化，则论证可能循环",
+      "version": "B+secondary",
+      "anchors": [
+        "B152",
+        "B163–164",
+        "Pendlebury 2026 §§3–4"
+      ],
+      "status": "contested",
+      "evidence_type": "C",
+      "rationale": "Pendlebury 指出仅仅预设另一种综合，不会自动传递先验性等属性；另一方面，康德文本对统一/杂多的非对称依赖比一般预设关系更具体。",
+      "source_refs": [
+        "KCPR-048",
+        "KCPR-052"
+      ],
+      "revision_trigger": "分别检验弱前提依赖、统一规则依赖与循环定义三种解释，不把任一种提前裁定为事实。"
+    },
+    {
+      "id": "Q-D16-01",
+      "kind": "OPEN_QUESTION",
+      "label": "AA III 127 的统一规则依赖是否提供了非循环且必然的范畴桥梁？",
+      "version": "B",
+      "anchors": [
+        "B143",
+        "B150–152",
+        "B162 footnote",
+        "B163–164"
+      ],
+      "status": "contested",
+      "evidence_type": "H",
+      "rationale": "原文明确主张必要符合并给出统一/杂多的非对称依赖；仍需说明范畴相关统一如何构成想象力综合的规则而不预设结论。",
+      "source_refs": [
+        "KCPR-048",
+        "KCPR-051",
+        "KCPR-052"
+      ],
+      "revision_trigger": "完成原版扫描核验和独立内容审查后，再判断该桥梁是否充分或存在循环。"
     }
   ],
   "edges": [
@@ -1174,6 +1287,92 @@
         "The two accounts are identical in every argumentative commitment"
       ],
       "revision_trigger": "Compare the full 2015 article before making strong claims about continuity or revision."
+    },
+    {
+      "id": "B-D16-E01",
+      "from": "P-D16-01",
+      "to": "I-D16-01",
+      "relation": "SUPPORTS",
+      "status": "reconstruction",
+      "version_scope": "B",
+      "anchor": "B150–152; AA III 119–120",
+      "warrant": "§24 把形象综合描述为想象力对感性的自发规定，并称其为知性对感性的作用；这提供统一规则依赖的文本起点。",
+      "alternatives": [
+        "把形象综合完全等同于知性综合",
+        "把想象力视为完全独立于知性的感性活动"
+      ],
+      "revision_trigger": "核验该作用是否在不预设范畴应用的情况下被解释。"
+    },
+    {
+      "id": "B-D16-E02",
+      "from": "P-D16-02",
+      "to": "I-D16-01",
+      "relation": "SUPPORTS",
+      "status": "reconstruction",
+      "version_scope": "B",
+      "anchor": "B162 footnote; AA III 126",
+      "warrant": "康德明确声称经验领会综合必然符合统觉综合；同一自发性是其明示解释，而非仅仅历史背景。",
+      "alternatives": [
+        "将脚注只读成两个能力有共同来源"
+      ],
+      "revision_trigger": "检查共同自发性是否足以支撑统一规则的必然符合。"
+    },
+    {
+      "id": "B-D16-E03",
+      "from": "P-D16-03",
+      "to": "I-D16-01",
+      "relation": "SUPPORTS",
+      "status": "reconstruction",
+      "version_scope": "B",
+      "anchor": "B163–164; AA III 127",
+      "warrant": "康德把依赖限定为统一方面依赖知性、杂多方面依赖感性，提供了比一般前提关系更精确的结构。",
+      "alternatives": [
+        "把想象力理解为从知性继承所有属性"
+      ],
+      "revision_trigger": "逐词检验“vom Verstande der Einheit ... und von der Sinnlichkeit der Mannigfaltigkeit nach”。"
+    },
+    {
+      "id": "B-D16-E04",
+      "from": "I-D16-01",
+      "to": "O-D16-01",
+      "relation": "REPLIES_TO",
+      "status": "contested",
+      "version_scope": "B+secondary",
+      "anchor": "AA III 127; Pendlebury 2026 §§3–4",
+      "warrant": "统一规则依赖回应一般属性传递批评，但仍可能在“依范畴”的定义中预设结论。",
+      "alternatives": [
+        "一般依赖关系足以自动传递范畴属性"
+      ],
+      "revision_trigger": "独立审查该解释是否循环。"
+    },
+    {
+      "id": "B-D16-E05",
+      "from": "O-D16-01",
+      "to": "Q-D16-01",
+      "relation": "SUPPORTS",
+      "status": "contested",
+      "version_scope": "B+secondary",
+      "anchor": "B152; B163–164",
+      "warrant": "弱依赖与循环定义是两个不同风险，需分别测试。",
+      "alternatives": [
+        "已证明康德循环",
+        "已证明康德论证充分"
+      ],
+      "revision_trigger": "不把未决桥接问题写成决定性反例。"
+    },
+    {
+      "id": "B-D16-E06",
+      "from": "I-D16-01",
+      "to": "Q-D16-01",
+      "relation": "QUALIFIES",
+      "status": "reconstruction",
+      "version_scope": "B",
+      "anchor": "B162 footnote; B163–164",
+      "warrant": "非对称依赖是当前最有文本根据的候选解释，但尚未达到最终验收。",
+      "alternatives": [
+        "仅凭“同一种自发性”即可完成整个演绎"
+      ],
+      "revision_trigger": "结合 B143、§24 和 §26 全段检验规则依赖的必然性。"
     }
   ]
 }
