@@ -1336,6 +1336,84 @@
         "KCPR-054"
       ],
       "revision_trigger": "在 D21 模型 A/B/C 中检验全称范围与连接限定的相容性，不允许以空间例子替代一般证明。"
+    },
+    {
+      "id": "P-D24-01",
+      "kind": "PREMISE",
+      "label": "A524/B552：任何在其界限内被直观的空间区域都可无限分割；这不是无界空间整体已经被分解生成的证明",
+      "version": "A+B",
+      "anchors": [
+        "A524/B552",
+        "A525/B553"
+      ],
+      "status": "primary_transcription_checked",
+      "evidence_type": "P",
+      "rationale": "区分有界空间区域的无限内部分割与先验感性论中整个无限空间已给定的表象；A 逐页校对转录已读，B 原版页图未核。",
+      "source_refs": [
+        "KCPR-056"
+      ],
+      "revision_trigger": "目视核验 A/B 原版页图并核对 bounded space 的原文限定。"
+    },
+    {
+      "id": "O-D25-01",
+      "kind": "OBJECTION",
+      "label": "Onof 的第二层异议：分解回溯把部分作为整体的内部条件；无限空间表象却是整体先于各特定部分",
+      "version": "A+B",
+      "anchors": [
+        "A513/B541",
+        "A25/B39–40",
+        "Onof 2023 §2.1"
+      ],
+      "status": "contested",
+      "evidence_type": "I",
+      "rationale": "对分解综合的反对不只来自整体的有界性；还来自“部分作为回溯中的条件”与“空间整体先于部分”的优先性是否同一。需区分操作顺序和先验表象次序。",
+      "source_refs": [
+        "KCPR-049",
+        "KCPR-056"
+      ],
+      "revision_trigger": "若可证明两种优先属于不同层级而不相冲突，应缩小异议；不能直接宣布逻辑矛盾。"
+    },
+    {
+      "id": "Q-D25-01",
+      "kind": "OPEN_QUESTION",
+      "label": "从有界空间区域可无限分割到无界空间整体作为先天无限量被给予，缺失什么独立且非循环的 T2 推论？",
+      "version": "A+B",
+      "anchors": [
+        "A524–526/B552–554",
+        "A25/B39–40",
+        "B160–161 note"
+      ],
+      "status": "open",
+      "evidence_type": "I",
+      "rationale": "有限有界区域的无限可分性与无限外向延展、开放视域、无限给定量在逻辑上不同。Rosefeldt 的开放视域假说可能提供候选解释，但正式全文尚未核读。",
+      "source_refs": [
+        "KCPR-056",
+        "KCPR-054",
+        "KCPR-049"
+      ],
+      "revision_trigger": "获得 Rosefeldt 正式全文、跨域前提与完整空间整体的关系之直接原文证据。"
+    },
+    {
+      "id": "I-D25-01",
+      "kind": "INTERPRETATION",
+      "label": "D25 P25-A/B/C：有界分解、图形生成背景、分解视域+构成综合+范畴连接分别解释不同目标，不能互代",
+      "version": "A+B+secondary",
+      "anchors": [
+        "A25/B39–40",
+        "A524/B552",
+        "B160–164",
+        "D25"
+      ],
+      "status": "researcher_countermodel",
+      "evidence_type": "I",
+      "rationale": "P25-A 只证明有界区域可分；P25-B 可能由构图显示空间视域；P25-C 假设分解—构成—范畴连接三层兼容。它们是研究者的可否证模型，而非康德本人命题或竞争文献的完整共识。",
+      "source_refs": [
+        "KCPR-049",
+        "KCPR-054",
+        "KCPR-055",
+        "KCPR-056"
+      ],
+      "revision_trigger": "逐项否证 H/G/P/C 解释目标，检验 T2/T3/T4/T5，确认 Rosefeldt/Wells 原文证据等级。"
     }
   ],
   "edges": [
@@ -2591,6 +2669,104 @@
         "空间统一解释足以解决 D21 所有知觉量词问题"
       ],
       "revision_trigger": "用三模型否证条件独立压力测试 R22-04。"
+    },
+    {
+      "id": "I-D25-E01",
+      "from": "P-D24-01",
+      "to": "O-D22-01",
+      "relation": "QUALIFIES",
+      "status": "reconstruction",
+      "version_scope": "A+B",
+      "anchor": "A524/B552; Onof 2023",
+      "warrant": "有界空间也可无限分割，故 Onof 域转换异议不得表述为空间绝不能分解。",
+      "alternatives": [
+        "A524已直接证明无界空间整体生成"
+      ],
+      "revision_trigger": "核 A/B 页图；不可偷换 bounded D2 为 unbounded D3。"
+    },
+    {
+      "id": "I-D25-E02",
+      "from": "O-D25-01",
+      "to": "P-D24-01",
+      "relation": "QUALIFIES",
+      "status": "contested",
+      "version_scope": "A+B+secondary",
+      "anchor": "A513/B541; A524/B552; Onof 2023",
+      "warrant": "分割有界空间本身不能回答部分条件方向与空间整体表象优先的兼容性。",
+      "alternatives": [
+        "两种优先分别属于操作与表象不同层级，因此完全相容"
+      ],
+      "revision_trigger": "将条件与优先性概念形式化后复核。"
+    },
+    {
+      "id": "I-D25-E03",
+      "from": "O-D25-01",
+      "to": "Q-D25-01",
+      "relation": "SUPPORTS",
+      "status": "reconstruction",
+      "version_scope": "A+B",
+      "anchor": "A513/B541; A25/B39–40",
+      "warrant": "部分条件顺序未解决时，从D2到D3的桥接仍有缺口。",
+      "alternatives": [
+        "Rosefeldt 能提供与整体先于部分完全相容的非循环解释"
+      ],
+      "revision_trigger": "直接核读 Rosefeldt 正式全文。"
+    },
+    {
+      "id": "I-D25-E04",
+      "from": "I-D22-01",
+      "to": "Q-D25-01",
+      "relation": "REQUIRES",
+      "status": "reconstruction",
+      "version_scope": "A+B",
+      "anchor": "A505/B533; A524/B552; B160 note",
+      "warrant": "Rosefeldt 的开放视域重构若旨在解释无限空间给定，必须跨越有界分解和无界整体的目标差异。",
+      "alternatives": [
+        "其解释目标仅为开放视域而非无限给定量"
+      ],
+      "revision_trigger": "澄清原作者的解释目标。"
+    },
+    {
+      "id": "I-D25-E05",
+      "from": "Q-D25-01",
+      "to": "Q-D22-01",
+      "relation": "REQUIRES",
+      "status": "reconstruction",
+      "version_scope": "A+B",
+      "anchor": "B160–164",
+      "warrant": "即使无限空间的先天视域得到解释，仍须独立说明范畴对知觉连接的全称有效性。",
+      "alternatives": [
+        "将空间无限性当作所有范畴有效性的直接证明"
+      ],
+      "revision_trigger": "对 §20、§24、§26 做非循环桥接审查。"
+    },
+    {
+      "id": "I-D25-E06",
+      "from": "I-D25-01",
+      "to": "I-D22-01",
+      "relation": "QUALIFIES",
+      "status": "contested",
+      "version_scope": "A+B+secondary",
+      "anchor": "D23/D25; Onof/Rosefeldt/Wells",
+      "warrant": "组合性几何构图与分解活动可能针对不同的目标；机制不可替代性须通过可反驳反模型比较。",
+      "alternatives": [
+        "只要一种机制可能说明开放视域就已证明它必然且唯一"
+      ],
+      "revision_trigger": "以 P25-A/B/C 的否证条件测试。"
+    },
+    {
+      "id": "I-D25-E07",
+      "from": "I-D25-01",
+      "to": "Q-D25-01",
+      "relation": "QUALIFIES",
+      "status": "reconstruction",
+      "version_scope": "A+B",
+      "anchor": "A524/B552; A25/B39–40",
+      "warrant": "将有限可分、潜在延展、开放背景、无限已给定分别作为不同说明目标。",
+      "alternatives": [
+        "四种无限含义等同"
+      ],
+      "revision_trigger": "逐项检查独立原典依据。"
     }
   ]
 }
