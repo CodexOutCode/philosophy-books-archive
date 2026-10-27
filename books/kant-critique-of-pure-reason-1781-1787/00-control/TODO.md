@@ -53,7 +53,9 @@
 
 | K34 | P1 | D24 有界空间与无限空间的三论域转移审计 | K29,K32,K33 | d24-bounded-space-vs-infinite-space-domain-transfer.md、d24-bounded-space-domain-transfer-ledger.csv、KCPR-056 | 以 A505、A513、A523–526 分别标明经验物体 D1、有界空间区域 D2、无限纯空间整体 D3；检验有界给定和整体—部分条件方向两个不同的 Onof 异议 | IN_PROGRESS | A524/B552 直接支持有界空间无限可分；D25 补核 Onof 2023 的第二层异议（部分作为分解中的条件 vs 空间整体先于部分）；现有账本 R24-01–R24-06，T2 仍未证成 | 进一步核 Rosefeldt 正式全文和 B 原版页图，并检验操作优先、表象优先和先验条件优先是否被偷换 |
 
-| K35 | P1 | D25 分解综合的整体—部分优先关系与三反模型测试 | K32,K33,K34 | d25-part-whole-priority-vs-decomposition.md、d25-priority-and-decomposition-countermodel-ledger.csv、R25-01–R25-06、Onof 2023 | 区分有界区域无限可分、无限外延与无限给定空间；分别检验 Onof 的界限前提及部分作为条件的方向；P25-A/B/C 有可否证条件 | IN_PROGRESS | 核读 Onof 2023 开放全文和 A513、A524–526 校对转录；建立 P25-A（有界可分）、B（构图背景）、C（分解+构成+范畴）三个竞争模型，均未证明 | 取得 Rosefeldt 正式全文、逐句核对 A513/B541 的条件词组，验证 P25 模型有无独立非循环桥接；与 K29 原版页图和独立审查衔接 |
+| K35 | P1 | D25 分解综合的整体—部分优先关系与三反模型测试 | K32,K33,K34 | d25-part-whole-priority-vs-decomposition.md、d25-priority-and-decomposition-countermodel-ledger.csv、R25-01–R25-06、Onof 2023 | 区分有界区域无限可分、无限外延与无限给定空间；分别检验 Onof 的界限前提、部分作为条件的方向，以及 Rosefeldt 构成综合对 local/world-unity 的解释 | IN_PROGRESS | D25 三反模型仍开放；D26 新核读 SEP 2026 版，明确 Rosefeldt 还有 local/world 两种构成性统一要求，不应被误读为只有分解综合 | Rosefeldt 原出版社全文、Sutherland 2021 相关论证及 B 原版页图待核；比较 P25-B/C 对 H 与 world-unity 的不同说明义务 |
+
+| K36 | P1 | D26 Rosefeldt 双综合与 world-unity：分解、局部构成、整体构成及范畴普遍性的四桥审计 | K29,K32,K34,K35 | d26-rosefeldt-world-unity-two-syntheses.md、d26-world-unity-and-composing-synthesis-ledger.csv、KCPR-057、图谱 D26 节点 | 分别检验 D→H、U-local→U-world、S-world→范畴、范畴→B164 知觉连接全称；保持 Rosefeldt 未直读原论文的证据边界和可否证反模型 | IN_PROGRESS | SEP 2026-10-24 §1.5 正式 HTML 已核读：Rosefeldt 二手重构同时涉及有限区域及 world-unity 的构成综合。R26-01–07 入账，图谱增加 4 节点/6 边，尚无内容独立验收 | 合法取得 Rosefeldt 原论文并比对；核 Sutherland 2021 ch.5 未定对象问题；逐项从 B §§17–20、§24、§26 非循环论证范畴必要性并测试 B164 全称域 |
 
 ## 固定阶段终点
 
