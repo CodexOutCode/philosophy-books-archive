@@ -49,3 +49,12 @@
 - 网页可取得帕德博恩完整manifest但在读取特定Canvas URI时返回不可访问。
 - BSB manifest直接网页请求失败；网站viewer为JavaScript应用，文字工具不能看完整画面。
 - 1786全书PDF（约40MB）超出网页工具抓取上限；**已改从第一部分25页分章PDF实际逐页截图印页12–17**。尚未执行OCR，未下载全书或复制扫描入仓库。
+
+## 2026-10-28 另外两份1785年原版数字化目录
+
+下述属于**不同持有机构**的初版扫描候选（馆藏元数据），不能因为“Google Books”同一平台就认定独立影像已经核过：
+
+- **根特大学（Ghent University）馆藏**：J. F. Hartknoch, 1785, 128页，2008-02-14数字化；Google Books ID `f3MPAAAAQAAJ`，[书目入口](https://books.google.com/books/about/Grundlegung_zur_Metaphysik_der_Sitten.html?id=f3MPAAAAQAAJ)。查到1785年版书目，但经网页工具直接访问 `?id=...&pg=PA13` 时没有获得可辨识印页图像。
+- **纽约公共图书馆（NYPL）馆藏**：J. F. Hartknoch, 1785, 128页，2007-09-14数字化；Google Books ID `sVoNAAAAYAAJ`，[书目入口](https://books.google.com/books/about/Grundlegung_zur_Metaphysik_der_Sitten.html?id=sVoNAAAAYAAJ)。同样只完成目录核验，`PA13`图像当前不可读。
+- 书目多样化不等于文本校勘独立性，且不能用“1785年元数据”替代实际版本题名页、印页和字形。二者在取得可见扫描前均保持 `metadata_only`。
+- 下轮应首先考虑馆藏自己的公开接口/下载路径；若可从这些馆藏得到13/14/17页图像，再与已核Paderborn1786印本作双侧D3核验。
