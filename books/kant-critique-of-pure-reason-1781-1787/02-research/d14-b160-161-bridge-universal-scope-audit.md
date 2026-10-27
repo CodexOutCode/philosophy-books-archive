@@ -191,3 +191,8 @@ Kim（2023）把纯粹数学与一般自然科学视为合成先天认识的关�
 - Christian Onof & Dennis Schulting (2015), “Space as Form of Intuition and as Formal Intuition,” *Philosophical Review* 124(1):1–58：https://doi.org/10.1215/00318108-2812650。当前核对元数据和摘要。
 - Christian Onof (2023), “The Unicity, Infinity and Unity of Space,” *Kantian Review* 28(2):273–295：https://doi.org/10.1017/S1369415423000109。Cambridge Core 开放获取全文已读。
 - Stanford Encyclopedia of Philosophy, “Kantian Conceptualism/Nonconceptualism,” Fall 2025 archive：https://plato.stanford.edu/archives/fall2025/entries/kant-conceptualism/
+
+
+## D15 后续链接｜三路线比较
+
+D15 将 McLear 的两种统一、Onof 的内容/生成条件区分与 Pendlebury 对 BD2 的整体结构重构放入同一矩阵，避免把它们误当成同一个问题的互斥答案。详见 [D15 三路线比较备忘录](d15-mclear-onof-pendlebury-comparison.md) 和 [结构化比较 CSV](../01-sources/pilot-b-section26-three-route-comparison.csv)。
