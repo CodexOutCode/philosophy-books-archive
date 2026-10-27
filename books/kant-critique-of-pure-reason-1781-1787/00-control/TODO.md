@@ -51,6 +51,8 @@
 
 | K33 | P1 | D23 Wells 分解综合不可替代性、几何构造与无限性四目标压力测试 | K31,K32 | d23-wells-decomposition-necessity-test.md、d23-infinity-decomposition-necessity-ledger.csv、KCPR-055、A25/B39、A163/B204、B160–164 | 分开无限被给予 G、空间视域 H、潜在可扩展 P 与范畴连接 C；分别测试 Wells 的必要性挑战与 Onof 的域转换异议；每项有反证条件与访问等级 | IN_PROGRESS | 已核读 Wells 作者研究说明和会议摘要，未直接完成草稿 PDF 全文审读；新增 R23-01–R23-06 与 N1/N2/N3 竞争模型；Rosefeldt 正式全文也尚未直读核实 | 获得可核验作者稿；逐句核 A25/B39–40、A163/B204、A505/B533、B160–164 的原版/学术转录；判断组合构造只解释 P 还是也解释 G/H，保持 PR Draft |
 
+| K34 | P1 | D24 有界空间与无限空间的三论域转移审计 | K29,K32,K33 | d24-bounded-space-vs-infinite-space-domain-transfer.md、d24-bounded-space-domain-transfer-ledger.csv、KCPR-056 | 以 A505、A513、A523–526 原文分别标明经验物体 D1、有界空间区域 D2、无限纯空间整体 D3；明确 T1/T2/T3/T4 的许可证、反对意见、否证条件和证据等级 | IN_PROGRESS | 直接核读 A524/B552 有界空间无限可分、A525/B553 身体可分性依赖空间：修正“分解不能用于空间”的过强表述；仍未证明有界区域分割→无限空间整体被给予，也未解决 B164 范畴普遍性 | 独立审查 T2 与 R22-01 的范围限定；仍需 Rosefeldt 正式全文、B 原版页图、全链充分性验收；不自动合并 PR |
+
 ## 固定阶段终点
 
 本阶段目标是建立研究工作台和明确下一项原典核验任务；不宣称完成全书校勘、全书翻译或现代研究系统综述。遇到新问题时新增 TODO，不扩大已冻结批次。
