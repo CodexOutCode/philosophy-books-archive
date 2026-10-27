@@ -1,7 +1,7 @@
 {
   "schema_version": "0.1",
   "status": "PARTIAL_ARGUMENT_MAP_TEXT_CHECKED_NOT_INDEPENDENTLY_AUDITED_OR_RENDERED",
-  "note": "D8 的有界论证图。A 版 A116-A130 页图已目视检查；B 版 AA III 115-129 为学术转录核读，BBAW B 版原版页图未目视核验。边标记为原文关系或解释性重构；不代表独立审查或视觉验收完成。 D14 supplements the D13 Pendlebury route with the AA III 126 same-spontaneity footnote, McLear's two-unity reading, Onof's content/genesis distinction, and the universal-scope test. The graph remains unrendered and independently unaudited. D16 adds a primary-text dependency-semantics audit: the B162 footnote explicitly claims to prove necessary conformity; AA III 127 specifies understanding-dependence for unity and sensibility-dependence for manifold. The graph distinguishes this candidate rule-governance reading from generic property transfer and circularity risks. Source evidence is transcription-level; BBAW facsimile review remains pending. D17 refines the broad M/L labels into J/A/M/E/L, audits the exclusive formal-intuition bridge separately from the imagination-understanding dependency, and records the universal-scope and circularity risks. The graph remains unrendered and independently unaudited. D17's J/A/M/E/L segmentation is now represented by text-anchor nodes. D19 adds Laiho's scope challenge: immediate particularization vs successive apprehensive synthesis; the universal category claim remains explicit but is qualified by 'insofar as connected'. The graph is still not rendered or independently audited.",
+  "note": "D8 的有界论证图。A 版 A116-A130 页图已目视检查；B 版 AA III 115-129 为学术转录核读，BBAW B 版原版页图未目视核验。边标记为原文关系或解释性重构；不代表独立审查或视觉验收完成。 D14 supplements the D13 Pendlebury route with the AA III 126 same-spontaneity footnote, McLear's two-unity reading, Onof's content/genesis distinction, and the universal-scope test. The graph remains unrendered and independently unaudited. D16 adds a primary-text dependency-semantics audit: the B162 footnote explicitly claims to prove necessary conformity; AA III 127 specifies understanding-dependence for unity and sensibility-dependence for manifold. The graph distinguishes this candidate rule-governance reading from generic property transfer and circularity risks. Source evidence is transcription-level; BBAW facsimile review remains pending. D17 refines the broad M/L labels into J/A/M/E/L, audits the exclusive formal-intuition bridge separately from the imagination-understanding dependency, and records the universal-scope and circularity risks. The graph remains unrendered and independently unaudited. D17's J/A/M/E/L segmentation is now represented by text-anchor nodes. D19 adds Laiho's scope challenge: immediate particularization vs successive apprehensive synthesis; the universal category claim remains explicit but is qualified by 'insofar as connected'. The graph is still not rendered or independently audited.\nD22: decomposing-synthesis/infinite-space competing interpretation added with source-access caveat KCPR-054; full Rosefeldt text not verified, original B facsimile pending. Not independent scholarly or visual acceptance.",
   "nodes": [
     {
       "id": "A-D8-01",
@@ -1260,6 +1260,82 @@
         "KCPR-053"
       ],
       "revision_trigger": "Compare Laiho, McLear and Pendlebury against the same B160/B162/B164/B165 textual sequence."
+    },
+    {
+      "id": "I-D22-01",
+      "kind": "INTERPRETATION",
+      "label": "Rosefeldt：以分解性综合解释无限空间视域，区别于由部分构成整体的综合",
+      "version": "A+B+secondary",
+      "anchors": [
+        "A505/B533",
+        "B160–161/AA III 125",
+        "Rosefeldt 2022"
+      ],
+      "status": "reconstruction",
+      "evidence_type": "I",
+      "rationale": "从第二二律背反的分解性综合出发，说明无限空间整体相对于有限划分的视域性；出版社正式全文未核读，主要依据摘要与 SEP 详细解读。",
+      "source_refs": [
+        "KCPR-054",
+        "KCPR-052"
+      ],
+      "revision_trigger": "合法核读 Rosefeldt 全文，并检验是否把给定经验现象的分解不当移用到纯空间。"
+    },
+    {
+      "id": "O-D22-01",
+      "kind": "OBJECTION",
+      "label": "Onof：分解性综合在第二二律背反以已给定现象为前提，未必适用于纯粹无限空间本身",
+      "version": "A+B+secondary",
+      "anchors": [
+        "A505/B533",
+        "B160–161",
+        "Onof 2023"
+      ],
+      "status": "contested",
+      "evidence_type": "C",
+      "rationale": "经验直观中的给定物质整体与纯空间不是同一种给定对象；要求显式说明理论域转换。",
+      "source_refs": [
+        "KCPR-049",
+        "KCPR-054"
+      ],
+      "revision_trigger": "核验 A505/B533、A523–526/B551–554 及 Onof 2023 的相关段落。"
+    },
+    {
+      "id": "Q-D22-01",
+      "kind": "OPEN_QUESTION",
+      "label": "如何从先于概念的分解性综合过渡到构成性综合及范畴统一而不循环？",
+      "version": "B+secondary",
+      "anchors": [
+        "B160–161",
+        "AA III 125",
+        "Rosefeldt 2022"
+      ],
+      "status": "open",
+      "evidence_type": "H",
+      "rationale": "解释无限空间作为视域的给予，不等于已经证明所有确定空间对象或全部经验知觉的范畴必然性。",
+      "source_refs": [
+        "KCPR-054",
+        "KCPR-052"
+      ],
+      "revision_trigger": "分别检验 D22 假说 R22-02–R22-04，回接 §§17–20、§24、§26。"
+    },
+    {
+      "id": "O-D22-02",
+      "kind": "OBJECTION",
+      "label": "开放空间视域的解释不能自行证明 B164 对一切可能知觉连接的全称范畴有效性",
+      "version": "B",
+      "anchors": [
+        "B163–164",
+        "AA III 127",
+        "D21 three models"
+      ],
+      "status": "contested",
+      "evidence_type": "C",
+      "rationale": "空间整体如何直观、综合规则为何必然范畴化、全体经验知觉之连接均受范畴支配是不同的证明目标。",
+      "source_refs": [
+        "KCPR-052",
+        "KCPR-054"
+      ],
+      "revision_trigger": "在 D21 模型 A/B/C 中检验全称范围与连接限定的相容性，不允许以空间例子替代一般证明。"
     }
   ],
   "edges": [
@@ -2445,6 +2521,76 @@
         "Treat §27 as closing the D19 question"
       ],
       "revision_trigger": "Independent review of the layered model."
+    },
+    {
+      "id": "I-D22-E01",
+      "from": "I-D22-01",
+      "to": "O-D22-01",
+      "relation": "QUALIFIES",
+      "status": "contested",
+      "version_scope": "A+B+secondary",
+      "anchor": "A505/B533; Onof 2023",
+      "warrant": "分解性综合的原文以给定现象为对象，转用到无限空间整体仍需额外论证。",
+      "alternatives": [
+        "同名综合可无条件跨域使用"
+      ],
+      "revision_trigger": "核对原典语境并说明域转换条件。"
+    },
+    {
+      "id": "I-D22-E02",
+      "from": "I-D22-01",
+      "to": "Q-D22-01",
+      "relation": "REQUIRES",
+      "status": "reconstruction",
+      "version_scope": "B+secondary",
+      "anchor": "B160–161; Rosefeldt 2022",
+      "warrant": "即使分解性综合解释了无限视域，还需要构成性综合与范畴统一来说明对象的连接。",
+      "alternatives": [
+        "分解性综合自身已经完成完整范畴演绎"
+      ],
+      "revision_trigger": "直接核对 Rosefeldt 原文的两类综合过渡。"
+    },
+    {
+      "id": "I-D22-E03",
+      "from": "O-D22-01",
+      "to": "Q-D22-01",
+      "relation": "QUALIFIES",
+      "status": "contested",
+      "version_scope": "A+B+secondary",
+      "anchor": "A505/B533; Onof 2023",
+      "warrant": "如果源领域就不成立，后续构成性桥梁无从直接引用。",
+      "alternatives": [
+        "空间视域天然与经验现象的分解同型"
+      ],
+      "revision_trigger": "检验经验整体与无限纯空间的给定条件。"
+    },
+    {
+      "id": "I-D22-E04",
+      "from": "Q-D22-01",
+      "to": "O-D22-02",
+      "relation": "SUPPORTS",
+      "status": "reconstruction",
+      "version_scope": "B",
+      "anchor": "B160–164; AA III 125–127",
+      "warrant": "缺少从分解/构成统一到范畴必然性的桥梁，会留下 B164 普遍连接结论未被解释的空间。",
+      "alternatives": [
+        "在 B160 的空间解释中已证明 B164 全称结论"
+      ],
+      "revision_trigger": "区分无限空间、经验知觉与范畴一般结构。"
+    },
+    {
+      "id": "I-D22-E05",
+      "from": "O-D22-02",
+      "to": "Q-D20-01",
+      "relation": "QUALIFIES",
+      "status": "reconstruction",
+      "version_scope": "B",
+      "anchor": "B160–164; D21 A/B/C",
+      "warrant": "D21 的知觉范围与连接限定模型不能仅凭无限空间视域说明就获得最终裁决。",
+      "alternatives": [
+        "空间统一解释足以解决 D21 所有知觉量词问题"
+      ],
+      "revision_trigger": "用三模型否证条件独立压力测试 R22-04。"
     }
   ]
 }
