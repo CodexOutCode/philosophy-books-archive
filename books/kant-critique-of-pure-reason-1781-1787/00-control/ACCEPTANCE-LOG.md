@@ -211,4 +211,5 @@
 ### 验收边界
 - 仍未找到 McLear 2015 全文；Kim 的文章不是替代品。
 - B 版原版扫描、独立审查、真实图谱渲染与完整 A/B 逐句校勘仍未完成。
-- PR 继续保持 Draft；后续需复检 CSV/JSON、来源引用、Markdown 本地链接和最新 PR 状态。无 status checks 不等于 CI 通过。
+- D11 后已复检 7 份 CSV：字段数一致、无重复 ID、无未闭合引号；§26 审计表 15 行、交叉表 15 行、来源登记 47 条。图谱 JSON 为 14 节点/12 边，无重复 ID、缺失端点或未知来源引用；本地 Markdown 链接检查未发现失效目标。
+- 最新 PR head db773f63a556ee4f4de03901a6fdfea62563b390 为 Open + Draft，32 个文件全部在康德项目目录；mergeable=true / mergeable_state=clean，ahead 191 / behind 0，merge base 与 PR base 相同。该 head 的 status API 为 pending/count=0，workflow runs=0。clean 不代表 CI 通过或内容验收。
