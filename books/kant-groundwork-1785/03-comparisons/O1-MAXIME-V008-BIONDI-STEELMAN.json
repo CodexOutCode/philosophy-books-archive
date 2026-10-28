@@ -1,0 +1,306 @@
+{
+  "schema_version": "0.1",
+  "unit_id": "KG-P002",
+  "obligation_id": "R-B2",
+  "scholar_bridge": "Schönecker 2012 objective O1",
+  "status": "open",
+  "independent_review": "not_passed",
+  "primary_scope": "AA 4:393-400",
+  "research_scope": "AA 4:420,421,429,431,432,436,450,453,461 context_only",
+  "first_edition_1785_printed_page80_image": "not_checked",
+  "second_edition_1786_printed_page80_image": "not_checked",
+  "version_watch": {
+    "id": "V-008",
+    "location": "AA4:436.19 / printed 80.7",
+    "digital_1785": "2) Eine Maxime, nämlich einen Zweck",
+    "digital_1786": "2) eine Maxime, nemlich einen Zweck",
+    "editorial_1786v": "2) eine Materie, nemlich einen Zweck",
+    "editorial_1903": "2) eine Materie, nämlich einen Zweck",
+    "source": "https://groundlaying.appspot.com/html/diffNotes.html",
+    "verification_level": "D1_transcribed_witnesses_not_two_page_images",
+    "local_quote_affected": true,
+    "systematic_matter_argument_destroyed": false,
+    "textual_anomaly": "Original list has Maxime, namely end, syntactically and categorically awkward under 'all maxims have' list frame."
+  },
+  "textual_survival": [
+    {
+      "id": "T1",
+      "AA": "4:436.13-18",
+      "role": "universal form of maxims and law formula",
+      "dependent_on_editorial_Materie": false,
+      "status": "attested_AA_digital"
+    },
+    {
+      "id": "T2",
+      "AA": "4:436.20-22;4:429",
+      "role": "rational being as end-in-itself limiting relative ends",
+      "dependent_on_editorial_Materie": false,
+      "status": "attested_AA_digital"
+    },
+    {
+      "id": "T3",
+      "AA": "4:436.23-28",
+      "role": "kingdom of ends and matter-of-objects/ends in second remark",
+      "dependent_on_editorial_Materie": false,
+      "status": "attested_AA_digital"
+    },
+    {
+      "id": "T4",
+      "AA": "4:431.10-24;4:432.18-24",
+      "role": "objective universality, subjective end, lawgiving will and 'if CI exists' conditional",
+      "dependent_on_editorial_Materie": false,
+      "status": "attested_AA_digital"
+    },
+    {
+      "id": "T5",
+      "AA": "4:436.08-13",
+      "role": "same law across three formulas",
+      "dependent_on_editorial_Materie": false,
+      "status": "attested_AA_digital"
+    }
+  ],
+  "edition_policy_candidates": [
+    {
+      "id": "E0",
+      "status": "default_original_witness",
+      "textual_choice": "retain Maxime in base original text, explicitly annotate syntactic difficulty",
+      "claim_of_author_intent": false
+    },
+    {
+      "id": "E1",
+      "status": "editorial_conjecture_not_certified",
+      "textual_choice": "consider Materie as conjectural emendation based on parallel matter and list grammar",
+      "claim_of_author_intent": false
+    },
+    {
+      "id": "E2",
+      "status": "interpretive_paraphrase_only",
+      "textual_choice": "interpret maxim in relation to an intended end without silently changing it to Materie",
+      "claim_of_author_intent": false
+    }
+  ],
+  "scholarly_fairness": {
+    "Biondi_2024_claim_scope": "formula_relation_hylomorphic_characterization_of_already_moral_objective_principles",
+    "explicit_prior_filter": "Biondi §3.1 focuses on maxims that already are moral laws, i.e. cases of action from duty",
+    "deliberately_not_attributed": "any syntactically universal maxim by itself is already morally binding",
+    "open_html_verified": "https://www.cambridge.org/core/journals/kantian-review/article/matter-and-form-of-kants-moral-law/63C2D0844178F5B089FA531D1FC6B4DD",
+    "pdf_page_images_reviewed": false,
+    "other_books_directly_read": false
+  },
+  "reconstruction_routes": [
+    {
+      "id": "A",
+      "name": "analytic_identification",
+      "premises": [
+        "O"
+      ],
+      "conclusion": "U & E & S",
+      "function": "explains form, rational-end limitation and self-legislative structure of an already assumed moral law",
+      "asserts_O_exists": false,
+      "non_circular_O_proof": false,
+      "status": "interpretive_conditional"
+    },
+    {
+      "id": "B",
+      "name": "constitutive_sufficiency_candidate",
+      "premises": [
+        "U",
+        "E",
+        "S",
+        "G"
+      ],
+      "conclusion": "O",
+      "function": "would defend moral objectivity only if G gives an independently warranted account of legislative authority and types stay stable",
+      "asserts_O_exists": false,
+      "non_circular_O_proof": false,
+      "status": "missing_independent_G"
+    },
+    {
+      "id": "C",
+      "name": "freedom_autonomy_practical_justification",
+      "premises": [
+        "IdeaOfFreedom",
+        "TwoStandpoints"
+      ],
+      "conclusion": "PracticalJustificationOfO",
+      "function": "Kant Groundwork III attempts practical validation, but does not provide first-section-only proof",
+      "asserts_O_exists": false,
+      "non_circular_O_proof": false,
+      "status": "cross_scope_Kant_claim_not_independently_reviewed"
+    }
+  ],
+  "Kant_boundary_anchors": [
+    {
+      "AA": "4:431.29-34",
+      "finding": "categorical practical propositions not yet independently proved in Groundwork II",
+      "role": "context_only"
+    },
+    {
+      "AA": "4:432.18-24",
+      "finding": "if there is a categorical imperative then must be self-legislating universal maxim",
+      "role": "context_only"
+    },
+    {
+      "AA": "4:450.18-29",
+      "finding": "Kant flags circle between freedom and moral law",
+      "role": "context_only"
+    },
+    {
+      "AA": "4:453.03-18",
+      "finding": "Kant argues two standpoints respond to circle suspicion",
+      "role": "context_only"
+    },
+    {
+      "AA": "4:461.07-24",
+      "finding": "freedom as practically sufficient presupposition for conviction of validity, distinct from full theoretical explanation",
+      "role": "context_only"
+    },
+    {
+      "AA": "4:461.25-37",
+      "finding": "cannot explain how pure reason itself becomes action incentive",
+      "role": "context_only"
+    }
+  ],
+  "propositional_fixtures": [
+    {
+      "id": "A_does_not_invert",
+      "variables": [
+        "O",
+        "U",
+        "E",
+        "S"
+      ],
+      "premises": [
+        "O->U",
+        "O->E",
+        "O->S",
+        "U",
+        "E",
+        "S"
+      ],
+      "conclusion": "O",
+      "expected_entails": false,
+      "countervaluation": {
+        "O": false,
+        "U": true,
+        "E": true,
+        "S": true
+      }
+    },
+    {
+      "id": "B_requires_explicit_G_bridge",
+      "variables": [
+        "U",
+        "E",
+        "S",
+        "G",
+        "O"
+      ],
+      "premises": [
+        "U",
+        "E",
+        "S",
+        "G",
+        "(U&E&S&G)->O"
+      ],
+      "conclusion": "O",
+      "expected_entails": true,
+      "epistemic_warning": "Bridge is an admitted new premise: valid conditional reasoning is not evidence G has been grounded"
+    },
+    {
+      "id": "B_without_G_bridge",
+      "variables": [
+        "U",
+        "E",
+        "S",
+        "G",
+        "O"
+      ],
+      "premises": [
+        "U",
+        "E",
+        "S"
+      ],
+      "conclusion": "O",
+      "expected_entails": false,
+      "countervaluation": {
+        "U": true,
+        "E": true,
+        "S": true,
+        "G": false,
+        "O": false
+      }
+    },
+    {
+      "id": "CI_conditional_not_existence",
+      "variables": [
+        "C",
+        "S"
+      ],
+      "premises": [
+        "C->S",
+        "S"
+      ],
+      "conclusion": "C",
+      "expected_entails": false,
+      "countervaluation": {
+        "C": false,
+        "S": true
+      }
+    },
+    {
+      "id": "O1_form_not_normative",
+      "variables": [
+        "F",
+        "O"
+      ],
+      "premises": [
+        "F"
+      ],
+      "conclusion": "O",
+      "expected_entails": false,
+      "countervaluation": {
+        "F": true,
+        "O": false
+      }
+    }
+  ],
+  "missing_independent_bridges": [
+    {
+      "id": "B1",
+      "status": "open",
+      "question": "When does form in AA4:400 mean reason's objectively binding universal legislation rather than a merely abstract decision-principle?"
+    },
+    {
+      "id": "B2",
+      "status": "open",
+      "question": "What grounds humanity/rational nature as unconditionally limiting end, independent of first assuming O?"
+    },
+    {
+      "id": "B3",
+      "status": "open",
+      "question": "Can U+E+S establish O with a non-circular G that does not define G as O?"
+    },
+    {
+      "id": "B4",
+      "status": "open",
+      "question": "How does Groundwork III freedom/two-standpoints resolve its own circle, under what epistemic/practical criterion?"
+    },
+    {
+      "id": "B5",
+      "status": "open",
+      "question": "Does a truly original-edition reading of V-008 force localized retranslation and revise Biondi's exact quotation?"
+    }
+  ],
+  "review_guard": {
+    "no_pilot_scope_expansion": true,
+    "no_D3_or_first_edition_upgrade": true,
+    "cannot_autoclose_R_B2": true,
+    "cannot_autoclose_R_B3": true,
+    "original_Materie_quote_not_certified": true,
+    "avoid_mischaracterizing_Biondi": true,
+    "do_not_claim_GIII_fails_to_reply_to_circle": true,
+    "independent_philosophy_acceptance": "not_passed",
+    "future_image_check_required": true
+  }
+}
