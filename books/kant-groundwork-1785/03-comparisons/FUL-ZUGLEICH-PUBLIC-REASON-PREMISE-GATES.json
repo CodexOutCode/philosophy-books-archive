@@ -1,0 +1,336 @@
+{
+  "schema_version": "0.1",
+  "unit_id": "KG-P002",
+  "status": "open_not_independently_reviewed",
+  "primary_scope": "AA 4:393-400",
+  "cross_scope": "AA 4:421-424 and 437 only, plus 2023 interpretation debate",
+  "witnesses_1785_original_imaged": false,
+  "witnesses_1786_print80_imaged": false,
+  "V008_D1_no_upgrade": true,
+  "scholarly_sources": [
+    {
+      "id": "KLEINGELD2017",
+      "author": "Pauline Kleingeld",
+      "year": 2017,
+      "work": "Contradiction and Kant's Formula of Universal Law",
+      "doi": "10.1515/kant-2017-0006",
+      "url": "https://www.degruyterbrill.com/document/doi/10.1515/kant-2017-0006/html",
+      "read_tier": "search_indexed_substantive_excerpt_not_end_to_end_html",
+      "claim": "joint willing of maxim as own and universal law, simultaneously, not just isolated generic universalizability"
+    },
+    {
+      "id": "WALSCHOTS2023",
+      "author": "Michael Walschots",
+      "year": 2023,
+      "work": "The Volitional Self-Contradiction Interpretation of Kant's Formula of Universal Law: A Response to Kleingeld",
+      "doi": "10.1007/s11406-023-00621-4",
+      "url": "https://link.springer.com/article/10.1007/s11406-023-00621-4",
+      "read_tier": "publisher_full_open_HTML_sections_and_conclusion_not_PDF_visual",
+      "claim": "criticises how volitional vs logical contradiction and both maxim classes are produced; happiness/essential ends underdeveloped"
+    },
+    {
+      "id": "KLEINGELD2023",
+      "author": "Pauline Kleingeld",
+      "year": 2023,
+      "work": "A Defense and Development of the Volitional Self-Contradiction Interpretation",
+      "doi": "10.1007/s11406-023-00641-0",
+      "url": "https://link.springer.com/article/10.1007/s11406-023-00641-0",
+      "read_tier": "publisher_full_open_HTML_sections_and_conclusion_not_PDF_visual",
+      "claim": "reconstructs simultaneous will with means to finite agent's actual and possible future ends, distinguishes long and short egoism maxims"
+    }
+  ],
+  "primary_anchors": [
+    {
+      "AA": "4:421.06-08",
+      "feature": "zugleich and willing own maxim as universal law",
+      "scope": "context_only"
+    },
+    {
+      "AA": "4:421.09-13",
+      "feature": "whether duty concept empty remains unestablished",
+      "scope": "context_only"
+    },
+    {
+      "AA": "4:422.15-29",
+      "feature": "false repayment promise practice assumptions",
+      "scope": "context_only"
+    },
+    {
+      "AA": "4:423.01-16",
+      "feature": "talent neglect conceivability but cannot will",
+      "scope": "context_only"
+    },
+    {
+      "AA": "4:423.17-37",
+      "feature": "help refusal requires rational finite-agent background commitments",
+      "scope": "context_only"
+    },
+    {
+      "AA": "4:424.01-14",
+      "feature": "two failure modes of one overall moral assessment",
+      "scope": "context_only"
+    },
+    {
+      "AA": "4:424.15-31",
+      "feature": "exception for own inclination and volitional self-conflict",
+      "scope": "context_only"
+    },
+    {
+      "AA": "4:437.05-19",
+      "feature": "zugleich, self-conflict of will and nature analogy",
+      "scope": "context_only"
+    }
+  ],
+  "variables": {
+    "UL": "syntactically general or lawlike description; not already Kant's FUL",
+    "C": "maxim can be conceived as universal law of nature without contradiction",
+    "OWN": "hypothetical willingness to use maxim as one's own action principle",
+    "UNIV": "hypothetical willingness that maxim become universal law",
+    "J": "hypothetical simultaneous compossibility of own maxim and universal law, with no contradiction",
+    "P": "O'Neill's public followability among rational agents; not actual assent",
+    "M": "finite rational agent wills necessary means to actual and possible future ends (premise, not moral acceptance)",
+    "G": "separately justified philosophical bridge from rational public simultaneous-test grounds to categorical normativity",
+    "O": "categorical moral bindingness of a law on rational agents",
+    "ACT": "agent actually complies with moral law"
+  },
+  "cases": [
+    {
+      "id": "PROMISE",
+      "source": "AA4:422",
+      "maxim_input": "when financially pressed, promise repayment known to be impossible to obtain money",
+      "context": "promise/loan practice depends upon lender trust and credible commitment",
+      "conceivability": "Kant argues cannot conceive as universal law under practice assumptions",
+      "joint_willing": "negative on Kleingeld; first kind of failure",
+      "extra_premise": "universally known deception defeats intended promise-taking",
+      "level": "interpretation_of_Kant_not_formal_bool_verdict"
+    },
+    {
+      "id": "TALENTS",
+      "source": "AA4:423",
+      "maxim_input": "cultivate pleasure while leaving useful capacities undeveloped",
+      "context": "finite rational agent has various possible future purposes",
+      "conceivability": "Kant says conceivable",
+      "joint_willing": "Kant argues not rationally willable universally; second kind",
+      "extra_premise": "finite-agent purposes need cultivated means",
+      "level": "interpretation_of_Kant_not_formal_bool_verdict"
+    },
+    {
+      "id": "NO_HELP",
+      "source": "AA4:423",
+      "maxim_input": "do not support the ends of others in difficulty",
+      "context": "finite agent may need help to pursue ends",
+      "conceivability": "Kant says conceivable",
+      "joint_willing": "Kleingeld 2023 expands finite rational end/means background and short/long maxims",
+      "extra_premise": "need for possible future means not automatically truth-functional",
+      "level": "interpretation_of_Kant_not_formal_bool_verdict"
+    }
+  ],
+  "logic_fixtures": [
+    {
+      "id": "FUL1",
+      "name": "syntax_not_conceivability",
+      "premises": [
+        "UL"
+      ],
+      "conclusion": "C",
+      "expected_entails": false,
+      "countervaluation": {
+        "UL": true,
+        "C": false
+      }
+    },
+    {
+      "id": "FUL2",
+      "name": "conceivability_not_joint_will",
+      "premises": [
+        "C"
+      ],
+      "conclusion": "J",
+      "expected_entails": false,
+      "countervaluation": {
+        "C": true,
+        "J": false
+      }
+    },
+    {
+      "id": "FUL3",
+      "name": "joint_willing_not_normentitlement",
+      "premises": [
+        "J"
+      ],
+      "conclusion": "O",
+      "expected_entails": false,
+      "countervaluation": {
+        "J": true,
+        "O": false
+      }
+    },
+    {
+      "id": "FUL4",
+      "name": "public_reason_not_joint_willing",
+      "premises": [
+        "P"
+      ],
+      "conclusion": "J",
+      "expected_entails": false,
+      "countervaluation": {
+        "P": true,
+        "J": false
+      }
+    },
+    {
+      "id": "FUL5",
+      "name": "joint_willing_not_public_reason",
+      "premises": [
+        "J"
+      ],
+      "conclusion": "P",
+      "expected_entails": false,
+      "countervaluation": {
+        "J": true,
+        "P": false
+      }
+    },
+    {
+      "id": "FUL6",
+      "name": "concept_and_joint_test_not_moral_authority",
+      "premises": [
+        "C",
+        "J"
+      ],
+      "conclusion": "O",
+      "expected_entails": false,
+      "countervaluation": {
+        "C": true,
+        "J": true,
+        "O": false
+      }
+    },
+    {
+      "id": "FUL7",
+      "name": "public_joint_and_conceivability_need_independent_G",
+      "premises": [
+        "P",
+        "C",
+        "J"
+      ],
+      "conclusion": "O",
+      "expected_entails": false,
+      "countervaluation": {
+        "P": true,
+        "C": true,
+        "J": true,
+        "O": false
+      }
+    },
+    {
+      "id": "FUL8",
+      "name": "explicit_extra_bridge_yields_conditional_normative_O",
+      "premises": [
+        "P",
+        "J",
+        "G",
+        "(P & J & G) -> O"
+      ],
+      "conclusion": "O",
+      "expected_entails": true,
+      "epistemic_warning": "Boolean entailment only; added condition has unverified philosophical warrant"
+    },
+    {
+      "id": "FUL9",
+      "name": "cannot_conceive_plus_Kant_bridge_implies_no_joint_will",
+      "premises": [
+        "!C",
+        "!C -> !J"
+      ],
+      "conclusion": "!J",
+      "expected_entails": true,
+      "epistemic_warning": "Boolean entailment only; added condition has unverified philosophical warrant"
+    },
+    {
+      "id": "FUL10",
+      "name": "finite_end_means_not_joint_test_result",
+      "premises": [
+        "M"
+      ],
+      "conclusion": "J",
+      "expected_entails": false,
+      "countervaluation": {
+        "M": true,
+        "J": false
+      }
+    },
+    {
+      "id": "FUL11",
+      "name": "normative_law_not_necessary_compliance",
+      "premises": [
+        "O"
+      ],
+      "conclusion": "ACT",
+      "expected_entails": false,
+      "countervaluation": {
+        "O": true,
+        "ACT": false
+      }
+    },
+    {
+      "id": "FUL12",
+      "name": "two_volition_descriptions_without_compatibility_test",
+      "premises": [
+        "OWN",
+        "UNIV"
+      ],
+      "conclusion": "J",
+      "expected_entails": false,
+      "countervaluation": {
+        "OWN": true,
+        "UNIV": true,
+        "J": false
+      }
+    }
+  ],
+  "unresolved_bridges": [
+    {
+      "id": "R1",
+      "status": "open",
+      "issue": "Does original 1785 wording preserve zugleich, not only the Akademie digital text?"
+    },
+    {
+      "id": "R2",
+      "status": "open",
+      "issue": "Why finite agents necessarily will means to all actual and possible future ends; avoid empirical or definitional overreach"
+    },
+    {
+      "id": "R3",
+      "status": "open",
+      "issue": "How can the promise, help, and talent tests remain stable under alternative maxim specifications and practice assumptions?"
+    },
+    {
+      "id": "R4",
+      "status": "open",
+      "issue": "Distinguish 2023 Kleingeld necessity-of-means claim from unconditional validity of the CI itself"
+    },
+    {
+      "id": "R5",
+      "status": "open",
+      "issue": "Derive G2 normative authority noncircularly from either J and P, or public self-legislation"
+    },
+    {
+      "id": "R6",
+      "status": "open",
+      "issue": "Interpret AA4:424 two failure types without projecting later labels onto Kant's literal vocabulary"
+    }
+  ],
+  "guards": {
+    "no_pilot_scope_expansion": true,
+    "no_original_edition_D3_upgrade": true,
+    "no_unconditional_normativity_proof_claim": true,
+    "no_fake_full_Kleingeld2017_reading": true,
+    "no_Walschots_as_simple_total_refutation": true,
+    "no_2023_Kleingeld_as_identical_2017_position": true,
+    "no_theory_case_as_literal_boolean_law": true,
+    "no_CI_or_Actions": true,
+    "no_new_round_completion": true,
+    "no_independent_philosophy_acceptance": true
+  }
+}
