@@ -40,7 +40,7 @@ Samuel Kahn, “The Motive of Duty and Kantian Moral Worth,” *Philosophical In
 已实际阅读§1、§2.1–2.6、§3及相关注脚，而不只看摘要。**注意这不是同作者2021年的另一篇《Rethinking Kant on Duty》**。
 
 由Kahn所作、而非本项目已经证明的区分：
-1. **行为实际合乎义务（C）**与**行动确实出于义务（D）**是两个不同问题。Kahn主张行为具康德意义道德价值（W）要求二者并存，`W ⇒ C ∧ D`。但是 `D ⇒ C` **不成立**：动机出于义务而判断错误的行为者可能违背实际义务。不要把 `C ∧ D ⇒ W` 无条件视为康德已证明的充要定理。
+1. **行为实际合乎义务（C）**与**行动确实出于义务（D）**是两个不同问题。Kahn在脚注3**明确主张充要式W⇔(C∧D)**，不是仅有必要条件；但`D⇒C`不成立，因为动机虽为义务也可能错误地判断实际义务。**Kahn主张的充分性仍未经过本项目从康德原典的独立证明。**
 2. **义务作为主要动机/限制性次要动机**：义务可以直接提供做应做之事的理由，也可以作为对本来可由喜爱、同情驱动的可允许行动的限制。存在爱与同情并不自动排除出于义务；其是否真正成为决定性/限制性根据需要看准则。
 3. 他反对以动机的“可靠、普遍可用、有效率、非偶然正确”等经验/功能性质作为道德价值的根源，认为真正根源是**善良意志的无条件善**；结果正确与否是另一个评估维度。
 4. Kahn反驳了将行动者“做了出于义务的事”直接视为“必然合乎义务”的观点，并援引 AA 4:390关于既合乎法则又为了法则行动的双重要求。**AA4:390属于序言，不在P002首轮分母**；须在原典再次核AA 4:390以独立评价此说。
@@ -57,7 +57,7 @@ Samuel Kahn, “The Motive of Duty and Kantian Moral Worth,” *Philosophical In
 
 ## 2026-10-28 新增严格证明义务与形式反例
 
-再次核验Schönecker 2012论文的第283页，确认他正面反对把AA4:393开篇识别为P1的三个理由，且他并非只是在给“敬重”换个名称。对应的不同桥梁、Kahn 2026的`W⇒C∧D`必要条件与`D⇒C`/充分性反例均已独立整理在[形式与解释审计](../05-audit/FIRST-PROPOSITION-LOGIC-TEST.md)；可机读假设在[FIRST-PROPOSITION-PROOF-OBLIGATIONS.json](FIRST-PROPOSITION-PROOF-OBLIGATIONS.json)。这是作者侧逻辑检查，不代表推论已获独立哲学审查。
+再次核验Schönecker 2012论文的第283页，确认他正面反对把AA4:393开篇识别为P1的三个理由，且他并非只是在给“敬重”换个名称。对应的不同桥梁、Kahn 2026的`W⇔C∧D`作者判准与仅对单向必要式有效的CM2均已独立整理在[形式与解释审计](../05-audit/FIRST-PROPOSITION-LOGIC-TEST.md)；可机读假设在[FIRST-PROPOSITION-PROOF-OBLIGATIONS.json](FIRST-PROPOSITION-PROOF-OBLIGATIONS.json)。这是作者侧逻辑检查，不代表推论已获独立哲学审查。
 
 
 ## 2026-10-28 七项证明义务与 AA4:390 原典回归
@@ -67,3 +67,7 @@ Samuel Kahn, “The Motive of Duty and Kantian Moral Worth,” *Philosophical In
 ## 2026-10-28：Kleingeld正式全文补核后的比较判断
 
 已从 [PhilArchive 24页开放PDF](https://philpapers.org/archive/KLEKAM.pdf) 实际读到其§I–IX全文，而非仅凭先前的讲义。与Schönecker 2012的最大分歧是她将`Folgerung`置于**从已接受道德判断回溯唯一决定根据**的链条内，而非要求“前两命题直接演绎得第三命题”的三段论。论文PDF页4–5明确承认候选集合穷尽是逆溯推理形式有效的必要条件；PDF页9承认初始无条件善候选完备性尚未由康德明证。她在PDF页14、18–19也保留法则的指称和`auch`解释歧义。因此**G-B3/G-B4的文献获取障碍消除，哲学证明义务仍未通过**。见 [Kleingeld2025逐节审计](KLEINGELD-2025-FULLTEXT-REVIEW.md)。
+
+## 2026-10-28 G-B1纠错回归
+
+已直接重读[Kahn 2026的§3与脚注3](https://onlinelibrary.wiley.com/doi/10.1111/phin.70036)：作者用`if and only if`肯定C与D的充要判准，旧仓库遗漏了充分性。本项目区分AA4:394无条件善良意志的价值V与具体行动特殊道德价值W，并且分开目标落空与行动客观违背义务。[G-B1专项审计](../05-audit/G-B1-GOOD-WILL-TO-ACTION-VALUE.md)已登记三条仍未证明的桥。阅读Kleingeld2025正式24页全文的最新结果已另存专门研究卡，不应继续用旧摘要级状态。
