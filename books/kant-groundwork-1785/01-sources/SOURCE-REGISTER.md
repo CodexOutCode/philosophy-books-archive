@@ -224,8 +224,17 @@
 
 - Jörg Noller, *Kant on Respect (Achtung)*, Cambridge Elements in the Philosophy of Immanuel Kant, DOI 10.1017/9781009511049；Cambridge University Press **2025-12-15在线出版**，2026-01-22纸本。
 - [出版社正式摘要/书目](https://www.cambridge.org/core/elements/abs/kant-on-respect-achtung/C30AC06CE2482E9E99609E150951A5EF)：作者提出使理智主义与情感主义都能成立的兼容性解释。
-- 本轮**实际只读出版社摘要与出版元数据，未读正式专著正文PDF**；仅登记为第三种竞争解释的来源，不将摘要冒充完整证明。
+- **2026-10-28阅读等级升级**：除摘要与出版元数据外，实际通读出版社发布的[8页正式节选PDF](https://assets.cambridge.org/97810095/11056/excerpt/9781009511056_excerpt.pdf)，并截图核对PDF索引0、4（书内印页1、5）。**仅节选，不是完整82页专著**；完整PDF入口当前重定向到摘要页面。
+- 节选印页5给出`volitionalist account of respect`：以自主意志的自我反思整合理智主义与情感主义；明确指出**敬重的自主性不足以保证归责行动，仍需选择自由**。这是正式节选中的作者陈述，详细回应及其论证充分性仍需完整版。
+- 相关跨著作审计见[G-B2-SECOND-CRITIQUE-AND-NOLLER-EXCERPT.md](../05-audit/G-B2-SECOND-CRITIQUE-AND-NOLLER-EXCERPT.md)。
 - G-B2文本／解释分层详见[专项审计](../05-audit/G-B2-RESPECT-CAUSALITY-AND-MOTIVATION.md)。
+
+### K-PRI-15｜《实践理性批判》AA5:76/78：敬重的动因作用而非道德法则之根据
+
+- [AA5:76第4–19行](https://korpora.org/kant/aa05/076.html)：本轮实际阅读学院版德文逐行转录。前段称敬重是道德性从主观动因视角的表现；后段直接说敬重感受不用于奠基客观道德法则，而是为了使主体把法则作为自己的准则。
+- [AA5:78第20–29行](https://korpora.org/kant/aa05/078.html)：本轮实际阅读学院版德文逐行转录。康德同段写敬重是唯一无疑的道德动因、法则客观而直接决定理性判断中的意志。
+- **证据等级：学院版在线数字转录，未目视核验1788年初版实物图像**。这是跨著作旁证，不计入《奠基》第一批次完成页数；也不等于解除了康德关于理性导致感受的机制难题。
+- G-B2第三轮专项：[G-B2-SECOND-CRITIQUE-AND-NOLLER-EXCERPT.md](../05-audit/G-B2-SECOND-CRITIQUE-AND-NOLLER-EXCERPT.md)。
 
 ## 来源登记规则
 

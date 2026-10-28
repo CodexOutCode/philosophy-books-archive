@@ -137,7 +137,8 @@
     "K-PRI-13",
     "K-PRI-14",
     "K-SEC-13",
-    "K-SEC-14"
+    "K-SEC-14",
+    "K-PRI-15"
   ],
   "policy": "An edge tagged interpretive_hypothesis is not a quotation and never automatically becomes an accepted implication.",
   "cross_work_primary_anchors": [
@@ -170,7 +171,7 @@
     }
   ],
   "third_pass_evidence": {
-    "audit_ref": "../../05-audit/G-B2-SECOND-CRITIQUE-AND-NOLLER-EXCERPT.md",
+    "audit_ref": "../05-audit/G-B2-SECOND-CRITIQUE-AND-NOLLER-EXCERPT.md",
     "status": "open",
     "independent_review": false,
     "acknowledged_limit": "The second Critique clarifies incentive language but does not by itself certify competing causal theory or full motivational mechanism."

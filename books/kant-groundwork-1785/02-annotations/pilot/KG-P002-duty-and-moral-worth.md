@@ -147,3 +147,10 @@ Kahn2026的[开放全文脚注3](https://onlinelibrary.wiley.com/doi/10.1111/phi
 直接核[AA4:400.17–33](https://korpora.org/kant/aa04/400.html)与[AA4:401敬重注脚](https://korpora.org/kant/aa04/401.html)，并按1785初版[数字转录印页14–16](https://groundlaying.appspot.com/html/gms1785_table.html)作第一版D1定位。原文“敬重是法则对主体的效果而不是法则的原因”**不能简化成“敬重不具有任何行动动机作用”**。SEP（2022年修订）介绍理智主义与情感主义争论；Jörg Noller（2025）提出兼容式解读，但本轮只读出版社摘要、**未读其专著正文**。康德在[AA4:460](https://korpora.org/kant/aa04/460.html)承认无法先天解释纯思想怎样产生感受；属于第三部分跨范围邻证，不增加P002完成页数。
 
 [G-B2专项论证审计](../../05-audit/G-B2-RESPECT-CAUSALITY-AND-MOTIVATION.md)与[独立因果层级数据模型](../../03-comparisons/G-B2-RESPECT-CAUSAL-MODEL.json)把“法则规范有效”“理性认识”“敬重感受”“行动真正动机”分开。G-B2第二轮作者侧完成，**四条桥仍open，未证明**。
+
+
+## 2026-10-28 G-B2《实践理性批判》跨著作压力检查
+
+[AA5:76.16–19](https://korpora.org/kant/aa05/076.html)明确：由理性引发的敬重感受**不奠定客观道德法则**，却作为主体把法则采纳为自己准则的动因；[AA5:78.20–29](https://korpora.org/kant/aa05/078.html)则并提客观直接决定意志与主观唯一道德动因。这对“敬重只是效果所以绝无行动作用”的过弱读法构成文本压力；但是否足以解释所有具体行为近因、自由选择与归责，仍无定论。
+
+Noller（2025）[出版社公开8页正式节选](https://assets.cambridge.org/97810095/11056/excerpt/9781009511056_excerpt.pdf)印页5提出`volitionalist account`，讨论敬重的自主性仍不足以归责，需选择自由；**只读节选，不是完整专著**。详见[跨著作第三轮审计](../../05-audit/G-B2-SECOND-CRITIQUE-AND-NOLLER-EXCERPT.md)。AA5是另一部著作的旁证，不计入本卡AA4:397–400完成页数。
