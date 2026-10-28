@@ -23,6 +23,10 @@
 
 **自动并行分流**：读到尚无影像的V-008时，按D1保守重构并继续哲学推理审计，不停工询问作者；发现文献仅有摘要时只登记摘要级并继续核原典；发现形式有效时只升级逻辑证据而不自动“独立哲学通过”。具体持续任务：（a）双版印80原版图像与德语句法独立校对；（b）查GIII自我立法权威G能否不预设O地论证；（c）R-B3主客观“必然性”与第三部分Sollen的协调；（d）抽查主验证脚本与所有新子验证器、及时修复失败项；（e）继续图谱来源一致性修订。**只在真正需要用户承担的出版偏好/人工独立评审时才标待人工验收；否则无需“下一步同意”。**
 
+### 连续新增｜Sticker2014 的 G₁/G₂ 双层规范权威反方（无新轮次）
+
+已完整阅读[Sticker2014 Cambridge公开HTML](https://www.cambridge.org/core/journals/hegel-bulletin/article/how-can-common-rational-capacities-confirm-the-correctness-of-the-deduction-in-groundwork-iiiand-why-does-it-matter/19E1BA13EF4EF015FD749C2218C3C2F5)，专审AA4:454–455恶棍例证：承认理性立场、希望更善良，尚不独立证明**不可被利益压倒的无条件规范优先性**。将G拆为**G₁理性立法来源**与**G₂无条件优先**，并记录四组压力案例、七种逻辑夹具及十二项故意错误负例（**脚本已写入分支，尚未完整checkout运行**）。[哲学审计](../05-audit/GIII-SCOUNDREL-NORMATIVE-PRIORITY-AND-ALLISON-DIACHRONIC.md)／[机读模型](../03-comparisons/GIII-SCOUNDREL-RECOGNITION-AUTHORITY.json)／[验证脚本](../05-audit/validate_giii_scoundrel.py)。另核Allison**1990原书/2012官网上线**与其2011专评、2012随笔为三份不同资料，后者两份只读出版社摘要，不能冒充全文。继续研究G₂证据及G-B2动机/认知区分，不设置作者审批停点。
+
 ## 固定首轮终点
 
 首轮终点是 KG-01 至 KG-04 中的“底本方案可复核 + AA 4:393–400 有界微试验 + 最小可用图谱规范 + 独立审查”。随后以第二部分公式关系做一次方法压力测试，再决定是否扩展全书。
