@@ -1,0 +1,155 @@
+{
+  "schema_version": "0.1",
+  "batch": "R05-A",
+  "scope": "Russell final chapter as method self-appraisal, not entire logic history",
+  "status": "provisional_research_draft_not_independently_reviewed",
+  "russell_witness": "S49 unverified HTML chapter transcription, print 1945/46/61 not collated",
+  "claims": [
+    {
+      "id": "R05-C01",
+      "focus": "数学派与经验派：有用的通史入口还是过度二分？",
+      "russell_locator": "S49 Ch XXXI 开头，转录标页828左右",
+      "primary_text_locator": "S52 §1–3；R01 哲学史方法；S56 罗素分析法",
+      "russell_summary": "罗素将柏拉图、阿奎那、斯宾诺莎、康德归于偏数学的一派，将德谟克利特、亚里士多德与洛克以后经验论者归于另一派；现代分析哲学试图组合演绎精度与经验论。",
+      "strongest_reading": "以贯穿时代的论证风格展示贯通线，便于理解逻辑分析为何自称超越既有对立。",
+      "logical_pressure": "方法偏好、认识论、数学基础和科学经验均是多维度；人物可以同时重视数学、经验与逻辑，不应从此二分推成历史事实的完整分类。",
+      "positive_appraisal": "提示读者比较知识的演绎约束与经验约束，具有清晰的导论价值。",
+      "revision_trigger": "抽样对读阿奎那、亚里士多德及罗素自身多篇章，统计具体论点类型而不单凭人物标签。",
+      "source_ids": [
+        "S49",
+        "S52",
+        "S56"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R05-C02",
+      "focus": "无限集等势：证明清楚，但定义归属需改写",
+      "russell_locator": "S49 Ch XXXI 整数/偶数配对段，转录标页828–829",
+      "primary_text_locator": "S54 Infinity §3.3.2；早期 Bolzano/Dedekind/Cantor 原著待读",
+      "russell_summary": "罗素以 n↔2n 展示真子集也能与整体一一对应，随后把“与自身一部分等势”写成康托尔对无限集合的定义。",
+      "strongest_reading": "用显式双射修正有限直觉很成功，配对并未声称直觉比例关系适用于无限集。",
+      "logical_pressure": "数学史归属不能由“康托尔建立无限数理论”推到“真子集等势的定义首先由康托尔提出”；SEP 提到玻尔查诺和戴德金，同时无选择公理时若干无限定义不等价。",
+      "positive_appraisal": "抓住反直觉对象的可验证构造，让读者理解为何“部分小于整体”不能直接照搬到基数。",
+      "revision_trigger": "查原作 Russell 英文及 Bolzano/Dedekind/Cantor 相应版本与命名惯例，避免武断宣判“故意错引”。",
+      "source_ids": [
+        "S49",
+        "S54"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R05-C03",
+      "focus": "弗雷格的贡献与逻辑主义：先驱地位不等于所有困难已解",
+      "russell_locator": "S49 Ch XXXI Frege 1879/1884、1903与 Principia 段，转录标页829–830",
+      "primary_text_locator": "S53 Russell's Paradox；S56 Russell §2；S57 Oxford 2026 摘要",
+      "russell_summary": "罗素强调弗雷格、数概念和逻辑化算术的重要性，写到自己1903年引起学界注意，随后称数学可延伸为演绎逻辑。",
+      "strongest_reading": "弗雷格推动谓词逻辑的精密化及数的逻辑分析，这一历史贡献确凿；罗素和怀特海发展了形式化重构。",
+      "logical_pressure": "“无人承认直到我在1903年介绍”具有强时间和覆盖量词；需独立查1903以前评论/引用。再者 Frege 基本律V的悖论阻止把其方案不加限定地视为已完成证明。",
+      "positive_appraisal": "把数定义与形式推导的具体难题连成思想史链条，而不只罗列人物。",
+      "revision_trigger": "查 Frege 1879/1884/1893–1903 原作、Peano影响、1902书信、前1903接受文献；分别标记发现、影响与成功。",
+      "source_ids": [
+        "S49",
+        "S53",
+        "S56",
+        "S57"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R05-C04",
+      "focus": "逻辑主义是否已驳倒康德的先天综合判断？",
+      "russell_locator": "S49 Ch XXXI 逻辑与数学、纯数学 merely verbal 的段落，转录标页830",
+      "primary_text_locator": "《纯粹理性批判》B14–19及A/B版，S55 §3.2；S53 基本律V问题",
+      "russell_summary": "罗素将数学视作逻辑或“语言”的知识，认为由弗雷格和《数学原理》的结果已推翻康德关于算术的先天综合理论。",
+      "strongest_reading": "形式化将许多算术陈述转成有明确推导规则的系统，这对依赖直观步骤的传统数学认识论构成有力挑战。",
+      "logical_pressure": "从特定形式系统的可导性，到“真理全部仅属语言”“康德全部被驳倒”，还需交代逻辑公理、无穷、还原公理与解释的认识论地位；数学基础结果并不自动解决“认识如何可能”的所有问题。",
+      "positive_appraisal": "主动把康德的可争论断言接到精确形式逻辑成果，是具有实质推进的跨章论争。",
+      "revision_trigger": "查《数学原理》各关键假设与 Kant B14–19、A/B 版本，对照 R03-C01/R03-C04，避免将数学的形式证明与哲学定义问题等同。",
+      "source_ids": [
+        "S49",
+        "S53",
+        "S55",
+        "S56"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R05-C05",
+      "focus": "摹状词理论：它消除了错误的存在预设吗？",
+      "russell_locator": "S49 Ch XXXI “golden mountain”、Waverley与描述词消除，转录标页830",
+      "primary_text_locator": "Russell 1905《On Denoting》S50 量词/单称摹状词段；SEP S51 §§2–3",
+      "russell_summary": "罗素用存在、唯一性和谓词归属重写确定描述，从而在谈论不存在的金山时不必预设有一座不存在之山。",
+      "strongest_reading": "1905 原论文给出了语句层而非孤立短语层的解释，著名的空指称/同一性谜题有清晰逻辑解决路径。",
+      "logical_pressure": "简化例子未展示作用域差别；“这个 F 不存在”的宽窄否定有不同真值，且普通语言中“the”不总依从严格唯一性；逻辑规约不自动覆盖语用和所有指称语境。",
+      "positive_appraisal": "既提供可操作的分析工具，又显示语法表面与逻辑结构不完全重合。",
+      "revision_trigger": "引入 ∃x(Fx∧∀y(Fy→y=x)∧Gx) 与 ¬∃x(Fx∧∀y(Fy→y=x)) 的不同结构，核1905刊本并参考 S51 语用争议。",
+      "source_ids": [
+        "S49",
+        "S50",
+        "S51"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R05-C06",
+      "focus": "“司各特存在”是坏句法吗？分析语言不能替代语言事实",
+      "russell_locator": "S49 Ch XXXI “Scott exists” 与 Waverley 例之后，转录标页830",
+      "primary_text_locator": "S50《On Denoting》1905；S51 Descriptions §3；S56 Russell §4",
+      "russell_summary": "罗素主张存在的恰当归属对象是描述词而非作为逻辑专名的个体，“Scott exists”属于坏句法（他明确说是逻辑句法）。",
+      "strongest_reading": "在特定形式语言中，存在不需要作为普通一阶对象性质；他让表达式具有清楚的真值条件。",
+      "logical_pressure": "这是一个形式分析/逻辑解释方案，不是英语自然句无意义的经验事实，也不能由“句法不优良”推出其他逻辑语义处理全错。",
+      "positive_appraisal": "逼迫研究者区分描述词、普通专名、逻辑专名以及存在量词，是教学效果强的哲学例子。",
+      "revision_trigger": "读《On Denoting》量词讨论与当代自由逻辑/直接指称分歧；结合 R01 对哲学边界的界定。",
+      "source_ids": [
+        "S49",
+        "S50",
+        "S51",
+        "S56"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R05-C07",
+      "focus": "从相对论和量子论走向“物质只是事件集合”，是否越界？",
+      "russell_locator": "S49 Ch XXXI events, spacetime, neutral monism 段，转录标页830–831",
+      "primary_text_locator": "S52 logical atomism §3–4；S56 Russell §5 及其相关书目",
+      "russell_summary": "罗素将粒子持存解释改写为事件序列，并以物理学/心理学的新进展支持心物作为事件组织的中性一元论。",
+      "strongest_reading": "通过替换经典实体形上学的僵硬对象，把物质与心理概念变成可能分析的结构，是富有启发性的研究路线。",
+      "logical_pressure": "不同物理理论对数学模型的贡献不必蕴涵“世界最终只有事件”这一本体论命题；间隔、坐标约定与物理不变量也须分清。",
+      "positive_appraisal": "将两种科学语言统一到因果结构/关联模式，属于罗素富有创造力的跨学科尝试。",
+      "revision_trigger": "只引本章自我概括，不冒充现代物理实验证实中性一元论；后续以罗素1914/1921/1927作品与现代科学哲学复审。",
+      "source_ids": [
+        "S49",
+        "S52",
+        "S56"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R05-C08",
+      "focus": "科学真诚、价值与道德政治：这本通史最后如何评价自己？",
+      "russell_locator": "S49 Ch XXXI 最后数段（truthfulness, values, political doctrine），转录标页831–832",
+      "primary_text_locator": "R01-PREF 序言政治语境；S52 分析方法；R04-C08 价值辩论；S56 Russell §7",
+      "russell_summary": "罗素主张逻辑分析应保持不带偏私的真理追求，科学不能证明终极价值，却仍承认哲学能影响生活，并批评为教化而先定结论。",
+      "strongest_reading": "明确分开事实证明与终极价值抉择，拒绝把道德愿望伪装成逻辑证据；最后又给出科学求真作为公民德性的社会意义。",
+      "logical_pressure": "声称方法能够减少狂热并增加同情本身又是经验/伦理混合的期望；要与书前“哲学既受社会政治决定也反作用于社会”交叉读，不把这张力仓促判作自相矛盾。",
+      "positive_appraisal": "本书终于公开交代作者的认识论与道德立场，是对整本书编史偏好最重要的反身性材料。",
+      "revision_trigger": "对读 R01 序言与 R02/R03/R04 的具体批评措辞，建立“先有价值判断—再挑选证据”可能性的反证检查，而非无证心理诊断。",
+      "source_ids": [
+        "S49",
+        "S52",
+        "S56"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    }
+  ]
+}

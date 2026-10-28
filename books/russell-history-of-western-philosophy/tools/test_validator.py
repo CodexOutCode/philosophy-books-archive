@@ -205,5 +205,44 @@ class ValidatorTests(unittest.TestCase):
             self.assertTrue(any("R04 evidence ledger must map 1:1" in x for x in validate(target)))
 
 
+    def _copy_for_r05(self, base):
+        target = Path(base) / "repo"
+        shutil.copytree(ROOT, target, ignore=shutil.ignore_patterns(".git", "__pycache__"))
+        path = target / "02-annotations/R05-logic-claims.json"
+        data = json.loads(path.read_text(encoding="utf-8"))
+        return target, path, data
+
+    def test_r05_duplicate_ids_rejected(self):
+        with tempfile.TemporaryDirectory() as name:
+            target, path, data = self._copy_for_r05(name)
+            data["claims"].append(dict(data["claims"][0]))
+            path.write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
+            self.assertTrue(any("R05 claims missing or duplicate IDs" in x for x in validate(target)))
+
+    def test_r05_unreviewed_claim_cannot_be_promoted(self):
+        with tempfile.TemporaryDirectory() as name:
+            target, path, data = self._copy_for_r05(name)
+            data["claims"][0]["status"] = "verified"
+            path.write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
+            self.assertTrue(any("R05 claim requires independent" in x for x in validate(target)))
+
+    def test_r05_missing_russell_witness_detected(self):
+        with tempfile.TemporaryDirectory() as name:
+            target, path, data = self._copy_for_r05(name)
+            data["claims"][0]["source_ids"].remove("S49")
+            path.write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
+            self.assertTrue(any("R05 claim missing Russell chapter witness" in x for x in validate(target)))
+
+    def test_r05_ledger_missing_claim_detected(self):
+        with tempfile.TemporaryDirectory() as name:
+            target, _, _ = self._copy_for_r05(name)
+            path = target / "05-audit/R05-ASSERTION-LEDGER.json"
+            ledger = json.loads(path.read_text(encoding="utf-8"))
+            ledger["items"].pop()
+            path.write_text(json.dumps(ledger, ensure_ascii=False), encoding="utf-8")
+            self.assertTrue(any("R05 evidence ledger must map 1:1" in x for x in validate(target)))
+
+
+
 if __name__ == "__main__":
     unittest.main()

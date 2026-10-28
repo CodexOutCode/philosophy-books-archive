@@ -216,6 +216,48 @@ def validate(root: Path = ROOT) -> list[str]:
                 if not set(item.get("source_ids", [])).issubset(source_ids):
                     errors.append(f"R04 ledger unknown source ID: {item_id}")
 
+    # R05-A limited historical logic dossier: require complete, source-backed, unreviewed research records.
+    r05_path = root / "02-annotations/R05-logic-claims.json"
+    r05_ledger_path = root / "05-audit/R05-ASSERTION-LEDGER.json"
+    if r05_path.is_file():
+        r05_data = read_json(r05_path)
+        items = r05_data.get("claims", [])
+        ids05 = [item.get("id") for item in items]
+        if not items or len(ids05) != len(set(ids05)):
+            errors.append("R05 claims missing or duplicate IDs")
+        for item in items:
+            item_id = item.get("id")
+            if not isinstance(item_id, str) or not re.fullmatch(r"R05-C[0-9]{2}", item_id):
+                errors.append(f"R05 invalid claim id: {item_id}")
+            if item.get("status") != "provisional" or item.get("independent_review") is not False:
+                errors.append(f"R05 claim requires independent audit before promotion: {item_id}")
+            if "S49" not in item.get("source_ids", []):
+                errors.append(f"R05 claim missing Russell chapter witness S49: {item_id}")
+            if not set(item.get("source_ids", [])).issubset(source_ids):
+                errors.append(f"R05 unknown source ID: {item_id}")
+            for field in ("focus", "russell_locator", "primary_text_locator",
+                          "russell_summary", "strongest_reading", "logical_pressure",
+                          "positive_appraisal", "revision_trigger"):
+                if not item.get(field):
+                    errors.append(f"R05 claim missing {field}: {item_id}")
+        if not r05_ledger_path.is_file():
+            errors.append("R05 missing evidence ledger")
+        else:
+            ledger = read_json(r05_ledger_path)
+            log_items = ledger.get("items", [])
+            log_ids = [item.get("id") for item in log_items]
+            if set(ids05) != set(log_ids) or len(log_ids) != len(set(log_ids)):
+                errors.append("R05 evidence ledger must map 1:1 to claims")
+            for field in ("russell_first_print_checked", "primary_original_facsimile_collated", "independent_review"):
+                if ledger.get(field) is not False:
+                    errors.append(f"R05 ledger unsupported promotion: {field}")
+            for item in log_items:
+                item_id = item.get("id")
+                if item.get("status") != "provisional" or item.get("independent_review") is not False or item.get("original_print_collated") is not False:
+                    errors.append(f"R05 ledger unsupported claim promotion: {item_id}")
+                if not set(item.get("source_ids", [])).issubset(source_ids):
+                    errors.append(f"R05 ledger unknown source ID: {item_id}")
+
     for md in root.rglob("*.md"):
         if ".git" in md.parts:
             continue

@@ -4,7 +4,8 @@
 2. **R02·柏拉图**：[七题正文](02-annotations/R02-plato.md) / [Russell ↔ Plato 定位表](03-comparisons/R02-PLATO-CROSSWALK.md) / [访问审计](05-audit/R02-ACCESS-LOG.md)。重点分开伦理目的、理想政体、民主批评、哲学统治、色拉叙马霍斯与婚育教育安排。
 3. **R03·康德**：[十题正文](02-annotations/R03-kant.md) / [A/B/AA 交叉定位](03-comparisons/R03-KANT-CROSSWALK.md) / [证据等级](05-audit/R03-ASSERTION-LEDGER.json)。重点分开哲学史概述与康德原典、经验与先验、现象与物自身、纯/物理几何、范畴及伦理政治。
 4. **R04·尼采**：[八题正文](02-annotations/R04-nietzsche.md) / [对读表](03-comparisons/R04-NIETZSCHE-CROSSWALK.md) / [证据审计](05-audit/R04-ASSERTION-LEDGER.json)。政治归因、编辑遗稿、台词归属；仍是未独审草稿。
+5. **R05-A·逻辑分析与作者自评**：[八题](02-annotations/R05-logic.md) / [逻辑史对照](03-comparisons/R05-LOGIC-CROSSWALK.md) / [来源边界](05-audit/R05-ACCESS-LOG.md)。比较弗雷格/戴德金/康德、摹状词与中性一元论，更检验罗素自身的无偏求真主张；仅一章候选证据，R05-B 仍待实读。
 
 研究正向鉴赏与批判同等重要：对罗素值得保留的解释和有力的反驳都给出论证；对错误引述、过度历史概括和不当价值外推分别处理。
 
-**阅读范围提醒**：目前共 32 张候选研究卡，不能冒充通读全书。所有核证缺口以 [TODO](00-control/TODO.md) 和访问日志为准。
+**阅读范围提醒**：目前共 40 张候选研究卡，不能冒充通读全书。所有核证缺口以 [TODO](00-control/TODO.md) 和访问日志为准。

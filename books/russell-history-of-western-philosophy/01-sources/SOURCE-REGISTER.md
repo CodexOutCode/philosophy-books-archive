@@ -49,3 +49,9 @@
 - **S41**：BBAW/Kant Digital 原著目录的 1785、1788、1797 出版年逐项核过；未核罗素第一印次。
 
 来源登记只记录实际阅读范围，不把索引、网页转录、学者释义自动提升为原版影印。
+
+## R05-A：末章逻辑分析、自证与回头校读（2026-10-28）
+
+S49：Russell 第三卷末章 HTML 转录，实际读过该章但**非 1945 实页**。S50：《On Denoting》1905 网络转录。S51：SEP Descriptions §§2–3。S52：SEP Logical Atomism §§1–3。S53：SEP Russell Paradox，2026夏季版。S54：SEP Infinity §3.3.2。S55：SEP Analytic/Synthetic §3.2。S56：SEP Russell §§2/4。S57：2026 Oxford Handbook 仅**摘要**。具体网址/阅读范围/不支持的断言见 [source_cards.json](source_cards.json) 与 [R05 ACCESS LOG](../05-audit/R05-ACCESS-LOG.md)。
+
+仅记原典转录/学术诠释不同证据级别，全文出版物、整书页图和所谓已独立审核均未获得。

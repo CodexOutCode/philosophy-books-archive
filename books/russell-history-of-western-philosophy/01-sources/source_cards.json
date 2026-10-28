@@ -443,6 +443,87 @@
       "read_scope": "§§257–260; translation for language crosscheck, not German edition",
       "supports": "Nietzsche Beyond Good and Evil Zimmern English",
       "does_not_support": "No first-impression physical page collation, independent scholarly adjudication, or whole-volume verification"
+    },
+    {
+      "id": "S49",
+      "type": "russell_chapter_web_transcription",
+      "url": "https://zanotowane.pl/1151/107/",
+      "access": "chapter_XXXI_read",
+      "read_scope": "HWP Book III Part II Ch XXXI, online HTML whole final chapter, identified by heading and internal text; printed labels 828–832 inferred by independent catalogue, NOT authenticated first print",
+      "supports": "Russell descriptions, Frege/Cantor, math, physics and closing method/ethics chapter",
+      "does_not_support": "No authenticated 1945 impression; HTML contains obvious typo/spacing corruption; not a physical-page witness"
+    },
+    {
+      "id": "S50",
+      "type": "russell_1905_primary_article_web_transcription",
+      "url": "https://users.drew.edu/~jlenz/br-on-denoting.html",
+      "access": "relevant_paragraphs_read",
+      "read_scope": "On Denoting (1905), opening through definite-description uniqueness/quantifiers and related objections",
+      "supports": "Russell's own 1905 definite description theory, use of variables and scopes",
+      "does_not_support": "Transcription not line-by-line checked against 1905 journal facsimile; does not prove natural-language theory universally adequate"
+    },
+    {
+      "id": "S51",
+      "type": "scholarly_secondary",
+      "url": "https://plato.stanford.edu/entries/descriptions/",
+      "access": "sections_2_and_3_read",
+      "read_scope": "Descriptions, §2 Russell's Theory and §3 motivations: existence, uniqueness, negation scope",
+      "supports": "Technical semantics of Russell's descriptions and distinctions in scope",
+      "does_not_support": "Not an original Russell witness or a settled empirical theory of language"
+    },
+    {
+      "id": "S52",
+      "type": "scholarly_secondary",
+      "url": "https://plato.stanford.edu/entries/logical-atomism/",
+      "access": "sections_1_to_3_selected",
+      "read_scope": "Russell's Logical Atomism, intro, methods, 1903/1905 changes and later revisions; revised 2025-07-23",
+      "supports": "Distinguish methods of analysis from atomistic ontology; note shifts over time",
+      "does_not_support": "Cannot certify Russell's self-portrait or explain all science via one ontology"
+    },
+    {
+      "id": "S53",
+      "type": "scholarly_secondary",
+      "url": "https://plato.stanford.edu/archives/sum2026/entries/russell-paradox/index.html",
+      "access": "historical_and_logic_sections_read",
+      "read_scope": "Russell's Paradox, 2026 substantive revision, core paradox and foundational responses",
+      "supports": "Frege Basic Law V obstacle and development of types/restrictions",
+      "does_not_support": "Not proof that all logicism fails or that Gödel alone settles every question"
+    },
+    {
+      "id": "S54",
+      "type": "scholarly_secondary",
+      "url": "https://plato.stanford.edu/entries/infinity/",
+      "access": "section_3_3_2_read",
+      "read_scope": "Infinity §3.3.2 Dedekind-infinite proper-subset bijection and axiom-of-choice qualifications",
+      "supports": "Proper-subset-equivalent-infinity has earlier Bolzano/Dedekind attribution and foundational nuances",
+      "does_not_support": "Cannot alone establish exact words of Cantor or whether Russell knowingly misattributed"
+    },
+    {
+      "id": "S55",
+      "type": "scholarly_secondary",
+      "url": "https://plato.stanford.edu/entries/analytic-synthetic/",
+      "access": "section_3_2_and_related_read",
+      "read_scope": "Analytic/Synthetic Distinction on Kant, Frege/Russell logicism and its philosophical complications",
+      "supports": "Distinguishes formal reconstruction from settled Kant-refutation; links to R03",
+      "does_not_support": "Not a proof of Kant's original view or Russell's first-impression phrasing"
+    },
+    {
+      "id": "S56",
+      "type": "scholarly_secondary",
+      "url": "https://plato.stanford.edu/entries/russell/",
+      "access": "sections_2_4_and_chronology_read",
+      "read_scope": "Bertrand Russell, revised 2024, logicism, paradox, theory of descriptions and chronology",
+      "supports": "Independent historical context on Frege, Peano, Russell and Whitehead",
+      "does_not_support": "Not full comparative reception history or guarantee of self-reported discovery chronology"
+    },
+    {
+      "id": "S57",
+      "type": "scholarly_abstract_only",
+      "url": "https://academic.oup.com/edited-volume/61542/chapter-abstract/568258591",
+      "access": "abstract_only",
+      "read_scope": "Klement, Peano, Frege, and Russell's Logical Influences, Oxford Handbook online abstract 2026-07-22",
+      "supports": "Research candidate: Russell's early Peano influence and later encounter with Frege",
+      "does_not_support": "Abstract does not establish every detailed intellectual influence or prior reception of Frege"
     }
   ]
 }
