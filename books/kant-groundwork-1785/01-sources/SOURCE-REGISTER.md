@@ -102,6 +102,13 @@
 - 这是一条跨首轮批次范围的序言文本锚，不增加AA4:393–400的完成分母；`moralisch gut`与`moralischer Wert`及主观误判义务的关系未定。
 - 作者侧逐项说明：[七项原典证据回查](../05-audit/PROOF-OBLIGATION-PRIMARY-ANCHOR-AUDIT.md)。
 
+### K-ALT-01｜Austria-Forum：标注1785但包含第二版措辞的现代重排文本（初版校勘排除）
+
+- https://austria-forum.org/web-books/metaphysik00de1785isds/000014 （网页写1785和“70页”，但此处V-003有1786特有Maxime短语）。
+- https://austria-forum.org/web-books/metaphysik00de1785isds/000015 （V-004含1786的“意志效果而非活动”，非1785“meines Willens”）。
+- 实际点击第14页配图可看到现代字体/现代70页重排版面，并非1785原印Fraktur书页。故**不能作初版影像D3，也不能作独立1785D1见证**。不能据此指控平台蓄意误标或断言整书来自1786版。
+- 原因、精确指纹及来源准入政策：[EDITION-MISLABEL-AUDIT.md](EDITION-MISLABEL-AUDIT.md)。
+
 ## 二手研究与解释史
 
 ### K-SEC-01｜Stanford Encyclopedia of Philosophy：Kant’s Moral Philosophy

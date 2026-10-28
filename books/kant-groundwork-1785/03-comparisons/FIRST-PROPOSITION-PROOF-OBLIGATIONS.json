@@ -60,6 +60,19 @@
             "unresolved_bridge": "Schönecker's objective-law P2S strengthens the literal will-principle claim; needs separate support.",
             "finding": "textual_anchor_located_not_proof",
             "status": "open"
+          },
+          "second_pass": {
+            "status": "open",
+            "audit_ref": "../../05-audit/R-B2-FORMAL-PRINCIPLE-TO-OBJECTIVE-LAW.md",
+            "exact_anchor": "AA 4:400 lines 1–16, 17–19, 25–33 and Maxime footnote",
+            "bounded_claim": "(ActionFromDuty AND MaterialMotiveExcluded) -> FormalPrincipleDeterminesWill",
+            "missing_bridges": [
+              "Formality -> objectively universally binding law",
+              "subjective maxim -> objectively valid practical law",
+              "source of normative necessity"
+            ],
+            "edition_caution": "1785 V-003 lacks 1786 insert in that sentence, 1785 image pending; 1785 still uses Maxime in later original passage",
+            "philosophy_acceptance": "not_passed"
           }
         },
         {

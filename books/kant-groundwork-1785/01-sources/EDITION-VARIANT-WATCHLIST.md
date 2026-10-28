@@ -56,3 +56,7 @@
 ## 2026-10-28 V-009补核
 
 直接查看Paderborn [1786第二版第一部分扫描PDF](https://digital.ub.uni-paderborn.de/download/pdf/8078921.pdf) 原版印页15（PDF零起索引15），确见“Es kann daher nichts anders”；Stephen Orr的1785版本印页15.21转录为“Es kann also nichts anders”。原版1785图像仍未核，双版D3校勘未通过。两种副词都表示推论，不应夸大成重要的哲学理论变化。另见[15–17页推理桥卡](../02-annotations/pilot/KG-P002-TRANSITION-15-17.md)。
+
+## 2026-10-28 外部底本文字身份的反向检验
+
+[Austria-Forum自标1785的70页现代文本](https://austria-forum.org/web-books/metaphysik00de1785isds/000014)在V-003处写1786版特有的Maxime补语，其[下一页](https://austria-forum.org/web-books/metaphysik00de1785isds/000015)又在V-004处用第二版“效果而非意志活动”。网页的页号是现代重排页号，不是1785原版印页号。判定为**版本身份待查的现代重排文本，禁止作为1785原始异文独立见证**。这不是康德新异文，不新增V-010；详见[反例审计](EDITION-MISLABEL-AUDIT.md)。
