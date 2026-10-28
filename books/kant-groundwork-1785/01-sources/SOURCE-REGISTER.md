@@ -156,6 +156,35 @@
 - 阅读层级：出版页和 extract；未审读全文。
 - 用途：对“支持性倾向能否与道德价值共存”的典型解释做文献检索；不能仅据 extract 归纳作者最终立场。
 
+## 2026-10-28 专题全文文献新增（与旧的摘要层级材料分开）
+
+### K-SEC-09｜Dieter Schönecker 2012：第一命题与 Folgerung
+
+- **完整文献**：“Once Again: What is the ‘First Proposition’ in Kant's Groundwork? Some Refinements, a New Proposal, and a Reply to Henry Allison,” *Kantian Review* 17(2), 281–296 (2012), DOI 10.1017/S1369415412000064。
+- **实际全文阅读**：大学公开PDF https://www.uni-siegen.de/files/default/media/documents/2026-01/2012_once_again.pdf ，16页；逐节阅读§1对“敬重为第一命题”的重构、§1.2演绎可能性、§2推论附带结论测试、§3对Allison的回应；检查部分PDF截图。
+- 论点：第一命题不在原文明确编号，需从AA4:397–399关于义务的材料重构；第三命题作为前两命题 `Folgerung` 的性质须另查。
+- 不应误称“作者证明自己的重构是康德唯一正确含义”；Allison的反对仅通过本文**二手引文**读取，未直接读Allison专著章节。
+
+### K-SEC-10｜Samuel Kahn 2026：义务动机与道德价值
+
+- “The Motive of Duty and Kantian Moral Worth,” *Philosophical Investigations* 49(4), 349–361 (2026), 首发2026-08-13, DOI 10.1111/phin.70036。
+- **实际全文阅读**：期刊Open Access HTML https://onlinelibrary.wiley.com/doi/10.1111/phin.70036 ，已读§1、§2六个子段、§3及局部注脚。
+- 主张：行动的道德价值归根于善良意志；义务可以为主导/限制性次要动机；即使出于义务仍可能错误判断义务而做出违背义务的行为，所以行动具有道德价值需要审查实际合规与义务动机。反对以经验可靠性作为根本价值来源。
+- **区别**：这不是K-SEC-06（同作者**2021**年的 “Rethinking Kant on Duty”，仍未读正文），绝不能把K-SEC-06标为全文已读。
+
+### K-SEC-11｜Pauline Kleingeld 2025：分析方法/逆溯论证
+
+- “Kant’s Analytic Method and the Argument of Groundwork I,” *Proceedings of the Aristotelian Society* 125(2), 179–202 (2025), DOI 10.1093/arisoc/aoaf009；大学正式出版页 https://research.rug.nl/en/publications/kants-analytic-method-and-the-argument-of-groundwork-i/ 。
+- **实际阅读限度**：研究门户正式摘要 + 2025-03-10作者公开的1页完整讲座提纲 https://www.aristoteliansociety.org.uk/wp-content/uploads/2025/03/Unknown.pdf （看过PDF截图）。她将AA4:393开篇确定为第一命题，主张第一部分以分析/逆溯推理联通三命题和最后法则公式。
+- **未读正式全文**：大学虽然提供CC BY 489KB终版PDF，但当前访问返回403；不能将讲义当完整24页论文。
+
+### K-SEC-12｜Klaus Steigleder 2022（待阅读全文）
+
+- “Der ‘erste Satz’ in Grundlegung I,” *Kant-Studien* 113(2), 179–191 (2022), DOI 10.1515/kant-2022-2015。
+- 当前只见**出版/摘要搜索结果**；作为“第一命题”其他选项的后续候选，不能凭摘要推出其全部论证细节。
+
+- 对照研究产物：[FIRST-PROPOSITION-AND-MORAL-WORTH-SCHOLARSHIP.md](../03-comparisons/FIRST-PROPOSITION-AND-MORAL-WORTH-SCHOLARSHIP.md)。
+
 ## 来源登记规则
 
 每条来源必须登记作者/题名/年份、版本、合法访问方式、实际阅读层级、实际页码或段落、支持/反对的具体命题、引用链、外推限制和未核实字段。原典证明“康德在此处写了什么”，不自动证明该论证有效；摘要与书目元数据不等于全文阅读。
