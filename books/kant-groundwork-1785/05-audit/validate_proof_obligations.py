@@ -10,7 +10,7 @@ EXPECTED = {"P1-R", "P1-G"}
 
 def inspect(data):
     errors = []
-    if data.get("schema_version") != "0.1" or data.get("unit_id") != "KG-P002":
+    if data.get("schema_version") != "0.2" or data.get("unit_id") != "KG-P002":
         errors.append("unexpected model schema/unit")
     if data.get("first_edition_facsimile_checked") is not False:
         errors.append("first-edition image must remain unverified")
@@ -48,7 +48,7 @@ def inspect(data):
                      for h in hypotheses for p in h.get("proof_obligations", [])
                      if "second_pass" in p]
     if second_passes:
-        if len(second_passes) != 1 or second_passes[0][0] != "R-B2":
+        if len(set(x[0] for x in second_passes)) != len(second_passes) or any(x[0] not in ("R-B2", "G-B1") for x in second_passes):
             errors.append("unexpected/duplicate second-pass proof claim")
         for proof_id, details in second_passes:
             if (not isinstance(details, dict) or details.get("status") != "open"
@@ -57,15 +57,23 @@ def inspect(data):
                 or len(details.get("missing_bridges", [])) < 3):
                 errors.append(f"{proof_id}: second-pass lacks explicit unproved bridges")
     premise = data.get("kahn_2026_necessary_condition", {})
-    if premise.get("formula") != "W -> (C and D)" or premise.get("status") != "scholar_interpretation_not_accepted_theorem":
-        errors.append("scholar's necessary condition has been misrepresented")
+    if premise.get("formula") != "W -> (C and D)" or premise.get("status") != "projection_of_explicit_scholar_biconditional_not_complete_position":
+        errors.append("necessary projection does not capture Kahn full thesis")
+    # Kahn 2026 explicitly asserts IFF in endnote 3; do not downgrade to one-way necessity.
+    whole = data.get("kahn_2026_explicit_biconditional_claim", {})
+    if (whole.get("formula") != "W <-> (C and D)" or
+        whole.get("claim_status") != "explicit_scholar_position_not_independent_kant_proof" or
+        "endnote 3" not in whole.get("exact_location", "").lower()):
+        errors.append("missing/overstated Kahn 2026 explicit iff in endnote 3")
     witnesses = {x.get("role"): x for x in data.get("countermodels", [])}
     mistaken = witnesses.get("refutes_D_implies_C", {})
-    suff = witnesses.get("refutes_C_and_D_suffices_for_W", {})
+    suff = witnesses.get("illustrates_necessity_alone_does_not_entail_sufficiency", {})
     if not (mistaken.get("D") is True and mistaken.get("C") is False and mistaken.get("W") is False):
         errors.append("CM1 is not a countermodel for D implies C")
-    if not (suff.get("C") is True and suff.get("D") is True and suff.get("W") is False):
-        errors.append("CM2 is not a countermodel for sufficient-condition inference")
+    if not (suff.get("C") is True and suff.get("D") is True and suff.get("W") is False
+            and suff.get("compatible_with_kahn_explicit_biconditional") is False
+            and suff.get("valid_for") == "one_way_projection_only_not_counterexample_to_kahn_author_claim"):
+        errors.append("CM2 must be labeled as a formal projection test that violates Kahn full iff")
     for case in data.get("illustrative_cases", []) + data.get("countermodels", []):
         if any(type(case.get(k)) is not bool for k in ("C", "D", "W")):
             errors.append(f"{case.get('id')}: non-Boolean logical variables")
@@ -76,17 +84,18 @@ def inspect(data):
 
 def self_test():
     example = {
-        "schema_version": "0.1", "unit_id": "KG-P002",
+        "schema_version": "0.2", "unit_id": "KG-P002",
         "first_edition_facsimile_checked": False,
         "verification": {"independent_philosophy_review": "not_checked"},
         "hypotheses": [
             {"id": "P1-R", "source_id": "S1", "proof_obligations": [{"id": "R1", "question": "?", "status": "open"}]},
             {"id": "P1-G", "source_ids": ["S2"], "proof_obligations": [{"id": "G1", "question": "?", "status": "open"}]}
         ],
-        "kahn_2026_necessary_condition": {"formula": "W -> (C and D)", "status": "scholar_interpretation_not_accepted_theorem"},
+        "kahn_2026_necessary_condition": {"formula": "W -> (C and D)", "status": "projection_of_explicit_scholar_biconditional_not_complete_position"},
+        "kahn_2026_explicit_biconditional_claim": {"formula": "W <-> (C and D)", "claim_status": "explicit_scholar_position_not_independent_kant_proof", "exact_location": "Wiley endnote 3"},
         "countermodels": [
             {"id": "CM1", "role": "refutes_D_implies_C", "C": False, "D": True, "W": False},
-            {"id": "CM2", "role": "refutes_C_and_D_suffices_for_W", "C": True, "D": True, "W": False}
+            {"id": "CM2", "role": "illustrates_necessity_alone_does_not_entail_sufficiency", "C": True, "D": True, "W": False, "compatible_with_kahn_explicit_biconditional": False, "valid_for": "one_way_projection_only_not_counterexample_to_kahn_author_claim"}
         ],
         "illustrative_cases": []
     }
@@ -105,7 +114,13 @@ def self_test():
         "status": "accepted", "philosophy_acceptance": "passed",
         "audit_ref": "imagined.md", "missing_bridges": []}
     assert inspect(bad), "premature second-pass acceptance must fail"
-    print("PASS: valid fixture + four deliberate logical/evidence failures rejected")
+    bad = json.loads(json.dumps(example))
+    bad["kahn_2026_explicit_biconditional_claim"]["formula"] = "W -> (C and D)"
+    assert inspect(bad), "removing Kahn's iff must fail"
+    bad = json.loads(json.dumps(example))
+    bad["countermodels"][1]["compatible_with_kahn_explicit_biconditional"] = True
+    assert inspect(bad), "mislabeling CM2 as Kahn-compatible must fail"
+    print("PASS: valid fixture + six deliberate logical/evidence failures rejected")
 
 
 def main():
