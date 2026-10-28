@@ -1,5 +1,15 @@
 # 接手说明｜当前阶段
 
+## 2026-10-28 最新断点｜R-B2第三轮 O1：形式普遍性≠已证明的客观道德法则
+
+- 直接读康德[AA4:400](https://korpora.org/kant/aa04/400.html)形式决定根据的`wenn`条件；跨范围核[AA4:419](https://korpora.org/kant/aa04/419.html)、[420](https://korpora.org/kant/aa04/420.html)、[421](https://korpora.org/kant/aa04/421.html)、[429](https://korpora.org/kant/aa04/429.html)、[431](https://korpora.org/kant/aa04/431.html)、[436](https://korpora.org/kant/aa04/436.html)、[440](https://korpora.org/kant/aa04/440.html)。重要结论：道德法则要求普遍形式，但公式可表述不等于客观约束已获独立证明；AA4:420明确把公式识别与定言命令何以可能分开。跨范围页不增加P001/P002分母。
+- 新读Biondi2024 *The Matter and Form of Kant's Moral Law* 官方开放HTML摘要、§3.1–3.4关键正文：法则普遍形式并不单独区分自然/道德法则，论文以形式/目的/理性主体的形质解释回应多公式问题；是Schönecker O1强认同的竞争性解释压力，**不是Biondi正式驳倒他**。未读论文PDF页图，Watkins2019和Collins讲义原版未独立核实。
+- [V-008](../01-sources/EDITION-VARIANT-WATCHLIST.md)重大边界：两原版1785/1786印80.7数字转录是`eine Maxime`，1903学院版/1786v编辑为`eine Materie`；Biondi引述后者的英语读法，但同页后续仍有真正的`Materie`措辞，不能一词差就判整个形质论无效。**两原版此处原印页图均未看见，仍D1，不升D3**。
+- 提交[专项研究](../05-audit/O1-FORMAL-PRINCIPLE-TO-OBJECTIVE-LAW-2024-BIONDI-V008.md)、[机读7种形式条件模型](../03-comparisons/O1-FORM-OBJECTIVITY-EDITION-PRESSURE.json)及[结构/反例验证器](../05-audit/validate_o1_form_objectivity.py)，主模型R-B2 third_pass依然OPEN；父校验器增加防范虚报版本和规范效力的守卫。**Python尚未在完整仓库checkout执行，CI状态待核，独立哲学审查未过**。
+- 计数：7/7首轮、4/7二轮、**3/7三轮（G-B2/R-B3/R-B2）**、1/7四轮（G-B2）、0/7独立验收；保持PR #38 Draft，不自动Ready/合并，不修改《纯粹理性批判》。
+- 下一断点：独审O1“普遍形式必要≠充分”的条件边界；获取1785/1786印80页影像裁定V-008；检验Biondi形质说在原版`Maxime`之下的最强存活论证，避免用编辑版偷换。
+
+
 ## 2026-10-28 最新断点｜R-B3第三轮：Schönecker 2012 三段严格推导逐前提审计
 
 - **已读原论文及原页面图**：Schönecker 2012 `Kantian Review`印284–285（PDF索引3–4）、286–287及印295脚注27（索引14）。作者并非空谈“敬重＋形式原则⇒义务”，而是显式分列**主观、客观、最终定义合并**三套全称推理。接受其大/小前提及最终定义桥后，形式有效；没有据此证明这些前提都是康德原文中已证的。
