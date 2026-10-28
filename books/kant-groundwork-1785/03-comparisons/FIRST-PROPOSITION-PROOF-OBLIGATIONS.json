@@ -1,5 +1,5 @@
 {
-  "schema_version": "0.1",
+  "schema_version": "0.2",
   "unit_id": "KG-P002",
   "status": "draft_not_independently_reviewed",
   "primary_scope": "AA 4:393-400",
@@ -124,6 +124,29 @@
             "unresolved_bridge": "Duty contains good will under subjective impediments, but moral-worth transfer to each action remains open.",
             "finding": "textual_anchor_located_not_proof",
             "status": "open"
+          },
+          "second_pass": {
+            "status": "open",
+            "philosophy_acceptance": "not_passed",
+            "audit_ref": "../05-audit/G-B1-GOOD-WILL-TO-ACTION-VALUE.md",
+            "original_anchors": [
+              "AA 4:393.5-7",
+              "AA 4:394.13-27",
+              "AA 4:397.1-10",
+              "AA 4:399.35-400.9",
+              "AA 4:390.4-8 (preface)"
+            ],
+            "scholarship": [
+              "Kahn 2026 section 3 and endnote 3",
+              "Kleingeld 2025 full text, already read in parallel"
+            ],
+            "candidate_argument": "Good will unconditional value; duty contains good will; Kahn says duty action manifests good willing; Kahn asserts W iff C&D.",
+            "missing_bridges": [
+              "When and why the value of a good WILL grounds special moral worth of this ACT",
+              "Why action conformity C matters even though AA4:394 denies that good-will value depends on success; wrong action != unsuccessful outcome",
+              "Whether D refers to sincerely perceived duty or action determined by objectively right law, and how actual rightness is assessed"
+            ],
+            "interpretation_scope": "Kahn explicit full iff is a contested scholar reconstruction, not a textually proved Kant theorem"
           }
         },
         {
@@ -200,12 +223,14 @@
     "W": "作为Kahn解释模型的特殊道德价值，未证明与序言moralisch gut在各语境完全等值",
     "G": "行动者长期品格/Gesinnung，不可由一次行动推断",
     "B": "主体真诚地相信某行为是义务；仅有该信念并不意味着信念推动行动",
-    "L": "行动确实因客观有效的道德法则而作；是否与D等价是争议问题"
+    "L": "行动确实因客观有效的道德法则而作；是否与D等价是争议问题",
+    "V": "善良意志本身的无条件价值；与一个具体行动的特殊道德价值W分开"
   },
   "kahn_2026_necessary_condition": {
     "formula": "W -> (C and D)",
     "source_id": "K-SEC-10",
-    "status": "scholar_interpretation_not_accepted_theorem"
+    "status": "projection_of_explicit_scholar_biconditional_not_complete_position",
+    "note": "Earlier register omitted sufficiency; endnote 3 actually asserts iff."
   },
   "countermodels": [
     {
@@ -215,16 +240,19 @@
       "D": true,
       "W": false,
       "interpretation": "主观D可为真但行动客观不合规C为假；若把D改成确实因客观法则行动，必须重新审查该反模型的语义。",
-      "kind": "logical_witness_not_historical_case"
+      "kind": "logical_witness_not_historical_case",
+      "compatible_with_kahn_explicit_biconditional": true
     },
     {
       "id": "CM2",
-      "role": "refutes_C_and_D_suffices_for_W",
+      "role": "illustrates_necessity_alone_does_not_entail_sufficiency",
       "C": true,
       "D": true,
       "W": false,
-      "interpretation": "仅从必要条件W⇒(C∧D)不能推出其逆命题；不声称真实世界存在或康德认可这样的道德反例。",
-      "kind": "formal_witness_not_claim_of_actual_Kantian_case"
+      "interpretation": "仅从W⇒(C∧D)这一单向投影不能推出逆命题。但Kahn脚注3明确主张W⇔(C∧D)，所以CM2违反其完整主张，不得作为对作者实际论点的反例。",
+      "kind": "formal_witness_not_claim_of_actual_Kantian_case",
+      "compatible_with_kahn_explicit_biconditional": false,
+      "valid_for": "one_way_projection_only_not_counterexample_to_kahn_author_claim"
     }
   ],
   "illustrative_cases": [
@@ -271,7 +299,7 @@
       "scope": "preface cross-reference; not a pilot-completion page"
     }
   ],
-  "semantic_warning": "CM1 works under subjectively motivated D, not if D is defined as infallibly correct obedience to objectively valid law; AA4:390 does not settle W iff C&D.",
+  "semantic_warning": "Separate subjective duty motive D, actual conformity C, action worth W and unconditional good-will value V. Kahn explicitly claims W iff C&D; the project has not independently proved that Kant holds this full biconditional.",
   "reading_updates": [
     {
       "date": "2026-10-28",
@@ -281,5 +309,14 @@
       "facsimile_visual_screenshots": "403_not_available",
       "does_not_change_philosophical_acceptance": true
     }
-  ]
+  ],
+  "kahn_2026_explicit_biconditional_claim": {
+    "formula": "W <-> (C and D)",
+    "source_id": "K-SEC-10",
+    "exact_location": "Wiley open-access full article, endnote 3 and main text section 3",
+    "url": "https://onlinelibrary.wiley.com/doi/10.1111/phin.70036",
+    "claim_status": "explicit_scholar_position_not_independent_kant_proof",
+    "assessment": "Kahn explicitly says moral worth iff actual conformity to duty and acting from duty. This is not a theorem independently established by this project.",
+    "reading_level": "full_text_and_endnote_directly_rechecked"
+  }
 }
