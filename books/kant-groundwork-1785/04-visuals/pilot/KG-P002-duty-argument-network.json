@@ -294,6 +294,13 @@
       "compatibilist_Noller"
     ],
     "author_philosophy_acceptance": false,
-    "no_new_svg_edges": "Existing 7 structural arrows unchanged; competing causal hypotheses are separate metadata"
+    "no_new_svg_edges": "No new P002 SVG arrows; cross-work data is interpretation/evidence metadata, not proven P002 entails edges",
+    "third_pass_ref": "../../05-audit/G-B2-SECOND-CRITIQUE-AND-NOLLER-EXCERPT.md",
+    "cross_work_anchors": [
+      "AA5:76.04-19",
+      "AA5:78.20-29"
+    ],
+    "noller_reading_level": "Cambridge 8-page official excerpt, printed pp1 and 5 visual screenshot; 82-page full work not read",
+    "psychological_mechanism_independently_proven": false
   }
 }

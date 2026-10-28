@@ -41,6 +41,7 @@
 - [两套第一命题重构的机器可读证明义务](03-comparisons/FIRST-PROPOSITION-PROOF-OBLIGATIONS.json)
 - [第一命题与道德价值的逻辑反模型审计](05-audit/FIRST-PROPOSITION-LOGIC-TEST.md)
 - [G-B1善良意志价值与行动道德价值专项审计（含Kahn脚注3勘误）](05-audit/G-B1-GOOD-WILL-TO-ACTION-VALUE.md)
+- [G-B2跨《实践理性批判》AA5:76/78与Noller正式8页节选实读](05-audit/G-B2-SECOND-CRITIQUE-AND-NOLLER-EXCERPT.md)
 - [G-B2敬重的规范根据、意识效果与动机作用：专项审计](05-audit/G-B2-RESPECT-CAUSALITY-AND-MOTIVATION.md)
 - [G-B2五层因果/论证关系机读模型](03-comparisons/G-B2-RESPECT-CAUSAL-MODEL.json)
 - [G-B2证据状态与因果关系离线检验器](05-audit/validate_respect_causality.py)
