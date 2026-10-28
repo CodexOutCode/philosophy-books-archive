@@ -40,7 +40,7 @@
       "unit_ids": [
         "KG-P002"
       ],
-      "notes": "这是从案例组重构的初步命题；康德在此处没有把它单独标为第一命题。"
+      "notes": "案例组重构的合乎义务/出于义务区分，不是康德显式编号的第一命题。Schönecker 2012（P1-R：敬重）与Kleingeld 2025/Kahn 2026（P1-G：善良意志）有竞争性重构；Kleingeld正式全文尚未读，仅读讲义/摘要。"
     },
     {
       "id": "KG-P002-N2",
@@ -236,12 +236,35 @@
     "Graph is a draft and is not independently audited.",
     "The reconstructed first proposition is not presented as an explicitly numbered sentence in this range.",
     "Do not infer that sympathy is immoral or that inclination/duty controversy has been settled.",
-    "Version split: 1786 N5 Maxime phrase is confirmed on original printed page 13; 1785 N5 is supported by transcription only."
+    "Version split: 1786 N5 Maxime phrase is confirmed on original printed page 13; 1785 N5 is supported by transcription only.",
+    "2026-10-28 scholarly alternatives: P1-R (Schönecker 2012: respect/duty) versus P1-G (Kleingeld 2025 handout and Kahn 2026 full text: unconditional good will). Preserve both.",
+    "Kahn 2026 distinguishes acting from duty (D) from actual conformity to duty (C); a mistaken duty judgement may yield D without C. See scholarly comparison memo."
   ],
   "edition_verification": {
     "facsimile_1786_p13": "checked",
     "facsimile_1785_p13": "not_checked",
     "source": "https://digital.ub.uni-paderborn.de/download/pdf/8078921.pdf",
     "two_edition_collation_complete": false
-  }
+  },
+  "interpretive_alternatives": [
+    {
+      "id": "P1-R",
+      "claim": "出于义务是出于对道德法则的敬重",
+      "kind": "scholar_reconstruction",
+      "advocate": "Dieter Schönecker 2012",
+      "source_id": "K-SEC-09",
+      "status": "disputed"
+    },
+    {
+      "id": "P1-G",
+      "claim": "善良意志是不受限制的善（AA 4:393开头）",
+      "kind": "scholar_reconstruction",
+      "advocate": "Pauline Kleingeld 2025 (abstract+handout); Samuel Kahn 2026 (full text)",
+      "source_ids": [
+        "K-SEC-10",
+        "K-SEC-11"
+      ],
+      "status": "disputed"
+    }
+  ]
 }

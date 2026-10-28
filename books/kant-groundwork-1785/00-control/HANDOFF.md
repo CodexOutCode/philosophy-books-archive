@@ -1,5 +1,17 @@
 # 接手说明｜当前阶段
 
+## 2026-10-28 最新断点：第一命题与义务价值的全文专题文献
+
+- **已实际阅读全文**：Dieter Schönecker (2012), *Kantian Review* 17(2):281–296，大学公开16页PDF；Samuel Kahn (2026), *Philosophical Investigations* 49(4):349–361，Wiley Open Access全文HTML。书目、实际读的§范围与项目批判见 `03-comparisons/FIRST-PROPOSITION-AND-MORAL-WORTH-SCHOLARSHIP.md`。
+- **Kleingeld (2025) 限定阅读**：*Proceedings of the Aristotelian Society* 125(2):179–202，格罗宁根正式摘要+作者2025公开的1页演讲提纲已实际读；**正式24页PDF当前403，不能说读完论文**。
+- **核心竞争性重构**：Schönecker倾向把未标P1理解成AA 4:397–399的“出于义务即出于敬重”；Kleingeld/Kahn(2026)倾向把P1识别为AA 4:393善良意志首句。第三命题 `Folgerung` 可以被看作不同推论类型，**不能自动写成严格演绎已验收**。
+- **Kahn 2026实际纠正的评价盲点**：主体“出于义务”(D)却可能客观错认义务，使行动实际不合乎义务(C)。行动具道德价值(W)至少需审视C与D；并且同情共在不必然剥夺出于义务的可能。该作者的充分性及双重条件仍需和AA4:390、其他解释独立审查。
+- 2021年Samuel Kahn `Rethinking Kant on Duty` 仍**只核书目**，不能与2026同作者文章混淆；Satne2013也仍只取得摘要，不能称已读。
+- 已同步SOURCE-REGISTER、MOTIVATION-AND-MORAL-WORTH；新学术比较稿是作者侧研究，不是项目独立审查通过。
+- **1785原版印页13/14/15/17图像仍未目视核实**；1786已有4条单侧D3。PR #38保持Draft，不自动合并。
+
+
+
 ## 2026-10-28 最新断点｜V-009与AA 4:400–402邻文桥梁
 
 - 再读1786原版印页13–17，发现此前未单独登记的连接词异文 V-009：1785版分行转录“Es kann also nichts anders”，1786原版印页15照片“Es kann daher nichts anders”；现V-009以D1双版数字转录 + D3-1786单侧图片登记。

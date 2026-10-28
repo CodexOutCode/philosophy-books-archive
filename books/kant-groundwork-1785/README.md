@@ -35,6 +35,7 @@
 - [P002 图谱 SVG](04-visuals/pilot/KG-P002-duty-argument-network.svg)
 - [解释争议矩阵](03-comparisons/RESEARCH-MATRIX.md)
 - [动机、可靠性与道德价值专题](03-comparisons/MOTIVATION-AND-MORAL-WORTH.md)
+- [第一命题/第三命题推论方式与道德价值：专题论文比较](03-comparisons/FIRST-PROPOSITION-AND-MORAL-WORTH-SCHOLARSHIP.md)
 - [第一轮作者侧反方压力审查](05-audit/PILOT-ADVERSARIAL-REVIEW-01.md)
 - [首轮哲学论证推理充分性压力审查02](05-audit/PILOT-ARGUMENT-VALIDITY-CHECK.md)
 - [验收标准](05-audit/ACCEPTANCE-CRITERIA.md)
