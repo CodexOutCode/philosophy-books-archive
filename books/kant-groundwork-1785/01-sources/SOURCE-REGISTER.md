@@ -6,8 +6,9 @@
 
 ### K-PRI-01｜学院版第四卷目录与可读转录
 
-- 入口：[AA IV 目录](https://korpora.org/Kant/aa04/Inhalt4.html)
-- 已抽查页面：[AA 4:385](https://korpora.org/Kant/aa04/385.html)、[AA 4:393](https://korpora.org/Kant/aa04/393.html)、[AA 4:394](https://korpora.org/Kant/aa04/394.html)、[AA 4:395](https://korpora.org/Kant/aa04/395.html)、[AA 4:396](https://korpora.org/Kant/aa04/396.html)、[AA 4:397](https://korpora.org/Kant/aa04/397.html)、[AA 4:398](https://korpora.org/Kant/aa04/398.html)、[AA 4:399](https://korpora.org/Kant/aa04/399.html)、[AA 4:400](https://korpora.org/Kant/aa04/400.html)、[AA 4:406](https://korpora.org/Kant/aa04/406.html)、[AA 4:446](https://korpora.org/Kant/aa04/446.html)
+- 2026-10-28链路回归：实际网页可访问路径为 **小写 `/kant/`**；旧的 `/Kant/` 链接在当前读取器返回不可访问。已按大小写修复学院版目录与试验图谱的可复核URL。
+- 入口：[AA IV 目录](https://korpora.org/kant/aa04/Inhalt4.html)
+- 已抽查页面：[AA 4:385](https://korpora.org/kant/aa04/385.html)、[AA 4:393](https://korpora.org/kant/aa04/393.html)、[AA 4:394](https://korpora.org/kant/aa04/394.html)、[AA 4:395](https://korpora.org/kant/aa04/395.html)、[AA 4:396](https://korpora.org/kant/aa04/396.html)、[AA 4:397](https://korpora.org/kant/aa04/397.html)、[AA 4:398](https://korpora.org/kant/aa04/398.html)、[AA 4:399](https://korpora.org/kant/aa04/399.html)、[AA 4:400](https://korpora.org/kant/aa04/400.html)、[AA 4:406](https://korpora.org/kant/aa04/406.html)、[AA 4:446](https://korpora.org/kant/aa04/446.html)
 - 材料类型：学院版文本的网页转录及卷内目录，不是 1785 年初版扫描件。
 - 本轮实际核验：打开并阅读 AA 4:393–400 各页的可读转录，覆盖善良意志、自然目的论证、义务案例、第二命题、第三命题及 AA 4:400 对 Maxime 的脚注。也抽查了 385、406、446 页定位。
 - 可确认定位：作品题名从 AA 4:385 起；序言从 387 起；第一部分从 393 起；第二部分从 406 起；第三部分从 446 起。卷内下一部作品从 465 起。全书通常引用为 AA 4:385–463；具体研究单位必须标注具体 AA 页码。
