@@ -2561,6 +2561,58 @@
         "KCPR-068"
       ],
       "revision_trigger": "核后续完整窗口，避免强行一一映射 A/B 版。"
+    },
+    {
+      "id": "P-D37-01",
+      "kind": "PREMISE",
+      "label": "A192–196 与 B235–240 都以房屋／船的对照和主客时间先后区分展开，并拒绝由反复经验归纳获得先天因果必然性",
+      "version": "A+B",
+      "anchors": [
+        "A192–196",
+        "B235–240",
+        "AA III 169–172"
+      ],
+      "status": "transcription_checked",
+      "evidence_type": "T",
+      "rationale": "已核 A 版两次校对的逐页转录及 B 学院版转录；重要论证连续性不等于逐句相同或原印图像已核。",
+      "source_refs": [
+        "KCPR-069"
+      ],
+      "revision_trigger": "继续 A197–201/B240–245 的有界对读、原印页图和逐句异文审计。"
+    },
+    {
+      "id": "P-D37-02",
+      "kind": "PREMISE",
+      "label": "B173 指向尚未确定的先行状态关联项：一般因果条件的存在 ≠ 主体已发现具体原因/经验规律",
+      "version": "B",
+      "anchors": [
+        "AA III 173 Z12–23",
+        "A195–196 anti-induction"
+      ],
+      "status": "transcription_checked",
+      "evidence_type": "T",
+      "rationale": "康德把作为经验成立条件的因果普遍性与通过经验获得的具体概念清晰度区分；这能回应不知道原因的弱反模型，但不独立证明因果唯一性。",
+      "source_refs": [
+        "KCPR-069"
+      ],
+      "revision_trigger": "区分一般先行原因条件与具体因果律的验证。"
+    },
+    {
+      "id": "O-D37-01",
+      "kind": "OBJECTION",
+      "label": "CM37-A2 强反模型：是否存在有确定客观时间位置、非任意事件顺序但不依赖任何先行因果条件的可能经验？",
+      "version": "B+researcher",
+      "anchors": [
+        "AA III 169–173",
+        "D37 §3"
+      ],
+      "status": "open",
+      "evidence_type": "I",
+      "rationale": "弱反模型只是不知具体原因，不能反驳一般因果条件；强反模型若能在康德可能经验论域内成立，才会触及 N3-EX 的排他性。",
+      "source_refs": [
+        "KCPR-069"
+      ],
+      "revision_trigger": "形式化非因果客观事件认识并审查是否偷预设客观时钟、事件定义或一般先验规律。"
     }
   ],
   "edges": [
@@ -5091,6 +5143,62 @@
         "将第二类比完全代替演绎"
       ],
       "revision_trigger": "独立审查依赖方向。"
+    },
+    {
+      "id": "I-D37-E01",
+      "from": "P-D37-01",
+      "to": "I-D36-01",
+      "relation": "SUPPORTS",
+      "status": "partial",
+      "version_scope": "A+B",
+      "anchor": "A192–196; AA III 169–172",
+      "warrant": "后续几页证实房屋/船/规则/反归纳思路跨版具有连续性。",
+      "alternatives": [
+        "局部题头异文意味着两版本因果论完全断裂"
+      ],
+      "revision_trigger": "扩大有界窗口、核对原印。"
+    },
+    {
+      "id": "I-D37-E02",
+      "from": "P-D37-02",
+      "to": "O-D36-01",
+      "relation": "QUALIFIES",
+      "status": "partial",
+      "version_scope": "B",
+      "anchor": "AA III 173 Z12–23",
+      "warrant": "不知道具体经验原因不会自动否认事件仍有一般先行因果条件。",
+      "alternatives": [
+        "没有发现具体因果关联即没有因果条件"
+      ],
+      "revision_trigger": "核事件一般法则与经验具体发现的条件。"
+    },
+    {
+      "id": "I-D37-E03",
+      "from": "O-D37-01",
+      "to": "Q-D36-01",
+      "relation": "SUPPORTS",
+      "status": "open",
+      "version_scope": "B+researcher",
+      "anchor": "AA III 169–173",
+      "warrant": "强非因果事件时间序列在康德现象论域的可构成性决定 N3-EX 的真正争点。",
+      "alternatives": [
+        "一般规则性必然等价于因果而无需论证"
+      ],
+      "revision_trigger": "尝试无循环反例和最强康德回应。"
+    },
+    {
+      "id": "I-D37-E04",
+      "from": "P-D37-01",
+      "to": "Q-D35-01",
+      "relation": "QUALIFIES",
+      "status": "partial",
+      "version_scope": "A+B",
+      "anchor": "A195–196; B171–172",
+      "warrant": "反经验主义、事件对象性和因果先天条件已在 A 版出现，B 的具体修改不能简单当成新理论起源。",
+      "alternatives": [
+        "B 版才首次指出经验归纳无法产生因果必然性"
+      ],
+      "revision_trigger": "核两版本完整第二类比与异文层级。"
     }
   ]
 }
