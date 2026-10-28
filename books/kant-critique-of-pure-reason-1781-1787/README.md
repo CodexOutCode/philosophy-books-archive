@@ -290,3 +290,10 @@ D35｜图型论与第二类比：
 - [原典对照：N2/N3 规则与客观性审计](02-research/d35-schematism-second-analogy-n2-n3-calibration.md)
 - [R35-01–09 反模型账本](01-sources/d35-schematism-second-analogy-license-ledger.csv)
 - [K45 断点](00-control/TODO.md)：第二类比 A189–191/B232–235 有界 A/B 近读、CM35-B 反模型与图型≠图像的进一步核验。范畴演绎、图型感性应用、事件客观时间序列分属不同论证任务；不得将任一层当作全部类别已获独立验收。
+
+D36–D37｜第二类比的连续文本审计：
+- [D36：A189–191/B232–235、因果时序反例与图型≠图像](02-research/d36-second-analogy-a-b-objective-order-and-schema-test.md)
+- [R36-01–12 证据与反模型](01-sources/d36-a-b-second-analogy-objective-order-countermodels.csv)
+- [D37：A192–196/B235–240、因果先天性与未知具体原因](02-research/d37-second-analogy-a192-196-b235-240-necessity-and-unknown-cause.md)
+- [R37-01–08 因果必然性和反归纳审计](01-sources/d37-a-b-causal-necessity-induction-countermodels.csv)
+- 结论边界：A/B 有局部原则异文，也共同保留房屋/船/规则/反归纳的连续论证；因果范畴的独一适用必要性 N3-EX 未独立证明。仅核转录，未核原版页图或视觉图谱。
