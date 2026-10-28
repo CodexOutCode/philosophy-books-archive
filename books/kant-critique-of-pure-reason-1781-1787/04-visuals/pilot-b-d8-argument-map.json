@@ -1546,6 +1546,114 @@
         "KCPR-049"
       ],
       "revision_trigger": "完整核读 Sutherland ch.5 与 Rosefeldt 正文，和 B160–161 原版对照。"
+    },
+    {
+      "id": "P-D28-01",
+      "kind": "PREMISE",
+      "label": "§17：直观杂多在被给予方面受时空形式约束，在要可被联结于同一意识方面受统觉综合统一约束",
+      "version": "B",
+      "anchors": [
+        "B136–137",
+        "AA III 111:4–15"
+      ],
+      "status": "primary_transcription_checked",
+      "evidence_type": "P",
+      "rationale": "感性给予和在意识内的联结是康德明确区分的方面；不能由此推出所有感性内容都已构成对象判断。",
+      "source_refs": [
+        "KCPR-059"
+      ],
+      "revision_trigger": "核对 B 版原印页图，区分两种条件的精确量词。"
+    },
+    {
+      "id": "P-D28-02",
+      "kind": "PREMISE",
+      "label": "§19：客观判断的统觉统一与仅有主观联想有效性的表象关联不同",
+      "version": "B",
+      "anchors": [
+        "B141–142",
+        "AA III 114:3–31"
+      ],
+      "status": "primary_transcription_checked",
+      "evidence_type": "P",
+      "rationale": "客观统一是判断可具有客观有效性的条件，不能将其未经论证等同于任意单一直观的感性统一。",
+      "source_refs": [
+        "KCPR-059"
+      ],
+      "revision_trigger": "精核 objektiv / subjektiv 的语义并检查 §19 是否讨论所有认识事件。"
+    },
+    {
+      "id": "P-D28-03",
+      "kind": "PREMISE",
+      "label": "§20–21：判断的逻辑功能在决定直观杂多时构成范畴；§21 明说此证明仅是演绎开端",
+      "version": "B",
+      "anchors": [
+        "B143–145",
+        "AA III 115:1–30"
+      ],
+      "status": "primary_transcription_checked",
+      "evidence_type": "P",
+      "rationale": "§20 给出从知性统一到范畴的论证锚点，但 §21 自述尚须完成感性给予与经验应用的证明。",
+      "source_refs": [
+        "KCPR-059"
+      ],
+      "revision_trigger": "审查 §20 的量词与 §21 注释范围，不把它当全部完成。"
+    },
+    {
+      "id": "P-D28-04",
+      "kind": "PREMISE",
+      "label": "§24：形象综合是知性对感性的影响；纯范畴作为思维形式本身不足以认识确定对象",
+      "version": "B",
+      "anchors": [
+        "B150–152",
+        "AA III 119–120"
+      ],
+      "status": "primary_transcription_checked",
+      "evidence_type": "P",
+      "rationale": "区分 intellectual/figurative synthesis，并通过生产性想象力描述知性对感性的影响；不能借“影响”预设范畴已证明对一切感性内容有效。",
+      "source_refs": [
+        "KCPR-059",
+        "KCPR-052"
+      ],
+      "revision_trigger": "核对形象综合、图型化范畴与客观认知层级。"
+    },
+    {
+      "id": "Q-D28-01",
+      "kind": "OPEN_QUESTION",
+      "label": "D27 的 W1 不确定无限空间的单一表象，何以成为 §17/§19 所需的客观对象认识 W2？",
+      "version": "B+secondary",
+      "anchors": [
+        "B136–142",
+        "B160–161 footnote",
+        "Sutherland 2021 ch.5 abstract"
+      ],
+      "status": "open",
+      "evidence_type": "I",
+      "rationale": "单一表象方式并非已经完成无限区域综合，也不是对同一个对象作客观判断；需独立跨越「给予→可认识对象」桥梁。",
+      "source_refs": [
+        "KCPR-059",
+        "KCPR-058"
+      ],
+      "revision_trigger": "合法核读 Sutherland 第五章正文，结合空间作为几何对象与经验对象的差异作否证。"
+    },
+    {
+      "id": "Q-D28-02",
+      "kind": "OPEN_QUESTION",
+      "label": "D27 的 W2 客观统一如何经 §20 判断功能、§24 形象综合与 §26 必然符合，推出 W3 的所有可能经验知觉之连接都符合范畴？",
+      "version": "B+secondary",
+      "anchors": [
+        "AA III 115",
+        "AA III 119–120",
+        "AA III 124–127"
+      ],
+      "status": "open",
+      "evidence_type": "I",
+      "rationale": "康德列出各步并明确主张范畴普遍有效，但研究须检验非循环前提及「就连接而言」的全称域。",
+      "source_refs": [
+        "KCPR-059",
+        "KCPR-052",
+        "KCPR-053"
+      ],
+      "revision_trigger": "独立检查 §20–26 推论，不能将必要符合误写成综合事件严格同一，也不能缩为仅显式对象判断。"
     }
   ],
   "edges": [
@@ -3039,6 +3147,118 @@
         "把所有 world-unity 论证视为一种完成合成"
       ],
       "revision_trigger": "逐项测试 R27-01–R27-08，若源文提供非枚举机制则修订。"
+    },
+    {
+      "id": "I-D28-E01",
+      "from": "P-D28-01",
+      "to": "Q-D28-01",
+      "relation": "QUALIFIES",
+      "status": "reconstruction",
+      "version_scope": "B",
+      "anchor": "AA III 111–112",
+      "warrant": "§17 区分给予和作为对象认识所需的意识综合，因而 W1→W2 不是显然自足的推论。",
+      "alternatives": [
+        "一切单一表象本身就是对象认识"
+      ],
+      "revision_trigger": "区分 intuitive singularity 与 objective cognition。"
+    },
+    {
+      "id": "I-D28-E02",
+      "from": "P-D28-02",
+      "to": "Q-D28-01",
+      "relation": "REQUIRES",
+      "status": "open",
+      "version_scope": "B",
+      "anchor": "AA III 114",
+      "warrant": "若以判断客观性界定 W2，须解释 W1 怎样得到非联想式客观统觉统一。",
+      "alternatives": [
+        "世界统一只需主观空间联想"
+      ],
+      "revision_trigger": "文本核对判断与直观在这个论证中的关系。"
+    },
+    {
+      "id": "I-D28-E03",
+      "from": "Q-D27-01",
+      "to": "Q-D28-01",
+      "relation": "REQUIRES",
+      "status": "open",
+      "version_scope": "B+secondary",
+      "anchor": "Sutherland ch.5 abstract; AA III 111",
+      "warrant": "不确定整体的单一表象如何进入确定对象的客观认识尚须解释。",
+      "alternatives": [
+        "不确定表象本身完成所有客观认知"
+      ],
+      "revision_trigger": "核读 Sutherland 全文和 B§17–20。"
+    },
+    {
+      "id": "I-D28-E04",
+      "from": "P-D28-03",
+      "to": "Q-D28-02",
+      "relation": "QUALIFIES",
+      "status": "reconstruction",
+      "version_scope": "B",
+      "anchor": "AA III 115",
+      "warrant": "范畴来自决定杂多的判断功能，但 §21 仅是演绎开端，感性应用还需 §24/26。",
+      "alternatives": [
+        "§20 已完整证明人类感性领域的全部范畴有效性"
+      ],
+      "revision_trigger": "审计 §21 正文说明的缺口。"
+    },
+    {
+      "id": "I-D28-E05",
+      "from": "P-D28-04",
+      "to": "Q-D28-02",
+      "relation": "SUPPORTS",
+      "status": "reconstruction",
+      "version_scope": "B",
+      "anchor": "AA III 119–120",
+      "warrant": "形象综合为知性规则与感性直观之间提供中介候选，但不自动使 every spatial unity kategorial。",
+      "alternatives": [
+        "任意统一均直接等同范畴综合"
+      ],
+      "revision_trigger": "精核 figural vs intellectual synthesis。"
+    },
+    {
+      "id": "I-D28-E06",
+      "from": "Q-D28-01",
+      "to": "Q-D28-02",
+      "relation": "REQUIRES",
+      "status": "open",
+      "version_scope": "B",
+      "anchor": "AA III 111–127",
+      "warrant": "即便 W1→W2 成立，W2→W3 仍需范畴规则及经验知觉连接的普遍性。",
+      "alternatives": [
+        "任何客观可表象的空间即自动完成 B164 全称演绎"
+      ],
+      "revision_trigger": "与 D21 三模型比较。"
+    },
+    {
+      "id": "I-D28-E07",
+      "from": "Q-D28-02",
+      "to": "Q-D26-02",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B+secondary",
+      "anchor": "B164/AA III 127",
+      "warrant": "新文本审计准确定位 world-unity→category→perception 的缺口。",
+      "alternatives": [
+        "以 world-unity 的统一一词取消中间证明责任"
+      ],
+      "revision_trigger": "独立哲学审核与 1787 页图核验。"
+    },
+    {
+      "id": "I-D28-E08",
+      "from": "P-D28-02",
+      "to": "Q-D20-01",
+      "relation": "QUALIFIES",
+      "status": "reconstruction",
+      "version_scope": "B",
+      "anchor": "§19 AA III 114; §27 AA III 127",
+      "warrant": "判断中的客观统一不应直接扩张为每个感性内容都是显式对象认识。",
+      "alternatives": [
+        "知觉=判断=知识"
+      ],
+      "revision_trigger": "结合 Laiho 直接个别化论证与 §26 技术定义。"
     }
   ]
 }
