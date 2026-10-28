@@ -454,3 +454,12 @@
 - 新增 [D32 研究备忘录](../02-research/d32-preformation-objective-necessity-and-epigenesis.md) 与 [R32-01–R32-12](../01-sources/d32-preformation-objective-necessity-ledger.csv)：负面反驳“主观心理必然 ⇒ 对象因果必然”与正面演绎“先验统一 ⇒ 范畴客观有效”分开。
 - D32 图谱新增 6 节点/8 边，基于原有 D31/D31X 的 112/144，暂为 118 节点/152 边。K42 IN_PROGRESS，K43 OPEN。
 - Ferrini 的史学论证和 §27 的消极排他性都不构成许可证 N 已得到独立证明；原版页图、独立学术审查、图谱渲染及 CI 仍待检查。最终远端结构与 PR 状态以本轮写入结束后的准确 head 为准。
+
+### D32 远端结构复检（2026-10-28）
+
+通过 GitHub 连接逐项读回当前分支的文本文件，以独立 JS 检查与只读 `validate_workspace.py` 清单一致的结构项目；**并未运行 GitHub Actions，也没有宣称 Python 本身在 CI 中执行**。
+
+- 纳入校验的 **16 份 CSV**：所有记录行字段数符合各自表头，文件内主键非空且不重复，没有未闭合引号。来源登记 **63 条**，§26 审计 46 条，跨版本解释交叉表 31 条；新增 D32 表 **12 条**。
+- 论证图 JSON **118 节点 / 152 边**：无重复节点或边 ID，引用的 source_refs 均在来源登记中，所有边端点均存在，关系类型符合既有清单。
+- TODO **43 项**、K42 IN_PROGRESS / K43 OPEN，编号无重复。README、TODO、HANDOFF、验收日志、D32 备忘录、GRAPH-SCHEMA 等 **6 份 Markdown** 的本地文件目标检查未见失效。
+- **不能据此报学术 PASS、图谱视觉 PASS、A/B 原版扫描 PASS 或 CI PASS**；B 1787 原版页图、独立内容审查与图谱实际渲染仍未完成。Ferrini PDF 是核读的现代二手论文，不等于原典来源。
