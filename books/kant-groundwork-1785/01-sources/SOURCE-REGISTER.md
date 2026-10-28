@@ -274,6 +274,20 @@
 - **实际阅读：AA在线德文逐页关键段**：[4:446](https://korpora.org/kant/aa04/446.html)消极自由到特殊因果法则；[4:447](https://korpora.org/kant/aa04/447.html)互释与仍为综合命题；[4:448](https://korpora.org/kant/aa04/448.html)实践自由预设；[4:449](https://korpora.org/kant/aa04/449.html)对约束力之问；[4:450](https://korpora.org/kant/aa04/450.html)承认循环风险；[4:451](https://korpora.org/kant/aa04/451.html)、[4:452](https://korpora.org/kant/aa04/452.html)、[4:453](https://korpora.org/kant/aa04/453.html)双立场回应；[4:454](https://korpora.org/kant/aa04/454.html)有限主体的定言应当和自称Deduction；[4:455](https://korpora.org/kant/aa04/455.html)义务与感性/理性区别；[4:461](https://korpora.org/kant/aa04/461.html)实践效力确信与因果动因不可解释性之别。
 - **来源等级：学院版数字转录，非1785印页原版扫描的D3**。所述是作者文本的报告与研究者的分层，不是哲学论证被验证通过。详见[专项](../05-audit/O1-GIII-FREEDOM-AUTONOMY-RECIPROCITY-CIRCLE-AUDIT.md)。
 
+### K-SEC-18｜Martin Sticker 2014，《奠基》第三部分中的普通理性确认与恶棍例证（开放全文）
+
+- Martin Sticker, “How can Common Rational Capacities Confirm the Correctness of the Deduction in Groundwork III—and Why does it Matter?”, *Hegel Bulletin* 35(2) (2014):228–251, DOI [10.1017/hgl.2014.20](https://doi.org/10.1017/hgl.2014.20)，[Cambridge官方开放HTML全文](https://www.cambridge.org/core/journals/hegel-bulletin/article/how-can-common-rational-capacities-confirm-the-correctness-of-the-deduction-in-groundwork-iiiand-why-does-it-matter/19E1BA13EF4EF015FD749C2218C3C2F5)。
+- **实际阅读等级：出版社HTML全文**（摘要、I、II含恶棍论证、结论及III、相关注），**未逐页核看期刊PDF**。文章的目标是解释普通理性怎样确认演绎及其教育意义，作者并非想对整个Deduction作独立最终判决。
+- **核心新发现**：AA4:454–455普通人/恶棍的道德赞许与自视自由支持理性立场的可理解性、实践采取和内在价值，却未独立提供理性立场为何有**不可被倾向或利益压倒的无条件规范优先权**；作者明确说恶棍例子只是**部分确认**。须分开`G1 自律的规范身份`与`G2 无条件优先性`，以及认识、愿望与实际行动。这是R-B2的O1和R-B3规范“必然”的共同哲学压力。
+- [专项全文精读与反方审计](../05-audit/GIII-SCOUNDREL-NORMATIVE-PRIORITY-AND-ALLISON-DIACHRONIC.md)、[机读证据模型](../03-comparisons/GIII-SCOUNDREL-RECOGNITION-AUTHORITY.json)。文章援引Sussman2008及Allison2011的特定观点，不意味着本项目已经取得两人的原论著相应段落全文。
+
+### K-SEC-19｜Henry Allison 1990／2011／2012：三份不同著作、不同主张的摘要证据
+
+- **1990出版著作**：*Kant's Theory of Freedom*, ch12 “The deduction in Groundwork III”, Cambridge University Press 1990、[官网于2012在线发布的章节概要](https://www.cambridge.org/core/books/abs/kants-theory-of-freedom/deduction-in-groundwork-iii/88F0C92ED36AAFC5BDCFFAA6463A0191)；摘要明确称GIII的道德法则演绎有**严重缺陷**，但承认它试图提供演绎。**阅读级别仅官网摘要；2012是电子上线年份，不可写成1990原论诞生于2012。**
+- **2011另一本专评著作**：*Kant's Groundwork for the Metaphysics of Morals: A Commentary*，[章11摘要](https://academic.oup.com/book/9330/chapter-abstract/156112017)与[章12摘要](https://academic.oup.com/book/9330/chapter-abstract/156114177)，重新从自由预设、乞题风险及双立场尝试讨论演绎，也承认理智界根据论的形而上学负担。先前K-SEC-16已分章登记，继续保持**摘要级**。
+- **2012另一章论文**：Allison, “Kant's Practical Justification of Freedom,” *Essays on Kant* pp110–123，[官方摘要](https://academic.oup.com/book/8251/chapter-abstract/153834156)：《奠基》从作为一般理性行动者而自视自由出发，第二批判则由道德法则使自由假设有正当性；摘要区分**自发性/自律**来解释这一紧张。**只见正式摘要，未见整章**。
+- **审计结论**：三份材料不能混记为“同一论文的三次证明”，亦不能从相反摘要断定Allison自己已完全修正、撤回或证明某一种立场；准许的是研究路线与版本说明而非全文理论验收。
+
 ## 来源登记规则
 
 每条来源必须登记作者/题名/年份、版本、合法访问方式、实际阅读层级、实际页码或段落、支持/反对的具体命题、引用链、外推限制和未核实字段。原典证明“康德在此处写了什么”，不自动证明该论证有效；摘要与书目元数据不等于全文阅读。
