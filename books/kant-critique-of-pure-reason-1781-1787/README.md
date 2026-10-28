@@ -247,4 +247,10 @@ D29｜对象被给予、被认识与被判断：
 - [D29 研究备忘录：W1 → G（对象被给予）→ C（确定空间认识）／J（客观判断）→ E（范畴性经验连接）](02-research/d29-object-given-known-judged-and-world-unity.md)
 - [R29-01–R29-08 推论审计表](01-sources/d29-object-givenness-cognition-judgment-ledger.csv)
 - [KCPR-060：§17–21、§24、§26 学院版德文转录](01-sources/source-register.csv)
-- **新增限制：** §20 脚注“对象在直观中被给予”本身涉及综合及统觉统一；不能把它直接等同于 §19 的客观经验判断。§19 的客观判断可以拥有偶然的经验谓词，客观有效性不等于所有经验内容先天必然。K39 IN_PROGRESS。
+- **新增限制：** §21 脚注“对象在直观中被给予”本身涉及综合及统觉统一；不能把它直接等同于 §19 的客观经验判断。§19 的客观判断可以拥有偶然的经验谓词，客观有效性不等于所有经验内容先天必然。K39 IN_PROGRESS。
+
+D30｜§20/§21 与 Gm/Gi：
+- [D30 原典与推论审计](02-research/d30-section20-21-footnote-givenness-scope-audit.md)
+- [R30-01–R30-09 审计表](01-sources/d30-section20-21-givenness-scope-ledger.csv)
+- [KCPR-061：§21 脚注的准确归属及先于知性综合的感性给予](01-sources/source-register.csv)
+- 研究判断：§20 的条件性统一 U 不等于已经完成 §26 的经验有效性 E；§21 要求针对人类感性给予方式补证 H。Gm（材料被给出）与 Gi（统一直观中对象被给予）应分开。K40 IN_PROGRESS，K41 OPEN。
