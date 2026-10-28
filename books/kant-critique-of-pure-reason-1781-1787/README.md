@@ -285,3 +285,8 @@ D34｜自然立法与特殊经验规律：
 - [D34 A/B 原典对照与 N1–N4 审计](02-research/d34-a-b-legislation-formal-material-nature.md)
 - [R34-01–R34-12 证据／反模型表](01-sources/d34-a-b-lawfulness-necessity-ledger.csv)
 - 两版均将特殊经验规律留给经验；形式一般法则性不推出具体法则或经验真值。KCPR-064 为 A 校对转录/B AA III 转录；KCPR-065/066 的 Allison/Vinci 仅出版方书章摘要。K44=IN_PROGRESS。
+
+D35｜图型论与第二类比：
+- [原典对照：N2/N3 规则与客观性审计](02-research/d35-schematism-second-analogy-n2-n3-calibration.md)
+- [R35-01–09 反模型账本](01-sources/d35-schematism-second-analogy-license-ledger.csv)
+- [K45 断点](00-control/TODO.md)：第二类比 A189–191/B232–235 有界 A/B 近读、CM35-B 反模型与图型≠图像的进一步核验。范畴演绎、图型感性应用、事件客观时间序列分属不同论证任务；不得将任一层当作全部类别已获独立验收。
