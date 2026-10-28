@@ -2,7 +2,7 @@
   "schema_version": "0.3",
   "project": "kant-groundwork-1785",
   "last_checked": "2026-10-28",
-  "verification_level": "D1_parallel_digital_transcriptions_only",
+  "verification_level": "D1_two_edition_transcriptions_plus_D3_selected_1786_original_pages",
   "sources": {
     "ORR_1785": "https://groundlaying.appspot.com/html/gms1785_table.html",
     "ORR_1786": "https://groundlaying.appspot.com/html/gms1786_table.html",
@@ -207,11 +207,41 @@
         "Stephen Orr 1785 and 1786/1903 parallel transcription"
       ],
       "notes": "哲学影响只作研究命题；不得视为已证明的作者修订意图。"
+    },
+    {
+      "id": "V-009",
+      "location": "AA 4:400-401",
+      "line_1785": "15.21",
+      "line_1786": "15.21",
+      "reading_1785": "Es kann also nichts anders",
+      "reading_1786": "Es kann daher nichts anders",
+      "impact": "inferential-connective-from-moral-worth-to-law-representation",
+      "priority": "P2",
+      "verification": {
+        "digital_transcription": "checked",
+        "independent_editor": "not_checked",
+        "facsimile_1785": "not_checked",
+        "facsimile_1786": "checked"
+      },
+      "readings_are_from": [
+        "Stephen Orr 1785 and 1786 parallel transcription; 1786 Paderborn original page image"
+      ],
+      "notes": "Both German particles mark inference; do not claim a theory revision. 1785 image unavailable.",
+      "facsimile_1786_evidence": {
+        "source_id": "PADERBORN_1786_SECTION1_PDF",
+        "url": "https://digital.ub.uni-paderborn.de/download/pdf/8078921.pdf",
+        "date_checked": "2026-10-28",
+        "printed_page": 15,
+        "pdf_page_index": 15,
+        "confirmed_short_reading": "Es kann daher nichts anders",
+        "comment": "Read directly on the 1786 original printed page 15 after the discussion of highest unconditional good.",
+        "scope": "Only 1786 original image checked; 1785 counterpart not inspected."
+      }
     }
   ],
   "two_edition_facsimile_collation_completed": false,
   "facsimile_1785_inspected": false,
   "facsimile_1786_key_pages_inspected": true,
-  "facsimile_status_note": "Paderborn 1786 pp.13/14/17 images visually verified. NYPL 1785 full original scan PDF now located and opened, but printed pp.13/14/17 not visually inspected because per-page screenshot redirects fail. No bilateral image collation.",
+  "facsimile_status_note": "D3-1786 verified on V-003 p13, V-004 p14, V-009 p15, V-005 p17. D3-1785 remains false. Bilateral collation and independent audit pending.",
   "facsimile_1785_access": "physical-original-PDF-located; page images not visually verified; screenshot redirect blocked"
 }
