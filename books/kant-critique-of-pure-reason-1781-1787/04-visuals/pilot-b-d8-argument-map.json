@@ -1901,6 +1901,95 @@
         "KCPR-061"
       ],
       "revision_trigger": "比较§18派生措辞与§19客观判断格式。"
+    },
+    {
+      "id": "P-D31-01",
+      "kind": "PREMISE",
+      "label": "§24：先验形象综合是知性对感性的作用并依范畴规定，且与经验再生联想不同",
+      "version": "B",
+      "anchors": [
+        "AA III 119:25–31",
+        "AA III 120:5–20"
+      ],
+      "status": "primary_transcription_checked",
+      "evidence_type": "P",
+      "rationale": "这是康德明确提出的 faculty/综合区分；不同于感性质料由范畴制造，也不同于已经独立证明所有经验领会必然服从范畴。",
+      "source_refs": [
+        "KCPR-062"
+      ],
+      "revision_trigger": "核验1787 原版影像及§24完整上下文。"
+    },
+    {
+      "id": "P-D31-02",
+      "kind": "PREMISE",
+      "label": "§26：经验领会综合必须符合先天统觉综合，同一自发性在想象力和知性的名称下联结直观杂多",
+      "version": "B",
+      "anchors": [
+        "AA III 126 footnote",
+        "AA III 127:10–20"
+      ],
+      "status": "primary_transcription_checked",
+      "evidence_type": "P",
+      "rationale": "同源/同一自发性为规则符合提供文本证据，但不直接使全部活动事件严格同一。需说明为何这种符合有客观必然性。",
+      "source_refs": [
+        "KCPR-062",
+        "KCPR-061"
+      ],
+      "revision_trigger": "从§24和§26的前提独立推理，避免以待证 H 规定经验领会。"
+    },
+    {
+      "id": "P-D31-03",
+      "kind": "PREMISE",
+      "label": "§27：植入的主观联结习惯即使稳定也缺少范畴所要求的对象中的因果必要性",
+      "version": "B",
+      "anchors": [
+        "AA III 128:9–22",
+        "AA III 129:1–22"
+      ],
+      "status": "primary_transcription_checked",
+      "evidence_type": "P",
+      "rationale": "康德反对将认知结构与自然一致性简化为预成论式心理安排；此段提供内在反例标准而非完成§26证明的独立演绎。",
+      "source_refs": [
+        "KCPR-062"
+      ],
+      "revision_trigger": "检验预成论反对在§27的完整范围与含义，避免归结为经验性统计反例。"
+    },
+    {
+      "id": "O-D31-01",
+      "kind": "OBJECTION",
+      "label": "CM31-P：主体被天赋设置为恒按规则R联结现象，心理上无法另想，却不由此证明对象中的必然因果联结",
+      "version": "B+research",
+      "anchors": [
+        "AA III 129:7–22",
+        "§18–19"
+      ],
+      "status": "countermodel",
+      "evidence_type": "I",
+      "rationale": "主观不可避免的联想与客观有效的经验条件不同；以此测试同一自发性或功能依赖是否只是心理一致性故事。",
+      "source_refs": [
+        "KCPR-062",
+        "KCPR-060"
+      ],
+      "revision_trigger": "任何竞争解释若能给出独立的对象可能性条件，修订对该解释的反对强度。"
+    },
+    {
+      "id": "Q-D31-01",
+      "kind": "OPEN_QUESTION",
+      "label": "K41 许可证N：先验形象综合对统觉的依赖为何是可能经验对象的必要规则，而非预成论式主观习惯？",
+      "version": "B",
+      "anchors": [
+        "AA III 119–120",
+        "AA III 125–129",
+        "§20–21"
+      ],
+      "status": "open",
+      "evidence_type": "I",
+      "rationale": "区分同源能力、功能协同、客观规则必要性和B164全称范围；仍需非循环证明人类感性给定杂多必须进入范畴规则。",
+      "source_refs": [
+        "KCPR-061",
+        "KCPR-062"
+      ],
+      "revision_trigger": "结合D30的Gm/Gi、D28的W1/W2/W3与§27的预成论反模型逐条排除心理主义解释。"
     }
   ],
   "edges": [
@@ -3745,6 +3834,104 @@
         "版面位置无须标明"
       ],
       "revision_trigger": "原印页图目视复核。"
+    },
+    {
+      "id": "I-D31-E01",
+      "from": "P-D31-01",
+      "to": "Q-D31-01",
+      "relation": "REQUIRES",
+      "status": "open",
+      "version_scope": "B",
+      "anchor": "AA III 120:5–15",
+      "warrant": "康德对形象综合与知性关系的明示不自动单独推出所有经验领会的客观必要性。",
+      "alternatives": [
+        "把被作用直接等同于已证明的范畴必然性"
+      ],
+      "revision_trigger": "提出并审查N的独立条件论证。"
+    },
+    {
+      "id": "I-D31-E02",
+      "from": "P-D31-02",
+      "to": "Q-D31-01",
+      "relation": "REQUIRES",
+      "status": "open",
+      "version_scope": "B",
+      "anchor": "AA III 126 footnote",
+      "warrant": "同一种自发性说明能力层级联系，却仍需排除只是经验性的协同/习惯联系。",
+      "alternatives": [
+        "所有经验领会事件与纯知性综合事件严格同一"
+      ],
+      "revision_trigger": "明确是规则符合还是事件同一。"
+    },
+    {
+      "id": "I-D31-E03",
+      "from": "P-D31-03",
+      "to": "O-D31-01",
+      "relation": "SUPPORTS",
+      "status": "reconstruction",
+      "version_scope": "B",
+      "anchor": "AA III 129:7–22",
+      "warrant": "§27 的预成论异议为仅有主观习惯、无对象中的必要关系提供文本支持。",
+      "alternatives": [
+        "把§27误作已证明§26前提"
+      ],
+      "revision_trigger": "区分反驳替代方案与正面必要性证明。"
+    },
+    {
+      "id": "I-D31-E04",
+      "from": "O-D31-01",
+      "to": "Q-D31-01",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B",
+      "anchor": "AA III 129; §18–19",
+      "warrant": "即使主观联结恒定，也不蕴含对象性因果必然；N必须为规范性/客观认识条件。",
+      "alternatives": [
+        "主观心理无法不如此联结就是客观范畴有效性"
+      ],
+      "revision_trigger": "给出独立反预成论推理而非纯定义。"
+    },
+    {
+      "id": "I-D31-E05",
+      "from": "P-D31-01",
+      "to": "P-D31-02",
+      "relation": "SUPPORTS",
+      "status": "reconstruction",
+      "version_scope": "B",
+      "anchor": "AA III 120,126–127",
+      "warrant": "§24 提出先验形象综合的知性根源，§26 明示经验领会对先验综合的必要符合，形成最直接的候选解释链。",
+      "alternatives": [
+        "§26 是单独从时空形式直观推出范畴适用"
+      ],
+      "revision_trigger": "比较形式直观路线与想象力路线，不预设唯一主证明。"
+    },
+    {
+      "id": "I-D31-E06",
+      "from": "Q-D31-01",
+      "to": "Q-D30-01",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B",
+      "anchor": "AA III 119–129",
+      "warrant": "K41中的N是D30所问人类感性H如何进入§20条件U、继而导出§26 E的核心隐含许可证。",
+      "alternatives": [
+        "§20 的条件证明已经无条件覆盖所有感性给定"
+      ],
+      "revision_trigger": "审查§21剩余任务与§27主观习惯异议。"
+    },
+    {
+      "id": "I-D31-E07",
+      "from": "P-D31-03",
+      "to": "P-D29-02",
+      "relation": "QUALIFIES",
+      "status": "reconstruction",
+      "version_scope": "B",
+      "anchor": "AA III 129; §19 AA III 114",
+      "warrant": "反预成论关乎判断的客观必要性；经验判断虽可能客观有效，经验谓词内容仍非先天必然。",
+      "alternatives": [
+        "§27 证明每个经验谓词和自然律都先天必然"
+      ],
+      "revision_trigger": "与§26特殊经验法则限制对照。"
     }
   ]
 }
