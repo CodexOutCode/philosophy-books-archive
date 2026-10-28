@@ -27,6 +27,7 @@
 |V-005|AA 4:401 敬重长注脚，初版 17.25–26|无练习趋近法则范例的括号语|加入“ihr durch Uebung hierin ähnlich zu werden”|敬重与道德榜样/训练的连接变得显明；现代学院版也保留括号语。不能由此断言“初版不重视练习”；**D1双方转录 + D3-1786图像实核；1785图像待核**|
 |V-006|AA 4:395–396，自然目的论，初版 7.27|“Erfüllung des Zwecks”|“Erfüllung eines Zwecks”|指称从特定目的到一个目的；需要检验对理性目的论证的量词/指代影响；**D1**|
 |V-007|AA 4:395，自然目的论，初版 6.6–8|“scheint”/“an Mühseligkeit … als Glückseligkeit”|“scheinen”/“Mühseligkeit … als an Glückseligkeit”|句法一致性与“痛苦/幸福”的比较表达有调整，未能据此说论证改变；**D1**|
+|V-009|AA 4:400–401，原版印页15.21|Es kann **also** nichts anders|Es kann **daher** nichts anders|推论衔接词微调，不可断定理论发生改变；**两版转录D1 + 1786图像D3，1785图像未核**|
 |V-008|AA 4:436，超出本轮研究，初版 80.7|1785、1786均为“eine Maxime”|1903学院版为“eine Materie”|**跨版编辑重大预警**：原版的措辞是 Maxime，1903采用 Materie，1786v也采用编辑性改字。涉及定言令式的形式/质料论证；交第二部分公式压力测试，不能把学院版读法等同康德两版一致的原句。**D1，暂不纳入P001/P002**|
 
 具体转录对照：[1785–1786差异全文](https://groundlaying.appspot.com/html/diff8586.html)、[带说明的典型差异](https://groundlaying.appspot.com/html/diffNotes.html)。精确数字记录另见 [variant-register.json](variant-register.json)。
@@ -51,3 +52,7 @@
 ## 2026-10-28 单侧影像验收补充
 
 已成功打开 [Paderborn 第一部分25页扫描PDF](https://digital.ub.uni-paderborn.de/download/pdf/8078921.pdf) 并检查印页12–17。上述 V-003（印13）、V-004（印14）、V-005（印17）的**1786读法**获得图像级核验。印页15的 Maxime 脚注、印页16的 Achtung 脚注同样已肉眼检查。详情见 [FACSIMILE-1786-VERIFIED-13-17.md](FACSIMILE-1786-VERIFIED-13-17.md) 及 [variant-register.json](variant-register.json) schema 0.3。**1785读法仍仅 D1，不能称两版影像差异最终验收通过。**
+
+## 2026-10-28 V-009补核
+
+直接查看Paderborn [1786第二版第一部分扫描PDF](https://digital.ub.uni-paderborn.de/download/pdf/8078921.pdf) 原版印页15（PDF零起索引15），确见“Es kann daher nichts anders”；Stephen Orr的1785版本印页15.21转录为“Es kann also nichts anders”。原版1785图像仍未核，双版D3校勘未通过。两种副词都表示推论，不应夸大成重要的哲学理论变化。另见[15–17页推理桥卡](../02-annotations/pilot/KG-P002-TRANSITION-15-17.md)。
