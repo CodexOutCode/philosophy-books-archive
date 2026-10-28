@@ -59,6 +59,8 @@
 
 | K37 | P1 | D27 world-unity 不确定表象、局部到整体量词与范畴桥梁的压力测试 | K32,K34,K35,K36 | d27-world-unity-indeterminate-representation-quantifier-test.md、d27-world-unity-quantifier-countermodels.csv、KCPR-058、图谱 D27 节点 | 区分有限局部可构成 F、开放视域 H、不确定整体的单一表象 W、全局完成合成 S-world；为每个跨越设置反模型与可否证条件；区分章节摘要和全文证据 | IN_PROGRESS | 已核 Cambridge Sutherland 2021 ch.5 官方摘要，涉及 representing singularly 与不确定连续杂多；未读章节正文。R27-01–08 已建立；Rosefeldt 正式全文和 B 原版影像仍未核读 | 优先合法取得 Sutherland ch.5 / Rosefeldt 正式全文，测试 Q1–Q4 及 CM27-A–D；即使 W 成立也单独证明 S-world→范畴 K→B164 C |
 
+| K38 | P1 | D28 原典回读：感性给予→客观统觉统一→判断功能/范畴→形象综合→经验知觉必然符合 | K21,K27,K36,K37 | d28-givenness-objective-unity-category-bridge.md、d28-givenness-objective-unity-category-bridge-ledger.csv、KCPR-059、P28-01–06、R28-01–07、图谱 D28 节点 | 必须区分 W1 单一空间表象、W2 客观对象认识和 W3 经验连接范畴有效性；从 §17/19/20/24/26 找到最强非循环候选链并为每个跨越设置反对意见 | IN_PROGRESS | AA III 111–112、114–115、119–121、124–127 德文逐行转录已核；§17 区分被给予与能统一、§19 关联客观判断、§20 范畴/判断函数、§24 形象综合、§26 必然符合且全称只就连接而言；备忘录和七条推论表已入仓，图谱更新 | 进一步核 §19/20 的客观判断与单一空间直观分界；取得 Sutherland 2021 第五章正文并核 B 版原印页图；独立学术审查前不关闭 |
+
 ## 固定阶段终点
 
 本阶段目标是建立研究工作台和明确下一项原典核验任务；不宣称完成全书校勘、全书翻译或现代研究系统综述。遇到新问题时新增 TODO，不扩大已冻结批次。
