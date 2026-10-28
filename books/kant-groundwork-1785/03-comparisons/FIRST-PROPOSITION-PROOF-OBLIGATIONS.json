@@ -123,6 +123,55 @@
             "first_edition_images_checked": false,
             "v008_second_edition_image_checked": false,
             "no_pilot_scope_expansion": true
+          },
+          "fourth_pass": {
+            "status": "open",
+            "philosophy_acceptance": "not_passed",
+            "audit_ref": "../05-audit/O1-BIONDI-ORIGINAL-MAXIME-STRONGEST-RECONSTRUCTION.md",
+            "model_ref": "O1-MAXIME-V008-BIONDI-STEELMAN.json",
+            "checker_ref": "../05-audit/validate_o1_original_steelman.py",
+            "corrected_fairness": "Biondi 2024 §3.1 explicitly restricts analysis to already objective moral maxims; his formula relation was not designed as first-section proof of O1.",
+            "original_variant": "V-008: 1785/1786 Maxime vs edited Materie; D1 only, both original printed page80 images still unverified",
+            "version_reading_policies": [
+              "E0",
+              "E1",
+              "E2"
+            ],
+            "witness_independent_strokes": [
+              "T1",
+              "T2",
+              "T3",
+              "T4",
+              "T5"
+            ],
+            "rival_routes": [
+              "A analytic structure with O presupposed",
+              "B constitutive with independent G still missing",
+              "C Groundwork III freedom and standpoint practical defence, not AA400-only proof"
+            ],
+            "new_Kant_boundaries": [
+              "AA4:431.29-34",
+              "AA4:432.18-24",
+              "AA4:450.18-29",
+              "AA4:453.03-18",
+              "AA4:461.07-24",
+              "AA4:461.25-37"
+            ],
+            "logical_fixtures": 5,
+            "unresolved_bridges": [
+              "form vs universal law identity",
+              "rational nature as unconditionally limiting end",
+              "non-circular lawgiving authority G",
+              "Groundwork III freedom/two standpoint justification review",
+              "V-008 independent original-print image and German syntax"
+            ],
+            "G_independently_grounded": false,
+            "independent_review": "not_checked",
+            "evidence_level": "AA_digital_transcription_and_Biondi_official_HTML_not_pdf_or_original_edition_images",
+            "no_pilot_scope_expansion": true,
+            "no_new_main_graph_entails_arrow": true,
+            "original_1785_page80_image_checked": false,
+            "original_1786_page80_image_checked": false
           }
         },
         {
