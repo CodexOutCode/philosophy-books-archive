@@ -49,6 +49,14 @@ Martin Sticker, “How can Common Rational Capacities Confirm the Correctness of
 
 对抗解释需同时核查原典AA4:419（无条件命令与有条件实用规则）、AA4:446–448自由→自律的互释、AA4:453–455双立场的有限人性以及AA4:461实践有效性与动因机制分开。**只要没有给G₂独立证明，就绝不能以Sticker的普通理性确认将R-B2升级为independently_accepted**。
 
+## 4a. G₂的两条真正竞争性正面补桥（严格限定为出版社摘要）
+
+**O'Neill的“普遍可被识别的理由”路径**：Onora O'Neill, “Kant: Rationality as Practical Reason,” *The Oxford Handbook of Rationality*（纸本2004，Oxford Academic[摘要页](https://academic.oup.com/edited-volume/34534/chapter-abstract/292950325)上线2009），出版社摘要指出：无条件实践理由不依赖任意欲求目的；其可辩护之处在于**任何理性受众都可将其识别为行动理由**。这是G₂潜在的**公共证成**候选，而非Sticker“更高内在价值”的比较级。若能独立证明`UniversalRecognizability`要求对所有理性者都成立且不预先塞进`CategoricalAuthority`，它有机会比“恶棍想成为好人”更有力；但仍须区分“任何人能理解这是一条理由”与“所有人绝不能因利益而不遵从”的**强规范桥**。**本项目仅读正式章节摘要，非全文。**
+
+**Wood的主体间实践理由路径**：Allen W. Wood, “Kant on Practical Reason,” *The Free Development of Each* (2014) pp40–69，[Oxford官方摘要](https://academic.oup.com/book/11801/chapter-abstract/160864779)区分工具性、审慎性与道德性实践理性，并尝试通过理性本性的尊严引入康德文本不直接明说的**主体间解释**。它为G₂提供另一种“非个体心理赞许”的来源候选；但**作者明确承认这是其解释性构造**，不能把“康德本人已经在AA4:455直接说了一个主体间理论”作为已证。
+
+**双重反方**：O'Neill式的理性受众可识别性`UR`需要论证公共准则的可理解性为什么足以形成真正定言效力`O`；Wood式的主体间理由`IR`需要证明每一理性主体均受该种理由约束而不只是愿意相互认可。`UR→O`、`IR→O`都不是无前提的形式逻辑蕴含，**不能靠摘要里用“unconditional”的定义已包含O就虚报论证非循环**。两者与Sticker恶棍例子的关系，是**为尚未完成的G₂寻找候选证明路线**，不是引用两篇摘要宣布G₂已解决。
+
 ## 5. 与G-B2和R-B3的跨项回归
 
 - R-B2 的O1：由形式决定根据到客观道德法则，若借GIII跨段补桥，至少需要`G₁（自我立法规范来源）`及`G₂（无条件优先性）`，两者都不能从AA4:400.10–16一段纯粹推出。
