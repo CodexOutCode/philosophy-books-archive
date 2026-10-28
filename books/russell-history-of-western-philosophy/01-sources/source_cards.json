@@ -524,6 +524,51 @@
       "read_scope": "Klement, Peano, Frege, and Russell's Logical Influences, Oxford Handbook online abstract 2026-07-22",
       "supports": "Research candidate: Russell's early Peano influence and later encounter with Frege",
       "does_not_support": "Abstract does not establish every detailed intellectual influence or prior reception of Frege"
+    },
+    {
+      "id": "S58",
+      "type": "russell_online_transcription",
+      "url": "https://thephilosopher.net/russell/tvorchestvo/the-history-of-western-philosophy/pagen/52/",
+      "access": "selected_text_read",
+      "read_scope": "Russell Ch XXII Aristotle's Logic, beginning/Barbara and common defects, embedded page labels 195–198",
+      "supports": "Supports Russell chapter's wording",
+      "does_not_support": "not a 1945 printed facsimile"
+    },
+    {
+      "id": "S59",
+      "type": "russell_online_transcription",
+      "url": "https://thephilosopher.net/russell/tvorchestvo/the-history-of-western-philosophy/pagen/53/",
+      "access": "selected_text_read",
+      "read_scope": "Russell Ch XXII continuation, induction/categories/substance, embedded page labels 199–202",
+      "supports": "Supports Russell's in-chapter qualifiers",
+      "does_not_support": "not evidence that Aristotle stalled all logic"
+    },
+    {
+      "id": "S60",
+      "type": "aristotle_primary_english_translation",
+      "url": "https://classics.mit.edu/Aristotle/prior.1.i.html",
+      "access": "selected_text_read",
+      "read_scope": "Aristotle Prior Analytics I.1–7, A.J. Jenkinson English translation",
+      "supports": "Supports definition and demonstrations in selected text",
+      "does_not_support": "not a Greek manuscript or original image"
+    },
+    {
+      "id": "S61",
+      "type": "specialist_encyclopedia",
+      "url": "https://plato.stanford.edu/entries/aristotle-logic/",
+      "access": "selected_text_read",
+      "read_scope": "SEP Aristotle's Logic: Organon, deduction, figures, proof and induction; relevant selections",
+      "supports": "Supports technical reconstruction",
+      "does_not_support": "not a full history of Stoic/Arabic/Latin traditions"
+    },
+    {
+      "id": "S62",
+      "type": "russell_1914_lecture_transcription",
+      "url": "https://www.gutenberg.org/files/37090/37090-h/37090-h.htm",
+      "access": "selected_text_read",
+      "read_scope": "Russell Our Knowledge of the External World, Lecture II on logic, selected discussion",
+      "supports": "Supports earlier Russell's critique",
+      "does_not_support": "Gutenberg 1922 reissue transcription, not first-impression 1914 page"
     }
   ]
 }

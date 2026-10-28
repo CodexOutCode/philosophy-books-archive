@@ -258,6 +258,45 @@ def validate(root: Path = ROOT) -> list[str]:
                 if not set(item.get("source_ids", [])).issubset(source_ids):
                     errors.append(f"R05 ledger unknown source ID: {item_id}")
 
+    # R05-B: Aristotle subset is not the whole history of logic and has no independent audit.
+    r05b_path = root / "02-annotations/R05-aristotle-claims.json"
+    r05b_audit = root / "05-audit/R05B-ASSERTION-LEDGER.json"
+    if r05b_path.is_file():
+        r05b = read_json(r05b_path)
+        rows = r05b.get("claims", [])
+        keys = [x.get("id") for x in rows]
+        if not rows or len(keys) != len(set(keys)):
+            errors.append("R05B claims missing or duplicate IDs")
+        for item in rows:
+            key = item.get("id")
+            if not isinstance(key, str) or not re.fullmatch(r"R05B-C[0-9]{2}", key):
+                errors.append(f"R05B invalid id: {key}")
+            if item.get("status") != "provisional" or item.get("independent_review") is not False:
+                errors.append(f"R05B unreviewed promotion: {key}")
+            if not {"S58", "S59"}.intersection(item.get("source_ids", [])):
+                errors.append(f"R05B missing Russell witness: {key}")
+            if not set(item.get("source_ids", [])).issubset(source_ids):
+                errors.append(f"R05B unknown source ID: {key}")
+            for name in ("focus", "russell_locator", "primary_text_locator",
+                         "russell_summary", "strongest_reading", "logical_pressure",
+                         "positive_appraisal", "revision_trigger"):
+                if not item.get(name):
+                    errors.append(f"R05B missing {name}: {key}")
+        if not r05b_audit.is_file():
+            errors.append("R05B missing audit ledger")
+        else:
+            audit = read_json(r05b_audit)
+            audit_rows = audit.get("items", [])
+            audit_ids = [x.get("id") for x in audit_rows]
+            if set(audit_ids) != set(keys) or len(audit_ids) != len(set(audit_ids)):
+                errors.append("R05B ledger must map 1:1 to claims")
+            for flag in ("russell_first_print_checked", "aristotle_original_greek_collated", "independent_review"):
+                if audit.get(flag) is not False:
+                    errors.append(f"R05B unsupported audit flag: {flag}")
+            for item in audit_rows:
+                if item.get("status") != "provisional" or item.get("original_print_collated") is not False or item.get("independent_review") is not False:
+                    errors.append(f"R05B unsupported audit claim: {item.get('id')}")
+
     for md in root.rglob("*.md"):
         if ".git" in md.parts:
             continue

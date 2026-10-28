@@ -244,5 +244,36 @@ class ValidatorTests(unittest.TestCase):
 
 
 
+    def _copy_for_r05b(self, base):
+        target = Path(base) / "repo"
+        shutil.copytree(ROOT, target, ignore=shutil.ignore_patterns(".git", "__pycache__"))
+        path = target / "02-annotations/R05-aristotle-claims.json"
+        return target, path, json.loads(path.read_text(encoding="utf-8"))
+
+    def test_r05b_duplicate_ids_detected(self):
+        with tempfile.TemporaryDirectory() as name:
+            target, path, data = self._copy_for_r05b(name)
+            data["claims"].append(dict(data["claims"][0]))
+            path.write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
+            self.assertTrue(any("R05B claims missing or duplicate IDs" in x for x in validate(target)))
+
+    def test_r05b_fake_independent_audit_rejected(self):
+        with tempfile.TemporaryDirectory() as name:
+            target, path, data = self._copy_for_r05b(name)
+            data["claims"][0]["status"] = "verified"
+            path.write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
+            self.assertTrue(any("R05B unreviewed promotion" in x for x in validate(target)))
+
+    def test_r05b_broken_ledger_rejected(self):
+        with tempfile.TemporaryDirectory() as name:
+            target, _, _ = self._copy_for_r05b(name)
+            path = target / "05-audit/R05B-ASSERTION-LEDGER.json"
+            obj = json.loads(path.read_text(encoding="utf-8"))
+            obj["items"].pop()
+            path.write_text(json.dumps(obj, ensure_ascii=False), encoding="utf-8")
+            self.assertTrue(any("R05B ledger must map 1:1" in x for x in validate(target)))
+
+
+
 if __name__ == "__main__":
     unittest.main()

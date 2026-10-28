@@ -55,3 +55,7 @@
 S49：Russell 第三卷末章 HTML 转录，实际读过该章但**非 1945 实页**。S50：《On Denoting》1905 网络转录。S51：SEP Descriptions §§2–3。S52：SEP Logical Atomism §§1–3。S53：SEP Russell Paradox，2026夏季版。S54：SEP Infinity §3.3.2。S55：SEP Analytic/Synthetic §3.2。S56：SEP Russell §§2/4。S57：2026 Oxford Handbook 仅**摘要**。具体网址/阅读范围/不支持的断言见 [source_cards.json](source_cards.json) 与 [R05 ACCESS LOG](../05-audit/R05-ACCESS-LOG.md)。
 
 仅记原典转录/学术诠释不同证据级别，全文出版物、整书页图和所谓已独立审核均未获得。
+
+## R05-B：亚里士多德与罗素逻辑（2026-10-28）
+
+S58/S59 为 Russell《Aristotle's Logic》网络转录；S60 是亚里士多德《前分析篇》I.1–7 Jenkinson 英译；S61 为 SEP《Aristotle's Logic》选节；S62 是 Russell 1914 方法讲座的公开转录。访问级别及尚未取得希腊/原印/真正逻辑接受史材料，见 [R05B日志](../05-audit/R05B-ACCESS-LOG.md)。研究初稿不能代替双原典独立学术核验。
