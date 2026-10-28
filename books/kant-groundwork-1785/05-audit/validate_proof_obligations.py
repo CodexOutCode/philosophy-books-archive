@@ -53,6 +53,21 @@ def inspect(data):
         vocab = data.get("logical_vocabulary", {})
         if not all(vocab.get(k) for k in ("B", "D", "L", "C", "W")) or not data.get("semantic_warning"):
             errors.append("subjective and objective motive meanings conflated")
+    # Cross-work G-B2 fourth pass does not certify a Groundwork philosophical proof.
+    if data.get("respect_causality_ref"):
+        proof = next((p for h in hypotheses for p in h.get("proof_obligations", [])
+                      if p.get("id") == "G-B2"), {})
+        fourth = proof.get("fourth_pass")
+        if fourth:
+            if (fourth.get("status") != "open"
+                    or fourth.get("philosophy_acceptance") != "not_passed"
+                    or fourth.get("finite_agent_limitation") is not True
+                    or fourth.get("no_pilot_scope_expansion") is not True
+                    or "not_1788_facsimile" not in fourth.get("evidence_level", "")
+                    or len(fourth.get("six_primary_locations", [])) != 6
+                    or len(fourth.get("unproved", [])) < 3
+                    or not fourth.get("audit_ref")):
+                errors.append("G-B2 fourth pass prematurely accepted or lacks AA5 edition bounds")
     # A second-pass analysis never licenses upgrading a still-open proof obligation.
     second_passes = [(p.get("id"), p.get("second_pass"))
                      for h in hypotheses for p in h.get("proof_obligations", [])
@@ -165,7 +180,13 @@ def self_test():
         "missing_bridges": ["a", "b", "c"],
         "noller_reading_level": "not the full monograph"}
     assert inspect(bad), "premature G-B2 third pass acceptance must fail"
-    print("PASS: valid fixture + eight deliberate logical/evidence failures rejected")
+    bad = json.loads(json.dumps(example))
+    bad["respect_causality_ref"] = "G-B2-RESPECT-CAUSAL-MODEL.json"
+    bad["hypotheses"][1]["proof_obligations"][0]["id"] = "G-B2"
+    bad["hypotheses"][1]["proof_obligations"][0]["fourth_pass"] = {
+        "status": "accepted", "philosophy_acceptance": "passed"}
+    assert inspect(bad), "G-B2 fourth-pass premature acceptance must fail"
+    print("PASS: valid fixture + nine deliberate logical/evidence failures rejected")
 
 
 def main():
