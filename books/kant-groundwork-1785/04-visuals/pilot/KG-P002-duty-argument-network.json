@@ -301,6 +301,25 @@
       "AA5:78.20-29"
     ],
     "noller_reading_level": "Cambridge 8-page official excerpt, printed pp1 and 5 visual screenshot; 82-page full work not read",
-    "psychological_mechanism_independently_proven": false
+    "psychological_mechanism_independently_proven": false,
+    "fourth_pass": {
+      "audit_ref": "../../05-audit/G-B2-AA5-075-080-FINITE-AGENT-RESPECT.md",
+      "status": "open",
+      "original_anchors": "AA 5:75–80 (later work, online Academy text only, not original 1788 printed images)",
+      "distinctions": [
+        "negative_resistance_reduction",
+        "positive_indirect_effect_of_law",
+        "incentive_to_adopt_maxim",
+        "finite_agent_only"
+      ],
+      "prohibited": [
+        "feeling_founds_law",
+        "respect_necessarily_epiphenomenal",
+        "felt_respect_proves_worth",
+        "holy_will_has_same_respect"
+      ],
+      "no_additional_svg_arrows": true,
+      "no_pilot_expansion": true
+    }
   }
 }
