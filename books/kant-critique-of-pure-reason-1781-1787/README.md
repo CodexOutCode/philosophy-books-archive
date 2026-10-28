@@ -242,3 +242,9 @@ D28｜客观统一与范畴必要性的原典回读：
 - [R28-01–R28-07 反证与来源账本](01-sources/d28-givenness-objective-unity-category-bridge-ledger.csv)
 - [KCPR-059：AA III §17–21、§24、§26 德文行号转录](01-sources/source-register.csv)
 - **研究发现：** §17 对被给予与可联结的区分、§19 的客观统觉统一、§20 的判断功能/范畴、§24 形象综合及 §26 必然符合，能够构成更强的候选桥接，但不能直接将无限空间单一表象视为客观判断，也不能将范畴有效性扩张成一切感性内容已被概念性生成。K38 IN_PROGRESS。
+
+D29｜对象被给予、被认识与被判断：
+- [D29 研究备忘录：W1 → G（对象被给予）→ C（确定空间认识）／J（客观判断）→ E（范畴性经验连接）](02-research/d29-object-given-known-judged-and-world-unity.md)
+- [R29-01–R29-08 推论审计表](01-sources/d29-object-givenness-cognition-judgment-ledger.csv)
+- [KCPR-060：§17–21、§24、§26 学院版德文转录](01-sources/source-register.csv)
+- **新增限制：** §20 脚注“对象在直观中被给予”本身涉及综合及统觉统一；不能把它直接等同于 §19 的客观经验判断。§19 的客观判断可以拥有偶然的经验谓词，客观有效性不等于所有经验内容先天必然。K39 IN_PROGRESS。
