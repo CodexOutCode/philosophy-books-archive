@@ -236,3 +236,9 @@ D27｜world-unity 的不确定表象与量词测试：
 - [R27-01–R27-08 反模型与证据账本](01-sources/d27-world-unity-quantifier-countermodels.csv)
 - [KCPR-058：Sutherland（2021）第五章官方摘要](01-sources/source-register.csv)
 - 研究边界：局部有限构成不自动意味着无限整体已完成合成；单一的不确定整体表象与范畴普遍有效性仍是不同的待证目标。Sutherland 章节仅摘要已读，Rosefeldt 原文尚未直读。
+
+D28｜客观统一与范畴必要性的原典回读：
+- [D28 研究备忘录：W1 单一空间表象→W2 客观对象认识→W3 范畴性经验连接](02-research/d28-givenness-objective-unity-category-bridge.md)
+- [R28-01–R28-07 反证与来源账本](01-sources/d28-givenness-objective-unity-category-bridge-ledger.csv)
+- [KCPR-059：AA III §17–21、§24、§26 德文行号转录](01-sources/source-register.csv)
+- **研究发现：** §17 对被给予与可联结的区分、§19 的客观统觉统一、§20 的判断功能/范畴、§24 形象综合及 §26 必然符合，能够构成更强的候选桥接，但不能直接将无限空间单一表象视为客观判断，也不能将范畴有效性扩张成一切感性内容已被概念性生成。K38 IN_PROGRESS。
