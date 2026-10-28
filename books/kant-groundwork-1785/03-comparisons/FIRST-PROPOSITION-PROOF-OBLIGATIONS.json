@@ -98,6 +98,44 @@
             "unresolved_bridge": "The formal deduction depends on extra premises; the necessity in P3 has not been derived by naming it.",
             "finding": "textual_anchor_located_not_proof",
             "status": "open"
+          },
+          "second_pass": {
+            "status": "open",
+            "philosophy_acceptance": "not_passed",
+            "audit_ref": "../05-audit/R-B3-NECESSITY-AND-INFERENCE-SCOPE.md",
+            "primary_anchors": [
+              "AA 4:400.10-16",
+              "AA 4:400.17-19",
+              "AA 4:400.25-33"
+            ],
+            "context_only_anchors": [
+              "AA 4:401 respect footnote",
+              "AA 4:413.01-17 objective necessity/subjective contingency"
+            ],
+            "three_necessity_senses": {
+              "N1": "normative practical necessitation (ought; compatible with violation)",
+              "N2": "psychological or causal inevitability (not entailed)",
+              "N3": "conceptual/explanatory necessity (must not masquerade as independent proof)"
+            },
+            "formal_fixture": {
+              "antecedent": "R and F",
+              "claimed_consequent": "N",
+              "countervaluation": {
+                "R": true,
+                "F": true,
+                "N": false
+              },
+              "result": "invalid_without_additional_bridge",
+              "evidence_type": "propositional_non_entailment_only_not_historical_Kant_case"
+            },
+            "missing_bridges": [
+              "formal principle to objectively binding law (inherits open R-B2)",
+              "respect as subjective determinant to normative necessity rather than causal compulsion",
+              "non-circularity when reconstructed P1-R and P3 reuse respect/duty notions",
+              "why Folgerung here licenses strict deduction rather than corollary or regressive analysis"
+            ],
+            "edition_caution": "AA digital text examined; 1785 first-edition target-page images remain unchecked; 1786 selected pages only",
+            "no_pilot_scope_expansion": true
           }
         }
       ]
