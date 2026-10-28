@@ -2173,6 +2173,141 @@
         "KCPR-063"
       ],
       "revision_trigger": "D33 逐项核对先验唯心论的现象联结前提、对象统觉形式与范畴普遍性。"
+    },
+    {
+      "id": "I-D33-01",
+      "kind": "INTERPRETATION",
+      "label": "D33 N*：对象经验知觉的相关连接必须符合范畴规则，但不能从客观判断形式直接推出经验谓词必然真",
+      "version": "B",
+      "anchors": [
+        "§17 AA III 111–112",
+        "§19 AA III 114",
+        "§24 AA III 119–120",
+        "§26 AA III 126–127"
+      ],
+      "status": "conditional_reconstruction",
+      "evidence_type": "I",
+      "rationale": "N* 只对可能经验知觉的连接主张范畴符合，保持 Gm 感性给予独立，区分客观判断形式和特定经验事实真值。条件论证尚须 N1–N4 四个独立许可证。",
+      "source_refs": [
+        "KCPR-061",
+        "KCPR-062"
+      ],
+      "revision_trigger": "逐项审查 N1–N4 并接受独立哲学反对意见，禁止以定义代替证明。"
+    },
+    {
+      "id": "P-D33-01",
+      "kind": "PREMISE",
+      "label": "§19：客观判断的形式与偶然经验谓词相容；对象性判断不担保每项经验事实先天真",
+      "version": "B",
+      "anchors": [
+        "§19 AA III 114 Z3–28",
+        "§26 AA III 127 Z21–29"
+      ],
+      "status": "primary_transcription_checked",
+      "evidence_type": "P",
+      "rationale": "客观判断与主观联想是不同的联结方式；经验判断可以偶然；特殊自然法则仍须经验认识。",
+      "source_refs": [
+        "KCPR-061",
+        "KCPR-062"
+      ],
+      "revision_trigger": "原版 B 1787 页图核验；独立审查客观有效性与经验真值关系。"
+    },
+    {
+      "id": "Q-D33-01",
+      "kind": "OPEN_QUESTION",
+      "label": "N1 适用域：为什么所有 §26 可能知觉的领会连接都必然依赖先验形象综合，而不是用定义偷渡范畴？",
+      "version": "B",
+      "anchors": [
+        "B160–164",
+        "§21 AA III 115–116",
+        "§24 AA III 119–120"
+      ],
+      "status": "open",
+      "evidence_type": "I",
+      "rationale": "§20 的条件证明尚未覆盖我们感性给予的具体方式，§21 明说未完成；须另说明领会依赖形象综合的必然性。",
+      "source_refs": [
+        "KCPR-061",
+        "KCPR-062"
+      ],
+      "revision_trigger": "提供非循环前提、强反模型和外部独立审查意见。"
+    },
+    {
+      "id": "Q-D33-02",
+      "kind": "OPEN_QUESTION",
+      "label": "N2 规则桥：同一种自发性和必要符合为何是范畴表中的这些规则，而非更弱的一般统一？",
+      "version": "B",
+      "anchors": [
+        "§19–20 AA III 114–115",
+        "§24 AA III 120",
+        "§26 note AA III 126"
+      ],
+      "status": "open",
+      "evidence_type": "I",
+      "rationale": "同一能力的不同活动不自动拥有完全相同的规则；规范符合与事件身份不同。",
+      "source_refs": [
+        "KCPR-061",
+        "KCPR-062"
+      ],
+      "revision_trigger": "逐步重建判断逻辑功能到范畴及形象综合的独立推导。"
+    },
+    {
+      "id": "Q-D33-03",
+      "kind": "OPEN_QUESTION",
+      "label": "N3 客观性许可证：知觉联结规则为何是可能经验对象的条件，而非所有主体共享的心理不可避免习惯？",
+      "version": "B",
+      "anchors": [
+        "§18–19 AA III 113–114",
+        "§26 AA III 127",
+        "§27 AA III 128–129"
+      ],
+      "status": "open",
+      "evidence_type": "I",
+      "rationale": "任意主观预植联想缺乏对象必要性；消极反对不能独自证成先验构成性解释，先验唯心论的现象论域是争议前提。",
+      "source_refs": [
+        "KCPR-061",
+        "KCPR-062",
+        "KCPR-063"
+      ],
+      "revision_trigger": "独立检验 CM33-A/D，区分主体一般事实与对象可能性条件。"
+    },
+    {
+      "id": "Q-D33-04",
+      "kind": "OPEN_QUESTION",
+      "label": "N4 全称域：B164 所有可能知觉仅就连接而言遵范畴，不等于所有感性质料、经验谓词或显式判断已范畴化",
+      "version": "B",
+      "anchors": [
+        "§26 AA III 126–127",
+        "§27 AA III 127–128"
+      ],
+      "status": "open",
+      "evidence_type": "I",
+      "rationale": "保留 B164 all possible perceptions 的强全称与 ihrer Verbindung nach 的方面限定；仍需检查直接个别化或更弱知觉是否同一量词域。",
+      "source_refs": [
+        "KCPR-061",
+        "KCPR-062"
+      ],
+      "revision_trigger": "审查 D21 的模型 B 与直接个别化反模型，检验量词不被暗中缩窄。"
+    },
+    {
+      "id": "O-D33-01",
+      "kind": "OBJECTION",
+      "label": "CM33-A/B/C/D：心理联想普遍性、经验谓词偶然、world-unity 未必具所有范畴、定义性循环四种推论反模型",
+      "version": "B+secondary",
+      "anchors": [
+        "§§18–19",
+        "§§24–27",
+        "D32",
+        "D26"
+      ],
+      "status": "researcher_countermodels",
+      "evidence_type": "I",
+      "rationale": "反模型分别挑战 N3、客观形式到经验真值、W→全部范畴、N1/N2/N3 的定义循环；它们只显示推论还需许可证，不证明康德演绎失败。",
+      "source_refs": [
+        "KCPR-061",
+        "KCPR-062",
+        "KCPR-057"
+      ],
+      "revision_trigger": "每个模型配独立哲学反驳并检验原典；不能自审自封。"
     }
   ],
   "edges": [
@@ -4311,6 +4446,146 @@
         "三路排除已自动证明范畴条件唯一成功"
       ],
       "revision_trigger": "明确区分解释缺陷与竞争说明完备性。"
+    },
+    {
+      "id": "I-D33-E01",
+      "from": "P-D33-01",
+      "to": "I-D33-01",
+      "relation": "QUALIFIES",
+      "status": "primary_checked_inference_open",
+      "version_scope": "B",
+      "anchor": "AA III 114; 127",
+      "warrant": "判断的客观形式和经验谓词真值不同，限制 N* 的结论范围。",
+      "alternatives": [
+        "客观判断形式保证具体经验谓词先天真"
+      ],
+      "revision_trigger": "独立审查客观有效性与真值区别。"
+    },
+    {
+      "id": "I-D33-E02",
+      "from": "I-D31X-01",
+      "to": "I-D33-01",
+      "relation": "SUPPORTS",
+      "status": "reconstruction",
+      "version_scope": "B",
+      "anchor": "AA III 119–120; 126–127",
+      "warrant": "§24/26 提供经验领会到生产性综合、统觉、范畴的候选依赖链。",
+      "alternatives": [
+        "该链只是一套心理功能解释"
+      ],
+      "revision_trigger": "检验四个必要许可证。"
+    },
+    {
+      "id": "I-D33-E03",
+      "from": "I-D33-01",
+      "to": "Q-D33-01",
+      "relation": "REQUIRES",
+      "status": "open",
+      "version_scope": "B",
+      "anchor": "B160–164",
+      "warrant": "若 N1 不成立，只是部分相关知觉进入范畴规则，B164 强全称未获证明。",
+      "alternatives": [
+        "将知觉定义为已范畴知觉"
+      ],
+      "revision_trigger": "非循环地证明适用域。"
+    },
+    {
+      "id": "I-D33-E04",
+      "from": "I-D33-01",
+      "to": "Q-D33-02",
+      "relation": "REQUIRES",
+      "status": "open",
+      "version_scope": "B",
+      "anchor": "§19–20; §24; §26 footnote",
+      "warrant": "必要的某种统一不直接等同特定范畴表，须有规则桥。",
+      "alternatives": [
+        "同一种自发性直接意味着每个活动同一范畴规则"
+      ],
+      "revision_trigger": "区分符合、身份及范畴类型。"
+    },
+    {
+      "id": "I-D33-E05",
+      "from": "I-D33-01",
+      "to": "Q-D33-03",
+      "relation": "REQUIRES",
+      "status": "open",
+      "version_scope": "B",
+      "anchor": "§18; §19; §26–27",
+      "warrant": "否则即使普遍心理习惯也可能冒充客观必然。",
+      "alternatives": [
+        "§27 排除习惯就自动证成范畴"
+      ],
+      "revision_trigger": "测试先验唯心论前提与对象性。"
+    },
+    {
+      "id": "I-D33-E06",
+      "from": "I-D33-01",
+      "to": "Q-D33-04",
+      "relation": "REQUIRES",
+      "status": "open",
+      "version_scope": "B",
+      "anchor": "B160; B162 footnote; B164",
+      "warrant": "保持全称范围不缩窄也不过度扩张到所有感觉内容。",
+      "alternatives": [
+        "仅判断的知觉才有范畴；或所有感觉质料已范畴化"
+      ],
+      "revision_trigger": "跨段核验量词与限定。"
+    },
+    {
+      "id": "I-D33-E07",
+      "from": "O-D32-01",
+      "to": "O-D33-01",
+      "relation": "SUPPORTS",
+      "status": "reconstruction",
+      "version_scope": "B",
+      "anchor": "§27 AA III 129",
+      "warrant": "D32 的心理预成论反模型是 D33 对 N3 的核心压力。",
+      "alternatives": [
+        "人人共享习惯足以得到因果客观必要"
+      ],
+      "revision_trigger": "完整反驳心理与客观必然等同。"
+    },
+    {
+      "id": "I-D33-E08",
+      "from": "O-D33-01",
+      "to": "Q-D33-03",
+      "relation": "QUALIFIES",
+      "status": "contested",
+      "version_scope": "B",
+      "anchor": "§18–19; §27",
+      "warrant": "主观一致性与对象性的逻辑差距说明 N3 尚需证明。",
+      "alternatives": [
+        "经验对象性条件已经由§17–26确证"
+      ],
+      "revision_trigger": "独立审查该额外论证是否成立。"
+    },
+    {
+      "id": "I-D33-E09",
+      "from": "Q-D33-02",
+      "to": "Q-D31X-01",
+      "relation": "VARIANT_OF",
+      "status": "reconstruction",
+      "version_scope": "B",
+      "anchor": "§24/26",
+      "warrant": "N2 是 D31X 关于同一自发性和规则必然的细化，而非无关新问题。",
+      "alternatives": [
+        "二者已被独立完全解决"
+      ],
+      "revision_trigger": "协调复合记录引用并在学术审核后更新状态。"
+    },
+    {
+      "id": "I-D33-E10",
+      "from": "Q-D33-04",
+      "to": "Q-D29-02",
+      "relation": "VARIANT_OF",
+      "status": "reconstruction",
+      "version_scope": "B",
+      "anchor": "B164",
+      "warrant": "N4 进一步限定 D29 从对象/判断到全体经验知觉连接的推论。",
+      "alternatives": [
+        "B164可缩成显式判断范围"
+      ],
+      "revision_trigger": "逐句核对 B160–164 与 D21 模型。"
     }
   ]
 }
