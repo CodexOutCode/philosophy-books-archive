@@ -2308,6 +2308,79 @@
         "KCPR-057"
       ],
       "revision_trigger": "每个模型配独立哲学反驳并检验原典；不能自审自封。"
+    },
+    {
+      "id": "P-D34-01",
+      "kind": "PREMISE",
+      "label": "A126–128 已区分知性的自然一般法则性和依经验认识的特殊法则；这不是 B 版才出现的限制",
+      "version": "A+B",
+      "anchors": [
+        "A126–128",
+        "B164/AA III 127 Z21–29"
+      ],
+      "status": "primary_transcriptions_read",
+      "evidence_type": "P",
+      "rationale": "经校对 A 版转录与 B 版学院版转录都明确保留特殊经验规律的经验来源；未做逐页原印影像校勘，不能将局部内容连续等同完整版本一致。",
+      "source_refs": [
+        "KCPR-064"
+      ],
+      "revision_trigger": "核两版原印页图，逐句确认术语和版本差别。"
+    },
+    {
+      "id": "P-D34-02",
+      "kind": "PREMISE",
+      "label": "B 版 natura materialiter/ formaliter 与 §19 经验判断偶然：形式法则性不蕴涵特殊规律或判断真值",
+      "version": "B",
+      "anchors": [
+        "AA III 126 Z19–21",
+        "AA III 127 Z18–29",
+        "AA III 114 Z3–28"
+      ],
+      "status": "primary_transcription_read",
+      "evidence_type": "P",
+      "rationale": "自然作为现象总和与作为形式法则性应分别核对；形式的客观规范、经验规律的具体内容与经验判断的真值不能互推。",
+      "source_refs": [
+        "KCPR-064"
+      ],
+      "revision_trigger": "核验 B 原印版并审查具体经验命题与范畴形式的推论。"
+    },
+    {
+      "id": "I-D34-01",
+      "kind": "INTERPRETATION",
+      "label": "D34 L-F / L-E / T-E 三分法：自然一般的形式法则性、具体经验规律和个别经验判断真值",
+      "version": "A+B",
+      "anchors": [
+        "A126–128",
+        "AA III 114",
+        "AA III 127"
+      ],
+      "status": "reconstruction",
+      "evidence_type": "I",
+      "rationale": "在 D33 O-form/T-emp/K-conn 上建立跨版本证据：先天范畴的形式法则性不保证任一特殊经验规律或经验谓词先天为真。",
+      "source_refs": [
+        "KCPR-064"
+      ],
+      "revision_trigger": "证明分类不能替代 N2/N3 的非循环许可；确认 A/B 版区别。"
+    },
+    {
+      "id": "O-D34-01",
+      "kind": "OBJECTION",
+      "label": "CM34-A–D：跨主体习惯不等于对象立法、形式法则不保证具体经验真值、物自身越界、直观统一不等于完整经验连接",
+      "version": "A+B",
+      "anchors": [
+        "A127–130",
+        "AA III 113–114",
+        "AA III 127–129"
+      ],
+      "status": "reconstruction",
+      "evidence_type": "I",
+      "rationale": "四个反模型专门限制自然立法隐喻的错误推广，不直接推翻康德受限的 N* 许可证，也不使 N2/N3 自动通过。",
+      "source_refs": [
+        "KCPR-064",
+        "KCPR-065",
+        "KCPR-066"
+      ],
+      "revision_trigger": "独立审查反模型能否击中康德真正的前提而非过强读法。"
     }
   ],
   "edges": [
@@ -4586,6 +4659,76 @@
         "B164可缩成显式判断范围"
       ],
       "revision_trigger": "逐句核对 B160–164 与 D21 模型。"
+    },
+    {
+      "id": "I-D34-E01",
+      "from": "P-D34-01",
+      "to": "I-D34-01",
+      "relation": "SUPPORTS",
+      "status": "text_supported",
+      "version_scope": "A+B",
+      "anchor": "A126–128 / B164",
+      "warrant": "A/B 原典都把自然的一般形式法则性与特殊经验规律区别开。",
+      "alternatives": [
+        "将特殊法则的经验限制说成 B 版首次提出"
+      ],
+      "revision_trigger": "原印扫描与逐段对位验收。"
+    },
+    {
+      "id": "I-D34-E02",
+      "from": "P-D34-02",
+      "to": "I-D34-01",
+      "relation": "SUPPORTS",
+      "status": "text_supported",
+      "version_scope": "B",
+      "anchor": "AA III 114;126–127",
+      "warrant": "经验判断可偶然，特殊经验规律需经验，自然形式法则性不能直接保证它们的真值。",
+      "alternatives": [
+        "范畴先天地给定全部具体科学定律"
+      ],
+      "revision_trigger": "核准物理实例与范畴论证的分层。"
+    },
+    {
+      "id": "I-D34-E03",
+      "from": "I-D34-01",
+      "to": "I-D33-01",
+      "relation": "QUALIFIES",
+      "status": "reconstruction",
+      "version_scope": "A+B",
+      "anchor": "A126–130; B164; §27",
+      "warrant": "N* 最强可保留的目标只能是可能经验知觉的联结规则，而不是所有特殊经验事实先天真。",
+      "alternatives": [
+        "客观形式蕴涵经验谓词真值"
+      ],
+      "revision_trigger": "审查 N2/N3 的必要性和非循环性。"
+    },
+    {
+      "id": "I-D34-E04",
+      "from": "O-D34-01",
+      "to": "Q-D33-03",
+      "relation": "QUALIFIES",
+      "status": "contested",
+      "version_scope": "A+B",
+      "anchor": "A127–130; B§§18–19/27",
+      "warrant": "跨主体心理必然性与对象构成条件之间有未证前提；自然立法隐喻不能代替许可论证。",
+      "alternatives": [
+        "稳定的普遍心理联想就是范畴的客观必然性"
+      ],
+      "revision_trigger": "区分经验认识成立的先验条件与心理习惯。"
+    },
+    {
+      "id": "I-D34-E05",
+      "from": "O-D34-01",
+      "to": "Q-D33-04",
+      "relation": "QUALIFIES",
+      "status": "reconstruction",
+      "version_scope": "B",
+      "anchor": "AA III 127 Z14–29",
+      "warrant": "全称命题只能针对相关经验知觉的连接，而非感性给予的全部原始内容和特殊法则真值。",
+      "alternatives": [
+        "所有具体自然规律都能由范畴先天推出"
+      ],
+      "revision_trigger": "核 B164 量词与 A128 对位。"
     }
   ]
 }
