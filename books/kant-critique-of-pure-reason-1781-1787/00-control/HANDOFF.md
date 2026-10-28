@@ -440,3 +440,16 @@ P25-A 有界可分、P25-B 构图视域、P25-C 分解+构成+范畴连接都是
 - **重点未解 X1–X4：** 视域→整体；局部→世界；构成综合→范畴；范畴→所有可能知觉之连接。Sutherland 2021 第 5 章仅经 SEP 提及，本项目未读；Wells PDF 仍无法直接下载。
 - 出版商 galley <https://journals.publishing.umich.edu/phimp/article/2122/galley/623/view/> 可被搜索收录，但浏览器实际返回访问保护页，不能宣称 Rosefeldt 原论文 FULL_TEXT_READ。
 - K36 为 IN_PROGRESS，PR #40 继续 Draft；当前原版页图、独立哲学审查及图谱视觉验收仍未完成。所有计数是特定提交快照，下一轮按准确 head 重新核验。
+
+
+## D27｜world-unity 的不确定表象与量词桥梁（2026-10-28）
+
+新增：
+- [D27 研究备忘录](../02-research/d27-world-unity-indeterminate-representation-quantifier-test.md)
+- [R27-01–R27-08 检验账本](../01-sources/d27-world-unity-quantifier-countermodels.csv)
+- KCPR-058：Daniel Sutherland, *Kant's Mathematical World* 第 5 章 Cambridge Core 官方摘要，**只读摘要，未读章节正文**。
+- 图谱 D27 3 节点/4 边；本轮 D27 写入时图谱为 83 节点/106 边（提交后必须重新回读最新值）。
+
+核心发现：每个有限区域可构成、局部构成彼此相容，并不自动推出对全部无限区域有一项“完成的全域综合”。world-unity 可能要求一种对不确定整体的单一表象模式，而非逐项穷尽；但即使这种表象成立，也不能自动由 W 推出范畴 K，再推出 B164 的全称范围 C。将 W-content（空间整体内容的给定）与 W-act（把空间表象为对象/整体的活动）严格分开。
+
+D27 的 Q1–Q4 和 CM27-A–D 全部是本项目自拟的压力测试，不可归为 Rosefeldt 或 Sutherland 本人的原话。Rosefeldt 2022 出版商 galley 仍受访问保护；Sutherland 第五章只读官方摘要；Wells 全文及 BBAW 1787 原版影像仍未核读。K37 为 IN_PROGRESS。独立审查、最终译法和 PR 合并均未验收。
