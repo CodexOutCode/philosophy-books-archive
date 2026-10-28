@@ -300,6 +300,20 @@
 - **阅读等级：仅出版社摘要，非正文**。摘要区分工具性、审慎性和道德性实践理性，并尝试从理性本性的尊严出发提出一个**康德文本没有直接明确给出的主体间实践理性方案**。可用于检验O'Neill的普遍受众方式与Sticker的单个恶棍较高价值承认的差别，不能直接归因于康德本人。
 - 未决桥`IR→O`：从主体间可理解/可辩护的理由，何以能够证明普遍强制的无条件规范效力？只存研究问题，不升哲学验收。
 
+### K-SEC-22｜Onora O’Neill 2015《Constructing Authorities》导言真实节选（与2004论文严格分开）
+
+- Onora O’Neill, *Constructing Authorities: Reason, Politics and Interpretation in Kant’s Philosophy* (Cambridge University Press, 2015), [出版社导言节选PDF，共10数字页，印页1–10](https://assets.cambridge.org/97811071/16313/excerpt/9781107116313_excerpt.pdf)。
+- **实际阅读等级升级：读到原作者本人导言节选的可提取文字，并实际目视PDF索引1、3、4（印页2、4、5）图像**。这不是2015整书全文，**不是该书第2章全文**，更不是《Oxford Handbook of Rationality》2004章节全文。后者依旧仅有[Oxford摘要](https://academic.oup.com/edited-volume/34534/chapter-abstract/292950325)。
+- 已核正文关键点：印1–2页指出「理性凭理性证明自身权威」的元层面疑难；印2–3页主张理性规范是多主体实践中可遵循的规范，理由**原则上可以被采纳**不要求别人**实际**采纳；印4–5页明确「带规则形式」`lawlike`不等于「完全公共推理」`fully public`，连有条件、私人、他律的推理也可能有规则形式，而工具/审慎领域的有条件推理仍然正当。
+- 与O1/G₂联系：`lawlike→fully public`、`public followability→categorical moral binding`均不能当命题逻辑直接推导；O’Neill给予的是**更强的公共推理资格标准**，尚需连接康德具体定言道德律的独立哲学根据，不可用「她也说是无条件的」作为循环补桥。
+- 研究与证据清单：[专项核读](../05-audit/G2-ONEILL-PUBLIC-REASON-FIRSTHAND-EXCERPT-AND-EDITION-GATES.md)、[7夹具机读模型](../03-comparisons/G2-ONEILL-FOLLOWABILITY-REASON-AUTHORITY.json)、[14预设错误负例校验器](../05-audit/validate_g2_oneill_public_reason.py)。跨范围、未哲学独审，G₂开放。
+
+### K-SEC-23｜Allen W. Wood《Kant on Practical Reason》2013／2014书目重合预警
+
+- **2013载体**：Allen W. Wood, “Kant on Practical Reason,” in *Kant on Practical Justification: Interpretive Essays* (Oxford University Press, 2013), pp57–86，[出版社章节摘要](https://academic.oup.com/book/9050/chapter-abstract/155566946)。
+- **2014载体**：同作者、同题名，in *The Free Development of Each* (Oxford University Press, 2014), pp40–69，[出版社章节摘要](https://academic.oup.com/book/11801/chapter-abstract/160864779)。两份摘要高度相似，也都处理工具性、审慎性、道德性实践理由与主体间解释。
+- **阅读等级：两个均只有出版社摘要，未看两份正文和再版权利/致谢声明**。目前**不能断定是同文重印**，也不能将两载体当作两位互相独立研究者为G₂提供证据；后续必须核两书版权/前言后再标重复或修订关系。此点是严格书目与证据独立性审计。
+
 ## 来源登记规则
 
 每条来源必须登记作者/题名/年份、版本、合法访问方式、实际阅读层级、实际页码或段落、支持/反对的具体命题、引用链、外推限制和未核实字段。原典证明“康德在此处写了什么”，不自动证明该论证有效；摘要与书目元数据不等于全文阅读。
