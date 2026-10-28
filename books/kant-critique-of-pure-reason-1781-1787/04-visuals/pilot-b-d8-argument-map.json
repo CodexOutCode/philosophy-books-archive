@@ -1776,6 +1776,131 @@
         "KCPR-058"
       ],
       "revision_trigger": "独立审核各对象性目标的原文语义，不把研究者标签当作康德本人的正式术语。"
+    },
+    {
+      "id": "P-D30-01",
+      "kind": "PREMISE",
+      "label": "§21 AA III 115 的脚注附于§21范畴陈述：对象在统一直观中被给予已经含综合及对统觉的关系",
+      "version": "B",
+      "anchors": [
+        "AA III 115 Z21–30 footnote",
+        "B144"
+      ],
+      "status": "primary_transcription_checked",
+      "evidence_type": "P",
+      "rationale": "脚注实际位于§21，不能误记为§20正文；它要求对象给予的统一直观关联统觉，但不等于显式经验判断完成。",
+      "source_refs": [
+        "KCPR-061"
+      ],
+      "revision_trigger": "对1787原印扫描核对脚注版面，判断译注表达应否更新。"
+    },
+    {
+      "id": "P-D30-02",
+      "kind": "PREMISE",
+      "label": "§21 AA III 116：直观杂多必须在知性综合之前且独立于该综合被给出；此前尚未说明给予方式",
+      "version": "B",
+      "anchors": [
+        "AA III 116 Z10–13",
+        "B145"
+      ],
+      "status": "primary_transcription_checked",
+      "evidence_type": "P",
+      "rationale": "独立给予指感性杂多的来源和被给出，不推出已统一的直观对象完全免于统觉条件；§26需处理具体感性方式。",
+      "source_refs": [
+        "KCPR-061"
+      ],
+      "revision_trigger": "核对B原印页及与§17时空给予的连接。"
+    },
+    {
+      "id": "P-D30-03",
+      "kind": "PREMISE",
+      "label": "§18：经验统觉统一在具体经验条件下派生于客观统一，但其经验联想仍只具有主观有效性",
+      "version": "B",
+      "anchors": [
+        "AA III 113 Z13–24",
+        "B139–140"
+      ],
+      "status": "primary_transcription_checked",
+      "evidence_type": "P",
+      "rationale": "依赖可能性条件与形成客观有效判断不同；§19对单纯主观关联和判断给出单独区分。",
+      "source_refs": [
+        "KCPR-061",
+        "KCPR-060"
+      ],
+      "revision_trigger": "避免把派生关系当作主客意识联结完全相同的证明。"
+    },
+    {
+      "id": "P-D30-04",
+      "kind": "PREMISE",
+      "label": "§21 把§20的范畴推论称为演绎开端，预告§26须从人类经验直观的感性给予方式证明相同统一",
+      "version": "B",
+      "anchors": [
+        "AA III 115 Z28–30",
+        "AA III 116 Z1–9",
+        "B144–145"
+      ],
+      "status": "primary_transcription_checked",
+      "evidence_type": "P",
+      "rationale": "前段§20讨论一般给定直观杂多的范畴统一；§26还需要展示人类空间时间感性给予的经验直观如何必然合于此。",
+      "source_refs": [
+        "KCPR-061"
+      ],
+      "revision_trigger": "逐句审查§26的实现桥梁是否非循环且充分。"
+    },
+    {
+      "id": "I-D30-01",
+      "kind": "INTERPRETATION",
+      "label": "Gm（感性给予杂多）≠ Gi（对象在统一直观中被给予）≠ C（确定对象知识）≠ J（客观判断）≠ E（知觉连接的范畴全称）",
+      "version": "B+secondary",
+      "anchors": [
+        "AA III 112–116",
+        "AA III 124–127",
+        "D30"
+      ],
+      "status": "research_reconstruction",
+      "evidence_type": "I",
+      "rationale": "不是五个独立心灵机能，而是避免从“给予/对象/统一”一词直接偷换论证目标的审计类型。",
+      "source_refs": [
+        "KCPR-061",
+        "KCPR-060"
+      ],
+      "revision_trigger": "若进一步文本证明某层严格蕴含另一层，逐项加桥梁而非预设全部等同。"
+    },
+    {
+      "id": "Q-D30-01",
+      "kind": "OPEN_QUESTION",
+      "label": "如何由§20的条件性范畴统一 U，非循环地证明§26的人类感性给予 H 必然实现该统一，继而达到所有可能知觉连接 E？",
+      "version": "B",
+      "anchors": [
+        "AA III 115–116",
+        "AA III 124–127",
+        "B144–164"
+      ],
+      "status": "open",
+      "evidence_type": "I",
+      "rationale": "§21直接保留感性给予方式的任务；§24形象综合与§26同一种自发性也需证明必要性，不可把结论写进知觉定义。",
+      "source_refs": [
+        "KCPR-061",
+        "KCPR-059"
+      ],
+      "revision_trigger": "独立审查§24/§26中S_apprehension→S_figural→categories的必要性和全称量词。"
+    },
+    {
+      "id": "O-D30-01",
+      "kind": "OBJECTION",
+      "label": "经验联想依赖客观统觉统一的可能性条件，不代表每一主观联想已成为客观有效的判断",
+      "version": "B",
+      "anchors": [
+        "AA III 113 §18",
+        "AA III 114 §19"
+      ],
+      "status": "research_reconstruction",
+      "evidence_type": "I",
+      "rationale": "区分意识联结的可能性依赖与客观判断的规范关系；这是对“派生→同一有效性”推论的反例压力。",
+      "source_refs": [
+        "KCPR-061"
+      ],
+      "revision_trigger": "比较§18派生措辞与§19客观判断格式。"
     }
   ],
   "edges": [
@@ -3508,6 +3633,118 @@
         "W2=显式判断，直接推出W3"
       ],
       "revision_trigger": "检查 §26 领会综合的技术范围与 §20 阶段条件。"
+    },
+    {
+      "id": "I-D30-E01",
+      "from": "P-D30-01",
+      "to": "I-D30-01",
+      "relation": "SUPPORTS",
+      "status": "reconstruction",
+      "version_scope": "B",
+      "anchor": "AA III 115 §21 footnote",
+      "warrant": "脚注涉及已统一的直观对象，不等同感性材料在综合以前被给予。",
+      "alternatives": [
+        "一切给予同一含义"
+      ],
+      "revision_trigger": "核原印注释及语义范围。"
+    },
+    {
+      "id": "I-D30-E02",
+      "from": "P-D30-02",
+      "to": "I-D30-01",
+      "relation": "SUPPORTS",
+      "status": "reconstruction",
+      "version_scope": "B",
+      "anchor": "AA III 116 Z10–13",
+      "warrant": "感性给予独立的论断需要与统一直观中对象被给予区分目标。",
+      "alternatives": [
+        "感性独立性使统觉条件完全无关"
+      ],
+      "revision_trigger": "结合§17、§21上下文检验。"
+    },
+    {
+      "id": "I-D30-E03",
+      "from": "P-D30-04",
+      "to": "Q-D30-01",
+      "relation": "REQUIRES",
+      "status": "reconstruction",
+      "version_scope": "B",
+      "anchor": "AA III 115–116",
+      "warrant": "§21明确把人类感性给予方式的证明推至§26，故§20的条件结论尚不能替代此步。",
+      "alternatives": [
+        "§26只机械重复§20"
+      ],
+      "revision_trigger": "核§26结论覆盖域与中间前提。"
+    },
+    {
+      "id": "I-D30-E04",
+      "from": "P-D30-03",
+      "to": "O-D30-01",
+      "relation": "SUPPORTS",
+      "status": "reconstruction",
+      "version_scope": "B",
+      "anchor": "AA III 113 §18",
+      "warrant": "经验联想虽派生于客观统一，仍被康德称为仅主观有效且偶然。",
+      "alternatives": [
+        "派生关系等于每种具体联想的客观判断有效性"
+      ],
+      "revision_trigger": "结合§19核对“是”的判断功能。"
+    },
+    {
+      "id": "I-D30-E05",
+      "from": "O-D30-01",
+      "to": "Q-D29-02",
+      "relation": "QUALIFIES",
+      "status": "reconstruction",
+      "version_scope": "B",
+      "anchor": "AA III 113–114",
+      "warrant": "对象性/客观有效性不能由经验关联的派生关系直接推出，进一步通向E也需要证明。",
+      "alternatives": [
+        "客观统觉条件已直接决定所有主观关联的客观判断性"
+      ],
+      "revision_trigger": "以CM30-C/D比较。"
+    },
+    {
+      "id": "I-D30-E06",
+      "from": "I-D30-01",
+      "to": "Q-D29-01",
+      "relation": "QUALIFIES",
+      "status": "reconstruction",
+      "version_scope": "B",
+      "anchor": "AA III 112–116",
+      "warrant": "将G拆为Gm/Gi后，必须重检此前G→C/J的推论是否使用同一给予概念。",
+      "alternatives": [
+        "Gm与Gi完全同义"
+      ],
+      "revision_trigger": "对照§17画线与§21脚注。"
+    },
+    {
+      "id": "I-D30-E07",
+      "from": "Q-D30-01",
+      "to": "Q-D28-02",
+      "relation": "REQUIRES",
+      "status": "open",
+      "version_scope": "B",
+      "anchor": "AA III 124–127",
+      "warrant": "从§20/§21的条件与感性桥梁到§26经验知觉全称的范畴有效性，需要独立审查。",
+      "alternatives": [
+        "从任一空间统一例子直接得到全部范畴的全称有效性"
+      ],
+      "revision_trigger": "逐个检验§26形象综合和同一自发性。"
+    },
+    {
+      "id": "I-D30-E08",
+      "from": "P-D30-01",
+      "to": "P-D29-03",
+      "relation": "QUALIFIES",
+      "status": "reconstruction",
+      "version_scope": "B",
+      "anchor": "AA III 115 §21 line 24",
+      "warrant": "明确先前D29脚注归属§21，避免以§20正文脚注称呼。",
+      "alternatives": [
+        "版面位置无须标明"
+      ],
+      "revision_trigger": "原印页图目视复核。"
     }
   ]
 }
