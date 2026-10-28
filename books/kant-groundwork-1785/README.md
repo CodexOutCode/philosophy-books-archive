@@ -37,6 +37,7 @@
 - [解释争议矩阵](03-comparisons/RESEARCH-MATRIX.md)
 - [动机、可靠性与道德价值专题](03-comparisons/MOTIVATION-AND-MORAL-WORTH.md)
 - [第一命题/第三命题推论方式与道德价值：专题论文比较](03-comparisons/FIRST-PROPOSITION-AND-MORAL-WORTH-SCHOLARSHIP.md)
+- [Kleingeld 2025 正式论文24页全文：逆溯式论证与反方审查](03-comparisons/KLEINGELD-2025-FULLTEXT-REVIEW.md)
 - [两套第一命题重构的机器可读证明义务](03-comparisons/FIRST-PROPOSITION-PROOF-OBLIGATIONS.json)
 - [第一命题与道德价值的逻辑反模型审计](05-audit/FIRST-PROPOSITION-LOGIC-TEST.md)
 - [七项证明义务AA原典锚首次逐条审查](05-audit/PROOF-OBLIGATION-PRIMARY-ANCHOR-AUDIT.md)
@@ -59,3 +60,4 @@
 原文观察、康德的论证、研究者的解释和批判性判断必须分开。原典能证明康德写了什么，不能单独证明该命题为真；现代研究、解释史与反对意见必须按其实际读过的材料登记。所有中文术语暂定，须经语境检验后才能冻结。
 
 先核验底本，再完成 AA 4:393–400 有界微试验；微试验通过后用第二部分公式关系压力测试 Flow。只有两项都通过独立审查，才扩展全书长线工作。
+- [形式/质料推理64种赋值离线回归](05-audit/validate_formal_material_bridge.py)
