@@ -22,7 +22,7 @@
 
 ## 3. Schönecker 的 P1-R 怎样面临证明负担
 
-Schönecker (2012) 把第一命题重构为“出于义务的行动出于对法则的敬重”，并讨论 `Folgerung` 的严格演绎/推论附带结论等可能（[Cambridge原刊摘要](https://www.cambridge.org/core/journals/kantian-review/article/abs/once-again-what-is-the-first-proposition-in-kants-groundwork-some-refinements-a-new-proposal-and-a-reply-to-henry-allison/FDCD1F54665FDFEE19C5C09A6AE0569B)；完整文章此前已在项目中阅读）。本轮**不声称**仅凭摘要就复现其完整第284–285页演绎。
+Schönecker (2012) 把第一命题重构为“出于义务的行动出于对法则的敬重”，并讨论 `Folgerung` 的严格演绎/推论附带结论等可能（[Cambridge原刊摘要](https://www.cambridge.org/core/journals/kantian-review/article/abs/once-again-what-is-the-first-proposition-in-kants-groundwork-some-refinements-a-new-proposal-and-a-reply-to-henry-allison/FDCD1F54665FDFEE19C5C09A6AE0569B)；完整文章此前已在项目中阅读）。此处是前一轮的概括审计；**第三轮已直接看印页284–285及295脚注27的原论文PDF页图**，并逐前提拆成S1/S2、O1/O2、M1三个有效但需证前提的层级。详见[第三轮专项](R-B3-SCHOENECKER-2012-DEDUCTION-PREMISE-AUDIT.md)，不得再说我们只有摘要、也不得把条件演绎当成哲学证明。
 
 抽象化测试（不是康德原论证的完整形式化）：
 - R：出于敬重的主观决定根据成立；F：意志由非质料性的形式原则决定；N：具有客观规范必然性。
