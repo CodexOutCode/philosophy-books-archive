@@ -185,6 +185,24 @@
               "Separate reported feelings from actual duty motives and moral-worth attribution"
             ],
             "result": "textual_direction_verified_mental_causal_structure_not_decided"
+          },
+          "third_pass": {
+            "status": "open",
+            "philosophy_acceptance": "not_passed",
+            "audit_ref": "../05-audit/G-B2-SECOND-CRITIQUE-AND-NOLLER-EXCERPT.md",
+            "cross_work_anchors": [
+              "AA 5:076 lines 04-09",
+              "AA 5:076 lines 16-19",
+              "AA 5:078 lines 20-29"
+            ],
+            "noller_reading_level": "Cambridge official 8-page excerpt read, PDF pages 0 and 4 visually checked; not the full 82-page work",
+            "contribution": "Texts distinguish normative grounding of law from respect as incentive for adoption into maxims; Noller excerpt outlines a volitionalist synthesis and separate freedom-of-choice issue.",
+            "missing_bridges": [
+              "Respect as motive for adopting a maxim is not automatically proven to be the proximate cause of each action",
+              "Free choice and imputability require an additional account beyond respect's autonomy",
+              "The representation of an objectively valid law and its affective impact are not an explained psycho-physical causal mechanism"
+            ],
+            "source_edition_caution": "Akademie AA5 is a digital transcription, not 1788 original facsimile; 1785 Groundwork original images remain unverified."
           }
         },
         {
