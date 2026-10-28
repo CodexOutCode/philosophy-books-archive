@@ -86,6 +86,43 @@
             ],
             "script": "../05-audit/validate_formal_material_bridge.py",
             "note": "A is Kant's 'action from duty' condition; distinct from model D subjective motive"
+          },
+          "third_pass": {
+            "status": "open",
+            "philosophy_acceptance": "not_passed",
+            "audit_ref": "../05-audit/O1-FORMAL-PRINCIPLE-TO-OBJECTIVE-LAW-2024-BIONDI-V008.md",
+            "model_ref": "O1-FORM-OBJECTIVITY-EDITION-PRESSURE.json",
+            "validator_ref": "../05-audit/validate_o1_form_objectivity.py",
+            "textual_bounded_anchor": "AA 4:400.10-16 conditional if action from duty",
+            "contextual_AA_anchors": [
+              "AA 4:419",
+              "AA 4:420",
+              "AA 4:421",
+              "AA 4:429",
+              "AA 4:431",
+              "AA 4:436",
+              "AA 4:440"
+            ],
+            "core_observation": "Objective moral law requires universal form, but neither mere syntax nor AA4:400's conditional form premise alone validates objective normativity.",
+            "scholarship": "Zachary Biondi 2024 official open access HTML selected sections; not a PDF page-image review",
+            "key_version_variant": "V-008 AA4:436 edited Materie vs 1785/1786 Maxime D1 only",
+            "conditions_only": {
+              "necessary": "O implies U (within Kant law-form reading)",
+              "not_established": "U implies O",
+              "conditional": "AA4:400: if action actually from duty and material grounds excluded then formal determination",
+              "unproved_realization": "being able to state CI's formula is not a proof that categorical command is genuinely authoritative"
+            },
+            "missing_bridges": [
+              "AA4:400 formal determination to AA4:421 willable universal legislation",
+              "mere necessary universal form versus objective moral validity",
+              "hypothetical conditional principles versus categorical unconditional command",
+              "role of rational end and autonomy in law identification without circularity",
+              "V-008 first/second printed page80 images and argument version sensitivity"
+            ],
+            "evidence_level": "AA_online_digital_text_and_Biondi_official_HTML; V-008 only D1 transcription",
+            "first_edition_images_checked": false,
+            "v008_second_edition_image_checked": false,
+            "no_pilot_scope_expansion": true
           }
         },
         {
