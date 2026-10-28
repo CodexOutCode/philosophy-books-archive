@@ -1990,6 +1990,77 @@
         "KCPR-062"
       ],
       "revision_trigger": "结合D30的Gm/Gi、D28的W1/W2/W3与§27的预成论反模型逐条排除心理主义解释。"
+    },
+    {
+      "id": "I-D31X-01",
+      "kind": "INTERPRETATION",
+      "label": "K41 的最强候选桥：知觉可能性→经验领会→先验形象综合→知性的范畴规则，严格限定为联结",
+      "version": "B",
+      "anchors": [
+        "AA III 119–121",
+        "AA III 124–127"
+      ],
+      "status": "research_reconstruction",
+      "evidence_type": "I",
+      "rationale": "§24 和 §26 提供活动、规则及必然符合的明确文本。若经验领会对先验形象综合之依赖只是可能协同而非必要条件，则 H 不成立。",
+      "source_refs": [
+        "KCPR-061",
+        "KCPR-062"
+      ],
+      "revision_trigger": "从 §24/§26 逐项证明经验知觉所需必要依赖，不能定义成范畴符合后循环得出结论。"
+    },
+    {
+      "id": "Q-D31X-01",
+      "kind": "OPEN_QUESTION",
+      "label": "由两种综合属于同一自发性，怎样得到它们规则上的必要符合，而不是两个活动事件或全部属性完全相同？",
+      "version": "B",
+      "anchors": [
+        "AA III 120 lines 5–16",
+        "AA III 126 footnote"
+      ],
+      "status": "open",
+      "evidence_type": "I",
+      "rationale": "§26脚注明确宣称证明已完成；同源的活动可能仍有不同对象和规则。生产性与再生性想象力的区分压力测试强同一说。",
+      "source_refs": [
+        "KCPR-062"
+      ],
+      "revision_trigger": "逐项对读生产性/再生性区分、gemäß sein 以及 AA III 127 的双向依赖。"
+    },
+    {
+      "id": "Q-D31X-02",
+      "kind": "OPEN_QUESTION",
+      "label": "AA III 127 先验唯心论的联结前提能否独立支持范畴客观有效性，而不只推出主体心理上的稳定联想？",
+      "version": "B",
+      "anchors": [
+        "AA III 127 lines 1–20",
+        "AA III 113–114",
+        "AA III 129"
+      ],
+      "status": "open",
+      "evidence_type": "I",
+      "rationale": "现象作为表象而受联结能力制约，与对象关系必然受知性规范约束，存在需要 §18/§19/§27 检查的跨越。",
+      "source_refs": [
+        "KCPR-060",
+        "KCPR-062"
+      ],
+      "revision_trigger": "排除预成论/主观联想 CM31-P，并形式化客观必要条件。"
+    },
+    {
+      "id": "O-D31X-01",
+      "kind": "OBJECTION",
+      "label": "§24 的 den Kategorien gemäß 如先被当作形象综合的定义，§26 再以领会依赖该综合论证范畴普遍性，便有前提偷换风险",
+      "version": "B",
+      "anchors": [
+        "AA III 120 lines 9–16",
+        "AA III 127 lines 13–20"
+      ],
+      "status": "contested",
+      "evidence_type": "I",
+      "rationale": "该质疑针对具体重构：若先行定义的T仅是已范畴化活动，则 H2 的所有经验领会必依赖 T 必须独立得到保证。不能仅凭一条定义判 §26 全部失败。",
+      "source_refs": [
+        "KCPR-062"
+      ],
+      "revision_trigger": "比对 AA III 121 '确定直观' 的必要性与 §26 领会为知觉可能性条件。"
     }
   ],
   "edges": [
@@ -3932,6 +4003,90 @@
         "§27 证明每个经验谓词和自然律都先天必然"
       ],
       "revision_trigger": "与§26特殊经验法则限制对照。"
+    },
+    {
+      "id": "I-D31X-E01",
+      "from": "P-D31-01",
+      "to": "I-D31X-01",
+      "relation": "SUPPORTS",
+      "status": "interpretive",
+      "version_scope": "B",
+      "anchor": "AA III 119–121",
+      "warrant": "§24 对生产性想象力作为知性影响感性的说明支持必要条件解释的第一步。",
+      "alternatives": [
+        "只是可能的心理协同"
+      ],
+      "revision_trigger": "证明此步骤必要而非仅可能。"
+    },
+    {
+      "id": "I-D31X-E02",
+      "from": "I-D31X-01",
+      "to": "Q-D30-01",
+      "relation": "QUALIFIES",
+      "status": "research_reconstruction",
+      "version_scope": "B",
+      "anchor": "AA III 124–127",
+      "warrant": "D31X 将 D30 U→H→E 中的 H 明确分成领会依赖与规则依从两个子桥。",
+      "alternatives": [
+        "§20 直接完成普遍对象证明"
+      ],
+      "revision_trigger": "检查 §21 对人类感性给予方式的保留。"
+    },
+    {
+      "id": "I-D31X-E03",
+      "from": "P-D31-02",
+      "to": "Q-D31X-01",
+      "relation": "QUALIFIES",
+      "status": "contested",
+      "version_scope": "B",
+      "anchor": "AA III 126 footnote",
+      "warrant": "原文有证明宣称与同一自发性措辞，但非两个操作事件严格同一。",
+      "alternatives": [
+        "把同一自发性当成所有活动同一规范"
+      ],
+      "revision_trigger": "对 §24 再生与生产性想象力区分进行反模型测试。"
+    },
+    {
+      "id": "I-D31X-E04",
+      "from": "O-D31X-01",
+      "to": "I-D31X-01",
+      "relation": "QUALIFIES",
+      "status": "contested",
+      "version_scope": "B",
+      "anchor": "AA III 120, 127",
+      "warrant": "若以定义先将范畴符合性塞进 T，解释仍需要独立证明 A 必然依赖 T。",
+      "alternatives": [
+        "引用 §24 的范畴规定即充分证明 §26"
+      ],
+      "revision_trigger": "寻找非循环的直观确定性→领会必要性的证明。"
+    },
+    {
+      "id": "I-D31X-E05",
+      "from": "Q-D31X-02",
+      "to": "Q-D31-01",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B",
+      "anchor": "AA III 127, 129",
+      "warrant": "先验唯心论所提供的主体条件不应退化成预成的主观心理习惯。",
+      "alternatives": [
+        "稳定联想自动具对象必然性"
+      ],
+      "revision_trigger": "K42 三段客观必要性对读。"
+    },
+    {
+      "id": "I-D31X-E06",
+      "from": "I-D31X-01",
+      "to": "Q-D31X-02",
+      "relation": "REQUIRES",
+      "status": "open",
+      "version_scope": "B",
+      "anchor": "AA III 127",
+      "warrant": "候选链的客观有效性仍要求排除仅主观心理协同的反模型。",
+      "alternatives": [
+        "不需要对主客统一做区分"
+      ],
+      "revision_trigger": "对照 §§18–19、27。"
     }
   ]
 }
