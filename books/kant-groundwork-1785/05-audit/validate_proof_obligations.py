@@ -43,6 +43,19 @@ def inspect(data):
         vocab = data.get("logical_vocabulary", {})
         if not all(vocab.get(k) for k in ("B", "D", "L", "C", "W")) or not data.get("semantic_warning"):
             errors.append("subjective and objective motive meanings conflated")
+    # A second-pass analysis never licenses upgrading a still-open proof obligation.
+    second_passes = [(p.get("id"), p.get("second_pass"))
+                     for h in hypotheses for p in h.get("proof_obligations", [])
+                     if "second_pass" in p]
+    if second_passes:
+        if len(second_passes) != 1 or second_passes[0][0] != "R-B2":
+            errors.append("unexpected/duplicate second-pass proof claim")
+        for proof_id, details in second_passes:
+            if (not isinstance(details, dict) or details.get("status") != "open"
+                or details.get("philosophy_acceptance") != "not_passed"
+                or not details.get("audit_ref")
+                or len(details.get("missing_bridges", [])) < 3):
+                errors.append(f"{proof_id}: second-pass lacks explicit unproved bridges")
     premise = data.get("kahn_2026_necessary_condition", {})
     if premise.get("formula") != "W -> (C and D)" or premise.get("status") != "scholar_interpretation_not_accepted_theorem":
         errors.append("scholar's necessary condition has been misrepresented")
@@ -87,7 +100,12 @@ def self_test():
     bad = json.loads(json.dumps(example))
     bad["cross_scope_evidence"] = [{"AA_url": "https://example.org", "facsimile_1785": "not_checked"}]
     assert inspect(bad), "evidence-backed model without seven source checks must fail"
-    print("PASS: valid fixture + three deliberate logical/evidence failures rejected")
+    bad = json.loads(json.dumps(example))
+    bad["hypotheses"][0]["proof_obligations"][0]["second_pass"] = {
+        "status": "accepted", "philosophy_acceptance": "passed",
+        "audit_ref": "imagined.md", "missing_bridges": []}
+    assert inspect(bad), "premature second-pass acceptance must fail"
+    print("PASS: valid fixture + four deliberate logical/evidence failures rejected")
 
 
 def main():
