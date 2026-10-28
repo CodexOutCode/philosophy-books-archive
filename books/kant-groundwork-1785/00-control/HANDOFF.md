@@ -1,5 +1,16 @@
 # 接手说明｜当前阶段
 
+
+## 2026-10-28 最新断点｜R-B2第四轮：原版Maxime条件下Biondi最强解释及规范效力循环审计
+
+- 核清Biondi2024官方开放HTML **§3.1明确先将讨论限制于已是客观道德法则的准则**；其目标是解释多公式关系，不应把他批评为“任意准则只要有普遍性就必成道德法则”。完整公平重构见[第四轮专项](../05-audit/O1-BIONDI-ORIGINAL-MAXIME-STRONGEST-RECONSTRUCTION.md)。
+- V-008原版1785/1786印80.7仅数字转录`eine Maxime`，1903/1786v编辑`eine Materie`，双版此页影像**未核**。原版第2项句法有疑点，分E0保留原文、E1假说性改字、E2仅作语境释义；即使E0，AA4:436.20–22的人性目的、AA4:436.27–28的`Materie (Objecte/Zwecke)`、AA4:429/431仍能支持形质论强解释，不能因一处编校改字判整篇论文不成立。
+- 规范性对抗焦点：A“若已是客观法则，则具U/E/S”说明内部结构而非独立证明；B“U+E+S+G⇒O”只有在能单独给G（理性自我立法权威）实质根据时才可能挽救Schönecker O1；C第三部分自由论证：[AA4:431](https://korpora.org/kant/aa04/431.html)称第二部分尚不能证明有定言命令，[AA4:432](https://korpora.org/kant/aa04/432.html)用“如果存在”，[AA4:450](https://korpora.org/kant/aa04/450.html)承认循环风险，[AA4:453](https://korpora.org/kant/aa04/453.html)提出双视角回应，[AA4:461](https://korpora.org/kant/aa04/461.html)区分实践效力辩护与纯理性动因机制无法理论解释。不能断言康德完全没有回应，也不能把后段当P002首轮已证内容。
+- 新增[机读对抗模型](../03-comparisons/O1-MAXIME-V008-BIONDI-STEELMAN.json)：5不依赖编辑字的原典支点、3种编辑政策、3条解释路线、5个真假条件逻辑夹具、5个仍OPEN的哲学桥；[独立fail-closed验证器](../05-audit/validate_o1_original_steelman.py)内含12个刻意错误状态负例，父验证器锁定R-B2四轮不可自动验收。
+- 计数：**7/7首轮，4/7二轮，3/7三轮，2/7四轮（G-B2/R-B2），0/7独立哲学验收**。1785初版目标印页影像与V-008双侧影像未过D3，主试验范围AA4:393–400不变；新Python脚本尚未在完整checkout实际执行，不能宣称CI绿。PR#38维持Draft。
+- 下一断点：优先实际核对1785/1786原印80页图像，进而请独立审稿人判断E1编校必要性；哲学线上则检查AA4:431–432和450–453的G（非循环自我立法根据）是否可支持R-B2，而不是重新枚举抽象真值表。
+
+
 ## 2026-10-28 最新断点｜R-B2第三轮 O1：形式普遍性≠已证明的客观道德法则
 
 - 直接读康德[AA4:400](https://korpora.org/kant/aa04/400.html)形式决定根据的`wenn`条件；跨范围核[AA4:419](https://korpora.org/kant/aa04/419.html)、[420](https://korpora.org/kant/aa04/420.html)、[421](https://korpora.org/kant/aa04/421.html)、[429](https://korpora.org/kant/aa04/429.html)、[431](https://korpora.org/kant/aa04/431.html)、[436](https://korpora.org/kant/aa04/436.html)、[440](https://korpora.org/kant/aa04/440.html)。重要结论：道德法则要求普遍形式，但公式可表述不等于客观约束已获独立证明；AA4:420明确把公式识别与定言命令何以可能分开。跨范围页不增加P001/P002分母。
