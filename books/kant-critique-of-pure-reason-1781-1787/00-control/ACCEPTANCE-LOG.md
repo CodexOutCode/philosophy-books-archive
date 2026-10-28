@@ -371,3 +371,12 @@
 - TODO **36** 项，无重复编号、包含 K36；PR 改动文件检查时共 **55** 个，均在康德项目独立目录。
 - 对 README、TODO、HANDOFF、验收日志、D22/D25/D26、GRAPH-SCHEMA 等 8 份 Markdown 的本地链接检查未发现失效目标。
 - **验收边界**：只是文本结构自洽；不等于 Rosefeldt 正式全文已读、B 原版影像核验、全书校勘、独立哲学审查、图谱视觉渲染或 CI 成功。PR #40 必须仍为 Draft。
+
+
+## 2026-10-28｜D27 world-unity 量词与不确定表象（未验收）
+
+- 新增 D27 研究备忘录和 R27-01–R27-08 结构化账本，提出局部构成/开放视域/无限整体单一表象/范畴客观有效性之间必须逐项审查的量词与对象类型桥梁。
+- KCPR-058 记录 Cambridge Core 的 Sutherland（2021）第五章官方摘要。**FULL_CHAPTER_NOT_READ**，不能当成 Rosefeldt 2022 的直接原始证据。
+- D27 的 CM27-A–D 是研究者提出的可否证反模型，不是 Rosefeldt、Wells、Onof 或 Sutherland 的原文论证。
+- 图谱补入 D27 3 节点/4 边；完成写入时为 83 节点/106 边，随后须对准确分支快照复检。
+- 未完成：Rosefeldt 和 Sutherland 权威全文核读、BBAW 原版扫描目验、独立哲学审查、真实图谱渲染。PR 维持 Draft。
