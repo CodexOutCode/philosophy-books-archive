@@ -68,6 +68,30 @@ def inspect(m):
         review = m.get("third_pass_evidence", {})
         if review.get("status") != "open" or review.get("independent_review") is not False:
             problems.append("G-B2 third pass cannot be declared independently accepted")
+    # Fourth-pass AA5:75-80 source boundaries and finite-agent restriction.
+    fourth = m.get("fourth_pass_evidence")
+    if fourth:
+        ids = {"AA5-75NEG", "AA5-75SUBJ", "AA5-76MAX", "AA5-76FIN", "AA5-78IND", "AA5-80INT"}
+        refs = fourth.get("locations", [])
+        guards = fourth.get("guardrails", [])
+        if (fourth.get("status") != "open" or fourth.get("independent_review") is not False
+                or fourth.get("no_first_edition_upgrade") is not True
+                or "not_1788_facsimile" not in fourth.get("level", "")
+                or not fourth.get("audit_ref")):
+            problems.append("AA5 fourth pass falsely upgraded")
+        if len(refs) != 6 or {x.get("id") for x in refs} != ids:
+            problems.append("AA5 six primary bands missing/duplicated")
+        if any(not x.get("anchor", "").startswith("AA 5:")
+               or not x.get("url", "").startswith("https://korpora.org/kant/aa05/") for x in refs):
+            problems.append("AA5 fourth-pass source provenance invalid")
+        if len(guards) != 4 or {x.get("id") for x in guards} != {"E1", "E2", "E3", "E4"}:
+            problems.append("AA5 negative claims missing")
+        required = {"negative_effect_self_conceit_humiliation",
+                    "positive_indirect_effect_weakens_resistance",
+                    "respect_subjective_incentive_maxim_adoption",
+                    "finite_sensible_beings_not_holy_will"}
+        if not required.issubset(set(fourth.get("verified_textual_distinctions", []))):
+            problems.append("AA5 finite agent and indirect-effect boundaries omitted")
     return problems
 
 
@@ -106,7 +130,12 @@ def self_test():
     faulty(lambda x: x["editions"].update(first_edition_original_image="checked"))
     faulty(lambda x: x["alternative_readings"][2].update(evidence_level="full_paper_read"))
     faulty(lambda x: x["alternative_readings"][2].update(evidence_level="full_monograph_read"))
-    print("PASS: valid fixture and 5 forbidden-claim fixtures")
+    faulty(lambda x: x.update(fourth_pass_evidence={"status": "accepted", "independent_review": True}))
+    faulty(lambda x: x.update(fourth_pass_evidence={"status": "open",
+        "independent_review": False, "no_first_edition_upgrade": True,
+        "level": "AA5_not_1788_facsimile", "audit_ref": "test.md",
+        "locations": [], "guardrails": []}))
+    print("PASS: valid fixture and 7 forbidden-claim fixtures")
 
 
 def main():
