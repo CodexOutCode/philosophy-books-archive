@@ -81,6 +81,23 @@ def inspect(data):
                 or not details.get("audit_ref")
                 or len(details.get("missing_bridges", [])) < 3):
                 errors.append(f"{proof_id}: second-pass lacks explicit unproved bridges")
+    # R-B2 third pass: O1 form-to-objective-law remains an unproved bridge.
+    r_b2 = next((p for h in hypotheses for p in h.get("proof_obligations", [])
+                 if p.get("id") == "R-B2"), {})
+    if r_b2.get("third_pass"):
+        third = r_b2["third_pass"]
+        if (third.get("status") != "open" or
+                third.get("philosophy_acceptance") != "not_passed" or
+                third.get("model_ref") != "O1-FORM-OBJECTIVITY-EDITION-PRESSURE.json" or
+                third.get("validator_ref") != "../05-audit/validate_o1_form_objectivity.py" or
+                third.get("no_pilot_scope_expansion") is not True or
+                third.get("first_edition_images_checked") is not False or
+                third.get("v008_second_edition_image_checked") is not False or
+                len(third.get("contextual_AA_anchors", [])) != 7 or
+                len(third.get("missing_bridges", [])) < 5 or
+                third.get("conditions_only", {}).get("not_established") != "U implies O" or
+                "only D1" not in third.get("key_version_variant", "")):
+            errors.append("R-B2 third pass illegitimately elevates O1 normativity or V-008 evidence")
     # R-B3: a truth-value counterexample only establishes non-entailment absent a bridge.
     r_b3 = next((p for h in hypotheses for p in h.get("proof_obligations", [])
                  if p.get("id") == "R-B3"), {})
