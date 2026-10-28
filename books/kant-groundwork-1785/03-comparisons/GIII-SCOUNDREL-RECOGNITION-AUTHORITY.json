@@ -295,5 +295,65 @@
     "not_a_historical_case_counterexample": true,
     "no_original_edition_facsimile_upgrade": true,
     "no_Github_Actions_or_CI_execution": true
-  }
+  },
+  "rival_normativity_routes": [
+    {
+      "id": "O_NEILL_UNIVERSAL_AUDIENCE",
+      "scholar": "Onora O'Neill",
+      "work": "Kant: Rationality as Practical Reason",
+      "publication": "The Oxford Handbook of Rationality, 2004; online 2009",
+      "url": "https://academic.oup.com/edited-volume/34534/chapter-abstract/292950325",
+      "reading_tier": "publisher_abstract_only",
+      "candidate": "unconditionally valid practical reasons are universally recognizable by any rational audience and not based on arbitrarily chosen ends",
+      "unproved_bridge": "from public recognizability UR to unconditional overriding binding O",
+      "status": "open_not_accepted"
+    },
+    {
+      "id": "WOOD_INTERSUBJECTIVE_REASON",
+      "scholar": "Allen W. Wood",
+      "work": "Kant on Practical Reason",
+      "publication": "The Free Development of Each, 2014",
+      "url": "https://academic.oup.com/book/11801/chapter-abstract/160864779",
+      "reading_tier": "publisher_abstract_only",
+      "candidate": "intersubjective practical rationality related to dignity of rational nature; instrumental, prudential and moral reason distinguished",
+      "unproved_bridge": "from intersubjective intelligibility IR to universally binding O; interpretive expansion not Kant's AA455 direct assertion",
+      "status": "open_not_accepted"
+    }
+  ],
+  "additional_logic_fixtures": [
+    {
+      "id": "SC8",
+      "variables": [
+        "UR",
+        "O"
+      ],
+      "premises": [
+        "UR"
+      ],
+      "conclusion": "O",
+      "expected_valid": false,
+      "countervaluation": {
+        "UR": true,
+        "O": false
+      },
+      "warning": "Logical missing bridge only; universal recognizability is a normative rather than syntactic predicate"
+    },
+    {
+      "id": "SC9",
+      "variables": [
+        "IR",
+        "O"
+      ],
+      "premises": [
+        "IR"
+      ],
+      "conclusion": "O",
+      "expected_valid": false,
+      "countervaluation": {
+        "IR": true,
+        "O": false
+      },
+      "warning": "Logical missing bridge only; Wood's intersubjective proposal is not Kant's historical case"
+    }
+  ]
 }
