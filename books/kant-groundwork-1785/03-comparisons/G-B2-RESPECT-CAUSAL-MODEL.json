@@ -66,7 +66,8 @@
       "relation": "respect_effect_of_law_on_subject",
       "kind": "textual_claim",
       "anchor": "AA 4:401 note",
-      "scope": "normative_law_influence_on_subject"
+      "scope": "Law's effect on a rational subject in AA4:401; not a physical causal mechanism or a proof that bare normativity directly produces a feeling without representation.",
+      "not_a_mechanistic_causal_explanation": true
     },
     {
       "id": "H1",
@@ -125,9 +126,10 @@
     },
     {
       "id": "compatibilist_Noller",
-      "claim": "Normative reason and subjective affection may each have a distinct causal role.",
-      "evidence_level": "Noller_2025_Cambridge_publisher_abstract_only",
-      "validated": false
+      "claim": "Noller explicitly proposes a volitionalist account grounded in autonomous will, integrating intellectualist cognition and affectivist feeling; respect's autonomy alone does not guarantee imputable action without freedom of choice.",
+      "evidence_level": "Noller_2025_Cambridge_official_excerpt_8_pages_text_read_pdf_pages_0_4_screenshots_not_full_monograph",
+      "validated": false,
+      "label": "volitionalist-compatible account"
     }
   ],
   "independent_review": false,
@@ -137,5 +139,45 @@
     "K-SEC-13",
     "K-SEC-14"
   ],
-  "policy": "An edge tagged interpretive_hypothesis is not a quotation and never automatically becomes an accepted implication."
+  "policy": "An edge tagged interpretive_hypothesis is not a quotation and never automatically becomes an accepted implication.",
+  "cross_work_primary_anchors": [
+    {
+      "id": "K2-76a",
+      "source": "Critique of Practical Reason",
+      "aa": "AA 5:076.04-09",
+      "kind": "textual_claim",
+      "assertion": "Respect is morality viewed subjectively as incentive, not a rival principle founding morality.",
+      "url": "https://korpora.org/kant/aa05/076.html",
+      "evidence": "Akademie digital transcription, not 1788 facsimile"
+    },
+    {
+      "id": "K2-76b",
+      "source": "Critique of Practical Reason",
+      "aa": "AA 5:076.16-19",
+      "kind": "textual_claim",
+      "assertion": "Moral feeling serves as incentive to make objective law one's maxim; it does not found the objective law.",
+      "url": "https://korpora.org/kant/aa05/076.html",
+      "evidence": "Akademie digital transcription, not 1788 facsimile"
+    },
+    {
+      "id": "K2-78",
+      "source": "Critique of Practical Reason",
+      "aa": "AA 5:078.20-29",
+      "kind": "textual_claim",
+      "assertion": "Respect is the only unquestionable moral incentive; law objectively and immediately determines the will in reason's judgment.",
+      "url": "https://korpora.org/kant/aa05/078.html",
+      "evidence": "Akademie digital transcription, not 1788 facsimile"
+    }
+  ],
+  "third_pass_evidence": {
+    "audit_ref": "../../05-audit/G-B2-SECOND-CRITIQUE-AND-NOLLER-EXCERPT.md",
+    "status": "open",
+    "independent_review": false,
+    "acknowledged_limit": "The second Critique clarifies incentive language but does not by itself certify competing causal theory or full motivational mechanism."
+  },
+  "open_causal_questions": [
+    "Distinguish respect facilitating adoption of maxim (AA5:76) from being a proximate psychological cause of a particular action",
+    "The inference from rationally produced feeling to free choice and moral imputability",
+    "How objective validity is represented to a subject before feelings arise"
+  ]
 }
