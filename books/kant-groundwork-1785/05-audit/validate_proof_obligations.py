@@ -178,6 +178,31 @@ def inspect(data):
                 or public_reason.get("no_Github_Actions_CI") is not True
                 or public_reason.get("philosophy_acceptance") != "not_passed"):
             errors.append("O'Neill excerpt misreported as original chapter or public justification accepted")
+    # Kleingeld/Walschots volitional simultaneity audit is an interpretation
+    # of AA4:421-424/437, not a fifth pass or proof of unconditional law.
+    joint = r_b2.get("fourth_pass", {}).get("ful_joint_willing_review")
+    if joint:
+        if (joint.get("status") != "open"
+                or joint.get("scope") != "AA4:421-424,437 context-only beyond AA4:393-400"
+                or joint.get("model_ref") != "FUL-ZUGLEICH-PUBLIC-REASON-PREMISE-GATES.json"
+                or joint.get("validator_ref") != "../05-audit/validate_ful_joint_willing.py"
+                or joint.get("primary_anchors") != 8
+                or joint.get("scholars") != 3
+                or joint.get("concrete_examples") != 3
+                or joint.get("formal_fixtures") != 12
+                or joint.get("open_interpretive_bridges") != 6
+                or "Kleingeld2017 indexed excerpt" not in joint.get("modern_debate", "")
+                or joint.get("philosophical_status") != "not_independently_accepted"
+                or joint.get("first_edition_1785_imaged") is not False
+                or joint.get("second_edition_1786_V008_imaged") is not False
+                or joint.get("local_parser_selftests") != 9
+                or joint.get("local_replayed_fixtures") != 12
+                or joint.get("local_replayed_mutations") != 12
+                or "complete repo Python validator not executed" not in joint.get("local_run_limit", "")
+                or joint.get("CI_triggered") is not False
+                or joint.get("no_pilot_scope_expansion") is not True
+                or joint.get("no_new_pass_round") is not True):
+            errors.append("FUL joint-willing cross-range study improperly implies moral validity or completed original-edition collation")
     # R-B3: a truth-value counterexample only establishes non-entailment absent a bridge.
     r_b3 = next((p for h in hypotheses for p in h.get("proof_obligations", [])
                  if p.get("id") == "R-B3"), {})
