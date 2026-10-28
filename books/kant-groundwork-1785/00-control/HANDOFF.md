@@ -1,5 +1,15 @@
 # 接手说明｜当前阶段
 
+## 2026-10-28 最新断点｜V-009与AA 4:400–402邻文桥梁
+
+- 再读1786原版印页13–17，发现此前未单独登记的连接词异文 V-009：1785版分行转录“Es kann also nichts anders”，1786原版印页15照片“Es kann daher nichts anders”；现V-009以D1双版数字转录 + D3-1786单侧图片登记。
+- `variant-register.json`从8项增为9项，升级状态叙述，`validate_variant_register.py`新增V-009印页15允许项，但继续严格拒绝任何1785版影像“已核”或双版校勘“已完成”的无证据声明。
+- 新增`02-annotations/pilot/KG-P002-TRANSITION-15-17.md`：详细区分 Maxime 主观原则、praktisches Gesetz 客观原则，法则引起的敬重与行动预期结果，及从排除效果到普遍立法形式的隐藏前提I1–I3。
+- **没有看到1785原始印页15及13/14/17**，也没有开展独立作者之外的内容评审；首轮试验分母不增加。优先继续1785影像与论证桥独审。
+- PR#38维持Draft，不自动合并，不编辑其他仓库目录。
+
+
+
 ## 2026-10-28 本轮最新断点：NYPL 1785整册初版扫描文件已找到
 
 - 已经追到纽约公共图书馆藏1785原版的Internet Archive实体：`https://archive.org/details/grundlegungzurm00vorlgoog`，实物扫描PDF `https://archive.org/download/grundlegungzurm00vorlgoog/grundlegungzurm00vorlgoog.pdf`（156扫描页，正文印页128）。这是比只有Google Books目录更进一步的文件级定位。
