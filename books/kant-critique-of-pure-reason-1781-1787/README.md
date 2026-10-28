@@ -269,3 +269,9 @@ D31X｜§24/§26 逐页必要依赖审计（与 D31 预成论专论并行互补�
 
 多代理并行记录的唯一引用：
 - [RECORD-ID-POLICY：复合记录主键与来源等级](00-control/RECORD-ID-POLICY.md)。当前 D31 两份 CSV 分别具有自己的 `R31-01` 等文件局部 ID，跨文件引用要加路径，不能当成同一记录。
+
+D32｜预成论、主观必然与对象必然：
+- [D32 独立研究备忘录](02-research/d32-preformation-objective-necessity-and-epigenesis.md)
+- [R32-01–R32-12 可否证反模型和证据账本](01-sources/d32-preformation-objective-necessity-ledger.csv)
+- [KCPR-063：Ferrini 2023 正式开放全文](01-sources/source-register.csv)
+- 核心结论：§27 反驳任意预植心理习惯不足以说明对象必要性，但不是 §26 的替代正面证明；区分 S-psych / S-trans / O-causal。K42 IN_PROGRESS，K43 OPEN。
