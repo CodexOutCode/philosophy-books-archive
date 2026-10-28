@@ -244,6 +244,15 @@
 - **证据等级：学院版在线数字转录，未目视核验1788年初版实物图像**。这是跨著作旁证，不计入《奠基》第一批次完成页数；也不等于解除了康德关于理性导致感受的机制难题。
 - G-B2第三轮专项：[G-B2-SECOND-CRITIQUE-AND-NOLLER-EXCERPT.md](../05-audit/G-B2-SECOND-CRITIQUE-AND-NOLLER-EXCERPT.md)。
 
+### K-SEC-15｜Zachary Biondi 2024：道德法则的形式与质料（跨范围竞争解释）
+
+- Zachary Biondi, “The Matter and Form of Kant’s Moral Law,” *Kantian Review* 29(4) (2024):527–549, DOI 10.1017/S1369415424000414，2024-11-18在线发表。[Cambridge官方开放HTML全文](https://www.cambridge.org/core/journals/kantian-review/article/matter-and-form-of-kants-moral-law/63C2D0844178F5B089FA531D1FC6B4DD)。
+- **实际阅读等级**：出版社页面摘要、问题/方法、§3.1–3.4重要正文与后续结论。没有下载、截图/逐页审计论文PDF；其所引Watkins2019及Collins课程讲义原始文本**未独立核读**，后者主张只是从Biondi文章转述获得。
+- **论证内容**：道德法则具有普遍形式并不意味着普遍形式单独识别该法则；形式/目的与理性主体两方面在第二部分公式关系中需共同考虑。此论证形成对Schönecker2012之O1强识别前提的独立**竞争性压力**，但Biondi不是专文反驳Schönecker，亦未因此证明另一种唯一正确重构。
+- **版本预警V-008**：[Groundlaying初版/二版对照第114项](https://groundlaying.appspot.com/html/diffNotes.html)显示1785、1786原印页80.7转录为“eine Maxime”，1786v及1903学院版改为“eine Materie”；Biondi英译采用“a matter”。**这只是两个原版的数字转录D1与编辑文本对照**，本轮未见初、二版原印第80页图像。Biondi形质论还有AA4:436后文直接出现Materie的支持，不能仅凭一处编校词不同断定其全部论证错误。
+- 专项审计：[O1形式原则→客观法则与V-008](../05-audit/O1-FORMAL-PRINCIPLE-TO-OBJECTIVE-LAW-2024-BIONDI-V008.md)；可核模型：[O1-FORM-OBJECTIVITY-EDITION-PRESSURE.json](../03-comparisons/O1-FORM-OBJECTIVITY-EDITION-PRESSURE.json)。
+- **证据限制**：AA4:419–421、429/431/436/440均为跨范围邻证，不计入KG-P001/P002首轮完成量；R-B2仍OPEN，独立审查未通过。
+
 ## 来源登记规则
 
 每条来源必须登记作者/题名/年份、版本、合法访问方式、实际阅读层级、实际页码或段落、支持/反对的具体命题、引用链、外推限制和未核实字段。原典证明“康德在此处写了什么”，不自动证明该论证有效；摘要与书目元数据不等于全文阅读。
