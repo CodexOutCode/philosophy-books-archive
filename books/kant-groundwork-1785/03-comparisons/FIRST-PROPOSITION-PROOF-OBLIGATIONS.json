@@ -171,7 +171,43 @@
             "no_pilot_scope_expansion": true,
             "no_new_main_graph_entails_arrow": true,
             "original_1785_page80_image_checked": false,
-            "original_1786_page80_image_checked": false
+            "original_1786_page80_image_checked": false,
+            "giii_supplement": {
+              "status": "open",
+              "scope": "cross_scope_context_only",
+              "report_ref": "../05-audit/O1-GIII-FREEDOM-AUTONOMY-RECIPROCITY-CIRCLE-AUDIT.md",
+              "model_ref": "O1-GIII-FREEDOM-AUTONOMY-RECIPROCITY.json",
+              "script_ref": "../05-audit/validate_o1_giii_freedom.py",
+              "aa_anchors": [
+                "4:446-447",
+                "4:448",
+                "4:449-450",
+                "4:451-453",
+                "4:454-455",
+                "4:461"
+              ],
+              "semantics": [
+                "reciprocity_not_existence",
+                "practical_freedom_not_theoretical_demonstration",
+                "two_standpoints_not_automatic_normative_authority",
+                "normative_validity_distinct_from_motive_causality"
+              ],
+              "objections": [
+                "Kant स्वयं admits circularity risk at 4:450",
+                "Kant claims answer at 4:453 and deduction at 4:454",
+                "Allison2011 chapter abstracts argue for conditional practical deduction",
+                "Ameriks2003 abstract notes ambiguities and missteps",
+                "AA4:461 practical justification differs from inability to explain incentive mechanism"
+              ],
+              "independent_authority_G": "not_established",
+              "publisher_abstract_only": [
+                "Allison2011 chapters 9-12",
+                "Ameriks2003 ch9"
+              ],
+              "image_limits": "1785 primary and page80 images not checked; 1786 page80 confirmed Canvas 8079002 only, no image",
+              "no_pilot_scope_expansion": true,
+              "independent_review": "not_passed"
+            }
           }
         },
         {
@@ -262,7 +298,9 @@
             "source_limit": "Schönecker 2001 and Allison 2011 still not directly read; their claims mediated through 2012 paper",
             "result": "three syllogistic/combinatorial stages conditionally valid; bridge premises not independently established",
             "no_pilot_scope_expansion": true
-          }
+          },
+          "contextual_giii_new_ref": "../05-audit/O1-GIII-FREEDOM-AUTONOMY-RECIPROCITY-CIRCLE-AUDIT.md",
+          "contextual_giii_scope": "context_only_n1_ought_vs_n2_psychological_necessity_not_independent_proof"
         }
       ]
     },
