@@ -203,6 +203,28 @@
               "The representation of an objectively valid law and its affective impact are not an explained psycho-physical causal mechanism"
             ],
             "source_edition_caution": "Akademie AA5 is a digital transcription, not 1788 original facsimile; 1785 Groundwork original images remain unverified."
+          },
+          "fourth_pass": {
+            "status": "open",
+            "philosophy_acceptance": "not_passed",
+            "audit_ref": "../05-audit/G-B2-AA5-075-080-FINITE-AGENT-RESPECT.md",
+            "six_primary_locations": [
+              "AA 5:075.01–19",
+              "AA 5:075.20–37",
+              "AA 5:076.04–19",
+              "AA 5:076.09–15 & 079.27–35",
+              "AA 5:078.20–37 & 079.01–18",
+              "AA 5:079.19–35 & 080.03–33"
+            ],
+            "finite_agent_limitation": true,
+            "double_role": "Law objectively/directly determines will in reason's judgement; respect subjectively/indirectly assists finite will by weakening resistance and adopting law as maxim.",
+            "unproved": [
+              "complete psychological causal mechanism",
+              "free choice and moral imputability",
+              "necessity/sufficiency of felt respect for each moral act"
+            ],
+            "evidence_level": "AA5_online_Akademie_text_only_not_1788_facsimile",
+            "no_pilot_scope_expansion": true
           }
         },
         {

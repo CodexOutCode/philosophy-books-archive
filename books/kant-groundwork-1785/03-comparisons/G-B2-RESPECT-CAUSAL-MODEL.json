@@ -179,6 +179,77 @@
   "open_causal_questions": [
     "Distinguish respect facilitating adoption of maxim (AA5:76) from being a proximate psychological cause of a particular action",
     "The inference from rationally produced feeling to free choice and moral imputability",
-    "How objective validity is represented to a subject before feelings arise"
-  ]
+    "How objective validity is represented to a subject before feelings arise",
+    "What makes negative humiliation and positive indirect respect coexist without respect becoming a norm-creating external feeling?"
+  ],
+  "fourth_pass_evidence": {
+    "status": "open",
+    "independent_review": false,
+    "audit_ref": "../05-audit/G-B2-AA5-075-080-FINITE-AGENT-RESPECT.md",
+    "level": "cross_work_1788_AA5_digital_transcription_not_original_facsimile",
+    "locations": [
+      {
+        "id": "AA5-75NEG",
+        "anchor": "AA 5:075.01-19",
+        "role": "negative_resistance_reduction",
+        "url": "https://korpora.org/kant/aa05/075.html"
+      },
+      {
+        "id": "AA5-75SUBJ",
+        "anchor": "AA 5:075.20-37",
+        "role": "law_subjective_incentive_not_preexisting_feeling",
+        "url": "https://korpora.org/kant/aa05/075.html"
+      },
+      {
+        "id": "AA5-76MAX",
+        "anchor": "AA 5:076.04-19",
+        "role": "respect_morality_as_subjective_incentive_and_maxim_adoption",
+        "url": "https://korpora.org/kant/aa05/076.html"
+      },
+      {
+        "id": "AA5-76FIN",
+        "anchor": "AA 5:076.09-15; AA 5:079.27-35",
+        "role": "finite_sensibly_affected_agent_only",
+        "url": "https://korpora.org/kant/aa05/076.html"
+      },
+      {
+        "id": "AA5-78IND",
+        "anchor": "AA 5:078.20-37; AA 5:079.01-18",
+        "role": "objective_direct_and_subjective_indirect_positive_effect",
+        "url": "https://korpora.org/kant/aa05/079.html"
+      },
+      {
+        "id": "AA5-80INT",
+        "anchor": "AA 5:079.19-35; AA 5:080.03-33",
+        "role": "interest_maxim_and_explanatory_boundary",
+        "url": "https://korpora.org/kant/aa05/080.html"
+      }
+    ],
+    "guardrails": [
+      {
+        "id": "E1",
+        "forbid": "feelings_prior_to_moral_law_found_its_objective_validity"
+      },
+      {
+        "id": "E2",
+        "forbid": "respect_as_effect_never_has_any_subjective_motivating_role"
+      },
+      {
+        "id": "E3",
+        "forbid": "felt_respect_alone_proves_all_act_moral_worth"
+      },
+      {
+        "id": "E4",
+        "forbid": "holy_will_requires_respect_to_overcome_inclinations"
+      }
+    ],
+    "verified_textual_distinctions": [
+      "negative_effect_self_conceit_humiliation",
+      "positive_indirect_effect_weakens_resistance",
+      "respect_subjective_incentive_maxim_adoption",
+      "finite_sensible_beings_not_holy_will"
+    ],
+    "open_problem": "Whether subjectively adopting the law as a maxim entails a particular act, free choice or moral imputability remains unproved.",
+    "no_first_edition_upgrade": true
+  }
 }
