@@ -109,6 +109,19 @@
 - 实际点击第14页配图可看到现代字体/现代70页重排版面，并非1785原印Fraktur书页。故**不能作初版影像D3，也不能作独立1785D1见证**。不能据此指控平台蓄意误标或断言整书来自1786版。
 - 原因、精确指纹及来源准入政策：[EDITION-MISLABEL-AUDIT.md](EDITION-MISLABEL-AUDIT.md)。
 
+### K-PRI-13｜AA4:400–401：法则、主观敬重与“法则的效果”注脚
+
+- 原文学院版转录：[AA4:400.17–33](https://korpora.org/kant/aa04/400.html)、[AA4:401注脚](https://korpora.org/kant/aa04/401.html)；本轮实际逐行读，含第三命题、客观法则／主观纯粹敬重、敬重是由理性概念自产生的感受且为法则在主体上的效果。
+- 原文中“敬重**不是法则的原因**”不能直接解释成“敬重**绝不是行动动机**”；后者属于学术争论。
+- 1786版原印页15–16相关段落已经在前轮单侧D3视觉核过，本轮**未增加1785版原版影像审查**；见 `FACSIMILE-1786-VERIFIED-13-17.md`。
+- 精确语义检查与G-B2桥梁详见[专门审计](../05-audit/G-B2-RESPECT-CAUSALITY-AND-MOTIVATION.md)。
+
+### K-PRI-14｜AA4:403与460：敬重根据和理性致感觉的解释界限
+
+- [AA4:403.25–29](https://korpora.org/kant/aa04/403.html)：康德称理性迫使自己立即敬重普遍立法，但自己尚未洞悉敬重的根据；这不是否定敬重的规范性地位。
+- [AA4:460.5–17](https://korpora.org/kant/aa04/460.html)：在第三部分明确区分理性提供客观根据与感受作为法则对意志的主观作用；承认无法先天地说明纯思想如何产生乐苦感觉。
+- **这两处均超出AA4:393–400首轮翻译分母**。材料为学院版在线文本的逐句核读，不是原版印本双侧图片验收。
+
 ## 二手研究与解释史
 
 ### K-SEC-01｜Stanford Encyclopedia of Philosophy：Kant’s Moral Philosophy
@@ -200,6 +213,19 @@
 - 当前只见**出版/摘要搜索结果**；作为“第一命题”其他选项的后续候选，不能凭摘要推出其全部论证细节。
 
 - 对照研究产物：[FIRST-PROPOSITION-AND-MORAL-WORTH-SCHOLARSHIP.md](../03-comparisons/FIRST-PROPOSITION-AND-MORAL-WORTH-SCHOLARSHIP.md)。
+
+### K-SEC-13｜Stanford Encyclopedia of Philosophy：Kant and Hume on Morality（敬重动机争论）
+
+- https://seop.illc.uva.nl/entries/kant-hume-morality/ ；文章初刊2008，**实质修订2022-08-19**。
+- 本轮**实际读在线全文相应第3节**，SEP整理两个对立方向：`intellectualist`（敬重主要是理性决定意志后的意识/效果）与`affectivist`（理性引发敬重，敬重再成为有限理性者行动近因）。
+- 阅读级别：**同行编辑的二手综述段落已读**；未因此自动获得Frierson2014、Sensen2017或所有争论文章的独立正文。
+
+### K-SEC-14｜Jörg Noller：Kant on Respect (Achtung)
+
+- Jörg Noller, *Kant on Respect (Achtung)*, Cambridge Elements in the Philosophy of Immanuel Kant, DOI 10.1017/9781009511049；Cambridge University Press **2025-12-15在线出版**，2026-01-22纸本。
+- [出版社正式摘要/书目](https://www.cambridge.org/core/elements/abs/kant-on-respect-achtung/C30AC06CE2482E9E99609E150951A5EF)：作者提出使理智主义与情感主义都能成立的兼容性解释。
+- 本轮**实际只读出版社摘要与出版元数据，未读正式专著正文PDF**；仅登记为第三种竞争解释的来源，不将摘要冒充完整证明。
+- G-B2文本／解释分层详见[专项审计](../05-audit/G-B2-RESPECT-CAUSALITY-AND-MOTIVATION.md)。
 
 ## 来源登记规则
 

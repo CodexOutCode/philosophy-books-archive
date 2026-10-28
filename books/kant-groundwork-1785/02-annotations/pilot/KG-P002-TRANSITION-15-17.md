@@ -6,7 +6,7 @@
 
 - [1786第二版Erster Abschnitt扫描PDF](https://digital.ub.uni-paderborn.de/download/pdf/8078921.pdf)，本轮实际查看PDF零起索引15、16、17，对应原版印页15、16、17。
 - [Stephen Orr第一/二版差异](https://groundlaying.appspot.com/html/diff8586.html)：1785印页15.21 `Es kann also nichts anders`；1786印页15.21 `Es kann daher nichts anders`。**1786一侧原版照片上已直接核得“daher”；1785一侧尚未看见扫描。**
-- [学院版AA4:400–402](https://korpora.org/Kant/aa04/401.html)是统一定位坐标；不要把1786印页15直接写成AA 4:415。
+- [学院版AA4:400–402](https://korpora.org/kant/aa04/401.html)是统一定位坐标；不要把1786印页15直接写成AA 4:415。
 
 ## 逻辑结构（只在对应处标原文）
 
@@ -35,3 +35,7 @@
 ## 验收结论
 
 本卡的**原文位置与1786扫描证据已核**；1785图像、V-009双侧校勘、I1–I3的哲学充分性、学术专题全文审查与独立研究审查仍未完成。不得仅因增加本卡便增加试验批次完成率。
+
+## 2026-10-28：G-B2敬重动机与“效果/原因”辨别
+
+本轮补读[AA4:400.17–33](https://korpora.org/kant/aa04/400.html)与[401注脚](https://korpora.org/kant/aa04/401.html)，以及本部分之外的[AA4:403](https://korpora.org/kant/aa04/403.html)和[AA4:460](https://korpora.org/kant/aa04/460.html)。原文“敬重是法则对主体的效果，不是法则的原因”**不能被误译成“敬重因此绝不会成为行动动机”**。我们必须分别讨论规范根据、主体认识、动机近因和行动的实际发生。理智主义、情感主义以及Noller2025的兼容式解释均暂存为未决学者方案，**Noller仅核出版社摘要**；详见[专项审计](../../05-audit/G-B2-RESPECT-CAUSALITY-AND-MOTIVATION.md)。AA4:403/460不是扩大本卡的完成页数；1785原始影像仍未读到。

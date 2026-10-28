@@ -1,0 +1,141 @@
+{
+  "schema_version": "0.1",
+  "unit_id": "KG-P002-G-B2",
+  "status": "author_hypothesis_map_not_independently_accepted",
+  "pilot_primary_scope": "AA 4:400",
+  "neighbor_only": [
+    "AA 4:401",
+    "AA 4:403",
+    "AA 4:460"
+  ],
+  "editions": {
+    "first_edition_text": "1785 Stephen Orr transcription checked",
+    "first_edition_original_image": "not_checked",
+    "second_edition_critical_images": "selective_D3_1786"
+  },
+  "nodes": [
+    {
+      "id": "J",
+      "meaning": "道德法则的规范效力／客观正当性",
+      "kind": "normative"
+    },
+    {
+      "id": "N",
+      "meaning": "主体认识／表象道德法则",
+      "kind": "cognitive"
+    },
+    {
+      "id": "R",
+      "meaning": "敬重的感觉及对从属关系的意识",
+      "kind": "affective_reflective"
+    },
+    {
+      "id": "D",
+      "meaning": "意志对行动的实际决定",
+      "kind": "motivational"
+    },
+    {
+      "id": "A",
+      "meaning": "依决定而出现的实际行动",
+      "kind": "action"
+    }
+  ],
+  "edges": [
+    {
+      "id": "T1",
+      "from": "J",
+      "to": "D",
+      "relation": "objective_determining_ground",
+      "kind": "textual_claim",
+      "anchor": "AA 4:400.29–33",
+      "scope": "idealized_objective_aspect_not_psychological_mechanism"
+    },
+    {
+      "id": "T2",
+      "from": "N",
+      "to": "R",
+      "relation": "reason_concept_self_wrought_respect",
+      "kind": "textual_claim",
+      "anchor": "AA 4:401 note",
+      "scope": "rational_cognition_gives_rise_to_feeling"
+    },
+    {
+      "id": "T3",
+      "from": "J",
+      "to": "R",
+      "relation": "respect_effect_of_law_on_subject",
+      "kind": "textual_claim",
+      "anchor": "AA 4:401 note",
+      "scope": "normative_law_influence_on_subject"
+    },
+    {
+      "id": "H1",
+      "from": "D",
+      "to": "R",
+      "relation": "awareness_after_rational_determination",
+      "kind": "interpretive_hypothesis",
+      "advocate": "intellectualist as classified by SEP",
+      "status": "disputed"
+    },
+    {
+      "id": "H2",
+      "from": "R",
+      "to": "D",
+      "relation": "respect_as_proximate_motivating_cause",
+      "kind": "interpretive_hypothesis",
+      "advocate": "affectivist as classified by SEP",
+      "status": "disputed"
+    }
+  ],
+  "forbidden_inferences": [
+    {
+      "id": "F1",
+      "from": "R",
+      "to": "J",
+      "relation": "respect_creates_normative_validity_of_law",
+      "reason": "AA4:401 note: respect is effect of law on subject, not cause of the law"
+    },
+    {
+      "id": "F2",
+      "from": "J",
+      "to": "A",
+      "relation": "normative_validity_alone_proves_all_agents_act",
+      "reason": "normative obligation does not imply actual universal compliance"
+    },
+    {
+      "id": "F3",
+      "from": "R",
+      "to": "A",
+      "relation": "felt_respect_guarantees_moral_worth_and_correctness",
+      "reason": "subjective feeling cannot certify rightness or motive transparency"
+    }
+  ],
+  "alternative_readings": [
+    {
+      "id": "intellectualist",
+      "claim": "Respect primarily follows rational determination as awareness or effect.",
+      "evidence_level": "SEP_2022_synthesis_full_section_read",
+      "validated": false
+    },
+    {
+      "id": "affectivist",
+      "claim": "Rationally induced respect contributes proximally to finite human motivation.",
+      "evidence_level": "SEP_2022_synthesis_full_section_read",
+      "validated": false
+    },
+    {
+      "id": "compatibilist_Noller",
+      "claim": "Normative reason and subjective affection may each have a distinct causal role.",
+      "evidence_level": "Noller_2025_Cambridge_publisher_abstract_only",
+      "validated": false
+    }
+  ],
+  "independent_review": false,
+  "external_source_ids": [
+    "K-PRI-13",
+    "K-PRI-14",
+    "K-SEC-13",
+    "K-SEC-14"
+  ],
+  "policy": "An edge tagged interpretive_hypothesis is not a quotation and never automatically becomes an accepted implication."
+}

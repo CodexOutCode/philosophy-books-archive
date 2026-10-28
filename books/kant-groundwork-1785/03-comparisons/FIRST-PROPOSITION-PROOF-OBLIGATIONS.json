@@ -159,6 +159,32 @@
             "unresolved_bridge": "Value grounding does not by itself explain why objective law causes subjective respect.",
             "finding": "textual_anchor_located_not_proof",
             "status": "open"
+          },
+          "second_pass": {
+            "status": "open",
+            "philosophy_acceptance": "not_passed",
+            "audit_ref": "../05-audit/G-B2-RESPECT-CAUSALITY-AND-MOTIVATION.md",
+            "causal_model_ref": "G-B2-RESPECT-CAUSAL-MODEL.json",
+            "textual_anchors": [
+              "AA 4:400.17-19 third proposition",
+              "AA 4:400.29-33 objective law / subjective pure respect",
+              "AA 4:401 note self-wrought feeling and effect not cause of law",
+              "AA 4:403.25-29 incomprehension of respect ground",
+              "AA 4:460.8-17 mechanism cannot be made intelligible a priori"
+            ],
+            "evidence_1785": "Original-edition digital transcription D1 at first-edition printed pages 14–16, not D3 scan",
+            "scholarly_alternatives": [
+              "intellectualist: respect as consciousness/effect of rational determination",
+              "affectivist: rationally produced respect as proximate motive",
+              "Noller 2025 compatibilist thesis from publisher abstract only"
+            ],
+            "missing_bridges": [
+              "Distinguish normative validity from subjective causality without circularly grounding the law in feeling",
+              "Determine whether respect is only a consciousness-effect or a proximate motivational cause; both are philosophically disputed",
+              "Show how pure reason relates to sensibility without claiming AA4:460 has already explained the mechanism",
+              "Separate reported feelings from actual duty motives and moral-worth attribution"
+            ],
+            "result": "textual_direction_verified_mental_causal_structure_not_decided"
           }
         },
         {
@@ -318,5 +344,6 @@
     "claim_status": "explicit_scholar_position_not_independent_kant_proof",
     "assessment": "Kahn explicitly says moral worth iff actual conformity to duty and acting from duty. This is not a theorem independently established by this project.",
     "reading_level": "full_text_and_endnote_directly_rechecked"
-  }
+  },
+  "respect_causality_ref": "G-B2-RESPECT-CAUSAL-MODEL.json"
 }
