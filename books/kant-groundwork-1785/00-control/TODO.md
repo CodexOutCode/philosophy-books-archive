@@ -31,6 +31,10 @@
 
 直接核读[Cambridge官方《Constructing Authorities》导言10页节选](https://assets.cambridge.org/97811071/16313/excerpt/9781107116313_excerpt.pdf)，实见印2/4/5页页图。相对于上轮的O’Neill2004 **仅Oxford摘要**，本批获得**另一出版物2015导言的原作者正文**：理性论证必须可由多个主体原则上遵循；规则形式`lawlike`不保证公共证成`fully public`；可遵循不等于受众实际采纳。将`L/P/A/O/G`类型分离，加入[第一手节选研究审计](../05-audit/G2-ONEILL-PUBLIC-REASON-FIRSTHAND-EXCERPT-AND-EDITION-GATES.md)、[7夹具/4未决桥模型](../03-comparisons/G2-ONEILL-FOLLOWABILITY-REASON-AUTHORITY.json)、[14预设错误负例校验器](../05-audit/validate_g2_oneill_public_reason.py)，写入R-B2四轮`scoundrel_review.g2_public_reason`和父校验器，**保持全部7项证明义务OPEN、0哲学独验，未产生新轮次**。另外发现Wood2013/2014同题名两本书摘要高度相近：只视作**存在重复书目疑虑**，非两份独立已读原论文，不能断定同文重印。V-008初/二版印80图像仍不可得，D1不提升。没有Actions/CI。
 
+### 2026-10-29 连续新增｜FUL `zugleich`、Kleingeld/Walschots2023实际正反全文
+
+重新直查[AA4:421–424](https://korpora.org/kant/aa04/421.html)与[437](https://korpora.org/kant/aa04/437.html)，并审Kleingeld2017索引长段（站点全文打开405）、Walschots2023和Kleingeld2023**出版社公开HTML正文**：道德检验不是抽象`∀`量词，而是**同时意愿某准则为自己行动原则与普遍法则**；Kleingeld2023在回应中增加有限理性者为现实和可能未来目的必然意愿手段的前提，Walschots对两种矛盾及必要目的持续施压。新增[全文层次审计](../05-audit/FUL-SIMULTANEITY-KLEINGELD-WALSCHOTS-ONEILL-2023.md)、[12逻辑夹具及6开放桥](../03-comparisons/FUL-ZUGLEICH-PUBLIC-REASON-PREMISE-GATES.json)、[可解析命题公式的离线程序](../05-audit/validate_ful_joint_willing.py)，同步R-B2四轮附录、R-B3邻证及来源登记。**本地Python已实际运行解析器9测试，并以等价重建的12夹具/12故意错误赋值完成试跑；并非完整checkout中直接读GitHub原JSON的全仓库执行证据**。双版印80原图未取得：Paderborn PDF19MB超过访问阈值、Canvas端点不可读、BSB1785 manifest仍无法取得；V-008继续D1。**不新建人为“第五轮”、不触发CI/Actions、独立哲学验收依旧0/7**。下一连续议题为：检验借款/帮助/才能例子的有限理性必要目的是否独立于G₂规范效力，不把实验样例当成演绎证明。
+
 ## 固定首轮终点
 
 首轮终点是 KG-01 至 KG-04 中的“底本方案可复核 + AA 4:393–400 有界微试验 + 最小可用图谱规范 + 独立审查”。随后以第二部分公式关系做一次方法压力测试，再决定是否扩展全书。
