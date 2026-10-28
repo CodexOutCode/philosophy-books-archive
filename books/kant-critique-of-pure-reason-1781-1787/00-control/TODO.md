@@ -57,6 +57,8 @@
 
 | K36 | P1 | D26 Rosefeldt 双综合与 world-unity：分解、局部构成、整体构成及范畴普遍性的四桥审计 | K29,K32,K34,K35 | d26-rosefeldt-world-unity-two-syntheses.md、d26-world-unity-and-composing-synthesis-ledger.csv、KCPR-057、图谱 D26 节点 | 分别检验 D→H、U-local→U-world、S-world→范畴、范畴→B164 知觉连接全称；保持 Rosefeldt 未直读原论文的证据边界和可否证反模型 | IN_PROGRESS | SEP 2026-10-24 §1.5 正式 HTML 已核读：Rosefeldt 二手重构同时涉及有限区域及 world-unity 的构成综合。R26-01–07 入账，图谱增加 4 节点/6 边，尚无内容独立验收 | 合法取得 Rosefeldt 原论文并比对；核 Sutherland 2021 ch.5 未定对象问题；逐项从 B §§17–20、§24、§26 非循环论证范畴必要性并测试 B164 全称域 |
 
+| K37 | P1 | D27 world-unity 不确定表象、局部到整体量词与范畴桥梁的压力测试 | K32,K34,K35,K36 | d27-world-unity-indeterminate-representation-quantifier-test.md、d27-world-unity-quantifier-countermodels.csv、KCPR-058、图谱 D27 节点 | 区分有限局部可构成 F、开放视域 H、不确定整体的单一表象 W、全局完成合成 S-world；为每个跨越设置反模型与可否证条件；区分章节摘要和全文证据 | IN_PROGRESS | 已核 Cambridge Sutherland 2021 ch.5 官方摘要，涉及 representing singularly 与不确定连续杂多；未读章节正文。R27-01–08 已建立；Rosefeldt 正式全文和 B 原版影像仍未核读 | 优先合法取得 Sutherland ch.5 / Rosefeldt 正式全文，测试 Q1–Q4 及 CM27-A–D；即使 W 成立也单独证明 S-world→范畴 K→B164 C |
+
 ## 固定阶段终点
 
 本阶段目标是建立研究工作台和明确下一项原典核验任务；不宣称完成全书校勘、全书翻译或现代研究系统综述。遇到新问题时新增 TODO，不扩大已冻结批次。
