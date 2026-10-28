@@ -98,6 +98,30 @@ def inspect(data):
                 third.get("conditions_only", {}).get("not_established") != "U implies O" or
                 "only D1" not in third.get("key_version_variant", "")):
             errors.append("R-B2 third pass illegitimately elevates O1 normativity or V-008 evidence")
+    # R-B2 fourth-pass original-edition Maxime steelman. Do not infer moral law
+    # merely from prior selection of moral maxims or from a conjectural emendation.
+    r_b2 = next((p for h in hypotheses for p in h.get("proof_obligations", [])
+                 if p.get("id") == "R-B2"), {})
+    if r_b2.get("fourth_pass"):
+        fourth = r_b2["fourth_pass"]
+        if (fourth.get("status") != "open"
+                or fourth.get("philosophy_acceptance") != "not_passed"
+                or fourth.get("model_ref") != "O1-MAXIME-V008-BIONDI-STEELMAN.json"
+                or fourth.get("checker_ref") != "../05-audit/validate_o1_original_steelman.py"
+                or fourth.get("version_reading_policies") != ["E0", "E1", "E2"]
+                or fourth.get("witness_independent_strokes") != ["T1", "T2", "T3", "T4", "T5"]
+                or len(fourth.get("new_Kant_boundaries", [])) != 6
+                or fourth.get("logical_fixtures") != 5
+                or len(fourth.get("unresolved_bridges", [])) != 5
+                or fourth.get("G_independently_grounded") is not False
+                or fourth.get("independent_review") != "not_checked"
+                or fourth.get("no_pilot_scope_expansion") is not True
+                or fourth.get("no_new_main_graph_entails_arrow") is not True
+                or fourth.get("original_1785_page80_image_checked") is not False
+                or fourth.get("original_1786_page80_image_checked") is not False
+                or "D1 only" not in fourth.get("original_variant", "")
+                or "already objective" not in fourth.get("corrected_fairness", "")):
+            errors.append("R-B2 fourth pass confuses Hylomorphic interpretation and original-text evidence with objective-law proof")
     # R-B3: a truth-value counterexample only establishes non-entailment absent a bridge.
     r_b3 = next((p for h in hypotheses for p in h.get("proof_obligations", [])
                  if p.get("id") == "R-B3"), {})
