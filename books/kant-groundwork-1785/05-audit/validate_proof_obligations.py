@@ -139,6 +139,25 @@ def inspect(data):
                 or len(giii.get("publisher_abstract_only", [])) != 2
                 or "Canvas 8079002 only" not in giii.get("image_limits", "")):
             errors.append("GIII evidence incorrectly promoted to R-B2 proof or original-image attestation")
+    # Full-HTML Sticker 2014 scoundrel challenge: higher relative rational
+    # worth does not itself certify unconditional categorical authority.
+    scoundrel = giii.get("scoundrel_review") if giii else None
+    if scoundrel:
+        if (scoundrel.get("status") != "open"
+                or scoundrel.get("scope") != "AA4:454-455 context_only"
+                or scoundrel.get("data_ref") != "GIII-SCOUNDREL-RECOGNITION-AUTHORITY.json"
+                or scoundrel.get("validator_ref") != "../05-audit/validate_giii_scoundrel.py"
+                or scoundrel.get("g1") != "rational self-legislative normative identity still open"
+                or scoundrel.get("g2") != "unconditional normative priority over all contingent ends still open"
+                or scoundrel.get("open_bridges") != 5
+                or scoundrel.get("logical_fixtures") != 7
+                or "not PDF" not in scoundrel.get("newly_read_scholar", "")
+                or "Allison1990" not in scoundrel.get("chronology", "")
+                or scoundrel.get("no_edition_upgrade") is not True
+                or scoundrel.get("no_pilot_scope_expansion") is not True
+                or scoundrel.get("no_ci_triggered") is not True
+                or scoundrel.get("independent_philosophy_review") != "not_passed"):
+            errors.append("Sticker scoundrel study falsely upgrades unconditional authority or source tier")
     # R-B3: a truth-value counterexample only establishes non-entailment absent a bridge.
     r_b3 = next((p for h in hypotheses for p in h.get("proof_obligations", [])
                  if p.get("id") == "R-B3"), {})
