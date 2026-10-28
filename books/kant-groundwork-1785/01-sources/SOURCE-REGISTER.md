@@ -85,6 +85,15 @@
 - 当前阻碍：BSB manifest直连不可访问；Paderborn单Canvas仍打不开且整本约40MB PDF过大（但25页第一部分的分章PDF已经成功查看）；容器网络DNS受限。
 - 操作说明：见 [FACSIMILE-ACCESS-PLAN.md](FACSIMILE-ACCESS-PLAN.md)，它有版本与印页/Canvas双坐标、访问失败记录和人工验收优先级。
 
+### K-PRI-11｜1785年第一版：NYPL 原书扫描 / Internet Archive
+
+- 档案：https://archive.org/details/grundlegungzurm00vorlgoog ；整册扫描：https://archive.org/download/grundlegungzurm00vorlgoog/grundlegungzurm00vorlgoog.pdf
+- 记录：1785年Riga Hartknoch原版，原件来自NYPL，2007年由Google扫描，IA保存，整册PDF共156个页面（含封面/前置），印刷正文128页。
+- 本轮已直接检查：IA书目、PDF可打开且156页、OCR文本资源的可用性；PDF页面截图因实际文件重定向到无法访问的IA子域名而失败，**没有检查印页13/14/17图像**。
+- OCR在Fraktur文字上严重失真，不可代替影像校勘。IA与NYPL Google Books链接为同一来源链，不算双独立版本见证。
+- 当前证据：第一版真实扫描**已定位/可打开文件**，但有关V-003/004/005的影像级D3-1785依然NOT CHECKED。
+- 精确访问失败、版本鉴别、下一步图像验收：见 [FACSIMILE-1785-NYPL-IA-RECORD.md](FACSIMILE-1785-NYPL-IA-RECORD.md)。
+
 ## 二手研究与解释史
 
 ### K-SEC-01｜Stanford Encyclopedia of Philosophy：Kant’s Moral Philosophy

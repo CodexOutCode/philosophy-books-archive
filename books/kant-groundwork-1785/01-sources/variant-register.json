@@ -11,7 +11,10 @@
     "ORR_NOTES": "https://groundlaying.appspot.com/html/diffNotes.html",
     "BSB_1785": "https://www.digitale-sammlungen.de/en/details/bsb10926990",
     "PADERBORN_1786": "https://digital.ub.uni-paderborn.de/eab/content/titleinfo/8074371",
-    "PADERBORN_1786_SECTION1_PDF": "https://digital.ub.uni-paderborn.de/download/pdf/8078921.pdf"
+    "PADERBORN_1786_SECTION1_PDF": "https://digital.ub.uni-paderborn.de/download/pdf/8078921.pdf",
+    "NYPL_1785_IA": "https://archive.org/details/grundlegungzurm00vorlgoog",
+    "NYPL_1785_IA_PDF": "https://archive.org/download/grundlegungzurm00vorlgoog/grundlegungzurm00vorlgoog.pdf",
+    "NYPL_1785_IA_OCR": "https://archive.org/stream/grundlegungzurm00vorlgoog/grundlegungzurm00vorlgoog_djvu.txt"
   },
   "records": [
     {
@@ -209,5 +212,6 @@
   "two_edition_facsimile_collation_completed": false,
   "facsimile_1785_inspected": false,
   "facsimile_1786_key_pages_inspected": true,
-  "facsimile_status_note": "Actual original printed 1786 pages 12–17 inspected visually in Paderborn first-section PDF; 1785 counterpart images not inspected. Three variant records verified on 1786 image only."
+  "facsimile_status_note": "Paderborn 1786 pp.13/14/17 images visually verified. NYPL 1785 full original scan PDF now located and opened, but printed pp.13/14/17 not visually inspected because per-page screenshot redirects fail. No bilateral image collation.",
+  "facsimile_1785_access": "physical-original-PDF-located; page images not visually verified; screenshot redirect blocked"
 }

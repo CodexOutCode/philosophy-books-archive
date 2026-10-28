@@ -16,6 +16,7 @@
 - [机器可读异文登记](01-sources/variant-register.json)
 - [1785/1786原版影像精确定位及访问阻碍](01-sources/FACSIMILE-ACCESS-PLAN.md)
 - [1786第二版印页12–17原始图像实际核验记录](01-sources/FACSIMILE-1786-VERIFIED-13-17.md)
+- [1785初版NYPL原书扫描文件与待核页面](01-sources/FACSIMILE-1785-NYPL-IA-RECORD.md)
 - [异文登记离线结构校验器](05-audit/validate_variant_register.py)
 - [校验使用说明及测试范围](05-audit/VARIANT-CHECK.md)
 - [初始术语表](02-annotations/TERMS.md)

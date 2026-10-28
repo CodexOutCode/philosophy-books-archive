@@ -1,5 +1,15 @@
 # 接手说明｜当前阶段
 
+## 2026-10-28 本轮最新断点：NYPL 1785整册初版扫描文件已找到
+
+- 已经追到纽约公共图书馆藏1785原版的Internet Archive实体：`https://archive.org/details/grundlegungzurm00vorlgoog`，实物扫描PDF `https://archive.org/download/grundlegungzurm00vorlgoog/grundlegungzurm00vorlgoog.pdf`（156扫描页，正文印页128）。这是比只有Google Books目录更进一步的文件级定位。
+- 已成功打开PDF入口、IA书目和既有OCR文本；**但PDF实际页图截图请求被IA文件服务器重定向阻挡，不能看到1785印页13/14/17**。现成OCR错误严重，不拿来证明具体读法。
+- 记录详见 `01-sources/FACSIMILE-1785-NYPL-IA-RECORD.md`；第一版 `facsimile_1785_inspected=false`、V-003/004/005 `facsimile_1785=not_checked`、`two_edition_facsimile_collation_completed=false` 均保持。
+- 下一步优先通过可访问常规浏览器取得该PDF的真实页面并核对题名页，然后并列验证1785的13/14/17印页和已核1786图像；仍需独立审读与图谱/哲学验收。
+- 原PR #38保持Draft，不更改main和其他项目。
+
+
+
 ## 2026-10-28 最新必读断点（覆盖早先“1786图像不可看”的历史描述）
 
 - **重大突破**：通过帕德博恩馆藏“Erster Abschnitt”分章PDF https://digital.ub.uni-paderborn.de/download/pdf/8078921.pdf ，**实际查看原始印页12、13、14、15、16、17的扫描图像**。不是只看IIIF元数据。
