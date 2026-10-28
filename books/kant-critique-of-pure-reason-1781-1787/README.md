@@ -280,3 +280,8 @@ D33｜客观必然性许可证 N（K43）：
 - [D33：§§17–20/24/26–27 的最强条件性推导](02-research/d33-objective-necessity-conditional-license.md)
 - [R33-01–R33-12 反证和证据账本](01-sources/d33-objective-necessity-license-ledger.csv)
 - 重点：客观判断形式 O-form、经验谓词真值 T-emp、范畴连接规则 K-conn 不可互换；N1 适用域/N2 范畴规则/N3 对象性/N4 全称域分别保持开放。K43 IN_PROGRESS，非已证成。
+
+D34｜自然立法与特殊经验规律：
+- [D34 A/B 原典对照与 N1–N4 审计](02-research/d34-a-b-legislation-formal-material-nature.md)
+- [R34-01–R34-12 证据／反模型表](01-sources/d34-a-b-lawfulness-necessity-ledger.csv)
+- 两版均将特殊经验规律留给经验；形式一般法则性不推出具体法则或经验真值。KCPR-064 为 A 校对转录/B AA III 转录；KCPR-065/066 的 Allison/Vinci 仅出版方书章摘要。K44=IN_PROGRESS。
