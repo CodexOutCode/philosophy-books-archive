@@ -266,3 +266,6 @@ D31X｜§24/§26 逐页必要依赖审计（与 D31 预成论专论并行互补�
 - [D31X：12 条原文—反对意见—否证标准](01-sources/d31-figurative-synthesis-category-necessity-ledger.csv)
 - 注意另有原 [D31 九条记录](01-sources/d31-figurative-synthesis-necessity-preformation-ledger.csv)：同编号 R31 在两个文件内各自唯一，跨文件引用须注明文件。
 - 目前是 **K41 IN_PROGRESS / K42 OPEN**；AA III 原文转录已核，1787 原印页图、独立论证审查和图谱真实渲染尚未验收。
+
+多代理并行记录的唯一引用：
+- [RECORD-ID-POLICY：复合记录主键与来源等级](00-control/RECORD-ID-POLICY.md)。当前 D31 两份 CSV 分别具有自己的 `R31-01` 等文件局部 ID，跨文件引用要加路径，不能当成同一记录。
