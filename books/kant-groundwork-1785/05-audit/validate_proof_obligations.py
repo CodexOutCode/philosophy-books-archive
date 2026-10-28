@@ -40,6 +40,16 @@ def inspect(data):
         for item in data.get("cross_scope_evidence", []):
             if item.get("facsimile_1785") != "not_checked" or not item.get("AA_url"):
                 errors.append("AA4:390 first-edition evidence overstated or unsourced")
+        # AA5 cross-work research is not an accepted Kant proof or an expansion of pilot scope.
+        g_b2 = next((p for p in proofs if p.get("id") == "G-B2"), {})
+        if g_b2.get("third_pass"):
+            extra = g_b2["third_pass"]
+            if (extra.get("status") != "open" or
+                    extra.get("philosophy_acceptance") != "not_passed" or
+                    len(extra.get("cross_work_anchors", [])) != 3 or
+                    len(extra.get("missing_bridges", [])) < 3 or
+                    "not the full" not in extra.get("noller_reading_level", "")):
+                errors.append("G-B2 third pass overstated/without AA5 evidence boundary")
         vocab = data.get("logical_vocabulary", {})
         if not all(vocab.get(k) for k in ("B", "D", "L", "C", "W")) or not data.get("semantic_warning"):
             errors.append("subjective and objective motive meanings conflated")
@@ -134,7 +144,28 @@ def self_test():
     bad = json.loads(json.dumps(example))
     bad["respect_causality_ref"] = "G-B2-RESPECT-CAUSAL-MODEL.json"
     assert inspect(bad), "G-B2 causality graph without open second-pass review must fail"
-    print("PASS: valid fixture + seven deliberate logical/evidence failures rejected")
+    bad = json.loads(json.dumps(example))
+    bad["cross_scope_evidence"] = [{"AA_url": "https://example.org", "facsimile_1785": "not_checked"}]
+    bad["hypotheses"] = [
+        {"id": "P1-R", "source_id": "S1", "proof_obligations": [
+            {"id": "R-B1", "question": "?", "status": "open", "first_pass": {"finding":"textual_anchor_located_not_proof", "anchors":"aa", "unresolved_bridge":"?"}},
+            {"id": "R-B2", "question": "?", "status": "open", "first_pass": {"finding":"textual_anchor_located_not_proof", "anchors":"aa", "unresolved_bridge":"?"}},
+            {"id": "R-B3", "question": "?", "status": "open", "first_pass": {"finding":"textual_anchor_located_not_proof", "anchors":"aa", "unresolved_bridge":"?"}}
+        ]},
+        {"id": "P1-G", "source_ids": ["S2"], "proof_obligations": [
+            {"id": k, "question": "?", "status": "open", "first_pass": {"finding":"textual_anchor_located_not_proof", "anchors":"aa", "unresolved_bridge":"?"}}
+            for k in ("G-B1","G-B2","G-B3","G-B4")
+        ]}
+    ]
+    bad["logical_vocabulary"] = {k: "separate variable" for k in ("B","D","L","C","W")}
+    bad["semantic_warning"] = "distinguish subjective motive from law"
+    bad["hypotheses"][1]["proof_obligations"][1]["third_pass"] = {
+        "status": "accepted", "philosophy_acceptance": "passed",
+        "cross_work_anchors": ["AA5:76"] * 3,
+        "missing_bridges": ["a", "b", "c"],
+        "noller_reading_level": "not the full monograph"}
+    assert inspect(bad), "premature G-B2 third pass acceptance must fail"
+    print("PASS: valid fixture + eight deliberate logical/evidence failures rejected")
 
 
 def main():
