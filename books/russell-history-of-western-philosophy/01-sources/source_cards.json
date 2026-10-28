@@ -569,6 +569,123 @@
       "read_scope": "Russell Our Knowledge of the External World, Lecture II on logic, selected discussion",
       "supports": "Supports earlier Russell's critique",
       "does_not_support": "Gutenberg 1922 reissue transcription, not first-impression 1914 page"
+    },
+    {
+      "id": "S63",
+      "type": "aristotle_parallel_greek_edited_english",
+      "url": "https://aristotle.johnhboyer.com/APo/book/2/",
+      "access": "scoped_read",
+      "read_scope": "Posterior Analytics II.19 (99b15–100b17), Ross Greek edition 1964/Mure English 1928; read entire section",
+      "supports": "First principles via perception, memory and experience",
+      "does_not_support": "Not an original ancient manuscript or a manuscript-level critical collation"
+    },
+    {
+      "id": "S64",
+      "type": "late_ancient_primary_testimony_english",
+      "url": "https://demonax.lucianofsamosata.info/doku.php?id=text:book_vii_-_the_stoics",
+      "access": "scoped_read",
+      "read_scope": "Diogenes Laertius VII §§79–81, Yonge 1853 English translation; read selected passages",
+      "supports": "Testimonial account of Stoic five indemonstrables",
+      "does_not_support": "Not Chrysippus' own surviving writings or proof of transmission to Frege"
+    },
+    {
+      "id": "S65",
+      "type": "scholarly_secondary",
+      "url": "https://plato.stanford.edu/entries/logic-ancient/",
+      "access": "scoped_read",
+      "read_scope": "SEP Ancient Logic, Aristotle and Stoic sections",
+      "supports": "Term and sentence logic historical distinctions",
+      "does_not_support": "Not a Greek primary source"
+    },
+    {
+      "id": "S66",
+      "type": "scholarly_secondary",
+      "url": "https://plato.stanford.edu/entries/consequence-medieval/",
+      "access": "scoped_read",
+      "read_scope": "SEP Medieval Theories of Consequence intro and Buridan section",
+      "supports": "Medieval sentential consequence and formal validity",
+      "does_not_support": "Not independent reading of Buridan Latin primary"
+    },
+    {
+      "id": "S67",
+      "type": "scholarly_secondary",
+      "url": "https://plato.stanford.edu/entries/obligationes/",
+      "access": "scoped_read",
+      "read_scope": "SEP Medieval Obligationes opening sections",
+      "supports": "Medieval logical disputation rules",
+      "does_not_support": "Not a direct reading of Burley/Ockham Latin original"
+    },
+    {
+      "id": "S68",
+      "type": "peano_1889_primary_indexed_excerpts",
+      "url": "https://books.google.com/books/about/Arithmetices_principia.html?id=z80GAAAAYAAJ",
+      "access": "scoped_read",
+      "read_scope": "Google Books Peano 1889 book metadata and visible excerpts pp.iii–v,1",
+      "supports": "1889 positive integer N, initial 1, acknowledgement of Dedekind 1888",
+      "does_not_support": "Not the full original work or verified scanned page images"
+    },
+    {
+      "id": "S69",
+      "type": "frege_1879_original_catalog_only",
+      "url": "https://gdz.sub.uni-goettingen.de/id/PPN538957069",
+      "access": "scoped_read",
+      "read_scope": "GDZ 1879 Begriffsschrift original scan catalog, title and section divisions only",
+      "supports": "1879 original edition digitized and historically identifiable",
+      "does_not_support": "Formula pages themselves not read"
+    },
+    {
+      "id": "S70",
+      "type": "scholarly_secondary",
+      "url": "https://plato.stanford.edu/entries/frege-logic/",
+      "access": "scoped_read",
+      "read_scope": "SEP Frege's Logic §§1–2, 1879 vs 1893/1903 systems",
+      "supports": "Frege's distinct formal systems and notation issues",
+      "does_not_support": "Not original 1879 page inspection"
+    },
+    {
+      "id": "S71",
+      "type": "russell_1959_first_person_transcription",
+      "url": "https://russell-j.com/cool/54T-0101.HTM",
+      "access": "scoped_read",
+      "read_scope": "Russell My Philosophical Development, Chapter I opening on 1899–1900 shift",
+      "supports": "Russell's later self-account of Peano's influence",
+      "does_not_support": "Not a contemporaneous 1900 notebook"
+    },
+    {
+      "id": "S72",
+      "type": "scholarly_secondary",
+      "url": "https://plato.stanford.edu/entries/principia-mathematica/",
+      "access": "scoped_read",
+      "read_scope": "SEP Principia Mathematica overview/history revised 2026",
+      "supports": "PM 1910–13, types and technical program",
+      "does_not_support": "Not full formal proof of all PM volumes"
+    },
+    {
+      "id": "S73",
+      "type": "scholarly_secondary",
+      "url": "https://plato.stanford.edu/entries/russell/",
+      "access": "scoped_read",
+      "read_scope": "SEP Russell chronology 1900–1905",
+      "supports": "1900 Peano, 1901 paradox, 1902 Frege correspondence",
+      "does_not_support": "Not all original letters"
+    },
+    {
+      "id": "S74",
+      "type": "scholarly_abstract_only",
+      "url": "https://academic.oup.com/edited-volume/61542/chapter-abstract/568258591",
+      "access": "scoped_read",
+      "read_scope": "Klement Oxford Handbook 2026 online abstract ONLY",
+      "supports": "Potential Peano-first/Frege-later argument",
+      "does_not_support": "Full paid chapter NOT read"
+    },
+    {
+      "id": "S75",
+      "type": "math_reference",
+      "url": "https://encyclopediaofmath.org/wiki/Peano_axioms",
+      "access": "scoped_read",
+      "read_scope": "Encyclopedia of Mathematics Peano axioms historical note",
+      "supports": "Peano 1889 first used 1, later 0 convention",
+      "does_not_support": "Not a substitute for 1889 Latin original"
     }
   ]
 }

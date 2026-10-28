@@ -297,6 +297,46 @@ def validate(root: Path = ROOT) -> list[str]:
                 if item.get("status") != "provisional" or item.get("original_print_collated") is not False or item.get("independent_review") is not False:
                     errors.append(f"R05B unsupported audit claim: {item.get('id')}")
 
+    # R05-C structural protection: no silent evidence promotion.
+    r05c = root / "02-annotations/R05-genealogy-claims.json"
+    r05cl = root / "05-audit/R05C-ASSERTION-LEDGER.json"
+    if r05c.is_file():
+        crows = read_json(r05c).get("claims", [])
+        cids = [i.get("id") for i in crows]
+        if not crows or len(cids) != len(set(cids)):
+            errors.append("R05C duplicate or absent claims")
+        for item in crows:
+            iid = item.get("id")
+            if not isinstance(iid, str) or not re.fullmatch(r"R05C-C[0-9]{2}", iid):
+                errors.append(f"R05C invalid id {iid}")
+            if item.get("status") != "provisional" or item.get("independent_review") is not False:
+                errors.append(f"R05C false verified {iid}")
+            if not set(item.get("source_ids", [])).issubset(source_ids):
+                errors.append(f"R05C unknown source {iid}")
+            if not {"S49", "S58", "S59"}.intersection(item.get("source_ids", [])):
+                errors.append(f"R05C missing Russell witness {iid}")
+            for name in ("focus","russell_locator","parallel_locator","russell_claim","evidence_correction","evidence_limit","positive_appraisal","revision_trigger"):
+                if not item.get(name):
+                    errors.append(f"R05C missing {name} for {iid}")
+        if not r05cl.is_file():
+            errors.append("R05C missing ledger")
+        else:
+            ledger = read_json(r05cl)
+            lid = [i.get("id") for i in ledger.get("items", [])]
+            if set(lid) != set(cids) or len(lid) != len(set(lid)):
+                errors.append("R05C claims and ledger mismatch")
+            for flag in ("russell_first_print_collated","all_primary_original_print_checked","independent_content_review"):
+                if ledger.get(flag) is not False:
+                    errors.append(f"R05C unsupported audit {flag}")
+            for item in ledger.get("items", []):
+                if item.get("status") != "provisional" or item.get("original_print_collated") is not False or item.get("independent_review") is not False:
+                    errors.append(f"R05C audit item wrongly promoted {item.get('id')}")
+        bpath = root / "02-annotations/R05-aristotle-claims.json"
+        if bpath.is_file():
+            b05 = next((i for i in read_json(bpath).get("claims", []) if i.get("id")=="R05B-C05"), {})
+            if "S63" not in b05.get("source_ids", []):
+                errors.append("R05C II.19 backlink missing")
+
     for md in root.rglob("*.md"):
         if ".git" in md.parts:
             continue

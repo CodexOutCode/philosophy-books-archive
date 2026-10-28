@@ -1,0 +1,155 @@
+{
+  "batch": "R05-C",
+  "schema_version": "0.1",
+  "status": "provisional_not_independently_reviewed",
+  "claims": [
+    {
+      "id": "R05C-C01",
+      "focus": "亚里士多德II.19：感知—记忆—经验—原理",
+      "russell_locator": "Russell S58/S59 Ch XXII 归纳/演绎议题",
+      "parallel_locator": "Aristotle Posterior Analytics II.19, 99b15–100b17, S63",
+      "russell_claim": "罗素并非否认亚里士多德研究归纳，而是担心古典逻辑过度重演绎。",
+      "evidence_correction": "希腊原典的编辑文本明确将感知、记忆、经验与普遍者和第一原则联系起来，应保留罗素自己的让步。",
+      "evidence_limit": "这不是现代统计归纳，也不是证明亚氏知识完全经验主义；Ross1964校订本不是古代手稿。",
+      "positive_appraisal": "将科学证明的前提认识问题与形式有效性问题分开。",
+      "revision_trigger": "核nous/epagoge具体译法、希腊异文及Russell一印。",
+      "source_ids": [
+        "S58",
+        "S59",
+        "S63",
+        "S61"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R05C-C02",
+      "focus": "斯多葛五式：命题逻辑是古代另一条创新线",
+      "russell_locator": "Russell S58/S59 关于长期停滞的强史学评断",
+      "parallel_locator": "Diogenes Laertius VII §§79–81, S64; SEP Ancient Logic S65",
+      "russell_claim": "现代量词逻辑确实扩展传统三段论，却不能意味着古典逻辑只有亚里士多德一派。",
+      "evidence_correction": "Diogenes晚古代证词记载斯多葛五种不可证明推理式，包含条件式的有效论证。",
+      "evidence_limit": "Diogenes是后代证人而非Chrysippus原作者，不能证明与Frege的直接影响关系。",
+      "positive_appraisal": "收窄‘两千年无进步’全称，同时保留罗素现代形式创新的意义。",
+      "revision_trigger": "对照Diogenes希腊文本与Sextus证词。",
+      "source_ids": [
+        "S58",
+        "S59",
+        "S64",
+        "S65"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R05C-C03",
+      "focus": "十四世纪consequentia：真假保持与替换规则",
+      "russell_locator": "Russell S58/S59 关于传统逻辑的宏观概括",
+      "parallel_locator": "SEP Medieval Theories of Consequence S66, Buridan Treatise 原拉丁未读",
+      "russell_claim": "对某种学校式崇古现象的批评不等于整段中世纪逻辑没有新问题。",
+      "evidence_correction": "Buridan等探究推论关系、真值保持、条件句和形式替换，构成历史反例方向。",
+      "evidence_limit": "本批只读专业综述，没有亲读拉丁原书或证明现代逻辑直接源自Buridan。",
+      "positive_appraisal": "帮罗素式宏观叙述把全称变成有限可证的教学史问题。",
+      "revision_trigger": "核Buridan TC I可靠拉丁文本及现代译本。",
+      "source_ids": [
+        "S58",
+        "S59",
+        "S66"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R05C-C04",
+      "focus": "经院obligationes：承诺一致性而非静态三段论",
+      "russell_locator": "Russell S58/S59 对经院形式研究的概括",
+      "parallel_locator": "SEP Medieval Theories of Obligationes S67",
+      "russell_claim": "逻辑训练可以研究对话中暂时承诺下的回答是否连贯。",
+      "evidence_correction": "中世纪obligationes把接受一个假设后保持连贯作为专门规范问题，不等于传统直言三段论。",
+      "evidence_limit": "不能由此宣称现代对话博弈逻辑直接承袭中世纪；Burley等原作未独读。",
+      "positive_appraisal": "补充罗素逻辑史遗漏的研究对象而不抹杀其量词系统贡献。",
+      "revision_trigger": "获取Burley和Swyneshed原始规则。",
+      "source_ids": [
+        "S58",
+        "S59",
+        "S67"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R05C-C05",
+      "focus": "皮亚诺1889年以1为起点，不能回填现代0",
+      "russell_locator": "Russell S49 末章现代逻辑数学史",
+      "parallel_locator": "Peano Arithmetices principia 1889 indexed pp.iii–v,1 S68; math reference S75",
+      "russell_claim": "罗素系统的现代符号并非无前史，Peano及Dedekind是重要前人。",
+      "evidence_correction": "可见的Peano原版摘录以1表起始正整数并提Dedekind1888，不同于后来常用的0起始。",
+      "evidence_limit": "Google Books只开放节录，不等于整本1889原书校勘；数学归纳非经验归纳。",
+      "positive_appraisal": "用微小书目与符号差异训练原典忠实性。",
+      "revision_trigger": "核1889一印p.1与Dedekind1888原著。",
+      "source_ids": [
+        "S49",
+        "S68",
+        "S75"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R05C-C06",
+      "focus": "Frege1879原版只定位馆藏，尚未核公式",
+      "russell_locator": "Russell S49 Frege1879/1884/1903",
+      "parallel_locator": "Frege 1879 Begriffsschrift GDZ catalog S69; SEP Frege Logic S70",
+      "russell_claim": "Frege量词记号对逻辑与数学基础的进步具有重大贡献。",
+      "evidence_correction": "1879原版和1893/1903体系有差异，现代符号重述需保存原记号的函数—论元思想。",
+      "evidence_limit": "只打开扫描馆藏目录，没有看原印公式图页；不能声明已完成Frege原著形式核证。",
+      "positive_appraisal": "既肯定罗素重视Frege，也审查其线性进步叙事和符号转换。",
+      "revision_trigger": "读1879§§1–10影印页、1893/1903比较。",
+      "source_ids": [
+        "S49",
+        "S69",
+        "S70"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R05C-C07",
+      "focus": "Russell接触Peano先于Frege，回忆不是全部影响史",
+      "russell_locator": "Russell S49 末章与自己1959回忆S71",
+      "parallel_locator": "SEP Russell chronology S73; SEP PM S72; Klement 2026 abstract S74",
+      "russell_claim": "罗素回忆1899–1900受Peano方法启发，不能以Frege前发明推论罗素当时直接学习Frege。",
+      "evidence_correction": "1900遇Peano、1901悖论、1902与Frege通信，须分开原创、发现和传播。",
+      "evidence_limit": "自传属事后证词；Oxford 2026章仅看摘要，未读档案论证全文。",
+      "positive_appraisal": "诚实保存思想史多线条的相互启发和技术再创造。",
+      "revision_trigger": "核同期书信及1900年巴黎会议记录。",
+      "source_ids": [
+        "S49",
+        "S71",
+        "S72",
+        "S73",
+        "S74"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R05C-C08",
+      "focus": "逻辑主义的形式成果不等于数学仅语言",
+      "russell_locator": "Russell S49 末章‘数学可还原逻辑’概括",
+      "parallel_locator": "SEP Principia Mathematica 2026 S72; Frege's Logic S70",
+      "russell_claim": "《数学原理》1910–13的重要形式成果有历史地位。",
+      "evidence_correction": "悖论、分支类型及基础公理问题要求把形式推导成功与认识论还原的强断言分开。",
+      "evidence_limit": "Frege某个体系有不一致不意味所有逻辑主义即刻无效；也不应将系统成功等同康德全面失败。",
+      "positive_appraisal": "将罗素实质数学贡献与他对康德的哲学史评价分开核证。",
+      "revision_trigger": "核PM关键公理与Frege Grundgesetze原版。",
+      "source_ids": [
+        "S49",
+        "S70",
+        "S72"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    }
+  ]
+}

@@ -59,3 +59,7 @@ S49：Russell 第三卷末章 HTML 转录，实际读过该章但**非 1945 实�
 ## R05-B：亚里士多德与罗素逻辑（2026-10-28）
 
 S58/S59 为 Russell《Aristotle's Logic》网络转录；S60 是亚里士多德《前分析篇》I.1–7 Jenkinson 英译；S61 为 SEP《Aristotle's Logic》选节；S62 是 Russell 1914 方法讲座的公开转录。访问级别及尚未取得希腊/原印/真正逻辑接受史材料，见 [R05B日志](../05-audit/R05B-ACCESS-LOG.md)。研究初稿不能代替双原典独立学术核验。
+
+## R05-C 新增S63–S75（2026-10-29）
+
+S63《后分析篇》II.19希腊编辑本/英译已读；S64 Diogenes晚出证词；S65–S67专业史学；S68 Peano1889只见原版节录；S69 Frege1879只核原书馆藏**目录**；S70专业解释；S71作者1959回忆；S72/S73 SEP技术史/年表；S74 Oxford仅摘要；S75数学版本参考。详见[证据日志](../05-audit/R05C-ACCESS-LOG.md)和[source_cards.json](source_cards.json)。

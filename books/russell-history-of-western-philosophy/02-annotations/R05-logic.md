@@ -150,3 +150,5 @@
 [双向索引](../03-comparisons/R05-LOGIC-CROSSWALK.md)｜[访问与证据台账](../05-audit/R05-ACCESS-LOG.md)｜[逐条认证状态](../05-audit/R05-ASSERTION-LEDGER.json)。
 
 [R05-B 亚里士多德逻辑对读](R05-aristotle.md) 已建立。此链接表示同一研究主线持续推进，不表示 R05 整体结束或全部古代逻辑完成。
+
+[R05-C八题逻辑史谱系](R05-genealogy.md)已核证原典/晚出证词/专业解释的等级，不代表全书逻辑史已终审。

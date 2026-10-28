@@ -275,5 +275,37 @@ class ValidatorTests(unittest.TestCase):
 
 
 
+    def test_r05c_duplicate_claims_rejected(self):
+        with tempfile.TemporaryDirectory() as name:
+            repo = Path(name) / "repo"
+            shutil.copytree(ROOT, repo, ignore=shutil.ignore_patterns(".git","__pycache__"))
+            p = repo / "02-annotations/R05-genealogy-claims.json"
+            v = json.loads(p.read_text(encoding="utf-8"))
+            v["claims"].append(dict(v["claims"][0]))
+            p.write_text(json.dumps(v, ensure_ascii=False), encoding="utf-8")
+            self.assertTrue(any("R05C duplicate or absent" in s for s in validate(repo)))
+
+    def test_r05c_unreviewed_promotion_rejected(self):
+        with tempfile.TemporaryDirectory() as name:
+            repo = Path(name) / "repo"
+            shutil.copytree(ROOT, repo, ignore=shutil.ignore_patterns(".git","__pycache__"))
+            p = repo / "02-annotations/R05-genealogy-claims.json"
+            v = json.loads(p.read_text(encoding="utf-8"))
+            v["claims"][0]["status"] = "verified"
+            p.write_text(json.dumps(v, ensure_ascii=False), encoding="utf-8")
+            self.assertTrue(any("R05C false verified" in s for s in validate(repo)))
+
+    def test_r05c_ledger_missing_claim_detected(self):
+        with tempfile.TemporaryDirectory() as name:
+            repo = Path(name) / "repo"
+            shutil.copytree(ROOT, repo, ignore=shutil.ignore_patterns(".git","__pycache__"))
+            p = repo / "05-audit/R05C-ASSERTION-LEDGER.json"
+            v = json.loads(p.read_text(encoding="utf-8"))
+            v["items"].pop()
+            p.write_text(json.dumps(v, ensure_ascii=False), encoding="utf-8")
+            self.assertTrue(any("R05C claims and ledger mismatch" in s for s in validate(repo)))
+
+
+
 if __name__ == "__main__":
     unittest.main()

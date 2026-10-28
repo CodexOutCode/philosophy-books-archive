@@ -85,7 +85,7 @@
       "id": "R05B-C05",
       "focus": "归纳与演绎：罗素是否真说亚里士多德只靠演绎？",
       "russell_locator": "Russell Ch XXII 归纳与三段论批评，S58/S59，约198–199",
-      "primary_text_locator": "《前分析篇》I.1；SEP S61 §3.1、关于《后分析篇》首原则的说明",
+      "primary_text_locator": "《前分析篇》I.1；SEP S61 §3.1、关于《后分析篇》首原则的说明；补核《后分析篇》II.19（99b15–100b17）Ross编辑Greek/Mure英译S63",
       "russell_summary": "罗素批评古代推理过度依赖演绎，却明确承认亚里士多德比柏拉图更重视归纳以及如何确证演绎前提的问题。",
       "strongest_reading": "原书承认反例和让步，不可断章取义宣称罗素说亚氏完全否定经验知识。",
       "logical_pressure": "从某部分重演绎不能推出归纳没有理论地位；反过来罗素认为数学逻辑外知识普遍依赖归纳也是应检验的宽断言。",
@@ -95,7 +95,8 @@
         "S58",
         "S59",
         "S60",
-        "S61"
+        "S61",
+        "S63"
       ],
       "status": "provisional",
       "independent_review": false

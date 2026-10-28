@@ -6,7 +6,8 @@
 4. **R04·尼采**：[八题正文](02-annotations/R04-nietzsche.md) / [对读表](03-comparisons/R04-NIETZSCHE-CROSSWALK.md) / [证据审计](05-audit/R04-ASSERTION-LEDGER.json)。政治归因、编辑遗稿、台词归属；仍是未独审草稿。
 5. **R05-A·逻辑分析与作者自评**：[八题](02-annotations/R05-logic.md) / [逻辑史对照](03-comparisons/R05-LOGIC-CROSSWALK.md) / [来源边界](05-audit/R05-ACCESS-LOG.md)。比较弗雷格/戴德金/康德、摹状词与中性一元论，更检验罗素自身的无偏求真主张；仅一章候选证据，R05-B 仍待实读。
 6. **R05-B·亚里士多德与现代逻辑**：[六题正文](02-annotations/R05-aristotle.md) / [双原典定位](03-comparisons/R05-ARISTOTLE-CROSSWALK.md) / [证据状态](05-audit/R05B-ASSERTION-LEDGER.json)。关注演绎的一般定义、空类语义与后世接受史，原印/希腊文/《后分析篇》仍为开放事项。
+7. **R05-C·古今逻辑史**：[八题](02-annotations/R05-genealogy.md) / [来源时间线](03-comparisons/R05C-LOGIC-TIMELINE.md)。文本/证词/解释分级，纠正强历史概括。
 
 研究正向鉴赏与批判同等重要：对罗素值得保留的解释和有力的反驳都给出论证；对错误引述、过度历史概括和不当价值外推分别处理。
 
-**阅读范围提醒**：目前共 46 张候选研究卡，不能冒充通读全书。所有核证缺口以 [TODO](00-control/TODO.md) 和访问日志为准。
+**阅读范围提醒**：目前共 54 张候选研究卡，不能冒充通读全书。所有核证缺口以 [TODO](00-control/TODO.md) 和访问日志为准。
