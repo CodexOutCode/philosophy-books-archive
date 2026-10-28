@@ -58,3 +58,8 @@ Samuel Kahn, “The Motive of Duty and Kantian Moral Worth,” *Philosophical In
 ## 2026-10-28 新增严格证明义务与形式反例
 
 再次核验Schönecker 2012论文的第283页，确认他正面反对把AA4:393开篇识别为P1的三个理由，且他并非只是在给“敬重”换个名称。对应的不同桥梁、Kahn 2026的`W⇒C∧D`必要条件与`D⇒C`/充分性反例均已独立整理在[形式与解释审计](../05-audit/FIRST-PROPOSITION-LOGIC-TEST.md)；可机读假设在[FIRST-PROPOSITION-PROOF-OBLIGATIONS.json](FIRST-PROPOSITION-PROOF-OBLIGATIONS.json)。这是作者侧逻辑检查，不代表推论已获独立哲学审查。
+
+
+## 2026-10-28 七项证明义务与 AA4:390 原典回归
+
+已按[逐项原典审计](../05-audit/PROOF-OBLIGATION-PRIMARY-ANCHOR-AUDIT.md)将P1-R三项、P1-G四项分别与AA 4:390、393、397、399–402的明确段落对应。**7/7完成第一次文本证据定位，0/7证明验收通过**。修正之前用D描述义务动机时的歧义：Kahn式“误判仍真诚出于义务”必须以主观定义为前提；AA4:390“为了道德法则”的更强含义并未被项目证明等同该主观变量。Schönecker2012 pp284–285的严格演绎还需要说明引入的普遍前提由何处得到证成。

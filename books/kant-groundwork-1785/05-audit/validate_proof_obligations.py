@@ -28,6 +28,21 @@ def inspect(data):
         for check in checks:
             if check.get("status") != "open" or not check.get("question"):
                 errors.append("an unproved premise is marked as complete")
+    # The real scholarly register must preserve all seven unresolved first-pass checks.
+    if data.get("cross_scope_evidence"):
+        proofs = [item for h in hypotheses for item in h.get("proof_obligations", [])]
+        if len(proofs) != 7:
+            errors.append("full evidence register must contain exactly seven obligations")
+        for proof in proofs:
+            first = proof.get("first_pass", {})
+            if first.get("finding") != "textual_anchor_located_not_proof" or not first.get("anchors") or not first.get("unresolved_bridge"):
+                errors.append(f"evidence bridge incomplete or prematurely accepted: {proof.get('id')}")
+        for item in data.get("cross_scope_evidence", []):
+            if item.get("facsimile_1785") != "not_checked" or not item.get("AA_url"):
+                errors.append("AA4:390 first-edition evidence overstated or unsourced")
+        vocab = data.get("logical_vocabulary", {})
+        if not all(vocab.get(k) for k in ("B", "D", "L", "C", "W")) or not data.get("semantic_warning"):
+            errors.append("subjective and objective motive meanings conflated")
     premise = data.get("kahn_2026_necessary_condition", {})
     if premise.get("formula") != "W -> (C and D)" or premise.get("status") != "scholar_interpretation_not_accepted_theorem":
         errors.append("scholar's necessary condition has been misrepresented")
@@ -69,7 +84,10 @@ def self_test():
     bad = json.loads(json.dumps(example))
     bad["hypotheses"][0]["proof_obligations"][0]["status"] = "accepted"
     assert inspect(bad)
-    print("PASS: valid fixture + two deliberate logical/evidence failures rejected")
+    bad = json.loads(json.dumps(example))
+    bad["cross_scope_evidence"] = [{"AA_url": "https://example.org", "facsimile_1785": "not_checked"}]
+    assert inspect(bad), "evidence-backed model without seven source checks must fail"
+    print("PASS: valid fixture + three deliberate logical/evidence failures rejected")
 
 
 def main():
