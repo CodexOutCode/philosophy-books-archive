@@ -40,7 +40,7 @@
       "unit_ids": [
         "KG-P002"
       ],
-      "notes": "案例组重构的合乎义务/出于义务区分，不是康德显式编号的第一命题。Schönecker 2012（P1-R：敬重）与Kleingeld 2025/Kahn 2026（P1-G：善良意志）有竞争性重构；Kleingeld正式全文尚未读，仅读讲义/摘要。"
+      "notes": "案例组重构的合乎义务/出于义务区分，不是康德显式编号的第一命题。Schönecker 2012（P1-R：敬重）与Kleingeld 2025/Kahn 2026（P1-G：善良意志）有竞争性重构；Kleingeld正式24页论文可提取全文现已读，页图未视觉核验。"
     },
     {
       "id": "KG-P002-N2",
@@ -269,5 +269,16 @@
     }
   ],
   "proof_obligation_ref": "../../03-comparisons/FIRST-PROPOSITION-PROOF-OBLIGATIONS.json",
-  "countermodel_policy": "D does not entail C; W->(C&D) is a scholar-proposed necessary condition, not accepted sufficient condition."
+  "countermodel_policy": "D does not entail C; W->(C&D) is a scholar-proposed necessary condition, not accepted sufficient condition.",
+  "value_transfer_review": {
+    "proof_obligation_id": "G-B1",
+    "status": "open",
+    "audit_ref": "../../05-audit/G-B1-GOOD-WILL-TO-ACTION-VALUE.md",
+    "good_will_value_symbol": "V",
+    "action_worth_symbol": "W",
+    "scholar_claim": "Kahn 2026 explicit W iff (C and D), endnote 3",
+    "scholar_claim_textually_verified": true,
+    "kant_biconditional_independently_proved": false,
+    "notes": "Metadata only; no new unreviewed entailment arrow added to SVG."
+  }
 }
