@@ -100,6 +100,23 @@ def inspect(data):
                 or fixture.get("evidence_type") != "propositional_non_entailment_only_not_historical_Kant_case"
                 or len(r.get("missing_bridges", [])) < 4):
             errors.append("R-B3 necessity or formal non-entailment overstated")
+    # R-B3 third pass records the actual printed 285 three-stage deduction.
+    # Conditional propositional validity does NOT close normative law, typing or definition bridges.
+    r_b3 = next((p for h in hypotheses for p in h.get("proof_obligations", [])
+                 if p.get("id") == "R-B3"), {})
+    if r_b3.get("third_pass"):
+        third = r_b3["third_pass"]
+        if (third.get("status") != "open"
+                or third.get("philosophy_acceptance") != "not_passed"
+                or third.get("typed_premise_register_ref") != "R-B3-SCHOENECKER-DEDUCTION.json"
+                or third.get("no_pilot_scope_expansion") is not True
+                or third.get("stage_ids") != ["subjective", "objective", "conjunction", "definition"]
+                or third.get("premise_ids") != ["S1", "S2", "O1", "O2", "M1"]
+                or not {3, 4, 14}.issubset(set(third.get("verified_pdf_page_indices", [])))
+                or len(third.get("missing_bridges", [])) < 5
+                or "still not directly read" not in third.get("source_limit", "")
+                or not third.get("audit_ref") or not third.get("checker_ref")):
+            errors.append("R-B3 third pass falsely credits Schonecker conditional validity as Kant proof")
     # G-B2 is audited separately from value and formal-law inference bridges.
     if data.get("respect_causality_ref"):
         proof = next((p for h in hypotheses for p in h.get("proof_obligations", [])
