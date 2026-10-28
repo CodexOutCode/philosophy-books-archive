@@ -158,6 +158,26 @@ def inspect(data):
                 or scoundrel.get("no_ci_triggered") is not True
                 or scoundrel.get("independent_philosophy_review") != "not_passed"):
             errors.append("Sticker scoundrel study falsely upgrades unconditional authority or source tier")
+    # O'Neill first-hand 2015 introduction excerpt is not the full Oxford
+    # Handbook 2004 chapter. Public followability does not close G2.
+    public_reason = scoundrel.get("g2_public_reason") if scoundrel else None
+    if public_reason:
+        if (public_reason.get("status") != "open"
+                or public_reason.get("scope") != "cross_scope_context_only_not_pilot"
+                or public_reason.get("model_ref") != "G2-ONEILL-FOLLOWABILITY-REASON-AUTHORITY.json"
+                or public_reason.get("validator_ref") != "../05-audit/validate_g2_oneill_public_reason.py"
+                or "chapter abstract ONLY" not in public_reason.get("source_O_Neill_2004", "")
+                or "not proven" not in public_reason.get("source_Wood_2013_and_2014", "")
+                or public_reason.get("formal_fixtures") != 7
+                or public_reason.get("negative_tests_defined") != 14
+                or public_reason.get("missing_bridges") != 4
+                or public_reason.get("normative_G2") != "open"
+                or public_reason.get("first_edition_1785_80") != "not_checked"
+                or public_reason.get("second_edition_1786_80") != "not_checked"
+                or public_reason.get("no_new_pilot_pages") is not True
+                or public_reason.get("no_Github_Actions_CI") is not True
+                or public_reason.get("philosophy_acceptance") != "not_passed"):
+            errors.append("O'Neill excerpt misreported as original chapter or public justification accepted")
     # R-B3: a truth-value counterexample only establishes non-entailment absent a bridge.
     r_b3 = next((p for h in hypotheses for p in h.get("proof_obligations", [])
                  if p.get("id") == "R-B3"), {})
