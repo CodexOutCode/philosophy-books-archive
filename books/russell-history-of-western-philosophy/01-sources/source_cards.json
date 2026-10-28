@@ -794,6 +794,33 @@
       "read_scope": "SEP Mulla Sadra introduction and legacy, ontology of existence/change, chronology 1571–1636",
       "supports": "Long continuation of systematic Islamic philosophical innovation",
       "does_not_support": "Not first-hand Persian/Arabic original manuscript verification"
+    },
+    {
+      "id": "S88",
+      "type": "al_ghazali_english_primary_translation_1963",
+      "url": "https://www.ghazali.org/incoherence-of-the-philosophers-s-kamali/",
+      "access": "discussion_17_scoped_read",
+      "read_scope": "Kamali 1963 English translation of al-Ghazali Tahafut Problem XVII, first position fire-and-cotton and second reply regarding changed properties",
+      "supports": "Distinguishes observed conjunction from necessary connection and presents alternative natural-disposition response",
+      "does_not_support": "Not Arabic original; no collation with modern scholarly bilingual edition; Kamali translation reliability disputed"
+    },
+    {
+      "id": "S89",
+      "type": "translation_review",
+      "url": "https://byustudies.byu.edu/article/the-incoherence-of-the-philosophers-a-parallel-english-arabic-text-translated-introduced-and-annotated-by-michael-e-marmura",
+      "access": "review_read",
+      "read_scope": "BYU Studies review Marmura English-Arabic edition including cautions about Kamali/van den Bergh translations",
+      "supports": "Need for alternative translated/Arabic witness and interpretive restraint",
+      "does_not_support": "Not proof this exact sentence mistranslated, nor full Marmura edition read"
+    },
+    {
+      "id": "S90",
+      "type": "publisher_contents_metadata",
+      "url": "https://press.uchicago.edu/ucp/books/book/distributed/I/bo3624354.html",
+      "access": "TOC_read",
+      "read_scope": "Chicago Press catalog of Marmura parallel edition, numbered debates 1, 17 and 20",
+      "supports": "Work and debate numbering",
+      "does_not_support": "Not Arabic original or paid book text"
     }
   ]
 }

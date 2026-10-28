@@ -354,5 +354,27 @@ class ValidatorTests(unittest.TestCase):
 
 
 
+    def test_r06b_missing_witness_rejected(self):
+        with tempfile.TemporaryDirectory() as name:
+            repo = Path(name) / "repo"
+            shutil.copytree(ROOT, repo, ignore=shutil.ignore_patterns(".git","__pycache__"))
+            p = repo / "02-annotations/R06-ghazali-claims.json"
+            x = json.loads(p.read_text(encoding="utf-8"))
+            x["claims"][0]["source_ids"].remove("S88")
+            p.write_text(json.dumps(x, ensure_ascii=False), encoding="utf-8")
+            self.assertTrue(any("R06B missing original witness" in e for e in validate(repo)))
+
+    def test_r06b_fake_arabic_collation_rejected(self):
+        with tempfile.TemporaryDirectory() as name:
+            repo = Path(name) / "repo"
+            shutil.copytree(ROOT, repo, ignore=shutil.ignore_patterns(".git","__pycache__"))
+            p = repo / "05-audit/R06B-ASSERTION-LEDGER.json"
+            x = json.loads(p.read_text(encoding="utf-8"))
+            x["ghazali_original_arabic_collated"] = True
+            p.write_text(json.dumps(x, ensure_ascii=False), encoding="utf-8")
+            self.assertTrue(any("R06B forged evidence" in e for e in validate(repo)))
+
+
+
 if __name__ == "__main__":
     unittest.main()

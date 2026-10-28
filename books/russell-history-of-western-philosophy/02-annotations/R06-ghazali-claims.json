@@ -1,0 +1,66 @@
+{
+  "schema_version": "0.1",
+  "batch": "R06-B",
+  "status": "provisional_translated_primary_read_not_independently_reviewed",
+  "claims": [
+    {
+      "id": "R06B-C01",
+      "focus": "棉花燃烧：伴随不是必然的因果证明",
+      "russell_locator": "Russell S76, B2/P2/ChX pp425–426, Algazel discussion",
+      "primary_locator": "Ghazali Tahafut XVII, Kamali1963 translation S88 first position; SEP S80 §7",
+      "russell_summary": "罗素倾向将安萨里概括为不容自主哲学思辨的神学反对者。",
+      "strongest_reading": "他确实要维护宗教所述神迹可能性，与部分法拉西法的强因果主张冲突。",
+      "primary_reading": "安萨里指出观察到火接触棉花和燃烧先后相连，不足证明火单独而必然地造成燃烧；这不是否认日常观察有规律。",
+      "critical_pressure": "从观察不能证明必要连接，不推出因果世界根本无秩序，亦不意味着安萨里提前提出了现代所有科学方法。",
+      "positive_appraisal": "罗素的压缩可作为宗教与理性论争入口，但须补出真正的哲学论证。",
+      "revision_trigger": "核Marmura英阿平行第17论关键术语与Kamali翻译。",
+      "source_ids": [
+        "S76",
+        "S80",
+        "S88",
+        "S89"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R06B-C02",
+      "focus": "第二种解释：火或对象改变性质，并非只容一种偶因论",
+      "russell_locator": "Russell S76 B2/P2/ChX p426",
+      "primary_locator": "Ghazali Tahafut XVII, Kamali1963 S88 second answer; SEP S80 §7.2–7.4",
+      "russell_summary": "罗素没有展开安萨里对同一神迹可能性的多重回答。",
+      "strongest_reading": "宗教神迹和因果必然性存在真实的哲学紧张，不能忽略其神学目标。",
+      "primary_reading": "安萨里在英译里还说火或受火者可以得到另一性质从而不燃烧，给出不同于直接否定一切自然属性的论证策略。",
+      "critical_pressure": "陈述一种可行替代理论≠安萨里以此作为唯一最终信念；须注意SEP对17论各positions的层级。",
+      "positive_appraisal": "通过对照同一论中的多种回应，避免把反驳者伪装成只会重复教条。",
+      "revision_trigger": "按阿拉伯原文核第二回答与现代学者拆分的段落/术语。",
+      "source_ids": [
+        "S76",
+        "S80",
+        "S88"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R06B-C03",
+      "focus": "旧英译与学术平行版：来源等级不得偷换",
+      "russell_locator": "Russell S76 B2/P2/ChX Algazel historical summary",
+      "primary_locator": "S88 Kamali1963 Problem XVII; S89 scholarly review; S90 publisher TOC",
+      "russell_summary": "上轮已从SEP指出罗素的反哲学标签可能过于宽泛，本轮补出旧英译文本。",
+      "strongest_reading": "在合法可见材料范围做先行研究有价值，不必等全部古代手稿到手才能开始。",
+      "primary_reading": "旧译提供较稳定的两种回答定位，书评指出其整体译法有争议；现代Marmura英阿平行版目录确实有第17论。",
+      "critical_pressure": "译本整体存在争议不证明特定句子一定译错；出版社目录也不是读过新版全文。",
+      "positive_appraisal": "将可反复检查的论证对象和下一次校勘任务分开，是高质量研究的证据纪律。",
+      "revision_trigger": "合法取得Marmura第17论原阿文与现代英译的可见段落，再逐句归属。",
+      "source_ids": [
+        "S76",
+        "S88",
+        "S89",
+        "S90"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    }
+  ]
+}

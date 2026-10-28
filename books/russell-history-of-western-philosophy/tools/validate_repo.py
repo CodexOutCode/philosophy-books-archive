@@ -380,6 +380,42 @@ def validate(root: Path = ROOT) -> list[str]:
                 if x.get("primary_translation_checked") is not (("S81" in x.get("source_ids", [])) or ("S82" in x.get("source_ids", []))):
                     errors.append(f"R06 primary translation witness mismatch: {key}")
 
+    # R06-B translation-level evidence cannot be treated as Arabic facsimile.
+    r06b_path = root / "02-annotations/R06-ghazali-claims.json"
+    r06b_audit = root / "05-audit/R06B-ASSERTION-LEDGER.json"
+    if r06b_path.is_file():
+        rec = read_json(r06b_path).get("claims", [])
+        rec_ids = [x.get("id") for x in rec]
+        if not rec or len(rec_ids) != len(set(rec_ids)):
+            errors.append("R06B duplicate claim IDs")
+        for x in rec:
+            iid = x.get("id")
+            if not isinstance(iid, str) or not re.fullmatch(r"R06B-C[0-9]{2}", iid):
+                errors.append(f"R06B invalid claim ID: {iid}")
+            if not {"S76","S88"}.issubset(x.get("source_ids", [])):
+                errors.append(f"R06B missing original witness: {iid}")
+            if not set(x.get("source_ids", [])).issubset(source_ids):
+                errors.append(f"R06B unknown source: {iid}")
+            if x.get("status") != "provisional" or x.get("independent_review") is not False:
+                errors.append(f"R06B false verification: {iid}")
+            for key in ("focus","russell_locator","primary_locator","russell_summary","strongest_reading",
+                        "primary_reading","critical_pressure","positive_appraisal","revision_trigger"):
+                if not x.get(key):
+                    errors.append(f"R06B missing {key}: {iid}")
+        if not r06b_audit.is_file():
+            errors.append("R06B missing ledger")
+        else:
+            ar = read_json(r06b_audit)
+            rows = ar.get("items", [])
+            if len(rows) != len(set(x.get("id") for x in rows)) or set(x.get("id") for x in rows) != set(rec_ids):
+                errors.append("R06B audit 1:1 mapping failed")
+            for flag in ("russell_original_print_collated","ghazali_original_arabic_collated","marmura_bilingual_text_read","independent_review"):
+                if ar.get(flag) is not False:
+                    errors.append(f"R06B forged evidence: {flag}")
+            for x in rows:
+                if x.get("status") != "provisional" or x.get("old_english_translation_read") is not True or x.get("original_arabic_collated") is not False or x.get("independent_review") is not False:
+                    errors.append(f"R06B forged item evidence: {x.get('id')}")
+
     for md in root.rglob("*.md"):
         if ".git" in md.parts:
             continue

@@ -183,3 +183,6 @@
 4. **不冒称已核原著**：伊本·西那《治愈之书·形而上学》、安萨里《哲学家的矛盾》、阿拉伯《神学》与苏赫拉瓦迪、穆拉·萨德拉的一手阿拉伯或波斯原文，仍待直接对读。
 
 [八题双向索引](../03-comparisons/R06-MEDIEVAL-CROSSWALK.md)｜[范围/翻译谱系](../03-comparisons/R06-WITNESS-LAYERS.md)｜[访问审计](../05-audit/R06-ACCESS-LOG.md)｜[逐项证据记录](../05-audit/R06-ASSERTION-LEDGER.json)。
+
+## R06-B跨批次实读证据（2026-10-29）
+[R06-B第十七论三题](R06-ghazali.md)已把原先R06-C05的SEP概述推进到Kamali1963旧英译具体论证。此补证不改历史审计快照，也不意味着原阿拉伯文与Marmura学术版已经看过。
