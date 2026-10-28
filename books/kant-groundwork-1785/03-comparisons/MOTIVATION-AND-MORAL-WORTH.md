@@ -66,3 +66,11 @@
 ## 2026-10-28 Kahn作者完整判准更正
 
 [Kahn 2026的Wiley文章§3及脚注3](https://onlinelibrary.wiley.com/doi/10.1111/phin.70036)明确使用`if and only if`：`W⇔(C∧D)`。此前只摘录`W⇒C∧D`遗漏了其**充分性主张**。现在将后一式保留为完整学者判准的必要方向而非Kahn的全部观点；其充要式仍不是本项目已从康德原典独立证明的定理。善良意志内在价值V与行动特殊价值W不可混同，目的未实现不等于客观行为违法则。详见[G-B1研究](../05-audit/G-B1-GOOD-WILL-TO-ACTION-VALUE.md)。
+
+## 2026-10-28 G-B2：敬重是否既是法则的效果、又参与行动动机？
+
+从[AA4:400.29–33](https://korpora.org/kant/aa04/400.html)的客观法则／主观纯粹敬重与[AA4:401注脚](https://korpora.org/kant/aa04/401.html)的“敬重是法则对主体的效果，而不是法则的原因”出发，必须区分**规范性正当性**与**行动的主观促动机制**。即使敬重不能在规范上创造法则，也不能凭此推得它不能在心理过程中成为行动近因。
+
+[SEP Kant and Hume on Morality](https://seop.illc.uva.nl/entries/kant-hume-morality/)（2022修订）实际读到相关段落：理智主义把敬重更偏向理性决定的意识效果，情感主义认为理性引发敬重感受，后者促使意志行动。Jörg Noller（2025年12月上线，2026年纸本）在[剑桥官方摘要](https://www.cambridge.org/core/elements/abs/kant-on-respect-achtung/C30AC06CE2482E9E99609E150951A5EF)中提出兼容方案；**只读摘要，未审读该专著完整正文**。
+
+跨范围[AA4:460](https://korpora.org/kant/aa04/460.html)明说纯思想如何产生感受不能先天地说明，这进一步阻止我们把第一部分的注脚当成完全确证的心理学理论。原典、学术解释、翻译风险和四项仍未证明的G-B2桥梁分别见[专项审计](../05-audit/G-B2-RESPECT-CAUSALITY-AND-MOTIVATION.md)，结论仍`open`。

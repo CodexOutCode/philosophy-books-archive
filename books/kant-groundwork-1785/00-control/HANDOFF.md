@@ -1,5 +1,17 @@
 # 接手说明｜当前阶段
 
+## 2026-10-28 最新断点：G-B2“法则→敬重→行动”的主客观因果分层
+
+- 本轮针对**G-B2**逐句读[AA4:400.17–33](https://korpora.org/kant/aa04/400.html)与[AA4:401敬重注脚](https://korpora.org/kant/aa04/401.html)；另用1785版Stephen Orr数字转录（原印页14–16）核对读法，但**没有1785原始影像D3**。康德明确敬重是法则对主体的效果而非法则的原因；**不能据此断定敬重没有行动动机作用**。
+- 新查[AA4:403](https://korpora.org/kant/aa04/403.html)与[AA4:460](https://korpora.org/kant/aa04/460.html)：第一部分后文承认尚未看懂敬重之根据；第三部分明确理性致感受的机制无法先天解释。这些都只是范围外的邻证，不扩AA4:393–400首轮完成分母。
+- 新增`05-audit/G-B2-RESPECT-CAUSALITY-AND-MOTIVATION.md`与`03-comparisons/G-B2-RESPECT-CAUSAL-MODEL.json`：区别J规范正当性、N对法则的认识、R敬重感受、D真实意志决定、A实际行动；模型有3条直接文字关系、2条相反解释路线及3条禁止偷换的推论。不将现代学者假说伪装成原文实质或SVG的`entails`箭头。
+- 现代文献：[SEP “Kant and Hume on Morality”](https://seop.illc.uva.nl/entries/kant-hume-morality/)2022修订文章相应节已读，整理`intellectualist`/ `affectivist`解释；Jörg Noller *Kant on Respect (Achtung)* (Cambridge Elements, 2025年12月上线)提出第三条`compatibilist`途径，**仅核出版社摘要和书目，未读完整专著**。在SOURCE-REGISTER中登记K-SEC-13/14与原典K-PRI-13/14。
+- `FIRST-PROPOSITION-PROOF-OBLIGATIONS.json`把G-B2加为第三个二轮检查，四条需继续证明的桥全部open；旧R-B2与G-B1仍open，**现在3/7有二轮作者侧研究、0/7独立证明通过**。新增`validate_respect_causality.py`与`validate_proof_obligations.py`的G-B2防越级检查；作者侧直接远端JS检查了边数和解释状态，但**尚未在完整checkout执行Python或CI**。
+- 1785初版印页13–17的真实扫描仍未取得。1786第二版仅部分原版影像D3；独立哲学验收、视觉验收仍未完成；PR #38保持Draft，不合并，不改康德项目以外目录。
+- **下一次可以实质推进**：拿到Noller完整论文或Frierson/Sensen的正文直接比较理智主义与情感主义，或回到AA4:403/460检验“法则已定意志”与“敬重作为感受近因”是否可以多层因果共存。不要仅重新搜索已经发现过的初版书目。
+
+
+
 ## 2026-10-28 最新断点｜G-B1二轮实质性研究与Kahn 2026论文脚注3勘误
 
 - **纠正此前不完整的学术归纳**：Kahn在2026年Wiley开放全文[§3与脚注3](https://onlinelibrary.wiley.com/doi/10.1111/phin.70036)明说一次行动具有特殊道德价值 **当且仅当** 实际合乎义务C、且出于义务D，作者主张`W⇔(C∧D)`。之前仓库仅写必要方向，是遗漏充分性。**作者明确主张 ≠ 项目独立证明康德同意此充要式**。
