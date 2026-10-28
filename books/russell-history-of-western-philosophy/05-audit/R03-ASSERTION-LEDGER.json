@@ -1,0 +1,118 @@
+{
+  "batch": "R03",
+  "schema_version": "0.2",
+  "policy": "Original Russell first impression, Kant German A/B/AA original facsimile and independent review are not yet collated; positive converted PDF visual flags are not original-page authentication.",
+  "items": [
+    {
+      "claim_id": "R03-C01",
+      "witness_source_id": "S24",
+      "reformatted_russell_text_read": true,
+      "reformatted_pdf_visual_page_indices": [],
+      "russell_original_first_print_checked": false,
+      "kant_original_facsimile_collated": false,
+      "independent_content_review": false,
+      "conclusion_state": "provisional"
+    },
+    {
+      "claim_id": "R03-C02",
+      "witness_source_id": "S24",
+      "reformatted_russell_text_read": true,
+      "reformatted_pdf_visual_page_indices": [
+        465
+      ],
+      "russell_original_first_print_checked": false,
+      "kant_original_facsimile_collated": false,
+      "independent_content_review": false,
+      "conclusion_state": "provisional"
+    },
+    {
+      "claim_id": "R03-C03",
+      "witness_source_id": "S24",
+      "reformatted_russell_text_read": true,
+      "reformatted_pdf_visual_page_indices": [],
+      "russell_original_first_print_checked": false,
+      "kant_original_facsimile_collated": false,
+      "independent_content_review": false,
+      "conclusion_state": "provisional"
+    },
+    {
+      "claim_id": "R03-C04",
+      "witness_source_id": "S24",
+      "reformatted_russell_text_read": true,
+      "reformatted_pdf_visual_page_indices": [],
+      "russell_original_first_print_checked": false,
+      "kant_original_facsimile_collated": false,
+      "independent_content_review": false,
+      "conclusion_state": "provisional"
+    },
+    {
+      "claim_id": "R03-C05",
+      "witness_source_id": "S24",
+      "reformatted_russell_text_read": true,
+      "reformatted_pdf_visual_page_indices": [],
+      "russell_original_first_print_checked": false,
+      "kant_original_facsimile_collated": false,
+      "independent_content_review": false,
+      "conclusion_state": "provisional"
+    },
+    {
+      "claim_id": "R03-C06",
+      "witness_source_id": "S24",
+      "reformatted_russell_text_read": true,
+      "reformatted_pdf_visual_page_indices": [
+        467
+      ],
+      "russell_original_first_print_checked": false,
+      "kant_original_facsimile_collated": false,
+      "independent_content_review": false,
+      "conclusion_state": "provisional"
+    },
+    {
+      "claim_id": "R03-C07",
+      "witness_source_id": "S24",
+      "reformatted_russell_text_read": true,
+      "reformatted_pdf_visual_page_indices": [],
+      "russell_original_first_print_checked": false,
+      "kant_original_facsimile_collated": false,
+      "independent_content_review": false,
+      "conclusion_state": "provisional"
+    },
+    {
+      "claim_id": "R03-C08",
+      "witness_source_id": "S24",
+      "reformatted_russell_text_read": true,
+      "reformatted_pdf_visual_page_indices": [
+        467
+      ],
+      "russell_original_first_print_checked": false,
+      "kant_original_facsimile_collated": false,
+      "independent_content_review": false,
+      "conclusion_state": "provisional"
+    },
+    {
+      "claim_id": "R03-C09",
+      "witness_source_id": "S24",
+      "reformatted_russell_text_read": true,
+      "reformatted_pdf_visual_page_indices": [
+        463,
+        468
+      ],
+      "russell_original_first_print_checked": false,
+      "kant_original_facsimile_collated": false,
+      "independent_content_review": false,
+      "conclusion_state": "provisional"
+    },
+    {
+      "claim_id": "R03-C10",
+      "witness_source_id": "S24",
+      "reformatted_russell_text_read": true,
+      "reformatted_pdf_visual_page_indices": [
+        467
+      ],
+      "russell_original_first_print_checked": false,
+      "kant_original_facsimile_collated": false,
+      "independent_content_review": false,
+      "conclusion_state": "provisional"
+    }
+  ]
+}

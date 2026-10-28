@@ -1,0 +1,18 @@
+# 仅作用于本书目录。原典电子书/扫描/译本不得提交。
+01-sources/local/*
+!01-sources/local/.gitkeep
+01-sources/**/*.pdf
+01-sources/**/*.epub
+01-sources/**/*.mobi
+01-sources/**/*.azw*
+01-sources/**/*.djvu
+01-sources/**/*.cbz
+01-sources/**/*.ocr.txt
+01-sources/**/*.scan.txt
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+.env
+*.key
+*.pem

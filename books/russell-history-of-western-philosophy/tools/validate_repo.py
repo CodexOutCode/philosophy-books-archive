@@ -1,0 +1,228 @@
+#!/usr/bin/env python3
+"""Read-only repository structure and evidence-control checks; standard library only.
+
+Does not evaluate whether philosophical arguments are true, and never edits audits.
+"""
+from __future__ import annotations
+import json
+import hashlib
+import re
+import subprocess
+import sys
+from pathlib import Path
+from urllib.parse import unquote
+
+ROOT = Path(__file__).resolve().parents[1]
+VALID_CASE_STATUSES = {"planned", "in-progress", "blocked", "review", "merged"}
+VALID_WITNESS_STATES = {"bibliographic_only", "physical_pages_checked", "collated"}
+MD_LINK = re.compile(r"(?<!!)\[[^\]]+\]\(([^)]+)\)")
+BANNED_SUFFIX = {".pdf", ".epub", ".mobi", ".djvu", ".azw", ".azw3", ".cbz"}
+REQUIRED = [
+    "README.md", "BOOTSTRAP.md", "AGENTS.md", "00-control/CHARTER.md",
+    "00-control/FLOW.md", "00-control/TODO.md", "00-control/ACCEPTANCE.md",
+    "00-control/HANDOFF.md", "01-sources/EDITION-POLICY.md",
+    "01-sources/source_cards.json", "01-sources/versions.json",
+    "02-annotations/pilot_cases.json", "03-comparisons/METHOD.md",
+    "04-visuals/GENERATED-ARTIFACTS.json",
+    "03-comparisons/critical-appreciation/APPRAISAL-RUBRIC.md", "05-audit/PR-SAFETY.md",
+]
+
+
+def read_json(path: Path):
+    with path.open(encoding="utf-8") as handle:
+        return json.load(handle)
+
+
+def normalize_markdown_target(source: Path, target: str) -> Path | None:
+    t = target.strip().split(" ", 1)[0].strip("<>\"'").split("#", 1)[0].split("?", 1)[0]
+    if not t or t.startswith(("http:", "https:", "mailto:", "tel:", "data:", "#")):
+        return None
+    return (source.parent / unquote(t)).resolve()
+
+
+def validate(root: Path = ROOT) -> list[str]:
+    errors: list[str] = []
+    for name in REQUIRED:
+        if not (root / name).is_file():
+            errors.append(f"Missing required file: {name}")
+    if errors:
+        return errors
+    cards = read_json(root / "01-sources/source_cards.json")["cards"]
+    ids = [a.get("id") for a in cards]
+    if len(ids) != len(set(ids)) or any(not x for x in ids):
+        errors.append("Source cards: missing or duplicate IDs")
+    source_ids = set(ids)
+    versions = read_json(root / "01-sources/versions.json")["records"]
+    witness_ids = {x.get("id") for x in versions}
+    if len(witness_ids) != len(versions):
+        errors.append("Duplicate witness IDs")
+    for v in versions:
+        if v.get("status") not in VALID_WITNESS_STATES:
+            errors.append(f"Unknown witness state: {v.get('id')}")
+        if not set(v.get("source_ids", [])).issubset(source_ids):
+            errors.append(f"Missing source card in witness {v.get('id')}")
+        if v.get("status") == "bibliographic_only" and v.get("textual_variant_verified"):
+            errors.append(f"Bibliographic record falsely verifies text variants: {v.get('id')}")
+    cases = read_json(root / "02-annotations/pilot_cases.json")["cases"]
+    case_ids = [c.get("id") for c in cases]
+    if len(case_ids) != len(set(case_ids)):
+        errors.append("Duplicate case IDs")
+    for case in cases:
+        name = case.get("id")
+        if case.get("status") not in VALID_CASE_STATUSES:
+            errors.append(f"Invalid case status: {name}")
+        if case.get("russell_witness_id") not in witness_ids:
+            errors.append(f"Unknown Russell witness in: {name}")
+        if not set(case.get("source_ids", [])).issubset(source_ids):
+            errors.append(f"Unknown source ID in: {name}")
+        if case.get("status") in {"review", "merged"}:
+            if not case.get("russell_locator") or not case.get("primary_text_locator"):
+                errors.append(f"Unanchored reviewed or merged case: {name}")
+        for claim in case.get("verified_claims", []):
+            if not all(claim.get(k) for k in ("russell_locator", "evidence_source_id", "judgment", "review_note")):
+                errors.append(f"Unverifiable claim in: {name}")
+            if claim.get("evidence_source_id") not in source_ids:
+                errors.append(f"Unknown evidence source for claim in: {name}")
+    dossier_path = root / "02-annotations/R01-method-claims.json"
+    if dossier_path.is_file():
+        dossier = read_json(dossier_path)
+        claim_ids = [x.get("id") for x in dossier.get("claims", [])]
+        if not claim_ids or len(claim_ids) != len(set(claim_ids)):
+            errors.append("R01 claims missing or duplicate IDs")
+        for claim in dossier.get("claims", []):
+            if claim.get("status") not in {"provisional", "verified", "blocked"}:
+                errors.append(f"R01 claim invalid status: {claim.get('id')}")
+            if not set(claim.get("source_ids", [])).issubset(source_ids):
+                errors.append(f"R01 claim unknown sources: {claim.get('id')}")
+            for field in ("locator", "summary_zh", "strongest_reading", "critical_question", "positive_appraisal", "revision_trigger"):
+                if not claim.get(field):
+                    errors.append(f"R01 claim missing {field}: {claim.get('id')}")
+            if claim.get("status") == "verified":
+                errors.append(f"R01 verified claim requires independent print-witness audit: {claim.get('id')}")
+    r02_path = root / "02-annotations/R02-plato-claims.json"
+    if r02_path.is_file():
+        r02 = read_json(r02_path)
+        r02_claims = r02.get("claims", [])
+        claim_ids = [x.get("id") for x in r02_claims]
+        if not claim_ids or len(claim_ids) != len(set(claim_ids)):
+            errors.append("R02 claims missing or duplicate IDs")
+        for claim in r02_claims:
+            claim_id = claim.get("id")
+            if not claim_id or not claim_id.startswith("R02-C"):
+                errors.append(f"R02 invalid claim identifier: {claim_id}")
+            if claim.get("status") not in {"provisional", "blocked", "verified"}:
+                errors.append(f"R02 claim invalid status: {claim_id}")
+            if claim.get("status") == "verified":
+                errors.append(f"R02 verified claim requires independent print/primary-text audit: {claim_id}")
+            if not set(claim.get("source_ids", [])).issubset(source_ids):
+                errors.append(f"R02 claim unknown sources: {claim_id}")
+            for field in ("russell_locator", "primary_text_locator", "speaker",
+                          "russell_summary", "primary_findings", "strongest_reading",
+                          "logical_pressure", "historical_pressure", "positive_appraisal",
+                          "revision_trigger"):
+                if not claim.get(field):
+                    errors.append(f"R02 claim missing {field}: {claim_id}")
+    r03_path = root / "02-annotations/R03-kant-claims.json"
+    if r03_path.is_file():
+        r03 = read_json(r03_path)
+        r03_claims = r03.get("claims", [])
+        claim_ids = [x.get("id") for x in r03_claims]
+        if not claim_ids or len(claim_ids) != len(set(claim_ids)):
+            errors.append("R03 claims missing or duplicate IDs")
+        for claim in r03_claims:
+            claim_id = claim.get("id")
+            if not claim_id or not re.fullmatch(r"R03-C[0-9]{2}", claim_id):
+                errors.append(f"R03 invalid claim identifier: {claim_id}")
+            if claim.get("status") not in {"provisional", "blocked", "verified"}:
+                errors.append(f"R03 invalid claim status: {claim_id}")
+            if claim.get("status") == "verified":
+                errors.append(f"R03 independent A/B/AA and print-witness review required: {claim_id}")
+            if not set(claim.get("source_ids", [])).issubset(source_ids):
+                errors.append(f"R03 claim unknown sources: {claim_id}")
+            if "S24" not in claim.get("source_ids", []):
+                errors.append(f"R03 claim lacks Russell reading witness S24: {claim_id}")
+            for field in ("focus", "russell_locator", "primary_text_locator", "primary_work",
+                          "citation_system", "russell_summary", "primary_findings",
+                          "strongest_reading", "logical_pressure", "historical_pressure",
+                          "positive_appraisal", "revision_trigger"):
+                if not claim.get(field):
+                    errors.append(f"R03 claim missing {field}: {claim_id}")
+            expected = {"KrV":"AB", "Groundwork":"AA", "Perpetual_Peace":"AA", "Critique_Practical_Reason":"AA", "multiple_Kant_works":"AB_and_AA"}
+            if expected.get(claim.get("primary_work")) != claim.get("citation_system"):
+                errors.append(f"R03 work and reference system mismatch: {claim_id}")
+            if claim.get("primary_work") == "Groundwork" and re.search(r"\b(?:A|B)[0-9]{1,4}\b", claim.get("primary_text_locator", "")):
+                errors.append(f"R03 Groundwork improperly uses Critique A/B location: {claim_id}")
+    r03_ledger_path = root / "05-audit/R03-ASSERTION-LEDGER.json"
+    if r03_path.is_file() and r03_ledger_path.is_file():
+        ledger = read_json(r03_ledger_path)
+        entries = ledger.get("items", [])
+        ledger_ids = [item.get("claim_id") for item in entries]
+        if set(ledger_ids) != set(claim_ids) or len(ledger_ids) != len(set(ledger_ids)):
+            errors.append("R03 evidence ledger must map 1:1 to claims")
+        for item in entries:
+            claim_id = item.get("claim_id", "<missing>")
+            if item.get("witness_source_id") != "S24" or item.get("conclusion_state") != "provisional":
+                errors.append(f"R03 ledger witness/status mismatch: {claim_id}")
+            for name in ("russell_original_first_print_checked", "kant_original_facsimile_collated", "independent_content_review"):
+                if item.get(name) is not False:
+                    errors.append(f"R03 ledger unverified promotion: {claim_id} {name}")
+            pages = item.get("reformatted_pdf_visual_page_indices")
+            if not isinstance(pages, list) or len(pages) != len(set(pages)) or any(not isinstance(x, int) or x < 0 for x in pages):
+                errors.append(f"R03 ledger invalid PDF visual page indices: {claim_id}")
+            if item.get("reformatted_russell_text_read") is not True:
+                errors.append(f"R03 ledger unsupported Russell read flag: {claim_id}")
+    elif r03_path.is_file():
+        errors.append("R03 missing evidence ledger")
+    for md in root.rglob("*.md"):
+        if ".git" in md.parts:
+            continue
+        content = md.read_text(encoding="utf-8")
+        for target in MD_LINK.findall(content):
+            resolved = normalize_markdown_target(md, target)
+            if resolved is not None and not resolved.is_file() and not resolved.is_dir():
+                errors.append(f"Broken local link {md.relative_to(root)} -> {target}")
+            if resolved is not None and root != resolved and root not in resolved.parents:
+                errors.append(f"Link escapes repository {md.relative_to(root)} -> {target}")
+    try:
+        tracked = subprocess.run(["git", "ls-files", "-z"], cwd=root, capture_output=True, check=True).stdout.decode().split("\0")
+    except (OSError, subprocess.CalledProcessError):
+        tracked = []
+    if not tracked:
+        tracked = [str(x.relative_to(root)) for x in root.rglob("*") if x.is_file() and ".git" not in x.parts and "sources/local" not in str(x.relative_to(root))]
+    artifacts = read_json(root / "04-visuals/GENERATED-ARTIFACTS.json")["items"]
+    approved_artifacts = {a.get("path"): a for a in artifacts}
+    if len(approved_artifacts) != len(artifacts):
+        errors.append("Generated artifact paths must be unique")
+    for rel, a in approved_artifacts.items():
+        if not rel or not rel.startswith("04-visuals/") or not rel.lower().endswith(".pdf"):
+            errors.append(f"Invalid generated artifact path: {rel}")
+            continue
+        target = (root / rel).resolve()
+        if root not in target.parents or not target.is_file():
+            errors.append(f"Missing or outside-repo generated artifact: {rel}")
+        elif hashlib.sha256(target.read_bytes()).hexdigest() != a.get("sha256"):
+            errors.append(f"Generated artifact hash mismatch: {rel}")
+        if not a.get("rights") or not a.get("description") or not (root / a.get("generated_by", "__missing__")).is_file():
+            errors.append(f"Generated artifact needs rights, description and existing generator: {rel}")
+    for name in tracked:
+        if not name:
+            continue
+        p = Path(name)
+        if p.suffix.lower() in BANNED_SUFFIX and not (p.suffix.lower() == ".pdf" and name in approved_artifacts):
+            errors.append(f"Binary book or unregistered PDF forbidden in tracked files: {name}")
+        if str(p).startswith("01-sources/local/") and name != "01-sources/local/.gitkeep":
+            errors.append(f"Local copyrighted source must not be tracked: {name}")
+        if p.name in {".env", "id_rsa", "id_ed25519"}:
+            errors.append(f"Credential-like tracked file: {name}")
+    return errors
+
+
+if __name__ == "__main__":
+    failures = validate()
+    for f in failures:
+        print("ERROR:", f, file=sys.stderr)
+    if failures:
+        print(f"{len(failures)} failure(s)", file=sys.stderr)
+        sys.exit(1)
+    print("PASS: repository structure, local links, source refs, witness flags, pilot status and prohibited tracks")
+    print("LIMIT: this is structural validation, not philosophical peer review, copyright clearance or remote PR verification")

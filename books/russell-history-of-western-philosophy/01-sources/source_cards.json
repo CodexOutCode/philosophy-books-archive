@@ -1,0 +1,385 @@
+{
+  "schema_version": "0.1",
+  "cards": [
+    {
+      "id": "S01",
+      "type": "publisher",
+      "url": "https://www.simonandschuster.com/books/History-of-Western-Philosophy/Bertrand-Russell/9780671201586",
+      "access": "metadata",
+      "supports": "1945 bibliography and publisher chapter-count description",
+      "does_not_support": "verbatim chapter passages or exact pagination"
+    },
+    {
+      "id": "S02",
+      "type": "library_catalog",
+      "url": "https://openlibrary.org/books/OL58871315M/A_History_of_Western_Philosophy",
+      "access": "metadata",
+      "supports": "1945 edition and catalog links",
+      "does_not_support": "verified full-text access or legal resale rights"
+    },
+    {
+      "id": "S03",
+      "type": "library_catalog",
+      "url": "https://catalogue.nli.ie/Record/vtls000459004/StaffViewMARC",
+      "access": "metadata",
+      "supports": "1946 London edition bibliographic details",
+      "does_not_support": "textual variants"
+    },
+    {
+      "id": "S04",
+      "type": "publisher",
+      "url": "https://www.routledge.com/A-History-of-Western-Philosophy/Bertrand-Russell/p/book/9780415325059",
+      "access": "metadata",
+      "supports": "current edition three-book seven-part headings",
+      "does_not_support": "1945 edition exact wording"
+    },
+    {
+      "id": "S05",
+      "type": "bibliography",
+      "url": "https://books.google.com/books/about/A_History_of_Western_Philosophy_and_Its.html?id=QcayAAAAIAAJ",
+      "access": "metadata",
+      "supports": "1945 title and publisher metadata",
+      "does_not_support": "full original passage collation"
+    },
+    {
+      "id": "S06",
+      "type": "scholarly_study",
+      "url": "https://mulpress.mcmaster.ca/russelljournal/article/download/4069/4493/11384",
+      "access": "abstract_or_candidate",
+      "supports": "topic and potential reception research",
+      "does_not_support": "specific review interpretations not read in full"
+    },
+    {
+      "id": "S07",
+      "type": "scholarly_study",
+      "url": "https://www.tandfonline.com/doi/full/10.1080/09608788.2023.2188898",
+      "access": "abstract_or_candidate",
+      "supports": "question about boundaries of western philosophy historiography",
+      "does_not_support": "proof Russell was simply wrong"
+    },
+    {
+      "id": "S08",
+      "type": "contemporary_review",
+      "url": "https://doi.org/10.1086/ahr/51.3.485",
+      "access": "metadata",
+      "supports": "existence and bibliographic date of 1946 review",
+      "does_not_support": "opinion of reviewer without full text"
+    },
+    {
+      "id": "S09",
+      "type": "scholarly_study",
+      "url": "https://anthonygottlieb.com/bertrand-russell-as-a-historian-of-philosophy/",
+      "access": "full_html_read",
+      "supports": "Author-hosted essay on intellectual context, interpretive strengths and criticisms; secondary assessment only",
+      "does_not_support": "A proved factual error in Russell without independent original and countertext checks"
+    },
+    {
+      "id": "S10",
+      "type": "legal_guidance",
+      "url": "https://www.copyright.gov/help/faq/faq-duration.html",
+      "access": "metadata",
+      "supports": "general copyright-duration policy",
+      "does_not_support": "a definite copyright status for this 1945 book"
+    },
+    {
+      "id": "M01",
+      "type": "method_provenance",
+      "url": "https://github.com/Urizums/edit-Philosophy-book-adaptation/blob/main/books/le-bon-1895/00-control/CHARTER.md",
+      "access": "read",
+      "supports": "source project research governance",
+      "does_not_support": "any Russell historical claim"
+    },
+    {
+      "id": "M02",
+      "type": "method_provenance",
+      "url": "https://github.com/Urizums/edit-Philosophy-book-adaptation/blob/main/books/le-bon-1895/03-comparisons/METHODS-AND-CONTRIBUTIONS.md",
+      "access": "read",
+      "supports": "argument charity and modern evidence separation",
+      "does_not_support": "modern empirical validation of Russell"
+    },
+    {
+      "id": "M03",
+      "type": "method_provenance",
+      "url": "https://github.com/Urizums/edit-Philosophy-book-adaptation/blob/main/books/le-bon-1895/05-audit/REVIEW-INTEGRATION.md",
+      "access": "read",
+      "supports": "local versus remote audits and snapshot traceability",
+      "does_not_support": "Russell textual accuracy"
+    },
+    {
+      "id": "S11",
+      "type": "online_transcription",
+      "url": "https://studylib.net/doc/26033720/history-of-western-philosophy",
+      "access": "preface_and_intro_read",
+      "supports": "This repost identifies Simon & Schuster and Fourth Printing, and visibly contains a Preface beginning with a statement of aims, plus an Introduction. The text was read in its web transcription only.",
+      "does_not_support": "1945 first-printing identity, page-image verification, reproduction rights, or conclusion that this text equals the 1946 edition",
+      "read_scope": "PREFACE through INTRO opening and selected continuing paragraphs; web line offsets are unstable"
+    },
+    {
+      "id": "S12",
+      "type": "online_transcription",
+      "url": "https://somacles.wordpress.com/2009/06/10/preface-and-introduction-from-bertrand-russell%C2%B4s-history-of-western-philosophy/",
+      "access": "preface_and_intro_read",
+      "supports": "A distinct circulated Preface wording beginning with discussion of an apology and specialist knowledge, followed by discussion of effects and causes.",
+      "does_not_support": "specific edition attribution or proof of the direction/date of textual revision",
+      "read_scope": "PREFACE in full and opening of INTRO as presented on 2009-06-10 repost"
+    },
+    {
+      "id": "S13",
+      "type": "specialist_encyclopedia",
+      "url": "https://plato.stanford.edu/entries/russell/",
+      "access": "bibliography_checked",
+      "supports": "1945 US, 1946 London, 1961 revised edition as distinct bibliographical landmarks",
+      "does_not_support": "which precise Preface wording occurs in which printing"
+    },
+    {
+      "id": "S14",
+      "type": "scholarly_interpretation",
+      "url": "https://anthonygottlieb.com/bertrand-russell-as-a-historian-of-philosophy/",
+      "access": "full_html_read",
+      "supports": "Gottlieb 2008 author-provided essay supplies explicitly evaluative historical interpretation and examples for targeted verification",
+      "does_not_support": "automatic truth of Gottlieb judgements, or independent proof of the historical material recounted by him"
+    },
+    {
+      "id": "S15",
+      "type": "bibliographic_study_candidate",
+      "url": "https://www.researchgate.net/publication/254621488_A_Bibliographical_Index_to_Bertrand_Russell%27s_A_History_of_Western_Philosophy",
+      "access": "search_excerpt_only",
+      "supports": "Evidence of bibliographic research into corrections and edition states; prompts collation of later impressions and 1961 reset",
+      "does_not_support": "complete revision chronology or specific variant proof without full article and physical editions"
+    },
+    {
+      "id": "S16",
+      "type": "critical_online_text",
+      "url": "https://plato.johnhboyer.com/Republic/book/3/",
+      "access": "target_passages_read",
+      "supports": "Republic III 414c–415d: civic founding myth, metal classes and exceptional reassignment; paired ancient Greek / Shorey English",
+      "does_not_support": "general scholarly consensus, complete manuscript apparatus, or proof of Plato authorial endorsement of every dialogue assertion",
+      "read_scope": "III 413d–415d and 416e–417b; online paragraph anchors"
+    },
+    {
+      "id": "S17",
+      "type": "critical_online_text",
+      "url": "https://plato.johnhboyer.com/Republic/book/4/",
+      "access": "target_passages_read",
+      "supports": "Republic IV 433a–434e: each doing own work, civic analogy and tentative qualification",
+      "does_not_support": "a complete explanation of virtue without Books I–X",
+      "read_scope": "IV 433a–434e"
+    },
+    {
+      "id": "S18",
+      "type": "critical_online_text",
+      "url": "https://plato.johnhboyer.com/Republic/book/5/",
+      "access": "target_passages_read",
+      "supports": "Republic V 455d–456e, 459d–461d, 473d–474c: women, marriage selection, offspring and philosopher-rule",
+      "does_not_support": "simple biological or legal equivalence between ancient and modern institutions",
+      "read_scope": "V 455d–456e, 459d–461d, 473d–474c"
+    },
+    {
+      "id": "S19",
+      "type": "critical_online_text",
+      "url": "https://plato.johnhboyer.com/Republic/book/7/",
+      "access": "target_passages_read",
+      "supports": "Republic VII 519c–521c: compelled rule, service of whole city, reluctance to take office",
+      "does_not_support": "a proof that such rulers can be identified and checked in a real city",
+      "read_scope": "VII 519c–521c"
+    },
+    {
+      "id": "S20",
+      "type": "specialist_encyclopedia",
+      "url": "https://plato.stanford.edu/archives/spr2025/entries/plato-ethics-politics/",
+      "access": "full_html_target_sections_read",
+      "supports": "The central ethical question, city/soul strategy, contested political readings, women/totalitarianism as conditional labels",
+      "does_not_support": "definitive judgement of every Platonic passage or Russell’s source-history",
+      "read_scope": "Introduction, politics section 4 and 6; spring 2025 frozen archive"
+    },
+    {
+      "id": "S21",
+      "type": "specialist_encyclopedia",
+      "url": "https://plato.stanford.edu/entries/callicles-thrasymachus/",
+      "access": "target_section_read",
+      "supports": "Three not obviously coextensive Thrasymachus theses and scholarly dispute over their consistency",
+      "does_not_support": "the historical Thrasymachus’ independent actual teaching beyond Plato’s portrait",
+      "read_scope": "Thrasymachus segment and claims discussion; accessed 2026-10-28"
+    },
+    {
+      "id": "S22",
+      "type": "specialist_encyclopedia",
+      "url": "https://iep.utm.edu/republic/",
+      "access": "target_section_read",
+      "supports": "Book V marriage lottery and primary dialogue overview as a secondary cross-check",
+      "does_not_support": "a primary edition witness or certainty of one final reading of the Republic",
+      "read_scope": "sections on women, communal family and offspring"
+    },
+    {
+      "id": "S23",
+      "type": "primary_edition_catalog",
+      "url": "https://atlas.perseus.tufts.edu/library/urn%3Acts%3AgreekLit%3Atlg0059.tlg030/",
+      "access": "edition_descriptions_read",
+      "supports": "identification of Greek Burnet 1905 and Shorey English 1935–37 text witnesses",
+      "does_not_support": "direct authentication of John Boyer site against printed primary pages",
+      "read_scope": "two edition metadata entries"
+    },
+    {
+      "id": "S24",
+      "type": "online_reformatted_text",
+      "url": "https://russell-j.com/cool/HWP_1945.pdf",
+      "access": "selected_chapter_read_pdf_text_and_4_pages_visual",
+      "supports": "Russell Book III, Part II, Ch. XX, printed-page labels 701–718 in third-party PDF derived with PDFCROWD; screenshots of converted PDF pages 464, 466, 467, 471",
+      "does_not_support": "not a scan of first printing; no page-image authentication of 1945/1946; do not redistribute full copyrighted text",
+      "read_scope": "PDF pages 461–472 chapter text inspected through extraction, visually sampled 464/466/467/471"
+    },
+    {
+      "id": "S25",
+      "type": "scholarly_original_editions",
+      "url": "https://kant.bbaw.de/de/abt-i/die-drei-kritiken",
+      "access": "bibliography_and_A_B_facs_intro",
+      "supports": "BBAW identifies Kant original 1781 A and revised 1787 B editions, facsimile entrances and comparative program",
+      "does_not_support": "cannot assert a specific variant until original page images collated",
+      "read_scope": "edition descriptions and facsimile gateways"
+    },
+    {
+      "id": "S26",
+      "type": "primary_transcription_A",
+      "url": "https://www.gutenberg.org/cache/epub/6342/pg6342.html",
+      "access": "target_section_and_index_read",
+      "supports": "Kant 1781 A German transcription; table of judgments, analytic/synthetic and causality context",
+      "does_not_support": "not 1787 B version, may not preserve historical page layout; do not invent dual A/B quotes",
+      "read_scope": "1781 contents and key loci, no actual full-page German facsimile collation"
+    },
+    {
+      "id": "S27",
+      "type": "primary_translation_excerpt",
+      "url": "https://web.stanford.edu/class/history34q/readings/Kant/CritiqueLogicCategories.html",
+      "access": "target_sections_read",
+      "supports": "Kant Critique of Pure Reason: sensibility/understanding, table of logical functions in judgments, derived category table",
+      "does_not_support": "no A/B diplomatic collation; translated excerpt contains editorial pagination",
+      "read_scope": "transcendental logic introduction + analytic of concepts tables"
+    },
+    {
+      "id": "S28",
+      "type": "specialist_encyclopedia",
+      "url": "https://plato.stanford.edu/entries/kant/",
+      "access": "sections_2_3_read",
+      "supports": "Kantian synthetic a priori and transcendental idealism; two-objects vs two-aspects readings, transcendental affection problem",
+      "does_not_support": "no scholarly consensus resolving textual conflict; not original Kant quotation",
+      "read_scope": "sections on critical philosophy, transcendental idealism and competing interpretations"
+    },
+    {
+      "id": "S29",
+      "type": "specialist_encyclopedia",
+      "url": "https://plato.stanford.edu/entries/kant-mathematics/",
+      "access": "section_2_read",
+      "supports": "B14/B19, A716–717/B744–745 and nontrivial role of constructions in Kant on geometry",
+      "does_not_support": "cannot prove all formal geometry analytic or Kant rescued by modern geometry",
+      "read_scope": "sections 2.1–2.3 and 3"
+    },
+    {
+      "id": "S30",
+      "type": "specialist_encyclopedia",
+      "url": "https://plato.stanford.edu/entries/kant-moral/",
+      "access": "sections_2_4_5_read",
+      "supports": "Groundwork 4:421–429: CI formulations, duty, suicide/false-promise maxims and debate",
+      "does_not_support": "an academic interpretive account not final determination of moral sufficiency",
+      "read_scope": "sections 2/4/5"
+    },
+    {
+      "id": "S31",
+      "type": "specialist_encyclopedia",
+      "url": "https://plato.stanford.edu/entries/kant-conceptualism/",
+      "access": "section_5_read",
+      "supports": "A50–51/B74–75 and disputes over conceptual content versus nonconceptual intuition",
+      "does_not_support": "cannot claim intuitions always exist without concept or necessarily do not",
+      "read_scope": "key discussion about blindness of intuition"
+    },
+    {
+      "id": "S32",
+      "type": "primary_translation_excerpt",
+      "url": "https://web.stanford.edu/class/history34q/readings/Kant/CritiquePrincples.html",
+      "access": "second_analogy_section_read",
+      "supports": "Kant Second Analogy, cause-effect in alterations; translated excerpt",
+      "does_not_support": "no original A-page visual collation or full manuscript apparatus",
+      "read_scope": "Second Analogy and objective succession"
+    },
+    {
+      "id": "S33",
+      "type": "original_edition_bibliography",
+      "url": "https://kant.bbaw.de/de/akademieausgabe/werke",
+      "access": "volume_iii_iv_v_entries_read",
+      "supports": "BBAW original-work bibliography: Groundwork (1785), practical Critique (1788), Metaphysics of Morals (1797)",
+      "does_not_support": "does not show which printing or Russell source introduced the dating mistakes",
+      "read_scope": "Akademie volumes III, IV, V, VI"
+    },
+    {
+      "id": "S34",
+      "type": "scholarly_article",
+      "url": "https://www.cambridge.org/core/journals/kantian-review/article/kant-on-despondent-moral-failure/D57436F0B1B2BAE1F9DC8BBE727379C7",
+      "access": "online_excerpt_read",
+      "supports": "scholarly discussion of Kant Groundwork 4:422 and 4:429 suicide example and dispute",
+      "does_not_support": "the excerpt cannot establish scholarly agreement or moral soundness",
+      "read_scope": "article visible abstract and quoted passages"
+    },
+    {
+      "id": "S35",
+      "type": "scholarly_book_chapter_abstract",
+      "url": "https://academic.oup.com/book/2912/chapter-abstract/143554024",
+      "access": "abstract_only",
+      "supports": "Second Analogy studies distinguish subjective succession from objective event sequence",
+      "does_not_support": "abstract is not the full argument",
+      "read_scope": "book chapter abstract only"
+    },
+    {
+      "id": "S36",
+      "type": "primary_early_translation",
+      "url": "https://www.gutenberg.org/files/50922/50922-h/50922-h.htm",
+      "access": "first_definitive_article_read",
+      "supports": "Kant Toward Perpetual Peace: republican versus democratic are two non-identical state classification axes; English translated public-domain transcription",
+      "does_not_support": "Neither 1795 German facsimile nor proof that Kant consistently supports modern representative democracy",
+      "read_scope": "First Definitive Article, republic, representative government, democracy as despotism"
+    },
+    {
+      "id": "S37",
+      "type": "specialist_encyclopedia",
+      "url": "https://plato.stanford.edu/archives/sum2026/entries/kant-social-political/",
+      "access": "political_constitution_section_read",
+      "supports": "Kant distinguishes form of sovereignty from form of government, republicanism from democracy and political self-government",
+      "does_not_support": "Does not settle every interpretation or prove Russell intentionally equivocated",
+      "read_scope": "sections on forms of government and Toward Perpetual Peace, Summer 2026 frozen snapshot"
+    },
+    {
+      "id": "S38",
+      "type": "primary_early_translation",
+      "url": "https://www.gutenberg.org/files/5683/5683-h/5683-h.htm",
+      "access": "postulates_section_read",
+      "supports": "Critique of Practical Reason Book II Ch II sec VI distinguishes practical postulates from theoretical dogmas",
+      "does_not_support": "Not original German AA page facsimile, and not a complete comparison with Russell",
+      "read_scope": "VI Of the Postulates of Pure Practical Reason Generally, Abbott English translation"
+    },
+    {
+      "id": "S39",
+      "type": "specialist_encyclopedia",
+      "url": "https://plato.stanford.edu/entries/kant/",
+      "access": "postulates_section_read",
+      "supports": "God and immortality as practically justified belief, not proofs of speculative knowledge; freedom has distinct treatment",
+      "does_not_support": "Not a replacement for Kant AA volume V primary text or definitive resolution of postulates",
+      "read_scope": "Section 6.2 and transcendental idealism framing"
+    },
+    {
+      "id": "S40",
+      "type": "specialist_encyclopedia",
+      "url": "https://plato.stanford.edu/entries/kant-judgment/",
+      "access": "table_of_judgments_section_read",
+      "supports": "A70/B95 logical forms of judging, A80/B106 table of categories; distinguish judging and inference",
+      "does_not_support": "Cannot show which printed Russell impression introduced the syllogism wording",
+      "read_scope": "Table of Judgments section 2.1.1"
+    },
+    {
+      "id": "S41",
+      "type": "original_bibliography",
+      "url": "https://kant-digital.bbaw.de/Herder/Intro/Bibliography2.htm",
+      "access": "publication_year_entries_read",
+      "supports": "Kant Groundwork 1785, Critique of Practical Reason 1788, Metaphysics of Morals 1797",
+      "does_not_support": "Does not independently verify Russell 1945 first impression wording",
+      "read_scope": "Original works bibliography entries for 1781/1787/1785/1788/1797"
+    }
+  ]
+}

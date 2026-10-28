@@ -1,0 +1,152 @@
+{
+  "schema_version": "0.1",
+  "batch": "R02",
+  "status": "research_draft_transcription_primary_passages_read_independent_audit_pending",
+  "witness_policy": "S11 is a web transcription self-identified as a fourth printing; printed page numbers are transcription-visible, not image-verified. All cards provisional; primary passages are keyed to standard Stephanus references. No long source extracts copied.",
+  "claims": [
+    {
+      "id": "R02-C01",
+      "status": "provisional",
+      "focus": "研究问题与乌托邦不是同一层",
+      "russell_locator": "S11: Book I, Part II, ch XIV, opening, transcription printed -108-, web lines 3430–3443",
+      "primary_text_locator": "Republic II 368c–369a; IV 434d–435a; IV 443c–444a",
+      "speaker": "Socrates as dialogue speaker; Russell narrates a condensed explanatory scheme",
+      "russell_summary": "罗素承认《理想国》以界定正义为名，并将城邦尺度当作识别个人正义的途径；之后采用三段式梗概组织柏拉图篇章。",
+      "primary_findings": "SEP将全书驱动问题界定为正义生活是否更好；城邦正义探讨既是政治设计，又是通向灵魂结构的论证策略。已核 IV 434d–434e 明言若个人层面不符还须重查。",
+      "strongest_reading": "罗素的章节拆分有导读价值，不能据此指控他全然忽视伦理主旨。",
+      "logical_pressure": "“以界定正义为名”是否把核心伦理问题降格为名义上的开场？评价须和其下文实际展开的个人灵魂议题对照。",
+      "historical_pressure": "同时比较《理想国》整体与他专章《理念论》，不能只抽取乌托邦开场。",
+      "positive_appraisal": "从公共制度进入灵魂的导读结构清楚，读者可快速辨认争点。",
+      "revision_trigger": "补读罗素第 XV–XVIII 章、对照《理想国》全书伦理论证后，确定“nominal”的精确语气与失真程度。",
+      "source_ids": [
+        "S11",
+        "S17",
+        "S20"
+      ]
+    },
+    {
+      "id": "R02-C02",
+      "status": "provisional",
+      "focus": "正义分工与阶层升降",
+      "russell_locator": "S11: ch XIV, transcribed printed -108-, -113- to -115-, web lines 3445–3455 and 3611–3643",
+      "primary_text_locator": "Republic III 414c–415d; IV 433a–434e",
+      "speaker": "Socrates; Russell adds his own analysis of modern equality and governing classes",
+      "russell_summary": "罗素指出按角色分工的正义可以容许权力不平等，也明确写出出生阶级之外的升降例外。",
+      "primary_findings": "III 415b–c 明确容许不同等级后代调升或调降；IV 433a 先提出每人做其适合之事，434d–e 又以个人层面检验此界定。",
+      "strongest_reading": "原典确实具有等级秩序和职业分工主张，罗素的制度性担忧有真实文本基础。",
+      "logical_pressure": "从“全体分工有序”到“各阶层角色判定可靠”缺少独立识别准则；罗素指出风险成立，却不能用纯粹世袭无例外代替原书。",
+      "historical_pressure": "“justice”在希腊语义、政治与心理用法间转换；不能把现代平权法概念无注释强加给原文。",
+      "positive_appraisal": "罗素问“谁有权判定个人的工作”，把抽象美德定义变为可检验的制度争议。",
+      "revision_trigger": "若对 IV 443c–444a 与阶级升降机制的全章阅读显示罗素已充分处理灵魂正义，缩减“遗漏伦理”批评。",
+      "source_ids": [
+        "S11",
+        "S16",
+        "S17",
+        "S20"
+      ]
+    },
+    {
+      "id": "R02-C03",
+      "status": "provisional",
+      "focus": "高贵谎言与哲学教育",
+      "russell_locator": "S11: ch XIV, transcribed printed -112- to -113-, web lines 3566–3589",
+      "primary_text_locator": "Republic III 414b–415d; III 416e–417b",
+      "speaker": "Socrates introduces and hesitates over a civic falsehood; Glaucon replies; Russell gives an explicit critical judgement",
+      "russell_summary": "罗素将金银铜铁的建国神话视为政府有意塑造信念的工具，并批评对这种神话的强制服从与哲学教育的理性精神冲突。",
+      "primary_findings": "III 414c 明言提议一种为政体服务的谎言，且先尝试说服统治者；415b–c 写阶层升降例外，神话目标包含共同体兄弟关系及城市防卫。",
+      "strongest_reading": "政体以官方虚构正当化等级具有严重认知/政治代价；罗素的自我矛盾质疑不是仅凭现代偏好。",
+      "logical_pressure": "由“建国故事有政治功能”到“所有接受者都被剥夺哲学理性”需要区分受教群体、时间、可知性和是否被要求信为实证。",
+      "historical_pressure": "“高贵的谎言”与寓言/神话教育之间的边界应参考希腊语 pseudos 的实际对话用法，不直接套现代宣传术语。",
+      "positive_appraisal": "罗素把真理与教化的制度张力显露出来，是值得保存的批评问题。",
+      "revision_trigger": "核 III 382a–d 的说谎分类及相关古希腊语词再判断“强制欺骗”边界。",
+      "source_ids": [
+        "S11",
+        "S16",
+        "S20",
+        "S23"
+      ]
+    },
+    {
+      "id": "R02-C04",
+      "status": "provisional",
+      "focus": "女性共同教育不等全面性别平等",
+      "russell_locator": "S11: ch XIV, transcribed printed -111-, web lines 3525–3533",
+      "primary_text_locator": "Republic V 451d–456e, especially 455d–455e",
+      "speaker": "Socrates defends women guardian training while retaining a general sex comparison; Russell expresses a broad equality summary",
+      "russell_summary": "罗素注意到女性参与统治/军事教育的突破，但其“各方面完全平等”的梗概可能比原文更强。",
+      "primary_findings": "V 455e 同时断定男女可按天赋参与城邦各项活动，并笼统称女性在每项活动中弱于男性；现有学术解释对此是否属于本质判断存在争论。",
+      "strongest_reading": "强调女性与男性同受相关教育、可做护卫者，确实是柏拉图对古典性别分工的显著偏离。",
+      "logical_pressure": "机会/职责准入不等对所有能力的等值陈述；不能用一处生物普遍断言抹掉政治准入突破，也不能用突破抹掉偏见。",
+      "historical_pressure": "不把现代 feminism 标签当作古希腊作者的自我命名；须区分卫士阶层和全城妇女。",
+      "positive_appraisal": "罗素没有掩去柏拉图制度设计中对女性的开放性，这也是善意转述的重要证据。",
+      "revision_trigger": "读全 V 451–457 和 Russell 邻段后重估其“完全平等”是否只是政治职责的语境缩写。",
+      "source_ids": [
+        "S11",
+        "S18",
+        "S20"
+      ]
+    },
+    {
+      "id": "R02-C05",
+      "status": "provisional",
+      "focus": "婚育抽签与婴儿处置的文字精度",
+      "russell_locator": "S11: ch XIV, transcribed printed -111- to -112-, web lines 3534–3565",
+      "primary_text_locator": "Republic V 459d–460d, 461b–461d",
+      "speaker": "Socrates proposes secret reproductive selection; Russell paraphrases the administrative policy",
+      "russell_summary": "罗素叙述统治者干预配偶选择、借抽签掩饰选择、使儿童不知亲生父母，并将特定年龄外生育与流产/弃婴写得很强。",
+      "primary_findings": "V 459d–460a 有选配及操纵抽签；460c 有将某些婴儿秘密藏匿/排除，具体处置方式仍需译法审慎；461c 明言年龄限外的怀孕应尽量避免出生、出生后不予养育。",
+      "strongest_reading": "罗素关于生殖权受制度操控的批判有高度贴近的一手依据，不应因现代道德不适而否认原文。",
+      "logical_pressure": "需细分“不予养育”“藏匿处置”“必须堕胎或杀婴”三种强度，不能将推论与原典明言混为同义。",
+      "historical_pressure": "注意所谓 “eugenic principles” 是罗素的现代分析术语，不可说柏拉图使用了这个现代词。",
+      "positive_appraisal": "对婚育仪式和实际选择机制的揭露使理想秩序之代价可见。",
+      "revision_trigger": "对照希腊语 460c 与 461c、古代婴儿弃养惯例研究，修订强制方式的断言。",
+      "source_ids": [
+        "S11",
+        "S18",
+        "S22",
+        "S23"
+      ]
+    },
+    {
+      "id": "R02-C06",
+      "status": "provisional",
+      "focus": "哲人统治与反权力滥用论证",
+      "russell_locator": "S11: ch XIII transcribed printed -106- to -107-, lines 3400–3428; ch XIV -114-, lines 3624–3632; ch XV opening -119-",
+      "primary_text_locator": "Republic V 473c–474c; VII 519c–521c; I 347b–347d",
+      "speaker": "Russell is arguing for a modern democracy rather than merely summarizing Plato; Socrates supplies public-service duty for trained philosophers",
+      "russell_summary": "罗素区分“是否有治理智慧”与“制度能否把权力交给真正明智而愿为公众服务的人”，以选择标准和利益冲突反对不受约束的贤人统治。",
+      "primary_findings": "V 473d 主张权力与哲学结合；VII 519d–520e 明言哲人应回城服务并非为自身快乐，VII 521a 则要求不爱权位者治理；原典并非简单的“贪权哲人”图像。",
+      "strongest_reading": "罗素并非驳倒专家知识存在，而是指出认证、激励、监督的制度难题；就政治合法性而言，这是独立且严肃的质疑。",
+      "logical_pressure": "“不存在一个不会出错的筛选程序”不足以推“民主必最优”；需界定民主制度的纠错机制与其他制度的比较准则。",
+      "historical_pressure": "不要把 1945 年自由民主的制度论辩误装成公元前四世纪人物已有的用语。",
+      "positive_appraisal": "把哲学的真理主张转入可治理性与制度可问责性，是本章最强思想贡献之一。",
+      "revision_trigger": "进一步读 VII 教育历程与 Plato Laws，并查Russell是否在后文比较民主机制，修正民主结论的充分性。",
+      "source_ids": [
+        "S11",
+        "S18",
+        "S19",
+        "S20"
+      ]
+    },
+    {
+      "id": "R02-C07",
+      "status": "provisional",
+      "focus": "色拉叙马霍斯：文本反驳与最强反驳是否一致",
+      "russell_locator": "S11: ch XIV, transcribed printed -116- to -118-, web lines 3680–3723",
+      "primary_text_locator": "Republic I 338c–343c, 344a–c, 347a–d, 352a–354c; VI 498d",
+      "speaker": "Thrasymachus is a dialogue opponent, not Plato’s mouthpiece; Russell judges Socrates’ handling of the objection",
+      "russell_summary": "罗素称苏格拉底对“强者利益”立场的反驳带有诡辩，认为其政治伦理挑战没有获得公正对待。",
+      "primary_findings": "Thrasymachus在 I 338c、339b、343c 分别诉诸强者利益、服从法律及他人利益；不同命题间存在解释争论，苏格拉底先以统治者可能犯错挑战，而不能直接涵盖所有强政治现实主义主张。",
+      "strongest_reading": "即使技术性反驳击中某一强定义，权力者制定规范的经验困境仍可能待解决，罗素的问题很有哲学价值。",
+      "logical_pressure": "“存在漏洞”不等“所有反驳皆诡辩”或“从未正面讨论”；须区分 I 卷论辩、II–IX 卷正义人的幸福论证及苏格拉底说的特定前提。",
+      "historical_pressure": "不可从柏拉图笔下角色直接推出真实历史色拉叙马霍斯本人完整学说。",
+      "positive_appraisal": "罗素迫使读者把形式定义反驳与现实权力结构问题分离，是很好的反讽式哲学批评。",
+      "revision_trigger": "全文核 I 338–354 和 II–IX、古典语词、学者分歧后收窄“未公平面对”的范围。",
+      "source_ids": [
+        "S11",
+        "S20",
+        "S21"
+      ]
+    }
+  ]
+}

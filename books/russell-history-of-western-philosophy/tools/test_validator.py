@@ -1,0 +1,167 @@
+import sys
+import json
+import shutil
+import tempfile
+import unittest
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from validate_repo import ROOT, normalize_markdown_target, validate
+
+
+class ValidatorTests(unittest.TestCase):
+    def test_repo_scaffold(self):
+        self.assertEqual([], validate(ROOT))
+
+    def test_external_url_is_ignored(self):
+        self.assertIsNone(normalize_markdown_target(ROOT / "README.md", "https://example.org/a"))
+
+    def test_local_link_resolves(self):
+        path = normalize_markdown_target(ROOT / "README.md", "00-control/CHARTER.md#title")
+        self.assertTrue(path.exists())
+
+    def test_missing_scaffold_is_detected(self):
+        with tempfile.TemporaryDirectory() as name:
+            errors = validate(Path(name))
+            self.assertTrue(any("Missing required file" in x for x in errors))
+
+    def test_r01_duplicate_claims_detected(self):
+        with tempfile.TemporaryDirectory() as name:
+            target = Path(name) / "repo"
+            shutil.copytree(ROOT, target, ignore=shutil.ignore_patterns(".git", "__pycache__"))
+            path = target / "02-annotations/R01-method-claims.json"
+            data = json.loads(path.read_text(encoding="utf-8"))
+            data["claims"].append(dict(data["claims"][0]))
+            path.write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
+            self.assertTrue(any("duplicate IDs" in x for x in validate(target)))
+
+    def test_r01_verified_without_independent_audit_detected(self):
+        with tempfile.TemporaryDirectory() as name:
+            target = Path(name) / "repo"
+            shutil.copytree(ROOT, target, ignore=shutil.ignore_patterns(".git", "__pycache__"))
+            path = target / "02-annotations/R01-method-claims.json"
+            data = json.loads(path.read_text(encoding="utf-8"))
+            data["claims"][0]["status"] = "verified"
+            path.write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
+            self.assertTrue(any("requires independent" in x for x in validate(target)))
+
+
+    def test_r02_duplicate_claims_detected(self):
+        with tempfile.TemporaryDirectory() as name:
+            target = Path(name) / "repo"
+            shutil.copytree(ROOT, target, ignore=shutil.ignore_patterns(".git", "__pycache__"))
+            path = target / "02-annotations/R02-plato-claims.json"
+            data = json.loads(path.read_text(encoding="utf-8"))
+            data["claims"].append(dict(data["claims"][0]))
+            path.write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
+            self.assertTrue(any("R02 claims missing or duplicate IDs" in x for x in validate(target)))
+
+    def test_r02_verified_without_audit_detected(self):
+        with tempfile.TemporaryDirectory() as name:
+            target = Path(name) / "repo"
+            shutil.copytree(ROOT, target, ignore=shutil.ignore_patterns(".git", "__pycache__"))
+            path = target / "02-annotations/R02-plato-claims.json"
+            data = json.loads(path.read_text(encoding="utf-8"))
+            data["claims"][0]["status"] = "verified"
+            path.write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
+            self.assertTrue(any("R02 verified claim requires independent" in x for x in validate(target)))
+
+    def test_r02_missing_primary_anchor_detected(self):
+        with tempfile.TemporaryDirectory() as name:
+            target = Path(name) / "repo"
+            shutil.copytree(ROOT, target, ignore=shutil.ignore_patterns(".git", "__pycache__"))
+            path = target / "02-annotations/R02-plato-claims.json"
+            data = json.loads(path.read_text(encoding="utf-8"))
+            data["claims"][0]["primary_text_locator"] = ""
+            path.write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
+            self.assertTrue(any("R02 claim missing primary_text_locator" in x for x in validate(target)))
+
+
+    def _copy_for_r03(self, base):
+        target = Path(base) / "repo"
+        shutil.copytree(ROOT, target, ignore=shutil.ignore_patterns(".git", "__pycache__"))
+        path = target / "02-annotations/R03-kant-claims.json"
+        data = json.loads(path.read_text(encoding="utf-8"))
+        return target, path, data
+
+    def test_r03_duplicate_ids_rejected(self):
+        with tempfile.TemporaryDirectory() as name:
+            target, path, data = self._copy_for_r03(name)
+            data["claims"].append(dict(data["claims"][0]))
+            path.write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
+            self.assertTrue(any("R03 claims missing or duplicate IDs" in x for x in validate(target)))
+
+    def test_r03_unreviewed_promotion_rejected(self):
+        with tempfile.TemporaryDirectory() as name:
+            target, path, data = self._copy_for_r03(name)
+            data["claims"][0]["status"] = "verified"
+            path.write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
+            self.assertTrue(any("R03 independent" in x for x in validate(target)))
+
+    def test_r03_missing_primary_anchor_rejected(self):
+        with tempfile.TemporaryDirectory() as name:
+            target, path, data = self._copy_for_r03(name)
+            data["claims"][2]["primary_text_locator"] = ""
+            path.write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
+            self.assertTrue(any("R03 claim missing primary_text_locator" in x for x in validate(target)))
+
+    def test_r03_unknown_evidence_rejected(self):
+        with tempfile.TemporaryDirectory() as name:
+            target, path, data = self._copy_for_r03(name)
+            data["claims"][0]["source_ids"].append("S999")
+            path.write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
+            self.assertTrue(any("R03 claim unknown sources" in x for x in validate(target)))
+
+    def test_r03_work_and_reference_mismatch_rejected(self):
+        with tempfile.TemporaryDirectory() as name:
+            target, path, data = self._copy_for_r03(name)
+            data["claims"][5]["citation_system"] = "AB"
+            path.write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
+            self.assertTrue(any("R03 work and reference system mismatch" in x for x in validate(target)))
+
+    def test_r03_missing_russell_witness_rejected(self):
+        with tempfile.TemporaryDirectory() as name:
+            target, path, data = self._copy_for_r03(name)
+            data["claims"][0]["source_ids"].remove("S24")
+            path.write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
+            self.assertTrue(any("R03 claim lacks Russell reading witness" in x for x in validate(target)))
+
+
+    def test_r03_ledger_missing_claim_detected(self):
+        with tempfile.TemporaryDirectory() as name:
+            target, _, _ = self._copy_for_r03(name)
+            path = target / "05-audit/R03-ASSERTION-LEDGER.json"
+            ledger = json.loads(path.read_text(encoding="utf-8"))
+            ledger["items"].pop()
+            path.write_text(json.dumps(ledger, ensure_ascii=False), encoding="utf-8")
+            self.assertTrue(any("ledger must map 1:1" in x for x in validate(target)))
+
+    def test_r03_ledger_cannot_claim_independent_review(self):
+        with tempfile.TemporaryDirectory() as name:
+            target, _, _ = self._copy_for_r03(name)
+            path = target / "05-audit/R03-ASSERTION-LEDGER.json"
+            ledger = json.loads(path.read_text(encoding="utf-8"))
+            ledger["items"][0]["independent_content_review"] = True
+            path.write_text(json.dumps(ledger, ensure_ascii=False), encoding="utf-8")
+            self.assertTrue(any("ledger unverified promotion" in x for x in validate(target)))
+
+    def test_r03_ledger_invalid_visual_index_detected(self):
+        with tempfile.TemporaryDirectory() as name:
+            target, _, _ = self._copy_for_r03(name)
+            path = target / "05-audit/R03-ASSERTION-LEDGER.json"
+            ledger = json.loads(path.read_text(encoding="utf-8"))
+            ledger["items"][0]["reformatted_pdf_visual_page_indices"] = [465, 465]
+            path.write_text(json.dumps(ledger, ensure_ascii=False), encoding="utf-8")
+            self.assertTrue(any("ledger invalid PDF visual page indices" in x for x in validate(target)))
+
+    def test_r03_additional_AA_work_not_misclassified_as_KrV(self):
+        with tempfile.TemporaryDirectory() as name:
+            target, path, data = self._copy_for_r03(name)
+            c = next(x for x in data["claims"] if x["id"] == "R03-C09")
+            c["citation_system"] = "AB"
+            path.write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
+            self.assertTrue(any("R03 work and reference system mismatch" in x for x in validate(target)))
+
+
+if __name__ == "__main__":
+    unittest.main()

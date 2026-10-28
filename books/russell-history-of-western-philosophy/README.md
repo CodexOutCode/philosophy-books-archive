@@ -1,0 +1,23 @@
+# 罗素《西方哲学史》｜双原典批判鉴赏研究
+
+**所在仓库**：[Urizums/edit-Philosophy-book-adaptation](https://github.com/Urizums/edit-Philosophy-book-adaptation) · 分书目录 `books/russell-history-of-western-philosophy/`。
+
+这是与《乌合之众》《人类简史》《世界文明史》同级的**独立书籍研究单元**，不是新建仓库。研究纪律借鉴《乌合之众》：原典定位 → 最强善意解释 → 拆解前提/推理/结论 → 书内限制与反例 → 独立原典对照 → 批判与正面鉴赏 → 改判触发器 → 审计与发布。
+
+## 直接进入成果
+
+- [分书阅读路线](READING-ROUTE.md)：按 R01–R03 阅读；研究卡不是全书覆盖率。
+- [R01：罗素的哲学史方法（7 卡）](02-annotations/R01-method-dossier.md) · [机器可读](02-annotations/R01-method-claims.json)。
+- [R02：柏拉图（7 卡）](02-annotations/R02-plato.md) · [罗素/柏拉图交叉定位](03-comparisons/R02-PLATO-CROSSWALK.md)。
+- [R03：康德（10 卡）](02-annotations/R03-kant.md) · [A/B/AA 对读索引](03-comparisons/R03-KANT-CROSSWALK.md)。
+
+## 控制与证据
+
+- [唯一进度表](00-control/TODO.md) · [流程](00-control/FLOW.md) · [断点](HANDOFF.md) · [书籍研究章程](00-control/CHARTER.md)。
+- [版本政策](01-sources/EDITION-POLICY.md) · [来源目录](01-sources/SOURCE-REGISTER.md) · [前言异文](01-sources/R01-PREFACE-COLLATION-OPEN.md)。
+- [双原典比较方法](03-comparisons/METHOD.md) · [批判鉴赏评估表](03-comparisons/critical-appreciation/APPRAISAL-RUBRIC.md) · [学术接受史](03-comparisons/reception/RECEPTION-PROTOCOL.md)。
+- [审计](05-audit/PR-SAFETY.md) · [R03 证据层级表](05-audit/R03-ASSERTION-LEDGER.json) · [迁移说明](05-audit/MIGRATION-LOG.md)。
+
+**状态**：R00 研究结构 + R01 七卡 + R02 七卡 + R03 十卡，全部是可追溯的 `provisional` 研究成果；没有完成 1945 年第一印次逐页校勘、康德 A/B/AA 原印页核证、全书分析或独立学术验收。原典整本与现代版权材料不入仓。
+
+[本地测试](tools/validate_repo.py)用于机械一致性，**测试通过不等于论证成立**。`books/README.md` 由另一个尚未合并的 PR #37 维护，本迁移批次故意不改。

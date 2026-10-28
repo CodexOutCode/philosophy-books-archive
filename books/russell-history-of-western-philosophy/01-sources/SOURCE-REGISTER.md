@@ -1,0 +1,51 @@
+# 可核来源登记 v0.1
+
+标记：`METADATA` 只查到书目/目录；`ABSTRACT` 只查到摘要；`FULL-READ` 逐段核过并记录范围；`CANDIDATE` 尚未核读。
+
+| ID | 类型 | 来源 | 当前读取范围 | 可信用途与限制 |
+|---|---|---|---|---|
+| S01 | 出版社 | Simon & Schuster, *History of Western Philosophy*，https://www.simonandschuster.com/books/History-of-Western-Philosophy/Bertrand-Russell/9780671201586 | METADATA | 1945 首刊与章数等宣传信息；**非原文对读** |
+| S02 | 图书馆 | Open Library 1945 Simon & Schuster 记录，https://openlibrary.org/books/OL58871315M/A_History_of_Western_Philosophy | METADATA | 版次、馆藏、可读模式随时间变化；记录访问条件 |
+| S03 | 图书馆 | National Library of Ireland 1946 Allen & Unwin 记录，https://catalogue.nli.ie/Record/vtls000459004/StaffViewMARC | METADATA | 英版出版与物理页数，不推断具体异文 |
+| S04 | 出版社 | Routledge 当前版目录，https://www.routledge.com/A-History-of-Western-Philosophy/Bertrand-Russell/p/book/9780415325059 | METADATA | 三书七部结构与现代版，市场描述不等学术评价 |
+| S05 | 书目 | Google Books 1945 书目，https://books.google.com/books/about/A_History_of_Western_Philosophy_and_Its.html?id=QcayAAAAIAAJ | METADATA | 核长副标题及美版目录线索，OCR/页标仍须图核 |
+| S06 | 研究文章 | Russell Wahl, “The Reception of Russell's *A History of Western Philosophy*”, *Russell: the Journal of Bertrand Russell Studies*，https://mulpress.mcmaster.ca/russelljournal/article/download/4069/4493/11384 | ABSTRACT/CANDIDATE | 有意辨别好评与批评；未逐页核证文中综述 |
+| S07 | 研究文章 | 论文：'From the History of Western Philosophy to entangled histories of philosophy: the Contribution of Ben Kies'，https://www.tandfonline.com/doi/full/10.1080/09608788.2023.2188898 | ABSTRACT/CANDIDATE | “西方”框架的编史学问题；其评价本身仍须检验 |
+| S08 | 书评 | George H. Sabine, *American Historical Review* 51(3) (1946), pp.485–486, https://doi.org/10.1086/ahr/51.3.485 | METADATA | 作为当代接受史起点；未核读付费正文，不传作者主张 |
+| S09 | 评述 | Anthony Gottlieb, “Bertrand Russell as a Historian of Philosophy”候选导言，https://www.anthonygottlieb.com/uploads/2/2/8/8/22884142/bertrand_russell_as_a_historian_of_philosophy_-_gottlieb.pdf | CANDIDATE | Russell 哲学史家定位；需核文本版本/出处与全篇 |
+| S10 | 法务 | U.S. Copyright Office, duration FAQ, https://www.copyright.gov/help/faq/faq-duration.html | METADATA | 一般版权说明；不自动推断此书最终法律归属 |
+| M01 | 方法继承 | `Urizums/edit-Philosophy-book-adaptation/books/le-bon-1895/00-control/CHARTER.md` | FULL-READ | 论证分层、审计、边界；不是关于罗素的事实来源 |
+| M02 | 方法继承 | 同库 `03-comparisons/METHODS-AND-CONTRIBUTIONS.md` | FULL-READ | 有保留地批判作者且保存贡献；不能照搬经验验证方法 |
+| M03 | 方法继承 | 同库 `05-audit/REVIEW-INTEGRATION.md` | FULL-READ | 独立审核、原文/图/MD 一致性、本地与远端进度分离 |
+
+> 关于 S06–S09：接下来需要逐项核查出版时间、原文具体位置、作者/编辑身份、可实际访问正文。当前不以候选论文论点给 Russell 定罪。每次升级读取级别需同时记录可读页码/网页具体段及反证范围。
+
+## R01 已有实读增量（2026-10-28）
+
+- **S11**：在线第四印次自标转录，前言/导论已进行段落级初读；不是第一印次实页对校。
+- **S12**：2009 网络转载的另一套序言；版次未知，差异仅记为网页转录观察。
+- **S13**：Stanford Encyclopedia Russell 条目的 1961 revised edition 书目节点，非异文证据。
+- **S14/S09**：Gottlieb 作者网站公开的 2008 文章已阅读；独立解释仍须双向核证。
+- **S15**：Russell 版本书目索引的搜索片段，可作为取得原文的候选清单。
+
+详见 [原典序言待核对照](R01-PREFACE-COLLATION-OPEN.md) 和 [R01 访问日志](../05-audit/R01-ACCESS-LOG.md)。
+
+## R03 新增研究用来源 S24–S35（2026-10-28）
+
+- **S24** 是 Russell《康德》章在线**再排版**文本；其PDF存在明显 PDFCROWD 标识，已目视部分页。自带印页标签不足以验证原印版，只有定位用途。
+- **S25–S27、S32–S33**：BBAW 1781/1787 原版目录与部分第一手原文文本，分别用于版次、概念和书目核对；未实际完成每个A/B页图比对。
+- **S28–S31**：SEP 康德、数学、伦理与直观学术解释；解释争议需继续对读，不是原作者证据。
+- **S34–S35**：Cambridge 论文可见节和 Oxford 章节摘要，只准按开放可见范围使用，不能冒充整篇已精读。
+
+完整字段、实际读到的范围与“不支持内容”记录见 [source_cards.json](source_cards.json) 和 [R03访问日志](../05-audit/R03-ACCESS-LOG.md)。
+
+## R03 断点优化增量：S36–S41（2026-10-28）
+
+- **S36**：Project Gutenberg 英译《永久和平论》，第一正式条款、政体/民主/共和与代表制段落已读；非1795德文原印本。
+- **S37**：Stanford Encyclopedia of Philosophy 2026夏季存档，Kant政治哲学的主权形式/统治形式分类已读；属学术诠释，不替代康德原典。
+- **S38**：Project Gutenberg 英译《实践理性批判》纯实践理性设准第VI节已读；非AA原印影印。
+- **S39**：SEP Kant 主条目最高善及道德设准部分已读，确认“理论不能证明”与“实践理由”的区分。
+- **S40**：SEP Kant判断理论条目判断形式表（A70/B95）已读，辅助检验罗素 syllogism 用词。
+- **S41**：BBAW/Kant Digital 原著目录的 1785、1788、1797 出版年逐项核过；未核罗素第一印次。
+
+来源登记只记录实际阅读范围，不把索引、网页转录、学者释义自动提升为原版影印。

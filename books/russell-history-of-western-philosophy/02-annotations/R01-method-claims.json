@@ -1,0 +1,109 @@
+{
+  "schema_version": "0.1",
+  "batch": "R01",
+  "status": "working_transcription_level_not_independently_audited",
+  "witness_policy": "All source-visible claim candidates below are paraphrases, not verified verbatim transcriptions from printed pages. No Russell quotations are copied here.",
+  "claims": [
+    {
+      "id": "R01-C01",
+      "locator": "S11: Preface, paragraph 1; S12: Preface, paragraph discussing philosophers as effects and causes",
+      "russell_role": "historian",
+      "summary_zh": "思想是所处社会政治条件的产物，同时又可能影响此后社会和制度。",
+      "strongest_reading": "这是一个相互作用的史学纲领，并非一切哲学论证都可以还原为时代的直接原因。",
+      "critical_question": "罗素是否为具体的影响路径提供过独立证据？条件的作用是背景说明还是可检验的因果解释？",
+      "positive_appraisal": "避免把哲学家描述为脱离历史环境的孤立思想机器。",
+      "status": "provisional",
+      "source_ids": [
+        "S11",
+        "S12"
+      ],
+      "revision_trigger": "若某一版前言或全书明示更严格的单向决定论，重评其方法承诺"
+    },
+    {
+      "id": "R01-C02",
+      "locator": "S11: Preface, paragraph 2 (Spinoza / Locke comparison)",
+      "russell_role": "historian",
+      "summary_zh": "罗素明确区分哲学价值与历史影响，承认认为斯宾诺莎比洛克伟大，却因洛克影响更大而给予更多篇幅。",
+      "strongest_reading": "篇幅首先反映本书的历史叙述任务，而非罗素对思想家的最终价值排序。",
+      "critical_question": "判断谁更有影响的取样和反事实基线是什么？影响是否在读者群体、制度与后世哲学之间分层？",
+      "positive_appraisal": "明示筛选规则，有助于读者识别编史取舍。",
+      "status": "provisional",
+      "source_ids": [
+        "S11"
+      ],
+      "revision_trigger": "补足对相关章节篇幅、影响证明与不同版次取舍的对读"
+    },
+    {
+      "id": "R01-C03",
+      "locator": "S11: Preface, paragraphs 2–3 (Rousseau, Byron, historical actors)",
+      "russell_role": "historian",
+      "summary_zh": "罗素愿意讨论并非严格意义上的职业哲学家的人物，理由是其对哲学风气和制度的影响。",
+      "strongest_reading": "思想史的对象不必等同于学院哲学家名录。",
+      "critical_question": "纳入诗人与政治人物的标准能否前后一致？缺席的同时期思想传统是否受到同样基准衡量？",
+      "positive_appraisal": "拓展哲学史同社会史与文化史的接点。",
+      "status": "provisional",
+      "source_ids": [
+        "S11"
+      ],
+      "revision_trigger": "建立完整目录与篇幅基线，不仅以个别人物存在/缺席判断偏见"
+    },
+    {
+      "id": "R01-C04",
+      "locator": "S11: Introduction, opening paragraphs (theology/science/philosophy)",
+      "russell_role": "expositor_of_own_method",
+      "summary_zh": "罗素把哲学置于神学与科学之间：讨论尚缺确定知识的问题，同时强调诉诸理性而非权威。",
+      "strongest_reading": "他主动说明这是本书所采用的广义界定，不宜误判为全世界哲学的唯一必然定义。",
+      "critical_question": "哲学是否只处理尚未确定的问题？规范伦理、形式逻辑或哲学分析中的知识如何安置？",
+      "positive_appraisal": "用清晰对照和具体问题引入哲学研究的限度。",
+      "status": "provisional",
+      "source_ids": [
+        "S11",
+        "S12"
+      ],
+      "revision_trigger": "与罗素其他著作及导论下文核对是否缩限或扩展该定义"
+    },
+    {
+      "id": "R01-C05",
+      "locator": "S11: Introduction, paragraphs on philosophical uncertainty",
+      "russell_role": "philosophical_advocate",
+      "summary_zh": "罗素强调学习哲学的一种价值，是在不能获得确定答案时仍保持判断与行动能力。",
+      "strongest_reading": "不确定性被当作思想德性，而非要求放弃论证或拒绝全部知识。",
+      "critical_question": "如何区分有根据的暂不确定与空洞的怀疑？能否转化为后文各章可检验的评价标准？",
+      "positive_appraisal": "有明显的教育性与论辩伦理价值，也是值得单独鉴赏的文体收束。",
+      "status": "provisional",
+      "source_ids": [
+        "S11",
+        "S12"
+      ],
+      "revision_trigger": "全文上下文显示该立场有其它重要限定，或与具体批评自相抵触"
+    },
+    {
+      "id": "R01-C06",
+      "locator": "S11: Introduction, paragraphs on reciprocal causation and historical periods",
+      "russell_role": "historian",
+      "summary_zh": "罗素把哲学史写成社会凝聚与个人自由、宗教传统与科学精神之间的历史张力，并提出时期划分。",
+      "strongest_reading": "这种宏观轴线是叙事组织工具，不必理解成排他的普遍因果律。",
+      "critical_question": "这一宏观范式是否选取有利的案例并忽略其他文明/知识交流？不同地区同一时代是否都服从划分？",
+      "positive_appraisal": "读者得以将抽象争论放回社会制度和生活的变化。",
+      "status": "provisional",
+      "source_ids": [
+        "S11"
+      ],
+      "revision_trigger": "跨章节交叉审查具体实例后修改适用范围"
+    },
+    {
+      "id": "R01-C07",
+      "locator": "S11: Introduction, discussion of Rome and philosophy",
+      "russell_role": "rhetorical_historical_claim",
+      "summary_zh": "罗素在罗马国家与军政制度的讨论中使用高度概括的排他性说法，暗示当时不存在可归属的罗马哲学贡献。",
+      "strongest_reading": "邻文意图可能只是说维系统一国家的主因不是哲学，而不是否认罗马时代存在任何哲学家。",
+      "critical_question": "这是否是一个实质全称断言？与他在别章对罗马斯多亚主义、塞涅卡或马可·奥勒留的叙述是否相容？",
+      "positive_appraisal": "尖锐修辞强化制度史叙述，但尤其需要谨慎处理量词和语境。",
+      "status": "provisional",
+      "source_ids": [
+        "S11"
+      ],
+      "revision_trigger": "本书相关罗马章与历史研究的逐句比对，若需把全称缩窄则保留 before/after"
+    }
+  ]
+}

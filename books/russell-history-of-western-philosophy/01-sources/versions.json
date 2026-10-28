@@ -1,0 +1,102 @@
+{
+  "schema_version": "0.1",
+  "records": [
+    {
+      "id": "RUS-US-1945",
+      "author": "Bertrand Russell",
+      "title": "A History of Western Philosophy and Its Connection with Political and Social Circumstances from the Earliest Times to the Present Day",
+      "publisher": "Simon and Schuster",
+      "place": "New York",
+      "year": 1945,
+      "role": "proposed_base",
+      "status": "bibliographic_only",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S05"
+      ],
+      "physical_page_vs_scan_page_verified": false,
+      "textual_variant_verified": false
+    },
+    {
+      "id": "RUS-UK-1946",
+      "author": "Bertrand Russell",
+      "title": "History of Western Philosophy",
+      "publisher": "George Allen & Unwin",
+      "place": "London",
+      "year": 1946,
+      "role": "collation_witness",
+      "status": "bibliographic_only",
+      "source_ids": [
+        "S03"
+      ],
+      "physical_page_vs_scan_page_verified": false,
+      "textual_variant_verified": false
+    },
+    {
+      "id": "RUS-ROUTLEDGE-2004",
+      "author": "Bertrand Russell",
+      "title": "History of Western Philosophy",
+      "publisher": "Routledge",
+      "place": "London and New York",
+      "year": 2004,
+      "role": "reading_auxiliary",
+      "status": "bibliographic_only",
+      "source_ids": [
+        "S04"
+      ],
+      "physical_page_vs_scan_page_verified": false,
+      "textual_variant_verified": false
+    },
+    {
+      "id": "RUS-US-1945-4TH-WEB",
+      "author": "Bertrand Russell",
+      "title": "A History of Western Philosophy (online transcription identifying Simon & Schuster Fourth Printing; copyright 1945)",
+      "publisher": "Simon and Schuster",
+      "place": "New York",
+      "year": 1945,
+      "role": "provisional_reading_witness",
+      "status": "bibliographic_only",
+      "source_ids": [
+        "S11"
+      ],
+      "physical_page_vs_scan_page_verified": false,
+      "textual_variant_verified": false,
+      "transcription_visible": true,
+      "edition_attribution": "fourth printing self-identified, printing date NOT verified"
+    },
+    {
+      "id": "RUS-PREF-ALT-UNATTRIBUTED",
+      "author": "Bertrand Russell",
+      "title": "Alternate Preface wording in 2009 web transcription, edition not identified",
+      "publisher": "unknown",
+      "place": "unknown",
+      "year": null,
+      "role": "candidate_collation_witness",
+      "status": "bibliographic_only",
+      "source_ids": [
+        "S12",
+        "S13"
+      ],
+      "physical_page_vs_scan_page_verified": false,
+      "textual_variant_verified": false,
+      "transcription_visible": true,
+      "edition_attribution": "unresolved; possibly tied to later edition lineage, DO NOT infer 1961 or UK-1946"
+    },
+    {
+      "id": "RUS-1945-4TH-PDFCROWD-WEB",
+      "author": "Bertrand Russell",
+      "title": "A History of Western Philosophy (third-party PDF reformat; printed-page labels from online transcription, self-identified 1945 Fourth Printing)",
+      "publisher": "web reformat, original claimed Simon & Schuster",
+      "place": "online",
+      "year": 1945,
+      "role": "provisional_reading_witness_not_facsimile",
+      "status": "bibliographic_only",
+      "source_ids": [
+        "S24"
+      ],
+      "physical_page_vs_scan_page_verified": false,
+      "textual_variant_verified": false
+    }
+  ]
+}

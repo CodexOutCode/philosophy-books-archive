@@ -1,0 +1,98 @@
+{
+  "schema_version": "0.1",
+  "cases": [
+    {
+      "id": "R01",
+      "title": "Russell's historiographic method and scope",
+      "status": "in-progress",
+      "issue_question": "How is the relation between ideas and political/social circumstances established?",
+      "russell_witness_id": "RUS-US-1945-4TH-WEB",
+      "russell_locator": "Preface and Introduction, online fourth-printing transcription; print page not image-checked",
+      "primary_text_locator": null,
+      "source_ids": [
+        "S01",
+        "S05",
+        "S11",
+        "S12",
+        "S13",
+        "S14",
+        "S15"
+      ],
+      "provisional_hypothesis": "Russell explicitly aims at reciprocal ideas-and-institutions history while prioritizing historical influence over philosophical merit. His own methodological qualifiers and choices must both be retained.",
+      "verified_claims": [],
+      "unresolved": [
+        "Compare two distinct prefaces against dated title/copyright/printed pages of 1945 first printing, 1945 fourth printing, UK-1946 and 1961 reset",
+        "Read complete Introduction and confirm paragraph and footnote layout",
+        "Independently verify historical background and any criticism by Gottlieb before acceptance"
+      ],
+      "falsification_or_revision_trigger": "Source-grounded evidence that the Preface defines a stricter/looser causal account."
+    },
+    {
+      "id": "R02",
+      "title": "Russell on Plato: politics and argumentative voice",
+      "status": "in-progress",
+      "issue_question": "Does Russell distinguish Republic's dialogue roles and strongest political rationale?",
+      "russell_witness_id": "RUS-US-1945-4TH-WEB",
+      "russell_locator": "S11 web transcription, Book I Part II chapters XIII–XV, printed page labels -106- through -119- (not print-image authenticated)",
+      "primary_text_locator": "Plato Republic I 338–354; III 414–415; IV 433–435; V 455–461, 473–474; VII 519–521, Stephanus",
+      "source_ids": [
+        "S11",
+        "S16",
+        "S17",
+        "S18",
+        "S19",
+        "S20",
+        "S21",
+        "S22",
+        "S23"
+      ],
+      "provisional_hypothesis": "Political critique may be sharp but needs primary-text and dialogue-form checks.",
+      "verified_claims": [],
+      "unresolved": [
+        "Verify Russell first printing and full printed chapter pages against scanned first edition",
+        "Finish complete Plato Republic books and Greek passage-range review",
+        "Read Russell full Plato chapters XIII–XVIII and 1945/1946 variants",
+        "Independent subject-matter audit; remote repo / PR not created"
+      ],
+      "falsification_or_revision_trigger": "Read full dialogue and print-witness page images; any overlooked qualification triggers before/after correction."
+    },
+    {
+      "id": "R03",
+      "title": "Russell on Kant: scope of knowledge and synthetic a priori",
+      "status": "planned",
+      "issue_question": "Are Kant's distinctions accurately represented relative to the A and B editions?",
+      "russell_witness_id": "RUS-US-1945",
+      "russell_locator": null,
+      "primary_text_locator": null,
+      "source_ids": [
+        "S01"
+      ],
+      "provisional_hypothesis": "Analytic reconstruction might illuminate some claims and compress crucial qualifications.",
+      "verified_claims": [],
+      "unresolved": [
+        "Read Russell's Kant chapter",
+        "Collate Kant A/B anchors and translation"
+      ],
+      "falsification_or_revision_trigger": "Kantian originals and Russell's context jointly support a tighter and more charitable interpretation."
+    },
+    {
+      "id": "R04",
+      "title": "Russell on Nietzsche: moral theory and historical associations",
+      "status": "planned",
+      "issue_question": "Which claims are attributed to Nietzsche and which are Russell's political criticism?",
+      "russell_witness_id": "RUS-US-1945",
+      "russell_locator": null,
+      "primary_text_locator": null,
+      "source_ids": [
+        "S01"
+      ],
+      "provisional_hypothesis": "Wartime context might affect rhetoric; no claim of distortion until originals checked.",
+      "verified_claims": [],
+      "unresolved": [
+        "Read complete Russell chapter",
+        "Separate Nietzsche lifetime publications from edited Nachlass"
+      ],
+      "falsification_or_revision_trigger": "Direct passage-level proof or counterexample from Russell and Nietzsche texts."
+    }
+  ]
+}
