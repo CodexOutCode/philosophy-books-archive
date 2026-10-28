@@ -63,7 +63,7 @@
           },
           "second_pass": {
             "status": "open",
-            "audit_ref": "../../05-audit/R-B2-FORMAL-PRINCIPLE-TO-OBJECTIVE-LAW.md",
+            "audit_ref": "../05-audit/R-B2-FORMAL-PRINCIPLE-TO-OBJECTIVE-LAW.md",
             "exact_anchor": "AA 4:400 lines 1–16, 17–19, 25–33 and Maxime footnote",
             "bounded_claim": "(ActionFromDuty AND MaterialMotiveExcluded) -> FormalPrincipleDeterminesWill",
             "missing_bridges": [
