@@ -2061,6 +2061,118 @@
         "KCPR-062"
       ],
       "revision_trigger": "比对 AA III 121 '确定直观' 的必要性与 §26 领会为知觉可能性条件。"
+    },
+    {
+      "id": "P-D32-01",
+      "kind": "PREMISE",
+      "label": "§18–19：主体的原初统觉统一具有客观形式，而经验心理联想即使稳定也不等于对象判断",
+      "version": "B",
+      "anchors": [
+        "AA III 113 Z3–24",
+        "AA III 114 Z3–28"
+      ],
+      "status": "primary_transcription_checked",
+      "evidence_type": "P",
+      "rationale": "§18 区分主观经验意识统一与客观先验统觉，§19 以经验的、偶然的判断说明客观统一的形式仍可与偶然经验谓词共存。",
+      "source_refs": [
+        "KCPR-061"
+      ],
+      "revision_trigger": "B 原印本影像核验及对 §19 经验偶然性范围的独立审查。"
+    },
+    {
+      "id": "P-D32-02",
+      "kind": "PREMISE",
+      "label": "§27：预植主观联结即使与自然高度一致，仍不能证明对象中的因果必要性；epigenesis 是有‘仿佛’限定的类比",
+      "version": "B",
+      "anchors": [
+        "AA III 128 Z9–27",
+        "AA III 129 Z1–22"
+      ],
+      "status": "primary_transcription_checked",
+      "evidence_type": "P",
+      "rationale": "§27 区分经验派生范畴、范畴使经验可能、任意植入心理禀赋；其反对的是任意主观必然无法支持对象必然，而非反对所有先天认知结构。",
+      "source_refs": [
+        "KCPR-062"
+      ],
+      "revision_trigger": "区分学术转录与 B 原印影像及不同解释的排他性。"
+    },
+    {
+      "id": "S-D32-01",
+      "kind": "SOURCE",
+      "label": "Ferrini（2023）正式开放全文：先天萌芽/禀赋与经验触发运用的历史连续性，不等于任意心理预植",
+      "version": "A+B+secondary",
+      "anchors": [
+        "A66/B91",
+        "A85–86/B118",
+        "B166–168",
+        "Ferrini 2023 §§1,4"
+      ],
+      "status": "peer_reviewed_open_text_read",
+      "evidence_type": "S",
+      "rationale": "机构收录的 18 页正式出版 PDF 关键段落已读、首页/核心段落扫描已检查；历史发生学比喻是解释研究，不能代替康德范畴客观有效性的独立演绎。",
+      "source_refs": [
+        "KCPR-063"
+      ],
+      "revision_trigger": "历史译注需继续校验 Kant 引用、Ferrini 全文的限定与其他解释家争议。"
+    },
+    {
+      "id": "I-D32-01",
+      "kind": "INTERPRETATION",
+      "label": "S-psych（心理不能不想）不蕴涵 O-causal（对象因果必然）；S-trans（经验对象可能性的先验主体条件）可具客观有效性，但需 N 许可证",
+      "version": "B",
+      "anchors": [
+        "§§18–19",
+        "§§24–27",
+        "AA III 113–114/127–129"
+      ],
+      "status": "reconstruction",
+      "evidence_type": "I",
+      "rationale": "原典区分经验主观联想、原初客观统觉及经验对象的必要因果关联；“主体来源”本身不足以判定客观性，应由对象可能性条件正面证明。",
+      "source_refs": [
+        "KCPR-061",
+        "KCPR-062",
+        "KCPR-063"
+      ],
+      "revision_trigger": "N 必须非循环地由 §20 条件性统一、§24 形象综合与 §26 经验领会依赖取得。"
+    },
+    {
+      "id": "O-D32-01",
+      "kind": "OBJECTION",
+      "label": "CM32-A/C：完美可靠、跨主体一致的被植入联想仍可能只是心理协调；§27 排除其解释充分性不等于证明范畴方案唯一充分",
+      "version": "B",
+      "anchors": [
+        "AA III 129 Z7–22",
+        "§§18–19"
+      ],
+      "status": "countermodel_open",
+      "evidence_type": "I",
+      "rationale": "该模型检验心理不可避免与对象关系必然之间的许可证，不是声称有决定性反例直接推翻康德。更强解释须表明对象统一的构成性条件而非主体统计倾向。",
+      "source_refs": [
+        "KCPR-061",
+        "KCPR-062"
+      ],
+      "revision_trigger": "要求各竞争解释提供正面 N 证明，并检验对先验唯心论前提的依赖。"
+    },
+    {
+      "id": "Q-D32-01",
+      "kind": "OPEN_QUESTION",
+      "label": "§27 的消极排除如何与 §24/§26 的正面综合证成共同建立 N，而不把范畴依赖提前写进‘经验对象’定义？",
+      "version": "B",
+      "anchors": [
+        "§20",
+        "§24",
+        "§26",
+        "§27"
+      ],
+      "status": "open",
+      "evidence_type": "I",
+      "rationale": "对预成论的反对并非 §26 的替代证明；需保留 Gm/Gi/C/J/E 的对象性分层，避免论证循环。",
+      "source_refs": [
+        "KCPR-061",
+        "KCPR-062",
+        "KCPR-063"
+      ],
+      "revision_trigger": "D33 逐项核对先验唯心论的现象联结前提、对象统觉形式与范畴普遍性。"
     }
   ],
   "edges": [
@@ -4087,6 +4199,118 @@
         "不需要对主客统一做区分"
       ],
       "revision_trigger": "对照 §§18–19、27。"
+    },
+    {
+      "id": "I-D32-E01",
+      "from": "P-D32-01",
+      "to": "I-D32-01",
+      "relation": "SUPPORTS",
+      "status": "reconstruction",
+      "version_scope": "B",
+      "anchor": "AA III 113–114",
+      "warrant": "客观统觉/判断与主观联想的区分支持 S-psych 与 S-trans 不能混为一谈。",
+      "alternatives": [
+        "一切主体条件都是私人心理习惯"
+      ],
+      "revision_trigger": "保持经验判断形式与经验谓词内容区别。"
+    },
+    {
+      "id": "I-D32-E02",
+      "from": "P-D32-02",
+      "to": "I-D32-01",
+      "relation": "SUPPORTS",
+      "status": "reconstruction",
+      "version_scope": "B",
+      "anchor": "AA III 128–129",
+      "warrant": "§27 把主观不可避免与对象因果必要区分开来。",
+      "alternatives": [
+        "主观不可避免即客观必然"
+      ],
+      "revision_trigger": "对照 B168 前后语法及发生学借喻。"
+    },
+    {
+      "id": "I-D32-E03",
+      "from": "S-D32-01",
+      "to": "I-D32-01",
+      "relation": "QUALIFIES",
+      "status": "secondary",
+      "version_scope": "A+B",
+      "anchor": "Ferrini 2023 §§1,4",
+      "warrant": "历史上预备形式与经验触发并不等于任意预植心理倾向；Ferrini 是现代解释而不是原典自证。",
+      "alternatives": [
+        "一切 germ/Anlage 都是 §27 所否定的同一预成论"
+      ],
+      "revision_trigger": "核原典中的 vorbereitet、Gelegenheitsursachen、gleichsam。"
+    },
+    {
+      "id": "I-D32-E04",
+      "from": "O-D31-01",
+      "to": "O-D32-01",
+      "relation": "QUALIFIES",
+      "status": "reconstruction",
+      "version_scope": "B",
+      "anchor": "D31 CM31-P; AA III 129",
+      "warrant": "即使经验关联普遍稳定仍须对象性许可；进一步测试跨主体一致并不自动推出必要性。",
+      "alternatives": [
+        "所有人主观一致足以保证对象因果必然"
+      ],
+      "revision_trigger": "要求客观统一的定义与证明，而不是仅凭一致性。"
+    },
+    {
+      "id": "I-D32-E05",
+      "from": "O-D32-01",
+      "to": "Q-D32-01",
+      "relation": "REQUIRES",
+      "status": "open",
+      "version_scope": "B",
+      "anchor": "§27 B167–169",
+      "warrant": "负面排除没有替代 §24/§26 的正面非循环证明。",
+      "alternatives": [
+        "排除预成论就已经完成演绎"
+      ],
+      "revision_trigger": "D33 给出最强正面 N 许可证。"
+    },
+    {
+      "id": "I-D32-E06",
+      "from": "I-D32-01",
+      "to": "Q-D31-01",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B",
+      "anchor": "AA III 113–114/127–129",
+      "warrant": "区分心理必要与先验构成性必要让 N 的证明责任更精确。",
+      "alternatives": [
+        "同源心理活动即可支持范畴普遍有效性"
+      ],
+      "revision_trigger": "测试与 §18 原初统觉和 §26 现象联结的关系。"
+    },
+    {
+      "id": "I-D32-E07",
+      "from": "P-D31-01",
+      "to": "Q-D32-01",
+      "relation": "SUPPORTS",
+      "status": "reconstruction",
+      "version_scope": "B",
+      "anchor": "§24 AA III 120",
+      "warrant": "生产性想象力比经验联想更强，是正面条件论证候选，但还未单独证明必然性。",
+      "alternatives": [
+        "凡是想象力都只属心理关联"
+      ],
+      "revision_trigger": "独立测试从功能区分到客观经验条件。"
+    },
+    {
+      "id": "I-D32-E08",
+      "from": "P-D32-02",
+      "to": "Q-D32-01",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B",
+      "anchor": "§27 AA III 128–129",
+      "warrant": "预成论的反例是必要的解释标准，不能替代构成性证明。",
+      "alternatives": [
+        "三路排除已自动证明范畴条件唯一成功"
+      ],
+      "revision_trigger": "明确区分解释缺陷与竞争说明完备性。"
     }
   ]
 }
