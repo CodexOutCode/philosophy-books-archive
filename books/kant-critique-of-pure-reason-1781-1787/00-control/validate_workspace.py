@@ -29,6 +29,7 @@ CHECKED_CSVS = (
     "d25-priority-and-decomposition-countermodel-ledger.csv",
     "d26-world-unity-and-composing-synthesis-ledger.csv",
     "d27-world-unity-quantifier-countermodels.csv",
+    "d28-givenness-objective-unity-category-bridge-ledger.csv",
 )
 GRAPH = ROOT / "04-visuals" / "pilot-b-d8-argument-map.json"
 TODO = ROOT / "00-control" / "TODO.md"
