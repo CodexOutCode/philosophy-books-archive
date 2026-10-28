@@ -1,0 +1,357 @@
+{
+  "schema_version": "0.1",
+  "project": "kant-groundwork-1785",
+  "unit_id": "KG-P002",
+  "purpose": "cross_scope_contextual_challenge_of_R_B2_and_R_B3",
+  "obligations": [
+    "R-B2",
+    "R-B3"
+  ],
+  "review": "open_not_independently_accepted",
+  "primary_scope": "AA 4:393-400",
+  "image_1785_primary_pilot": "not_checked",
+  "image_1785_print80": "not_checked",
+  "image_1786_print80": "not_checked",
+  "argument_steps": [
+    {
+      "id": "K0",
+      "AA": "4:446.07-21",
+      "url": "https://korpora.org/kant/aa04/446.html",
+      "status": "attested_AA_online_text",
+      "claim": "negative free causality requires a positive special-law account, not lawlessness",
+      "scope": "context_only"
+    },
+    {
+      "id": "K1",
+      "AA": "4:447.01-09",
+      "url": "https://korpora.org/kant/aa04/447.html",
+      "status": "attested_AA_online_text",
+      "claim": "a free will and a will under moral laws are one and the same; conceptual reciprocity",
+      "scope": "context_only"
+    },
+    {
+      "id": "K2",
+      "AA": "4:447.10-24",
+      "url": "https://korpora.org/kant/aa04/447.html",
+      "status": "attested_AA_online_text",
+      "claim": "maxim of absolutely good will compatible with universal law still synthetic proposition requiring a third",
+      "scope": "context_only"
+    },
+    {
+      "id": "K3",
+      "AA": "4:448.04-22",
+      "url": "https://korpora.org/kant/aa04/448.html",
+      "status": "attested_AA_online_text",
+      "claim": "rational agents must practically regard themselves as free under idea of freedom, not empirically verify metaphysical freedom",
+      "scope": "context_only"
+    },
+    {
+      "id": "K4",
+      "AA": "4:449.07-22;4:450.18-34",
+      "url": "https://korpora.org/kant/aa04/450.html",
+      "status": "attested_AA_online_text",
+      "claim": "why should I submit to this law? Kant states an apparent circle then seeks another standpoint",
+      "scope": "context_only"
+    },
+    {
+      "id": "K5",
+      "AA": "4:451-453;4:453.03-18",
+      "url": "https://korpora.org/kant/aa04/453.html",
+      "status": "attested_AA_online_text",
+      "claim": "two standpoints are offered to remove suspicion of hidden circle",
+      "scope": "context_only"
+    },
+    {
+      "id": "K6",
+      "AA": "4:453.17-454.19",
+      "url": "https://korpora.org/kant/aa04/454.html",
+      "status": "attested_AA_online_text",
+      "claim": "finite rational/sensible agent experiences moral law as categorical ought, which Kant calls a deduction",
+      "scope": "context_only"
+    },
+    {
+      "id": "K7",
+      "AA": "4:461.07-37",
+      "url": "https://korpora.org/kant/aa04/461.html",
+      "status": "attested_AA_online_text",
+      "claim": "practical justification of freedom presupposition versus inability to explain how pure reason motivates",
+      "scope": "context_only"
+    }
+  ],
+  "type_dictionary": {
+    "P": "practical rational-agent self-ascription of idea of freedom",
+    "Fp": "practical standpoint permission/necessity to regard oneself as free",
+    "Fm": "metaphysical freedom actually established as object of theoretical knowledge",
+    "R": "reciprocity: freely self-legislating rational will follows universal moral law",
+    "L": "being subject to moral law in conceptual reciprocity claim",
+    "T": "finite agent inhabits intelligible/sensible perspectives",
+    "G": "independently justified normative priority of rational lawgiving over finite agent's sensible incentives",
+    "O": "objectively binding categorical moral law over finite rational agent",
+    "S": "mere ability to articulate ought formula; not yet objective authority",
+    "M": "moral motive's theoretical causal mechanism explained"
+  },
+  "logic_fixtures": [
+    {
+      "id": "G3F1",
+      "label": "reciprocity_does_not_create_free_will",
+      "variables": [
+        "Fp",
+        "L"
+      ],
+      "premises": [
+        "Fp <-> L"
+      ],
+      "conclusion": "Fp",
+      "expected_entails": false,
+      "countervaluation": {
+        "Fp": false,
+        "L": false
+      },
+      "interpretation": "conceptual biconditional alone has no existence or practical premise"
+    },
+    {
+      "id": "G3F2",
+      "label": "reciprocity_plus_practical_attribution",
+      "variables": [
+        "P",
+        "Fp",
+        "L"
+      ],
+      "premises": [
+        "P",
+        "P -> Fp",
+        "Fp -> L"
+      ],
+      "conclusion": "L",
+      "expected_entails": true,
+      "interpretation": "conditional propositional validity, without validating interpretation of Fp as actual law authority"
+    },
+    {
+      "id": "G3F3",
+      "label": "practical_freedom_not_metaphysical_knowledge",
+      "variables": [
+        "Fp",
+        "Fm"
+      ],
+      "premises": [
+        "Fp"
+      ],
+      "conclusion": "Fm",
+      "expected_entails": false,
+      "countervaluation": {
+        "Fp": true,
+        "Fm": false
+      },
+      "interpretation": "standpoint/epistemic type non-entailment, not historical rejection of metaphysical freedom"
+    },
+    {
+      "id": "G3F4",
+      "label": "dual_standpoint_without_authority_bridge",
+      "variables": [
+        "Fp",
+        "R",
+        "T",
+        "G",
+        "O"
+      ],
+      "premises": [
+        "Fp",
+        "R",
+        "T"
+      ],
+      "conclusion": "O",
+      "expected_entails": false,
+      "countervaluation": {
+        "Fp": true,
+        "R": true,
+        "T": true,
+        "G": false,
+        "O": false
+      },
+      "interpretation": "third-standpoint argument requires independent authority bridge"
+    },
+    {
+      "id": "G3F5",
+      "label": "explicit_normative_bridge_is_conditionally_valid",
+      "variables": [
+        "Fp",
+        "R",
+        "T",
+        "G",
+        "O"
+      ],
+      "premises": [
+        "Fp",
+        "R",
+        "T",
+        "G",
+        "(Fp & R & T & G) -> O"
+      ],
+      "conclusion": "O",
+      "expected_entails": true,
+      "interpretation": "conditional validity does not certify G is independently justified"
+    },
+    {
+      "id": "G3F6",
+      "label": "knowing_ought_not_causal_mechanism",
+      "variables": [
+        "O",
+        "M"
+      ],
+      "premises": [
+        "O"
+      ],
+      "conclusion": "M",
+      "expected_entails": false,
+      "countervaluation": {
+        "O": true,
+        "M": false
+      },
+      "interpretation": "GIII explicitly separates practical validation from causal explanation"
+    },
+    {
+      "id": "G3F7",
+      "label": "statement_of_ought_not_ground_of_ought",
+      "variables": [
+        "S",
+        "O"
+      ],
+      "premises": [
+        "S"
+      ],
+      "conclusion": "O",
+      "expected_entails": false,
+      "countervaluation": {
+        "S": true,
+        "O": false
+      },
+      "interpretation": "formula identification vs objective validity distinction"
+    }
+  ],
+  "scholarly_positions": [
+    {
+      "id": "ALLISON_CH9",
+      "scholar": "Henry E. Allison",
+      "date": 2011,
+      "pages": "237-269",
+      "url": "https://academic.oup.com/book/9330/chapter-abstract/156104473",
+      "evidence_level": "official_chapter_abstract_only",
+      "position": "construction of CI joins universal law, absolute value, and autonomous authority",
+      "not_full_text": true
+    },
+    {
+      "id": "ALLISON_CH10",
+      "scholar": "Henry E. Allison",
+      "date": 2011,
+      "pages": "272-300",
+      "url": "https://academic.oup.com/book/9330/chapter-abstract/156106595",
+      "evidence_level": "official_chapter_abstract_only",
+      "position": "reciprocity between freedom and moral law is necessary/sufficient in his interpretation",
+      "not_full_text": true
+    },
+    {
+      "id": "ALLISON_CH11",
+      "scholar": "Henry E. Allison",
+      "date": 2011,
+      "pages": "301-330",
+      "url": "https://academic.oup.com/book/9330/chapter-abstract/156112017",
+      "evidence_level": "official_chapter_abstract_only",
+      "position": "not circular but begging question of freedom at preliminary stage; two standpoints justify practical presupposition",
+      "not_full_text": true
+    },
+    {
+      "id": "ALLISON_CH12",
+      "scholar": "Henry E. Allison",
+      "date": 2011,
+      "pages": "331-363",
+      "url": "https://academic.oup.com/book/9330/chapter-abstract/156114177",
+      "evidence_level": "official_chapter_abstract_only",
+      "position": "two standpoints support deduction but apparent unwarranted metaphysical grounding makes it problematic",
+      "not_full_text": true
+    },
+    {
+      "id": "AMERIKS_CH9",
+      "scholar": "Karl Ameriks",
+      "date": 2003,
+      "pages": "225-247",
+      "url": "https://academic.oup.com/book/2072/chapter-abstract/141990519",
+      "evidence_level": "official_chapter_abstract_only",
+      "position": "ambiguities and missteps in early Groundwork III; not necessarily invalidating overall position",
+      "not_full_text": true
+    },
+    {
+      "id": "SEP_KANT_MORAL",
+      "scholar": "Stanford Encyclopedia of Philosophy",
+      "date": 2025,
+      "url": "https://plato.stanford.edu/entries/kant-moral/",
+      "evidence_level": "current_secondary_online_reference_section_only",
+      "position": "freedom/reason and categorical imperative context, not standalone proof",
+      "not_full_text": true
+    }
+  ],
+  "remaining_bridges": [
+    {
+      "id": "P_Fp",
+      "status": "open",
+      "question": "practical self-ascription of freedom justified independently of presupposed moral law?"
+    },
+    {
+      "id": "Fp_R",
+      "status": "open",
+      "question": "free causality being not lawless yields moral rather than any self-imposed law?"
+    },
+    {
+      "id": "T_G",
+      "status": "open",
+      "question": "intelligible standpoint has practical normative priority for finite subject without unproved ontology?"
+    },
+    {
+      "id": "G_O",
+      "status": "open",
+      "question": "can G be warranted without defining G as objectively binding O?"
+    },
+    {
+      "id": "validity_motivation",
+      "status": "open",
+      "question": "reconcile practice-level justification and causal motivational explanation without conflating distinct tasks?"
+    }
+  ],
+  "witness_access": {
+    "BSB_1785": {
+      "url": "https://www.digitale-sammlungen.de/en/details/bsb10926990",
+      "catalog": "confirmed_152_scans",
+      "manifest": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10926990/manifest",
+      "manifest_retrieval": "failed",
+      "printed_page80_image": "not_seen"
+    },
+    "PADERBORN_1786": {
+      "catalog": "https://digital.ub.uni-paderborn.de/eab/content/titleinfo/8074371",
+      "manifest": "https://digital.ub.uni-paderborn.de/i3f/v20/8074371/manifest",
+      "manifest_retrieval": "successful_JSON",
+      "range_second_part": "8078946",
+      "canvas_printed_page80": "https://digital.ub.uni-paderborn.de/i3f/v20/8074371/canvas/8079002",
+      "canvas_exists_in_manifest": true,
+      "canvas_resource_image_retrieval": "failed",
+      "chapter_pdf_url": "https://digital.ub.uni-paderborn.de/download/pdf/8078946.pdf",
+      "chapter_pdf_retrieval": "failed_19MB_limit",
+      "printed_page80_image": "not_seen"
+    },
+    "NYPL_IA_1785": {
+      "url": "https://archive.org/download/grundlegungzurm00vorlgoog/grundlegungzurm00vorlgoog.pdf",
+      "pdf_retrieval": "failed",
+      "printed_page80_image": "not_seen"
+    }
+  },
+  "epistemic_constraints": {
+    "no_pilot_scope_expansion": true,
+    "no_facsimile_evidence_upgrade": true,
+    "no_independent_acceptance": true,
+    "no_main_argument_graph_entails_edge": true,
+    "no_metaphysical_freedom_proven": true,
+    "do_not_omit_GIII_reply_to_circle": true,
+    "do_not_conflate_practical_validity_with_motive_mechanism": true,
+    "all_original_images_unchecked": true,
+    "source_tiers_are_not_accepted_philosophical_proofs": true,
+    "readiness": "draft_open"
+  }
+}
