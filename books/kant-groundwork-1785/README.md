@@ -47,6 +47,7 @@
 - [G-B2证据状态与因果关系离线检验器](05-audit/validate_respect_causality.py)
 - [七项证明义务AA原典锚首次逐条审查](05-audit/PROOF-OBLIGATION-PRIMARY-ANCHOR-AUDIT.md)
 - [R-B2意志形式原则到客观道德法则的逻辑桥审查](05-audit/R-B2-FORMAL-PRINCIPLE-TO-OBJECTIVE-LAW.md)
+- [R-B3第三命题的规范必然性、敬重与Folgerung推论范围（二轮未验收）](05-audit/R-B3-NECESSITY-AND-INFERENCE-SCOPE.md)
 - [G-B2：AA5:75–80敬重动因、感受的积极间接作用与有限理性者条件](05-audit/G-B2-AA5-075-080-FINITE-AGENT-RESPECT.md)
 - [敬重的规范—认识—感受—行动因果层级数据模型](03-comparisons/G-B2-RESPECT-CAUSAL-MODEL.json)
 - [证明义务静态校验器](05-audit/validate_proof_obligations.py)
