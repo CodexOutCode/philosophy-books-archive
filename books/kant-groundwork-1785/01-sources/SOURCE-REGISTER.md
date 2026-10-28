@@ -252,7 +252,7 @@
 - **版本预警V-008**：[Groundlaying初版/二版对照第114项](https://groundlaying.appspot.com/html/diffNotes.html)显示1785、1786原印页80.7转录为“eine Maxime”，1786v及1903学院版改为“eine Materie”；Biondi英译采用“a matter”。**这只是两个原版的数字转录D1与编辑文本对照**，本轮未见初、二版原印第80页图像。Biondi形质论还有AA4:436后文直接出现Materie的支持，不能仅凭一处编校词不同断定其全部论证错误。
 - 专项审计：[O1形式原则→客观法则与V-008](../05-audit/O1-FORMAL-PRINCIPLE-TO-OBJECTIVE-LAW-2024-BIONDI-V008.md)；可核模型：[O1-FORM-OBJECTIVITY-EDITION-PRESSURE.json](../03-comparisons/O1-FORM-OBJECTIVITY-EDITION-PRESSURE.json)。
 - **证据限制**：AA4:419–421、429/431/436/440均为跨范围邻证，不计入KG-P001/P002首轮完成量；R-B2仍OPEN，独立审查未通过。
-- **2026-10-28第四轮公平性升级**：复核§3.1原文，作者**显式排除一般仅主观的准则**，聚焦于已是客观道德法则的实例来分析公式关系。§4.1关于自律的构成性解释应按其自定问题评价；若将此解释用于证明Schönecker的O1，仍需额外提供客观规范效力的独立根据。原版Maxime读法下仍有AA4:436.20–28后续目的/质料词和AA4:431/432立法论证支点；最新[最强重构与反方审计](../05-audit/O1-BIONDI-ORIGINAL-MAXIME-STRONGEST-RECONSTRUCTION.md)记录AA4:450循环及453回应，非第二部分新页数。仍只读出版社HTML，没有新增论文PDF或原版页图检查。
+- **2026-10-28第四轮公平性升级**：复核§3.1原文，作者**显式排除一般仅主观的准则**，聚焦于已是客观道德法则的实例来分析公式关系。§4.1关于自律的构成性解释应按其自定问题评价；若将此解释用于证明Schönecker的O1，仍需额外提供客观规范效力的独立根据。 **续查§4.3**：Biondi明确称多公式进展并非普通逻辑演绎，并借范畴数量的「统一／复多／总体」说明第三层不只是简单合取；只作为与R-B3之M1定义桥的比较压力，不应误称为直接反驳Schönecker。原版Maxime读法下仍有AA4:436.20–28后续目的/质料词和AA4:431/432立法论证支点；最新[最强重构与反方审计](../05-audit/O1-BIONDI-ORIGINAL-MAXIME-STRONGEST-RECONSTRUCTION.md)记录AA4:450循环及453回应，非第二部分新页数。仍只读出版社HTML，没有新增论文PDF或原版页图检查。
 
 ## 来源登记规则
 
