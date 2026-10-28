@@ -254,6 +254,26 @@
 - **证据限制**：AA4:419–421、429/431/436/440均为跨范围邻证，不计入KG-P001/P002首轮完成量；R-B2仍OPEN，独立审查未通过。
 - **2026-10-28第四轮公平性升级**：复核§3.1原文，作者**显式排除一般仅主观的准则**，聚焦于已是客观道德法则的实例来分析公式关系。§4.1关于自律的构成性解释应按其自定问题评价；若将此解释用于证明Schönecker的O1，仍需额外提供客观规范效力的独立根据。 **续查§4.3**：Biondi明确称多公式进展并非普通逻辑演绎，并借范畴数量的「统一／复多／总体」说明第三层不只是简单合取；只作为与R-B3之M1定义桥的比较压力，不应误称为直接反驳Schönecker。原版Maxime读法下仍有AA4:436.20–28后续目的/质料词和AA4:431/432立法论证支点；最新[最强重构与反方审计](../05-audit/O1-BIONDI-ORIGINAL-MAXIME-STRONGEST-RECONSTRUCTION.md)记录AA4:450循环及453回应，非第二部分新页数。仍只读出版社HTML，没有新增论文PDF或原版页图检查。
 
+### K-SEC-16｜Henry E. Allison 2011，四章关于自律、相互性、自由预设、双立场与Deduction
+
+- Henry E. Allison, *Kant's Groundwork for the Metaphysics of Morals: A Commentary* (Oxford University Press, 2011), [图书书目](https://academic.oup.com/book/9330)。
+- 本轮**直接查到作者本人著作的出版社逐章摘要**：章9“Autonomy, Heteronomy, and Constructing the Categorical Imperative” pp237–269， [官方摘要](https://academic.oup.com/book/9330/chapter-abstract/156104473)；章10“The Moral Law, the Categorical Imperative, and the Reciprocity Thesis” pp272–300，[摘要](https://academic.oup.com/book/9330/chapter-abstract/156106595)；章11“The Presupposition of Freedom, the Circle, and the Two Standpoints” pp301–330，[摘要](https://academic.oup.com/book/9330/chapter-abstract/156112017)；章12“The Deduction of the Categorical Imperative and the Outermost Boundary of Practical Philosophy” pp331–363，[摘要](https://academic.oup.com/book/9330/chapter-abstract/156114177)。
+- **阅读等级：仅官方四章摘要，四章正文未取得/未通读，非全文学术审查**。此为较此前“只从Schönecker2012间接得知Allison”更好的**作者本人的摘要证据**，但不允许升级为已核Allison完整论证。
+- 摘要级可陈述范围：章9把普遍性、绝对价值、自治权威联合解释定言命令概念；章10讨论自由与服从道德法则的相互性；章11先批评单凭自由预设的乞题风险，后拟用双立场支持实践自由的预设；章12认为对有限感性主体的定言令式演绎存在“理智界作为感性界根据”的形而上学压力，探讨较弱的解读。
+- 对应[康德第三部分逐句审计](../05-audit/O1-GIII-FREEDOM-AUTONOMY-RECIPROCITY-CIRCLE-AUDIT.md)；全部AA4:446–461只属于KG-P002跨范围邻证，不冒充初轮翻译/校勘验收。
+
+### K-SEC-17｜Karl Ameriks 2003，《奠基》第三部分论证批评
+
+- Karl Ameriks, “Kant's Groundwork III Argument Reconsidered,” in *Interpreting Kant's Critiques* (Oxford University Press, 2003), pp225–247， [出版社正式摘要](https://academic.oup.com/book/2072/chapter-abstract/141990519)。
+- **阅读等级：只读官方章节摘要，未读该章完整正文**；可归纳作者认为GIII开端存在含混和推理失误，同时未断言它们自动推翻康德的最终立场；不得凭摘要重建未见到的详细反例论证。
+- 与Allison2011摘要形成“对双立场实践演绎较为慈善／对GIII前提较为警惕”的**摘要级并置**，不是臆造已读全文的正式双方回应。
+- 接入[第三部分循环与双立场审计](../05-audit/O1-GIII-FREEDOM-AUTONOMY-RECIPROCITY-CIRCLE-AUDIT.md)。
+
+### K-PRI-16｜《奠基》第三部分AA4:446–461（跨范围原典，不计入P002完成）
+
+- **实际阅读：AA在线德文逐页关键段**：[4:446](https://korpora.org/kant/aa04/446.html)消极自由到特殊因果法则；[4:447](https://korpora.org/kant/aa04/447.html)互释与仍为综合命题；[4:448](https://korpora.org/kant/aa04/448.html)实践自由预设；[4:449](https://korpora.org/kant/aa04/449.html)对约束力之问；[4:450](https://korpora.org/kant/aa04/450.html)承认循环风险；[4:451](https://korpora.org/kant/aa04/451.html)、[4:452](https://korpora.org/kant/aa04/452.html)、[4:453](https://korpora.org/kant/aa04/453.html)双立场回应；[4:454](https://korpora.org/kant/aa04/454.html)有限主体的定言应当和自称Deduction；[4:455](https://korpora.org/kant/aa04/455.html)义务与感性/理性区别；[4:461](https://korpora.org/kant/aa04/461.html)实践效力确信与因果动因不可解释性之别。
+- **来源等级：学院版数字转录，非1785印页原版扫描的D3**。所述是作者文本的报告与研究者的分层，不是哲学论证被验证通过。详见[专项](../05-audit/O1-GIII-FREEDOM-AUTONOMY-RECIPROCITY-CIRCLE-AUDIT.md)。
+
 ## 来源登记规则
 
 每条来源必须登记作者/题名/年份、版本、合法访问方式、实际阅读层级、实际页码或段落、支持/反对的具体命题、引用链、外推限制和未核实字段。原典证明“康德在此处写了什么”，不自动证明该论证有效；摘要与书目元数据不等于全文阅读。
