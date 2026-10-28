@@ -40,6 +40,7 @@
 - [Kleingeld 2025 正式论文24页全文：逆溯式论证与反方审查](03-comparisons/KLEINGELD-2025-FULLTEXT-REVIEW.md)
 - [两套第一命题重构的机器可读证明义务](03-comparisons/FIRST-PROPOSITION-PROOF-OBLIGATIONS.json)
 - [第一命题与道德价值的逻辑反模型审计](05-audit/FIRST-PROPOSITION-LOGIC-TEST.md)
+- [G-B1善良意志价值与行动道德价值专项审计（含Kahn脚注3勘误）](05-audit/G-B1-GOOD-WILL-TO-ACTION-VALUE.md)
 - [七项证明义务AA原典锚首次逐条审查](05-audit/PROOF-OBLIGATION-PRIMARY-ANCHOR-AUDIT.md)
 - [R-B2意志形式原则到客观道德法则的逻辑桥审查](05-audit/R-B2-FORMAL-PRINCIPLE-TO-OBJECTIVE-LAW.md)
 - [证明义务静态校验器](05-audit/validate_proof_obligations.py)
