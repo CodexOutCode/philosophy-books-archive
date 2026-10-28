@@ -1,5 +1,15 @@
 # 接手说明｜当前阶段
 
+## 最新断点｜2026-10-28 七项证明义务首次原文压力审查
+
+- 新增 `05-audit/PROOF-OBLIGATION-PRIMARY-ANCHOR-AUDIT.md`：R-B1/B2/B3、G-B1/B2/B3/B4 **7/7已有原文锚与反方问题，0/7通过严格证明**，不把证据存在冒充逻辑有效。
+- 新核读[AA4:390.4–8](https://korpora.org/kant/aa04/390.html)及Stephen Orr 1785原版序言x页转录，确证康德区分“合乎法则”和“为了法则”；1785实物图像仍未核。
+- 修改 `FIRST-PROPOSITION-PROOF-OBLIGATIONS.json` 每项增加 `first_pass`，并区分B真诚相信、D主观因认定义务而行动、L确实出于客观法则、C客观合规、W特殊道德价值；CM1仅在D主观意义下是D⇒C的反模型。
+- Schönecker的严格演绎重构需要独立证明额外大前提，并非康德前文直接给出。Kleingeld2025正式论文仍未完整读；1785印页13–17原版图片仍未成功查看。
+- 本PR保持Draft，不改他人工作；待独立学术审查与底本图像校勘。
+
+
+
 ## 2026-10-28 最新断点：P1两大重构的形式逻辑压力测试
 
 - 新增`03-comparisons/FIRST-PROPOSITION-PROOF-OBLIGATIONS.json`，列P1-R敬重重构3项与P1-G善良意志重构4项必须证明的桥梁，**七项全部open**；另设C/D/W/G不同的评价变量。

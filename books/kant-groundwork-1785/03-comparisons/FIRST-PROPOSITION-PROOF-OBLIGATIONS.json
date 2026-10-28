@@ -41,17 +41,38 @@
         {
           "id": "R-B1",
           "question": "为何AA 4:397-399案例允许引入敬重,尽管该词到第三命题才明确出现?",
-          "status": "open"
+          "status": "open",
+          "first_pass": {
+            "evidence_level": "AA_text_checked_and_scholarship_as_previous_read",
+            "anchors": "AA 4:397 lines 11-21; AA 4:400 lines 17-21; AA 4:401 footnote",
+            "unresolved_bridge": "Excluding interest/inclination in cases does not yet introduce respect as an independently justified premise.",
+            "finding": "textual_anchor_located_not_proof",
+            "status": "open"
+          }
         },
         {
           "id": "R-B2",
           "question": "第二命题中的意志原则为何必须是客观法则而非主观任意准则?",
-          "status": "open"
+          "status": "open",
+          "first_pass": {
+            "evidence_level": "AA_text_checked_and_scholarship_as_previous_read",
+            "anchors": "AA 4:400 lines 1-16; Maxime footnote; Schönecker 2012 p284",
+            "unresolved_bridge": "Schönecker's objective-law P2S strengthens the literal will-principle claim; needs separate support.",
+            "finding": "textual_anchor_located_not_proof",
+            "status": "open"
+          }
         },
         {
           "id": "R-B3",
           "question": "从动机归属和准则价值如何进一步推出义务包含必然性?",
-          "status": "open"
+          "status": "open",
+          "first_pass": {
+            "evidence_level": "AA_text_checked_and_scholarship_as_previous_read",
+            "anchors": "AA 4:400 lines 17-19; Schönecker 2012 pp284-285",
+            "unresolved_bridge": "The formal deduction depends on extra premises; the necessity in P3 has not been derived by naming it.",
+            "finding": "textual_anchor_located_not_proof",
+            "status": "open"
+          }
         }
       ]
     },
@@ -70,31 +91,61 @@
         {
           "id": "G-B1",
           "question": "从无条件善的断言到具有特殊道德价值的义务行动,需要怎样的价值传递桥梁?",
-          "status": "open"
+          "status": "open",
+          "first_pass": {
+            "evidence_level": "AA_text_checked_and_scholarship_as_previous_read",
+            "anchors": "AA 4:393; AA 4:397 lines 1-10; AA 4:390 lines 4-8",
+            "unresolved_bridge": "Duty contains good will under subjective impediments, but moral-worth transfer to each action remains open.",
+            "finding": "textual_anchor_located_not_proof",
+            "status": "open"
+          }
         },
         {
           "id": "G-B2",
           "question": "从道德价值的根据到主观敬重的实际动机需要什么前提?",
-          "status": "open"
+          "status": "open",
+          "first_pass": {
+            "evidence_level": "AA_text_checked_and_scholarship_as_previous_read",
+            "anchors": "AA 4:399-400; AA 4:401 respect note",
+            "unresolved_bridge": "Value grounding does not by itself explain why objective law causes subjective respect.",
+            "finding": "textual_anchor_located_not_proof",
+            "status": "open"
+          }
         },
         {
           "id": "G-B3",
           "question": "Folgerung若为逆溯论证而非演绎,何种回溯条件是必要而非替代性的?",
-          "status": "open"
+          "status": "open",
+          "first_pass": {
+            "evidence_level": "AA_text_checked_and_scholarship_as_previous_read",
+            "anchors": "AA 4:397; AA 4:400 Folgerung; AA 4:402",
+            "unresolved_bridge": "Regressive analysis still needs necessity/uniqueness and full Kleingeld paper not yet read.",
+            "finding": "textual_anchor_located_not_proof",
+            "status": "open"
+          }
         },
         {
           "id": "G-B4",
           "question": "是否必须区分康德的分析性说明与规范约束的最终确证(第三部分)?",
-          "status": "open"
+          "status": "open",
+          "first_pass": {
+            "evidence_level": "AA_text_checked_and_scholarship_as_previous_read",
+            "anchors": "AA 4:391-392 preface; Groundwork I; Groundwork III AA 4:446+",
+            "unresolved_bridge": "Analytic discovery vs ultimate vindication remains to be tested in Part III.",
+            "finding": "textual_anchor_located_not_proof",
+            "status": "open"
+          }
         }
       ]
     }
   ],
   "logical_vocabulary": {
     "C": "行为实际上符合义务(规范合规性)",
-    "D": "行动者以履行义务为行动根据(主观动机)",
-    "W": "一次行动在该解释下具有康德特殊意义的道德价值",
-    "G": "行动者长期品格/Gesinnung，不可由一次行动推断"
+    "D": "因主体所理解为义务的要求而行动，主观工作定义；不预设义务判断客观正确",
+    "W": "作为Kahn解释模型的特殊道德价值，未证明与序言moralisch gut在各语境完全等值",
+    "G": "行动者长期品格/Gesinnung，不可由一次行动推断",
+    "B": "主体真诚地相信某行为是义务；仅有该信念并不意味着信念推动行动",
+    "L": "行动确实因客观有效的道德法则而作；是否与D等价是争议问题"
   },
   "kahn_2026_necessary_condition": {
     "formula": "W -> (C and D)",
@@ -108,7 +159,7 @@
       "C": false,
       "D": true,
       "W": false,
-      "interpretation": "行为者真诚但错误地认定某事是义务; 不等于行为实际合乎义务",
+      "interpretation": "主观D可为真但行动客观不合规C为假；若把D改成确实因客观法则行动，必须重新审查该反模型的语义。",
       "kind": "logical_witness_not_historical_case"
     },
     {
@@ -117,7 +168,7 @@
       "C": true,
       "D": true,
       "W": false,
-      "interpretation": "仅凭必要条件不能推出充分条件; 保留被主张的规范价值判断未决",
+      "interpretation": "仅从必要条件W⇒(C∧D)不能推出其逆命题；不声称真实世界存在或康德认可这样的道德反例。",
       "kind": "formal_witness_not_claim_of_actual_Kantian_case"
     }
   ],
@@ -151,5 +202,19 @@
     "first_edition_1785_images": "not_checked",
     "second_edition_1786_critical_images": "checked_selectively",
     "independent_philosophy_review": "not_checked"
-  }
+  },
+  "cross_scope_evidence": [
+    {
+      "id": "K-PRI-12",
+      "edition": "AA and 1785 original digital transcription",
+      "aa": "AA 4:390 lines 4-8",
+      "first_edition": "1785 Vorrede roman printed x, approx lines 5-11",
+      "AA_url": "https://korpora.org/kant/aa04/390.html",
+      "first_edition_url": "https://groundlaying.appspot.com/html/gms1785_table.html",
+      "facsimile_1785": "not_checked",
+      "significance": "Morally good is not mere conformity to law; action also for the law's sake",
+      "scope": "preface cross-reference; not a pilot-completion page"
+    }
+  ],
+  "semantic_warning": "CM1 works under subjectively motivated D, not if D is defined as infallibly correct obedience to objectively valid law; AA4:390 does not settle W iff C&D."
 }

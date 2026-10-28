@@ -94,6 +94,13 @@
 - 当前证据：第一版真实扫描**已定位/可打开文件**，但有关V-003/004/005/009的影像级D3-1785依然NOT CHECKED。
 - 精确访问失败、版本鉴别、下一步图像验收：见 [FACSIMILE-1785-NYPL-IA-RECORD.md](FACSIMILE-1785-NYPL-IA-RECORD.md)。
 
+### K-PRI-12｜序言 AA 4:390 的合规与法则动机
+
+- [AA 4:390第4–8行](https://korpora.org/kant/aa04/390.html)：本轮实际逐行阅读。康德明确区分行动符合道德法则与为法则之故而行动；非道德根据偶尔也能产生合法则行为。
+- [1785第一版Vorrede数字转录](https://groundlaying.appspot.com/html/gms1785_table.html)：原书序言罗马印页x约5–11行相应内容已读；仍是D1转录，**原书扫描图像未看**。
+- 这是一条跨首轮批次范围的序言文本锚，不增加AA4:393–400的完成分母；`moralisch gut`与`moralischer Wert`及主观误判义务的关系未定。
+- 作者侧逐项说明：[七项原典证据回查](../05-audit/PROOF-OBLIGATION-PRIMARY-ANCHOR-AUDIT.md)。
+
 ## 二手研究与解释史
 
 ### K-SEC-01｜Stanford Encyclopedia of Philosophy：Kant’s Moral Philosophy

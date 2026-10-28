@@ -38,6 +38,7 @@
 - [第一命题/第三命题推论方式与道德价值：专题论文比较](03-comparisons/FIRST-PROPOSITION-AND-MORAL-WORTH-SCHOLARSHIP.md)
 - [两套第一命题重构的机器可读证明义务](03-comparisons/FIRST-PROPOSITION-PROOF-OBLIGATIONS.json)
 - [第一命题与道德价值的逻辑反模型审计](05-audit/FIRST-PROPOSITION-LOGIC-TEST.md)
+- [七项证明义务AA原典锚首次逐条审查](05-audit/PROOF-OBLIGATION-PRIMARY-ANCHOR-AUDIT.md)
 - [证明义务静态校验器](05-audit/validate_proof_obligations.py)
 - [第一轮作者侧反方压力审查](05-audit/PILOT-ADVERSARIAL-REVIEW-01.md)
 - [首轮哲学论证推理充分性压力审查02](05-audit/PILOT-ARGUMENT-VALIDITY-CHECK.md)
