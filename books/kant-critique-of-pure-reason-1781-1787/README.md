@@ -275,3 +275,8 @@ D32｜预成论、主观必然与对象必然：
 - [R32-01–R32-12 可否证反模型和证据账本](01-sources/d32-preformation-objective-necessity-ledger.csv)
 - [KCPR-063：Ferrini 2023 正式开放全文](01-sources/source-register.csv)
 - 核心结论：§27 反驳任意预植心理习惯不足以说明对象必要性，但不是 §26 的替代正面证明；区分 S-psych / S-trans / O-causal。K42 IN_PROGRESS，K43 OPEN。
+
+D33｜客观必然性许可证 N（K43）：
+- [D33：§§17–20/24/26–27 的最强条件性推导](02-research/d33-objective-necessity-conditional-license.md)
+- [R33-01–R33-12 反证和证据账本](01-sources/d33-objective-necessity-license-ledger.csv)
+- 重点：客观判断形式 O-form、经验谓词真值 T-emp、范畴连接规则 K-conn 不可互换；N1 适用域/N2 范畴规则/N3 对象性/N4 全称域分别保持开放。K43 IN_PROGRESS，非已证成。
