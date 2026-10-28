@@ -1654,6 +1654,128 @@
         "KCPR-053"
       ],
       "revision_trigger": "独立检查 §20–26 推论，不能将必要符合误写成综合事件严格同一，也不能缩为仅显式对象判断。"
+    },
+    {
+      "id": "P-D29-01",
+      "kind": "PREMISE",
+      "label": "§18：原初统觉的客观统一不同于经验联想所成的主观意识统一；后者依具体经验条件",
+      "version": "B",
+      "anchors": [
+        "AA III 113 §18 lines 3–24"
+      ],
+      "status": "text_checked",
+      "evidence_type": "P",
+      "rationale": "康德明确对比两种统一；不能把主观联想说成与客观统觉绝对无关，也不能把直观给予视为显式经验判断。",
+      "source_refs": [
+        "KCPR-060",
+        "KCPR-059"
+      ],
+      "revision_trigger": "B 1787 原版目视核验与语法审计；原文在具体条件下谈经验统一的派生关系。"
+    },
+    {
+      "id": "P-D29-02",
+      "kind": "PREMISE",
+      "label": "§19：‘物体是重的’是偶然的经验判断，却具有要求客观统一的形式，不同于主体携物时的压力感",
+      "version": "B",
+      "anchors": [
+        "AA III 114 §19 lines 3–31"
+      ],
+      "status": "text_checked",
+      "evidence_type": "P",
+      "rationale": "客观判断的有效性并不使其经验谓词成为先天必然；须把判断的统一形式与经验内容区分。",
+      "source_refs": [
+        "KCPR-060"
+      ],
+      "revision_trigger": "检查 §19 判断举例与 §26 自然法则性/特殊经验规律的关系，防止混为同一命题。"
+    },
+    {
+      "id": "P-D29-03",
+      "kind": "PREMISE",
+      "label": "§20–21 脚注：直观的统一使一个对象被给予，并含有综合及与统觉统一的关系；§21 仍称此为演绎开端",
+      "version": "B",
+      "anchors": [
+        "AA III 115 §20–21 lines 5–30 and footnote"
+      ],
+      "status": "text_checked",
+      "evidence_type": "P",
+      "rationale": "脚注对‘对象被给予完全无需综合’施压；但‘被给予的对象’不能等同于已完成的客观经验判断或全称范畴证明。",
+      "source_refs": [
+        "KCPR-060",
+        "KCPR-059"
+      ],
+      "revision_trigger": "独立核验页脚位置、对象被给予的句法对象，以及第一步和第二步之关系。"
+    },
+    {
+      "id": "P-D29-04",
+      "kind": "PREMISE",
+      "label": "§17 的画线：认识确定的空间对象需具体的综合统一；不能由有限图形构造直接推出无限 world-unity",
+      "version": "B",
+      "anchors": [
+        "AA III 112 §17 lines 1–12"
+      ],
+      "status": "text_checked",
+      "evidence_type": "P",
+      "rationale": "文本例示对确定线和空间对象的认识，不是完成式合成无限空间整体的证明。",
+      "source_refs": [
+        "KCPR-060"
+      ],
+      "revision_trigger": "与 B160 形式直观的空间对象性和 D27 不确定整体单一表象并列阅读。"
+    },
+    {
+      "id": "Q-D29-01",
+      "kind": "OPEN_QUESTION",
+      "label": "G（直观中对象被给予）→ C（确定空间对象被认识）／J（客观判断）需要哪些额外条件？",
+      "version": "B",
+      "anchors": [
+        "AA III 111–115 §§17–21"
+      ],
+      "status": "open",
+      "evidence_type": "I",
+      "rationale": "§20 注释把对象被给予与综合统一相关联，但 §17/§19 把确定空间知识和客观经验判断当作不同认识任务。",
+      "source_refs": [
+        "KCPR-060",
+        "KCPR-059"
+      ],
+      "revision_trigger": "构造对象被给予但未作显式判断的反模型；区分没有显式判断和完全没有统觉条件。"
+    },
+    {
+      "id": "Q-D29-02",
+      "kind": "OPEN_QUESTION",
+      "label": "C/J 的局部对象性为何足以推出 E（B164 所有可能知觉就其连接而言受范畴约束）？",
+      "version": "B",
+      "anchors": [
+        "AA III 115 §20–21",
+        "AA III 119–120 §24",
+        "AA III 125–127 §26"
+      ],
+      "status": "open",
+      "evidence_type": "I",
+      "rationale": "单个画线和经验判断例子不能代替 §26 从领会综合、形象综合、范畴的必然符合到所有可能经验对象的推论。",
+      "source_refs": [
+        "KCPR-060",
+        "KCPR-052",
+        "KCPR-053"
+      ],
+      "revision_trigger": "检验 §20 第一阶段条件性与 §21 声称不足；结合 §24 具体感性应用和 §26 的全称域。"
+    },
+    {
+      "id": "I-D29-01",
+      "kind": "INTERPRETATION",
+      "label": "W1 world-unity、G 直观对象给予、C 确定空间知识、J 客观判断、E 经验连接是不同的论证目标，须防止对象性与统觉统一同名偷换",
+      "version": "B+secondary",
+      "anchors": [
+        "D27–D29",
+        "AA III 111–115",
+        "AA III 119–127"
+      ],
+      "status": "reconstruction",
+      "evidence_type": "I",
+      "rationale": "作为本项目的目标类型审计，保留相互依赖的可能性，但不得用相同的 Object/Einheit 术语直接推定活动身份与全称有效性。",
+      "source_refs": [
+        "KCPR-060",
+        "KCPR-058"
+      ],
+      "revision_trigger": "独立审核各对象性目标的原文语义，不把研究者标签当作康德本人的正式术语。"
     }
   ],
   "edges": [
@@ -3259,6 +3381,133 @@
         "知觉=判断=知识"
       ],
       "revision_trigger": "结合 Laiho 直接个别化论证与 §26 技术定义。"
+    },
+    {
+      "id": "I-D29-E01",
+      "from": "P-D29-03",
+      "to": "Q-D28-01",
+      "relation": "QUALIFIES",
+      "status": "reconstruction",
+      "version_scope": "B",
+      "anchor": "AA III 115 §20–21 footnote",
+      "warrant": "W1→客观对象认识前，先审查‘对象在直观中被给予’本身已包含何种统一/统觉条件。",
+      "alternatives": [
+        "对象被给予=显式客观判断",
+        "对象被给予=完全无综合"
+      ],
+      "revision_trigger": "区分 G、C 和 J。"
+    },
+    {
+      "id": "I-D29-E02",
+      "from": "P-D29-04",
+      "to": "Q-D29-01",
+      "relation": "SUPPORTS",
+      "status": "reconstruction",
+      "version_scope": "B",
+      "anchor": "AA III 112 §17",
+      "warrant": "确定空间对象认识需要具体综合活动，不能由任意单一空间指向直接推出。",
+      "alternatives": [
+        "有限画线就是无限整体完成综合"
+      ],
+      "revision_trigger": "核无限视域与有限图形的对象类型。"
+    },
+    {
+      "id": "I-D29-E03",
+      "from": "P-D29-03",
+      "to": "Q-D29-01",
+      "relation": "QUALIFIES",
+      "status": "reconstruction",
+      "version_scope": "B",
+      "anchor": "AA III 115 note",
+      "warrant": "对象被给予未必缺乏统觉关联，但也不等于对象判断已经成立。",
+      "alternatives": [
+        "两种极端"
+      ],
+      "revision_trigger": "若原文语法/其他段落要求更强等价，则修订。"
+    },
+    {
+      "id": "I-D29-E04",
+      "from": "P-D29-01",
+      "to": "P-D29-02",
+      "relation": "SUPPORTS",
+      "status": "reconstruction",
+      "version_scope": "B",
+      "anchor": "AA III 113–114 §§18–19",
+      "warrant": "客观统觉统一区别于经验联想，为判断的客观有效形式提供文本背景。",
+      "alternatives": [
+        "所有经验联系都是客观判断"
+      ],
+      "revision_trigger": "审计经验统一派生关系与条件。"
+    },
+    {
+      "id": "I-D29-E05",
+      "from": "P-D29-02",
+      "to": "Q-D29-02",
+      "relation": "QUALIFIES",
+      "status": "reconstruction",
+      "version_scope": "B",
+      "anchor": "AA III 114; AA III 127",
+      "warrant": "偶然经验判断的客观性不意味着所有经验谓词/特殊自然法则可以先天推出。",
+      "alternatives": [
+        "客观性就是经验内容先天必然"
+      ],
+      "revision_trigger": "结合 §26 对特殊经验规律的限制。"
+    },
+    {
+      "id": "I-D29-E06",
+      "from": "Q-D29-01",
+      "to": "Q-D29-02",
+      "relation": "REQUIRES",
+      "status": "open",
+      "version_scope": "B",
+      "anchor": "AA III 111–115,119–127",
+      "warrant": "G→C/J 与 C/J→全部经验连接是不同推论，不可合并。",
+      "alternatives": [
+        "同名‘统一’可直接完成所有步骤"
+      ],
+      "revision_trigger": "独立证明每条必要性桥梁。"
+    },
+    {
+      "id": "I-D29-E07",
+      "from": "I-D29-01",
+      "to": "Q-D26-02",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B+secondary",
+      "anchor": "Rosefeldt world-unity via SEP §1.5; AA III 111–127",
+      "warrant": "空间 world-unity 需要明确给出对象性目标，不能直接借用范畴对所有经验知觉的全称结论。",
+      "alternatives": [
+        "world-unity 一旦成立则所有经验对象都已被范畴化"
+      ],
+      "revision_trigger": "Rosefeldt 正式全文与 Sutherland ch.5 仍未完整核读。"
+    },
+    {
+      "id": "I-D29-E08",
+      "from": "P-D29-03",
+      "to": "I-D29-01",
+      "relation": "SUPPORTS",
+      "status": "reconstruction",
+      "version_scope": "B",
+      "anchor": "§20–21 footnote",
+      "warrant": "G 是需要单独记录的文本对象类型，不能一律折叠进 C/J。",
+      "alternatives": [
+        "G=C=J=E"
+      ],
+      "revision_trigger": "独立哲学内容审查。"
+    },
+    {
+      "id": "I-D29-E09",
+      "from": "Q-D29-02",
+      "to": "Q-D28-02",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B",
+      "anchor": "B164; §19/20/24",
+      "warrant": "D28 的 W2→W3 必须分为确定空间对象认识、经验判断与范畴连接有效性不同目标。",
+      "alternatives": [
+        "W2=显式判断，直接推出W3"
+      ],
+      "revision_trigger": "检查 §26 领会综合的技术范围与 §20 阶段条件。"
     }
   ]
 }
