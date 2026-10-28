@@ -1,7 +1,7 @@
 {
   "schema_version": "0.1",
   "status": "PARTIAL_ARGUMENT_MAP_TEXT_CHECKED_NOT_INDEPENDENTLY_AUDITED_OR_RENDERED",
-  "note": "D8 的有界论证图。A 版 A116-A130 页图已目视检查；B 版 AA III 115-129 为学术转录核读，BBAW B 版原版页图未目视核验。边标记为原文关系或解释性重构；不代表独立审查或视觉验收完成。 D14 supplements the D13 Pendlebury route with the AA III 126 same-spontaneity footnote, McLear's two-unity reading, Onof's content/genesis distinction, and the universal-scope test. The graph remains unrendered and independently unaudited. D16 adds a primary-text dependency-semantics audit: the B162 footnote explicitly claims to prove necessary conformity; AA III 127 specifies understanding-dependence for unity and sensibility-dependence for manifold. The graph distinguishes this candidate rule-governance reading from generic property transfer and circularity risks. Source evidence is transcription-level; BBAW facsimile review remains pending. D17 refines the broad M/L labels into J/A/M/E/L, audits the exclusive formal-intuition bridge separately from the imagination-understanding dependency, and records the universal-scope and circularity risks. The graph remains unrendered and independently unaudited. D17's J/A/M/E/L segmentation is now represented by text-anchor nodes. D19 adds Laiho's scope challenge: immediate particularization vs successive apprehensive synthesis; the universal category claim remains explicit but is qualified by 'insofar as connected'. The graph is still not rendered or independently audited.\nD22: decomposing-synthesis/infinite-space competing interpretation added with source-access caveat KCPR-054; full Rosefeldt text not verified, original B facsimile pending. Not independent scholarly or visual acceptance.",
+  "note": "D8 的有界论证图。A 版 A116-A130 页图已目视检查；B 版 AA III 115-129 为学术转录核读，BBAW B 版原版页图未目视核验。边标记为原文关系或解释性重构；不代表独立审查或视觉验收完成。 D14 supplements the D13 Pendlebury route with the AA III 126 same-spontaneity footnote, McLear's two-unity reading, Onof's content/genesis distinction, and the universal-scope test. The graph remains unrendered and independently unaudited. D16 adds a primary-text dependency-semantics audit: the B162 footnote explicitly claims to prove necessary conformity; AA III 127 specifies understanding-dependence for unity and sensibility-dependence for manifold. The graph distinguishes this candidate rule-governance reading from generic property transfer and circularity risks. Source evidence is transcription-level; BBAW facsimile review remains pending. D17 refines the broad M/L labels into J/A/M/E/L, audits the exclusive formal-intuition bridge separately from the imagination-understanding dependency, and records the universal-scope and circularity risks. The graph remains unrendered and independently unaudited. D17's J/A/M/E/L segmentation is now represented by text-anchor nodes. D19 adds Laiho's scope challenge: immediate particularization vs successive apprehensive synthesis; the universal category claim remains explicit but is qualified by 'insofar as connected'. The graph is still not rendered or independently audited.\nD22: decomposing-synthesis/infinite-space competing interpretation added with source-access caveat KCPR-054; full Rosefeldt text not verified, original B facsimile pending. Not independent scholarly or visual acceptance. D27 adds the official Cambridge Sutherland chapter 5 summary with abstract-only provenance and models the finite-local to indeterminate-world unity quantifier gap; the candidate models are not attributed to Rosefeldt as direct quotations.",
   "nodes": [
     {
       "id": "A-D8-01",
@@ -1491,6 +1491,61 @@
         "KCPR-053"
       ],
       "revision_trigger": "严格列出非循环桥接与反例，结合 D21 全称域对读。"
+    },
+    {
+      "id": "S-D27-01",
+      "kind": "SOURCE",
+      "label": "Sutherland 2021 ch.5 官方摘要：单一的直观表象模式与不确定的连续杂多表象可能相容",
+      "version": "secondary",
+      "anchors": [
+        "Sutherland, Kant's Mathematical World, ch.5, Cambridge official summary"
+      ],
+      "status": "abstract_only",
+      "evidence_type": "S",
+      "rationale": "只读 Cambridge 官方章节摘要，尚未读到章节正文；不能声称他已为 Rosefeldt world-unity 提供完整证明。",
+      "source_refs": [
+        "KCPR-058"
+      ],
+      "revision_trigger": "取得章节合法全文后核验 representing singularly 与不确定对象的论证及脚注。"
+    },
+    {
+      "id": "I-D27-01",
+      "kind": "INTERPRETATION",
+      "label": "局部可构成与局部相容不自动推出对无限整体的完成合成：存在全称量词及对象类型的跨越",
+      "version": "researcher_model",
+      "anchors": [
+        "D26 R26-02/R26-03",
+        "SEP 2026 §1.5"
+      ],
+      "status": "researcher_countermodel",
+      "evidence_type": "I",
+      "rationale": "形式推论警戒：对每个有限 R 存在 S(R)，未必存在一项完成无限所有部分的 S_world；应检验非枚举的整体统一机制。",
+      "source_refs": [
+        "KCPR-057",
+        "KCPR-058"
+      ],
+      "revision_trigger": "核 Rosefeldt 正文是否主张完成的无穷操作，或主张不确定的单一表象；不可把反模型归给作者。"
+    },
+    {
+      "id": "Q-D27-01",
+      "kind": "OPEN_QUESTION",
+      "label": "world-unity 是无限部分的完成合成、规则式整体指向，还是不确定连续杂多的单一直观模式？",
+      "version": "B+secondary",
+      "anchors": [
+        "A25/B39–40",
+        "B160–161n.",
+        "Sutherland 2021 ch.5 official summary",
+        "D27"
+      ],
+      "status": "open",
+      "evidence_type": "I",
+      "rationale": "该区分决定有限主体能否表象无限整体，却不独立给出范畴必要性；需同时区别 W-content 与 W-act。",
+      "source_refs": [
+        "KCPR-058",
+        "KCPR-057",
+        "KCPR-049"
+      ],
+      "revision_trigger": "完整核读 Sutherland ch.5 与 Rosefeldt 正文，和 B160–161 原版对照。"
     }
   ],
   "edges": [
@@ -2928,6 +2983,62 @@
         "由局部构图可直接推出所有感性内容已范畴化"
       ],
       "revision_trigger": "对照 D21 与 §27 范围限定。"
+    },
+    {
+      "id": "I-D27-E01",
+      "from": "S-D27-01",
+      "to": "Q-D26-01",
+      "relation": "QUALIFIES",
+      "status": "abstract_only",
+      "version_scope": "secondary",
+      "anchor": "Sutherland 2021 ch.5 official summary",
+      "warrant": "“单一表象模式”与“完全确定的对象”可区分，提醒 world-unity 不必被理解成完成列举所有部分。",
+      "alternatives": [
+        "world-unity 必须是穷尽所有部分的完成构成"
+      ],
+      "revision_trigger": "取得权威章节全文后检验是否支持该用途。"
+    },
+    {
+      "id": "I-D27-E02",
+      "from": "I-D27-01",
+      "to": "Q-D26-01",
+      "relation": "QUALIFIES",
+      "status": "researcher_countermodel",
+      "version_scope": "B+secondary",
+      "anchor": "D26 R26-02/R26-03",
+      "warrant": "局部可构成性与整体已被完成构成之间有量词跨越，不能直接转换。",
+      "alternatives": [
+        "通过不确定整体的单一表象模式绕开完成列举"
+      ],
+      "revision_trigger": "检验从局部构成到 global/world unity 的精确前提。"
+    },
+    {
+      "id": "I-D27-E03",
+      "from": "Q-D27-01",
+      "to": "Q-D26-02",
+      "relation": "REQUIRES",
+      "status": "open",
+      "version_scope": "B+secondary",
+      "anchor": "B160–164; SEP §1.5",
+      "warrant": "即使解释 world-unity 的单一整体指向，仍须证明该统一为何是范畴性的且具有 B164 的普遍范围。",
+      "alternatives": [
+        "将世界统一直接定义为范畴统一"
+      ],
+      "revision_trigger": "从 §§17–20、§24、§26 独立检验规则必要性和知觉量化范围。"
+    },
+    {
+      "id": "I-D27-E04",
+      "from": "I-D27-01",
+      "to": "Q-D27-01",
+      "relation": "SUPPORTS",
+      "status": "researcher_countermodel",
+      "version_scope": "B+secondary",
+      "anchor": "D27 CM27-A through CM27-D",
+      "warrant": "量词区分揭示穷尽、规则式整体指向、单一模式与双层表象是不同候选机制。",
+      "alternatives": [
+        "把所有 world-unity 论证视为一种完成合成"
+      ],
+      "revision_trigger": "逐项测试 R27-01–R27-08，若源文提供非枚举机制则修订。"
     }
   ]
 }
