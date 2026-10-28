@@ -229,3 +229,10 @@ D26｜Rosefeldt 双综合与 world-unity：
 - [R26-01–R26-07 可否证推论账本](01-sources/d26-world-unity-and-composing-synthesis-ledger.csv)
 - [来源 KCPR-057：SEP《Kant's Transcendental Arguments》，2026-10-24 实质修订版](01-sources/source-register.csv)
 - 新校正：Rosefeldt 2022 的二手重构有分解使 H 显现、构成综合负责 U-local/U-world，以及通向范畴的后续推论。出版社原论文全文访问受阻，不能报 FULL_TEXT_READ；K36 IN_PROGRESS。
+
+
+D27｜world-unity 的不确定表象与量词测试：
+- [D27 研究备忘录](02-research/d27-world-unity-indeterminate-representation-quantifier-test.md)
+- [R27-01–R27-08 反模型与证据账本](01-sources/d27-world-unity-quantifier-countermodels.csv)
+- [KCPR-058：Sutherland（2021）第五章官方摘要](01-sources/source-register.csv)
+- 研究边界：局部有限构成不自动意味着无限整体已完成合成；单一的不确定整体表象与范畴普遍有效性仍是不同的待证目标。Sutherland 章节仅摘要已读，Rosefeldt 原文尚未直读。
