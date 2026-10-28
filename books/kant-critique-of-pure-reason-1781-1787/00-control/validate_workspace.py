@@ -32,6 +32,7 @@ CHECKED_CSVS = (
     "d28-givenness-objective-unity-category-bridge-ledger.csv",
     "d29-object-givenness-cognition-judgment-ledger.csv",
     "d30-section20-21-givenness-scope-ledger.csv",
+    "d31-figurative-synthesis-necessity-preformation-ledger.csv",
 )
 GRAPH = ROOT / "04-visuals" / "pilot-b-d8-argument-map.json"
 TODO = ROOT / "00-control" / "TODO.md"
