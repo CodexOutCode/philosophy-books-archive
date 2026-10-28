@@ -111,7 +111,7 @@
         "K-SEC-10",
         "K-SEC-11"
       ],
-      "reading_level": "Kahn_full_text;Kleingeld_abstract_and_public_handout_only",
+      "reading_level": "Kleingeld_2025_full_pdf_text_read_no_page_screenshots;Kahn_2026_full_text",
       "reasoning_mode": "regressive_analytic_or_value_grounding_competing",
       "proof_obligations": [
         {
@@ -145,7 +145,7 @@
           "first_pass": {
             "evidence_level": "AA_text_checked_and_scholarship_as_previous_read",
             "anchors": "AA 4:397; AA 4:400 Folgerung; AA 4:402",
-            "unresolved_bridge": "Regressive analysis still needs necessity/uniqueness and full Kleingeld paper not yet read.",
+            "unresolved_bridge": "Kleingeld 2025 full PDF now read: she explicitly requires exhaustive candidate sets for regressive validity (PDF pp.4-5) and notes G4:393 candidate completeness is not independently proved (PDF p.9); proof obligation remains open.",
             "finding": "textual_anchor_located_not_proof",
             "status": "open"
           },
@@ -153,6 +153,18 @@
             "verification": "author_side_formal_test_only",
             "assessment": "The dichotomous elimination is formally valid, but does not independently prove unique regressive grounding",
             "script": "../05-audit/validate_formal_material_bridge.py",
+            "status": "open"
+          },
+          "scholarship_fulltext": {
+            "source_id": "K-SEC-11",
+            "reading_level": "full_pdf_text_24_pages_no_visual_screenshots",
+            "specific_pages": [
+              "PDF 4-5 methodological exhaustiveness",
+              "PDF 9 unproved completeness of unconditional-good candidates",
+              "PDF 13-15 regressive Third Proposition",
+              "PDF 16-20 concluding inference"
+            ],
+            "conclusion": "interprets inference structure but does not independently prove all philosophical premises",
             "status": "open"
           }
         },
@@ -166,9 +178,20 @@
             "unresolved_bridge": "Analytic discovery vs ultimate vindication remains to be tested in Part III.",
             "finding": "textual_anchor_located_not_proof",
             "status": "open"
+          },
+          "scholarship_fulltext": {
+            "source_id": "K-SEC-11",
+            "reading_level": "full_pdf_text_24_pages_no_visual_screenshots",
+            "specific_pages": [
+              "PDF 18-19 d.i. both sides normatively prescriptive and auch remains ambiguous",
+              "PDF 20-21 prescriptive practice vs deeper justification"
+            ],
+            "conclusion": "identification distinguished from later vindication; independent normative proof not yet supplied",
+            "status": "open"
           }
         }
-      ]
+      ],
+      "first_proposition_source_fulltext": "https://philpapers.org/archive/KLEKAM.pdf"
     }
   ],
   "logical_vocabulary": {
@@ -248,5 +271,15 @@
       "scope": "preface cross-reference; not a pilot-completion page"
     }
   ],
-  "semantic_warning": "CM1 works under subjectively motivated D, not if D is defined as infallibly correct obedience to objectively valid law; AA4:390 does not settle W iff C&D."
+  "semantic_warning": "CM1 works under subjectively motivated D, not if D is defined as infallibly correct obedience to objectively valid law; AA4:390 does not settle W iff C&D.",
+  "reading_updates": [
+    {
+      "date": "2026-10-28",
+      "source_id": "K-SEC-11",
+      "url": "https://philpapers.org/archive/KLEKAM.pdf",
+      "status": "full_paper_24_pages_extracted_text_read",
+      "facsimile_visual_screenshots": "403_not_available",
+      "does_not_change_philosophical_acceptance": true
+    }
+  ]
 }

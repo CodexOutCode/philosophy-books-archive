@@ -187,11 +187,12 @@
 - 主张：行动的道德价值归根于善良意志；义务可以为主导/限制性次要动机；即使出于义务仍可能错误判断义务而做出违背义务的行为，所以行动具有道德价值需要审查实际合规与义务动机。反对以经验可靠性作为根本价值来源。
 - **区别**：这不是K-SEC-06（同作者**2021**年的 “Rethinking Kant on Duty”，仍未读正文），绝不能把K-SEC-06标为全文已读。
 
-### K-SEC-11｜Pauline Kleingeld 2025：分析方法/逆溯论证
+### K-SEC-11｜Pauline Kleingeld 2025：分析/逆溯式方法（正式24页全文已读）
 
-- “Kant’s Analytic Method and the Argument of Groundwork I,” *Proceedings of the Aristotelian Society* 125(2), 179–202 (2025), DOI 10.1093/arisoc/aoaf009；大学正式出版页 https://research.rug.nl/en/publications/kants-analytic-method-and-the-argument-of-groundwork-i/ 。
-- **实际阅读限度**：研究门户正式摘要 + 2025-03-10作者公开的1页完整讲座提纲 https://www.aristoteliansociety.org.uk/wp-content/uploads/2025/03/Unknown.pdf （看过PDF截图）。她将AA4:393开篇确定为第一命题，主张第一部分以分析/逆溯推理联通三命题和最后法则公式。
-- **未读正式全文**：大学虽然提供CC BY 489KB终版PDF，但当前访问返回403；不能将讲义当完整24页论文。
+- 文章：“Kant’s Analytic Method and the Argument of Groundwork I,” *Proceedings of the Aristotelian Society* 125(2), 179–202 (2025), DOI 10.1093/arisoc/aoaf009；正式出版记录 https://research.rug.nl/en/publications/kants-analytic-method-and-the-argument-of-groundwork-i/ 。
+- **2026-10-28阅读升级**：通过 [PhilArchive开放论文PDF](https://philpapers.org/archive/KLEKAM.pdf) 实际读到并细审**全24页可提取正文**（§I–IX、脚注与结论），**不再只是摘要和讲义**。PDF是CC BY授权的期刊全文；网页截图请求返回403，故**文本层全文已读，纸面视觉截图未成功**。未向仓库复制整篇PDF。
+- 重点：提出从AA4:393善良意志开始的**四次逆溯推理**；PDF页4–5明确说明排除法只有候选集合穷尽时才有效；PDF页9承认康德未专门证明绝对善候选的完备性；PDF页14区分“具体道德法则”与“最高道德原则”的可能歧义；PDF页18–19指出AA4:402 `d.i.`两侧**都有应当 `soll`**，同时承认 `auch` 的解释仍不明确；PDF页20区分本部分的原则识别与后续更深层辩护。
+- **阅读限制与审查状态**：虽然已读全文，作者对这些疑难的重构仍须接受本项目独立审查；没有由作者摘要直接升格为哲学正确结论。逐节自主审查记录：[KLEINGELD-2025-FULLTEXT-REVIEW.md](../03-comparisons/KLEINGELD-2025-FULLTEXT-REVIEW.md)。
 
 ### K-SEC-12｜Klaus Steigleder 2022（待阅读全文）
 
