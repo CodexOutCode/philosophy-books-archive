@@ -58,3 +58,11 @@
 - **纽约公共图书馆（NYPL）馆藏**：J. F. Hartknoch, 1785, 128页，2007-09-14数字化；Google Books ID `sVoNAAAAYAAJ`，[书目入口](https://books.google.com/books/about/Grundlegung_zur_Metaphysik_der_Sitten.html?id=sVoNAAAAYAAJ)。同样只完成目录核验，`PA13`图像当前不可读。
 - 书目多样化不等于文本校勘独立性，且不能用“1785年元数据”替代实际版本题名页、印页和字形。二者在取得可见扫描前均保持 `metadata_only`。
 - 下轮应首先考虑馆藏自己的公开接口/下载路径；若可从这些馆藏得到13/14/17页图像，再与已核Paderborn1786印本作双侧D3核验。
+
+
+## 2026-10-28 延续性V-008印80页影像搜证结果（不把卡点当审批关口）
+
+- **确实重新抓取并核读** [Paderborn 1786第二版IIIF Manifest](https://digital.ub.uni-paderborn.de/i3f/v20/8074371/manifest)：在已返回的manifest第二部分`range/8078946`中，Canvas序列由印页25对应的`8078947`依次覆盖至印页96对应的`8079018`；**实际在JSON见到`canvas/8079002`**，按馆藏有序、逐印页排列应是原版印80的Canvas。这里的“印80”是由顺序计算的**馆藏页图目标定位**，不是读取了该图印刷页号。
+- **实际图像读取结果**：访问[Canvas端点](https://digital.ub.uni-paderborn.de/i3f/v20/8074371/canvas/8079002)仍不可读取；[第二部分PDF](https://digital.ub.uni-paderborn.de/download/pdf/8078946.pdf)是19MB量级，网页读取因超出长度限制拒绝，下载工具失败。因此**未目视V-008二版印80页**，不得升级该异文到D3-1786。
+- **1785初版**：[BSB数字馆藏](https://www.digitale-sammlungen.de/en/details/bsb10926990)书目152幅扫描已核，但正式[IIIF manifest](https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10926990/manifest)在本环境仍无法取得JSON；[NYPL/IA书本PDF](https://archive.org/download/grundlegungzurm00vorlgoog/grundlegungzurm00vorlgoog.pdf)重复尝试亦未成功。**绝不通过假定BSB扫描图号、Google Books现代版外观或章内PDF页号声称初版页80已核**。
+- **当前处理策略**：继续接受[Orr数字转录](https://groundlaying.appspot.com/html/diffNotes.html)的1785/1786`Maxime`与1903编辑`Materie`为**D1工作假说**；同步可开展[康德GIII哲学审计](../05-audit/O1-GIII-FREEDOM-AUTONOMY-RECIPROCITY-CIRCLE-AUDIT.md)，不因馆方接口局限停掉其他研究。若实际获得图像，则须记录Canvas稳定ID、原版印字、截图索引、页码及审阅者后才能更改`variant-register.json`中的证据等级。**无需人工批准即可继续哲学/文本两线工作，但不存在用推理代替未见影像的许可。**
