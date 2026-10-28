@@ -245,6 +245,30 @@
                   "philosophy_acceptance": "not_passed"
                 }
               }
+            },
+            "ful_joint_willing_review": {
+              "status": "open",
+              "scope": "AA4:421-424,437 context-only beyond AA4:393-400",
+              "audit_ref": "../05-audit/FUL-SIMULTANEITY-KLEINGELD-WALSCHOTS-ONEILL-2023.md",
+              "model_ref": "FUL-ZUGLEICH-PUBLIC-REASON-PREMISE-GATES.json",
+              "validator_ref": "../05-audit/validate_ful_joint_willing.py",
+              "primary_anchors": 8,
+              "scholars": 3,
+              "concrete_examples": 3,
+              "formal_fixtures": 12,
+              "open_interpretive_bridges": 6,
+              "modern_debate": "Kleingeld2017 indexed excerpt; Walschots2023 and Kleingeld2023 full Springer HTML, not PDF image",
+              "G2_bridge": "joint hypothetical willing and public followability do not independently certify categorical authority",
+              "philosophical_status": "not_independently_accepted",
+              "first_edition_1785_imaged": false,
+              "second_edition_1786_V008_imaged": false,
+              "local_parser_selftests": 9,
+              "local_replayed_fixtures": 12,
+              "local_replayed_mutations": 12,
+              "local_run_limit": "self-contained parser and replayed equivalent fixture data checked; exact GitHub JSON and complete repo Python validator not executed locally",
+              "CI_triggered": false,
+              "no_pilot_scope_expansion": true,
+              "no_new_pass_round": true
             }
           }
         },
@@ -340,7 +364,9 @@
           "contextual_giii_new_ref": "../05-audit/O1-GIII-FREEDOM-AUTONOMY-RECIPROCITY-CIRCLE-AUDIT.md",
           "contextual_giii_scope": "context_only_n1_ought_vs_n2_psychological_necessity_not_independent_proof",
           "contextual_giii_scoundrel": "../05-audit/GIII-SCOUNDREL-NORMATIVE-PRIORITY-AND-ALLISON-DIACHRONIC.md",
-          "contextual_giii_scoundrel_scope": "AA4:455 N1 ought may coexist with admitted law violation, not derivation of R-B3"
+          "contextual_giii_scoundrel_scope": "AA4:455 N1 ought may coexist with admitted law violation, not derivation of R-B3",
+          "ful_joint_willing_context_ref": "../05-audit/FUL-SIMULTANEITY-KLEINGELD-WALSCHOTS-ONEILL-2023.md",
+          "ful_joint_willing_inference_scope": "conditional_Kant_example_and_motive_means_not_RB3_proof"
         }
       ]
     },
