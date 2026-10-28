@@ -260,3 +260,9 @@ D31｜必然性与预成论反模型：
 - [R31-01–R31-09 证据和可否证表](01-sources/d31-figurative-synthesis-necessity-preformation-ledger.csv)
 - [KCPR-062：AA III 119–120、125–129 原典学术转录](01-sources/source-register.csv)
 - §24 的知性—想象力功能关系、§26 同一种自发性、§27 反主观预成论共同限定 N 的证明任务：排除“主体恒常被迫如此联结”却没有对象必然性。K41 IN_PROGRESS，K42 OPEN，仍未完成原印页图与独立验收。
+
+D31X｜§24/§26 逐页必要依赖审计（与 D31 预成论专论并行互补）：
+- [D31X：形象综合、同一自发性与范畴规则必然性](02-research/d31-figurative-synthesis-same-spontaneity-necessity-audit.md)
+- [D31X：12 条原文—反对意见—否证标准](01-sources/d31-figurative-synthesis-category-necessity-ledger.csv)
+- 注意另有原 [D31 九条记录](01-sources/d31-figurative-synthesis-necessity-preformation-ledger.csv)：同编号 R31 在两个文件内各自唯一，跨文件引用须注明文件。
+- 目前是 **K41 IN_PROGRESS / K42 OPEN**；AA III 原文转录已核，1787 原印页图、独立论证审查和图谱真实渲染尚未验收。
