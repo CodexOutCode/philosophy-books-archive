@@ -122,6 +122,23 @@ def inspect(data):
                 or "D1 only" not in fourth.get("original_variant", "")
                 or "already objective" not in fourth.get("corrected_fairness", "")):
             errors.append("R-B2 fourth pass confuses Hylomorphic interpretation and original-text evidence with objective-law proof")
+    # GIII supplement of R-B2 fourth pass: cross-scope research is not a
+    # newly accepted proof or an extra counted pass.
+    giii = r_b2.get("fourth_pass", {}).get("giii_supplement")
+    if giii:
+        if (giii.get("status") != "open"
+                or giii.get("scope") != "cross_scope_context_only"
+                or giii.get("model_ref") != "O1-GIII-FREEDOM-AUTONOMY-RECIPROCITY.json"
+                or giii.get("script_ref") != "../05-audit/validate_o1_giii_freedom.py"
+                or giii.get("no_pilot_scope_expansion") is not True
+                or giii.get("independent_review") != "not_passed"
+                or len(giii.get("aa_anchors", [])) != 6
+                or len(giii.get("semantics", [])) != 4
+                or len(giii.get("objections", [])) < 5
+                or giii.get("independent_authority_G") != "not_established"
+                or len(giii.get("publisher_abstract_only", [])) != 2
+                or "Canvas 8079002 only" not in giii.get("image_limits", "")):
+            errors.append("GIII evidence incorrectly promoted to R-B2 proof or original-image attestation")
     # R-B3: a truth-value counterexample only establishes non-entailment absent a bridge.
     r_b3 = next((p for h in hypotheses for p in h.get("proof_obligations", [])
                  if p.get("id") == "R-B3"), {})
