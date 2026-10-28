@@ -91,6 +91,23 @@ def inspect(d):
                 errors.append("countervaluation corrupt "+k)
         if ix["SC5"].get("bridge_truth_not_proven") is not True:
             errors.append("conditional formal proof mistaken for moral normativity")
+    # Abstract-only positive G2 alternatives: recognizability/intersubjectivity
+    # cannot be counted as a demonstrated categorical bindingness theorem.
+    rivals=d.get("rival_normativity_routes",[])
+    if (len(rivals)!=2 or
+            {x.get("id") for x in rivals}!={"O_NEILL_UNIVERSAL_AUDIENCE","WOOD_INTERSUBJECTIVE_REASON"} or
+            any(x.get("reading_tier")!="publisher_abstract_only" or
+                x.get("status")!="open_not_accepted" or
+                not x.get("unproved_bridge") for x in rivals)):
+        errors.append("O'Neill/Wood abstract-level bridges misrepresented as normativity proofs")
+    extras=d.get("additional_logic_fixtures",[])
+    if (len(extras)!=2 or
+            {x.get("id") for x in extras}!={"SC8","SC9"} or
+            any(x.get("expected_valid") is not False or
+                x.get("countervaluation",{}).get("O") is not False for x in extras) or
+            next((x for x in extras if x.get("id")=="SC8"),{}).get("countervaluation",{}).get("UR") is not True or
+            next((x for x in extras if x.get("id")=="SC9"),{}).get("countervaluation",{}).get("IR") is not True):
+        errors.append("public-recognizability or intersubjectivity falsely proves O")
     bridges=d.get("open_bridges",[])
     if len(bridges)!=5 or len({x.get("id") for x in bridges})!=5 or any(x.get("status")!="open" for x in bridges):
         errors.append("missing objective-normativity bridge closed without evidence")
@@ -119,6 +136,8 @@ def self_test(data):
       ("promote G2", lambda x:x["open_bridges"][1].update(status="accepted")),
       ("claim proof", lambda x:x["scope_guard"].update(no_independent_normativity_proof=False)),
       ("allow CI", lambda x:x["scope_guard"].update(no_Github_Actions_or_CI_execution=False)),
+      ("claim public criterion proves", lambda x:x["additional_logic_fixtures"][0].update(expected_valid=True)),
+      ("claim Wood full text", lambda x:x["rival_normativity_routes"][1].update(reading_tier="full_text")),
     ]
     for label,mutate in attacks:
         t=copy.deepcopy(data); mutate(t)
@@ -132,6 +151,6 @@ if __name__=="__main__":
         for fault in faults:
             print("FAIL:",fault,file=sys.stderr)
         raise SystemExit(1)
-    print("PASS: 7 logic fixtures, 4 source tiers, 5 OPEN philosophical bridges, no CI")
+    print("PASS: 7 core + 2 alternative-bridge logical fixtures, 6 source tiers, 5 OPEN bridges, no CI")
     if "--self-test" in sys.argv:
         print("PASS: malicious mutations rejected:",self_test(data))
