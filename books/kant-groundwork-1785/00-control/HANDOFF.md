@@ -1,5 +1,15 @@
 # 接手说明｜当前阶段
 
+## 2026-10-29 最近续研｜O’Neill原作者2015导言：有规则形式≠公共理由≠定言权威
+
+- **确实读到O’Neill本人的新来源**：[Cambridge《Constructing Authorities》2015正式导言节选10页](https://assets.cambridge.org/97811071/16313/excerpt/9781107116313_excerpt.pdf)，通读可提取正文并目视PDF索引1/3/4对应印2/4/5页。原作者指出理性规范须可供多个行动者使用，而别人可理解、可追随**不要求实际上同意**；条件/私人/他律推理可`lawlike`却不是无条件面向一切理性者的`fully public`。2015**导言非该书第二章全文，更不是2004 Oxford文章全文**；2004原章节仍只有出版社摘要。
+- 对G₂贡献：用`lawlike L`、`fully-public P`、`actual acceptance A`、`categorical authority O`分开原来的「普遍可识别」；`L↛P`、`P↛A`、`P↛O`。承认最低公共证成理由是**可能的规范权威必要起点**，不能误称已证明道德优先权。避免将O’Neill写成“能听懂一句话就应该执行”的稻草人。
+- [哲学报告](../05-audit/G2-ONEILL-PUBLIC-REASON-FIRSTHAND-EXCERPT-AND-EDITION-GATES.md)、[7项新逻辑夹具＋4个G₂未决桥的机器证据](../03-comparisons/G2-ONEILL-FOLLOWABILITY-REASON-AUTHORITY.json)、[14故意错误案例的离线校验器](../05-audit/validate_g2_oneill_public_reason.py)已提交，主证明义务R-B2在原四轮内附新学术证据；父检查器防止宣称Oxford全文或独立哲学通过。
+- 另外核到Wood**2013**《Kant on Practical Justification》与**2014**《The Free Development of Each》两份Oxford**同题名/高度相近摘要**，可能存在再刊关系，但**两章正文未读、版权说明未核，不能声称同文**，也不能伪装成两个独立来源。
+- 原版证据：BSB1785 IIIF仍无法获取指定对象manifest、Paderborn1786第二部分19MB PDF读取失败；Wikimedia标题含“1785”却明确是**1903学院版文本**。V-008原版印80依旧D1、1785初版目标影像未核。完整研究继续独立推进，不用用户签字，不触发GitHub Actions/CI。
+- 进度仍7/7首轮、4/7二轮、3/7三轮、2/7四轮、0/7独立哲学验收；下步直面康德AA4:421/431/453理由的客观效力所需`G`，同时校验新脚本逻辑与来源强度，不再重复造“下一轮待批准”。
+
+
 ## 2026-10-28 续研接点｜Sticker2014全文与恶棍例证：G分为规范来源G₁、无条件权威G₂
 
 - 直接阅[Martin Sticker 2014全文公开HTML](https://www.cambridge.org/core/journals/hegel-bulletin/article/how-can-common-rational-capacities-confirm-the-correctness-of-the-deduction-in-groundwork-iiiand-why-does-it-matter/19E1BA13EF4EF015FD749C2218C3C2F5)，除其“普通理性可确认GIII若干要点”的正面解释外，专门记录恶棍道德承认**并未单独证明无条件优先性**的自限。与AA4:454.20–37/455.01–09互核：更高内在价值、希望更善、违背时承认法则权威，皆不可自动等于必然执行或道德绝对效力。
