@@ -43,18 +43,18 @@ def validate(data):
         if side == 'checked':
             confirmed.add(code)
             ev = item.get('facsimile_1786_evidence', {})
-            if code not in ('V-003', 'V-004', 'V-005'):
+            if code not in ('V-003', 'V-004', 'V-005', 'V-009'):
                 errors.append(f'{code}: unexpected 1786 image verification')
             if ev.get('url') != SINGLE_SECTION_PDF:
                 errors.append(f'{code}: exact source PDF not registered')
-            if ev.get('pdf_page_index') != ev.get('printed_page') or ev.get('printed_page') not in (13, 14, 17):
+            if ev.get('pdf_page_index') != ev.get('printed_page') or ev.get('printed_page') not in (13, 14, 15, 17):
                 errors.append(f'{code}: unverified page index or printed page')
             if not ev.get('confirmed_short_reading') or not ev.get('date_checked'):
                 errors.append(f'{code}: incomplete image audit evidence')
         elif side != 'not_checked':
             errors.append(f'{code}: invalid 1786 image status')
-    if confirmed != {'V-003', 'V-004', 'V-005'}:
-        errors.append('the three visually checked 1786 records are not synchronized')
+    if confirmed != {'V-003', 'V-004', 'V-005', 'V-009'}:
+        errors.append('the four visually checked 1786 records are not synchronized')
     sources = data.get('sources', {})
     for key in ('ORR_1785', 'ORR_1786', 'ORR_1903', 'ORR_DIFF', 'ORR_NOTES'):
         url = sources.get(key, '')
@@ -78,4 +78,4 @@ if __name__ == '__main__':
         for issue in findings:
             print('FAIL:', issue, file=sys.stderr)
         sys.exit(1)
-    print(f'PASS: {len(data["records"])} records; 1786 pages 13/14/17 checked, 1785/bilateral/independent review pending')
+    print(f'PASS: {len(data["records"])} records; 1786 pages 13/14/15/17 checked, 1785/bilateral/independent review pending')
