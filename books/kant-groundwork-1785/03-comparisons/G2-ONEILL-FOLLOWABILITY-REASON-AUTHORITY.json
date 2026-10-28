@@ -1,0 +1,272 @@
+{
+  "schema_version": "0.1",
+  "unit_id": "KG-P002",
+  "project": "kant-groundwork-1785",
+  "status": "open_not_independently_accepted",
+  "primary_scope": "AA 4:393-400",
+  "contextual_scope": [
+    "Kant AA4:421",
+    "Kant AA4:431",
+    "Kant AA4:448",
+    "Kant AA4:453-455"
+  ],
+  "source_evidence": [
+    {
+      "id": "ONEILL2015_INTRO",
+      "author": "Onora O'Neill",
+      "work": "Constructing Authorities: Reason, Politics and Interpretation in Kant's Philosophy",
+      "year": 2015,
+      "url": "https://assets.cambridge.org/97811071/16313/excerpt/9781107116313_excerpt.pdf",
+      "reading_tier": "publisher_intro_excerpt_text_and_selected_pdf_images",
+      "printed_pages": "introduction 1-10",
+      "screenshot_page_indices": [
+        1,
+        3,
+        4
+      ],
+      "image_verified_claims": [
+        "norms of reasoning must be usable by a plurality of agents",
+        "reasons followable in principle do not require actual adoption",
+        "conditional and heteronomous reasoning can also be lawlike"
+      ],
+      "not_chapter_2_fulltext": true
+    },
+    {
+      "id": "ONEILL2004_OXFORD",
+      "author": "Onora O'Neill",
+      "work": "Kant: Rationality as Practical Reason",
+      "year": 2004,
+      "online": 2009,
+      "url": "https://academic.oup.com/edited-volume/34534/chapter-abstract/292950325",
+      "reading_tier": "publisher_abstract_only",
+      "unconditional_reason_as_universal_recognizability": true,
+      "full_text_read": false
+    },
+    {
+      "id": "WOOD2014_OUP",
+      "author": "Allen W. Wood",
+      "work": "Kant on Practical Reason",
+      "year": 2014,
+      "url": "https://academic.oup.com/book/11801/chapter-abstract/160864779",
+      "reading_tier": "publisher_abstract_only",
+      "full_text_read": false
+    },
+    {
+      "id": "WOOD2013_OUP",
+      "author": "Allen W. Wood",
+      "work": "Kant on Practical Reason",
+      "year": 2013,
+      "url": "https://academic.oup.com/book/9050/chapter-abstract/155566946",
+      "reading_tier": "publisher_abstract_only",
+      "full_text_read": false,
+      "relation_to_2014": "highly_similar_abstracts_reprint_or_relation_not_verified"
+    }
+  ],
+  "typed_vocabulary": {
+    "L": "lawlike form of a reasoned rule, including conditional instrumental rules",
+    "P": "fully public followability under premises any rational agent could in principle take up",
+    "A": "audience actually agrees, accepts or follows reason",
+    "C": "appeal dependent on contingent personal or social premise",
+    "R": "offering a reason that others can in principle understand/follow, less demanding than P",
+    "O": "categorical moral obligation objectively binds rational agents",
+    "G": "a separate noncircular justification of normativity from public reasoning to moral law",
+    "H": "instrumental or prudential rule under conditional aims",
+    "U": "unconditional practical reason independent of arbitrarily selected ends"
+  },
+  "verified_claims": [
+    {
+      "id": "N1",
+      "source": "ONEILL2015_INTRO",
+      "page": "printed 1-2",
+      "claim": "norms of reason must be usable by plurality; not preexisting authority",
+      "status": "textual_author_interpretation_not_Kant_original"
+    },
+    {
+      "id": "N2",
+      "source": "ONEILL2015_INTRO",
+      "page": "printed 3",
+      "claim": "potential adoption or understanding of a practical proposal differs from actual acceptance",
+      "status": "textual_author_interpretation_not_Kant_original"
+    },
+    {
+      "id": "N3",
+      "source": "ONEILL2015_INTRO",
+      "page": "printed 4-5",
+      "claim": "conditional private or heteronomous reasoning may be lawlike but not fully public",
+      "status": "textual_author_interpretation_not_Kant_original"
+    },
+    {
+      "id": "N4",
+      "source": "ONEILL2004_OXFORD",
+      "page": "Oxford abstract",
+      "claim": "unconditional practical reason conceived as universally recognizable by rational audience",
+      "status": "publisher_abstract_only_not_full_text"
+    }
+  ],
+  "logic_fixtures": [
+    {
+      "id": "O1",
+      "premises": [
+        "L"
+      ],
+      "conclusion": "P",
+      "expected_entails": false,
+      "variables": [
+        "L",
+        "P"
+      ],
+      "witness": {
+        "L": true,
+        "P": false
+      },
+      "note": "lawlike does not itself imply fully public"
+    },
+    {
+      "id": "O2",
+      "premises": [
+        "P"
+      ],
+      "conclusion": "A",
+      "expected_entails": false,
+      "variables": [
+        "P",
+        "A"
+      ],
+      "witness": {
+        "P": true,
+        "A": false
+      },
+      "note": "followable does not mean actually adopted"
+    },
+    {
+      "id": "O3",
+      "premises": [
+        "P"
+      ],
+      "conclusion": "O",
+      "expected_entails": false,
+      "variables": [
+        "P",
+        "O"
+      ],
+      "witness": {
+        "P": true,
+        "O": false
+      },
+      "note": "public reason does not by propositional logic prove categorical binding"
+    },
+    {
+      "id": "O4",
+      "premises": [
+        "H",
+        "L",
+        "C"
+      ],
+      "conclusion": "P",
+      "expected_entails": false,
+      "variables": [
+        "H",
+        "L",
+        "C",
+        "P"
+      ],
+      "witness": {
+        "H": true,
+        "L": true,
+        "C": true,
+        "P": false
+      },
+      "note": "conditional reason can be lawlike without full universality"
+    },
+    {
+      "id": "O5",
+      "premises": [
+        "P",
+        "G",
+        "(P&G)->O"
+      ],
+      "conclusion": "O",
+      "expected_entails": true,
+      "variables": [
+        "P",
+        "G",
+        "O"
+      ],
+      "note": "valid conditional argument depends on an independently grounded bridge G"
+    },
+    {
+      "id": "O6",
+      "premises": [
+        "R"
+      ],
+      "conclusion": "P",
+      "expected_entails": false,
+      "variables": [
+        "R",
+        "P"
+      ],
+      "witness": {
+        "R": true,
+        "P": false
+      },
+      "note": "minimal followability of proposal weaker than fully public premises"
+    },
+    {
+      "id": "O7",
+      "premises": [
+        "U"
+      ],
+      "conclusion": "O",
+      "expected_entails": false,
+      "variables": [
+        "U",
+        "O"
+      ],
+      "witness": {
+        "U": true,
+        "O": false
+      },
+      "note": "unconditional in choice-of-ends sense still needs moral authority connection"
+    }
+  ],
+  "missing_bridges": [
+    {
+      "id": "G2-A",
+      "status": "open",
+      "question": "Why absence of contingent premises establishes unconditional moral authority instead of public eligibility for debate?"
+    },
+    {
+      "id": "G2-B",
+      "status": "open",
+      "question": "How can reasons be publicly followable for plurality without requiring uniform actual adoption?"
+    },
+    {
+      "id": "G2-C",
+      "status": "open",
+      "question": "Which exact Kant AA4:400 or 421 normative passage links self-legislation to public rational audiences noncircularly?"
+    },
+    {
+      "id": "G2-D",
+      "status": "open",
+      "question": "Does epistemic authority of reasoning transfer to overriding moral practical authority without equivocation?"
+    }
+  ],
+  "variant_guard": {
+    "first_edition_1785_print_page80": "not_checked",
+    "second_edition_1786_print_page80": "not_checked",
+    "akademie_1903_not_1785_original": true,
+    "V008_remains_D1": true,
+    "publisher_intro_not_original_Kant_image": true
+  },
+  "acceptance_guard": {
+    "no_KG_P002_pilot_page_expansion": true,
+    "no_interpretive_necessity_as_deduction": true,
+    "no_ONeill2004_fulltext_claim": true,
+    "no_Wood_2014_fulltext_claim": true,
+    "no_assumed_Wood2013_2014_identical_text": true,
+    "no_independent_philosophy_acceptance": true,
+    "no_CI_or_GitHub_Actions": true,
+    "no_new_main_graph_entails_edge": true,
+    "still_draft_PR38": true
+  }
+}
