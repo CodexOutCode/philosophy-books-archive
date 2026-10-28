@@ -3,8 +3,8 @@
 ## 2026-10-28 续研接点｜Sticker2014全文与恶棍例证：G分为规范来源G₁、无条件权威G₂
 
 - 直接阅[Martin Sticker 2014全文公开HTML](https://www.cambridge.org/core/journals/hegel-bulletin/article/how-can-common-rational-capacities-confirm-the-correctness-of-the-deduction-in-groundwork-iiiand-why-does-it-matter/19E1BA13EF4EF015FD749C2218C3C2F5)，除其“普通理性可确认GIII若干要点”的正面解释外，专门记录恶棍道德承认**并未单独证明无条件优先性**的自限。与AA4:454.20–37/455.01–09互核：更高内在价值、希望更善、违背时承认法则权威，皆不可自动等于必然执行或道德绝对效力。
-- [专项报告](../05-audit/GIII-SCOUNDREL-NORMATIVE-PRIORITY-AND-ALLISON-DIACHRONIC.md)区分 G₁“理性自我立法的规范身份”与G₂“对所有相反利益的无条件优先性”；[机读模型](../03-comparisons/GIII-SCOUNDREL-RECOGNITION-AUTHORITY.json)记录4例解释性压力、7真值测试、5开放哲学桥；[Python结构校验脚本](../05-audit/validate_giii_scoundrel.py)含12刻意错误负例，主验证器设来源及无CI硬约束；[术语试译表](../02-annotations/GIII-FREEDOM-AND-OUGHT-TRANSLATION-PRESSURE.md)补`Ansehen`、`größeren inneren Werth`等分层。
-- Allison：纠正**1990**出版的*Kant's Theory of Freedom*第12章与其Cambridge**2012在线发布**不可当同一写作年份；另有2011 OUP专评章11/12，及2012 *Essays on Kant* 实践自由章节。前者1990和后两者目前**均只读出版社摘要**，不能说其已撤回/完全修正1990观点。Sticker2014才是本轮完整HTML全文直接读过。
+- [专项报告](../05-audit/GIII-SCOUNDREL-NORMATIVE-PRIORITY-AND-ALLISON-DIACHRONIC.md)区分 G₁“理性自我立法的规范身份”与G₂“对所有相反利益的无条件优先性”；[机读模型](../03-comparisons/GIII-SCOUNDREL-RECOGNITION-AUTHORITY.json)记录4例解释性压力、7核心真值测试＋2条普遍理性受众/主体间补桥非蕴含测试、5开放哲学桥；[Python结构校验脚本](../05-audit/validate_giii_scoundrel.py)含14刻意错误负例，主验证器设来源及无CI硬约束；[术语试译表](../02-annotations/GIII-FREEDOM-AND-OUGHT-TRANSLATION-PRESSURE.md)补`Ansehen`、`größeren inneren Werth`等分层。
+- Allison：纠正**1990**出版的*Kant's Theory of Freedom*第12章与其Cambridge**2012在线发布**不可当同一写作年份；另有2011 OUP专评章11/12，及2012 *Essays on Kant* 实践自由章节。前者1990和后两者目前**均只读出版社摘要**，不能说其已撤回/完全修正1990观点。Sticker2014才是本轮完整HTML全文直接读过。**另加O'Neill(普遍可识别的理由)和Wood(主体间实践理性)的Oxford官方摘要级G₂竞争路线，绝不宣称已读其正文或已证明G₂。**
 - 关联现有R-B2四轮`giii_supplement.scoundrel_review`、R-B3的N₁规范应当及G-B2敬重动机的跨范围参考；**不给新一轮分母、不增加KG-P002完成页**。7/7首轮、4/7二轮、3/7三轮、2/7四轮、独立哲学验收0/7。V-008原版印80仍只D1、1785初版未取得D3；不能用道德例子替代原版校勘。PR#38继续Draft，不能触发GitHub Actions/CI。
 - 按现有完整流程继续从G₂的最强理性法则权威桥入手，反向检验G₁是否偷偷将O直接放进定义；同时利用AA4:455的“违背仍知权威”回应G-B2动因区别，**不要请求用户再次批准已有研究流程**。
 
