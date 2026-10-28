@@ -1,0 +1,158 @@
+{
+  "schema_version": "0.1",
+  "batch": "R04",
+  "witness": "S42 third-party transcription, NOT verified 1945 first print",
+  "status": "draft_no_independent_review",
+  "claims": [
+    {
+      "id": "R04-C01",
+      "focus": "叔本华、意志与知识论取舍",
+      "russell_locator": "S42: III/II/Ch XXV, online print labels 760–761",
+      "primary_text_locator": "《善恶的彼岸》前言与§1；SEP尼采条目第1/6节",
+      "russell_summary": "罗素限定只研究伦理宗教，把尼采的认识论技术贡献概括得很少。",
+      "strongest_reading": "通史选择焦点并非否认其他思想；意志与价值之转向抓得准。",
+      "logical_pressure": "缺形式体系不等于没有真理、观点和主体方面的知识论贡献。",
+      "positive_appraisal": "明确限定范围而非假装全书穷尽，有教学效力。",
+      "revision_trigger": "对读BGE§§1、23、36及Russell第一版，审查“technical theory”语义。",
+      "source_ids": [
+        "S42",
+        "S43",
+        "S46"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R04-C02",
+      "focus": "怨恨、主人/奴隶道德和发生学推论",
+      "russell_locator": "S42: III/II/Ch XXV, online print labels 765–766、768–769",
+      "primary_text_locator": "《道德谱系学》第一论文§10；《善恶的彼岸》§260",
+      "russell_summary": "罗素将基督教与奴隶道德联系，质疑其价值等级含义。",
+      "strongest_reading": "从心理起源转向伦理正当性问题，是合理的反向追问。",
+      "logical_pressure": "尼采在BGE§260明说两种道德可混合；解释起源不直接证明某道德价值无效，亦不表示任何平等论都出于怨恨。",
+      "positive_appraisal": "揭示谱系说明与价值评价不可偷换。",
+      "revision_trigger": "核德文GM I §§10–13及 Russell 是否保留限定。",
+      "source_ids": [
+        "S42",
+        "S43",
+        "S45",
+        "S46"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R04-C03",
+      "focus": "贵族阶级、奴役、牺牲和剥削",
+      "russell_locator": "S42: III/II/Ch XXV, online print labels 762–763、766、769–771",
+      "primary_text_locator": "《善恶的彼岸》§§257–259（德文和Zimmern英译）",
+      "russell_summary": "罗素认为尼采的少数卓越者价值论使多数人成为工具。",
+      "strongest_reading": "原典确实有强等级、奴役及将社会当脚手架的措辞，批评不是稻草人。",
+      "logical_pressure": "BGE§259仍有限度地认可同一组织内成员互不侵犯；这一让步不可删。但历史上存在压迫也不证明文化必须压迫。",
+      "positive_appraisal": "把抽象“权力”转成弱者代价与制度正当性的公开问题。",
+      "revision_trigger": "完成§257–259德文近邻、修辞层级和历史论据细核。",
+      "source_ids": [
+        "S42",
+        "S43",
+        "S48"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R04-C04",
+      "focus": "罗素的生物优越性假设应由谁承担？",
+      "russell_locator": "S42: III/II/Ch XXV, online print labels 769–770",
+      "primary_text_locator": "《善恶的彼岸》§257/§260、《道德谱系学》第一论文",
+      "russell_summary": "罗素承认尼采没有说清贵族优势源自遗传还是环境，随后自己提出后代生物优越的假设。",
+      "strongest_reading": "显性设定假设有分析价值：若优势来自培养，就难以证明剥夺他人培养机会的正当性。",
+      "logical_pressure": "征服史、社会等级和生物可遗传的卓越不是同一命题；评判罗素补充模型不能充作尼采直接文本反证。",
+      "positive_appraisal": "对未说明的选择机制提出强条件检验。",
+      "revision_trigger": "细核德文Rang、Stand、Rasse、Zucht和生物继承论的直接证据。",
+      "source_ids": [
+        "S42",
+        "S43",
+        "S45",
+        "S46"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R04-C05",
+      "focus": "鞭子说法的戏剧角色归属及真实性别偏见",
+      "russell_locator": "S42: III/II/Ch XXV, online print labels 764–765",
+      "primary_text_locator": "《查拉图斯特拉》I《论老妇人与少女》末句；《善恶的彼岸》§§238–239",
+      "russell_summary": "罗素用鞭子名句和其他文本批评尼采对女性的等级观。",
+      "strongest_reading": "BGE§§238–239明确提出反平等和占有女性的观念，罗素的批评有实据。",
+      "logical_pressure": "“别忘了鞭子”系场景中的老女人台词，不是查拉图斯特拉直接命令；纠正叙事层并不抹去BGE的强性别论。",
+      "positive_appraisal": "对无证据的普遍性别评价进行实质的经验和伦理质疑。",
+      "revision_trigger": "核德文原场景及不同英译，严格标注人物台词与作者立场。",
+      "source_ids": [
+        "S42",
+        "S43",
+        "S44"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R04-C06",
+      "focus": "《权力意志》是遗稿编纂不是完成著作",
+      "russell_locator": "S42: III/II/Ch XXV, online print labels 764–765",
+      "primary_text_locator": "Russell 引《权力意志》；生前出版 BGE§§257–259；SEP遗稿史",
+      "russell_summary": "罗素在妇女观段落引用编辑出版的《权力意志》，未在这处充分交代它的遗稿性质。",
+      "strongest_reading": "遗稿可以是证据，不因身后整理就自动被判伪；也有正式出版材料支持部分批评。",
+      "logical_pressure": "不得把编者选择顺序当成尼采本人最终定稿体系；应追到具体Nachlass片段。",
+      "positive_appraisal": "区分文本真实性和编辑史，保留罗素能被独立核证的部分。",
+      "revision_trigger": "对被引语句按KSA/KGW片段与作年建来源链。",
+      "source_ids": [
+        "S42",
+        "S43",
+        "S46",
+        "S47"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R04-C07",
+      "focus": "法西斯/纳粹类比和历史接受链",
+      "russell_locator": "S42: III/II/Ch XXV, online print labels 770–771",
+      "primary_text_locator": "《善恶的彼岸》§§257–259，SEP编辑与接受背景",
+      "russell_summary": "罗素以警察国家的恐惧与服从后果反对现代政治落实的贵族理想，同时说明古代情形不同。",
+      "strongest_reading": "检验权力制度最终摧毁所颂扬的勇气和创造力，是很有力的内部批评。",
+      "logical_pressure": "政治相似不证明尼采参与纳粹、其著作唯一引致纳粹，也不证明尼采原著等级论没有伦理问题。",
+      "positive_appraisal": "明确时代条件，区别实践后果与超历史伦理价值。",
+      "revision_trigger": "另查1890–1945编辑、引用、政治改写的具体文献链。",
+      "source_ids": [
+        "S42",
+        "S43",
+        "S46",
+        "S47"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R04-C08",
+      "focus": "普遍同情与尼采的道德：论证还是价值承诺？",
+      "russell_locator": "S42: III/II/Ch XXV, online print labels 767–772",
+      "primary_text_locator": "《善恶的彼岸》§260；《谱系学》第一论文§10；《查拉图斯特拉》II《狼蛛》",
+      "russell_summary": "罗素构造佛陀与尼采的虚构对话，承认最终价值分歧无法像数学命题一样证明，并表明自己倾向普遍同情。",
+      "strongest_reading": "区分经验可证问题与终极价值冲突是罗素的哲学诚实。",
+      "logical_pressure": "罗素把尼采的病痛、恐惧和个人性格当其哲学动机，属于证据不足的心理归因；思想实验不能当佛陀历史发言。",
+      "positive_appraisal": "同时反省分析方法能力边界和伦理立场。",
+      "revision_trigger": "核具体同情文本、人物叙事和罗素是否有更严谨的动机证据。",
+      "source_ids": [
+        "S42",
+        "S43",
+        "S44",
+        "S45",
+        "S46"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    }
+  ]
+}

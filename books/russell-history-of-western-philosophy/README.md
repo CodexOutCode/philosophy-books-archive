@@ -10,6 +10,7 @@
 - [R01：罗素的哲学史方法（7 卡）](02-annotations/R01-method-dossier.md) · [机器可读](02-annotations/R01-method-claims.json)。
 - [R02：柏拉图（7 卡）](02-annotations/R02-plato.md) · [罗素/柏拉图交叉定位](03-comparisons/R02-PLATO-CROSSWALK.md)。
 - [R03：康德（10 卡）](02-annotations/R03-kant.md) · [A/B/AA 对读索引](03-comparisons/R03-KANT-CROSSWALK.md)。
+- [R04：尼采（8 卡）](02-annotations/R04-nietzsche.md) · [交叉定位](03-comparisons/R04-NIETZSCHE-CROSSWALK.md) · [审计等级](05-audit/R04-ASSERTION-LEDGER.json)。
 
 ## 控制与证据
 
@@ -18,6 +19,6 @@
 - [双原典比较方法](03-comparisons/METHOD.md) · [批判鉴赏评估表](03-comparisons/critical-appreciation/APPRAISAL-RUBRIC.md) · [学术接受史](03-comparisons/reception/RECEPTION-PROTOCOL.md)。
 - [审计](05-audit/PR-SAFETY.md) · [R03 证据层级表](05-audit/R03-ASSERTION-LEDGER.json) · [迁移说明](05-audit/MIGRATION-LOG.md)。
 
-**状态**：R00 研究结构 + R01 七卡 + R02 七卡 + R03 十卡，全部是可追溯的 `provisional` 研究成果；没有完成 1945 年第一印次逐页校勘、康德 A/B/AA 原印页核证、全书分析或独立学术验收。原典整本与现代版权材料不入仓。
+**状态**：R00 研究结构 + R01 七卡 + R02 七卡 + R03 十卡 + R04 八卡，全部是可追溯的 `provisional` 研究成果；没有完成 1945 年第一印次逐页校勘、康德 A/B/AA 原印页核证、全书分析或独立学术验收。原典整本与现代版权材料不入仓。
 
 [本地测试](tools/validate_repo.py)用于机械一致性，**测试通过不等于论证成立**。`books/README.md` 由另一个尚未合并的 PR #37 维护，本迁移批次故意不改。

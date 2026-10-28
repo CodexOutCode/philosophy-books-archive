@@ -1,0 +1,112 @@
+{
+  "batch": "R04",
+  "russell_witness": "S42",
+  "russell_first_print_checked": false,
+  "nietzsche_first_print_checked": false,
+  "nachlass_fragments_verified": false,
+  "independent_review": false,
+  "items": [
+    {
+      "id": "R04-C01",
+      "source_ids": [
+        "S42",
+        "S43",
+        "S46"
+      ],
+      "status": "provisional",
+      "russell_transcript_read": true,
+      "original_print_collated": false,
+      "independent_review": false
+    },
+    {
+      "id": "R04-C02",
+      "source_ids": [
+        "S42",
+        "S43",
+        "S45",
+        "S46"
+      ],
+      "status": "provisional",
+      "russell_transcript_read": true,
+      "original_print_collated": false,
+      "independent_review": false
+    },
+    {
+      "id": "R04-C03",
+      "source_ids": [
+        "S42",
+        "S43",
+        "S48"
+      ],
+      "status": "provisional",
+      "russell_transcript_read": true,
+      "original_print_collated": false,
+      "independent_review": false
+    },
+    {
+      "id": "R04-C04",
+      "source_ids": [
+        "S42",
+        "S43",
+        "S45",
+        "S46"
+      ],
+      "status": "provisional",
+      "russell_transcript_read": true,
+      "original_print_collated": false,
+      "independent_review": false
+    },
+    {
+      "id": "R04-C05",
+      "source_ids": [
+        "S42",
+        "S43",
+        "S44"
+      ],
+      "status": "provisional",
+      "russell_transcript_read": true,
+      "original_print_collated": false,
+      "independent_review": false
+    },
+    {
+      "id": "R04-C06",
+      "source_ids": [
+        "S42",
+        "S43",
+        "S46",
+        "S47"
+      ],
+      "status": "provisional",
+      "russell_transcript_read": true,
+      "original_print_collated": false,
+      "independent_review": false
+    },
+    {
+      "id": "R04-C07",
+      "source_ids": [
+        "S42",
+        "S43",
+        "S46",
+        "S47"
+      ],
+      "status": "provisional",
+      "russell_transcript_read": true,
+      "original_print_collated": false,
+      "independent_review": false
+    },
+    {
+      "id": "R04-C08",
+      "source_ids": [
+        "S42",
+        "S43",
+        "S44",
+        "S45",
+        "S46"
+      ],
+      "status": "provisional",
+      "russell_transcript_read": true,
+      "original_print_collated": false,
+      "independent_review": false
+    }
+  ]
+}

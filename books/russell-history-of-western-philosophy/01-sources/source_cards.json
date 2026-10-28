@@ -380,6 +380,69 @@
       "supports": "Kant Groundwork 1785, Critique of Practical Reason 1788, Metaphysics of Morals 1797",
       "does_not_support": "Does not independently verify Russell 1945 first impression wording",
       "read_scope": "Original works bibliography entries for 1781/1787/1785/1788/1797"
+    },
+    {
+      "id": "S42",
+      "type": "russell_unverified_transcript",
+      "url": "https://studylib.net/doc/8038761/-a-history-of-western-philosophy.-2nd-ed.-bertrand-russel...",
+      "access": "selected_sections_read",
+      "read_scope": "Ch XXV, web lines 6384–6685, embedded print labels 760–772; NOT first impression",
+      "supports": "Russell Nietzsche chapter, third-party web transcription",
+      "does_not_support": "No first-impression physical page collation, independent scholarly adjudication, or whole-volume verification"
+    },
+    {
+      "id": "S43",
+      "type": "nietzsche_primary_text_or_translation",
+      "url": "https://www.gutenberg.org/cache/epub/7204/pg7204.html",
+      "access": "selected_sections_read",
+      "read_scope": "§§238–239, 257–260; digital transcription not first-print facsimile",
+      "supports": "Nietzsche Jenseits von Gut und Böse German",
+      "does_not_support": "No first-impression physical page collation, independent scholarly adjudication, or whole-volume verification"
+    },
+    {
+      "id": "S44",
+      "type": "nietzsche_primary_text_or_translation",
+      "url": "https://www.gutenberg.org/files/1998/1998-h/1998-h.htm",
+      "access": "selected_sections_read",
+      "read_scope": "Part I Of Little Old and Young Women, Part II Tarantulas; no German collation",
+      "supports": "Nietzsche Thus Spake Zarathustra old English",
+      "does_not_support": "No first-impression physical page collation, independent scholarly adjudication, or whole-volume verification"
+    },
+    {
+      "id": "S45",
+      "type": "nietzsche_primary_text_or_translation",
+      "url": "https://www.gutenberg.org/files/52319/52319-h/52319-h.htm",
+      "access": "selected_sections_read",
+      "read_scope": "First Essay around §§1–13, especially §10; not 1887 first print",
+      "supports": "Nietzsche Genealogy of Morals old English",
+      "does_not_support": "No first-impression physical page collation, independent scholarly adjudication, or whole-volume verification"
+    },
+    {
+      "id": "S46",
+      "type": "scholarly_secondary",
+      "url": "https://plato.stanford.edu/entries/nietzsche/",
+      "access": "selected_sections_read",
+      "read_scope": "Life and works, moral critique, will-to-power debates, posthumous Will to Power editorial caveats",
+      "supports": "SEP Nietzsche, revised June 25 2026",
+      "does_not_support": "No first-impression physical page collation, independent scholarly adjudication, or whole-volume verification"
+    },
+    {
+      "id": "S47",
+      "type": "scholarly_secondary",
+      "url": "https://plato.stanford.edu/entries/nietzsche-life-works/",
+      "access": "selected_sections_read",
+      "read_scope": "Archival editing by sister and Nachlass transmission history",
+      "supports": "SEP Nietzsche Life and Works",
+      "does_not_support": "No first-impression physical page collation, independent scholarly adjudication, or whole-volume verification"
+    },
+    {
+      "id": "S48",
+      "type": "nietzsche_primary_text_or_translation",
+      "url": "https://www.gutenberg.org/files/4363/4363-h/4363-h.htm",
+      "access": "selected_sections_read",
+      "read_scope": "§§257–260; translation for language crosscheck, not German edition",
+      "supports": "Nietzsche Beyond Good and Evil Zimmern English",
+      "does_not_support": "No first-impression physical page collation, independent scholarly adjudication, or whole-volume verification"
     }
   ]
 }
