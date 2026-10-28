@@ -59,7 +59,9 @@
 
 | K37 | P1 | D27 world-unity 不确定表象、局部到整体量词与范畴桥梁的压力测试 | K32,K34,K35,K36 | d27-world-unity-indeterminate-representation-quantifier-test.md、d27-world-unity-quantifier-countermodels.csv、KCPR-058、图谱 D27 节点 | 区分有限局部可构成 F、开放视域 H、不确定整体的单一表象 W、全局完成合成 S-world；为每个跨越设置反模型与可否证条件；区分章节摘要和全文证据 | IN_PROGRESS | 已核 Cambridge Sutherland 2021 ch.5 官方摘要，涉及 representing singularly 与不确定连续杂多；未读章节正文。R27-01–08 已建立；Rosefeldt 正式全文和 B 原版影像仍未核读 | 优先合法取得 Sutherland ch.5 / Rosefeldt 正式全文，测试 Q1–Q4 及 CM27-A–D；即使 W 成立也单独证明 S-world→范畴 K→B164 C |
 
-| K38 | P1 | D28 原典回读：感性给予→客观统觉统一→判断功能/范畴→形象综合→经验知觉必然符合 | K21,K27,K36,K37 | d28-givenness-objective-unity-category-bridge.md、d28-givenness-objective-unity-category-bridge-ledger.csv、KCPR-059、P28-01–06、R28-01–07、图谱 D28 节点 | 必须区分 W1 单一空间表象、W2 客观对象认识和 W3 经验连接范畴有效性；从 §17/19/20/24/26 找到最强非循环候选链并为每个跨越设置反对意见 | IN_PROGRESS | AA III 111–112、114–115、119–121、124–127 德文逐行转录已核；§17 区分被给予与能统一、§19 关联客观判断、§20 范畴/判断函数、§24 形象综合、§26 必然符合且全称只就连接而言；备忘录和七条推论表已入仓，图谱更新 | 进一步核 §19/20 的客观判断与单一空间直观分界；取得 Sutherland 2021 第五章正文并核 B 版原印页图；独立学术审查前不关闭 |
+| K38 | P1 | D28 原典回读：感性给予→客观统觉统一→判断功能/范畴→形象综合→经验知觉必然符合 | K21,K27,K36,K37 | d28-givenness-objective-unity-category-bridge.md、d28-givenness-objective-unity-category-bridge-ledger.csv、KCPR-059、图谱 D28 节点 | 必须区分 W1、客观对象认识与经验连接范畴有效性；回读 §17–20/24/26 并为各桥设置反对意见 | IN_PROGRESS | D29 进一步核到 §18 的主观/客观统一和 §20/21 的“对象在直观中被给予”脚注；此前 W2 不可仅等于显式客观判断，已另建 G/C/J/E 对象性分层审计 | 从 D29 G/C/J/E 各目标反向检查 D28 W1/W2/W3；B 1787 原版页图、独立审查及 §20 注释的强弱解读仍待核 |
+
+| K39 | P1 | D29 对象被给予、确定空间对象认识、客观判断与经验连接的分层推论审计 | K21,K27,K38 | d29-object-given-known-judged-and-world-unity.md、d29-object-givenness-cognition-judgment-ledger.csv、KCPR-060、图谱 D29 节点 | 以 §17/18/19/20 注释/24/26 德文核对 G/C/J/E，区分客观有效性与经验谓词偶然性，审查 W1→G、G→C/J、C/J→E 三条桥梁 | IN_PROGRESS | AA III 111–115、119–120、125–127 在线学术转录已核；§20 注释指向直观对象的统觉关联，§19 偶然经验判断也有客观统一形式；新增 8 条可否证记录和 7 节点/9 边 | D30 重点逐句审计 §20 注释的对象给予 vs §21 尚仅演绎开端，以及 §18 经验统一与客观统觉的派生关系；原版页图/独立学术评审前不关闭 |
 
 ## 固定阶段终点
 
