@@ -288,6 +288,18 @@
 - **2012另一章论文**：Allison, “Kant's Practical Justification of Freedom,” *Essays on Kant* pp110–123，[官方摘要](https://academic.oup.com/book/8251/chapter-abstract/153834156)：《奠基》从作为一般理性行动者而自视自由出发，第二批判则由道德法则使自由假设有正当性；摘要区分**自发性/自律**来解释这一紧张。**只见正式摘要，未见整章**。
 - **审计结论**：三份材料不能混记为“同一论文的三次证明”，亦不能从相反摘要断定Allison自己已完全修正、撤回或证明某一种立场；准许的是研究路线与版本说明而非全文理论验收。
 
+### K-SEC-20｜Onora O'Neill：无条件实践理由的普遍可识别性（摘要级候选G₂）
+
+- Onora O'Neill, “Kant: Rationality as Practical Reason,” *The Oxford Handbook of Rationality*（纸本2004，Oxford Academic上线2009），[出版社正式章节摘要](https://academic.oup.com/edited-volume/34534/chapter-abstract/292950325)。
+- **阅读等级：仅出版社正式摘要，未读正文**。摘要指出无条件实践理由不依赖任意选择的目的，其论证方案诉诸任何理性受众都可识别为理由的普遍性。此为G₂“无条件优先性”的独立**候选公共证成标准**，不是来自康德AA4:455恶棍例证的显式定理。
+- 未决桥`UR→O`：理性受众普遍能够识别其为理由，何以意味着它具有对所有相反利益不可让步的定言约束？缺少独立演绎前保持开放。详见[Sticker与G₂专项](../05-audit/GIII-SCOUNDREL-NORMATIVE-PRIORITY-AND-ALLISON-DIACHRONIC.md)。
+
+### K-SEC-21｜Allen W. Wood 2014：主体间实践理性与理性本性的尊严（摘要级候选G₂）
+
+- Allen W. Wood, “Kant on Practical Reason,” in *The Free Development of Each: Studies on Freedom, Right, and Ethics in Classical German Philosophy* (Oxford University Press, 2014), pp40–69，[出版社正式摘要](https://academic.oup.com/book/11801/chapter-abstract/160864779)。
+- **阅读等级：仅出版社摘要，非正文**。摘要区分工具性、审慎性和道德性实践理性，并尝试从理性本性的尊严出发提出一个**康德文本没有直接明确给出的主体间实践理性方案**。可用于检验O'Neill的普遍受众方式与Sticker的单个恶棍较高价值承认的差别，不能直接归因于康德本人。
+- 未决桥`IR→O`：从主体间可理解/可辩护的理由，何以能够证明普遍强制的无条件规范效力？只存研究问题，不升哲学验收。
+
 ## 来源登记规则
 
 每条来源必须登记作者/题名/年份、版本、合法访问方式、实际阅读层级、实际页码或段落、支持/反对的具体命题、引用链、外推限制和未核实字段。原典证明“康德在此处写了什么”，不自动证明该论证有效；摘要与书目元数据不等于全文阅读。
