@@ -27,6 +27,10 @@
 
 已完整阅读[Sticker2014 Cambridge公开HTML](https://www.cambridge.org/core/journals/hegel-bulletin/article/how-can-common-rational-capacities-confirm-the-correctness-of-the-deduction-in-groundwork-iiiand-why-does-it-matter/19E1BA13EF4EF015FD749C2218C3C2F5)，专审AA4:454–455恶棍例证：承认理性立场、希望更善良，尚不独立证明**不可被利益压倒的无条件规范优先性**。将G拆为**G₁理性立法来源**与**G₂无条件优先**，并记录四组压力案例、**七项主逻辑夹具＋两项竞争G₂桥测试**及**十四项故意错误负例**（**脚本已写入分支，尚未完整checkout运行**）。[哲学审计](../05-audit/GIII-SCOUNDREL-NORMATIVE-PRIORITY-AND-ALLISON-DIACHRONIC.md)／[机读模型](../03-comparisons/GIII-SCOUNDREL-RECOGNITION-AUTHORITY.json)／[验证脚本](../05-audit/validate_giii_scoundrel.py)。另核Allison**1990原书/2012官网上线**与其2011专评、2012随笔为三份不同资料，均只读出版社摘要；新增O'Neill普遍理性受众与Wood主体间实践理由两条G₂替代解释，**仅正式摘要级**，不能冒充全文。继续研究G₂证据及G-B2动机/认知区分，不设置作者审批停点。
 
+### 连续研究新增｜O’Neill原作者2015导言节选的公共理由判准（不人为另开轮次）
+
+直接核读[Cambridge官方《Constructing Authorities》导言10页节选](https://assets.cambridge.org/97811071/16313/excerpt/9781107116313_excerpt.pdf)，实见印2/4/5页页图。相对于上轮的O’Neill2004 **仅Oxford摘要**，本批获得**另一出版物2015导言的原作者正文**：理性论证必须可由多个主体原则上遵循；规则形式`lawlike`不保证公共证成`fully public`；可遵循不等于受众实际采纳。将`L/P/A/O/G`类型分离，加入[第一手节选研究审计](../05-audit/G2-ONEILL-PUBLIC-REASON-FIRSTHAND-EXCERPT-AND-EDITION-GATES.md)、[7夹具/4未决桥模型](../03-comparisons/G2-ONEILL-FOLLOWABILITY-REASON-AUTHORITY.json)、[14预设错误负例校验器](../05-audit/validate_g2_oneill_public_reason.py)，写入R-B2四轮`scoundrel_review.g2_public_reason`和父校验器，**保持全部7项证明义务OPEN、0哲学独验，未产生新轮次**。另外发现Wood2013/2014同题名两本书摘要高度相近：只视作**存在重复书目疑虑**，非两份独立已读原论文，不能断定同文重印。V-008初/二版印80图像仍不可得，D1不提升。没有Actions/CI。
+
 ## 固定首轮终点
 
 首轮终点是 KG-01 至 KG-04 中的“底本方案可复核 + AA 4:393–400 有界微试验 + 最小可用图谱规范 + 独立审查”。随后以第二部分公式关系做一次方法压力测试，再决定是否扩展全书。
