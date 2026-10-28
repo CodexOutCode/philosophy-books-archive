@@ -1,0 +1,299 @@
+{
+  "schema_version": "0.1",
+  "unit_id": "KG-P002",
+  "source_project": "kant-groundwork-1785",
+  "scope": "AA4:454-455 context_only",
+  "primary_scope": "AA 4:393-400",
+  "status": "open_not_independently_accepted",
+  "pilot_increment": 0,
+  "primary": {
+    "A454": {
+      "url": "https://korpora.org/kant/aa04/454.html",
+      "lines": "20-37",
+      "claim": "ordinary practical reason confirms Kant's claimed Deduction; even the scoundrel wishes morally upright character after exemplary actions",
+      "reading": "AA_digital_text_not_1785_original_page_image"
+    },
+    "A455": {
+      "url": "https://korpora.org/kant/aa04/455.html",
+      "lines": "01-09",
+      "claim": "scoundrel acknowledges reputation of law while violating it; ought belongs to finite agent's dual standpoint",
+      "reading": "AA_digital_text_not_1785_original_page_image"
+    },
+    "A448": {
+      "url": "https://korpora.org/kant/aa04/448.html",
+      "lines": "04-22",
+      "claim": "rational agents necessarily use idea of freedom in practical standpoint",
+      "reading": "context_only"
+    },
+    "A461": {
+      "url": "https://korpora.org/kant/aa04/461.html",
+      "lines": "07-37",
+      "claim": "practical justification and motivation mechanism have different burdens",
+      "reading": "context_only"
+    }
+  },
+  "scholarship": [
+    {
+      "id": "STICKER2014",
+      "author": "Martin Sticker",
+      "title": "How can Common Rational Capacities Confirm the Correctness of the Deduction in Groundwork III—and Why does it Matter?",
+      "year": 2014,
+      "journal": "Hegel Bulletin",
+      "volume": "35",
+      "issue": "2",
+      "pages": "228–251",
+      "doi": "10.1017/hgl.2014.20",
+      "url": "https://www.cambridge.org/core/journals/hegel-bulletin/article/how-can-common-rational-capacities-confirm-the-correctness-of-the-deduction-in-groundwork-iiiand-why-does-it-matter/19E1BA13EF4EF015FD749C2218C3C2F5",
+      "reading_tier": "full_publisher_HTML_text_not_PDF_visual",
+      "claim": "common rational capacities support standpoint and practical freedom and partially confirm, but scoundrel's higher rational self-worth does not establish unconditional moral priority",
+      "research_goal": "confirmation_of_deduction_by_common_agency_not_full_critical_verdict",
+      "no_false_final_refutation": true
+    },
+    {
+      "id": "ALLISON1990",
+      "author": "Henry E. Allison",
+      "year": 1990,
+      "online_posted": 2012,
+      "title": "Kant's Theory of Freedom ch.12: The deduction in Groundwork III",
+      "url": "https://www.cambridge.org/core/books/abs/kants-theory-of-freedom/deduction-in-groundwork-iii/88F0C92ED36AAFC5BDCFFAA6463A0191",
+      "reading_tier": "publisher_chapter_summary_only",
+      "claim": "deduction of moral law claimed to exist but described as seriously flawed",
+      "not_full_text": true
+    },
+    {
+      "id": "ALLISON2011",
+      "author": "Henry E. Allison",
+      "year": 2011,
+      "title": "Kant's Groundwork: A Commentary chapters 11–12",
+      "url": "https://academic.oup.com/book/9330/chapter-abstract/156112017",
+      "reading_tier": "publisher_chapter_abstracts_only",
+      "claim": "two standpoints may vindicate practical freedom presupposition, yet chapter 12 acknowledges metaphysical grounding problem",
+      "not_full_text": true
+    },
+    {
+      "id": "ALLISON2012",
+      "author": "Henry E. Allison",
+      "year": 2012,
+      "title": "Kant's Practical Justification of Freedom, in Essays on Kant",
+      "url": "https://academic.oup.com/book/8251/chapter-abstract/153834156",
+      "reading_tier": "publisher_chapter_abstract_only",
+      "claim": "tension between Groundwork rational agency and second Critique moral-law-first; spontaneity vs autonomy interpretive distinction",
+      "not_full_text": true
+    }
+  ],
+  "distinctions": {
+    "SP": "practical spontaneity: capacity for rational deliberation apart from being dictated by impulse, not proof of moral autonomy",
+    "AU": "autonomy: reason's self-legislation as moral law, not mere spontaneity",
+    "POSS": "agent can envisage an intelligible standpoint",
+    "PF": "agent acts practically under idea of freedom",
+    "REC": "agent recognizes/reports a moral law's authority or esteem",
+    "HIGH": "agent assigns rational standpoint relatively higher inner worth",
+    "WISH": "agent wishes she were morally disposed",
+    "ACT": "agent actually acts from duty",
+    "G1": "independently grounded rational self-legislative source/identity of law",
+    "G2": "independently grounded unconditional priority of that law against all contingent interests",
+    "O": "objectively authoritative categorical obligation",
+    "MOT": "causal motive mechanism fully explained"
+  },
+  "cases": [
+    {
+      "id": "case_violate_while_acknowledging",
+      "role": "interpretive_stress_not_Kant_attested_person",
+      "state": {
+        "REC": true,
+        "ACT": false
+      },
+      "lesson": "recognizing law can coexist with violating it; cannot infer actual obedience"
+    },
+    {
+      "id": "case_conditional_preference",
+      "role": "interpretive_stress_not_Kant_attested_person",
+      "state": {
+        "HIGH": true,
+        "G2": false
+      },
+      "lesson": "ranking rational virtue higher does not formally entail unconditional normative priority"
+    },
+    {
+      "id": "case_instrumental_planner",
+      "role": "interpretive_stress_not_Kant_attested_person",
+      "state": {
+        "SP": true,
+        "AU": false
+      },
+      "lesson": "rational planning spontaneity not automatically moral autonomy"
+    },
+    {
+      "id": "case_moral_obligation_violation",
+      "role": "interpretive_stress_not_Kant_attested_person",
+      "state": {
+        "O": true,
+        "ACT": false
+      },
+      "lesson": "categorical ought is not a causally unavoidable behavior"
+    }
+  ],
+  "logic_fixtures": [
+    {
+      "id": "SC1",
+      "name": "acknowledgement_not_action",
+      "variables": [
+        "REC",
+        "ACT"
+      ],
+      "premises": [
+        "REC"
+      ],
+      "conclusion": "ACT",
+      "expected_valid": false,
+      "countervaluation": {
+        "REC": true,
+        "ACT": false
+      }
+    },
+    {
+      "id": "SC2",
+      "name": "higher_worth_not_unconditional",
+      "variables": [
+        "HIGH",
+        "G2"
+      ],
+      "premises": [
+        "HIGH"
+      ],
+      "conclusion": "G2",
+      "expected_valid": false,
+      "countervaluation": {
+        "HIGH": true,
+        "G2": false
+      }
+    },
+    {
+      "id": "SC3",
+      "name": "spontaneity_not_autonomy",
+      "variables": [
+        "SP",
+        "AU"
+      ],
+      "premises": [
+        "SP"
+      ],
+      "conclusion": "AU",
+      "expected_valid": false,
+      "countervaluation": {
+        "SP": true,
+        "AU": false
+      }
+    },
+    {
+      "id": "SC4",
+      "name": "obligation_not_motivation",
+      "variables": [
+        "O",
+        "ACT"
+      ],
+      "premises": [
+        "O"
+      ],
+      "conclusion": "ACT",
+      "expected_valid": false,
+      "countervaluation": {
+        "O": true,
+        "ACT": false
+      }
+    },
+    {
+      "id": "SC5",
+      "name": "grounded_two_bridges_conditional",
+      "variables": [
+        "G1",
+        "G2",
+        "O"
+      ],
+      "premises": [
+        "G1",
+        "G2",
+        "(G1 & G2) -> O"
+      ],
+      "conclusion": "O",
+      "expected_valid": true,
+      "bridge_truth_not_proven": true
+    },
+    {
+      "id": "SC6",
+      "name": "two_bridge_names_without_warrant",
+      "variables": [
+        "G1",
+        "G2",
+        "O"
+      ],
+      "premises": [
+        "G1",
+        "G2"
+      ],
+      "conclusion": "O",
+      "expected_valid": false,
+      "countervaluation": {
+        "G1": true,
+        "G2": true,
+        "O": false
+      }
+    },
+    {
+      "id": "SC7",
+      "name": "law_does_not_supply_motive_mechanism",
+      "variables": [
+        "O",
+        "MOT"
+      ],
+      "premises": [
+        "O"
+      ],
+      "conclusion": "MOT",
+      "expected_valid": false,
+      "countervaluation": {
+        "O": true,
+        "MOT": false
+      }
+    }
+  ],
+  "open_bridges": [
+    {
+      "id": "G1-practical-freedom-to-law-identity",
+      "status": "open",
+      "question": "why is the norm internally authored by reason rather than a practical heuristic, without assuming O?"
+    },
+    {
+      "id": "G2-higher-worth-to-unconditional-priority",
+      "status": "open",
+      "question": "why does the higher worth of rational standpoint yield categorical indefeasible normative binding, not comparative esteem?"
+    },
+    {
+      "id": "spontaneity-to-autonomy",
+      "status": "open",
+      "question": "what warrants morally binding autonomy from practical agency spontaneity?"
+    },
+    {
+      "id": "scoundrel-generalization",
+      "status": "open",
+      "question": "from common rational agent's esteem to universal authority for all finite rational beings?"
+    },
+    {
+      "id": "practical-validity-vs-motivation",
+      "status": "open",
+      "question": "why moral obligation may bind even when agent lacks effective motive; do not require causal motivational inevitability"
+    }
+  ],
+  "scope_guard": {
+    "primary_pilot_unexpanded": true,
+    "no_new_pass_number": true,
+    "source_full_html_not_pdf": true,
+    "Allison1990_distinct_from_Allison2011": true,
+    "Allison2012_distinct_from_2011": true,
+    "no_claim_Allison_retracted_his_1990_position": true,
+    "no_independent_normativity_proof": true,
+    "not_a_historical_case_counterexample": true,
+    "no_original_edition_facsimile_upgrade": true,
+    "no_Github_Actions_or_CI_execution": true
+  }
+}
