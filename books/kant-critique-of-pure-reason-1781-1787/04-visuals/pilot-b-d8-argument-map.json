@@ -2381,6 +2381,95 @@
         "KCPR-066"
       ],
       "revision_trigger": "独立审查反模型能否击中康德真正的前提而非过强读法。"
+    },
+    {
+      "id": "P-D35-01",
+      "kind": "PREMISE",
+      "label": "《图型论》AA III 134–138：范畴与直观异质，先验时间规定提供具体应用中介；因果图型是受规则约束的相继",
+      "version": "B",
+      "anchors": [
+        "B176–185",
+        "AA III 134–135,137–138"
+      ],
+      "status": "text_checked",
+      "evidence_type": "T",
+      "rationale": "图型为感性应用中介，不单独提供范畴演绎的全部权利证明；且范畴家族各有不同时间图型。",
+      "source_refs": [
+        "KCPR-067"
+      ],
+      "revision_trigger": "B 1787 原版印本页图和更细译注验收。"
+    },
+    {
+      "id": "P-D35-02",
+      "kind": "PREMISE",
+      "label": "第二类比 AA III 167–168/171：主观领会次序不直接确定事件的客观先后；事件需要依规则确定的时间序列",
+      "version": "A+B",
+      "anchors": [
+        "A189–190",
+        "B232–235",
+        "AA III 167–168,171"
+      ],
+      "status": "text_checked",
+      "evidence_type": "T",
+      "rationale": "主观地观看房屋局部可采用不同时序，而认识对象真的发生变化要求能够规定对象状态的先后，避免将感觉顺序误认对象时间性。",
+      "source_refs": [
+        "KCPR-067"
+      ],
+      "revision_trigger": "完成 A189–191/B232–235 局部逐句对位及原版印本影像校勘。"
+    },
+    {
+      "id": "I-D35-01",
+      "kind": "INTERPRETATION",
+      "label": "D35 三段分层：先验演绎的范畴资格 D ≠ 图型的感性应用中介 S ≠ 第二类比的事件客观时间先后原则 P",
+      "version": "A+B+secondary",
+      "anchors": [
+        "B§§20–27",
+        "B176–185",
+        "A189/B232"
+      ],
+      "status": "research_reconstruction",
+      "evidence_type": "I",
+      "rationale": "后文可以回查 N2/N3 的特定规则和对象性，但如果借用后文预设的范畴有效性来证成演绎本身，就有倒置的循环依赖风险。",
+      "source_refs": [
+        "KCPR-067",
+        "KCPR-064"
+      ],
+      "revision_trigger": "严格区分验证/解释与独立证明的依赖方向。"
+    },
+    {
+      "id": "O-D35-01",
+      "kind": "OBJECTION",
+      "label": "CM35-A/B：所有观察者同序仍不足以推断对象发生；非因果客观时间次序若可能，则第二类比的因果唯一性仍需解释",
+      "version": "A+B",
+      "anchors": [
+        "A189/B232",
+        "AA III 168,171"
+      ],
+      "status": "contested",
+      "evidence_type": "I",
+      "rationale": "心理一致性不等于对象的规则化时间先后；但第二类比也需论证为什么唯有因果规则才能完成对象事件认识。",
+      "source_refs": [
+        "KCPR-067"
+      ],
+      "revision_trigger": "审查事件定义是否已包含因果规则，以及非因果客观序列反模型能否保持经验对象性。"
+    },
+    {
+      "id": "Q-D35-01",
+      "kind": "OPEN_QUESTION",
+      "label": "N2/N3 后文回查：某种时间规则为何唯一是因果图型，以及一个因果范畴的实例为何不足以验证全范畴表？",
+      "version": "A+B",
+      "anchors": [
+        "AA III 134,138,167–171",
+        "B§§20–27"
+      ],
+      "status": "open",
+      "evidence_type": "I",
+      "rationale": "特定范畴有效性、所有范畴结构与对象性必要性属于不同逻辑层级，不能靠“同一种自发性”或“图型”两个词直接合并。",
+      "source_refs": [
+        "KCPR-067",
+        "KCPR-062"
+      ],
+      "revision_trigger": "构造 A189–191/B232–235 有界对照并为其他范畴家族重建各自论证。"
     }
   ],
   "edges": [
@@ -4729,6 +4818,104 @@
         "所有具体自然规律都能由范畴先天推出"
       ],
       "revision_trigger": "核 B164 量词与 A128 对位。"
+    },
+    {
+      "id": "I-D35-E01",
+      "from": "P-D35-01",
+      "to": "I-D35-01",
+      "relation": "SUPPORTS",
+      "status": "reconstruction",
+      "version_scope": "A+B",
+      "anchor": "AA III 134–138, 167–171; A189–190/B232–235",
+      "warrant": "图型文本区分范畴的感性应用与一般资格说明。",
+      "alternatives": [
+        "将图型/第二类比误当成演绎本身已得到独立完成的证明"
+      ],
+      "revision_trigger": "逐句对照原文并接受独立哲学审查。"
+    },
+    {
+      "id": "I-D35-E02",
+      "from": "P-D35-02",
+      "to": "I-D35-01",
+      "relation": "SUPPORTS",
+      "status": "reconstruction",
+      "version_scope": "A+B",
+      "anchor": "AA III 134–138, 167–171; A189–190/B232–235",
+      "warrant": "第二类比专门规定对象事件的时间相继，不等于全部演绎。",
+      "alternatives": [
+        "将图型/第二类比误当成演绎本身已得到独立完成的证明"
+      ],
+      "revision_trigger": "逐句对照原文并接受独立哲学审查。"
+    },
+    {
+      "id": "I-D35-E03",
+      "from": "I-D35-01",
+      "to": "Q-D33-02",
+      "relation": "QUALIFIES",
+      "status": "reconstruction",
+      "version_scope": "A+B",
+      "anchor": "AA III 134–138, 167–171; A189–190/B232–235",
+      "warrant": "N2 可由范畴家族的不同时间图型检验，却不能由图型论直接封闭。",
+      "alternatives": [
+        "将图型/第二类比误当成演绎本身已得到独立完成的证明"
+      ],
+      "revision_trigger": "逐句对照原文并接受独立哲学审查。"
+    },
+    {
+      "id": "I-D35-E04",
+      "from": "P-D35-02",
+      "to": "Q-D33-03",
+      "relation": "QUALIFIES",
+      "status": "reconstruction",
+      "version_scope": "A+B",
+      "anchor": "AA III 134–138, 167–171; A189–190/B232–235",
+      "warrant": "规则决定的对象时间次序比跨主体一致的心理序列要求更强。",
+      "alternatives": [
+        "将图型/第二类比误当成演绎本身已得到独立完成的证明"
+      ],
+      "revision_trigger": "逐句对照原文并接受独立哲学审查。"
+    },
+    {
+      "id": "I-D35-E05",
+      "from": "O-D35-01",
+      "to": "Q-D35-01",
+      "relation": "SUPPORTS",
+      "status": "reconstruction",
+      "version_scope": "A+B",
+      "anchor": "AA III 134–138, 167–171; A189–190/B232–235",
+      "warrant": "非因果的客观先后反模型为 N3 因果唯一性留下挑战。",
+      "alternatives": [
+        "将图型/第二类比误当成演绎本身已得到独立完成的证明"
+      ],
+      "revision_trigger": "逐句对照原文并接受独立哲学审查。"
+    },
+    {
+      "id": "I-D35-E06",
+      "from": "I-D35-01",
+      "to": "I-D34-01",
+      "relation": "QUALIFIES",
+      "status": "reconstruction",
+      "version_scope": "A+B",
+      "anchor": "AA III 134–138, 167–171; A189–190/B232–235",
+      "warrant": "第二类比的因果形式仍不提供每条特殊经验规律及个别事实真值。",
+      "alternatives": [
+        "将图型/第二类比误当成演绎本身已得到独立完成的证明"
+      ],
+      "revision_trigger": "逐句对照原文并接受独立哲学审查。"
+    },
+    {
+      "id": "I-D35-E07",
+      "from": "Q-D35-01",
+      "to": "Q-D33-02",
+      "relation": "REQUIRES",
+      "status": "reconstruction",
+      "version_scope": "A+B",
+      "anchor": "AA III 134–138, 167–171; A189–190/B232–235",
+      "warrant": "局部因果图型不能不经完整类别论证推出所有范畴。",
+      "alternatives": [
+        "将图型/第二类比误当成演绎本身已得到独立完成的证明"
+      ],
+      "revision_trigger": "逐句对照原文并接受独立哲学审查。"
     }
   ]
 }
