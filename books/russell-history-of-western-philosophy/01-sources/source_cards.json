@@ -384,11 +384,11 @@
     {
       "id": "S42",
       "type": "russell_unverified_transcript",
-      "url": "https://studylib.net/doc/8038761/-a-history-of-western-philosophy.-2nd-ed.-bertrand-russel...",
+      "url": "https://studylib.net/doc/8038761",
       "access": "selected_sections_read",
       "read_scope": "Ch XXV, web lines 6384–6685, embedded print labels 760–772; NOT first impression",
       "supports": "Russell Nietzsche chapter, third-party web transcription",
-      "does_not_support": "No first-impression physical page collation, independent scholarly adjudication, or whole-volume verification"
+      "does_not_support": "No first-impression physical page collation, independent scholarly adjudication, or whole-volume verification; source URL is document-ID locator and may be access-restricted"
     },
     {
       "id": "S43",

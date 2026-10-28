@@ -163,5 +163,47 @@ class ValidatorTests(unittest.TestCase):
             self.assertTrue(any("R03 work and reference system mismatch" in x for x in validate(target)))
 
 
+
+    def _copy_for_r04(self, base):
+        target = Path(base) / "repo"
+        shutil.copytree(ROOT, target, ignore=shutil.ignore_patterns(".git", "__pycache__"))
+        path = target / "02-annotations/R04-nietzsche-claims.json"
+        data = json.loads(path.read_text(encoding="utf-8"))
+        return target, path, data
+
+    def test_r04_duplicate_ids_rejected(self):
+        with tempfile.TemporaryDirectory() as name:
+            target, path, data = self._copy_for_r04(name)
+            data["claims"].append(dict(data["claims"][0]))
+            path.write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
+            self.assertTrue(any("R04 claims missing or duplicate IDs" in x for x in validate(target)))
+
+    def test_r04_missing_witness_or_primary_locator_rejected(self):
+        with tempfile.TemporaryDirectory() as name:
+            target, path, data = self._copy_for_r04(name)
+            data["claims"][0]["source_ids"].remove("S42")
+            data["claims"][1]["primary_text_locator"] = ""
+            path.write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
+            errors = validate(target)
+            self.assertTrue(any("R04 claim missing Russell textual witness" in x for x in errors))
+            self.assertTrue(any("R04 claim missing primary_text_locator" in x for x in errors))
+
+    def test_r04_false_independent_review_rejected(self):
+        with tempfile.TemporaryDirectory() as name:
+            target, path, data = self._copy_for_r04(name)
+            data["claims"][0]["status"] = "verified"
+            path.write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
+            self.assertTrue(any("R04 claim requires independent audit" in x for x in validate(target)))
+
+    def test_r04_ledger_mismatch_rejected(self):
+        with tempfile.TemporaryDirectory() as name:
+            target, _, _ = self._copy_for_r04(name)
+            path = target / "05-audit/R04-ASSERTION-LEDGER.json"
+            ledger = json.loads(path.read_text(encoding="utf-8"))
+            ledger["items"].pop()
+            path.write_text(json.dumps(ledger, ensure_ascii=False), encoding="utf-8")
+            self.assertTrue(any("R04 evidence ledger must map 1:1" in x for x in validate(target)))
+
+
 if __name__ == "__main__":
     unittest.main()
