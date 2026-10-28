@@ -1,5 +1,15 @@
 # 接手说明｜当前阶段
 
+## 2026-10-28 最新断点：P1两大重构的形式逻辑压力测试
+
+- 新增`03-comparisons/FIRST-PROPOSITION-PROOF-OBLIGATIONS.json`，列P1-R敬重重构3项与P1-G善良意志重构4项必须证明的桥梁，**七项全部open**；另设C/D/W/G不同的评价变量。
+- 新增`05-audit/validate_proof_obligations.py`及`FIRST-PROPOSITION-LOGIC-TEST.md`，用可机读逻辑反例CM1/CM2区分“真诚出于义务”和“实际合乎义务”，并阻止把Kahn解释中的`W⇒C∧D`必要条件倒写成充要条件。
+- 实际在GitHub读取的JSON做JS真值表检查：8组布尔配置中5组满足该必要条件，两条反例分别驳斥`D⇒C`及“仅据必要条件即可推出C&D充分”。这不是康德理论被驳倒，更不是独立哲学审查。
+- 本轮进一步确认Schönecker 2012第283页对P1-G开篇方案的具体反对理由；Kleingeld 2025正式论文全文依然未读（大学PDF 403），不能擅自升级。
+- 1785原版扫描的目标页13/14/15/17仍无法读取，本轮尝试BSB官方IIIF、IA PDF、容器下载均失败；因此1786单侧D3证据保持，双版影像校勘依然blocked。PR#38保持Draft。
+
+
+
 ## 2026-10-28 最新断点：第一命题与义务价值的全文专题文献
 
 - **已实际阅读全文**：Dieter Schönecker (2012), *Kantian Review* 17(2):281–296，大学公开16页PDF；Samuel Kahn (2026), *Philosophical Investigations* 49(4):349–361，Wiley Open Access全文HTML。书目、实际读的§范围与项目批判见 `03-comparisons/FIRST-PROPOSITION-AND-MORAL-WORTH-SCHOLARSHIP.md`。

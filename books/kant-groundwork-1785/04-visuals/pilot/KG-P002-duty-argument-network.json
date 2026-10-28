@@ -238,7 +238,8 @@
     "Do not infer that sympathy is immoral or that inclination/duty controversy has been settled.",
     "Version split: 1786 N5 Maxime phrase is confirmed on original printed page 13; 1785 N5 is supported by transcription only.",
     "2026-10-28 scholarly alternatives: P1-R (Schönecker 2012: respect/duty) versus P1-G (Kleingeld 2025 handout and Kahn 2026 full text: unconditional good will). Preserve both.",
-    "Kahn 2026 distinguishes acting from duty (D) from actual conformity to duty (C); a mistaken duty judgement may yield D without C. See scholarly comparison memo."
+    "Kahn 2026 distinguishes acting from duty (D) from actual conformity to duty (C); a mistaken duty judgement may yield D without C. See scholarly comparison memo.",
+    "Two P1 alternatives are rival identifications of an unnumbered proposition, not logically exclusive contents; see FIRST-PROPOSITION-PROOF-OBLIGATIONS.json."
   ],
   "edition_verification": {
     "facsimile_1786_p13": "checked",
@@ -266,5 +267,7 @@
       ],
       "status": "disputed"
     }
-  ]
+  ],
+  "proof_obligation_ref": "../../03-comparisons/FIRST-PROPOSITION-PROOF-OBLIGATIONS.json",
+  "countermodel_policy": "D does not entail C; W->(C&D) is a scholar-proposed necessary condition, not accepted sufficient condition."
 }
