@@ -531,3 +531,12 @@ D27 的 Q1–Q4 和 CM27-A–D 全部是本项目自拟的压力测试，不可�
 许可 N* 仅指：可能经验知觉**就其连接而言**依范畴规范。不把全部感性内容或具体经验判断真值纳入先天定理。N1..N4 均留 OPEN，K43 = IN_PROGRESS，**不可标为 DONE**。四种解释路线（强范畴、两种统一、形象综合、world-unity）必须接受各自独立反驳，不得以本作者自行结构检查冒充独立学术审核。
 
 D31 两份 ledger 的 R31 裸编号会碰撞；跨文件必须引用路径#ID，遵循 [复合记录 ID 纪律](RECORD-ID-POLICY.md)。
+
+## D34｜A/B 自然立法与三层法则性（2026-10-28）
+
+- D34 独立研究：[A/B 形式自然与特殊法则审计](../02-research/d34-a-b-legislation-formal-material-nature.md)；[R34-01–R34-12 反模型表](../01-sources/d34-a-b-lawfulness-necessity-ledger.csv)。
+- **重要历史限定：** A126–128 已明确说具体经验规律不可从纯知性推出，B §26/AA III 127 亦明确承认，不能说这是 B 版首次出现的理论。B 版增加显式 natura materialiter/formaliter 术语和 §27 预成论结构，但不能未经全文校勘推断康德整体立场改变。
+- **三层目标：** L-F 自然形式的一般先天法则性 ≠ L-E 具体经验规律 ≠ T-E 经验判断真值。B §19 明确经验判断可偶然，§26 明确特殊自然规律仍需经验。
+- **证据等级：** KCPR-064 是 A 经校对转录+B AA III 德文转录，均非本轮印本图像验收；KCPR-065 Allison（2015）与 KCPR-066 Vinci（2014）只核对出版社书章摘要，不称全文已读。
+- 四个反模型 CM34-A/B/C/D 对应 N1–N4，N2（具体范畴表的必要性）和 N3（对象性而非心理一致性）尤其待独立证成。图谱新增 4 节点/5 边；K44=IN_PROGRESS。
+- 后续可直接从 [D34](../02-research/d34-a-b-legislation-formal-material-nature.md) 第 4–6 节和 R34-07/R34-08 继续，不须重新筹备流程；同一 Draft PR #40 不自动合并，继续遵守 RECORD-ID-POLICY。
