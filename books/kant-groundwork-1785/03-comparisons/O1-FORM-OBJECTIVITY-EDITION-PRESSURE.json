@@ -1,0 +1,264 @@
+{
+  "schema_version": "0.1",
+  "project": "kant-groundwork-1785",
+  "unit_id": "KG-P002",
+  "obligations": [
+    "R-B2",
+    "R-B3"
+  ],
+  "primary_scope": "AA 4:393-400",
+  "cross_scope_only": [
+    "AA 4:419",
+    "AA 4:420",
+    "AA 4:421",
+    "AA 4:429",
+    "AA 4:431",
+    "AA 4:436",
+    "AA 4:440"
+  ],
+  "status": "open_not_independently_accepted",
+  "first_edition_facsimile_checked": false,
+  "second_edition_page80_facsimile_checked": false,
+  "normative_terms": {
+    "A": "action actually from duty in Kant AA4:400; not subjective D in Kahn countermodel",
+    "F": "determination by formal principle of willing in AA4:400, does not assume objective moral validity",
+    "U": "universality as a condition for law (not mere syntactic forall nor full FUL-test success)",
+    "O": "objectively binding moral practical law",
+    "C": "categorical unconditional practical imperative as a concept",
+    "Q": "categorical imperative formula can be stated",
+    "J": "law's objective binding authority has been independently justified",
+    "H": "hypothetical instrumental prescription applicable only relative to a contingent end"
+  },
+  "primary_sources": [
+    {
+      "id": "AA400",
+      "url": "https://korpora.org/kant/aa04/400.html",
+      "anchors": "AA4:400.10-16,17-19,25-33",
+      "role": "conditional form principle and subjective/objective distinction",
+      "scope": "pilot"
+    },
+    {
+      "id": "AA419",
+      "url": "https://korpora.org/kant/aa04/419.html",
+      "anchors": "AA4:419.12-21",
+      "role": "unconditional necessity and existence not empirically certified",
+      "scope": "context_only"
+    },
+    {
+      "id": "AA420",
+      "url": "https://korpora.org/kant/aa04/420.html",
+      "anchors": "AA4:420.03-22",
+      "role": "law vs hypothetical principles; formula from concept vs how possible",
+      "scope": "context_only"
+    },
+    {
+      "id": "AA421",
+      "url": "https://korpora.org/kant/aa04/421.html",
+      "anchors": "AA4:421.01-13",
+      "role": "universal-law formulation and concept of duty potentially empty still left open",
+      "scope": "context_only"
+    },
+    {
+      "id": "AA429",
+      "url": "https://korpora.org/kant/aa04/429.html",
+      "anchors": "AA4:429.01-13",
+      "role": "rational nature as objective end",
+      "scope": "context_only"
+    },
+    {
+      "id": "AA431",
+      "url": "https://korpora.org/kant/aa04/431.html",
+      "anchors": "AA4:431.09-24",
+      "role": "form universality, ends, and autonomy of lawgiving will",
+      "scope": "context_only"
+    },
+    {
+      "id": "AA436",
+      "url": "https://korpora.org/kant/aa04/436.html",
+      "anchors": "AA4:436.08-29",
+      "role": "three formula summary; edited reading in item 2",
+      "scope": "context_only"
+    },
+    {
+      "id": "AA440",
+      "url": "https://korpora.org/kant/aa04/440.html",
+      "anchors": "AA4:440.16-25",
+      "role": "autonomy as law to self",
+      "scope": "context_only"
+    }
+  ],
+  "variants": {
+    "id": "V-008",
+    "location": "AA4:436.19; printed 80.7",
+    "first_1785": "2) Eine Maxime, nämlich einen Zweck",
+    "second_1786": "2) eine Maxime, nemlich einen Zweck",
+    "edited_1786v": "2) eine Materie, nemlich einen Zweck",
+    "akademie_1903": "2) eine Materie, nämlich einen Zweck",
+    "transcription_source": "https://groundlaying.appspot.com/html/diffNotes.html",
+    "alternate_same_page_matter_anchor": "AA4:436.27-29 plurality of matter, objects, ends",
+    "verified_level": "D1_transcriptions_and_AA_digitized_text_only",
+    "original_1785_scan": "not_checked",
+    "original_1786_scan": "not_checked",
+    "no_authorship_or_author_intent_inference": true,
+    "interpretation": "Biondi 2024's direct three-item phrasing uses edited reading; his hylomorphic thesis has other original-text support and is not defeated by this variant alone"
+  },
+  "scholarship": {
+    "id": "K-SEC-15",
+    "author": "Zachary Biondi",
+    "year": 2024,
+    "title": "The Matter and Form of Kant's Moral Law",
+    "journal": "Kantian Review",
+    "volume": 29,
+    "issue": 4,
+    "pages": "527-549",
+    "doi": "10.1017/S1369415424000414",
+    "url": "https://www.cambridge.org/core/journals/kantian-review/article/matter-and-form-of-kants-moral-law/63C2D0844178F5B089FA531D1FC6B4DD",
+    "reading_level": "official_open_access_HTML_sections_3_1_to_3_4_and_abstract_no_pdf_image_review",
+    "not_read": [
+      "Watkins 2019 book chapter invoked by scholar",
+      "collins ethics lecture primary original source"
+    ],
+    "positions": [
+      {
+        "id": "B-A",
+        "summary": "Law implies universal form; inverse is not asserted as sufficient by bare form alone",
+        "status": "scholar_interpretation"
+      },
+      {
+        "id": "B-B",
+        "summary": "Nature and moral/practical law may share universal form; type depends on matter/ends/rational nature",
+        "status": "scholar_interpretation"
+      },
+      {
+        "id": "B-C",
+        "summary": "FUL/Humanity/Autonomy formulas mark different features of a single principle, rather than complete isolated proofs",
+        "status": "scholar_interpretation"
+      }
+    ],
+    "version_dependency_warning": "Published English quote of second item has matter, while 1785/1786 digital witnesses give Maxime; alternative matter occurrences in following clause must be considered"
+  },
+  "conditional_models": [
+    {
+      "id": "M1",
+      "premises": [
+        "O -> U"
+      ],
+      "conclusion": "O -> U",
+      "expect_valid": true,
+      "lesson": "necessary universality conditional considered; validity of antecedent as Kant's doctrine separately evaluated"
+    },
+    {
+      "id": "M2",
+      "premises": [
+        "O -> U",
+        "U"
+      ],
+      "conclusion": "O",
+      "expect_valid": false,
+      "witness": {
+        "O": false,
+        "U": true
+      },
+      "lesson": "cannot affirm consequent / form not sufficient"
+    },
+    {
+      "id": "M3",
+      "premises": [
+        "A -> F",
+        "A"
+      ],
+      "conclusion": "F",
+      "expect_valid": true,
+      "lesson": "valid only if the full 'from duty' condition is accepted"
+    },
+    {
+      "id": "M4",
+      "premises": [
+        "A -> F",
+        "A"
+      ],
+      "conclusion": "O",
+      "expect_valid": false,
+      "witness": {
+        "A": true,
+        "F": true,
+        "O": false
+      },
+      "lesson": "AA4:400 formal principle does not by itself derive objectivity"
+    },
+    {
+      "id": "M5",
+      "premises": [
+        "C -> Q",
+        "C"
+      ],
+      "conclusion": "Q",
+      "expect_valid": true,
+      "lesson": "formula from categorical concept as a conditional derivation"
+    },
+    {
+      "id": "M6",
+      "premises": [
+        "C -> Q",
+        "Q"
+      ],
+      "conclusion": "J",
+      "expect_valid": false,
+      "witness": {
+        "C": false,
+        "Q": true,
+        "J": false
+      },
+      "lesson": "stating the formula is not independent justification of an unconditional command"
+    },
+    {
+      "id": "M7",
+      "premises": [
+        "H"
+      ],
+      "conclusion": "C",
+      "expect_valid": false,
+      "witness": {
+        "H": true,
+        "C": false
+      },
+      "lesson": "instrumental means-end rule can be universal in its own domain but is not categorical law"
+    }
+  ],
+  "philosophy_bridges": [
+    {
+      "id": "O1-B1",
+      "status": "open",
+      "question": "AA4:400 formal principle versus AA4:421 willable universal legislation: same form under what additional assumptions?"
+    },
+    {
+      "id": "O1-B2",
+      "status": "open",
+      "question": "why O->U may not be reversed without extra justification; distinguish pure syntax from Kantian willing"
+    },
+    {
+      "id": "O1-B3",
+      "status": "open",
+      "question": "how conditional action-from-duty reasoning becomes categorical necessity for all rational agents"
+    },
+    {
+      "id": "O1-B4",
+      "status": "open",
+      "question": "whether Biondi's form/matter and rational-end account supplies non-circular law identification"
+    },
+    {
+      "id": "O1-B5",
+      "status": "open",
+      "question": "1785/1786 original second-item Maxime vs edited Materie: how much of hylomorphic reading survives?"
+    }
+  ],
+  "interpretation_constraints": {
+    "no_pilot_scope_expansion": true,
+    "no_new_main_graph_entails_arrows": true,
+    "no_original_edition_scan_upgrade": true,
+    "author_side_logical_fixture_only": true,
+    "no_historical_Kant_counterexample_claim": true,
+    "no_philosophical_proof_acceptance": true,
+    "review_status": "not_checked"
+  }
+}
