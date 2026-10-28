@@ -36,6 +36,7 @@ CHECKED_CSVS = (
     "d31-figurative-synthesis-category-necessity-ledger.csv",
     "d32-preformation-objective-necessity-ledger.csv",
     "d33-objective-necessity-license-ledger.csv",
+    "d34-a-b-lawfulness-necessity-ledger.csv",
 )
 GRAPH = ROOT / "04-visuals" / "pilot-b-d8-argument-map.json"
 TODO = ROOT / "00-control" / "TODO.md"
