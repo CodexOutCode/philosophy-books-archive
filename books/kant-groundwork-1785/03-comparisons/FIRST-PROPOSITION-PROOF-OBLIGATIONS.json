@@ -1,0 +1,155 @@
+{
+  "schema_version": "0.1",
+  "unit_id": "KG-P002",
+  "status": "draft_not_independently_reviewed",
+  "primary_scope": "AA 4:393-400",
+  "neighbor_scope": "AA 4:401-402 (context-only)",
+  "first_edition_facsimile_checked": false,
+  "sourcing_policy": "Only text_claim is attested Kant wording; hypotheses are scholar reconstructions. No entails relation without independent proof.",
+  "attested_claims": [
+    {
+      "id": "G",
+      "location": "AA 4:393",
+      "statement": "善良意志是不受限制的善",
+      "kind": "text_claim"
+    },
+    {
+      "id": "P2",
+      "location": "AA 4:399-400",
+      "statement": "出于义务行动的道德价值不取决于预期目的; 1786版于此增加明确的Maxime措辞",
+      "kind": "text_claim_edition_sensitive",
+      "facsimile_1785": "unverified",
+      "facsimile_1786": "verified_page_13"
+    },
+    {
+      "id": "P3",
+      "location": "AA 4:400",
+      "statement": "义务是出于对法则的敬重而行动的必然性; 康德称它是前二命题的Folgerung",
+      "kind": "text_claim"
+    }
+  ],
+  "hypotheses": [
+    {
+      "id": "P1-R",
+      "title": "敬重重构",
+      "candidate_first_proposition": "出于义务的行动出于对道德法则的敬重",
+      "primary_advocate": "Dieter Schönecker (2012)",
+      "source_id": "K-SEC-09",
+      "reading_level": "full_paper_read",
+      "reasoning_mode": "combination_or_deduction_debated",
+      "proof_obligations": [
+        {
+          "id": "R-B1",
+          "question": "为何AA 4:397-399案例允许引入敬重,尽管该词到第三命题才明确出现?",
+          "status": "open"
+        },
+        {
+          "id": "R-B2",
+          "question": "第二命题中的意志原则为何必须是客观法则而非主观任意准则?",
+          "status": "open"
+        },
+        {
+          "id": "R-B3",
+          "question": "从动机归属和准则价值如何进一步推出义务包含必然性?",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "id": "P1-G",
+      "title": "善良意志开篇",
+      "candidate_first_proposition": "善良意志是不受限制的善",
+      "primary_advocate": "Pauline Kleingeld (2025) and Samuel Kahn (2026), with distinct reasons",
+      "source_ids": [
+        "K-SEC-10",
+        "K-SEC-11"
+      ],
+      "reading_level": "Kahn_full_text;Kleingeld_abstract_and_public_handout_only",
+      "reasoning_mode": "regressive_analytic_or_value_grounding_competing",
+      "proof_obligations": [
+        {
+          "id": "G-B1",
+          "question": "从无条件善的断言到具有特殊道德价值的义务行动,需要怎样的价值传递桥梁?",
+          "status": "open"
+        },
+        {
+          "id": "G-B2",
+          "question": "从道德价值的根据到主观敬重的实际动机需要什么前提?",
+          "status": "open"
+        },
+        {
+          "id": "G-B3",
+          "question": "Folgerung若为逆溯论证而非演绎,何种回溯条件是必要而非替代性的?",
+          "status": "open"
+        },
+        {
+          "id": "G-B4",
+          "question": "是否必须区分康德的分析性说明与规范约束的最终确证(第三部分)?",
+          "status": "open"
+        }
+      ]
+    }
+  ],
+  "logical_vocabulary": {
+    "C": "行为实际上符合义务(规范合规性)",
+    "D": "行动者以履行义务为行动根据(主观动机)",
+    "W": "一次行动在该解释下具有康德特殊意义的道德价值",
+    "G": "行动者长期品格/Gesinnung，不可由一次行动推断"
+  },
+  "kahn_2026_necessary_condition": {
+    "formula": "W -> (C and D)",
+    "source_id": "K-SEC-10",
+    "status": "scholar_interpretation_not_accepted_theorem"
+  },
+  "countermodels": [
+    {
+      "id": "CM1",
+      "role": "refutes_D_implies_C",
+      "C": false,
+      "D": true,
+      "W": false,
+      "interpretation": "行为者真诚但错误地认定某事是义务; 不等于行为实际合乎义务",
+      "kind": "logical_witness_not_historical_case"
+    },
+    {
+      "id": "CM2",
+      "role": "refutes_C_and_D_suffices_for_W",
+      "C": true,
+      "D": true,
+      "W": false,
+      "interpretation": "仅凭必要条件不能推出充分条件; 保留被主张的规范价值判断未决",
+      "kind": "formal_witness_not_claim_of_actual_Kantian_case"
+    }
+  ],
+  "illustrative_cases": [
+    {
+      "id": "M",
+      "description": "商人公平报价但只求利益",
+      "C": true,
+      "D": false,
+      "W": false,
+      "epistemic_note": "用于区分合规与动机,仍需审查具体准则"
+    },
+    {
+      "id": "E",
+      "description": "误判义务但真诚尝试按义务行动",
+      "C": false,
+      "D": true,
+      "W": false,
+      "epistemic_note": "Kahn式解释的结构可能性,不能由外在行动透明读出D"
+    },
+    {
+      "id": "P",
+      "description": "实际符合义务且出于义务",
+      "C": true,
+      "D": true,
+      "W": true,
+      "epistemic_note": "该行是学者对理想情形的候选示例,非已证明充要定理"
+    }
+  ],
+  "verification": {
+    "first_edition_1785_images": "not_checked",
+    "second_edition_1786_critical_images": "checked_selectively",
+    "independent_philosophy_review": "not_checked"
+  }
+}
