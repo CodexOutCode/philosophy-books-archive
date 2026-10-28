@@ -230,6 +230,24 @@
         "F": true,
         "O": false
       }
+    },
+    "necessary_condition_not_definition": {
+      "variables": [
+        "D",
+        "R",
+        "O"
+      ],
+      "premises": [
+        "D -> (R and O)"
+      ],
+      "conclusion": "D <-> (R and O)",
+      "expected_valid": false,
+      "countervaluation": {
+        "D": false,
+        "R": true,
+        "O": true
+      },
+      "caveat": "predicate extension countervaluation only, not a Kant-endorsed moral event"
     }
   },
   "proof_obligations": [
