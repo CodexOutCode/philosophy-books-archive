@@ -73,6 +73,19 @@
             ],
             "edition_caution": "1785 V-003 lacks 1786 insert in that sentence, 1785 image pending; 1785 still uses Maxime in later original passage",
             "philosophy_acceptance": "not_passed"
+          },
+          "truth_table": {
+            "verification": "author_side_propositional_fixture_checked",
+            "premises": "A -> (F or M); A -> not M",
+            "conclusion": "A -> F",
+            "valid_given_premises": true,
+            "exhaustiveness_verified": false,
+            "additional_bridges_not_established": [
+              "F -> objective validity O",
+              "F -> moral worth W"
+            ],
+            "script": "../05-audit/validate_formal_material_bridge.py",
+            "note": "A is Kant's 'action from duty' condition; distinct from model D subjective motive"
           }
         },
         {
@@ -134,6 +147,12 @@
             "anchors": "AA 4:397; AA 4:400 Folgerung; AA 4:402",
             "unresolved_bridge": "Regressive analysis still needs necessity/uniqueness and full Kleingeld paper not yet read.",
             "finding": "textual_anchor_located_not_proof",
+            "status": "open"
+          },
+          "conditional_analysis": {
+            "verification": "author_side_formal_test_only",
+            "assessment": "The dichotomous elimination is formally valid, but does not independently prove unique regressive grounding",
+            "script": "../05-audit/validate_formal_material_bridge.py",
             "status": "open"
           }
         },
