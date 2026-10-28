@@ -223,7 +223,27 @@
                 "no_edition_upgrade": true,
                 "no_pilot_scope_expansion": true,
                 "no_ci_triggered": true,
-                "independent_philosophy_review": "not_passed"
+                "independent_philosophy_review": "not_passed",
+                "g2_public_reason": {
+                  "status": "open",
+                  "scope": "cross_scope_context_only_not_pilot",
+                  "audit_ref": "../05-audit/G2-ONEILL-PUBLIC-REASON-FIRSTHAND-EXCERPT-AND-EDITION-GATES.md",
+                  "model_ref": "G2-ONEILL-FOLLOWABILITY-REASON-AUTHORITY.json",
+                  "validator_ref": "../05-audit/validate_g2_oneill_public_reason.py",
+                  "source_O_Neill_2015": "Cambridge book introduction excerpt pp1-10, source text and PDF images of pp2,4,5",
+                  "source_O_Neill_2004": "Oxford Handbook chapter abstract ONLY, not verified full text",
+                  "source_Wood_2013_and_2014": "Oxford publisher abstracts, high overlap but text relation not proven",
+                  "thesis": "lawlike form does not itself guarantee fully public premises; publicly followable reasons do not by propositional logic establish categorical moral priority",
+                  "formal_fixtures": 7,
+                  "negative_tests_defined": 14,
+                  "missing_bridges": 4,
+                  "normative_G2": "open",
+                  "first_edition_1785_80": "not_checked",
+                  "second_edition_1786_80": "not_checked",
+                  "no_new_pilot_pages": true,
+                  "no_Github_Actions_CI": true,
+                  "philosophy_acceptance": "not_passed"
+                }
               }
             }
           }
