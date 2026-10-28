@@ -71,3 +71,9 @@ Samuel Kahn, “The Motive of Duty and Kantian Moral Worth,” *Philosophical In
 ## 2026-10-28 G-B1纠错回归
 
 已直接重读[Kahn 2026的§3与脚注3](https://onlinelibrary.wiley.com/doi/10.1111/phin.70036)：作者用`if and only if`肯定C与D的充要判准，旧仓库遗漏了充分性。本项目区分AA4:394无条件善良意志的价值V与具体行动特殊道德价值W，并且分开目标落空与行动客观违背义务。[G-B1专项审计](../05-audit/G-B1-GOOD-WILL-TO-ACTION-VALUE.md)已登记三条仍未证明的桥。阅读Kleingeld2025正式24页全文的最新结果已另存专门研究卡，不应继续用旧摘要级状态。
+
+## 2026-10-28｜Schönecker 2012 原论文严格演绎与脚注27：新增三层前提审计
+
+本轮直接读取[Schönecker公开完整PDF](https://www.uni-siegen.de/files/default/media/documents/2026-01/2012_once_again.pdf)，**印页284–285原始PDF图像（索引3–4）**及286、287、295脚注27，重新校正此前“R∧F不能推出N”的抽象描述：作者**确实提出**主观敬重链、客观形式法则链、最后定义合并链，各自列出大/小前提；在接受其全部前提时，形式可有效。真正未证的桥是S2“义务要求/已发生的行动”类型转换、O1形式原则到客观道德法则、O2从特定“若出于义务行动”到“所有义务”的全称强化，以及M1从共同必要属性到义务定义的概念同一性。S1从397–399案例到“敬重”亦须解释与400–401邻文回填是否循环。
+
+印页295脚注27另明确讨论“出于义务”与“实际上合乎法则”的合取对道德价值充要式的影响；该注不是Kahn(2026)明确iff主张的独立证明。原论文的Allison(2011)与作者旧文(2001)当下仅通过Schönecker全文看到转述，未单独核原书。详见[逐前提哲学审计](../05-audit/R-B3-SCHOENECKER-2012-DEDUCTION-PREMISE-AUDIT.md)与[机器可读结构](R-B3-SCHOENECKER-DEDUCTION.json)。R-B3第三轮仍OPEN，7/7首次，4/7二轮，**2/7三轮（R-B3/G-B2），0/7独立证明验收**；1785初版目标影像仍未核。避免将“论证形式有效”写成“康德已证成规范律”。
