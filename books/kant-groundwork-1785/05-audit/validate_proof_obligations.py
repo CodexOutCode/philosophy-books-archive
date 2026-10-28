@@ -73,7 +73,7 @@ def inspect(data):
                      for h in hypotheses for p in h.get("proof_obligations", [])
                      if "second_pass" in p]
     if second_passes:
-        if len(set(x[0] for x in second_passes)) != len(second_passes) or any(x[0] not in ("R-B2", "G-B1", "G-B2") for x in second_passes):
+        if len(set(x[0] for x in second_passes)) != len(second_passes) or any(x[0] not in ("R-B2", "R-B3", "G-B1", "G-B2") for x in second_passes):
             errors.append("unexpected/duplicate second-pass proof claim")
         for proof_id, details in second_passes:
             if (not isinstance(details, dict) or details.get("status") != "open"
@@ -81,6 +81,25 @@ def inspect(data):
                 or not details.get("audit_ref")
                 or len(details.get("missing_bridges", [])) < 3):
                 errors.append(f"{proof_id}: second-pass lacks explicit unproved bridges")
+    # R-B3: a truth-value counterexample only establishes non-entailment absent a bridge.
+    r_b3 = next((p for h in hypotheses for p in h.get("proof_obligations", [])
+                 if p.get("id") == "R-B3"), {})
+    if r_b3.get("second_pass"):
+        r = r_b3["second_pass"]
+        fixture = r.get("formal_fixture", {})
+        cv = fixture.get("countervaluation", {})
+        senses = r.get("three_necessity_senses", {})
+        if (r.get("status") != "open"
+                or r.get("philosophy_acceptance") != "not_passed"
+                or r.get("no_pilot_scope_expansion") is not True
+                or len(r.get("primary_anchors", [])) != 3
+                or len(r.get("context_only_anchors", [])) < 2
+                or set(senses) != {"N1", "N2", "N3"}
+                or (cv.get("R"), cv.get("F"), cv.get("N")) != (True, True, False)
+                or fixture.get("result") != "invalid_without_additional_bridge"
+                or fixture.get("evidence_type") != "propositional_non_entailment_only_not_historical_Kant_case"
+                or len(r.get("missing_bridges", [])) < 4):
+            errors.append("R-B3 necessity or formal non-entailment overstated")
     # G-B2 is audited separately from value and formal-law inference bridges.
     if data.get("respect_causality_ref"):
         proof = next((p for h in hypotheses for p in h.get("proof_obligations", [])
