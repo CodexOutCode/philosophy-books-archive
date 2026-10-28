@@ -48,7 +48,7 @@ def inspect(data):
                      for h in hypotheses for p in h.get("proof_obligations", [])
                      if "second_pass" in p]
     if second_passes:
-        if len(set(x[0] for x in second_passes)) != len(second_passes) or any(x[0] not in ("R-B2", "G-B1") for x in second_passes):
+        if len(set(x[0] for x in second_passes)) != len(second_passes) or any(x[0] not in ("R-B2", "G-B1", "G-B2") for x in second_passes):
             errors.append("unexpected/duplicate second-pass proof claim")
         for proof_id, details in second_passes:
             if (not isinstance(details, dict) or details.get("status") != "open"
@@ -56,6 +56,17 @@ def inspect(data):
                 or not details.get("audit_ref")
                 or len(details.get("missing_bridges", [])) < 3):
                 errors.append(f"{proof_id}: second-pass lacks explicit unproved bridges")
+    # G-B2 is audited separately from value and formal-law inference bridges.
+    if data.get("respect_causality_ref"):
+        proof = next((p for h in hypotheses for p in h.get("proof_obligations", [])
+                      if p.get("id") == "G-B2"), {})
+        follow = proof.get("second_pass", {})
+        if (follow.get("status") != "open"
+                or follow.get("philosophy_acceptance") != "not_passed"
+                or follow.get("causal_model_ref") != data["respect_causality_ref"]
+                or len(follow.get("scholarly_alternatives", [])) < 3
+                or len(follow.get("missing_bridges", [])) < 4):
+            errors.append("G-B2 respect mechanism misclassified as proven")
     premise = data.get("kahn_2026_necessary_condition", {})
     if premise.get("formula") != "W -> (C and D)" or premise.get("status") != "projection_of_explicit_scholar_biconditional_not_complete_position":
         errors.append("necessary projection does not capture Kahn full thesis")
@@ -120,7 +131,10 @@ def self_test():
     bad = json.loads(json.dumps(example))
     bad["countermodels"][1]["compatible_with_kahn_explicit_biconditional"] = True
     assert inspect(bad), "mislabeling CM2 as Kahn-compatible must fail"
-    print("PASS: valid fixture + six deliberate logical/evidence failures rejected")
+    bad = json.loads(json.dumps(example))
+    bad["respect_causality_ref"] = "G-B2-RESPECT-CAUSAL-MODEL.json"
+    assert inspect(bad), "G-B2 causality graph without open second-pass review must fail"
+    print("PASS: valid fixture + seven deliberate logical/evidence failures rejected")
 
 
 def main():

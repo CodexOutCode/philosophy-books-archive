@@ -260,7 +260,7 @@
       "id": "P1-G",
       "claim": "善良意志是不受限制的善（AA 4:393开头）",
       "kind": "scholar_reconstruction",
-      "advocate": "Pauline Kleingeld 2025 (abstract+handout); Samuel Kahn 2026 (full text)",
+      "advocate": "Pauline Kleingeld 2025 (full 24-page text, no page screenshots); Samuel Kahn 2026 (full text)",
       "source_ids": [
         "K-SEC-10",
         "K-SEC-11"
@@ -269,7 +269,7 @@
     }
   ],
   "proof_obligation_ref": "../../03-comparisons/FIRST-PROPOSITION-PROOF-OBLIGATIONS.json",
-  "countermodel_policy": "D does not entail C; W->(C&D) is a scholar-proposed necessary condition, not accepted sufficient condition.",
+  "countermodel_policy": "Kahn 2026 explicitly proposes W iff (C&D); necessity is only a projection. CM2 violates Kahn's full claim and is not a counterexample to it.",
   "value_transfer_review": {
     "proof_obligation_id": "G-B1",
     "status": "open",
@@ -280,5 +280,20 @@
     "scholar_claim_textually_verified": true,
     "kant_biconditional_independently_proved": false,
     "notes": "Metadata only; no new unreviewed entailment arrow added to SVG."
+  },
+  "respect_motivation_review": {
+    "proof_obligation_id": "G-B2",
+    "status": "open",
+    "audit_ref": "../../05-audit/G-B2-RESPECT-CAUSALITY-AND-MOTIVATION.md",
+    "causal_model_ref": "../../03-comparisons/G-B2-RESPECT-CAUSAL-MODEL.json",
+    "verified_primary": "AA 4:400 objective law/subjective respect; AA 4:401 respect effect of law, not its cause",
+    "beyond_pilot_context": "AA 4:403 and 460",
+    "alternatives": [
+      "intellectualist",
+      "affectivist",
+      "compatibilist_Noller"
+    ],
+    "author_philosophy_acceptance": false,
+    "no_new_svg_edges": "Existing 7 structural arrows unchanged; competing causal hypotheses are separate metadata"
   }
 }

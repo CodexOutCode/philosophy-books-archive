@@ -141,3 +141,9 @@ AA 4:397–400 通过案例区分外在行为的合规与行动的道德根据�
 ## 2026-10-28 Kahn脚注3勘误与评价层次
 
 Kahn2026的[开放全文脚注3](https://onlinelibrary.wiley.com/doi/10.1111/phin.70036)明确提出`W⇔(C∧D)`，因此旧CM2不能作为他完整论点的反例（只展示单向必要条件的弱推论局限）；CM1仍与其双向判准相容。项目不把这项学者解释冒充康德亲自证明的充要定理。区分V=善良意志本身无条件价值，W=一次行动的特殊价值，以及D主观义务动机、C客观合乎义务。见[G-B1专项](../../05-audit/G-B1-GOOD-WILL-TO-ACTION-VALUE.md)。
+
+## 2026-10-28 G-B2二轮：敬重的规范根据、意识效果与动机近因
+
+直接核[AA4:400.17–33](https://korpora.org/kant/aa04/400.html)与[AA4:401敬重注脚](https://korpora.org/kant/aa04/401.html)，并按1785初版[数字转录印页14–16](https://groundlaying.appspot.com/html/gms1785_table.html)作第一版D1定位。原文“敬重是法则对主体的效果而不是法则的原因”**不能简化成“敬重不具有任何行动动机作用”**。SEP（2022年修订）介绍理智主义与情感主义争论；Jörg Noller（2025）提出兼容式解读，但本轮只读出版社摘要、**未读其专著正文**。康德在[AA4:460](https://korpora.org/kant/aa04/460.html)承认无法先天解释纯思想怎样产生感受；属于第三部分跨范围邻证，不增加P002完成页数。
+
+[G-B2专项论证审计](../../05-audit/G-B2-RESPECT-CAUSALITY-AND-MOTIVATION.md)与[独立因果层级数据模型](../../03-comparisons/G-B2-RESPECT-CAUSAL-MODEL.json)把“法则规范有效”“理性认识”“敬重感受”“行动真正动机”分开。G-B2第二轮作者侧完成，**四条桥仍open，未证明**。
