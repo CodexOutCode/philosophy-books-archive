@@ -1,0 +1,169 @@
+{
+  "schema_version": "0.1",
+  "batch": "R06-A",
+  "scope": "B2/PartII/ChX Mohammedan Culture and Philosophy, partial book-level selection audit only",
+  "russell_source": "S76 third-party web transcription, printed labels 419–427 not original print authenticated",
+  "status": "research_draft_provisional_not_independently_reviewed",
+  "claims": [
+    {
+      "id": "R06-C01",
+      "speaker": "Russell-as-historian/expositor; primary philosophers vs specialist secondary separately",
+      "focus": "章节归属：置于“天主教哲学”第二卷的伊斯兰文化章，是否是排除？",
+      "russell_locator": "S76, B2 Part II Ch X, chapter title and pp.419–427; compare Book II Contents",
+      "primary_locator": "Book II Part II chapter sequence; SEP Medieval Philosophy S85 §2.10; SEP Maimonides S83",
+      "russell_summary": "罗素明确用一个第十章讨论阿拉伯—伊斯兰文化、伊本·西那、伊本·鲁世德，并附迈蒙尼德；整卷仍以“Catholic Philosophy”为大标题。",
+      "strongest_reading": "他的结构目标是解释拉丁西方经院哲学在什么政治、翻译和思想条件下出现，专章提供了承上启下的作用。",
+      "primary_or_scholarly_check": "书目实际出现一章且多人名，不能把‘完全缺席’当作批评；然而在西方拉丁接收史主导的结构里，独立阿拉伯/波斯哲学发展及犹太思想谱系被边缘化。",
+      "critical_pressure": "分类标题不是“作者认为非天主教思想都是天主教”的形式证明；关键是内容评估尺度是否只取其对欧洲的影响。",
+      "positive_appraisal": "跨语种思想传播的叙事确实有教育价值，保留其连接经院传统的可读性。",
+      "revision_trigger": "用全书各章标题/人名/长度表定量评估篇幅，再查初印各版；不要仅凭一章等于思想传统不重要。",
+      "source_ids": [
+        "S76",
+        "S83",
+        "S85"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R06-C02",
+      "speaker": "Russell-as-historian/expositor; primary philosophers vs specialist secondary separately",
+      "focus": "从叙利亚语到阿拉伯语：保留翻译创造的正面贡献，修正铠甲式传递史",
+      "russell_locator": "S76 pp.422–423, Syriac Nestorians, Aristotle, translations and Greek/India paths",
+      "primary_locator": "SEP Theology of Aristotle S77 provenance/Plotinus materials; SEP Ibn Sina S78 on philosophical synthesis",
+      "russell_summary": "罗素详细列出叙利亚基督徒、希腊亚里士多德传统、印度数学天文学和阿拉伯语言中介，承认传播为欧洲文明复兴带来条件。",
+      "strongest_reading": "这是通史视角下值得保存的文化中介、机构和翻译知识路线，且不把所有成果归为希腊一人。",
+      "primary_or_scholarly_check": "《亚里士多德神学》在翻译中发生阿拉伯语重新组织；翻译/改写者并不只是被动复制，伊本·西那也在这种体系中发展独立论证。",
+      "critical_pressure": "传播链不等于纯保藏：需补哲学家的提问和论证怎样改变；同时不能由翻译改写直接断定所有传统都原创。",
+      "positive_appraisal": "罗素提醒哲学并非脱离跨国制度、文字和教育网络产生，这与R01的自述方法相符。",
+      "revision_trigger": "追溯希腊—叙利亚—阿拉伯—拉丁版本链，并查具体译者/赞助人、手稿标记，定哪些节点是改写。",
+      "source_ids": [
+        "S76",
+        "S77",
+        "S78"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R06-C03",
+      "speaker": "Russell-as-historian/expositor; primary philosophers vs specialist secondary separately",
+      "focus": "《亚里士多德神学》：不能把al-Kindi圈子直接写为其本人完成翻译",
+      "russell_locator": "S76 pp.422–423, Kindi allegedly translates Plotinus Enneads as Theology of Aristotle",
+      "primary_locator": "SEP Theology of Aristotle S77 §2 on Ibn Na'ima al-Himsi translation, al-Kindi correction, ninth-century circle",
+      "russell_summary": "罗素把伪题名《亚里士多德神学》放到al-Kindi本人翻译普罗提诺文本的描述中，用来解释阿拉伯亚里士多德主义中的新柏拉图色彩。",
+      "strongest_reading": "抓到标题归属和内容不一致造成的思想影响是重要发现：Plotinus相关材料被以Aristotle之名传递。",
+      "primary_or_scholarly_check": "学术源链显示译者Ibn Na'ima al-Himsi和al-Kindi编辑圈子的角色必须分开；把圈内翻译工作全归al-Kindi个人容易错误署名。",
+      "critical_pressure": "今人普遍采用的归属结论不等于每个残存手稿的全部责任都已确定；该文本的内容重编仍有研究争议。",
+      "positive_appraisal": "罗素的“新柏拉图材料披着亚里士多德标题”这一概念性提醒有实际解释力。",
+      "revision_trigger": "定位阿拉伯语《神学》序言的手稿和现代校订版，再核S76所用英文措辞及其来源。",
+      "source_ids": [
+        "S76",
+        "S77"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R06-C04",
+      "speaker": "Russell-as-historian/expositor; primary philosophers vs specialist secondary separately",
+      "focus": "伊本·西那的普遍者理论介绍成立，但遗漏存在与必然性的独立创造",
+      "russell_locator": "S76 pp.423–425, Avicenna persona, universals before/in/after things",
+      "primary_locator": "SEP Ibn Sina S78 §3/§4; Ibn Sina Metaphysics S79 Ilahiyyat I.5–7 (locators via SEP)",
+      "russell_summary": "罗素具体讲了伊本·西那的普遍者前于物/在物中/后于物的分层，也强调其对欧洲医学和经院的影响；之后却在总评中把其视为主要注释者。",
+      "strongest_reading": "用普遍者问题说明他如何协调Plato和Aristotle有教学价值，并非全章只谈翻译者。",
+      "primary_or_scholarly_check": "伊本·西那对存在的首要性、可能/必然存在者、存在与本质问题提供独立系统性论证，影响拉丁与后世阿拉伯哲学；不能仅说重复Aristotle。",
+      "critical_pressure": "罗素没有逐个讨论这些理论不足以证明他‘完全不知’；但‘只是一名注释者’是与公开论证史难相容的强分类。",
+      "positive_appraisal": "罗素的三级普遍者表述有助于读者进入中世纪概念实在论，只需要补足其更独立的形而上学。",
+      "revision_trigger": "下一轮直接对读伊本·西那《治愈之书·形而上学》Ilahiyyat I.5–7可信阿拉伯原文及不同英译，不把SEP的片段代替原著。",
+      "source_ids": [
+        "S76",
+        "S78",
+        "S79"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R06-C05",
+      "speaker": "Russell-as-historian/expositor; primary philosophers vs specialist secondary separately",
+      "focus": "安萨里《哲学家的矛盾》：证明性质争议被缩写成‘禁止思辨’",
+      "russell_locator": "S76 pp.425–426, Algazel and alleged Quran contains all necessary truth, no further speculation",
+      "primary_locator": "SEP al-Ghazali S80 §3 Incoherence's twenty doctrines, §7 causality, discussion 17",
+      "russell_summary": "罗素把安萨里描述为以启示中已具备全部必要真理为理由，反对一切自主思辨，并把其放进教义派压制哲学的叙事。",
+      "strongest_reading": "安萨里的确严厉批判特定法拉西法形而上学主张，宗教与哲学间的政治冲突并非虚构。",
+      "primary_or_scholarly_check": "其二十项讨论检验‘这些学说已经达到证明’的认知声称；因果论第17讨论具有多种解释而非简单否认因果，也接受部分逻辑/心理学/物理学理论。",
+      "critical_pressure": "从质疑哲学家的证明可靠性推到‘反对任何理性研究’属于对象范围跳跃；但不能反向宣称安萨里是现代意义的彻底世俗理性主义者。",
+      "positive_appraisal": "罗素准确指出与伊本·鲁世德之间有公开论战，为探讨哲学证明资格提供契机。",
+      "revision_trigger": "下一轮对读《哲学家的矛盾》导言和讨论1、17阿拉伯原文/可信英译，核罗素引述是否经传二次误读。",
+      "source_ids": [
+        "S76",
+        "S80"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R06-C06",
+      "speaker": "Russell-as-historian/expositor; primary philosophers vs specialist secondary separately",
+      "focus": "伊本·鲁世德法学辩护：不是单纯顺从/反抗正统的二元故事",
+      "russell_locator": "S76 pp.425–427, Averroes Aristotle/commentary, Quran allegory, Latin reception",
+      "primary_locator": "Averroes Decisive Discourse public-domain early English S81 opening paragraphs on whether philosophy is permitted, commanded or obligatory; SEP Islamic context S84",
+      "russell_summary": "罗素既指出伊本·鲁世德尊奉Aristotle，亦写到其哲学阐释与宗教寓意、进入拉丁欧洲后的影响。",
+      "strongest_reading": "将其放在阿拉伯—拉丁经院对话中，确实抓到Averroism重要传播面向。",
+      "primary_or_scholarly_check": "《决定性论说》从伊斯兰法视角论证哲学反思何以被经文要求及何时可作寓意阐释，而不是仅消极向权威求生。",
+      "critical_pressure": "把‘重视亚里士多德评注’推成‘缺乏独立法学/认识论论证’不足；但经典哲学与宗教的调和确有等级/精英知识讨论的张力。",
+      "positive_appraisal": "罗素把知识传播、注释传统与宗教权威并写，可与原典第一段法学问题直接对照，变成更强分析。",
+      "revision_trigger": "核《决定性论说》阿拉伯原著及1970/2001学术翻译的节号异同，区分Averroes思想与Latin Averroism。",
+      "source_ids": [
+        "S76",
+        "S81",
+        "S84"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R06-C07",
+      "speaker": "Russell-as-historian/expositor; primary philosophers vs specialist secondary separately",
+      "focus": "迈蒙尼德并非单纯阿拉伯与拉丁间的犹太转译者",
+      "russell_locator": "S76 p.427 end, Maimonides Guide, negative God attributes, allegorical reading, Jewish translation",
+      "primary_locator": "Maimonides Guide I.58 S82 English/Hebrew text; SEP Maimonides S83; SEP Islamic Influence S84",
+      "russell_summary": "罗素确实介绍迈蒙尼德与神学/亚里士多德哲学的对读，也提上帝的不可知性、非字面解释以及跨语言传播。",
+      "strongest_reading": "他没有把迈蒙尼德彻底抹掉；对神的否定述谓与文字寓意解释的介绍有真实原典基础。",
+      "primary_or_scholarly_check": "《迷途指津》I.58直接论证为何肯定属性不能描述神的本质；其知识限度、创造论和先知学构成独立内部体系，且深受阿尔法拉比、伊本西那、安萨里等复杂影响。",
+      "critical_pressure": "只把其当翻译桥梁或‘调和亚里士多德和犹太信仰’太窄；但罗素那段的确指出反占星术、神的否定性等具体内容，批评必须承认。",
+      "positive_appraisal": "跨犹太、阿拉伯、基督教的概念传播可作为联系三传统的起点。",
+      "revision_trigger": "核《迷途指津》I.58及II.25 Judeo-Arabic底本与Hebrew/英译，复查罗素所谓影响斯宾诺莎的限定词。",
+      "source_ids": [
+        "S76",
+        "S82",
+        "S83",
+        "S84"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R06-C08",
+      "speaker": "Russell-as-historian/expositor; primary philosophers vs specialist secondary separately",
+      "focus": "伊本·鲁世德之后‘伊斯兰哲学终结’：传播路径与理论生存两回事",
+      "russell_locator": "S76 pp.425–427, Averroes as end of Muslim philosophy in Spain and orthodoxy ends speculation elsewhere; final transmitter verdict",
+      "primary_locator": "SEP Medieval Philosophy S85 §2.10/§5.2; Suhrawardi S86; Mulla Sadra S87",
+      "russell_summary": "罗素声称西班牙的穆斯林哲学随伊本·鲁世德结束，又把更广大穆斯林世界的独立思辨描述为正统压制而消散，并最终将主要意义归于传递古代知识。",
+      "strongest_reading": "若严格限定为12–13世纪翻译到拉丁欧洲的特定亚里士多德派，他描述一个传播重心转移是有意义的。",
+      "primary_or_scholarly_check": "苏赫拉瓦迪和后阿维森纳的照明学派、经院逻辑及后来穆拉·萨德拉证明阿拉伯—波斯哲学持续探索独立的问题；西班牙一地的政治命运不等于整个伊斯兰世界哲学消失。",
+      "critical_pressure": "‘哲学终结’与‘拉丁传播热点改变’是不同断言；还需避免以极少例子代替衡量整个哲学史的代表性样本。",
+      "positive_appraisal": "罗素突出政治迫害、制度中断与文化传播的因果张力，可以保留为地区局部解释，而不是文明普遍判词。",
+      "revision_trigger": "继续收集13–17世纪地区/语种思想家原著和制度史，单列拉丁欧洲接收，不使用后世百科书目数量充当理论成立证明。",
+      "source_ids": [
+        "S76",
+        "S85",
+        "S86",
+        "S87"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    }
+  ]
+}

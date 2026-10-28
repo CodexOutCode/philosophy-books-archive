@@ -63,3 +63,9 @@ S58/S59 为 Russell《Aristotle's Logic》网络转录；S60 是亚里士多德�
 ## R05-C 新增S63–S75（2026-10-29）
 
 S63《后分析篇》II.19希腊编辑本/英译已读；S64 Diogenes晚出证词；S65–S67专业史学；S68 Peano1889只见原版节录；S69 Frege1879只核原书馆藏**目录**；S70专业解释；S71作者1959回忆；S72/S73 SEP技术史/年表；S74 Oxford仅摘要；S75数学版本参考。详见[证据日志](../05-audit/R05C-ACCESS-LOG.md)和[source_cards.json](source_cards.json)。
+
+## R06-A：中世纪伊斯兰/犹太思想（2026-10-29）
+
+S76：Russell B2/P2/Ch X 的**网页转录**，明确对应本卷第10章及419–427候选页，非1945初印影印。S77：SEP《亚里士多德神学》与al-Kindi圈子/译者；S78–S79：SEP伊本·西那/Ilahiyyat I.5–7（**不是实际读过原阿拉伯文**）；S80：SEP安萨里证明标准与因果；S81：Averroes《决定性论说》**1921旧英语译文本**选段；S82：Maimonides《迷途指津》I.58 Sefaria英语/希伯来文译文；S83–S84：迈蒙尼德研究与伊斯兰思想影响；S85–S87：中世纪之后持续阿拉伯—波斯哲学的专业解释（没有原作逐页核）。
+
+[S76–S87机器卡](source_cards.json)｜[访问边界](../05-audit/R06-ACCESS-LOG.md)｜[证据分层](../03-comparisons/R06-WITNESS-LAYERS.md)。该批纠正‘完全没写伊斯兰哲学’的指控，但也记录‘纯传译、没有原创理论’的过强断言及反例。

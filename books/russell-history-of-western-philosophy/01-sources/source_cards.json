@@ -686,6 +686,114 @@
       "read_scope": "Encyclopedia of Mathematics Peano axioms historical note",
       "supports": "Peano 1889 first used 1, later 0 convention",
       "does_not_support": "Not a substitute for 1889 Latin original"
+    },
+    {
+      "id": "S76",
+      "type": "Russell_book_II_web_transcription",
+      "url": "https://studylib.net/doc/27596184/history-of-western-philosophy",
+      "access": "scoped_text_or_specialist_analysis_read",
+      "read_scope": "Book II Part II Ch X, Mohammedan Culture and Philosophy, third-party online transcript lines 12245–12506, embedded printed labels 419–427",
+      "supports": "Russell's explicit statements on Arabic authors, theology, original innovation and transmission",
+      "does_not_support": "Not authenticated first 1945 US print or edition collation; OCR may corrupt words/names"
+    },
+    {
+      "id": "S77",
+      "type": "specialist_encyclopedia",
+      "url": "https://plato.stanford.edu/entries/theology-aristotle/",
+      "access": "scoped_text_or_specialist_analysis_read",
+      "read_scope": "SEP The Theology of Aristotle, provenance §§1–3: Plotinus Arabic adaptation and ninth-century circle of al-Kindi",
+      "supports": "Clarifies Aristotle pseudepigraphy and Ibn Na'ima translator/al-Kindi circle context",
+      "does_not_support": "Not the ninth century Arabic text or proof al-Kindi himself translated each part"
+    },
+    {
+      "id": "S78",
+      "type": "specialist_encyclopedia",
+      "url": "https://plato.stanford.edu/entries/ibn-sina/",
+      "access": "scoped_text_or_specialist_analysis_read",
+      "read_scope": "SEP Ibn Sina, introduction and logic/psychology/metaphysics sections, revised 2025-10-31",
+      "supports": "Original technical contributions beyond being merely a Greek commentator",
+      "does_not_support": "Not a line-by-line first-hand reading of Ibn Sina Arabic manuscripts"
+    },
+    {
+      "id": "S79",
+      "type": "specialist_encyclopedia_with_primary_locators",
+      "url": "https://plato.stanford.edu/entries/ibn-sina-metaphysics/",
+      "access": "scoped_text_or_specialist_analysis_read",
+      "read_scope": "SEP Ibn Sina's Metaphysics §3–4, Ilahiyyat I.5–7 original chapter and page locators",
+      "supports": "Being/essence/necessity as Avicennan theoretical contributions and Latin transmission",
+      "does_not_support": "Arabic Ilahiyyat primary original pages not directly collated"
+    },
+    {
+      "id": "S80",
+      "type": "specialist_encyclopedia",
+      "url": "https://plato.stanford.edu/entries/al-ghazali/",
+      "access": "scoped_text_or_specialist_analysis_read",
+      "read_scope": "SEP al-Ghazali 2026 entry §§3,7, Incoherence 20 disputations and causality 17",
+      "supports": "Challenge to demonstrative status and complex adoption of philosophy, not total hostility",
+      "does_not_support": "No direct reading of Ghazali Arabic Incoherence 17th disputation or full critical edition"
+    },
+    {
+      "id": "S81",
+      "type": "Averroes_early_English_translation_primary",
+      "url": "https://en.wikisource.org/wiki/The_Philosophy_and_Theology_of_Averroes/Part_1",
+      "access": "scoped_text_or_specialist_analysis_read",
+      "read_scope": "Averroes Decisive Discourse, M. Jamil-ur-Rehman English 1921 translation, opening on philosophy under revealed law, selected subsequent argument",
+      "supports": "Primary authorial philosophical argument through an old translation, permission/obligation and reason",
+      "does_not_support": "No Arabic original collated, no exhaustive textual variants or later Latin influence proven by this alone"
+    },
+    {
+      "id": "S82",
+      "type": "Maimonides_English_Hebrew_parallel_translation",
+      "url": "https://www.sefaria.org/Guide_for_the_Perplexed%2C_Part_1.58",
+      "access": "scoped_text_or_specialist_analysis_read",
+      "read_scope": "Maimonides Guide I.58, Friedlander English/Hebrew parallel, negative attributes",
+      "supports": "Primary theological argument distinguishing negative predicates and essence",
+      "does_not_support": "English/Hebrew parallel not original Judeo-Arabic source or full Guide audit"
+    },
+    {
+      "id": "S83",
+      "type": "specialist_encyclopedia",
+      "url": "https://plato.stanford.edu/entries/maimonides/",
+      "access": "scoped_text_or_specialist_analysis_read",
+      "read_scope": "SEP Maimonides, revised 2024-11-18, Guide scope, negative theology and creation/interpretation",
+      "supports": "Protects Russell's accurate points while showing larger original argumentative program",
+      "does_not_support": "Not first-hand reading of complete Guide or uncontroversial assessment"
+    },
+    {
+      "id": "S84",
+      "type": "specialist_encyclopedia",
+      "url": "https://plato.stanford.edu/entries/maimonides-islamic/",
+      "access": "scoped_text_or_specialist_analysis_read",
+      "read_scope": "SEP Influence of Islamic Thought on Maimonides, on Farabi Avicenna Ghazali and Averroes; sections on negative theology",
+      "supports": "Multi-directional theological/philosophical influence beyond simple transmission intermediary",
+      "does_not_support": "Not full manuscript genealogy or proof every proposed author influenced Guide directly"
+    },
+    {
+      "id": "S85",
+      "type": "specialist_encyclopedia",
+      "url": "https://plato.stanford.edu/archives/spr2023/entries/medieval-philosophy/",
+      "access": "scoped_text_or_specialist_analysis_read",
+      "read_scope": "SEP Medieval Philosophy §2.10 and §5.2 post-classical Arabic philosophy from Avicenna to 17th/20th century",
+      "supports": "Rejects the global no-post-Averroes-philosophy narrative with explicit continuity",
+      "does_not_support": "Not direct reading of postclassical Arabic/Persian treatises"
+    },
+    {
+      "id": "S86",
+      "type": "specialist_encyclopedia",
+      "url": "https://plato.stanford.edu/entries/suhrawardi/",
+      "access": "scoped_text_or_specialist_analysis_read",
+      "read_scope": "SEP Suhrawardi introduction on illuminationist logic, epistemology, physics and metaphysics",
+      "supports": "Examples of original post-Avicennan traditions independent of Latin reception",
+      "does_not_support": "Not direct reading of Suhrawardi Arabic texts"
+    },
+    {
+      "id": "S87",
+      "type": "specialist_encyclopedia",
+      "url": "https://plato.stanford.edu/entries/mulla-sadra/",
+      "access": "scoped_text_or_specialist_analysis_read",
+      "read_scope": "SEP Mulla Sadra introduction and legacy, ontology of existence/change, chronology 1571–1636",
+      "supports": "Long continuation of systematic Islamic philosophical innovation",
+      "does_not_support": "Not first-hand Persian/Arabic original manuscript verification"
     }
   ]
 }

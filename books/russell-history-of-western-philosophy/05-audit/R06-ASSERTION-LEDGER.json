@@ -1,0 +1,114 @@
+{
+  "batch": "R06-A",
+  "chapter": "Book II Part II Ch X",
+  "russell_witness": "S76 third-party transcription",
+  "russell_original_first_print_collated": false,
+  "all_philosophers_original_language_collated": false,
+  "independent_content_review": false,
+  "items": [
+    {
+      "id": "R06-C01",
+      "status": "provisional",
+      "source_ids": [
+        "S76",
+        "S83",
+        "S85"
+      ],
+      "russell_chapter_transcription_read": true,
+      "primary_translation_checked": false,
+      "original_first_print_collated": false,
+      "independent_review": false
+    },
+    {
+      "id": "R06-C02",
+      "status": "provisional",
+      "source_ids": [
+        "S76",
+        "S77",
+        "S78"
+      ],
+      "russell_chapter_transcription_read": true,
+      "primary_translation_checked": false,
+      "original_first_print_collated": false,
+      "independent_review": false
+    },
+    {
+      "id": "R06-C03",
+      "status": "provisional",
+      "source_ids": [
+        "S76",
+        "S77"
+      ],
+      "russell_chapter_transcription_read": true,
+      "primary_translation_checked": false,
+      "original_first_print_collated": false,
+      "independent_review": false
+    },
+    {
+      "id": "R06-C04",
+      "status": "provisional",
+      "source_ids": [
+        "S76",
+        "S78",
+        "S79"
+      ],
+      "russell_chapter_transcription_read": true,
+      "primary_translation_checked": false,
+      "original_first_print_collated": false,
+      "independent_review": false
+    },
+    {
+      "id": "R06-C05",
+      "status": "provisional",
+      "source_ids": [
+        "S76",
+        "S80"
+      ],
+      "russell_chapter_transcription_read": true,
+      "primary_translation_checked": false,
+      "original_first_print_collated": false,
+      "independent_review": false
+    },
+    {
+      "id": "R06-C06",
+      "status": "provisional",
+      "source_ids": [
+        "S76",
+        "S81",
+        "S84"
+      ],
+      "russell_chapter_transcription_read": true,
+      "primary_translation_checked": true,
+      "original_first_print_collated": false,
+      "independent_review": false
+    },
+    {
+      "id": "R06-C07",
+      "status": "provisional",
+      "source_ids": [
+        "S76",
+        "S82",
+        "S83",
+        "S84"
+      ],
+      "russell_chapter_transcription_read": true,
+      "primary_translation_checked": true,
+      "original_first_print_collated": false,
+      "independent_review": false
+    },
+    {
+      "id": "R06-C08",
+      "status": "provisional",
+      "source_ids": [
+        "S76",
+        "S85",
+        "S86",
+        "S87"
+      ],
+      "russell_chapter_transcription_read": true,
+      "primary_translation_checked": false,
+      "original_first_print_collated": false,
+      "independent_review": false
+    }
+  ]
+}

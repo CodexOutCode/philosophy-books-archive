@@ -307,5 +307,52 @@ class ValidatorTests(unittest.TestCase):
 
 
 
+    def _r06_copy(self, name):
+        target = Path(name) / "repo"
+        shutil.copytree(ROOT, target, ignore=shutil.ignore_patterns(".git", "__pycache__"))
+        path = target / "02-annotations/R06-medieval-claims.json"
+        return target, path, json.loads(path.read_text(encoding="utf-8"))
+
+    def test_r06_duplicate_claims_rejected(self):
+        with tempfile.TemporaryDirectory() as name:
+            target, path, data = self._r06_copy(name)
+            data["claims"].append(dict(data["claims"][0]))
+            path.write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
+            self.assertTrue(any("R06 claims missing or duplicate IDs" in x for x in validate(target)))
+
+    def test_r06_false_independent_review_rejected(self):
+        with tempfile.TemporaryDirectory() as name:
+            target, path, data = self._r06_copy(name)
+            data["claims"][0]["status"] = "verified"
+            path.write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
+            self.assertTrue(any("R06 unreviewed promotion" in x for x in validate(target)))
+
+    def test_r06_without_russell_chapter_anchor_rejected(self):
+        with tempfile.TemporaryDirectory() as name:
+            target, path, data = self._r06_copy(name)
+            data["claims"][0]["source_ids"].remove("S76")
+            path.write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
+            self.assertTrue(any("R06 missing Russell chapter witness" in x for x in validate(target)))
+
+    def test_r06_ledger_missing_entry_rejected(self):
+        with tempfile.TemporaryDirectory() as name:
+            target, _, _ = self._r06_copy(name)
+            path = target / "05-audit/R06-ASSERTION-LEDGER.json"
+            obj = json.loads(path.read_text(encoding="utf-8"))
+            obj["items"].pop()
+            path.write_text(json.dumps(obj, ensure_ascii=False), encoding="utf-8")
+            self.assertTrue(any("R06 ledger must map 1:1" in x for x in validate(target)))
+
+    def test_r06_fake_original_language_claim_rejected(self):
+        with tempfile.TemporaryDirectory() as name:
+            target, _, _ = self._r06_copy(name)
+            path = target / "05-audit/R06-ASSERTION-LEDGER.json"
+            obj = json.loads(path.read_text(encoding="utf-8"))
+            obj["all_philosophers_original_language_collated"] = True
+            path.write_text(json.dumps(obj, ensure_ascii=False), encoding="utf-8")
+            self.assertTrue(any("R06 fake high evidence level" in x for x in validate(target)))
+
+
+
 if __name__ == "__main__":
     unittest.main()

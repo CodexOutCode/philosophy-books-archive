@@ -337,6 +337,49 @@ def validate(root: Path = ROOT) -> list[str]:
             if "S63" not in b05.get("source_ids", []):
                 errors.append("R05C II.19 backlink missing")
 
+    # R06-A: source-status and primary-translation provenance are audited separately.
+    r06_path = root / "02-annotations/R06-medieval-claims.json"
+    r06_ledger = root / "05-audit/R06-ASSERTION-LEDGER.json"
+    if r06_path.is_file():
+        r06 = read_json(r06_path)
+        entries = r06.get("claims", [])
+        ids06 = [x.get("id") for x in entries]
+        if not entries or len(ids06) != len(set(ids06)):
+            errors.append("R06 claims missing or duplicate IDs")
+        for x in entries:
+            key = x.get("id")
+            if not isinstance(key,str) or not re.fullmatch(r"R06-C[0-9]{2}", key):
+                errors.append(f"R06 invalid claim ID: {key}")
+            if x.get("status") != "provisional" or x.get("independent_review") is not False:
+                errors.append(f"R06 unreviewed promotion: {key}")
+            if "S76" not in x.get("source_ids", []):
+                errors.append(f"R06 missing Russell chapter witness: {key}")
+            if not set(x.get("source_ids", [])).issubset(source_ids):
+                errors.append(f"R06 claim unknown source: {key}")
+            for f in ("focus","speaker","russell_locator","primary_locator","russell_summary",
+                      "strongest_reading","primary_or_scholarly_check","critical_pressure",
+                      "positive_appraisal","revision_trigger"):
+                if not x.get(f):
+                    errors.append(f"R06 claim missing {f}: {key}")
+        if not r06_ledger.is_file():
+            errors.append("R06 evidence ledger missing")
+        else:
+            led = read_json(r06_ledger)
+            audit_ids = [x.get("id") for x in led.get("items", [])]
+            if len(audit_ids) != len(set(audit_ids)) or set(audit_ids) != set(ids06):
+                errors.append("R06 ledger must map 1:1 to claims")
+            for f in ("russell_original_first_print_collated","all_philosophers_original_language_collated","independent_content_review"):
+                if led.get(f) is not False:
+                    errors.append(f"R06 fake high evidence level: {f}")
+            for x in led.get("items", []):
+                key = x.get("id")
+                if x.get("status") != "provisional" or x.get("original_first_print_collated") is not False or x.get("independent_review") is not False:
+                    errors.append(f"R06 unsupported ledger promotion: {key}")
+                if not set(x.get("source_ids", [])).issubset(source_ids):
+                    errors.append(f"R06 ledger has unknown source: {key}")
+                if x.get("primary_translation_checked") is not (("S81" in x.get("source_ids", [])) or ("S82" in x.get("source_ids", []))):
+                    errors.append(f"R06 primary translation witness mismatch: {key}")
+
     for md in root.rglob("*.md"):
         if ".git" in md.parts:
             continue

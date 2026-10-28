@@ -14,6 +14,7 @@
 - [R05-A：逻辑分析与罗素自我评价（8 卡）](02-annotations/R05-logic.md) · [双原典索引](03-comparisons/R05-LOGIC-CROSSWALK.md) · [证据状态](05-audit/R05-ASSERTION-LEDGER.json)。
 - [R05-B：亚里士多德逻辑（6 卡）](02-annotations/R05-aristotle.md) · [古今双原典对照](03-comparisons/R05-ARISTOTLE-CROSSWALK.md) · [证据审计](05-audit/R05B-ASSERTION-LEDGER.json)。
 - [R05-C：逻辑史谱系（8 卡）](02-annotations/R05-genealogy.md) · [证据时间线](03-comparisons/R05C-LOGIC-TIMELINE.md)。
+- [R06-A：中世纪伊斯兰/犹太哲学（8 卡）](02-annotations/R06-medieval.md) · [文献交叉表](03-comparisons/R06-MEDIEVAL-CROSSWALK.md) · [语种/译本层级](03-comparisons/R06-WITNESS-LAYERS.md)。
 
 ## 控制与证据
 
@@ -22,6 +23,6 @@
 - [双原典比较方法](03-comparisons/METHOD.md) · [批判鉴赏评估表](03-comparisons/critical-appreciation/APPRAISAL-RUBRIC.md) · [学术接受史](03-comparisons/reception/RECEPTION-PROTOCOL.md)。
 - [审计](05-audit/PR-SAFETY.md) · [R03 证据层级表](05-audit/R03-ASSERTION-LEDGER.json) · [迁移说明](05-audit/MIGRATION-LOG.md)。
 
-**状态**：R00 研究结构 + R01 七卡 + R02 七卡 + R03 十卡 + R04 八卡 + R05-A 八卡 + R05-B 六卡 + R05-C 八卡，全部是可追溯的 `provisional` 研究成果；没有完成 1945 年第一印次逐页校勘、康德 A/B/AA 原印页核证、全书分析或独立学术验收。原典整本与现代版权材料不入仓。
+**状态**：R00 研究结构 + R01 七卡 + R02 七卡 + R03 十卡 + R04 八卡 + R05-A 八卡 + R05-B 六卡 + R05-C 八卡 + R06-A 八卡，全部是可追溯的 `provisional` 研究成果；没有完成 1945 年第一印次逐页校勘、康德 A/B/AA 原印页核证、全书分析或独立学术验收。原典整本与现代版权材料不入仓。
 
 [本地测试](tools/validate_repo.py)用于机械一致性，**测试通过不等于论证成立**。`books/README.md` 由另一个尚未合并的 PR #37 维护，本迁移批次故意不改。
