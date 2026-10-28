@@ -1,5 +1,16 @@
 # 接手说明｜当前阶段
 
+## 2026-10-28 连续研究回合｜GIII自由—自律/循环双立场，不另设人为审批点
+
+- 已逐页核AA4:446–449、450–455、461的**学院版德文在线文本**，分别处理消极自由／积极自治、`ein Drittes`综合项、实践上必须自视为自由（AA448及星号注）、AA449规范权威之问、AA450自认循环、AA453双立场回应、AA454康德自称Deduction、AA461实践效力与心理动因机制之别。**不声称任一结论已获得独立哲学审查，也不扩AA4:393–400 KG-P002主范围**。
+- 按公平性读两方**仅出版商官方摘要**：Allison2011《奠基》评注章9–12承认相互性、实践自由预设及双立场对演绎的作用，同时章12摘要承认理智界根据前提的形而上学风险；Ameriks2003章9摘要认为第三部分前段存在歧义和论证缺口但不直接否定全部康德立场。两者**未取得原著章节正文**，已在SOURCE-REGISTER单独升级为作者本人摘要级，不是全文。
+- 新增[综合审计](../05-audit/O1-GIII-FREEDOM-AUTONOMY-RECIPROCITY-CIRCLE-AUDIT.md)、[术语/试译矩阵](../02-annotations/GIII-FREEDOM-AND-OUGHT-TRANSLATION-PRESSURE.md)、[8步K0–K7＋7逻辑夹具模型](../03-comparisons/O1-GIII-FREEDOM-AUTONOMY-RECIPROCITY.json)、[含12错误负例的Python检查器](../05-audit/validate_o1_giii_freedom.py)。R-B2第四轮在原字段内追加`giii_supplement`；R-B3只加跨范围关联，不造新的通过或第五轮。父校验器限制假冒证据升级。
+- V-008证据实况：官方[Paderborn 1786 IIIF manifest](https://digital.ub.uni-paderborn.de/i3f/v20/8074371/manifest)本轮**真正回读JSON并定位第二部分Canvas 8079002为目标印80**，但单Canvas图像不可访问，第二部分PDF约19MB超网页读取长度并下载失败；BSB1785 manifest、NYPL/IA1785 PDF仍不可得。没有1785／1786印80图像D3证据。详细路径、失败情况记入[FACSIMILE-ACCESS-PLAN](../01-sources/FACSIMILE-ACCESS-PLAN.md)；**图像未获不阻断其他理论研究**。
+- 研究计数依旧**7/7首轮、4/7二轮、3/7三轮、2/7四轮、0/7哲学独审**；PR#38继续Draft。校验脚本已推送，若没有完整仓库checkout的Python输出，不能写Python/CI已绿。
+- 执行原则：按[单一长期TODO](TODO.md)在证据可得范围内持续处理（原文→学术正反→机读追踪→fail-closed验证→翻译/图谱回归），**无需用户逐批确认**。对真实外部访问受阻作事实记录而非暂停指令。
+
+
+
 
 ## 2026-10-28 最新断点｜R-B2第四轮：原版Maxime条件下Biondi最强解释及规范效力循环审计
 
