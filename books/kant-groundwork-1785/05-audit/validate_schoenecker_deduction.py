@@ -33,7 +33,7 @@ EXPECTED_STAGES = {
 EXPECTED_FIXTURE_VALIDITY = {
     "subjective": True, "objective": True, "conjunction": True,
     "independent_definition": False, "definition_with_bridge": True,
-    "formal_law_without_bridge": False,
+    "formal_law_without_bridge": False, "necessary_condition_not_definition": False,
 }
 
 
@@ -64,6 +64,10 @@ def fixture_result(name):
     if name == "formal_law_without_bridge":
         return all(not (implies(v["D"], v["F"]) and v["D"]) or v["O"]
                    for v in cases("D", "F", "O"))
+    if name == "necessary_condition_not_definition":
+        return all(not implies(v["D"], v["R"] and v["O"])
+                   or (v["D"] == (v["R"] and v["O"]))
+                   for v in cases("D", "R", "O"))
     raise ValueError("unknown fixture")
 
 
@@ -112,6 +116,9 @@ def inspect(data):
         c = f["formal_law_without_bridge"].get("countervaluation", {})
         if (c.get("D"), c.get("F"), c.get("O")) != (True, True, False):
             errors.append("formal law identification missing bridge witness invalid")
+        c = f["necessary_condition_not_definition"].get("countervaluation", {})
+        if (c.get("D"), c.get("R"), c.get("O")) != (False, True, True):
+            errors.append("necessary conditions do not entail biconditional definition witness invalid")
     obligations = data.get("proof_obligations", [])
     if (len(obligations) != 5 or len({x.get("id") for x in obligations}) != 5
             or any(x.get("status") != "open" or not x.get("missing") for x in obligations)):
@@ -138,6 +145,7 @@ def self_test(data):
         ("definition witness reversed", lambda x: x["truth_fixtures"]["independent_definition"].update(expected_valid=True)),
         ("omit typing obligation", lambda x: x["proof_obligations"].pop()),
         ("corrupt note 27", lambda x: x["scholarly_note27"].update(status="proof_passed")),
+        ("falsify biconditional", lambda x: x["truth_fixtures"]["necessary_condition_not_definition"].update(expected_valid=True)),
     ]
     for name, attack in attacks:
         bad = copy.deepcopy(data)
@@ -153,6 +161,6 @@ if __name__ == "__main__":
         for fault in faults:
             print("FAIL:", fault, file=sys.stderr)
         raise SystemExit(1)
-    print("PASS: 4 stages / 6 logical fixtures / 5 substantive bridges remain OPEN")
+    print("PASS: 4 stages / 7 logical fixtures / 5 substantive bridges remain OPEN")
     if "--self-test" in sys.argv:
         print("PASS: negative fixtures rejected:", self_test(data))
