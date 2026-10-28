@@ -52,8 +52,22 @@ def inspect(m):
     if any(x.get("validated") is not False for x in readings):
         problems.append("philosophical alternatives prematurely accepted")
     noller = next((x for x in readings if x.get("id") == "compatibilist_Noller"), {})
-    if "abstract_only" not in noller.get("evidence_level", ""):
-        problems.append("Noller not read as full text")
+    level = noller.get("evidence_level", "")
+    if "official_excerpt_8_pages" not in level or "not_full_monograph" not in level:
+        problems.append("Noller access must be publisher excerpt, never falsely full monograph")
+    t3 = byid.get("T3", {})
+    if m.get("cross_work_primary_anchors"):
+        if t3.get("not_a_mechanistic_causal_explanation") is not True:
+            problems.append("AA4:401 law-to-feeling shorthand misrepresented as a proven mechanism")
+        refs = m.get("cross_work_primary_anchors", [])
+        if {x.get("id") for x in refs} != {"K2-76a", "K2-76b", "K2-78"} or len(refs) != 3:
+            problems.append("missing/duplicate AA5:76/78 cross-work primary anchors")
+        if any(x.get("kind") != "textual_claim" or not x.get("url", "").startswith("https://korpora.org/kant/aa05/")
+               or "not 1788 facsimile" not in x.get("evidence", "") for x in refs):
+            problems.append("cross-work text evidentiary or edition boundary overstated")
+        review = m.get("third_pass_evidence", {})
+        if review.get("status") != "open" or review.get("independent_review") is not False:
+            problems.append("G-B2 third pass cannot be declared independently accepted")
     return problems
 
 
@@ -77,7 +91,7 @@ def self_test():
         ],
         "alternative_readings": [
             {"id": x, "validated": False, "evidence_level": (
-                "Noller publisher abstract_only" if x == "compatibilist_Noller" else "SEP discussion"
+                "Noller Cambridge official_excerpt_8_pages_not_full_monograph" if x == "compatibilist_Noller" else "SEP discussion"
             )}
             for x in ("intellectualist", "affectivist", "compatibilist_Noller")
         ],
@@ -91,7 +105,8 @@ def self_test():
     faulty(lambda x: x["edges"][2].update(from_="R", to="J", **{"from": "R"}))
     faulty(lambda x: x["editions"].update(first_edition_original_image="checked"))
     faulty(lambda x: x["alternative_readings"][2].update(evidence_level="full_paper_read"))
-    print("PASS: valid fixture and 4 distinct forbidden-claim fixtures")
+    faulty(lambda x: x["alternative_readings"][2].update(evidence_level="full_monograph_read"))
+    print("PASS: valid fixture and 5 forbidden-claim fixtures")
 
 
 def main():
