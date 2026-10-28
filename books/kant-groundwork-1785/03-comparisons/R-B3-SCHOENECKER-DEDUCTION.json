@@ -1,0 +1,281 @@
+{
+  "schema_version": "0.1",
+  "unit_id": "KG-P002",
+  "obligation_id": "R-B3",
+  "status": "open",
+  "independent_philosophy_review": "not_passed",
+  "primary_scope": "AA 4:393-400",
+  "neighbor_scope": "AA 4:401; AA 4:413 only, not pilot completion",
+  "primary_1785_facsimile": "not_checked",
+  "second_1786_facsimile": "selective_previously_checked_no_new_image_evidence",
+  "secondary_source": {
+    "author": "Dieter Schönecker",
+    "year": 2012,
+    "title": "Once Again: What is the ‘First Proposition’ in Kant's Groundwork?",
+    "doi": "10.1017/S1369415412000064",
+    "full_pdf": "https://www.uni-siegen.de/files/default/media/documents/2026-01/2012_once_again.pdf",
+    "exact_pages": "printed 284-285; PDF 0-based 3-4",
+    "page_images_checked": [
+      3,
+      4,
+      5,
+      6,
+      14
+    ],
+    "additional_note": "printed 295 note 27; PDF index 14",
+    "scope": "full paper text and selected page images; Schönecker 2001 / Allison 2011 not directly read"
+  },
+  "primary_anchors": [
+    "AA 4:397.01-20",
+    "AA 4:399.35-400.16",
+    "AA 4:400.17-33"
+  ],
+  "passages": [
+    {
+      "id": "S1",
+      "meaning": "Every action from duty proceeds from respect for moral law",
+      "origin": "schonecker_P1S_reconstruction",
+      "primary_anchor": "AA 4:397-399; 400.29-33 retrospective",
+      "status": "interpretation_not_verbatim_Kant_first_proposition"
+    },
+    {
+      "id": "S2",
+      "meaning": "Subjectively, every duty is an action from duty",
+      "origin": "schonecker_added_classification_premise",
+      "primary_anchor": "AA 4:397 only weak conceptual context",
+      "status": "type_bridge_open"
+    },
+    {
+      "id": "SC",
+      "meaning": "Subjectively, every duty is an action from respect",
+      "origin": "deductive_conclusion",
+      "primary_anchor": "none_direct",
+      "status": "conditional_on_S1_S2"
+    },
+    {
+      "id": "O1",
+      "meaning": "Every necessary action from an a priori formal principle falls under necessity of moral law",
+      "origin": "schonecker_added_law_identification_premise",
+      "primary_anchor": "AA 4:400.10-16 conditional formal principle",
+      "status": "objective_law_bridge_open"
+    },
+    {
+      "id": "O2",
+      "meaning": "Objectively, every duty is a necessary action under an a priori formal principle",
+      "origin": "schonecker_quantifier_strengthening",
+      "primary_anchor": "AA 4:400.13-16 conditional action from duty",
+      "status": "scope_bridge_open"
+    },
+    {
+      "id": "OC",
+      "meaning": "Objectively, every duty falls under necessity of moral law",
+      "origin": "deductive_conclusion",
+      "primary_anchor": "none_direct",
+      "status": "conditional_on_O1_O2"
+    },
+    {
+      "id": "M1",
+      "meaning": "If every duty has respect and law necessity, duty is by definition necessity of action from respect",
+      "origin": "schonecker_explicit_definition_bridge",
+      "primary_anchor": "AA 4:400.17-19 gives P3 statement, not prior independent proof",
+      "status": "intensional_definition_bridge_open"
+    },
+    {
+      "id": "M2",
+      "meaning": "Every duty has subjective respect and objective law necessity",
+      "origin": "conjunction_of_SC_OC",
+      "primary_anchor": "AA 4:400.29-33 has adjacent separation",
+      "status": "conditional_on_prior_chains"
+    },
+    {
+      "id": "P3",
+      "meaning": "Duty is necessity of action from respect for law",
+      "origin": "Kant_explicit_third_proposition",
+      "primary_anchor": "AA 4:400.17-19",
+      "status": "attested_statement_not_normative_proof"
+    }
+  ],
+  "stages": [
+    {
+      "id": "subjective",
+      "premises": [
+        "S1",
+        "S2"
+      ],
+      "conclusion": "SC",
+      "formal_pattern": "(A -> R) & (D -> A) => (D -> R)",
+      "formally_valid_given_premises": true,
+      "philosophically_proven": false
+    },
+    {
+      "id": "objective",
+      "premises": [
+        "O1",
+        "O2"
+      ],
+      "conclusion": "OC",
+      "formal_pattern": "(F -> O) & (D -> F) => (D -> O)",
+      "formally_valid_given_premises": true,
+      "philosophically_proven": false
+    },
+    {
+      "id": "conjunction",
+      "premises": [
+        "SC",
+        "OC"
+      ],
+      "conclusion": "M2",
+      "formal_pattern": "(D -> R) & (D -> O) => (D -> (R & O))",
+      "formally_valid_given_premises": true,
+      "philosophically_proven": false
+    },
+    {
+      "id": "definition",
+      "premises": [
+        "M1",
+        "M2"
+      ],
+      "conclusion": "P3",
+      "formal_pattern": "((SC & OC) -> P3) & (SC & OC) => P3",
+      "formally_valid_given_premises": true,
+      "philosophically_proven": false
+    }
+  ],
+  "truth_fixtures": {
+    "subjective": {
+      "variables": [
+        "D",
+        "A",
+        "R"
+      ],
+      "premises": [
+        "A -> R",
+        "D -> A"
+      ],
+      "conclusion": "D -> R",
+      "expected_valid": true
+    },
+    "objective": {
+      "variables": [
+        "D",
+        "F",
+        "O"
+      ],
+      "premises": [
+        "F -> O",
+        "D -> F"
+      ],
+      "conclusion": "D -> O",
+      "expected_valid": true
+    },
+    "conjunction": {
+      "variables": [
+        "D",
+        "R",
+        "O"
+      ],
+      "premises": [
+        "D -> R",
+        "D -> O"
+      ],
+      "conclusion": "D -> (R and O)",
+      "expected_valid": true
+    },
+    "independent_definition": {
+      "variables": [
+        "SC",
+        "OC",
+        "P3"
+      ],
+      "premises": [
+        "SC",
+        "OC"
+      ],
+      "conclusion": "P3",
+      "expected_valid": false,
+      "countervaluation": {
+        "SC": true,
+        "OC": true,
+        "P3": false
+      }
+    },
+    "definition_with_bridge": {
+      "variables": [
+        "SC",
+        "OC",
+        "P3"
+      ],
+      "premises": [
+        "SC",
+        "OC",
+        "(SC and OC) -> P3"
+      ],
+      "conclusion": "P3",
+      "expected_valid": true
+    },
+    "formal_law_without_bridge": {
+      "variables": [
+        "D",
+        "F",
+        "O"
+      ],
+      "premises": [
+        "D -> F",
+        "D"
+      ],
+      "conclusion": "O",
+      "expected_valid": false,
+      "countervaluation": {
+        "D": true,
+        "F": true,
+        "O": false
+      }
+    }
+  },
+  "proof_obligations": [
+    {
+      "id": "R3-B1",
+      "missing": "Justify S1 without reading later respect definition back into AA4:397-399",
+      "related": "R-B1",
+      "status": "open"
+    },
+    {
+      "id": "R3-B2",
+      "missing": "Justify S2 duty-requirement/action-performance typing",
+      "related": "R-B3",
+      "status": "open"
+    },
+    {
+      "id": "R3-B3",
+      "missing": "Justify O1 formal principle to objectively binding moral law",
+      "related": "R-B2",
+      "status": "open"
+    },
+    {
+      "id": "R3-B4",
+      "missing": "Justify O2 quantifier strengthening from conditional action-from-duty",
+      "related": "R-B2",
+      "status": "open"
+    },
+    {
+      "id": "R3-B5",
+      "missing": "Justify M1 definition identity, not merely necessary features",
+      "related": "R-B3",
+      "status": "open"
+    }
+  ],
+  "scholarly_note27": {
+    "page": "printed 295 footnote 27",
+    "finding": "Schönecker notes objective law-conformity must be included to obtain certain biconditional moral-worth claims; this is not Kahn 2026's iff proof.",
+    "evidence_level": "full_text_and_page_image",
+    "status": "scope_note_not_independent_proof"
+  },
+  "interpretive_bounds": {
+    "verdict": "formal_validity_conditional_philosophical_bridges_open",
+    "attested_Kant_P3": true,
+    "all_stages_accepted": false,
+    "may_auto_upgrade_R_B3": false,
+    "independent_review": "not_checked",
+    "source_not_to_be_conflated": "Kleingeld 2025 regress and Kahn 2026 moral-worth iff are separate reconstructions"
+  }
+}
