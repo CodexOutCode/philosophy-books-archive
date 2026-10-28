@@ -76,7 +76,7 @@ def inspect(m):
         guards = fourth.get("guardrails", [])
         if (fourth.get("status") != "open" or fourth.get("independent_review") is not False
                 or fourth.get("no_first_edition_upgrade") is not True
-                or "not_1788_facsimile" not in fourth.get("level", "")
+                or "not_original_facsimile" not in fourth.get("level", "")
                 or not fourth.get("audit_ref")):
             problems.append("AA5 fourth pass falsely upgraded")
         if len(refs) != 6 or {x.get("id") for x in refs} != ids:
