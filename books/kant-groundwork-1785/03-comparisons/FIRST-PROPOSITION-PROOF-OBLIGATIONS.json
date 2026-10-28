@@ -136,6 +136,46 @@
             ],
             "edition_caution": "AA digital text examined; 1785 first-edition target-page images remain unchecked; 1786 selected pages only",
             "no_pilot_scope_expansion": true
+          },
+          "third_pass": {
+            "status": "open",
+            "philosophy_acceptance": "not_passed",
+            "audit_ref": "../05-audit/R-B3-SCHOENECKER-2012-DEDUCTION-PREMISE-AUDIT.md",
+            "typed_premise_register_ref": "R-B3-SCHOENECKER-DEDUCTION.json",
+            "checker_ref": "../05-audit/validate_schoenecker_deduction.py",
+            "scholar": "Dieter Schönecker 2012 Kantian Review pp284-285; note 27 p295",
+            "evidence_level": "full_paper_text_and_selected_pdf_page_images",
+            "verified_pdf_page_indices": [
+              3,
+              4,
+              5,
+              6,
+              14
+            ],
+            "stage_ids": [
+              "subjective",
+              "objective",
+              "conjunction",
+              "definition"
+            ],
+            "premise_ids": [
+              "S1",
+              "S2",
+              "O1",
+              "O2",
+              "M1"
+            ],
+            "missing_bridges": [
+              "S2: duty requirements and actual actions are not automatically the same object type",
+              "O1: a priori formal principle does not, by syntax alone, establish objectively binding moral law",
+              "O2: Kant AA4:400 conditional action from duty not already universal identity for all duties",
+              "M1: necessary features and their conjunction do not by themselves provide a definition or biconditional",
+              "S1: respect reconstructed retroactively from examples requires independent interpretive defense"
+            ],
+            "scope_limit": "1785 first-edition original page images still unverified; no new pages counted",
+            "source_limit": "Schönecker 2001 and Allison 2011 still not directly read; their claims mediated through 2012 paper",
+            "result": "three syllogistic/combinatorial stages conditionally valid; bridge premises not independently established",
+            "no_pilot_scope_expansion": true
           }
         }
       ]
