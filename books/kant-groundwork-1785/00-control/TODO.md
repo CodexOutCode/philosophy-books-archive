@@ -25,7 +25,7 @@
 
 ### 连续新增｜Sticker2014 的 G₁/G₂ 双层规范权威反方（无新轮次）
 
-已完整阅读[Sticker2014 Cambridge公开HTML](https://www.cambridge.org/core/journals/hegel-bulletin/article/how-can-common-rational-capacities-confirm-the-correctness-of-the-deduction-in-groundwork-iiiand-why-does-it-matter/19E1BA13EF4EF015FD749C2218C3C2F5)，专审AA4:454–455恶棍例证：承认理性立场、希望更善良，尚不独立证明**不可被利益压倒的无条件规范优先性**。将G拆为**G₁理性立法来源**与**G₂无条件优先**，并记录四组压力案例、七种逻辑夹具及十二项故意错误负例（**脚本已写入分支，尚未完整checkout运行**）。[哲学审计](../05-audit/GIII-SCOUNDREL-NORMATIVE-PRIORITY-AND-ALLISON-DIACHRONIC.md)／[机读模型](../03-comparisons/GIII-SCOUNDREL-RECOGNITION-AUTHORITY.json)／[验证脚本](../05-audit/validate_giii_scoundrel.py)。另核Allison**1990原书/2012官网上线**与其2011专评、2012随笔为三份不同资料，后者两份只读出版社摘要，不能冒充全文。继续研究G₂证据及G-B2动机/认知区分，不设置作者审批停点。
+已完整阅读[Sticker2014 Cambridge公开HTML](https://www.cambridge.org/core/journals/hegel-bulletin/article/how-can-common-rational-capacities-confirm-the-correctness-of-the-deduction-in-groundwork-iiiand-why-does-it-matter/19E1BA13EF4EF015FD749C2218C3C2F5)，专审AA4:454–455恶棍例证：承认理性立场、希望更善良，尚不独立证明**不可被利益压倒的无条件规范优先性**。将G拆为**G₁理性立法来源**与**G₂无条件优先**，并记录四组压力案例、**七项主逻辑夹具＋两项竞争G₂桥测试**及**十四项故意错误负例**（**脚本已写入分支，尚未完整checkout运行**）。[哲学审计](../05-audit/GIII-SCOUNDREL-NORMATIVE-PRIORITY-AND-ALLISON-DIACHRONIC.md)／[机读模型](../03-comparisons/GIII-SCOUNDREL-RECOGNITION-AUTHORITY.json)／[验证脚本](../05-audit/validate_giii_scoundrel.py)。另核Allison**1990原书/2012官网上线**与其2011专评、2012随笔为三份不同资料，均只读出版社摘要；新增O'Neill普遍理性受众与Wood主体间实践理由两条G₂替代解释，**仅正式摘要级**，不能冒充全文。继续研究G₂证据及G-B2动机/认知区分，不设置作者审批停点。
 
 ## 固定首轮终点
 
