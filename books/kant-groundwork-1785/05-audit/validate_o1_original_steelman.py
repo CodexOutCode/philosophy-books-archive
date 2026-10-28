@@ -89,7 +89,8 @@ def inspect(d):
     if (scholar.get("pdf_page_images_reviewed") is not False
             or scholar.get("other_books_directly_read") is not False
             or "formula_relation" not in scholar.get("Biondi_2024_claim_scope", "")
-            or "already are moral laws" not in scholar.get("explicit_prior_filter", "")):
+            or "already are moral laws" not in scholar.get("explicit_prior_filter", "")
+            or "not ordinary logical inference" not in scholar.get("section_4_3", "")):
         errors.append("Biondi thesis or source reading level falsely credited")
     routes = d.get("reconstruction_routes", [])
     if (len(routes) != 3 or {x.get("id") for x in routes} != {"A","B","C"}
