@@ -254,3 +254,9 @@ D30｜§20/§21 与 Gm/Gi：
 - [R30-01–R30-09 审计表](01-sources/d30-section20-21-givenness-scope-ledger.csv)
 - [KCPR-061：§21 脚注的准确归属及先于知性综合的感性给予](01-sources/source-register.csv)
 - 研究判断：§20 的条件性统一 U 不等于已经完成 §26 的经验有效性 E；§21 要求针对人类感性给予方式补证 H。Gm（材料被给出）与 Gi（统一直观中对象被给予）应分开。K40 IN_PROGRESS，K41 OPEN。
+
+D31｜必然性与预成论反模型：
+- [D31：§24—§26—§27 的非循环必要性审计](02-research/d31-figurative-synthesis-necessity-and-preformation-objection.md)
+- [R31-01–R31-09 证据和可否证表](01-sources/d31-figurative-synthesis-necessity-preformation-ledger.csv)
+- [KCPR-062：AA III 119–120、125–129 原典学术转录](01-sources/source-register.csv)
+- §24 的知性—想象力功能关系、§26 同一种自发性、§27 反主观预成论共同限定 N 的证明任务：排除“主体恒常被迫如此联结”却没有对象必然性。K41 IN_PROGRESS，K42 OPEN，仍未完成原印页图与独立验收。
