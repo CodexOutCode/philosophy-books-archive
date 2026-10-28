@@ -2470,6 +2470,97 @@
         "KCPR-062"
       ],
       "revision_trigger": "构造 A189–191/B232–235 有界对照并为其他范畴家族重建各自论证。"
+    },
+    {
+      "id": "P-D36-01",
+      "kind": "PREMISE",
+      "label": "A189–191/B232–235：两版均区分主观领会相继与对象的客观时间相继；B 版原则改为变化服从因果法则并加实体恒存铺垫",
+      "version": "A+B",
+      "anchors": [
+        "A189–191",
+        "B232–235",
+        "AA III 166–169"
+      ],
+      "status": "text_transcription_checked",
+      "evidence_type": "T",
+      "rationale": "A 双重校对转录与 B AA III 转录支持局部异文和论证功能延续；无原版页图验证，且未做完整逐句 A/B 校勘。",
+      "source_refs": [
+        "KCPR-068"
+      ],
+      "revision_trigger": "A192–196/B235–240 后续对读及 A/B 原印页图目视检查。"
+    },
+    {
+      "id": "P-D36-02",
+      "kind": "PREMISE",
+      "label": "图型不等于具体心象：AA III 135–136 的五点/数字方法、三角形与狗例子说明图型是依一般概念运作的综合规则",
+      "version": "B",
+      "anchors": [
+        "AA III 135 Z25–37",
+        "AA III 136 Z1–35",
+        "AA III 138 Z1–4"
+      ],
+      "status": "primary_transcription_checked",
+      "evidence_type": "T",
+      "rationale": "时间图型说明范畴如何在感性中有应用条件，既不是具体图像，也不是独立完成范畴权利证明的论据。",
+      "source_refs": [
+        "KCPR-068"
+      ],
+      "revision_trigger": "审查图型通往第二类比的依赖方向，并核原版印影。"
+    },
+    {
+      "id": "O-D36-01",
+      "kind": "OBJECTION",
+      "label": "CM36-A/B：客观时间戳或严格数学顺序是否足以支持事件客观先后而不预设因果连接？",
+      "version": "B+researcher",
+      "anchors": [
+        "AA III 167–171",
+        "D36 §4"
+      ],
+      "status": "countermodel_open",
+      "evidence_type": "I",
+      "rationale": "仅不知道具体原因与否认任何先行因果条件不同；客观时钟系统可能自身预设时间确定条件，外部现代科学直觉不能直接反驳康德。",
+      "source_refs": [
+        "KCPR-068"
+      ],
+      "revision_trigger": "形式化非因果客观事件认识，测试是否在康德的现象论域成立。"
+    },
+    {
+      "id": "Q-D36-01",
+      "kind": "OPEN_QUESTION",
+      "label": "N3-EX：从对象事件的非任意时间顺序与某种必要规则，如何非循环地推出特定因果规则的排他性？",
+      "version": "B",
+      "anchors": [
+        "B235–240",
+        "AA III 169–171",
+        "D36 §3"
+      ],
+      "status": "open",
+      "evidence_type": "I",
+      "rationale": "第二类比提供主客次序区分、时间不可直接观察与船顺流而下的例子；但“所有规则性都可用”的反例及将事件定义为因果的循环风险须分别处理。",
+      "source_refs": [
+        "KCPR-068"
+      ],
+      "revision_trigger": "继续 A192–196/B235–240 并给出规则到因果唯一性的最强非循环许可证。"
+    },
+    {
+      "id": "I-D36-01",
+      "kind": "INTERPRETATION",
+      "label": "D36 局部原则：演绎 D、图型中介 S、第二类比事件原则 P 为不同证明工作；因果实例不能代替全部范畴表",
+      "version": "A+B",
+      "anchors": [
+        "A189–191",
+        "B232–240",
+        "B180–185",
+        "D36"
+      ],
+      "status": "research_reconstruction",
+      "evidence_type": "I",
+      "rationale": "图型的时间规则解释应用条件，第二类比聚焦事件的客观相继，不能反向将某一因果实例当作所有范畴普遍有效性的独立证明。",
+      "source_refs": [
+        "KCPR-067",
+        "KCPR-068"
+      ],
+      "revision_trigger": "核后续完整窗口，避免强行一一映射 A/B 版。"
     }
   ],
   "edges": [
@@ -4916,6 +5007,90 @@
         "将图型/第二类比误当成演绎本身已得到独立完成的证明"
       ],
       "revision_trigger": "逐句对照原文并接受独立哲学审查。"
+    },
+    {
+      "id": "I-D36-E01",
+      "from": "P-D36-01",
+      "to": "I-D36-01",
+      "relation": "SUPPORTS",
+      "status": "partial",
+      "version_scope": "A+B",
+      "anchor": "A189–191; B232–235",
+      "warrant": "版本异文和共享主客相继问题支持有限 A/B 连续性，但不支持全书理论断裂或完全同一。",
+      "alternatives": [
+        "仅以标题差异推断整个因果理论改变"
+      ],
+      "revision_trigger": "局部后续页逐句对照。"
+    },
+    {
+      "id": "I-D36-E02",
+      "from": "P-D36-02",
+      "to": "I-D36-01",
+      "relation": "SUPPORTS",
+      "status": "partial",
+      "version_scope": "B",
+      "anchor": "AA III 135–138",
+      "warrant": "图型为时间规则的应用中介，不等同具体心理图像，也不独立证明所有类别的有效性。",
+      "alternatives": [
+        "以几个连续图像即构成范畴图型"
+      ],
+      "revision_trigger": "核一般图型与因果图型的不同功能。"
+    },
+    {
+      "id": "I-D36-E03",
+      "from": "O-D36-01",
+      "to": "Q-D36-01",
+      "relation": "SUPPORTS",
+      "status": "open",
+      "version_scope": "B",
+      "anchor": "AA III 169–171",
+      "warrant": "非因果客观时间规则假说检验从一般时间确定规则到因果类别的唯一性。",
+      "alternatives": [
+        "不知具体原因就证明没有因果条件"
+      ],
+      "revision_trigger": "区分未知具体致因与不存在因果决定。"
+    },
+    {
+      "id": "I-D36-E04",
+      "from": "P-D35-02",
+      "to": "Q-D36-01",
+      "relation": "REQUIRES",
+      "status": "open",
+      "version_scope": "B",
+      "anchor": "AA III 167–171",
+      "warrant": "主客事件先后区分本身需要补足为何恰当规则唯一是因果规则。",
+      "alternatives": [
+        "一切规则性均可直接定义为因果关系"
+      ],
+      "revision_trigger": "重建无循环的 N3-EX。"
+    },
+    {
+      "id": "I-D36-E05",
+      "from": "Q-D36-01",
+      "to": "Q-D35-01",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B",
+      "anchor": "B235–240; AA III 169–171",
+      "warrant": "K45 的 N2/N3 问题进一步细化为规则许可证与排他性，不将事件类论证泛化为所有范畴。",
+      "alternatives": [
+        "一个因果范畴的成功足以证明范畴表全体"
+      ],
+      "revision_trigger": "分家族验证图型/原理。"
+    },
+    {
+      "id": "I-D36-E06",
+      "from": "I-D36-01",
+      "to": "I-D35-01",
+      "relation": "QUALIFIES",
+      "status": "research_reconstruction",
+      "version_scope": "A+B",
+      "anchor": "B180–185; A189–191/B232–235",
+      "warrant": "对 D35 D/S/P 三层提供更有限的 A/B 异文和事件认识测试，不声称取得独立的范畴演绎证明。",
+      "alternatives": [
+        "将第二类比完全代替演绎"
+      ],
+      "revision_trigger": "独立审查依赖方向。"
     }
   ]
 }
