@@ -314,6 +314,18 @@
 - **2014载体**：同作者、同题名，in *The Free Development of Each* (Oxford University Press, 2014), pp40–69，[出版社章节摘要](https://academic.oup.com/book/11801/chapter-abstract/160864779)。两份摘要高度相似，也都处理工具性、审慎性、道德性实践理由与主体间解释。
 - **阅读等级：两个均只有出版社摘要，未看两份正文和再版权利/致谢声明**。目前**不能断定是同文重印**，也不能将两载体当作两位互相独立研究者为G₂提供证据；后续必须核两书版权/前言后再标重复或修订关系。此点是严格书目与证据独立性审计。
 
+### K-SEC-24｜Kleingeld2017—Walschots2023—Kleingeld2023：普遍法则公式“同时意愿”直接学术交锋
+
+- Pauline Kleingeld, “Contradiction and Kant’s Formula of Universal Law,” *Kant-Studien* 108(1) (2017):89–115, DOI [10.1515/kant-2017-0006](https://doi.org/10.1515/kant-2017-0006)，[De Gruyter文章](https://www.degruyterbrill.com/document/doi/10.1515/kant-2017-0006/html)。**本轮读取等级：搜索索引返回的实质性正文/摘要片段（含导言与前段解释），正式文章页面直接打开405；不宣称完整全文通读或期刊PDF已看。** 核心解释为FUL`zugleich`同时意愿作为自有准则＋普遍法则，分辨“意愿自我矛盾”与普通句法的普遍性。
+- Michael Walschots, “The Volitional Self-Contradiction Interpretation of Kant’s Formula of Universal Law: A Response to Kleingeld,” *Philosophia* 51 (2023):483–497, DOI [10.1007/s11406-023-00621-4](https://doi.org/10.1007/s11406-023-00621-4)，[Springer出版社开放HTML全文](https://link.springer.com/article/10.1007/s11406-023-00621-4)。**实际阅读等级：出版方开放HTML摘要和§1–5主要全文及结论；未打开期刊PDF页图。** 提出三项反方：逻辑/意志冲突的类型关系、与Korsgaard必要目的/幸福前提的差别、FUL两种失败类型与一个检验的协调。不能将其当成“完全反驳Kleingeld”的既定结论。
+- Pauline Kleingeld, “A Defense and Development of the Volitional Self-Contradiction Interpretation,” *Philosophia* 51 (2023):505–524, DOI [10.1007/s11406-023-00641-0](https://doi.org/10.1007/s11406-023-00641-0)，[Springer出版社开放HTML全文](https://link.springer.com/article/10.1007/s11406-023-00641-0)。**实际阅读等级：开放HTML摘要、§1–4主要正文及结论，未目视PDF页图。** 作者明确回应批评，并在2017版本上扩充**有限理性者为现实和将来可能目的意愿必需手段**这一方案；短/长自利准则如何触发不同形式的意愿矛盾属于仍需审查的新增理论承诺。
+- [2026-10-29并排原典/双方反方审计](../05-audit/FUL-SIMULTANEITY-KLEINGELD-WALSCHOTS-ONEILL-2023.md)、[12项形式夹具模型](../03-comparisons/FUL-ZUGLEICH-PUBLIC-REASON-PREMISE-GATES.json)及[离线校验程序](../05-audit/validate_ful_joint_willing.py)。重要限制：三篇学术论文论证的是**FUL的解释和矛盾性质**，不是已独立证明道德法则本身为什么客观有效；仍不得据此封闭G₂。
+
+### K-PRI-17｜AA4:421–424、437：“普遍可意愿”不能弱化为普遍语法
+
+- **本轮实际打开并查行**：[AA4:421.06–13](https://korpora.org/kant/aa04/421.html)、[422.15–29](https://korpora.org/kant/aa04/422.html)、[423.01–37](https://korpora.org/kant/aa04/423.html)、[424.01–31](https://korpora.org/kant/aa04/424.html)、[437.05–19](https://korpora.org/kant/aa04/437.html)。`zugleich`实际见于421与437；422借款虚假承诺、423不发展能力与拒绝援助、424两种不能普遍法则化的失败、给自己利益例外，均可用作对抽象`∀`形式理解的压力测试。
+- **数据等级：学院版数字德文逐行转录，不是1785首版原印影像、也不是独立哲学证明**。初版、二版印80异文V-008仍只数字转录D1；初版目标印页与二版印80图像未目视核实。AA4:421–424及437超出首轮AA4:393–400，全部仅作跨范围解释证据。
+
 ## 来源登记规则
 
 每条来源必须登记作者/题名/年份、版本、合法访问方式、实际阅读层级、实际页码或段落、支持/反对的具体命题、引用链、外推限制和未核实字段。原典证明“康德在此处写了什么”，不自动证明该论证有效；摘要与书目元数据不等于全文阅读。
