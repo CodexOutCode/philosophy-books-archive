@@ -442,7 +442,35 @@
                         "no_original_1785_or_V008_D3": true,
                         "no_CI_Actions": true,
                         "full_checkout_python_executed": false,
-                        "independent_philosophy_review": "not_passed"
+                        "independent_philosophy_review": "not_passed",
+                        "individual_reason_2026": {
+                          "status": "OPEN",
+                          "scope": "P002_existing_AA4:393_397_398_400_and_later_AA6:220_401_448_454_only",
+                          "report_ref": "../05-audit/INDIVIDUAL-REASON-SOURCES-PROMISE-ROLE-BENEFICENCE-KAHN-2026.md",
+                          "model_ref": "INDIVIDUAL-REASONS-CONTRACT-VIRTUE-MORAL-WORTH-2026.json",
+                          "validator_ref": "../05-audit/validate_individual_reason_sources_2026.py",
+                          "source_2026": "Samuel Kahn full Wiley HTML sections 1-3, 2026-08-13, NOT journal PDF",
+                          "source_2022": "Nico Dario Müller full Springer HTML chapter 2.1-2.5, NOT PDF",
+                          "first_hand": "Kant AA4:393/397/398/400, 1797 AA6:220/401/448/454 Akademie online German transcripts, not original printed witnesses",
+                          "key_distinctions": "GROUP ≠ ROLE ≠ CONTRACT ≠ IND_DUTY ≠ FROM_DUTY ≠ MORAL_WORTH; subjective judgment may err",
+                          "numeric": {
+                            "formulas": 20,
+                            "countermodels": 17,
+                            "conditional_valid": 3,
+                            "source_records": 10,
+                            "open_bridges": 8
+                          },
+                          "Kahn_first_proposition": "only scholarly candidate for unnumbered Kant GMS 393 statement, not Kant's own numbered proposition",
+                          "no_moral_value_from_success": true,
+                          "no_contract_from_role": true,
+                          "no_personal_duty_from_collective_only": true,
+                          "no_pilot_extension": true,
+                          "no_fifth_pass": true,
+                          "no_1785_or_V008_D3_upgrade": true,
+                          "no_CI_Actions": true,
+                          "independent_philosophy_acceptance": "not_passed",
+                          "full_checkout_python_run": false
+                        }
                       }
                     }
                   },
@@ -704,7 +732,17 @@
               "necessity/sufficiency of felt respect for each moral act"
             ],
             "evidence_level": "AA5_online_Akademie_text_only_not_1788_facsimile",
-            "no_pilot_scope_expansion": true
+            "no_pilot_scope_expansion": true,
+            "kahn_2026_first_proposition_candidate": {
+              "status": "context_only_OPEN",
+              "scope": "main_P002_4:393_398_400_plus_later_6:401",
+              "scholar_url": "https://onlinelibrary.wiley.com/doi/full/10.1111/phin.70036",
+              "reading": "Wiley open full HTML sections 1-3 NOT PDF",
+              "proposal": "good will unconditional goodness at AA4:393 may be Kant's unnumbered first proposition; action from duty is instance of good willing",
+              "warning": "scholar candidate not author-numbered and not independently proved G2 or moral worth",
+              "annotation_ref": "../02-annotations/pilot/KG-P002-duty-and-moral-worth.md",
+              "independent_acceptance": false
+            }
           },
           "contextual_scoundrel_motivation": "../05-audit/GIII-SCOUNDREL-NORMATIVE-PRIORITY-AND-ALLISON-DIACHRONIC.md",
           "contextual_scoundrel_motivation_scope": "recognition_and_wish_do_not_entail_actual_action_or_motivational_mechanism"
