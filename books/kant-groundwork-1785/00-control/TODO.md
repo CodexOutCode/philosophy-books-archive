@@ -71,6 +71,10 @@
 
 已实际核读[AA6:220](https://korpora.org/kant/aa06/220.html)1797德文：契约守诺为法权义务，出于义务的守约动机属于伦理内在立法、与仁爱义务不能一概混成合同。另读AA6:401(客观义务判断可误)、448(仁爱/尊重的应得区别)、454(避免施助者强加幸福观)，且主试验[AA4:393/398/400](https://korpora.org/kant/aa04/398.html)不把成功行动当真正道德价值。**新Kahn2026 Wiley开放HTML全文§1–3**提出AA4:393“善良意志无条件善”可能是康德未编号第一命题；仅学者候选未独立审过，已进入[KG-P002增补译注](../02-annotations/pilot/KG-P002-duty-and-moral-worth.md)；Müller2022 Springer章节开放全文§2.1–2.5强调仁爱值得赞许但非超义务、特殊契约请求权不能凭一般仁爱消除。生成[专题](../05-audit/INDIVIDUAL-REASON-SOURCES-PROMISE-ROLE-BENEFICENCE-KAHN-2026.md)、[20个命题/17证人/8 OPEN桥](../03-comparisons/INDIVIDUAL-REASONS-CONTRACT-VIRTUE-MORAL-WORTH-2026.json)、[离线脚本](../05-audit/validate_individual_reason_sources_2026.py)。已使用远端GitHub原JSON实际JS逻辑穷举20/20、17/17反赋值；**Python完整checkout未执行，更未启用Actions/CI**。已追加R-B2旧四轮、G-B2的Kahn解释候选及父validator的**节点删除报错防护**，不设第五轮、不扩AA4:393–400、不冻结1785底本或V008印80D1。原哲学独审0/7，继续围绕“理性良善意志无条件好为何能产生客观规范效力”逐条论证而不是反复加测试。
 
+### 2026-10-29 连续研究补证：主观良心不等于客观义务判断
+
+已读取Kahn2026 [Wiley全文HTML](https://onlinelibrary.wiley.com/doi/full/10.1111/phin.70036)§1–3及端注3，其学术主张是特殊道德价值当且仅当客观合乎义务并且出于义务；AA4:393的“未编号第一命题”仅为其候选重构。新增Di Giulio2024 [Cambridge全文HTML](https://www.cambridge.org/core/journals/kantian-review/article/between-faith-and-judgement-kants-dual-conception-of-moral-certainty/54EC04B2FEFEED001E87FFB5FD05075B)，区分理性信仰与道德实践审慎。核对1793《宗教》AA6:185–186及1797《道德形而上学》AA6:401：判断行动是否为客观义务可能有误，良心的反身审查不能替代客观判断。详见[专项审计](../05-audit/CONSCIENCE-OBJECTIVE-ERROR-BLAME-MORAL-WORTH-DI-GIULIO-2024.md)、[20形式逻辑+8审慎情境模型](../03-comparisons/INDIVIDUAL-REASONS-CONTRACT-VIRTUE-MORAL-WORTH-2026.json)及[离线校验器](../05-audit/validate_individual_reason_sources_2026.py)；父验证器已对R-B2与G-B2双重 fail-closed。哲学独审0/7、1785首印未目视、V008双版印80仍D1，无新轮次，绝不运行GitHub Actions／CI；无需人为批准继续研究。
+
 ## 固定首轮终点
 
 首轮终点是 KG-01 至 KG-04 中的“底本方案可复核 + AA 4:393–400 有界微试验 + 最小可用图谱规范 + 独立审查”。随后以第二部分公式关系做一次方法压力测试，再决定是否扩展全书。
