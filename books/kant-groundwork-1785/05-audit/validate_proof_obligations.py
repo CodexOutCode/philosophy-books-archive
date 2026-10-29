@@ -583,6 +583,35 @@ def inspect(data):
           or bader_g2.get("no_new_round") is not True
           or bader_g2.get("no_CI") is not True):
         errors.append("Bader fundamental-will objection wrongly marked completed")
+    # Herman 1983 original journal facsimile: limiting-condition motive and
+    # durable good willing, not an automatic moral-worth action count.
+    herman = individual.get("herman_1983_original_scan") if individual else None
+    if not herman:
+        errors.append("Herman1983 scanned source evidence node missing")
+    elif (herman.get("status")!="OPEN_CONTEXT_ONLY"
+          or herman.get("report_ref")!="../05-audit/HERMAN-1983-PRIMARY-SECONDARY-MOTIVE-GOOD-WILL-2026.md"
+          or "PDF page indices 4-7/printed pp236-239" not in herman.get("source","")
+          or "limiting-condition duty motive" not in herman.get("primary_secondary","")
+          or "post-hoc declaration" not in herman.get("real_motivational_role","")
+          or "not quantified" not in herman.get("good_will_count","")
+          or "philosophical acceptance OPEN" not in herman.get("scholarly_status","")
+          or herman.get("original_1785_facsimile_checked") is not False
+          or herman.get("original_1785_V008_D3") is not False
+          or herman.get("no_new_pass") is not True
+          or herman.get("no_Actions_CI") is not True
+          or herman.get("independent_philosophy_accepted") is not False):
+        errors.append("Herman1983 limiting motive facsimile evidence, Kant print, or moral acceptance falsely promoted")
+    herman_g2 = kahn_candidate.get("herman_1983_limit_motive_context") if kahn_candidate else None
+    if not herman_g2:
+        errors.append("Herman1983 Kahn-motive context for G-B2 missing")
+    elif (herman_g2.get("status")!="OPEN_context_not_additional_review"
+          or herman_g2.get("source_ref")!="../05-audit/HERMAN-1983-PRIMARY-SECONDARY-MOTIVE-GOOD-WILL-2026.md"
+          or "printed pages236-239 visually inspected" not in herman_g2.get("evidence","")
+          or "secondary permission-filter duty motive" not in herman_g2.get("research_question","")
+          or herman_g2.get("no_automatic_Kahn_or_Bader_resolution") is not True
+          or herman_g2.get("no_G2_authority_acceptance") is not True
+          or herman_g2.get("no_Actions_CI") is not True):
+        errors.append("Herman1983 context mistakenly used to resolve Kahn/Bader value or G2 authority")
     # R-B3: a truth-value counterexample only establishes non-entailment absent a bridge.
     r_b3 = next((p for h in hypotheses for p in h.get("proof_obligations", [])
                  if p.get("id") == "R-B3"), {})
