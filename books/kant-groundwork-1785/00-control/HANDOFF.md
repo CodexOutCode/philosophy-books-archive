@@ -1,5 +1,15 @@
 # 接手说明｜当前阶段
 
+## 2026-10-29 最新断点续连｜集体应当救，不自动等于每人独自完成份额：Mellor2025/Asker2023
+
+- **两个新的真读全文**：Rowan Mellor, *Doing your part: Joint obligation and individual-level transmission* (2025)，[Wiley开放HTML](https://onlinelibrary.wiley.com/doi/full/10.1111/phpr.70031)§1–7；Andrea S. Asker, *The problem of collective impact: why helping doesn’t do the trick* (2023)，[Springer开放HTML](https://link.springer.com/article/10.1007/s11098-023-01995-7)§1–8。**二者未看PDF图像**；Nefsky2017[原作者出版社网页](https://link.springer.com/article/10.1007/s11098-016-0808-y)仅获取正式摘要，其具体Helping Account通过Asker全文**间接**回核，不假装已经读原篇全文。
+- Mellor具体`SLICE AND PATCH`：**双方协力救人有益**，但知道对方不协作仍贸然只切开或只缝合可能增加病人痛苦。`JOINT_OUGHT ∧ PART_ASSIGNED`既不能形式推出`IND_OUGHT`，作者更反对由此自动生成**哪怕可被击败的个体理由**；但他**不否认**成员可因**本人承诺、可靠同伴/疗效期待、共同商议达成计划**而得到独立的行动理由。**研究仍须解释义务如何到达个体而非一句“大家应该”**。
+- Asker新反方要求：`WEIGHTINESS`为何这种帮助值得显著付出、`GENERALIZABILITY`复杂系统中理由是否足够普遍、`CONNECTEDNESS`为何这个行动类型而非另一无效支持形式？**批评Nefsky2017 Helping Account一般解法不足，并未断言任何集体行动无道德价值。**
+- **实际已提交**：[完整集体责任专题](../05-audit/COLLECTIVE-RESCUE-NO-TRANSMISSION-MELLOR-ASKER-2025.md)、[八格协调模型、16公式/14反赋值、6分级来源、8未解规范桥](../03-comparisons/COLLECTIVE-RESCUE-JOINT-OUGHT-INDIVIDUAL-REASONS-2026.json)、[标准库离线校验器](../05-audit/validate_collective_rescue_transmission.py)。**本轮直接从GitHub远端原JSON独立JS枚举16/16、14/14反例且8/8世界组合条件通过**；Python脚本已提交但未在完整checkout执行，绝不称CI通过。
+- 已挂接R-B2旧第四轮的`structural_taxonomy_2026.causal_rescue_2026.collective_transmission_2026`；父校验器对删除整个新补证节点**直接报错（fail-closed）**。保持AA4:393–400主试验与旧7/7首轮、4/7二轮、3/7三轮、2/7四轮，独立哲学验收0/7。1785原版影像和V-008印80双边D3未核。PR#38继续Draft、**不触发Actions/CI，也不新设作者批准**。
+- **下一连续问题**：个人独立理由的规范来源`IND_NORM`，是来自不损害、担任角色/承诺、可预期救援效果、共同商议还是康德的仁爱`Maxime`？分析它们是否可互相替代，以及为何不会偷推出每次都按计划单干。
+
+
 ## 2026-10-29 最新连续成果｜Byrne2025一手全文纠正“远距捐赠≠救援”，Nefsky2026自认捐款因果桥未完成
 
 - 本轮**直接核读**Thomas Byrne 2025 “[Saving and Letting Live](https://onlinelibrary.wiley.com/doi/10.1111/phpr.70030)” Wiley开放HTML的§1–2、§5–9及结论相关部分（未按句精读全部、**未看PDF**，MIT正式PDF下载429）；提出`实际个体反事实贡献≠救人身份≠群体预期净救生`。**作者§8自己允许远距唯一紧急捐赠对应确定B时与医疗人员共同救B**，不得让“远距/间接”自动等于无救人义务。也重新核Nefsky/Tenenbaum2026 Springer开放全文的§8及§5–6：**作者明确承认“普通资金池捐款往往不能决定性救人”的完整辩护超出本文范围**，所以该断言不再作为本库已证明普遍事实。
