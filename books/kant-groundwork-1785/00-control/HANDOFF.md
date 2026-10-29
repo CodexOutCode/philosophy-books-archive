@@ -1,5 +1,15 @@
 # 接手说明｜当前阶段
 
+## 2026-10-30 最新增量｜Kahn 与 Bader 正面争论“出于义务”是否已足够赋予行动道德价值
+
+- **本轮全新独立全文反方**：Ralf M. Bader, “[Morality, Legality, and Luck](https://www.cambridge.org/core/books/law-and-morality-in-kant/morality-legality-and-luck/DD1C9E4FBE7E0DBFAE3F168DBE8787DB),” *Law and Morality in Kant*，ch7 pp131–147，**2025-12-16在线、2026印本**，Cambridge出版社开放HTML **§7.1–7.4实际已读，未看PDF**；Bader为章节作者、Brecher与Hirsch为全书主编。与Kahn2026 Wiley开放HTML §1–3已核源进行**真正理论对抗**，不是把两人简单相加。
+- 核心：Kahn2026将`CONFORMITY ∧ FROM_DUTY`作为行为道德价值的**争议性充要条件**；Bader以“根本坏意向`Gesinnung`将义务作利己平局决胜”案例，指出`F=true,C=true,G=false`仍可能出现，从而他要求`GOOD_GESINNUNG∧FROM_DUTY`以形成行为的标识性价值。**共同认可善良意志重要，不表示两者实质等同。**
+- **原典核证**：[AA4:390.04–08](https://korpora.org/kant/aa04/390.html)的“合乎法则还不够，须为了法则”直接支持两项**必要条件**，却不能仅以此句证明Kahn的“当且仅当”；[AA4:393/397–399](https://korpora.org/kant/aa04/393.html)属于主样本；[AA6:401](https://korpora.org/kant/aa06/401.html)承认客观义务判定可错、主观良心判断另议，是1797后期另一著作，不能作为1785原版见证。
+- 已提交[完整Bader/Kahn正反审计](../05-audit/KAHN-BADER-2026-GOOD-WILL-GESINNUNG-MORAL-WORTH-AUDIT.md)、[6分级源/6思想实验/22逻辑关系（18反例、4条件有效）/8开放规范桥](../03-comparisons/KAHN-BADER-2026-MORAL-WORTH-CONDITIONS.json)、[离线校验器](../05-audit/validate_kahn_bader_worth.py)，以及新源登记K-SEC-47、K-PRI-28。远端**原JSON独立JS枚举22/22项、18/18反例赋值通过**；完整checkout Python未执行，**不触发GitHub Actions/CI**。
+- 已接回原有R-B2第四轮`individual_reason_2026.kahn_bader_rival_2026`和G-B2`bader_2026_fundamental_will`，父校验器缺节点即失败，未扩第五轮。**AA4:393–400页范围与首轮7/7、二轮4/7、三轮3/7、四轮2/7、哲学独立验收0/7不变；1785印页影像及V-008双版印80仍D1，PR#38仍Draft。** 与其他并行研究记录共存，不擅自覆盖、合并或关闭其它议题。
+- 下一连续方向：检查Bader的好基本意向必然合义与AA6:401认识误判是否可共存，及Kahn“未编号第一命题”如何解释行动价值与善良意志价值之间的桥；无需用户逐环节批准。
+
+
 ## 2026-10-29 最新真实断点续连｜G₂论证**目标**争议：Esteves2024 葡文期刊全文文本 / Saunders2024 公开索引 / Sticker2014 全文复核
 
 - **核心变化不是重读老GIII，而是新增真正分歧**：[Esteves2024](https://periodicos.sbu.unicamp.br/ojs/index.php/kant/article/view/8678829) *Kant e-prints* 葡文22页PDF**全文可检索文本**已读取，特别§1、印14–21：自由有外部/内部意义，作者释义区分立法`Wille`与执行`Willkür`；他**反对**简单将AA4:450写作双向推论的逻辑循环，改问为什么**有限、不自然完全善的意志仍受Sollen命令**。PDF网页`screen`多次超时，**没有视觉截图页图验证**，不得假报。与此竞争，[Saunders2024](https://www.tandfonline.com/doi/full/10.1080/0020174X.2021.1997798) *Inquiry* 67(9) 2902–2929（网络先发2021）**出版商检索可得长篇正文索引和§7结论、打开HTML403；非确认通读全文**，作者为“实践视己自由”的合理性而非从零证明道德法则辩护。此前[Sticker2014](https://www.cambridge.org/core/journals/hegel-bulletin/article/how-can-common-rational-capacities-confirm-the-correctness-of-the-deduction-in-groundwork-iiiand-why-does-it-matter/19E1BA13EF4EF015FD749C2218C3C2F5) Cambridge开放HTML已实际读过，本轮复核其高价值承认不等于**无条件命令**的反方，不冒充首次取得。
