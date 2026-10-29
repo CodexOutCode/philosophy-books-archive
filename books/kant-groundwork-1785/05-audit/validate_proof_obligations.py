@@ -509,6 +509,42 @@ def inspect(data):
           or consc.get("not_independently_accepted") is not True
           or consc.get("no_actions_ci") is not True):
         errors.append("R-B2 conscience case matrix was falsely promoted or erased")
+    # New independent source reading forces three different target tests:
+    # Saunders defends practical freedom, Esteves asks why finite will is
+    # obligated, Sticker shows higher worth does not establish unconditionality.
+    # Deleting the entire supplement must fail, not silently pass.
+    proof_targets = giii.get("target_reassessment_2026") if giii else None
+    if not proof_targets:
+        errors.append("Groundwork III target audit is missing")
+    else:
+        if (proof_targets.get("status")!="OPEN"
+            or proof_targets.get("scope")!="AA4:393-400_main_GIII_446-461_context_only_not_new_review"
+            or proof_targets.get("model_ref")!="GIII-DEDUCTION-TARGET-COMPETING-INTERPRETATIONS-2026.json"
+            or proof_targets.get("validator_ref")!="../05-audit/validate_giii_deduction_targets_2026.py"
+            or proof_targets.get("formulas")!=14
+            or proof_targets.get("real_counterexamples")!=12
+            or proof_targets.get("conditional_formal_validity")!=2
+            or proof_targets.get("open_philosophical_bridges")!=8
+            or proof_targets.get("graded_sources")!=5
+            or len(proof_targets.get("distinct_targets",[]))!=6
+            or "screens" not in proof_targets.get("evidence","") and "page images timeout" not in proof_targets.get("evidence","")
+            or "Saunders defends freedom entitlement" not in proof_targets.get("scholar_disagreement","")
+            or proof_targets.get("no_main_pilot_expansion") is not True
+            or proof_targets.get("no_fifth_review_round") is not True
+            or proof_targets.get("no_original_1785_page_or_V008_D3") is not True
+            or proof_targets.get("no_actions_ci") is not True
+            or proof_targets.get("full_checkout_python_run") is not False
+            or proof_targets.get("independent_philosophy_acceptance")!="not_passed"):
+            errors.append("Groundwork III target audit falsely certified source images, unconditional authority, or new pilot")
+    gb2_new_target = gb2_for_kahn.get("fourth_pass", {}).get("giii_target_reassessment_2026")
+    if not gb2_new_target:
+        errors.append("G-B2 target disagreement evidence is missing")
+    elif (gb2_new_target.get("status")!="OPEN_context_not_new_round"
+          or "G2 objective unconditional normative priority" not in gb2_new_target.get("bridge","")
+          or gb2_new_target.get("different_from_Kahn_value_thesis") is not True
+          or gb2_new_target.get("independent_acceptance") is not False
+          or gb2_new_target.get("no_actions_ci") is not True):
+        errors.append("G-B2 target disagreement wrongly accepted as categorical authority")
     # R-B3: a truth-value counterexample only establishes non-entailment absent a bridge.
     r_b3 = next((p for h in hypotheses for p in h.get("proof_obligations", [])
                  if p.get("id") == "R-B3"), {})
