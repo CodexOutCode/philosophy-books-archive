@@ -6,7 +6,7 @@
 
 ### A. Thomas Byrne 2025，Wiley出版社开放HTML全文
 
-Thomas Byrne, “[Saving and Letting Live](https://onlinelibrary.wiley.com/doi/10.1111/phpr.70030),” *Philosophy and Phenomenological Research* **111**(3):753–772, online 2025-07-31, DOI 10.1111/phpr.70030。**实际完整开放HTML第1–11节核心推演，特别§1–2、§5–9及结论；未目视出版社PDF。** [MIT存储库](https://dspace.mit.edu/entities/publication/69a49710-9738-4fe9-9f44-7f0d1012ee1b)注明收录**最终发表版本PDF**，但本轮点击二进制文件返回429；**不能说已读取MIT/PDF原页图**。
+Thomas Byrne, “[Saving and Letting Live](https://onlinelibrary.wiley.com/doi/10.1111/phpr.70030),” *Philosophy and Phenomenological Research* **111**(3):753–772, online 2025-07-31, DOI 10.1111/phpr.70030。**出版商开放HTML全文可访问；本轮实际重点核读§1–2、§5–9与结论相关论证（不是逐段精读全文每句），未目视出版社PDF。** [MIT存储库](https://dspace.mit.edu/entities/publication/69a49710-9738-4fe9-9f44-7f0d1012ee1b)注明收录**最终发表版本PDF**，但本轮点击二进制文件返回429；**不能说已读取MIT/PDF原页图**。
 
 Byrne提出**四项独立可受质疑的命题**：
 1. `CF_EFFECT`：若无我的行为，某人的存活状态会不同（严格反事实贡献）。
@@ -22,7 +22,7 @@ Byrne提出**四项独立可受质疑的命题**：
 
 ### B. Nefsky/Tenenbaum 2026，回读后修正上一批源层边界
 
-Julia Nefsky、Sergio Tenenbaum, “[The normative structure of imperfection](https://link.springer.com/article/10.1007/s11098-026-02566-2),” *Philosophical Studies* **183**:2857–2876 (2026-06-10), DOI 10.1007/s11098-026-02566-2。**出版社开放HTML重读全文§1–8关键部分，未目视PDF。** 注意：上轮登记“§1–7”不是假的，但这轮补核其**§8 Skepticism**与§6对“普通捐款通常个体反事实不关键”的**明示限制**。
+Julia Nefsky、Sergio Tenenbaum, “[The normative structure of imperfection](https://link.springer.com/article/10.1007/s11098-026-02566-2),” *Philosophical Studies* **183**:2857–2876 (2026-06-10), DOI 10.1007/s11098-026-02566-2。**出版社开放HTML覆盖§1–8；本轮确实核读此前遗漏的§8及§5–6相关限制，其他部分参照上轮已读正文；未目视PDF。** 注意：上轮登记“§1–7”不是假的，但这轮补核其**§8 Skepticism**与§6对“普通捐款通常个体反事实不关键”的**明示限制**。
 
 - 该文明确说：如果要**完整证明**他们对普通仁爱援助捐赠性质的解释，需要反驳“每笔适度捐款就能从反事实上救一名额外的人”以及“即使是真的，这仍应不完全”的两个假设；然而**文章声称完成此完整辩护并不在论文范围内**。他们仅尝试说明自己的**更一般的模式型义务论**如何应用于慈善（§5–6附近）。此项对上轮[结构分类专项](RESCUE-STRUCTURAL-PERFECTION-NEFSKY-TENENBAUM-HOPE-WALLA-2026.md)构成证据等级的**实质限制**。
 - **集体/长期模式贡献不是没价值**：某位社工今晚是否在汤屋服务，未必让总人数比不服务时更多活下来，但她可以确实成为这个应做的持续社会援助模式的一部分。作者区分`contributing to the pattern`与`one individual's pivotal survival effect`；不能写成“没造成净人数变化＝没做善事”。
