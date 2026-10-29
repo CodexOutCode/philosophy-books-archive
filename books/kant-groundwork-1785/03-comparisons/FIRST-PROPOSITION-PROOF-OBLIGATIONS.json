@@ -506,6 +506,29 @@
                             "no_new_review_pass": true,
                             "not_independently_accepted": true,
                             "no_actions_ci": true
+                          },
+                          "kahn_bader_rival_2026": {
+                            "status": "OPEN",
+                            "source_report": "../05-audit/KAHN-BADER-2026-GOOD-WILL-GESINNUNG-MORAL-WORTH-AUDIT.md",
+                            "model_ref": "KAHN-BADER-2026-MORAL-WORTH-CONDITIONS.json",
+                            "validator_ref": "../05-audit/validate_kahn_bader_worth.py",
+                            "textual_scope": "AA4:390 (preface), AA4:393-400 existing P002, AA6:401 only 1797 context",
+                            "scholar_full_html": "Kahn2026 Wiley sections 1-3 and notes; Bader2026 Cambridge chapter 7 sections 7.1-7.4, no PDF imaging",
+                            "Bader_publication": "Cambridge chapter online 2025-12-16, print 2026, Ralf M. Bader not volume editors",
+                            "rival_condition": "Kahn WORTH iff objective conformity C and duty motive F; Bader action signatory worth iff good Gesinnung G and motive F, both under added interpretive premises",
+                            "critical_case": "C=true F=true G=false in Bader self-interest tie-break thought experiment; Kahn and Bader interpretations diverge",
+                            "historical_guard": "Kant AA4 digital transcript not first-edition scan; AA6:401 is 1797, no V-008 D3",
+                            "logic_fixtures": 22,
+                            "nonentailments": 18,
+                            "conditional_valid": 4,
+                            "source_records": 6,
+                            "open_bridges": 8,
+                            "no_G2_acceptance": true,
+                            "no_new_review_round": true,
+                            "no_pilot_expansion": true,
+                            "no_actions_ci": true,
+                            "full_checkout_python_executed": false,
+                            "independent_philosophy_accepted": false
                           }
                         }
                       }
@@ -805,6 +828,17 @@
               "evidence_limits": "Esteves PDF text only, Saunders indexed text only, Sticker Cambridge HTML; no Kant original edition images",
               "independent_acceptance": false,
               "no_actions_ci": true
+            },
+            "bader_2026_fundamental_will": {
+              "status": "OPEN_CONTEXT_ONLY",
+              "literature": "Ralf M. Bader, Morality Legality and Luck, Cambridge 2026 print/2025 online, full open HTML 7.1-7.4",
+              "contrast": "Kahn2026 first-proposition value derivation vs Bader duty motive can be a self-interest tie-break under bad Gesinnung",
+              "report_ref": "../05-audit/KAHN-BADER-2026-GOOD-WILL-GESINNUNG-MORAL-WORTH-AUDIT.md",
+              "main_pilot": "AA4:393-400 still ongoing; AA4:390 is preface context; AA6:401 1797",
+              "unproved": "whether good Gesinnung guarantees objective conformity under partial epistemic access, and G2 categorical authority",
+              "independent_acceptance": false,
+              "no_new_round": true,
+              "no_CI": true
             }
           },
           "contextual_scoundrel_motivation": "../05-audit/GIII-SCOUNDREL-NORMATIVE-PRIORITY-AND-ALLISON-DIACHRONIC.md",
