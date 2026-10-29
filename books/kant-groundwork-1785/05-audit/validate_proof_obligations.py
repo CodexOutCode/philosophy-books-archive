@@ -223,6 +223,27 @@ def inspect(data):
                 or fm.get("no_ci_actions") is not True
                 or fm.get("independent_review")!="not_passed"):
             errors.append("Finite means research misread as categorical moral validity, original-image proof or CI check")
+    # Beneficence must be adopted as an end, but no isolated helping
+    # token or maximal assistance automatically follows (AA4:430 / 6:390).
+    charity = r_b2.get("fourth_pass", {}).get("beneficence_supplement")
+    if charity:
+        if (charity.get("status")!="open"
+                or charity.get("scope")!="cross_scope_AA4:423_429-431_and_later_AA6:390"
+                or charity.get("data_ref")!="BENEFICENCE-RECIPROCITY-ADOPTION-APPLICATION.json"
+                or charity.get("offline_checker_ref")!="../05-audit/validate_beneficence_application.py"
+                or charity.get("logic_fixtures")!=14
+                or charity.get("negative_countervaluations")!=12
+                or charity.get("unresolved_bridges")!=7
+                or charity.get("original_1785_facsimile_checked") is not False
+                or charity.get("V008_original_dual_facs_checked") is not False
+                or charity.get("source_correction_retraction") is not False
+                or "remain independently unproven" not in charity.get("normativity","")
+                or "Python in full checkout NOT run" not in charity.get("validation_scope","")
+                or charity.get("no_pilot_scope_expansion") is not True
+                or charity.get("no_new_pass_round") is not True
+                or charity.get("no_Actions_CI_run") is not True
+                or charity.get("independent_philosophy_acceptance")!="not_passed"):
+            errors.append("beneficence adoption/latitude study overclaims moral authority, later Kant text or original witnesses")
     # R-B3: a truth-value counterexample only establishes non-entailment absent a bridge.
     r_b3 = next((p for h in hypotheses for p in h.get("proof_obligations", [])
                  if p.get("id") == "R-B3"), {})
