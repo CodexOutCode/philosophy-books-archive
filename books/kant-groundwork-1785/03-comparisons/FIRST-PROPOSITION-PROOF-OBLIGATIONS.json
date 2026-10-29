@@ -469,7 +469,16 @@
                           "no_1785_or_V008_D3_upgrade": true,
                           "no_CI_Actions": true,
                           "independent_philosophy_acceptance": "not_passed",
-                          "full_checkout_python_run": false
+                          "full_checkout_python_run": false,
+                          "conscience_subreview_2024": {
+                            "status": "OPEN",
+                            "report_ref": "../05-audit/CONSCIENCE-OBJECTIVE-ERROR-BLAME-MORAL-WORTH-DI-GIULIO-2024.md",
+                            "matrix_cases": 8,
+                            "model_ref": "INDIVIDUAL-REASONS-CONTRACT-VIRTUE-MORAL-WORTH-2026.json#conscience_subreview_2024",
+                            "no_new_review_pass": true,
+                            "not_independently_accepted": true,
+                            "no_actions_ci": true
+                          }
                         }
                       }
                     }
@@ -741,7 +750,23 @@
               "proposal": "good will unconditional goodness at AA4:393 may be Kant's unnumbered first proposition; action from duty is instance of good willing",
               "warning": "scholar candidate not author-numbered and not independently proved G2 or moral worth",
               "annotation_ref": "../02-annotations/pilot/KG-P002-duty-and-moral-worth.md",
-              "independent_acceptance": false
+              "independent_acceptance": false,
+              "conscience_di_giulio_2024": {
+                "status": "OPEN",
+                "scope": "Kant_AA4:390_393_398_400_with_1793_Religion_AA6:185_186_and_1797_MoM_AA6:401",
+                "report_ref": "../05-audit/CONSCIENCE-OBJECTIVE-ERROR-BLAME-MORAL-WORTH-DI-GIULIO-2024.md",
+                "source_scholarly": "Sara Di Giulio 2024 Cambridge publisher full open HTML Sections 1-5, NOT PDF",
+                "source_primary": "Kant AA4 original Akademie transcription, 1793 Religion 6:185-186 and 1797 MM 6:401 transcriptions only",
+                "author_scholar": "Samuel Kahn 2026 explicit W iff (C and D) in endnote 3; scholar position not an independently established Kant universal proof",
+                "case_matrix_ref": "INDIVIDUAL-REASONS-CONTRACT-VIRTUE-MORAL-WORTH-2026.json#conscience_subreview_2024",
+                "logic_cases": 8,
+                "independent_moral_acceptance": false,
+                "no_subjective_conscience_as_objective_correctness": true,
+                "no_blame_waiver_as_moral_worth": true,
+                "no_good_will_as_G2_deduction": true,
+                "no_1793_1797_as_1785_edition_image": true,
+                "no_CI_or_Github_Actions": true
+              }
             }
           },
           "contextual_scoundrel_motivation": "../05-audit/GIII-SCOUNDREL-NORMATIVE-PRIORITY-AND-ALLISON-DIACHRONIC.md",
