@@ -1,0 +1,185 @@
+{
+  "batch": "R07-B",
+  "scope": "Broad 1947 complete scanned review text; Popper 1947 radio 1992 indexed excerpt; Gottlieb 2008 full published essay",
+  "review_level": "provisional_scanned_text_not_visual_paginated",
+  "source_policy": "No attribution of unread review text or author consensus",
+  "claims": [
+    {
+      "id": "R07B-C01",
+      "focus": "Broad 自限知识范围：长篇摘要并非逐位哲学家全面裁断",
+      "anchor": "Broad S111 p256, first paragraph and whole review structure",
+      "claim": "Broad明言自己既不掌握所有时代哲学和历史背景，也无法在短篇书评逐个核全书，于是分成内容鸟瞰与写作计划执行度两部分。",
+      "reading": "一手书评确实从方法自省起步，所谓他对全书逐章最终判决必须受这一限制。",
+      "pressure": "后文强烈评价康德、中世纪哲学不能自动被推成‘他已逐句校全书’，更不可借Broad权威抹去Russell有价值的原始论证。",
+      "appraisal": "适合为我们R00审计建立‘评论人的能力边界’样例。",
+      "trigger": "核期刊扫描页眉及p256–264全文OCR；独立读者再检原评用词。",
+      "sources": [
+        "S111",
+        "S112"
+      ],
+      "layer": "scanned_review_text",
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R07B-C02",
+      "focus": "柏拉图的‘不诚实’与《巴门尼德篇》的自我批评：书内反证",
+      "anchor": "Broad S111 pp256–257, Plato and Parmenides review paragraphs",
+      "claim": "Broad对照Russell某处认为柏拉图极少诚实的激烈说法，以及另处赞其《巴门尼德篇》为自我批评的杰例。",
+      "reading": "同一本书不同章对同一作者的修辞是否自洽，是独立可核的‘内部冲突’方向。",
+      "pressure": "哲学家的某次深刻自我批评与整体推理中的政治宣传不必逻辑矛盾；应避免从两句强修辞直接推出Russell完全自相矛盾。",
+      "appraisal": "为R02新增跨章文本对照，而非只争辩政治好恶。",
+      "trigger": "核Russell Plato章原印p78/p127附近及Plato Parm.对应Stephanus定位。",
+      "sources": [
+        "S111",
+        "S112"
+      ],
+      "layer": "scanned_review_text",
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R07B-C03",
+      "focus": "阿奎那的世界无始可能性：Broad 不只争信仰",
+      "anchor": "Broad S111 pp257–258, Aquinas / De Aeternitate Mundi",
+      "claim": "Broad用阿奎那《论世界永恒》反例反驳‘专门辩护士’定性：阿奎那可在哲学上承认世界无始的可能，却基于启示信仰时间有始。",
+      "reading": "这是一条可定位到独立原著的论证结构，不是单纯教派偏袒。",
+      "pressure": "Broad自身对阿奎那可能更同情；只有核《论世界永恒》原拉丁和Russell相关章，才能判Russell有无充分承认这一区分。",
+      "appraisal": "R06对不同宗教哲学家的评价应采用同一‘原典最强读法’标准。",
+      "trigger": "对读De Aeternitate Mundi §§1–3原文和Russell Aquinas章原印。",
+      "sources": [
+        "S111",
+        "S112"
+      ],
+      "layer": "scanned_review_text",
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R07B-C04",
+      "focus": "康德错引的具体结构：借钱与虚假偿诺是两个行动准则",
+      "anchor": "Broad S111 p261, Kant paragraph; Russell S24 ethics p711; GMS AA4:422",
+      "claim": "Broad直指Russell把明知无法还却承诺还钱的个案错误改述成一切借钱都违反普遍法则；同段也批评罗素忽略《纯粹理性批判》先验分析的丰富论证。",
+      "reading": "正是R03-C06指出的错位，现有第二位同时代评论者的直接文本见证；戈特利布2008全文S09独立给出同一类反例。",
+      "pressure": "两评论者一致≠康德论证已被证明成功；应把‘Russell错误转述原命题’与‘康德普遍化论证是否有效’分开。Broad声称‘分析篇未触及’也需核Russell是否曾简述范畴。",
+      "appraisal": "建立‘批评者也有可能过度全称’的多方校勘规则。",
+      "trigger": "用康德GMS AA4:422德文、Russell1945初版Kant章和Broad p261扫描页核句子后确定可纠错等级。",
+      "sources": [
+        "S111",
+        "S112",
+        "S09",
+        "S24",
+        "S30"
+      ],
+      "layer": "scanned_review_and_full_modern_essay",
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R07B-C05",
+      "focus": "尼采篇得到强赞，但虚构佛陀思想仍应另行核查",
+      "anchor": "Broad S111 pp261–262, Nietzsche and imaginary Buddha dialogue",
+      "claim": "Broad称赞Russell对尼采的分析公正、能注意他不是民族主义者或简单反犹者；Broad又反对Russell给虚构佛陀安排的说法与他理解的佛教悲观哲学不符。",
+      "reading": "同一评论内给出优点与缺点，避免把‘赞尼采章’升级为‘其所有思想史细节毫无问题’。",
+      "pressure": "Broad对佛教思想的概括也要独立对照佛教原典传统，不能用其佛教形象充当释迦牟尼历史言论。",
+      "appraisal": "R04-C08的拟人对话文类、哲学立场和真实佛教概念需要三层分开。",
+      "trigger": "核Broad p261–262全文、Russell尼采末章及佛教苦谛/慈悲的一手合法可靠译本。",
+      "sources": [
+        "S111",
+        "S112",
+        "S42"
+      ],
+      "layer": "scanned_review_text",
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R07B-C06",
+      "focus": "1912 年柏格森旧论证被再版，罗素后来却承认詹姆斯的反分析",
+      "anchor": "Broad S111 p262, Bergson / William James transition",
+      "claim": "Broad指出Russell在柏格森章重用1912年的批评，却在随后的威廉·詹姆斯章赞同对早先认识结构的反思，认为本书存在时序不一致。",
+      "reading": "这是需按原论证年代与作品演变来读的史学‘版本滞后’问题，适合作R05中性一元论自我方法反审。",
+      "pressure": "早期反对柏格森的某一论证未必全部依赖后来被Russell放弃的区分；需指出具体哪个premise改变，而不能只凭时序断言整章反驳失效。",
+      "appraisal": "提醒在比较作者早晚理论时加发表年代和重印改写的时间轴。",
+      "trigger": "核1912 The Monist《The Philosophy of Bergson》与Russell1945/1946章页及詹姆斯原文。",
+      "sources": [
+        "S111",
+        "S112",
+        "S49"
+      ],
+      "layer": "scanned_review_text",
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R07B-C07",
+      "focus": "社会背景与哲学命题未形成清楚桥接：Broad的方法批判",
+      "anchor": "Broad S111 pp262–264, section (2) Plan of the Book",
+      "claim": "Broad先重述Russell的两种哲学问题及其社会条件区分，再称全书部分历史材料与具体论证只是并排放置，未充分解释其因果联系。",
+      "reading": "这与柏林S101的批评相呼应，但两人看重的例子和评审标准未必相同，不得计成代表性统计结论。",
+      "pressure": "罗素的自设方案也许是提供背景而非严格历史因果模型；评审需要区分编排、解释桥和确定因果三种不同目标。",
+      "appraisal": "R01的哲学社会史写作方法可用小样本‘历史背景→哲学命题→连接句’评测，而不主观宣布‘都没做到’。",
+      "trigger": "逐页抽样R01/R02/R03/R05/R06正文和Russell对应章节做双审连接矩阵。",
+      "sources": [
+        "S111",
+        "S112",
+        "S101"
+      ],
+      "layer": "scanned_review_and_transcript",
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R07B-C08",
+      "focus": "缺乏可核出处：Broad 对无注释通史的实质规范批评",
+      "anchor": "Broad S111 p264 last substantive paragraph",
+      "claim": "Broad批评Russell书中许多惊人断言与影射缺少足够文献出处，使读者难核语境及原作者；同时承认给巨著补完引用会增加篇幅。",
+      "reading": "他关注不是今天的引文格式，而是读者无法区分作者观点、概括与证据出处的结构风险。",
+      "pressure": "不能因现代引用规范倒推1945畅销通史应达到现代期刊的全部引注密度；但是具体大胆论断应有可追溯出处。",
+      "appraisal": "本项目源卡/证据分级/改判条件正是对此可审计的补救，仍非原版已完成。",
+      "trigger": "抽取R02/R03/R04各一条尖锐判断，追踪Russell文字→原典位置→最强善意解释。",
+      "sources": [
+        "S111",
+        "S112"
+      ],
+      "layer": "scanned_review_text",
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R07B-C09",
+      "focus": "波普尔广播开头是一份强烈赞誉，不能虚称所有评论家均为负面",
+      "anchor": "Popper S113 indexed 1992 English translation opening; S114 journal record, original 19 Jan1947 Austrian broadcast",
+      "claim": "波普尔认为由本身富创造力的大哲学家书写哲学史在当时罕见，特别赞扬罗素的清晰、幽默与兼具哲学创作的经验。",
+      "reading": "这为柏林和Broad的审慎评判提供另一个真实1947观点方向，但其被看见的**只是索引节录与开头**，不是广播德文原件或全部1992英译页。",
+      "pressure": "赞美开篇并不能推出Popper认可罗素每个哲学章节；‘广播长度有限’也影响了可比性。",
+      "appraisal": "接受史应按作者、时间、语境、体裁、文本可见度分类，不能以评论人数替代观点细节。",
+      "trigger": "合法核1992 Russell 12(1)19–21整篇英译和德语11–13原稿、1947播出档案。",
+      "sources": [
+        "S113",
+        "S114"
+      ],
+      "layer": "indexed_contemporary_excerpt",
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R07B-C10",
+      "focus": "2008戈特利布与Broad独立指出康德借款错位，却对讽刺写法持较宽容态度",
+      "anchor": "Gottlieb S09 author-hosted full 2008 essay lines30–42 and Broad S111 p261",
+      "claim": "戈特利布承认Russell写法活泼并往往能吸引读者查原典，同时认为‘普通借款’与‘虚假许诺还款’的混淆不是单纯玩笑。",
+      "reading": "Gottlieb的作者网站是**现代完整论文**，不是1947同时代证词；与Broad的原评一致只说明两人的具体判断可被并列检验。",
+      "pressure": "两份批评的独立性和所据康德版本尚待核对，不应把评论家人数当作证明康德理论完全成立。",
+      "appraisal": "一方面坚持文笔与通俗性的价值，另一方面把虚构/压缩错误定位到康德具体行动准则。",
+      "trigger": "对照R03-C06的AA4:422与Russell实印，评估是否需要区分笔误/夸张/系统性失真。",
+      "sources": [
+        "S09",
+        "S111",
+        "S30"
+      ],
+      "layer": "full_modern_essay_and_scanned_1947",
+      "status": "provisional",
+      "independent_review": false
+    }
+  ]
+}

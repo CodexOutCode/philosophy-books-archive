@@ -440,5 +440,49 @@ class ValidatorTests(unittest.TestCase):
 
 
 
+    def test_r07b_misidentified_popper_text_rejected(self):
+        with tempfile.TemporaryDirectory() as folder:
+            dest=Path(folder)/"repo"
+            shutil.copytree(ROOT,dest,ignore=shutil.ignore_patterns(".git","__pycache__"))
+            path=dest/"02-annotations/R07-broad-popper-claims.json"
+            data=json.loads(path.read_text(encoding="utf-8"))
+            case=next(x for x in data["claims"] if x["layer"]=="indexed_contemporary_excerpt")
+            case["sources"]=["S113"]
+            path.write_text(json.dumps(data,ensure_ascii=False),encoding="utf-8")
+            self.assertTrue(any("R07B Popper excerpt mislabeled" in s for s in validate(dest)))
+
+    def test_r07b_rejects_fake_visual_collation(self):
+        with tempfile.TemporaryDirectory() as folder:
+            dest=Path(folder)/"repo"
+            shutil.copytree(ROOT,dest,ignore=shutil.ignore_patterns(".git","__pycache__"))
+            path=dest/"05-audit/R07B-ASSERTION-LEDGER.json"
+            data=json.loads(path.read_text(encoding="utf-8"))
+            data["broad_page_images_visually_collated"]=True
+            path.write_text(json.dumps(data,ensure_ascii=False),encoding="utf-8")
+            self.assertTrue(any("R07B forged provenance" in s for s in validate(dest)))
+
+    def test_r07b_rejects_ledger_drift(self):
+        with tempfile.TemporaryDirectory() as folder:
+            dest=Path(folder)/"repo"
+            shutil.copytree(ROOT,dest,ignore=shutil.ignore_patterns(".git","__pycache__"))
+            path=dest/"05-audit/R07B-ASSERTION-LEDGER.json"
+            data=json.loads(path.read_text(encoding="utf-8"))
+            data["items"][0]["evidence_layer"]="metadata_only"
+            path.write_text(json.dumps(data,ensure_ascii=False),encoding="utf-8")
+            self.assertTrue(any("R07B evidence ledger drift" in s for s in validate(dest)))
+
+    def test_r07b_kant_backlink_required(self):
+        with tempfile.TemporaryDirectory() as folder:
+            dest=Path(folder)/"repo"
+            shutil.copytree(ROOT,dest,ignore=shutil.ignore_patterns(".git","__pycache__"))
+            path=dest/"02-annotations/R03-kant-claims.json"
+            data=json.loads(path.read_text(encoding="utf-8"))
+            case=next(x for x in data["claims"] if x["id"]=="R03-C06")
+            case["source_ids"].remove("S111")
+            path.write_text(json.dumps(data,ensure_ascii=False),encoding="utf-8")
+            self.assertTrue(any("R07B Kant 4:422 backlink missing" in s for s in validate(dest)))
+
+
+
 if __name__ == "__main__":
     unittest.main()

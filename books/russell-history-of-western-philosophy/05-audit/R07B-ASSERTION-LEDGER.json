@@ -1,0 +1,127 @@
+{
+  "batch": "R07-B",
+  "broad_review_text_extracted_read": true,
+  "broad_page_images_visually_collated": false,
+  "popper_1992_full_translation_read": false,
+  "all_1946_48_review_full_text_checked": false,
+  "independent_review": false,
+  "items": [
+    {
+      "id": "R07B-C01",
+      "status": "provisional",
+      "source_ids": [
+        "S111",
+        "S112"
+      ],
+      "evidence_layer": "scanned_review_text",
+      "original_review_page_image_checked": false,
+      "independent_review": false
+    },
+    {
+      "id": "R07B-C02",
+      "status": "provisional",
+      "source_ids": [
+        "S111",
+        "S112"
+      ],
+      "evidence_layer": "scanned_review_text",
+      "original_review_page_image_checked": false,
+      "independent_review": false
+    },
+    {
+      "id": "R07B-C03",
+      "status": "provisional",
+      "source_ids": [
+        "S111",
+        "S112"
+      ],
+      "evidence_layer": "scanned_review_text",
+      "original_review_page_image_checked": false,
+      "independent_review": false
+    },
+    {
+      "id": "R07B-C04",
+      "status": "provisional",
+      "source_ids": [
+        "S111",
+        "S112",
+        "S09",
+        "S24",
+        "S30"
+      ],
+      "evidence_layer": "scanned_review_and_full_modern_essay",
+      "original_review_page_image_checked": false,
+      "independent_review": false
+    },
+    {
+      "id": "R07B-C05",
+      "status": "provisional",
+      "source_ids": [
+        "S111",
+        "S112",
+        "S42"
+      ],
+      "evidence_layer": "scanned_review_text",
+      "original_review_page_image_checked": false,
+      "independent_review": false
+    },
+    {
+      "id": "R07B-C06",
+      "status": "provisional",
+      "source_ids": [
+        "S111",
+        "S112",
+        "S49"
+      ],
+      "evidence_layer": "scanned_review_text",
+      "original_review_page_image_checked": false,
+      "independent_review": false
+    },
+    {
+      "id": "R07B-C07",
+      "status": "provisional",
+      "source_ids": [
+        "S111",
+        "S112",
+        "S101"
+      ],
+      "evidence_layer": "scanned_review_and_transcript",
+      "original_review_page_image_checked": false,
+      "independent_review": false
+    },
+    {
+      "id": "R07B-C08",
+      "status": "provisional",
+      "source_ids": [
+        "S111",
+        "S112"
+      ],
+      "evidence_layer": "scanned_review_text",
+      "original_review_page_image_checked": false,
+      "independent_review": false
+    },
+    {
+      "id": "R07B-C09",
+      "status": "provisional",
+      "source_ids": [
+        "S113",
+        "S114"
+      ],
+      "evidence_layer": "indexed_contemporary_excerpt",
+      "original_review_page_image_checked": false,
+      "independent_review": false
+    },
+    {
+      "id": "R07B-C10",
+      "status": "provisional",
+      "source_ids": [
+        "S09",
+        "S111",
+        "S30"
+      ],
+      "evidence_layer": "full_modern_essay_and_scanned_1947",
+      "original_review_page_image_checked": false,
+      "independent_review": false
+    }
+  ]
+}

@@ -1001,6 +1001,51 @@
       "read_scope": "Routledge marketing excerpt of Isaiah Berlin's final praise; 1996 Routledge edition metadata",
       "supports": "Selective reception quote in commercial edition is verifiable",
       "does_not_support": "Promotional selection is NOT independent proof Berlin endorsed every argument in Russell"
+    },
+    {
+      "id": "S111",
+      "type": "C_D_Broad_1947_journal_review_scanned_text",
+      "url": "https://www.stafforini.com/broad/Broad%20-%20Review%20of%20Russell%27s%20A%20history%20of%20Western%20philosophy.pdf",
+      "access": "full_nine_page_text_extraction_read_visual_screenshot_attempt_failed",
+      "read_scope": "C. D. Broad, Philosophy 22(83), 1947, pp256–264. Nine-page scan parsed text including sections (1) Ground Covered and (2) Plan of the Book; inspected textual excerpts p256–264; screenshot via web image view failed after redirect",
+      "supports": "Broad's actual positions on Plato, Aquinas, Kant borrowing misstatement, Nietzsche, Bergson, method and absent references",
+      "does_not_support": "Visual page-to-text collation and author handwritten original not completed; review positions are arguments, not automatically proven facts"
+    },
+    {
+      "id": "S112",
+      "type": "publisher_primary_bibliographic_record",
+      "url": "https://www.cambridge.org/core/journals/philosophy/article/abs/history-of-western-philosophy-and-its-connection-with-political-and-social-circumstances-from-the-earliest-times-to-the-present-day-by-bertrand-russell-pp-xxiii-895-simon-and-schuster-new-york/80A35E8BEB6AA977E3AF43AF448DDBE8",
+      "access": "official_metadata_read",
+      "read_scope": "Cambridge Philosophy 22(83) Nov1947 pp256–264 C.D. Broad, DOI 10.1017/S0031819100005726",
+      "supports": "Author/date/pages and identity of reviewed book, distinct from Broad's other 1947 review of a Russell anthology",
+      "does_not_support": "Publisher page itself has no review body; bibliographic entry alone cannot establish Broad's argument"
+    },
+    {
+      "id": "S113",
+      "type": "Popper_1947_radio_review_1992_English_excerpt",
+      "url": "https://philpapers.org/browse/russell-history-of-western-philosophy/",
+      "access": "extended_indexed_excerpt_read",
+      "read_scope": "Karl Popper 19 Jan1947 Austrian broadcast, I. Grattan-Guinness translation in Russell 12(1) 1992 pp19–21, visible opening and opening of second paragraph",
+      "supports": "Popper's explicit early high praise, distinction between creative philosopher and historical survey writer, acknowledgment of social-history aim",
+      "does_not_support": "Not complete original German radio transcript or all 1992 English pages; later inferred praise beyond indexed excerpts requires separate witness"
+    },
+    {
+      "id": "S114",
+      "type": "Popper_broadcast_peer_review_bibliography",
+      "url": "https://philpapers.org/rec/POPBRO-6",
+      "access": "bibliographic_metadata_read",
+      "read_scope": "Popper Broadcast Review of History of Western Philosophy, Russell 12(1) (1992) 19–21, DOI10.15173/russell.v12i1.1816",
+      "supports": "1992 journal publication bibliography of 1947 broadcast",
+      "does_not_support": "Does not by itself establish positions beyond text actually visible in S113"
+    },
+    {
+      "id": "S115",
+      "type": "Waseda_Russell_reception_bibliography",
+      "url": "https://russell-j.com/RCAT-32.HTM",
+      "access": "bibliography_sections_read",
+      "read_scope": "Waseda Russell documents catalog listing contemporaneous reviews by Berlin, Boas, Ratner and others, publication venues and page references",
+      "supports": "Broader sampling frame of contemporary reception and distinctions of separate reviews/editions",
+      "does_not_support": "Catalog does not reproduce or validate text and opinions of each reviewer"
     }
   ]
 }

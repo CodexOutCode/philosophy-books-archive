@@ -131,14 +131,16 @@
       "primary_findings": "康德在 GMS 4:422 明确分别用自毁原则和虚假还款许诺做检验；借钱本身不等于虚假允诺。其自杀检验可受强批评，但不是未曾给出理由。",
       "strongest_reading": "罗素要求道德规则给出充分的实质行动判断，并质疑纯形式检验的充分性；这是有价值的伦理学反诘。",
       "logical_pressure": "不能以“我希望人人也自杀”代替康德对行动准则的具体动机/自然法普遍化；还须区分“案例论证失败”与“没有案例论证”。",
-      "historical_pressure": "Groundwork 4:421–429 不属于《纯粹理性批判》A/B页；自杀研究涉及困难心理情境，正文只作哲学论证，不给现实行为指导。",
+      "historical_pressure": "Groundwork 4:421–429 不属于《纯粹理性批判》A/B页；自杀研究涉及困难心理情境，正文只作哲学论证，不给现实行为指导。；新增当代Broad1947直接书评p261和2008 Gottlieb作者官网全文，均指出‘虚假承诺还款’误缩为‘借款’，但两评论不自动替代康德AA原典对照。",
       "positive_appraisal": "抓住形式主义与道德实践可操作性的紧张，不应因论证举例欠精确而丢弃。",
-      "revision_trigger": "读 GMS 4:422 德文及各版本合法译本、相关当代反驳，判定康德的自杀论证是否充分。",
+      "revision_trigger": "读 GMS 4:422 德文及各版本合法译本、相关当代反驳，判定康德的自杀论证是否充分。；并核Broad1947p261扫描文本与Gottlieb2008具体区别，避免从两评论的同意推断康德形式伦理必然成功。",
       "source_ids": [
         "S24",
         "S30",
         "S33",
-        "S34"
+        "S34",
+        "S09",
+        "S111"
       ],
       "status": "provisional",
       "speaker": "Russell as commentator/critic; Kant as primary thinker; secondary interpreters separately identified",

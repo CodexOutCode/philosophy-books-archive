@@ -6,7 +6,7 @@
 
 ## 直接进入成果
 
-- [分书阅读路线](READING-ROUTE.md)：按 R01–R05 选择主题阅读；研究卡不是全书覆盖率。
+- [分书阅读路线](READING-ROUTE.md)：按 R01–R07 选择主题阅读；研究卡不是全书覆盖率。
 - [R01：罗素的哲学史方法（7 卡）](02-annotations/R01-method-dossier.md) · [机器可读](02-annotations/R01-method-claims.json)。
 - [R02：柏拉图（7 卡）](02-annotations/R02-plato.md) · [罗素/柏拉图交叉定位](03-comparisons/R02-PLATO-CROSSWALK.md)。
 - [R03：康德（10 卡）](02-annotations/R03-kant.md) · [A/B/AA 对读索引](03-comparisons/R03-KANT-CROSSWALK.md)。
@@ -18,6 +18,7 @@
 - [R06-B：安萨里第17论（3卡）](02-annotations/R06-ghazali.md) · [译本审计](05-audit/R06B-ACCESS-LOG.md)。
 - [R06-C：伊本·西那阿文原典（7卡）](02-annotations/R06-avicenna.md) · [推理图](03-comparisons/R06-AVICENNA-ARGUMENT-GRAPH.md)。
 - [R07-A：1947柏林评论及接受史（8卡）](02-annotations/R07-reception.md) · [评论来源级别](03-comparisons/R07-REVIEW-WITNESS-MATRIX.md)。
+- [R07-B：Broad1947九页书评与Popper广播节录（10卡）](02-annotations/R07-broad-popper.md) · [评论层级对照](03-comparisons/R07B-BROAD-RECEPTION-CROSSWALK.md)。
 
 ## 控制与证据
 
@@ -26,6 +27,6 @@
 - [双原典比较方法](03-comparisons/METHOD.md) · [批判鉴赏评估表](03-comparisons/critical-appreciation/APPRAISAL-RUBRIC.md) · [学术接受史](03-comparisons/reception/RECEPTION-PROTOCOL.md)。
 - [审计](05-audit/PR-SAFETY.md) · [R03 证据层级表](05-audit/R03-ASSERTION-LEDGER.json) · [迁移说明](05-audit/MIGRATION-LOG.md)。
 
-**状态**：R00 研究结构 + R01 七卡 + R02 七卡 + R03 十卡 + R04 八卡 + R05-A 八卡 + R05-B 六卡 + R05-C 八卡 + R06-A 八卡 + R06-B 三卡 + R06-C 七卡 + R07-A 八卡，全部是可追溯的 `provisional` 研究成果；没有完成 1945 年第一印次逐页校勘、康德 A/B/AA 原印页核证、全书分析或独立学术验收。原典整本与现代版权材料不入仓。
+**状态**：R00 研究结构 + R01 七卡 + R02 七卡 + R03 十卡 + R04 八卡 + R05-A 八卡 + R05-B 六卡 + R05-C 八卡 + R06-A 八卡 + R06-B 三卡 + R06-C 七卡 + R07-A 八卡 + R07-B 十卡，全部是可追溯的 `provisional` 研究成果；没有完成 1945 年第一印次逐页校勘、康德 A/B/AA 原印页核证、全书分析或独立学术验收。原典整本与现代版权材料不入仓。
 
 [本地测试](tools/validate_repo.py)用于机械一致性，**测试通过不等于论证成立**。`books/README.md` 由另一个尚未合并的 PR #37 维护，本迁移批次故意不改。

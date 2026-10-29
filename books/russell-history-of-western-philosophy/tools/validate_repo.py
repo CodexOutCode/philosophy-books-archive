@@ -489,6 +489,59 @@ def validate(root: Path = ROOT) -> list[str]:
                 if x.get("status")!="provisional" or x.get("original_journal_facsimile_checked") is not False or x.get("independent_review") is not False:
                     errors.append(f"R07 falsely certified claim: {x.get('id')}")
 
+    # R07-B: scanned Broad review, Popper indexed excerpt and later Gottlieb essay are distinct source layers.
+    r07b_path = root / "02-annotations/R07-broad-popper-claims.json"
+    r07b_ledger = root / "05-audit/R07B-ASSERTION-LEDGER.json"
+    if r07b_path.is_file():
+        r07b_items = read_json(r07b_path).get("claims", [])
+        r07b_ids = [x.get("id") for x in r07b_items]
+        if not r07b_items or len(r07b_ids) != len(set(r07b_ids)):
+            errors.append("R07B missing or duplicate claim IDs")
+        for item in r07b_items:
+            cid = item.get("id")
+            if not isinstance(cid,str) or not re.fullmatch(r"R07B-C[0-9]{2}",cid):
+                errors.append(f"R07B invalid ID: {cid}")
+            if item.get("status") != "provisional" or item.get("independent_review") is not False:
+                errors.append(f"R07B unsupported status promotion: {cid}")
+            if item.get("layer") not in {"scanned_review_text","scanned_review_and_full_modern_essay",
+                                          "scanned_review_and_transcript","indexed_contemporary_excerpt",
+                                          "full_modern_essay_and_scanned_1947"}:
+                errors.append(f"R07B source level invalid: {cid}")
+            ids = item.get("sources", [])
+            if not set(ids).issubset(source_ids):
+                errors.append(f"R07B missing sources: {cid}")
+            if item.get("layer") == "indexed_contemporary_excerpt" and not {"S113","S114"}.issubset(ids):
+                errors.append(f"R07B Popper excerpt mislabeled: {cid}")
+            if item.get("layer") != "indexed_contemporary_excerpt" and "S111" not in ids:
+                errors.append(f"R07B Broad review witness missing: {cid}")
+            for field in ("focus","anchor","claim","reading","pressure","appraisal","trigger"):
+                if not item.get(field):
+                    errors.append(f"R07B missing {field}: {cid}")
+        if not r07b_ledger.is_file():
+            errors.append("R07B missing audit ledger")
+        else:
+            a = read_json(r07b_ledger)
+            items = a.get("items", [])
+            keys = [x.get("id") for x in items]
+            if len(keys) != len(set(keys)) or set(keys) != set(r07b_ids):
+                errors.append("R07B ledger must map 1:1")
+            for field in ("broad_page_images_visually_collated","popper_1992_full_translation_read",
+                          "all_1946_48_review_full_text_checked","independent_review"):
+                if a.get(field) is not False:
+                    errors.append(f"R07B forged provenance: {field}")
+            by_id = {x.get("id"):x for x in r07b_items}
+            for item in items:
+                k = item.get("id")
+                if item.get("status") != "provisional" or item.get("original_review_page_image_checked") is not False or item.get("independent_review") is not False:
+                    errors.append(f"R07B unearned peer review: {k}")
+                if by_id.get(k,{}).get("layer") != item.get("evidence_layer") or set(by_id.get(k,{}).get("sources",[])) != set(item.get("source_ids",[])):
+                    errors.append(f"R07B evidence ledger drift: {k}")
+        kant_file = root / "02-annotations/R03-kant-claims.json"
+        if kant_file.is_file():
+            kcard = next((x for x in read_json(kant_file).get("claims",[]) if x.get("id")=="R03-C06"),{})
+            if not {"S09","S111"}.issubset(kcard.get("source_ids", [])):
+                errors.append("R07B Kant 4:422 backlink missing")
+
     for md in root.rglob("*.md"):
         if ".git" in md.parts:
             continue

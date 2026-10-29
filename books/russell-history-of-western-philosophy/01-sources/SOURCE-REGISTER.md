@@ -81,3 +81,9 @@ S91–S96后世编辑阿文I.5 p39/p41、I.6 p49–51、I.7 p56；S97 SEP 2026�
 ## R07-A：原始接受史书评与元数据分层（2026-10-29）
 
 S101是1947 Isaiah Berlin《Mind》评论的**第三方长篇文字转录**实际选段阅读；S102牛津官方目录核期/作者/页码；S103不同短节本仅目录；S104 Sabine1946 AHR、S105 Janzen1946 APSR、S106 Roberts1948 Isis仅元数据；S107/S108 Willis2024只摘要；S109 Wahl2026仅索引摘要，直接下载拒访；S110 Routledge只摘柏林赞语。**尚不能宣“所有评论者观点都已审查”**。参见[R07访问日志](../05-audit/R07-ACCESS-LOG.md)。
+
+## R07-B：第二位早期评论家Broad全文文本层与Popper广播节录（2026-10-29）
+
+**S111**：C. D. Broad《Philosophy》22(83),1947,256–264九页扫描可读全文文本；**截图受重定向阻碍，页图未目视完全校对**。S112 Cambridge 官方期刊元数据；S113 Karl Popper1947广播于1992英译的**索引节录**；S114 1992期刊记录，非实读全稿；S115 Waseda评论清单（目录）。S09 Gottlieb2008作者网站全文HTML已读且继续作为现代研究对照。
+
+[R07-B具体访问边界](../05-audit/R07B-ACCESS-LOG.md)｜[R07-B源层级矩阵](../03-comparisons/R07B-BROAD-RECEPTION-CROSSWALK.md)。这批已突破“只有Berlin一个当代评论”的瓶颈，但无法把Popper开头或其他只读书目的人物意见当完整全文。
