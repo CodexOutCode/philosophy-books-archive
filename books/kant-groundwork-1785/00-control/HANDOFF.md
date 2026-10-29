@@ -1,5 +1,13 @@
 # 接手说明｜当前阶段
 
+## 2026-10-29 最新真实断点续连｜G₂论证**目标**争议：Esteves2024 葡文期刊全文文本 / Saunders2024 公开索引 / Sticker2014 全文复核
+
+- **核心变化不是重读老GIII，而是新增真正分歧**：[Esteves2024](https://periodicos.sbu.unicamp.br/ojs/index.php/kant/article/view/8678829) *Kant e-prints* 葡文22页PDF**全文可检索文本**已读取，特别§1、印14–21：自由有外部/内部意义，作者释义区分立法`Wille`与执行`Willkür`；他**反对**简单将AA4:450写作双向推论的逻辑循环，改问为什么**有限、不自然完全善的意志仍受Sollen命令**。PDF网页`screen`多次超时，**没有视觉截图页图验证**，不得假报。与此竞争，[Saunders2024](https://www.tandfonline.com/doi/full/10.1080/0020174X.2021.1997798) *Inquiry* 67(9) 2902–2929（网络先发2021）**出版商检索可得长篇正文索引和§7结论、打开HTML403；非确认通读全文**，作者为“实践视己自由”的合理性而非从零证明道德法则辩护。此前[Sticker2014](https://www.cambridge.org/core/journals/hegel-bulletin/article/how-can-common-rational-capacities-confirm-the-correctness-of-the-deduction-in-groundwork-iiiand-why-does-it-matter/19E1BA13EF4EF015FD749C2218C3C2F5) Cambridge开放HTML已实际读过，本轮复核其高价值承认不等于**无条件命令**的反方，不冒充首次取得。
+- **作者本人原典的真实界限**：AA4:447自律相互性及综合命题需第三中介，448实践上预设自由，449问为什么必须服从，450循环**嫌疑**，453–454双立场引入有限主体`Sollen`，459/461实践确信与理论机制不等价。全部[学院版德文在线](https://korpora.org/kant/aa04/450.html)直接读过；1785初版影像及V008第80印页双版均未补证D3。
+- **已真正提交**：[三方论证目标审计](../05-audit/GIII-DEDUCTION-TARGET-ESTEVES-SAUNDERS-STICKER-2026.md)、[六种哲学成功目标+14布尔关系/12有效反赋值/八项OPEN规范桥/五来源等级](../03-comparisons/GIII-DEDUCTION-TARGET-COMPETING-INTERPRETATIONS-2026.json)及[stdlib离线验证器](../05-audit/validate_giii_deduction_targets_2026.py)。已直接从GitHub远端原JSON**JS全真值枚举14/14，12/12反赋值通过**；**完整checkout Python尚未执行，无Actions/CI**。另将新结论回链到原有GIII总审计和Sticker恶棍研究，**没有重复开项目**。
+- **主状态/连续研究路径**：R-B2原有第四轮的`giii_supplement.target_reassessment_2026`及G-B2原有第四轮的`giii_target_reassessment_2026`已挂证据（父validator对节点丢失fail closed）。独立哲学验证**0/7**；旧首轮7/7、二轮4/7、三轮3/7、四轮2/7不动。下一连续审题：要求三位解释分别证明自己**所称的“演绎成功”目标**，再判断哪些目标真正足以回答G₂无条件优先性；重点检验“有限意志如何受命令”与“理知世界为何规范优先”的双桥，而不是反复生成无独立规范效力的逻辑题。不需作者人工批准，保持PR#38 Draft，绝不启用/触发Actions CI。
+
+
 ## 2026-10-29 最新断点续研｜客观义务、主观良心与特殊道德价值：Kahn2026 / Di Giulio2024
 
 - **真正新增的直接原典**：1785《奠基》[AA4:390.04–08](https://korpora.org/kant/aa04/390.html)已区分**客观合乎道德法则(C)**与**为了道德法则行动(D)**；主KG-P002 [AA4:393/397–400](https://korpora.org/kant/aa04/398.html)保留善良意志、同情、行动结果与动机不同语义。**1793《宗教》**[AA6:185–186](https://korpora.org/kant/aa06/186.html)把某行为正误的客观判断与良心是否审慎自审区分，审判异端而杀人的案例驳斥“我主观确信就能无罪”；**1797《道德形而上学》**[AA6:401](https://korpora.org/kant/aa06/401.html)明确客观义务判断可以出错，严格的主观良心判断是“我是否真作了审慎检验”，就已真正按良心行事的罪责/无罪责而言不可继续提出相同要求，另负有培养良心间接义务。**这些皆数字德文转录，AA6不是1785原版见证。**
