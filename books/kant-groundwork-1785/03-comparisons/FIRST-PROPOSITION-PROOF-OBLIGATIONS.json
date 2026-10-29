@@ -244,6 +244,34 @@
                   "no_Github_Actions_CI": true,
                   "philosophy_acceptance": "not_passed"
                 }
+              },
+              "target_reassessment_2026": {
+                "status": "OPEN",
+                "scope": "AA4:393-400_main_GIII_446-461_context_only_not_new_review",
+                "report_ref": "../05-audit/GIII-DEDUCTION-TARGET-ESTEVES-SAUNDERS-STICKER-2026.md",
+                "model_ref": "GIII-DEDUCTION-TARGET-COMPETING-INTERPRETATIONS-2026.json",
+                "validator_ref": "../05-audit/validate_giii_deduction_targets_2026.py",
+                "evidence": "Esteves 2024 22pp Portuguese publisher PDF extracted text, page images timeout; Saunders Inquiry2024 publisher indexed long excerpts but direct HTML 403; Sticker 2014 Cambridge full HTML re-read; Kant AA4 digital German not first edition print",
+                "distinct_targets": [
+                  "good_will_value",
+                  "practical_freedom_presupposition",
+                  "autonomy_reciprocity",
+                  "finite_imperfect_will_ought",
+                  "unconditional_normative_priority",
+                  "motivational_mechanism"
+                ],
+                "scholar_disagreement": "Esteves rejects simplistic logical circularity and focuses finite Sollen; Saunders defends freedom entitlement not independent law proof; Sticker common reason partially confirms but higher worth != categorical priority",
+                "formulas": 14,
+                "real_counterexamples": 12,
+                "conditional_formal_validity": 2,
+                "open_philosophical_bridges": 8,
+                "graded_sources": 5,
+                "no_main_pilot_expansion": true,
+                "no_fifth_review_round": true,
+                "no_original_1785_page_or_V008_D3": true,
+                "no_actions_ci": true,
+                "full_checkout_python_run": false,
+                "independent_philosophy_acceptance": "not_passed"
               }
             },
             "ful_joint_willing_review": {
@@ -767,6 +795,16 @@
                 "no_1793_1797_as_1785_edition_image": true,
                 "no_CI_or_Github_Actions": true
               }
+            },
+            "giii_target_reassessment_2026": {
+              "status": "OPEN_context_not_new_round",
+              "report_ref": "../05-audit/GIII-DEDUCTION-TARGET-ESTEVES-SAUNDERS-STICKER-2026.md",
+              "model_ref": "GIII-DEDUCTION-TARGET-COMPETING-INTERPRETATIONS-2026.json",
+              "bridge": "G2 objective unconditional normative priority not independently established by reciprocity or relative rational value",
+              "different_from_Kahn_value_thesis": true,
+              "evidence_limits": "Esteves PDF text only, Saunders indexed text only, Sticker Cambridge HTML; no Kant original edition images",
+              "independent_acceptance": false,
+              "no_actions_ci": true
             }
           },
           "contextual_scoundrel_motivation": "../05-audit/GIII-SCOUNDREL-NORMATIVE-PRIORITY-AND-ALLISON-DIACHRONIC.md",
