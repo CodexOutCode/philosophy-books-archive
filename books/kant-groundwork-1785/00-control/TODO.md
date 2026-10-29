@@ -63,6 +63,10 @@
 
 **本批已实际推进**：读Byrne2025 Wiley开放HTML（§1–2、5–9、结论，非PDF），其§8明确允许**紧急对应确定B且无替代出资时，远程捐款与救援人员构成共同救B**，但普通资金池“平均每笔能救一人”不自动说明个体生命的实际反事实差或个别严格救助身份；Nefsky/Tenenbaum2026§8回读并加入其**普通慈善捐款边际关键性的完整证明不在本篇范围**的自述限制。2024工作论文只机构书目（PDF404）、Routledge章节仅摘要（正文403）、“Unruly Rescue”2025仅PhilPapers摘要，与2026同一作者不可当多组独立全文。成果[全文专审](../05-audit/POND-DONATION-CAUSAL-ROLE-BYRNE-NEFSKY-2025-2026.md)、[6个**虚构**受益人/替代/交付因果场景、18命题关系与16反例](../03-comparisons/POND-DONATION-COUNTERFACTUAL-ROLE-2026.json)、[离线Python验证器](../05-audit/validate_pond_donation_counterfactual.py)，已加入R-B2第四轮子模型；**从远端原JSON使用JS真实穷举18/18及16/16证人反赋值，完整checkout Python脚本未执行**。下一TODO仍自动追问`实际个体关键⇒规范必须援助`和`共同援助角色⇒特定有向请求权`的独立桥，必须明确资金池数据只是toy假设。KG-P002不扩页、独立哲学验收0/7、V008仍D1、PR Draft，不跑Actions/CI，不需签字同意。
 
+### 2026-10-29 已执行｜集体救援义务的“集团→个人”传递检验：Mellor2025／Asker2023
+
+**主研究成果已写入仓库**：[学术争论审计](../05-audit/COLLECTIVE-RESCUE-NO-TRANSMISSION-MELLOR-ASKER-2025.md)、[8协调世界/16逻辑关系和14反模型/8开放桥](../03-comparisons/COLLECTIVE-RESCUE-JOINT-OUGHT-INDIVIDUAL-REASONS-2026.json)、[离线检查器](../05-audit/validate_collective_rescue_transmission.py)。Mellor2025 Wiley**开放全文HTML§1–7**真正反驳从共同义务自动推成员应做乃至可推翻理由；支持承诺、结果和共同商议等**独立理由可能存在**。Asker2023 Springer**开放全文HTML§1–8**用理由分量/跨情形适用/行动类型与目标关联批判Nefsky早期Helping Account；**Nefsky2017本轮出版商仅摘要**、内容回核为Asker转引，不声称Nefsky原文阅读全文。两篇的PDF图像没看。把手术仅切开、仅缝合、有/无医生配合远程资助这8个虚构世界的`PART_A & PART_B -> SURVIVAL`做了实际原JSON独立JS核对，并独立枚举16/16布尔关系、14/14反赋值；Python完整checkout未运行，**不启用CI**。旧R-B2第四轮仅内嵌附录，不增第五轮/主试验范围，哲学独审0/7，V008印80仍D1。接下来沿同一TODO审查`IND_NORM`不同来源：承诺/受委托角色/实际可安全合作/积极仁爱原则与独立请求权。
+
 ## 固定首轮终点
 
 首轮终点是 KG-01 至 KG-04 中的“底本方案可复核 + AA 4:393–400 有界微试验 + 最小可用图谱规范 + 独立审查”。随后以第二部分公式关系做一次方法压力测试，再决定是否扩展全书。
