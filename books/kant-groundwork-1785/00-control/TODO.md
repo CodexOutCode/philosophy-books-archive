@@ -67,6 +67,10 @@
 
 **主研究成果已写入仓库**：[学术争论审计](../05-audit/COLLECTIVE-RESCUE-NO-TRANSMISSION-MELLOR-ASKER-2025.md)、[8协调世界/16逻辑关系和14反模型/8开放桥](../03-comparisons/COLLECTIVE-RESCUE-JOINT-OUGHT-INDIVIDUAL-REASONS-2026.json)、[离线检查器](../05-audit/validate_collective_rescue_transmission.py)。Mellor2025 Wiley**开放全文HTML§1–7**真正反驳从共同义务自动推成员应做乃至可推翻理由；支持承诺、结果和共同商议等**独立理由可能存在**。Asker2023 Springer**开放全文HTML§1–8**用理由分量/跨情形适用/行动类型与目标关联批判Nefsky早期Helping Account；**Nefsky2017本轮出版商仅摘要**、内容回核为Asker转引，不声称Nefsky原文阅读全文。两篇的PDF图像没看。把手术仅切开、仅缝合、有/无医生配合远程资助这8个虚构世界的`PART_A & PART_B -> SURVIVAL`做了实际原JSON独立JS核对，并独立枚举16/16布尔关系、14/14反赋值；Python完整checkout未运行，**不启用CI**。旧R-B2第四轮仅内嵌附录，不增第五轮/主试验范围，哲学独审0/7，V008印80仍D1。接下来沿同一TODO审查`IND_NORM`不同来源：承诺/受委托角色/实际可安全合作/积极仁爱原则与独立请求权。
 
+### 2026-10-29 断点续连完成｜个人施救独立义务理由来源×Kahn2026《奠基》第一命题争议
+
+已实际核读[AA6:220](https://korpora.org/kant/aa06/220.html)1797德文：契约守诺为法权义务，出于义务的守约动机属于伦理内在立法、与仁爱义务不能一概混成合同。另读AA6:401(客观义务判断可误)、448(仁爱/尊重的应得区别)、454(避免施助者强加幸福观)，且主试验[AA4:393/398/400](https://korpora.org/kant/aa04/398.html)不把成功行动当真正道德价值。**新Kahn2026 Wiley开放HTML全文§1–3**提出AA4:393“善良意志无条件善”可能是康德未编号第一命题；仅学者候选未独立审过，已进入[KG-P002增补译注](../02-annotations/pilot/KG-P002-duty-and-moral-worth.md)；Müller2022 Springer章节开放全文§2.1–2.5强调仁爱值得赞许但非超义务、特殊契约请求权不能凭一般仁爱消除。生成[专题](../05-audit/INDIVIDUAL-REASON-SOURCES-PROMISE-ROLE-BENEFICENCE-KAHN-2026.md)、[20个命题/17证人/8 OPEN桥](../03-comparisons/INDIVIDUAL-REASONS-CONTRACT-VIRTUE-MORAL-WORTH-2026.json)、[离线脚本](../05-audit/validate_individual_reason_sources_2026.py)。已使用远端GitHub原JSON实际JS逻辑穷举20/20、17/17反赋值；**Python完整checkout未执行，更未启用Actions/CI**。已追加R-B2旧四轮、G-B2的Kahn解释候选及父validator的**节点删除报错防护**，不设第五轮、不扩AA4:393–400、不冻结1785底本或V008印80D1。原哲学独审0/7，继续围绕“理性良善意志无条件好为何能产生客观规范效力”逐条论证而不是反复加测试。
+
 ## 固定首轮终点
 
 首轮终点是 KG-01 至 KG-04 中的“底本方案可复核 + AA 4:393–400 有界微试验 + 最小可用图谱规范 + 独立审查”。随后以第二部分公式关系做一次方法压力测试，再决定是否扩展全书。
