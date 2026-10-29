@@ -340,6 +340,24 @@
 - 418幸福与具体未来状态的不确定性；419指出可能“表面定言实则隐含假言”，并非经验例子可证明定言法则存在；420将可放弃目标的手段要求与不依赖任意目标的先天综合道德命令明确分开。423才能/援助案例属于**诠释测试**，未因此证明G₂无条件权威已有效。
 - 版本学重试：[BSB1785 manifest](https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10926990/manifest)与[Paderborn1786 Canvas 8079002](https://digital.ub.uni-paderborn.de/i3f/v20/8074371/canvas/8079002)仍无法通过本轮读取工具访问图像，**印80 V-008仍D1，两侧D3均未通过**。
 
+### K-SEC-26｜Martin Sticker2024《Kant on the Normativity of Obligatory Ends》及正式勘误：必采纳目的／具体机会
+
+- Martin Sticker, “Kant on the Normativity of Obligatory Ends,” *The Journal of Ethics* 28 (2024):53–73, DOI [10.1007/s10892-023-09463-4](https://link.springer.com/article/10.1007/s10892-023-09463-4)。**出版/上线日期必须区分**：2023-11-03先行在线，2024纸本卷次；实际读取Springer开放HTML的§1–6关键推演、反对意见和结论，**未目视期刊PDF页图**。
+- 核心：**采纳并保持**助人义务之目的不是个人可随意选择的；但具体推广多少、何时、何种方式与个人生活目标发生冲突时，Sticker主张用一般目的推进的实践理性判断，承认合理的非道德目标。理论受[AA6:390](https://korpora.org/kant/aa06/390.html)“只由另一义务准则限制义务准则”文本反方压力：**不可谎称Kant在6:390逐字许可任何私人偏好压倒助人义务**。
+- **必须一并引用的更正**：Sticker, “[Correction to: Kant on the Normativity of Obligatory Ends](https://link.springer.com/article/10.1007/s10892-023-09469-y),” *The Journal of Ethics* 28 (2024):75–76, DOI 10.1007/s10892-023-09469-y，2023-12-23在线。出版社公告明言原文脚注1与脚注5重复“引述康德方式”的材料，修正脚注1（义务意味着能够／实际资源与时间限制），原HTML已更新。**这不是独立新研究，也不是作者撤回整篇论文**。
+- [对称研究与反例](../05-audit/BENEFICENCE-GOLDEN-RULE-OTHER-ENDS-LATITUDE-AUDIT.md)、[14个论证夹具及7未证桥](../03-comparisons/BENEFICENCE-RECIPROCITY-ADOPTION-APPLICATION.json)。
+
+### K-SEC-27｜Saunders、Slater、Sticker2024：不完全义务与要求过度（合作文，Sticker署名交叉）
+
+- Joe Saunders, Joe Slater and Martin Sticker, “[Kant and Overdemandingness I: The Demandingness of Imperfect Duties](https://compass.onlinelibrary.wiley.com/doi/full/10.1111/phc3.12998),” *Philosophy Compass* 19(6) (2024):e12998, DOI 10.1111/phc3.12998。实际读取Wiley出版社开放HTML的§2–5核心章节/结论，未核PDF图像。
+- **学术争论要点**：仅靠“宽泛义务有裁量空间”与“道德要求能自我限制”两类标准回答，都有解释困难；对容易救援的具体场景，是否必须行动仍需其他判准。合作文有Sticker共同署名，与上条**不是相互完全独立的学者团体背书**；但焦点不同，有意义并列强反方。
+
+### K-PRI-19｜AA4:423/429–431与后期AA6:390直接在线原典校对
+
+- 实读[AA4:423.17–35](https://korpora.org/kant/aa04/423.html)拒绝援助普遍世界可存在、但理性意愿发生冲突；[AA4:429.01–13](https://korpora.org/kant/aa04/429.html)理性存在者为自在目的及普遍主客观论证；[AA4:430.18–27及原脚注](https://korpora.org/kant/aa04/430.html)积极促进他人正当目的/康德本人否定粗浅互惠法则；[AA4:431.01–18](https://korpora.org/kant/aa04/431.html)人性作为目的不是任意主观目标，连接普遍自我立法。
+- **后期版本真实回读**：[AA6:390.04–12、18–29](https://korpora.org/kant/aa06/390.html)德文学院版可查：`Spielraum(latitudo)`、不许随欲望给义务准则开例外、仅以其他义务准则限定，以及习惯性拒绝义务准则与偶发未行动不一律等价。**该AA6页属于1797《道德形而上学》，不是1785《奠基》初版证人。**
+- 全部以上均为**在线学院版德文转录**而非1785原版印页D3；1785和1786印80 V-008图像仍未核，故继续D1、不冻结主底本。另不得将康德明确提出正面义务的论述直接等同哲学演绎独立成功。
+
 ## 来源登记规则
 
 每条来源必须登记作者/题名/年份、版本、合法访问方式、实际阅读层级、实际页码或段落、支持/反对的具体命题、引用链、外推限制和未核实字段。原典证明“康德在此处写了什么”，不自动证明该论证有效；摘要与书目元数据不等于全文阅读。
