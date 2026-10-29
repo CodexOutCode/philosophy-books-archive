@@ -406,6 +406,22 @@
 - **学院版德文数字转录**[AA4:398.08–27](https://korpora.org/kant/aa04/398.html)已重新核读：`Wohlthätig sein, wo man kann, ist Pflicht`，随后分别讨论`pflichtmäßig`（符合义务）、`aus Neigung`（出于倾向）与`aus Pflicht`（出于义务）。主试验译注[KG-P002](../02-annotations/pilot/KG-P002-duty-and-moral-worth.md)已补实际文本对应并修复原先四处大写`/Kant/`路径问题。
 - 同时核[AA4:424.01–14](https://korpora.org/kant/aa04/424.html)完美/不完美义务的**矛盾类型**，不能把一次紧急救援必要性自动解释成整类义务“变成完全义务”。**AA4页仍是数字转录，不是1785初版影像；印80 V-008双边D3仍未取得，KG-P002并未因此额外完成一页或哲学验收。**
 
+### K-SEC-35｜Julia Nefsky、Sergio Tenenbaum 2026：《The Normative Structure of Imperfection》开放全文、对Hope的核心反方
+
+- Julia Nefsky and Sergio Tenenbaum, “[The normative structure of imperfection](https://link.springer.com/article/10.1007/s11098-026-02566-2),” *Philosophical Studies* **183** (2026):2857–2876, DOI **10.1007/s11098-026-02566-2**，**2026-06-10正式发表**。**本轮实际阅读Springer出版商开放HTML全部§1–7的核心论证、§2 desiderata、§4家庭、§5–6模式结构与救援、§7回归；未目视期刊PDF，故为“出版社HTML全文”而非PDF已校**。
+- **真分歧**：该文反对“只是采纳仁爱目的”或“此例是一项黄金机会”能解释**为什么某次必须救**。作者认为是否能跳过一次贡献依赖被要求实现的目的，是否通过长期/多人行动的**模式**实现；一般慈善贡献单次影响不实质性，落水者生死若决定性取决于此刻行动，则他们称为**完全救援义务**。与Hope2026原作者接受稿“特定必须救助实例仍可源自不完全义务”构成**分类判准的真实竞争**，但不是证明康德AA4:424已被推翻。对捐款和近身救助具有**相同低成本与相同反事实救命结果**的配对测试是这次独立模型的最强压力。
+- 该理论更接近一般规范结构学说，**不能将其`perfect`直接当康德1785`perfect`的同义术语**。研究详情：[新增反方审计](../05-audit/RESCUE-STRUCTURAL-PERFECTION-NEFSKY-TENENBAUM-HOPE-WALLA-2026.md)与[18个逻辑检验、15反赋值和对照案例](../03-comparisons/RESCUE-STRUCTURAL-DUTY-CLASSIFICATION-2026.json)。
+
+### K-SEC-36｜Alice Pinheiro Walla 2015：裁量空间缩小的条件（只看Springer正式摘要）
+
+- Alice Pinheiro Walla, “[Kant’s Moral Theory and Demandingness](https://link.springer.com/article/10.1007/s10677-015-9600-x),” *Ethical Theory and Moral Practice* **18** (2015):731–743, DOI 10.1007/s10677-015-9600-x，2015-05-01刊出。**Springer实际只显示正式摘要、注释和订阅预览；正文未读取，未查看PDF。**
+- 摘要主张：完全义务并不在所有场景“压倒”不完全义务；某些紧急情境会使不完全义务的`latitude shrinks away`，并要求在现实中保留个人幸福与政治、法权制度的作用。Duindam2025索引引用她的**两个具体语句**；由于本文全文未得，不得把她的直接论证当独立完整核读，也不得在三派争论中虚称她与Hope/Nefsky任何一方等同。
+
+### K-PRI-22｜AA6:230、239、395：权利与仁爱目的不能偷换（1797另一著作）
+
+- 本轮直接核读[AA6:230.07–26](https://korpora.org/kant/aa06/230.html)：康德法权的核心是外在自由意志彼此按普遍法则协调，特别说不以对方愿望和需要（举行善/无情例）作为法权定义。 [AA6:239.04–12](https://korpora.org/kant/aa06/239.html)：`Rechtspflichten`可外在立法，`Tugendpflichten`的**内在目的采纳**不可被外部立法强制生成，即使外在行动可被命令。 [AA6:395.15–31](https://korpora.org/kant/aa06/395.html)：德性论最高原则、以人为目的、以及“原则不许证明而可由纯粹实践理性推演”`keinen Beweis, aber wohl eine Deduction`的措辞。**这里不等于G₂已经由工作台完成**。
+- 所有AA6证据均来自**1797《道德形而上学》学院版德文数字转录**，不是1785《奠基》任何原印图像；印80 V-008初/二版仍D1。尤其`TOKEN_REQUIRED`、`CLAIM_RIGHT`、`LEGAL_COERCION`应区分，现代道德请求权也不能简单地等同外在法律强制资格。主试验实际文本依然是[AA4:398](https://korpora.org/kant/aa04/398.html)，义务类型见[AA4:424](https://korpora.org/kant/aa04/424.html)。
+
 ## 来源登记规则
 
 每条来源必须登记作者/题名/年份、版本、合法访问方式、实际阅读层级、实际页码或段落、支持/反对的具体命题、引用链、外推限制和未核实字段。原典证明“康德在此处写了什么”，不自动证明该论证有效；摘要与书目元数据不等于全文阅读。
