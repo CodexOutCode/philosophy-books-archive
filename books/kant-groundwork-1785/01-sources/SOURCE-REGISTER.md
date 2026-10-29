@@ -422,6 +422,33 @@
 - 本轮直接核读[AA6:230.07–26](https://korpora.org/kant/aa06/230.html)：康德法权的核心是外在自由意志彼此按普遍法则协调，特别说不以对方愿望和需要（举行善/无情例）作为法权定义。 [AA6:239.04–12](https://korpora.org/kant/aa06/239.html)：`Rechtspflichten`可外在立法，`Tugendpflichten`的**内在目的采纳**不可被外部立法强制生成，即使外在行动可被命令。 [AA6:395.15–31](https://korpora.org/kant/aa06/395.html)：德性论最高原则、以人为目的、以及“原则不许证明而可由纯粹实践理性推演”`keinen Beweis, aber wohl eine Deduction`的措辞。**这里不等于G₂已经由工作台完成**。
 - 所有AA6证据均来自**1797《道德形而上学》学院版德文数字转录**，不是1785《奠基》任何原印图像；印80 V-008初/二版仍D1。尤其`TOKEN_REQUIRED`、`CLAIM_RIGHT`、`LEGAL_COERCION`应区分，现代道德请求权也不能简单地等同外在法律强制资格。主试验实际文本依然是[AA4:398](https://korpora.org/kant/aa04/398.html)，义务类型见[AA4:424](https://korpora.org/kant/aa04/424.html)。
 
+### K-SEC-35｜Alice Pinheiro Walla2012原作者博士论文：Duindam救助论证的上游原证，第一次独立阅读
+
+- Alice Pinheiro Walla, *The Concept of Happiness in Kant's Moral, Legal and Political Philosophy*，University of St Andrews 博士论文，2012年，DOI [10.17630/10023-3547](https://doi.org/10.17630/10023-3547)，[机构库201数字页PDF](https://research-repository.st-andrews.ac.uk/bitstream/handle/10023/3547/Thesis-Alice-Pinheiro-Walla-complete-version.pdf?sequence=3)。
+- **实读等级精确区分**：实际直接读取Chapter 5印页约145–153、PDF索引144–152的可提取文字，并**目视PDF索引146（印页147）**，其余目标截图中两次超时；未把整个201页论文通读/每页目视，也不把数字转录当作1785康德版原印图证。
+- 印146–148将“是否需要当场援助”系于**需求严重度、能力、安全、其他负责者与其他选择**；印147作者自己称“紧急情况下拒助意味着放弃仁爱准则”是`my intuition`，故此桥的正当性不能被当作她已证明的形式结论。她也明确提出**救援手段的选择可持续存在**，并以第三者所有权/人身不可任意侵犯划界；印149–153追问高要求仁爱能否侵蚀施助者真实需要，驳斥用静态帮助次数“满足后结清”义务。
+- **不可互换的另一本作者成果**：Pinheiro Walla, “Kant's Moral Theory and Demandingness,” *Ethical Theory and Moral Practice* 18(4) (2015):731–743，DOI [10.1007/s10677-015-9600-x](https://doi.org/10.1007/s10677-015-9600-x)。**本轮仅官方/索引摘要**，不可把2012原学位论文的正文标为2015期刊逐字出版，也不能算同一作者论文与学位论文为互不相关、互相独立的研究者证言。
+- Duindam2025已取得出版商搜索索引含援引APW的较长实际段，但**本轮APW2012是新增的一手作者证据，不等于Duindam2025全文已可读**。[直接回溯审计](../05-audit/CASE-BRIDGE-WALLA-ORIGINAL-KLEINGELD-2019-ZIMMERMANN-2025.md)。
+
+### K-SEC-36｜Pauline Kleingeld2019：三种“不帮助”的不同规范地位（Oxford索引含原作者长段）
+
+- Pauline Kleingeld, “[A Contradiction of the Right Kind: Convenience Killing and Kant's Formula of Universal Law](https://academic.oup.com/pq/article/69/274/64/5098492),” *The Philosophical Quarterly* 69(274) (2019):64–81, DOI [10.1093/pq/pqy038](https://doi.org/10.1093/pq/pqy038)，2018-09-15先在线。
+- **来源等级**：Oxford正式网站的搜索索引已提供作者摘要以及§I、§III（特别III.3–III.4）、§IV的大量原作者论证文字；直接打开重定向至不可访问的article-minimal/PDF，**未独立从期刊完整HTML/PDF逐页阅读**。因此只称“**出版社搜索索引内较大实质原文**”，不伪装全篇精读。
+- 作者对“不帮助”的三个不可混同的解释：（1）已采纳仁爱准则而被**另一项义务准则**暂时限定；（2）尚未采纳仁爱目的但没有坚持反仁爱准则；（3）以**拒助他人**为主动行动原则。她认为只有第一类可被正当许可；第二类属德性缺失，第三类属恶习。**不能把单次未助的行为观察自动等价于第三类反仁爱准则**。
+- 她以此回答Barbara Herman“如果不完全义务允许偶尔不帮助，意愿矛盾是否也偶尔允许为了方便杀人”的Latitude Problem；作者的推论是**宽泛义务的实施裁量**不能解释成可以行动于一个未通过FUL的准则。注意此论争不同于Kleingeld2017的`zugleich`论文和2023的回应，书目不可混算。
+
+### K-SEC-37｜Stephan Zimmermann2025：完美义务“不给倾向开例外”的语言学核证
+
+- Stephan Zimmermann, “[‘Admits No Exception in Favor of Inclination’: A Defense of Kant's Distinction Between Perfect and Imperfect Duties in the Groundwork](https://www.tandfonline.com/doi/full/10.1080/09672559.2025.2498984),” *International Journal of Philosophical Studies*, 2025-05-15 online，DOI 10.1080/09672559.2025.2498984。
+- 站点搜索引擎索引含**摘要、I–III节实质原作者段落、关键脚注**，包括德文`verstatten`、`Ausnahme`、`zum Vorteil der Neigung`和后期`latitudo`。**直接HTML及PDF均报403；本轮不能称全文通读或目视期刊PDF**。
+- Zimmermann主张完美/不完美义务的区分可与**每种道德义务本身的无例外规范效力**相容，不完全义务在履行应用/多少方面留空间而非随意作无约束违反。文中有争议的*1785* GMS 4:421脚注应与AA4:423/424和*1797* AA6:390区别来源与年代，不把康德自身曾否放弃旧分类预判为学界共识。
+
+### K-PRI-22｜AA4:421脚注/423/424与AA6:390/393：准则效力、某次遗漏和裁量不是同义
+
+- 直接重读[AA4:421脚注](https://korpora.org/kant/aa04/421.html)（`keine Ausnahme zum Vortheil der Neigung`，并声明目前四型义务只是暂作例子安排）；[AA4:423.17–35](https://korpora.org/kant/aa04/423.html)的拒绝普遍施助**准则**；[AA4:424.01–35](https://korpora.org/kant/aa04/424.html)构想/意愿矛盾与自利例外。同原有主试验[AA4:398.08–27](https://korpora.org/kant/aa04/398.html)助人为义务/出于义务的不同问题严分。
+- [AA6:390.04–29](https://korpora.org/kant/aa06/390.html)允许义务**准则的实施方式/范围**的裁量并禁止随意为欲望豁免该准则，部分学者严格读“只可由另一义务准则限制”；[AA6:393.24–35](https://korpora.org/kant/aa06/393.html)承认自身真实需要、未指定助人份额。两者的协调**仍是理论争论**，不能简单宣称已自动和解。
+- **实际介质仅学院版德文在线转录**，1785/1786原版印80的V-008两侧图像仍未核到，证据等级D1；AA6属于1797后期著作而非1785原印。因此对原文合法范围有更强限定，而不是扩大主试验分母。
+
 ## 来源登记规则
 
 每条来源必须登记作者/题名/年份、版本、合法访问方式、实际阅读层级、实际页码或段落、支持/反对的具体命题、引用链、外推限制和未核实字段。原典证明“康德在此处写了什么”，不自动证明该论证有效；摘要与书目元数据不等于全文阅读。
