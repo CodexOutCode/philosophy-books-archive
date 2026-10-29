@@ -451,6 +451,24 @@
 - [AA6:390.04–29](https://korpora.org/kant/aa06/390.html)允许义务**准则的实施方式/范围**的裁量并禁止随意为欲望豁免该准则，部分学者严格读“只可由另一义务准则限制”；[AA6:393.24–35](https://korpora.org/kant/aa06/393.html)承认自身真实需要、未指定助人份额。两者的协调**仍是理论争论**，不能简单宣称已自动和解。
 - **实际介质仅学院版德文在线转录**，1785/1786原版印80的V-008两侧图像仍未核到，证据等级D1；AA6属于1797后期著作而非1785原印。因此对原文合法范围有更强限定，而不是扩大主试验分母。
 
+### K-SEC-37｜Thomas Byrne2025：救人／使得活着／群体平均捐款的三重因果区分
+
+- Thomas Byrne, “[Saving and Letting Live](https://onlinelibrary.wiley.com/doi/10.1111/phpr.70030),” *Philosophy and Phenomenological Research* **111(3)** (2025):753–772, DOI 10.1111/phpr.70030，2025-07-31先行在线。**出版社Wiley开放HTML全文可访问，本轮确实重点读§1–2、§5–9与结论相关段；未逐字精读全文每句，未读PDF页图**。
+- [MIT官方机构仓库](https://dspace.mit.edu/entities/publication/69a49710-9738-4fe9-9f44-7f0d1012ee1b)公开元数据说明有**最终发表版本PDF**，但本轮点击原PDF文件429，**不能记录“最终PDF已目视”**。
+- 核心对比：`某人无我此举便会死`（个体反事实）**不等于**`我拯救此人`（角色归属）；例子有挪走汽车使消防车救人、遵守红灯避免自己撞人。普通组织资金池中的“一笔捐赠按总量平均可救一人”不证明此人给特定B造成了实际生命差，需分开**群体预期贡献**。
+- **必须正面登记作者§8的反向承认**：如果明确对应唯一病人B、只有此捐赠者会出资且能赶在死亡前交付，Byrne认为远程捐赠者**可以与实施救援的人一起救B**，不捐可能十分严重。故**不是**“间接／远程捐赠永不产生救援义务”。作者对捐赠总体是否应属义务并不尝试一概裁断；这与本库AA4:398义务动机区分也非同一判准。详见[专题](../05-audit/POND-DONATION-CAUSAL-ROLE-BYRNE-NEFSKY-2025-2026.md)。
+
+### K-SEC-38｜Nefsky/Tenenbaum2026的慈善边际效果保留证明义务；同作者文献不可重复算独立背书
+
+- [Nefsky/Tenenbaum2026全篇Springer HTML](https://link.springer.com/article/10.1007/s11098-026-02566-2)本次进一步真正核读§8和§5–6，**原作者亲自承认**对普通捐款个别反事实效果的完整论证**不属于本文范围**；集体/长期义务仍有贡献价值，不能说一个贡献未改变净幸存人数则毫无实践价值。对此限制已追加先前[2026结构分类报告](../05-audit/RESCUE-STRUCTURAL-PERFECTION-NEFSKY-TENENBAUM-HOPE-WALLA-2026.md)。
+- 同作者“Rescuing Ourselves from the Pond Analogy”在[IFfS2024年度官方清单](https://www.iffs.se/media/24347/iffs-verksamhetsrapport-2024_webb.pdf)可证实Working Paper 2024:7，原PDF直连返回**404**；[Routledge出版商章摘要](https://www.taylorfrancis.com/chapters/oa-edit/10.4324/9781003632061-24/rescuing-pond-analogy-julia-nefsky-sergio-tenenbaum)可见但正文访问**403**；[“Unruly Rescue”2025 PhilPapers](https://philpapers.org/rec/NEFURU)只有正式摘要及书目，**三份都不能记录为已精读全文，也不能当成三组独立作者验证**。
+- 单次普通资金池捐款或低成本指定给某个目标人B的特殊“远距救命”需做**证据等级不同**的两组反事实，不可把假设配对冒充真实慈善机构的个体效果测量。
+
+### K-PRI-23｜AA4:398、430与AA6:230连接时的“义务／救人／权利”三轴限制
+
+- 主试验[AA4:398.08](https://korpora.org/kant/aa04/398.html)确有`Wohlthätig sein, wo man kann, ist Pflicht`；邻证[AA4:430](https://korpora.org/kant/aa04/430.html)强调积极促进他人目的，不直接限定只许自己亲手将人拉出水中才算仁爱。[AA6:230](https://korpora.org/kant/aa06/230.html)只来自1797年另一著作的学院版德文数字转录，说明**对方需要帮助**和**我的行为对其有因果贡献**都不足以在逻辑上自动生法权／外在强制资格。
+- 这些原典均非1785初版印刷影像，V-008双版印80未得D3，仍保持D1及0/7独立哲学验收。
+
 ## 来源登记规则
 
 每条来源必须登记作者/题名/年份、版本、合法访问方式、实际阅读层级、实际页码或段落、支持/反对的具体命题、引用链、外推限制和未核实字段。原典证明“康德在此处写了什么”，不自动证明该论证有效；摘要与书目元数据不等于全文阅读。
