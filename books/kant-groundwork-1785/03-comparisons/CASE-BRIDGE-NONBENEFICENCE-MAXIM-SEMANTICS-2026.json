@@ -1,0 +1,457 @@
+{
+  "schema_version": "0.1",
+  "parent_unit": "KG-P002",
+  "status": "cross_scope_substantive_open",
+  "pilot_primary_anchor": "AA4:398 (already inside 397-400)",
+  "cross_scope_AA4": [
+    "4:421 footnote",
+    "4:423",
+    "4:424"
+  ],
+  "later_1797_AA6": [
+    "6:390",
+    "6:393"
+  ],
+  "source_grades": [
+    {
+      "id": "APW_THESIS_2012",
+      "author": "Alice Pinheiro Walla",
+      "year": 2012,
+      "work": "The concept of happiness in Kant's moral, legal and political philosophy",
+      "url": "https://research-repository.st-andrews.ac.uk/bitstream/handle/10023/3547/Thesis-Alice-Pinheiro-Walla-complete-version.pdf?sequence=3",
+      "doi": "10.17630/10023-3547",
+      "grade": "original_author_open_201page_PhD_thesis_ch5_pages144_152_partially_read_PDF_index146_image_visually_checked_not_whole_thesis",
+      "read_pdf_index": [
+        144,
+        145,
+        146,
+        147,
+        148,
+        149,
+        150,
+        151,
+        152
+      ],
+      "visually_verified_zero_based": [
+        146
+      ],
+      "claim": "qualified emergency aid case and continued choice among methods; recognizes personal true needs and strict duty limits"
+    },
+    {
+      "id": "APW_PAPER_2015",
+      "author": "Alice Pinheiro Walla",
+      "year": 2015,
+      "work": "Kant's Moral Theory and Demandingness",
+      "url": "https://doi.org/10.1007/s10677-015-9600-x",
+      "doi": "10.1007/s10677-015-9600-x",
+      "grade": "publisher_or_index_abstract_only_not_interchangeable_with_2012_thesis",
+      "claim": "same author later paper on shrunk latitude, not verified identical wording"
+    },
+    {
+      "id": "KLEINGELD2019",
+      "author": "Pauline Kleingeld",
+      "year": 2019,
+      "work": "A Contradiction of the Right Kind: Convenience Killing and Kant's Formula of Universal Law",
+      "url": "https://academic.oup.com/pq/article/69/274/64/5098492",
+      "doi": "10.1093/pq/pqy038",
+      "grade": "publisher_search_index_substantive_original_author_paragraphs_from_I_III_IV_open_page_PDF_minimal_failure",
+      "claim": "three forms of nonbeneficence; temporary nonperformance under other duty not the same as no beneficence maxim or anti-beneficence maxim"
+    },
+    {
+      "id": "ZIMMERMANN2025",
+      "author": "Stephan Zimmermann",
+      "year": 2025,
+      "work": "Admits No Exception in Favor of Inclination",
+      "url": "https://www.tandfonline.com/doi/full/10.1080/09672559.2025.2498984",
+      "doi": "10.1080/09672559.2025.2498984",
+      "grade": "publisher_search_index_substantive_original_author_I_III_sections_direct_full_and_PDF_403",
+      "claim": "verstatten/Ausnahme/zum Vorteil der Neigung analysis makes exception-free moral validity compatible with latitude of application"
+    },
+    {
+      "id": "DUINDAM2025",
+      "author": "Guus Duindam",
+      "year": 2025,
+      "url": "https://www.degruyterbrill.com/document/doi/10.1515/kant-2025-2018/html",
+      "doi": "10.1515/kant-2025-2018",
+      "grade": "publisher_search_index_substantive_excerpt_only_405_full",
+      "claim": "easy rescue when refusal amounts to giving up adopted moral end; traces prior Pinheiro Walla"
+    },
+    {
+      "id": "KANT",
+      "author": "Immanuel Kant",
+      "year": 1785,
+      "url": "https://korpora.org/kant/aa04/423.html",
+      "grade": "AA4_German_digital_transcript_not_original_1785_facsimile",
+      "claim": "test concerns maxim of refusing beneficence, not immediate empirical inference from one skipped token"
+    }
+  ],
+  "concepts": {
+    "OMIT": "one act of assistance did not happen on one occasion; no known underlying maxim",
+    "ANTI_MAXIM": "agent actively adopts never helping anyone as a policy/maxim",
+    "ADOPT": "agent genuinely adopts a beneficence end as enduring reason-giving maxim",
+    "AID": "one assistance behavior actually performed in observable world",
+    "ALL_TOKENS": "every action meeting possible helping opportunity is actually performed",
+    "OTHER_DUTY": "an independently established competing duty or obligatory end",
+    "URGENT": "another person seriously needs urgent intervention",
+    "LOW_COST": "rescue currently appears low effort/cost; not moral permission criterion itself",
+    "JUMP": "physical dive/direct intervention is selected means even when unsafe or redundant",
+    "PERFECT": "duty type is perfect (not token stringency), G4:421/424 is disputed",
+    "TOKEN_DUTY": "a particular timely suitable rescue is normatively required in context, not necessarily personally diving",
+    "CLAIM_RIGHT": "beneficiary has specific strictly directed juridical or moral demand upon THIS agent",
+    "FROM_DUTY": "observed act has Kantian distinctive moral worth from duty motive",
+    "CAN": "actor has feasible safe and effective relevant ability",
+    "NO_BACKUP": "no equally effective responder is already providing needed aid",
+    "J": "independent case-sensitive warranted judgment that choosing no suitable aid here abandons the obligatory end; not synonymous with EASY",
+    "LIMIT": "valid limitation via alternative obligation and justified application",
+    "MAY_OMIT": "under relevant higher-order conditions one token omission permitted",
+    "EASY": "casual easy rescue case label, neither a truth-functional nor ethical inference"
+  },
+  "nonbeneficence_types": [
+    {
+      "code": "N0",
+      "observable": "one unhelpful omission",
+      "maxim_class": "unknown",
+      "status": "classification_under_determined",
+      "example": "walk past request without known severity or practical constraints"
+    },
+    {
+      "code": "N1",
+      "observable": "skip particular assistance",
+      "maxim_class": "adopted beneficence on standby under other duty",
+      "status": "Kleingeld2019_interpretive_candidate_permissible",
+      "example": "medical student studies for healing duty instead of optional gift"
+    },
+    {
+      "code": "N2",
+      "observable": "may do a helpful act or none",
+      "maxim_class": "no adopted beneficence maxim, not active anti-maxim",
+      "status": "Kleingeld2019_interpretive_duty_deficiency",
+      "example": "person has no commitment but occasionally acts on sympathy"
+    },
+    {
+      "code": "N3",
+      "observable": "systematically refuses when opportunity",
+      "maxim_class": "principled anti-beneficence",
+      "status": "Kleingeld2019_interpretive_vice",
+      "example": "explicit universal refusal maxim"
+    },
+    {
+      "code": "N4",
+      "observable": "declines low-risk life-saving aid",
+      "maxim_class": "possible urgent token failure, lifetime maxim remains epistemically uncertain",
+      "status": "APW_Duindam_Hope_debated_rescue_instance",
+      "example": "convenience vs endangered stranger"
+    }
+  ],
+  "scenario_switches": [
+    {
+      "id": "GARDEN_VS_MEDICAL",
+      "evidence_tier": "author_APW_2012_thesis",
+      "case": "garden minor favor declined while other genuine duty pursued",
+      "audit": "not every omission is a vice"
+    },
+    {
+      "id": "AMBULANCE_TRIAGE",
+      "evidence_tier": "author_APW_2012_thesis",
+      "case": "severely injured by street, agent decides call ambulance versus blanket versus seek competent rescuer",
+      "audit": "token rescue requirement may leave method latitude"
+    },
+    {
+      "id": "SAFE_RESCUE_HELP",
+      "evidence_tier": "interpretive_synthesis",
+      "case": "safe immediate life-saving aid with no competing duty nor backup, but person for convenience refuses",
+      "audit": "inference refusal=abandoned maxim needs J independent justification"
+    },
+    {
+      "id": "INTRUSION_LIMIT",
+      "evidence_tier": "author_APW_2012_thesis",
+      "case": "use another property to aid accident victims but cannot torture third person to secure telephone",
+      "audit": "some strict duties remain limits; cannot generalize legal justification"
+    },
+    {
+      "id": "MISSING_ADOPTION",
+      "evidence_tier": "author_Kleingeld2019_publisher_index",
+      "case": "actor's one altruistic deed with no enduring beneficence maxim",
+      "audit": "visible aid cannot establish maxim or special moral worth"
+    },
+    {
+      "id": "PUBLIC_LAW_AND_ETHICS",
+      "evidence_tier": "original_Kant_AA6_390_digital_transcript",
+      "case": "no enforceable directed right presumed from virtue duty",
+      "audit": "moral action requirement and juridical entitlement are different type judgments"
+    }
+  ],
+  "formal_fixtures": [
+    {
+      "id": "NM1",
+      "description": "one omission not a settled nonbeneficence maxim",
+      "premises": [
+        "OMIT"
+      ],
+      "conclusion": "ANTI_MAXIM",
+      "expected_entails": false,
+      "witness": {
+        "OMIT": true,
+        "ANTI_MAXIM": false
+      }
+    },
+    {
+      "id": "NM2",
+      "description": "one omission cannot show agent never adopted end",
+      "premises": [
+        "OMIT"
+      ],
+      "conclusion": "!ADOPT",
+      "expected_entails": false,
+      "witness": {
+        "OMIT": true,
+        "ADOPT": true
+      }
+    },
+    {
+      "id": "NM3",
+      "description": "one performed aid cannot show genuine end adoption",
+      "premises": [
+        "AID"
+      ],
+      "conclusion": "ADOPT",
+      "expected_entails": false,
+      "witness": {
+        "AID": true,
+        "ADOPT": false
+      }
+    },
+    {
+      "id": "NM4",
+      "description": "genuine beneficence end does not require aiding every instance",
+      "premises": [
+        "ADOPT"
+      ],
+      "conclusion": "ALL_TOKENS",
+      "expected_entails": false,
+      "witness": {
+        "ADOPT": true,
+        "ALL_TOKENS": false
+      }
+    },
+    {
+      "id": "NM5",
+      "description": "genuine end with competing duty can coexist with omission",
+      "premises": [
+        "ADOPT",
+        "OTHER_DUTY"
+      ],
+      "conclusion": "!OMIT",
+      "expected_entails": false,
+      "witness": {
+        "ADOPT": true,
+        "OTHER_DUTY": true,
+        "OMIT": true
+      }
+    },
+    {
+      "id": "NM6",
+      "description": "absence of anti-maxim is not positive adoption",
+      "premises": [
+        "!ANTI_MAXIM"
+      ],
+      "conclusion": "ADOPT",
+      "expected_entails": false,
+      "witness": {
+        "ANTI_MAXIM": false,
+        "ADOPT": false
+      }
+    },
+    {
+      "id": "NM7",
+      "description": "absence of adoption is not principle of not helping",
+      "premises": [
+        "!ADOPT"
+      ],
+      "conclusion": "ANTI_MAXIM",
+      "expected_entails": false,
+      "witness": {
+        "ADOPT": false,
+        "ANTI_MAXIM": false
+      }
+    },
+    {
+      "id": "NM8",
+      "description": "severe need alone does not specify method",
+      "premises": [
+        "URGENT"
+      ],
+      "conclusion": "JUMP",
+      "expected_entails": false,
+      "witness": {
+        "URGENT": true,
+        "JUMP": false
+      }
+    },
+    {
+      "id": "NM9",
+      "description": "little personal cost does not prove a perfect-duty classification",
+      "premises": [
+        "LOW_COST"
+      ],
+      "conclusion": "PERFECT",
+      "expected_entails": false,
+      "witness": {
+        "LOW_COST": true,
+        "PERFECT": false
+      }
+    },
+    {
+      "id": "NM10",
+      "description": "necessary one aid instance not automatic directed right",
+      "premises": [
+        "TOKEN_DUTY"
+      ],
+      "conclusion": "CLAIM_RIGHT",
+      "expected_entails": false,
+      "witness": {
+        "TOKEN_DUTY": true,
+        "CLAIM_RIGHT": false
+      }
+    },
+    {
+      "id": "NM11",
+      "description": "token duty not guaranteed action",
+      "premises": [
+        "TOKEN_DUTY"
+      ],
+      "conclusion": "AID",
+      "expected_entails": false,
+      "witness": {
+        "TOKEN_DUTY": true,
+        "AID": false
+      }
+    },
+    {
+      "id": "NM12",
+      "description": "sincere aid not from duty by external observation",
+      "premises": [
+        "AID"
+      ],
+      "conclusion": "FROM_DUTY",
+      "expected_entails": false,
+      "witness": {
+        "AID": true,
+        "FROM_DUTY": false
+      }
+    },
+    {
+      "id": "NM13",
+      "description": "with explicit separate abandonment judgment bridge",
+      "premises": [
+        "ADOPT",
+        "URGENT",
+        "CAN",
+        "NO_BACKUP",
+        "J",
+        "(ADOPT & URGENT & CAN & NO_BACKUP & J) -> TOKEN_DUTY"
+      ],
+      "conclusion": "TOKEN_DUTY",
+      "expected_entails": true,
+      "philosophical_bridge_explicitly_unproven": true
+    },
+    {
+      "id": "NM14",
+      "description": "with explicit separate moral permission framework",
+      "premises": [
+        "ADOPT",
+        "OTHER_DUTY",
+        "LIMIT",
+        "(ADOPT & OTHER_DUTY & LIMIT) -> MAY_OMIT"
+      ],
+      "conclusion": "MAY_OMIT",
+      "expected_entails": true,
+      "philosophical_bridge_explicitly_unproven": true
+    },
+    {
+      "id": "NM15",
+      "description": "easy rescue label alone does not justify no-opposition test",
+      "premises": [
+        "EASY"
+      ],
+      "conclusion": "J",
+      "expected_entails": false,
+      "witness": {
+        "EASY": true,
+        "J": false
+      }
+    },
+    {
+      "id": "NM16",
+      "description": "no alternative rescuer cannot establish ability or safety",
+      "premises": [
+        "NO_BACKUP"
+      ],
+      "conclusion": "CAN",
+      "expected_entails": false,
+      "witness": {
+        "NO_BACKUP": true,
+        "CAN": false
+      }
+    }
+  ],
+  "open_questions": [
+    {
+      "id": "Q1",
+      "status": "open",
+      "question": "Justify objective normativity of the obligatory beneficence maxim, not just application"
+    },
+    {
+      "id": "Q2",
+      "status": "open",
+      "question": "Under which independent criteria does one omission equal practical abandonment, without assuming the verdict?"
+    },
+    {
+      "id": "Q3",
+      "status": "open",
+      "question": "How distinguish permitted personal genuine needs from excuse for selfish abandonment, reading 6:390 and 6:393 together?"
+    },
+    {
+      "id": "Q4",
+      "status": "open",
+      "question": "Whether strict-only duty limitation (Kleingeld2019) or legitimate personal projects (Galvin2025/APW2012) is textually strongest"
+    },
+    {
+      "id": "Q5",
+      "status": "open",
+      "question": "Difference between APW2012 thesis and APW2015 peer-reviewed publication, do not assume exact overlap"
+    },
+    {
+      "id": "Q6",
+      "status": "open",
+      "question": "Whether 2019 convenience killing discussion resolves specific essential rescue case or only avoids equivocation"
+    },
+    {
+      "id": "Q7",
+      "status": "open",
+      "question": "How emergency requirements remain distinct from a specific beneficiary's directed claim"
+    },
+    {
+      "id": "Q8",
+      "status": "open",
+      "question": "Original 1785 facsimile and V008 bilateral imaged collation remain unverified"
+    }
+  ],
+  "guards": {
+    "no_P002_page_expansion": true,
+    "no_new_fifth_round": true,
+    "no_philosophical_acceptance": true,
+    "no_G2_proven": true,
+    "no_APW_2012_equals_2015_verbatim": true,
+    "no_all_201_pages_read": true,
+    "no_Kleingeld2019_entire_HTML_or_PDF_claim": true,
+    "no_Zimmermann2025_entire_HTML_or_PDF_claim": true,
+    "no_Duindam2025_full_text_claim": true,
+    "no_single_omission_equals_anti_maxim": true,
+    "no_essential_token_equals_perfect_duty": true,
+    "no_emergency_equals_unique_method": true,
+    "no_original_1785_D3_upgrade": true,
+    "no_V008_D3_upgrade": true,
+    "no_Actions_CI": true
+  }
+}
