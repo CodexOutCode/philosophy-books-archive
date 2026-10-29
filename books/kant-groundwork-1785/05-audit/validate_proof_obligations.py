@@ -369,6 +369,35 @@ def inspect(data):
             or triad.get("philosophy_independent_acceptance") != "not_passed"
             or triad.get("python_full_repo_run") is not False):
         errors.append("nonbeneficence maxim/type source evidence overclaimed or philosophical proof falsely passed")
+    # Whether one action saves a life is distinct from expected group
+    # efficacy, joint rescue role, categorical authority and directed claim.
+    causal = taxonomy.get("causal_rescue_2026") if taxonomy else None
+    if causal:
+        if (causal.get("status")!="OPEN"
+            or causal.get("scope")!="existing_AA4:398_primary_and_AA4:430_AA6:230_context_only"
+            or causal.get("model_ref")!="POND-DONATION-COUNTERFACTUAL-ROLE-2026.json"
+            or causal.get("checker_ref")!="../05-audit/validate_pond_donation_counterfactual.py"
+            or causal.get("model_worlds")!=6
+            or causal.get("logical_formulas")!=18
+            or causal.get("actual_counterassignments")!=16
+            or causal.get("formally_conditional_implications")!=2
+            or causal.get("graded_source_records")!=8
+            or causal.get("unresolved_bridges")!=8
+            or "OUTSIDE" not in causal.get("main_correction","")
+            or "download 429/not viewed" not in causal.get("Byrne_2025","")
+            or "ALLOWS unique timed target B remote donor" not in causal.get("targeted_distance_caveat","")
+            or "1797 context" not in causal.get("historical_Kant","")
+            or causal.get("no_claim_of_empirical_charity_measurement") is not True
+            or causal.get("no_first_edition_D3_upgrade") is not True
+            or causal.get("no_V008_two_sides_D3") is not True
+            or causal.get("G2_and_case_normativity_open") is not True
+            or causal.get("all_logic_only_not_philosophical_success") is not True
+            or causal.get("no_new_review_round") is not True
+            or causal.get("no_primary_pilot_denominator_change") is not True
+            or causal.get("no_actions_CI") is not True
+            or causal.get("full_checkout_python_executed") is not False
+            or causal.get("independent_philosophy_acceptance")!="not_passed"):
+            errors.append("causal-rescue supplement misstates Byrne/Nefsky evidence, moral proof, original edition or CI")
     # R-B3: a truth-value counterexample only establishes non-entailment absent a bridge.
     r_b3 = next((p for h in hypotheses for p in h.get("proof_obligations", [])
                  if p.get("id") == "R-B3"), {})
