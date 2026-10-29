@@ -39,6 +39,10 @@
 
 **已经执行**：对[AA4:414–420/423](https://korpora.org/kant/aa04/417.html)回读，取得`意愿目的E∧不可缺少手段K∧力所能及D∧理性有效R⇒合理意愿手段W`的条件性分析关系；确认该关系**不说明目标本身必选、不保证手段实际执行、不证明无条件义务O**。重新依据Kleingeld2023真实§2.3，防止把“未来可能目的的一般实现能力”写成“所有未来具体手段现在都要意愿”；把Walschots2023幸福前提疑难及Timmons2023**仅出版商摘要**纳入强反方。[专项研究](../05-audit/FUL-FINITE-MEANS-PRACTICAL-RATIONALITY-VS-MORAL-AUTHORITY.md)、[14逻辑关系/11反例/6开放桥模型](../03-comparisons/FUL-FINITE-MEANS-QUANTIFIER-NORMATIVITY.json)、[离线校验程序](../05-audit/validate_ful_finite_means.py)已提交。**本轮从远端原JSON直接枚举14命题关系及11有效反模型；完整私库Python回归未运行、无Actions/CI**。仍将具体“必要目的/一般能力到援助与才能”的跳跃保留OPEN，图像V-008保持D1；按唯一TODO连续研究，不需作者签署，不另编号第五轮。
 
+### 已连续完成：反互惠（AA4:430）与宽泛仁爱义务的应用（2026-10-29）
+
+将原“未来可能需要别人帮助”解释与[AA4:430脚注](https://korpora.org/kant/aa04/430.html)直接比较，确认康德本人**排除仅凭黄金规则/互惠欲望建立助人义务**；补[AA4:429–431](https://korpora.org/kant/aa04/429.html)他人作为目的之积极促进、[后期AA6:390](https://korpora.org/kant/aa06/390.html)采纳义务准则与具体行为裁量分层。直接核读Sticker2024 Springer开放全文及正式2023-12勘误、Saunders/Slater/Sticker2024开放HTML，记录“采纳目的不可选—具体推广多少存在竞争解释—康德AA6:390对私人目的权衡的反对”。新[审计](../05-audit/BENEFICENCE-GOLDEN-RULE-OTHER-ENDS-LATITUDE-AUDIT.md)／[14夹具、12反例、7开放桥机读模型](../03-comparisons/BENEFICENCE-RECIPROCITY-ADOPTION-APPLICATION.json)／[离线脚本](../05-audit/validate_beneficence_application.py)已推PR；直接读GitHub原JSON独立JS枚举**14/14与12/12通过**，**不是完整checkout Python/CI运行**。回接R-B2原第四轮，不另开第五轮；哲学规范有效性、1785原版图证及V-008双边D3均未过，继续OPEN，不需作者审批。
+
 ## 固定首轮终点
 
 首轮终点是 KG-01 至 KG-04 中的“底本方案可复核 + AA 4:393–400 有界微试验 + 最小可用图谱规范 + 独立审查”。随后以第二部分公式关系做一次方法压力测试，再决定是否扩展全书。
