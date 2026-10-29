@@ -1,0 +1,486 @@
+{
+  "schema_version": "0.1",
+  "unit_id": "KG-P002",
+  "scope": "AA4:393-400_main_AA4:424_and_AA6:230_239_395_context",
+  "status": "context_only_OPEN_no_independent_philosophy_acceptance",
+  "main_1785_anchor": "AA4:398.08-27",
+  "historical_versions": {
+    "AA4_1785_edition_image_checked": false,
+    "V008_first_edition_D3": false,
+    "V008_second_edition_print80_D3": false,
+    "AA6_context_year": 1797
+  },
+  "sources": [
+    {
+      "id": "NEFSKY_TENENBAUM_2026",
+      "authors": [
+        "Julia Nefsky",
+        "Sergio Tenenbaum"
+      ],
+      "title": "The normative structure of imperfection",
+      "doi": "10.1007/s11098-026-02566-2",
+      "year": 2026,
+      "journal": "Philosophical Studies 183:2857–2876",
+      "url": "https://link.springer.com/article/10.1007/s11098-026-02566-2",
+      "reading_tier": "Springer_open_full_HTML_sections_1_through_7_NOT_PDF",
+      "thesis": "pattern-dependence vs token counterfactual pivotality explains degrees latitude and perfect rescue classification",
+      "kant_literal_1785_claim": false
+    },
+    {
+      "id": "HOPE_2026",
+      "authors": [
+        "Simon James Hope"
+      ],
+      "title": "In Defense of (Kantian) Imperfect Duty",
+      "doi": "10.1163/17455243-bja10186",
+      "year": 2026,
+      "url": "https://www.stir.ac.uk/research/hub/publication/2283323",
+      "reading_tier": "university_full_accepted_manuscript_searchable_PDF_plus_3_visual_spotchecks_not_final_typeset",
+      "thesis": "one essential rescue token can arise under an imperfect Kantian duty, without reclassifying that duty and without automatic right to demand"
+    },
+    {
+      "id": "WALLA_2015",
+      "authors": [
+        "Alice Pinheiro Walla"
+      ],
+      "title": "Kant's Moral Theory and Demandingness",
+      "doi": "10.1007/s10677-015-9600-x",
+      "year": 2015,
+      "url": "https://link.springer.com/article/10.1007/s10677-015-9600-x",
+      "reading_tier": "Springer_official_abstract_and_notes_ONLY_subscription_fulltext",
+      "thesis": "latitude can shrink in a circumstance without perfect duty trumping imperfect duty; keep own happiness and political domain in view"
+    },
+    {
+      "id": "DUINDAM_2025",
+      "authors": [
+        "Guus Duindam"
+      ],
+      "title": "On the Doctrine of Elements and the Demands of Kantian Virtue",
+      "doi": "10.1515/kant-2025-2018",
+      "year": 2025,
+      "url": "https://www.degruyterbrill.com/document/doi/10.1515/kant-2025-2018/html",
+      "reading_tier": "publisher_search_index_substantive_excerpt_full_article_405",
+      "thesis": "adoption of end entails local obligation when refusal would be tantamount to abandoning virtue end"
+    },
+    {
+      "id": "JOHNSON_2010",
+      "authors": [
+        "Robert N. Johnson"
+      ],
+      "title": "Duties to and regarding others",
+      "year": 2010,
+      "online_year": 2011,
+      "url": "https://www.cambridge.org/core/books/abs/kants-metaphysics-of-morals/duties-to-and-regarding-others/A4960F938427C029578E4915A943FAA8",
+      "reading_tier": "Cambridge_chapter_summary_and_introduction_ONLY",
+      "thesis": "duty regarding other people's happiness need not imply claim owed to a particular beneficiary"
+    },
+    {
+      "id": "KANT_AA4",
+      "authors": [
+        "Immanuel Kant"
+      ],
+      "year": 1785,
+      "url": "https://korpora.org/kant/aa04/424.html",
+      "reading_tier": "Kant_AA4_German_digital_transcription_NOT_1785_facsimile",
+      "thesis": "conception-vs-willing contradictions provide duty type classification, 4:424"
+    },
+    {
+      "id": "KANT_AA6_230",
+      "authors": [
+        "Immanuel Kant"
+      ],
+      "year": 1797,
+      "url": "https://korpora.org/kant/aa06/230.html",
+      "reading_tier": "Kant_AA6_German_digital_transcription_NOT_original_facsimile",
+      "thesis": "right is relation among agents' external free choices, not merely relation to other's needs"
+    },
+    {
+      "id": "KANT_AA6_239",
+      "authors": [
+        "Immanuel Kant"
+      ],
+      "year": 1797,
+      "url": "https://korpora.org/kant/aa06/239.html",
+      "reading_tier": "Kant_AA6_German_digital_transcription_NOT_original_facsimile",
+      "thesis": "right permits external legislation, virtue's adoption of ends cannot be externally legislated"
+    },
+    {
+      "id": "KANT_AA6_395",
+      "authors": [
+        "Immanuel Kant"
+      ],
+      "year": 1797,
+      "url": "https://korpora.org/kant/aa06/395.html",
+      "reading_tier": "Kant_AA6_German_digital_transcription_NOT_original_facsimile",
+      "thesis": "duty to make humanity one's end, principle admits pure reason deduction not empirical numeric proof"
+    }
+  ],
+  "notation": {
+    "PIV": "relative to stated required objective and feasible alternatives, this particular choice makes major counterfactual difference",
+    "TOKEN": "normatively required assistance at a specified instance (not already a right)",
+    "CASE_NORM": "separately justified normative conditional from situation-specific pivotality to token action",
+    "PERFECT_KANT": "Kant 1785 contradiction-in-conception duty type; DO NOT IDENTIFY WITH PERFECT_STRUCT",
+    "STRUCT_NORM": "Nefsky/Tenenbaum 2026 separate account of duty structure and pivotal contribution",
+    "PERFECT_STRUCT": "Nefsky/Tenenbaum's structural classification of perfect rescue, distinct from AA4:424 Kant taxonomy",
+    "CLAIM": "directed normative claim of particular beneficiary against this particular actor",
+    "COERCE": "legitimate external legal coercion to compel action under Kantian right, not entailed by claim name",
+    "PATTERN": "required objective normally realized through long-term or multiactor action pattern",
+    "SKIP": "permissible to skip this precise action given actual context, not skip all future aid",
+    "LAT_NORM": "separately justified application rule that a nonpivotal contribution can be forgone despite ongoing adequate end adoption",
+    "ACT": "an assistance behavior was performed",
+    "GOOD": "positive outcome or contribution was observed",
+    "WORTH": "moral worth grounded in duty motive (AA4:398), not outcome",
+    "ALT": "someone else currently provides equally safe effective help",
+    "SAFE": "agent's candidate rescue action itself safe and practicable",
+    "CAN": "agent capable of that rescue method under competing obligations",
+    "FAR": "beneficiary is geographically distant, not proof of low counterfactual impact",
+    "NEAR": "beneficiary is nearby, not proof the agent is pivotal",
+    "NEED": "some person has unfulfilled basic need, not by itself a claim-right against a particular agent"
+  },
+  "paired_case_constraints": {
+    "purpose": "Test geographical salience without treating distance as a moral proof. These are defined research counterfactuals, not empirical observations.",
+    "shared_inputs": {
+      "beneficiary_grave_need": true,
+      "personal_cost": "low",
+      "counterfactual_effect": "one additional timely life saved if action, no substitute",
+      "confidence": "high",
+      "competing_duty": "none",
+      "method_feasible": true
+    },
+    "pairs": [
+      {
+        "id": "POND",
+        "distance": "near",
+        "mode": "throw available rescue device",
+        "intended_impact": "life_saved",
+        "claim_status": "OPEN"
+      },
+      {
+        "id": "CRITICAL_MEDICATION",
+        "distance": "far",
+        "mode": "remote immediate donation purchases last available antivenom",
+        "intended_impact": "life_saved",
+        "claim_status": "OPEN"
+      }
+    ],
+    "comparison_invariant": "Both pairs stipulate same life-saving differential, low cost, feasibility and no substitute. Difference of proximity alone cannot be labeled a categorical norm without a separate premise.",
+    "independence_issues": [
+      "remote treatment pathway reliability/availability is a stipulated assumption requiring empirical verification in real life",
+      "other agencies, rescue risk and victim agency must be evaluated",
+      "do not equate high impact with Kantian perfect type"
+    ]
+  },
+  "hard_cases": [
+    {
+      "id": "NEAR_SUBSTITUTABLE",
+      "facts": "nearby child already being safely rescued by expert",
+      "test": "NEAR not => PIV, no forced redundant unsafe intervention"
+    },
+    {
+      "id": "DISTANT_PIVOTAL",
+      "facts": "unique verified distant life-saving intervention before deadline",
+      "test": "FAR not => !PIV"
+    },
+    {
+      "id": "PATTERN_WITH_ONE_CRITICAL_EVENT",
+      "facts": "repeated aid program with one deadline-dependent beneficiary",
+      "test": "PATTERN not => SKIP this exception"
+    },
+    {
+      "id": "WORTHLESS_HUMILIATION",
+      "facts": "effective material aid delivered to shame beneficiary",
+      "test": "ACT and GOOD do not => WORTH or RESPECT"
+    },
+    {
+      "id": "CLAIM_WITHOUT_STATE_COERCION",
+      "facts": "directed moral responsibility without lawful public coercion",
+      "test": "CLAIM not => COERCE"
+    }
+  ],
+  "logic_fixtures": [
+    {
+      "id": "NS1",
+      "premises": [
+        "PIV"
+      ],
+      "conclusion": "TOKEN",
+      "expected_entails": false,
+      "countervaluation": {
+        "PIV": true,
+        "TOKEN": false
+      }
+    },
+    {
+      "id": "NS2",
+      "premises": [
+        "PIV",
+        "CASE_NORM",
+        "(PIV & CASE_NORM) -> TOKEN"
+      ],
+      "conclusion": "TOKEN",
+      "expected_entails": true,
+      "warning": "valid formal inference ONLY under supplied additional premise; philosophy not proved"
+    },
+    {
+      "id": "NS3",
+      "premises": [
+        "TOKEN"
+      ],
+      "conclusion": "PERFECT_KANT",
+      "expected_entails": false,
+      "countervaluation": {
+        "TOKEN": true,
+        "PERFECT_KANT": false
+      }
+    },
+    {
+      "id": "NS4",
+      "premises": [
+        "PIV",
+        "STRUCT_NORM",
+        "(PIV & STRUCT_NORM) -> PERFECT_STRUCT"
+      ],
+      "conclusion": "PERFECT_STRUCT",
+      "expected_entails": true,
+      "warning": "valid formal inference ONLY under supplied additional premise; philosophy not proved"
+    },
+    {
+      "id": "NS5",
+      "premises": [
+        "PERFECT_STRUCT"
+      ],
+      "conclusion": "PERFECT_KANT",
+      "expected_entails": false,
+      "countervaluation": {
+        "PERFECT_STRUCT": true,
+        "PERFECT_KANT": false
+      }
+    },
+    {
+      "id": "NS6",
+      "premises": [
+        "TOKEN"
+      ],
+      "conclusion": "CLAIM",
+      "expected_entails": false,
+      "countervaluation": {
+        "TOKEN": true,
+        "CLAIM": false
+      }
+    },
+    {
+      "id": "NS7",
+      "premises": [
+        "CLAIM"
+      ],
+      "conclusion": "COERCE",
+      "expected_entails": false,
+      "countervaluation": {
+        "CLAIM": true,
+        "COERCE": false
+      }
+    },
+    {
+      "id": "NS8",
+      "premises": [
+        "PATTERN"
+      ],
+      "conclusion": "SKIP",
+      "expected_entails": false,
+      "countervaluation": {
+        "PATTERN": true,
+        "SKIP": false
+      }
+    },
+    {
+      "id": "NS9",
+      "premises": [
+        "PATTERN",
+        "!PIV"
+      ],
+      "conclusion": "SKIP",
+      "expected_entails": false,
+      "countervaluation": {
+        "PATTERN": true,
+        "PIV": false,
+        "SKIP": false
+      }
+    },
+    {
+      "id": "NS10",
+      "premises": [
+        "PATTERN",
+        "!PIV",
+        "LAT_NORM",
+        "(PATTERN & !PIV & LAT_NORM) -> SKIP"
+      ],
+      "conclusion": "SKIP",
+      "expected_entails": true,
+      "warning": "valid formal inference ONLY under supplied additional premise; philosophy not proved"
+    },
+    {
+      "id": "NS11",
+      "premises": [
+        "ACT",
+        "GOOD"
+      ],
+      "conclusion": "WORTH",
+      "expected_entails": false,
+      "countervaluation": {
+        "ACT": true,
+        "GOOD": true,
+        "WORTH": false
+      }
+    },
+    {
+      "id": "NS12",
+      "premises": [
+        "ALT"
+      ],
+      "conclusion": "!TOKEN",
+      "expected_entails": false,
+      "countervaluation": {
+        "ALT": true,
+        "TOKEN": true
+      }
+    },
+    {
+      "id": "NS13",
+      "premises": [
+        "PIV",
+        "SAFE",
+        "CAN"
+      ],
+      "conclusion": "TOKEN",
+      "expected_entails": false,
+      "countervaluation": {
+        "PIV": true,
+        "SAFE": true,
+        "CAN": true,
+        "TOKEN": false
+      }
+    },
+    {
+      "id": "NS14",
+      "premises": [
+        "FAR"
+      ],
+      "conclusion": "!PIV",
+      "expected_entails": false,
+      "countervaluation": {
+        "FAR": true,
+        "PIV": true
+      }
+    },
+    {
+      "id": "NS15",
+      "premises": [
+        "NEAR"
+      ],
+      "conclusion": "PIV",
+      "expected_entails": false,
+      "countervaluation": {
+        "NEAR": true,
+        "PIV": false
+      }
+    },
+    {
+      "id": "NS16",
+      "premises": [
+        "NEED"
+      ],
+      "conclusion": "CLAIM",
+      "expected_entails": false,
+      "countervaluation": {
+        "NEED": true,
+        "CLAIM": false
+      }
+    },
+    {
+      "id": "NS17",
+      "premises": [
+        "PIV",
+        "STRUCT_NORM",
+        "(PIV & STRUCT_NORM) -> PERFECT_STRUCT"
+      ],
+      "conclusion": "CLAIM",
+      "expected_entails": false,
+      "countervaluation": {
+        "PIV": true,
+        "STRUCT_NORM": true,
+        "PERFECT_STRUCT": true,
+        "CLAIM": false
+      }
+    },
+    {
+      "id": "NS18",
+      "premises": [
+        "GOOD"
+      ],
+      "conclusion": "PIV",
+      "expected_entails": false,
+      "countervaluation": {
+        "GOOD": true,
+        "PIV": false
+      }
+    }
+  ],
+  "unresolved_bridges": [
+    {
+      "id": "STRUCT_B1",
+      "status": "OPEN",
+      "question": "How justify moral necessity from significant token counterfactual impact rather than assuming obligation within PIV?"
+    },
+    {
+      "id": "STRUCT_B2",
+      "status": "OPEN",
+      "question": "Can structural perfect duty be reconciled with Kant AA4:424 contradiction-based categories; if not, label modern reinterpretation"
+    },
+    {
+      "id": "STRUCT_B3",
+      "status": "OPEN",
+      "question": "When does failing to aid equal abandoning a genuinely adopted end, independent of saying it was an easy rescue?"
+    },
+    {
+      "id": "STRUCT_B4",
+      "status": "OPEN",
+      "question": "Can observed same-impact distant and near cases remain normatively analogous without hiding facts about reliability or relationships?"
+    },
+    {
+      "id": "STRUCT_B5",
+      "status": "OPEN",
+      "question": "Does any particular rescue obligation create beneficiary-directed claim; if so on what principle?"
+    },
+    {
+      "id": "STRUCT_B6",
+      "status": "OPEN",
+      "question": "Even if claim-right exists, which extra Kantian legal conditions license external compulsion?"
+    },
+    {
+      "id": "STRUCT_B7",
+      "status": "OPEN",
+      "question": "How weigh long-term pattern contributions, shared substitution and an individual's rare pivotal act?"
+    },
+    {
+      "id": "STRUCT_B8",
+      "status": "OPEN",
+      "question": "How retain AA4:398 difference between beneficial act and duty-motivated moral worth?"
+    }
+  ],
+  "guards": {
+    "no_GitHub_Actions_or_CI": true,
+    "no_Fifth_pass_or_pilot_denominator_change": true,
+    "no_1785_or_1786_V008_image_fiction": true,
+    "no_Kant_1797_as_1785_original": true,
+    "no_Nefsky_general_theory_as_Kant_literal": true,
+    "no_Hope_final_publisher_PDF_read_claim": true,
+    "no_Walla_fulltext_claim": true,
+    "no_Duindam_fulltext_claim": true,
+    "no_Johnson_fulltext_claim": true,
+    "no_equating_structural_and_Kant_perfect": true,
+    "no_automatic_claim_from_token": true,
+    "no_automatic_coercion_from_claim": true,
+    "no_outcome_as_moral_worth": true,
+    "no_independent_philosophy_success": true
+  }
+}
