@@ -1,5 +1,13 @@
 # 验收与修订日志
 
+## 2026-10-29｜Esteves/Saunders/Sticker 证明目标增量审计（新增真正学术争论，不增加哲学验收）
+
+- **新第一手葡语论文** Esteves2024 *Kant e-prints* **22页原PDF可检索文本**实际核读自由的内/外部区别、立法`Wille`与执行`Willkür`，重点印14–21；PDF截图工具连续超时，**未完成任何PDF页图目视校验**。作者否认AA4:450等于互为前提的形式循环，更关注有限意志为何受`Sollen`命令；不能冒称他已给出G₂非循环完整证明。
+- Saunders2024 *Inquiry* 出版商检索中取得摘要、方法与§7结论实质原文段，**直接全文403/机构库403，未读全文PDF/HTML**；其目标是论证自视自由之实践正当性，而非从零证明法则。Sticker2014 Cambridge开放HTML此前已全文核读，这轮重核其恶棍例仅部分确认演绎、较高内在价值不等于**无条件效力**的反方；不可重复计首次全文。
+- 直接核查AA4:447/448/449/450/452–454/459/461德国学院版**在线转录**，不是1785原印D3。新建[三方实质对抗报告](../05-audit/GIII-DEDUCTION-TARGET-ESTEVES-SAUNDERS-STICKER-2026.md)、[14逻辑/12反例/6目标/8开放桥](../03-comparisons/GIII-DEDUCTION-TARGET-COMPETING-INTERPRETATIONS-2026.json)、[离线检验脚本](../05-audit/validate_giii_deduction_targets_2026.py)；GitHub原始JSON独立JS实际穷举**14/14及12/12反例**，**未运行完整repo Python/Actions/CI**。
+- 新证直接进入**原有**R-B2第四轮`giii_supplement.target_reassessment_2026`与G-B2第四轮`giii_target_reassessment_2026`，父校验器缺节点即失败；没有第5轮、新主试验页或新哲学通过分母。原旧计数7/7、4/7、3/7、2/7；**独立哲学验收0/7**，V-008双版印80D3未核。PR#38保持Draft、不合并，不启用Actions/CI。
+
+
 ### 2026-10-29｜远端回读验证（不运行仓库Python）
 
 - GitHub远端直接读取**12份相关最新文件**，结构与证据状态**27/27**项检查通过；旧七项证明义务全部维持OPEN，原第四轮分母不变。
