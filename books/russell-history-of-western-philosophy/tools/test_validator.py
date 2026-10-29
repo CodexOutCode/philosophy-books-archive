@@ -526,5 +526,46 @@ class ValidatorTests(unittest.TestCase):
 
 
 
+    def test_r01c_treats_modern_transcripts_same_witness(self):
+        with tempfile.TemporaryDirectory() as name:
+            repo=Path(name)/"repo"
+            shutil.copytree(ROOT,repo,ignore=shutil.ignore_patterns(".git","__pycache__"))
+            p=repo/"02-annotations/R01-modern-claims.json"
+            x=json.loads(p.read_text(encoding="utf-8"))
+            x["russell_witness_same_source_family"]=["S123"]
+            p.write_text(json.dumps(x,ensure_ascii=False),encoding="utf-8")
+            self.assertTrue(any("R01C fabricated independence/sample" in e for e in validate(repo)))
+
+    def test_r01c_requires_correct_chapter_witness(self):
+        with tempfile.TemporaryDirectory() as name:
+            repo=Path(name)/"repo"
+            shutil.copytree(ROOT,repo,ignore=shutil.ignore_patterns(".git","__pycache__"))
+            p=repo/"02-annotations/R01-modern-claims.json"
+            x=json.loads(p.read_text(encoding="utf-8"))
+            x["claims"][0]["source_ids"].remove("S123")
+            p.write_text(json.dumps(x,ensure_ascii=False),encoding="utf-8")
+            self.assertTrue(any("R01C missing Russell chapter source" in e for e in validate(repo)))
+
+    def test_r01c_rejects_forged_first_print(self):
+        with tempfile.TemporaryDirectory() as name:
+            repo=Path(name)/"repo"
+            shutil.copytree(ROOT,repo,ignore=shutil.ignore_patterns(".git","__pycache__"))
+            p=repo/"05-audit/R01C-ASSERTION-LEDGER.json"
+            x=json.loads(p.read_text(encoding="utf-8"))
+            x["primary_original_first_print_collated"]=True
+            p.write_text(json.dumps(x,ensure_ascii=False),encoding="utf-8")
+            self.assertTrue(any("R01C fake first-print" in e for e in validate(repo)))
+
+    def test_r01c_ledger_drift_rejected(self):
+        with tempfile.TemporaryDirectory() as name:
+            repo=Path(name)/"repo"
+            shutil.copytree(ROOT,repo,ignore=shutil.ignore_patterns(".git","__pycache__"))
+            p=repo/"05-audit/R01C-ASSERTION-LEDGER.json"
+            x=json.loads(p.read_text(encoding="utf-8"))
+            x["items"][0]["bridge_type"]="wrong"
+            p.write_text(json.dumps(x,ensure_ascii=False),encoding="utf-8")
+            self.assertTrue(any("R01C evidence ledger drift" in e for e in validate(repo)))
+
+
 if __name__ == "__main__":
     unittest.main()

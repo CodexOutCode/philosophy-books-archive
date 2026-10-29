@@ -1,0 +1,201 @@
+{
+  "schema_version": "0.1",
+  "batch": "R01-C",
+  "scope": "3 preselected modern chapters in Book III: Descartes IX, Locke XIV, Marx XXVII; purposive comparison, not whole-book rate",
+  "sample_random": false,
+  "russell_witness_same_source_family": [
+    "S123",
+    "S124",
+    "S125"
+  ],
+  "primary_text_versions_explicit": true,
+  "first_print_collated": false,
+  "claims": [
+    {
+      "id": "R01C-C01",
+      "subject": "笛卡尔：新数学和天文学给思想带来方法自信，但不是我思命题的证明",
+      "chapter": "Descartes",
+      "russell_locator": "S123 Book III Part I Ch IX candidate pp557–561, lines1629–1646 and 1699–1708",
+      "historical_context": "17世纪新物理学、天文学、解析几何与拉弗莱什数学教育；Russell认为笛卡尔首先以发现者身份写哲学",
+      "target": "不依赖传统权威重建知识基础及数学化自然观",
+      "author_text": "Descartes Discourse IV S127 阐述怀疑感官/梦境及我思存在的首个确定命题",
+      "bridge_type": "explicit_hypothesis_with_two_paths",
+      "bridge_mechanism": "科学革命→新的研究信心/研究方法作为时代推动，数学成果与Cogito的逻辑确认另走哲学论证路径",
+      "best_reading": "Russell从科学时代、方法创新与个人推理区分，实际上提供多路径而不是社会阶级直接决定Cogito真值",
+      "counterpressure": "从时代中新科学兴盛推不出‘我思故我在’在逻辑上有效；也不能断言所有此前哲学家不自觉创新",
+      "recheck": "核Descartes 1637法文Discours第四部分、Meditation II及Russell早期印本，以明晰Russell不同作品的混用",
+      "source_ids": [
+        "S123",
+        "S127"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01C-C02",
+      "subject": "笛卡尔：宗教裁决对未出版的《世界》形成具名制度影响",
+      "chapter": "Descartes",
+      "russell_locator": "S123 Ch IX candidate pp559–560 lines1658–1680, Galileo 1616/1633 and suppressed Le Monde",
+      "historical_context": "伽利略物理学遭宗教权威裁决、笛卡尔在荷兰的跨信仰出版条件",
+      "target": "是否公开发表宇宙学文本以及作者如何自我审查",
+      "author_text": "Descartes Discourse VI 1853 English S126 explicitly refers to condemned physics and change of publication plan",
+      "bridge_type": "named_institutional_channel",
+      "bridge_mechanism": "对他人物理学的禁令→作者担忧自己观点被审查→推迟/放弃同类自然学著作发表，属于传播机制",
+      "best_reading": "Russell有直接可回溯的作者自述，不能说时代背景只在同一章平行出现",
+      "counterpressure": "法文原段未直接点名Galileo（1853译者脚注点名）；Russell同时推测1616密裁但作者所述出版变更主要常联系1633，应分辨两事件",
+      "recheck": "比较1637法文Discours VI、1633具体禁令及书信；对Russell‘1616可能听闻’保留推测词，不把推测升级为史实",
+      "source_ids": [
+        "S123",
+        "S126"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01C-C03",
+      "subject": "笛卡尔：三十年战争的生平背景不能推出我思哲学的具体证明",
+      "chapter": "Descartes",
+      "russell_locator": "S123 Ch IX lines1647–1657; pp558–559, winter '1619-70' suspect OCR artifact",
+      "historical_context": "欧洲宗教战争及军旅经历；Russell描述笛卡尔独处思索",
+      "target": "系统怀疑、思维实体与存在确定性",
+      "author_text": "Discourse IV S127 first-person account of methodic doubt, cogito and body-mind distinction",
+      "bridge_type": "adjacency_and_biographical_context",
+      "bridge_mechanism": "战争经历→写作环境与机缘，Russell未据此证明Cogito的中间哲学推理",
+      "best_reading": "传记细节对理解作者创造环境有价值；Russell没有明说战争逻辑地造成我思命题",
+      "counterpressure": "第三方转录中的‘1619-70’明显异常，须用编定传记/原版文字修正；不能以趣闻代替原典推理",
+      "recheck": "检查原始排印应为1619–20等文献证据与法文原文本，排除OCR噪声",
+      "source_ids": [
+        "S123",
+        "S127"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01C-C04",
+      "subject": "洛克《政府论两篇》的‘写于1689–1690’应按草拟/出版/前言分开",
+      "chapter": "Locke",
+      "russell_locator": "S124 Book III Part I Ch XIV opening candidate p617 lines3038–3042",
+      "historical_context": "1680年代排斥危机、1688光荣革命、1689出版和后成革命理论资源",
+      "target": "反对君权神授和人民有限授权",
+      "author_text": "Locke Second Treatise §1 S128 explicit Filmer rebuttal; SEP Locke biography §4 S129 dates bulk writing ~1681",
+      "bridge_type": "chronological_conflation",
+      "bridge_mechanism": "Russell由1688革命后的政治出版时机直接说明作者写作时机，遮蔽此前排斥危机对思想形成的作用",
+      "best_reading": "两篇在1689前后出版且序言公开支持革命，Russell指出的后世公共影响是实质事实",
+      "counterpressure": "把成书主笔时间写作1689–90与现有学术年谱明显不符；只凭SEP亦不能说所有段落必然均写于1681",
+      "recheck": "核《政府论两篇》1689出版页/序、Laslett校勘/Locke手稿时间链及Russell首印原句",
+      "source_ids": [
+        "S124",
+        "S128",
+        "S129"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01C-C05",
+      "subject": "洛克：Filmer的父权君权与反驳论证有真实文本中介",
+      "chapter": "Locke",
+      "russell_locator": "S124 Ch XIV pp617–623 lines3040–3135, Patriarcha family authority",
+      "historical_context": "斯图亚特王朝、王权神授、宗教派系与议会政治斗争",
+      "target": "政治权力不是亚当的父权遗传，人民本来自由平等",
+      "author_text": "Locke Second Treatise §1–2 S128, directly denies Adam fatherhood dominion and introduces an alternate authority explanation",
+      "bridge_type": "named_textual_transmission",
+      "bridge_mechanism": "Filmer《族长论》明确理论命题→Locke以自然自由/合法授权拆解；Russell记具名论战而非单讲政权更替",
+      "best_reading": "Russell很好地区别时代争论与具体理性反驳，正体现序言宣称的互相作用",
+      "counterpressure": "意识形态论敌真实≠证明Locke自然法每一前提；Russell用宗教/阶级联盟解释论争流行仍需外部历史验证",
+      "recheck": "核Filmer Patriarcha 1680印本与Locke第一论相关节及二论 §1–2原始1689排印",
+      "source_ids": [
+        "S124",
+        "S128",
+        "S130"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01C-C06",
+      "subject": "洛克：从财产权/同意到现代资本主义的解释必须承认其文本限度",
+      "chapter": "Locke",
+      "russell_locator": "S124 Ch XIV pp623–641 lines3183–3205 and 3273–3285 and end lines3584–3594",
+      "historical_context": "新教财产权话语、信贷中间阶级、后来工业资本组织和国际国家冲突",
+      "target": "财产保护、有限政府、立法权信托与人民撤销授权",
+      "author_text": "Locke Second Treatise §149 and §222 S128, limits government and returns fiduciary power to people; SEP S130 dissent on property readings",
+      "bridge_type": "mixed_evidence_and_temporal_projection",
+      "bridge_mechanism": "Russell用宗教经济环境理解财产权论述，再把Locke个人财产主体与20世纪大型公司相比较",
+      "best_reading": "其时间比较承认政治理论适用条件变化，‘工业时代组织冲突’是分析性批评，不是强行证明Locke直接孕育今日所有制度",
+      "counterpressure": "从新教商人支持/政治联盟推‘该哲学不过资本家利益’会忽略自然法限制、同意和公共利益的独立规范论证；当代概念不得当作者自述",
+      "recheck": "核Second Treatise §§27,31,46–50,119,149,222与Russell原版和现代财产权争论",
+      "source_ids": [
+        "S124",
+        "S128",
+        "S130"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01C-C07",
+      "subject": "马克思：罗素明确列举黑格尔、费尔巴哈、恩格斯与英国劳动条件的中介",
+      "chapter": "Marx",
+      "russell_locator": "S125 Book III Part II Ch XXVII pp782–784 lines6907–6945",
+      "historical_context": "德国青年黑格尔派、新闻审查、法国社会主义、英格兰工业经济与1848革命",
+      "target": "实践、历史唯物主义、社会变革的国际思想综合",
+      "author_text": "Marx original-form Theses I–III and XI S131; Engels1888 edited witness S132",
+      "bridge_type": "explicit_named_intermediary_but_not_verified",
+      "bridge_mechanism": "Hegel/Feuerbach思想→马克思哲学问题，Engels与英国工业报道→经济/劳动条件认识，政治流亡→传播条件",
+      "best_reading": "Russell警告过度突出单一面向会扭曲马克思，展现史学因果多源而非经济决定论单链",
+      "counterpressure": "Russell提供的是传记的媒介主张而不是每种理论源流严格论证；跨国家影响/私人关系细节需同期书信和原作核证",
+      "recheck": "核Marx–Engels1844–46书信、原始出版年谱、Hegel与Feuerbach真实原文本，尤其国际经济理解的独立形成",
+      "source_ids": [
+        "S125",
+        "S131",
+        "S132"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01C-C08",
+      "subject": "马克思的实践真理：1845原稿与1888恩格斯整理本不可伪装同一",
+      "chapter": "Marx",
+      "russell_locator": "S125 Ch XXVII printed pp783–785 lines6938–6962, cites Theses on Feuerbach footnote",
+      "historical_context": "旧唯物主义/青年黑格尔主义争议及革命实践，后世1888整理刊行",
+      "target": "认识不只是静态客体摹写，而与人类行动及现实变革关联",
+      "author_text": "S131 original version (Marx 1845, first published 1924) §1–3 §11; S132 edited by Engels 1888 version §I–III §XI",
+      "bridge_type": "direct_primary_conceptual_bridge_with_versions",
+      "bridge_mechanism": "Russell具名援引十一条提纲中的实践/改变世界论证，哲学内容直接可用原作者文本而非仅以生平说明",
+      "best_reading": "Russell确实读/引到哲学命题，且把马克思物质观与旧原子论分开，是正面贡献",
+      "counterpressure": "1845手稿、恩格斯1888改写、2002/1969英译不同；实践是‘检验真理’不代表所有命题靠政治成功自动证明为真；Russell所据确切文本版本待查",
+      "recheck": "校对MECW 5原稿与Engels1888德文文本、Russell1945印页及确切英译",
+      "source_ids": [
+        "S125",
+        "S131",
+        "S132"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01C-C09",
+      "subject": "马克思章节中的反还原论：罗素承认受影响却排除精细逻辑证明",
+      "chapter": "Marx",
+      "russell_locator": "S125 Ch XXVII printed pp785–788 lines6974–7022 and 7034–7042",
+      "historical_context": "十九世纪工业社会、经济生产关系、政治权力与战争",
+      "target": "社会史视野中哲学倾向的形成，与普遍者/本体论证明的技术有效性",
+      "author_text": "Marx Theses II/III/VI S131; Russell 1920 Practice and Theory of Bolshevism §Materialistic Theory S133",
+      "bridge_type": "explicit_self_reflexive_limits",
+      "bridge_mechanism": "Russell承认自己的哲学史受历史唯物主义启发，却明确增加政治权力条件，并拒绝用社会环境裁定技术性的推理有效性",
+      "best_reading": "这一章是R01最大反身性证据：不是把所有思想缩成经济基础，而是公开说哪些解释可以/不可以",
+      "counterpressure": "Russell仍会把笛卡尔以来哲学一概说成商业中产阶级偏见，这种宏观判断与他宣称的技术例外是否一致需逐章考核；其‘现代逻辑已彻底驳倒本体论证明’亦不能不受审计",
+      "recheck": "追索Russell Power 1938、1920其他著作与本书前言差异，并用R05/B原典核技术成败",
+      "source_ids": [
+        "S125",
+        "S131",
+        "S133"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    }
+  ]
+}

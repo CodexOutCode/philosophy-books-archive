@@ -590,6 +590,51 @@ def validate(root: Path = ROOT) -> list[str]:
                 if item.get("bridge_type") != by_id.get(k,{}).get("bridge_type") or set(item.get("source_ids",[])) != set(by_id.get(k,{}).get("source_ids",[])):
                     errors.append(f"R01B evidence drift: {k}")
 
+    # R01-C: modern chapters are purposive samples; publication date is not drafting date.
+    r01c_path = root / "02-annotations/R01-modern-claims.json"
+    r01c_audit = root / "05-audit/R01C-ASSERTION-LEDGER.json"
+    if r01c_path.is_file():
+        cdata = read_json(r01c_path)
+        crows = cdata.get("claims", [])
+        cids = [x.get("id") for x in crows]
+        if not crows or len(cids) != len(set(cids)):
+            errors.append("R01C duplicate or absent claims")
+        if cdata.get("sample_random") is not False or set(cdata.get("russell_witness_same_source_family", [])) != {"S123","S124","S125"}:
+            errors.append("R01C fabricated independence/sample")
+        for x in crows:
+            key = x.get("id")
+            if not isinstance(key, str) or not re.fullmatch(r"R01C-C[0-9]{2}", key):
+                errors.append(f"R01C invalid ID: {key}")
+            if x.get("status") != "provisional" or x.get("independent_review") is not False:
+                errors.append(f"R01C falsely certified: {key}")
+            if x.get("chapter") not in {"Descartes","Locke","Marx"}:
+                errors.append(f"R01C invalid chapter: {key}")
+            if not set(x.get("source_ids", [])).issubset(source_ids):
+                errors.append(f"R01C bad source: {key}")
+            needs = {"Descartes":"S123","Locke":"S124","Marx":"S125"}
+            if needs.get(x.get("chapter")) not in x.get("source_ids", []):
+                errors.append(f"R01C missing Russell chapter source: {key}")
+            for field in ("subject","russell_locator","historical_context","target","author_text",
+                          "bridge_type","bridge_mechanism","best_reading","counterpressure","recheck"):
+                if not x.get(field):
+                    errors.append(f"R01C missing {field}: {key}")
+        if not r01c_audit.is_file():
+            errors.append("R01C missing evidence ledger")
+        else:
+            audit = read_json(r01c_audit)
+            audits = audit.get("items", [])
+            a_ids = [x.get("id") for x in audits]
+            if set(a_ids) != set(cids) or len(a_ids) != len(set(a_ids)):
+                errors.append("R01C evidence mapping mismatch")
+            if audit.get("russell_1945_first_print_collated") is not False or audit.get("primary_original_first_print_collated") is not False or audit.get("independent_review") is not False:
+                errors.append("R01C fake first-print or peer review")
+            by_id = {x.get("id"):x for x in crows}
+            for a in audits:
+                k = a.get("id")
+                if a.get("status")!="provisional" or a.get("original_print_collated") is not False or a.get("independent_review") is not False:
+                    errors.append(f"R01C false audited promotion: {k}")
+                if set(a.get("source_ids",[])) != set(by_id.get(k,{}).get("source_ids", [])) or a.get("bridge_type")!=by_id.get(k,{}).get("bridge_type"):
+                    errors.append(f"R01C evidence ledger drift: {k}")
     for md in root.rglob("*.md"):
         if ".git" in md.parts:
             continue

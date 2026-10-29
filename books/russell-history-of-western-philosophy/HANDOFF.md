@@ -2,7 +2,7 @@
 
 - 分书路径：`books/russell-history-of-western-philosophy/`。优先读 [README](README.md) → [阅读路线](READING-ROUTE.md) → [TODO](00-control/TODO.md) → R01/R02/R03 正文和审计。
 - 原独立本地工程最后提交 `1b8fe82`，是资料溯源；迁入共享仓库另行提交，不将其 Git 历史接到共享 `main`。
-- 98 张候选论点（R01 7、R01-B 8、R02 7、R03 10、R04 8、R05-A 8、R05-B 6、R05-C 8、R06-A 8、R06-B 3、R06-C 7、R07-A 8、R07-B 10），均 provisional。依证据优先级继续原印核对，R05-B 以亚里士多德逻辑史及弗雷格原著承接，不需人工确认。
+- 107 张候选论点（R01 7、R01-B 8、R01-C 9、R02 7、R03 10、R04 8、R05-A 8、R05-B 6、R05-C 8、R06-A 8、R06-B 3、R06-C 7、R07-A 8、R07-B 10），均 provisional。依证据优先级继续原印核对，R05-B 以亚里士多德逻辑史及弗雷格原著承接，不需人工确认。
 - 切勿改《乌合之众》的 N32 状态或其他分书内容。当前 PR #37 正在添加两本文明史和总索引；本批只涉及罗素分书。
 - PR 应单独为 Draft，完成后要核远端 head/tree/blob 和差异范围；不能把本地测试当作 GitHub 检查或学术审读。
 
@@ -41,3 +41,7 @@ R05-C八题已回读S63–S75，回填R05-B-C05亚里士多德II.19希腊文证�
 ## R01-B 跨章编史方法实际核验（2026-10-29）
 
 不人为重开计划：在Broad/Berlin1947批评之上直接读Russell前言、Book I Sparta→Plato、Book II 11世纪改革→Anselm、阿拉伯→拉丁接受，新增8条**目的性非随机**因果桥梁分析卡及S119–S122四段同一转录见证。资料见`02-annotations/R01-bridge-audit.md`和`03-comparisons/R01B-CAUSAL-BRIDGE-MATRIX.md`。关键发现是存在具名传递/制度机制，亦存在长时段外推/相邻叙事但没具体论证。**不宣全书百分比**，不把同一网站4段说成独立4个原印版本。新卡全部provisional；R07 Broad/Berlin正文补跨链。下一段继续R01-C取近代样本，原典核Sparta/Plato与Anselm；PR #41 Draft，GitHub Actions/CI禁令原样持续。
+
+## R01-C 近代三章证据修复（2026-10-29）
+
+笛卡尔Book III Ch IX、洛克Ch XIV、马克思Book III Part II Ch XXVII九卡，S123–S133十一来源。其中Russell现代卷第三方文本S123–S125属于同一页、非3份独立版本；Descartes IV/VI 1853译、Locke 1824重印、Marx1845原稿系英译/Engels1888编辑版本明确分层。实质纠错：Russell误写Locke两篇成文1689–90，SEP将主要写作追溯约1681排斥危机，1689为出版/革命序言；Descartes第六部分审查影响出版有作者自述、但不证明Cogito；Marx章Russell承认历史唯物主义对其影响同时坚持技术推理不可被经济条件直接决定。新9卡全部provisional，后续补法文/德文/首印及同期原件，继续同一Draft PR #41，不跑Actions/CI不更新其他书。

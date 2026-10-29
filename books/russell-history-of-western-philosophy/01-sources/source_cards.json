@@ -1082,6 +1082,105 @@
       "read_scope": "Book II Part II Ch X lines12235–12461, embedded printed pp419–427; Latin Averroist transmission and categorical verdict of limited Arabic originality",
       "supports": "Russell explicitly names Islamic→Latin transmission, translators, Averroist reception and his valuation of Arabic originality",
       "does_not_support": "Not proof original Islamic philosophy was devoid of innovation or the entire influence chain; same text-witness family as S76, no new independent edition"
+    },
+    {
+      "id": "S123",
+      "url": "https://studylib.net/doc/8038761/-a-history-of-western-philosophy.-2nd-ed.-bertrand-russel...",
+      "type": "russell_modern_chapter_transcript_ambiguous_edition",
+      "access": "scoped_read",
+      "read_scope": "Book III Part I Ch IX Descartes, third party HTML lines1629–1800, displayed candidate printed pp557–568; header says 1961 2nd ed/reprint1984 but embedded copyright 1945 Fourth Printing",
+      "supports": "Actual Russell treatment: new astronomy, Dutch toleration, Galileo and Le Monde, cogito and separate argument",
+      "does_not_support": "Not 1945 first impression or editorially authenticated 1961 text; same website as S124/S125, not independent three print witnesses"
+    },
+    {
+      "id": "S124",
+      "url": "https://studylib.net/doc/8038761/-a-history-of-western-philosophy.-2nd-ed.-bertrand-russel...",
+      "type": "russell_modern_chapter_transcript_same_witness",
+      "access": "scoped_read",
+      "read_scope": "Book III Part I Ch XIV Locke's Political Philosophy lines3038–3594, displayed candidate pp617–640",
+      "supports": "Russell expressly dates Two Treatises writing 1689–90 and connects Filmer rights, religious differences and property",
+      "does_not_support": "Year of authorship contradicted by later historiography; same third-party Russell transcription not a dated original first-print witness"
+    },
+    {
+      "id": "S125",
+      "url": "https://studylib.net/doc/8038761/-a-history-of-western-philosophy.-2nd-ed.-bertrand-russel...",
+      "type": "russell_modern_chapter_transcript_same_witness",
+      "access": "scoped_read",
+      "read_scope": "Book III Part II Ch XXVII Karl Marx lines6907–7060, candidate printed pp782–790",
+      "supports": "Russell differentiates Hegel/Engels/economy, Marx praxis, economic vs political power, and social influence not decisive for technical arguments",
+      "does_not_support": "Cannot certify original 1945 first impression, all quotations/footnotes or full Marx historical influence chain"
+    },
+    {
+      "id": "S126",
+      "url": "https://en.wikisource.org/wiki/Discourse_on_the_Method/Part_6",
+      "type": "descartes_original_work_public_domain_1853_english_translation",
+      "access": "scoped_read",
+      "read_scope": "Discourse on Method Part VI, 1853 English translation, first paragraphs on condemnation of physics and decision not to publish",
+      "supports": "Descartes' own explicit evidence of institutional context affecting publication choice",
+      "does_not_support": "Translation not 1637 French first edition; named Galileo supplied by translator footnote, not in the main sentence"
+    },
+    {
+      "id": "S127",
+      "url": "https://en.wikisource.org/wiki/Discourse_on_the_Method/Part_4",
+      "type": "descartes_original_work_public_domain_1853_english_translation",
+      "access": "scoped_read",
+      "read_scope": "Discourse on Method Part IV, 1853 English translation, doubt/think therefore exist and mind/body distinction",
+      "supports": "Author's epistemic derivation can be separated from his war/censorship biographical context",
+      "does_not_support": "Not a proof the reasoning is valid nor an inspection of 1637 first print French"
+    },
+    {
+      "id": "S128",
+      "url": "https://nlnrac.org/earlymodern/locke/documents/second-treatise.html",
+      "type": "locke_original_work_1824_english_reprint",
+      "access": "scoped_read",
+      "read_scope": "Second Treatise I §§1–2, XIII §149, XIX §§221–222 in public-domain 1824 edition, HTML excerpts read",
+      "supports": "Filmer-paternal-authority target, natural freedom, retained popular supreme power, breach of trust and property",
+      "does_not_support": "Not 1689 first edition, original composition chronology, or full Two Treatises critical version"
+    },
+    {
+      "id": "S129",
+      "url": "https://plato.stanford.edu/entries/locke/",
+      "type": "locke_specialist_secondary_chronology",
+      "access": "scoped_read",
+      "read_scope": "SEP John Locke §4 Two Treatises (updated 2022), written around Exclusion Crisis 1681, prefatory framing after 1688, printed 1689",
+      "supports": "Direct scholarly chronology counter-evidence to Russell's 'wrote in 1689 and 1690'",
+      "does_not_support": "Not a dated 1681 surviving manuscript examination; individual passages might have been revised later"
+    },
+    {
+      "id": "S130",
+      "url": "https://plato.stanford.edu/entries/locke-political/",
+      "type": "locke_specialist_secondary_philosophy",
+      "access": "scoped_read",
+      "read_scope": "SEP Locke's Political Philosophy §§1,3–5, natural rights, property, consent and fiduciary power",
+      "supports": "Independent expert caution on Locke property, natural law, consent, limits of political power",
+      "does_not_support": "Not proof of one uncontested capitalist-reduction interpretation or primary Locke page"
+    },
+    {
+      "id": "S131",
+      "url": "https://www.marxists.org/archive/marx/works/1845/theses/index.htm",
+      "type": "marx_1845_original_manuscript_based_modern_translation",
+      "access": "scoped_read",
+      "read_scope": "Marx Theses on Feuerbach, 1845 original-text-based Cyril Smith 2002 translation, §§1–3,6–11 read",
+      "supports": "Praxis as critique of passive contemplation and human beings as social relations; version not identical to Engels 1888",
+      "does_not_support": "Not original 1845 German manuscript image, nor all later published edits and Hegel/Engels reception"
+    },
+    {
+      "id": "S132",
+      "url": "https://marx-ebooks.github.io/en/archive/marx/works/1845/theses/theses.html",
+      "type": "engels_1888_edited_theses_later_english",
+      "access": "scoped_read",
+      "read_scope": "Marx theses as slightly edited by Engels 1888, in 1969/2005 English transcription, §§I–III, VI and XI read",
+      "supports": "Version difference explicitly catalogued; editor 1888, Marx original 1845 first published 1924",
+      "does_not_support": "Not same wording as Marx 1845 original or an 1888 print facsimile"
+    },
+    {
+      "id": "S133",
+      "url": "https://www.gutenberg.org/cache/epub/17350/pg17350-images.html",
+      "type": "russell_1920_other_work_primary_transcription",
+      "access": "scoped_read",
+      "read_scope": "Russell Practice and Theory of Bolshevism 1920 Part II 'The Materialistic Theory of History', selected passage",
+      "supports": "Russell's own pre-History critique separates historical materialism from metaphysical materialism",
+      "does_not_support": "Not proof his 1945 views entirely unchanged or historical Marxist debates resolved"
     }
   ]
 }
