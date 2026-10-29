@@ -529,6 +529,20 @@
                             "no_actions_ci": true,
                             "full_checkout_python_executed": false,
                             "independent_philosophy_accepted": false
+                          },
+                          "herman_1983_original_scan": {
+                            "status": "OPEN_CONTEXT_ONLY",
+                            "report_ref": "../05-audit/HERMAN-1983-PRIMARY-SECONDARY-MOTIVE-GOOD-WILL-2026.md",
+                            "source": "Barbara Herman Integrity and Impartiality Monist 66(2) 1983 233-250; actual scanned PDF page indices 4-7/printed pp236-239 read",
+                            "primary_secondary": "Primary-duty motive may suffice for required act; limiting-condition duty motive can constrain permissible actions chosen from love",
+                            "real_motivational_role": "Moral permissibility must actually constrain choice, not only post-hoc declaration",
+                            "good_will_count": "Enduring benevolent commitment is not quantified by number of actions with special moral worth",
+                            "scholarly_status": "Herman original differs in some value-condition details from Kahn2026 and Bader2026; philosophical acceptance OPEN",
+                            "original_1785_facsimile_checked": false,
+                            "original_1785_V008_D3": false,
+                            "no_new_pass": true,
+                            "no_Actions_CI": true,
+                            "independent_philosophy_accepted": false
                           }
                         }
                       }
@@ -817,6 +831,15 @@
                 "no_good_will_as_G2_deduction": true,
                 "no_1793_1797_as_1785_edition_image": true,
                 "no_CI_or_Github_Actions": true
+              },
+              "herman_1983_limit_motive_context": {
+                "status": "OPEN_context_not_additional_review",
+                "source_ref": "../05-audit/HERMAN-1983-PRIMARY-SECONDARY-MOTIVE-GOOD-WILL-2026.md",
+                "evidence": "PDF original article printed pages236-239 visually inspected; not Kant first edition",
+                "research_question": "Can secondary permission-filter duty motive actually express good will or action moral worth when agent's first-order motive is loving concern?",
+                "no_automatic_Kahn_or_Bader_resolution": true,
+                "no_G2_authority_acceptance": true,
+                "no_Actions_CI": true
               }
             },
             "giii_target_reassessment_2026": {
