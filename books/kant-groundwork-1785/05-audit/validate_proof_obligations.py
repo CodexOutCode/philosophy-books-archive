@@ -244,6 +244,33 @@ def inspect(data):
                 or charity.get("no_Actions_CI_run") is not True
                 or charity.get("independent_philosophy_acceptance")!="not_passed"):
             errors.append("beneficence adoption/latitude study overclaims moral authority, later Kant text or original witnesses")
+    # Ongoing end-adoption does not by itself determine a mandatory token
+    # at every opportunity. Galvin full HTML != Portmore chapter abstract.
+    temporal = charity.get("temporal_supplement") if charity else None
+    if temporal:
+        if (temporal.get("status")!="open"
+                or temporal.get("scope")!="context_only_AA6:390_393_433_452_453_later_1797"
+                or temporal.get("model_ref")!="BENEFICENCE-TEMPORAL-OPPORTUNITIES-2026.json"
+                or temporal.get("validator_ref")!="../05-audit/validate_beneficence_temporal.py"
+                or temporal.get("sources")!=9
+                or temporal.get("logic_fixtures")!=16
+                or temporal.get("invalid_countervaluations")!=14
+                or temporal.get("open_bridges")!=8
+                or "open full HTML" not in temporal.get("Galvin2025","")
+                or "abstract ONLY" not in temporal.get("Portmore2026","")
+                or "Douglas Portmore author" not in temporal.get("Portmore2026","")
+                or "abstract only" not in temporal.get("Herman2021","")
+                or "article page 405" not in temporal.get("Duindam2025","")
+                or "duty to self" not in temporal.get("historical_context","")
+                or temporal.get("no_global_moral_deduction") is not True
+                or temporal.get("no_1785_first_edition_facsimile") is not True
+                or temporal.get("no_V008_dual_original_imaged") is not True
+                or temporal.get("no_new_review_round") is not True
+                or temporal.get("no_pilot_scope_expansion") is not True
+                or temporal.get("no_actions_ci") is not True
+                or temporal.get("independent_philosophy_accepted") is not False
+                or temporal.get("full_checkout_python_executed") is not False):
+            errors.append("temporal beneficence model falsely promotes Golden-case authority, abstracts, original pages or CI")
     # R-B3: a truth-value counterexample only establishes non-entailment absent a bridge.
     r_b3 = next((p for h in hypotheses for p in h.get("proof_obligations", [])
                  if p.get("id") == "R-B3"), {})
