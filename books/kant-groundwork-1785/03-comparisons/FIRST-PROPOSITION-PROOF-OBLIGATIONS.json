@@ -268,7 +268,29 @@
               "local_run_limit": "self-contained parser and replayed equivalent fixture data checked; exact GitHub JSON and complete repo Python validator not executed locally",
               "CI_triggered": false,
               "no_pilot_scope_expansion": true,
-              "no_new_pass_round": true
+              "no_new_pass_round": true,
+              "finite_means_supplement": {
+                "status": "open",
+                "scope": "AA4:414-420,423 context-only, no pilot expansion",
+                "report_ref": "../05-audit/FUL-FINITE-MEANS-PRACTICAL-RATIONALITY-VS-MORAL-AUTHORITY.md",
+                "model_ref": "FUL-FINITE-MEANS-QUANTIFIER-NORMATIVITY.json",
+                "validator_ref": "../05-audit/validate_ful_finite_means.py",
+                "primary_anchors": 8,
+                "models": 14,
+                "invalidity_witnesses": 11,
+                "open_bridges": 6,
+                "analytic_conditional": "E(e) & K(m,e) & WithinPower(m) & DecisiveReason => RationalWill(m), not actual execution or moral authority",
+                "future_scope": "general capacity for actual and possible future ends, explicitly not present willing of every specific future means",
+                "opposing_views": "Walschots2023 full Springer HTML vs Kleingeld2023 full Springer HTML; Timmons2023 publisher abstract ONLY",
+                "local_validation": "remote-original-JSON JS truth enumeration and 11 actual counterassignments passed; full checkout Python script not executed",
+                "independent_authority_G2": "not_established",
+                "D3_1785": false,
+                "D3_1786_V008": false,
+                "no_new_pass": true,
+                "no_pilot_expansion": true,
+                "no_ci_actions": true,
+                "independent_review": "not_passed"
+              }
             }
           }
         },
@@ -366,7 +388,9 @@
           "contextual_giii_scoundrel": "../05-audit/GIII-SCOUNDREL-NORMATIVE-PRIORITY-AND-ALLISON-DIACHRONIC.md",
           "contextual_giii_scoundrel_scope": "AA4:455 N1 ought may coexist with admitted law violation, not derivation of R-B3",
           "ful_joint_willing_context_ref": "../05-audit/FUL-SIMULTANEITY-KLEINGELD-WALSCHOTS-ONEILL-2023.md",
-          "ful_joint_willing_inference_scope": "conditional_Kant_example_and_motive_means_not_RB3_proof"
+          "ful_joint_willing_inference_scope": "conditional_Kant_example_and_motive_means_not_RB3_proof",
+          "finite_means_context_ref": "../05-audit/FUL-FINITE-MEANS-PRACTICAL-RATIONALITY-VS-MORAL-AUTHORITY.md",
+          "finite_means_context_status": "analytic_instrumental_necessity_is_not_categorical_moral_necessity"
         }
       ]
     },
