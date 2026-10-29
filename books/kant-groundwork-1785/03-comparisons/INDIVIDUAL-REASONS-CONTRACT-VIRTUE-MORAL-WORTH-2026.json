@@ -1,0 +1,478 @@
+{
+  "schema_version": "0.1",
+  "unit_id": "KG-P002",
+  "status": "OPEN_method_and_coverage_not_independently_accepted",
+  "primary_scope": "AA 4:393-400",
+  "historical_scope": {
+    "first_Kant_year": 1785,
+    "later_Kant_year": 1797,
+    "original_1785_image_verified": false,
+    "V008_1785_1786_print80_D3_verified": false,
+    "AA4_pilot_expanded": false,
+    "fifth_pass": false
+  },
+  "sources": [
+    {
+      "id": "KANT_AA4_393",
+      "author": "Immanuel Kant",
+      "year": 1785,
+      "url": "https://korpora.org/kant/aa04/393.html",
+      "tier": "Akademie_transcription_first_part_not_1785_facsimile",
+      "assertion": "only a good will can be good without qualification"
+    },
+    {
+      "id": "KANT_AA4_398",
+      "author": "Immanuel Kant",
+      "year": 1785,
+      "url": "https://korpora.org/kant/aa04/398.html",
+      "tier": "Akademie_transcription_first_part_not_1785_facsimile",
+      "assertion": "helping within ability is duty, duty conforming vs duty motivated"
+    },
+    {
+      "id": "KANT_AA4_400",
+      "author": "Immanuel Kant",
+      "year": 1785,
+      "url": "https://korpora.org/kant/aa04/400.html",
+      "tier": "Akademie_transcription_first_part_not_1785_facsimile",
+      "assertion": "moral worth grounded in principle of willing not expected result"
+    },
+    {
+      "id": "KANT_AA6_220",
+      "author": "Immanuel Kant",
+      "year": 1797,
+      "url": "https://korpora.org/kant/aa06/220.html",
+      "tier": "Akademie_1797_digital_transcription_not_original_facsimile",
+      "assertion": "keeping contracted promise is juridical duty, acting from duty is ethical incentive, duties of love are different kind"
+    },
+    {
+      "id": "KANT_AA6_448",
+      "author": "Immanuel Kant",
+      "year": 1797,
+      "url": "https://korpora.org/kant/aa06/448.html",
+      "tier": "Akademie_1797_digital_transcription_not_original_facsimile",
+      "assertion": "meritorious love and owed respect, avoid humiliating beneficiary"
+    },
+    {
+      "id": "KANT_AA6_454",
+      "author": "Immanuel Kant",
+      "year": 1797,
+      "url": "https://korpora.org/kant/aa06/454.html",
+      "tier": "Akademie_1797_digital_transcription_not_original_facsimile",
+      "assertion": "do not impose personal account of happiness on aid recipient, guard freedom and needs"
+    },
+    {
+      "id": "KANT_AA6_401",
+      "author": "Immanuel Kant",
+      "year": 1797,
+      "url": "https://korpora.org/kant/aa06/401.html",
+      "tier": "Akademie_1797_digital_transcription_not_original_facsimile",
+      "assertion": "objective duty judgement can err, subjective self-reflection about conscience distinct"
+    },
+    {
+      "id": "KAHN_2026",
+      "author": "Samuel Kahn",
+      "year": 2026,
+      "doi": "10.1111/phin.70036",
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/phin.70036",
+      "tier": "Wiley_open_publisher_full_HTML_sections_1_3_not_PDF",
+      "assertion": "good will might be Kant's unenumerated first proposition; duty motive's value derivative of good will; subjective conscientiousness does not ensure rightness; six rival grounds not enough"
+    },
+    {
+      "id": "MULLER_2022",
+      "author": "Nico Dario Müller",
+      "year": 2022,
+      "doi": "10.1007/978-3-031-01930-2_2",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-031-01930-2_2",
+      "tier": "Springer_Palgrave_open_full_HTML_chapter_2_1_to_2_5_not_PDF",
+      "assertion": "love vs respect/meritorious vs owed and practical treatment of beneficiary; chapter is inside animal-ethics book"
+    },
+    {
+      "id": "MELLOR_2025",
+      "author": "Rowan Mellor",
+      "year": 2025,
+      "doi": "10.1111/phpr.70031",
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/phpr.70031",
+      "tier": "Wiley_open_full_HTML_key_sections_1_5_7_not_PDF",
+      "assertion": "group duty need not transmit to individual reasons, but personal promises and expected outcome can supply separate reasons"
+    }
+  ],
+  "typed_terms": {
+    "GROUP": "group ought to realize a joint rescue pattern, not automatically any member obligation",
+    "ROLE": "task assigned by a group, absent any separately established legal or moral undertaking",
+    "CONTRACT": "a legally relevant contractual undertaking exists, not necessarily a claim by the current beneficiary",
+    "ASSURANCE": "nonformal promise or assurance, no automatic contract status",
+    "PROMISE_NORM": "independently interpreted moral/juridical duty to honor this specific valid contract",
+    "RELIABLE": "others expected to do essential paired work, empirical and defeasible",
+    "BENEFICENCE": "ongoing aim to help others, not by itself a mandatory precise contribution token",
+    "IND_NORM": "separately justified individual case-action rule",
+    "IND_DUTY": "this individual ought to carry out this specific safe appropriate action in this case",
+    "ACT": "this individual in fact carries out assigned behavior",
+    "FROM_DUTY": "agent acts because of recognized duty, not merely for promotion/reputation",
+    "BELIEVE_DUTY": "agent sincerely represents the proposed action as duty, without guaranteeing objectively true",
+    "TRUE_DUTY": "the action really is objectively in accordance with moral duty",
+    "GOOD_OUTCOME": "aid leads to successful beneficial outcome",
+    "WORTH": "Kantian genuine moral worth of an action, not exhausted by objective effect",
+    "VALUE_BRIDGE": "Kahn's additional ethical interpretation linking objectively dutiful duty-motivation to unconditional goodness of will",
+    "GOOD_WILL": "unconditionally good will as described at AA4:393, not yet normative proof G2",
+    "G2_AUTHORITY": "independently vindicated objective categorical normativity",
+    "DIRECTED_CLAIM": "a beneficiary holds a particular valid claim against this individual, not equal to general beneficence",
+    "LEGAL_COERCION": "justified external enforcement under Kantian public right, not mere directed claim",
+    "HARM": "one's isolated task imposes additional foreseeable harm if counterpart absent"
+  },
+  "stress_cases": [
+    {
+      "id": "CONTRACTED_MEDIC",
+      "kind": "constructed_not_historical_verdict",
+      "contract": true,
+      "assigned_role": true,
+      "other_reliable": true,
+      "role_completed": false,
+      "coercion_unknown": true,
+      "normative_gap": "contract's actual valid terms and lawful enforcement, action's safety and motive"
+    },
+    {
+      "id": "UNCONSENTED_TASK",
+      "kind": "constructed_not_historical_verdict",
+      "contract": false,
+      "assigned_role": true,
+      "other_reliable": false,
+      "role_completed": false,
+      "coercion_unknown": true,
+      "normative_gap": "a group label is not contractual consent or a duty to harm a patient"
+    },
+    {
+      "id": "CONFIRMED_FUNDING_PLUS_MEDIC",
+      "kind": "constructed_not_historical_verdict",
+      "contract": false,
+      "assigned_role": false,
+      "other_reliable": true,
+      "role_completed": true,
+      "coercion_unknown": true,
+      "normative_gap": "beneficence + effective cooperation may support obligation only via separate case rule"
+    },
+    {
+      "id": "UNRELIABLE_MEDIC",
+      "kind": "constructed_not_historical_verdict",
+      "contract": false,
+      "assigned_role": true,
+      "other_reliable": false,
+      "role_completed": false,
+      "coercion_unknown": true,
+      "normative_gap": "must coordinate or find safe alternative rather than blindly do harmful assigned part"
+    },
+    {
+      "id": "SINCERE_MISTAKEN_HELP",
+      "kind": "constructed_not_historical_verdict",
+      "contract": false,
+      "assigned_role": false,
+      "other_reliable": false,
+      "role_completed": true,
+      "coercion_unknown": true,
+      "normative_gap": "conscientious belief of duty may be objectively false; do not infer moral worth or valid claim"
+    }
+  ],
+  "logic_fixtures": [
+    {
+      "id": "IR1",
+      "premises": [
+        "GROUP"
+      ],
+      "conclusion": "IND_DUTY",
+      "expected_entails": false,
+      "countervaluation": {
+        "GROUP": true,
+        "IND_DUTY": false
+      }
+    },
+    {
+      "id": "IR2",
+      "premises": [
+        "ROLE"
+      ],
+      "conclusion": "CONTRACT",
+      "expected_entails": false,
+      "countervaluation": {
+        "ROLE": true,
+        "CONTRACT": false
+      }
+    },
+    {
+      "id": "IR3",
+      "premises": [
+        "CONTRACT"
+      ],
+      "conclusion": "FROM_DUTY",
+      "expected_entails": false,
+      "countervaluation": {
+        "CONTRACT": true,
+        "FROM_DUTY": false
+      }
+    },
+    {
+      "id": "IR4",
+      "premises": [
+        "CONTRACT"
+      ],
+      "conclusion": "ACT",
+      "expected_entails": false,
+      "countervaluation": {
+        "CONTRACT": true,
+        "ACT": false
+      }
+    },
+    {
+      "id": "IR5",
+      "premises": [
+        "RELIABLE"
+      ],
+      "conclusion": "IND_DUTY",
+      "expected_entails": false,
+      "countervaluation": {
+        "RELIABLE": true,
+        "IND_DUTY": false
+      }
+    },
+    {
+      "id": "IR6",
+      "premises": [
+        "BENEFICENCE"
+      ],
+      "conclusion": "IND_DUTY",
+      "expected_entails": false,
+      "countervaluation": {
+        "BENEFICENCE": true,
+        "IND_DUTY": false
+      }
+    },
+    {
+      "id": "IR7",
+      "premises": [
+        "GOOD_OUTCOME"
+      ],
+      "conclusion": "WORTH",
+      "expected_entails": false,
+      "countervaluation": {
+        "GOOD_OUTCOME": true,
+        "WORTH": false
+      }
+    },
+    {
+      "id": "IR8",
+      "premises": [
+        "BELIEVE_DUTY"
+      ],
+      "conclusion": "TRUE_DUTY",
+      "expected_entails": false,
+      "countervaluation": {
+        "BELIEVE_DUTY": true,
+        "TRUE_DUTY": false
+      }
+    },
+    {
+      "id": "IR9",
+      "premises": [
+        "BELIEVE_DUTY"
+      ],
+      "conclusion": "WORTH",
+      "expected_entails": false,
+      "countervaluation": {
+        "BELIEVE_DUTY": true,
+        "WORTH": false
+      }
+    },
+    {
+      "id": "IR10",
+      "premises": [
+        "FROM_DUTY"
+      ],
+      "conclusion": "TRUE_DUTY",
+      "expected_entails": false,
+      "countervaluation": {
+        "FROM_DUTY": true,
+        "TRUE_DUTY": false
+      }
+    },
+    {
+      "id": "IR11",
+      "premises": [
+        "DIRECTED_CLAIM"
+      ],
+      "conclusion": "LEGAL_COERCION",
+      "expected_entails": false,
+      "countervaluation": {
+        "DIRECTED_CLAIM": true,
+        "LEGAL_COERCION": false
+      }
+    },
+    {
+      "id": "IR12",
+      "premises": [
+        "CONTRACT"
+      ],
+      "conclusion": "DIRECTED_CLAIM",
+      "expected_entails": false,
+      "countervaluation": {
+        "CONTRACT": true,
+        "DIRECTED_CLAIM": false
+      }
+    },
+    {
+      "id": "IR13",
+      "premises": [
+        "ROLE",
+        "RELIABLE"
+      ],
+      "conclusion": "IND_DUTY",
+      "expected_entails": false,
+      "countervaluation": {
+        "ROLE": true,
+        "RELIABLE": true,
+        "IND_DUTY": false
+      }
+    },
+    {
+      "id": "IR14",
+      "premises": [
+        "ASSURANCE",
+        "TRUE_DUTY"
+      ],
+      "conclusion": "LEGAL_COERCION",
+      "expected_entails": false,
+      "countervaluation": {
+        "ASSURANCE": true,
+        "TRUE_DUTY": true,
+        "LEGAL_COERCION": false
+      }
+    },
+    {
+      "id": "IR15",
+      "premises": [
+        "GROUP",
+        "ROLE",
+        "IND_NORM",
+        "(GROUP & ROLE & IND_NORM) -> IND_DUTY"
+      ],
+      "conclusion": "IND_DUTY",
+      "expected_entails": true,
+      "warning": "formal conditional ONLY; Kahn, promise, and individual ethics bridges not independently established"
+    },
+    {
+      "id": "IR16",
+      "premises": [
+        "CONTRACT",
+        "PROMISE_NORM",
+        "(CONTRACT & PROMISE_NORM) -> IND_DUTY"
+      ],
+      "conclusion": "IND_DUTY",
+      "expected_entails": true,
+      "warning": "formal conditional ONLY; Kahn, promise, and individual ethics bridges not independently established"
+    },
+    {
+      "id": "IR17",
+      "premises": [
+        "FROM_DUTY",
+        "TRUE_DUTY",
+        "VALUE_BRIDGE",
+        "(FROM_DUTY & TRUE_DUTY & VALUE_BRIDGE) -> WORTH"
+      ],
+      "conclusion": "WORTH",
+      "expected_entails": true,
+      "warning": "formal conditional ONLY; Kahn, promise, and individual ethics bridges not independently established"
+    },
+    {
+      "id": "IR18",
+      "premises": [
+        "TRUE_DUTY"
+      ],
+      "conclusion": "FROM_DUTY",
+      "expected_entails": false,
+      "countervaluation": {
+        "TRUE_DUTY": true,
+        "FROM_DUTY": false
+      }
+    },
+    {
+      "id": "IR19",
+      "premises": [
+        "GOOD_WILL"
+      ],
+      "conclusion": "G2_AUTHORITY",
+      "expected_entails": false,
+      "countervaluation": {
+        "GOOD_WILL": true,
+        "G2_AUTHORITY": false
+      }
+    },
+    {
+      "id": "IR20",
+      "premises": [
+        "HARM"
+      ],
+      "conclusion": "!GROUP",
+      "expected_entails": false,
+      "countervaluation": {
+        "HARM": true,
+        "GROUP": true
+      }
+    }
+  ],
+  "unresolved_bridges": [
+    {
+      "id": "IND1",
+      "status": "OPEN",
+      "question": "What counts as an actually valid contract rather than mere role assignment or casual assurance?"
+    },
+    {
+      "id": "IND2",
+      "status": "OPEN",
+      "question": "Which promise-generated obligations are juridically coercible versus merely moral in a rescue context?"
+    },
+    {
+      "id": "IND3",
+      "status": "OPEN",
+      "question": "How can reliable cooperation justify an individual action-reason without automatic transmission from collective ought?"
+    },
+    {
+      "id": "IND4",
+      "status": "OPEN",
+      "question": "When should a benevolent person abandon an assigned unsafe action in favor of safe coordination?"
+    },
+    {
+      "id": "IND5",
+      "status": "OPEN",
+      "question": "Do moral beneficiaries normally acquire directed claims or only due consideration, and how may special contracts alter that?"
+    },
+    {
+      "id": "IND6",
+      "status": "OPEN",
+      "question": "Can from-duty motive plus sincerely mistaken objective judgment confer moral worth, or is objectively right action also necessary?"
+    },
+    {
+      "id": "IND7",
+      "status": "OPEN",
+      "question": "Is AA4:393 the unnumbered first proposition in Kant's argument, or Kahn2026's contestable modern reconstruction?"
+    },
+    {
+      "id": "IND8",
+      "status": "OPEN",
+      "question": "How is unconditional goodness of the good will tied noncircularly to G2 categorical authority, not just a value premise?"
+    }
+  ],
+  "guards": {
+    "no_CI_or_GitHub_Actions": true,
+    "no_fifth_round": true,
+    "no_primary_pilot_expansion": true,
+    "no_1785_first_edition_or_V008_D3_upgrade": true,
+    "no_1797_as_1785_source": true,
+    "no_contract_by_role_alone": true,
+    "no_promise_by_group_ought_alone": true,
+    "no_group_transmission_by_definition": true,
+    "no_beneficiary_claim_from_virtue_alone": true,
+    "no_coercion_from_beneficiary_need": true,
+    "no_moral_worth_by_good_outcome": true,
+    "no_subjective_duty_judgment_as_guarantee": true,
+    "no_Kahn_first_proposition_as_author_numbered_text": true,
+    "no_full_pdf_claim_for_scholars": true,
+    "no_G2_independent_philosophy_acceptance": true
+  }
+}
