@@ -1,0 +1,552 @@
+{
+  "schema_version": "0.1",
+  "unit_id": "KG-P002",
+  "status": "research_open_not_independently_accepted",
+  "primary_scope": "AA 4:393-400",
+  "cross_scope": [
+    "AA4:423",
+    "AA4:430",
+    "AA6:230 (1797)"
+  ],
+  "source_records": [
+    {
+      "id": "BYRNE2025",
+      "author": "Thomas Byrne",
+      "title": "Saving and Letting Live",
+      "doi": "10.1111/phpr.70030",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1111/phpr.70030",
+      "reading_tier": "Wiley_publisher_full_HTML_sections_1_2_5_9_and_conclusions_not_PDF",
+      "claims": [
+        "counterfactual difference not always identical to saving",
+        "ordinary pooled gift may not save any determinate B",
+        "earmarked unique beneficiary donor CAN jointly save B",
+        "saving vs letting live is author's contestable metaphysical account"
+      ],
+      "warning": "MIT final published PDF catalog seen but actual click 429, images not inspected"
+    },
+    {
+      "id": "NEFSKY_TENENBAUM2026",
+      "authors": [
+        "Julia Nefsky",
+        "Sergio Tenenbaum"
+      ],
+      "doi": "10.1007/s11098-026-02566-2",
+      "url": "https://link.springer.com/article/10.1007/s11098-026-02566-2",
+      "reading_tier": "Springer_publisher_full_HTML_sections_1_8_reviewed_not_PDF",
+      "claims": [
+        "patterns/collective obligations vs individual pivotal contribution",
+        "full defense that pooled marginal donation rarely actually saves B explicitly outside this paper's scope"
+      ],
+      "warning": "Earlier 2026 taxonomy report only registered sections 1-7; section 8 now actually checked"
+    },
+    {
+      "id": "POND_ANALOGY_WP2024",
+      "authors": [
+        "Julia Nefsky",
+        "Sergio Tenenbaum"
+      ],
+      "title": "Rescuing Ourselves from the Pond Analogy",
+      "year": 2024,
+      "url": "https://www.iffs.se/media/24347/iffs-verksamhetsrapport-2024_webb.pdf",
+      "reading_tier": "institutional_bibliographic_listing_only_WP2024_7_link_to_old_PDF_404",
+      "warning": "working-paper full text NOT fetched; no detailed argument may be attributed"
+    },
+    {
+      "id": "POND_ANALOGY_CHAPTER",
+      "authors": [
+        "Julia Nefsky",
+        "Sergio Tenenbaum"
+      ],
+      "title": "Rescuing ourselves from the pond analogy",
+      "url": "https://www.taylorfrancis.com/chapters/oa-edit/10.4324/9781003632061-24/rescuing-pond-analogy-julia-nefsky-sergio-tenenbaum",
+      "reading_tier": "publisher_chapter_abstract_only_full_chapter_403",
+      "warning": "same authors as 2026 article, no independent-source-count multiplication"
+    },
+    {
+      "id": "UNRULY_RESCUE2025",
+      "authors": [
+        "Julia Nefsky",
+        "Sergio Tenenbaum"
+      ],
+      "title": "Unruly Rescue",
+      "doi": "10.1163/17455243-20254769",
+      "url": "https://philpapers.org/rec/NEFURU",
+      "reading_tier": "PhilPapers_bibliographic_metadata_and_abstract_only_no_fulltext",
+      "warning": "same authors again, not independent verification of their conclusion"
+    },
+    {
+      "id": "KANT_AA398",
+      "author": "Immanuel Kant",
+      "year": 1785,
+      "url": "https://korpora.org/kant/aa04/398.html",
+      "reading_tier": "Kant_AA_digital_German_transcript_not_original_1785_image",
+      "claim": "Wohlthätig sein, wo man kann, ist Pflicht, duty motive vs inclination distinct"
+    },
+    {
+      "id": "KANT_AA430",
+      "author": "Immanuel Kant",
+      "year": 1785,
+      "url": "https://korpora.org/kant/aa04/430.html",
+      "reading_tier": "Kant_AA_digital_German_transcript_not_original_1785_image",
+      "claim": "others' ends to be actively promoted when feasible, positive beneficence"
+    },
+    {
+      "id": "KANT_AA6_230",
+      "author": "Immanuel Kant",
+      "year": 1797,
+      "url": "https://korpora.org/kant/aa06/230.html",
+      "reading_tier": "1797_Kant_AA_digital_transcript_not_1785_source",
+      "claim": "juridical right based on relation between external wills, not desire/need alone"
+    }
+  ],
+  "types": {
+    "ACTUAL": "observed actual individual counterfactual contribution, under explicit toy-world stipulations",
+    "SAVE": "this agent saved determinate life under a contestable metaphysical attribution of role",
+    "EXPECTED": "positive expected pooled contribution, not proof actual delta",
+    "FAR": "distance far, not causal exclusion",
+    "NEAR": "distance near, not causal necessity",
+    "JOINT": "rescuer and funder cooperate in one coordinated aid chain",
+    "DIRECT": "physical immediate rescue by this agent",
+    "INDIRECT": "some causal contribution is implemented by another person",
+    "WITHOUT_DEAD": "identified beneficiary would die without the action",
+    "WITH_ALIVE": "identified beneficiary would survive with the action",
+    "TARGET": "specific patient identified for actor's contribution",
+    "NO_SUB": "no timely alternative funder or rescuer",
+    "ON_TIME": "causal delivery before deadline in the given model",
+    "NORM": "independent case-specific normative rule, not shown just by causal data",
+    "MUST": "individual assistance normatively required here, not guaranteed performed",
+    "RIGHT": "directed moral claim from a specific beneficiary",
+    "COERCE": "legitimate external coercive public law, not automatic from a moral claim",
+    "KANT_PERFECT": "Kant 1785 duty kind derived from contradiction in conception, distinct from event-level pivotality",
+    "WORTH": "action has moral worth from duty (4:398), not merely external success",
+    "POOLED": "contribution goes into pooled aggregate collective fund",
+    "DUTY_ANY": "some kind of duty to contribute appropriately over time, not necessarily this token",
+    "NONHARM": "agent refrains from causing own threat, not necessarily rescue someone else",
+    "DUTY_TOKEN": "this precise pooled contribution is normatively required, beyond expected benefit alone"
+  },
+  "worlds": [
+    {
+      "id": "POND_DIRECT",
+      "kind": "direct",
+      "distance": "near",
+      "target_identified": true,
+      "with_actor": {
+        "patient_alive": true,
+        "total_survivors": 1
+      },
+      "without_actor": {
+        "patient_alive": false,
+        "total_survivors": 0
+      },
+      "expected_group_gain": "not_estimated",
+      "personally_delivers_rescue": true,
+      "cooperates_with_rescuer": false,
+      "pooled": false,
+      "substitute_available": false,
+      "delivery_before_deadline": true,
+      "actor_nonharm_against_self_threat": false,
+      "status": "stipulated_thought_experiment",
+      "note": "Safe immediate rescue; duties and rights separate"
+    },
+    {
+      "id": "EARMARKED_REMOTE_B",
+      "kind": "coordinated",
+      "distance": "far",
+      "target_identified": true,
+      "with_actor": {
+        "patient_alive": true,
+        "total_survivors": 1
+      },
+      "without_actor": {
+        "patient_alive": false,
+        "total_survivors": 0
+      },
+      "expected_group_gain": "not_estimated",
+      "personally_delivers_rescue": false,
+      "cooperates_with_rescuer": true,
+      "pooled": false,
+      "substitute_available": false,
+      "delivery_before_deadline": true,
+      "actor_nonharm_against_self_threat": false,
+      "status": "stipulated_thought_experiment",
+      "note": "Dedicated lifesaving treatment donor and medic cooperate; Byrne 2025 §8 allows attribution"
+    },
+    {
+      "id": "POOLED_FUND",
+      "kind": "pooled",
+      "distance": "far",
+      "target_identified": false,
+      "with_actor": {
+        "patient_alive": null,
+        "total_survivors": 10
+      },
+      "without_actor": {
+        "patient_alive": null,
+        "total_survivors": 10
+      },
+      "expected_group_gain": "positive_possibility_no_numeric_estimate",
+      "personally_delivers_rescue": false,
+      "cooperates_with_rescuer": false,
+      "pooled": true,
+      "substitute_available": true,
+      "delivery_before_deadline": null,
+      "actor_nonharm_against_self_threat": false,
+      "status": "stipulated_thought_experiment",
+      "note": "Positive expected collective contribution does NOT mean observed individual life delta"
+    },
+    {
+      "id": "HELICOPTER_FUEL",
+      "kind": "coordinated",
+      "distance": "far",
+      "target_identified": true,
+      "with_actor": {
+        "patient_alive": true,
+        "total_survivors": 1
+      },
+      "without_actor": {
+        "patient_alive": false,
+        "total_survivors": 0
+      },
+      "expected_group_gain": "not_estimated",
+      "personally_delivers_rescue": false,
+      "cooperates_with_rescuer": true,
+      "pooled": false,
+      "substitute_available": false,
+      "delivery_before_deadline": true,
+      "actor_nonharm_against_self_threat": false,
+      "status": "stipulated_thought_experiment",
+      "note": "Joint rescue by fuel contributor and helicopter pilot"
+    },
+    {
+      "id": "EXPERT_ALREADY_RESCUES",
+      "kind": "redundant",
+      "distance": "near",
+      "target_identified": true,
+      "with_actor": {
+        "patient_alive": true,
+        "total_survivors": 1
+      },
+      "without_actor": {
+        "patient_alive": true,
+        "total_survivors": 1
+      },
+      "expected_group_gain": "not_estimated",
+      "personally_delivers_rescue": false,
+      "cooperates_with_rescuer": false,
+      "pooled": false,
+      "substitute_available": true,
+      "delivery_before_deadline": true,
+      "actor_nonharm_against_self_threat": false,
+      "status": "stipulated_thought_experiment",
+      "note": "My redundant leap not required; may still owe other helpful response"
+    },
+    {
+      "id": "STOP_BEFORE_HARM",
+      "kind": "prevent_self_harm",
+      "distance": "near",
+      "target_identified": true,
+      "with_actor": {
+        "patient_alive": true,
+        "total_survivors": 1
+      },
+      "without_actor": {
+        "patient_alive": false,
+        "total_survivors": 0
+      },
+      "expected_group_gain": "not_estimated",
+      "personally_delivers_rescue": false,
+      "cooperates_with_rescuer": false,
+      "pooled": false,
+      "substitute_available": false,
+      "delivery_before_deadline": true,
+      "actor_nonharm_against_self_threat": true,
+      "status": "stipulated_thought_experiment",
+      "note": "Braking rather than running pedestrian down is not rescuing per Byrne §2"
+    }
+  ],
+  "logic_fixtures": [
+    {
+      "id": "PD1",
+      "premises": [
+        "ACTUAL"
+      ],
+      "conclusion": "SAVE",
+      "expected_entails": false,
+      "countervaluation": {
+        "ACTUAL": true,
+        "SAVE": false
+      }
+    },
+    {
+      "id": "PD2",
+      "premises": [
+        "EXPECTED"
+      ],
+      "conclusion": "ACTUAL",
+      "expected_entails": false,
+      "countervaluation": {
+        "EXPECTED": true,
+        "ACTUAL": false
+      }
+    },
+    {
+      "id": "PD3",
+      "premises": [
+        "FAR"
+      ],
+      "conclusion": "!ACTUAL",
+      "expected_entails": false,
+      "countervaluation": {
+        "FAR": true,
+        "ACTUAL": true
+      }
+    },
+    {
+      "id": "PD4",
+      "premises": [
+        "NEAR"
+      ],
+      "conclusion": "ACTUAL",
+      "expected_entails": false,
+      "countervaluation": {
+        "NEAR": true,
+        "ACTUAL": false
+      }
+    },
+    {
+      "id": "PD5",
+      "premises": [
+        "JOINT"
+      ],
+      "conclusion": "DIRECT",
+      "expected_entails": false,
+      "countervaluation": {
+        "JOINT": true,
+        "DIRECT": false
+      }
+    },
+    {
+      "id": "PD6",
+      "premises": [
+        "INDIRECT"
+      ],
+      "conclusion": "!SAVE",
+      "expected_entails": false,
+      "countervaluation": {
+        "INDIRECT": true,
+        "SAVE": true
+      }
+    },
+    {
+      "id": "PD7",
+      "premises": [
+        "WITHOUT_DEAD",
+        "WITH_ALIVE"
+      ],
+      "conclusion": "ACTUAL",
+      "expected_entails": false,
+      "countervaluation": {
+        "WITHOUT_DEAD": true,
+        "WITH_ALIVE": true,
+        "ACTUAL": false
+      }
+    },
+    {
+      "id": "PD8",
+      "premises": [
+        "WITHOUT_DEAD",
+        "WITH_ALIVE",
+        "(WITHOUT_DEAD & WITH_ALIVE) -> ACTUAL"
+      ],
+      "conclusion": "ACTUAL",
+      "expected_entails": true,
+      "conditional_inference_not_independent_ethics_proof": true
+    },
+    {
+      "id": "PD9",
+      "premises": [
+        "ACTUAL"
+      ],
+      "conclusion": "MUST",
+      "expected_entails": false,
+      "countervaluation": {
+        "ACTUAL": true,
+        "MUST": false
+      }
+    },
+    {
+      "id": "PD10",
+      "premises": [
+        "TARGET",
+        "NO_SUB",
+        "ON_TIME",
+        "FAR"
+      ],
+      "conclusion": "MUST",
+      "expected_entails": false,
+      "countervaluation": {
+        "TARGET": true,
+        "NO_SUB": true,
+        "ON_TIME": true,
+        "FAR": true,
+        "MUST": false
+      }
+    },
+    {
+      "id": "PD11",
+      "premises": [
+        "TARGET",
+        "NO_SUB",
+        "ON_TIME",
+        "FAR",
+        "NORM",
+        "(TARGET & NO_SUB & ON_TIME & FAR & NORM) -> MUST"
+      ],
+      "conclusion": "MUST",
+      "expected_entails": true,
+      "conditional_inference_not_independent_ethics_proof": true
+    },
+    {
+      "id": "PD12",
+      "premises": [
+        "MUST"
+      ],
+      "conclusion": "RIGHT",
+      "expected_entails": false,
+      "countervaluation": {
+        "MUST": true,
+        "RIGHT": false
+      }
+    },
+    {
+      "id": "PD13",
+      "premises": [
+        "RIGHT"
+      ],
+      "conclusion": "COERCE",
+      "expected_entails": false,
+      "countervaluation": {
+        "RIGHT": true,
+        "COERCE": false
+      }
+    },
+    {
+      "id": "PD14",
+      "premises": [
+        "ACTUAL"
+      ],
+      "conclusion": "KANT_PERFECT",
+      "expected_entails": false,
+      "countervaluation": {
+        "ACTUAL": true,
+        "KANT_PERFECT": false
+      }
+    },
+    {
+      "id": "PD15",
+      "premises": [
+        "SAVE"
+      ],
+      "conclusion": "WORTH",
+      "expected_entails": false,
+      "countervaluation": {
+        "SAVE": true,
+        "WORTH": false
+      }
+    },
+    {
+      "id": "PD16",
+      "premises": [
+        "POOLED"
+      ],
+      "conclusion": "!DUTY_ANY",
+      "expected_entails": false,
+      "countervaluation": {
+        "POOLED": true,
+        "DUTY_ANY": true
+      }
+    },
+    {
+      "id": "PD17",
+      "premises": [
+        "NONHARM"
+      ],
+      "conclusion": "SAVE",
+      "expected_entails": false,
+      "countervaluation": {
+        "NONHARM": true,
+        "SAVE": false
+      }
+    },
+    {
+      "id": "PD18",
+      "premises": [
+        "EXPECTED"
+      ],
+      "conclusion": "DUTY_TOKEN",
+      "expected_entails": false,
+      "countervaluation": {
+        "EXPECTED": true,
+        "DUTY_TOKEN": false
+      }
+    }
+  ],
+  "open_bridges": [
+    {
+      "id": "CF1",
+      "status": "OPEN",
+      "question": "Empirically verify real donation marginal counterfactual and replacement dynamics before treating toy values as charity evidence"
+    },
+    {
+      "id": "CF2",
+      "status": "OPEN",
+      "question": "Define when a coordinated indirect contribution counts as agent's saving B, without excluding all remote cooperation"
+    },
+    {
+      "id": "CF3",
+      "status": "OPEN",
+      "question": "Why does being individually pivotal produce a token duty, instead of merely a causally effective opportunity?"
+    },
+    {
+      "id": "CF4",
+      "status": "OPEN",
+      "question": "How do expected collective contributions impose obligations despite no particular identified realized save?"
+    },
+    {
+      "id": "CF5",
+      "status": "OPEN",
+      "question": "Separate rescuing other person from refraining from imposing threat one caused; test Byrne's metaphysics"
+    },
+    {
+      "id": "CF6",
+      "status": "OPEN",
+      "question": "Why would a token aid duty create an individual beneficiary claim, separate from public legal coercion?"
+    },
+    {
+      "id": "CF7",
+      "status": "OPEN",
+      "question": "Does duty-motivated moral worth depend on motives rather than the number of lives saved or method's causal effect?"
+    },
+    {
+      "id": "CF8",
+      "status": "OPEN",
+      "question": "Nefsky/Tenenbaum's donation full defense expressly outside 2026 article; analyze accessible direct proof when actually obtained"
+    }
+  ],
+  "guards": {
+    "no_new_review_pass": true,
+    "no_main_pilot_scope_expansion": true,
+    "no_original_1785_or_V008_D3_claim": true,
+    "no_1797_original_as_1785": true,
+    "no_Byrne_MIT_PDF_claim": true,
+    "no_working_paper_or_chapter_fulltext_claim": true,
+    "no_false_independent_same_authors": true,
+    "no_group_expectation_as_actual_lives": true,
+    "no_real_world_charity_effectiveness_measurement": true,
+    "no_automatic_pivotality_as_moral_authority": true,
+    "no_individual_right_from_aid": true,
+    "no_moral_worth_from_success": true,
+    "no_GitHub_Actions_CI": true,
+    "no_independent_philosophical_acceptance": true
+  }
+}
