@@ -418,7 +418,32 @@
                       "no_primary_pilot_denominator_change": true,
                       "no_actions_CI": true,
                       "full_checkout_python_executed": false,
-                      "independent_philosophy_acceptance": "not_passed"
+                      "independent_philosophy_acceptance": "not_passed",
+                      "collective_transmission_2026": {
+                        "status": "OPEN",
+                        "scope": "cross_scope_joint_rescue_thought_worlds_existing_AA4:398_pilot_plus_1797_AA6:390",
+                        "audit_ref": "../05-audit/COLLECTIVE-RESCUE-NO-TRANSMISSION-MELLOR-ASKER-2025.md",
+                        "model_ref": "COLLECTIVE-RESCUE-JOINT-OUGHT-INDIVIDUAL-REASONS-2026.json",
+                        "validator_ref": "../05-audit/validate_collective_rescue_transmission.py",
+                        "full_html_sources": "Mellor2025 Wiley full open HTML §1-7; Asker2023 Springer full open HTML §1-8; neither PDF read",
+                        "limited_source": "Nefsky2017 Springer publisher ABSTRACT only; detailed helping criteria reconstructed from Asker2023 open text",
+                        "main_claim": "JOINT_OUGHT and member assigned role do not alone entail IND_REASON or IND_OUGHT; even pro tanto transmission disputed",
+                        "fairness": "Mellor no-transmission still allows independently grounded reasons from own promises/outcomes and coordinated joint deliberation",
+                        "worlds": 8,
+                        "logical_tests": 16,
+                        "invalidity_witnesses": 14,
+                        "conditional_valid_inferences": 2,
+                        "source_records": 6,
+                        "unresolved_bridges": 8,
+                        "remote_JS_checks": "checked actual GitHub original JSON 16/16 truth tables and 14/14 true-premise false-conclusion witnesses; 8/8 causal coordination worlds",
+                        "moral_authority_G2": "OPEN",
+                        "no_P002_pilot_expansion": true,
+                        "no_fifth_pass": true,
+                        "no_original_1785_or_V008_D3": true,
+                        "no_CI_Actions": true,
+                        "full_checkout_python_executed": false,
+                        "independent_philosophy_review": "not_passed"
+                      }
                     }
                   },
                   "maxim_semantics_review": {
