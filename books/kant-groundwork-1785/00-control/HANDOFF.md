@@ -1,5 +1,15 @@
 # 接手说明｜当前阶段
 
+## 2026-10-30 最新续研｜Herman 1983 真原文PDF印236–239核图：义务动机可限制感情，善良意志不能按“道德价值行动数”计价
+
+- 本轮首次独立取得并核读 **Barbara Herman**, “[Integrity and Impartiality](https://static1.squarespace.com/static/592b5bbfd482e9898c67fd98/t/5d0421363d961800013a5065/1560551736392/herman_kant.pdf),” *The Monist* 66(2) (1983):233–250 期刊PDF。**直接目视PDF零基索引4–7，对应印页236–239**；印234–235关于`non-accidental rightness`的句子在PDF文字层实读，**未目视这两页**；非全篇19数字页逐页完整视觉核查。首次由Kahn2026二手转述推进到Herman1983**真实一手页证**。
+- **三个实质改正**：(1) 印236“限制性条件动机”——关切朋友是直接帮助理由，义务可成为“若不道德允许则不做”的**实际必要许可条件**；不能从有感情推没道德动机。(2) 印237即使行动被要求，道德充分动机也可与友爱/同情**互补**，不是义务感情二选一。(3) 印238–239善良意志可体现为**稳定采纳仁爱准则**，不与具有特殊道德价值的行为**次数**等量换算；行为价值仍需具体义务动机实际发挥作用，而不是嘴上自称。
+- **三家对抗更清晰**：Herman1983印234–235较强“从原则行动与正当性非偶然关联”受到Kahn2026 §2.5及[AA6:401](https://korpora.org/kant/aa06/401.html)“有限主体客观义务判断可能错”的反例压力；Kahn2026解释`善良意志→出于义务的特殊价值`，Bader2026再以坏`Gesinnung`中义务作为利己平局决胜质疑其充分条件。**任何一方都没有在本研究中独立证明特殊价值的最终充要条件**，更不等于G₂无条件道德权威获得独审。
+- 提交[新上游原文页证审计](../05-audit/HERMAN-1983-PRIMARY-SECONDARY-MOTIVE-GOOD-WILL-2026.md)、[KG-P002主试验增补](../02-annotations/pilot/KG-P002-duty-and-moral-worth.md)、来源登记K-SEC-48，并在原有R-B2`individual_reason_2026.herman_1983_original_scan`和G-B2`kahn_2026_first_proposition_candidate.herman_1983_limit_motive_context`增加**OPEN上下文节点**。父校验器对缺节点和证据等级升级失真**fail-closed**，不是另造第五轮。没有新增独立形式真值题充数；这次进展是**实际核验原学术文献页图**。
+- **固定风险**：1785原版印页、V-008双版印80尚无双边D3；新Herman PDF 1983**不可能替代康德1785原版页影印**。主样本AA4:393–400不扩，四轮既有7/7、4/7、3/7、2/7，独立哲学审核0/7。PR#38 Draft，不触发GitHub Actions/CI，不需用户重复批准。
+- **连续后继任务**：不再数“帮助多少次”，而是针对`PRIMARY_DUTY / SECONDARY_FILTER / ACTUAL_MOTIVATIONAL_ROLE / GOOD_GESINNUNG / OBJECTIVE_DUTY / BLAME / WORTH`给可追踪、可证伪的动机判断；继续找可独立核实的互斥学术观点，不把行动者的心理真实从行为统计推出来。
+
+
 ## 2026-10-30 最新增量｜Kahn 与 Bader 正面争论“出于义务”是否已足够赋予行动道德价值
 
 - **本轮全新独立全文反方**：Ralf M. Bader, “[Morality, Legality, and Luck](https://www.cambridge.org/core/books/law-and-morality-in-kant/morality-legality-and-luck/DD1C9E4FBE7E0DBFAE3F168DBE8787DB),” *Law and Morality in Kant*，ch7 pp131–147，**2025-12-16在线、2026印本**，Cambridge出版社开放HTML **§7.1–7.4实际已读，未看PDF**；Bader为章节作者、Brecher与Hirsch为全书主编。与Kahn2026 Wiley开放HTML §1–3已核源进行**真正理论对抗**，不是把两人简单相加。
