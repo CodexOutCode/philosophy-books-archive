@@ -77,7 +77,7 @@ def inspect(d):
                 or "429" not in by["BYRNE2025"].get("warning","")):
             errors.append("Byrne MIT final PDF download claim false")
         if ("sections_1_8" not in by["NEFSKY_TENENBAUM2026"].get("reading_tier","")
-                or "outside" not in by["NEFSKY_TENENBAUM2026"].get("claims",["",""])[1]):
+                or not any("outside" in str(c) for c in by["NEFSKY_TENENBAUM2026"].get("claims",[]))):
             errors.append("Nefsky2026 abstract source status or explicit caveat lost")
         for k in ("POND_ANALOGY_WP2024","POND_ANALOGY_CHAPTER","UNRULY_RESCUE2025"):
             if any(word in by[k].get("reading_tier","") for word in ("full_read","PDF_visual_read")):
