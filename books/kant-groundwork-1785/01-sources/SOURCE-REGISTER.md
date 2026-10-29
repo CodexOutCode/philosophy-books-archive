@@ -541,6 +541,18 @@
 - [AA4:447.01–24](https://korpora.org/kant/aa04/447.html)自由意志/道德律相互性与`synthetischer Satz`仍需第三中介；[AA4:448.04–22](https://korpora.org/kant/aa04/448.html)在自由理念下行动的理性者可在**实践上**视作自由，非理论上证实本体自由；[AA4:449.07–22](https://korpora.org/kant/aa04/449.html)追问“为什么我须服从？”；[AA4:450.18–34](https://korpora.org/kant/aa04/450.html)明文说明循环嫌疑与可能的另一立场；[AA4:453–454](https://korpora.org/kant/aa04/454.html)双立场与有限主体之`Sollen`；[AA4:459](https://korpora.org/kant/aa04/459.html)经验无法解释自由本身机制；[AA4:461.07–22](https://korpora.org/kant/aa04/461.html)关于实践上的确信足够但不能理论认识自由机制的界限。
 - **所有AA4仅学院版德文数字转录，既非1785原印本页图，也不是1786第80印页两个版本D3**。此处第Ⅲ部分只为R-B2/G-B2原有`G₂`证明负担提供旁证，不加入AA4:393–400微试验分母、主图译文或虚拟第五轮。“理性自由的实践权利”“对有限者的命令”“无条件规范优先性”“出于义务的道德价值”**分别验收**。
 
+### K-SEC-47｜Ralf M. Bader（2026印本，2025线上）：行为的道德价值与Gesinnung
+
+- Ralf M. Bader, “[Morality, Legality, and Luck](https://www.cambridge.org/core/books/law-and-morality-in-kant/morality-legality-and-luck/DD1C9E4FBE7E0DBFAE3F168DBE8787DB),” in *Law and Morality in Kant*, ch.7 pp131–147, Cambridge UP, 2025-12-16在线、2026印本，DOI 10.1017/9781009292030.011。**直接读开放HTML章节7.1–7.4和相关注释；未目视PDF。** Bader是章节作者，Martin Brecher与Philipp-Alexander Hirsch是编者。
+- 该书第7.3.4节提出，动机出于义务不必说明主体在根本意向上始终优先尊重义务：某人在个人利益等效的选项间，可能让义务动机作为次级判准。Bader认为行动本身的特殊道德价值还依赖善良的基本意向（Gesinnung）。这一点直接挑战Kahn2026以行动客观合义和出于义务组成的充分条件解释。两种学说尚未获得独立哲学审查。
+- 详见[对抗审计](../05-audit/KAHN-BADER-2026-GOOD-WILL-GESINNUNG-MORAL-WORTH-AUDIT.md)及[22项形式推论与反例](../03-comparisons/KAHN-BADER-2026-MORAL-WORTH-CONDITIONS.json)。
+
+### K-PRI-28｜AA4:390与AA6:401的原文范围
+
+- [AA4:390.04–08](https://korpora.org/kant/aa04/390.html)规定“道德上善”不能仅在外表合乎法则，还须为法则本身而行动。此句给出必要条件，不单独证明其合取充分。
+- [AA6:401.03–19](https://korpora.org/kant/aa06/401.html)是1797后期著作，区别良心自我审查和对客观义务可能产生的误判；不应混写成主体客观义务判断绝不犯错。
+- 两处均仅核在线学院版德文转录。1785初版、V-008双版印80图像D3未核，研究试验页数和哲学独立验收状态不改变。
+
 ## 来源登记规则
 
 每条来源必须登记作者/题名/年份、版本、合法访问方式、实际阅读层级、实际页码或段落、支持/反对的具体命题、引用链、外推限制和未核实字段。原典证明“康德在此处写了什么”，不自动证明该论证有效；摘要与书目元数据不等于全文阅读。
