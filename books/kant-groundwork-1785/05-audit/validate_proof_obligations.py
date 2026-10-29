@@ -398,6 +398,37 @@ def inspect(data):
             or causal.get("full_checkout_python_executed") is not False
             or causal.get("independent_philosophy_acceptance")!="not_passed"):
             errors.append("causal-rescue supplement misstates Byrne/Nefsky evidence, moral proof, original edition or CI")
+    # Published 2025 objections: group rescue obligations do not
+    # automatically transmit to each member's reasons or token duty.
+    coll = causal.get("collective_transmission_2026") if causal else None
+    # Fail closed on deletion of an already committed research supplement.
+    if not coll:
+        errors.append("collective rescue joint-to-individual evidence supplement missing")
+    else:
+        if (coll.get("status")!="OPEN"
+            or coll.get("scope")!="cross_scope_joint_rescue_thought_worlds_existing_AA4:398_pilot_plus_1797_AA6:390"
+            or coll.get("model_ref")!="COLLECTIVE-RESCUE-JOINT-OUGHT-INDIVIDUAL-REASONS-2026.json"
+            or coll.get("validator_ref")!="../05-audit/validate_collective_rescue_transmission.py"
+            or "Mellor2025 Wiley full open HTML" not in coll.get("full_html_sources","")
+            or "Asker2023 Springer full open HTML" not in coll.get("full_html_sources","")
+            or "publisher ABSTRACT only" not in coll.get("limited_source","")
+            or "do not alone entail" not in coll.get("main_claim","")
+            or "independently grounded reasons" not in coll.get("fairness","")
+            or coll.get("worlds")!=8
+            or coll.get("logical_tests")!=16
+            or coll.get("invalidity_witnesses")!=14
+            or coll.get("conditional_valid_inferences")!=2
+            or coll.get("source_records")!=6
+            or coll.get("unresolved_bridges")!=8
+            or "16/16 truth tables" not in coll.get("remote_JS_checks","")
+            or coll.get("moral_authority_G2")!="OPEN"
+            or coll.get("no_P002_pilot_expansion") is not True
+            or coll.get("no_fifth_pass") is not True
+            or coll.get("no_original_1785_or_V008_D3") is not True
+            or coll.get("no_CI_Actions") is not True
+            or coll.get("full_checkout_python_executed") is not False
+            or coll.get("independent_philosophy_review")!="not_passed"):
+            errors.append("joint-to-individual obligation source, moral normativity, model counts, or no-CI guard overclaimed")
     # R-B3: a truth-value counterexample only establishes non-entailment absent a bridge.
     r_b3 = next((p for h in hypotheses for p in h.get("proof_obligations", [])
                  if p.get("id") == "R-B3"), {})
