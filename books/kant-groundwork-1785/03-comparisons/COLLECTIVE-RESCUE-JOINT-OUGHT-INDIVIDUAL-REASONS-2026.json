@@ -1,0 +1,433 @@
+{
+  "schema_version": "0.1",
+  "unit_id": "KG-P002",
+  "status": "context_only_OPEN_no_independent_philosophy_pass",
+  "primary_scope": "AA 4:393-400",
+  "neighbor_1785": [
+    "AA4:423",
+    "AA4:430"
+  ],
+  "later_context_1797": [
+    "AA6:230",
+    "AA6:390"
+  ],
+  "sources": [
+    {
+      "id": "MELLOR2025",
+      "author": "Rowan Mellor",
+      "doi": "10.1111/phpr.70031",
+      "year": 2025,
+      "online": "2025-06-26",
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/phpr.70031",
+      "tier": "Wiley_publisher_open_full_HTML_sections_1_7_not_PDF",
+      "claim": "joint obligation neither ought-transmits nor automatically creates defeasible individual reason; independent promises/outcomes and joint deliberation can matter"
+    },
+    {
+      "id": "ASKER2023",
+      "author": "Andrea S. Asker",
+      "doi": "10.1007/s11098-023-01995-7",
+      "year": 2023,
+      "online": "2023-06-17",
+      "url": "https://link.springer.com/article/10.1007/s11098-023-01995-7",
+      "tier": "Springer_publisher_open_full_HTML_sections_1_8_not_PDF",
+      "claim": "critiques Nefsky helping account against weightiness, generalizability and connectedness including action individuation"
+    },
+    {
+      "id": "NEFSKY2017",
+      "author": "Julia Nefsky",
+      "doi": "10.1007/s11098-016-0808-y",
+      "year": 2017,
+      "online": "2016-11-28",
+      "url": "https://link.springer.com/article/10.1007/s11098-016-0808-y",
+      "tier": "Springer_official_abstract_ONLY_and_secondary_excerpt_in_Asker2023",
+      "claim": "can contribute meaningfully to collective benefit without making individual outcome difference; full original argument not directly read"
+    },
+    {
+      "id": "BYRNE2025",
+      "author": "Thomas Byrne",
+      "doi": "10.1111/phpr.70030",
+      "year": 2025,
+      "url": "https://onlinelibrary.wiley.com/doi/10.1111/phpr.70030",
+      "tier": "Wiley_open_full_HTML_substantive_not_PDF",
+      "claim": "targeted remote donor may join rescue; actual causal difference not universally saving attribution"
+    },
+    {
+      "id": "KANT_AA398",
+      "author": "Immanuel Kant",
+      "year": 1785,
+      "url": "https://korpora.org/kant/aa04/398.html",
+      "tier": "AA4_German_digital_transcription_NOT_1785_first_edition_image",
+      "claim": "beneficence within one's power is duty, moral worth grounded in acting from duty rather than inclination"
+    },
+    {
+      "id": "KANT_AA6_390",
+      "author": "Immanuel Kant",
+      "year": 1797,
+      "url": "https://korpora.org/kant/aa06/390.html",
+      "tier": "AA6_later_1797_German_digital_transcription_NOT_1785_witness",
+      "claim": "wide latitude of ways and amounts, obligatory maxim not arbitrary exceptions"
+    }
+  ],
+  "terms": {
+    "JOINT_OUGHT": "group together ought to enact the plan, granted hypothetically; Mellor does not derive that every group has a duty",
+    "PART_ASSIGNED": "identified individual part of joint pattern, independent of accepted promise",
+    "IND_REASON": "any individual pro tanto reason to perform their part from a separately warranted basis",
+    "IND_OUGHT": "all-things-considered individual action obligation in specified state",
+    "RELIABLE": "other plan participants are reasonably expected to carry out their necessary parts",
+    "IND_NORM": "independent warranted bridge establishing individual obligation, NOT simply group ought",
+    "ACT": "specific part action actually performed",
+    "GROUP_GOOD": "collective result would be morally beneficial",
+    "NO_DIFF": "actor's addition does not change binary result of actual collective output",
+    "HELP_POSSIBLE": "outcome remains open and a sufficiently large collective contribution pattern could achieve it",
+    "WEIGHTY": "reason sufficiently strong to impose substantial cost or be difficult to override",
+    "GROUP_EXPECTED": "positive group-level expected impact from collective conduct",
+    "ACTUAL_DELTA": "realized individual counterfactual difference from one member's act",
+    "MORAL_WORTH": "Kant's agent motive of acting from duty at AA4:398, not observed effect",
+    "PART_HARM": "acting alone without complementary part causes extra harm",
+    "JOINT_DELIB": "participants can deliberate together and exchange reasons/settle plan",
+    "AGREED": "resulting jointly settled plan/commitment, not automatically individually coercible",
+    "NO_SAVE_IDENTIFIED": "no specific identifiable beneficiary's survival hinged on this single contribution"
+  },
+  "coordination_worlds": [
+    {
+      "id": "SURGERY_BOTH",
+      "scenario": "Mellor SLICE AND PATCH adapted toy world",
+      "actor_part": true,
+      "other_part": true,
+      "patient_survives": true,
+      "additional_agonizing_harm": false,
+      "group_plan_beneficial": true,
+      "experiment_only": true
+    },
+    {
+      "id": "SURGERY_SLICE_ONLY",
+      "scenario": "Mellor SLICE AND PATCH adapted toy world",
+      "actor_part": true,
+      "other_part": false,
+      "patient_survives": false,
+      "additional_agonizing_harm": true,
+      "group_plan_beneficial": true,
+      "experiment_only": true
+    },
+    {
+      "id": "SURGERY_PATCH_ONLY",
+      "scenario": "Mellor SLICE AND PATCH adapted toy world",
+      "actor_part": false,
+      "other_part": true,
+      "patient_survives": false,
+      "additional_agonizing_harm": false,
+      "group_plan_beneficial": true,
+      "experiment_only": true
+    },
+    {
+      "id": "SURGERY_NEITHER",
+      "scenario": "Mellor SLICE AND PATCH adapted toy world",
+      "actor_part": false,
+      "other_part": false,
+      "patient_survives": false,
+      "additional_agonizing_harm": false,
+      "group_plan_beneficial": true,
+      "experiment_only": true
+    },
+    {
+      "id": "REMOTE_DONOR_MEDIC",
+      "scenario": "Byrne earmarked unique rescue funding plus medic",
+      "actor_part": true,
+      "other_part": true,
+      "patient_survives": true,
+      "additional_agonizing_harm": false,
+      "group_plan_beneficial": true,
+      "experiment_only": true
+    },
+    {
+      "id": "REMOTE_DONOR_NO_MEDIC",
+      "scenario": "Byrne earmarked unique rescue funding but no treatment delivery",
+      "actor_part": true,
+      "other_part": false,
+      "patient_survives": false,
+      "additional_agonizing_harm": false,
+      "group_plan_beneficial": true,
+      "experiment_only": true
+    },
+    {
+      "id": "REMOTE_MEDIC_NO_DONOR",
+      "scenario": "Byrne earmarked rescuer lacks only funding source",
+      "actor_part": false,
+      "other_part": true,
+      "patient_survives": false,
+      "additional_agonizing_harm": false,
+      "group_plan_beneficial": true,
+      "experiment_only": true
+    },
+    {
+      "id": "REMOTE_NEITHER",
+      "scenario": "Byrne earmarked no donor and no medic",
+      "actor_part": false,
+      "other_part": false,
+      "patient_survives": false,
+      "additional_agonizing_harm": false,
+      "group_plan_beneficial": true,
+      "experiment_only": true
+    }
+  ],
+  "logic_fixtures": [
+    {
+      "id": "JT1",
+      "premises": [
+        "JOINT_OUGHT"
+      ],
+      "conclusion": "IND_OUGHT",
+      "expected_entails": false,
+      "countervaluation": {
+        "JOINT_OUGHT": true,
+        "IND_OUGHT": false
+      }
+    },
+    {
+      "id": "JT2",
+      "premises": [
+        "JOINT_OUGHT",
+        "PART_ASSIGNED"
+      ],
+      "conclusion": "IND_REASON",
+      "expected_entails": false,
+      "countervaluation": {
+        "JOINT_OUGHT": true,
+        "PART_ASSIGNED": true,
+        "IND_REASON": false
+      }
+    },
+    {
+      "id": "JT3",
+      "premises": [
+        "JOINT_OUGHT",
+        "PART_ASSIGNED"
+      ],
+      "conclusion": "IND_OUGHT",
+      "expected_entails": false,
+      "countervaluation": {
+        "JOINT_OUGHT": true,
+        "PART_ASSIGNED": true,
+        "IND_OUGHT": false
+      }
+    },
+    {
+      "id": "JT4",
+      "premises": [
+        "JOINT_OUGHT",
+        "PART_ASSIGNED",
+        "RELIABLE"
+      ],
+      "conclusion": "IND_OUGHT",
+      "expected_entails": false,
+      "countervaluation": {
+        "JOINT_OUGHT": true,
+        "PART_ASSIGNED": true,
+        "RELIABLE": true,
+        "IND_OUGHT": false
+      }
+    },
+    {
+      "id": "JT5",
+      "premises": [
+        "JOINT_OUGHT",
+        "PART_ASSIGNED",
+        "RELIABLE",
+        "IND_NORM",
+        "(JOINT_OUGHT & PART_ASSIGNED & RELIABLE & IND_NORM) -> IND_OUGHT"
+      ],
+      "conclusion": "IND_OUGHT",
+      "expected_entails": true,
+      "warning": "Formal entailment only WITH additional IND_NORM premise; not philosophical proof"
+    },
+    {
+      "id": "JT6",
+      "premises": [
+        "JOINT_OUGHT"
+      ],
+      "conclusion": "ACT",
+      "expected_entails": false,
+      "countervaluation": {
+        "JOINT_OUGHT": true,
+        "ACT": false
+      }
+    },
+    {
+      "id": "JT7",
+      "premises": [
+        "IND_REASON"
+      ],
+      "conclusion": "IND_OUGHT",
+      "expected_entails": false,
+      "countervaluation": {
+        "IND_REASON": true,
+        "IND_OUGHT": false
+      }
+    },
+    {
+      "id": "JT8",
+      "premises": [
+        "GROUP_GOOD"
+      ],
+      "conclusion": "IND_REASON",
+      "expected_entails": false,
+      "countervaluation": {
+        "GROUP_GOOD": true,
+        "IND_REASON": false
+      }
+    },
+    {
+      "id": "JT9",
+      "premises": [
+        "NO_DIFF"
+      ],
+      "conclusion": "!IND_REASON",
+      "expected_entails": false,
+      "countervaluation": {
+        "NO_DIFF": true,
+        "IND_REASON": true
+      }
+    },
+    {
+      "id": "JT10",
+      "premises": [
+        "HELP_POSSIBLE"
+      ],
+      "conclusion": "WEIGHTY",
+      "expected_entails": false,
+      "countervaluation": {
+        "HELP_POSSIBLE": true,
+        "WEIGHTY": false
+      }
+    },
+    {
+      "id": "JT11",
+      "premises": [
+        "GROUP_EXPECTED"
+      ],
+      "conclusion": "ACTUAL_DELTA",
+      "expected_entails": false,
+      "countervaluation": {
+        "GROUP_EXPECTED": true,
+        "ACTUAL_DELTA": false
+      }
+    },
+    {
+      "id": "JT12",
+      "premises": [
+        "ACTUAL_DELTA"
+      ],
+      "conclusion": "MORAL_WORTH",
+      "expected_entails": false,
+      "countervaluation": {
+        "ACTUAL_DELTA": true,
+        "MORAL_WORTH": false
+      }
+    },
+    {
+      "id": "JT13",
+      "premises": [
+        "PART_HARM"
+      ],
+      "conclusion": "!JOINT_OUGHT",
+      "expected_entails": false,
+      "countervaluation": {
+        "PART_HARM": true,
+        "JOINT_OUGHT": true
+      }
+    },
+    {
+      "id": "JT14",
+      "premises": [
+        "JOINT_DELIB",
+        "AGREED"
+      ],
+      "conclusion": "IND_OUGHT",
+      "expected_entails": false,
+      "countervaluation": {
+        "JOINT_DELIB": true,
+        "AGREED": true,
+        "IND_OUGHT": false
+      }
+    },
+    {
+      "id": "JT15",
+      "premises": [
+        "JOINT_DELIB",
+        "AGREED",
+        "IND_NORM",
+        "(JOINT_DELIB & AGREED & IND_NORM) -> IND_OUGHT"
+      ],
+      "conclusion": "IND_OUGHT",
+      "expected_entails": true,
+      "warning": "Formal entailment only WITH additional IND_NORM premise; not philosophical proof"
+    },
+    {
+      "id": "JT16",
+      "premises": [
+        "NO_SAVE_IDENTIFIED"
+      ],
+      "conclusion": "!IND_REASON",
+      "expected_entails": false,
+      "countervaluation": {
+        "NO_SAVE_IDENTIFIED": true,
+        "IND_REASON": true
+      }
+    }
+  ],
+  "open_bridges": [
+    {
+      "id": "CJ1",
+      "status": "OPEN",
+      "question": "Why does a collective obligation give a specific member any independent reason to act, if at all, rather than automatically transmitting?"
+    },
+    {
+      "id": "CJ2",
+      "status": "OPEN",
+      "question": "What commitments, expected collaborator behavior and individual action benefits are sufficient for individual all-things-considered duty?"
+    },
+    {
+      "id": "CJ3",
+      "status": "OPEN",
+      "question": "When is an individual's alone action harmful despite a jointly beneficial plan, and which alternate safe steps are warranted?"
+    },
+    {
+      "id": "CJ4",
+      "status": "OPEN",
+      "question": "Why does a non-difference contribution constitute non-superfluous helping, and how weighty is its reason (Asker)?"
+    },
+    {
+      "id": "CJ5",
+      "status": "OPEN",
+      "question": "Which action type X is independently selected before Nefsky's collective helping principle is applied?"
+    },
+    {
+      "id": "CJ6",
+      "status": "OPEN",
+      "question": "How to ground real-world pooled donations without fabricating causal outcomes from thought-world payoffs?"
+    },
+    {
+      "id": "CJ7",
+      "status": "OPEN",
+      "question": "How does Kant's 1785 beneficence maxim relate to modern collective obligation without projecting 2025 normative theory into historical primary evidence?"
+    },
+    {
+      "id": "CJ8",
+      "status": "OPEN",
+      "question": "Even with individual duty, separate particular beneficiary claim, juridical coercion, and duty-motivated moral worth"
+    }
+  ],
+  "anti_overclaim": {
+    "no_fifth_pass_or_pilot_expansion": true,
+    "no_1785_original_or_V008_both_D3_claim": true,
+    "no_1797_as_1785_witness": true,
+    "no_Nefsky2017_original_fulltext_claim": true,
+    "no_Asker_Mellor_pdf_visual_claim": true,
+    "no_group_duty_automatic_member_duty": true,
+    "no_group_duty_automatic_pro_tanto_reason": true,
+    "no_joint_rescue_alone_when_partner_unreliable": true,
+    "no_real_patient_or_charity_data": true,
+    "no_independent_G2_authority_acceptance": true,
+    "no_CI_or_Actions": true
+  }
+}
