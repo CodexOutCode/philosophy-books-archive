@@ -1,5 +1,13 @@
 # 验收与修订日志
 
+## 2026-10-30｜由二手引用升级为Herman1983原文PDF页图：主要/次要义务动机与善良意志的非计数属性
+
+- 真正取得并目视Barbara Herman *Integrity and Impartiality* *The Monist* 66(2) (1983):233–250的**印页236、237、238、239（PDF索引4–7）**；印234–235的“从原则行动与客观正确非偶然联系”在PDF文本可检索层核读但**未目视这两页**。未称全文19页逐页图证，亦未把期刊PDF当康德1785/1786原版影像。
+- **理论增量不是添虚构逻辑题**：Herman的`limiting condition`使友情/同情直接帮助与道德许可过滤**可并存**；当一次帮助是道德必须时，其他感情可作为补充；不以特殊道德价值行为的**次数**来评价全部善良意志；义务动机需要在本次行动真正发挥作用。
+- 对照Kahn2026 §2.5的**客观判断会误**、Bader2026坏`Gesinnung`中义务做自利平局决胜，明确三者未就“行为拥有特殊价值”的充分条件达成一致。已创建[Herman原论文核证审计](../05-audit/HERMAN-1983-PRIMARY-SECONDARY-MOTIVE-GOOD-WILL-2026.md)、主试验增补、K-SEC-48来源登记，回接R-B2/G-B2**原有第四轮OPEN**且父校验器失去该证据节点就fail-closed。
+- 状态未升级：独立哲学验收**0/7**，首轮7/7、二轮4/7、三轮3/7、四轮2/7；V008印80无双边原图D3；PR#38 Draft，无Actions/CI，完整checkout Python脚本仍未运行。
+
+
 ## 2026-10-30｜Bader2026独立全文对Kahn“第一命题”与行动道德价值条件的强反方（不升级哲学验收）
 
 - Ralf M. Bader *Morality, Legality, and Luck* Cambridge ch7 pp131–147 2025-12-16 online、2026印本：**出版社开放HTML §7.1–7.4实际核读（未目视PDF）**。与Kahn2026 Wiley开放HTML全文不同论点：Bader坏Gesinnung中`FROM_DUTY`可作为利己平局决胜，与Kahn`CONFORMS∧FROM_DUTY`作为价值充要条件产生冲突；区分基本意向价值、行动的标识性价值、客观合义、主观判断错误。
