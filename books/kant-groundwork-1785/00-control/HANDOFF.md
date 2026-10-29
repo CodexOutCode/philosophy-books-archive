@@ -1,5 +1,14 @@
 # 接手说明｜当前阶段
 
+## 2026-10-29 最新连续成果｜Byrne2025一手全文纠正“远距捐赠≠救援”，Nefsky2026自认捐款因果桥未完成
+
+- 本轮**直接核读**Thomas Byrne 2025 “[Saving and Letting Live](https://onlinelibrary.wiley.com/doi/10.1111/phpr.70030)” Wiley开放HTML的§1–2、§5–9及结论相关部分（未按句精读全部、**未看PDF**，MIT正式PDF下载429）；提出`实际个体反事实贡献≠救人身份≠群体预期净救生`。**作者§8自己允许远距唯一紧急捐赠对应确定B时与医疗人员共同救B**，不得让“远距/间接”自动等于无救人义务。也重新核Nefsky/Tenenbaum2026 Springer开放全文的§8及§5–6：**作者明确承认“普通资金池捐款往往不能决定性救人”的完整辩护超出本文范围**，所以该断言不再作为本库已证明普遍事实。
+- 新其他同作者作品访问层级**并不等于全文**：其2024 IFfS Working Paper 2024:7旧PDF链接404；Routledge后期“Rescuing Ourselves from the Pond Analogy”可见出版商摘要但正文403；“Unruly Rescue”2025只PhilPapers摘要，不能重复计作独立全文三票。新学者背景见[原始来源登记](../01-sources/SOURCE-REGISTER.md)K-SEC-37/38。
+- 已新建[因果+角色专题](../05-audit/POND-DONATION-CAUSAL-ROLE-BYRNE-NEFSKY-2025-2026.md)、[六种严格标明虚构反事实世界、18逻辑夹具/16反模型、8分级来源、8开放哲学桥](../03-comparisons/POND-DONATION-COUNTERFACTUAL-ROLE-2026.json)、[标准库离线校验器](../05-audit/validate_pond_donation_counterfactual.py)。**本轮JS实际直接读取GitHub原JSON，18/18命题逻辑与16/16反赋值通过；没有在完整repo checkout跑Python或Actions/CI，不能虚报。** 六世界含现场直接救援、远程确定患者购药、普通公益资金池、直升机燃油合作、已有专业救援、红灯停车未伤害。
+- 原[结构型不完全义务研究](../05-audit/RESCUE-STRUCTURAL-PERFECTION-NEFSKY-TENENBAUM-HOPE-WALLA-2026.md)已加**作者明确不在此篇完成的捐款因果理论证明**之更正；不抹除Nefsky/Hope真正的完美义务分类争议。
+- 主证明状态只有R-B2既有第四轮嵌套`structural_taxonomy_2026.causal_rescue_2026`，无第五轮、无试验范围扩张。原有首轮7/7、二轮4/7、三轮3/7、四轮2/7，**独立哲学验收0/7**；V-008双版印80仍D1，1785首次印页图未核，PR#38 Draft，**不触发Actions/CI或人工审批**。下一连续环节是验证个体因果关键性与合作救人角色是否足以建立`CASE_NORM`，并区分严格请求权、法权强制和道德动机；不以一次模拟当作现实慈善测量。
+
+
 ## 2026-10-29 最新连续研究｜原作者Pinheiro Walla2012论文溯源、Kleingeld2019三义＋删除研究节点即失败
 
 - **首次直接读到前轮Duindam所援引的上游作者**：Alice Pinheiro Walla 2012 St Andrews [博士论文全PDF](https://research-repository.st-andrews.ac.uk/bitstream/handle/10023/3547/Thesis-Alice-Pinheiro-Walla-complete-version.pdf?sequence=3)，阅读Chapter5与紧急救援相关数字索引144–152，目视PDF索引**146（印147）**；另两次目标截图超时，**不是整份201页论文逐页通读**。她在印147直称“拒救会等于放弃仁爱准则”是自己的`my intuition`，附条件考虑需求、救援能力/安全、其他救援人，并不否定救援**手段选择**及第三人严格义务/行动者真实需要的限制。**2015同作者期刊《Kant's Moral Theory and Demandingness》本轮仅摘要；不得标为与2012学位论文逐字相同/已读全文**。
