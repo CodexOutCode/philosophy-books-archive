@@ -340,7 +340,33 @@
                 "no_actions_ci": true,
                 "independent_philosophy_accepted": false,
                 "direct_original_JSON_JS_truth_tables": "16/16 with 14/14 witness valuations",
-                "full_checkout_python_executed": false
+                "full_checkout_python_executed": false,
+                "case_bridge_2026": {
+                  "status": "open",
+                  "scope": "main_P002_AA4:398_textual_anchoring_plus_AA4:424_and_1797_context_only",
+                  "report_ref": "../05-audit/RESCUE-TOKEN-DIRECTEDNESS-HOPE-DUINDAM-GALVIN-2026.md",
+                  "model_ref": "RESCUE-CASE-BRIDGE-TYPED-OBLIGATIONS-2026.json",
+                  "checker_ref": "../05-audit/validate_rescue_case_bridge.py",
+                  "first_pilot_anchor": "AA4:398.08-27 is inside existing KG-P002, no newly counted pages",
+                  "source_Hope": "2026 university accepted full searchable manuscript, visually checked PDF indices 1,23,27; not final journal typeset PDF",
+                  "source_Duindam": "2025 publisher search indexed argument passage; direct 405, no fulltext claim",
+                  "source_Johnson": "2010 print/2011 online Cambridge official intro and summary only",
+                  "source_Mihailov": "2025 Springer open HTML substantive text",
+                  "classification": "IMPERFECT != token_required != claim_right != rescue_method != moral_worth",
+                  "formal_fixtures": 16,
+                  "invalidity_witnesses": 14,
+                  "source_records": 8,
+                  "open_bridges": 8,
+                  "direct_remote_JS_truth_check": "16/16 formal Boolean fixtures and 14/14 explicit countervaluations passed",
+                  "no_independent_philosophical_success": true,
+                  "no_1785_facsimile_claim": true,
+                  "no_V008_D3_upgrade": true,
+                  "no_new_pilot_page": true,
+                  "no_new_pass": true,
+                  "no_CI_or_Actions": true,
+                  "full_checkout_Python_run": false,
+                  "final_status": "not_accepted"
+                }
               }
             }
           }
