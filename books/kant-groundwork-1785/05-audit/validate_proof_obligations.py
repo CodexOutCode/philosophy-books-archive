@@ -271,6 +271,34 @@ def inspect(data):
                 or temporal.get("independent_philosophy_accepted") is not False
                 or temporal.get("full_checkout_python_executed") is not False):
             errors.append("temporal beneficence model falsely promotes Golden-case authority, abstracts, original pages or CI")
+    # Hope 2026: an essential local rescue token may follow from an
+    # imperfect time-general duty without creating a perfect duty or
+    # a directed claim-right. KG-P002 AA4:398 is already in the pilot.
+    rescue = temporal.get("case_bridge_2026") if temporal else None
+    if rescue:
+        if (rescue.get("status")!="open"
+            or rescue.get("scope")!="main_P002_AA4:398_textual_anchoring_plus_AA4:424_and_1797_context_only"
+            or rescue.get("model_ref")!="RESCUE-CASE-BRIDGE-TYPED-OBLIGATIONS-2026.json"
+            or rescue.get("checker_ref")!="../05-audit/validate_rescue_case_bridge.py"
+            or rescue.get("first_pilot_anchor")!="AA4:398.08-27 is inside existing KG-P002, no newly counted pages"
+            or rescue.get("formal_fixtures")!=16
+            or rescue.get("invalidity_witnesses")!=14
+            or rescue.get("source_records")!=8
+            or rescue.get("open_bridges")!=8
+            or "university accepted full searchable manuscript" not in rescue.get("source_Hope","")
+            or "not final journal typeset PDF" not in rescue.get("source_Hope","")
+            or "direct 405" not in rescue.get("source_Duindam","")
+            or "summary only" not in rescue.get("source_Johnson","")
+            or "IMPERFECT != token_required" not in rescue.get("classification","")
+            or rescue.get("no_independent_philosophical_success") is not True
+            or rescue.get("no_1785_facsimile_claim") is not True
+            or rescue.get("no_V008_D3_upgrade") is not True
+            or rescue.get("no_new_pilot_page") is not True
+            or rescue.get("no_new_pass") is not True
+            or rescue.get("no_CI_or_Actions") is not True
+            or rescue.get("full_checkout_Python_run") is not False
+            or rescue.get("final_status")!="not_accepted"):
+            errors.append("2026 rescue token/directedness inquiry misstates Kant AA398 or source, proof or CI status")
     # R-B3: a truth-value counterexample only establishes non-entailment absent a bridge.
     r_b3 = next((p for h in hypotheses for p in h.get("proof_obligations", [])
                  if p.get("id") == "R-B3"), {})
