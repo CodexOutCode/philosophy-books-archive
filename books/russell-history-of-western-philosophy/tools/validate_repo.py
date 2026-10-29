@@ -542,6 +542,54 @@ def validate(root: Path = ROOT) -> list[str]:
             if not {"S09","S111"}.issubset(kcard.get("source_ids", [])):
                 errors.append("R07B Kant 4:422 backlink missing")
 
+    # R01-B: separate written narrative bridge, historical corroboration and logical soundness.
+    r01b_path = root / "02-annotations/R01-bridge-claims.json"
+    r01b_audit = root / "05-audit/R01B-ASSERTION-LEDGER.json"
+    if r01b_path.is_file():
+        obj = read_json(r01b_path)
+        rows = obj.get("claims", [])
+        keys = [x.get("id") for x in rows]
+        if not rows or len(keys) != len(set(keys)):
+            errors.append("R01B missing/duplicate claims")
+        valid_types = set(obj.get("bridge_types", []))
+        if obj.get("sample_selection") != "purposive_contrast_cases_not_representative":
+            errors.append("R01B sample falsely marked representative")
+        for x in rows:
+            k = x.get("id")
+            if not isinstance(k,str) or not re.fullmatch(r"R01B-C[0-9]{2}", k):
+                errors.append(f"R01B invalid ID: {k}")
+            if x.get("status") != "provisional" or x.get("independent_review") is not False:
+                errors.append(f"R01B unjustified promotion: {k}")
+            if x.get("bridge_type") not in valid_types:
+                errors.append(f"R01B invalid bridge type: {k}")
+            if not set(x.get("source_ids",[])).issubset(source_ids):
+                errors.append(f"R01B unknown source: {k}")
+            if not {"S119","S120","S121","S122"}.intersection(x.get("source_ids", [])):
+                errors.append(f"R01B missing scoped Russell text: {k}")
+            for field in ("focus","era","context","target","mechanism","russell_locator","internal_evidence",
+                          "strongest_reading","evidence_gap","evaluation","revision_trigger"):
+                if not x.get(field):
+                    errors.append(f"R01B missing {field}: {k}")
+        if not r01b_audit.is_file():
+            errors.append("R01B missing evidence ledger")
+        else:
+            aud = read_json(r01b_audit)
+            items = aud.get("items", [])
+            item_ids = [x.get("id") for x in items]
+            if set(item_ids) != set(keys) or len(item_ids) != len(set(item_ids)):
+                errors.append("R01B claim ledger mapping failed")
+            for f in ("sample_random","russell_first_print_collated","independent_historical_corroboration_complete",
+                      "independent_review"):
+                if aud.get(f) is not False:
+                    errors.append(f"R01B fake provenance: {f}")
+            by_id = {x.get("id"):x for x in rows}
+            for item in items:
+                k = item.get("id")
+                if item.get("status") != "provisional" or item.get("original_print_collated") is not False or item.get("independent_review") is not False:
+                    errors.append(f"R01B false audited claim: {k}")
+                if item.get("bridge_type") != by_id.get(k,{}).get("bridge_type") or set(item.get("source_ids",[])) != set(by_id.get(k,{}).get("source_ids",[])):
+                    errors.append(f"R01B evidence drift: {k}")
+
     for md in root.rglob("*.md"):
         if ".git" in md.parts:
             continue

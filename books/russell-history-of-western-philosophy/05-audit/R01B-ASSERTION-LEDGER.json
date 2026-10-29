@@ -1,0 +1,103 @@
+{
+  "batch": "R01-B",
+  "witness_family": "single third-party transcript reused across segments S11/S76/S119–S122",
+  "sample_random": false,
+  "russell_first_print_collated": false,
+  "independent_historical_corroboration_complete": false,
+  "independent_review": false,
+  "items": [
+    {
+      "id": "R01B-C01",
+      "status": "provisional",
+      "bridge_type": "program_not_case",
+      "source_ids": [
+        "S11",
+        "S119"
+      ],
+      "original_print_collated": false,
+      "independent_review": false
+    },
+    {
+      "id": "R01B-C02",
+      "status": "provisional",
+      "bridge_type": "explicit_named_intermediary_but_not_verified",
+      "source_ids": [
+        "S120",
+        "S11"
+      ],
+      "original_print_collated": false,
+      "independent_review": false
+    },
+    {
+      "id": "R01B-C03",
+      "status": "provisional",
+      "bridge_type": "explicit_hypothesis_with_two_paths",
+      "source_ids": [
+        "S120",
+        "S11"
+      ],
+      "original_print_collated": false,
+      "independent_review": false
+    },
+    {
+      "id": "R01B-C04",
+      "status": "provisional",
+      "bridge_type": "long_chain_missing_intermediate_evidence",
+      "source_ids": [
+        "S120",
+        "S111"
+      ],
+      "original_print_collated": false,
+      "independent_review": false
+    },
+    {
+      "id": "R01B-C05",
+      "status": "provisional",
+      "bridge_type": "named_institutional_channel",
+      "source_ids": [
+        "S119",
+        "S121"
+      ],
+      "original_print_collated": false,
+      "independent_review": false
+    },
+    {
+      "id": "R01B-C06",
+      "status": "provisional",
+      "bridge_type": "adjacency_and_biographical_context",
+      "source_ids": [
+        "S121",
+        "S101",
+        "S111"
+      ],
+      "original_print_collated": false,
+      "independent_review": false
+    },
+    {
+      "id": "R01B-C07",
+      "status": "provisional",
+      "bridge_type": "named_textual_transmission",
+      "source_ids": [
+        "S121",
+        "S122",
+        "S76",
+        "S79"
+      ],
+      "original_print_collated": false,
+      "independent_review": false
+    },
+    {
+      "id": "R01B-C08",
+      "status": "provisional",
+      "bridge_type": "value_scale_conflation",
+      "source_ids": [
+        "S122",
+        "S76",
+        "S97",
+        "S101"
+      ],
+      "original_print_collated": false,
+      "independent_review": false
+    }
+  ]
+}

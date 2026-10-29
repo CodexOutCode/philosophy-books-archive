@@ -1046,6 +1046,42 @@
       "read_scope": "Waseda Russell documents catalog listing contemporaneous reviews by Berlin, Boas, Ratner and others, publication venues and page references",
       "supports": "Broader sampling frame of contemporary reception and distinctions of separate reviews/editions",
       "does_not_support": "Catalog does not reproduce or validate text and opinions of each reviewer"
+    },
+    {
+      "id": "S119",
+      "type": "Russell_1945_fourth_print_web_transcript_same_witness_as_S11",
+      "url": "https://studylib.net/doc/26033720/history-of-western-philosophy",
+      "access": "preface_selected_text_read",
+      "read_scope": "Preface opening; current web extract lines167–190, embedded printed labels preface ix–x; reciprocal historical causality/Spinoza Locke impact selection",
+      "supports": "Defines the author's declared aim and selection weighting; not evidence any particular chapter fulfilled it",
+      "does_not_support": "NOT first-print page collation; S119/S120/S121 same online text witness as S11, not independent three textual witnesses"
+    },
+    {
+      "id": "S120",
+      "type": "Russell_1945_fourth_print_web_transcript_same_witness_as_S11",
+      "url": "https://studylib.net/doc/26033720/history-of-western-philosophy",
+      "access": "chapters_XII_XIII_selected_read",
+      "read_scope": "Book I Part II Ch XII Sparta lines3034–3056 and 3322–3334, Ch XIII Sources of Plato's Opinions lines3335–3386; embedded printed labels pp94/103–106",
+      "supports": "Direct authorial narrative: historical Sparta, myth, Plutarch, Plato's life/war/Thirty and theological-philosophical influences",
+      "does_not_support": "No independent proof Plutarch influenced every named later thinker or Plato's own statements confirm Russell's causal psychologization; not first-print collation"
+    },
+    {
+      "id": "S121",
+      "type": "Russell_1945_fourth_print_web_transcript_same_witness_as_S11",
+      "url": "https://studylib.net/doc/26033720/history-of-western-philosophy",
+      "access": "book_II_reform_to_Anselm_selected_read",
+      "read_scope": "Book II introduction lines8890–8924; Book II Part II Ch IX Reform 11887–11936, 12166–12234; embedded printed pp301–303,407–408,416–418",
+      "supports": "Church reform, clergy/laity politics, monastic learning and named Anselm/Roscelin context, plus limits of doctrinal causal bridge",
+      "does_not_support": "Not historical proof that reform caused the steps of Anselm's ontological argument; independent 11th-century institution/Latin source not verified"
+    },
+    {
+      "id": "S122",
+      "type": "Russell_1945_fourth_print_web_transcript_same_witness_as_S76",
+      "url": "https://studylib.net/doc/26033720/history-of-western-philosophy",
+      "access": "book_II_chapter_X_selected_read",
+      "read_scope": "Book II Part II Ch X lines12235–12461, embedded printed pp419–427; Latin Averroist transmission and categorical verdict of limited Arabic originality",
+      "supports": "Russell explicitly names Islamic→Latin transmission, translators, Averroist reception and his valuation of Arabic originality",
+      "does_not_support": "Not proof original Islamic philosophy was devoid of innovation or the entire influence chain; same text-witness family as S76, no new independent edition"
     }
   ]
 }

@@ -87,3 +87,7 @@ S101是1947 Isaiah Berlin《Mind》评论的**第三方长篇文字转录**实�
 **S111**：C. D. Broad《Philosophy》22(83),1947,256–264九页扫描可读全文文本；**截图受重定向阻碍，页图未目视完全校对**。S112 Cambridge 官方期刊元数据；S113 Karl Popper1947广播于1992英译的**索引节录**；S114 1992期刊记录，非实读全稿；S115 Waseda评论清单（目录）。S09 Gottlieb2008作者网站全文HTML已读且继续作为现代研究对照。
 
 [R07-B具体访问边界](../05-audit/R07B-ACCESS-LOG.md)｜[R07-B源层级矩阵](../03-comparisons/R07B-BROAD-RECEPTION-CROSSWALK.md)。这批已突破“只有Berlin一个当代评论”的瓶颈，但无法把Popper开头或其他只读书目的人物意见当完整全文。
+
+## R01-B：编史方法的跨章“因果桥梁”实证（2026-10-29）
+
+S119 前言选段、S120 Sparta/Plato相邻两章、S121教会改革/安瑟伦、S122阿拉伯—拉丁传播章，均来自 [S11网络文本](https://studylib.net/doc/26033720/history-of-western-philosophy) 的**同一第三方转录见证分段**（S122与S76还同样覆盖罗素伊斯兰文化章），不是4份独立印本校勘或四次相互证实。具体页段和不支持的强断言见[访问日志](../05-audit/R01B-ACCESS-LOG.md)。本轮R01-B八卡用研究原句的章节内跨章接力，不把历史材料同列当作已证明因果。

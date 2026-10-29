@@ -484,5 +484,47 @@ class ValidatorTests(unittest.TestCase):
 
 
 
+    def test_r01b_denies_representative_sampling(self):
+        with tempfile.TemporaryDirectory() as folder:
+            root=Path(folder)/"repo"
+            shutil.copytree(ROOT,root,ignore=shutil.ignore_patterns(".git","__pycache__"))
+            p=root/"02-annotations/R01-bridge-claims.json"
+            obj=json.loads(p.read_text(encoding="utf-8"))
+            obj["sample_selection"]="random_full_book"
+            p.write_text(json.dumps(obj,ensure_ascii=False),encoding="utf-8")
+            self.assertTrue(any("R01B sample falsely marked representative" in e for e in validate(root)))
+
+    def test_r01b_requires_scoped_russell_text(self):
+        with tempfile.TemporaryDirectory() as folder:
+            root=Path(folder)/"repo"
+            shutil.copytree(ROOT,root,ignore=shutil.ignore_patterns(".git","__pycache__"))
+            p=root/"02-annotations/R01-bridge-claims.json"
+            obj=json.loads(p.read_text(encoding="utf-8"))
+            obj["claims"][0]["source_ids"]=["S11"]
+            p.write_text(json.dumps(obj,ensure_ascii=False),encoding="utf-8")
+            self.assertTrue(any("R01B missing scoped Russell text" in e for e in validate(root)))
+
+    def test_r01b_rejects_forged_historical_corroboration(self):
+        with tempfile.TemporaryDirectory() as folder:
+            root=Path(folder)/"repo"
+            shutil.copytree(ROOT,root,ignore=shutil.ignore_patterns(".git","__pycache__"))
+            p=root/"05-audit/R01B-ASSERTION-LEDGER.json"
+            obj=json.loads(p.read_text(encoding="utf-8"))
+            obj["independent_historical_corroboration_complete"]=True
+            p.write_text(json.dumps(obj,ensure_ascii=False),encoding="utf-8")
+            self.assertTrue(any("R01B fake provenance" in e for e in validate(root)))
+
+    def test_r01b_claim_ledger_drift(self):
+        with tempfile.TemporaryDirectory() as folder:
+            root=Path(folder)/"repo"
+            shutil.copytree(ROOT,root,ignore=shutil.ignore_patterns(".git","__pycache__"))
+            p=root/"05-audit/R01B-ASSERTION-LEDGER.json"
+            obj=json.loads(p.read_text(encoding="utf-8"))
+            obj["items"][0]["bridge_type"]="wrong"
+            p.write_text(json.dumps(obj,ensure_ascii=False),encoding="utf-8")
+            self.assertTrue(any("R01B evidence drift" in e for e in validate(root)))
+
+
+
 if __name__ == "__main__":
     unittest.main()

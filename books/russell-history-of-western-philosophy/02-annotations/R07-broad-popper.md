@@ -192,3 +192,7 @@
 - Popper1947的开篇则高度正面。广播稿节录比Broad全文短，禁止把两种见证当作同量样本。
 
 [对照矩阵](../03-comparisons/R07B-BROAD-RECEPTION-CROSSWALK.md)｜[访问日志](../05-audit/R07B-ACCESS-LOG.md)｜[逐卡审计](../05-audit/R07B-ASSERTION-LEDGER.json)。
+
+## R01-B 回审Broad的全书方法批评（2026-10-29）
+
+[R01-B八例抽样](R01-bridge-audit.md)找到跨章可读的Sparta→Plato、十一世纪教会改革→制度/教育→经院人物等连接，也找到Sparta→现代政治长链、Anselm本体论证明与改革史之间仍缺具体内在论证的案例。因样本经过**目的性挑选**，它不能推翻Broad对全书宏观观感的批评，也不能凭几例支持全书有系统因果证明。区分**书内连接存在性**、**外部历史传播是否真**、**哲学论证效力**。
