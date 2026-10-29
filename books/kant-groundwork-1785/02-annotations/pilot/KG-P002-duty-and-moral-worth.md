@@ -4,7 +4,7 @@
 
 ## 定位与来源
 
-- 学院版定位：[AA 4:397](https://korpora.org/Kant/aa04/397.html)、[398](https://korpora.org/Kant/aa04/398.html)、[399](https://korpora.org/Kant/aa04/399.html)、[400](https://korpora.org/Kant/aa04/400.html)。
+- 学院版定位：[AA 4:397](https://korpora.org/kant/aa04/397.html)、[398](https://korpora.org/kant/aa04/398.html)、[399](https://korpora.org/kant/aa04/399.html)、[400](https://korpora.org/kant/aa04/400.html)。
 - 连续德文转录：https://projekt-gutenberg.org/authors/immanuel-kant/books/grundlegung-zur-metaphysik-der-sitten/chapter/3/
 - 解释问题发现来源：Stanford Encyclopedia of Philosophy, “Kant’s Moral Philosophy,” 第 2 节相关段落：https://plato.stanford.edu/entries/kant-moral/
 - 专题文献候选：P. Satne, “Reliability of Motivation and the Moral Value of Actions” (2013)，https://philarchive.org/archive/SATROM；S. Kahn, “Rethinking Kant on Duty” (2021)，https://scholarworks.indianapolis.iu.edu/bitstreams/9b44e3ce-4c71-48e6-a1e8-bd5bda2f8b55/download。当前访问环境分别返回 403 和超时；两者均未完成全文阅读，不作为实质论证证据。
@@ -154,3 +154,14 @@ Kahn2026的[开放全文脚注3](https://onlinelibrary.wiley.com/doi/10.1111/phi
 [AA5:76.16–19](https://korpora.org/kant/aa05/076.html)明确：由理性引发的敬重感受**不奠定客观道德法则**，却作为主体把法则采纳为自己准则的动因；[AA5:78.20–29](https://korpora.org/kant/aa05/078.html)则并提客观直接决定意志与主观唯一道德动因。这对“敬重只是效果所以绝无行动作用”的过弱读法构成文本压力；但是否足以解释所有具体行为近因、自由选择与归责，仍无定论。
 
 Noller（2025）[出版社公开8页正式节选](https://assets.cambridge.org/97810095/11056/excerpt/9781009511056_excerpt.pdf)印页5提出`volitionalist account`，讨论敬重的自主性仍不足以归责，需选择自由；**只读节选，不是完整专著**。详见[跨著作第三轮审计](../../05-audit/G-B2-SECOND-CRITIQUE-AND-NOLLER-EXCERPT.md)。AA5是另一部著作的旁证，不计入本卡AA4:397–400完成页数。
+
+
+## 2026-10-29 补注｜AA4:398就在主试验内：义务的存在、个别救助、出于义务的动机
+
+本轮纠正本文件仍使用的学院版**大写`/Kant/`失效链接**为小写`/kant/`。原典核读依据：[AA4:398.08–27德文数字转录](https://korpora.org/kant/aa04/398.html)；**1785初版原版影像未核，不冻结文本与术语**。
+
+- **398.08 原文**：`Wohlthätig sein, wo man kann, ist Pflicht`。候选简译“力所能及地行善是一项义务”。`wo man kann`涉及**能力条件**，不是“任何机会下必须做尽一切可能帮助”这种已证结论；`Wohlthätig`暂译“行善/助人”，待AA6:393与6:452的`Wohlwollen/Wohlthun`词族对比后冻结。
+- **398.08–20**：某人的帮助行为`pflichtmäßig`（符合义务）却因其主要出于愉悦、同情等`Neigung`（倾向），不等于已经有康德所说“真实道德价值”的行为；这属于康德对动机的**规范论证**，不是本项目已独立赞成这种排斥同情的解释。
+- **398.20–27**：即使同情被自己的痛苦湮没，只要仍有帮助他人的能力，行动者仍可从义务出发帮助。研究注：真正行动`ACT`、依义务`FROM_DUTY`、救援类型`DUTY_KIND`、此刻务必采取行动`O_T`、对某个受助者的请求权`CLAIM`是**五个不同判断**，不能互相直接当作等价或替换验收指标。
+- **跨文边界**：AA4:424将义务类型与普遍化时的“构想矛盾/意愿矛盾”相关联；Hope2026《In Defense of (Kantian) Imperfect Duty》大学仓库公开已接受稿§1与§3–5对`DUTY_KIND vs O_T vs CLAIM`作强哲学解释；**Hope2026原作者完整可检索接受稿已核，另有PDF页图查看**，但不是康德1785年文本证人。进一步参见[救助实例与人格权利专项](../../05-audit/RESCUE-TOKEN-DIRECTEDNESS-HOPE-DUINDAM-GALVIN-2026.md)。
+- **不虚增分母**：AA4:398本来就在KG-P002首轮范围；加入此批判性译注不代表P002的所有论证获得独立哲学验收，也不是为主试验新增一页。保持1785初版未看图像、V-008未取双边D3、四轮原有计数不变。
