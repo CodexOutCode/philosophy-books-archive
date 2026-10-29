@@ -4,8 +4,8 @@
 
 - **实质进展（不是新轮次）**：重读[AA4:423](https://korpora.org/kant/aa04/423.html)的“自己可能需要援助”与[AA4:430脚注](https://korpora.org/kant/aa04/430.html)的康德**反粗浅互惠规则**：有人可自愿放弃被帮助，故“想让别人帮自己”不能成为客观仁爱义务的唯一根据。接[AA4:429–431](https://korpora.org/kant/aa04/429.html)：他人理性人格为自在目的，不能仅消极不伤害，促进其正当目的须列为**积极义务**；但从FH人性原则到该义务的**独立规范性证成G₂仍OPEN**。
 - **新增直接核读后期AA6:390**：[在线德文](https://korpora.org/kant/aa06/390.html)明确“宽泛义务主要命令行为准则而非每次个别行动”“怎样做/做多少有空间”，同时否认为了欲望而任意给义务原则开例外，举“爱父母限制一般爱邻人”之例；第18–29行区分一次不作与把拒绝当原则。**1797《道德形而上学》不是1785《奠基》原版影像**。
-- 学者反方：完整阅读[Sticker2024 Springfield公开HTML](https://link.springer.com/article/10.1007/s10892-023-09463-4)主要§1–6，作者分“必须采纳/维持助人的目的”和“实施时与个人目标合理权衡”，此解释与AA6:390“只用另一义务准则限制”有**真实张力**。必须同注作者正式[2023-12-23勘误](https://link.springer.com/article/10.1007/s10892-023-09469-y)：修复脚注1/5关于引述康德的重复材料和能否做到的解释，不是独立论文或撤回。
-- 另读[Sa​​unders、Slater、Sticker2024](https://compass.onlinelibrary.wiley.com/doi/full/10.1111/phc3.12998)开放HTML关键章节，认为仅凭latitude/义务自我限制不能完全解除具体救助责任难题；Sticker同时署名，**不可计作两份互无作者交集的独立背书**。
+- 学者反方：完整阅读[Sticker2024 Springer公开HTML](https://link.springer.com/article/10.1007/s10892-023-09463-4)主要§1–6，作者分“必须采纳/维持助人的目的”和“实施时与个人目标合理权衡”，此解释与AA6:390“只用另一义务准则限制”有**真实张力**。必须同注作者正式[2023-12-23勘误](https://link.springer.com/article/10.1007/s10892-023-09469-y)：修复脚注1/5关于引述康德的重复材料和能否做到的解释，不是独立论文或撤回。
+- 另读[Saunders、Slater、Sticker2024](https://compass.onlinelibrary.wiley.com/doi/full/10.1111/phc3.12998)开放HTML关键章节，认为仅凭latitude/义务自我限制不能完全解除具体救助责任难题；Sticker同时署名，**不可计作两份互无作者交集的独立背书**。
 - 已建[论证专项](../05-audit/BENEFICENCE-GOLDEN-RULE-OTHER-ENDS-LATITUDE-AUDIT.md)、[14命题夹具、12有效反赋值、5案例、7未证桥](../03-comparisons/BENEFICENCE-RECIPROCITY-ADOPTION-APPLICATION.json)、[离线Python检查器](../05-audit/validate_beneficence_application.py)。**远端实际JSON通过14/14布尔枚举及12/12明确反例；完整检出仓库Python未运行、无GitHub Actions/CI。**旧R-B2第四轮下加`beneficence_supplement`；R-B3仅跨范围邻证。
 - 维持首轮7/7、二轮4/7、三轮3/7、四轮2/7、独立哲学验收0/7；1785/1786第80页V-008图像仍未双证，证据等级D1；PR#38 Draft。**接续时自动处理“FH积极促进的正当性、真实采纳目的的行为证据、易救助与远距离义务的场景桥”**，不需用户人为批签。
 
