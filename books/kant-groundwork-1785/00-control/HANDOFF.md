@@ -1,5 +1,15 @@
 # 接手说明｜当前阶段
 
+## 2026-10-29 连续研究最新接点｜“长期采纳＋当下黄金机会”的双时间维度，Galvin2025 vs Portmore2026
+
+- 已独立核读Kant学院版德文[AA6:390](https://korpora.org/kant/aa06/390.html)、[393](https://korpora.org/kant/aa06/393.html)、[433脚注](https://korpora.org/kant/aa06/433.html)、[452](https://korpora.org/kant/aa06/452.html)、[453](https://korpora.org/kant/aa06/453.html)。特别AA6:393给出私人**真实需要**的限制、无确定具体施助数额且法则作用于`Maxime`；AA6:452区分嘴上愿意他人幸福和实际采纳并推动其目的；AA6:453反对以施助羞辱/控制受助者。**AA6:433的peccatum/vitium脚注处于对己义务上下文，不能直接移入“任何没救人一次都许可”**。这些都是1797后期文本，非1785原版扫描。
+- 读完[Richard Galvin2025 Cambridge开放论文](https://www.cambridge.org/core/journals/kantian-review/article/kant-on-imperfect-duties-a-defence-of-the-latitudinal-interpretation/7E135941EDDC41344DAFDC85BB65EF60)主要正文§1–5及脚注：他主张宽泛义务有**做多少的**裁量，并挑战只允许另一项义务限制助人的严格派；但对方可援AA6:390.10–12，不能虚报“争议已被Galvin完全解决”。
+- **新且最新的具体理论**：[Douglas W. Portmore2026](https://academic.oup.com/book/62731/chapter-abstract/562663908) (ch8, OUP 2026-05-12 online)，仅见出版社**摘要**：区别longitudinal/diachronic持续抓足够有利机会，以及synchronic/golden单次重大救援；**Portmore是作者，Mark Timmons是编辑**，二次索引可能误记。Herman2021与Duindam2025也只读摘要/索引，不能声称精读。
+- 已提交[哲学对称审计](../05-audit/BENEFICENCE-DIACHRONIC-GOLDEN-OPPORTUNITIES-GALVIN-PORTMORE.md)、[16逻辑夹具/14反赋值/9有等级文献/8开放证明桥](../03-comparisons/BENEFICENCE-TEMPORAL-OPPORTUNITIES-2026.json)及[离线校验器](../05-audit/validate_beneficence_temporal.py)。用回读的GitHub JSON独立JS枚举16条蕴含，14条有真实反例；**只说明逻辑/结构有效性，不能代表完整checkout Python或哲学验收**。主证明义务R-B2第四轮`beneficence_supplement.temporal_supplement`加入fail-closed守卫，长线没有新分母。
+- 继续方向：将`ADOPT / MAINTAIN / PROMOTE-over-time`与`GOLD / CASE_BRIDGE / DUTY_THIS_TOKEN`分开，下一串直接比较**社会长期零援助行为、救助一次的高质量紧急事件**与**使受助者受辱的施助**的条件性规范结构。不以缺省规则自动判定任何特定现实场景，也不以道德次数统计宣称窥见主体内心。
+- 限制不变：7/7首轮、4/7二轮、3/7三轮、2/7四轮、哲学独审**0/7**；1785/1786印80 V-008影像未核且仍D1；PR#38 Draft，不合并，不触发GitHub Actions/CI，不请求作者批准既定研究任务。
+
+
 ## 2026-10-29 连续续研最新｜康德反互惠脚注＋积极助人义务与宽泛义务的裁量
 
 - **实质进展（不是新轮次）**：重读[AA4:423](https://korpora.org/kant/aa04/423.html)的“自己可能需要援助”与[AA4:430脚注](https://korpora.org/kant/aa04/430.html)的康德**反粗浅互惠规则**：有人可自愿放弃被帮助，故“想让别人帮自己”不能成为客观仁爱义务的唯一根据。接[AA4:429–431](https://korpora.org/kant/aa04/429.html)：他人理性人格为自在目的，不能仅消极不伤害，促进其正当目的须列为**积极义务**；但从FH人性原则到该义务的**独立规范性证成G₂仍OPEN**。
