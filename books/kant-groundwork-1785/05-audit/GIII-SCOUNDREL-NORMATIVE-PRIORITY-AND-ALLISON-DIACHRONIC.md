@@ -66,3 +66,7 @@ Martin Sticker, “How can Common Rational Capacities Confirm the Correctness of
 **总判定：**Sticker2014提供了强有力的“部分确认而非完成论证”的**明确学者自限**；Allison不同年份可读摘要补充实践自由—自律之间的类型问题。G₁/G₂依然OPEN。Kant GIII并不是毫无回答，而是回答在跨范围层面具有更精细、可独立被审的结构。
 
 **后续自动作业**：利用新模型让离线校验器对`Acknowledge→Act`、`Higher→Unconditional`、`Spontaneity→Autonomy`、`Categorical→Act`做非蕴含和桥前提的真值回归；保持对原版影像与现代文献来源级别的双约束。无需设立作者审批步骤。
+
+## 2026-10-29 新反方交叉引用｜局部确认≠G₂最终演绎
+
+此前Sticker2014开放HTML所言的恶棍案例与`higher worth ↛ unconditional binding`仍OPEN。新读[Esteves2024](GIII-DEDUCTION-TARGET-ESTEVES-SAUNDERS-STICKER-2026.md)将AA4:450的循环疑虑重读为**有限意志为何必须**的难题，Saunders2024（**仅可检索原作者正文长摘，不是已访问全篇**）聚焦实践自由的可正当假设。这两者并不让Sticker的无条件性反例失效，也不自动解决此前G₁/G₂桥。**2024 Esteves原PDF页图截图实际超时，只有文本可读**；与Kahn2026的善良意志道德价值解释分开登记。[机读范围和来源等级](../03-comparisons/GIII-DEDUCTION-TARGET-COMPETING-INTERPRETATIONS-2026.json)。
