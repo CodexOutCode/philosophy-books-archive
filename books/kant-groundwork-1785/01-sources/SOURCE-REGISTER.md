@@ -430,6 +430,8 @@
 - **不可互换的另一本作者成果**：Pinheiro Walla, “Kant's Moral Theory and Demandingness,” *Ethical Theory and Moral Practice* 18(4) (2015):731–743，DOI [10.1007/s10677-015-9600-x](https://doi.org/10.1007/s10677-015-9600-x)。**本轮仅官方/索引摘要**，不可把2012原学位论文的正文标为2015期刊逐字出版，也不能算同一作者论文与学位论文为互不相关、互相独立的研究者证言。
 - Duindam2025已取得出版商搜索索引含援引APW的较长实际段，但**本轮APW2012是新增的一手作者证据，不等于Duindam2025全文已可读**。[直接回溯审计](../05-audit/CASE-BRIDGE-WALLA-ORIGINAL-KLEINGELD-2019-ZIMMERMANN-2025.md)。
 
+- **2015摘要再核（同一作者不同载体，不扩充全文等级）**：[PhilPapers有该论文作者/卷期/摘要](https://philpapers.org/rec/WALKMT-4)明确提及`no trumping relation`、紧急情况`latitude shrinks away`、保留个人幸福空间，并指向政治/法权制度的配套。作者[个人出版目录](https://www.alicepinheirowalla.com/publications.html)与Springer DOI核定2015卷18(4) pp731–743。**这不是2015全文已读**；不能凭摘要对2012论文做逐字同文判定，亦不能简单说APW认为不完全义务可无条件推翻一切完全义务。
+
 ### K-SEC-36｜Pauline Kleingeld2019：三种“不帮助”的不同规范地位（Oxford索引含原作者长段）
 
 - Pauline Kleingeld, “[A Contradiction of the Right Kind: Convenience Killing and Kant's Formula of Universal Law](https://academic.oup.com/pq/article/69/274/64/5098492),” *The Philosophical Quarterly* 69(274) (2019):64–81, DOI [10.1093/pq/pqy038](https://doi.org/10.1093/pq/pqy038)，2018-09-15先在线。
