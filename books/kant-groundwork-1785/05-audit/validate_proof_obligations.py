@@ -496,6 +496,19 @@ def inspect(data):
             or reason.get("independent_philosophy_acceptance")!="not_passed"
             or reason.get("full_checkout_python_run") is not False):
             errors.append("individual reason / moral worth study makes unsupported claim")
+    # AA6:401 allows mistaken OBJECTIVE duty judgments, but conscientious
+    # SELF-judgment concerns diligence; do not infer actual rightness or
+    # Kantian moral worth from self-reported moral certainty.
+    consc = reason.get("conscience_subreview_2024") if reason else None
+    if not consc:
+        errors.append("Di Giulio 2024 conscience cross-work bridge missing under R-B2")
+    elif (consc.get("status")!="OPEN"
+          or consc.get("matrix_cases")!=8
+          or consc.get("model_ref")!="INDIVIDUAL-REASONS-CONTRACT-VIRTUE-MORAL-WORTH-2026.json#conscience_subreview_2024"
+          or consc.get("no_new_review_pass") is not True
+          or consc.get("not_independently_accepted") is not True
+          or consc.get("no_actions_ci") is not True):
+        errors.append("R-B2 conscience case matrix was falsely promoted or erased")
     # R-B3: a truth-value counterexample only establishes non-entailment absent a bridge.
     r_b3 = next((p for h in hypotheses for p in h.get("proof_obligations", [])
                  if p.get("id") == "R-B3"), {})
@@ -547,6 +560,27 @@ def inspect(data):
           or "not author-numbered" not in candidate.get("warning","")
           or candidate.get("independent_acceptance") is not False):
         errors.append("Kahn 2026 interpretation asserted as Kant author's original numbered proposition or accepted proof")
+    # G-B2 author/scholar must stay distinct. Kahn iff is the scholar's
+    # explicit 2026 endnote 3 thesis, Di Giulio 2024 is a separate full HTML
+    # interpretation of conscience, and 1793/1797 are NOT 1785 first print.
+    gproof = next((p for h in hypotheses for p in h.get("proof_obligations", [])
+                   if p.get("id")=="G-B2"), {})
+    kc = gproof.get("fourth_pass", {}).get("kahn_2026_first_proposition_candidate", {}).get("conscience_di_giulio_2024")
+    if not kc:
+        errors.append("Di Giulio 2024 conscience cross-work bridge missing under G-B2")
+    elif (kc.get("status")!="OPEN"
+          or kc.get("scope")!="Kant_AA4:390_393_398_400_with_1793_Religion_AA6:185_186_and_1797_MoM_AA6:401"
+          or "Cambridge publisher full open HTML Sections 1-5" not in kc.get("source_scholarly","")
+          or "endnote 3" not in kc.get("author_scholar","")
+          or kc.get("logic_cases")!=8
+          or kc.get("case_matrix_ref")!="INDIVIDUAL-REASONS-CONTRACT-VIRTUE-MORAL-WORTH-2026.json#conscience_subreview_2024"
+          or kc.get("independent_moral_acceptance") is not False
+          or kc.get("no_subjective_conscience_as_objective_correctness") is not True
+          or kc.get("no_blame_waiver_as_moral_worth") is not True
+          or kc.get("no_good_will_as_G2_deduction") is not True
+          or kc.get("no_1793_1797_as_1785_edition_image") is not True
+          or kc.get("no_CI_or_Github_Actions") is not True):
+        errors.append("G-B2 conscience and Kahn source tiers/ethical status overclaimed")
     # G-B2 is audited separately from value and formal-law inference bridges.
     if data.get("respect_causality_ref"):
         proof = next((p for h in hypotheses for p in h.get("proof_obligations", [])
