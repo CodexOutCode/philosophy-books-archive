@@ -1,0 +1,409 @@
+{
+  "schema_version": "0.1",
+  "unit_id": "KG-P002",
+  "status": "context_only_open_not_independently_accepted",
+  "primary_scope": "AA 4:393-400",
+  "context_texts": [
+    "AA 6:390",
+    "AA 6:393",
+    "AA 6:433 footnote",
+    "AA 6:452",
+    "AA 6:453"
+  ],
+  "source_audit": [
+    {
+      "id": "KANT6_390",
+      "tier": "1797_Kant_AA_German_digital_transcript",
+      "url": "https://korpora.org/kant/aa06/390.html",
+      "claim": "maxims rather than individual acts; manner and degree latitude; other duty maxim limits"
+    },
+    {
+      "id": "KANT6_393",
+      "tier": "1797_Kant_AA_German_digital_transcript",
+      "url": "https://korpora.org/kant/aa06/393.html",
+      "claim": "true needs, no fixed amount, end rather than each act"
+    },
+    {
+      "id": "KANT6_433",
+      "tier": "1797_Kant_AA_German_digital_transcript_self_duty_context_only",
+      "url": "https://korpora.org/kant/aa06/433.html",
+      "claim": "prudential application error vs vice within duties to self, cross-topic transfer requires proof"
+    },
+    {
+      "id": "KANT6_452",
+      "tier": "1797_Kant_AA_German_digital_transcript",
+      "url": "https://korpora.org/kant/aa06/452.html",
+      "claim": "benevolent wish vs active practical beneficence, distribution varies"
+    },
+    {
+      "id": "KANT6_453",
+      "tier": "1797_Kant_AA_German_digital_transcript",
+      "url": "https://korpora.org/kant/aa06/453.html",
+      "claim": "beneficence without return and without humiliating beneficiary"
+    },
+    {
+      "id": "GALVIN2025",
+      "author": "Richard Galvin",
+      "work": "Kant on Imperfect Duties: A Defence of the Latitudinal Interpretation",
+      "year": 2025,
+      "online": "2025-02-27",
+      "journal": "Kantian Review 30(2), 179-194",
+      "doi": "10.1017/S136941542400058X",
+      "url": "https://www.cambridge.org/core/journals/kantian-review/article/kant-on-imperfect-duties-a-defence-of-the-latitudinal-interpretation/7E135941EDDC41344DAFDC85BB65EF60",
+      "tier": "publisher_full_open_HTML_sections_1_to_5_not_PDF",
+      "claim": "sometimes permissible to omit helping while keeping obligatory maxim, manner and degree latitude, text 6:390 challenged"
+    },
+    {
+      "id": "PORTMORE2026",
+      "author": "Douglas W. Portmore",
+      "editor": "Mark Timmons",
+      "year": 2026,
+      "online": "2026-05-12",
+      "journal": "Oxford Studies in Normative Ethics vol16 pp155-176",
+      "doi": "10.1093/9780197905210.003.0009",
+      "url": "https://academic.oup.com/book/62731/chapter-abstract/562663908",
+      "tier": "publisher_chapter_abstract_only",
+      "claim": "life-shaping end, diachronic sufficient opportunities and synchronic golden cases, author is not editor"
+    },
+    {
+      "id": "HERMAN2021",
+      "author": "Barbara Herman",
+      "year": 2021,
+      "url": "https://academic.oup.com/book/39080/chapter-abstract/338461383",
+      "tier": "publisher_chapter_abstract_only",
+      "claim": "relational, collective-humanitarian and remedial assistance as distinct interpretive tasks"
+    },
+    {
+      "id": "DUINDAM2025",
+      "author": "Guus Duindam",
+      "year": 2025,
+      "doi": "10.1515/kant-2025-2018",
+      "url": "https://www.degruyterbrill.com/document/doi/10.1515/kant-2025-2018/html",
+      "tier": "publisher_abstract_and_search_excerpt_only_page_405",
+      "claim": "tension between only end maxims and concrete action constraints; passage full content not independently read"
+    }
+  ],
+  "temporal_types": {
+    "DECL": "public self-report of charitable commitment, not necessarily genuine",
+    "ADOPT": "genuinely adopt others' welfare as enduring obligatory end",
+    "MAINTAIN": "continual deliberative commitment to aid others when appropriate",
+    "ONCE": "one helping episode, not adequate whole-life witness",
+    "EVERY": "help on every possible available opportunity",
+    "MAX": "act to maximum possible extent on every opportunity",
+    "ACT": "individual help action actually carried out at this moment",
+    "MANY_OMIT": "several missed opportunities in observed period, no claim to omniscience",
+    "GOLD": "researcher-flagged unusually favorable easy-rescue-like occasion; classification is NOT itself normative proof",
+    "CAN": "agent possesses safe and feasible ability to help under situational constraints",
+    "CASE": "separately justified normatively relevant case rule, not implied by GOLD",
+    "DUTY": "this individual aid action objectively required, not causally performed",
+    "PROMOTE": "observed continued pursuit of beneficiary ends over time",
+    "TIME_BR": "independently justified account relating adopted end to temporal minimum help",
+    "LONG_DUTY": "diachronic moral requirement, not exact annual aid count",
+    "OFFER": "ordinary possible helping opportunity, not necessarily extraordinary",
+    "COST": "some nonzero burdens/competing projects, no automatic override",
+    "RESPECT": "beneficiary treated with respect for agency and non-humiliation"
+  },
+  "cases": [
+    {
+      "id": "OCCASIONAL_OMISSION",
+      "level": "interpretive_counterfactual_not_moral_verdict",
+      "conditions": "genuine help history, missed ordinary donation, competing reasonable ends",
+      "open_question": "why omission may fall within latitude"
+    },
+    {
+      "id": "LIFETIME_ZERO",
+      "level": "interpretive_counterfactual_not_moral_verdict",
+      "conditions": "resources and repeated favorable opportunities but no practical aid over life",
+      "open_question": "how absence of practice bears on genuine end adoption without mind reading"
+    },
+    {
+      "id": "SHALLOW_POND",
+      "level": "interpretive_counterfactual_not_moral_verdict",
+      "conditions": "urgent and low-cost rescue possible without conflicting duty",
+      "open_question": "which independently justified bridge yields determinate rescue duty"
+    },
+    {
+      "id": "DUTY_CONFLICT",
+      "level": "interpretive_counterfactual_not_moral_verdict",
+      "conditions": "urgent stranger vs required dependent care / personal true needs",
+      "open_question": "application without either unconditional maximization or blanket permission"
+    },
+    {
+      "id": "DISRESPECTFUL_AID",
+      "level": "interpretive_counterfactual_not_moral_verdict",
+      "conditions": "aid performed while deliberately humiliating and controlling beneficiary",
+      "open_question": "why action alone insufficient for humanity-oriented beneficence"
+    }
+  ],
+  "logic_fixtures": [
+    {
+      "id": "BT1",
+      "description": "words alone do not attest real adoption",
+      "premises": [
+        "DECL"
+      ],
+      "conclusion": "ADOPT",
+      "expected_entails": false,
+      "countervaluation": {
+        "DECL": true,
+        "ADOPT": false
+      }
+    },
+    {
+      "id": "BT2",
+      "description": "single good action does not establish sustained maxim",
+      "premises": [
+        "ONCE"
+      ],
+      "conclusion": "MAINTAIN",
+      "expected_entails": false,
+      "countervaluation": {
+        "ONCE": true,
+        "MAINTAIN": false
+      }
+    },
+    {
+      "id": "BT3",
+      "description": "adoption does not entail helping every opportunity",
+      "premises": [
+        "ADOPT"
+      ],
+      "conclusion": "EVERY",
+      "expected_entails": false,
+      "countervaluation": {
+        "ADOPT": true,
+        "EVERY": false
+      }
+    },
+    {
+      "id": "BT4",
+      "description": "adoption does not entail maximum help",
+      "premises": [
+        "ADOPT"
+      ],
+      "conclusion": "MAX",
+      "expected_entails": false,
+      "countervaluation": {
+        "ADOPT": true,
+        "MAX": false
+      }
+    },
+    {
+      "id": "BT5",
+      "description": "an isolated omission does not prove abandoned maxim",
+      "premises": [
+        "!ACT"
+      ],
+      "conclusion": "!ADOPT",
+      "expected_entails": false,
+      "countervaluation": {
+        "ACT": false,
+        "ADOPT": true
+      }
+    },
+    {
+      "id": "BT6",
+      "description": "many omitted opportunities alone do not prove subjective maxim",
+      "premises": [
+        "MANY_OMIT"
+      ],
+      "conclusion": "!ADOPT",
+      "expected_entails": false,
+      "countervaluation": {
+        "MANY_OMIT": true,
+        "ADOPT": true
+      }
+    },
+    {
+      "id": "BT7",
+      "description": "high opportunity quality alone does not certify token duty",
+      "premises": [
+        "GOLD"
+      ],
+      "conclusion": "DUTY",
+      "expected_entails": false,
+      "countervaluation": {
+        "GOLD": true,
+        "DUTY": false
+      }
+    },
+    {
+      "id": "BT8",
+      "description": "adopted end plus golden chance still needs case norm",
+      "premises": [
+        "ADOPT",
+        "GOLD",
+        "CAN"
+      ],
+      "conclusion": "DUTY",
+      "expected_entails": false,
+      "countervaluation": {
+        "ADOPT": true,
+        "GOLD": true,
+        "CAN": true,
+        "DUTY": false
+      }
+    },
+    {
+      "id": "BT9",
+      "description": "with separately justified case bridge token duty follows",
+      "premises": [
+        "ADOPT",
+        "GOLD",
+        "CAN",
+        "CASE",
+        "(ADOPT & GOLD & CAN & CASE) -> DUTY"
+      ],
+      "conclusion": "DUTY",
+      "expected_entails": true,
+      "conditional_reason_not_certified": true
+    },
+    {
+      "id": "BT10",
+      "description": "a token duty does not cause actual compliance",
+      "premises": [
+        "DUTY"
+      ],
+      "conclusion": "ACT",
+      "expected_entails": false,
+      "countervaluation": {
+        "DUTY": true,
+        "ACT": false
+      }
+    },
+    {
+      "id": "BT11",
+      "description": "longitudinal promotion history does not by itself certify inner motive",
+      "premises": [
+        "PROMOTE"
+      ],
+      "conclusion": "ADOPT",
+      "expected_entails": false,
+      "countervaluation": {
+        "PROMOTE": true,
+        "ADOPT": false
+      }
+    },
+    {
+      "id": "BT12",
+      "description": "declared adoption does not guarantee real long-term promotion",
+      "premises": [
+        "DECL"
+      ],
+      "conclusion": "PROMOTE",
+      "expected_entails": false,
+      "countervaluation": {
+        "DECL": true,
+        "PROMOTE": false
+      }
+    },
+    {
+      "id": "BT13",
+      "description": "formal longitudinal bridge conditionally yields obligation",
+      "premises": [
+        "ADOPT",
+        "TIME_BR",
+        "(ADOPT & TIME_BR) -> LONG_DUTY"
+      ],
+      "conclusion": "LONG_DUTY",
+      "expected_entails": true,
+      "conditional_reason_not_certified": true
+    },
+    {
+      "id": "BT14",
+      "description": "uncertain opportunity does not equal golden opportunity",
+      "premises": [
+        "OFFER"
+      ],
+      "conclusion": "GOLD",
+      "expected_entails": false,
+      "countervaluation": {
+        "OFFER": true,
+        "GOLD": false
+      }
+    },
+    {
+      "id": "BT15",
+      "description": "resource constraints do not erase whole moral end",
+      "premises": [
+        "COST"
+      ],
+      "conclusion": "!ADOPT",
+      "expected_entails": false,
+      "countervaluation": {
+        "COST": true,
+        "ADOPT": true
+      }
+    },
+    {
+      "id": "BT16",
+      "description": "someone aided is not necessarily respected as an end",
+      "premises": [
+        "ACT"
+      ],
+      "conclusion": "RESPECT",
+      "expected_entails": false,
+      "countervaluation": {
+        "ACT": true,
+        "RESPECT": false
+      }
+    }
+  ],
+  "open_bridges": [
+    {
+      "id": "TB1",
+      "status": "open",
+      "question": "What behavioral longitudinal evidence supports genuine commitment without pretending to inspect internal maxims?"
+    },
+    {
+      "id": "TB2",
+      "status": "open",
+      "question": "Is there a coherent positive lower bound on aid over time, without an invented number-of-donations threshold?"
+    },
+    {
+      "id": "TB3",
+      "status": "open",
+      "question": "Which independent ethical rule makes golden easy rescue obligatory despite latitude?"
+    },
+    {
+      "id": "TB4",
+      "status": "open",
+      "question": "How reconcile Galvin's personal-end omission freedom with 6:390 limiting one duty maxim by another?"
+    },
+    {
+      "id": "TB5",
+      "status": "open",
+      "question": "Does 6:433 self-duty peccatum/vitium distinction transfer to beneficence and, if so, under what conditions?"
+    },
+    {
+      "id": "TB6",
+      "status": "open",
+      "question": "Why must beneficiaries' agency and dignity constrain manner of aid, beyond raw action count?"
+    },
+    {
+      "id": "TB7",
+      "status": "open",
+      "question": "Distinguish Portmore's 2026 abstract-level proposed time framework from demonstrated philosophical derivation."
+    },
+    {
+      "id": "TB8",
+      "status": "open",
+      "question": "Distinguish Herman relational/collective/remedial duties from a thesis Kant explicitly stated in AA4:423."
+    }
+  ],
+  "provenance_guards": {
+    "no_main_pilot_scope_expansion": true,
+    "no_additional_review_round": true,
+    "no_original_1785_D3_upgrade": true,
+    "no_V008_dual_original_page80_checked": true,
+    "no_1797_text_as_1785_wording": true,
+    "no_full_text_claim_for_Portmore_Herman_Duindam": true,
+    "no_editor_as_Portmore_author": true,
+    "no_Galvin_2025_reading_as_consensus": true,
+    "no_6_433_self_duty_automatically_beneficence": true,
+    "no_golden_case_normativity_by_definition": true,
+    "no_psychological_maxim_proven_by_action_statistics": true,
+    "no_CI_or_Github_Actions": true,
+    "no_independent_philosophy_acceptance": true
+  }
+}
