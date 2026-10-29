@@ -12,6 +12,8 @@
 - **S132** Marx theses as slightly edited by Engels 1888, in 1969/2005 English transcription, §§I–III, VI and XI read。**支持**：Version difference explicitly catalogued; editor 1888, Marx original 1845 first published 1924。**不支持**：Not same wording as Marx 1845 original or an 1888 print facsimile。
 - **S133** Russell Practice and Theory of Bolshevism 1920 Part II 'The Materialistic Theory of History', selected passage。**支持**：Russell's own pre-History critique separates historical materialism from metaphysical materialism。**不支持**：Not proof his 1945 views entirely unchanged or historical Marxist debates resolved。
 
-**分级强调**：Rossell现代卷 S123–S125同一站上传文本、同一底本家族，不能把三次打开当三份第一印校勘；页码只是转录中候选印页，网页元数据与内文有混杂风险。笛卡尔1853英译内Galileo人名在脚注非正文；洛克写作/出版/接受三时点分离；马克思1830年代? 本批只按1845原稿、1888编辑、1924原稿首发与现代译文分层。
+**分级强调**：Russell现代卷 S123–S125同一站上传文本、同一底本家族，不能把三次打开当三份第一印校勘；页码只是转录中候选印页，网页元数据与内文有混杂风险。笛卡尔1853英译内Galileo人名在脚注非正文；洛克写作/出版/接受三时点分离；马克思版本分层：本批按1845原稿、1888编辑、1924原稿首发与现代译文分层。
 
 未读1637法文原版、1689 Locke一印和实际草稿、1845 Marx德国原稿原页、Russell1945首印。未独立二次审阅，原典复述是中文自著，不把书籍正文或版权章节上传。未触发GitHub Actions/CI。
+
+**可复现网址**：S123–S125 的 Studylib URL 尾部字面包含 `...`，已于本轮使用该完整字面地址成功重新打开同一现代卷；这是本轮已验证的入口，不是推测的长网址。未来若失效，应重新核验完整入口，禁止凭猜测补齐slug。
