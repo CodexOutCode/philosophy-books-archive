@@ -299,6 +299,35 @@ def inspect(data):
             or rescue.get("full_checkout_Python_run") is not False
             or rescue.get("final_status")!="not_accepted"):
             errors.append("2026 rescue token/directedness inquiry misstates Kant AA398 or source, proof or CI status")
+    # 2026 structural-vs-Kant rescue taxonomy. No formal proof of G2,
+    # and no inference from a pivotal life-saving act to a directed legal right.
+    taxonomy = rescue.get("structural_taxonomy_2026") if rescue else None
+    if taxonomy:
+        if (taxonomy.get("status")!="OPEN"
+            or taxonomy.get("scope")!="Kant_AA4:398_existing_P002_and_AA4:424_with_later_AA6:230_239_395"
+            or taxonomy.get("data_ref")!="RESCUE-STRUCTURAL-DUTY-CLASSIFICATION-2026.json"
+            or taxonomy.get("validator_ref")!="../05-audit/validate_rescue_structural_2026.py"
+            or taxonomy.get("research_records")!=9
+            or taxonomy.get("logic_fixtures")!=18
+            or taxonomy.get("countervaluations")!=15
+            or taxonomy.get("formal_conditionals")!=3
+            or taxonomy.get("case_pairs")!=2
+            or taxonomy.get("open_bridges")!=8
+            or "NefskyTenenbaum2026 Springer full HTML" not in taxonomy.get("scholar_text_tiers","")
+            or "Walla2015 publisher abstract" not in taxonomy.get("scholar_text_tiers","")
+            or "different definitions from Kant AA4:424" not in taxonomy.get("new_theoretical_disagreement","")
+            or taxonomy.get("no_automatic_normativity_from_counterfactual") is not True
+            or taxonomy.get("no_perfect_Kant_equals_structural") is not True
+            or taxonomy.get("no_directed_claim_from_token") is not True
+            or taxonomy.get("no_legal_compulsion_from_claim") is not True
+            or taxonomy.get("independent_philosophical_approval") is not False
+            or taxonomy.get("original_1785_facsimile_checked") is not False
+            or taxonomy.get("V008_D3_checked") is not False
+            or taxonomy.get("no_new_pass") is not True
+            or taxonomy.get("no_pilot_denominator_expansion") is not True
+            or taxonomy.get("no_actions_ci") is not True
+            or taxonomy.get("full_checkout_python_test_executed") is not False):
+            errors.append("structural rescue study misrepresented Kant's taxonomy, rights, sources, pilot, or CI status")
     # R-B3: a truth-value counterexample only establishes non-entailment absent a bridge.
     r_b3 = next((p for h in hypotheses for p in h.get("proof_obligations", [])
                  if p.get("id") == "R-B3"), {})
