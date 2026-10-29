@@ -1,5 +1,13 @@
 # 验收与修订日志
 
+## 2026-10-29｜Kahn2026完整出版商HTML直接回读KG-P002第一命题，Müller2022与AA6:220区分承诺和仁爱
+
+- 2026-08-13发表的Samuel Kahn论文在Wiley **HTML全文§1–3**直接阅读；提案将AA4:393善良意志无条件善视作康德“没有自己编号的第一命题”的**现代重构**，反对纯凭动机稳定、有效、平等、可靠来奠基道德价值。原主试验P002追加五节点解释，并保留“行为符合义务/出于义务/客观判断可误”的不同验证目标。该学者提案**不能冒充康德本人编号**或G₂独立验收成功。
+- Müller2022 Springer开放HTML**完整相关人际章节**实际阅读，说明对他人的爱之义务可值得称许但**并非超义务**，对特定受助者的可指认请求权要另有理由；并将[AA6:220](https://korpora.org/kant/aa06/220.html) **契约承诺的外部法权强制**与**出于义务而守约的伦理动机**区分，复核AA6:401、448、454及主试验AA4:393/397–400数字德文。AA6属于1797，不是1785图证。
+- 新增[实际哲学审计](../05-audit/INDIVIDUAL-REASON-SOURCES-PROMISE-ROLE-BENEFICENCE-KAHN-2026.md)、[20逻辑夹具/17反例/十来源/八OPEN桥](../03-comparisons/INDIVIDUAL-REASONS-CONTRACT-VIRTUE-MORAL-WORTH-2026.json)、[离线校验器](../05-audit/validate_individual_reason_sources_2026.py)；直接GitHub原JSON用JS验20/20蕴含、17/17反例，无完整checkout Python/CI。父验证器对删除新增个人义务来源和Kahn提案**fail-closed**。R-B2/G-B2仅旧四轮补证，没有新轮次。
+- 原进度仍首轮7/7、二轮4/7、三轮3/7、四轮2/7、独立哲学审核0/7。1785初印及V-008印80双边D3仍未核，PR#38继续Draft，不使用Actions/CI或合并。
+
+
 ## 2026-10-29｜Mellor／Asker完整HTML：集团义务不自动传递个人施救，协调反事实八格
 
 - 新实际读Mellor2025 Wiley开放HTML§1–7与Asker2023 Springer开放HTML§1–8，**均非PDF页图检验**；Nefsky2017只直接拿到Springer官方摘要，具体2017理论由Asker2023间接转引，来源等级不混淆。
