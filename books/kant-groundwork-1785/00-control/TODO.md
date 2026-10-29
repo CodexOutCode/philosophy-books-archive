@@ -59,6 +59,10 @@
 
 **已完成实质科研动作**：核读[Pinheiro Walla2012 St Andrews原始博士论文](https://research-repository.st-andrews.ac.uk/bitstream/handle/10023/3547/Thesis-Alice-Pinheiro-Walla-complete-version.pdf?sequence=3)第5章救助段，PDF索引146页已实际截图，明确她提出“拒救=放弃仁爱”是带实践背景的解释直觉、仍保留具体救助方式及第三者义务限制；**2015期刊另文仅摘要**。Kleingeld2019 Oxford出版商搜索索引提供三种不帮助（准则暂缓／未采纳准则／主动反仁爱准则），Zimmermann2025 Taylor&Francis索引提供“不给倾向开例外”的德文语词解释，**两篇直接全文网页仍有阻断**。已写[原作者回溯审计](../05-audit/CASE-BRIDGE-WALLA-ORIGINAL-KLEINGELD-2019-ZIMMERMANN-2025.md)、[16公式/14反例/8开放桥模型](../03-comparisons/CASE-BRIDGE-NONBENEFICENCE-MAXIM-SEMANTICS-2026.json)和[离线校验器](../05-audit/validate_case_bridge_nonbeneficence.py)，数据可从GitHub回读，独立JS真值表16/16、反赋值14/14通过；完整私库Python仍未运行。**父校验器旧`if node:`删除子树可跳过字段检查的潜在漏洞已修复为所需节点存在性强制验证**，全链嵌原R-B2第四轮，不额外扩页、不跑CI。**下一执行重点**：APW2015与2012文本差别、Kleingeld2019严格“另一义务”条件vsGalvin/APW可许可个人真实需求，以及`EASY`与个案规范桥`J`的非循环判别。哲学独审0/7，V-008仍D1。
 
+### 2026-10-29 连续工作已执行｜在“现场/远距同等救命”中加入个体反事实与合作救助角色
+
+**本批已实际推进**：读Byrne2025 Wiley开放HTML（§1–2、5–9、结论，非PDF），其§8明确允许**紧急对应确定B且无替代出资时，远程捐款与救援人员构成共同救B**，但普通资金池“平均每笔能救一人”不自动说明个体生命的实际反事实差或个别严格救助身份；Nefsky/Tenenbaum2026§8回读并加入其**普通慈善捐款边际关键性的完整证明不在本篇范围**的自述限制。2024工作论文只机构书目（PDF404）、Routledge章节仅摘要（正文403）、“Unruly Rescue”2025仅PhilPapers摘要，与2026同一作者不可当多组独立全文。成果[全文专审](../05-audit/POND-DONATION-CAUSAL-ROLE-BYRNE-NEFSKY-2025-2026.md)、[6个**虚构**受益人/替代/交付因果场景、18命题关系与16反例](../03-comparisons/POND-DONATION-COUNTERFACTUAL-ROLE-2026.json)、[离线Python验证器](../05-audit/validate_pond_donation_counterfactual.py)，已加入R-B2第四轮子模型；**从远端原JSON使用JS真实穷举18/18及16/16证人反赋值，完整checkout Python脚本未执行**。下一TODO仍自动追问`实际个体关键⇒规范必须援助`和`共同援助角色⇒特定有向请求权`的独立桥，必须明确资金池数据只是toy假设。KG-P002不扩页、独立哲学验收0/7、V008仍D1、PR Draft，不跑Actions/CI，不需签字同意。
+
 ## 固定首轮终点
 
 首轮终点是 KG-01 至 KG-04 中的“底本方案可复核 + AA 4:393–400 有界微试验 + 最小可用图谱规范 + 独立审查”。随后以第二部分公式关系做一次方法压力测试，再决定是否扩展全书。
