@@ -1,0 +1,447 @@
+{
+  "schema_version": "0.1",
+  "unit_id": "KG-P002",
+  "status": "cross_scope_open_not_philosophy_accepted",
+  "primary_scope": "AA 4:393-400",
+  "main_pilot_anchor": "AA4:398.08-27",
+  "main_pilot_anchor_text_tier": "Akademie_German_online_transcript_not_1785_facsimile",
+  "other_context_1785": [
+    "AA4:424.01-14"
+  ],
+  "later_context_1797": [
+    "AA6:390",
+    "AA6:393",
+    "AA6:453"
+  ],
+  "source_audit": [
+    {
+      "id": "KANT_AA398",
+      "author": "Immanuel Kant",
+      "work": "Grundlegung zur Metaphysik der Sitten",
+      "year": 1785,
+      "read_tier": "Akademie_German_transcript_not_original_print",
+      "url": "https://korpora.org/kant/aa04/398.html",
+      "claims": [
+        "Wohlthätig sein, wo man kann, ist Pflicht",
+        "aus Pflicht differs from Neigung in moral worth"
+      ]
+    },
+    {
+      "id": "KANT_AA424",
+      "author": "Immanuel Kant",
+      "work": "Grundlegung zur Metaphysik der Sitten",
+      "year": 1785,
+      "read_tier": "Akademie_German_transcript_not_original_print",
+      "url": "https://korpora.org/kant/aa04/424.html",
+      "claims": [
+        "conception and volition failures distinct for duties"
+      ]
+    },
+    {
+      "id": "HOPE2026",
+      "author": "Simon James Hope",
+      "work": "In Defense of (Kantian) Imperfect Duty",
+      "year": 2026,
+      "doi": "10.1163/17455243-bja10186",
+      "url": "https://www.storre.stir.ac.uk/handle/1893/38336",
+      "read_tier": "university_accepted_manuscript_full_searchable_PDF_with_3_pages_visual_spotcheck_not_final_typeset",
+      "pdf_pages_visual_checked_zero_based": [
+        1,
+        23,
+        27
+      ],
+      "claims": [
+        "perfect/imperfect classification not moral-importance hierarchy",
+        "time-general duty can yield essential token requirement",
+        "token duty necessity not automatically directed claim/right"
+      ],
+      "full_published_pdf_checked": false
+    },
+    {
+      "id": "DUINDAM2025",
+      "author": "Guus Duindam",
+      "work": "On the Doctrine of Elements and the Demands of Kantian Virtue",
+      "year": 2025,
+      "doi": "10.1515/kant-2025-2018",
+      "url": "https://www.degruyterbrill.com/document/doi/10.1515/kant-2025-2018/html",
+      "read_tier": "publisher_search_index_substantive_easy_rescue_excerpt_direct_full_article_405",
+      "claims": [
+        "general obligatory beneficence end can generate local aid obligation if refusal equals abandoning adopted end",
+        "does not need a separately named perfect duty"
+      ],
+      "full_text_read": false
+    },
+    {
+      "id": "JOHNSON2010",
+      "author": "Robert N. Johnson",
+      "editor": "Lara Denis",
+      "work": "Duties to and regarding others",
+      "print_year": 2010,
+      "online_year": 2011,
+      "doi": "10.1017/CBO9780511763250.011",
+      "url": "https://www.cambridge.org/core/books/abs/kants-metaphysics-of-morals/duties-to-and-regarding-others/A4960F938427C029578E4915A943FAA8",
+      "read_tier": "publisher_chapter_summary_and_intro_only",
+      "claims": [
+        "normally no specific beneficiary has strict claim on one's aid even though duty to promote others' happiness",
+        "egregious omission may decisively evidence rejection of adopted end"
+      ]
+    },
+    {
+      "id": "MIHAILOV2025",
+      "author": "Emilian Mihailov",
+      "work": "Enlightened Beneficence: A Kantian Alternative to Effective Altruism",
+      "year": 2025,
+      "doi": "10.1007/s11158-025-09727-w",
+      "url": "https://link.springer.com/article/10.1007/s11158-025-09727-w",
+      "read_tier": "publisher_open_full_HTML_main_sections_not_PDF",
+      "claims": [
+        "relative effectiveness given constraints differs from global impact maximization",
+        "respecting agency and human plurality matters to how aid is applied"
+      ]
+    },
+    {
+      "id": "GALVIN2025",
+      "author": "Richard Galvin",
+      "work": "Kant on Imperfect Duties: A Defence of the Latitudinal Interpretation",
+      "year": 2025,
+      "doi": "10.1017/S136941542400058X",
+      "url": "https://www.cambridge.org/core/journals/kantian-review/article/kant-on-imperfect-duties-a-defence-of-the-latitudinal-interpretation/7E135941EDDC41344DAFDC85BB65EF60",
+      "read_tier": "publisher_full_open_HTML_main_sections_not_PDF",
+      "claims": [
+        "latitude includes amount and occasions; debate about other-duty-only limiting"
+      ]
+    },
+    {
+      "id": "PORTMORE2026",
+      "author": "Douglas W. Portmore",
+      "editor": "Mark Timmons",
+      "work": "Time and the Duty of Beneficence",
+      "year": 2026,
+      "doi": "10.1093/9780197905210.003.0009",
+      "url": "https://academic.oup.com/book/62731/chapter-abstract/562663908",
+      "read_tier": "publisher_chapter_abstract_only",
+      "claims": [
+        "diachronic sufficient opportunities and synchronic golden opportunities conceptual account"
+      ]
+    }
+  ],
+  "typed_terms": {
+    "IMPERFECT": "Kantian type of duty whose rejected maxim can be conceived but not rationally willed universally, not optional/unimportant",
+    "PERFECT": "Kantian type whose rejected maxim fails contradiction in conception, not same as essential single act",
+    "TOKEN_REQUIRED": "a particular appropriate response is normatively necessary in a concrete context, not actual compliance",
+    "CLAIM_RIGHT": "specific beneficiary may demand particular aid from this agent as directed claim/right",
+    "ACT": "an assistance action happened in the observed case",
+    "MORAL_WORTH": "Kantian genuine moral worth based upon duty, separate from overt assistance",
+    "DUTY_MOTIVE": "agent disposed to act out of duty; does not causally guarantee action",
+    "DECL": "agent declares themselves charitable",
+    "ADOPT": "genuine adoption and maintenance of beneficent end",
+    "EASY": "colloquial classification as easy rescue, not automatic morally decisive threshold",
+    "URGENT": "beneficiary has urgent serious need",
+    "CAN": "agent possesses operational capability within reasonable constraints",
+    "SAFE": "safe feasible assistance without disproportionate risk",
+    "NO_ALTERNATIVE": "no equivalently effective feasible method or replacement already underway, not necessarily only rescuer in city",
+    "J": "independently warranted practical judgment that omission here is incompatible with sustained beneficent maxim",
+    "SAFE_METHOD": "chosen rescue technique actually safe/effective in context",
+    "RESPECT": "method respects recipient's agency/dignity rather than humiliating",
+    "NEED": "some person needs assistance"
+  },
+  "cases": [
+    {
+      "id": "LOW_COST_POND",
+      "kind": "hypothetical_not_verified_normative_verdict",
+      "premise": "immediate grave danger, feasible safe means, no substitute, no higher conflicting duty",
+      "pressure": "J may be warranted; Hope/Duindam says token essential but type still imperfect; directed right separate"
+    },
+    {
+      "id": "SECOND_RESCUER",
+      "kind": "hypothetical_not_verified_normative_verdict",
+      "premise": "trained responder already intervenes; untrained observer can contact support or avoid obstructing",
+      "pressure": "CAN and NO_ALTERNATIVE must not be inferred from physical proximity alone"
+    },
+    {
+      "id": "DEPENDENT_CARE",
+      "kind": "hypothetical_not_verified_normative_verdict",
+      "premise": "saving far stranger now might neglect dependent under independent serious obligation",
+      "pressure": "AA6:390 competing-duty constraint and case judgment"
+    },
+    {
+      "id": "DANGEROUS_CURRENT",
+      "kind": "hypothetical_not_verified_normative_verdict",
+      "premise": "untrained direct entry would be dangerous, professional assistance could work",
+      "pressure": "token requirement to help is not requirement to jump in"
+    },
+    {
+      "id": "HUMILIATING_HELP",
+      "kind": "hypothetical_not_verified_normative_verdict",
+      "premise": "money handed over with coercion or public humiliation",
+      "pressure": "ACT true still not RESPECT nor moral worth"
+    },
+    {
+      "id": "LONG_DECLARATION_ZERO_AID",
+      "kind": "hypothetical_not_verified_normative_verdict",
+      "premise": "many feasible low-cost serious help opportunities ignored while verbal declaration remains",
+      "pressure": "severe evidence against maintained ADOPT but no mind-reading deduction"
+    }
+  ],
+  "logic_fixtures": [
+    {
+      "id": "RC1",
+      "premises": [
+        "IMPERFECT"
+      ],
+      "conclusion": "!TOKEN_REQUIRED",
+      "expected_entails": false,
+      "witness": {
+        "IMPERFECT": true,
+        "TOKEN_REQUIRED": true
+      }
+    },
+    {
+      "id": "RC2",
+      "premises": [
+        "TOKEN_REQUIRED"
+      ],
+      "conclusion": "PERFECT",
+      "expected_entails": false,
+      "witness": {
+        "TOKEN_REQUIRED": true,
+        "PERFECT": false
+      }
+    },
+    {
+      "id": "RC3",
+      "premises": [
+        "TOKEN_REQUIRED"
+      ],
+      "conclusion": "CLAIM_RIGHT",
+      "expected_entails": false,
+      "witness": {
+        "TOKEN_REQUIRED": true,
+        "CLAIM_RIGHT": false
+      }
+    },
+    {
+      "id": "RC4",
+      "premises": [
+        "ACT"
+      ],
+      "conclusion": "MORAL_WORTH",
+      "expected_entails": false,
+      "witness": {
+        "ACT": true,
+        "MORAL_WORTH": false
+      }
+    },
+    {
+      "id": "RC5",
+      "premises": [
+        "DUTY_MOTIVE"
+      ],
+      "conclusion": "ACT",
+      "expected_entails": false,
+      "witness": {
+        "DUTY_MOTIVE": true,
+        "ACT": false
+      }
+    },
+    {
+      "id": "RC6",
+      "premises": [
+        "DECL"
+      ],
+      "conclusion": "ADOPT",
+      "expected_entails": false,
+      "witness": {
+        "DECL": true,
+        "ADOPT": false
+      }
+    },
+    {
+      "id": "RC7",
+      "premises": [
+        "EASY"
+      ],
+      "conclusion": "TOKEN_REQUIRED",
+      "expected_entails": false,
+      "witness": {
+        "EASY": true,
+        "TOKEN_REQUIRED": false
+      }
+    },
+    {
+      "id": "RC8",
+      "premises": [
+        "ADOPT",
+        "URGENT",
+        "CAN",
+        "SAFE"
+      ],
+      "conclusion": "TOKEN_REQUIRED",
+      "expected_entails": false,
+      "witness": {
+        "ADOPT": true,
+        "URGENT": true,
+        "CAN": true,
+        "SAFE": true,
+        "TOKEN_REQUIRED": false
+      }
+    },
+    {
+      "id": "RC9",
+      "premises": [
+        "ADOPT",
+        "URGENT",
+        "CAN",
+        "SAFE",
+        "NO_ALTERNATIVE",
+        "J",
+        "(ADOPT & URGENT & CAN & SAFE & NO_ALTERNATIVE & J) -> TOKEN_REQUIRED"
+      ],
+      "conclusion": "TOKEN_REQUIRED",
+      "expected_entails": true,
+      "conditional_logic_only_normative_bridge_unproved": true
+    },
+    {
+      "id": "RC10",
+      "premises": [
+        "TOKEN_REQUIRED"
+      ],
+      "conclusion": "ACT",
+      "expected_entails": false,
+      "witness": {
+        "TOKEN_REQUIRED": true,
+        "ACT": false
+      }
+    },
+    {
+      "id": "RC11",
+      "premises": [
+        "TOKEN_REQUIRED"
+      ],
+      "conclusion": "SAFE_METHOD",
+      "expected_entails": false,
+      "witness": {
+        "TOKEN_REQUIRED": true,
+        "SAFE_METHOD": false
+      }
+    },
+    {
+      "id": "RC12",
+      "premises": [
+        "SAFE_METHOD"
+      ],
+      "conclusion": "RESPECT",
+      "expected_entails": false,
+      "witness": {
+        "SAFE_METHOD": true,
+        "RESPECT": false
+      }
+    },
+    {
+      "id": "RC13",
+      "premises": [
+        "ACT"
+      ],
+      "conclusion": "CLAIM_RIGHT",
+      "expected_entails": false,
+      "witness": {
+        "ACT": true,
+        "CLAIM_RIGHT": false
+      }
+    },
+    {
+      "id": "RC14",
+      "premises": [
+        "NEED"
+      ],
+      "conclusion": "CLAIM_RIGHT",
+      "expected_entails": false,
+      "witness": {
+        "NEED": true,
+        "CLAIM_RIGHT": false
+      }
+    },
+    {
+      "id": "RC15",
+      "premises": [
+        "IMPERFECT",
+        "TOKEN_REQUIRED"
+      ],
+      "conclusion": "PERFECT",
+      "expected_entails": false,
+      "witness": {
+        "IMPERFECT": true,
+        "TOKEN_REQUIRED": true,
+        "PERFECT": false
+      }
+    },
+    {
+      "id": "RC16",
+      "premises": [
+        "J",
+        "(J -> TOKEN_REQUIRED)"
+      ],
+      "conclusion": "TOKEN_REQUIRED",
+      "expected_entails": true,
+      "conditional_logic_only_normative_bridge_unproved": true
+    }
+  ],
+  "open_bridges": [
+    {
+      "id": "RB-CASE-1",
+      "status": "open",
+      "issue": "G2 categorical moral authority of beneficence still needs independent justification"
+    },
+    {
+      "id": "RB-CASE-2",
+      "status": "open",
+      "issue": "WHY in a given case refusing any appropriate aid = abandoning time-general adopted maxim, instead of merely missing one optional token"
+    },
+    {
+      "id": "RB-CASE-3",
+      "status": "open",
+      "issue": "Distinguish perfect/imperfect duty form from essential token requirement without incorrectly renaming entire duty"
+    },
+    {
+      "id": "RB-CASE-4",
+      "status": "open",
+      "issue": "Distinguish particular token action being required from beneficiary acquiring directed enforceable claim against actor"
+    },
+    {
+      "id": "RB-CASE-5",
+      "status": "open",
+      "issue": "What is safe feasible effective manner of rescuing given others, risk, available help, beneficiary agency and dignified treatment?"
+    },
+    {
+      "id": "RB-CASE-6",
+      "status": "open",
+      "issue": "How infer genuine duty motive, not inclination or fame, from observed help without falsely reading minds?"
+    },
+    {
+      "id": "RB-CASE-7",
+      "status": "open",
+      "issue": "Galvin occasion latitude vs Hope/Duindam essential token; compare original 6:390 other-duty limits"
+    },
+    {
+      "id": "RB-CASE-8",
+      "status": "open",
+      "issue": "Future critical-reading of Duindam2025 full text still blocked; only index excerpt read"
+    }
+  ],
+  "guards": {
+    "no_fifth_review_round": true,
+    "no_pilot_page_expansion": true,
+    "no_first_edition_image_upgrade": true,
+    "no_V008_page80_D3_upgrade": true,
+    "no_Hope_final_typeset_PDF_claim": true,
+    "no_Duindam_full_text_claim": true,
+    "no_Portmore_full_text_claim": true,
+    "no_Johnson_full_chapter_claim": true,
+    "no_auto_directed_right_from_token": true,
+    "no_perfect_duty_from_essential_case": true,
+    "no_moral_worth_from_visible_aid": true,
+    "no_actual_moral_deduction_from_logic": true,
+    "no_CI_or_Actions": true,
+    "no_independent_philosophy_acceptance": true
+  }
+}
