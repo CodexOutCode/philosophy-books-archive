@@ -121,6 +121,32 @@ def inspect(d):
     if (len(bridges) != 8 or len({x.get("id") for x in bridges}) != 8
         or any(x.get("status") != "OPEN" for x in bridges)):
         bad.append("philosophical judgment/motivation gap incorrectly closed")
+    conscience = d.get("conscience_subreview_2024", {})
+    cases = conscience.get("case_matrix", [])
+    combos = {(x.get("objective_duty_conformity"),
+               x.get("genuine_duty_motive"),
+               x.get("genuine_conscientious_diligence")) for x in cases}
+    if (conscience.get("status") != "OPEN_context_only"
+        or len(cases) != 8 or len(combos) != 8
+        or len({x.get("id") for x in cases}) != 8
+        or not all(x.get("Kahn_2026_special_worth_if_accept_biconditional")
+                   is (x.get("objective_duty_conformity") is True and x.get("genuine_duty_motive") is True)
+                   and x.get("claim_of_blame_automatically_fixed_from_these_facts") is False
+                   and x.get("ethical_interpretation_level") == "model_of_scholars_explicit_biconditional_not_independently_Kant_proven"
+                   for x in cases)
+        or "endnote 3" not in conscience.get("Kahn_2026", "")
+        or "Cambridge full open HTML" not in conscience.get("Di_Giulio_2024", "")
+        or "1793" not in conscience.get("context_texts", "")
+        or "1797" not in conscience.get("context_texts", "")
+        or conscience.get("guard_no_subjective_certainty_implies_objective_conformity") is not True
+        or conscience.get("guard_no_blamelessness_implies_special_moral_worth") is not True
+        or conscience.get("guard_no_lack_of_blame_implies_absence_of_harm") is not True
+        or conscience.get("guard_not_all_duty_motives_morally_worthy_if_objectively_impermissible_under_Kahn") is not True
+        or conscience.get("guard_no_Kahn_biconditional_as_independent_Kant_certainty") is not True
+        or conscience.get("guard_no_Kant_1793_or_1797_as_1785_facsimile") is not True
+        or conscience.get("guard_no_CI_Actions") is not True
+        or conscience.get("independent_philosophy_acceptance") is not False):
+        bad.append("conscience subreview missing or overstated: objective error, blame, or worth wrongly equated")
     guards = d.get("guards", {})
     if set(guards) != GUARDS or any(guards[g] is not True for g in GUARDS):
         bad.append("no CI/edition/stronger claim guard bypassed")
@@ -147,6 +173,9 @@ def bad_mutations(original):
         ("role-only waiver removed", lambda a:a["guards"].update(no_contract_by_role_alone=False)),
         ("delete 1785 Kant original source", lambda a:a["sources"].pop(0)),
         ("turn scenario into observed", lambda a:a["stress_cases"][0].update(kind="historical_fact")),
+        ("erase conscience study", lambda a:a.pop("conscience_subreview_2024")),
+        ("conscience says all motives valuable", lambda a:a["conscience_subreview_2024"]["case_matrix"][2].update(Kahn_2026_special_worth_if_accept_biconditional=True)),
+        ("force guilt verdict from 3 variables", lambda a:a["conscience_subreview_2024"]["case_matrix"][0].update(claim_of_blame_automatically_fixed_from_these_facts=True)),
     ]
     for name, mutate in tests:
         d = copy.deepcopy(original); mutate(d)
