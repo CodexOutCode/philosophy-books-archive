@@ -107,7 +107,7 @@ def inspect(d):
         for name in ("POOLED_FUND","EXPERT_ALREADY_RESCUES"):
             if delta(w[name])!=0:
                 errors.append(name+" was falsely assigned an actual extra life")
-        if (w["EARMARKED_REMOTE_B"]["distance"]!="far" or not w["EARMARKED_REMOTE_B"]["cooperates_with_rescuer"]
+        if (w["EARMARKED_REMOTE_B"]["distance"]!="far" or w["EARMARKED_REMOTE_B"]["target_identified"] is not True or not w["EARMARKED_REMOTE_B"]["cooperates_with_rescuer"]
                 or w["EARMARKED_REMOTE_B"]["substitute_available"] is not False
                 or w["POND_DIRECT"]["distance"]!="near"
                 or not w["POOLED_FUND"]["pooled"]
