@@ -47,6 +47,10 @@
 
 执行核读AA6:390/393/433/452/453的德文学院版转录，并确认AA6:393将真实个人需要与行善不定限度明确并列；AA6:452使`Wohlwollen des Wunsches`不等于`praktisches Wohlwollen`。直接读Galvin2025全文HTML反对严格派“只有另一义务能限制每次援助”的定论，但保留AA6:390文本反方；记录Portmore2026**仅Oxford出版社摘要**的长期抓足够有利机会＋某个黄金救援机会的双时间结构，Herman2021、Duindam2025只取摘要/索引并标明上下文限制。[专项报告](../05-audit/BENEFICENCE-DIACHRONIC-GOLDEN-OPPORTUNITIES-GALVIN-PORTMORE.md)、[16实际公式与14反例的时间模型](../03-comparisons/BENEFICENCE-TEMPORAL-OPPORTUNITIES-2026.json)、[fail-closed离线校验脚本](../05-audit/validate_beneficence_temporal.py)已置于R-B2第四轮证据链。**已对远端原JSON做独立JS全真值表，非完整私仓Python验收**；从一次行为不推终身品格、从宣称不推采纳、从“黄金”名称不直接推出必助的规范效力。AA6:433脚注属于对己义务，类推须独立审查；AA6所有文本来自1797而非1785影像。未增研究轮次、哲学独审0/7、V008仍D1、不跑Actions/CI；无需人工审批继续检查`CASE_BRIDGE`。
 
+### 2026-10-29 已直接推进 CASE_BRIDGE｜主试验AA4:398与Hope2026作者接受稿全文
+
+**已执行**：确认[AA4:398.08](https://korpora.org/kant/aa04/398.html)“能力范围内行善是义务”就在KG-P002主试验中，修复其四条大小写错误原典URL并加`符合义务/出于同情/出于义务`候选译注；目视并核读Hope2026正式已接受PDF索引1、23、27页与§1–5论证，得出`义务不完全分类`不能简单改名为`个别场景必须救`、也不能由此偷得`严格有向请求权`。Duindam2025出版社索引实质段（全文405）补`拒救=放弃采纳目的`条件性救助桥；Johnson2010出版摘要及导言、Mihailov2025开放HTML全文补请求权与实施有效性竞争解释。[本批研究报告](../05-audit/RESCUE-TOKEN-DIRECTEDNESS-HOPE-DUINDAM-GALVIN-2026.md)、[16逻辑案例/8证据级来源/8开放桥的类型模型](../03-comparisons/RESCUE-CASE-BRIDGE-TYPED-OBLIGATIONS-2026.json)及[离线校验器](../05-audit/validate_rescue_case_bridge.py)已提交。远端原始JSON经JS真值枚举16/16、14真实反例全部通过；**不是完整checkout Python验收/CI**。R-B2仅在原第四轮嵌套附录，不扩试验页或虚造第五轮。继续在`低成本紧急救人`、`已有专业救援`、`风险冲突`、`人格受损的援助`上检验CASE桥是否独立有效；不能先把`必须救`藏到“黄金机会”定义。哲学独审0/7，V-008仍D1，不触发GitHub Actions/CI，不需手工审批。
+
 ## 固定首轮终点
 
 首轮终点是 KG-01 至 KG-04 中的“底本方案可复核 + AA 4:393–400 有界微试验 + 最小可用图谱规范 + 独立审查”。随后以第二部分公式关系做一次方法压力测试，再决定是否扩展全书。
