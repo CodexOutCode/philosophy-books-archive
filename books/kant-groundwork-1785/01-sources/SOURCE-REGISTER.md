@@ -469,6 +469,24 @@
 - 主试验[AA4:398.08](https://korpora.org/kant/aa04/398.html)确有`Wohlthätig sein, wo man kann, ist Pflicht`；邻证[AA4:430](https://korpora.org/kant/aa04/430.html)强调积极促进他人目的，不直接限定只许自己亲手将人拉出水中才算仁爱。[AA6:230](https://korpora.org/kant/aa06/230.html)只来自1797年另一著作的学院版德文数字转录，说明**对方需要帮助**和**我的行为对其有因果贡献**都不足以在逻辑上自动生法权／外在强制资格。
 - 这些原典均非1785初版印刷影像，V-008双版印80未得D3，仍保持D1及0/7独立哲学验收。
 
+### K-SEC-39｜Rowan Mellor2025开放全文：集体共同义务不自动传递为成员理由
+
+- Rowan Mellor, “[Doing your part: Joint obligation and individual-level transmission](https://onlinelibrary.wiley.com/doi/full/10.1111/phpr.70031),” *Philosophy and Phenomenological Research* **111(2)** (2025):386–406, DOI 10.1111/phpr.70031，2025-06-26正式线上发表。**直接核读Wiley开放HTML §1–7主要论证、四格手术例、反方与结论；未目视PDF页图**。
+- 学术要点：作者主张共同义务不能自动推某成员应当执行其份额（`Ought Transmission`），也不能仅由共同义务推成员一个可被推翻的行动理由（`Defeasible Transmission`）。§2的`SLICE AND PATCH`例中，只有同时切开并缝合才救得患者，单做任一环节反可能使人痛苦；即使两人共同应手术，也不是“知道他人拒绝时必须独自切开”。§5–7承认成员可因个人承诺、可靠合作预期、行动结果而有自己的独立理由，团体亦能通过共同商议达成协同行动。**绝不可误读为“集体义务永远不影响伦理”或“个人永不有助人理由”。**
+- 群体是否确有共同义务是作者论证中的**工作假设**而非在该篇统一证明的先验结论；其现代`No Transmission`也不是康德AA4:398逐字主张。可审专题：[集体救援与个体义务对照](../05-audit/COLLECTIVE-RESCUE-NO-TRANSMISSION-MELLOR-ASKER-2025.md)。
+
+### K-SEC-40｜Andrea S. Asker2023开放全文 vs Nefsky2017仅出版商摘要
+
+- Andrea S. Asker, “[The problem of collective impact: why helping doesn’t do the trick](https://link.springer.com/article/10.1007/s11098-023-01995-7),” *Philosophical Studies* **180** (2023):2377–2397，2023-06-17上线，DOI 10.1007/s11098-023-01995-7。**直接核读Springer开放HTML §1–8及结论主要段落，非期刊PDF目视**。对Nefsky帮助理论作**内部批评**：既需解释集体“帮助”提供多**重要**的个体行动理由（Weightiness），也需在各种结构性集体问题中有**合理适用范围**（Generalizability），还需证明“这个X行为类型为何与目标Y相联”，而非任取水一滴/一升或只有姿态性的支持（Connectedness，行动个体化问题）。
+- Julia Nefsky, “[How you can help, without making a difference](https://link.springer.com/article/10.1007/s11098-016-0808-y),” *Philosophical Studies* **174** (2017):2743–2767，2016-11-28 online，DOI 10.1007/s11098-016-0808-y。**本轮直接读到的是出版商正式摘要；Nefsky2017的具体条件及印页论证来自Asker2023公开正文的引用，不能宣称Nefsky2017整篇本人全文已读。** 其基本主张是个人可能对群体成功做非多余帮助却不改变结果发生与否；Asker认为该模型**未成功解决所有相关集体影响问题**，但也承认它在部分非阈值情形可能比预期效用路线更广。学术争议仍OPEN。
+- 同一Nefsky还与Tenenbaum合著2026 *The normative structure of imperfection*，**不能把2017单人理论/2019综述/2026合作者理论重复计成同一结论已被多个独立研究团队交叉验收**。详见[16关系与8个手术/捐款配套世界](../03-comparisons/COLLECTIVE-RESCUE-JOINT-OUGHT-INDIVIDUAL-REASONS-2026.json)。
+
+### K-PRI-24｜德文原典边界：现代群体义务与仁爱法则的非同义
+
+- [AA4:398.08–27](https://korpora.org/kant/aa04/398.html)既有主试验明确`Wohlthätig sein, wo man kann, ist Pflicht`且比较`aus Pflicht`与`aus Neigung`，是本次个体帮助语境的**学院版德文数字转录**依据；[AA4:430.18–27](https://korpora.org/kant/aa04/430.html)为促进他人合理目的的正面伦理要求，但没有直接提供Mellor2025的现代`joint obligation`定义。
+- [AA6:390](https://korpora.org/kant/aa06/390.html)谈`Maxime/Spielraum`，属于1797《道德形而上学》的后期原文、**非1785《奠基》的原版影像**；法权与德性外部强制需另按AA6:230/239区别。整串原典仅数字转录、没有新的1785初版页图或V-008双版第80印页D3见证。
+- 本次校验只说明虚拟救援世界的`actor & other`合取条件与命题逻辑非蕴含，**绝不等于真实医疗伦理判决、康德原始定言权威G₂已证明或法律请求权已成立**。
+
 ## 来源登记规则
 
 每条来源必须登记作者/题名/年份、版本、合法访问方式、实际阅读层级、实际页码或段落、支持/反对的具体命题、引用链、外推限制和未核实字段。原典证明“康德在此处写了什么”，不自动证明该论证有效；摘要与书目元数据不等于全文阅读。
