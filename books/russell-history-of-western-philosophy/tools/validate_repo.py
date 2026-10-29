@@ -635,6 +635,46 @@ def validate(root: Path = ROOT) -> list[str]:
                     errors.append(f"R01C false audited promotion: {k}")
                 if set(a.get("source_ids",[])) != set(by_id.get(k,{}).get("source_ids", [])) or a.get("bridge_type")!=by_id.get(k,{}).get("bridge_type"):
                     errors.append(f"R01C evidence ledger drift: {k}")
+    # R01-D original-language edited texts are not author autograph/first-print witnesses.
+    r01d = root / "02-annotations/R01-original-language-claims.json"
+    r01da = root / "05-audit/R01D-ASSERTION-LEDGER.json"
+    if r01d.is_file():
+        drows = read_json(r01d).get("claims", [])
+        dkeys = [x.get("id") for x in drows]
+        if not drows or len(dkeys) != len(set(dkeys)):
+            errors.append("R01D missing or duplicate claims")
+        for x in drows:
+            k = x.get("id")
+            if not isinstance(k,str) or not re.fullmatch(r"R01D-C[0-9]{2}",k):
+                errors.append(f"R01D invalid id: {k}")
+            if x.get("status") != "provisional" or x.get("independent_review") is not False:
+                errors.append(f"R01D unearned verification: {k}")
+            if not {"S134","S135"}.intersection(x.get("source_ids", [])):
+                errors.append(f"R01D no original language witness: {k}")
+            if not set(x.get("source_ids", [])).issubset(source_ids):
+                errors.append(f"R01D unknown source: {k}")
+            for field in ("focus","russell_locator","original_locator","reading","strength","limit","next"):
+                if not x.get(field):
+                    errors.append(f"R01D missing {field}: {k}")
+        if not r01da.is_file():
+            errors.append("R01D missing audit ledger")
+        else:
+            a = read_json(r01da)
+            entries = a.get("items", [])
+            ids = [x.get("id") for x in entries]
+            if len(ids) != len(set(ids)) or set(ids) != set(dkeys):
+                errors.append("R01D evidence ledger mismatch")
+            for col in ("first_edition_collated","autograph_collated","independent_review"):
+                if a.get(col) is not False:
+                    errors.append(f"R01D forged first print: {col}")
+            by_id = {x.get("id"):x for x in drows}
+            for e in entries:
+                k = e.get("id")
+                if e.get("status") != "provisional" or e.get("first_print_collated") is not False or e.get("independent_review") is not False:
+                    errors.append(f"R01D false audit state: {k}")
+                if set(e.get("source_ids",[])) != set(by_id.get(k,{}).get("source_ids",[])):
+                    errors.append(f"R01D evidence mapping drift: {k}")
+
     for md in root.rglob("*.md"):
         if ".git" in md.parts:
             continue

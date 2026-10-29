@@ -2,7 +2,7 @@
 
 - 分书路径：`books/russell-history-of-western-philosophy/`。优先读 [README](README.md) → [阅读路线](READING-ROUTE.md) → [TODO](00-control/TODO.md) → R01/R02/R03 正文和审计。
 - 原独立本地工程最后提交 `1b8fe82`，是资料溯源；迁入共享仓库另行提交，不将其 Git 历史接到共享 `main`。
-- 107 张候选论点（R01 7、R01-B 8、R01-C 9、R02 7、R03 10、R04 8、R05-A 8、R05-B 6、R05-C 8、R06-A 8、R06-B 3、R06-C 7、R07-A 8、R07-B 10），均 provisional。依证据优先级继续原印核对，R05-B 以亚里士多德逻辑史及弗雷格原著承接，不需人工确认。
+- 111 张候选论点（R01 7、R01-B 8、R01-C 9、R01-D 4、R02 7、R03 10、R04 8、R05-A 8、R05-B 6、R05-C 8、R06-A 8、R06-B 3、R06-C 7、R07-A 8、R07-B 10），均 provisional。依证据优先级继续原印核对，R05-B 以亚里士多德逻辑史及弗雷格原著承接，不需人工确认。
 - 切勿改《乌合之众》的 N32 状态或其他分书内容。当前 PR #37 正在添加两本文明史和总索引；本批只涉及罗素分书。
 - PR 应单独为 Draft，完成后要核远端 head/tree/blob 和差异范围；不能把本地测试当作 GitHub 检查或学术审读。
 
@@ -45,3 +45,6 @@ R05-C八题已回读S63–S75，回填R05-B-C05亚里士多德II.19希腊文证�
 ## R01-C 近代三章证据修复（2026-10-29）
 
 笛卡尔Book III Ch IX、洛克Ch XIV、马克思Book III Part II Ch XXVII九卡，S123–S133十一来源。其中Russell现代卷第三方文本S123–S125属于同一页、非3份独立版本；Descartes IV/VI 1853译、Locke 1824重印、Marx1845原稿系英译/Engels1888编辑版本明确分层。实质纠错：Russell误写Locke两篇成文1689–90，SEP将主要写作追溯约1681排斥危机，1689为出版/革命序言；Descartes第六部分审查影响出版有作者自述、但不证明Cogito；Marx章Russell承认历史唯物主义对其影响同时坚持技术推理不可被经济条件直接决定。新9卡全部provisional，后续补法文/德文/首印及同期原件，继续同一Draft PR #41，不跑Actions/CI不更新其他书。
+
+## R01-D 原语追加（2026-10-29）
+沿R01-C继续原语文本校读，取得Descartes《方法谈》VI的1824法文编辑文本S134与Marx《提纲》1845原稿系德文MEW1978转录S135，新增4卡、两来源、独立证据账及源目录。法文作者不具名被查禁物理观点（Galileo在译者注/Russell而非作者句中）；德文第三条明确环境由人改，不能将马克思读成完全单向社会决定。下一次直接核首印与独立学术观点，勿冒称原稿影印；保持Draft PR #41，不用GitHub Actions/CI。

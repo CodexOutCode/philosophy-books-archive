@@ -567,5 +567,27 @@ class ValidatorTests(unittest.TestCase):
             self.assertTrue(any("R01C evidence ledger drift" in e for e in validate(repo)))
 
 
+    def test_r01d_rejects_autograph_claim(self):
+        with tempfile.TemporaryDirectory() as name:
+            repo=Path(name)/"repo"
+            shutil.copytree(ROOT,repo,ignore=shutil.ignore_patterns(".git","__pycache__"))
+            p=repo/"05-audit/R01D-ASSERTION-LEDGER.json"
+            data=json.loads(p.read_text(encoding="utf-8"))
+            data["autograph_collated"]=True
+            p.write_text(json.dumps(data,ensure_ascii=False),encoding="utf-8")
+            self.assertTrue(any("R01D forged first print" in e for e in validate(repo)))
+
+    def test_r01d_missing_edited_text_witness(self):
+        with tempfile.TemporaryDirectory() as name:
+            repo=Path(name)/"repo"
+            shutil.copytree(ROOT,repo,ignore=shutil.ignore_patterns(".git","__pycache__"))
+            p=repo/"02-annotations/R01-original-language-claims.json"
+            data=json.loads(p.read_text(encoding="utf-8"))
+            data["claims"][0]["source_ids"]=["S123"]
+            p.write_text(json.dumps(data,ensure_ascii=False),encoding="utf-8")
+            self.assertTrue(any("R01D no original language witness" in e for e in validate(repo)))
+
+
+
 if __name__ == "__main__":
     unittest.main()

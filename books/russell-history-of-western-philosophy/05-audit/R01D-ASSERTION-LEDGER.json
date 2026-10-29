@@ -1,0 +1,58 @@
+{
+  "batch": "R01-D",
+  "french_edition_1824_read": true,
+  "german_edited_1978_read": true,
+  "first_edition_collated": false,
+  "autograph_collated": false,
+  "independent_review": false,
+  "items": [
+    {
+      "id": "R01D-C01",
+      "status": "provisional",
+      "source_ids": [
+        "S123",
+        "S126",
+        "S134"
+      ],
+      "original_language_edited_text_read": true,
+      "first_print_collated": false,
+      "independent_review": false
+    },
+    {
+      "id": "R01D-C02",
+      "status": "provisional",
+      "source_ids": [
+        "S123",
+        "S134",
+        "S127"
+      ],
+      "original_language_edited_text_read": true,
+      "first_print_collated": false,
+      "independent_review": false
+    },
+    {
+      "id": "R01D-C03",
+      "status": "provisional",
+      "source_ids": [
+        "S125",
+        "S131",
+        "S135"
+      ],
+      "original_language_edited_text_read": true,
+      "first_print_collated": false,
+      "independent_review": false
+    },
+    {
+      "id": "R01D-C04",
+      "status": "provisional",
+      "source_ids": [
+        "S125",
+        "S132",
+        "S135"
+      ],
+      "original_language_edited_text_read": true,
+      "first_print_collated": false,
+      "independent_review": false
+    }
+  ]
+}

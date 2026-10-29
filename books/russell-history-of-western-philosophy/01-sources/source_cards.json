@@ -1181,6 +1181,24 @@
       "read_scope": "Russell Practice and Theory of Bolshevism 1920 Part II 'The Materialistic Theory of History', selected passage",
       "supports": "Russell's own pre-History critique separates historical materialism from metaphysical materialism",
       "does_not_support": "Not proof his 1945 views entirely unchanged or historical Marxist debates resolved"
+    },
+    {
+      "id": "S134",
+      "url": "https://fr.wikisource.org/wiki/Discours_de_la_m%C3%A9thode_%28%C3%A9d._Cousin%29/Sixi%C3%A8me_partie",
+      "type": "descartes_french_author_text_1824_edited_edition",
+      "access": "part_VI_full_read",
+      "read_scope": "Discours de la méthode, Victor Cousin edition 1824 volume I pp190–212, Sixième Partie lines122–153 as online transcription, publication decision/experimental collaboration/scholasticism",
+      "supports": "Author text does not name Galileo in the relevant phrase; confirms concern about physics condemnation and public publication, practical scientific program",
+      "does_not_support": "Not first printed French 1637 edition; Cousin1824 editorial punctuation and orthography not yet collated to original"
+    },
+    {
+      "id": "S135",
+      "url": "https://www.marxists.org/deutsch/archiv/marx-engels/1845/thesen/thesfeue-or.htm",
+      "type": "marx_German_original_form_1978_edited_works_web",
+      "access": "full_eleven_theses_read",
+      "read_scope": "German Marx Thesen über Feuerbach (aus Marx Notizbuch), from MEW vol3 Berlin1978 pp5–7 based Moscow1932 edition, numbered theses 1–11",
+      "supports": "Theses III says circumstances changed by humans/educator educated, VI essence as ensemble of social relations, XI transforming the world; original-form edition distinct from Engels revised 1888 version",
+      "does_not_support": "Not direct autograph notebook inspection or 1845 first printing (none), no full apparatus or textual variants collated"
     }
   ]
 }

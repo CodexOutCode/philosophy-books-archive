@@ -1,0 +1,77 @@
+{
+  "batch": "R01-D",
+  "scope": "French Descartes Discours VI Cousin1824 + original-form German Marx theses MEW1978 transcription; not original first print",
+  "first_edition_collated": false,
+  "autograph_collated": false,
+  "independent_review": false,
+  "claims": [
+    {
+      "id": "R01D-C01",
+      "focus": "法国原文中‘被审查的另一人的物理观点’没有在该句直接指名伽利略",
+      "russell_locator": "S123 Russell Ch IX pp559–560, suggests Galileo and Le Monde",
+      "original_locator": "S134 Cousin 1824 French Discours VI p190 opening; S126 English1853 Part VI translator annotation",
+      "reading": "笛卡尔明述他人的物理观点遭权威非议，因担忧自己的著述也遇到相似问题而改变印行计划；相关法文句的主语是‘quelque autre’，未直接写Galileo。",
+      "strength": "Russell将它放入伽利略和审查背景有历史合理性，且其解释是社会环境影响出版的真正文本中介。",
+      "limit": "不能因译者1853附注‘Galileo’就说笛卡尔本人在该句直写伽利略；也不能因谨慎修辞证明当年内心唯一动机。",
+      "next": "核1637初版法文及1633年判决、Descartes与Mersenne书信，建立作者语句与编者注解平行栏。",
+      "source_ids": [
+        "S123",
+        "S126",
+        "S134"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01D-C02",
+      "focus": "法国原文《方法谈》第六部分不只有逃避审查，还有公共实验研究方案",
+      "russell_locator": "S123 Russell Ch IX science and Descartes originality p557–563",
+      "original_locator": "S134 French Discours VI pp190–212 paragraphs on useful knowledge, health, experiments and cooperation",
+      "reading": "笛卡尔把科学的实际益处、医学、可共享的实验与多人接续研究明确连接，属于原作者提出的‘制度性协作—科学知识’积极目标。",
+      "strength": "补强Russell视笛卡尔为探索者的正面评价；作者非仅在战乱中私自冥想，更安排经验和实验共同体的知识增长。",
+      "limit": "文本中提出协作理想，不意味着笛卡尔已建成现代制度化研究机构，也不能自动决定其Cogito及神存在论证的逻辑真值。",
+      "next": "与1637原版VI、实验通信、Le Monde原作对校，并与R01-C因果编码的‘知识形成/知识传播’区分。",
+      "source_ids": [
+        "S123",
+        "S134",
+        "S127"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01D-C03",
+      "focus": "马克思德文提纲第三条明确写‘环境也被人改变’，不可读成单向决定",
+      "russell_locator": "S125 Russell Marx Ch XXVII pp785–788, acknowledges class/economy but resists reduction",
+      "original_locator": "S135 German notebook-form Thesis III; S131 English original-form translation",
+      "reading": "原德文文本第三条批评只把人当环境与教育的产物的学说，强调人自己改变环境、教育者也须受教育，并用革命实践联系自我改变与环境改变。",
+      "strength": "此一手文本既支持Russell将Marx读成实践哲学，也使R01的互相作用史学纲领获得可定位的作者间对话。",
+      "limit": "承认人的实践与社会结构相互作用，并不推翻经济制度对思想有制约；不能用一句提纲替代《资本论》或《德意志意识形态》的全部社会理论。",
+      "next": "比较德文1932/MEW1978、Engels1888改写和Russell1945脚注所据英译，记录措辞差异。",
+      "source_ids": [
+        "S125",
+        "S131",
+        "S135"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01D-C04",
+      "focus": "马克思原德文第六、十一条：社会关系与实践不是历史真理的单向‘阶级标签’",
+      "russell_locator": "S125 Marx Ch XXVII pp783–787 on practice and social technical limits",
+      "original_locator": "S135 original-form German Thesis VI, XI; S132 Engels-edited 1888 witness",
+      "reading": "第六条讨论人的现实本质是社会关系的总体，第十一条提出哲学不应只解释还应改变世界；二者是哲学的对象和目标而不是任何具体论证错误的自动证明。",
+      "strength": "Russell能将人的实践与传统认识论不同开来，又承认抽象逻辑问题具有论证自治，这是其自我反思的重要部分。",
+      "limit": "德文版为后世校订转录，不是作者笔记照片；‘改变世界’亦需与‘证明命题真理’分开，不能以政治结果替代哲学论证。",
+      "next": "核原稿影印/MEGA^2校勘与Engels1888编辑位置、Russell原印及R05逻辑主义段落。",
+      "source_ids": [
+        "S125",
+        "S132",
+        "S135"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    }
+  ]
+}
