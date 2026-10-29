@@ -75,7 +75,11 @@
 
 已读取Kahn2026 [Wiley全文HTML](https://onlinelibrary.wiley.com/doi/full/10.1111/phin.70036)§1–3及端注3，其学术主张是特殊道德价值当且仅当客观合乎义务并且出于义务；AA4:393的“未编号第一命题”仅为其候选重构。新增Di Giulio2024 [Cambridge全文HTML](https://www.cambridge.org/core/journals/kantian-review/article/between-faith-and-judgement-kants-dual-conception-of-moral-certainty/54EC04B2FEFEED001E87FFB5FD05075B)，区分理性信仰与道德实践审慎。核对1793《宗教》AA6:185–186及1797《道德形而上学》AA6:401：判断行动是否为客观义务可能有误，良心的反身审查不能替代客观判断。详见[专项审计](../05-audit/CONSCIENCE-OBJECTIVE-ERROR-BLAME-MORAL-WORTH-DI-GIULIO-2024.md)、[20形式逻辑+8审慎情境模型](../03-comparisons/INDIVIDUAL-REASONS-CONTRACT-VIRTUE-MORAL-WORTH-2026.json)及[离线校验器](../05-audit/validate_individual_reason_sources_2026.py)；父验证器已对R-B2与G-B2双重 fail-closed。哲学独审0/7、1785首印未目视、V008双版印80仍D1，无新轮次，绝不运行GitHub Actions／CI；无需人为批准继续研究。
 
-## 固定首轮终点
+## 固定首轮终点### 2026-10-29 已实做 G₂ 真正瓶颈｜自由演绎的证明目标不是同一件事
+
+[本轮专项](../05-audit/GIII-DEDUCTION-TARGET-ESTEVES-SAUNDERS-STICKER-2026.md)新增葡语**22页PDF可提取文本** Esteves2024（截图接口4次超时，**页图未核**），反对把AA4:450简单定为逻辑相互循环，核心是`有限意志为何以Sollen受命令`；Saunders2024仅[出版社长索引/§7结论](https://www.tandfonline.com/doi/full/10.1080/0020174X.2021.1997798)支持“实践自由合理自我设想而不是重证道德律”，正文打开403，**不作全文声称**；Sticker2014 Cambridge开放HTML全文**旧证重核**“理性立场价值较高不等于无条件效力”。直接核AA4:447/448/449/450/452–454/459/461学院德文，**非1785原印D3**。已有[六种结果类型/14逻辑夹具/12反例/8 OPEN桥](../03-comparisons/GIII-DEDUCTION-TARGET-COMPETING-INTERPRETATIONS-2026.json)及[Python离线检查器](../05-audit/validate_giii_deduction_targets_2026.py)，远端GitHub原JSON独立JS枚举14/14、12/12通过，**没有完整仓库Python、没有Actions/CI**。同一R-B2/G-B2四轮只附加目标审查，不新开第五轮、试验页仍AA4:393–400、哲学独审0/7、V008仍D1。接续必须分别检验`实用自由预设`、`纯意志自律法则`、`有限主体受命令`、`无条件规范优先`的充分论据，不能把一个学者较弱目标判为G₂已通过。
+
+
 
 首轮终点是 KG-01 至 KG-04 中的“底本方案可复核 + AA 4:393–400 有界微试验 + 最小可用图谱规范 + 独立审查”。随后以第二部分公式关系做一次方法压力测试，再决定是否扩展全书。
 
