@@ -1,0 +1,399 @@
+{
+  "schema_version": "0.1",
+  "unit_id": "KG-P002",
+  "primary_scope": "AA 4:393-400",
+  "scope": "cross_scope_AA4:414-420_423_Kleingeld2023",
+  "status": "open_not_independently_accepted",
+  "first_edition_imaged": false,
+  "V008_1785_D3": false,
+  "V008_1786_D3": false,
+  "aa_text": [
+    {
+      "id": "AA414",
+      "lines": "12-17",
+      "role": "hypothetical end-related vs categorical unconditioned"
+    },
+    {
+      "id": "AA415",
+      "lines": "06-23",
+      "role": "technical success independent of morality; unknown future aims"
+    },
+    {
+      "id": "AA416",
+      "lines": "03-13,20-28",
+      "role": "prudential hypothetical vs moral absolute"
+    },
+    {
+      "id": "AA417",
+      "lines": "07-17",
+      "role": "end to indispensable controllable means under decisive reason; analyticity of willing relation but not means determination"
+    },
+    {
+      "id": "AA418",
+      "lines": "01-25",
+      "role": "uncertainty of happiness/future aims and means"
+    },
+    {
+      "id": "AA419",
+      "lines": "03-23",
+      "role": "morality not secretly hypothetical; empirical examples not proof"
+    },
+    {
+      "id": "AA420",
+      "lines": "03-23",
+      "role": "contingent aim can be abandoned; categorical synthetic a priori separate possibility burden"
+    },
+    {
+      "id": "AA423",
+      "lines": "08-16,23-37",
+      "role": "talents/help conceived world yet not willed as universal"
+    }
+  ],
+  "sources": [
+    {
+      "id": "KLEINGELD2023",
+      "url": "https://link.springer.com/article/10.1007/s11406-023-00641-0",
+      "tier": "open_access_full_publisher_HTML_sections_2_3_3_2",
+      "claim": "means to actual and possible future ends interpreted as general capacity, explicitly NOT all specific future means; volitional commitments not guaranteed acts"
+    },
+    {
+      "id": "WALSCHOTS2023",
+      "url": "https://link.springer.com/article/10.1007/s11406-023-00621-4",
+      "tier": "open_access_full_publisher_HTML_section_4",
+      "claim": "happiness and essential-ends criticism versus Korsgaard practical contradiction"
+    },
+    {
+      "id": "TIMMONS2023",
+      "url": "https://link.springer.com/article/10.1007/s11406-023-00615-2",
+      "tier": "official_publisher_abstract_only_subscription_full_article",
+      "claim": "logical/causal law possible advantage in false-promise case, distinction moral verdict vs deliberative coherence, not author whole paper read"
+    },
+    {
+      "id": "KANT_AA",
+      "url": "https://korpora.org/kant/aa04/417.html",
+      "tier": "AA4_German_digital_transcription_not_1785_facsimile",
+      "claim": "end/necessary means condition and distinction from categorical law"
+    }
+  ],
+  "typed_terms": {
+    "E": "the particular end e is now actually willed, not merely possible",
+    "K": "particular means m indispensable to end e, not just useful",
+    "D": "means m in finite agent's power/control",
+    "R": "reason has decisive influence on that act of willing; akrasia possible",
+    "W": "rational commitment to willing m, not guaranteed execution",
+    "ACT": "action actually carried out",
+    "FUT": "end e is one possible future end, not necessarily selected now",
+    "GEN": "general capacity to pursue actual and possible future ends; NOT every specific skill",
+    "NOHELP": "maxim of never assisting others, with social conditions held separate",
+    "CON": "constructed hypothetical volitional conflict under specified practice assumptions",
+    "J": "joint willing of own maxim and universal law test passed, distinct from objective validity",
+    "HAPP": "happiness is agent's assumed natural end, not a categorical moral norm",
+    "G2": "independent non-circular justificatory authority bridge for categorical law",
+    "O": "unconditionally objective normative moral law binding finite rational agents"
+  },
+  "premises_and_quantifiers": [
+    {
+      "id": "Q1",
+      "status": "Kant_AA4_417_analytic_qualified",
+      "formula": "E(e) & Indispensable(m,e) & WithinPower(m) & ReasonDecisive -> Will(m)",
+      "limits": [
+        "knowledge_of_indispensability_synthetic",
+        "not_actual_behavior",
+        "not_moral_goodness_of_e"
+      ]
+    },
+    {
+      "id": "Q2",
+      "status": "Kleingeld2023_strongest_interpretation",
+      "formula": "FiniteRational & IndeterminateFuture -> Will(GeneralCapacity(EndsEventuallyChosen))",
+      "limits": [
+        "does_not_universally_quantify_over_concrete_future_means",
+        "end_selection_not_forced",
+        "explanation_not_normativity_proof"
+      ]
+    },
+    {
+      "id": "Q3",
+      "status": "explicitly_rejected_overstrong_reading",
+      "formula": "forall_future_possible_e NOW_Will(e) and NOW_Will(all_specific_means(e))",
+      "limits": [
+        "not_Kleingeld_claim",
+        "mutually_incompatible_future_ends_possible",
+        "information_unavailable"
+      ]
+    },
+    {
+      "id": "Q4",
+      "status": "unproved_G2_bridge",
+      "formula": "FUL_joint_willing_test_as_authoritative -> unconditional_objective_moral_law",
+      "limits": [
+        "Kant_AA4_419_420_prohibition_on_hidden_hypothetical",
+        "G2_still_open"
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "id": "FALSE_PROMISE",
+      "AA": "4:422",
+      "maxim_short": "seek loan by promising repayment while intending not to repay",
+      "maxim_long": "under known trust in promissory practice, exploit credit with false repayment promise",
+      "premise_required": "promissory practice remains credible only while commitments generally reliable",
+      "uncertainty": "how to import social causal premise into a priori testing",
+      "status": "interpretive_not_formal_verdict"
+    },
+    {
+      "id": "UNDEVELOPED_TALENTS",
+      "AA": "4:423",
+      "maxim_short": "neglect cultivating talents",
+      "maxim_long": "in comfortable circumstances devote all time to pleasure instead of improving capacities useful for potential ends",
+      "premise_required": "finite rational future purposes rely on cultivated general capacities, no literal all skills maximal development",
+      "uncertainty": "general rational capacity vs particular talents and opportunity costs",
+      "status": "interpretive_not_formal_verdict"
+    },
+    {
+      "id": "NO_ASSISTANCE",
+      "AA": "4:423",
+      "maxim_short": "never assist those in need",
+      "maxim_long": "refuse every request yet will aid for my own needs",
+      "premise_required": "finite agents may depend on others as necessary means for some ends; subjective wish vs rational necessity",
+      "uncertainty": "not all conceivable finite agents will need assistance; empirically conditional and maxim grain",
+      "status": "interpretive_not_formal_verdict"
+    }
+  ],
+  "logic_fixtures": [
+    {
+      "id": "FM1",
+      "name": "willed_end_alone_does_not_entail_any_means",
+      "premises": [
+        "E"
+      ],
+      "conclusion": "W",
+      "expected_entails": false,
+      "witness": {
+        "E": true,
+        "W": false
+      }
+    },
+    {
+      "id": "FM2",
+      "name": "willed_end_and_necessary_means_need_rationality_bridge",
+      "premises": [
+        "E",
+        "K",
+        "D",
+        "R"
+      ],
+      "conclusion": "W",
+      "expected_entails": false,
+      "witness": {
+        "E": true,
+        "K": true,
+        "D": true,
+        "R": true,
+        "W": false
+      }
+    },
+    {
+      "id": "FM3",
+      "name": "analytic_means_bridge_conditionally_suffices",
+      "premises": [
+        "E",
+        "K",
+        "D",
+        "R",
+        "(E & K & D & R) -> W"
+      ],
+      "conclusion": "W",
+      "expected_entails": true,
+      "warning": "only conditionally valid; no philosophical bridge certified"
+    },
+    {
+      "id": "FM4",
+      "name": "commitment_to_means_not_completed_action",
+      "premises": [
+        "W"
+      ],
+      "conclusion": "ACT",
+      "expected_entails": false,
+      "witness": {
+        "W": true,
+        "ACT": false
+      }
+    },
+    {
+      "id": "FM5",
+      "name": "future_possible_goal_not_currently_willed",
+      "premises": [
+        "FUT"
+      ],
+      "conclusion": "E",
+      "expected_entails": false,
+      "witness": {
+        "FUT": true,
+        "E": false
+      }
+    },
+    {
+      "id": "FM6",
+      "name": "future_possible_goal_not_particular_means_now",
+      "premises": [
+        "FUT"
+      ],
+      "conclusion": "W",
+      "expected_entails": false,
+      "witness": {
+        "FUT": true,
+        "W": false
+      }
+    },
+    {
+      "id": "FM7",
+      "name": "possible_future_end_not_automatically_general_capacity",
+      "premises": [
+        "FUT"
+      ],
+      "conclusion": "GEN",
+      "expected_entails": false,
+      "witness": {
+        "FUT": true,
+        "GEN": false
+      }
+    },
+    {
+      "id": "FM8",
+      "name": "general_capacity_nohelp_requires_social_premise",
+      "premises": [
+        "GEN",
+        "NOHELP"
+      ],
+      "conclusion": "CON",
+      "expected_entails": false,
+      "witness": {
+        "GEN": true,
+        "NOHELP": true,
+        "CON": false
+      }
+    },
+    {
+      "id": "FM9",
+      "name": "conditional_social_bridge_suffices_for_conflict",
+      "premises": [
+        "GEN",
+        "NOHELP",
+        "(GEN & NOHELP) -> CON"
+      ],
+      "conclusion": "CON",
+      "expected_entails": true,
+      "warning": "only conditionally valid; no philosophical bridge certified"
+    },
+    {
+      "id": "FM10",
+      "name": "volitional_conflict_not_automatically_categorical_authority",
+      "premises": [
+        "CON"
+      ],
+      "conclusion": "O",
+      "expected_entails": false,
+      "witness": {
+        "CON": true,
+        "O": false
+      }
+    },
+    {
+      "id": "FM11",
+      "name": "joint_willing_consistency_not_categorical_authority",
+      "premises": [
+        "J"
+      ],
+      "conclusion": "O",
+      "expected_entails": false,
+      "witness": {
+        "J": true,
+        "O": false
+      }
+    },
+    {
+      "id": "FM12",
+      "name": "agent_has_happiness_end_not_categorical_moral_law",
+      "premises": [
+        "HAPP"
+      ],
+      "conclusion": "O",
+      "expected_entails": false,
+      "witness": {
+        "HAPP": true,
+        "O": false
+      }
+    },
+    {
+      "id": "FM13",
+      "name": "independently_justified_moral_bridge_conditionally_suffices",
+      "premises": [
+        "J",
+        "G2",
+        "(J & G2) -> O"
+      ],
+      "conclusion": "O",
+      "expected_entails": true,
+      "warning": "only conditionally valid; no philosophical bridge certified"
+    },
+    {
+      "id": "FM14",
+      "name": "actual_adoption_of_moral_obligation_not_actual_obedience",
+      "premises": [
+        "O"
+      ],
+      "conclusion": "ACT",
+      "expected_entails": false,
+      "witness": {
+        "O": true,
+        "ACT": false
+      }
+    }
+  ],
+  "unresolved_bridges": [
+    {
+      "id": "B1_KNOW",
+      "status": "open",
+      "question": "How identify indispensable and within-power means without importing contested empirical causal generalization?"
+    },
+    {
+      "id": "B2_FUTURE",
+      "status": "open",
+      "question": "How derive general future capability from future possibility without quantifying over particular unchosen means?"
+    },
+    {
+      "id": "B3_HELP",
+      "status": "open",
+      "question": "Why universal never-help maxim necessarily undermines realization capacity, rather than only under contingent social dependencies?"
+    },
+    {
+      "id": "B4_TALENT",
+      "status": "open",
+      "question": "How interpret develop all powers with finite resources and without maxim-fixing opportunism?"
+    },
+    {
+      "id": "B5_DIAG",
+      "status": "open",
+      "question": "Can VSCI moral verdict vs psychological deliberative conflict be distinguished from LCL without relying on Timmons abstract as if full text?"
+    },
+    {
+      "id": "B6_G2",
+      "status": "open",
+      "question": "How derive categorical normativity from analytical conditional instrumental reason without making duty secretly hypothetical?"
+    }
+  ],
+  "anti_overclaim": {
+    "no_new_proof_pass": true,
+    "no_pilot_scope_expansion": true,
+    "no_1785_facsimile_claim": true,
+    "no_V008_D3_upgrade": true,
+    "no_specific_future_means_as_Kleingeld_claim": true,
+    "no_analytic_means_as_moral_law_proof": true,
+    "no_actual_obedience_from_willing": true,
+    "no_Timmons_full_text_claim": true,
+    "no_G2_independent_acceptance": true,
+    "no_CI_Actions": true
+  }
+}
