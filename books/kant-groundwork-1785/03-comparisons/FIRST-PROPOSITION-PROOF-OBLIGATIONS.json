@@ -315,7 +315,33 @@
               "no_new_pass_round": true,
               "no_Actions_CI_run": true,
               "independent_philosophy_acceptance": "not_passed",
-              "validation_scope": "remote Github JSON parsed and 14 JS formula truth tables + 12 explicit countervaluations checked; Python in full checkout NOT run"
+              "validation_scope": "remote Github JSON parsed and 14 JS formula truth tables + 12 explicit countervaluations checked; Python in full checkout NOT run",
+              "temporal_supplement": {
+                "status": "open",
+                "scope": "context_only_AA6:390_393_433_452_453_later_1797",
+                "report_ref": "../05-audit/BENEFICENCE-DIACHRONIC-GOLDEN-OPPORTUNITIES-GALVIN-PORTMORE.md",
+                "model_ref": "BENEFICENCE-TEMPORAL-OPPORTUNITIES-2026.json",
+                "validator_ref": "../05-audit/validate_beneficence_temporal.py",
+                "sources": 9,
+                "logic_fixtures": 16,
+                "invalid_countervaluations": 14,
+                "open_bridges": 8,
+                "Galvin2025": "Cambridge publisher open full HTML, actual text sections 1-5 not PDF",
+                "Portmore2026": "Oxford publisher abstract ONLY; Douglas Portmore author and Mark Timmons editor",
+                "Herman2021": "Oxford publisher chapter abstract only",
+                "Duindam2025": "DeGruyter publisher abstract/indexed snippet only; article page 405",
+                "historical_context": "AA6:433 note on duty to self; cross-topic transfer not proven",
+                "key_result": "adopt and maintain a beneficence maxim != every assistance token; missing case norm for golden opportunities",
+                "no_global_moral_deduction": true,
+                "no_1785_first_edition_facsimile": true,
+                "no_V008_dual_original_imaged": true,
+                "no_new_review_round": true,
+                "no_pilot_scope_expansion": true,
+                "no_actions_ci": true,
+                "independent_philosophy_accepted": false,
+                "direct_original_JSON_JS_truth_tables": "16/16 with 14/14 witness valuations",
+                "full_checkout_python_executed": false
+              }
             }
           }
         },
