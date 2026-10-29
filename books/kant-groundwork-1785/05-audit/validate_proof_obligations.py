@@ -429,6 +429,44 @@ def inspect(data):
             or coll.get("full_checkout_python_executed") is not False
             or coll.get("independent_philosophy_review")!="not_passed"):
             errors.append("joint-to-individual obligation source, moral normativity, model counts, or no-CI guard overclaimed")
+    # Separate legal contract, assigned role, group membership, duty motive and
+    # genuine moral worth. Fail closed on deleting this already written node.
+    individual = coll.get("individual_reason_2026") if coll else None
+    if not individual:
+        errors.append("individual rescue reason/source evidence supplement missing")
+    else:
+        counts = individual.get("numeric", {})
+        if (individual.get("status")!="OPEN"
+            or individual.get("scope")!="P002_existing_AA4:393_397_398_400_and_later_AA6:220_401_448_454_only"
+            or individual.get("model_ref")!="INDIVIDUAL-REASONS-CONTRACT-VIRTUE-MORAL-WORTH-2026.json"
+            or individual.get("validator_ref")!="../05-audit/validate_individual_reason_sources_2026.py"
+            or "Samuel Kahn full Wiley HTML" not in individual.get("source_2026","")
+            or "Nico Dario Müller full Springer HTML" not in individual.get("source_2022","")
+            or counts!={"formulas":20,"countermodels":17,"conditional_valid":3,"source_records":10,"open_bridges":8}
+            or "GROUP ≠ ROLE ≠ CONTRACT" not in individual.get("key_distinctions","")
+            or "only scholarly candidate" not in individual.get("Kahn_first_proposition","")
+            or individual.get("no_moral_value_from_success") is not True
+            or individual.get("no_contract_from_role") is not True
+            or individual.get("no_personal_duty_from_collective_only") is not True
+            or individual.get("no_pilot_extension") is not True
+            or individual.get("no_fifth_pass") is not True
+            or individual.get("no_1785_or_V008_D3_upgrade") is not True
+            or individual.get("no_CI_Actions") is not True
+            or individual.get("full_checkout_python_run") is not False
+            or individual.get("independent_philosophy_acceptance")!="not_passed"):
+            errors.append("individual role/contract/Kahn duty motive research was falsely validated")
+    # The new Kahn AA4:393 interpretation is only a candidate under existing G-B2.
+    gb2_for_kahn = next((p for h in hypotheses for p in h.get("proof_obligations", [])
+                         if p.get("id")=="G-B2"), {})
+    kahn_candidate = gb2_for_kahn.get("fourth_pass", {}).get("kahn_2026_first_proposition_candidate")
+    if not kahn_candidate:
+        errors.append("Kahn 2026 first-proposition candidate context node missing")
+    elif (kahn_candidate.get("status")!="context_only_OPEN"
+          or kahn_candidate.get("scope")!="main_P002_4:393_398_400_plus_later_6:401"
+          or "Kahn's unnumbered first proposition" not in kahn_candidate.get("proposal","")
+          or "not author-numbered" not in kahn_candidate.get("warning","")
+          or kahn_candidate.get("independent_acceptance") is not False):
+        errors.append("Kahn 2026 contemporary conjecture promoted as Kant-author-numbered first proposition")
     # R-B3: a truth-value counterexample only establishes non-entailment absent a bridge.
     r_b3 = next((p for h in hypotheses for p in h.get("proof_obligations", [])
                  if p.get("id") == "R-B3"), {})
