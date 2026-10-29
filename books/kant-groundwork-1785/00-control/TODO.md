@@ -55,6 +55,10 @@
 
 完成Nefsky/Tenenbaum2026 Springer开放HTML全文§1–7实读（非PDF）、发现其`pattern`长期/多人模式与`pivotal`当次实质性后果的解释，**正面不同意Hope2026“必须救人的实例仍可是不完全义务”分类**，他们将典型迫在眉睫救人称`perfect duty of rescue`。同时核Walla2015只有Springer摘要“latitudo在必要情形收缩”与不必由完全义务始终压倒，Duindam2025只有索引；直接查[AA6:230](https://korpora.org/kant/aa06/230.html)、[239](https://korpora.org/kant/aa06/239.html)、[395](https://korpora.org/kant/aa06/395.html)（1797在线德文）分开康德形式矛盾分类、目的采纳、指向受助者的主张、可外部强制权利。[新专项](../05-audit/RESCUE-STRUCTURAL-PERFECTION-NEFSKY-TENENBAUM-HOPE-WALLA-2026.md)、[18逻辑夹具/15反赋值、远距捐款和近处救助同等生命影响比较](../03-comparisons/RESCUE-STRUCTURAL-DUTY-CLASSIFICATION-2026.json)、[离线验证器](../05-audit/validate_rescue_structural_2026.py)已加入R-B2第四轮内嵌证据链。**GitHub原JSON经独立JS穷举18/18，15/15反例有效；完整仓库Python尚未执行，CI禁用**。实质开放桥：`因果决定性⇒救助义务`需要独立`CASE_NORM`，`必须救⇒完全(Kant)`与`必须救⇒严格权利`都不蕴含。哲学独审0/7、主试验不扩分母、V-008仍D1；既定流程继续不需批准。
 
+### 2026-10-29 本轮已执行：紧急救助源头APW2012＋不帮助三义，补父校验器删节点漏洞
+
+**已完成实质科研动作**：核读[Pinheiro Walla2012 St Andrews原始博士论文](https://research-repository.st-andrews.ac.uk/bitstream/handle/10023/3547/Thesis-Alice-Pinheiro-Walla-complete-version.pdf?sequence=3)第5章救助段，PDF索引146页已实际截图，明确她提出“拒救=放弃仁爱”是带实践背景的解释直觉、仍保留具体救助方式及第三者义务限制；**2015期刊另文仅摘要**。Kleingeld2019 Oxford出版商搜索索引提供三种不帮助（准则暂缓／未采纳准则／主动反仁爱准则），Zimmermann2025 Taylor&Francis索引提供“不给倾向开例外”的德文语词解释，**两篇直接全文网页仍有阻断**。已写[原作者回溯审计](../05-audit/CASE-BRIDGE-WALLA-ORIGINAL-KLEINGELD-2019-ZIMMERMANN-2025.md)、[16公式/14反例/8开放桥模型](../03-comparisons/CASE-BRIDGE-NONBENEFICENCE-MAXIM-SEMANTICS-2026.json)和[离线校验器](../05-audit/validate_case_bridge_nonbeneficence.py)，数据可从GitHub回读，独立JS真值表16/16、反赋值14/14通过；完整私库Python仍未运行。**父校验器旧`if node:`删除子树可跳过字段检查的潜在漏洞已修复为所需节点存在性强制验证**，全链嵌原R-B2第四轮，不额外扩页、不跑CI。**下一执行重点**：APW2015与2012文本差别、Kleingeld2019严格“另一义务”条件vsGalvin/APW可许可个人真实需求，以及`EASY`与个案规范桥`J`的非循环判别。哲学独审0/7，V-008仍D1。
+
 ## 固定首轮终点
 
 首轮终点是 KG-01 至 KG-04 中的“底本方案可复核 + AA 4:393–400 有界微试验 + 最小可用图谱规范 + 独立审查”。随后以第二部分公式关系做一次方法压力测试，再决定是否扩展全书。
