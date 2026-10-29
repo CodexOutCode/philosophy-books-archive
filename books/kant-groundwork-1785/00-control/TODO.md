@@ -35,6 +35,10 @@
 
 重新直查[AA4:421–424](https://korpora.org/kant/aa04/421.html)与[437](https://korpora.org/kant/aa04/437.html)，并审Kleingeld2017索引长段（站点全文打开405）、Walschots2023和Kleingeld2023**出版社公开HTML正文**：道德检验不是抽象`∀`量词，而是**同时意愿某准则为自己行动原则与普遍法则**；Kleingeld2023在回应中增加有限理性者为现实和可能未来目的必然意愿手段的前提，Walschots对两种矛盾及必要目的持续施压。新增[全文层次审计](../05-audit/FUL-SIMULTANEITY-KLEINGELD-WALSCHOTS-ONEILL-2023.md)、[12逻辑夹具及6开放桥](../03-comparisons/FUL-ZUGLEICH-PUBLIC-REASON-PREMISE-GATES.json)、[可解析命题公式的离线程序](../05-audit/validate_ful_joint_willing.py)，同步R-B2四轮附录、R-B3邻证及来源登记。**本地Python已实际运行解析器9测试，并以等价重建的12夹具/12故意错误赋值完成试跑；并非完整checkout中直接读GitHub原JSON的全仓库执行证据**。双版印80原图未取得：Paderborn PDF19MB超过访问阈值、Canvas端点不可读、BSB1785 manifest仍无法取得；V-008继续D1。**不新建人为“第五轮”、不触发CI/Actions、独立哲学验收依旧0/7**。下一连续议题为：检验借款/帮助/才能例子的有限理性必要目的是否独立于G₂规范效力，不把实验样例当成演绎证明。
 
+### 新增连续执行：有限理性目标—必要手段—客观道德律的四层边界（2026-10-29）
+
+**已经执行**：对[AA4:414–420/423](https://korpora.org/kant/aa04/417.html)回读，取得`意愿目的E∧不可缺少手段K∧力所能及D∧理性有效R⇒合理意愿手段W`的条件性分析关系；确认该关系**不说明目标本身必选、不保证手段实际执行、不证明无条件义务O**。重新依据Kleingeld2023真实§2.3，防止把“未来可能目的的一般实现能力”写成“所有未来具体手段现在都要意愿”；把Walschots2023幸福前提疑难及Timmons2023**仅出版商摘要**纳入强反方。[专项研究](../05-audit/FUL-FINITE-MEANS-PRACTICAL-RATIONALITY-VS-MORAL-AUTHORITY.md)、[14逻辑关系/11反例/6开放桥模型](../03-comparisons/FUL-FINITE-MEANS-QUANTIFIER-NORMATIVITY.json)、[离线校验程序](../05-audit/validate_ful_finite_means.py)已提交。**本轮从远端原JSON直接枚举14命题关系及11有效反模型；完整私库Python回归未运行、无Actions/CI**。仍将具体“必要目的/一般能力到援助与才能”的跳跃保留OPEN，图像V-008保持D1；按唯一TODO连续研究，不需作者签署，不另编号第五轮。
+
 ## 固定首轮终点
 
 首轮终点是 KG-01 至 KG-04 中的“底本方案可复核 + AA 4:393–400 有界微试验 + 最小可用图谱规范 + 独立审查”。随后以第二部分公式关系做一次方法压力测试，再决定是否扩展全书。
