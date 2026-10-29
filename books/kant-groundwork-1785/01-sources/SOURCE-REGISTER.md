@@ -358,6 +358,28 @@
 - **后期版本真实回读**：[AA6:390.04–12、18–29](https://korpora.org/kant/aa06/390.html)德文学院版可查：`Spielraum(latitudo)`、不许随欲望给义务准则开例外、仅以其他义务准则限定，以及习惯性拒绝义务准则与偶发未行动不一律等价。**该AA6页属于1797《道德形而上学》，不是1785《奠基》初版证人。**
 - 全部以上均为**在线学院版德文转录**而非1785原版印页D3；1785和1786印80 V-008图像仍未核，故继续D1、不冻结主底本。另不得将康德明确提出正面义务的论述直接等同哲学演绎独立成功。
 
+### K-SEC-28｜Richard Galvin2025：不完全义务宽泛/严格解释的真正全文反方
+
+- Richard Galvin, “[Kant on Imperfect Duties: A Defence of the Latitudinal Interpretation](https://www.cambridge.org/core/journals/kantian-review/article/kant-on-imperfect-duties-a-defence-of-the-latitudinal-interpretation/7E135941EDDC41344DAFDC85BB65EF60),” *Kantian Review* **30(2)** (June 2025):179–194, DOI **10.1017/S136941542400058X**，2025-02-27线上发表。**本轮直接阅读出版社开放HTML正文§1–5及主要脚注；未核期刊PDF页图。**
+- 作者反对Kleingeld2019/Timmermann一类只许“另一道德义务抵消仁爱”而不给个人目标任何空间的严格解释，引用AA6:390、6:393等文本区分**履行方式与履行多少**的裁量；对AA6:433脚注主张“偶发实施不足”不等于作为准则的恶习。但**AA6:433原本是对己义务之语境**，若用于救助陌生人，必须提出跨场景桥。不能把Galvin对严格解释的挑战当成已证明“每个危急救援都任选”。
+- 反对意见仍须保留AA6:390.10–12一项义务准则限制另一项的德文证据，且Galvin对Kleingeld2019/Timmermann的原作援引不能升级为本库亲自通读其全文。正文分析见[新审计](../05-audit/BENEFICENCE-DIACHRONIC-GOLDEN-OPPORTUNITIES-GALVIN-PORTMORE.md)。
+
+### K-SEC-29｜Douglas W. Portmore2026：跨时间助人与当下黄金机会（仅官方摘要）
+
+- **明确作者/编者**：**Douglas W. Portmore**（章节作者）, “Time and the Duty of Beneficence,” in *Oxford Studies in Normative Ethics*, vol.16, ch.8 pp155–176, **Mark Timmons（主编，不是该章作者）**, OUP 2026，DOI [10.1093/9780197905210.003.0009](https://academic.oup.com/book/62731/chapter-abstract/562663908)。Oxford注明2026-05-12 online、2026-06-11印本。
+- **阅读等级仅Oxford正式章节摘要**，未读正文；某二次书目网站把Timmons列为该章作者，直接以出版社为准。
+- 作者在摘要提出将仁爱看成须采纳重要人生助人目的，且不可选择与它不相容的行动或不行动；用**diachronic（长期足够机会）**和**synchronic（当下黄金机会）**并举处理时间尺度。其“足够”“黄金”的**定量阈值与完整证明**均未从摘要获得，保留独立义务桥OPEN。
+
+### K-SEC-30｜Barbara Herman2021与Guus Duindam2025：多层援助／目的准则与具体行为张力
+
+- Barbara Herman, “[Kantian Imperfect Duties](https://academic.oup.com/book/39080/chapter-abstract/338461383),” in *The Moral Habitat* ch7, pp122–163 (OUP 2021), DOI 10.1093/oso/9780192896353.003.0008。**出版社摘要级**：区别关系中的仁爱、针对陌生人的集体人道援助、因自己不公需补救的责任；是作者的**现代分层解释**，不应称作康德AA4:423字面的三种制度。
+- Guus Duindam, “[On the Doctrine of Elements and the Demands of Kantian Virtue](https://www.degruyterbrill.com/document/doi/10.1515/kant-2025-2018/html),” *Kant-Studien* 116(3) (2025):328–349, DOI **10.1515/kant-2025-2018**。**出版社摘要及搜索索引片段**；实际文章页返回405，整篇未通读。指出“德性义务只规定应设目的”与《要素论》部分行动禁止条文之间有待解释的张力；**不能根据片段宣称论文最终论证已经全部验收**。
+
+### K-PRI-20｜后期AA6:390、393、433、452、453原典数字转录直接核读
+
+- [AA6:390.04–12](https://korpora.org/kant/aa06/390.html)：义务准则、不指定每次行动，具体`wie und wie viel`的`latitudo`，也禁止按任意偏好例外；[AA6:393.11–35](https://korpora.org/kant/aa06/393.html)：实际`Wohlthun`需牺牲而须顾自己`wahre Bedürfnisse`，允许不定的程度；[AA6:452.01–09、23–32](https://korpora.org/kant/aa06/452.html)：空泛愿望与行动中的`praktisches Wohlwollen`区分；[AA6:453.01–15、17–33](https://korpora.org/kant/aa06/453.html)：无需回报的施助、避免使受助者屈从；[AA6:433脚注](https://korpora.org/kant/aa06/433.html)对己德性义务应用中的误差与恶习有区别，**跨到援助案例不得无桥假定完全同一**。
+- **全部只是学院版在线德文数字转录**，是1797《道德形而上学》后期论述、并非1785《奠基》初版影像；V-008双版印80图像仍未实际读取，维持D1。详见[时间维度审计](../05-audit/BENEFICENCE-DIACHRONIC-GOLDEN-OPPORTUNITIES-GALVIN-PORTMORE.md)、[机读证据模型](../03-comparisons/BENEFICENCE-TEMPORAL-OPPORTUNITIES-2026.json)。
+
 ## 来源登记规则
 
 每条来源必须登记作者/题名/年份、版本、合法访问方式、实际阅读层级、实际页码或段落、支持/反对的具体命题、引用链、外推限制和未核实字段。原典证明“康德在此处写了什么”，不自动证明该论证有效；摘要与书目元数据不等于全文阅读。
