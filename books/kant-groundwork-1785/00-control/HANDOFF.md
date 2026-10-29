@@ -1,5 +1,15 @@
 # 接手说明｜当前阶段
 
+## 2026-10-29 最新连续研究｜原作者Pinheiro Walla2012论文溯源、Kleingeld2019三义＋删除研究节点即失败
+
+- **首次直接读到前轮Duindam所援引的上游作者**：Alice Pinheiro Walla 2012 St Andrews [博士论文全PDF](https://research-repository.st-andrews.ac.uk/bitstream/handle/10023/3547/Thesis-Alice-Pinheiro-Walla-complete-version.pdf?sequence=3)，阅读Chapter5与紧急救援相关数字索引144–152，目视PDF索引**146（印147）**；另两次目标截图超时，**不是整份201页论文逐页通读**。她在印147直称“拒救会等于放弃仁爱准则”是自己的`my intuition`，附条件考虑需求、救援能力/安全、其他救援人，并不否定救援**手段选择**及第三人严格义务/行动者真实需要的限制。**2015同作者期刊《Kant's Moral Theory and Demandingness》本轮仅摘要；不得标为与2012学位论文逐字相同/已读全文**。
+- Kleingeld2019 [Oxford正文章节搜索索引](https://academic.oup.com/pq/article/69/274/64/5098492)提供§I/III/IV原作者实质大段，提出**暂时搁置已采纳仁爱（被其他义务限定）／没采纳仁爱准则／主动坚持不帮助准则**三义，只有第一种她认为可许可；直接期刊全文打开不可达，不能说完整期刊PDF已读。与Barbara Herman便利杀人难题比较可知**“一次未助”并非“主动拒绝仁爱原则”的形式等价**。Stephan Zimmermann2025 [出版商索引](https://www.tandfonline.com/doi/full/10.1080/09672559.2025.2498984)含I–III正文段，解释AA4:421完美义务不为倾向开例外与AA6:390普遍道德效力/应用纬度相容；直接HTML/PDF403，**同样不能记全文已读**。
+- 由此落实[哲学专项](../05-audit/CASE-BRIDGE-WALLA-ORIGINAL-KLEINGELD-2019-ZIMMERMANN-2025.md)、[机读16推论/14有效反赋值/5未援助类型/6分级来源/8开放桥](../03-comparisons/CASE-BRIDGE-NONBENEFICENCE-MAXIM-SEMANTICS-2026.json)、[离线Python验证器](../05-audit/validate_case_bridge_nonbeneficence.py)。**已用JS直接枚举远端原始JSON的16/16真值、14/14反赋值**，但并未检出完整仓库来直接运行Python。承续R-B2第四轮的`beneficence_supplement.temporal_supplement.case_bridge_2026.maxim_semantics_review`，无需新第五轮。
+- **具体的基础设施漏洞已修**：旧父校验器对一些已存在的GIII、O'Neill、FUL、有限理性手段、救助证据节点使用`if node:`，若整份节点被删除会绕过其字段守卫；现在`validate_proof_obligations.py`新增**8个节点必须非空**的检查，且对最新`maxim_semantics_review`不存在时报错，防止“凭删除未通过证据来假通过”。**尚未实际在完整私库中运行父Python回归**，应保留该证据级别。
+- 解释上的保留：Kleingeld2019严格“另一义务准则限制”与Galvin2025／APW2012允许**正当个人真实需要**之间仍有张力，`EASY`不等于`J`（独立救助必要性判断）；Hope2026已接受稿、Duindam2025索引的“must rescue ≠ perfect duty ≠ directed right”继续未独立证明。主试验仍AA4:393–400，计数首轮7/7、二轮4/7、三轮3/7、四轮2/7、哲学独立验收0/7；V-008两边原印80未图核D3，PR#38保持Draft，禁止任何GitHub Actions/CI。
+- 续接时**无需批准**：先核2015 APW单篇与2012博士论文关系（不默认重复），独立审`J`个案桥与Galvin/Kleingeld对`latitudo`的冲突，同时保持所有证据等级。
+
+
 ## 2026-10-29 最新续研｜Nefsky/Tenenbaum2026完整新反方：模式式不完全义务 vs Hope2026不可省略的实例
 
 - **本轮实读2026最新作者开放HTML全文**：[Julia Nefsky、Sergio Tenenbaum, *The normative structure of imperfection*](https://link.springer.com/article/10.1007/s11098-026-02566-2)，*Philosophical Studies* 183:2857–2876，2026-06-10，§1–7关键内容（**未读PDF页图**）。作者不同意仅靠“采纳仁爱目的”“黄金机会”说明为何此刻必须救：其**模式式结构**强调长期/多人行动中单个贡献通常不足以造成实质性结果差别，但眼前儿童的生死若实质上取决于某个行为，他们称该行为是**完全救援义务**。Hope2026实际已接受作者稿全文则强调可以是不完全义务的**不可省略的个别实例**；两者真正的`perfect`判准不同，不能把这场争论伪装为同义换词。
