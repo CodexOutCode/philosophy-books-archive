@@ -365,7 +365,35 @@
                   "no_new_pass": true,
                   "no_CI_or_Actions": true,
                   "full_checkout_Python_run": false,
-                  "final_status": "not_accepted"
+                  "final_status": "not_accepted",
+                  "structural_taxonomy_2026": {
+                    "status": "OPEN",
+                    "scope": "Kant_AA4:398_existing_P002_and_AA4:424_with_later_AA6:230_239_395",
+                    "report_ref": "../05-audit/RESCUE-STRUCTURAL-PERFECTION-NEFSKY-TENENBAUM-HOPE-WALLA-2026.md",
+                    "data_ref": "RESCUE-STRUCTURAL-DUTY-CLASSIFICATION-2026.json",
+                    "validator_ref": "../05-audit/validate_rescue_structural_2026.py",
+                    "Kant_1785_actual_read": "AA4:398 and AA4:424 digital transcription; original first edition page image not checked",
+                    "Kant_1797_context": "AA6:230,239,395 digital transcription, cannot be used as 1785 witnesses",
+                    "scholar_text_tiers": "NefskyTenenbaum2026 Springer full HTML; Hope2026 accepted manuscript; Walla2015 publisher abstract; Duindam2025 search-index; Johnson2010 summary/introduction",
+                    "new_theoretical_disagreement": "Hope imperfect duty can require an essential rescue token, Nefsky/Tenenbaum structural perfect duty of rescue if single moment pivotal; different definitions from Kant AA4:424",
+                    "research_records": 9,
+                    "logic_fixtures": 18,
+                    "countervaluations": 15,
+                    "formal_conditionals": 3,
+                    "case_pairs": 2,
+                    "open_bridges": 8,
+                    "no_automatic_normativity_from_counterfactual": true,
+                    "no_perfect_Kant_equals_structural": true,
+                    "no_directed_claim_from_token": true,
+                    "no_legal_compulsion_from_claim": true,
+                    "independent_philosophical_approval": false,
+                    "original_1785_facsimile_checked": false,
+                    "V008_D3_checked": false,
+                    "no_new_pass": true,
+                    "no_pilot_denominator_expansion": true,
+                    "no_actions_ci": true,
+                    "full_checkout_python_test_executed": false
+                  }
                 }
               }
             }
