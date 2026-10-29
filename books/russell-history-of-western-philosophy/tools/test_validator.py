@@ -408,5 +408,37 @@ class ValidatorTests(unittest.TestCase):
 
 
 
+    def test_r07_forbids_unread_review_certification(self):
+        with tempfile.TemporaryDirectory() as name:
+            root=Path(name)/"repo"
+            shutil.copytree(ROOT,root,ignore=shutil.ignore_patterns(".git","__pycache__"))
+            p=root/"05-audit/R07-ASSERTION-LEDGER.json"
+            data=json.loads(p.read_text(encoding="utf-8"))
+            data["other_1946_48_reviews_fulltext_read"]=True
+            p.write_text(json.dumps(data,ensure_ascii=False),encoding="utf-8")
+            self.assertTrue(any("R07 fake review certification" in e for e in validate(root)))
+
+    def test_r07_requires_berlin_original_witness(self):
+        with tempfile.TemporaryDirectory() as name:
+            root=Path(name)/"repo"
+            shutil.copytree(ROOT,root,ignore=shutil.ignore_patterns(".git","__pycache__"))
+            p=root/"02-annotations/R07-reception-claims.json"
+            data=json.loads(p.read_text(encoding="utf-8"))
+            data["claims"][0]["source_ids"].remove("S101")
+            p.write_text(json.dumps(data,ensure_ascii=False),encoding="utf-8")
+            self.assertTrue(any("R07 Berlin witness missing" in e for e in validate(root)))
+
+    def test_r07_claim_ledger_drift_rejected(self):
+        with tempfile.TemporaryDirectory() as name:
+            root=Path(name)/"repo"
+            shutil.copytree(ROOT,root,ignore=shutil.ignore_patterns(".git","__pycache__"))
+            p=root/"05-audit/R07-ASSERTION-LEDGER.json"
+            data=json.loads(p.read_text(encoding="utf-8"))
+            data["items"].pop()
+            p.write_text(json.dumps(data,ensure_ascii=False),encoding="utf-8")
+            self.assertTrue(any("R07 evidence ledger mismatch" in e for e in validate(root)))
+
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -454,6 +454,41 @@ def validate(root: Path = ROOT) -> list[str]:
                 if item.get("status") != "provisional" or item.get("ancient_manuscript_collated") is not False or item.get("independent_review") is not False:
                     errors.append(f"R06C fake source audit: {item.get('id')}")
 
+    # R07-A: 1947 reviewed text cannot be extrapolated to unread reviews.
+    r07p = root / "02-annotations/R07-reception-claims.json"
+    r07a = root / "05-audit/R07-ASSERTION-LEDGER.json"
+    if r07p.is_file():
+        r07 = read_json(r07p).get("claims", [])
+        keys = [x.get("id") for x in r07]
+        if not r07 or len(keys) != len(set(keys)):
+            errors.append("R07 missing/duplicate claims")
+        for x in r07:
+            k = x.get("id")
+            if not isinstance(k,str) or not re.fullmatch(r"R07-C[0-9]{2}",k):
+                errors.append(f"R07 bad ID: {k}")
+            if x.get("status")!="provisional" or x.get("independent_review") is not False:
+                errors.append(f"R07 false review: {k}")
+            if not {"S101","S102"}.issubset(x.get("source_ids", [])):
+                errors.append(f"R07 Berlin witness missing: {k}")
+            if not set(x.get("source_ids", [])).issubset(source_ids):
+                errors.append(f"R07 unknown source: {k}")
+            for field in ("focus","review_locator","reviewer_claim","strongest_reading","counterpoint","revision_trigger"):
+                if not x.get(field):
+                    errors.append(f"R07 missing {field}: {k}")
+        if not r07a.is_file():
+            errors.append("R07 ledger missing")
+        else:
+            au = read_json(r07a)
+            ai = [x.get("id") for x in au.get("items", [])]
+            if set(ai)!=set(keys) or len(ai)!=len(set(ai)):
+                errors.append("R07 evidence ledger mismatch")
+            for f in ("original_Mind_fascicle_checked","other_1946_48_reviews_fulltext_read","independent_review"):
+                if au.get(f) is not False:
+                    errors.append(f"R07 fake review certification: {f}")
+            for x in au.get("items", []):
+                if x.get("status")!="provisional" or x.get("original_journal_facsimile_checked") is not False or x.get("independent_review") is not False:
+                    errors.append(f"R07 falsely certified claim: {x.get('id')}")
+
     for md in root.rglob("*.md"):
         if ".git" in md.parts:
             continue

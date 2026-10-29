@@ -10,7 +10,8 @@
 8. **R06-A·中世纪伊斯兰/犹太哲学**：[八题研究](02-annotations/R06-medieval.md) / [双向原典锚](03-comparisons/R06-MEDIEVAL-CROSSWALK.md) / [实际阅读层级](03-comparisons/R06-WITNESS-LAYERS.md)。修正Russell传译/原创性框架，区分原语言原著与英译/专业研究。
 9. **R06-B·安萨里因果论**：[三题英译原典对读](02-annotations/R06-ghazali.md) / [逐项审计](05-audit/R06B-ASSERTION-LEDGER.json)。区分火/棉花事件同现与必然因果及另一种性质变化解释。
 10. **R06-C·伊本西那阿文原典**：[七题](02-annotations/R06-avicenna.md) / [论证结构](03-comparisons/R06-AVICENNA-ARGUMENT-GRAPH.md) / [审计](05-audit/R06C-ASSERTION-LEDGER.json)。阿语编辑选页，不是古代手稿。
+11. **R07-A·柏林1947书评**：[八题](02-annotations/R07-reception.md) / [早期评论证据矩阵](03-comparisons/R07-REVIEW-WITNESS-MATRIX.md)。柏林既高度赞扬罗素又批评其编史和康德等章节；他人评论只有元数据不得赋予立场。
 
 研究正向鉴赏与批判同等重要：对罗素值得保留的解释和有力的反驳都给出论证；对错误引述、过度历史概括和不当价值外推分别处理。
 
-**阅读范围提醒**：目前共 72 张候选研究卡，不能冒充通读全书。所有核证缺口以 [TODO](00-control/TODO.md) 和访问日志为准。
+**阅读范围提醒**：目前共 80 张候选研究卡，不能冒充通读全书。所有核证缺口以 [TODO](00-control/TODO.md) 和访问日志为准。

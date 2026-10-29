@@ -911,6 +911,96 @@
       "read_scope": "al-Shifa Logic edited Arabic p68, what/is-it and whether-it-exists questions",
       "supports": "Verifiable location of the selected original-language concepts or scholarly interpretation",
       "does_not_support": "Not an ancient manuscript facsimile or complete chapter critical-text collation"
+    },
+    {
+      "id": "S101",
+      "type": "1947_Berlin_review_republished_HTML_transcription",
+      "url": "https://culturalapparatus.wordpress.com/a-history-of-western-philosophy-reviewed-by-isaiah-berlin/",
+      "access": "selected_prose_read",
+      "read_scope": "Mind 56 no.222 Apr1947 pp151–166, apparent near-full HTML transcription; read introduction, historical criticism, Aristotle, Kant, medieval, Nietzsche and conclusion",
+      "supports": "Specific Berlin praise and criticism in a third-party transcription",
+      "does_not_support": "NOT scanned original Mind issue, transcription may omit end or contain errors, no independent page-layout check"
+    },
+    {
+      "id": "S102",
+      "type": "official_1947_Berlin_bibliographic_catalogue",
+      "url": "https://isaiah-berlin.wolfson.ox.ac.uk/node/3616",
+      "access": "official_metadata_read",
+      "read_scope": "Wolfson Oxford Isaiah Berlin Online catalogue Bib.28, Mind 56 (1947) pp151–166, original review",
+      "supports": "Independent authorship/journal/date/page verification",
+      "does_not_support": "Metadata does NOT prove exact wording in copied blog"
+    },
+    {
+      "id": "S103",
+      "type": "1947_Berlin_digest_catalogue_metadata",
+      "url": "https://isaiah-berlin.wolfson.ox.ac.uk/node/3617",
+      "access": "metadata_or_abstract_only",
+      "read_scope": "Wolfson Oxford catalog Bib.28(a), abridged British Book News April1947 210–211",
+      "supports": "Distinct digest of 1947 Berlin review exists",
+      "does_not_support": "PDF digest full text NOT directly inspected; do not quote or merge with Mind original"
+    },
+    {
+      "id": "S104",
+      "type": "1946_Sabine_review_metadata",
+      "url": "https://academic.oup.com/ahr/article-abstract/51/3/485/136235",
+      "access": "metadata_or_abstract_only",
+      "read_scope": "George H. Sabine AHR 51(3) Apr1946 485–486 DOI 10.1086/ahr/51.3.485",
+      "supports": "Review date/journal/pages/author verified",
+      "does_not_support": "No review argument accessible; no position attributed to Sabine"
+    },
+    {
+      "id": "S105",
+      "type": "1946_Janzen_review_metadata",
+      "url": "https://www.cambridge.org/core/journals/american-political-science-review/article/history-of-western-philosophy-and-its-connection-with-political-and-social-circumstances-from-the-earliest-times-to-the-present-day-by-bertrand-russell-new-york-simon-and-schuster-1945-pp-xxiii-895-1500/5634155AF5265A9B23BEC16017536C7B",
+      "access": "metadata_or_abstract_only",
+      "read_scope": "Henry Janzen APSR 40(3), Jun1946 pp603–605 DOI 10.2307/1949346, abstract unavailable",
+      "supports": "Bibliography and period reception map",
+      "does_not_support": "No Janzen review full text or positive/negative claims read"
+    },
+    {
+      "id": "S106",
+      "type": "1948_Leo_Roberts_review_metadata",
+      "url": "https://www.journals.uchicago.edu/doi/10.1086/348101",
+      "access": "metadata_or_abstract_only",
+      "read_scope": "Leo Roberts Isis 38(3/4) 1948 268–270 DOI 10.1086/348101",
+      "supports": "Independent 1948 review in history-of-science venue",
+      "does_not_support": "Review paywalled; no specific opinions read"
+    },
+    {
+      "id": "S107",
+      "type": "2024_Willis_retrospective_abstract_I",
+      "url": "https://www.researchgate.net/publication/381418005_So_Good_a_Bad_Book_Russell%27s_History_of_Western_Philosophy_Part_I",
+      "access": "metadata_or_abstract_only",
+      "read_scope": "Kirk Willis Russell journal 44(1) 2024 3–44, abstract visible only, DOI10.1353/rss.2024.a929930",
+      "supports": "Modern hypothesis about wartime setting and commercial reception",
+      "does_not_support": "Not full paper; cannot assert detailed evidence or conclusions of argument"
+    },
+    {
+      "id": "S108",
+      "type": "2024_Willis_retrospective_abstract_II",
+      "url": "https://www.researchgate.net/publication/387157345_So_Good_a_Bad_Book_Russell%27s_History_of_Western_Philosophy_Part_II",
+      "access": "metadata_or_abstract_only",
+      "read_scope": "Kirk Willis Russell journal 44(2) 2024 125–164, abstract only DOI10.1353/rss.2024.a947337",
+      "supports": "Modern historical reception candidate PartII",
+      "does_not_support": "Not actual reading of full reception evidence"
+    },
+    {
+      "id": "S109",
+      "type": "2026_Wahl_reception_search_excerpt_access_denied",
+      "url": "https://mulpress.mcmaster.ca/russelljournal/article/download/4069/4493/11384",
+      "access": "metadata_or_abstract_only",
+      "read_scope": "Russell Wahl The Reception of Russell's A History of Western Philosophy indexed abstract and opening only; direct download access denied during read",
+      "supports": "Candidate comparative reception mapping across Berlin/Broad/etc",
+      "does_not_support": "No full paper read; cannot paraphrase reviewers' positions through Wahl"
+    },
+    {
+      "id": "S110",
+      "type": "modern_publisher_selected_critical_praise",
+      "url": "https://www.routledge.com/A-History-of-Western-Philosophy/Bertrand-Russell/p/book/9780415325059",
+      "access": "metadata_or_abstract_only",
+      "read_scope": "Routledge marketing excerpt of Isaiah Berlin's final praise; 1996 Routledge edition metadata",
+      "supports": "Selective reception quote in commercial edition is verifiable",
+      "does_not_support": "Promotional selection is NOT independent proof Berlin endorsed every argument in Russell"
     }
   ]
 }

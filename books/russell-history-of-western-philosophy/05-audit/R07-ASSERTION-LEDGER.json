@@ -1,0 +1,105 @@
+{
+  "batch": "R07-A",
+  "review_witness": "S101 1947 Berlin review third-party transcription",
+  "original_Mind_fascicle_checked": false,
+  "other_1946_48_reviews_fulltext_read": false,
+  "independent_review": false,
+  "items": [
+    {
+      "id": "R07-C01",
+      "status": "provisional",
+      "source_ids": [
+        "S101",
+        "S102"
+      ],
+      "reviewer_1947_transcription_read": true,
+      "original_journal_facsimile_checked": false,
+      "independent_review": false
+    },
+    {
+      "id": "R07-C02",
+      "status": "provisional",
+      "source_ids": [
+        "S101",
+        "S102"
+      ],
+      "reviewer_1947_transcription_read": true,
+      "original_journal_facsimile_checked": false,
+      "independent_review": false
+    },
+    {
+      "id": "R07-C03",
+      "status": "provisional",
+      "source_ids": [
+        "S101",
+        "S102"
+      ],
+      "reviewer_1947_transcription_read": true,
+      "original_journal_facsimile_checked": false,
+      "independent_review": false
+    },
+    {
+      "id": "R07-C04",
+      "status": "provisional",
+      "source_ids": [
+        "S101",
+        "S58",
+        "S59",
+        "S61"
+      ],
+      "reviewer_1947_transcription_read": true,
+      "original_journal_facsimile_checked": false,
+      "independent_review": false
+    },
+    {
+      "id": "R07-C05",
+      "status": "provisional",
+      "source_ids": [
+        "S101",
+        "S102",
+        "S24",
+        "S25"
+      ],
+      "reviewer_1947_transcription_read": true,
+      "original_journal_facsimile_checked": false,
+      "independent_review": false
+    },
+    {
+      "id": "R07-C06",
+      "status": "provisional",
+      "source_ids": [
+        "S101",
+        "S102",
+        "S76",
+        "S97"
+      ],
+      "reviewer_1947_transcription_read": true,
+      "original_journal_facsimile_checked": false,
+      "independent_review": false
+    },
+    {
+      "id": "R07-C07",
+      "status": "provisional",
+      "source_ids": [
+        "S101",
+        "S102",
+        "S42"
+      ],
+      "reviewer_1947_transcription_read": true,
+      "original_journal_facsimile_checked": false,
+      "independent_review": false
+    },
+    {
+      "id": "R07-C08",
+      "status": "provisional",
+      "source_ids": [
+        "S101",
+        "S102",
+        "S110"
+      ],
+      "reviewer_1947_transcription_read": true,
+      "original_journal_facsimile_checked": false,
+      "independent_review": false
+    }
+  ]
+}
