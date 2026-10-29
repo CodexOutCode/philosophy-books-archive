@@ -1,5 +1,14 @@
 # 接手说明｜当前阶段
 
+## 2026-10-29 最新断点续研｜客观义务、主观良心与特殊道德价值：Kahn2026 / Di Giulio2024
+
+- **真正新增的直接原典**：1785《奠基》[AA4:390.04–08](https://korpora.org/kant/aa04/390.html)已区分**客观合乎道德法则(C)**与**为了道德法则行动(D)**；主KG-P002 [AA4:393/397–400](https://korpora.org/kant/aa04/398.html)保留善良意志、同情、行动结果与动机不同语义。**1793《宗教》**[AA6:185–186](https://korpora.org/kant/aa06/186.html)把某行为正误的客观判断与良心是否审慎自审区分，审判异端而杀人的案例驳斥“我主观确信就能无罪”；**1797《道德形而上学》**[AA6:401](https://korpora.org/kant/aa06/401.html)明确客观义务判断可以出错，严格的主观良心判断是“我是否真作了审慎检验”，就已真正按良心行事的罪责/无罪责而言不可继续提出相同要求，另负有培养良心间接义务。**这些皆数字德文转录，AA6不是1785原版见证。**
+- **两份全文直接对照**：Samuel Kahn, [2026 Wiley开放论文](https://onlinelibrary.wiley.com/doi/full/10.1111/phin.70036)，§1–3及端注3**明确双向学者观点**`MORAL_WORTH iff (OBJECTIVELY_CONFORMS and FROM_DUTY)`，并提出AA4:393善良意志为“未编号第一命题”**候选解读**；Sara Di Giulio, [2024 Cambridge开放全文](https://www.cambridge.org/core/journals/kantian-review/article/between-faith-and-judgement-kants-dual-conception-of-moral-certainty/54EC04B2FEFEED001E87FFB5FD05075B)，§1–5把moral certainty之理性信仰与实际道德判断的审慎性分开，明确“良心不会错”**不是**“个别义务判断不可能错”。**二者都是开放HTML全文阅读，没看PDF。** Allen Wood2014只有Oxford正式章节摘要，**不是全文**，主张还有其它有道德意义的价值不能全部等同特殊`moral worth`。
+- 已提交[学说反方与原典审计](../05-audit/CONSCIENCE-OBJECTIVE-ERROR-BLAME-MORAL-WORTH-DI-GIULIO-2024.md)、在[个人义务模型](../03-comparisons/INDIVIDUAL-REASONS-CONTRACT-VIRTUE-MORAL-WORTH-2026.json)新建`conscience_subreview_2024`的**8个C×D×审慎 Q情境**（罪责不能由此三个条件直接自动输出），并升级[离线验证器](../05-audit/validate_individual_reason_sources_2026.py)以防删节点、错误预测Kahn解释、把无责=值得称赞等；G-B2和R-B2旧第四轮均挂此专题，父验证器同样**缺失即报告失败**。
+- 上一批尚未完全同步的[Kahn2026与契约/角色分离研究](../05-audit/INDIVIDUAL-REASON-SOURCES-PROMISE-ROLE-BENEFICENCE-KAHN-2026.md)及其**20命题逻辑、17反例、10分级源、8OPEN桥**已提交并接父证明模型；[KG-P002译注](../02-annotations/pilot/KG-P002-duty-and-moral-worth.md)已新增“AA4:393未编号第一命题候选”且不是康德本人编号。与之前的[Mellor/Asker集体义务模型](../05-audit/COLLECTIVE-RESCUE-NO-TRANSMISSION-MELLOR-ASKER-2025.md)衔接，不让`组织指派/契约已成立/可信合作/真诚自认有义务/特殊道德价值`互相短路。
+- **不变事项**：研究状态仍首轮7/7、二轮4/7、三轮3/7、四轮2/7、**独立哲学验收0/7**；1785首印原版图证未核、V-008印80两边仍D1；PR#38 Draft，**禁止Actions/CI、不合并**。本轮检查以直接读远端JSON和JS真值／状态约束为准，**不声称完整repo Python已运行**。下一连续链条：有主观良心而客观错的人如何区别可归责自欺与无可归责误判；Kahn与Kerstein对错误行动道德价值的争论是否因“从义务”含义不同造成，回接AA4:390 / 4:393–400且保留G₂为OPEN。
+
+
 ## 2026-10-29 最新断点续连｜个人行动义务来源：契约法权、角色、配合理由、仁爱与道德动机
 
 - **原典最大收获**：[AA6:220.01–37](https://korpora.org/kant/aa06/220.html)德文明确区分**契约守诺的法权义务**（可有外部强制）和**出于义务守诺的伦理动机**；契约履行也不能与无指定受益人的仁爱行善归作同一种外在立法。另直接读[AA6:448](https://korpora.org/kant/aa06/448.html)尊重/仁爱、值得称许不等于可任选、不得羞辱受助者；[AA6:454](https://korpora.org/kant/aa06/454.html)不许以我的幸福观强迫他人；[AA6:401](https://korpora.org/kant/aa06/401.html)可客观误判义务。**这全部是1797后期文字的学院版转录，不是1785原印影像。**
