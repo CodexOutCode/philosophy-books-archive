@@ -165,3 +165,15 @@ Noller（2025）[出版社公开8页正式节选](https://assets.cambridge.org/9
 - **398.20–27**：即使同情被自己的痛苦湮没，只要仍有帮助他人的能力，行动者仍可从义务出发帮助。研究注：真正行动`ACT`、依义务`FROM_DUTY`、救援类型`DUTY_KIND`、此刻务必采取行动`O_T`、对某个受助者的请求权`CLAIM`是**五个不同判断**，不能互相直接当作等价或替换验收指标。
 - **跨文边界**：AA4:424将义务类型与普遍化时的“构想矛盾/意愿矛盾”相关联；Hope2026《In Defense of (Kantian) Imperfect Duty》大学仓库公开已接受稿§1与§3–5对`DUTY_KIND vs O_T vs CLAIM`作强哲学解释；**Hope2026原作者完整可检索接受稿已核，另有PDF页图查看**，但不是康德1785年文本证人。进一步参见[救助实例与人格权利专项](../../05-audit/RESCUE-TOKEN-DIRECTEDNESS-HOPE-DUINDAM-GALVIN-2026.md)。
 - **不虚增分母**：AA4:398本来就在KG-P002首轮范围；加入此批判性译注不代表P002的所有论证获得独立哲学验收，也不是为主试验新增一页。保持1785初版未看图像、V-008未取双边D3、四轮原有计数不变。
+
+## 2026-10-29 研究附注｜Kahn2026：康德未明确列出的“第一命题”可以是AA4:393的善良意志吗？
+
+**前提**：[AA4:393](https://korpora.org/kant/aa04/393.html)“唯一无条件善是善良意志”；[AA4:397](https://korpora.org/kant/aa04/397.html)通过`Pflicht`引入这种意志；[AA4:398.08–27](https://korpora.org/kant/aa04/398.html)区分`pflichtmäßig`与`aus Pflicht`；[AA4:400](https://korpora.org/kant/aa04/400.html)重视意志的原则而不是期望结果。上述均为**学院版德文数字转录**，仍不能绕过1785初版图证或P002原有译文/术语审核。
+
+**2026最新原创解释**：Samuel Kahn, “[The Motive of Duty and Kantian Moral Worth](https://onlinelibrary.wiley.com/doi/full/10.1111/phin.70036),” *Philosophical Investigations* 49(4) (2026):349–361，DOI 10.1111/phin.70036；**确实通读Wiley开放HTML论文§1–3及关键反方，未见PDF图像**。提出可将AA4:393的`GOOD_WILL_UNCONDITIONALLY_GOOD`视为康德**没有明确列号的第一命题的学者候选**，由“出于义务是善良意志在行动中的实例”说明道德价值，随后才讨论准则如何普遍化。**其原话是学术重构的可能性，既不是康德自己列号，也未完成G₂规范权威的演绎。**
+
+**真正的反方压力**：不能只靠动机“较可靠、较稳定、较平等可及、主观有义务意识”推出其**客观**特殊道德价值。康德后期[AA6:401.04–15](https://korpora.org/kant/aa06/401.html)明确人对客观“是不是义务”的判断可能有误，因此从`BELIEVES_DUTY`不能推`OBJECTIVELY_CONFORMS_TO_DUTY`；在Kahn的解释里，某行为**出于义务且真正合乎义务**与只靠主观良心相信则必须分别审。且`DUTY_MOTIVE`可与现实有效帮助/守诺并行，但后者本身不暴露内心动机。
+
+**译注与验收**：建议正式术语图新增`无条件善的善良意志`、`行动出于义务`、`客观合乎义务`、`误以为有义务`、`道德价值`五个独立节点；“第一命题的起点=393页”仅挂**Kahn2026解释候选、强反方待审**状态。不要在任何1785自译中写“Kant明文第一命题是……”；更不能用`逻辑夹具通过`当作“本样本哲学独立审核通过”。
+
+参见[个体理由、契约法权与道德价值研究](../../05-audit/INDIVIDUAL-REASON-SOURCES-PROMISE-ROLE-BENEFICENCE-KAHN-2026.md)及[20条机读推论](../../03-comparisons/INDIVIDUAL-REASONS-CONTRACT-VIRTUE-MORAL-WORTH-2026.json)。
