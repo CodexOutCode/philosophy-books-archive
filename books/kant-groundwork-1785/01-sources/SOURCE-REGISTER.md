@@ -524,6 +524,23 @@
 - [AA6:401.03–20](https://korpora.org/kant/aa06/401.html)客观“这件事是否义务”的判断可错；反身“我是否确实提交给实践理性审查”的主观判断按康德严格用法不能错，真正依良心行事就**罪责/无罪责层面**不得额外要求；同时有培养良心与澄清义务认识的间接要求。由此**“本人宣称良心无愧”并不自动证明客观正确、道德价值或免去对受害者的某种补救要求**。
 - [AA4:390.04–08](https://korpora.org/kant/aa04/390.html)早在1785《奠基》前言就提出**客观合于法则且出于法则**两者要求；Kahn2026§1及其端注3把`W iff (C and D)`作为**本人明示解释**。本工作台仍在进行第Ⅰ部分AA4:393–400的微试验，前言390及两本后书只是跨文校验，不扩正式试验页和通过数。
 
+### K-SEC-45｜Julio Esteves2024：演绎是否真循环及有限理性意志为什么受命令（葡语期刊原文）
+
+- Julio Esteves, “[A dedução do imperativo categórico na Fundamentação III: uma Auseinandersetzung](https://periodicos.sbu.unicamp.br/ojs/index.php/kant/article/view/8678829),” *Kant e-prints* 19 (2024):e024009，2024-12-31发表，DOI **10.20396/kant.v19i00.8678829**。[出版社原始PDF](https://periodicos.sbu.unicamp.br/ojs/index.php/kant/article/download/8678829/35557/185873)实际**取得可检索/提取的22页葡萄牙文文本**；核读自由意义/立法意志与执行意志区别、尤其PDF印14–21。网页截图工具对PDF页0/11/19/20多次超时，**没有取得视觉页图**，不得称PDF截图页核或已完成逐字校译。
+- 作者针对Borges/Flora2023的《奠基》第Ⅲ部分解释，否认AA4:450的“循环嫌疑”必然是两个方向互相证明的**形式循环**；更实在的难题在于：自由的纯意志自律与道德律虽相联，为何意志不完美的**有限理性者**仍面对`Sollen`而不是圣洁意志的`Wollen`？区分外部行动自由、内部意志自由、`Wille`立法与`Willkür`执行，不能在1785原页无证时把后期术语区分当作者在该页已定型。
+- 本工作台对此**不是宣布没有任何规范乞题**：即使并非双向前提循环，还须正面解释理知立场对有限者的**无条件命令权威G₂**。与Saunders不同，Esteves更直接关心有限意志的命令形式。[三方对照报告](../05-audit/GIII-DEDUCTION-TARGET-ESTEVES-SAUNDERS-STICKER-2026.md)。
+
+### K-SEC-46｜Joe Saunders《Some hope for Kant's Groundwork III》2024：自由的实践正当性不等于道德律全面演绎
+
+- Joe Saunders, “[Some hope for Kant’s Groundwork III](https://www.tandfonline.com/doi/full/10.1080/0020174X.2021.1997798),” *Inquiry* **67(9)** (2024):2902–2929，DOI **10.1080/0020174X.2021.1997798**，**2021-12-06网络先发、2024纸本文献卷期**。本轮**出版社可搜索结果返回大量原作者正文摘录、方法框架与§7结论**；但直接打开出版社全文返回403，Durham机构库页面也403，故证据级为**出版商原文索引长段**，**不是已独立打开全篇HTML／PDF读完**。
+- 作者重构`理性意志→自由意志→处在道德法则下`，尝试回应“理性主体是否真有意志”与“自由一词在两前提间是否偷换”两项异议；其结论明确**不把自己解读成从零证明道德法则的权威**，而是捍卫我们实践上以自由主体自视的正当性。由此不许将其“自由论较有希望”标为G₂已获哲学证明。Saunders也与Slater/Sticker合著2024不完全义务文章，同一作者跨研究不算无关独立见证。
+- 相关独立原作者反方：Sticker2014 *Hegel Bulletin* [Cambridge开放HTML](https://www.cambridge.org/core/journals/hegel-bulletin/article/how-can-common-rational-capacities-confirm-the-correctness-of-the-deduction-in-groundwork-iiiand-why-does-it-matter/19E1BA13EF4EF015FD749C2218C3C2F5)早已记[K-SEC-18](#k-sec-18martin-sticker-2014奠基第三部分中的普通理性确认与恶棍例证开放全文)（不要重复计新学者全文）：理性较高价值/恶棍愿望对演绎只能局部确认，尚未证明无条件优先性。本轮增加[14形式关系/12反例的不同目标模型](../03-comparisons/GIII-DEDUCTION-TARGET-COMPETING-INTERPRETATIONS-2026.json)。
+
+### K-PRI-27｜AA4:447–461：同书第三部分的文本证据≠扩展第一部分试验
+
+- [AA4:447.01–24](https://korpora.org/kant/aa04/447.html)自由意志/道德律相互性与`synthetischer Satz`仍需第三中介；[AA4:448.04–22](https://korpora.org/kant/aa04/448.html)在自由理念下行动的理性者可在**实践上**视作自由，非理论上证实本体自由；[AA4:449.07–22](https://korpora.org/kant/aa04/449.html)追问“为什么我须服从？”；[AA4:450.18–34](https://korpora.org/kant/aa04/450.html)明文说明循环嫌疑与可能的另一立场；[AA4:453–454](https://korpora.org/kant/aa04/454.html)双立场与有限主体之`Sollen`；[AA4:459](https://korpora.org/kant/aa04/459.html)经验无法解释自由本身机制；[AA4:461.07–22](https://korpora.org/kant/aa04/461.html)关于实践上的确信足够但不能理论认识自由机制的界限。
+- **所有AA4仅学院版德文数字转录，既非1785原印本页图，也不是1786第80印页两个版本D3**。此处第Ⅲ部分只为R-B2/G-B2原有`G₂`证明负担提供旁证，不加入AA4:393–400微试验分母、主图译文或虚拟第五轮。“理性自由的实践权利”“对有限者的命令”“无条件规范优先性”“出于义务的道德价值”**分别验收**。
+
 ## 来源登记规则
 
 每条来源必须登记作者/题名/年份、版本、合法访问方式、实际阅读层级、实际页码或段落、支持/反对的具体命题、引用链、外推限制和未核实字段。原典证明“康德在此处写了什么”，不自动证明该论证有效；摘要与书目元数据不等于全文阅读。
