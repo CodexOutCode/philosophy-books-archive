@@ -111,11 +111,11 @@
     },
     {
       "id": "SURGERY_PATCH_ONLY",
-      "scenario": "Mellor SLICE AND PATCH adapted toy world",
+      "scenario": "Mellor SLICE AND PATCH adapted toy world; even patching alone causes agonizing harm under source stipulation",
       "actor_part": false,
       "other_part": true,
       "patient_survives": false,
-      "additional_agonizing_harm": false,
+      "additional_agonizing_harm": true,
       "group_plan_beneficial": true,
       "experiment_only": true
     },
