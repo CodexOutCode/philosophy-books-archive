@@ -380,6 +380,32 @@
 - [AA6:390.04–12](https://korpora.org/kant/aa06/390.html)：义务准则、不指定每次行动，具体`wie und wie viel`的`latitudo`，也禁止按任意偏好例外；[AA6:393.11–35](https://korpora.org/kant/aa06/393.html)：实际`Wohlthun`需牺牲而须顾自己`wahre Bedürfnisse`，允许不定的程度；[AA6:452.01–09、23–32](https://korpora.org/kant/aa06/452.html)：空泛愿望与行动中的`praktisches Wohlwollen`区分；[AA6:453.01–15、17–33](https://korpora.org/kant/aa06/453.html)：无需回报的施助、避免使受助者屈从；[AA6:433脚注](https://korpora.org/kant/aa06/433.html)对己德性义务应用中的误差与恶习有区别，**跨到援助案例不得无桥假定完全同一**。
 - **全部只是学院版在线德文数字转录**，是1797《道德形而上学》后期论述、并非1785《奠基》初版影像；V-008双版印80图像仍未实际读取，维持D1。详见[时间维度审计](../05-audit/BENEFICENCE-DIACHRONIC-GOLDEN-OPPORTUNITIES-GALVIN-PORTMORE.md)、[机读证据模型](../03-comparisons/BENEFICENCE-TEMPORAL-OPPORTUNITIES-2026.json)。
 
+### K-SEC-31｜Simon James Hope2026正式接受稿全文：不完全义务/必须救助实例/受助者请求权三分
+
+- Simon James Hope, “In Defense of (Kantian) Imperfect Duty,” *Journal of Moral Philosophy* (online **2026-06-30**), DOI [10.1163/17455243-bja10186](https://doi.org/10.1163/17455243-bja10186)。实际读取[英国斯特灵大学大学机构库作者正式已接受稿，38数字页PDF](https://www.storre.stir.ac.uk/handle/1893/38336)的可检索文本§1–5关键段落，并**目视PDF索引1、23、27页**；这是已接受版本（AM），**不是逐页核对的终刊排版PDF**。机构库注明CC BY4.0。
+- **证据可直接支持**：作者区分康德AA4:424的构想/意愿矛盾与后世“重要/不重要”“积极/消极”“Recht/德性”等不同划分。§3（印22–24）认为某个**不完全义务之个别实例**可以在某次救援成为“不可省略的要求”，但不因此把该义务类型改为“完全义务”。§4–5（印27–34）质疑由这次必须施救自动推“特定受助者对特定救援者有严格请求权”；也承认其`time-general`实践判断链是一项可争论的前提。作者自述其主要是**哲学性辩护**，不能将现代解释全归给康德1785逐字文本。
+- 读到全文**不代表哲学证明被独立接受**；Hope曾发表其他相关论文，不能误作完全独立见证的额外票数。[完整对抗审计](../05-audit/RESCUE-TOKEN-DIRECTEDNESS-HOPE-DUINDAM-GALVIN-2026.md)。
+
+### K-SEC-32｜Guus Duindam2025：施助准则何以在特定场景成为必须救人（仅实质索引片段）
+
+- Duindam, “[On the Doctrine of Elements and the Demands of Kantian Virtue](https://www.degruyterbrill.com/document/doi/10.1515/kant-2025-2018/html),” *Kant-Studien* 116(3) (2025):328–349, DOI 10.1515/kant-2025-2018。**2026-10-29额外检出出版商搜索引擎含“easy rescue”与`duty/obligation`关系的较长实质原作者段落**，但文章直开仍返回405，故阅读等级**搜索索引片段而非全文**，不把更多内容当作已读正文。
+- 索引明确提出`义务`是持续采纳他人幸福的概括准则，`个别义务实例`是该义务面对具体情境的实施；当拒绝低成本紧急救援将等于暂时放弃仁爱准则时，仍会产生一次必须施救的行为（不需重分类为完全义务）。他引述Pinheiro Walla对“裁量空间在某些场合缩小”的解释。**此时最缺失的是证明“不救＝放弃准则”的情境桥**，不可拿术语`easy`作为证明本身。
+
+### K-SEC-33｜Robert N. Johnson2010／2011：对他人的义务≠特定对象可主张的援助权
+
+- Robert N. Johnson, “[Duties to and regarding others](https://www.cambridge.org/core/books/abs/kants-metaphysics-of-morals/duties-to-and-regarding-others/A4960F938427C029578E4915A943FAA8),” in *Kant’s Metaphysics of Morals: A Critical Guide*, ch10, pp192–209，**2010纸本**、**2011-01-10 Cambridge上线**，编者Lara Denis，DOI 10.1017/CBO9780511763250.011。**实际阅读级别：官方章节Summary/Introduction小段，非整章**。
+- 其明确提出通常任何特定受助者**未必**对特定援助人拥有可主张的援助权，虽然行动者有持续促进他人幸福的德性义务；极端遗弃个案可能成为没有采纳仁爱目的的决定性证据，普通一个被漏助的人不能无条件据此推断。它为Hope2026“must-act vs directed right”提供**独立概念压力**，而不是实质哲学独审通过。
+
+### K-SEC-34｜Emilian Mihailov2025开放全文：救援行为要求与实施有效性的分层
+
+- Emilian Mihailov, “[Enlightened Beneficence: A Kantian Alternative to Effective Altruism](https://link.springer.com/article/10.1007/s11158-025-09727-w),” *Res Publica* 31(4) (2025):781–799, DOI 10.1007/s11158-025-09727-w。**实际读取Springer全文开放HTML主要节及结论，尚未目视PDF页图**。
+- 作者区分对全部人生助人支出的**绝对最大化**与考虑有限资源、干预效果的**相对有效性**；除了福利还强调人的**能动性/人格尊重**及证据导向援助。此法是对救助`METHOD`的建设性解释，**不是已经证明“此刻必须救助”的形式化道德桥**。不得把单一援助人数或捐赠金额当作客观道德价值的充分指标。
+
+### K-PRI-21｜主试验AA4:398.08–27回归：第一次明确把助人义务与行为道德价值区别重新连接
+
+- **学院版德文数字转录**[AA4:398.08–27](https://korpora.org/kant/aa04/398.html)已重新核读：`Wohlthätig sein, wo man kann, ist Pflicht`，随后分别讨论`pflichtmäßig`（符合义务）、`aus Neigung`（出于倾向）与`aus Pflicht`（出于义务）。主试验译注[KG-P002](../02-annotations/pilot/KG-P002-duty-and-moral-worth.md)已补实际文本对应并修复原先四处大写`/Kant/`路径问题。
+- 同时核[AA4:424.01–14](https://korpora.org/kant/aa04/424.html)完美/不完美义务的**矛盾类型**，不能把一次紧急救援必要性自动解释成整类义务“变成完全义务”。**AA4页仍是数字转录，不是1785初版影像；印80 V-008双边D3仍未取得，KG-P002并未因此额外完成一页或哲学验收。**
+
 ## 来源登记规则
 
 每条来源必须登记作者/题名/年份、版本、合法访问方式、实际阅读层级、实际页码或段落、支持/反对的具体命题、引用链、外推限制和未核实字段。原典证明“康德在此处写了什么”，不自动证明该论证有效；摘要与书目元数据不等于全文阅读。
