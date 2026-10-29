@@ -506,6 +506,24 @@
 - **1797后期另书、仅学院版数字德文**：[AA6:220.01–37](https://korpora.org/kant/aa06/220.html)明文称契约承诺履行为**法权义务**，可有外部强制；仅为义务而履行则属于**内在伦理立法**，与仁爱行善不可一概归同类。[AA6:401.03–15](https://korpora.org/kant/aa06/401.html)人的客观义务判断可误，不等于良心主观审查也可“犯同一错误”。[AA6:448.10–26](https://korpora.org/kant/aa06/448.html)爱/尊重、应得/值得赞誉的分层；[AA6:454.02–27](https://korpora.org/kant/aa06/454.html)援助范围与受助者自身幸福观的限制。
 - **版本风险**：AA6均是**1797**，不是本项目1785/1786双版的任何印页影像；AA4仍为**学院版转录**，非1785原印页D3。本轮没有核实初/二版印80 V-008影像，仍D1。**法律承诺与仁爱义务的界线不因此成为G₂规范权威的证明**。
 
+### K-SEC-43｜Sara Di Giulio2024：认真判断（良心）不保证客观行为正确
+
+- Sara Di Giulio, “[Between Faith and Judgement: Kant’s Dual Conception of Moral Certainty](https://www.cambridge.org/core/journals/kantian-review/article/between-faith-and-judgement-kants-dual-conception-of-moral-certainty/54EC04B2FEFEED001E87FFB5FD05075B),” *Kantian Review* **29(2)** (2024):187–207，2024-03-11 online, DOI **10.1017/S1369415424000025**。**已直接阅读Cambridge开放HTML全文§1–5主要段落，包括§3 conscience、certainty 与反probabilism分析；未目视PDF页图**。
+- 该文区分两种历史语境中都叫`moral certainty`的概念：（1）第一批判中有关上帝/来世的**理性信仰**之确定性；（2）具体道德判断中**实在审慎而无自欺的良心/反身检查**。作者明确指出康德**不声称具体行动判断必然正确**；判断做什么本身是否正确的是理解力/实践理性，良心要审自己的判决程序是否严肃诚实。**不能将“良心不犯错”读作“人从不误判客观道德要求”，也不能从真诚无责推出行为有康德意义的特殊道德价值**。
+- 主原典[《宗教》AA6:185–186](https://korpora.org/kant/aa06/186.html)（1793）有`quod dubitas ne feceris`与宗教审判者案例；后期[《道德形而上学》AA6:401](https://korpora.org/kant/aa06/401.html)（1797）明确`objektives Urteil`可能有误、良心的`subjektives Urteil`指自己是否曾认真审判，且真正依良心行动与归责问题相联。**两书年份不同，均不是1785《奠基》的原印影像，也不能拿来直接完成G₂义务根据**。
+- 参见[错误但审慎的行动、归责与道德价值专项](../05-audit/CONSCIENCE-OBJECTIVE-ERROR-BLAME-MORAL-WORTH-DI-GIULIO-2024.md)及[8个主观审慎×客观正确×动机候选情境](../03-comparisons/INDIVIDUAL-REASONS-CONTRACT-VIRTUE-MORAL-WORTH-2026.json)。
+
+### K-SEC-44｜Allen W. Wood2014：特殊道德价值≠善行全部道德价值（仅出版社摘要）
+
+- Allen W. Wood, “[Moral Worth, Merit, and Acting from Duty](https://academic.oup.com/book/11801/chapter-abstract/160864001),” in *The Free Development of Each* (Oxford University Press, 2014), pp13–39, DOI **10.1093/acprof:oso/9780199685530.003.0001**。**本轮仅Oxford正式章节摘要；未取得全章文本或PDF**。
+- 摘要区分`moral worth`这种**善良意志的特殊价值**与符合义务、其他道德上有价值的状态、德性/功绩，并提醒不该把Kant读成“出于同情的善行一文不值”。对Kahn2026§3“特殊道德价值从善良意志导出”的关系是**可能支持又可能竞争**的不同解释；在取得整章之前不能替他承诺Kahn的`W iff C∧D`观点。
+
+### K-PRI-26｜《宗教》1793 AA6:185–186＋《德性论》1797 AA6:401的非同义判断
+
+- [AA6:185.23–25](https://korpora.org/kant/aa06/185.html)谨慎原则`quod dubitas, ne feceris`；[AA6:186.01–20](https://korpora.org/kant/aa06/186.html)理解力/理性判断行为是正是错，良心审自己是否真正审慎行使判断；[AA6:186.21–37](https://korpora.org/kant/aa06/186.html)宗教审判者自称义务却不应对无辜者进行不可挽回的伤害（宗教审判者案例）。**这两页属于《宗教》1793年，不是1797《道德形而上学》，更不是1785《奠基》影像**。
+- [AA6:401.03–20](https://korpora.org/kant/aa06/401.html)客观“这件事是否义务”的判断可错；反身“我是否确实提交给实践理性审查”的主观判断按康德严格用法不能错，真正依良心行事就**罪责/无罪责层面**不得额外要求；同时有培养良心与澄清义务认识的间接要求。由此**“本人宣称良心无愧”并不自动证明客观正确、道德价值或免去对受害者的某种补救要求**。
+- [AA4:390.04–08](https://korpora.org/kant/aa04/390.html)早在1785《奠基》前言就提出**客观合于法则且出于法则**两者要求；Kahn2026§1及其端注3把`W iff (C and D)`作为**本人明示解释**。本工作台仍在进行第Ⅰ部分AA4:393–400的微试验，前言390及两本后书只是跨文校验，不扩正式试验页和通过数。
+
 ## 来源登记规则
 
 每条来源必须登记作者/题名/年份、版本、合法访问方式、实际阅读层级、实际页码或段落、支持/反对的具体命题、引用链、外推限制和未核实字段。原典证明“康德在此处写了什么”，不自动证明该论证有效；摘要与书目元数据不等于全文阅读。
