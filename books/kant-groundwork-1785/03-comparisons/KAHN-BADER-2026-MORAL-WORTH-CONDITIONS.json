@@ -1,0 +1,473 @@
+{
+  "schema_version": "0.1",
+  "unit_id": "KG-P002",
+  "status": "KAHN_BADER_RIVAL_OPEN_NO_INDEPENDENT_PHILOSOPHICAL_ACCEPTANCE",
+  "scope": "AA4:393-400_original_P002_with_AA4:390_preface_and_AA6:401_1797_only",
+  "src": [
+    {
+      "id": "KANT_AA4_390",
+      "year": 1785,
+      "tier": "online_Akademie_German_transcript_not_1785_facsimile",
+      "url": "https://korpora.org/kant/aa04/390.html",
+      "evidence": "morally good conformity to law not enough; must for the sake of law"
+    },
+    {
+      "id": "KANT_AA4_393",
+      "year": 1785,
+      "tier": "online_Akademie_German_transcript_not_1785_facsimile",
+      "url": "https://korpora.org/kant/aa04/393.html",
+      "evidence": "only good will unconditionally good, no first proposition number supplied"
+    },
+    {
+      "id": "KANT_AA4_397_398",
+      "year": 1785,
+      "tier": "online_Akademie_German_transcript_not_1785_facsimile",
+      "url": "https://korpora.org/kant/aa04/398.html",
+      "evidence": "method focuses on conforming actions and distinguishes duty motivation from inclination"
+    },
+    {
+      "id": "KANT_AA6_401",
+      "year": 1797,
+      "tier": "1797_later_Akademie_German_transcript_not_1785_facsimile",
+      "url": "https://korpora.org/kant/aa06/401.html",
+      "evidence": "objective duty judgement can err, subjective reflective conscience different"
+    },
+    {
+      "id": "KAHN_2026",
+      "author": "Samuel Kahn",
+      "year": 2026,
+      "online": "2026-08-13",
+      "doi": "10.1111/phin.70036",
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/phin.70036",
+      "tier": "Wiley_publisher_open_full_HTML_sections_1_to_3_not_PDF",
+      "evidence": "candidate unlabelled first proposition is good will; moral worth iff from duty and objectively conforming, in his contested interpretation"
+    },
+    {
+      "id": "BADER_2026",
+      "author": "Ralf M. Bader",
+      "online": "2025-12-16",
+      "print_year": 2026,
+      "doi": "10.1017/9781009292030.011",
+      "url": "https://www.cambridge.org/core/books/law-and-morality-in-kant/morality-legality-and-luck/DD1C9E4FBE7E0DBFAE3F168DBE8787DB",
+      "tier": "Cambridge_open_book_chapter_HTML_sections_7_1_to_7_4_not_PDF",
+      "evidence": "good Gesinnung fundamental will plus from duty required for signatory action worth; bad Gesinnung can duty tie-break"
+    }
+  ],
+  "terms": {
+    "C": "action objectively conforms to duty independent of the actor's opinion",
+    "F": "motivating reason includes recognition of duty, not necessarily primary deep priority",
+    "G": "fundamental good Gesinnung gives moral law ultimate priority over self-love",
+    "O": "beneficial actual outcome or contract success, does not disclose inner worth",
+    "S": "sincere belief that a behavior ought to be done, may be mistaken about objective duty",
+    "KW": "Kahn-contested action moral worth output, not Kant's directly verified predicate",
+    "BW": "Bader-contested action moral worth output, not automatically same as KW",
+    "KAX": "separate Kahn interpretive sufficiency premise, not derivable from C and F",
+    "KNEC": "separate interpretive requirement of objective conformity for KW",
+    "BAX": "separate Bader interpretive sufficiency premise for G and F",
+    "BADER_RIGHT": "Bader's disputed internal theory that good Gesinnung guarantees conformity",
+    "G2": "noncircular objective categorical authority not proved by any moral worth output"
+  },
+  "cases": [
+    {
+      "id": "DUTIFUL_CONTRACT_SELF_INTEREST",
+      "kind": "research_thought_experiment_no_real_mindreading",
+      "C": true,
+      "F": false,
+      "G": null,
+      "O": true,
+      "S": null,
+      "Kahn": "no special action moral worth",
+      "Bader": "no special action moral worth"
+    },
+    {
+      "id": "RIGHT_HELP_GOOD_WILL",
+      "kind": "research_thought_experiment_no_real_mindreading",
+      "C": true,
+      "F": true,
+      "G": true,
+      "O": true,
+      "S": true,
+      "Kahn": "candidate positive",
+      "Bader": "candidate positive"
+    },
+    {
+      "id": "BAD_GESINNUNG_DUTY_TIE_BREAK",
+      "kind": "research_thought_experiment_no_real_mindreading",
+      "C": true,
+      "F": true,
+      "G": false,
+      "O": true,
+      "S": true,
+      "Kahn": "positive on C&F iff",
+      "Bader": "negative on G&F iff"
+    },
+    {
+      "id": "SINCERE_MISTAKEN_HELP",
+      "kind": "research_thought_experiment_no_real_mindreading",
+      "C": false,
+      "F": true,
+      "G": null,
+      "O": false,
+      "S": true,
+      "Kahn": "negative if C necessary",
+      "Bader": "unresolved G; Bader G->C conflicts if G assumed true"
+    },
+    {
+      "id": "LATENT_GOOD_WILL",
+      "kind": "research_thought_experiment_no_real_mindreading",
+      "C": true,
+      "F": false,
+      "G": true,
+      "O": true,
+      "S": true,
+      "Kahn": "no special action worth",
+      "Bader": "good agent will has worth, action lacks it"
+    },
+    {
+      "id": "OBSERVED_SUCCESS_UNKNOWN_MOTIVE",
+      "kind": "research_thought_experiment_no_real_mindreading",
+      "C": null,
+      "F": null,
+      "G": null,
+      "O": true,
+      "S": null,
+      "Kahn": "not inferable",
+      "Bader": "not inferable"
+    }
+  ],
+  "logic_fixtures": [
+    {
+      "id": "WB1",
+      "premises": [
+        "C"
+      ],
+      "conclusion": "F",
+      "expected_entails": false,
+      "countervaluation": {
+        "C": true,
+        "F": false
+      }
+    },
+    {
+      "id": "WB2",
+      "premises": [
+        "F"
+      ],
+      "conclusion": "C",
+      "expected_entails": false,
+      "countervaluation": {
+        "F": true,
+        "C": false
+      }
+    },
+    {
+      "id": "WB3",
+      "premises": [
+        "C",
+        "F"
+      ],
+      "conclusion": "G",
+      "expected_entails": false,
+      "countervaluation": {
+        "C": true,
+        "F": true,
+        "G": false
+      }
+    },
+    {
+      "id": "WB4",
+      "premises": [
+        "C",
+        "F"
+      ],
+      "conclusion": "KW",
+      "expected_entails": false,
+      "countervaluation": {
+        "C": true,
+        "F": true,
+        "KW": false
+      }
+    },
+    {
+      "id": "WB5",
+      "premises": [
+        "C",
+        "F",
+        "KAX",
+        "(C & F & KAX) -> KW"
+      ],
+      "conclusion": "KW",
+      "expected_entails": true,
+      "conditional_only": true
+    },
+    {
+      "id": "WB6",
+      "premises": [
+        "KW"
+      ],
+      "conclusion": "F",
+      "expected_entails": false,
+      "countervaluation": {
+        "KW": true,
+        "F": false
+      }
+    },
+    {
+      "id": "WB7",
+      "premises": [
+        "KW",
+        "KNEC",
+        "(KW & KNEC) -> C"
+      ],
+      "conclusion": "C",
+      "expected_entails": true,
+      "conditional_only": true
+    },
+    {
+      "id": "WB8",
+      "premises": [
+        "G"
+      ],
+      "conclusion": "F",
+      "expected_entails": false,
+      "countervaluation": {
+        "G": true,
+        "F": false
+      }
+    },
+    {
+      "id": "WB9",
+      "premises": [
+        "G",
+        "F"
+      ],
+      "conclusion": "BW",
+      "expected_entails": false,
+      "countervaluation": {
+        "G": true,
+        "F": true,
+        "BW": false
+      }
+    },
+    {
+      "id": "WB10",
+      "premises": [
+        "G",
+        "F",
+        "BAX",
+        "(G & F & BAX) -> BW"
+      ],
+      "conclusion": "BW",
+      "expected_entails": true,
+      "conditional_only": true
+    },
+    {
+      "id": "WB11",
+      "premises": [
+        "F",
+        "C"
+      ],
+      "conclusion": "BW",
+      "expected_entails": false,
+      "countervaluation": {
+        "F": true,
+        "C": true,
+        "BW": false
+      }
+    },
+    {
+      "id": "WB12",
+      "premises": [
+        "O"
+      ],
+      "conclusion": "C",
+      "expected_entails": false,
+      "countervaluation": {
+        "O": true,
+        "C": false
+      }
+    },
+    {
+      "id": "WB13",
+      "premises": [
+        "O"
+      ],
+      "conclusion": "F",
+      "expected_entails": false,
+      "countervaluation": {
+        "O": true,
+        "F": false
+      }
+    },
+    {
+      "id": "WB14",
+      "premises": [
+        "S"
+      ],
+      "conclusion": "C",
+      "expected_entails": false,
+      "countervaluation": {
+        "S": true,
+        "C": false
+      }
+    },
+    {
+      "id": "WB15",
+      "premises": [
+        "S"
+      ],
+      "conclusion": "G",
+      "expected_entails": false,
+      "countervaluation": {
+        "S": true,
+        "G": false
+      }
+    },
+    {
+      "id": "WB16",
+      "premises": [
+        "C"
+      ],
+      "conclusion": "O",
+      "expected_entails": false,
+      "countervaluation": {
+        "C": true,
+        "O": false
+      }
+    },
+    {
+      "id": "WB17",
+      "premises": [
+        "KW"
+      ],
+      "conclusion": "BW",
+      "expected_entails": false,
+      "countervaluation": {
+        "KW": true,
+        "BW": false
+      }
+    },
+    {
+      "id": "WB18",
+      "premises": [
+        "BW"
+      ],
+      "conclusion": "KW",
+      "expected_entails": false,
+      "countervaluation": {
+        "BW": true,
+        "KW": false
+      }
+    },
+    {
+      "id": "WB19",
+      "premises": [
+        "G"
+      ],
+      "conclusion": "G2",
+      "expected_entails": false,
+      "countervaluation": {
+        "G": true,
+        "G2": false
+      }
+    },
+    {
+      "id": "WB20",
+      "premises": [
+        "C",
+        "F"
+      ],
+      "conclusion": "G2",
+      "expected_entails": false,
+      "countervaluation": {
+        "C": true,
+        "F": true,
+        "G2": false
+      }
+    },
+    {
+      "id": "WB21",
+      "premises": [
+        "G",
+        "F"
+      ],
+      "conclusion": "C",
+      "expected_entails": false,
+      "countervaluation": {
+        "G": true,
+        "F": true,
+        "C": false
+      }
+    },
+    {
+      "id": "WB22",
+      "premises": [
+        "G",
+        "F",
+        "BADER_RIGHT",
+        "(G & BADER_RIGHT) -> C"
+      ],
+      "conclusion": "C",
+      "expected_entails": true,
+      "conditional_only": true
+    }
+  ],
+  "open_bridges": [
+    {
+      "id": "MB1",
+      "status": "OPEN",
+      "question": "Does Kant AA4:390 provide only necessary conditions rather than Kahn's iff sufficiency?"
+    },
+    {
+      "id": "MB2",
+      "status": "OPEN",
+      "question": "Can a fundamentally bad Gesinnung in Bader's precise sense still genuinely act from duty as tie-breaker?"
+    },
+    {
+      "id": "MB3",
+      "status": "OPEN",
+      "question": "Can agents be objectively mistaken about duty yet have good Gesinnung; reconcile 1797 AA6:401 with Bader G->C under imperfect information?"
+    },
+    {
+      "id": "MB4",
+      "status": "OPEN",
+      "question": "Is moral worth of the action separable from worth of the agent; what is the impact of no opportunity to manifest goodness?"
+    },
+    {
+      "id": "MB5",
+      "status": "OPEN",
+      "question": "When does compliance with a valid contract have independent moral value instead of legal validity or beneficial outcome?"
+    },
+    {
+      "id": "MB6",
+      "status": "OPEN",
+      "question": "If Kahn's AA4:393 unnumbered first proposition accepted, how connect it noncircularly to objective normative G2 authority?"
+    },
+    {
+      "id": "MB7",
+      "status": "OPEN",
+      "question": "Should from-duty be narrowly defined to include good fundamental priority, thereby ruling out Bader bad-will case by stipulation?"
+    },
+    {
+      "id": "MB8",
+      "status": "OPEN",
+      "question": "What evidentiary standard could justify claims about an actual agent's motivation or Gesinnung without unwarranted mindreading?"
+    }
+  ],
+  "guards": {
+    "no_CI_actions": true,
+    "no_fifth_pass": true,
+    "no_pilot_denominator_expansion": true,
+    "no_1785_original_V008_D3_claim": true,
+    "no_1797_as_1785_original": true,
+    "no_Kahn_first_proposition_as_Kant_explicit": true,
+    "no_Bader_Kahn_as_identical": true,
+    "no_bad_Gesinnung_by_actor_assertion": true,
+    "no_Kahn_iff_from_GMS_390_alone": true,
+    "no_C_F_equated_to_G": true,
+    "no_Bader_rightness_bridge_as_proven": true,
+    "no_moral_worth_by_outcome": true,
+    "no_full_PDF_scholar_claim": true,
+    "no_G2_independent_acceptance": true
+  }
+}
