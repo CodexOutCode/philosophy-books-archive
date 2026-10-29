@@ -87,6 +87,7 @@
 - [Byrne2025公开全文：资金池／确定病人定向捐赠／直接与共同救援的因果—规范分层](05-audit/POND-DONATION-CAUSAL-ROLE-BYRNE-NEFSKY-2025-2026.md)
 - [六种假设因果世界、18公式/16反赋值及8个待证规范桥](03-comparisons/POND-DONATION-COUNTERFACTUAL-ROLE-2026.json)
 - [资金池与定向捐赠对照、反模型、证据来源和禁CI的离线校验器](05-audit/validate_pond_donation_counterfactual.py)
+- [实际远端回归日志：18真值表、16反模型、6虚构因果世界及18负例](05-audit/CAUSAL-ROLE-REMOTE-CHECK-RECORD-2026-10-29.md)
 - [R-B3第三命题的规范必然性、敬重与Folgerung推论范围（二轮未验收）](05-audit/R-B3-NECESSITY-AND-INFERENCE-SCOPE.md)
 - [R-B3第三轮：Schönecker 2012印284–285页三层严格演绎逐前提审计](05-audit/R-B3-SCHOENECKER-2012-DEDUCTION-PREMISE-AUDIT.md)
 - [R-B3三层论证可机读前提与七类反例/条件夹具](03-comparisons/R-B3-SCHOENECKER-DEDUCTION.json)
