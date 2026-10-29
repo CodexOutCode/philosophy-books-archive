@@ -326,6 +326,20 @@
 - **本轮实际打开并查行**：[AA4:421.06–13](https://korpora.org/kant/aa04/421.html)、[422.15–29](https://korpora.org/kant/aa04/422.html)、[423.01–37](https://korpora.org/kant/aa04/423.html)、[424.01–31](https://korpora.org/kant/aa04/424.html)、[437.05–19](https://korpora.org/kant/aa04/437.html)。`zugleich`实际见于421与437；422借款虚假承诺、423不发展能力与拒绝援助、424两种不能普遍法则化的失败、给自己利益例外，均可用作对抽象`∀`形式理解的压力测试。
 - **数据等级：学院版数字德文逐行转录，不是1785首版原印影像、也不是独立哲学证明**。初版、二版印80异文V-008仍只数字转录D1；初版目标印页与二版印80图像未目视核实。AA4:421–424及437超出首轮AA4:393–400，全部仅作跨范围解释证据。
 
+### K-SEC-25｜Mark Timmons2023对Kleingeld的反方：真假承诺与两种矛盾功能
+
+- Mark Timmons, “Making Sense of Kant’s Formula of Universal Law: On Kleingeld’s Volitional Self-Contradiction Interpretation”, *Philosophia* 51 (2023):463–475, DOI [10.1007/s11406-023-00615-2](https://doi.org/10.1007/s11406-023-00615-2)，[Springer出版社页面](https://link.springer.com/article/10.1007/s11406-023-00615-2)。
+- **实际阅读层级：出版商正式摘要；网页注明“preview of subscription content”，未读全文或页图。** 摘要指出作者比较VSCI与Logical/Causal Law(LCL)解释在假承诺例子中的相对表现，并区分「道德判决的矛盾」和「行动审议中具有心理意义的一般形式一致性制约」。可将此作为Kleingeld2023反方的明确待证路线，**但不能据摘要伪造作者的详细逻辑反例**。
+- Kleingeld2023的[开放论文§3.2](https://link.springer.com/article/10.1007/s11406-023-00641-0)已经直接回应Timmons“导入理性承诺至想象普遍世界”的方向；她主张承诺留在**反思行动者一侧**。作者本人开放正文与Timmons摘要来源等级不同，必须并列记录，不能说已经完整核查一篇对一篇的所有论证。
+- [必要手段／目的量词专项](../05-audit/FUL-FINITE-MEANS-PRACTICAL-RATIONALITY-VS-MORAL-AUTHORITY.md)、[14真值夹具与11反模型](../03-comparisons/FUL-FINITE-MEANS-QUANTIFIER-NORMATIVITY.json)，仍为主试验跨范围哲学压力。
+
+### K-PRI-18｜AA4:414–420与423的必要手段：假言的分析性≠定言效力
+
+- 2026-10-29真正回读德文[AA4:414](https://korpora.org/kant/aa04/414.html)、[415](https://korpora.org/kant/aa04/415.html)、[416](https://korpora.org/kant/aa04/416.html)、[417](https://korpora.org/kant/aa04/417.html)、[418](https://korpora.org/kant/aa04/418.html)、[419](https://korpora.org/kant/aa04/419.html)、[420](https://korpora.org/kant/aa04/420.html)、[423](https://korpora.org/kant/aa04/423.html)，以上均为学院版**数字德文转录**，**不是1785/1786原版扫描D3**。
+- 417.08–17明确限定：`so fern die Vernunft ... entscheidenden Einfluß hat`（理性有决定性影响）、`unentbehrlich nothwendige Mittel`（不可缺少的必要手段）、`in seiner Gewalt`（力所能及）；意愿关系可分析确定，但具体手段判定需综合事实。415医生和毒药手段例子可证明**技术能否达成目标**与**目标在道德上善不善**不是一回事。
+- 418幸福与具体未来状态的不确定性；419指出可能“表面定言实则隐含假言”，并非经验例子可证明定言法则存在；420将可放弃目标的手段要求与不依赖任意目标的先天综合道德命令明确分开。423才能/援助案例属于**诠释测试**，未因此证明G₂无条件权威已有效。
+- 版本学重试：[BSB1785 manifest](https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10926990/manifest)与[Paderborn1786 Canvas 8079002](https://digital.ub.uni-paderborn.de/i3f/v20/8074371/canvas/8079002)仍无法通过本轮读取工具访问图像，**印80 V-008仍D1，两侧D3均未通过**。
+
 ## 来源登记规则
 
 每条来源必须登记作者/题名/年份、版本、合法访问方式、实际阅读层级、实际页码或段落、支持/反对的具体命题、引用链、外推限制和未核实字段。原典证明“康德在此处写了什么”，不自动证明该论证有效；摘要与书目元数据不等于全文阅读。
