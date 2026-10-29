@@ -393,6 +393,35 @@
                     "no_pilot_denominator_expansion": true,
                     "no_actions_ci": true,
                     "full_checkout_python_test_executed": false
+                  },
+                  "maxim_semantics_review": {
+                    "status": "open",
+                    "scope": "AA4:398 existing pilot plus AA4:421,423,424 and 1797 AA6:390,393 context_only",
+                    "report_ref": "../05-audit/CASE-BRIDGE-WALLA-ORIGINAL-KLEINGELD-2019-ZIMMERMANN-2025.md",
+                    "model_ref": "CASE-BRIDGE-NONBENEFICENCE-MAXIM-SEMANTICS-2026.json",
+                    "validator_ref": "../05-audit/validate_case_bridge_nonbeneficence.py",
+                    "source_records": 6,
+                    "original_author_phd": "APW2012 St Andrews original thesis selected ch5 PDF indexes 144-152 extracted, only index 146 visually checked",
+                    "separate_article": "APW2015 publisher or index abstract only, distinct from 2012 thesis until text compared",
+                    "Kleingeld2019": "Oxford publisher search indexed substantial sections I III IV, full page fails",
+                    "Zimmermann2025": "T&F publisher search indexed substantial I III, direct PDF and HTML 403",
+                    "canonical_three_senses": [
+                      "adopted_beneficence_limited_by_other_duty",
+                      "failure_to_adopt_not_anti_maxim",
+                      "principled_anti_beneficence"
+                    ],
+                    "logic_fixtures": 16,
+                    "invalid_countervaluations": 14,
+                    "open_philosophy_bridges": 8,
+                    "actual_checks": "exact remote GitHub JSON read and JS enumerated 16/16 truth tables and 14/14 countermodels",
+                    "non_equivalences": "one omitted token != never-help maxim; essential rescue instance != perfect duty or directed right",
+                    "no_1785_D3_claim": true,
+                    "no_V008_D3_claim": true,
+                    "no_new_pilot_page": true,
+                    "no_new_review_round": true,
+                    "no_CI_Actions": true,
+                    "philosophy_independent_acceptance": "not_passed",
+                    "python_full_repo_run": false
                   }
                 }
               }
