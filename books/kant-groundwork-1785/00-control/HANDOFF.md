@@ -1,5 +1,13 @@
 # 接手说明｜当前阶段
 
+## 2026-10-29 最新连续研究｜Hope2026正式接受稿全文、Duindam个别救助与主试验AA4:398回接
+
+- **本轮发现并实际核读[AA4:398.08–27](https://korpora.org/kant/aa04/398.html)**：`Wohlthätig sein, wo man kann, ist Pflicht`位于现有KG-P002主试验，康德随后区分`pflichtmäßig`/ `aus Neigung` / `aus Pflicht`。本轮直接[修正KG-P002译注](../02-annotations/pilot/KG-P002-duty-and-moral-worth.md)四处旧大写`/Kant/`无效原典路径，补“义务存在、某次行动必须、权利请求、实际行动、道德动机”五层分离；**没有新增试验已完成页或哲学通过分母**。
+- **新高等级学者原文**：Simon James Hope, *In Defense of (Kantian) Imperfect Duty* (2026), [斯特灵大学正式接受稿PDF全文](https://www.storre.stir.ac.uk/handle/1893/38336)，**全文可检索实际读§1–5关键段，目视PDF索引1/23/27页图**。正式作者已接受稿非终刊排版核对稿；作者承认“跨时间的实践判断链”有争议。**理论核心**：不完全义务下某一个低成本紧急救援可以`essential`必须做，**不等于整类义务变完全**；此刻必须做与受助者对特定行动者的严格可主张权利`directed claim`还需另证。
+- Duindam2025新增DeGruyter出版社**搜索索引中实质原文段**，提出`duty`一般义务→`obligation`具体场景，若不救等于放弃仁爱准则则必须救；但**原全文直开405，严禁写已完整读完**。Robert N. Johnson2010纸本/2011在线Cambridge官方**Summary/Introduction**明确区分他人幸福义务与特定受助者对自己的严格权利；Mihailov2025直接读Springer**开放HTML完整主要章节**，把是否必须救与怎样安全有效、尊重受助者人格救分开。
+- 新[哲学审计](../05-audit/RESCUE-TOKEN-DIRECTEDNESS-HOPE-DUINDAM-GALVIN-2026.md)＋[16个关系/14真实反例/8分级来源/8开放桥/6情境](../03-comparisons/RESCUE-CASE-BRIDGE-TYPED-OBLIGATIONS-2026.json)＋[离线校验器](../05-audit/validate_rescue_case_bridge.py)已写回，原始GitHub JSON独立JS枚举16/16命题关系及14/14反例通过。主证据链仍嵌入R-B2**既有第四轮**的`beneficence_supplement.temporal_supplement.case_bridge_2026`，父校验器阻止把认同某一前提错计为哲学独立验收。
+- 这轮的最新实质未决：`G₂`独立权威，`refusal means abandoned maxim`在具体个案的证成，`TOKEN_REQUIRED`是否但在何种情形形成`CLAIM_RIGHT`，以及安全/有效/尊严的具体方法。**不能以“easy rescue”词语本身预装规范性结论**。本次未检出完整私仓运行Python或Actions/CI；V-008双版印80仍D1，1785初版未实读页图。首轮7/7、二轮4/7、三轮3/7、四轮2/7、哲学独审0/7，PR#38保持Draft，不需用户再审批既定研究。
+
 ## 2026-10-29 连续研究最新接点｜“长期采纳＋当下黄金机会”的双时间维度，Galvin2025 vs Portmore2026
 
 - 已独立核读Kant学院版德文[AA6:390](https://korpora.org/kant/aa06/390.html)、[393](https://korpora.org/kant/aa06/393.html)、[433脚注](https://korpora.org/kant/aa06/433.html)、[452](https://korpora.org/kant/aa06/452.html)、[453](https://korpora.org/kant/aa06/453.html)。特别AA6:393给出私人**真实需要**的限制、无确定具体施助数额且法则作用于`Maxime`；AA6:452区分嘴上愿意他人幸福和实际采纳并推动其目的；AA6:453反对以施助羞辱/控制受助者。**AA6:433的peccatum/vitium脚注处于对己义务上下文，不能直接移入“任何没救人一次都许可”**。这些都是1797后期文本，非1785原版扫描。
