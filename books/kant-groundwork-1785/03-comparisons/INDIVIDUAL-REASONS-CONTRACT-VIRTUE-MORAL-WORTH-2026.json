@@ -474,5 +474,111 @@
     "no_Kahn_first_proposition_as_author_numbered_text": true,
     "no_full_pdf_claim_for_scholars": true,
     "no_G2_independent_philosophy_acceptance": true
+  },
+  "conscience_subreview_2024": {
+    "status": "OPEN_context_only",
+    "audit_ref": "../05-audit/CONSCIENCE-OBJECTIVE-ERROR-BLAME-MORAL-WORTH-DI-GIULIO-2024.md",
+    "Kahn_2026": "Wiley full HTML sections 1-3 and endnote 3; W iff C and D is explicit scholar claim, not an independently verified universally accepted Kant proposition",
+    "Di_Giulio_2024": "Cambridge full open HTML Sections 1-5; two non-equivalent senses of moral certainty: rational faith versus conscientiousness in case judgment",
+    "primary_text_1785": "Kant AA4:390 conformity AND sake of law; AA4:393 unconditional good will, AA4:398 beneficence, all online AA transcript not initial first edition",
+    "context_texts": "Kant Religion 1793 AA6:185-186; Metaphysics of Morals 1797 AA6:401; AA digital transcriptions, not historical 1785 first print",
+    "case_matrix": [
+      {
+        "id": "CE-000",
+        "objective_duty_conformity": false,
+        "genuine_duty_motive": false,
+        "genuine_conscientious_diligence": false,
+        "Kahn_2026_special_worth_if_accept_biconditional": false,
+        "claim_of_blame_automatically_fixed_from_these_facts": false,
+        "moral_status_of_conscience_claim": "a publicly asserted conscience is not proof of sincere reflection",
+        "ethical_interpretation_level": "model_of_scholars_explicit_biconditional_not_independently_Kant_proven"
+      },
+      {
+        "id": "CE-001",
+        "objective_duty_conformity": false,
+        "genuine_duty_motive": false,
+        "genuine_conscientious_diligence": true,
+        "Kahn_2026_special_worth_if_accept_biconditional": false,
+        "claim_of_blame_automatically_fixed_from_these_facts": false,
+        "moral_status_of_conscience_claim": "a publicly asserted conscience is not proof of sincere reflection",
+        "ethical_interpretation_level": "model_of_scholars_explicit_biconditional_not_independently_Kant_proven"
+      },
+      {
+        "id": "CE-010",
+        "objective_duty_conformity": false,
+        "genuine_duty_motive": true,
+        "genuine_conscientious_diligence": false,
+        "Kahn_2026_special_worth_if_accept_biconditional": false,
+        "claim_of_blame_automatically_fixed_from_these_facts": false,
+        "moral_status_of_conscience_claim": "a publicly asserted conscience is not proof of sincere reflection",
+        "ethical_interpretation_level": "model_of_scholars_explicit_biconditional_not_independently_Kant_proven"
+      },
+      {
+        "id": "CE-011",
+        "objective_duty_conformity": false,
+        "genuine_duty_motive": true,
+        "genuine_conscientious_diligence": true,
+        "Kahn_2026_special_worth_if_accept_biconditional": false,
+        "claim_of_blame_automatically_fixed_from_these_facts": false,
+        "moral_status_of_conscience_claim": "a publicly asserted conscience is not proof of sincere reflection",
+        "ethical_interpretation_level": "model_of_scholars_explicit_biconditional_not_independently_Kant_proven"
+      },
+      {
+        "id": "CE-100",
+        "objective_duty_conformity": true,
+        "genuine_duty_motive": false,
+        "genuine_conscientious_diligence": false,
+        "Kahn_2026_special_worth_if_accept_biconditional": false,
+        "claim_of_blame_automatically_fixed_from_these_facts": false,
+        "moral_status_of_conscience_claim": "a publicly asserted conscience is not proof of sincere reflection",
+        "ethical_interpretation_level": "model_of_scholars_explicit_biconditional_not_independently_Kant_proven"
+      },
+      {
+        "id": "CE-101",
+        "objective_duty_conformity": true,
+        "genuine_duty_motive": false,
+        "genuine_conscientious_diligence": true,
+        "Kahn_2026_special_worth_if_accept_biconditional": false,
+        "claim_of_blame_automatically_fixed_from_these_facts": false,
+        "moral_status_of_conscience_claim": "a publicly asserted conscience is not proof of sincere reflection",
+        "ethical_interpretation_level": "model_of_scholars_explicit_biconditional_not_independently_Kant_proven"
+      },
+      {
+        "id": "CE-110",
+        "objective_duty_conformity": true,
+        "genuine_duty_motive": true,
+        "genuine_conscientious_diligence": false,
+        "Kahn_2026_special_worth_if_accept_biconditional": true,
+        "claim_of_blame_automatically_fixed_from_these_facts": false,
+        "moral_status_of_conscience_claim": "a publicly asserted conscience is not proof of sincere reflection",
+        "ethical_interpretation_level": "model_of_scholars_explicit_biconditional_not_independently_Kant_proven"
+      },
+      {
+        "id": "CE-111",
+        "objective_duty_conformity": true,
+        "genuine_duty_motive": true,
+        "genuine_conscientious_diligence": true,
+        "Kahn_2026_special_worth_if_accept_biconditional": true,
+        "claim_of_blame_automatically_fixed_from_these_facts": false,
+        "moral_status_of_conscience_claim": "a publicly asserted conscience is not proof of sincere reflection",
+        "ethical_interpretation_level": "model_of_scholars_explicit_biconditional_not_independently_Kant_proven"
+      }
+    ],
+    "type_distinctions": [
+      "objective_conformity",
+      "genuine_motive_from_duty",
+      "conscientious_reflection",
+      "mere_claim_of_conscience",
+      "blameworthiness",
+      "special_moral_worth"
+    ],
+    "guard_no_subjective_certainty_implies_objective_conformity": true,
+    "guard_no_blamelessness_implies_special_moral_worth": true,
+    "guard_no_lack_of_blame_implies_absence_of_harm": true,
+    "guard_not_all_duty_motives_morally_worthy_if_objectively_impermissible_under_Kahn": true,
+    "guard_no_Kahn_biconditional_as_independent_Kant_certainty": true,
+    "guard_no_Kant_1793_or_1797_as_1785_facsimile": true,
+    "guard_no_CI_Actions": true,
+    "independent_philosophy_acceptance": false
   }
 }
