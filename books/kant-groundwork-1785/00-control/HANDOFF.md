@@ -1,5 +1,14 @@
 # 接手说明｜当前阶段
 
+## 2026-10-29 最新断点续连｜个人行动义务来源：契约法权、角色、配合理由、仁爱与道德动机
+
+- **原典最大收获**：[AA6:220.01–37](https://korpora.org/kant/aa06/220.html)德文明确区分**契约守诺的法权义务**（可有外部强制）和**出于义务守诺的伦理动机**；契约履行也不能与无指定受益人的仁爱行善归作同一种外在立法。另直接读[AA6:448](https://korpora.org/kant/aa06/448.html)尊重/仁爱、值得称许不等于可任选、不得羞辱受助者；[AA6:454](https://korpora.org/kant/aa06/454.html)不许以我的幸福观强迫他人；[AA6:401](https://korpora.org/kant/aa06/401.html)可客观误判义务。**这全部是1797后期文字的学院版转录，不是1785原印影像。**
+- **新的主试验2026学术全文**：Samuel Kahn [*The Motive of Duty and Kantian Moral Worth*](https://onlinelibrary.wiley.com/doi/full/10.1111/phin.70036)，Wiley开放**HTML全文§1–3**真实阅读（2026-08-13），非PDF。提出`AA4:393善良意志无条件善`可能是康德没有编号的“第一命题”候选，`出于义务`特殊道德价值来自良善意志而非行动结果/动机稳定性六种属性。**候选是Kahn推测，不能说康德在原文亲自编号**。客观义务判断可能错误：`主观相信义务` ≠ `确实符合义务` ≠ `真正有道德价值`。已直接补[KG-P002正式工作译注](../02-annotations/pilot/KG-P002-duty-and-moral-worth.md)，**不虚报独立通过**。
+- **另一开放原作者全文**：Nico Dario Müller2022 [*Kantian Moral Concern, Love, and Respect*](https://link.springer.com/chapter/10.1007/978-3-031-01930-2_2)，Springer开放HTML**§2.1–2.5**；其`爱之义务meritorious`不等于supererogatory，特定受助者未必能挑定这一次慈善，但合同/人身尊重的特定应得另有来源。Mellor2025 §1/5/7复核“不把共同义务自动传给个人”，承诺、可靠协作、行动结果可另有独立理由。
+- 已创建[五种个人行动理由来源+Kahn全文反方报告](../05-audit/INDIVIDUAL-REASON-SOURCES-PROMISE-ROLE-BENEFICENCE-KAHN-2026.md)、[20条逻辑关系/17真实反例、10分级来源、8个仍OPEN证明桥](../03-comparisons/INDIVIDUAL-REASONS-CONTRACT-VIRTUE-MORAL-WORTH-2026.json)、[离线Python判定及18种故意错误状态](../05-audit/validate_individual_reason_sources_2026.py)。GitHub远端原始JSON的**20/20穷举逻辑和17/17证人反例已用JS独立检查**；**Python完整checkout仍未运行、无Actions/CI**。R-B2第四轮此前`collective_transmission_2026.individual_reason_2026`嵌新证据，G-B2旧第四轮只加`kahn_2026_first_proposition_candidate`，父校验器对节点整体删除**fail-closed**。
+- **不改旧进度**：首轮7/7、二轮4/7、三轮3/7、四轮2/7；**哲学独审0/7**。1785原版图证和V-008印80双边D3未获取；PR#38 Draft未合并，禁止Actions/CI。后续实际研究应回到P002的“善良意志为何无条件善”与“个人因实际合同/危险/仁爱义务不同理由被约束”的**分别证成**，不需作者人为批准既定Flow。
+
+
 ## 2026-10-29 最新断点续连｜集体应当救，不自动等于每人独自完成份额：Mellor2025/Asker2023
 
 - **两个新的真读全文**：Rowan Mellor, *Doing your part: Joint obligation and individual-level transmission* (2025)，[Wiley开放HTML](https://onlinelibrary.wiley.com/doi/full/10.1111/phpr.70031)§1–7；Andrea S. Asker, *The problem of collective impact: why helping doesn’t do the trick* (2023)，[Springer开放HTML](https://link.springer.com/article/10.1007/s11098-023-01995-7)§1–8。**二者未看PDF图像**；Nefsky2017[原作者出版社网页](https://link.springer.com/article/10.1007/s11098-016-0808-y)仅获取正式摘要，其具体Helping Account通过Asker全文**间接**回核，不假装已经读原篇全文。
