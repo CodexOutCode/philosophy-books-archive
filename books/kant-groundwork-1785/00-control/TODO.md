@@ -43,6 +43,10 @@
 
 将原“未来可能需要别人帮助”解释与[AA4:430脚注](https://korpora.org/kant/aa04/430.html)直接比较，确认康德本人**排除仅凭黄金规则/互惠欲望建立助人义务**；补[AA4:429–431](https://korpora.org/kant/aa04/429.html)他人作为目的之积极促进、[后期AA6:390](https://korpora.org/kant/aa06/390.html)采纳义务准则与具体行为裁量分层。直接核读Sticker2024 Springer开放全文及正式2023-12勘误、Saunders/Slater/Sticker2024开放HTML，记录“采纳目的不可选—具体推广多少存在竞争解释—康德AA6:390对私人目的权衡的反对”。新[审计](../05-audit/BENEFICENCE-GOLDEN-RULE-OTHER-ENDS-LATITUDE-AUDIT.md)／[14夹具、12反例、7开放桥机读模型](../03-comparisons/BENEFICENCE-RECIPROCITY-ADOPTION-APPLICATION.json)／[离线脚本](../05-audit/validate_beneficence_application.py)已推PR；直接读GitHub原JSON独立JS枚举**14/14与12/12通过**，**不是完整checkout Python/CI运行**。回接R-B2原第四轮，不另开第五轮；哲学规范有效性、1785原版图证及V-008双边D3均未过，继续OPEN，不需作者审批。
 
+### 2026-10-29 连续研究增量：长期不帮助的义务真实性 + 当下黄金机会
+
+执行核读AA6:390/393/433/452/453的德文学院版转录，并确认AA6:393将真实个人需要与行善不定限度明确并列；AA6:452使`Wohlwollen des Wunsches`不等于`praktisches Wohlwollen`。直接读Galvin2025全文HTML反对严格派“只有另一义务能限制每次援助”的定论，但保留AA6:390文本反方；记录Portmore2026**仅Oxford出版社摘要**的长期抓足够有利机会＋某个黄金救援机会的双时间结构，Herman2021、Duindam2025只取摘要/索引并标明上下文限制。[专项报告](../05-audit/BENEFICENCE-DIACHRONIC-GOLDEN-OPPORTUNITIES-GALVIN-PORTMORE.md)、[16实际公式与14反例的时间模型](../03-comparisons/BENEFICENCE-TEMPORAL-OPPORTUNITIES-2026.json)、[fail-closed离线校验脚本](../05-audit/validate_beneficence_temporal.py)已置于R-B2第四轮证据链。**已对远端原JSON做独立JS全真值表，非完整私仓Python验收**；从一次行为不推终身品格、从宣称不推采纳、从“黄金”名称不直接推出必助的规范效力。AA6:433脚注属于对己义务，类推须独立审查；AA6所有文本来自1797而非1785影像。未增研究轮次、哲学独审0/7、V008仍D1、不跑Actions/CI；无需人工审批继续检查`CASE_BRIDGE`。
+
 ## 固定首轮终点
 
 首轮终点是 KG-01 至 KG-04 中的“底本方案可复核 + AA 4:393–400 有界微试验 + 最小可用图谱规范 + 独立审查”。随后以第二部分公式关系做一次方法压力测试，再决定是否扩展全书。
