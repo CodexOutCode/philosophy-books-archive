@@ -467,6 +467,35 @@ def inspect(data):
           or "not author-numbered" not in kahn_candidate.get("warning","")
           or kahn_candidate.get("independent_acceptance") is not False):
         errors.append("Kahn 2026 contemporary conjecture promoted as Kant-author-numbered first proposition")
+    # 2026 Kahn: moral worth from the good will, not from automatic group
+    # duty, contractual compliance, successful outcome or subjective certainty.
+    reason = coll.get("individual_reason_2026") if coll else None
+    if not reason:
+        errors.append("individual reason sources and moral worth research supplement missing")
+    else:
+        n = reason.get("numeric", {})
+        if (reason.get("status")!="OPEN"
+            or reason.get("scope")!="P002_existing_AA4:393_397_398_400_and_later_AA6:220_401_448_454_only"
+            or reason.get("model_ref")!="INDIVIDUAL-REASONS-CONTRACT-VIRTUE-MORAL-WORTH-2026.json"
+            or reason.get("validator_ref")!="../05-audit/validate_individual_reason_sources_2026.py"
+            or "Samuel Kahn full Wiley HTML" not in reason.get("source_2026", "")
+            or "Müller full Springer HTML" not in reason.get("source_2022", "")
+            or "not original printed witnesses" not in reason.get("first_hand", "")
+            or "GROUP ≠ ROLE ≠ CONTRACT" not in reason.get("key_distinctions", "")
+            or n.get("formulas")!=20 or n.get("countermodels")!=17
+            or n.get("conditional_valid")!=3 or n.get("source_records")!=10
+            or n.get("open_bridges")!=8
+            or "not Kant's own numbered proposition" not in reason.get("Kahn_first_proposition", "")
+            or reason.get("no_moral_value_from_success") is not True
+            or reason.get("no_contract_from_role") is not True
+            or reason.get("no_personal_duty_from_collective_only") is not True
+            or reason.get("no_pilot_extension") is not True
+            or reason.get("no_fifth_pass") is not True
+            or reason.get("no_1785_or_V008_D3_upgrade") is not True
+            or reason.get("no_CI_Actions") is not True
+            or reason.get("independent_philosophy_acceptance")!="not_passed"
+            or reason.get("full_checkout_python_run") is not False):
+            errors.append("individual reason / moral worth study makes unsupported claim")
     # R-B3: a truth-value counterexample only establishes non-entailment absent a bridge.
     r_b3 = next((p for h in hypotheses for p in h.get("proof_obligations", [])
                  if p.get("id") == "R-B3"), {})
