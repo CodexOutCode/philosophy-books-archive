@@ -545,6 +545,44 @@ def inspect(data):
           or gb2_new_target.get("independent_acceptance") is not False
           or gb2_new_target.get("no_actions_ci") is not True):
         errors.append("G-B2 target disagreement wrongly accepted as categorical authority")
+    # 2026 open adversarial confrontation: duty motivation can occur with
+    # a bad fundamental Gesinnung, so a Kahn iff model is not automatically
+    # Bader's signatory moral-worth model. This branch fails on node deletion.
+    rival = reason.get("kahn_bader_rival_2026") if reason else None
+    if not rival:
+        errors.append("Kahn-Bader 2026 rival moral-worth model is missing")
+    elif (rival.get("status")!="OPEN"
+          or rival.get("model_ref")!="KAHN-BADER-2026-MORAL-WORTH-CONDITIONS.json"
+          or rival.get("validator_ref")!="../05-audit/validate_kahn_bader_worth.py"
+          or "AA4:390 (preface)" not in rival.get("textual_scope","")
+          or "Bader2026 Cambridge chapter 7" not in rival.get("scholar_full_html","")
+          or "online 2025-12-16, print 2026" not in rival.get("Bader_publication","")
+          or "under added interpretive premises" not in rival.get("rival_condition","")
+          or "C=true F=true G=false" not in rival.get("critical_case","")
+          or "AA6:401 is 1797" not in rival.get("historical_guard","")
+          or rival.get("logic_fixtures")!=22
+          or rival.get("nonentailments")!=18
+          or rival.get("conditional_valid")!=4
+          or rival.get("source_records")!=6
+          or rival.get("open_bridges")!=8
+          or rival.get("no_G2_acceptance") is not True
+          or rival.get("no_new_review_round") is not True
+          or rival.get("no_pilot_expansion") is not True
+          or rival.get("no_actions_ci") is not True
+          or rival.get("full_checkout_python_executed") is not False
+          or rival.get("independent_philosophy_accepted") is not False):
+        errors.append("Kahn-Bader study overclaims conditional logic, scholarly tiers, historical texts, or moral proof")
+    bader_g2 = gb2_for_kahn.get("fourth_pass",{}).get("bader_2026_fundamental_will")
+    if not bader_g2:
+        errors.append("Bader Gesinnung objection to Kahn first proposition missing")
+    elif (bader_g2.get("status")!="OPEN_CONTEXT_ONLY"
+          or "Cambridge 2026 print/2025 online" not in bader_g2.get("literature","")
+          or "self-interest tie-break" not in bader_g2.get("contrast","")
+          or "G2 categorical authority" not in bader_g2.get("unproved","")
+          or bader_g2.get("independent_acceptance") is not False
+          or bader_g2.get("no_new_round") is not True
+          or bader_g2.get("no_CI") is not True):
+        errors.append("Bader fundamental-will objection wrongly marked completed")
     # R-B3: a truth-value counterexample only establishes non-entailment absent a bridge.
     r_b3 = next((p for h in hypotheses for p in h.get("proof_obligations", [])
                  if p.get("id") == "R-B3"), {})
