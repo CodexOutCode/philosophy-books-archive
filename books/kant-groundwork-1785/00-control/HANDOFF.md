@@ -1,5 +1,13 @@
 # 接手说明｜当前阶段
 
+## 2026-10-29 最新续研｜Nefsky/Tenenbaum2026完整新反方：模式式不完全义务 vs Hope2026不可省略的实例
+
+- **本轮实读2026最新作者开放HTML全文**：[Julia Nefsky、Sergio Tenenbaum, *The normative structure of imperfection*](https://link.springer.com/article/10.1007/s11098-026-02566-2)，*Philosophical Studies* 183:2857–2876，2026-06-10，§1–7关键内容（**未读PDF页图**）。作者不同意仅靠“采纳仁爱目的”“黄金机会”说明为何此刻必须救：其**模式式结构**强调长期/多人行动中单个贡献通常不足以造成实质性结果差别，但眼前儿童的生死若实质上取决于某个行为，他们称该行为是**完全救援义务**。Hope2026实际已接受作者稿全文则强调可以是不完全义务的**不可省略的个别实例**；两者真正的`perfect`判准不同，不能把这场争论伪装为同义换词。
+- **新增Walla2015原作者正式[Springer摘要](https://link.springer.com/article/10.1007/s10677-015-9600-x)**：`latitude shrinks away`且不由完全义务一律压倒不完全义务，但订阅正文不可读，**只能摘要**；Duindam2025依旧索引片段、Johnson2010仅官方摘要/导言。不能将其全文阅读等级替代书目。
+- **新直接查验Kant 1797德文**：[AA6:230](https://korpora.org/kant/aa06/230.html)法权外在自由而非单看帮助愿望；[AA6:239](https://korpora.org/kant/aa06/239.html)法权可外部立法、内在仁爱目的的采纳不可由法律强制生成；[AA6:395](https://korpora.org/kant/aa06/395.html)德性最高原则与可有纯理性演绎的任务。1797**不是**1785版影像；原试验[AA4:398](https://korpora.org/kant/aa04/398.html)仍只记录数字德文。
+- 已提交[正反研究报告](../05-audit/RESCUE-STRUCTURAL-PERFECTION-NEFSKY-TENENBAUM-HOPE-WALLA-2026.md)、[18个真值/15反赋值、9分级来源、8未证哲学桥、远近同等救命结果的成对案例](../03-comparisons/RESCUE-STRUCTURAL-DUTY-CLASSIFICATION-2026.json)与[离线校验器](../05-audit/validate_rescue_structural_2026.py)。本轮**直接远端GitHub原JSON独立JS真值枚举18/18、15个反赋值真实**；**没有完整仓库checkout运行Python**，零CI/Actions。
+- R-B2仅`fourth_pass.beneficence_supplement.temporal_supplement.case_bridge_2026.structural_taxonomy_2026`嵌套，不新增第五轮、不改7/7、4/7、3/7、2/7及哲学独审0/7；V-008双版印80仍D1，1785首版原印图仍未看。下一步连续任务：验证**为何关键因果作用带来当次救援要求**（`CASE_NORM`），比较远距捐款与近处救援**等效反事实**及多救援者替代，再测试`directed claim`与合法外部强制的区别；无需用户审批。
+
 ## 2026-10-29 最新连续研究｜Hope2026正式接受稿全文、Duindam个别救助与主试验AA4:398回接
 
 - **本轮发现并实际核读[AA4:398.08–27](https://korpora.org/kant/aa04/398.html)**：`Wohlthätig sein, wo man kann, ist Pflicht`位于现有KG-P002主试验，康德随后区分`pflichtmäßig`/ `aus Neigung` / `aus Pflicht`。本轮直接[修正KG-P002译注](../02-annotations/pilot/KG-P002-duty-and-moral-worth.md)四处旧大写`/Kant/`无效原典路径，补“义务存在、某次行动必须、权利请求、实际行动、道德动机”五层分离；**没有新增试验已完成页或哲学通过分母**。
