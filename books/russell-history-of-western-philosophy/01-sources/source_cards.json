@@ -821,6 +821,96 @@
       "read_scope": "Chicago Press catalog of Marmura parallel edition, numbered debates 1, 17 and 20",
       "supports": "Work and debate numbering",
       "does_not_support": "Not Arabic original or paid book text"
+    },
+    {
+      "id": "S91",
+      "url": "https://najafdesertlibrary.com/book/الإلهيات-من-كتاب-الشفاء-تحقيق-حسن-زاده-آملى/v/1/p/39",
+      "type": "Arabic_original_language_edited_web_transcription",
+      "access": "selected_page_read",
+      "read_scope": "Ilahiyyat I.5 Arabic edited text p39, initial concept of existent/thing/necessary",
+      "supports": "Verifiable location of the selected original-language concepts or scholarly interpretation",
+      "does_not_support": "Not an ancient manuscript facsimile or complete chapter critical-text collation"
+    },
+    {
+      "id": "S92",
+      "url": "https://najafdesertlibrary.com/book/الإلهيات-من-كتاب-الشفاء-تحقيق-حسن-زاده-آملى/v/1/p/41",
+      "type": "Arabic_original_language_edited_web_transcription",
+      "access": "selected_page_read",
+      "read_scope": "Ilahiyyat I.5 Arabic edited text p41, circular definition of shay rejected",
+      "supports": "Verifiable location of the selected original-language concepts or scholarly interpretation",
+      "does_not_support": "Not an ancient manuscript facsimile or complete chapter critical-text collation"
+    },
+    {
+      "id": "S93",
+      "url": "https://najafdesertlibrary.com/book/الإلهيات-من-كتاب-الشفاء-تحقيق-حسن-زاده-آملى/v/1/p/49",
+      "type": "Arabic_original_language_edited_web_transcription",
+      "access": "selected_page_read",
+      "read_scope": "Ilahiyyat I.6 Arabic edited text p49, necessary in itself and possible in itself",
+      "supports": "Verifiable location of the selected original-language concepts or scholarly interpretation",
+      "does_not_support": "Not an ancient manuscript facsimile or complete chapter critical-text collation"
+    },
+    {
+      "id": "S94",
+      "url": "https://najafdesertlibrary.com/book/الإلهيات-من-كتاب-الشفاء-تحقيق-حسن-زاده-آملى/v/1/p/50",
+      "type": "Arabic_original_language_edited_web_transcription",
+      "access": "selected_page_read",
+      "read_scope": "Ilahiyyat I.6 Arabic edited text p50, self-necessary cannot have external cause",
+      "supports": "Verifiable location of the selected original-language concepts or scholarly interpretation",
+      "does_not_support": "Not an ancient manuscript facsimile or complete chapter critical-text collation"
+    },
+    {
+      "id": "S95",
+      "url": "https://najafdesertlibrary.com/book/الإلهيات-من-كتاب-الشفاء-تحقيق-حسن-زاده-آملى/v/1/p/51",
+      "type": "Arabic_original_language_edited_web_transcription",
+      "access": "selected_page_read",
+      "read_scope": "Ilahiyyat I.6 Arabic edited text p51, possibility determined by a cause",
+      "supports": "Verifiable location of the selected original-language concepts or scholarly interpretation",
+      "does_not_support": "Not an ancient manuscript facsimile or complete chapter critical-text collation"
+    },
+    {
+      "id": "S96",
+      "url": "https://najafdesertlibrary.com/book/الإلهيات-من-كتاب-الشفاء-تحقيق-حسن-زاده-آملى/v/1/p/56",
+      "type": "Arabic_original_language_edited_web_transcription",
+      "access": "selected_page_read",
+      "read_scope": "Ilahiyyat I.7 Arabic edited text p56, uniqueness argument opening",
+      "supports": "Verifiable location of the selected original-language concepts or scholarly interpretation",
+      "does_not_support": "Not an ancient manuscript facsimile or complete chapter critical-text collation"
+    },
+    {
+      "id": "S97",
+      "url": "https://plato.stanford.edu/entries/ibn-sina-metaphysics/",
+      "type": "specialist_secondary",
+      "access": "expert_sections_read",
+      "read_scope": "SEP Ibn Sina's Metaphysics revised 2026-06-09, §§2-4, precise Ilahiyyat locators",
+      "supports": "Verifiable location of the selected original-language concepts or scholarly interpretation",
+      "does_not_support": "Not an ancient manuscript facsimile or complete chapter critical-text collation"
+    },
+    {
+      "id": "S98",
+      "url": "https://ablibrary.net/book_content/b/14870/273?lang=ar",
+      "type": "original_Arabic_other_work",
+      "access": "selected_page_read",
+      "read_scope": "Al-Isharat wa-al-Tanbihat Arabic edition p273, another work on necessity and quiddity",
+      "supports": "Verifiable location of the selected original-language concepts or scholarly interpretation",
+      "does_not_support": "Not an ancient manuscript facsimile or complete chapter critical-text collation"
+    },
+    {
+      "id": "S99",
+      "url": "https://ablibrary.net/book_content/b/5734/77",
+      "type": "alternative_Arabic_edition",
+      "access": "selected_page_read",
+      "read_scope": "al-Shifa Ilahiyyat I.6 alternative Madkour-edited Arabic p37",
+      "supports": "Verifiable location of the selected original-language concepts or scholarly interpretation",
+      "does_not_support": "Not an ancient manuscript facsimile or complete chapter critical-text collation"
+    },
+    {
+      "id": "S100",
+      "url": "https://ablibrary.net/book_content/b/15414/80?lang=ar",
+      "type": "Arabic_primary_other_volume",
+      "access": "selected_page_read",
+      "read_scope": "al-Shifa Logic edited Arabic p68, what/is-it and whether-it-exists questions",
+      "supports": "Verifiable location of the selected original-language concepts or scholarly interpretation",
+      "does_not_support": "Not an ancient manuscript facsimile or complete chapter critical-text collation"
     }
   ]
 }

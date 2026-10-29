@@ -1,0 +1,138 @@
+{
+  "schema_version": "0.1",
+  "batch": "R06-C",
+  "status": "provisional_edited_arabic_selected_pages_only",
+  "claims": [
+    {
+      "id": "R06C-C01",
+      "focus": "基本概念：存在者/事物/必然者不能循环定义",
+      "russell_locator": "S76 Book II Part II Ch X pp.423–425 (web transcription, not original print)",
+      "arabic_locator": "I.5 p39 S91",
+      "russell_reading": "罗素介绍普遍者和传承，却没有展开形而上学概念初始性。",
+      "argument": "现有阿语编辑文本明确主张这些概念首先在心中形成，定义多是提醒而非由更熟悉对象推得。",
+      "critical_pressure": "这是认知/语义起点，不等于对外在必然存在者的证明。",
+      "positive_appraisal": "保留罗素的普遍者史学教学，同时补正其对独立概念分析的忽略。",
+      "revision_trigger": "核I.5全部段落和现代英阿平行版。",
+      "source_ids": [
+        "S76",
+        "S91",
+        "S97"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R06C-C02",
+      "focus": "事物的循环定义：以‘可被陈述’说明仍需‘事物’",
+      "russell_locator": "S76 Book II Part II Ch X pp.423–425 (web transcription, not original print)",
+      "arabic_locator": "I.5 p41 S92",
+      "russell_reading": "罗素没有写出伊本西那对事物之定义循环的反驳。",
+      "argument": "原文批评以可陈述者定义事物，因为说明者所用语言同样预设‘事物/什么’。",
+      "critical_pressure": "不能由该批评推出日常提醒或解释全无用处。",
+      "positive_appraisal": "其语言分析值得与拉丁经院及现代逻辑史对读。",
+      "revision_trigger": "核阿语 shay/amr/mawjud 的完整上下文。",
+      "source_ids": [
+        "S76",
+        "S92",
+        "S97"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R06C-C03",
+      "focus": "本质/存在区分：什么与是否存在是两种疑问",
+      "russell_locator": "S76 Book II Part II Ch X pp.423–425 (web transcription, not original print)",
+      "arabic_locator": "I.5首段S91/S92；SEP§3 S97；al-Shifa Logic p68 S100",
+      "russell_reading": "罗素集中于普遍者而未展示‘是什么’与‘是否存在’之区分。",
+      "argument": "逻辑卷区别ma/hal提问，SEP给出Ilahiyyat I.5核心定位；只读过该章起始部分，仍需读后半原句。",
+      "critical_pressure": "概念区分不自动决定本质与存在在现实中如何组成；现代解释仍有分歧。",
+      "positive_appraisal": "可观察到伊本西那不只是亚里士多德注释者。",
+      "revision_trigger": "补读Ilahiyyat I.5 p42–48与同书逻辑卷全节。",
+      "source_ids": [
+        "S76",
+        "S91",
+        "S92",
+        "S97",
+        "S100"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R06C-C04",
+      "focus": "自身必然/自身可能：模态分割不同于存在论证明",
+      "russell_locator": "S76 Book II Part II Ch X pp.423–425 (web transcription, not original print)",
+      "arabic_locator": "I.6 p49 S93；另一编辑本p37 S99",
+      "russell_reading": "罗素过多强调阿拉伯哲学的传译作用，省略其模态论证。",
+      "argument": "从自身看，存在者或必然，或可能；可能者不能自足地确立其现实存在。",
+      "critical_pressure": "分类本身不等于必然者已被证明在现实中有实例。",
+      "positive_appraisal": "存在论具备可重构且能被质疑的独立推理链。",
+      "revision_trigger": "核I.6不同阿文编辑本的术语与版本页码。",
+      "source_ids": [
+        "S76",
+        "S93",
+        "S99",
+        "S97"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R06C-C05",
+      "focus": "自身必然者不能有外因：条件性反证",
+      "russell_locator": "S76 Book II Part II Ch X pp.423–425 (web transcription, not original print)",
+      "arabic_locator": "I.6 p50 S94",
+      "russell_reading": "罗素未呈现伊本西那对无原因必然者的论证。",
+      "argument": "若需外在条件才存在，则撇开条件便非自身必然，故与自身必然定义冲突。",
+      "critical_pressure": "这只证明如果自身必然者存在就无外因；独立的实际存在论证还须另列。",
+      "positive_appraisal": "清晰展示原作中的反证法和可挑战前提。",
+      "revision_trigger": "核I.6和VIII关于原因链的完整论证。",
+      "source_ids": [
+        "S76",
+        "S93",
+        "S94",
+        "S97"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R06C-C06",
+      "focus": "自身可能者依他因成为必然",
+      "russell_locator": "S76 Book II Part II Ch X pp.423–425 (web transcription, not original print)",
+      "arabic_locator": "I.6 p51 S95",
+      "russell_reading": "罗素极简篇幅省略可能/现实/原因区分。",
+      "argument": "在其自身不能决定存在时，现实存在由进一步原因确定；相对该原因必然。",
+      "critical_pressure": "依赖强因果充足性前提，不可把可能误译成‘随机概率’。",
+      "positive_appraisal": "把模态地位与因果关系分层是值得保存的实质哲学。",
+      "revision_trigger": "核I.6 p52–55和现代模态逻辑对比。",
+      "source_ids": [
+        "S76",
+        "S95",
+        "S97"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R06C-C07",
+      "focus": "必然存在者的唯一性需单独论证",
+      "russell_locator": "S76 Book II Part II Ch X pp.423–425 (web transcription, not original print)",
+      "arabic_locator": "I.7 p56 S96；另一著作al-Isharat p273 S98",
+      "russell_reading": "罗素不展示如何从无外因进而讨论必然存在者是否只能有一个。",
+      "argument": "I.7开头用假定两个必然存在者，检查二者区分是否要求附加条件；另一著作也阐述必然存在者的特殊地位。",
+      "critical_pressure": "只读I.7第一页，不冒称完整唯一性证明；另一著作不是同一原文卷次。",
+      "positive_appraisal": "说明必要者单一性是一组有争议的推理而非仅神学断言。",
+      "revision_trigger": "核I.7全章、另一著作的版本语义并构造强反例。",
+      "source_ids": [
+        "S76",
+        "S96",
+        "S98",
+        "S97"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    }
+  ]
+}

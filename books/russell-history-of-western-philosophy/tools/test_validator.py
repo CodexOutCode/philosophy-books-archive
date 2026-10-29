@@ -376,5 +376,37 @@ class ValidatorTests(unittest.TestCase):
 
 
 
+    def test_r06c_missing_witness(self):
+        with tempfile.TemporaryDirectory() as name:
+            root = Path(name)/"repo"
+            shutil.copytree(ROOT,root,ignore=shutil.ignore_patterns(".git","__pycache__"))
+            p = root/"02-annotations/R06-avicenna-claims.json"
+            x = json.loads(p.read_text(encoding="utf-8"))
+            x["claims"][0]["source_ids"]=["S76","S97"]
+            p.write_text(json.dumps(x,ensure_ascii=False),encoding="utf-8")
+            self.assertTrue(any("R06C no Arabic text" in e for e in validate(root)))
+
+    def test_r06c_fake_manuscript(self):
+        with tempfile.TemporaryDirectory() as name:
+            root = Path(name)/"repo"
+            shutil.copytree(ROOT,root,ignore=shutil.ignore_patterns(".git","__pycache__"))
+            p = root/"05-audit/R06C-ASSERTION-LEDGER.json"
+            x = json.loads(p.read_text(encoding="utf-8"))
+            x["ancient_manuscript_collated"]=True
+            p.write_text(json.dumps(x,ensure_ascii=False),encoding="utf-8")
+            self.assertTrue(any("R06C forged manuscript flag" in e for e in validate(root)))
+
+    def test_r06c_broken_ledger(self):
+        with tempfile.TemporaryDirectory() as name:
+            root = Path(name)/"repo"
+            shutil.copytree(ROOT,root,ignore=shutil.ignore_patterns(".git","__pycache__"))
+            p = root/"05-audit/R06C-ASSERTION-LEDGER.json"
+            x = json.loads(p.read_text(encoding="utf-8"))
+            x["items"].pop()
+            p.write_text(json.dumps(x,ensure_ascii=False),encoding="utf-8")
+            self.assertTrue(any("R06C audit mapping failed" in e for e in validate(root)))
+
+
+
 if __name__ == "__main__":
     unittest.main()

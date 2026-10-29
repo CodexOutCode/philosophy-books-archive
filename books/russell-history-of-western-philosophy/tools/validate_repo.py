@@ -416,6 +416,44 @@ def validate(root: Path = ROOT) -> list[str]:
                 if x.get("status") != "provisional" or x.get("old_english_translation_read") is not True or x.get("original_arabic_collated") is not False or x.get("independent_review") is not False:
                     errors.append(f"R06B forged item evidence: {x.get('id')}")
 
+    # R06-C: original-language edited selections are not manuscript witness verification.
+    cpath = root / "02-annotations/R06-avicenna-claims.json"
+    apath = root / "05-audit/R06C-ASSERTION-LEDGER.json"
+    if cpath.is_file():
+        crows = read_json(cpath).get("claims", [])
+        cids = [x.get("id") for x in crows]
+        if not crows or len(cids) != len(set(cids)):
+            errors.append("R06C duplicate/empty IDs")
+        for x in crows:
+            k = x.get("id")
+            if not isinstance(k,str) or not re.fullmatch(r"R06C-C[0-9]{2}",k):
+                errors.append(f"R06C bad ID: {k}")
+            if x.get("status") != "provisional" or x.get("independent_review") is not False:
+                errors.append(f"R06C false review flag: {k}")
+            if "S76" not in x.get("source_ids", []):
+                errors.append(f"R06C lacks Russell source: {k}")
+            if not set(x.get("source_ids", [])).issubset(source_ids):
+                errors.append(f"R06C lacks source ID: {k}")
+            if not {"S91","S92","S93","S94","S95","S96","S98","S99","S100"}.intersection(x.get("source_ids", [])):
+                errors.append(f"R06C no Arabic text: {k}")
+            for f in ("focus","russell_locator","arabic_locator","russell_reading","argument","critical_pressure","positive_appraisal","revision_trigger"):
+                if not x.get(f):
+                    errors.append(f"R06C missing {f}: {k}")
+        if not apath.is_file():
+            errors.append("R06C missing ledger")
+        else:
+            audit = read_json(apath)
+            rows = audit.get("items", [])
+            ids = [x.get("id") for x in rows]
+            if set(ids) != set(cids) or len(ids) != len(set(ids)):
+                errors.append("R06C audit mapping failed")
+            for flag in ("russell_first_print_collated","ancient_manuscript_collated","complete_I_5_to_I_7_read","independent_review"):
+                if audit.get(flag) is not False:
+                    errors.append(f"R06C forged manuscript flag: {flag}")
+            for item in rows:
+                if item.get("status") != "provisional" or item.get("ancient_manuscript_collated") is not False or item.get("independent_review") is not False:
+                    errors.append(f"R06C fake source audit: {item.get('id')}")
+
     for md in root.rglob("*.md"):
         if ".git" in md.parts:
             continue
