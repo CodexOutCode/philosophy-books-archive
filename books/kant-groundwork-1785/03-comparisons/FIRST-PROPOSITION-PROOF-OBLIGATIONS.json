@@ -291,6 +291,31 @@
                 "no_ci_actions": true,
                 "independent_review": "not_passed"
               }
+            },
+            "beneficence_supplement": {
+              "status": "open",
+              "scope": "cross_scope_AA4:423_429-431_and_later_AA6:390",
+              "report_ref": "../05-audit/BENEFICENCE-GOLDEN-RULE-OTHER-ENDS-LATITUDE-AUDIT.md",
+              "data_ref": "BENEFICENCE-RECIPROCITY-ADOPTION-APPLICATION.json",
+              "offline_checker_ref": "../05-audit/validate_beneficence_application.py",
+              "primary_anchor_count": 5,
+              "later_primary_anchor_count": 2,
+              "scholarly_readings_count": 3,
+              "source_evidence": "Sticker2024 updated publisher full HTML plus linked 2023-12 correction; Saunders/Slater/Sticker2024 open Wiley HTML; 1797 Kant AA6:390 German online transcribed text directly checked",
+              "adoption_vs_token": "genuine obligatory end adoption and maintenance not interchangeable with every instance of aid or maximal promotion",
+              "golden_rule_counterexample": "Kant AA4:430 note: person may forgo receiving aid to exempt giving; cannot ground beneficence in subjective reciprocity",
+              "normativity": "FH positive promotion and moral authority G2 remain independently unproven",
+              "logic_fixtures": 14,
+              "negative_countervaluations": 12,
+              "unresolved_bridges": 7,
+              "source_correction_retraction": false,
+              "original_1785_facsimile_checked": false,
+              "V008_original_dual_facs_checked": false,
+              "no_pilot_scope_expansion": true,
+              "no_new_pass_round": true,
+              "no_Actions_CI_run": true,
+              "independent_philosophy_acceptance": "not_passed",
+              "validation_scope": "remote Github JSON parsed and 14 JS formula truth tables + 12 explicit countervaluations checked; Python in full checkout NOT run"
             }
           }
         },
@@ -390,7 +415,9 @@
           "ful_joint_willing_context_ref": "../05-audit/FUL-SIMULTANEITY-KLEINGELD-WALSCHOTS-ONEILL-2023.md",
           "ful_joint_willing_inference_scope": "conditional_Kant_example_and_motive_means_not_RB3_proof",
           "finite_means_context_ref": "../05-audit/FUL-FINITE-MEANS-PRACTICAL-RATIONALITY-VS-MORAL-AUTHORITY.md",
-          "finite_means_context_status": "analytic_instrumental_necessity_is_not_categorical_moral_necessity"
+          "finite_means_context_status": "analytic_instrumental_necessity_is_not_categorical_moral_necessity",
+          "beneficence_context_ref": "../05-audit/BENEFICENCE-GOLDEN-RULE-OTHER-ENDS-LATITUDE-AUDIT.md",
+          "beneficence_context_scope": "adopting_obligatory_end_not_equivalent_to_each_assistance_token_or_maximum_behavior"
         }
       ]
     },
