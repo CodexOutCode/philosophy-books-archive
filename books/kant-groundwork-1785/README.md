@@ -97,6 +97,10 @@
 - [契约承诺、个人分工、独立救援理由与Kahn2026善良意志第一命题的原典审计](05-audit/INDIVIDUAL-REASON-SOURCES-PROMISE-ROLE-BENEFICENCE-KAHN-2026.md)
 - [20形式推论/17真实反例及10项分级原典学术来源](03-comparisons/INDIVIDUAL-REASONS-CONTRACT-VIRTUE-MORAL-WORTH-2026.json)
 - [离线校验个人义务、契约、道德价值与故意错误状态](05-audit/validate_individual_reason_sources_2026.py)
+- [GIII 新学术对抗：Esteves2024／Saunders2024／Sticker2014 的“演绎证明什么”](05-audit/GIII-DEDUCTION-TARGET-ESTEVES-SAUNDERS-STICKER-2026.md)
+- [六种不同哲学成功目标、14逻辑关系、12反例、八开放权威桥](03-comparisons/GIII-DEDUCTION-TARGET-COMPETING-INTERPRETATIONS-2026.json)
+- [离线检查第三部分研究的源级真实性及避免虚报规范权威](05-audit/validate_giii_deduction_targets_2026.py)
+
 - [实际远端回归日志：18真值表、16反模型、6虚构因果世界及18负例](05-audit/CAUSAL-ROLE-REMOTE-CHECK-RECORD-2026-10-29.md)
 - [R-B3第三命题的规范必然性、敬重与Folgerung推论范围（二轮未验收）](05-audit/R-B3-NECESSITY-AND-INFERENCE-SCOPE.md)
 - [R-B3第三轮：Schönecker 2012印284–285页三层严格演绎逐前提审计](05-audit/R-B3-SCHOENECKER-2012-DEDUCTION-PREMISE-AUDIT.md)
