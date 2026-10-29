@@ -532,6 +532,21 @@ def inspect(data):
                 or "still not directly read" not in third.get("source_limit", "")
                 or not third.get("audit_ref") or not third.get("checker_ref")):
             errors.append("R-B3 third pass falsely credits Schonecker conditional validity as Kant proof")
+    # Kahn 2026's AA4:393 unnumbered 'first proposition' is a
+    # contestable reconstruction, not Kant's labeled original argument.
+    gb2 = next((p for h in hypotheses for p in h.get("proof_obligations", [])
+                if p.get("id")=="G-B2"), {})
+    candidate = gb2.get("fourth_pass", {}).get("kahn_2026_first_proposition_candidate")
+    if not candidate:
+        errors.append("Kahn 2026's unnumbered-first-proposition candidate unexpectedly absent")
+    elif (candidate.get("status")!="context_only_OPEN"
+          or candidate.get("scope")!="main_P002_4:393_398_400_plus_later_6:401"
+          or candidate.get("scholar_url")!="https://onlinelibrary.wiley.com/doi/full/10.1111/phin.70036"
+          or "NOT PDF" not in candidate.get("reading","")
+          or "may be Kant's unnumbered first proposition" not in candidate.get("proposal","")
+          or "not author-numbered" not in candidate.get("warning","")
+          or candidate.get("independent_acceptance") is not False):
+        errors.append("Kahn 2026 interpretation asserted as Kant author's original numbered proposition or accepted proof")
     # G-B2 is audited separately from value and formal-law inference bridges.
     if data.get("respect_causality_ref"):
         proof = next((p for h in hypotheses for p in h.get("proof_obligations", [])
