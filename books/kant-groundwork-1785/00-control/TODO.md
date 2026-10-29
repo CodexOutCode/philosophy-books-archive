@@ -51,6 +51,10 @@
 
 **已执行**：确认[AA4:398.08](https://korpora.org/kant/aa04/398.html)“能力范围内行善是义务”就在KG-P002主试验中，修复其四条大小写错误原典URL并加`符合义务/出于同情/出于义务`候选译注；目视并核读Hope2026正式已接受PDF索引1、23、27页与§1–5论证，得出`义务不完全分类`不能简单改名为`个别场景必须救`、也不能由此偷得`严格有向请求权`。Duindam2025出版社索引实质段（全文405）补`拒救=放弃采纳目的`条件性救助桥；Johnson2010出版摘要及导言、Mihailov2025开放HTML全文补请求权与实施有效性竞争解释。[本批研究报告](../05-audit/RESCUE-TOKEN-DIRECTEDNESS-HOPE-DUINDAM-GALVIN-2026.md)、[16逻辑案例/8证据级来源/8开放桥的类型模型](../03-comparisons/RESCUE-CASE-BRIDGE-TYPED-OBLIGATIONS-2026.json)及[离线校验器](../05-audit/validate_rescue_case_bridge.py)已提交。远端原始JSON经JS真值枚举16/16、14真实反例全部通过；**不是完整checkout Python验收/CI**。R-B2仅在原第四轮嵌套附录，不扩试验页或虚造第五轮。继续在`低成本紧急救人`、`已有专业救援`、`风险冲突`、`人格受损的援助`上检验CASE桥是否独立有效；不能先把`必须救`藏到“黄金机会”定义。哲学独审0/7，V-008仍D1，不触发GitHub Actions/CI，不需手工审批。
 
+### 连续研究增量（2026-10-29）：新反方Nefsky/Tenenbaum2026全文与个别救援类型
+
+完成Nefsky/Tenenbaum2026 Springer开放HTML全文§1–7实读（非PDF）、发现其`pattern`长期/多人模式与`pivotal`当次实质性后果的解释，**正面不同意Hope2026“必须救人的实例仍可是不完全义务”分类**，他们将典型迫在眉睫救人称`perfect duty of rescue`。同时核Walla2015只有Springer摘要“latitudo在必要情形收缩”与不必由完全义务始终压倒，Duindam2025只有索引；直接查[AA6:230](https://korpora.org/kant/aa06/230.html)、[239](https://korpora.org/kant/aa06/239.html)、[395](https://korpora.org/kant/aa06/395.html)（1797在线德文）分开康德形式矛盾分类、目的采纳、指向受助者的主张、可外部强制权利。[新专项](../05-audit/RESCUE-STRUCTURAL-PERFECTION-NEFSKY-TENENBAUM-HOPE-WALLA-2026.md)、[18逻辑夹具/15反赋值、远距捐款和近处救助同等生命影响比较](../03-comparisons/RESCUE-STRUCTURAL-DUTY-CLASSIFICATION-2026.json)、[离线验证器](../05-audit/validate_rescue_structural_2026.py)已加入R-B2第四轮内嵌证据链。**GitHub原JSON经独立JS穷举18/18，15/15反例有效；完整仓库Python尚未执行，CI禁用**。实质开放桥：`因果决定性⇒救助义务`需要独立`CASE_NORM`，`必须救⇒完全(Kant)`与`必须救⇒严格权利`都不蕴含。哲学独审0/7、主试验不扩分母、V-008仍D1；既定流程继续不需批准。
+
 ## 固定首轮终点
 
 首轮终点是 KG-01 至 KG-04 中的“底本方案可复核 + AA 4:393–400 有界微试验 + 最小可用图谱规范 + 独立审查”。随后以第二部分公式关系做一次方法压力测试，再决定是否扩展全书。
