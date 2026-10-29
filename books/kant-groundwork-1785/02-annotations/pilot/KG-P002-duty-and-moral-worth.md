@@ -177,3 +177,14 @@ Noller（2025）[出版社公开8页正式节选](https://assets.cambridge.org/9
 **译注与验收**：建议正式术语图新增`无条件善的善良意志`、`行动出于义务`、`客观合乎义务`、`误以为有义务`、`道德价值`五个独立节点；“第一命题的起点=393页”仅挂**Kahn2026解释候选、强反方待审**状态。不要在任何1785自译中写“Kant明文第一命题是……”；更不能用`逻辑夹具通过`当作“本样本哲学独立审核通过”。
 
 参见[个体理由、契约法权与道德价值研究](../../05-audit/INDIVIDUAL-REASON-SOURCES-PROMISE-ROLE-BENEFICENCE-KAHN-2026.md)及[20条机读推论](../../03-comparisons/INDIVIDUAL-REASONS-CONTRACT-VIRTUE-MORAL-WORTH-2026.json)。
+
+
+## 2026-10-30 对抗译注｜Bader2026：在“从义务行动”与善良意志之间不可偷建定义式
+
+**原典回读**：[AA4:390.04–08](https://korpora.org/kant/aa04/390.html)前言的“合乎道德法则而且为了法则”；[AA4:393](https://korpora.org/kant/aa04/393.html)善良意志是无条件善；[AA4:397–398](https://korpora.org/kant/aa04/397.html)区分`pflichtmäßig`与`aus Pflicht`。**这三个术语不是同一个概念，AA4:390又在当前P002研究范围之前，仅为上下文证据**。
+
+**独立解释分歧**：[Samuel Kahn2026完整Wiley HTML](https://onlinelibrary.wiley.com/doi/full/10.1111/phin.70036)以`客观合义C ∧ 出于义务F`解释行为有道德价值的充要条件；[Ralf M. Bader《Morality, Legality, and Luck》Cambridge2026印本开放HTML §7.3.4](https://www.cambridge.org/core/books/law-and-morality-in-kant/morality-legality-and-luck/DD1C9E4FBE7E0DBFAE3F168DBE8787DB)提出`自爱在根本优先(G=false)`、`行动出于义务作为利己平局决胜(F=true)`且`行为合义(C=true)`的竞争案例，要求进一步确认行动者**基本意向`Gesinnung`**是否善良。二者都强调善良意志价值，**却不等于二者认可同一行为充分条件**。
+
+**主试验两条不可跨越的证据护栏**：(1) 康德前言说`道德善的行为 ⇒ 合义∧为了法则`，不能直接倒过来说`合义∧为了法则 ⇒ 道德价值`，否则暗中增加Kahn读法的解释前提；(2) [AA6:401](https://korpora.org/kant/aa06/401.html)只可作为1797后期德文文本比较，承认客观义务判定可能出错，仍须审Bader的“好Gesinnung保证合义”命题与具体认识错误如何相容。**不由作者真实世界行为反推其心中的基本意向**。
+
+已增加[正反专项](../../05-audit/KAHN-BADER-2026-GOOD-WILL-GESINNUNG-MORAL-WORTH-AUDIT.md)及[22项形式关系、18个反例](../../03-comparisons/KAHN-BADER-2026-MORAL-WORTH-CONDITIONS.json)。**暂为争议译注与论证卡，不批准G₂或P002哲学验收，不增加第五轮；V-008印80双版影像仍未通过D3**。
