@@ -1,0 +1,386 @@
+{
+  "schema_version": "0.1",
+  "unit": "KG-P002",
+  "status": "cross_scope_argument_audit_open_not_philosophy_accepted",
+  "main_pilot_scope": "AA4:393-400",
+  "cross_scope": "AA4:446-461_1785_digital_Akademie_not_original_facsimile",
+  "prior_audits": [
+    "../05-audit/O1-GIII-FREEDOM-AUTONOMY-RECIPROCITY-CIRCLE-AUDIT.md",
+    "../05-audit/GIII-SCOUNDREL-NORMATIVE-PRIORITY-AND-ALLISON-DIACHRONIC.md"
+  ],
+  "source_register": [
+    {
+      "id": "GIII_KANT",
+      "author": "Immanuel Kant",
+      "year": 1785,
+      "read_level": "German_AA4_digital_transcript_446_448_449_450_453_454_459_461_not_original_1785_print",
+      "anchors": [
+        "AA4:446",
+        "AA4:447",
+        "AA4:448",
+        "AA4:449",
+        "AA4:450",
+        "AA4:452",
+        "AA4:453",
+        "AA4:454",
+        "AA4:459",
+        "AA4:461"
+      ],
+      "url": "https://korpora.org/kant/aa04/450.html"
+    },
+    {
+      "id": "ESTEVES2024",
+      "author": "Julio Esteves",
+      "year": 2024,
+      "title": "A dedução do imperativo categórico na Fundamentação III: uma Auseinandersetzung",
+      "doi": "10.20396/kant.v19i00.8678829",
+      "url": "https://periodicos.sbu.unicamp.br/ojs/index.php/kant/article/download/8678829/35557/185873",
+      "read_level": "publisher_PDF_full_22_pages_extracted_text_key_sections_portuguese_screenshots_timeout_NOT_VISUALLY_VERIFIED",
+      "key_research": [
+        "separate external action freedom from internal will freedom",
+        "do not equate legislation Wille with executive Willkür",
+        "circle may not be logical reciprocity; core problem finite imperfect will and why duty binds"
+      ]
+    },
+    {
+      "id": "SAUNDERS2024",
+      "author": "Joe Saunders",
+      "year": 2024,
+      "title": "Some hope for Kant's Groundwork III",
+      "online_year": 2021,
+      "doi": "10.1080/0020174X.2021.1997798",
+      "url": "https://www.tandfonline.com/doi/full/10.1080/0020174X.2021.1997798",
+      "read_level": "publisher_search_index_long_paper_excerpt_including_methods_sections_and_conclusion_full_HTML_open_403_NOT_FULL_VERIFIED",
+      "key_research": [
+        "argue for rational will free will moral law",
+        "vindicate practical entitlement to think of oneself as free, not proof of moral law from scratch",
+        "distinguish rational will possession and freedom equivocation challenges"
+      ]
+    },
+    {
+      "id": "STICKER2014",
+      "author": "Martin Sticker",
+      "year": 2014,
+      "title": "How can Common Rational Capacities Confirm the Correctness of the Deduction in Groundwork III—and Why does it Matter?",
+      "doi": "10.1017/hgl.2014.20",
+      "url": "https://www.cambridge.org/core/journals/hegel-bulletin/article/how-can-common-rational-capacities-confirm-the-correctness-of-the-deduction-in-groundwork-iiiand-why-does-it-matter/19E1BA13EF4EF015FD749C2218C3C2F5",
+      "read_level": "Cambridge_open_full_HTML_sections_I_II_III_conclusion_not_PDF_previously_registered_KSEC18",
+      "key_research": [
+        "common agent can take the intelligible standpoint, affirm practice freedom",
+        "scoundrel higher worth not proof unconditional priority",
+        "deduction partially confirmed rather than independent G2 settled"
+      ]
+    },
+    {
+      "id": "KAHN2026",
+      "author": "Samuel Kahn",
+      "year": 2026,
+      "doi": "10.1111/phin.70036",
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/phin.70036",
+      "read_level": "Wiley_open_full_HTML_sections_1_3_previously_registered_KSEC41_not_PDF",
+      "key_research": [
+        "unconditional goodness of good will at AA4:393 might be a first unnumbered proposition",
+        "value source not same as independent G2 obligation proof"
+      ]
+    }
+  ],
+  "targets": [
+    {
+      "id": "T_VALUE",
+      "objective": "Explain good will's unconditional value and why action from duty may be worthy",
+      "central_anchor": "AA4:393,398-400",
+      "scholar": "Kahn2026",
+      "not_equivalent_to": "unconditional authority of law"
+    },
+    {
+      "id": "T_FREE",
+      "objective": "Vindicate practical assumption of freedom for rational deliberators without direct empirical proof",
+      "central_anchor": "AA4:447-448,459",
+      "scholar": "Saunders2024",
+      "not_equivalent_to": "metaphysical freedom known as fact"
+    },
+    {
+      "id": "T_PURE_LAW",
+      "objective": "Show autonomy relates free pure rational will to law in author's reciprocity thesis",
+      "central_anchor": "AA4:446-447",
+      "scholar": "Kant plus Esteves2024 target distinction",
+      "not_equivalent_to": "finite actual person already compliant"
+    },
+    {
+      "id": "T_FINITE",
+      "objective": "Explain how command/Sollen applies to imperfectly rational finite being rather than pure holy willing",
+      "central_anchor": "AA4:449,453-454",
+      "scholar": "Esteves2024",
+      "not_equivalent_to": "pure will law analytically contains obligations for finite will"
+    },
+    {
+      "id": "T_PRIORITY",
+      "objective": "Derive reason's categorical authority over inclination without a disguised bridge premise",
+      "central_anchor": "AA4:450,454-455,461",
+      "scholar": "Sticker2014 independent critical limit",
+      "not_equivalent_to": "rational standpoint has relatively higher inner value"
+    },
+    {
+      "id": "T_MOTIVE",
+      "objective": "Clarify what motivates finite agent to act from duty",
+      "central_anchor": "AA4:398-400,459-461",
+      "scholar": "Kant and Kahn2026",
+      "not_equivalent_to": "reason's lawful force objectively exists"
+    }
+  ],
+  "counterpressures": [
+    {
+      "id": "C1",
+      "status": "OPEN",
+      "label": "pure freedom is not automatically morally specific",
+      "question": "Why would self-legislated law be Kantian moral rather than nonmoral self-rule?"
+    },
+    {
+      "id": "C2",
+      "status": "OPEN",
+      "label": "practical assumption vs actual metaphysics",
+      "question": "What is warranted practically without claiming noumenal freedom proven as experience?"
+    },
+    {
+      "id": "C3",
+      "status": "OPEN",
+      "label": "finite will from pure law",
+      "question": "Why does a finite imperfect will face categorical Sollen if pure lawful will analytically wills the good?"
+    },
+    {
+      "id": "C4",
+      "status": "OPEN",
+      "label": "no consensus on alleged circle",
+      "question": "Distinguish conceptual reciprocity, epistemic premise-circularity and normative petitio without misrepresenting Esteves."
+    },
+    {
+      "id": "C5",
+      "status": "OPEN",
+      "label": "rational standpoint priority",
+      "question": "Higher relative inner worth is not yet impossibility of overriding it in any case."
+    },
+    {
+      "id": "C6",
+      "status": "OPEN",
+      "label": "non-moral freedom interpretation",
+      "question": "Saunders defends entitlement to freedom but does not claim entire law independently established."
+    },
+    {
+      "id": "C7",
+      "status": "OPEN",
+      "label": "values vs obligation",
+      "question": "Unconditionally valued good will not itself the complete explanation of unconditionally binding law."
+    },
+    {
+      "id": "C8",
+      "status": "OPEN",
+      "label": "critical limits",
+      "question": "Do not conflate Kant's refusal to explain freedom's natural mechanism with proof that law lacks force."
+    }
+  ],
+  "formal_vocabulary": {
+    "GOOD_WILL_VALUED": "AA4:393 good will judged unconditionally good, separate from moral law validity",
+    "BINDING": "categorical objective authority for all relevant rational agents; stronger G2 thesis",
+    "FREE_IDEA": "actor must assume freedom from a practical standpoint, not empirically known metaphysical freedom",
+    "FREE_METAPHYSICS": "actual theoretical knowledge of noumenal freedom",
+    "F": "formal free will under reciprocity illustration",
+    "LAW": "formal law under reciprocity illustration",
+    "RATIONAL_HIGHER": "intelligible rational standpoint has relatively higher value for the agent",
+    "DELIBERATE": "agent deliberates rationally, with no independent premise establishing practical freedom",
+    "TWO_STANDPOINTS": "agent can think sensuous and intelligible perspectives",
+    "NORMATIVE_PRIORITY": "rational standpoint is authoritative against all relevant contrary preferences",
+    "MORAL_RECOGNITION": "agent acknowledges moral exemplar or the rational standpoint",
+    "ACTUAL_OBEDIENCE": "agent factually complies with the law in this token",
+    "FINITE_OUGHT": "categorical demand experienced by imperfect finite will",
+    "FREE_CAUSAL_MECHANISM_EXPLAINED": "explanatory mechanism of freedom available to empirical inquiry",
+    "PURE_WILL_LAW": "pure perfectly rational will naturally willing law",
+    "PRACTICAL_FREEDOM_BRIDGE": "separately defended transition from deliberation to practical idea of freedom",
+    "RATIONAL_LAW": "rational maxim has lawlike form, still requires normative basis",
+    "NORMATIVE_BRIDGE": "independently justified reason why lawlike practical self-legislation unconditionally binds subject"
+  },
+  "logic_fixtures": [
+    {
+      "id": "GT1",
+      "premises": [
+        "GOOD_WILL_VALUED"
+      ],
+      "conclusion": "BINDING",
+      "expected_entails": false,
+      "countervaluation": {
+        "GOOD_WILL_VALUED": true,
+        "BINDING": false
+      }
+    },
+    {
+      "id": "GT2",
+      "premises": [
+        "FREE_IDEA"
+      ],
+      "conclusion": "FREE_METAPHYSICS",
+      "expected_entails": false,
+      "countervaluation": {
+        "FREE_IDEA": true,
+        "FREE_METAPHYSICS": false
+      }
+    },
+    {
+      "id": "GT3",
+      "premises": [
+        "F -> LAW",
+        "LAW -> F"
+      ],
+      "conclusion": "LAW",
+      "expected_entails": false,
+      "countervaluation": {
+        "F": false,
+        "LAW": false
+      }
+    },
+    {
+      "id": "GT4",
+      "premises": [
+        "RATIONAL_HIGHER"
+      ],
+      "conclusion": "BINDING",
+      "expected_entails": false,
+      "countervaluation": {
+        "RATIONAL_HIGHER": true,
+        "BINDING": false
+      }
+    },
+    {
+      "id": "GT5",
+      "premises": [
+        "DELIBERATE"
+      ],
+      "conclusion": "FREE_IDEA",
+      "expected_entails": false,
+      "countervaluation": {
+        "DELIBERATE": true,
+        "FREE_IDEA": false
+      }
+    },
+    {
+      "id": "GT6",
+      "premises": [
+        "TWO_STANDPOINTS"
+      ],
+      "conclusion": "NORMATIVE_PRIORITY",
+      "expected_entails": false,
+      "countervaluation": {
+        "TWO_STANDPOINTS": true,
+        "NORMATIVE_PRIORITY": false
+      }
+    },
+    {
+      "id": "GT7",
+      "premises": [
+        "MORAL_RECOGNITION"
+      ],
+      "conclusion": "ACTUAL_OBEDIENCE",
+      "expected_entails": false,
+      "countervaluation": {
+        "MORAL_RECOGNITION": true,
+        "ACTUAL_OBEDIENCE": false
+      }
+    },
+    {
+      "id": "GT8",
+      "premises": [
+        "FINITE_OUGHT"
+      ],
+      "conclusion": "ACTUAL_OBEDIENCE",
+      "expected_entails": false,
+      "countervaluation": {
+        "FINITE_OUGHT": true,
+        "ACTUAL_OBEDIENCE": false
+      }
+    },
+    {
+      "id": "GT9",
+      "premises": [
+        "BINDING"
+      ],
+      "conclusion": "FREE_CAUSAL_MECHANISM_EXPLAINED",
+      "expected_entails": false,
+      "countervaluation": {
+        "BINDING": true,
+        "FREE_CAUSAL_MECHANISM_EXPLAINED": false
+      }
+    },
+    {
+      "id": "GT10",
+      "premises": [
+        "PURE_WILL_LAW"
+      ],
+      "conclusion": "FINITE_OUGHT",
+      "expected_entails": false,
+      "countervaluation": {
+        "PURE_WILL_LAW": true,
+        "FINITE_OUGHT": false
+      }
+    },
+    {
+      "id": "GT11",
+      "premises": [
+        "DELIBERATE",
+        "PRACTICAL_FREEDOM_BRIDGE",
+        "(DELIBERATE & PRACTICAL_FREEDOM_BRIDGE) -> FREE_IDEA"
+      ],
+      "conclusion": "FREE_IDEA",
+      "expected_entails": true,
+      "warning": "CONDITIONAL_FORMAL_VALIDITY_ONLY_normative_premise_requires_independent_defense"
+    },
+    {
+      "id": "GT12",
+      "premises": [
+        "FREE_IDEA",
+        "RATIONAL_LAW",
+        "NORMATIVE_BRIDGE",
+        "(FREE_IDEA & RATIONAL_LAW & NORMATIVE_BRIDGE) -> BINDING"
+      ],
+      "conclusion": "BINDING",
+      "expected_entails": true,
+      "warning": "CONDITIONAL_FORMAL_VALIDITY_ONLY_normative_premise_requires_independent_defense"
+    },
+    {
+      "id": "GT13",
+      "premises": [
+        "MORAL_RECOGNITION"
+      ],
+      "conclusion": "NORMATIVE_PRIORITY",
+      "expected_entails": false,
+      "countervaluation": {
+        "MORAL_RECOGNITION": true,
+        "NORMATIVE_PRIORITY": false
+      }
+    },
+    {
+      "id": "GT14",
+      "premises": [
+        "BINDING"
+      ],
+      "conclusion": "GOOD_WILL_VALUED",
+      "expected_entails": false,
+      "countervaluation": {
+        "BINDING": true,
+        "GOOD_WILL_VALUED": false
+      }
+    }
+  ],
+  "historical_guards": {
+    "no_new_review_round": true,
+    "no_main_pilot_range_expansion": true,
+    "no_1785_original_print_checked_claim": true,
+    "no_V008_double_print80_D3_upgrade": true,
+    "no_2024_Esteves_PDF_visual_verified_claim": true,
+    "no_2024_Saunders_entire_full_text_read_claim": true,
+    "no_Sticker_new_independent_duplicate_claim": true,
+    "no_Kahn_author_numbered_first_prop_claim": true,
+    "no_freedom_assumption_as_empirical_proof": true,
+    "no_reciprocity_as_independent_validity_proof": true,
+    "no_relative_value_as_unconditional_normativity_proof": true,
+    "no_philosophical_independent_pass": true,
+    "no_Github_Actions_CI": true
+  }
+}
