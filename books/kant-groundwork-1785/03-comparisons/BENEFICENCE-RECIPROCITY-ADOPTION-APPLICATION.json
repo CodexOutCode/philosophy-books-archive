@@ -1,0 +1,341 @@
+{
+  "schema_version": "0.1",
+  "unit_id": "KG-P002",
+  "status": "cross_scope_context_open_not_independently_accepted",
+  "primary_scope": "AA 4:393-400",
+  "context_AA4": [
+    "4:423",
+    "4:429",
+    "4:430",
+    "4:431"
+  ],
+  "context_later_1797": [
+    "6:390"
+  ],
+  "new_round": false,
+  "origin": {
+    "KANT_GMS": {
+      "url": "https://korpora.org/kant/aa04/430.html",
+      "tier": "Akademie_online_German_transcript_not_1785_original_scan",
+      "anchors": [
+        "4:423.17-35",
+        "4:429.01-13",
+        "4:430.10-27",
+        "4:430 golden-rule footnote",
+        "4:431.01-18"
+      ]
+    },
+    "KANT_MS": {
+      "url": "https://korpora.org/kant/aa06/390.html",
+      "tier": "1797_later_work_Akademie_German_transcript_directly_checked",
+      "anchors": [
+        "6:390.04-12",
+        "6:390.18-29"
+      ]
+    },
+    "STICKER2024": {
+      "url": "https://link.springer.com/article/10.1007/s10892-023-09463-4",
+      "doi": "10.1007/s10892-023-09463-4",
+      "year": 2024,
+      "online_year": 2023,
+      "tier": "publisher_open_full_HTML_sections_1_to_6_not_PDF",
+      "thesis": "obligatory end adoption and maintenance nonoptional, application requires judgment, room for personal ends"
+    },
+    "STICKER_CORR": {
+      "url": "https://link.springer.com/article/10.1007/s10892-023-09469-y",
+      "doi": "10.1007/s10892-023-09469-y",
+      "online": "2023-12-23",
+      "journal": 2024,
+      "tier": "publisher_open_full_HTML_correction",
+      "corrects": "duplicated original footnote 1 and footnote 5 passage on ought-implies-can and practical resource limits",
+      "related_original": "10.1007/s10892-023-09463-4",
+      "not_retraction": true
+    },
+    "SAUNDERS_SLATER_STICKER2024": {
+      "url": "https://compass.onlinelibrary.wiley.com/doi/full/10.1111/phc3.12998",
+      "doi": "10.1111/phc3.12998",
+      "authors": [
+        "Joe Saunders",
+        "Joe Slater",
+        "Martin Sticker"
+      ],
+      "tier": "publisher_open_full_HTML_sections_2_to_5",
+      "thesis": "latitude and duty self-moderation as responses to overdemandingness remain controversial",
+      "overlaps_sticker2024_author": true
+    }
+  },
+  "terms": {
+    "R": "subjective desire to receive assistance in future, may be false",
+    "H": "humanity as objective end as described by Kant, separate independent philosophical warrant",
+    "X": "additional independently justified positive-duty normative bridge from humanity to adopting beneficence",
+    "A": "genuine adoption of beneficence as obligatory end, not just external declaration",
+    "DECL": "self-description as beneficent without maintenance evidence",
+    "MAINTAIN": "ongoing attention/commitment to beneficiaries in deliberation",
+    "T": "particular token act of aid actually performed",
+    "URG": "need has urgency in a particular case",
+    "CAP": "agent capable within relevant competing demands and resources",
+    "CASE": "additional independent case-specific obligation bridge",
+    "DUTY_T": "this token normatively required, not performed",
+    "MAX": "always doing maximum conceivable beneficence",
+    "LAT": "latitude in manner or extent of complying with imperfect duty",
+    "NEVER": "general maxim of never helping anyone",
+    "ALL_WISHES": "must satisfy all wishes regardless of legitimacy and resources",
+    "O": "independently valid categorical obligation to promote others' permissible ends"
+  },
+  "cases": [
+    {
+      "id": "anti_reciprocal",
+      "status": "interpretive_stress",
+      "source": "AA4:430 footnote",
+      "point": "subject rejects being helped yet can still be obliged to adopt beneficence"
+    },
+    {
+      "id": "missed_donation",
+      "status": "interpretive_stress",
+      "source": "AA6:390 / Sticker2024",
+      "point": "one optional omission does not prove a maxim of never helping"
+    },
+    {
+      "id": "shallow_pond",
+      "status": "interpretive_stress",
+      "source": "Sticker2024",
+      "point": "easy rescue may call for action without requiring global maximization"
+    },
+    {
+      "id": "distant_aid",
+      "status": "interpretive_stress",
+      "source": "Sticker2024",
+      "point": "remote obligations, finite capacity, prior commitments and individual projects must be assessed"
+    },
+    {
+      "id": "always_zero_help",
+      "status": "interpretive_stress",
+      "source": "AA6:390.18-29 / Sticker2024",
+      "point": "indefinite never-help pattern undermines claim to have sincerely adopted the end"
+    }
+  ],
+  "logic_fixtures": [
+    {
+      "id": "BG1",
+      "premises": [
+        "R"
+      ],
+      "conclusion": "O",
+      "expected_entails": false,
+      "witness": {
+        "R": true,
+        "O": false
+      }
+    },
+    {
+      "id": "BG2",
+      "premises": [
+        "!R"
+      ],
+      "conclusion": "!O",
+      "expected_entails": false,
+      "witness": {
+        "R": false,
+        "O": true
+      }
+    },
+    {
+      "id": "BG3",
+      "premises": [
+        "H"
+      ],
+      "conclusion": "A",
+      "expected_entails": false,
+      "witness": {
+        "H": true,
+        "A": false
+      }
+    },
+    {
+      "id": "BG4",
+      "premises": [
+        "H",
+        "X",
+        "(H & X) -> A"
+      ],
+      "conclusion": "A",
+      "expected_entails": true,
+      "warning": "conditional Boolean validity does not prove bridge X or CASE"
+    },
+    {
+      "id": "BG5",
+      "premises": [
+        "A"
+      ],
+      "conclusion": "T",
+      "expected_entails": false,
+      "witness": {
+        "A": true,
+        "T": false
+      }
+    },
+    {
+      "id": "BG6",
+      "premises": [
+        "!T"
+      ],
+      "conclusion": "!A",
+      "expected_entails": false,
+      "witness": {
+        "T": false,
+        "A": true
+      }
+    },
+    {
+      "id": "BG7",
+      "premises": [
+        "A"
+      ],
+      "conclusion": "MAX",
+      "expected_entails": false,
+      "witness": {
+        "A": true,
+        "MAX": false
+      }
+    },
+    {
+      "id": "BG8",
+      "premises": [
+        "DECL"
+      ],
+      "conclusion": "MAINTAIN",
+      "expected_entails": false,
+      "witness": {
+        "DECL": true,
+        "MAINTAIN": false
+      }
+    },
+    {
+      "id": "BG9",
+      "premises": [
+        "A",
+        "MAINTAIN"
+      ],
+      "conclusion": "T",
+      "expected_entails": false,
+      "witness": {
+        "A": true,
+        "MAINTAIN": true,
+        "T": false
+      }
+    },
+    {
+      "id": "BG10",
+      "premises": [
+        "URG",
+        "CAP"
+      ],
+      "conclusion": "DUTY_T",
+      "expected_entails": false,
+      "witness": {
+        "URG": true,
+        "CAP": true,
+        "DUTY_T": false
+      }
+    },
+    {
+      "id": "BG11",
+      "premises": [
+        "A",
+        "MAINTAIN",
+        "URG",
+        "CAP",
+        "CASE",
+        "(A & MAINTAIN & URG & CAP & CASE) -> DUTY_T"
+      ],
+      "conclusion": "DUTY_T",
+      "expected_entails": true,
+      "warning": "conditional Boolean validity does not prove bridge X or CASE"
+    },
+    {
+      "id": "BG12",
+      "premises": [
+        "!T"
+      ],
+      "conclusion": "NEVER",
+      "expected_entails": false,
+      "witness": {
+        "T": false,
+        "NEVER": false
+      }
+    },
+    {
+      "id": "BG13",
+      "premises": [
+        "LAT"
+      ],
+      "conclusion": "!A",
+      "expected_entails": false,
+      "witness": {
+        "LAT": true,
+        "A": true
+      }
+    },
+    {
+      "id": "BG14",
+      "premises": [
+        "A"
+      ],
+      "conclusion": "ALL_WISHES",
+      "expected_entails": false,
+      "witness": {
+        "A": true,
+        "ALL_WISHES": false
+      }
+    }
+  ],
+  "unresolved_bridges": [
+    {
+      "id": "BR1",
+      "status": "open",
+      "question": "How justify humanity as objective end noncircularly if agent refuses reciprocity?"
+    },
+    {
+      "id": "BR2",
+      "status": "open",
+      "question": "Why does noninterference not exhaust treatment of other persons as ends?"
+    },
+    {
+      "id": "BR3",
+      "status": "open",
+      "question": "How to identify genuine maintained obligatory-end adoption beyond declarations or isolated token actions?"
+    },
+    {
+      "id": "BR4",
+      "status": "open",
+      "question": "Which noncircular case-specific bridge obliges easy rescue without maximizing all aid?"
+    },
+    {
+      "id": "BR5",
+      "status": "open",
+      "question": "What limits on scope, resources, competing duties and other ends are legitimate?"
+    },
+    {
+      "id": "BR6",
+      "status": "open",
+      "question": "Can Sticker2024 personal-end latitude be reconciled with Kant 6:390 restricting maxims of duty only by other duties?"
+    },
+    {
+      "id": "BR7",
+      "status": "open",
+      "question": "Keep 1797 later morality text apart from 1785 original witnesses and FUL-P002 primary scope"
+    }
+  ],
+  "guards": {
+    "no_primary_scope_expansion": true,
+    "no_fifth_round": true,
+    "no_philosophy_acceptance": true,
+    "no_original_1785_facsimile_upgrade": true,
+    "no_V008_D3_upgrade": true,
+    "no_1797_as_1785": true,
+    "no_correction_as_new_independent_paper": true,
+    "no_double_count_sticker_authorship": true,
+    "no_Boolean_proof_as_moral_validity": true,
+    "no_GitHub_Actions_CI": true
+  }
+}
