@@ -1,5 +1,14 @@
 # 验收与修订日志
 
+## 2026-10-29｜“拒救=放弃仁爱”溯源和旧验证器删除节点绕过漏洞修复
+
+- **研究证据真实升级**：APW2012博士论文(201数字页)Ch5约索引144–152直接阅读，原PDF index146(印147)确实截图核验；作者明称“拒救可能意味放弃仁爱”是其`my intuition`且限于充分情境。原文同时论仍可选择救援方法、个人真实需要及第三人严格义务。APW2015期刊另著仅摘要；绝不让一位作者两份关联文献冒充互不相关两个独立学者来源。
+- **2019/2025高密度原作者索引**：Kleingeld2019 Oxford索引§I/III/IV实质段区分“已采纳仁爱但因另一义务暂不助／未采纳／主动拒绝仁爱”三类，Zimmermann2025 T&F索引段分析`verstatten/Ausnahme`和施行裁量。两篇直接页面失败，不报告完整期刊全文或PDF已读；AA4:421脚注、423、424及AA6:390/393均另核德文数字转录而非1785原版扫描。
+- **工件与检查**：[审计报告](../05-audit/CASE-BRIDGE-WALLA-ORIGINAL-KLEINGELD-2019-ZIMMERMANN-2025.md)、[16真实公式关系、14有效反模型及6分级来源](../03-comparisons/CASE-BRIDGE-NONBENEFICENCE-MAXIM-SEMANTICS-2026.json)、[stdlib离线脚本](../05-audit/validate_case_bridge_nonbeneficence.py)提交到现有Draft PR。已直接在GitHub远端原JSON使用JS真值枚举16/16、14/14反例校验；**完整checkout下的Python程序及16负例未实跑**，不可声称通过。
+- **重要工程改造**：此前父`validate_proof_obligations.py`按`if child:`判断结构，缺失整个学术证据节点可能绕过审核；新增**八个嵌套节点存在性守卫**与APW2012证据等级级联审核，即使删除完整`case_bridge_2026`或`maxim_semantics_review`也应报告错误。其代码已提交，完整Python执行未验证。
+- 仍R-B2第四轮，主范围AA4:393–400，原计数7/7、4/7、3/7、2/7、独立哲学验收0/7。1785/1786 V-008原版印80图像未取D3，PR Draft，不做GitHub Actions/CI。
+
+
 ## 2026-10-29｜Nefsky/Tenenbaum2026反例使“完美义务”定义成为显式争论：新增18逻辑与配对案例（非哲学验收）
 
 - 本轮**真实读Springer公开HTML全文**：Nefsky/Tenenbaum2026，主要§1–7，模式依赖vs个别实质结果差异，提出落水低成本必救为其`perfect duty`；与Hope2026已接受稿全文的“仍为不完全义务个别实例”的分类区别不可抹平。**Walla2015只见Springer摘要与注释、Duindam2025仍搜索长片段（页面405）、Johnson2010只官方摘要/导言**，新文献分层登记。
