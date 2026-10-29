@@ -90,6 +90,7 @@
 - [集体救援不自动传递个人行动义务：Mellor2025/Asker2023全文研究](05-audit/COLLECTIVE-RESCUE-NO-TRANSMISSION-MELLOR-ASKER-2025.md)
 - [双人手术与远程捐赠8协调世界、16真值关系/14反赋值模型](03-comparisons/COLLECTIVE-RESCUE-JOINT-OUGHT-INDIVIDUAL-REASONS-2026.json)
 - [离线校验成员理由、群体义务和来源等级（不触发CI）](05-audit/validate_collective_rescue_transmission.py)
+- [Herman1983期刊原PDF印236–239实际核图：义务可作为许可限制、感情不与义务互斥，善良意志不按行为数计](05-audit/HERMAN-1983-PRIMARY-SECONDARY-MOTIVE-GOOD-WILL-2026.md)
 - [2026新争论：Kahn行为道德价值条件 vs Bader根本Gesinnung与偶然合义](05-audit/KAHN-BADER-2026-GOOD-WILL-GESINNUNG-MORAL-WORTH-AUDIT.md)
 - [22条逻辑检查/18反例与6个思想实验的两套价值判据](03-comparisons/KAHN-BADER-2026-MORAL-WORTH-CONDITIONS.json)
 - [离线逻辑、学术来源等级、AA4与AA6版本边界校验器](05-audit/validate_kahn_bader_worth.py)
