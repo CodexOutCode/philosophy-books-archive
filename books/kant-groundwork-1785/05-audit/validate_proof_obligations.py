@@ -203,6 +203,26 @@ def inspect(data):
                 or joint.get("no_pilot_scope_expansion") is not True
                 or joint.get("no_new_pass_round") is not True):
             errors.append("FUL joint-willing cross-range study improperly implies moral validity or completed original-edition collation")
+    # Finite practical-means interpretation: Kant's analytic hypothetical
+    # end-means relation and Kleingeld's future capacity do not establish G2.
+    fm = joint.get("finite_means_supplement") if joint else None
+    if fm:
+        if (fm.get("status")!="open"
+                or fm.get("scope")!="AA4:414-420,423 context-only, no pilot expansion"
+                or fm.get("model_ref")!="FUL-FINITE-MEANS-QUANTIFIER-NORMATIVITY.json"
+                or fm.get("validator_ref")!="../05-audit/validate_ful_finite_means.py"
+                or fm.get("primary_anchors")!=8 or fm.get("models")!=14
+                or fm.get("invalidity_witnesses")!=11 or fm.get("open_bridges")!=6
+                or fm.get("independent_authority_G2")!="not_established"
+                or "Timmons2023 publisher abstract ONLY" not in fm.get("opposing_views","")
+                or "full checkout Python script not executed" not in fm.get("local_validation","")
+                or fm.get("D3_1785") is not False
+                or fm.get("D3_1786_V008") is not False
+                or fm.get("no_new_pass") is not True
+                or fm.get("no_pilot_expansion") is not True
+                or fm.get("no_ci_actions") is not True
+                or fm.get("independent_review")!="not_passed"):
+            errors.append("Finite means research misread as categorical moral validity, original-image proof or CI check")
     # R-B3: a truth-value counterexample only establishes non-entailment absent a bridge.
     r_b3 = next((p for h in hypotheses for p in h.get("proof_obligations", [])
                  if p.get("id") == "R-B3"), {})
