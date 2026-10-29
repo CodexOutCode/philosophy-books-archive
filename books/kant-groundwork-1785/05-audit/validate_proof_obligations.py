@@ -328,6 +328,47 @@ def inspect(data):
             or taxonomy.get("no_actions_ci") is not True
             or taxonomy.get("full_checkout_python_test_executed") is not False):
             errors.append("structural rescue study misrepresented Kant's taxonomy, rights, sources, pilot, or CI status")
+    # Harden against silently deleting a whole supplemental research node.
+    # Older checkers validated node fields only if the node existed.
+    for node_name, node in (
+        ("giii", giii),
+        ("scoundrel_review", scoundrel),
+        ("g2_public_reason", public_reason),
+        ("ful_joint_willing_review", joint),
+        ("finite_means_supplement", fm),
+        ("beneficence_supplement", charity),
+        ("temporal_supplement", temporal),
+        ("case_bridge_2026", rescue),
+    ):
+        if not isinstance(node, dict) or not node:
+            errors.append("required research evidence node missing: " + node_name)
+
+    # Primary-author APW2012 text must not be replaced by a Duindam index
+    # or incorrectly double-counted as full APW2015 journal research.
+    triad = rescue.get("maxim_semantics_review") if isinstance(rescue, dict) else None
+    if not isinstance(triad, dict):
+        errors.append("required research evidence node missing: maxim_semantics_review")
+    elif (triad.get("status") != "open"
+            or triad.get("scope") != "AA4:398 existing pilot plus AA4:421,423,424 and 1797 AA6:390,393 context_only"
+            or triad.get("model_ref") != "CASE-BRIDGE-NONBENEFICENCE-MAXIM-SEMANTICS-2026.json"
+            or triad.get("validator_ref") != "../05-audit/validate_case_bridge_nonbeneficence.py"
+            or triad.get("source_records") != 6
+            or "only index 146 visually checked" not in triad.get("original_author_phd", "")
+            or "abstract only" not in triad.get("separate_article", "")
+            or "search indexed" not in triad.get("Kleingeld2019", "")
+            or "direct PDF and HTML 403" not in triad.get("Zimmermann2025", "")
+            or len(triad.get("canonical_three_senses", [])) != 3
+            or triad.get("logic_fixtures") != 16
+            or triad.get("invalid_countervaluations") != 14
+            or triad.get("open_philosophy_bridges") != 8
+            or triad.get("no_1785_D3_claim") is not True
+            or triad.get("no_V008_D3_claim") is not True
+            or triad.get("no_new_pilot_page") is not True
+            or triad.get("no_new_review_round") is not True
+            or triad.get("no_CI_Actions") is not True
+            or triad.get("philosophy_independent_acceptance") != "not_passed"
+            or triad.get("python_full_repo_run") is not False):
+        errors.append("nonbeneficence maxim/type source evidence overclaimed or philosophical proof falsely passed")
     # R-B3: a truth-value counterexample only establishes non-entailment absent a bridge.
     r_b3 = next((p for h in hypotheses for p in h.get("proof_obligations", [])
                  if p.get("id") == "R-B3"), {})
