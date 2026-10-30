@@ -1,5 +1,13 @@
 # 接手说明｜当前阶段
 
+## 2026-10-31 本轮校正断点｜E03/E05 Keeling 二阶归属被误提级的风险已封堵
+
+- **实际原作者复核**：从[Kahn2026 §1及注11](https://onlinelibrary.wiley.com/doi/full/10.1111/phin.70036)厘清主要动机「充分理由」、次要动机「必要理由」是在**准则角色**层陈述，Kahn没有明定其等于外显动作的but-for。我们列`K-DEED / K-ACTION-QUA-MAXIM / K-END-WITHIN-PLAN`三个**未定的研究者形式化**，都不归作者为已确定结论。
+- **具体逻辑纠错**：复读[Keeling2024 §3.1/§3.2.1](https://onlinelibrary.wiley.com/doi/full/10.1111/phpr.13069)混合式`causal sustaining + doxastic reason-kind appraisal`；此前E03仅设定「外显动作相同/理由不同」，无法证完整混合条件；E05两项否决虽可设定为真实，但不能用单次移除的结果证明有无排除性因果贡献。作者侧研究[勘误报告](../05-audit/BK3-NECESSARY-REASON-AND-SECOND-ORDER-HYBRID-CORRECTION-2026.md)和[旧模型原位v1.1](../03-comparisons/BK3-COUNTERFACTUAL-BASING-EVIDENCE-PROTOCOL-2026.json)已落地；**没有新增重复案例**。
+- **强制状态**：E03 `KEELING_HYBRID=NOT_ESTABLISHED`、`KAHN_NECESSITY=UNSETTLED`；E05 `MORAL_VETO_STIPULATED_NOT_INFERRED_FROM_SINGLE_REMOVAL`且`KEELING_HYBRID=NOT_ESTABLISHED`。`validate_bk3_counterfactual_basing.py`新增规则及六项故意错误突变用例；它是离线静态守卫，不是现实动机证据。
+- **交接后的自然延续**：尝试以Herman1993完整正式正文验证其「次要限制」与严格行动W的原文界线，或沿第十七节研究含准则的行动个体化；但不得假称Kahn已选择三种形式化之一。旧四轮覆盖7/7、4/7、3/7、2/7和**独立0/7**不变，首批AA393–400不扩、1785初版/V008双边D3未得，PR#38 Draft不合并、绝不执行Actions/CI。
+
+
 ## 2026-10-31 最新断点｜动作反事实与理由因果关系拆分；Kahn—Herman文献出处修正
 
 - **本轮实际提交**：[反事实理由归属与历史解释对抗报告](../05-audit/BK3-COUNTERFACTUAL-EVIDENCE-BASING-AND-KAHN-HERMAN-ATTRIBUTION-2026.md)、[10场景16条禁止推论机读模型](../03-comparisons/BK3-COUNTERFACTUAL-BASING-EVIDENCE-PROTOCOL-2026.json)、`05-audit/validate_bk3_counterfactual_basing.py`（离线静态校验器），并续写BK3论文正文第十六节。新开放桥`BK3_C5`为Kahn必要理由的行动个体化，`BK3_C6`为反事实归因的证据上限，**两项仍OPEN**。
