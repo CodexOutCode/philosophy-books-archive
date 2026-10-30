@@ -2,6 +2,10 @@
 
 状态定义：待开始、进行中、待验证、待发布、已完成、部分完成、受阻。每项必须列出问题、依赖、产物、验收条件、状态、证据和下一步。历史完成记录进入 ACCEPTANCE-LOG，不重复维护互相矛盾的“最新状态”。
 
+## 2026-10-31 连续执行｜BK3-IDENTITY-CAUSAL的实际理由证据门（已交付模型，哲学OPEN）
+
+已在[新审计](../05-audit/AA4-400-SAME-FRIENDSHIP-MAXIM-ACTUAL-GATE-SECOND-ORDER-BASING-2026.md)落实`MAXIM_TEMPLATE_ID / ACTUAL_MAXIM_ID / ACTION_TOKEN_ID`分离，在[8例机读模型](../03-comparisons/FRIENDSHIP-COMPOUND-MAXIM-BASING-STRESS-2026.json)落实`N/D`同一实际准则ID绑定、真实许可否决、Keeling二阶理由采纳、AA400严义决定根据的不同评估层，并新增**12项禁止偷换**。离线静态校验器`05-audit/validate_friendship_compound_maxim_basing.py`已提交。该批只限BK3已有义务价值专题，不新建“第五轮”；4项解释桥`BK3_C1–C4`仍OPEN：许可过滤能否算严义决定根据、理由类别采纳实际证据、计划/微动作价值传递、Kahn/Herman/Bader判准冲突。下一步在F03/F04/F05上进行反事实证据和实践推理对照，不让事后「我会守法」代替真实理由。**7/7、4/7、3/7、2/7旧覆盖与独立0/7不变；1785初印、V008双侧D3未核，Draft PR38不Ready不合并，不跑CI/Actions。**
+
 |编号/优先级|问题与依赖|产物与验收|状态/证据/下一步|
 |---|---|---|---|
 |KG-00 P0|确定项目范围、目录、治理规则；继承《乌合之众》方法但不复制其分母|章程、目录、状态规则清楚；PR 通过审查|待发布；初始计划 PR #38，仍为 Draft|
