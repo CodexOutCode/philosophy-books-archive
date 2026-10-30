@@ -156,10 +156,11 @@
 
 ### K-SEC-04｜Zachary Biondi, “The Matter and Form of Kant’s Moral Law,” *Kantian Review* 29(4), 2024, pp. 527–549
 
-- URL：https://doi.org/10.1017/S1369415424000414
-- 本轮实际阅读层级：摘要和书目信息；未完成全文审读。
-- 用途：定言令式各公式关系的候选专题研究。
-- 限制：不能把摘要当成论证审查结果。
+- **出版社正式开放全文**：[Cambridge官方HTML](https://www.cambridge.org/core/journals/kantian-review/article/matter-and-form-of-kants-moral-law/63C2D0844178F5B089FA531D1FC6B4DD)，DOI [10.1017/S1369415424000414](https://doi.org/10.1017/S1369415424000414)；2024-11-18首次在线、2024-12归卷，正式印527–549。
+- **2026-10-31实际阅读升级（重要，覆盖上次“仅摘要”的旧结论）**：直接打开并阅读**Cambridge出版社开放完整HTML**的摘要/引言、§1从普通实践认识到原则的论证弧、§2理论哲学的形质论、§3.1–3.3法则和准则的形式/目的及其不可分关系、§4结论方向和脚注的相关论证。**本次没有目视正式期刊PDF 527–549的各印页图**，不将HTML正文阅读宣称为视觉校勘；这是真正**已有来源阅读级别升级**，不是新建同篇来源ID。
+- **论文的准确研究对象**：AA4:436.15–29“一切准则有形式（普遍性）、质料（目的）、完全决定/目的王国”；理性自然作为目的本身是相对任意目的的限制性条件。作者尝试以形质论解释**同一个道德法则的多个公式之间如何关联**，认为形式与目的既可分析地区分又在客观道德原则中不可分；**他未直接证明2026 Kahn的‘仅次要许可动机也使被许可行动具有严格特殊W’**。
+- **本项目引出的术语消歧（作者重构）**：AA4:400`materielles Princip`是出于义务时**经验动因作为意志最终决定根据**被抽离；AA4:436`Materie, nämlich einen Zweck`是**准则/法则的目的内容**；不得由二者词形相同就说“康德自相矛盾/所有目的必须不存在”，也不能反向由AA436证明友情欲望可在严格`aus Pflicht`中成为最终决定根据。完整[AA400—402—421—436新研究](../05-audit/AA4-400-402-421-436-MATERIAL-GROUND-VS-MATTER-OF-MAXIM-BIONDI-2024.md)。
+- **来源边界**：本批AA4:402/421/436仅作为P002首批AA4:393–400**外**的必要原典控制，学院版D1数字德文转录，不是1785初版原印或1786此处初版D3图片；哲学独立验收0/7。
 
 ### K-SEC-05｜Paula Satne (2013), Reliability of Motivation and the Moral Value of Actions
 
@@ -774,3 +775,9 @@ Kahn2026 [Wiley正式全文§1、§3、注11/54](https://onlinelibrary.wiley.com
 
 - **本轮原典新定位**：[AA4:400.29–33](https://korpora.org/kant/aa04/400.html)末尾`mithin die Maxime, einem`须与[AA4:401.01–02](https://korpora.org/kant/aa04/401.html)开头`solchen Gesetze selbst mit Abbruch aller meiner Neigungen Folge zu leisten`接成完整一句；再以[AA4:401.11–16](https://korpora.org/kant/aa04/401.html)法则表象作`Bestimmungsgrund`校核。**实际直接核读可读学院版德文在线转录D1**，不是1785原版或401原印图片目视。
 - **新发现的精准范围**：“即使损及倾向也遵法则”在语法上是**被要求的准则内容**，不是断言**本次一定已有实际心理冲突**。这对Wood现实冲突全称必要式施压，但不以此证明Kahn所有仅许可行为都满足AA400严义`aus Pflicht`。**AA4:401只是AA393–400主样本外紧邻的句法完成页，不纳入分母**；新增K-PRI-36是**旧已读原典跨页引文定位的新分析卡，不是新原版版别文献**。进一步参见[完整本轮分析](../05-audit/AA4-400-401-CROSS-PAGE-MAXIM-KEELING-2024-ISSEROW-2026-SECOND-ORDER-BASING.md)。
+
+### K-PRI-37｜AA4:402、421、436跨段控制：准则的普遍立法要求与准则的目的内容，不自动确定一次行动的真实动机
+
+- **直接新核学院版德文在线转录**：[AA4:402.01–09、16–35](https://korpora.org/kant/aa04/402.html)从一般法则性过渡到虚假承诺例，区分为避免损害后果而守诺与**出于义务而真实守诺**；[AA4:421.06–08](https://korpora.org/kant/aa04/421.html)以“能同时愿准则成普遍法则”为定言令式要求；[AA4:436.15–29](https://korpora.org/kant/aa04/436.html)一切准则有普遍性形式、以目的为质料，理性存在者作为目的本身限制任意相对目的，及准则协调到目的王国。
+- **角色和范围**：AA402是第一部分相邻后文、AA421/436是第二部分更远文献，**全部在当前首批AA393–400/P002 397–400微试验分母外**；只作为术语/逻辑与完整准则的上下文证据。均D1电子转录，**不是1785年原印照片**、也未新验证此处1786照片，更非可算作双版D3校勘。
+- **研究新结论（作者侧）**：`UNIVERSALIZABILITY_OR_OBJECTIVE_CONFORMITY`是对完整行动准则的**规范检验**，`ACTUALLY_FROM_DUTY`是这次行动的**真实理由归属**；不能仅从外在守诺或口头意向推出任一层。AA436的准则**目的内容**≠AA400的经验质料**作为最后决定动机**。与已升级[Zachary Biondi2024出版社全文K-SEC-04](../05-audit/AA4-400-402-421-436-MATERIAL-GROUND-VS-MATTER-OF-MAXIM-BIONDI-2024.md)对读，不用重新虚增另一份Biondi来源编号。
