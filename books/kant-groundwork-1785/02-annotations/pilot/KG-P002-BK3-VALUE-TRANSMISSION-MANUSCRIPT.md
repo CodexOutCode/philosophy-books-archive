@@ -138,3 +138,16 @@ Leonie Eichhorn, “[Qualities of Will and Ambivalent Moral Worth](https://doi.o
 **第三层W不能被前两层循环定义**：即使`C`和`F`均设定成立，Kahn2026现代式`W_KAHN⇔C∧(F_primary∨F_secondary)`是作者提出并在§3以好意志派生辩护的主张；对于**仅许可**行动是否就是1785康德AA400严义`aus Pflicht`，`BK3_SCOPE_SECONDARY`仍OPEN。严义原典从[AA4:398](https://korpora.org/kant/aa04/398.html)区分仁爱、从400区分法则真正决定出发；Biondi的法则形质构成和Kleingeld逆溯方法都**不应被改造成Kahn特殊W充分式的独立审稿背书**。
 
 **这次论证的净进展**是把旧争议拆成三种**不同范畴**：`MATERIAL_END_CONTENT`、`EMPIRICAL_DETERMINING_INCENTIVE`、`FORMAL_MORAL_TEST`；并明确两条独立轴`NORMATIVE_MAXIM_STATUS`与`ACTUAL_WILLING`。另须看`REASON_UPTAKE`（Keeling2024）是否可成为`D`的非循环实证线索，但它**不是**`W`本身。AA402/421/436全部在原定AA393–400首批分母之外，仅D1数字德文转录；哲学独立审查仍**0/7**，1785原印与V008双版D3未核，不运行Actions/CI。
+
+
+## 十四、2026-10-31 两级审查修正：`N`与`D`是两个问题，**不能换成两条准则作答**
+
+新[AA4:420n的“实际主观准则”与Walsh2024规范—执行关系完整专项](../../05-audit/AA4-420N-MAXIM-IDENTITY-WALSH-2024-JUDGMENT-EXECUTION-CORRESPONDENCE.md)已落实成[九案例矩阵v1.7](../../03-comparisons/KG-P002-BK3-VALUATION-COMPARISON.json)的`same_maxim_identity_protocol`，新增6项“禁止跨候选拼接”的强制不变量及**商人同价/友人探访**两组实作的候选准则对照。上节主张`N=完整准则规范审查`与`D=这次行动的真实决定根据`必须分开，依然正确；但**两级审查不能把`N(m_duty)`的合规性与`D(a,m_profit)`的实际激励无证合并为`W(a,m_duty)`**，否则就是偷换实际评价对象。
+
+**关键原典一句话**：[AA4:420.26–28脚注](https://korpora.org/kant/aa04/420.html)定义`Maxime`是主体实际据以行动的主观原则，包含无知/倾向等主体条件；`praktische Gesetz`是对所有理性存在者有效、命令主体**应当**据以行事的客观法则。这一根本区分加强了两点：(i)规范法则客观有效，不证明主体实际采用相应准则；(ii)所谓“完整准则”必须是**解释这个行动者选择此行动的候选主观原则**，不能被研究者润色成“我尊重一切人”之后就拿它代表主体真实动机。AA4:421的普遍法则化测试是准则规范审题；[AA4:427.19–32](https://korpora.org/kant/aa04/427.html)又把`Triebfeder`主观欲求动因与`Bewegungsgrund`客观意欲根据分开，**词语“客观”不代表研究者可以通过录像直接看到后者**。这些只在本批AA393–400之外作D1跨段控制，未升1785 D3。
+
+**新真正现代学术全文**：[John Walsh2024《Kant's Principia Diiudicationis and Executionis》](https://www.cambridge.org/core/journals/kantian-review/article/kants-principia-diiudicationis-and-executionis/F60013FE39D895D9104E12C79188452E), *Kantian Review*29(3):351–365，出版社Cambridge**开放完整HTML实读§1–5相关论证**，无PDF逐印页目视。他对1770年代早期伦理讲义提出`principium diiudicationis`规范裁断与`principium executionis`主观动机执行的**因果连接**：规范认知可以激起道德动机但**不是单独充分条件**。这说明`JUDGED_AS_DUTY`与`ACTUALLY_DONE_FROM_DUTY`既非等号也非毫无关系；**Walsh的早期康德解释有学界争论，并非1785原文已给出因果机制的定理**。新来源`K-SEC-69`；Allison2011`K-SEC-70`则**仅Oxford章节摘要**，切勿冒充完整章PDF已审。
+
+**新可直接用于审稿的规则**：对于一个具体行为`a`，给候选`m_i`一个不重复的`MAXIM_ID`，逐项记录`circumstances/action_policy/end/subjective_conditions/operative_reason/priority/epistemic_level`；依**同一`m_i`**先问`N(m_i)`是否规范可接受、再问`D(a,m_i)`是否有证据说明该主体确实据此行动；最后按学派`T`附带条件判断`W_T(a,m_i)`。**N和D不是相互推出，而是共享论元**，如果`N(m_i)`与`D(a,m_j)`中`i≠j`，没有真实`IDENTITY_OR_REFINEMENT_PROOF`即禁止得W。主体实际准则无法确定，必须`UNDETERMINED`而不是挑最漂亮候选；多层准则允许有结构的相容动机，不强迫所有复杂行动只存一个原子准则。所有字段/不变量是**项目作者侧审计装置**，不冒充康德亲给的九格定义。
+
+**对Kahn2026最强且仍诚实的后果**：其`SECONDARY_DUTY_FILTER`如果真的在这次复合准则里起作用，就不能降格成“仅外在合义”；但也必须确定它是**这次实际采用的同一准则**的一部分，不能把另外一张义务优先准则卡换上去。做到这一步只是**更干净地提出**`BK3_SCOPE_SECONDARY`，仍未证明其等同于康德AA400严义`aus Pflicht`；Walsh的早期判断→执行关联不能直接替Kahn完成特殊W价值桥或G₂客观法则权威。独立哲学验收0/7。
