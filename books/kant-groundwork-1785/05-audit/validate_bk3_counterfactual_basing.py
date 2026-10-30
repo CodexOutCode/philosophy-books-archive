@@ -10,7 +10,7 @@ DATA = Path(__file__).resolve().parent.parent / "03-comparisons" / "BK3-COUNTERF
 
 def validate(d):
     s=d["scope"]
-    assert d["schema_version"] == "1.1"
+    assert d["schema_version"] == "1.2"
     assert d["research_status"] == "AUTHOR_STUDY_OPEN"
     options=d["proof_target_protocol"]["options"]
     assert {x["id"] for x in options} == {"K_DEED","K_ACTION_QUA_MAXIM","K_END_WITHIN_PLAN"}
@@ -26,6 +26,27 @@ def validate(d):
     assert s["github_actions_ci_executed"] is False
     assert s["independent_philosophical_proofs_passed"] == 0
     assert s["proof_obligations_total"] == 7
+    unit = d["action_unit_protocol"]
+    assert unit["editor_method"] == "ACTION_AS_WILLED_PREFERRED_NOT_UNIQUE_KANTIAN_THEOREM"
+    assert unit["outward_event_is_maxim_identity"] is False
+    assert unit["every_movement_has_separate_maxim"] is False
+    assert unit["agent_life_rule_is_each_action_maxim"] is False
+    assert unit["independent_philosophical_acceptance"] is False
+    assert unit["herman_ch1_permission_worth"] == "HERMAN_PREFERS_VIRTUE_INTERPRETATION_NOT_AUTOMATIC_SPECIAL_W_FOR_PERMISSION"
+    assert unit["applicability_to_kahn"] == "PLAUSIBLE_RESEARCHER_FORMALIZATION_NOT_EXPLICIT_KAHN_IDENTIFICATION"
+    assert d["proof_target_protocol"]["editorial_preference"] == "K_ACTION_QUA_MAXIM"
+    assert d["proof_target_protocol"]["editorial_preference_status"] == "AUTHOR_METHOD_CHOICE_NOT_KAHN_DEMONSTRATION"
+    assert d["proof_target_protocol"]["outward_deed_suffices_for_W_identity"] is False
+    units=d["action_unit_cases"]
+    assert len(units) == 4 and {x["id"] for x in units} == {"A01","A02","A03","A04"}
+    a={x["id"]:x for x in units}
+    assert a["A01"]["same_outward_event"] is True and a["A01"]["may_infer_observed_inner_maxim"] is False
+    assert len(a["A01"]["reason_variants"]) == 3 and a["A01"]["different_maxims_due_to_real_reason_kind"] is True
+    assert a["A02"]["counterfactual_deed_identity_does_not_screen_intention"] is True
+    assert a["A02"]["objective_moral_conformity"] == "UNDETERMINED_NEEDS_NORMATIVE_ARGUMENT"
+    assert a["A03"]["plan_w_entails_micro_w"] is False and a["A03"]["micro_w"] == "UNDETERMINED_NOT_AUTOMATIC"
+    assert a["A04"]["herman_ch1_permission_moral_worth"] == "NOT_AFFIRMED_PREFERS_VIRTUE"
+    assert a["A04"]["theories_equivalent"] is False
     cases=d["cases"]
     assert len(cases)==10 and {c["id"] for c in cases} == {f"E{i:02d}" for i in range(1,11)}
     assert len({c["actual_maxim_id"] for c in cases}) == len(cases)
@@ -77,7 +98,16 @@ def negative_tests(d):
         lambda z:z["cases"][4]["interpretive_correction"].update(keeling_doxastic_condition="PROVEN"),
         lambda z:z["cases"][4].update(proposed_actual_gate="PROVED_BY_PROBE"),
         lambda z:z["proof_target_protocol"]["options"][0].update(attribution="KAHN_EXPLICITLY_ASSERTED"),
-        lambda z:z["keeling_hybrid_protocol"].update(conjunction_required=False)
+        lambda z:z["keeling_hybrid_protocol"].update(conjunction_required=False),
+        lambda z:z["action_unit_protocol"].update(outward_event_is_maxim_identity=True),
+        lambda z:z["action_unit_protocol"].update(every_movement_has_separate_maxim=True),
+        lambda z:z["action_unit_protocol"].update(agent_life_rule_is_each_action_maxim=True),
+        lambda z:z["action_unit_protocol"].update(herman_ch1_permission_worth="PERMISSION_IS_MORAL_WORTH"),
+        lambda z:z["proof_target_protocol"].update(editorial_preference_status="KAHN_PROVEN"),
+        lambda z:z["action_unit_cases"][0].update(may_infer_observed_inner_maxim=True),
+        lambda z:z["action_unit_cases"][1].update(objective_moral_conformity="PROVEN_FALSE"),
+        lambda z:z["action_unit_cases"][2].update(plan_w_entails_micro_w=True),
+        lambda z:z["action_unit_cases"][3].update(theories_equivalent=True)
     ]
     for mutate in mutations:
         sample=copy.deepcopy(d)
