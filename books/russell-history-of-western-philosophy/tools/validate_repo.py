@@ -758,6 +758,48 @@ def validate(root: Path = ROOT) -> list[str]:
                     errors.append(f"R01F fraudulent item {k}")
                 if set(rec.get("source_ids",[]))!=set(by_id.get(k,{}).get("source_ids",[])):
                     errors.append(f"R01F evidence mismatch {k}")
+    # R01-G: scholar's PDF text reading is not manuscript or original-print collation.
+    p_g = root / "02-annotations/R01-waldmann-claims.json"
+    a_g = root / "05-audit/R01G-ASSERTION-LEDGER.json"
+    if p_g.is_file():
+        g = read_json(p_g)
+        gc = g.get("claims",[])
+        ids_g = [x.get("id") for x in gc]
+        if not gc or len(ids_g) != len(set(ids_g)):
+            errors.append("R01G duplicate/absent cards")
+        if g.get("independent_original_17th_century_edition_collated") is not False or g.get("independent_review") is not False:
+            errors.append("R01G false original collation")
+        for x in gc:
+            key=x.get("id")
+            if not isinstance(key,str) or not re.fullmatch(r"R01G-C[0-9]{2}",key):
+                errors.append(f"R01G invalid id: {key}")
+            if x.get("status")!="provisional" or x.get("independent_review") is not False:
+                errors.append(f"R01G false card verification: {key}")
+            if "S149" not in x.get("source_ids",[]) or not set(x.get("source_ids",[])).issubset(source_ids):
+                errors.append(f"R01G missing scholarly PDF source: {key}")
+            for field in ("focus","locator","historical_analysis","strongest_reading","critical_caveat","revision_trigger"):
+                if not x.get(field):
+                    errors.append(f"R01G missing {field}: {key}")
+        if not a_g.is_file():
+            errors.append("R01G audit missing")
+        else:
+            aud=read_json(a_g)
+            items=aud.get("items",[])
+            aids=[x.get("id") for x in items]
+            if set(aids)!=set(ids_g) or len(aids)!=len(set(aids)):
+                errors.append("R01G ledger 1:1 mismatch")
+            for flag in ("waldmann_accepted_pdf_page_images_checked","original_Tyrrell_1681_facsimile_checked",
+                         "original_Locke_manuscripts_checked","independent_review"):
+                if aud.get(flag) is not False:
+                    errors.append(f"R01G fake inspection: {flag}")
+            look={x.get("id"):x for x in gc}
+            for x in items:
+                key=x.get("id")
+                if x.get("status")!="provisional" or x.get("independent_original_corroboration") is not False or x.get("independent_review") is not False:
+                    errors.append(f"R01G unearned verification: {key}")
+                if set(x.get("source_ids",[]))!=set(look.get(key,{}).get("source_ids",[])):
+                    errors.append(f"R01G provenance mismatch: {key}")
+
     for md in root.rglob("*.md"):
         if ".git" in md.parts:
             continue

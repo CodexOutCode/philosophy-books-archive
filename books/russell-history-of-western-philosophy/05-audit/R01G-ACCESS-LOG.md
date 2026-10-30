@@ -1,0 +1,13 @@
+# R01-G 来源与实读日志（2026-10-30）
+
+- **S149**：Felix Waldmann, James Tyrrell John Locke and Patriarcha non Monarcha (1681), Cambridge 2025 peer-reviewed accepted version; PDF text pp1–6,14–17,19–22,29–38 incl Appendix collation; 73 PDF pages, screen attempts on p0,p37,p42 failed by timeout。**可支持**：Direct modern scholarly evidence discussion: 1681 diary For Mr Tyrrell; shared Stillingfleet notes; Locke II §§26–27 vs Tyrrell gathering L; signatures K4 L–O; alternate printer and errata hypotheses; no decisive coauthorship finding。**不支持**：Not original seventeenth-century manuscripts or visual collation of original prints; not 73 pages independently hand-inspected as images; signed accepted manuscript is NOT identical pagination to 2025 journal pp619–656。
+- **S150**：1681 Patriarcha non Monarcha scanned Google digitization posted by David M Hart, indexed excerpt p124 mentioning original Filmer/Aristotle discussion, PDF direct web open returned 502 and container DNS failed。**可支持**：An original-print scan is publicly indexed and contains matching Filmer polemic; may later support actual visual independent collation。**不支持**：Not visually inspected or read continuous original work; not independent confirmation of collation formula or precise length。
+- **S151**：Locke Second Treatise §§25–28 in 1824 edited public-domain text; §26 venison Indian and common property, §27 ownership of person's labor and appropriation, §28 acorn/apple and consent。**可支持**：Author's own theory and precise II §§26–27 primary comparisons to Waldmann's gathering L evidence。**不支持**：Not Locke 1689 first print or independent reading of Tyrrell gathering L original; Second II §§26–27 must not be mistaken for First I §124。
+- **S152**：Publisher indexed paragraphs covering journal introductory framework, purchase, manuscripts, property similarity and Appendix; direct publisher page 403, version title says 2025 35(4)619–656。**可支持**：Journal bibliographic identity and confirms the accepted draft has parallel argument; publication April 7 2025。**不支持**：Not an independent second scholarly witness of S149; do not infer identical pagination/textual variants of accepted vs version of record。
+
+
+**前次S147**：仅Cambridge机构接受稿目录和摘要且文件打开超时；此轮S149才实际从Cambridge原始API得到PDF共73页的可搜索文字，选读上述页段。截图第0、37、42页尝试失败，**视觉核验仍未完成**。源内容不上传GitHub。S152与S149属**同一作者同一研究**，统计材料不能当独立复核论文。S150 Tyrrell1681PDF搜索引擎有索引摘录，但网页打开502、环境DNS失败，不能宣称独自检查签名页。S151 Locke1824编本II §§25–28确已直接读到；不是1690首印。
+
+特别注意Google Books S146目录写116页，S149文献学研究指出1681排印本260印页。暂不解释为两个独立版本或谁标错，须原书影像/馆藏条目核证。
+
+未经其他Agent独立审稿、未亲核Bodleian三本原印图、水印、1681洛克手稿原图；《政府论》首版页、Russell1945初印仍需补核。未触发GitHub Actions/CI。

@@ -1,0 +1,93 @@
+{
+  "batch": "R01-G",
+  "waldmann_accepted_pdf_parsed_text_read": true,
+  "waldmann_accepted_pdf_page_images_checked": false,
+  "original_Tyrrell_1681_facsimile_checked": false,
+  "original_Locke_manuscripts_checked": false,
+  "independent_review": false,
+  "items": [
+    {
+      "id": "R01G-C01",
+      "status": "provisional",
+      "source_ids": [
+        "S149",
+        "S152",
+        "S145"
+      ],
+      "independent_original_corroboration": false,
+      "independent_review": false
+    },
+    {
+      "id": "R01G-C02",
+      "status": "provisional",
+      "source_ids": [
+        "S149",
+        "S147"
+      ],
+      "independent_original_corroboration": false,
+      "independent_review": false
+    },
+    {
+      "id": "R01G-C03",
+      "status": "provisional",
+      "source_ids": [
+        "S149",
+        "S151",
+        "S150"
+      ],
+      "independent_original_corroboration": false,
+      "independent_review": false
+    },
+    {
+      "id": "R01G-C04",
+      "status": "provisional",
+      "source_ids": [
+        "S149",
+        "S151"
+      ],
+      "independent_original_corroboration": false,
+      "independent_review": false
+    },
+    {
+      "id": "R01G-C05",
+      "status": "provisional",
+      "source_ids": [
+        "S149",
+        "S152"
+      ],
+      "independent_original_corroboration": false,
+      "independent_review": false
+    },
+    {
+      "id": "R01G-C06",
+      "status": "provisional",
+      "source_ids": [
+        "S149"
+      ],
+      "independent_original_corroboration": false,
+      "independent_review": false
+    },
+    {
+      "id": "R01G-C07",
+      "status": "provisional",
+      "source_ids": [
+        "S146",
+        "S149",
+        "S150"
+      ],
+      "independent_original_corroboration": false,
+      "independent_review": false
+    },
+    {
+      "id": "R01G-C08",
+      "status": "provisional",
+      "source_ids": [
+        "S145",
+        "S148",
+        "S149"
+      ],
+      "independent_original_corroboration": false,
+      "independent_review": false
+    }
+  ]
+}

@@ -6,6 +6,7 @@
 1c. **R01-D·原语后续核读**：[四题](02-annotations/R01-original-language.md) / [审计](05-audit/R01D-ASSERTION-LEDGER.json)。S134是1824法文编辑本，S135是MEW1978原稿形式德文转录；未校1637/1845作者原稿。
 1d. **R01-E·洛克《政府论两篇》版本/革命政治**：[七题纠错](02-annotations/R01-locke-chronology.md) / [五层年代时间轴](03-comparisons/R01E-LOCKE-WITNESS-TIMELINE.md)。保留早期成文与1689公开出版的双重史学解释价值。
 1e. **R01-F·Locke I§124 与Tyrrell1681**：[四题原典定位](02-annotations/R01-tyrrell.md) / [一、二篇同号§124对照](03-comparisons/R01F-SECTION-124-CROSSWALK.md)。文本引用的年份下界不等于整书完成年。
+1f. **R01-G·Locke/Tyrrell文本与印刷争议**：[八题](02-annotations/R01-waldmann.md) / [Tuck/Wootton/Waldmann竞争证据矩阵](03-comparisons/R01G-PRINT-SIGNATURE-CROSSWALK.md)。2025学术PDF接受稿正文可读，原书印纹未独校。
 2. **R02·柏拉图**：[七题正文](02-annotations/R02-plato.md) / [Russell ↔ Plato 定位表](03-comparisons/R02-PLATO-CROSSWALK.md) / [访问审计](05-audit/R02-ACCESS-LOG.md)。重点分开伦理目的、理想政体、民主批评、哲学统治、色拉叙马霍斯与婚育教育安排。
 3. **R03·康德**：[十题正文](02-annotations/R03-kant.md) / [A/B/AA 交叉定位](03-comparisons/R03-KANT-CROSSWALK.md) / [证据等级](05-audit/R03-ASSERTION-LEDGER.json)。重点分开哲学史概述与康德原典、经验与先验、现象与物自身、纯/物理几何、范畴及伦理政治。
 4. **R04·尼采**：[八题正文](02-annotations/R04-nietzsche.md) / [对读表](03-comparisons/R04-NIETZSCHE-CROSSWALK.md) / [证据审计](05-audit/R04-ASSERTION-LEDGER.json)。政治归因、编辑遗稿、台词归属；仍是未独审草稿。
@@ -20,4 +21,4 @@
 
 研究正向鉴赏与批判同等重要：对罗素值得保留的解释和有力的反驳都给出论证；对错误引述、过度历史概括和不当价值外推分别处理。
 
-**阅读范围提醒**：目前共 122 张候选研究卡，不能冒充通读全书。所有核证缺口以 [TODO](00-control/TODO.md) 和访问日志为准。
+**阅读范围提醒**：目前共 130 张候选研究卡，不能冒充通读全书。所有核证缺口以 [TODO](00-control/TODO.md) 和访问日志为准。

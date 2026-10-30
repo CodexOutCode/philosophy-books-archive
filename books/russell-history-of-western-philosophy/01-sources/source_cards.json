@@ -1316,6 +1316,42 @@
       "read_scope": "Second Treatise §124–126 on protection of property as purpose of civil society, distinct from First Treatise §124 succession challenge",
       "supports": "Disambiguates two different books with same §124 number and refutes cross-volume accidental citation",
       "does_not_support": "Not the First Treatise §124 about Tyrrell; not original 1689 text image"
+    },
+    {
+      "id": "S149",
+      "type": "Waldmann_2025_accepted_manuscript_primary_scholarly_73pp_pdf_text",
+      "url": "https://api.repository.cam.ac.uk/server/api/core/bitstreams/00f4b933-f244-4e4f-bd47-c4c3b09db9d5/content",
+      "access": "73_page_pdf_parsed_text_selected_sections_read_screenshot_timeout",
+      "read_scope": "Felix Waldmann, James Tyrrell John Locke and Patriarcha non Monarcha (1681), Cambridge 2025 peer-reviewed accepted version; PDF text pp1–6,14–17,19–22,29–38 incl Appendix collation; 73 PDF pages, screen attempts on p0,p37,p42 failed by timeout",
+      "supports": "Direct modern scholarly evidence discussion: 1681 diary For Mr Tyrrell; shared Stillingfleet notes; Locke II §§26–27 vs Tyrrell gathering L; signatures K4 L–O; alternate printer and errata hypotheses; no decisive coauthorship finding",
+      "does_not_support": "Not original seventeenth-century manuscripts or visual collation of original prints; not 73 pages independently hand-inspected as images; signed accepted manuscript is NOT identical pagination to 2025 journal pp619–656"
+    },
+    {
+      "id": "S150",
+      "type": "Tyrrell_1681_original_print_digitized_search_excerpt_only",
+      "url": "https://davidmhart.com/liberty/EnglishClassicalLiberals/Tyrrell/1681-Patriarcha/Tyrrell_PatriarchaNonMonarcha1681.pdf",
+      "access": "search_indexed_excerpts_read_original_pdf_direct_open_failed",
+      "read_scope": "1681 Patriarcha non Monarcha scanned Google digitization posted by David M Hart, indexed excerpt p124 mentioning original Filmer/Aristotle discussion, PDF direct web open returned 502 and container DNS failed",
+      "supports": "An original-print scan is publicly indexed and contains matching Filmer polemic; may later support actual visual independent collation",
+      "does_not_support": "Not visually inspected or read continuous original work; not independent confirmation of collation formula or precise length"
+    },
+    {
+      "id": "S151",
+      "type": "Locke_Second_Treatise_1824_edited_original_work_scoped_read",
+      "url": "https://www.nlnrac.org/earlymodern/locke/documents/second-treatise.html",
+      "access": "selected_original_English_passages_read",
+      "read_scope": "Locke Second Treatise §§25–28 in 1824 edited public-domain text; §26 venison Indian and common property, §27 ownership of person's labor and appropriation, §28 acorn/apple and consent",
+      "supports": "Author's own theory and precise II §§26–27 primary comparisons to Waldmann's gathering L evidence",
+      "does_not_support": "Not Locke 1689 first print or independent reading of Tyrrell gathering L original; Second II §§26–27 must not be mistaken for First I §124"
+    },
+    {
+      "id": "S152",
+      "type": "Waldmann_2025_publisher_index_same_study_as_S149",
+      "url": "https://www.tandfonline.com/doi/full/10.1080/17496977.2025.2478543",
+      "access": "search_indexed_full_article_sections_not_direct_HTML_open_403",
+      "read_scope": "Publisher indexed paragraphs covering journal introductory framework, purchase, manuscripts, property similarity and Appendix; direct publisher page 403, version title says 2025 35(4)619–656",
+      "supports": "Journal bibliographic identity and confirms the accepted draft has parallel argument; publication April 7 2025",
+      "does_not_support": "Not an independent second scholarly witness of S149; do not infer identical pagination/textual variants of accepted vs version of record"
     }
   ]
 }

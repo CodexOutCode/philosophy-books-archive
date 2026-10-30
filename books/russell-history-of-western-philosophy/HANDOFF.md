@@ -2,7 +2,7 @@
 
 - 分书路径：`books/russell-history-of-western-philosophy/`。优先读 [README](README.md) → [阅读路线](READING-ROUTE.md) → [TODO](00-control/TODO.md) → R01/R02/R03 正文和审计。
 - 原独立本地工程最后提交 `1b8fe82`，是资料溯源；迁入共享仓库另行提交，不将其 Git 历史接到共享 `main`。
-- 122 张候选论点（R01 7、R01-B 8、R01-C 9、R01-D 4、R01-E 7、R01-F 4、R02 7、R03 10、R04 8、R05-A 8、R05-B 6、R05-C 8、R06-A 8、R06-B 3、R06-C 7、R07-A 8、R07-B 10），均 provisional。依证据优先级继续原印核对，R05-B 以亚里士多德逻辑史及弗雷格原著承接，不需人工确认。
+- 130 张候选论点（R01 7、R01-B 8、R01-C 9、R01-D 4、R01-E 7、R01-F 4、R01-G 8、R02 7、R03 10、R04 8、R05-A 8、R05-B 6、R05-C 8、R06-A 8、R06-B 3、R06-C 7、R07-A 8、R07-B 10），均 provisional。依证据优先级继续原印核对，R05-B 以亚里士多德逻辑史及弗雷格原著承接，不需人工确认。
 - 切勿改《乌合之众》的 N32 状态或其他分书内容。当前 PR #37 正在添加两本文明史和总索引；本批只涉及罗素分书。
 - PR 应单独为 Draft，完成后要核远端 head/tree/blob 和差异范围；不能把本地测试当作 GitHub 检查或学术审读。
 
@@ -56,3 +56,7 @@ R05-C八题已回读S63–S75，回填R05-B-C05亚里士多德II.19希腊文证�
 ## R01-F 直接作者原典证据连续追踪（2026-10-30）
 
 沿R01-E继续Locke《政府论·第一篇》**I §124** 的1824编辑本原文，确证著者提到1681 James Tyrrell《Patriarcha non Monarcha》并用苏格兰继承案例反驳Filmer。该书1681年原件已有Google Books英国图书馆数字化**书目**，未读其116页，不能当影像校勘。2025 Felix Waldmann论文Cambridge有开放接受稿记录，下载尝试超时，**未读全文**，不要沿旧记录说只能付费。不同篇均有§124：Second Treatise II §124讲财产；两者已列表防误引。R01-F新4卡S145–S148，独立1:1审核账。继续原书文本/手稿年谱，不需人工确认，无Actions/CI。
+
+## R01-G 2025论文从摘要升级到实际PDF正文（2026-10-30）
+
+S149 Cambridge Waldmann2025 peer-reviewed接受稿PDF73页文本层已打开并选读购书账/共同手稿/财产相似/印刷论证/附录；页图截图超时，**没有亲眼目视核原稿**，S152期刊索引与S149是同一研究不可重复计独立论文。新8张卡论证：Laslett误读1681日记‘for Mr Tyrrell’、Stillingfleet共同稿背面涉及Tyrrell反Filmer草稿、Locke第二篇II26–27与Tyrrell L帖财产理论相似且有差异、K4半帖/L倒页及印工/排版解释、Janeway压力与手稿勘误，仍不能证明Locke/Tyrrell谁抄袭谁。S150扫描原印只有搜索摘录，S151 Locke II26–27的1824原作者文本可读；S146 Google116页 vs Waldmann260印页口径冲突待核。文件写入R01-G、独立证据账、矩阵；旧R01-F当时未读PDF的自审**不重写**。后续优先亲核Tyrrell原本及Locke1690一印，PR#41 Draft、无Actions/CI。

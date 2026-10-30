@@ -1,0 +1,133 @@
+{
+  "schema_version": "0.1",
+  "batch": "R01-G",
+  "evidence_witness": "S149 Cambridge accepted manuscript PDF 73p parsed-text sections; screenshot attempts failed",
+  "journal_witness": "S152 same study, not independent second proof",
+  "independent_original_17th_century_edition_collated": false,
+  "independent_review": false,
+  "claims": [
+    {
+      "id": "R01G-C01",
+      "focus": "洛克1681年购书记录‘for Mr Tyrrell’不是能排除合作的确证",
+      "locator": "S149 accepted PDF pp4–6; Locke journal 2 June 1681 cited as secondary transcript",
+      "historical_analysis": "Laslett曾把买书给匿名作者解为Locke不知道Tyrrell的作者身份；Waldmann以账本旁注及六月通信重读为受其委托代购。",
+      "strongest_reading": "文献能推翻‘买书给作者=必不知作者’这一单向推断，但不证明Locke已经合作写该书。",
+      "critical_caveat": "账目原手稿和通信由学者检查；我们未独自阅读原纸页。",
+      "revision_trigger": "核Bodleian Locke diary与de Beer书信原版，再检查‘on behalf of’是否存在其他可行读法。",
+      "source_ids": [
+        "S149",
+        "S152",
+        "S145"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01G-C02",
+      "focus": "共同写作容忍论手稿，不能直接推出政治著作共同署稿",
+      "locator": "S149 PDF pp13–16, Critical Notes on Stillingfleet pp1–7, draft reverse 5b",
+      "historical_analysis": "1681前后Locke与Tyrrell共同参与Stillingfleet宗教分离问题批评；一张纸背有Tyrrell手写的《Patriarcha non Monarcha》约390字草稿，另一面有Locke标记。",
+      "strongest_reading": "这证明实际文本接触机会值得检查，却不能确认Locke加注日期或他阅读过背面草稿，也不能直接证明两篇政府论合作。",
+      "critical_caveat": "Waldmann提醒署名标记可在几年后才加；对原手稿Bodleian页图未独立核验。",
+      "revision_trigger": "取得Critical Notes手稿p5a/5b原图及材料年代，区分共同使用纸张和共同创作。",
+      "source_ids": [
+        "S149",
+        "S147"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01G-C03",
+      "focus": "第二篇§§26–27劳动财产权与Tyrrell L帖确有特殊相似结构",
+      "locator": "S149 PDF pp15–17, Locke 1824 edited Second II §§25–28 S151",
+      "historical_analysis": "二者提公有自然物、北美原住民鹿肉例子、劳动取得私有财产而无须全体逐人同意；Locke自己的§26/27已可直接定位。",
+      "strongest_reading": "学术论文的平行对读具体而非空喊影响；但Tyrrell原始L帖在本轮未独立视觉阅读，且两人也可能共同吸收印第安叙述等背景资料。",
+      "critical_caveat": "S149的并排例子不是本人原始两本首印逐字校勘；把‘共享概念’当抄袭不符合证据标准。",
+      "revision_trigger": "取得Tyrrell1681 L帖原图、Locke第一印II26–27及Garcilaso1609源头后逐句审校。",
+      "source_ids": [
+        "S149",
+        "S151",
+        "S150"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01G-C04",
+      "focus": "财产权起源和抵抗权的理论差别阻止简单认定二者同一文本",
+      "locator": "S149 PDF p16–17, reviewer comparison and other parts",
+      "historical_analysis": "Waldmann指出Tyrrell除劳动外仍承认先占能产生财产权，抵抗/政府解散条件更严格，对组成人民的家庭/自由人限定也有不同。",
+      "strongest_reading": "相似和差异并存，使两人独立发挥、共同讨论或单向文本借鉴都有一定可能；不能照抄Tuck或Wootton为最后结论。",
+      "critical_caveat": "部分区别依据Waldmann实际核对的Tyrrell首本，原书此处本轮没有页图实读。",
+      "revision_trigger": "把Tyrrell原文中occupancy/consent/resistance单独定位到页/帖，再与Locke第二篇原文比较。",
+      "source_ids": [
+        "S149",
+        "S151"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01G-C05",
+      "focus": "K4后接L与L页码倒退，不足以证明原稿中途插入或删去",
+      "locator": "S149 accepted PDF Appendix pp31–37, collational formula A4 B-I8 K4 L-R8 S4",
+      "historical_analysis": "Tuck按L–O插入推Locke思想混入，Wootton按删去K后部推删除弑君论；Waldmann列出L从p97重起、K半帖、字数/版心变化，认为也可来自分包排版和差错。",
+      "strongest_reading": "书籍的物理结构会约束可提出的写作因果，但半帖/重页本身不能单独解决作者身份与先后。",
+      "critical_caveat": "S149实际是学者在三份馆藏版上作的物理检查；网页PDF截图失败，我们没有亲自检查watermark/纸张。",
+      "revision_trigger": "读取Bodleian三本印本的帖次印纹、K4 catchword和L1页首，再比较Font版心80/82mm与纸张水印。",
+      "source_ids": [
+        "S149",
+        "S152"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01G-C06",
+      "focus": "Tyrrell写给Barlow的勘误说明与印刷商Janeway业务量提供反解释",
+      "locator": "S149 accepted PDF pp20–22,36–38; Appendix quantitative production sample",
+      "historical_analysis": "Tyrrell给Barlow附本中的自笔勘误说明称印书期间本人不在伦敦；Waldmann还核查Janeway1681年大量小册出版中的类似错页和装订错误。",
+      "strongest_reading": "这不是‘印工错误已绝对证成’，但属于可检的竞争机制，迫使‘洛克临时介入并改印’承担更重举证责任。",
+      "critical_caveat": "学者也承认作者的歉词可能是惯常借口，同纸纹不排除重排；未由本项目直接测量书页。",
+      "revision_trigger": "核Barlow藏本勘误原手迹、其他Janeway出版书页，用相同统计口径重做一次帖次编码。",
+      "source_ids": [
+        "S149"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01G-C07",
+      "focus": "1681原书‘116页’目录与印刷本260页不能被混成同一个实物计数",
+      "locator": "S146 Google Books catalog says 116 pages; S149 accepted PDF p37 says Tyrrell book 260 printed pages; S150 scan indexed",
+      "historical_analysis": "这两种互异数字来自不同记录口径：Google Books条目展示116 pages，Waldmann对原版书籍正文说260页；不知前者是扫描长度、OCR处理还是不全馆藏。",
+      "strongest_reading": "明确标出悬而未决的书目冲突，避免后来研究者从116页推书是短篇单册或据此给论证虚构页码。",
+      "critical_caveat": "不能假定Google书目一定错、也不能把Waldmann引的印页数字当已经现场核验；两者可能记录对象/数字口径不同。",
+      "revision_trigger": "访问Google Books实际页图与原书Wing/ESTC、Bodleian与Clark馆藏页数并比较卷册完整性。",
+      "source_ids": [
+        "S146",
+        "S149",
+        "S150"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01G-C08",
+      "focus": "洛克I§124确实赞许Tyrrell著作，但未明确署名且是不同原典问题",
+      "locator": "S145 First Treatise I§124, S149 PDF early introduction, S148 Second Treatise II§124",
+      "historical_analysis": "Locke在第一篇§124谈苏格兰继承难题时赞扬《Patriarcha non Monarcha》而未署Tyrrell本名；这与第二篇§§26–27财产劳动理论的平行关系是两类相互独立线索。",
+      "strongest_reading": "这能较好证明Locke知道1681著作，不能据其匿名书名引用判断实际共同创作或抄袭方向。",
+      "critical_caveat": "1824编辑文本和现代论文仍需1690一印检查；不能只凭引用成立即确定各篇最早形成时间。",
+      "revision_trigger": "原首印I§124和II§§26–27双层页码，同时查Locke藏书批注和1681日记语义。",
+      "source_ids": [
+        "S145",
+        "S148",
+        "S149"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    }
+  ]
+}

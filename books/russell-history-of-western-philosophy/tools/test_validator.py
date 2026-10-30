@@ -641,5 +641,36 @@ class ValidatorTests(unittest.TestCase):
             self.assertTrue(any("R01F missing First Treatise witness" in e for e in validate(repo)))
 
 
+    def test_r01g_forged_manuscript_inspection(self):
+        with tempfile.TemporaryDirectory() as folder:
+            r=Path(folder)/"repo"
+            shutil.copytree(ROOT,r,ignore=shutil.ignore_patterns(".git","__pycache__"))
+            p=r/"05-audit/R01G-ASSERTION-LEDGER.json"
+            j=json.loads(p.read_text(encoding="utf-8"))
+            j["original_Tyrrell_1681_facsimile_checked"]=True
+            p.write_text(json.dumps(j,ensure_ascii=False),encoding="utf-8")
+            self.assertTrue(any("R01G fake inspection" in e for e in validate(r)))
+
+    def test_r01g_missing_waldmann_source(self):
+        with tempfile.TemporaryDirectory() as folder:
+            r=Path(folder)/"repo"
+            shutil.copytree(ROOT,r,ignore=shutil.ignore_patterns(".git","__pycache__"))
+            p=r/"02-annotations/R01-waldmann-claims.json"
+            j=json.loads(p.read_text(encoding="utf-8"))
+            j["claims"][0]["source_ids"].remove("S149")
+            p.write_text(json.dumps(j,ensure_ascii=False),encoding="utf-8")
+            self.assertTrue(any("R01G missing scholarly PDF source" in e for e in validate(r)))
+
+    def test_r01g_ledger_drift(self):
+        with tempfile.TemporaryDirectory() as folder:
+            r=Path(folder)/"repo"
+            shutil.copytree(ROOT,r,ignore=shutil.ignore_patterns(".git","__pycache__"))
+            p=r/"05-audit/R01G-ASSERTION-LEDGER.json"
+            j=json.loads(p.read_text(encoding="utf-8"))
+            j["items"][0]["source_ids"]=["S149"]
+            p.write_text(json.dumps(j,ensure_ascii=False),encoding="utf-8")
+            self.assertTrue(any("R01G provenance mismatch" in e for e in validate(r)))
+
+
 if __name__ == "__main__":
     unittest.main()
