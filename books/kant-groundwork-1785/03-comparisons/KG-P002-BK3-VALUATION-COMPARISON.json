@@ -1,0 +1,168 @@
+{
+  "schema_version": "1.0",
+  "project": "kant-groundwork-1785",
+  "topic": "KG-P002-BK3_VALUE_TRANSMISSION",
+  "status": "author_interpretive_comparison_not_independent_verdict",
+  "scope": {
+    "primary_AA": "4:397-400",
+    "secondary_context": [
+      "AA 4:393",
+      "AA 4:401",
+      "AA 4:406-407"
+    ],
+    "facsimile_1785": "unverified",
+    "independent_philosophical_acceptance": "0/7"
+  },
+  "purpose": "Compare theories without conflating Kantian special moral worth with praise/blame or stipulating that an actual person's hidden maxim has been observed.",
+  "value_predicates": [
+    {
+      "id": "GW",
+      "description": "good will / quality of willing"
+    },
+    {
+      "id": "W_KAHN",
+      "description": "special action moral worth as defined and defended in Kahn 2026"
+    },
+    {
+      "id": "W_WOOD",
+      "description": "narrow authentic moral worth interpreted by Wood 2008 in Groundwork I"
+    },
+    {
+      "id": "W_HERMAN",
+      "description": "special worth of an action not automatically inherited from permissibility filtering"
+    },
+    {
+      "id": "PW",
+      "description": "agent praiseworthiness for this action, Eichhorn-style quality-of-will account"
+    },
+    {
+      "id": "BW",
+      "description": "agent blameworthiness for this action, Eichhorn-style quality-of-will account"
+    }
+  ],
+  "bridge_nodes": [
+    {
+      "id": "B1",
+      "assertion": "A good will has unconditional value",
+      "evidence": "AA4:393, Akademie digital transcription",
+      "status": "Kantian primary-text claim"
+    },
+    {
+      "id": "B2",
+      "assertion": "An actually operative duty-primary or duty-permission-filtering maxim manifests prioritizing moral law",
+      "evidence": "Kahn 2026 sections 1 and 3",
+      "status": "scholarly thesis contested when filter is purely background"
+    },
+    {
+      "id": "BK3_STATED",
+      "assertion": "This manifestation of good willing gives the relevant action derived moral value",
+      "evidence": "Kahn 2026 section 3",
+      "status": "explicitly proposed by Kahn; NOT a premise he omitted"
+    },
+    {
+      "id": "BK3_SCOPE",
+      "assertion": "A maxim's background permission filter bears on the individually evaluated act rather than only the overall plan",
+      "evidence": "Kahn 2026 versus Herman 1981 and Mandle 2024",
+      "status": "OPEN"
+    },
+    {
+      "id": "BK3_OBJECT",
+      "assertion": "Value attributable to an aspect of the maxim entails the same kind of strict worth attributable to the entire action",
+      "evidence": "Kahn 2026 versus Wood 2008; Eichhorn 2026 illustrates competing broader evaluation predicate",
+      "status": "OPEN"
+    },
+    {
+      "id": "PRAISE_MORAL_WORTH_EQUIVALENCE",
+      "assertion": "Eichhorn's praiseworthiness/blameworthiness is identical with Kant's special moral worth",
+      "evidence": "Eichhorn 2026 explicitly works within quality-of-will praise/blame theories",
+      "status": "NOT_AUTHORIZED"
+    }
+  ],
+  "cases": [
+    {
+      "id": "required_joyful_help",
+      "level": "STIPULATED",
+      "normative_status": "REQUIRED",
+      "objective_conformity": "true_stipulated",
+      "motive": "PRIMARY_DUTY_STIPULATED",
+      "inclination": "joy_present_not_decisive",
+      "individuation": "assistance_plan",
+      "kahn": "W_KAHN yes given author definitions",
+      "wood": "OPEN: ask whether actual constraint is necessary",
+      "herman": "requires analysis of actual deciding ground",
+      "eichhorn": "PW/BW predicates separate; no opposing will stipulated",
+      "question": "Does lack of felt resistance defeat strict W?"
+    },
+    {
+      "id": "permitted_morally_significant_friend_visit",
+      "level": "STIPULATED",
+      "normative_status": "PERMITTED_MORALLY_SIGNIFICANT",
+      "objective_conformity": "true_stipulated",
+      "motive": "SECONDARY_DUTY_FILTER_ACTIVE_STIPULATED",
+      "inclination": "friendship_direct_incentive",
+      "individuation": "friend_visit_plan",
+      "kahn": "W_KAHN yes on proposed sufficiency",
+      "wood": "OPEN: special worth as narrow self-constraint",
+      "herman": "no automatic worth for permitted act simply from limiting judgment",
+      "eichhorn": "may have praise-worthy aspects without identity to W_KAHN",
+      "question": "Does real permission filtering transmit value to the permitted act?"
+    },
+    {
+      "id": "neutral_cup_choice",
+      "level": "STIPULATED",
+      "normative_status": "PERMITTED_NEUTRAL",
+      "objective_conformity": "true_stipulated",
+      "motive": "UNKNOWN_AT_MICRO_ACTION_LEVEL",
+      "inclination": "personal_preference",
+      "individuation": "cup_color_microchoice_within_allowed_plan",
+      "kahn": "NO VERDICT: must show F is actual reason for this particular individuated choice",
+      "wood": "no assertion; no actual constraint stated",
+      "herman": "value of overall respect for permission must be separated from cup choice",
+      "eichhorn": "lack of manifested praise/blame in cup choice does not decide good will elsewhere",
+      "question": "How fine can one individuate action worth?"
+    },
+    {
+      "id": "mixed_good_and_hostile_motive",
+      "level": "STIPULATED",
+      "normative_status": "UNDETERMINED",
+      "objective_conformity": "requires_independent_normative_assessment",
+      "motive": "GOOD_AND_OBJECTIONABLE_WILL_SIMULTANEOUS_STIPULATED",
+      "inclination": "care_and_spite",
+      "individuation": "single_helping_event_with_multiple_maxim_aspects",
+      "kahn": "CONDITIONAL: verify C and operative F; does not deny independent blame aspects",
+      "wood": "OPEN: which maxim and instance is assessed",
+      "herman": "OPEN: whole act versus morally valuable permission check",
+      "eichhorn": "PW and BW can both apply to action under Ambivalence theory",
+      "question": "Can action manifest valuable and objectionable will without overall netting?"
+    },
+    {
+      "id": "sincere_erroneous_duty",
+      "level": "STIPULATED",
+      "normative_status": "FORBIDDEN",
+      "objective_conformity": "false_stipulated",
+      "motive": "SINCERE_DUTY_INCORRECT_JUDGMENT_STIPULATED",
+      "inclination": "none_needed",
+      "individuation": "mistaken_intervention",
+      "kahn": "NO W_KAHN because C is false",
+      "wood": "different possible agent-level assessment; do not infer automatic blame",
+      "herman": "need separate action worth, conscientiousness and blame",
+      "eichhorn": "possible different PW/BW verdict only in broader quality-of-will sense, not identical to W_KAHN",
+      "question": "Must objective permissibility gate action worth even when sincerity is high?"
+    }
+  ],
+  "source_register": [
+    "K-SEC-11",
+    "K-SEC-56",
+    "K-SEC-63",
+    "K-SEC-64"
+  ],
+  "links": {
+    "manuscript": "../02-annotations/pilot/KG-P002-BK3-VALUE-TRANSMISSION-MANUSCRIPT.md",
+    "first_proposition": "FIRST-PROPOSITION-AND-MORAL-WORTH-SCHOLARSHIP.md"
+  },
+  "review": {
+    "author_analytical_checks": "not_equivalent_to_independent_philosophical_acceptance",
+    "full_checkout_or_GitHub_CI": "not_performed",
+    "pr": "38_draft"
+  }
+}
