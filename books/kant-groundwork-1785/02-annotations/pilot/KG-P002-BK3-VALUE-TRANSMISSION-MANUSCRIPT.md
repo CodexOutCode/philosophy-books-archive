@@ -176,7 +176,7 @@ Leonie Eichhorn, “[Qualities of Will and Ambivalent Moral Worth](https://doi.o
 
 ## 十七、2026-10-31 必要理由的对象与二阶归属双门：对第十六节的实质纠偏
 
-本次在上节初步反事实模型上**修正一种可能夸大的解释**，详见[专项原文复核](../05-audit/BK3-NECESSARY-REASON-AND-SECOND-ORDER-HYBRID-CORRECTION-2026.md)及[原数据v1.1](../03-comparisons/BK3-COUNTERFACTUAL-BASING-EVIDENCE-PROTOCOL-2026.json)。不是新增加10个案例，而是把E03/E05的证据逻辑收紧并加机器检查。
+本次在上节初步反事实模型上**修正一种可能夸大的解释**，详见[专项原文复核](../../05-audit/BK3-NECESSARY-REASON-AND-SECOND-ORDER-HYBRID-CORRECTION-2026.md)及[原数据v1.1](../../03-comparisons/BK3-COUNTERFACTUAL-BASING-EVIDENCE-PROTOCOL-2026.json)。不是新增加10个案例，而是把E03/E05的证据逻辑收紧并加机器检查。
 
 [Kahn2026 §1](https://onlinelibrary.wiley.com/doi/full/10.1111/phin.70036)说的`necessary reason`是道德许可认识在**实际准则**中的限制作用，不能未经论证地写成`去掉许可认识⇒此人不会有同样外在动作`。研究者需比较至少三个可能的「必要性对象」：`K-DEED`外显动作、`K-ACTION-QUA-MAXIM`特定理由/准则下的有意行动、`K-END-WITHIN-PLAN`计划中的受许可目的；**都只是研究者待检的形式化**，不得冒充Kahn已明确选定一种。`BK3_C5`保持OPEN。
 
@@ -185,4 +185,18 @@ Leonie Eichhorn, “[Qualities of Will and Ambivalent Moral Worth](https://doi.o
 结果是维持三个严格独立的问题：`DOES_KAHN_SECONDARY_MOTIVE_APPLY?`、`DOES_KEELING_HYBRID_BASING_APPLY?`及`DOES_AA400_AUS_PFLICHT_APPLY?`。即使肯定前两问，也没有自动得到第三问；在缺证时必须可给`UNDETERMINED`，而不是「已无价值」。[AA4:407](https://korpora.org/kant/aa04/407.html)将真实经验层的纯粹动机确信限制为不可完全获得，不能把思想实验`STIPULATED`的内心事实伪装成观察。
 
 **主项目状态不变**：首批AA393–400/P002397–400；跨段材料为D1；`BK3_C5/C6`、`BK3_SCOPE_SECONDARY`、G₂继续OPEN；旧七证明义务独验0/7；1785原印与V008双版D3未核。PR38 Draft、不调用Actions/CI。
+
+## 十八、2026-10-31 谁的何种行动有道德价值：Herman1993双章原文与BK3_C5的局部推进
+
+**新材料不是旧Kahn论文的重复总结。** 在[Herman1993整本书第三方连续转录](https://www.scribd.com/document/1065343901/Barbara-Herman-The-practice-of-moral-judgment-1993)中，本轮直接对读第1章印14–17及注22–26、第10章*Leaving Deontology Behind*印218–224。书目由[Harvard University Press出版信息的Google Books记录](https://books.google.com/books/about/The_Practice_of_Moral_Judgment.html?id=RzdYu_6TzZ8C)交叉支持，但**未取得1993年正式排印页的独立目视验证**；有OCR断字。详细[双章对抗报告](../../05-audit/BK3-ACTION-AS-WILLED-HERMAN-1993-KAHN-2026-INDIVIDUATION-2026.md)及[既有模型升级v1.2](../../03-comparisons/BK3-COUNTERFACTUAL-BASING-EVIDENCE-PROTOCOL-2026.json)。
+
+**最强来源结论有两个，不能相互抵消。** 第1章印14–17证明Herman确实接受道德限制性动机可以**实在有效**，但对于**仅许可行为本身**是否取得其严义特殊价值，回答是否定的；尤须纠正此前「许可判断本身也许拥有特殊W」的模糊措辞：她在注25虽考虑许可判断作为另一个行动的选项，最终**更愿将限制的发挥理解为德性态度而非特殊W**，注26亦只把非偶然正确当必要非充分条件。另一端[Kahn2026 §1和§3](https://onlinelibrary.wiley.com/doi/full/10.1111/phin.70036)把次要限制性义务动机纳入自己的`aus Pflicht`范畴及以`C∧F_K`为条件的W传递，**两位学者评价的动作对象及价值条件不同**，不可用“道德限制真实存在”掩盖之。
+
+第10章印218–224进一步对行动描述的**粒度本身**提出警告。若只抓「去与Jane吃饭」这一终极目的，主体另有的**意欲羞辱Dick**会从检验里消失；若每个动作细节均独立生成准则，则同一意志活动被无限零碎化；若改看主体长年`Lebensregel`又不能捕捉这次行动的独特道德相关特征。Herman提出让准则包含此次主体**真实据以认为行动与目的值得选择**的评价特征——包括他实际使用的规范许可限制——而非只靠「场景—动作—终点」的外显结构。她在印222–223明举三名主体外在帮助结果一致、正向目标一致，分别基于同情、带许可限制的同情以及认识到义务而助人，实际准则仍不相同；**这提供了行动按被意愿的价值构造来个体化的可辩护理论模型，而不是行动身份唯一性已被康德自己证明**。
+
+因此本项目在KG-P002正文采取一个**有明确证据来源但哲学上可撤销的写作决定**：将`ACTION_AS_WILLED`（作为被主体如此意愿的行动）而非裸动作或整个人的总倾向作为特殊行动W的**优先分析单元**。每个单元登记实际目标、有意手段、使之值得选择的实际理由、有效约束与意向中的伦理显著方面；计划与细节是**情境上的关联**，不是必然各自产生一条独立准则。只有微动作存在新的、对道德判断有区别作用的**有意特征**时，才需要另开候选准则审查；偶然误伤与有意羞辱还须严格区分，不能因为后果一样就按同样准则评价，也不能在没有义务论证时自动裁定客观C假。
+
+这个决定使`BK3_C5`由“完全未厘清行动对象”前进到**“优先研究对象和禁止偷换已明确，Kahn的逻辑必要条件解释仍OPEN”**。相同外在动作不充分确定同一实际准则；但这不等于能从某段文本唯一推导所有动机/行动身份。Keeling完整二阶归属双条件、Herman与Kahn严义W外延、Kant AA4:400最终决定根据的解释桥`BK3_C1`、Bader坏基本意向、Kahn的`C`客观合义及AA4:407动机经验不透明性均照旧未被自动证明。
+
+**建议译注正文的关键词区分**：`Handlung`译“行动”；叙述`outward deed`才写“外在动作”；`Maxime`写“行动者实际据以行动的准则”，`Princip des Wollens`写“意志所据的原则”；`action-as-willed`暂写“作为被主体如此意愿的行动”。后者是Herman式**解释性概念**而非康德1785所用英文术语。项目术语仍待全书对勘，不冻结。AA4:399–400仍只为D1数字德文转录，1785初印图片与V008双边D3未核；七项哲学独立验收仍0/7。
 
