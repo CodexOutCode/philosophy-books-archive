@@ -1,5 +1,13 @@
 # 验收与修订日志
 
+## 2026-10-31｜真正新增的Biondi2024官方全文阅读与“两个质料、两个审查层级”实审
+
+- **原典证据**：AA4:400.10–16`materielles Princip`经验诱因作为**决定根据**被抽去，AA4:436.15–29`Materie, nämlich einen Zweck`为准则/法则的**目的内容**；AA4:402.16–35区分守诺之谨慎/义务根据，AA4:421.06–08规范要求可普遍法则化的**完整准则**。这些均本轮实读学院版**D1数字德文转录**，402/421/436不加入AA393–400原样本、不是1785原版D3影像。
+- **原有学者来源真实升级**：Biondi2024 *The Matter and Form of Kant’s Moral Law*, *Kantian Review*29(4):527–549，首次从原K-SEC-04“只有摘要”升级到**已读Cambridge官方开放完整HTML引言/§1–4具体论证**；没有假造另一个同篇来源K-SEC-69，也没称已目视官方PDF印页。新K-PRI-37为旧康德文本新的精准上下文定位。
+- **已完成交付**：[AA400/402/421/436+Biondi2024论证](../05-audit/AA4-400-402-421-436-MATERIAL-GROUND-VS-MATTER-OF-MAXIM-BIONDI-2024.md)、[P002论文§十三](../02-annotations/pilot/KG-P002-BK3-VALUE-TRANSMISSION-MANUSCRIPT.md)、[主译注](../02-annotations/pilot/KG-P002-duty-and-moral-worth.md)、[九案例JSON schema1.6](../03-comparisons/KG-P002-BK3-VALUATION-COMPARISON.json)，其中8条可复核错误推论负例全部在作者侧JS检查下标`must_reject`，并用结构断言验证数量/唯一性。**JS静态检查不是正式第二人哲学独立验收**。
+- **严格未完成**：Kahn2026真正次要许可动机是否与AA400严义`aus Pflicht`相合、`G₂`客观权威、1785首版实际印页与V008两侧D3均未核；旧四轮七项证明覆盖7/7、4/7、3/7、2/7，**独立0/7**。Draft PR38不Ready/merge，不运行Actions/CI。
+
+
 ## 2026-10-30｜AA4:400.33—401.02跨页完整准则与Keeling2024/Isserow2026新学术正文审计
 
 - **直接原典新定位**：AA4:400.29–33和401.01–02在线学院版德文**属同一完整Maxime句**，可见“即使损及所有倾向也遵法则”的**原则性优先**，不等于每次实际冲突；另AA401.11–16法则表象是真正决定根据。AA401为邻文、不是P002或首批AA393–400完成页，未核1785初印/该句1786图，版本D1不升级。
