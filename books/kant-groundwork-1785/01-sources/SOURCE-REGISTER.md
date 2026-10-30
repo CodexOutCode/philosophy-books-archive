@@ -578,5 +578,5 @@
 ### K-SEC-50｜Barbara Herman (1981)：主要动机、次要限制与行动特殊价值（初刊全文未读）
 
 - *“On the Value of Acting from the Motive of Duty,” The Philosophical Review* 90(3):359–382；[作者书目/摘要](https://philpeople.org/profiles/barbara-herman/publications)，1993年重印收录在 *The Practice of Moral Judgment*。
-- **实际层级**：作者公开书目摘要、重印书籍的搜索索引片段；**未读1981完整初刊或1993完整重印本**。可见片段对“只有义务许可限制、被许可行为本身是否有特殊道德价值”较Kahn2026严格，但该潜在冲突必须以初刊全文重新核审，不得作为已经独立解决的事实。
+- **实际层级**：[1981原论文摘要的可读转录](https://diversityreadinglist.org/on-the-value-of-acting-from-the-motive-of-duty/)、作者书目、1993重印书籍的搜索索引片段；**未读1981完整初刊或1993完整重印本**。可见片段对“只有义务许可限制、被许可行为本身是否有特殊道德价值”较Kahn2026严格，但该潜在冲突必须以初刊全文重新核审，不得作为已经独立解决的事实。
 - 与已实际目视1983原论文印236–239不同，**1981论文的图像证据为零**；也不与1785版原典影像混同。
