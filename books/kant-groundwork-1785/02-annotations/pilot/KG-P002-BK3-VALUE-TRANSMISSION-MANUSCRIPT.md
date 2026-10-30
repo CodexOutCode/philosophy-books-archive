@@ -151,3 +151,14 @@ Leonie Eichhorn, “[Qualities of Will and Ambivalent Moral Worth](https://doi.o
 **新可直接用于审稿的规则**：对于一个具体行为`a`，给候选`m_i`一个不重复的`MAXIM_ID`，逐项记录`circumstances/action_policy/end/subjective_conditions/operative_reason/priority/epistemic_level`；依**同一`m_i`**先问`N(m_i)`是否规范可接受、再问`D(a,m_i)`是否有证据说明该主体确实据此行动；最后按学派`T`附带条件判断`W_T(a,m_i)`。**N和D不是相互推出，而是共享论元**，如果`N(m_i)`与`D(a,m_j)`中`i≠j`，没有真实`IDENTITY_OR_REFINEMENT_PROOF`即禁止得W。主体实际准则无法确定，必须`UNDETERMINED`而不是挑最漂亮候选；多层准则允许有结构的相容动机，不强迫所有复杂行动只存一个原子准则。所有字段/不变量是**项目作者侧审计装置**，不冒充康德亲给的九格定义。
 
 **对Kahn2026最强且仍诚实的后果**：其`SECONDARY_DUTY_FILTER`如果真的在这次复合准则里起作用，就不能降格成“仅外在合义”；但也必须确定它是**这次实际采用的同一准则**的一部分，不能把另外一张义务优先准则卡换上去。做到这一步只是**更干净地提出**`BK3_SCOPE_SECONDARY`，仍未证明其等同于康德AA400严义`aus Pflicht`；Walsh的早期判断→执行关联不能直接替Kahn完成特殊W价值桥或G₂客观法则权威。独立哲学验收0/7。
+
+## 十五、2026-10-31 同一准则文字并不能证明同一真实理由角色：友情、许可与最终决定根据
+
+承接§十四，新增[同一友情准则的因果角色对抗审计](../../05-audit/AA4-400-SAME-FRIENDSHIP-MAXIM-ACTUAL-GATE-SECOND-ORDER-BASING-2026.md)及[8案例/12错误推论机读压力模型](../../03-comparisons/FRIENDSHIP-COMPOUND-MAXIM-BASING-STRESS-2026.json)。上一节要求规范`N(m_i)`和动机`D(a,m_i)`指向**同一候选准则**，本节额外发觉：多个主体复述同一句「若道德许可，我因友情探访」并不表示他们实际依同样理由行动。现强制分开**共享的准则文字模板**、**含理由优先次序的实际准则候选ID**、**整项行动或微动作ID**，但每个案例内N和D仍必须共同指向该行实际准则候选。
+
+**不可混同的三环**：（a）道德禁令真的可以否决不当拜访（`ACTUAL_PERMISSION_FILTER`），不是空泛事后辩解；（b）道德/二阶理由是否真正影响主体把某种友情理由当作**适当的行动理由**（Keeling2024的`REASON_UPTAKE`，但不定义Kahn）；（c）在[AA4:400.10–16](https://korpora.org/kant/aa04/400.html)的严格意义上，法则是否是**这次个体化行动**的意志决定根据（`DETERMINING_GROUND`）。`FILTER⇒UPTAKE`、`UPTAKE⇒GROUND`均未经证明；反过来「没有遇到实际冲突⇒过滤不真实」也不成立。复合准则真实设定可同时包含友情作为正面目的和法则作为计划限制，不必虚构冲突才能测试。
+
+**学者结论条件化**：Kahn2026在客观合义C与其定义的实际主要/次要出于义务F下条件性主张`W_K⇔C∧F`；Herman1981不允许把仅许可动作因受义务限制就无条件判为**动作本身**的严义特殊W；Bader2026的基本意向/坏Gesinnung反方仍另列。典型同一拜访外观下，F02自利准则、F03自述无实际证据、F04真闸门但未证积极二阶理由、F05两者俱真但严格GROUND未证、F06客观违义、F07坏基本意向、F08计划级闸门/茶杯颜色微动作分别阻止不同偷换。八例均是**作者规定的思想实验**，不代表现实人的心已被观察；跨案例`actual_maxim_id`不同是避免无证地声称真实动机完全相同，并非否认更高层准则可跨行动稳定存在。
+
+**审稿状态**：新增`BK3-IDENTITY-CAUSAL`四项开放桥；拒绝「文字相同⇒实际准则相同」「仅许可⇒Kahn特殊W」「Kahn条件⇒Herman结论」「全计划有价值⇒每个微动作有同等价值」。AA420n/421只作D1跨段控制，不扩AA393–400样本、不升1785 D3或V008双边影像；七项证明义务独立验收仍0/7，不触发Actions/CI。
+
