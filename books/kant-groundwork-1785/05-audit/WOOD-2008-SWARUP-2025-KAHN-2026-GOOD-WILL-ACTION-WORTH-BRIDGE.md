@@ -93,3 +93,10 @@ Swarup§1说，只要感情已在场，选择是否依它行动与依义务行�
 - **OB-PR1** Wood2008第三方原书影需要合法出版社正式本核验（目前实际页图准确但版权与镜像来源等级不同）；Wood2014与Hernandez2010**目前仅摘要**，不能擅升全文已读；Henson1979印41–54仍未读全，1785初版仍未核。
 
 **仍旧原七证明义务作者侧四轮7/7、4/7、3/7、2/7，独立哲学0/7**。此报告不写形式布尔题充数，不推动Draft PR#38 Ready/merge，不执行CI/Actions。
+
+
+## 8. 2026-10-30 重要精确纠错：Kahn的`BK3`并非完全未陈述，而是**主张已陈述、适用范围仍需证明**
+
+[可供论文正文使用的新审题](../02-annotations/pilot/KG-P002-BK3-VALUE-TRANSMISSION-MANUSCRIPT.md)与[五案例可机读比较](../03-comparisons/KG-P002-BK3-VALUATION-COMPARISON.json)对上文第3、7节的“缺失桥前提”做必要修正：**Kahn2026 §3 明确提出**“出于义务就是在准则中让道德法则优先”的好意志**实例/体现**，而这种价值**从好意志无条件善派生**。所以不能准确地说他完全没有试图给价值桥；上文`B-K3`的正确批评定位应当是“**已经由Kahn提出、但尚未就被许可动作外延与评价对象获得独立证成**”，即`BK3_SCOPE`和`BK3_OBJECT`尚开放。重新检视[Wiley作者原文§1、§3](https://onlinelibrary.wiley.com/doi/full/10.1111/phin.70036)。
+
+**新反面价值对象**：Eichhorn2026《Qualities of Will and Ambivalent Moral Worth》见[出版社期刊索引](https://academic.oup.com/pq/article/76/1/110/7697696)与来源K-SEC-64；多节正文检索提出行动中好/坏意志品质可同时作用于**赞许与责难**，而不必净额抵消。但该`PRAISEWORTHINESS/BLAMEWORTHINESS`并不自动同于康德的严格`W`。因此Eichhorn只能把`BK3_OBJECT`逼得更清楚，不能直接否定Kahn原充要式或声称Wood必获胜。新一手文献的正式卷期为**2026-01**、2024-06提前在线；**Oxford正式HTML open转到不可用CDN、未目视PDF图，不冒称全文完成**。项目已有Kleingeld2025正式24页全文，重用其逆溯研究不记作新检索收益。此补记**修正旧论证措辞，但不改独立验收0/7**。
