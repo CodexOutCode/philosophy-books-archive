@@ -818,3 +818,10 @@ Kahn2026 [Wiley正式全文§1、§3、注11/54](https://onlinelibrary.wiley.com
 - **对Kahn2026比较**：[Wiley正式全文§1、§3](https://onlinelibrary.wiley.com/doi/full/10.1111/phin.70036)同意必须看实际准则中的动机角色，但对限制性次要动机与`W_K`的解释比Herman严格W外延更宽；**Herman1993第10章关于准则内容多元**不会自动证明Kahn的价值外延，也不会把1993第一章的W条件取消。
 - **审稿产物**：[行动个体化与价值归属研究](../05-audit/BK3-ACTION-AS-WILLED-HERMAN-1993-KAHN-2026-INDIVIDUATION-2026.md)；现有反事实模型加入v1.2四项动作单位控制并更新校验器。仍是作者侧研究，AA数字原典D1，1785初版/V008两侧原印图片未见，独立哲学0/7不变。
 
+### K-SEC-71 本轮补录｜相同ACTION_AS_WILLED单元上的Kahn—Herman—AA400判准
+
+- **正式原典再核**：[Kant AA4:399.35–37](https://korpora.org/kant/aa04/399.html)至[AA4:400.01–16](https://korpora.org/kant/aa04/400.html)，行动特殊价值来自据以决定行动的准则／形式的意志原则，而非预期结果；**仅数字学院版D1，非1785初版D3**。[AA4:407.01–16](https://korpora.org/kant/aa04/407.html)本轮再核，严格防止将思想实验里的真正动机宣称为现实经验可完全确证（跨段控制）。
+- **Kahn2026官方全文关键定位**：[§1](https://onlinelibrary.wiley.com/doi/full/10.1111/phin.70036)将`MERELY_PERMITTED / OBLIGATORY`与次要／主要动机按**实际准则中理由角色**区分，**§1注3**明确`W_K↔(C∧F_K)`，其中`C`客观合义与`F_K`出于义务为两个不同谓词；[§3](https://onlinelibrary.wiley.com/doi/full/10.1111/phin.70036)通过`ACTING_FROM_DUTY ⇒ INSTANCE_GOOD_WILL ⇒ DERIVATIVE_VALUE`论证价值桥，不可说“没有提出桥”，亦不可说这串已经是AA4:400原文证明的完整公式。
+- **Herman1993第三方连续OCR再次定位**：[第1章印16–17与注25–26](https://www.scribd.com/document/1065343901/Barbara-Herman-The-practice-of-moral-judgment-1993)提出`REQUIRED_AND_PRIMARY_DUTY`才有严义特殊W，真实义务许可限制的`MERELY_PERMITTED`行动不因而取得W；她更偏向把许可判断视为德性表现，而非另项特殊W行动。**未目视Harvard 1993正式印页，原刊与重印逐字异同未审；不能升D3**。该素材的书目、文本等级已在K-SEC-50/71登记，不建立虚假的新文献来源编号。
+- **Isserow2022反方定位**：[Leeds大学机构正式接受稿记录](https://eprints.whiterose.ac.uk/id/eprint/176150/)对作为次要动机的义务何以普遍说明特殊W提出挑战；不是本批新增全文/影像阅读等级。
+- **实质研究链接**：[同一行动单位的三方特殊价值比较](../05-audit/BK3-SAME-ACTION-UNIT-TRIPLE-VALUATION-KAHN-HERMAN-KANT-2026.md)及[五组模型v1.3](../03-comparisons/BK3-COUNTERFACTUAL-BASING-EVIDENCE-PROTOCOL-2026.json)；**所使用的`W_K`和`W_H`属于不同现代学说的价值谓词，不能因同行共用“moral worth”一词就无证视为同一个被证明的价值概念**。
