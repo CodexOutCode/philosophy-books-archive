@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.4",
+  "schema_version": "1.5",
   "project": "kant-groundwork-1785",
   "topic": "KG-P002-BK3_VALUE_TRANSMISSION",
   "status": "author_interpretive_comparison_not_independent_verdict",
@@ -105,6 +105,12 @@
       "aa400_motive_grammar_assessment": {
         "reason": "If primary law as determining ground stipulated, inclination toward result does not by itself disprove that ground; objective C separately reviewed",
         "grade": "STIPULATED_THEORY_TEST_NOT_OBSERVED_MIND_OR_D3_1785"
+      },
+      "second_order_basing_review": {
+        "action_veto": "CASE_DEPENDENT",
+        "reason_kind_basing": "CASE_DEPENDENT",
+        "historical_kant_aus_pflicht": "UNRESOLVED_BY_KEELING_AND_ISSEROW",
+        "evidence_status": "STIPULATED_OR_DEFEASIBLE_NOT_INNER_MIND_OBSERVED"
       }
     },
     {
@@ -133,6 +139,12 @@
       "aa400_motive_grammar_assessment": {
         "reason": "R(actual moral veto) may be true while positive reason selecting this permissible end is friendship; whether that qualifies as G for Kant's 'aus Pflicht' is OPEN",
         "grade": "STIPULATED_THEORY_TEST_NOT_OBSERVED_MIND_OR_D3_1785"
+      },
+      "second_order_basing_review": {
+        "action_veto": "CHECK actual filter not just external C",
+        "reason_kind_basing": "CHECK which first-order motive is actually enabled and judged appropriate",
+        "historical_kant_aus_pflicht": "UNRESOLVED_BY_KEELING_AND_ISSEROW",
+        "evidence_status": "STIPULATED_OR_DEFEASIBLE_NOT_INNER_MIND_OBSERVED"
       }
     },
     {
@@ -161,6 +173,12 @@
       "aa400_motive_grammar_assessment": {
         "reason": "Material microchoice reason can differ from the law-prioritized PLAN's ground; do not multiply special action W per physical subaction",
         "grade": "STIPULATED_THEORY_TEST_NOT_OBSERVED_MIND_OR_D3_1785"
+      },
+      "second_order_basing_review": {
+        "action_veto": "CASE_DEPENDENT",
+        "reason_kind_basing": "CASE_DEPENDENT",
+        "historical_kant_aus_pflicht": "UNRESOLVED_BY_KEELING_AND_ISSEROW",
+        "evidence_status": "STIPULATED_OR_DEFEASIBLE_NOT_INNER_MIND_OBSERVED"
       }
     },
     {
@@ -189,6 +207,12 @@
       "aa400_motive_grammar_assessment": {
         "reason": "No additional ground assignment without stipulating each maxim's role",
         "grade": "STIPULATED_THEORY_TEST_NOT_OBSERVED_MIND_OR_D3_1785"
+      },
+      "second_order_basing_review": {
+        "action_veto": "CASE_DEPENDENT",
+        "reason_kind_basing": "CASE_DEPENDENT",
+        "historical_kant_aus_pflicht": "UNRESOLVED_BY_KEELING_AND_ISSEROW",
+        "evidence_status": "STIPULATED_OR_DEFEASIBLE_NOT_INNER_MIND_OBSERVED"
       }
     },
     {
@@ -217,6 +241,12 @@
       "aa400_motive_grammar_assessment": {
         "reason": "If primary law as determining ground stipulated, inclination toward result does not by itself disprove that ground; objective C separately reviewed",
         "grade": "STIPULATED_THEORY_TEST_NOT_OBSERVED_MIND_OR_D3_1785"
+      },
+      "second_order_basing_review": {
+        "action_veto": "CASE_DEPENDENT",
+        "reason_kind_basing": "CASE_DEPENDENT",
+        "historical_kant_aus_pflicht": "UNRESOLVED_BY_KEELING_AND_ISSEROW",
+        "evidence_status": "STIPULATED_OR_DEFEASIBLE_NOT_INNER_MIND_OBSERVED"
       }
     },
     {
@@ -244,6 +274,12 @@
       "aa400_motive_grammar_assessment": {
         "reason": "If primary law as determining ground stipulated, inclination toward result does not by itself disprove that ground; objective C separately reviewed",
         "grade": "STIPULATED_THEORY_TEST_NOT_OBSERVED_MIND_OR_D3_1785"
+      },
+      "second_order_basing_review": {
+        "action_veto": "CASE_DEPENDENT",
+        "reason_kind_basing": "CASE_DEPENDENT",
+        "historical_kant_aus_pflicht": "UNRESOLVED_BY_KEELING_AND_ISSEROW",
+        "evidence_status": "STIPULATED_OR_DEFEASIBLE_NOT_INNER_MIND_OBSERVED"
       }
     },
     {
@@ -271,6 +307,12 @@
       "aa400_motive_grammar_assessment": {
         "reason": "Successful outcome does not supply law as actual motive",
         "grade": "STIPULATED_THEORY_TEST_NOT_OBSERVED_MIND_OR_D3_1785"
+      },
+      "second_order_basing_review": {
+        "action_veto": "CASE_DEPENDENT",
+        "reason_kind_basing": "CASE_DEPENDENT",
+        "historical_kant_aus_pflicht": "UNRESOLVED_BY_KEELING_AND_ISSEROW",
+        "evidence_status": "STIPULATED_OR_DEFEASIBLE_NOT_INNER_MIND_OBSERVED"
       }
     },
     {
@@ -298,6 +340,12 @@
       "aa400_motive_grammar_assessment": {
         "reason": "R(actual moral veto) may be true while positive reason selecting this permissible end is friendship; whether that qualifies as G for Kant's 'aus Pflicht' is OPEN",
         "grade": "STIPULATED_THEORY_TEST_NOT_OBSERVED_MIND_OR_D3_1785"
+      },
+      "second_order_basing_review": {
+        "action_veto": "CHECK actual filter not just external C",
+        "reason_kind_basing": "CHECK which first-order motive is actually enabled and judged appropriate",
+        "historical_kant_aus_pflicht": "UNRESOLVED_BY_KEELING_AND_ISSEROW",
+        "evidence_status": "STIPULATED_OR_DEFEASIBLE_NOT_INNER_MIND_OBSERVED"
       }
     },
     {
@@ -325,6 +373,12 @@
       "aa400_motive_grammar_assessment": {
         "reason": "P true does not imply actual R; a fortiori it does not prove G or strict W",
         "grade": "STIPULATED_THEORY_TEST_NOT_OBSERVED_MIND_OR_D3_1785"
+      },
+      "second_order_basing_review": {
+        "action_veto": "CHECK actual filter not just external C",
+        "reason_kind_basing": "CHECK which first-order motive is actually enabled and judged appropriate",
+        "historical_kant_aus_pflicht": "UNRESOLVED_BY_KEELING_AND_ISSEROW",
+        "evidence_status": "STIPULATED_OR_DEFEASIBLE_NOT_INNER_MIND_OBSERVED"
       }
     }
   ],
@@ -334,7 +388,10 @@
     "K-SEC-63",
     "K-SEC-64",
     "K-SEC-65",
-    "K-SEC-66"
+    "K-SEC-66",
+    "K-SEC-67",
+    "K-SEC-68",
+    "K-PRI-36"
   ],
   "links": {
     "manuscript": "../02-annotations/pilot/KG-P002-BK3-VALUE-TRANSMISSION-MANUSCRIPT.md",
@@ -343,7 +400,8 @@
     "action_qua_maxim_audit": "../05-audit/BK3-OBJECT-ACTION-QUA-MAXIM-AA399-401-VERSION-SENSITIVE-REASSESSMENT.md",
     "secondary_scope_audit": "../05-audit/BK3-SCOPE-SECONDARY-NECESSARY-REASON-VS-DETERMINING-GROUND-AA400.md",
     "aa400_grammar_audit": "../05-audit/AA4-400-DA-IHM-FORMAL-MATERIAL-DETERMINATION-VELLEMAN-2012.md",
-    "aa400_translation_card": "../02-annotations/pilot/KG-P002-AA400-DA-IHM-SYNTAX-TRANSLATION-CARD.md"
+    "aa400_translation_card": "../02-annotations/pilot/KG-P002-AA400-DA-IHM-SYNTAX-TRANSLATION-CARD.md",
+    "second_order_basing_audit": "../05-audit/AA4-400-401-CROSS-PAGE-MAXIM-KEELING-2024-ISSEROW-2026-SECOND-ORDER-BASING.md"
   },
   "review": {
     "author_analytical_checks": "not_equivalent_to_independent_philosophical_acceptance",
@@ -520,5 +578,104 @@
     },
     "source_register_new": "K-SEC-66",
     "source_integrity": "Velleman NYU manuscript 31 digital pages, screenshots zero-index 3,6,9,12; no page by page collation with Routledge print pp343-359; 1785 first-edition Kant images still missing"
+  },
+  "second_order_basing_and_friendship_norms": {
+    "source_report": "../05-audit/AA4-400-401-CROSS-PAGE-MAXIM-KEELING-2024-ISSEROW-2026-SECOND-ORDER-BASING.md",
+    "status": "AUTHOR_SIDE_EXEGETICAL_TEST_NO_INDEPENDENT_VERDICT",
+    "text_anchor": {
+      "first_page": "AA4:400.33 mithin die Maxime einem",
+      "second_page": "AA4:401.01-02 solchen Gesetze selbst mit Abbruch aller meiner Neigungen Folge zu leisten",
+      "editorial_warning": "One uninterrupted sentence across academic pages. 401 is contextual, outside initial AA4:393-400 denominator. Digital transcription D1 only."
+    },
+    "tests": [
+      {
+        "code": "ACT_VETO",
+        "target": "permissibility of action/plan",
+        "criterion": "A sincerely adopted moral law can prevent this plan if forbidden; not merely an observer's classification"
+      },
+      {
+        "code": "REASON_BASING",
+        "target": "actual reliance on a first-order reason because a higher-order reason makes that kind of reason appropriate",
+        "criterion": "Keeling 2024 hybrid account: actual causal/sustaining role and disposition to endorse reason kind as appropriate on SO basis; not required a conscious thought in each token action"
+      },
+      {
+        "code": "DUTY_GROUND",
+        "target": "Kantian strict worth through law as determining ground",
+        "criterion": "The decisive issue of AA4:400.13-16, .29-33 and 401.11-16; cannot be inferred simply from action veto or second-order basing"
+      },
+      {
+        "code": "MORAL_DOMAIN_PRIORITY",
+        "target": "normative authority of moral domain over friendship and all-things-considered rationality",
+        "criterion": "Isserow 2026 proposes some non-moral duties of friendship and some rationally defensible moral wrongdoing; contested external challenge to Kantian G2, NOT a formal counterexample under Kahn C=false"
+      }
+    ],
+    "separate_axes": [
+      {
+        "id": "ACTION_PERMISSION",
+        "type": "normative_action_deontic_classification",
+        "not_equivalent_to": "reason_kind_appropriateness"
+      },
+      {
+        "id": "ACTUAL_SECONDARY_MOTIVE",
+        "type": "agent_maxim_motivation",
+        "not_equivalent_to": "objective_action_permission"
+      },
+      {
+        "id": "APPROPRIATE_REASON_TYPE",
+        "type": "normative_higher_order_reason",
+        "not_equivalent_to": "subjective_higher_order_appraisal"
+      },
+      {
+        "id": "REASON_BASING_ACTUAL",
+        "type": "causal_and_subjective_rationalizing_role",
+        "not_equivalent_to": "generic_possession_of_good_character_or_stated_code"
+      },
+      {
+        "id": "KANT_SPECIAL_W",
+        "type": "historical_action_value_when_from_duty",
+        "not_equivalent_to": "second_order_rationality_or_KEELING_CREDIT"
+      }
+    ],
+    "issue_boundary": "Keeling second-order reason is a reason about relying on a first-order REASON; Kahn secondary duty motive is moral permission as necessary condition in maxim. Neither author's 2024 text is a direct response to Kahn's 2026 argument.",
+    "research_example_matrix": [
+      {
+        "id": "A",
+        "normative_action_C": "true_stipulated",
+        "actual_action_veto": true,
+        "reason_type": "care_for_friend",
+        "actual_second_order_basing": true,
+        "strict_historical_W": "OPEN even if Kahn model predicts yes"
+      },
+      {
+        "id": "B",
+        "normative_action_C": "UNDETERMINED pending whether whole maxim and due-care permit vanity",
+        "actual_action_veto": true,
+        "reason_type": "social_approval",
+        "actual_second_order_basing": "unknown_or_inappropriate",
+        "strict_historical_W": "OPEN; cannot assert C=true for impermissible maxim"
+      },
+      {
+        "id": "C",
+        "normative_action_C": "false_stipulated_due_to_harmful_ill_informed_intervention",
+        "actual_action_veto": "possible",
+        "reason_type": "genuine_care",
+        "actual_second_order_basing": "can_be_subjectively_true",
+        "strict_historical_W": "Kahn objective-C gate blocks W_KAHN"
+      },
+      {
+        "id": "D",
+        "normative_action_C": "false_stipulated",
+        "actual_action_veto": false,
+        "reason_type": "friendship_over_moral_duty",
+        "actual_second_order_basing": "friendship_domain_possible",
+        "strict_historical_W": "Isserow rational defense is not Kant moral-worth and not Kahn iff counterexample"
+      }
+    ],
+    "new_sources": [
+      "K-SEC-67",
+      "K-SEC-68",
+      "K-PRI-36"
+    ],
+    "acceptance": "structure-validation-only; NOT philosophical review"
   }
 }
