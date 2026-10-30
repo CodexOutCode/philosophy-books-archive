@@ -834,3 +834,11 @@ Kahn2026 [Wiley正式全文§1、§3、注11/54](https://onlinelibrary.wiley.com
 - **Isserow2019仅外部核摘要**：[澳国立大学机构论文记录](https://researchportalplus.anu.edu.au/en/publications/moral-worth-and-doing-the-right-thing-by-accident/)摘要支持“有能力地由伦理相关关切作正确行动”作为另一`non-accidental`解释的候选，**本轮没有读完整文章**。不是用2019摘要替代2022机构接受稿。
 - **复核产品**：[善良意志实例的范围/价值承载者与Isserow对抗](../05-audit/BK3-GOOD-WILL-TRANSMISSION-BEARER-LOCALITY-ISSEROW-2026.md)、主论文§二十、原U01审计模型v1.4及离线守卫；未取得1785版/双版V008 D3，不更改独立哲学验收0/7。
 
+### K-PRI-38 本次AA400字面深读｜wenigstens、bei der Wahl、Achtung因果顺序
+
+- **本轮新核的AA学院版D1，不是新原印证据**：[AA4:400.10–16](https://korpora.org/kant/aa04/400.html)明确`wenn eine Handlung aus Pflicht geschieht`，意志须由`formelle Princip des Wollens überhaupt`决定而`alles materielle Princip`被撤去；至少文本条件句支持`AUS_PFLICHT⇒FORMAL_GROUND`，不自动支持反向`ANY_LIVE_GATE⇒AUS_PFLICHT`。
+- **原文关键新对照**：[AA4:400.25–33](https://korpora.org/kant/aa04/400.html)连续德文`überwiegt, wenigstens diese von deren Überschlage bei der Wahl ganz ausschließt`和`den Einfluß der Neigung ... ganz absondern`，显示「法则至少在**作选择时完全排除倾向参与权衡**」的较强读法；`wenigstens`、`bei der Wahl`、`ganz`均须保留。**这是措辞/推论的作者侧译注建议**，不能因此宣称康德断言任何带友情的行动无价值。
+- **更精确的原文笔记**：[AA4:400同页`Maxime`脚注](https://korpora.org/kant/aa04/400.html)定义实际主观意愿原则与客观实践法则的差别；[AA4:401.11–16及同页敬重脚注](https://korpora.org/kant/aa04/401.html)区分法则表象之决定作用、`Achtung`是法则**对主体的作用结果而非法则的原因**。这与`Achtung`仍能是主体动机并不矛盾；AA401是**跨段D1控制**，不加入AA393–400主试验分母，不标1785/1786D3。
+- **对读的Kahn 2026正式Wiley全文**：[§1第110–128段](https://onlinelibrary.wiley.com/doi/full/10.1111/phin.70036)将次要义务动机界定为真实准则中的限制性必要理由，区分`conative`动机与`doxastic`认识；注15明确引AA4:401n；[§3第243–258段](https://onlinelibrary.wiley.com/doi/full/10.1111/phin.70036)仍是其善良意志实例→行动派生价值桥。康德AA400**排除倾向参与选择**与Kahn允许友情作为**许可行动的正面选择理由**之间因此有可识别的历史解释义务，但尚未由原文裁断。
+- **新增产品**：[AA400负面排除／正面选择／整合准则两层选择审计](../05-audit/BK3-AA400-NEGATIVE-EXCLUSION-VS-POSITIVE-DETERMINATION-2026.md)、主论文§二十一与原机读模型v1.5。三层`L0/L1/L2`只是**作者侧比较框架**，不是康德原文自带的编码或Kahn自己的数学定式；该工作不升七项义务的独立0/7或1785首版/V008影像状态。
+
