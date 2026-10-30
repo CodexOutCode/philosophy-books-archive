@@ -1,5 +1,13 @@
 # 验收与修订日志
 
+
+## 2026-10-30｜Wood2008第二章真原书页图、Swarup2025Wiley正式全文与Kahn2026作者侧对抗完成
+
+- **新证据等级**：Wood *Kantian Ethics* 2008第2章PDF零基页**45/46/49/51/52/53/59/60**（印26/27/30/32/33/34/40/41）本轮实际截图、核正文；PDF是第三方完整书排版镜像，**没有传播整书**。Shruta Swarup, *Ratio*38(3)(2025):157–164出版社Wiley开放HTML§1–4结论本轮实际核读；Kahn2026原出版商HTML§1、§2.5、§3及注3/11/54又核；Sliwa2016期刊原排版PDF页21/22（印414/415）新增真实目视。Wood2014、Hernandez2010仅出版社/书目**摘要**，不得升级完整核读。
+- **实质论证进步**：康德AA4:398原文就已区分赞许鼓励与特殊敬重，Wood强调善良意志可有而该特定特殊W可无，并不把W数量当道德目标；Kahn将两者以“本次manifestation”联系并在§3明确反对Wood之中心性观点。新增未通过桥`B-K3: C∧MANIFEST_GOOD_WILL⇒SPECIAL_ACTION_WORTH`；不能仅凭GW的无条件善形式性证明。Swarup的“召唤动机”与Kahn的“已有动机/表征后可选择行动”分属不同问题，双方都不能仅靠另一轴获胜。
+- **未改变**：主P001/P002 AA4:393–400、作者侧7/7、4/7、3/7、2/7、**独立哲学0/7**；无1785原印关键页及V008双方原印图像证据升级；Henson1979后14页未读全；没有全库checkout脚本、自行触发GitHub Actions/CI、没有Ready/merge。完整论证与工作边界见[新专题](../05-audit/WOOD-2008-SWARUP-2025-KAHN-2026-GOOD-WILL-ACTION-WORTH-BRIDGE.md)。
+
+
 ## 2026-10-30｜追回2019/2020真正上游理论及2016知识论反方：纠正Isserow研究史与成就标准
 
 - 真正阅读并目视[Isserow2019 White Rose作者稿](https://eprints.whiterose.ac.uk/id/eprint/135456/)PDF索引1、10、11和相关§1–2/4–5，[Isserow2020作者稿](https://eprints.whiterose.ac.uk/id/eprint/167886/)PDF索引5、17、30与§I/III/IV，[Sliwa2016期刊原排版全文副本](https://doi.org/10.1111/phpr.12195)PDF索引0、3、18与相关条款；[Kahn2026出版社HTML](https://onlinelibrary.wiley.com/doi/10.1111/phin.70036)§1/2.5/3。本次不是只检索书名/摘要，亦没有声称所有页逐行精校。
