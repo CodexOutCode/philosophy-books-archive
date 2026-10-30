@@ -10,7 +10,7 @@ DATA = Path(__file__).resolve().parent.parent / "03-comparisons" / "BK3-COUNTERF
 
 def validate(d):
     s=d["scope"]
-    assert d["schema_version"] == "1.6"
+    assert d["schema_version"] == "1.7"
     assert d["research_status"] == "AUTHOR_STUDY_OPEN"
     options=d["proof_target_protocol"]["options"]
     assert {x["id"] for x in options} == {"K_DEED","K_ACTION_QUA_MAXIM","K_END_WITHIN_PLAN"}
@@ -26,6 +26,37 @@ def validate(d):
     assert s["github_actions_ci_executed"] is False
     assert s["independent_philosophical_proofs_passed"] == 0
     assert s["proof_obligations_total"] == 7
+
+    rr=d["respect_necessity_and_basing_audit"]
+    assert rr["status"]=="AUTHOR_SOURCE_READING_AND_DIALECTICAL_TEST_OPEN"
+    assert rr["action_unit_id"]=="WUNIT_U01"==d["unit_locked_triple_valuation"]["rows"][0]["eval_unit_id"]
+    assert rr["actual_maxim_id"]=="MAX_WUNIT_U01"==d["gw_value_transmission_audit"]["target_actual_maxim_id"]
+    assert rr["historical_exegesis_concluded"] is False
+    assert rr["independent_philosophical_acceptance"] is False
+    stages={x["id"]:x for x in rr["stages"]}
+    assert set(stages)=={"R0_COGNITION","R1_ELICITATION","R2_ACTUAL_BASING","R3_FORMAL_GROUND","R4_DERIVATIVE_SPECIAL_W"}
+    assert stages["R1_ELICITATION"]["evidence_ceiling"]=="MOTIVE_ELICITED_NOT_YET_ACTUAL_BASING"
+    assert stages["R2_ACTUAL_BASING"]["U01"]=="ACTUAL_SECONDARY_GATE_STIPULATED_TRUE"
+    assert stages["R3_FORMAL_GROUND"]["U01"]=="OPEN"
+    assert stages["R4_DERIVATIVE_SPECIAL_W"]["U01"]=="THEORY_DEPENDENT_UNSETTLED_HISTORICAL"
+    transitions={x["id"]:x for x in rr["transitions"]}
+    assert set(transitions)=={"T01_COG_TO_ELICITED","T12_ELICITED_TO_BASED","T23_BASED_TO_FORMAL","T34_FORMAL_TO_VALUE"}
+    assert transitions["T01_COG_TO_ELICITED"]["author_claim"]=="KAHN_2026_SECTION2_1_NECESSARY_SYNTHETIC_CONNECTION"
+    assert transitions["T12_ELICITED_TO_BASED"]["author_claim"]=="NOT_ASSERTED_AS_UNCONDITIONAL_BY_KAHN"
+    assert all(t["AA401_solely_entails"] is False and t["one_way_without_assumptions"] is False for t in transitions.values())
+    assert transitions["T23_BASED_TO_FORMAL"]["status"]=="BRIDGE_S_OPEN"
+    assert transitions["T34_FORMAL_TO_VALUE"]["status"]=="BRIDGE_V_HISTORICAL_OPEN"
+    dist=rr["distinction_checks"]
+    assert len(dist)==11 and all(v is True for v in dist.values())
+    wood=rr["wood_2014"]
+    assert wood["source_tier"]=="OUP_PUBLISHER_ABSTRACT_ONLY_NOT_CHAPTER_FULL_TEXT"
+    assert wood["philosophical_details_unverified"] is True
+    assert wood["not_direct_rebuttal_of_kahn_2026"] is True
+    assert len(wood["abstract_warnings"])==2
+    assert len(rr["forbidden_inferences"])==12 and all(x["reject"] is True for x in rr["forbidden_inferences"])
+    assert len(rr["references"])==5
+    assert rr["source_status"]=="KAHN_FULL_HTML_AND_KANT_D1_ACTUALLY_READ; WOOD2014_OFFICIAL_ABSTRACT_ONLY"
+
 
     exclusion=d["aa400_exclusion_selection_audit"]
     assert exclusion["status"]=="AUTHOR_SIDE_D1_MICROEXEGESIS_OPEN"
@@ -294,7 +325,21 @@ def negative_tests(d):
         lambda z:z["aa400_exclusion_selection_audit"]["syntactic_scope_guard"]["integrated_maxim_candidate"].update(whole_action_formal_ground="PROVEN"),
         lambda z:z["aa400_exclusion_selection_audit"]["syntactic_scope_guard"]["distinct_bridges"][0].update(status="PROVEN"),
         lambda z:z["aa400_exclusion_selection_audit"]["syntactic_scope_guard"]["errors_to_reject"][0].update(reject=False),
-        lambda z:z["aa400_exclusion_selection_audit"]["syntactic_scope_guard"].update(independent_philosophical_acceptance=True)
+        lambda z:z["aa400_exclusion_selection_audit"]["syntactic_scope_guard"].update(independent_philosophical_acceptance=True),
+        lambda z:z["respect_necessity_and_basing_audit"].update(action_unit_id="WUNIT_U02"),
+        lambda z:z["respect_necessity_and_basing_audit"].update(historical_exegesis_concluded=True),
+        lambda z:z["respect_necessity_and_basing_audit"]["stages"][1].update(evidence_ceiling="PROVEN_ACTUAL_BASING"),
+        lambda z:z["respect_necessity_and_basing_audit"]["stages"][2].update(U01="NO_GATE"),
+        lambda z:z["respect_necessity_and_basing_audit"]["stages"][3].update(U01="PROVEN"),
+        lambda z:z["respect_necessity_and_basing_audit"]["transitions"][0].update(author_claim="KAHN_NEVER_ASSERTED_THIS"),
+        lambda z:z["respect_necessity_and_basing_audit"]["transitions"][1].update(author_claim="KAHN_TREATS_CAPABILITY_AS_ACTUAL_BASING"),
+        lambda z:z["respect_necessity_and_basing_audit"]["transitions"][2].update(AA401_solely_entails=True),
+        lambda z:z["respect_necessity_and_basing_audit"]["transitions"][3].update(status="KANT_HISTORICALLY_PROVEN"),
+        lambda z:z["respect_necessity_and_basing_audit"]["distinction_checks"].update(motivational_availability_not_actual_reason_in_maxim=False),
+        lambda z:z["respect_necessity_and_basing_audit"]["wood_2014"].update(source_tier="PUBLISHER_CHAPTER_FULL_TEXT_READ"),
+        lambda z:z["respect_necessity_and_basing_audit"]["wood_2014"].update(not_direct_rebuttal_of_kahn_2026=False),
+        lambda z:z["respect_necessity_and_basing_audit"]["forbidden_inferences"][0].update(reject=False),
+        lambda z:z["respect_necessity_and_basing_audit"].update(independent_philosophical_acceptance=True)
     ]
     for mutate in mutations:
         sample=copy.deepcopy(d)
