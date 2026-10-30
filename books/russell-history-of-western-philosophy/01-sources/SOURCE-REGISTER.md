@@ -117,3 +117,7 @@ S145《政府论·第一篇》I §124（1824英文编本网络原典）**实际�
 ## R01-H：1681 Tyrrell书目与1690 Locke初版转录的可核证据升级（2026-10-30）
 
 S153 Folger官方1681原书书目（ESTC R12162）和 S154 Grub Street重复原同一著录可核非连续印页：`[8],136,97–160,209–260,[4]p`，并非两本独立物理书校勘。S155 David M Hart 2023整理的1681原著HTML**搜索引擎可见段落**与页码说明，直接打开502；S159 1681扫描PDF**只索引可检**、直开超时，未图像核K4v/L1r。S156 EEBO-TCP A48901 1690首印据本TEI**已直接读取**Book II §§25–31；S157 Res Publica同源展示且有编辑版本说明，**不是第二独立文本证据**；S158 UIUC 1690首版原书扫描集馆藏入口但未读目标页图。Google Books S146“116页”仍与Folger目录口径不符，无法断言其原因。参见[R01-H八题](../02-annotations/R01-first-print.md)、[书目推算账](../03-comparisons/R01H-PAGINATION-LEDGER.json)和[访问日志](../05-audit/R01H-ACCESS-LOG.md)。
+
+## R01-I：货币/产权条件与1690—1764《第二篇》§50异文（2026-10-31）
+
+**S160**：OLL Thomas Hollis 编本（1764）在线文本《第二篇》V§50和版本/编者资料已经实读；不同于**S157**（以EEBO-TCP S156初印转录为底本）的§50，1764版明确用 *tacit and voluntary consent* 并另起一层说明自然状态货币约定和政府内实定法。该异文目前是**不同出版层级的网上转录对照**，不是原印图文校勘；不能推断首次何时出现或由Locke亲自修改。S157另扩读§§27–50；S130 SEP财产权解释存在Macpherson/Tully/Waldron竞争，不能把一种诠释冒称学界共识。原创中文分析见[六卡](../02-annotations/R01-money-property.md)、[版本对照](../03-comparisons/R01I-1690-1764-PROPERTY-CROSSWALK.md)、[新访问日志](../05-audit/R01I-ACCESS-LOG.md)。Tyrrell1681 K4v/L1r、Locke1690§50和Hollis1764§50的**纸页影像均未完成独立目视**。

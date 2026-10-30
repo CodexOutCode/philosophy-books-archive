@@ -1415,6 +1415,15 @@
       "read_scope": "Index exposes OCR extract of 1681 printed p112 on labour, first occupancy and property; direct web PDF open timed out, screenshot unavailable, no image-level K4v/L1r inspection",
       "supports": "An original-1681-scan OCR search excerpt gives limited support for specific p112 property passage and pending photo-facsimile route",
       "does_not_support": "Not actual direct reading of the scanned PDF, K/L watermark/catchword inspection, or independent rigorous proof of precise manuscript changes"
+    },
+    {
+      "id": "S160",
+      "type": "Hollis_1764_Locke_Two_Treatises_editorial_text_online",
+      "url": "https://staging.oll.libertyfund.org/titles/hollis-the-two-treatises-of-civil-government-hollis-ed",
+      "access": "1764_edition_online_transcription_II_50_read_and_edition_identified",
+      "read_scope": "Online Library of Liberty 1764 Thomas Hollis edited edition of Two Treatises, Book II Chapter V §50 (online text) and editor/edition metadata; compared against 1690-first-print-based Res Publica rendering S157 §50",
+      "supports": "The 1764 online edition has an additional explicit tacit-and-voluntary-consent phrase and separates the within-governments rule into a further sentence; observable wording/argumentation differs from the 1690-first-print-based web rendering",
+      "does_not_support": "Not the 1764 original paper facsimile or 1690 visual image comparison; cannot date the first introduction of the difference, identify Locke personally as reviser, prove original EEBO character-by-character accuracy, or treat two webpages as original print page collation"
     }
   ]
 }

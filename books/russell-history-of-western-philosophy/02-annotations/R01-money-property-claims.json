@@ -1,0 +1,117 @@
+{
+  "schema_version": "0.1",
+  "batch": "R01-I",
+  "scope": "Locke II §§27–50 in 1690-first-print-based digital rendering; substantive §50 difference against online Hollis 1764 edition and Russell historiographic evaluation",
+  "scope_limit": "Neither 1690 nor 1764 original page images collated; no intermediate edition genealogy, no Locke autograph attribution, no Tyrrell K4v/L1r visual check",
+  "russell_1945_first_print_collated": false,
+  "locke_1690_original_images_collated": false,
+  "hollis_1764_original_images_collated": false,
+  "tyrrell_1681_original_images_collated": false,
+  "independent_review": false,
+  "same_digital_transcription_family": [
+    "S156",
+    "S157"
+  ],
+  "claims": [
+    {
+      "id": "R01I-C01",
+      "focus": "‘剩余充足且同样好’：§27 的限制究竟是必要条件还是充分条件？",
+      "russell_question": "以罗素现代卷洛克政治哲学章的社会经济解释为问题入口，审读其是否承认洛克文本中的约束条件。",
+      "primary_locator": "S157 / Book II §27、§33；S130 SEP Property §3",
+      "argument": "§27在劳动赋予财产权后加入“至少在留给他人足够且同样好的资源时”的条件；§33又通过不存在实际损失的图景来说明初始土地占有。文本层面有条件语言，但“at least where”是必要还是充分条件不能靠直译确定。",
+      "best_reading": "罗素可以关心资本主义积累的历史效应；准确读法还需同时认识洛克本人试图提供的非侵害理由。",
+      "counterpoint": "SEP记录Tully强调必要性、Waldron反驳为充分性、Macpherson用后续货币制度解释限制被超越；这些是竞争性二手阐释。",
+      "next": "核1690§27/§33纸页和1660s–1704中间印次，再与《第一篇》§42慈善义务并读。",
+      "source_ids": [
+        "S157",
+        "S130",
+        "S156",
+        "S158"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01I-C02",
+      "focus": "§31损坏限制与§35英格兰公共地：两种财产共有不是同一层级",
+      "russell_question": "检验罗素用现代阶级利益概括洛克财产权时是否跳过同意与损坏限制。",
+      "primary_locator": "S157 Book II §§31,35; S130 SEP §3",
+      "argument": "§31规定获取超过可及时消费、任其败坏者侵犯他人；§35明说英格兰法下留作公地的土地不得无共同所有者同意就围占。原始世界共有与受政治法律规定的乡镇公地权利并不等义。",
+      "best_reading": "尊重洛克在不同制度语境对财产权的细分，使历史利益解释不压平规范层次。",
+      "counterpoint": "§31对不败坏的货币和可交易价值未必同样有效；§35是被认定已有法律共有权的特殊场景，不能替所有无政府土地建立普遍共有人表决制。",
+      "next": "对照Book II §§32–37与§46–50，避免拼接两个互不兼容的条件。",
+      "source_ids": [
+        "S157",
+        "S130"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01I-C03",
+      "focus": "§28仆人割草例：个人劳动与雇佣劳动的产权推理张力",
+      "russell_question": "从罗素的商业阶级视角进入对洛克自己“劳动混合”充分性的内部批评。",
+      "primary_locator": "S157 Book II §§27–28; S130 SEP §3",
+      "argument": "洛克在§27以每个人对自身劳动的归属解释财产，又在§28以仆人所割的草归雇主作为占有范例；二者需要额外解释劳动使用权、雇佣关系与物权是否可转让，不能靠重复劳动混合口号解决。",
+      "best_reading": "罗素的社会史敏感性有助于发现规范论证中的现实劳动关系。",
+      "counterpoint": "这一例不独自证明Locke的所有权转让理论严格自相矛盾；Macpherson的阶级推断和Ryan/Tully反论都必须标成二手解释。",
+      "next": "追踪Locke《第二篇》其他雇佣/主仆段落及同代法理，不自动把现代雇佣法投回十七世纪。",
+      "source_ids": [
+        "S157",
+        "S130"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01I-C04",
+      "focus": "§§46–50货币令积累方式变化：同意不等于无条件认可所有占有",
+      "russell_question": "把罗素有关商业社会、财产分化与自由主义的历史评述落在洛克自己的论证次序上。",
+      "primary_locator": "S157 Book II §§46–50; S130 SEP §3",
+      "argument": "§46–47把易腐农产品与金银的耐久性相分离，§48–49把货币的出现与扩大占有联系起来；§50试图由金银的约定价值导出不均等占有可以不造成特定意义的损害，同时承认政府中的法律另行规制产权。",
+      "best_reading": "罗素若揭示制度化货币与财产差异的历史中介，就抓住了原文中真实存在的变动机制。",
+      "counterpoint": "自愿接受货币的交换习惯是否足以代表每位受影响者对土地不平等的同意，是可质疑的逻辑跳跃；文本记述不证明经验上的全体同意，也不能无证判所有限制都被彻底废除。",
+      "next": "在两个版本各核§50，区分自然状态的货币约定与政治社会的成文法律；独立检验Macpherson与Tully。",
+      "source_ids": [
+        "S157",
+        "S160",
+        "S130"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01I-C05",
+      "focus": "关键异文：1690底本转录与1764 Hollis 编本的《第二篇》§50",
+      "russell_question": "在罗素对洛克的历史判词之前，校清被判断的思想文本究竟是哪种修订层。",
+      "primary_locator": "S157 Res Publica (EEBO-TCP 1690 first-print based) II§50; S160 OLL Hollis 1764 edition II§50",
+      "argument": "前者以一段连述“人们的同意已认可不相称与不均等占有”，并说政府法律另行规制；后者明确出现“tacit and voluntary consent”，将土地过量占有与交换持有金银展开为更细的因果句，并新增将社会之外和政府之内作区分的后续句。二者不是仅有大小写差异。",
+      "best_reading": "两种文本均承认货币约定与不平等占有的关系，但修辞展开可能影响“默许”的政治正当性读法；版本差异须先于思想史裁断。",
+      "counterpoint": "这只是两个有出版层级元数据的在线文本见证的异文观察；不知道改动首次出现于何年或由作者、后世编辑、排字或转录造成，未见两版纸页，更没有亲核中间印次。",
+      "next": "逐印次记录1690/1694/1698/1713/1728/1764等可得的实际见证，先查在世印本，再判作者修订与编辑性改动。",
+      "source_ids": [
+        "S157",
+        "S156",
+        "S160"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01I-C06",
+      "focus": "§§40–45对北美土地与劳动价值的修辞：生产力比较与殖民问题不可混写",
+      "russell_question": "检验罗素的文明/商业史宏观视角是否忽视其引用政治哲学自身的跨文化价值预设。",
+      "primary_locator": "S157 Book II §§40–45,49; S130 SEP §§3–4",
+      "argument": "洛克用欧洲农业、制造分工、金钱交易与所谓美洲“未开垦土地”的对比来支持劳动增加价值；§49写“世界起初皆如美洲”的阶段比喻。这些话是可核的欧洲中心价值尺度与占有论证语境。",
+      "best_reading": "罗素的制度史方法可用于追问不同劳动方式怎样被估值，也不必因批评价值尺度就否认劳动改善物质产出的实在论点。",
+      "counterpoint": "从这些段落直接断言洛克已明确授权占领一切原住民土地、或没有任何原住民权利，超出了本轮有限原文证据；具体殖民政治实践须另核著作、殖民地材料及学界异议。",
+      "next": "查洛克加罗林纳相关法律文件、同期英美土地实践及批判性研究，避免把历史歧视与特定法律结论混成一句。",
+      "source_ids": [
+        "S157",
+        "S130"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    }
+  ]
+}

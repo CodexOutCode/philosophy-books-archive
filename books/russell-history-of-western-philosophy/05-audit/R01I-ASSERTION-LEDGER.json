@@ -1,0 +1,84 @@
+{
+  "batch": "R01-I",
+  "date": "2026-10-31",
+  "claims_count": 6,
+  "russell_1945_first_print_checked": false,
+  "tyrrell_1681_original_images_checked": false,
+  "locke_1690_original_images_checked": false,
+  "hollis_1764_original_images_checked": false,
+  "variant_textual_observation": true,
+  "authorial_change_verified": false,
+  "independent_review": false,
+  "shared_digital_source_family": [
+    [
+      "S156",
+      "S157"
+    ]
+  ],
+  "items": [
+    {
+      "id": "R01I-C01",
+      "status": "provisional",
+      "source_ids": [
+        "S157",
+        "S130",
+        "S156",
+        "S158"
+      ],
+      "original_edition_image_checked": false,
+      "independent_review": false
+    },
+    {
+      "id": "R01I-C02",
+      "status": "provisional",
+      "source_ids": [
+        "S157",
+        "S130"
+      ],
+      "original_edition_image_checked": false,
+      "independent_review": false
+    },
+    {
+      "id": "R01I-C03",
+      "status": "provisional",
+      "source_ids": [
+        "S157",
+        "S130"
+      ],
+      "original_edition_image_checked": false,
+      "independent_review": false
+    },
+    {
+      "id": "R01I-C04",
+      "status": "provisional",
+      "source_ids": [
+        "S157",
+        "S160",
+        "S130"
+      ],
+      "original_edition_image_checked": false,
+      "independent_review": false
+    },
+    {
+      "id": "R01I-C05",
+      "status": "provisional",
+      "source_ids": [
+        "S157",
+        "S156",
+        "S160"
+      ],
+      "original_edition_image_checked": false,
+      "independent_review": false
+    },
+    {
+      "id": "R01I-C06",
+      "status": "provisional",
+      "source_ids": [
+        "S157",
+        "S130"
+      ],
+      "original_edition_image_checked": false,
+      "independent_review": false
+    }
+  ]
+}
