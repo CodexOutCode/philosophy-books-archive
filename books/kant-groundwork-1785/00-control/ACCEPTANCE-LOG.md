@@ -1,5 +1,13 @@
 # 验收与修订日志
 
+## 2026-10-31｜AA420脚注“实际主观准则”和Walsh2024规范/执行之桥：同一准则身份校验已落地
+
+- **新原典直接核读**：[AA4:420n](https://korpora.org/kant/aa04/420.html)“`Maxime`是主体实际上据以行动的主观原则，可能有无知/倾向等主体条件，而`praktische Gesetz`是客观普遍的应然原则”；[AA4:421.06–08](https://korpora.org/kant/aa04/421.html)规范测试针对准则；[AA4:427.19–32](https://korpora.org/kant/aa04/427.html)欲求主观动因/意欲客观根据及目的—手段区分；[AA4:428](https://korpora.org/kant/aa04/428.html)人格作为目的本身。均**学院版数字德文D1**，P002 AA397–400与首批AA393–400均不扩，1785原版对应印页未见。
+- **新学术正文完整可读**：John Walsh2024 “[Kant's Principia Diiudicationis and Executionis](https://www.cambridge.org/core/journals/kantian-review/article/kants-principia-diiudicationis-and-executionis/F60013FE39D895D9104E12C79188452E),” *Kantian Review*29(3):351–365，Cambridge出版社开放完整HTML的§1–5主要论证实际读，**未目视期刊印页PDF**；其对1770年代`diiudicationis`规范裁断与`executionis`实际执行动机的相连主张是**原作者有争议的新学术重构**，讲义只是Walsh间接引用非手稿亲核；认知规范不独自保证该次从义务。Henry E. Allison2011 OUP ch4官方**仅摘要**，不能冒充完整审；两源K-SEC-69/70，新原典定义K-PRI-38。
+- **已实际提交**：[新完整审计](../05-audit/AA4-420N-MAXIM-IDENTITY-WALSH-2024-JUDGMENT-EXECUTION-CORRESPONDENCE.md)、[九例v1.7含六项禁止跨候选拼接护栏及两组成对准则](../03-comparisons/KG-P002-BK3-VALUATION-COMPARISON.json)、[BK3论文正文§十四](../02-annotations/pilot/KG-P002-BK3-VALUE-TRANSMISSION-MANUSCRIPT.md)、[P002](../02-annotations/pilot/KG-P002-duty-and-moral-worth.md)及源登记、TODO/HANDOFF。JSON结构用作者侧JS验证五组关键键、九案例ID唯一、双候选准则必要槽位和N/D指向相同候选，**不构成第二人独立哲学审稿，也未运行整库CI**。
+- **不变未决**：Kahn次要义务动机是否符合康德严义W、G₂客观规范权威与Bader善良基本意向竞争；七义务四轮覆盖仍7/7、4/7、3/7、2/7，**独立0/7**；1785原版印页/V008双边影像未核、PR38 Draft未合并，无Actions/CI。
+
+
 ## 2026-10-31｜真正新增的Biondi2024官方全文阅读与“两个质料、两个审查层级”实审
 
 - **原典证据**：AA4:400.10–16`materielles Princip`经验诱因作为**决定根据**被抽去，AA4:436.15–29`Materie, nämlich einen Zweck`为准则/法则的**目的内容**；AA4:402.16–35区分守诺之谨慎/义务根据，AA4:421.06–08规范要求可普遍法则化的**完整准则**。这些均本轮实读学院版**D1数字德文转录**，402/421/436不加入AA393–400原样本、不是1785原版D3影像。
