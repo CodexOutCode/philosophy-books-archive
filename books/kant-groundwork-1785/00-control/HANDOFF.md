@@ -1,5 +1,14 @@
 # 接手说明｜当前阶段
 
+## 2026-10-30 最新断点｜Herman1981原刊可读全文 + Isserow2022 34页作者接受稿页图
+
+- **与上次不同的实物收益**：Herman1981 *On the Value of Acting from the Motive of Duty*, *Philosophical Review* 90(3):359–382，已获取带原印页码的[第三方可读连续正文](https://www.scribd.com/document/465893895/Herman-On-the-Value-of-Acting-from-the-Motive-of-Duty-pdf)并审§I–IV，重点印367–370/374–375/377–381；**不是**权威JSTOR原印PDF整篇视觉审校。Isserow2022 *Doubts about Duty as a Secondary Motive*，[利兹大学White Rose正式作者接受稿](https://eprints.whiterose.ac.uk/id/eprint/176150/)共34数字页（机构封面+33正文），§1–5及结论全文读，PDF零基索引**1/15/25已实际目视图像**，终刊PDF逐字对校未做。
+- **直接文本纠错**：Herman1981印374–375明确否认**仅被许可的动作**仅因义务“允许/过滤”便有该文严格特殊道德价值；其注17区分“允许”这个规范动作与“被允许的实际动作”。Henson的双动机各充分与Herman要的“实际由何动机决定”不同。Kahn2026 §1把许可过滤也纳入广义acting from duty，并于注54承认“哪怕康德本人未这样说，应当如此”的可能，此处与Herman有清楚的词义外延与价值充分性分歧。Isserow2022分成**filter / bodyguard / character**三个竞争模型，前两者分别受“太多道德过滤/道德动机离此次行动太远”质疑，品格模型混淆稳定人格与具体一次行为价值。她在结论提出动机多元论但承认尚未充分建成。
+- **新完成文件**：[一手全文分层研究与对抗审计](../05-audit/HERMAN-1981-ISSEROW-2022-MOTIVE-STRUCTURE-ADVERSARIAL-REVIEW.md)；已回写P002候选译注、来源登记K-SEC-50升级/K-SEC-51新增、唯一TODO和验收日志；未拿这些文章充当康德初版影像或独立哲学验收。
+- **下一自然续接**：核Henson1979 pp41–54本人原文、Herman1981初刊权威页图，审Isserow2022多元性如何面对“错误但善意”的救助；此前主七项证明义务四轮覆盖仍7/7、4/7、3/7、2/7且独立**0/7**；AA4:393–400首批分母不变，1785初版关键图和V-008原版印80仍缺D3；PR #38继续Draft，禁止GitHub Actions/CI，不自动Ready、合并，不需用户批准。
+
+
+
 ## 2026-10-30 新断点｜Henson1979 的共同充分动机 ≠ Herman1981/Kahn2026 的次要许可过滤
 
 - **本轮直接原典核对**：AA4:390.04–08与AA4:398.08–27（学院版德文文本）；Kahn2026 Wiley开放HTML§1/3和Bader2026 Cambridge开放HTML§7.3–7.4均可读。新增Henson1979 JSTOR原文开篇索引、Herman1981作者公开书目摘要与1993重印的检索片段；**后两份尚未真正完整阅读初刊全文**，证据不得升级。
