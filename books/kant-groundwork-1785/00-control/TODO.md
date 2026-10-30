@@ -130,3 +130,11 @@
 本次新建[四家原文对抗报告](../05-audit/ISSEROW-2019-2020-SLIWA-2016-KAHN-2026-EPISTEMIC-WORTH-RECONSTRUCTION.md)，**实读**Isserow2019 White Rose作者稿§1–2/§4–5、PDF索引**1/10/11目视**；Isserow2020作者稿§I/III/IV及`THE PLURALIST THESIS`正文Page30，PDF索引**5/17/30目视**；Sliwa2016原排版期刊全文副本Rightness Condition、证言和Huck Finn段，PDF索引**0/3/18目视**；Kahn2026 Wiley HTML§1/2.5/3和注。**纠正旧状态**：“Isserow2022只是未来多元方案”欠缺2020上游；“其成就能力纯循环无标准”欠缺2019的“相关合理信念+此刻能力行使”。仍要审其证据相关性标准、内在正当化与Sliwa**知识**差异，以及Kahn意欲式F与善良意志到具体行为W的传递。
 
 **优先后继**：对`de dicto/de re`与Herman1981 primary/secondary判准正面交叉，厘清PERMITTED-but-morally-neutral不会自动W；用有正当理由但恰好错误的判断、可靠道德证言、Schmuck Finn/Huck Finn构成可反驳的三家案例；继续获取Henson1979印41–54及Kant1785初印关键影像。**这仍是旧第四轮哲学OPEN，非新第五轮、非独审通过**。原七义务作者侧7/7、4/7、3/7、2/7、独立0/7；不运行GitHub Actions/CI、不自动Ready/合并。
+
+### 2026-10-30 已执行｜原书影Wood2008与Swarup2025正式全文：好意志→行动特殊W的缺失桥
+
+新增[Wood2008—Swarup2025—Kahn2026对抗专题](../05-audit/WOOD-2008-SWARUP-2025-KAHN-2026-GOOD-WILL-ACTION-WORTH-BRIDGE.md)，不再堆布尔题。**真实查看Wood《Kantian Ethics》第二章原书排版PDF页索引45/46/49/51/52/53/59/60、原印26/27/30/32/33/34/40/41**；Wiley开放**Swarup2025正式全文**§1–4、结论已读；Kahn2026§1、§2.5、§3与注3/11/54直接重读；Sliwa2016印414–415原排版PDF本轮新增目视。Wood2008、Swarup2025为**已实读的一手学者论证**；Wood2014、Hernandez2010只能保持出版社/书目摘要级。
+
+**新分歧确证**：Wood2008认为善良意志存在不意味着其每次行动都有《奠基》这里特殊W，特殊W与理性自我约束相关；Kahn2026§3从无条件好意志价值直接支持二级许可过滤行为W，学者注11自认Wood不同意。通过文本与论证图区分`B-K3: C∧MANIFEST_GOOD_WILL⇒SPECIAL_ACTION_WORTH`是**尚需证明的价值传递桥**。康德AA4:398原文“赞许/鼓励而非高度敬重”提供评价种类区分的依据。Swarup2025指出“有动机后行动可控≠动机随时能召唤”，不是Kahn价值论本身的形式反例。
+
+**接续实质缺口**：对Kahn的B-K3提出逐段文本/学术理由，防止仅许可、道德中性动作被错误赋特殊W；用Wood的`self-constraint`必要性反查康德AA4:397–400究竟为举例法还是全称量化；对Swarup/Kahn以`recognition/action choice/motive possession`不同谓词定位真争议；继续1785原始影像、Henson1979未读pp41–54。原七证明义务作者侧覆盖7/7、4/7、3/7、2/7，独立0/7，仍是旧第四轮内嵌论证，不新增第五轮；禁止Actions/CI，不自动合并。
