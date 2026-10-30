@@ -1,5 +1,14 @@
 # 接手说明｜当前阶段
 
+## 2026-10-31 新断点｜复合友情准则的文字身份、实际理由因果身份、行动个体化已分开
+
+- **直接提交的新科研产物**：[AA400真实许可过滤—Keeling二阶理由—严义决定根据审计](../05-audit/AA4-400-SAME-FRIENDSHIP-MAXIM-ACTUAL-GATE-SECOND-ORDER-BASING-2026.md)、[8思想实验与12无效推论的机读JSON](../03-comparisons/FRIENDSHIP-COMPOUND-MAXIM-BASING-STRESS-2026.json)、离线脚本`05-audit/validate_friendship_compound_maxim_basing.py`；BK3论文正文已续写§十五。明确这是**沿v1.7身份审计继续深入**，不是重复研究或新增证明轮次。
+- **新命题**：共享的`maxim_template_id`只是同一可读文本；不同实际动机可构成不同`actual_maxim_id`。同一案例内`N`与`D`仍须绑定相同的实际候选ID。行动的`PLAN`与`MICRO`个体化分别登记。
+- **三个实际审查门**：`ACTUAL_PERMISSION_FILTER`有无真实否决作用；`REASON_UPTAKE`是否实际让一阶友情理由作为适当理由生效；`DETERMINING_GROUND`是否满足AA400严义法则最终决定。F04/F05专门防止把上述环节无证合并；F06防止客观违义却在Kahn的`C∧F`下得到W；F07保留Bader对坏Gesinnung的正面冲突反例。
+- **研究等级**：仅核对原有AA学院版D1以及Kahn2026/Keeling2024正式开放HTML已知论证，本批没有新1785/1786影像或新全文阅读等级；本模型不声称对现实主体动机的观察。主样本AA4:393–400、七义务旧四轮7/7、4/7、3/7、2/7、独立哲学0/7均不变；Draft PR#38未合并，不做Actions/CI。
+- **自然连续任务**：以F03/F04/F05构建`许可作为必要理由`的**因果反事实与证据分级**，独立核实Kahn与Herman对行动个体化和「允许判断本身」的对象差异，保持主案不扩大分母。禁止从脚本通过直接宣称哲学门已过。
+
+
 ## 2026-10-31 最新断点｜两级N/D审查必须共享“同一候选准则”，不能把理想N的通过与另一真实D拼成W
 
 - **本轮真实新增实质研究**：[AA4:420n原典准则定义+Walsh2024规范裁断/执行原则的完整审计](../05-audit/AA4-420N-MAXIM-IDENTITY-WALSH-2024-JUDGMENT-EXECUTION-CORRESPONDENCE.md)。首次本轮认真核[康德AA4:420脚注](https://korpora.org/kant/aa04/420.html)：`Maxime`是**主体实际据以行动**的主观原则，可受主体的无知与倾向影响；`praktische Gesetz`是对所有理性主体有效的**客观应然原则**。再核[AA4:421.06–08](https://korpora.org/kant/aa04/421.html)要求**准则**可普遍立法、[AA4:427.19–32](https://korpora.org/kant/aa04/427.html)区分客观意欲`Bewegungsgrund`和欲求主观`Triebfeder`及[AA4:428](https://korpora.org/kant/aa04/428.html)目的与人价值。**这些全是AA393–400首批外学院版D1数字德文转录，1785初版原印未见，不增加主试验分母**。
