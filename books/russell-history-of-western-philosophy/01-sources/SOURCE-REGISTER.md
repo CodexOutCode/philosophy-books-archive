@@ -121,3 +121,14 @@ S153 Folger官方1681原书书目（ESTC R12162）和 S154 Grub Street重复原�
 ## R01-I：货币/产权条件与1690—1764《第二篇》§50异文（2026-10-31）
 
 **S160**：OLL Thomas Hollis 编本（1764）在线文本《第二篇》V§50和版本/编者资料已经实读；不同于**S157**（以EEBO-TCP S156初印转录为底本）的§50，1764版明确用 *tacit and voluntary consent* 并另起一层说明自然状态货币约定和政府内实定法。该异文目前是**不同出版层级的网上转录对照**，不是原印图文校勘；不能推断首次何时出现或由Locke亲自修改。S157另扩读§§27–50；S130 SEP财产权解释存在Macpherson/Tully/Waldron竞争，不能把一种诠释冒称学界共识。原创中文分析见[六卡](../02-annotations/R01-money-property.md)、[版本对照](../03-comparisons/R01I-1690-1764-PROPERTY-CROSSWALK.md)、[新访问日志](../05-audit/R01I-ACCESS-LOG.md)。Tyrrell1681 K4v/L1r、Locke1690§50和Hollis1764§50的**纸页影像均未完成独立目视**。
+
+## R01-J：在世印次、后世校勘与作者终稿争论（2026-10-31）
+
+- **S161** David M Hart 1690印本依据的**再排版PDF**第50节与原印页标[269]文本直接读到；PDF截图请求超时，**未见1690纸页影像**；与S157同版源系，不独立。
+- **S162** Peter Laslett《政府论两篇》Cambridge校本公开PDF**导论选页**（实际核印页8、11截图），确认1690首印的两个状态（其中一个缺§21）、1694/1698在世版订正、1713和1764文本史；未读到该校本II§50全文异文表。
+- **S163** Christ's College官方2018文献展览网页记录洛克/Coste批注本、Hollis赠书及“作者最后意见”问题；没有本批§50实物图。
+- **S164** Delphine Soulard 2015《Historical Journal》**仅论文摘要与部分书目注释**：指出Christ's copy三层更正并质疑Laslett以其代表最终作者定稿的解释；**没有付费全文**。
+- **S165** CiNii/Tokyo University法学部1694第二订正版**馆藏元数据**（ESTC R867/Wing L2767），未读§50。
+- **S166** NYPL 1698第三印本**数字馆藏条目/元数据**，未亲读§50影像。
+
+**纠偏**：1690据本§50**已经**提到社会之外与政府内法律规则的区别，1764不是概念初创；而1690首印具有两个state，不可把S157文本的§21缺号泛化为所有首印。详见[增量纠偏](../05-audit/R01J-CORRECTIONS.md)、[完整六卡](../02-annotations/R01-revision-lineage.md)、[版次矩阵](../03-comparisons/R01J-EDITION-LINEAGE-MATRIX.md)；所有原印§50影页仍无成功目视记录。

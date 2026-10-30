@@ -1424,6 +1424,60 @@
       "read_scope": "Online Library of Liberty 1764 Thomas Hollis edited edition of Two Treatises, Book II Chapter V §50 (online text) and editor/edition metadata; compared against 1690-first-print-based Res Publica rendering S157 §50",
       "supports": "The 1764 online edition has an additional explicit tacit-and-voluntary-consent phrase and separates the within-governments rule into a further sentence; observable wording/argumentation differs from the 1690-first-print-based web rendering",
       "does_not_support": "Not the 1764 original paper facsimile or 1690 visual image comparison; cannot date the first introduction of the difference, identify Locke personally as reviser, prove original EEBO character-by-character accuracy, or treat two webpages as original print page collation"
+    },
+    {
+      "id": "S161",
+      "type": "1690_first_edition_retypeset_edition_with_printed_page_markers",
+      "url": "https://davidmhart.com/liberty/Books/1690-Locke_TwoTreatises/Locke_TwoTreatises1690-ebook.pdf",
+      "access": "PDF_text_target_read_II_50_printed_p269_screenshot_attempt_timeout",
+      "read_scope": "Original-1690-based editorial PDF by David M. Hart, cover/editorial disclosure and Book II §50 at editor's original printed label [269]; web PDF text directly extracted; web screenshot attempted on PDF page 112 and timed out",
+      "supports": "1690-family §50 wording with already existing distinction outside Society/Compact and governments governed by law; valuable auxiliary check against S157 same-version family",
+      "does_not_support": "NOT photographic 1690 original page or independent 1690 physical copy; web screenshot timed out, no visual collation of book page; not a new authorial variant witness"
+    },
+    {
+      "id": "S162",
+      "type": "scholarly_critical_edition_sample_and_printing_history",
+      "url": "https://assets.cambridge.org/97805210/69038/sample/9780521069038ws.pdf",
+      "access": "Cambridge_PDF_introduction_excerpt_text_read_and_2_print_page_screenshots",
+      "read_scope": "Peter Laslett, Two Treatises of Government critical edition, Cambridge sample (edition copyright 1960/1967/1988); introduction book/printing history PDF pp roughly 3–12, web screenshots visible of printed pp8 and 11",
+      "supports": "First printing has distinct states one lacking Book II §21 and one not; 1694 second printing more than 150 alterations, 1698 third printing minor; 1713 posthumous history; 1764 Hollis used Coste copy and did independent editing; Laslett's contested best-text program",
+      "does_not_support": "No critical apparatus for Book II §50 in sample; not direct 1694/1698 original page reading; historical interpretation by Laslett not uncontested scholarly conclusion"
+    },
+    {
+      "id": "S163",
+      "type": "Christs_College_exhibition_primary_institutional_provenance",
+      "url": "https://www.christs.cam.ac.uk/liberty-print-john-locke-thomas-hollis-and-christs-college-two-treatises-government",
+      "access": "official_institutional_exhibition_page_read",
+      "read_scope": "Christ's College Cambridge 'Liberty in Print' 2018 exhibition description: annotated Locke/Coste copy, Thomas Hollis donation, rediscovery, Laslett editorial use, controversy over final-word status",
+      "supports": "Official confirmation provenance and lasting scholarly controversy of Christ's copy, not its precise §50 revision",
+      "does_not_support": "No image of manuscript annotation around II§50 or complete transcription of corrective layers"
+    },
+    {
+      "id": "S164",
+      "type": "scholarly_article_abstract_2015_Soulard",
+      "url": "https://www.cambridge.org/core/journals/historical-journal/article/abs/christs-copy-of-john-lockes-two-treatises-of-government/E88A891DB57BB9831F20B0BD019252A1",
+      "access": "publisher_abstract_and_article_bibliography_read_no_full_text",
+      "read_scope": "Delphine Soulard 2015, The Historical Journal 58(1) 25–49, published 9 Feb 2015; complete publisher abstract and selected bibliography/notes, not article body",
+      "supports": "Three layers of corrections to Christ's copy and challenge to Laslett editorial interpretation; confirms copy cannot be equated unquestioningly with final author intention",
+      "does_not_support": "No access to full argument, palaeographical evidence, or definitive attribution of Book II §50 wording to any specific person"
+    },
+    {
+      "id": "S165",
+      "type": "1694_second_edition_university_catalog",
+      "url": "https://ci.nii.ac.jp/ncid/BB19493582",
+      "access": "Japanese_university_catalog_metadata_read",
+      "read_scope": "CiNii Books 1694 second corrected edition, Printed for Awnsham and John Churchill, ESTC R867, Wing L2767, extent [8],358,[2] pp, Tokyo University Faculty of Law holdings; its described copy lacks pp109–110",
+      "supports": "Independent catalog record for Locke in-life 1694 second edition and physical copy location for future Book II §50 collation",
+      "does_not_support": "No actual 1694 §50 text/image read; specific copy's missing leaves do not imply §50 is missing"
+    },
+    {
+      "id": "S166",
+      "type": "1698_third_edition_library_scan_collection_catalog",
+      "url": "https://old-digitalcollections.nypl.org/collections/two-treatises-of-government",
+      "access": "NYPL_digital_collections_metadata_read_only",
+      "read_scope": "NYPL collection metadata for 1698 London A. and J. Churchill printing with book record, physical description and digital collection; target §50 image not opened",
+      "supports": "Independent locator for a 1698 third-edition physical/captured copy that could settle §50 timing if target leaf visually read",
+      "does_not_support": "No §50 words, page images, punctuation or hand annotations yet independently read"
     }
   ]
 }

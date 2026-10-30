@@ -1,0 +1,79 @@
+{
+  "batch": "R01-J",
+  "date": "2026-10-31",
+  "card_count": 6,
+  "content_status": "provisional",
+  "primary_edition_images_1690_1764_read": false,
+  "intermediate_edition_50_texts_read": false,
+  "scholarly_laslett_pdf_sample_screenshots": true,
+  "soulard_full_text_read": false,
+  "independent_review": false,
+  "r01h_section21_overgeneralization_corrected": true,
+  "r01i_section50_late_phrase_semantic_overstatement_corrected": true,
+  "items": [
+    {
+      "id": "R01J-C01",
+      "status": "provisional",
+      "source_ids": [
+        "S157",
+        "S161"
+      ],
+      "independent_review": false,
+      "original_edition_image_checked": false
+    },
+    {
+      "id": "R01J-C02",
+      "status": "provisional",
+      "source_ids": [
+        "S160",
+        "S162",
+        "S163"
+      ],
+      "independent_review": false,
+      "original_edition_image_checked": false
+    },
+    {
+      "id": "R01J-C03",
+      "status": "provisional",
+      "source_ids": [
+        "S162",
+        "S157"
+      ],
+      "independent_review": false,
+      "original_edition_image_checked": false
+    },
+    {
+      "id": "R01J-C04",
+      "status": "provisional",
+      "source_ids": [
+        "S162",
+        "S165",
+        "S166"
+      ],
+      "independent_review": false,
+      "original_edition_image_checked": false
+    },
+    {
+      "id": "R01J-C05",
+      "status": "provisional",
+      "source_ids": [
+        "S162",
+        "S164",
+        "S163"
+      ],
+      "independent_review": false,
+      "original_edition_image_checked": false
+    },
+    {
+      "id": "R01J-C06",
+      "status": "provisional",
+      "source_ids": [
+        "S157",
+        "S160",
+        "S162"
+      ],
+      "independent_review": false,
+      "original_edition_image_checked": false
+    }
+  ]
+}
