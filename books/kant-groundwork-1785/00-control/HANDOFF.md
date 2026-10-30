@@ -1,5 +1,14 @@
 # 接手说明｜当前阶段
 
+## 2026-10-31 最新断点｜Herman1993行动单元真实校订，BK3_C5方法局部落地
+
+- **实质新增原作者材料**：Barbara Herman, *The Practice of Moral Judgment* (1993) **第1章印14–17、注22–26，与第10章`Leaving Deontology Behind`印218–224**，通过[第三方连续OCR](https://www.scribd.com/document/1065343901/Barbara-Herman-The-practice-of-moral-judgment-1993)实际读取，Google Books书目交叉验证章节/出版信息。**不是出版社/图书馆原印页影像，不保证与1981逐字同一**；来源登记K-SEC-71列清证据级别。
+- **价值归属的准确纠偏**：Herman 1993 第1章认同义务可作真实限制，但**仅许可行动本身不由此得特殊W**；她在**脚注25**探讨「许可本身有W？」却**更倾向将限制性活动列作德性态度而非特殊W**。旧泛化说法「Herman承认许可判断本身有特殊W」须作废。Kahn2026§1/§3则在实际次要限制动机及客观C下提出更宽`W_K`，不可视作Herman同意。
+- **新的理论进展**：Herman第10章直接讨论行动描述困难：只看计划终点漏过有意附加伤害；每细微动作配一准则会失去整次被意愿的行动；只看长期生活准则会漏掉当次重要伦理细节。取**`ACTION_AS_WILLED`为BK3主要研究单位**——目的/手段/真实选择理由/有效道德约束/有意伦理显著方面；项目作者侧编辑裁断，**非康德或Kahn已证唯一规则**。四例A01–A04直接写入[原反事实模型v1.2](../03-comparisons/BK3-COUNTERFACTUAL-BASING-EVIDENCE-PROTOCOL-2026.json)，**原10例E01–E10/16负例不扩增**。
+- **交付**：[研究报告](../05-audit/BK3-ACTION-AS-WILLED-HERMAN-1993-KAHN-2026-INDIVIDUATION-2026.md)、BK3论文第十八节、来源登记K-SEC-71、模型v1.2及加强后的本地校验器。此前E03/05的Keeling双门未证状态仍不变。`BK3_C5`可标**PARTIAL_EDITORIAL_METHOD_RESOLUTION / INTERPRETIVE_OPEN**，`BK3_C6`仍OPEN。**1785初印、V008双版D3未核；七项哲学独审0/7、旧四轮7/7、4/7、3/7、2/7；PR38 Draft不合并、不触发Actions/CI**。
+- **下一自然深研**：用Herman第10章行动评价单位去重构P002客观`C`的适当输入（尤其有意附属方面与被预见效果区分），再把Kahn2026 `C∧F_K`与Herman `W_H`放在**同一行动单位**作真正反方比较；不因审稿脚本通过而认定哲学桥已证。
+
+
 ## 2026-10-31 本轮校正断点｜E03/E05 Keeling 二阶归属被误提级的风险已封堵
 
 - **实际原作者复核**：从[Kahn2026 §1及注11](https://onlinelibrary.wiley.com/doi/full/10.1111/phin.70036)厘清主要动机「充分理由」、次要动机「必要理由」是在**准则角色**层陈述，Kahn没有明定其等于外显动作的but-for。我们列`K-DEED / K-ACTION-QUA-MAXIM / K-END-WITHIN-PLAN`三个**未定的研究者形式化**，都不归作者为已确定结论。
