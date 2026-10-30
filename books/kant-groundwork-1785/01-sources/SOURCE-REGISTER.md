@@ -808,3 +808,13 @@ Kahn2026 [Wiley正式全文§1、§3、注11/54](https://onlinelibrary.wiley.com
 - **本轮真实核读的原典**：[AA4:420.26–28与`**`脚注](https://korpora.org/kant/aa04/420.html)“`Maxime`是主体实际据以行动的`subjective Princip`（受无知/倾向等主体条件影响），与所有理性存在者应按之行事的`objective Princip`（实践法则）严格区分”；[AA4:421.06–08](https://korpora.org/kant/aa04/421.html)“可同时愿准则普遍立法”，要求评价的是准则而非裸动作；[AA4:427.19–32](https://korpora.org/kant/aa04/427.html)分目的、手段、主观欲求动因`Triebfeder`与意欲客观根据`Bewegungsgrund`；[AA4:428.07–24](https://korpora.org/kant/aa04/428.html)人格作为目的本身限制任意欲望对象的条件价值。
 - **原典等级/样本严格隔离**：都是学院版德文**电子转录D1**、非1785原印图片/该段1786页图。AA420脚注含分页标记，不冒称完整首版照片核验；这些页**不进入**AA4:393–400/P002 397–400主试验分母。
 - **新提出的作者侧论证纪律**：[报告](../05-audit/AA4-420N-MAXIM-IDENTITY-WALSH-2024-JUDGMENT-EXECUTION-CORRESPONDENCE.md)：`N(m_i)`规范判断与`D(a,m_i)`事实动机判断**逻辑分开但须指向同一候选主观准则**；不能把理想`m_j`的规范通过和实际`m_i`的主观动机拼接成该行动的严格道德价值，除非另有可核`MAXIM_IDENTITY_OR_REFINEMENT`论证。真正现实内心仍受AA4:407的经验不可完全证知限制；这一“同一ID”是项目审计工具，**非康德亲自规定的JSON字段**。不改独立哲学0/7或初版D3。
+
+### K-SEC-71｜Barbara Herman 1993原书第1章与第10章：行动的价值描述、许可限制与严格W的真实分歧（第三方连续正文）
+
+- **书目交叉**：[Google Books](https://books.google.com/books/about/The_Practice_of_Moral_Judgment.html?id=RzdYu_6TzZ8C)列 Barbara Herman, *The Practice of Moral Judgment*，Harvard University Press，1993；第1章 *On the Value of Acting from the Motive of Duty* 起印第1页，第10章 *Leaving Deontology Behind* 起印第208页。
+- **本轮实际阅读的是**：[第三方上传整本书的连续OCR文字](https://www.scribd.com/document/1065343901/Barbara-Herman-The-practice-of-moral-judgment-1993)，集中第1章印14–17（脚注22–26）、第10章印218–224（脚注21–29）。这不是HUP/图书馆提供的印本扫描视觉检查；OCR存在断字与版面串行，不能声称逐字无误、逐页图证、与1981初刊完全无异文。**较既有K-SEC-50只见1993书目/搜索片段的状态确实升级，但仅升级到1993第三方文字连续正文**；旧K-SEC-50的1981第三方转录身份不变。
+- **第1章新关键辨析**：印14–15承认道德动机可实际作为限制条件，给非道德正向动机设否决门；印16–17判「仅许可行为在义务限制下实施」不因此自动具特殊W；**脚注25先试探把许可判断本身作为另项有W行动，最终偏向将该限制作用归入德性态度，而非独立特殊W**；脚注26说非偶然合义只是W的必要非充分条件。因此先前“许可判断本身可能值W”的宽泛措辞须注明她其实审慎反对该结论。
+- **第10章新直接证据**：印218–224讨论`action-description problem`，批评只看终极目的遗漏有意伤害旁人的附属意向、每个微意向各配一条准则会无限增生、只看长期生活准则会失去一次动作的特殊道德事实、纯层级最大化仍不能决定具体准则内容；提出把**实际使这次行为/目的对主体值得选择的全部相关评价特征及规范条件**纳入“被意愿的行动”的准则。印222–223三名助人者，同结果/同目的但理由与规范条件不同，故准则不同。她并没有声称唯一数学行动身份判准已得到证明。
+- **对Kahn2026比较**：[Wiley正式全文§1、§3](https://onlinelibrary.wiley.com/doi/full/10.1111/phin.70036)同意必须看实际准则中的动机角色，但对限制性次要动机与`W_K`的解释比Herman严格W外延更宽；**Herman1993第10章关于准则内容多元**不会自动证明Kahn的价值外延，也不会把1993第一章的W条件取消。
+- **审稿产物**：[行动个体化与价值归属研究](../05-audit/BK3-ACTION-AS-WILLED-HERMAN-1993-KAHN-2026-INDIVIDUATION-2026.md)；现有反事实模型加入v1.2四项动作单位控制并更新校验器。仍是作者侧研究，AA数字原典D1，1785初版/V008两侧原印图片未见，独立哲学0/7不变。
+
