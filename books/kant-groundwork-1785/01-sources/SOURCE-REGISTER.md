@@ -627,3 +627,27 @@
 - **实际证据等级**：印393–418排版原期刊PDF已打开、阅读其Rightness Condition与moral testimony、Huckleberry Finn相关段；**目视PDF索引0、3、18**，**未声称26页逐行细读完毕**；副本由课程站点托管，不是期刊提供的独立原版扫描鉴定。
 - **哲学挑战**：特殊行动价值的`Rightness Condition`要求对做对的实际**关切（conative）**与**知道这是对的（knowledge, cognitive）**都能解释此次行动；可靠证人提供的道德知识也可以满足，投币与随意瞎猜不能。其**知识**门槛与Isserow2019的**相关、有理由支持的信念**不是一个命题；Huck Finn外在做对而自认为错误的行为不通过Sliwa严格意义的行动价值条件，这不推出Huck整个人不体面。
 - **限制**：其学者说法与Kahn2026的善良意志价值不构成未经术语对齐的逻辑矛盾；仍需具体哲学对抗。详见[专项](../05-audit/ISSEROW-2019-2020-SLIWA-2016-KAHN-2026-EPISTEMIC-WORTH-RECONSTRUCTION.md)。
+
+
+### K-SEC-56｜Allen W. Wood《Kantian Ethics》2008 第2章：特殊价值是善良意志的一种特例（原书影页图）
+
+- Allen W. Wood, *Kantian Ethics*, Cambridge University Press，**书内版权与出版说明2008**，Chapter 2 “Moral Worth” 印24–42。[第三方公开原书排版PDF镜像](https://circuitdebater.org/w/images/4/49/Allen_W._Wood_-_Kantian_Ethics_%282007%29.pdf)，当前重定向文件名含2007，**不能取代书内2008出版资料**；[Cambridge官方书目/第二章摘要](https://www.cambridge.org/core/books/abs/kantian-ethics/moral-worth/0C6F080D0C93416F09F639851AEC583D)可核作者书籍与章题。
+- **本轮一手实读层级**：完整PDF362数字页只针对第二章查阅，**实际目视PDF零基45、46、49、51、52、53、59、60**，对应印**26、27、30、32、33、34、40、41**；其余作者正文仅部分检索复核，未声称整书或第二章逐行核完。**只存概述/页码，不向仓库搬运享有版权的整书内容**。
+- **强一手证据**：印26–27 Wood以必要理性自我约束解释《奠基》第一部分的特殊`aus Pflicht`，并否定这些示例在处理Henson式“两个实际动机各充分”的判别；印27用AA4:398 `Lob und Aufmunterung aber nicht Hochschätzung`区分一般可赞许与特殊W；印30反对为刷道德价值而故意制造逆境；印32–33明确**善良意志可真实存在却没有这批行动的特殊道德价值**；印40–41把理性本性尊严置于善良意志与第一部分特殊W之上，更反对把“价值最大化”当伦理根本。这与Kahn2026关于**好意志的价值直接传递给每次二级动机许可行为**及第一部分核心地位形成实质分歧，不把某一学说冒充康德本人定论。
+- [专审](../05-audit/WOOD-2008-SWARUP-2025-KAHN-2026-GOOD-WILL-ACTION-WORTH-BRIDGE.md)；1985/1786原版书影证据无升级。
+
+### K-SEC-57｜Shruta Swarup 2025：义务/情感的“能行动”与“能召唤动机”区分（Wiley正式全文）
+
+- Shruta Swarup, “[The Motive of Duty, Emotional Motives, and the Kantian Criterion of Summonability](https://onlinelibrary.wiley.com/doi/10.1111/rati.12446),” *Ratio* **38(3)** (2025):157–164, DOI 10.1111/rati.12446，2025-04-25首先发表。
+- **真实阅读等级**：直接阅读Wiley出版社**开放HTML全文§1–4与结论**；未看PDF排版页图。区分`efficaciousness`（动机已存在时可以依它采取行动）、`summonability`（能否让尚未存在的动机按需出现）、义务感与具体义务内容的认知、以及对道德重要性的注意。§3四类案例包括已掌握道德需要而不知道具体应如何做、忘记注意求助信号、贫困中的无力感、知道他人有困难却不承认自己负义务。
+- **最强竞争性解释与限制**：她认为义务动机不能仅因“可选择据之行动”便比感情更召唤得来；该论断**不等于**她主张同情就是唯一正确动机，也**不直接否定**Kahn2026第3节基于善良意志的价值归因。Kahn2026直接反批将“义务认知表征”误作“意欲动机”，双方相争的能力谓词需要额外对齐。详见[对抗研究](../05-audit/WOOD-2008-SWARUP-2025-KAHN-2026-GOOD-WILL-ACTION-WORTH-BRIDGE.md)。
+
+### K-SEC-58｜Allen W. Wood2014：道德价值、功绩和德性区分（出版社摘要级）
+
+- Wood, “[Moral Worth, Merit, and Acting from Duty](https://doi.org/10.1093/acprof:oso/9780199685530.003.0001),” in *The Free Development of Each*，Oxford University Press，2014，pp13–39。**本轮只读Oxford官方摘要和元数据**，直接进入完整书章报重定向不可读；不可用此出处声称书章已全文审读。
+- 出版社摘要说明`moral worth`是一类特殊善良意志价值，须区别`merit`、`virtue`及`conformity`；该线索与已目视Wood2008第二章同主题但**不能替代两章版本互校**。详见[新审计](../05-audit/WOOD-2008-SWARUP-2025-KAHN-2026-GOOD-WILL-ACTION-WORTH-BRIDGE.md)。
+
+### K-SEC-59｜Jill Graper Hernandez2010：错误信念、道德上不允许的行为与价值认识条件（摘要级）
+
+- Jill Graper Hernandez, “[Impermissibility and Kantian Moral Worth](https://doi.org/10.1007/s10677-009-9206-2),” *Ethical Theory and Moral Practice* 13(4) (2010):403–419, DOI 10.1007/s10677-009-9206-2；[EBSCO书目摘要](https://openurl.ebsco.com/fulltext/gcd%3A53505766)。
+- **真实阅读层级仅EBSCO原作者摘要/书目信息**，未读出版社全文或页图。其摘要对Kerstein所允许的`impermissible but worthy`案例提出认识条件：出于道德法则应要求主体关于法则究竟要求什么有**真的信念**。这是当前Kahn2026主张客观合义条件与Sliwa2016更强**knowledge**条件之间值得审的竞争轴，**不能**把Hernandez全文论证结果冒称为已核，亦不许将“真信念”和“知识”合并。见[专审](../05-audit/WOOD-2008-SWARUP-2025-KAHN-2026-GOOD-WILL-ACTION-WORTH-BRIDGE.md)。
