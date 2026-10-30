@@ -1,0 +1,423 @@
+{
+  "schema_version": "1.0",
+  "project": "kant-groundwork-1785",
+  "scope": {
+    "primary_pilot": "AA4:393-400",
+    "main_card": "KG-P002 AA4:397-400",
+    "external_text_controls": [
+      "AA4:401",
+      "AA4:407",
+      "AA4:420n"
+    ],
+    "kant_1785_facsimile_newly_checked": false,
+    "v008_both_editions_imaged": false,
+    "independent_philosophical_proofs_passed": 0,
+    "proof_obligations_total": 7,
+    "github_actions_ci_executed": false
+  },
+  "research_status": "AUTHOR_STUDY_OPEN",
+  "thesis": "Action occurrence counterfactual dependence, basing-reason causal contribution, exclusion and Kant's ultimate determining ground are non-identical targets.",
+  "evidence_kinds": [
+    "SELF_REPORT_ONLY",
+    "PROSPECTIVE_RECORD_STIPULATED",
+    "STIPULATED_WORLDS",
+    "INFERRED_WITH_RIVALS",
+    "EMPIRICALLY_UNDETERMINED"
+  ],
+  "reason_outcome_codebook": {
+    "SAME": "No difference between compared worlds for named variable",
+    "DIFFERENT": "Different between compared worlds for named variable",
+    "NONE": "No meaningful comparison",
+    "UNKNOWN": "Cannot infer; absence of trace cannot settle it",
+    "limitation": "All model worlds are stipulated; no observational claim about identifiable people"
+  },
+  "cases": [
+    {
+      "id": "E01",
+      "anchors_to_previous_scenario": "F03",
+      "action_token_id": "ACT_E01",
+      "actual_maxim_id": "MAX_E01",
+      "epistemic_kind": "SELF_REPORT_ONLY",
+      "actual_world": {
+        "outward_action": "VISIT_OR_RELEVANT_DECISION_STIPULATED",
+        "reason_basis": "NONE",
+        "normative_status": "C_UNDETERMINED_OR_CONDITIONALLY_TRUE"
+      },
+      "probe": {
+        "kind": "MORAL_PERMIT_CLAIM",
+        "worlds_are_real_observations": false,
+        "compared_action_outcome": "UNKNOWN",
+        "compared_reason_basis": "UNKNOWN"
+      },
+      "proposed_actual_gate": "UNKNOWN",
+      "second_order_basing": "UNKNOWN",
+      "kant_aa400_final_ground": "NOT_INDEPENDENTLY_PROVEN",
+      "conclusion": "UNDETERMINED",
+      "explanation": "Self report of hypothetical refusal alone is insufficient to certify live moral basis",
+      "certainty": "STIPULATED_OR_DEFEASIBLE_NOT_CERTAIN",
+      "independent_philosophical_acceptance": false
+    },
+    {
+      "id": "E02",
+      "anchors_to_previous_scenario": "F03",
+      "action_token_id": "ACT_E02",
+      "actual_maxim_id": "MAX_E02",
+      "epistemic_kind": "PROSPECTIVE_RECORD_STIPULATED",
+      "actual_world": {
+        "outward_action": "VISIT_OR_RELEVANT_DECISION_STIPULATED",
+        "reason_basis": "NONE",
+        "normative_status": "C_UNDETERMINED_OR_CONDITIONALLY_TRUE"
+      },
+      "probe": {
+        "kind": "DOCUMENTED_IN_THOUGHT_EXPERIMENT",
+        "worlds_are_real_observations": false,
+        "compared_action_outcome": "UNKNOWN",
+        "compared_reason_basis": "UNKNOWN"
+      },
+      "proposed_actual_gate": "INFERRED_WITH_RIVALS",
+      "second_order_basing": "UNKNOWN",
+      "kant_aa400_final_ground": "NOT_INDEPENDENTLY_PROVEN",
+      "conclusion": "SUPPORTED_NOT_PROVEN",
+      "explanation": "Past documented sincere restriction supports but does not prove present inner maxim",
+      "certainty": "STIPULATED_OR_DEFEASIBLE_NOT_CERTAIN",
+      "independent_philosophical_acceptance": false
+    },
+    {
+      "id": "E03",
+      "anchors_to_previous_scenario": "F05",
+      "action_token_id": "ACT_E03",
+      "actual_maxim_id": "MAX_E03",
+      "epistemic_kind": "STIPULATED_WORLDS",
+      "actual_world": {
+        "outward_action": "VISIT_OR_RELEVANT_DECISION_STIPULATED",
+        "reason_basis": "POSITIVE",
+        "normative_status": "C_UNDETERMINED_OR_CONDITIONALLY_TRUE"
+      },
+      "probe": {
+        "kind": "SWITCH_SUBJECTIVE_PERMISSION_RECOGNITION",
+        "worlds_are_real_observations": false,
+        "compared_action_outcome": "SAME",
+        "compared_reason_basis": "DIFFERENT"
+      },
+      "proposed_actual_gate": "STIPULATED_CAUSAL_REASON_SWITCH",
+      "second_order_basing": "ACTIVE_STIPULATED",
+      "kant_aa400_final_ground": "NOT_INDEPENDENTLY_PROVEN",
+      "conclusion": "BASING_DIFFERENCE_WITHOUT_DEED_DIFFERENCE",
+      "explanation": "Outward visit same; actual reason switches friendship to reputation",
+      "certainty": "STIPULATED_OR_DEFEASIBLE_NOT_CERTAIN",
+      "independent_philosophical_acceptance": false
+    },
+    {
+      "id": "E04",
+      "anchors_to_previous_scenario": "F03",
+      "action_token_id": "ACT_E04",
+      "actual_maxim_id": "MAX_E04",
+      "epistemic_kind": "STIPULATED_WORLDS",
+      "actual_world": {
+        "outward_action": "VISIT_OR_RELEVANT_DECISION_STIPULATED",
+        "reason_basis": "NONMORAL_CAUSE",
+        "normative_status": "C_UNDETERMINED_OR_CONDITIONALLY_TRUE"
+      },
+      "probe": {
+        "kind": "REMOVE_NONMORAL_AUTHORIZATION",
+        "worlds_are_real_observations": false,
+        "compared_action_outcome": "DIFFERENT",
+        "compared_reason_basis": "SAME"
+      },
+      "proposed_actual_gate": "NONE_STIPULATED",
+      "second_order_basing": "NONE_STIPULATED",
+      "kant_aa400_final_ground": "NOT_INDEPENDENTLY_PROVEN",
+      "conclusion": "OUTCOME_CHANGE_NOT_MORAL_GROUND",
+      "explanation": "Removing administrative access changes deed without moral law causing this",
+      "certainty": "STIPULATED_OR_DEFEASIBLE_NOT_CERTAIN",
+      "independent_philosophical_acceptance": false
+    },
+    {
+      "id": "E05",
+      "anchors_to_previous_scenario": "F04",
+      "action_token_id": "ACT_E05",
+      "actual_maxim_id": "MAX_E05",
+      "epistemic_kind": "STIPULATED_WORLDS",
+      "actual_world": {
+        "outward_action": "VISIT_OR_RELEVANT_DECISION_STIPULATED",
+        "reason_basis": "OVERDETERMINED_VETO",
+        "normative_status": "C_UNDETERMINED_OR_CONDITIONALLY_TRUE"
+      },
+      "probe": {
+        "kind": "REMOVE_ONE_OF_TWO_VETOES",
+        "worlds_are_real_observations": false,
+        "compared_action_outcome": "SAME",
+        "compared_reason_basis": "SAME"
+      },
+      "proposed_actual_gate": "ACTIVE_MORAL_VETO_STIPULATED",
+      "second_order_basing": "NOT_ESTABLISHED",
+      "kant_aa400_final_ground": "NOT_INDEPENDENTLY_PROVEN",
+      "conclusion": "BUT_FOR_INSUFFICIENT_FOR_EXCLUSION",
+      "explanation": "Two independently effective vetoes can leave action outcome unchanged",
+      "certainty": "STIPULATED_OR_DEFEASIBLE_NOT_CERTAIN",
+      "independent_philosophical_acceptance": false
+    },
+    {
+      "id": "E06",
+      "anchors_to_previous_scenario": "F05",
+      "action_token_id": "ACT_E06",
+      "actual_maxim_id": "MAX_E06",
+      "epistemic_kind": "STIPULATED_WORLDS",
+      "actual_world": {
+        "outward_action": "VISIT_OR_RELEVANT_DECISION_STIPULATED",
+        "reason_basis": "IMPLICIT_REASON_KIND",
+        "normative_status": "C_UNDETERMINED_OR_CONDITIONALLY_TRUE"
+      },
+      "probe": {
+        "kind": "NO_EXPLICIT_CURRENT_DELIBERATION",
+        "worlds_are_real_observations": false,
+        "compared_action_outcome": "SAME",
+        "compared_reason_basis": "SAME"
+      },
+      "proposed_actual_gate": "LIVE_STIPULATED",
+      "second_order_basing": "ACTIVE_DISPOSITION_STIPULATED",
+      "kant_aa400_final_ground": "NOT_INDEPENDENTLY_PROVEN",
+      "conclusion": "NO_CONSCIOUS_STEP_DOES_NOT_REFUTE_BASING",
+      "explanation": "Keeling second-order relation need not be accompanied by explicit rehearsal",
+      "certainty": "STIPULATED_OR_DEFEASIBLE_NOT_CERTAIN",
+      "independent_philosophical_acceptance": false
+    },
+    {
+      "id": "E07",
+      "anchors_to_previous_scenario": "F03",
+      "action_token_id": "ACT_E07",
+      "actual_maxim_id": "MAX_E07",
+      "epistemic_kind": "STIPULATED_WORLDS",
+      "actual_world": {
+        "outward_action": "VISIT_OR_RELEVANT_DECISION_STIPULATED",
+        "reason_basis": "REPUTATION_DRIVES",
+        "normative_status": "C_UNDETERMINED_OR_CONDITIONALLY_TRUE"
+      },
+      "probe": {
+        "kind": "VERBOSE_DUTY_SELF_NARRATION",
+        "worlds_are_real_observations": false,
+        "compared_action_outcome": "SAME",
+        "compared_reason_basis": "SAME"
+      },
+      "proposed_actual_gate": "NONE_STIPULATED",
+      "second_order_basing": "NONE_STIPULATED",
+      "kant_aa400_final_ground": "NOT_INDEPENDENTLY_PROVEN",
+      "conclusion": "SELF_NARRATION_DOES_NOT_PROVE_BASING",
+      "explanation": "Actual reason remains reputation despite voiced duty",
+      "certainty": "STIPULATED_OR_DEFEASIBLE_NOT_CERTAIN",
+      "independent_philosophical_acceptance": false
+    },
+    {
+      "id": "E08",
+      "anchors_to_previous_scenario": "F04",
+      "action_token_id": "ACT_E08",
+      "actual_maxim_id": "MAX_E08",
+      "epistemic_kind": "STIPULATED_WORLDS",
+      "actual_world": {
+        "outward_action": "VISIT_OR_RELEVANT_DECISION_STIPULATED",
+        "reason_basis": "ADMINISTRATIVE_GATE",
+        "normative_status": "C_UNDETERMINED_OR_CONDITIONALLY_TRUE"
+      },
+      "probe": {
+        "kind": "REQUIRE_MANAGER_PERMISSION",
+        "worlds_are_real_observations": false,
+        "compared_action_outcome": "DIFFERENT",
+        "compared_reason_basis": "SAME"
+      },
+      "proposed_actual_gate": "NONMORAL_PERMISSION_ONLY",
+      "second_order_basing": "NONE_STIPULATED",
+      "kant_aa400_final_ground": "NOT_INDEPENDENTLY_PROVEN",
+      "conclusion": "NOT_A_MORAL_GATE",
+      "explanation": "An authorization condition may mimic moral permission filter behavior",
+      "certainty": "STIPULATED_OR_DEFEASIBLE_NOT_CERTAIN",
+      "independent_philosophical_acceptance": false
+    },
+    {
+      "id": "E09",
+      "anchors_to_previous_scenario": "F06",
+      "action_token_id": "ACT_E09",
+      "actual_maxim_id": "MAX_E09",
+      "epistemic_kind": "STIPULATED_WORLDS",
+      "actual_world": {
+        "outward_action": "VISIT_OR_RELEVANT_DECISION_STIPULATED",
+        "reason_basis": "SUBJECTIVE_ERROR",
+        "normative_status": "C_FALSE_STIPULATED"
+      },
+      "probe": {
+        "kind": "MISTAKEN_MORAL_PERMISSION_RECOGNITION",
+        "worlds_are_real_observations": false,
+        "compared_action_outcome": "SAME",
+        "compared_reason_basis": "SAME"
+      },
+      "proposed_actual_gate": "LIVE_BUT_MISTAKEN_STIPULATED",
+      "second_order_basing": "PUTATIVE_SECOND_ORDER",
+      "kant_aa400_final_ground": "NOT_INDEPENDENTLY_PROVEN",
+      "conclusion": "NO_KAHN_W_C_FALSE",
+      "explanation": "An objectively impermissible act fails Kahn C even with sincerely putative duty",
+      "certainty": "STIPULATED_OR_DEFEASIBLE_NOT_CERTAIN",
+      "independent_philosophical_acceptance": false
+    },
+    {
+      "id": "E10",
+      "anchors_to_previous_scenario": "F08",
+      "action_token_id": "ACT_E10",
+      "actual_maxim_id": "MAX_E10",
+      "epistemic_kind": "STIPULATED_WORLDS",
+      "actual_world": {
+        "outward_action": "VISIT_OR_RELEVANT_DECISION_STIPULATED",
+        "reason_basis": "MICRO_PREFERENCE",
+        "normative_status": "C_UNDETERMINED_OR_CONDITIONALLY_TRUE"
+      },
+      "probe": {
+        "kind": "SHIFT_PLAN_TO_MICRO_ACTION",
+        "worlds_are_real_observations": false,
+        "compared_action_outcome": "SAME",
+        "compared_reason_basis": "SAME"
+      },
+      "proposed_actual_gate": "PLAN_ONLY_STIPULATED",
+      "second_order_basing": "PLAN_ONLY",
+      "kant_aa400_final_ground": "NOT_INDEPENDENTLY_PROVEN",
+      "conclusion": "NO_PLAN_TO_MICRO_W_INHERITANCE",
+      "explanation": "A planned morally checked visit does not certify micro cup-color choice worth",
+      "certainty": "STIPULATED_OR_DEFEASIBLE_NOT_CERTAIN",
+      "independent_philosophical_acceptance": false
+    }
+  ],
+  "invalid_inferences": [
+    {
+      "id": "I01",
+      "prohibited_inference": "self report of hypothetical duty refusal proves actual live moral veto",
+      "must_reject": true
+    },
+    {
+      "id": "I02",
+      "prohibited_inference": "all outwardly identical action tokens instantiate the same actual maxim",
+      "must_reject": true
+    },
+    {
+      "id": "I03",
+      "prohibited_inference": "same action under a permission intervention proves no second-order reason contribution",
+      "must_reject": true
+    },
+    {
+      "id": "I04",
+      "prohibited_inference": "different action under a permission intervention proves a moral determining ground",
+      "must_reject": true
+    },
+    {
+      "id": "I05",
+      "prohibited_inference": "absence of actual moral conflict proves inactive moral standing policy",
+      "must_reject": true
+    },
+    {
+      "id": "I06",
+      "prohibited_inference": "one blocker being counterfactually redundant proves it has no real exclusionary role",
+      "must_reject": true
+    },
+    {
+      "id": "I07",
+      "prohibited_inference": "moral permission and administrative authorization are interchangeable interventions",
+      "must_reject": true
+    },
+    {
+      "id": "I08",
+      "prohibited_inference": "consciously rehearsing moral reasons proves morally correct basing",
+      "must_reject": true
+    },
+    {
+      "id": "I09",
+      "prohibited_inference": "no explicit rehearsal proves no second-order basing",
+      "must_reject": true
+    },
+    {
+      "id": "I10",
+      "prohibited_inference": "a Keeling-style causal higher-order basing relation proves Kant AA400 strict moral-worth ground",
+      "must_reject": true
+    },
+    {
+      "id": "I11",
+      "prohibited_inference": "a Kantian strict ground can be observed with certainty from experience contrary to AA4:407",
+      "must_reject": true
+    },
+    {
+      "id": "I12",
+      "prohibited_inference": "subjectively believed permission guarantees objective moral conformity",
+      "must_reject": true
+    },
+    {
+      "id": "I13",
+      "prohibited_inference": "Kahn's secondary necessary reason always reduces to outward action but-for dependence",
+      "must_reject": true
+    },
+    {
+      "id": "I14",
+      "prohibited_inference": "Herman's taxonomy of limiting motive entails Herman endorses Kahn's special worth for merely permissible deed",
+      "must_reject": true
+    },
+    {
+      "id": "I15",
+      "prohibited_inference": "Kahn's historical-interpretive and normative-revision arguments are identical claims",
+      "must_reject": true
+    },
+    {
+      "id": "I16",
+      "prohibited_inference": "plan-level good will confers a new independent W on every morally irrelevant micro-choice",
+      "must_reject": true
+    }
+  ],
+  "new_open_bridges": [
+    {
+      "id": "BK3_C5",
+      "status": "OPEN",
+      "question": "Does Kahn's necessary reason concern the outward deed token, the maxim-governed intentional action or the chosen end under that maxim?",
+      "candidate_evidence": "Kahn 2026 §1; contrast E03 and E04",
+      "epistemic_ceiling": "INTERPRETIVE_OPEN"
+    },
+    {
+      "id": "BK3_C6",
+      "status": "OPEN",
+      "question": "Can genuine reason-kind causation be inferred from bounded counterfactual evidence without overclaiming certain inner maxims?",
+      "candidate_evidence": "Keeling 2024 §3; Mandle 2024 §3; Kant AA4:407",
+      "epistemic_ceiling": "EMPIRICAL_NOT_CERTAIN"
+    }
+  ],
+  "citations": [
+    {
+      "id": "KANT_AA400",
+      "url": "https://korpora.org/kant/aa04/400.html",
+      "type": "D1"
+    },
+    {
+      "id": "KANT_AA407",
+      "url": "https://korpora.org/kant/aa04/407.html",
+      "type": "D1"
+    },
+    {
+      "id": "KANT_AA420N",
+      "url": "https://korpora.org/kant/aa04/420.html",
+      "type": "D1"
+    },
+    {
+      "id": "KAHN_2026",
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/phin.70036",
+      "type": "PUBLISHER_HTML_READ"
+    },
+    {
+      "id": "KEELING_2024",
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/phpr.13069",
+      "type": "PUBLISHER_HTML_READ"
+    },
+    {
+      "id": "MANDLE_2024",
+      "url": "https://www.cambridge.org/core/journals/kantian-review/article/maxims-responsibility-and-causal-laws/8CBAFBAD3236878341721ABCE6CABA87",
+      "type": "PUBLISHER_HTML_READ"
+    },
+    {
+      "id": "HERMAN_1993_BIBLIO",
+      "url": "https://books.google.com/books/about/The_Practice_of_Moral_Judgment.html?id=RzdYu_6TzZ8C",
+      "type": "BIBLIOGRAPHY_ONLY"
+    }
+  ],
+  "audit_path": "../05-audit/BK3-COUNTERFACTUAL-EVIDENCE-BASING-AND-KAHN-HERMAN-ATTRIBUTION-2026.md",
+  "parent_case_path": "FRIENDSHIP-COMPOUND-MAXIM-BASING-STRESS-2026.json"
+}
