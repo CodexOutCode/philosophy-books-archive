@@ -747,3 +747,11 @@
 Kahn2026 [Wiley正式全文§1、§3、注11/54](https://onlinelibrary.wiley.com/doi/10.1111/phin.70036)本轮直接重核：`SECONDARY`是**本次准则中**认可“许可”为行动的**必要实践理由**，并须有另一非道德直接动机，**而非**客观合规或事后同意即可。其注54**正面承认**“即使历史康德没持此说，规范上康德也应持此说”的可能。此为**已有来源重读**，不可新注册成假新文献；Herman1981印374–375反对仅许可行为有严义特殊W仍以**第三方连续转录而非原刊视觉图**为等级、Herman1983印236限制性动机原刊页图见旧审计。
 
 新的[问题级原典对抗](../05-audit/BK3-SCOPE-SECONDARY-NECESSARY-REASON-VS-DETERMINING-GROUND-AA400.md)将`P`外在许可、`R`准则中实际必要许可理由、`G`法则作为此次意志决定根据**分成不同主张**；`P⇒R`不成立，`R⇒G`需解释准则层级，不是康德显式给的等号。对此项目的**历史解释vs规范修订**须分两列；来源记录不是完成独立审稿的证据，也不影响1785/1786版本登记。
+
+
+### K-SEC-66｜J. David Velleman2012《Reading Kant’s Groundwork》：意欲原则与欲望是否有充足理由，NYU大学馆藏原稿含真实页图
+
+- J. David Velleman, “[Reading Kant's Groundwork](https://archive.nyu.edu/bitstream/2451/34648/2/Velleman_Kants_Groundwork.pdf),” 正式收于George Sher (ed.), *Ethics: Essential Readings in Moral Theory* (Routledge **2012**), chapter 30, **pp343–359**。[出版商2012正式合集目录](https://www.routledge.com/Rawls/Freeman/p/book/9780415782319)列第30篇；[另一本2024学术研究的文献表](https://knowledge.uchicago.edu/nanna/record/10186/files/Kants-Derivation-of-Imperatives-of-Duty.pdf?registerDownload=1&version=1&withMetadata=0&withWatermark=0)核正式印343–359。**NYU提供的是31个数字页的作者论文稿**，不是Routledge终刊17印页的版式。
+- **本轮真实阅读/视觉等级**：web实际打开了NYU仓储31页PDF、读`Good Will`、`Structure of the Will`、`Crossroads`/良好行动理由、`Principle of Duty`段；**确实目视PDF零基索引3、6、9、12**，对应作者稿自有页码4、7、10、13；索引5截图尝试超时，其余稿页未逐页图审。**不得把NYU稿内页4/7/10/13映射为终刊合集印页；未证明两种稿本逐字一致**。
+- **学者实际论点**：欲望以`a posteriori`诱因出现，但主体是否能够**将欲望算成采取某动作的足够理由**，仍取决于某个有效的意欲/实践推理原则；在商人诱惑不能得到原则认可时，法则性的“不依据缺乏有效理由的欲望行事”才作为反欲望行为的规范根据。作者稿页10讨论这种特殊`moral worth`以义务为单独决定者的解释，**这是Velleman自己的康德重构**，不能与所有康德行为W全称必要式无证同一，亦**不是**2012作者在回应2026Kahn。该书有价值的新增点是对`MATERIAL_OBJECT_DESIRED`、`ENDORSED_REASON`、`DETERMINING_GROUND`的分层。
+- **对本项目**：直接读[AA4:400.10–16、19–33](https://korpora.org/kant/aa04/400.html)原典学院版数字转录，`der Wille`→`er`/与格`ihm`明确说**意志的原则**被抽去，`wenn ... aus Pflicht`明示限制；欲望**针对结果存在**不等于欲望在**本次出于义务选择中决定意志**。见[句法/哲学审计](../05-audit/AA4-400-DA-IHM-FORMAL-MATERIAL-DETERMINATION-VELLEMAN-2012.md)及[原典中文译注卡](../02-annotations/pilot/KG-P002-AA400-DA-IHM-SYNTAX-TRANSLATION-CARD.md)；**康德仍D1，1785初版及V008原印图未核，无独立审稿升级**。
