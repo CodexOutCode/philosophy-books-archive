@@ -825,3 +825,12 @@ Kahn2026 [Wiley正式全文§1、§3、注11/54](https://onlinelibrary.wiley.com
 - **Herman1993第三方连续OCR再次定位**：[第1章印16–17与注25–26](https://www.scribd.com/document/1065343901/Barbara-Herman-The-practice-of-moral-judgment-1993)提出`REQUIRED_AND_PRIMARY_DUTY`才有严义特殊W，真实义务许可限制的`MERELY_PERMITTED`行动不因而取得W；她更偏向把许可判断视为德性表现，而非另项特殊W行动。**未目视Harvard 1993正式印页，原刊与重印逐字异同未审；不能升D3**。该素材的书目、文本等级已在K-SEC-50/71登记，不建立虚假的新文献来源编号。
 - **Isserow2022反方定位**：[Leeds大学机构正式接受稿记录](https://eprints.whiterose.ac.uk/id/eprint/176150/)对作为次要动机的义务何以普遍说明特殊W提出挑战；不是本批新增全文/影像阅读等级。
 - **实质研究链接**：[同一行动单位的三方特殊价值比较](../05-audit/BK3-SAME-ACTION-UNIT-TRIPLE-VALUATION-KAHN-HERMAN-KANT-2026.md)及[五组模型v1.3](../03-comparisons/BK3-COUNTERFACTUAL-BASING-EVIDENCE-PROTOCOL-2026.json)；**所使用的`W_K`和`W_H`属于不同现代学说的价值谓词，不能因同行共用“moral worth”一词就无证视为同一个被证明的价值概念**。
+
+### K-SEC-71 本次聚焦更新｜Kahn §2.5反非偶然、§3善良意志价值桥、Isserow接受稿
+
+- **Kahn2026学说定位新核验**：[Wiley正式开放全文](https://onlinelibrary.wiley.com/doi/10.1111/phin.70036)，§2.5承认义务判断可误，故`FROM_DUTY`不保证`C`客观真；§2.6讨论一般可靠但不能将其当价值根基；§3明确拒绝仅以non-accidental rightness/efficacy/non-capriciousness作为W价值源，直接从**善良意志无条件善→从义务而行是好意志的实例→行动W派生**辩护。**脚注3**要求`W_K⇔C∧F_K`的双判准；**脚注52**承认「好意志为什么有价值」的更深辩护未由本文完成；**脚注54**容许与历史康德不同的“康德理应这样主张”规范重构。不得写Kahn无价值桥、或称他依赖义务动机必然永远做对。
+- **Herman1993文本的价值承载者异议**：[第1章印16–17及注25–26第三方整书OCR](https://www.scribd.com/document/1065343901/Barbara-Herman-The-practice-of-moral-judgment-1993)真实限制义务可以体现德性，但不自动赋予整项仅被许可的友谊探访她所谓严格W。没有新的Harvard出版社排印原页视觉证据，不将再版第三方OCR标为已核初刊。
+- **Isserow2022新作具体页证**：[White Rose机构馆藏accepted manuscript](https://eprints.whiterose.ac.uk/id/eprint/176150/3/%5Bppr%5D%20%5Bfinal%5D%20Doubts%20about%20duty%20as%20a%20secondary%20motive.pdf)34个数字PDF页（含1页馆藏封面）及正文33页；本轮亲见**正文第一页**截图/图像，复核§3过滤模型的**必要性过窄**反方、§4保镖模型和实际行动**因果相关性不足**的反方、§5品格外移不足解释个别行动W的方向；**机构已接受稿而非Wiley排版终刊的逐页印页核**。§3并不说有真实许可过滤就必然毁掉善行，反而质疑**为何所有W都必须要求过滤**。之前本项已有K-SEC-50附近或K-SEC-64的来源登记，本批只追加复核细节，不虚增独立来源编号。
+- **Isserow2019仅外部核摘要**：[澳国立大学机构论文记录](https://researchportalplus.anu.edu.au/en/publications/moral-worth-and-doing-the-right-thing-by-accident/)摘要支持“有能力地由伦理相关关切作正确行动”作为另一`non-accidental`解释的候选，**本轮没有读完整文章**。不是用2019摘要替代2022机构接受稿。
+- **复核产品**：[善良意志实例的范围/价值承载者与Isserow对抗](../05-audit/BK3-GOOD-WILL-TRANSMISSION-BEARER-LOCALITY-ISSEROW-2026.md)、主论文§二十、原U01审计模型v1.4及离线守卫；未取得1785版/双版V008 D3，不更改独立哲学验收0/7。
+
