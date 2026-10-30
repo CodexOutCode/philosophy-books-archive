@@ -651,3 +651,17 @@
 
 - Jill Graper Hernandez, “[Impermissibility and Kantian Moral Worth](https://doi.org/10.1007/s10677-009-9206-2),” *Ethical Theory and Moral Practice* 13(4) (2010):403–419, DOI 10.1007/s10677-009-9206-2；[EBSCO书目摘要](https://openurl.ebsco.com/fulltext/gcd%3A53505766)。
 - **真实阅读层级仅EBSCO原作者摘要/书目信息**，未读出版社全文或页图。其摘要对Kerstein所允许的`impermissible but worthy`案例提出认识条件：出于道德法则应要求主体关于法则究竟要求什么有**真的信念**。这是当前Kahn2026主张客观合义条件与Sliwa2016更强**knowledge**条件之间值得审的竞争轴，**不能**把Hernandez全文论证结果冒称为已核，亦不许将“真信念”和“知识”合并。见[专审](../05-audit/WOOD-2008-SWARUP-2025-KAHN-2026-GOOD-WILL-ACTION-WORTH-BRIDGE.md)。
+
+
+### K-SEC-60｜Andrews Reath (2006) 完整出版社HTML：敬重是选择中理由优先级；内容与权威是不同奠基问题
+
+- Andrews Reath, “[The Categorical Imperative and Kant's Conception of Practical Rationality](https://academic.oup.com/book/6528/chapter/150439738),” in *Agency and Autonomy in Kant's Moral Theory: Selected Essays*, ch.3, Oxford UP **2006**, pp**67–91**, DOI [10.1093/0199288836.003.0004](https://doi.org/10.1093/0199288836.003.0004)。
+- **本轮真实阅读等级：Oxford出版商页面的完整可读章节HTML**，直接读§I对规范性问题的两个拆分、§II对《奠基》第一部分和AA4:400的分析、§III为何要把道德法则来源置于理性、§IV实践理性理由的部分展开；**未目视正式出版排版PDF/纸本，不能拿HTML行号冒称印页号**。
+- **实质主张**：敬重显示道德理由在选择中具有**凌驾且限制**其它理由的规范权重；不意味着主体无任何感性欲望。第一部分《奠基》由普通道德意识中的道德价值/敬重，走向法则的必要普遍形式及普遍法则公式，所谓“有特殊价值”是**中间论证结果**而非全面权威论证。§I区分“怎样确定原则内容”与“道德理由何以具有对我们合法权威”；§III明确仅阐明普通人的道德概念还可能是空概念，深入为理性法则奠基另需步骤。**Reath的“内容vs权威”和本项目既有G₁/G₂高度相近但不是预先同义**；这份完整章节**不构成G₂独立审稿通过**。
+- **证据边界**：学者2006自己的全文论证非1785、1786版校勘见证；AA4:401、AA4:412只是P002首样本之外上下文。另见[专项：倾向权衡、主体敬重与规范权威拆分](../05-audit/AA4-400-401-NEIGUNG-EXCLUSION-REATH-2006-AUTHORITY-BRIDGE.md)。
+
+### K-PRI-29｜AA4:400.25–33 与401.03–16、401脚注的原典衔接（学院版D1）
+
+- [AA4:400.25–29](https://korpora.org/kant/aa04/400.html)句法`überwiegt, wenigstens ... bei der Wahl ganz ausschließt`以选择**理由权衡**为论域，而不是宣告情感**意识存在**被消灭；400.29–33进一步要求`aus Pflicht`时排除倾向对**意志决定**的影响，不能把该严格句消解成无关紧要的许可背景。
+- [AA4:401.03–16](https://korpora.org/kant/aa04/401.html)区分法则表象作为意志决定根据、行动预期效果及在**行动者本人**已有的道德善；[AA4:401脚注](https://korpora.org/kant/aa04/401.html)明确敬重是法则对主体的**效果而非原因**，以及敬重作为自生于理性概念的感觉而不同于其它被动倾向。**前者是主范围AA400的紧邻后文；401不计入AA393–400试验分母。**
+- **所有证据为学院版在线德文数字转录；不是1785初版照片、1786另一次原印图像核验，版本D3证据无升级**。阅读范畴：`REGULATIVE_PRIORITY`、`DETERMINING_GROUND`、`FEELING_PRESENT`、`RESPECT_AS_EFFECT`、`LAW_AUTHORITY`不得互换。详见[专项](../05-audit/AA4-400-401-NEIGUNG-EXCLUSION-REATH-2006-AUTHORITY-BRIDGE.md)。
