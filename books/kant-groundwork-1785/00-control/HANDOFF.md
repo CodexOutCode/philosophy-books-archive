@@ -1,5 +1,15 @@
 # 接手说明｜当前阶段
 
+## 2026-10-31 当前接力｜Wood2014原书印13–18页实际视觉核实；价值类型边界落地
+
+- **首次突破上一轮的来源瓶颈**：找到[Pageplace公开的OUP原书预览PDF](https://api.pageplace.de/preview/DT0400.9780191508745_A23533256/preview-9780191508745_A23533256.pdf)，**实际打开并目视Wood2014第一章印页13–18（PDF零基页29–34）及相应文本**；OUP[官方章节记录](https://academic.oup.com/book/11801/chapter-abstract/160864001)证全章13–39。预览在印18中途截断，**§1.5“From Duty”的正文自印21才开始，未取得**；其「混合动机中法则优先≠从义务」观点至今只可引OUP摘要，不能冒充§1.5全文论证。新登记**K-SEC-74**明确了“印13–18直接页图证/后文仅摘要”的分段来源等级。
+- **真实原作者新观点**：Wood印15–16主张`strict moral worth`为**有/无的特殊价值种类，不等于一条可以给每次善行加减分的连续数值轴**；无此W不等于行为不道德/没有任何伦理好；印17–18区分**`Verdienst/merit`可分程度，考虑自我牺牲、克服困难、超过严格义务等，且与出于义务在一定程度上独立**。印18还将履行义务之外“出于义务”的要求讨论为**宽泛功绩性义务**，这是Wood援引MS6:391的**学者解释**，本批没有另行核康德1797原印。不因为行为仅许可便自动断言有功绩。
+- **项目修正**：[新审计报告](../05-audit/BK3-WOOD-2014-PRINT-PREVIEW-WORTH-MERIT-VIRTUE-AND-SCOPE-2026.md)、[主论文第24节及第23节原位旧等级纠偏](../02-annotations/pilot/KG-P002-BK3-VALUE-TRANSMISSION-MANUSCRIPT.md)、[同U01模型v1.8](../03-comparisons/BK3-COUNTERFACTUAL-BASING-EVIDENCE-PROTOCOL-2026.json)价值类型轴及10项拒绝错误推论，新增离线守卫、SOURCE-REGISTER K-SEC-74、TODO和验收日志。**原10反事实E、4行动单位A、5三方U仍原样；U01行动ID与C/MODE/F_K不变。**
+- **重要哲学收获**：`KAHN_SPECIAL_W`条件性YES、`HERMAN_SPECIAL_W` NO、`OBJECTIVE_CONFORMITY`思想实验TRUE、`MERIT` OPEN、`VIRTUE` OPEN、`PRAISE` OPEN，**绝不以W_K的TRUE判德性/功绩全部高，亦不因W_H无严义W就判探友无价值**。这不是Kahn与Herman一致或谁被证明败北，而是防止跨价值类型误证。
+- **下一自然深研**：优先找Wood2014 §1.5（印21–23）及§1.7（印24起）可合法核的作者原文；没找到则以已核Wood印16–18的价值型谱对照康德AA398施惠案例与Kahn2026 §3价值桥，始终保留`BRIDGE_S/BRIDGE_V`历史归属OPEN。若获取Wood，需实际读图核印页、区分对混合动机的解释与价值种类批评。
+- **全局红线不变**：AA393–400主样本不扩；1785初印、V008双版D3未核；旧四轮作者侧覆盖7/7、4/7、3/7、2/7，**七哲学独验0/7**；PR#38 Draft、未合并、**从不运行GitHub Actions/CI**。
+
+
 ## 2026-10-31 最新接力｜Kahn§2.1敬重被激发与实际准则不同一，伍德2014官方反方
 
 - **本轮新读的非重复原作者论证**：从[Wiley Kahn2026 §2.1及注19–20](https://onlinelibrary.wiley.com/doi/full/10.1111/phin.70036)读到明确“主体表象某行动为必做或仅许可，会引出敬重动机，表象与动机有**必要综合联系**”，用于论证义务动机**始终可用**；§1仍要求动机**实际进入本次准则**且是`conative`而非只具`doxastic`许可知识。不能将`CAPABLE`或`RESPECT_ELICITED`等同`ACTUAL_BASING`。
