@@ -10,7 +10,7 @@ DATA = Path(__file__).resolve().parent.parent / "03-comparisons" / "BK3-COUNTERF
 
 def validate(d):
     s=d["scope"]
-    assert d["schema_version"] == "1.3"
+    assert d["schema_version"] == "1.4"
     assert d["research_status"] == "AUTHOR_STUDY_OPEN"
     options=d["proof_target_protocol"]["options"]
     assert {x["id"] for x in options} == {"K_DEED","K_ACTION_QUA_MAXIM","K_END_WITHIN_PLAN"}
@@ -26,6 +26,38 @@ def validate(d):
     assert s["github_actions_ci_executed"] is False
     assert s["independent_philosophical_proofs_passed"] == 0
     assert s["proof_obligations_total"] == 7
+
+    gw=d["gw_value_transmission_audit"]
+    assert gw["target_action_unit_id"]=="WUNIT_U01"
+    assert gw["target_actual_maxim_id"]=="MAX_WUNIT_U01"
+    assert gw["parent_comparison"]=="unit_locked_triple_valuation"
+    assert gw["study_status"]=="AUTHOR_CRITICAL_RECONSTRUCTION_NOT_INDEPENDENT_ACCEPTANCE"
+    assert gw["worlds_are_real_observations"] is False
+    assert gw["objective_C_assumed_conditionally_not_proven_for_real_people"] is True
+    assert "W_K iff C and F_K" in gw["kahn_value_formula_is_scholar_thesis"]
+    assert len(gw["premise_ledger"])==6
+    p={z["id"]:z for z in gw["premise_ledger"]}
+    assert set(p)=={"GW0","DUTY_PRIMARY_SECONDARY","GOOD_WILL_INSTANCE_SCOPE","DERIVATIVE_VALUE_BEARER","OBJECTIVE_C","FROM_KAHN_TO_KANT"}
+    assert p["GOOD_WILL_INSTANCE_SCOPE"]["independent_philosophy"]=="OPEN"
+    assert p["DERIVATIVE_VALUE_BEARER"]["independent_philosophy"]=="OPEN"
+    assert p["FROM_KAHN_TO_KANT"]["for_U01"]=="NOT_ESTABLISHED"
+    assert p["OBJECTIVE_C"]["for_U01"]=="STIPULATED_TRUE_NOT_EMPIRICALLY_VERIFIED"
+    op={z["id"]:z for z in gw["opponent_ledger"]}
+    assert set(op)=={"HERMAN_LOCAL_WORTH","ISSEROW_NO_FILTER","ISSEROW_BODYGUARD","KAHN_STRONG_REPLY","KAHN_ANTI_NONACCIDENT","ISSEROW_COMPETENT_UPTAKE"}
+    assert op["KAHN_STRONG_REPLY"]["not_claimed"]=="Verbatim response in Kahn's own text"
+    assert op["ISSEROW_BODYGUARD"]["not_claimed"]=="Actual gate and dormant bodyguard are the same"
+    assert len(gw["inferential_blocks"])==12
+    assert {x["id"] for x in gw["inferential_blocks"]}=={f"GW_B{i:02}" for i in range(1,13)}
+    assert all(x["must_reject"] is True for x in gw["inferential_blocks"])
+    v=gw["theory_verdicts"]
+    assert v["kahn_U01"]=="W_K_CONDITIONAL_YES_UNDER_HIS_EXPLICIT_BRIDGES"
+    assert v["herman_U01"]=="STRICT_W_H_NO_WITH_VIRTUE_POSSIBLE"
+    assert v["kant_aa400_U01"]=="OPEN_HISTORICAL_GROUND"
+    assert v["status"]=="NO_UNIQUE_HISTORICAL_KANT_VERDICT"
+    assert set(gw["open_targets"])=={"BK3_C1","BK3_SCOPE_SECONDARY","BK3_C5","BK3_C6"}
+    assert gw["proof_open"] is True
+    assert gw["independent_philosophical_acceptance"] is False
+
     compare=d["unit_locked_triple_valuation"]
     assert compare["method"]=="AUTHOR-SIDE THEORY COMPARISON NOT HISTORICAL KANT VERDICT"
     assert compare["action_unit_basis"]=="ACTION_AS_WILLED_EDITORIAL_PREFERENCE"
@@ -162,7 +194,19 @@ def negative_tests(d):
         lambda z:z["unit_locked_triple_valuation"]["rows"][4]["verdicts"].update(kahn="KAHN_W_CONDITIONAL_YES"),
         lambda z:z["unit_locked_triple_valuation"]["cross_unit_controls"][2].update(may_transfer_W=True),
         lambda z:z["unit_locked_triple_valuation"]["open_exegetical_bridges"][1].update(status="PROVEN"),
-        lambda z:z["unit_locked_triple_valuation"]["rows"][0].update(inner_motive_is_empirically_observed=True)
+        lambda z:z["unit_locked_triple_valuation"]["rows"][0].update(inner_motive_is_empirically_observed=True),
+        lambda z:z["gw_value_transmission_audit"].update(target_action_unit_id="WUNIT_U02"),
+        lambda z:z["gw_value_transmission_audit"].update(worlds_are_real_observations=True),
+        lambda z:z["gw_value_transmission_audit"].update(independent_philosophical_acceptance=True),
+        lambda z:z["gw_value_transmission_audit"]["premise_ledger"][2].update(independent_philosophy="PROVEN"),
+        lambda z:z["gw_value_transmission_audit"]["premise_ledger"][3].update(independent_philosophy="PROVEN"),
+        lambda z:z["gw_value_transmission_audit"]["premise_ledger"][4].update(for_U01="EMPIRICALLY_PROVEN"),
+        lambda z:z["gw_value_transmission_audit"]["premise_ledger"][5].update(for_U01="HISTORICALLY_PROVEN"),
+        lambda z:z["gw_value_transmission_audit"]["opponent_ledger"][3].update(not_claimed="ACTUALLY_SAID_VERBATIM"),
+        lambda z:z["gw_value_transmission_audit"]["opponent_ledger"][2].update(not_claimed="Actual gate and dormant bodyguard are identical"),
+        lambda z:z["gw_value_transmission_audit"]["inferential_blocks"][3].update(must_reject=False),
+        lambda z:z["gw_value_transmission_audit"]["theory_verdicts"].update(kant_aa400_U01="PROVEN_HISTORICAL_KANT"),
+        lambda z:z["gw_value_transmission_audit"].update(proof_open=False)
     ]
     for mutate in mutations:
         sample=copy.deepcopy(d)
