@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.1",
+  "schema_version": "1.2",
   "project": "kant-groundwork-1785",
   "scope": {
     "primary_pilot": "AA4:393-400",
@@ -114,7 +114,8 @@
         "kahn_necessity_target": "UNSETTLED",
         "no_kahn_refutation_from_same_outcome": true,
         "kant_aa400_ground": "OPEN"
-      }
+      },
+      "action_identity_note": "Same outward deed not same action-as-willed; neither Keeling hybrid nor Kahn necessary reason settled"
     },
     {
       "id": "E04",
@@ -297,7 +298,8 @@
       "conclusion": "NO_PLAN_TO_MICRO_W_INHERITANCE",
       "explanation": "A planned morally checked visit does not certify micro cup-color choice worth",
       "certainty": "STIPULATED_OR_DEFEASIBLE_NOT_CERTAIN",
-      "independent_philosophical_acceptance": false
+      "independent_philosophical_acceptance": false,
+      "action_identity_note": "Micro means do not automatically become distinct Kantian maxims; morally salient intended aspects require appraisal"
     }
   ],
   "invalid_inferences": [
@@ -388,7 +390,8 @@
       "status": "OPEN",
       "question": "Does Kahn's necessary reason concern the outward deed token, the maxim-governed intentional action or the chosen end under that maxim?",
       "candidate_evidence": "Kahn 2026 §1; contrast E03 and E04",
-      "epistemic_ceiling": "INTERPRETIVE_OPEN"
+      "epistemic_ceiling": "INTERPRETIVE_OPEN",
+      "progress": "PARTIAL_EDITORIAL_METHOD_RESOLUTION_ACTION_AS_WILLED_NOT_PHILOSOPHICAL_SETTLEMENT"
     },
     {
       "id": "BK3_C6",
@@ -433,6 +436,11 @@
       "id": "HERMAN_1993_BIBLIO",
       "url": "https://books.google.com/books/about/The_Practice_of_Moral_Judgment.html?id=RzdYu_6TzZ8C",
       "type": "BIBLIOGRAPHY_ONLY"
+    },
+    {
+      "id": "HERMAN1993_CH1_CH10",
+      "url": "https://www.scribd.com/document/1065343901/Barbara-Herman-The-practice-of-moral-judgment-1993",
+      "type": "THIRD_PARTY_BOOK_TEXT_NOT_PUBLISHER_SCAN"
     }
   ],
   "audit_path": "../05-audit/BK3-NECESSARY-REASON-AND-SECOND-ORDER-HYBRID-CORRECTION-2026.md",
@@ -458,7 +466,11 @@
       }
     ],
     "if_unresolved": "NO_VERDICT_ON_KAHN_NECESSARY_REASON_FROM_OUTCOME_ONLY",
-    "evidence_gate": "Neither action invariance nor action change alone settles which necessity target author Kahn intended."
+    "evidence_gate": "Neither action invariance nor action change alone settles which necessity target author Kahn intended.",
+    "editorial_preference": "K_ACTION_QUA_MAXIM",
+    "editorial_preference_status": "AUTHOR_METHOD_CHOICE_NOT_KAHN_DEMONSTRATION",
+    "outward_deed_suffices_for_W_identity": false,
+    "permitted_micro_maxim_status": "ONLY_IF_INTENTIONAL_MORALLY_SALIENT_ASPECT_REQUIRES_SEPARATE_ASSESSMENT"
   },
   "keeling_hybrid_protocol": {
     "source": "Keeling 2024 official Wiley HTML §3.1, §3.2.1–3.2.2",
@@ -468,5 +480,96 @@
     "explicit_conscious_rehearsal_required": false,
     "apparent_vs_objective_reason_separated": true,
     "inference_block": "A reason shift alone does not certify both causal and doxastic conditions; a normatively wrong SOR may nonetheless be subjectively followed"
-  }
+  },
+  "action_unit_protocol": {
+    "source_basis": [
+      {
+        "id": "HERMAN_CH1_1993",
+        "pages": "14-17",
+        "kind": "THIRD_PARTY_CONTINUOUS_TRANSCRIPTION_NOT_PUBLISHER_FACSIMILE",
+        "url": "https://www.scribd.com/document/1065343901/Barbara-Herman-The-practice-of-moral-judgment-1993"
+      },
+      {
+        "id": "HERMAN_CH10_1993",
+        "pages": "218-224",
+        "kind": "THIRD_PARTY_CONTINUOUS_TRANSCRIPTION_NOT_PUBLISHER_FACSIMILE",
+        "url": "https://www.scribd.com/document/1065343901/Barbara-Herman-The-practice-of-moral-judgment-1993"
+      },
+      {
+        "id": "KAHN_2026",
+        "section": "1 and 3",
+        "kind": "PUBLISHER_FULL_HTML",
+        "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/phin.70036"
+      },
+      {
+        "id": "KANT_AA400",
+        "kind": "ACADEMY_DIGITAL_D1",
+        "url": "https://korpora.org/kant/aa04/400.html"
+      }
+    ],
+    "editor_method": "ACTION_AS_WILLED_PREFERRED_NOT_UNIQUE_KANTIAN_THEOREM",
+    "outward_event_is_maxim_identity": false,
+    "action_as_willed_components": [
+      "AGENT_END",
+      "INTENDED_MEANS",
+      "ACTUAL_CHOICE_WORTHINESS_REASON",
+      "ACTUALLY_OPERATIVE_NORMATIVE_CONDITION",
+      "INTENDED_MORALLY_SALIENT_ASPECTS"
+    ],
+    "consented_or_causal_side_effect_is_automatically_intended": false,
+    "agent_life_rule_is_each_action_maxim": false,
+    "every_movement_has_separate_maxim": false,
+    "separate_micro_maxim_rule": "ONLY_IF_A_DISTINCT_INTENDED_NORMATIVELY_RELEVANT_FEATURE_NEEDS_INDEPENDENT_ASSESSMENT",
+    "action_as_willed_evidence": "AUTHOR_RECONSTRUCTION_CONDITIONALLY_STIPULATED",
+    "herman_ch1_permission_worth": "HERMAN_PREFERS_VIRTUE_INTERPRETATION_NOT_AUTOMATIC_SPECIAL_W_FOR_PERMISSION",
+    "herman_ch10_description_problem": "MULTIPLE_INTENTIONAL_ASPECTS_NO_UNIQUE_MICRO_RULE_FROM_COUNTERFACTUAL_ALONE",
+    "applicability_to_kahn": "PLAUSIBLE_RESEARCHER_FORMALIZATION_NOT_EXPLICIT_KAHN_IDENTIFICATION",
+    "independent_philosophical_acceptance": false
+  },
+  "action_unit_cases": [
+    {
+      "id": "A01",
+      "same_outward_event": true,
+      "same_goal": true,
+      "different_maxims_due_to_real_reason_kind": true,
+      "reason_variants": [
+        "SYMPATHY_ONLY",
+        "SYMPATHY_CONDITIONED_BY_MORAL_PERMISSION",
+        "DUTY_REQUIRED_PRIMARY"
+      ],
+      "action_as_willed": "THREE_DISTINCT_CANDIDATES_STIPULATED",
+      "may_infer_observed_inner_maxim": false,
+      "theory_specific_W": "OPEN_AND_DISTINCT"
+    },
+    {
+      "id": "A02",
+      "same_outward_event": true,
+      "intended_harm_to_third_party": "VARIABLE",
+      "counterfactual_deed_identity_does_not_screen_intention": true,
+      "required_review": "INTENDED_MORALLY_SALIENT_ASPECT",
+      "objective_moral_conformity": "UNDETERMINED_NEEDS_NORMATIVE_ARGUMENT",
+      "micro_policy": "INTENTIONAL_FEATURE_REVIEW_NOT_AUTOMATIC_ADDITIONAL_MAXIM"
+    },
+    {
+      "id": "A03",
+      "same_outward_event": true,
+      "detail": "CUP_COLOR",
+      "morally_salienct_independent_intention": false,
+      "micro_policy": "MEANS_UNDER_SAME_MAXIM_UNLESS_NEW_NORMATIVELY_SALIENT_INTENTION",
+      "plan_w_entails_micro_w": false,
+      "micro_w": "UNDETERMINED_NOT_AUTOMATIC"
+    },
+    {
+      "id": "A04",
+      "same_outward_event": true,
+      "object_distinction": [
+        "PERMITTING_DECISION",
+        "PERMITTED_FRIEND_VISIT"
+      ],
+      "herman_ch1_permission_moral_worth": "NOT_AFFIRMED_PREFERS_VIRTUE",
+      "kahn_permitted_action_special_W": "AUTHOR_INTERPRETATION_REQUIRES_C_AND_DUTY_MOTIVE",
+      "theories_equivalent": false
+    }
+  ],
+  "action_unit_audit": "../05-audit/BK3-ACTION-AS-WILLED-HERMAN-1993-KAHN-2026-INDIVIDUATION-2026.md"
 }
