@@ -112,3 +112,14 @@ Leonie Eichhorn, “[Qualities of Will and Ambivalent Moral Worth](https://doi.o
 **同一页自己提供判别性对照**：400.19–21允许对拟议行动结果**抱有倾向**；400.25–33要求该倾向不成为**出于义务行动的选择决定根据**。故`DESIRED_OBJECT`与`DETERMINING_PRINCIPLE`不等同。但当Kahn2026的`SECONDARY`许可计划仍由友情**正面挑选本次具体目标**时，这种友情比“对象欲望仅仅存在”更强，仍需回答是否违反400.13–16的全质料原则抽离。**此点仍OPEN**，不能靠翻译“最高许可过滤”即自动化解。
 **新增真实一手解释学者材料**：Velleman2012《Reading Kant’s Groundwork》[NYU机构仓储31页作者稿](https://archive.nyu.edu/bitstream/2451/34648/2/Velleman_Kants_Groundwork.pdf)新读，PDF索引3、6、9、12**真实截图目视**；其正式Routledge2012收于Sher文集印343–359，但**此NYU稿不能冒称印343–359逐页图审**。Velleman提出应区分`WANTS_END`与`HAS_VALID_SUFFICIENT_REASON_FOR_END`，当倾向没有有效认可原则时才出现更显著的义务单独决定；可在项目`P`外在许可、`R`真许可限权、`G`法则决定根据之间新审`E`实践理由认可。**但E不是康德/学者已证明的独立充分W条件**，不因它存在即解G₂客观权威。
 **双边负担**：强Kahn模型必须解释“友情作为被许可活动中选择具体目标的必要正面理由”，为什么不被`alles materielle Princip`排除；强Herman/Velleman严义模型必须解释欲望有时能存在而不成为决定根据，以及没有现实心理斗争为何不自动剥夺W。历史文本解读与Kahn注54“规范上康德应当这样想”的修订理论两列继续分开。1785原印D3/独立哲学0/7不升级。
+
+
+## 十二、2026-10-30 跨页“即使损及倾向仍遵法则”准则与二阶理由归属
+
+本轮[AA4:400.33—401.02与Keeling2024/Isserow2026专题](../../05-audit/AA4-400-401-CROSS-PAGE-MAXIM-KEELING-2024-ISSEROW-2026-SECOND-ORDER-BASING.md)纠正旧审计容易漏读的句跨印页：400.33末尾`mithin die Maxime, einem`须接401.01–02“**即使损及倾向也遵循该法则**”。这使**稳定的法则优先准则**具有明确文本支撑：即使此刻没有现实心理搏斗，行动者可以将法则优先写成准则，不能仅由`NO_ACTUAL_CONFLICT`推出`NO_MORAL_WORTH`。但是**有总体准则**并不自动使每次仅被许可的友情驱动行动具有AA4:398真正W；400.13–16的形式原则实际决定、401.11–16法则表象成为意志决定根据仍是严格门槛。401只作跨页句法完整性必要邻文，**不算首批完成页**、版本D1不升D3。
+
+**新的学者一手分析**：Sophie Keeling2024 [Wiley开放原文§3.1–3.3、注23](https://onlinelibrary.wiley.com/doi/full/10.1111/phpr.13069)明确要求`SECOND_ORDER_BASING`兼有（i）高阶理由让一阶理由**实际生效/持续生效**的因果关系，（ii）主体据之将一阶理由**视为适当种类**的倾向；她不要求每次显性理论反思。由此本库新增`ACTION_VETO`（法律筛选哪些行动允许）与`REASON_UPTAKE`（法律/高阶理由真实影响**依据何种一阶理由来行动**）两个不能等同的测试；Keeling本人注23讨论次要道德动机之可能机制，**不是**对Kahn2026的原作者回应，也不自动证明康德严格W。原[机读九案v1.5](../../03-comparisons/KG-P002-BK3-VALUATION-COMPARISON.json)已纳入此项与规范域鉴别。
+
+**友情的新独立规范反方**：[Jessica Isserow2026 *De-Moralizing Friendship* Wiley Early View官方HTML](https://onlinelibrary.wiley.com/doi/10.1111/phpe.70014)§3、§4认为一些友谊义务属于独立于道德的规范域，可能在冲突时为**道德上违义却总体理性可辩护**的偏爱提供理由；§4.3特别区分**为何进入/维系友谊关系**与**已成为朋友时为何为其行动**，并明确后者应出于珍视友人本人而非抽象自我发展收益。这是`MORAL`与`ALL_THINGS_CONSIDERED_RATIONAL`不同的外部规范权威争论，**不是**`C_M=false`还能满足Kahn`C_M∧F`的形式反例；也不能把友谊制度高阶理由偷当每次探访的决定根据。历史康德与现代规范修订继续分两列；G₂权威OPEN。
+
+**对Kahn最公平的结论**：他的准则本来就可能包含对非道德目的的高阶道德准许，不能说“有友谊直接动机，所以完全没有尊重法则”；但他若要从其`F_secondary`推出AA4:400严义的`aus Pflicht`，应**在完整行动准则**中展示`ACTION_VETO`与`REASON_UPTAKE`的不同作用，解释为什么该准则法则的**决定根据**满足400/401文本。Keeling增强可反驳的动机归因机制，并没有替Kahn直接证明其价值桥；当前独立哲学0/7。
