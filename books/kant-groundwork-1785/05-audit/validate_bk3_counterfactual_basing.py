@@ -10,7 +10,7 @@ DATA = Path(__file__).resolve().parent.parent / "03-comparisons" / "BK3-COUNTERF
 
 def validate(d):
     s=d["scope"]
-    assert d["schema_version"] == "1.4"
+    assert d["schema_version"] == "1.5"
     assert d["research_status"] == "AUTHOR_STUDY_OPEN"
     options=d["proof_target_protocol"]["options"]
     assert {x["id"] for x in options} == {"K_DEED","K_ACTION_QUA_MAXIM","K_END_WITHIN_PLAN"}
@@ -26,6 +26,48 @@ def validate(d):
     assert s["github_actions_ci_executed"] is False
     assert s["independent_philosophical_proofs_passed"] == 0
     assert s["proof_obligations_total"] == 7
+
+    exclusion=d["aa400_exclusion_selection_audit"]
+    assert exclusion["status"]=="AUTHOR_SIDE_D1_MICROEXEGESIS_OPEN"
+    assert exclusion["eval_unit_id"]=="WUNIT_U01"
+    assert exclusion["actual_maxim_id"]=="MAX_WUNIT_U01"
+    assert exclusion["eval_unit_id"]==d["gw_value_transmission_audit"]["target_action_unit_id"]
+    assert exclusion["actual_maxim_id"]==d["gw_value_transmission_audit"]["target_actual_maxim_id"]
+    assert exclusion["historical_kant_resolution"]=="OPEN"
+    textual={x["id"]:x for x in exclusion["textual_anchors"]}
+    assert set(textual)=={"AA400_FORMAL","AA400_AUSCHLUSS","AA400_MAXIM_NOTE","AA401_BESTIMMUNG","AA401_RESPECT_NOTE","KAHN_MOTIVE","KAHN_WORTH"}
+    assert textual["AA400_AUSCHLUSS"]["AA_lines"]=="25-33"
+    assert "wenigstens" in textual["AA400_AUSCHLUSS"]["snippet"]
+    assert textual["AA401_RESPECT_NOTE"]["claim"]=="RESPECT_IS_EFFECT_OF_LAW_ON_SUBJECT_NOT_ORIGIN_OF_LAW"
+    assert len(exclusion["levels"])==3
+    l={x["id"]:x for x in exclusion["levels"]}
+    assert set(l)=={"L0_ADMISSIBILITY","L1_SELECTION","L2_INTEGRATED_MAXIM"}
+    assert l["L0_ADMISSIBILITY"]["law_role"]=="LIVE_NORMATIVE_PRIORITY_STIPULATED"
+    assert l["L1_SELECTION"]["law_role"]=="PERMISSIBILITY_UNDERDETERMINES_A_VS_B"
+    assert l["L2_INTEGRATED_MAXIM"]["evidential_status"]=="KAHN_STRONGEST_AUTHOR_SIDE_RECONSTRUCTION_NOT_HISTORICALLY_SETTLED"
+    options={x["id"]:x for x in exclusion["permission_alternatives"]}
+    assert set(options)=={"a","b","c"}
+    assert options["a"]["permission"]=="PERMITTED_STIPULATED" and options["a"]["actual_choice"] is True
+    assert options["b"]["permission"]=="PERMITTED_STIPULATED" and options["b"]["actual_choice"] is False
+    assert options["c"]["permission"]=="FORBIDDEN_STIPULATED"
+    assert exclusion["deontic_mode"]=="MERELY_PERMITTED"
+    logic=exclusion["discriminative_deductions"]
+    assert logic["permission_a_and_b_does_not_entail_law_selects_a"] is True
+    assert logic["inability_to_select_a_among_allowed_does_not_entail_gate_inert"] is True
+    assert logic["live_gate_does_not_entail_aa400_ground_for_whole_a"] is True
+    assert logic["strict_aa400_compatibility_with_secondary_friendship_open"] is True
+    assert logic["historically_proven_for_kahn"] is False
+    respect=exclusion["respect_direction"]
+    assert respect["respect"]=="SUBJECTIVE_EFFECT_OF_LAW_NOT_CAUSE_OF_LAW"
+    assert respect["respect_can_have_motivational_role"] is True
+    assert respect["mere_self_report_respect_proves_law_ground"] is False
+    assert len(exclusion["exegesis_rivals"])==3
+    assert {r["id"] for r in exclusion["exegesis_rivals"]}=={"R_STRICT_SCOPE","R_INTEGRATED_PRIORITY","R_AGNOSTIC"}
+    assert len(exclusion["forbidden_inferences"])==10
+    assert all(x["reject"] is True for x in exclusion["forbidden_inferences"])
+    assert exclusion["independent_philosophical_acceptance"] is False
+    assert exclusion["next_proof_obligation"]=="PROVE_OR_REFUTE_COMPATIBILITY_OF_AA400_EXCLUSION_OF_MATERIAL_INCENTIVES_WITH_KAHN_ACTUAL_SECONDARY_LIMIT_IN_SAME_MAXIM"
+
 
     gw=d["gw_value_transmission_audit"]
     assert gw["target_action_unit_id"]=="WUNIT_U01"
@@ -206,7 +248,19 @@ def negative_tests(d):
         lambda z:z["gw_value_transmission_audit"]["opponent_ledger"][2].update(not_claimed="Actual gate and dormant bodyguard are identical"),
         lambda z:z["gw_value_transmission_audit"]["inferential_blocks"][3].update(must_reject=False),
         lambda z:z["gw_value_transmission_audit"]["theory_verdicts"].update(kant_aa400_U01="PROVEN_HISTORICAL_KANT"),
-        lambda z:z["gw_value_transmission_audit"].update(proof_open=False)
+        lambda z:z["gw_value_transmission_audit"].update(proof_open=False),
+        lambda z:z["aa400_exclusion_selection_audit"].update(eval_unit_id="WUNIT_U02"),
+        lambda z:z["aa400_exclusion_selection_audit"].update(historical_kant_resolution="PROVEN"),
+        lambda z:z["aa400_exclusion_selection_audit"]["textual_anchors"][1].update(AA_lines="20-24"),
+        lambda z:z["aa400_exclusion_selection_audit"]["levels"][1].update(law_role="LAW_UNIQUELY_SELECTS_A"),
+        lambda z:z["aa400_exclusion_selection_audit"]["permission_alternatives"][1].update(permission="FORBIDDEN_STIPULATED"),
+        lambda z:z["aa400_exclusion_selection_audit"]["discriminative_deductions"].update(live_gate_does_not_entail_aa400_ground_for_whole_a=False),
+        lambda z:z["aa400_exclusion_selection_audit"]["discriminative_deductions"].update(inability_to_select_a_among_allowed_does_not_entail_gate_inert=False),
+        lambda z:z["aa400_exclusion_selection_audit"]["respect_direction"].update(respect="RESPECT_IS_CAUSE_OF_LAW"),
+        lambda z:z["aa400_exclusion_selection_audit"]["respect_direction"].update(respect_can_have_motivational_role=False),
+        lambda z:z["aa400_exclusion_selection_audit"]["respect_direction"].update(mere_self_report_respect_proves_law_ground=True),
+        lambda z:z["aa400_exclusion_selection_audit"]["forbidden_inferences"][0].update(reject=False),
+        lambda z:z["aa400_exclusion_selection_audit"].update(independent_philosophical_acceptance=True)
     ]
     for mutate in mutations:
         sample=copy.deepcopy(d)
