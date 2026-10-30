@@ -1,5 +1,12 @@
 # 验收与修订日志
 
+## 2026-10-30｜追回2019/2020真正上游理论及2016知识论反方：纠正Isserow研究史与成就标准
+
+- 真正阅读并目视[Isserow2019 White Rose作者稿](https://eprints.whiterose.ac.uk/id/eprint/135456/)PDF索引1、10、11和相关§1–2/4–5，[Isserow2020作者稿](https://eprints.whiterose.ac.uk/id/eprint/167886/)PDF索引5、17、30与§I/III/IV，[Sliwa2016期刊原排版全文副本](https://doi.org/10.1111/phpr.12195)PDF索引0、3、18与相关条款；[Kahn2026出版社HTML](https://onlinelibrary.wiley.com/doi/10.1111/phin.70036)§1/2.5/3。本次不是只检索书名/摘要，亦没有声称所有页逐行精校。
+- **哲学增量**：Isserow2019 `nonaccidentality*`已有“相关有理由信念+本次能力运用”的正面条件，投币先于2022茶叶；2020已有`de dicto∨de re`**仅动机层**多元理论；Sliwa2016要求**knowledge**更强，且容许可信证言；Kahn2026区分认知错误与真实义务意欲、明确反对非偶然正确作必需，争议应定位“善良意志之价值→本次行为W”，不能把哲学对抗冒称形式矛盾。详见[新原文对抗审计](../05-audit/ISSEROW-2019-2020-SLIWA-2016-KAHN-2026-EPISTEMIC-WORTH-RECONSTRUCTION.md)。
+- **仍旧未通过**：七证明义务作者侧四轮覆盖7/7、4/7、3/7、2/7，**独立哲学0/7**；Henson1979余14页、1785原版和V-008双侧原影像仍OPEN。研究者新阐释不改变作者原典或哲学独审；**未运行Actions/CI、未全库Python回归、PR#38未合并未改Ready**。
+
+
 
 ## 2026-10-30｜真正核实Isserow作者稿注22页图：义务动机不替代信念来源
 
