@@ -123,3 +123,10 @@
 ### 静态来源编号债（2026-10-30发现，不阻断当前哲学研究）
 
 从GitHub远端读取SOURCE-REGISTER正文后，确认**已有**五组不同来源共享的编号：`K-PRI-15`、`K-PRI-22`、`K-SEC-35`、`K-SEC-36`、`K-SEC-37`。其具体含义与修复边界已登记[HANDOFF](HANDOFF.md)，**不因新研究而立即改原编号**，以免旧JSON/文档引用悬空。新论证引用作者/年份/论文及权威URL，避免只写易歧义ID。若后续清理须先跨文件引用图与局部静态回归；不运行Actions/CI。
+
+
+### 2026-10-30 已执行｜从Isserow2022追到2019完整认识论方案、2020多元动机方案及Sliwa2016知识方案
+
+本次新建[四家原文对抗报告](../05-audit/ISSEROW-2019-2020-SLIWA-2016-KAHN-2026-EPISTEMIC-WORTH-RECONSTRUCTION.md)，**实读**Isserow2019 White Rose作者稿§1–2/§4–5、PDF索引**1/10/11目视**；Isserow2020作者稿§I/III/IV及`THE PLURALIST THESIS`正文Page30，PDF索引**5/17/30目视**；Sliwa2016原排版期刊全文副本Rightness Condition、证言和Huck Finn段，PDF索引**0/3/18目视**；Kahn2026 Wiley HTML§1/2.5/3和注。**纠正旧状态**：“Isserow2022只是未来多元方案”欠缺2020上游；“其成就能力纯循环无标准”欠缺2019的“相关合理信念+此刻能力行使”。仍要审其证据相关性标准、内在正当化与Sliwa**知识**差异，以及Kahn意欲式F与善良意志到具体行为W的传递。
+
+**优先后继**：对`de dicto/de re`与Herman1981 primary/secondary判准正面交叉，厘清PERMITTED-but-morally-neutral不会自动W；用有正当理由但恰好错误的判断、可靠道德证言、Schmuck Finn/Huck Finn构成可反驳的三家案例；继续获取Henson1979印41–54及Kant1785初印关键影像。**这仍是旧第四轮哲学OPEN，非新第五轮、非独审通过**。原七义务作者侧7/7、4/7、3/7、2/7、独立0/7；不运行GitHub Actions/CI、不自动Ready/合并。
