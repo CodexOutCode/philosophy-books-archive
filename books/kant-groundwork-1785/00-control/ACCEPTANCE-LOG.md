@@ -1,5 +1,13 @@
 # 验收与修订日志
 
+## 2026-10-31｜三方同一行动评价单位首次完整落地（仅作者侧研究/静态校验）
+
+- **重新实读原文**：康德[AA4:399](https://korpora.org/kant/aa04/399.html)–[400](https://korpora.org/kant/aa04/400.html)及跨段[407](https://korpora.org/kant/aa04/407.html)的学院版D1德文；Kahn2026 Wiley官方开放HTML§1/§3及注3（客观合义C与实际从义务F是两独立谓词，其价值桥由善良意志派生）；Herman1993第三方OCR第1章印16–17、注25–26（义务限制可有效但仅允许行动不自动有严义W；许可判断自身倾向德性态度）。Isserow2022作为已有第三反方；不标Herman原版印页目视或原版异文校勘。
+- **有实际可争论的结论**：U01**同一行动单位**对照，Kahn条件性赋W、Herman无其严义W，AA4:400严格形式决定根据的次要动机归属未解；U03当义务确实要求并为实际主要根据，两者有条件性趋同；U05意欲附属方面的客观义务未审，双方不能从主体自称许可生成规范C。另拒绝`C⇒REQUIRED`与从其他行动的`PERMITTING_DECISION`转移W。
+- **真实交付**：[完整论证/翻译边界审计](../05-audit/BK3-SAME-ACTION-UNIT-TRIPLE-VALUATION-KAHN-HERMAN-KANT-2026.md)、P002论文§十九、[JSON v1.3五组锁定单元三方判准](../03-comparisons/BK3-COUNTERFACTUAL-BASING-EVIDENCE-PROTOCOL-2026.json)、离线校验器增订、来源登记精确定位、TODO/HANDOFF同步。脚本的存在/静态模型验证均非独立哲学验收。
+- **状态不升级**：首批AA4:393–400分母不扩；旧作者侧四轮7/7、4/7、3/7、2/7、独立哲学0/7。1785初印与V008双版D3未核；PR #38 Draft，未Ready/merge，绝不运行GitHub Actions/CI。
+
+
 ## 2026-10-31｜Herman1993多章新材料与行动价值个体化（作者侧新增研究）
 
 - **新核作者文字**：[1993第三方整书OCR](https://www.scribd.com/document/1065343901/Barbara-Herman-The-practice-of-moral-judgment-1993)第1章印14–17（特别注25–26）、第10章印218–224；[Google Books书目](https://books.google.com/books/about/The_Practice_of_Moral_Judgment.html?id=RzdYu_6TzZ8C)校书名、HUP出版与起始页；不是出版社/图书馆初印图像，无1981/1993逐字异文校准。比较Kahn2026官方开放HTML§1/§3，AA4:399–400、420n数字学院版D1。
