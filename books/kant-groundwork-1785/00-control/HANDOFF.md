@@ -1,5 +1,14 @@
 # 接手说明｜当前阶段
 
+## 2026-10-31 最新实质状态｜AA400经验质料决定根据 ≠ AA436准则目的内容；Biondi2024由摘要升级正式全文
+
+- **确已新读的原典与学术**：[AA4:400](https://korpora.org/kant/aa04/400.html)“意志在出于义务行动时抽去经验`materielles Princip`”与[AA4:436.15–29](https://korpora.org/kant/aa04/436.html)“每条准则有形式与质料（`einen Zweck`），理性存在者作为目的限制任意相对目的”对读；[AA4:402.16–35](https://korpora.org/kant/aa04/402.html)为防不利后果守诺 vs 真从义务守诺、[AA4:421.06–08](https://korpora.org/kant/aa04/421.html)测试完整准则普遍化。新[完整分析报告](../05-audit/AA4-400-402-421-436-MATERIAL-GROUND-VS-MATTER-OF-MAXIM-BIONDI-2024.md)，**别把AA400材料决定根据与AA436法则目的内容混为同一种东西**，也别因后者许可有目的就宣布Kahn“仅次要许可动机”历史严义特殊W已证。
+- **真正出版社研究等级升级而非重复发现**：Biondi2024 “The Matter and Form of Kant’s Moral Law,” *Kantian Review*29(4):527–549，原有**K-SEC-04此前仅摘要**，本轮首次实读[Cambridge开放完整HTML](https://www.cambridge.org/core/journals/kantian-review/article/matter-and-form-of-kants-moral-law/63C2D0844178F5B089FA531D1FC6B4DD) §1–4实质论证并**原位提升来源卡**；官方PDF印页仍未目视。新**K-PRI-37**专记AA402/421/436跨段D1证据。这些是**P002原始AA393–400范围外**的概念控制，不计新完成量、不升1785 D3。
+- **新可接手成品**：[九案例比较JSON v1.6、含8条拒绝性推论测试](../03-comparisons/KG-P002-BK3-VALUATION-COMPARISON.json)、[BK3论文正文§十三](../02-annotations/pilot/KG-P002-BK3-VALUE-TRANSMISSION-MANUSCRIPT.md)、[P002主注](../02-annotations/pilot/KG-P002-duty-and-moral-worth.md)，加TODO/验收日志。**两个必分审题**：`N`完整准则（情境/目的/对人限制/行动理由）能否通过规范测试，`D`这次实际行动者是否真正由义务决定；规范合格并不当然证明内在动机，动机自述也不保证客观合法；最后才条件判竞争理论的`W`。不要不加验算地认定“为信誉而守诺的完整准则一定通过普遍化”。
+- **真正接下来的窄问题**：对**同一外在合法行为**、不同实际动机分别明确`FULL_MAXIM`的道德验证条件、`F_primary/F_secondary`的真实决定角色；面对Kahn最强正面解释与Herman/Bader反方，给一份不以被禁止的推论为前提的独立条件比较。还需独立哲学审稿、1785首版及V008原版页图验证。固定：七义务四轮作者覆盖7/7、4/7、3/7、2/7，独立**0/7**；Draft PR38未合并，无Actions/CI。
+
+
+
 ## 2026-10-30 最新断点｜AA4:400.33—401.02是跨页完整准则；Keeling2024证明不能合并“行为许可”与“二阶理由采纳”
 
 - **真实新原典定位**：本轮直接再读[AA4:400.29–33](https://korpora.org/kant/aa04/400.html)接[AA4:401.01–02](https://korpora.org/kant/aa04/401.html)的同一句：`mithin die Maxime, einem ... solchen Gesetze selbst mit Abbruch aller meiner Neigungen Folge zu leisten`——**即使损及倾向也遵法则**是该准则**所表达的决心**，不是每一次行动都有可观察的心理斗争。另以AA401.11–16法则表象决定意志作邻文控制；**AA401非首批AA393–400的新完成页、仅句法连贯阅读，仍D1数字转录，1785原印图未核**。这使Kahn高阶原则/没有现实冲突的模型有一定原典空间，却**没有**证成仅被许可访友均为康德`aus Pflicht`特别W。
