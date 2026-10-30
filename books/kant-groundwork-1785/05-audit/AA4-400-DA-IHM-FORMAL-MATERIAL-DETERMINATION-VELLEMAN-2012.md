@@ -1,5 +1,7 @@
 # AA 4:400「da ihm alles materielle Princip entzogen worden」句法与哲学对抗：质料原则被抽离的是哪一个意志层级？
 
+**配套新译注：**[AA4:400.10–33德文句法及项目原创中文译文候选](../02-annotations/pilot/KG-P002-AA400-DA-IHM-SYNTAX-TRANSLATION-CARD.md)。译文尚未获1785初版原页D3和人工定稿验收，不能把本篇学者解释作为康德原句代替。
+
 **2026-10-30｜P002 AA 4:397–400；七证明义务既有第四轮内的作者侧专项。** 接续[必要许可理由≠决定根据](BK3-SCOPE-SECONDARY-NECESSARY-REASON-VS-DETERMINING-GROUND-AA400.md)，不建立第五轮、不改变主样本分母、不进行GitHub Actions/CI、独立哲学验收仍0/7。
 
 ## 1. 真实证据的分级：本次确有新的一手学者论文文本和页图
