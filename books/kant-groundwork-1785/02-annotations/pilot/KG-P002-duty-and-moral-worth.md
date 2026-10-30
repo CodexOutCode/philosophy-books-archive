@@ -292,3 +292,12 @@ Noller（2025）[出版社公开8页正式节选](https://assets.cambridge.org/9
 **关键禁止的术语合并**：James2024的“次要情感驱动力”是**已有道德准则→情感协助实施**；Kahn2026的“次要义务许可条件”是**友情等直接促成许可行为→义务法则作真实限制**。虽然两者均出现“secondary”，实际**规范/因果箭头反向**，不允许将James用于证明Kahn次要许可行为自动特殊W。其哲学正当性须继续审Kahn价值传递`BK3`；Wood`actual self-constraint`仍OPEN。
 
 翻译提醒：`Mitleid`、`Mitleidenschaft`、`Mitgefühl`与`Theilnehmung`在AA6不是全部同一种心理事实，译注暂保持“怜悯/同情/参与式关怀”等候选，不因后书研究冻结《奠基》词义。P002仍候选、独立哲学0/7。
+
+
+## 2026-10-30 动机可知性补审｜AA4:407直接限制了本项目给“真实出于义务”打确定标签的能力
+
+新增[AA4:406–407 + Jon Mandle2024“准则归因的证据边界”完整专项](../../05-audit/AA4-406-407-MANDLE-2024-MAXIM-ATTRIBUTION-EPISTEMIC-PROTOCOL.md)与[配套成对思想实验案例卡](KG-P002-MOTIVE-ATTRIBUTION-CASEBOOK.md)。**本轮直接读**康德第二部分[AA4:406.05–25](https://korpora.org/kant/aa04/406.html)/[AA4:407.01–16](https://korpora.org/kant/aa04/407.html)学院版德文转录，尤407明确**最严自审也不能凭经验绝对确认内在准则纯出于义务**；以及[Jon Mandle2024《Kantian Review》Cambridge正式开放HTML](https://www.cambridge.org/core/journals/kantian-review/article/maxims-responsibility-and-causal-laws/8CBAFBAD3236878341721ABCE6CABA87)§1–5与结论相关论证，未目视期刊正式PDF页图。1793 AA6:63与1797 AA6:392也已实读作跨著作校验，**都不加入1785研究分母或升级原印D3**。
+
+**方法的实质改变**：原案例中的`F=true`必须写成`STIPULATED_IN_THOUGHT_EXPERIMENT`或`INFERRED_WITH_RIVALS`，不可再把`OBSERVED_ACTION`（看见救人）、`SUBJECTIVE_REPORT`（他说出于义务）和`ACTUAL_DETERMINING_MAXIM`（内在真正决定根据）相互等同。Mandle利用商人**是否受声誉利益影响**的反事实及不同事实条件的行动支持或削弱准则归因，但强调**观察与自省都达不到纯动机的绝对确定性**。必须同时保留`NOT_CERTAIN≠NO_EVIDENCE`以及`NOT_CERTAIN≠NO_MORAL_WORTH`。
+
+**对James/Isserow/Kahn最重要的正面交叉**：同情首先让行动者`SALIENCE`（看见危难）不等于支持具体救援`BELIEF_JUSTIFICATION`，它又不等于义务法则`DECISIVE_GROUND`。即使相同外在援助，`DUTY_PRIMARY`与`SYMPATHY_DECISIVE`两种世界都可成立；案例若事先设定内在准则，可作**竞争价值理论条件判读**；若没有这样的设定，则不应假装通过动作读出准则。Kahn的`BK3`从善良意志到具体W价值传递仍须**独立哲学证明**；即使确认心理动机也不能证明G₂法则客观规范权威。P002继续候选、独立哲学0/7。
