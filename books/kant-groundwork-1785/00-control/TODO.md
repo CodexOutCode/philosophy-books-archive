@@ -105,3 +105,10 @@
 ### 2026-10-30 连续增量｜动机共同决定不等于许可过滤价值：Henson1979/Herman1981 对抗 Kahn2026
 
 已直接回查[AA4:390.04–08](https://korpora.org/kant/aa04/390.html)、[AA4:398.08–27](https://korpora.org/kant/aa04/398.html)、[Kahn2026 Wiley开放HTML §1/3](https://onlinelibrary.wiley.com/doi/full/10.1111/phin.70036)及[Bader2026 Cambridge开放HTML §7.3–7.4](https://www.cambridge.org/core/books/law-and-morality-in-kant/morality-legality-and-luck/DD1C9E4FBE7E0DBFAE3F168DBE8787DB)。新增 [Henson1979 JSTOR初刊开篇可检索文字](https://www.jstor.org/stable/2184778) 和 Herman1981 作者公开书目/摘要与重印可检索片段的**有限层级**证据：行动被义务和同情**共同充分决定**（overdetermination）不同于义务只作为**许可的必要过滤条件**；Kahn倾向后者也可有特殊价值，Herman1981片段则显示更严格的行为价值立场。新增[专题审计与四个边界案例](../05-audit/MOTIVE-OVERDETERMINATION-HENSON-HERMAN-KAHN-2026.md)，同步P002，刻意不把其学说分歧化成虚构“真值证明”。**待查**：Herman1981初刊全文与Henson1979余下页，尤其主/次动机与特殊道德价值的关系。R-B2/G-B2既有第四轮OPEN，7/7、4/7、3/7、2/7与独立哲学0/7不变；1785初印和V008双图仍未核，保留Draft，不运行CI/Actions。
+
+
+### 2026-10-30 已执行｜Herman1981连续原文与Isserow2022全文升级，不再停留在前次“摘要候选冲突”
+
+已真正获取Herman1981原刊**359–382页完整连续第三方文字转录**并读完§I–IV，重点印367–370、374–375、377–381；有明确“仅被许可+义务许可过滤≠被许可动作本身的特殊道德价值”的原作者判断，**尚未取得权威初刊PDF逐页视觉核证**。同时完整核读Isserow2022**大学作者接受稿34页PDF**，目视PDF索引1/15/25；她区分**Filter/Bodyguard/Character**三种次要动机模型并分别挑战，而非简单“赞同Herman”。Kahn2026 §1/注54明言自己以更宽义“出于义务”及善良意志价值为次要动机给行为价值；这个与Herman1981的**对象与充分条件**之争不只是表面共识。**已新建**[哲学专项审计](../05-audit/HERMAN-1981-ISSEROW-2022-MOTIVE-STRUCTURE-ADVERSARIAL-REVIEW.md)并同步P002、来源、验收、交接。
+
+**紧接的实质缺口**：Henson1979印41–54仍需直接全文；Herman1981第三方转录需正式页图验证；对“被许可行为的W”和“准许这一行动的德性表现”区分行动对象；Isserow pluralism 如何兼顾未误助与非偶然性；另审Kahn与Bader对好`Gesinnung`及规范有效性的不同量词。这些均为当前旧R-B2/G-B2第四轮**OPEN**，无需另开轮次或作者审批；主试验7/7、4/7、3/7、2/7/独立0/7不变，1785原印/V-008双图D3未通过，**不运行Actions/CI**。
