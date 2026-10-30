@@ -147,3 +147,12 @@
 另外重新查BSB1785馆藏与官方IIIF接口：**该馆藏原本已经登记在本仓，不构成此次新发现**；只是再次确认馆藏`Res/Ph.pr. 705`、URN、BSB独立于NYPL扫描，manifest及viewer当前不可用、**没有获取第13/14/17/80页内文字影像**。已回写[访问计划](../01-sources/FACSIMILE-ACCESS-PLAN.md)。**不修改variant-register的facsimile_1785 / facsimile_1786_V008状态，也不自动升D3**。
 
 旧四轮覆盖7/7、4/7、3/7、2/7、独立哲学0/7不变；不运行Actions/CI、不自动Ready或合并。
+
+
+### 2026-10-30 完成作者侧文本精读｜AA4:400–401“权衡排除”+ Reath2006关于理由优先与规范权威
+
+新增[AA4:400–401倾向、敬重、规范权威五层专项](../05-audit/AA4-400-401-NEIGUNG-EXCLUSION-REATH-2006-AUTHORITY-BRIDGE.md)：本轮**直接阅读**[AA4:400.25–33](https://korpora.org/kant/aa04/400.html)、[AA4:401.03–16及敬重完整脚注](https://korpora.org/kant/aa04/401.html)学院版德文；`überwiegt, wenigstens ... bei der Wahl ganz ausschließt`区分在**选择中压过/排除倾向的权重**与“身体中情感完全不出现”，但后一句`den Einfluß der Neigung ... ganz absondern`确实构成对Kahn仅次要许可筛子的严厉文本压力。AA401同时确认敬重是法则对主体的**效果非其原因**，不能倒推规范有效性。
+
+**全新一手学术章节**：Reath, *Agency and Autonomy in Kant’s Moral Theory* ch3 (Oxford UP2006) [出版社可读全文](https://academic.oup.com/book/6528/chapter/150439738)§I–IV已审关键段：Groundwork I从普通意识的优先性概念到普遍法则公式，价值论是中间推论；道德内容`CONTENT`与道德权威`AUTHORITY`是不同问题。现将`OB-NEI-01…06`列入旧第四轮**OPEN**，不另立第五轮：Wood须证明“实际冲突必要”、Kahn须证明“仅许可过滤足以赋此行为严格W”、Reath还必须区分**我们承认规范权威**与**它客观成立**。新来源登记K-SEC-60、原典K-PRI-29；独立哲学审核未做。
+
+**固定关口**：AA401只作邻文，不扩主样本AA393–400；七证明义务作者侧7/7、4/7、3/7、2/7，哲学独立0/7；1785关键印页和V008双版印80仍非双侧D3；不运行Actions/CI、不自动合并。
