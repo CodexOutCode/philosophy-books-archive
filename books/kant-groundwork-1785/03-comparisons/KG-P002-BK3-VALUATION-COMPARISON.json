@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.2",
+  "schema_version": "1.3",
   "project": "kant-groundwork-1785",
   "topic": "KG-P002-BK3_VALUE_TRANSMISSION",
   "status": "author_interpretive_comparison_not_independent_verdict",
@@ -244,6 +244,52 @@
         "action_qua_maxim": "No special from-duty action worth inferred solely from success",
         "success_irrelevant": "SUCCESSFUL_OUTCOME does not imply F"
       }
+    },
+    {
+      "id": "permissible_visit_with_live_moral_veto",
+      "level": "STIPULATED",
+      "normative_status": "PERMITTED_MORALLY_SIGNIFICANT",
+      "objective_conformity": "true_stipulated_with_due_care_checked",
+      "motive": "AFFECTION_POSITIVE_REASON_PLUS_REAL_DUTY_VETO",
+      "inclination": "friendship_selects_goal",
+      "individuation": "PLAN/WHY and HOW",
+      "kahn": "F_SECONDARY genuinely present under Kahn §1; W_KAHN if C holds",
+      "wood": "strict W contested without actual resistance",
+      "herman": "actual filter has ethical importance, but permitted action as such need not have strict worth",
+      "eichhorn": "broad PW not identical to Kant strict W",
+      "actual_filter_assessment": {
+        "level": "PLAN/WHY",
+        "filter": "R=true_stipulated",
+        "interpretation": "conditional maxim would abandon forbidden plan, no necessity of actual conflict"
+      },
+      "action_qua_maxim_assessment": {
+        "candidate_action_description": "visit under actual moral priority with affection selecting the permissible goal",
+        "action_qua_maxim": "General action W grounded in maxim has textual support; SECONDARY as Kant AUS PFLICHT remains OPEN",
+        "success_irrelevant": "no success condition needed"
+      }
+    },
+    {
+      "id": "permissible_visit_moral_reason_only_posthoc",
+      "level": "STIPULATED",
+      "normative_status": "PERMITTED_MORALLY_SIGNIFICANT",
+      "objective_conformity": "true_stipulated",
+      "motive": "AFFECTION_ONLY_AND_MORAL_PERMISSION_AS_POSTHOC_OBSERVER_DESCRIPTION",
+      "inclination": "friendship_selects goal",
+      "individuation": "PLAN/WHY",
+      "kahn": "F_SECONDARY NOT ESTABLISHED despite objective permission",
+      "wood": "no strict W from mere objective conformity",
+      "herman": "no active limiting motive evidenced",
+      "eichhorn": "general praise possible separately",
+      "actual_filter_assessment": {
+        "level": "PLAN/WHY",
+        "filter": "P=true_R=false_stipulated",
+        "interpretation": "not allowed to label objective permission as action's necessary practical reason"
+      },
+      "action_qua_maxim_assessment": {
+        "candidate_action_description": "visit merely observed to conform with duty",
+        "action_qua_maxim": "P does not entail R; no worth verdict follows from objective legality alone",
+        "success_irrelevant": "no outcome premise"
+      }
     }
   ],
   "source_register": [
@@ -257,7 +303,8 @@
     "manuscript": "../02-annotations/pilot/KG-P002-BK3-VALUE-TRANSMISSION-MANUSCRIPT.md",
     "first_proposition": "FIRST-PROPOSITION-AND-MORAL-WORTH-SCHOLARSHIP.md",
     "filter_audit": "../05-audit/BK3-ACTUAL-PERMISSION-FILTER-ACTION-INDIVIDUATION-HERMAN-2019-DUE-CARE.md",
-    "action_qua_maxim_audit": "../05-audit/BK3-OBJECT-ACTION-QUA-MAXIM-AA399-401-VERSION-SENSITIVE-REASSESSMENT.md"
+    "action_qua_maxim_audit": "../05-audit/BK3-OBJECT-ACTION-QUA-MAXIM-AA399-401-VERSION-SENSITIVE-REASSESSMENT.md",
+    "secondary_scope_audit": "../05-audit/BK3-SCOPE-SECONDARY-NECESSARY-REASON-VS-DETERMINING-GROUND-AA400.md"
   },
   "review": {
     "author_analytical_checks": "not_equivalent_to_independent_philosophical_acceptance",
@@ -341,5 +388,46 @@
       "status": "Reath2006 chapter 3 prior known full HTML read; new search-index passage reread; not a new PDF/page-verification"
     },
     "C_VS_SUCCESS": "Success of intended outcome is neither identical to objective compliance nor sufficient to establish moral worth; AA4:394.13-28 and 399.35-400.09."
+  },
+  "permission_vs_determining_ground": {
+    "audit": "../05-audit/BK3-SCOPE-SECONDARY-NECESSARY-REASON-VS-DETERMINING-GROUND-AA400.md",
+    "evidence": [
+      "AA4:390.04-08",
+      "AA4:398.08-27",
+      "AA4:399.35-400.16",
+      "AA4:400.25-33",
+      "AA4:401.11-16 (context)",
+      "Kahn2026 §1, §3, fn 11, fn 54",
+      "Herman1981 371-375 transcript; Herman1983 236 verified original page previously"
+    ],
+    "epistemic_and_edition_grade": "Akademie German digital transcription; no new 1785 facsimile or V008 edition image verification",
+    "claim_type": "AUTHOR_SIDE_LOGICAL_DISTINCTION_NOT_KANT_THESIS_AND_NOT_INDEPENDENT_VERDICT",
+    "roles": [
+      {
+        "code": "P",
+        "label": "objective normative permission or conformity",
+        "what_it_supports": "Not categorically forbidden under the assumed facts, not necessarily correct overall without due-care check",
+        "cannot_infer": "actual agent duty motive or special worth"
+      },
+      {
+        "code": "R",
+        "label": "permission considered as actually necessary reason inside agent's maxim",
+        "what_it_supports": "the strongest Kahn 2026 genuine secondary limiting motive; moral veto operates at PLAN level",
+        "cannot_infer": "moral law positively picks this plan from equally permissible plans or that Kant's strict aus Pflicht applies"
+      },
+      {
+        "code": "G",
+        "label": "moral law as determining ground of willing for the relevant action description",
+        "what_it_supports": "connected to AA4:400 formal-principle determining-will language",
+        "cannot_infer": "objective moral validity G2 or automatic additive worth of all physical microacts"
+      }
+    ],
+    "formal_counterexample": "P(V)=true and R(V)=true, A_M={V friend visit, B reading}, V is selected by friendship; if V violated a relevant obligation, moral priority would veto or reshape it. Real counterfactual control is compatible with material selection of which permissible act to do. Thus R not logically sufficient for 'law by itself determines choosing V', and neither R nor its insufficiency proves a Kantian moral worth verdict.",
+    "strong_kahn_response": "The PLAN itself is adopted under a higher-order maxim with unconditional moral-law priority; the friend-specific end is materially supplied but not prioritized over law; action qua PLAN may instantiate duty.",
+    "text_challenge_to_kahn": "AA4:400.13-16 says when an act is from duty everything material has been withdrawn, and 400.30-33 excludes inclination influence for this act. How is friendship's material choice among permissible plans compatible?",
+    "strong_herman_response": "An actual moral veto can have ethical import without this merely permissible act as such having the narrow special worth of an act done from duty.",
+    "text_challenge_to_herman": "AA4:399-400 grounds worth in the maxim; why cannot the moral-law-governed whole maxim qualify for action worth despite permissible end motivated by friendship?",
+    "distinguish_historical_and_normative": "Kahn2026 fn54 explicitly allows historical-Kant reading might be wrong while saying Kant should adopt his theory. Do not conflate Kant-1785 exegesis with modern Kantian revision.",
+    "interpretive_weight": "Tentatively stricter AA4:400 text supports no automatic secondary=>special-W extension; this does not settle the dispute independently."
   }
 }
