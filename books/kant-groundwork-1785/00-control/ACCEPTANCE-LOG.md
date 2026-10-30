@@ -1,5 +1,14 @@
 # 验收与修订日志
 
+## 2026-10-31｜BK3反事实因果与Kahn—Herman来源链审计（作者侧，不是独立哲学通过）
+
+- **实质理论推进**：读[AA4:400](https://korpora.org/kant/aa04/400.html)、[401](https://korpora.org/kant/aa04/401.html)、[407](https://korpora.org/kant/aa04/407.html)数字学院版及Kahn2026、Keeling2024官方开放HTML，回看已有Mandle2024全文论证；从原典407得出不可凭经验确定纯粹动机的上限，避免无根据的“验证内心”结论。
+- **新增提交**：[因果、反事实及必要理由审计](../05-audit/BK3-COUNTERFACTUAL-EVIDENCE-BASING-AND-KAHN-HERMAN-ATTRIBUTION-2026.md)、[10情境16负例模型](../03-comparisons/BK3-COUNTERFACTUAL-BASING-EVIDENCE-PROTOCOL-2026.json)、`05-audit/validate_bk3_counterfactual_basing.py`、BK3论文正文§十六、HANDOFF/TODO及K-SEC-50文献再版出处增补。
+- **重要来源精准化**：Kahn2026注10直接指Herman1993第1章§3；该章与1981同题论文属于再收录关系，但本轮未取得1993正式全章页图。不可因同一动机分类即断言Herman接受Kahn仅许可行动之严义W。
+- **样例与纠错**：E03外在行为不变但理由变化、E04行政授权混杂令动作改变但非道德原因、E05重叠否决；E06/E07测试无显性反思与空洞言语；E09客观违义仍不满足Kahn的`C`；E10限制PLAN到MICRO的价值继承。均是**思想实验中的设定**，不是历史事实/真实人物实证。
+- **未通过门**：新两桥BK3_C5/C6 OPEN，旧四轮7/7、4/7、3/7、2/7覆盖不变，哲学独审0/7。AA4:393–400主试验未扩，1785初印及V008两侧原图没有新增影像证据。不启动GitHub Actions/CI，PR38 Draft不合并。
+
+
 ## 2026-10-31｜复合友情准则的动机角色与行动个体化：8例+12负例研究交付（作者侧）
 
 - 重新核对[AA4:400](https://korpora.org/kant/aa04/400.html)、[AA4:420n](https://korpora.org/kant/aa04/420.html)、[AA4:421](https://korpora.org/kant/aa04/421.html)可读D1文本，以及Kahn2026和Keeling2024出版社开放HTML相关论证。**没有阅读1785年初版实物图像，也没有新论文PDF页图等级提升**。
