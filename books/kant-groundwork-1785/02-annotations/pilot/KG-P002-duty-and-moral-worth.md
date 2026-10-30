@@ -301,3 +301,14 @@ Noller（2025）[出版社公开8页正式节选](https://assets.cambridge.org/9
 **方法的实质改变**：原案例中的`F=true`必须写成`STIPULATED_IN_THOUGHT_EXPERIMENT`或`INFERRED_WITH_RIVALS`，不可再把`OBSERVED_ACTION`（看见救人）、`SUBJECTIVE_REPORT`（他说出于义务）和`ACTUAL_DETERMINING_MAXIM`（内在真正决定根据）相互等同。Mandle利用商人**是否受声誉利益影响**的反事实及不同事实条件的行动支持或削弱准则归因，但强调**观察与自省都达不到纯动机的绝对确定性**。必须同时保留`NOT_CERTAIN≠NO_EVIDENCE`以及`NOT_CERTAIN≠NO_MORAL_WORTH`。
 
 **对James/Isserow/Kahn最重要的正面交叉**：同情首先让行动者`SALIENCE`（看见危难）不等于支持具体救援`BELIEF_JUSTIFICATION`，它又不等于义务法则`DECISIVE_GROUND`。即使相同外在援助，`DUTY_PRIMARY`与`SYMPATHY_DECISIVE`两种世界都可成立；案例若事先设定内在准则，可作**竞争价值理论条件判读**；若没有这样的设定，则不应假装通过动作读出准则。Kahn的`BK3`从善良意志到具体W价值传递仍须**独立哲学证明**；即使确认心理动机也不能证明G₂法则客观规范权威。P002继续候选、独立哲学0/7。
+
+
+## 2026-10-30 BK3价值派生论的实质纠错与论文级结论（非新增第五轮）
+
+已完成[可直接嵌入论文的《善良意志→特殊行动价值》章节候选](KG-P002-BK3-VALUE-TRANSMISSION-MANUSCRIPT.md)与[5案例竞争理论比较JSON](../../03-comparisons/KG-P002-BK3-VALUATION-COMPARISON.json)（后者作者侧纯JSON解析/唯一案例ID静态核对，**非完整仓库Python或Actions/CI**）。
+
+**纠正前轮潜在误导**：Kahn2026[正式§3](https://onlinelibrary.wiley.com/doi/full/10.1111/phin.70036)**明确提出**行动从义务出发是好意志原则的**体现/实例**，其价值**由好意志的无条件善派生**。因此旧审计把`BK3`称为“缺失的价值桥”若理解成“Kahn一句也没给价值传递理由”，则**不准确**。当前严格问题是`BK3_SCOPE`（纯许可过滤是否在此次动作的准则中实际生效）和`BK3_OBJECT`（准则中好意志之某方面的价值为何传给**整个被许可行动**的**同型特殊W**）；这些仍未被文本、逻辑和独立审稿完整证明。Kahn§1也区分主要义务/次要许可，而§3在客观合义`C`之外拒绝错误地出于义务而做错的行为有该特殊W；不能偷写`W_KAHN iff F`。
+
+**新增学术压力不是同义反例**：[Leonie Eichhorn 2026, *Philosophical Quarterly* 76(1):110–126](https://doi.org/10.1093/pq/pqae067)明确讨论**一个行动同时体现褒与贬的不同意志品质**，认为称赞与责难无需净额相抵。但她的`PW/BW`是质量意志/反应性赞责理论，不等于康德AA4:398严格`ächter moralischer Wert`；因此不能靠“混合褒贬可并存”证明Kahn的`W_KAHN`形式自相矛盾，只能要求解释具体`W`评价何种行动/准则的哪一方面。**该文只能以出版社多节检索正文阅读，未取得完整可分页正式PDF或Oxford完整稳定HTML**；已登记K-SEC-64。原[已全文读的Kleingeld2025方法论](../../03-comparisons/KLEINGELD-2025-FULLTEXT-REVIEW.md)只是本轮交叉调用、绝不重复算“新全文”。
+
+主译注中`GOOD_WILL`、`SPECIAL_W_KANT`、`GENERAL_PRAISE`、`BLAME`、`VIRTUE`继续分开，不预设任何现代作者的`iff`就是康德原句。P002 AA4:397–400、整批AA4:393–400、原四轮作者侧7/7、4/7、3/7、2/7及**独立哲学0/7**均不变；1785关键内页影像/V008两版印80影像仍未完成。
