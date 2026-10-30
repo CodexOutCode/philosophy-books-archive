@@ -10,7 +10,7 @@ DATA = Path(__file__).resolve().parent.parent / "03-comparisons" / "BK3-COUNTERF
 
 def validate(d):
     s=d["scope"]
-    assert d["schema_version"] == "1.7"
+    assert d["schema_version"] == "1.8"
     assert d["research_status"] == "AUTHOR_STUDY_OPEN"
     options=d["proof_target_protocol"]["options"]
     assert {x["id"] for x in options} == {"K_DEED","K_ACTION_QUA_MAXIM","K_END_WITHIN_PLAN"}
@@ -26,6 +26,34 @@ def validate(d):
     assert s["github_actions_ci_executed"] is False
     assert s["independent_philosophical_proofs_passed"] == 0
     assert s["proof_obligations_total"] == 7
+
+    wc=d["wood_value_categories_audit"]
+    assert wc["status"]=="SOURCE_PARTIAL_VISUAL_UPGRADE_NOT_COMPLETE_WOOD_CHAPTER"
+    assert wc["evaluated_action_unit_id"]==d["respect_necessity_and_basing_audit"]["action_unit_id"]=="WUNIT_U01"
+    assert wc["actual_maxim_id"]==d["respect_necessity_and_basing_audit"]["actual_maxim_id"]=="MAX_WUNIT_U01"
+    assert wc["verified_printed_pages"]==[13,14,15,16,17,18]
+    assert wc["preview_pdf_page_indices_zero_based"]==[29,30,31,32,33,34]
+    assert wc["complete_chapter_read"] is False
+    assert wc["acting_from_duty_section_1_5_read"] is False
+    assert wc["source_tier"]=="PAGEPLACE_OUP_TYPESET_BOOK_PREVIEW_PRINTED_13_18_DIRECT_VISUAL_AND_TEXT; ABSTRACT_ONLY_FOR_LATER_MOTIVE_CRITIQUE"
+    assert wc["source_page_scope"]["1_5"]=="BEGINS_PRINT_21_NOT_IN_PREVIEW"
+    vt=wc["moral_value_type_system"]
+    assert vt["special_W_WOOD"]=="A_DISTINCT_KIND_OF_MORAL_VALUE_NOT_A_CONTINUOUS_SCALE"
+    assert vt["special_W_KAHN_U01"]=="CONDITIONALLY_YES_C_AND_ACTUAL_SECONDARY_F_K_STIPULATED"
+    assert vt["special_W_HERMAN_U01"]=="NO_STRICT_W_FOR_MERELY_PERMITTED_WHOLE_VISIT_WITH_POSSIBLE_VIRTUE"
+    assert vt["merit_verdienst"]=="OPEN_NEEDS_MORE_THAN_PERMISSION_EG_BENEFIT_DIFFICULTY_NORMATIVE_STATUS"
+    assert vt["overall_action_moral_goodness"]=="NOT_IDENTIFIED_AS_ONE_COMPARABLE_NUMERIC_TOTAL"
+    aa={t["id"]:t for t in wc["assertions"]}
+    assert set(aa)=={"WOOD_W1","WOOD_W2","WOOD_W3","WOOD_W4","WOOD_W5"}
+    assert aa["WOOD_W5"]["verification"]=="PUBLISHER_ABSTRACT_NOT_SECTION_1_5_BODY"
+    assert aa["WOOD_W4"]["verification"]=="AUTHOR_TEXT_AND_PRINTED_PAGE_VISUAL; MS_PASSSAGE_NOT_INDEPENDENTLY_RECHECKED"
+    assert len(wc["inference_blocks"])==10
+    assert {x["id"] for x in wc["inference_blocks"]}=={f"WOOD_B{i:02}" for i in range(1,11)}
+    assert all(x["reject"] is True for x in wc["inference_blocks"])
+    assert wc["full_motive_theory_resolution"]=="OPEN_WOOD_2014_1_5_NOT_AVAILABLE_IN_THIS_PREVIEW"
+    assert wc["independently_accepted_philosophical_proofs"]==0
+    assert wc["independent_philosophical_acceptance"] is False
+
 
     rr=d["respect_necessity_and_basing_audit"]
     assert rr["status"]=="AUTHOR_SOURCE_READING_AND_DIALECTICAL_TEST_OPEN"
@@ -49,7 +77,11 @@ def validate(d):
     dist=rr["distinction_checks"]
     assert len(dist)==11 and all(v is True for v in dist.values())
     wood=rr["wood_2014"]
-    assert wood["source_tier"]=="OUP_PUBLISHER_ABSTRACT_ONLY_NOT_CHAPTER_FULL_TEXT"
+    assert wood["source_tier"]=="PRINTED_PP13_18_VISUALLY_VERIFIED_PAGEPLACE_PREVIEW_PLUS_OUP_ABSTRACT_FOR_REMAINDER"
+    assert wood["preview_printed_pages_checked"]=="13-18"
+    assert wood["preview_zero_based_pdf_pages"]==[29,30,31,32,33,34]
+    assert wood["source_scope_correction"]=="SOURCE_UPGRADE_ONLY_FOR_PP13_18; SECTION_1_5_PP21_PLUS_NOT_READ"
+    assert len(wood["newly_verified_claims"])==5
     assert wood["philosophical_details_unverified"] is True
     assert wood["not_direct_rebuttal_of_kahn_2026"] is True
     assert len(wood["abstract_warnings"])==2
@@ -339,7 +371,19 @@ def negative_tests(d):
         lambda z:z["respect_necessity_and_basing_audit"]["wood_2014"].update(source_tier="PUBLISHER_CHAPTER_FULL_TEXT_READ"),
         lambda z:z["respect_necessity_and_basing_audit"]["wood_2014"].update(not_direct_rebuttal_of_kahn_2026=False),
         lambda z:z["respect_necessity_and_basing_audit"]["forbidden_inferences"][0].update(reject=False),
-        lambda z:z["respect_necessity_and_basing_audit"].update(independent_philosophical_acceptance=True)
+        lambda z:z["respect_necessity_and_basing_audit"].update(independent_philosophical_acceptance=True),
+        lambda z:z["wood_value_categories_audit"].update(evaluated_action_unit_id="WUNIT_U02"),
+        lambda z:z["wood_value_categories_audit"].update(complete_chapter_read=True),
+        lambda z:z["wood_value_categories_audit"].update(acting_from_duty_section_1_5_read=True),
+        lambda z:z["wood_value_categories_audit"].update(verified_printed_pages=list(range(13,40))),
+        lambda z:z["wood_value_categories_audit"]["source_page_scope"].update({"1_5":"SECTION_BODY_READ"}),
+        lambda z:z["wood_value_categories_audit"]["moral_value_type_system"].update(merit_verdienst="MERIT_AUTO_YES_BECAUSE_PERMITTED"),
+        lambda z:z["wood_value_categories_audit"]["moral_value_type_system"].update(special_W_WOOD="A_NUMERIC_QUANTITY"),
+        lambda z:z["wood_value_categories_audit"]["assertions"][4].update(verification="WOOD_SECTION_1_5_FULL_TEXT_DIRECT"),
+        lambda z:z["wood_value_categories_audit"]["inference_blocks"][0].update(reject=False),
+        lambda z:z["wood_value_categories_audit"].update(full_motive_theory_resolution="HISTORICALLY_PROVEN"),
+        lambda z:z["wood_value_categories_audit"].update(independent_philosophical_acceptance=True),
+        lambda z:z["respect_necessity_and_basing_audit"]["wood_2014"].update(preview_printed_pages_checked="13-39")
     ]
     for mutate in mutations:
         sample=copy.deepcopy(d)
