@@ -778,7 +778,6 @@
     "study_status": "AUTHOR_CRITICAL_RECONSTRUCTION_NOT_INDEPENDENT_ACCEPTANCE",
     "worlds_are_real_observations": false,
     "objective_C_assumed_conditionally_not_proven_for_real_people": true,
-    "kakn_value_formula_exactly_this_is_kahn_thesis": "W_K iff C and F_K, with main/secondary motive as part of operative maxim",
     "premise_ledger": [
       {
         "id": "GW0",
@@ -985,6 +984,7 @@
     },
     "audit_md": "../05-audit/BK3-GOOD-WILL-TRANSMISSION-BEARER-LOCALITY-ISSEROW-2026.md",
     "proof_open": true,
-    "independent_philosophical_acceptance": false
+    "independent_philosophical_acceptance": false,
+    "kahn_value_formula_is_scholar_thesis": "W_K iff C and F_K, with main/secondary motive as part of operative maxim"
   }
 }
