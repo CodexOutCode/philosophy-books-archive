@@ -1,5 +1,13 @@
 # 验收与修订日志
 
+## 2026-10-30｜用AA4:407与Mandle2024把“实际动机不可见”设为所有P002情境的强制证据界限
+
+- **直接原典文本**：本轮阅读康德学院版德文[AA4:406.05–25](https://korpora.org/kant/aa04/406.html)、[407.01–16](https://korpora.org/kant/aa04/407.html)，后期[AA6:63.09–21](https://korpora.org/kant/aa06/063.html)及[AA6:392.20–34](https://korpora.org/kant/aa06/392.html)。第一部分主试验仍AA393–400；跨段AA406–407与后著AA6**不新增样本完成页数或1785原版D3**。
+- **新现代研究正文**：[Jon Mandle, “Maxims: Responsibility and Causal Laws,” *Kantian Review*29(1)(2024):1–18](https://www.cambridge.org/core/journals/kantian-review/article/maxims-responsibility-and-causal-laws/8CBAFBAD3236878341721ABCE6CABA87) Cambridge出版社**开放HTML完整可读**，实际查§1–5/结论相关部分；**出版社PDF打开超时，未目视期刊排版图**。Mandle在§3说明外在相同的商人行为可以出于正义或长期口碑，自我陈述/有限观察不足绝对定准则，多情境反事实可提高证据；§4–5强调多层准则和利益冲突时优先级。
+- **实质交付**：[哲学证据协议](../05-audit/AA4-406-407-MANDLE-2024-MAXIM-ATTRIBUTION-EPISTEMIC-PROTOCOL.md)和[成对案例卡](../02-annotations/pilot/KG-P002-MOTIVE-ATTRIBUTION-CASEBOOK.md)，保留`OBSERVED`、`STIPULATED`、`INFERRED_WITH_RIVALS`、`UNDETERMINED`等等级，严禁仅凭救助录像或主体自述写`ACTUAL_DUTY_MOTIVE_CERTAIN`。同情让人察觉需求不等于证据正当判断或真实法则决定；概念可分不代表心理可完全验证；不能因经验不确定反推W不存在或G₂无效。来源登记新编号K-SEC-63、K-PRI-32–34，不做无关源编号迁移。
+- **验收与CI真实状态**：旧七义务作者侧四轮7/7、4/7、3/7、2/7，**独立哲学0/7**；1785初版V003/004/005及V008双侧原图仍未取得，variant-register原值保留；只进行远端静态回读，未运行完整checkout脚本/Actions/CI，PR仍Draft且未合并。
+
+
 ## 2026-10-30｜康德1788/1797“情感辅助但不生成法则”一手文本＋James2024 Cambridge全文对抗
 
 - 实际直读康德学院版德文[AA5:118.09–23](https://korpora.org/kant/aa05/118.html)（**1788**）与[AA6:456.20–34](https://korpora.org/kant/aa06/456.html)、[AA6:457.01–04/24–35](https://korpora.org/kant/aa06/457.html)（**1797**）对应行号，并复核[AA4:400](https://korpora.org/kant/aa04/400.html)与401上下文。**没有核这些后期著作初印本影像，不能用于1785版D3**。
