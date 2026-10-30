@@ -10,7 +10,7 @@ DATA = Path(__file__).resolve().parent.parent / "03-comparisons" / "BK3-COUNTERF
 
 def validate(d):
     s=d["scope"]
-    assert d["schema_version"] == "1.5"
+    assert d["schema_version"] == "1.6"
     assert d["research_status"] == "AUTHOR_STUDY_OPEN"
     options=d["proof_target_protocol"]["options"]
     assert {x["id"] for x in options} == {"K_DEED","K_ACTION_QUA_MAXIM","K_END_WITHIN_PLAN"}
@@ -66,6 +66,31 @@ def validate(d):
     assert len(exclusion["forbidden_inferences"])==10
     assert all(x["reject"] is True for x in exclusion["forbidden_inferences"])
     assert exclusion["independent_philosophical_acceptance"] is False
+
+    syntactic=exclusion["syntactic_scope_guard"]
+    respect_unit=syntactic["respect_object_unit"]
+    duty_unit=syntactic["from_duty_unit"]
+    regression=syntactic["regressive_unit"]
+    candidate=syntactic["integrated_maxim_candidate"]
+    assert respect_unit["anchor"]=="AA4:400.25-29"
+    assert respect_unit["grammatical_predicate"]=="CAN_BE_OBJECT_OF_RESPECT_AND_COMMAND"
+    assert respect_unit["conclusion_does_not_directly_apply_to"]=="ALL_MERELY_PERMITTED_ACTIONS_HAVE_W"
+    assert duty_unit["anchor"]=="AA4:400.29-33"
+    assert duty_unit["conditional_antecedent"]=="ACTION_AUS_PFLICHT"
+    assert duty_unit["not_equivalent_to"]=="EVERY_ACTION_WITH_ACTUAL_PERMISSION_GATE_IS_AUS_PFLICHT"
+    assert regression["mathematical_direction"]=="AUS_PFLICHT_IMPLIES_FORMAL_DETERMINATION"
+    assert regression["cannot_reverse_to"]=="ANY_REAL_PERMISSION_GATE_IMPLIES_AUS_PFLICHT"
+    assert regression["screenshot_status"]=="REQUESTED_AND_FAILED_403_THIS_TURN"
+    assert candidate["same_action_unit"]==exclusion["eval_unit_id"]=="WUNIT_U01"
+    assert candidate["same_maxim"]==exclusion["actual_maxim_id"]=="MAX_WUNIT_U01"
+    assert candidate["whole_action_formal_ground"]=="OPEN_NOT_FOLLOWS_AUTOMATICALLY"
+    assert candidate["whole_action_strict_moral_worth"]=="THEORY_SPECIFIC_OPEN_HISTORICAL"
+    assert {b["id"] for b in syntactic["distinct_bridges"]}=={"BRIDGE_S","BRIDGE_V"}
+    assert all(b["status"]=="OPEN" for b in syntactic["distinct_bridges"])
+    assert len(syntactic["errors_to_reject"])==8
+    assert all(t["reject"] is True for t in syntactic["errors_to_reject"])
+    assert syntactic["independent_philosophical_acceptance"] is False
+
     assert exclusion["next_proof_obligation"]=="PROVE_OR_REFUTE_COMPATIBILITY_OF_AA400_EXCLUSION_OF_MATERIAL_INCENTIVES_WITH_KAHN_ACTUAL_SECONDARY_LIMIT_IN_SAME_MAXIM"
 
 
@@ -260,7 +285,16 @@ def negative_tests(d):
         lambda z:z["aa400_exclusion_selection_audit"]["respect_direction"].update(respect_can_have_motivational_role=False),
         lambda z:z["aa400_exclusion_selection_audit"]["respect_direction"].update(mere_self_report_respect_proves_law_ground=True),
         lambda z:z["aa400_exclusion_selection_audit"]["forbidden_inferences"][0].update(reject=False),
-        lambda z:z["aa400_exclusion_selection_audit"].update(independent_philosophical_acceptance=True)
+        lambda z:z["aa400_exclusion_selection_audit"].update(independent_philosophical_acceptance=True),
+        lambda z:z["aa400_exclusion_selection_audit"]["syntactic_scope_guard"]["respect_object_unit"].update(anchor="AA4:400.30-33"),
+        lambda z:z["aa400_exclusion_selection_audit"]["syntactic_scope_guard"]["respect_object_unit"].update(conclusion_does_not_directly_apply_to="EVERY_PERMITTED_DEED_HAS_W"),
+        lambda z:z["aa400_exclusion_selection_audit"]["syntactic_scope_guard"]["from_duty_unit"].update(conditional_antecedent="ANY_LAW_VETO"),
+        lambda z:z["aa400_exclusion_selection_audit"]["syntactic_scope_guard"]["regressive_unit"].update(mathematical_direction="ANY_LAW_GATE_IMPLIES_AUS_PFLICHT"),
+        lambda z:z["aa400_exclusion_selection_audit"]["syntactic_scope_guard"]["regressive_unit"].update(screenshot_status="VISUAL_PDF_PAGE_CONFIRMED"),
+        lambda z:z["aa400_exclusion_selection_audit"]["syntactic_scope_guard"]["integrated_maxim_candidate"].update(whole_action_formal_ground="PROVEN"),
+        lambda z:z["aa400_exclusion_selection_audit"]["syntactic_scope_guard"]["distinct_bridges"][0].update(status="PROVEN"),
+        lambda z:z["aa400_exclusion_selection_audit"]["syntactic_scope_guard"]["errors_to_reject"][0].update(reject=False),
+        lambda z:z["aa400_exclusion_selection_audit"]["syntactic_scope_guard"].update(independent_philosophical_acceptance=True)
     ]
     for mutate in mutations:
         sample=copy.deepcopy(d)
