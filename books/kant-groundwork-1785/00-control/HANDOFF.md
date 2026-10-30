@@ -1,5 +1,14 @@
 # 接手说明｜当前阶段
 
+## 2026-10-30 最新断点｜Isserow2019“受合理证据支持的胜任行动”+ 2020已发表多元动机论 + Sliwa2016知识条件
+
+- **实物原文回读（三篇新上游）**：[Isserow2019 White Rose作者接受稿](https://eprints.whiterose.ac.uk/id/eprint/135456/)PDF15数字页，相关§1–2、§4–5已读，索引**1/10/11目视**；[Isserow2020 White Rose作者接受稿](https://eprints.whiterose.ac.uk/id/eprint/167886/)PDF38数字页，§I/III/IV与正文Page30 `THE PLURALIST THESIS`已读，索引**5/17/30目视**；[Sliwa2016期刊原排版PDF（课程存档）](https://harjitbhogal.com/Flukes2024/Sliwa%202016%20-%20Moral%20worth%20and%20moral%20knowledge.pdf)PDF26页，Rightness Condition/moral testimony/Huck Finn段已读，索引**0/3/18目视**。全篇逐字/与终刊逐字对校**未**做。新增[专项详审](../05-audit/ISSEROW-2019-2020-SLIWA-2016-KAHN-2026-EPISTEMIC-WORTH-RECONSTRUCTION.md)，有八类测试与证据分层。
+- **两处必须承认的纠错**：**2019已提出**`nonaccidentality*`条件：`de dicto`或`de re`非工具性动机＋本次靠相关**得到合理证据支持的信念**胜任做对，**投硬币**例更早；**2020已发表**“**就动机而言**`de dicto∨de re`”的**包含式**多元动机理论，并以Schmuck Finn支持关心做对本身的独立意义。过去说Isserow直到2022仍“未发展出正面理论”/“只有空洞能力概念”，**不得再当当前结论**。不过2020没解决无条件成功从而不能化简成全面`W iff D∨R`。
+- **引入另一一手反方**：Sliwa2016坚持**关心做对+知道行动正确的认识—意欲结合**；可靠**道德证言**可能成知识，Huck误认为救Jim有罪时其**特别的具体行动W**不自动获得。她的knowledge不同于Isserow2019 internalist justified belief。Kahn2026§1把义务动机认作conative非cognitive，§2.5明确否认Herman式非偶然正确必要性，§3从好意志价值导W；茶叶是理论实质冲突，**非**其形式模型逻辑证明失败。真正要审`good will→action worth`的价值桥与“同一评价谓词”。
+- **持续未决**：Kant1785原版影像、V-008印80双方原版、Henson1979印41–54、各论文终刊对校与独立哲学审核；主KG-P002仍AA4:397–400，首批AA4:393–400和作者侧4轮7/7、4/7、3/7、2/7不变，独立0/7。PR#38 Draft，不运行Actions/CI、不合并，无需用户额外批准。
+
+
+
 
 ## 2026-10-30 最新断点｜Isserow2022注22的认识论反例：出于义务且做对，还要查行为正确性如何来自判断能力
 
