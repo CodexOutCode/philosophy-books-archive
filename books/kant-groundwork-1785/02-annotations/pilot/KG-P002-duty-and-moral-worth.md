@@ -325,3 +325,12 @@ Noller（2025）[出版社公开8页正式节选](https://assets.cambridge.org/9
 
 见[AA4:394/398/399–401原典逐行回读专题](../../05-audit/BK3-OBJECT-ACTION-QUA-MAXIM-AA399-401-VERSION-SENSITIVE-REASSESSMENT.md)以及[BK3拟发表正文§九](KG-P002-BK3-VALUE-TRANSMISSION-MANUSCRIPT.md)。[AA4:399.35–37](https://korpora.org/kant/aa04/399.html)主语直接为**出于义务的行动**，其价值明确定位于`Maxime`；[AA4:400.01–16](https://korpora.org/kant/aa04/400.html)又明确价值根据在`Princip des Wollens`而非行动结果；[AA4:398.07](https://korpora.org/kant/aa04/398.html)把`Maxime`的道德内容与行动价值相接。所以`BK3_OBJECT_GENERAL`应改记为**一般原典归属已获文本正证（仍非独立哲学评审）**，不再反复说“康德没讲价值怎么从准则传到行动”。**但康德限定的是`aus Pflicht`**；Kahn所主张“次要许可过滤即`aus Pflicht`”仍须正面解释AA4:400法则决定/排除倾向，`BK3_SCOPE_SECONDARY`依旧开放。
 新分`W(a|m)`作为“行动**按照某准则而实施**的道德价值”与孤立`MICRO`动作；不按茶杯、跨门槛次数重复累计特别价值。再分`SUCCESS`和`C`：[AA4:394.13–28](https://korpora.org/kant/aa04/394.html)说明未达成目的并不抹去尽责意志价值，**不是**说客观违义也必然有特殊W。新增[JSON v1.2七案例](../../03-comparisons/KG-P002-BK3-VALUATION-COMPARISON.json)、事后动机归属与事前规范选择的Reath解释分层。**学院版AA4:399显式`Maxime`句为1786已核单侧特征，1785同位置仅D1数字转录且缺这段增写**，不能将现代AA本倒灌入初版定稿；初版影像验收不变。
+
+
+## 2026-10-30 真正的BK3_SCOPE对抗：义务许可“必要理由”与法则“决定根据”并非无桥同义
+
+见[完整原典逐行反方论证](../../05-audit/BK3-SCOPE-SECONDARY-NECESSARY-REASON-VS-DETERMINING-GROUND-AA400.md)、[BK3正文§十](KG-P002-BK3-VALUE-TRANSMISSION-MANUSCRIPT.md)、[九案例机读比较v1.3](../../03-comparisons/KG-P002-BK3-VALUATION-COMPARISON.json)。Kahn2026§1**已明确**许可限制为本次计划准则的**必要实践理由**而非纯合法判定；本项目精细区分`P`（客观许可）、`R`（认可许可且在准则中实际起限制动机作用）、`G`（法则作为AA4:400对该行动的意志**决定根据**）。`R`不等于法则在所有被许可目的里**正面挑选**这一次动作；但`R`也绝非无因果作用，其高阶否决可真实治理计划，**不是因为当场没冲突就无义务动机**。
+
+康德[AA4:390.04–08](https://korpora.org/kant/aa04/390.html)区分`dem Gesetz gemäß`（合乎法则）与`um desselben willen`（为了法则）；[AA4:400.13–16/25–33](https://korpora.org/kant/aa04/400.html)真正强制“从义务时形式法则决定、质料原则被抽去，倾向在选择中不再决定”。如果友情等非道德欲望**仍是选择这项被允许目的的必要正面理由**，Kahn为何仍称整次行动为康德严义`aus Pflicht`？本报告给Kahn高阶计划最强回应，也给Herman1981将许可过滤和被许可行为本身特殊W分离的最强文本负担。没有证明任一方终局正确。
+
+**判别流程**：先论`C`和相关`due care`，再检查`R`是真实动机而非事后口头声明，再讨论法则究竟决定**准则优先级/可选集合**还是**本次目的/行动的最终根据**，最后才在严格价值对象下条件判W。真实行动`R/G`不可由外在录像确定；AA4:407认识限制依旧适用。P002继续工作稿，原研究首样本不扩、独立0/7、1785初印/V008页图未核。
