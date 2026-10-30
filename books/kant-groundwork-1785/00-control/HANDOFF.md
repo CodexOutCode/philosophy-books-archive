@@ -1,5 +1,14 @@
 # 接手说明｜当前阶段
 
+## 2026-10-30 最新研究断点｜AA4:400“排除倾向”发生在选择权衡中，Reath2006把内容与权威的未证桥分开
+
+- **本轮确实实读**：康德[AA4:400.25–33](https://korpora.org/kant/aa04/400.html)德文数字转录明确说法则可`überwiegt`（压倒倾向），或`wenigstens ... bei der Wahl ganz ausschließt`（至少把倾向从该次**选择的权衡**中完全排除），并强说出于义务的行为必须抽去倾向的**影响**；[AA4:401.03–16及敬重整脚注](https://korpora.org/kant/aa04/401.html)继续说法则表象是意志决定根据、敬重是法则对主体效果而非规范性原因。**不是**“情绪不存在”，也**不是**“任何有同情的行动都自动W”；是否容许协同因果/仅真实义务过滤仍要理论分辨。
+- **新增完整一手学者全文**：Andrews Reath [*The Categorical Imperative and Kant's Conception of Practical Rationality*](https://academic.oup.com/book/6528/chapter/150439738), Oxford UP2006 ch3 pp67–91，本轮实际读出版社可读全文§I–IV关键段，**未目视PDF/书影**。§II将AA4:400的敬重解释为**道德理由在实践权衡中的优先权并限制其它理由**；§I/§III明确区分“何种内容是正确的道德原则”与“道德原则何以对主体有真正权威”，且第一部分的特殊价值讨论是迈向FUL的中间步骤；只有普通道德意识认可权威，可能仍只是空概念！此区分与本仓G₁/G₂相关但不得宣称自动同构或G₂已通过。
+- **完成文件**：[AA4:400–401倾向/敬重/规范权威专题](../05-audit/AA4-400-401-NEIGUNG-EXCLUSION-REATH-2006-AUTHORITY-BRIDGE.md)、P002、397–400上一审计、SOURCE-REGISTER K-SEC-60/K-PRI-29、唯一TODO及验收日志均已同步；现有第四轮`OB-NEI-01…06`未证。继续研究方向：对`CAUSAL_SUPPORT`和`DECISIVE_REASON`给不同案例并审Wood强“现实自我约束必要”与Kahn强“二级许可特殊W”；对Reath§III还要追问普通道德意识的**主观权威认受**与`G₂`**客观权威**的桥究竟如何在第二/三部分得到证明。
+- **边界与保护**：原康德文本仅学院版D1数字转录，AA401是首批AA393–400外邻文，1785原版关键影像未读、V008双版印80仍D1；七项证明义务作者侧7/7、4/7、3/7、2/7，**独立哲学0/7**。PR#38保留Draft，未运行Actions/CI，不Ready、不合并；不需用户审批。
+
+
+
 ## 2026-10-30 最新实质断点｜AA4:397的对比论证不能直接当“实际阻碍必要式”，且1785 BSB IIIF仍未核内页
 
 - **新提交**：[KG-P002 AA4:397–400 原典逐行压测：Wood/Kahn的量词桥](../05-audit/KG-P002-AA397-400-CONTRAST-SELF-CONSTRAINT-VALUE-BRIDGE-2026.md)。直接复读AA学院版397.01–10、397.11–32、398.08–27、399.27–34、399–400第二命题及400.17–33第三命题。**精确区分**397.07–10“限制与阻碍通过对比使好意志更清晰显现”与Wood可能要的`W→ACTUAL_SELF_CONSTRAINT`：后者不是前者的形式后果，但Wood还能诉诸398.17–19和400.27–33强排倾向文本，所以并未自动被驳倒。Kahn`GW_VALUE∧MANIFESTS→SPECIAL_W`也需要被独立说明的`BK3`，尤其`PERMITTED_NEUTRAL`微动作有泛化风险；区分行善行为与一串更小子动作。
