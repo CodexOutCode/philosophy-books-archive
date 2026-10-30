@@ -10,6 +10,10 @@
 
 已交付[研究审计](../05-audit/BK3-COUNTERFACTUAL-EVIDENCE-BASING-AND-KAHN-HERMAN-ATTRIBUTION-2026.md)、[10思想实验与16无效推论](../03-comparisons/BK3-COUNTERFACTUAL-BASING-EVIDENCE-PROTOCOL-2026.json)及新静态校验器`05-audit/validate_bk3_counterfactual_basing.py`；按`ACTION_OUTCOME/REASON_BASIS/SECOND_ORDER_BASING/KANT_GROUND`四类证据拆分。新增**BK3_C5/C6仍OPEN**：Kahn的必要理由是裸动作还是带准则的行动？真实因果理由可以得到何种非确定性的经验支持？E03「动作相同但理由不同」、E04「行政授权混杂动作变化」与E05「多重禁令令but-for检验失灵」不能被同一推论规则粗暴合并。Kahn注10具体引Herman1993第1章§3（1981同题再收录）；Herman认可次要动机可以作为限制作用，**不等于**其认可Kahn对于一切仅被允许行为的W充要式。下一步针对行动个体化、重印原文和严义决定根据继续压力测试。**P002范围不扩，七义务作者侧原覆盖7/7、4/7、3/7、2/7、独立0/7；1785 D3和V008双边原图未核，Draft PR38不Ready/merge，不运行Actions/CI。**
 
+## 2026-10-31 原位纠偏｜Kahn必要理由与Keeling归属双门（已提交，哲学OPEN）
+
+已对[前次反事实10案例模型](../03-comparisons/BK3-COUNTERFACTUAL-BASING-EVIDENCE-PROTOCOL-2026.json)**原位升至v1.1而非扩增案例**：E03从「原因变化」降到「二阶类别评价未证，完整Keeling归属未证」，E05从「两个否决存在」严格分离“设定为真”和“从单一but-for测试推知为真”。[原典与现代论证勘误](../05-audit/BK3-NECESSARY-REASON-AND-SECOND-ORDER-HYBRID-CORRECTION-2026.md)补充Kahn必要理由三个未定行为个体化对象，`validate_bk3_counterfactual_basing.py`阻止不当提级。下一研究按第十七节审`K-DEED / K-ACTION-QUA-MAXIM / K-END-WITHIN-PLAN`的可观测性、Herman1993重印正文边界；不要以统计突变或文本同一性代替哲学审查。**BK3_C5/C6 OPEN、七义务独立0/7、1785初版和V008双边D3未核；不跑CI/Actions、不扩AA393–400试验、不Ready/merge。**
+
 |编号/优先级|问题与依赖|产物与验收|状态/证据/下一步|
 |---|---|---|---|
 |KG-00 P0|确定项目范围、目录、治理规则；继承《乌合之众》方法但不复制其分母|章程、目录、状态规则清楚；PR 通过审查|待发布；初始计划 PR #38，仍为 Draft|
