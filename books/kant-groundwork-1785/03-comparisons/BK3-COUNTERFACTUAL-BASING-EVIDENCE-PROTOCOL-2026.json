@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.3",
+  "schema_version": "1.4",
   "project": "kant-groundwork-1785",
   "scope": {
     "primary_pilot": "AA4:393-400",
@@ -768,5 +768,223 @@
       "isserow": "2022 university accepted manuscript, critical third interpretation"
     }
   },
-  "unit_locked_triple_valuation_audit": "../05-audit/BK3-SAME-ACTION-UNIT-TRIPLE-VALUATION-KAHN-HERMAN-KANT-2026.md"
+  "unit_locked_triple_valuation_audit": "../05-audit/BK3-SAME-ACTION-UNIT-TRIPLE-VALUATION-KAHN-HERMAN-KANT-2026.md",
+  "gw_value_transmission_audit": {
+    "version": "1.0",
+    "target_action_unit_id": "WUNIT_U01",
+    "target_actual_maxim_id": "MAX_WUNIT_U01",
+    "parent_comparison": "unit_locked_triple_valuation",
+    "semantic_scope": "SAME_ACTION_AS_WILLED_ONE_EVALUATION_BEARER",
+    "study_status": "AUTHOR_CRITICAL_RECONSTRUCTION_NOT_INDEPENDENT_ACCEPTANCE",
+    "worlds_are_real_observations": false,
+    "objective_C_assumed_conditionally_not_proven_for_real_people": true,
+    "kakn_value_formula_exactly_this_is_kahn_thesis": "W_K iff C and F_K, with main/secondary motive as part of operative maxim",
+    "premise_ledger": [
+      {
+        "id": "GW0",
+        "claim": "Good will alone is good without limitation",
+        "evidence": "KANT_AA4_393_D1",
+        "role": "TEXTUAL_PREMISE",
+        "author": "KANT",
+        "for_U01": "ACCEPT_AS_KAHN_STARTING_POINT",
+        "independent_philosophy": "UNSETTLED"
+      },
+      {
+        "id": "DUTY_PRIMARY_SECONDARY",
+        "claim": "Secondary duty recognition is actually operative as necessary limiting reason",
+        "evidence": "KAHN_2026_1",
+        "role": "INTERPRETIVE_DEFINITION_AND_STIPULATION",
+        "author": "KAHN",
+        "for_U01": "STIPULATED_TRUE",
+        "independent_philosophy": "UNSETTLED"
+      },
+      {
+        "id": "GOOD_WILL_INSTANCE_SCOPE",
+        "claim": "Action as willed with secondary law priority is a manifestation of good willing",
+        "evidence": "KAHN_2026_3",
+        "role": "AUTHOR_INTERPRETIVE_BRIDGE",
+        "author": "KAHN",
+        "for_U01": "KAHN_ASSERTS_HERMAN_DISPUTES_WORTH_SCOPE",
+        "independent_philosophy": "OPEN"
+      },
+      {
+        "id": "DERIVATIVE_VALUE_BEARER",
+        "claim": "Worth of this manifestation belongs to the entire morally permissible chosen positive action",
+        "evidence": "KAHN_2026_3_HERMAN_1993_CH1",
+        "role": "VALUATION_ATTRIBUTION_BRIDGE",
+        "author": "KAHN_RECONSTRUCTED_WITH_HERMAN_OBJECTION",
+        "for_U01": "DISPUTED",
+        "independent_philosophy": "OPEN"
+      },
+      {
+        "id": "OBJECTIVE_C",
+        "claim": "This specific whole action is objectively conforming with duty",
+        "evidence": "KAHN_2026_N3",
+        "role": "SEPARATE_NORMATIVE_GATE",
+        "author": "KAHN",
+        "for_U01": "STIPULATED_TRUE_NOT_EMPIRICALLY_VERIFIED",
+        "independent_philosophy": "REQUIRES_INDEPENDENT_NORMATIVE_REVIEW"
+      },
+      {
+        "id": "FROM_KAHN_TO_KANT",
+        "claim": "Kahn secondary motive is sufficient for the historical Kant AA400 strict formal determining ground",
+        "evidence": "KANT_AA4_400_KAHN_N54",
+        "role": "HISTORICAL_ATTRIBUTION_BRIDGE",
+        "author": "UNRESOLVED_EXEGETICAL",
+        "for_U01": "NOT_ESTABLISHED",
+        "independent_philosophy": "OPEN"
+      }
+    ],
+    "opponent_ledger": [
+      {
+        "id": "HERMAN_LOCAL_WORTH",
+        "targets": [
+          "GOOD_WILL_INSTANCE_SCOPE",
+          "DERIVATIVE_VALUE_BEARER"
+        ],
+        "strongest_objection": "Actual ethical gate can display virtue without making merely permissible positive friend visit itself an obligatory duty-grounded act",
+        "requires": "Keep permitting decision distinct from permitted whole action",
+        "not_claimed": "Gate is psychologically inert",
+        "source": "HERMAN_1993_CH1_PP16_17_N25_N26_THIRD_PARTY_OCR"
+      },
+      {
+        "id": "ISSEROW_NO_FILTER",
+        "targets": [
+          "DUTY_PRIMARY_SECONDARY",
+          "DERIVATIVE_VALUE_BEARER"
+        ],
+        "strongest_objection": "Direct competent caring responses may have genuine action worth without background permissibility filtering; why require secondary motive for ALL strict worth?",
+        "requires": "Distinguish no actual gate from dormant bodyguard and moral worth from other virtue",
+        "not_claimed": "A present gate always destroys worth",
+        "source": "ISSEROW_2022_ACCEPTED_MS_SECTION3"
+      },
+      {
+        "id": "ISSEROW_BODYGUARD",
+        "targets": [
+          "GOOD_WILL_INSTANCE_SCOPE"
+        ],
+        "strongest_objection": "A dormant guardian disposition may be too remote to explain this action token's worth",
+        "requires": "Do not infer this applies unchanged to Kahn's ACTUALLY OPERATIVE secondary motive",
+        "not_claimed": "Actual gate and dormant bodyguard are the same",
+        "source": "ISSEROW_2022_ACCEPTED_MS_SECTION4"
+      },
+      {
+        "id": "KAHN_STRONG_REPLY",
+        "targets": [
+          "GOOD_WILL_INSTANCE_SCOPE",
+          "DERIVATIVE_VALUE_BEARER"
+        ],
+        "strongest_objection": "This is one integrated maxim-governed act; the real duty gate is constitutive of the action-as-willed; valuing its moral law priority is not gratuitously transferring virtue from an external permission event",
+        "requires": "Still defend strict value of whole permissible act, not just assert identity",
+        "not_claimed": "Verbatim response in Kahn's own text",
+        "source": "AUTHOR_RECONSTRUCTION_BASED_ON_KAHN_2026_SECTION1_SECTION3"
+      },
+      {
+        "id": "KAHN_ANTI_NONACCIDENT",
+        "targets": [
+          "OBJECTIVE_C"
+        ],
+        "strongest_objection": "Duty motive can be mistaken; hence nonaccidental always-right reliability is neither Kahn's value basis nor entailed by the motive",
+        "requires": "Objective C separately; avoid strawman reliability rebuttal",
+        "not_claimed": "Objective conformity follows from belief",
+        "source": "KAHN_2026_SECTION2_5_SECTION3_NOTE3"
+      },
+      {
+        "id": "ISSEROW_COMPETENT_UPTAKE",
+        "targets": [
+          "DERIVATIVE_VALUE_BEARER"
+        ],
+        "strongest_objection": "Competent uptake of morally relevant concerns is another candidate explanation of action worth",
+        "requires": "2019 institutional abstract only as current newly checked material; 2022 accepted MS separately read",
+        "not_claimed": "This was fully proven by Isserow 2022 Section3",
+        "source": "ISSEROW_2019_INSTITUTIONAL_ABSTRACT_ONLY"
+      }
+    ],
+    "inferential_blocks": [
+      {
+        "id": "GW_B01",
+        "false_inference": "A real moral veto suffices for objective conformity",
+        "must_reject": true
+      },
+      {
+        "id": "GW_B02",
+        "false_inference": "A real moral veto alone proves that Kant AA400 law is determining ground of the whole optional act",
+        "must_reject": true
+      },
+      {
+        "id": "GW_B03",
+        "false_inference": "Herman denies a secondary duty filter is real or morally meaningful",
+        "must_reject": true
+      },
+      {
+        "id": "GW_B04",
+        "false_inference": "Kahn derives moral worth from guaranteed nonaccidental correct conduct",
+        "must_reject": true
+      },
+      {
+        "id": "GW_B05",
+        "false_inference": "Kahn did not offer a good-will-to-action-worth value bridge",
+        "must_reject": true
+      },
+      {
+        "id": "GW_B06",
+        "false_inference": "Non-accidentality objection conclusively refutes Kahn independent of his C predicate",
+        "must_reject": true
+      },
+      {
+        "id": "GW_B07",
+        "false_inference": "Whole action has derivative special worth in Kahn iff every micro act has independently additive W",
+        "must_reject": true
+      },
+      {
+        "id": "GW_B08",
+        "false_inference": "Isserow asserts any actual moral permissibility gate invariably destroys moral worth",
+        "must_reject": true
+      },
+      {
+        "id": "GW_B09",
+        "false_inference": "Dormant bodyguard and actually causally operative Kahn secondary motive are interchangeable",
+        "must_reject": true
+      },
+      {
+        "id": "GW_B10",
+        "false_inference": "Isserow's action worth conception and Kahn special W_K have been demonstrated identical in extension",
+        "must_reject": true
+      },
+      {
+        "id": "GW_B11",
+        "false_inference": "Kahn's conditionally valid U01 verdict verifies Kant historical exegesis or his necessary reason semantics",
+        "must_reject": true
+      },
+      {
+        "id": "GW_B12",
+        "false_inference": "Because Kahn does not argue for good will value in this paper, he does not argue for derivative action worth at all",
+        "must_reject": true
+      }
+    ],
+    "theory_verdicts": {
+      "kahn_U01": "W_K_CONDITIONAL_YES_UNDER_HIS_EXPLICIT_BRIDGES",
+      "herman_U01": "STRICT_W_H_NO_WITH_VIRTUE_POSSIBLE",
+      "isserow_U01": "DOES_NOT_CONDEMN_PRESENT_FILTER; CHALLENGES NECESSITY / EXPLANATORY_BREADTH",
+      "kant_aa400_U01": "OPEN_HISTORICAL_GROUND",
+      "status": "NO_UNIQUE_HISTORICAL_KANT_VERDICT"
+    },
+    "open_targets": [
+      "BK3_C1",
+      "BK3_SCOPE_SECONDARY",
+      "BK3_C5",
+      "BK3_C6"
+    ],
+    "research_sources": {
+      "AA393": "https://korpora.org/kant/aa04/393.html",
+      "AA400": "https://korpora.org/kant/aa04/400.html",
+      "KAHN2026": "https://onlinelibrary.wiley.com/doi/10.1111/phin.70036",
+      "HERMAN1993": "https://www.scribd.com/document/1065343901/Barbara-Herman-The-practice-of-moral-judgment-1993",
+      "ISSEROW2022": "https://eprints.whiterose.ac.uk/id/eprint/176150/3/%5Bppr%5D%20%5Bfinal%5D%20Doubts%20about%20duty%20as%20a%20secondary%20motive.pdf",
+      "ISSEROW2019_ABSTRACT": "https://researchportalplus.anu.edu.au/en/publications/moral-worth-and-doing-the-right-thing-by-accident/"
+    },
+    "audit_md": "../05-audit/BK3-GOOD-WILL-TRANSMISSION-BEARER-LOCALITY-ISSEROW-2026.md",
+    "proof_open": true,
+    "independent_philosophical_acceptance": false
+  }
 }
