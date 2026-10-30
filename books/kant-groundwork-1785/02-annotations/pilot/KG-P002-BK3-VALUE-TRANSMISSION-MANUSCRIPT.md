@@ -69,3 +69,10 @@ Leonie Eichhorn, “[Qualities of Will and Ambivalent Moral Worth](https://doi.o
 - `HISTORICAL_FIDELITY`：**OPEN**：183年后/现代学者的竞争解释须逐项对AA4:393/397–401及版别，尤其1785初版V003/004仍只有数字转录D1、1786相应印页已D3单侧；不能把Kahn的当代`iff`或Eichhorn赞责理论叫作康德1785本人充要式。
 
 **下一步可独立验收的内容条件**：给出1条使次要许可动作符合AA4:400强`Neigung`排除句的**非循环解释**，同时给出一条不把`PERMITTED_NEUTRAL`自动道德化的**行动个别化原则**，且不诉诸未经审的G₂客观规范权威。此轮仍**7项证明义务作者侧四轮7/7、4/7、3/7、2/7、独立哲学0/7**，PR#38持续Draft，不运行GH Actions/CI，不合并。
+
+
+## 八、2026-10-30 BK3非循环工作判据：实际许可过滤与行动尺度
+
+已直接读[Herman2019 Oxford原书印9–21节选](https://api.pageplace.de/preview/DT0400.9780192585219_A38614812/preview-9780192585219_A38614812.pdf)，实际截图核印9/12/15/20；未读印22–28。详见[完整专项](../../05-audit/BK3-ACTUAL-PERMISSION-FILTER-ACTION-INDIVIDUATION-HERMAN-2019-DUE-CARE.md)。本轮不是重复证明旧`BK3_STATED`：Kahn2026已明确提出价值从善良意志派生。现在对`BK3_SCOPE`给出三项本项目提案：`MAXIM_INTEGRATION`（道德许可限制在**此次计划**的准则里真实起作用）、`NORMATIVE_UPTAKE`（考虑相关承诺/人格/权利及原义务的价值，并影响计划/执行）、`CONTRASTIVE_GOVERNANCE`（在有关规范冲突时实际限制选择的可撤销证据）。**指标不是康德或Kahn原写的充要定理**；无当前显性冲突仍可能有稳定的真实法则优先动机，反事实支持不等于读心成功。
+**对象层次**：`PLAN/WHY`（为何探访）、`IMPLEMENTATION/HOW`（是否尊重对方时间/承诺/权利）、`MICRO/PHYSICAL`（本身无规范差异的茶杯颜色）。不能从整体准则含善良意志，**额外**给每个无关物理子动作独立累加同类W；也不能因为细节小便否认真正影响适当注意义务的履行方式具有道德相关性。
+**Herman2019新增强压力**：她认为“类型未被绝对禁止”不自动等于“本次情境无错”，其`due care`附属义务保护履约的价值。**Herman的次级注意义务≠Kahn的次要许可动机**，也不能把Herman`wrong`直接等同AA4:397`pflichtwidrig`。因此在Kahn`C∧F`测试之前应审`C`是否考虑了实际履行方式。**真正仍OPEN**：即使`ACTUAL_FILTER(plan)=true∧C(plan)=true`，为何整次被许可行动而非准则的道德约束方面有康德式特别W（`BK3_OBJECT`）？没有因本轮三项指标而完成独立哲学验收。
