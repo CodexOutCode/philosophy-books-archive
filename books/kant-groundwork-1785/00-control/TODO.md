@@ -207,3 +207,10 @@
 本项目新增三变量`P`客观许可、`R`许可在主体准则中为必要条件、`G`法则实际决定此次行动；现实帮助朋友的法则有**真实否决力**仍可能由友情**在被允许的活动里选择这次目标**；`R⇒G`不能在没有说明行动与准则层级时直接推。康德AA4:400的`alles materielle Princip entzogen`为Kahn特别严峻的文本负担；同时也不能仅从友情是正面理由推出法则的高阶约束不是真动机。**局部解释权重**偏向原典严义不自动扩及“仅次要动机”，但仍不是独立审稿判决。
 
 **下一独立审题**：让Kahn strongest回复`PLAN/WHY`高阶采纳准则由法则决定、友情只选择内容，并以400.13–16和401决定根据逐字追问“质料原则已抽去”的层级；用Herman1981/Isserow2022反方检“过滤真实→严义W”的充分/必要性。首样本AA393–400、七证明义务四轮7/7、4/7、3/7、2/7作者侧，独立0/7、1785和V008原版D3无升级、PR38 Draft、无Actions/CI。
+
+
+### 2026-10-30 实际执行｜AA4:400`ihm`所指与`wenn`条件性、新Velleman2012稿本影印
+
+新交付[AA4:400句法与Velleman2012实际读原作者论文稿的完整论证](../05-audit/AA4-400-DA-IHM-FORMAL-MATERIAL-DETERMINATION-VELLEMAN-2012.md)和[原创AA4:400.10–33中文逐词翻译卡](../02-annotations/pilot/KG-P002-AA400-DA-IHM-SYNTAX-TRANSLATION-CARD.md)；已同步[BK3正文§十一](../02-annotations/pilot/KG-P002-BK3-VALUE-TRANSMISSION-MANUSCRIPT.md)、[P002主注释](../02-annotations/pilot/KG-P002-duty-and-moral-worth.md)、[九案例JSON v1.4](../03-comparisons/KG-P002-BK3-VALUATION-COMPARISON.json)。**新原文结论**：`der Wille`及阳性`er`/`ihm`连贯，故`da ihm alles materielle Princip entzogen worden`是在条件句`wenn eine Handlung aus Pflicht geschieht`下讲**意志**决定原则而非欲望物理消失；400.19–21主动允许对效果有欲望，但400.25–33强调真正从义务要排除倾向**决定性影响**，`alles`不可削弱。**并不已证明Kahn2026次要许可W外延**。
+真正新增且直接目视的学者作者稿：Velleman2012 *Reading Kant’s Groundwork*, NYU大学馆藏31页PDF**索引3/6/9/12已截图**，本稿并非Routledge2012文集印343–359逐页核对；以`E`欲望作为理由有无充分原则认可，分开`P`客观许可、`R`真实许可限权、`G`形式法则决定意志。**反方文本难点**：友情即使服从高阶法则仍能给“为什么这次探访”的正面质料理由；若全部质料原则从意志被抽去，为什么这仍算`aus Pflicht`？强Kahn/强Herman各需解释。Kleingeld2025正式24页已由项目旧轮审读，重用不计新全文。
+下一可完成动作：构建对最强Kahn/Kleingeld/Velleman竞争解释的**完整准则层级、排倾向对象、评价行动单位**精确证据卡，必要时核早期/次级原文法则来源。**仍主样本AA393–400、原七证明四轮7/7、4/7、3/7、2/7作者侧，独立0/7；1785原印/V008未核；不运行Actions/CI、PR38 Draft未合并。**
