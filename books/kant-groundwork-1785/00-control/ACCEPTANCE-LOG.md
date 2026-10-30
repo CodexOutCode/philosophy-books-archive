@@ -1,5 +1,13 @@
 # 验收与修订日志
 
+## 2026-10-30｜AA4:400.33—401.02跨页完整准则与Keeling2024/Isserow2026新学术正文审计
+
+- **直接原典新定位**：AA4:400.29–33和401.01–02在线学院版德文**属同一完整Maxime句**，可见“即使损及所有倾向也遵法则”的**原则性优先**，不等于每次实际冲突；另AA401.11–16法则表象是真正决定根据。AA401为邻文、不是P002或首批AA393–400完成页，未核1785初印/该句1786图，版本D1不升级。
+- **首次在本项目实读两篇完整出版社可访问HTML相关正文**：Sophie Keeling2024 “[Responding to Second-Order Reasons](https://onlinelibrary.wiley.com/doi/full/10.1111/phpr.13069),” *PPR*109(3):799–818 §1–3及注23实际阅读；提出高阶理由对一阶理由的**真实因果支持**与行动者因高阶理由认为其类型**适当**，且直接提及二级动机过滤的一种可能解释，**非直接证明Kahn2026的康德严格W**。Jessica Isserow2026 “[De-Moralizing Friendship: Unfinished Business](https://onlinelibrary.wiley.com/doi/10.1111/phpe.70014),” *Philosophical Perspectives* **2026-09-06 Early View**，§2–4及结论直接读，区分友情内在/道德/总体理性规范理由及形成关系与关系内行动理由，**不提供最终印页码**；两篇期刊正式PDF均未逐页目视。来源登记K-SEC-67/68与原典跨页K-PRI-36唯一编号。
+- **实际写回**：[完整哲学与文本专项](../05-audit/AA4-400-401-CROSS-PAGE-MAXIM-KEELING-2024-ISSEROW-2026-SECOND-ORDER-BASING.md)、[BK3正文§十二](../02-annotations/pilot/KG-P002-BK3-VALUE-TRANSMISSION-MANUSCRIPT.md)、[P002主注](../02-annotations/pilot/KG-P002-duty-and-moral-worth.md)、[JSON九例v1.5](../03-comparisons/KG-P002-BK3-VALUATION-COMPARISON.json)，另旧审计与TODO/HANDOFF已同步。区分`ACTION_VETO`、`REASON_UPTAKE`、`KANT_DETERMINING_GROUND`，均非独立哲学验收通过。
+- **原状态冻结**：七义务四轮作者侧7/7、4/7、3/7、2/7，独立0/7；初版1785关键原印/V008双方原图未核，variant-register不更改；只通过远端回读和JavaScript JSON结构检查，**没运行完整checkout Python、GitHub Actions/CI**。PR38仍Draft、不Ready/merge。
+
+
 ## 2026-10-30｜AA4:400`ihm`的意志指称核读与Velleman2012实页图、译注卡、九案例JSON v1.4
 
 - **直接原文与语法**：[AA4:400.10–16/19–33](https://korpora.org/kant/aa04/400.html)学院版德文数字转录，确认`der Wille`及连续阳性`er`/与格`ihm`，`wenn eine Handlung aus Pflicht geschieht`限制语境，`da`给原因、`alles materielle Princip`不能改译为“所有欲望本体必须消失”。400.19可对效果有倾向，400.25–33但需排其在从义务选择中的决定作用；AA401仅邻文。**都是D1，绝非1785初版印页D3。**
