@@ -1,5 +1,15 @@
 # 接手说明｜当前阶段
 
+## 2026-10-30 最新断点｜AA4:400.33—401.02是跨页完整准则；Keeling2024证明不能合并“行为许可”与“二阶理由采纳”
+
+- **真实新原典定位**：本轮直接再读[AA4:400.29–33](https://korpora.org/kant/aa04/400.html)接[AA4:401.01–02](https://korpora.org/kant/aa04/401.html)的同一句：`mithin die Maxime, einem ... solchen Gesetze selbst mit Abbruch aller meiner Neigungen Folge zu leisten`——**即使损及倾向也遵法则**是该准则**所表达的决心**，不是每一次行动都有可观察的心理斗争。另以AA401.11–16法则表象决定意志作邻文控制；**AA401非首批AA393–400的新完成页、仅句法连贯阅读，仍D1数字转录，1785原印图未核**。这使Kahn高阶原则/没有现实冲突的模型有一定原典空间，却**没有**证成仅被许可访友均为康德`aus Pflicht`特别W。
+- **新现代作者原文研究，两篇均Wiley公开完整HTML可读（非PDF目视）**：(1) Sophie Keeling, “[Responding to Second-Order Reasons](https://onlinelibrary.wiley.com/doi/full/10.1111/phpr.13069),” *Philosophy and Phenomenological Research*109(3)(2024):799–818；本轮实读§1–3与**注23明确说次要道德动机可以用二阶理由来解释其一种可能机制**：高阶理由要确实影响一阶理由的实际采用，还要使主体认为这一理由种类恰当，非仅持有善良意向。(2) Jessica Isserow, “[De-Moralizing Friendship: Unfinished Business](https://onlinelibrary.wiley.com/doi/10.1111/phpe.70014),” *Philosophical Perspectives* **2026-09-06 Early View**，本轮实读§2–4，提出友谊的**部分**要求有非道德规范基础，某些道德违义行为可能总体理性可辩护，且区分**为何进入友谊关系**与**已在关系中为何珍惜/陪伴此人**。**两者都非康德原典见证，Keeling2024不可能是在答Kahn2026，Isserow2026规范域不同也不直接反证Kahn`C∧F`**。源号K-SEC-67/68；跨页定位K-PRI-36（旧康德文本新解释，非首次初版原页）。
+- **已实做**：[新跨页与两学者完整专题](../05-audit/AA4-400-401-CROSS-PAGE-MAXIM-KEELING-2024-ISSEROW-2026-SECOND-ORDER-BASING.md)、[BK3正文§十二](../02-annotations/pilot/KG-P002-BK3-VALUE-TRANSMISSION-MANUSCRIPT.md)、[P002主注](../02-annotations/pilot/KG-P002-duty-and-moral-worth.md)、[九案JSON v1.5](../03-comparisons/KG-P002-BK3-VALUATION-COMPARISON.json)、旧AA400/Velleman审计、唯一TODO/SOURCE-REGISTER/验收日志。两种不等价的高阶行为控制：`ACTION_VETO`**否决不允许的动作** vs `REASON_UPTAKE`**影响行动者依哪一阶理由行动**；两者均不自动等于`KANT_DETERMINING_GROUND`或严义W。Keeling的`SOR`针对理由、Kahn次要动机针对行为准许作为准则必要理由，不偷换。
+- **下一条须真实论证的窄桥**：对同一个友人探访案例，Kahn2026所说“道德许可在准则中是**必要**理由”究竟改变了**被选择的动作**，还是**行动者为何凭借友谊理由选择它**？能否根据AA400.33–401.02稳定反事实优先准则与401.11–16真实意志决定同时解释两者？应让Kahn/Herman/Keeling模型一例交锋，不把Keeling`credit`和AA4:398严格特殊W等同，不把Isserow友谊总体理性外部反例设为康德`C=true`。
+- **固定约束**：主AA393–400/P002397–400分母不扩，原七证明义务四轮7/7、4/7、3/7、2/7作者侧、**哲学独立0/7**；1785初版关键页/V008两侧原图仍未核，仅1786选页单侧D3；Draft PR38未合并，无GH Actions/CI。
+
+
+
 ## 2026-10-30 最新断点｜AA4:400`ihm`指Wille，非行动；Velleman2012一手作者稿PDF真实页图已核
 
 - **真正一手康德语法成果**：[完整原典和学者反方审计](../05-audit/AA4-400-DA-IHM-FORMAL-MATERIAL-DETERMINATION-VELLEMAN-2012.md)，其中直接核[AA4:400.10–16/19–33](https://korpora.org/kant/aa04/400.html)：**`der Wille`→阳性`er`与格`ihm`**决定“质料原则被抽去”的对象是**意志**；`wenn eine Handlung aus Pflicht geschieht`是条件，不可以误推所有合规动作；`da`说明因由，不是先消灭全部感情的时间程序。**同页400.19–21明确允许对行动效果有`Neigung`，而400.25–33又要求在真正出于义务的选择中排开倾向决定影响**；区别`MATERIAL_OBJECT_DESIRED`、`MATERIAL_REASON_SELECTING_PERMITTED_END`、`FORMAL_LAW_DETERMINING_WILL`。不得削弱原文`alles`为只排除“违法欲望”。
