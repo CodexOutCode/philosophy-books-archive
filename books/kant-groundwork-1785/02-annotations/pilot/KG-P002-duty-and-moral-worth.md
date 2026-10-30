@@ -347,3 +347,12 @@ Noller（2025）[出版社公开8页正式节选](https://assets.cambridge.org/9
 [新跨页原典/Keeling2024/Isserow2026完整研究](../../05-audit/AA4-400-401-CROSS-PAGE-MAXIM-KEELING-2024-ISSEROW-2026-SECOND-ORDER-BASING.md)复核[AA4:400.29–33](https://korpora.org/kant/aa04/400.html)接[AA4:401.01–02](https://korpora.org/kant/aa04/401.html)是一句完整的`Maxime`：“即使损及倾向仍遵法则”。**不应把AA4:400.33当成句子结束**，否则错过法则优先的准则内容；但401仍是邻文，不能扩大AA393–400分母。该句支持**稳定反事实优先**而不是必须实际心理冲突，不能因此直接得“仅许可友情行动严义W”。
 
 新实读Sophie Keeling2024 [Wiley开放HTML§3和注23](https://onlinelibrary.wiley.com/doi/full/10.1111/phpr.13069)提出高阶理由对一阶理由采纳的**实际影响＋理由类型适当性评价**；不同于Kahn2026“许可为准则必要限制”本身。审稿时应同时检查`ACTION_VETO`（受法则限制哪些行动）、`REASON_UPTAKE`（为什么觉得并且实际以友爱/体谅这一类理由行动）和`KANT_DETERMINING_GROUND`（法则在康德400/401严格意义上决定意志）三项，不能用第一项直接充当后两项的证据。新Isserow2026 [Wiley正式Early View全文](https://onlinelibrary.wiley.com/doi/10.1111/phpe.70014)将友情独立规范域与道德不同、朋友内部理由与维系关系的元理由分开，属**G₂规范权威背景争论**，不是Kahn`C∧F`反例；不要混同Isserow2022另外一篇研究。九案例v1.5已编码。原典仍D1、独立0/7。
+
+
+## 2026-10-31 BK3概念级纠错：质料的双重角色与“准则测试≠真实动机”
+
+见[AA400、402、421、436及Biondi2024全文新专项](../../05-audit/AA4-400-402-421-436-MATERIAL-GROUND-VS-MATTER-OF-MAXIM-BIONDI-2024.md)、[BK3论证正文§十三](KG-P002-BK3-VALUE-TRANSMISSION-MANUSCRIPT.md)及[九案例v1.6与八条负例](../../03-comparisons/KG-P002-BK3-VALUATION-COMPARISON.json)。**两种“质料”不可偷换**：AA400`materielle Triebfeder/Prinzip`指不能在真正出于义务时成为意志**最终决定根据**的经验诱因；AA436`Materie, nämlich einen Zweck`指每项准则都具有的**目的内容**。AA436还要求“理性存在者作为目的本身”限制任意目的。存在目的不等于感性质料当最后根据，排除感性质料最终根据也不等于准则不能有目的。**这同时驳斥“康德所有感情和目的均须消失”的粗读与“既有准则质料就必然给Kahn二级动机W”的反向偷推。**
+
+**真正在原典上继续推进的两层检验**：[AA402.16–35](https://korpora.org/kant/aa04/402.html)区分为防信誉受损而守诺与出于义务守诺，不能从外在同样履约推相同W；[AA421.06–08](https://korpora.org/kant/aa04/421.html)测试的是**完整准则**能否普遍化，不是仅动作外观通过就证明本次由义务决定。因此强制分`FULL_MAXIM_NORMATIVE_STATUS`与`ACTUAL_DUTY_DETERMINING_GROUND`，最后才看Kahn/Wood/Herman等各自的`W`。**不能无证宣称“纯自利守诺的完整准则本身已通过普遍立法测试”**；AA402只是确证两种理由和原理不同，需要分别测试。
+
+**新增学术正文阅读级别**：Biondi2024 *Kantian Review*29(4):527–549，之前**K-SEC-04只有摘要**；现在已确实打开并读Cambridge开放正式HTML §1–4有关正文，已经在**原登记卡更新阅读级**；并未获得正式期刊PDF页图，原书1785版仍未验。**Kahn次要许可动机是否也是康德严义`aus Pflicht`依旧OPEN**。首批AA393–400、P002397–400保持，独立0/7。
