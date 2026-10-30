@@ -587,7 +587,7 @@
 
 - [Kahn2026官方完整HTML脚注10](https://onlinelibrary.wiley.com/doi/full/10.1111/phin.70036)实际指向Barbara Herman, *The Practice of Moral Judgment* (1993), **chapter 1, section 3**，而不是引用另一位独立学者的另一套观点。
 - [Herman1993书目目录](https://books.google.com/books/about/The_Practice_of_Moral_Judgment.html?id=RzdYu_6TzZ8C)首章题名 *On the Value of Acting from the Motive of Duty*；[课程书目](https://jonnymcintosh.com/syllabuses/103/)指出Herman1981（*The Philosophical Review* 90(3):359–382）在1993该书中再收录。**只核书目/引文链，未取得1993正式印本全章图像，不能声称两个版本逐字同一。**
-- Herman1981一手文字的既有第三方连续转录已在上方K-SEC-50“更新”中记录为实际读到§I–IV，原刊图像仍未独审；**不回退旧阅读等级也不冒称出版社原页已看**。Kahn使用“次要限制”这一类型不等于Herman支持他对被许可动作本身严格W的扩展；保留具体解释争议。详见[因果与引用链审计](../05-audit/BK3-COUNTERFACTUAL-EVIDENCE-BASING-AND-KAHN-HERMAN-ATTRIBUTION-2026.md)。
+- Herman1981一手文字的既有第三方连续转录已在下方K-SEC-50“更新”中记录为实际读到§I–IV，原刊图像仍未独审；**不回退旧阅读等级也不冒称出版社原页已看**。Kahn使用“次要限制”这一类型不等于Herman支持他对被许可动作本身严格W的扩展；保留具体解释争议。详见[因果与引用链审计](../05-audit/BK3-COUNTERFACTUAL-EVIDENCE-BASING-AND-KAHN-HERMAN-ATTRIBUTION-2026.md)。
 
 
 ### K-SEC-50 更新｜Barbara Herman (1981) 连续正文阅读升级
