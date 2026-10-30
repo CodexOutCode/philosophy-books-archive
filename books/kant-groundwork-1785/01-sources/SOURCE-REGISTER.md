@@ -722,3 +722,11 @@
 - **本轮实际阅读等级**：出版商检索索引返回覆盖文章**引言、§II术语限制、§III多品质的Robin Hood/Carl/Idris案例、§IV Balance、§V Ambivalence及§VI结语**的连续正文段落（并非只看摘要）；但**直接打开Oxford HTML重定向到不可读CDN，未取得可按期刊印页完整逐行审的稳定页面、未目视PDF页图**。因此记录为**出版社长篇正文检索片段多节核读，不宣称完整正式17印页全文/图证已审**。
 - **原作者主张**：为同一次行动而获得的**称赞/责难资格**可同时反映该行动所体现的**值得赞许**和**值得责难**的不同意志品质。她批评把两者相减得到一个净评价的`Balance`方案，支持`Ambivalence`（行动者可能同时值得赞许和责难）。**原文明确限于quality-of-will关于`praise- and blameworthiness`的理论**，不是对康德1785`ächter moralischer Wert`同一谓词的定义，不可用这篇文章直接宣告Kahn2026形式充要式错误，也不等于对一切违法/违义行为自动奖励。
 - **本次真正研究用途**：对同一行为的`VALUABLE_ASPECT_OF_MAXIM`、`WHOLE_ACTION_SPECIAL_WORTH`、`PRAISEWORTHINESS`和`BLAMEWORTHINESS`分别给对象，并压测Kahn2026§3已明示的“善良意志→本次行动价值”的桥**适用范围**。见[可直接用于论文的中文论证稿](../02-annotations/pilot/KG-P002-BK3-VALUE-TRANSMISSION-MANUSCRIPT.md)及[五案例机读比较](../03-comparisons/KG-P002-BK3-VALUATION-COMPARISON.json)。**不要将既有已读Kleingeld2025全文当本批新增外部论文**。
+
+
+### K-SEC-65｜Barbara Herman2019《Being Prepared: From Duties to Motives》原书排版节选：关照义务与动机
+
+- Barbara Herman, “[Being Prepared: From Duties to Motives](https://doi.org/10.1093/oso/9780198846253.003.0001),” *Oxford Studies in Normative Ethics* vol.9 (ed. Mark Timmons), Oxford UP2019, **pp9–28**。[正式书籍预览PDF](https://api.pageplace.de/preview/DT0400.9780192585219_A38614812/preview-9780192585219_A38614812.pdf)。
+- **本轮真实实读印9–21**连续原排版正文（32页预览PDF零起索引19–31），**确实截图目视PDF索引19、22、25、30＝原印9、12、15、20**。**未取得印22–28，不得称整章20印页已核**，不向GitHub复制版权书影。
+- 真实学术论证：印9–10区分**作为行为类型的绝对禁止（impermissible）**与**具体情境/动机可能导致的道德错误（wrong）**，提出“非绝对禁止”仍可能在具体情境错误，而不把非绝对禁止=正当许可=特殊道德价值。印11–16的`due care`属于依原有义务保护价值而形成的**附属/次级注意义务**，并非单纯技术性完成动作；印19–21`system motive`将动机理解为组织注意、判断与实践的价值响应，而非每次必经历现实时刻的心理冲突。
+- **严禁同词偷换**：Herman2019的`secondary due-care duty`≠Kahn2026的`secondary duty motive`（义务准许作为实际限制性理由）。这些结论为[BK3本轮新审](../05-audit/BK3-ACTUAL-PERMISSION-FILTER-ACTION-INDIVIDUATION-HERMAN-2019-DUE-CARE.md)提供“行动方式/准则/评价对象”的学术反诘，但**不是**已经独立否定Kahn2026的特殊W理论，更不是康德1785初版原图。
