@@ -1,5 +1,15 @@
 # 接手说明｜当前阶段
 
+## 2026-10-31 最新接力｜Kahn§2.1敬重被激发与实际准则不同一，伍德2014官方反方
+
+- **本轮新读的非重复原作者论证**：从[Wiley Kahn2026 §2.1及注19–20](https://onlinelibrary.wiley.com/doi/full/10.1111/phin.70036)读到明确“主体表象某行动为必做或仅许可，会引出敬重动机，表象与动机有**必要综合联系**”，用于论证义务动机**始终可用**；§1仍要求动机**实际进入本次准则**且是`conative`而非只具`doxastic`许可知识。不能将`CAPABLE`或`RESPECT_ELICITED`等同`ACTUAL_BASING`。
+- **AA401n的严格证据上限**：[AA4:401长脚注](https://korpora.org/kant/aa04/401.html)说法则是敬重对象，敬重是**法则作用于主体的结果**而非法则产生的原因；但原文没有直接保证对**每个被允许动作的认知**就已经成为**该动作实际准则的行动原因**。新增`R0`许可认识、`R1`敬重被激发/可用、`R2`真实动机归属、`R3`AA400整项严义决定根据、`R4`整项派生特殊W五层，四次迁移不得一键通关。`R0→R1`是Kahn的正面解释性主张，不称他没论证；`R1→R2`不是每次必然。**原U01中R2是真值设例，不能通过认识层缺证把旧设例重写为无真实限制**，而`R2→R3/4`历史解释仍OPEN。
+- **新增正当学术反方但须守来源等级**：[Wood2014 *Moral Worth, Merit, and Acting from Duty* OUP官方章摘要](https://academic.oup.com/book/11801/chapter-abstract/160864001)明确反对「严格W=一切伦理价值」和「从义务就是在混合动机里让道德动机优先」。**未读其章节正文，也非Wood2014直接回复Kahn2026**；不能杜撰细节。AA398同情/义务区分、AA399实践之爱/感情之爱本轮重核D1：共在≠实际决定。
+- **实际提交**：[最新审计](../05-audit/BK3-RESPECT-ELICITATION-LAW-REPRESENTATION-WOOD-2014-COUNTERREADING-2026.md)、P002论文**第二十三节**、[旧模型v1.7](../03-comparisons/BK3-COUNTERFACTUAL-BASING-EVIDENCE-PROTOCOL-2026.json)只追加同U01五阶段/四桥/12负推论、离线结构守卫、SOURCE-REGISTER K-SEC-73、TODO/验收记录。旧E10/A4/U5数目及准则ID均不变。
+- **下一自然工作**：拿Kahn§2.1的“认识许可⇒激发敬重”作为可质询的**心理必然性/历史归属桥**，优先核Wood2014章节正式文本或更直接现代反方，而非重复十组陪友场景；在AA4:400`aus Pflicht`量词内继续论证实际义务动机与整项形式根据的关系。
+- **恒定红线**：AA4:393–400主样本不扩、AA401仅数字D1跨段；1785初版/V008双边D3未见，哲学独审**0/7**；PR#38 Draft不合并，不运行GitHub Actions/CI。
+
+
 ## 2026-10-31 当前接力｜AA400语法作用域与逆溯必要条件实质勘误
 
 - **原文核心纠偏**：[AA4:400.25–29](https://korpora.org/kant/aa04/400.html) `Nur das ... kann ein Gegenstand der Achtung ... sein`是**敬重对象/法则权威**的句法单位，其`wenigstens ... bei der Wahl ganz ausschließt`不可不经桥直接指派“所有被许可行动皆有W”；**29–33**另起`Nun soll eine Handlung aus Pflicht`，将严格抽离倾向的判断明确限制在**出于义务的行动**；13–16亦有`wenn eine Handlung aus Pflicht geschieht`的条件前件。P002旧§二十一已原位纠偏，新**§二十二**完整解释。
