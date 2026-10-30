@@ -1,5 +1,10 @@
 # 唯一长期 TODO｜《道德形而上学奠基》
 
+## 2026-10-31 AA400作用域勘误／逆溯必要条件反向推理（作者侧完成，核心桥OPEN）
+
+已[提交新报告](../05-audit/BK3-AA400-SCOPE-KLEINGELD-REGRESSIVE-NECESSITY-KAHN-SUFFICIENCY-2026.md)，并**修改**P002 §二十一可能过宽的“选择时排除”表述、**续写§二十二**：AA400.25–29先定义法则有资格成为**敬重对象/命令**；29–33再对**出于义务的行动**说严格抽离倾向；13–16也是带`aus Pflicht`前件的条件句，不得将「法则真实限制」倒推为「整个仅允许行动的严格W」。复核仓库早已全文读过的Kleingeld2025逆溯方法，说明只获**必要条件**，不能倒用作**充分条件**；该PDF截图本轮403，未升图像证据等级。[v1.6同U01](../03-comparisons/BK3-COUNTERFACTUAL-BASING-EVIDENCE-PROTOCOL-2026.json)添`BRIDGE_S`与`BRIDGE_V`分立的机器可核开放义务和8项误证拒绝，不增加E/A/U案例。**下一项**：论证AA400`alles materielle Princip entzogen`与`ganz absondern`中「排除全部积极友爱择取」vs「排除与最终法则权威竞争」的文本证据。独立哲学0/7、1785初印/V008两版D3未核；PR38 Draft不merge、不Actions/CI。
+
+
 ## 2026-10-31 AA400选择时排除倾向｜文本压力已交付，核心历史解释仍OPEN
 
 已实际核[AA400.10–16、25–33](https://korpora.org/kant/aa04/400.html)强语句`alles materielle Princip entzogen`和`wenigstens ... bei der Wahl ganz ausschließt`，并核[AA401.11–16/n](https://korpora.org/kant/aa04/401.html)敬重作为**法则对主体的效果**，不能把意志决定根据替换成自称有敬重感。新增[严格文本审计](../05-audit/BK3-AA400-NEGATIVE-EXCLUSION-VS-POSITIVE-DETERMINATION-2026.md)，主论文**§二十一**，原模型[升v1.5](../03-comparisons/BK3-COUNTERFACTUAL-BASING-EVIDENCE-PROTOCOL-2026.json)，旧U01同一行动的`L0`法则筛选、`L1`友情在许可a/b中择a、`L2`实际统一准则三层分析，原E01–10/A01–04/U01–05数目不扩，新增10拒绝性推论和离线守卫。**结果：L0法则真实不推出整项U01在AA400严格决定根据，L1法律无法区分a/b也不推出L0虚假。**下一步以AA400.15–16和25–33的逐词范围作Kahn `SECONDARY`解释的证成或反证，需要独立哲学盲审；`BK3_C1/SCOPE_SECONDARY/C5/C6`仍OPEN，七义务独验0/7，1785初版/V008原印双边D3未核，Draft PR38不Ready/merge，不运行Actions/CI。
