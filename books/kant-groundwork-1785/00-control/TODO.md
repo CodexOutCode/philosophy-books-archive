@@ -119,3 +119,7 @@
 真正打开并目视[Isserow2022利兹大学作者接受稿](https://eprints.whiterose.ac.uk/id/eprint/176150/)PDF**零基索引21/22**，其正文Page21/33**注22**明确提出：一个行动真实出于义务，判断其正确却来自**茶叶占卜**，即使做对仍可能是道德认知上的巧合。故`C`客观合义、`F`有效义务动机尚不足以由**Isserow的成就型理论**推`M_COMPETENCE`；须独立检查`B_CONTENT/B_METHOD`、何种正当性相关特征真正引导此行为。[新增详细对抗审计](../05-audit/ISSEROW-2022-EPISTEMIC-PROVENANCE-MORAL-ACHIEVEMENT-2026.md)，含六个分类思想实验、Kahn2026 iff的最强反方，以及真诚误判和可归责分离；这不是对Kahn`C∧F→W`形式推论的逻辑证伪。Henson1979 JSTOR只独立可核原刊印39–40、第41–54页仍未读全；[Heitman2025硕士论文](https://scholarworks.uark.edu/etd/5844/)只读官方摘要，论文下载403。
 
 **下个实质审题**：Kahn能否排除“茶叶义务信念”而不暗中增加认识方法条件？Isserow如何避免“相关能力”的定义循环？坏意向但本次真有相关理由的价值何以区别Bader的Gesinnung？主KG-P002仍AA4:397–400，七项证明义务作者侧覆盖**7/7、4/7、3/7、2/7**、独立验收**0/7**，初版影像与V-008仍阻塞；不执行CI/Actions、不自动Ready/合并。
+
+### 静态来源编号债（2026-10-30发现，不阻断当前哲学研究）
+
+从GitHub远端读取SOURCE-REGISTER正文后，确认**已有**五组不同来源共享的编号：`K-PRI-15`、`K-PRI-22`、`K-SEC-35`、`K-SEC-36`、`K-SEC-37`。其具体含义与修复边界已登记[HANDOFF](HANDOFF.md)，**不因新研究而立即改原编号**，以免旧JSON/文档引用悬空。新论证引用作者/年份/论文及权威URL，避免只写易歧义ID。若后续清理须先跨文件引用图与局部静态回归；不运行Actions/CI。
