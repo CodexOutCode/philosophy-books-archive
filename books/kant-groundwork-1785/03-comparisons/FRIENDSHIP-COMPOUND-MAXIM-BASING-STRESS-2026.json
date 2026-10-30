@@ -1,0 +1,364 @@
+{
+  "schema_version": "1.0",
+  "project": "kant-groundwork-1785",
+  "topic": "BK3 same-compound-friendship-maxim motivation role stress",
+  "status": "AUTHOR_SIDE_OPEN_NOT_INDEPENDENTLY_ACCEPTED",
+  "scope": {
+    "primary_pilot": "AA4:393-400 / KG-P002 AA4:397-400",
+    "external_controls": [
+      "AA4:401",
+      "AA4:420n",
+      "AA4:421",
+      "AA4:427"
+    ],
+    "facsimile_1785_new_evidence": false,
+    "variant_v008_two_sided_d3": false,
+    "independent_proof_obligations_accepted": "0/7",
+    "ci_or_actions_executed": false
+  },
+  "thesis": "Same maxim text and outward deed do not establish same actually operative maximal candidate. Each N/D join must bind same concrete actual_maxim_id, while actual gate, second-order uptake, objective C and Kantian final ground remain separate.",
+  "id_protocol": {
+    "maxim_template_id": "shared linguistic and action-policy skeleton, not evidence of actual motive identity",
+    "actual_maxim_id": "unique motive-bearing candidate within each scenario; N/D must refer to this same ID",
+    "action_token_id": "individuated action; PLAN vs MICRO must not be silently conflated"
+  },
+  "scenarios": [
+    {
+      "maxim_template_id": "FRIEND_VISIT_IF_MORALLY_PERMITTED_V1",
+      "outward_action": "Respectful friend visit / outwardly comparable conduct",
+      "normative_target": "Complete maxim, not outward deed only",
+      "epistemic_level": "STIPULATED_THEORY_CASE_NOT_EMPIRICAL",
+      "id": "F01",
+      "actual_maxim_id": "MV_FRIEND_LIVE_GATE_UPTAKE",
+      "action_token_id": "A_F01",
+      "normative_review": {
+        "maxim_id": "MV_FRIEND_LIVE_GATE_UPTAKE",
+        "objective_conformity": "C_TRUE_STIPULATED",
+        "scope": "review full concrete maxim and relevant duties; never outward deed only"
+      },
+      "motive_review": {
+        "maxim_id": "MV_FRIEND_LIVE_GATE_UPTAKE",
+        "gate": "LIVE_STIPULATED",
+        "second_order_reason_uptake": "ACTIVE_STIPULATED",
+        "kant_aa400_determining_ground": "UNSETTLED_STRICT_KANT_GROUND"
+      },
+      "theory_verdicts": {
+        "kahn_2026": "YES_IF_KAHN_F_SECONDARY_AND_C",
+        "herman_1981": "DO_NOT_INFER_PERMITTED_ACT_STRICT_W",
+        "bader_2026": "OPEN"
+      },
+      "interpretation": "Active gate can constrain plan while affection chooses permitted end; Kahn/Herman diverge.",
+      "philosophical_independent_acceptance": false
+    },
+    {
+      "maxim_template_id": "FRIEND_VISIT_IF_MORALLY_PERMITTED_V1",
+      "outward_action": "Respectful friend visit / outwardly comparable conduct",
+      "normative_target": "Complete maxim, not outward deed only",
+      "epistemic_level": "STIPULATED_THEORY_CASE_NOT_EMPIRICAL",
+      "id": "F02",
+      "actual_maxim_id": "MV_IMAGE_ONLY_NO_GATE",
+      "action_token_id": "A_F02",
+      "normative_review": {
+        "maxim_id": "MV_IMAGE_ONLY_NO_GATE",
+        "objective_conformity": "C_TRUE_STIPULATED",
+        "scope": "review full concrete maxim and relevant duties; never outward deed only"
+      },
+      "motive_review": {
+        "maxim_id": "MV_IMAGE_ONLY_NO_GATE",
+        "gate": "NONE_STIPULATED",
+        "second_order_reason_uptake": "NONE_STIPULATED",
+        "kant_aa400_determining_ground": "NO_DUTY_GROUND_STIPULATED"
+      },
+      "theory_verdicts": {
+        "kahn_2026": "NO_F_KAHN_THEREFORE_NO_W_KAHN",
+        "herman_1981": "NOT_ESTABLISHED",
+        "bader_2026": "NOT_ESTABLISHED"
+      },
+      "interpretation": "Same public visit from reputation alone; permission is merely observer-level description.",
+      "philosophical_independent_acceptance": false
+    },
+    {
+      "maxim_template_id": "FRIEND_VISIT_IF_MORALLY_PERMITTED_V1",
+      "outward_action": "Respectful friend visit / outwardly comparable conduct",
+      "normative_target": "Complete maxim, not outward deed only",
+      "epistemic_level": "STIPULATED_THEORY_CASE_NOT_EMPIRICAL",
+      "id": "F03",
+      "actual_maxim_id": "MV_GATE_ONLY_POSTHOC_CLAIM",
+      "action_token_id": "A_F03",
+      "normative_review": {
+        "maxim_id": "MV_GATE_ONLY_POSTHOC_CLAIM",
+        "objective_conformity": "C_TRUE_STIPULATED",
+        "scope": "review full concrete maxim and relevant duties; never outward deed only"
+      },
+      "motive_review": {
+        "maxim_id": "MV_GATE_ONLY_POSTHOC_CLAIM",
+        "gate": "UNKNOWN",
+        "second_order_reason_uptake": "UNKNOWN",
+        "kant_aa400_determining_ground": "UNKNOWN"
+      },
+      "theory_verdicts": {
+        "kahn_2026": "UNDETERMINED_F_KAHN",
+        "herman_1981": "UNDETERMINED",
+        "bader_2026": "UNDETERMINED"
+      },
+      "interpretation": "Counterfactual self-report of respect for permission cannot establish operative motive.",
+      "philosophical_independent_acceptance": false
+    },
+    {
+      "maxim_template_id": "FRIEND_VISIT_IF_MORALLY_PERMITTED_V1",
+      "outward_action": "Respectful friend visit / outwardly comparable conduct",
+      "normative_target": "Complete maxim, not outward deed only",
+      "epistemic_level": "STIPULATED_THEORY_CASE_NOT_EMPIRICAL",
+      "id": "F04",
+      "actual_maxim_id": "MV_GATE_WITHOUT_SHOWN_UPTAKE",
+      "action_token_id": "A_F04",
+      "normative_review": {
+        "maxim_id": "MV_GATE_WITHOUT_SHOWN_UPTAKE",
+        "objective_conformity": "C_TRUE_STIPULATED",
+        "scope": "review full concrete maxim and relevant duties; never outward deed only"
+      },
+      "motive_review": {
+        "maxim_id": "MV_GATE_WITHOUT_SHOWN_UPTAKE",
+        "gate": "LIVE_STIPULATED",
+        "second_order_reason_uptake": "NOT_ESTABLISHED",
+        "kant_aa400_determining_ground": "UNKNOWN"
+      },
+      "theory_verdicts": {
+        "kahn_2026": "CONDITIONAL_KAHN_IF_ACTUAL_SECONDARY_F",
+        "herman_1981": "NO_AUTOMATIC_PERMITTED_ACT_W",
+        "bader_2026": "OPEN"
+      },
+      "interpretation": "Real exclusionary filter does not prove Keeling-style positive reason-kind uptake.",
+      "philosophical_independent_acceptance": false
+    },
+    {
+      "maxim_template_id": "FRIEND_VISIT_IF_MORALLY_PERMITTED_V1",
+      "outward_action": "Respectful friend visit / outwardly comparable conduct",
+      "normative_target": "Complete maxim, not outward deed only",
+      "epistemic_level": "STIPULATED_THEORY_CASE_NOT_EMPIRICAL",
+      "id": "F05",
+      "actual_maxim_id": "MV_GATE_PLUS_CAUSAL_REASON_KIND",
+      "action_token_id": "A_F05",
+      "normative_review": {
+        "maxim_id": "MV_GATE_PLUS_CAUSAL_REASON_KIND",
+        "objective_conformity": "C_TRUE_STIPULATED",
+        "scope": "review full concrete maxim and relevant duties; never outward deed only"
+      },
+      "motive_review": {
+        "maxim_id": "MV_GATE_PLUS_CAUSAL_REASON_KIND",
+        "gate": "LIVE_STIPULATED",
+        "second_order_reason_uptake": "ACTIVE_STIPULATED",
+        "kant_aa400_determining_ground": "UNKNOWN"
+      },
+      "theory_verdicts": {
+        "kahn_2026": "CONDITIONAL_KAHN_IF_SECONDARY_F",
+        "herman_1981": "NO_AUTOMATIC_PERMITTED_ACT_W",
+        "bader_2026": "OPEN"
+      },
+      "interpretation": "Even a real second-order basing link does not settle Kant AA400 ground.",
+      "philosophical_independent_acceptance": false
+    },
+    {
+      "maxim_template_id": "FRIEND_VISIT_IF_MORALLY_PERMITTED_V1",
+      "outward_action": "Respectful friend visit / outwardly comparable conduct",
+      "normative_target": "Complete maxim, not outward deed only",
+      "epistemic_level": "STIPULATED_THEORY_CASE_NOT_EMPIRICAL",
+      "id": "F06",
+      "actual_maxim_id": "MV_MISTAKEN_PERMISSION_WITH_HARM",
+      "action_token_id": "A_F06",
+      "normative_review": {
+        "maxim_id": "MV_MISTAKEN_PERMISSION_WITH_HARM",
+        "objective_conformity": "C_FALSE_STIPULATED",
+        "scope": "review full concrete maxim and relevant duties; never outward deed only"
+      },
+      "motive_review": {
+        "maxim_id": "MV_MISTAKEN_PERMISSION_WITH_HARM",
+        "gate": "LIVE_SUBJECTIVE_STIPULATED",
+        "second_order_reason_uptake": "PUTATIVE_ACTIVE_STIPULATED",
+        "kant_aa400_determining_ground": "SUBJECTIVE_NOT_OBJECTIVE"
+      },
+      "theory_verdicts": {
+        "kahn_2026": "NO_W_KAHN_DUE_TO_NOT_C",
+        "herman_1981": "INDEPENDENTLY_OPEN",
+        "bader_2026": "INDEPENDENTLY_OPEN"
+      },
+      "interpretation": "A wrongful action cannot pass Kahn objective C gate by sincere permission belief.",
+      "philosophical_independent_acceptance": false
+    },
+    {
+      "maxim_template_id": "FRIEND_VISIT_IF_MORALLY_PERMITTED_V1",
+      "outward_action": "Respectful friend visit / outwardly comparable conduct",
+      "normative_target": "Complete maxim, not outward deed only",
+      "epistemic_level": "STIPULATED_THEORY_CASE_NOT_EMPIRICAL",
+      "id": "F07",
+      "actual_maxim_id": "MV_LIVE_GATE_BAD_BASIC_DISPOSITION",
+      "action_token_id": "A_F07",
+      "normative_review": {
+        "maxim_id": "MV_LIVE_GATE_BAD_BASIC_DISPOSITION",
+        "objective_conformity": "C_TRUE_STIPULATED",
+        "scope": "review full concrete maxim and relevant duties; never outward deed only"
+      },
+      "motive_review": {
+        "maxim_id": "MV_LIVE_GATE_BAD_BASIC_DISPOSITION",
+        "gate": "LIVE_STIPULATED",
+        "second_order_reason_uptake": "ACTIVE_STIPULATED",
+        "kant_aa400_determining_ground": "DISPUTED_RELATION_TO_GESINNUNG"
+      },
+      "theory_verdicts": {
+        "kahn_2026": "CONDITIONAL_YES_IN_KAHN_MODEL",
+        "herman_1981": "OPEN_FOR_PERMITTED_ACT",
+        "bader_2026": "BAD_GESINNUNG_COUNTERPRESSURE"
+      },
+      "interpretation": "Conflict with Bader about fundamental self-interested disposition is preserved.",
+      "philosophical_independent_acceptance": false
+    },
+    {
+      "maxim_template_id": "FRIEND_VISIT_IF_MORALLY_PERMITTED_V1",
+      "outward_action": "Respectful friend visit / outwardly comparable conduct",
+      "normative_target": "Complete maxim, not outward deed only",
+      "epistemic_level": "STIPULATED_THEORY_CASE_NOT_EMPIRICAL",
+      "id": "F08",
+      "actual_maxim_id": "MV_PLAN_GATE_MICRO_CUP_CHOICE",
+      "action_token_id": "A_F08",
+      "normative_review": {
+        "maxim_id": "MV_PLAN_GATE_MICRO_CUP_CHOICE",
+        "objective_conformity": "PLAN_C_TRUE_MICRO_UNDETERMINED",
+        "scope": "review full concrete maxim and relevant duties; never outward deed only"
+      },
+      "motive_review": {
+        "maxim_id": "MV_PLAN_GATE_MICRO_CUP_CHOICE",
+        "gate": "PLAN_ONLY_STIPULATED",
+        "second_order_reason_uptake": "PLAN_LEVEL_ONLY",
+        "kant_aa400_determining_ground": "MICRO_UNKNOWN"
+      },
+      "theory_verdicts": {
+        "kahn_2026": "DO_NOT_PROPAGATE_PLAN_W_TO_MICRO",
+        "herman_1981": "DO_NOT_PROPAGATE_PLAN_W_TO_MICRO",
+        "bader_2026": "OPEN"
+      },
+      "interpretation": "Plan-level duty constraint does not produce separate moral-worth token for cup colour.",
+      "philosophical_independent_acceptance": false
+    }
+  ],
+  "invalid_inferences": [
+    {
+      "id": "T01",
+      "claim": "same quoted maxim text proves same actually operative maxim",
+      "must_reject": true
+    },
+    {
+      "id": "T02",
+      "claim": "identical outward deeds prove identical maxims",
+      "must_reject": true
+    },
+    {
+      "id": "T03",
+      "claim": "actual conforming permission proves subject acted from duty",
+      "must_reject": true
+    },
+    {
+      "id": "T04",
+      "claim": "no occurred conflict proves absence of standing active moral veto",
+      "must_reject": true
+    },
+    {
+      "id": "T05",
+      "claim": "agent says they would veto proves real veto in this action",
+      "must_reject": true
+    },
+    {
+      "id": "T06",
+      "claim": "LIVE permission gate proves Keeling positive appropriate-kind basing",
+      "must_reject": true
+    },
+    {
+      "id": "T07",
+      "claim": "Keeling second-order basing proves Kant AA400 strict determining ground",
+      "must_reject": true
+    },
+    {
+      "id": "T08",
+      "claim": "Kahn secondary filter proves Herman strict moral worth of merely permitted act",
+      "must_reject": true
+    },
+    {
+      "id": "T09",
+      "claim": "Kahn if-and-only-if holds when objective conformity C is false",
+      "must_reject": true
+    },
+    {
+      "id": "T10",
+      "claim": "PLAN moral worth automatically propagates to each MICRO preference choice",
+      "must_reject": true
+    },
+    {
+      "id": "T11",
+      "claim": "normative_N on maxim_i plus actual_D on maxim_j entails W without identity proof",
+      "must_reject": true
+    },
+    {
+      "id": "T12",
+      "claim": "machine model status author_side proves independent philosophical peer review",
+      "must_reject": true
+    }
+  ],
+  "open_bridges": [
+    {
+      "id": "BK3_C1",
+      "question": "Can an actually causally relevant permission veto alone constitute Kant's AA400 will-determining ground for the permitted friendship end?",
+      "status": "OPEN"
+    },
+    {
+      "id": "BK3_C2",
+      "question": "Which evidence distinguishes genuine higher-order reason-kind uptake from a true-but-passive permission boundary?",
+      "status": "OPEN"
+    },
+    {
+      "id": "BK3_C3",
+      "question": "How does plan-level maxim grounding transmit, if at all, to particular micro-action worth without multiplication?",
+      "status": "OPEN"
+    },
+    {
+      "id": "BK3_C4",
+      "question": "When Kahn's secondary motivation is granted, does Herman's restriction on merely permitted act worth or Bader's Gesinnung objection defeat Kantian strict W?",
+      "status": "OPEN"
+    }
+  ],
+  "sources": [
+    {
+      "type": "Kant_AA_D1",
+      "url": "https://korpora.org/kant/aa04/400.html",
+      "role": "primary pilot AA400"
+    },
+    {
+      "type": "Kant_AA_D1",
+      "url": "https://korpora.org/kant/aa04/420.html",
+      "role": "external subjective maxim definition"
+    },
+    {
+      "type": "Kant_AA_D1",
+      "url": "https://korpora.org/kant/aa04/421.html",
+      "role": "external full-maxim universalization"
+    },
+    {
+      "type": "Kahn_2026_official_HTML",
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/phin.70036",
+      "role": "contested secondary duty and W iff C and F"
+    },
+    {
+      "type": "Keeling_2024_official_HTML",
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/phpr.13069",
+      "role": "second-order basing; not Kant exegesis proof"
+    },
+    {
+      "type": "Herman_1981_secondary_with_transcription",
+      "path": "../05-audit/HERMAN-1981-ISSEROW-2022-MOTIVE-STRUCTURE-ADVERSARIAL-REVIEW.md",
+      "role": "special moral worth of merely permissible act contested"
+    }
+  ],
+  "links": {
+    "audit": "../05-audit/AA4-400-SAME-FRIENDSHIP-MAXIM-ACTUAL-GATE-SECOND-ORDER-BASING-2026.md",
+    "previous_identity": "../05-audit/AA4-420N-MAXIM-IDENTITY-WALSH-2024-JUDGMENT-EXECUTION-CORRESPONDENCE.md"
+  },
+  "validation": "offline static parser and negative test invariants only; not philosophical proof"
+}
