@@ -1,5 +1,13 @@
 # 验收与修订日志
 
+## 2026-10-30｜BK3_OBJECT一般归属获得原典正证；Kahn二级许可的外延仍未证明
+
+- **本轮真正读的原典**：[AA4:394.13–28](https://korpora.org/kant/aa04/394.html)好意志价值不受失败抹消；[AA4:398.01–19](https://korpora.org/kant/aa04/398.html)某准则有/无道德内容；[AA4:399.35–400.16](https://korpora.org/kant/aa04/399.html)直接说`Handlung aus Pflicht`有W，且W在`Maxime/Prinzip des Wollens`中；[AA4:401.03–16](https://korpora.org/kant/aa04/401.html)邻文行为价值/法则决定。版本D1数字转录，**不是1785初版原印**。1786印13已核`sondern in der Maxime`；1785对应缺段的版本比对仍D1，不可假称双侧印页已核。
+- **哲学实质性纠偏**：[新AA399–401审计](../05-audit/BK3-OBJECT-ACTION-QUA-MAXIM-AA399-401-VERSION-SENSITIVE-REASSESSMENT.md)将过宽`BK3_OBJECT`拆为**原典已经明确正面归属的`BK3_OBJECT_GENERAL`**、Kahn真正争论的`BK3_SCOPE_SECONDARY`与仍待行动个别化的`BK3_ACTION_TOKEN`；这并非为Kahn的`C∧(D_primary∨D_secondary)⇒W`做独立验收。
+- **实际提交**：[BK3正文§九](../02-annotations/pilot/KG-P002-BK3-VALUE-TRANSMISSION-MANUSCRIPT.md)、[P002注释](../02-annotations/pilot/KG-P002-duty-and-moral-worth.md)、[JSON v1.2七案例](../03-comparisons/KG-P002-BK3-VALUATION-COMPARISON.json)；新成对“送预警失败却正确尽责/预警成功却纯为名声”把`C`和`SUCCESS`分别编码。Reath2006第3章本项目已有作者完整论文官方HTML阅读史，本轮仅取其出版社搜索可读的“事后/事前价值判断”段落，**不冒称新增完整正式PDF页图**。
+- **数据纪律**：七证明义务仍原四轮作者侧7/7、4/7、3/7、2/7、**哲学独立0/7**；新增K-PRI-35为重复熟悉原典的精准解释证据卡，不是新书新图；1785原印及V008两版影像未核，variant-register不改，PR38保持Draft、未合并，未跑Actions/CI。
+
+
 ## 2026-10-30｜Herman2019新原书页图与BK3许可过滤/行动尺度方案（作者侧）
 
 - 确认并阅读正式Oxford印刷预览中的Herman2019 *Being Prepared: From Duties to Motives*印**9–21**（PDF 32页，正文印9–21为零基19–31），并**截图目视零基19/22/25/30**（印9/12/15/20）；**印22–28未到手，不可把全部章节说成已阅读**。提出“非类型绝对禁止≠具体情境必然没有道德错误”，`due care`由原有义务的价值约束履行方式，`system motive`不需每次显示现实道德冲突。区分Herman`secondary duty`与Kahn`secondary motive`。
