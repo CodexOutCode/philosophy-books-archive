@@ -1,5 +1,15 @@
 # 接手说明｜当前阶段
 
+## 2026-10-30 最新断点｜Kahn真正“必要许可理由”≠康德AA4:400对这项行动的“形式决定根据”
+
+- **最新实质成品**：[BK3_SCOPE最强正反论证](../05-audit/BK3-SCOPE-SECONDARY-NECESSARY-REASON-VS-DETERMINING-GROUND-AA400.md)，直接核[AA4:390.04–08](https://korpora.org/kant/aa04/390.html)“合乎法则 vs 为了法则”、[AA4:398.08–27](https://korpora.org/kant/aa04/398.html)“倾向行善与特别W”、[AA4:399.35–400.16/25–33](https://korpora.org/kant/aa04/400.html)“出于义务时质料原则已抽离、形式法则决定意志/排除倾向作用”、[AA4:401.11–16](https://korpora.org/kant/aa04/401.html)“法则表象决定根据（邻文）”。都是**学院版在线德文数字转录D1，非1785原印图片**。本轮又读[Kahn2026正式Wiley原作者§1、§3、注11/54](https://onlinelibrary.wiley.com/doi/10.1111/phin.70036)；其`SECONDARY`许可必须作为该次行为**准则中的必要理由**，不是“行为客观允许→自动W”。注54坦承即使康德原来没主张二级W也认为**康德应当**主张；所以历史解释与现代修订**必须分开**。
+- **真正论证发现**：把`P`客观被允许、`R`主体真将道德许可作为必要/限制性动机写入准则、`G`法则**在该行动描述与准则层级上决定**意志，三个不同层次分开。真实“友情选探访、法则否决违义探访”的高阶准则有`R=true`，法则**不是**事后闲置；但“法则界定可选集合”不直接证明“法则给出**从被许可集合选探访**的正面理由”。强Kahn回应是**整体计划的采纳已由法则优先决定**，友情只给具体目的内容；强Herman1981回应是**许可过滤在伦理上有意义**，但被许可行动本身未必有狭义特殊W。各方都需回应康德400.13–16`alles materielle Princip entzogen`，不是改定义即胜。历史文本偏向不自动纳入仅次要许可行为，但**没有独立哲学判决**。
+- **交付回写**：[完整专题](../05-audit/BK3-SCOPE-SECONDARY-NECESSARY-REASON-VS-DETERMINING-GROUND-AA400.md)、[BK3论文§十](../02-annotations/pilot/KG-P002-BK3-VALUE-TRANSMISSION-MANUSCRIPT.md)、[P002](../02-annotations/pilot/KG-P002-duty-and-moral-worth.md)、[9案例JSON v1.3](../03-comparisons/KG-P002-BK3-VALUATION-COMPARISON.json)，SOURCE-REGISTER作为**旧源重读**交叉注（本轮没有通过添加无意义编号冒充新文献）、唯一TODO和验收日志。
+- **下一个真正争点**：逐项判[AA4:400.13–16](https://korpora.org/kant/aa04/400.html)“当行动出于义务时一切物质原则被抽去”到底是**排除质料原则作为行动终极法则优先依据**，还是**排除其作为这次被允许行为具体目的的决定理由**；Kahn的高阶复合准则与Herman的狭义出于义务应分别承担文本解释负担。另检查`P/R/G`证据与[AA4:407](https://korpora.org/kant/aa04/407.html)动机不可完全透视、`C`对due care的规范完整性；别为了完成率重复造第五轮。
+- **固定关口**：原AA4:393–400、P002397–400分母未动；七证明义务作者侧四轮7/7、4/7、3/7、2/7，哲学独立**0/7**；1785初版原印及V008双边印80图像仍未核，历史V003等只1786单侧D3；Draft PR38未合并，不运行Github Actions/CI。
+
+
+
 ## 2026-10-30 最新断点｜原典已明示行动W“在准则之中”，BK3一般对象问题不能再虚设为无文本价值桥
 
 - **新实质成品**：[AA4:394、398、399–401逐行论证与1785/1786异文警示](../05-audit/BK3-OBJECT-ACTION-QUA-MAXIM-AA399-401-VERSION-SENSITIVE-REASSESSMENT.md)。**本轮真实读**学院版[AA4:398.01–19](https://korpora.org/kant/aa04/398.html)（`Maxime`有/缺道德内容）、[AA4:399.35–400.16](https://korpora.org/kant/aa04/399.html)（`Handlung aus Pflicht`**直接**被赋特别W且其根据在`Maxime/Prinzip des Wollens`）、[AA4:394.13–28](https://korpora.org/kant/aa04/394.html)（好意志即使目的未达仍有价值、已尽掌控手段）、[AA4:400.25–33](https://korpora.org/kant/aa04/400.html)（从义务行动排倾向决定）、[AA4:401.03–16](https://korpora.org/kant/aa04/401.html)（邻文法则决定/主体中之善）。**重要的新纠错**：旧文件常把`BK3_OBJECT`全视为“找不到准则之善何以使行动有特殊W”，但康德自己**已经直接说明这种行动归属**。新拆`BK3_OBJECT_GENERAL`（**原典文本有正面答案，仅D1文本级，不是独立哲学审核**）、`BK3_SCOPE_SECONDARY`（Kahn把仅实际许可过滤的动作纳入`aus Pflicht`是否忠实原文，仍OPEN）、`BK3_ACTION_TOKEN`（计划W并不自动数倍传给茶杯选择等物理微动作，仍OPEN）。**不能把Kahn的现代扩展已经成立来冒充康德原句**。
