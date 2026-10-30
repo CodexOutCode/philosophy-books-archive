@@ -1,5 +1,15 @@
 # 接手说明｜当前阶段
 
+## 2026-10-31 最新断点｜两级N/D审查必须共享“同一候选准则”，不能把理想N的通过与另一真实D拼成W
+
+- **本轮真实新增实质研究**：[AA4:420n原典准则定义+Walsh2024规范裁断/执行原则的完整审计](../05-audit/AA4-420N-MAXIM-IDENTITY-WALSH-2024-JUDGMENT-EXECUTION-CORRESPONDENCE.md)。首次本轮认真核[康德AA4:420脚注](https://korpora.org/kant/aa04/420.html)：`Maxime`是**主体实际据以行动**的主观原则，可受主体的无知与倾向影响；`praktische Gesetz`是对所有理性主体有效的**客观应然原则**。再核[AA4:421.06–08](https://korpora.org/kant/aa04/421.html)要求**准则**可普遍立法、[AA4:427.19–32](https://korpora.org/kant/aa04/427.html)区分客观意欲`Bewegungsgrund`和欲求主观`Triebfeder`及[AA4:428](https://korpora.org/kant/aa04/428.html)目的与人价值。**这些全是AA393–400首批外学院版D1数字德文转录，1785初版原印未见，不增加主试验分母**。
+- **新现代学者真全文**：[John Walsh2024，“Kant's Principia Diiudicationis and Executionis”](https://www.cambridge.org/core/journals/kantian-review/article/kants-principia-diiudicationis-and-executionis/F60013FE39D895D9104E12C79188452E), *Kantian Review*29(3):351–365, Cambridge开放HTML§1–5实际阅读、正式PDF未目视；其论旨**1770s康德的规范裁断`diiudicationis`与执行原则`executionis`通过法则认识产生道德动机/感受的机制相关**，然而客观认识**本身不足保证**真实行动。讲义L-E/Kaehler本轮只是Walsh论文所引，**没有直接取得早期讲义原手稿**；他与标准读法争议未判终局。来源K-SEC-69。辅助[Allison2011 OUP ch4官方摘要](https://academic.oup.com/book/9330/chapter-abstract/156097094)介绍不总由主体显性说明的实际准则，**全文/正式PDF无法读取**、严禁称全文看完；来源K-SEC-70。原典跨段定义新K-PRI-38。
+- **真正提交结果**：[九案例机读v1.7](../03-comparisons/KG-P002-BK3-VALUATION-COMPARISON.json)保持旧九例，新增`same_maxim_identity_protocol` **六项强制不得偷换测试**、两个具体`merchant_fair_pricing`与`morally_permissible_friend_visit`双候选矩阵、`N/D`共享`maxim_id`的静态对照；同步BK3论证正文§十四、P002主注、SOURCE-REGISTER、TODO及验收日志。**正误边界**：`N`是候选准则的规范性，`D`是行动主体是否实际上依此候选行动，理论上不同但**论元必须同一**；若`N(m_i)`与`D(a,m_j)`跨不同候选，须真正`IDENTITY_OR_REFINEMENT_PROOF`才能合并。绝不从一次善行、某条客观法则或事后自述直接认定实际动机；`UNDETERMINED`仍合法输出。
+- **下一继续工作本质上已精确定位**：以**同一复合友情准则**同时实审`ACTUAL_PERMISSION_FILTER`、Keeling2024`REASON_UPTAKE`、AA400严格`DETERMINING_GROUND`，分别输出Kahn2026、Herman1981与Bader2025/2026的条件性W；不要再重复“规范和动机不同”却拿不同准则作比较。**G₂权威、BK3_SCOPE_SECONDARY、Gesinnung/Bader竞争均OPEN**，别为了打钩而虚报独立哲学已判。
+- **固定关口**：原七证明义务旧四轮作者侧7/7、4/7、3/7、2/7、**哲学独立0/7**；1785初版与V008双版印80未核，variant-register不改，Draft PR#38未Ready/合并，不启动Actions/CI。
+
+
+
 ## 2026-10-31 最新实质状态｜AA400经验质料决定根据 ≠ AA436准则目的内容；Biondi2024由摘要升级正式全文
 
 - **确已新读的原典与学术**：[AA4:400](https://korpora.org/kant/aa04/400.html)“意志在出于义务行动时抽去经验`materielles Princip`”与[AA4:436.15–29](https://korpora.org/kant/aa04/436.html)“每条准则有形式与质料（`einen Zweck`），理性存在者作为目的限制任意相对目的”对读；[AA4:402.16–35](https://korpora.org/kant/aa04/402.html)为防不利后果守诺 vs 真从义务守诺、[AA4:421.06–08](https://korpora.org/kant/aa04/421.html)测试完整准则普遍化。新[完整分析报告](../05-audit/AA4-400-402-421-436-MATERIAL-GROUND-VS-MATTER-OF-MAXIM-BIONDI-2024.md)，**别把AA400材料决定根据与AA436法则目的内容混为同一种东西**，也别因后者许可有目的就宣布Kahn“仅次要许可动机”历史严义特殊W已证。
