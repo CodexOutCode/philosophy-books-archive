@@ -100,3 +100,8 @@
 - 不先做大型图谱、PDF 或网站界面，再回头补原文。
 - 不对康德作单一数值“正确率”评分。
 - 不下载、提交或转载受版权保护的现代整本译本。
+
+
+### 2026-10-30 连续增量｜动机共同决定不等于许可过滤价值：Henson1979/Herman1981 对抗 Kahn2026
+
+已直接回查[AA4:390.04–08](https://korpora.org/kant/aa04/390.html)、[AA4:398.08–27](https://korpora.org/kant/aa04/398.html)、[Kahn2026 Wiley开放HTML §1/3](https://onlinelibrary.wiley.com/doi/full/10.1111/phin.70036)及[Bader2026 Cambridge开放HTML §7.3–7.4](https://www.cambridge.org/core/books/law-and-morality-in-kant/morality-legality-and-luck/DD1C9E4FBE7E0DBFAE3F168DBE8787DB)。新增 [Henson1979 JSTOR初刊开篇可检索文字](https://www.jstor.org/stable/2184778) 和 Herman1981 作者公开书目/摘要与重印可检索片段的**有限层级**证据：行动被义务和同情**共同充分决定**（overdetermination）不同于义务只作为**许可的必要过滤条件**；Kahn倾向后者也可有特殊价值，Herman1981片段则显示更严格的行为价值立场。新增[专题审计与四个边界案例](../05-audit/MOTIVE-OVERDETERMINATION-HENSON-HERMAN-KAHN-2026.md)，同步P002，刻意不把其学说分歧化成虚构“真值证明”。**待查**：Herman1981初刊全文与Henson1979余下页，尤其主/次动机与特殊道德价值的关系。R-B2/G-B2既有第四轮OPEN，7/7、4/7、3/7、2/7与独立哲学0/7不变；1785初印和V008双图仍未核，保留Draft，不运行CI/Actions。
