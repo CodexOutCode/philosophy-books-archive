@@ -1,0 +1,155 @@
+{
+  "batch": "R01-M",
+  "date": "2026-10-31",
+  "card_count": 10,
+  "source_ids_added": [
+    "S183",
+    "S184",
+    "S185",
+    "S186",
+    "S187",
+    "S188",
+    "S189",
+    "S190",
+    "S191",
+    "S192",
+    "S193",
+    "S194"
+  ],
+  "status": "provisional",
+  "thompson_full_text_read": false,
+  "voltaire_1733_1734_original_scan_read": false,
+  "voltaire_1879_full_letter_online_read": true,
+  "federalist_47_48_51_online_text_read": true,
+  "tyrrell_private_letters_original_1689_1690_checked": false,
+  "jefferson_original_letter_1825_checked": false,
+  "russell_first_1945_print_checked": false,
+  "github_actions_ci_run": false,
+  "independent_review": false,
+  "items": [
+    {
+      "id": "R01M-C01",
+      "source_ids": [
+        "S185",
+        "S186",
+        "S178"
+      ],
+      "transmission_axis": "named_mediator_epistemology_not_political",
+      "status": "provisional",
+      "independent_review": false,
+      "original_print_image_checked": false
+    },
+    {
+      "id": "R01M-C02",
+      "source_ids": [
+        "S183",
+        "S184",
+        "S185"
+      ],
+      "transmission_axis": "institutional_trade_vs_explicit_Locke",
+      "status": "provisional",
+      "independent_review": false,
+      "original_print_image_checked": false
+    },
+    {
+      "id": "R01M-C03",
+      "source_ids": [
+        "S185",
+        "S186",
+        "S187",
+        "S188",
+        "S189"
+      ],
+      "transmission_axis": "edition_and_censorship_layers",
+      "status": "provisional",
+      "independent_review": false,
+      "original_print_image_checked": false
+    },
+    {
+      "id": "R01M-C04",
+      "source_ids": [
+        "S152",
+        "S147",
+        "S165"
+      ],
+      "transmission_axis": "private_reader_not_published_rebuttal",
+      "status": "provisional",
+      "independent_review": false,
+      "original_print_image_checked": false
+    },
+    {
+      "id": "R01M-C05",
+      "source_ids": [
+        "S177",
+        "S190",
+        "S191"
+      ],
+      "transmission_axis": "published_adversarial_reception",
+      "status": "provisional",
+      "independent_review": false,
+      "original_print_image_checked": false
+    },
+    {
+      "id": "R01M-C06",
+      "source_ids": [
+        "S177",
+        "S152",
+        "S185",
+        "S183"
+      ],
+      "transmission_axis": "object_and_public_private_separation",
+      "status": "provisional",
+      "independent_review": false,
+      "original_print_image_checked": false
+    },
+    {
+      "id": "R01M-C07",
+      "source_ids": [
+        "S192",
+        "S180",
+        "S181"
+      ],
+      "transmission_axis": "named_political_transmission",
+      "status": "provisional",
+      "independent_review": false,
+      "original_print_image_checked": false
+    },
+    {
+      "id": "R01M-C08",
+      "source_ids": [
+        "S193",
+        "S192"
+      ],
+      "transmission_axis": "institutional_implementation_argument",
+      "status": "provisional",
+      "independent_review": false,
+      "original_print_image_checked": false
+    },
+    {
+      "id": "R01M-C09",
+      "source_ids": [
+        "S194",
+        "S192",
+        "S181"
+      ],
+      "transmission_axis": "retrospective_multiple_sources",
+      "status": "provisional",
+      "independent_review": false,
+      "original_print_image_checked": false
+    },
+    {
+      "id": "R01M-C10",
+      "source_ids": [
+        "S171",
+        "S185",
+        "S177",
+        "S192",
+        "S194"
+      ],
+      "transmission_axis": "multi_layer_causal_audit",
+      "status": "provisional",
+      "independent_review": false,
+      "original_print_image_checked": false
+    }
+  ]
+}

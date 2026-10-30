@@ -153,3 +153,15 @@ All exact access limits and next steps: [R01-K cards](../02-annotations/R01-k-wi
 - **S181**：美国CRS分权思想史综述，补充Locke与Montesquieu在美国三权中各自位置；非原制宪会议一手档案。
 
 [研究十卡](../02-annotations/R01-l-historiography.md) · [本批审计](../05-audit/R01L-ACCESS-LOG.md)。此轮所有卡仍provisional，未读1945原印图。
+## R01-M：Voltaire英法文本、早期公开反驳及Madison/Jefferson传播一手证词（2026-10-31）
+
+- **S183/S184/S185**：1733英语《英国书简》Wikisource第IX政府、X贸易、XIII《论洛克》**逐封直接读到**；全部为同一1733出版物网络转录，不是三份独立早期印本。XIII侧重灵魂、经验与认识论，IX/X讨论政制与贸易，不能跨主旨直接引用当政治《政府论》证明。
+- **S186**：**1879 Garnier**编辑版法文Lettre XIII已直读，**不得当1734原本**；**S187** Oxford Voltaire Foundation2020校本描述“受审查删去的激进洛克信/1736扩写”，**没有手稿全文**。
+- **S188**：CiNii/Nagoya**1733英文印本馆藏书目**，翻译者John Lockman、ESTC T137614；**S189** BnF原1734法文目录，标阿姆斯特丹但由Rouen Jore印行，**无原始页影验收**。
+- **S177（升级）**：1976 Thompson论文经vLex网页可见**初段与局部脚注OCR**，点名1703 Leslie/1705匿名《论政府》公开驳文、指出初始Whig权威形成缓慢；**整篇pp184–191未读**。
+- **S190**：Folger 1703 Leslie *The New Association* Part II馆藏/ESTC T73020；Folger直开403。**S191**：Mark Goldie《洛克政治思想的接受史》Routledge文集目录检索列1705 Leslie与匿名批判，**未读原书、全文出版社403**。
+- **S152（补充）**：Waldmann2025出版社**搜索引擎可见Tyrrell 1689–1690信件引证**，private first reader有事实线索但期刊原页403；不是全文实读。
+- **S192/S193**：1788年Madison《联邦党人》第47、48、51篇**网页转录的原作者文字实读**，第47篇点名Montesquieu、48/51谈制衡；不是1788报纸纸页图。
+- **S194**：NPS转载Jefferson致Henry Lee 1825书信摘录实际读到，多作者并列及否认单一抄袭；**不是1776同年写作材料**。
+
+更多详见[R01-M记录](../05-audit/R01M-ACCESS-LOG.md)。

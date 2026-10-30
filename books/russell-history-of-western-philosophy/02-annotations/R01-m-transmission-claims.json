@@ -1,0 +1,184 @@
+{
+  "schema_version": "0.1",
+  "batch": "R01-M",
+  "date": "2026-10-31",
+  "status": "provisional",
+  "verified_primary_print_images": false,
+  "independent_review": false,
+  "cards": [
+    {
+      "id": "R01M-C01",
+      "focus": "伏尔泰1733第十三封信实际传播的是洛克认识论",
+      "russell_locator": "Russell III.XV p641及XII关于法国传播",
+      "observed": "1733英文本第XIII封直接讨论灵魂的本性、非持续思维、经验考察、先天观念、物质能否思维与宗教争论；所读主旨不是第二篇财产、货币或社会契约。1879 Garnier法语再版也显示相似议题但不可以当1734原印。",
+      "best_reading": "Russell提Voltaire为重要中介并非无凭，只是必须说清由Locke思想的哪个分支被介绍。",
+      "limitation": "一位作者的某封信非其全部政治影响；另有IX/X政治与贸易书信。不能从XIII没论契约得出Voltaire没有政治影响。",
+      "review_trigger": "对1734真实印本第十三封亲核，查具体法语接受与别的学者对Locke政治思想的引文。",
+      "transmission_axis": "named_mediator_epistemology_not_political",
+      "source_ids": [
+        "S185",
+        "S186",
+        "S178"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01M-C02",
+      "focus": "第九、十封明确连接英国政体与贸易，但不是洛克《政府论》的直接引证",
+      "russell_locator": "Russell III.XII p600–601与III.XV",
+      "observed": "Voltaire IX On Government论国王、贵族、平民院、历史斗争与宪制，X On Trade谈贸易促进自由、自由推动贸易；XIII才直接以Locke署名介绍认识论。‘传播英国自由制度’与‘通过Locke著作传播政治学说’需分离。",
+      "best_reading": "Russell的思想与政治社会双向因果说明，可以在Voltaire关于商业和英国议会的表达中找到具体对照。",
+      "limitation": "这些段落构成Voltaire的政治文化介绍，不证明他每个政治观点来自Locke。",
+      "review_trigger": "加核1733 VIII Parliament、1734法语IX/X原印及可能其他启蒙中介。",
+      "transmission_axis": "institutional_trade_vs_explicit_Locke",
+      "source_ids": [
+        "S183",
+        "S184",
+        "S185"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01M-C03",
+      "focus": "1733英文—1734法文—后出法语—被删的《论洛克》不是同一文本状态",
+      "russell_locator": "Russell XV法国思想传承的文献版本门槛",
+      "observed": "CiNii/Nagoya著录1733英语版及John Lockman，BnF著录1734法版Rouen/Jore假Amsterdam题名；1879法语再版与2020 Voltaire Foundation批判校本分属后世。基金会指出带强烈唯物主义色彩的第一方案因审查风险被撤回并在1736发展成秘密传播版本。",
+      "best_reading": "影响史需兼顾文本修订、审查压力及译者介入，而不能只作思想概念同名相似比对。",
+      "limitation": "目前并未目视1733/1734物理书影页、亦未读完整版秘密文本，不能判具体句子来自哪个年份。",
+      "review_trigger": "按version/state/copy/transcript建英法逐节对照，优先第XIII封关于心灵—物质一段。",
+      "transmission_axis": "edition_and_censorship_layers",
+      "source_ids": [
+        "S185",
+        "S186",
+        "S187",
+        "S188",
+        "S189"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01M-C04",
+      "focus": "1690年前后的Tyrrell私人通信确认实际读者及匿名作者猜测",
+      "russell_locator": "Russell XIV史学与公众传播分界",
+      "observed": "2025 Waldmann论文被检索到的公开索引段落转录Tyrrell 1689年12月致Locke信：评《政府论》反驳Filmer合理，并问匿名作者是谁；1690年又再问，八月仍怀疑Locke。原稿/信纸没有本项目目视校勘，出版社直开403。",
+      "best_reading": "证明一名同时代知识圈具体读者注意到该书并发生作者归属争议，可冲淡‘1703之前无人回应’的过度读法。",
+      "limitation": "该材料属于私人信函与间接学者转录，不是1690前公开论战、也不能代表英国所有辉格成员接受。",
+      "review_trigger": "核 Locke correspondence卷号书信编号与牛津Bodleian真迹/编辑本，再与1689—1705出版反驳分开统计。",
+      "transmission_axis": "private_reader_not_published_rebuttal",
+      "source_ids": [
+        "S152",
+        "S147",
+        "S165"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01M-C05",
+      "focus": "1703 Leslie与1705匿名批评证词：早期公开反驳并非革命当即展开",
+      "russell_locator": "Russell XIV–XV对Glorious Revolution后的接受/影响",
+      "observed": "Thompson1976论文公开首段OCR明确指出1703首次批评、1705较完整反驳，点名Leslie及匿名An Essay upon Government；Folger 1703原版书目ESTC T73020与Goldie整理1705文本书单可互核书目存在。Thompson全文无法进入，本轮只读初页及注脚。",
+      "best_reading": "给出‘早期公共争论确实可定位，但并非一出版便普遍征引’的中间证据，迫使罗素的影响论分段。",
+      "limitation": "小册子名录不说明其中确切页哪处引用Locke，缺少原印全文和穷尽性目录，不能断言1703绝对首次。",
+      "review_trigger": "取1703 Leslie supplement与1705 An Essay upon Government原书具体页，记录引用方式是直接点名/化用还是反驳某流派。",
+      "transmission_axis": "published_adversarial_reception",
+      "source_ids": [
+        "S177",
+        "S190",
+        "S191"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01M-C06",
+      "focus": "《政府论》早期接受不能与《人类理解论》的批判混为一谈",
+      "russell_locator": "Russell XIII Lockes Theory of Knowledge与XIV政治理论独立",
+      "observed": "Thompson研究公开政治《政府论》的公开批判时间表；Waldmann文献涉及Tyrrell对匿名政治作者的猜测；Voltaire XIII描述的是人的心灵知识论。‘Locke很著名/受争议’不能自动是同一著作或思想命题获得响应。",
+      "best_reading": "跨章把接受按作品、公共/私下、赞同/反驳及不同国家渠道编码，避免历史影响数字虚增。",
+      "limitation": "材料仍不能提供同时代每个论坛的引文统计，区分不意味着两个思想领域完全无交叉。",
+      "review_trigger": "将1690–1705政治小册子样本与1690 Essay书评样本分别构建引用账。",
+      "transmission_axis": "object_and_public_private_separation",
+      "source_ids": [
+        "S177",
+        "S152",
+        "S185",
+        "S183"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01M-C07",
+      "focus": "《联邦党人》第47篇以蒙氏为权力分立权威，具名传承比单一洛克箭头强",
+      "russell_locator": "Russell XIV E Checks and Balances p637–640",
+      "observed": "Madison 1788年第47篇直接指出人们习惯引用Montesquieu作为该准则权威，随后用英国宪制说明无须三权毫无交叉；与Locke第二篇§143–149对外联合权不同。",
+      "best_reading": "Russell抓住权力分立对现代制度的重要问题，但必须有Montesquieu在Locke与美国实践之间独立的法政文本。",
+      "limitation": "Madison点名蒙氏并不否认Locke更早提供启发，亦不证明所有制宪者仅读一位作者。",
+      "review_trigger": "核《论法的精神》XI.6原法文与美国州宪法条款，找具体英译、引用时间。",
+      "transmission_axis": "named_political_transmission",
+      "source_ids": [
+        "S192",
+        "S180",
+        "S181"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01M-C08",
+      "focus": "第48/51篇将三权分立转为互相制衡的制度构造",
+      "russell_locator": "Russell XIV E制度批判、XV现代作用",
+      "observed": "Madison 48强调权力不能完全隔绝，需给予有限控制；51强调通过部门之间相互关系及任命渠道设计来防止相互侵夺。这是从抽象政治原则进入美国宪制设计的可见推理。",
+      "best_reading": "与Russell讲现代权力制衡的章节构成具体桥梁，提升思想史研究从‘相似口号’到‘明确制度推理’。",
+      "limitation": "可追踪的论证不等于制度在美国历史上按设计完全奏效，也不能把“制衡”视为某个人的独占发现。",
+      "review_trigger": "用1787起草/1788批准争论具体档案核制度条文间版本变更。",
+      "transmission_axis": "institutional_implementation_argument",
+      "source_ids": [
+        "S193",
+        "S192"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01M-C09",
+      "focus": "Jefferson1825追述同时提Locke与Sidney、Cicero、Aristotle，证明复数来源",
+      "russell_locator": "Russell XV西方自由主义与美国",
+      "observed": "Jefferson1825致Henry Lee称1776《独立宣言》要表达美国普遍感受而非抄录某一篇，具名Aristotle/Cicero/Locke/Sidney等；这是参与者晚年自述的多传统信源证据，与1788 Madison指名蒙氏不同文本、时间与制度目标。",
+      "best_reading": "明确区分独立宣言的原则表述与联邦宪法的结构工程，拒绝把两个建国文书缩为同一‘洛克影响’。",
+      "limitation": "1825追忆晚于1776近半世纪，作者的自我描述不等于1776起草时实有引用清单或均等思想权重。",
+      "review_trigger": "回看1776 Jefferson草稿修改记录和1787制宪具体辩论，查明确引用。",
+      "transmission_axis": "retrospective_multiple_sources",
+      "source_ids": [
+        "S194",
+        "S192",
+        "S181"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01M-C10",
+      "focus": "罗素影响史需要三条带负证的非单向链路，而非自由主义标签",
+      "russell_locator": "Russell XII/XIV/XV相互回审",
+      "observed": "①英法哲学链可证Voltaire XIII传播Locke认识论，但政治来源尚缺Locke专名；②1689–1705政治读者/反驳可证私人/公开不同阶段，但非即时威权；③美国Madison明列蒙氏、Jefferson回顾多源，不能单一路径。",
+      "best_reading": "保留Russell将思想—政制双向联系的叙事目标，同时用‘思想对象/载体/当时性/独立证据/反例’给链路逐项评级。",
+      "limitation": "本轮是目的性样本，不能得出全书成功率、整个法国政治影响唯一方向或美国建国的全面归因。",
+      "review_trigger": "R01-N优先原典影页、1703 Leslie 1705 Essay完整文本、蒙氏XI.6与1776–87会议档案的直接交叉核读；主研究可同时切换R02或R07，不待所有原书扫描。",
+      "transmission_axis": "multi_layer_causal_audit",
+      "source_ids": [
+        "S171",
+        "S185",
+        "S177",
+        "S192",
+        "S194"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    }
+  ]
+}

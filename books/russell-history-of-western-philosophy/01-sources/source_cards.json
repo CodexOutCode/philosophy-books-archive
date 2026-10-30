@@ -1349,8 +1349,8 @@
       "type": "Waldmann_2025_publisher_index_same_study_as_S149",
       "url": "https://www.tandfonline.com/doi/full/10.1080/17496977.2025.2478543",
       "access": "search_indexed_full_article_sections_not_direct_HTML_open_403",
-      "read_scope": "Publisher indexed paragraphs covering journal introductory framework, purchase, manuscripts, property similarity and Appendix; direct publisher page 403, version title says 2025 35(4)619–656",
-      "supports": "Journal bibliographic identity and confirms the accepted draft has parallel argument; publication April 7 2025",
+      "read_scope": "Publisher indexed paragraphs covering journal introductory framework, purchase, manuscripts, property similarity and Appendix; direct publisher page 403, version title says 2025 35(4)619–656 R01-M searched publisher-indexed 2025 Waldmann paragraphs reproducing December 1689 Tyrrell letter asking identity of the anonymous Two Treatises and August 1690 suspicion/Locke's guarded response; direct publication page fetch remains 403, thus indexed extract only.",
+      "supports": "Journal bibliographic identity and confirms the accepted draft has parallel argument; publication April 7 2025; indexed 1689–1690 original Tyrrell correspondence excerpts are positive evidence of a contemporary private reader/author attribution debate, not a 1703 public polemic",
       "does_not_support": "Not an independent second scholarly witness of S149; do not infer identical pagination/textual variants of accepted vs version of record"
     },
     {
@@ -1573,10 +1573,10 @@
       "id": "S177",
       "type": "Thompson 1976 first reception study publisher bibliographic and beginning",
       "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/j.1467-9248.1976.tb00103.x",
-      "access": "scoped_read_details_in_read_scope",
-      "read_scope": "Publisher record and openly indexed introduction of Martyn P Thompson, Political Studies 24(2) (1976), pp184–191, early reception 1690–1705; full HTML through provider unavailable.",
-      "supports": "Established early reception research area and a named primary target for future adoption/citation counts.",
-      "does_not_support": "The conclusion and its strength have NOT been directly read from publisher full text; can reference secondary characterizations only."
+      "access": "publisher_bibliography_plus_vLex_OCR_first_article_page_excerpt_read_NOT_FULL_ARTICLE",
+      "read_scope": "Read Wiley primary publication bibliographic record and vLex openly displayed OCR excerpt of Thompson 1976 Political Studies 24(2) pp184–191: first page/early footnotes (visible approximately web lines 42–381). The excerpt directly claims first criticism 1703 and sustained refutation 1705, names Charles Leslie, anonymous 1705 Essay Upon Government and several nonjurors; vLex truncates after the beginning/first-page footnotes. Full article pp185–191 NOT read.",
+      "supports": "Specific published secondary argument about slow early public criticism, named 1703/1705 opponents and the non-immediate authority of Locke among early Whigs.",
+      "does_not_support": "Not full 1976 paper, not a comprehensive independent count of primary 1690–1705 pamphlets by this project, and absence of public polemic is not absence of readership/private discussion."
     },
     {
       "id": "S178",
@@ -1622,6 +1622,114 @@
       "read_scope": "Read Oxford Voltaire Foundation publisher book description for Ross Hutchinson/Hutchison Locke in France 1688–1734 (1991) with translations, personal exiled Protestant networks, Newton, language and Voltaire thirteenth letter chapters; no full book.",
       "supports": "Identifies alternative French transfer media besides Voltaire alone and a concrete specialist source for later detailed mapping.",
       "does_not_support": "Not independent reading of the whole book's proofs or conclusive comparative influence ranking."
+    },
+    {
+      "id": "S183",
+      "type": "voltaire_1733_Letters_English_letter_IX_government_online_reprint",
+      "url": "https://en.wikisource.org/wiki/Letters_concerning_the_English_Nation/Letter_IX",
+      "access": "FULL_READ_single_letter_web_transcription",
+      "read_scope": "Letter IX On the Government (1733 English print-based Wikisource transcription), constitutional struggles, King/Lords/Commons, Magna Carta, rising Commons. Political history narrative not a detailed citation of Locke Two Treatises.",
+      "supports": "Voltaire's actual English-constitutional narrative and institutional depiction, separate from his explicit treatment of Locke in letter XIII.",
+      "does_not_support": "Not physical 1733 original-page collation or proof this letter is exclusively derived from Locke's political theory."
+    },
+    {
+      "id": "S184",
+      "type": "voltaire_1733_Letters_English_letter_X_trade_online_reprint",
+      "url": "https://en.wikisource.org/wiki/Letters_concerning_the_English_Nation/Letter_X",
+      "access": "FULL_READ_single_letter_web_transcription",
+      "read_scope": "Letter X On Trade from 1733 English online printed-text retypesetting, commerce and mutual liberties, merchant vs aristocratic prestige.",
+      "supports": "Voltaire's commercial-society/free-institutions explanatory bridge is explicit independent of letter XIII's epistemology.",
+      "does_not_support": "Does not alone prove direct textual dependence on Locke property chapter or the 1690 Two Treatises."
+    },
+    {
+      "id": "S185",
+      "type": "voltaire_1733_Letters_English_letter_XIII_Locke_online_reprint",
+      "url": "https://en.wikisource.org/wiki/Letters_concerning_the_English_Nation/Letter_XIII",
+      "access": "FULL_READ_single_letter_web_transcription",
+      "read_scope": "Read Letter XIII On Mr Locke in 1733 English web transcription with its explicit topics: soul/mind, doubt, innate ideas, the inquiry into human understanding, material thinking, religious response; not the political theory in Two Treatises.",
+      "supports": "A named direct text transmitting Locke's epistemological reputation to an Anglophone readership and indirectly French multilingual context.",
+      "does_not_support": "No proof that the most direct 'Voltaire-Locke' link in this letter transmitted Locke's money/property or social contract argument; not an independently inspected 1733 physical page."
+    },
+    {
+      "id": "S186",
+      "type": "voltaire_French_Lettre_XIII_1879_republication_NOT_1734_original",
+      "url": "https://fr.wikisource.org/wiki/Lettres_philosophiques/Lettre_13",
+      "access": "FULL_READ_1879_Garnier_online_reprint",
+      "read_scope": "Read French letter Sur M. Locke, clearly marked Garnier Œuvres complètes vol22 1879 pp121–127, including soul debate, Descartes, psychology, epistemology and religious criticism.",
+      "supports": "A French text-level comparison for Voltaire's published Locke discussion, with demonstrable after-1734 editorial witness identity.",
+      "does_not_support": "This is NOT a facsimile or verified exact 1734 text, and cannot be conflated with a clandestine manuscript variant."
+    },
+    {
+      "id": "S187",
+      "type": "voltaire_foundation_2020_critical_editors_about_rejected_Locke_version",
+      "url": "https://voltaire.ox.ac.uk/publication/lettres-sur-les-anglais-iii/",
+      "access": "PUBLISHER_EDITION_DESCRIPTION_READ_NOT_MANUSCRIPT",
+      "read_scope": "Oxford Voltaire Foundation edition vol6C 2020 editors Antony McKenna/Gianluca Mori description: Locke letter original bold quasi-materialist variant withdrawn in 1733 due to censorship risk and later 1736 expansion, clandestine manuscript circulation.",
+      "supports": "At least three distinct letter witnesses/publication layers: standard printed Locke letter, suppressed materialist manuscript, later clandestine redactions. Critical text-history is material to French intellectual influence.",
+      "does_not_support": "No direct manuscript facsimile/complete diplomatic transcription of these variants read; editorial description cannot establish individual line variants."
+    },
+    {
+      "id": "S188",
+      "type": "1733_english_Letters_physical_copy_catalog_Nagoya_ESTC_T137614",
+      "url": "https://ci.nii.ac.jp/ncid/BA74590414",
+      "access": "NATIONAL_UNIVERSITY_CATALOG_METADATA",
+      "read_scope": "Japanese CiNii/Nagoya university copy of 1733 London C Davis/A Lyon 8vo [16],253,[19]pp, ESTC T137614, John Lockman identified translator, 1734 first French edition noted, no physical Letter XIII leaf opened.",
+      "supports": "Contemporaneous 1733 English edition and an identified translation contributor, preventing false assumption that nineteenth-century French online text is the direct 1733 print witness.",
+      "does_not_support": "No physically verified letter words/signatures or reconstruction of author/translator interventions in specific paragraphs."
+    },
+    {
+      "id": "S189",
+      "type": "1734_French_Lettres_philosophiques_BnF_catalog_original_edition",
+      "url": "https://catalogue.bnf.fr/ark:/12148/cb316049240",
+      "access": "BNF_CATALOG_ORIGINAL_1734_PRINT_METADATA",
+      "read_scope": "BnF original bibliographic item Amsterdam E Lucas 1734, noted actually printed Rouen by Jore under Voltaire supervision per Bengesco/Lanson; [2]-387pp in-12; letter headings including XIII.",
+      "supports": "Separate 1734 French original publication witness distinct from English 1733 and French 1879 text transcription.",
+      "does_not_support": "Neither 1734 actual page imagery nor collation of clandestine Locke letter; publisher/printing imprint needs historical interpretation."
+    },
+    {
+      "id": "S190",
+      "type": "1703_Leslie_New_Association_Part_II_original_item_catalog",
+      "url": "https://catalog.folger.edu/record/846085",
+      "access": "FOLGER_SEARCH_INDEX_AND_GRUB_STREET_CATALOG_NOT_ORIGINAL_TEXT",
+      "read_scope": "Folger 1703 anonymous but attributed Charles Leslie Part II The New Association [2],36,22pp, ESTC T73020 and corresponding Grub Street catalog. Direct Folger web open 403; metadata readable in search result only.",
+      "supports": "An actual 1703 printed public-work candidate named in Thompson's early criticism chronology.",
+      "does_not_support": "Does not show direct original printed Locke citation or actual leaf pages; third party citation to it in Thompson is the link not direct paper reading."
+    },
+    {
+      "id": "S191",
+      "type": "Goldie_edited_Reception_of_Locke_Politics_volume2_publisher_table_of_contents",
+      "url": "https://www.routledge.com/The-Enlightenment-in-America-1720-1825-Vol-2/Torre/p/book/9781003552109",
+      "access": "PUBLISHER_SEARCH_INDEX_TABLE_OF_CONTENTS_NO_VOLUME_FULL_TEXT",
+      "read_scope": "Routledge publisher search result for Mark Goldie edited The Reception of Locke's Politics vol2 explicitly lists Charles Leslie The Rehearsal nos36– etc 1705 and anonymous An Essay upon Government wherein ... Mr Lock ... Refuted 1705, plus later contested Locke reception texts; direct publisher page opened 403.",
+      "supports": "Independent modern editorial selection of two named anti-Locke print documents (1705) and later responses, not duplicate of Thompson's exact pages.",
+      "does_not_support": "Not printed original 1705 text; chapter extraction from publisher preview is not full text; bibliographical corpus selection is not quantitative comprehensive census."
+    },
+    {
+      "id": "S192",
+      "type": "Madison_1788_Federalist_47_Yale_text_full_read",
+      "url": "https://avalon.law.yale.edu/18th_century/fed47.asp",
+      "access": "FULL_READ_1788_PRIMARY_TEXT_MODERN_WEB_TRANSCRIPTION",
+      "read_scope": "Directly read Madison Federalist 47, published Feb 1 1788 per Yale Avalon, explicit Montesquieu credited as widely cited oracle, British constitution, and distinction between total separation vs dangerous accumulation of powers.",
+      "supports": "Concrete named mediation and primary constitutional argument for Montesquieu's importance to US framers and nonabsolute separation.",
+      "does_not_support": "Not every delegate's exact reasons, not proof Locke unimportant, not original newspaper image."
+    },
+    {
+      "id": "S193",
+      "type": "Madison_1788_Federalist_48_51_thematic_edited_primary_text",
+      "url": "https://teachingamericanhistory.org/document/federalist-47-federalist-48-and-federalist-51/",
+      "access": "SCOPE_READ_NOS_47_48_51_EDUCATIONAL_PRIMARY_TRANSCRIPTION",
+      "read_scope": "Directly read Federalist 48 and 51 selection: 48 rejects total noninteraction and urges constitutional checks, 51 outlines internally counterbalancing branches and separate appointment mechanisms; editorial context and dates shown; primary transcription not original print.",
+      "supports": "Institutional engineering between Montesquieu's normative division and actual written constitutional checks-and-balances design.",
+      "does_not_support": "No demonstration that Madison copied Locke's exact federative-power scheme or that every early state constitution followed these articles."
+    },
+    {
+      "id": "S194",
+      "type": "Jefferson_1825_to_Henry_Lee_primary_retrospective_US_NPS",
+      "url": "https://www.nps.gov/inde/learn/historyculture/resources-declaration-quotes.htm",
+      "access": "1825_LETTER_EXCERPT_US_NATIONAL_PARK_SERVICE_READ",
+      "read_scope": "Read Thomas Jefferson 8 May 1825 letter to Henry Lee as transcribed by US NPS: retrospectively says the Declaration expressed common American sentiments; lists Aristotle, Cicero, Locke and Sidney among sources, explicitly disclaims mere copying.",
+      "supports": "Named author cites Locke and alternative classical/republican sources in retrospective account of 1776 political ideas.",
+      "does_not_support": "Not a contemporary 1776 working draft's marginal citation, no proof of exclusive Locke dependence, not verification of precise drafting sequence."
     }
   ]
 }
