@@ -1,5 +1,13 @@
 # 验收与修订日志
 
+## 2026-10-31｜Herman1993多章新材料与行动价值个体化（作者侧新增研究）
+
+- **新核作者文字**：[1993第三方整书OCR](https://www.scribd.com/document/1065343901/Barbara-Herman-The-practice-of-moral-judgment-1993)第1章印14–17（特别注25–26）、第10章印218–224；[Google Books书目](https://books.google.com/books/about/The_Practice_of_Moral_Judgment.html?id=RzdYu_6TzZ8C)校书名、HUP出版与起始页；不是出版社/图书馆初印图像，无1981/1993逐字异文校准。比较Kahn2026官方开放HTML§1/§3，AA4:399–400、420n数字学院版D1。
+- **核心学术新发现与纠正**：Herman承认义务限制可真实有效，但第一章**否认单纯许可行为必有特殊W**，注25对「许可判断本身是否有特殊W」最终倾向**作为德性态度**；第10章批评把“行动”直接等同外在动作、最终计划目标、单独每个微动作或永久生活准则。该书没有为本项目证明唯一行动分割法。
+- **成果实际落盘**：[对抗报告](../05-audit/BK3-ACTION-AS-WILLED-HERMAN-1993-KAHN-2026-INDIVIDUATION-2026.md)、BK3主论文第十八节、K-SEC-71来源登记、[原10案例模型v1.2加4项行动单位对照](../03-comparisons/BK3-COUNTERFACTUAL-BASING-EVIDENCE-PROTOCOL-2026.json)、离线结构守卫升级，HANDOFF/TODO已同步。新编辑规则`ACTION_AS_WILLED`为优先研究单位，对实际目的与理由、规范条件、有意附属方面核查；不给每微行为自动生成独立道德价值。
+- **验收不可升级**：本批只作者侧文献/逻辑推进；七项证明义务独立**0/7**，历史四轮覆盖7/7、4/7、3/7、2/7；AA4:393–400试验不扩；1785初版/V008两边原印D3未核。Draft PR#38未合并，未运行GitHub Actions/CI。
+
+
 ## 2026-10-31｜BK3二阶理由证据纠偏（新全文精确段落复读 + 原位防误证）
 
 - **原文再核**：[Kahn2026 §1及注11](https://onlinelibrary.wiley.com/doi/full/10.1111/phin.70036)——必要次要动机作用于准则，不得归结为外显动作but-for；[Keeling2024 §3.1、§3.2.1–2](https://onlinelibrary.wiley.com/doi/full/10.1111/phpr.13069)——混合式二阶理由同时要求实际因果维系和合理类别判断倾向，排除性回应也不可光从外观推定；[AA4:400](https://korpora.org/kant/aa04/400.html)、[407](https://korpora.org/kant/aa04/407.html)为数字学院版D1控制，**不是原版影像新发现**。
