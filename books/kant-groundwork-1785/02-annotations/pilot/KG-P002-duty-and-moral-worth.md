@@ -334,3 +334,9 @@ Noller（2025）[出版社公开8页正式节选](https://assets.cambridge.org/9
 康德[AA4:390.04–08](https://korpora.org/kant/aa04/390.html)区分`dem Gesetz gemäß`（合乎法则）与`um desselben willen`（为了法则）；[AA4:400.13–16/25–33](https://korpora.org/kant/aa04/400.html)真正强制“从义务时形式法则决定、质料原则被抽去，倾向在选择中不再决定”。如果友情等非道德欲望**仍是选择这项被允许目的的必要正面理由**，Kahn为何仍称整次行动为康德严义`aus Pflicht`？本报告给Kahn高阶计划最强回应，也给Herman1981将许可过滤和被许可行为本身特殊W分离的最强文本负担。没有证明任一方终局正确。
 
 **判别流程**：先论`C`和相关`due care`，再检查`R`是真实动机而非事后口头声明，再讨论法则究竟决定**准则优先级/可选集合**还是**本次目的/行动的最终根据**，最后才在严格价值对象下条件判W。真实行动`R/G`不可由外在录像确定；AA4:407认识限制依旧适用。P002继续工作稿，原研究首样本不扩、独立0/7、1785初印/V008页图未核。
+
+
+## 2026-10-30 AA4:400实际译注/句法补证：`ihm`的先行词不是`Handlung`
+
+新增[德文逐词句法+新学术反方审计](../../05-audit/AA4-400-DA-IHM-FORMAL-MATERIAL-DETERMINATION-VELLEMAN-2012.md)与[原创中文译文候选](KG-P002-AA400-DA-IHM-SYNTAX-TRANSLATION-CARD.md)。康德[AA4:400.10–16](https://korpora.org/kant/aa04/400.html)的`der Wille`、两个`er`和`ihm`指向**阳性的“意志”**；`wenn ... aus Pflicht`限定**出于义务行动**，`da ihm ...`提供“因为该意志被抽去质料性原则”的解释；不是要消灭行动中所有感性对象、兴趣/身体感受。**但是`alles`原文不许改窄成“仅违法欲望”**。[同页400.19–21](https://korpora.org/kant/aa04/400.html)准许对预期效果抱有倾向，却不授其法则性敬重；400.25–33要求真正出于义务时，倾向不能成为选择最终根据。故须分`MATERIAL_OBJECT_DESIRED`、`MATERIAL_REASON_SELECTING_PERMITTED_END`、`FORMAL_PRINCIPLE_DETERMINING_WILL`。
+**Kahn最强难点不取消**：真实许可限制`R=true`既不能等于`P`客观合义，也不能未经解释等于`G`法则对**此一被许可目的**的意志决定根据；如果友情是正面目标选择理由，是否违反400.15–16的`alles`仍OPEN。**真正新读**Velleman2012 NYU机构原稿PDF索引3/6/9/12原页图，提出“有欲望”与“有原则支持该欲望为足够行动理由”分开，此为学者解释性备选`E`，不是康德主试验第一手文字或独立哲学验收。P002 AA397–400不扩、1785初印仍未目视。
