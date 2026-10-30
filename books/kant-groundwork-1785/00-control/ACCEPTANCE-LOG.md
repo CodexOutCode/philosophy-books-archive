@@ -1,5 +1,13 @@
 # 验收与修订日志
 
+## 2026-10-31｜Kahn§2.1敬重发生机制与Wood2014论文边界（作者侧，哲学未验收）
+
+- **真实新补读**：[Kahn2026 Wiley全文§2.1](https://onlinelibrary.wiley.com/doi/full/10.1111/phin.70036)强主张主体将行为认作应做／仅许可→敬重动机被引发，二者必要综合联系，目标是“动机可用性”；其§1要求`conative`真实动机归属。AA4:401n数字学院版D1只说敬重是**法则对主体作用的结果**、法则为敬重对象；不能给`RESPECT_ELICITED⇒ACTUAL_BASING`通行证。AA4:398/399同情共在/形式决定对照。
+- **新增外部章节证据上限**：[Wood2014 OUP章摘要](https://academic.oup.com/book/11801/chapter-abstract/160864001)批评`aus Pflicht`仅是混合动机中让道德动机优先的简单定义，并区分特殊W和其他伦理价值；这是**出版社摘要而非26页章节全文**，不得自称Wood逐节论证已审。
+- **实质成果**：[五阶段四迁移桥审计](../05-audit/BK3-RESPECT-ELICITATION-LAW-REPRESENTATION-WOOD-2014-COUNTERREADING-2026.md)、P002**第23节**、[原协议v1.7](../03-comparisons/BK3-COUNTERFACTUAL-BASING-EVIDENCE-PROTOCOL-2026.json)与离线脚本、K-SEC-73来源登记和HANDOFF/TODO；同一U01准则ID不变，原案例数不变。作者侧结构检查不等于外部哲学成功，独审仍**0/7**。
+- **其他红线未变**：AA4:393–400分母不扩，AA401仅跨段D1；1785初印及V008双边D3未核，PR#38仍Draft不merge，无Actions/CI。
+
+
 ## 2026-10-31｜AA400句法范围、Kleingeld逆溯方向（作者侧审计，无哲学独审）
 
 - **实质原典纠错**：AA4:400.25–29`Nur das`所在句先谈法则作为敬重对象/命令，29–33另谈**出于义务的行动**，13–16明确条件句；旧P002 §二十一过强解读已修正，§二十二新写。AA数字德文只D1、跨段AA401不扩原试验。
