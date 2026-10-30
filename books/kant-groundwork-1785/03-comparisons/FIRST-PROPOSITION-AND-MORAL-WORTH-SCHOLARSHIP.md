@@ -77,3 +77,12 @@ Samuel Kahn, “The Motive of Duty and Kantian Moral Worth,” *Philosophical In
 本轮直接读取[Schönecker公开完整PDF](https://www.uni-siegen.de/files/default/media/documents/2026-01/2012_once_again.pdf)，**印页284–285原始PDF图像（索引3–4）**及286、287、295脚注27，重新校正此前“R∧F不能推出N”的抽象描述：作者**确实提出**主观敬重链、客观形式法则链、最后定义合并链，各自列出大/小前提；在接受其全部前提时，形式可有效。真正未证的桥是S2“义务要求/已发生的行动”类型转换、O1形式原则到客观道德法则、O2从特定“若出于义务行动”到“所有义务”的全称强化，以及M1从共同必要属性到义务定义的概念同一性。S1从397–399案例到“敬重”亦须解释与400–401邻文回填是否循环。
 
 印页295脚注27另明确讨论“出于义务”与“实际上合乎法则”的合取对道德价值充要式的影响；该注不是Kahn(2026)明确iff主张的独立证明。原论文的Allison(2011)与作者旧文(2001)当下仅通过Schönecker全文看到转述，未单独核原书。详见[逐前提哲学审计](../05-audit/R-B3-SCHOENECKER-2012-DEDUCTION-PREMISE-AUDIT.md)与[机器可读结构](R-B3-SCHOENECKER-DEDUCTION.json)。R-B3第三轮仍OPEN，7/7首次，4/7二轮，**2/7三轮（R-B3/G-B2），0/7独立证明验收**；1785初版目标影像仍未核。避免将“论证形式有效”写成“康德已证成规范律”。
+
+
+## 2026-10-30 回归第一命题与行动价值桥：已提出的桥，不等于已证成它的外延
+
+新增[论文正文候选：BK3实质竞争](../02-annotations/pilot/KG-P002-BK3-VALUE-TRANSMISSION-MANUSCRIPT.md)、[机读竞争案例](KG-P002-BK3-VALUATION-COMPARISON.json)。对上文原Kahn2026的审查纠错：**[Kahn2026§3](https://onlinelibrary.wiley.com/doi/full/10.1111/phin.70036)有明确的价值派生解释**：“从义务的行动是好意志的实例，其特殊价值派生于善良意志的无条件善”，不是他“完全不提供任何连接前提”；仍待证明的是**该桥从准则之某一层面如何进入整个被许可的具体动作**（`BK3_OBJECT`）与**次要许可过滤是否对当前行动真正有效**（`BK3_SCOPE`）。不能把“论文需要补充分论证”误写成“原作者根本没有说桥”。
+
+**与本仓旧Kleingeld2025全文的非重复式对照**：逆溯法解释《奠基》如何从“好意志无条件善”追问到“价值在准则→义务/敬重→尚待确定的法则”，却没有仅因具备解释链就独立证明Kahn让每一真实受道德许可筛查的`PERMITTED`行动都有同种严格W。Schönecker2012的严格推论方案与Kleingeld的regressive路径仍不等同。新学者**Eichhorn2026**用同一行动多种值得称赞/责难的意志品质提示`VALUE_OF_AN_ASPECT`、`SPECIAL_ACTION_W`、`PW/BW`不得偷换；其理论评价的是质量意志的赞责，**不能声称她已驳倒Kahn的康德意义W**。Eichhorn出版社多节检索段已读但完整PDF未目视，来源K-SEC-64。
+
+状态：作者侧论证修订，**不是**G-B1/BK3独立哲学通过，第一部分总样本和七项证明义务四轮旧统计不变。
