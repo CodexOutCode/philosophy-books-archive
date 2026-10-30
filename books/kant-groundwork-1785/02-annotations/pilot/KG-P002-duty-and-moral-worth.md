@@ -340,3 +340,10 @@ Noller（2025）[出版社公开8页正式节选](https://assets.cambridge.org/9
 
 新增[德文逐词句法+新学术反方审计](../../05-audit/AA4-400-DA-IHM-FORMAL-MATERIAL-DETERMINATION-VELLEMAN-2012.md)与[原创中文译文候选](KG-P002-AA400-DA-IHM-SYNTAX-TRANSLATION-CARD.md)。康德[AA4:400.10–16](https://korpora.org/kant/aa04/400.html)的`der Wille`、两个`er`和`ihm`指向**阳性的“意志”**；`wenn ... aus Pflicht`限定**出于义务行动**，`da ihm ...`提供“因为该意志被抽去质料性原则”的解释；不是要消灭行动中所有感性对象、兴趣/身体感受。**但是`alles`原文不许改窄成“仅违法欲望”**。[同页400.19–21](https://korpora.org/kant/aa04/400.html)准许对预期效果抱有倾向，却不授其法则性敬重；400.25–33要求真正出于义务时，倾向不能成为选择最终根据。故须分`MATERIAL_OBJECT_DESIRED`、`MATERIAL_REASON_SELECTING_PERMITTED_END`、`FORMAL_PRINCIPLE_DETERMINING_WILL`。
 **Kahn最强难点不取消**：真实许可限制`R=true`既不能等于`P`客观合义，也不能未经解释等于`G`法则对**此一被许可目的**的意志决定根据；如果友情是正面目标选择理由，是否违反400.15–16的`alles`仍OPEN。**真正新读**Velleman2012 NYU机构原稿PDF索引3/6/9/12原页图，提出“有欲望”与“有原则支持该欲望为足够行动理由”分开，此为学者解释性备选`E`，不是康德主试验第一手文字或独立哲学验收。P002 AA397–400不扩、1785初印仍未目视。
+
+
+## 2026-10-30 AA4:400.33—401.02跨页“遵法则，即使损及倾向”与二阶理由核查
+
+[新跨页原典/Keeling2024/Isserow2026完整研究](../../05-audit/AA4-400-401-CROSS-PAGE-MAXIM-KEELING-2024-ISSEROW-2026-SECOND-ORDER-BASING.md)复核[AA4:400.29–33](https://korpora.org/kant/aa04/400.html)接[AA4:401.01–02](https://korpora.org/kant/aa04/401.html)是一句完整的`Maxime`：“即使损及倾向仍遵法则”。**不应把AA4:400.33当成句子结束**，否则错过法则优先的准则内容；但401仍是邻文，不能扩大AA393–400分母。该句支持**稳定反事实优先**而不是必须实际心理冲突，不能因此直接得“仅许可友情行动严义W”。
+
+新实读Sophie Keeling2024 [Wiley开放HTML§3和注23](https://onlinelibrary.wiley.com/doi/full/10.1111/phpr.13069)提出高阶理由对一阶理由采纳的**实际影响＋理由类型适当性评价**；不同于Kahn2026“许可为准则必要限制”本身。审稿时应同时检查`ACTION_VETO`（受法则限制哪些行动）、`REASON_UPTAKE`（为什么觉得并且实际以友爱/体谅这一类理由行动）和`KANT_DETERMINING_GROUND`（法则在康德400/401严格意义上决定意志）三项，不能用第一项直接充当后两项的证据。新Isserow2026 [Wiley正式Early View全文](https://onlinelibrary.wiley.com/doi/10.1111/phpe.70014)将友情独立规范域与道德不同、朋友内部理由与维系关系的元理由分开，属**G₂规范权威背景争论**，不是Kahn`C∧F`反例；不要混同Isserow2022另外一篇研究。九案例v1.5已编码。原典仍D1、独立0/7。
