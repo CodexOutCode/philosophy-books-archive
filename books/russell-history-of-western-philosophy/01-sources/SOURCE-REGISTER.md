@@ -141,3 +141,15 @@ S153 Folger官方1681原书书目（ESTC R12162）和 S154 Grub Street重复原�
 **S170** records one UIUC 1690 copy with last actual pp465–467 wrongly printed 269–271, colliding with the original §50 pp268–269 printed label.
 **S171** is only a Fourth Printing text reflow of Russell, visually sampled cover and chapter TOC, NOT the original 1945 first printing.
 All exact access limits and next steps: [R01-K cards](../02-annotations/R01-k-witness.md), [access log](../05-audit/R01K-ACCESS-LOG.md).
+## R01-L：罗素原章实读 + 英法启蒙传播/政治接受之竞争证据（2026-10-31）
+
+- **S171（升级，非新增独立印次）**：PDFCROWD数字转排的Russell Fourth Printing已直接阅读III.XII印页596–603/XIV617–640/XV641–646的相关正文，并**目视**该PDF的p407（章XIV开头617）、p417（632）、p422（639–640）、p423（641–642）等；可核具体内容，**绝非1945初印实体页**。
+- **S173**：Russell第三卷第XII章2005 Jeffrey Ketland手工转录/2018网页转载，补核双向因果纲领；非第二个纸本。
+- **S174/S175**：Goldie2026 Oxford章节**摘要**/Tarlton1985 Cambridge期刊**extract**，具体提出早期写作动机与1689出版解释不能相互替代，均未取得正文全文。
+- **S176/S177**：Knights2011 Warwick学院库**摘要**论1690年代政治活动及学界重新评价；Thompson1976论文仅出版书目及开放开头，不能宣称两篇全文读完。
+- **S178/S182**：Voltaire Foundation的学术校本版次说明与Ross Hutchinson的1991书目，定位1733英/1734法文本、Locke题材和多语言传播通道；未读整套校本或专著。
+- **S179**：Edelstein/Kassabova2018 Cambridge共享论文的摘要与开头，提出‘Voltaire仰慕英国’的书信数据反问，未完整重做其证据。
+- **S180**：Locke《第二篇》§119/§§142–149**实际阅读**基于1824后出编辑文本，明确lev/exec/federative分职与人民保留撤立法权，**不是1690原印**。
+- **S181**：美国CRS分权思想史综述，补充Locke与Montesquieu在美国三权中各自位置；非原制宪会议一手档案。
+
+[研究十卡](../02-annotations/R01-l-historiography.md) · [本批审计](../05-audit/R01L-ACCESS-LOG.md)。此轮所有卡仍provisional，未读1945原印图。

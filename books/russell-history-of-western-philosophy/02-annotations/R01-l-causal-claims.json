@@ -1,0 +1,173 @@
+{
+  "schema_version": "0.1",
+  "batch": "R01-L",
+  "scope": "Russell Book III XII XIV XV historiographical causal evaluation using Locke and 2026 debates",
+  "count": 10,
+  "claims": [
+    {
+      "id": "R01L-C01",
+      "focus": "作者自设双向因果标准，不是朴素经济决定论",
+      "locator": "III.XII Philosophical Liberalism opening, printed pp596–597; S171/S173",
+      "best_reading": "罗素明确反对夸大哲学家因果作用和将理论家视为环境被动产物的两个极端；其史学评价应检个案中双向媒介，而不能先抹去本人方法纲领。",
+      "strong_counterpoint": "仅宣双向作用还不等于每条实际传播关系都被证明；应把‘时代框架、人物或书籍传播、政策实际影响、规范论证有效’分开。",
+      "next_proof": "依R01B既有编码检查III.XII、XIV、XV各个传播节点，须具备名称、时间、路径和反例。",
+      "causal_code": "program_not_case",
+      "source_ids": [
+        "S171",
+        "S173",
+        "S14"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01L-C02",
+      "focus": "1689–1690的写作误置：必须与1689出版时政治再定位分开",
+      "locator": "III.XIV A opening printed p617; screenshot S171 PDF p407; comparison earlier R01C-C04 / R01E",
+      "best_reading": "罗素关于革命后环境和文本用途的理解能够解释1690前后的政治争论与公开接受；当作‘出版史’线索有真实问题意识。",
+      "strong_counterpoint": "他将主要写作直接置1689–1690，与后世据早期书目/排斥危机形成的年代研究冲突。Goldie2026进一步强调即使书写源于c1680，也不能忽视出版者、出版许可与1689的积极意图。两段都不等于精确逐页改文已被本项目证实。",
+      "next_proof": "把约1679–83写作、1689发行、后世接受三栏分开，并回查同时代1690–1705读者证词。",
+      "causal_code": "chronology_and_publication_intent",
+      "source_ids": [
+        "S171",
+        "S174",
+        "S175",
+        "S129"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01L-C03",
+      "focus": "罗素亲自拒绝‘洛克只是大资本代言人’的半真判断",
+      "locator": "III.XIV D Property printed pp633–636, S171 text",
+      "best_reading": "罗素指出洛克同时包含有利于资本积累和近似强调劳动者占有的两套趋向，并批评断章取义；说明他的批判不是简单阶级标签，写作质量应保留这一长处。",
+      "strong_counterpoint": "称劳动产品归个人有‘社会主义倾向’，仍属于从现代立场回读十七世纪自然法，需避免把先行产权和雇佣契约理论直接套成现代公有制；原文§27–28以及§46–50均有内在争点。",
+      "next_proof": "比对R01-I六卡与Russell p633–636每项命题，建立概念归属与评语分层。",
+      "causal_code": "primary_interpretive_balance",
+      "source_ids": [
+        "S171",
+        "S130",
+        "S157"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01L-C04",
+      "focus": "产权—货币—雇佣劳动的工业化反证有力，但不自动驳倒洛克全部自然权利",
+      "locator": "III.XIV D Property printed pp635–636, last paragraphs pp639–640; S171 screenshot p422",
+      "best_reading": "罗素以机器化大企业中难分个人劳动份额说明洛克个人劳动—产权规则对现代生产分工不再直接适用，并将企业组织与国家权力变化相连；是具体而非空泛的历史对照。",
+      "strong_counterpoint": "这是现代制度可操作性的难题，不能直接推出洛克关于财产合法取得的一切规范条件皆不成立；§50关于政府内法律规制、公地§35、交换价值等为其重构留下调整空间。",
+      "next_proof": "核劳动产品分配论证、§§27–50、§119与现代公司制度具体史证，不以单个汽车工厂思想实验替代普遍证明。",
+      "causal_code": "normative_vs_institutional_practicability",
+      "source_ids": [
+        "S171",
+        "S157",
+        "S160",
+        "S130"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01L-C05",
+      "focus": "法国传播可以找到具名Voltaire文献媒介，但‘最主要’需要竞争路径",
+      "locator": "III.XII p600–601; III.XV p641; S171 screenshot p423",
+      "best_reading": "罗素不只并列英国法国环境，还点名Voltaire及其书信；独立Voltaire Foundation校本确认1733英译本/1734法文本与洛克、牛顿的实际主题传播，这是具体命名的媒介。",
+      "strong_counterpoint": "‘chief transmitter’是比较量词，不能由仅有一部畅销书得出。Hutchison书目指出译者、侨民网络及其他争论渠道，Edelstein/Kassabova研究反省把Voltaire英语经验线性化；其研究开篇而非全书证据已读。",
+      "next_proof": "建立法文1733/1734校本的‘提Locke处’索引、法语译本/读者信件至少两条平行通路，再给比较排名。",
+      "causal_code": "named_textual_transmission_not_exclusive",
+      "source_ids": [
+        "S171",
+        "S178",
+        "S179",
+        "S182"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01L-C06",
+      "focus": "1689后接受史不等于立即成为整个辉格派正统",
+      "locator": "III.XII p601; III.XIII p604–605; III.XV p641 and R01C/R01E",
+      "best_reading": "罗素强调英国政治思想与洛克的广泛和谐，在比较英国稳定与法国变革时有结构性解释力；Knights认为洛克及其同人1690年代确有政策游说和具体政治活动，不能反过来说影响为零。",
+      "strong_counterpoint": "后世史学既发现早期并非广受无差别拥护（Thompson及批评史），又逐步修正‘洛克完全无用’说法（Knights）；出版、引用、政治人脉、立法采用是四种不同影响。Thompson原论文当前只见出版社书目与开头，不宣全文已读。",
+      "next_proof": "下一批优先找1690–1705当事人明确引述或反驳、具体1690年代政策档案；按认可/反对/借用而非只计赞誉。",
+      "causal_code": "historical_reception_debate",
+      "source_ids": [
+        "S171",
+        "S175",
+        "S176",
+        "S177"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01L-C07",
+      "focus": "权力分立的洛克—孟德斯鸠—美国宪政不能压成单一作者箭头",
+      "locator": "III.XIV E Checks and Balances printed pp637–640; S171 screenshot p422",
+      "best_reading": "罗素确实在正文承认洛克主要将立法与行政分开，并在叙述法国时点名孟德斯鸠；其美国制度比较有实在思想史问题。",
+      "strong_counterpoint": "Locke《第二篇》§§143–149明列立法/行政/对外联合（federative）而非现代美国三部门，且§148认为行政与对外职能难以分置。CRS区分Locke铺垫与Montesquieu更完整三部门理论。不能把美国司法独立直接当Locke逐句设计。",
+      "next_proof": "继续对读Montesquieu《论法的精神》XI.6与美国联邦党人文集，区分源头、传播、制度落实三层。",
+      "causal_code": "multi_author_institutional_genealogy",
+      "source_ids": [
+        "S171",
+        "S180",
+        "S181"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01L-C08",
+      "focus": "经伯克利、休谟、边沁、马克思至斯大林的历史链是作者自认简图",
+      "locator": "III.XV Locke's Influence printed pp640–643; S171 screenshot p423",
+      "best_reading": "罗素在提出‘坚实头脑’到Stalin、‘柔软心肠’到Hitler的思想谱系时紧接着自认过度示意，只作为地图与记忆术；不能将此断成他宣称了严格历史必然律。",
+      "strong_counterpoint": "自认简化不免除其误导读者的风险：Bentham/Ricardo/Marx的具体接受与政治专断之间缺少逐层可核通道；Nietzsche对纳粹关系尤需避免断章，R04已有独立审题。",
+      "next_proof": "与R04 Nietzsche、R05逻辑谱系、R01-C马克思项目互相交叉，具名每一条实际传播文本，不能凭作者顺序代替因果链。",
+      "causal_code": "self_disclaimed_schematic_long_chain",
+      "source_ids": [
+        "S171",
+        "S14",
+        "S125"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01L-C09",
+      "focus": "现代国际社会契约是罗素对洛克的改造性主张而非洛克原文",
+      "locator": "III.XIV finale printed pp639–640, S171 screenshot p422",
+      "best_reading": "罗素把现代公司、国家竞争、国际组织带入洛克自然状态—共同裁判的逻辑，提出国际契约与政府的规范延伸，这构成有创意的哲学实践比较。",
+      "strong_counterpoint": "其国际政府建议属于1940年代作者的政治规范提议，不能归为洛克文本里的预言，也不能只凭两个国家不存在中央法官推出可行国际统一政府的充分性。",
+      "next_proof": "分Russell政治愿望、Locke自然状态国际比喻及实证国际法/机构三个对象；R01后续史学测试不给‘预测已验’标签。",
+      "causal_code": "authorial_1945_normative_extension",
+      "source_ids": [
+        "S171",
+        "S180",
+        "S130"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01L-C10",
+      "focus": "哲学影响力、宪制影响与思想真理分属不同验收口径",
+      "locator": "III.XII pp596–603; XIV pp617–640; XV pp641–646; Russell Preface S11; Broad 1947 previous R07 dossier",
+      "best_reading": "罗素序言及其三章构成明确研究承诺：政策接受和哲学内部效力并重；在财产与立法部分他常能把现代反例和历史语境作为理论压力测试。",
+      "strong_counterpoint": "‘哲学家著名/英国社会接受/美国成文宪制有相似分权/法国革命/技术逻辑结论成立’五类命题难度、证据、比较范围不同；如果等分为一个‘影响成功’会制造虚假证实。",
+      "next_proof": "将每个案例按思想来源、实际传播、具体政策、规范论证和1930–40年代政治应用五轴登记，第三方抽样查缺。",
+      "causal_code": "audit_dimensions_separated",
+      "source_ids": [
+        "S171",
+        "S173",
+        "S176",
+        "S130"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    }
+  ]
+}

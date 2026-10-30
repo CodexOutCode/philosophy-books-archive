@@ -1,0 +1,144 @@
+{
+  "batch": "R01-L",
+  "date": "2026-10-31",
+  "cards_count": 10,
+  "candidate_status": "provisional",
+  "russell_fourth_printing_reflow_pdf_screenshots": [
+    0,
+    407,
+    417,
+    422,
+    423
+  ],
+  "russell_1945_first_impression_original_physical_page_checked": false,
+  "source_S171_extended": true,
+  "dependent_on_prior_r01c_chronology_work": true,
+  "independent_academic_review": false,
+  "items": [
+    {
+      "id": "R01L-C01",
+      "source_ids": [
+        "S171",
+        "S173",
+        "S14"
+      ],
+      "category": "program_not_case",
+      "status": "provisional",
+      "original_edition_image_checked": false,
+      "independent_review": false
+    },
+    {
+      "id": "R01L-C02",
+      "source_ids": [
+        "S171",
+        "S174",
+        "S175",
+        "S129"
+      ],
+      "category": "chronology_and_publication_intent",
+      "status": "provisional",
+      "original_edition_image_checked": false,
+      "independent_review": false
+    },
+    {
+      "id": "R01L-C03",
+      "source_ids": [
+        "S171",
+        "S130",
+        "S157"
+      ],
+      "category": "primary_interpretive_balance",
+      "status": "provisional",
+      "original_edition_image_checked": false,
+      "independent_review": false
+    },
+    {
+      "id": "R01L-C04",
+      "source_ids": [
+        "S171",
+        "S157",
+        "S160",
+        "S130"
+      ],
+      "category": "normative_vs_institutional_practicability",
+      "status": "provisional",
+      "original_edition_image_checked": false,
+      "independent_review": false
+    },
+    {
+      "id": "R01L-C05",
+      "source_ids": [
+        "S171",
+        "S178",
+        "S179",
+        "S182"
+      ],
+      "category": "named_textual_transmission_not_exclusive",
+      "status": "provisional",
+      "original_edition_image_checked": false,
+      "independent_review": false
+    },
+    {
+      "id": "R01L-C06",
+      "source_ids": [
+        "S171",
+        "S175",
+        "S176",
+        "S177"
+      ],
+      "category": "historical_reception_debate",
+      "status": "provisional",
+      "original_edition_image_checked": false,
+      "independent_review": false
+    },
+    {
+      "id": "R01L-C07",
+      "source_ids": [
+        "S171",
+        "S180",
+        "S181"
+      ],
+      "category": "multi_author_institutional_genealogy",
+      "status": "provisional",
+      "original_edition_image_checked": false,
+      "independent_review": false
+    },
+    {
+      "id": "R01L-C08",
+      "source_ids": [
+        "S171",
+        "S14",
+        "S125"
+      ],
+      "category": "self_disclaimed_schematic_long_chain",
+      "status": "provisional",
+      "original_edition_image_checked": false,
+      "independent_review": false
+    },
+    {
+      "id": "R01L-C09",
+      "source_ids": [
+        "S171",
+        "S180",
+        "S130"
+      ],
+      "category": "authorial_1945_normative_extension",
+      "status": "provisional",
+      "original_edition_image_checked": false,
+      "independent_review": false
+    },
+    {
+      "id": "R01L-C10",
+      "source_ids": [
+        "S171",
+        "S173",
+        "S176",
+        "S130"
+      ],
+      "category": "audit_dimensions_separated",
+      "status": "provisional",
+      "original_edition_image_checked": false,
+      "independent_review": false
+    }
+  ]
+}

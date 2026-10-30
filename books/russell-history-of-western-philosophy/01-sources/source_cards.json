@@ -1519,10 +1519,10 @@
       "id": "S171",
       "type": "Russell Fourth Printing PDFCROWD reflow title and TOC screenshots",
       "url": "https://russell-j.sakura.ne.jp/cool/HWP_1945.pdf",
-      "access": "scoped_metadata_or_text_read_no_original_page_image",
-      "read_scope": "Used web PDF screenshots page 0 and 2 to inspect Fourth Printing title metadata and Book III chapter sequence: XII p596, XIII p604, XIV p617, XV p641.",
-      "supports": "Russell chapter order and virtual printed-page pointers for next research",
-      "does_not_support": "Not a scan of 1945 first printing nor verification of specific first-print variants"
+      "access": "PDFCROWD_fourth_printing_reflow_pdf_text_III_XII_XIV_XV_and_page_screenshots_read",
+      "read_scope": "2026-10-31 added direct PDF screenshots p0 title, p407 containing Russell Book III XIV opening printed p617, p417 containing consent/taxation printed p632, p422 ch XIV ending printed p639–640, p423 ch XV printed pp641–642; directly inspected web PDF text covering XII p596–603, XIV p617–640 and XV p641–646. It remains a reflowed, non-photographic Fourth Printing file and not 1945 first print.",
+      "supports": "Russell's own printed-page-labelled claims as witnessed in this Fourth Printing reflow: reciprocal method, 1689–90 composition error, two-sided capitalist/socialistic Locke property discussion, political institutions, named French intermediaries, admitted schematic intellectual genealogy, international social contract.",
+      "does_not_support": "Original 1945 first-print photograph, proof no Fourth Printing text corruption, authenticated original first-impression pagination, or independent confirmation of Russell's historical causal claims."
     },
     {
       "id": "S172",
@@ -1532,6 +1532,96 @@
       "read_scope": "1698 John Churchill University of Lausanne record, digitized 2008, Of Property p184; website labels Edition 4, conflicting with other descriptions of 1698 as third printing.",
       "supports": "Another 1698 source locator and chapter starting-page crosscheck",
       "does_not_support": "No physical §50 leaf read and edition-number inconsistency unresolved"
+    },
+    {
+      "id": "S173",
+      "type": "Russell Book III XII Philosophical Liberalism second web re-transcription",
+      "url": "https://criticathink.wordpress.com/2018/01/29/philosophical-liberalism-bertrand-russell-1945/",
+      "access": "scoped_read_details_in_read_scope",
+      "read_scope": "Directly read Jeffrey Ketland 2005 textual transcription on Critica 2018, opening through themes of mutual causal effects, rising commercial class and negative examples; another online retranscription of same Russell intellectual work.",
+      "supports": "Verifies scholarly reading location and explicit two-sided reciprocal method; not independent first-print witness.",
+      "does_not_support": "Cannot verify physical 1945 impression or treat copied text as independent author manuscript."
+    },
+    {
+      "id": "S174",
+      "type": "Goldie 2026 Writing and Publishing the Two Treatises abstract",
+      "url": "https://academic.oup.com/book/63006/chapter-abstract/565845810",
+      "access": "scoped_read_details_in_read_scope",
+      "read_scope": "Search result publisher abstract: Mark Goldie, Oxford Academic chapter published 16 June 2026, pp83–108, expressly distinguishes intention-in-writing (~1680) from intention-in-publishing (1689, Revolution Allegiance Controversy); web open returned inaccessible redirected page; abstract only.",
+      "supports": "Recent specialized argument for separating composition and publication, with named book context and bibliographic details.",
+      "does_not_support": "No full chapter read; not proof of day/month composition or specific wording changed by 1689."
+    },
+    {
+      "id": "S175",
+      "type": "Tarlton 1985 historical journal article extract on 1688/89 appropriation",
+      "url": "https://www.cambridge.org/core/journals/historical-journal/article/abs/rulers-now-on-earth-lockes-two-treatises-and-the-revolution-of-1688/C5B20AEEA3047E714D3A24420A4C2FDA",
+      "access": "scoped_read_details_in_read_scope",
+      "read_scope": "Cambridge publisher abstract/extract and bibliographic details: Charles D Tarlton, 1985 pp279–298, challenges collapse of earlier composition with 1688 Revolution interpretation; no full text access.",
+      "supports": "A documented secondary scholarly distinction between a text's occasion of composition and its later political interpretation.",
+      "does_not_support": "No independent full reception reconstruction and no proof of whether Locke himself endorsed every later use."
+    },
+    {
+      "id": "S176",
+      "type": "Knights 2011 Locke and Post-Revolutionary Politics author repository abstract",
+      "url": "https://wrap.warwick.ac.uk/id/eprint/36828/",
+      "access": "scoped_read_details_in_read_scope",
+      "read_scope": "University of Warwick public repository abstract and bibliographic record, Past & Present 213 (2011) pp41–86; author notes reinterpretations challenging broad influence while recovering Locke and friends' 1690s lobbying and policy activity. Repository says full output unavailable.",
+      "supports": "Concrete counterexample to either blanket denial or automatic universal influence after 1689; distinguishes theory's reception from author's political networks.",
+      "does_not_support": "Only abstract read, not evidence of exact bills or direct citations; cannot declare Locke led every Whig policy."
+    },
+    {
+      "id": "S177",
+      "type": "Thompson 1976 first reception study publisher bibliographic and beginning",
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/j.1467-9248.1976.tb00103.x",
+      "access": "scoped_read_details_in_read_scope",
+      "read_scope": "Publisher record and openly indexed introduction of Martyn P Thompson, Political Studies 24(2) (1976), pp184–191, early reception 1690–1705; full HTML through provider unavailable.",
+      "supports": "Established early reception research area and a named primary target for future adoption/citation counts.",
+      "does_not_support": "The conclusion and its strength have NOT been directly read from publisher full text; can reference secondary characterizations only."
+    },
+    {
+      "id": "S178",
+      "type": "Voltaire Foundation 1733/1734 Lettres critical edition guide",
+      "url": "https://voltaire.ox.ac.uk/publication/lettres-sur-les-anglais-i-iii/",
+      "access": "scoped_read_details_in_read_scope",
+      "read_scope": "Publisher Voltaire Foundation scholarly edition overview read: 2020/2022 three-volume critical edition, 1733 English Letters concerning the English Nation, French Lettres philosophiques 1734 and clandestine Lettre sur M Locke; complete edition body not read.",
+      "supports": "Traceable named mediator Voltaire across Locke and English science and politics and multiple publication-language contexts.",
+      "does_not_support": "Not proof Voltaire alone spread Locke, of entire book directly copied from Locke, or that Russell's quantitative chief-agent claim is uniquely true."
+    },
+    {
+      "id": "S179",
+      "type": "Edelstein and Kassabova 2018 Voltaire reception research shared article opening",
+      "url": "https://www.cambridge.org/core/journals/modern-intellectual-history/article/how-england-fell-off-the-map-of-voltaires-enlightenment/935B4F3B0FEAFFC19BFF885F2FCBC5DE/share/e088831b0684f678ec0d74bf685e33473e31425e",
+      "access": "scoped_read_details_in_read_scope",
+      "read_scope": "Open article share page, abstract and opening read: the Letters widely represented an English intellectual experience but authors interrogate the discrepancy with Voltaire's later correspondence maps; note first English 1733 vs French 1734.",
+      "supports": "Shows historical effect and cultural memory are not identical with a simple permanent Voltaire–England personal network.",
+      "does_not_support": "Not a full systematic data recreation or refutation of every French Lockean conduit."
+    },
+    {
+      "id": "S180",
+      "type": "Locke Second Treatise edited 1824 transcript §§119,142–149",
+      "url": "https://nlnrac.org/earlymodern/locke/documents/second-treatise.html",
+      "access": "scoped_read_details_in_read_scope",
+      "read_scope": "Direct site primary wording §§119,142–149: tacit consent in government, legislative/executive and federative power, legislative delegated trust, separation of federative and executive rarely practicable; page editor identifies 1824 Works reprint.",
+      "supports": "Primary argument for precise distinction of Locke's tripartite powers and governing consent, independent of Russell's historical simplification.",
+      "does_not_support": "Not first 1690 printed text or evidence US constitution was caused by these sections, nor physical first-edition page verification."
+    },
+    {
+      "id": "S181",
+      "type": "US Congressional Research Service historical division-of-powers commentary",
+      "url": "https://www.everycrsreport.com/reports/R44334.html",
+      "access": "scoped_read_details_in_read_scope",
+      "read_scope": "Read public CRS report separation-of-powers history explaining Locke legislative/executive distinction and Montesquieu later legislative/executive/judicial development, plus framers' American constitution setting.",
+      "supports": "Supports multiauthor genealogy and guards against conflating Locke's federative power with US judicial branch.",
+      "does_not_support": "Secondary legal synthesis, not direct framers' letters or constitutional drafting records."
+    },
+    {
+      "id": "S182",
+      "type": "Voltaire Foundation project overview of Locke and English France",
+      "url": "https://www.voltaire.ox.ac.uk/publication/locke-france-1688-1734/",
+      "access": "scoped_read_details_in_read_scope",
+      "read_scope": "Read Oxford Voltaire Foundation publisher book description for Ross Hutchinson/Hutchison Locke in France 1688–1734 (1991) with translations, personal exiled Protestant networks, Newton, language and Voltaire thirteenth letter chapters; no full book.",
+      "supports": "Identifies alternative French transfer media besides Voltaire alone and a concrete specialist source for later detailed mapping.",
+      "does_not_support": "Not independent reading of the whole book's proofs or conclusive comparative influence ranking."
     }
   ]
 }
