@@ -1,5 +1,10 @@
 # 唯一长期 TODO｜《道德形而上学奠基》
 
+## 2026-10-31 Kahn善良意志价值归属桥｜本轮交付；核心哲学证明义务仍OPEN
+
+**已经原文实质推进**：Kahn2026官方完整论文§2.5否定用「义务必然非偶然地客观做对」作为价值来源，§3明确从`ACTUAL_LAW_PRIORITY⇒GOOD_WILL_INSTANCE⇒DERIVATIVE_W`辩护；§1注3有独立`C`、§3注52保留善良意志本身价值的更深辩护、注54保留“康德应如此”历史/规范边界。沿[U01研究报告](../05-audit/BK3-GOOD-WILL-TRANSMISSION-BEARER-LOCALITY-ISSEROW-2026.md)分别审`GW_INSTANCE_SCOPE`（整项探访是否是GW实例）与`DERIVATIVE_VALUE_BEARER`（为何W属于整项仅许可行动而非局部限界或德性）；Kahn最强答辩是一条含规范限制的**统一实际准则**；Herman1993注25反方归德性，Isserow2022§3质疑**没有过滤的恰当关怀为何必须无W**、§4区别远离行动的沉睡保镖和实际过滤。报告不是无桥缺陷的指控，而是将桥从假说中明确化。[旧模型v1.4](../03-comparisons/BK3-COUNTERFACTUAL-BASING-EVIDENCE-PROTOCOL-2026.json)保留E10/A4/U5案例数量，单在U01添加6前提6异议12拒绝推论，离线守卫维护。P002论文已至**第二十节**、来源登记补录已落盘。**下一步**：对统一准则如何同时给「友情选择」和「法则限界」提供AA400意义上的实践决定根据做逻辑反证/回应；注意`BK3_C1/BK3_SCOPE_SECONDARY`、`BK3_C5/C6`仍OPEN。独立哲学0/7、1785初印/V008双边D3未核，PR38 Draft不合并不使用Actions/CI。
+
+
 ## 2026-10-31 原文实质推进｜Herman1993第1/10章行动单位（作者侧交付，哲学OPEN）
 
 **新读1993第三方连续文字**：Herman第1章印14–17（脚注25:许可判断自身有W？她更倾向归德性，不宣称该许可行为本身有特殊W）；第10章印218–224（行动描述问题、只看终点/每细节独立准则/永久生活准则三个方向的代价，同一行为—目的而不同规范理由可有不同实际准则）。[专项对抗报告](../05-audit/BK3-ACTION-AS-WILLED-HERMAN-1993-KAHN-2026-INDIVIDUATION-2026.md)、[原10例模型原位升级v1.2](../03-comparisons/BK3-COUNTERFACTUAL-BASING-EVIDENCE-PROTOCOL-2026.json)、BK3论文**第十八节**、来源登记K-SEC-71及离线结构守卫均已提交。**将`ACTION_AS_WILLED`暂定为评价主要单位**，不是冻结康德/ Kahn唯一行动同一性；有意道德显著细节单独审查，不把每次伸手/颜色选择自动创造W。下一步用这一单位检查Kahn与Herman的客观`C`及价值谓词对象，不扩原7义务分母。**BK3_C5=方法部分进展/哲学OPEN，C6=OPEN，独立验收0/7；1785初版/V008两侧D3未核，PR38 Draft不Ready/merge，Actions/CI继续禁止。**
