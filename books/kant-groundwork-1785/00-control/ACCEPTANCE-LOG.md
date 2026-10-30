@@ -1,5 +1,12 @@
 # 验收与修订日志
 
+## 2026-10-31｜AA400句法范围、Kleingeld逆溯方向（作者侧审计，无哲学独审）
+
+- **实质原典纠错**：AA4:400.25–29`Nur das`所在句先谈法则作为敬重对象/命令，29–33另谈**出于义务的行动**，13–16明确条件句；旧P002 §二十一过强解读已修正，§二十二新写。AA数字德文只D1、跨段AA401不扩原试验。
+- **对抗来源**：Kleingeld2025已读全文开放PDF今次重新核§§III/VI–VII逆溯条件（PDF截图403），其研究**不能自动向后评价Kahn2026**；Kahn2026仍由Wiley正式HTML支持，次要动机与AA400严格排除的解释冲突需进一步论证。
+- **交付**：[新审计](../05-audit/BK3-AA400-SCOPE-KLEINGELD-REGRESSIVE-NECESSITY-KAHN-SUFFICIENCY-2026.md)、[原机读协议v1.6](../03-comparisons/BK3-COUNTERFACTUAL-BASING-EVIDENCE-PROTOCOL-2026.json)同U01语法对象与`BRIDGE_S/BRIDGE_V`开放状态、离线检查器、主论文§二十一勘误/§二十二新稿、SOURCE-REGISTER及交接同步。不是新“证明轮次”，不是康德哲学已证；独立仍0/7，1785初版及V008两版D3缺，PR38 Draft未合并、无Actions/CI。
+
+
 ## 2026-10-31｜AA400选择的规范否决与具体择取（作者侧逐词审计，哲学未过）
 
 - **新增确实核读的一级文本**：[AA4:400.10–16及25–33与`Maxime`脚注](https://korpora.org/kant/aa04/400.html)，从义务⇒形式原则决定，`wenigstens ... bei der Wahl ganz ausschließt`更强于未来违规才启动的普通许可过滤；[AA4:401.11–16与敬重脚注](https://korpora.org/kant/aa04/401.html)，法则表象／敬重作为效果的因果先后，Kahn2026正式全文§1及注15区分`conative`与`doxastic`。AA仍为数字学院版D1，AA401仅跨段控制，**无1785初印、V008双原印图证升级**。
