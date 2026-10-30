@@ -690,3 +690,27 @@
 - **本次原典直接阅读**：[AA6:456.20–34](https://korpora.org/kant/aa06/456.html)区分由实践理性支持的`humanitas practica`（自由的主动共感/交流）与`humanitas aesthetica`（天然被动的同感可受性）；[AA6:457.01–04](https://korpora.org/kant/aa06/457.html)将被动传染式`Mitleidenschaft`区别于有义务关联的前者；[AA6:457.24–35](https://korpora.org/kant/aa06/457.html)明确培育同情自然感情为间接义务，将感情作为**出于道德原则而积极关怀**之手段，举不避开贫民/病房/拘押等人与困境的接触。
 - **来源等级**：1797另著**学院版可读德文转录**，**未目视1797原印影像**。可以反向给“1785康德认为任何同情感情出现都是道德缺陷”施压，但不能把“培养感情有德性价值”直接等同“每一具体同情动作有AA4:398严格特殊W”，也不能当1785原版版别证人。
 - 详细的*attunement → knowledge → maxim → act*关系与同情的两种“次要”参见[完整哲学对抗](../05-audit/AA4-400-AA5-118-AA6-456-457-JAMES-2024-COMPASSION-ROLES-AUDIT.md)。
+
+
+### K-SEC-63｜Jon Mandle (2024) *Kantian Review*：主观准则的因果解释与有限证据归因（Cambridge正式全文）
+
+- Jon Mandle, “[Maxims: Responsibility and Causal Laws](https://www.cambridge.org/core/journals/kantian-review/article/maxims-responsibility-and-causal-laws/8CBAFBAD3236878341721ABCE6CABA87),” *Kantian Review* **29(1)** (March 2024):**1–18**，DOI [10.1017/S1369415423000468](https://doi.org/10.1017/S1369415423000468)，**2023-12-13先行在线**；Cambridge开放许可 **CC BY-NC-ND 4.0**。
+- **本轮确实阅读Cambridge出版社开放完整HTML中§1“对象”、§2“行为与因果”、§3“准则归属”、§4“多重准则”、§5“准则层级/强度与德性”及结论有关段；并没有逐字审完全部印18页**。访问[期刊正式PDF](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/8CBAFBAD3236878341721ABCE6CABA87/S1369415423000468a.pdf/maxims_responsibility_and_causal_laws.pdf)时报超时，**未目视正式PDF页图**。
+- **作者的可争解释**：准则可类比为特定主体选择导致行为的“因果规律”，实际行为、其终极目的、激励内容与准则层级需相互区分。§3对[康德AA4:397](https://korpora.org/kant/aa04/397.html)商人例提出声誉/长期利益不影响时仍诚实的**反事实辨别策略**；§3明确指出反事实和内在准则不能直接观察，经验可提供**程度不同的证据**而非**严格确定**。§4–5说行动同时受多重长期、短期准则支配，彼此优先级常仅在利益冲突时显现；不能把一个微动作当成完整人格/特别W的独立判据。
+- **界限**：Mandle将准则理解成因果律**是现代解释者的理论主张**，并非康德1785逐字定义、经验决定论或已获同行一致认证；不借此证明G₂规范权威。见[真正完整审计](../05-audit/AA4-406-407-MANDLE-2024-MAXIM-ATTRIBUTION-EPISTEMIC-PROTOCOL.md)与[P002成对动机归因案例](../02-annotations/pilot/KG-P002-MOTIVE-ATTRIBUTION-CASEBOOK.md)。
+
+### K-PRI-32｜《奠基》第二部分AA4:406–407：从行为及自述不能经验性确定内在纯义务动机
+
+- **本轮新阅读目标**：[AA4:406.05–25](https://korpora.org/kant/aa04/406.html)和[AA4:407.01–16](https://korpora.org/kant/aa04/407.html)康德**学院版德文在线转录**：406说外在符合义务并不足确定确有特殊道德价值；407明确说哪怕自我深究，也无法**仅凭经验完全确证**某次行为的内在准则纯粹出于道德原因；不能从“单次外在善行”或“我自述善意”直接认定`FROM_DUTY`。
+- **必须保留另一面**：该段并不说所有人实际都无义务动机，亦不说一切经验归因没有证据价值；否定**绝对确定**不等于否定**可撤销的合理推断**。此处新增的是《奠基》**AA4:406–407跨段上下文**，**不加入首批AA4:393–400试验完成页数**。
+- **证据等级**：学院版电子转录D1，**未看1785首版这一段对应照片**，无原版两版D3；[动机不透明性审计](../05-audit/AA4-406-407-MANDLE-2024-MAXIM-ATTRIBUTION-EPISTEMIC-PROTOCOL.md)。
+
+### K-PRI-33｜1793《宗教》AA6:63：外在/自我经验仍不能透视准则纯洁性
+
+- **本轮实际核读**：[AA6:63.09–21](https://korpora.org/kant/aa06/063.html)，康德明确说外在经验对内在德性只能做推断，甚至行动者自己的内在经验也未必能可靠知晓其所宣称准则的纯净与稳定。
+- **出处限制**：**1793年《单纯理性限度内的宗教》**，仅跨著作解释压力；网页是学院版转录**非原印图像**，更不能替换1785初版文本。不得凭此将Mandle因果归因类比写成康德原来已详细制定的现代统计方法。[审计](../05-audit/AA4-406-407-MANDLE-2024-MAXIM-ATTRIBUTION-EPISTEMIC-PROTOCOL.md)。
+
+### K-PRI-34｜1797《道德形而上学·德性论》AA6:392：命令准则而非逐次心理状态可测性
+
+- **本轮实际核读**：[AA6:392.20–34](https://korpora.org/kant/aa06/392.html)：最高的道德完善是履行义务且**出于**义务，让法则不只是行为规则、还是`Triebfeder`；但法律所要求的是**准则**，不能从一个行动者对一次行为意向的自我报告获得绝对确定的纯净性。
+- **出处限制**：**1797另一著作**，学院版数字德文转录D1；既不新增AA4:393–400主样本，也不证成1785初版或V008影像。见[审计](../05-audit/AA4-406-407-MANDLE-2024-MAXIM-ATTRIBUTION-EPISTEMIC-PROTOCOL.md)。
