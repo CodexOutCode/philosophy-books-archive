@@ -312,3 +312,10 @@ Noller（2025）[出版社公开8页正式节选](https://assets.cambridge.org/9
 **新增学术压力不是同义反例**：[Leonie Eichhorn 2026, *Philosophical Quarterly* 76(1):110–126](https://doi.org/10.1093/pq/pqae067)明确讨论**一个行动同时体现褒与贬的不同意志品质**，认为称赞与责难无需净额相抵。但她的`PW/BW`是质量意志/反应性赞责理论，不等于康德AA4:398严格`ächter moralischer Wert`；因此不能靠“混合褒贬可并存”证明Kahn的`W_KAHN`形式自相矛盾，只能要求解释具体`W`评价何种行动/准则的哪一方面。**该文只能以出版社多节检索正文阅读，未取得完整可分页正式PDF或Oxford完整稳定HTML**；已登记K-SEC-64。原[已全文读的Kleingeld2025方法论](../../03-comparisons/KLEINGELD-2025-FULLTEXT-REVIEW.md)只是本轮交叉调用、绝不重复算“新全文”。
 
 主译注中`GOOD_WILL`、`SPECIAL_W_KANT`、`GENERAL_PRAISE`、`BLAME`、`VIRTUE`继续分开，不预设任何现代作者的`iff`就是康德原句。P002 AA4:397–400、整批AA4:393–400、原四轮作者侧7/7、4/7、3/7、2/7及**独立哲学0/7**均不变；1785关键内页影像/V008两版印80影像仍未完成。
+
+
+## 2026-10-30 BK3进一步落实：实际许可过滤、适当注意及三个行动尺度
+
+[最新研究专题](../../05-audit/BK3-ACTUAL-PERMISSION-FILTER-ACTION-INDIVIDUATION-HERMAN-2019-DUE-CARE.md)新取得Herman2019原书影印9–21的文字与印9/12/15/20实际目视：不能把`not impermissible`自动当成本次综合合义`C`，因为具体情境、履行方式及动机可能带来进一步道德错误；`due care`次级注意义务源于原有义务所保护的价值，**不同于Kahn的secondary duty motive**。
+为Kahn最强定义提出本项目可反驳的`MAXIM_INTEGRATION`、`NORMATIVE_UPTAKE`、`CONTRASTIVE_GOVERNANCE`三项指标，强调“道德许可为这次行动的**实际必要实践理由**，并进入准则”，非事后合法标签；指标不是学者/Kant亲自设定的充要式，也**不要求**当场发生主观冲突或有一个可见被否决选项。行动评价区分`PLAN/WHY`、`HOW/IMPLEMENTATION`和`MICRO/PHYSICAL`，不能机械按杯子选择次数累加特别W，也不可预先排除有`due care`价值的履行细节。
+**后继核心**仍`BK3_OBJECT`：从一个计划受法则实质限制，如何非循环地说整个被许可计划拥有AA4:398特别W，而不只是该准则中守义务的一面有好意志价值？研究范围、D1/D3及独立验收0/7均未升级。
