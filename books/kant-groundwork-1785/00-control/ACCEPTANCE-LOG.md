@@ -1,5 +1,13 @@
 # 验收与修订日志
 
+## 2026-10-30｜康德1788/1797“情感辅助但不生成法则”一手文本＋James2024 Cambridge全文对抗
+
+- 实际直读康德学院版德文[AA5:118.09–23](https://korpora.org/kant/aa05/118.html)（**1788**）与[AA6:456.20–34](https://korpora.org/kant/aa06/456.html)、[AA6:457.01–04/24–35](https://korpora.org/kant/aa06/457.html)（**1797**）对应行号，并复核[AA4:400](https://korpora.org/kant/aa04/400.html)与401上下文。**没有核这些后期著作初印本影像，不能用于1785版D3**。
+- 阅读[David James, “Rousseau and Kant on the Moral Value of Compassion,” *Kantian Review*29(4)(2024):551–568](https://www.cambridge.org/core/journals/kantian-review/article/rousseau-and-kant-on-the-moral-value-of-compassion/833C29F61E305BCE85CB2684064A27DA)官方Cambridge**开放HTML全文**相关章节§1–4及注，未目视正式PDF页图。Reath2006 ch1官方搜索返回片段但完整页面重定向失败，仅**低级别片段来源**，与ch3前轮完整阅读分开。
+- [新审计](../05-audit/AA4-400-AA5-118-AA6-456-457-JAMES-2024-COMPASSION-ROLES-AUDIT.md)确认三功能必须分开：**关切线索、协助实行、决定根据**。James辅助同情与Kahn辅助道德许可**不等同**；AA6对培养同情的间接义务不等于《奠基》此次行动特殊W；注意并不等于Isserow2019的有证据支持的认识能力。来源新登记K-SEC-61/62及K-PRI-30/31；独立评审未通过。
+- **状态未变**：首批AA4:393–400与既有第四轮7/7、4/7、3/7、2/7作者侧覆盖，独立0/7；V008、1785初版影像和Henson1979剩余页仍缺，未运行完整仓库Python检查、不触发Actions/CI、不Ready/合并PR。
+
+
 ## 2026-10-30｜排倾向的语义与规范权威跨层检查：康德AA4:400–401＋Reath2006正式正文
 
 - **真正证据**：本次实读[AA4:400.25–33](https://korpora.org/kant/aa04/400.html)、[AA4:401.03–16及敬重脚注全文](https://korpora.org/kant/aa04/401.html)学院版德文转录（无原版照片升级）；读[Reath2006 Oxford正式章节HTML](https://academic.oup.com/book/6528/chapter/150439738)§I–IV关键段，作者原文、非摘要/二手简介，未目视正式PDF。新增来源K-SEC-60与康德K-PRI-29。
