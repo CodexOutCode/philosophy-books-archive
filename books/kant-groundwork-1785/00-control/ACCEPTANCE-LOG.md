@@ -1,5 +1,12 @@
 # 验收与修订日志
 
+## 2026-10-30｜BK3_SCOPE从“有许可限制”进入“限制性必要理由是否等于形式意志决定根据”
+
+- **原典/正式作者论文直接重核**：康德AA4:390.04–08、398.08–27、399.35–400.16/25–33及401.11–16**学院版数字德文转录**，无1785原版照片升级；[Kahn2026 Wiley正式开放HTML](https://onlinelibrary.wiley.com/doi/10.1111/phin.70036)§1、§3、注11与54明确次要许可是**本次准则中真实必要理由**，其注54又将“历史康德实际持说”与“现代规范上应持说”分开。旧Herman1981第三方连续转录印371–375及1983旧已核原刊印236作反方，**本次未伪称取得1981 JSTOR正式全篇图**。
+- **新提交**：[完整哲学对抗](../05-audit/BK3-SCOPE-SECONDARY-NECESSARY-REASON-VS-DETERMINING-GROUND-AA400.md)、[BK3主论文§十](../02-annotations/pilot/KG-P002-BK3-VALUE-TRANSMISSION-MANUSCRIPT.md)、[P002](../02-annotations/pilot/KG-P002-duty-and-moral-worth.md)、[9案例JSON v1.3](../03-comparisons/KG-P002-BK3-VALUATION-COMPARISON.json)。新增`P`（客观合义许可）/`R`（许可作为实际准则必要理由）/`G`（法则为本次行动决定根据）三级，给出友情选择探访、法则真实否决违义探访的**Kahn最强合规计划**；`R`确有实际作用，但不逻辑自动推出法则为具体目标**正面决定理由**或严义`W`。AA400.13–16“质料原则被抽去”对二级动机扩张是最窄强文本难点；强Herman反方也须解释高阶法则优先为何不算该次准则的真实决定根据。
+- **本轮性质**：作者侧理论对抗和JSON结构检查，不是正式哲学第二人独立审查、不是独立论文/新资料D3；首批AA393–400不扩，七原证明义务作者侧四轮7/7、4/7、3/7、2/7、哲学独立0/7，1785原印/V008双版原图未核，PR38持续Draft，无GitHub Actions/CI或合并。
+
+
 ## 2026-10-30｜BK3_OBJECT一般归属获得原典正证；Kahn二级许可的外延仍未证明
 
 - **本轮真正读的原典**：[AA4:394.13–28](https://korpora.org/kant/aa04/394.html)好意志价值不受失败抹消；[AA4:398.01–19](https://korpora.org/kant/aa04/398.html)某准则有/无道德内容；[AA4:399.35–400.16](https://korpora.org/kant/aa04/399.html)直接说`Handlung aus Pflicht`有W，且W在`Maxime/Prinzip des Wollens`中；[AA4:401.03–16](https://korpora.org/kant/aa04/401.html)邻文行为价值/法则决定。版本D1数字转录，**不是1785初版原印**。1786印13已核`sondern in der Maxime`；1785对应缺段的版本比对仍D1，不可假称双侧印页已核。
