@@ -10,7 +10,16 @@ DATA = Path(__file__).resolve().parent.parent / "03-comparisons" / "BK3-COUNTERF
 
 def validate(d):
     s=d["scope"]
+    assert d["schema_version"] == "1.1"
     assert d["research_status"] == "AUTHOR_STUDY_OPEN"
+    options=d["proof_target_protocol"]["options"]
+    assert {x["id"] for x in options} == {"K_DEED","K_ACTION_QUA_MAXIM","K_END_WITHIN_PLAN"}
+    assert all(x["attribution"]=="RESEARCHER_FORMALIZATION_UNSETTLED" for x in options)
+    assert "NO_VERDICT" in d["proof_target_protocol"]["if_unresolved"]
+    hybrid=d["keeling_hybrid_protocol"]
+    assert hybrid["conjunction_required"] is True
+    assert hybrid["explicit_conscious_rehearsal_required"] is False
+    assert hybrid["apparent_vs_objective_reason_separated"] is True
     assert (s["primary_pilot"],s["main_card"]) == ("AA4:393-400","KG-P002 AA4:397-400")
     assert s["kant_1785_facsimile_newly_checked"] is False
     assert s["v008_both_editions_imaged"] is False
@@ -31,6 +40,18 @@ def validate(d):
     assert x["E03"]["probe"]["compared_action_outcome"]=="SAME"
     assert x["E03"]["probe"]["compared_reason_basis"]=="DIFFERENT"
     assert x["E03"]["conclusion"]=="BASING_DIFFERENCE_WITHOUT_DEED_DIFFERENCE"
+    e03=x["E03"]["interpretive_correction"]
+    assert x["E03"]["second_order_basing"]=="CAUSAL_REASON_SHIFT_STIPULATED_APPRAISAL_NOT_ESTABLISHED"
+    assert e03["keeling_doxastic_condition"]=="NOT_ESTABLISHED"
+    assert e03["keeling_full_hybrid_basing"]=="NOT_ESTABLISHED"
+    assert e03["kahn_necessity_target"]=="UNSETTLED"
+    assert e03["no_kahn_refutation_from_same_outcome"] is True
+    e05=x["E05"]["interpretive_correction"]
+    assert x["E05"]["proposed_actual_gate"]=="MORAL_VETO_STIPULATED_NOT_INFERRED_FROM_SINGLE_REMOVAL"
+    assert x["E05"]["second_order_basing"]=="NOT_ESTABLISHED"
+    assert e05["keeling_full_hybrid_basing"]=="NOT_ESTABLISHED"
+    assert e05["keeling_doxastic_condition"]=="NOT_ESTABLISHED"
+    assert e05["single_but_for_diagnostic"]=="NEITHER_SUFFICIENT_POSITIVE_NOR_SUFFICIENT_NEGATIVE"
     assert x["E04"]["probe"]["compared_action_outcome"]=="DIFFERENT"
     assert x["E04"]["proposed_actual_gate"]=="NONE_STIPULATED"
     assert x["E09"]["actual_world"]["normative_status"]=="C_FALSE_STIPULATED"
@@ -50,7 +71,13 @@ def negative_tests(d):
         lambda z:z["scope"].update(kant_1785_facsimile_newly_checked=True),
         lambda z:z["cases"][0].update(independent_philosophical_acceptance=True),
         lambda z:z["invalid_inferences"][0].update(must_reject=False),
-        lambda z:z["new_open_bridges"][0].update(status="PASS")
+        lambda z:z["new_open_bridges"][0].update(status="PASS"),
+        lambda z:z["cases"][2]["interpretive_correction"].update(keeling_full_hybrid_basing="PROVEN"),
+        lambda z:z["cases"][2]["interpretive_correction"].update(no_kahn_refutation_from_same_outcome=False),
+        lambda z:z["cases"][4]["interpretive_correction"].update(keeling_doxastic_condition="PROVEN"),
+        lambda z:z["cases"][4].update(proposed_actual_gate="PROVED_BY_PROBE"),
+        lambda z:z["proof_target_protocol"]["options"][0].update(attribution="KAHN_EXPLICITLY_ASSERTED"),
+        lambda z:z["keeling_hybrid_protocol"].update(conjunction_required=False)
     ]
     for mutate in mutations:
         sample=copy.deepcopy(d)
