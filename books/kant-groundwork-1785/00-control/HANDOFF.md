@@ -1,5 +1,14 @@
 # 接手说明｜当前阶段
 
+## 2026-10-31 当前接力｜AA400原文的wenigstens／bei der Wahl语义断点
+
+- **本轮真正的原典进展**：直接回查[AA4:400.10–16、25–33](https://korpora.org/kant/aa04/400.html)「`aus Pflicht`须`formelles Princip`决定」「`wenigstens ... bei der Wahl ganz ausschließt`：至少从**当次选择权衡**排除倾向」及[AA4:401.11–16与敬重脚注](https://korpora.org/kant/aa04/401.html)「法则表象而非期望效果作决定根据；`Achtung`为法则作用于主体的效果、并非法则的原因」。**全部AA电子D1，AA401是跨段控制；1785初版/V008原印图证没有新增**。Kahn2026 Wiley §1将心理促动`conative`与认知`doxastic`分离（注15接AA401n），不能靠一句「我敬重法律」宣布决定根据通过。
+- **新的实质压力**：将已锁定U01分为`L0_ADMISSIBILITY`真实法则筛选、`L1_SELECTION`友情在两种许可选择a/b中正面择a、`L2_INTEGRATED_MAXIM`整个主体意愿原则的价值承载者。**`¬LAW_DISCRIMINATES(a,b)`不推出`¬LAW_L0_PRIORITY`；`LAW_L0_PRIORITY`也不推出`AA400_WHOLE_GROUND`**。Kahn最强是同一条法则优先+友情具体选择的统一准则；Herman最强是法则没正面要求实施这个可做可不做的行动。逐句AA400的`alles ... entzogen`、`ganz absondern`是Kahn次要动机解释必须处理的强反方原典事实。
+- **实际提交**：[新审计](../05-audit/BK3-AA400-NEGATIVE-EXCLUSION-VS-POSITIVE-DETERMINATION-2026.md)、P002主论文**§二十一**、[旧模型原位v1.5](../03-comparisons/BK3-COUNTERFACTUAL-BASING-EVIDENCE-PROTOCOL-2026.json)内新三层及10项拒绝错误推论、`validate_bk3_counterfactual_basing.py`静态守卫、K-PRI-38来源登记增量；保留旧E10/A4/U5、U01身份不变，不开第五轮、无新原印阅读等级。
+- **下一自然任务**：围绕`AA400.15–16/25–33`就「倾向在选择权衡中完全排除」与Kahn`SECONDARY`含友情正面理由的**兼容性**作真正独立哲学反驳/复核；可将`AA401`的法则表象／敬重效果结构同Kahn §1对读，但不得从心理动机自述证明形式决定根据。旧`BK3_C1`和`BK3_SCOPE_SECONDARY`仍OPEN，`C5/C6`不升。
+- **状态和操作红线**：主样本AA393–400，旧四轮覆盖7/7、4/7、3/7、2/7，**独立哲学0/7**。1785原印/V008双版D3缺、PR#38 Draft未合并，GitHub Actions/CI绝对不运行。
+
+
 ## 2026-10-31 最新断点｜Kahn善良意志价值归属桥的最强论证/最强反方已落实
 
 - **这次真正新增的原文对抗**：[Kahn2026正式Wiley §2.5–§3](https://onlinelibrary.wiley.com/doi/10.1111/phin.70036)明确**不是**由`non-accidental rightness`保证每次做对而推出W：主体可能误认义务，§1注3已有客观`C`独立门。§3以`GOOD_WILL_INSTANCE⇒DERIVATIVE_W`给正面价值桥；注52好意志本身的进一步价值辩护不在该论文，注54允许修订性而非历史解释。故不能再用“过滤没保证100%正确”或“Kahn完全没提供价值桥”两种稻草人代替正面反驳。
