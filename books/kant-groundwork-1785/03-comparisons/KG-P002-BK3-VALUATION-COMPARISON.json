@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.3",
+  "schema_version": "1.4",
   "project": "kant-groundwork-1785",
   "topic": "KG-P002-BK3_VALUE_TRANSMISSION",
   "status": "author_interpretive_comparison_not_independent_verdict",
@@ -101,6 +101,10 @@
         "candidate_action_description": "assistance as implemented from a morally determining maxim",
         "action_qua_maxim": "PRIMARY_DUTY and no actual conflict STIPULATED; value attribution to action is prima facie text-supported, though Wood dispute remains",
         "success_irrelevant": "Yes, outcome success not required if C of attempted aid is stipulated"
+      },
+      "aa400_motive_grammar_assessment": {
+        "reason": "If primary law as determining ground stipulated, inclination toward result does not by itself disprove that ground; objective C separately reviewed",
+        "grade": "STIPULATED_THEORY_TEST_NOT_OBSERVED_MIND_OR_D3_1785"
       }
     },
     {
@@ -125,6 +129,10 @@
         "candidate_action_description": "whole visit as an action done for affection within an actually adopted limiting moral-law maxim",
         "action_qua_maxim": "Whether this describes action FROM DUTY remains BK3_SCOPE_SECONDARY OPEN; do not deny action-worth general principle",
         "success_irrelevant": "Visit's pleasantness and outcome not sufficient for strict W"
+      },
+      "aa400_motive_grammar_assessment": {
+        "reason": "R(actual moral veto) may be true while positive reason selecting this permissible end is friendship; whether that qualifies as G for Kant's 'aus Pflicht' is OPEN",
+        "grade": "STIPULATED_THEORY_TEST_NOT_OBSERVED_MIND_OR_D3_1785"
       }
     },
     {
@@ -149,6 +157,10 @@
         "candidate_action_description": "isolated preference for clean cup colour versus the whole morally governed hosting/visiting plan",
         "action_qua_maxim": "The micro-choice is not independently specified as acting FROM DUTY; no separate morally worthy token automatically follows",
         "success_irrelevant": "Picking desired colour only tracks preference satisfaction"
+      },
+      "aa400_motive_grammar_assessment": {
+        "reason": "Material microchoice reason can differ from the law-prioritized PLAN's ground; do not multiply special action W per physical subaction",
+        "grade": "STIPULATED_THEORY_TEST_NOT_OBSERVED_MIND_OR_D3_1785"
       }
     },
     {
@@ -173,6 +185,10 @@
         "candidate_action_description": "qualified action under potentially more than one maxim/aspect; avoid net scoring",
         "action_qua_maxim": "Attribution may depend on which maxim actually controls this action; Eichhorn's PW/BW not the same as Kant strict W",
         "success_irrelevant": "Objective normative C cannot be presumed from favorable outcomes"
+      },
+      "aa400_motive_grammar_assessment": {
+        "reason": "No additional ground assignment without stipulating each maxim's role",
+        "grade": "STIPULATED_THEORY_TEST_NOT_OBSERVED_MIND_OR_D3_1785"
       }
     },
     {
@@ -197,6 +213,10 @@
         "candidate_action_description": "objectively prohibited action from a sincere but mistaken duty judgment",
         "action_qua_maxim": "Kahn's explicit C gate excludes this from W_KAHN even when subjectively duty-driven; other agent values separable",
         "success_irrelevant": "Unexpectedly beneficial outcome does not repair C"
+      },
+      "aa400_motive_grammar_assessment": {
+        "reason": "If primary law as determining ground stipulated, inclination toward result does not by itself disprove that ground; objective C separately reviewed",
+        "grade": "STIPULATED_THEORY_TEST_NOT_OBSERVED_MIND_OR_D3_1785"
       }
     },
     {
@@ -220,6 +240,10 @@
         "candidate_action_description": "reasonable urgent warning attempt grounded in law-respecting maxim",
         "action_qua_maxim": "AA4:394 good will can retain worth if efforts do not reach their intended result; no phantom value for undelivered message",
         "success_irrelevant": "FAILED_OUTCOME but STIPULATED_C true"
+      },
+      "aa400_motive_grammar_assessment": {
+        "reason": "If primary law as determining ground stipulated, inclination toward result does not by itself disprove that ground; objective C separately reviewed",
+        "grade": "STIPULATED_THEORY_TEST_NOT_OBSERVED_MIND_OR_D3_1785"
       }
     },
     {
@@ -243,6 +267,10 @@
         "candidate_action_description": "successful safety notice done for attention",
         "action_qua_maxim": "No special from-duty action worth inferred solely from success",
         "success_irrelevant": "SUCCESSFUL_OUTCOME does not imply F"
+      },
+      "aa400_motive_grammar_assessment": {
+        "reason": "Successful outcome does not supply law as actual motive",
+        "grade": "STIPULATED_THEORY_TEST_NOT_OBSERVED_MIND_OR_D3_1785"
       }
     },
     {
@@ -266,6 +294,10 @@
         "candidate_action_description": "visit under actual moral priority with affection selecting the permissible goal",
         "action_qua_maxim": "General action W grounded in maxim has textual support; SECONDARY as Kant AUS PFLICHT remains OPEN",
         "success_irrelevant": "no success condition needed"
+      },
+      "aa400_motive_grammar_assessment": {
+        "reason": "R(actual moral veto) may be true while positive reason selecting this permissible end is friendship; whether that qualifies as G for Kant's 'aus Pflicht' is OPEN",
+        "grade": "STIPULATED_THEORY_TEST_NOT_OBSERVED_MIND_OR_D3_1785"
       }
     },
     {
@@ -289,6 +321,10 @@
         "candidate_action_description": "visit merely observed to conform with duty",
         "action_qua_maxim": "P does not entail R; no worth verdict follows from objective legality alone",
         "success_irrelevant": "no outcome premise"
+      },
+      "aa400_motive_grammar_assessment": {
+        "reason": "P true does not imply actual R; a fortiori it does not prove G or strict W",
+        "grade": "STIPULATED_THEORY_TEST_NOT_OBSERVED_MIND_OR_D3_1785"
       }
     }
   ],
@@ -297,14 +333,17 @@
     "K-SEC-56",
     "K-SEC-63",
     "K-SEC-64",
-    "K-SEC-65"
+    "K-SEC-65",
+    "K-SEC-66"
   ],
   "links": {
     "manuscript": "../02-annotations/pilot/KG-P002-BK3-VALUE-TRANSMISSION-MANUSCRIPT.md",
     "first_proposition": "FIRST-PROPOSITION-AND-MORAL-WORTH-SCHOLARSHIP.md",
     "filter_audit": "../05-audit/BK3-ACTUAL-PERMISSION-FILTER-ACTION-INDIVIDUATION-HERMAN-2019-DUE-CARE.md",
     "action_qua_maxim_audit": "../05-audit/BK3-OBJECT-ACTION-QUA-MAXIM-AA399-401-VERSION-SENSITIVE-REASSESSMENT.md",
-    "secondary_scope_audit": "../05-audit/BK3-SCOPE-SECONDARY-NECESSARY-REASON-VS-DETERMINING-GROUND-AA400.md"
+    "secondary_scope_audit": "../05-audit/BK3-SCOPE-SECONDARY-NECESSARY-REASON-VS-DETERMINING-GROUND-AA400.md",
+    "aa400_grammar_audit": "../05-audit/AA4-400-DA-IHM-FORMAL-MATERIAL-DETERMINATION-VELLEMAN-2012.md",
+    "aa400_translation_card": "../02-annotations/pilot/KG-P002-AA400-DA-IHM-SYNTAX-TRANSLATION-CARD.md"
   },
   "review": {
     "author_analytical_checks": "not_equivalent_to_independent_philosophical_acceptance",
@@ -429,5 +468,57 @@
     "text_challenge_to_herman": "AA4:399-400 grounds worth in the maxim; why cannot the moral-law-governed whole maxim qualify for action worth despite permissible end motivated by friendship?",
     "distinguish_historical_and_normative": "Kahn2026 fn54 explicitly allows historical-Kant reading might be wrong while saying Kant should adopt his theory. Do not conflate Kant-1785 exegesis with modern Kantian revision.",
     "interpretive_weight": "Tentatively stricter AA4:400 text supports no automatic secondary=>special-W extension; this does not settle the dispute independently."
+  },
+  "aa400_grammar_and_ground_role": {
+    "status": "author_side_grammatical_text_support_plus_open_philosophical_interpretation",
+    "report": "../05-audit/AA4-400-DA-IHM-FORMAL-MATERIAL-DETERMINATION-VELLEMAN-2012.md",
+    "translation": "../02-annotations/pilot/KG-P002-AA400-DA-IHM-SYNTAX-TRANSLATION-CARD.md",
+    "grammatical_controls": [
+      {
+        "term": "der Wille / er / ihm",
+        "referent": "the masculine will; ihn is further will in 400.32, not the feminine action Handlung",
+        "implication": "formal/material principles compete as determining grounds of WILL, not physical removal of objects"
+      },
+      {
+        "term": "wenn eine Handlung aus Pflicht geschieht",
+        "referent": "explicit restrictive condition: in case an action is done from duty",
+        "implication": "cannot swap 'done from duty' with objective 'conforms to duty'"
+      },
+      {
+        "term": "da ihm alles materielle Princip entzogen worden",
+        "referent": "explanatory because/since clause; all material PRINCIPLES abstracted from the will's determining grounds",
+        "implication": "does not command elimination of empirical desire; 'alles' still prohibits weakening exclusion to forbidden desire alone"
+      }
+    ],
+    "semantic_tests": [
+      {
+        "id": "MATERIAL_OBJECT_DESIRED",
+        "anchor": "AA4:400.19-21",
+        "stance": "Compatible with desire for contemplated action's effect; mere feeling presence is not a special-W disqualifier"
+      },
+      {
+        "id": "MATERIAL_REASON_FOR_PERMITTED_END",
+        "anchor": "Kahn2026 section 1",
+        "stance": "Friendship positively selects visit among permissible options; real constraint R can coexist; eligibility of this full action for AA400 'aus Pflicht' remains OPEN"
+      },
+      {
+        "id": "FORMAL_LAW_AS_DETERMINING_GROUND",
+        "anchor": "AA4:400.13-16 and .29-33; AA4:401.11-16",
+        "stance": "Law's representation determines will in strict case; whether higher-order veto qualifies is disputed"
+      },
+      {
+        "id": "ENDORSEMENT_E",
+        "anchor": "Velleman2012 NYU author manuscript PDF pp 4,7,10 screenshots; published Routledge chapter pp343-359 not collated",
+        "stance": "A desire requires a sufficient valid principle to count as action reason; this is a contemporary interpretive candidate not Kant's defined fourth motive"
+      }
+    ],
+    "debate": {
+      "k": "Upper-level adoption of conditional moral-law-prioritized plan with friendship specifying a morally permitted end; requires showing this is strict Kantian determination despite material end-selection",
+      "h": "A real moral veto can shape an agent's maxim without the permitted visit's positive determinant being law; requires showing why the whole law-prioritized maxim is ineligible for strict W",
+      "current_reading": "Stricter historical-Kant explanation has stronger AA400 'alles' and 398 sympathy-case support; Kahn's normative revision under footnote 54 remains a live distinct claim",
+      "final_verdict": "OPEN not independently adjudicated"
+    },
+    "source_register_new": "K-SEC-66",
+    "source_integrity": "Velleman NYU manuscript 31 digital pages, screenshots zero-index 3,6,9,12; no page by page collation with Routledge print pp343-359; 1785 first-edition Kant images still missing"
   }
 }
