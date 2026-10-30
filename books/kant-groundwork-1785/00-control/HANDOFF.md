@@ -1,5 +1,14 @@
 # 接手说明｜当前阶段
 
+## 2026-10-30 最新断点｜原典已明示行动W“在准则之中”，BK3一般对象问题不能再虚设为无文本价值桥
+
+- **新实质成品**：[AA4:394、398、399–401逐行论证与1785/1786异文警示](../05-audit/BK3-OBJECT-ACTION-QUA-MAXIM-AA399-401-VERSION-SENSITIVE-REASSESSMENT.md)。**本轮真实读**学院版[AA4:398.01–19](https://korpora.org/kant/aa04/398.html)（`Maxime`有/缺道德内容）、[AA4:399.35–400.16](https://korpora.org/kant/aa04/399.html)（`Handlung aus Pflicht`**直接**被赋特别W且其根据在`Maxime/Prinzip des Wollens`）、[AA4:394.13–28](https://korpora.org/kant/aa04/394.html)（好意志即使目的未达仍有价值、已尽掌控手段）、[AA4:400.25–33](https://korpora.org/kant/aa04/400.html)（从义务行动排倾向决定）、[AA4:401.03–16](https://korpora.org/kant/aa04/401.html)（邻文法则决定/主体中之善）。**重要的新纠错**：旧文件常把`BK3_OBJECT`全视为“找不到准则之善何以使行动有特殊W”，但康德自己**已经直接说明这种行动归属**。新拆`BK3_OBJECT_GENERAL`（**原典文本有正面答案，仅D1文本级，不是独立哲学审核**）、`BK3_SCOPE_SECONDARY`（Kahn把仅实际许可过滤的动作纳入`aus Pflicht`是否忠实原文，仍OPEN）、`BK3_ACTION_TOKEN`（计划W并不自动数倍传给茶杯选择等物理微动作，仍OPEN）。**不能把Kahn的现代扩展已经成立来冒充康德原句**。
+- **新实作**：[BK3论文正文候选§九](../02-annotations/pilot/KG-P002-BK3-VALUE-TRANSMISSION-MANUSCRIPT.md)、[P002主注释](../02-annotations/pilot/KG-P002-duty-and-moral-worth.md)、[JSON七例v1.2](../03-comparisons/KG-P002-BK3-VALUATION-COMPARISON.json)追加“尽责尝试但无效果”与“有益结果却只有自利”的成对例子，区分`SUCCESS`、客观`C`和准则`F`。先前已有[Reath2006出版社第3章全文阅读记录](../05-audit/AA4-400-401-NEIGUNG-EXCLUSION-REATH-2006-AUTHORITY-BRIDGE.md)，**本轮只通过当前出版商搜索索引**得到“事后回看真实W/事前判断拟采取行动理由”的新精确分层，**没有直接再取到完整PDF/不能虚称新全文**。
+- **版本护栏尤要保留**：学院版AA4:399.35–37的显式`sondern in der Maxime`为**1786二版印13既已目视**之文字，**1785首版相应处不载这段文字**目前仍只根据数字转录D1而未目视1785原印图；AA400.01–09另用`Princip des Wollens`表原则归属，但此回读**不是**新原版照片。K-PRI-35为已读原典新用途，不是新发现初版扫描。1785和V008原版图像仍不核销。
+- **真正下一问**：给Kahn最强解释`SECONDARY_PERMISSION_FILTER`真参与整体准则且`C`真实，审它如何满足AA4:400`aus Pflicht`和“倾向的影响排除”两个原典条件；任何反对必须正面接住原文已经赋给`Handlung`W这一事实，不可继续攻击稻草人的“没有任何价值传递路径”。Wood自我约束必要式、Herman1981许可与真正行动W区别及Kahn2026§1/3继续对抗。原四轮作者侧7/7、4/7、3/7、2/7，**独立哲学0/7**；主试验AA393–400/P002397–400不扩，仍Draft PR38，无Actions/CI、不合并。
+
+
+
 ## 2026-10-30 最新断点｜Herman2019原书印9–21：许可过滤须真正作用于计划；但仍不能自动传递特殊W
 
 - **真实新核**：Barbara Herman, “[Being Prepared: From Duties to Motives](https://doi.org/10.1093/oso/9780198846253.003.0001),” Oxford2019 *Oxford Studies in Normative Ethics* vol9 pp9–28，[32页原书排版预览PDF](https://api.pageplace.de/preview/DT0400.9780192585219_A38614812/preview-9780192585219_A38614812.pdf)实际读印**9–21**，截图目视PDF零基**19、22、25、30（印9、12、15、20）**，**印22–28尚不可读，未完成全章**。原文提出**类型未被绝对禁止**并不必然意味着具体情境/动机下无道德错误；`due care`次级/附属义务响应原有义务**所保护的价值**，`system motive`可以在没有当场实际心理冲突时对计划/注意/执行起真实作用。**Herman的secondary due-care duty不是Kahn的secondary duty motive**，两者不能偷换。
