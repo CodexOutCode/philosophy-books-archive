@@ -356,3 +356,9 @@ Noller（2025）[出版社公开8页正式节选](https://assets.cambridge.org/9
 **真正在原典上继续推进的两层检验**：[AA402.16–35](https://korpora.org/kant/aa04/402.html)区分为防信誉受损而守诺与出于义务守诺，不能从外在同样履约推相同W；[AA421.06–08](https://korpora.org/kant/aa04/421.html)测试的是**完整准则**能否普遍化，不是仅动作外观通过就证明本次由义务决定。因此强制分`FULL_MAXIM_NORMATIVE_STATUS`与`ACTUAL_DUTY_DETERMINING_GROUND`，最后才看Kahn/Wood/Herman等各自的`W`。**不能无证宣称“纯自利守诺的完整准则本身已通过普遍立法测试”**；AA402只是确证两种理由和原理不同，需要分别测试。
 
 **新增学术正文阅读级别**：Biondi2024 *Kantian Review*29(4):527–549，之前**K-SEC-04只有摘要**；现在已确实打开并读Cambridge开放正式HTML §1–4有关正文，已经在**原登记卡更新阅读级**；并未获得正式期刊PDF页图，原书1785版仍未验。**Kahn次要许可动机是否也是康德严义`aus Pflicht`依旧OPEN**。首批AA393–400、P002397–400保持，独立0/7。
+
+
+## 2026-10-31 AA4:420n 主观准则实际采用问题：修正N/D两级检验的同一性漏洞
+
+[本轮原典与Walsh2024最新严审](../../05-audit/AA4-420N-MAXIM-IDENTITY-WALSH-2024-JUDGMENT-EXECUTION-CORRESPONDENCE.md)及[九案例v1.7同一准则ID校验](../../03-comparisons/KG-P002-BK3-VALUATION-COMPARISON.json)纠正了一个旧版审稿潜在漏洞。**规范`N`和真实动机`D`依然必须分开**，但**不得把不同准则混在一次行为价值判定中**：[AA4:420脚注](https://korpora.org/kant/aa04/420.html)明确主观`Maxime`是主体实际依以行动、受无知和倾向等条件影响的原则，与客观普遍实践法则相异；[AA4:421](https://korpora.org/kant/aa04/421.html)要求能同时愿**这项准则**普遍立法，不是单纯对外在动作筛查；[AA4:427](https://korpora.org/kant/aa04/427.html)区分`Triebfeder`主观欲求与`Bewegungsgrund`客观意欲根据。因此`N(m_duty)`的通过不可以拼上`D(a,m_selfish)`而推出本次`W`。须为每条有内容的真实候选准则记录固定`MAXIM_ID`，规范和事实判断共享同一对象，遇到`i≠j`必须拿`IDENTITY_OR_REFINEMENT_PROOF`，并且不能凭主体事后“我也守义务”的口头声明修补内心归因。
+**Walsh2024** [Cambridge正式开放全文](https://www.cambridge.org/core/journals/kantian-review/article/kants-principia-diiudicationis-and-executionis/F60013FE39D895D9104E12C79188452E)真正实读，提出早期康德`diiudicationis`（客观裁断）与`executionis`（主观执行）由对道德法则的认识/道德感受机制相连，**但认识不充分保证执行**；不必把两级视为隔绝，也不能据此宣布`N⇒D`。原稿讲义未直接取得图证；Allison2011第4章仅Oxford**摘要**而非正文。D1跨段控制不增加AA393–400首批分母，Kahn次级许可的历史`aus Pflicht`仍OPEN，独立0/7。
