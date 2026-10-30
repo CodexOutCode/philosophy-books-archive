@@ -1,5 +1,8 @@
 # 接手说明｜当前阶段
 
+
+**本轮后续补读重要落点**：Isserow2022接受稿正文19–22页“achievement-based non-accidentality”提出以**结果与实际相关能力/动机之间的恰当关系**取代对旁观反事实“道德保镖”的依赖；正文27–29又主张坏品格者一次实际善行仍可能有价值。详见上文新审计§8。要真正反驳她的多元价值方案，必须给出**错误但真诚施助、纯幸运做对、相关道德能力的独立区分**，不可只是把道德价值重新命名为“被归入善举的行为”。
+
 ## 2026-10-30 最新断点｜Herman1981原刊可读全文 + Isserow2022 34页作者接受稿页图
 
 - **与上次不同的实物收益**：Herman1981 *On the Value of Acting from the Motive of Duty*, *Philosophical Review* 90(3):359–382，已获取带原印页码的[第三方可读连续正文](https://www.scribd.com/document/465893895/Herman-On-the-Value-of-Acting-from-the-Motive-of-Duty-pdf)并审§I–IV，重点印367–370/374–375/377–381；**不是**权威JSTOR原印PDF整篇视觉审校。Isserow2022 *Doubts about Duty as a Secondary Motive*，[利兹大学White Rose正式作者接受稿](https://eprints.whiterose.ac.uk/id/eprint/176150/)共34数字页（机构封面+33正文），§1–5及结论全文读，PDF零基索引**1/15/25已实际目视图像**，终刊PDF逐字对校未做。
