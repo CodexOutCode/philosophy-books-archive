@@ -580,3 +580,15 @@
 - *“On the Value of Acting from the Motive of Duty,” The Philosophical Review* 90(3):359–382；[作者书目/摘要](https://philpeople.org/profiles/barbara-herman/publications)，1993年重印收录在 *The Practice of Moral Judgment*。
 - **实际层级**：[1981原论文摘要的可读转录](https://diversityreadinglist.org/on-the-value-of-acting-from-the-motive-of-duty/)、作者书目、1993重印书籍的搜索索引片段；**未读1981完整初刊或1993完整重印本**。可见片段对“只有义务许可限制、被许可行为本身是否有特殊道德价值”较Kahn2026严格，但该潜在冲突必须以初刊全文重新核审，不得作为已经独立解决的事实。
 - 与已实际目视1983原论文印236–239不同，**1981论文的图像证据为零**；也不与1785版原典影像混同。
+
+
+### K-SEC-50 更新｜Barbara Herman (1981) 连续正文阅读升级
+
+先前K-SEC-50中“只核摘要与重印搜索片段”为**历史状态**，现增量升至：真正可读[1981期刊第359–382页、节I–IV的完整第三方文字转录](https://www.scribd.com/document/465893895/Herman-On-the-Value-of-Acting-from-the-Motive-of-Duty-pdf)（保留逐页印页码和注脚，**非JSTOR/出版社直接原刊图像独立视觉核查**）。确证印367–370的“共同充分不推出实际行动根据”、印374–375的“仅被许可的行为受义务限制仍不自动有本篇特殊道德价值”、印377–381的AA4:398同情案例非全称排斥。原刊书目仍为*Philosophical Review* 90(3):359–382，DOI 10.2307/2184978；1993重印是否改动未核。见[新审计](../05-audit/HERMAN-1981-ISSEROW-2022-MOTIVE-STRUCTURE-ADVERSARIAL-REVIEW.md)。
+
+### K-SEC-51｜Jessica Isserow (2022) 实读正式接受稿全文，Filter/Bodyguard/Character三重反方
+
+- *“Doubts about Duty as a Secondary Motive,” Philosophy and Phenomenological Research* 105(2):276–298，2021-07-21在线、2022-09刊期，DOI [10.1111/phpr.12821](https://doi.org/10.1111/phpr.12821)；[利兹大学White Rose馆藏](https://eprints.whiterose.ac.uk/id/eprint/176150/)与[PDF](https://eprints.whiterose.ac.uk/id/eprint/176150/3/%5Bppr%5D%20%5Bfinal%5D%20Doubts%20about%20duty%20as%20a%20secondary%20motive.pdf)。
+- **证据级别**：33页作者接受稿+1页馆藏版权封面共34个PDF数字页；§1–5与Conclusion的完整可提取正文已读，PDF零基索引**1/15/25**实际核图，**未逐页图像审校、未与终刊PDF逐字对校**。其作者稿与终刊页码**不能直接用PDF索引等号换算**。
+- **哲学证据**：§3“filter”道德筛子不足以证明每个有价值行为都必须道德许可预筛；§4“bodyguard”虽免去多余念头却可能脱离此次行动真实决定根据，且过度要求稳定性；§5总体品格与一次具体行动价值需分开；Conclusion提出多元有价值动机候选（义务主要动机或具体关切），明言尚需未来辩护。**作者不是康德1785的版本见证**。
+- **限制**：Isserow作为现代独立哲学反方，不独立证成康德全部道德价值条件，更未解决G₂无条件效力。详见[对抗分析](../05-audit/HERMAN-1981-ISSEROW-2022-MOTIVE-STRUCTURE-ADVERSARIAL-REVIEW.md)。
