@@ -1,5 +1,12 @@
 # 验收与修订日志
 
+## 2026-10-31｜BK3二阶理由证据纠偏（新全文精确段落复读 + 原位防误证）
+
+- **原文再核**：[Kahn2026 §1及注11](https://onlinelibrary.wiley.com/doi/full/10.1111/phin.70036)——必要次要动机作用于准则，不得归结为外显动作but-for；[Keeling2024 §3.1、§3.2.1–2](https://onlinelibrary.wiley.com/doi/full/10.1111/phpr.13069)——混合式二阶理由同时要求实际因果维系和合理类别判断倾向，排除性回应也不可光从外观推定；[AA4:400](https://korpora.org/kant/aa04/400.html)、[407](https://korpora.org/kant/aa04/407.html)为数字学院版D1控制，**不是原版影像新发现**。
+- **已回写**：[细校报告](../05-audit/BK3-NECESSARY-REASON-AND-SECOND-ORDER-HYBRID-CORRECTION-2026.md)、[10案16负例原JSON改为schema1.1](../03-comparisons/BK3-COUNTERFACTUAL-BASING-EVIDENCE-PROTOCOL-2026.json)，更正旧报告E03/E05并增订BK3论文第十七节、HANDOFF/TODO、离线校验器。二阶归属及Kahn「必要性对象」仍OPEN；对原作者的学说解释没有冒称解决争议。
+- **严格未通过**：这是作者侧研究与结构检查，不构成外部独立哲学审稿；七义务0/7，1785原印和V008双版图像未核；原试验AA393–400不扩。PR38继续Draft，GitHub Actions/CI不执行。
+
+
 ## 2026-10-31｜BK3反事实因果与Kahn—Herman来源链审计（作者侧，不是独立哲学通过）
 
 - **实质理论推进**：读[AA4:400](https://korpora.org/kant/aa04/400.html)、[401](https://korpora.org/kant/aa04/401.html)、[407](https://korpora.org/kant/aa04/407.html)数字学院版及Kahn2026、Keeling2024官方开放HTML，回看已有Mandle2024全文论证；从原典407得出不可凭经验确定纯粹动机的上限，避免无根据的“验证内心”结论。
