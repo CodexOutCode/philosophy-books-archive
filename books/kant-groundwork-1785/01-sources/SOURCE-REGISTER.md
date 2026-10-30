@@ -567,3 +567,16 @@
 ## 2026-10-28 新增原始读法证据
 
 原版1786印页15（Paderborn第一部分PDF索引15）确见“Es kann daher nichts anders”，对比Stephen Orr 1785印页15.21转录“Es kann also nichts anders”。该连接词被记录为V-009，属于双版转录D1与第二版影像D3的组合；1785扫描仍未核实，不得宣称完成双版校勘。研究者认为二者都表示推论，其理论意义仍待审。分析见[邻文桥卡](../02-annotations/pilot/KG-P002-TRANSITION-15-17.md)。
+
+
+### K-SEC-49｜Richard G. Henson (1979)：动机共同充分、两套价值判准（初刊全文未读）
+
+- *“What Kant Might Have Said: Moral Worth and the Overdetermination of Dutiful Action,” The Philosophical Review* 88(1):39–54，DOI 10.2307/2184778；[JSTOR](https://www.jstor.org/stable/2184778)。
+- **实际层级**：JSTOR检索可读原论文开篇几段及目录书目；后续p42–54原文未获得完整访问。原论文开头确提出“同一道德合宜行为可被义务敬重与倾向/审慎共同充分决定”以及不同价值解释的研究方向；后续具体双模型术语来自他人介绍，暂不当已直接核定原文。
+- 用途：[动机共同决定专题审计](../05-audit/MOTIVE-OVERDETERMINATION-HENSON-HERMAN-KAHN-2026.md)。不得由低层级阅读宣称全篇论证通过。
+
+### K-SEC-50｜Barbara Herman (1981)：主要动机、次要限制与行动特殊价值（初刊全文未读）
+
+- *“On the Value of Acting from the Motive of Duty,” The Philosophical Review* 90(3):359–382；[作者书目/摘要](https://philpeople.org/profiles/barbara-herman/publications)，1993年重印收录在 *The Practice of Moral Judgment*。
+- **实际层级**：作者公开书目摘要、重印书籍的搜索索引片段；**未读1981完整初刊或1993完整重印本**。可见片段对“只有义务许可限制、被许可行为本身是否有特殊道德价值”较Kahn2026严格，但该潜在冲突必须以初刊全文重新核审，不得作为已经独立解决的事实。
+- 与已实际目视1983原论文印236–239不同，**1981论文的图像证据为零**；也不与1785版原典影像混同。
