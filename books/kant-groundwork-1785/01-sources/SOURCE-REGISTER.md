@@ -592,3 +592,16 @@
 - **证据级别**：33页作者接受稿+1页馆藏版权封面共34个PDF数字页；§1–5与Conclusion的完整可提取正文已读，PDF零基索引**1/15/25**实际核图，**未逐页图像审校、未与终刊PDF逐字对校**。其作者稿与终刊页码**不能直接用PDF索引等号换算**。
 - **哲学证据**：§3“filter”道德筛子不足以证明每个有价值行为都必须道德许可预筛；§4“bodyguard”虽免去多余念头却可能脱离此次行动真实决定根据，且过度要求稳定性；§5总体品格与一次具体行动价值需分开；Conclusion提出多元有价值动机候选（义务主要动机或具体关切），明言尚需未来辩护。**作者不是康德1785的版本见证**。
 - **限制**：Isserow作为现代独立哲学反方，不独立证成康德全部道德价值条件，更未解决G₂无条件效力。详见[对抗分析](../05-audit/HERMAN-1981-ISSEROW-2022-MOTIVE-STRUCTURE-ADVERSARIAL-REVIEW.md)。
+
+
+### K-SEC-51 增量｜Isserow2022作者接受稿正文21–22页真实图像与脚注22（2026-10-30）
+
+[同一正式机构作者稿](https://eprints.whiterose.ac.uk/id/eprint/176150/3/%5Bppr%5D%20%5Bfinal%5D%20Doubts%20about%20duty%20as%20a%20secondary%20motive.pdf)新增**实际PDF截图**零基索引**21、22**（正文“Page21/33”“Page22/33”）：正文21页注22将信念与动机并列，并用“茶叶占卜决定何者正确、却真诚出于义务并碰巧做对”的案例质疑道德成就的**认识偶然性**。正文21–22页明确主张成就的相关**能力运用**，而非对所有近似可能世界的可靠成功。此证据等级是**机构作者接受稿PDF文本+这两页直接图像**，不是已对2022终刊印276–298全篇影像逐字校勘；论文自己的“未完成的多元价值方案”仍不被当成正式康德学说。见[专审](../05-audit/ISSEROW-2022-EPISTEMIC-PROVENANCE-MORAL-ACHIEVEMENT-2026.md)。
+
+### K-SEC-49 增量｜Henson1979直接可核印39–40，仍非16页全文（2026-10-30）
+
+[JSTOR正式书目与原刊开头文字](https://www.jstor.org/stable/2184778)直接可核印39–40：39双动机共同充分、40区分普遍化准则检验所得许可与进一步证明“必须”两步。**印41–54无法直接读全**；fitness-report/battle-citation之印48、50论点来自[Herman1981注明原页引述](https://www.scribd.com/document/465893895/Herman-On-the-Value-of-Acting-from-the-Motive-of-Duty-pdf)和其他学者概述，不提升到Henson本人整篇全文。详见[新审计](../05-audit/ISSEROW-2022-EPISTEMIC-PROVENANCE-MORAL-ACHIEVEMENT-2026.md)。
+
+### K-SEC-52｜Spencer Heitman (2025) 大学硕士论文，**只有官方摘要**
+
+[*Moral Worth and Motivational Demands*](https://scholarworks.uark.edu/etd/5844/)，美国阿肯色大学哲学MA论文（2025-09），机构页面书目与长摘要**本轮实读**；论文全文下载403，**未通读正文**。摘要指出：从`right-making features`出发的动机仍可能因关切程度/权衡比例失当而导致行为不正当；作者提出care-based解释。该文本提供进一步反诘线索，而非证据级已核全文的反驳。**绝不能**把2025硕士论文说成康德1785作者版本见证、独立哲学裁决或2026年期刊定论。
