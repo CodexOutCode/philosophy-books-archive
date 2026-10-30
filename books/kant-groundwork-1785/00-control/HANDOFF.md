@@ -1,5 +1,15 @@
 # 接手说明｜当前阶段
 
+## 2026-10-30 最新断点｜AA4:407直接禁止凭行为/自述“确认纯义务动机”，Mandle2024提供可撤销的准则取证
+
+- **本轮新核第一手康德文本**：[AA4:406.05–25](https://korpora.org/kant/aa04/406.html)、[AA4:407.01–16](https://korpora.org/kant/aa04/407.html)学院版德文数字转录：即使看到外在符合义务、或人经过最严自我审查，经验仍不能以绝对确定性确认内在准则是**纯出于义务**；自利可能被隐藏或被不自觉地合理化。但**不能把“不能完全证明”写成“证明它不存在”或“没有任何经验辨别力”**。另外实读[AA6:63.09–21](https://korpora.org/kant/aa06/063.html)（1793《宗教》）及[AA6:392.20–34](https://korpora.org/kant/aa06/392.html)（1797《德性论》）数字德文：自省仍不保证纯意向确定性；两部是**后期另一著作，不算1785版证人**，AA406/407是主AA393–400之外的跨段控制。
+- **新真正出版商一手全文**：[Jon Mandle2024《Maxims: Responsibility and Causal Laws》](https://www.cambridge.org/core/journals/kantian-review/article/maxims-responsibility-and-causal-laws/8CBAFBAD3236878341721ABCE6CABA87), *Kantian Review*29(1):1–18，2023-12-13提前在线，Cambridge**开放HTML§1–5及结论相关段实际读取**，正式PDF访问超时**未目视**。其准则作为主体限定的因果律是**学者理论候选而非康德原典真值**；§3商人声誉风险消失时是否仍诚实的反事实可提高准则归因证据，不能获得严格确定；§4–5一项外在行为可由多层长期/短期准则共同解释。
+- **真正交付**：[完整严审](../05-audit/AA4-406-407-MANDLE-2024-MAXIM-ATTRIBUTION-EPISTEMIC-PROTOCOL.md)、[P002成对动机归因案例卡](../02-annotations/pilot/KG-P002-MOTIVE-ATTRIBUTION-CASEBOOK.md)，以及P002主注释、James旧审计、SOURCE-REGISTER K-SEC-63/K-PRI-32/33/34、唯一TODO与验收日志。案例卡把**外在相同**的救人行动分为“同情仅提醒、义务决定”与“同情直接决定、义务未发挥作用”，明确心理原因是**思想实验先设（STIPULATED）**而非录像核实；真现实情形标`UNDETERMINED`，多情境证据只作`INFERRED_WITH_RIVALS`。同一商人公道标价也可有利益/正义两种真实解释，反事实只能作可撤销证据。
+- **直接后继的难题**：哲学解释时`F`作为案例假设可条件推值，但现实动机取证不得冒充独立证明；区分James的`SALIENCE`、Isserow`BELIEF_JUSTIFICATION`、Kahn`DECISIVE_DUTY`，再问`KAHN_BK3`“好意志赋该次特殊W”是否成立，不能用实证证据替代价值桥，也不能由经验归因建立Reath`G₂`法则客观权威。
+- **原先约束毫不改变**：P002 AA397–400与首批AA393–400不扩，旧四轮7/7、4/7、3/7、2/7作者侧、**独立哲学0/7**；未见1785初版对应原版内页或V008双方原印80页，variant-register不改；PR#38仍Draft，不创建或运行GitHub Actions/CI，不合并，不需用户审批。
+
+
+
 ## 2026-10-30 最新断点｜1797康德自己要求培养同情，1788又禁止它生成准则；James2024区分两种情感价值
 
 - **新完成实物一手文本**：[AA5:118.09–23](https://korpora.org/kant/aa05/118.html)是**1788《实践理性批判》数字德文转录**，康德说善倾向可以`erleichtern`道德准则落实但不能`hervorbringen`准则，警惕怜悯**在反思义务前成为决定根据**；[AA6:456.20–34](https://korpora.org/kant/aa06/456.html)、[AA6:457.01–04/24–35](https://korpora.org/kant/aa06/457.html)是**1797《道德形而上学》**，将自由的理性积极人道关怀与被动共感区分，并要求以间接义务**培养同情能力作为基于道德原则的积极关怀手段**。两著原版照片未核，不是1785《奠基》新图证；AA4:400/401仍只D1学术数字转录。
