@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.1",
+  "schema_version": "1.2",
   "project": "kant-groundwork-1785",
   "topic": "KG-P002-BK3_VALUE_TRANSMISSION",
   "status": "author_interpretive_comparison_not_independent_verdict",
@@ -67,9 +67,9 @@
     },
     {
       "id": "BK3_OBJECT",
-      "assertion": "Value attributable to an aspect of the maxim entails the same kind of strict worth attributable to the entire action",
-      "evidence": "Kahn 2026 versus Wood 2008; Eichhorn 2026 illustrates competing broader evaluation predicate",
-      "status": "OPEN"
+      "assertion": "Whether the moral worth Kant ascribes to action FROM DUTY can be extended to Kahn's entire merely permitted plan with a real secondary moral-law filter",
+      "evidence": "AA4:398.01-19; AA4:399.35-400.16; AA4:401.03-16 vs Kahn2026 §§1,3",
+      "status": "GENERAL_ACTION_ATTRIBUTION_TEXT_SUPPORTED; SECONDARY_EXTENSION_OPEN"
     },
     {
       "id": "PRAISE_MORAL_WORTH_EQUIVALENCE",
@@ -96,6 +96,11 @@
         "level": "PLAN/WHY",
         "filter": "PRIMARY_DUTY_NOT_SECONDARY",
         "interpretation": "actual resistance not required by the bare premise"
+      },
+      "action_qua_maxim_assessment": {
+        "candidate_action_description": "assistance as implemented from a morally determining maxim",
+        "action_qua_maxim": "PRIMARY_DUTY and no actual conflict STIPULATED; value attribution to action is prima facie text-supported, though Wood dispute remains",
+        "success_irrelevant": "Yes, outcome success not required if C of attempted aid is stipulated"
       }
     },
     {
@@ -115,6 +120,11 @@
         "level": "PLAN/WHY and possibly HOW",
         "filter": "STIPULATED_ACTIVE_SECONDARY",
         "interpretation": "Strongest Kahn case; whether WHOLE plan inherits Kantian special W is contested BK3_OBJECT"
+      },
+      "action_qua_maxim_assessment": {
+        "candidate_action_description": "whole visit as an action done for affection within an actually adopted limiting moral-law maxim",
+        "action_qua_maxim": "Whether this describes action FROM DUTY remains BK3_SCOPE_SECONDARY OPEN; do not deny action-worth general principle",
+        "success_irrelevant": "Visit's pleasantness and outcome not sufficient for strict W"
       }
     },
     {
@@ -134,6 +144,11 @@
         "level": "MICRO/PHYSICAL within PLAN",
         "filter": "UNDETERMINED_ON_MICRO; active in upper PLAN possible",
         "interpretation": "Do not infer a separate W token per chosen cup; no invariant number of worth instances follows"
+      },
+      "action_qua_maxim_assessment": {
+        "candidate_action_description": "isolated preference for clean cup colour versus the whole morally governed hosting/visiting plan",
+        "action_qua_maxim": "The micro-choice is not independently specified as acting FROM DUTY; no separate morally worthy token automatically follows",
+        "success_irrelevant": "Picking desired colour only tracks preference satisfaction"
       }
     },
     {
@@ -153,6 +168,11 @@
         "level": "PLAN/WHY plus motive aspects",
         "filter": "DO_NOT_PRESUME; require independent C and explanation of F",
         "interpretation": "Eichhorn PW/BW separate from Kahn W and Herman due care"
+      },
+      "action_qua_maxim_assessment": {
+        "candidate_action_description": "qualified action under potentially more than one maxim/aspect; avoid net scoring",
+        "action_qua_maxim": "Attribution may depend on which maxim actually controls this action; Eichhorn's PW/BW not the same as Kant strict W",
+        "success_irrelevant": "Objective normative C cannot be presumed from favorable outcomes"
       }
     },
     {
@@ -172,6 +192,57 @@
         "level": "PLAN/WHY",
         "filter": "SINCERE_F_STIPULATED_NOT_OBJECTIVE_C",
         "interpretation": "C=false under Kahn original iff: no special W_KAHN; other evaluations remain distinct"
+      },
+      "action_qua_maxim_assessment": {
+        "candidate_action_description": "objectively prohibited action from a sincere but mistaken duty judgment",
+        "action_qua_maxim": "Kahn's explicit C gate excludes this from W_KAHN even when subjectively duty-driven; other agent values separable",
+        "success_irrelevant": "Unexpectedly beneficial outcome does not repair C"
+      }
+    },
+    {
+      "id": "failed_warning_dutiful_attempt",
+      "level": "STIPULATED",
+      "normative_status": "REQUIRED",
+      "objective_conformity": "true_stipulated_for_reasonable_attempt",
+      "motive": "PRIMARY_DUTY_STIPULATED",
+      "inclination": "not_relevant",
+      "individuation": "attempted_moral_warning_plan",
+      "kahn": "W_KAHN if C and F despite no successful delivery",
+      "wood": "OPEN actual self-constraint on his narrow definition",
+      "herman": "objective reason-bearing plan and due care still require analysis",
+      "eichhorn": "praise separate from outcome",
+      "actual_filter_assessment": {
+        "level": "PLAN/WHY",
+        "filter": "PRIMARY_DUTY",
+        "interpretation": "C refers to duty-conforming attempt, not successful transmission"
+      },
+      "action_qua_maxim_assessment": {
+        "candidate_action_description": "reasonable urgent warning attempt grounded in law-respecting maxim",
+        "action_qua_maxim": "AA4:394 good will can retain worth if efforts do not reach their intended result; no phantom value for undelivered message",
+        "success_irrelevant": "FAILED_OUTCOME but STIPULATED_C true"
+      }
+    },
+    {
+      "id": "successful_warning_self_interested",
+      "level": "STIPULATED",
+      "normative_status": "REQUIRED",
+      "objective_conformity": "true_stipulated_for_action",
+      "motive": "SELF_INTEREST_ONLY_STIPULATED",
+      "inclination": "reputation_decisive",
+      "individuation": "successful_warning_plan",
+      "kahn": "no W_KAHN because F false though C true",
+      "wood": "no authentic W merely from a fortunate right outcome",
+      "herman": "good outcome may be generally praiseworthy in another sense; no strict worth inferred",
+      "eichhorn": "praise/blame cannot be inferred solely from result",
+      "actual_filter_assessment": {
+        "level": "PLAN/WHY",
+        "filter": "NO_DUTY_MOTIVE_STIPULATED",
+        "interpretation": "observed success does not establish the maxim"
+      },
+      "action_qua_maxim_assessment": {
+        "candidate_action_description": "successful safety notice done for attention",
+        "action_qua_maxim": "No special from-duty action worth inferred solely from success",
+        "success_irrelevant": "SUCCESSFUL_OUTCOME does not imply F"
       }
     }
   ],
@@ -185,7 +256,8 @@
   "links": {
     "manuscript": "../02-annotations/pilot/KG-P002-BK3-VALUE-TRANSMISSION-MANUSCRIPT.md",
     "first_proposition": "FIRST-PROPOSITION-AND-MORAL-WORTH-SCHOLARSHIP.md",
-    "filter_audit": "../05-audit/BK3-ACTUAL-PERMISSION-FILTER-ACTION-INDIVIDUATION-HERMAN-2019-DUE-CARE.md"
+    "filter_audit": "../05-audit/BK3-ACTUAL-PERMISSION-FILTER-ACTION-INDIVIDUATION-HERMAN-2019-DUE-CARE.md",
+    "action_qua_maxim_audit": "../05-audit/BK3-OBJECT-ACTION-QUA-MAXIM-AA399-401-VERSION-SENSITIVE-REASSESSMENT.md"
   },
   "review": {
     "author_analytical_checks": "not_equivalent_to_independent_philosophical_acceptance",
@@ -235,5 +307,39 @@
       "K-PRI-01"
     ],
     "audit": "../05-audit/BK3-ACTUAL-PERMISSION-FILTER-ACTION-INDIVIDUATION-HERMAN-2019-DUE-CARE.md"
+  },
+  "action_qua_maxim_reassessment": {
+    "document": "../05-audit/BK3-OBJECT-ACTION-QUA-MAXIM-AA399-401-VERSION-SENSITIVE-REASSESSMENT.md",
+    "status": "author_textual_conclusion_not_independent_philosophical_review",
+    "primary_text": "AA4:399.35-400.09; AA4:398.01-19; AA4:394.13-28; AA4:401.03-16 (secondary context)",
+    "edition_warning": "AA4:399 explicit 'sondern in der Maxime' belongs to Academy/1786; 1785 first edition corresponding phrase remains D1-transcription only and omitted in first edition; 1785 original scan unseen",
+    "BK3_OBJECT_GENERAL": {
+      "finding": "The Groundwork itself predicates special moral worth of the action FROM DUTY and locates its ground in the maxim/principle of willing. No generic physical-value-transfer premise needs to be invented.",
+      "strength": "primary_text_supported_with_digital_transcription_only",
+      "qualification": "This is worth of an action qua acting on its maxim, not additive worth over physical subtasks or an assertion all plans with permission filters are from duty."
+    },
+    "BK3_SCOPE_SECONDARY": {
+      "finding": "Kahn2026 extends acting-from-duty to actually limiting duty permission in otherwise inclination-motivated permissible plans.",
+      "strength": "OPEN_contested_exegetical_extension",
+      "objection": "AA4:400.13-16 and .25-33 requires formal willing principle and exclusion of inclination as determining ground for actions from duty",
+      "strongest_kahn_reply": "The limiting moral-law reason genuinely structures the maxim of an entire permissible plan; non-moral desire can specify an end without supplanting law's priority.",
+      "unanswered": "Show from 1785 text that such priority is enough to count as 'aus Pflicht' and grant this action the same strict special worth."
+    },
+    "BK3_ACTION_TOKEN": {
+      "finding": "Worth grounded in a morally governed plan cannot without argument be multiplied across neutral microsteps.",
+      "strength": "OPEN_action_individuation",
+      "scope_levels": [
+        "PLAN/WHY",
+        "IMPLEMENTATION/HOW",
+        "MICRO/PHYSICAL"
+      ],
+      "not_an_axiom_of_Kant": "ACTION-SCOPE-1 is an author-side working proposal"
+    },
+    "REATH_RETROSPECTIVE_VS_PROSPECTIVE": {
+      "retrospective": "Was the actual past act done from a morally worthy maxim? Requires defeasible motive attribution; AA4:407 rules out empirical certainty.",
+      "prospective": "Is a contemplated act for specified reasons normatively acceptable? Requires independent content-of-duty review and ultimately authority grounding.",
+      "status": "Reath2006 chapter 3 prior known full HTML read; new search-index passage reread; not a new PDF/page-verification"
+    },
+    "C_VS_SUCCESS": "Success of intended outcome is neither identical to objective compliance nor sufficient to establish moral worth; AA4:394.13-28 and 399.35-400.09."
   }
 }
