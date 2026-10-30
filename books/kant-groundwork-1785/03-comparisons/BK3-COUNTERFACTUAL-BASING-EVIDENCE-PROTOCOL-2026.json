@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.5",
+  "schema_version": "1.6",
   "project": "kant-groundwork-1785",
   "scope": {
     "primary_pilot": "AA4:393-400",
@@ -1187,6 +1187,105 @@
     "next_proof_obligation": "PROVE_OR_REFUTE_COMPATIBILITY_OF_AA400_EXCLUSION_OF_MATERIAL_INCENTIVES_WITH_KAHN_ACTUAL_SECONDARY_LIMIT_IN_SAME_MAXIM",
     "source_scope": "AA400_MAIN_SAMPLE_D1; AA401_CROSS_PASSAGE_D1; no 1785 D3",
     "independent_philosophical_acceptance": false,
-    "source_report": "../05-audit/BK3-AA400-NEGATIVE-EXCLUSION-VS-POSITIVE-DETERMINATION-2026.md"
+    "source_report": "../05-audit/BK3-AA400-NEGATIVE-EXCLUSION-VS-POSITIVE-DETERMINATION-2026.md",
+    "syntactic_scope_guard": {
+      "source_status": "AA4:400 Digital D1, Kleingeld2025 open full PDF text rechecked, screenshots not accessible",
+      "respect_object_unit": {
+        "anchor": "AA4:400.25-29",
+        "grammatical_predicate": "CAN_BE_OBJECT_OF_RESPECT_AND_COMMAND",
+        "subject": "BARE_LAW_AS_NORMATIVE_AUTHORITY",
+        "content": "AT_LEAST_FULLY_EXCLUDES_INCLINATION_FROM_CALCULATION_WHEN_CHOOSING",
+        "conclusion_does_not_directly_apply_to": "ALL_MERELY_PERMITTED_ACTIONS_HAVE_W"
+      },
+      "from_duty_unit": {
+        "anchor": "AA4:400.29-33",
+        "conditional_antecedent": "ACTION_AUS_PFLICHT",
+        "consequent": "WILL_DETERMINED_BY_LAW_OBJECTIVELY_AND_PURE_RESPECT_SUBJECTIVELY",
+        "not_equivalent_to": "EVERY_ACTION_WITH_ACTUAL_PERMISSION_GATE_IS_AUS_PFLICHT"
+      },
+      "regressive_unit": {
+        "source": "KLEINGELD2025_SEC_VI_VII_ALREADY_READ_REOPENED_PDF_TEXT",
+        "epistemic_basis": "REGRESS_FROM_GOOD_WILL_AND_ACTION_FROM_DUTY_TO_CONDITIONS_FOR_THEIR_GROUND",
+        "mathematical_direction": "AUS_PFLICHT_IMPLIES_FORMAL_DETERMINATION",
+        "cannot_reverse_to": "ANY_REAL_PERMISSION_GATE_IMPLIES_AUS_PFLICHT",
+        "screenshot_status": "REQUESTED_AND_FAILED_403_THIS_TURN",
+        "semantic_issue": "WHETHER_LAW_MEANS_SUBSTANTIVE_RULE_OR_SUPREME_MORAL_PRINCIPLE_IS_BRIDGED_LATER_IN_GROUNDWORK_I",
+        "inference_scope": "INTERPRETIVE_KLEINGELD_RECONSTRUCTION_NOT_UNIQUE_HISTORICAL_FACT"
+      },
+      "integrated_maxim_candidate": {
+        "same_action_unit": "WUNIT_U01",
+        "same_maxim": "MAX_WUNIT_U01",
+        "actual_gate": true,
+        "positive_friendship_selection": true,
+        "primary_duty_motive": false,
+        "law_priority_true_in_stipulated_scenario": true,
+        "whole_action_formal_ground": "OPEN_NOT_FOLLOWS_AUTOMATICALLY",
+        "whole_action_strict_moral_worth": "THEORY_SPECIFIC_OPEN_HISTORICAL",
+        "unresolved_compatibility": [
+          "AA400_ENTZOGEN_MATERIAL_PRINCIPLES_SCOPE",
+          "AA400_ABSONDERN_INCLINATION_IN_THIS_CHOICE",
+          "KAHN_SECONDARY_WITH_NON_DUTY_MOTIVE_IN_ACTUAL_MAXIM"
+        ]
+      },
+      "distinct_bridges": [
+        {
+          "id": "BRIDGE_S",
+          "from": "ACTUAL_SECONDARY_GATE_U01",
+          "to": "WHOLE_U01_KANT_AA400_FORMAL_GROUND",
+          "status": "OPEN"
+        },
+        {
+          "id": "BRIDGE_V",
+          "from": "GOOD_WILL_INSTANCE_U01",
+          "to": "WHOLE_U01_SPECIAL_MORAL_WORTH",
+          "status": "OPEN"
+        }
+      ],
+      "errors_to_reject": [
+        {
+          "id": "S01",
+          "claim": "AA400.25-29 says every morally allowed deed has moral worth",
+          "reject": true
+        },
+        {
+          "id": "S02",
+          "claim": "An object of respect being law alone entails law directly chose this optional visit",
+          "reject": true
+        },
+        {
+          "id": "S03",
+          "claim": "AA400.29-33 loses the conditional aus Pflicht antecedent",
+          "reject": true
+        },
+        {
+          "id": "S04",
+          "claim": "A necessary condition for acting from duty suffices to establish that classification",
+          "reject": true
+        },
+        {
+          "id": "S05",
+          "claim": "Kleingeld 2025 explicitly proves Kahn 2026 historically correct or false",
+          "reject": true
+        },
+        {
+          "id": "S06",
+          "claim": "Kahn secondary motive contains duty as the only motive in its actual maxim",
+          "reject": true
+        },
+        {
+          "id": "S07",
+          "claim": "A legal veto being live proves both Bridge S and Bridge V",
+          "reject": true
+        },
+        {
+          "id": "S08",
+          "claim": "Kleingeld 2025 PDF screenshot was visually inspected successfully in current turn",
+          "reject": true
+        }
+      ],
+      "independent_philosophical_acceptance": false,
+      "next_issue": "Whether full exclusion of a material determining principle is exclusion of all positively discriminating inclinations or only authority-displacing incentives",
+      "report": "../05-audit/BK3-AA400-SCOPE-KLEINGELD-REGRESSIVE-NECESSITY-KAHN-SUFFICIENCY-2026.md"
+    }
   }
 }
