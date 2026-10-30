@@ -1,5 +1,13 @@
 # 接手说明｜当前阶段
 
+## 2026-10-30 最新断点｜Herman2019原书印9–21：许可过滤须真正作用于计划；但仍不能自动传递特殊W
+
+- **真实新核**：Barbara Herman, “[Being Prepared: From Duties to Motives](https://doi.org/10.1093/oso/9780198846253.003.0001),” Oxford2019 *Oxford Studies in Normative Ethics* vol9 pp9–28，[32页原书排版预览PDF](https://api.pageplace.de/preview/DT0400.9780192585219_A38614812/preview-9780192585219_A38614812.pdf)实际读印**9–21**，截图目视PDF零基**19、22、25、30（印9、12、15、20）**，**印22–28尚不可读，未完成全章**。原文提出**类型未被绝对禁止**并不必然意味着具体情境/动机下无道德错误；`due care`次级/附属义务响应原有义务**所保护的价值**，`system motive`可以在没有当场实际心理冲突时对计划/注意/执行起真实作用。**Herman的secondary due-care duty不是Kahn的secondary duty motive**，两者不能偷换。
+- **Kahn最强善意读法与新作者侧指标**：[Wiley2026正式全文](https://onlinelibrary.wiley.com/doi/10.1111/phin.70036)§1已明言`F_secondary`是**对本次行动被允许的认识，作为必要实践理由写入准则**，不是事后“合法就有W”。这次已提交[完整BK3过滤/行动个别化审计](../05-audit/BK3-ACTUAL-PERMISSION-FILTER-ACTION-INDIVIDUATION-HERMAN-2019-DUE-CARE.md)，更新[BK3论文正文候选](../02-annotations/pilot/KG-P002-BK3-VALUE-TRANSMISSION-MANUSCRIPT.md)、[P002](../02-annotations/pilot/KG-P002-duty-and-moral-worth.md)、[JSON五案例schema1.1](../03-comparisons/KG-P002-BK3-VALUATION-COMPARISON.json)、SOURCE-REGISTER K-SEC-65、唯一TODO/验收日志。本项目提出三项可撤销取证指标：`MAXIM_INTEGRATION`、`NORMATIVE_UPTAKE`、`CONTRASTIVE_GOVERNANCE`，**非康德/Kahn本人给出的充要条件**；行动层级分`PLAN/WHY`、`HOW/IMPLEMENTATION`、`MICRO/PHYSICAL`。当场没有诱惑≠无道德规范动机；计划合法≠每次茶杯微选择独立特别W；小细节若影响`due care`亦可能有道德价值。
+- **接续真正开放问题**：在最强案例中`C(plan)=true`、`F_secondary(plan)=true`，说明为何**被允许的整体计划**具有康德AA4:398/400所谈的严格W，或承认**有价值的准则方面不等于整个行为特殊W**。`BK3_OBJECT`不可仅以更多观察或定义封闭；Wood/Herman/Kahn对W的评价对象尚需独立哲学评审。AA4:393–400/P002397–400、四轮旧覆盖7/7/4/7/3/7/2/7、独立0/7不变；1785初印/V008双方原页未核；PR38 Draft，无Actions/CI、不合并。
+
+
+
 ## 2026-10-30 最新断点｜Kahn的价值桥确已明述，未决的是“有价值的准则方面”能否把整个被许可动作也赋特殊W
 
 - **真实新交付**：[可直接嵌入P002论文的BK3正文候选](../02-annotations/pilot/KG-P002-BK3-VALUE-TRANSMISSION-MANUSCRIPT.md)、[5项竞争案例的机读JSON](../03-comparisons/KG-P002-BK3-VALUATION-COMPARISON.json)；同步了P002主注释、WOOD/KAHN既有审计、第一命题比较、SOURCE-REGISTER、唯一TODO和验收日志。**本轮新学者**Leonie Eichhorn, “[Qualities of Will and Ambivalent Moral Worth](https://doi.org/10.1093/pq/pqae067),” *Philosophical Quarterly* **76(1), 2026-01:110–126**，2024-06-24提前上线；Oxford搜索索引已读其§I–VI多个实质段/Balance、Ambivalence和Robin Hood/Carl/Idris，**正式HTML open被CDN拦截，PDF未目视，不宣称完整期刊全文可分页审读**。她主要评价行动者的**赞责资格**，不是康德严格`ächter moralischer Wert`同义说法。
