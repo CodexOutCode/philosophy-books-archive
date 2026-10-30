@@ -1,5 +1,10 @@
 # 唯一长期 TODO｜《道德形而上学奠基》
 
+## 2026-10-31 AA400选择时排除倾向｜文本压力已交付，核心历史解释仍OPEN
+
+已实际核[AA400.10–16、25–33](https://korpora.org/kant/aa04/400.html)强语句`alles materielle Princip entzogen`和`wenigstens ... bei der Wahl ganz ausschließt`，并核[AA401.11–16/n](https://korpora.org/kant/aa04/401.html)敬重作为**法则对主体的效果**，不能把意志决定根据替换成自称有敬重感。新增[严格文本审计](../05-audit/BK3-AA400-NEGATIVE-EXCLUSION-VS-POSITIVE-DETERMINATION-2026.md)，主论文**§二十一**，原模型[升v1.5](../03-comparisons/BK3-COUNTERFACTUAL-BASING-EVIDENCE-PROTOCOL-2026.json)，旧U01同一行动的`L0`法则筛选、`L1`友情在许可a/b中择a、`L2`实际统一准则三层分析，原E01–10/A01–04/U01–05数目不扩，新增10拒绝性推论和离线守卫。**结果：L0法则真实不推出整项U01在AA400严格决定根据，L1法律无法区分a/b也不推出L0虚假。**下一步以AA400.15–16和25–33的逐词范围作Kahn `SECONDARY`解释的证成或反证，需要独立哲学盲审；`BK3_C1/SCOPE_SECONDARY/C5/C6`仍OPEN，七义务独验0/7，1785初版/V008原印双边D3未核，Draft PR38不Ready/merge，不运行Actions/CI。
+
+
 ## 2026-10-31 Kahn善良意志价值归属桥｜本轮交付；核心哲学证明义务仍OPEN
 
 **已经原文实质推进**：Kahn2026官方完整论文§2.5否定用「义务必然非偶然地客观做对」作为价值来源，§3明确从`ACTUAL_LAW_PRIORITY⇒GOOD_WILL_INSTANCE⇒DERIVATIVE_W`辩护；§1注3有独立`C`、§3注52保留善良意志本身价值的更深辩护、注54保留“康德应如此”历史/规范边界。沿[U01研究报告](../05-audit/BK3-GOOD-WILL-TRANSMISSION-BEARER-LOCALITY-ISSEROW-2026.md)分别审`GW_INSTANCE_SCOPE`（整项探访是否是GW实例）与`DERIVATIVE_VALUE_BEARER`（为何W属于整项仅许可行动而非局部限界或德性）；Kahn最强答辩是一条含规范限制的**统一实际准则**；Herman1993注25反方归德性，Isserow2022§3质疑**没有过滤的恰当关怀为何必须无W**、§4区别远离行动的沉睡保镖和实际过滤。报告不是无桥缺陷的指控，而是将桥从假说中明确化。[旧模型v1.4](../03-comparisons/BK3-COUNTERFACTUAL-BASING-EVIDENCE-PROTOCOL-2026.json)保留E10/A4/U5案例数量，单在U01添加6前提6异议12拒绝推论，离线守卫维护。P002论文已至**第二十节**、来源登记补录已落盘。**下一步**：对统一准则如何同时给「友情选择」和「法则限界」提供AA400意义上的实践决定根据做逻辑反证/回应；注意`BK3_C1/BK3_SCOPE_SECONDARY`、`BK3_C5/C6`仍OPEN。独立哲学0/7、1785初印/V008双边D3未核，PR38 Draft不合并不使用Actions/CI。
