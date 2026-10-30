@@ -781,3 +781,23 @@ Kahn2026 [Wiley正式全文§1、§3、注11/54](https://onlinelibrary.wiley.com
 - **直接新核学院版德文在线转录**：[AA4:402.01–09、16–35](https://korpora.org/kant/aa04/402.html)从一般法则性过渡到虚假承诺例，区分为避免损害后果而守诺与**出于义务而真实守诺**；[AA4:421.06–08](https://korpora.org/kant/aa04/421.html)以“能同时愿准则成普遍法则”为定言令式要求；[AA4:436.15–29](https://korpora.org/kant/aa04/436.html)一切准则有普遍性形式、以目的为质料，理性存在者作为目的本身限制任意相对目的，及准则协调到目的王国。
 - **角色和范围**：AA402是第一部分相邻后文、AA421/436是第二部分更远文献，**全部在当前首批AA393–400/P002 397–400微试验分母外**；只作为术语/逻辑与完整准则的上下文证据。均D1电子转录，**不是1785年原印照片**、也未新验证此处1786照片，更非可算作双版D3校勘。
 - **研究新结论（作者侧）**：`UNIVERSALIZABILITY_OR_OBJECTIVE_CONFORMITY`是对完整行动准则的**规范检验**，`ACTUALLY_FROM_DUTY`是这次行动的**真实理由归属**；不能仅从外在守诺或口头意向推出任一层。AA436的准则**目的内容**≠AA400的经验质料**作为最后决定动机**。与已升级[Zachary Biondi2024出版社全文K-SEC-04](../05-audit/AA4-400-402-421-436-MATERIAL-GROUND-VS-MATTER-OF-MAXIM-BIONDI-2024.md)对读，不用重新虚增另一份Biondi来源编号。
+
+
+### K-SEC-69｜John Walsh 2024：Kant 的规范裁断与动机执行原则如何关联（Cambridge正式开放全文）
+
+- John Walsh, “[Kant's Principia Diiudicationis and Executionis](https://www.cambridge.org/core/journals/kantian-review/article/kants-principia-diiudicationis-and-executionis/F60013FE39D895D9104E12C79188452E),” *Kantian Review* **29(3)** (**2024年9月**): **351–365**，DOI [10.1017/S1369415424000050](https://doi.org/10.1017/S1369415424000050)，**2024-03-01首次在线**。Cambridge官方开放HTML许可**CC BY4.0**。
+- **本轮真正新读**：直接访问出版社**完整可阅读HTML**，实际读§1、§2早期原则引言/细例、§3道德感受能力、§4最高善及奖惩解释与§5结论的主要论证，并看注10–13。**没有目视期刊最终PDF印351–365每页图像，也未亲自核1770年代Kaehler伦理讲义原手稿**；其对讲义的转录/引文只标`WALSH_REPORTS_1770S_LECTURES`，不得冒称《奠基》1785原句。
+- **明确学术贡献**：把`principium diiudicationis`（义务的规范裁断原则）与`principium executionis`（执行义务的道德动机）分开，认为1770年代康德已通过规范认知产生道德感受/动机的关系为二者建立因果桥；这**是Walsh反对旧主流读法的争议解释**，非所有研究者已确认的定论。**客观应当的认知对实际从义务行动并不充分**；但两者也不完全无因果关联。与AA4:420n实际主观准则/客观法则严格对读。
+- **本项目的新增用途**：[同一准则ID的N/D对齐及康德AA4:420n新审计](../05-audit/AA4-420N-MAXIM-IDENTITY-WALSH-2024-JUDGMENT-EXECUTION-CORRESPONDENCE.md)。Walsh未讨论2026 Kahn`SECONDARY`，不能使本项目的`BK3_SCOPE_SECONDARY`自动变成已证明，亦未独立证明`G₂`权威或原版D3。
+
+### K-SEC-70｜Henry E. Allison 2011《Maxims and Moral Worth Redux》：Oxford原书第4章**仅正式摘要**
+
+- Henry E. Allison, “[Maxims and Moral Worth Redux](https://academic.oup.com/book/9330/chapter-abstract/156097094),” *Kant's Groundwork for the Metaphysics of Morals: A Commentary* (Oxford UP **2011**), **ch.4 pp95–120**；DOI [10.1093/acprof:oso/9780199691531.003.0005](https://doi.org/10.1093/acprof:oso/9780199691531.003.0005)。
+- **证据等级仅出版社官方章节摘要/目录**：本轮Oxford全文页面转到不能读取的CDN，没有看到章节正文或原书排版PDF。摘要写准则是主体在给定条件下为目的而采纳的**一般实践规则**；甚至主体未显式宣称/有意识采用，研究者仍可能根据实际行动合理归属一个隐含准则；另论证道德价值与单凭义务行动。**不得写“已经全文读Allison2011 ch4、已证所有准则无意识而可直接观察、或拿其反驳Schiller的具体页论点已核”**。
+- 作为[AA4:420n新审计](../05-audit/AA4-420N-MAXIM-IDENTITY-WALSH-2024-JUDGMENT-EXECUTION-CORRESPONDENCE.md)的有限辅助，不以此摘要代替康德原文或Walsh全文证据。
+
+### K-PRI-38｜AA4:420n、421、427–428：实际主观准则、客观法则、主体动因与目的/客观根据
+
+- **本轮真实核读的原典**：[AA4:420.26–28与`**`脚注](https://korpora.org/kant/aa04/420.html)“`Maxime`是主体实际据以行动的`subjective Princip`（受无知/倾向等主体条件影响），与所有理性存在者应按之行事的`objective Princip`（实践法则）严格区分”；[AA4:421.06–08](https://korpora.org/kant/aa04/421.html)“可同时愿准则普遍立法”，要求评价的是准则而非裸动作；[AA4:427.19–32](https://korpora.org/kant/aa04/427.html)分目的、手段、主观欲求动因`Triebfeder`与意欲客观根据`Bewegungsgrund`；[AA4:428.07–24](https://korpora.org/kant/aa04/428.html)人格作为目的本身限制任意欲望对象的条件价值。
+- **原典等级/样本严格隔离**：都是学院版德文**电子转录D1**、非1785原印图片/该段1786页图。AA420脚注含分页标记，不冒称完整首版照片核验；这些页**不进入**AA4:393–400/P002 397–400主试验分母。
+- **新提出的作者侧论证纪律**：[报告](../05-audit/AA4-420N-MAXIM-IDENTITY-WALSH-2024-JUDGMENT-EXECUTION-CORRESPONDENCE.md)：`N(m_i)`规范判断与`D(a,m_i)`事实动机判断**逻辑分开但须指向同一候选主观准则**；不能把理想`m_j`的规范通过和实际`m_i`的主观动机拼接成该行动的严格道德价值，除非另有可核`MAXIM_IDENTITY_OR_REFINEMENT`论证。真正现实内心仍受AA4:407的经验不可完全证知限制；这一“同一ID”是项目审计工具，**非康德亲自规定的JSON字段**。不改独立哲学0/7或初版D3。
