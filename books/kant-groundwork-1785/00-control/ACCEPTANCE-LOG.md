@@ -1,5 +1,12 @@
 # 验收与修订日志
 
+## 2026-10-31｜复合友情准则的动机角色与行动个体化：8例+12负例研究交付（作者侧）
+
+- 重新核对[AA4:400](https://korpora.org/kant/aa04/400.html)、[AA4:420n](https://korpora.org/kant/aa04/420.html)、[AA4:421](https://korpora.org/kant/aa04/421.html)可读D1文本，以及Kahn2026和Keeling2024出版社开放HTML相关论证。**没有阅读1785年初版实物图像，也没有新论文PDF页图等级提升**。
+- 已提交[同一复合友情准则的因果角色专项](../05-audit/AA4-400-SAME-FRIENDSHIP-MAXIM-ACTUAL-GATE-SECOND-ORDER-BASING-2026.md)、[8对照场景+12条错误推论防线](../03-comparisons/FRIENDSHIP-COMPOUND-MAXIM-BASING-STRESS-2026.json)、`05-audit/validate_friendship_compound_maxim_basing.py`及BK3论文§十五；其中每例真实准则N/D的maxim_id一致，跨场景因动机角色不同保留不同actual_maxim_id，共享仅是文字模板。审计保留Kahn次级义务、Herman许可动作严义价值、Bader基本意向的争议。
+- **验收类型**：作者侧结构校验与论证反例；不是第二人哲学独立审稿，现有七项独验仍**0/7**。AA393–400分母及七义务旧四轮覆盖不变；1785原印/V008双版D3均无新增证据；PR#38继续Draft不合并、不触发GitHub Actions或CI。
+
+
 ## 2026-10-31｜AA420脚注“实际主观准则”和Walsh2024规范/执行之桥：同一准则身份校验已落地
 
 - **新原典直接核读**：[AA4:420n](https://korpora.org/kant/aa04/420.html)“`Maxime`是主体实际上据以行动的主观原则，可能有无知/倾向等主体条件，而`praktische Gesetz`是客观普遍的应然原则”；[AA4:421.06–08](https://korpora.org/kant/aa04/421.html)规范测试针对准则；[AA4:427.19–32](https://korpora.org/kant/aa04/427.html)欲求主观动因/意欲客观根据及目的—手段区分；[AA4:428](https://korpora.org/kant/aa04/428.html)人格作为目的本身。均**学院版数字德文D1**，P002 AA397–400与首批AA393–400均不扩，1785原版对应印页未见。
