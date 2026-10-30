@@ -1,5 +1,13 @@
 # 接手说明｜当前阶段
 
+## 2026-10-31 当前接力｜AA400语法作用域与逆溯必要条件实质勘误
+
+- **原文核心纠偏**：[AA4:400.25–29](https://korpora.org/kant/aa04/400.html) `Nur das ... kann ein Gegenstand der Achtung ... sein`是**敬重对象/法则权威**的句法单位，其`wenigstens ... bei der Wahl ganz ausschließt`不可不经桥直接指派“所有被许可行动皆有W”；**29–33**另起`Nun soll eine Handlung aus Pflicht`，将严格抽离倾向的判断明确限制在**出于义务的行动**；13–16亦有`wenn eine Handlung aus Pflicht geschieht`的条件前件。P002旧§二十一已原位纠偏，新**§二十二**完整解释。
+- **已有现代原始文献新对抗**：复核已读全文的[Kleingeld2025](https://philpapers.org/archive/KLEKAM.pdf) §VI–VII逆溯/分析方法，`AUS_PFLICHT⇒FORMAL_GROUND`不许倒推`ANY_LIVE_GATE⇒AUS_PFLICHT`；Kleingeld称第三命题的`law`有具体规范/最高原则歧义，**不是她曾直接评论Kahn2026**。PDF文字重读，截图403、无图像新证。Kahn正式全文§1准则中的次要动机**必有另一动机**，对AA400`entgezogen/absondern`严格排除造成需论证的真实张力；Herman与其价值外延不同。
+- **本轮落地**：[AA400作用域研究](../05-audit/BK3-AA400-SCOPE-KLEINGELD-REGRESSIVE-NECESSITY-KAHN-SUFFICIENCY-2026.md)、[旧U01机读v1.6](../03-comparisons/BK3-COUNTERFACTUAL-BASING-EVIDENCE-PROTOCOL-2026.json)、校验器新增作用域误证拒绝、P002 §二十一修改/§二十二新增、SOURCE-REGISTER同源K-PRI-38补录、TODO和验收记录。两个新明确分离的桥：`BRIDGE_S`实际限制→整项U01的形式决定根据；`BRIDGE_V`该整合准则的好意志价值→整项U01的特殊W。**都OPEN**。
+- **自然接续**：对AA400的`entziehen/absondern`做严格排除 vs 最终权威排除的词义论证，接2025 Kleingeld的逆溯必要条件与2026 Kahn的充分价值解释比较，不再堆思维实验。主AA393–400不扩，AA401仅跨段D1，1785/V008双版D3未核；七义务独立0/7，PR38 Draft不合并，Actions/CI禁止。
+
+
 ## 2026-10-31 当前接力｜AA400原文的wenigstens／bei der Wahl语义断点
 
 - **本轮真正的原典进展**：直接回查[AA4:400.10–16、25–33](https://korpora.org/kant/aa04/400.html)「`aus Pflicht`须`formelles Princip`决定」「`wenigstens ... bei der Wahl ganz ausschließt`：至少从**当次选择权衡**排除倾向」及[AA4:401.11–16与敬重脚注](https://korpora.org/kant/aa04/401.html)「法则表象而非期望效果作决定根据；`Achtung`为法则作用于主体的效果、并非法则的原因」。**全部AA电子D1，AA401是跨段控制；1785初版/V008原印图证没有新增**。Kahn2026 Wiley §1将心理促动`conative`与认知`doxastic`分离（注15接AA401n），不能靠一句「我敬重法律」宣布决定根据通过。
