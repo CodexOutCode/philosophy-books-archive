@@ -1,5 +1,13 @@
 # 验收与修订日志
 
+## 2026-10-30｜AA4:400`ihm`的意志指称核读与Velleman2012实页图、译注卡、九案例JSON v1.4
+
+- **直接原文与语法**：[AA4:400.10–16/19–33](https://korpora.org/kant/aa04/400.html)学院版德文数字转录，确认`der Wille`及连续阳性`er`/与格`ihm`，`wenn eine Handlung aus Pflicht geschieht`限制语境，`da`给原因、`alles materielle Princip`不能改译为“所有欲望本体必须消失”。400.19可对效果有倾向，400.25–33但需排其在从义务选择中的决定作用；AA401仅邻文。**都是D1，绝非1785初版印页D3。**
+- **真正新增现代作者原文与图证**：Velleman2012《Reading Kant’s Groundwork》[NYU大学馆藏31页作者稿PDF](https://archive.nyu.edu/bitstream/2451/34648/2/Velleman_Kants_Groundwork.pdf)实读相关章节、**目视数字PDF零基3、6、9、12**；正式出版于Sher编Routledge2012文集ch30印343–359但没有逐页正式合集比对。提出欲望对象/被实践原则认可的足够理由/真正法则决定根据之区别；**不是作者已经证明严义康德所有W充要定义**。Kahn2026 Wiley原作者§1、§3、注54又直接核，二级许可模型对400.15–16`alles`仍需辩护。
+- **已实做回仓**：[完整专题](../05-audit/AA4-400-DA-IHM-FORMAL-MATERIAL-DETERMINATION-VELLEMAN-2012.md)、[中文原创逐词译注候选](../02-annotations/pilot/KG-P002-AA400-DA-IHM-SYNTAX-TRANSLATION-CARD.md)、[BK3论文正文§十一](../02-annotations/pilot/KG-P002-BK3-VALUE-TRANSMISSION-MANUSCRIPT.md)、[P002主注](../02-annotations/pilot/KG-P002-duty-and-moral-worth.md)、[九案例JSON v1.4](../03-comparisons/KG-P002-BK3-VALUATION-COMPARISON.json)、旧BK3_SCOPE、SOURCE-REGISTER K-SEC-66、TODO和本记录。Kleingeld2025旧正式全文只复用。**没有新造第五轮，也无独立哲学验收通过**。
+- **固定状态**：原七项义务四轮作者侧7/7、4/7、3/7、2/7，**独立0/7**；初版1785关键原印及V008两版印80没核，variant-register不改；GitHub Actions/CI从未在本轮执行，PR38 Draft不Ready、不合并。
+
+
 ## 2026-10-30｜BK3_SCOPE从“有许可限制”进入“限制性必要理由是否等于形式意志决定根据”
 
 - **原典/正式作者论文直接重核**：康德AA4:390.04–08、398.08–27、399.35–400.16/25–33及401.11–16**学院版数字德文转录**，无1785原版照片升级；[Kahn2026 Wiley正式开放HTML](https://onlinelibrary.wiley.com/doi/10.1111/phin.70036)§1、§3、注11与54明确次要许可是**本次准则中真实必要理由**，其注54又将“历史康德实际持说”与“现代规范上应持说”分开。旧Herman1981第三方连续转录印371–375及1983旧已核原刊印236作反方，**本次未伪称取得1981 JSTOR正式全篇图**。
