@@ -665,3 +665,28 @@
 - [AA4:400.25–29](https://korpora.org/kant/aa04/400.html)句法`überwiegt, wenigstens ... bei der Wahl ganz ausschließt`以选择**理由权衡**为论域，而不是宣告情感**意识存在**被消灭；400.29–33进一步要求`aus Pflicht`时排除倾向对**意志决定**的影响，不能把该严格句消解成无关紧要的许可背景。
 - [AA4:401.03–16](https://korpora.org/kant/aa04/401.html)区分法则表象作为意志决定根据、行动预期效果及在**行动者本人**已有的道德善；[AA4:401脚注](https://korpora.org/kant/aa04/401.html)明确敬重是法则对主体的**效果而非原因**，以及敬重作为自生于理性概念的感觉而不同于其它被动倾向。**前者是主范围AA400的紧邻后文；401不计入AA393–400试验分母。**
 - **所有证据为学院版在线德文数字转录；不是1785初版照片、1786另一次原印图像核验，版本D3证据无升级**。阅读范畴：`REGULATIVE_PRIORITY`、`DETERMINING_GROUND`、`FEELING_PRESENT`、`RESPECT_AS_EFFECT`、`LAW_AUTHORITY`不得互换。详见[专项](../05-audit/AA4-400-401-NEIGUNG-EXCLUSION-REATH-2006-AUTHORITY-BRIDGE.md)。
+
+
+### K-SEC-61｜David James (2024) *Kantian Review* 论文：同情的辅助促动与道德调谐两种价值（出版社正式开放全文）
+
+- David James, “[Rousseau and Kant on the Moral Value of Compassion](https://www.cambridge.org/core/journals/kantian-review/article/rousseau-and-kant-on-the-moral-value-of-compassion/833C29F61E305BCE85CB2684064A27DA),” *Kantian Review* **29(4)** (December 2024): **551–568**, DOI [10.1017/S1369415424000402](https://doi.org/10.1017/S1369415424000402)，Cambridge出版社**开放获取CC BY 4.0**。
+- **真实读取**：本轮直接打开并阅读**出版社完整HTML正文**§1–4、总结关键论证、相关脚注与所引康德段落；**未目视出版社期刊PDF**，不能称已逐页印刷对校。
+- **一手现代哲学主张**：James不否认AA4:398对“仅从同情行善”缺乏特殊价值的判断；他主张同情另有两种不可混淆价值：(i) 当义务意识单独不足以推动实践时，作为**次要但从属的驱动力**帮助落实已由法则确定的准则；(ii) 帮助行动者**察觉**他人的需要与道德地位的**情感调谐/关注**，其价值不必化约为多一股行动力度。后一作用在理性判断成熟后也可能继续必要；但同情**不是独立可靠的客观义务检验**，且可能误导行动。
+- **与Kahn2026不共用“次要动机”定义**：James的`SECONDARY_SYMPATHY_TO_DUTY`是**义务准则已决定，情感帮助执行**；Kahn的`SECONDARY_DUTY_FILTER_ON_INCLINATION`是**情感/友情直接决定许可行动，法则真实限制可做什么**。方向与特殊W判断对象不同。详见[新专项](../05-audit/AA4-400-AA5-118-AA6-456-457-JAMES-2024-COMPASSION-ROLES-AUDIT.md)。
+
+### K-SEC-62｜Andrews Reath (2006) ch1 倾向与敬重两面：**出版社可读索引片段、未读完整章节**
+
+- Reath, “[Kant's Theory of Moral Sensibility: Respect for the Moral Law and the Influence of Inclination](https://academic.oup.com/book/6528/chapter/150436515),” in *Agency and Autonomy in Kant's Moral Theory*, Oxford UP2006, ch1, pp**8–32**, DOI [10.1093/0199288836.003.0002](https://doi.org/10.1093/0199288836.003.0002)。
+- **当前只能直接阅读搜索引擎所显示的出版社正文连续片段**，其中把敬重区分为**实践/认识法则权威**与**情感/感受对自爱压制**两面，实践敬重不简单还原为情绪。**但直接点击Oxford章节重定向不可读；未取得/直接通读完整25页、没查看出版社PDF页图，不得虚称全文。** [Reath2006 ch3](https://academic.oup.com/book/6528/chapter/150439738)的前轮全文阅读是另篇，不可借用覆盖本章未读部分。
+- 这个资料当前仅作可定位的**低证据级同行候选**，正文论证不能靠其未读部分单独支撑；与[James2024正式全文](https://www.cambridge.org/core/journals/kantian-review/article/rousseau-and-kant-on-the-moral-value-of-compassion/833C29F61E305BCE85CB2684064A27DA)和下述原典相互分级。
+
+### K-PRI-30｜1788《实践理性批判》AA5:118：倾向帮助准则实施，但不能生成准则（直接学院版转录）
+
+- **本次原典直接阅读**：[AA5:118.09–23](https://korpora.org/kant/aa05/118.html)：`Neigung zum Pflichtmäßigen`可以`Wirksamkeit der moralischen Maximen sehr erleichtern`而`aber keine hervorbringen`，理性道德行为的准则必须将**法则表象**作为`Bestimmungsgrund`。同情如先于审议何为义务而成为决定根据，会使理性准则紊乱，不能因它产生合规效果便升级为独立道德准则。
+- **版本与范围**：这是**1788年另一著作的学院版德文网页数字转录**，未核原印图；可作“情感促动与决定根据”的**晚期跨著作语义压力**，**不得**计入1785《奠基》AA4:393–400完成页数，亦非1785初版V003/V008 D3图像见证。与[James2024新审计](../05-audit/AA4-400-AA5-118-AA6-456-457-JAMES-2024-COMPASSION-ROLES-AUDIT.md)对照。
+
+### K-PRI-31｜1797《道德形而上学·德性论》AA6:456–457：自由积极关怀、被动共感及间接培养义务（直接学院版转录）
+
+- **本次原典直接阅读**：[AA6:456.20–34](https://korpora.org/kant/aa06/456.html)区分由实践理性支持的`humanitas practica`（自由的主动共感/交流）与`humanitas aesthetica`（天然被动的同感可受性）；[AA6:457.01–04](https://korpora.org/kant/aa06/457.html)将被动传染式`Mitleidenschaft`区别于有义务关联的前者；[AA6:457.24–35](https://korpora.org/kant/aa06/457.html)明确培育同情自然感情为间接义务，将感情作为**出于道德原则而积极关怀**之手段，举不避开贫民/病房/拘押等人与困境的接触。
+- **来源等级**：1797另著**学院版可读德文转录**，**未目视1797原印影像**。可以反向给“1785康德认为任何同情感情出现都是道德缺陷”施压，但不能把“培养感情有德性价值”直接等同“每一具体同情动作有AA4:398严格特殊W”，也不能当1785原版版别证人。
+- 详细的*attunement → knowledge → maxim → act*关系与同情的两种“次要”参见[完整哲学对抗](../05-audit/AA4-400-AA5-118-AA6-456-457-JAMES-2024-COMPASSION-ROLES-AUDIT.md)。
