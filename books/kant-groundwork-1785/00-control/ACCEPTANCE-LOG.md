@@ -1,5 +1,13 @@
 # 验收与修订日志
 
+## 2026-10-31｜Kahn善良意志价值承载者反方正面审计（作者侧，哲学未验收）
+
+- **原文实际可复核**：[Kahn2026 Wiley HTML](https://onlinelibrary.wiley.com/doi/10.1111/phin.70036) §2.5–2.6、§3及注3/52/54，确认**他不以“绝对非偶然做对”作为W的根本根据，§3明确有善良意志实例价值桥**；康德AA4:393、399–400德文数字D1；Herman1993第1章印16–17/注25–26第三方OCR；Isserow2022 White Rose机构接受稿§3–5及本轮所见**正文第一页PDF图**；Isserow2019只复核机构公开摘要（本批不冒称其全文）。
+- **可检查的新增实质**：[价值载体桥对抗审计](../05-audit/BK3-GOOD-WILL-TRANSMISSION-BEARER-LOCALITY-ISSEROW-2026.md)、P002论文**§二十**、[既有U01同一对象JSON v1.4](../03-comparisons/BK3-COUNTERFACTUAL-BASING-EVIDENCE-PROTOCOL-2026.json)新增`GOOD_WILL_INSTANCE_SCOPE/DERIVATIVE_VALUE_BEARER`两个明确价值桥、6前提6反方/答辩12禁止偷换的作者侧判定、离线校验器及SOURCE-REGISTER精确更新。**这是主论证深耕，不是又开十几个没有证据的角色案例。**
+- **新思想进展、不是胜负宣告**：Herman可以承认实际限制有效却只赋主体德性；Kahn可回应「一条实际含限制的整合准则，整项行动即GW实例」；Isserow则质疑把过滤纳为**全部严格W必要条件**，而不是断言过滤只要出现就毁坏价值。AA4:400是否支持Kahn「整项仅许可行动」仍**OPEN**，不能将该模型的比较结构验收当哲学内容独立接受。
+- **无法升级事项**：1785原版及V008双版照片图证未核、Herman1993出版社印页未视觉核验，Isserow2022非终刊版全PDF视觉校勘，七义务独立哲学0/7；首批AA4:393–400不扩。PR#38 Draft未合并，**不触发GitHub Actions/CI**。
+
+
 ## 2026-10-31｜三方同一行动评价单位首次完整落地（仅作者侧研究/静态校验）
 
 - **重新实读原文**：康德[AA4:399](https://korpora.org/kant/aa04/399.html)–[400](https://korpora.org/kant/aa04/400.html)及跨段[407](https://korpora.org/kant/aa04/407.html)的学院版D1德文；Kahn2026 Wiley官方开放HTML§1/§3及注3（客观合义C与实际从义务F是两独立谓词，其价值桥由善良意志派生）；Herman1993第三方OCR第1章印16–17、注25–26（义务限制可有效但仅允许行动不自动有严义W；许可判断自身倾向德性态度）。Isserow2022作为已有第三反方；不标Herman原版印页目视或原版异文校勘。
