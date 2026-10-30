@@ -1,5 +1,10 @@
 # 唯一长期 TODO｜《道德形而上学奠基》
 
+## 2026-10-31 Wood2014正版预览印页13–18／评价类型防混淆（确实到手交付，§1.5仍待全文）
+
+**新实物证据**：[Pageplace的OUP排印书页预览](https://api.pageplace.de/preview/DT0400.9780191508745_A23533256/preview-9780191508745_A23533256.pdf)已实际目视第1章**印页13–18**，对应PDF零基29–34；对比[OUP正式书目](https://academic.oup.com/book/11801/chapter-abstract/160864001)全章13–39，预览止于印18句中，**从印21开始的§1.5具体“从义务”论证仍无正文**。Wood印16把严义特殊W解释为一种特定**价值种类**而非高低分数，缺乏严义W不意味行为被谴责；印17–18区分`Verdienst/merit`的程度、难度/牺牲/超额性与W部分独立，不能将`W_H=NO`翻成“友情探访错误”或以`W_K=YES`自动给功绩、德性和赞誉加分。见[回源报告](../05-audit/BK3-WOOD-2014-PRINT-PREVIEW-WORTH-MERIT-VIRTUE-AND-SCOPE-2026.md)、P002论文**第24节并已原位纠正第23节**、[U01机读v1.8](../03-comparisons/BK3-COUNTERFACTUAL-BASING-EVIDENCE-PROTOCOL-2026.json)、K-SEC-74来源登记，未增原E/A/U案例数量。**下一项最值得执行**：找到合法可核Wood §1.5印21–23全文，正面论证「道德优先不是从义务」；未得原文则此项保持`ABSTRACT_ONLY`，把Wood已直接验证的价值类型论证用于AA398/400、Herman和Kahn对照。其他`BK3_C1/SCOPE_SECONDARY/C5/C6`与Bridge S/V继续OPEN，独验0/7、1785原印及V008双D3未核；PR38 Draft、不Actions/CI。
+
+
 ## 2026-10-31 Kahn§2.1许可认识—敬重—实际准则的逻辑递迁（新原文研究已交付，历史论证OPEN）
 
 [原作者Kahn2026 §2.1](https://onlinelibrary.wiley.com/doi/full/10.1111/phin.70036)真正读到`RECOGNITION_OF_REQUIRED_OR_PERMITTED_ACTION→ELICITS_RESPECT`的**必要综合联系**主张，该部分服务义务动机可获得性的论证；同篇§1`SECONDARY`定义仍要求实际本次准则的限制性动机。与[AA4:401n](https://korpora.org/kant/aa04/401.html)“法则表象/敬重为法则效果而非原因”对照，不能倒推**任何许可知识必然是这次行为的真实义务理由**。另一新反方[Wood2014 OUP官方章摘要](https://academic.oup.com/book/11801/chapter-abstract/160864001)明确反对把`aus Pflicht`简化为混合动机中的道德优先，但本轮只有摘要，**禁止伪称读过全文或其直接评论了2026 Kahn**。[新报告](../05-audit/BK3-RESPECT-ELICITATION-LAW-REPRESENTATION-WOOD-2014-COUNTERREADING-2026.md)及P002**§二十三**已落地，[同U01机读v1.7](../03-comparisons/BK3-COUNTERFACTUAL-BASING-EVIDENCE-PROTOCOL-2026.json)保留旧E/A/U案例数量，仅增R0许可认识、R1敬重诱发、R2实际理由、R3整项形式决定、R4价值五阶段；`R1⇒R2`需本次真实依凭，`R2⇒R3`为Bridge S、`R3/善意⇒R4`为Bridge V；AA401不扩主AA393–400样本。**下一步**深核Wood2014全文/其他直接二阶动机学者证据与AA400排除解释。C1/SCOPE_SECONDARY/C5/C6仍OPEN，独立哲学0/7，1785原印/V008原图D3未核，Draft PR38不合并、不运行Actions/CI。
