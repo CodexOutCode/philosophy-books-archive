@@ -221,3 +221,11 @@
 完成[新专题（原典跨页+两篇出版社正式现代论文）](../05-audit/AA4-400-401-CROSS-PAGE-MAXIM-KEELING-2024-ISSEROW-2026-SECOND-ORDER-BASING.md)；康德AA4:400.33—401.02同一`Maxime`提出“即使损及倾向也服从法则”，支持**反事实的法则优先准则**可以无需现实冲突，却未证明仅被允许的友情行动自动严义W。该句跨首批边界，**AA401只作句法控制**，不扩大AA393–400分母；原典数字D1，不升1785 D3。新增两篇**真正本轮首次实读**Wiley开放正式HTML：Keeling2024 *PPR*109(3):799–818 §1–3/注23（其二阶理由须因果影响依哪一阶理由行动且认可其类型恰当）；Isserow2026 *Philosophical Perspectives* **Early View 2026-09-06** §2–4/结语（一些友谊义务属非道德规范域，**总体理性可与道德许可分离**；不能虚构正式卷页）。出版社PDF均未页图核验。来源K-SEC-67/68，跨页原典定位K-PRI-36（不是新初版文献）。
 
 新测试`ACTION_VETO`（高阶道德准则真实拒绝违法计划）与`REASON_UPTAKE`（高阶理由真实影响依什么一阶理由行动）不能互推，均不自动证明`KANT_DETERMINING_GROUND`。这已写入[BK3正文§十二](../02-annotations/pilot/KG-P002-BK3-VALUE-TRANSMISSION-MANUSCRIPT.md)、[P002](../02-annotations/pilot/KG-P002-duty-and-moral-worth.md)、[九案JSON schema1.5](../03-comparisons/KG-P002-BK3-VALUATION-COMPARISON.json)。下一实际研究优先检Kahn本人的**准则包含“动作许可”还是包含“一阶行动理由种类合法性”**，不能靠泛化道德法则打发；同一例既审目标选择/准则改变，又审AA400.13–16/401.11–16的意志真正决定关系。G₂客观权威仍OPEN，独立0/7。主AA393–400与P002397–400不扩、1785初印/V008双版D3未核，PR38 Draft，不运行Actions/CI、不合并。
+
+
+### 2026-10-31 实际执行｜AA400“质料最终决定根据”与AA436“准则目的内容”消歧 + Biondi2024全文升级 + 两级准则负例
+
+完成[AA400/402/421/436—Biondi2024严审](../05-audit/AA4-400-402-421-436-MATERIAL-GROUND-VS-MATTER-OF-MAXIM-BIONDI-2024.md)，将已有来源**K-SEC-04从摘要级更新为Cambridge开放正式HTML§1–4正文真实阅读**（**不是**重复另造新学者/新ID）；登记原典K-PRI-37，AA402（承诺的谨慎vs义务动机）、421（完整准则普遍化）、436（准则形式/目的/人格限制）均**跨AA393–400主样本边界、仅学院版D1**。重要原文纠错：AA400的`materielle Triebfeder`为意志的经验最终决定**根据**，AA436的`Materie, nämlich einen Zweck`为法则/准则的**目的内容**；两概念不能同字即同义，也不由“准则有目的”直接推Kahn次要许可具有特别W。
+
+实际修改[BK3正文§十三](../02-annotations/pilot/KG-P002-BK3-VALUE-TRANSMISSION-MANUSCRIPT.md)、[P002](../02-annotations/pilot/KG-P002-duty-and-moral-worth.md)、[九例JSON v1.6](../03-comparisons/KG-P002-BK3-VALUATION-COMPARISON.json)，新增五项类型明确的概念及**8条必须拒绝的逻辑错误测试**。区分`N`完整准则规范审查与`D`主体此次实际从义务动机审查，禁止`U(full_maxim)⇒F(actual)`、`C(outward deed)⇒U(full_maxim)`等偷推。Bader2025/2026已读旧K-SEC-47与Kahn2026已读旧文献只复用；**无新重复登记**。下一工作应以**Kahn最强“有法则优先且目的真实可选”案例**说明两轴交叉，并精确逐项论`C`是否对完整准则含动机方式进行判定、`F_secondary`是否严格够`aus Pflicht`；禁止在研究里把未证明的结果称成功。
+独立哲学仍0/7；四轮作者覆盖7/7、4/7、3/7、2/7；1785/V008影像未核，PR38 Draft未合并，GitHub Actions/CI未使用。
