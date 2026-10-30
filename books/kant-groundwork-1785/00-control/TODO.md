@@ -1,5 +1,10 @@
 # 唯一长期 TODO｜《道德形而上学奠基》
 
+## 2026-10-31 Kahn§2.1许可认识—敬重—实际准则的逻辑递迁（新原文研究已交付，历史论证OPEN）
+
+[原作者Kahn2026 §2.1](https://onlinelibrary.wiley.com/doi/full/10.1111/phin.70036)真正读到`RECOGNITION_OF_REQUIRED_OR_PERMITTED_ACTION→ELICITS_RESPECT`的**必要综合联系**主张，该部分服务义务动机可获得性的论证；同篇§1`SECONDARY`定义仍要求实际本次准则的限制性动机。与[AA4:401n](https://korpora.org/kant/aa04/401.html)“法则表象/敬重为法则效果而非原因”对照，不能倒推**任何许可知识必然是这次行为的真实义务理由**。另一新反方[Wood2014 OUP官方章摘要](https://academic.oup.com/book/11801/chapter-abstract/160864001)明确反对把`aus Pflicht`简化为混合动机中的道德优先，但本轮只有摘要，**禁止伪称读过全文或其直接评论了2026 Kahn**。[新报告](../05-audit/BK3-RESPECT-ELICITATION-LAW-REPRESENTATION-WOOD-2014-COUNTERREADING-2026.md)及P002**§二十三**已落地，[同U01机读v1.7](../03-comparisons/BK3-COUNTERFACTUAL-BASING-EVIDENCE-PROTOCOL-2026.json)保留旧E/A/U案例数量，仅增R0许可认识、R1敬重诱发、R2实际理由、R3整项形式决定、R4价值五阶段；`R1⇒R2`需本次真实依凭，`R2⇒R3`为Bridge S、`R3/善意⇒R4`为Bridge V；AA401不扩主AA393–400样本。**下一步**深核Wood2014全文/其他直接二阶动机学者证据与AA400排除解释。C1/SCOPE_SECONDARY/C5/C6仍OPEN，独立哲学0/7，1785原印/V008原图D3未核，Draft PR38不合并、不运行Actions/CI。
+
+
 ## 2026-10-31 AA400作用域勘误／逆溯必要条件反向推理（作者侧完成，核心桥OPEN）
 
 已[提交新报告](../05-audit/BK3-AA400-SCOPE-KLEINGELD-REGRESSIVE-NECESSITY-KAHN-SUFFICIENCY-2026.md)，并**修改**P002 §二十一可能过宽的“选择时排除”表述、**续写§二十二**：AA400.25–29先定义法则有资格成为**敬重对象/命令**；29–33再对**出于义务的行动**说严格抽离倾向；13–16也是带`aus Pflicht`前件的条件句，不得将「法则真实限制」倒推为「整个仅允许行动的严格W」。复核仓库早已全文读过的Kleingeld2025逆溯方法，说明只获**必要条件**，不能倒用作**充分条件**；该PDF截图本轮403，未升图像证据等级。[v1.6同U01](../03-comparisons/BK3-COUNTERFACTUAL-BASING-EVIDENCE-PROTOCOL-2026.json)添`BRIDGE_S`与`BRIDGE_V`分立的机器可核开放义务和8项误证拒绝，不增加E/A/U案例。**下一项**：论证AA400`alles materielle Princip entzogen`与`ganz absondern`中「排除全部积极友爱择取」vs「排除与最终法则权威竞争」的文本证据。独立哲学0/7、1785初印/V008两版D3未核；PR38 Draft不merge、不Actions/CI。
