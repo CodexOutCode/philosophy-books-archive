@@ -165,3 +165,12 @@
 **明确四个旧问题的子区别**：`SALIENCE`非`EPISTEMIC_JUSTIFICATION`，`EXECUTION_AID`非`DECISIVE_GROUND`；James“情感次要辅助义务”≠Kahn“义务次要过滤友情选择”，不能替Kahn证明`BK3`；跨著作的情感培养义务价值不等于AA4:398具体行动严格特殊W。继续审**实际法则决定与情绪协助因果能否兼容**，以及同情识别他人需要后如何获得恰当的事实证据与义务判断；但不把这两项偷偷归入已通过哲学审查。
 
 **冻结完成纪律未动**：P002 AA4:397–400、首批AA4:393–400不扩；七项义务7/7、4/7、3/7、2/7均作者侧，独立0/7；1785初版/V008原印影像无升级。不运行Actions/CI、不擅Ready或合并。
+
+
+### 2026-10-30 实际完成｜用AA4:406–407与Mandle2024修正“读心式动机审计”
+
+已完成[《AA4:406–407 内在动机不透明与Mandle2024准则归因》](../05-audit/AA4-406-407-MANDLE-2024-MAXIM-ATTRIBUTION-EPISTEMIC-PROTOCOL.md)以及[KG-P002成对案例卡](../02-annotations/pilot/KG-P002-MOTIVE-ATTRIBUTION-CASEBOOK.md)。直接阅读《奠基》AA4:406.05–25/407.01–16学院版德文，确认**经验与最严格自审不能完全确定某次行动的准则纯粹出于义务**；另读1793《宗教》AA6:63.09–21、1797《德性论》AA6:392.20–34原典作独立著作语境压力，不进入首批AA4:393–400分母。**新增真正现代一手原作者全文**：Jon Mandle, “[Maxims: Responsibility and Causal Laws](https://www.cambridge.org/core/journals/kantian-review/article/maxims-responsibility-and-causal-laws/8CBAFBAD3236878341721ABCE6CABA87),” *Kantian Review*29(1)(2024):1–18，Cambridge**开放完整HTML**的§1–5及结论有关段已读；**官方PDF超时，未目视图像**。新来源K-SEC-63、K-PRI-32/33/34。
+
+**新可执行审计判准**：必须将`OBSERVED_DEED`、`BELIEF_METHOD`、`SALIENCE`、`MAXIM_HYPOTHESES`、`COUNTERFACTUAL_PROBES`、`ACTUAL_DECISIVE_GROUND`、`W_SPECIAL`分开；`F=true`只是思想实验**假定**或含可撤销竞争解释的**推断**，不得由“救人结果”“我自己说出于义务”自动确证。商人**声誉无风险**等情境下的反事实是具有一定辨别力的证据，并非内在动机的绝对证明；`NOT_CERTAIN`不等于`NO_EVIDENCE`或`NO_WORTH`。Mandle“准则作为主体限定的因果律”是**有争议的现代解释**，不能作为康德原典本身的强定义或G₂已完成的理由。
+
+**接续哲学研究**：如何以真实证据而非反事实口头宣称对多个准则相对优先级做可撤销归因？主/次动机是否需要分别归于长期德性准则及具体行为？Kahn的BK3行动价值传递、Wood实际阻碍必要式、Reath G₂客观权威仍OPEN。**不新造第五轮、不扩大AA4:393–400、不升1785/V008 D3、不运行GitHub Actions/CI、不Ready/合并**。旧四轮作者侧7/7、4/7、3/7、2/7，独立0/7。
