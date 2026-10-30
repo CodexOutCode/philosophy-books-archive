@@ -183,3 +183,9 @@
 **全新且独立的学术对手**：Leonie Eichhorn, *The Philosophical Quarterly* 76(1)(2026):110–126，2024-06先行在线，出版社公开检索索引**§I–VI多节实质正文段已核**，但Oxford完整HTML直接open重定向失败、**正式PDF未看，不宣称全篇原排版视觉核验**。其`Balance`与`Ambivalence`比较主张一次行为的褒贬意志品质可同时归于该次行为，**讨论`PW/BW`不等于《奠基》严格`W`**；新增来源K-SEC-64。既有Kleingeld2025正式24页全文此前已读，本批仅做新交叉检查，不再记作新材料。
 
 下一不可跳过的哲学证明：提出**一条不会把道德中性微选择自动赋特殊W**的行动粒度准则，同时证明`ACTUAL_PERMISSION_FILTER`怎样在被评价的行动准则中实际生效；再依AA4:400强排倾向文本审其是否真的足以赋W。需第二人独立审查，不许把JSON解析或作者论证当成独立内容通过。原P002首批AA393–400不扩，四轮作者侧7/7、4/7、3/7、2/7，独立0/7；V003/004与V008原版双侧影像均不升级；无GitHub Actions/CI、不自动Ready/merge。
+
+
+### 2026-10-30 已执行｜真实许可过滤＋行动个别化，Herman2019原书影印9–21获核
+
+本轮新增[AA4:400—Kahn2026—Herman2019对抗专题](../05-audit/BK3-ACTUAL-PERMISSION-FILTER-ACTION-INDIVIDUATION-HERMAN-2019-DUE-CARE.md)。真实取到并读Oxford原排版Herman2019 *Being Prepared: From Duties to Motives* **印9–21**（预览PDF零基19–31，**截图目视19/22/25/30＝印9/12/15/20**）；**印22–28仍未取得**、非全文。Herman提出非绝对禁止也可能情境中道德错误；`due care`附属义务保护原有义务的价值；系统动机可持续组织注意和执行而不每次产生显性冲突。其`secondary duty`与Kahn`secondary motive`绝不可混为一谈。新来源K-SEC-65。
+新增作者侧证据指标`MAXIM_INTEGRATION/NORMATIVE_UPTAKE/CONTRASTIVE_GOVERNANCE`及三层`PLAN/WHY/HOW/MICRO`行动尺度，写入[BK3可用论文段](../02-annotations/pilot/KG-P002-BK3-VALUE-TRANSMISSION-MANUSCRIPT.md)、[P002](../02-annotations/pilot/KG-P002-duty-and-moral-worth.md)和[五案例JSON schema1.1](../03-comparisons/KG-P002-BK3-VALUATION-COMPARISON.json)。**真正未过**：`BK3_OBJECT`从准则有价值的方面到整个行动严格W的归属；不能因有过滤证据便独立证明W。仍7义务四轮7/7、4/7、3/7、2/7作者侧覆盖，哲学独立0/7；1785及V008目标D3无提升；不运行Actions/CI，不Ready或merge PR38。
