@@ -45,6 +45,8 @@ def validate(d):
     assert a["A02"]["counterfactual_deed_identity_does_not_screen_intention"] is True
     assert a["A02"]["objective_moral_conformity"] == "UNDETERMINED_NEEDS_NORMATIVE_ARGUMENT"
     assert a["A03"]["plan_w_entails_micro_w"] is False and a["A03"]["micro_w"] == "UNDETERMINED_NOT_AUTOMATIC"
+    assert a["A03"]["morally_salient_independent_intention"] is False
+    assert "third-party OCR" in unit["source_confirmation"]
     assert a["A04"]["herman_ch1_permission_moral_worth"] == "NOT_AFFIRMED_PREFERS_VIRTUE"
     assert a["A04"]["theories_equivalent"] is False
     cases=d["cases"]
@@ -107,7 +109,8 @@ def negative_tests(d):
         lambda z:z["action_unit_cases"][0].update(may_infer_observed_inner_maxim=True),
         lambda z:z["action_unit_cases"][1].update(objective_moral_conformity="PROVEN_FALSE"),
         lambda z:z["action_unit_cases"][2].update(plan_w_entails_micro_w=True),
-        lambda z:z["action_unit_cases"][3].update(theories_equivalent=True)
+        lambda z:z["action_unit_cases"][3].update(theories_equivalent=True),
+        lambda z:z["action_unit_cases"][2].update(morally_salient_independent_intention=True)
     ]
     for mutate in mutations:
         sample=copy.deepcopy(d)
