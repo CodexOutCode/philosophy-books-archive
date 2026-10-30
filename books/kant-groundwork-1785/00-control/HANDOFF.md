@@ -1,5 +1,16 @@
 # 接手说明｜当前阶段
 
+
+## 2026-10-30 最新可接续断点｜Wood2008真实页图证明“好意志”与“特殊行动价值”不等价；Swarup2025与Kahn直接交锋
+
+- 新建[Wood—Swarup—Kahn善良意志到行动价值桥审计](../05-audit/WOOD-2008-SWARUP-2025-KAHN-2026-GOOD-WILL-ACTION-WORTH-BRIDGE.md)，**真实阅读Wood《Kantian Ethics》(出版社书内出版年2008)第2章印26/27/30/32/33/34/40/41原书排版PDF页图零基45/46/49/51/52/53/59/60**；镜像来自第三方而非Cambridge正版访问，资料没有上传仓库。Wood2014 Oxford书章和Hernandez2010目前只有正式摘要，不能冒称全文。**Swarup2025《Ratio》Wiley正式开放HTML §1–4结论直接读**，Kahn2026 Wiley HTML§1、§2.5、§3及注3/11/54又核。Sliwa2016期刊PDF新增原印414–415页图，进一步锁定“Huck某次W”和“整个Huck品格”分开。
+- **这次根本突破**：Wood2008印32认为**可以有GOOD_WILL但没有本语境的特殊W**；印27基于AA4:398`Lob und Aufmunterung aber nicht Hochschätzung`说明没有特殊敬重价值不等于行为全无值得鼓励之处；印40从系统角度强调理性本性尊严更基础，不接受一切好意志实例特殊W为伦理核心。Kahn2026 §3明确**反驳Wood的中心性判断**，其注11又承认Wood对二级动机的评价读法不同。他的`C∧F→W`需要**未独审的价值桥B-K3**，不能AA4:393好意志无条件善＋名义“体现”就算独立证明。
+- **Swarup2025新一手反驳**：`EFFICIACY_given_motive`与`SUMMONABILITY_of_motive`是不同条件；不认识道德相关性、缺少义务内容等会影响后者。Kahn称真正义务动机属于conative而非cognitive，只防止把认知状态误当动机的偷换；回应“已经能识别选项时自由选择”不等于证明可在任何情境随意获得该动机。同样Swarup不直接证伪Kahn的独立好意志价值论。详细反对意见见报告§4。
+- **状态与边界**：已同步P002、来源登记**K-SEC-56/57为真实读原始全文层、K-SEC-58/59为摘要级**、唯一TODO及验收日志；主试验AA4:393–400四轮作者侧7/7、4/7、3/7、2/7不变，独立哲学0/7。1785原版关键印页、V008双版印80影像、Henson1979 pp41–54继续缺；PR#38维持Draft，禁止Actions/CI，未Ready/merge。
+- **直接接下来审题**：用Wood2008印26–33对照康德AA4:397–400，审Wood的“必须实际自我约束”究竟是解释还是康德明确一般命题；对Kahn`B-K3`做反例；隔离Wood/Kahn不同义的`W`再审Merit/Praise/Blame/Good Will，避免靠换名产生循环辩论。不需要重新规划或用户批准。
+
+
+
 ## 2026-10-30 最新断点｜Isserow2019“受合理证据支持的胜任行动”+ 2020已发表多元动机论 + Sliwa2016知识条件
 
 - **实物原文回读（三篇新上游）**：[Isserow2019 White Rose作者接受稿](https://eprints.whiterose.ac.uk/id/eprint/135456/)PDF15数字页，相关§1–2、§4–5已读，索引**1/10/11目视**；[Isserow2020 White Rose作者接受稿](https://eprints.whiterose.ac.uk/id/eprint/167886/)PDF38数字页，§I/III/IV与正文Page30 `THE PLURALIST THESIS`已读，索引**5/17/30目视**；[Sliwa2016期刊原排版PDF（课程存档）](https://harjitbhogal.com/Flukes2024/Sliwa%202016%20-%20Moral%20worth%20and%20moral%20knowledge.pdf)PDF26页，Rightness Condition/moral testimony/Huck Finn段已读，索引**0/3/18目视**。全篇逐字/与终刊逐字对校**未**做。新增[专项详审](../05-audit/ISSEROW-2019-2020-SLIWA-2016-KAHN-2026-EPISTEMIC-WORTH-RECONSTRUCTION.md)，有八类测试与证据分层。
