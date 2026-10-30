@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.6",
+  "schema_version": "1.7",
   "project": "kant-groundwork-1785",
   "scope": {
     "primary_pilot": "AA4:393-400",
@@ -1287,5 +1287,215 @@
       "next_issue": "Whether full exclusion of a material determining principle is exclusion of all positively discriminating inclinations or only authority-displacing incentives",
       "report": "../05-audit/BK3-AA400-SCOPE-KLEINGELD-REGRESSIVE-NECESSITY-KAHN-SUFFICIENCY-2026.md"
     }
+  },
+  "respect_necessity_and_basing_audit": {
+    "status": "AUTHOR_SOURCE_READING_AND_DIALECTICAL_TEST_OPEN",
+    "action_unit_id": "WUNIT_U01",
+    "actual_maxim_id": "MAX_WUNIT_U01",
+    "predecessor_audits": [
+      "gw_value_transmission_audit",
+      "aa400_exclusion_selection_audit"
+    ],
+    "scope": "KG-P002_AA393_400; AA401n CROSS_PASSAGE_DIGITAL_D1; NO_INITIAL_PRINT_FACSIMILE",
+    "stages": [
+      {
+        "id": "R0_COGNITION",
+        "question": "Does agent represent this act as obligatory or permissible?",
+        "target": "ACTION_DEONTIC_REPRESENTATION",
+        "source": "KAHN_2026_2_1",
+        "evidence_ceiling": "COGNITION_NOT_YET_MOTIVATION",
+        "U01": "STIPULATED_IN_SCENARIO"
+      },
+      {
+        "id": "R1_ELICITATION",
+        "question": "Does cognition of moral law elicit respect as a motive or available motivational capacity?",
+        "target": "LAW_RESPECT_ELICITED_OR_AVAILABLE",
+        "source": "KAHN_2026_2_1_AND_AA401_NOTE",
+        "evidence_ceiling": "MOTIVE_ELICITED_NOT_YET_ACTUAL_BASING",
+        "U01": "KAHN_STRONG_INTERPRETIVE_CLAIM_NOT_HISTORICALLY_PROVEN"
+      },
+      {
+        "id": "R2_ACTUAL_BASING",
+        "question": "Is respect a real primary or secondary reason in this very action-governing maxim?",
+        "target": "ACTUAL_MAXIM_DUTY_ROLE",
+        "source": "KAHN_2026_1",
+        "evidence_ceiling": "REQUIRES_ACTUAL_ACTION_SPECIFIC_REASON_NOT_MERE_CAPABILITY",
+        "U01": "ACTUAL_SECONDARY_GATE_STIPULATED_TRUE"
+      },
+      {
+        "id": "R3_FORMAL_GROUND",
+        "question": "Does this reason make law the AA400 formal determining ground for entire merely permitted action?",
+        "target": "AA400_WHOLE_ACTION_FORMAL_DETERMINATION",
+        "source": "KANT_AA400_KAHN_2026_1",
+        "evidence_ceiling": "BRIDGE_S_HISTORICAL_EXEGESIS_OPEN",
+        "U01": "OPEN"
+      },
+      {
+        "id": "R4_DERIVATIVE_SPECIAL_W",
+        "question": "Does same whole action receive special worth from the good will instance with objective conformity true?",
+        "target": "WHOLE_ACTION_SPECIAL_MORAL_WORTH",
+        "source": "KAHN_2026_3_HERMAN_1993_CH1_WOOD_2014_ABSTRACT",
+        "evidence_ceiling": "W_K_CONDITIONAL_YES_W_H_STRICT_NO_HISTORICAL_KANT_OPEN",
+        "U01": "THEORY_DEPENDENT_UNSETTLED_HISTORICAL"
+      }
+    ],
+    "transitions": [
+      {
+        "id": "T01_COG_TO_ELICITED",
+        "from": "R0_COGNITION",
+        "to": "R1_ELICITATION",
+        "author_claim": "KAHN_2026_SECTION2_1_NECESSARY_SYNTHETIC_CONNECTION",
+        "AA401_solely_entails": false,
+        "one_way_without_assumptions": false,
+        "status": "KAHN_INTERPRETIVE_COMMITMENT_HISTORICAL_TEXT_BRIDGE_OPEN"
+      },
+      {
+        "id": "T12_ELICITED_TO_BASED",
+        "from": "R1_ELICITATION",
+        "to": "R2_ACTUAL_BASING",
+        "author_claim": "NOT_ASSERTED_AS_UNCONDITIONAL_BY_KAHN",
+        "AA401_solely_entails": false,
+        "one_way_without_assumptions": false,
+        "status": "ACTUAL_MAXIM_CAUSAL_ROLE_REQUIRED"
+      },
+      {
+        "id": "T23_BASED_TO_FORMAL",
+        "from": "R2_ACTUAL_BASING",
+        "to": "R3_FORMAL_GROUND",
+        "author_claim": "KAHN_INTEGRATED_MAXIM_IS_AUTHOR_SIDE_STRONG_REPLY",
+        "AA401_solely_entails": false,
+        "one_way_without_assumptions": false,
+        "status": "BRIDGE_S_OPEN"
+      },
+      {
+        "id": "T34_FORMAL_TO_VALUE",
+        "from": "R3_FORMAL_GROUND",
+        "to": "R4_DERIVATIVE_SPECIAL_W",
+        "author_claim": "KAHN_SECTION3_GOODWILL_VALUE_BRIDGE_WITH_SEPARATE_C",
+        "AA401_solely_entails": false,
+        "one_way_without_assumptions": false,
+        "status": "BRIDGE_V_HISTORICAL_OPEN"
+      }
+    ],
+    "distinction_checks": {
+      "law_representation_not_same_by_definition_as_action_perm_representation": true,
+      "respect_etiology_not_equivalent_to_actual_action_basing": true,
+      "motivational_availability_not_actual_reason_in_maxim": true,
+      "inclination_presence_not_equal_inclination_determining_ground": true,
+      "actual_secondary_motive_not_automatically_AA400_formal_ground": true,
+      "W_K_not_equal_by_definition_W_H_or_historical_Kant_W": true,
+      "U01_R2_is_stipulated_not_undoable_by_R1_epistemic_open": true,
+      "AA4_401_respect_is_effect_of_law_not_cause_of_law": true,
+      "wood_2014_abstract_does_not_prove_2026_kahn_is_wrong": true,
+      "publisher_abstract_not_full_chapter": true,
+      "from_duty_not_always_requires_presence_of_disinclination": true
+    },
+    "wood_2014": {
+      "source_title": "Moral Worth, Merit, and Acting from Duty",
+      "work": "The Free Development of Each",
+      "published": 2014,
+      "pages": "13-39",
+      "source_tier": "OUP_PUBLISHER_ABSTRACT_ONLY_NOT_CHAPTER_FULL_TEXT",
+      "url": "https://academic.oup.com/book/11801/chapter-abstract/160864001",
+      "abstract_warnings": [
+        "MORAL_WORTH_IS_NOT_ALL_MORAL_VALUE",
+        "ACTING_FROM_DUTY_NOT_SIMPLY_PRIORITY_OF_MORAL_OVER_NONMORAL_MOTIVES_WHEN_BOTH_PRESENT"
+      ],
+      "not_direct_rebuttal_of_kahn_2026": true,
+      "philosophical_details_unverified": true
+    },
+    "references": [
+      {
+        "kind": "KANT_D1_DIGITAL",
+        "locator": "AA4:398",
+        "uri": "https://korpora.org/kant/aa04/398.html"
+      },
+      {
+        "kind": "KANT_D1_DIGITAL",
+        "locator": "AA4:400",
+        "uri": "https://korpora.org/kant/aa04/400.html"
+      },
+      {
+        "kind": "KANT_D1_DIGITAL_CROSS_PASSAGE",
+        "locator": "AA4:401n",
+        "uri": "https://korpora.org/kant/aa04/401.html"
+      },
+      {
+        "kind": "PUBLISHER_HTML_FULL",
+        "locator": "Kahn 2026 §§1,2.1,3",
+        "uri": "https://onlinelibrary.wiley.com/doi/full/10.1111/phin.70036"
+      },
+      {
+        "kind": "PUBLISHER_ABSTRACT_ONLY",
+        "locator": "Wood 2014 ch1",
+        "uri": "https://academic.oup.com/book/11801/chapter-abstract/160864001"
+      }
+    ],
+    "forbidden_inferences": [
+      {
+        "id": "P01",
+        "bad": "R0 action permissible knowledge proves R2 actual motive in the maxim",
+        "reject": true
+      },
+      {
+        "id": "P02",
+        "bad": "R1 respect elicited or available necessarily means acting from respect in this particular choice",
+        "reject": true
+      },
+      {
+        "id": "P03",
+        "bad": "AA401 says every knowledge of a permissible act automatically yields strict W",
+        "reject": true
+      },
+      {
+        "id": "P04",
+        "bad": "R2 stipulated actual gate in U01 can be erased because R1 bridge is exegetically unresolved",
+        "reject": true
+      },
+      {
+        "id": "P05",
+        "bad": "Kahn explicitly equates merely being capable of acting from duty with actually so acting",
+        "reject": true
+      },
+      {
+        "id": "P06",
+        "bad": "Kahn's §2.1 has no strong necessary-connection thesis",
+        "reject": true
+      },
+      {
+        "id": "P07",
+        "bad": "Kant AA4:401 treats respect as cause of the moral law itself",
+        "reject": true
+      },
+      {
+        "id": "P08",
+        "bad": "Presence of friendship emotion makes action-from-duty impossible",
+        "reject": true
+      },
+      {
+        "id": "P09",
+        "bad": "Wood2014 OUP abstract was the chapter's whole full text in this turn",
+        "reject": true
+      },
+      {
+        "id": "P10",
+        "bad": "Wood2014 explicitly replied to Kahn2026 historically",
+        "reject": true
+      },
+      {
+        "id": "P11",
+        "bad": "Kahn and Wood use exactly identical special moral worth predicates already proven",
+        "reject": true
+      },
+      {
+        "id": "P12",
+        "bad": "Agreement R2 in U01 proves R3 and R4 for historical Kant",
+        "reject": true
+      }
+    ],
+    "source_report": "../05-audit/BK3-RESPECT-ELICITATION-LAW-REPRESENTATION-WOOD-2014-COUNTERREADING-2026.md",
+    "source_status": "KAHN_FULL_HTML_AND_KANT_D1_ACTUALLY_READ; WOOD2014_OFFICIAL_ABSTRACT_ONLY",
+    "historical_exegesis_concluded": false,
+    "independent_philosophical_acceptance": false
   }
 }
