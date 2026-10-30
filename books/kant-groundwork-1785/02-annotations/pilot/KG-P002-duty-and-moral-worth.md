@@ -319,3 +319,9 @@ Noller（2025）[出版社公开8页正式节选](https://assets.cambridge.org/9
 [最新研究专题](../../05-audit/BK3-ACTUAL-PERMISSION-FILTER-ACTION-INDIVIDUATION-HERMAN-2019-DUE-CARE.md)新取得Herman2019原书影印9–21的文字与印9/12/15/20实际目视：不能把`not impermissible`自动当成本次综合合义`C`，因为具体情境、履行方式及动机可能带来进一步道德错误；`due care`次级注意义务源于原有义务所保护的价值，**不同于Kahn的secondary duty motive**。
 为Kahn最强定义提出本项目可反驳的`MAXIM_INTEGRATION`、`NORMATIVE_UPTAKE`、`CONTRASTIVE_GOVERNANCE`三项指标，强调“道德许可为这次行动的**实际必要实践理由**，并进入准则”，非事后合法标签；指标不是学者/Kant亲自设定的充要式，也**不要求**当场发生主观冲突或有一个可见被否决选项。行动评价区分`PLAN/WHY`、`HOW/IMPLEMENTATION`和`MICRO/PHYSICAL`，不能机械按杯子选择次数累加特别W，也不可预先排除有`due care`价值的履行细节。
 **后继核心**仍`BK3_OBJECT`：从一个计划受法则实质限制，如何非循环地说整个被许可计划拥有AA4:398特别W，而不只是该准则中守义务的一面有好意志价值？研究范围、D1/D3及独立验收0/7均未升级。
+
+
+## 2026-10-30 BK3对象问题重要纠偏：行动W不是无文本的任意价值转移
+
+见[AA4:394/398/399–401原典逐行回读专题](../../05-audit/BK3-OBJECT-ACTION-QUA-MAXIM-AA399-401-VERSION-SENSITIVE-REASSESSMENT.md)以及[BK3拟发表正文§九](KG-P002-BK3-VALUE-TRANSMISSION-MANUSCRIPT.md)。[AA4:399.35–37](https://korpora.org/kant/aa04/399.html)主语直接为**出于义务的行动**，其价值明确定位于`Maxime`；[AA4:400.01–16](https://korpora.org/kant/aa04/400.html)又明确价值根据在`Princip des Wollens`而非行动结果；[AA4:398.07](https://korpora.org/kant/aa04/398.html)把`Maxime`的道德内容与行动价值相接。所以`BK3_OBJECT_GENERAL`应改记为**一般原典归属已获文本正证（仍非独立哲学评审）**，不再反复说“康德没讲价值怎么从准则传到行动”。**但康德限定的是`aus Pflicht`**；Kahn所主张“次要许可过滤即`aus Pflicht`”仍须正面解释AA4:400法则决定/排除倾向，`BK3_SCOPE_SECONDARY`依旧开放。
+新分`W(a|m)`作为“行动**按照某准则而实施**的道德价值”与孤立`MICRO`动作；不按茶杯、跨门槛次数重复累计特别价值。再分`SUCCESS`和`C`：[AA4:394.13–28](https://korpora.org/kant/aa04/394.html)说明未达成目的并不抹去尽责意志价值，**不是**说客观违义也必然有特殊W。新增[JSON v1.2七案例](../../03-comparisons/KG-P002-BK3-VALUATION-COMPARISON.json)、事后动机归属与事前规范选择的Reath解释分层。**学院版AA4:399显式`Maxime`句为1786已核单侧特征，1785同位置仅D1数字转录且缺这段增写**，不能将现代AA本倒灌入初版定稿；初版影像验收不变。
