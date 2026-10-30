@@ -605,3 +605,25 @@
 ### K-SEC-52｜Spencer Heitman (2025) 大学硕士论文，**只有官方摘要**
 
 [*Moral Worth and Motivational Demands*](https://scholarworks.uark.edu/etd/5844/)，美国阿肯色大学哲学MA论文（2025-09），机构页面书目与长摘要**本轮实读**；论文全文下载403，**未通读正文**。摘要指出：从`right-making features`出发的动机仍可能因关切程度/权衡比例失当而导致行为不正当；作者提出care-based解释。该文本提供进一步反诘线索，而非证据级已核全文的反驳。**绝不能**把2025硕士论文说成康德1785作者版本见证、独立哲学裁决或2026年期刊定论。
+
+
+### K-SEC-53｜Jessica Isserow（2019）：道德价值的非偶然性已经有独立认识论条件
+
+- Jessica Isserow, “[Moral Worth and Doing the Right Thing by Accident](https://doi.org/10.1080/00048402.2018.1463270),” *Australasian Journal of Philosophy* **97(2)** (2019):251–264；[利兹大学White Rose馆藏](https://eprints.whiterose.ac.uk/id/eprint/135456/)、[作者接受稿PDF](https://eprints.whiterose.ac.uk/id/eprint/135456/3/Moral%20worth%20and%20doing%20the%20right%20thing%20by%20accident.pdf)。
+- **实际证据等级**：15个PDF数字页（机构封面+约14页作者正文）；本轮读与`nonaccidentality*`相关的§1–2、§4–5，**目视PDF零基索引1、10、11页图**；**没有对终刊2019印251–264逐字对版**，且未通读所有行。
+- **原作者真实新增内容**：约正文11–12页的`nonaccidentality*`要求行动出于其正确性本身（`de dicto`）**或**使之正确的相关特征（`de re`），并且行动者以**相关、得到正当理由支持的信念**胜任地促成其正确性；内在证据主义候选，**不是“凭运气偶然成功”或“一切相邻世界均成功”**。文中对*投硬币判断捐助是否有义务*的质疑**先于**Isserow2022茶叶占卜脚注22。该证据纠正了本库“Isserow成就标准尚未具体提出”的较早OPEN描述。
+- **边界**：成就条件不被这里扩成康德1785言说、外部科学可测量心理事实或未经证明的全部道德价值充要式。详见[新的一手论文对抗](../05-audit/ISSEROW-2019-2020-SLIWA-2016-KAHN-2026-EPISTEMIC-WORTH-RECONSTRUCTION.md)。
+
+### K-SEC-54｜Jessica Isserow（2020）：2022之前就已明确发表的多元动机理论
+
+- Jessica Isserow, “[Moral Worth: Having It Both Ways](https://doi.org/10.5840/jphil20201171035),” *The Journal of Philosophy* **117(10)** (2020):529–556；[利兹大学White Rose馆藏](https://eprints.whiterose.ac.uk/id/eprint/167886/)、[38数字页作者接受稿](https://eprints.whiterose.ac.uk/id/eprint/167886/3/%5Bfinal%20manuscript%20jp%5D%20moral%20worth%20having%20it%20both%20ways.pdf)。
+- **实际证据等级**：§I、§III、§IV及作者稿约**Page30的THE PLURALIST THESIS**已读，**目视PDF零基索引5、17、30**；非全篇每句细审、未与最终期刊排版逐字对校。
+- **原作者真实主张**：**仅就动机而言**，一次有价值行为可因“我应做对”（`de dicto`），或直接因使行为对的正当事实（`de re`）发生，包含式**OR**；`Pluralist Addendum`称两种动机没有无条件固定优劣。其道德成功/客观正当性条件**作者自己留待另审**，不能写`W iff D∨R`不带范围约束。作者稿还讨论硬币/占星方式形成的义务信念，并用*Schmuck Finn*表明为了做对本身也可能是不可化约的道德动机。
+- **纠错**：本库先前只读Isserow2022时所记“多元动机理论尚属未来构想”，现在应改为“**2020已提出实际出版的动机论方案**，但整体价值标准及能力机制仍有OPEN缺口”。[专题一手对抗](../05-audit/ISSEROW-2019-2020-SLIWA-2016-KAHN-2026-EPISTEMIC-WORTH-RECONSTRUCTION.md)。
+
+### K-SEC-55｜Paulina Sliwa（2016）：道德知识而非仅有正当信念
+
+- Paulina Sliwa, “[Moral Worth and Moral Knowledge](https://doi.org/10.1111/phpr.12195),” *Philosophy and Phenomenological Research* **93(2)** (2016):393–418；[可读取原期刊排版26页PDF（课程站点存档）](https://harjitbhogal.com/Flukes2024/Sliwa%202016%20-%20Moral%20worth%20and%20moral%20knowledge.pdf)。
+- **实际证据等级**：印393–418排版原期刊PDF已打开、阅读其Rightness Condition与moral testimony、Huckleberry Finn相关段；**目视PDF索引0、3、18**，**未声称26页逐行细读完毕**；副本由课程站点托管，不是期刊提供的独立原版扫描鉴定。
+- **哲学挑战**：特殊行动价值的`Rightness Condition`要求对做对的实际**关切（conative）**与**知道这是对的（knowledge, cognitive）**都能解释此次行动；可靠证人提供的道德知识也可以满足，投币与随意瞎猜不能。其**知识**门槛与Isserow2019的**相关、有理由支持的信念**不是一个命题；Huck Finn外在做对而自认为错误的行为不通过Sliwa严格意义的行动价值条件，这不推出Huck整个人不体面。
+- **限制**：其学者说法与Kahn2026的善良意志价值不构成未经术语对齐的逻辑矛盾；仍需具体哲学对抗。详见[专项](../05-audit/ISSEROW-2019-2020-SLIWA-2016-KAHN-2026-EPISTEMIC-WORTH-RECONSTRUCTION.md)。
