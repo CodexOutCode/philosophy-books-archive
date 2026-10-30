@@ -104,3 +104,11 @@ Leonie Eichhorn, “[Qualities of Will and Ambivalent Moral Worth](https://doi.o
 **两位解释者均有未答文本问题**：Kahn须解释**既有友情这项质料选择理由**，何以还能说“物质原则被抽去”；Herman的严义`aus Pflicht`若只承认义务充分正面促成，须解释准则已真实融入高阶法则优先，为什么仍不能让**整体计划作为准则实施**具有严义W。较强的**历史解释暂定权重**：AA4:398`lediglich aus Pflicht`及400.13–16对“仅许可过滤就获得严格W”不利；但不足判Kahn学术论证形式矛盾。Kahn注54已明确区分**1785康德是否实际主张**与**他认为康德应当主张**，需在本项目先以文本忠实为主、另以规范修订为候选。
 
 **下一阶段的交锋位置已缩到一句**：AA4:400.13–16`wenn eine Handlung aus Pflicht geschieht, da ihm alles materielle Princip entzogen worden`。如果把友情从行动准则剔除，这次仅许可探访**作为特定目的**是否仍发生？Kahn能否通过“法则决定高阶采纳受限计划，而友情仅提供目的内容”正面回应，而非改写`aus Pflicht`？同时看AA401法则表象作为真正意志决定根据。哲学独立审核0/7；1785版初印未核D3。
+
+
+## 十一、2026-10-30 德文句法的新控制：`ihm`指意志、`wenn`限出于义务、`alles`又不能任意削弱
+
+现有[AA4:400德文句法与Velleman2012实读专题](../../05-audit/AA4-400-DA-IHM-FORMAL-MATERIAL-DETERMINATION-VELLEMAN-2012.md)及[AA4:400.10–33原创中文译注卡](KG-P002-AA400-DA-IHM-SYNTAX-TRANSLATION-CARD.md)；[BK3九案例JSON v1.4](../../03-comparisons/KG-P002-BK3-VALUATION-COMPARISON.json)保留九例（**没有为虚增“进度数量”重复创造第十案例**），新增`GRAMMAR_IHM_WILL`、`OBJECT_VS_PRINCIPLE`和`ENDORSEMENT_E`三组独立审题。实际读康德[AA4:400.10–16/19–33](https://korpora.org/kant/aa04/400.html)：`der Wille`与前后阳性`er`、`ihm`连续，故原句**质料原则被抽去的是意志**，而非阴性`Handlung`或自然感情整个消失；`wenn eine Handlung aus Pflicht geschieht`限定条件，不能由“合法行为”倒推。与此同时**`alles materielle Princip`的`alles`和400.29–33排除倾向影响**是强语义，不许缩为“只排除违法欲望”。
+**同一页自己提供判别性对照**：400.19–21允许对拟议行动结果**抱有倾向**；400.25–33要求该倾向不成为**出于义务行动的选择决定根据**。故`DESIRED_OBJECT`与`DETERMINING_PRINCIPLE`不等同。但当Kahn2026的`SECONDARY`许可计划仍由友情**正面挑选本次具体目标**时，这种友情比“对象欲望仅仅存在”更强，仍需回答是否违反400.13–16的全质料原则抽离。**此点仍OPEN**，不能靠翻译“最高许可过滤”即自动化解。
+**新增真实一手解释学者材料**：Velleman2012《Reading Kant’s Groundwork》[NYU机构仓储31页作者稿](https://archive.nyu.edu/bitstream/2451/34648/2/Velleman_Kants_Groundwork.pdf)新读，PDF索引3、6、9、12**真实截图目视**；其正式Routledge2012收于Sher文集印343–359，但**此NYU稿不能冒称印343–359逐页图审**。Velleman提出应区分`WANTS_END`与`HAS_VALID_SUFFICIENT_REASON_FOR_END`，当倾向没有有效认可原则时才出现更显著的义务单独决定；可在项目`P`外在许可、`R`真许可限权、`G`法则决定根据之间新审`E`实践理由认可。**但E不是康德/学者已证明的独立充分W条件**，不因它存在即解G₂客观权威。
+**双边负担**：强Kahn模型必须解释“友情作为被许可活动中选择具体目标的必要正面理由”，为什么不被`alles materielle Princip`排除；强Herman/Velleman严义模型必须解释欲望有时能存在而不成为决定根据，以及没有现实心理斗争为何不自动剥夺W。历史文本解读与Kahn注54“规范上康德应当这样想”的修订理论两列继续分开。1785原印D3/独立哲学0/7不升级。
