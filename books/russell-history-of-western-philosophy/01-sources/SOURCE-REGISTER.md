@@ -113,3 +113,7 @@ S145《政府论·第一篇》I §124（1824英文编本网络原典）**实际�
 ## R01-G：2025 Waldmann 论文接受稿文本层的真正增量（2026-10-30）
 
 **S149** Cambridge 2025 Waldmann作者接受稿73页PDF**可提取文本选读**，原先S147只看摘要，现在追加实读但PDF第0/37/42页截图超时，**未能目视验页**；S152期刊正式版同一论文的搜索索引，不能当独立第二篇；S150 Tyrrell1681年原印扫描PDF**只有搜索索引摘录**，直接打开502/环境DNS失败（未读连续原书）；S151 Locke第二篇II§§25–28经1824编辑文本**实际读到**。涉及购书账、共同手稿背面、劳动财产相似、L帖排印及116/260页书目冲突。详见 [R01-G正文](../02-annotations/R01-waldmann.md)、[文献学矩阵](../03-comparisons/R01G-PRINT-SIGNATURE-CROSSWALK.md)、[访问日志](../05-audit/R01G-ACCESS-LOG.md)。
+
+## R01-H：1681 Tyrrell书目与1690 Locke初版转录的可核证据升级（2026-10-30）
+
+S153 Folger官方1681原书书目（ESTC R12162）和 S154 Grub Street重复原同一著录可核非连续印页：`[8],136,97–160,209–260,[4]p`，并非两本独立物理书校勘。S155 David M Hart 2023整理的1681原著HTML**搜索引擎可见段落**与页码说明，直接打开502；S159 1681扫描PDF**只索引可检**、直开超时，未图像核K4v/L1r。S156 EEBO-TCP A48901 1690首印据本TEI**已直接读取**Book II §§25–31；S157 Res Publica同源展示且有编辑版本说明，**不是第二独立文本证据**；S158 UIUC 1690首版原书扫描集馆藏入口但未读目标页图。Google Books S146“116页”仍与Folger目录口径不符，无法断言其原因。参见[R01-H八题](../02-annotations/R01-first-print.md)、[书目推算账](../03-comparisons/R01H-PAGINATION-LEDGER.json)和[访问日志](../05-audit/R01H-ACCESS-LOG.md)。

@@ -1352,6 +1352,69 @@
       "read_scope": "Publisher indexed paragraphs covering journal introductory framework, purchase, manuscripts, property similarity and Appendix; direct publisher page 403, version title says 2025 35(4)619–656",
       "supports": "Journal bibliographic identity and confirms the accepted draft has parallel argument; publication April 7 2025",
       "does_not_support": "Not an independent second scholarly witness of S149; do not infer identical pagination/textual variants of accepted vs version of record"
+    },
+    {
+      "id": "S153",
+      "type": "original_1681_book_Folger_library_catalog",
+      "url": "https://catalog.folger.edu/record/133877",
+      "access": "official_item_bibliography_read",
+      "read_scope": "Folger Shakespeare Library 1681 Tyrrell Janeway, ESTC R12162, Wing T3591; extent [8],136,97–160,209–260,[4]p and one portrait leaf; copy has manuscript corrected pagination",
+      "supports": "Strong original-copy catalog evidence of unusual printed pagination sequence; corrected pagination exists as annotation in a copy",
+      "does_not_support": "No specific K4v/L1r page image, physical imposition or watermarks independently inspected; Folger metadata cannot establish textual author priority"
+    },
+    {
+      "id": "S154",
+      "type": "Grub_Street_Project_ESTC_same_bibliographic_description",
+      "url": "https://www.grubstreetproject.net/publications/R12162/",
+      "access": "complete_bibliographic_entry_read",
+      "read_scope": "Grub Street Project publication R12162: 1681 Janeway, ESTC R12162, same [8],136,97–160,209–260,[4]p +plate; anonymous contemporary title attributed to Tyrrell",
+      "supports": "Independent online catalog presentation corroborates extent string and attribution context",
+      "does_not_support": "Same ESTC bibliographic family as S153, not independent direct collation of a second physical copy"
+    },
+    {
+      "id": "S155",
+      "type": "Tyrrell_1681_original_text_2023_scholarly_edit_HTML_search_index",
+      "url": "https://davidmhart.com/liberty/Books/1681-Tyrrell_Patriarcha/Tyrrell_PatriarchaNonMonarcha-ebook.html",
+      "access": "indexed_passages_and_editors_note_read_direct_open_502",
+      "read_scope": "David M Hart digital editorial transcription, updated 2023, indexed chapter IV p97, original 1–136 then 97–160 then 209–260; selected indexed property texts p112–114 on occupancy, use and land; direct webpage open intermittently 502",
+      "supports": "Text excerpts from an editor's original-page-aware transcription and evidence of different property reasoning than Locke",
+      "does_not_support": "Not a manuscript/first-print photographic collation, not whole 1681 book systematically read, not proof Tyrrell/L Locke originated shared argument"
+    },
+    {
+      "id": "S156",
+      "type": "EEBO_TCP_first_edition_1690_Locke_XML_transcription",
+      "url": "https://raw.githubusercontent.com/textcreationpartnership/A48901/6259832fa2e82b4ebfbffee2ceee6865a9fffae7/A48901.xml",
+      "access": "xml_chapter_V_sections_25_31_read",
+      "read_scope": "Text Creation Partnership A48901 TEI keyed from 1690 Awnsham Churchill first printing microfilm copy; Book II Ch V §26 includes fruit/venison wild Indian, §27 own person, labour mix and sufficient-left proviso, §28 consent, §30 deer; TEI original printed p245–248 locator",
+      "supports": "First-edition-based textual witness for Locke property argument, original spellings/section numbers; independently closer to first print than previous 1824 reprint",
+      "does_not_support": "XML is a scholarly transcription, not proof all glyphs/scan pages are visually checked, not Book I §124 close collation, not actual 1689 author autograph"
+    },
+    {
+      "id": "S157",
+      "type": "Res_Publica_1690_first_edition_display_of_same_EEBO_TCP",
+      "url": "https://respublicalibrary.org/locke-second-treatise/5/",
+      "access": "online_first_print_based_chapter_V_25_32_read",
+      "read_scope": "Res Publica Chapter V §§25–32 (first 1690 edition), editorial about explains EEBO-TCP A48901 with comparison to scan OCRs; this is a reader-facing presentation ultimately from S156, not independent separate primary textual witness",
+      "supports": "Direct accessible section anchors and explicit editorial first-print sourcing, crosscheck of same document reading",
+      "does_not_support": "Cannot count S156 and S157 as independent editions or as two historians agreeing; editorial cross-checked OCR doesn't equal our own visual collation"
+    },
+    {
+      "id": "S158",
+      "type": "UIUC_1690_Locke_first_print_scan_catalog_indirect",
+      "url": "https://sourcelibrary.org/book/two-treatises-of-government-john-locke",
+      "access": "first_print_scan_collection_catalog_read_only",
+      "read_scope": "Source Library page identifies University of Illinois Urbana-Champaign 1690 London Churchill scan corpus 493 images with IA link; current OCR incomplete and page-image pages not individually inspected during this turn",
+      "supports": "Locates a separate physical first-edition copy suitable for future page-image verification",
+      "does_not_support": "No claim 493 means printed book has 493 leaves; not personally inspected II§§26–27 original images or physical signatures"
+    },
+    {
+      "id": "S159",
+      "type": "Tyrrell_1681_original_scan_search_index_only",
+      "url": "https://www.davidmhart.com/liberty/EnglishClassicalLiberals/Tyrrell/1681-Patriarcha/Tyrrell_PatriarchaNonMonarcha1681.pdf",
+      "access": "search_indexed_original_scan_excerpt_only_PDF_open_timeout",
+      "read_scope": "Index exposes OCR extract of 1681 printed p112 on labour, first occupancy and property; direct web PDF open timed out, screenshot unavailable, no image-level K4v/L1r inspection",
+      "supports": "An original-1681-scan OCR search excerpt gives limited support for specific p112 property passage and pending photo-facsimile route",
+      "does_not_support": "Not actual direct reading of the scanned PDF, K/L watermark/catchword inspection, or independent rigorous proof of precise manuscript changes"
     }
   ]
 }

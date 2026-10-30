@@ -1,0 +1,111 @@
+{
+  "batch": "R01-H",
+  "russell_1945_first_print_checked": false,
+  "tyrrell_1681_original_images_checked": false,
+  "locke_1690_original_images_checked": false,
+  "locke_1690_eebo_text_read": true,
+  "independent_review": false,
+  "same_source_families": [
+    [
+      "S153",
+      "S154"
+    ],
+    [
+      "S156",
+      "S157"
+    ]
+  ],
+  "items": [
+    {
+      "id": "R01H-C01",
+      "status": "provisional",
+      "source_ids": [
+        "S153",
+        "S154",
+        "S149"
+      ],
+      "original_edition_image_checked": false,
+      "independent_review": false
+    },
+    {
+      "id": "R01H-C02",
+      "status": "provisional",
+      "source_ids": [
+        "S146",
+        "S153",
+        "S154",
+        "S155"
+      ],
+      "original_edition_image_checked": false,
+      "independent_review": false
+    },
+    {
+      "id": "R01H-C03",
+      "status": "provisional",
+      "source_ids": [
+        "S149",
+        "S153",
+        "S155",
+        "S159"
+      ],
+      "original_edition_image_checked": false,
+      "independent_review": false
+    },
+    {
+      "id": "R01H-C04",
+      "status": "provisional",
+      "source_ids": [
+        "S156",
+        "S157",
+        "S158",
+        "S151"
+      ],
+      "original_edition_image_checked": false,
+      "independent_review": false
+    },
+    {
+      "id": "R01H-C05",
+      "status": "provisional",
+      "source_ids": [
+        "S156",
+        "S157",
+        "S130"
+      ],
+      "original_edition_image_checked": false,
+      "independent_review": false
+    },
+    {
+      "id": "R01H-C06",
+      "status": "provisional",
+      "source_ids": [
+        "S149",
+        "S155",
+        "S159",
+        "S156"
+      ],
+      "original_edition_image_checked": false,
+      "independent_review": false
+    },
+    {
+      "id": "R01H-C07",
+      "status": "provisional",
+      "source_ids": [
+        "S156",
+        "S157",
+        "S158"
+      ],
+      "original_edition_image_checked": false,
+      "independent_review": false
+    },
+    {
+      "id": "R01H-C08",
+      "status": "provisional",
+      "source_ids": [
+        "S156",
+        "S157"
+      ],
+      "original_edition_image_checked": false,
+      "independent_review": false
+    }
+  ]
+}

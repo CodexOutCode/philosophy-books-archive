@@ -800,6 +800,61 @@ def validate(root: Path = ROOT) -> list[str]:
                 if set(x.get("source_ids",[]))!=set(look.get(key,{}).get("source_ids",[])):
                     errors.append(f"R01G provenance mismatch: {key}")
 
+    # R01-H: source-family identity and pagination arithmetic cannot be promoted to visual collation.
+    hclaims = root / "02-annotations/R01-first-print-claims.json"
+    haudit = root / "05-audit/R01H-ASSERTION-LEDGER.json"
+    hpages = root / "03-comparisons/R01H-PAGINATION-LEDGER.json"
+    if hclaims.is_file():
+        h = read_json(hclaims)
+        crows = h.get("claims", [])
+        ckeys = [r.get("id") for r in crows]
+        if not crows or len(ckeys)!=len(set(ckeys)):
+            errors.append("R01H duplicate/empty claim IDs")
+        if set(h.get("catalog_biblio_shared_family",[])) != {"S153","S154"} or set(h.get("locke_same_transcription_family",[])) != {"S156","S157"}:
+            errors.append("R01H false independence between catalogs/transcripts")
+        for flag in ("russell_1945_first_print_collated","original_Tyrrell_1681_facsimile_collated",
+                     "original_Locke_1690_images_collated","independent_review"):
+            if h.get(flag) is not False:
+                errors.append(f"R01H falsely certified: {flag}")
+        for row in crows:
+            k = row.get("id")
+            if not isinstance(k,str) or not re.fullmatch(r"R01H-C[0-9]{2}",k):
+                errors.append(f"R01H invalid ID: {k}")
+            if row.get("status")!="provisional" or row.get("independent_review") is not False:
+                errors.append(f"R01H bad status: {k}")
+            if not set(row.get("source_ids",[])).issubset(source_ids):
+                errors.append(f"R01H bad source: {k}")
+            for field in ("focus","russell_question","primary_locator","argument","best_reading","counterpoint","next"):
+                if not row.get(field):
+                    errors.append(f"R01H missing {field}: {k}")
+        if not haudit.is_file():
+            errors.append("R01H evidence ledger missing")
+        else:
+            audit = read_json(haudit)
+            rows = audit.get("items",[])
+            ids = [x.get("id") for x in rows]
+            if set(ids)!=set(ckeys) or len(ids)!=len(set(ids)):
+                errors.append("R01H claim ledger mismatch")
+            for flag in ("russell_1945_first_print_checked","tyrrell_1681_original_images_checked",
+                         "locke_1690_original_images_checked","independent_review"):
+                if audit.get(flag) is not False:
+                    errors.append(f"R01H fake audit flag: {flag}")
+            mapping = {x.get("id"):x for x in crows}
+            for row in rows:
+                k = row.get("id")
+                if row.get("original_edition_image_checked") is not False or row.get("independent_review") is not False or row.get("status")!="provisional":
+                    errors.append(f"R01H fake item verification: {k}")
+                if set(row.get("source_ids",[]))!=set(mapping.get(k,{}).get("source_ids",[])):
+                    errors.append(f"R01H source drift: {k}")
+        if not hpages.is_file():
+            errors.append("R01H pagination ledger missing")
+        else:
+            counts = read_json(hpages).get("counts",{})
+            if counts.get("numbered_physical_page_positions") != 252 or counts.get("derived_extent_before_plate") != 264:
+                errors.append("R01H pagination arithmetic inconsistent")
+            if read_json(hpages).get("page_image_counted_directly") is not False:
+                errors.append("R01H false page-image audit")
+
     for md in root.rglob("*.md"):
         if ".git" in md.parts:
             continue

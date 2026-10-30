@@ -1,0 +1,27 @@
+{
+  "batch": "R01-H",
+  "original_Tyrrell_printed_pagination": [
+    "1-136",
+    "97-160",
+    "209-260"
+  ],
+  "source_ids": [
+    "S153",
+    "S154"
+  ],
+  "counts": {
+    "first_run": 136,
+    "second_run": 64,
+    "third_run": 52,
+    "numbered_physical_page_positions": 252,
+    "prelim_unumbered_pages": 8,
+    "terminal_unnumbered_pages": 4,
+    "derived_extent_before_plate": 264,
+    "unnumbered_plate_leaves": 1,
+    "largest_printed_page_label": 260,
+    "google_books_catalog_page_number": 116
+  },
+  "same_ESTC_catalog_family": true,
+  "page_image_counted_directly": false,
+  "unresolved_google_record_reason": true
+}

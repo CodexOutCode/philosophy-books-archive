@@ -672,5 +672,37 @@ class ValidatorTests(unittest.TestCase):
             self.assertTrue(any("R01G provenance mismatch" in e for e in validate(r)))
 
 
+    def test_r01h_rejects_fake_images(self):
+        with tempfile.TemporaryDirectory() as name:
+            repo=Path(name)/"repo"
+            shutil.copytree(ROOT,repo,ignore=shutil.ignore_patterns(".git","__pycache__"))
+            path=repo/"05-audit/R01H-ASSERTION-LEDGER.json"
+            x=json.loads(path.read_text(encoding="utf-8"))
+            x["tyrrell_1681_original_images_checked"]=True
+            path.write_text(json.dumps(x,ensure_ascii=False),encoding="utf-8")
+            self.assertTrue(any("R01H fake audit flag" in e for e in validate(repo)))
+
+    def test_r01h_source_family_must_be_preserved(self):
+        with tempfile.TemporaryDirectory() as name:
+            repo=Path(name)/"repo"
+            shutil.copytree(ROOT,repo,ignore=shutil.ignore_patterns(".git","__pycache__"))
+            path=repo/"02-annotations/R01-first-print-claims.json"
+            x=json.loads(path.read_text(encoding="utf-8"))
+            x["locke_same_transcription_family"]=["S156"]
+            path.write_text(json.dumps(x,ensure_ascii=False),encoding="utf-8")
+            self.assertTrue(any("R01H false independence" in e for e in validate(repo)))
+
+    def test_r01h_catches_pagination_miscalculation(self):
+        with tempfile.TemporaryDirectory() as name:
+            repo=Path(name)/"repo"
+            shutil.copytree(ROOT,repo,ignore=shutil.ignore_patterns(".git","__pycache__"))
+            path=repo/"03-comparisons/R01H-PAGINATION-LEDGER.json"
+            x=json.loads(path.read_text(encoding="utf-8"))
+            x["counts"]["numbered_physical_page_positions"]=260
+            path.write_text(json.dumps(x,ensure_ascii=False),encoding="utf-8")
+            self.assertTrue(any("R01H pagination arithmetic inconsistent" in e for e in validate(repo)))
+
+
+
 if __name__ == "__main__":
     unittest.main()
