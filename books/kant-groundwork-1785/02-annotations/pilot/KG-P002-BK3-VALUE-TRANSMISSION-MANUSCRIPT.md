@@ -76,3 +76,18 @@ Leonie Eichhorn, “[Qualities of Will and Ambivalent Moral Worth](https://doi.o
 已直接读[Herman2019 Oxford原书印9–21节选](https://api.pageplace.de/preview/DT0400.9780192585219_A38614812/preview-9780192585219_A38614812.pdf)，实际截图核印9/12/15/20；未读印22–28。详见[完整专项](../../05-audit/BK3-ACTUAL-PERMISSION-FILTER-ACTION-INDIVIDUATION-HERMAN-2019-DUE-CARE.md)。本轮不是重复证明旧`BK3_STATED`：Kahn2026已明确提出价值从善良意志派生。现在对`BK3_SCOPE`给出三项本项目提案：`MAXIM_INTEGRATION`（道德许可限制在**此次计划**的准则里真实起作用）、`NORMATIVE_UPTAKE`（考虑相关承诺/人格/权利及原义务的价值，并影响计划/执行）、`CONTRASTIVE_GOVERNANCE`（在有关规范冲突时实际限制选择的可撤销证据）。**指标不是康德或Kahn原写的充要定理**；无当前显性冲突仍可能有稳定的真实法则优先动机，反事实支持不等于读心成功。
 **对象层次**：`PLAN/WHY`（为何探访）、`IMPLEMENTATION/HOW`（是否尊重对方时间/承诺/权利）、`MICRO/PHYSICAL`（本身无规范差异的茶杯颜色）。不能从整体准则含善良意志，**额外**给每个无关物理子动作独立累加同类W；也不能因为细节小便否认真正影响适当注意义务的履行方式具有道德相关性。
 **Herman2019新增强压力**：她认为“类型未被绝对禁止”不自动等于“本次情境无错”，其`due care`附属义务保护履约的价值。**Herman的次级注意义务≠Kahn的次要许可动机**，也不能把Herman`wrong`直接等同AA4:397`pflichtwidrig`。因此在Kahn`C∧F`测试之前应审`C`是否考虑了实际履行方式。**真正仍OPEN**：即使`ACTUAL_FILTER(plan)=true∧C(plan)=true`，为何整次被许可行动而非准则的道德约束方面有康德式特别W（`BK3_OBJECT`）？没有因本轮三项指标而完成独立哲学验收。
+
+
+## 九、2026-10-30 BK3对象问题的原典限缩裁决：康德已将行动W明确定位在其准则
+
+[新原典逐行审](../../05-audit/BK3-OBJECT-ACTION-QUA-MAXIM-AA399-401-VERSION-SENSITIVE-REASSESSMENT.md)真正使本论文的研究负担前移：本文件前几节不断追问“**好意志的价值到底怎样传给行动**”，这若被理解为康德在行动价值对象上**完全沉默**，就不符合[AA4:399.35–37](https://korpora.org/kant/aa04/399.html)和[AA4:400.01–16](https://korpora.org/kant/aa04/400.html)：**康德明说“出于义务的行动”本身具有`moralischer Wert`，其根据在`Maxime/Prinzip des Wollens`，不是预期效果**。[AA4:398.07/13–19](https://korpora.org/kant/aa04/398.html)亦用“准则的道德内容缺/有”解释为什么外在同样合义但W不同。所以可把`BK3_OBJECT_GENERAL`标为**“文本已支撑一般归属结构（AA-D1），不等于哲学独立验收”**，不再要求新增一个“**准则价值转成物理动作价值**”的纯抽象公理。更好的语义是：**此行动作为在该具体准则下实施的行动**可以有特别价值（`W(a|m)`）；不等于每个孤立动作子阶段自动多得一次W。
+
+**更强、尚未证明的问题**是`BK3_SCOPE_SECONDARY`：Kahn2026§1对真实次要义务动机的定义是在**准则里**将许可作为必要实践理由，§3确实以善良意志派生价值；但康德第二命题的限定仍是`eine Handlung **aus Pflicht**`，400.13–16/25–33要求法则在意志决定中处于真正优先地位。**友情为直接原因、义务仅实际限制可行选择**能否被解释为同一类`aus Pflicht`，不能由`W(a|m)`的通用结构回答。这是Kahn的现代解释，**不是康德直接明列的充要式**。同时`BK3_ACTION_TOKEN`不能凭“整体计划由有道德意义的准则组织”推一百个无关微动作各有另一份同型W；与Herman2019`due care`相关的履行方式仍可能真正道德重要。
+
+**AA4:394的价值/结果硬证据**：善良意志即使尽合理可控之力却未实现目的，仍保有价值；这**没有**证明“主观诚恳却客观违义的任何行动仍有Kahn严格W”。须分`C(action)`、`SUCCESS(result)`、`F(actual maxim)`。例如尽义务努力发送真实救援讯息但线路故障，与靠名声驱动而成功发送，同一结果/价值判准不能一刀切；[案例矩阵v1.2](../../03-comparisons/KG-P002-BK3-VALUATION-COMPARISON.json)已追加两项对抗实例和`action_qua_maxim_reassessment`。
+
+**Reath2006的事前/事后区别**：其[OUP章节](https://academic.oup.com/book/6528/chapter/150439738)此前本库已登记读官方可读HTML§I–IV；本轮通过**出版商搜索索引材料**补充`RETROSPECTIVE`（已经发生的行动实际从何动机？受AA4:407隐秘准则不透明性限制）与`PROSPECTIVE`（拟做之事与所持理由是否应当实施？需另行法则内容/权威推论）。**不能因本次网页重定向失败就谎报重读完整PDF**。这两者也不自动解决本库G₂。
+
+**版本警告务必出现在任何冻结译注旁**：AA4:399现行学院版及已核**1786二版**印13有显式`sondern in der Maxime`，而**1785初版无此追加短语**目前仅由两版数字转录D1支持，目标初版原页照片**仍不可见**。不能把1786新增德文措辞写成1785无异文的原句；AA4:400的`Princip des Wollens`独立体现逻辑归属，但1785原版也尚待D3核证。
+
+**本次段落作为拟发表论证的局部结论**：价值归属的**一般句法问题**可以暂定康德已直接表达；次要许可动机的**特定归属资格**和行为实例化是否合理，仍开放。整个项目独立哲学审核**0/7**，不因本段被撰写而升级任何完成率。
