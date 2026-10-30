@@ -279,3 +279,16 @@ Noller（2025）[出版社公开8页正式节选](https://assets.cambridge.org/9
 **相邻401增强区分**：401.11–16明说`Vorstellung des Gesetzes`而非预期效果作为`Bestimmungsgrund`，该特殊善在主体本人；其脚注把敬重写为法则对主体的效果，**不是法则规范有效性的原因**。因此当主体说“我感到敬重”，既不能证明他的法则内容判断客观正确，也不能证明整条法则在理性上实际有权威。将`LAW_VALIDITY/REPRESENTATION/DETERMINATION/RESPECT/ACTION`分层，保留G₂客观有效性之未证。
 
 **新上游研究学者**：Reath2006§II把“选择中的权威优先”理解为敬重和道德理由限制其它理由的方式，且把Groundwork I的特殊价值作为**迈向FUL的中间成果**；§I/§III明确“法则内容为何”和“法则权威何来”是不同任务，普通道德意识所承认的权威**不等于已经证明该权威客观成立**。本项目过去对G₁/G₂的工作区分可得到新的**学术支持**，但不得把二者与Reath自己的二问粗暴划等号。P002仍非独立哲学验收，译注保持候选，D1/1785原版缺口不变。
+
+
+## 2026-10-30 后续审计｜同情“帮助看见”“帮助实行”不等于“决定准则”
+
+新[三功能专项：AA4:400与AA5:118/AA6:456–457、James2024全文](../../05-audit/AA4-400-AA5-118-AA6-456-457-JAMES-2024-COMPASSION-ROLES-AUDIT.md)已实际回读《奠基》[AA4:400.10–33](https://korpora.org/kant/aa04/400.html)、《实践理性批判》**1788** [AA5:118.09–23](https://korpora.org/kant/aa05/118.html)及《道德形而上学》**1797** [AA6:456.20–34](https://korpora.org/kant/aa06/456.html)、[AA6:457.24–35](https://korpora.org/kant/aa06/457.html)学院版德文数字转录，并实读[David James2024《Kantian Review》Cambridge完整开放HTML](https://www.cambridge.org/core/journals/kantian-review/article/rousseau-and-kant-on-the-moral-value-of-compassion/833C29F61E305BCE85CB2684064A27DA)§1–4。**1788/1797是不同著作的后来旁证，不能当1785初版影印、也不扩首批AA393–400分母。**
+
+- **SALIENCE**（情感促成注意/对他人需求的敏感性）：AA6:456–457不仅容许这种功能，要求以**间接义务**培育可用于“基于原则的主动关怀”的情感；James认为同情有超出促动力的对他人道德地位**调谐**价值。**注意到困难不等于具备恰当理由支持的判断**，需继续经过Isserow2019`B_METHOD`认知检验。
+- **EXECUTION_AID**（辅助落实）：AA5:118明确说向善的倾向能**帮助有效实现道德准则**，却**不能生成道德准则**；其先于义务审思而成为决定根据时才是他明确警告的危险。结合AA4:400，**心理情感在场或帮助执行**不等于感情作为**终极准则根据**。
+- **DECISIVE_GROUND**（准则决定根据）：AA4:400.13–16/25–33严格要求法则而非倾向决定从义务的准则。不能由“感情帮助落实”自动给特殊W；也不能由“感情在场”自动一票否决W；Kahn/Herman/Wood判准仍未独立裁决。
+
+**关键禁止的术语合并**：James2024的“次要情感驱动力”是**已有道德准则→情感协助实施**；Kahn2026的“次要义务许可条件”是**友情等直接促成许可行为→义务法则作真实限制**。虽然两者均出现“secondary”，实际**规范/因果箭头反向**，不允许将James用于证明Kahn次要许可行为自动特殊W。其哲学正当性须继续审Kahn价值传递`BK3`；Wood`actual self-constraint`仍OPEN。
+
+翻译提醒：`Mitleid`、`Mitleidenschaft`、`Mitgefühl`与`Theilnehmung`在AA6不是全部同一种心理事实，译注暂保持“怜悯/同情/参与式关怀”等候选，不因后书研究冻结《奠基》词义。P002仍候选、独立哲学0/7。
