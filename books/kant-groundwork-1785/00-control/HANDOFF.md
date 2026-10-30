@@ -1,5 +1,14 @@
 # 接手说明｜当前阶段
 
+## 2026-10-31 最新断点｜动作反事实与理由因果关系拆分；Kahn—Herman文献出处修正
+
+- **本轮实际提交**：[反事实理由归属与历史解释对抗报告](../05-audit/BK3-COUNTERFACTUAL-EVIDENCE-BASING-AND-KAHN-HERMAN-ATTRIBUTION-2026.md)、[10场景16条禁止推论机读模型](../03-comparisons/BK3-COUNTERFACTUAL-BASING-EVIDENCE-PROTOCOL-2026.json)、`05-audit/validate_bk3_counterfactual_basing.py`（离线静态校验器），并续写BK3论文正文第十六节。新开放桥`BK3_C5`为Kahn必要理由的行动个体化，`BK3_C6`为反事实归因的证据上限，**两项仍OPEN**。
+- **非同一关系**：外在动作因条件变化与否、准则中某理由是否实际发挥作用、Keeling式二阶理由类别采纳，以及AA400法则的最终决定根据是四种不同主张。E03 `A_same∧Reason_diff`对抗“动作不变⇒理由不变”；E04是行政条件混杂（**不是干净的道德许可干预**），对抗“动作变了⇒是义务动因”；E05是多种禁令共存，不可用单个but-for否定真实过滤；E06/E07分别抵制“没有意识反思即无理由回应”与“有口头道德解释即有真实动机”。
+- **精确修正文献身份**：Kahn2026注10引Herman**1993文集第1章§3**，该章再收录1981同题论文，不能据此说二者赞同许可行动的严格W。对Kahn的`historical Kant`及他注54的`Kant should have`修订建议单列。来源登记K-SEC-50增补书目关系，不把该章未目视写成新已读全文。
+- **证据上限**：[AA4:407](https://korpora.org/kant/aa04/407.html)明确不许从自省/行动记录确信纯粹准则。所有10例是研究者设定并且标`worlds_are_real_observations=false`，没有实际测量现实人物心智。仅AA数字D1和既有现代出版社全文，**1785原版/双边V008 D3未核，独立哲学0/7**；PR#38 Draft、未合并、不调用Actions/CI。
+- **续研自然任务**：审查`E03`中理由个体化怎样影响Kahn“necessary reason”精确语义；比较Herman1993重印正式文字是否与1981原刊相同；并将`PLAN/MICRO`价值粒度压进有界论证。无需人为「等待作者许可」。
+
+
 ## 2026-10-31 新断点｜复合友情准则的文字身份、实际理由因果身份、行动个体化已分开
 
 - **直接提交的新科研产物**：[AA400真实许可过滤—Keeling二阶理由—严义决定根据审计](../05-audit/AA4-400-SAME-FRIENDSHIP-MAXIM-ACTUAL-GATE-SECOND-ORDER-BASING-2026.md)、[8思想实验与12无效推论的机读JSON](../03-comparisons/FRIENDSHIP-COMPOUND-MAXIM-BASING-STRESS-2026.json)、离线脚本`05-audit/validate_friendship_compound_maxim_basing.py`；BK3论文正文已续写§十五。明确这是**沿v1.7身份审计继续深入**，不是重复研究或新增证明轮次。
