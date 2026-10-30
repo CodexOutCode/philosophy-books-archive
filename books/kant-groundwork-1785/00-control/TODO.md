@@ -229,3 +229,10 @@
 
 实际修改[BK3正文§十三](../02-annotations/pilot/KG-P002-BK3-VALUE-TRANSMISSION-MANUSCRIPT.md)、[P002](../02-annotations/pilot/KG-P002-duty-and-moral-worth.md)、[九例JSON v1.6](../03-comparisons/KG-P002-BK3-VALUATION-COMPARISON.json)，新增五项类型明确的概念及**8条必须拒绝的逻辑错误测试**。区分`N`完整准则规范审查与`D`主体此次实际从义务动机审查，禁止`U(full_maxim)⇒F(actual)`、`C(outward deed)⇒U(full_maxim)`等偷推。Bader2025/2026已读旧K-SEC-47与Kahn2026已读旧文献只复用；**无新重复登记**。下一工作应以**Kahn最强“有法则优先且目的真实可选”案例**说明两轴交叉，并精确逐项论`C`是否对完整准则含动机方式进行判定、`F_secondary`是否严格够`aus Pflicht`；禁止在研究里把未证明的结果称成功。
 独立哲学仍0/7；四轮作者覆盖7/7、4/7、3/7、2/7；1785/V008影像未核，PR38 Draft未合并，GitHub Actions/CI未使用。
+
+
+### 2026-10-31 已实做｜AA4:420n实际准则定义与Walsh2024“规范裁断↔实际执行”：N/D共享准则ID
+
+新建[原典—学术完整审计](../05-audit/AA4-420N-MAXIM-IDENTITY-WALSH-2024-JUDGMENT-EXECUTION-CORRESPONDENCE.md)，升级[九案例v1.7](../03-comparisons/KG-P002-BK3-VALUATION-COMPARISON.json)新增**六项准则身份/理由归因审计不变量**及两组具体的**商人公平定价/友谊探访**双候选，静态断言禁止`N(m_duty)`与`D(a,m_profit)`跨对象拼接成单次特殊W。正确旧结论`NORMATIVE_MAXIM_STATUS≠ACTUAL_DUTY_MOTIVE`不变，但新约束为**二者使用同一实际候选准则身份而非可换用任意理想/事实准则卡**。若同一行为实际准则多层兼容，需明示`REFINEMENT/PRIORITY`结构，不能凭空拼接。AA4:420`Maxime subjective principle`含主体无知/倾向条件 vs `praktisches Gesetz objective principle`规定应当；AA4:421普遍立法与AA4:427主观`Triebfeder`/客观`Bewegungsgrund`直接重读，**全部为首批外D1**。
+**真正新现代学术一手全文**：John Walsh2024 *Kantian Review*29(3):351–365, Cambridge**正式开放HTML §1–5主要论证实读**（PDF期刊页图未看），`principium diiudicationis`规范裁断与`principium executionis`执行原则在其1770s讲义重构中有关联，但客观认识**不是实际行动充分条件**，为本项目“不能合并也不能脱离”带来新具体桥接；**历史讲义引用仅Walsh转述，非我们核手稿**，来源K-SEC-69。Henry E.Allison2011 OUP ch4 pp95–120仅**官方摘要**、无法访问正文，来源K-SEC-70。新原典K-PRI-38为跨段D1定义，非新1785原版照片。
+下一实质研究应针对`KAHN_SECONDARY`同一复合准则详细指定“行动理由的正面选择”“许可否决”“法则实际决定意志”的关系，随后分别检`N`、`D`、`W`，不把字段规范化当BK3已证明。依旧首批AA393–400和P002 397–400、七证明义务四轮作者侧7/7、4/7、3/7、2/7，独立0/7，1785/V008原印未核，PR#38 Draft不合并、不使用Actions/CI。
