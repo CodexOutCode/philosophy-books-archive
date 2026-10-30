@@ -198,3 +198,12 @@
 [AA4:394.13–28](https://korpora.org/kant/aa04/394.html)支持`SUCCESS≠GOOD_WILL_VALUE`，**不能**直接无条件推`C=false`也有W；案例增“尽义务失败送警告/纯自利成功送警告”两例。Reath2006既有第3章可读全文材料本轮通过出版商**搜索索引**补审“回顾性行动动机价值/前瞻性待做行动规范”区分，**没有新取得原书PDF**。新来源原典定位K-PRI-35是**已读AA文本的新解释卡**，非新书或1785原版图证。**最关键版本警告**：399显式`sondern in der Maxime`已核的是1786二版原印13，1785版本缺此增写仍只是D1转录、首次原图不可见；400原则句留作结构支持但不能冒充双侧校勘通过。
 
 **后继集中**：从康德AA4:398–400及Kahn§1以最强且不循环的形式说明`D_SECONDARY`为何应算真正`aus Pflicht`，并评估Wood狭义W、Herman1981认可过滤但拒被许可动作自动特别W的反方；不再反复追问已经有文本答案的笼统`BK3_OBJECT_GENERAL`。原首批AA393–400，四轮作者侧7/7、4/7、3/7、2/7，独立哲学0/7；1785双侧与V008影像等级未动。Draft PR38，不运行Actions/CI，不合并。
+
+
+### 2026-10-30 已执行｜把Kahn次要义务动机收窄为“必要许可理由≠法则决定这次行动”的实质解释冲突
+
+新增[完整BK3_SCOPE原典/学者对抗](../05-audit/BK3-SCOPE-SECONDARY-NECESSARY-REASON-VS-DETERMINING-GROUND-AA400.md)、[BK3正文§十](../02-annotations/pilot/KG-P002-BK3-VALUE-TRANSMISSION-MANUSCRIPT.md)、[P002注释](../02-annotations/pilot/KG-P002-duty-and-moral-worth.md)；[五→七→九案例JSON v1.3](../03-comparisons/KG-P002-BK3-VALUATION-COMPARISON.json)已加入两套**实际真过滤/纯事后合法**对照。真实重读[AA4:390](https://korpora.org/kant/aa04/390.html)合规/为了法则、[AA4:398](https://korpora.org/kant/aa04/398.html)仅倾向行善无严义W、[AA4:400.13–16/25–33](https://korpora.org/kant/aa04/400.html)法则最终决定/质料原则抽去；重新读Kahn2026 Wiley §1/§3注11、54：**次要许可必须是真正写进准则的必要理由**，不是“合法就有W”；其注54区分历史康德“可能未持”与规范修订“应持”。
+
+本项目新增三变量`P`客观许可、`R`许可在主体准则中为必要条件、`G`法则实际决定此次行动；现实帮助朋友的法则有**真实否决力**仍可能由友情**在被允许的活动里选择这次目标**；`R⇒G`不能在没有说明行动与准则层级时直接推。康德AA4:400的`alles materielle Princip entzogen`为Kahn特别严峻的文本负担；同时也不能仅从友情是正面理由推出法则的高阶约束不是真动机。**局部解释权重**偏向原典严义不自动扩及“仅次要动机”，但仍不是独立审稿判决。
+
+**下一独立审题**：让Kahn strongest回复`PLAN/WHY`高阶采纳准则由法则决定、友情只选择内容，并以400.13–16和401决定根据逐字追问“质料原则已抽去”的层级；用Herman1981/Isserow2022反方检“过滤真实→严义W”的充分/必要性。首样本AA393–400、七证明义务四轮7/7、4/7、3/7、2/7作者侧，独立0/7、1785和V008原版D3无升级、PR38 Draft、无Actions/CI。
