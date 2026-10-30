@@ -189,3 +189,12 @@
 
 本轮新增[AA4:400—Kahn2026—Herman2019对抗专题](../05-audit/BK3-ACTUAL-PERMISSION-FILTER-ACTION-INDIVIDUATION-HERMAN-2019-DUE-CARE.md)。真实取到并读Oxford原排版Herman2019 *Being Prepared: From Duties to Motives* **印9–21**（预览PDF零基19–31，**截图目视19/22/25/30＝印9/12/15/20**）；**印22–28仍未取得**、非全文。Herman提出非绝对禁止也可能情境中道德错误；`due care`附属义务保护原有义务的价值；系统动机可持续组织注意和执行而不每次产生显性冲突。其`secondary duty`与Kahn`secondary motive`绝不可混为一谈。新来源K-SEC-65。
 新增作者侧证据指标`MAXIM_INTEGRATION/NORMATIVE_UPTAKE/CONTRASTIVE_GOVERNANCE`及三层`PLAN/WHY/HOW/MICRO`行动尺度，写入[BK3可用论文段](../02-annotations/pilot/KG-P002-BK3-VALUE-TRANSMISSION-MANUSCRIPT.md)、[P002](../02-annotations/pilot/KG-P002-duty-and-moral-worth.md)和[五案例JSON schema1.1](../03-comparisons/KG-P002-BK3-VALUATION-COMPARISON.json)。**真正未过**：`BK3_OBJECT`从准则有价值的方面到整个行动严格W的归属；不能因有过滤证据便独立证明W。仍7义务四轮7/7、4/7、3/7、2/7作者侧覆盖，哲学独立0/7；1785及V008目标D3无提升；不运行Actions/CI，不Ready或merge PR38。
+
+
+### 2026-10-30 已执行｜BK3对象一般归属问题被原典局部化：行动“作为准则实施”有W，但Kahn二级许可外延未证
+
+新增[原典逐行与版本敏感专项](../05-audit/BK3-OBJECT-ACTION-QUA-MAXIM-AA399-401-VERSION-SENSITIVE-REASSESSMENT.md)、改写[BK3主论文§九](../02-annotations/pilot/KG-P002-BK3-VALUE-TRANSMISSION-MANUSCRIPT.md)、更新[P002](../02-annotations/pilot/KG-P002-duty-and-moral-worth.md)、[机读七案例矩阵v1.2](../03-comparisons/KG-P002-BK3-VALUATION-COMPARISON.json)。**真正的原典进步**：[AA4:399.35–400.09](https://korpora.org/kant/aa04/399.html)直接称`Handlung aus Pflicht`有W且在准则/意志原则中奠基，[AA4:398.07](https://korpora.org/kant/aa04/398.html)以准则“道德内容”解释区别。故`BK3_OBJECT_GENERAL`的纯句法转移难题**已经被康德本人正面回答**；不能继续把它当成完全缺失的价值桥。**但**`BK3_SCOPE_SECONDARY`是真正争议：许可限制于友情主导准则是否也构成康德`aus Pflicht`？`BK3_ACTION_TOKEN`整体计划到中性子动作的单独W归属仍需要说明；不因康德肯定行动W就机械乘算微动作W。
+
+[AA4:394.13–28](https://korpora.org/kant/aa04/394.html)支持`SUCCESS≠GOOD_WILL_VALUE`，**不能**直接无条件推`C=false`也有W；案例增“尽义务失败送警告/纯自利成功送警告”两例。Reath2006既有第3章可读全文材料本轮通过出版商**搜索索引**补审“回顾性行动动机价值/前瞻性待做行动规范”区分，**没有新取得原书PDF**。新来源原典定位K-PRI-35是**已读AA文本的新解释卡**，非新书或1785原版图证。**最关键版本警告**：399显式`sondern in der Maxime`已核的是1786二版原印13，1785版本缺此增写仍只是D1转录、首次原图不可见；400原则句留作结构支持但不能冒充双侧校勘通过。
+
+**后继集中**：从康德AA4:398–400及Kahn§1以最强且不循环的形式说明`D_SECONDARY`为何应算真正`aus Pflicht`，并评估Wood狭义W、Herman1981认可过滤但拒被许可动作自动特别W的反方；不再反复追问已经有文本答案的笼统`BK3_OBJECT_GENERAL`。原首批AA393–400，四轮作者侧7/7、4/7、3/7、2/7，独立哲学0/7；1785双侧与V008影像等级未动。Draft PR38，不运行Actions/CI，不合并。
