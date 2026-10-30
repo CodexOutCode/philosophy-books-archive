@@ -8,7 +8,7 @@
 
 本批发现应直接对抗的两个命题：
 - **Kahn2026**在Wiley开放[全文§1及§3](https://onlinelibrary.wiley.com/doi/full/10.1111/phin.70036)明确将义务理解为 primary 或 secondary motive，称二者都可表达优先遵循道德法则的意志，并主张**在客观合义的条件下**产生特殊价值；其脚注3明示学者自己的判断为价值 iff（客观合义且出于义务）。
-- **Herman1981**《[On the Value of Acting from the Motive of Duty](https://philpeople.org/profiles/barbara-herman/publications)》，*The Philosophical Review* 90(3):359–382，对仅有许可性限制与一次真正以义务为决定根据的行为关系更严格。可检索的1993重印文本片段指出，**只把“道德许可”作为倾向性行为的门槛，或仅足以表征德性态度，不等于该被许可的行为必有特殊道德价值**。**阅读层级限制**：这里只直接核到作者公开书目/摘要与网络可检索的重印文本片段，**尚未取得1981整篇初刊的稳定全文及逐页页图**；此处系需回源复核的强候选冲突，不能冒称已全面审定Herman1981。
+- **Herman1981**《[On the Value of Acting from the Motive of Duty](https://philpeople.org/profiles/barbara-herman/publications)》，*The Philosophical Review* 90(3):359–382，对仅有许可性限制与一次真正以义务为决定根据的行为关系更严格。[1981论文书目与作者摘要的可读转录](https://diversityreadinglist.org/on-the-value-of-acting-from-the-motive-of-duty/)更具体地要求：被归属特殊道德价值的行动**确实由义务要求且义务为主要的实际决定动机**；可检索的1993重印文本片段则区分限制性许可对主体德性的意义与被许可行为本身的特殊价值。**这不是说仅有友情的行为一无道德意义，而是在争论康德一个专门的价值谓词。****阅读层级限制**：这里只直接核到作者公开书目/摘要与网络可检索的重印文本片段，**尚未取得1981整篇初刊的稳定全文及逐页页图**；此处系需回源复核的强候选冲突，不能冒称已全面审定Herman1981。
 
 第三个新轴来自**Henson1979**《[What Kant Might Have Said: Moral Worth and the Overdetermination of Dutiful Action](https://www.jstor.org/stable/2184778)》，*The Philosophical Review* 88(1):39–54，DOI 10.2307/2184778：JSTOR当前检索结果能看到**原论文开篇文字/书目**，明确提出一个行动可能同时被对义务的敬重和倾向/审慎充分推动（overdetermination）；**后续各页未直接全文核读**，后人总结中所谓“战功表彰”和“品格合格证明”两模型暂记研究解释线索，不伪报已独立读完p42–51。
 
