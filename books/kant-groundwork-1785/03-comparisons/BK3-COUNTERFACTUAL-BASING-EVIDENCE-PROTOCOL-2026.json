@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.2",
+  "schema_version": "1.3",
   "project": "kant-groundwork-1785",
   "scope": {
     "primary_pilot": "AA4:393-400",
@@ -572,5 +572,201 @@
       "theories_equivalent": false
     }
   ],
-  "action_unit_audit": "../05-audit/BK3-ACTION-AS-WILLED-HERMAN-1993-KAHN-2026-INDIVIDUATION-2026.md"
+  "action_unit_audit": "../05-audit/BK3-ACTION-AS-WILLED-HERMAN-1993-KAHN-2026-INDIVIDUATION-2026.md",
+  "unit_locked_triple_valuation": {
+    "schema": "1.0",
+    "method": "AUTHOR-SIDE THEORY COMPARISON NOT HISTORICAL KANT VERDICT",
+    "action_unit_basis": "ACTION_AS_WILLED_EDITORIAL_PREFERENCE",
+    "actual_minds_observed": false,
+    "mode_and_conformity_are_distinct": true,
+    "same_outward_deed_is_not_same_actual_maxim": true,
+    "one_row_one_eval_target_across_theories": true,
+    "pure_permission_decision_is_distinct_from_permitted_visit": true,
+    "x_axis": [
+      "OBJECTIVE_CONFORMITY_C",
+      "DEONTIC_MODE",
+      "ACTUAL_MOTIVE_ROLE"
+    ],
+    "y_axis": [
+      "KAHN_CONDITIONAL_SPECIAL_W",
+      "HERMAN_STRICT_SPECIAL_W",
+      "AA400_GROUND_STATUS"
+    ],
+    "formalization_warning": "The formula W_K iff C AND F_K is Kahn's interpretive thesis, not a Kant AA400 literal axiom; W_H is Herman's narrower predicate.",
+    "do_not_conflate": [
+      "KAHN_AND_HERMAN_W_PREDICATES",
+      "STIPULATED_WORLD_AND_EMPIRICAL_OBSERVATION",
+      "AA400_GROUND_AND_SECONDARY_PERMISSION_GATE",
+      "SUBJECTIVE_PERMISSIBILITY_AND_OBJECTIVE_C",
+      "INTENTIONAL_SIDE_AIM_AND_MERE_EFFECT",
+      "PERMITTING_DECISION_AND_PERMITTED_ACTION"
+    ],
+    "rows": [
+      {
+        "id": "U01",
+        "eval_unit_id": "WUNIT_U01",
+        "actual_maxim_id": "MAX_WUNIT_U01",
+        "common_outward_deed_type": "FRIEND_VISIT",
+        "action_as_willed_content": "FRIENDSHIP_WITH_MORAL_GATE",
+        "deontic_mode": "MERELY_PERMITTED",
+        "objective_C": "C_TRUE_STIPULATED",
+        "actual_duty_motive_role": "SECONDARY_MORAL_PERMISSION_ACTUALLY_OPERATIVE_STIPULATED",
+        "action_unit_id_by_theory": {
+          "kahn": "WUNIT_U01",
+          "herman": "WUNIT_U01",
+          "kant_aa400": "WUNIT_U01"
+        },
+        "verdicts": {
+          "kahn": "KAHN_W_CONDITIONAL_YES",
+          "herman": "HERMAN_STRICT_W_NO_VIRTUE_POSSIBLE",
+          "kant_aa400": "AA400_SECONDARY_GROUND_OPEN"
+        },
+        "comparison_status": "DISAGREE_ON_SCOPE_OF_W",
+        "inner_motive_is_empirically_observed": false,
+        "independent_philosophical_acceptance": false
+      },
+      {
+        "id": "U02",
+        "eval_unit_id": "WUNIT_U02",
+        "actual_maxim_id": "MAX_WUNIT_U02",
+        "common_outward_deed_type": "FRIEND_VISIT",
+        "action_as_willed_content": "FRIENDSHIP_ONLY",
+        "deontic_mode": "MERELY_PERMITTED",
+        "objective_C": "C_TRUE_STIPULATED",
+        "actual_duty_motive_role": "NONE_STIPULATED",
+        "action_unit_id_by_theory": {
+          "kahn": "WUNIT_U02",
+          "herman": "WUNIT_U02",
+          "kant_aa400": "WUNIT_U02"
+        },
+        "verdicts": {
+          "kahn": "KAHN_STRICT_W_NO_ON_STIPULATION",
+          "herman": "HERMAN_STRICT_W_NO_ON_STIPULATION",
+          "kant_aa400": "AA400_NO_FROM_DUTY_GROUND_STIPULATED"
+        },
+        "comparison_status": "STRICT_W_NEGATIVE_BOTH_WITH_OTHER_VALUES_OPEN",
+        "inner_motive_is_empirically_observed": false,
+        "independent_philosophical_acceptance": false
+      },
+      {
+        "id": "U03",
+        "eval_unit_id": "WUNIT_U03",
+        "actual_maxim_id": "MAX_WUNIT_U03",
+        "common_outward_deed_type": "AID_PERSON",
+        "action_as_willed_content": "AID_AS_DUTY",
+        "deontic_mode": "REQUIRED",
+        "objective_C": "C_TRUE_STIPULATED",
+        "actual_duty_motive_role": "PRIMARY_DUTY_ACTUALLY_DETERMINES_STIPULATED",
+        "action_unit_id_by_theory": {
+          "kahn": "WUNIT_U03",
+          "herman": "WUNIT_U03",
+          "kant_aa400": "WUNIT_U03"
+        },
+        "verdicts": {
+          "kahn": "KAHN_W_CONDITIONAL_YES",
+          "herman": "HERMAN_W_CONDITIONAL_YES",
+          "kant_aa400": "AA400_CONDITIONALLY_COMPATIBLE_NOT_INDEPENDENTLY_VERIFIED"
+        },
+        "comparison_status": "CONDITIONAL_CONVERGENCE",
+        "inner_motive_is_empirically_observed": false,
+        "independent_philosophical_acceptance": false
+      },
+      {
+        "id": "U04",
+        "eval_unit_id": "WUNIT_U04",
+        "actual_maxim_id": "MAX_WUNIT_U04",
+        "common_outward_deed_type": "AID_PERSON",
+        "action_as_willed_content": "AID_FROM_COMPASSION_ALONE",
+        "deontic_mode": "REQUIRED",
+        "objective_C": "C_TRUE_STIPULATED",
+        "actual_duty_motive_role": "NONE_STIPULATED",
+        "action_unit_id_by_theory": {
+          "kahn": "WUNIT_U04",
+          "herman": "WUNIT_U04",
+          "kant_aa400": "WUNIT_U04"
+        },
+        "verdicts": {
+          "kahn": "KAHN_STRICT_W_NO_ON_STIPULATION",
+          "herman": "HERMAN_STRICT_W_NO_ON_STIPULATION",
+          "kant_aa400": "AA400_NO_FROM_DUTY_GROUND_STIPULATED"
+        },
+        "comparison_status": "STRICT_W_NEGATIVE_BOTH_IS_SERIOUS_ISSEROW_CHALLENGE",
+        "inner_motive_is_empirically_observed": false,
+        "independent_philosophical_acceptance": false
+      },
+      {
+        "id": "U05",
+        "eval_unit_id": "WUNIT_U05",
+        "actual_maxim_id": "MAX_WUNIT_U05",
+        "common_outward_deed_type": "FRIEND_VISIT_WITH_THIRD_PARTY_EFFECT",
+        "action_as_willed_content": "FRIENDSHIP_PLUS_INTENDED_THIRD_PARTY_IMPACT",
+        "deontic_mode": "UNKNOWN",
+        "objective_C": "C_UNKNOWN",
+        "actual_duty_motive_role": "SECONDARY_CANDIDATE_SUBJECTIVE_ONLY",
+        "action_unit_id_by_theory": {
+          "kahn": "WUNIT_U05",
+          "herman": "WUNIT_U05",
+          "kant_aa400": "WUNIT_U05"
+        },
+        "verdicts": {
+          "kahn": "KAHN_W_UNDETERMINED_C_NOT_CHECKED",
+          "herman": "HERMAN_W_UNDETERMINED_MODE_NOT_CHECKED",
+          "kant_aa400": "AA400_UNDETERMINED_GROUND_NOT_INDEPENDENTLY_KNOWN"
+        },
+        "comparison_status": "BOTH_DEFER_UNTIL_NORMATIVE_REVIEW",
+        "inner_motive_is_empirically_observed": false,
+        "independent_philosophical_acceptance": false
+      }
+    ],
+    "cross_unit_controls": [
+      {
+        "lhs": "WUNIT_U01",
+        "rhs": "WUNIT_U02",
+        "same_outward_deed_type": true,
+        "same_maxim_id": false,
+        "may_transfer_W": false
+      },
+      {
+        "lhs": "WUNIT_U01",
+        "rhs": "WUNIT_U03",
+        "same_deontic_mode": false,
+        "may_transfer_W": false
+      },
+      {
+        "lhs": "PERMITTING_DECISION_U01",
+        "rhs": "WUNIT_U01",
+        "same_evaluated_action_unit": false,
+        "may_transfer_W": false
+      }
+    ],
+    "open_exegetical_bridges": [
+      {
+        "id": "BK3_C1",
+        "status": "OPEN",
+        "issue": "Whether a live secondary permission condition counts as Kant AA400 formal determining ground"
+      },
+      {
+        "id": "BK3_SCOPE_SECONDARY",
+        "status": "OPEN",
+        "issue": "Whether Kahn secondary-motive extension historically follows from Kant's actual Groundwork rather than a normative revision"
+      },
+      {
+        "id": "BK3_C5",
+        "status": "OPEN",
+        "progress": "SAME_TARGET_COMPARISON_OPERATIVE_BUT_KAHN_NECESSITY_NOT_UNIQUELY_FIXED"
+      },
+      {
+        "id": "BK3_C6",
+        "status": "OPEN",
+        "issue": "Real agent's grounds not empirically certain under AA4:407"
+      }
+    ],
+    "source_boundaries": {
+      "kant_primary": "AA4:399-400 D1 DIGITAL GERMAN TRANSCRIPTION, 1785 ORIGINAL FACSIMILE NOT CHECKED",
+      "kahn": "2026 publisher full HTML §1 §3 and n3",
+      "herman": "1993 Chapter1 16-17 including nn25-26 third-party continuous OCR, original printed pages not visually independently verified",
+      "isserow": "2022 university accepted manuscript, critical third interpretation"
+    }
+  },
+  "unit_locked_triple_valuation_audit": "../05-audit/BK3-SAME-ACTION-UNIT-TRIPLE-VALUATION-KAHN-HERMAN-KANT-2026.md"
 }
