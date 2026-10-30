@@ -1,5 +1,14 @@
 # 接手说明｜当前阶段
 
+## 2026-10-30 最新断点｜Kahn的价值桥确已明述，未决的是“有价值的准则方面”能否把整个被许可动作也赋特殊W
+
+- **真实新交付**：[可直接嵌入P002论文的BK3正文候选](../02-annotations/pilot/KG-P002-BK3-VALUE-TRANSMISSION-MANUSCRIPT.md)、[5项竞争案例的机读JSON](../03-comparisons/KG-P002-BK3-VALUATION-COMPARISON.json)；同步了P002主注释、WOOD/KAHN既有审计、第一命题比较、SOURCE-REGISTER、唯一TODO和验收日志。**本轮新学者**Leonie Eichhorn, “[Qualities of Will and Ambivalent Moral Worth](https://doi.org/10.1093/pq/pqae067),” *Philosophical Quarterly* **76(1), 2026-01:110–126**，2024-06-24提前上线；Oxford搜索索引已读其§I–VI多个实质段/Balance、Ambivalence和Robin Hood/Carl/Idris，**正式HTML open被CDN拦截，PDF未目视，不宣称完整期刊全文可分页审读**。她主要评价行动者的**赞责资格**，不是康德严格`ächter moralischer Wert`同义说法。
+- **最重要纠错**：[Kahn2026 Wiley§3](https://onlinelibrary.wiley.com/doi/full/10.1111/phin.70036)明确说**出于义务的准则体现好意志，行动价值派生于好意志无条件善**。因此过去“BK3缺失”仅可理解为“独立哲学证明尚不足”，**不能**说“Kahn完全没给派生桥”。现将桥拆`BK3_STATED`（已明述）、`BK3_SCOPE`（道德许可限制是否实在地在某行动中决定/限制）、`BK3_OBJECT`（有价值准则的一面为何使整个被许可动作也有同种特别W），三项分开。Wood2008印26–33、Herman1981印374–375仍是反方，但其更狭窄W须分评价对象；Eichhorn2026广义`PW/BW`可给“混合意志”压力而**不能直接证伪Kahn**。
+- **既有材料复用不重记**：Pauline Kleingeld2025关于分析/逆溯式`Groundwork I`的**正式24页全文**此前K-SEC-11及[独立项目研究卡](../03-comparisons/KLEINGELD-2025-FULLTEXT-REVIEW.md)已经读，**本轮只是与Kahn并排审，不是新发现或新全文阅读**。Kleingeld的问题是逆溯找到条件/规范有效性，不能直接替代Kahn对被许可动作的价值外延论证。
+- **直接下一审**：为Kahn提供最强可接受的`ACTUAL_FILTER`定义及行动层级，而不是仅造“中性茶杯”的无关心理模型；回到AA4:399–400检“倾向影响排除”究竟与主要/次要动机如何相容。另将混合价值分成`GW`、`SPECIAL_W`、`PW`、`BW`，禁止Eichhorn广义模型偷换康德法则；并继续1785初版原印和V008原版页图。**P002 AA397–400、总AA393–400不扩；旧七义务四轮作者侧7/7、4/7、3/7、2/7、独立0/7；Draft PR#38，不运行GitHub Actions/CI，不合并。**
+
+
+
 ## 2026-10-30 最新断点｜AA4:407直接禁止凭行为/自述“确认纯义务动机”，Mandle2024提供可撤销的准则取证
 
 - **本轮新核第一手康德文本**：[AA4:406.05–25](https://korpora.org/kant/aa04/406.html)、[AA4:407.01–16](https://korpora.org/kant/aa04/407.html)学院版德文数字转录：即使看到外在符合义务、或人经过最严自我审查，经验仍不能以绝对确定性确认内在准则是**纯出于义务**；自利可能被隐藏或被不自觉地合理化。但**不能把“不能完全证明”写成“证明它不存在”或“没有任何经验辨别力”**。另外实读[AA6:63.09–21](https://korpora.org/kant/aa06/063.html)（1793《宗教》）及[AA6:392.20–34](https://korpora.org/kant/aa06/392.html)（1797《德性论》）数字德文：自省仍不保证纯意向确定性；两部是**后期另一著作，不算1785版证人**，AA406/407是主AA393–400之外的跨段控制。
