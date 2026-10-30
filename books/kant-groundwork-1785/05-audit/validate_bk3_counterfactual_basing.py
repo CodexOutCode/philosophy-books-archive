@@ -10,7 +10,7 @@ DATA = Path(__file__).resolve().parent.parent / "03-comparisons" / "BK3-COUNTERF
 
 def validate(d):
     s=d["scope"]
-    assert d["schema_version"] == "1.2"
+    assert d["schema_version"] == "1.3"
     assert d["research_status"] == "AUTHOR_STUDY_OPEN"
     options=d["proof_target_protocol"]["options"]
     assert {x["id"] for x in options} == {"K_DEED","K_ACTION_QUA_MAXIM","K_END_WITHIN_PLAN"}
@@ -26,6 +26,45 @@ def validate(d):
     assert s["github_actions_ci_executed"] is False
     assert s["independent_philosophical_proofs_passed"] == 0
     assert s["proof_obligations_total"] == 7
+    compare=d["unit_locked_triple_valuation"]
+    assert compare["method"]=="AUTHOR-SIDE THEORY COMPARISON NOT HISTORICAL KANT VERDICT"
+    assert compare["action_unit_basis"]=="ACTION_AS_WILLED_EDITORIAL_PREFERENCE"
+    assert compare["actual_minds_observed"] is False
+    assert compare["mode_and_conformity_are_distinct"] is True
+    assert compare["one_row_one_eval_target_across_theories"] is True
+    assert compare["same_outward_deed_is_not_same_actual_maxim"] is True
+    assert compare["pure_permission_decision_is_distinct_from_permitted_visit"] is True
+    rows=compare["rows"]
+    assert len(rows)==5 and {z["id"] for z in rows}=={"U01","U02","U03","U04","U05"}
+    assert len({z["eval_unit_id"] for z in rows})==5
+    assert len({z["actual_maxim_id"] for z in rows})==5
+    for z in rows:
+        assert z["action_unit_id_by_theory"]=={"kahn":z["eval_unit_id"],"herman":z["eval_unit_id"],"kant_aa400":z["eval_unit_id"]}
+        assert z["inner_motive_is_empirically_observed"] is False
+        assert z["independent_philosophical_acceptance"] is False
+    u={z["id"]:z for z in rows}
+    assert u["U01"]["deontic_mode"]=="MERELY_PERMITTED" and u["U01"]["objective_C"]=="C_TRUE_STIPULATED"
+    assert u["U01"]["actual_duty_motive_role"]=="SECONDARY_MORAL_PERMISSION_ACTUALLY_OPERATIVE_STIPULATED"
+    assert u["U01"]["verdicts"]["kahn"]=="KAHN_W_CONDITIONAL_YES"
+    assert u["U01"]["verdicts"]["herman"]=="HERMAN_STRICT_W_NO_VIRTUE_POSSIBLE"
+    assert u["U01"]["verdicts"]["kant_aa400"]=="AA400_SECONDARY_GROUND_OPEN"
+    assert u["U01"]["comparison_status"]=="DISAGREE_ON_SCOPE_OF_W"
+    assert u["U02"]["common_outward_deed_type"]==u["U01"]["common_outward_deed_type"]
+    assert u["U02"]["actual_maxim_id"]!=u["U01"]["actual_maxim_id"]
+    assert u["U03"]["deontic_mode"]=="REQUIRED" and u["U03"]["actual_duty_motive_role"]=="PRIMARY_DUTY_ACTUALLY_DETERMINES_STIPULATED"
+    assert u["U03"]["verdicts"]["kahn"]=="KAHN_W_CONDITIONAL_YES"
+    assert u["U03"]["verdicts"]["herman"]=="HERMAN_W_CONDITIONAL_YES"
+    assert u["U04"]["comparison_status"]=="STRICT_W_NEGATIVE_BOTH_IS_SERIOUS_ISSEROW_CHALLENGE"
+    assert u["U05"]["deontic_mode"]=="UNKNOWN" and u["U05"]["objective_C"]=="C_UNKNOWN"
+    assert u["U05"]["verdicts"]["kahn"]=="KAHN_W_UNDETERMINED_C_NOT_CHECKED"
+    assert u["U05"]["verdicts"]["herman"]=="HERMAN_W_UNDETERMINED_MODE_NOT_CHECKED"
+    controls=compare["cross_unit_controls"]
+    assert len(controls)==3 and all(z["may_transfer_W"] is False for z in controls)
+    assert controls[2]["lhs"]=="PERMITTING_DECISION_U01" and controls[2]["rhs"]=="WUNIT_U01"
+    bridges=compare["open_exegetical_bridges"]
+    assert {z["id"] for z in bridges}=={"BK3_C1","BK3_SCOPE_SECONDARY","BK3_C5","BK3_C6"}
+    assert all(z["status"]=="OPEN" for z in bridges)
+
     unit = d["action_unit_protocol"]
     assert unit["editor_method"] == "ACTION_AS_WILLED_PREFERRED_NOT_UNIQUE_KANTIAN_THEOREM"
     assert unit["outward_event_is_maxim_identity"] is False
@@ -110,7 +149,20 @@ def negative_tests(d):
         lambda z:z["action_unit_cases"][1].update(objective_moral_conformity="PROVEN_FALSE"),
         lambda z:z["action_unit_cases"][2].update(plan_w_entails_micro_w=True),
         lambda z:z["action_unit_cases"][3].update(theories_equivalent=True),
-        lambda z:z["action_unit_cases"][2].update(morally_salient_independent_intention=True)
+        lambda z:z["action_unit_cases"][2].update(morally_salient_independent_intention=True),
+        lambda z:z["unit_locked_triple_valuation"].update(mode_and_conformity_are_distinct=False),
+        lambda z:z["unit_locked_triple_valuation"].update(one_row_one_eval_target_across_theories=False),
+        lambda z:z["unit_locked_triple_valuation"]["rows"][0]["action_unit_id_by_theory"].update(herman="WUNIT_U02"),
+        lambda z:z["unit_locked_triple_valuation"]["rows"][0].update(deontic_mode="REQUIRED"),
+        lambda z:z["unit_locked_triple_valuation"]["rows"][0]["verdicts"].update(herman="HERMAN_W_CONDITIONAL_YES"),
+        lambda z:z["unit_locked_triple_valuation"]["rows"][0]["verdicts"].update(kant_aa400="AA400_GROUND_PROVEN"),
+        lambda z:z["unit_locked_triple_valuation"]["rows"][1].update(actual_maxim_id="MAX_WUNIT_U01"),
+        lambda z:z["unit_locked_triple_valuation"]["rows"][2]["verdicts"].update(herman="HERMAN_STRICT_W_NO_VIRTUE_POSSIBLE"),
+        lambda z:z["unit_locked_triple_valuation"]["rows"][4].update(objective_C="C_TRUE_STIPULATED"),
+        lambda z:z["unit_locked_triple_valuation"]["rows"][4]["verdicts"].update(kahn="KAHN_W_CONDITIONAL_YES"),
+        lambda z:z["unit_locked_triple_valuation"]["cross_unit_controls"][2].update(may_transfer_W=True),
+        lambda z:z["unit_locked_triple_valuation"]["open_exegetical_bridges"][1].update(status="PROVEN"),
+        lambda z:z["unit_locked_triple_valuation"]["rows"][0].update(inner_motive_is_empirically_observed=True)
     ]
     for mutate in mutations:
         sample=copy.deepcopy(d)
