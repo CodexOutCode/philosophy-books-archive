@@ -1,0 +1,102 @@
+{
+  "batch": "R01-K",
+  "date": "2026-10-31",
+  "status": "provisional",
+  "source_ids_added": [
+    "S167",
+    "S168",
+    "S169",
+    "S170",
+    "S171",
+    "S172"
+  ],
+  "source_S164_public_footnotes_read": true,
+  "original_edition_image_1690_checked": false,
+  "original_edition_image_1694_checked": false,
+  "original_edition_image_1698_checked": false,
+  "original_edition_image_1764_checked": false,
+  "russell_1945_first_print_checked": false,
+  "independent_review": false,
+  "items": [
+    {
+      "id": "R01K-C01",
+      "focus": "Soulard 2015 footnote 80 gives 1690 II§50 printed pp268–269",
+      "source_ids": [
+        "S164",
+        "S167"
+      ],
+      "status": "provisional",
+      "independent_review": false,
+      "original_edition_image_checked": false
+    },
+    {
+      "id": "R01K-C02",
+      "focus": "Soulard footnotes 19/79 place §50 among disputed authorial expansion layers",
+      "source_ids": [
+        "S164",
+        "S163"
+      ],
+      "status": "provisional",
+      "independent_review": false,
+      "original_edition_image_checked": false
+    },
+    {
+      "id": "R01K-C03",
+      "focus": "1690 web edition mixes highlighted first-print and later text layers",
+      "source_ids": [
+        "S167",
+        "S157",
+        "S160"
+      ],
+      "status": "provisional",
+      "independent_review": false,
+      "original_edition_image_checked": false
+    },
+    {
+      "id": "R01K-C04",
+      "focus": "1698 has several image access routes, not an inspected §50 original image",
+      "source_ids": [
+        "S168",
+        "S172",
+        "S166"
+      ],
+      "status": "provisional",
+      "independent_review": false,
+      "original_edition_image_checked": false
+    },
+    {
+      "id": "R01K-C05",
+      "focus": "1764 John Carter Brown scan identified but failed to fetch",
+      "source_ids": [
+        "S169",
+        "S160"
+      ],
+      "status": "provisional",
+      "independent_review": false,
+      "original_edition_image_checked": false
+    },
+    {
+      "id": "R01K-C06",
+      "focus": "1690 UIUC copy's last pages repeat printed labels 269–271",
+      "source_ids": [
+        "S170",
+        "S164"
+      ],
+      "status": "provisional",
+      "independent_review": false,
+      "original_edition_image_checked": false
+    },
+    {
+      "id": "R01K-C07",
+      "focus": "Return to Russell's own historiography rather than indefinitely chasing Locke scans",
+      "source_ids": [
+        "S171",
+        "S124",
+        "S130"
+      ],
+      "status": "provisional",
+      "independent_review": false,
+      "original_edition_image_checked": false
+    }
+  ]
+}

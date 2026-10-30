@@ -1456,10 +1456,10 @@
       "id": "S164",
       "type": "scholarly_article_abstract_2015_Soulard",
       "url": "https://www.cambridge.org/core/journals/historical-journal/article/abs/christs-copy-of-john-lockes-two-treatises-of-government/E88A891DB57BB9831F20B0BD019252A1",
-      "access": "publisher_abstract_and_article_bibliography_read_no_full_text",
-      "read_scope": "Delphine Soulard 2015, The Historical Journal 58(1) 25–49, published 9 Feb 2015; complete publisher abstract and selected bibliography/notes, not article body",
-      "supports": "Three layers of corrections to Christ's copy and challenge to Laslett editorial interpretation; confirms copy cannot be equated unquestioningly with final author intention",
-      "does_not_support": "No access to full argument, palaeographical evidence, or definitive attribution of Book II §50 wording to any specific person"
+      "access": "publisher_abstract_and_public_footnotes_19_79_80_read_no_article_body",
+      "read_scope": "Cambridge publisher abstract and publicly visible scholarly footnotes 19,79,80: 79 describes later expansions to II §§37,42,50; 80 reproduces 1690 II§50 with printed pages 268–269. Main article body marked Get access and not read; no author handwriting images inspected.",
+      "supports": "Published secondary original-language comparison with precise 1690 II§50 witness, and scholarly argument over revisions of Christ's copy.",
+      "does_not_support": "Not complete published paper, first-edition page photographic inspection, or independently proved Locke's own authorship of any specific §50 revision."
     },
     {
       "id": "S165",
@@ -1478,6 +1478,60 @@
       "read_scope": "NYPL collection metadata for 1698 London A. and J. Churchill printing with book record, physical description and digital collection; target §50 image not opened",
       "supports": "Independent locator for a 1698 third-edition physical/captured copy that could settle §50 timing if target leaf visually read",
       "does_not_support": "No §50 words, page images, punctuation or hand annotations yet independently read"
+    },
+    {
+      "id": "S167",
+      "type": "1690 layered digital transcription; §50 later-edition annotation",
+      "url": "https://slaverylawpower.org/john-locke-second-treatise-1690/",
+      "access": "scoped_metadata_or_text_read_no_original_page_image",
+      "read_scope": "Read Book II §§49–51 and footnote 12 explicitly marking a later-edition passage. The online plain-text extraction combines different textual layers.",
+      "supports": "1690 original wording and later-reading separation, printed page markers 268–270",
+      "does_not_support": "Not independent original image collation or date of first later reading"
+    },
+    {
+      "id": "S168",
+      "type": "1698 Cervantes Virtual facsimile viewer navigation",
+      "url": "https://www.cervantesvirtual.com/obra-visor/two-treatises-of-government-in-the-former-the-false-principles-and-foundation-of-sir-robert-filmer-the-latter-is-an-essay-concerning-the-true-original-extend-and-end-of-civilgovernment--0/html/",
+      "access": "scoped_metadata_or_text_read_no_original_page_image",
+      "read_scope": "Read 1698 source description and digital navigation table, Book II Ch V printed pp184–202; target §50 leaf not visually opened.",
+      "supports": "1698 edition page-level access route and chapter bounds",
+      "does_not_support": "No claim that §50 print image or exact words have been visually checked"
+    },
+    {
+      "id": "S169",
+      "type": "1764 Hollis John Carter Brown original facsimile catalog",
+      "url": "https://commons.wikimedia.org/wiki/File:Two_treatises_of_government_by_Iohn_Locke_(IA_twotreatisesofgo00lock_0).pdf",
+      "access": "scoped_metadata_or_text_read_no_original_page_image",
+      "read_scope": "Wikimedia Commons describes 438 PDF pages, 63.91MB, original John Carter Brown Library 1764 scan. Web attempted original download; size limit blocked, container.download failed.",
+      "supports": "A genuine digitized physical 1764 book is catalogued; exact IA identifier twotreatisesofgo00lock_0",
+      "does_not_support": "No actual original §50 image read; 438 image pages is not printed pagination"
+    },
+    {
+      "id": "S170",
+      "type": "1690 original copy IA/UIUC pagination anomaly",
+      "url": "https://archive.org/details/twotreatisesofgo00lock_1",
+      "access": "scoped_metadata_or_text_read_no_original_page_image",
+      "read_scope": "Read Internet Archive original-copy description for 1690 A. Churchill UIUC; later physical pages 465–467 misnumbered 269–271; online reader requires JavaScript.",
+      "supports": "Shows printed p269 has potential duplicate positions and needs chapter/scan-level disambiguation",
+      "does_not_support": "No visually verified §50 target leaf and cannot generalize this copy's mispagination to all first-print states"
+    },
+    {
+      "id": "S171",
+      "type": "Russell Fourth Printing PDFCROWD reflow title and TOC screenshots",
+      "url": "https://russell-j.sakura.ne.jp/cool/HWP_1945.pdf",
+      "access": "scoped_metadata_or_text_read_no_original_page_image",
+      "read_scope": "Used web PDF screenshots page 0 and 2 to inspect Fourth Printing title metadata and Book III chapter sequence: XII p596, XIII p604, XIV p617, XV p641.",
+      "supports": "Russell chapter order and virtual printed-page pointers for next research",
+      "does_not_support": "Not a scan of 1945 first printing nor verification of specific first-print variants"
+    },
+    {
+      "id": "S172",
+      "type": "1698 Google Books Lausanne-source bibliographic witness",
+      "url": "https://books.google.com/books/about/Two_Treatises_of_Government.html?id=7kwUAAAAQAAJ",
+      "access": "scoped_metadata_or_text_read_no_original_page_image",
+      "read_scope": "1698 John Churchill University of Lausanne record, digitized 2008, Of Property p184; website labels Edition 4, conflicting with other descriptions of 1698 as third printing.",
+      "supports": "Another 1698 source locator and chapter starting-page crosscheck",
+      "does_not_support": "No physical §50 leaf read and edition-number inconsistency unresolved"
     }
   ]
 }

@@ -132,3 +132,12 @@ S153 Folger官方1681原书书目（ESTC R12162）和 S154 Grub Street重复原�
 - **S166** NYPL 1698第三印本**数字馆藏条目/元数据**，未亲读§50影像。
 
 **纠偏**：1690据本§50**已经**提到社会之外与政府内法律规则的区别，1764不是概念初创；而1690首印具有两个state，不可把S157文本的§21缺号泛化为所有首印。详见[增量纠偏](../05-audit/R01J-CORRECTIONS.md)、[完整六卡](../02-annotations/R01-revision-lineage.md)、[版次矩阵](../03-comparisons/R01J-EDITION-LINEAGE-MATRIX.md)；所有原印§50影页仍无成功目视记录。
+
+## R01-K: verified access scope, not original scan collation (2026-10-31)
+
+**S164** now additionally includes publisher-public notes 19,79,80 (1690 II§50 pp268–269); main article remains access-limited.
+**S167** marks later-edition §50 within an edited 1690 transcription; **S168/S172** locate different 1698 access routes, with Cervantes property chapter pp184–202.
+**S169** identifies a 1764 public-domain JCB scanned PDF but web size and container download prevented the target page check.
+**S170** records one UIUC 1690 copy with last actual pp465–467 wrongly printed 269–271, colliding with the original §50 pp268–269 printed label.
+**S171** is only a Fourth Printing text reflow of Russell, visually sampled cover and chapter TOC, NOT the original 1945 first printing.
+All exact access limits and next steps: [R01-K cards](../02-annotations/R01-k-witness.md), [access log](../05-audit/R01K-ACCESS-LOG.md).
