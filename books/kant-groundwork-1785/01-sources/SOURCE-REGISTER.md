@@ -738,3 +738,12 @@
 - **严格主体句法**：[AA4:399.35–37](https://korpora.org/kant/aa04/399.html)说`eine Handlung aus Pflicht hat ihren moralischen Werth`，所述W属于**出于义务的行动**，且价值`in der Maxime`；[AA4:400.01–16](https://korpora.org/kant/aa04/400.html)继续说W在`Prinzip des Wollens`而非效果/目的，要求形式先验意志原则真实决定；[AA4:401.03–16](https://korpora.org/kant/aa04/401.html)再说行动之价值及在主体本人出现的特别善。**401只作邻文控制，不计393–400首批分母**。
 - **从原典做出的新研究纠错**：以前`BK3_OBJECT`太笼统说“原典根本没解释准则的价值如何转移到行动”。**一般的行动作为准则实施而获得特别W，康德已经明示**，故可关闭`BK3_OBJECT_GENERAL`的纯文本归属提问；**不能**因此宣布Kahn2026二级许可准则也落在`aus Pflicht`中。真正开放的是`BK3_SCOPE_SECONDARY`（许可过滤是否为出于义务）与`BK3_ACTION_TOKEN`（整体计划与无关微动作的实例化），以及Reath2006`RETROSPECTIVE/PROSPECTIVE`分开。
 - **版本与阅读等级**：全部是学院版AA在线**数字德文转录D1**，并未新看1785首版原印图。**AA4:399显式`sondern in der Maxime`已由本项目旧证据在1786版印13页单侧目视，1785对应缺字只由D1转录支持、仍无1785原印图**。不能把1786显式措辞倒灌进1785版译注；400的`Prinzip des Wollens`提供仍待版别核验的独立转录锚。Reath2006 ch3此前已有K-SEC-60正式HTML全文阅读登记，本次只利用Oxford当前可搜索文本中“回顾性价值/前瞻性行动规范”段落，不另立一个假“新论文”来源。详见[新论证](../05-audit/BK3-OBJECT-ACTION-QUA-MAXIM-AA399-401-VERSION-SENSITIVE-REASSESSMENT.md)。
+
+
+## 2026-10-30 旧来源的“必要许可理由／决定根据”精确交叉引用（不是新来源编号）
+
+[AA4:390.04–08](https://korpora.org/kant/aa04/390.html)“合乎道德法则”与“**为了**法则”应分开；[AA4:400.13–16](https://korpora.org/kant/aa04/400.html)“出于义务时，形式原则决定意志、质料原则被抽去”以及[AA4:400.25–33](https://korpora.org/kant/aa04/400.html)“在选择中排除倾向影响”，是该课题**既有已读学院版D1德文原典**的强语句；没有再次看到1785原印，仍不能D3。
+
+Kahn2026 [Wiley正式全文§1、§3、注11/54](https://onlinelibrary.wiley.com/doi/10.1111/phin.70036)本轮直接重核：`SECONDARY`是**本次准则中**认可“许可”为行动的**必要实践理由**，并须有另一非道德直接动机，**而非**客观合规或事后同意即可。其注54**正面承认**“即使历史康德没持此说，规范上康德也应持此说”的可能。此为**已有来源重读**，不可新注册成假新文献；Herman1981印374–375反对仅许可行为有严义特殊W仍以**第三方连续转录而非原刊视觉图**为等级、Herman1983印236限制性动机原刊页图见旧审计。
+
+新的[问题级原典对抗](../05-audit/BK3-SCOPE-SECONDARY-NECESSARY-REASON-VS-DETERMINING-GROUND-AA400.md)将`P`外在许可、`R`准则中实际必要许可理由、`G`法则作为此次意志决定根据**分成不同主张**；`P⇒R`不成立，`R⇒G`需解释准则层级，不是康德显式给的等号。对此项目的**历史解释vs规范修订**须分两列；来源记录不是完成独立审稿的证据，也不影响1785/1786版本登记。
