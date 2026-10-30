@@ -1,5 +1,12 @@
 # 验收与修订日志
 
+## 2026-10-30｜排倾向的语义与规范权威跨层检查：康德AA4:400–401＋Reath2006正式正文
+
+- **真正证据**：本次实读[AA4:400.25–33](https://korpora.org/kant/aa04/400.html)、[AA4:401.03–16及敬重脚注全文](https://korpora.org/kant/aa04/401.html)学院版德文转录（无原版照片升级）；读[Reath2006 Oxford正式章节HTML](https://academic.oup.com/book/6528/chapter/150439738)§I–IV关键段，作者原文、非摘要/二手简介，未目视正式PDF。新增来源K-SEC-60与康德K-PRI-29。
+- **哲学实益**：由`überwiegt, wenigstens ... bei der Wahl ganz ausschließt`确认`Neigung`排除的**实践选择/决定根据**语境，而非感情物理消失；但`aus Pflicht ... den Einfluß ... absondern`仍是强约束，不能让“仅许可过滤W”无桥过关。AA401敬重=法则效果并区分法则客观效力、主体认知、决定意志与体验；Reath§I–III把普通道德意识中优先性的**揭示**与道德法则客观权威的**真正奠基**分开，使G₂缺口更明确。详见[完整专项](../05-audit/AA4-400-401-NEIGUNG-EXCLUSION-REATH-2006-AUTHORITY-BRIDGE.md)。
+- **不越界**：AA401/AA412为邻文，不计首批AA393–400；七证明义务既有作者侧覆盖7/7、4/7、3/7、2/7，**独立哲学0/7**；1785初版扫描目标页/V008双边影像未核，未全仓运行Python验证、未执行Actions/CI；PR#38保持Draft、未合并/Ready；未新开第五轮。
+
+
 ## 2026-10-30｜逐行重读AA4:397–400：Wood的全称阻碍条件与Kahn的价值传递各有未证明桥；初版馆藏无D3升级
 
 - **实际完成**：[专项](../05-audit/KG-P002-AA397-400-CONTRAST-SELF-CONSTRAINT-VALUE-BRIDGE-2026.md)直接读取学院版德文转录AA4:397.01–10/11–32、398.08–27、399.27–37、400.01–33，辨出“阻碍通过对比彰显”`CONTRAST_REVEALS`不是`∀a(W(a)→ACTUAL_SELF_CONSTRAINT(a))`的推导；但不否认AA4:400“倾向影响从选择中排除”的强文本压力。Kahn2026`BK3`从善良意志体现到此行动特殊W的桥仍未证明，新增7个对抗案例和行动个别化审查。**未以7个案例替换本库七项正式证明义务或声称独立审稿通过**。
