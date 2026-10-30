@@ -755,3 +755,22 @@ Kahn2026 [Wiley正式全文§1、§3、注11/54](https://onlinelibrary.wiley.com
 - **本轮真实阅读/视觉等级**：web实际打开了NYU仓储31页PDF、读`Good Will`、`Structure of the Will`、`Crossroads`/良好行动理由、`Principle of Duty`段；**确实目视PDF零基索引3、6、9、12**，对应作者稿自有页码4、7、10、13；索引5截图尝试超时，其余稿页未逐页图审。**不得把NYU稿内页4/7/10/13映射为终刊合集印页；未证明两种稿本逐字一致**。
 - **学者实际论点**：欲望以`a posteriori`诱因出现，但主体是否能够**将欲望算成采取某动作的足够理由**，仍取决于某个有效的意欲/实践推理原则；在商人诱惑不能得到原则认可时，法则性的“不依据缺乏有效理由的欲望行事”才作为反欲望行为的规范根据。作者稿页10讨论这种特殊`moral worth`以义务为单独决定者的解释，**这是Velleman自己的康德重构**，不能与所有康德行为W全称必要式无证同一，亦**不是**2012作者在回应2026Kahn。该书有价值的新增点是对`MATERIAL_OBJECT_DESIRED`、`ENDORSED_REASON`、`DETERMINING_GROUND`的分层。
 - **对本项目**：直接读[AA4:400.10–16、19–33](https://korpora.org/kant/aa04/400.html)原典学院版数字转录，`der Wille`→`er`/与格`ihm`明确说**意志的原则**被抽去，`wenn ... aus Pflicht`明示限制；欲望**针对结果存在**不等于欲望在**本次出于义务选择中决定意志**。见[句法/哲学审计](../05-audit/AA4-400-DA-IHM-FORMAL-MATERIAL-DETERMINATION-VELLEMAN-2012.md)及[原典中文译注卡](../02-annotations/pilot/KG-P002-AA400-DA-IHM-SYNTAX-TRANSLATION-CARD.md)；**康德仍D1，1785初版及V008原印图未核，无独立审稿升级**。
+
+
+### K-SEC-67｜Sophie Keeling 2024正式开放全文：回应二阶行动理由之真实归因机制
+
+- Sophie Keeling, “[Responding to Second-Order Reasons](https://onlinelibrary.wiley.com/doi/full/10.1111/phpr.13069),” *Philosophy and Phenomenological Research* **109(3)** (Nov 2024): **799–818**, DOI [10.1111/phpr.13069](https://doi.org/10.1111/phpr.13069)，**2024-05-31首次在线**。**本轮新直接打开Wiley出版社开放完整HTML，重点实读引言、§1–2、§3.1–3.3及注23**；未目视正式期刊PDF页图、不把网页行数当印页。
+- **真实主张**：`second-order basing`不仅是对一阶理由的附加描述，还是二阶理由使一阶理由**真正发挥/持续发挥影响的因果关系**，且行动者倾向基于该二阶理由认为该种一阶理由**在此情境下适当**。不要求每次显性重述此二阶信念。其注23**明确提到**de dicto道德动机、`secondary motives`、过滤与[Isserow2022](https://doi.org/10.1111/phpr.12821)，视为一种**可能解释机制**，不是她已经回答Kahn2026（发文较晚）或证成一切严义特殊W。
+- **关键区别**：Keeling的`SOR`管理“**能否依据这一类一阶理由行动**”，Kahn的`secondary duty motive`把“**此行为在道德上被允许**”作为行动准则中真正必要理由。二者可以交叉但不是同义项。Keeling的`credit/second-order rationality`也不是康德1785特定`ächten moralischen Werth`。详细[AA400–401跨页新专项](../05-audit/AA4-400-401-CROSS-PAGE-MAXIM-KEELING-2024-ISSEROW-2026-SECOND-ORDER-BASING.md)。
+
+### K-SEC-68｜Jessica Isserow 2026新正式开放论文：友情义务的非道德规范域（Early View，卷页不可编造）
+
+- Jessica Isserow, “[De-Moralizing Friendship: Unfinished Business](https://onlinelibrary.wiley.com/doi/10.1111/phpe.70014),” *Philosophical Perspectives*, DOI [10.1111/phpe.70014](https://doi.org/10.1111/phpe.70014)，Wiley **2026-09-06首次公开、当前标“Early View”**。**不得凭猜测记卷、期、最终页码**。
+- **实读等级**：本轮首次直接读Wiley开放HTML引言、§2、§3三项冲突例及理由争论、§4.1–4.4与§5结语之实质正文，完整HTML可访问；**没有正式PDF逐页视觉审校**。这是Isserow本人**另一篇2026哲学论文**，绝非已读Isserow2022《Doubts about Duty as a Secondary Motive》的改版，亦不能声称两篇合计证明某一康德结论。
+- **哲学观点严格分级**：她认为**部分**朋友之间义务有**道德域以外**的来源，友情在某些冲突里可使道德上违义的偏爱在**总体理性**上可辩护；但她**不否认**很多友谊义务同时是道德义务，亦不说任何极端伤害都合理。§4.3区分**形成/参与友谊制度的高阶理由**与**已经与友人相处时因珍惜此人而行动的内部理由**。
+- **在本项目的用途**：提示`MORAL_PERMISSION`、`FRIENDSHIP_NORMATIVE_REASON`、`ALL_THINGS_CONSIDERED_RATIONALITY`是不同评价谓词。她质疑道德对总体理性的压倒性可能构成`G₂`层的**外部规范分歧**，**不能**将其“违反道德但理性可辩护”的例子设`C=true`，再假称直接反证Kahn2026`W iff C∧F`；与AA4:400原典关联属作者侧比较。见[专项](../05-audit/AA4-400-401-CROSS-PAGE-MAXIM-KEELING-2024-ISSEROW-2026-SECOND-ORDER-BASING.md)。
+
+### K-PRI-36｜AA4:400.33—401.02跨页同一句准则：即使损及倾向仍服从法则
+
+- **本轮原典新定位**：[AA4:400.29–33](https://korpora.org/kant/aa04/400.html)末尾`mithin die Maxime, einem`须与[AA4:401.01–02](https://korpora.org/kant/aa04/401.html)开头`solchen Gesetze selbst mit Abbruch aller meiner Neigungen Folge zu leisten`接成完整一句；再以[AA4:401.11–16](https://korpora.org/kant/aa04/401.html)法则表象作`Bestimmungsgrund`校核。**实际直接核读可读学院版德文在线转录D1**，不是1785原版或401原印图片目视。
+- **新发现的精准范围**：“即使损及倾向也遵法则”在语法上是**被要求的准则内容**，不是断言**本次一定已有实际心理冲突**。这对Wood现实冲突全称必要式施压，但不以此证明Kahn所有仅许可行为都满足AA400严义`aus Pflicht`。**AA4:401只是AA393–400主样本外紧邻的句法完成页，不纳入分母**；新增K-PRI-36是**旧已读原典跨页引文定位的新分析卡，不是新原版版别文献**。进一步参见[完整本轮分析](../05-audit/AA4-400-401-CROSS-PAGE-MAXIM-KEELING-2024-ISSEROW-2026-SECOND-ORDER-BASING.md)。
