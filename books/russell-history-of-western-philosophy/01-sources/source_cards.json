@@ -1280,6 +1280,42 @@
       "read_scope": "Internet Encyclopedia of Philosophy Locke Political Philosophy §5 on Laslett's c1679 versus Ashcraft's 1680–82 composition hypotheses",
       "supports": "The precise year of first drafts remains debated; never convert approximate window to single certified year",
       "does_not_support": "Not scholarly primary manuscript or definitive exact composition date"
+    },
+    {
+      "id": "S145",
+      "type": "locke_First_Treatise_primary_1824_edition_transcribed",
+      "url": "https://www.nlnrac.org/earlymodern/locke/documents/first-treatise-of-government.html",
+      "access": "Book_I_sections_1_to_6_and_123_to_125_selected_read",
+      "read_scope": "Locke First Treatise (in 1824 edition) §124 quotes title Patriarcha non Monarcha and refers to Scottish succession dispute, uses uncertain Adamic heirs to challenge Filmer's rule",
+      "supports": "Direct authorial mention of a book published 1681 and structure of succession reductio; distinction of Book I §124",
+      "does_not_support": "Not a 1689 first-edition facsimile, dated autograph, or evidence every chapter of both Treatises was composed after 1681"
+    },
+    {
+      "id": "S146",
+      "type": "Tyrrell_1681_book_catalog_original_edition_metadata",
+      "url": "https://books.google.com/books/about/Patriarcha_non_Monarcha.html?id=JPtmAAAAcAAJ",
+      "access": "catalog_title_and_metadata_read",
+      "read_scope": "British Library original copy catalog digitized 2016: James Tyrrell, Patriarcha non Monarcha, Richard Janeway 1681, 116-page Google Books indexed catalog; actual original page images not inspected",
+      "supports": "Bibliographic 1681 existence of work Locke names in First Treatise §124",
+      "does_not_support": "Not a text-level comparison of Tyrrell and Locke, actual 1681 title-page visual verification or full 116-page read"
+    },
+    {
+      "id": "S147",
+      "type": "Waldmann_2025_accepted_manuscript_repository_metadata_only",
+      "url": "https://www.repository.cam.ac.uk/items/e02df519-6b0a-4694-93dd-dc3c74b162f3",
+      "access": "institutional_accepted_version_metadata_and_abstract_only",
+      "read_scope": "Cambridge repository Felix Waldmann 2025 peer-reviewed accepted version metadata/abstract; PDF bitstream 751.83KB available but direct click and open timed out; abstract on Tyrrell/Locke text affinities and collation",
+      "supports": "Modern historical research revisiting Laslett/Tuck/Wootton with a focus on printed-gathering collation as a distinct evidentiary question",
+      "does_not_support": "Not read the complete accepted manuscript; cannot claim verified reconstruction of sharing or collaboration"
+    },
+    {
+      "id": "S148",
+      "type": "Locke_Second_Treatise_primary_1824_edited_text_for_124_contrast",
+      "url": "https://www.nlnrac.org/earlymodern/locke/documents/second-treatise.html",
+      "access": "section_124_to_126_read",
+      "read_scope": "Second Treatise §124–126 on protection of property as purpose of civil society, distinct from First Treatise §124 succession challenge",
+      "supports": "Disambiguates two different books with same §124 number and refutes cross-volume accidental citation",
+      "does_not_support": "Not the First Treatise §124 about Tyrrell; not original 1689 text image"
     }
   ]
 }

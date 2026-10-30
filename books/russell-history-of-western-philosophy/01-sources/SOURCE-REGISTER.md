@@ -105,3 +105,7 @@ S134 笛卡尔1637《方法谈》第六部分的**Victor Cousin 1824法文编辑
 ## R01-E：洛克《政府论两篇》写作／出版／革命影响的分层纠错（2026-10-30）
 
 **S136** Russell两章可检PDF文字（Ch XII 'licensed' 1689；Ch XIV 'wrote' 1689–90），PDF截图尝试**超时**，未核1945初印。**S137** Locke序言经1763/64编辑本，支持1689出版时的威廉政治辩护但不是首印。**S138** Mark Goldie2026新研究**仅论文摘要**，明确不能以早期写作掩盖出版意图；**S139** Tyrrell2025仅搜索摘录；**S140** SEP；**S141** Cambridge Springborg摘要（1681–83成书/1689发行/1690题名）；**S142** Tarlton1985摘要/摘录；**S143** Wootton1992摘要（反对全盘社会激进化）；**S144** IEP对Laslett/Ashcraft成书时间差异的二级介绍。详见[七卡正文](../02-annotations/R01-locke-chronology.md)、[时间轴](../03-comparisons/R01E-LOCKE-WITNESS-TIMELINE.md)、[审计](../05-audit/R01E-ACCESS-LOG.md)。
+
+## R01-F：洛克《第一篇》§124与Tyrrell1681原书书目回证（2026-10-30）
+
+S145《政府论·第一篇》I §124（1824英文编本网络原典）**实际读到**《Patriarcha non Monarcha》的明确署题与苏格兰王位继承例；S146英国图书馆原件的Google Books 1681原书书目/索引（没有查看原书页图）；S147 Waldmann2025剑桥大学机构仓库**摘要及开放稿记录**，文件下载超时（非全文已读）；S148《第二篇》II §124（财产保障）作为防误引对照。详见[R01-F正文](../02-annotations/R01-tyrrell.md)和[来源审计](../05-audit/R01F-ACCESS-LOG.md)。

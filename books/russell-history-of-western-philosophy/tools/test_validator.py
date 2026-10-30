@@ -620,5 +620,26 @@ class ValidatorTests(unittest.TestCase):
             self.assertTrue(any("R01E 1:1 ledger mismatch" in e for e in validate(repo)))
 
 
+    def test_r01f_no_first_print_promotion(self):
+        with tempfile.TemporaryDirectory() as folder:
+            repo=Path(folder)/"repo"
+            shutil.copytree(ROOT,repo,ignore=shutil.ignore_patterns(".git","__pycache__"))
+            path=repo/"05-audit/R01F-ASSERTION-LEDGER.json"
+            doc=json.loads(path.read_text(encoding="utf-8"))
+            doc["primary_first_print_collated"]=True
+            path.write_text(json.dumps(doc,ensure_ascii=False),encoding="utf-8")
+            self.assertTrue(any("R01F fake audit" in e for e in validate(repo)))
+
+    def test_r01f_first_treatise_source_required(self):
+        with tempfile.TemporaryDirectory() as folder:
+            repo=Path(folder)/"repo"
+            shutil.copytree(ROOT,repo,ignore=shutil.ignore_patterns(".git","__pycache__"))
+            path=repo/"02-annotations/R01-tyrrell-claims.json"
+            doc=json.loads(path.read_text(encoding="utf-8"))
+            doc["claims"][0]["source_ids"].remove("S145")
+            path.write_text(json.dumps(doc,ensure_ascii=False),encoding="utf-8")
+            self.assertTrue(any("R01F missing First Treatise witness" in e for e in validate(repo)))
+
+
 if __name__ == "__main__":
     unittest.main()

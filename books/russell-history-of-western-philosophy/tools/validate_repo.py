@@ -718,6 +718,46 @@ def validate(root: Path = ROOT) -> list[str]:
                 if set(rec.get("source_ids", [])) != set(by_id.get(k,{}).get("source_ids",[])):
                     errors.append(f"R01E ledger provenance drift: {k}")
 
+    # R01-F: exact Book I §124 vs Book II §124; later edited text is not first print.
+    p_f = root / "02-annotations/R01-tyrrell-claims.json"
+    a_f = root / "05-audit/R01F-ASSERTION-LEDGER.json"
+    if p_f.is_file():
+        fdata=read_json(p_f)
+        rows=fdata.get("claims",[])
+        ids=[x.get("id") for x in rows]
+        if not rows or len(ids)!=len(set(ids)):
+            errors.append("R01F duplicate or empty")
+        if fdata.get("primary_first_print_collated") is not False or fdata.get("accepted_manuscript_full_text_read") is not False:
+            errors.append("R01F falsified first print/full article")
+        for rec in rows:
+            k=rec.get("id")
+            if not isinstance(k,str) or not re.fullmatch(r"R01F-C[0-9]{2}",k):
+                errors.append(f"R01F bad id {k}")
+            if rec.get("status")!="provisional" or rec.get("independent_review") is not False:
+                errors.append(f"R01F review flag {k}")
+            if "S145" not in rec.get("source_ids",[]) or not set(rec.get("source_ids",[])).issubset(source_ids):
+                errors.append(f"R01F missing First Treatise witness {k}")
+            for key in ("focus","original_locator","argument","russell_link","best_reading","limits","next"):
+                if not rec.get(key):
+                    errors.append(f"R01F missing {key} {k}")
+        if not a_f.is_file():
+            errors.append("R01F ledger absent")
+        else:
+            aud=read_json(a_f)
+            aa=aud.get("items",[])
+            aaids=[x.get("id") for x in aa]
+            if set(ids)!=set(aaids) or len(aaids)!=len(set(aaids)):
+                errors.append("R01F ledger 1:1 mismatch")
+            for key in ("primary_first_print_collated","accepted_manuscript_full_text_read","independent_review"):
+                if aud.get(key) is not False:
+                    errors.append(f"R01F fake audit {key}")
+            by_id={x.get("id"):x for x in rows}
+            for rec in aa:
+                k=rec.get("id")
+                if rec.get("status")!="provisional" or rec.get("first_print_collated") is not False or rec.get("independent_review") is not False:
+                    errors.append(f"R01F fraudulent item {k}")
+                if set(rec.get("source_ids",[]))!=set(by_id.get(k,{}).get("source_ids",[])):
+                    errors.append(f"R01F evidence mismatch {k}")
     for md in root.rglob("*.md"):
         if ".git" in md.parts:
             continue
