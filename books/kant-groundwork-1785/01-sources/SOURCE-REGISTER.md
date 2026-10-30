@@ -583,6 +583,13 @@
 - 与已实际目视1983原论文印236–239不同，**1981论文的图像证据为零**；也不与1785版原典影像混同。
 
 
+### K-SEC-50 再版引证核查｜Kahn2026注10与Herman1993第1章§3（2026-10-31）
+
+- [Kahn2026官方完整HTML脚注10](https://onlinelibrary.wiley.com/doi/full/10.1111/phin.70036)实际指向Barbara Herman, *The Practice of Moral Judgment* (1993), **chapter 1, section 3**，而不是引用另一位独立学者的另一套观点。
+- [Herman1993书目目录](https://books.google.com/books/about/The_Practice_of_Moral_Judgment.html?id=RzdYu_6TzZ8C)首章题名 *On the Value of Acting from the Motive of Duty*；[课程书目](https://jonnymcintosh.com/syllabuses/103/)指出Herman1981（*The Philosophical Review* 90(3):359–382）在1993该书中再收录。**只核书目/引文链，未取得1993正式印本全章图像，不能声称两个版本逐字同一。**
+- Herman1981一手文字的既有第三方连续转录已在上方K-SEC-50“更新”中记录为实际读到§I–IV，原刊图像仍未独审；**不回退旧阅读等级也不冒称出版社原页已看**。Kahn使用“次要限制”这一类型不等于Herman支持他对被许可动作本身严格W的扩展；保留具体解释争议。详见[因果与引用链审计](../05-audit/BK3-COUNTERFACTUAL-EVIDENCE-BASING-AND-KAHN-HERMAN-ATTRIBUTION-2026.md)。
+
+
 ### K-SEC-50 更新｜Barbara Herman (1981) 连续正文阅读升级
 
 先前K-SEC-50中“只核摘要与重印搜索片段”为**历史状态**，现增量升至：真正可读[1981期刊第359–382页、节I–IV的完整第三方文字转录](https://www.scribd.com/document/465893895/Herman-On-the-Value-of-Acting-from-the-Motive-of-Duty-pdf)（保留逐页印页码和注脚，**非JSTOR/出版社直接原刊图像独立视觉核查**）。确证印367–370的“共同充分不推出实际行动根据”、印374–375的“仅被许可的行为受义务限制仍不自动有本篇特殊道德价值”、印377–381的AA4:398同情案例非全称排斥。原刊书目仍为*Philosophical Review* 90(3):359–382，DOI 10.2307/2184978；1993重印是否改动未核。见[新审计](../05-audit/HERMAN-1981-ISSEROW-2022-MOTIVE-STRUCTURE-ADVERSARIAL-REVIEW.md)。
