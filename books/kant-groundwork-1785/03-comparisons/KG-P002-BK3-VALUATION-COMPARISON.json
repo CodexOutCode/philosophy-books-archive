@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.6",
+  "schema_version": "1.7",
   "project": "kant-groundwork-1785",
   "topic": "KG-P002-BK3_VALUE_TRANSMISSION",
   "status": "author_interpretive_comparison_not_independent_verdict",
@@ -117,6 +117,12 @@
         "universalization_of_complete_maxim": "DO_NOT_INFER_FROM_OUTWARD_BEHAVIOR",
         "actual_duty_motive": "USE_CASE_STIPULATION_OR_UNDETERMINED_NOT_DIRECT_OBSERVATION",
         "secondary_motive_historical_scope": "OPEN_WHEN_ONLY_PERMISSIBLE"
+      },
+      "maxim_identity_control": {
+        "normative_maxim_id": "MUST_BE_BOUND_TO_SAME_ACTUAL_CANDIDATE",
+        "motive_maxim_id": "MUST_MATCH_NORMATIVE_MAXIM_ID",
+        "if_mismatch": "BLOCK_WORTH_CONCLUSION_REQUIRE_INDEPENDENT_REFINEMENT_PROOF",
+        "status": "NO_REAL_AGENT_MOTIVE_CERTAINTY"
       }
     },
     {
@@ -157,6 +163,12 @@
         "universalization_of_complete_maxim": "DO_NOT_INFER_FROM_OUTWARD_BEHAVIOR",
         "actual_duty_motive": "USE_CASE_STIPULATION_OR_UNDETERMINED_NOT_DIRECT_OBSERVATION",
         "secondary_motive_historical_scope": "OPEN_WHEN_ONLY_PERMISSIBLE"
+      },
+      "maxim_identity_control": {
+        "normative_maxim_id": "MUST_BE_BOUND_TO_SAME_ACTUAL_CANDIDATE",
+        "motive_maxim_id": "MUST_MATCH_NORMATIVE_MAXIM_ID",
+        "if_mismatch": "BLOCK_WORTH_CONCLUSION_REQUIRE_INDEPENDENT_REFINEMENT_PROOF",
+        "status": "NO_REAL_AGENT_MOTIVE_CERTAINTY"
       }
     },
     {
@@ -197,6 +209,12 @@
         "universalization_of_complete_maxim": "DO_NOT_INFER_FROM_OUTWARD_BEHAVIOR",
         "actual_duty_motive": "USE_CASE_STIPULATION_OR_UNDETERMINED_NOT_DIRECT_OBSERVATION",
         "secondary_motive_historical_scope": "OPEN_WHEN_ONLY_PERMISSIBLE"
+      },
+      "maxim_identity_control": {
+        "normative_maxim_id": "MUST_BE_BOUND_TO_SAME_ACTUAL_CANDIDATE",
+        "motive_maxim_id": "MUST_MATCH_NORMATIVE_MAXIM_ID",
+        "if_mismatch": "BLOCK_WORTH_CONCLUSION_REQUIRE_INDEPENDENT_REFINEMENT_PROOF",
+        "status": "NO_REAL_AGENT_MOTIVE_CERTAINTY"
       }
     },
     {
@@ -237,6 +255,12 @@
         "universalization_of_complete_maxim": "DO_NOT_INFER_FROM_OUTWARD_BEHAVIOR",
         "actual_duty_motive": "USE_CASE_STIPULATION_OR_UNDETERMINED_NOT_DIRECT_OBSERVATION",
         "secondary_motive_historical_scope": "OPEN_WHEN_ONLY_PERMISSIBLE"
+      },
+      "maxim_identity_control": {
+        "normative_maxim_id": "MUST_BE_BOUND_TO_SAME_ACTUAL_CANDIDATE",
+        "motive_maxim_id": "MUST_MATCH_NORMATIVE_MAXIM_ID",
+        "if_mismatch": "BLOCK_WORTH_CONCLUSION_REQUIRE_INDEPENDENT_REFINEMENT_PROOF",
+        "status": "NO_REAL_AGENT_MOTIVE_CERTAINTY"
       }
     },
     {
@@ -277,6 +301,12 @@
         "universalization_of_complete_maxim": "DO_NOT_INFER_FROM_OUTWARD_BEHAVIOR",
         "actual_duty_motive": "USE_CASE_STIPULATION_OR_UNDETERMINED_NOT_DIRECT_OBSERVATION",
         "secondary_motive_historical_scope": "OPEN_WHEN_ONLY_PERMISSIBLE"
+      },
+      "maxim_identity_control": {
+        "normative_maxim_id": "MUST_BE_BOUND_TO_SAME_ACTUAL_CANDIDATE",
+        "motive_maxim_id": "MUST_MATCH_NORMATIVE_MAXIM_ID",
+        "if_mismatch": "BLOCK_WORTH_CONCLUSION_REQUIRE_INDEPENDENT_REFINEMENT_PROOF",
+        "status": "NO_REAL_AGENT_MOTIVE_CERTAINTY"
       }
     },
     {
@@ -316,6 +346,12 @@
         "universalization_of_complete_maxim": "DO_NOT_INFER_FROM_OUTWARD_BEHAVIOR",
         "actual_duty_motive": "USE_CASE_STIPULATION_OR_UNDETERMINED_NOT_DIRECT_OBSERVATION",
         "secondary_motive_historical_scope": "OPEN_WHEN_ONLY_PERMISSIBLE"
+      },
+      "maxim_identity_control": {
+        "normative_maxim_id": "MUST_BE_BOUND_TO_SAME_ACTUAL_CANDIDATE",
+        "motive_maxim_id": "MUST_MATCH_NORMATIVE_MAXIM_ID",
+        "if_mismatch": "BLOCK_WORTH_CONCLUSION_REQUIRE_INDEPENDENT_REFINEMENT_PROOF",
+        "status": "NO_REAL_AGENT_MOTIVE_CERTAINTY"
       }
     },
     {
@@ -355,6 +391,12 @@
         "universalization_of_complete_maxim": "DO_NOT_INFER_FROM_OUTWARD_BEHAVIOR",
         "actual_duty_motive": "USE_CASE_STIPULATION_OR_UNDETERMINED_NOT_DIRECT_OBSERVATION",
         "secondary_motive_historical_scope": "OPEN_WHEN_ONLY_PERMISSIBLE"
+      },
+      "maxim_identity_control": {
+        "normative_maxim_id": "MUST_BE_BOUND_TO_SAME_ACTUAL_CANDIDATE",
+        "motive_maxim_id": "MUST_MATCH_NORMATIVE_MAXIM_ID",
+        "if_mismatch": "BLOCK_WORTH_CONCLUSION_REQUIRE_INDEPENDENT_REFINEMENT_PROOF",
+        "status": "NO_REAL_AGENT_MOTIVE_CERTAINTY"
       }
     },
     {
@@ -394,6 +436,12 @@
         "universalization_of_complete_maxim": "DO_NOT_INFER_FROM_OUTWARD_BEHAVIOR",
         "actual_duty_motive": "USE_CASE_STIPULATION_OR_UNDETERMINED_NOT_DIRECT_OBSERVATION",
         "secondary_motive_historical_scope": "OPEN_WHEN_ONLY_PERMISSIBLE"
+      },
+      "maxim_identity_control": {
+        "normative_maxim_id": "MUST_BE_BOUND_TO_SAME_ACTUAL_CANDIDATE",
+        "motive_maxim_id": "MUST_MATCH_NORMATIVE_MAXIM_ID",
+        "if_mismatch": "BLOCK_WORTH_CONCLUSION_REQUIRE_INDEPENDENT_REFINEMENT_PROOF",
+        "status": "NO_REAL_AGENT_MOTIVE_CERTAINTY"
       }
     },
     {
@@ -433,6 +481,12 @@
         "universalization_of_complete_maxim": "DO_NOT_INFER_FROM_OUTWARD_BEHAVIOR",
         "actual_duty_motive": "USE_CASE_STIPULATION_OR_UNDETERMINED_NOT_DIRECT_OBSERVATION",
         "secondary_motive_historical_scope": "OPEN_WHEN_ONLY_PERMISSIBLE"
+      },
+      "maxim_identity_control": {
+        "normative_maxim_id": "MUST_BE_BOUND_TO_SAME_ACTUAL_CANDIDATE",
+        "motive_maxim_id": "MUST_MATCH_NORMATIVE_MAXIM_ID",
+        "if_mismatch": "BLOCK_WORTH_CONCLUSION_REQUIRE_INDEPENDENT_REFINEMENT_PROOF",
+        "status": "NO_REAL_AGENT_MOTIVE_CERTAINTY"
       }
     }
   ],
@@ -447,7 +501,10 @@
     "K-SEC-68",
     "K-PRI-36",
     "K-SEC-04",
-    "K-PRI-37"
+    "K-PRI-37",
+    "K-SEC-69",
+    "K-SEC-70",
+    "K-PRI-38"
   ],
   "links": {
     "manuscript": "../02-annotations/pilot/KG-P002-BK3-VALUE-TRANSMISSION-MANUSCRIPT.md",
@@ -458,7 +515,8 @@
     "aa400_grammar_audit": "../05-audit/AA4-400-DA-IHM-FORMAL-MATERIAL-DETERMINATION-VELLEMAN-2012.md",
     "aa400_translation_card": "../02-annotations/pilot/KG-P002-AA400-DA-IHM-SYNTAX-TRANSLATION-CARD.md",
     "second_order_basing_audit": "../05-audit/AA4-400-401-CROSS-PAGE-MAXIM-KEELING-2024-ISSEROW-2026-SECOND-ORDER-BASING.md",
-    "aa400_436_material_distinction_report": "../05-audit/AA4-400-402-421-436-MATERIAL-GROUND-VS-MATTER-OF-MAXIM-BIONDI-2024.md"
+    "aa400_436_material_distinction_report": "../05-audit/AA4-400-402-421-436-MATERIAL-GROUND-VS-MATTER-OF-MAXIM-BIONDI-2024.md",
+    "maxim_identity_audit": "../05-audit/AA4-420N-MAXIM-IDENTITY-WALSH-2024-JUDGMENT-EXECUTION-CORRESPONDENCE.md"
   },
   "review": {
     "author_analytical_checks": "not_equivalent_to_independent_philosophical_acceptance",
@@ -830,5 +888,186 @@
       "first_edition_textual_fidelity": "OPEN_1785_FACSIMILE",
       "philosophical_independent_acceptance": "0/7"
     }
+  },
+  "same_maxim_identity_protocol": {
+    "audit": "../05-audit/AA4-420N-MAXIM-IDENTITY-WALSH-2024-JUDGMENT-EXECUTION-CORRESPONDENCE.md",
+    "status": "author_side_protocol_not_philosophical_acceptance",
+    "normative_source": "AA4:420n subjective actually adopted maxim vs objective law, D1 online; AA4:421 universalizable MAXIM; AA4:427 subjective incentive/objective rational ground",
+    "source_level": "John Walsh 2024 publisher official complete HTML §1-5 read, no publisher PDF visual; Allison 2011 OUP chapter 4 publisher abstract only",
+    "distinction": "N(m_i) normative validity and D(a,m_i) actual motive remain distinct judgments but must refer to same substantive maxim candidate and action individuation; a real actor's maxim identity may remain underdetermined.",
+    "maxim_candidate_schema": {
+      "required_fields": [
+        "maxim_id",
+        "action_description",
+        "circumstances",
+        "action_policy",
+        "end",
+        "subjective_conditions",
+        "operative_reason",
+        "reason_priority",
+        "source_epistemic_level"
+      ],
+      "epistemic_levels": [
+        "STIPULATED",
+        "INFERRED_WITH_RIVALS",
+        "UNDETERMINED"
+      ],
+      "warning": "The nine-field record is project audit proposal, not Kant 1785 verbatim maximal definition; multiple layered mutually compatible maxims are possible."
+    },
+    "invariants": [
+      {
+        "id": "N_D_SHARED_MAXIM_ID",
+        "reject": "N(ideal_m) with D(actual_different_m) used to establish W(actual_action,ideal_m)",
+        "why": "Substantive candidate principle has changed across input stages"
+      },
+      {
+        "id": "REFINEMENT_PROOF_REQUIRED",
+        "reject": "Adding 'if morally allowed' verbally to an originally selfish maxim and treating it as the agent's actually adopted maxim without evidence",
+        "why": "Refinement needs evidence of practical agency and plan/motive continuity"
+      },
+      {
+        "id": "SUBJECTIVE_VS_OBJECTIVE",
+        "reject": "Converting objective validity of an imperative into evidence of actual adoption by the subject",
+        "why": "AA4:420n distinguishes the subjective principle actually governing action and the law that ought to govern"
+      },
+      {
+        "id": "MOTIVATIONAL_BRIDGE_NOT_LOGIC",
+        "reject": "Assuming cognition of moral validity is sufficient for carrying it out from duty",
+        "why": "Walsh 2024 distinguishes judgement/execution, argues for link with moral feeling, not automatic consequence"
+      },
+      {
+        "id": "NO_RECONSTRUCTION_FROM_SINGLE_DEED",
+        "reject": "Determining a person's inner maxim with certainty from one fair-price act or one visit",
+        "why": "AA4:407 denies empirical certainty"
+      },
+      {
+        "id": "NO_ZERO_END_REQUIREMENT",
+        "reject": "An action performed from duty cannot have any end or wish as subjective condition",
+        "why": "AA4:427 distinguishes subjective end and incentive from actual final determining law; AA4:436 states matter/end of maxims"
+      }
+    ],
+    "candidate_pair_tests": [
+      {
+        "action": "merchant_fair_pricing",
+        "outward_deed": "Identical price to new and experienced customers",
+        "candidates": [
+          {
+            "maxim_id": "FAIR_PRICE_FOR_REPUTATION",
+            "action_description": "charge fair price",
+            "circumstances": "customers have different knowledge",
+            "action_policy": "charge same price",
+            "end": "maintain commercial reputation",
+            "subjective_conditions": "desire for future custom",
+            "operative_reason": "prudential commercial reward",
+            "reason_priority": "profit controls decision, moral rule not actual sufficient ground",
+            "source_epistemic_level": "STIPULATED"
+          },
+          {
+            "maxim_id": "FAIR_PRICE_FOR_DUTY",
+            "action_description": "charge fair price",
+            "circumstances": "customers have different knowledge",
+            "action_policy": "charge same price",
+            "end": "refrain from cheating anyone",
+            "subjective_conditions": "inclination may be present",
+            "operative_reason": "respect for prohibition of exploitation",
+            "reason_priority": "duty stipulatively decisive even when costly",
+            "source_epistemic_level": "STIPULATED"
+          }
+        ],
+        "normative_reviews": [
+          {
+            "maxim_id": "FAIR_PRICE_FOR_REPUTATION",
+            "N": "UNDETERMINED",
+            "note": "Must evaluate full prudential policy, not assert its universalizability from the observed fair price"
+          },
+          {
+            "maxim_id": "FAIR_PRICE_FOR_DUTY",
+            "N": "CONDITIONALLY_ACCEPTABLE",
+            "note": "Only if substantive obligation and relevant treatment are established independently"
+          }
+        ],
+        "motive_reviews": [
+          {
+            "maxim_id": "FAIR_PRICE_FOR_REPUTATION",
+            "D": "SELF_INTEREST_STIPULATED"
+          },
+          {
+            "maxim_id": "FAIR_PRICE_FOR_DUTY",
+            "D": "PRIMARY_DUTY_STIPULATED"
+          }
+        ],
+        "forbidden_join": {
+          "n_maxim_id": "FAIR_PRICE_FOR_DUTY",
+          "d_maxim_id": "FAIR_PRICE_FOR_REPUTATION",
+          "must_reject": true
+        }
+      },
+      {
+        "action": "morally_permissible_friend_visit",
+        "outward_deed": "Same respectful visit to a consenting friend",
+        "candidates": [
+          {
+            "maxim_id": "VISIT_FRIEND_WITH_LIVE_MORAL_VETO",
+            "action_description": "respectful visit",
+            "circumstances": "friend consented, no stronger promise violated",
+            "action_policy": "visit only where duty permits and relevant needs respected",
+            "end": "be with this friend",
+            "subjective_conditions": "affection and stable moral constraints",
+            "operative_reason": "affection selects end; moral law actually constrains eligible plan",
+            "reason_priority": "genuine law veto at PLAN level, affection positive choice of permitted visit",
+            "source_epistemic_level": "STIPULATED"
+          },
+          {
+            "maxim_id": "VISIT_FOR_PUBLIC_IMAGE",
+            "action_description": "identical outward visit",
+            "circumstances": "friend consented, no stronger promise violated",
+            "action_policy": "visit mainly for reputation",
+            "end": "get public approval",
+            "subjective_conditions": "status appetite",
+            "operative_reason": "social image",
+            "reason_priority": "legality only posthoc not a live veto",
+            "source_epistemic_level": "STIPULATED"
+          }
+        ],
+        "normative_reviews": [
+          {
+            "maxim_id": "VISIT_FRIEND_WITH_LIVE_MORAL_VETO",
+            "N": "CONDITIONALLY_ACCEPTABLE",
+            "note": "Assume no overlooked due-care obligations; universality/FOH requirements still separate"
+          },
+          {
+            "maxim_id": "VISIT_FOR_PUBLIC_IMAGE",
+            "N": "UNDETERMINED",
+            "note": "External permissibility cannot prove full-maxim permissibility or lack of treating friend instrumentally"
+          }
+        ],
+        "motive_reviews": [
+          {
+            "maxim_id": "VISIT_FRIEND_WITH_LIVE_MORAL_VETO",
+            "D": "KAHN_SECONDARY_DUTY_STIPULATED_HISTORICAL_W_OPEN"
+          },
+          {
+            "maxim_id": "VISIT_FOR_PUBLIC_IMAGE",
+            "D": "NO_SECONDARY_DUTY_STIPULATED"
+          }
+        ],
+        "forbidden_join": {
+          "n_maxim_id": "VISIT_FRIEND_WITH_LIVE_MORAL_VETO",
+          "d_maxim_id": "VISIT_FOR_PUBLIC_IMAGE",
+          "must_reject": true
+        }
+      }
+    ],
+    "decision_order": [
+      "identify_action_token",
+      "enumerate_candidate_maxims",
+      "link_one_candidate_id_between_normative_N_and_actual_D",
+      "record_N_result_and_derivation",
+      "record_D_motivation_evidence_grade",
+      "only_if_identity_and_theory_conditions_met_emit_conditional_W",
+      "else_UNDETERMINED"
+    ],
+    "independent_status": "0/7",
+    "edition_status": "D1 digital contexts; no new 1785 original images or V008 p80 side-by-side"
   }
 }
