@@ -842,3 +842,10 @@ Kahn2026 [Wiley正式全文§1、§3、注11/54](https://onlinelibrary.wiley.com
 - **对读的Kahn 2026正式Wiley全文**：[§1第110–128段](https://onlinelibrary.wiley.com/doi/full/10.1111/phin.70036)将次要义务动机界定为真实准则中的限制性必要理由，区分`conative`动机与`doxastic`认识；注15明确引AA4:401n；[§3第243–258段](https://onlinelibrary.wiley.com/doi/full/10.1111/phin.70036)仍是其善良意志实例→行动派生价值桥。康德AA400**排除倾向参与选择**与Kahn允许友情作为**许可行动的正面选择理由**之间因此有可识别的历史解释义务，但尚未由原文裁断。
 - **新增产品**：[AA400负面排除／正面选择／整合准则两层选择审计](../05-audit/BK3-AA400-NEGATIVE-EXCLUSION-VS-POSITIVE-DETERMINATION-2026.md)、主论文§二十一与原机读模型v1.5。三层`L0/L1/L2`只是**作者侧比较框架**，不是康德原文自带的编码或Kahn自己的数学定式；该工作不升七项义务的独立0/7或1785首版/V008影像状态。
 
+### K-PRI-38 本轮句法勘误｜AA400.25–29敬重对象与29–33出于义务行动分段
+
+- [AA4:400.25–29](https://korpora.org/kant/aa04/400.html)的主干是**只有法则这种对象才能成为敬重对象与命令**，`wenigstens ... bei der Wahl ganz ausschließt`在此修饰可被敬重的规范权威；而同页**29–33另以`Nun soll eine Handlung aus Pflicht`起句**，才将严格排除倾向的要求施于已经限定为从义务而行的行动。旧译注若直接把两者合并为「任何被允许的行为都由法则决定」，须按此纠偏；不是否认该句的强排除含义。
+- [AA4:400.13–16](https://korpora.org/kant/aa04/400.html)明确`wenn eine Handlung aus Pflicht geschieht`，只能直接提供`AUS_PFLICHT ⇒ FORMAL_GROUND`，不得倒转成`ANY_LIVE_PERMISSION_GATE ⇒ AUS_PFLICHT`。
+- **Kleingeld2025全文章节§§III、VI–VII重新定位**：[开放PDF](https://philpapers.org/archive/KLEKAM.pdf)，该文全文阅读等级已经登记K-SEC-11，**本轮重新读文本，但PDF网页截图再次403；无新图像核验**。其逆溯推理是从无条件善、出于义务行动倒推应有原则的条件，并承认第三命题「法则」所指具体规则/最高原则的阶段性歧义；**不可冒称Kleingeld已经反驳/证明尚未出版于2025的Kahn2026**。
+- **本轮成果**：[逐句论证及两桥审计](../05-audit/BK3-AA400-SCOPE-KLEINGELD-REGRESSIVE-NECESSITY-KAHN-SUFFICIENCY-2026.md)、P002 §二十二（同时纠正§二十一）、同一U01[机读协议v1.6](../03-comparisons/BK3-COUNTERFACTUAL-BASING-EVIDENCE-PROTOCOL-2026.json)，Bridges S/V继续OPEN。AA4:399–401原典**仅D1电子转录**，1785原印和V008双版影像未核，七义务独立哲学0/7。
+
