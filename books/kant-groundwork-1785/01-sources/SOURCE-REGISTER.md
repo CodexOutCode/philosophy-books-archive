@@ -730,3 +730,11 @@
 - **本轮真实实读印9–21**连续原排版正文（32页预览PDF零起索引19–31），**确实截图目视PDF索引19、22、25、30＝原印9、12、15、20**。**未取得印22–28，不得称整章20印页已核**，不向GitHub复制版权书影。
 - 真实学术论证：印9–10区分**作为行为类型的绝对禁止（impermissible）**与**具体情境/动机可能导致的道德错误（wrong）**，提出“非绝对禁止”仍可能在具体情境错误，而不把非绝对禁止=正当许可=特殊道德价值。印11–16的`due care`属于依原有义务保护价值而形成的**附属/次级注意义务**，并非单纯技术性完成动作；印19–21`system motive`将动机理解为组织注意、判断与实践的价值响应，而非每次必经历现实时刻的心理冲突。
 - **严禁同词偷换**：Herman2019的`secondary due-care duty`≠Kahn2026的`secondary duty motive`（义务准许作为实际限制性理由）。这些结论为[BK3本轮新审](../05-audit/BK3-ACTUAL-PERMISSION-FILTER-ACTION-INDIVIDUATION-HERMAN-2019-DUE-CARE.md)提供“行动方式/准则/评价对象”的学术反诘，但**不是**已经独立否定Kahn2026的特殊W理论，更不是康德1785初版原图。
+
+
+### K-PRI-35｜AA4:394、398、399–401：康德明示“行动的价值在准则根据”，并非任意动作价值传递公理（原典回读）
+
+- **本轮确实重读**：[AA4:394.13–28](https://korpora.org/kant/aa04/394.html)明确好意志不由目的成功、现实效用成立，且“虽全力采取可控措施而失败”不抹消善良意志价值；**“成功/失败”不是“行为客观是否违义”的同义变量**。[AA4:398.01–07、13–20](https://korpora.org/kant/aa04/398.html)显示有W的生命保存其`Maxime`有道德内容，且富同情的合义行动未必获`wahrer sittlicher Werth`。
+- **严格主体句法**：[AA4:399.35–37](https://korpora.org/kant/aa04/399.html)说`eine Handlung aus Pflicht hat ihren moralischen Werth`，所述W属于**出于义务的行动**，且价值`in der Maxime`；[AA4:400.01–16](https://korpora.org/kant/aa04/400.html)继续说W在`Prinzip des Wollens`而非效果/目的，要求形式先验意志原则真实决定；[AA4:401.03–16](https://korpora.org/kant/aa04/401.html)再说行动之价值及在主体本人出现的特别善。**401只作邻文控制，不计393–400首批分母**。
+- **从原典做出的新研究纠错**：以前`BK3_OBJECT`太笼统说“原典根本没解释准则的价值如何转移到行动”。**一般的行动作为准则实施而获得特别W，康德已经明示**，故可关闭`BK3_OBJECT_GENERAL`的纯文本归属提问；**不能**因此宣布Kahn2026二级许可准则也落在`aus Pflicht`中。真正开放的是`BK3_SCOPE_SECONDARY`（许可过滤是否为出于义务）与`BK3_ACTION_TOKEN`（整体计划与无关微动作的实例化），以及Reath2006`RETROSPECTIVE/PROSPECTIVE`分开。
+- **版本与阅读等级**：全部是学院版AA在线**数字德文转录D1**，并未新看1785首版原印图。**AA4:399显式`sondern in der Maxime`已由本项目旧证据在1786版印13页单侧目视，1785对应缺字只由D1转录支持、仍无1785原印图**。不能把1786显式措辞倒灌进1785版译注；400的`Prinzip des Wollens`提供仍待版别核验的独立转录锚。Reath2006 ch3此前已有K-SEC-60正式HTML全文阅读登记，本次只利用Oxford当前可搜索文本中“回顾性价值/前瞻性行动规范”段落，不另立一个假“新论文”来源。详见[新论证](../05-audit/BK3-OBJECT-ACTION-QUA-MAXIM-AA399-401-VERSION-SENSITIVE-REASSESSMENT.md)。
