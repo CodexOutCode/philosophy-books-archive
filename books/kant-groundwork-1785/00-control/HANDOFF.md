@@ -1,5 +1,15 @@
 # 接手说明｜当前阶段
 
+## 2026-10-30 最新断点｜AA4:400`ihm`指Wille，非行动；Velleman2012一手作者稿PDF真实页图已核
+
+- **真正一手康德语法成果**：[完整原典和学者反方审计](../05-audit/AA4-400-DA-IHM-FORMAL-MATERIAL-DETERMINATION-VELLEMAN-2012.md)，其中直接核[AA4:400.10–16/19–33](https://korpora.org/kant/aa04/400.html)：**`der Wille`→阳性`er`与格`ihm`**决定“质料原则被抽去”的对象是**意志**；`wenn eine Handlung aus Pflicht geschieht`是条件，不可以误推所有合规动作；`da`说明因由，不是先消灭全部感情的时间程序。**同页400.19–21明确允许对行动效果有`Neigung`，而400.25–33又要求在真正出于义务的选择中排开倾向决定影响**；区别`MATERIAL_OBJECT_DESIRED`、`MATERIAL_REASON_SELECTING_PERMITTED_END`、`FORMAL_LAW_DETERMINING_WILL`。不得削弱原文`alles`为只排除“违法欲望”。
+- **新增真正学者原稿及图证**：[J. David Velleman, “Reading Kant's Groundwork,” NYU大学馆藏31页作者稿PDF](https://archive.nyu.edu/bitstream/2451/34648/2/Velleman_Kants_Groundwork.pdf)，本轮读正文、**真实截图目视零基3/6/9/12（作者稿排版4/7/10/13）**；该作品正式已收George Sher ed. *Ethics: Essential Readings in Moral Theory* (Routledge2012), ch30 pp343–359，但**NYU稿不是终刊页图，未作版本逐字对校**。Velleman提出`E`——欲望虽在场，它是否有被**有效原则认可**作为足够行动理由，和`P/R/G`三分不同；他对“义务是未获认可欲望以外的唯一决定根据”较严格，**不是在回应2026Kahn**，也不自动裁判Kahn/Wood/Herman的W。
+- **新交付已真实提交**：[AA4:400原创中文语法翻译候选](../02-annotations/pilot/KG-P002-AA400-DA-IHM-SYNTAX-TRANSLATION-CARD.md)、[哲学审计](../05-audit/AA4-400-DA-IHM-FORMAL-MATERIAL-DETERMINATION-VELLEMAN-2012.md)、[九案例机器比较v1.4](../03-comparisons/KG-P002-BK3-VALUATION-COMPARISON.json)（不为增加数字造无用案例）、[BK3论文正文第十一节](../02-annotations/pilot/KG-P002-BK3-VALUE-TRANSMISSION-MANUSCRIPT.md)、P002主注、旧BK3_SCOPE审计、来源K-SEC-66、TODO和验收日志。**Kleingeld2025原正式24页全文以前已审，不把本轮Oxford搜索摘录当新发现**。
+- **真正下个窄审题**：若对整个计划`R=true`且法则最终有否决权，但“为什么选择这次访友”仍由友情决定，这种材料理由算不算`der Wille`中被“全部抽去”的原则？应在同一张证据表检验AA4:398孤立同情、400.19想要行动结果、400.29–33排倾向与401.11–16法则表象为决定根据，并向Kahn高阶计划与Herman/Velleman狭义解释分别追问最强反论证。**还需1785原印目标页/AA399异文与V008双版印80视觉取证**，不得因AA在线D1升级。
+- **约束**：主AA393–400/P002397–400分母不扩；七义务四轮作者侧7/7、4/7、3/7、2/7，独立哲学**0/7**；PR38仍Draft、未合并，无Actions/CI，断点自主接续。
+
+
+
 ## 2026-10-30 最新断点｜Kahn真正“必要许可理由”≠康德AA4:400对这项行动的“形式决定根据”
 
 - **最新实质成品**：[BK3_SCOPE最强正反论证](../05-audit/BK3-SCOPE-SECONDARY-NECESSARY-REASON-VS-DETERMINING-GROUND-AA400.md)，直接核[AA4:390.04–08](https://korpora.org/kant/aa04/390.html)“合乎法则 vs 为了法则”、[AA4:398.08–27](https://korpora.org/kant/aa04/398.html)“倾向行善与特别W”、[AA4:399.35–400.16/25–33](https://korpora.org/kant/aa04/400.html)“出于义务时质料原则已抽离、形式法则决定意志/排除倾向作用”、[AA4:401.11–16](https://korpora.org/kant/aa04/401.html)“法则表象决定根据（邻文）”。都是**学院版在线德文数字转录D1，非1785原印图片**。本轮又读[Kahn2026正式Wiley原作者§1、§3、注11/54](https://onlinelibrary.wiley.com/doi/10.1111/phin.70036)；其`SECONDARY`许可必须作为该次行为**准则中的必要理由**，不是“行为客观允许→自动W”。注54坦承即使康德原来没主张二级W也认为**康德应当**主张；所以历史解释与现代修订**必须分开**。
