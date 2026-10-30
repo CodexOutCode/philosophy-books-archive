@@ -634,7 +634,7 @@
 - Allen W. Wood, *Kantian Ethics*, Cambridge University Press，**书内版权与出版说明2008**，Chapter 2 “Moral Worth” 印24–42。[第三方公开原书排版PDF镜像](https://circuitdebater.org/w/images/4/49/Allen_W._Wood_-_Kantian_Ethics_%282007%29.pdf)，当前重定向文件名含2007，**不能取代书内2008出版资料**；[Cambridge官方书目/第二章摘要](https://www.cambridge.org/core/books/abs/kantian-ethics/moral-worth/0C6F080D0C93416F09F639851AEC583D)可核作者书籍与章题。
 - **本轮一手实读层级**：完整PDF362数字页只针对第二章查阅，**实际目视PDF零基45、46、49、51、52、53、59、60**，对应印**26、27、30、32、33、34、40、41**；其余作者正文仅部分检索复核，未声称整书或第二章逐行核完。**只存概述/页码，不向仓库搬运享有版权的整书内容**。
 - **强一手证据**：印26–27 Wood以必要理性自我约束解释《奠基》第一部分的特殊`aus Pflicht`，并否定这些示例在处理Henson式“两个实际动机各充分”的判别；印27用AA4:398 `Lob und Aufmunterung aber nicht Hochschätzung`区分一般可赞许与特殊W；印30反对为刷道德价值而故意制造逆境；印32–33明确**善良意志可真实存在却没有这批行动的特殊道德价值**；印40–41把理性本性尊严置于善良意志与第一部分特殊W之上，更反对把“价值最大化”当伦理根本。这与Kahn2026关于**好意志的价值直接传递给每次二级动机许可行为**及第一部分核心地位形成实质分歧，不把某一学说冒充康德本人定论。
-- [专审](../05-audit/WOOD-2008-SWARUP-2025-KAHN-2026-GOOD-WILL-ACTION-WORTH-BRIDGE.md)；1985/1786原版书影证据无升级。
+- [专审](../05-audit/WOOD-2008-SWARUP-2025-KAHN-2026-GOOD-WILL-ACTION-WORTH-BRIDGE.md)；1785/1786原版书影证据无升级。
 
 ### K-SEC-57｜Shruta Swarup 2025：义务/情感的“能行动”与“能召唤动机”区分（Wiley正式全文）
 
