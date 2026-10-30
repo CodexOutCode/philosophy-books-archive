@@ -19,6 +19,10 @@
 
 已对[前次反事实10案例模型](../03-comparisons/BK3-COUNTERFACTUAL-BASING-EVIDENCE-PROTOCOL-2026.json)**原位升至v1.1而非扩增案例**：E03从「原因变化」降到「二阶类别评价未证，完整Keeling归属未证」，E05从「两个否决存在」严格分离“设定为真”和“从单一but-for测试推知为真”。[原典与现代论证勘误](../05-audit/BK3-NECESSARY-REASON-AND-SECOND-ORDER-HYBRID-CORRECTION-2026.md)补充Kahn必要理由三个未定行为个体化对象，`validate_bk3_counterfactual_basing.py`阻止不当提级。下一研究按第十七节审`K-DEED / K-ACTION-QUA-MAXIM / K-END-WITHIN-PLAN`的可观测性、Herman1993重印正文边界；不要以统计突变或文本同一性代替哲学审查。**BK3_C5/C6 OPEN、七义务独立0/7、1785初版和V008双边D3未核；不跑CI/Actions、不扩AA393–400试验、不Ready/merge。**
 
+## 2026-10-31 同一受评行动三方判准｜正文、机读、校验已交付；理论桥仍待证
+
+本批[三方审计](../05-audit/BK3-SAME-ACTION-UNIT-TRIPLE-VALUATION-KAHN-HERMAN-KANT-2026.md)按`ACTION_AS_WILLED`固定同一行动单元ID，锁定客观合义`C`、规范地位`REQUIRED/MERELY_PERMITTED`、真实主/次义务动机、Kahn`W_K`、Herman`W_H`、AA4:400形式决定原则**六项互不偷换**。U01同一仅许可探访、客观C真、真实友情及义务限界给**Kahn条件性W而Herman无其严格W**，这才是双方真正的哲学分歧；U03双方条件性趋同，U05因C和规范模式未查只能UNDETERMINED。新增主论文**第十九节**及可直接作为P002译注的谨慎解释段；原JSON [v1.3](../03-comparisons/BK3-COUNTERFACTUAL-BASING-EVIDENCE-PROTOCOL-2026.json)只补五条**配对裁断**，旧E01–10/A01–04不变；离线校验器进一步阻止跨学说换action_id、C与REQUIRED混同、许可决定给探访继承W等。来源登记K-SEC-71同源增量定位，不虚建新阅读等级。**下一自然工作**：对U01进行Kahn「义务限制体现善良意志→整项探访特殊W」价值桥的最强反方/回应，独立规范测试C，继续保留Isserow多元W反方。严义解释桥`BK3_C1`、`BK3_SCOPE_SECONDARY`，及`BK3_C5/C6`均OPEN；七义务哲学独验0/7，1785版初印与V008双版视觉D3未核；Draft PR38不合并、不跑Actions/CI。
+
 |编号/优先级|问题与依赖|产物与验收|状态/证据/下一步|
 |---|---|---|---|
 |KG-00 P0|确定项目范围、目录、治理规则；继承《乌合之众》方法但不复制其分母|章程、目录、状态规则清楚；PR 通过审查|待发布；初始计划 PR #38，仍为 Draft|
