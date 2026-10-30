@@ -1,0 +1,20 @@
+# R01-E 资料访问和校验上限（2026-10-30）
+
+- **S136**：In PDF textual layer, p398 Philosophical Liberalism says 'licensed for printing in 1689', p406 Locke Political Philosophy says 'wrote his two Treatises' in 1689–90; attempted PDF p406 screenshot timed out。**可用**：Two distinct book passages and Russell's use of 'wrote' versus 'licensed and published'; direct internal same-book comparison。**不能声称**：Not verified 1945 first-edition page image, original pagination, or visually collated PDF; OCR and edition status remain unsettled。
+- **S137**：Two Treatises Preface in a 1763/1764 reprint represented by Project Gutenberg; explicit support for King William and political consent; editorial note about authorial corrections。**可用**：Locke's publication-facing political justification for William and public liberty, distinct from original draft date。**不能声称**：Not first 1689 printing, complete textual variants, or an explicit date when each chapter was drafted。
+- **S138**：Mark Goldie, Writing and Publishing the Two Treatises of Government, The Political Thought of John Locke: New Perspectives, published June 16 2026, pp83–108, online abstract only; direct open redirected and failed。**可用**：Early composition accepted; publication and Revolution Allegiance Controversy also carry independent authorial intention; publisher Churchill and licenser Fraser named。**不能声称**：Not read the paid chapter's archival argument, complete footnotes, or manuscript reconstructions; no claims of finished peer validation。
+- **S139**：2025 James Tyrrell, John Locke, and Patriarcha non Monarcha (1681), indexed extract on Locke First Treatise I §124 and Tyrrell's June 1681 work, and dating terminus a quo。**可用**：Precisely locatable internal textual clue for 1681-or-later stages of First Treatise; deeper exclusion-crisis context。**不能声称**：Not full 2025 article read or exact composition of every Two Treatises chapter proven; source is an indexed excerpt。
+- **S140**：SEP Locke revised July 7 2022 §4, Shaftesbury Exclusion crisis, composition around 1681 and publication 1689。**可用**：Broad period of early 1680s drafting against later revolutionary public use。**不能声称**：Not a first-hand examination of Locke's manuscript or precise date of every paragraph。
+- **S141**：Patricia Springborg, Astell Locke and the Highway Man: A Test Case, accessible summary: written 1681–83, published 1689 title-page dated 1690, Locke anonymously published and acknowledged in will codicil。**可用**：Distinction of drafting, first public appearance, title-page year, acknowledgement。**不能声称**：Not full chapter text nor hands-on bibliographic collation of first printed copy。
+- **S142**：Charles D. Tarlton 'The Rulers now on Earth', Historical Journal 28(2) (1985) 279–298, publisher abstract/extract。**可用**：Earlier redating to Exclusion does not dissolve the necessity to interpret relationship between 1688 revolution and 1689 publication。**不能声称**：Not full article argument or its evidentiary examples, no direct original 1689 copy。
+- **S143**：David Wootton 'John Locke and Richard Ashcraft's Revolutionary Politics', Political Studies 40(1) 1992 79–98, publisher abstract。**可用**：Distinct argument that Locke's revolutionary role can be accepted but his social radicalism should not be overstated。**不能声称**：Not complete historical proof or full 1992 review read。
+- **S144**：Internet Encyclopedia of Philosophy Locke Political Philosophy §5 on Laslett's c1679 versus Ashcraft's 1680–82 composition hypotheses。**可用**：The precise year of first drafts remains debated; never convert approximate window to single certified year。**不能声称**：Not scholarly primary manuscript or definitive exact composition date。
+
+
+**S136** PDF全文文本层可以搜索Russell自己将1690附近视为“写作”的句子，以及前章“1689印刷许可”的句子，但web PDF截图 p406超时。已发起截图核验，**未成功得到可用图像，不能标‘视觉校读已完成’**。
+
+**S137** 原作者序言虽可直接读到，但在1763/1764后出编辑本；后出编辑本关于原三版校勘和晚年订正的编辑说明，属于后世编辑自述，**不是原作者1689年书札**。
+
+**S138、S139、S143** 实际只读学术搜索摘要/公开引言；其中Goldie2026和Tyrrell2025的付费正文无法通过当次页面访问。必须将“摘要中的主张”与“全文档案论证”隔离。
+
+**伦理与来源界线**：只写原创中文摘要和原典位置，不上传整本版权书或付费论文；不从出版商摘要伪称取得全文。不使用GitHub Actions/CI，研究卡未独审仍为provisional。

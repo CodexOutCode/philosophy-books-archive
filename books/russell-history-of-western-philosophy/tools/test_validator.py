@@ -589,5 +589,36 @@ class ValidatorTests(unittest.TestCase):
 
 
 
+    def test_r01e_denies_full_paid_goldie(self):
+        with tempfile.TemporaryDirectory() as folder:
+            repo=Path(folder)/"repo"
+            shutil.copytree(ROOT,repo,ignore=shutil.ignore_patterns(".git","__pycache__"))
+            p=repo/"05-audit/R01E-ASSERTION-LEDGER.json"
+            doc=json.loads(p.read_text(encoding="utf-8"))
+            doc["goldie_2026_full_chapter_read"]=True
+            p.write_text(json.dumps(doc,ensure_ascii=False),encoding="utf-8")
+            self.assertTrue(any("R01E unsupported source promotion" in e for e in validate(repo)))
+
+    def test_r01e_rejects_missing_russell_witness(self):
+        with tempfile.TemporaryDirectory() as folder:
+            repo=Path(folder)/"repo"
+            shutil.copytree(ROOT,repo,ignore=shutil.ignore_patterns(".git","__pycache__"))
+            p=repo/"02-annotations/R01-locke-chronology-claims.json"
+            doc=json.loads(p.read_text(encoding="utf-8"))
+            doc["claims"][0]["source_ids"].remove("S136")
+            p.write_text(json.dumps(doc,ensure_ascii=False),encoding="utf-8")
+            self.assertTrue(any("R01E missing Russell/new source" in e for e in validate(repo)))
+
+    def test_r01e_ledger_mismatch_rejected(self):
+        with tempfile.TemporaryDirectory() as folder:
+            repo=Path(folder)/"repo"
+            shutil.copytree(ROOT,repo,ignore=shutil.ignore_patterns(".git","__pycache__"))
+            p=repo/"05-audit/R01E-ASSERTION-LEDGER.json"
+            doc=json.loads(p.read_text(encoding="utf-8"))
+            doc["items"].pop()
+            p.write_text(json.dumps(doc,ensure_ascii=False),encoding="utf-8")
+            self.assertTrue(any("R01E 1:1 ledger mismatch" in e for e in validate(repo)))
+
+
 if __name__ == "__main__":
     unittest.main()

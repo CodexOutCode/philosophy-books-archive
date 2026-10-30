@@ -1,0 +1,144 @@
+{
+  "schema_version": "0.1",
+  "batch": "R01-E",
+  "scope": "Locke Two Treatises composition versus anonymous political publication and afterlives, correction to R01C-C04 chronology",
+  "russell_witness": "S136 searchable PDF text, screenshot failed, not 1945 first-print facsimile",
+  "only_original_primary_preface_in_later_edition": true,
+  "new_2026_history_only_abstract": true,
+  "conclusions_provisional": true,
+  "claims": [
+    {
+      "id": "R01E-C01",
+      "focus": "罗素同书两处：1689年‘许可印刷’与1689–90年‘撰写’不能同时视为同一事件",
+      "russell_anchor": "S136 PDF text pp398/406; S124 Chapter XIV opening",
+      "locke_anchor": "S137 Two Treatises preface; S140 §4",
+      "historical_claim": "《哲学自由主义》段核书获1689印刷许可，《洛克的政治哲学》开头却写1689–90间‘wrote’；两者一为出版、一为写作，不能合并。",
+      "positive_reading": "罗素对光荣革命后出版和思想被采纳的描述是真实重要线索，其关心的社会政治反馈符合前言自设任务。",
+      "correction": "出版日期支持政治影响，不证明原理论证何时草拟；早期排斥危机研究为主稿早于1688提供反证。",
+      "limits": "S136文本是后世PDF的可提取文本，截图尝试超时，未检查原版；不宣称已直接查Russell1945一印。",
+      "revision_trigger": "寻找Russell1945实体首印相应两段、版本变体和同代Locke馆藏影印，确认‘wrote’有无印刷误差。",
+      "source_ids": [
+        "S124",
+        "S136",
+        "S137",
+        "S140"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01E-C02",
+      "focus": "洛克序言是出版阶段的第一手证据：为威廉三世和人民同意辩护",
+      "russell_anchor": "S136 historical placement of 1688 and subsequent Treatises; S124 author claim",
+      "locke_anchor": "S137 Two Treatises Preface through a later editor's text",
+      "historical_claim": "洛克在序言直接自述要为威廉的统治建立以人民同意为核心的理由，并辩护英格兰人的政治行为。",
+      "positive_reading": "对1689出版意图进行独立史学研究，是对Russell所强调政治实际影响的积极保存，而不是把早写成时间线当作唯一结论。",
+      "correction": "序言说出版时的公开意图，不能逆推全部正文在革命后才构思；二者可能跨越不同政治阶段。",
+      "limits": "Gutenberg文献所据较晚1763/1764编辑本，并非第一页1689原版影印；序言后续可能有文字更新须校。",
+      "revision_trigger": "找1690题名页/1689印行本序言实页及手稿，比较修订层次。",
+      "source_ids": [
+        "S136",
+        "S137",
+        "S141",
+        "S138"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01E-C03",
+      "focus": "《第一篇》§124与1681 Tyrrell文本：写作定年须根据书内可定位的文本接触",
+      "russell_anchor": "S124 Locke's Political Philosophy Filmer discussion",
+      "locke_anchor": "S139 2025 Tyrrell excerpt; S140 SEP chronology; S144 Laslett/Ashcraft distinction",
+      "historical_claim": "关于James Tyrrell 1681年著述的《第一篇》§124定位，提供先于该著作时不可能引用的内部年代线索，是排斥危机语境研究的一项证据。",
+      "positive_reading": "Russell准确抓住Filmer为论敌；研究者可以进一步从反Filmer著述网络复原写作的政治动力。",
+      "correction": "若正文材料涉及1681年前后出版的论敌，‘全部写成于1689–90’与文本内部证据和学术年表难兼容。",
+      "limits": "2025文章本轮只核搜索节录，§124与Tyrrell页源尚未亲自对照完整1681印本；内部文本日期提供下界不自动证明整书在1681完成。",
+      "revision_trigger": "实际核First Treatise §124完整原文，找到Patriarcha non Monarcha 1681印本页，判定各段的改写层级。",
+      "source_ids": [
+        "S124",
+        "S139",
+        "S140",
+        "S144"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01E-C04",
+      "focus": "早期写作窗口不是唯一1681：Laslett与Ashcraft对细节存在分歧",
+      "russell_anchor": "S136 Russell late dating compared with S129 preexisting SEP",
+      "locke_anchor": "S144 IEP, S141 Cambridge book summary, S140 SEP",
+      "historical_claim": "Laslett依据文本来源提出1679起始的可能；Ashcraft倾向1680–82，其他研究常表述1681–83。",
+      "positive_reading": "研究者不应为纠错而制造反向虚假精确；用‘约1680年前后、排斥危机’描述比说‘精确写于1681’更谨慎。",
+      "correction": "把成文年代唯一钉在1689–90过迟，但不能把所有章节、校订都强制钉在同一早期年份。",
+      "limits": "本轮只直接阅读学术摘要和百科研究，不代表审完Laslett1960/1988校本手稿论证。",
+      "revision_trigger": "取得Laslett编辑导论完整写作年代分析与Ashcraft证据，建立《第一篇》《第二篇》各节不同定年。",
+      "source_ids": [
+        "S136",
+        "S140",
+        "S141",
+        "S144"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01E-C05",
+      "focus": "2026 Goldie：不能用写作时的‘反排斥危机王权’替代出版时的革命效力",
+      "russell_anchor": "S136 Book III 'Philosophical Liberalism' and Locke Political Philosophy",
+      "locke_anchor": "S138 Goldie2026 abstract; S142 Tarlton1985 abstract; S137 Locke Preface",
+      "historical_claim": "Mark Goldie在2026年研究摘要中接受早期写作定年，同时主张重视1689出版政治与校本晚年修订；另列出版商Awnsham Churchill和新闻许可官James Fraser作为历史参与者。",
+      "positive_reading": "这正强化Russell的史学方法长处：哲学著作是政治实践的一环，出版机构与受众变化也属于思想史因果机制。",
+      "correction": "作者‘写作时意图’与‘出版时意图’、后世读者解释不能从一份草稿形成时间机械推出。",
+      "limits": "Goldie2026只有付费章节摘要可读，不能声称阅读了正文档案证据或全部论证；Tarlton只读节录。",
+      "revision_trigger": "取得完整Goldie2026论文合法正文并核Churchill/Fraser同期书信与书籍许可证，复核1689出版过程。",
+      "source_ids": [
+        "S136",
+        "S137",
+        "S138",
+        "S142"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01E-C06",
+      "focus": "出版日期和题名页上的1690：书目层级可制造表面冲突",
+      "russell_anchor": "S136 text of 1689 printing licence and Chapter XIV 1689–90 dating",
+      "locke_anchor": "S141 Springborg extract, S137 later editor reprint note, S140 SEP",
+      "historical_claim": "《政府论两篇》1689年实际出现，某些首版题名页标1690；18世纪编辑本还有1763/1764的再版、说明与晚年订正文献。",
+      "positive_reading": "罗素把1690附近与著作联系起来并非凭空杜撰：出版年、标题年、许可年确实可能混杂，通史此类错误应分书目层级校核。",
+      "correction": "题名页年份、印刷许可、上市时间、首次草拟和著者后修改是五类不同事件；解释混淆的可能原因不等于免除‘wrote’词的史实错误。",
+      "limits": "没有亲看1689/1690首版题名页；Gutenberg在1763/64版本元信息中亦有不一致，不能以现代电子标题作为定年终证。",
+      "revision_trigger": "核ESTC/馆藏1690题名页原版影印、不同state和印行日期，再重审Russell引用所据版本。",
+      "source_ids": [
+        "S136",
+        "S137",
+        "S141",
+        "S140"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01E-C07",
+      "focus": "洛克革命性与社会激进性不是同一结论：避免纠正年代后又过度归因",
+      "russell_anchor": "S124 Russell Filmer / property / consent long-run influence",
+      "locke_anchor": "S143 Wootton1992 abstract; S138 Goldie2026 abstract; S137 Locke preface",
+      "historical_claim": "Wootton在1992研究摘要承认Locke参与革命政治背景，但反对把其反王权活动提升为所有社会政策上的激进平等立场。",
+      "positive_reading": "Russell抓住政治自由主义和产权限制国家权力的重要影响，研究不应因一项错年而推翻这些内容。",
+      "correction": "支持革命、反对君权神授、支持人民同意三者也不自动意味着全面现代平等主义；需要分议题判断。",
+      "limits": "Wootton文章本轮只有出版社摘要、不是全文读完；Locke作为自由主义‘奠基者’的后世影响更需独立接受史。",
+      "revision_trigger": "核Locke的财产/选举权/殖民地相关一手文本、Wootton全文、Russell对于革命/商业利益具体句。",
+      "source_ids": [
+        "S124",
+        "S137",
+        "S138",
+        "S143"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    }
+  ]
+}

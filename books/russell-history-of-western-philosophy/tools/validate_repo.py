@@ -675,6 +675,49 @@ def validate(root: Path = ROOT) -> list[str]:
                 if set(e.get("source_ids",[])) != set(by_id.get(k,{}).get("source_ids",[])):
                     errors.append(f"R01D evidence mapping drift: {k}")
 
+    # R01-E: Locke composition chronology, publication preface and modern abstracts are distinct witness layers.
+    r01e_path = root / "02-annotations/R01-locke-chronology-claims.json"
+    r01e_ledger = root / "05-audit/R01E-ASSERTION-LEDGER.json"
+    if r01e_path.is_file():
+        doc = read_json(r01e_path)
+        r01e_rows = doc.get("claims", [])
+        r01e_ids = [x.get("id") for x in r01e_rows]
+        if not r01e_rows or len(r01e_ids) != len(set(r01e_ids)):
+            errors.append("R01E missing or duplicate cards")
+        if doc.get("new_2026_history_only_abstract") is not True or doc.get("only_original_primary_preface_in_later_edition") is not True or doc.get("conclusions_provisional") is not True:
+            errors.append("R01E misreported evidence layer")
+        for rec in r01e_rows:
+            key = rec.get("id")
+            if not isinstance(key,str) or not re.fullmatch(r"R01E-C[0-9]{2}", key):
+                errors.append(f"R01E invalid ID: {key}")
+            if rec.get("status") != "provisional" or rec.get("independent_review") is not False:
+                errors.append(f"R01E false verification: {key}")
+            ids = rec.get("source_ids", [])
+            if "S136" not in ids or not set(ids).issubset(source_ids):
+                errors.append(f"R01E missing Russell/new source: {key}")
+            for fld in ("focus","russell_anchor","locke_anchor","historical_claim","positive_reading","correction","limits","revision_trigger"):
+                if not rec.get(fld):
+                    errors.append(f"R01E missing {fld}: {key}")
+        if not r01e_ledger.is_file():
+            errors.append("R01E evidence ledger absent")
+        else:
+            audit = read_json(r01e_ledger)
+            entries = audit.get("items", [])
+            names = [x.get("id") for x in entries]
+            if len(names) != len(set(names)) or set(names) != set(r01e_ids):
+                errors.append("R01E 1:1 ledger mismatch")
+            for fld in ("russell_first_print_visually_collated","locke_1689_original_titlepage_collated",
+                        "goldie_2026_full_chapter_read","tyrrell_2025_full_article_read","independent_review"):
+                if audit.get(fld) is not False:
+                    errors.append(f"R01E unsupported source promotion: {fld}")
+            by_id = {rec.get("id"):rec for rec in r01e_rows}
+            for rec in entries:
+                k = rec.get("id")
+                if rec.get("status") != "provisional" or rec.get("original_print_collated") is not False or rec.get("independent_review") is not False:
+                    errors.append(f"R01E unaudited promotion: {k}")
+                if set(rec.get("source_ids", [])) != set(by_id.get(k,{}).get("source_ids",[])):
+                    errors.append(f"R01E ledger provenance drift: {k}")
+
     for md in root.rglob("*.md"):
         if ".git" in md.parts:
             continue
