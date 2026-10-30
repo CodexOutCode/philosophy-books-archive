@@ -1,5 +1,12 @@
 # 验收与修订日志
 
+## 2026-10-30｜交付BK3可用论文段+机读多价值案例，纠正“原作者完全没写桥”误述
+
+- **新确证的作者原文**：[Kahn2026 Wiley正式全文§1、§3](https://onlinelibrary.wiley.com/doi/full/10.1111/phin.70036)明言“出于义务的原则表现好意志，行动价值派生于其无条件善”，故之前把`BK3`写成“缺失桥”过于省略，应修成“桥确由Kahn提出，但从**许可约束的准则一面**到**整体行为的严格特殊W**的覆盖范围、对象对应及历史文本充分性尚需证明”。已实际写[论文正文](../02-annotations/pilot/KG-P002-BK3-VALUE-TRANSMISSION-MANUSCRIPT.md)与[案例机读矩阵](../03-comparisons/KG-P002-BK3-VALUATION-COMPARISON.json)，并把修正落实到旧审计与比较文件。
+- **新研究来源**：Eichhorn, “Qualities of Will and Ambivalent Moral Worth,” *Philosophical Quarterly* **76(1)(2026):110–126**，**2024-06-24提前在线**；已直接检索取得出版商**§I–VI多个实质正文片段**与`Balance/Ambivalence`、Robin Hood/Carl/Idris案例，**正式HTML open经CDN跳转失败、没有目视PDF或宣称全篇逐页审读**。其`PW/BW`为回应性赞责价值，不等于康德1785特别W；用于**评价对象分拆而非Kahn逻辑反证**。Kleingeld2025正式24页全文是本项目原已核旧资料，本次只交叉引用，不重复登记为新获材料；登记K-SEC-64。
+- **本轮作者侧静态检查**：比较JSON成功用JS解析，五案例ID唯一；其“作者论证/数据结构通过”**不构成**实际多代理哲学独立审核或Github Actions/CI。依旧P002 AA4:397–400、原七证明义务四轮作者侧7/7、4/7、3/7、2/7、**独立0/7**；1785双版图像和V008未升级，PR#38保留Draft、未合并，没有运行CI。
+
+
 ## 2026-10-30｜用AA4:407与Mandle2024把“实际动机不可见”设为所有P002情境的强制证据界限
 
 - **直接原典文本**：本轮阅读康德学院版德文[AA4:406.05–25](https://korpora.org/kant/aa04/406.html)、[407.01–16](https://korpora.org/kant/aa04/407.html)，后期[AA6:63.09–21](https://korpora.org/kant/aa06/063.html)及[AA6:392.20–34](https://korpora.org/kant/aa06/392.html)。第一部分主试验仍AA393–400；跨段AA406–407与后著AA6**不新增样本完成页数或1785原版D3**。
