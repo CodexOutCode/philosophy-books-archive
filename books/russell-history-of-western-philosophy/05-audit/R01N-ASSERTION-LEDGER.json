@@ -1,0 +1,129 @@
+{
+  "batch": "R01-N",
+  "date": "2026-10-31",
+  "candidate_count": 9,
+  "status": "provisional",
+  "source_ids_added": [
+    "S195",
+    "S196",
+    "S197",
+    "S198",
+    "S199",
+    "S200",
+    "S201",
+    "S202",
+    "S203",
+    "S204"
+  ],
+  "anonymous_1705_modern_full_transcript_read": true,
+  "leslie_1703_original_print_text_read": false,
+  "montesquieu_1772_fr_XI6_text_read": true,
+  "montesquieu_1748_original_XI6_page_image_read": false,
+  "ens_scholarly_pdf_screenshot_attempt_failed": true,
+  "madison_1787_july21_edited_transcript_read": true,
+  "madison_original_handwritten_manuscript_image_read": false,
+  "russell_1945_first_print_image_read": false,
+  "github_actions_or_ci_run": false,
+  "independent_review": false,
+  "items": [
+    {
+      "id": "R01N-C01",
+      "status": "provisional",
+      "source_ids": [
+        "S195",
+        "S196",
+        "S177"
+      ],
+      "primary_print_image_checked": false,
+      "independent_review": false
+    },
+    {
+      "id": "R01N-C02",
+      "status": "provisional",
+      "source_ids": [
+        "S195",
+        "S197"
+      ],
+      "primary_print_image_checked": false,
+      "independent_review": false
+    },
+    {
+      "id": "R01N-C03",
+      "status": "provisional",
+      "source_ids": [
+        "S195",
+        "S197"
+      ],
+      "primary_print_image_checked": false,
+      "independent_review": false
+    },
+    {
+      "id": "R01N-C04",
+      "status": "provisional",
+      "source_ids": [
+        "S195",
+        "S180",
+        "S197"
+      ],
+      "primary_print_image_checked": false,
+      "independent_review": false
+    },
+    {
+      "id": "R01N-C05",
+      "status": "provisional",
+      "source_ids": [
+        "S198",
+        "S199",
+        "S195",
+        "S196"
+      ],
+      "primary_print_image_checked": false,
+      "independent_review": false
+    },
+    {
+      "id": "R01N-C06",
+      "status": "provisional",
+      "source_ids": [
+        "S200",
+        "S201",
+        "S181"
+      ],
+      "primary_print_image_checked": false,
+      "independent_review": false
+    },
+    {
+      "id": "R01N-C07",
+      "status": "provisional",
+      "source_ids": [
+        "S202",
+        "S201"
+      ],
+      "primary_print_image_checked": false,
+      "independent_review": false
+    },
+    {
+      "id": "R01N-C08",
+      "status": "provisional",
+      "source_ids": [
+        "S203",
+        "S204",
+        "S192"
+      ],
+      "primary_print_image_checked": false,
+      "independent_review": false
+    },
+    {
+      "id": "R01N-C09",
+      "status": "provisional",
+      "source_ids": [
+        "S200",
+        "S203",
+        "S204",
+        "S192",
+        "S171"
+      ],
+      "primary_print_image_checked": false,
+      "independent_review": false
+    }
+  ]
+}

@@ -165,3 +165,13 @@ All exact access limits and next steps: [R01-K cards](../02-annotations/R01-k-wi
 - **S194**：NPS转载Jefferson致Henry Lee 1825书信摘录实际读到，多作者并列及否认单一抄袭；**不是1776同年写作材料**。
 
 更多详见[R01-M记录](../05-audit/R01M-ACCESS-LOG.md)。
+## R01-N（2026-10-31）匿名1705反洛克全文实读、Montesquieu XI.6与1787制宪会议
+
+- **S195（重大升级）**：匿名1705 *An Essay Upon Government*有Jonah Bennett现代整理**全文HTML实读**，指名Locke三命题与圣经谱系、继承、同意及英国宪政。编辑承认EEBO原始OCR修正与希腊语占位、原Michigan链接403；不是原印影页。
+- **S196/S197**：Grub Street目录核ESTC T94344；Locke《政府论·第一篇》**1824后编转录实读**§§16–17/31/47，与1705实质逐条对答。
+- **S198/S199**：Cambridge专业书目核Charles Leslie1703《New Association》Part II之3月25日补编；NLI搜索结果为Leslie1705第二版馆藏，本轮无二者原书页，因此不得把1705匿名本当Leslie。
+- **S200**：1772 Nourse法语《论法的精神》XI.6**直接通读**，审判权应由按需组成民众短期机构实行，不等于美国常设联邦司法机关。S201是1748 Geneva Barrillot第一印大PDF**目录**，未读该页图。
+- **S202**：ENS Lyon2012版刻史**3页PDF文本可得**，区分1748 Geneva原印和1749 Paris易混再版；PDF第2数字页截图超时，不能称视觉验页。
+- **S203/S204**：1787-07-21 Madison会议笔记ConSource**直接全文读过当日议案段与表决**，司法+行政共同复议3赞成/4反对/2分歧没有通过；6月4日第二编辑转录仅选读。没有亲核Madison LOC手迹原件。
+
+完成九张研究卡：[正文](../02-annotations/R01-n-argument.md)、[证据矩阵](../03-comparisons/R01N-PRIMARY-ARGUMENT-CROSSWALK.md)、[访问账](../05-audit/R01N-ACCESS-LOG.md)。均`provisional`。

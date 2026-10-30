@@ -1730,6 +1730,96 @@
       "read_scope": "Read Thomas Jefferson 8 May 1825 letter to Henry Lee as transcribed by US NPS: retrospectively says the Declaration expressed common American sentiments; lists Aristotle, Cicero, Locke and Sidney among sources, explicitly disclaims mere copying.",
       "supports": "Named author cites Locke and alternative classical/republican sources in retrospective account of 1776 political ideas.",
       "does_not_support": "Not a contemporary 1776 working draft's marginal citation, no proof of exclusive Locke dependence, not verification of precise drafting sequence."
+    },
+    {
+      "id": "S195",
+      "type": "1705 anonymous An Essay Upon Government full modern transcription",
+      "url": "https://jonahbennett.com/an-essay-upon-government-wherein-the-republican-schemes-revivd-by-mr-lock-dr-blackal-c-are-fairly-considerd-and-refuted/",
+      "access": "scoped_actual_read_with_explicit_original_print_limit",
+      "read_scope": "Directly read the modern edited full HTML from opening three propositions through Finis; specifically objection to Locke on Adam ruling without subjects, Psalm 115:16, Gen 3:16 queens, consent by individual act, paternal obedience, hereditary divine right, Magna Carta and Crown. Editor says normalized OCR from University Michigan EEBO/Google source and leaves Greek as non-Latin alphabet placeholders.",
+      "supports": "Actually observable anti-Locke contemporary argumentative text with distinct theological, inheritance and political-consent premises and named Locke objections.",
+      "does_not_support": "Not a photographed 1705 original, not independently checked original pagination, Greek or every editor normalization; original Michigan EEBO link returned 403."
+    },
+    {
+      "id": "S196",
+      "type": "1705 Grub Street ESTC bibliography anonymous Essay Upon Government",
+      "url": "https://www.grubstreetproject.net/people/3453/works/?order=year",
+      "access": "scoped_actual_read_with_explicit_original_print_limit",
+      "read_scope": "Read publisher George Sawbridge II print-history listing for anonymous An essay upon government London 1705, ESTC T94344, seller imprint and title.",
+      "supports": "Independent printed-book existence and edition identity supporting the editorial web transcription S195.",
+      "does_not_support": "Not another independently read textual witness or proof pamphlet author's identity."
+    },
+    {
+      "id": "S197",
+      "type": "Locke First Treatise 1824 edited transcript chapter and paragraphs",
+      "url": "https://nlnrac.org/earlymodern/locke/documents/first-treatise-of-government.html",
+      "access": "scoped_actual_read_with_explicit_original_print_limit",
+      "read_scope": "Directly read Book I §§16–17, 31, 46–47, selected 81, 98, 114–118 from online 1824 Works edition: subjects before sovereign, Psalm 115:16 common dominion, Mary/Elizabeth queen marriage counterexample, inheritance political authority objection.",
+      "supports": "Precise corresponding Locke target passages to 1705 polemic's numbered replies: the pamphlet takes on concrete propositions not merely anti-republican slogan.",
+      "does_not_support": "Not an original 1690/1689 first-print photographic copy, author final revision or exact spelling/collation of 1705 opponent's citations."
+    },
+    {
+      "id": "S198",
+      "type": "Cambridge Mary Astell specialist bibliography Leslie 1703 New Association II",
+      "url": "https://www.cambridge.org/core/books/abs/mary-astell/select-bibliography/86DB243563FE99472F99D2F139B3F59F",
+      "access": "scoped_actual_read_with_explicit_original_print_limit",
+      "read_scope": "Actual searchable publisher bibliographic bibliography entry for Charles Leslie 1703b The New Association Part II, Supplement dated March 25 1703 with original government vs republican and Whig schemes title, Folger BX.9180.L3.Cage.",
+      "supports": "A historically dated and precisely titled 1703 polemic locator, independent scholarly bibliography.",
+      "does_not_support": "Bibliography entry is NOT 1703 pamphlet prose or original-page inspection; cannot assign exact Locke quotation absent text."
+    },
+    {
+      "id": "S199",
+      "type": "National Library of Ireland bound Leslie tracts 1700–1712 catalog",
+      "url": "https://catalogue.nli.ie/Record/vtls000520701/HierarchyTree",
+      "access": "scoped_actual_read_with_explicit_original_print_limit",
+      "read_scope": "Web search-indexed NLI book catalog summary of a bound Charles Leslie tracts volume, includes 1705 second edition of New Association Part II, eight pamphlets plus later annotations; direct open returned 403.",
+      "supports": "Confirms version control matters: 1703 Part II vs 1705 second edition are not interchangeable printed states.",
+      "does_not_support": "No direct reading of 1703 original, 1705 printed words or handwritten annotations; a section is described as excised in this particular volume."
+    },
+    {
+      "id": "S200",
+      "type": "Montesquieu De l'esprit des lois XI.6 Nourse 1772 French transcription",
+      "url": "https://fr.wikisource.org/wiki/De_l%E2%80%99esprit_des_lois_%28%C3%A9d._Nourse%29/Livre_11",
+      "access": "scoped_actual_read_with_explicit_original_print_limit",
+      "read_scope": "Directly read Nourse London 1772 vol1 Book XI §IV–VI, printed VI starting p191, three powers, judicial branch, nonpermanent randomly selected people's tribunals, jury peers, limited executive, representation and legislative checking.",
+      "supports": "The actual French argument is much more than a modern textbook slogan of three separate permanent departments; specific judicial and representational design can be compared to Madison 1787.",
+      "does_not_support": "Not a 1748 first-edition photographic page or independent 1748 character-by-character verification; Wikisource status says text needs proofreading."
+    },
+    {
+      "id": "S201",
+      "type": "Montesquieu 1748 Geneva first edition volume 1 Gallica Commons scan catalog",
+      "url": "https://commons.wikimedia.org/wiki/File:Montesquieu,_De_l%27Esprit_des_loix_(1st_ed,_1748,_vol_1).pdf",
+      "access": "scoped_actual_read_with_explicit_original_print_limit",
+      "read_scope": "Read Commons metadata: Geneva Barrillot & Fils 1748 tome 1, Gallica/BnF source, 593 PDF images 127.92MB, two volumes. No target XI.6 page was inspected.",
+      "supports": "Identifies a physical first-edition scan witness for future original French text collation.",
+      "does_not_support": "Not 1748 actual XI.6 picture inspected, not original page index mapped, not screenshot verification."
+    },
+    {
+      "id": "S202",
+      "type": "ENS Lyon Montesquieu print historian 2012 note on 1748 vs 1749 states",
+      "url": "https://montesquieu.ens-lyon.fr/spip.php?id_article=916&page=article_pdf",
+      "access": "scoped_actual_read_with_explicit_original_print_limit",
+      "read_scope": "Web PDF extracted full 3-page French institute post dated Feb 14 2012; explains undated first Geneva 1748 printing and similar-looking Paris 1749 reprint, both with editorial errors; names separate Google Books physical copies. Web PDF screen page 1 attempted and timed out.",
+      "supports": "Material source criticism: a false 1749 first-print identification can corrupt an XI.6 textual history, version/year should be tied to a copy and imprint.",
+      "does_not_support": "PDF screenshot failed and no original 1748 page images checked; PDF text is scholar's institutional note not first-hand collation by this project."
+    },
+    {
+      "id": "S203",
+      "type": "Madison July 21 1787 Constitutional Convention notes ConSource transcription",
+      "url": "https://www.consource.org/document/james-madisons-notes-of-the-constitutional-convention-1787-7-21/",
+      "access": "scoped_actual_read_with_explicit_original_print_limit",
+      "read_scope": "Read July 21 original-note transcription in ConSource, citing Farrand Records vol2 pp73–83 and LOC original Madison papers mss31021x001; Wilson proposes Judiciary join Executive council of revision; Madison supports; Gerry/Strong counter mixing; vote 3 yea 4 nay 2 divided, 1 NJ not present; executive veto survives.",
+      "supports": "Specific and falsifiable convention design decision showing contest over institutional implementation and theory of distinct functions.",
+      "does_not_support": "No handwritten LOC original manuscript page image was accessed; ConSource transcription from later edited Farrand 1911 not 1787 stenographic verbatim."
+    },
+    {
+      "id": "S204",
+      "type": "Madison June 4 and July 21 1787 judicial review Teaching American History edited excerpts",
+      "url": "https://teachingamericanhistory.org/document/the-judiciary/",
+      "access": "scoped_actual_read_with_explicit_original_print_limit",
+      "read_scope": "Directly read June 4 debate and July 21 resumed discussion in edited Gordon Lloyd 2014 excerpt (also references August 15/Aug 27). June 4 Gerry/King challenge judges in Council of Revision, Wilson wants stronger check; July 21 Madison supports Wilson, opposition and vote.",
+      "supports": "Establishes same separation vs checks dilemma was deliberated more than once rather than abstract endorsement of a timeless three-branch blueprint.",
+      "does_not_support": "Edited selections not full convention manuscript diary, not independent actual textual source from S203, and not proof final operation of judicial review in practice."
     }
   ]
 }

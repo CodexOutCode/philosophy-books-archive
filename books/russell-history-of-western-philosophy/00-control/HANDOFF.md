@@ -1,23 +1,23 @@
-# 罗素《西方哲学史》断点接力（2026-10-31，R01-M完成）
+# 罗素《西方哲学史》工作交接：R01-N实证批次（2026-10-31）
 
-唯一仓库 `Urizums/edit-Philosophy-book-adaptation`；唯一工作分支 `research/russell-r00-r03-migration`；唯一更改范围 `books/russell-history-of-western-philosophy/`；[现有Draft PR #41](https://github.com/Urizums/edit-Philosophy-book-adaptation/pull/41)，不合并、不Ready。
+仓库：Urizums/edit-Philosophy-book-adaptation；分支：research/russell-r00-r03-migration；目录：books/russell-history-of-western-philosophy/；同一个[Draft PR #41](https://github.com/Urizums/edit-Philosophy-book-adaptation/pull/41)。不可新建第二个PR、不能Ready/合并。
 
-## 真正已完成/未完成
+## 已完成内容
 
-R00研究制度；R01共 **94张候选卡**（A7+B8+C9+D4+E7+F4+G8+H8+I6+J6+K7+L10+M10），并非94张独立审定。R02/R03/R04/R05/R06/R07原状态不改。
+R00独立研究架构；R01已积累 **103张候选卡**（A7+B8+C9+D4+E7+F4+G8+H8+I6+J6+K7+L10+M10+N9），都不是第三方独审通过。R02、R03、R04、R05、R06、R07的原状态保留。
 
-### R01-M本轮成品
+**R01-N比之前更强的证据：**
+1. 1705匿名《An Essay Upon Government》由Jonah Bennett现代整理为**全文HTML**，本批已实读整篇，含三大反洛克宗教君权原则及对Locke第一篇具体反论；目录来源ESTC T94344另核。但原1705纸页图**没有**读，编辑站的希腊字占位不能认为已校原语。千万别回退为‘1705只有书目’。
+2. 同时直接读Locke第一篇1824后出编辑文本 §§16–17（亚当无臣民）、31（诗115:16）、47（女王婚姻），与1705作者的同点逐一对答，证明1705不是只有政治口号。不能因此替任何一方宣布经文或逻辑获胜。
+3. 1703 Charles Leslie《New Association》第二部和3月25日政府补编在Cambridge书目有精确条目；NLI有1705第二版的汇编，**两份Leslie文本都未亲读**，不能误把1705匿名《论政府》写成Leslie作品。
+4. 实读Montesquieu 1772年Nourse法国原语《论法的精神》XI.6，确实主张临时召集平民审判机构，不等于美国Article III常设联邦法院；1748 Geneva Barrillot第一印大扫描已定位，**XI.6原版目标影页没看**。ENS官方书史研究区分1748 Geneva与1749 Paris假印本，PDF文本读了、截图超时。
+5. 1787年7月21日ConSource/Madison的会场记录直接可读：Wilson提出司法加入行政的法案复议院、Madison支持，Gerry等反对，投票3赞成/4反对/2分歧、NJ缺席；事前共同审议被否决，行政单独有条件否决保留。6月4日也曾争论。这是制宪者的真实选择，不是从Locke或Montesquieu一段直接推成。
 
-- 直接读1733英版Voltaire《英国书简》IX（政府）、X（贸易）、XIII（Locke）。只有XIII直接以Locke为主题，却谈认识论、灵魂、先天观念，不是《政府论》货币和财产权。IX/X的制度/贸易因果不能冒充Locke某段落直接输入法国。
-- 直接读1879 Garnier法文 XIII；有1734 BnF原版书目（假阿姆斯特丹/实际鲁昂印刷），但没看1734纸书页。Voltaire Foundation2020说明：一份更激进的Locke信稿因审查风险撤去、1736更改传播；本轮只读**编者说明**，未读手稿。
-- 2025 Waldmann出版社搜索索引透露Tyrrell 1689年12月对匿名《政府论》私人讨论、1690追问作者；出版社直开403。与Thompson1976在vLex**首段公开OCR**明确指1703 Leslie/1705匿名《论政府》公开反驳并不矛盾（私人读者 vs 公刊回应）。Thompson**没有全文实读**；Leslie1703 Folger藏本及Goldie文集1705目录已定位但原文未查。
-- 1788《联邦党人》第47篇Madison原文直指Montesquieu为常引权威，第48/51篇构造实际制衡；Jefferson 1825致Henry Lee回顾《独立宣言》时并列Aristotle/Cicero/Locke/Sidney——不能用1776独立宣言替代1787宪法，不能用1825回顾当1776原始脚注。
-- 共10张原创细评卡、来源登记更新、传播链对比和可机器核查审计，所有`provisional`。
+[R01-N正文九卡](../02-annotations/R01-n-argument.md)｜[原典争论矩阵](../03-comparisons/R01N-PRIMARY-ARGUMENT-CROSSWALK.md)｜[完整访问限制](../05-audit/R01N-ACCESS-LOG.md)｜[结构化声称](../02-annotations/R01-n-argument-claims.json)。
 
-[R01-M十卡](../02-annotations/R01-m-transmission.md) · [传播矩阵](../03-comparisons/R01M-TRANSMISSION-CLAIM-MATRIX.md) · [审计日志](../05-audit/R01M-ACCESS-LOG.md)。
+## 下一步不要在洛克小节无限循环
 
-## R01-N可直接启动的行动
+R01-O优先研究R07已有Berlin/Broad/Russell接收史两条同时代书评，针对本轮已经实证的‘作者当事人方法/机构路线’做跨批次独立回审；也可把R01证据抽样用于R02 Plato/R03 Kant，不必等待所有17、18世纪藏本影页。
+单线具体阻塞：Leslie1703原印补篇、1705匿名本原纸、Montesquieu1748 XI.6实体页、Russell1945首印，Locke1694/1698/1764 §50，Tyrrell1681 K4v/L1r。如果未来拿到真实照片，逐段/页/馆藏标录且升级只对应的证据。
 
-优先挑**一份具体当时原书**做深核：1703 Charles Leslie补遗或1705 An Essay upon Government之Locke直接反论（书目可追）→Voltaire1733/1734 XII-XIII跨语言真实变体→Montesquieu《论法的精神》XI.6与1787北美原档对读。能取得的材料记实际段/页/版别；不能则保持阻塞并推进R02/R07，不用原印受限当整项目停摆理由。
-
-保持Russell1945初印、Locke1694/1698/1764 §50原书、Tyrrell1681 K4v/L1r没图的阻塞。所有对外主张需独立审读。禁止任何GitHub Actions/CI，不碰其他书、不改根README/PR #37，不自动合并或Ready、不上传受版权保护的全本。
+禁令：只改罗素分书，不碰根README/其他书/PR37，不添加/运行/触发GitHub Actions或CI（用户额度已尽），不上传任何版权书全文，不改provisional为verified，不合并PR。

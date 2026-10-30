@@ -1,0 +1,142 @@
+{
+  "schema_version": "0.1",
+  "batch": "R01-N",
+  "date": "2026-10-31",
+  "claims": [
+    {
+      "id": "R01N-C01",
+      "title": "1705匿名《论政府》终于有完整转录实读：不是‘仅有书目’",
+      "scope": "S195的全文从开头三命题至Finis；S196的ESTC T94344",
+      "observed": "作者设定三命题：圣经建立君主制、继承权由神法决定、英国政治秩序为不可变的世袭君主制。正文指名Mr Lock，公开辩护神授世袭与既定教会，反驳人民通过个人同意建立权力。晚近独立书籍数据库核出版书目存在。",
+      "best_reading": "为R01-M中的1705公开反驳从标题/学者摘录升级为实际对论者思想脉络和反论策略。",
+      "strong_counterpoint": "现代编辑认为自己转录了原书但未独立校1705纸页，原站称有希腊文转录占位及错误修正；原Michigan页403。",
+      "source_ids": [
+        "S195",
+        "S196",
+        "S177"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01N-C02",
+      "title": "亚当尚无臣民能否为君王：洛克第一篇§§16–17与1705直接对答",
+      "scope": "S197 §16–17；S195文中Against Adam objections序列1；S195末段",
+      "observed": "Locke以‘主体尚不存在’反驳亚当诞生即为君王。1705作者答以身份资格可先于权力使用，强调潜在君主资格与现实臣民数量可分，并用《圣经》父权比拟。这个对答的逻辑核心是权柄是否依赖现实关系。",
+      "best_reading": "揭示当时真实逻辑争论：所有权、亲子关系与政治义务的延续是否能够仅凭潜在地位推导，而非简单的党派辱骂。",
+      "strong_counterpoint": "不能只凭可能权柄先于行使就证明政治服从的具体臣民是谁；先验身份在经验社会中对应何人仍需检验。",
+      "source_ids": [
+        "S195",
+        "S197"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01N-C03",
+      "title": "诗篇115:16与玛丽／伊丽莎白婚姻：逐条对读第一篇§31、§47",
+      "scope": "Locke S197 I§31, §47 / 1705 S195 objections and Psalm retranslation",
+      "observed": "Locke以《诗篇》115:16的‘儿女/人类’来反驳亚当独占，并用女王婚姻说明丈夫对妻子的家庭秩序不等于政治主权。1705匿名作者以‘亚当之子’可解释为各民族首领、政治权高于婚姻权回应。争议是文本语义、权利归属与家庭／政治的概念跨越。",
+      "best_reading": "两个落在具体节编号上的可反驳对照，胜过直接说1689–1705无人实读或反对洛克。",
+      "strong_counterpoint": "匿名者的希伯来语主张未对照古希伯来原文/同期译本，不能判其词源一定正确；S197是1824版而非1689原版。",
+      "source_ids": [
+        "S195",
+        "S197"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01N-C04",
+      "title": "1705批评‘仅靠个人同意’无法使持续变动的人口始终受法治理",
+      "scope": "S195 near servitude/subjection and §155; compare earlier S180 II§119",
+      "observed": "1705匿名作者主张每一人都要自行以个人同意移交权利，则大多数尚未履行该行为的居民便无法被拘束，法律的持续有效性失去普遍基础；其解决思路是生来即负神授统治者之臣属义务。",
+      "best_reading": "这是认真的公法延续性、未成年子女、非移民/居住者默示同意的理论压力，不只是‘右翼骂左翼’。",
+      "strong_counterpoint": "它将Locke的明示/默示同意和法律辖区复杂层级化约为个人逐一签约，属于可攻驳的强版本解释；不能因此宣Locke契约论被逻辑击溃。",
+      "source_ids": [
+        "S195",
+        "S180",
+        "S197"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01N-C05",
+      "title": "1703 Leslie与1705匿名小册子不同；后者可读、前者仍受限",
+      "scope": "S198 Leslie Part II supplement dated 1703-03-25, S199 1705 second edition and S195 another pamphlet",
+      "observed": "Cambridge Mary Astell参考文献明确给1703 Leslie《新同盟》第二部分的补编日期3月25日并以政府原理对抗共和/辉格；NLI收藏有1705该文第二印。1705匿名《论政府》系另一本作者未明、印行为G Sawbridge的材料，不可三者混同。",
+      "best_reading": "修正早期接受史中1703与1705、‘一篇批评’与‘一个版本’混用的风险。",
+      "strong_counterpoint": "Leslie1703原印批评的逐句正文仍未读；论文书目与NLI检索记录不能代替原著，1705另一匿名者不是Leslie的事实证明只能靠书目不同并保持作者未知。",
+      "source_ids": [
+        "S198",
+        "S199",
+        "S195",
+        "S196"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01N-C06",
+      "title": "孟德斯鸠XI.6的审判权不是现代常设职业司法机关",
+      "scope": "Nourse 1772 French XI.6, printed p191 onward; 1748 scan S201 metadata",
+      "observed": "法语原文先区分立法、对外关系的行政与民法事务的审判，再主张审判权由按法临时召集的民众而不是永久参议院实施，并强调同侪审判、裁判服从既定法；这与美国永久Article III联邦法院设计存在显著机构差别。",
+      "best_reading": "思想史不能把‘权力分立’一个同名字串误判为美国宪制照本抄写。",
+      "strong_counterpoint": "直接文本据本是1772 Nourse且Wikisource待校阅；1748 Geneva首印扫描找到但超大文件目标页未看，版本异文不可消去。",
+      "source_ids": [
+        "S200",
+        "S201",
+        "S181"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01N-C07",
+      "title": "1748原印与1749伪日内瓦出版印本不可不加区分",
+      "scope": "S202 ENS Lyon edition-history note PDF text, screenshot failed; S201 Gallica first-edition catalog",
+      "observed": "研究机构警告1748年Geneva Barrillot初版和1749年Paris近似题名再版常被图书馆或平台混淆，两者原刊题名没有真实年份，1749抄录并新增印错；若直接使用‘1748版’影印标签却无具体藏本和版刻证据，XI.6校勘可能错误。",
+      "best_reading": "复用R01-J有关edition/state/copy/transcription的审计规范到孟德斯鸠，防止每逢原印就因扫描元数据想当然升级。",
+      "strong_counterpoint": "这项结论依据ENS现代书史注释，不是本项目校勘两个印本；PDF截图调用超时，未视觉读取其印页。",
+      "source_ids": [
+        "S202",
+        "S201"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01N-C08",
+      "title": "1787年7月21日司法参与复议提案失败：思想如何变成具体宪制选择",
+      "scope": "S203 ConSource Madison notes July 21 1787, Farrand vol2 pp73–83 and S204 June4 record",
+      "observed": "Wilson主张最高司法机关参加行政法案复议委员会，Madison支持，Gerry/Strong等人反对法官参与立法政策。州表决3赞成、4反对、2分歧，NJ缺席，最终保留行政有条件否决而非司法一起事前否决。",
+      "best_reading": "实际会议、具名议员、反对理由与失败结果构成自原典思想到制度设计的真实中间传播/决策环节；不存在‘分权=部门全不交叉’的直接推出。",
+      "strong_counterpoint": "ConSource是Farrand1911以后整理的笔记转录，尚未目视LOC原手稿；一次7/21否决不等于事后司法审查权的最终全部决定。",
+      "source_ids": [
+        "S203",
+        "S204",
+        "S192"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01N-C09",
+      "title": "1772孟德斯鸠、1787制宪辩论、1788麦迪逊第47篇是三种不同证据",
+      "scope": "S200 XI.6, S203 7/21, S192 1788 Federalist 47, S171 Russell XIV section E",
+      "observed": "Montesquieu提出以审判与执行区分防止恐惧，制宪会议争论法院是否协助总统否决议会法案，Madison随后在47篇具名引蒙氏解释分权≠绝对孤立。可见从概念到设计经过反对、改写与选择，而不是Locke→Montesquieu→USA的机械线性抄用。",
+      "best_reading": "罗素强调思想与社会的双向发生是有建设性的，且能从同时代政策选择得到更强支持；把宪制思想史写为多作者多制度交互。",
+      "strong_counterpoint": "不是全体美国制宪史；不能由某次反对/引用推定洛克完全没有影响、蒙氏是唯一来源或真实机构总按理想运作。",
+      "source_ids": [
+        "S200",
+        "S203",
+        "S204",
+        "S192",
+        "S171"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    }
+  ]
+}
