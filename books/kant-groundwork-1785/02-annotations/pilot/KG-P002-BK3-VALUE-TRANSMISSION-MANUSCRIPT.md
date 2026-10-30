@@ -174,3 +174,15 @@ Leonie Eichhorn, “[Qualities of Will and Ambivalent Moral Worth](https://doi.o
 
 **研究产物的地位**：10案例与16无效推论都属于作者侧逻辑压力测试；不是对现实行动者的动机观察，也不是新原印D3或哲学独立验收。七义务首轮7/7、二轮4/7、三轮3/7、四轮2/7、**独立0/7**，首批AA4:393–400不扩，不触发CI/Actions。
 
+## 十七、2026-10-31 必要理由的对象与二阶归属双门：对第十六节的实质纠偏
+
+本次在上节初步反事实模型上**修正一种可能夸大的解释**，详见[专项原文复核](../05-audit/BK3-NECESSARY-REASON-AND-SECOND-ORDER-HYBRID-CORRECTION-2026.md)及[原数据v1.1](../03-comparisons/BK3-COUNTERFACTUAL-BASING-EVIDENCE-PROTOCOL-2026.json)。不是新增加10个案例，而是把E03/E05的证据逻辑收紧并加机器检查。
+
+[Kahn2026 §1](https://onlinelibrary.wiley.com/doi/full/10.1111/phin.70036)说的`necessary reason`是道德许可认识在**实际准则**中的限制作用，不能未经论证地写成`去掉许可认识⇒此人不会有同样外在动作`。研究者需比较至少三个可能的「必要性对象」：`K-DEED`外显动作、`K-ACTION-QUA-MAXIM`特定理由/准则下的有意行动、`K-END-WITHIN-PLAN`计划中的受许可目的；**都只是研究者待检的形式化**，不得冒充Kahn已明确选定一种。`BK3_C5`保持OPEN。
+
+[Keeling2024 §3.1](https://onlinelibrary.wiley.com/doi/full/10.1111/phpr.13069)对完整二阶理由归属要求**实际因果维系一阶理由**及**基于高阶理由对一阶理由类别合宜性的判断倾向**两个环节；[§3.2.1](https://onlinelibrary.wiley.com/doi/full/10.1111/phpr.13069)的排除理由还要求真正排除原本可能起作用的理由。因此E03「`A_0=A_1`但`R_0≠R_1`」只是**外在动作与理由可分**的设定案例；没有特指高阶理由所引发的合宜性判断，旧`ACTIVE_STIPULATED`下调为`CAUSAL_REASON_SHIFT_STIPULATED_APPRAISAL_NOT_ESTABLISHED`，完整归属仍`NOT_ESTABLISHED`。E05两种否决可能在设定世界同时有效，但单一but-for结果不变既不能证实也不能否认它们实际作了排除性工作，须另外检查因果/规范判断；也不因其同存就宣布道德价值传递成功。
+
+结果是维持三个严格独立的问题：`DOES_KAHN_SECONDARY_MOTIVE_APPLY?`、`DOES_KEELING_HYBRID_BASING_APPLY?`及`DOES_AA400_AUS_PFLICHT_APPLY?`。即使肯定前两问，也没有自动得到第三问；在缺证时必须可给`UNDETERMINED`，而不是「已无价值」。[AA4:407](https://korpora.org/kant/aa04/407.html)将真实经验层的纯粹动机确信限制为不可完全获得，不能把思想实验`STIPULATED`的内心事实伪装成观察。
+
+**主项目状态不变**：首批AA393–400/P002397–400；跨段材料为D1；`BK3_C5/C6`、`BK3_SCOPE_SECONDARY`、G₂继续OPEN；旧七证明义务独验0/7；1785原印与V008双版D3未核。PR38 Draft、不调用Actions/CI。
+
