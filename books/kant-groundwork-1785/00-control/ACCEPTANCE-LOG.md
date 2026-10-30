@@ -1,5 +1,12 @@
 # 验收与修订日志
 
+## 2026-10-30｜Herman2019新原书页图与BK3许可过滤/行动尺度方案（作者侧）
+
+- 确认并阅读正式Oxford印刷预览中的Herman2019 *Being Prepared: From Duties to Motives*印**9–21**（PDF 32页，正文印9–21为零基19–31），并**截图目视零基19/22/25/30**（印9/12/15/20）；**印22–28未到手，不可把全部章节说成已阅读**。提出“非类型绝对禁止≠具体情境必然没有道德错误”，`due care`由原有义务的价值约束履行方式，`system motive`不需每次显示现实道德冲突。区分Herman`secondary duty`与Kahn`secondary motive`。
+- **提交**：[完整专题](../05-audit/BK3-ACTUAL-PERMISSION-FILTER-ACTION-INDIVIDUATION-HERMAN-2019-DUE-CARE.md)与[论文正文修订](../02-annotations/pilot/KG-P002-BK3-VALUE-TRANSMISSION-MANUSCRIPT.md)、[P002](../02-annotations/pilot/KG-P002-duty-and-moral-worth.md)、[五例机读JSON升级schema1.1](../03-comparisons/KG-P002-BK3-VALUATION-COMPARISON.json)。本项目的三项`ACTUAL_FILTER`辨别指标并非原作者充要定义、不能从一次言行或反事实确定纯动机。行动`WHY/HOW/MICRO`分层不让中性微动作每个都自动获额外特殊W，保留负责任履行方式有独立道德要求。
+- 研究状态：原四轮作者侧7/7、4/7、3/7、2/7、哲学独立0/7，1785原印和V008双版D3均未完成；只执行JSON本地JS结构解析/远端GitHub回读，无完整checkout或Actions/CI，PR38 Draft未合并。
+
+
 ## 2026-10-30｜交付BK3可用论文段+机读多价值案例，纠正“原作者完全没写桥”误述
 
 - **新确证的作者原文**：[Kahn2026 Wiley正式全文§1、§3](https://onlinelibrary.wiley.com/doi/full/10.1111/phin.70036)明言“出于义务的原则表现好意志，行动价值派生于其无条件善”，故之前把`BK3`写成“缺失桥”过于省略，应修成“桥确由Kahn提出，但从**许可约束的准则一面**到**整体行为的严格特殊W**的覆盖范围、对象对应及历史文本充分性尚需证明”。已实际写[论文正文](../02-annotations/pilot/KG-P002-BK3-VALUE-TRANSMISSION-MANUSCRIPT.md)与[案例机读矩阵](../03-comparisons/KG-P002-BK3-VALUATION-COMPARISON.json)，并把修正落实到旧审计与比较文件。
