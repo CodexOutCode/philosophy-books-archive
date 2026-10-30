@@ -1,5 +1,14 @@
 # 接手说明｜当前阶段
 
+## 2026-10-31 新交接｜同一行动单位三方W比较实质完成，核心解释桥仍OPEN
+
+- **新增实质证据工作**：再次直接核[AA4:399.35–400.16](https://korpora.org/kant/aa04/399.html) D1，Kahn2026正式Wiley全文§1、§3及注3，Herman1993第1章印16–17注25–26（**第三方连续OCR非原版图证**）并参照Isserow2022机构反方；[研究报告](../05-audit/BK3-SAME-ACTION-UNIT-TRIPLE-VALUATION-KAHN-HERMAN-KANT-2026.md)、P002正文**第十九节**、[原JSON升级v1.3](../03-comparisons/BK3-COUNTERFACTUAL-BASING-EVIDENCE-PROTOCOL-2026.json)含同一行动单位U01–U05五个三方判准、离线校验器及来源登记补录已写入。
+- **本轮真正论证进展**：U01**固定同一次**仅许可、客观合义、真实友情+许可过滤的`ACTION_AS_WILLED`行动，不改变ID，按Kahn `C∧F_K`有条件性严格W，而按Herman第一章「REQUIRED且PRIMARY」没有其严格W但可能表现德性，AA4:400的`SECONDARY⇒FORMAL_GROUND`仍不得推为已证。U03是两学说条件性趋同，U05`C/MODE`未审不得赋W；**客观C真≠行动本身是REQUIRED**。U01与U02外显拜访可同而实际`actual_maxim_id`必不同。两个特殊W谓词也非已证同义。
+- **最强双方论证**：Kahn并非缺少价值桥，而是明确从`F_K⇒GW_INSTANCE⇒DERIVATIVE_W`论证；Herman承认限制生效却否认它让**仅许可探访作为正面目的**得特殊W，且其注25不把许可判断独立W轻率接受。真正证明义务现在聚焦`BK3_C1/BK3_SCOPE_SECONDARY`：许可限界与AA4:400严义形式决定根据的关系，及该价值如何准确传递给受评整项行动；不能将Kahn定义再当康德原典证明来循环引证。
+- **后续断点**：在**同一**受评准则上正面检验Kahn价值传递桥的限制条件及Herman所谓`moral difference whether action is performed`，并对`C`进行独立规范论证；保留Isserow对「纯关怀但无义务动机」的第三条反方路径。无需新增流水线案例。
+- **验收纪律**：D1原典不升D3，1993文本不冒充出版社印页；七义务作者侧历史4轮7/7、4/7、3/7、2/7、**独立哲学0/7**；1785原印及V008双侧D3缺，`BK3_C1/C5/C6`与`BK3_SCOPE_SECONDARY`仍OPEN，PR #38 Draft不Ready/merge，**Actions/CI完全不运行**。
+
+
 ## 2026-10-31 最新断点｜Herman1993行动单元真实校订，BK3_C5方法局部落地
 
 - **实质新增原作者材料**：Barbara Herman, *The Practice of Moral Judgment* (1993) **第1章印14–17、注22–26，与第10章`Leaving Deontology Behind`印218–224**，通过[第三方连续OCR](https://www.scribd.com/document/1065343901/Barbara-Herman-The-practice-of-moral-judgment-1993)实际读取，Google Books书目交叉验证章节/出版信息。**不是出版社/图书馆原印页影像，不保证与1981逐字同一**；来源登记K-SEC-71列清证据级别。
