@@ -524,7 +524,8 @@
     "herman_ch1_permission_worth": "HERMAN_PREFERS_VIRTUE_INTERPRETATION_NOT_AUTOMATIC_SPECIAL_W_FOR_PERMISSION",
     "herman_ch10_description_problem": "MULTIPLE_INTENTIONAL_ASPECTS_NO_UNIQUE_MICRO_RULE_FROM_COUNTERFACTUAL_ALONE",
     "applicability_to_kahn": "PLAUSIBLE_RESEARCHER_FORMALIZATION_NOT_EXPLICIT_KAHN_IDENTIFICATION",
-    "independent_philosophical_acceptance": false
+    "independent_philosophical_acceptance": false,
+    "source_confirmation": "1993 chapter prose read via Scribd third-party OCR only; independent first-edition 1993 printed facsimile not inspected"
   },
   "action_unit_cases": [
     {
@@ -554,10 +555,10 @@
       "id": "A03",
       "same_outward_event": true,
       "detail": "CUP_COLOR",
-      "morally_salienct_independent_intention": false,
       "micro_policy": "MEANS_UNDER_SAME_MAXIM_UNLESS_NEW_NORMATIVELY_SALIENT_INTENTION",
       "plan_w_entails_micro_w": false,
-      "micro_w": "UNDETERMINED_NOT_AUTOMATIC"
+      "micro_w": "UNDETERMINED_NOT_AUTOMATIC",
+      "morally_salient_independent_intention": false
     },
     {
       "id": "A04",
