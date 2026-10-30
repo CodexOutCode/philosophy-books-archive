@@ -62,3 +62,10 @@
 - **已由文本层支持**：`SALIENCE`、`EXECUTION_AID`、`DECISIVE_GROUND`可在原典/跨著作中辨为不同功能；AA5:118.09–23将“帮助落实准则”与“产生准则”明分；AA6:456–457把人道主动分享与被动感染区别、把培养感情列作间接义务；James2024提供真正**完整出版商原作者论证**，讨论辅助驱力和价值调谐两条独立功能。
 - **未证明**：各案件现实心理动机能否直接测得；`SALIENCE`是否总可靠；`B_METHOD`与被关怀事实的理由相关性怎样非循环证成；Reath`G₂`理性规范权威为何客观成立；`KAHN_BK3`（只受道德许可筛查的具体动作如何继承特别W）；Wood`actual self-constraint`的普遍必要性；1981 Herman原刊全页图及1979 Henson末14页。
 - **形式/书目纪律**：Reath2006第1章官方索引仅**片段读**，不同于已读Reath第3章的开放全文；James2024全文已读官方HTML**但没看PDF排版页图**；上述康德文本只是学院版可读转录，AA5/6不构成《奠基》1785初版图像与V008 D3。仍首批AA4:393–400、作者侧7/7、4/7、3/7、2/7，独立哲学0/7；Draft PR #38不自动Ready/merge、**不运行Actions/CI**。
+
+
+## 7. 2026-10-30 对“三功能”研究的认识论纠偏：相同外在援助不能辨认其决定性准则
+
+后续新[AA4:407—Mandle2024准则归因研究](AA4-406-407-MANDLE-2024-MAXIM-ATTRIBUTION-EPISTEMIC-PROTOCOL.md)及[P002成对案例](../02-annotations/pilot/KG-P002-MOTIVE-ATTRIBUTION-CASEBOOK.md)补上这一资料缺口。康德[AA4:406.10–14](https://korpora.org/kant/aa04/406.html)和[407.01–16](https://korpora.org/kant/aa04/407.html)明确否认仅凭行为和自省**绝对确证**真实纯义务准则；现代[Jon Mandle2024 Cambridge出版社完整HTML](https://www.cambridge.org/core/journals/kantian-review/article/maxims-responsibility-and-causal-laws/8CBAFBAD3236878341721ABCE6CABA87)§3以商人声誉无利益时是否仍诚实的反事实，给出“可以增加证据、不能确认到绝对无误”的方法。
+
+**这里的变化是方法学，而不是推翻原三功能**：`SALIENCE`、`EXECUTION_AID`、`DECISIVE_GROUND`在概念上确实不同；但**A/B两种内在决定结构在外在完全相同的救助中仍不能直接识别**。新增`STIPULATED / INFERRED_WITH_RIVALS / UNDETERMINED`标签；同情可作为注意线索，不自动使信念有正当证据，也不自动决定准则。康德1793《宗教》AA6:63与1797《德性论》AA6:392同一限制已作为**跨著作数字转录旁证**，不得增加主样本、不得冒称1785 D3原印或独立哲学验收。James“次要感情协助义务”和Kahn“义务次要许可过滤情感”仍不得混用，Kahn的BK3仍OPEN。
