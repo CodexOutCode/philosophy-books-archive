@@ -1,5 +1,12 @@
 # 验收与修订日志
 
+## 2026-10-31｜AA400选择的规范否决与具体择取（作者侧逐词审计，哲学未过）
+
+- **新增确实核读的一级文本**：[AA4:400.10–16及25–33与`Maxime`脚注](https://korpora.org/kant/aa04/400.html)，从义务⇒形式原则决定，`wenigstens ... bei der Wahl ganz ausschließt`更强于未来违规才启动的普通许可过滤；[AA4:401.11–16与敬重脚注](https://korpora.org/kant/aa04/401.html)，法则表象／敬重作为效果的因果先后，Kahn2026正式全文§1及注15区分`conative`与`doxastic`。AA仍为数字学院版D1，AA401仅跨段控制，**无1785初印、V008双原印图证升级**。
+- **新哲学内容**：[两层筛选＋整合准则报告](../05-audit/BK3-AA400-NEGATIVE-EXCLUSION-VS-POSITIVE-DETERMINATION-2026.md)与P002正文**§二十一**，明确`L0 LAW_ADMISSIBILITY`、`L1 POSITIVE_FRIENDSHIP_SELECTION`、`L2 WHOLE_MAXIM_GROUND`是编辑研究模型而非原典明文分类；它使`P(a)∧P(b)`不能推出`LAW_SELECTS(a)`，同时不误否定真实法则优先。`BK3_C1`收紧为强排除措辞如何兼容Kahn次要动机的正面友情理由，**尚OPEN**。
+- **回归/证据纪律**：[原JSON v1.5](../03-comparisons/BK3-COUNTERFACTUAL-BASING-EVIDENCE-PROTOCOL-2026.json)与离线校验器更新，U01前提／心理真值全属思想实验；七义务独立哲学验收0/7，原四轮覆盖7/7、4/7、3/7、2/7，主样本AA393–400不扩。PR#38 Draft，未合并，GitHub Actions/CI不使用。
+
+
 ## 2026-10-31｜Kahn善良意志价值承载者反方正面审计（作者侧，哲学未验收）
 
 - **原文实际可复核**：[Kahn2026 Wiley HTML](https://onlinelibrary.wiley.com/doi/10.1111/phin.70036) §2.5–2.6、§3及注3/52/54，确认**他不以“绝对非偶然做对”作为W的根本根据，§3明确有善良意志实例价值桥**；康德AA4:393、399–400德文数字D1；Herman1993第1章印16–17/注25–26第三方OCR；Isserow2022 White Rose机构接受稿§3–5及本轮所见**正文第一页PDF图**；Isserow2019只复核机构公开摘要（本批不冒称其全文）。
