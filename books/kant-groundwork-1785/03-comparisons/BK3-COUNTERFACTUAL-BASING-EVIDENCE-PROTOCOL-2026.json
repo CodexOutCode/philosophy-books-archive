@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "1.1",
   "project": "kant-groundwork-1785",
   "scope": {
     "primary_pilot": "AA4:393-400",
@@ -100,12 +100,21 @@
         "compared_reason_basis": "DIFFERENT"
       },
       "proposed_actual_gate": "STIPULATED_CAUSAL_REASON_SWITCH",
-      "second_order_basing": "ACTIVE_STIPULATED",
+      "second_order_basing": "CAUSAL_REASON_SHIFT_STIPULATED_APPRAISAL_NOT_ESTABLISHED",
       "kant_aa400_final_ground": "NOT_INDEPENDENTLY_PROVEN",
       "conclusion": "BASING_DIFFERENCE_WITHOUT_DEED_DIFFERENCE",
-      "explanation": "Outward visit same; actual reason switches friendship to reputation",
+      "explanation": "Outward visit same and operative reasons differ in stipulated worlds. This contrast alone does not certify Keeling's complete two-part basing relation or Kahn's necessary-reason condition.",
       "certainty": "STIPULATED_OR_DEFEASIBLE_NOT_CERTAIN",
-      "independent_philosophical_acceptance": false
+      "independent_philosophical_acceptance": false,
+      "interpretive_correction": {
+        "evidence_of_outcome_vs_reason_separation": "STIPULATED_ONLY",
+        "keeling_causal_condition": "POSSIBLE_NOT_INDEPENDENTLY_ATTRIBUTED_TO_IDENTIFIED_SOR",
+        "keeling_doxastic_condition": "NOT_ESTABLISHED",
+        "keeling_full_hybrid_basing": "NOT_ESTABLISHED",
+        "kahn_necessity_target": "UNSETTLED",
+        "no_kahn_refutation_from_same_outcome": true,
+        "kant_aa400_ground": "OPEN"
+      }
     },
     {
       "id": "E04",
@@ -149,13 +158,21 @@
         "compared_action_outcome": "SAME",
         "compared_reason_basis": "SAME"
       },
-      "proposed_actual_gate": "ACTIVE_MORAL_VETO_STIPULATED",
+      "proposed_actual_gate": "MORAL_VETO_STIPULATED_NOT_INFERRED_FROM_SINGLE_REMOVAL",
       "second_order_basing": "NOT_ESTABLISHED",
       "kant_aa400_final_ground": "NOT_INDEPENDENTLY_PROVEN",
       "conclusion": "BUT_FOR_INSUFFICIENT_FOR_EXCLUSION",
-      "explanation": "Two independently effective vetoes can leave action outcome unchanged",
+      "explanation": "Competing vetoes may render a single-outcome but-for probe nondiagnostic. Their genuine motivational exclusion is a stipulated premise, not an inference from observed outcome.",
       "certainty": "STIPULATED_OR_DEFEASIBLE_NOT_CERTAIN",
-      "independent_philosophical_acceptance": false
+      "independent_philosophical_acceptance": false,
+      "interpretive_correction": {
+        "multi_veto_status": "STIPULATED_WORLD_PREMISE_NOT_INFERRED_FROM_PROBE",
+        "keeling_causal_exclusion": "NOT_ESTABLISHED_FROM_SINGLE_REMOVAL",
+        "keeling_doxastic_condition": "NOT_ESTABLISHED",
+        "keeling_full_hybrid_basing": "NOT_ESTABLISHED",
+        "single_but_for_diagnostic": "NEITHER_SUFFICIENT_POSITIVE_NOR_SUFFICIENT_NEGATIVE",
+        "kant_aa400_ground": "OPEN"
+      }
     },
     {
       "id": "E06",
@@ -296,7 +313,7 @@
     },
     {
       "id": "I03",
-      "prohibited_inference": "same action under a permission intervention proves no second-order reason contribution",
+      "prohibited_inference": "identical outward actions despite a stipulated change in reasons proves full Keeling second-order basing or refutes Kahn necessary reason",
       "must_reject": true
     },
     {
@@ -311,7 +328,7 @@
     },
     {
       "id": "I06",
-      "prohibited_inference": "one blocker being counterfactually redundant proves it has no real exclusionary role",
+      "prohibited_inference": "single-veto removal leaving outward conduct unchanged proves the veto causally inactive, OR that both gates actively excluded reasons",
       "must_reject": true
     },
     {
@@ -346,7 +363,7 @@
     },
     {
       "id": "I13",
-      "prohibited_inference": "Kahn's secondary necessary reason always reduces to outward action but-for dependence",
+      "prohibited_inference": "Kahn's necessary secondary motive is definitively defined as but-for dependence of outward action, without action individuation analysis",
       "must_reject": true
     },
     {
@@ -418,6 +435,38 @@
       "type": "BIBLIOGRAPHY_ONLY"
     }
   ],
-  "audit_path": "../05-audit/BK3-COUNTERFACTUAL-EVIDENCE-BASING-AND-KAHN-HERMAN-ATTRIBUTION-2026.md",
-  "parent_case_path": "FRIENDSHIP-COMPOUND-MAXIM-BASING-STRESS-2026.json"
+  "audit_path": "../05-audit/BK3-NECESSARY-REASON-AND-SECOND-ORDER-HYBRID-CORRECTION-2026.md",
+  "parent_case_path": "FRIENDSHIP-COMPOUND-MAXIM-BASING-STRESS-2026.json",
+  "proof_target_protocol": {
+    "origin": "author-side interpretive alternatives, NOT claimed as Kahn's chosen formal theory",
+    "source": "Kahn 2026 publisher HTML §1, paragraph distinguishing necessary secondary motive and maxim",
+    "options": [
+      {
+        "id": "K_DEED",
+        "target": "outward deed occurrence",
+        "attribution": "RESEARCHER_FORMALIZATION_UNSETTLED"
+      },
+      {
+        "id": "K_ACTION_QUA_MAXIM",
+        "target": "same intentional action under its actual reason-bearing maxim",
+        "attribution": "RESEARCHER_FORMALIZATION_UNSETTLED"
+      },
+      {
+        "id": "K_END_WITHIN_PLAN",
+        "target": "same end chosen within permitted plan",
+        "attribution": "RESEARCHER_FORMALIZATION_UNSETTLED"
+      }
+    ],
+    "if_unresolved": "NO_VERDICT_ON_KAHN_NECESSARY_REASON_FROM_OUTCOME_ONLY",
+    "evidence_gate": "Neither action invariance nor action change alone settles which necessity target author Kahn intended."
+  },
+  "keeling_hybrid_protocol": {
+    "source": "Keeling 2024 official Wiley HTML §3.1, §3.2.1–3.2.2",
+    "causal_condition": "SOR causes or sustains using a lower-order reason (or actively excludes responding to another)",
+    "doxastic_condition": "subject disposed on that SOR basis to regard lower-order reason as appropriate or inappropriate kind",
+    "conjunction_required": true,
+    "explicit_conscious_rehearsal_required": false,
+    "apparent_vs_objective_reason_separated": true,
+    "inference_block": "A reason shift alone does not certify both causal and doxastic conditions; a normatively wrong SOR may nonetheless be subjectively followed"
+  }
 }
