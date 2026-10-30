@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "1.1",
   "project": "kant-groundwork-1785",
   "topic": "KG-P002-BK3_VALUE_TRANSMISSION",
   "status": "author_interpretive_comparison_not_independent_verdict",
@@ -91,7 +91,12 @@
       "wood": "OPEN: ask whether actual constraint is necessary",
       "herman": "requires analysis of actual deciding ground",
       "eichhorn": "PW/BW predicates separate; no opposing will stipulated",
-      "question": "Does lack of felt resistance defeat strict W?"
+      "question": "Does lack of felt resistance defeat strict W?",
+      "actual_filter_assessment": {
+        "level": "PLAN/WHY",
+        "filter": "PRIMARY_DUTY_NOT_SECONDARY",
+        "interpretation": "actual resistance not required by the bare premise"
+      }
     },
     {
       "id": "permitted_morally_significant_friend_visit",
@@ -105,7 +110,12 @@
       "wood": "OPEN: special worth as narrow self-constraint",
       "herman": "no automatic worth for permitted act simply from limiting judgment",
       "eichhorn": "may have praise-worthy aspects without identity to W_KAHN",
-      "question": "Does real permission filtering transmit value to the permitted act?"
+      "question": "Does real permission filtering transmit value to the permitted act?",
+      "actual_filter_assessment": {
+        "level": "PLAN/WHY and possibly HOW",
+        "filter": "STIPULATED_ACTIVE_SECONDARY",
+        "interpretation": "Strongest Kahn case; whether WHOLE plan inherits Kantian special W is contested BK3_OBJECT"
+      }
     },
     {
       "id": "neutral_cup_choice",
@@ -119,7 +129,12 @@
       "wood": "no assertion; no actual constraint stated",
       "herman": "value of overall respect for permission must be separated from cup choice",
       "eichhorn": "lack of manifested praise/blame in cup choice does not decide good will elsewhere",
-      "question": "How fine can one individuate action worth?"
+      "question": "How fine can one individuate action worth?",
+      "actual_filter_assessment": {
+        "level": "MICRO/PHYSICAL within PLAN",
+        "filter": "UNDETERMINED_ON_MICRO; active in upper PLAN possible",
+        "interpretation": "Do not infer a separate W token per chosen cup; no invariant number of worth instances follows"
+      }
     },
     {
       "id": "mixed_good_and_hostile_motive",
@@ -133,7 +148,12 @@
       "wood": "OPEN: which maxim and instance is assessed",
       "herman": "OPEN: whole act versus morally valuable permission check",
       "eichhorn": "PW and BW can both apply to action under Ambivalence theory",
-      "question": "Can action manifest valuable and objectionable will without overall netting?"
+      "question": "Can action manifest valuable and objectionable will without overall netting?",
+      "actual_filter_assessment": {
+        "level": "PLAN/WHY plus motive aspects",
+        "filter": "DO_NOT_PRESUME; require independent C and explanation of F",
+        "interpretation": "Eichhorn PW/BW separate from Kahn W and Herman due care"
+      }
     },
     {
       "id": "sincere_erroneous_duty",
@@ -147,22 +167,73 @@
       "wood": "different possible agent-level assessment; do not infer automatic blame",
       "herman": "need separate action worth, conscientiousness and blame",
       "eichhorn": "possible different PW/BW verdict only in broader quality-of-will sense, not identical to W_KAHN",
-      "question": "Must objective permissibility gate action worth even when sincerity is high?"
+      "question": "Must objective permissibility gate action worth even when sincerity is high?",
+      "actual_filter_assessment": {
+        "level": "PLAN/WHY",
+        "filter": "SINCERE_F_STIPULATED_NOT_OBJECTIVE_C",
+        "interpretation": "C=false under Kahn original iff: no special W_KAHN; other evaluations remain distinct"
+      }
     }
   ],
   "source_register": [
     "K-SEC-11",
     "K-SEC-56",
     "K-SEC-63",
-    "K-SEC-64"
+    "K-SEC-64",
+    "K-SEC-65"
   ],
   "links": {
     "manuscript": "../02-annotations/pilot/KG-P002-BK3-VALUE-TRANSMISSION-MANUSCRIPT.md",
-    "first_proposition": "FIRST-PROPOSITION-AND-MORAL-WORTH-SCHOLARSHIP.md"
+    "first_proposition": "FIRST-PROPOSITION-AND-MORAL-WORTH-SCHOLARSHIP.md",
+    "filter_audit": "../05-audit/BK3-ACTUAL-PERMISSION-FILTER-ACTION-INDIVIDUATION-HERMAN-2019-DUE-CARE.md"
   },
   "review": {
     "author_analytical_checks": "not_equivalent_to_independent_philosophical_acceptance",
     "full_checkout_or_GitHub_CI": "not_performed",
     "pr": "38_draft"
+  },
+  "actual_filter_protocol": {
+    "status": "author_proposed_interpretive_criteria_NOT_KANT_OR_KAHN_AXIOMS",
+    "do_not_conflate": [
+      "merely_not_impermissible",
+      "morally_permissible_in_context",
+      "objective_conformity_C",
+      "acting_from_duty_as_actual_secondary_motive",
+      "special_moral_worth",
+      "Herman_2019_secondary_due_care_duty"
+    ],
+    "definition": "A limiting recognition of moral permission counts as an actual secondary duty motive for an individuated plan only if the agent's maxim practically integrates it as a genuine necessary constraint/reason in how that plan is selected or organized; a remote policy or ex post legality description is not sufficient evidence.",
+    "evidence_criteria": [
+      {
+        "id": "MAXIM_INTEGRATION",
+        "meaning": "Moral-law priority plays a role in the maxim of THIS plan",
+        "epistemic_impact": "failure to establish requires UNDETERMINED; no mind-reading"
+      },
+      {
+        "id": "NORMATIVE_UPTAKE",
+        "meaning": "Relevant rights, promises or protected values shape selection or execution of the plan",
+        "epistemic_impact": "does not require Sliwa knowledge or actual temptation"
+      },
+      {
+        "id": "CONTRASTIVE_GOVERNANCE",
+        "meaning": "Other relevant permitted/forbidden options or counterfactual norm conflicts would reorganize the plan",
+        "epistemic_impact": "defeasible probe, not necessary observable conflict or proof of pure motive"
+      }
+    ],
+    "granularity_levels": [
+      "PLAN/WHY",
+      "IMPLEMENTATION/HOW",
+      "MICRO/PHYSICAL"
+    ],
+    "granularity_constraint": "Do not infer independent special worth for each microchoice from worth of a morally governed overall plan; do not classify context-sensitive implementation details as neutral without evaluating due care.",
+    "status_for_actual_people": "UNDETERMINED unless defeasible evidence supports an inference with rivals; AA4:407 blocks certainty",
+    "worth_boundary": "ACTUAL_FILTER may establish Kahn-style F secondary by stipulation; W still requires objective C and the contested BK3_OBJECT explanatory bridge; no independent acceptance",
+    "source_cards": [
+      "K-SEC-65",
+      "K-SEC-16",
+      "K-SEC-64",
+      "K-PRI-01"
+    ],
+    "audit": "../05-audit/BK3-ACTUAL-PERMISSION-FILTER-ACTION-INDIVIDUATION-HERMAN-2019-DUE-CARE.md"
   }
 }
