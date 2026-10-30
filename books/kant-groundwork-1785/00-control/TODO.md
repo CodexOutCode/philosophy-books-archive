@@ -6,6 +6,10 @@
 
 已在[新审计](../05-audit/AA4-400-SAME-FRIENDSHIP-MAXIM-ACTUAL-GATE-SECOND-ORDER-BASING-2026.md)落实`MAXIM_TEMPLATE_ID / ACTUAL_MAXIM_ID / ACTION_TOKEN_ID`分离，在[8例机读模型](../03-comparisons/FRIENDSHIP-COMPOUND-MAXIM-BASING-STRESS-2026.json)落实`N/D`同一实际准则ID绑定、真实许可否决、Keeling二阶理由采纳、AA400严义决定根据的不同评估层，并新增**12项禁止偷换**。离线静态校验器`05-audit/validate_friendship_compound_maxim_basing.py`已提交。该批只限BK3已有义务价值专题，不新建“第五轮”；4项解释桥`BK3_C1–C4`仍OPEN：许可过滤能否算严义决定根据、理由类别采纳实际证据、计划/微动作价值传递、Kahn/Herman/Bader判准冲突。下一步在F03/F04/F05上进行反事实证据和实践推理对照，不让事后「我会守法」代替真实理由。**7/7、4/7、3/7、2/7旧覆盖与独立0/7不变；1785初印、V008双侧D3未核，Draft PR38不Ready不合并，不跑CI/Actions。**
 
+## 2026-10-31 连续执行｜BK3反事实证据上限与Kahn—Herman出处（模型已交付、哲学桥OPEN）
+
+已交付[研究审计](../05-audit/BK3-COUNTERFACTUAL-EVIDENCE-BASING-AND-KAHN-HERMAN-ATTRIBUTION-2026.md)、[10思想实验与16无效推论](../03-comparisons/BK3-COUNTERFACTUAL-BASING-EVIDENCE-PROTOCOL-2026.json)及新静态校验器`05-audit/validate_bk3_counterfactual_basing.py`；按`ACTION_OUTCOME/REASON_BASIS/SECOND_ORDER_BASING/KANT_GROUND`四类证据拆分。新增**BK3_C5/C6仍OPEN**：Kahn的必要理由是裸动作还是带准则的行动？真实因果理由可以得到何种非确定性的经验支持？E03「动作相同但理由不同」、E04「行政授权混杂动作变化」与E05「多重禁令令but-for检验失灵」不能被同一推论规则粗暴合并。Kahn注10具体引Herman1993第1章§3（1981同题再收录）；Herman认可次要动机可以作为限制作用，**不等于**其认可Kahn对于一切仅被允许行为的W充要式。下一步针对行动个体化、重印原文和严义决定根据继续压力测试。**P002范围不扩，七义务作者侧原覆盖7/7、4/7、3/7、2/7、独立0/7；1785 D3和V008双边原图未核，Draft PR38不Ready/merge，不运行Actions/CI。**
+
 |编号/优先级|问题与依赖|产物与验收|状态/证据/下一步|
 |---|---|---|---|
 |KG-00 P0|确定项目范围、目录、治理规则；继承《乌合之众》方法但不复制其分母|章程、目录、状态规则清楚；PR 通过审查|待发布；初始计划 PR #38，仍为 Draft|
