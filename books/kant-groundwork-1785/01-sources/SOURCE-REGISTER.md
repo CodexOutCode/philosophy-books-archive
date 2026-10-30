@@ -849,3 +849,11 @@ Kahn2026 [Wiley正式全文§1、§3、注11/54](https://onlinelibrary.wiley.com
 - **Kleingeld2025全文章节§§III、VI–VII重新定位**：[开放PDF](https://philpapers.org/archive/KLEKAM.pdf)，该文全文阅读等级已经登记K-SEC-11，**本轮重新读文本，但PDF网页截图再次403；无新图像核验**。其逆溯推理是从无条件善、出于义务行动倒推应有原则的条件，并承认第三命题「法则」所指具体规则/最高原则的阶段性歧义；**不可冒称Kleingeld已经反驳/证明尚未出版于2025的Kahn2026**。
 - **本轮成果**：[逐句论证及两桥审计](../05-audit/BK3-AA400-SCOPE-KLEINGELD-REGRESSIVE-NECESSITY-KAHN-SUFFICIENCY-2026.md)、P002 §二十二（同时纠正§二十一）、同一U01[机读协议v1.6](../03-comparisons/BK3-COUNTERFACTUAL-BASING-EVIDENCE-PROTOCOL-2026.json)，Bridges S/V继续OPEN。AA4:399–401原典**仅D1电子转录**，1785原印和V008双版影像未核，七义务独立哲学0/7。
 
+### K-SEC-73｜Kahn2026 §2.1“必要综合联系”与Wood2014优先动机批评——新读取等级
+
+- **本轮真正补读的作者内部论证**：[Kahn2026 Wiley正式开放全文§2.1](https://onlinelibrary.wiley.com/doi/full/10.1111/phin.70036)（网页正文行141–145）主张：主体将行动表象为**应做或仅许可**时，其意志会受影响，敬重动机由此被引发；作者称该表象与义务动机之间有一种**必然（综合）的联系**，藉此辩护义务动机的`non-capricious`可用性。原§1第110–115行另定义**真实准则中的主要/次要动机**；§1第124–128行强调动机`conative`而非`doxastic`。**不要把动机的可用性、敬重被激发、每次实际行动以其为理由、及严格W自动等同**。本研究的新`R0–R4`只是作者侧分析，不是Kahn本人算法。
+- **AA4:401n字面边界**：[科学院德文转录AA4:401.11–16及长脚注](https://korpora.org/kant/aa04/401.html)直接说敬重是法则对主体的作用效果而非形成法则的原因，其对象是**法则本身**；该原典没有在此直接写出`KNOWS_MERELY_PERMITTED_ACTION⇒REAL_SECONDARY_BASING_FOR_EACH_ACTION`。这构成对Kahn §2.1宽心理／历史推论的**研究者提出的解释负担**，不是已经证伪Kahn的充分条件。AA401仅跨段D1控制，**无原初1785页图新核**。
+- **新增官方章节摘要但非全文**：[Allen W. Wood, “Moral Worth, Merit, and Acting from Duty,” *The Free Development of Each* (OUP 2014) ch.1 pp13–39](https://academic.oup.com/book/11801/chapter-abstract/160864001)，OUP**官方摘要**直陈：`(a)` 严义`moral worth`不是一切伦理价值；`(b)`「从义务而行」不是简单将道德动机放在共存的其他动机前面。**目前只得官方章摘要，未读此章26页正文**，不得伪称全文论证或与Kahn2026直接交锋；Kahn论文引用Wood1999不等于Wood2014章全文已见。
+- **同批原典再核**：[AA4:398.08–27](https://korpora.org/kant/aa04/398.html)同情施惠与义务施惠；[AA4:399.27–34](https://korpora.org/kant/aa04/399.html)感情之爱和实践之爱的区别；[AA4:400](https://korpora.org/kant/aa04/400.html)形式决定根据；**不能把情感同时存在误作情感是唯一实际决定根据**。学院版D1，未核1785初版或V008双版D3。
+- **已写报告与正文**：[Kahn—AA401n—Wood2014新对抗报告](../05-audit/BK3-RESPECT-ELICITATION-LAW-REPRESENTATION-WOOD-2014-COUNTERREADING-2026.md)、P002第**二十三节**、[旧U01模型v1.7](../03-comparisons/BK3-COUNTERFACTUAL-BASING-EVIDENCE-PROTOCOL-2026.json)。严格独立哲学0/7，均为作者侧原文核对及有界解释分歧研究。
+
