@@ -1,5 +1,15 @@
 # 接手说明｜当前阶段
 
+## 2026-10-31 最新断点｜Kahn善良意志价值归属桥的最强论证/最强反方已落实
+
+- **这次真正新增的原文对抗**：[Kahn2026正式Wiley §2.5–§3](https://onlinelibrary.wiley.com/doi/10.1111/phin.70036)明确**不是**由`non-accidental rightness`保证每次做对而推出W：主体可能误认义务，§1注3已有客观`C`独立门。§3以`GOOD_WILL_INSTANCE⇒DERIVATIVE_W`给正面价值桥；注52好意志本身的进一步价值辩护不在该论文，注54允许修订性而非历史解释。故不能再用“过滤没保证100%正确”或“Kahn完全没提供价值桥”两种稻草人代替正面反驳。
+- **价值载体争点**：在已经锁定的`WUNIT_U01`中，Herman1993第一章印16–17及注25–26（第三方OCR）认为真实道德许可限制可以体现德性却不因此让正面探访行动得其严义W；**替Kahn的最强回应**是「这就是主体实际采纳的一条整合的、含法则优先约束的探访准则」，整个受意愿行动是善良意志的实例；该回应为项目论证重构，**不可说逐字出自Kahn**。现有[新审计](../05-audit/BK3-GOOD-WILL-TRANSMISSION-BEARER-LOCALITY-ISSEROW-2026.md)将`GOOD_WILL_INSTANCE_SCOPE`与`DERIVATIVE_VALUE_BEARER`两个实质桥独立显式登记，不能从「局部德性存在」直接推/否整项严格W。
+- **Isserow真正反方**：[2022 Leeds/White Rose机构已接受稿](https://eprints.whiterose.ac.uk/id/eprint/176150/3/%5Bppr%5D%20%5Bfinal%5D%20Doubts%20about%20duty%20as%20a%20secondary%20motive.pdf)本次实际看到正文第一页图像并复核§3–5文字；§3批评**把过滤当所有W的必要条件**，不说过滤必定毁W；§4`DORMANT_BODYGUARD`可能过于远离具体行动，不能无证拿来反驳Kahn的**实际**次要限制。Isserow2019本批仅机构摘要（competent uptake路径），不冒称全文。
+- **交付事实**：[论证/异议报告](../05-audit/BK3-GOOD-WILL-TRANSMISSION-BEARER-LOCALITY-ISSEROW-2026.md)、P002主论文**§二十**、[原JSON v1.4](../03-comparisons/BK3-COUNTERFACTUAL-BASING-EVIDENCE-PROTOCOL-2026.json)的**U01同一行动六前提/六异议/十二拒绝**，离线校验器及来源登记补录。原E01–10、A01–04、U01–05数量均不增；不设新第五轮。
+- **严格未决**：`BK3_C1-OPERATIVE`：AA4:400形式决定根据能否由真正次要许可门满足；`BK3_SCOPE_SECONDARY-HIST`：是1785康德历史主张还是Kahn认为应有的理论修订。二桥仍OPEN，`BK3_C5/C6`旧门不改。AA学院版D1、新1785 D3及V008双边图未核，旧覆盖7/7、4/7、3/7、2/7与独审**0/7**不变；PR#38 Draft，不合并，不运行Actions/CI。
+- **下一自然工作**：沿U01具体拆`negative veto priority`与`positive end selection`是否形成一条`formal principle of willing`；再对`GW_INSTANCE_SCOPE`设计反例测试，拿康德AA4:400和相关原典反驳，非无止境造新案例；继续保持同一评价单位。
+
+
 ## 2026-10-31 新交接｜同一行动单位三方W比较实质完成，核心解释桥仍OPEN
 
 - **新增实质证据工作**：再次直接核[AA4:399.35–400.16](https://korpora.org/kant/aa04/399.html) D1，Kahn2026正式Wiley全文§1、§3及注3，Herman1993第1章印16–17注25–26（**第三方连续OCR非原版图证**）并参照Isserow2022机构反方；[研究报告](../05-audit/BK3-SAME-ACTION-UNIT-TRIPLE-VALUATION-KAHN-HERMAN-KANT-2026.md)、P002正文**第十九节**、[原JSON升级v1.3](../03-comparisons/BK3-COUNTERFACTUAL-BASING-EVIDENCE-PROTOCOL-2026.json)含同一行动单位U01–U05五个三方判准、离线校验器及来源登记补录已写入。
