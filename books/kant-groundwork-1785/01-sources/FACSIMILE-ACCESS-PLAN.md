@@ -66,3 +66,12 @@
 - **实际图像读取结果**：访问[Canvas端点](https://digital.ub.uni-paderborn.de/i3f/v20/8074371/canvas/8079002)仍不可读取；[第二部分PDF](https://digital.ub.uni-paderborn.de/download/pdf/8078946.pdf)是19MB量级，网页读取因超出长度限制拒绝，下载工具失败。因此**未目视V-008二版印80页**，不得升级该异文到D3-1786。
 - **1785初版**：[BSB数字馆藏](https://www.digitale-sammlungen.de/en/details/bsb10926990)书目152幅扫描已核，但正式[IIIF manifest](https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10926990/manifest)在本环境仍无法取得JSON；[NYPL/IA书本PDF](https://archive.org/download/grundlegungzurm00vorlgoog/grundlegungzurm00vorlgoog.pdf)重复尝试亦未成功。**绝不通过假定BSB扫描图号、Google Books现代版外观或章内PDF页号声称初版页80已核**。
 - **当前处理策略**：继续接受[Orr数字转录](https://groundlaying.appspot.com/html/diffNotes.html)的1785/1786`Maxime`与1903编辑`Materie`为**D1工作假说**；同步可开展[康德GIII哲学审计](../05-audit/O1-GIII-FREEDOM-AUTONOMY-RECIPROCITY-CIRCLE-AUDIT.md)，不因馆方接口局限停掉其他研究。若实际获得图像，则须记录Canvas稳定ID、原版印字、截图索引、页码及审阅者后才能更改`variant-register.json`中的证据等级。**无需人工批准即可继续哲学/文本两线工作，但不存在用推理代替未见影像的许可。**
+
+
+## 2026-10-30 实际访问回归：BSB-1785独立馆藏仍是“已有目录见证”，不是本批新D3
+
+- **纠偏避免重复计功**：本项目在2026-10-28就已经登记[BSB馆藏](https://www.digitale-sammlungen.de/en/details/bsb10926990)，不是本次才第一次发现。2026-10-30重新查其官方元数据，明确**原实物持有人Bayerische Staatsbibliothek München、馆藏号Res/Ph.pr. 705、对象`bsb10926990`、URN`urn:nbn:de:bvb:12-bsb10926990-7`、VD18 14482908、[8]叶+128印页、152数字图像、BSB于2013-10-18自有馆藏数字化**。与NYPL持有、Google2007扫描、IA156数字页的同名1785馆藏属于**独立馆藏/独立扫描链**，非同一份图像重复上传。馆藏书目层多一名实物见证，**不等于**多一项已读原版内文字。
+- 官方[IIIF接口说明](https://www.digitale-sammlungen.de/en/interfaces)真实规定`https://api.digitale-sammlungen.de/iiif/presentation/v2/{object_id}/manifest`；**实际再次直接访问**[BSB本书manifest](https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10926990/manifest)失败，BSB[viewer](https://www.digitale-sammlungen.de/en/view/bsb10926990?page=5)显示JavaScript/manifest fetch错误，故**没有拿到canvases与特定页图**，绝不可推算印页13、14、17、80的具体零起图序来充数。
+- [NYPL/IA 1785原扫描书目](https://archive.org/details/grundlegungzurm00vorlgoog)当前可复核156页目录，但本次[原PDF](https://archive.org/download/grundlegungzurm00vorlgoog/grundlegungzurm00vorlgoog.pdf)下载又重定向到不可读取的archive文件主机，**未目视1785目标内页**。
+- 本轮另核[Wikimedia Commons单张1785题名页](https://commons.wikimedia.org/wiki/File:Kant_Groundwork_Title.jpg)：馆藏登记未提供该张图的具体原实物馆藏系谱，至多作**孤立题名页的辅助图证**；它**不能代替**BSB/NYPL同一册的连续页及V-003/004/005和V-008的影像D3。
+- **实际等级决定**：BSB和NYPL均`metadata_confirmed / target_page_unseen`；1786 Paderborn印页12–17维持此前真实D3单侧，1785印页13/14/17（另80）均仍未核；V008 1786印80也未目视。文献与版本证据不以网页工具错误为人工验收中止理由，但不能为赶进度假装照片已见。BNB/Warda书目号与本馆完整馆藏系谱另见[Warda编号说明](https://users.manchester.edu/facstaff/ssnaragon/kant/Helps/Warda1919.html)（1785为#90，1786为#91）。
