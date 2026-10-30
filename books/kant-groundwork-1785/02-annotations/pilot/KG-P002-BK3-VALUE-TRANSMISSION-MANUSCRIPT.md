@@ -123,3 +123,18 @@ Leonie Eichhorn, “[Qualities of Will and Ambivalent Moral Worth](https://doi.o
 **友情的新独立规范反方**：[Jessica Isserow2026 *De-Moralizing Friendship* Wiley Early View官方HTML](https://onlinelibrary.wiley.com/doi/10.1111/phpe.70014)§3、§4认为一些友谊义务属于独立于道德的规范域，可能在冲突时为**道德上违义却总体理性可辩护**的偏爱提供理由；§4.3特别区分**为何进入/维系友谊关系**与**已成为朋友时为何为其行动**，并明确后者应出于珍视友人本人而非抽象自我发展收益。这是`MORAL`与`ALL_THINGS_CONSIDERED_RATIONAL`不同的外部规范权威争论，**不是**`C_M=false`还能满足Kahn`C_M∧F`的形式反例；也不能把友谊制度高阶理由偷当每次探访的决定根据。历史康德与现代规范修订继续分两列；G₂权威OPEN。
 
 **对Kahn最公平的结论**：他的准则本来就可能包含对非道德目的的高阶道德准许，不能说“有友谊直接动机，所以完全没有尊重法则”；但他若要从其`F_secondary`推出AA4:400严义的`aus Pflicht`，应**在完整行动准则**中展示`ACTION_VETO`与`REASON_UPTAKE`的不同作用，解释为什么该准则法则的**决定根据**满足400/401文本。Keeling增强可反驳的动机归因机制，并没有替Kahn直接证明其价值桥；当前独立哲学0/7。
+
+
+## 十三、2026-10-31 质料歧义的消除与两级准则审查：AA400≠AA436的“质料”角色
+
+本轮新增[AA4:400/402/421/436逐段对读和Biondi2024出版商开放全文审计](../../05-audit/AA4-400-402-421-436-MATERIAL-GROUND-VS-MATTER-OF-MAXIM-BIONDI-2024.md)，并将[九案例JSON升级至v1.6](../../03-comparisons/KG-P002-BK3-VALUATION-COMPARISON.json)、加入八个可检验的错误推论负例。重要的是**新取得完整论文的不是新作者**：Biondi2024在SOURCE-REGISTER中**原就有K-SEC-04，但之前只有摘要**；本轮现确实直接通读Cambridge正式开放HTML的§1、§2、§3.1–3.3和§4有关全文，并**原位升级旧源卡**，未冒充新文献编号，期刊PDF印527–549未做逐页图证。
+
+**一个能结束旧式伪争论的原典消歧**：[AA4:400.10–16](https://korpora.org/kant/aa04/400.html)的`materielle Triebfeder/alles materielle Princip`是在说明**一个行动真正出于义务时，意志不可由预期效果/经验欲望成为其最终决定原则**；[AA4:436.15–29](https://korpora.org/kant/aa04/436.html)则说**一切准则同时有形式（普遍性）和质料（具体目的）**，其中理性存在者作为目的本身必须限制任意相对目的。由`NO_MATERIAL_FINAL_GROUND`推`NO_END_IN_MAXIM`**无效**，同一康德文本不因此自相矛盾。**反向同样重要**：由`MORAL_LAW_HAS_END_AS_MATTER`推`FRIENDSHIP_DESIRE_IS_ACCEPTABLE_AS_ACTUAL_DETERMINING_GROUND_FOR_DUTIFUL_ACTION`也无效；第二部分结构性表述**没有自动放行Kahn的次要许可动机外延**。
+
+**真正新增一条更具操作性的对抗**：[AA4:402.16–35](https://korpora.org/kant/aa04/402.html)明确通过**守诺**区别为避免声誉损害而遵守诺言，与出于义务而守诺；外在举动可相同，**动机根据的伦理分类却不同**。同一段又从[AA4:402.01–09](https://korpora.org/kant/aa04/402.html)谈普遍立法原则，[AA4:421.06–08](https://korpora.org/kant/aa04/421.html)把可普遍法则化作为**完整准则**的规范要求，而非“只要动作看着合法就通过”。因此形成**必须分开的两个审题**：
+1. **`N: FULL_MAXIM_NORMATIVE_TEST`**：重构情境、目的、行动方式、人格作为目的的限制、主体实际拟用的理由，然后判断规范内容可否成立；**不能只测试裸动作外观**。某条完整准则是否能普遍化必须实审，不能从同样外在守诺的结果自动假定`U=true`。
+2. **`D: ACTUAL_DETERMINING_GROUND_TEST`**：即使规范判断允许，仍须问真实这次行为由法则、友情、名誉或混合决定；Kahn的`F_secondary`是更强的**实际准则中必要许可理由**而非结果合法的自动标签，Herman/Bader不同意所有这些实例都应获得**康德严义**特殊W。AA4:407仍禁止从录像/自述完全确定内在动机。
+
+**第三层W不能被前两层循环定义**：即使`C`和`F`均设定成立，Kahn2026现代式`W_KAHN⇔C∧(F_primary∨F_secondary)`是作者提出并在§3以好意志派生辩护的主张；对于**仅许可**行动是否就是1785康德AA400严义`aus Pflicht`，`BK3_SCOPE_SECONDARY`仍OPEN。严义原典从[AA4:398](https://korpora.org/kant/aa04/398.html)区分仁爱、从400区分法则真正决定出发；Biondi的法则形质构成和Kleingeld逆溯方法都**不应被改造成Kahn特殊W充分式的独立审稿背书**。
+
+**这次论证的净进展**是把旧争议拆成三种**不同范畴**：`MATERIAL_END_CONTENT`、`EMPIRICAL_DETERMINING_INCENTIVE`、`FORMAL_MORAL_TEST`；并明确两条独立轴`NORMATIVE_MAXIM_STATUS`与`ACTUAL_WILLING`。另须看`REASON_UPTAKE`（Keeling2024）是否可成为`D`的非循环实证线索，但它**不是**`W`本身。AA402/421/436全部在原定AA393–400首批分母之外，仅D1数字德文转录；哲学独立审查仍**0/7**，1785原印与V008双版D3未核，不运行Actions/CI。
