@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.4",
+  "schema_version": "1.5",
   "project": "kant-groundwork-1785",
   "scope": {
     "primary_pilot": "AA4:393-400",
@@ -986,5 +986,207 @@
     "proof_open": true,
     "independent_philosophical_acceptance": false,
     "kahn_value_formula_is_scholar_thesis": "W_K iff C and F_K, with main/secondary motive as part of operative maxim"
+  },
+  "aa400_exclusion_selection_audit": {
+    "status": "AUTHOR_SIDE_D1_MICROEXEGESIS_OPEN",
+    "eval_unit_id": "WUNIT_U01",
+    "actual_maxim_id": "MAX_WUNIT_U01",
+    "linked_to_parent_audit": "gw_value_transmission_audit",
+    "historical_kant_resolution": "OPEN",
+    "textual_anchors": [
+      {
+        "id": "AA400_FORMAL",
+        "url": "https://korpora.org/kant/aa04/400.html",
+        "AA_lines": "10-16",
+        "snippet": "formelle Princip des Wollens überhaupt bestimmt",
+        "source_grade": "AA_DIGITAL_GERMAN_D1",
+        "claim": "AUS_PFLICHT_IMPLIES_FORMAL_DETERMINATION"
+      },
+      {
+        "id": "AA400_AUSCHLUSS",
+        "url": "https://korpora.org/kant/aa04/400.html",
+        "AA_lines": "25-33",
+        "snippet": "wenigstens diese von deren Überschlage bei der Wahl ganz ausschließt",
+        "source_grade": "AA_DIGITAL_GERMAN_D1",
+        "claim": "EXCLUDE_INCLINATION_FROM_CALCULATION_AT_CHOICE_NOT_MERE_FUTURE_PROHIBITION_CHECK"
+      },
+      {
+        "id": "AA400_MAXIM_NOTE",
+        "url": "https://korpora.org/kant/aa04/400.html",
+        "AA_lines": "footnote",
+        "snippet": "Maxime ist das subjective Princip des Wollens",
+        "source_grade": "AA_DIGITAL_GERMAN_D1",
+        "claim": "ACTUAL_SUBJECTIVE_MAXIM_DISTINCT_FROM_OBJECTIVE_LAW"
+      },
+      {
+        "id": "AA401_BESTIMMUNG",
+        "url": "https://korpora.org/kant/aa04/401.html",
+        "AA_lines": "11-16",
+        "snippet": "Vorstellung des Gesetzes ... Bestimmungsgrund des Willens",
+        "source_grade": "CROSS_PASSAGE_AA_DIGITAL_GERMAN_D1",
+        "claim": "REPRESENTATION_OF_LAW_NOT_EXPECTED_EFFECT_IS_GROUND"
+      },
+      {
+        "id": "AA401_RESPECT_NOTE",
+        "url": "https://korpora.org/kant/aa04/401.html",
+        "AA_lines": "footnote",
+        "snippet": "Achtung ... Wirkung des Gesetzes aufs Subject und nicht als Ursache desselben",
+        "source_grade": "CROSS_PASSAGE_AA_DIGITAL_GERMAN_D1",
+        "claim": "RESPECT_IS_EFFECT_OF_LAW_ON_SUBJECT_NOT_ORIGIN_OF_LAW"
+      },
+      {
+        "id": "KAHN_MOTIVE",
+        "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/phin.70036",
+        "section": "1 and note 15",
+        "source_grade": "PUBLISHER_HTML",
+        "claim": "SECONDARY_MOTIVE_IN_ACTUAL_MAXIM_AND_RESPECT_NOT_IDENTICAL_WITH_COGNITION"
+      },
+      {
+        "id": "KAHN_WORTH",
+        "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/phin.70036",
+        "section": "3",
+        "source_grade": "PUBLISHER_HTML",
+        "claim": "GOOD_WILL_INSTANCE_AND_DERIVATIVE_WORTH_IN_KAHN_INTERPRETATION"
+      }
+    ],
+    "levels": [
+      {
+        "id": "L0_ADMISSIBILITY",
+        "what_determined": "WHICH_OPTION_CAN_BE_MORALLY_CONSIDERED",
+        "law_role": "LIVE_NORMATIVE_PRIORITY_STIPULATED",
+        "choosing_reason": "LAW_GATES_ELIGIBILITY",
+        "evidential_status": "THOUGHT_EXPERIMENT_ONLY"
+      },
+      {
+        "id": "L1_SELECTION",
+        "what_determined": "WHY_VISIT_FRIEND_RATHER_THAN_ANOTHER_PERMISSIBLE_OPTION",
+        "law_role": "PERMISSIBILITY_UNDERDETERMINES_A_VS_B",
+        "choosing_reason": "FRIENDSHIP_POSITIVE_REASON_STIPULATED",
+        "evidential_status": "THOUGHT_EXPERIMENT_ONLY"
+      },
+      {
+        "id": "L2_INTEGRATED_MAXIM",
+        "what_determined": "WHETHER_THE_ENTIRE_ACTION_AS_WILLED_DISPLAYS_GOOD_WILL",
+        "law_role": "SCOPE_OF_FORMAL_PRIORITY_DISPUTED",
+        "choosing_reason": "LAW_PRIORITY_PLUS_FRIENDSHIP_AS_A_UNIFIED_SUBJECTIVE_MAXIM",
+        "evidential_status": "KAHN_STRONGEST_AUTHOR_SIDE_RECONSTRUCTION_NOT_HISTORICALLY_SETTLED"
+      }
+    ],
+    "permission_alternatives": [
+      {
+        "id": "a",
+        "label": "VISIT_FRIEND",
+        "permission": "PERMITTED_STIPULATED",
+        "actual_choice": true,
+        "individuating_positive_reason": "FRIENDSHIP"
+      },
+      {
+        "id": "b",
+        "label": "READ_AT_HOME",
+        "permission": "PERMITTED_STIPULATED",
+        "actual_choice": false,
+        "individuating_positive_reason": "OTHER_ALLOWED_INTEREST"
+      },
+      {
+        "id": "c",
+        "label": "FORBIDDEN_OPTION",
+        "permission": "FORBIDDEN_STIPULATED",
+        "actual_choice": false,
+        "individuating_positive_reason": "NOT_RELEVANT"
+      }
+    ],
+    "discriminative_deductions": {
+      "permission_a_and_b_does_not_entail_law_selects_a": true,
+      "inability_to_select_a_among_allowed_does_not_entail_gate_inert": true,
+      "live_gate_does_not_entail_aa400_ground_for_whole_a": true,
+      "law_restricts_admissibility_in_same_maxim": true,
+      "strict_aa400_compatibility_with_secondary_friendship_open": true,
+      "historically_proven_for_kahn": false,
+      "evidence_type": "PURELY_CONCEPTUAL_CONTRAST_IN_STIPULATED_U01"
+    },
+    "deontic_mode": "MERELY_PERMITTED",
+    "respect_direction": {
+      "law_representation": "OBJECTIVE_GROUND_CANDIDATE_FOR_AUS_PFLICHT",
+      "respect": "SUBJECTIVE_EFFECT_OF_LAW_NOT_CAUSE_OF_LAW",
+      "respect_can_have_motivational_role": true,
+      "mere_self_report_respect_proves_law_ground": false,
+      "kantian_exegesis_overall": "STILL_OPEN"
+    },
+    "exegesis_rivals": [
+      {
+        "id": "R_STRICT_SCOPE",
+        "status": "LIVE_RIVAL",
+        "textual_hook": "AA400.15-16_AND_25-33",
+        "claim": "The entire particular choice must exclude material grounds; mere veto at L0 cannot make L1 positively chosen act strict aus Pflicht"
+      },
+      {
+        "id": "R_INTEGRATED_PRIORITY",
+        "status": "LIVE_RIVAL",
+        "textual_hook": "AA400_MAXIM_NOTE_AND_KAHN_2026_SEC1",
+        "claim": "The whole action-as-willed can have law priority in its constitutive maxim, while friendship selects among allowed ends; Kahn's W derivation may hold"
+      },
+      {
+        "id": "R_AGNOSTIC",
+        "status": "AUTHOR_RESEARCH_DEFAULT",
+        "textual_hook": "AA400.10-16_AA401.11-16",
+        "claim": "Both require a missing textual bridge about scope of determining ground; no unique historical Kant verdict"
+      }
+    ],
+    "forbidden_inferences": [
+      {
+        "id": "X01",
+        "error": "REAL_LAW_VETO_PROVES_THIS_POSITIVE_VISIT_CHOSEN_FOR_LAW",
+        "reject": true
+      },
+      {
+        "id": "X02",
+        "error": "LAW_DOES_NOT_DISCRIMINATE_BETWEEN_TWO_ALLOWED_OPTIONS_IMPLIES_GATE_INERT",
+        "reject": true
+      },
+      {
+        "id": "X03",
+        "error": "AA400_AUS_PFLICHT_IMPLIES_FORMAL_GROUND_LICENSES_CONVERSE_FROM_ANY_FORMAL_LIMIT",
+        "reject": true
+      },
+      {
+        "id": "X04",
+        "error": "AA400_WENIGSTENS_GANZ_AUSSCHLIESST_ONLY_MEANS_DO_NOT_BREAK_A_LAW",
+        "reject": true
+      },
+      {
+        "id": "X05",
+        "error": "AA400_ALL_MATERIAL_EXCLUDED_PROVES_EMOTION_CAN_NEVER_BE_PRESENT",
+        "reject": true
+      },
+      {
+        "id": "X06",
+        "error": "AA401_RESPECT_EFFECT_OF_LAW_MEANS_RESPECT_CANNOT_MOTIVATE",
+        "reject": true
+      },
+      {
+        "id": "X07",
+        "error": "RESPECT_SELF_REPORT_CERTIFIES_KANT_HISTORICAL_GROUND",
+        "reject": true
+      },
+      {
+        "id": "X08",
+        "error": "EDITOR_TWO_LEVEL_MODEL_IS_KANT_VOCABULARY_OR_UNIQUE_TRUE_KANTIAN_THEORY",
+        "reject": true
+      },
+      {
+        "id": "X09",
+        "error": "LAW_PRIORITY_AS_ADMISSIBILITY_EQUALS_LAW_SELECTIVE_DETERMINATION_AT_L1",
+        "reject": true
+      },
+      {
+        "id": "X10",
+        "error": "UNITY_OF_MAXIM_ALREADY_PROVES_HERMAN_W_OR_KANT_AA400_W",
+        "reject": true
+      }
+    ],
+    "next_proof_obligation": "PROVE_OR_REFUTE_COMPATIBILITY_OF_AA400_EXCLUSION_OF_MATERIAL_INCENTIVES_WITH_KAHN_ACTUAL_SECONDARY_LIMIT_IN_SAME_MAXIM",
+    "source_scope": "AA400_MAIN_SAMPLE_D1; AA401_CROSS_PASSAGE_D1; no 1785 D3",
+    "independent_philosophical_acceptance": false,
+    "source_report": "../05-audit/BK3-AA400-NEGATIVE-EXCLUSION-VS-POSITIVE-DETERMINATION-2026.md"
   }
 }
