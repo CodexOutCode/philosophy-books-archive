@@ -1,5 +1,14 @@
 # 接手说明｜当前阶段
 
+## 2026-10-31 最新接力｜AA400主观准则脚注与友情正面选择的真正冲突
+
+- **原典本轮推进不再只是引用AA400强词**：[AA4:399.35–37](https://korpora.org/kant/aa04/399.html)第二命题仅对**已经从义务行动**把特殊W归于决定它的`Maxime`；[AA4:400.01–16](https://korpora.org/kant/aa04/400.html)形式先天意愿原则对后天质料`Triebfeder`的排斥，具明确`wenn Handlung aus Pflicht`条件前件；**本次首次将[AA4:400同页`Maxime`脚注](https://korpora.org/kant/aa04/400.html)列成主证据：`Maxime`是意愿的**主观原则**，`praktisches Gesetz`是**客观原则**，二者不能直接等同**。AA400.25–29法则能成为敬重对象的句法范围与29–33从义务行动`ganz absondern`强排除仍需分离；**不是情感存在就无W，也绝不能将真实许可门直接充作完整严义W证明**。
+- **真实新对抗点——Kahn原作不是只说“友情可以共存”**：[Kahn2026 Wiley正式全文§1第110–115行](https://onlinelibrary.wiley.com/doi/full/10.1111/phin.70036)明确：仅许可行动的次要义务动机实际准则中**必须另有非义务动机**作正面选择，法则是仍然真的限制性理由；Kahn§1第124–128还强调`conative`，非仅知道许可的`doxastic`状态。对原固定U01，`F_POSITIVE_SELECTOR=TRUE`（友情实择a而非合法b）、`F_ULTIMATE_AUTHORITY=FALSE`（友情不覆写法则）**同时真**，不能替反方把友情直接写成违义，也不能替Kahn将友情降级成被动感情。
+- **两条历史解释强桥明确待证**：`H_STRICT_ENTIRE_ACTION`依据AA400`alles materielle Princip entzogen`和`ganz absondern`要求正面选择不作**整项行为**的严格决定根据；`H_INTEGRATED_PRIORITY`（Kahn强答）认为法则决定整合准则的规范授权，友情只在同等合法选项中选择。**目前没有由AA399–400直接证明任一者对历史康德必然胜出**，尤其“法律支配最高规范权威”未必足够解释`FORMAL_GROUND`作用于**整项a**而非只作用于门槛。Wood2008`N_B/N_X`也仍未定。
+- **本轮真正提交**：[一手原典脚注与Kahn次要动机严格冲突报告](../05-audit/BK3-AA400-MAXIM-LAW-SUBJECTIVE-OBJECTIVE-POSITIVE-SELECTION-2026.md)、P002正文**§二十九**、[原E10/A4/U5同U01模型v1.13](../03-comparisons/BK3-COUNTERFACTUAL-BASING-EVIDENCE-PROTOCOL-2026.json)与14条坏推论拒绝、离线校验器、SOURCE-REGISTER新增**K-PRI-40、K-SEC-79**、TODO/验收日志。主AA4:393–400不扩，D1不升级为1785首印/V008双D3，哲学独立验收依旧**0/7**。
+- **下一自然任务**：用`AA400_STRONG_EXCLUSION`精确判定**意志整个行为**与**规范授权**何者受“撤去质料原则”限制，并在同一U01中分配`MORAL_WORTH_BEARER`（整项友访a、整个Maxime或只是守法选择部分）；要以真实德文句法、康德行动单位理论做对抗，不要造第11个案例。维持Wood2014 OUP§1.5未核、PR38 Draft未合并，绝不跑Actions/CI。
+
+
 ## 2026-10-31 最新接力｜AA401预期效果可由别因产生≠同一外显行动的因果必要
 
 - **真原典证据增量**：本轮逐行检查[AA4:399.35–37](https://korpora.org/kant/aa04/399.html)第二命题（特殊行动W在准则不在目的）、[AA4:400.01–33](https://korpora.org/kant/aa04/400.html)“若出于义务则形式原则决定、第三命题`Pflicht ist die Nothwendigkeit einer Handlung aus Achtung fürs Gesetz`、对象作为效果可为倾向对象但敬重对象是法则”，尤其首次将[AA4:401.03–16](https://korpora.org/kant/aa04/401.html)“`diese Wirkungen`可由**其他原因**产生”作为逻辑核心。康德论的是**行动预期效果e**可由别因实现，不是“移除义务动机后**同一主体外显行动a**必不发生”，更不是“真实许可门令整个仅许可访友立即有W”。AA401只跨段D1，原AA393–400主分母不扩。
