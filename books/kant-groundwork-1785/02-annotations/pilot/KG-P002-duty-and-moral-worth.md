@@ -1,5 +1,9 @@
 # KG-P002｜义务与道德价值（AA 4:397–400，待审工作稿）
 
+## 2026-10-31 第二部分AA439的反向校准：被允许≠实际出于义务≠单次行动严义W
+
+新增[AA437–439连续中文工作稿](../AA437-439-GOOD-WILL-TO-KINGDOM-AUTONOMY-DUTY-VERSIONED-2026.md)及[AA438–439逻辑审计](../../05-audit/AA438-439-DENN-DEM-KINGDOM-PERMISSIBILITY-VALIDITY-AUDIT-2026.md)作为**第二部分跨段文本控制，不扩KG-P002 AA397–400主试验范围**。[AA439.24–34](https://korpora.org/kant/aa04/439.html)明区分行动与自律相容的`erlaubt`（允许）、对非圣洁意志的`Verbindlichkeit`（道德约束）、`Pflicht`（行动的客观应当），未直接从允许性推出该个体此次主观上真的`aus Pflicht`，更未一语完成行动严义`W`的证明。把这层区别加到[原BK3机器比较模型](../../03-comparisons/KG-P002-BK3-VALUATION-COMPARISON.json)附加字段，**所有旧case与10E/4A/5U未改**。该段仍可由Kahn/Herman/Bader提出竞争解释，独立哲学审查0/7、1785原印未核。
+
 状态：初步微样本；已检查 AA 4:397–400 的可读转录并与 Gutenberg 第一部分连续文本对照。尚未完成 1785 初版图像校勘、独立内容审查或术语冻结。
 
 ## 2026-10-31 版别句法实核：V-002（1786原印p11）与思想实验的假定性
