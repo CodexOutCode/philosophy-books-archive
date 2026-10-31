@@ -1,5 +1,10 @@
 # 唯一长期 TODO｜《道德形而上学奠基》
 
+## 2026-10-31 AA400主观准则与客观法则、Kahn友情正面选取（新证据落地）
+
+**已实研并提交**：[AA4:400脚注](https://korpora.org/kant/aa04/400.html)明定`Maxime`为主观意愿原则、实践法则为客观原则；[AA399.35–37](https://korpora.org/kant/aa04/399.html)出于义务行动的W在`Maxime`；AA400.10–16以`wenn Handlung aus Pflicht`限制形式原则及`alles materielle Princip entzogen`，AA400.29–33仍强说`ganz absondern`。与[Kahn2026 Wiley原作§1第110–115行](https://onlinelibrary.wiley.com/doi/full/10.1111/phin.70036)**仅许可次要义务动机准则必须有另一非义务动机**直接比较，这是比“友情情感可共存”更强的反方压力。在原U01中友情**真实**正面择a而非同许可b、法则**真实**限制，故`F_POSITIVE_SELECTOR=true`与`F_ULTIMATE_AUTHORITY=false`同时成立；**不能以其中一项直接推出整项严义W真假**。[独立报告](../05-audit/BK3-AA400-MAXIM-LAW-SUBJECTIVE-OBJECTIVE-POSITIVE-SELECTION-2026.md)、P002**§29**、[旧E10/A4/U5同U01机器模型v1.13](../03-comparisons/BK3-COUNTERFACTUAL-BASING-EVIDENCE-PROTOCOL-2026.json)和离线校验器、SOURCE-REGISTER新增`K-PRI-40/K-SEC-79`。**下一证明点**：`AA400_FORMAT_GROUND`是否控制**整项具体选取a**还是仅“准则被规范许可”的顶层条件；`H_STRICT_ENTIRE_ACTION/H_INTEGRATED_PRIORITY`双桥仍OPEN。七项哲学独立0/7，1785初印/V008双版D3未查，Wood2014 OUP§1.5原文未见，PR38 Draft未合并、禁Actions/CI。
+
+
 ## 2026-10-31 AA401预期效果的“别因可致”与行为必要性两种对象（实质原典研究已交付，解释桥未关）
 
 **已完成作者侧回源**：[AA4:401.03–10](https://korpora.org/kant/aa04/401.html)`diese Wirkungen`的**预期效果e**可由别的原因产生，随后11–16行特指法则表象作为**意志决定根据**而非结果使严义价值成立；这是结果归属证明而**不是**Wood式`WITHOUT_DUTY_SAME_OUTWARD_ACTION_WOULD_NOT_OCCUR`的外显行为反事实。因此加入`N_E(e)`仅标结果可替代可能性，保留原`N_C(g,m)=TRUE_STIPULATED`、`N_B(g,a)/N_X(g,a)=UNDETERMINED`；`N_E⇒N_B`及`N_E⇒STRICT_W`均禁止。已逐行复核[AA4:399.35–37、AA4:400.01–33](https://korpora.org/kant/aa04/400.html)“出于义务”前件及形式原则。**同一批Wood原作者新页**：[《Kantian Ethics》第2章§4印35–38](https://circuitdebater.org/w/images/4/49/Allen_W._Wood_-_Kantian_Ethics_%282007%29.pdf)连续正文，网页截图核印35/PDF54、38/PDF57：理性产生感情／欲求与经验倾向推动行动不是一回事，但**U01友情究竟属哪种角色仍OPEN**。[新综合报告](../05-audit/BK3-AA399-401-EFFECT-ALTERNATIVE-CAUSES-NECESSITY-AND-RATIONAL-FEELING-2026.md)、主论文**§28**、[原模型v1.12](../03-comparisons/BK3-COUNTERFACTUAL-BASING-EVIDENCE-PROTOCOL-2026.json)、离线防错、来源`K-PRI-39/K-SEC-78`已完成。**下一任务**聚焦AA400–401的`FORMAL_DETERMINATION`是否支持哪一价值载体，不再把Wood外显行为的反事实必要当康德AA401直接句意；Wood2014 OUP§1.5未读，1785初版/V008原印D3未核，旧E10/A4/U5不扩，七义务独立哲学**0/7**，PR38 Draft不合并、不Actions/CI。
