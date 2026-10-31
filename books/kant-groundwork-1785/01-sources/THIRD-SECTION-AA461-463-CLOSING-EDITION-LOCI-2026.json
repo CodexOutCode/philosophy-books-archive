@@ -1,0 +1,70 @@
+{
+  "schema_version": "0.1",
+  "created": "2026-11-01",
+  "work": "Kant Groundwork 1785/1786/1903",
+  "scope": "AA461.36–463.33 exact historical readings kept separate from previous V9, X11, and T3 records",
+  "source": "https://groundlaying.appspot.com/html/diffNotes.html",
+  "AA1903": {
+    "pdf": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Immanuel_Kant%27s_gesammelte_Schriften._Band_4_-_Grundlegung_zur_Metaphysik_der_Sitten.pdf",
+    "image_pdf_pages_zero_based": [
+      80,
+      81
+    ],
+    "printed_pages": [
+      462,
+      463
+    ],
+    "grade": "D3_AA1903_ONLY"
+  },
+  "Hartknoch_A1_p127_128_D3": false,
+  "Hartknoch_A2_p127_128_D3": false,
+  "locuses": [
+    {
+      "id": "T3-CLOSING-161-WELCHEN-EDITOR",
+      "printed_A1": "127.04",
+      "printed_A2": "127.04",
+      "AA": "462.35",
+      "A1": "zu welchen",
+      "A2": "zu welchen",
+      "edited_1786v": "zu welchem",
+      "class": "LATER_EDITORIAL_CASE_NOT_A1_A2_READING",
+      "description": "Both early editions share welchen; modern editor changes to welchem, not an author's second edition rewrite.",
+      "source_grade_A1": "D1_Orr_not_original_image",
+      "source_grade_A2": "D1_Orr_not_original_image",
+      "A1_D3": false,
+      "A2_D3": false
+    },
+    {
+      "id": "T3-CLOSING-162-DESSELBEN-DERSELBEN",
+      "printed_A1": "127.21",
+      "printed_A2": "127.21",
+      "AA": "463.11–13",
+      "A1": "eben desselben Vernunft",
+      "A2": "eben derselben Vernunft",
+      "class": "AUTHOR_EDITION_D1_PRONOUN",
+      "description": "First to second real pronominal reading difference in reason's explanation/condition limits.",
+      "source_grade_A1": "D1_Orr_not_original_image",
+      "source_grade_A2": "D1_Orr_not_original_image",
+      "A1_D3": false,
+      "A2_D3": false
+    },
+    {
+      "id": "T3-CLOSING-163-DINGUNG-DIGUNG",
+      "printed_A1": "128.01",
+      "printed_A2": "128.01",
+      "AA": "463.16–17",
+      "A1": "dingung [second half of Bedingung]",
+      "A2": "digung [second half of Bedingung]",
+      "edited_1786v": "dingung",
+      "class": "HYPHENATED_LINE_PRINT_VARIANT_D1",
+      "description": "Line split spelling/typographic issue, cannot infer a new concept of conditions.",
+      "source_grade_A1": "D1_Orr_not_original_image",
+      "source_grade_A2": "D1_Orr_not_original_image",
+      "A1_D3": false,
+      "A2_D3": false
+    }
+  ],
+  "translation": "books/kant-groundwork-1785/02-annotations/AA461-463-FINAL-LIMIT-AND-CLOSING-NOTE-CHINESE-2026.md",
+  "independent_acceptance": "0/7",
+  "no_ci": true
+}
