@@ -45,6 +45,7 @@ CHECKED_CSVS = (
     "d40-first-analogy-continuity-ledger.csv",
     "d41-permanence-quantifier-proof-gates-ledger.csv",
     "d42-time-standard-bearer-ledger.csv",
+    "d43-third-analogy-dependency-ledger.csv",
 )
 GRAPH = ROOT / "04-visuals" / "pilot-b-d8-argument-map.json"
 TODO = ROOT / "00-control" / "TODO.md"

@@ -3166,6 +3166,119 @@
         "KCPR-076"
       ],
       "revision_trigger": "D43 独立竞争解释、经验时间标准许可证及 B Quantum 审计。"
+    },
+    {
+      "id": "P-D43-01",
+      "kind": "PREMISE",
+      "label": "B AA III 180–181 第三类比把客观共时与主体可逆领会区分，并将多实体的对象共时与相互作用联系",
+      "version": "B",
+      "anchors": [
+        "AA III 180:25–181:27"
+      ],
+      "status": "primary_transcription_checked",
+      "evidence_type": "T",
+      "rationale": "B 学术转录直接核读，Landy 论文全文提取已读但PDF图像403；作者侧对抗性重构不代表独立学术审查。",
+      "source_refs": [
+        "KCPR-080"
+      ],
+      "revision_trigger": "D44 对照 A 版第三类比与独立许可 R*，核历史印页图像。"
+    },
+    {
+      "id": "P-D43-02",
+      "kind": "PREMISE",
+      "label": "B AA III 181–183 孤立实体的共时不能经验确定；光/相互影响可为经验共同性提供联系",
+      "version": "B",
+      "anchors": [
+        "AA III 181:37–183:26"
+      ],
+      "status": "primary_transcription_checked",
+      "evidence_type": "T",
+      "rationale": "B 学术转录直接核读，Landy 论文全文提取已读但PDF图像403；作者侧对抗性重构不代表独立学术审查。",
+      "source_refs": [
+        "KCPR-080"
+      ],
+      "revision_trigger": "D44 对照 A 版第三类比与独立许可 R*，核历史印页图像。"
+    },
+    {
+      "id": "I-D43-01",
+      "kind": "INTERPRETATION",
+      "label": "DEP43-A：第一类比持存→第二类比客观相继→第三类比客观共时→时钟同步是有条件的合法后继应用",
+      "version": "researcher",
+      "anchors": [
+        "D43 §4"
+      ],
+      "status": "conditional",
+      "evidence_type": "I",
+      "rationale": "B 学术转录直接核读，Landy 论文全文提取已读但PDF图像403；作者侧对抗性重构不代表独立学术审查。",
+      "source_refs": [
+        "KCPR-080"
+      ],
+      "revision_trigger": "D44 对照 A 版第三类比与独立许可 R*，核历史印页图像。"
+    },
+    {
+      "id": "O-D43-01",
+      "kind": "OBJECTION",
+      "label": "HR 时钟同步若必须借第三类比，则不能未经额外 R* 许可反过来作为对第一类比的独立反证",
+      "version": "researcher",
+      "anchors": [
+        "D43 §3–4"
+      ],
+      "status": "open",
+      "evidence_type": "I",
+      "rationale": "B 学术转录直接核读，Landy 论文全文提取已读但PDF图像403；作者侧对抗性重构不代表独立学术审查。",
+      "source_refs": [
+        "KCPR-080"
+      ],
+      "revision_trigger": "D44 对照 A 版第三类比与独立许可 R*，核历史印页图像。"
+    },
+    {
+      "id": "O-D43-02",
+      "kind": "OBJECTION",
+      "label": "HL 唯一终极标准并不直接蕴含数值唯一实体；B 第三类比本身以空间多实体互惠为对象",
+      "version": "B+researcher",
+      "anchors": [
+        "AA III 180–183; D43 §2–4"
+      ],
+      "status": "open",
+      "evidence_type": "I",
+      "rationale": "B 学术转录直接核读，Landy 论文全文提取已读但PDF图像403；作者侧对抗性重构不代表独立学术审查。",
+      "source_refs": [
+        "KCPR-080"
+      ],
+      "revision_trigger": "D44 对照 A 版第三类比与独立许可 R*，核历史印页图像。"
+    },
+    {
+      "id": "Q-D43-01",
+      "kind": "OPEN_QUESTION",
+      "label": "R*：客观时钟同步能否在不预设第一/第二/第三类比待证结论的条件下获得经验许可？",
+      "version": "researcher",
+      "anchors": [
+        "D43 §4–6"
+      ],
+      "status": "open",
+      "evidence_type": "I",
+      "rationale": "B 学术转录直接核读，Landy 论文全文提取已读但PDF图像403；作者侧对抗性重构不代表独立学术审查。",
+      "source_refs": [
+        "KCPR-080"
+      ],
+      "revision_trigger": "D44 对照 A 版第三类比与独立许可 R*，核历史印页图像。"
+    },
+    {
+      "id": "Q-D43-02",
+      "kind": "OPEN_QUESTION",
+      "label": "Landy 元层唯一实体规制性与第三类比经验多实体的量词如何协调？",
+      "version": "researcher",
+      "anchors": [
+        "Landy 2014 pp339–342; AA III 180–183"
+      ],
+      "status": "open",
+      "evidence_type": "I",
+      "rationale": "B 学术转录直接核读，Landy 论文全文提取已读但PDF图像403；作者侧对抗性重构不代表独立学术审查。",
+      "source_refs": [
+        "KCPR-080",
+        "KCPR-076"
+      ],
+      "revision_trigger": "D44 对照 A 版第三类比与独立许可 R*，核历史印页图像。"
     }
   ],
   "edges": [
@@ -6369,6 +6482,141 @@
         "Mathematical gluing automatically means Kant counterexample succeeds"
       ],
       "revision_trigger": "独立验证 STD/BEARER 与同时性经验许可，原版印影/现代PDF页图审查。"
+    },
+    {
+      "id": "I-D43-E01",
+      "from": "P-D43-01",
+      "to": "I-D43-01",
+      "relation": "SUPPORTS",
+      "status": "open",
+      "version_scope": "B+researcher",
+      "anchor": "AA III 180–183; Landy 2014 pp331–345",
+      "warrant": "关系边表明依赖/限定而非演绎充分性；第三类比的经验共时许可证不能被未证同步结果反向证明。",
+      "alternatives": [
+        "数学拼接已证客观共时",
+        "唯一时间标准必然排除一切复数经验实体"
+      ],
+      "revision_trigger": "D44 第一/三类比非循环对读、原印页图和独立审查。"
+    },
+    {
+      "id": "I-D43-E02",
+      "from": "P-D43-02",
+      "to": "O-D43-01",
+      "relation": "SUPPORTS",
+      "status": "open",
+      "version_scope": "B+researcher",
+      "anchor": "AA III 180–183; Landy 2014 pp331–345",
+      "warrant": "关系边表明依赖/限定而非演绎充分性；第三类比的经验共时许可证不能被未证同步结果反向证明。",
+      "alternatives": [
+        "数学拼接已证客观共时",
+        "唯一时间标准必然排除一切复数经验实体"
+      ],
+      "revision_trigger": "D44 第一/三类比非循环对读、原印页图和独立审查。"
+    },
+    {
+      "id": "I-D43-E03",
+      "from": "O-D43-01",
+      "to": "Q-D43-01",
+      "relation": "SUPPORTS",
+      "status": "open",
+      "version_scope": "B+researcher",
+      "anchor": "AA III 180–183; Landy 2014 pp331–345",
+      "warrant": "关系边表明依赖/限定而非演绎充分性；第三类比的经验共时许可证不能被未证同步结果反向证明。",
+      "alternatives": [
+        "数学拼接已证客观共时",
+        "唯一时间标准必然排除一切复数经验实体"
+      ],
+      "revision_trigger": "D44 第一/三类比非循环对读、原印页图和独立审查。"
+    },
+    {
+      "id": "I-D43-E04",
+      "from": "I-D43-01",
+      "to": "Q-D43-01",
+      "relation": "DEPENDS_ON",
+      "status": "open",
+      "version_scope": "B+researcher",
+      "anchor": "AA III 180–183; Landy 2014 pp331–345",
+      "warrant": "关系边表明依赖/限定而非演绎充分性；第三类比的经验共时许可证不能被未证同步结果反向证明。",
+      "alternatives": [
+        "数学拼接已证客观共时",
+        "唯一时间标准必然排除一切复数经验实体"
+      ],
+      "revision_trigger": "D44 第一/三类比非循环对读、原印页图和独立审查。"
+    },
+    {
+      "id": "I-D43-E05",
+      "from": "O-D43-02",
+      "to": "Q-D43-02",
+      "relation": "SUPPORTS",
+      "status": "open",
+      "version_scope": "B+researcher",
+      "anchor": "AA III 180–183; Landy 2014 pp331–345",
+      "warrant": "关系边表明依赖/限定而非演绎充分性；第三类比的经验共时许可证不能被未证同步结果反向证明。",
+      "alternatives": [
+        "数学拼接已证客观共时",
+        "唯一时间标准必然排除一切复数经验实体"
+      ],
+      "revision_trigger": "D44 第一/三类比非循环对读、原印页图和独立审查。"
+    },
+    {
+      "id": "I-D43-E06",
+      "from": "Q-D43-02",
+      "to": "Q-D42-02",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B+researcher",
+      "anchor": "AA III 180–183; Landy 2014 pp331–345",
+      "warrant": "关系边表明依赖/限定而非演绎充分性；第三类比的经验共时许可证不能被未证同步结果反向证明。",
+      "alternatives": [
+        "数学拼接已证客观共时",
+        "唯一时间标准必然排除一切复数经验实体"
+      ],
+      "revision_trigger": "D44 第一/三类比非循环对读、原印页图和独立审查。"
+    },
+    {
+      "id": "I-D43-E07",
+      "from": "P-D43-01",
+      "to": "O-D42-01",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B+researcher",
+      "anchor": "AA III 180–183; Landy 2014 pp331–345",
+      "warrant": "关系边表明依赖/限定而非演绎充分性；第三类比的经验共时许可证不能被未证同步结果反向证明。",
+      "alternatives": [
+        "数学拼接已证客观共时",
+        "唯一时间标准必然排除一切复数经验实体"
+      ],
+      "revision_trigger": "D44 第一/三类比非循环对读、原印页图和独立审查。"
+    },
+    {
+      "id": "I-D43-E08",
+      "from": "Q-D43-01",
+      "to": "Q-D42-01",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B+researcher",
+      "anchor": "AA III 180–183; Landy 2014 pp331–345",
+      "warrant": "关系边表明依赖/限定而非演绎充分性；第三类比的经验共时许可证不能被未证同步结果反向证明。",
+      "alternatives": [
+        "数学拼接已证客观共时",
+        "唯一时间标准必然排除一切复数经验实体"
+      ],
+      "revision_trigger": "D44 第一/三类比非循环对读、原印页图和独立审查。"
+    },
+    {
+      "id": "I-D43-E09",
+      "from": "I-D43-01",
+      "to": "Q-D39-01",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B+researcher",
+      "anchor": "AA III 180–183; Landy 2014 pp331–345",
+      "warrant": "关系边表明依赖/限定而非演绎充分性；第三类比的经验共时许可证不能被未证同步结果反向证明。",
+      "alternatives": [
+        "数学拼接已证客观共时",
+        "唯一时间标准必然排除一切复数经验实体"
+      ],
+      "revision_trigger": "D44 第一/三类比非循环对读、原印页图和独立审查。"
     }
   ]
 }
