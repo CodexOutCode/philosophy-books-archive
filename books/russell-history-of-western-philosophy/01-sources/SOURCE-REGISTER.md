@@ -175,3 +175,12 @@ All exact access limits and next steps: [R01-K cards](../02-annotations/R01-k-wi
 - **S203/S204**：1787-07-21 Madison会议笔记ConSource**直接全文读过当日议案段与表决**，司法+行政共同复议3赞成/4反对/2分歧没有通过；6月4日第二编辑转录仅选读。没有亲核Madison LOC手迹原件。
 
 完成九张研究卡：[正文](../02-annotations/R01-n-argument.md)、[证据矩阵](../03-comparisons/R01N-PRIMARY-ARGUMENT-CROSSWALK.md)、[访问账](../05-audit/R01N-ACCESS-LOG.md)。均`provisional`。
+## R01-O｜1900 Russell作者自述与1947 Berlin/Broad书评跨时段对读（2026-10-31）
+
+- **S205** Oxford/Wolfson Isaac Berlin **1947 Mind长评官方21页现代重新排字完整文本**（2012发布），本次读完其具体争点，PDF图页1、10、19、20**实际screen目视成功**；不是1947期刊摄影，不等于S101博客另一位评论人。内容包括背景—理论衔接、Kant先验演绎、法国社会主义思想家篇幅、Nietzsche称赞和结尾诚实赞语。
+- **S206** 同一人Berlin **British Book News digest**官方3页重新排字PDF完整文字读了（原稿1947，1949选编重印信息），截图`DisabledError`失败。它选强项、省略长评多处细批；不可与长评各算一票。
+- **S207** Cambridge出版社《莱布尼茨哲学评述》2013再版公开frontmatter中1900原样排字**序言印页v、vi、vii实际PDF截图对应页4、5、6**。**S209** DiText完整HTML首版序言，含原文摘录附录、引用年份/校译细节；同一Russell序言见证链，不是两篇独立著作。
+- **S208** Oxford University Press Russell Wahl (19 Nov2025)章节关于Russell1900与1945方法差异的**公开摘要**，不能宣正文读完。
+- 旧**S101、S103**仍作历史读取记录，但新S205官方优先，S103对应digest现已经由S206文本层读到；**S111 Broad**此前九页原刊OCR已读，本批重看pp262–264并再次尝试截图失败，不伪称图像验收。
+
+[R01-O十卡](../02-annotations/R01-o-method-reviews.md) · [比较表](../03-comparisons/R01O-METHOD-REVIEW-CROSSWALK.md) · [访问日志](../05-audit/R01O-ACCESS-LOG.md)。

@@ -1,23 +1,23 @@
-# 罗素《西方哲学史》工作交接：R01-N实证批次（2026-10-31）
+# 罗素《西方哲学史》研究接力——2026-10-31 R01-O 已写入
 
-仓库：Urizums/edit-Philosophy-book-adaptation；分支：research/russell-r00-r03-migration；目录：books/russell-history-of-western-philosophy/；同一个[Draft PR #41](https://github.com/Urizums/edit-Philosophy-book-adaptation/pull/41)。不可新建第二个PR、不能Ready/合并。
+**仓库**：`Urizums/edit-Philosophy-book-adaptation`；**分支**：`research/russell-r00-r03-migration`；**项目目录**：`books/russell-history-of-western-philosophy/`；[Draft PR #41](https://github.com/Urizums/edit-Philosophy-book-adaptation/pull/41)，不Ready、不合并。不要另创项目。
 
-## 已完成内容
+## 本批新增并可直接复用的成果
 
-R00独立研究架构；R01已积累 **103张候选卡**（A7+B8+C9+D4+E7+F4+G8+H8+I6+J6+K7+L10+M10+N9），都不是第三方独审通过。R02、R03、R04、R05、R06、R07的原状态保留。
+- R01现在**113张候选研究卡**（A7+B8+C9+D4+E7+F4+G8+H8+I6+J6+K7+L10+M10+N9+O10）；R07 Berlin八卡、Broad十卡仍旧为`provisional`，本次只是交叉复审与来源升级，**不得把同一评论卡再计一遍独立已审**。
+- **S205** Oxford/Wolfson官方完整Berlin1947书评现代重新排字PDF（21数字页）**文本已读；PDF页面1、10、19、20有真正截图目视成功**，不再依赖只有博客的S101。仍不是1947 *Mind*刊物原印摄影图，尾部校正脚注有后出内容。
+- **S206** Oxford官方短版`British Book News` digest现代PDF三页文本**全读**；`screen`失败DisabledError，original 1947短评影页没看。短版与长版共享Berlin作者，短版强调成就而大幅省略Kant/背景/遗漏等批判，**不能当第二位支持者**。
+- **S207/S209** Cambridge2013出版样本提供Russell1900《莱布尼茨评述》**首版原样排字的序言页v–vii（PDF screenshot4/5/6）**；DiText HTML提供序言完整后半段：罗素明确选择哲学体系的内在真假与原文附录索引/翻译校核。1945通史则聚焦哲学社会史双向联系：**角色/体裁不同所以不直接判自相矛盾**。
+- **S208** Russell Wahl2025 Oxford Handbook比较两个任务的**摘要**可读，正文Get access；不当全文实证。
+- Berlin+BROAD都指出历史背景与哲学分析在部分章节不够密合；但R01B、R01C有具名且可读的历史桥梁。两位书评者的批评不能被目的性反例全盘推翻；两个评论家对Kant的争点也不同。
+- 1900 Russell重视原文附录索引与校译，1947 Broad批1945通史缺出处，是一条**跨时代作者自己方法史的证据链**，不是以现代学术规范强迫1945公众书每句加注。
 
-**R01-N比之前更强的证据：**
-1. 1705匿名《An Essay Upon Government》由Jonah Bennett现代整理为**全文HTML**，本批已实读整篇，含三大反洛克宗教君权原则及对Locke第一篇具体反论；目录来源ESTC T94344另核。但原1705纸页图**没有**读，编辑站的希腊字占位不能认为已校原语。千万别回退为‘1705只有书目’。
-2. 同时直接读Locke第一篇1824后出编辑文本 §§16–17（亚当无臣民）、31（诗115:16）、47（女王婚姻），与1705作者的同点逐一对答，证明1705不是只有政治口号。不能因此替任何一方宣布经文或逻辑获胜。
-3. 1703 Charles Leslie《New Association》第二部和3月25日政府补编在Cambridge书目有精确条目；NLI有1705第二版的汇编，**两份Leslie文本都未亲读**，不能误把1705匿名《论政府》写成Leslie作品。
-4. 实读Montesquieu 1772年Nourse法国原语《论法的精神》XI.6，确实主张临时召集平民审判机构，不等于美国Article III常设联邦法院；1748 Geneva Barrillot第一印大扫描已定位，**XI.6原版目标影页没看**。ENS官方书史研究区分1748 Geneva与1749 Paris假印本，PDF文本读了、截图超时。
-5. 1787年7月21日ConSource/Madison的会场记录直接可读：Wilson提出司法加入行政的法案复议院、Madison支持，Gerry等反对，投票3赞成/4反对/2分歧、NJ缺席；事前共同审议被否决，行政单独有条件否决保留。6月4日也曾争论。这是制宪者的真实选择，不是从Locke或Montesquieu一段直接推成。
+**本次文件**：[十卡详细研究](../02-annotations/R01-o-method-reviews.md)、[交叉矩阵](../03-comparisons/R01O-METHOD-REVIEW-CROSSWALK.md)、[完整实际访问清单](../05-audit/R01O-ACCESS-LOG.md)、[断言审计](../05-audit/R01O-ASSERTION-LEDGER.json)。
 
-[R01-N正文九卡](../02-annotations/R01-n-argument.md)｜[原典争论矩阵](../03-comparisons/R01N-PRIMARY-ARGUMENT-CROSSWALK.md)｜[完整访问限制](../05-audit/R01N-ACCESS-LOG.md)｜[结构化声称](../02-annotations/R01-n-argument-claims.json)。
+## 下一轮不要继续无限追同一Locke版本
 
-## 下一步不要在洛克小节无限循环
+R01-P优先选取R02 Plato、R03 Kant、R06 medieval某些已经具名的强错判与正面联结，真正读Russell+对应原典，分别与Berlin/Broad具体语句比较；R07-C也可尝试1946 Sabine/Janzen/1948 Roberts另一位评论家全文。能看多少就记录多少，不能以未获全文的脚注冒充。Brad和Berlin已实际读的部分不必重复。
 
-R01-O优先研究R07已有Berlin/Broad/Russell接收史两条同时代书评，针对本轮已经实证的‘作者当事人方法/机构路线’做跨批次独立回审；也可把R01证据抽样用于R02 Plato/R03 Kant，不必等待所有17、18世纪藏本影页。
-单线具体阻塞：Leslie1703原印补篇、1705匿名本原纸、Montesquieu1748 XI.6实体页、Russell1945首印，Locke1694/1698/1764 §50，Tyrrell1681 K4v/L1r。如果未来拿到真实照片，逐段/页/馆藏标录且升级只对应的证据。
+**负向边界**：还没有1945 Russell首印实体影页、1947 Mind印刷照片、完整Broad九页扫描图视觉校勘、Popper德文1947完整广播、其他只目录书评全文。洛克1694/1698/1764§50、Tyrrell1681 K4v/L1r、Leslie1703原页、Montesquieu1748 XI.6同样保留待取。
 
-禁令：只改罗素分书，不碰根README/其他书/PR37，不添加/运行/触发GitHub Actions或CI（用户额度已尽），不上传任何版权书全文，不改provisional为verified，不合并PR。
+**操作安全**：只修改罗素目录，不动其他书/根README/PR #37；用户GitHub Actions/CI额度已耗尽，禁止创建/启用/触发/运行任何工作流；静态检查不是CI；所有卡继续`provisional`，不强推、不自动合并。

@@ -1,0 +1,156 @@
+{
+  "batch": "R01-O",
+  "date": "2026-10-31",
+  "status": "provisional",
+  "candidate_count": 10,
+  "source_ids_added": [
+    "S205",
+    "S206",
+    "S207",
+    "S208",
+    "S209"
+  ],
+  "oxford_berlin_official_modern_full_text_read": true,
+  "oxford_berlin_modern_pdf_screen_indices": [
+    1,
+    10,
+    19,
+    20
+  ],
+  "berlin_original_Mind_1947_photographic_pages_checked": false,
+  "berlin_digest_modern_text_read": true,
+  "berlin_digest_screenshot_success": false,
+  "russell_1900_cambridge_historic_preface_printed_pages_screens": [
+    4,
+    5,
+    6
+  ],
+  "russell_1900_physical_book_image_checked": false,
+  "broad_original_review_visual_OCR_checked": false,
+  "russell_1945_first_print_photographic_image_checked": false,
+  "wahl_2025_full_chapter_read": false,
+  "independent_review": false,
+  "github_actions_ci_run": false,
+  "items": [
+    {
+      "id": "R01O-C01",
+      "source_ids": [
+        "S207",
+        "S209",
+        "S208",
+        "S119",
+        "S171"
+      ],
+      "status": "provisional",
+      "independent_review": false,
+      "original_issue_page_image_checked": false
+    },
+    {
+      "id": "R01O-C02",
+      "source_ids": [
+        "S209",
+        "S207",
+        "S111",
+        "S112"
+      ],
+      "status": "provisional",
+      "independent_review": false,
+      "original_issue_page_image_checked": false
+    },
+    {
+      "id": "R01O-C03",
+      "source_ids": [
+        "S205",
+        "S101",
+        "S102"
+      ],
+      "status": "provisional",
+      "independent_review": false,
+      "original_issue_page_image_checked": false
+    },
+    {
+      "id": "R01O-C04",
+      "source_ids": [
+        "S205",
+        "S111",
+        "S120",
+        "S121",
+        "S122"
+      ],
+      "status": "provisional",
+      "independent_review": false,
+      "original_issue_page_image_checked": false
+    },
+    {
+      "id": "R01O-C05",
+      "source_ids": [
+        "S205",
+        "S206",
+        "S103",
+        "S110"
+      ],
+      "status": "provisional",
+      "independent_review": false,
+      "original_issue_page_image_checked": false
+    },
+    {
+      "id": "R01O-C06",
+      "source_ids": [
+        "S205",
+        "S111",
+        "S24",
+        "S30",
+        "S09"
+      ],
+      "status": "provisional",
+      "independent_review": false,
+      "original_issue_page_image_checked": false
+    },
+    {
+      "id": "R01O-C07",
+      "source_ids": [
+        "S205",
+        "S111",
+        "S42"
+      ],
+      "status": "provisional",
+      "independent_review": false,
+      "original_issue_page_image_checked": false
+    },
+    {
+      "id": "R01O-C08",
+      "source_ids": [
+        "S205",
+        "S119",
+        "S171"
+      ],
+      "status": "provisional",
+      "independent_review": false,
+      "original_issue_page_image_checked": false
+    },
+    {
+      "id": "R01O-C09",
+      "source_ids": [
+        "S205",
+        "S111",
+        "S173",
+        "S209"
+      ],
+      "status": "provisional",
+      "independent_review": false,
+      "original_issue_page_image_checked": false
+    },
+    {
+      "id": "R01O-C10",
+      "source_ids": [
+        "S205",
+        "S206",
+        "S102",
+        "S01"
+      ],
+      "status": "provisional",
+      "independent_review": false,
+      "original_issue_page_image_checked": false
+    }
+  ]
+}

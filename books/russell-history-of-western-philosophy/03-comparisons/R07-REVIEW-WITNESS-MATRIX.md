@@ -26,3 +26,12 @@
 - **Anthony Gottlieb 2008**：沿用 S09 已读的作者网站全文，属于后期诠释，和Broad1947对Kant借钱例子的同向批评不能当两份康德原典证据。
 - **Berlin 1947**：S101第三方转载、S102牛津目录；原刊未完整影印核对。
 - **Sabine/Janzen/Roberts/Boas/Ratner等**：仍为元数据或可核引用，未亲读全文者的具体立场不得被宣称已证。
+
+## R01-O 2026-10-31 正式出版方升级：不是新评论人数
+
+- Oxford/Wolfson新版 **S205**：Berlin1947 *Mind*长评**官方现代排字全文**已读，PDF 1、10、19、20目视截图成功；并非1947原刊照片。替代S101博客作为首选引证，但**不可增一位‘独立评论者’**。
+- 同一Berlin的 **S206**：*British Book News* digest约2印页的**官方现代排字全段文字**已读，PDF屏幕调用DisabledError，原版未核。它偏正面，省掉长评的Kant与历史联结批评；保留节本/全本两层。
+- **S207/S209**：1900 Russell《莱布尼茨》序言强调哲学真假、主张附录原文核据和译文审阅，与1945史学目标形成问题重心对照；本文献属于**罗素本人**，不是1947外部书评。
+- **S208**：Wahl2025 Oxford Handbook相同对照仅摘要，禁止宣全文。Broad的影页仍未视觉独立核对，Popper仍节录，Sabine/Janzen/Roberts仍只有书目。
+
+另见[十项新对照](R01O-METHOD-REVIEW-CROSSWALK.md)。

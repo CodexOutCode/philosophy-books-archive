@@ -1,0 +1,169 @@
+{
+  "schema_version": "0.1",
+  "batch": "R01-O",
+  "date": "2026-10-31",
+  "status": "provisional",
+  "independent_review": false,
+  "cards": [
+    {
+      "id": "R01O-C01",
+      "title": "罗素1900强调原理论证与1945双向历史因果：方法重心改变但不必互相矛盾",
+      "source_ids": [
+        "S207",
+        "S209",
+        "S208",
+        "S119",
+        "S171"
+      ],
+      "observation": "Russell1900《莱布尼茨》序言明确区分哲学真假/体系内在推导与历史影响、成长过程；1945史学序言则宣思想与社会双向解释。两类任务适用的问句不同。",
+      "limitation": "Wahl2025摘要将此视作相反的起手式，但出版社全文未读，不能据摘要断言从前到后突然彻底改宗。",
+      "interpretation": "同一哲学家兼有哲学真理与制度接受，分对象变量避免用一种方法判所有问题。",
+      "witness_scope": "1900方法论作者原语可见+1945转排本；不等于1945首印核图",
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01O-C02",
+      "title": "1900自己提供原文索引及译文校勘，1947 Broad因1945缺出处质疑可复核性",
+      "source_ids": [
+        "S209",
+        "S207",
+        "S111",
+        "S112"
+      ],
+      "observation": "Russell 1900首次序言提到在附录按论点列原典、指出译文出处和必要时调整、感谢G.E.Moore审核拉丁文；Broad1947 p264指大通史缺脚注阻碍惊人论断的核证。",
+      "limitation": "比较两种书的学术装置是作者实践与批评者期待之差，不证明‘1945必须将所有经典版次逐一校勘’；Broad评语并非阅读整个1900序言后建立的比较。",
+      "interpretation": "在R00补可溯源条件：强断言必具原文定位与印次，不要求大众正文密布脚注。",
+      "witness_scope": "本人早晚著述+1947评论各自独立，因果归责仍需慎重",
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01O-C03",
+      "title": "柏林1947书评官方全文可直接核读，旧博客转录不再是唯一凭证",
+      "source_ids": [
+        "S205",
+        "S101",
+        "S102"
+      ],
+      "observation": "Oxford/Wolfson官网发布21页现代排字全文，并读正文/关键页图、原评论Mind 56(222) pp151–166归属可核；S101旧博客与官方整理来自同一原评。",
+      "limitation": "官方网站是权威的编辑重发，非1947实体印页图校，也不能把重复网站/文献转录算成两位独立审稿人。",
+      "interpretation": "所有旧Berlin观点依官方S205重审、可能出现编辑脚注的地方拆成编辑与原作者两层。",
+      "witness_scope": "现代官方全文PDF截图部分通过，未见原期刊摄影",
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01O-C04",
+      "title": "柏林强批‘历史材料与哲学本体脱节’，却也明确承认书中的历史连接例外",
+      "source_ids": [
+        "S205",
+        "S111",
+        "S120",
+        "S121",
+        "S122"
+      ],
+      "observation": "Berlin官方整理全文开篇确实说史料有时被任意挑选、连接不足，在中世纪解释偶机械，越至19世纪背景趋少；Broad p263–264有近似方法批判。R01-B已找到斯巴达真实/神话区分、十一世纪教会学校/经院人物和阿拉伯拉丁翻译链具名中介。",
+      "limitation": "两位评论家的全书总体批评与目的性选中的几条正例不是统计上互相否定；中世纪既有制度中介也可能脱离具体哲学论证。",
+      "interpretation": "按每条‘背景—学说生成—传播媒介—命题真伪’四轴评，书中存在桥梁≠外部因果已验证。",
+      "witness_scope": "评论正文可核+Russell分章转录；非全书随机取样",
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01O-C05",
+      "title": "柏林压缩节本与长评的正负信息分布明显不同",
+      "source_ids": [
+        "S205",
+        "S206",
+        "S103",
+        "S110"
+      ],
+      "observation": "官方3页British Book News digest大量赞Russell文风、Spinoza/Leibniz和叙事气象，却缺Mind长评对历史连接、康德、法国空缺和晚近哲学的细批。Routledge营销引正面尾语也属于合理但偏向的选择。",
+      "limitation": "节本是为不同受众提炼，不必是恶意隐藏批评；它不是一位独立同意者，不能拿短版和长版给总体赞反投两票。",
+      "interpretation": "保存原评/节本/出版社广告三层对照，今后每引用一篇当代评论必须标识使用哪一版。",
+      "witness_scope": "digest PDF全文文本已读，但截图DisabledError，原1947影页未核",
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01O-C06",
+      "title": "柏林与Broad的Kant批评是两种不同缺口，不能混为一份二次投票",
+      "source_ids": [
+        "S205",
+        "S111",
+        "S24",
+        "S30",
+        "S09"
+      ],
+      "observation": "Berlin明确批评Russell没严肃处理先验演绎/先验综合判断，对经验主义或物自身的二择压缩过度；Broad1947则举《道德形而上学奠基》假许诺还债vs一般借款的归因错误。",
+      "limitation": "批评彼此并非同一错误的两个独立原典核验；康德的论证也可能有缺陷，评论者指出遗漏不证明先验理论正确。",
+      "interpretation": "R03后续分别维护AA4:422义务准则和A/B第一类比/先验演绎两个独立待审项。",
+      "witness_scope": "Oxford官方PDF文本+Broad原刊OCR/二手引证，Russell1945仍未认证",
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01O-C07",
+      "title": "尼采章两位1947专业评论者均赞部分质量，但不核实虚构佛陀言辞",
+      "source_ids": [
+        "S205",
+        "S111",
+        "S42"
+      ],
+      "observation": "Berlin结尾段称Nietzsche讨论有辨识力；Broad同样认为相对公允、不等于谴责全部；他进一步对佛陀与尼采幻想对话提出佛教思想不符之异议。",
+      "limitation": "审美/论证文笔的认可不自动承认Nietzsche与政治接受、手稿版次准确；佛陀形象也需独立佛教原典而不是Broad的概括。",
+      "interpretation": "R04额外增评议采样，分原典署名、文学对话、后世影响三列；不改变既有R04审核状态。",
+      "witness_scope": "两个1947意见文本类型不同，未获1947原页图",
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01O-C08",
+      "title": "柏林提出傅立叶/圣西门等遗漏，是对罗素‘按历史影响选人’标准的内部质问",
+      "source_ids": [
+        "S205",
+        "S119",
+        "S171"
+      ],
+      "observation": "Berlin官方文本在法国启蒙/19世纪发展处质疑Helvétius、Condorcet、Saint-Simon、Fourier的处理分量，同时肯定取Schopenhauer、Nietzsche、Marx而舍学究的开放视角。",
+      "limitation": "篇幅按影响安排本身不是公式；证明Fourier的重要性需具体19/20世纪传播，而不能只靠Berlin举名和‘似乎更有影响’反向立新定论。",
+      "interpretation": "把R01方法论的‘影响权重’作为可审选择函数，逐项列传播载体/地域/学说领域而非仅页数。",
+      "witness_scope": "原评论是具名审稿问题，非被遗漏者原著证据",
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01O-C09",
+      "title": "作者自警与评审边界必须同时保留：专业严谨与公共入门双口径",
+      "source_ids": [
+        "S205",
+        "S111",
+        "S173",
+        "S209"
+      ],
+      "observation": "Berlin开篇明确大众读物可享清晰可读性，结语称立场公开/诚实同时又记很多空白；Broad开头自限掌握全部哲学家及时代资料的能力，随后按历史连接与引证判断。",
+      "limitation": "评论者同情不等于学术完成；对流行通史过分求逐句专论规范也不公平。Russell 1900自身最强调哲学论证内部严密，不能把通俗标签当反精确豁免。",
+      "interpretation": "建立双口径：可读性/想象力与事实可核/论证忠实分开评分，任何结论必要列反论与未证。",
+      "witness_scope": "质性目的抽样；不统计通过率",
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01O-C10",
+      "title": "官方全文的编辑页数注与1947正文版次不能互相混用",
+      "source_ids": [
+        "S205",
+        "S206",
+        "S102",
+        "S01"
+      ],
+      "observation": "Oxford现代整理全文脚注另指出1945美版正文本835页、1946英版916页，并说明评论中的900多页意指英国版；这属于后出编辑注，不是柏林1947书评的原始说明。digest文件同时同时存在1947原文与1949重印条目。",
+      "limitation": "美/英两版总页不同不必意味着哲学正文有异文；页差可源于排版、纸张、索引等，不可据此推断作者做了重大章节修订。",
+      "interpretation": "未来任何1945美版、1946英版、Fourth Printing及1961后本的页面引用均登记版次、藏本与印页，不混作一本。",
+      "witness_scope": "现代编辑页码说明可见，原书原版页图仍未核",
+      "status": "provisional",
+      "independent_review": false
+    }
+  ]
+}

@@ -917,9 +917,9 @@
       "type": "1947_Berlin_review_republished_HTML_transcription",
       "url": "https://culturalapparatus.wordpress.com/a-history-of-western-philosophy-reviewed-by-isaiah-berlin/",
       "access": "selected_prose_read",
-      "read_scope": "Mind 56 no.222 Apr1947 pp151–166, apparent near-full HTML transcription; read introduction, historical criticism, Aristotle, Kant, medieval, Nietzsche and conclusion",
+      "read_scope": "Mind 56 no.222 Apr1947 pp151–166, apparent near-full HTML transcription; read introduction, historical criticism, Aristotle, Kant, medieval, Nietzsche and conclusion; R01-O now has S205 official edited FULL text separate publication path; both trace to same Isaiah Berlin 1947 review, not two independent critics.",
       "supports": "Specific Berlin praise and criticism in a third-party transcription",
-      "does_not_support": "NOT scanned original Mind issue, transcription may omit end or contain errors, no independent page-layout check"
+      "does_not_support": "NOT scanned original Mind issue, transcription may omit end or contain errors, no independent page-layout check Compare with S205 for wording; do not count as independent witness of a different review."
     },
     {
       "id": "S102",
@@ -935,9 +935,9 @@
       "type": "1947_Berlin_digest_catalogue_metadata",
       "url": "https://isaiah-berlin.wolfson.ox.ac.uk/node/3617",
       "access": "metadata_or_abstract_only",
-      "read_scope": "Wolfson Oxford catalog Bib.28(a), abridged British Book News April1947 210–211",
-      "supports": "Distinct digest of 1947 Berlin review exists",
-      "does_not_support": "PDF digest full text NOT directly inspected; do not quote or merge with Mind original"
+      "read_scope": "Wolfson Oxford catalog Bib.28(a), abridged British Book News April1947 210–211; R01-O NEW S206 official 3-page reprinted digest full PDF text now read, but screenshot retrieval was blocked, initial 1947 print not scanned.",
+      "supports": "Distinct digest of 1947 Berlin review exists R01-O upgrade only via S206 read of official revised typeset reproduction: disproportionately appreciative digest with many full-review criticisms omitted.",
+      "does_not_support": "PDF digest full text NOT directly inspected; do not quote or merge with Mind original Do not keep claiming digest itself remains entirely unread, but its original 1947 paper remains unchecked."
     },
     {
       "id": "S104",
@@ -1820,6 +1820,51 @@
       "read_scope": "Directly read June 4 debate and July 21 resumed discussion in edited Gordon Lloyd 2014 excerpt (also references August 15/Aug 27). June 4 Gerry/King challenge judges in Council of Revision, Wilson wants stronger check; July 21 Madison supports Wilson, opposition and vote.",
       "supports": "Establishes same separation vs checks dilemma was deliberated more than once rather than abstract endorsement of a timeless three-branch blueprint.",
       "does_not_support": "Edited selections not full convention manuscript diary, not independent actual textual source from S203, and not proof final operation of judicial review in practice."
+    },
+    {
+      "id": "S205",
+      "type": "Isaiah_Berlin_1947_Mind_review_official_full_modern_typesetting",
+      "url": "https://berlin.wolf.ox.ac.uk/published_works/singles/ReviewofRussell.pdf",
+      "access": "OFFICIAL_EDITORIAL_FULL_TEXT_PDF_READ_TARGET_SCREENSHOTS",
+      "read_scope": "Wolfson/Isaiah Berlin Virtual Library publicly edited full 21 PDF pages 1947 Mind review: opening and historiography PDF p1–2 screens; mediaeval passage PDF p10 screen; closing criticism/praise PDF p19–20 screens; full PDF text inspected with Kant/modern philosophy/Sparta/selection passages; posted Jan 5 2012. Editorial p3 footnote US 835 vs UK 916 is NOT part of 1947 original. PDF is a modern typeset transcript, not Mind 1947 photographed pages.",
+      "supports": "Primary reviewer's detailed mixed appraisal: popular prose praised, sociological material not always integrated, Middle Ages and modern period uneven, Kant transcendental deduction marginalized, Nietzsche essay praised, French utopians omission, conclusion admires honesty while noting gaps.",
+      "does_not_support": "No physical image of 1947 Mind 56(222) pp151–166 independently checked; no proof every blog variant correct or editorial added page-count note written by Berlin; not an independent second reviewer from S101."
+    },
+    {
+      "id": "S206",
+      "type": "Isaiah_Berlin_British_Book_News_1947_short_digest_official_modern_pdf",
+      "url": "https://isaiah-berlin.wolfson.ox.ac.uk/sites/default/files/bib.28%28a%29%20-%20%E2%80%98Digest%E2%80%99%20of%20Bertrand%20Russell%2C%20A%20History%20of%20Western%20Philosophy.pdf",
+      "access": "OFFICIAL_REISSUED_DIGEST_PDF_TEXT_COMPLETE_PDF_SCREENSHOT_BLOCKED",
+      "read_scope": "Oxford/Wolfson official 3-page PDF transcript of abridged Berlin review, text p1–3 extracted and read; header identifies 1947 British Book News digest, PDF points to 1949 collected reprint pp534–535 with [535] page marker. Several strongly approving paraphrases of Russell/Spinoza/Leibniz and overall prose. Screenshot attempt returned DisabledError; NOT page-image verified.",
+      "supports": "The short digest is overwhelmingly positive and omits major Kant, Middle Ages, incomplete causal-link criticisms visible in full review; illustrates editorial condensation, not one contradictory independent review.",
+      "does_not_support": "No initial 1947 British Book News pp210–211 original photographed; no guarantee modern transcript exactly reproduces both 1947 and 1949 typography; cannot count the same Berlin as two independent reviewers."
+    },
+    {
+      "id": "S207",
+      "type": "Bertrand_Russell_1900_Leibniz_first_preface_Cambridge_reprint_frontmatter",
+      "url": "https://assets.cambridge.org/97811076/80166/frontmatter/9781107680166_frontmatter.pdf",
+      "access": "PUBLISHER_FACSIMILE_OF_HISTORIC_TYPESET_PAGES_VISUALLY_INSPECTED",
+      "read_scope": "Cambridge University Press 2013 paperback preview reproduces 1900 A Critical Exposition of the Philosophy of Leibniz title/frontmatter, first preface printed pages v–vii; web PDF screens index 4,5,6 directly viewed. Original Russell 1900 preface prioritizes the internal truth/logic of a philosophical system over historical influence in this monograph, without denying historical research in general; intro also notes manuscript citation and translation care.",
+      "supports": "Russell author's explicit methodological distinction in 1900 and printed old-style pages (as shown in 2013 preview); historic text not a conjectural secondary gloss.",
+      "does_not_support": "Not the physical 1900 book personally examined, not a full 1900 monograph read, and difference from 1945 does not prove Russell inconsistent across different writing genres."
+    },
+    {
+      "id": "S208",
+      "type": "Russell_Wahl_Oxford_Handbook_2025_Leibniz_vs_HWP_abstract",
+      "url": "https://academic.oup.com/edited-volume/61542/chapter-abstract/540646988",
+      "access": "OUP_ABSTRACT_ONLY",
+      "read_scope": "Oxford Academic publicly accessible publisher abstract for Russell Wahl, Bertrand Russell's Work in the History of Philosophy, published 19 Nov 2025, DOI 10.1093/oxfordhb/9780190845667.013.16. Compares Russell 1900 Leibniz internal logic emphasis with 1945 HWP social historical contextual emphasis. Full chapter behind Get access.",
+      "supports": "A contemporary scholarship candidate for interpreting the methodological shift; the abstract articulates a sharp contrast that can be refined with Russell's own 1900/1945 source texts.",
+      "does_not_support": "Not read full Wahl chapter; its 'rejected position' formulation is an argumentative secondary summary, not a proven self-contradiction of different works."
+    },
+    {
+      "id": "S209",
+      "type": "Russell_1900_Leibniz_original_first_preface_complete_plain_HTML_retranscription",
+      "url": "https://www.ditext.com/russell/pre1.html",
+      "access": "FIRST_PREFACE_FULL_HTML_DIRECT_READ",
+      "read_scope": "DiText public full Russell 1900 first preface all paragraphs, especially distinction history vs philosophy, criterion of actual philosophical truth, appendix exact quotations with dates, translation audit with G.E. Moore checking Latin, dated September 1900. Complements S207 Cambridge reproduced printed ppv-vii; same primary preface family not independent work.",
+      "supports": "Specific primary author self-description of editorial quotations, Appendix reference index, dated passage locator and checking translations—contrasts with 1947 Broad's complaint about 1945 popular history sourcing.",
+      "does_not_support": "Non-academic HTML itself not physically authenticated as 1900 printing; not another independent author; monograph critical apparatus and popular history have different intended scopes."
     }
   ]
 }
