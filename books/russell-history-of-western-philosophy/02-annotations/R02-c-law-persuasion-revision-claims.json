@@ -1,0 +1,115 @@
+{
+  "schema_version": "0.1",
+  "batch": "R02-C",
+  "date": "2026-10-31",
+  "new_claim_count": 6,
+  "R02_total_including_original_and_B": 21,
+  "source_cards_total_after_append": 293,
+  "status": "provisional",
+  "claims": [
+    {
+      "id": "R02C-C01",
+      "title": "罗素实际上把'智慧存在'与'如何使智者掌权'拆成两个问题",
+      "loc": "Russell HWP I.II XIII, fourth-printing transcription -106- to -107-",
+      "observed": "罗素先讨论一般政治智慧能否在冲突利益间找折衷，再问哪种宪制能辨识有智慧者，分别反驳既存选任、学历、富裕及训练能保证筛选；最后以无法识别智者作为其民主论证的一项根本理由。",
+      "charity": "这是制度认识论/信息问题，不是简单指责柏拉图笨或权力皆恶；承认专家治理在有可验证真知识时值得考虑。",
+      "counter": "从筛选哲人王的困难本身并不能严格推出任何现实民主制度都优于所有可行混合政制；他缺少明示的比较失误率及权力纠错机制。",
+      "plato_relation": "Statesman293a–300e把真正科学技艺和次优守法分开，部分回应专家条件风险，但真专家认证仍悬。",
+      "source_ids": [
+        "S291",
+        "S284",
+        "S287"
+      ],
+      "status": "provisional",
+      "independent_review": false,
+      "russell_1945_first_print_verified": false
+    },
+    {
+      "id": "R02C-C02",
+      "title": "不能把罗素写成只反柏拉图或全不读《理想国》伦理学与文学性",
+      "loc": "Russell HWP I.II XIV -113- to -118-; XV opening -119-",
+      "observed": "第十四章直接说希腊dikaiosynē并无与现代justice完全相同之义、承认阶层晋降，承认若政治科学更精确则柏拉图制度存在合理可取处；讨论色拉叙马霍斯/客观伦理时罗素明说部分争议未解。第十五章开头称哲学家的理论讨论有文学美感。",
+      "charity": "把他自设的限定词保存，才能准确批评其对刚性、艺术科学不足的强历史预测。",
+      "counter": "罗素仍过于把书章整体结构服务于一种斯巴达式政治规范的强解释，且对某些心理动机与制度后果的预言未作系统反证。",
+      "plato_relation": "Republic IV 443c–444a灵魂正义与后续晚期对话制度设计会使'只是等级分工'之解释过窄。",
+      "source_ids": [
+        "S291",
+        "S11",
+        "S285"
+      ],
+      "status": "provisional",
+      "independent_review": false,
+      "russell_1945_first_print_verified": false
+    },
+    {
+      "id": "R02C-C03",
+      "title": "《法律篇》720–723：立法前言提供理由与劝说，不等于统治者任意强加",
+      "loc": "Laws IV 719e–723a Greek/English and Bury1926",
+      "observed": "雅典来客把自由医师讲明病因并与患者讨论、奴隶医师命令式处置对比，再将法律区分为不加说明的命令与带有劝说教育的前言；722c仍承认立法中会出现强制。",
+      "charity": "法律本身兼有解释、教育、公共可理解性，若仅按现代'专制成文法'批判便损失原文重要创新。",
+      "counter": "自由/奴隶区分仍与身份层级绑定，劝说未承诺个人否决权；教育性话语也可能维持实质不平等，不应称现代协商民主。",
+      "plato_relation": "可修正R02B-C06官吏是法律仆役的狭窄归纳：法不仅限制官权，还向被统治公民提供理由。",
+      "source_ids": [
+        "S285",
+        "S292",
+        "S287"
+      ],
+      "status": "provisional",
+      "independent_review": false,
+      "russell_1945_first_print_verified": false
+    },
+    {
+      "id": "R02C-C04",
+      "title": "《法律篇》769–772：法律可以在实践中补充，但修法的门槛很高",
+      "loc": "Laws VI 769c–772d Greek/English",
+      "observed": "以绘画修复比喻法律草案必须后继者修补、守法官补遗漏；仪式细节先容十年经验修订，法规安定后非必要不能随意改，772d要求官吏/民众/神谕广泛同意并赋予反对者阻止变更的权力。",
+      "charity": "先学习再固定可保护制度稳定；不能将它简单判为不允许法律改变。",
+      "counter": "初期校正与定稿之后例外修改须严格分开；'广泛同意'不是现代多数表决，阻止修法的制度可冻结错误。",
+      "plato_relation": "同Statesman300c的次优守法并读，揭示专家裁量、成文法稳定与可修订性的制度三难。",
+      "source_ids": [
+        "S293",
+        "S287",
+        "S284"
+      ],
+      "status": "provisional",
+      "independent_review": false,
+      "russell_1945_first_print_verified": false
+    },
+    {
+      "id": "R02C-C05",
+      "title": "夜间议事会权力争论不能被偷换成'《法律篇》已确立绝对哲人王'",
+      "loc": "Laws X 909a, XII 960–969: current secondary analysis only",
+      "observed": "SEP2026 §6.4明确展示两种以上竞争解读：把Council当最高几乎无限主权、把它当主要教育/咨询机构，以及有真实影响而不无限集权的中间读法；原著12.969b措辞强但本批未直接对照希腊原文整段。",
+      "charity": "某种较高哲学教育确是制度反思条件，且研究可承认Council可能有强权限。",
+      "counter": "仅凭官方学术概述和一个被转引的单句无法定论Council的具体法定权能；不把二手争论冒作作者本人已证明意图。",
+      "plato_relation": "R02B-C06 '法律仆役'不能自动抵消可能的哲学机关权威；反之也不可由Council存在宣告法治为空话。",
+      "source_ids": [
+        "S287",
+        "S285"
+      ],
+      "status": "provisional",
+      "independent_review": false,
+      "russell_1945_first_print_verified": false,
+      "primary_laws_XII_direct_checked": false
+    },
+    {
+      "id": "R02C-C06",
+      "title": "罗素第十三至十五章是选材主轴，不是柏拉图全对话政治史的完整替身",
+      "loc": "Russell HWP I.II XIII–XV selected web text, Plato Statesman/Laws loci",
+      "observed": "本轮所读第十三章集中政治威权的形成与可识别智慧，第十四章细述《理想国》的正义/制度，第十五章转理念论及哲学之美；本轮在这些选段没有找到《法律篇》720–723、769–772逐段政策的分析。",
+      "charity": "一本跨度极大的哲学史选择突出《理想国》而不穷举后期对话，属于可辩护的篇幅配置，不等于否认后期著作存在。",
+      "counter": "不能由选段未涉及推出罗素全书从未提及《法律篇》《政治家篇》；也不能把他对《理想国》的强政治评价直接升级为柏拉图终身唯一政纲。",
+      "plato_relation": "跨作品比较是本工作台增加的校验层，不是假装它就是罗素1945年在对应页面已执行的程序。",
+      "source_ids": [
+        "S291",
+        "S292",
+        "S293",
+        "S284"
+      ],
+      "status": "provisional",
+      "independent_review": false,
+      "russell_1945_first_print_verified": false,
+      "negative_claim_full_book_search": false
+    }
+  ]
+}

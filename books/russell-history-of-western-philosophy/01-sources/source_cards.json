@@ -2594,6 +2594,33 @@
       "read_scope": "California Digital Library UC Press ebook Form and Good in Plato's Eleatic Dialogues (1994) directly read subsection on Statesman302b–303c ranking six constitutions by lawfulness and elite efficacy; explains lawful monarchy > lawful oligarchy > lawful democracy whereas lawless democracy > lawless oligarchy > lawless tyranny, seventh expert stands outside classification. Full monograph NOT exhaustively read; read this precise passage and adjacent interpretive paragraph.",
       "supports": "Independent sustained published scholarship on distinction between scientific seventh and imitations, preventing modern 'the ancient author endorsed/condemned democracy' binary labeling.",
       "does_not_support": "Ranking and selection may be debated, book author's interpretive motives not Plato's necessarily; full book not read."
+    },
+    {
+      "id": "S291",
+      "type": "Russell_HWP_1945_copyright_Fourth_Printing_web_transcription_direct_chapters_XIII_XIV_XV",
+      "url": "https://studylib.net/doc/28078972/history-of-western-philosophy",
+      "access": "DIRECT_SELECTED_AUTHOR_TEXT_READ_WEB_TRANSCRIPTION_2026_10_31",
+      "read_scope": "Ch XIII 'Sources of Plato's Opinions' web -105- to -107-: Russell's four Plato influences, two tests of wisdom and institutional selection, class and interest conflict, defense of democracy; Ch XIV 'Plato's Utopia' -108-, -113- to -118-: justice, state, class mobility, expertise analogy, explicit concessions and Thrasymachus; Ch XV opening -119-: Republic philosopher-king thesis, theory of ideas as pure philosophy, express literary praise. Other chapters not exhaustively checked. Same witness family as S11, NOT independent edition.",
+      "supports": "Precise Russell-as-critic/expositor/stylist distinctions at XIII-XV, against broad caricature; site page labels are transcription markers, not independently verified print pages.",
+      "does_not_support": "No 1945 first-print facsimile, 1946 British first print, complete book lexical absence search, or proof Russell discusses all Laws/Statesman passages elsewhere."
+    },
+    {
+      "id": "S292",
+      "type": "Plato_Laws_IV_720_723_Bury_1926_Perseus_direct_English_second_rendering",
+      "url": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0059.tlg034.perseus-eng2:4/",
+      "access": "DIRECT_BURY_1926_BOOK_IV_SELECTED_PARAGRAPHS_READ",
+      "read_scope": "Book IV 719e–723a, especially 720a–e free/slave physician contrast (teaching/consultation and obtaining consent in free-man case), 722b–c pairing persuasion and force, 722e–723a statute and prelude. This is the SAME Bury translation as earlier S286 but a newly checked range, not an additional translator/ancient witness.",
+      "supports": "Plato's law preamble as pedagogic persuasion rather than mere coercion and limits of status-specific ancient analogy.",
+      "does_not_support": "Cannot infer universal equal free citizenship, absence of civic coercion, or independent Greek manuscript check."
+    },
+    {
+      "id": "S293",
+      "type": "Plato_Laws_VI_769_772_original_Greek_Bury_English_AdFontes_selected",
+      "url": "https://adfonteslibrary.org/plato-laws",
+      "access": "DIRECT_BOOK_VI_769C_772D_GREEK_AND_PARALLEL_ENGLISH_READ",
+      "read_scope": "769c–d painter repair and correction; 770b–771a law guardians fill deficiencies in light of virtue; 772a–b annual supplements/ten-year practical trial; 772c–d legislation settles, further amendment by exceptional agreement of people, officers and oracular consultation, objector can block. Same Plato work/platform as S285, different directly read book/range; not an additional ancient independent witness.",
+      "supports": "The Laws has both fallibility-aware rule correction and strong settlement/consensus barriers; avoids easy 'eternal immutable' versus 'modern open legislative revision' binary.",
+      "does_not_support": "No manuscript facsimile, no modern ordinary-majority legislative amendment, no reading entire Book VI–XII, no final solution of scholarly Dawn Council authority dispute."
     }
   ]
 }

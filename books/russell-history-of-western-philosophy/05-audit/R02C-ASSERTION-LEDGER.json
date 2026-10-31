@@ -1,0 +1,90 @@
+{
+  "batch": "R02-C",
+  "date": "2026-10-31",
+  "new_claims": 6,
+  "R02_all_candidates": 21,
+  "R01_candidates_unchanged": 202,
+  "source_cards_total": 293,
+  "new_source_ids": [
+    "S291",
+    "S292",
+    "S293"
+  ],
+  "russell_selected_chapters_XIII_XV_read": true,
+  "plato_laws_IV_719_723_Greek_and_Bury_read": true,
+  "plato_laws_VI_769_772_Greek_and_English_read": true,
+  "plato_laws_XII_960_969_Greek_direct_read": false,
+  "russell_1945_first_print_checked": false,
+  "ancient_manuscript_image_checked": false,
+  "independent_review": false,
+  "github_actions_ci_used": false,
+  "all_provisional": true,
+  "assertions": [
+    {
+      "id": "R02C-C01",
+      "status": "provisional",
+      "source_ids": [
+        "S291",
+        "S284",
+        "S287"
+      ],
+      "independent_review": false,
+      "russell_first_print_checked": false
+    },
+    {
+      "id": "R02C-C02",
+      "status": "provisional",
+      "source_ids": [
+        "S291",
+        "S11",
+        "S285"
+      ],
+      "independent_review": false,
+      "russell_first_print_checked": false
+    },
+    {
+      "id": "R02C-C03",
+      "status": "provisional",
+      "source_ids": [
+        "S285",
+        "S292",
+        "S287"
+      ],
+      "independent_review": false,
+      "russell_first_print_checked": false
+    },
+    {
+      "id": "R02C-C04",
+      "status": "provisional",
+      "source_ids": [
+        "S293",
+        "S287",
+        "S284"
+      ],
+      "independent_review": false,
+      "russell_first_print_checked": false
+    },
+    {
+      "id": "R02C-C05",
+      "status": "provisional",
+      "source_ids": [
+        "S287",
+        "S285"
+      ],
+      "independent_review": false,
+      "russell_first_print_checked": false
+    },
+    {
+      "id": "R02C-C06",
+      "status": "provisional",
+      "source_ids": [
+        "S291",
+        "S292",
+        "S293",
+        "S284"
+      ],
+      "independent_review": false,
+      "russell_first_print_checked": false
+    }
+  ]
+}

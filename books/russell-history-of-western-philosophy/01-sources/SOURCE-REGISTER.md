@@ -287,3 +287,13 @@ All exact access limits and next steps: [R01-K cards](../02-annotations/R01-k-wi
 - **S290** UC Press/CDL公开1994专著《Form and Good in Plato's Eleatic Dialogues》中Statesman302b–303b六政体比较选段及邻段**实读**，并非本项目读完整本书。
 
 这一批保留**R02原7 + B8 = 15张provisional**；本轮R01仍**202张**。Russell1945首印和古希腊手抄本均没有视觉核验，见[R02-B八卡](../02-annotations/R02-b-statesman-laws.md)、[审计](../05-audit/R02B-ACCESS-LOG.md)。
+
+## R02-C（2026-10-31）｜罗素柏拉图XIII–XV直接重读＋《法律篇》劝说、有限修法
+
+- **S291** Russell同一第四印次网络转录中**直接读**XIII思想来源/智慧认证与民主、XIV理想国正义与阶层/有限赞同、XV理念论开头文学赏鉴；**与S11相同来源家族**，不是新印本也不是1945首印图像。
+- **S292** Tufts Perseus **Bury1926《法律篇》IV719e–723a英文**，免费人医师论理与奴医师命令、立法前言的劝说/强制。与S286同一译本的新区间；同时核 AdFontes S285同一篇希腊语对应行。
+- **S293** AdFontes《法律篇》VI769c–772d**希腊文与并列英译**原作者电子文本直接读：补漏、十年经验试行、定稿后近乎一致的高门槛例外修法。与S285同一平台的另一卷，不是第二个古代版本。
+- 现代SEP2026 **S287** §6.4夜间议事会权力与修法竞争解释、§6.7立法前言已重读；**Book XII原典完整希腊语没有在本批直接核读**。
+- 网上自称1945的PDF经过web打开及页图截图，是带Pdfcrowd重排标志的转排文本，版权1945并不证明1945首印影印，**不得提升版本级别**。
+
+新增R02-C六卡：[正文](../02-annotations/R02-c-law-persuasion-revision.md)｜[原典/罗素矩阵](../03-comparisons/R02C-RUSSELL-PLATO-LAW-MATRIX.md)｜[访问日志](../05-audit/R02C-ACCESS-LOG.md)。R02累积21张全部provisional，R01仍202；新源卡总数293。尚缺首印、Book XII完整原语、独审。本轮仅同一Draft PR#41，不跑CI。
