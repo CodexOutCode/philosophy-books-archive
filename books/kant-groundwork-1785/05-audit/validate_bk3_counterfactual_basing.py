@@ -10,7 +10,7 @@ DATA = Path(__file__).resolve().parent.parent / "03-comparisons" / "BK3-COUNTERF
 
 def validate(d):
     s=d["scope"]
-    assert d["schema_version"] == "1.11"
+    assert d["schema_version"] == "1.12"
     assert d["research_status"] == "AUTHOR_STUDY_OPEN"
     options=d["proof_target_protocol"]["options"]
     assert {x["id"] for x in options} == {"K_DEED","K_ACTION_QUA_MAXIM","K_END_WITHIN_PLAN"}
@@ -26,6 +26,52 @@ def validate(d):
     assert s["github_actions_ci_executed"] is False
     assert s["independent_philosophical_proofs_passed"] == 0
     assert s["proof_obligations_total"] == 7
+
+    ee=d["aa401_effect_causation_vs_action_necessity_audit"]
+    assert ee["status"]=="AUTHOR_PRIMARY_KANT_D1_AND_WOOD_2008_CH2_NEW_SECTION4_READING_HISTORICAL_KANT_VERDICT_OPEN"
+    assert ee["target_action_unit_id"]=="WUNIT_U01"==d["gw_value_transmission_audit"]["target_action_unit_id"]
+    assert ee["target_maxim_id"]=="MAX_WUNIT_U01"==d["gw_value_transmission_audit"]["target_actual_maxim_id"]
+    scope_ee=ee["scope"]
+    assert scope_ee["main"]=="AA4:393-400 KG-P002"
+    assert scope_ee["cross_passage"]=="AA4:401.01-16 AND AA401_RESPECT_NOTE"
+    assert scope_ee["AA4_401_is_not_added_as_new_main_pilot_card"] is True
+    assert scope_ee["first_1785_facsimile"]=="NOT_VERIFIED"
+    assert scope_ee["v008_both_editions_facsimile"]=="NOT_VERIFIED"
+    assert len(ee["primary_text_anchors"])==8
+    anchor_map={z["id"]:z for z in ee["primary_text_anchors"]}
+    assert anchor_map["AA401_OTHER_CAUSES"]["locator"]=="AA4:401.03-10"
+    assert anchor_map["AA401_OTHER_CAUSES"]["proposition"]=="EXPECTED_EFFECTS_COULD_BE_CAUSED_BY_OTHER_CAUSES_WITHOUT_THE_WILL_OF_A_RATIONAL_BEING_BEING_NEEDED_FOR_THESE_EFFECTS"
+    assert anchor_map["AA401_LAW_AS_WILL_GROUND"]["locator"]=="AA4:401.11-16"
+    assert anchor_map["AA400_THIRD_PROPOSITION"]["proposition"]=="DUTY_IS_NECESSITY_OF_ACTION_FROM_RESPECT_FOR_LAW_NOT_EXPLICIT_BEHAVIOR_ABSENCE_COUNTERFACTUAL"
+    wd=ee["source_wood2008"]
+    assert wd["printed_pages_newly_read"]==[35,36,37,38]
+    assert wd["printed_pages_newly_visually_checked"]==[35,38]
+    assert wd["pdf_zero_based_pages_visually_checked"]==[54,57]
+    assert wd["not_wood_2014_OUP_section_1_5"] is True
+    assert wd["philosophical_reading_not_independent_first_edition_collation"] is True
+    assert len(wd["claims"])==3
+    assert {z["id"] for z in wd["claims"]}=={"WOOD35_RATIONAL_MORAL_FEELING","WOOD36_RATIONAL_DESIRE","WOOD38_EMPIRICAL_SYMPATHY"}
+    ps={z["id"]:z for z in ee["necessity_predicates"]}
+    assert set(ps)=={"NC","NB","NX","NE"}
+    assert ps["NC"]["U01"]=="TRUE_STIPULATED_REAL_GATE"
+    assert ps["NB"]["U01"]=="UNDETERMINED"
+    assert ps["NX"]["U01"]=="UNDETERMINED"
+    assert ps["NE"]["subject"]=="EXPECTED_EFFECT_OUTCOME_NOT_ACTION_TOKEN"
+    assert ps["NE"]["U01"]=="AA401_GENERAL_POSSIBILITY_NOT_THIS_U01_OUTCOME_MEASURED"
+    assert ps["NE"]["predicate"]=="EXPECTED_EFFECT_COULD_BE_PRODUCED_BY_OTHER_CAUSES"
+    assert len(ee["independently_rejected_inferences"])==12
+    assert {z["id"] for z in ee["independently_rejected_inferences"]}=={f"EFFECT_B{i:02}" for i in range(1,13)}
+    assert all(z["reject"] is True for z in ee["independently_rejected_inferences"])
+    assert len(ee["logical_scope_guards"])==8
+    assert all(z is True for z in ee["logical_scope_guards"].values())
+    out={z["id"]:z for z in ee["outstanding"]}
+    assert set(out)=={"NE_OUTCOME_TYPE","WOOD_NB_FROM_KANT","KAHN_NC_TO_FORMAL","U01_FRIENDSHIP_REASON_TYPE"}
+    assert out["NE_OUTCOME_TYPE"]["status"]=="TEXT_SUPPORTED_ONLY"
+    assert all(out[k]["status"]=="OPEN" for k in ["WOOD_NB_FROM_KANT","KAHN_NC_TO_FORMAL","U01_FRIENDSHIP_REASON_TYPE"])
+    assert ee["no_independent_philosophical_acceptance"] is True
+    assert ee["historical_kant_verdict"]=="OPEN"
+    assert ee["author_side_evidence_status"]=="TEXT_CHECKED_NOT_1785_VISUAL_COLLATION"
+
 
     nn=d["wood_kahn_direct_reply_and_necessity_audit"]
     assert nn["audit_status"]=="AUTHOR_PRIMARY_TEXT_ARGUMENT_EXAMINED_HISTORICAL_KANT_NOT_RESOLVED"
@@ -538,6 +584,19 @@ def negative_tests(d):
         lambda z:z["wood_kahn_direct_reply_and_necessity_audit"]["the_two_rival_bridges"][0].update(status="PROVEN"),
         lambda z:z["wood_kahn_direct_reply_and_necessity_audit"]["false_inferences"][1].update(reject=False),
         lambda z:z["wood_kahn_direct_reply_and_necessity_audit"].update(independent_philosophical_acceptance=True),
+        lambda z:z["aa401_effect_causation_vs_action_necessity_audit"].update(target_action_unit_id="WUNIT_U02"),
+        lambda z:z["aa401_effect_causation_vs_action_necessity_audit"]["scope"].update(AA4_401_is_not_added_as_new_main_pilot_card=False),
+        lambda z:z["aa401_effect_causation_vs_action_necessity_audit"]["scope"].update(first_1785_facsimile="VERIFIED"),
+        lambda z:z["aa401_effect_causation_vs_action_necessity_audit"]["primary_text_anchors"][5].update(proposition="AA401_OUTWARD_ACTION_NEEDS_DUTY_MOTIVE"),
+        lambda z:z["aa401_effect_causation_vs_action_necessity_audit"]["source_wood2008"].update(printed_pages_newly_visually_checked=[35,36,37,38]),
+        lambda z:z["aa401_effect_causation_vs_action_necessity_audit"]["source_wood2008"].update(not_wood_2014_OUP_section_1_5=False),
+        lambda z:z["aa401_effect_causation_vs_action_necessity_audit"]["necessity_predicates"][3].update(subject="SAME_OUTWARD_VISIT_TOKEN"),
+        lambda z:z["aa401_effect_causation_vs_action_necessity_audit"]["necessity_predicates"][3].update(U01="ALTERNATE_CAUSES_OBSERVED"),
+        lambda z:z["aa401_effect_causation_vs_action_necessity_audit"]["necessity_predicates"][1].update(U01="TRUE_PROVEN_FROM_AA401"),
+        lambda z:z["aa401_effect_causation_vs_action_necessity_audit"]["independently_rejected_inferences"][0].update(reject=False),
+        lambda z:z["aa401_effect_causation_vs_action_necessity_audit"]["logical_scope_guards"].update(NE_DOES_NOT_ENTAIL_NB_TRUE_OR_FALSE=False),
+        lambda z:z["aa401_effect_causation_vs_action_necessity_audit"]["outstanding"][1].update(status="PROVEN"),
+        lambda z:z["aa401_effect_causation_vs_action_necessity_audit"].update(historical_kant_verdict="WOOD_PROVEN"),
         lambda z:z["respect_necessity_and_basing_audit"]["wood_2014"].update(preview_printed_pages_checked="13-39")
     ]
     for mutate in mutations:
