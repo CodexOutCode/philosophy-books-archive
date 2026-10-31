@@ -79,3 +79,7 @@
 - [Kantian Review关于综合先天与实践自律的研究](https://www.cambridge.org/core/journals/kantian-review/article/role-of-synthetic-a-priori-propositions-in-the-development-of-kants-account-of-practical-autonomy-a-critique-of-watkins-reading-of-kants-prolegomena/F16F25E6EA7EDAAC91AFEA74B46AE5B0)明确把AA440的自律公式与不可单靠分析完成的综合命题联系起来；这里仅把文章作为哲学解释的辅助印证，不用它替代德文原文。
 
 **交接与验收**：正文AA439.35–441.24连续自译，和上一稿AA437.05–439.34无缝相接。第一批AA393–400计数不变，七项独立哲学验收依旧0/7，九项V表及旧10E/4A/5U不变。原印1785/1786这部分均只有D1，未取得D3。PR38 Draft，不Ready/merge，不运行GitHub Actions/CI。
+
+## 2026-10-31 接续已落地｜AA441.25–445.15他律四分类和第二部分真实终点
+
+[新连续译稿](AA441-445-HETERONOMY-TAXONOMY-SECOND-SECTION-CLOSE-VERSIONED-2026.md)现已从本稿AA441.24无缝接续至AA445.15，包含经验式的身体性感受/道德感、理性式的一般完善性/神意、自利的动机混同、神学解释循环，以及康德明确说**本节没有证明先天综合的自律原理为真**。另见[哲学和1785第94印页差异审计](../05-audit/AA441-445-FOUR-HETERONOMY-SYSTEMS-ORIGINAL-P94-SECOND-SECTION-GATE-2026.md)。这属于作者侧跨部分候选，不等于AA393–400主试验哲学独审通过；1785/1786原印p90–96影像仍未取得。
