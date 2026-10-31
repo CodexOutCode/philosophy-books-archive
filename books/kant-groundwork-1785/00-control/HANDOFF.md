@@ -1,6 +1,10 @@
 # 接手说明｜当前阶段
 
-## ## 2026-10-31 接力最新版｜AA440分析识别/综合效力双门，AA441他律不等同「有目的」
+## ## 2026-10-31 补充视觉证据｜AA1903印439–441真截图见证，早期作者原印仍缺
+
+[AA1903原印439/440/441图像目视审计](../05-audit/AA1903-PRINT439-441-VISUAL-CHECK-MIT-BEGRIFFEN-2026.md)：从公开[1903学院版PDF](https://upload.wikimedia.org/wikipedia/commons/7/7e/Immanuel_Kant%27s_gesammelte_Schriften._Band_4_-_Grundlegung_zur_Metaphysik_der_Sitten.pdf)截图PDF**零基57/58/59**，图上纸印页码分别**439/440/441**。真正目视p440的`mit begriffen`、同页既“综合效力不可仅分析证成”又“自律唯一原则可分析说明”、p441他律中`indem er`、理性表象及促进他人幸福段。**新D3只给1903 AA编辑印本，不给Hartknoch1785/1786**；X87/88仍D1，原作者异文9项A2 D3=8/9与A1=0/9不变，V008仍p80未见。关联[中文稿](../02-annotations/AA439-441-DIGNITY-AUTONOMY-HETERONOMY-VERSIONED-CHINESE-2026.md)及[专项哲学审计](../05-audit/AA440-441-ANALYTIC-ID-SYNTHETIC-BINDING-HETERONOMY-2026.md)。主AA393–400、哲学独审0/7、PR38 Draft和禁CI维持。
+
+## 2026-10-31 接力最新版｜AA440分析识别/综合效力双门，AA441他律不等同「有目的」
 
 实际交付：[AA4:439.35–441.24新连续中文候选稿](../02-annotations/AA439-441-DIGNITY-AUTONOMY-HETERONOMY-VERSIONED-CHINESE-2026.md)、[分析性IDENTIFY / 综合性BIND与他律定义专项审计](../05-audit/AA440-441-ANALYTIC-ID-SYNTHETIC-BINDING-HETERONOMY-2026.md)、[O1机读证明门追加字段](../03-comparisons/O1-FORM-OBJECTIVITY-EDITION-PRESSURE.json)、[第二部分邻接X异文登记](../01-sources/ADJACENT-SECOND-SECTION-EDITION-LOCI-2026.json)增p87.17 A1`an ihr`/A2`an sie`，p88.13–14 A2插`indem er`并删`und`，p88.22/24`anders/anderes`。德文直接核查AA440.16–32和AA441.03–24，**AA445.01–15再次明说第二部分只是分析性识别，尚未证明道德性为真**。自律不等于“凡有理性介入”、他律不等于“凡有目的内容”；判断的是法则的**决定权威来源**。前一份AA437–439中文译稿[已新增衔接](../02-annotations/AA437-439-GOOD-WILL-TO-KINGDOM-AUTONOMY-DUTY-VERSIONED-2026.md)，避免丢失AA439.35–440.13尊严桥。**本轮无新原印p87/p88 D3**：A1侧仍全0/9，1786侧原V共8/9，V008p80仍未见，X类新增3均D1；只尝试直接下载1786第二节PDF仍访问失败。原AA393–400主样本、V主9条、P002案例10E/4A/5U、哲学独审0/7不变。PR38 Draft，不Ready、不merge，不运行Actions/CI。
 
