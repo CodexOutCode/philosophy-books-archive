@@ -1,0 +1,232 @@
+{
+  "schema_version": "0.1",
+  "date": "2026-10-31",
+  "work": "Kant Grundlegung zur Metaphysik der Sitten",
+  "scope": "AA4:446-450 third section; independent tracking, not 9 main V-items or 11 second-section X-items",
+  "source_diffNotes": "https://groundlaying.appspot.com/html/diffNotes.html",
+  "source_A1_digital": "https://groundlaying.appspot.com/html/gms1785_table.html",
+  "source_AA": [
+    "https://korpora.org/kant/aa04/446.html",
+    "https://korpora.org/kant/aa04/447.html",
+    "https://korpora.org/kant/aa04/448.html",
+    "https://korpora.org/kant/aa04/449.html",
+    "https://korpora.org/kant/aa04/450.html"
+  ],
+  "original_1785_print_p99_105_visually_seen": false,
+  "original_1786_print_p99_105_visually_seen": false,
+  "newly_verified_historical_A1_D3": 0,
+  "newly_verified_historical_A2_D3": 0,
+  "AA1903_print_images": {
+    "grade": "D3_AA1903_ONLY",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Immanuel_Kant%27s_gesammelte_Schriften._Band_4_-_Grundlegung_zur_Metaphysik_der_Sitten.pdf",
+    "pdf_zero_based_pages": [
+      64,
+      65,
+      66,
+      67,
+      68
+    ],
+    "printed_pages_actually_viewed": [
+      446,
+      447,
+      448,
+      449,
+      450
+    ],
+    "images_actually_seen": true,
+    "distinct_from_Hartknoch_first_and_second_editions": true,
+    "contains_1903_editorial_gehoerig_at_AA448_04": true
+  },
+  "locuses": [
+    {
+      "id": "T3-134-99-04-DA_DURCH",
+      "page_1785": 99,
+      "line_1785": 4,
+      "page_1786": 99,
+      "line_1786": 4,
+      "AA": "447.15-16",
+      "reading_1785": "möglich, dadurch, daß",
+      "reading_1786": "dadurch möglich, daß",
+      "category": "AUTHOR_EDITION_D1_SYNTAX_PUNCTUATION",
+      "note": "Syntactic order for synthetic statements possible by a third, not a new derivation.",
+      "source_diffNotes_numbers": [
+        134
+      ],
+      "source_1785_edition_original_image_seen": false,
+      "source_1786_edition_original_image_seen": false,
+      "grade": "D1_1785_A1_and_1786_A2_only",
+      "translation": "books/kant-groundwork-1785/02-annotations/AA446-450-FREEDOM-AUTONOMY-IDEA-CIRCLE-VERSIONED-CHINESE-2026.md",
+      "audit": "books/kant-groundwork-1785/05-audit/AA446-450-FREEDOM-PRACTICAL-IDEA-FOOTNOTE-EXPLICIT-CIRCLE-2026.md"
+    },
+    {
+      "id": "T3-135-100-02-FUER",
+      "page_1785": 100,
+      "line_1785": 2,
+      "page_1786": 100,
+      "line_1786": 2,
+      "AA": "447.30-448.01",
+      "reading_1785": "als vernünftige Wesen",
+      "reading_1786": "als für vernünftige Wesen",
+      "category": "AUTHOR_EDITION_D1_ADDED_PREPOSITION",
+      "note": "Second für in A2: scope as rational beings.",
+      "source_diffNotes_numbers": [
+        135
+      ],
+      "source_1785_edition_original_image_seen": false,
+      "source_1786_edition_original_image_seen": false,
+      "grade": "D1_1785_A1_and_1786_A2_only",
+      "translation": "books/kant-groundwork-1785/02-annotations/AA446-450-FREEDOM-AUTONOMY-IDEA-CIRCLE-VERSIONED-CHINESE-2026.md",
+      "audit": "books/kant-groundwork-1785/05-audit/AA446-450-FREEDOM-PRACTICAL-IDEA-FOOTNOTE-EXPLICIT-CIRCLE-2026.md"
+    },
+    {
+      "id": "T3-136-100-09-SIE_EDITOR",
+      "page_1785": 100,
+      "line_1785": 9,
+      "page_1786": 100,
+      "line_1786": 9,
+      "AA": "448.02-03",
+      "reading_1785": "und lediglich a priori",
+      "reading_1786": "und lediglich a priori",
+      "reading_1786v": "und sie lediglich a priori",
+      "category": "LATER_EDITORIAL_EMENDATION_NOT_A1_TO_A2",
+      "note": "1786v supplies sie, not actual 1786 edition.",
+      "source_diffNotes_numbers": [
+        136
+      ],
+      "source_1785_edition_original_image_seen": false,
+      "source_1786_edition_original_image_seen": false,
+      "grade": "D1_1785_A1_and_1786_A2_only",
+      "translation": "books/kant-groundwork-1785/02-annotations/AA446-450-FREEDOM-AUTONOMY-IDEA-CIRCLE-VERSIONED-CHINESE-2026.md",
+      "audit": "books/kant-groundwork-1785/05-audit/AA446-450-FREEDOM-PRACTICAL-IDEA-FOOTNOTE-EXPLICIT-CIRCLE-2026.md"
+    },
+    {
+      "id": "T3-137-100-12-GEHOERIG_EDITOR",
+      "page_1785": 100,
+      "line_1785": 12,
+      "page_1786": 100,
+      "line_1786": 12,
+      "AA": "448.04",
+      "reading_1785": "überhaupt beweisen",
+      "reading_1786": "überhaupt beweisen",
+      "reading_1786v": "überhaupt gehörig beweisen",
+      "reading_1903": "überhaupt gehörig beweisen",
+      "category": "LATER_EDITORIAL_EMENDATION_NOT_A1_TO_A2",
+      "note": "Both early printed editions omit gehörig by D1 transcription; AA1903 original printed scan visibly contains it.",
+      "source_diffNotes_numbers": [
+        137
+      ],
+      "source_1785_edition_original_image_seen": false,
+      "source_1786_edition_original_image_seen": false,
+      "grade": "D1_1785_A1_and_1786_A2_only",
+      "translation": "books/kant-groundwork-1785/02-annotations/AA446-450-FREEDOM-AUTONOMY-IDEA-CIRCLE-VERSIONED-CHINESE-2026.md",
+      "audit": "books/kant-groundwork-1785/05-audit/AA446-450-FREEDOM-PRACTICAL-IDEA-FOOTNOTE-EXPLICIT-CIRCLE-2026.md"
+    },
+    {
+      "id": "T3-138-100-16-IHN_DASSELBE",
+      "page_1785": 100,
+      "line_1785": 16,
+      "page_1786": 100,
+      "line_1786": 16,
+      "AA": "448.06-07",
+      "reading_1785": "gelten für ihn alle Gesetze",
+      "reading_1786": "gelten für dasselbe alle Gesetze",
+      "category": "AUTHOR_EDITION_D1_PRONOUN",
+      "note": "Dative pronoun changes referring to rational being acting under freedom idea.",
+      "source_diffNotes_numbers": [
+        138
+      ],
+      "source_1785_edition_original_image_seen": false,
+      "source_1786_edition_original_image_seen": false,
+      "grade": "D1_1785_A1_and_1786_A2_only",
+      "translation": "books/kant-groundwork-1785/02-annotations/AA446-450-FREEDOM-AUTONOMY-IDEA-CIRCLE-VERSIONED-CHINESE-2026.md",
+      "audit": "books/kant-groundwork-1785/05-audit/AA446-450-FREEDOM-PRACTICAL-IDEA-FOOTNOTE-EXPLICIT-CIRCLE-2026.md"
+    },
+    {
+      "id": "T3-139-100-29-ALSO_PRINT",
+      "page_1785": 100,
+      "line_1785": 29,
+      "page_1786": 100,
+      "line_1786": 29,
+      "AA": "448 footnote",
+      "reading_1785": "hier a von der Last",
+      "reading_1786": "hier also von der Last",
+      "category": "SUSPECTED_1785_PRINT_DEFECT_D1",
+      "note": "Orr records corrupt 1785 type for also; keep exact image pending.",
+      "source_diffNotes_numbers": [
+        139
+      ],
+      "source_1785_edition_original_image_seen": false,
+      "source_1786_edition_original_image_seen": false,
+      "grade": "D1_1785_A1_and_1786_A2_only",
+      "translation": "books/kant-groundwork-1785/02-annotations/AA446-450-FREEDOM-AUTONOMY-IDEA-CIRCLE-VERSIONED-CHINESE-2026.md",
+      "audit": "books/kant-groundwork-1785/05-audit/AA446-450-FREEDOM-PRACTICAL-IDEA-FOOTNOTE-EXPLICIT-CIRCLE-2026.md"
+    },
+    {
+      "id": "T3-140-141-102-18-19-PUNCTUATION",
+      "page_1785": 102,
+      "line_1785": "18-19",
+      "page_1786": 102,
+      "line_1786": "18-19",
+      "AA": "449.14-16",
+      "reading_1785": "Interesse treibt; denn ... Imperativ geben, aber",
+      "reading_1786": "Interesse treibt, denn ... Imperativ geben; aber",
+      "category": "AUTHOR_EDITION_D1_LINKED_PUNCTUATION",
+      "note": "Two adjacent punctuation changes should be assessed together in interest argument.",
+      "source_diffNotes_numbers": [
+        140,
+        141
+      ],
+      "source_1785_edition_original_image_seen": false,
+      "source_1786_edition_original_image_seen": false,
+      "grade": "D1_1785_A1_and_1786_A2_only",
+      "translation": "books/kant-groundwork-1785/02-annotations/AA446-450-FREEDOM-AUTONOMY-IDEA-CIRCLE-VERSIONED-CHINESE-2026.md",
+      "audit": "books/kant-groundwork-1785/05-audit/AA446-450-FREEDOM-PRACTICAL-IDEA-FOOTNOTE-EXPLICIT-CIRCLE-2026.md"
+    },
+    {
+      "id": "T3-142-104-19-ES",
+      "page_1785": 104,
+      "line_1785": 19,
+      "page_1786": 104,
+      "line_1786": 19,
+      "AA": "450.18",
+      "reading_1785": "man muß frey gestehen",
+      "reading_1786": "man muß es frey gestehen",
+      "category": "AUTHOR_EDITION_D1_PRONOUN",
+      "note": "Second edition adds es in confession of apparent circle.",
+      "source_diffNotes_numbers": [
+        142
+      ],
+      "source_1785_edition_original_image_seen": false,
+      "source_1786_edition_original_image_seen": false,
+      "grade": "D1_1785_A1_and_1786_A2_only",
+      "translation": "books/kant-groundwork-1785/02-annotations/AA446-450-FREEDOM-AUTONOMY-IDEA-CIRCLE-VERSIONED-CHINESE-2026.md",
+      "audit": "books/kant-groundwork-1785/05-audit/AA446-450-FREEDOM-PRACTICAL-IDEA-FOOTNOTE-EXPLICIT-CIRCLE-2026.md"
+    },
+    {
+      "id": "T3-143-144-105-12-14-SELF",
+      "page_1785": 105,
+      "line_1785": "12,14",
+      "page_1786": 105,
+      "line_1786": "12,14",
+      "AA": "450.30-34",
+      "reading_1785": "wenn wir uns nach ... vorstellen",
+      "reading_1786": "wenn wir uns selbst nach ... uns vorstellen",
+      "category": "AUTHOR_EDITION_D1_LINKED_REFLEXIVE_PRONOUNS",
+      "note": "Second edition adds selbst at 105.12 and uns at 105.14 in two-standpoint prospect.",
+      "source_diffNotes_numbers": [
+        143,
+        144
+      ],
+      "source_1785_edition_original_image_seen": false,
+      "source_1786_edition_original_image_seen": false,
+      "grade": "D1_1785_A1_and_1786_A2_only",
+      "translation": "books/kant-groundwork-1785/02-annotations/AA446-450-FREEDOM-AUTONOMY-IDEA-CIRCLE-VERSIONED-CHINESE-2026.md",
+      "audit": "books/kant-groundwork-1785/05-audit/AA446-450-FREEDOM-PRACTICAL-IDEA-FOOTNOTE-EXPLICIT-CIRCLE-2026.md"
+    }
+  ],
+  "independent_editor_completed": false,
+  "old_main_V_items_unchanged": true,
+  "old_second_section_X_items_unchanged": true,
+  "philosophical_proof_completed": false,
+  "actions_ci_forbidden": true
+}
