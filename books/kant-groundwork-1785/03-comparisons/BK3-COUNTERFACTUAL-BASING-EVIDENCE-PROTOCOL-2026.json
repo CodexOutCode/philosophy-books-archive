@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.12",
+  "schema_version": "1.13",
   "project": "kant-groundwork-1785",
   "scope": {
     "primary_pilot": "AA4:393-400",
@@ -2440,5 +2440,251 @@
     "historical_kant_verdict": "OPEN",
     "author_side_evidence_status": "TEXT_CHECKED_NOT_1785_VISUAL_COLLATION",
     "report": "../05-audit/BK3-AA399-401-EFFECT-ALTERNATIVE-CAUSES-NECESSITY-AND-RATIONAL-FEELING-2026.md"
+  },
+  "aa400_maxim_law_positive_selection_audit": {
+    "status": "KANT_AA399_400_D1_TEXT_AND_KAHN2026_DIRECT_SEMANTIC_CLASH_HISTORICAL_EXEGESIS_OPEN",
+    "eval_unit_id": "WUNIT_U01",
+    "actual_maxim_id": "MAX_WUNIT_U01",
+    "source_anchors": [
+      {
+        "id": "KANT_MAXIM_SECOND_THESIS",
+        "source_tier": "KANT_AA4_D1_DIGITAL",
+        "locator": "AA4:399.35-37",
+        "url": "https://korpora.org/kant/aa04/399.html",
+        "claim": "FROM_DUTY_ACTION_SPECIAL_WORTH_IN_THE_MAXIM_ACCORDING_TO_WHICH_ACTION_IS_RESOLVED"
+      },
+      {
+        "id": "KANT_PRIOR_FORMAL_MATERIAL",
+        "source_tier": "KANT_AA4_D1_DIGITAL",
+        "locator": "AA4:400.01-16",
+        "url": "https://korpora.org/kant/aa04/400.html",
+        "claim": "IF_AUS_PFLICHT_THEN_WILL_FORMALLY_DETERMINED_ALL_MATERIAL_PRINCIPLE_WITHDRAWN"
+      },
+      {
+        "id": "KANT_AA400_RESPECT_SELECTION_SCOPE",
+        "source_tier": "KANT_AA4_D1_DIGITAL",
+        "locator": "AA4:400.25-29",
+        "url": "https://korpora.org/kant/aa04/400.html",
+        "claim": "ONLY_LAW_OBJECT_OF_RESPECT; AT_LEAST_INCLINATION_EXCLUDED_FROM_THE_ACCOUNT_AT_CHOICE"
+      },
+      {
+        "id": "KANT_AA400_FROM_DUTY_EXCLUSION",
+        "source_tier": "KANT_AA4_D1_DIGITAL",
+        "locator": "AA4:400.29-33",
+        "url": "https://korpora.org/kant/aa04/400.html",
+        "claim": "ACTION_FROM_DUTY_ABSTRACTS_ALL_INFLUENCE_OF_INCLINATION_IN_WILL_DETERMINATION"
+      },
+      {
+        "id": "KANT_AA400_MAXIM_FOOTNOTE",
+        "source_tier": "KANT_AA4_D1_DIGITAL",
+        "locator": "AA4:400 Maxime note",
+        "url": "https://korpora.org/kant/aa04/400.html",
+        "claim": "MAXIM_SUBJECTIVE_PRINCIPLE_OF_VOLITION_PRACTICAL_LAW_OBJECTIVE_PRINCIPLE"
+      },
+      {
+        "id": "KAHN_SEC1_110_115",
+        "source_tier": "KAHN2026_WILEY_OFFICIAL_FULL_HTML",
+        "locator": "Section 1 lines 110-115",
+        "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/phin.70036",
+        "claim": "MERE_PERMISSIBILITY_SECONDARY_DUTY_MAXIM_MUST_CONTAIN_NON_DUTY_POSITIVE_MOTIVE_ALSO_REAL_LAW_LIMIT"
+      },
+      {
+        "id": "KAHN_SEC1_124_128",
+        "source_tier": "KAHN2026_WILEY_OFFICIAL_FULL_HTML",
+        "locator": "Section 1 lines 124-128",
+        "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/phin.70036",
+        "claim": "MOTIVE_OF_DUTY_CONATIVE_NOT_JUST_DOXASTIC_COGNITION"
+      }
+    ],
+    "kant_concept_dictionary": {
+      "MAXIME": {
+        "function": "SUBJECTIVE_PRINCIPLE_OF_VOLITION",
+        "source": "AA4:400_MAXIM_FOOTNOTE",
+        "equals_objective_law_by_definition": false
+      },
+      "PRAKTISCHES_GESETZ": {
+        "function": "OBJECTIVE_PRACTICAL_PRINCIPLE",
+        "source": "AA4:400_MAXIM_FOOTNOTE",
+        "equals_personal_maxim_by_definition": false
+      },
+      "PRINCIP_DES_WOLLENS": {
+        "function": "PRINCIPLE_OF_VOLITION_SPECIAL_WORTH_LOCUS",
+        "source": "AA4:400.01-10",
+        "identical_word_to_BESTIMMUNGSGRUND": false
+      },
+      "TRIEBFEDER_APOSTERIORI": {
+        "function": "EMPIRICAL_MATERIAL_INCENTIVE",
+        "source": "AA4:400.10-16",
+        "identical_to_every_feeling": false
+      },
+      "FORMELLES_PRINCIP_APRIORI": {
+        "function": "FORMAL_WILL_DETERMINATION_WHEN_ACTION_AUS_PFLICHT",
+        "source": "AA4:400.10-16",
+        "holds_unconditionally_for_any_live_gate": false
+      },
+      "BESTIMMUNGSGRUND": {
+        "function": "WILL_DETERMINING_GROUND",
+        "source": "AA4:401.11-14 CROSS_PASSAGE_D1",
+        "strict_scope": "LAW_REPRESENTATION_ACTUALLY_DETERMINES_WILL"
+      }
+    },
+    "kant_logic": {
+      "antecedent": "ACTION_AUS_PFLICHT",
+      "consequent": "WILL_DETERMINED_BY_FORMAL_PRINCIPLE_WITH_MATERIAL_PRINCIPLE_WITHDRAWN",
+      "converse_permission_gate_to_aus_pflicht": false,
+      "AA400_25_29_respect_object_scope_not_sufficient_for_whole_act_worth": true,
+      "AA400_29_33_inclination_influence_exclusion_strict_not_a_decorative_veto": true,
+      "maxim_value_locus_does_not_mean_every_permissible_maxim_has_special_w": true,
+      "cannot_identity_maxim_with_objective_practical_law": true
+    },
+    "kahn_actual_mixed_maxim": {
+      "is_merely_permitted": true,
+      "real_law_gate": "TRUE_STIPULATED",
+      "requires_other_than_duty_positive_motive": "KAHN_2026_SEC1_EXPLICIT",
+      "positive_motive": "FRIENDSHIP_SELECTS_A_OVER_B",
+      "pos_motive_in_actual_maxim": "TRUE_STIPULATED",
+      "priority_of_law_over_positive_friendship": "TRUE_STIPULATED",
+      "positive_motive_reduced_to_just_affect": false,
+      "conative_actual_duty_gate_not_merely_cognitive": true,
+      "strict_AA400_worth_for_whole_optional_a": "OPEN_HISTORICAL_KANT",
+      "under_Kahn_theory_conditional_special_w": "YES_IF_OBJECTIVE_C_AND_ACTUAL_FK"
+    },
+    "friendship_role_types": [
+      {
+        "id": "F_AFFECT",
+        "question": "Is affection felt or present independently of its role in determining this act?",
+        "U01": "FRIENDSHIP_PRESENT_NOT_DISPOSITIVE_OF_W"
+      },
+      {
+        "id": "F_END",
+        "question": "Is friendship a desired end of visiting a?",
+        "U01": "TRUE_STIPULATED"
+      },
+      {
+        "id": "F_POSITIVE_SELECTOR",
+        "question": "Does friendship truly select a over equally permitted b in this very actual maxim?",
+        "U01": "TRUE_STIPULATED"
+      },
+      {
+        "id": "F_ULTIMATE_AUTHORITY",
+        "question": "Could friendship override moral law as the final normative authority if it conflicted?",
+        "U01": "FALSE_STIPULATED"
+      }
+    ],
+    "rival_readings": [
+      {
+        "id": "H_STRICT_ENTIRE_ACTION",
+        "best_case": "MATERIAL_POSITIVE_SELECTOR_IN_ACTUAL_MAXIM_NOT_FULLY_EXCLUDED_FROM_STRICT_WILL_DETERMINATION_FOR_THE_WHOLE_VISIT",
+        "strong_text": "AA4:400.13-16_AND_29-33",
+        "unproven_generalization": "ANY_POSITIVE_NONMORAL_SELECTION_PRECLUDES_STRICT_W_FOR_ENTIRE_OPTIONAL_ACT",
+        "status": "OPEN_HISTORICAL"
+      },
+      {
+        "id": "H_INTEGRATED_PRIORITY",
+        "best_case": "LAW_FORMALLY_DETERMINES_ADMISSIBLE_UNIFIED_MAXIM_WHILE_FRIENDSHIP_SELECTS_A_WITHIN_PERMITTED_SET",
+        "strong_text": "KAHN2026_SEC1_110_115_AND_SEC3_GOOD_WILL_INSTANCE",
+        "unproven_generalization": "AA4:400_EXCLUSION_ONLY_EXCLUDES_COMPETING_FINAL_AUTHORITY_NOT_POSITIVE_MATERIAL_SELECTION",
+        "status": "OPEN_HISTORICAL"
+      }
+    ],
+    "no_conclusion_without": [
+      {
+        "id": "G1",
+        "obligation": "DEMONSTRATE_THE_EXCLUSION_SCOPE_OF_AA400_MATERIAL_GROUND_ON_ACTUAL_MAXIM",
+        "status": "OPEN"
+      },
+      {
+        "id": "G2",
+        "obligation": "DEMONSTRATE_WHOLE_OPTIONAL_ACTION_VALUE_BEARER_NOT_ONLY_THE_ACT_OF_MORAL_GATEKEEPING",
+        "status": "OPEN"
+      },
+      {
+        "id": "G3",
+        "obligation": "DO_NOT_REDEFINE_F_POSITIVE_SELECTOR_AS_MERELY_AN_EMOTION",
+        "status": "OPEN"
+      },
+      {
+        "id": "G4",
+        "obligation": "DO_NOT_CONFLATE_OBJECTIVE_CONFORMITY_WITH_SUBJECTIVE_RESPECT_OR_FORMAL_DETERMINATION",
+        "status": "OPEN"
+      }
+    ],
+    "non_inferences": [
+      {
+        "id": "MAXIM_B01",
+        "bad": "MAXIME_IS_IDENTICAL_BY_DEFINITION_WITH_OBJECTIVE_PRACTICAL_LAW",
+        "reject": true
+      },
+      {
+        "id": "MAXIM_B02",
+        "bad": "AA400_SECOND_PROPOSITION_SAYS_ANY_MAXIM_WITH_A_LIVE_LAW_GATE_HAS_W",
+        "reject": true
+      },
+      {
+        "id": "MAXIM_B03",
+        "bad": "KAHN_SECONDARY_MOTIVE_MAXIM_CONTAINS_ONLY_DUTY_AND_NO_NON_DUTY_MOTIVE",
+        "reject": true
+      },
+      {
+        "id": "MAXIM_B04",
+        "bad": "KAHN_NON_DUTY_FRIENDSHIP_IS_MERE_PASSIVE_AFFECT_NOT_ACTUAL_POSITIVE_SELECTOR_IN_U01",
+        "reject": true
+      },
+      {
+        "id": "MAXIM_B05",
+        "bad": "KANT_AA400_ALL_MATERIAL_WITHDRAWN_CAN_BE_SILENTLY_WEAKENED_TO_NORMATIVE_PRIORITY_ONLY",
+        "reject": true
+      },
+      {
+        "id": "MAXIM_B06",
+        "bad": "KANT_AA400_25_29_RESPECT_OBJECT_UNIT_IS_IDENTICAL_TO_29_33_FROM_DUTY_EXCLUSION_UNIT",
+        "reject": true
+      },
+      {
+        "id": "MAXIM_B07",
+        "bad": "ANY_FRIENDSHIP_FEELING_PRESENT_ALWAYS_DISQUALIFIES_STRICT_W",
+        "reject": true
+      },
+      {
+        "id": "MAXIM_B08",
+        "bad": "POSITIVE_FRIENDSHIP_SELECTION_AUTOMATICALLY_PROVES_FRIENDSHIP_OVERRIDES_LAW",
+        "reject": true
+      },
+      {
+        "id": "MAXIM_B09",
+        "bad": "FRIENDSHIP_NOT_OVERRIDING_LAW_AUTOMATICALLY_PROVES_STRICT_W_OF_WHOLE_VISIT",
+        "reject": true
+      },
+      {
+        "id": "MAXIM_B10",
+        "bad": "KAHN_CONATIVE_MOTIVE_IS_IDENTICAL_TO_A_BARE_BELIEF_OF_MERE_PERMISSION",
+        "reject": true
+      },
+      {
+        "id": "MAXIM_B11",
+        "bad": "H_STRICT_IS_HISTORICALLY_PROVEN_BY_THIS_D1_ALONE",
+        "reject": true
+      },
+      {
+        "id": "MAXIM_B12",
+        "bad": "H_INTEGRATED_IS_HISTORICALLY_PROVEN_BY_THIS_D1_ALONE",
+        "reject": true
+      },
+      {
+        "id": "MAXIM_B13",
+        "bad": "ADDING_SUBJECTIVE_MAXIM_FOOTNOTE_MEANS_1785_FIRST_EDITION_FACSIMILE_WAS_NEWLY_VERIFIED",
+        "reject": true
+      },
+      {
+        "id": "MAXIM_B14",
+        "bad": "AA400_WORT_PRINCIP_DES_WOLLENS_AND_BESTIMMUNGSGRUND_ARE_IDENTICAL_GERMAN_LEXEMES",
+        "reject": true
+      }
+    ],
+    "historical_kant_verdict": "OPEN",
+    "independent_philosophical_acceptance": false,
+    "first_1785_v008_original_edition_facsims_unchecked": true,
+    "manuscript": "../02-annotations/pilot/KG-P002-BK3-VALUE-TRANSMISSION-MANUSCRIPT.md",
+    "audit": "../05-audit/BK3-AA400-MAXIM-LAW-SUBJECTIVE-OBJECTIVE-POSITIVE-SELECTION-2026.md"
   }
 }
