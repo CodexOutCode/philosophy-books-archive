@@ -1,20 +1,20 @@
-# 罗素《西方哲学史》接力：R01-W 1947同期评论首次取得第三人真实文字（2026-10-31）
+# 罗素《西方哲学史》接力｜R01-X 1940–41课程、购书和稿本的BRACERS原档引录（2026-10-31）
 
-repo `Urizums/edit-Philosophy-book-adaptation` / branch `research/russell-r00-r03-migration` / book `books/russell-history-of-western-philosophy/`，[Draft PR #41](https://github.com/Urizums/edit-Philosophy-book-adaptation/pull/41)仍打开不合并。
+仓库`Urizums/edit-Philosophy-book-adaptation` 分支`research/russell-r00-r03-migration`，仅`books/russell-history-of-western-philosophy/`，继续原[Draft PR #41](https://github.com/Urizums/edit-Philosophy-book-adaptation/pull/41)，不Ready、不合并，不运行或触发GitHub Actions/CI。
 
-## 本轮真正完成而非新计划
+## 成果不重复
 
-R01累计**185张provisional候选卡**（A7+B8+C9+D4+E7+F4+G8+H8+I6+J6+K7+L10+M10+N9+O10+P9+Q10+R10+S9+T8+U10+V8+W8）；本批W8不并入旧R07候选复算。source_cards总**266**，新增S259–S266。
+R01**194张provisional候选卡**：A7+B8+C9+D4+E7+F4+G8+H8+I6+J6+K7+L10+M10+N9+O10+P9+Q10+R10+S9+T8+U10+V8+W8+X9。源卡总**278**；X新增S267–S278十二条，都是McMaster BRACERS之RA3 1683群中12个可定位原始信件/会议/提纲的**馆员公开引录**，**不是**我们看到12份信件原页。R02原7、R04原8、R05原22、R06原18、R07既有卡不双计。
 
-1. **S259 Birker1947《Nature》159:723–724**官方网页真实评论第一段实际读取：赞扬有先决条件——认可Russell哲学处于神学科学间的定义，便可视其书为重要成功。作者评英国Allen&Unwin1946 916页版。网页明确说subscription only；**只是第三位有可见评价原文的评论家，第三篇完整书评仍不存在**，full_contemporary_read=Berlin+Broad=2。
-2. **S260 Waseda Russell Research Centre** section38读到跨专业1945–47书评目录：Hook1945 Nation，Somerville1946 Philosophy of Science，Boas1947 JHI，Ratner1947 Journal of Philosophy，Franciscan Studies1947四人分古/中/现篇，Berlin等。**S264** JSTOR另补Felix Kaufmann 1947 PPR评论；**S265** SAGE Muratore1946 5页；**S266** Boas 1947 DOI。均只有书目，绝不可替他们代言。
-3. **S261 Stanford Hoover Archives Sidney Hook papers 90003 Box47 Folder18**：1945-12-1《Nation》书评“Bertrand Russell among the Sages”原始打字稿及1945–51通信与Melvin Lasky等，官方PDF档案指引文字中可见；`No online items`，PDF本页screenshot返回502、**没有打开档案原纸**。
-4. **S262 McMaster Bertrand Russell Archives RA3 1832 Box16.81**：1941Jan至1942Dec Barnes Foundation哲学史讲座学生笔记，机构目录指这批讲课形成1945《西方哲学史》、标Copies allowed，档案联系方式`russarch@mcmaster.ca`。**尚未请求或收到任何讲课笔记扫描**，不能编造与成书的词句变动。
-5. **S263 Somerville1946页码纠错**：JSTOR正式Journal Philosophy of Science13(1)67–71五页，Waseda section38写67–70四页；以具体期刊平台元数据暂优先记录，不宣自己核了最后纸页或作者观点。
-6. Basel项目D20/K11/E40索引仍未实际显示GM I§10 manuscript E40原纸/校样，旧S255缺口不升级。
+1. `#121553`1940/12哲学与欧洲文化发展课程大纲仅目录；`#121552`Barnes会议记录Russell推荐Murray《Five Stages Greek Religion》与Plutarch《Lives of Lycurgus/ Alexander》，未实读原会议纸。
+2. `#121559`古典研究书单Bury、Murray、Jowett Plato、Oxford Aristotle；`#121561`Russell**1941/01/12实际借到Barnes个人Plato**；`#121564`1/27 Oxford Aristotle四卷缺货，但`#121569`2/25他确收到三卷，其中Metaphysics与Ethics最受重视。**直接可证资料获取，而非直接证明1945某页的思想影响**。
+3. `#121574`3/24 Russell拟每周5000词请人打字并将短摘要和不能出版者分开；`#121576`3/28有Phaedo讲课摘要，且馆员明确说Barnes Foundation files contains **very large typescript of Russell's HWP lectures**。这比只有McMaster RA3 1832 Box16.81学生笔记提供额外作者近文本线索；原课稿一页未读、今天的实际可访问性尚未问清。
+4. `#121580`5/10Russell拟5/22前结束Aristotle、5/29讲希腊科学/天文；`#121594`9/24向Barnes要求《Cambridge Medieval History》多卷本，以备秋季中世纪课程。计划不等于实际完成；书单与请求不等于书被读。
+5. **新纠错标记**：`#121559`登记日期**1941/10/01**，但`#121560`是1/10 Sam Soffer被逐且指向121559、`#121561`是1/12借Plato且指向121559，`#121562`1/14又谈购书。明显至少有一个档案日期或交叉引用信息不一致。**不擅自纠正成1/10**，等原始信件或机构回复。
+6. R01-W想要第三位完整同时代评论家仍未获得；R01-X这次选择真正直接历史形成史证据，不谎称Birker全文、Cunningham/Sabine全文或Barnes课程正文已得。
 
-成果：[八卡](../02-annotations/R01-w-review-archive.md) · [1945–47评论与档案矩阵](../03-comparisons/R01W-1945-47-RECEPTION-ARCHIVAL-MAP.md) · [访问/失败](../05-audit/R01W-ACCESS-LOG.md) · [机器账](../05-audit/R01W-ASSERTION-LEDGER.json)。R07 review matrix已更新Birker为partial-review而非full。
+成果：[九卡](../02-annotations/R01-x-barnes-archival-chain.md) · [文献取得/课程时间矩阵](../03-comparisons/R01X-BARNES-PRIMARY-ARCHIVAL-CHAIN.md) · [访问/日期矛盾](../05-audit/R01X-ACCESS-AND-DATE-AUDIT.md) · [JSON断言](../05-audit/R01X-ASSERTION-LEDGER.json)。
 
-## R01-X接力要求
+## R01-Y操作目标
 
-不再在同一受限1946文献上仅做目录再检索。目标一：实际取得第三份完整同期评论合法原文；目标二：实际取得McMaster Barnes讲课笔记RA3 1832或Hoover Sidney Hook稿件Box47/F18任一正文/照片（若馆藏权限不允许，保持未取得）；目标三：回到R02/R03具体未检原典新论证。禁Actions/CI，禁PR merge/Ready、根README、其他分书、工作流、force push。
+优先实得：Barnes Foundation现有HWP大型打字课稿可查目录/申请方式，McMaster RA3 1832/Box16.81学生笔记原扫描，BRACERS#121559原纸日期（当前矛盾）；有真原件才对比R02 Phaedo/R05 Aristotle/R06 medieval。馆方明确No public transcription，尚未请求/收到任何文件。若访问受限，**立即转向其他哲学家篇的直接原典，不要重复12张馆藏记录凑卡**。不得创建Actions/CI、不编辑其他分书/根README/PR37、无force/merge/Ready。

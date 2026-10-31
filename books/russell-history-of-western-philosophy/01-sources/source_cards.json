@@ -2378,6 +2378,114 @@
       "read_scope": "PhilPapers independently lists George Boas 1947 review in Journal of the History of Ideas 8(1) p117, DOI10.2307/2707445. Waseda S260 specifies full pp117–123. Direct JSTOR stable2707445 page returned JS-only; no paragraphs read.",
       "supports": "Professional history-of-ideas disciplinary comparator to Berlin's and Broad's judgments, target with exact journal/volume/pages/DOI.",
       "does_not_support": "No Boas actual evaluation, no evidence of his particular critique or independent endorsement of project."
+    },
+    {
+      "id": "S267",
+      "url": "https://bracers.mcmaster.ca/121553",
+      "type": "Russell_1940_Dec_first_term_lecture_outline_Barnes_RA3_1683",
+      "access": "OFFICIAL_ARCHIVE_ITEM_DESCRIPTION_ONLY_NO_ORIGINAL_OUTLINE",
+      "read_scope": "McMaster BRACERS record121553 Barnes Foundation RA3 recent acquisition1683, approximate Dec1 1940, Russell typed outline titled Philosophy and Cultural Development in Europe for January1941 first-term lectures. Archive record direct read, outline content itself NOT readable; date catalog estimate.",
+      "supports": "Lecture course was planned as philosophical history connected with European cultural change before 1941 classes and later 1945 book.",
+      "does_not_support": "Outline's actual syllabus sections, students' notes, or exact published chapter headings; not original 1940 outline leaf personally viewed."
+    },
+    {
+      "id": "S268",
+      "url": "https://bracers.mcmaster.ca/121552",
+      "type": "Barnes_1940_Dec_15_class_meeting_books_Plutarch_Murray",
+      "access": "ARCHIVAL_MINUTES_DESCRIPTION_ONLY",
+      "read_scope": "BRACERS record121552 official Barnes course organization minutes Dec15 1940, institution explicitly states Russell suggested Gilbert Murray Five Stages of Greek Religion and Plutarch Lives of Lycurgus and Alexander. Direct record read, actual minutes and book copies not examined.",
+      "supports": "Concrete Russell-origin reading candidates tied to ancient religion, Sparta/Lycurgus and Alexander before lectures; evidence of recommended teaching books rather than inferred reading.",
+      "does_not_support": "No proof Russell actually read every page of these sources, used them in 1945 Sparta, or shared literal wording with Plutarch."
+    },
+    {
+      "id": "S269",
+      "url": "https://bracers.mcmaster.ca/121559",
+      "type": "Barnes_Greek_books_bibliography_letter_BRACERS_date_conflict_121559",
+      "access": "ARCHIVAL_LETTER_CURATOR_EXCERPTS_AND_BOOKLIST_NO_IMAGE_DATE_CONFLICT",
+      "read_scope": "BRACERS record121559 labels 1941/10/01, linked to reference books J.B. Bury History of Greece, Gilbert Murray Rise of Greek Epic and translations, Jowett Plato Dialogues, Oxford Aristotle translations; Barnes reports most books ordered, and his own Jowett to lend. However record refers to January10 Sam Soffer expulsion record121560; Jan12 Russell record121561 thanks for Jowett/booklist and explicitly crosslinks this record. Thus 1941/10/01 display date is chronologically impossible if same events are correctly linked. Do not silently replace with Jan 1 or Jan10 without original letter.",
+      "supports": "Specific prepublication resource request and proof of archivally unresolved date/index contradiction, not evidence all books were delivered or read.",
+      "does_not_support": "NOT verified 1 Oct historical date, no original photographed dated letter, no proof all listed texts were read; possibility record date or crossreferences contain metadata error."
+    },
+    {
+      "id": "S270",
+      "url": "https://bracers.mcmaster.ca/121561",
+      "type": "Russell_1941_Jan_12_personal_letter_borrowed_Plato",
+      "access": "OFFICIAL_ARCHIVE_SHORT_AUTHOR_PRIMARY_QUOTE_NO_FACSIMILE",
+      "read_scope": "BRACERS record121561 dated Jan12 1941 Russell-to-Barnes personal letter, curator quotes gratitude for Barnes' beautifully bound Plato loan; says not to trouble himself about other books and refers back to 121559; comments classroom note taking. Real original letter partial phrases shown in institutional notes, not complete letter.",
+      "supports": "Strongest item-specific attestation Plato copy actually loaned to Russell in January1941, distinct from S269 mere requested/order list; crosslink supports source chronology anomaly.",
+      "does_not_support": "No verified Jowett specific text passages used by Russell, no proof Plato Greek original read, no photographed copy or annotated marginalia."
+    },
+    {
+      "id": "S271",
+      "url": "https://bracers.mcmaster.ca/121562",
+      "type": "Barnes_1941_Jan_14_Book_sourcing_conditions",
+      "access": "ARCHIVE_CURATOR_QUOTE_ONLY_NO_IMAGE",
+      "read_scope": "BRACERS record121562 Barnes-to-Russell Jan14 1941, curator quotes institutional rule of providing teaching tools and delay ordering standard works in Philadelphia. Confirms procurement process not full library delivery; archived original not read.",
+      "supports": "External logistical factor for which research books may have been available before lectures; triangulates S269/S270.",
+      "does_not_support": "No evidence any particular delayed Aristotle volume was read or excluded in final 1945 text."
+    },
+    {
+      "id": "S272",
+      "url": "https://bracers.mcmaster.ca/121564",
+      "type": "Barnes_1941_Jan_27_Oxford_Aristotle_translation_backorder",
+      "access": "ARCHIVE_BOOK_PROCUREMENT_SUMMARY_NO_ORIGINAL_LETTER",
+      "read_scope": "BRACERS record121564 Jan27 1941 Barnes to Russell, curator states four volumes of Oxford Aristotle translation set on back order; direct catalog read, no original paper inspected.",
+      "supports": "Strong concrete check that Russell's entire Oxford Aristotle English set was NOT yet fully delivered by Jan27 1941; source-availability constraint.",
+      "does_not_support": "Does not establish which four volumes, whether Russell got them later, that Aristotle chapters in 1945 omitted them, or Russell had no other copy."
+    },
+    {
+      "id": "S273",
+      "url": "https://bracers.mcmaster.ca/121569",
+      "type": "Russell_1941_Feb_25_Aristotle_Metaphysics_Ethics_receipt",
+      "access": "OFFICIAL_CATALOG_QUOTES_AUTHOR_LETTER_PARTIAL",
+      "read_scope": "BRACERS record121569 Feb25 1941 letter Russell thanks Barnes for THREE extra Aristotle volumes and identifies Metaphysics and Ethics as most important; curated direct text from author correspondence, no original document photo.",
+      "supports": "Post-backorder author attestation of receiving at least 3 Aristotle volumes, specifically Metaphysics/Ethics, for philosophical history research.",
+      "does_not_support": "Cannot assert full Oxford set supplied or the third title, nor equate book reception with complete reading or specific 1945 chapter dependence."
+    },
+    {
+      "id": "S274",
+      "url": "https://bracers.mcmaster.ca/121574",
+      "type": "Russell_1941_Mar_24_lectures_typing_5000_words_per_week",
+      "access": "OFFICIAL_ARCHIVE_NOTES_AUTHOR_CONTENT_SUMMARY_NOT_FULL",
+      "read_scope": "BRACERS record121574 dated Mar24 1941, Russell letter proposes short abstract before every lecture (not fit for publication), Miss Warden has typed introductory lecture and seeks continuation, about 5000 words per week. Catalog says BR needs typed lectures; no original typed manuscript photographed.",
+      "supports": "Direct contextual evidence for a two-level writing process: short prelecture abstracts versus long substantial typed lecture prose, with approximate weekly production scale.",
+      "does_not_support": "No proof every week actually delivered 5000 typed words or that whole 1945 book was derived verbatim from typed lectures; Miss Warden's complete transcript not read."
+    },
+    {
+      "id": "S275",
+      "url": "https://bracers.mcmaster.ca/121576",
+      "type": "Russell_1941_Mar_28_Phaedo_lecture_abstract_Barnes_large_typescript",
+      "access": "OFFICIAL_ARCHIVE_DETAILS_PARTIAL_PRIMARY_QUOTE_PHAEDO_ABSTRACT_NOT_READ",
+      "read_scope": "BRACERS record121576 Mar28 1941 Russell-Barnes original letter; enclosure Phaedo lecture abstract, opening 'Phaedo last hour of Socrates' included in archive description. Archive editorial parenthesis says Barnes Foundation files contain a very large typescript of HWP lectures. Excerpt and archive editorial note read, neither abstract manuscript nor full typescript seen; current retrieval/permissions not confirmed.",
+      "supports": "A specific direct provenance path for Plato Phaedo lecture and documented reported large typed lecture corpus, more immediate than RA3 1832 student notes; locators can drive precise prepublication collation.",
+      "does_not_support": "No actual Barnes typescript paragraph or Plato manuscript read, no modern confirmed that Foundation will release scans, nor Phaedo text compared with 1945 Russell."
+    },
+    {
+      "id": "S276",
+      "url": "https://bracers.mcmaster.ca/121580",
+      "type": "Russell_1941_May_10_Ancient_lecture_end_Greek_science",
+      "access": "OFFICIAL_ARCHIVE_AUTHOR_LETTER_PARAGRAPH_PARTIAL_QUOTE",
+      "read_scope": "BRACERS record121580 Russell-to-Barnes May10 1941 quotes planned May29 final lecture on Greek science and mathematics especially astronomy, proposed May22 discussion since Aristotle covered. Record refers to HWP chapter24; no lecture transcript inspected.",
+      "supports": "Real temporal map of first 1941 class cycle: Aristotle planned complete by May22 and Greek science/astronomy by May29; suggests precise search chapter targets in original 1941 typescript.",
+      "does_not_support": "Planning letter does not prove lecture on May29 actually delivered, or that 1945 printed chapter wording existed by May10."
+    },
+    {
+      "id": "S277",
+      "url": "https://bracers.mcmaster.ca/121594",
+      "type": "Russell_1941_Sep_24_Cambridge_Medieval_History_Request",
+      "access": "OFFICIAL_ARCHIVE_AUTHOR_QUOTE_PARTIAL_NO_ORIGINAL_LETTER",
+      "read_scope": "BRACERS record121594 Russell-to-Barnes dated Sep24 1941 asks for Cambridge Medieval History multi-volume set in anticipation Oct2 class and medieval history research; says lending libraries reluctant to lend it. Direct archive curator quoted snippet, no physical book loan record or detailed original-letter manuscript read.",
+      "supports": "Prepublication curriculum source intended in medieval phase and meaningful author-declared research resource dependence, alongside 1941 ancient Greek bibliography.",
+      "does_not_support": "No proof Barnes bought Cambridge Medieval History, Russell read a particular volume, or that 1945 Averroes/Aquinas accounts literally derive from it."
+    },
+    {
+      "id": "S278",
+      "url": "https://bracers.mcmaster.ca/121560",
+      "type": "Barnes_1941_Jan_10_Soffer_expulsion_crossreference_date_audit",
+      "access": "ARCHIVAL_SUMMARY_WITH_CROSSREFERENCE_ONLY",
+      "read_scope": "BRACERS record121560 Jan10 1941 Barnes secretary letter expelling student Sam Soffer; 'for real reason see 121559'. Record121559 date displayed October1 1941; Jan12 121561 also explicitly crossref 121559 booklist and classroom event. These timestamps are inconsistent absent additional archival clarification, not enough to identify correct month/day of 121559.",
+      "supports": "Second independent institutional record showing chronology/crossreference inconsistency in same RA3 1683 group, enabling a precise bibliographical quality-control flag.",
+      "does_not_support": "No authority to emend primary letter's date, no reason to infer intentional backdating, and not relevant to correctness of Russell's argument itself."
     }
   ]
 }

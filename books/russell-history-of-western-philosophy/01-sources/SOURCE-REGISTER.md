@@ -260,3 +260,12 @@ All exact access limits and next steps: [R01-K cards](../02-annotations/R01-k-wi
 - **S263** 1946 John Somerville `Philosophy of Science 13(1):67–71` JSTOR书目（Waseda误记67–70），**正文JS限制**；**S264** Felix Kaufmann1947 PPR7(3)461–466 JSTOR目录；**S265** Giulio Muratore1946 Science&Society10(2)219–223 SAGE；**S266** George Boas1947 JHI8(1)117–123 DOI10.2307/2707445，均metadata-only。
 
 必须在计数时保持：Berlin/S205、Broad/S111是2位已读全篇评论家，Birker/S259为第三位仅亲读开头，余为期刊档案；R05/R06等全部继续provisional。
+## R01-X（2026-10-31）｜Barnes Foundation 1940–41研究过程的本人往来与馆方短引
+
+- **S267–S268**：McMaster BRACERS RA3 1683：1940年12月Russell哲学与欧洲文化发展学期课程提纲`#121553`、Barnes课堂会议`#121552`记推荐Murray《五阶段希腊宗教》与Plutarch《吕库古/亚历山大传》；只读公开馆员摘录，未读原件。
+- **S269–S273**：`#121559` Barnes古典书单包括Jowett柏拉图、Bury古希腊史、Murray/诗剧、Oxford Aristotle翻译；`#121561` Russell 1941/01/12确实感谢借到私藏Plato；`#121562`书籍采购程序；`#121564`1941/01/27 Oxford Aristotle四卷缺货；`#121569`Russell 1941/02/25确认额外三卷到手（最重要《形而上学》《伦理学》）。**书单/订购/实得/实际阅读**不是同一主张。
+- **S274–S275**：`#121574`短讲摘要不拟出版、预期每周5000词打字；`#121576`附Phaedo摘要及档案说明Barnes Foundation保存大量HWP讲课打字稿。实际稿页本研究**一页也没有看见**，不得伪称讲课文本已对读。
+- **S276–S277**：`#121580`Russell五月课程安排亚里士多德及希腊天文学，`#121594`9/24索借《剑桥中世纪史》。讲课计划、实际讲课和对出版文本之影响层级依旧不同。
+- **S278**：`#121560`1941/01/10除名Sam Soffer反向指`#121559`，但`#121559`机构显示**1941/10/01**且`#121561`1/12借书又指同一信，内部时间矛盾需馆员/原件确定，不在研究卡擅改。
+
+12张源卡为**12个归属同一BRACERS馆藏群的具体原始文件定位**，绝不等于12个独立历史研究作者。接力见[九卡](../02-annotations/R01-x-barnes-archival-chain.md)、[采购时间轴](../03-comparisons/R01X-BARNES-PRIMARY-ARCHIVAL-CHAIN.md)、[访问/矛盾账](../05-audit/R01X-ACCESS-AND-DATE-AUDIT.md)。

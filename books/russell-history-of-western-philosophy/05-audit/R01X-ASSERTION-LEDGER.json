@@ -1,0 +1,136 @@
+{
+  "batch": "R01-X",
+  "date": "2026-10-31",
+  "candidate_count": 9,
+  "r01_cumulative": 194,
+  "source_count_after": 278,
+  "new_source_ids": [
+    "S267",
+    "S268",
+    "S269",
+    "S270",
+    "S271",
+    "S272",
+    "S273",
+    "S274",
+    "S275",
+    "S276",
+    "S277",
+    "S278"
+  ],
+  "all_new_sources_same_archival_collection": true,
+  "plato_copy_borrowed_recorded_in_russell_author_letter": true,
+  "aristotle_3_volumes_received_recorded": true,
+  "aristotle_oxford_four_volumes_backordered_Jan_27": true,
+  "lecture_transcripts_mentioned_in_archival_catalog": true,
+  "large_lecture_typescripts_any_actual_page_read": false,
+  "full_author_archival_letters_any_actual_page_read": false,
+  "original_1945_Russell_printed_page_seen": false,
+  "third_1940s_full_review_read": false,
+  "catalog_121559_date_conflict": true,
+  "catalog_121559_date_corrected_by_model": false,
+  "github_actions_ci_run": false,
+  "independent_review": false,
+  "claims": [
+    {
+      "id": "R01X-C01",
+      "source_ids": [
+        "S267",
+        "S268",
+        "S262",
+        "S11"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01X-C02",
+      "source_ids": [
+        "S269",
+        "S270",
+        "S268",
+        "S43"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01X-C03",
+      "source_ids": [
+        "S269",
+        "S271",
+        "S272",
+        "S273"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01X-C04",
+      "source_ids": [
+        "S274",
+        "S275"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01X-C05",
+      "source_ids": [
+        "S275",
+        "S262",
+        "S267"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01X-C06",
+      "source_ids": [
+        "S276",
+        "S273",
+        "S11"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01X-C07",
+      "source_ids": [
+        "S277",
+        "S76",
+        "S262"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01X-C08",
+      "source_ids": [
+        "S269",
+        "S270",
+        "S278",
+        "S271"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01X-C09",
+      "source_ids": [
+        "S267",
+        "S268",
+        "S269",
+        "S270",
+        "S273",
+        "S274",
+        "S275",
+        "S276",
+        "S277",
+        "S11"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    }
+  ]
+}
