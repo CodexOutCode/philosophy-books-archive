@@ -260,5 +260,92 @@
     "no_historical_Kant_counterexample_claim": true,
     "no_philosophical_proof_acceptance": true,
     "review_status": "not_checked"
+  },
+  "AA440_441_three_layer_proof_gate_2026": {
+    "source_AA440": "https://korpora.org/kant/aa04/440.html",
+    "source_AA441": "https://korpora.org/kant/aa04/441.html",
+    "source_AA445": "https://korpora.org/kant/aa04/445.html",
+    "scope": "CROSS_SECTION_ONLY_NOT_PILOT_VALIDATION",
+    "chinese_translation": "books/kant-groundwork-1785/02-annotations/AA439-441-DIGNITY-AUTONOMY-HETERONOMY-VERSIONED-CHINESE-2026.md",
+    "independent_audit": "books/kant-groundwork-1785/05-audit/AA440-441-ANALYTIC-ID-SYNTHETIC-BINDING-HETERONOMY-2026.md",
+    "logic": {
+      "identification": {
+        "predicate": "I",
+        "statement": "The analysis of Kant's assumed concept of morality identifies autonomy as the sole principle",
+        "source": "AA4:440.28–32",
+        "status": "TEXT_ASSERTED_ANALYTIC_AUTHOR_SIDE_NOT_INDEPENDENTLY_CERTIFIED"
+      },
+      "normative_bindingness": {
+        "predicate": "B",
+        "statement": "The principle is necessarily binding on the will of every rational being",
+        "source": "AA4:440.21–28",
+        "status": "SYNTHETIC_A_PRIORI_PROOF_NOT_COMPLETED_IN_SECTION_II"
+      },
+      "justification": {
+        "predicate": "J",
+        "statement": "An independent non-circular argument establishing objective unconditional authority",
+        "status": "OPEN"
+      },
+      "prohibited_inferences": [
+        "I=>J",
+        "FORM_OF_RULE=>OBJECTIVE_NECESSITY_PROVED",
+        "HAS_RATIONAL_REASONING=>AUTONOMOUS_WILL",
+        "HAS_A_CONCRETE_END=>HETERONOMOUS_WILL",
+        "ACTION_PERMITTED=>ACTUAL_FROM_DUTY_OR_STRICT_WORTH"
+      ],
+      "epistemic_countermodel": {
+        "I": true,
+        "J": false,
+        "B": "UNDETERMINED",
+        "clarification": "Not a metaphysical counterexample to bindingness; shows inability to infer completion of J from I."
+      }
+    },
+    "heteronomy": {
+      "AA": "4:441.03–24",
+      "category": "SOURCE_OF_PRACTICAL_LAW_NOT_PRESENCE_OF_END_OR_RATIONAL_ACTIVITY",
+      "examples": [
+        {
+          "id": "REPUTATIONAL_NO_LYING",
+          "type": "hypothetical",
+          "source": "AA441.13–15",
+          "reason": "if seeking honor, avoid lying"
+        },
+        {
+          "id": "UNCONDITIONAL_NO_LYING",
+          "type": "categorical_claim",
+          "source": "AA441.13–15",
+          "reason": "avoid lying even if not disgraceful"
+        },
+        {
+          "id": "PROMOTE_OTHERS_HAPPINESS",
+          "type": "morally_required_end",
+          "source": "AA441.19–24",
+          "reason": "maxim excluding it cannot be universally willed"
+        }
+      ],
+      "does_not_validate_Kahn_secondary_duty": true
+    },
+    "edition": {
+      "original_1785_images_seen": false,
+      "original_1786_images_seen": false,
+      "variant_registry": "books/kant-groundwork-1785/01-sources/ADJACENT-SECOND-SECTION-EDITION-LOCI-2026.json",
+      "ids": [
+        "X-440-IHR-SIE",
+        "X-441-INDEM-UND",
+        "X-441-ANDERS-ANDERES"
+      ],
+      "source_grade": "D1_Orr_two_edition_transcriptions_only"
+    },
+    "source_checks": [
+      "AA440.16-32",
+      "AA441.03-24",
+      "AA444.35-AA445.15"
+    ],
+    "review": {
+      "independent_philosophy_proofs_passed": "0/7",
+      "no_new_GitHub_Actions_CI": true,
+      "original_main_variant_register_count": 9,
+      "main_pilot_scope_unchanged": true
+    }
   }
 }
