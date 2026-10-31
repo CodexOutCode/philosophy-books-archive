@@ -1,0 +1,114 @@
+{
+  "schema_version": "0.1",
+  "date": "2026-11-01",
+  "project": "kant-groundwork-1785",
+  "scope": "AA4:451–454 adjacent third-section evidence; no updates to frozen nine V IDs, eleven second-section X IDs or nine prior third-section T3 loci",
+  "sources": [
+    "https://groundlaying.appspot.com/html/diffNotes.html",
+    "https://groundlaying.appspot.com/html/gms1785_table.html",
+    "https://korpora.org/kant/aa04/451.html",
+    "https://korpora.org/kant/aa04/452.html",
+    "https://korpora.org/kant/aa04/453.html",
+    "https://korpora.org/kant/aa04/454.html"
+  ],
+  "AA1903_image_evidence": {
+    "grade": "D3_AA1903_ONLY",
+    "pdf_url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Immanuel_Kant%27s_gesammelte_Schriften._Band_4_-_Grundlegung_zur_Metaphysik_der_Sitten.pdf",
+    "pdf_page_zero_based": [
+      69,
+      70,
+      71,
+      72
+    ],
+    "printed_pages_actually_viewed": [
+      451,
+      452,
+      453,
+      454
+    ],
+    "true_visual_screenshots": true,
+    "original_Hartknoch1785": false,
+    "original_Hartknoch1786": false
+  },
+  "historical_A1_original_print_106_112_seen": false,
+  "historical_A2_original_print_106_112_seen": false,
+  "new_historical_D3_A1": 0,
+  "new_historical_D3_A2": 0,
+  "locuses": [
+    {
+      "id": "T3-S2-145-P106-MAG-PRINT",
+      "print_1785": "106.02",
+      "print_1786": "106.02",
+      "AA": "451.06–07",
+      "A1": "mag (normal m type)",
+      "A2": "mag (Orr notes inverted m not reproduced in his transcription)",
+      "type": "PRINT_TYPE_DEFECT_NOT_CONCEPTUAL_CHANGE",
+      "notes": "Cannot establish actual Fraktur shape without original A2 printed image.",
+      "source_grade_A1": "D1_Orr_transcription",
+      "source_grade_A2": "D1_Orr_diff",
+      "A1_original_print_image_seen": false,
+      "A2_original_print_image_seen": false
+    },
+    {
+      "id": "T3-S2-146-DIESE-DIESES",
+      "print_1785": "106.16",
+      "print_1786": "106.16",
+      "AA": "451.17",
+      "A1": "Diese muß eine, obzwar rohe Unterscheidung",
+      "A2": "Dieses muß eine, obzwar rohe, Unterscheidung",
+      "type": "AUTHOR_EDITION_D1_PRONOUN_AND_PUNCTUATION",
+      "notes": "Two versions' pronoun and comma differ; referent requires syntax review.",
+      "source_grade_A1": "D1_Orr_transcription",
+      "source_grade_A2": "D1_Orr_diff",
+      "A1_original_print_image_seen": false,
+      "A2_original_print_image_seen": false
+    },
+    {
+      "id": "T3-S2-147-DAS-NATURGESETZ",
+      "print_1785": "109.15",
+      "print_1786": "109.15",
+      "AA": "453.01",
+      "A1": "als Naturgesetz allen Erscheinungen",
+      "A2": "als Naturgesetz allen Erscheinungen",
+      "edited_1903": "als das Naturgesetz allen Erscheinungen",
+      "type": "LATER_EDITORIAL_ARTICLE_NOT_AUTHOR_EDITION_CHANGE",
+      "notes": "Directly seen das on 1903 original AA printed p453; both Hartknoch versions D1 omit it.",
+      "source_grade_A1": "D1_Orr_transcription",
+      "source_grade_A2": "D1_Orr_diff",
+      "A1_original_print_image_seen": false,
+      "A2_original_print_image_seen": false
+    },
+    {
+      "id": "T3-S2-148-SEINER-IHRER",
+      "print_1785": "110.04",
+      "print_1786": "110.04",
+      "AA": "453.13",
+      "A1": "Autonomie des Willens, sammt seiner Folge",
+      "A2": "Autonomie des Willens, samt ihrer Folge",
+      "type": "AUTHOR_EDITION_D1_PRONOUN_REFERENCE",
+      "notes": "Different antecedent of Folge possible; author-side syntax unresolved until early-edition images.",
+      "source_grade_A1": "D1_Orr_transcription",
+      "source_grade_A2": "D1_Orr_diff",
+      "A1_original_print_image_seen": false,
+      "A2_original_print_image_seen": false
+    },
+    {
+      "id": "T3-S2-149-150-BOTH-WORLDS-SYNTAX",
+      "print_1785": "110.06–07",
+      "print_1786": "110.06–07",
+      "AA": "453.14–15",
+      "A1": "als gehörig zur Sinnenwelt und doch zugleich der Verstandeswelt",
+      "A2": "als zur Sinnenwelt und doch zugleich zur Verstandeswelt gehörig",
+      "type": "AUTHOR_EDITION_D1_LINKED_TWO-LOCUS_SYNTAX",
+      "notes": "Second edition relocates governing gehörig and repeats zur; two linked locuses, no doctrine change independently proven.",
+      "source_grade_A1": "D1_Orr_transcription",
+      "source_grade_A2": "D1_Orr_diff",
+      "A1_original_print_image_seen": false,
+      "A2_original_print_image_seen": false
+    }
+  ],
+  "translation": "books/kant-groundwork-1785/02-annotations/AA450-454-TWO-STANDPOINTS-CIRCLE-CATEGORICAL-IMPERATIVE-2026.md",
+  "audit": "books/kant-groundwork-1785/05-audit/AA451-454-TWO-STANDPOINTS-CLAIM-VS-NONCIRCULAR-PROOF-2026.md",
+  "independent_philosophical_validation": "0/7, no new pass",
+  "no_GitHub_Actions_CI": true
+}
