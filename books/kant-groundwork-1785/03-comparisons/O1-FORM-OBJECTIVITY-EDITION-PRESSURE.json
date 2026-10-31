@@ -363,5 +363,95 @@
       "original_main_variant_register_count": 9,
       "main_pilot_scope_unchanged": true
     }
+  },
+  "AA441_445_heteronomy_exclusion_and_analytic_gate_2026": {
+    "scope": "AA4:441.25-445.15 secondary section contextual research outside initial AA393-400 pilot",
+    "sources": [
+      "https://korpora.org/kant/aa04/441.html",
+      "https://korpora.org/kant/aa04/442.html",
+      "https://korpora.org/kant/aa04/443.html",
+      "https://korpora.org/kant/aa04/444.html",
+      "https://korpora.org/kant/aa04/445.html"
+    ],
+    "source_grade": "AA1903 digital transcription D1; A1/A2 early printed versions only Orr two-edition D1 at p90-96, no original print images",
+    "draft": "books/kant-groundwork-1785/02-annotations/AA441-445-HETERONOMY-TAXONOMY-SECOND-SECTION-CLOSE-VERSIONED-2026.md",
+    "audit": "books/kant-groundwork-1785/05-audit/AA441-445-FOUR-HETERONOMY-SYSTEMS-ORIGINAL-P94-SECOND-SECTION-GATE-2026.md",
+    "candidate_taxonomy": [
+      {
+        "id": "E1",
+        "name": "own_happiness_and_physical_feeling",
+        "type": "empirical",
+        "foundation": "contingent welfare or sensations",
+        "critique": "not universal; benefit-computation erases categorical virtue/vice difference",
+        "rejected_as_first_foundation": true
+      },
+      {
+        "id": "E2",
+        "name": "moral_sense_and_participation",
+        "type": "empirical",
+        "foundation": "variable moral feeling",
+        "critique": "no common binding scale; feeling cannot issue universal laws",
+        "comparative_note": "closer to dignity than E1 in assigning esteem directly to virtue, still not sound foundation",
+        "rejected_as_first_foundation": true
+      },
+      {
+        "id": "R1",
+        "name": "ontological_perfection",
+        "type": "rational",
+        "foundation": "general perfection as will's object",
+        "critique": "indeterminate and risks presupposing morality to select morally relevant perfection",
+        "comparative_note": "preferred to theological R2 in AA443 but not independently foundational",
+        "rejected_as_first_foundation": true
+      },
+      {
+        "id": "R2",
+        "name": "theological_perfection_and_divine_will",
+        "type": "rational",
+        "foundation": "divine perfection as determining authority",
+        "critique": "moral concept used to define divine good then God used to ground morality is explanatory circle; avoiding morals risks power/revenge concept",
+        "rejected_as_first_foundation": true
+      }
+    ],
+    "logical_model": {
+      "A": "autonomy identified as sole principle in analysis of assumed moral concept",
+      "G": "objective unconditional binding authority of moral law proven",
+      "C": "four candidates exhaustively identified and rejected as first normative foundations",
+      "author_claims": [
+        "AA444.35–445.15 explicitly denies here proving moral autonomy is true",
+        "Section I and II analytic, synthetic practical use reserved for Part III"
+      ],
+      "prohibited_inferences": [
+        "C=>G",
+        "A=>G",
+        "NOT(E1_FOUNDATION|E2_FOUNDATION|R1_FOUNDATION|R2_FOUNDATION)=>G",
+        "R1_BETTER_THAN_R2=>R1_VALID",
+        "E2_BETTER_THAN_E1=>E2_VALID"
+      ],
+      "epistemic_countercase": {
+        "A": true,
+        "C": true,
+        "G": "UNPROVEN",
+        "note": "Inference-to-validity requires bridge from exhausting bad candidates to bindingness, and noncircular synthetic proof"
+      },
+      "missing_bridges": [
+        "candidate_exhaustiveness_and_non_circular_exclusion",
+        "freedom_to_autonomy_unconditional_authority_in_part_III",
+        "actual_subject_motivation_separate_from_foundational_validity"
+      ],
+      "independent_acceptance": "0/7",
+      "justification_status": "OPEN"
+    },
+    "version_watch": {
+      "original_main_V001_V009_count_unchanged": 9,
+      "adjacent_X_registry": "books/kant-groundwork-1785/01-sources/ADJACENT-SECOND-SECTION-EDITION-LOCI-2026.json",
+      "A1_print_p94_extended_reading": "original mentions perfection and whether its existence is from itself or highest independent perfection; D1 only, grammar uncertain",
+      "A2_print_p94_extended_reading": "intellect/reason derive pleasure from object depending on specific nature; D1 only",
+      "no_A1_original_images": true,
+      "no_A2_original_images_for_p90_96": true,
+      "no_new_1785_1786_D3": true
+    },
+    "no_pilot_scope_extension": true,
+    "existing_O1_J_not_closed": true,
+    "no_GitHub_Actions_CI": true
   }
 }
