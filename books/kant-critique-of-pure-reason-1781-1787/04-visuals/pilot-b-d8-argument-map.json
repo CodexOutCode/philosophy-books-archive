@@ -4108,6 +4108,137 @@
         "KCPR-087"
       ],
       "revision_trigger": "D51 A版烟灰开放系统与B278外在对象经验凭据、校准的有效性。"
+    },
+    {
+      "id": "S-D51-01",
+      "kind": "SOURCE",
+      "label": "1781 A182 Fraktur原版页面扫描真实目视，原则句无 Quantum",
+      "version": "A",
+      "anchors": [
+        "1781 A182 Fraktur original scan"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "E",
+      "rationale": "历史原印 A182/A185 两页已真实看图；现代化学与SEP解释不能替代 Kant的先验论证。",
+      "source_refs": [
+        "KCPR-094"
+      ],
+      "revision_trigger": "D52 检 B279经验真假判准、继续原印A183–184和B278–279影像。"
+    },
+    {
+      "id": "S-D51-02",
+      "kind": "SOURCE",
+      "label": "1781 A185 Fraktur原版页面扫描真实目视，木材减灰之烟重量原例确有",
+      "version": "A",
+      "anchors": [
+        "1781 A185 Fraktur original scan"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "E",
+      "rationale": "历史原印 A182/A185 两页已真实看图；现代化学与SEP解释不能替代 Kant的先验论证。",
+      "source_refs": [
+        "KCPR-094"
+      ],
+      "revision_trigger": "D52 检 B279经验真假判准、继续原印A183–184和B278–279影像。"
+    },
+    {
+      "id": "O-D51-01",
+      "kind": "OBJECTION",
+      "label": "CM51-COMB 木10+氧8=灰2+气16，全物质守恒却木减灰8≠全部气体16",
+      "version": "researcher",
+      "anchors": [
+        "D51 §2"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "I",
+      "rationale": "历史原印 A182/A185 两页已真实看图；现代化学与SEP解释不能替代 Kant的先验论证。",
+      "source_refs": [
+        "KCPR-095",
+        "KCPR-094"
+      ],
+      "revision_trigger": "D52 检 B279经验真假判准、继续原印A183–184和B278–279影像。"
+    },
+    {
+      "id": "P-D51-01",
+      "kind": "PREMISE",
+      "label": "B1787 AA III164仍保留A185烟灰例；B278–279注3明承认梦/幻觉外观不必有实在对象",
+      "version": "B",
+      "anchors": [
+        "B AA III164:17–22; B278–279"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "T",
+      "rationale": "历史原印 A182/A185 两页已真实看图；现代化学与SEP解释不能替代 Kant的先验论证。",
+      "source_refs": [
+        "KCPR-093",
+        "KCPR-072"
+      ],
+      "revision_trigger": "D52 检 B279经验真假判准、继续原印A183–184和B278–279影像。"
+    },
+    {
+      "id": "O-D51-02",
+      "kind": "OBJECTION",
+      "label": "CM51-DREAM 存在真实外物与某个当前外在表象仅属梦可同时成立",
+      "version": "researcher",
+      "anchors": [
+        "D51 §3"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "I",
+      "rationale": "历史原印 A182/A185 两页已真实看图；现代化学与SEP解释不能替代 Kant的先验论证。",
+      "source_refs": [
+        "KCPR-093"
+      ],
+      "revision_trigger": "D52 检 B279经验真假判准、继续原印A183–184和B278–279影像。"
+    },
+    {
+      "id": "S-D51-03",
+      "kind": "SOURCE",
+      "label": "现代化学：木燃烧吸收空气氧气生成CO2、水蒸气，物质输入不止木材",
+      "version": "modern",
+      "anchors": [
+        "Japan Customs combustion explanation"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "E",
+      "rationale": "历史原印 A182/A185 两页已真实看图；现代化学与SEP解释不能替代 Kant的先验论证。",
+      "source_refs": [
+        "KCPR-095"
+      ],
+      "revision_trigger": "D52 检 B279经验真假判准、继续原印A183–184和B278–279影像。"
+    },
+    {
+      "id": "S-D51-04",
+      "kind": "SOURCE",
+      "label": "SEP关于B278–279现实经验判准存在不同解释，Hanna强调有序梦境难题",
+      "version": "secondary",
+      "anchors": [
+        "SEP Kant judgment and transcendental"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "E",
+      "rationale": "历史原印 A182/A185 两页已真实看图；现代化学与SEP解释不能替代 Kant的先验论证。",
+      "source_refs": [
+        "KCPR-096"
+      ],
+      "revision_trigger": "D52 检 B279经验真假判准、继续原印A183–184和B278–279影像。"
+    },
+    {
+      "id": "Q-D51-01",
+      "kind": "OPEN_QUESTION",
+      "label": "G51-OUT/APP/CRIT：一般外经验、特定外在对象真实性、经验标准的独立可复核充分性如何联动？",
+      "version": "researcher",
+      "anchors": [
+        "D51 §3–5"
+      ],
+      "status": "open",
+      "evidence_type": "I",
+      "rationale": "历史原印 A182/A185 两页已真实看图；现代化学与SEP解释不能替代 Kant的先验论证。",
+      "source_refs": [
+        "KCPR-093",
+        "KCPR-096"
+      ],
+      "revision_trigger": "D52 检 B279经验真假判准、继续原印A183–184和B278–279影像。"
     }
   ],
   "edges": [
@@ -8442,6 +8573,166 @@
         "Galileo律由康德AA IV541明文提出"
       ],
       "revision_trigger": "D51 对版别、外直观与经验度量独立检验。"
+    },
+    {
+      "id": "I-D51-E01",
+      "from": "S-D51-01",
+      "to": "P-D50-01",
+      "relation": "SUPPORTS",
+      "status": "open",
+      "version_scope": "1781_A+1787_B+modern_science+secondary",
+      "anchor": "A182/A185 actual scan; B278–279 original German transcription; modern wood chemistry",
+      "warrant": "历史文本、科学模型、认识论判准和作者形式压力测试分层；不能由扫描两页断言全本校勘。",
+      "alternatives": [
+        "木减灰是无条件完整现代烟气质量",
+        "每一个外在观感必有现实外物",
+        "有一致时标的梦中钟可证明实际对象共时"
+      ],
+      "revision_trigger": "D52 真值判准非循环验证与原印扩展。"
+    },
+    {
+      "id": "I-D51-E02",
+      "from": "S-D51-02",
+      "to": "P-D50-01",
+      "relation": "SUPPORTS",
+      "status": "open",
+      "version_scope": "1781_A+1787_B+modern_science+secondary",
+      "anchor": "A182/A185 actual scan; B278–279 original German transcription; modern wood chemistry",
+      "warrant": "历史文本、科学模型、认识论判准和作者形式压力测试分层；不能由扫描两页断言全本校勘。",
+      "alternatives": [
+        "木减灰是无条件完整现代烟气质量",
+        "每一个外在观感必有现实外物",
+        "有一致时标的梦中钟可证明实际对象共时"
+      ],
+      "revision_trigger": "D52 真值判准非循环验证与原印扩展。"
+    },
+    {
+      "id": "I-D51-E03",
+      "from": "O-D51-01",
+      "to": "S-D51-02",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "1781_A+1787_B+modern_science+secondary",
+      "anchor": "A182/A185 actual scan; B278–279 original German transcription; modern wood chemistry",
+      "warrant": "历史文本、科学模型、认识论判准和作者形式压力测试分层；不能由扫描两页断言全本校勘。",
+      "alternatives": [
+        "木减灰是无条件完整现代烟气质量",
+        "每一个外在观感必有现实外物",
+        "有一致时标的梦中钟可证明实际对象共时"
+      ],
+      "revision_trigger": "D52 真值判准非循环验证与原印扩展。"
+    },
+    {
+      "id": "I-D51-E04",
+      "from": "S-D51-03",
+      "to": "O-D51-01",
+      "relation": "SUPPORTS",
+      "status": "open",
+      "version_scope": "1781_A+1787_B+modern_science+secondary",
+      "anchor": "A182/A185 actual scan; B278–279 original German transcription; modern wood chemistry",
+      "warrant": "历史文本、科学模型、认识论判准和作者形式压力测试分层；不能由扫描两页断言全本校勘。",
+      "alternatives": [
+        "木减灰是无条件完整现代烟气质量",
+        "每一个外在观感必有现实外物",
+        "有一致时标的梦中钟可证明实际对象共时"
+      ],
+      "revision_trigger": "D52 真值判准非循环验证与原印扩展。"
+    },
+    {
+      "id": "I-D51-E05",
+      "from": "P-D51-01",
+      "to": "Q-D51-01",
+      "relation": "SUPPORTS",
+      "status": "open",
+      "version_scope": "1781_A+1787_B+modern_science+secondary",
+      "anchor": "A182/A185 actual scan; B278–279 original German transcription; modern wood chemistry",
+      "warrant": "历史文本、科学模型、认识论判准和作者形式压力测试分层；不能由扫描两页断言全本校勘。",
+      "alternatives": [
+        "木减灰是无条件完整现代烟气质量",
+        "每一个外在观感必有现实外物",
+        "有一致时标的梦中钟可证明实际对象共时"
+      ],
+      "revision_trigger": "D52 真值判准非循环验证与原印扩展。"
+    },
+    {
+      "id": "I-D51-E06",
+      "from": "O-D51-02",
+      "to": "Q-D51-01",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "1781_A+1787_B+modern_science+secondary",
+      "anchor": "A182/A185 actual scan; B278–279 original German transcription; modern wood chemistry",
+      "warrant": "历史文本、科学模型、认识论判准和作者形式压力测试分层；不能由扫描两页断言全本校勘。",
+      "alternatives": [
+        "木减灰是无条件完整现代烟气质量",
+        "每一个外在观感必有现实外物",
+        "有一致时标的梦中钟可证明实际对象共时"
+      ],
+      "revision_trigger": "D52 真值判准非循环验证与原印扩展。"
+    },
+    {
+      "id": "I-D51-E07",
+      "from": "S-D51-04",
+      "to": "Q-D51-01",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "1781_A+1787_B+modern_science+secondary",
+      "anchor": "A182/A185 actual scan; B278–279 original German transcription; modern wood chemistry",
+      "warrant": "历史文本、科学模型、认识论判准和作者形式压力测试分层；不能由扫描两页断言全本校勘。",
+      "alternatives": [
+        "木减灰是无条件完整现代烟气质量",
+        "每一个外在观感必有现实外物",
+        "有一致时标的梦中钟可证明实际对象共时"
+      ],
+      "revision_trigger": "D52 真值判准非循环验证与原印扩展。"
+    },
+    {
+      "id": "I-D51-E08",
+      "from": "Q-D51-01",
+      "to": "Q-D43-01",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "1781_A+1787_B+modern_science+secondary",
+      "anchor": "A182/A185 actual scan; B278–279 original German transcription; modern wood chemistry",
+      "warrant": "历史文本、科学模型、认识论判准和作者形式压力测试分层；不能由扫描两页断言全本校勘。",
+      "alternatives": [
+        "木减灰是无条件完整现代烟气质量",
+        "每一个外在观感必有现实外物",
+        "有一致时标的梦中钟可证明实际对象共时"
+      ],
+      "revision_trigger": "D52 真值判准非循环验证与原印扩展。"
+    },
+    {
+      "id": "I-D51-E09",
+      "from": "O-D51-01",
+      "to": "Q-D50-01",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "1781_A+1787_B+modern_science+secondary",
+      "anchor": "A182/A185 actual scan; B278–279 original German transcription; modern wood chemistry",
+      "warrant": "历史文本、科学模型、认识论判准和作者形式压力测试分层；不能由扫描两页断言全本校勘。",
+      "alternatives": [
+        "木减灰是无条件完整现代烟气质量",
+        "每一个外在观感必有现实外物",
+        "有一致时标的梦中钟可证明实际对象共时"
+      ],
+      "revision_trigger": "D52 真值判准非循环验证与原印扩展。"
+    },
+    {
+      "id": "I-D51-E10",
+      "from": "P-D51-01",
+      "to": "P-D50-03",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "1781_A+1787_B+modern_science+secondary",
+      "anchor": "A182/A185 actual scan; B278–279 original German transcription; modern wood chemistry",
+      "warrant": "历史文本、科学模型、认识论判准和作者形式压力测试分层；不能由扫描两页断言全本校勘。",
+      "alternatives": [
+        "木减灰是无条件完整现代烟气质量",
+        "每一个外在观感必有现实外物",
+        "有一致时标的梦中钟可证明实际对象共时"
+      ],
+      "revision_trigger": "D52 真值判准非循环验证与原印扩展。"
     }
   ]
 }
