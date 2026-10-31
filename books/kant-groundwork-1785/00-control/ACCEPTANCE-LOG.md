@@ -1,5 +1,9 @@
 # 验收与修订日志
 
+## 2026-11-01 AA408–419真实译文增量验收｜三份正文及四份连续索引
+
+实物文件：[408.28–412.25连续中译](../02-annotations/SECOND-SECTION-AA408-412-EXAMPLES-POPULARITY-PURE-PRACTICAL-METAPHYSICS-2026.md)、[412.26–416.28连续中译](../02-annotations/SECOND-SECTION-AA412-416-WILL-IMPERATIVE-SKILL-PRUDENCE-MORALITY-2026.md)、[416.29–419.35连续中译](../02-annotations/SECOND-SECTION-AA416-419-PRUDENCE-HAPPINESS-CATEGORICAL-POSSIBILITY-2026.md)和[第二部分406–419四稿总入口](../02-annotations/SECOND-SECTION-AA406-419-CONTIGUOUS-READING-INDEX-2026.md)。译文均为候选而非正式出版定稿，AA410纯粹/应用与苏尔策双脚注、AA413`Interesse`长脚注、AA416`Klugheit`、AA417`pragmatisch`脚注均保留。只据Korpora AA德文数字和Orr初二版数字对照，早期两版原印**无新增D3**；主V001–009九项、1785侧D3 0/9与1786侧8/9、独立哲学0/7与原AA393–400试验分母不变。静态/远端检查不触发Github Actions/CI；PR38保持Draft且不合并。
+
 ## 2026-11-01 文本交付验收｜第一部分393–405连续稿与AA400/401脚注完整版
 
 本轮三份新原创中文候选：[393–394开篇](../02-annotations/pilot/KG-P000-AA393-394-GOOD-WILL-OPENING-CHINESE-2026.md)、[397–401义务与两条完整脚注](../02-annotations/pilot/KG-P002-AA397-401-CONTIGUOUS-CHINESE-DRAFT-2026.md)、[402–405第一部分末段](../02-annotations/pilot/KG-P002-AA402-405-UNIVERSAL-LAW-FIRST-SECTION-CLOSE-CHINESE-2026.md)，连同既有P001组成[第一部分393.01–405.35连续四稿](../02-annotations/pilot/KG-FIRST-PART-AA393-405-CONTIGUOUS-READING-INDEX-2026.md)。来源是Korpora学院版逐行德文数字转录及Orr初二版差异说明；**没有新增原印纸面图证，也没有开展新的独立哲学盲审**。上一轮主V九项A2 8/9、A1 0/9、独立哲学0/7不变，AA401–405仅为译文连贯性增加上下文、不能扩大原P001/P002试验完成分母。不得用新完成第一部分误称已完成第二部分AA406–436，或称《奠基》整本翻译完毕。PR38 Draft、不运行Actions/CI、不合并。
