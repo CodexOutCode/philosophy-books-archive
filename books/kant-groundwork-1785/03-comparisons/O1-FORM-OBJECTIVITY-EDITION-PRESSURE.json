@@ -334,7 +334,23 @@
         "X-441-INDEM-UND",
         "X-441-ANDERS-ANDERES"
       ],
-      "source_grade": "D1_Orr_two_edition_transcriptions_only"
+      "source_grade": "D1_Orr_two_edition_transcriptions_only",
+      "AA1903_directly_imaged": {
+        "grade": "D3_AA1903_ONLY",
+        "printed_pages": [
+          439,
+          440,
+          441
+        ],
+        "pdf_zero_based_pages": [
+          57,
+          58,
+          59
+        ],
+        "source": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Immanuel_Kant%27s_gesammelte_Schriften._Band_4_-_Grundlegung_zur_Metaphysik_der_Sitten.pdf",
+        "audit": "books/kant-groundwork-1785/05-audit/AA1903-PRINT439-441-VISUAL-CHECK-MIT-BEGRIFFEN-2026.md",
+        "no_upgrade_of_A1_A2": true
+      }
     },
     "source_checks": [
       "AA440.16-32",
