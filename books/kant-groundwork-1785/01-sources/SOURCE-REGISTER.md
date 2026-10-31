@@ -906,3 +906,17 @@ Kahn2026 [Wiley正式全文§1、§3、注11/54](https://onlinelibrary.wiley.com
 - **印35–36**：Wood反对将康德式“从义务”解释成**感情/欲求全部消失**，讨论由理性决定所生的敬重、关怀、欲求与先有经验快感再促成行动的**经验倾向**的因果次序。印38：自然同情虽能促成合义行动，但不能单独提供**普遍法则的理性普遍性**；因此不能把`NO_MATERIAL_PRINCIPLE_AS_UNCONDITIONAL_GROUND`误译`NO_FEELINGS_OR_DESIRES_AT_ALL`。
 - **对U01的严格证据上限**：Wood认为理性所生关怀可以与义务相容，**没有证明U01中友情正面择a就是这种理性关怀**；不可凭`FRIENDSHIP`字面升级`KAHN_WK`为历史康德已证。Wood在书中引用MS6及KpV5等后作是学者跨作品解释，未完成1785/V008双边原印校勘，不能写成康德原文AA400亲自定义的现代动机时间序。
 - **本批成果**：与K-PRI-39同份[原典及Wood§4一手对抗审计](../05-audit/BK3-AA399-401-EFFECT-ALTERNATIVE-CAUSES-NECESSITY-AND-RATIONAL-FEELING-2026.md)、P002§28、原模型v1.12。**独立哲学验收仍0/7，原印D3未核，PR38 Draft不合并、无Actions/CI。**
+
+### K-PRI-40｜AA399–400 主观准则/客观实践法则脚注与“质料原则被撤去”的强范围问题
+
+- **新增本链条首要脚注直接证据**：[AA4:400 `Maxime`脚注](https://korpora.org/kant/aa04/400.html)原句明确“`Maxime ist das subjective Princip des Wollens`”，对照“`das objective Princip ... ist das praktische Gesetz`”：**主体采纳的准则是主观意愿原则，实践法则是客观原则**。不得将`MAXIME`与`PRAKTISCHES_GESETZ`直接视为定义同义，也不得以“行动客观合义”或“准则写明许可限制”证明严义整项`aus Pflicht`。
+- **连贯原文**：[AA4:399.35–37](https://korpora.org/kant/aa04/399.html)第二命题限定**已出于义务的行动**之特殊价值在“`Maxime, nach der sie beschlossen wird`”；[AA4:400.01–16](https://korpora.org/kant/aa04/400.html)`Prinzip des Wollens`、先天形式原则与后天质料`Triebfeder`及明确前件“`wenn eine Handlung aus Pflicht geschieht`”下“`alles materielle Princip entzogen`”确立**从义务→形式决定的必要方向**，不能倒推许可判断/规范限制自动足够；[AA4:400.25–29](https://korpora.org/kant/aa04/400.html)法律为敬重对象的主句与[AA4:400.29–33](https://korpora.org/kant/aa04/400.html)`den Einfluß der Neigung ... ganz absondern`对出于义务行动的严格影响排除要区分句法范围。**原文AA400对质料决定作用的排除是实质问题，不是仅形式化的许可门。**
+- **证据上限与精确词法**：`Princip des Wollens`（意愿原则）与`Bestimmungsgrund des Willens`（意志决定根据）处在相连论证中，但不是同一词形；`Triebfeder a posteriori`不是“每一感觉都不存在”；`Maxime`为主观原则不等于它本身自动带来无条件特殊W。学院版数字德文**D1**，**未取得1785初印/V008双版D3图证**。
+- **实际研究交付**：[同一U01主观准则/客观法则与友情正面选择审计](../05-audit/BK3-AA400-MAXIM-LAW-SUBJECTIVE-OBJECTIVE-POSITIVE-SELECTION-2026.md)、P002主论文**§二十九**、[原机读模型v1.13](../03-comparisons/BK3-COUNTERFACTUAL-BASING-EVIDENCE-PROTOCOL-2026.json)。七项哲学独立验收仍0/7。
+
+### K-SEC-79｜Kahn2026 §1次要动机准则**必须含非义务动机**：与AA400形式决定根据直接竞争
+
+- **本轮正式再核的一手学者正文**：[Samuel Kahn, “The Motive of Duty and Kantian Moral Worth” (2026), Wiley正式公开全文§1第110–115行](https://onlinelibrary.wiley.com/doi/full/10.1111/phin.70036)明确区分`OBLIGATORY`主要动机与`MERELY_PERMITTED`次要动机。**在后者中，主体的真实`Maxim`必须包含不止一个动机：法则许可条件是实际限制性义务动机，而另有非义务动机正面选取被许可的这个行动**。它不是动机“强弱”排序。该文第124–128行还强调义务动机为`conative`而不只是知道被允许的`doxastic`心理状态。
+- **真冲突而非伪反方**：对于U01，友情**实际在两个同被许可选项a/b中择a**且法则优先亦**实际设真**。康德[AA400.13–16、29–33](https://korpora.org/kant/aa04/400.html)形式决定原则、`alles materielle Princip entzogen`与`ganz absondern`正对“友情在该完整行动准则中仍发挥质料性正面选择”的张力。不能替Kahn偷偷把友情降级成“纯被动的在场情感”，也不能替强反方直接把它当“高于法则的终极规范权威”。
+- **两强解释保持OPEN**：`H_STRICT_ENTIRE_ACTION`要求**完整行动的实质选取理由也不得决定严义W行为**；`H_INTEGRATED_PRIORITY`将形式决定理解为**整合准则的最高法则授权结构**，允许非义务理由在已许可子集中择具体方案。哪一种真正符合AA400及其主观准则脚注、哪种足以将严义W赋给**整项友情访友**而不只是守法限制行为，**仍未证明**。这不是Wood/Herman/Kahn的学说简单同义选择，也不是已获独立哲学验收。
+- **实际落地**：[新对抗报告](../05-audit/BK3-AA400-MAXIM-LAW-SUBJECTIVE-OBJECTIVE-POSITIVE-SELECTION-2026.md)、P002第29节、模型v1.13。在原10 E、4 A、5 U上只增同U01角色与推论守卫，哲学独立0/7、1785/V008 D3缺、PR38 Draft、不运行GitHub Actions/CI。
