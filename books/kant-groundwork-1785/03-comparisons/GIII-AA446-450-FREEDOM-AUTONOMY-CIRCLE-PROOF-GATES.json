@@ -449,5 +449,64 @@
     "next_range": "AA461.36–463 closing sentences, and critical reconciliation with AA453.31–454.19 grounding bridge",
     "original_pilot_count_unchanged": true,
     "no_actions_ci": true
+  },
+  "AA461_463_final_limit_2026": {
+    "date": "2026-11-01",
+    "range": "AA4:461.36-463.33",
+    "status": "Kant_final_text_translated_independent_non_circular_proof_open",
+    "translation": "books/kant-groundwork-1785/02-annotations/AA461-463-FINAL-LIMIT-AND-CLOSING-NOTE-CHINESE-2026.md",
+    "edition": "books/kant-groundwork-1785/01-sources/THIRD-SECTION-AA461-463-CLOSING-EDITION-LOCI-2026.json",
+    "AA1903_original_print_seen": [
+      462,
+      463
+    ],
+    "A1_original_print_seen": false,
+    "A2_original_print_seen": false,
+    "Kant_claims": [
+      {
+        "AA": "461.36–462.21",
+        "claim": "No explanation of freedom's intelligible causal mechanism or how it becomes direct pure moral interest; intelligible world is not an available domain of knowledge."
+      },
+      {
+        "AA": "462.22–463.02",
+        "claim": "The highest moral limit prevents empirical interest from grounding morality and transcendent speculation from fabricating intelligible-world knowledge; rational faith and kingdom of ends may still be practically useful."
+      },
+      {
+        "AA": "463.04–21",
+        "claim": "Human reason seeks the unconditionally necessary but conditional explanatory inquiry indefinitely defers complete satisfaction."
+      },
+      {
+        "AA": "463.21–33",
+        "claim": "Not understanding absolute practical necessity is a limit of reason; understanding its incomprehensibility is the legitimate final philosophical result."
+      }
+    ],
+    "differentiated_states": {
+      "author_practical_sufficiency": "CLAIMED_AT_AA461",
+      "author_synthetic_explanation": "ARGUED_AT_AA453_454",
+      "causal_moral_interest_mechanism": "AUTHOR_DECLARED_UNEXPLAINABLE_A_PRIORI",
+      "full_absolute_practical_necessity_comprehension": "AUTHOR_DECLARED_UNAVAILABLE",
+      "independent_noncircular_validity_review": "OPEN",
+      "independent_philosophy_pass": "0/7"
+    },
+    "reviewer_tests": [
+      {
+        "id": "NO_INCOMP_TO_FALSE",
+        "bad_inference": "incomprehensibility=>categorical_imperative_false",
+        "status": "REJECT"
+      },
+      {
+        "id": "NO_RATIONAL_FAITH_TO_KNOWLEDGE",
+        "bad_inference": "intelligible_world_idea_practically_permitted=>detailed_transcendent_causal_knowledge",
+        "status": "REJECT"
+      },
+      {
+        "id": "NO_AUTHOR_TO_REVIEWER",
+        "bad_inference": "Kant_claims_conclusion=>independent_philosophy_pass",
+        "status": "REJECT"
+      }
+    ],
+    "new_status": "Third-section final AA463 translated, but not entire Groundwork translated, no author-historical double-facsimile or independent philosophical sign-off.",
+    "next": "Original 1785/1786 image access and systematic cross-text comparison; independent challenge to normative bridge; initial AA393–400 core pilot still preserved.",
+    "no_GitHub_Actions_CI": true
   }
 }
