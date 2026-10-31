@@ -19,6 +19,10 @@
 - 具体引用层级：该学者认为1786第二版总体最可靠，并指出康德手稿未存、第一命题无明示编号和敬重/直接倾向共存的争议；这些均是**学者解释或书籍史判断**，不等于1785首印图像D3或“1786每一改字都代表作者最终理论”。
 - 项目执行：AA只用作统一索引；A1/A2两历史版本与AA编辑层分开；现有P001/P002完成分母、七项哲学独审0/7不变。
 
+## 2026-10-31 P001原印目视新增来源｜K-PRI-43
+
+- **K-PRI-43**：[Paderborn 1786原书第一部分PDF](https://digital.ub.uni-paderborn.de/download/pdf/8078921.pdf)零基/原印**第6与7页**已用PDF原生页图直接肉眼核对。p6的`Wissenschaften (die ... zu seyn scheinen)`及**无括号前逗号**是新的**A2-D3证据**，不再只是1786转录；p7可见理性作为实践能力、`wo anders`自然目的论条件与善良意志非唯一全部而是最高善。对应[AA395.35–36](https://korpora.org/kant/aa04/395.html)、[AA396.14–26](https://korpora.org/kant/aa04/396.html)。1785 A1印6仍仅[Orr D1](https://groundlaying.appspot.com/html/gms1785_table.html)有`scheint`及括号前逗号，**未获得A1图像，双版D3=false**。见[页级审计](../05-audit/P001-1786-PRINT6-7-SCHEINEN-MISOLOGIE-TELEOLOGY-2026.md)与[AAE-002](aa-editorial-errata-watchlist-2026.json)。
+
 ## 主原典与版本定位
 
 ### K-PRI-01｜学院版第四卷目录与可读转录
