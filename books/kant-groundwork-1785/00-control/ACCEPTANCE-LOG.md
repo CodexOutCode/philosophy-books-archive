@@ -1,5 +1,13 @@
 # 验收与修订日志
 
+## 2026-10-31｜Wood《Kantian Ethics》一手章节新证与2007/08书目冲突（作者侧，哲学未独审）
+
+- **真正直接获得的文献**：[Cambridge排印作者原书第三方PDF](https://circuitdebater.org/w/images/4/49/Allen_W._Wood_-_Kantian_Ethics_%282007%29.pdf)中Wood另一部《Kantian Ethics》印25–34作者正文，网页截图至少核印**24/26/27/28/30/33/34**。[Cambridge出版社版权页](https://assets.cambridge.org/97805216/71149/frontmatter/9780521671149_frontmatter.pdf)首次出版2008但官网部分目录列2007，**保留版本年份冲突**；不同于Wood2014 OUP§1.5，后者仍仅出版社摘要和Ripstein2014书评、未得作者原文，不假称同文再版。
+- **正面新证**：Wood印26–27`FROM_DUTY⇒NO_SUFFICIENT_NONDUTY_MOTIVE`之必要自我约束；**他说often but not always有逆向倾向**，故自我约束概念不等于每次必须有强烈反向阻碍；印31–33好意志可有而无严义特殊W，形成真正不同于Kahn§3的`GOOD_WILL_INSTANCE⇒SPECIAL_W`外延边界。印33–34跨作品MS6材料仅Wood引证，未独核1797原版。
+- **原典对抗与设例底线**：AA397.19–21直接倾向共存使义务/非义务判别更难（数字德文D1），Wood“足够倾向”的必要条件能否泛化仍OPEN；原U01外显访友与`ACTION_AS_WILLED`不得错换，移除准则里实际法则门后的行动未必是同一受意愿行动。Wood关于应做行为的框架是否可以套在Kahn`MERELY_PERMITTED`上仍需桥。
+- **落地/限度**：[新一手报告](../05-audit/BK3-WOOD-KANTIAN-ETHICS-PRIMARY-2008-SELF-CONSTRAINT-OVERDETERMINATION-2026.md)、P002**§26**、[同U01 JSON v1.10](../03-comparisons/BK3-COUNTERFACTUAL-BASING-EVIDENCE-PROTOCOL-2026.json)及离线防错守卫、SOURCE-REGISTER K-SEC-76、HANDOFF/TODO。本轮不是新独立哲学验收，七义务仍**0/7**；1785初印/V008双边D3未见。PR38 Draft未合并，不运行Actions/CI。
+
+
 ## 2026-10-31｜Wood预览第19页核实及Ripstein2014书评分层（作者侧，哲学未独审）
 
 - **材料与纠错事实**：Pageplace/OUP排印原书[PDF](https://api.pageplace.de/preview/DT0400.9780191508745_A23533256/preview-9780191508745_A23533256.pdf)本轮实际截图打开零起PDF35=书印**19**，此前止于印18的记录**错误并已逐处修正**，目前目视核读印**13–19**；印19下端截断，Wood §1.5正文印21起**仍未读**。更正旧报告/P002§24/K-SEC-74、旧JSON来源范围，严禁将原书页13–19与全章13–39混同。
