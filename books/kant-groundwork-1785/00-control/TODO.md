@@ -1,5 +1,10 @@
 # 唯一长期 TODO｜《道德形而上学奠基》
 
+## 2026-10-31 Wood作者原作《Kantian Ethics》核页与必要自我约束（实质文献突破，历史证明OPEN）
+
+**已实际取得**：[Wood《Kantian Ethics》Cambridge第2章作者原书PDF（第三方排印托管）](https://circuitdebater.org/w/images/4/49/Allen_W._Wood_-_Kantian_Ethics_%282007%29.pdf)印25–34文字，网页截图核印24、26、27、28、30、33、34；Cambridge版权页首版2008，部分官方数字索引印2007，记录年份冲突。**不是Wood2014 OUP §1.5**，其正文仍未得，Ripstein书评继续仅是二级。原作者印26–27明确从义务需在**其他经验理由不足以促成合义行动**时实际实施理性自我约束，**强逆向欲望并非每次必有**；印31–33明确`GOOD_WILL`可有而`SPECIAL_W`没有，给Kahn§3「善良意志实例→整项特殊W」提供真正的**价值外延**反方；印33–34努力从义务行事属宽义务为Wood的跨作品引证分析。核AA4:397.19–21“有直接倾向更难辨明”做双向原典压力。见[新研究审计](../05-audit/BK3-WOOD-KANTIAN-ETHICS-PRIMARY-2008-SELF-CONSTRAINT-OVERDETERMINATION-2026.md)、P002第**26节**、来源K-SEC-76和[原U01模型v1.10](../03-comparisons/BK3-COUNTERFACTUAL-BASING-EVIDENCE-PROTOCOL-2026.json)，案例数量不变。**下一步做两个实证待决**：Wood2008必要自我约束原则从**应履行行动**到**仅许可的正面探访**外延是否有效；Wood对善良意志/严义W的区分是否能在Kahn`ACTUAL_SECONDARY`特别限制下提出真正独立反例而不是仅换定义。`BRIDGE_S/V`和`WOOD_SCOPE_TO_OPTIONAL`继续OPEN。1785初版/V008原图D3、七项独立哲学0/7；PR38 Draft不合并、禁Actions/CI。
+
+
 ## 2026-10-31 Wood印19和Ripstein2014自我约束争议（原始页证纠错及新作者侧研究完成）
 
 **已交付**：[旧Wood2014预览](https://api.pageplace.de/preview/DT0400.9780191508745_A23533256/preview-9780191508745_A23533256.pdf)确实存在印**19**（PDF零起35），修正上一轮错写预览止于印18（本批正确**印13–19/PDF29–35**）；§1.5从印21起仍无原文。Wood在印19实际说高代价同情施惠可**功绩高、道德整体可嘉、却无严义特殊W**，相对于低代价出于义务小额偿债有W，反证不能用一个W大小排序取代伦理评价。新增[Arthur Ripstein2014 NDPR学术书评](https://ndpr.nd.edu/reviews/the-free-development-of-each-studies-on-freedom-right-and-ethics-in-classical-german-philosophy/)对Wood的**自我约束实际发生**解释；已与康德AA4:397商人、398施惠及Kahn2026§1/§3比较，**属于第三方书评二级信息，并非Wood §1.5原文**。[审计](../05-audit/BK3-WOOD-PRINT19-RIPSTEIN2014-SELF-CONSTRAINT-KAHN-SECONDARY-2026.md)、P002§25/§24勘误、[原模型v1.9](../03-comparisons/BK3-COUNTERFACTUAL-BASING-EVIDENCE-PROTOCOL-2026.json)、校验器、源登记K-SEC-74/75、交接和验收已落地。U01不更改`LIVE_GATE`既设实际性，但`FRIENDSHIP_SUFFICIENT_WITHOUT_GATE`与`EXERCISED_SELF_CONSTRAINT`仍不可从现有设定推出。**下一步：拿Wood§1.5作者原文或其他可核作者自写材料检验其自约束必要性是否可从AA397–400一般化；Kahn优先准则是否足够满足形式决定根据也仍OPEN**。旧E10/A4/U5不扩，独立哲学0/7，1785初版/V008双边D3缺，PR38 Draft不合并、禁Actions/CI。
