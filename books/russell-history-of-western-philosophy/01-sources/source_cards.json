@@ -2783,6 +2783,15 @@
       "read_scope": "Glenn R Morrow 'The Nocturnal Council in Plato's Laws', Archiv für Geschichte der Philosophie 42(3)(1960):229–246 DOI10.1515/agph.1960.42.3.229 independently listed by PhilPapers/EBSCO; full journal article NOT read. This is a separate publication from Morrow's 1960 Plato's Cretan City book chapter IX pp500–518 previously tracked as S298, same author and related subject, not an independent scholar.",
       "supports": "Correct citation and discovery target for comparing Morrow same-year book and article, disallow conflation of article pp229–246 with book pp507–514.",
       "does_not_support": "No claims about any differences or verbatim identity between article and book until both full texts examined. Cannot cite article as directly read substantiation of informal-view argument."
+    },
+    {
+      "id": "S312",
+      "type": "peer_reviewed_article_full_open_pdf_selective_original_page_images_verified",
+      "url": "https://akroterion.journals.ac.za/pub/article/view/130/199",
+      "access": "OPEN_JOURNAL_PDF_17_PAGES_BODY_SECTIONS_I_IX_READ_SELECTED_PRINT_PAGES_35_43_48_49_50_VISUALLY_CHECKED_2026_11_01",
+      "read_scope": "D Futter, 'Plutarch, Plato and Sparta', Akroterion 57 (2012):35–51, official open journal 17-page PDF. Directly read substantive sections I–IX in text form. PDF screenshot visual inspection on printed pp35,43,48,49,50 (PDF indices 0,8,13,14,15); not every single page image exhaustively checked.",
+      "supports": "Academic counterweight to a simple historical Sparta = Plato Republic state equivalence: socio-economic and educational model comparisons exist, while Spartan mixed regime differs sharply from Plato's meritocratic philosopher government; Plato's advanced mathematical and dialectical education not Spartan. Separates historical causal priority from resemblance.",
+      "does_not_support": "The paper does not establish historical causal direction from Sparta to Plato; author expressly sets actual historical priority and Plutarch's possible retrojection aside. Not a Plato manuscript, Russell first printing, an empirical science-freedom test, or a universal consensus."
     }
   ]
 }
