@@ -1,5 +1,9 @@
 # 唯一长期 TODO｜《道德形而上学奠基》
 
+## 2026-10-31 接续实研｜AA4:400→401整句与1786原印p14–15二次目视
+
+[新句法/译注/个案压力审计](../05-audit/BK3-AA400-401-MAXIME-CONTINUATION-FIRST-SECOND-EDITION-SCOPE-2026.md)已提交：独立重看Paderborn **1786第二版**原印PDF零基14/15页，确认p14页末→p15页首`bey der Wahl`为上一句收尾，而原印**p15单页**连续载有`Nun soll ... mithin die Maxime ... Folge zu leisten`，不应把学院版AA400/401人为断页当作原印句界。已给AA400.29–401.02候选中文译注，并对原**同一U01**补`LIVE_LAW_GATE`≠整项严格`AUS_PFLICHT/W`的可失败检验；不增10E/4A/5U案例、**不改变既有v1.14 JSON主模型**。1785初印p15仍只见数字转录D1，**1785原印D3与1785↔1786双版原印对校仍缺**；独立哲学7门仍0/7。下一项实证优先获取BSB/其他1785原印题名页及p13–16清晰图像，再与1786逐词对校。PR38保持Draft，勿合并/Ready，禁止Actions/CI。
+
 ## 2026-10-31 1786第二版原印p12–16已核／1785第一版双边图证仍待
 
 **本轮确有实物成果**：[Paderborn馆藏](https://digital.ub.uni-paderborn.de/eab/content/titleinfo/8074371)明确`Zweyte Auflage`1786，实际网页PDF截图检查[第一节原印图页PDF](https://digital.ub.uni-paderborn.de/download/pdf/8078921.pdf)**PDF零基12–16=书印12–16**。可直接看到p13第二命题、p14先天形式/后天质料与“`wenn aus Pflicht`”“`alles materielle Princip entzogen`”、p14末→p15初“`wenigstens ... bey der Wahl ganz ausschließt`”及p15新起“`Nun soll eine Handlung aus Pflicht ... ganz absondern`”，p15下端准则主观原则脚注、p16敬重脚注。**从纯D1升级至局部1786原印D3**，AA401仅跨段。新[原印审计](../05-audit/BK3-1786-SECOND-EDITION-PRINT12-16-IMAGE-SYNTAX-AA399-401-2026.md)、P002 **§30**、[原模型v1.14](../03-comparisons/BK3-COUNTERFACTUAL-BASING-EVIDENCE-PROTOCOL-2026.json)及本地校验器、`K-PRI-41/42`来源登记、控制交接均已执行。**下一真正有价值的工作是打开[BSB/MDZ `bsb10926990` 1785年原版馆藏](https://www.digitale-sammlungen.de/en/details/bsb10926990)的p13–16图页，建立`1785_FIRST_D3`独立目视证据，再将这一四页与1786第二版对应页作精确A/B词句与脚注对校。**目前MDZ网页读取失败，只有1785版权/目录/152扫描的馆藏证明，不得声称图证已过。`DUAL_A_B=FALSE`，独立哲学**0/7**，旧E10/A4/U5不变，PR38 Draft不merge、禁GitHub Actions/CI。
