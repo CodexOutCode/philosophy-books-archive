@@ -8,6 +8,7 @@
 
 ## 当前入口
 
+- [**第二部分新实译AA406–408：行动动机不可由经验确证、道德法则不能靠经验归纳奠基**](02-annotations/SECOND-SECTION-AA406-408-EXPERIENCE-DUTY-APRIORI-CHINESE-2026.md)
 - [研究章程](00-control/CHARTER.md)
 - [唯一长期 TODO](00-control/TODO.md)
 - [分阶段路线图](00-control/ROADMAP.md)
