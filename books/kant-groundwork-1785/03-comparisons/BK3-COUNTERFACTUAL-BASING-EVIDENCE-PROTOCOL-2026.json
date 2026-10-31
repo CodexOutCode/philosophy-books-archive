@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.8",
+  "schema_version": "1.9",
   "project": "kant-groundwork-1785",
   "scope": {
     "primary_pilot": "AA4:393-400",
@@ -1395,7 +1395,7 @@
       "work": "The Free Development of Each",
       "published": 2014,
       "pages": "13-39",
-      "source_tier": "PRINTED_PP13_18_VISUALLY_VERIFIED_PAGEPLACE_PREVIEW_PLUS_OUP_ABSTRACT_FOR_REMAINDER",
+      "source_tier": "PRINTED_PP13_19_VISUALLY_VERIFIED_PAGEPLACE_PREVIEW_PLUS_OUP_ABSTRACT_FOR_SECTION_1_5",
       "url": "https://academic.oup.com/book/11801/chapter-abstract/160864001",
       "abstract_warnings": [
         "MORAL_WORTH_IS_NOT_ALL_MORAL_VALUE",
@@ -1404,22 +1404,24 @@
       "not_direct_rebuttal_of_kahn_2026": true,
       "philosophical_details_unverified": true,
       "preview_url": "https://api.pageplace.de/preview/DT0400.9780191508745_A23533256/preview-9780191508745_A23533256.pdf",
-      "preview_printed_pages_checked": "13-18",
+      "preview_printed_pages_checked": "13-19",
       "preview_zero_based_pdf_pages": [
         29,
         30,
         31,
         32,
         33,
-        34
+        34,
+        35
       ],
-      "source_scope_correction": "SOURCE_UPGRADE_ONLY_FOR_PP13_18; SECTION_1_5_PP21_PLUS_NOT_READ",
+      "source_scope_correction": "SOURCE_UPGRADE_PP13_19_AFTER_CORRECTING_PREVIOUS_CUTOFF_ERROR; SECTION_1_5_PP21_PLUS_NOT_READ",
       "newly_verified_claims": [
         "STRICT_MORAL_WORTH_IS_KIND_NOT_MAGNITUDE_IN_WOOD_INTERPRETATION_PP15_16",
         "NO_STRICT_W_DOES_NOT_MEAN_NO_MORAL_VALUE_PP16",
         "MERIT_VERDIENST_ADMITS_DEGREES_AND_DIFFERS_FROM_STRICT_W_PP17_18",
         "MERIT_LARGELY_INDEPENDENT_OF_ACTING_FROM_DUTY_IN_WOOD_INTERPRETATION_P18",
-        "WOOD'S_WIDE_DUTY_TO_ACT_FROM_DUTY_CLAIM_MS_6_391_CITED_BUT_KANT_MS_NOT_NEWLY_VERIFIED_P18"
+        "WOOD'S_WIDE_DUTY_TO_ACT_FROM_DUTY_CLAIM_MS_6_391_CITED_BUT_KANT_MS_NOT_NEWLY_VERIFIED_P18",
+        "PRINT_P19_HIGH_MERIT_LOW_STRICT_W_VERSUS_LOW_MERIT_YES_STRICT_W_INVERTED_ORDER"
       ]
     },
     "references": [
@@ -1517,7 +1519,7 @@
     "independent_philosophical_acceptance": false
   },
   "wood_value_categories_audit": {
-    "status": "SOURCE_PARTIAL_VISUAL_UPGRADE_NOT_COMPLETE_WOOD_CHAPTER",
+    "status": "SOURCE_PP19_CUTOFF_CORRECTED_WITH_INDEPENDENT_SIGNED_BOOK_REVIEW",
     "evaluated_action_unit_id": "WUNIT_U01",
     "actual_maxim_id": "MAX_WUNIT_U01",
     "paper": "Allen W. Wood 2014, The Free Development of Each, chapter 1 Moral Worth Merit and Acting from Duty",
@@ -1528,7 +1530,8 @@
       15,
       16,
       17,
-      18
+      18,
+      19
     ],
     "preview_pdf_page_indices_zero_based": [
       29,
@@ -1536,17 +1539,18 @@
       31,
       32,
       33,
-      34
+      34,
+      35
     ],
     "direct_chapter_text_source": "https://api.pageplace.de/preview/DT0400.9780191508745_A23533256/preview-9780191508745_A23533256.pdf",
     "publisher_bibliography_abstract": "https://academic.oup.com/book/11801/chapter-abstract/160864001",
-    "source_tier": "PAGEPLACE_OUP_TYPESET_BOOK_PREVIEW_PRINTED_13_18_DIRECT_VISUAL_AND_TEXT; ABSTRACT_ONLY_FOR_LATER_MOTIVE_CRITIQUE",
+    "source_tier": "PAGEPLACE_OUP_TYPESET_BOOK_PREVIEW_PRINTED_13_19_DIRECT_VISUAL_AND_TEXT; OUP_ABSTRACT_ONLY_SECTION_1_5; NDPR_REVIEW_SECONDARY",
     "complete_chapter_read": false,
     "acting_from_duty_section_1_5_read": false,
     "source_page_scope": {
       "1_1": "PRINT_14_DIRECT_VISUAL",
       "1_2": "PRINT_15_16_DIRECT_VISUAL",
-      "1_3": "PRINT_16_18_DIRECT_VISUAL_PARTIAL_TRUNCATION",
+      "1_3": "PRINT_16_19_DIRECT_VISUAL; PRINT_19_TRUNCATES_AT_END",
       "1_4": "BEGINS_PRINT_20_NOT_IN_PREVIEW",
       "1_5": "BEGINS_PRINT_21_NOT_IN_PREVIEW",
       "1_6": "BEGINS_PRINT_23_NOT_IN_PREVIEW",
@@ -1594,6 +1598,12 @@
         "source": "OUP_2014_OFFICIAL_CHAPTER_ABSTRACT_ONLY",
         "assertion": "Acting from duty is not merely prioritization of moral motive over nonmoral motive when both present",
         "verification": "PUBLISHER_ABSTRACT_NOT_SECTION_1_5_BODY"
+      },
+      {
+        "id": "WOOD_W6",
+        "source": "P19_DIRECT_PREVIEW",
+        "assertion": "High-merit sympathetic sacrifice can outrank low-cost duty debt payment in overall morally estimable value while lacking the latter's strict special W",
+        "verification": "AUTHOR_TEXT_AND_PRINTED_PAGE_VISUAL"
       }
     ],
     "inference_blocks": [
@@ -1646,11 +1656,106 @@
         "id": "WOOD_B10",
         "false": "WOOD_WIDE_DUTY_INTERPRETATION_IS_INDEPENDENTLY_PROVEN_FROM_KANT_1785_D3",
         "reject": true
+      },
+      {
+        "id": "WOOD_B11",
+        "false": "PDF_PREVIEW_ENDS_AT_PRINTED_18_AND_DOES_NOT_CONTAIN_PRINTED_19",
+        "reject": true
+      },
+      {
+        "id": "WOOD_B12",
+        "false": "SIGNED_RIPSTEIN2014_REVIEW_IS_WOOD2014_SECTION1_5_VERBATIM_TEXT",
+        "reject": true
+      },
+      {
+        "id": "WOOD_B13",
+        "false": "KAHN_SECONDARY_TRUE_AUTOMATICALLY_MEANS_WOOD_SELF_CONSTRAINT_EXERCISED",
+        "reject": true
+      },
+      {
+        "id": "WOOD_B14",
+        "false": "FRIENDSHIP_SELECTS_A_AMONG_PERMITTED_ENTAILS_A_WOULD_HAPPEN_WITHOUT_ANY_LAW_PRIORITY",
+        "reject": true
+      },
+      {
+        "id": "WOOD_B15",
+        "false": "NO_EXPLICIT_COUNTERVAILING_MOTIVE_STIPULATED_PROVES_WOOD_NO_STRICT_W_IN_U01",
+        "reject": true
+      },
+      {
+        "id": "WOOD_B16",
+        "false": "NO_WOOD_STRICT_W_IMPLIES_NO_MERIT_OR_NO_OVERALL_MORAL_VALUE",
+        "reject": true
       }
     ],
     "full_motive_theory_resolution": "OPEN_WOOD_2014_1_5_NOT_AVAILABLE_IN_THIS_PREVIEW",
     "independently_accepted_philosophical_proofs": 0,
     "source_report": "../05-audit/BK3-WOOD-2014-PRINT-PREVIEW-WORTH-MERIT-VIRTUE-AND-SCOPE-2026.md",
-    "independent_philosophical_acceptance": false
+    "independent_philosophical_acceptance": false,
+    "source_cutoff_correction": {
+      "old_claim": "PDF_PREVIEW_ENDS_PRINTED_P18",
+      "new_verified_cutoff": "PDF_PREVIEW_INCLUDES_PRINTED_P19_PDF_ZERO_BASED_PAGE_35",
+      "original_claim_was_wrong": true,
+      "printed_p20_or_section_1_5_directly_available": false,
+      "ground": "WEB_PDF_SCREENSHOT_PAGE35_AND_PARSED_TEXT"
+    },
+    "ripstein_review": {
+      "author": "Arthur Ripstein",
+      "item": "Review of The Free Development of Each",
+      "venue": "Notre Dame Philosophical Reviews",
+      "publication_date": "2014-09-10",
+      "url": "https://ndpr.nd.edu/reviews/the-free-development-of-each-studies-on-freedom-right-and-ethics-in-classical-german-philosophy/",
+      "source_tier": "SIGNED_SCHOLARLY_BOOK_REVIEW_SECONDARY_NOT_WOOD_CHAPTER_TEXT",
+      "reviewed_book_full_text_claim": false,
+      "describes_wood_ground": "SELF_CONSTRAINT_WHEN_NONMORAL_MOTIVES_DO_NOT_SUFFICE_FOR_THE_DUTIFUL_ACT",
+      "describes_when_absent": "WHEN_OTHER_MOTIVES_SUFFICE_FOR_CONFORMING_ACT_SELF_CONSTRAINT_NOT_EXERCISED_ON_THIS_ACT",
+      "reviews_merchant_example": true,
+      "not_proof_that_wood_exegesis_is_true": true,
+      "reviewer_is_not_project_independent_blind_reviewer": true
+    },
+    "self_constraint_vs_priority": {
+      "analyzed_action_unit_id": "WUNIT_U01",
+      "analyzed_actual_maxim_id": "MAX_WUNIT_U01",
+      "actual_moral_gate": "STIPULATED_TRUE_IN_U01",
+      "friendship_selects_a_over_other_permitted_option": "STIPULATED_TRUE_IN_U01",
+      "friendship_sufficient_for_a_absent_law_gate": "NOT_ESTABLISHED",
+      "actual_countervailing_reason_to_violate_duty": "NOT_STIPULATED",
+      "actual_self_constraint_against_sufficient_countervailing_reason": "UNDETERMINED",
+      "wood_view_U01_strict_W": "OPEN_REVIEW_IMPLICATION_NOT_AUTHOR_FULL_TEXT_VERDICT",
+      "kahn_view_U01_strict_W": "CONDITIONAL_YES_BY_KAHN_C_AND_F",
+      "hermans_view_U01_strict_W": "NO_STRICT_HERMAN_SPECIAL_W",
+      "AA400_historical_verdict": "OPEN",
+      "normative_priority_not_identical_actual_overcoming": true,
+      "positive_friendship_selection_not_entail_unconditionally_sufficient": true,
+      "respect_live_law_gate_not_prove_self_constraint_exercised": true,
+      "reviewer_wood_reconstruction_not_a_direct_rebuttal_of_kahn_2026": true
+    },
+    "open_wood_kahn_bridges": [
+      {
+        "id": "WOOD_BRIDGE_W1",
+        "question": "Is actual exercise of self-restraint against countervailing sufficient reasons necessary for each token strict W, per Kant 397-400?",
+        "status": "OPEN",
+        "proof": "NEEDS_WOOD_2014_SECTION_1_5_AND_STRICT_PRIMARY_GERMAN_ANALYSIS"
+      },
+      {
+        "id": "KAHN_BRIDGE_K1",
+        "question": "Can normatively prioritized but never exercised veto alone constitute whole-action special W under strict AA400?",
+        "status": "OPEN",
+        "proof": "NEEDS_FORMAL_DETERMINING_GROUND_AND_BEARER_SCOPE"
+      },
+      {
+        "id": "GOODWILL_BRIDGE_S",
+        "question": "Can actual secondary duty role ground entire optional chosen act?",
+        "status": "OPEN",
+        "proof": "EXISTING_BK3_C1"
+      },
+      {
+        "id": "GOODWILL_BRIDGE_V",
+        "question": "Can goodness of unified maxim attribute special W to entire optional visit?",
+        "status": "OPEN",
+        "proof": "EXISTING_BK3_SCOPE_SECONDARY"
+      }
+    ],
+    "source_report_new": "../05-audit/BK3-WOOD-PRINT19-RIPSTEIN2014-SELF-CONSTRAINT-KAHN-SECONDARY-2026.md"
   }
 }
