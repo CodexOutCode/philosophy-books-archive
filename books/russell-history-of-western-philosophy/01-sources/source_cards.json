@@ -2678,12 +2678,12 @@
     },
     {
       "id": "S300",
-      "type": "Klosko_2008_Knowledge_and_Law_in_Plato_Laws_Political_Studies_abstract",
+      "type": "Klosko_2008_Knowledge_and_Law_in_Platos_Laws_publisher_abstract_plus_vLex_opening_article_body",
       "url": "https://journals.sagepub.com/doi/10.1111/j.1467-9248.2007.00678.x",
-      "access": "PUBLISHER_ABSTRACT_AND_BIBLIOGRAPHY_ONLY",
-      "read_scope": "Political Studies 56(2):456–474 journal official abstract and references direct read. Klosko argues strict nearly immutable-law passages, lack of nocturnal council role in legal revision there, and likely unresolved change in Plato's compositional project. Not full text.",
-      "supports": "Clear strong inconsistency thesis and its conditional explanation.",
-      "does_not_support": "No direct verification of textual exegesis behind each individual argument or full conclusion beyond abstract."
+      "access": "PUBLISHER_ABSTRACT_AND_BIBLIOGRAPHY_PLUS_VLEX_FIRST_PRINT_PAGES_456_457_BODY_READ_2026_10_31",
+      "read_scope": "On 2026-10-31 publisher abstract again checked; vLex https://vlex.co.uk/vid/knowledge-and-law-in-874322414 publicly displays genuine running article text: print p456 and p457 beginning through discussion Laws 797a–d; read these sections (Morrow's informal view; Cronus713c–714a; IX874e–875d actual epistemic/moral claims; VII797a–d support for law stability). vLex paywall starts after p457. This upgrades S300 from abstract-only, NOT full 456–474 publication read.",
+      "supports": "Beyond abstract, specific argument in actual body: epistemic and moral case for rule of law does not in itself entail invariability of law; Klosko explicitly states checks and balances might answer character corruption without absolutely immutable laws; cites educational stability 797a–d as separate argument. Morrow's informal view is addressed from Klosko's perspective.",
+      "does_not_support": "Unseen pages 458–474, footnotes/evidence later in paper, full author's conclusion; may not claim entire Klosko article read. vLex accessible page is a web reprint, not original PDF facsimile."
     },
     {
       "id": "S301",
@@ -2720,6 +2720,33 @@
       "read_scope": "Nocturnal Council section discusses law revision/education, unlimited-power suggestions at 7.818c 12.968c 12.969b and contrast with restraint at3.691a-d 4.713c 9.875a-b, explicitly acknowledges dispute; public overview, not Plato manuscript or peer-reviewed standalone article.",
       "supports": "Independent readable overview of interpretive tension; not another ancient witness.",
       "does_not_support": "Cannot convert its unqualified statement that council revises law into demonstrably assigned formal revision jurisdiction without source reconstruction."
+    },
+    {
+      "id": "S305",
+      "type": "Political_Studies_2011_formal_erratum_Klosko_reply_to_Marquez",
+      "url": "https://vlex.co.uk/vid/erratum-874315669",
+      "access": "DIRECT_FULL_ERRATUM_TEXT_READ_OFFICIAL_JOURNAL_REPRINT_2011_VOL59_P489",
+      "read_scope": "Verified DOI10.1111/j.1467-9248.2011.00902.x and all five original-to-corrected references on journal vol59 p489: Klosko 2011 p204 Marquez 'forthcoming p13'→Marquez2011 p200; p205 p7→p194; p206 p5→p192; p207 p6 and p5→p193 and p192; p208 full citation updated to Marquez2011 Political Studies59(1):188–203. Erratum is 1 print page and visible entirely on vLex.",
+      "supports": "Definitive bibliographic cross-reference correction for any later sentence-by-sentence Klosko 2011 versus Marquez 2011 alignment.",
+      "does_not_support": "Actual substantive content of Klosko's restricted 2011 reply or the cited Marquez pages is NOT available through erratum alone; this is not a complete debate resolution."
+    },
+    {
+      "id": "S306",
+      "type": "Richard_D_Parry_2014_academic_book_review_Marquez_Statesman_Brill_PDF_text",
+      "url": "https://brill.com/view/journals/jpt/8/2/article-p231_4.pdf",
+      "access": "BRILL_PDF_TEXT_BOOK_REVIEW_PP231_234_READ_PDF_SCREENSHOT_403",
+      "read_scope": "Public PDF text of Richard D Parry's review of Xavier Marquez's A Stranger's Knowledge: Statesmanship, Philosophy and Law in Plato's Statesman, The International Journal of the Platonic Tradition 8(2014)231ff. Review section print pp231–234 text read, including Statesman 297c–301c law based on persuasion and experience; Parry's report of Marquez's epistemic-capital conception and objection that expert statesman's distinct necessity becomes weaker. web screenshot of PDF page 0 returned 403; no visual page verification. Other book reviews after this section in same PDF not relevant.",
+      "supports": "A named independent specialist substantive criticism of Marquez's broader Statesman reconstruction, as a book review, not the 2011 Political Studies response. Shows analytic cost of reducing true statesmanship knowledge to a merely regulative ideal.",
+      "does_not_support": "Not the 2011 Marquez Klosko debate article, not Marquez own unmediated words, not reviewed book's full text, no verified print PDF page images."
+    },
+    {
+      "id": "S307",
+      "type": "Luke_W_Hunt_2018_Polis_Classical_Thesis_Plato_Laws_preprint_open_text",
+      "url": "https://philarchive.org/archive/HUNTLI-2",
+      "access": "OPEN_AUTHOR_PREPRINT_PDF_TEXT_ABSTRACT_PP1_3_AND_DISCUSSION_PP32_33_SCREENSHOT_403",
+      "read_scope": "Text-extracted paper titled 'The Law in Plato's Laws: A Reading of the Classical Thesis', published Polis35(1)(2018)102–126. Read abstract/introduction and concluding postscript XII section on nocturnal council printed preprint pp32–33 (web extract lines856–895); paper interprets council as safeguarding virtue-aim and moral standards of the law, not merely adjudicating which official can amend it. PDF screenshot page0 web403; not full systematic visual review or entire manuscript line-by-line.",
+      "supports": "Substantive additional dimension: political/legal aim is virtuous moral character, council's philosophical curriculum preserves law's moral normativity. Helps avoid treating legal changes as only technical procedural issue.",
+      "does_not_support": "Does not independently prove statutory law revision jurisdiction or vindicate moral paternalism; preprint distinct from publisher PDF, 2018 paper is not a direct historical participant in 2008–2011 debate."
     }
   ]
 }

@@ -1,0 +1,66 @@
+{
+  "batch": "R02-F",
+  "date": "2026-10-31",
+  "R02_cards_before": 27,
+  "R02_cards_after": 27,
+  "R01_cards_unchanged": 202,
+  "source_cards_before": 304,
+  "source_cards_after": 307,
+  "new_sources": [
+    "S305",
+    "S306",
+    "S307"
+  ],
+  "source_upgraded": "S300",
+  "upgraded_from": "publisher abstract only",
+  "upgraded_to": "publicly visible article main body print pages 456-457 (NOT full article)",
+  "erratum_complete_read": true,
+  "erratum_doi": "10.1111/j.1467-9248.2011.00902.x",
+  "pdf_screen_attempts": {
+    "brill": "403",
+    "philarchive": "403"
+  },
+  "targeted_claim_ids": [
+    "R02B-C04",
+    "R02C-C04",
+    "R02D-C01",
+    "R02D-C06"
+  ],
+  "review_scope": "same-agent targeted argument audit, NOT independent review",
+  "russell_1945_first_print_verified": false,
+  "independent_review": false,
+  "github_actions_ci_used": false,
+  "changes": [
+    "distinguish rule of law from immutability",
+    "apply 2011 published erratum to reply-to-article page links",
+    "Parry 2014 book-review of separate book is not Marquez 2011 response",
+    "Hunt 2018 normative classical thesis remains scholarly interpretation"
+  ],
+  "erratum_mapping": [
+    {
+      "respondent_page": 204,
+      "printed_target": "Marquez, forthcoming, p.13",
+      "correct_target": "Marquez 2011, p.200"
+    },
+    {
+      "respondent_page": 205,
+      "printed_target": "Marquez, forthcoming, p.7",
+      "correct_target": "Marquez 2011, p.194"
+    },
+    {
+      "respondent_page": 206,
+      "printed_target": "Marquez, forthcoming, p.5",
+      "correct_target": "Marquez 2011, p.192"
+    },
+    {
+      "respondent_page": 207,
+      "printed_target": "Marquez, forthcoming, pp.6,5",
+      "correct_target": "Marquez 2011, pp.193,192"
+    },
+    {
+      "respondent_page": 208,
+      "printed_target": "Marquez X. (forthcoming)",
+      "correct_target": "Marquez X. (2011), Political Studies59(1):188–203"
+    }
+  ]
+}

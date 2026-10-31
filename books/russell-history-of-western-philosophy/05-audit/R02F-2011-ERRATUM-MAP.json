@@ -1,0 +1,35 @@
+{
+  "source_id": "S305",
+  "journal": "Political Studies",
+  "publication": "2011 59(2):489",
+  "doi": "10.1111/j.1467-9248.2011.00902.x",
+  "target_work": "Klosko2011 response pp204-208",
+  "responded_work": "Marquez2011 pp188-203",
+  "citation_map": [
+    {
+      "respondent_page": 204,
+      "printed_target": "Marquez, forthcoming, p.13",
+      "correct_target": "Marquez 2011, p.200"
+    },
+    {
+      "respondent_page": 205,
+      "printed_target": "Marquez, forthcoming, p.7",
+      "correct_target": "Marquez 2011, p.194"
+    },
+    {
+      "respondent_page": 206,
+      "printed_target": "Marquez, forthcoming, p.5",
+      "correct_target": "Marquez 2011, p.192"
+    },
+    {
+      "respondent_page": 207,
+      "printed_target": "Marquez, forthcoming, pp.6,5",
+      "correct_target": "Marquez 2011, pp.193,192"
+    },
+    {
+      "respondent_page": 208,
+      "printed_target": "Marquez X. (forthcoming)",
+      "correct_target": "Marquez X. (2011), Political Studies59(1):188–203"
+    }
+  ]
+}

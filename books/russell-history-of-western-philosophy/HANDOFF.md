@@ -78,3 +78,7 @@ S153 Folger1681原书及S154 Grub Street同ESTC书目明确`[8],136,97–160,209
 ## R02-E 研究质量回路（2026-10-31）
 
 不为数量继续堆候选卡。新增S298–S304七条真正不同层级的现代文献（Morrow章首预览；Klosko1988/2008与Marquez2011**摘要**；Klosko2011只有书目；Parker**2017**博士论文引论和第六章文字层选段；IEP公开相关节），与SEP2026 S287交叉，正式构成Morrow—Klosko—Marquez论争链。Parker PDF截图403，不能称影页验过。精核柏拉图VI772d、IX875a、XII968c/969b和新增XII951–952见证逻辑，明确Council知识传输机制与合法权力边界不等同。原27卡全做字段/来源核查、九项定向哲学自审，没独立审核不改任何provisional。R02仍27，R01仍202，source卡304。新的[论争档](02-annotations/R02-e-council-debate-audit.md)、[27卡逐项审查状态](05-audit/R02E-27-CARD-TRIAGE.json)、[真实访问日志](05-audit/R02E-ACCESS-LOG.md)已准备在PR#41；后续优先全文而不是不断引用摘要。不运行GitHub Actions/CI，不改别的书。
+
+## R02-F 断点：从摘要首次转到论文印页正文，并锁定2011正式勘误（2026-10-31）
+
+在相同Draft PR#41研究，**R02 27卡不增**、来源卡从304升307。S300 Klosko2008通过vLex**实读仅印页456–457**（不能冒称全文），新结论严格分开“政治权力应法治”与“法律必须永不改”；VII797游戏传统是后一个命题的不同论据。S305是2011 `Political Studies`59:489正式勘误，修订Klosko2011对Marquez2011的各引文页号，已生成机器可读表防继续错引。S306 Parry2014就Marquez另一部`Statesman`专著作书评文字层初段和反方意见，**不是2011回复文章**。S307 Hunt2018 `Polis`作者稿读摘要和结尾Council段，将法律伦理目标/美德传递加入论证。两篇PDF截图403，不能称页影复核。仍未拿Morrow第九章、Klosko1988、Klosko2008后段、Marquez2011与Klosko2011真正全文，不用摘要编造未读段落。对既有R02B-C04、R02C-C04、R02D-C01、R02D-C06仅作者本人定向自审，所有旧卡provisional。下一手直接以正式勘误表核双方2011逐页回合，有权合法获取后再动；不配置/触发Actions/CI，不改其他分书和旧审计。

@@ -319,3 +319,11 @@ All exact access limits and next steps: [R01-K cards](../02-annotations/R01-k-wi
 - **S304** IEP `Plato: The Laws`夜间议事会一节公开全文读；独立百科概述，非古代见证。
 
 复核`Laws`希腊/英译旧S293 VI772d、S295 IX875、S297 XII968c/969b及XII951–952；这些精确定位是S285同平台继续使用，不再重复生成独立源卡。**R02保留27张provisional、不增加论点卡**；对全部27条做ID/来源检查，其中九项深一点的定向自审，并非独立审稿。见[讨论文](../02-annotations/R02-e-council-debate-audit.md)、[矩阵](../03-comparisons/R02E-COUNCIL-SCHOLARLY-DEBATE-MATRIX.md)、[逐卡判定](../05-audit/R02E-27-CARD-TRIAGE.json)及[访问日志](../05-audit/R02E-ACCESS-LOG.md)。Draft PR#41继续，不运行Actions/CI。
+
+## R02-F（2026-10-31）｜2008论文开头实文、2011正式勘误、2014/2018完整学术论点节选
+
+- **S300升级**：不新增S300编号、保留旧R02-E访问史；本轮确读Klosko2008的**期刊印页456–457实际正文**，网络转排来自vLex，有`Laws`713c–714a、875a–d、797a–d的论证；其核心校准为**人性的弱点只能说明法治的需要，不自动说明法律应永远不变**。第458–474页没有获取，不可说论文全文已读。
+- **S305** `Political Studies`2011 59(2):489正式勘误DOI10.1111/j.1467-9248.2011.00902.x **全页可读**，纠正Klosko2011对Marquez2011的原作者稿页码：204→200、205→194、206→192、207→193与192、208修正Marquez最终书目；这不是对2011双方论文正文的替代。
+- **S306** Richard D Parry2014在`International Journal of the Platonic Tradition`对Marquez另一本`A Stranger's Knowledge`的**学术书评印页231–234文字层**可读，重点疑问是若知识退为理想，优秀法律与哲学意见足以治理，真实专家的必要性何在？Brill PDF screenshot403，**没视觉页核**，且不是2011回应Klosko的直接评价。
+- **S307** Luke W Hunt `Polis`35(1)(2018)已刊论文之公开PhilArchive作者稿，**只读摘要与结尾pp32–33议事会选段**，把Council研究嵌入美德道德目标；PDF screenshot403，非学术全文目视。
+- 新增[R02-F研究正文](../02-annotations/R02-f-law-and-knowledge-evidence-audit.md)、[正式勘误表](../05-audit/R02F-2011-ERRATUM-MAP.json)、[论证矩阵](../03-comparisons/R02F-RULE-OF-LAW-ARGUMENT-TEST.md)及本批访问日志。R02 27卡保持provisional，来源卡304→307；不调用Actions/CI。
