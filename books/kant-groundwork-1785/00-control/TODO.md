@@ -1,5 +1,9 @@
 # 唯一长期 TODO｜《道德形而上学奠基》
 
+## 2026-10-31 P001实质落地｜1786原印p6/p7 D3 + AA396整句翻译
+
+**实交付**：[1786原印6/7页图证、AA395.36异文及理性目的论审计](../05-audit/P001-1786-PRINT6-7-SCHEINEN-MISOLOGIE-TELEOLOGY-2026.md)，更新[AAE-002证据层](../01-sources/aa-editorial-errata-watchlist-2026.json)为**A2-D3**（A1仍D1），并向[P001研究卡](../02-annotations/pilot/KG-P001-good-will-opening.md)提交AA395–396**节译**与AA396.14–26**逐句候选译稿**；修复旧AA网页大小写URL。实见1786原印p6`scheinen`和无括号前逗号、原印p7`wo anders`条件及“最高但非唯一”的善。**下步**取得1785原印p6与原既定p13–16影像逐词校勘，A1-D3/双版D3仍缺；哲学H1/H2和独审7门仍OPEN/0通过。V001–V009、P002案例结构不变；PR38 Draft不合并，不运行Actions/CI。
+
 ## 2026-10-31 新实研｜AA学院版并非原印：Kraft/Schönecker2000与AA395.36错引定位
 
 已实际阅读全文文本（页图请求失败）[Kraft/Schönecker 2000专门校勘AA的三页论文](../01-sources/AA-MENZER-KRAFT-SCHOENECKER-2000-TEXTCRITICAL-AUDIT-2026.md)；新建[8项AA编辑错误型观察JSON](../01-sources/aa-editorial-errata-watchlist-2026.json)并更新[底本政策](../01-sources/EDITION-POLICY.md)。重要实证：论文在一条异文上写`396,36`，但实际AA为**395.36**；1785 Orr D1是`scheint`、AA及1786数字层为`scheinen`；没有取得1785/1786这两页新的原印D3，不能把论文定位直接当图证。文章另报告Menzer删去A1/A2共有500余个逗号（**本项目未重算**），因此须区分`AUTHOR_A1/A2`、`AA_EDITORIAL`、`SCHOLARLY_EMENDATION`、`APPARATUS_LOCATOR_ERROR`，不可把编辑者改字归功于康德。Schönecker2015专书词条认为1786总体最可靠，支持候选底本而**不构成全文冻结**。下一项：按AA395.36和原P002 AA400→401对照真实A1/A2页图；1785 P0印13–16仍缺，7项哲学独立0/7。PR38 Draft、旧10E/4A/5U和V001–V009原样保留，禁Actions/CI。
