@@ -1,5 +1,10 @@
 # 唯一长期 TODO｜《道德形而上学奠基》
 
+## 2026-10-31 Wood印19和Ripstein2014自我约束争议（原始页证纠错及新作者侧研究完成）
+
+**已交付**：[旧Wood2014预览](https://api.pageplace.de/preview/DT0400.9780191508745_A23533256/preview-9780191508745_A23533256.pdf)确实存在印**19**（PDF零起35），修正上一轮错写预览止于印18（本批正确**印13–19/PDF29–35**）；§1.5从印21起仍无原文。Wood在印19实际说高代价同情施惠可**功绩高、道德整体可嘉、却无严义特殊W**，相对于低代价出于义务小额偿债有W，反证不能用一个W大小排序取代伦理评价。新增[Arthur Ripstein2014 NDPR学术书评](https://ndpr.nd.edu/reviews/the-free-development-of-each-studies-on-freedom-right-and-ethics-in-classical-german-philosophy/)对Wood的**自我约束实际发生**解释；已与康德AA4:397商人、398施惠及Kahn2026§1/§3比较，**属于第三方书评二级信息，并非Wood §1.5原文**。[审计](../05-audit/BK3-WOOD-PRINT19-RIPSTEIN2014-SELF-CONSTRAINT-KAHN-SECONDARY-2026.md)、P002§25/§24勘误、[原模型v1.9](../03-comparisons/BK3-COUNTERFACTUAL-BASING-EVIDENCE-PROTOCOL-2026.json)、校验器、源登记K-SEC-74/75、交接和验收已落地。U01不更改`LIVE_GATE`既设实际性，但`FRIENDSHIP_SUFFICIENT_WITHOUT_GATE`与`EXERCISED_SELF_CONSTRAINT`仍不可从现有设定推出。**下一步：拿Wood§1.5作者原文或其他可核作者自写材料检验其自约束必要性是否可从AA397–400一般化；Kahn优先准则是否足够满足形式决定根据也仍OPEN**。旧E10/A4/U5不扩，独立哲学0/7，1785初版/V008双边D3缺，PR38 Draft不合并、禁Actions/CI。
+
+
 ## 2026-10-31 Wood2014正版预览印页13–18／评价类型防混淆（确实到手交付，§1.5仍待全文）
 
 **新实物证据**：[Pageplace的OUP排印书页预览](https://api.pageplace.de/preview/DT0400.9780191508745_A23533256/preview-9780191508745_A23533256.pdf)已实际目视第1章**印页13–18**，对应PDF零基29–34；对比[OUP正式书目](https://academic.oup.com/book/11801/chapter-abstract/160864001)全章13–39，预览止于印18句中，**从印21开始的§1.5具体“从义务”论证仍无正文**。Wood印16把严义特殊W解释为一种特定**价值种类**而非高低分数，缺乏严义W不意味行为被谴责；印17–18区分`Verdienst/merit`的程度、难度/牺牲/超额性与W部分独立，不能将`W_H=NO`翻成“友情探访错误”或以`W_K=YES`自动给功绩、德性和赞誉加分。见[回源报告](../05-audit/BK3-WOOD-2014-PRINT-PREVIEW-WORTH-MERIT-VIRTUE-AND-SCOPE-2026.md)、P002论文**第24节并已原位纠正第23节**、[U01机读v1.8](../03-comparisons/BK3-COUNTERFACTUAL-BASING-EVIDENCE-PROTOCOL-2026.json)、K-SEC-74来源登记，未增原E/A/U案例数量。**下一项最值得执行**：找到合法可核Wood §1.5印21–23全文，正面论证「道德优先不是从义务」；未得原文则此项保持`ABSTRACT_ONLY`，把Wood已直接验证的价值类型论证用于AA398/400、Herman和Kahn对照。其他`BK3_C1/SCOPE_SECONDARY/C5/C6`与Bridge S/V继续OPEN，独验0/7、1785原印及V008双D3未核；PR38 Draft、不Actions/CI。
