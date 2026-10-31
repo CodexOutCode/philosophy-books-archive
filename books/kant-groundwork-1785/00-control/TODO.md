@@ -1,5 +1,10 @@
 # 唯一长期 TODO｜《道德形而上学奠基》
 
+## 2026-10-31 Wood2008印41–42与Kahn2026注53明文回击（实质文献突破，双方证明桥仍OPEN）
+
+**已实际做完**：[Wood《Kantian Ethics》Cambridge排印作者原书PDF印41–42截图](https://circuitdebater.org/w/images/4/49/Allen_W._Wood_-_Kantian_Ethics_%282007%29.pdf)（PDF零基60–61）；Wood印41承认原则确实**限制追求目的可用的许可手段**，印42说善良意志和严义W并非全系统特别核心，AA402普遍法则才是第一节推导的目标；[Kahn2026 Wiley §3第254–258行和**注53**](https://onlinelibrary.wiley.com/doi/full/10.1111/phin.70036)**直接引用“Wood (2008, 42)”并从善良意志价值派生、义务论基础性两方面反对**，这是确凿直接学术交锋，不能只说两人观点未曾互引。**但Kahn并未在此就Wood印26–27具体自我约束判准逐项完成反驳。**[本轮审计](../05-audit/BK3-WOOD2008-P41-42-KAHN2026-DIRECT-REPLY-TWO-NECESSITIES-2026.md)、P002主论文**第27节**、K-SEC-77来源登记、[原模型v1.11](../03-comparisons/BK3-COUNTERFACTUAL-BASING-EVIDENCE-PROTOCOL-2026.json)及离线防错均已交付。**两个不可混同的必要性**：准则构成性法则`N_C=TRUE_STIPULATED`，去掉法则对外显行为是否有必要作用`N_B=UNDETERMINED`，以及实际理性自我约束`N_X=UNDETERMINED`；Wood并不否认一般许可门，Kahn未证Wood式外显必需。**下一实研**：对AA400`FORMAL_DETERMINATION`是否推出`N_B`及`N_C`是否已足够判整项仅许可行动的严格W做两方向本字原文论证；保持所有Wood/Kahn/BRIDGE S/V OPEN，独立哲学0/7；1785/V008原印D3未核、PR#38 Draft，禁Actions/CI。
+
+
 ## 2026-10-31 Wood作者原作《Kantian Ethics》核页与必要自我约束（实质文献突破，历史证明OPEN）
 
 **已实际取得**：[Wood《Kantian Ethics》Cambridge第2章作者原书PDF（第三方排印托管）](https://circuitdebater.org/w/images/4/49/Allen_W._Wood_-_Kantian_Ethics_%282007%29.pdf)印25–34文字，网页截图核印24、26、27、28、30、33、34；Cambridge版权页首版2008，部分官方数字索引印2007，记录年份冲突。**不是Wood2014 OUP §1.5**，其正文仍未得，Ripstein书评继续仅是二级。原作者印26–27明确从义务需在**其他经验理由不足以促成合义行动**时实际实施理性自我约束，**强逆向欲望并非每次必有**；印31–33明确`GOOD_WILL`可有而`SPECIAL_W`没有，给Kahn§3「善良意志实例→整项特殊W」提供真正的**价值外延**反方；印33–34努力从义务行事属宽义务为Wood的跨作品引证分析。核AA4:397.19–21“有直接倾向更难辨明”做双向原典压力。见[新研究审计](../05-audit/BK3-WOOD-KANTIAN-ETHICS-PRIMARY-2008-SELF-CONSTRAINT-OVERDETERMINATION-2026.md)、P002第**26节**、来源K-SEC-76和[原U01模型v1.10](../03-comparisons/BK3-COUNTERFACTUAL-BASING-EVIDENCE-PROTOCOL-2026.json)，案例数量不变。**下一步做两个实证待决**：Wood2008必要自我约束原则从**应履行行动**到**仅许可的正面探访**外延是否有效；Wood对善良意志/严义W的区分是否能在Kahn`ACTUAL_SECONDARY`特别限制下提出真正独立反例而不是仅换定义。`BRIDGE_S/V`和`WOOD_SCOPE_TO_OPTIONAL`继续OPEN。1785初版/V008原图D3、七项独立哲学0/7；PR38 Draft不合并、禁Actions/CI。
