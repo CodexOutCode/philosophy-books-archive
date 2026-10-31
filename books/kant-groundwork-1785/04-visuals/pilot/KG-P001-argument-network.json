@@ -82,7 +82,12 @@
       "unit_ids": [
         "KG-P001"
       ],
-      "notes": "这是康德文本内部明确提出的疑问，不是外部批评者的转述。"
+      "notes": "这是康德文本内部明确提出的疑问，不是外部批评者的转述。",
+      "dialectical_analysis_2026": {
+        "dialectical_role": "internal_objection_to_unconditional_value_given_natural_purposiveness",
+        "primary_AA": "4:394.32–395.03",
+        "resolution_status": "CONDITIONALLY_ANSWERED_NOT_DEDUCTIVELY_REFUTED"
+      }
     },
     {
       "id": "KG-P001-N5",
@@ -96,7 +101,12 @@
       "unit_ids": [
         "KG-P001"
       ],
-      "notes": "这是康德明示的目的论前提；项目没有把它当成已证实的经验事实。"
+      "notes": "这是康德明示的目的论前提；项目没有把它当成已证实的经验事实。",
+      "dialectical_analysis_2026": {
+        "dialectical_role": "conditional_teleological_principle",
+        "primary_AA": "4:395.04–07",
+        "resolution_status": "ASSUMPTION_NOT_EMPIRICALLY_CERTIFIED"
+      }
     },
     {
       "id": "KG-P001-N6",
@@ -110,7 +120,12 @@
       "unit_ids": [
         "KG-P001"
       ],
-      "notes": "这是反事实比较；它本身尚不能单独证明理性的唯一或全部目的。"
+      "notes": "这是反事实比较；它本身尚不能单独证明理性的唯一或全部目的。",
+      "dialectical_analysis_2026": {
+        "dialectical_role": "reply_by_instinct_reason_happiness_comparison",
+        "primary_AA": "4:395.08–396.18",
+        "resolution_status": "TEXTUAL_COMPARISON_HYPOTHETICAL"
+      }
     },
     {
       "id": "KG-P001-N7",
@@ -124,7 +139,12 @@
       "unit_ids": [
         "KG-P001"
       ],
-      "notes": "必须保留康德的限制语，不能将其概括为否定幸福。"
+      "notes": "必须保留康德的限制语，不能将其概括为否定幸福。",
+      "dialectical_analysis_2026": {
+        "dialectical_role": "proposed_reply_and_transition_to_duty",
+        "primary_AA": "4:396.18–397.10",
+        "resolution_status": "TEXTUAL_CLAIM_WITH_UNPROVEN_EXHAUSTIVENESS"
+      }
     },
     {
       "id": "KG-P001-N8",
@@ -138,7 +158,12 @@
       "unit_ids": [
         "KG-P001"
       ],
-      "notes": "须拆分明示前提、反事实比较和研究者补出的推理桥。"
+      "notes": "须拆分明示前提、反事实比较和研究者补出的推理桥。",
+      "dialectical_analysis_2026": {
+        "dialectical_role": "independent_sufficiency_challenge_H1_H2",
+        "primary_AA": "4:395.04–396.26",
+        "resolution_status": "OPEN"
+      }
     }
   ],
   "edges": [
@@ -219,5 +244,21 @@
     "Graph is a draft and is not independently audited.",
     "AA page text was read; 1785 first-edition scan images were not inspected.",
     "Do not equate conditional value, unconditional value, absolute value, and highest good solely because the terms are related."
-  ]
+  ],
+  "dialectical_context_2026": {
+    "title": "AA4:394.32–397.10 teleology as internal objection/reply; proof sufficiency separate",
+    "source": "../../05-audit/P001-AA394-397-TELEOLOGY-OBJECTION-REPLY-KLEINGELD-2025-2026.md",
+    "primary": "https://korpora.org/kant/aa04/394.html",
+    "scholarship": "Pauline Kleingeld (2025) Proceedings of the Aristotelian Society 125(2):179–202 §V",
+    "objection": "Unconditional value independent of utility might be at odds with an allegedly purposive nature assigning practical reason.",
+    "reply": "Given teleological premise, imperfect happiness-instrument role motivates finding practical reason another role, posited as forming good will.",
+    "distinction": "Conditionally accommodating the objection does not automatically establish the good will's normative authority or the exclusivity of its natural function.",
+    "role_not_new_graph_edge": true,
+    "structural_node_edge_counts_unchanged": true,
+    "exhaustive_candidate_bridge": "OPEN",
+    "normative_validity_bridge": "OPEN",
+    "print_1785_first_edition_page_images": "NOT_CHECKED",
+    "dual_original_facsimile_comparison": false,
+    "independent_philosophical_validations": 0
+  }
 }
