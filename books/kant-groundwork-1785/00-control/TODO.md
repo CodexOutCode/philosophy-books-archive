@@ -1,5 +1,10 @@
 # 唯一长期 TODO｜《道德形而上学奠基》
 
+## 2026-10-31 AA401预期效果的“别因可致”与行为必要性两种对象（实质原典研究已交付，解释桥未关）
+
+**已完成作者侧回源**：[AA4:401.03–10](https://korpora.org/kant/aa04/401.html)`diese Wirkungen`的**预期效果e**可由别的原因产生，随后11–16行特指法则表象作为**意志决定根据**而非结果使严义价值成立；这是结果归属证明而**不是**Wood式`WITHOUT_DUTY_SAME_OUTWARD_ACTION_WOULD_NOT_OCCUR`的外显行为反事实。因此加入`N_E(e)`仅标结果可替代可能性，保留原`N_C(g,m)=TRUE_STIPULATED`、`N_B(g,a)/N_X(g,a)=UNDETERMINED`；`N_E⇒N_B`及`N_E⇒STRICT_W`均禁止。已逐行复核[AA4:399.35–37、AA4:400.01–33](https://korpora.org/kant/aa04/400.html)“出于义务”前件及形式原则。**同一批Wood原作者新页**：[《Kantian Ethics》第2章§4印35–38](https://circuitdebater.org/w/images/4/49/Allen_W._Wood_-_Kantian_Ethics_%282007%29.pdf)连续正文，网页截图核印35/PDF54、38/PDF57：理性产生感情／欲求与经验倾向推动行动不是一回事，但**U01友情究竟属哪种角色仍OPEN**。[新综合报告](../05-audit/BK3-AA399-401-EFFECT-ALTERNATIVE-CAUSES-NECESSITY-AND-RATIONAL-FEELING-2026.md)、主论文**§28**、[原模型v1.12](../03-comparisons/BK3-COUNTERFACTUAL-BASING-EVIDENCE-PROTOCOL-2026.json)、离线防错、来源`K-PRI-39/K-SEC-78`已完成。**下一任务**聚焦AA400–401的`FORMAL_DETERMINATION`是否支持哪一价值载体，不再把Wood外显行为的反事实必要当康德AA401直接句意；Wood2014 OUP§1.5未读，1785初版/V008原印D3未核，旧E10/A4/U5不扩，七义务独立哲学**0/7**，PR38 Draft不合并、不Actions/CI。
+
+
 ## 2026-10-31 Wood2008印41–42与Kahn2026注53明文回击（实质文献突破，双方证明桥仍OPEN）
 
 **已实际做完**：[Wood《Kantian Ethics》Cambridge排印作者原书PDF印41–42截图](https://circuitdebater.org/w/images/4/49/Allen_W._Wood_-_Kantian_Ethics_%282007%29.pdf)（PDF零基60–61）；Wood印41承认原则确实**限制追求目的可用的许可手段**，印42说善良意志和严义W并非全系统特别核心，AA402普遍法则才是第一节推导的目标；[Kahn2026 Wiley §3第254–258行和**注53**](https://onlinelibrary.wiley.com/doi/full/10.1111/phin.70036)**直接引用“Wood (2008, 42)”并从善良意志价值派生、义务论基础性两方面反对**，这是确凿直接学术交锋，不能只说两人观点未曾互引。**但Kahn并未在此就Wood印26–27具体自我约束判准逐项完成反驳。**[本轮审计](../05-audit/BK3-WOOD2008-P41-42-KAHN2026-DIRECT-REPLY-TWO-NECESSITIES-2026.md)、P002主论文**第27节**、K-SEC-77来源登记、[原模型v1.11](../03-comparisons/BK3-COUNTERFACTUAL-BASING-EVIDENCE-PROTOCOL-2026.json)及离线防错均已交付。**两个不可混同的必要性**：准则构成性法则`N_C=TRUE_STIPULATED`，去掉法则对外显行为是否有必要作用`N_B=UNDETERMINED`，以及实际理性自我约束`N_X=UNDETERMINED`；Wood并不否认一般许可门，Kahn未证Wood式外显必需。**下一实研**：对AA400`FORMAL_DETERMINATION`是否推出`N_B`及`N_C`是否已足够判整项仅许可行动的严格W做两方向本字原文论证；保持所有Wood/Kahn/BRIDGE S/V OPEN，独立哲学0/7；1785/V008原印D3未核、PR#38 Draft，禁Actions/CI。
