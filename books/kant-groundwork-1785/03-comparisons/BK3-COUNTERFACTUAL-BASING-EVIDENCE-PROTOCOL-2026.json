@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.11",
+  "schema_version": "1.12",
   "project": "kant-groundwork-1785",
   "scope": {
     "primary_pilot": "AA4:393-400",
@@ -2213,5 +2213,232 @@
     "independent_philosophical_acceptance": false,
     "historical_kant_verdict": "OPEN",
     "independently_accepted_philosophical_proofs": 0
+  },
+  "aa401_effect_causation_vs_action_necessity_audit": {
+    "status": "AUTHOR_PRIMARY_KANT_D1_AND_WOOD_2008_CH2_NEW_SECTION4_READING_HISTORICAL_KANT_VERDICT_OPEN",
+    "target_action_unit_id": "WUNIT_U01",
+    "target_maxim_id": "MAX_WUNIT_U01",
+    "scope": {
+      "main": "AA4:393-400 KG-P002",
+      "cross_passage": "AA4:401.01-16 AND AA401_RESPECT_NOTE",
+      "first_1785_facsimile": "NOT_VERIFIED",
+      "v008_both_editions_facsimile": "NOT_VERIFIED",
+      "AA4_401_is_not_added_as_new_main_pilot_card": true
+    },
+    "primary_text_anchors": [
+      {
+        "id": "AA399_SECOND_PROPOSITION",
+        "locator": "AA4:399.35-37",
+        "uri": "https://korpora.org/kant/aa04/399.html",
+        "proposition": "FROM_DUTY_ACTION_WORTH_IN_MAXIM_NOT_INTENDED_END"
+      },
+      {
+        "id": "AA400_FORMAL_GROUND",
+        "locator": "AA4:400.01-16",
+        "uri": "https://korpora.org/kant/aa04/400.html",
+        "proposition": "IF_ACTION_FROM_DUTY_THEN_FORMAL_PRINCIPLE_DETERMINES_WILL"
+      },
+      {
+        "id": "AA400_THIRD_PROPOSITION",
+        "locator": "AA4:400.17-21",
+        "uri": "https://korpora.org/kant/aa04/400.html",
+        "proposition": "DUTY_IS_NECESSITY_OF_ACTION_FROM_RESPECT_FOR_LAW_NOT_EXPLICIT_BEHAVIOR_ABSENCE_COUNTERFACTUAL"
+      },
+      {
+        "id": "AA400_END_OBJECT",
+        "locator": "AA4:400.19-25",
+        "uri": "https://korpora.org/kant/aa04/400.html",
+        "proposition": "OBJECT_AS_EXPECTED_EFFECT_MAY_BE_OBJECT_OF_INCLINATION_NOT_RESPECT"
+      },
+      {
+        "id": "AA400_RESPECT_AND_EXCLUSION",
+        "locator": "AA4:400.25-33",
+        "uri": "https://korpora.org/kant/aa04/400.html",
+        "proposition": "LAW_CAN_BE_RESPECT_OBJECT; ACTION_FROM_DUTY_MUST_EXCLUDE_MATERIAL_DETERMINING_INFLUENCE"
+      },
+      {
+        "id": "AA401_OTHER_CAUSES",
+        "locator": "AA4:401.03-10",
+        "uri": "https://korpora.org/kant/aa04/401.html",
+        "proposition": "EXPECTED_EFFECTS_COULD_BE_CAUSED_BY_OTHER_CAUSES_WITHOUT_THE_WILL_OF_A_RATIONAL_BEING_BEING_NEEDED_FOR_THESE_EFFECTS"
+      },
+      {
+        "id": "AA401_LAW_AS_WILL_GROUND",
+        "locator": "AA4:401.11-16",
+        "uri": "https://korpora.org/kant/aa04/401.html",
+        "proposition": "REPRESENTATION_OF_LAW_ACTUALLY_DETERMINES_WILL_NOT_EXPECTED_EFFECT"
+      },
+      {
+        "id": "AA401_RESPECT_NOTE",
+        "locator": "AA4:401n",
+        "uri": "https://korpora.org/kant/aa04/401.html",
+        "proposition": "RESPECT_EFFECT_OF_LAW_ON_AGENT_NOT_CAUSE_OF_LAW"
+      }
+    ],
+    "source_wood2008": {
+      "author": "Allen W. Wood",
+      "work": "Kantian Ethics",
+      "section": "Chapter 2 Section 4 Duty Feeling and Desire",
+      "printed_pages_newly_read": [
+        35,
+        36,
+        37,
+        38
+      ],
+      "printed_pages_newly_visually_checked": [
+        35,
+        38
+      ],
+      "pdf_zero_based_pages_visually_checked": [
+        54,
+        57
+      ],
+      "book_pdf_url": "https://circuitdebater.org/w/images/4/49/Allen_W._Wood_-_Kantian_Ethics_%282007%29.pdf",
+      "source_tier": "WOOD_PRIMARY_AUTHOR_2008_BOOK_CAMBRIDGE_TYPESET_THIRD_PARTY_HOSTED_VISUAL_PP35_38",
+      "not_wood_2014_OUP_section_1_5": true,
+      "claims": [
+        {
+          "id": "WOOD35_RATIONAL_MORAL_FEELING",
+          "claim": "KANTIAN_MORAL_ACTION_MAY_INCLUDE_REASON_GENERATED_FEELING_LOVE_OF_HUMANITY"
+        },
+        {
+          "id": "WOOD36_RATIONAL_DESIRE",
+          "claim": "DUTY_BASED_ACTION_NOT_DESIRELESS; RATIONAL_DESIRE_AND_FEELING_MAY_FOLLOW_WILL_DETERMINATION"
+        },
+        {
+          "id": "WOOD38_EMPIRICAL_SYMPATHY",
+          "claim": "EMPIRICAL_SYMPATHY_MAY_MOTIVATE_DUTIFUL_ACTS_BUT_CANNOT_ALONE_GROUND_UNIVERSAL_NORMATIVE_LAW"
+        }
+      ],
+      "philosophical_reading_not_independent_first_edition_collation": true
+    },
+    "necessity_predicates": [
+      {
+        "id": "NC",
+        "symbol": "N_C(g,m)",
+        "subject": "MAXIM_AS_ACTUALLY_WILLED",
+        "U01": "TRUE_STIPULATED_REAL_GATE",
+        "predicate": "NORMATIVE_CONSTITUTIVE_NECESSITY_OF_LAW_IN_REAL_MAXIM"
+      },
+      {
+        "id": "NB",
+        "symbol": "N_B(g,a)",
+        "subject": "THIS_AGENT_OUTWARD_ACTION_TOKEN",
+        "U01": "UNDETERMINED",
+        "predicate": "COUNTERFACTUAL_NECESSITY_OF_MORAL_MOTIVE_FOR_SAME_OUTWARD_ACT"
+      },
+      {
+        "id": "NX",
+        "symbol": "N_X(g,a)",
+        "subject": "EXERCISED_INNER_RATIONAL_SELF_CONSTRAINT",
+        "U01": "UNDETERMINED",
+        "predicate": "RATIONAL_MORAL_SELF_CONSTRAINT_EXERCISED_TO_PERFORM_ACTION"
+      },
+      {
+        "id": "NE",
+        "symbol": "N_E(e)",
+        "subject": "EXPECTED_EFFECT_OUTCOME_NOT_ACTION_TOKEN",
+        "U01": "AA401_GENERAL_POSSIBILITY_NOT_THIS_U01_OUTCOME_MEASURED",
+        "predicate": "EXPECTED_EFFECT_COULD_BE_PRODUCED_BY_OTHER_CAUSES"
+      }
+    ],
+    "independently_rejected_inferences": [
+      {
+        "id": "EFFECT_B01",
+        "bad": "AA401_OTHER_CAUSES_OF_EXPECTED_EFFECT_MEANS_SAME_AGENTS_OUTWARD_ACTION_OCCURS_WITHOUT_DUTY_MOTIVE",
+        "reject": true
+      },
+      {
+        "id": "EFFECT_B02",
+        "bad": "AA401_OTHER_CAUSES_OF_EXPECTED_EFFECT_MEANS_SAME_AGENTS_OUTWARD_ACTION_NEVER_OCCURS_WITHOUT_DUTY_MOTIVE",
+        "reject": true
+      },
+      {
+        "id": "EFFECT_B03",
+        "bad": "AA401_EXPECTED_EFFECT_CAN_BE_ALT_CAUSED_PROVES_WOOD_NB_TRUE_OR_FALSE",
+        "reject": true
+      },
+      {
+        "id": "EFFECT_B04",
+        "bad": "AA401_OTHER_CAUSES_ACTUALLY_OCCURRED_FOR_U01_IN_OBSERVED_WORLD",
+        "reject": true
+      },
+      {
+        "id": "EFFECT_B05",
+        "bad": "AA400_NOTWENDIGKEIT_BY_ITSELF_IS_A_FORMAL_NB_COUNTERFACTUAL_TEST",
+        "reject": true
+      },
+      {
+        "id": "EFFECT_B06",
+        "bad": "WOOD2008_SAYS_DUTY_BASED_ACTION_MUST_CONTAIN_NO_FEELING_OR_DESIRE",
+        "reject": true
+      },
+      {
+        "id": "EFFECT_B07",
+        "bad": "WOOD_ALLOWING_RATIONAL_DESIRE_PROVES_U01_FRIENDSHIP_IS_RATIONAL_AND_WHOLE_ACT_HAS_W",
+        "reject": true
+      },
+      {
+        "id": "EFFECT_B08",
+        "bad": "NO_INCLINATION_AS_FORMAL_GROUND_IS_EQUIVALENT_TO_NO_FEELING_EVER",
+        "reject": true
+      },
+      {
+        "id": "EFFECT_B09",
+        "bad": "AA401_NOT_A_MAIN_CARD_CAN_BE_REMOVED_AND_STILL_CLAIM_AA401_RESULT_EVIDENCE",
+        "reject": true
+      },
+      {
+        "id": "EFFECT_B10",
+        "bad": "AA401_LAW_AS_DETERMINING_GROUND_PROVES_EVERY_MERELY_PERMITTED_GATE_HAS_W",
+        "reject": true
+      },
+      {
+        "id": "EFFECT_B11",
+        "bad": "WOOD2008_SECTION4_DIRECT_TEXT_IS_WOOD2014_OUP_1_5_DIRECT_TEXT",
+        "reject": true
+      },
+      {
+        "id": "EFFECT_B12",
+        "bad": "WOOD2008_SOURCES_ARE_KANT_1785_OR_V008_FIRST_PRINT_D3",
+        "reject": true
+      }
+    ],
+    "logical_scope_guards": {
+      "AA401_RESULT_ALTERNATIVE_CAUSES_NOT_ACTION_TOKEN_COUNTERFACTUAL": true,
+      "NE_DOES_NOT_ENTAIL_NB_TRUE_OR_FALSE": true,
+      "NC_NOT_ENTAIL_NB": true,
+      "NB_NOT_ENTAIL_NX": true,
+      "WOOD_RATIONAL_FEELING_ALLOWANCE_NOT_SAME_AS_KAHN_OPTIONAL_W_PROVEN": true,
+      "AA400_STRONG_MATERIAL_EXCLUSION_REMAINS_SUBSTANTIVE_PRESSURE_ON_KAHN": true,
+      "AA400_DUTY_NECESSITY_NOT_IDENTIFIED_WITH_NB_WITHOUT_ARGUED_BRIDGE": true,
+      "AA401_RESPECT_EFFECT_NOT_LAW_CAUSE": true
+    },
+    "outstanding": [
+      {
+        "id": "NE_OUTCOME_TYPE",
+        "status": "TEXT_SUPPORTED_ONLY",
+        "question": "AA401 describes substitutability of expected consequences, not a particular action"
+      },
+      {
+        "id": "WOOD_NB_FROM_KANT",
+        "status": "OPEN",
+        "question": "Can Wood's necessity of moral self-constraint be read as a general Kantian condition on duty action?"
+      },
+      {
+        "id": "KAHN_NC_TO_FORMAL",
+        "status": "OPEN",
+        "question": "Does real normatively limiting motive suffice for the whole optional action to be formally determined?"
+      },
+      {
+        "id": "U01_FRIENDSHIP_REASON_TYPE",
+        "status": "OPEN",
+        "question": "Does positive friendship selection count as empirical material ground or law-mediated rational practical care?"
+      }
+    ],
+    "no_independent_philosophical_acceptance": true,
+    "historical_kant_verdict": "OPEN",
+    "author_side_evidence_status": "TEXT_CHECKED_NOT_1785_VISUAL_COLLATION",
+    "report": "../05-audit/BK3-AA399-401-EFFECT-ALTERNATIVE-CAUSES-NECESSITY-AND-RATIONAL-FEELING-2026.md"
   }
 }
