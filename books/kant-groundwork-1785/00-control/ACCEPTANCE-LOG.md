@@ -1,5 +1,9 @@
 # 验收与修订日志
 
+## 2026-10-31 增量验收记录｜AA编辑层新证据（仅作者侧）
+
+实际交付：[Kraft/Schönecker2000文本校勘专项报告](../01-sources/AA-MENZER-KRAFT-SCHOENECKER-2000-TEXTCRITICAL-AUDIT-2026.md)、[独立AA编辑风险清单](../01-sources/aa-editorial-errata-watchlist-2026.json)、底本政策增补。学术论文三页可提取正文全部读取，PDF页面截图返回503，不能声称已影像审读论文；AA395.36/AA396.36原网页对照与1785 D1确已核对，发现论文定位冲突，未冒充学者文内原页印刷错字已复核；Schönecker2015词条文本核并记录其1786总体可靠评价。新增**0个1785原印目标D3**、新增**0项双版D3完成**、**0/7独立哲学证明通过**，不修改现有V001–V009、10E/4A/5U或P002图谱，不运行GitHub Actions/CI，不合并PR38。
+
 ## 2026-10-31 增量记录｜AA400→401续句与1786原印p14–15直接核验（作者侧）
 
 交付：[专项审计/中文版试译/U01解释桥](../05-audit/BK3-AA400-401-MAXIME-CONTINUATION-FIRST-SECOND-EDITION-SCOPE-2026.md)。实际目视Paderborn 1786年第二版原印PDF零基p14、p15：p14末与p15顶端为前句跨页，p15同页含`mithin die Maxime ... Folge zu leisten`完整句，而学院版AA400.33→401.01–02人为断页。1785/1786分版数字转录亦核该句，却**不等于1785原印已看**。候选试译未宣称终版；U01已设真条件及v1.14、旧10E/4A/5U不变。**验收：1786局部图像证据有；1785 D3无；双版D3对校无；独立哲学证明0/7；完整脚本/CI未运行，GitHub Actions仍禁止；PR38仍Draft。**
