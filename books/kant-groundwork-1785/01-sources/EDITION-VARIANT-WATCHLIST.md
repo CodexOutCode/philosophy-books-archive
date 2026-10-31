@@ -1,5 +1,9 @@
 # 《奠基》1785 / 1786 / 1903 异文研究清单 v0.2
 
+## 2026-10-31 V-008新校勘区分｜同页两个字词事件＋一项排版事件（D1，不改8/9图证）
+
+[新专题](../05-audit/V008-AA436-PRINT80-TWO-DIFFERENT-EDITION-EVENTS-2026.md)直接按[Orr两版差异说明第113–115项](https://groundlaying.appspot.com/html/diffNotes.html)与[AA4:436.19–28](https://korpora.org/kant/aa04/436.html)分出**原印80.7**（1785/1786都是`eine Maxime`，后期1786v/AA修成`eine Materie`，**编辑层**）和**原印80.14**（1785`als eigener Gesetzgebung`→1786`aus eigener Gesetzgebung`，**实际作者印本间D1用词差异**）；印80.2–3另有首项段落排版调整。**不能将编辑性Maxime/Materie误写为康德初版→二版亲改**，也不能因`als/aus`句法可疑而未经两版原印影像就断言是印刷错误/思想转折。现有[variant-register.json](variant-register.json)在V-008内新增三条不计数子项，保留九项主ID、A2原印8/9、A1原印0/9。Paderborn [IIIF manifest](https://digital.ub.uni-paderborn.de/i3f/v20/8074371/manifest)可推出待查Canvas`8079002`，但[第二部分PDF](https://digital.ub.uni-paderborn.de/download/pdf/8078946.pdf)超过抓取上限，未目视此画布原图，**V008双侧D3仍为not_checked**。译法：原印`Maxime`存疑直译、AA`Materie`可译质料并明确编辑来源；`als/aus`分别标版别候选，暂不冒充终译。
+
 ## 2026-10-31 新四项原印实核汇总｜1786侧达到8/9；1785侧仍0/9
 
 已通过[帕德博恩1786第一部分实物PDF](https://digital.ub.uni-paderborn.de/download/pdf/8078921.pdf)网页页图直接核读**原印p2/p6/p7/p11**，证实V-001`Hochschätzung`、V-002`ist`、V-006`Erfüllung eines Zwecks`、V-007`scheinen`及相邻比较句介词位置，详见[原始影像四项专项报告](../05-audit/KG-1786-A2-FOUR-VARIANTS-PRINT-P2-P6-P7-P11-2026.md)。原V-003/004/005/009在1786p13/14/17/15曾实核。故现在**九项作者版别记录中八项有1786单侧D3（V001–V007、V009），仅V008原印p80尚未读**。1785初版原印目前**0/9**，V001–V009的1785读法仍为分版转录D1，双侧D3=false，独立编辑审查未通过。对应[variant-register schema v0.4](variant-register.json)和[无网络、无CI的更新验证器](../05-audit/validate_variant_register.py)。下文2026-10-28历史状态与旧表项请以本段和JSON最新状态为准，不可误读为只有4条A2图证。
