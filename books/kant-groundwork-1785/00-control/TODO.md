@@ -1,5 +1,9 @@
 # 唯一长期 TODO｜《道德形而上学奠基》
 
+## 2026-10-31 V008实质推进｜同一印80页的「编辑改字」与「初二版改字」正式分离
+
+已完成[新原典版本/译文审计](../05-audit/V008-AA436-PRINT80-TWO-DIFFERENT-EDITION-EVENTS-2026.md)及[原V008机读子记录](../01-sources/variant-register.json)更新。Orr分版D1表明印80.7的`Maxime→Materie`**不是康德1785→1786改版**、而是1786v/1903学院版编辑修正；同页印80.14另有**真正初版`als eigener Gesetzgebung`→二版`aus eigener Gesetzgebung`**字词异文，首项排版另变。已经给两个汉译底本不同处理，Biondi2024已有研究不重复计新发现，未更改七个证明门。**实物进展仅成功定位1786IIIF Canvas候选`8079002`；第二节PDF因18.9MB限额、Canvas不可读而仍未目视，BSB/IA1785也未取得原页；V008 A1/A2-D3都未通过，A2合计仍8/9、A1 0/9。** 下一步首先从实际可操作的浏览器/允许的IIIF image service获取两个原印第80页，再据实修订候选译文。PR38 Draft，禁Actions/CI，不合并。
+
 ## 2026-10-31 新校勘实录｜1786版四条异文从D1升D3；原始表8/9，离线验证器对齐
 
 已直接重看[Paderborn1786第二版第一节25页原印PDF](https://digital.ub.uni-paderborn.de/download/pdf/8078921.pdf)，目视印页**2、6、7、11**并辨认V-001 `Hochschätzung`、V-002 `ist`、V-006 `Erfüllung eines Zwecks`、V-007 `scheinen`及介词移位；[四项页级校勘和解释审计](../05-audit/KG-1786-A2-FOUR-VARIANTS-PRINT-P2-P6-P7-P11-2026.md)已提交。原作者版本登记[variant-register v0.4](../01-sources/variant-register.json)已逐个更新证据URL/印页/PDF索引/短语/日期，1786第二版**8/9项单侧D3**，仅V-008原印p80尚缺；**1785初版0/9影像D3、独立编辑审阅0/9、双版完成FALSE**。为避免PR验证失败，已把[离线schema检查器](../05-audit/validate_variant_register.py)同步更新为v0.4及8个确切页码白名单，拒绝初版虚假D3；本轮作者侧JS逐项状态/页码交叉检查**无异常**，未运行Actions/CI。中文实体交付：[P001 AA4:394–397连续自译](../02-annotations/pilot/KG-P001-AA394-397-CONTIGUOUS-CHINESE-DRAFT-2026.md)将A2 `eines Zwecks`落实为“实现**一个唯有理性能够规定的目的**”，并另注1785 A1-D1 `des Zwecks` 的“那一目的”语感；[P002](../02-annotations/pilot/KG-P002-duty-and-moral-worth.md)补V002虚拟式→直陈式的思想实验译注。**接力**：初版印2/6/7/11及13–17影像仍是P0；二版剩V008 p80；H1/H2继续OPEN，哲学独证0/7，PR38 Draft禁合并和CI。
