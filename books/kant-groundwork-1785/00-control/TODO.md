@@ -1,5 +1,9 @@
 # 唯一长期 TODO｜《道德形而上学奠基》
 
+## 2026-10-31 第三部分实际交付｜AA446–450自由、自律、自由理念脚注、关切与循环疑虑
+
+已写好[AA446.01–450.34连续中文候选稿](../02-annotations/AA446-450-FREEDOM-AUTONOMY-IDEA-CIRCLE-VERSIONED-CHINESE-2026.md)，包括AA448“实践上在自由理念下行动即可用其法则、不承担理论证明”的**脚注全译**、AA449`kein Interesse treibt`与`Interesse nehmen`角色区分、AA450自由/自律互换概念不能相互作为证明根据的**明确循环风险**，以及末句“双立场”**仅提出、未完成**。真实目视**1903学院版原印446–450五张PDF截图**（零基64–68），该单侧`D3_AA1903_ONLY`，**历史1785/1786对应印p99–105仍未见原图**，没有新A1/A2 D3。新增[哲学审计](../05-audit/AA446-450-FREEDOM-PRACTICAL-IDEA-FOOTNOTE-EXPLICIT-CIRCLE-2026.md)、[第三部分版别隔离表](../01-sources/THIRD-SECTION-AA446-450-EDITION-LOCI-2026.json)9个事件和[9节点/6关系/4认识论测试的机器证明门](../03-comparisons/GIII-AA446-450-FREEDOM-AUTONOMY-CIRCLE-PROOF-GATES.json)，[原O1模型](../03-comparisons/O1-FORM-OBJECTIVITY-EDITION-PRESSURE.json)只加跨部分链接，J始终OPEN。次任务是**AA451–453双立场路线**的逐句翻译和反方审计，辨别是否解决AA450自提循环；后续AA459–461检验实践理性关切/解释极限。主V9/A2 D3 8/9/A1 0/9、X11、U01、首轮AA393–400与哲学独审0/7不动，PR38 Draft禁merge和Actions/CI。
+
 ## 2026-10-31 新连续翻译交付｜AA441.25–445.15四种他律及第二部分终局，p94句法分版
 
 已完成[AA441.25–445.15连续中文自译](../02-annotations/AA441-445-HETERONOMY-TAXONOMY-SECOND-SECTION-CLOSE-VERSIONED-2026.md)，承接先前AA439.35–441.24，**完整覆盖第二部分终点**：身体性感受、道德感、一般完善性、神意四类他律候选；经验/理性两类分别缺普遍性与陷入循环；E2较E1、R1较R2**相对可取不等于有效奠基**。新[专项哲学审计](../05-audit/AA441-445-FOUR-HETERONOMY-SYSTEMS-ORIGINAL-P94-SECOND-SECTION-GATE-2026.md)着重显示**原印p94.17–20初版完善性依赖括注与二版对象愉悦论之间的真实句法重排**，A1局部语法不够确定，明确留`TRANSLATION_UNCERTAIN`。已更新[邻接异文X JSON](../01-sources/ADJACENT-SECOND-SECTION-EDITION-LOCI-2026.json)，新增p90–94七项（现X11，V主9不变，均不升A1/A2 D3），并在[O1机读](../03-comparisons/O1-FORM-OBJECTIVITY-EDITION-PRESSURE.json)加入E1/E2/R1/R2及**排除所有他律方案不能自动推出自律规范效力已证成**的禁止边；J维持OPEN。**真正下一步**优先推进第三部分AA446–450的自由/自律、正反自由、循环风险和定言命令综合效力试验，若能获取A1/A2原印p94才做字形和句法升级。原主AA393–400、独立哲学0/7、10E/4A/5U不变；PR38 Draft，禁Actions/CI与合并。
