@@ -1,5 +1,9 @@
 # 接手说明｜当前阶段
 
+## 2026-10-31 接力｜AA400→401的同一句不是原印断页；1786第14–15印页已经重新实见
+
+续研已新增[AA400→401完整句法及U01双向证明义务](../05-audit/BK3-AA400-401-MAXIME-CONTINUATION-FIRST-SECOND-EDITION-SCOPE-2026.md)：直接截图查看Paderborn **1786再版**第一节原印PDF零基14、15页，实见p14末的`bey`在p15开头续成选择时排除的句子，继而新起`Nun soll eine Handlung ...`；原印**同一p15**连续出现`mithin die Maxime`和`... Folge zu leisten`。学院版AA4:400.33→401.01–02页界不是1785/1786原印页界；分别核1785/1786的Orr数字转录，但**1785初版同页原印图像仍未取得**。提交了审慎中文试译和不添加新实验的U01翻译-哲学压力审计：法则真正限制与友情积极择a可以并存，不能直接推出整项严格W有或无；`BRIDGE_S/V`和`H_STRICT/H_INTEGRATED`仍OPEN，**独立哲学0/7**。第一轮主范围仍AA4:393–400，AA401.01–02仅补断句，原主模型v1.14不变，10E/4A/5U不变。下一步1785题名页与原印p13–16真实D3逐页校勘，勿混同1786的D3；PR#38 Draft，不merge、不Ready，Actions/CI禁用。
+
 ## 2026-10-31 重要接力｜首次原印D3：1786第二版p12–16已目视，1785初版仍缺页图
 
 - **本批首次取得真正原印，而非现代数字转录或历史书目**：[UB Paderborn原书书目](https://digital.ub.uni-paderborn.de/eab/content/titleinfo/8074371)确认为1786 Riga Hartknoch **`Zweyte Auflage`**。本轮实际在[馆方第一节25页影像PDF](https://digital.ub.uni-paderborn.de/download/pdf/8078921.pdf)中用网页PDF截图**亲眼检查零基第12、13、14、15、16页=书原印第12、13、14、15、16页**，真实Fraktur纸张及脚注图像存在，**`1786_SECOND_EDITION_ORIGINAL_PRINT_P12_16_D3=VERIFIED`**。不是1903学院版，**不说整卷逐页校过**。AA401第16页仅跨段旁证；原AA393–400主卡不扩。
