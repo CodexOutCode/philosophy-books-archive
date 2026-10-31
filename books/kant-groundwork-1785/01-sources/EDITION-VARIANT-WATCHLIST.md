@@ -1,5 +1,9 @@
 # 《奠基》1785 / 1786 / 1903 异文研究清单 v0.2
 
+## 2026-11-01 第三部分AA451–454新增五组印p106–110证据；AA编辑冠词不得冒充作者改版
+
+[Orr#145–150](https://groundlaying.appspot.com/html/diffNotes.html)证据单独放[AA451–454历史异文JSON](THIRD-SECTION-AA451-454-EDITION-LOCI-2026.json)：p106.02二版`mag`疑倒印字模（转录未复现）；p106.16初版`Diese`与二版`Dieses`；p109.15早印两版同为`als Naturgesetz`，但**1903后期编辑新增`das`**；p110.04初版`sammt seiner Folge`、二版`samt ihrer Folge`；p110.06–07初版`als gehörig zur Sinnenwelt ... der Verstandeswelt`，二版重排为`als zur Sinnenwelt ... zur Verstandeswelt gehörig`。**本轮1903原印451–454确已目视**，但历史A1/A2两版p106–112原图仍0，新增项目仅D1；V主九项1786侧D3仍8/9、1785侧0/9，既有二部分X11及三部分前段T3九项均不改变。[连续译稿](../02-annotations/AA450-454-TWO-STANDPOINTS-CIRCLE-CATEGORICAL-IMPERATIVE-2026.md)与[审计](../05-audit/AA451-454-TWO-STANDPOINTS-CLAIM-VS-NONCIRCULAR-PROOF-2026.md)保留分版读法。
+
 ## 2026-10-31 第三部分AA446–450历史印p99–105版别新登记（仅D1，AA1903新五页有D3）
 
 [Orr#134–144](https://groundlaying.appspot.com/html/diffNotes.html)核得p99.4 A1`möglich, dadurch`/A2`dadurch möglich`，p100.2 A2增`für`，p100.16 A1`ihn`/A2`dasselbe`，p102.18/19关于`kein Interesse treibt`与`Interesse nehmen`的两处**联动标点变化**，p104.19 A2新增`es`，p105.12/14第二版添加`selbst`/`uns`。**特别分层**：p100.9的`sie`和p100.12的`gehörig`都是后期**编辑**添加——两份1785/1786原版数字转录都没有；p100.29初版`hier a`疑印刷瑕疵，二版`hier also`，不得假装康德有意改动整套哲学理论。已把九个**研究事件**独立存入[第三部分校勘JSON](THIRD-SECTION-AA446-450-EDITION-LOCI-2026.json)，不会污染原V主九条和第二部分X十一条。**新图证只见1903 AA印446–450**，不是历史A1/A2目标印p99–105；未提升旧D3主表状态。详[新译稿](../02-annotations/AA446-450-FREEDOM-AUTONOMY-IDEA-CIRCLE-VERSIONED-CHINESE-2026.md)与[循环审计](../05-audit/AA446-450-FREEDOM-PRACTICAL-IDEA-FOOTNOTE-EXPLICIT-CIRCLE-2026.md)。
@@ -8,7 +12,7 @@
 
 [新连续中文版](../02-annotations/AA441-445-HETERONOMY-TAXONOMY-SECOND-SECTION-CLOSE-VERSIONED-2026.md)与[实质版别审计](../05-audit/AA441-445-FOUR-HETERONOMY-SYSTEMS-ORIGINAL-P94-SECOND-SECTION-GATE-2026.md)确认为**两种早期版数字转录D1**：印p94.17–20初版`an Vollkommenheit überhaupt nimmt (deren Existenz ...)`讨论一般完善性及其存在根据，二版`die nach der besonderen Einrichtung ihrer Natur an einem Objecte sich mit Wohlgefallen üben`强调知性理性按自然构造从对象获得满足。异文对句法和汉译有明显影响，**A1读法语法指称尚存疑，不假造流利终译**。另印p90.6 `dem/den Willen Gottes`、p91.14 `treibt/bleibt`影响局部表达；p91.17/26 `sondern/ondern`与`man/mau`疑似第二版排印错误；p93.1的`weil er`仅为1786v编辑改字（A1/A2两版均`weil`），p93.24 `Es/Er mag`是另一项作者版间代词差别。[第二部分X类证据表](ADJACENT-SECOND-SECTION-EDITION-LOCI-2026.json)新增7项、总11项，**不增加原九条V异文编号**；所有新增X均D1、A1/A2原印p90–96未目视，历史A2原V项目D3仍8/9、A1仍0/9。
 
-## ## 2026-10-31 AA440–441双版第87–88印页新邻接异文（仍D1）
+## 2026-10-31 AA440–441双版第87–88印页新邻接异文（仍D1）
 
 [Orr分版比较#120–124](https://groundlaying.appspot.com/html/diffNotes.html)显示：**p87.17**初版`an ihr`、二版`an sie`（AA440自律命令对所有理性意志的约束句）；**p88.13–14**初版`wenn er über sich selbst hinausgeht, und in der Beschaffenheit`，二版新增`indem er`并省略`und`（AA441他律定义的**联合句法修改**）；p88.22/24初版`anders`与二版`anderes`（假言/定言对比中的形态调整）。已存入[独立X类机读证据表](ADJACENT-SECOND-SECTION-EDITION-LOCI-2026.json)，总计X类4条；**不增V010、不提升1785/1786 D3**。新的[AA439.35–441.24连续中文稿](../02-annotations/AA439-441-DIGNITY-AUTONOMY-HETERONOMY-VERSIONED-CHINESE-2026.md)有版别译注，哲学影响见[分析/综合论证门审计](../05-audit/AA440-441-ANALYTIC-ID-SYNTHETIC-BINDING-HETERONOMY-2026.md)。原V主9条A2单侧D3仍8/9，A1仍0/9。
 
