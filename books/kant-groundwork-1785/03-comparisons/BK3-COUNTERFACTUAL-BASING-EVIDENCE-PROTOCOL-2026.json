@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.9",
+  "schema_version": "1.10",
   "project": "kant-groundwork-1785",
   "scope": {
     "primary_pilot": "AA4:393-400",
@@ -1757,5 +1757,249 @@
       }
     ],
     "source_report_new": "../05-audit/BK3-WOOD-PRINT19-RIPSTEIN2014-SELF-CONSTRAINT-KAHN-SECONDARY-2026.md"
+  },
+  "wood_primary_self_constraint_audit": {
+    "schema_version": "1.0",
+    "target_action_unit_id": "WUNIT_U01",
+    "target_actual_maxim_id": "MAX_WUNIT_U01",
+    "epistemic_status": "PRIMARY_AUTHOR_WOOD_OTHER_BOOK_2008_NOT_WOOD2014_SECTION1_5_AND_NOT_KANT_V008_D3",
+    "source": {
+      "title": "Kantian Ethics",
+      "author": "Allen W. Wood",
+      "imprint": "Cambridge University Press",
+      "chapter": "2 Moral Worth",
+      "chapter_printed_pages": "24-42",
+      "actually_read_printed_pages": "25-34 CONTINUOUS EXTRACTED PROSE PLUS SELECTED PRINTED PAGE SCREENSHOTS",
+      "visually_checked_printed_pages": [
+        24,
+        26,
+        27,
+        28,
+        30,
+        33,
+        34
+      ],
+      "corresponding_pdf_zero_based": [
+        43,
+        45,
+        46,
+        47,
+        49,
+        52,
+        53
+      ],
+      "direct_author_book_pdf_url": "https://circuitdebater.org/w/images/4/49/Allen_W._Wood_-_Kantian_Ethics_%282007%29.pdf",
+      "hosting": "THIRD_PARTY_HOSTED_CAMBRIDGE_TYPESET_BOOK_PDF_NOT_PUBLISHER_OFFICIAL_FREE_FULLTEXT",
+      "cambridge_chapter_url": "https://www.cambridge.org/core/books/abs/kantian-ethics/moral-worth/0C6F080D0C93416F09F639851AEC583D",
+      "cambridge_official_frontmatter_url": "https://assets.cambridge.org/97805216/71149/frontmatter/9780521671149_frontmatter.pdf",
+      "copyright_page_year": 2008,
+      "copyright_page_first_published": 2008,
+      "cambridge_core_index_print_year": 2007,
+      "publication_year_metadata_discrepancy_open": true,
+      "author_work_not_identical_to_2014": "WOOD_2008_CAMBRIDGE_BOOK_DISTINCT_FROM_WOOD_2014_OUP_CHAPTER",
+      "wood2014_1_5_actual_text_unavailable": true,
+      "screenshot_required_and_done_in_web": true,
+      "copied_copyright_text_into_repo": false
+    },
+    "source_claims": [
+      {
+        "id": "WOOD08_S1",
+        "pages": "26",
+        "claim": "RATIONAL_INNER_SELF_CONSTRAINT_NOT_EXTERNAL_COERCION",
+        "verification": "DIRECT_AUTHOR_TEXT_AND_SCREENSHOT"
+      },
+      {
+        "id": "WOOD08_S2",
+        "pages": "26",
+        "claim": "NO_SUFFICIENT_SELF_INTERESTED_OR_EMPIRICAL_INCLINATION_NEEDED_FOR_FROM_DUTY",
+        "verification": "DIRECT_AUTHOR_TEXT_AND_SCREENSHOT"
+      },
+      {
+        "id": "WOOD08_S3",
+        "pages": "26",
+        "claim": "COUNTERVAILING_INCLINATION_OFTEN_BUT_NOT_ALWAYS_PRESENT",
+        "verification": "DIRECT_AUTHOR_TEXT_AND_SCREENSHOT"
+      },
+      {
+        "id": "WOOD08_S4",
+        "pages": "26-27",
+        "claim": "KANT_FIRST_SECTION_SHOPKEEPER_NOT_DESIGNED_AS_MOTIVATIONAL_OVERDETERMINATION_REAL_MOTIVE_TEST",
+        "verification": "DIRECT_AUTHOR_TEXT_AND_SCREENSHOT"
+      },
+      {
+        "id": "WOOD08_S5",
+        "pages": "28",
+        "claim": "STRICT_SPECIAL_W_DIFFERENT_FROM_GENERAL_MORAL_APPROVAL",
+        "verification": "DIRECT_AUTHOR_TEXT_AND_SCREENSHOT"
+      },
+      {
+        "id": "WOOD08_S6",
+        "pages": "31-33",
+        "claim": "GOOD_WILL_WITH_INCLINATIONS_CAN_EXIST_WHEN_NO_STRICT_SPECIAL_W",
+        "verification": "PRIMARY_AUTHOR_CONTINUOUS_TEXT_READ"
+      },
+      {
+        "id": "WOOD08_S7",
+        "pages": "33-34",
+        "claim": "STRIVING_TO_ACT_FROM_DUTY_AS_WIDE_DUTY_AND_MERIT_INTERPRETS_MS6_391_393",
+        "verification": "DIRECT_AUTHOR_TEXT_AND_SCREENSHOT; KANT_MS_FIRST_EDITION_NOT_NEWLY_VERIFIED"
+      }
+    ],
+    "direct_philosophical_clashes": [
+      {
+        "id": "WOOD08_VS_KAHN_1",
+        "wood": "SPECIAL_W_REQUIRES_NECESSARY_ACTUAL_RATIONAL_SELF_CONSTRAINT_TO_PERFORM_DUTIFUL_ACTION",
+        "kahn": "SECONDARY_DUTY_GATE_CAN_OPERATE_WITH_FRIENDSHIP_POSITIVELY_SELECTING_PERMITTED_ACTION",
+        "conclusion": "DISTINCT_CANDIDATE_CRITERIA_NOT_SAME_HISTORICAL_KANT_VERDICT",
+        "status": "OPEN"
+      },
+      {
+        "id": "WOOD08_VS_KAHN_2",
+        "wood": "GOOD_WILL_CAN_EXIST_WITH_NO_SPECIAL_W_WHEN_GOOD_PRINCIPLES_HARMONIZE_WITH_INCLINATION",
+        "kahn": "SPECIAL_W_DERIVED_FROM_AN_ACTUAL_DUTY_MANIFESTATION_OF_GOOD_WILL_WITH_C",
+        "conclusion": "GOOD_WILL_INSTANCE_TYPE_AND_VALUE_BEARER_BRIDGE_MUST_BE_SPECIFIED",
+        "status": "OPEN"
+      },
+      {
+        "id": "AA397_TEXT_PRESSURE",
+        "wood": "SUFFICIENT_EMPIRICAL_INCENTIVE_OBVIATES_DUTY_SELF_CONSTRAINT",
+        "kant": "AA4_397_19_21_SAYS_DIFFERENCE_HARDER_TO_DETECT_WHEN_DIRECT_INCLINATION_PRESENT",
+        "conclusion": "EPISTEMIC_DIFFICULTY_NEITHER_PROVES_WOOD_NECESSITY_UNIVERSAL_NOR_KAHN_OPTIONAL_W",
+        "status": "OPEN"
+      }
+    ],
+    "action_identity_and_counterfactual": {
+      "evaluation_unit": "ACTION_AS_WILLED",
+      "actual_action_unit_id": "WUNIT_U01",
+      "actual_maxim_id": "MAX_WUNIT_U01",
+      "outer_event_description": "VISIT_FRIEND_A",
+      "friendship_selects_a_among_permitted": true,
+      "actual_duty_gate_stipulated": true,
+      "motive_sufficiency_for_outer_event_absent_gate": "UNDETERMINED",
+      "same_action_as_willed_if_constitutive_gate_removed": "NOT_PRESUMED",
+      "optional_status": "MERELY_PERMITTED_STIPULATED",
+      "wood2008_required_action_exegesis_generalizes_to_optional": "OPEN",
+      "wood2008_strict_w_u01": "NOT_ESTABLISHED",
+      "kahn_strict_w_u01": "CONDITIONAL_YES_WITH_C_AND_ACTUAL_FK_STIPULATED",
+      "herman_strict_w_u01": "NO_BY_STRICT_HERMAN_1993_CH1",
+      "kant_strict_w_u01": "OPEN",
+      "wood_counterinclination_present": "NOT_STIPULATED",
+      "wood_counterinclination_necessary": "NO_IN_WOOD2008_EXPLICITLY_OFTEN_NOT_ALWAYS",
+      "duty_actual_basing": "STIPULATED_SECONDARY_GATE_NOT_EQUAL_WOOD_EXERCISED_SELF_CONSTRAINT",
+      "epistemic_qualification": "THE_COUNTERFACTUAL_ASKS_IF_OUTWARD_PERFORMANCE_WOULD_OCCUR_NOT_IF_WHOLE_ACTION_AS_WILLED_IDENTITY_WOULD_SURVIVE_REMOVAL_OF_ITS_CONSTITUTIVE_MOTIVE"
+    },
+    "necessary_vs_sufficient": [
+      {
+        "id": "NS1",
+        "if": "ACTION_FROM_DUTY_AS_WOOD_STRICT",
+        "then": "NO_SUFFICIENT_NONMORAL_MOTIVE_TO_PERFORM_ACTION",
+        "status": "WOOD_EXEGETICAL_THESIS_NOT_INDEPENDENT_KANT_PROOF"
+      },
+      {
+        "id": "NS2",
+        "if": "GOOD_WILL_PRESENT",
+        "then": "STRICT_SPECIAL_W_OF_THIS_ACTION",
+        "status": "NOT_VALID_FOR_WOOD_2008_UNCONDITIONALLY"
+      },
+      {
+        "id": "NS3",
+        "if": "COUNTERVAILING_INCLINATION_NOT_OBSERVED",
+        "then": "WOOD_FROM_DUTY_IMPOSSIBLE",
+        "status": "INVALID_WOOD_SAYS_OFTEN_NOT_ALWAYS"
+      },
+      {
+        "id": "NS4",
+        "if": "FRIENDSHIP_POSITIVELY_SELECTS_A",
+        "then": "SUFFICIENT_FOR_IDENTICAL_ACTION_AS_WILLED_ABSENT_GATE",
+        "status": "INVALID_EVAL_UNIT_TRANSFER"
+      }
+    ],
+    "forbidden_inferences": [
+      {
+        "id": "W08_B01",
+        "error": "WOOD2008_CAMBRIDGE_BOOK_EQUALS_WOOD2014_OUP_SECTION1_5_TEXT_ALREADY_READ",
+        "reject": true
+      },
+      {
+        "id": "W08_B02",
+        "error": "CAMBRIDGE_CORE_2007_INDEX_AND_OFFICIAL_FIRST_PUBLISHED_2008_HAVE_NO_CONFLICT",
+        "reject": true
+      },
+      {
+        "id": "W08_B03",
+        "error": "WOOD_REQUIRES_STRONG_COUNTERVAILING_EMOTION_ON_EVERY_FROM_DUTY_ACTION",
+        "reject": true
+      },
+      {
+        "id": "W08_B04",
+        "error": "WOOD_NEEDS_ONLY_SOME_INCLINATION_PRESENT_AND_NEVER_TESTS_ITS_SUFFICIENCY",
+        "reject": true
+      },
+      {
+        "id": "W08_B05",
+        "error": "WOOD_SAYS_ALL_INSTANCES_OF_GOOD_WILL_HAVE_STRICT_SPECIAL_W",
+        "reject": true
+      },
+      {
+        "id": "W08_B06",
+        "error": "WOOD2008_BOOK_DIRECTLY_REFUTES_KAHN2026_BECAUSE_IT_ANSWERED_A_FUTURE_PAPER",
+        "reject": true
+      },
+      {
+        "id": "W08_B07",
+        "error": "WOOD_REQUIRED_ACTION_EXEGESIS_AUTO_GENERALIZES_TO_KAHN_MERELY_PERMITTED_U01",
+        "reject": true
+      },
+      {
+        "id": "W08_B08",
+        "error": "FRIENDSHIP_SELECTS_A_AMONG_PERMITTED_SO_IT_WOULD_SELECT_IDENTICAL_MAXIM_WITHOUT_GATE",
+        "reject": true
+      },
+      {
+        "id": "W08_B09",
+        "error": "AA397_HARDER_TO_DISCERN_PROVES_EVERY_MIXED_MOTIVE_ACT_HAS_STRICT_W",
+        "reject": true
+      },
+      {
+        "id": "W08_B10",
+        "error": "CAMBRIDGE_PDF_WAS_NEWLY_ISSUED_BY_PUBLISHER_AS_OFFICIAL_OPEN_ACCESS_SOURCE",
+        "reject": true
+      },
+      {
+        "id": "W08_B11",
+        "error": "WOOD2008_TALK_OF_MS6_391_393_IS_INDEPENDENT_1797_FIRST_EDITION_VISUAL_VERIFICATION",
+        "reject": true
+      },
+      {
+        "id": "W08_B12",
+        "error": "AUTHOR_SIDE_MODELLING_COUNTS_AS_SEVEN_INDEPENDENT_PHILOSOPHICAL_PROOFS",
+        "reject": true
+      }
+    ],
+    "outstanding": [
+      {
+        "id": "WOOD2008_GENERALIZATION",
+        "status": "OPEN",
+        "question": "Is Wood's condition necessarily valid for all strict moral worth instances in Kant AA397-400?"
+      },
+      {
+        "id": "WOOD_SCOPE_TO_OPTIONAL",
+        "status": "OPEN",
+        "question": "Can Wood's required-dutiful-action self-constraint be extended to Kahn merely permitted whole-action W?"
+      },
+      {
+        "id": "WOOD_COUNTERFACTUAL_UNIT",
+        "status": "OPEN",
+        "question": "Which features may be removed to test the role of duty without changing the evaluated actual maxim?"
+      },
+      {
+        "id": "KAHN_GOODWILL_TRANSFER",
+        "status": "OPEN",
+        "question": "Does duty-gated good will manifestation transfer special W to the whole optionally selected act?"
+      }
+    ],
+    "historical_kant_accepted": false,
+    "independent_philosophical_acceptance": false,
+    "report": "../05-audit/BK3-WOOD-KANTIAN-ETHICS-PRIMARY-2008-SELF-CONSTRAINT-OVERDETERMINATION-2026.md"
   }
 }
