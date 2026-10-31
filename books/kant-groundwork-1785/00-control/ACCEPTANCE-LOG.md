@@ -1,5 +1,9 @@
 # 验收与修订日志
 
+## ## 2026-10-31 AA1903原印影像实见追加验收（仅AA，不升作者早期版等级）
+
+本轮增量由[1903学院版原印三张真实截图](../05-audit/AA1903-PRINT439-441-VISUAL-CHECK-MIT-BEGRIFFEN-2026.md)支持：PDF零基57/58/59→纸印439/440/441。确实可读AA440`mit begriffen`、同页综合约束力证明不能由分析完成和唯一自律原则可经分析识别的**两句不同证明义务**，AA441`indem er`、`Vorstellungen der Vernunft`与促进他人幸福的目标。证据为**D3_AA1903**，而非1785/1786 Hartknoch原印D3；两版p87/88仍只有Orr D1。图证元数据与[O1](../03-comparisons/O1-FORM-OBJECTIVITY-EDITION-PRESSURE.json)、[X类旁支](../01-sources/ADJACENT-SECOND-SECTION-EDITION-LOCI-2026.json)同步；主V001–V009不增加也不升证据，A2 8/9、A1 0/9，独立哲学0/7。最终远端一致性检查需另核，绝不以PR/Merge/CI当作实证。
+
 ## ## 2026-10-31 实质交付验收｜AA439–441连续译稿＋O1双证明门＋第87/88印页D1异文
 
 新提交[AA439.35–441.24中文候选译稿](../02-annotations/AA439-441-DIGNITY-AUTONOMY-HETERONOMY-VERSIONED-CHINESE-2026.md)、[AA440–441「概念识别/综合效力」与他律审计](../05-audit/AA440-441-ANALYTIC-ID-SYNTHETIC-BINDING-HETERONOMY-2026.md)、[O1机读补充](../03-comparisons/O1-FORM-OBJECTIVITY-EDITION-PRESSURE.json)，真实区分`principle_identification`、`normative_bindingness`、`justification`及主体动机；旧O1 J仍OPEN。[邻接X证据表](../01-sources/ADJACENT-SECOND-SECTION-EDITION-LOCI-2026.json)新增三组p87–88 D1，原X共4、V九项不变，**没有新增原印D3**。本轮所有新增论证为作者侧自审，不算7项独立哲学验收（仍0/7）；AA439.35跨AA440开端过渡已补，不扩首轮AA393–400、10E/4A/5U不改。AA445文本支持第二部分尚未证明规范效力已被证成。**仍不能取得原印p80/p83/p87/p88的1785/1786画面**，不把数字转录伪称图证；禁止Actions/CI和PR合并/Ready。
