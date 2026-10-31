@@ -2789,6 +2789,134 @@
         "KCPR-071"
       ],
       "revision_trigger": "D40 独立回核第一类比证明，检查 C39-DEP 与原版印影。"
+    },
+    {
+      "id": "P-D40-01",
+      "kind": "PREMISE",
+      "label": "A182 与 B224 第一类比原则不同：B 明写实体的 Quantum 在自然中不增不减",
+      "version": "A+B",
+      "anchors": [
+        "A182; AA III 162:02–06"
+      ],
+      "status": "text_transcription_checked",
+      "evidence_type": "T",
+      "rationale": "区分康德原典事实与研究者的 P40-EX/C40 非循环证明义务；文本核读非原印图像或哲学独立验收。",
+      "source_refs": [
+        "KCPR-072"
+      ],
+      "revision_trigger": "D41 独立证明门槛、原印影像与竞争反模型复审。"
+    },
+    {
+      "id": "P-D40-02",
+      "kind": "PREMISE",
+      "label": "A183/B225–226：时间自身不可被知觉，经验时间关系须在现象中可确定",
+      "version": "A+B",
+      "anchors": [
+        "A183–184; AA III 162:08–163:26"
+      ],
+      "status": "text_transcription_checked",
+      "evidence_type": "T",
+      "rationale": "区分康德原典事实与研究者的 P40-EX/C40 非循环证明义务；文本核读非原印图像或哲学独立验收。",
+      "source_refs": [
+        "KCPR-072"
+      ],
+      "revision_trigger": "D41 独立证明门槛、原印影像与竞争反模型复审。"
+    },
+    {
+      "id": "P-D40-03",
+      "kind": "PREMISE",
+      "label": "A189/B231–232 预告实体的经验判据由后文说明；A205/B250 再以行动作为判据",
+      "version": "A+B",
+      "anchors": [
+        "A189/B231–232; A205–206/B250–251"
+      ],
+      "status": "text_cross_reference_checked",
+      "evidence_type": "T",
+      "rationale": "区分康德原典事实与研究者的 P40-EX/C40 非循环证明义务；文本核读非原印图像或哲学独立验收。",
+      "source_refs": [
+        "KCPR-072"
+      ],
+      "revision_trigger": "D41 独立证明门槛、原印影像与竞争反模型复审。"
+    },
+    {
+      "id": "I-D40-01",
+      "kind": "INTERPRETATION",
+      "label": "L1 第一类比持存许可证→L2 第二类比因果许可证→L3 行动经验判据：表层次序可无直接循环，但隐含前提需审",
+      "version": "A+B+researcher",
+      "anchors": [
+        "D40 II"
+      ],
+      "status": "conditional_reconstruction",
+      "evidence_type": "I",
+      "rationale": "区分康德原典事实与研究者的 P40-EX/C40 非循环证明义务；文本核读非原印图像或哲学独立验收。",
+      "source_refs": [
+        "KCPR-072"
+      ],
+      "revision_trigger": "D41 独立证明门槛、原印影像与竞争反模型复审。"
+    },
+    {
+      "id": "O-D40-01",
+      "kind": "OBJECTION",
+      "label": "CM40-R：非实体关系网络是否也可确定经验时间，从而挑战持存者排他性 P40-EX？",
+      "version": "researcher",
+      "anchors": [
+        "D40 II; AA III 162–164"
+      ],
+      "status": "open_countermodel",
+      "evidence_type": "I",
+      "rationale": "区分康德原典事实与研究者的 P40-EX/C40 非循环证明义务；文本核读非原印图像或哲学独立验收。",
+      "source_refs": [
+        "KCPR-072"
+      ],
+      "revision_trigger": "D41 独立证明门槛、原印影像与竞争反模型复审。"
+    },
+    {
+      "id": "P-D40-04",
+      "kind": "PREMISE",
+      "label": "A207–210/AA III 178–180 同时使用连续时间、现实性度数、全程因果作用及知觉综合，支持连续变化主张",
+      "version": "A+B",
+      "anchors": [
+        "A207–210; AA III 178–180"
+      ],
+      "status": "text_transcription_checked",
+      "evidence_type": "T",
+      "rationale": "区分康德原典事实与研究者的 P40-EX/C40 非循环证明义务；文本核读非原印图像或哲学独立验收。",
+      "source_refs": [
+        "KCPR-073"
+      ],
+      "revision_trigger": "D41 独立证明门槛、原印影像与竞争反模型复审。"
+    },
+    {
+      "id": "O-D40-02",
+      "kind": "OBJECTION",
+      "label": "CM40-J/K：时间连续与可有任意中间度数，不逻辑蕴含每个实际状态轨迹连续",
+      "version": "researcher",
+      "anchors": [
+        "D40 III; AA III 179"
+      ],
+      "status": "logical_countermodel",
+      "evidence_type": "I",
+      "rationale": "区分康德原典事实与研究者的 P40-EX/C40 非循环证明义务；文本核读非原印图像或哲学独立验收。",
+      "source_refs": [
+        "KCPR-073"
+      ],
+      "revision_trigger": "D41 独立证明门槛、原印影像与竞争反模型复审。"
+    },
+    {
+      "id": "Q-D40-01",
+      "kind": "OPEN_QUESTION",
+      "label": "C40：连续的原因作用如何获得独立先天许可证，并避免预设变化轨迹连续？",
+      "version": "A+B+researcher",
+      "anchors": [
+        "AA III 179–180; AA III 157–158"
+      ],
+      "status": "open",
+      "evidence_type": "I",
+      "rationale": "区分康德原典事实与研究者的 P40-EX/C40 非循环证明义务；文本核读非原印图像或哲学独立验收。",
+      "source_refs": [
+        "KCPR-074"
+      ],
+      "revision_trigger": "D41 独立证明门槛、原印影像与竞争反模型复审。"
     }
   ],
   "edges": [
@@ -5557,6 +5685,156 @@
         "将实体经验判据错当持存先天原理的独立证明"
       ],
       "revision_trigger": "D40 单独审查第一类比，独立复核 A/B 页图。"
+    },
+    {
+      "id": "I-D40-E01",
+      "from": "P-D40-01",
+      "to": "I-D40-01",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "A+B+researcher",
+      "anchor": "A182–189/B224–232; A207–210/B253–256",
+      "warrant": "文本依赖/限定/研究者反模型不能被当作无需前提的先天证明。",
+      "alternatives": [
+        "仅凭时间连续就推出现象变化连续",
+        "把经验行动判据当成持存先天原理的证明"
+      ],
+      "revision_trigger": "独立哲学审查 P40-EX 和 C40，原印页图检查。"
+    },
+    {
+      "id": "I-D40-E02",
+      "from": "P-D40-02",
+      "to": "I-D40-01",
+      "relation": "SUPPORTS",
+      "status": "open",
+      "version_scope": "A+B+researcher",
+      "anchor": "A182–189/B224–232; A207–210/B253–256",
+      "warrant": "文本依赖/限定/研究者反模型不能被当作无需前提的先天证明。",
+      "alternatives": [
+        "仅凭时间连续就推出现象变化连续",
+        "把经验行动判据当成持存先天原理的证明"
+      ],
+      "revision_trigger": "独立哲学审查 P40-EX 和 C40，原印页图检查。"
+    },
+    {
+      "id": "I-D40-E03",
+      "from": "P-D40-03",
+      "to": "Q-D39-01",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "A+B+researcher",
+      "anchor": "A182–189/B224–232; A207–210/B253–256",
+      "warrant": "文本依赖/限定/研究者反模型不能被当作无需前提的先天证明。",
+      "alternatives": [
+        "仅凭时间连续就推出现象变化连续",
+        "把经验行动判据当成持存先天原理的证明"
+      ],
+      "revision_trigger": "独立哲学审查 P40-EX 和 C40，原印页图检查。"
+    },
+    {
+      "id": "I-D40-E04",
+      "from": "I-D40-01",
+      "to": "Q-D39-01",
+      "relation": "INTERPRETS",
+      "status": "open",
+      "version_scope": "A+B+researcher",
+      "anchor": "A182–189/B224–232; A207–210/B253–256",
+      "warrant": "文本依赖/限定/研究者反模型不能被当作无需前提的先天证明。",
+      "alternatives": [
+        "仅凭时间连续就推出现象变化连续",
+        "把经验行动判据当成持存先天原理的证明"
+      ],
+      "revision_trigger": "独立哲学审查 P40-EX 和 C40，原印页图检查。"
+    },
+    {
+      "id": "I-D40-E05",
+      "from": "O-D40-01",
+      "to": "I-D40-01",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "A+B+researcher",
+      "anchor": "A182–189/B224–232; A207–210/B253–256",
+      "warrant": "文本依赖/限定/研究者反模型不能被当作无需前提的先天证明。",
+      "alternatives": [
+        "仅凭时间连续就推出现象变化连续",
+        "把经验行动判据当成持存先天原理的证明"
+      ],
+      "revision_trigger": "独立哲学审查 P40-EX 和 C40，原印页图检查。"
+    },
+    {
+      "id": "I-D40-E06",
+      "from": "O-D40-01",
+      "to": "Q-D39-01",
+      "relation": "SUPPORTS",
+      "status": "open",
+      "version_scope": "A+B+researcher",
+      "anchor": "A182–189/B224–232; A207–210/B253–256",
+      "warrant": "文本依赖/限定/研究者反模型不能被当作无需前提的先天证明。",
+      "alternatives": [
+        "仅凭时间连续就推出现象变化连续",
+        "把经验行动判据当成持存先天原理的证明"
+      ],
+      "revision_trigger": "独立哲学审查 P40-EX 和 C40，原印页图检查。"
+    },
+    {
+      "id": "I-D40-E07",
+      "from": "P-D40-04",
+      "to": "Q-D40-01",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "A+B+researcher",
+      "anchor": "A182–189/B224–232; A207–210/B253–256",
+      "warrant": "文本依赖/限定/研究者反模型不能被当作无需前提的先天证明。",
+      "alternatives": [
+        "仅凭时间连续就推出现象变化连续",
+        "把经验行动判据当成持存先天原理的证明"
+      ],
+      "revision_trigger": "独立哲学审查 P40-EX 和 C40，原印页图检查。"
+    },
+    {
+      "id": "I-D40-E08",
+      "from": "O-D40-02",
+      "to": "Q-D40-01",
+      "relation": "SUPPORTS",
+      "status": "open",
+      "version_scope": "A+B+researcher",
+      "anchor": "A182–189/B224–232; A207–210/B253–256",
+      "warrant": "文本依赖/限定/研究者反模型不能被当作无需前提的先天证明。",
+      "alternatives": [
+        "仅凭时间连续就推出现象变化连续",
+        "把经验行动判据当成持存先天原理的证明"
+      ],
+      "revision_trigger": "独立哲学审查 P40-EX 和 C40，原印页图检查。"
+    },
+    {
+      "id": "I-D40-E09",
+      "from": "Q-D40-01",
+      "to": "Q-D36-01",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "A+B+researcher",
+      "anchor": "A182–189/B224–232; A207–210/B253–256",
+      "warrant": "文本依赖/限定/研究者反模型不能被当作无需前提的先天证明。",
+      "alternatives": [
+        "仅凭时间连续就推出现象变化连续",
+        "把经验行动判据当成持存先天原理的证明"
+      ],
+      "revision_trigger": "独立哲学审查 P40-EX 和 C40，原印页图检查。"
+    },
+    {
+      "id": "I-D40-E10",
+      "from": "P-D40-01",
+      "to": "P-D40-02",
+      "relation": "ANCHORED_IN",
+      "status": "open",
+      "version_scope": "A+B+researcher",
+      "anchor": "A182–189/B224–232; A207–210/B253–256",
+      "warrant": "文本依赖/限定/研究者反模型不能被当作无需前提的先天证明。",
+      "alternatives": [
+        "仅凭时间连续就推出现象变化连续",
+        "把经验行动判据当成持存先天原理的证明"
+      ],
+      "revision_trigger": "独立哲学审查 P40-EX 和 C40，原印页图检查。"
     }
   ]
 }
