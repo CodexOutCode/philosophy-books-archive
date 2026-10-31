@@ -510,5 +510,40 @@
     "scope": "AA451–454 III context only; no P001/P002 scope expansion and no change to original nine V / X eleven variants",
     "translation": "books/kant-groundwork-1785/02-annotations/AA450-454-TWO-STANDPOINTS-CIRCLE-CATEGORICAL-IMPERATIVE-2026.md",
     "audit": "books/kant-groundwork-1785/05-audit/AA451-454-TWO-STANDPOINTS-CLAIM-VS-NONCIRCULAR-PROOF-2026.md"
+  },
+  "GIII_AA454_461_practical_interest_limits_2026": {
+    "date": "2026-11-01",
+    "scope": "AA454–461 third-section context-only; primary AA393–400 pilot remains unchanged",
+    "translation": [
+      "books/kant-groundwork-1785/02-annotations/AA454-458-WICKED-WILL-FREEDOM-NATURE-BOUNDARY-CHINESE-2026.md",
+      "books/kant-groundwork-1785/02-annotations/AA458-461-INTEREST-PURE-REASON-EXPLANATION-LIMIT-CHINESE-2026.md"
+    ],
+    "source": "https://korpora.org/kant/aa04/461.html",
+    "original_AA1903_checked_pages": [
+      455,
+      456,
+      457,
+      458,
+      459,
+      460,
+      461
+    ],
+    "historic_two_ed_print_D3_added": 0,
+    "interpretation": "Kant claims freedom idea sufficient for practical conviction of valid imperative and explicitly rejects a priori explanation of how pure reason produces moral interest",
+    "validity_to_interest": "KANT_CLAIMED_VALIDITY⇒INTEREST_NOT_REVERSE",
+    "empirical_moral_feeling": "SUBJECTIVE_EFFECT_NOT_OBJECTIVE_NORM_SOURCE",
+    "epistemic_limits": [
+      "cannot explain freedom's causal mechanism as an empirical event",
+      "cannot explain a priori subjective motive/feeling production by pure moral idea"
+    ],
+    "noncircular_ground_AA453_454_still_open": true,
+    "independent_philosophy_passes_added": 0,
+    "independent_philosophy_total": "0/7",
+    "forbidden": [
+      "MECHANISM_UNKNOWN⇒MORAL_LAW_FALSE",
+      "AUTHOR_PRACTICAL_SUFFICIENCY⇒INDEPENDENT_PASS",
+      "MORAL_INTEREST_EXISTS⇒MORAL_LAW_VALID"
+    ],
+    "next": "AA461.36–463 actual ending and critical steelman, no CI"
   }
 }
