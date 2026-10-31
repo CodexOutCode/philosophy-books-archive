@@ -1,5 +1,9 @@
 # 唯一长期 TODO｜《道德形而上学奠基》
 
+## 2026-10-31 新研究实交付｜AA437–439连续中文、p83「然而/因此」异文、允许与道德价值分流
+
+原上轮V008三公式稿只停在AA437.04；本轮据[AA437–439德文原典](https://korpora.org/kant/aa04/437.html)与[1785p81–85数字转录](https://groundlaying.appspot.com/html/gms1785_table.html)真正完成[AA437.05–439.34连续中文自译](../02-annotations/AA437-439-GOOD-WILL-TO-KINGDOM-AUTONOMY-DUTY-VERSIONED-2026.md)，承接善良意志→人格目的→普遍立法→目的王国→义务；并依据[Orr#117](https://groundlaying.appspot.com/html/diffNotes.html)找到**p83.23 A1`Dennoch`与A2`Demnach`**两版连接词重要异文（仅D1），在独立[机读X登记](../01-sources/ADJACENT-SECOND-SECTION-EDITION-LOCI-2026.json)保留A1“然而”与A2/AA“因此”，不增加V010；[专项逻辑审计](../05-audit/AA438-439-DENN-DEM-KINGDOM-PERMISSIBILITY-VALIDITY-AUDIT-2026.md)区分目的王国可能性/实现/法则效力，及AA439 `erlaubt`许可、`Verbindlichkeit`道德约束、`Pflicht`客观应当、严义W动机价值。更新[KG-P002数据模型](../03-comparisons/KG-P002-BK3-VALUATION-COMPARISON.json)仅附语义交叉核验，不改旧case。回校AA437开头前的`Eingang verschaffen`，将上一稿“更容易被领会”精修为“更容易深入人心、得到接受”。**1785/1786原印p83及V008p80仍没看到，新增D3=0**；既有九项A2 8/9、A1 0/9，哲学独审0/7；PR38仍Draft不merge/Ready，禁Actions/CI。下一实质任务：实见p83原图后定句法或继续第439后面到第三部分论证过渡；不制造版本已冻结声明。
+
 ## 2026-10-31 V008交付更新｜AA436–437连续译稿与脚注完成；新找到Ghent1785候选馆藏
 
 已直接据[AA436](https://korpora.org/kant/aa04/436.html)、[AA437](https://korpora.org/kant/aa04/437.html)、[Orr1785印p80 D1](https://groundlaying.appspot.com/html/gms1785_table.html)完成[AA4:436.08–437.04逐段连续中文自译及脚注](../02-annotations/AA436-437-V008-THREE-FORMULAE-VERSIONED-CHINESE-CONTINUOUS-2026.md)：区分AA编辑`Materie`/A1与A2原印数字转录`Maxime`、A1`als`与A2`aus`及第一点分段；补**严格道德评价优先一般公式，三公式有助理解同一行为**；译出原印p80脚注**理论自然目的王国解释已有存在 vs 实践道德目的王国凭人类作为/不作为实现尚未存在的可能秩序**；不与第一部分AA395的自然目的假定直接偷设同一论证。已更新[O1-V008机读研究](../03-comparisons/O1-MAXIME-V008-BIONDI-STEELMAN.json)含7段翻译锚、语义边界。另发现[Google Books `f3MPAAAAQAAJ`](https://books.google.com/books?id=f3MPAAAAQAAJ)为**Ghent University藏本、1785/Hartknoch/128页**的新候选元数据，尝试原印80页图像入口失败；Paderborn1786单Canvas/单PDF/JPG接口也失败。**新D3=0**，V008仍A1/A2影像未核，已核A2总8/9、A1总0/9、独立哲学0/7不变。下一步：从可执行的浏览器/授权原书扫描获取1785/1786印80页，逐字复核并压测译稿；不要求用户反复批准，不运行Actions/CI。
