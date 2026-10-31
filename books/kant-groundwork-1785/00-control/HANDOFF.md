@@ -1,5 +1,9 @@
 # 接手说明｜当前阶段
 
+## 2026-10-31 最新接力｜P001自然目的论的「反对意见回应」归位；AA394–397全文候选已落地
+
+**新实质正文成果**：[AA4:394.32–397.10连续中文工作稿](../02-annotations/pilot/KG-P001-AA394-397-CONTIGUOUS-CHINESE-DRAFT-2026.md)，而非旧节译；现已完整覆盖六个连续AA段落，从善良意志“绝对价值是否空想”的质疑，到自然目的/本能/理性/厌理/最高善，再到AA397“义务包含受主观限制的善良意志”过渡。**新哲学进展**：[AA394–397回应异议与独立证明分离审计](../05-audit/P001-AA394-397-TELEOLOGY-OBJECTION-REPLY-KLEINGELD-2025-2026.md)依据AA原典与Kleingeld2025 §V，将“解释与自然目的观相容”≠“从T/I/R严格推出G的唯一性/无条件规范性”，H1/H2仍OPEN。P001图JSON只加辩证角色metadata，8节点6边不变，SVG未改；作者侧JS结构检查通过（非CI）。**1785初版目标原页BSB IIIF v2/v3和NYPL/IA仍不可取得，A1原印D3=false**，已有1786第6/7页D3保持。下一步给连续稿逐句做真实A1/A2原印核照，优先1785p4–7、p13–16；无图片勿升级，必要时转向本稿内H1/H2和其它规范来源辨析。PR38 Draft、不Ready/merge、不Actions/CI，哲学独审0/7，旧案例V表冻结。
+
 ## 2026-10-31 接力｜P001 1786原印印6/7核验与忠实候选译文
 
 新的可复核页级结果：[P001 1786原版印6/7审计](../05-audit/P001-1786-PRINT6-7-SCHEINEN-MISOLOGIE-TELEOLOGY-2026.md)。真正在Paderborn1786分章PDF零起第**6/7页**目视Fraktur及印页号：印6出现`Wissenschaften (die ... zu seyn scheinen)`且**括号前无逗号**，AA395.36处的A2从D1升级**D3**；1785 Orr转录仍`scheint`、括号前逗号，**A1原图未核、双版D3=false**。印7原文保留`wo anders`自然合目的性的条件与善良意志`nicht das einzige und das ganze`。独立[AA编辑风险JSON AAE-002](../01-sources/aa-editorial-errata-watchlist-2026.json)已升级；[P001](../02-annotations/pilot/KG-P001-good-will-opening.md)新增AA395–396节译及AA396.14–26真正完整句法候选译稿，两者须区别引用。补新源K-PRI-43；**下一真任务**A1原印p6与p13–16，不可因A2图证扩成A1；H1/H2、独立证明0/7未关。PR38 Draft、旧V项和U01不变，禁Actions/CI。
