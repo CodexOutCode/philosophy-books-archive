@@ -10,7 +10,7 @@
 - [1785初版Stephen Orr数字转录](https://groundlaying.appspot.com/html/gms1785_table.html)：书印**15页**，前半段包括 `mithin die Maxime` 及其后的遵法不定式，连续收束，随后才开“道德价值不在预期效果”新段；相应数字转录在表中约第864–889行。
 - [1786第二版Stephen Orr数字转录](https://groundlaying.appspot.com/html/gms1786_table.html)：书印**15页**同样把 `Maxime` 和遵法内容放在同一段/同一原印页，表中约第869–898行。
 - [学院版AA4:400](https://korpora.org/kant/aa04/400.html)（末行33）和[AA4:401](https://korpora.org/kant/aa04/401.html)（首行1–2）是在**现代学院版排页处**把同一原句分成两页；这不是1785/1786原书在15/16页断句。
-- 项目既有[1786原印p12–16目视核验](BK3-1786-SECOND-EDITION-PRINT12-16-IMAGE-SYNTAX-AA399-401-2026.md)在其p15记录 `objectiv das Gesetz / subjectiv reine Achtung` 及底部Maxime脚注。此次**只作新的句法/翻译分析**，没有重新声明「本轮新拍了1786页图」。**1785原印p15尚无D3目视，1785这一侧依然D1数字转录**。不得把Orr的逐行网页当成原版扫描。
+- **本轮已独立重看1786原书页图**：[Paderborn馆方第一节原印PDF](https://digital.ub.uni-paderborn.de/download/pdf/8078921.pdf)，实际打开网页PDF截图**零基索引14与15**（分别是原书印页14与15）；p14最后一行保留 `bey` 跨页续句，p15上端续 `bey der Wahl...`，随后另起 `Nun soll...`，且 p15 同一整段**直接可见** `mithin die Maxime` 与 `einem solchen Gesetze ... Folge zu leisten` 的完整不定式（中间没有原印页界）；页下Maxime主客观原则脚注也清晰可见。因此本轮新增**1786 p14–15句法定位的独立页图复核**，并不意味着新发现异文或1786整本校勘。与项目既有[1786 p12–16审计](BK3-1786-SECOND-EDITION-PRINT12-16-IMAGE-SYNTAX-AA399-401-2026.md)相互印证。**1785原印p15仍无D3目视，1785这一侧依然D1数字转录**。不得把Orr的逐行网页当成原版扫描。
 
 ## 1. 该句前后是三个不同层次，不能连成未经证明的充要关系
 
@@ -58,7 +58,7 @@
 |AA4:400.29–401.02现代学院版德文电子文本|已逐行查看（D1）|
 |Orr 1785年版书印p15对应句|已直接查看数字转录（D1），**不是1785原印图像**|
 |Orr 1786年版书印p15对应句|已直接查看数字转录（D1）|
-|1786年第二版p15原印图像|**继承**仓库前轮Paderborn原书核验的D3，不冒充本轮重新目视|
+|1786年第二版p14–15原印图像|**本轮直接截图并目视重核PDF零基14、15**（D3），见Paderborn第一节PDF；本轮只确认这些页的句法与脚注|
 |1785年初版p15原印图像|本轮仍未取得，`NOT_VISUALLY_CHECKED`|
 |1785↔1786该句原始双版D3逐词校勘|未完成（FALSE）|
 |U01全行为严格W历史判决 / 七项独立证明|OPEN / 0/7|
