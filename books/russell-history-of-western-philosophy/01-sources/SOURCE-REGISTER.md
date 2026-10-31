@@ -222,3 +222,11 @@ All exact access limits and next steps: [R01-K cards](../02-annotations/R01-k-wi
 - **S236**：Ibn Rushd《诗学》1986 Butterworth/Haridi阿语编本**仅书目与扫描PDF入口**，未阅实页；**S237** Ibn Tumlus Brill2020阿文完整校本**WorldCat目录**，未读整部；**S238** Ibn Rushd《修辞学》1967阿语校本Indiana IU**馆藏目录**，对应sign-syllogism原书尚未读。
 
 研究正文：[R01-S](../02-annotations/R01-s-poetics-compare.md)；[对照矩阵](../03-comparisons/R01S-AVERROES-TUMLUS-POETICS-CROSSWALK.md)；[访问限制](../05-audit/R01S-ACCESS-LOG.md)。
+## R01-T（2026-10-31）｜从S批的《诗学》推进Ibn Rushd《修辞学》本人阿语
+
+- **S239**：Ibn Rushd《修辞学》中篇注释阿文网络转录定向实读：第二/三格`علامة`、严密逻辑中不成推论而修辞能说服，听众因省略大前提而不察潜在假全称，`موضع اللاحق`术语。原站**没披露印版**，不能冒充Aouad2002、Salim1967纸本正文或手稿影页。
+- **S240**：Ibn Sina《治愈·诗学》阿文Badawi1953 pp161–198原文指定段（想象、格律、赞贬、诗作错误）；不同于S224 Qiyas p66及S225 Najat其他书。
+- **S241**：Greek Language Centre Aristotle《修辞学》Greek I.2 1357a–b原文已读，sign和necessary evidence；**S242**MIT Roberts英文I.2见证同一原著；**S243**SEP现代逻辑解释，仅二手。三者不可计为不同古代思想家。
+- R01-S旧S238仍仅1967《修辞》馆藏，旧S232/原S228依然是**学者发表、自己校Escorial649的Ibn Tumlus**文本而非我们亲见手稿。本批R01-T新增研究不倒改R01-S当时的访问事实。
+
+[八卡全文](../02-annotations/R01-t-rhetoric-sign.md) · [矩阵](../03-comparisons/R01T-RHETORIC-SIGN-TRANSMISSION.md) · [访问审计](../05-audit/R01T-ACCESS-LOG.md)。

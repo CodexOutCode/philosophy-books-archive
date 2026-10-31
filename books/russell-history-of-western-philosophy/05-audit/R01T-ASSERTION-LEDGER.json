@@ -1,0 +1,105 @@
+{
+  "batch": "R01-T",
+  "date": "2026-10-31",
+  "candidate_count": 8,
+  "cumulative_r01_candidates": 159,
+  "source_ids_added": [
+    "S239",
+    "S240",
+    "S241",
+    "S242",
+    "S243"
+  ],
+  "sources_total": 243,
+  "status": "provisional",
+  "averroes_rhetoric_original_author_arabic_web_text_read": true,
+  "averroes_rhetoric_1967_or_2002_printed_original_pages_checked": false,
+  "ibn_tumlus_direct_2020_full_critical_work_read": false,
+  "ibn_tumlus_original_manuscript_photo_seen": false,
+  "ibn_sina_poetics_Badawi1953_author_arabic_read": true,
+  "aristotle_Rhetoric_I2_Greek_read": true,
+  "aristotle_Rhetoric_II24_Greek_read": false,
+  "independent_review": false,
+  "github_actions_ci_run": false,
+  "claims": [
+    {
+      "id": "R01T-C01",
+      "source_ids": [
+        "S239",
+        "S238"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01T-C02",
+      "source_ids": [
+        "S239",
+        "S242"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01T-C03",
+      "source_ids": [
+        "S239",
+        "S232"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01T-C04",
+      "source_ids": [
+        "S239",
+        "S232"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01T-C05",
+      "source_ids": [
+        "S232",
+        "S239",
+        "S231"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01T-C06",
+      "source_ids": [
+        "S241",
+        "S242",
+        "S243",
+        "S239"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01T-C07",
+      "source_ids": [
+        "S240",
+        "S233",
+        "S231",
+        "S232"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01T-C08",
+      "source_ids": [
+        "S239",
+        "S238",
+        "S232",
+        "S231"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    }
+  ]
+}

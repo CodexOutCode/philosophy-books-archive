@@ -2126,6 +2126,51 @@
       "read_scope": "Indiana University IUCAT catalogs Ibn Rushd Talkhīṣ al-khaṭābah 1967 Cairo edition edited Muḥammad Salīm Sālim 703 pages; not read the text. Ibn Tumlus editor S232 locates his Rhetoric lines compared with Averroes to the 2002 Aouad 3-vol French/Arabic critical edition and Aristotle Rhetoric I1357b and II1402b; no corresponding Averroes Arabic Rhetoric author prose read this batch.",
       "supports": "A reliable separate Arabic Averroes Rhetoric edition target for following up technical sign syllogism and consequent fallacy, preventing false identification with Poetics.",
       "does_not_support": "No original-language rhetoric parallel explicitly checked or exact passage independent quote; different book from Poetics S231."
+    },
+    {
+      "id": "S239",
+      "type": "Ibn_Rushd_Talkhis_al_Khitaba_original_Arabic_shamela_retypeset",
+      "url": "https://www.arabic-keyboard.info/books/ar/read-book/%D8%AA%D9%84%D8%AE%D9%8A%D8%B5-%D8%A7%D9%84%D8%AE%D8%B7%D8%A7%D8%A8%D8%A9",
+      "access": "AUTHOR_ARABIC_ORIGINAL_LANGUAGE_SELECTED_TEXT_DIRECT_READ_EDITION_UNKNOWN",
+      "read_scope": "Directly read Ibn Rushd Middle Commentary Rhetoric Arabic online text site lines92–108: enthymemes with omitted premise and second/third figure sign; 769–770: rhetorically true enthymeme can be not demonstrative syllogism; 790–795: second-figure sign formally has no strict syllogistic conclusion; 891–894: consequent fallacy mawdi al-lahiq affects audience response. No stable printed page edition metadata or scans on site; NOT the scholarly Aouad2002 edition or 1967 Salim physical book.",
+      "supports": "Actual Averroes author Arabic text behind the sign-syllogism and rhetoric comparison; materially upgrades S238 catalog-only rhetoric and R01-S access blocker, allows scoped Ibn Tumlus fol158 conceptual comparison.",
+      "does_not_support": "Cannot claim verbatim word borrowing from Ibn Tumlus Escorial manuscript, or Aouad2002 printed page line equality; no printed photos and editorial text witness lacks provenance."
+    },
+    {
+      "id": "S240",
+      "type": "Ibn_Sina_Shifa_Poetics_Arabic_original_author_modern_Badawi1953",
+      "url": "https://www.graeco-arabic-studies.org/view/ibnsina.arist.poetica-comm.alshifa-ar2",
+      "access": "DIRECT_AUTHOR_ARABIC_POETICS_SELECTED_PARAGRAPHS",
+      "read_scope": "Directly read al-Shifa Fann al-Shi'r Arabic author text from Graeco-Arabic corpus Badawi1953 pp161–198, web lines25–31 distinction imaginative speech vs meter/prosody; 92–113 ethical/aesthetic mimesis and its psychological effect; 294–320 evaluation of poetic errors. This is Ibn Sina Poetics, not al-Shifa al-Qiyas p66 and not al-Najat logic.",
+      "supports": "Original-language competing earlier intermediary for claims about imagination and logic of poetic discourse, reducing unjustified exclusive attribution to either Ibn Rushd or Ibn Tumlus.",
+      "does_not_support": "Does not independently establish Ibn Tumlus read exact passage; no Avicenna eleventh-century manuscript image or variant collation."
+    },
+    {
+      "id": "S241",
+      "type": "Aristotle_Rhetoric_I_2_original_Greek_digital_edited_text",
+      "url": "https://www.greek-language.gr/digitalResources/ancient_greek/library/browse.html?page=5&text_id=77",
+      "access": "DIRECT_ANCIENT_GREEK_EDITED_RHETORIC_1357A_1357B",
+      "read_scope": "Greek Language Centre primary Greek edited text Rhetoric I.2 around 1357a–1357b, distinction between enthymeme, signs (semeia) and necessary evidence (tekmēria); read Greek passage as displayed web. Does not inspect manuscripts or complete II.24 1401b.",
+      "supports": "Early Greek source for distinction of persuasive signs and strict inference; can form earlier theoretical comparison without assuming all intermediate Arabic translators worked from modern Greek edition.",
+      "does_not_support": "Not medieval Greek manuscript or original Arabic translation; not proof all Ibn Rushd sign doctrine exactly duplicates a specific Greek phrase."
+    },
+    {
+      "id": "S242",
+      "type": "Aristotle_Rhetoric_Roberts_English_Internet_Classics",
+      "url": "https://classics.mit.edu/Aristotle/rhetoric.1.i.html",
+      "access": "DIRECT_TRANSLATION_I_2_EXAMPLES",
+      "read_scope": "W Rhys Roberts old English translation Part2 of Rhetoric I, signs: Socrates just/wise doesn't imply all wise just; rapid breathing does not entail fever; fever as sign of illness more secure. Same author/source family as S241 Greek, not independent historical transmission.",
+      "supports": "Concrete technical English examples of fallible versus stricter sign, useful for differentiating demonstrative invalidity from rhetorical use.",
+      "does_not_support": "Not independent Greek author nor Arabic manuscript, English choices not philologically matched to Ibn Rushd medieval translation."
+    },
+    {
+      "id": "S243",
+      "type": "SEP_Aristotle_Rhetoric_scholar_technical_signs_enthymemes",
+      "url": "https://plato.stanford.edu/entries/aristotle-rhetoric/",
+      "access": "SPECIALIST_SECONDARY_SIGN_AND_PROBABILITY_SECTION_READ",
+      "read_scope": "Stanford Encyclopedia scholar technical discussion on Rhet I.2 1357a32–b14 and Prior Analytics II.27 about argumentative signs and different figures (some rebuttable) read; modern expert support only.",
+      "supports": "Prevents conflating all persuasive signs with valid strict syllogisms and limits anachronistic retrojection of modern truth-table semantics.",
+      "does_not_support": "Not an ancient primary witness, nor proof of exact copies or studentship between Averroes and Ibn Tumlus."
     }
   ]
 }
