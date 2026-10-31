@@ -1,5 +1,9 @@
 # 验收与修订日志
 
+## 2026-10-31 V008专题验收增量：D1校勘成功，D3失败必须明说
+
+新增[原印80页两个不同字词事件＋一个排版事件审计](../05-audit/V008-AA436-PRINT80-TWO-DIFFERENT-EDITION-EVENTS-2026.md)，更新[九条作者异文JSON的V008子项](../01-sources/variant-register.json)、版本政策、初二版异文观察表、访问回归日志与接力文件。**D1原典对照已成功**：1785/1786相同`Maxime`、后期AA`Materie`；真正初/二版差异为80.14`als/aus`，另有80.2–3排版调整。**D3试验失败**：Paderborn1786 Section II PDF 18,941,157B超限，候选Canvas`8079002`及Zoom不可读，BSB和NYPL/IA1785页面不可读；所有版本p80影像状态维持`not_checked`。Biondi2024 PDF仅第一页实际截图，新学术内容不虚称首次发现/完整PDF页图审查。自动化/CI未调用；独立哲学0/7，A2总计8/9、A1 0/9，PR38 Draft不合并。
+
 ## 2026-10-31 验收增量｜4个新1786原印D3，校验器状态同步
 
 新增[逐页实读报告](../05-audit/KG-1786-A2-FOUR-VARIANTS-PRINT-P2-P6-P7-P11-2026.md)，覆盖1786原印p2(新增V001)、p6(V007)、p7(V006)、p11(V002)，真实印页号与PDF零基页码相等，单侧原版Fraktur短语已目视。已将[作者异文表](../01-sources/variant-register.json)更至schema 0.4，A2=8/9、A1=0/9；[离线数据校验器](../05-audit/validate_variant_register.py)与[说明](../05-audit/VARIANT-CHECK.md)一同升级，避免原校验器“仅4项允许”的硬编码误报。作者侧JS直接比对登记中的9项、8项页码、每条短语/单侧scope、A1与独立编辑状态、校验器版本与[连续中文稿](../02-annotations/pilot/KG-P001-AA394-397-CONTIGUOUS-CHINESE-DRAFT-2026.md)的新增译句，**0异常**；未运行完整Python脚本、未执行Actions/CI。A1目标页图仍不可读取、双版D3=FALSE、V008 A2页80仍未检查、哲学独审0/7。其他项目路径没有编辑，PR38 Draft未merge。
