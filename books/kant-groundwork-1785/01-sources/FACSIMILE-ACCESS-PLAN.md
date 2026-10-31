@@ -6,6 +6,10 @@
 
 已直接截图并**肉眼实看**[Paderborn第二版第一部分PDF](https://digital.ub.uni-paderborn.de/download/pdf/8078921.pdf)零起p6/p7，两页图上分别确为原书**印6/7**；p6见`Wissenschaften (die ... zu seyn scheinen)`（复数、括号前无逗号），p7见`wo anders...zweckmäßig`条件与`nicht das einzige und das ganze`。与[AA4:395.36](https://korpora.org/kant/aa04/395.html)及[Orr1785印6 D1](https://groundlaying.appspot.com/html/gms1785_table.html)对照；最新单侧证据**D3-1786-P6/P7**，不改原V003/004/005/009。BSB manifest与IA PDF本轮仍无法取得1785可读原印内页，**A1-D3=false、双版D3=false**。详见[页图审计](../05-audit/P001-1786-PRINT6-7-SCHEINEN-MISOLOGIE-TELEOLOGY-2026.md)。注意Commons中1794原书PDF与1903 AA文件**均不能被当作1785初印**。
 
+## 2026-10-31 单侧A2原印扩大至8/9条异文（不等于1785突破）
+
+本轮再次查看[Paderborn 1786第二版原印第一节PDF](https://digital.ub.uni-paderborn.de/download/pdf/8078921.pdf)零基与印页一致的p2/6/7/11，并直接识读V001/002/006/007原短句，令1786单侧D3从4条升为**8/9**（只有V008原印p80仍未读）。详情[四项检查记录](../05-audit/KG-1786-A2-FOUR-VARIANTS-PRINT-P2-P6-P7-P11-2026.md)。1785 BSB正式manifest直接请求仍不可用、IA原扫描PDF仍被外站重定向拒绝；所以**A1-D3 0/9，双侧对校FALSE**。不可利用馆藏元数据推断初版页图或原版标点。下文旧的受阻记录仍用于追溯历史访问，不代表此时1786第2/6/7/11印页尚未目视。
+
 ## 实际检查的原始馆藏
 
 ### 1785第一版：BSB / Münchener DigitalisierungsZentrum
