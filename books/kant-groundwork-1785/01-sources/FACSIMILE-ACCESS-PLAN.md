@@ -2,6 +2,10 @@
 
 **状态更新（2026-10-28）：已成功取得1786年第二版第一部分的分章PDF，并肉眼检查印页12–17的扫描图像；1785年初版仍未取得可见影像。** 该文献列出可复核的访问路径、优先核验页与工具阻碍；**不能**把“找到Canvas”当作“核实该Canvas里的德文”。
 
+## 2026-10-31 P001版别突破：1786原印p6/p7真实页图，1785初印p6仍缺
+
+已直接截图并**肉眼实看**[Paderborn第二版第一部分PDF](https://digital.ub.uni-paderborn.de/download/pdf/8078921.pdf)零起p6/p7，两页图上分别确为原书**印6/7**；p6见`Wissenschaften (die ... zu seyn scheinen)`（复数、括号前无逗号），p7见`wo anders...zweckmäßig`条件与`nicht das einzige und das ganze`。与[AA4:395.36](https://korpora.org/kant/aa04/395.html)及[Orr1785印6 D1](https://groundlaying.appspot.com/html/gms1785_table.html)对照；最新单侧证据**D3-1786-P6/P7**，不改原V003/004/005/009。BSB manifest与IA PDF本轮仍无法取得1785可读原印内页，**A1-D3=false、双版D3=false**。详见[页图审计](../05-audit/P001-1786-PRINT6-7-SCHEINEN-MISOLOGIE-TELEOLOGY-2026.md)。注意Commons中1794原书PDF与1903 AA文件**均不能被当作1785初印**。
+
 ## 实际检查的原始馆藏
 
 ### 1785第一版：BSB / Münchener DigitalisierungsZentrum
