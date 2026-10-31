@@ -23,6 +23,11 @@
 
 - **K-PRI-43**：[Paderborn 1786原书第一部分PDF](https://digital.ub.uni-paderborn.de/download/pdf/8078921.pdf)零基/原印**第6与7页**已用PDF原生页图直接肉眼核对。p6的`Wissenschaften (die ... zu seyn scheinen)`及**无括号前逗号**是新的**A2-D3证据**，不再只是1786转录；p7可见理性作为实践能力、`wo anders`自然目的论条件与善良意志非唯一全部而是最高善。对应[AA395.35–36](https://korpora.org/kant/aa04/395.html)、[AA396.14–26](https://korpora.org/kant/aa04/396.html)。1785 A1印6仍仅[Orr D1](https://groundlaying.appspot.com/html/gms1785_table.html)有`scheint`及括号前逗号，**未获得A1图像，双版D3=false**。见[页级审计](../05-audit/P001-1786-PRINT6-7-SCHEINEN-MISOLOGIE-TELEOLOGY-2026.md)与[AAE-002](aa-editorial-errata-watchlist-2026.json)。
 
+## 2026-10-31 新原印来源登记｜K-PRI-44：1786四个目标印页实核
+
+- **K-PRI-44**：[Paderborn 1786 第二版第一部分原印影像PDF](https://digital.ub.uni-paderborn.de/download/pdf/8078921.pdf)，现独立目视印页p2、p6、p7、p11的真实Fraktur与印页号；分别可见V-001 `Hochschätzung`、V-002 `ist`、V-006 `Erfüllung eines Zwecks`、V-007 `scheinen`与比较介词位置。馆藏书目[确认为1786「Zweyte Auflage」](https://digital.ub.uni-paderborn.de/eab/content/titleinfo/8074371)。原有p13/14/15/17的V003/004/009/005影像不重算为本次新增；作者版别九项合计**A2-D3=8/9**。证据原页、PDF索引、校勘及译注见[四项专项](../05-audit/KG-1786-A2-FOUR-VARIANTS-PRINT-P2-P6-P7-P11-2026.md)、[机器登记0.4](variant-register.json)。
+- **A1证据仍非原印**：[Orr1785首版转录](https://groundlaying.appspot.com/html/gms1785_table.html)在上述四处提供D1对应；[BSB1785 manifest](https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10926990/manifest)仍无法取得、[NYPL/IA1785 PDF](https://archive.org/download/grundlegungzurm00vorlgoog/grundlegungzurm00vorlgoog.pdf)重定向失败。不得把A2的8/9误称双侧校勘；A1原印**0/9**。无GitHub CI。
+
 ## 主原典与版本定位
 
 ### K-PRI-01｜学院版第四卷目录与可读转录
