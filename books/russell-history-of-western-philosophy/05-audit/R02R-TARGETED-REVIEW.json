@@ -1,0 +1,115 @@
+{
+  "schema_version": "0.1",
+  "batch": "R02-R",
+  "date": "2026-11-01",
+  "r02_claims_before": 27,
+  "r02_claims_after": 27,
+  "new_claims": 0,
+  "source_cards_before": 316,
+  "source_cards_after": 317,
+  "new_source_ids": [
+    "S317"
+  ],
+  "independent_review": false,
+  "russell_1945_print_checked": false,
+  "ancient_manuscript_facsimile_checked": false,
+  "pdf_image_screenshot_verified": false,
+  "pdf_image_screenshot_failure": "web screenshot of Reid 2021 PDF pages indices 0,4,13 returned 403",
+  "github_actions_ci_used": false,
+  "targeted_reviews": [
+    {
+      "id": "R02C-C04",
+      "source_ids": [
+        "S293",
+        "S287",
+        "S317"
+      ],
+      "finding": "VI772c relative pronoun ὧν πέρι follows τῶν ἄλλων νόμων; wide general laws and narrow ritual-context scope remain ambiguous, as argued in Reid2021 pp417–418.",
+      "status": "provisional"
+    },
+    {
+      "id": "R02B-C04",
+      "source_ids": [
+        "S293",
+        "S317"
+      ],
+      "finding": "VI772d formal after-settlement legal change must consult all offices, demos collectively and oracles; all agree; process may not entail individual ballots.",
+      "status": "provisional"
+    },
+    {
+      "id": "R02D-C03",
+      "source_ids": [
+        "S293",
+        "S317"
+      ],
+      "finding": "Masculine participle τὸν κωλύοντα not a positive explicit individual franchise; Bury objector and Horan dissenting group are interpretive English renderings.",
+      "status": "provisional"
+    },
+    {
+      "id": "R02C-C01",
+      "source_ids": [
+        "S291",
+        "S293",
+        "S317"
+      ],
+      "finding": "No sound inference from knowledge recognition to unilateral authority to alter stable law; Reid argues ἐπανορθόω with omissions mostly supplementation, not reversal.",
+      "status": "provisional"
+    },
+    {
+      "id": "R02D-C06",
+      "source_ids": [
+        "S297",
+        "S308",
+        "S310",
+        "S317"
+      ],
+      "finding": "Reid's no unilaterally legislative NC reading is a scholarly position, not definitive settled legal office analysis; SEP and other studies diverge.",
+      "status": "provisional"
+    },
+    {
+      "id": "R02-C06",
+      "source_ids": [
+        "S11",
+        "S291",
+        "S317"
+      ],
+      "finding": "Russell skepticism about expert powers should evaluate stringent institutional amendment and conditional learning; no claim all innovation suppressed or universally allowed.",
+      "status": "provisional"
+    }
+  ],
+  "scope_corrections": [
+    {
+      "id": "R02R-E01",
+      "prior": "R02-C/R02-P",
+      "finding": "Initial lawgiver acknowledged omissions, not necessarily erroneous existing laws; supplementation vs revision separate."
+    },
+    {
+      "id": "R02R-E02",
+      "prior": "R02-Q",
+      "finding": "772c ὧν πέρι wide vs narrow reference remains genuinely open; grammar alone cannot uniquely set scope."
+    },
+    {
+      "id": "R02R-E03",
+      "prior": "R02-Q",
+      "finding": "772d individual veto unsupported as definitive; institutional assembly and official body reading favored by Reid but not decisive."
+    },
+    {
+      "id": "R02R-E04",
+      "prior": "R02-Q",
+      "finding": "Horan 'dissenting group' is a translator choice versus singular Greek participle; not an ancient explicit separate noun."
+    },
+    {
+      "id": "R02R-E05",
+      "prior": "R02-P/R02-Q",
+      "finding": "Klosko2008 and Marquez2011 views cited by Reid are secondary reporting in this project, not new direct full-text access."
+    }
+  ],
+  "unresolved": [
+    "1945/1946 original Russell printing",
+    "ancient Greek manuscript stemma and philological review",
+    "actual personal or institutional veto entitlement and voting",
+    "scope of VI772c as global vs ritual adjacent",
+    "future NC legislative powers: scholarly dispute",
+    "PDF image 403 and non-read full Klosko/Marquez/Morrow texts"
+  ]
+}

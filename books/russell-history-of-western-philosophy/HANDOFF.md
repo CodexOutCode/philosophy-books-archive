@@ -176,3 +176,13 @@ R02-P下一步：对“善”的可辩论与政治修正作程序性检验；区
 本批新增[R02-Q对读正文](02-annotations/R02-q-consent-objection-and-preludes.md)、[发话者/主体矩阵](03-comparisons/R02Q-CONSENT-OBJECTION-MATRIX.md)、[真实阅读日志](05-audit/R02Q-ACCESS-LOG.md)、[六旧卡四范围勘误JSON](05-audit/R02Q-TARGETED-REVIEW.json)，source_cards315→316，R02旧27卡全部provisional不新增；更新TODO/SOURCE-REGISTER/机器可读卡。继续同一PR#41 Draft，未独审/未Russell初印核证，不启用/运行/触发Actions/CI。
 
 下一R02-R只需围绕 **Laws VI772c 的“ὧν πέρι”回指范围与772d“τὸν κωλύοντα”资格** 开展独立语言学/法学对照，检是否有直接反例；同时关注立法前言在实际法律纠错上的地位，避免把教育当投票。
+
+## R02-R｜VI772c–d范围与否决身份的真实完整论文对辩（2026-11-01）
+
+在R02-Q后，真正逐词回读Burnet电子希腊文、Bury和David Horan不同英语译法：772c **τῶν ἄλλων νόμων / ὧν πέρι** 宽读包括原立法者其他法与刚固定的全部法，窄读看祭祀、歌舞和婚恋教育细则近邻，**两种范围不能靠语法完全定案**。772d **πάντα τὸν δῆμον**是“人民整体”的集合名词，**τὸν κωλύοντα**是阳性单数名词化“阻止者”；不能因为Bury写objector就宣布每人一票，也不能因为Horan写dissenting group就宣布希腊文已经明说某固定群体。两译不同应在中文校译中显式分出原文/译者解释。
+
+新增**S317 Jeremy Reid2021《Changing the Laws of the Laws》**，正式*Ancient Philosophy*41(2):413–441，PhilPapers完整出版PDF文字可直接读取，实读原刊417–421针对两个争点、423–427补法/修法的词汇区分、428–437关于创新/夜间议事会、437–440规范结论等。**PDF截图页0/4/13均返回403，没做成功图片核对**。Reid倾向人民作为大会整体、机构同意/反对程序而非每人个人veto，但承认具体投票/身份和范围不确定；并区分769/772 **ἐπανορθόω在“遗漏”语境中补全**与**κινεῖν变动旧法**。对其读法的反论在SEP2026 §6.4（旧S287）、Verlinsky2016 S308/Gold2022 S310等仍开放，不能宣学术已结案；Reid转述Klosko2008/Marquez2011不等于本项目直接读其全文。
+
+新增[论证正文](02-annotations/R02-r-scope-veto-and-law-supplementation.md)、[字句/主体矩阵](03-comparisons/R02R-SCOPE-VETO-SUPPLEMENT-MATRIX.md)、[访读和失败日志](05-audit/R02R-ACCESS-LOG.md)、[六旧卡五条限缩JSON](05-audit/R02R-TARGETED-REVIEW.json)；更新来源S317/source_cards316→317、总登记、TODO。R02旧27张仍全provisional；Russell1945/1946初印、希腊历史抄本、独立学术审稿缺。原PR#41仍Draft、不Ready/不合并、不运行/触发Actions/CI。
+
+下一R02-S：逐一检Reid与SEP/Verlinsky/Gold对于法典可修性、共同体权力与独立问责的**真实文本分歧**，并对照IX859c、XII951c/968c不同机构权能；不要回到只有目录的论文刷卡。
