@@ -3279,6 +3279,141 @@
         "KCPR-076"
       ],
       "revision_trigger": "D44 对照 A 版第三类比与独立许可 R*，核历史印页图像。"
+    },
+    {
+      "id": "P-D44-01",
+      "kind": "PREMISE",
+      "label": "A211原理同时实体共同性 vs B256原理空间中可知觉同时的互惠限制",
+      "version": "A+B",
+      "anchors": [
+        "AA IV141:10–11; AA III180:23–26"
+      ],
+      "status": "text_checked",
+      "evidence_type": "T",
+      "rationale": "原典转录、现代二手有限片段、研究者反模型分层；未经独立验收和原印扫描。",
+      "source_refs": [
+        "KCPR-081",
+        "KCPR-080"
+      ],
+      "revision_trigger": "D45 第三类比互惠因果的先验排他性审计。"
+    },
+    {
+      "id": "P-D44-02",
+      "kind": "PREMISE",
+      "label": "B256–258 比 A 新增月地交替观察/时间不可知觉/想象力不推出对象客观共时的证明开头",
+      "version": "B",
+      "anchors": [
+        "AA III180:29–181:23"
+      ],
+      "status": "text_checked",
+      "evidence_type": "T",
+      "rationale": "原典转录、现代二手有限片段、研究者反模型分层；未经独立验收和原印扫描。",
+      "source_refs": [
+        "KCPR-080",
+        "KCPR-081"
+      ],
+      "revision_trigger": "D45 第三类比互惠因果的先验排他性审计。"
+    },
+    {
+      "id": "P-D44-03",
+      "kind": "PREMISE",
+      "label": "A211–213/B258–260 共有隔绝实体与双向因果决定时间位置的证明主干",
+      "version": "A+B",
+      "anchors": [
+        "AA IV141–142; AA III181–182"
+      ],
+      "status": "text_checked",
+      "evidence_type": "T",
+      "rationale": "原典转录、现代二手有限片段、研究者反模型分层；未经独立验收和原印扫描。",
+      "source_refs": [
+        "KCPR-081",
+        "KCPR-080"
+      ],
+      "revision_trigger": "D45 第三类比互惠因果的先验排他性审计。"
+    },
+    {
+      "id": "P-D44-04",
+      "kind": "PREMISE",
+      "label": "A/B 均区分 communio 与 commercium 并以光/间接联系为例",
+      "version": "A+B",
+      "anchors": [
+        "AA IV142:15–37; AA III182–183"
+      ],
+      "status": "text_checked",
+      "evidence_type": "T",
+      "rationale": "原典转录、现代二手有限片段、研究者反模型分层；未经独立验收和原印扫描。",
+      "source_refs": [
+        "KCPR-081",
+        "KCPR-080"
+      ],
+      "revision_trigger": "D45 第三类比互惠因果的先验排他性审计。"
+    },
+    {
+      "id": "O-D44-01",
+      "kind": "OBJECTION",
+      "label": "CM44-LAG 两向因果链不意味着对应的每个具体状态变化同刻；不反驳实体共在",
+      "version": "researcher",
+      "anchors": [
+        "D44 §三"
+      ],
+      "status": "logical_model_only",
+      "evidence_type": "I",
+      "rationale": "原典转录、现代二手有限片段、研究者反模型分层；未经独立验收和原印扫描。",
+      "source_refs": [
+        "KCPR-080",
+        "KCPR-082"
+      ],
+      "revision_trigger": "D45 第三类比互惠因果的先验排他性审计。"
+    },
+    {
+      "id": "O-D44-02",
+      "kind": "OBJECTION",
+      "label": "对象时间位置必须由互惠因果唯一决定的许可证仍待独立论证（N3-EX）",
+      "version": "researcher",
+      "anchors": [
+        "D44 §二"
+      ],
+      "status": "open",
+      "evidence_type": "I",
+      "rationale": "原典转录、现代二手有限片段、研究者反模型分层；未经独立验收和原印扫描。",
+      "source_refs": [
+        "KCPR-081",
+        "KCPR-080"
+      ],
+      "revision_trigger": "D45 第三类比互惠因果的先验排他性审计。"
+    },
+    {
+      "id": "S-D44-01",
+      "kind": "SOURCE",
+      "label": "Watkins 2010 Cambridge 摘要与第三方 pp164–167 局部章节支持两条证明路径的现代解释",
+      "version": "secondary",
+      "anchors": [
+        "Watkins 2010 pp164–167"
+      ],
+      "status": "bounded_excerpt",
+      "evidence_type": "E",
+      "rationale": "原典转录、现代二手有限片段、研究者反模型分层；未经独立验收和原印扫描。",
+      "source_refs": [
+        "KCPR-082"
+      ],
+      "revision_trigger": "D45 第三类比互惠因果的先验排他性审计。"
+    },
+    {
+      "id": "Q-D44-01",
+      "kind": "OPEN_QUESTION",
+      "label": "R*：何种不以 P1/P2/P3 当前争论结论为前提的经验共时测定许可成立？",
+      "version": "researcher",
+      "anchors": [
+        "D44 §二–五"
+      ],
+      "status": "open",
+      "evidence_type": "I",
+      "rationale": "原典转录、现代二手有限片段、研究者反模型分层；未经独立验收和原印扫描。",
+      "source_refs": [
+        "KCPR-081",
+        "KCPR-080"
+      ],
+      "revision_trigger": "D45 第三类比互惠因果的先验排他性审计。"
     }
   ],
   "edges": [
@@ -6617,6 +6752,156 @@
         "唯一时间标准必然排除一切复数经验实体"
       ],
       "revision_trigger": "D44 第一/三类比非循环对读、原印页图和独立审查。"
+    },
+    {
+      "id": "I-D44-E01",
+      "from": "P-D44-01",
+      "to": "Q-D43-02",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "A+B+researcher",
+      "anchor": "AA IV141–143; AA III180–183; Watkins 2010 p164–167",
+      "warrant": "解释图谱不构成独立哲学证明，时间/状态共时/实体同一严格分开。",
+      "alternatives": [
+        "双向因果导致每次对应变化都同刻",
+        "版本差异自动证明因果唯一性"
+      ],
+      "revision_trigger": "D45 更强反例/非循环桥核验。"
+    },
+    {
+      "id": "I-D44-E02",
+      "from": "P-D44-02",
+      "to": "P-D43-01",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "A+B+researcher",
+      "anchor": "AA IV141–143; AA III180–183; Watkins 2010 p164–167",
+      "warrant": "解释图谱不构成独立哲学证明，时间/状态共时/实体同一严格分开。",
+      "alternatives": [
+        "双向因果导致每次对应变化都同刻",
+        "版本差异自动证明因果唯一性"
+      ],
+      "revision_trigger": "D45 更强反例/非循环桥核验。"
+    },
+    {
+      "id": "I-D44-E03",
+      "from": "P-D44-03",
+      "to": "Q-D43-01",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "A+B+researcher",
+      "anchor": "AA IV141–143; AA III180–183; Watkins 2010 p164–167",
+      "warrant": "解释图谱不构成独立哲学证明，时间/状态共时/实体同一严格分开。",
+      "alternatives": [
+        "双向因果导致每次对应变化都同刻",
+        "版本差异自动证明因果唯一性"
+      ],
+      "revision_trigger": "D45 更强反例/非循环桥核验。"
+    },
+    {
+      "id": "I-D44-E04",
+      "from": "P-D44-04",
+      "to": "O-D43-02",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "A+B+researcher",
+      "anchor": "AA IV141–143; AA III180–183; Watkins 2010 p164–167",
+      "warrant": "解释图谱不构成独立哲学证明，时间/状态共时/实体同一严格分开。",
+      "alternatives": [
+        "双向因果导致每次对应变化都同刻",
+        "版本差异自动证明因果唯一性"
+      ],
+      "revision_trigger": "D45 更强反例/非循环桥核验。"
+    },
+    {
+      "id": "I-D44-E05",
+      "from": "O-D44-01",
+      "to": "Q-D44-01",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "A+B+researcher",
+      "anchor": "AA IV141–143; AA III180–183; Watkins 2010 p164–167",
+      "warrant": "解释图谱不构成独立哲学证明，时间/状态共时/实体同一严格分开。",
+      "alternatives": [
+        "双向因果导致每次对应变化都同刻",
+        "版本差异自动证明因果唯一性"
+      ],
+      "revision_trigger": "D45 更强反例/非循环桥核验。"
+    },
+    {
+      "id": "I-D44-E06",
+      "from": "O-D44-02",
+      "to": "Q-D44-01",
+      "relation": "SUPPORTS",
+      "status": "open",
+      "version_scope": "A+B+researcher",
+      "anchor": "AA IV141–143; AA III180–183; Watkins 2010 p164–167",
+      "warrant": "解释图谱不构成独立哲学证明，时间/状态共时/实体同一严格分开。",
+      "alternatives": [
+        "双向因果导致每次对应变化都同刻",
+        "版本差异自动证明因果唯一性"
+      ],
+      "revision_trigger": "D45 更强反例/非循环桥核验。"
+    },
+    {
+      "id": "I-D44-E07",
+      "from": "S-D44-01",
+      "to": "O-D44-01",
+      "relation": "INTERPRETS",
+      "status": "open",
+      "version_scope": "A+B+researcher",
+      "anchor": "AA IV141–143; AA III180–183; Watkins 2010 p164–167",
+      "warrant": "解释图谱不构成独立哲学证明，时间/状态共时/实体同一严格分开。",
+      "alternatives": [
+        "双向因果导致每次对应变化都同刻",
+        "版本差异自动证明因果唯一性"
+      ],
+      "revision_trigger": "D45 更强反例/非循环桥核验。"
+    },
+    {
+      "id": "I-D44-E08",
+      "from": "P-D44-03",
+      "to": "O-D44-02",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "A+B+researcher",
+      "anchor": "AA IV141–143; AA III180–183; Watkins 2010 p164–167",
+      "warrant": "解释图谱不构成独立哲学证明，时间/状态共时/实体同一严格分开。",
+      "alternatives": [
+        "双向因果导致每次对应变化都同刻",
+        "版本差异自动证明因果唯一性"
+      ],
+      "revision_trigger": "D45 更强反例/非循环桥核验。"
+    },
+    {
+      "id": "I-D44-E09",
+      "from": "Q-D44-01",
+      "to": "Q-D43-01",
+      "relation": "DEPENDS_ON",
+      "status": "open",
+      "version_scope": "A+B+researcher",
+      "anchor": "AA IV141–143; AA III180–183; Watkins 2010 p164–167",
+      "warrant": "解释图谱不构成独立哲学证明，时间/状态共时/实体同一严格分开。",
+      "alternatives": [
+        "双向因果导致每次对应变化都同刻",
+        "版本差异自动证明因果唯一性"
+      ],
+      "revision_trigger": "D45 更强反例/非循环桥核验。"
+    },
+    {
+      "id": "I-D44-E10",
+      "from": "P-D44-02",
+      "to": "I-D43-01",
+      "relation": "SUPPORTS",
+      "status": "open",
+      "version_scope": "A+B+researcher",
+      "anchor": "AA IV141–143; AA III180–183; Watkins 2010 p164–167",
+      "warrant": "解释图谱不构成独立哲学证明，时间/状态共时/实体同一严格分开。",
+      "alternatives": [
+        "双向因果导致每次对应变化都同刻",
+        "版本差异自动证明因果唯一性"
+      ],
+      "revision_trigger": "D45 更强反例/非循环桥核验。"
     }
   ]
 }
