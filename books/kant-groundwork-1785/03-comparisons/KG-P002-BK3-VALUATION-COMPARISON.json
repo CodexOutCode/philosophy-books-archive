@@ -1069,5 +1069,67 @@
     ],
     "independent_status": "0/7",
     "edition_status": "D1 digital contexts; no new 1785 original images or V008 p80 side-by-side"
+  },
+  "AA439_permissibility_non_equivalence_2026": {
+    "status": "AUTHOR_SIDE_CONTEXTUAL_CROSS_CHECK_NOT_INDEPENDENT_APPROVAL",
+    "passage": "AA 4:439.24–34",
+    "source": "https://korpora.org/kant/aa04/439.html",
+    "secondary_AA_only": true,
+    "original_print_1785_D3": false,
+    "original_print_1786_D3": false,
+    "translation": "books/kant-groundwork-1785/02-annotations/AA437-439-GOOD-WILL-TO-KINGDOM-AUTONOMY-DUTY-VERSIONED-2026.md",
+    "audit": "books/kant-groundwork-1785/05-audit/AA438-439-DENN-DEM-KINGDOM-PERMISSIBILITY-VALIDITY-AUDIT-2026.md",
+    "distinctions": [
+      {
+        "predicate": "C",
+        "meaning": "Action can coexist with autonomy: erlaubt/permitted",
+        "scope": "normative permission, not observable moral motive"
+      },
+      {
+        "predicate": "D",
+        "meaning": "Subject acted aus Pflicht / duty genuinely operated as determining reason",
+        "scope": "motivation, not guaranteed by C"
+      },
+      {
+        "predicate": "W",
+        "meaning": "Strict moral worth of this action",
+        "scope": "requires separate value-transmission theory and C/D conditions"
+      },
+      {
+        "predicate": "H",
+        "meaning": "Holy will necessarily consonant with autonomy",
+        "scope": "not same as ordinary will under obligation"
+      },
+      {
+        "predicate": "O",
+        "meaning": "Verbindlichkeit for non-holy wills (moral necessitation)",
+        "scope": "distinct from general normative law of holy will"
+      },
+      {
+        "predicate": "P",
+        "meaning": "Pflicht as objective necessity of action aus Verbindlichkeit",
+        "scope": "not same as empirical certainty of the subject's motives"
+      }
+    ],
+    "forbidden_inferences": [
+      "C⇒D",
+      "C⇒W",
+      "H⇒HAS_NO_MORAL_LAW",
+      "OTHER_PEOPLE_NONCOMPLIANCE⇒MORAL_LAW_INVALID"
+    ],
+    "important_nonclaim": "Kahn secondary-duty account versus Herman/Bader historical construal remains open; AA439 by itself does not settle whether a genuine secondary moral veto confers strict W.",
+    "only_append_context": true,
+    "unchanged_pilot_AA": "4:397–400",
+    "independent_philosophy_validations": "0/7",
+    "first_second_edition_connector_D1": {
+      "id": "X-438-DENN-DEM",
+      "original_print_page": "83.23",
+      "AA": "4:438.18",
+      "reading_1785": "Dennoch",
+      "reading_1786": "Demnach",
+      "D3_first": false,
+      "D3_second": false,
+      "registry": "books/kant-groundwork-1785/01-sources/ADJACENT-SECOND-SECTION-EDITION-LOCI-2026.json"
+    }
   }
 }
