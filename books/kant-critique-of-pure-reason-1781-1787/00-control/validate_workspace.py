@@ -52,6 +52,7 @@ CHECKED_CSVS = (
     "d47-mfns-premise-import-ledger.csv",
     "d48-matter-quantification-proof-ledger.csv",
     "d49-weighing-inner-sense-quantum-ledger.csv",
+    "d50-a-b-mass-balance-bridge-ledger.csv",
 )
 GRAPH = ROOT / "04-visuals" / "pilot-b-d8-argument-map.json"
 TODO = ROOT / "00-control" / "TODO.md"

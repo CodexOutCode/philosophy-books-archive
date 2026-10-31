@@ -3975,6 +3975,139 @@
         "KCPR-090"
       ],
       "revision_trigger": "D50 检称重比例律与B224物质/内感官论域。"
+    },
+    {
+      "id": "P-D50-01",
+      "kind": "PREMISE",
+      "label": "1781 A182 原理句仅持存/可变规定，未写 Quantum；A185 焚木烟灰重量例证已明物质不灭",
+      "version": "A",
+      "anchors": [
+        "A182–186"
+      ],
+      "status": "text_or_reconstruction_checked",
+      "evidence_type": "T",
+      "rationale": "A/B原典学术转录与Friedman有界公开编辑导论(页图真实目视)及研究者逻辑模型分层；非历史原印影像/专家独立验收。",
+      "source_refs": [
+        "KCPR-091"
+      ],
+      "revision_trigger": "D51 A版烟灰开放系统与B278外在对象经验凭据、校准的有效性。"
+    },
+    {
+      "id": "P-D50-02",
+      "kind": "PREMISE",
+      "label": "1787 B224 原理句明写实体 Quantum 自然中不增减，而AA III162从存在不变推量不变仍缺可加测量桥",
+      "version": "B",
+      "anchors": [
+        "B224/AA III162"
+      ],
+      "status": "text_or_reconstruction_checked",
+      "evidence_type": "T",
+      "rationale": "A/B原典学术转录与Friedman有界公开编辑导论(页图真实目视)及研究者逻辑模型分层；非历史原印影像/专家独立验收。",
+      "source_refs": [
+        "KCPR-072"
+      ],
+      "revision_trigger": "D51 A版烟灰开放系统与B278外在对象经验凭据、校准的有效性。"
+    },
+    {
+      "id": "P-D50-03",
+      "kind": "PREMISE",
+      "label": "B277–278 外在持存物质而非仅想我可提供内时间决定的经验对应直观",
+      "version": "B",
+      "anchors": [
+        "B277–278"
+      ],
+      "status": "text_or_reconstruction_checked",
+      "evidence_type": "T",
+      "rationale": "A/B原典学术转录与Friedman有界公开编辑导论(页图真实目视)及研究者逻辑模型分层；非历史原印影像/专家独立验收。",
+      "source_refs": [
+        "KCPR-093"
+      ],
+      "revision_trigger": "D51 A版烟灰开放系统与B278外在对象经验凭据、校准的有效性。"
+    },
+    {
+      "id": "P-D50-04",
+      "kind": "PREMISE",
+      "label": "B291–294 要实体/因果/共同性/量范畴经外直观获得经验呈现，再将大小范畴用于内感官",
+      "version": "B",
+      "anchors": [
+        "B291–294"
+      ],
+      "status": "text_or_reconstruction_checked",
+      "evidence_type": "T",
+      "rationale": "A/B原典学术转录与Friedman有界公开编辑导论(页图真实目视)及研究者逻辑模型分层；非历史原印影像/专家独立验收。",
+      "source_refs": [
+        "KCPR-093"
+      ],
+      "revision_trigger": "D51 A版烟灰开放系统与B278外在对象经验凭据、校准的有效性。"
+    },
+    {
+      "id": "S-D50-01",
+      "kind": "SOURCE",
+      "label": "Friedman2004 Cambridge导论xx–xxi原PDF页面已目视，重构Galileo落体律+等重力+动量变化的天平量尺桥",
+      "version": "secondary",
+      "anchors": [
+        "Friedman2004 xix–xxi"
+      ],
+      "status": "text_or_reconstruction_checked",
+      "evidence_type": "E",
+      "rationale": "A/B原典学术转录与Friedman有界公开编辑导论(页图真实目视)及研究者逻辑模型分层；非历史原印影像/专家独立验收。",
+      "source_refs": [
+        "KCPR-092"
+      ],
+      "revision_trigger": "D51 A版烟灰开放系统与B278外在对象经验凭据、校准的有效性。"
+    },
+    {
+      "id": "O-D50-01",
+      "kind": "OBJECTION",
+      "label": "CM50-BAL：等称重可由不同质量配不等环境系数构成，天平经验比较必须有同条件/校准",
+      "version": "researcher",
+      "anchors": [
+        "D50 §3"
+      ],
+      "status": "text_or_reconstruction_checked",
+      "evidence_type": "I",
+      "rationale": "A/B原典学术转录与Friedman有界公开编辑导论(页图真实目视)及研究者逻辑模型分层；非历史原印影像/专家独立验收。",
+      "source_refs": [
+        "KCPR-087",
+        "KCPR-092"
+      ],
+      "revision_trigger": "D51 A版烟灰开放系统与B278外在对象经验凭据、校准的有效性。"
+    },
+    {
+      "id": "I-D50-01",
+      "kind": "INTERPRETATION",
+      "label": "P50-E/U/I/Q: 变化须有持存、统一时间、同一经验实体、特定总量可加守恒是四个不同证明层",
+      "version": "researcher",
+      "anchors": [
+        "D50 §1–2"
+      ],
+      "status": "text_or_reconstruction_checked",
+      "evidence_type": "I",
+      "rationale": "A/B原典学术转录与Friedman有界公开编辑导论(页图真实目视)及研究者逻辑模型分层；非历史原印影像/专家独立验收。",
+      "source_refs": [
+        "KCPR-091",
+        "KCPR-072",
+        "KCPR-093"
+      ],
+      "revision_trigger": "D51 A版烟灰开放系统与B278外在对象经验凭据、校准的有效性。"
+    },
+    {
+      "id": "Q-D50-01",
+      "kind": "OPEN_QUESTION",
+      "label": "M50 物质量量尺定义/外部条件/加速度校准/动量传递/现象论域如何非循环依赖并允许内感官运用？",
+      "version": "researcher",
+      "anchors": [
+        "D50 §3–5"
+      ],
+      "status": "open",
+      "evidence_type": "I",
+      "rationale": "A/B原典学术转录与Friedman有界公开编辑导论(页图真实目视)及研究者逻辑模型分层；非历史原印影像/专家独立验收。",
+      "source_refs": [
+        "KCPR-092",
+        "KCPR-093",
+        "KCPR-087"
+      ],
+      "revision_trigger": "D51 A版烟灰开放系统与B278外在对象经验凭据、校准的有效性。"
     }
   ],
   "edges": [
@@ -8149,6 +8282,166 @@
         "意识程度衰弱即可证灵魂真实灭失"
       ],
       "revision_trigger": "D50 正向许可证与独立验收"
+    },
+    {
+      "id": "I-D50-E01",
+      "from": "P-D50-01",
+      "to": "P-D50-02",
+      "relation": "CONTRASTS",
+      "status": "open",
+      "version_scope": "A1781+B1787+MFNS1786+secondary",
+      "anchor": "A182–186; B224/B278/B291–294; Cambridge Friedman2004 xx–xxi",
+      "warrant": "版本差异与经验呈现/量尺条件是有限文本证据和研究者假设，哲学排他性并未独立证立。",
+      "alternatives": [
+        "B首次提到任何物质守恒",
+        "A已证明所有可测量Q先天守恒",
+        "Galileo律由康德AA IV541明文提出"
+      ],
+      "revision_trigger": "D51 对版别、外直观与经验度量独立检验。"
+    },
+    {
+      "id": "I-D50-E02",
+      "from": "P-D50-02",
+      "to": "I-D50-01",
+      "relation": "SUPPORTS",
+      "status": "open",
+      "version_scope": "A1781+B1787+MFNS1786+secondary",
+      "anchor": "A182–186; B224/B278/B291–294; Cambridge Friedman2004 xx–xxi",
+      "warrant": "版本差异与经验呈现/量尺条件是有限文本证据和研究者假设，哲学排他性并未独立证立。",
+      "alternatives": [
+        "B首次提到任何物质守恒",
+        "A已证明所有可测量Q先天守恒",
+        "Galileo律由康德AA IV541明文提出"
+      ],
+      "revision_trigger": "D51 对版别、外直观与经验度量独立检验。"
+    },
+    {
+      "id": "I-D50-E03",
+      "from": "P-D50-03",
+      "to": "I-D50-01",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "A1781+B1787+MFNS1786+secondary",
+      "anchor": "A182–186; B224/B278/B291–294; Cambridge Friedman2004 xx–xxi",
+      "warrant": "版本差异与经验呈现/量尺条件是有限文本证据和研究者假设，哲学排他性并未独立证立。",
+      "alternatives": [
+        "B首次提到任何物质守恒",
+        "A已证明所有可测量Q先天守恒",
+        "Galileo律由康德AA IV541明文提出"
+      ],
+      "revision_trigger": "D51 对版别、外直观与经验度量独立检验。"
+    },
+    {
+      "id": "I-D50-E04",
+      "from": "P-D50-04",
+      "to": "I-D50-01",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "A1781+B1787+MFNS1786+secondary",
+      "anchor": "A182–186; B224/B278/B291–294; Cambridge Friedman2004 xx–xxi",
+      "warrant": "版本差异与经验呈现/量尺条件是有限文本证据和研究者假设，哲学排他性并未独立证立。",
+      "alternatives": [
+        "B首次提到任何物质守恒",
+        "A已证明所有可测量Q先天守恒",
+        "Galileo律由康德AA IV541明文提出"
+      ],
+      "revision_trigger": "D51 对版别、外直观与经验度量独立检验。"
+    },
+    {
+      "id": "I-D50-E05",
+      "from": "S-D50-01",
+      "to": "Q-D50-01",
+      "relation": "INTERPRETS",
+      "status": "open",
+      "version_scope": "A1781+B1787+MFNS1786+secondary",
+      "anchor": "A182–186; B224/B278/B291–294; Cambridge Friedman2004 xx–xxi",
+      "warrant": "版本差异与经验呈现/量尺条件是有限文本证据和研究者假设，哲学排他性并未独立证立。",
+      "alternatives": [
+        "B首次提到任何物质守恒",
+        "A已证明所有可测量Q先天守恒",
+        "Galileo律由康德AA IV541明文提出"
+      ],
+      "revision_trigger": "D51 对版别、外直观与经验度量独立检验。"
+    },
+    {
+      "id": "I-D50-E06",
+      "from": "O-D50-01",
+      "to": "Q-D50-01",
+      "relation": "SUPPORTS",
+      "status": "open",
+      "version_scope": "A1781+B1787+MFNS1786+secondary",
+      "anchor": "A182–186; B224/B278/B291–294; Cambridge Friedman2004 xx–xxi",
+      "warrant": "版本差异与经验呈现/量尺条件是有限文本证据和研究者假设，哲学排他性并未独立证立。",
+      "alternatives": [
+        "B首次提到任何物质守恒",
+        "A已证明所有可测量Q先天守恒",
+        "Galileo律由康德AA IV541明文提出"
+      ],
+      "revision_trigger": "D51 对版别、外直观与经验度量独立检验。"
+    },
+    {
+      "id": "I-D50-E07",
+      "from": "P-D50-04",
+      "to": "Q-D49-01",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "A1781+B1787+MFNS1786+secondary",
+      "anchor": "A182–186; B224/B278/B291–294; Cambridge Friedman2004 xx–xxi",
+      "warrant": "版本差异与经验呈现/量尺条件是有限文本证据和研究者假设，哲学排他性并未独立证立。",
+      "alternatives": [
+        "B首次提到任何物质守恒",
+        "A已证明所有可测量Q先天守恒",
+        "Galileo律由康德AA IV541明文提出"
+      ],
+      "revision_trigger": "D51 对版别、外直观与经验度量独立检验。"
+    },
+    {
+      "id": "I-D50-E08",
+      "from": "P-D50-02",
+      "to": "Q-D48-01",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "A1781+B1787+MFNS1786+secondary",
+      "anchor": "A182–186; B224/B278/B291–294; Cambridge Friedman2004 xx–xxi",
+      "warrant": "版本差异与经验呈现/量尺条件是有限文本证据和研究者假设，哲学排他性并未独立证立。",
+      "alternatives": [
+        "B首次提到任何物质守恒",
+        "A已证明所有可测量Q先天守恒",
+        "Galileo律由康德AA IV541明文提出"
+      ],
+      "revision_trigger": "D51 对版别、外直观与经验度量独立检验。"
+    },
+    {
+      "id": "I-D50-E09",
+      "from": "I-D50-01",
+      "to": "Q-D42-02",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "A1781+B1787+MFNS1786+secondary",
+      "anchor": "A182–186; B224/B278/B291–294; Cambridge Friedman2004 xx–xxi",
+      "warrant": "版本差异与经验呈现/量尺条件是有限文本证据和研究者假设，哲学排他性并未独立证立。",
+      "alternatives": [
+        "B首次提到任何物质守恒",
+        "A已证明所有可测量Q先天守恒",
+        "Galileo律由康德AA IV541明文提出"
+      ],
+      "revision_trigger": "D51 对版别、外直观与经验度量独立检验。"
+    },
+    {
+      "id": "I-D50-E10",
+      "from": "P-D50-03",
+      "to": "Q-D41-01",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "A1781+B1787+MFNS1786+secondary",
+      "anchor": "A182–186; B224/B278/B291–294; Cambridge Friedman2004 xx–xxi",
+      "warrant": "版本差异与经验呈现/量尺条件是有限文本证据和研究者假设，哲学排他性并未独立证立。",
+      "alternatives": [
+        "B首次提到任何物质守恒",
+        "A已证明所有可测量Q先天守恒",
+        "Galileo律由康德AA IV541明文提出"
+      ],
+      "revision_trigger": "D51 对版别、外直观与经验度量独立检验。"
     }
   ]
 }
