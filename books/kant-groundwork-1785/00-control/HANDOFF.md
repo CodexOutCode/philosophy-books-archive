@@ -1,5 +1,9 @@
 # 接手说明｜当前阶段
 
+## 2026-10-31 最新接力｜AA437.05–439.34全文候选、X-438-DENN-DEM、许可≠义务的层次
+
+上一稿AA436–437三公式已实补后文：[AA437.05–439.34连续候选中文译稿](../02-annotations/AA437-439-GOOD-WILL-TO-KINGDOM-AUTONOMY-DUTY-VERSIONED-2026.md)（多个跨AA页句子不任意截断），[版别与哲学审计](../05-audit/AA438-439-DENN-DEM-KINGDOM-PERMISSIBILITY-VALIDITY-AUDIT-2026.md)。**全新p83.23连接词A1`Dennoch`=然而、A2`Demnach`=因此**为[Orr diff#117](https://groundlaying.appspot.com/html/diffNotes.html)的数字D1，拆出[独立X-438证据JSON](../01-sources/ADJACENT-SECOND-SECTION-EDITION-LOCI-2026.json)，不污染原V008仅p80的多种差异，也不新增V010。AA4:438–439实际论述：可能目的王国/现实人人合作/法则无条件有效三层不可混；AA439.24–34许可`erlaubt`不能自动决定单次行动`aus Pflicht`与严格道德价值W，圣洁意志不需受非圣洁意志特有的道德强制不等于免于法则。原KG-P002 JSON**只加上下文metadata，案例未改**。前稿`Eingang verschaffen`译义已从“领会”精修到“更容易深入人心、得到接受”。本轮Paderborn第二节PDF超限、Canvas不可达，容器DNS不可解析，**p80和p83均没见两版原印页图，V008证据未升D3，原9条A2-D3=8/9、A1=0/9**；首轮AA393–400/U01结构不变、独立哲学0/7。PR38 Draft、不merge/Ready、不Actions/CI。
+
 ## 2026-10-31 最新接力｜V008 AA436–437正文＋原印p80脚注正式落到中文工作稿
 
 已提交[AA4:436.08–437.04连续候选译文及p80脚注](../02-annotations/AA436-437-V008-THREE-FORMULAE-VERSIONED-CHINESE-CONTINUOUS-2026.md)，覆盖三种公式的同一法则定位、形式/目的限制/完全规定、单位复多总体性、**严格判准一般公式优先**及帮助同一行为被理解的三式辅助用途；脚注译出**自然目的论用于理论解释现存自然、道德作为实践理念实现尚未存在但可能的目的王国**。原印Orr1785 D1的`Maxime`及`als`、1786 D1的`Maxime`及`aus`与AA`Materie`分表，不抹平疑难；源[原V008报告](../05-audit/V008-AA436-PRINT80-TWO-DIFFERENT-EDITION-EVENTS-2026.md)已回链，O1-V008 JSON补7项对应证据锚。新发现[Ghent University藏1785初版Google Books ID f3MPAAAAQAAJ](https://books.google.com/books?id=f3MPAAAAQAAJ)（书目D0、**目标原印p80页图没有成功查看**），加入[访问计划](../01-sources/FACSIMILE-ACCESS-PLAN.md)和[来源登记](../01-sources/SOURCE-REGISTER.md)。Paderborn1786 Canvas8079002/单页PDF/JPG依然无法读到像素，**V008两侧D3=false，8/9 A2、0/9 A1全局不变**。注意本轮是**跨部分研究附页**，不是把AA436–437并入AA393–400主样本；哲学独立审查0/7，PR38 Draft不merge、不Ready，Actions/CI禁止。下一步优先实际图证或以源字句反向审查汉译，勿增加空泛流程。
