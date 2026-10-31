@@ -3034,6 +3034,138 @@
         "KCPR-076"
       ],
       "revision_trigger": "D42 一时间回应和实体量化进一步压力测试。"
+    },
+    {
+      "id": "P-D42-01",
+      "kind": "PREMISE",
+      "label": "康德 A188–189/B231–232：实体的生灭会损及一个经验时间；在 AA III 160–161《经验类比》是规制性规则",
+      "version": "A+B",
+      "anchors": [
+        "A188–189; AA III 160–161;166"
+      ],
+      "status": "primary_transcription_checked",
+      "evidence_type": "T",
+      "rationale": "现代论文的全文文本已读但 PDF 页面截图 403；哲学推论充分性与一手历史印影仍待验收。",
+      "source_refs": [
+        "KCPR-072",
+        "KCPR-079"
+      ],
+      "revision_trigger": "D43 独立竞争解释、经验时间标准许可证及 B Quantum 审计。"
+    },
+    {
+      "id": "S-D42-01",
+      "kind": "SOURCE",
+      "label": "Landy 2014 正式全文可提取文字读至注释：唯一终极时间标准、米尺类比、元层规制性唯一实体解释",
+      "version": "secondary",
+      "anchors": [
+        "Landy 2014 pp.331–345"
+      ],
+      "status": "full_pdf_text_read_image_403",
+      "evidence_type": "E",
+      "rationale": "现代论文的全文文本已读但 PDF 页面截图 403；哲学推论充分性与一手历史印影仍待验收。",
+      "source_refs": [
+        "KCPR-076"
+      ],
+      "revision_trigger": "D43 独立竞争解释、经验时间标准许可证及 B Quantum 审计。"
+    },
+    {
+      "id": "P-D42-02",
+      "kind": "PREMISE",
+      "label": "Landy 2014 注4明说时间不可感知本身不蕴含只可通过经验物标记时间，缺穷尽证明",
+      "version": "secondary",
+      "anchors": [
+        "Landy 2014 note 4 pp.342–343"
+      ],
+      "status": "full_pdf_text_checked",
+      "evidence_type": "E",
+      "rationale": "现代论文的全文文本已读但 PDF 页面截图 403；哲学推论充分性与一手历史印影仍待验收。",
+      "source_refs": [
+        "KCPR-076"
+      ],
+      "revision_trigger": "D43 独立竞争解释、经验时间标准许可证及 B Quantum 审计。"
+    },
+    {
+      "id": "I-D42-01",
+      "kind": "INTERPRETATION",
+      "label": "EXH/STD/BEARER/COVER/QUANT 五许可证应各自非循环证明，不可把统一标准等同唯一物质承担者",
+      "version": "researcher",
+      "anchors": [
+        "D42 §2"
+      ],
+      "status": "research_reconstruction",
+      "evidence_type": "I",
+      "rationale": "现代论文的全文文本已读但 PDF 页面截图 403；哲学推论充分性与一手历史印影仍待验收。",
+      "source_refs": [
+        "KCPR-076",
+        "KCPR-079"
+      ],
+      "revision_trigger": "D43 独立竞争解释、经验时间标准许可证及 B Quantum 审计。"
+    },
+    {
+      "id": "O-D42-01",
+      "kind": "OBJECTION",
+      "label": "CM42-PATCH：多个有限时钟的重叠读数可数学拼接成统一时间坐标，但同步的经验许可证仍待证",
+      "version": "researcher",
+      "anchors": [
+        "D42 §3"
+      ],
+      "status": "logical_model_only",
+      "evidence_type": "I",
+      "rationale": "现代论文的全文文本已读但 PDF 页面截图 403；哲学推论充分性与一手历史印影仍待验收。",
+      "source_refs": [
+        "KCPR-076"
+      ],
+      "revision_trigger": "D43 独立竞争解释、经验时间标准许可证及 B Quantum 审计。"
+    },
+    {
+      "id": "O-D42-02",
+      "kind": "OBJECTION",
+      "label": "Landy 米尺类比的最强挑战：共同规则标准与数值唯一实体是否必须相等？",
+      "version": "researcher",
+      "anchors": [
+        "D42 §3"
+      ],
+      "status": "open",
+      "evidence_type": "I",
+      "rationale": "现代论文的全文文本已读但 PDF 页面截图 403；哲学推论充分性与一手历史印影仍待验收。",
+      "source_refs": [
+        "KCPR-076"
+      ],
+      "revision_trigger": "D43 独立竞争解释、经验时间标准许可证及 B Quantum 审计。"
+    },
+    {
+      "id": "Q-D42-01",
+      "kind": "OPEN_QUESTION",
+      "label": "EXH/STD：能否不以经验已知绝对时间或第三类比为前提，独立合法地同步两局部时钟？",
+      "version": "researcher",
+      "anchors": [
+        "D42 §3–5"
+      ],
+      "status": "open",
+      "evidence_type": "I",
+      "rationale": "现代论文的全文文本已读但 PDF 页面截图 403；哲学推论充分性与一手历史印影仍待验收。",
+      "source_refs": [
+        "KCPR-076",
+        "KCPR-079"
+      ],
+      "revision_trigger": "D43 独立竞争解释、经验时间标准许可证及 B Quantum 审计。"
+    },
+    {
+      "id": "Q-D42-02",
+      "kind": "OPEN_QUESTION",
+      "label": "QUANT：从 B224 持存与世界统一为什么能得到不变的可量化实体总量？",
+      "version": "A+B+researcher",
+      "anchors": [
+        "B224; D42 §2–5"
+      ],
+      "status": "open",
+      "evidence_type": "I",
+      "rationale": "现代论文的全文文本已读但 PDF 页面截图 403；哲学推论充分性与一手历史印影仍待验收。",
+      "source_refs": [
+        "KCPR-072",
+        "KCPR-076"
+      ],
+      "revision_trigger": "D43 独立竞争解释、经验时间标准许可证及 B Quantum 审计。"
     }
   ],
   "edges": [
@@ -6087,6 +6219,156 @@
         "二手摘要已经正式证成"
       ],
       "revision_trigger": "D42 实体持存条件的最强论证。"
+    },
+    {
+      "id": "I-D42-E01",
+      "from": "P-D42-01",
+      "to": "I-D42-01",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "A+B+secondary+researcher",
+      "anchor": "A188–189/B231–232; AA III 160–166; Landy 2014 331–345",
+      "warrant": "文本解释、元层理论与局部坐标反模型尚未完成彼此独立的经验证成，支持/反驳边非演绎蕴含。",
+      "alternatives": [
+        "Landy full text equals philosophy proof accepted",
+        "Mathematical gluing automatically means Kant counterexample succeeds"
+      ],
+      "revision_trigger": "独立验证 STD/BEARER 与同时性经验许可，原版印影/现代PDF页图审查。"
+    },
+    {
+      "id": "I-D42-E02",
+      "from": "S-D42-01",
+      "to": "I-D42-01",
+      "relation": "INTERPRETS",
+      "status": "open",
+      "version_scope": "A+B+secondary+researcher",
+      "anchor": "A188–189/B231–232; AA III 160–166; Landy 2014 331–345",
+      "warrant": "文本解释、元层理论与局部坐标反模型尚未完成彼此独立的经验证成，支持/反驳边非演绎蕴含。",
+      "alternatives": [
+        "Landy full text equals philosophy proof accepted",
+        "Mathematical gluing automatically means Kant counterexample succeeds"
+      ],
+      "revision_trigger": "独立验证 STD/BEARER 与同时性经验许可，原版印影/现代PDF页图审查。"
+    },
+    {
+      "id": "I-D42-E03",
+      "from": "P-D42-02",
+      "to": "Q-D42-01",
+      "relation": "SUPPORTS",
+      "status": "open",
+      "version_scope": "A+B+secondary+researcher",
+      "anchor": "A188–189/B231–232; AA III 160–166; Landy 2014 331–345",
+      "warrant": "文本解释、元层理论与局部坐标反模型尚未完成彼此独立的经验证成，支持/反驳边非演绎蕴含。",
+      "alternatives": [
+        "Landy full text equals philosophy proof accepted",
+        "Mathematical gluing automatically means Kant counterexample succeeds"
+      ],
+      "revision_trigger": "独立验证 STD/BEARER 与同时性经验许可，原版印影/现代PDF页图审查。"
+    },
+    {
+      "id": "I-D42-E04",
+      "from": "O-D42-01",
+      "to": "Q-D42-01",
+      "relation": "SUPPORTS",
+      "status": "open",
+      "version_scope": "A+B+secondary+researcher",
+      "anchor": "A188–189/B231–232; AA III 160–166; Landy 2014 331–345",
+      "warrant": "文本解释、元层理论与局部坐标反模型尚未完成彼此独立的经验证成，支持/反驳边非演绎蕴含。",
+      "alternatives": [
+        "Landy full text equals philosophy proof accepted",
+        "Mathematical gluing automatically means Kant counterexample succeeds"
+      ],
+      "revision_trigger": "独立验证 STD/BEARER 与同时性经验许可，原版印影/现代PDF页图审查。"
+    },
+    {
+      "id": "I-D42-E05",
+      "from": "O-D42-02",
+      "to": "I-D42-01",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "A+B+secondary+researcher",
+      "anchor": "A188–189/B231–232; AA III 160–166; Landy 2014 331–345",
+      "warrant": "文本解释、元层理论与局部坐标反模型尚未完成彼此独立的经验证成，支持/反驳边非演绎蕴含。",
+      "alternatives": [
+        "Landy full text equals philosophy proof accepted",
+        "Mathematical gluing automatically means Kant counterexample succeeds"
+      ],
+      "revision_trigger": "独立验证 STD/BEARER 与同时性经验许可，原版印影/现代PDF页图审查。"
+    },
+    {
+      "id": "I-D42-E06",
+      "from": "I-D42-01",
+      "to": "Q-D41-01",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "A+B+secondary+researcher",
+      "anchor": "A188–189/B231–232; AA III 160–166; Landy 2014 331–345",
+      "warrant": "文本解释、元层理论与局部坐标反模型尚未完成彼此独立的经验证成，支持/反驳边非演绎蕴含。",
+      "alternatives": [
+        "Landy full text equals philosophy proof accepted",
+        "Mathematical gluing automatically means Kant counterexample succeeds"
+      ],
+      "revision_trigger": "独立验证 STD/BEARER 与同时性经验许可，原版印影/现代PDF页图审查。"
+    },
+    {
+      "id": "I-D42-E07",
+      "from": "Q-D42-02",
+      "to": "P-D40-01",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "A+B+secondary+researcher",
+      "anchor": "A188–189/B231–232; AA III 160–166; Landy 2014 331–345",
+      "warrant": "文本解释、元层理论与局部坐标反模型尚未完成彼此独立的经验证成，支持/反驳边非演绎蕴含。",
+      "alternatives": [
+        "Landy full text equals philosophy proof accepted",
+        "Mathematical gluing automatically means Kant counterexample succeeds"
+      ],
+      "revision_trigger": "独立验证 STD/BEARER 与同时性经验许可，原版印影/现代PDF页图审查。"
+    },
+    {
+      "id": "I-D42-E08",
+      "from": "O-D42-01",
+      "to": "S-D42-01",
+      "relation": "CONTRADICTS",
+      "status": "open",
+      "version_scope": "A+B+secondary+researcher",
+      "anchor": "A188–189/B231–232; AA III 160–166; Landy 2014 331–345",
+      "warrant": "文本解释、元层理论与局部坐标反模型尚未完成彼此独立的经验证成，支持/反驳边非演绎蕴含。",
+      "alternatives": [
+        "Landy full text equals philosophy proof accepted",
+        "Mathematical gluing automatically means Kant counterexample succeeds"
+      ],
+      "revision_trigger": "独立验证 STD/BEARER 与同时性经验许可，原版印影/现代PDF页图审查。"
+    },
+    {
+      "id": "I-D42-E09",
+      "from": "P-D42-01",
+      "to": "Q-D42-02",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "A+B+secondary+researcher",
+      "anchor": "A188–189/B231–232; AA III 160–166; Landy 2014 331–345",
+      "warrant": "文本解释、元层理论与局部坐标反模型尚未完成彼此独立的经验证成，支持/反驳边非演绎蕴含。",
+      "alternatives": [
+        "Landy full text equals philosophy proof accepted",
+        "Mathematical gluing automatically means Kant counterexample succeeds"
+      ],
+      "revision_trigger": "独立验证 STD/BEARER 与同时性经验许可，原版印影/现代PDF页图审查。"
+    },
+    {
+      "id": "I-D42-E10",
+      "from": "Q-D42-01",
+      "to": "Q-D39-01",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "A+B+secondary+researcher",
+      "anchor": "A188–189/B231–232; AA III 160–166; Landy 2014 331–345",
+      "warrant": "文本解释、元层理论与局部坐标反模型尚未完成彼此独立的经验证成，支持/反驳边非演绎蕴含。",
+      "alternatives": [
+        "Landy full text equals philosophy proof accepted",
+        "Mathematical gluing automatically means Kant counterexample succeeds"
+      ],
+      "revision_trigger": "独立验证 STD/BEARER 与同时性经验许可，原版印影/现代PDF页图审查。"
     }
   ]
 }
