@@ -133,8 +133,8 @@
       "AA441 indem er, rational representations and other people's happiness"
     ],
     "verification_grade": "D3_AA1903_ONLY",
-    "does_not_validate_1785": false,
-    "does_not_validate_1786": false,
+    "does_not_validate_1785": true,
+    "does_not_validate_1786": true,
     "keep_D3_count_hartknoch_A1": 0,
     "keep_D3_count_hartknoch_A2": 8,
     "audit": "books/kant-groundwork-1785/05-audit/AA1903-PRINT439-441-VISUAL-CHECK-MIT-BEGRIFFEN-2026.md"
