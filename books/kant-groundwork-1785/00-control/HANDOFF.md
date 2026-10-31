@@ -1,5 +1,9 @@
 # 接手说明｜当前阶段
 
+## 2026-10-31 接力新增｜Kraft/Schönecker (2000) AA编辑证据与第一部分定位纠错
+
+[三页专题论文本次完整可提取文本审读](../01-sources/AA-MENZER-KRAFT-SCHOENECKER-2000-TEXTCRITICAL-AUDIT-2026.md)：作者指出Menzer的AA总体可用但有实质异文选择、文本修订及大量共同逗号删去；尤其其学术文章将`Luxus des Verstandes`记作`396,36`，经本轮核原AA网页确定应是**AA395.36**，并由1785 D1核到`scheint`、AA/1786数字层`scheinen`。**源论文页图未核、1785原印仍缺**。Schoenecker2015词条直接提及1786第二版总体最可靠，并不意味着版别证据免检。工作产物有[AA编辑风险JSON](../01-sources/aa-editorial-errata-watchlist-2026.json)、[版别政策增补](../01-sources/EDITION-POLICY.md)。不要把8项`AAE-*`当作作者原9条`V-*`加计，也别凭“500多个逗号”断言AA400那一处特定逗号被删。下一步争取1785影像、AA395.36原页双侧核对，再处理真正影响P001/P002论证的句法；哲学独审0/7，PR38 Draft禁merge/Actions。
+
 ## 2026-10-31 接力｜AA400→401的同一句不是原印断页；1786第14–15印页已经重新实见
 
 续研已新增[AA400→401完整句法及U01双向证明义务](../05-audit/BK3-AA400-401-MAXIME-CONTINUATION-FIRST-SECOND-EDITION-SCOPE-2026.md)：直接截图查看Paderborn **1786再版**第一节原印PDF零基14、15页，实见p14末的`bey`在p15开头续成选择时排除的句子，继而新起`Nun soll eine Handlung ...`；原印**同一p15**连续出现`mithin die Maxime`和`... Folge zu leisten`。学院版AA4:400.33→401.01–02页界不是1785/1786原印页界；分别核1785/1786的Orr数字转录，但**1785初版同页原印图像仍未取得**。提交了审慎中文试译和不添加新实验的U01翻译-哲学压力审计：法则真正限制与友情积极择a可以并存，不能直接推出整项严格W有或无；`BRIDGE_S/V`和`H_STRICT/H_INTEGRATED`仍OPEN，**独立哲学0/7**。第一轮主范围仍AA4:393–400，AA401.01–02仅补断句，原主模型v1.14不变，10E/4A/5U不变。下一步1785题名页与原印p13–16真实D3逐页校勘，勿混同1786的D3；PR#38 Draft，不merge、不Ready，Actions/CI禁用。
