@@ -1,5 +1,9 @@
 # 唯一长期 TODO｜《道德形而上学奠基》
 
+## 2026-10-31 新连续翻译交付｜AA441.25–445.15四种他律及第二部分终局，p94句法分版
+
+已完成[AA441.25–445.15连续中文自译](../02-annotations/AA441-445-HETERONOMY-TAXONOMY-SECOND-SECTION-CLOSE-VERSIONED-2026.md)，承接先前AA439.35–441.24，**完整覆盖第二部分终点**：身体性感受、道德感、一般完善性、神意四类他律候选；经验/理性两类分别缺普遍性与陷入循环；E2较E1、R1较R2**相对可取不等于有效奠基**。新[专项哲学审计](../05-audit/AA441-445-FOUR-HETERONOMY-SYSTEMS-ORIGINAL-P94-SECOND-SECTION-GATE-2026.md)着重显示**原印p94.17–20初版完善性依赖括注与二版对象愉悦论之间的真实句法重排**，A1局部语法不够确定，明确留`TRANSLATION_UNCERTAIN`。已更新[邻接异文X JSON](../01-sources/ADJACENT-SECOND-SECTION-EDITION-LOCI-2026.json)，新增p90–94七项（现X11，V主9不变，均不升A1/A2 D3），并在[O1机读](../03-comparisons/O1-FORM-OBJECTIVITY-EDITION-PRESSURE.json)加入E1/E2/R1/R2及**排除所有他律方案不能自动推出自律规范效力已证成**的禁止边；J维持OPEN。**真正下一步**优先推进第三部分AA446–450的自由/自律、正反自由、循环风险和定言命令综合效力试验，若能获取A1/A2原印p94才做字形和句法升级。原主AA393–400、独立哲学0/7、10E/4A/5U不变；PR38 Draft，禁Actions/CI与合并。
+
 ## ## 2026-10-31 AA1903真图证补强｜第439–441印页D3(仅AA)，绝不冒充初二版
 
 新[AA1903原印页图审计](../05-audit/AA1903-PRINT439-441-VISUAL-CHECK-MIT-BEGRIFFEN-2026.md)首次为本批AA440–441段取得**真的纸本影像侧证**：开放[1903《Kant's gesammelte Schriften》IV原印PDF](https://upload.wikimedia.org/wikipedia/commons/7/7e/Immanuel_Kant%27s_gesammelte_Schriften._Band_4_-_Grundlegung_zur_Metaphysik_der_Sitten.pdf)截图PDF零基57/58/59，分别实见原纸页码439/440/441。真实目视AA440的`mit begriffen`不能误译“借助概念”，同页综合效力不能仅靠分析证明、自律唯一原则可经分析识别的并列句，以及AA441理性表象也可能产生他律与促进他人幸福的具体例证。已回归[中文候选](../02-annotations/AA439-441-DIGNITY-AUTONOMY-HETERONOMY-VERSIONED-CHINESE-2026.md)、[哲学审计](../05-audit/AA440-441-ANALYTIC-ID-SYNTHETIC-BINDING-HETERONOMY-2026.md)、[O1机读](../03-comparisons/O1-FORM-OBJECTIVITY-EDITION-PRESSURE.json)和[X邻接异文JSON](../01-sources/ADJACENT-SECOND-SECTION-EDITION-LOCI-2026.json)；`D3_AA1903_ONLY`，**新A1/A2 D3=0**，既有A2 8/9、A1 0/9不变，V008p80未取得两版影像。后续优先真正两版原印图与第三部分规范性证成，哲学独审0/7、PR38 Draft、不Actions/CI。
