@@ -279,3 +279,11 @@ All exact access limits and next steps: [R01-K cards](../02-annotations/R01-k-wi
 - **S283** Simon&Schuster官方Russell HWP ChapterI原作者英文摘录实读：希腊文明评价、埃及美索先有文化、命运与自然法则的可能联系；现代网页不是1945第一印实体页。
 
 结论：有数学美/悲剧审美**不等于**完整艺术哲学；美学词低频**不等于**作者无审美观。其余原教材卡和研究总量不变。[新八卡](../02-annotations/R01-y-lecture-aesthetics.md) · [访问审计](../05-audit/R01Y-ACCESS-LOG.md)。
+## R02-B（2026-10-31）｜直接柏拉图《政治家篇》与《法律篇》希腊文对照（新增S284–S290）
+
+- **S284** Plato《Statesman/Politicus》Greek+English AdFontes **293a–e、294a–b、299–300e、302e–303b、306–311c实际原作者希腊语数字校本直接读**：知识统治与暴力可能性、300c次优遵法、六类模仿政体排序及织工，仍非古代实物稿照片。
+- **S285** Plato《Laws/Nomoi》AdFontes希腊文 BookIV 714–715与BookV739–740文本实际读：官吏法律仆役、全城公益、现实次优分田方案；**S286** Tufts Perseus R.G.Bury1926历史旧译715b–d核英文，不当第二古典见证。
+- **S287** 2026-05-15新刊SEP《Plato's Laws》官网多节原文直接读，包含后期相对年代、739a二等政制含义争议与法的伦理目的；**S288 Catherine McKeen2025 Archai**只读正式摘要，打开全文timeout；**S289 Cambridge Companion 2022 Kamtekar/Singpurwalla**只读官方摘要，未读37页全文。
+- **S290** UC Press/CDL公开1994专著《Form and Good in Plato's Eleatic Dialogues》中Statesman302b–303b六政体比较选段及邻段**实读**，并非本项目读完整本书。
+
+这一批保留**R02原7 + B8 = 15张provisional**；本轮R01仍**202张**。Russell1945首印和古希腊手抄本均没有视觉核验，见[R02-B八卡](../02-annotations/R02-b-statesman-laws.md)、[审计](../05-audit/R02B-ACCESS-LOG.md)。

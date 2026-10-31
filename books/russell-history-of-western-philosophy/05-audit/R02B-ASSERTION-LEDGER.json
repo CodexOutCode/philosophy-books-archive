@@ -1,0 +1,116 @@
+{
+  "batch": "R02-B",
+  "date": "2026-10-31",
+  "new_claims": 8,
+  "R02_all_candidates": 15,
+  "R01_unchanged_candidates": 202,
+  "source_cards_total": 290,
+  "new_source_ids": [
+    "S284",
+    "S285",
+    "S286",
+    "S287",
+    "S288",
+    "S289",
+    "S290"
+  ],
+  "statesman_direct_Greek_read": true,
+  "laws_direct_Greek_read": true,
+  "Loeb_Laws_second_English_checked": true,
+  "ancient_Platonic_manuscript_image_checked": false,
+  "Russell_1945_first_print_scanned_checked": false,
+  "Barnes_RA3_1832_any_original_lecture_page_read": false,
+  "McKeen_full_paper_read": false,
+  "Cambridge2022_full_chapter_read": false,
+  "independent_review": false,
+  "github_actions_ci_used": false,
+  "claims": [
+    {
+      "id": "R02B-C01",
+      "status": "provisional",
+      "sources": [
+        "S284",
+        "S11",
+        "S21"
+      ],
+      "original_first_print_image_checked": false,
+      "independent_review": false
+    },
+    {
+      "id": "R02B-C02",
+      "status": "provisional",
+      "sources": [
+        "S284",
+        "S11",
+        "S287"
+      ],
+      "original_first_print_image_checked": false,
+      "independent_review": false
+    },
+    {
+      "id": "R02B-C03",
+      "status": "provisional",
+      "sources": [
+        "S284",
+        "S288",
+        "S289"
+      ],
+      "original_first_print_image_checked": false,
+      "independent_review": false
+    },
+    {
+      "id": "R02B-C04",
+      "status": "provisional",
+      "sources": [
+        "S284",
+        "S288",
+        "S289"
+      ],
+      "original_first_print_image_checked": false,
+      "independent_review": false
+    },
+    {
+      "id": "R02B-C05",
+      "status": "provisional",
+      "sources": [
+        "S284",
+        "S290",
+        "S11"
+      ],
+      "original_first_print_image_checked": false,
+      "independent_review": false
+    },
+    {
+      "id": "R02B-C06",
+      "status": "provisional",
+      "sources": [
+        "S285",
+        "S286",
+        "S287"
+      ],
+      "original_first_print_image_checked": false,
+      "independent_review": false
+    },
+    {
+      "id": "R02B-C07",
+      "status": "provisional",
+      "sources": [
+        "S285",
+        "S287"
+      ],
+      "original_first_print_image_checked": false,
+      "independent_review": false
+    },
+    {
+      "id": "R02B-C08",
+      "status": "provisional",
+      "sources": [
+        "S284",
+        "S288",
+        "S289"
+      ],
+      "original_first_print_image_checked": false,
+      "independent_review": false
+    }
+  ]
+}
