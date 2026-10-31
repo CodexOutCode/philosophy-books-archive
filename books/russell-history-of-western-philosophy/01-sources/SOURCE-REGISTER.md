@@ -410,3 +410,12 @@ All exact access limits and next steps: [R01-K cards](../02-annotations/R01-k-wi
 - **旧S293 Greek+Bury扩读** Laws VI771e–772e https://adfonteslibrary.org/plato-laws ，额外读David Horan个人现代译本**公开HTML** https://www.platonicfoundation.org/translation/laws/laws-book-6/ ：Bury译“objector”、Horan译“any dissenting group”，原Greek仅为τὸν κωλύοντα（阳性单数），不能把译者的group当古原文，亦不能依据单数推出所有居民普遍投票资格；πάντα τὸν δῆμον用集合名词指人民整体。此为不同翻译，不是另一个古代抄本。
 - **旧S287 SEP2026 §6.4** 提出合法修法长期可能继续，为Reid的高度保守解释提供不同参照；旧S308 Verlinsky2016/S310 Gold2022已读部分的范围严格按原来源卡。Reid文章注释引Klosko2008、Marquez2011是**二手引用**；项目仍未取得其全文，不增加两篇源卡。
 - [R02-R正文](../02-annotations/R02-r-scope-veto-and-law-supplementation.md)、[制度矩阵](../03-comparisons/R02R-SCOPE-VETO-SUPPLEMENT-MATRIX.md)、[访读日志](../05-audit/R02R-ACCESS-LOG.md)、[六张旧卡及五条范围勘误](../05-audit/R02R-TARGETED-REVIEW.json)。source_cards 316→317，R02候选仍27张provisional，未完成原印/手稿/独立审稿，不使用GitHub Actions/CI。
+
+## R02-S（2026-11-01）｜已有全文实读来源的有方向复核（**不新增来源卡**）
+
+- **原S287 SEP2026** https://plato.stanford.edu/entries/plato-laws/ §6.4：继续支持知识输入和一定合法修法的可能，但引用的**IX859c**经本批直接核希腊文，只见**对话起草仍在进行**，不能单独证明Magnesia建成后常态修法；不能因此否决SEP VI769–772及XII的其他独立论证。
+- **原S293/S297** Laws IX859c、XII951a–952d/968a–969c Greek+Bury https://plato.johnhboyer.com/Laws/book/9/ 和 https://plato.johnhboyer.com/Laws/book/12/ ：951c巩固好法与修补遗漏同在，952a `ἐγκρίνωσιν`的直接课程对象是`μαθήματα`，952b新见闻汇报不等于颁法；952c–d官署与法院权能须分；968c立法主语有争议。不同网页不等于独立古代手稿。
+- **原S308 Verlinsky2016** https://pureportal.spbu.ru/files/36426060/Verlinsky_Nocturnal_Council.pdf ：本批再读正式PDF核心原刊pp197/203–210，**成功截图目视原刊p204 (web PDF index24)**；作者反对把968c视为NC**自行**立法，却认为**未来经另行立法授权NC正式监督/修改法律**，并区别哲学学校与NC；不能列成纯无权学术派。
+- **原S310 Gold2022博士论文** https://api.repository.cam.ac.uk/server/api/core/bitstreams/ca95f08b-18bb-44ac-97dd-222af1699e7e/content ：本批可读学术文字核印pp153–154，**web截图目视印p154 (PDF index158)**，强调`qua`会议无独立处罚权、成员经重叠官职依法参与解释/更新；这是Cambridge学位论文而非同行期刊研究。
+- **原S317 Reid2021** https://philpapers.org/archive/REICTL.pdf ：上一批R02-R已经读关键印页413–440，**本批重新打开返回403**；仅复用已核结论（补缺/成法稳定）和公开论文摘要，未冒称本批看到更多页图或取得Morrow/Klosko/Marquez全文。
+- [R02-S深入研究](../02-annotations/R02-s-four-way-law-power-source-contest.md)、[四家矩阵](../03-comparisons/R02S-FOUR-SCHOLARS-POWERS-MATRIX.md)、[访问审核](../05-audit/R02S-ACCESS-LOG.md)、[六卡与六勘误](../05-audit/R02S-TARGETED-REVIEW.json)。**source_cards仍317、R02候选仍27张全provisional**，未Russell首印/希腊古稿/独立终审，不做GitHub Actions/CI。

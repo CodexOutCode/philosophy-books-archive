@@ -186,3 +186,13 @@ R02-P下一步：对“善”的可辩论与政治修正作程序性检验；区
 新增[论证正文](02-annotations/R02-r-scope-veto-and-law-supplementation.md)、[字句/主体矩阵](03-comparisons/R02R-SCOPE-VETO-SUPPLEMENT-MATRIX.md)、[访读和失败日志](05-audit/R02R-ACCESS-LOG.md)、[六旧卡五条限缩JSON](05-audit/R02R-TARGETED-REVIEW.json)；更新来源S317/source_cards316→317、总登记、TODO。R02旧27张仍全provisional；Russell1945/1946初印、希腊历史抄本、独立学术审稿缺。原PR#41仍Draft、不Ready/不合并、不运行/触发Actions/CI。
 
 下一R02-S：逐一检Reid与SEP/Verlinsky/Gold对于法典可修性、共同体权力与独立问责的**真实文本分歧**，并对照IX859c、XII951c/968c不同机构权能；不要回到只有目录的论文刷卡。
+
+## R02-S｜四方研究实质冲突与三条主体纠错（2026-11-01）
+
+沿同一Draft PR#41，从R02-R升级真正**逐段证据交叉**而不是刷新书单。直接对读《法律篇》IX859c（仍在**起草**：`νομοθέται ... οὐκ ἐσμὲν πω`，不能独立证明建城后永久修法权）；XII951c（外邦考察证实好法、`ἐπανορθούμενον ... παραλείπεται`补遗漏）；XII952a（长者`ἐγκρίνωσιν`的对象是年轻人学习`μαθήματα`，**不是议事会表决一项法律**）；XII952b（旅行者汇报）、952c–d（官员及法庭判决与议事讨论分工）；XII968c（Bury译会议自己定权限，但希腊文两次`νομοθετεῖν`无直接明示议事会为立法主语）。
+
+现代争论从二值表重构成四轴：Reid2021 S317偏成法稳定、补缺；SEP2026 S287认为知识学习需要持续合法修订，承认有限实际政治权力的中间方案；Verlinsky2016 S308 **不是无职权派**，而是未来另立**正式授权法**给哲学守护委员会并据此修法，**却拒绝**968c直接自立法主语；Gold2022 S310 Cambridge学位论文认为律法最高，会议成员`qua`会议没有独立处罚权，依成员兼任官署角色和法律程序解释/更新。通过两组**本轮成功web PDF截图**核 Verlinsky原刊p204（PDF index24）及Gold论文印p154（PDF index158）。Reid PDF本轮重新打开403，沿用R02-R上批已读记录、不冒称新全文/页图。未另取Morrow/Klosko/Marquez全文；没有新增源卡，**source_cards317保持不变**，R02旧27卡全provisional。
+
+新增[正反论证](02-annotations/R02-s-four-way-law-power-source-contest.md)、[四家同案矩阵](03-comparisons/R02S-FOUR-SCHOLARS-POWERS-MATRIX.md)、[真实访问+页图核验账](05-audit/R02S-ACCESS-LOG.md)、[六旧卡六范围限缩JSON](05-audit/R02S-TARGETED-REVIEW.json)。总登记与TODO更新。保留Russell1945/1946初印、希腊古稿、独立专家审核缺口；PR保持Draft、不Ready/不合并、不启动Actions/CI。
+
+**下一R02-T** 不再泛谈四方观点，改拿Book X909a、XII945–948和968a–969b原典对抗具体法权假设：NC可否签发独立司法命令、由谁起诉和审判、最后的`παραδοτέον`是否立刻使全部其他官署失效？优先记录真正反例，严禁声称原始版本/独审已完成。

@@ -1,0 +1,127 @@
+{
+  "schema_version": "0.1",
+  "batch": "R02-S",
+  "date": "2026-11-01",
+  "r02_claims_before": 27,
+  "r02_claims_after": 27,
+  "new_claims": 0,
+  "source_cards_before": 317,
+  "source_cards_after": 317,
+  "new_source_ids": [],
+  "github_actions_ci_used": false,
+  "independent_review": false,
+  "russell_first_print_checked": false,
+  "ancient_manuscript_checked": false,
+  "verified_original_pdf_images": [
+    "Verlinsky2016 print page204 web screenshot pdf index24",
+    "Gold2022 thesis print page154 web screenshot pdf index158"
+  ],
+  "reid_pdf_this_batch": "403; previous batch substantive read retained not expanded",
+  "targeted_reviews": [
+    {
+      "id": "R02C-C04",
+      "source_ids": [
+        "S287",
+        "S293",
+        "S317"
+      ],
+      "status": "provisional",
+      "finding": "SEP §6.4 cites IX859c but original IX859c is in-progress drafting; cannot alone establish permanent postfounding legislative amendment, while separate VI/XII SEP reasoning remains live."
+    },
+    {
+      "id": "R02D-C03",
+      "source_ids": [
+        "S293",
+        "S297",
+        "S308"
+      ],
+      "status": "provisional",
+      "finding": "XII952a elder approval ἐγκρίνωσιν regulates knowledge taught to younger students (μαθήματα), not directly legal amendment. Verlinsky p197 corrects conflation."
+    },
+    {
+      "id": "R02D-C06",
+      "source_ids": [
+        "S297",
+        "S308",
+        "S310",
+        "S317"
+      ],
+      "status": "provisional",
+      "finding": "Verlinsky argues future formally conferred NC political powers while disputing self-legislation subject in 968c; Gold says no independent penal office qua council; Reid law stability. Not a binary divergence."
+    },
+    {
+      "id": "R02C-C01",
+      "source_ids": [
+        "S287",
+        "S297",
+        "S308",
+        "S310"
+      ],
+      "status": "provisional",
+      "finding": "XII952b report, 952c officials obey/prohibit, 952d court adjudication are distinct actors; a council report alone does not render statute or criminal sentence."
+    },
+    {
+      "id": "R02-C06",
+      "source_ids": [
+        "S11",
+        "S291",
+        "S287",
+        "S308",
+        "S310"
+      ],
+      "status": "provisional",
+      "finding": "Russell's knowledge and power-identification objection survives; neither the rigid-code nor unchecked philosopher-lawgiver reading has been uniquely demonstrated."
+    },
+    {
+      "id": "R02B-C04",
+      "source_ids": [
+        "S287",
+        "S293",
+        "S297",
+        "S317"
+      ],
+      "status": "provisional",
+      "finding": "XII951c correct only omitted laws, protect good laws; supplements vs revision and permanent learning vs formal legal right should not be merged."
+    }
+  ],
+  "scope_corrections": [
+    {
+      "id": "R02S-E01",
+      "prior": "R02-R / SEP §6.4 citation use",
+      "finding": "IX859c is drafting in process; narrow evidence from later permanent revisions to incomplete drafting only."
+    },
+    {
+      "id": "R02S-E02",
+      "prior": "R02-K / R02-R",
+      "finding": "XII952a elders approve learning subjects for younger associates; avoid treating ἐγκρίνωσιν as statute ratification."
+    },
+    {
+      "id": "R02S-E03",
+      "prior": "R02-J / R02-R",
+      "finding": "XII952d official obedience and court verdict are explicit; corporate NC issuance of ban is debated, no immediate judicial death sentence by NC."
+    },
+    {
+      "id": "R02S-E04",
+      "prior": "R02-I / R02-R",
+      "finding": "Verlinsky rejects NC self-legislating at 968c but affirms future formally legislated NC high powers, not purely informal school."
+    },
+    {
+      "id": "R02S-E05",
+      "prior": "R02-R",
+      "finding": "Gold thesis permits lawful updates by office-holders while denying corporate NC independent penal jurisdiction; this is not a total ban on interpretation/updated practice."
+    },
+    {
+      "id": "R02S-E06",
+      "prior": "R02-R",
+      "finding": "Do not claim new direct Reid, Morrow, Klosko, Marquez full text in current batch; rely only on previously verified reading or secondary summaries."
+    }
+  ],
+  "unresolved": [
+    "what constitutes enforceable statutory amendment under Laws after founding",
+    "who formally legislates NC authority under XII968c",
+    "which entity authoritatively imposes ban and what tribunal reviews violation XII952c-d",
+    "Russell original first edition and Greek manuscript variants",
+    "independent human philological review",
+    "Morrow, Klosko and Marquez direct full texts"
+  ]
+}
