@@ -1,0 +1,94 @@
+{
+  "schema_version": "0.1",
+  "batch": "R02-D",
+  "date": "2026-10-31",
+  "new_claims": 6,
+  "R02_all_candidates": 27,
+  "R01_candidates_unchanged": 202,
+  "source_cards_total": 297,
+  "new_source_ids": [
+    "S294",
+    "S295",
+    "S296",
+    "S297"
+  ],
+  "plato_laws_VII_797_799_greek_read": true,
+  "plato_laws_IX_875_greek_read": true,
+  "plato_laws_X_909_greek_read": true,
+  "plato_laws_XII_960_969_selected_greek_read": true,
+  "plato_laws_XII_full_manuscript_checked": false,
+  "russell_1945_first_print_checked": false,
+  "independent_review": false,
+  "github_actions_ci_used": false,
+  "claims": [
+    {
+      "id": "R02D-C01",
+      "status": "provisional",
+      "source_ids": [
+        "S295",
+        "S291",
+        "S284",
+        "S287"
+      ],
+      "independent_review": false,
+      "ancient_manuscript_image_checked": false
+    },
+    {
+      "id": "R02D-C02",
+      "status": "provisional",
+      "source_ids": [
+        "S294",
+        "S291",
+        "S293"
+      ],
+      "independent_review": false,
+      "ancient_manuscript_image_checked": false
+    },
+    {
+      "id": "R02D-C03",
+      "status": "provisional",
+      "source_ids": [
+        "S296",
+        "S292",
+        "S287"
+      ],
+      "independent_review": false,
+      "ancient_manuscript_image_checked": false
+    },
+    {
+      "id": "R02D-C04",
+      "status": "provisional",
+      "source_ids": [
+        "S297",
+        "S291",
+        "S287"
+      ],
+      "independent_review": false,
+      "ancient_manuscript_image_checked": false
+    },
+    {
+      "id": "R02D-C05",
+      "status": "provisional",
+      "source_ids": [
+        "S297",
+        "S287",
+        "S295"
+      ],
+      "independent_review": false,
+      "ancient_manuscript_image_checked": false
+    },
+    {
+      "id": "R02D-C06",
+      "status": "provisional",
+      "source_ids": [
+        "S297",
+        "S295",
+        "S285",
+        "S287",
+        "S291"
+      ],
+      "independent_review": false,
+      "ancient_manuscript_image_checked": false
+    }
+  ]
+}

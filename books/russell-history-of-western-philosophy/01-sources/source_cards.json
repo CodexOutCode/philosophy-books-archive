@@ -2621,6 +2621,42 @@
       "read_scope": "769c–d painter repair and correction; 770b–771a law guardians fill deficiencies in light of virtue; 772a–b annual supplements/ten-year practical trial; 772c–d legislation settles, further amendment by exceptional agreement of people, officers and oracular consultation, objector can block. Same Plato work/platform as S285, different directly read book/range; not an additional ancient independent witness.",
       "supports": "The Laws has both fallibility-aware rule correction and strong settlement/consensus barriers; avoids easy 'eternal immutable' versus 'modern open legislative revision' binary.",
       "does_not_support": "No manuscript facsimile, no modern ordinary-majority legislative amendment, no reading entire Book VI–XII, no final solution of scholarly Dawn Council authority dispute."
+    },
+    {
+      "id": "S294",
+      "type": "Plato_Laws_VII_797_799_ancient_author_digital_Greek_and_English",
+      "url": "https://adfonteslibrary.org/plato-laws",
+      "access": "DIRECT_ORIGINAL_LANGUAGE_ELECTRONIC_TEXT_SELECTED_RANGE_READ_2026_10_31",
+      "read_scope": "Read Book VII 797a–799a through same AdFontes aligned Greek and English editions, with 797a–798b children's games habitual innovation argument, law stability, and 798d–799a sacred conventions. This is a new range of existing S285/S293 single platform and work, not independent Greek manuscript.",
+      "supports": "Plato's anxiety about cultural/habitual innovations dislodging law, strong counterweight to VI769–772 allowances for repair, shows layered and possibly uneasy normative reasoning.",
+      "does_not_support": "No validated historical causal evidence that changed children's games cause constitutional collapse; no ancient codex photographed."
+    },
+    {
+      "id": "S295",
+      "type": "Plato_Laws_IX_874_876_true_knowledge_mortal_rulers_Greek_and_English",
+      "url": "https://adfonteslibrary.org/plato-laws",
+      "access": "DIRECT_GREEK_AND_PARALLEL_ENGLISH_874E_876A_READ_2026_10_31",
+      "read_scope": "Read Book IX 874e–876a, esp. 875a–d distinction between understanding common good and remaining loyal to it when holding unaccountable power; hypothetical exceptionally divine knower beyond law, but no actual known such mortal nature now, hence generally second-best law and ordered rule. Dramatic speaker is Athenian Stranger, not Plato autobiography.",
+      "supports": "First-hand correction to rough 'Plato always advocates an unchecked expert' and stronger comparative pair with Laws XII 969b and Statesman 293–300.",
+      "does_not_support": "Does not prove a categorical eternal impossibility of good rulers, or that all actual institutions in Plato are liberal-democratic."
+    },
+    {
+      "id": "S296",
+      "type": "Plato_Laws_X_908_909_nocturnal_council_religion_Greek_and_English",
+      "url": "https://adfonteslibrary.org/plato-laws",
+      "access": "DIRECT_GREEK_AND_PARALLEL_ENGLISH_908A_909D_READ_2026_10_31",
+      "read_scope": "Read Book X 908a–909d: confinement for certain impiety offenders for no fewer than five years, nocturnal assembly members allowed to instruct and admonish them, repeat conviction under described conditions may incur death; distinctions among offender types; not summary of all of Athens or Magnesia's penal code.",
+      "supports": "Council's explicitly assigned religious reeducation role and serious coercive legal environment; balances IV719–723 persuasive preludes with sanction mechanisms.",
+      "does_not_support": "Council itself universally adjudicates or executes convictions; Plato endorses modern freedom of conscience; no ancient manuscript check."
+    },
+    {
+      "id": "S297",
+      "type": "Plato_Laws_XII_960_969_council_powers_original_Greek_parallel_English",
+      "url": "https://adfonteslibrary.org/plato-laws",
+      "access": "DIRECT_GREEK_AND_PARALLEL_ENGLISH_960C_969C_SELECTED_EXTENDED_READ_2026_10_31",
+      "read_scope": "Read Book XII 960c–962c assembly's composition and city/law preservation, 963b–965c unified virtue knowledge, 966b–967a expertise and theological/astronomical requirements, 968a–969c educational formation, 968c future assembly to define proper authority, and 969b conditional hand over city to divinely educated assembly. Selected longer text not entire XII or manuscript facsimile.",
+      "supports": "Stronger direct textual basis for competing models of council role and ambiguity: specific legislative jurisdiction not fully prescribed but strong rhetoric of conditional delegation.",
+      "does_not_support": "No definitive established constitutional power map from one passage; do not infer unlimited dictatorship or merely harmless advisory committee without extra argument."
     }
   ]
 }

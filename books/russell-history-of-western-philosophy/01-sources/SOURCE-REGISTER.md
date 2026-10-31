@@ -297,3 +297,13 @@ All exact access limits and next steps: [R01-K cards](../02-annotations/R01-k-wi
 - 网上自称1945的PDF经过web打开及页图截图，是带Pdfcrowd重排标志的转排文本，版权1945并不证明1945首印影印，**不得提升版本级别**。
 
 新增R02-C六卡：[正文](../02-annotations/R02-c-law-persuasion-revision.md)｜[原典/罗素矩阵](../03-comparisons/R02C-RUSSELL-PLATO-LAW-MATRIX.md)｜[访问日志](../05-audit/R02C-ACCESS-LOG.md)。R02累积21张全部provisional，R01仍202；新源卡总数293。尚缺首印、Book XII完整原语、独审。本轮仅同一Draft PR#41，不跑CI。
+
+## R02-D（2026-10-31）｜《法律篇》法治现实主义与夜间议事会原语实读
+
+- **S294** `Laws` VII797a–799a AdFontes Greek+English：儿童游戏革新→习俗与法律改变的论证已实读；因果效果未据史实独立证成。
+- **S295** IX874e–876a 875a–d Greek+English：假设例外真知者可越法，但**现实人可能在不受监督权力下丢失共同利益**，因此实际法治为次优。这是与Russell XIII智慧鉴定问题直接相关的原作者证据。
+- **S296** X908–909 Greek+English：特殊不敬神罪处罚、夜间议事会在羁押中劝诫、特定再犯可死刑；不将处罚裁判职能误归Council。
+- **S297** XII960c–969c若干段 Greek+English：Council构成/教育目的、963–967德性与宇宙神学门槛、**968c未定权限**与**969b条件性托付城邦**，保留与IX875和IV715法治限制的张力。
+- SEP2026 S287 §6.4直接读其权能和修法的竞争解读，原文字面与学术争论分层登记。**S294–S297同一古代著作、同一数字平台的不同位置，不计为4个独立古典手稿**。
+
+新增[R02-D六卡](../02-annotations/R02-d-nocturnal-council.md)、[对比矩阵](../03-comparisons/R02D-LAWS-COUNCIL-CONFLICT-MATRIX.md)、[实读日志](../05-audit/R02D-ACCESS-LOG.md)。R02累计**27张provisional**，R01仍202，来源卡297；不冒称首印或独立审稿，Draft PR#41继续、不触发Actions/CI。
