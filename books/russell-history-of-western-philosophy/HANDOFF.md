@@ -106,3 +106,11 @@ commit 88a99d2：新增对读正文、权限主体矩阵及实际访问日志三
 新增[R02-J论证](02-annotations/R02-j-procedural-limits-evidence.md)、[权能矩阵](03-comparisons/R02J-PROCEDURAL-CHAIN.md)、[五卡定向账](05-audit/R02J-TARGETED-REVIEW.json)、[访问失败日志](05-audit/R02J-ACCESS-LOG.md)。Morrow1960同名AGPh论文、三章完整书文与Klosko/Marquez正文仍受限：不凭公开摘要偷换成全文。**R02仍27张provisional，source_cards仍311，不做数量增长**。PR#41同分支继续Draft，不Ready、不自动合并、不运行/触发任何Actions/CI。
 
 下一断点R02-K：优先核1970/1993 Morrow印页与716/715d异位、Morrow1960 AGPh正文，同步获得2008/11争辩全文及Russell1945/1946首印页；取得不了就明确受阻，切到有真实原典增量的校核，不再堆查无全文的同类目录。
+
+## R02-K 跨卷问责与普通βουλή身份核查（2026-10-31）
+
+不是再堆书目：本批直接回读《法律篇》希腊语电子校本 III691b–d/693c–e、VI756b–757a/767b–768c、XII945b–948b，SEP2026相关条目交叉核。明确VI768a在诉讼人选争议中的“议事会”是**普通360人βουλή**，和XII960的精英夜间议事会（νυκτερινὸς σύλλογος）不是同一制度主体。新关键论点：III691c警告年轻不受问责的最高权力；XII945–946全城提名审查官、官员申诉；XII947e–948a审查官任后腐败可被控告，由守法官+其余审查官+选任法官审理。程序防滥权不等于现代普选法治：品德判断、年龄、财产等级及同行共同审自己依然有质疑空间。
+
+新增[R02-K正文](02-annotations/R02-k-magistrate-audit-council-disambiguation.md)、[三机构权限矩阵](03-comparisons/R02K-INSTITUTION-ACCOUNTABILITY-MATRIX.md)、[六卡定向审计JSON](05-audit/R02K-TARGETED-REVIEW.json)与[真实访问日志](05-audit/R02K-ACCESS-LOG.md)。所有旧27张R02卡**provisional不变**；source_cards **311不变**。Morrow IX/XI/XII及同年期刊全文、Klosko/Marquez正文未取得；JSTOR Morrow XI目录713d与古典715d错位尚未落实哪个印本层级；Russell1945/1946原印与独立学术审读缺。原R02G/J审计未篡改，仍同一Draft PR#41，无Actions/CI。
+
+下批R02-L可从《西方哲学史》柏拉图XIII–XV真实转录段的**最强慈善重构**入手，检验Russell是否已承认筛选、民主失败风险及伦理限制；再将上述确切古典问责条款纳入双向批判，避免永久围绕缺全文的Morrow摘要空转。

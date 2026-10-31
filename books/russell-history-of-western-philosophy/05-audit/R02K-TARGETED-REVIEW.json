@@ -1,0 +1,115 @@
+{
+  "schema_version": "0.1",
+  "batch": "R02-K",
+  "date": "2026-10-31",
+  "r02_claims_before": 27,
+  "r02_claims_after": 27,
+  "new_claims": 0,
+  "source_cards_before": 311,
+  "source_cards_after": 311,
+  "independent_review": false,
+  "original_1945_print_checked": false,
+  "ancient_manuscript_facsimile_checked": false,
+  "github_actions_ci_used": false,
+  "review_scope": "same_agent_focused_original_language_digital_passages_and_SEP_crosscheck",
+  "new_disambiguation": {
+    "ordinary_council": "βουλή VI756b–757a/768a",
+    "nocturnal_council": "νυκτερινὸς σύλλογος XII960–969",
+    "finding": "VI768a council selecting disputing parties' adjudicators belongs to ordinary council, not itself a grant of judicial appointment authority to Nocturnal Council"
+  },
+  "targeted_reviews": [
+    {
+      "id": "R02D-C01",
+      "loci": [
+        "Laws III691c–d",
+        "IX875"
+      ],
+      "finding": "power corruption risk is in Plato's own III and IX; not an invention by Russell; no claim that modern election solves the problem",
+      "evidence_ids": [
+        "S285",
+        "S295",
+        "S287"
+      ],
+      "status": "provisional"
+    },
+    {
+      "id": "R02D-C03",
+      "loci": [
+        "Laws VI767–768",
+        "XII945–948",
+        "X909"
+      ],
+      "finding": "separate ordinary council/judges and examiners from NC religious instruction; avoid transferring adjudicative roles",
+      "evidence_ids": [
+        "S285",
+        "S296",
+        "S287"
+      ],
+      "status": "provisional"
+    },
+    {
+      "id": "R02D-C04",
+      "loci": [
+        "Laws VI756–758",
+        "XII945–948",
+        "XII960–962"
+      ],
+      "finding": "ordinary council of 360 and NC learned assembly distinct; overlapping membership does not merge institutional competences",
+      "evidence_ids": [
+        "S285",
+        "S297",
+        "S287"
+      ],
+      "status": "provisional"
+    },
+    {
+      "id": "R02B-C06",
+      "loci": [
+        "Laws III693d–e",
+        "IV715d",
+        "VI768a"
+      ],
+      "finding": "mixed monarchy/democracy aim, law-master ideal, and citizen public justice roles are additional countertext to simple unchecked one-man sovereign reading; limited citizenship remains",
+      "evidence_ids": [
+        "S285",
+        "S287"
+      ],
+      "status": "provisional"
+    },
+    {
+      "id": "R02C-C01",
+      "loci": [
+        "Russell XIII selected web transcript",
+        "Laws XII945b–948a"
+      ],
+      "finding": "Russell how to identify the wise is partially addressed by nomination and auditing, but reliance on virtue selection and peer court means no complete answer",
+      "evidence_ids": [
+        "S291",
+        "S285",
+        "S287"
+      ],
+      "status": "provisional"
+    },
+    {
+      "id": "R02D-C06",
+      "loci": [
+        "Laws XII960–969",
+        "VI768a",
+        "XII947e–948a"
+      ],
+      "finding": "future high NC authority unresolved; cannot infer it from ordinary boule's case appointment or examiners' court",
+      "evidence_ids": [
+        "S297",
+        "S287"
+      ],
+      "status": "provisional"
+    }
+  ],
+  "cautions": [
+    "S285 is same platform/work family across different loci and contains no new ancient manuscript",
+    "Use already registered S287 SEP, not new independent ancient source",
+    "Do not infer reviewer is third party",
+    "Morrow 1960 first-print not inspected",
+    "Keep 713d vs 715d provenance unresolved"
+  ]
+}

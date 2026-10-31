@@ -356,3 +356,9 @@ All exact access limits and next steps: [R01-K cards](../02-annotations/R01-k-wi
 - 旧S293 **VI772c–d**例外修法含官员、民众、神谕与反对者权利；旧S297/S309 **XII968c/969b**未来法定权与附条件托付仍并存，不推出议事会自己授权自己。
 - 旧S285/S286句子IV**715d**已借 Tufts Bury1926及Horan现代独立英文译本交叉验证，非第二古代手稿；JSTOR Morrow XI开头 **713d** 仍待原印核，别先定罪作者。正式出版商仍只开放Klosko/Marquez摘要；Morrow1960同名论文只元数据，**未取得全文**。
 - 新材料见[R02-J正文](../02-annotations/R02-j-procedural-limits-evidence.md)、[权限矩阵](../03-comparisons/R02J-PROCEDURAL-CHAIN.md)、[审计账](../05-audit/R02J-TARGETED-REVIEW.json)、[访问记录](../05-audit/R02J-ACCESS-LOG.md)。27张候选卡全部provisional，来源总数**311不变**；PR #41保持Draft，Actions/CI未运行。
+
+## R02-K（2026-10-31）｜新原典范围，不虚增来源数
+
+- **现有同一AdFontes来源家族再利用**：Plato《法律篇》III691b–d（年轻未受问责统治者风险）、III693d–e（君主/民主两个政体母型之混合）、VI756b–757a（普通βουλή，360名、每财产阶层90位）、VI767b–768c（司法及普通βουλή协商官员人选）、XII945b–946e（官员审查官、全城提名、公示与受审官员申诉）、XII947e–948a（审查官被控告，守法官+现任其他审查者+选任法官组庭）。Greek+Bury英译网页可读 https://adfonteslibrary.org/plato-laws ；电子校本不等于古抄本；原S285/S297等条目仍作为同来源族定位键。
+- **原S287 SEP2026** https://plato.stanford.edu/entries/plato-laws/ 新读§4与审查官程序，确认普通360人Council与Dawn Council相互区分；不算一份新独立古代材料或新来源卡。JSTOR1993 Morrow同书第VI章司法、第X章混合政制公开章首可见，未读章体全文，仍沿原S298同书族登记。
+- 具体论证见[R02-K研究](../02-annotations/R02-k-magistrate-audit-council-disambiguation.md)、[机构矩阵](../03-comparisons/R02K-INSTITUTION-ACCOUNTABILITY-MATRIX.md)、[访问日志](../05-audit/R02K-ACCESS-LOG.md)、[六卡审计](../05-audit/R02K-TARGETED-REVIEW.json)。**R02仍27张provisional，sources仍311**。Morrow1960纸本、现代论争论文全文和Russell1945原印均未获得；没有独审或Actions/CI。
