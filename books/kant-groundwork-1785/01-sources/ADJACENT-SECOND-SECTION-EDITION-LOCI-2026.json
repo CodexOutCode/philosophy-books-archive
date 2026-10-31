@@ -112,5 +112,31 @@
     "https://korpora.org/kant/aa04/438.html",
     "https://korpora.org/kant/aa04/440.html",
     "https://korpora.org/kant/aa04/441.html"
-  ]
+  ],
+  "AA1903_direct_original_print_screenshots": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Immanuel_Kant%27s_gesammelte_Schriften._Band_4_-_Grundlegung_zur_Metaphysik_der_Sitten.pdf",
+    "edition": "1903 Akademie Ausgabe IV original printed scan - NOT Hartknoch 1785 or 1786",
+    "actually_viewed_pdf_zero_based_pages": [
+      57,
+      58,
+      59
+    ],
+    "actually_viewed_printed_pages": [
+      439,
+      440,
+      441
+    ],
+    "directly_seen": [
+      "AA439-440 cross-page dignity sentence",
+      "AA440 mit begriffen sind within one Wollen",
+      "AA440 synthetic proposition not analytically justified, distinct from autonomy identification",
+      "AA441 indem er, rational representations and other people's happiness"
+    ],
+    "verification_grade": "D3_AA1903_ONLY",
+    "does_not_validate_1785": false,
+    "does_not_validate_1786": false,
+    "keep_D3_count_hartknoch_A1": 0,
+    "keep_D3_count_hartknoch_A2": 8,
+    "audit": "books/kant-groundwork-1785/05-audit/AA1903-PRINT439-441-VISUAL-CHECK-MIT-BEGRIFFEN-2026.md"
+  }
 }
