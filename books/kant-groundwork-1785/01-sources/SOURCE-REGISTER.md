@@ -893,3 +893,16 @@ Kahn2026 [Wiley正式全文§1、§3、注11/54](https://onlinelibrary.wiley.com
 - **书目等级不变**：Wood2008 Cambridge版权页2008而部分Cambridge Core网页索引2007，矛盾保留；本轮新核第41–42印页可信但托管仍第三方。Wood2014 OUP§1.5印21以后**未读**，不能挪用Wood2008原页给它提全文等级。Kahn2026是Wiley正式HTML直接学者原作。
 - **本批产物**：[Wood2008印41–42↔Kahn2026注53直接交锋与两种必要性审计](../05-audit/BK3-WOOD2008-P41-42-KAHN2026-DIRECT-REPLY-TWO-NECESSITIES-2026.md)、P002正文第**二十七节**、[同U01模型v1.11](../03-comparisons/BK3-COUNTERFACTUAL-BASING-EVIDENCE-PROTOCOL-2026.json)和离线结构守卫。原E10/A4/U5不扩、哲学独立0/7、1785初版/V008 D3缺；PR#38 Draft，不合并、不触发GitHub Actions/CI。
 
+### K-PRI-39｜AA399–401意志价值归属／结果可由别因产生（跨段）≠同一外显行动的反事实必要
+
+- **本批直接核学院版电子德文 D1**：[AA4:399.35–37](https://korpora.org/kant/aa04/399.html)第二命题限定**从义务行动**价值不由目标而由准则；[AA4:400.01–16](https://korpora.org/kant/aa04/400.html)形式意志原则“如果从义务”才给相应条件，不能凭真实许可限制逆推出严义`aus Pflicht`；[AA4:400.17–21](https://korpora.org/kant/aa04/400.html)第三命题`Pflicht ist die Nothwendigkeit einer Handlung aus Achtung fürs Gesetz`说理性法则敬重下的实践必要性，**没有现代`REMOVE_G⇒OUTWARD_TOKEN_DOES_NOT_OCCUR`反事实公式**。同页19–25“对象作为预期结果可为倾向对象，但不可作敬重对象”不可误解为康德消灭所有情感。
+- **真正新使用的关键AA401跨段**：[AA4:401.03–10](https://korpora.org/kant/aa04/401.html)直接说各项行动**预期效果**`diese Wirkungen`可以经别的原因产生，所以这些结果无须特定理性存在者意志才发生；紧接[AA4:401.11–16](https://korpora.org/kant/aa04/401.html)将严义特殊善定位于**法则表象真正决定意志**，而非结果。**康德论的是效果可由别因产生，不是同一主体去掉义务动机仍发生/不发生同一外显行为**；这使既有研究`N_B(g,a)`仍未定，新`N_E(e)`仅记`OTHER_CAUSES_CAN_PRODUCE_EXPECTED_EFFECT`这种可能性。**必须分清 e（预期效果）与 a（外显行为）和 m（实际准则）三个受评对象**。
+- **AA401敬重脚注复核**：[AA4:401n](https://korpora.org/kant/aa04/401.html)`Achtung`为法则在主体上的效果而不是法则本身原因。该页**只属跨段校验而非新主试验范围**，学院版D1不升原印影像D3。依然须独立检验AA400`alles materielle Princip entzogen`及`ganz absondern`对Kahn实际友情次要动机的严格意义。
+- **结果**：[原典文本/逻辑报告](../05-audit/BK3-AA399-401-EFFECT-ALTERNATIVE-CAUSES-NECESSITY-AND-RATIONAL-FEELING-2026.md)、P002**§二十八**、[同U01机读模型v1.12](../03-comparisons/BK3-COUNTERFACTUAL-BASING-EVIDENCE-PROTOCOL-2026.json)；案例E10/A4/U5原样、独立哲学0/7。
+
+### K-SEC-78｜Wood2008《Kantian Ethics》第二章§4新核印35–38：感情在场≠经验倾向作形式决定根据
+
+- **来源身份**：[Wood Cambridge《Kantian Ethics》排印原书、第三方托管PDF](https://circuitdebater.org/w/images/4/49/Allen_W._Wood_-_Kantian_Ethics_%282007%29.pdf)。本轮新增直读第2章§4“Duty, Feeling, and Desire”印**35–38**的作者连续文本，并用`web` PDF截图实际目视**印35（PDF零基54）及印38（PDF零基57）**，与之前K-SEC-76的印25–34及K-SEC-77的印41–42互为不同真实页范围。Cambridge2008版权页/部分2007出版索引冲突保持，**此PDF第三方托管并非出版社正式全文开放**，也**不是Wood2014 OUP§1.5正文**。
+- **印35–36**：Wood反对将康德式“从义务”解释成**感情/欲求全部消失**，讨论由理性决定所生的敬重、关怀、欲求与先有经验快感再促成行动的**经验倾向**的因果次序。印38：自然同情虽能促成合义行动，但不能单独提供**普遍法则的理性普遍性**；因此不能把`NO_MATERIAL_PRINCIPLE_AS_UNCONDITIONAL_GROUND`误译`NO_FEELINGS_OR_DESIRES_AT_ALL`。
+- **对U01的严格证据上限**：Wood认为理性所生关怀可以与义务相容，**没有证明U01中友情正面择a就是这种理性关怀**；不可凭`FRIENDSHIP`字面升级`KAHN_WK`为历史康德已证。Wood在书中引用MS6及KpV5等后作是学者跨作品解释，未完成1785/V008双边原印校勘，不能写成康德原文AA400亲自定义的现代动机时间序。
+- **本批成果**：与K-PRI-39同份[原典及Wood§4一手对抗审计](../05-audit/BK3-AA399-401-EFFECT-ALTERNATIVE-CAUSES-NECESSITY-AND-RATIONAL-FEELING-2026.md)、P002§28、原模型v1.12。**独立哲学验收仍0/7，原印D3未核，PR38 Draft不合并、无Actions/CI。**
