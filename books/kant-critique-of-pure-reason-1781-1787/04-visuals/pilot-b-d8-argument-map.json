@@ -3860,6 +3860,121 @@
         "KCPR-089"
       ],
       "revision_trigger": "D49 G48-E/M 与 CPR B224 量概念论域独立许可。"
+    },
+    {
+      "id": "P-D49-01",
+      "kind": "PREMISE",
+      "label": "康德允许Abwiegen称重，等同外部条件下引力间接机械计量",
+      "version": "A+B+MFNS+researcher",
+      "anchors": [
+        "AA IV541:14–26"
+      ],
+      "status": "open",
+      "evidence_type": "T",
+      "rationale": "原典转录与出版社摘要/研究者模型分级；无原印影像和独立哲学审查。",
+      "source_refs": [
+        "KCPR-087"
+      ],
+      "revision_trigger": "D50 检称重比例律与B224物质/内感官论域。"
+    },
+    {
+      "id": "P-D49-02",
+      "kind": "PREMISE",
+      "label": "内感官意识程度消失为条件性讨论；单凭我不能证明灵魂实体持存",
+      "version": "A+B+MFNS+researcher",
+      "anchors": [
+        "AA IV542:12–37;543:01–15"
+      ],
+      "status": "open",
+      "evidence_type": "T",
+      "rationale": "原典转录与出版社摘要/研究者模型分级；无原印影像和独立哲学审查。",
+      "source_refs": [
+        "KCPR-087",
+        "KCPR-085"
+      ],
+      "revision_trigger": "D50 检称重比例律与B224物质/内感官论域。"
+    },
+    {
+      "id": "P-D49-03",
+      "kind": "PREMISE",
+      "label": "B224总量原则与AA III164综合证明义务及经验现象论域相伴",
+      "version": "A+B+MFNS+researcher",
+      "anchors": [
+        "AA III162/164–165"
+      ],
+      "status": "open",
+      "evidence_type": "T",
+      "rationale": "原典转录与出版社摘要/研究者模型分级；无原印影像和独立哲学审查。",
+      "source_refs": [
+        "KCPR-072"
+      ],
+      "revision_trigger": "D50 检称重比例律与B224物质/内感官论域。"
+    },
+    {
+      "id": "O-D49-01",
+      "kind": "OBJECTION",
+      "label": "CM49-W不同外部引力条件下相同称重值可有不同物质量",
+      "version": "A+B+MFNS+researcher",
+      "anchors": [
+        "D49 §二"
+      ],
+      "status": "open",
+      "evidence_type": "I",
+      "rationale": "原典转录与出版社摘要/研究者模型分级；无原印影像和独立哲学审查。",
+      "source_refs": [
+        "KCPR-087"
+      ],
+      "revision_trigger": "D50 检称重比例律与B224物质/内感官论域。"
+    },
+    {
+      "id": "O-D49-02",
+      "kind": "OBJECTION",
+      "label": "CM49-V/P同体积不同量、连续可分允许加法测度；模型不证明动力学经验律",
+      "version": "A+B+MFNS+researcher",
+      "anchors": [
+        "D49 §二"
+      ],
+      "status": "open",
+      "evidence_type": "I",
+      "rationale": "原典转录与出版社摘要/研究者模型分级；无原印影像和独立哲学审查。",
+      "source_refs": [
+        "KCPR-087"
+      ],
+      "revision_trigger": "D50 检称重比例律与B224物质/内感官论域。"
+    },
+    {
+      "id": "S-D49-01",
+      "kind": "SOURCE",
+      "label": "Guyer1987第一类比A182/B224异文只读Cambridge出版社摘要",
+      "version": "A+B+MFNS+researcher",
+      "anchors": [
+        "Guyer1987 ch9摘要"
+      ],
+      "status": "open",
+      "evidence_type": "E",
+      "rationale": "原典转录与出版社摘要/研究者模型分级；无原印影像和独立哲学审查。",
+      "source_refs": [
+        "KCPR-090"
+      ],
+      "revision_trigger": "D50 检称重比例律与B224物质/内感官论域。"
+    },
+    {
+      "id": "Q-D49-01",
+      "kind": "OPEN_QUESTION",
+      "label": "称重校准与B224对内感官现象实体量的量词域需无循环独立许可",
+      "version": "A+B+MFNS+researcher",
+      "anchors": [
+        "D49 §三/四"
+      ],
+      "status": "open",
+      "evidence_type": "I",
+      "rationale": "原典转录与出版社摘要/研究者模型分级；无原印影像和独立哲学审查。",
+      "source_refs": [
+        "KCPR-087",
+        "KCPR-072",
+        "KCPR-090"
+      ],
+      "revision_trigger": "D50 检称重比例律与B224物质/内感官论域。"
     }
   ],
   "edges": [
@@ -7899,6 +8014,141 @@
         "所有实体的任意程度数值必须不变"
       ],
       "revision_trigger": "D49 同速经验测定与可加性/论域逐门审计。"
+    },
+    {
+      "id": "I-D49-E01",
+      "from": "P-D49-01",
+      "to": "Q-D48-01",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B+1786+secondary+researcher",
+      "anchor": "AA IV541–543; AA III162/164–166",
+      "warrant": "研究者条件性依赖与有限模型，非独立证明。",
+      "alternatives": [
+        "称重禁止",
+        "意识程度衰弱即可证灵魂真实灭失"
+      ],
+      "revision_trigger": "D50 正向许可证与独立验收"
+    },
+    {
+      "id": "I-D49-E02",
+      "from": "P-D49-02",
+      "to": "Q-D49-01",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B+1786+secondary+researcher",
+      "anchor": "AA IV541–543; AA III162/164–166",
+      "warrant": "研究者条件性依赖与有限模型，非独立证明。",
+      "alternatives": [
+        "称重禁止",
+        "意识程度衰弱即可证灵魂真实灭失"
+      ],
+      "revision_trigger": "D50 正向许可证与独立验收"
+    },
+    {
+      "id": "I-D49-E03",
+      "from": "P-D49-03",
+      "to": "Q-D49-01",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B+1786+secondary+researcher",
+      "anchor": "AA IV541–543; AA III162/164–166",
+      "warrant": "研究者条件性依赖与有限模型，非独立证明。",
+      "alternatives": [
+        "称重禁止",
+        "意识程度衰弱即可证灵魂真实灭失"
+      ],
+      "revision_trigger": "D50 正向许可证与独立验收"
+    },
+    {
+      "id": "I-D49-E04",
+      "from": "O-D49-01",
+      "to": "Q-D49-01",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B+1786+secondary+researcher",
+      "anchor": "AA IV541–543; AA III162/164–166",
+      "warrant": "研究者条件性依赖与有限模型，非独立证明。",
+      "alternatives": [
+        "称重禁止",
+        "意识程度衰弱即可证灵魂真实灭失"
+      ],
+      "revision_trigger": "D50 正向许可证与独立验收"
+    },
+    {
+      "id": "I-D49-E05",
+      "from": "O-D49-02",
+      "to": "Q-D48-01",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B+1786+secondary+researcher",
+      "anchor": "AA IV541–543; AA III162/164–166",
+      "warrant": "研究者条件性依赖与有限模型，非独立证明。",
+      "alternatives": [
+        "称重禁止",
+        "意识程度衰弱即可证灵魂真实灭失"
+      ],
+      "revision_trigger": "D50 正向许可证与独立验收"
+    },
+    {
+      "id": "I-D49-E06",
+      "from": "S-D49-01",
+      "to": "P-D49-03",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B+1786+secondary+researcher",
+      "anchor": "AA IV541–543; AA III162/164–166",
+      "warrant": "研究者条件性依赖与有限模型，非独立证明。",
+      "alternatives": [
+        "称重禁止",
+        "意识程度衰弱即可证灵魂真实灭失"
+      ],
+      "revision_trigger": "D50 正向许可证与独立验收"
+    },
+    {
+      "id": "I-D49-E07",
+      "from": "P-D49-01",
+      "to": "P-D48-03",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B+1786+secondary+researcher",
+      "anchor": "AA IV541–543; AA III162/164–166",
+      "warrant": "研究者条件性依赖与有限模型，非独立证明。",
+      "alternatives": [
+        "称重禁止",
+        "意识程度衰弱即可证灵魂真实灭失"
+      ],
+      "revision_trigger": "D50 正向许可证与独立验收"
+    },
+    {
+      "id": "I-D49-E08",
+      "from": "P-D49-02",
+      "to": "O-D48-01",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B+1786+secondary+researcher",
+      "anchor": "AA IV541–543; AA III162/164–166",
+      "warrant": "研究者条件性依赖与有限模型，非独立证明。",
+      "alternatives": [
+        "称重禁止",
+        "意识程度衰弱即可证灵魂真实灭失"
+      ],
+      "revision_trigger": "D50 正向许可证与独立验收"
+    },
+    {
+      "id": "I-D49-E09",
+      "from": "Q-D49-01",
+      "to": "Q-D47-01",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B+1786+secondary+researcher",
+      "anchor": "AA IV541–543; AA III162/164–166",
+      "warrant": "研究者条件性依赖与有限模型，非独立证明。",
+      "alternatives": [
+        "称重禁止",
+        "意识程度衰弱即可证灵魂真实灭失"
+      ],
+      "revision_trigger": "D50 正向许可证与独立验收"
     }
   ]
 }
