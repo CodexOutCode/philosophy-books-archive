@@ -1,5 +1,9 @@
 # 接手说明｜当前阶段
 
+## 2026-10-31 接力｜P001 1786原印印6/7核验与忠实候选译文
+
+新的可复核页级结果：[P001 1786原版印6/7审计](../05-audit/P001-1786-PRINT6-7-SCHEINEN-MISOLOGIE-TELEOLOGY-2026.md)。真正在Paderborn1786分章PDF零起第**6/7页**目视Fraktur及印页号：印6出现`Wissenschaften (die ... zu seyn scheinen)`且**括号前无逗号**，AA395.36处的A2从D1升级**D3**；1785 Orr转录仍`scheint`、括号前逗号，**A1原图未核、双版D3=false**。印7原文保留`wo anders`自然合目的性的条件与善良意志`nicht das einzige und das ganze`。独立[AA编辑风险JSON AAE-002](../01-sources/aa-editorial-errata-watchlist-2026.json)已升级；[P001](../02-annotations/pilot/KG-P001-good-will-opening.md)新增AA395–396节译及AA396.14–26真正完整句法候选译稿，两者须区别引用。补新源K-PRI-43；**下一真任务**A1原印p6与p13–16，不可因A2图证扩成A1；H1/H2、独立证明0/7未关。PR38 Draft、旧V项和U01不变，禁Actions/CI。
+
 ## 2026-10-31 接力新增｜Kraft/Schönecker (2000) AA编辑证据与第一部分定位纠错
 
 [三页专题论文本次完整可提取文本审读](../01-sources/AA-MENZER-KRAFT-SCHOENECKER-2000-TEXTCRITICAL-AUDIT-2026.md)：作者指出Menzer的AA总体可用但有实质异文选择、文本修订及大量共同逗号删去；尤其其学术文章将`Luxus des Verstandes`记作`396,36`，经本轮核原AA网页确定应是**AA395.36**，并由1785 D1核到`scheint`、AA/1786数字层`scheinen`。**源论文页图未核、1785原印仍缺**。Schoenecker2015词条直接提及1786第二版总体最可靠，并不意味着版别证据免检。工作产物有[AA编辑风险JSON](../01-sources/aa-editorial-errata-watchlist-2026.json)、[版别政策增补](../01-sources/EDITION-POLICY.md)。不要把8项`AAE-*`当作作者原9条`V-*`加计，也别凭“500多个逗号”断言AA400那一处特定逗号被删。下一步争取1785影像、AA395.36原页双侧核对，再处理真正影响P001/P002论证的句法；哲学独审0/7，PR38 Draft禁merge/Actions。
