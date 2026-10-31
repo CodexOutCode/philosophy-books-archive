@@ -1,5 +1,9 @@
 # 唯一长期 TODO｜《道德形而上学奠基》
 
+## 2026-10-31 新校勘实录｜1786版四条异文从D1升D3；原始表8/9，离线验证器对齐
+
+已直接重看[Paderborn1786第二版第一节25页原印PDF](https://digital.ub.uni-paderborn.de/download/pdf/8078921.pdf)，目视印页**2、6、7、11**并辨认V-001 `Hochschätzung`、V-002 `ist`、V-006 `Erfüllung eines Zwecks`、V-007 `scheinen`及介词移位；[四项页级校勘和解释审计](../05-audit/KG-1786-A2-FOUR-VARIANTS-PRINT-P2-P6-P7-P11-2026.md)已提交。原作者版本登记[variant-register v0.4](../01-sources/variant-register.json)已逐个更新证据URL/印页/PDF索引/短语/日期，1786第二版**8/9项单侧D3**，仅V-008原印p80尚缺；**1785初版0/9影像D3、独立编辑审阅0/9、双版完成FALSE**。为避免PR验证失败，已把[离线schema检查器](../05-audit/validate_variant_register.py)同步更新为v0.4及8个确切页码白名单，拒绝初版虚假D3；本轮作者侧JS逐项状态/页码交叉检查**无异常**，未运行Actions/CI。中文实体交付：[P001 AA4:394–397连续自译](../02-annotations/pilot/KG-P001-AA394-397-CONTIGUOUS-CHINESE-DRAFT-2026.md)将A2 `eines Zwecks`落实为“实现**一个唯有理性能够规定的目的**”，并另注1785 A1-D1 `des Zwecks` 的“那一目的”语感；[P002](../02-annotations/pilot/KG-P002-duty-and-moral-worth.md)补V002虚拟式→直陈式的思想实验译注。**接力**：初版印2/6/7/11及13–17影像仍是P0；二版剩V008 p80；H1/H2继续OPEN，哲学独证0/7，PR38 Draft禁合并和CI。
+
 ## 2026-10-31 续研｜AA394–397自然目的论异议—回应校准＋连续中文稿已交付
 
 已对[AA394.32–395.03](https://korpora.org/kant/aa04/394.html)、395–396与Kleingeld2025§V再做实质原典/学术对照，确认此前只作独立自然目的演绎的框架**须补「康德自提质疑→在自然合目的前提内回应」的论证功能**。交付[新三重功能/反模型审计](../05-audit/P001-AA394-397-TELEOLOGY-OBJECTION-REPLY-KLEINGELD-2025-2026.md)、真正[AA394.32–397.10连续中文候选译稿](../02-annotations/pilot/KG-P001-AA394-397-CONTIGUOUS-CHINESE-DRAFT-2026.md)（补齐原AA395.08–396.13节译缺口）、[P001论证图仅元数据升级](../04-visuals/pilot/KG-P001-argument-network.json)，保留8节点/6边、SVG6箭头，不新增关系。作者侧JS核对段落六块均覆盖、边端点无悬空、三逻辑赋值可区分相容性/唯一性；**不等于**运行Python/CI或独立哲学审查。1785初版原印影像BSB v2/v3及IA仍不可读取，不升D3；后续应优先对本连续稿逐段作A1/A2原印勘校，再复核H1/H2、Kleingeld竞争解释。V001–V009、10E/4A/5U、独立7门0通过、Draft PR38及禁Actions/CI不变。
