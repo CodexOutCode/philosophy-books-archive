@@ -44,7 +44,7 @@ def validate(d):
     assert edge["kahn_note6_also_pos_refers_to_wood2008_chapter2"] is True
     ns={r["id"]:r for r in nn["formalized_necessities"]}
     assert set(ns)=={"NC","NB","NX"}
-    assert ns["NC"]["symbol"]=="N_C(g,m)" and ns["NC"]["U01"]=="TRUE_STIPULATED"
+    assert ns["NC"]["symbol"]=="N_C(g,m)" and ns["NC"]["U01"]=="TRUE_STIPULATED_REAL_GATE"
     assert ns["NB"]["symbol"]=="N_B(g,a)" and ns["NB"]["U01"]=="UNDETERMINED"
     assert ns["NX"]["symbol"]=="N_X(g,a)" and ns["NX"]["U01"]=="UNDETERMINED"
     neq={r["id"]:r for r in nn["non_entailments"]}
