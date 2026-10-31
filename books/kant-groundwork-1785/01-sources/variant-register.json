@@ -250,7 +250,60 @@
       "readings_are_from": [
         "Stephen Orr 1785 and 1786/1903 parallel transcription"
       ],
-      "notes": "哲学影响只作研究命题；不得视为已证明的作者修订意图。"
+      "notes": "哲学影响只作研究命题；不得视为已证明的作者修订意图。 2026-10-31: print80 has independent adjacent first-v-second reading als/aus at 80.14 and layout difference 80.2–3, while Maxime/Materie remains later editorial emendation. D1 only; see adjacent_print80_loci_2026.",
+      "adjacent_print80_loci_2026": {
+        "research_report": "books/kant-groundwork-1785/05-audit/V008-AA436-PRINT80-TWO-DIFFERENT-EDITION-EVENTS-2026.md",
+        "scope": "D1 digital transcription only; DO NOT COUNT AS ADDITIONAL V-ID; print80 both images unseen",
+        "source_orr_notes": "https://groundlaying.appspot.com/html/diffNotes.html",
+        "source_aa": "https://korpora.org/kant/aa04/436.html",
+        "events": [
+          {
+            "id": "V008-A",
+            "printed_locus": "80.7",
+            "aa_locus": "4:436.19",
+            "classification": "LATER_EDITORIAL_EMENDATION_NOT_1785_TO_1786_CHANGE",
+            "A1_1785": "eine Maxime",
+            "A2_1786": "eine Maxime",
+            "edited_1786v": "eine Materie",
+            "AA_1903": "eine Materie",
+            "A1_D3": false,
+            "A2_D3": false
+          },
+          {
+            "id": "V008-B",
+            "printed_locus": "80.14",
+            "aa_locus": "4:436.24",
+            "classification": "FIRST_TO_SECOND_AUTHOR_EDITION_READING_DIFFERENCE",
+            "A1_1785": "als eigener Gesetzgebung",
+            "A2_1786": "aus eigener Gesetzgebung",
+            "AA_1903": "aus eigener Gesetzgebung",
+            "A1_D3": false,
+            "A2_D3": false,
+            "translation_note": "A1 syntax ambiguous; do not assert intentional philosophical shift without print and context check"
+          },
+          {
+            "id": "V008-C",
+            "printed_locus": "80.2-3",
+            "aa_locus": "4:436.13-15",
+            "classification": "EDITION_LAYOUT_PARAGRAPH_BREAK",
+            "A1_1785": "first numbered point continues after Alle Maximen haben nämlich",
+            "A2_1786": "first numbered point begins as separate paragraph",
+            "A1_D3": false,
+            "A2_D3": false
+          }
+        ],
+        "image_access": {
+          "A1_1785_BSB_manifest": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10926990/manifest",
+          "A1_1785_IA_pdf": "https://archive.org/download/grundlegungzurm00vorlgoog/grundlegungzurm00vorlgoog.pdf",
+          "A2_1786_IIIF_manifest": "https://digital.ub.uni-paderborn.de/i3f/v20/8074371/manifest",
+          "A2_1786_candidate_canvas_id": "8079002",
+          "A2_1786_canvas_id_obtained_by": "ordered manifest section range offset from print page25; image not read",
+          "A2_1786_section2_pdf": "https://digital.ub.uni-paderborn.de/download/pdf/8078946.pdf",
+          "first_edition_image_seen": false,
+          "second_edition_image_seen": false,
+          "bilateral_original_image_collation_completed": false
+        }
+      }
     },
     {
       "id": "V-009",
