@@ -1,5 +1,9 @@
 # 验收与修订日志
 
+## 2026-10-31 增量记录｜AA400→401续句与1786原印p14–15直接核验（作者侧）
+
+交付：[专项审计/中文版试译/U01解释桥](../05-audit/BK3-AA400-401-MAXIME-CONTINUATION-FIRST-SECOND-EDITION-SCOPE-2026.md)。实际目视Paderborn 1786年第二版原印PDF零基p14、p15：p14末与p15顶端为前句跨页，p15同页含`mithin die Maxime ... Folge zu leisten`完整句，而学院版AA400.33→401.01–02人为断页。1785/1786分版数字转录亦核该句，却**不等于1785原印已看**。候选试译未宣称终版；U01已设真条件及v1.14、旧10E/4A/5U不变。**验收：1786局部图像证据有；1785 D3无；双版D3对校无；独立哲学证明0/7；完整脚本/CI未运行，GitHub Actions仍禁止；PR38仍Draft。**
+
 ## 2026-10-31｜1786 Hartknoch第二版原印p12–16直接图证；1785原版仅馆藏目录
 
 - **核了真实什么**：[Paderborn原书书目](https://digital.ub.uni-paderborn.de/eab/content/titleinfo/8074371)对`1786`、`Zweyte Auflage`、`Riga Hartknoch`和影像版权做馆方核实。已实际用网页PDF原生`screenshot`检查[原印第一节PDF](https://digital.ub.uni-paderborn.de/download/pdf/8078921.pdf)零起第**12/13/14/15/16**页=书印12–16，看到原始Fraktur、纸页脚注、p14→p15跨页折行。此前仅有AA-D1的第二命题和`Maxime`脚注，现在**有1786第二版原印图证**；主要AA400.25–29法则敬重对象子句和29–33`Nun soll eine Handlung aus Pflicht`新句**可按原印页面分界**，不能为了Kahn弱化`ganz absondern`，也不能武断判Wood/Herman或Kahn胜。
