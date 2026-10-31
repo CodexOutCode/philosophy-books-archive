@@ -19,7 +19,7 @@
   "records": [
     {
       "id": "V-001",
-      "location": "AA 4:393-394",
+      "location": "AA 4:394.02",
       "line_1785": "2.16",
       "line_1786": "2.16",
       "reading_1785": "Schätzung",
@@ -50,7 +50,7 @@
     },
     {
       "id": "V-002",
-      "location": "AA 4:398",
+      "location": "AA 4:398.24",
       "line_1785": "11.4",
       "line_1786": "11.4",
       "reading_1785": "wäre",
@@ -171,7 +171,7 @@
     },
     {
       "id": "V-006",
-      "location": "AA 4:395-396",
+      "location": "AA 4:396.35",
       "line_1785": "7.27",
       "line_1786": "7.27",
       "reading_1785": "Erfüllung des Zwecks",
@@ -202,7 +202,7 @@
     },
     {
       "id": "V-007",
-      "location": "AA 4:395",
+      "location": "AA 4:395.36–396.01",
       "line_1785": "6.6-8",
       "line_1786": "6.6-8",
       "reading_1785": "scheint; an Mühseligkeit ... als Glückseligkeit",
