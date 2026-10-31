@@ -33,6 +33,7 @@
 - [P001 1786原印第6–7页视觉核验、AA395.36异文、自然目的论与译注](05-audit/P001-1786-PRINT6-7-SCHEINEN-MISOLOGIE-TELEOLOGY-2026.md)
 - [P001 AA394–397自然目的论「自提质疑—回应—逆溯」哲学审计](05-audit/P001-AA394-397-TELEOLOGY-OBJECTION-REPLY-KLEINGELD-2025-2026.md)
 - [P001 AA394.32–397.10连续中文候选译稿（非节译）](02-annotations/pilot/KG-P001-AA394-397-CONTIGUOUS-CHINESE-DRAFT-2026.md)
+- [1786第二版四项原印实核：V001/002/006/007，印p2/6/7/11及译注](05-audit/KG-1786-A2-FOUR-VARIANTS-PRINT-P2-P6-P7-P11-2026.md)
 - [P002 义务与道德价值研究卡](02-annotations/pilot/KG-P002-duty-and-moral-worth.md)
 - [P002两版候选译法与论证回归](02-annotations/pilot/KG-P002-VERSIONED-CLOSE-READING.md)
 - [P002原版印页15–17：准则、敬重与普遍立法推理桥](02-annotations/pilot/KG-P002-TRANSITION-15-17.md)
