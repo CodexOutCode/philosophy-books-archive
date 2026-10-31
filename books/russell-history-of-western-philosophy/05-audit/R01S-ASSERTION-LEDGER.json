@@ -1,0 +1,125 @@
+{
+  "batch": "R01-S",
+  "date": "2026-10-31",
+  "candidate_count": 9,
+  "cumulative_r01_candidates": 151,
+  "source_cards_total": 238,
+  "source_ids_added": [
+    "S231",
+    "S232",
+    "S233",
+    "S234",
+    "S235",
+    "S236",
+    "S237",
+    "S238"
+  ],
+  "status": "provisional",
+  "ibn_rushd_poetics_original_arabic_author_text_read": true,
+  "ibn_tumlus_poetics_folio158_editorial_arabic_passage_read": true,
+  "independent_author_texts_directly_compared": true,
+  "ibn_rushd_rhetoric_corresponding_arabic_passage_read": false,
+  "farabi_canons_original_arabic_text_read": true,
+  "farabi_proportion_original_arabic_read": false,
+  "escorial_649_original_codex_photo_viewed": false,
+  "ibn_rushd_badawi1953_butterworth1986_collated": false,
+  "independent_peer_review": false,
+  "russell_1945_first_print_photographed": false,
+  "github_actions_or_ci_run": false,
+  "items": [
+    {
+      "id": "R01S-C01",
+      "source_ids": [
+        "S231",
+        "S232"
+      ],
+      "status": "provisional",
+      "independent_review": false,
+      "original_manuscript_photo_checked": false
+    },
+    {
+      "id": "R01S-C02",
+      "source_ids": [
+        "S231",
+        "S232"
+      ],
+      "status": "provisional",
+      "independent_review": false,
+      "original_manuscript_photo_checked": false
+    },
+    {
+      "id": "R01S-C03",
+      "source_ids": [
+        "S232",
+        "S231"
+      ],
+      "status": "provisional",
+      "independent_review": false,
+      "original_manuscript_photo_checked": false
+    },
+    {
+      "id": "R01S-C04",
+      "source_ids": [
+        "S232",
+        "S231"
+      ],
+      "status": "provisional",
+      "independent_review": false,
+      "original_manuscript_photo_checked": false
+    },
+    {
+      "id": "R01S-C05",
+      "source_ids": [
+        "S231",
+        "S232"
+      ],
+      "status": "provisional",
+      "independent_review": false,
+      "original_manuscript_photo_checked": false
+    },
+    {
+      "id": "R01S-C06",
+      "source_ids": [
+        "S231",
+        "S236"
+      ],
+      "status": "provisional",
+      "independent_review": false,
+      "original_manuscript_photo_checked": false
+    },
+    {
+      "id": "R01S-C07",
+      "source_ids": [
+        "S233",
+        "S234",
+        "S235"
+      ],
+      "status": "provisional",
+      "independent_review": false,
+      "original_manuscript_photo_checked": false
+    },
+    {
+      "id": "R01S-C08",
+      "source_ids": [
+        "S231",
+        "S232",
+        "S236"
+      ],
+      "status": "provisional",
+      "independent_review": false,
+      "original_manuscript_photo_checked": false
+    },
+    {
+      "id": "R01S-C09",
+      "source_ids": [
+        "S232",
+        "S237",
+        "S236",
+        "S238"
+      ],
+      "status": "provisional",
+      "independent_review": false,
+      "original_manuscript_photo_checked": false
+    }
+  ]
+}

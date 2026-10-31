@@ -1,21 +1,20 @@
-# 罗素《西方哲学史》断点接力：R01-R取得三组原语文本（2026-10-31）
+# 罗素《西方哲学史》研究接力：R01-S 两位阿拉伯原作者《诗学》真正并排对读（2026-10-31）
 
-仓库`Urizums/edit-Philosophy-book-adaptation`，分支`research/russell-r00-r03-migration`，范围`books/russell-history-of-western-philosophy/`，同一[Draft PR #41](https://github.com/Urizums/edit-Philosophy-book-adaptation/pull/41)。禁止Ready/merge/触发任何GitHub Actions或CI。
+仓库`Urizums/edit-Philosophy-book-adaptation`；分支`research/russell-r00-r03-migration`；项目目录`books/russell-history-of-western-philosophy/`；保持[Draft PR #41](https://github.com/Urizums/edit-Philosophy-book-adaptation/pull/41)不Ready、不合并、不做CI。
 
-## 本轮直接执行成果
+## 本批确定完成的结果
 
-R01 **142张**`provisional`候选：A7+B8+C9+D4+E7+F4+G8+H8+I6+J6+K7+L10+M10+N9+O10+P9+Q10+R10。**R05仍22张，R06仍18张，不把R01跨研究卡计两遍**。
+- R01 累计 **151张`provisional`候选卡**：A7+B8+C9+D4+E7+F4+G8+H8+I6+J6+K7+L10+M10+N9+O10+P9+Q10+R10+S9。R05仍22卡、R06仍18卡，跨章成果**不双计**。
+- **S231真实新增独立原作者阿语**：Graeco-Arabic Studies数字库提供Ibn Rushd《亚氏诗学中篇注释》Badawī1953 pp201–250 的阿语完整文本：开篇区分希腊专有诗法/共通法、模仿比喻与海洋隐喻，后文区分诗模仿与修辞说服，并用安达卢西亚/阿拉伯诗人作品举例。对这一数字文本精确查蜂蜜等字形未见。不是12世纪手稿照片或1986新校本。
+- **S232旧S228同篇更深入/版本纠偏**：Aouad2004原文经Fouad Ben Ahmed2020阿语译注，其编辑明确说**自己**核了Escorial Arabic ms649，本文公开folio158r–v阿语；**我方没有看稿页**。蜂蜜与المرار（胆汁/苦液，词义尚需校）都黄→错误二格；暗中换位成‘凡黄色都属苦液’→看似有效第一格但假前提。另举狮子/海洋隐喻。
+- **本批最重要的不同**：Ibn Rushd《诗学》原文确有模仿、隐喻、诗/修辞区别，也举‘他是海洋’，但当前Badawī1953可检本没找到后学的蜂蜜和非法换位完整论证；Aouad的研究也认为这一段没有Ibn Rushd《诗学》的对应。这是**文献见证限定的缺席**而非绝对原创证明。
+- **S233法拉比《诗人术法》阿语本身已读**，其诗性话语/模仿/潜在推理说说明此传统更早，S234 SEP从**另一著作**记法拉比人/太阳、剑/火二格无效例，S2352002期刊仅摘要。不得把另一书的原始例子冒充S233此篇直接见到。
+- S236为Ibn Rushd1986另外校本**书目**，S237为Ibn Tumlus Brill2020全本校订**书目**，S238为Ibn Rushd《修辞学》1967原著阿语**馆藏**；都没有对应实页读取。
 
-1. **S224** 在线阿拉伯文《治愈之书·逻辑·三段论》p66第七章**作者正文**确实读到条件推理定义反例，非S221编者前言；但完整《三段论》IV–VI/页231–407未读，**绝不可称五类原书已验**。
-2. **S225** 伊本西那另一部《拯救之书》pp38–43阿文作者连续章节直读：肯定/否定关系、全称特称条件、前后件混合、选言条件/排中条件和肯定前件/否定后件。**和《治愈》分书**，可能有线上排字错误。
-3. **S226** Buridan《Tractatus de consequentiis》拉丁文Liber I §1.3–1.4直接读：后承定义争论、形式/实质、通过补必要前提把非形式推论还原、`ut nunc`条件。其编辑依据Hubien1976拉丁校本，不是14世纪手稿页。**S227** Biblissima定位梵蒂冈Pal.lat.994 fol140ra–152va，海德堡图像Anubis拒绝，不能宣‘见到原手稿’。
-4. **S228** Maroun Aouad/Fouad Ben Ahmed文章在HTML编辑刊出伊本图姆卢斯《诗学》**folio158r-v的作者阿文短段**及自己的哲学解释。蜂蜜/黄色与苦物推理乃特定诗性误认、还谈狮子比喻。专业作者认为其《修辞学》《诗学》回应/借鉴伊本鲁世德的同类注释，但本项目**没有读伊本鲁世德独立阿语相同段**，不得升级成独立对应校验。S229只是1916图书目录。
-5. **S230** Stephen Read2014英文《论后承》机构书目（全文未读）。原语直接阅读不是学者终审。
+成果：[研究九卡](../02-annotations/R01-s-poetics-compare.md)、[原语/逻辑/传承矩阵](../03-comparisons/R01S-AVERROES-TUMLUS-POETICS-CROSSWALK.md)、[范围审计](../05-audit/R01S-ACCESS-LOG.md)、[断言台账](../05-audit/R01S-ASSERTION-LEDGER.json)。
 
-完整成果：[R十卡](../02-annotations/R01-r-original-language-logic.md)、[三作者逻辑对照](../03-comparisons/R01R-ORIGINAL-LANGUAGE-LOGIC-CROSSWALK.md)、[访问与失败](../05-audit/R01R-ACCESS-LOG.md)、[断言JSON](../05-audit/R01R-ASSERTION-LEDGER.json)。
+## R01-T 必须是新证据，不要只换名字再重复R01-S
 
-## 继续 R01-S 的动作不是空泛再规划
+首选两条中的一条做**真正变异核验**：Ibn Rushd《修辞学》实际阿语段落关于sign-syllogism、inverse of consequent，与Ibn Tumlus fol158r-v对比；其次Ibn Rushd1986 Butterworth/Haridi《诗学》原书p相应位置查蜂蜜、相似/因果。若未访问到，应转R02、R03或R05/R06其他具名论证，不继续无限总结同一篇。保存Poetics vs Rhetoric原书界限、1953 vs1986版刻差别。
 
-直接挑一项补**真正缺口**：查伊本鲁世德《论修辞》《论诗》已出版阿文中的某一实例，与Ibn Tumlus阿文《诗学》fol158r-v的蜂蜜/狮子比喻**两个原著真正平行对读**；或经合法访问打开Pal.lat.994 fol140ra—152va看具体稿页，核Hubien1976 §1.4。另一目标是Ibn Sina Qiyās完整条件推理章的真阿文原段（别把《拯救》当作同一书）。R02/R03/R04/R05/R06/R07其余批次按此前交接并行覆盖，不反复同一传承史。
-
-硬边界：Russell1945美初印未见，原稿手迹未读，全部provisional；不碰其他书/根README/PR37或`.github/workflows`，不运行/启用/触发GitHub Actions CI、不强推、不自动合并、不上传版权书本体。
+用户GitHub Actions/CI额度已尽，**绝对禁止创建/运行/触发Actions和CI**；仅常规GitHub静态文件操作，不动`.github/workflows`/其他书/根README/PR37，不强推不合并，不上传版权书原文全文；所有研究卡保持provisional，未独立盲审。

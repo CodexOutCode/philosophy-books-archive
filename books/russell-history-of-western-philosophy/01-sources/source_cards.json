@@ -2033,9 +2033,9 @@
       "type": "Maroun_Aouad_edited_Ibn_Tumlus_poetic_syllogism_arabic_folios_158",
       "url": "https://philosmus.org/archives/2313",
       "access": "SCHOLARLY_EDITION_WITH_PUBLISHED_SHORT_ARABIC_PRIMARY_PASSAGE_READ",
-      "read_scope": "Read Maroun Aouad / Fouad Ben Ahmed Arabic article including a newly edited passage of Ibn Ṭumlūs al-Madkhal fī ṣināʿat al-manṭiq Book of Poetry, marked manuscript folio 158r–v (line near site section after list of books): imitative simile, honey-yellow versus bitter/yellow (misconverting an affirmative universal), symbolic poetry in the second/first figures and voluntary behavior; the modern editor directly compares other sections of Ibn Tumlus's Rhetoric/Poetics with Averroes' summaries, but latter actual full text not personally read here.",
+      "read_scope": "Read Maroun Aouad / Fouad Ben Ahmed Arabic article including a newly edited passage of Ibn Ṭumlūs al-Madkhal fī ṣināʿat al-manṭiq Book of Poetry, marked manuscript folio 158r–v (line near site section after list of books): imitative simile, honey-yellow versus bitter/yellow (misconverting an affirmative universal), symbolic poetry in the second/first figures and voluntary behavior; the modern editor directly compares other sections of Ibn Tumlus's Rhetoric/Poetics with Averroes' summaries, but latter actual full text not personally read here.; R01-S re-read same article with manuscript provenance correction: translator Fouad Ben Ahmed explicitly collated Escorial Arabic 649 and notes differences; now S232 records the new editorial reading boundary. Same article not independent second primary witness.",
       "supports": "A named later Arabic intellectual's original-language argument and a scholarly testable, specific reworking of traditions linked to Averroes, strong evidence against no subsequent work or pure mechanical copying.",
-      "does_not_support": "Not the manuscript photo, not a complete edition of Ibn Tumlus, and does NOT prove the folio158 poetic syllogism directly quotes or cites Averroes; editorial reconstruction/commentary must be separated from Ibn Tumlus's own words."
+      "does_not_support": "Not the manuscript photo, not a complete edition of Ibn Tumlus, and does NOT prove the folio158 poetic syllogism directly quotes or cites Averroes; editorial reconstruction/commentary must be separated from Ibn Tumlus's own words. The original 2004 French article and later Arabic translation are a transmission/editing family, not independent manuscripts."
     },
     {
       "id": "S229",
@@ -2054,6 +2054,78 @@
       "read_scope": "University of St Andrews research portal identifies Stephen Read's 2014 full English translation, 194pp, with Latin text Hubien1976 in its apparatus and separate philosophical analysis; the book body was not read here. Fordham/Oxford publisher describes distribution and modal ampliation as important Buridan original developments.",
       "supports": "Independent professional publishing provenance and interpretive caution for Latin Liber1 direct reading, plus exact route to rigorous second translation.",
       "does_not_support": "Not a full 2014/2015 translation read, no Latin variant collation, not another direct medieval primary source."
+    },
+    {
+      "id": "S231",
+      "type": "Ibn_Rushd_Poetics_Middle_Commentary_original_Arabic_1953_Badawi_edited_web_full_text",
+      "url": "https://www.graeco-arabic-studies.org/view/ibnrushd.arist.poetica-comm.talkhis-ara1",
+      "access": "FULL_AUTHOR_ORIGINAL_LANGUAGE_EDITED_ARABIC_WEB_READ",
+      "read_scope": "Digital Corpus for Graeco-Arabic Studies has Ibn Rushd Talḫīṣ kitāb al-šiʿr, original Arabic continuous complete available HTML view, identified as ʿAbd al-Raḥmān Badawī 1953 Fann al-shiʿr pp201–250. Read start lines25–55 (common/Greek poetic forms, madīḥ/hijāʾ, imitation/takhyīl, simile/implicit metaphor/sea), lines84–105 (imitation, habits, convictions, distinct rhetoric/persuasive vs poetic/imitative), and lines189–242 (similarity, Arab poetry, metaphors, what persuasion rather than poetics does); queried full page for exact العسل, الأصفر, الأسد, القياس with no matching textual occurrences. Index line references from website, NOT printed page labels. Original 12th-century manuscript not examined; no independent variants against 1986 edition.",
+      "supports": "New independent author-original-language comparator to Ibn Tumlus fol158r–v, establishes real shared topic and generic examples, distinct rhetorical vs poetic function, and absence of the specific honey/yellow fallacy in this online 1953 edition's exposed text.",
+      "does_not_support": "Does not prove no equivalent example in any other Ibn Rushd writing (notably Rhetoric) or variant; webpage search absence is not a complete historical negative across all witnesses; Greek Aristotle and historical transmission unverified."
+    },
+    {
+      "id": "S232",
+      "type": "Ibn_Tumlus_poetic_argument_editorial_manuscript_correction_and_study_context",
+      "url": "https://philosmus.org/archives/2313",
+      "access": "AUTHOR_ARABIC_PASSAGE_AND_TRANSLATOR_EDITOR_REVISED_CONFRONTED_MANUSCRIPT",
+      "read_scope": "Re-read Maroun Aouad article (original 2004 French, Arabic translation/commentary Fouad Ben Ahmed published online 2020), 2020 translator preface explicitly says Arabic quotations checked against Escorial Arabic manuscript number 649 and corrects selected readings. Passage fol158r–v includes honey and al-mirār (bile/gall or bitter fluid: translation scope noted) same yellow; sign syllogism false II figure converted invalidly to false-premise valid-structure I figure; lion and sea metaphor; editor asserts distinct innovative syllogism not found in Ibn Rushd Poetics, while other terms/examples reused from Averroes. The present project has NOT itself inspected Escorial ms image.",
+      "supports": "Specific original-language independent later-author witness with scholarly original-manuscript editorial check; key technical innovation and grounded corrected manuscript catalog Escorial ar.649.",
+      "does_not_support": "Does NOT equate the editor's comparing manuscript with this project's own seeing it; fol158 is an editorial textual reconstruction, not digitally observed codex photograph. Ibn Tumlus wording is not proof he explicitly quotes Averroes on that folio, or that honey is a quote from an Averroes passage."
+    },
+    {
+      "id": "S233",
+      "type": "Al_Farabi_Canons_of_Poetry_original_Arabic_Badawi1953_digital_corpus",
+      "url": "https://www.graeco-arabic-studies.org/view/farabi.arist.poetica-comm.qawanin-ar1",
+      "access": "AUTHOR_ARABIC_EDITION_DIRECT_READ",
+      "read_scope": "Digital Corpus original Arabic Fī qawānīn ṣināʿat al-šuʿarāʾ, Badawī1953 pp149–158; read continuous small work sections starting lines25–43, specifically divides imitative from deceptive language, poetic simile, kinds of potentially syllogistic expressions (qiyās bi-l-quwwa), and variable degrees of truth versus demonstration. No claim its current short work itself explicitly sets out al-Farabi's two incorrect-second-figure examples; those derive from a different [Proportion] work per S234.",
+      "supports": "Additional earlier non-Averroes Arabic primary argument that rhetorical-poetic imitation falls within logical taxonomy, distinguishing shared inherited conceptual space from distinctive Ibn Tumlus demonstration.",
+      "does_not_support": "Not an ancient manuscript, not independent proof Ibn Tumlus directly read this precise text, and not source for the two invalid-II-figure examples attributed to another Farabi text."
+    },
+    {
+      "id": "S234",
+      "type": "SEP_al_Farabi_logic_language_2023_revised_chapter_10",
+      "url": "https://plato.sydney.edu.au/entries/al-farabi-logic/index.html",
+      "access": "SCHOLARLY_SECTION_10_AND_BIBLIOGRAPHY_DIRECT_READ",
+      "read_scope": "SEP revised May 9 2023 article ch10 Poetry and Music discusses invalid second-figure poetic examples man/sun and sword/fire from al-Farabi On Proportion, and philosophical caution about poetic imagination versus strict deduction, scholarly disagreements. Bibliography identifies Aouad and Schoeler 2002, Black 1989/1990, and specifically distinguishes al-Farabi Canons from his Proportion.",
+      "supports": "A historically prior alternative conceptual ancestry to Ibn Tumlus's deceptive second-figure examples; prevents assigning all motifs exclusively to Averroes, and avoids falsely attributing these examples to S233 Canons.",
+      "does_not_support": "Not direct original Arabic of Farabi's Proportion or evidence Ibn Tumlus himself used that text; no philological proof of historical dependence."
+    },
+    {
+      "id": "S235",
+      "type": "Aouad_Schoeler_2002_poetic_syllogism_publisher_abstract",
+      "url": "https://www.cambridge.org/core/journals/arabic-sciences-and-philosophy/article/abs/poetic-syllogism-according-to-alfarabi-an-incorrect-syllogism-of-the-second-figure/A04FD6133E73644D62E70EBB1C0A1053",
+      "access": "PUBLISHER_ABSTRACT_ONLY",
+      "read_scope": "Cambridge Journal Arabic Sciences and Philosophy 12(2) 2002 pp185–196 publisher abstract only, authors Maroun Aouad and Gregor Schoeler; reports an al-Farabi pre-Avicenna discussion of poetic second-figure invalid inference, distinct from Avicenna interpretation. Full article not read.",
+      "supports": "Bibliographically dates a credible competing origin/source lineage and qualitative disagreement about poetic syllogism, alongside primary text S233.",
+      "does_not_support": "No direct article full text or original al-Farabi source passage personally checked; cannot conclude exact historical borrowing to Ibn Tumlus."
+    },
+    {
+      "id": "S236",
+      "type": "Ibn_Rushd_poetics_1986_critical_edition_digitized_book_catalog",
+      "url": "https://waqfeya.net/books/تلخيص-كتاب-الشعر-d84e7d4bbd2944feb59ee1a74b6cd949",
+      "access": "BOOK_CATALOG_AND_SCANNED_PDF_LINK_ONLY",
+      "read_scope": "Waqfeya metadata identifies separate 1986 Egyptian Book Authority Poetics edited Charles Butterworth and Ahmad Abd al-Majid Haridi, 176 pp, page-image PDF offered. This edition differs from S231 Badawi1953 by editor and source history; target original printed pages not opened or screenshot. Cambridge/Wikipedia not used to infer variants.",
+      "supports": "Independent edition locator needed to test if negative exact word searches in S231 reflect edition omission or variant, and the actual 1986 bibliographic object.",
+      "does_not_support": "No true 1953–1986 textual collation, no photographed 1986 page inspection, no proof 'honey' absent from every Ibn Rushd edition."
+    },
+    {
+      "id": "S237",
+      "type": "Fouad_Ben_Ahmed_2020_Ibn_Tumlus_complete_Arabic_critical_edition_catalog",
+      "url": "https://search.worldcat.org/title/Ibn-umlus-%28Alhagiag-Bin-Thalmus-d.-6201223%29-%3A-Compendium-on-logic-%28al-Mutasar-fi-al-maniq%29/oclc/1140092222",
+      "access": "WORLDCAT_PUBLISHER_BOOK_DESCRIPTION_ONLY",
+      "read_scope": "WorldCat preview of Brill Leiden2020 Fouad Ben Ahmed Ibn Tumlus Compendium on Logic (al-Mukhtasar fi al-mantiq): full critical Arabic edition, Arabic-English intro and original witness manuscript; describes Ibn Tumlus as Ibn Rushd direct student and many other students, philosophy continued in 13th century al-Andalus/Maghreb. Not the full critical edition or individual apparatus read.",
+      "supports": "Confirms that the 2004/2020 article's folio text belongs to an independently published complete later critical edition and that non-death-of-philosophy is specialist-supported, not just our deductive guess.",
+      "does_not_support": "Not source for complete collation of folio158 or specific exact manuscript spelling; publisher marketing overview cannot quantify student community without underlying records."
+    },
+    {
+      "id": "S238",
+      "type": "Ibn_Rushd_Middle_Commentary_Rhetoric_1967_library_bibliography",
+      "url": "https://iucat.iu.edu/iub/3011570",
+      "access": "UNIVERSITY_LIBRARY_METADATA_ONLY",
+      "read_scope": "Indiana University IUCAT catalogs Ibn Rushd Talkhīṣ al-khaṭābah 1967 Cairo edition edited Muḥammad Salīm Sālim 703 pages; not read the text. Ibn Tumlus editor S232 locates his Rhetoric lines compared with Averroes to the 2002 Aouad 3-vol French/Arabic critical edition and Aristotle Rhetoric I1357b and II1402b; no corresponding Averroes Arabic Rhetoric author prose read this batch.",
+      "supports": "A reliable separate Arabic Averroes Rhetoric edition target for following up technical sign syllogism and consequent fallacy, preventing false identification with Poetics.",
+      "does_not_support": "No original-language rhetoric parallel explicitly checked or exact passage independent quote; different book from Poetics S231."
     }
   ]
 }

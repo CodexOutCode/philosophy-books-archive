@@ -213,3 +213,12 @@ All exact access limits and next steps: [R01-K cards](../02-annotations/R01-k-wi
 - **S229**：以色列国家图书馆1916 Palacios《入门》原刊目录，原书没有直接阅读全文，且2006新版单独标记；**S230**圣安德鲁斯大学Stephen Read2014英文《论后承》正式书目，**未读英文译本全文**。
 
 [十卡原语精审](../02-annotations/R01-r-original-language-logic.md)｜[新矩阵](../03-comparisons/R01R-ORIGINAL-LANGUAGE-LOGIC-CROSSWALK.md)｜[负项访问账](../05-audit/R01R-ACCESS-LOG.md)。
+## R01-S（2026-10-31）首次独立核 Ibn Rushd《诗学》阿语 vs Ibn Tumlus《诗学》158叶
+
+- **S231**：Graeco-Arabic Studies数字语料库 Ibn Rushd *Talḫīṣ kitāb al-shiʿr* Badawī1953阿语编辑文本**完整网页可检，实读开头、模仿/修辞分界、比喻与文化适配段**。对本数字版本关键词蜂蜜/黄色/狮子/قياس不见；不宣其他原作/1986新校本同样缺。
+- **S232**：原S228 Aouad2004论文经Ben Ahmed2020翻译与修订，译者称亲对Escorial阿拉伯手稿649；研究团队本轮**仅读学术公开阿文校订短段**folio158r–v，有黄色蜂蜜/المرار错误二格、非法倒换为第一格、狮子和海洋例。不能冒充项目自身目视手稿。
+- **S233**：直接读更早法拉比《诗人术法》Badawī1953阿文原作者简论，诗性模仿/误导与潜在论证；**S234**SEP2023§10提另一法拉比作品《比例》的第二格错误例，不能混到S233。
+- **S235**：Aouad/Schoeler2002 *Arabic Sciences and Philosophy* 论文**Cambridge摘要**，全篇未读。
+- **S236**：Ibn Rushd《诗学》1986 Butterworth/Haridi阿语编本**仅书目与扫描PDF入口**，未阅实页；**S237** Ibn Tumlus Brill2020阿文完整校本**WorldCat目录**，未读整部；**S238** Ibn Rushd《修辞学》1967阿语校本Indiana IU**馆藏目录**，对应sign-syllogism原书尚未读。
+
+研究正文：[R01-S](../02-annotations/R01-s-poetics-compare.md)；[对照矩阵](../03-comparisons/R01S-AVERROES-TUMLUS-POETICS-CROSSWALK.md)；[访问限制](../05-audit/R01S-ACCESS-LOG.md)。

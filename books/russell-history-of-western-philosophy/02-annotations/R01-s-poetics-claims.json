@@ -1,0 +1,146 @@
+{
+  "schema_version": "0.1",
+  "batch": "R01-S",
+  "date": "2026-10-31",
+  "claims": [
+    {
+      "id": "R01S-C01",
+      "title": "真正取得伊本鲁世德《诗学》阿语完整数字正文作为独立对照",
+      "category": "direct_author_primary_comparator",
+      "source_ids": [
+        "S231",
+        "S232"
+      ],
+      "locator": "Ibn Rushd Talḫīṣ al-shiʿr Badawī1953 pp201–250, digital lines25–55/84–105/189–242; Ibn Tumlus fol158r–v",
+      "observed": "直接核读两个不同作者的阿文编辑文本：Averroes区分muhākāh、takhyīl、tashbīh及诗/修辞不同作用；Ibn Tumlus提具体第二格错误推论与默示换位。不是靠Aouad一句二手评论自述完成对读。",
+      "best": "‘阿拉伯哲学在伊本鲁世德之后没有作品’的绝对断裂不成立，原作者与后继都有可定位技术内容。",
+      "limit": "两个电子文本分别基于1953编本和2020学者校订选段，不是两份中世纪手稿照片；还未比Ibn Rushd的Rhetoric整本。",
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01S-C02",
+      "title": "共同题域可以证明，但‘共用海洋比喻’不等于独立确认逐字师承",
+      "category": "nonexclusive_shared_tropes",
+      "source_ids": [
+        "S231",
+        "S232"
+      ],
+      "locator": "Ibn Rushd Poetics digital lines32–42 'هو البحر'; Ibn Tumlus fol158v lion and sea illustrations",
+      "observed": "Ibn Rushd给以‘他是海洋’的隐喻区分mushabbah/mushabbah-bih；Ibn Tumlus也用‘Zayd是狮子/海洋’说明想象中的身份替换与效应。两段的用例相似，但海洋、狮子属广泛文化比喻，单凭例子不能定直接文学借用。",
+      "best": "将‘相同问题/共同文化词汇’与‘技术操作新分解’分开，保留影响候选但不强立唯一来源。",
+      "limit": "未从草本提供能证明具有独特措辞的逐字同句、连同出典；没有作者自述引用链。",
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01S-C03",
+      "title": "蜂蜜/المرار黄色情景是技术上可分析的特殊论证，而不只是修辞装饰",
+      "category": "specific_formal_inference_differentiation",
+      "source_ids": [
+        "S232",
+        "S231"
+      ],
+      "locator": "Ibn Tumlus poetic original fol158r–v editorial modern lines159–183",
+      "observed": "Ibn Tumlus设‘蜂蜜是黄色’和‘المرار(胆汁或苦物)是黄色’，因为共享谓词就误推出二者同一，是不产出该结论的第二格双肯定前提；再把‘المرار是黄色’非法换位成‘凡黄色者都是المرار’，获得有谬误前提的有效第一格外观。",
+      "best": "区分有效性与真实性、心理想象效力：初始两句可真但推不出结果；隐藏倒换后的形式可推结论但大前提未证/为假。",
+      "limit": "不把المرار武断译成所有苦物；本分析是现代逻辑重构，不等于原作者使用现代一阶逻辑符号系统；第一格的形式有效依依赖非空域/传统存在预设等语义条件。",
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01S-C04",
+      "title": "两段推理形式可用一个具体反模型检验，而无需以作者权威裁判",
+      "category": "countermodel_explanation",
+      "source_ids": [
+        "S232",
+        "S231"
+      ],
+      "locator": "Ibn Tumlus fol158v; comparison with generic Averroes simile",
+      "observed": "设a为蜂蜜、b为胆汁，Y(a)=Y(b)=真，a≠b；于是Y(a)且Y(b)并不蕴涵a=b。再以∀x(Y(x)→B(x))代替B(b)且Y(b)偷作换位，才能从Y(a)推出B(a)。该新前提不可由∀x(B(x)→Y(x))推出。",
+      "best": "既解释诗歌怎样借助共同特征诱发身份错觉，也不会将‘有效的第一格推理’误说成原主张真的有效。",
+      "limit": "把‘某个胆汁实体’B换作‘属于胆汁类’的谓词时要对种类/个体换域说明；反模型用于理清错误，不替代历史传承证据。",
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01S-C05",
+      "title": "伊本鲁世德明示修辞劝服与诗性模仿不同，后学集中分析两者如何交错",
+      "category": "conceptual_bridge_between_rhetoric_and_poetics",
+      "source_ids": [
+        "S231",
+        "S232"
+      ],
+      "locator": "Ibn Rushd digital lines94–104, 229–241; Ibn Tumlus fol158v",
+      "observed": "在《诗学》中，Ibn Rushd对'based on convincing speech'和'based on imitative speech'作有功能的区分，也承认许多诗行近于修辞说服；Ibn Tumlus则将逻辑上有问题的相似推理置于想象/意志活动，解释其为何‘形式错误却有心理作用’。",
+      "best": "这是一条可真正定位的共同哲学问题，而非‘阿拉伯人只翻译希腊人’；两位作者都在解释论证方式与受众心理。",
+      "limit": "Ibn Rushd的《修辞学》尚未读具体‘sign syllogism’段，不能说二者在该场景逐条相互引用。",
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01S-C06",
+      "title": "从古希腊诗学移植到安达卢西亚阿拉伯语诗歌是伊本鲁世德自己的论题选择",
+      "category": "authorial_cultural_adaptation",
+      "source_ids": [
+        "S231",
+        "S236"
+      ],
+      "locator": "Ibn Rushd Arabic Poetics digital lines28–30,49–53,94–105,195–220",
+      "observed": "Ibn Rushd开篇明说亚里士多德部分诗学规则属希腊特有习惯，试图抽出多数民族通用的规范，另外用阿拉伯诗歌、muwashshahāt、zajal、Abu al-Tayyib等作为对照，区分medh/hijaʾ和本地权威。",
+      "best": "对Russell‘阿拉伯哲学家只是注释家’需保留其继承希腊框架却重新组织文化/修辞例证的能动性；翻译不是思想活动的零贡献。",
+      "limit": "语言适配本身未必等于独创所有逻辑理论；Badawī1953文本与Butterworth1986未异文校勘。",
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01S-C07",
+      "title": "法拉比是更早的竞争前源：五类话语及‘潜在三段论’不始于伊本鲁世德",
+      "category": "multi_source_philosophical_genealogy",
+      "source_ids": [
+        "S233",
+        "S234",
+        "S235"
+      ],
+      "locator": "al-Fārābī Canons of Poetry Badawī1953 Arabic digital lines30–40; SEP al-Fārābī ch10",
+      "observed": "直接读法拉比《诗人术法》阿文把诗歌模仿与逻辑谬误区别、把某些诗性表达看成潜在类比/三段论的一种；SEP另从《相似/比例》作品列出人和太阳、剑与火同属性却错误同一的二格例子。此例不是直接来自《诗人术法》本篇。",
+      "best": "避免把Ibn Tumlus对无效二格推理的分析全归给Ibn Rushd；它也可能经由更广泛法拉比—伊本西那—伊本鲁世德讨论群。",
+      "limit": "项目没读法拉比《比例》阿文原段，也未查Ibn Tumlus是否直接引用它；Aouad/Schoeler2002原论文只读Cambridge摘要。",
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01S-C08",
+      "title": "没有蜂蜜黄色情景的字面匹配，是一个具体‘范围内未见’而非无限否定",
+      "category": "bounded_negative_text_search",
+      "source_ids": [
+        "S231",
+        "S232",
+        "S236"
+      ],
+      "locator": "Digital Corpus 1953 version full HTML find exact العسل/الأصفر/الأسد/القياس no match",
+      "observed": "对Ibn Rushd《诗学》1953编本的完整可检HTML查العسل、الأصفر、الأسد、القياس无命中；但可见模仿、海洋隐喻、辩证与诗语区别。Aouad2004/译注2020专家明确说蜂蜜逻辑分解片段在Ibn Rushd此篇没有对应。",
+      "best": "以直接文本负检索+专家明确判断，限定支持后继者独特段落的存在，避免凭一条网页的零结果轻率宣布‘原创发明’。",
+      "limit": "字词可能变体拼写/同义表达；不包括其他Ibn Rushd著作或1986新校本。1986版书目已定位未目视，未证明所有印本均无类似论述。",
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01S-C09",
+      "title": "文献传承从文本副本升级到真正的版本说明，但仍不属于手稿实物验收",
+      "category": "critical_edition_witness_audit",
+      "source_ids": [
+        "S232",
+        "S237",
+        "S236",
+        "S238"
+      ],
+      "locator": "Ibn Tumlus Escorial Arabic ms649 fol158r–v; Ibn Rushd Badawi1953 vs Butterworth/Haridi1986",
+      "observed": "Fouad Ben Ahmed的阿拉伯文译注明确说自己亲对埃斯科里亚尔阿拉伯手稿649核校并改订Aouad文本；Brill2020全本校本目录另核。Ibn Rushd数字作者文本底本Badawi1953，另有Butterworth/Haridi1986校本只查到目录；其《修辞学》1967校本也仅馆藏。",
+      "best": "实现四层严密分离：现代数字排本、专业编辑真核手稿后刊文、机构馆藏图目和本项目亲自核阅手稿影像；避免后出研究合法核校被误冒领。",
+      "limit": "本项目未亲自看Escorial649照片、Brill2020全书、Ibn Rushd1986目标页，亦未完整读Ibn Rushd《修辞学》1967原章。",
+      "status": "provisional",
+      "independent_review": false
+    }
+  ]
+}
