@@ -307,3 +307,15 @@ All exact access limits and next steps: [R01-K cards](../02-annotations/R01-k-wi
 - SEP2026 S287 §6.4直接读其权能和修法的竞争解读，原文字面与学术争论分层登记。**S294–S297同一古代著作、同一数字平台的不同位置，不计为4个独立古典手稿**。
 
 新增[R02-D六卡](../02-annotations/R02-d-nocturnal-council.md)、[对比矩阵](../03-comparisons/R02D-LAWS-COUNCIL-CONFLICT-MATRIX.md)、[实读日志](../05-audit/R02D-ACCESS-LOG.md)。R02累计**27张provisional**，R01仍202，来源卡297；不冒称首印或独立审稿，Draft PR#41继续、不触发Actions/CI。
+
+## R02-E（2026-10-31）｜Morrow—Klosko—Marquez一线争论与2017系统解释：重审、不堆论点卡
+
+- **S298** Glenn Morrow 1960 `Plato's Cretan City`第九章500–518：只看JSTOR可公开的**章首预览**，没有读完全章；Morrow具体学说经SEP2026第6.4节间接引用。
+- **S299** George Klosko 1988 `Political Studies`36(1):74–88：官方**摘要**持制度性解释，反对纯非正式；未读15页全文。
+- **S300** Klosko 2008 `Political Studies`56(2):456–474：官方**摘要**认为难把近乎固定的法律与议事会归并，可能存在写作构想变更；未读正文。
+- **S301** Xavier Marquez 2011 `Political Studies`59(1):188–203：官方摘要反驳Klosko，认为法治容许依经验渐进改良。SSRN 29页作者稿仅元数据可见，直开403，全文**未读**。
+- **S302** Klosko 2011 `Political Studies`59(1):204–208正式回应：**纯书目**，没有作者正文或有效摘要，不臆造内容。
+- **S303** Harold Graham Parker III **2017年**宾大哲学博士论文《Why Does Plato’s Laws Exist?》正式开放库文字层：实读引论25–31、第六章181–191选段，细论审查官、观察者、制度反馈；PDF screenshot403，**未逐页目视**，2017不是2026年著。
+- **S304** IEP `Plato: The Laws`夜间议事会一节公开全文读；独立百科概述，非古代见证。
+
+复核`Laws`希腊/英译旧S293 VI772d、S295 IX875、S297 XII968c/969b及XII951–952；这些精确定位是S285同平台继续使用，不再重复生成独立源卡。**R02保留27张provisional、不增加论点卡**；对全部27条做ID/来源检查，其中九项深一点的定向自审，并非独立审稿。见[讨论文](../02-annotations/R02-e-council-debate-audit.md)、[矩阵](../03-comparisons/R02E-COUNCIL-SCHOLARLY-DEBATE-MATRIX.md)、[逐卡判定](../05-audit/R02E-27-CARD-TRIAGE.json)及[访问日志](../05-audit/R02E-ACCESS-LOG.md)。Draft PR#41继续，不运行Actions/CI。

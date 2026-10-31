@@ -1,0 +1,297 @@
+{
+  "batch": "R02-E",
+  "date": "2026-10-31",
+  "prior_R02_claims": 27,
+  "added_R02_claims": 0,
+  "source_card_count_after": 304,
+  "new_source_ids": [
+    "S298",
+    "S299",
+    "S300",
+    "S301",
+    "S302",
+    "S303",
+    "S304"
+  ],
+  "schema_reference_check_completed": true,
+  "targeted_content_checks_count": 9,
+  "only_schema_and_reference_count": 18,
+  "independent_review": false,
+  "russell_1945_first_print_checked": false,
+  "greek_manuscript_image_checked": false,
+  "dissertation_pdf_visual_check_successful": false,
+  "dissertation_pdf_visual_check_error": "web screenshot 403 for requested PDF page images",
+  "github_actions_ci_used": false,
+  "claims": [
+    {
+      "id": "R02-C01",
+      "source_batch": "R02-A",
+      "prior_status": "provisional",
+      "audit_scope": "schema_and_source_ID_only",
+      "disposition": "本轮只检查既有JSON字段、状态与source ID引用；没有逐句全文重审，不可认定内容已复核。",
+      "next_check": "原典/罗素印本对读及独立审阅",
+      "independent_review": false,
+      "first_print_verified": false
+    },
+    {
+      "id": "R02-C02",
+      "source_batch": "R02-A",
+      "prior_status": "provisional",
+      "audit_scope": "schema_and_source_ID_only",
+      "disposition": "本轮只检查既有JSON字段、状态与source ID引用；没有逐句全文重审，不可认定内容已复核。",
+      "next_check": "原典/罗素印本对读及独立审阅",
+      "independent_review": false,
+      "first_print_verified": false
+    },
+    {
+      "id": "R02-C03",
+      "source_batch": "R02-A",
+      "prior_status": "provisional",
+      "audit_scope": "schema_and_source_ID_only",
+      "disposition": "本轮只检查既有JSON字段、状态与source ID引用；没有逐句全文重审，不可认定内容已复核。",
+      "next_check": "原典/罗素印本对读及独立审阅",
+      "independent_review": false,
+      "first_print_verified": false
+    },
+    {
+      "id": "R02-C04",
+      "source_batch": "R02-A",
+      "prior_status": "provisional",
+      "audit_scope": "schema_and_source_ID_only",
+      "disposition": "本轮只检查既有JSON字段、状态与source ID引用；没有逐句全文重审，不可认定内容已复核。",
+      "next_check": "原典/罗素印本对读及独立审阅",
+      "independent_review": false,
+      "first_print_verified": false
+    },
+    {
+      "id": "R02-C05",
+      "source_batch": "R02-A",
+      "prior_status": "provisional",
+      "audit_scope": "schema_and_source_ID_only",
+      "disposition": "本轮只检查既有JSON字段、状态与source ID引用；没有逐句全文重审，不可认定内容已复核。",
+      "next_check": "原典/罗素印本对读及独立审阅",
+      "independent_review": false,
+      "first_print_verified": false
+    },
+    {
+      "id": "R02-C06",
+      "source_batch": "R02-A",
+      "prior_status": "provisional",
+      "audit_scope": "targeted_content_check",
+      "disposition": "保留；罗素质疑哲人筛选仍有明确文本支点，但需要区分自己对民主的规范偏好与逻辑必然性。",
+      "next_check": "1945原印第十三至十五章整段复核",
+      "independent_review": false,
+      "first_print_verified": false
+    },
+    {
+      "id": "R02-C07",
+      "source_batch": "R02-A",
+      "prior_status": "provisional",
+      "audit_scope": "schema_and_source_ID_only",
+      "disposition": "本轮只检查既有JSON字段、状态与source ID引用；没有逐句全文重审，不可认定内容已复核。",
+      "next_check": "原典/罗素印本对读及独立审阅",
+      "independent_review": false,
+      "first_print_verified": false
+    },
+    {
+      "id": "R02B-C01",
+      "source_batch": "R02-B",
+      "prior_status": "provisional",
+      "audit_scope": "schema_and_source_ID_only",
+      "disposition": "本轮只检查既有JSON字段、状态与source ID引用；没有逐句全文重审，不可认定内容已复核。",
+      "next_check": "原典/罗素印本对读及独立审阅",
+      "independent_review": false,
+      "first_print_verified": false
+    },
+    {
+      "id": "R02B-C02",
+      "source_batch": "R02-B",
+      "prior_status": "provisional",
+      "audit_scope": "schema_and_source_ID_only",
+      "disposition": "本轮只检查既有JSON字段、状态与source ID引用；没有逐句全文重审，不可认定内容已复核。",
+      "next_check": "原典/罗素印本对读及独立审阅",
+      "independent_review": false,
+      "first_print_verified": false
+    },
+    {
+      "id": "R02B-C03",
+      "source_batch": "R02-B",
+      "prior_status": "provisional",
+      "audit_scope": "schema_and_source_ID_only",
+      "disposition": "本轮只检查既有JSON字段、状态与source ID引用；没有逐句全文重审，不可认定内容已复核。",
+      "next_check": "原典/罗素印本对读及独立审阅",
+      "independent_review": false,
+      "first_print_verified": false
+    },
+    {
+      "id": "R02B-C04",
+      "source_batch": "R02-B",
+      "prior_status": "provisional",
+      "audit_scope": "targeted_content_check",
+      "disposition": "Statesman300c与LawsIX875的理想/现实专家区分具跨文本支撑；不要把第二航程当现代宪法。",
+      "next_check": "版本原文实页和学术多译本",
+      "independent_review": false,
+      "first_print_verified": false
+    },
+    {
+      "id": "R02B-C05",
+      "source_batch": "R02-B",
+      "prior_status": "provisional",
+      "audit_scope": "schema_and_source_ID_only",
+      "disposition": "本轮只检查既有JSON字段、状态与source ID引用；没有逐句全文重审，不可认定内容已复核。",
+      "next_check": "原典/罗素印本对读及独立审阅",
+      "independent_review": false,
+      "first_print_verified": false
+    },
+    {
+      "id": "R02B-C06",
+      "source_batch": "R02-B",
+      "prior_status": "provisional",
+      "audit_scope": "targeted_content_check",
+      "disposition": "限制：法律之仆的规范不能单独推翻XII969b；与IX875及VI772并读。",
+      "next_check": "制度层级和议事会权力划分",
+      "independent_review": false,
+      "first_print_verified": false
+    },
+    {
+      "id": "R02B-C07",
+      "source_batch": "R02-B",
+      "prior_status": "provisional",
+      "audit_scope": "schema_and_source_ID_only",
+      "disposition": "本轮只检查既有JSON字段、状态与source ID引用；没有逐句全文重审，不可认定内容已复核。",
+      "next_check": "原典/罗素印本对读及独立审阅",
+      "independent_review": false,
+      "first_print_verified": false
+    },
+    {
+      "id": "R02B-C08",
+      "source_batch": "R02-B",
+      "prior_status": "provisional",
+      "audit_scope": "schema_and_source_ID_only",
+      "disposition": "本轮只检查既有JSON字段、状态与source ID引用；没有逐句全文重审，不可认定内容已复核。",
+      "next_check": "原典/罗素印本对读及独立审阅",
+      "independent_review": false,
+      "first_print_verified": false
+    },
+    {
+      "id": "R02C-C01",
+      "source_batch": "R02-C",
+      "prior_status": "provisional",
+      "audit_scope": "schema_and_source_ID_only",
+      "disposition": "本轮只检查既有JSON字段、状态与source ID引用；没有逐句全文重审，不可认定内容已复核。",
+      "next_check": "原典/罗素印本对读及独立审阅",
+      "independent_review": false,
+      "first_print_verified": false
+    },
+    {
+      "id": "R02C-C02",
+      "source_batch": "R02-C",
+      "prior_status": "provisional",
+      "audit_scope": "schema_and_source_ID_only",
+      "disposition": "本轮只检查既有JSON字段、状态与source ID引用；没有逐句全文重审，不可认定内容已复核。",
+      "next_check": "原典/罗素印本对读及独立审阅",
+      "independent_review": false,
+      "first_print_verified": false
+    },
+    {
+      "id": "R02C-C03",
+      "source_batch": "R02-C",
+      "prior_status": "provisional",
+      "audit_scope": "schema_and_source_ID_only",
+      "disposition": "本轮只检查既有JSON字段、状态与source ID引用；没有逐句全文重审，不可认定内容已复核。",
+      "next_check": "原典/罗素印本对读及独立审阅",
+      "independent_review": false,
+      "first_print_verified": false
+    },
+    {
+      "id": "R02C-C04",
+      "source_batch": "R02-C",
+      "prior_status": "provisional",
+      "audit_scope": "targeted_content_check",
+      "disposition": "直接核对Laws772d英文/希腊语；例外修法要求全体人民、官员和神谕意见并强调反对者，强门槛支持，未证Council是该条正式决策者。",
+      "next_check": "研究法律修订的是nomophylakes还是Council",
+      "independent_review": false,
+      "first_print_verified": false
+    },
+    {
+      "id": "R02C-C05",
+      "source_batch": "R02-C",
+      "prior_status": "provisional",
+      "audit_scope": "targeted_content_check",
+      "disposition": "此前按SEP只有二手解读；R02-D已取得968c/969b原语选段，保留旧档历史访问状态，通过R02-E交叉更新证据，不回写旧C档。",
+      "next_check": "以S299–S303补争论链，书目摘要和正文区分",
+      "independent_review": false,
+      "first_print_verified": false
+    },
+    {
+      "id": "R02C-C06",
+      "source_batch": "R02-C",
+      "prior_status": "provisional",
+      "audit_scope": "schema_and_source_ID_only",
+      "disposition": "本轮只检查既有JSON字段、状态与source ID引用；没有逐句全文重审，不可认定内容已复核。",
+      "next_check": "原典/罗素印本对读及独立审阅",
+      "independent_review": false,
+      "first_print_verified": false
+    },
+    {
+      "id": "R02D-C01",
+      "source_batch": "R02-D",
+      "prior_status": "provisional",
+      "audit_scope": "targeted_content_check",
+      "disposition": "IX875a希腊语和英文直接重核：一方面人难同时识别公共利益并坚持实行，一方面十二卷有受托议事会；优先标注问题而非先验和解。",
+      "next_check": "避免‘绝对没有能人’过强译法；连读875b-c例外",
+      "independent_review": false,
+      "first_print_verified": false
+    },
+    {
+      "id": "R02D-C02",
+      "source_batch": "R02-D",
+      "prior_status": "provisional",
+      "audit_scope": "schema_and_source_ID_only",
+      "disposition": "本轮只检查既有JSON字段、状态与source ID引用；没有逐句全文重审，不可认定内容已复核。",
+      "next_check": "原典/罗素印本对读及独立审阅",
+      "independent_review": false,
+      "first_print_verified": false
+    },
+    {
+      "id": "R02D-C03",
+      "source_batch": "R02-D",
+      "prior_status": "provisional",
+      "audit_scope": "targeted_content_check",
+      "disposition": "S296对X909的‘教化权伴随刑罚’需分离裁判机关；当前不得说Council自身下判死刑。",
+      "next_check": "X908a–909d逐罪类型句法复核",
+      "independent_review": false,
+      "first_print_verified": false
+    },
+    {
+      "id": "R02D-C04",
+      "source_batch": "R02-D",
+      "prior_status": "provisional",
+      "audit_scope": "targeted_content_check",
+      "disposition": "补充XII951d–952d，外出观察者与审查官是信息输入与既有职权桥梁，不能把所有Council成员称单一哲学家或所有人直选。",
+      "next_check": "希腊原典校查951c至952e和945b至948b审查官",
+      "independent_review": false,
+      "first_print_verified": false
+    },
+    {
+      "id": "R02D-C05",
+      "source_batch": "R02-D",
+      "prior_status": "provisional",
+      "audit_scope": "schema_and_source_ID_only",
+      "disposition": "本轮只检查既有JSON字段、状态与source ID引用；没有逐句全文重审，不可认定内容已复核。",
+      "next_check": "原典/罗素印本对读及独立审阅",
+      "independent_review": false,
+      "first_print_verified": false
+    },
+    {
+      "id": "R02D-C06",
+      "source_batch": "R02-D",
+      "prior_status": "provisional",
+      "audit_scope": "targeted_content_check",
+      "disposition": "重点：968c表明尚不能先立法决定Council权限且待成形后成员处理；969b有明确有条件托付城邦，SEP/Morrow/Klosko/Marquez/Parker给不同制度说明。仅据句面既不能立无限权力条款，也不能降为纯咨询。",
+      "next_check": "取得S298–S302全文与Council法权逐条文本图",
+      "independent_review": false,
+      "first_print_verified": false
+    }
+  ]
+}

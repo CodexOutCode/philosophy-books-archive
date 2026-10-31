@@ -2657,6 +2657,69 @@
       "read_scope": "Read Book XII 960c–962c assembly's composition and city/law preservation, 963b–965c unified virtue knowledge, 966b–967a expertise and theological/astronomical requirements, 968a–969c educational formation, 968c future assembly to define proper authority, and 969b conditional hand over city to divinely educated assembly. Selected longer text not entire XII or manuscript facsimile.",
       "supports": "Stronger direct textual basis for competing models of council role and ambiguity: specific legislative jurisdiction not fully prescribed but strong rhetoric of conditional delegation.",
       "does_not_support": "No definitive established constitutional power map from one passage; do not infer unlimited dictatorship or merely harmless advisory committee without extra argument."
+    },
+    {
+      "id": "S298",
+      "type": "Morrow_1960_Plato_Cretan_City_JSTOR_chapter_IX_opening_excerpt",
+      "url": "https://www.jstor.org/stable/j.ctv25wxcpb.16",
+      "access": "JSTOR_OPENING_PREVIEW_AND_CHAPTER_METADATA_ONLY",
+      "read_scope": "Book chapter IX 'The Nocturnal Council' pp500–518 official JSTOR chapter search page opening paragraph read; book also has separate chapters 'The Rule of Law' and 'The Rule of Philosophy'. 1960 original scholarship; later reprints not second independent author. Whole chapter unavailable/not read.",
+      "supports": "Morrow recognises the difficulty of nocturnal council as a late and contested institutional addition; full 'informal' view is reported by SEP S287 rather than claimed firsthand Morrow chapter reading.",
+      "does_not_support": "Does not support a page-specific quote of unseen pp501–518 or definitive conclusion of Morrow argument."
+    },
+    {
+      "id": "S299",
+      "type": "Klosko_1988_Nocturnal_Council_Political_Studies_original_article_abstract",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1111/j.1467-9248.1988.tb00217.x",
+      "access": "PUBLISHER_ABSTRACT_AND_BIBLIOGRAPHY_ONLY",
+      "read_scope": "Publisher official abstract and publication metadata Political Studies 36(1)74–88 March1988 directly read. Author argues an institutional rather than Morrow's informal interpretation fits evidence better. Full 15pp unavailable; no page level arguments read.",
+      "supports": "An explicit 1988 dissent to Morrow and existence of institutionally stronger interpretation.",
+      "does_not_support": "Does not prove council possessed actual unlimited powers; full paper not read."
+    },
+    {
+      "id": "S300",
+      "type": "Klosko_2008_Knowledge_and_Law_in_Plato_Laws_Political_Studies_abstract",
+      "url": "https://journals.sagepub.com/doi/10.1111/j.1467-9248.2007.00678.x",
+      "access": "PUBLISHER_ABSTRACT_AND_BIBLIOGRAPHY_ONLY",
+      "read_scope": "Political Studies 56(2):456–474 journal official abstract and references direct read. Klosko argues strict nearly immutable-law passages, lack of nocturnal council role in legal revision there, and likely unresolved change in Plato's compositional project. Not full text.",
+      "supports": "Clear strong inconsistency thesis and its conditional explanation.",
+      "does_not_support": "No direct verification of textual exegesis behind each individual argument or full conclusion beyond abstract."
+    },
+    {
+      "id": "S301",
+      "type": "Marquez_2011_Knowledge_Law_Response_Klosko_Political_Studies_abstract",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1111/j.1467-9248.2010.00850.x",
+      "access": "PUBLISHER_ABSTRACT_AND_REFERENCE_LIST_ONLY",
+      "read_scope": "Political Studies59(1):188–203 official publisher abstract and references read; Marquez argues knowledge/law and knowledge-driven correction compatible; prefers Morrow to Klosko. SSRN author hosted preprint metadata seen but download full text not successfully accessed. Abstract not proof of entire argument.",
+      "supports": "A named direct 2011 rebuttal to Klosko's incompatibility thesis and explicit law improvement through experience.",
+      "does_not_support": "Not a full published article read, cannot cite unseen arguments beyond abstract."
+    },
+    {
+      "id": "S302",
+      "type": "Klosko_2011_Response_to_Xavier_Marquez_bibliography",
+      "url": "https://journals.sagepub.com/doi/abs/10.1111/j.1467-9248.2010.00864.x",
+      "access": "PUBLISHER_METADATA_ONLY_NO_ARTICLE_ABSTRACT",
+      "read_scope": "Publisher page verifies 'Knowledge and Law in the Laws: A Response to Xavier Marquez', Political Studies59(1):204–208, published online Nov16 2010, journal issue March2011, DOI 10.1111/j.1467-9248.2010.00864.x; only metadata/keywords/references available; actual paper stance beyond formal reply unknown.",
+      "supports": "Debate continues through 2011 author rebuttal; bibliographic chronology and page scope.",
+      "does_not_support": "Do not invent the content or success of author's rejoinder."
+    },
+    {
+      "id": "S303",
+      "type": "Parker_2017_UPenn_PhD_Why_Does_Platos_Laws_Exist_repository_text_selected",
+      "url": "https://repository.upenn.edu/bitstreams/19d6689b-3006-4ed0-b157-d181c56b5f90/download",
+      "access": "OPEN_REPOSITORY_PDF_TEXT_SELECTED_READ_SCREENSHOT_FORBIDDEN_403",
+      "read_scope": "Dissertation title and title page assert 2017 (not 2026 despite recent search index). Read text-extracted introduction pp25–31 on system vs cadre and social persuasion; Chapter6 pp181–191 on council's alleged threat to institutions, scrutineers/officer audits and observer trips. PDF screenshot attempt for pages 194 and 207 returned 403; text access not whole manuscript visual validation. Source is one PhD dissertation, not peer-reviewed journal article.",
+      "supports": "Competing systematic account: law, elections, observers and citizen interactions rather than an all-powerful cadre, and paper's interpretation that council spreads technical knowledge through embedded officials.",
+      "does_not_support": "Not conclusive proof of 'system' interpretation or that all chapter6/7 arguments were fully read and visually reviewed; never date as 2026 original dissertation."
+    },
+    {
+      "id": "S304",
+      "type": "Internet_Encyclopedia_of_Philosophy_Plato_Laws_nocturnal_council_section",
+      "url": "https://iep.utm.edu/pla-laws/",
+      "access": "PUBLIC_ENCYCLOPEDIA_NC_SECTION_DIRECT_READ",
+      "read_scope": "Nocturnal Council section discusses law revision/education, unlimited-power suggestions at 7.818c 12.968c 12.969b and contrast with restraint at3.691a-d 4.713c 9.875a-b, explicitly acknowledges dispute; public overview, not Plato manuscript or peer-reviewed standalone article.",
+      "supports": "Independent readable overview of interpretive tension; not another ancient witness.",
+      "does_not_support": "Cannot convert its unqualified statement that council revises law into demonstrably assigned formal revision jurisdiction without source reconstruction."
     }
   ]
 }
