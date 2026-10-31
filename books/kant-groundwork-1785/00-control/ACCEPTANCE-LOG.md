@@ -1,5 +1,13 @@
 # 验收与修订日志
 
+## 2026-10-31｜AA401结果别因论证、Wood理性欲求与NE门（作者侧，非哲学独立验收）
+
+- **可核直接原典**：[AA4:399.35–37](https://korpora.org/kant/aa04/399.html)、[AA4:400.01–33](https://korpora.org/kant/aa04/400.html)、[AA4:401.03–16及敬重脚注](https://korpora.org/kant/aa04/401.html)数字科学院德文D1。本轮新发现值得固化的**严格对象归属**：`diese Wirkungen`（预期效果，包括便利/他人幸福）可由其他原因产生，故严义W不能来自效果；此论证**并不属于**外显一次访友`a`对义务动机的反事实必要测试。没有1785首印/V008双版原印D3新增。
+- **新Wood作者页证**：[Cambridge《Kantian Ethics》第2章§4印35–38第三方排印PDF](https://circuitdebater.org/w/images/4/49/Allen_W._Wood_-_Kantian_Ethics_%282007%29.pdf)作者文字已读，网页PDF截图实核印**35/38**，区分理性生发感情／欲望与经验倾向作决定根据；**不能声称Wood2014 OUP §1.5已到手**，不能将U01友情自动当成理性动机。
+- **交付**：[新源审计](../05-audit/BK3-AA399-401-EFFECT-ALTERNATIVE-CAUSES-NECESSITY-AND-RATIONAL-FEELING-2026.md)、P002正文**§二十八**、[同U01 JSON v1.12](../03-comparisons/BK3-COUNTERFACTUAL-BASING-EVIDENCE-PROTOCOL-2026.json)新增`NE`类型边界和12错推论、离线校验器、源登记`K-PRI-39/K-SEC-78`与HANDOFF/TODO同步。原`N_C`设真、`N_B/N_X`未定；旧E10/A4/U5数目未动；所有学者历史归属仍OPEN，哲学独审**0/7**。
+- **未达到的门**：没有Wood2014§1.5直接作者原文、没有1785首印/V008图像D3、没有由用户或其他独立审稿人确认任何一项哲学证明通过；PR38 Draft未合并、未运行GitHub Actions/CI。
+
+
 ## 2026-10-31｜Wood印41–42↔Kahn §3注53原作者真实回引与NC/NB/NX（作者侧，不是哲学独验）
 
 - **新增一级学术原件**：[Wood2008 Cambridge排印书页](https://circuitdebater.org/w/images/4/49/Allen_W._Wood_-_Kantian_Ethics_%282007%29.pdf)亲自网页PDF截图印41–42／PDF零基60–61，印41承认追求多样目的受原则**许可方式**约束，印42否认善良意志无条件善+严格W是全伦理学特别中心；[Kahn2026 Wiley正式全文§3、注53](https://onlinelibrary.wiley.com/doi/full/10.1111/phin.70036)精确引用Wood2008第42页并明确**反对其中心性判断**。是2026学者正面回应2008先文，**不是**2014 OUP第1章§1.5原作者全文，亦不是对Wood2008第26页必要自我约束的完全推翻；Kahn注6还正面引Wood2008章2批评。
