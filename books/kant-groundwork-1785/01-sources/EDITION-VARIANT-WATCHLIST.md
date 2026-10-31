@@ -1,5 +1,9 @@
 # 《奠基》1785 / 1786 / 1903 异文研究清单 v0.2
 
+## 2026-10-31 新四项原印实核汇总｜1786侧达到8/9；1785侧仍0/9
+
+已通过[帕德博恩1786第一部分实物PDF](https://digital.ub.uni-paderborn.de/download/pdf/8078921.pdf)网页页图直接核读**原印p2/p6/p7/p11**，证实V-001`Hochschätzung`、V-002`ist`、V-006`Erfüllung eines Zwecks`、V-007`scheinen`及相邻比较句介词位置，详见[原始影像四项专项报告](../05-audit/KG-1786-A2-FOUR-VARIANTS-PRINT-P2-P6-P7-P11-2026.md)。原V-003/004/005/009在1786p13/14/17/15曾实核。故现在**九项作者版别记录中八项有1786单侧D3（V001–V007、V009），仅V008原印p80尚未读**。1785初版原印目前**0/9**，V001–V009的1785读法仍为分版转录D1，双侧D3=false，独立编辑审查未通过。对应[variant-register schema v0.4](variant-register.json)和[无网络、无CI的更新验证器](../05-audit/validate_variant_register.py)。下文2026-10-28历史状态与旧表项请以本段和JSON最新状态为准，不可误读为只有4条A2图证。
+
 ## 2026-10-31 AAE-002独立增量（**不**纳入既有V001–V009作者异文序列）
 
 AA4:395.36与原书印p6的`scheint/scheinen`有了新的直接证据：[Paderborn1786原印第一部分PDF](https://digital.ub.uni-paderborn.de/download/pdf/8078921.pdf)零基6页**实际目视**`Wissenschaften (die ... zu seyn scheinen)`，无括号前逗号。1785年原印p6的相应读法目前仅有[Orr数字转录](https://groundlaying.appspot.com/html/gms1785_table.html)的`Wissenschaften, (die ... zu seyn scheint)`。这说明A2与AA现行读法相符，不能将该逗号差异默认记为AA编辑者首次改动。A1初版原印D3未核，故真正双版D3校勘尚未完成。本条观察归属于[独立AA编辑观察JSON的AAE-002](aa-editorial-errata-watchlist-2026.json)，并有[专项原印/论证/译稿审计](../05-audit/P001-1786-PRINT6-7-SCHEINEN-MISOLOGIE-TELEOLOGY-2026.md)；其余V001–V009不改变。
