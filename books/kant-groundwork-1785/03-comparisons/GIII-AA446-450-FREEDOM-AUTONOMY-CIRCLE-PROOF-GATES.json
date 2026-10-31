@@ -1,0 +1,208 @@
+{
+  "schema_version": "0.1",
+  "date": "2026-10-31",
+  "work": "Grundlegung zur Metaphysik der Sitten",
+  "unit": "GIII-AA446-450",
+  "status": "author_side_reconstruction_not_independent_philosophy_verdict",
+  "evidence_grade": "AA1903 446-450 printed images D3 only; A1/A2 pp99-105 transcription D1",
+  "primary_pilot_AA": "4:393-400",
+  "actual_context_AA": "4:446-450.34",
+  "translated_text": "books/kant-groundwork-1785/02-annotations/AA446-450-FREEDOM-AUTONOMY-IDEA-CIRCLE-VERSIONED-CHINESE-2026.md",
+  "audit": "books/kant-groundwork-1785/05-audit/AA446-450-FREEDOM-PRACTICAL-IDEA-FOOTNOTE-EXPLICIT-CIRCLE-2026.md",
+  "variant_registry": "books/kant-groundwork-1785/01-sources/THIRD-SECTION-AA446-450-EDITION-LOCI-2026.json",
+  "terms": {
+    "FN": "Negative freedom, independence of external determining causes in rational causality",
+    "FP": "Positive freedom conceived as causality under self-given law (autonomy)",
+    "A": "Autonomy, will as its own universal legislator",
+    "CI": "Categorical imperative formula",
+    "I": "Freedom presupposed as practical idea for beings able to act only under it",
+    "T": "Theoretically demonstrated reality of freedom",
+    "B": "Objective unconditional binding force of moral law",
+    "J": "Independent, noncircular synthetic justification of B",
+    "R": "Rational subject sees its judgment as authored through reason, not exogenous impulse",
+    "W": "The ought as a willing under ideal unhindered practical reason",
+    "E": "Empirical incentives as prior conditions for willing",
+    "N": "Practical interest in the moral law that still calls for explanation",
+    "S": "Two-standpoints reply candidate proposed at AA450.30-34"
+  },
+  "nodes": [
+    {
+      "id": "F1",
+      "AA": "446.07-12",
+      "claim": "Freedom negative: no external causal determination",
+      "level": "text",
+      "status": "text_attested"
+    },
+    {
+      "id": "F2",
+      "AA": "446.13-447.07",
+      "claim": "Freedom positive: lawful causality and self-law; free will and will under moral laws one concept",
+      "level": "interpretive",
+      "status": "conditional_text_argument"
+    },
+    {
+      "id": "F3",
+      "AA": "447.08-25",
+      "claim": "Under assumed freedom, morality analytically related, yet absolute good will formula remains synthetic and requires unknown third",
+      "level": "text",
+      "status": "synthesis_bridge_missing"
+    },
+    {
+      "id": "F4",
+      "AA": "447.28-448.22",
+      "claim": "Every rational will necessarily acts under practical idea of freedom",
+      "level": "text",
+      "status": "Kant_claim_not_independent_verdict"
+    },
+    {
+      "id": "F5",
+      "AA": "448 footnote",
+      "claim": "Theory proof of freedom explicitly not undertaken; practical as-if strategy",
+      "level": "text",
+      "status": "scope_explicit"
+    },
+    {
+      "id": "F6",
+      "AA": "449.07-23",
+      "claim": "No interest may be an antecedent ground for categorical law, but practical interest in it must still be understood",
+      "level": "text",
+      "status": "interest_explanation_open"
+    },
+    {
+      "id": "F7",
+      "AA": "449.24-450.17",
+      "claim": "Moral law's authority cannot simply be presumed in idea of freedom",
+      "level": "text",
+      "status": "Kant_raises_internal_objection"
+    },
+    {
+      "id": "F8",
+      "AA": "450.18-29",
+      "claim": "Freedom and autonomy may be interchangeable concepts and cannot provide independent mutual grounds",
+      "level": "text",
+      "status": "circularity_objection_explicit"
+    },
+    {
+      "id": "F9",
+      "AA": "450.30-34",
+      "claim": "Consider two standpoints: ourselves a priori causes and ourselves observable effects",
+      "level": "text",
+      "status": "reply_only_proposed_not_executed"
+    }
+  ],
+  "edge_roles": [
+    {
+      "from": "F1",
+      "to": "F2",
+      "kind": "author_argument_requires_lawfulness_and_exclusivity_bridge",
+      "status": "not_independently_proven"
+    },
+    {
+      "from": "F2",
+      "to": "F3",
+      "kind": "analytical_identification_not_justification",
+      "status": "text_attested"
+    },
+    {
+      "from": "F4",
+      "to": "F5",
+      "kind": "method_scope_practical_idea_not_theoretical_proof",
+      "status": "text_attested"
+    },
+    {
+      "from": "F6",
+      "to": "F7",
+      "kind": "incentive_explanation_gap",
+      "status": "open"
+    },
+    {
+      "from": "F7",
+      "to": "F8",
+      "kind": "author_explicit_circularity_pressure",
+      "status": "text_attested"
+    },
+    {
+      "from": "F8",
+      "to": "F9",
+      "kind": "candidate_not_solution",
+      "status": "pending_AA451_453"
+    }
+  ],
+  "prohibited_inferences": [
+    "NEGATIVE_FREEDOM=>MORAL_LAW_OBJECTIVELY_PROVEN",
+    "FREEDOM_EQUIVALENT_AUTONOMY=>NONCIRCULAR_J",
+    "PRAGMATIC_FREEDOM_IDEA=>THEORETICAL_FREEDOM_DEMONSTRATED",
+    "NO_EMPIRICAL_INTEREST_AS_GROUND=>NO_INTEREST_IN_THE_LAW",
+    "MORALITY_CONCEPT_IDENTIFIED=>SYNTHETIC_BINDING_PROVEN",
+    "TWO_STANDPOINTS_MENTIONED_AT_450=>CIRCLE_RESOLVED"
+  ],
+  "proof_tests": [
+    {
+      "id": "IDENTIFY_NOT_PROVE",
+      "assumptions": {
+        "FP": true,
+        "A": true,
+        "J": false
+      },
+      "expected": "consistent_epistemic_state",
+      "explanation": "conceptual link may be available without independent normative proof"
+    },
+    {
+      "id": "IDEA_NOT_THEORY",
+      "assumptions": {
+        "I": true,
+        "T": "UNPROVEN"
+      },
+      "expected": "consistent_epistemic_state",
+      "explanation": "AA448 footnote deliberately avoids proving theoretical freedom"
+    },
+    {
+      "id": "INTEREST_ROLE",
+      "assumptions": {
+        "E": false,
+        "N": "requires_explanation"
+      },
+      "expected": "not_contradictory",
+      "explanation": "antecedent empirical incentive and practical interest in law are not equivalent predicates"
+    },
+    {
+      "id": "CIRCLE_OPEN",
+      "assumptions": {
+        "S": "PROPOSED",
+        "J": false
+      },
+      "expected": "not_yet_resolved",
+      "explanation": "AA450 only initiates standpoint strategy"
+    }
+  ],
+  "further_dependencies": [
+    {
+      "id": "GIII-1",
+      "required_AA": "451–453",
+      "question": "Can distinct standpoints avoid using moral law to presuppose freedom and vice versa?",
+      "status": "OPEN"
+    },
+    {
+      "id": "GIII-2",
+      "required_AA": "453–457",
+      "question": "What justifies freedom from standpoint of intelligible agent without begging the question?",
+      "status": "OPEN"
+    },
+    {
+      "id": "GIII-3",
+      "required_AA": "459–461",
+      "question": "Can pure reason practical interest or action incentive be explained, and where does Kant explicitly limit explanation?",
+      "status": "OPEN"
+    }
+  ],
+  "independent_philosophy_acceptance": "0/7 unchanged; no new gate passed",
+  "main_original_variants_V": "9 unchanged",
+  "second_part_X": "11 unchanged",
+  "historical_A1_D3_added": 0,
+  "historical_A2_D3_added": 0,
+  "AA1903_p446_450_visual": true,
+  "original_Hartknoch_p99_105_visual": false,
+  "PR": 38,
+  "draft": true,
+  "never_use_GitHub_Actions_CI": true
+}
