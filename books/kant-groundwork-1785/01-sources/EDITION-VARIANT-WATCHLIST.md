@@ -1,5 +1,9 @@
 # 《奠基》1785 / 1786 / 1903 异文研究清单 v0.2
 
+## 2026-11-01 自由结尾AA454–463的13个新增独立版别事件，双版实印仍未见
+
+[Orr分版#151–160](https://groundlaying.appspot.com/html/diffNotes.html)核对旧印p112–121十件：[新T3数据](THIRD-SECTION-AA454-461-EDITION-LOCI-2026.json)区分真实A1/A2 p113.7初版`Freyheit von`／二版插`d. i. Unabhängigkeit`，以及p116.21`zu ihr/ihr zu`、p118.6`Anreizen/Anreizungen`、p118.23句点、p120.5句号/分号、p121.10复/单数、p121.13初版`, doch`；与后期编辑而非两版的`der nicht`删字、`mußte/müßte`、`wie [ein] Phänomen`分别登记。原印p127–128[另三件](THIRD-SECTION-AA461-463-CLOSING-EDITION-LOCI-2026.json)包括A1/A2同用`welchen`而1786v编辑`welchem`、初版`desselben`/二版`derselben`、分行`Bedingung`印排差别。AA1903第455–463页扫描已目视是AA侧D3，**绝非1785/1786初二版D3**；原V主9、X11以及上一批第三部分T3登记不变。
+
 ## 2026-11-01 第三部分AA451–454新增五组印p106–110证据；AA编辑冠词不得冒充作者改版
 
 [Orr#145–150](https://groundlaying.appspot.com/html/diffNotes.html)证据单独放[AA451–454历史异文JSON](THIRD-SECTION-AA451-454-EDITION-LOCI-2026.json)：p106.02二版`mag`疑倒印字模（转录未复现）；p106.16初版`Diese`与二版`Dieses`；p109.15早印两版同为`als Naturgesetz`，但**1903后期编辑新增`das`**；p110.04初版`sammt seiner Folge`、二版`samt ihrer Folge`；p110.06–07初版`als gehörig zur Sinnenwelt ... der Verstandeswelt`，二版重排为`als zur Sinnenwelt ... zur Verstandeswelt gehörig`。**本轮1903原印451–454确已目视**，但历史A1/A2两版p106–112原图仍0，新增项目仅D1；V主九项1786侧D3仍8/9、1785侧0/9，既有二部分X11及三部分前段T3九项均不改变。[连续译稿](../02-annotations/AA450-454-TWO-STANDPOINTS-CIRCLE-CATEGORICAL-IMPERATIVE-2026.md)与[审计](../05-audit/AA451-454-TWO-STANDPOINTS-CLAIM-VS-NONCIRCULAR-PROOF-2026.md)保留分版读法。
