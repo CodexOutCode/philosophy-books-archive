@@ -1,0 +1,98 @@
+{
+  "schema_version": "0.1",
+  "batch": "R02-H",
+  "date": "2026-10-31",
+  "r02_claims_before": 27,
+  "r02_claims_after": 27,
+  "new_claims": 0,
+  "source_count_before": 309,
+  "source_count_after": 311,
+  "new_source_ids": [
+    "S310",
+    "S311"
+  ],
+  "gold_thesis_open_pdf": true,
+  "gold_thesis_all_read": false,
+  "gold_pdf_print_pages_visually_checked": [
+    153,
+    154
+  ],
+  "morrow_article_full_read": false,
+  "morrow_book_chapter_full_read": false,
+  "verlinsky_full_page_check_this_batch": [
+    200,
+    204
+  ],
+  "russell_1945_first_print_checked": false,
+  "independent_review": false,
+  "github_actions_ci_used": false,
+  "targeted_claims": [
+    {
+      "id": "R02B-C04",
+      "status": "provisional",
+      "review_scope": "same_agent_targeted_content_evidence_update",
+      "finding": "Gold2022重申普通治理依法律，Verlinsky认为条件性哲学护法授权可能超出一般法；保留Statesman300理想/现实区分，不得泛化Council法权。",
+      "evidence_ids": [
+        "S310",
+        "S308"
+      ],
+      "independent_review": false
+    },
+    {
+      "id": "R02B-C06",
+      "status": "provisional",
+      "review_scope": "same_agent_targeted_content_evidence_update",
+      "finding": "LawsIV715官吏受法拘束，与Gold2022法治解释一致，但不能据此抹掉XII969可能更高权限的讨论。",
+      "evidence_ids": [
+        "S310",
+        "S308"
+      ],
+      "independent_review": false
+    },
+    {
+      "id": "R02C-C04",
+      "status": "provisional",
+      "review_scope": "same_agent_targeted_content_evidence_update",
+      "finding": "VI772严格修法中存在具名一般官吏程序；Gold2022与Verlinsky分歧不能直接由该法条确定Council独立一般修法权。",
+      "evidence_ids": [
+        "S310",
+        "S308"
+      ],
+      "independent_review": false
+    },
+    {
+      "id": "R02D-C01",
+      "status": "provisional",
+      "review_scope": "same_agent_targeted_content_evidence_update",
+      "finding": "IX875对人性不可靠的担忧是Gold赞成遵法的重要桥梁；Verlinsky把近神智者作为条件性非常例外，不等于后者已经解决罗素认证之难。",
+      "evidence_ids": [
+        "S310",
+        "S308"
+      ],
+      "independent_review": false
+    },
+    {
+      "id": "R02D-C04",
+      "status": "provisional",
+      "review_scope": "same_agent_targeted_content_evidence_update",
+      "finding": "Gold论高级伦理/法的讨论是会议的重要功能；Verlinsky分离日常议事与专门高等教学制度，两命题不能被粗暴当成完全矛盾。",
+      "evidence_ids": [
+        "S310",
+        "S308"
+      ],
+      "independent_review": false
+    },
+    {
+      "id": "R02D-C06",
+      "status": "provisional",
+      "review_scope": "same_agent_targeted_content_evidence_update",
+      "finding": "核心待判：Gold2022明确称法依旧最高；Verlinsky2016认为968c未来法授权高等护法；既有R02G勘误阻止把Council说成968c自授法主体，两派的具体权限链尚未全文交叉证实。",
+      "evidence_ids": [
+        "S310",
+        "S308",
+        "S309"
+      ],
+      "independent_review": false
+    }
+  ]
+}

@@ -86,3 +86,7 @@ S153 Folger1681原书及S154 Grub Street同ESTC书目明确`[8],136,97–160,209
 ## R02-G Verlinsky2016实读及968c勘误（2026-10-31）
 
 在并行Agent已提交R02-F commit7c1fb66且占用S305–S307后，先对GitHub远端HEAD和差异做了审计，没有覆盖对方研究。新批次R02-G登记S308官方可读Verlinsky2016完整43页学术PDF（其中若干重心段真读，PDF抽验印页180/193/204/217）、S309《法律篇》968b–969c希腊语电子文本。发现旧R02D-C06宣称委员会“自己为自己定权”语法归属过强，正式新增[勘误](05-audit/R02G-968C-ERRATA.md)：968c预示将来可给Council立法授权，但没有明写Council本身作此立法；X909初判法庭/NC后续思想评价推论、XII952c-d NC禁令和后续法院、IX875现实很难不等于原则绝无理性人。Verlinsky强权读法是专业解释而非既成定论。R02仍27provisional、来源309，旧R02-F勘误S305保持完好。下一阶段优先Klosko2008其余正文/Marquez2011/Morrow全文与批判版原语；1945/1946Russell初印与独审仍缺。GitHub Actions/CI禁止，PR#41维持Draft。
+
+## R02-H 同一分支实读法治反方（2026-10-31）
+
+完成`S310` Gold2022剑桥古典学博士论文公开PDF selected p151–154（正文真读，p153和p154用web PDF截图亲核），与此前`S308` Verlinsky2016具体权限解释构成真实两方学术正文对读：Gold主张会议高教/讨论且成员`qua Council`无处罚权、法律保持最高，引用Morrow1960书pp507–514；Verlinsky主张968c未来立法能给更强护法实权。**Gold的Morrow引文仍属二次引证，未亲读原书章**。另确认`S311` Glenn Morrow 1960同名`Archiv für Geschichte der Philosophie`42(3):229–246论文不同于同年`Plato's Cretan City`章IX，期刊全文未取得、不能假称同文或异文。六张旧卡定向自审，原27全部provisional，不新增候选卡，来源309→311。下一R02-I优先Morrow1960两个文本的合法全文与Klosko/Marquez原论文，其次逐项核Council身份权、官员身份权、法庭裁定、法律修订者。Russell1945/1946实体初印、古希腊古稿、独立审稿仍缺。**保持PR#41 Draft，不运行/启用/触发Actions/CI。**

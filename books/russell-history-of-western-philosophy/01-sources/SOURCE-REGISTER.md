@@ -334,3 +334,10 @@ All exact access limits and next steps: [R01-K cards](../02-annotations/R01-k-wi
 - **S309** 柏拉图《法律篇》XII968b–969c公开希腊语电子文本直接读；和旧S297不是**两个独立古希腊手稿**，不冒称古代一印校勘。
 - **重要纠错**：旧R02D-C06把968c说成“Council自行立法自定权限”过强，`νομοθετεῖν`的语法主语未明确指Council；应解释为**有待未来立法授权**，其高权限仍需由其它文本争论。对X909法院与Council的后续评价、XII952c–d禁令、IX875神赐知者现实难与逻辑不可能作细分。旧档不静默覆写，见[正式更正](../05-audit/R02G-968C-ERRATA.md)。
 - R02 27卡全部provisional，来源307→309，R01不动；不运行Actions/CI。
+
+## R02-H（2026-10-31）｜Gold2022剑桥博士论文真实反方选段、Morrow1960同年书/论文目录修复
+
+- **S310** Solveig Lucia Gold, `Justice, Piety, and Slavery in Plato's Thought`，剑桥古典学PhD **2022年6月**。开放完整PDF可获取，实读摘要/结论p151–154相关段落及第4章“Magnesia’s Expert Laws”选段，**印页p153/p154截图成功核验**；其论证重申法律最高权威、委员会`qua committee`无独立处罚权，靠哲学研究帮助解释和维护法律（并非我们读完80,000字论文）。p153脚注5–7直接**转引Morrow1960书pp507–514**，不能借论文转引冒称读过Morrow本书正文。
+- **S311** 同一Glenn R. Morrow在1960年另有 `Archiv für Geschichte der Philosophie 42(3):229–246` 同题期刊论文，DOI10.1515/agph.1960.42.3.229：**只读书目，未读论文正文**。和S298`Plato's Cretan City`书第九章500–518是两个出版物，是否同文未证、不能算两个独立学者。
+- 与S308 Verlinsky2016正式长文形成真反方：二人争的是`Council自身有什么法权`与`委员会成员原本任职官员能做什么`、以及968c未来立法的授权链。旧R02G关于`Council自授权`语法过强的更正继续生效。六张重点卡仅同Agent定向复核、全R02仍27张provisional；source总309→311。
+- 新增[实读对读正文](../02-annotations/R02-h-gold-morrow-counterreading.md)、[权限矩阵](../03-comparisons/R02H-MORROW-GOLD-VERLINSKY-TEST.md)、[六卡状态账](../05-audit/R02H-TARGETED-REVIEW.json)。不更新其它书或旧历史审计。Draft PR#41，Actions/CI未启用/触发/运行。

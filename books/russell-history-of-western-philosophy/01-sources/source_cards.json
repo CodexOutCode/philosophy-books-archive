@@ -2765,6 +2765,24 @@
       "read_scope": "Read original-language passage XII968b–969c with speaker roles and surrounding reference, including νόμους/νομοθετεῖν and κυρίους ὧν αὐτοὺς δεῖ γίγνεσθαι. Cross-checked loci XII951c–952d with https://classics.andrewgadsden.com/library/plato/laws/12, but that page is another digital text and not an independently collated ancient manuscript.",
       "supports": "968c does not by itself explicitly make the future Council the grammatical legislator of its own powers; 969b entrusting city is conditional on properly selected educated members.",
       "does_not_support": "No photographic ancient manuscript, no established manuscript stemma or critical apparatus, no settled philological choice between all commentators."
+    },
+    {
+      "id": "S310",
+      "type": "Gold_2022_Cambridge_Classics_PhD_thesis_selective_full_pdf_text_and_page_image",
+      "url": "https://api.repository.cam.ac.uk/server/api/core/bitstreams/ca95f08b-18bb-44ac-97dd-222af1699e7e/content",
+      "access": "OPEN_FULL_CAMBRIDGE_PHD_PDF_SELECTIVE_CHAPTER_READ_AND_PRINT_PP153_154_IMAGES_VISUALLY_CHECKED_2026_10_31",
+      "read_scope": "Solveig Lucia Gold, Justice, Piety, and Slavery in Plato's Thought, Cambridge Classics PhD thesis submitted June2022, title/abstract/front matter read; Chapter4 section2.3 'Magnesia's Expert Laws' selected passage at thesis p118; conclusion pp151–154 around Nocturnal Council directly read from PDF text, PDF screenshot of printed pages 153 and 154 visually verified (web PDF index157/158). Page153 notes5–7 explicitly attribute Morrow's 1960 book pp507–514 and quote selected phrases. Not 180+ page full thesis read, nor independent evaluation of her merits.",
+      "supports": "Accessible substantive scholarly counterinterpretation to Verlinsky2016: no direct penal jurisdiction qua council, law remains sovereign, NC as philosophical discussion and higher education, interpret/update law within legal order; links this to LawsIX875 and servitude-to-laws framework. The thesis reports Morrow book passages, secondary quotation not a direct reading of Morrow original.",
+      "does_not_support": "Do not treat Gold's 2022 PhD as peer-reviewed journal article, exhaustive monograph, ancient manuscript, or demonstration council has no meaningful informal power. Morrow1960 book is cited by Gold; current project has not read chapter pp507–514 directly."
+    },
+    {
+      "id": "S311",
+      "type": "Morrow_1960_distinct_AGPh_nocturnal_council_journal_article_bibliography_only",
+      "url": "https://doi.org/10.1515/agph.1960.42.3.229",
+      "access": "BIBLIOGRAPHIC_METADATA_ONLY_PUBLISHER_AND_PHILPAPERS_NOT_FULL_TEXT",
+      "read_scope": "Glenn R Morrow 'The Nocturnal Council in Plato's Laws', Archiv für Geschichte der Philosophie 42(3)(1960):229–246 DOI10.1515/agph.1960.42.3.229 independently listed by PhilPapers/EBSCO; full journal article NOT read. This is a separate publication from Morrow's 1960 Plato's Cretan City book chapter IX pp500–518 previously tracked as S298, same author and related subject, not an independent scholar.",
+      "supports": "Correct citation and discovery target for comparing Morrow same-year book and article, disallow conflation of article pp229–246 with book pp507–514.",
+      "does_not_support": "No claims about any differences or verbatim identity between article and book until both full texts examined. Cannot cite article as directly read substantiation of informal-view argument."
     }
   ]
 }
