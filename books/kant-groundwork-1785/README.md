@@ -30,6 +30,7 @@
 - [P001/P002图谱结构漂移修复审计](05-audit/GRAPH-CORRESPONDENCE-AUDIT.md)
 - [P001 图谱 JSON](04-visuals/pilot/KG-P001-argument-network.json)
 - [P001 图谱 SVG](04-visuals/pilot/KG-P001-argument-network.svg)
+- [P001 1786原印第6–7页视觉核验、AA395.36异文、自然目的论与译注](05-audit/P001-1786-PRINT6-7-SCHEINEN-MISOLOGIE-TELEOLOGY-2026.md)
 - [P002 义务与道德价值研究卡](02-annotations/pilot/KG-P002-duty-and-moral-worth.md)
 - [P002两版候选译法与论证回归](02-annotations/pilot/KG-P002-VERSIONED-CLOSE-READING.md)
 - [P002原版印页15–17：准则、敬重与普遍立法推理桥](02-annotations/pilot/KG-P002-TRANSITION-15-17.md)
