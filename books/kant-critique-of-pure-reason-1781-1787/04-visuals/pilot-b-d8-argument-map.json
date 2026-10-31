@@ -3729,6 +3729,137 @@
         "KCPR-085"
       ],
       "revision_trigger": "D48 直接核 AA IV541–543 物质量持存与 B224 量概念。"
+    },
+    {
+      "id": "P-D48-01",
+      "kind": "PREMISE",
+      "label": "MFNS AA IV541:32–35 第一机械律明确借一般实体不生灭原则，物质中的实体识别才是本节任务",
+      "version": "1786_MFNS",
+      "anchors": [
+        "AA IV541:28–36"
+      ],
+      "status": "primary_text_checked",
+      "evidence_type": "T",
+      "rationale": "原典德文行号转录与英译PDF视觉是不同证据级别；形式模型不等于已证经验定律。",
+      "source_refs": [
+        "KCPR-087"
+      ],
+      "revision_trigger": "D49 G48-E/M 与 CPR B224 量概念论域独立许可。"
+    },
+    {
+      "id": "P-D48-02",
+      "kind": "PREMISE",
+      "label": "MFNS AA IV542:01–10 空间中彼此外在可运动者之多构成物质量，世界整体不变而局部可增减",
+      "version": "1786_MFNS",
+      "anchors": [
+        "AA IV542:01–10"
+      ],
+      "status": "primary_text_checked",
+      "evidence_type": "T",
+      "rationale": "原典德文行号转录与英译PDF视觉是不同证据级别；形式模型不等于已证经验定律。",
+      "source_refs": [
+        "KCPR-087"
+      ],
+      "revision_trigger": "D49 G48-E/M 与 CPR B224 量概念论域独立许可。"
+    },
+    {
+      "id": "P-D48-03",
+      "kind": "PREMISE",
+      "label": "MFNS AA IV537–538 同速时由运动量比较物质量，物质无限可分且只凭体积不足跨种比较",
+      "version": "1786_MFNS",
+      "anchors": [
+        "AA IV537:12–538:11"
+      ],
+      "status": "primary_text_checked",
+      "evidence_type": "T",
+      "rationale": "原典德文行号转录与英译PDF视觉是不同证据级别；形式模型不等于已证经验定律。",
+      "source_refs": [
+        "KCPR-087"
+      ],
+      "revision_trigger": "D49 G48-E/M 与 CPR B224 量概念论域独立许可。"
+    },
+    {
+      "id": "P-D48-04",
+      "kind": "PREMISE",
+      "label": "MFNS AA IV540:21–34 区分量概念定义与经验比较之表面循环，AA IV542:18–27 区分内感官强度",
+      "version": "1786_MFNS",
+      "anchors": [
+        "AA IV540/542"
+      ],
+      "status": "primary_text_checked",
+      "evidence_type": "T",
+      "rationale": "原典德文行号转录与英译PDF视觉是不同证据级别；形式模型不等于已证经验定律。",
+      "source_refs": [
+        "KCPR-087"
+      ],
+      "revision_trigger": "D49 G48-E/M 与 CPR B224 量概念论域独立许可。"
+    },
+    {
+      "id": "S-D48-01",
+      "kind": "SOURCE",
+      "label": "OLL英译 PDF印页196–197已真实截图核读，非康德1786德文原版印页",
+      "version": "translation",
+      "anchors": [
+        "OLL PDF indexes195–196"
+      ],
+      "status": "translation_visual_checked",
+      "evidence_type": "E",
+      "rationale": "原典德文行号转录与英译PDF视觉是不同证据级别；形式模型不等于已证经验定律。",
+      "source_refs": [
+        "KCPR-088"
+      ],
+      "revision_trigger": "D49 G48-E/M 与 CPR B224 量概念论域独立许可。"
+    },
+    {
+      "id": "O-D48-01",
+      "kind": "OBJECTION",
+      "label": "CM48-GRADE：主体持续并不推出任意强度量恒定；外延物质量守恒需要特殊量的定义",
+      "version": "researcher",
+      "anchors": [
+        "D48 §3"
+      ],
+      "status": "logical_model_only",
+      "evidence_type": "I",
+      "rationale": "原典德文行号转录与英译PDF视觉是不同证据级别；形式模型不等于已证经验定律。",
+      "source_refs": [
+        "KCPR-072",
+        "KCPR-087"
+      ],
+      "revision_trigger": "D49 G48-E/M 与 CPR B224 量概念论域独立许可。"
+    },
+    {
+      "id": "I-D48-01",
+      "kind": "INTERPRETATION",
+      "label": "一般实体持存→物质主体识别→空间外延量→全域守恒；概念定义循环≠经验校准循环≠跨书证明倒置",
+      "version": "researcher",
+      "anchors": [
+        "D48 §1–4"
+      ],
+      "status": "researcher_dependency_graph",
+      "evidence_type": "I",
+      "rationale": "原典德文行号转录与英译PDF视觉是不同证据级别；形式模型不等于已证经验定律。",
+      "source_refs": [
+        "KCPR-087",
+        "KCPR-072"
+      ],
+      "revision_trigger": "D49 G48-E/M 与 CPR B224 量概念论域独立许可。"
+    },
+    {
+      "id": "Q-D48-01",
+      "kind": "OPEN_QUESTION",
+      "label": "G48-E/M 可加广延量与同速运动量经验估计如何避免借用自身待证的力学律？",
+      "version": "researcher",
+      "anchors": [
+        "D48 §2–6"
+      ],
+      "status": "open",
+      "evidence_type": "I",
+      "rationale": "原典德文行号转录与英译PDF视觉是不同证据级别；形式模型不等于已证经验定律。",
+      "source_refs": [
+        "KCPR-087",
+        "KCPR-089"
+      ],
+      "revision_trigger": "D49 G48-E/M 与 CPR B224 量概念论域独立许可。"
     }
   ],
   "edges": [
@@ -7592,6 +7723,182 @@
         "所有物理定律仅经验偶然或全都由纯知性直接导出"
       ],
       "revision_trigger": "D48 特殊物质量与 B224 的先天/经验/量前提分离。"
+    },
+    {
+      "id": "I-D48-E01",
+      "from": "P-D48-01",
+      "to": "I-D48-01",
+      "relation": "SUPPORTS",
+      "status": "open",
+      "version_scope": "1786_MFNS+B_CPR+researcher",
+      "anchor": "AA IV537–542; AA III162 B224; OLL English translation pp196–197",
+      "warrant": "前提依赖、逻辑边界与量定义的解释关系，不代表有效性已独立哲学审查。",
+      "alternatives": [
+        "物质量恒定可独立证明CPR普遍实体持存",
+        "任意物体局部量绝不变",
+        "所有实体的任意程度数值必须不变"
+      ],
+      "revision_trigger": "D49 同速经验测定与可加性/论域逐门审计。"
+    },
+    {
+      "id": "I-D48-E02",
+      "from": "P-D48-02",
+      "to": "I-D48-01",
+      "relation": "SUPPORTS",
+      "status": "open",
+      "version_scope": "1786_MFNS+B_CPR+researcher",
+      "anchor": "AA IV537–542; AA III162 B224; OLL English translation pp196–197",
+      "warrant": "前提依赖、逻辑边界与量定义的解释关系，不代表有效性已独立哲学审查。",
+      "alternatives": [
+        "物质量恒定可独立证明CPR普遍实体持存",
+        "任意物体局部量绝不变",
+        "所有实体的任意程度数值必须不变"
+      ],
+      "revision_trigger": "D49 同速经验测定与可加性/论域逐门审计。"
+    },
+    {
+      "id": "I-D48-E03",
+      "from": "P-D48-03",
+      "to": "Q-D48-01",
+      "relation": "SUPPORTS",
+      "status": "open",
+      "version_scope": "1786_MFNS+B_CPR+researcher",
+      "anchor": "AA IV537–542; AA III162 B224; OLL English translation pp196–197",
+      "warrant": "前提依赖、逻辑边界与量定义的解释关系，不代表有效性已独立哲学审查。",
+      "alternatives": [
+        "物质量恒定可独立证明CPR普遍实体持存",
+        "任意物体局部量绝不变",
+        "所有实体的任意程度数值必须不变"
+      ],
+      "revision_trigger": "D49 同速经验测定与可加性/论域逐门审计。"
+    },
+    {
+      "id": "I-D48-E04",
+      "from": "P-D48-04",
+      "to": "Q-D48-01",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "1786_MFNS+B_CPR+researcher",
+      "anchor": "AA IV537–542; AA III162 B224; OLL English translation pp196–197",
+      "warrant": "前提依赖、逻辑边界与量定义的解释关系，不代表有效性已独立哲学审查。",
+      "alternatives": [
+        "物质量恒定可独立证明CPR普遍实体持存",
+        "任意物体局部量绝不变",
+        "所有实体的任意程度数值必须不变"
+      ],
+      "revision_trigger": "D49 同速经验测定与可加性/论域逐门审计。"
+    },
+    {
+      "id": "I-D48-E05",
+      "from": "S-D48-01",
+      "to": "P-D48-02",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "1786_MFNS+B_CPR+researcher",
+      "anchor": "AA IV537–542; AA III162 B224; OLL English translation pp196–197",
+      "warrant": "前提依赖、逻辑边界与量定义的解释关系，不代表有效性已独立哲学审查。",
+      "alternatives": [
+        "物质量恒定可独立证明CPR普遍实体持存",
+        "任意物体局部量绝不变",
+        "所有实体的任意程度数值必须不变"
+      ],
+      "revision_trigger": "D49 同速经验测定与可加性/论域逐门审计。"
+    },
+    {
+      "id": "I-D48-E06",
+      "from": "O-D48-01",
+      "to": "I-D48-01",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "1786_MFNS+B_CPR+researcher",
+      "anchor": "AA IV537–542; AA III162 B224; OLL English translation pp196–197",
+      "warrant": "前提依赖、逻辑边界与量定义的解释关系，不代表有效性已独立哲学审查。",
+      "alternatives": [
+        "物质量恒定可独立证明CPR普遍实体持存",
+        "任意物体局部量绝不变",
+        "所有实体的任意程度数值必须不变"
+      ],
+      "revision_trigger": "D49 同速经验测定与可加性/论域逐门审计。"
+    },
+    {
+      "id": "I-D48-E07",
+      "from": "I-D48-01",
+      "to": "Q-D47-01",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "1786_MFNS+B_CPR+researcher",
+      "anchor": "AA IV537–542; AA III162 B224; OLL English translation pp196–197",
+      "warrant": "前提依赖、逻辑边界与量定义的解释关系，不代表有效性已独立哲学审查。",
+      "alternatives": [
+        "物质量恒定可独立证明CPR普遍实体持存",
+        "任意物体局部量绝不变",
+        "所有实体的任意程度数值必须不变"
+      ],
+      "revision_trigger": "D49 同速经验测定与可加性/论域逐门审计。"
+    },
+    {
+      "id": "I-D48-E08",
+      "from": "P-D48-01",
+      "to": "Q-D42-02",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "1786_MFNS+B_CPR+researcher",
+      "anchor": "AA IV537–542; AA III162 B224; OLL English translation pp196–197",
+      "warrant": "前提依赖、逻辑边界与量定义的解释关系，不代表有效性已独立哲学审查。",
+      "alternatives": [
+        "物质量恒定可独立证明CPR普遍实体持存",
+        "任意物体局部量绝不变",
+        "所有实体的任意程度数值必须不变"
+      ],
+      "revision_trigger": "D49 同速经验测定与可加性/论域逐门审计。"
+    },
+    {
+      "id": "I-D48-E09",
+      "from": "Q-D48-01",
+      "to": "Q-D41-01",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "1786_MFNS+B_CPR+researcher",
+      "anchor": "AA IV537–542; AA III162 B224; OLL English translation pp196–197",
+      "warrant": "前提依赖、逻辑边界与量定义的解释关系，不代表有效性已独立哲学审查。",
+      "alternatives": [
+        "物质量恒定可独立证明CPR普遍实体持存",
+        "任意物体局部量绝不变",
+        "所有实体的任意程度数值必须不变"
+      ],
+      "revision_trigger": "D49 同速经验测定与可加性/论域逐门审计。"
+    },
+    {
+      "id": "I-D48-E10",
+      "from": "O-D48-01",
+      "to": "Q-D42-02",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "1786_MFNS+B_CPR+researcher",
+      "anchor": "AA IV537–542; AA III162 B224; OLL English translation pp196–197",
+      "warrant": "前提依赖、逻辑边界与量定义的解释关系，不代表有效性已独立哲学审查。",
+      "alternatives": [
+        "物质量恒定可独立证明CPR普遍实体持存",
+        "任意物体局部量绝不变",
+        "所有实体的任意程度数值必须不变"
+      ],
+      "revision_trigger": "D49 同速经验测定与可加性/论域逐门审计。"
+    },
+    {
+      "id": "I-D48-E11",
+      "from": "P-D48-02",
+      "to": "Q-D43-02",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "1786_MFNS+B_CPR+researcher",
+      "anchor": "AA IV537–542; AA III162 B224; OLL English translation pp196–197",
+      "warrant": "前提依赖、逻辑边界与量定义的解释关系，不代表有效性已独立哲学审查。",
+      "alternatives": [
+        "物质量恒定可独立证明CPR普遍实体持存",
+        "任意物体局部量绝不变",
+        "所有实体的任意程度数值必须不变"
+      ],
+      "revision_trigger": "D49 同速经验测定与可加性/论域逐门审计。"
     }
   ]
 }
