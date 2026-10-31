@@ -390,3 +390,9 @@ All exact access limits and next steps: [R01-K cards](../02-annotations/R01-k-wi
 - **旧S11/S291** Russell第四印网络转录XIV -114-至-115-（行3633–3649）说哲人必须始终同意Plato，是Russell自身讽刺性政治评价，不是柏拉图希腊文成文禁令。仍无1945/1946初印图。
 - **旧S18/S19/S20** Republic VII533b–534c（对基础假设和善的知识须接受反驳）、VII537d–539d（成年选拔、辩难不守法风险、限制青少年辩难）、VII539e–541a（五年研修、十五年治理与建设城邦时儿童统一再教育），数字希腊文+Shorey旧译电子校本；非古代抄本影页。
 - [正文](../02-annotations/R02-o-dialectic-scrutiny-and-political-orthodoxy.md)、[矩阵](../03-comparisons/R02O-INQUIRY-AUTHORITY-MATRIX.md)、[访问](../05-audit/R02O-ACCESS-LOG.md)、[定向审核](../05-audit/R02O-TARGETED-REVIEW.json)。来源卡313→314，R02卡27张provisional，未独立学术终审，不做Actions/CI。
+
+## R02-P（2026-11-01）｜制度化纠错与法治理由：一份真正可读的政治官职学术研究
+
+- **新增S315** Sørensen, Anders Dahl, “Political Office and the Rule of Law in Plato’s Statesman”, *Polis*35(2)(2018):401–417，DOI10.1163/20512996-12340173；杜伦大学作者接受稿PDF https://durham-repository.worktribe.com/OutputFile/1313237 。通过web PDF抽取文本587行直接阅读导论和§1–§4关键连续段落，**PDF实际图页截图索引0/7/14被服务器403阻断，不能声称原印页图核验或所有脚注逐字完读**。作者区分传统政治官职（轮换、euthunai、限制擅权）和柏拉图《政治家篇》法律作为专家决断的次优概括；这不是解决所有法学争论的学界共识，且不是项目第三方独审。
+- **复读原S19/S23** Republic VII534b–e Greek/Shorey：哲人的善需经论辩并承受反驳；不等于普遍立法提案权。**复读原S284** Statesman 293a–296e和300a–301a Greek/Fowler：296a的“先说服城邦”是一般公众立场，而真正专家如何突破成法是对话争点；无真知之官员仍受通则限制。**复读原S293** Laws VI769c–770d、772a–d Greek/Bury：允许纠补，严格限制成法后修改及异议人的权利。沿用原S297/S287核XII968c后续共同体权力仍不确定。
+- [研究正文](../02-annotations/R02-p-knowledge-law-amendment-accountability.md)、[程序矩阵](../03-comparisons/R02P-KNOWLEDGE-TO-LAW-PROCEDURE.md)、[访问](../05-audit/R02P-ACCESS-LOG.md)、[定向复核](../05-audit/R02P-TARGETED-REVIEW.json)。**source_cards314→315；R02仍27张全provisional**；无Russell1945/1946实页、希腊古稿、外部独立审读，禁止GitHub Actions/CI。

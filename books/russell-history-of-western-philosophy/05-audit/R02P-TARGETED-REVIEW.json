@@ -1,0 +1,111 @@
+{
+  "schema_version": "0.1",
+  "batch": "R02-P",
+  "date": "2026-11-01",
+  "r02_claims_before": 27,
+  "r02_claims_after": 27,
+  "new_claims": 0,
+  "source_cards_before": 314,
+  "source_cards_after": 315,
+  "new_source_ids": [
+    "S315"
+  ],
+  "independent_review": false,
+  "russell_1945_print_checked": false,
+  "ancient_manuscript_checked": false,
+  "github_actions_ci_used": false,
+  "review_scope": "same_agent_loci_Greek_parallel_English_three_dialogues_plus_peer_reviewed_accepted_article_open_pdf_text_sections",
+  "targeted_reviews": [
+    {
+      "id": "R02-C06",
+      "status": "provisional",
+      "evidence_ids": [
+        "S19",
+        "S284",
+        "S293",
+        "S315"
+      ],
+      "finding": "Philosopher can answer refutations on the Good (Republic) does not furnish formal political rights to implement changes; expert and nonexpert regimes need differentiated criteria."
+    },
+    {
+      "id": "R02C-C01",
+      "status": "provisional",
+      "evidence_ids": [
+        "S291",
+        "S284",
+        "S315"
+      ],
+      "finding": "Russell identification-of-expert challenge remains: Statesman grants epistemic override in ideal but general electorate cannot verify real expert on same basis."
+    },
+    {
+      "id": "R02C-C04",
+      "status": "provisional",
+      "evidence_ids": [
+        "S293",
+        "S287",
+        "S315"
+      ],
+      "finding": "Laws 769d–770d admits lacunae, orients successors to civic virtue, and VI772d requires highly restricted post-settlement changes; public consultation not routine independent popular constitutional power."
+    },
+    {
+      "id": "R02B-C04",
+      "status": "provisional",
+      "evidence_ids": [
+        "S284",
+        "S293",
+        "S315"
+      ],
+      "finding": "Statesman 296a–e distinguishes public persuasion demand from expert override; 300a–301a law-obedience is second best for nonexperts; no universal permission to ignore law."
+    },
+    {
+      "id": "R02D-C06",
+      "status": "provisional",
+      "evidence_ids": [
+        "S297",
+        "S308",
+        "S310",
+        "S287"
+      ],
+      "finding": "Do not transfer Statesman expert's power to Laws future Nocturnal Council; 968c subject and law authority remain contested across interpreters."
+    },
+    {
+      "id": "R02D-C03",
+      "status": "provisional",
+      "evidence_ids": [
+        "S285",
+        "S293",
+        "S315"
+      ],
+      "finding": "Offices, magistrate accountability, and civic-law goals are distinguishable from philosophical argumentation; restrict claims of institutional dissent avenues to explicit Laws procedures."
+    }
+  ],
+  "scope_corrections": [
+    {
+      "id": "R02P-E01",
+      "prior": "R02-O",
+      "finding": "Dialectic tests propositions; law revision and public protection from sanction need a separate positive procedural source."
+    },
+    {
+      "id": "R02P-E02",
+      "prior": "R02-C",
+      "finding": "Do not call Laws 772d ordinary majoritarian amendment; public officials/oracles consultation and an objector's strong veto apply after settlement."
+    },
+    {
+      "id": "R02P-E03",
+      "prior": "R02-B",
+      "finding": "Statesman 296a's 'persuade the state before change' is a public conventional proposal disputed by the Eleatic Stranger, not the dialogue's unconditional universal rule."
+    },
+    {
+      "id": "R02P-E04",
+      "prior": "R02-J",
+      "finding": "Do not infer Laws XII968c gives NC the corporate power to legislate itself or that Statesman ideal statesman = NC."
+    }
+  ],
+  "unresolved": [
+    "Russell1945/46 actual first-print pages",
+    "S315 final published printed article page-image verification: screenshots 403",
+    "Laws 968c Greek grammatical agency and contemporary scholarly division",
+    "No explicit universal protected right to challenge foundational political Good established",
+    "Independent ancient-Greek philological and philosophical review"
+  ]
+}

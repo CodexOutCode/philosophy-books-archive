@@ -154,3 +154,13 @@ R02-O：核Russell将哲学者描绘为必须永远赞同柏拉图的论证及�
 新开放同行学术来源S314 Graciela Marcos 2022《Dialectic and Refutation in Plato》正式Revista Archai开放HTML，实读引言、§1 Republic/Phaedo、§2 Parmenides、§3 Sophist选段和结语；说明高级反驳甚至对自己接受的理论有效，不等于公民言论权的主张。未读每条注脚或PDF图页。新增[哲学正文](02-annotations/R02-o-dialectic-scrutiny-and-political-orthodoxy.md)、[双轴矩阵](03-comparisons/R02O-INQUIRY-AUTHORITY-MATRIX.md)、[访读账](05-audit/R02O-ACCESS-LOG.md)、[六旧卡/三条勘误](05-audit/R02O-TARGETED-REVIEW.json)并更新来源表、sources JSON、TODO。R02仍27张全provisional；source_cards313→314；无Russell1945/1946实印、古稿和独立学术审稿，不Ready/不合并、不使用Actions/CI。
 
 R02-P下一步：对“善”的可辩论与政治修正作程序性检验；区分少数哲人内部论证/公共政治权利，不以Morrow/Klosko/Marquez摘要做全文冒称。
+
+## R02-P｜政治“善”的知识反驳不能自动成为修法权（2026-11-01）
+
+真正回读《理想国》VII534b–e（证明善并能接受反驳）、《政治家篇》293a–296e/300a–301a（理想专家可改变通则及在296a讨论「先说服城邦」但随后考虑强制，现实非专家须守法）、《法律篇》VI769c–770d/772a–d（起草遗漏须后继者纠正，德性目标被预设，正式法稳定之后修改须官员、人民、神谕咨询与极高的共识、反对者优先），另保留XII968c夜间议事会未来权限主体未定。成果为**认识纠错/法律变更/正式生效分开**，不要以同一对话中哲人能论证直接推导全体公民立法自由。
+
+实读新同行评议论文**S315 Anders Dahl Sørensen2018, Political Office and the Rule of Law in Plato’s Statesman, Polis35(2):401–417**。Durham官方存储的作者接受稿PDF文字共587行可提取，实读§1–4主体论证；web PDF截图页0/7/14均403，**无目视原始页图验收**。其重点是法治两种理由不能互换：传统Greek官职与euthunai/轮换对独断权力的限制，和《政治家篇》将一般法律视为真正政治技术的次优模仿。作者提出的解释是竞争性学说，不能当古代文本明文或本项目独立审稿。
+
+新增[R02-P论证](02-annotations/R02-p-knowledge-law-amendment-accountability.md)、[授权链矩阵](03-comparisons/R02P-KNOWLEDGE-TO-LAW-PROCEDURE.md)、[真实访问及PDF图页失败日志](05-audit/R02P-ACCESS-LOG.md)、[六旧卡与四条限缩JSON](05-audit/R02P-TARGETED-REVIEW.json)，同步机器可读源卡source_cards314→315、SOURCE-REGISTER、TODO。R02 27候选全部provisional；Russell1945/1946实体页、柏拉图手稿及独立审稿均缺。保持同一Draft PR#41、不合并、不触发Actions/CI。
+
+下一R02-Q：先检《政治家篇》296a–d先说服市民是被挑战的通行制度意见而非成熟民主正当化，以及《法律篇》772c–d提出异议和否决权的具体范围。尽量不依赖未经全文读取的现代书目；避免重复搜索已知不可得的Morrow/Klosko论文。
