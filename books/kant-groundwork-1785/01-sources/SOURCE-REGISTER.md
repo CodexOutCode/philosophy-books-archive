@@ -1,5 +1,9 @@
 # 来源登记与证据范围
 
+## 2026-11-01 第三部分AA455–463原印图证与初二版原印数字D1分账
+
+直接[1903学院版公开原印PDF](https://upload.wikimedia.org/wikipedia/commons/7/7e/Immanuel_Kant%27s_gesammelte_Schriften._Band_4_-_Grundlegung_zur_Metaphysik_der_Sitten.pdf)截图**零基73–81**，纸面印页**455、456、457、458、459、460、461、462、463**确已目视；含459→460页的`Interesse`长脚注，以及462→463句末和**463`Schlußanmerkung`结语**。新三稿分别[AA454.20–458.35](../02-annotations/AA454-458-WICKED-WILL-FREEDOM-NATURE-BOUNDARY-CHINESE-2026.md)、[AA458.36–461.35](../02-annotations/AA458-461-INTEREST-PURE-REASON-EXPLANATION-LIMIT-CHINESE-2026.md)、[AA461.36–463.33](../02-annotations/AA461-463-FINAL-LIMIT-AND-CLOSING-NOTE-CHINESE-2026.md)。这**只为AA1903版本印页D3**，不作1785/1786 Hartknoch原印p112–128实图证，后者据[Orr作者两版分版数字记录#151–163](https://groundlaying.appspot.com/html/diffNotes.html)仍D1，分别登记[10个p112–121事件](THIRD-SECTION-AA454-461-EDITION-LOCI-2026.json)与[3个p127–128事件](THIRD-SECTION-AA461-463-CLOSING-EDITION-LOCI-2026.json)。特别不同层：1786增`d. i. Unabhängigkeit`是真的两版转录差异；1786v删`der nicht`、补`ein`或改`müßte`为后期编辑，不冒充1785–1786作者改版。
+
 ## 2026-11-01 AA451–454原印核证单列｜1903四页D3、1785/1786原印D1
 
 本轮实际[1903学院版原印PDF](https://upload.wikimedia.org/wikipedia/commons/7/7e/Immanuel_Kant%27s_gesammelte_Schriften._Band_4_-_Grundlegung_zur_Metaphysik_der_Sitten.pdf)截图**零基PDF69、70、71、72**，纸面印页**451、452、453、454**，肉眼核对了AA451的物自身认识限制、AA452理性自发与双立场、AA453明文`Verdacht ... gehoben`、AA454`kategorische Imperativen möglich`及先天综合`Sollen`论证。此为**D3_AA1903_ONLY**。1785/1786 Hartknoch原印p106–112并未见图，仅[Orr#145–150](https://groundlaying.appspot.com/html/diffNotes.html)原版对照D1；AA453.01现代编辑增`das`、初二版p106.16`Diese/Dieses`与p110.04–07`seiner/ihrer`等均另记。[新中文稿](../02-annotations/AA450-454-TWO-STANDPOINTS-CIRCLE-CATEGORICAL-IMPERATIVE-2026.md)、[哲学审读](../05-audit/AA451-454-TWO-STANDPOINTS-CLAIM-VS-NONCIRCULAR-PROOF-2026.md)、[独立5项机器版别](THIRD-SECTION-AA451-454-EDITION-LOCI-2026.json)。不因作者明确自认解决循环而误报独立哲学证明已完成。
