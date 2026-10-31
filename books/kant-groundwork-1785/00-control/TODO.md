@@ -1,5 +1,9 @@
 # 唯一长期 TODO｜《道德形而上学奠基》
 
+## 2026-10-31 V008交付更新｜AA436–437连续译稿与脚注完成；新找到Ghent1785候选馆藏
+
+已直接据[AA436](https://korpora.org/kant/aa04/436.html)、[AA437](https://korpora.org/kant/aa04/437.html)、[Orr1785印p80 D1](https://groundlaying.appspot.com/html/gms1785_table.html)完成[AA4:436.08–437.04逐段连续中文自译及脚注](../02-annotations/AA436-437-V008-THREE-FORMULAE-VERSIONED-CHINESE-CONTINUOUS-2026.md)：区分AA编辑`Materie`/A1与A2原印数字转录`Maxime`、A1`als`与A2`aus`及第一点分段；补**严格道德评价优先一般公式，三公式有助理解同一行为**；译出原印p80脚注**理论自然目的王国解释已有存在 vs 实践道德目的王国凭人类作为/不作为实现尚未存在的可能秩序**；不与第一部分AA395的自然目的假定直接偷设同一论证。已更新[O1-V008机读研究](../03-comparisons/O1-MAXIME-V008-BIONDI-STEELMAN.json)含7段翻译锚、语义边界。另发现[Google Books `f3MPAAAAQAAJ`](https://books.google.com/books?id=f3MPAAAAQAAJ)为**Ghent University藏本、1785/Hartknoch/128页**的新候选元数据，尝试原印80页图像入口失败；Paderborn1786单Canvas/单PDF/JPG接口也失败。**新D3=0**，V008仍A1/A2影像未核，已核A2总8/9、A1总0/9、独立哲学0/7不变。下一步：从可执行的浏览器/授权原书扫描获取1785/1786印80页，逐字复核并压测译稿；不要求用户反复批准，不运行Actions/CI。
+
 ## 2026-10-31 V008实质推进｜同一印80页的「编辑改字」与「初二版改字」正式分离
 
 已完成[新原典版本/译文审计](../05-audit/V008-AA436-PRINT80-TWO-DIFFERENT-EDITION-EVENTS-2026.md)及[原V008机读子记录](../01-sources/variant-register.json)更新。Orr分版D1表明印80.7的`Maxime→Materie`**不是康德1785→1786改版**、而是1786v/1903学院版编辑修正；同页印80.14另有**真正初版`als eigener Gesetzgebung`→二版`aus eigener Gesetzgebung`**字词异文，首项排版另变。已经给两个汉译底本不同处理，Biondi2024已有研究不重复计新发现，未更改七个证明门。**实物进展仅成功定位1786IIIF Canvas候选`8079002`；第二节PDF因18.9MB限额、Canvas不可读而仍未目视，BSB/IA1785也未取得原页；V008 A1/A2-D3都未通过，A2合计仍8/9、A1 0/9。** 下一步首先从实际可操作的浏览器/允许的IIIF image service获取两个原印第80页，再据实修订候选译文。PR38 Draft，禁Actions/CI，不合并。
