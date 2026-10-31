@@ -1,5 +1,9 @@
 # 《奠基》1785 / 1786 / 1903 异文研究清单 v0.2
 
+## 2026-10-31 AA438.18追加真正初二版邻接异文：p83.23 `Dennoch`/`Demnach`
+
+[Orr分版记录第117条](https://groundlaying.appspot.com/html/diffNotes.html)核得**1785初版原印页83.23转录`Dennoch`（然而），1786二版同位置转录`Demnach`（因此）**；[AA4:438.18](https://korpora.org/kant/aa04/438.html)为`Demnach`。这是真正A1/A2**数字转录D1**对比，未见任何版次83页实际原印图像，因此不得称已D3，也不得武断称康德改变道德法则的效力。新[隔离旁支机器登记](ADJACENT-SECOND-SECTION-EDITION-LOCI-2026.json)用`X-438-DENN-DEM`，不是在p80的V008三个子项目中硬添p83，也不新增V-010；详见[新哲学/版别压力审计](../05-audit/AA438-439-DENN-DEM-KINGDOM-PERMISSIBILITY-VALIDITY-AUDIT-2026.md)和[双读中文连续译稿](../02-annotations/AA437-439-GOOD-WILL-TO-KINGDOM-AUTONOMY-DUTY-VERSIONED-2026.md)。原主V001–V009九项D3状态维持A2 8/9、A1 0/9。
+
 ## 2026-10-31 V008译文实交付｜从纲要推进到AA436–437连续译文和原印脚注
 
 新[AA436.08–437.04版别连续中文稿](../02-annotations/AA436-437-V008-THREE-FORMULAE-VERSIONED-CHINESE-CONTINUOUS-2026.md)真正逐段译出同一法则三公式、形式、目的/质料、完全规定、范畴进展、**严格道德判断应优先使用一般公式**、借三式使**同一行为**更接近直观；另补[1785原印p80脚注的数字转录D1](https://groundlaying.appspot.com/html/gms1785_table.html)，区分**自然目的论作为理论理念解释现存**与**道德目的王国作为实践理念由作为/不作为实现未来可能秩序**。在读本附注中，AA的`Materie`仅列为编辑读法，A1/A2的`Maxime`保留原印候选；`als/aus`明确分版，语法未定。跨到AA437.04只作第二部分研究附页，不扩P001/P002首轮。**1785 p80、1786 p80影像均未见；A2-D3 8/9不变**。对照[机器研究压力记录](../03-comparisons/O1-MAXIME-V008-BIONDI-STEELMAN.json)的七段翻译锚。
