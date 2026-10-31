@@ -1,5 +1,9 @@
 # 初版与再版原始扫描：精准访问与核验协议（2026-10-28）
 
+## 2026-10-31 新图像挑战：Paderborn p80目标仍不可取，另增原印p83连接词
+
+重新查询[Paderborn1786 IIIF总manifest](https://digital.ub.uni-paderborn.de/i3f/v20/8074371/manifest)及p80候选Canvas`8079002`、单页导出；[第二节原印PDF](https://digital.ub.uni-paderborn.de/download/pdf/8078946.pdf)持续因`18941157`字节超出网页PDF抓取限额失败，Canvas及IIIF测试URI均不返回可读页图；独立容器侧请求亦遇到DNS不可解析。没有任何“已看到p80”的新证据。另一新增重点：原印p83.23作者两版连接词A1`Dennoch`/A2`Demnach`经[Orr#117](https://groundlaying.appspot.com/html/diffNotes.html)数字转录对比，当前**A1-D1/A2-D1**，待获取两侧p83原页图之后才可升级，见[独立X登记](ADJACENT-SECOND-SECTION-EDITION-LOCI-2026.json)。1785新版根特/BSB/IA书目没有因此获得可读原印页，不冒充D3。
+
 ## 2026-10-31 V008 p80访问回归：已经定位目标Canvas，但本轮仍没有图片
 
 直接打开[Paderborn1786第二节分章PDF](https://digital.ub.uni-paderborn.de/download/pdf/8078946.pdf)，得到**文件长度18,941,157字节、超出网页抓取上限**；本轮尝试直接打开[IIIF Canvas候选8079002](https://digital.ub.uni-paderborn.de/i3f/v20/8074371/canvas/8079002)与[zoom页面](https://digital.ub.uni-paderborn.de/eab/content/zoom/8079002)均不可访问。真实可读的[总manifest](https://digital.ub.uni-paderborn.de/i3f/v20/8074371/manifest)的有序Section II范围从印p25的`8078947`延至印p96的`8079018`；按顺序对应印p80的Canvas应为`8079002`，但**画布ID和图像内的页码/文字不是一个证据级**。[BSB1785官方manifest](https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10926990/manifest)、[NYPL/IA原PDF](https://archive.org/download/grundlegungzurm00vorlgoog/grundlegungzurm00vorlgoog.pdf)仍打不开。新[页80两类读法校勘](../05-audit/V008-AA436-PRINT80-TWO-DIFFERENT-EDITION-EVENTS-2026.md)基于Orr D1完成概念与版别分层，**绝不标p80已D3**。
