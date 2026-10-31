@@ -1,5 +1,9 @@
 # 接手说明｜当前阶段
 
+## 2026-11-01 最新断点｜已连译AA406.01–419.35，直接从AA419.36续上
+
+**本轮实际已提交三个新正文文件**：[AA408.28–412.25](../02-annotations/SECOND-SECTION-AA408-412-EXAMPLES-POPULARITY-PURE-PRACTICAL-METAPHYSICS-2026.md)（含AA410纯粹/应用道德学脚注和苏尔策脚注）、[AA412.26–416.28](../02-annotations/SECOND-SECTION-AA412-416-WILL-IMPERATIVE-SKILL-PRUDENCE-MORALITY-2026.md)（含AA413对行动产生关切/出于利益行动脚注、AA416审慎两义脚注）、[AA416.29–419.35](../02-annotations/SECOND-SECTION-AA416-419-PRUDENCE-HAPPINESS-CATEGORICAL-POSSIBILITY-2026.md)（含AA417`pragmatisch`脚注），形成[AA406–419完整四稿中文入口](../02-annotations/SECOND-SECTION-AA406-419-CONTIGUOUS-READING-INDEX-2026.md)。**不要再从AA408.28重译。** 真正未连译缺口**AA419.36–436.07**，从AA419.36“必须先天地研究定言命令”新句继续，先完成AA419–423，再依原句越过印页推进至AA436.07，与已存AA436.08–445.15拼接。初版1785印p30.21`die Wahrheit`与二版1786印p30.21`das Uebergewicht`必须分开译；AA412附近初版p36.10`Beyspiele, die denen adäquart waren`也是实质句法差异；AA413注脚初版`des Willens`与二版`eines zufällig bestimmbaren Willens`不能混；所有本批历史异文仅Orr数字D1，**没有新A1/A2原印图证**。主V九项A2 8/9、A1 0/9不变，独立哲学0/7。保留PR38 Draft，不合并，不创建/启用/触发/运行GitHub Actions或CI。
+
 ## 2026-11-01 下一段主线新成果｜第二部分AA406.01–408.27实际中文连译
 
 除本轮已形成[第一部分AA393–405连续四稿](../02-annotations/pilot/KG-FIRST-PART-AA393-405-CONTIGUOUS-READING-INDEX-2026.md)外，**已经直接新译[AA406.01–408.27第二部分开篇](../02-annotations/SECOND-SECTION-AA406-408-EXPERIENCE-DUTY-APRIORI-CHINESE-2026.md)**：区分人能否通过经验确证某次行动纯粹出于义务，与道德法则是否可由经验归纳奠立；后者须为一切理性存在者普遍、必要而先天地成立。下一步从AA408.28继续“为什么道德范例必须先经法则评价”，不要重问规划。第一部分完整连续候选、第三部分完整连续候选均已写入，第二部分仍有缺口AA408.28–436；主V九项/旧独立哲学0/7、禁Actions/CI、PR38 Draft不变。
