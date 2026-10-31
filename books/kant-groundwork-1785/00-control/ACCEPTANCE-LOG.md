@@ -1,5 +1,12 @@
 # 验收与修订日志
 
+## 2026-10-31｜AA400 Maxime主观原则脚注与真实友情正面动机的形式决定争议（作者侧）
+
+- **直接一手原文核**：[AA4:399.35–37](https://korpora.org/kant/aa04/399.html)第二命题仅对已`aus Pflicht`行动，特殊W在“`Maxime, nach der sie beschlossen wird`”；[AA4:400.01–16及Maxime脚注](https://korpora.org/kant/aa04/400.html)客观实践法则/主观意愿准则**明确定义分离**、形式先天原则与质料后天动机、`wenn aus Pflicht`条件与`alles materielle Princip entzogen`强排除；AA400.25–29法则敬重对象和29–33`ganz absondern`的适用句法范围不混淆。**无1785首版/V008双边原印图证，不冒称D3校勘。**
+- **Kahn作者本人新严格对照**：[Wiley2026 §1第110–115行](https://onlinelibrary.wiley.com/doi/full/10.1111/phin.70036)明说仅许可次要义务动机的**实际准则必须包含非义务动机**，不仅是感情共在；本固定U01里友情选a是真，友情最高权威是假，不能将其中任一自动推出AA400整项`aus Pflicht`真/假。`H_STRICT_ENTIRE_ACTION/H_INTEGRATED_PRIORITY`都尚无历史原典充分证明，旧`BRIDGE_S/V`仍OPEN。
+- **实际文件与边界**：[新原典/现代学者强相互质询报告](../05-audit/BK3-AA400-MAXIM-LAW-SUBJECTIVE-OBJECTIVE-POSITIVE-SELECTION-2026.md)、P002正文**第二十九节**、[同U01 JSON v1.13](../03-comparisons/BK3-COUNTERFACTUAL-BASING-EVIDENCE-PROTOCOL-2026.json)及离线错误推论守卫、来源**K-PRI-40/K-SEC-79**、HANDOFF/TODO交接。原10 E、4 A、5 U个案不增，独立哲学**0/7**、1785首印/V008原印D3缺、Wood2014§1.5未读。PR38 Draft未合并、不运行GitHub Actions/CI。
+
+
 ## 2026-10-31｜AA401结果别因论证、Wood理性欲求与NE门（作者侧，非哲学独立验收）
 
 - **可核直接原典**：[AA4:399.35–37](https://korpora.org/kant/aa04/399.html)、[AA4:400.01–33](https://korpora.org/kant/aa04/400.html)、[AA4:401.03–16及敬重脚注](https://korpora.org/kant/aa04/401.html)数字科学院德文D1。本轮新发现值得固化的**严格对象归属**：`diese Wirkungen`（预期效果，包括便利/他人幸福）可由其他原因产生，故严义W不能来自效果；此论证**并不属于**外显一次访友`a`对义务动机的反事实必要测试。没有1785首印/V008双版原印D3新增。
