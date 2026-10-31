@@ -1,0 +1,42 @@
+{
+  "schema_version": "0.1",
+  "work": "Grundlegung zur Metaphysik der Sitten",
+  "scope": "Second section, adjacent print-page evidence not counted in V-001..V-009 frozen main register",
+  "date": "2026-10-31",
+  "new_D3_1785": 0,
+  "new_D3_1786": 0,
+  "source_D1_original_first_transcription": "https://groundlaying.appspot.com/html/gms1785_table.html",
+  "source_D1_variant_notes": "https://groundlaying.appspot.com/html/diffNotes.html",
+  "AA_digital": "https://korpora.org/kant/aa04/438.html",
+  "independent_editor_verified": false,
+  "locuses": [
+    {
+      "id": "X-438-DENN-DEM",
+      "page_1785": 83,
+      "line_1785": 23,
+      "reading_1785": "Dennoch muß ein jedes vernünftiges Wesen so handeln",
+      "page_1786": 83,
+      "line_1786": 23,
+      "reading_1786": "Demnach muß ein jedes vernünftiges Wesen so handeln",
+      "AA": "4:438.18-19",
+      "AA_reading": "Demnach muß ein jedes vernünftige Wesen so handeln",
+      "category": "EARLY_AUTHOR_EDITION_CONTRAST_D1_CONNECTIVE",
+      "logical_function": "A1 concessive/adversative 'nevertheless' versus A2 inferential 'accordingly', preceding legislating-member practical requirement",
+      "transl_1785": "然而，每个理性存在者都必须这样行动……",
+      "transl_1786": "因此，每个理性存在者都必须这样行动……",
+      "source_diffNotes_number": 117,
+      "source_1785_edition_original_image_seen": false,
+      "source_1786_edition_original_image_seen": false,
+      "a1_evidence": "D1_Orr_transcription_not_print_image",
+      "a2_evidence": "D1_Orr_diff_not_print_image",
+      "editorial_conjecture": false,
+      "philosophical_conclusion": "OPEN: changed connective may shift rhetorical/inferential framing, not proven change of moral principle",
+      "translation_work": "books/kant-groundwork-1785/02-annotations/AA437-439-GOOD-WILL-TO-KINGDOM-AUTONOMY-DUTY-VERSIONED-2026.md",
+      "audit": "books/kant-groundwork-1785/05-audit/AA438-439-DENN-DEM-KINGDOM-PERMISSIBILITY-VALIDITY-AUDIT-2026.md"
+    }
+  ],
+  "historic_variant_register_V001_V009_unchanged": true,
+  "pilot_AA393_to_400_scope_unchanged": true,
+  "dual_original_facsimile_verification": false,
+  "action_policy": "Never run GitHub Actions / CI; PR38 stays Draft and unmerged."
+}
