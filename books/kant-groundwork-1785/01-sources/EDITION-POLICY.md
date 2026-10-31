@@ -1,5 +1,9 @@
 # 底本、版本与引用政策 v0.2
 
+## 2026-10-31 V008的「三类编辑/作者/版面」决定（重要于简单挑一版）
+
+[V008页80细审](../05-audit/V008-AA436-PRINT80-TWO-DIFFERENT-EDITION-EVENTS-2026.md)表明，在同一印页同时出现：①历史两版都转录`Maxime`、现代AA作`Materie`的**后期编辑改字**；②历史A1`als`与A2`aus eigener Gesetzgebung`的**初版→第二版真实D1读法差异**；③枚举第一点在两版的段落**排版变化**。长线译文必须分别设`ORIGINAL_A1_A2_SHARED_D1_BUT_EDITOR_EMENDED`、`AUTHOR_EDITION_DIFF_D1`、`LAYOUT_DIFF_D1`，不以哲学文本合理性把`Materie`说成康德1786自己写了，更不应因语法冲突删除`als`。**取得两个原印第80页D3前，任何含这几个词的中文稿仍是明示版别的候选，不能锁定底本。** 1786已核的8/9单侧D3与A1仍0/9不变；Biondi2024的形质论解读属于现代哲学解释，不承担版本影像证明。
+
 ## 2026-10-31 最新证据变更（优先于下文历史版本状态）
 
 原先1786已核V003/004/005/009，今天又从1786原书影像核出V001（印p2）、V002（p11）、V006（p7）、V007（p6），合计[作者版本异文9条中8条1786单侧D3](variant-register.json)，仅V008原印p80尚未目视。**1785首印所有目标内页尚未目视；双版原印对校不能完成，主底本仍不冻结。** A2的`Erfüllung eines Zwecks`应按“不定目的但受理性规定限制”译，A1数字`Erfüllung des Zwecks`须保留定指候选注记，见[实核报告](../05-audit/KG-1786-A2-FOUR-VARIANTS-PRINT-P2-P6-P7-P11-2026.md)。本次不在AA之外创造虚假的文本原貌，亦未接受外部独立哲学证明。更新了原[校验器](../05-audit/validate_variant_register.py)白名单，禁止任何未经图证的初版D3。
