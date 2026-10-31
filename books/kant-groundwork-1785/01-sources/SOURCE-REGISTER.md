@@ -34,6 +34,12 @@
 - **原印查图仍被阻**：[Paderborn1786分章第二节PDF](https://digital.ub.uni-paderborn.de/download/pdf/8078946.pdf)约18.9MB网页超限；[Paderborn IIIF manifest](https://digital.ub.uni-paderborn.de/i3f/v20/8074371/manifest)可推目标Canvas `8079002`但不能读取实际像素；[BSB1785 manifest](https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10926990/manifest)及[NYPL/IA1785 PDF](https://archive.org/download/grundlegungzurm00vorlgoog/grundlegungzurm00vorlgoog.pdf)无法实际看到目标印页80。两版V008`facsimile`仍全`not_checked`。
 - **已存在的现代学术来源，不重复新增**：Biondi2024 `K-SEC-04`已在本库完成正式Cambridge HTML阅读，今只另核[官方PDF](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/63C2D0844178F5B089FA531D1FC6B4DD/S1369415424000414a.pdf/matter_and_form_of_kants_moral_law.pdf)零基第一页视觉，不能说全篇PDF目视；其哲学形质论≠1785/1786印版校对。
 
+## 2026-10-31 P80新增来源路径和明确失败证据
+
+- **1785候选新馆藏 K-PRI-45（书目D0，不是原印D3）**：[Google Books `f3MPAAAAQAAJ`](https://books.google.com/books?id=f3MPAAAAQAAJ)，网页标注**J. F. Hartknoch, 1785, 128 pages, original from Ghent University, digitized Feb 14 2008**。页图`pg=PA80`尝试失败；这份馆藏的题名页与具体页图尚未确认，不能把元数据当印页原字证据。BSB `bsb10926990`及NYPL/IA也仍没有可读的1785第80页。
+- **1786 p80候选已有定位但无影像**：[Paderborn1786馆藏](https://digital.ub.uni-paderborn.de/eab/content/titleinfo/8074371)，[IIIF manifest](https://digital.ub.uni-paderborn.de/i3f/v20/8074371/manifest) Section II序列所推出Canvas`8079002`；单页PDF/JPG/zoom均访问失败，分章PDF超抓取限额；不得写成D3已见。
+- **新中文正文研究产物不是新的外部原印**：[AA4:436.08–437.04连续中文自译及脚注](../02-annotations/AA436-437-V008-THREE-FORMULAE-VERSIONED-CHINESE-CONTINUOUS-2026.md)以[AA436–437电子版](https://korpora.org/kant/aa04/436.html)和[Orr1785印p80 D1](https://groundlaying.appspot.com/html/gms1785_table.html)为底，同时用[Orr异文说明#113–115](https://groundlaying.appspot.com/html/diffNotes.html)控制V008的版别状态。全样本V008两侧D3仍未核。
+
 ## 主原典与版本定位
 
 ### K-PRI-01｜学院版第四卷目录与可读转录
