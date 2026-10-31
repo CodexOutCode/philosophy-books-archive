@@ -1,5 +1,15 @@
 # 接手说明｜当前阶段
 
+## 2026-10-31 当前接力｜Wood《Kantian Ethics》一手原作的必要自我约束；P002第26节
+
+- **真正脱离Ripstein二级书评，读到了Wood自己直接的论证**：合法打开[Wood另一部Cambridge作者原著《Kantian Ethics》第2章印24–42之第三方排印PDF](https://circuitdebater.org/w/images/4/49/Allen_W._Wood_-_Kantian_Ethics_%282007%29.pdf)，本轮实际连续核读印**25–34**并网页截图目视印**24/26/27/28/30/33/34**。**不是2014 OUP《The Free Development of Each》§1.5，后者印21起全文依然缺；不把两本作品的学说/措辞认作逐字再版**。[Cambridge版权页](https://assets.cambridge.org/97805216/71149/frontmatter/9780521671149_frontmatter.pdf)©/首次出版2008，而Cambridge部分网页索引印2007，记**年份元数据冲突**，不凭PDF文件名定年。不复制上传版权书。
+- **Wood2008作者原文要点**：§1印26–27认为严义`aus Pflicht`需要**本次合义行动真正需要并实施理性自我约束**；若其他经验/利己理由**本已足够**促成合义行动，自我约束便非实施它的必要条件；**逆向欲望往往出现但不总出现**。他的商人例解释说康德并未在解决同向两足够动机的“心理真正第一动因”。§2印31–33又明确**善良意志可与自然倾向相和谐而无Wood意义的特殊W**，直接使`GOOD_WILL_INSTANCE⇒WHOLE_ACTION_SPECIAL_W`的**外延条件**成为实质争议（并不是说Kahn2026完全没桥）；§3印33–34努力使义务成为足够动机属于宽义务、未次次做到不能全判严重过错（其中MS6:391/393仅Wood再引，没核1797初印）。
+- **最强原典反方保留**：[AA4:397.19–21](https://korpora.org/kant/aa04/397.html)明说同时有直接倾向时`aus Pflicht`/倾向的区别**更难辨明**，不能以“出现倾向”本身作为已证的普遍否W理由；但Wood本身说的是**倾向充分**，非仅出现倾向，该反方也不能直接判Wood错。AA397商人利益已经要求合义和AA398同情/逆境仍是D1原典主样本。
+- **既有U01不得偷偷换单位**：保留`WUNIT_U01/MAX_WUNIT_U01`，真实`LAW_GATE`设真、友谊择两合法方案的a与`C=true`都是设例；`OTHER_INCLINATION_SUFFICIENT_ABSENT_GATE=UNDETERMINED`、`WOOD_SELF_CONSTRAINT_EXERCISED=UNDETERMINED`。比较Wood反事实“行为在没有义务时是否还发生”不能因此把**移除其构成性规范理由的行动**还宣称为原完全相同的`ACTION_AS_WILLED`；外在行为相同≠准则相同。Wood2008所论本来要求的合义行动是否推广到Kahn**仅许可**行动仍OPEN。
+- **落地**：[Wood本人原作印25–34回源报告](../05-audit/BK3-WOOD-KANTIAN-ETHICS-PRIMARY-2008-SELF-CONSTRAINT-OVERDETERMINATION-2026.md)、P002正文**§二十六**、SOURCE-REGISTER **K-SEC-76**、[原模型v1.10](../03-comparisons/BK3-COUNTERFACTUAL-BASING-EVIDENCE-PROTOCOL-2026.json)与离线校验器新增12错误推论拦截、TODO/验收记录。原E10/A4/U5数量不扩。下一任务聚焦`WOOD_REQUIRED_TO_OPTIONAL`范围桥和`WOOD_GOOD_WILL_NOT_ALL_SPECIAL_W`对Kahn§3派生桥的真正反证与强回应，避免再写泛泛“有人主张分歧”。
+- **恒定红线**：1785初印/V008双版原印D3缺；哲学七义务独审**0/7**；AA4:393–400主样本不扩；PR38 Draft未合并、严禁GitHub Actions/CI。
+
+
 ## 2026-10-31 最新接力｜Wood印19页实证与Ripstein2014自我约束反方；第25节完成
 
 - **有一次确切原始证据勘误**：上一轮仓库误记Pageplace预览截止于Wood2014**印18**，现通过[同一OUP排印预览PDF](https://api.pageplace.de/preview/DT0400.9780191508745_A23533256/preview-9780191508745_A23533256.pdf)实际目视**印19（PDF零基图页35）**及可提取文字，校正完整可见范围为**印13–19/PDF29–35**。在旧BK3-WOOD审计、P002 §24、SOURCE-REGISTER **K-SEC-74**、JSON v1.9旧源等级字段均做了原位纠错，不是仅把正确结果写在新文件。书章全13–39，**§1.5始印21但未读到正文**，无全文伪装。
