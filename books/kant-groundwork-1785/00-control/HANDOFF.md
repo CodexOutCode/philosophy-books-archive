@@ -1,5 +1,9 @@
 # 接手说明｜当前阶段
 
+## 2026-10-31 最新接力｜V008 AA436–437正文＋原印p80脚注正式落到中文工作稿
+
+已提交[AA4:436.08–437.04连续候选译文及p80脚注](../02-annotations/AA436-437-V008-THREE-FORMULAE-VERSIONED-CHINESE-CONTINUOUS-2026.md)，覆盖三种公式的同一法则定位、形式/目的限制/完全规定、单位复多总体性、**严格判准一般公式优先**及帮助同一行为被理解的三式辅助用途；脚注译出**自然目的论用于理论解释现存自然、道德作为实践理念实现尚未存在但可能的目的王国**。原印Orr1785 D1的`Maxime`及`als`、1786 D1的`Maxime`及`aus`与AA`Materie`分表，不抹平疑难；源[原V008报告](../05-audit/V008-AA436-PRINT80-TWO-DIFFERENT-EDITION-EVENTS-2026.md)已回链，O1-V008 JSON补7项对应证据锚。新发现[Ghent University藏1785初版Google Books ID f3MPAAAAQAAJ](https://books.google.com/books?id=f3MPAAAAQAAJ)（书目D0、**目标原印p80页图没有成功查看**），加入[访问计划](../01-sources/FACSIMILE-ACCESS-PLAN.md)和[来源登记](../01-sources/SOURCE-REGISTER.md)。Paderborn1786 Canvas8079002/单页PDF/JPG依然无法读到像素，**V008两侧D3=false，8/9 A2、0/9 A1全局不变**。注意本轮是**跨部分研究附页**，不是把AA436–437并入AA393–400主样本；哲学独立审查0/7，PR38 Draft不merge、不Ready，Actions/CI禁止。下一步优先实际图证或以源字句反向审查汉译，勿增加空泛流程。
+
 ## 2026-10-31 接力｜V008新识别印80.14 `als`/`aus`，严格勿混入印80.7编辑改字
 
 本轮[两类文本变动/中文版区分报告](../05-audit/V008-AA436-PRINT80-TWO-DIFFERENT-EDITION-EVENTS-2026.md)已实交付；原有[variant-register V008](../01-sources/variant-register.json)增加`adjacent_print80_loci_2026.events`（三条子项，**不增加V主ID**）。第一项印80.7：**1785/1786数字转录皆`Maxime`**，1786v/1903才改`Materie`（现代编辑）；第二项印80.14：**1785`als`→1786`aus eigener Gesetzgebung`**（康德两次印本之间D1真正不同，尚不能辨印刷错误/思想修订）；第三项印80.2–3：第1枚举点的分段变动。新校注保留原版难句与AA顺译的分叉，不用哲学顺畅代替初版文字。帕德博恩二版原印p80目标Canvas由manifest排序推得`8079002`，但第二节18.9MB PDF太大且Canvas取图失败，**没有任何原印p80页图被实际看到**。本轮Biondi2024出版社论文PDF只截图其零基首页，不能声称独立重看整篇PDF；旧完整HTML研究档案保留。阶段数据：A2原印8/9、A1原印0/9、V008两侧未核、哲学独审0/7、PR38 Draft、Actions/CI禁用。
