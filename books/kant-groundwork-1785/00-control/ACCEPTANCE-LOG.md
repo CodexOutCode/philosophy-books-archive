@@ -1,5 +1,12 @@
 # 验收与修订日志
 
+## 2026-10-31｜Wood印41–42↔Kahn §3注53原作者真实回引与NC/NB/NX（作者侧，不是哲学独验）
+
+- **新增一级学术原件**：[Wood2008 Cambridge排印书页](https://circuitdebater.org/w/images/4/49/Allen_W._Wood_-_Kantian_Ethics_%282007%29.pdf)亲自网页PDF截图印41–42／PDF零基60–61，印41承认追求多样目的受原则**许可方式**约束，印42否认善良意志无条件善+严格W是全伦理学特别中心；[Kahn2026 Wiley正式全文§3、注53](https://onlinelibrary.wiley.com/doi/full/10.1111/phin.70036)精确引用Wood2008第42页并明确**反对其中心性判断**。是2026学者正面回应2008先文，**不是**2014 OUP第1章§1.5原作者全文，亦不是对Wood2008第26页必要自我约束的完全推翻；Kahn注6还正面引Wood2008章2批评。
+- **可检的论证增量**：`N_C(g,m)`规范准则身份的必要，`N_B(g,a)`去法则后**外显**行为的反事实必要，`N_X(g,a)`实际内在理性自约束三谓词分证；已有U01设`N_C=TRUE`，`N_B,N_X=UNDETERMINED`，且`N_C⊬N_B`、`N_B⊬N_C`，删除构成性法则门的另一准则不能冒充原同一`ACTION_AS_WILLED`。`WOOD_W2/KAHN_K2`两桥未关，未将现代形式化写作1785康德原句。
+- **实际落地**：[新一手来源对读报告](../05-audit/BK3-WOOD2008-P41-42-KAHN2026-DIRECT-REPLY-TWO-NECESSITIES-2026.md)、P002§27、[原JSON v1.11](../03-comparisons/BK3-COUNTERFACTUAL-BASING-EVIDENCE-PROTOCOL-2026.json)、离线防误证校验器、SOURCE-REGISTER K-SEC-77和HANDOFF/TODO。旧10E/4A/5U分母、Kahn/Herman/Wood历史U01判定、1785初版/V008双D3均未被篡改；哲学独立**0/7**，PR#38 Draft未合并，无Actions/CI。
+
+
 ## 2026-10-31｜Wood《Kantian Ethics》一手章节新证与2007/08书目冲突（作者侧，哲学未独审）
 
 - **真正直接获得的文献**：[Cambridge排印作者原书第三方PDF](https://circuitdebater.org/w/images/4/49/Allen_W._Wood_-_Kantian_Ethics_%282007%29.pdf)中Wood另一部《Kantian Ethics》印25–34作者正文，网页截图至少核印**24/26/27/28/30/33/34**。[Cambridge出版社版权页](https://assets.cambridge.org/97805216/71149/frontmatter/9780521671149_frontmatter.pdf)首次出版2008但官网部分目录列2007，**保留版本年份冲突**；不同于Wood2014 OUP§1.5，后者仍仅出版社摘要和Ripstein2014书评、未得作者原文，不假称同文再版。
