@@ -1,6 +1,6 @@
 # 康德《道德形而上学奠基》原典研究
 
-状态：规划与底本核验阶段；AA 4:393–400 两个微样本为待审工作稿。尚未开始全书翻译，也未宣称完成任何章节研究。
+状态：规划与底本核验阶段；AA 4:393–400 两个微样本为待审工作稿。尚未启动全书系统逐章译本及完成正式独立审查；已有AA4:393–400试验稿及AA4:394–397、436–441若干连续中文候选稿，均不冒称原印双版定稿。
 
 ## 当前入口
 
@@ -38,6 +38,8 @@
 - [V008 AA436–437三公式、原印第80页脚注的版本化连续中文自译](02-annotations/AA436-437-V008-THREE-FORMULAE-VERSIONED-CHINESE-CONTINUOUS-2026.md)
 - [AA437–439 从善良意志到目的王国、规范效力与义务的连续版别自译](02-annotations/AA437-439-GOOD-WILL-TO-KINGDOM-AUTONOMY-DUTY-VERSIONED-2026.md)
 - [AA438 原印第83页「然而/因此」初二版异文与 AA439 允许/义务专题审计](05-audit/AA438-439-DENN-DEM-KINGDOM-PERMISSIBILITY-VALIDITY-AUDIT-2026.md)
+- [AA439.35–441.24尊严—自律—他律连续中文译稿（含第87–88印页分版注）](02-annotations/AA439-441-DIGNITY-AUTONOMY-HETERONOMY-VERSIONED-CHINESE-2026.md)
+- [AA440–441专项：分析识别≠综合效力证成；他律≠凡有目的](05-audit/AA440-441-ANALYTIC-ID-SYNTHETIC-BINDING-HETERONOMY-2026.md)
 - [P002 义务与道德价值研究卡](02-annotations/pilot/KG-P002-duty-and-moral-worth.md)
 - [P002两版候选译法与论证回归](02-annotations/pilot/KG-P002-VERSIONED-CLOSE-READING.md)
 - [P002原版印页15–17：准则、敬重与普遍立法推理桥](02-annotations/pilot/KG-P002-TRANSITION-15-17.md)
