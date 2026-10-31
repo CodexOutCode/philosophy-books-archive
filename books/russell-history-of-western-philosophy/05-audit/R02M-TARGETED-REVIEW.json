@@ -1,0 +1,88 @@
+{
+  "schema_version": "0.1",
+  "batch": "R02-M",
+  "date": "2026-11-01",
+  "r02_claims_before": 27,
+  "r02_claims_after": 27,
+  "new_claims": 0,
+  "source_cards_before": 311,
+  "source_cards_after": 312,
+  "new_source_ids": [
+    "S312"
+  ],
+  "independent_review": false,
+  "russell_1945_first_print_verified": false,
+  "ancient_manuscript_visual_checked": false,
+  "github_actions_ci_used": false,
+  "source_312": "Futter2012_Akroterion_full_open_pdf_sections_read_visual_screenshots_print_pp35_43_48_49_50",
+  "targeted_reviews": [
+    {
+      "id": "R02C-C02",
+      "status": "provisional",
+      "finding": "Russell does explicitly preserve Plato's conditional scientific-government merit, so do not criticize him as simply ignorant of meritocratic versus hereditary roles; historical Sparta analogy must separate institutions",
+      "source_ids": [
+        "S291",
+        "S312"
+      ]
+    },
+    {
+      "id": "R02C-C06",
+      "status": "provisional",
+      "finding": "Causal explanation from Sparta's realities and mythology is multi-channel in Russell; not his sole source of Plato, must not attribute to him a single deterministic source",
+      "source_ids": [
+        "S11",
+        "S291",
+        "S312"
+      ]
+    },
+    {
+      "id": "R02B-C06",
+      "status": "provisional",
+      "finding": "Plato Republic VIII544c/548c explicitly identifies Spartan-style timocracy as inferior to ideal wisdom regime; Futter compares social similarities and different formal governmental organs",
+      "source_ids": [
+        "S18",
+        "S20",
+        "S312"
+      ]
+    },
+    {
+      "id": "R02D-C02",
+      "status": "provisional",
+      "finding": "Spartan-like conservative cultural norms and Plato's laws VII797 can support restrictive innovation thesis, not an observed proof of zero art/science",
+      "source_ids": [
+        "S294",
+        "S291",
+        "S312"
+      ]
+    },
+    {
+      "id": "R02-C03",
+      "status": "provisional",
+      "finding": "Restriction/formation of political belief and poetry in Republic are severe; nonetheless VII mathematical education and X607a permitted hymns challenge total-cultural-absence rhetoric",
+      "source_ids": [
+        "S11",
+        "S18",
+        "S20",
+        "S312"
+      ]
+    },
+    {
+      "id": "R02-C06",
+      "status": "provisional",
+      "finding": "Russell XIV's science/art disappearance is a strong hypothetical projection with warning value, but the direct Republic VII mathematical curriculum, X poetry exception, VIII Spartan defect force a narrower conclusion",
+      "source_ids": [
+        "S11",
+        "S18",
+        "S19",
+        "S312"
+      ]
+    }
+  ],
+  "unresolved": [
+    "Russell XII-XIV 1945/1946 actual printed page collation",
+    "Futter historical causation of influence and Plutarch retrojection explicitly not settled",
+    "Scientific research freedom versus schooling curricula in Plato Republic VII not resolved",
+    "Morrow and Klosko/Marquez full primary scholarship texts",
+    "Independent expert review"
+  ]
+}

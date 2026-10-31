@@ -126,3 +126,13 @@ commit 88a99d2：新增对读正文、权限主体矩阵及实际访问日志三
 新增[R02-L论文式分析](02-annotations/R02-l-russell-wisdom-democracy-critique.md)、[八项原典/论证矩阵](03-comparisons/R02L-RUSSELL-PLATO-LOGIC-TEST.md)、[六项旧卡复审JSON](05-audit/R02L-TARGETED-REVIEW.json)、[访问审计](05-audit/R02L-ACCESS-LOG.md)；同步来源登记/TODO。R02仍27张provisional，source_cards311。直接读的是自称第四次印刷的网页转录，1945/1946实体印本未读；古代手稿、独审亦未完成；R02-I原715d/713d待核问题不变。不创建/触发/运行GitHub Actions/CI，PR依然Draft且不合并。
 
 **下一R02-M**核XIII历史心理归因与XIV“无艺术科学”反事实叙事的证据资格，并与Russell XIV p115–118伦理价值不确定段交叉；继续引用可核真实章节，不重复元数据卡，不要为提卡数而提卡数。
+
+## R02-M｜斯巴达现实/神话区分与创新预测反证（2026-11-01）
+
+接续R02-L，再读Russell XII–XIV网络Fourth Printing转录，核到他**明确区分Sparta的历史现实与神话传承**，不能将作者批评为毫无历史意识。真正薄弱处在于「制度相似→受影响→柏拉图理想政体→必然无艺术科学」各步证据强度不同。柏拉图《理想国》VIII544c/548c把斯巴达式timocracy列为次等政体；VII522–532规定高级数理/辩证训练，X607a保留颂神/赞善诗、607c–e允许诗歌为公共用途申辩；这些不能洗净审查，却能阻止字面「全部艺术科学为零」强判断。对知识活动须区分现代经验/原创科学与哲学为善所控的数学教育。
+
+突破：**新增来源S312** Futter2012 *Plutarch, Plato and Sparta*, Akroterion57 pp35–51真实开放17页PDF，正文Sections I–IX已读，视觉抽核原刊pp35/43/48/49/50。其论证区分Sparta混合政治制度与柏拉图哲人择优政体，社会教育结构某些类似但高等数学教育显著不同；**作者本人明言没有解决真实历史影响方向**。未冒称盲审或学界共识。
+
+新增[研究正文](02-annotations/R02-m-sparta-myth-arts-science-critique.md)、[因果矩阵](03-comparisons/R02M-SPARTA-SCIENCE-CAUSAL-TEST.md)、[访问日志](05-audit/R02M-ACCESS-LOG.md)、[六卡复核](05-audit/R02M-TARGETED-REVIEW.json)；source_cards从311→312，R02仍27张provisional；旧审计一律保留历史快照，不覆盖。PR#41原研究分支继续Draft，未获得Russell1945/1946初印或古代手稿独审，不运行/启用/触发GitHub Actions或CI。
+
+**下一R02-N**：专注Russell政治史写作中反事实预测如何作为批判而非实证结论、与柏拉图第七卷经验观察限制以及第八卷政体比较的哲学联系。优先取得原印和可读独立学者全文，不再反复堆同样摘要。

@@ -369,3 +369,10 @@ All exact access limits and next steps: [R01-K cards](../02-annotations/R01-k-wi
 - **旧S18/S19/S20《理想国》家族** https://adfonteslibrary.org/plato-republic 与Tufts Perseus旧译VII519c–521b：哲人依法必须返身为城邦服务，理想执政者不喜权利，提供对权力私利的作者本人伦理回应，但尚不足以外部验证真正政治智慧。
 - **旧S285/S297/S287《法律篇》家族** https://adfonteslibrary.org/plato-laws 与 https://plato.stanford.edu/entries/plato-laws/ ：XII945–948官员审查/上诉/审查者自身受审，是对“谁审查有资格者”的具体制度处理，不等于现代司法独立或NC集体拥有所有其他官职权。
 - 见[R02-L正文](../02-annotations/R02-l-russell-wisdom-democracy-critique.md)、[八项逻辑/原典交叉](../03-comparisons/R02L-RUSSELL-PLATO-LOGIC-TEST.md)、[访问](../05-audit/R02L-ACCESS-LOG.md)、[六张旧卡定向审计](../05-audit/R02L-TARGETED-REVIEW.json)。**本批不新增来源卡：311不变；R02 27张provisional不变。** 没有实物/古稿或独立学术终审，不使用GitHub Actions/CI。
+
+## R02-M（2026-11-01）｜新增真正开放全文并抽核原刊页图的独立研究
+
+- **S312** D Futter, "Plutarch, Plato and Sparta," *Akroterion*57(2012):35–51，正式期刊开放PDF https://akroterion.journals.ac.za/pub/article/view/130/199 ，全文17页可获取，**本批实读Sections I–IX，PDF页图目视核对原刊35、43、48、49、50页**。核心分层：斯巴达社会／教育制度与柏拉图理想城邦可类比、可能模板化；斯巴达混合政治机关与哲人择优政体不能作形式政府同一；VII高等数学及辩证教育更非斯巴达教法原样传承。**作者明确不确定真实历史因果先后**，别把论文当斯巴达原始档案或一致共识。
+- **旧S11/S291** Russell自标第四印网络文本：本批核XII pp93–103现实与神话的区别、XIII pp104–106政治/哲学多源解释、XIV pp113–115对艺术科学衰竭的假设预测；无实体1945第一印。
+- **旧S18/S19/S20《理想国》数字古典文本** Book VII522–532、VIII544c与548c、X595–607a/e希腊文+英译：数学课程、斯巴达式政体处于劣等、诗艺禁令下保留颂歌及条件性申辩；不能宣告柏拉图现代科学自由，也不能写完全禁止一切艺术/数学。
+- 研究正文[点此](../02-annotations/R02-m-sparta-myth-arts-science-critique.md)、[矩阵](../03-comparisons/R02M-SPARTA-SCIENCE-CAUSAL-TEST.md)、[访读范围](../05-audit/R02M-ACCESS-LOG.md)、[六卡定向复核](../05-audit/R02M-TARGETED-REVIEW.json)。**R02候选仍27张provisional；source_cards 311→312**；未独立学术审读、未原印校勘、不启用/运行/触发Actions/CI。
