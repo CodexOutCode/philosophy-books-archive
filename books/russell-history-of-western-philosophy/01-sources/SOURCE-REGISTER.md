@@ -362,3 +362,10 @@ All exact access limits and next steps: [R01-K cards](../02-annotations/R01-k-wi
 - **现有同一AdFontes来源家族再利用**：Plato《法律篇》III691b–d（年轻未受问责统治者风险）、III693d–e（君主/民主两个政体母型之混合）、VI756b–757a（普通βουλή，360名、每财产阶层90位）、VI767b–768c（司法及普通βουλή协商官员人选）、XII945b–946e（官员审查官、全城提名、公示与受审官员申诉）、XII947e–948a（审查官被控告，守法官+现任其他审查者+选任法官组庭）。Greek+Bury英译网页可读 https://adfonteslibrary.org/plato-laws ；电子校本不等于古抄本；原S285/S297等条目仍作为同来源族定位键。
 - **原S287 SEP2026** https://plato.stanford.edu/entries/plato-laws/ 新读§4与审查官程序，确认普通360人Council与Dawn Council相互区分；不算一份新独立古代材料或新来源卡。JSTOR1993 Morrow同书第VI章司法、第X章混合政制公开章首可见，未读章体全文，仍沿原S298同书族登记。
 - 具体论证见[R02-K研究](../02-annotations/R02-k-magistrate-audit-council-disambiguation.md)、[机构矩阵](../03-comparisons/R02K-INSTITUTION-ACCOUNTABILITY-MATRIX.md)、[访问日志](../05-audit/R02K-ACCESS-LOG.md)、[六卡审计](../05-audit/R02K-TARGETED-REVIEW.json)。**R02仍27张provisional，sources仍311**。Morrow1960纸本、现代论争论文全文和Russell1945原印均未获得；没有独审或Actions/CI。
+
+## R02-L（2026-11-01）｜Russell XⅢ–XIV本人论证重读与《理想国》哲人归城
+
+- **沿用S291/S11 Russell同一第四次印刷网络转录** https://studylib.net/doc/28078972/history-of-western-philosophy ：本轮实读XIII转录-104-至-107-的中后段、XIV -113-至-118-部分连续邻文、XV -119-开头；确认XIII承认多数也会出错、质疑政治智慧选任制度和训练标准；XIV -114-承认若精确治理知识和遵行可靠则柏拉图制有价值，并区分真实能力与用于公利的动机；XIV -115-强预测不应当成已证历史事实，XIV -115-至-118-价值判断难题本身作者未宣解决。**不能当1945美版/1946英版原始印页已校**。
+- **旧S18/S19/S20《理想国》家族** https://adfonteslibrary.org/plato-republic 与Tufts Perseus旧译VII519c–521b：哲人依法必须返身为城邦服务，理想执政者不喜权利，提供对权力私利的作者本人伦理回应，但尚不足以外部验证真正政治智慧。
+- **旧S285/S297/S287《法律篇》家族** https://adfonteslibrary.org/plato-laws 与 https://plato.stanford.edu/entries/plato-laws/ ：XII945–948官员审查/上诉/审查者自身受审，是对“谁审查有资格者”的具体制度处理，不等于现代司法独立或NC集体拥有所有其他官职权。
+- 见[R02-L正文](../02-annotations/R02-l-russell-wisdom-democracy-critique.md)、[八项逻辑/原典交叉](../03-comparisons/R02L-RUSSELL-PLATO-LOGIC-TEST.md)、[访问](../05-audit/R02L-ACCESS-LOG.md)、[六张旧卡定向审计](../05-audit/R02L-TARGETED-REVIEW.json)。**本批不新增来源卡：311不变；R02 27张provisional不变。** 没有实物/古稿或独立学术终审，不使用GitHub Actions/CI。

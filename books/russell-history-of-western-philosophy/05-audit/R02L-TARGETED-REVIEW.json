@@ -1,0 +1,104 @@
+{
+  "schema_version": "0.1",
+  "batch": "R02-L",
+  "date": "2026-11-01",
+  "r02_claims_before": 27,
+  "r02_claims_after": 27,
+  "new_claims": 0,
+  "source_cards_before": 311,
+  "source_cards_after": 311,
+  "independent_review": false,
+  "russell_1945_first_print_verified": false,
+  "ancient_manuscript_facsimile_checked": false,
+  "github_actions_ci_used": false,
+  "method": "same_agent_re_read_fourth_printing_web_transcription_selected_adjacent_passages_and_primary_Plato_Greek_digital_text",
+  "targeted_reviews": [
+    {
+      "id": "R02C-C01",
+      "russell_locus": "Book I Part II XIII transcribed pp106–107",
+      "plato_locus": "Republic VII519c–521b; Laws XII945b–948a",
+      "finding": "Russell separates existence of general wisdom from constitutional identification; majority/council itself can err; selective credentials or training are not guaranteed reliable.",
+      "qualification": "His move from failure to identify wise council to democracy is not a strict comparative proof in this excerpt.",
+      "source_ids": [
+        "S291",
+        "S18",
+        "S19",
+        "S287"
+      ],
+      "status": "provisional"
+    },
+    {
+      "id": "R02-C06",
+      "russell_locus": "XIII pp106–107; XIV p114",
+      "plato_locus": "Republic VII519c–521b",
+      "finding": "Russell explicitly conditionally praises exact science of governance if reliably followed and separately stresses political use of skill for class/party rather than public interest.",
+      "qualification": "Plato's rejection of power-seeking gives ethical counterweight but not an external verification system.",
+      "source_ids": [
+        "S11",
+        "S18",
+        "S19"
+      ],
+      "status": "provisional"
+    },
+    {
+      "id": "R02C-C02",
+      "russell_locus": "XIV pp113–115",
+      "plato_locus": "Republic III415b–c; VII520a–521b",
+      "finding": "Russell already notes grade promotion/demotion and allows conditional merit of expert government; does not simply assert immutable hereditary caste.",
+      "qualification": "His no-innovation claim is a strong value-laden historical projection and needs Republic and Laws cross-text evaluation.",
+      "source_ids": [
+        "S291",
+        "S18",
+        "S20"
+      ],
+      "status": "provisional"
+    },
+    {
+      "id": "R02D-C04",
+      "russell_locus": "XIII p107 credentials/training issue",
+      "plato_locus": "Laws XII945b–948a",
+      "finding": "Specific election and audit scheme responds to concern about selection, without establishing it is reliably more competent or independent of faction.",
+      "qualification": "No proof all magistrates are philosophers or that auditors have infallible knowledge.",
+      "source_ids": [
+        "S291",
+        "S297",
+        "S287"
+      ],
+      "status": "provisional"
+    },
+    {
+      "id": "R02D-C06",
+      "russell_locus": "XIII authority and expertise; XIV p114",
+      "plato_locus": "Laws XII960–969",
+      "finding": "The public authority of Nocturnal Council remains debated; neither its education role nor overlapping magistrates resolves wisdom certification.",
+      "qualification": "Cannot attribute Law-wardens' separate statutory powers to Council as corporate body; direct Morrow/Klosko/Marquez full content still unavailable.",
+      "source_ids": [
+        "S291",
+        "S297",
+        "S308",
+        "S310"
+      ],
+      "status": "provisional"
+    },
+    {
+      "id": "R02-C07",
+      "russell_locus": "XIV pp115–118 values and Thrasymachus",
+      "plato_locus": "Republic I338c–354c",
+      "finding": "Russell distinguishes difficult objective ethics from empirical science and states unresolved questions; not correct to depict his democracy conclusion as based on simple premise all political values can be technically measured.",
+      "qualification": "This is a selected paragraph reading, not entire HWP ethics or political philosophy.",
+      "source_ids": [
+        "S11",
+        "S20",
+        "S23"
+      ],
+      "status": "provisional"
+    }
+  ],
+  "critical_unresolved": [
+    "Whether Russell's larger corpus supplies missing comparative-democracy premises",
+    "Historical reliability of Russell's Sparta-to-authoritarianism causal explanation",
+    "Is Russell XIV no-art/no-science forecast too sweeping or satirical? Requires careful work-text comparison",
+    "Morrow 1960 full printed chapter/page 715d error provenance",
+    "Independent expert Greek review and Russell first printing"
+  ]
+}

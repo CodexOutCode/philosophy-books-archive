@@ -114,3 +114,15 @@ commit 88a99d2：新增对读正文、权限主体矩阵及实际访问日志三
 新增[R02-K正文](02-annotations/R02-k-magistrate-audit-council-disambiguation.md)、[三机构权限矩阵](03-comparisons/R02K-INSTITUTION-ACCOUNTABILITY-MATRIX.md)、[六卡定向审计JSON](05-audit/R02K-TARGETED-REVIEW.json)与[真实访问日志](05-audit/R02K-ACCESS-LOG.md)。所有旧27张R02卡**provisional不变**；source_cards **311不变**。Morrow IX/XI/XII及同年期刊全文、Klosko/Marquez正文未取得；JSTOR Morrow XI目录713d与古典715d错位尚未落实哪个印本层级；Russell1945/1946原印与独立学术审读缺。原R02G/J审计未篡改，仍同一Draft PR#41，无Actions/CI。
 
 下批R02-L可从《西方哲学史》柏拉图XIII–XV真实转录段的**最强慈善重构**入手，检验Russell是否已承认筛选、民主失败风险及伦理限制；再将上述确切古典问责条款纳入双向批判，避免永久围绕缺全文的Morrow摘要空转。
+
+## R02-L 重新回到Russell原文与制度比较（2026-11-01）
+
+沿同一Draft PR#41继续、非新PR。直接重读《西方哲学史》Book I Part II XIII 转录pp104–107、XIV pp113–118重点连续段与XV开头，而不是仅再次检索后世柏拉图研究。对读《理想国》VII519c–521b哲人回城服公的义务和“不恋权位”，以及《法律篇》XII945b–948a审查官遴选、官员申诉和审查官被控告的制度。实质成果：
+1) Russell并非反对一切专家，且明确说多数人/议会会出错；XIV -114-设“更精确治理科学且忠实执行”时柏拉图制度可能有优点的条件；
+2) **知识认证**与**有知识者为公而用的激励**是两种不同难题；柏拉图提出伦理义务与审查机构，仍不等于可外部验证无误；
+3) Russell由“无法找到可全权托付智者”收束到民主的那一段，是强烈的**反无约束贤人统治理由**，却没有同段证明不同民主/混合制的整体比较优势；
+4) XIV艺术科学会被扼杀与XIII斯巴达→威权的历史因果链应留待R02-M检证，不能把史学预测当实证完成。
+
+新增[R02-L论文式分析](02-annotations/R02-l-russell-wisdom-democracy-critique.md)、[八项原典/论证矩阵](03-comparisons/R02L-RUSSELL-PLATO-LOGIC-TEST.md)、[六项旧卡复审JSON](05-audit/R02L-TARGETED-REVIEW.json)、[访问审计](05-audit/R02L-ACCESS-LOG.md)；同步来源登记/TODO。R02仍27张provisional，source_cards311。直接读的是自称第四次印刷的网页转录，1945/1946实体印本未读；古代手稿、独审亦未完成；R02-I原715d/713d待核问题不变。不创建/触发/运行GitHub Actions/CI，PR依然Draft且不合并。
+
+**下一R02-M**核XIII历史心理归因与XIV“无艺术科学”反事实叙事的证据资格，并与Russell XIV p115–118伦理价值不确定段交叉；继续引用可核真实章节，不重复元数据卡，不要为提卡数而提卡数。
