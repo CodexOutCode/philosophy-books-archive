@@ -3631,6 +3631,104 @@
         "KCPR-072"
       ],
       "revision_trigger": "D47 反模型和最强非循环论证、MFNS AA IV 原典核对。"
+    },
+    {
+      "id": "P-D47-01",
+      "kind": "PREMISE",
+      "label": "MFNS AA IV543:22–25 明言机械第2律从一般形而上学借每一变化须有因，才导出物质变化的外因",
+      "version": "1786_MFNS",
+      "anchors": [
+        "AA IV543:22–33"
+      ],
+      "status": "primary_text_checked",
+      "evidence_type": "T",
+      "rationale": "AA IV 543–546 是学术逐行转录的 1786 独立著作，不能被当作 1781/1787 批判原印影像；SEP 二手只支持解释边界。",
+      "source_refs": [
+        "KCPR-085"
+      ],
+      "revision_trigger": "D48 直接核 AA IV541–543 物质量持存与 B224 量概念。"
+    },
+    {
+      "id": "P-D47-02",
+      "kind": "PREMISE",
+      "label": "MFNS AA IV544:32–545:04 明言机械第3律先借一般互惠原则，而在力学中须进一步证明 actio mutua 是 reactio 及其等量",
+      "version": "1786_MFNS",
+      "anchors": [
+        "AA IV544:32–36;545:01–04"
+      ],
+      "status": "primary_text_checked",
+      "evidence_type": "T",
+      "rationale": "AA IV 543–546 是学术逐行转录的 1786 独立著作，不能被当作 1781/1787 批判原印影像；SEP 二手只支持解释边界。",
+      "source_refs": [
+        "KCPR-085"
+      ],
+      "revision_trigger": "D48 直接核 AA IV541–543 物质量持存与 B224 量概念。"
+    },
+    {
+      "id": "P-D47-03",
+      "kind": "PREMISE",
+      "label": "MFNS AA IV545–546 特殊物质运动论证增加物质、质量、参照空间及相对/绝对运动构造",
+      "version": "1786_MFNS",
+      "anchors": [
+        "AA IV545–546"
+      ],
+      "status": "primary_text_checked",
+      "evidence_type": "T",
+      "rationale": "AA IV 543–546 是学术逐行转录的 1786 独立著作，不能被当作 1781/1787 批判原印影像；SEP 二手只支持解释边界。",
+      "source_refs": [
+        "KCPR-085"
+      ],
+      "revision_trigger": "D48 直接核 AA IV541–543 物质量持存与 B224 量概念。"
+    },
+    {
+      "id": "I-D47-01",
+      "kind": "INTERPRETATION",
+      "label": "TGENERAL CPR一般先天关系→TSPECIAL MFNS物质专门先天机械律→EEMPIRICAL具体经验力/参数，箭头不可倒当独立证明",
+      "version": "researcher+secondary",
+      "anchors": [
+        "D47 §1–4"
+      ],
+      "status": "reconstruction",
+      "evidence_type": "I",
+      "rationale": "AA IV 543–546 是学术逐行转录的 1786 独立著作，不能被当作 1781/1787 批判原印影像；SEP 二手只支持解释边界。",
+      "source_refs": [
+        "KCPR-085",
+        "KCPR-086"
+      ],
+      "revision_trigger": "D48 直接核 AA IV541–543 物质量持存与 B224 量概念。"
+    },
+    {
+      "id": "O-D47-01",
+      "kind": "OBJECTION",
+      "label": "CM47-W：双向影响权重2和1反驳互惠双向单独蕴含反作用量相等这一过强逻辑式",
+      "version": "researcher",
+      "anchors": [
+        "D47 §3"
+      ],
+      "status": "formal_model_only",
+      "evidence_type": "I",
+      "rationale": "AA IV 543–546 是学术逐行转录的 1786 独立著作，不能被当作 1781/1787 批判原印影像；SEP 二手只支持解释边界。",
+      "source_refs": [
+        "KCPR-085"
+      ],
+      "revision_trigger": "D48 直接核 AA IV541–543 物质量持存与 B224 量概念。"
+    },
+    {
+      "id": "Q-D47-01",
+      "kind": "OPEN_QUESTION",
+      "label": "B224 Quantum与MFNS物质量/作用反作用等量为不同定理，需何附加可加性与实体论域许可证？",
+      "version": "researcher",
+      "anchors": [
+        "D47 §5"
+      ],
+      "status": "open",
+      "evidence_type": "I",
+      "rationale": "AA IV 543–546 是学术逐行转录的 1786 独立著作，不能被当作 1781/1787 批判原印影像；SEP 二手只支持解释边界。",
+      "source_refs": [
+        "KCPR-072",
+        "KCPR-085"
+      ],
+      "revision_trigger": "D48 直接核 AA IV541–543 物质量持存与 B224 量概念。"
     }
   ],
   "edges": [
@@ -7374,6 +7472,126 @@
         "两条互相因果边保证所有状态共时"
       ],
       "revision_trigger": "D47 非因果共同时间定位与 MFNS 条文反证。"
+    },
+    {
+      "id": "I-D47-E01",
+      "from": "P-D47-01",
+      "to": "I-D47-01",
+      "relation": "SUPPORTS",
+      "status": "open",
+      "version_scope": "1786_MFNS+researcher+secondary",
+      "anchor": "MFNS AA IV543–546 vs CPR A211–214/B256–262",
+      "warrant": "明确形式证明中一般原则与特殊力学前提的方向，不等于逻辑/哲学已证普遍必然性。",
+      "alternatives": [
+        "后出的特殊力学定律独立证明早先的一般经验类比",
+        "所有物理定律仅经验偶然或全都由纯知性直接导出"
+      ],
+      "revision_trigger": "D48 特殊物质量与 B224 的先天/经验/量前提分离。"
+    },
+    {
+      "id": "I-D47-E02",
+      "from": "P-D47-02",
+      "to": "I-D47-01",
+      "relation": "SUPPORTS",
+      "status": "open",
+      "version_scope": "1786_MFNS+researcher+secondary",
+      "anchor": "MFNS AA IV543–546 vs CPR A211–214/B256–262",
+      "warrant": "明确形式证明中一般原则与特殊力学前提的方向，不等于逻辑/哲学已证普遍必然性。",
+      "alternatives": [
+        "后出的特殊力学定律独立证明早先的一般经验类比",
+        "所有物理定律仅经验偶然或全都由纯知性直接导出"
+      ],
+      "revision_trigger": "D48 特殊物质量与 B224 的先天/经验/量前提分离。"
+    },
+    {
+      "id": "I-D47-E03",
+      "from": "P-D47-03",
+      "to": "O-D47-01",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "1786_MFNS+researcher+secondary",
+      "anchor": "MFNS AA IV543–546 vs CPR A211–214/B256–262",
+      "warrant": "明确形式证明中一般原则与特殊力学前提的方向，不等于逻辑/哲学已证普遍必然性。",
+      "alternatives": [
+        "后出的特殊力学定律独立证明早先的一般经验类比",
+        "所有物理定律仅经验偶然或全都由纯知性直接导出"
+      ],
+      "revision_trigger": "D48 特殊物质量与 B224 的先天/经验/量前提分离。"
+    },
+    {
+      "id": "I-D47-E04",
+      "from": "O-D47-01",
+      "to": "Q-D47-01",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "1786_MFNS+researcher+secondary",
+      "anchor": "MFNS AA IV543–546 vs CPR A211–214/B256–262",
+      "warrant": "明确形式证明中一般原则与特殊力学前提的方向，不等于逻辑/哲学已证普遍必然性。",
+      "alternatives": [
+        "后出的特殊力学定律独立证明早先的一般经验类比",
+        "所有物理定律仅经验偶然或全都由纯知性直接导出"
+      ],
+      "revision_trigger": "D48 特殊物质量与 B224 的先天/经验/量前提分离。"
+    },
+    {
+      "id": "I-D47-E05",
+      "from": "P-D47-02",
+      "to": "Q-D45-01",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "1786_MFNS+researcher+secondary",
+      "anchor": "MFNS AA IV543–546 vs CPR A211–214/B256–262",
+      "warrant": "明确形式证明中一般原则与特殊力学前提的方向，不等于逻辑/哲学已证普遍必然性。",
+      "alternatives": [
+        "后出的特殊力学定律独立证明早先的一般经验类比",
+        "所有物理定律仅经验偶然或全都由纯知性直接导出"
+      ],
+      "revision_trigger": "D48 特殊物质量与 B224 的先天/经验/量前提分离。"
+    },
+    {
+      "id": "I-D47-E06",
+      "from": "I-D47-01",
+      "to": "Q-D46-01",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "1786_MFNS+researcher+secondary",
+      "anchor": "MFNS AA IV543–546 vs CPR A211–214/B256–262",
+      "warrant": "明确形式证明中一般原则与特殊力学前提的方向，不等于逻辑/哲学已证普遍必然性。",
+      "alternatives": [
+        "后出的特殊力学定律独立证明早先的一般经验类比",
+        "所有物理定律仅经验偶然或全都由纯知性直接导出"
+      ],
+      "revision_trigger": "D48 特殊物质量与 B224 的先天/经验/量前提分离。"
+    },
+    {
+      "id": "I-D47-E07",
+      "from": "Q-D47-01",
+      "to": "Q-D42-02",
+      "relation": "SUPPORTS",
+      "status": "open",
+      "version_scope": "1786_MFNS+researcher+secondary",
+      "anchor": "MFNS AA IV543–546 vs CPR A211–214/B256–262",
+      "warrant": "明确形式证明中一般原则与特殊力学前提的方向，不等于逻辑/哲学已证普遍必然性。",
+      "alternatives": [
+        "后出的特殊力学定律独立证明早先的一般经验类比",
+        "所有物理定律仅经验偶然或全都由纯知性直接导出"
+      ],
+      "revision_trigger": "D48 特殊物质量与 B224 的先天/经验/量前提分离。"
+    },
+    {
+      "id": "I-D47-E08",
+      "from": "P-D47-01",
+      "to": "Q-D39-01",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "1786_MFNS+researcher+secondary",
+      "anchor": "MFNS AA IV543–546 vs CPR A211–214/B256–262",
+      "warrant": "明确形式证明中一般原则与特殊力学前提的方向，不等于逻辑/哲学已证普遍必然性。",
+      "alternatives": [
+        "后出的特殊力学定律独立证明早先的一般经验类比",
+        "所有物理定律仅经验偶然或全都由纯知性直接导出"
+      ],
+      "revision_trigger": "D48 特殊物质量与 B224 的先天/经验/量前提分离。"
     }
   ]
 }
