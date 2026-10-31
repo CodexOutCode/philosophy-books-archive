@@ -55,6 +55,7 @@ CHECKED_CSVS = (
     "d50-a-b-mass-balance-bridge-ledger.csv",
     "d51-combustion-reality-criteria-ledger.csv",
     "d52-actual-experience-criteria-ledger.csv",
+    "d53-object-reference-actuality-ledger.csv",
 )
 GRAPH = ROOT / "04-visuals" / "pilot-b-d8-argument-map.json"
 TODO = ROOT / "00-control" / "TODO.md"

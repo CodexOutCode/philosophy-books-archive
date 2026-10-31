@@ -4370,6 +4370,126 @@
         "KCPR-100"
       ],
       "revision_trigger": "D53 B版历史真印图与现实性判准独立审查。"
+    },
+    {
+      "id": "S-D53-01",
+      "kind": "SOURCE",
+      "label": "A376历史1781 Fraktur原印页图已真实目视：梦/判断失误与知觉依经验法则连接实在规则",
+      "version": "A1781",
+      "anchors": [
+        "A376 original printed scan"
+      ],
+      "status": "bounded_text_or_model",
+      "evidence_type": "E",
+      "rationale": "A376确为原历史影印页已真实观看；B版、1790重印、Gutenberg仅馆藏或电子转录，均不称为1787图像验收。",
+      "source_refs": [
+        "KCPR-102"
+      ],
+      "revision_trigger": "D54 1787原版直接页图与对象实际性的非循环许可证。"
+    },
+    {
+      "id": "P-D53-01",
+      "kind": "PREMISE",
+      "label": "A376主张现实性有实际知觉入口及经验法则，而非任意内在自洽梦",
+      "version": "A1781",
+      "anchors": [
+        "A376 primary text"
+      ],
+      "status": "bounded_text_or_model",
+      "evidence_type": "T",
+      "rationale": "A376确为原历史影印页已真实观看；B版、1790重印、Gutenberg仅馆藏或电子转录，均不称为1787图像验收。",
+      "source_refs": [
+        "KCPR-102",
+        "KCPR-098"
+      ],
+      "revision_trigger": "D54 1787原版直接页图与对象实际性的非循环许可证。"
+    },
+    {
+      "id": "P-D53-02",
+      "kind": "PREMISE",
+      "label": "1787 B266/B272–273第二公设质料感觉和真实知觉关联；B279一般外界不保证单个外观实在",
+      "version": "B1787",
+      "anchors": [
+        "B266/B272–273/B278–279 electronic transcriptions"
+      ],
+      "status": "bounded_text_or_model",
+      "evidence_type": "T",
+      "rationale": "A376确为原历史影印页已真实观看；B版、1790重印、Gutenberg仅馆藏或电子转录，均不称为1787图像验收。",
+      "source_refs": [
+        "KCPR-093",
+        "KCPR-105"
+      ],
+      "revision_trigger": "D54 1787原版直接页图与对象实际性的非循环许可证。"
+    },
+    {
+      "id": "O-D53-01",
+      "kind": "OBJECTION",
+      "label": "CM53-AFTERIMAGE真实刺激依规律造成真实残像经验，不必有被错觉指称的外在圆盘",
+      "version": "researcher",
+      "anchors": [
+        "D53 §4"
+      ],
+      "status": "bounded_text_or_model",
+      "evidence_type": "I",
+      "rationale": "A376确为原历史影印页已真实观看；B版、1790重印、Gutenberg仅馆藏或电子转录，均不称为1787图像验收。",
+      "source_refs": [
+        "KCPR-102",
+        "KCPR-093"
+      ],
+      "revision_trigger": "D54 1787原版直接页图与对象实际性的非循环许可证。"
+    },
+    {
+      "id": "I-D53-01",
+      "kind": "INTERPRETATION",
+      "label": "OBJ53对象按经验律联到实际知觉与REP53表象事件依法律由真实刺激触发是不同证成命题",
+      "version": "researcher",
+      "anchors": [
+        "D53 §3"
+      ],
+      "status": "bounded_text_or_model",
+      "evidence_type": "I",
+      "rationale": "A376确为原历史影印页已真实观看；B版、1790重印、Gutenberg仅馆藏或电子转录，均不称为1787图像验收。",
+      "source_refs": [
+        "KCPR-102",
+        "KCPR-093"
+      ],
+      "revision_trigger": "D54 1787原版直接页图与对象实际性的非循环许可证。"
+    },
+    {
+      "id": "S-D53-02",
+      "kind": "SOURCE",
+      "label": "B1787 BSB Google原二版目录可核但页图未读；ETH 1790三版与Gutenberg电子本不得冒充二版原图",
+      "version": "bibliography",
+      "anchors": [
+        "1787 B catalog/1790 ETH/Gutenberg 1787 text"
+      ],
+      "status": "bounded_text_or_model",
+      "evidence_type": "E",
+      "rationale": "A376确为原历史影印页已真实观看；B版、1790重印、Gutenberg仅馆藏或电子转录，均不称为1787图像验收。",
+      "source_refs": [
+        "KCPR-103",
+        "KCPR-104",
+        "KCPR-105"
+      ],
+      "revision_trigger": "D54 1787原版直接页图与对象实际性的非循环许可证。"
+    },
+    {
+      "id": "Q-D53-01",
+      "kind": "OPEN_QUESTION",
+      "label": "真实知觉的经验对象如何非循环识别？因果法则是对象的而非仅表象事件的为何成立？",
+      "version": "researcher",
+      "anchors": [
+        "D53 §5"
+      ],
+      "status": "open",
+      "evidence_type": "I",
+      "rationale": "A376确为原历史影印页已真实观看；B版、1790重印、Gutenberg仅馆藏或电子转录，均不称为1787图像验收。",
+      "source_refs": [
+        "KCPR-102",
+        "KCPR-093",
+        "KCPR-080"
+      ],
+      "revision_trigger": "D54 1787原版直接页图与对象实际性的非循环许可证。"
     }
   ],
   "edges": [
@@ -9029,6 +9149,141 @@
         "目录存在即B原图目视"
       ],
       "revision_trigger": "D53 真实B版页图与实际知觉非循环许可证。"
+    },
+    {
+      "id": "I-D53-E01",
+      "from": "S-D53-01",
+      "to": "P-D53-01",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "A1781+B1787_e_text+modern_researcher",
+      "anchor": "A376 original print; B266/B272/B279 electronic; BSB/ETH catalog",
+      "warrant": "因果表象与真实对象不同；限于逻辑反例和明确有界原典访问。",
+      "alternatives": [
+        "Kant只用任意内部规则就证明任何梦物真实",
+        "1787原版的书目等于印刷页已目视"
+      ],
+      "revision_trigger": "D54 对象真实性许可证和B版历史印页。"
+    },
+    {
+      "id": "I-D53-E02",
+      "from": "P-D53-01",
+      "to": "I-D53-01",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "A1781+B1787_e_text+modern_researcher",
+      "anchor": "A376 original print; B266/B272/B279 electronic; BSB/ETH catalog",
+      "warrant": "因果表象与真实对象不同；限于逻辑反例和明确有界原典访问。",
+      "alternatives": [
+        "Kant只用任意内部规则就证明任何梦物真实",
+        "1787原版的书目等于印刷页已目视"
+      ],
+      "revision_trigger": "D54 对象真实性许可证和B版历史印页。"
+    },
+    {
+      "id": "I-D53-E03",
+      "from": "P-D53-02",
+      "to": "I-D53-01",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "A1781+B1787_e_text+modern_researcher",
+      "anchor": "A376 original print; B266/B272/B279 electronic; BSB/ETH catalog",
+      "warrant": "因果表象与真实对象不同；限于逻辑反例和明确有界原典访问。",
+      "alternatives": [
+        "Kant只用任意内部规则就证明任何梦物真实",
+        "1787原版的书目等于印刷页已目视"
+      ],
+      "revision_trigger": "D54 对象真实性许可证和B版历史印页。"
+    },
+    {
+      "id": "I-D53-E04",
+      "from": "O-D53-01",
+      "to": "I-D53-01",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "A1781+B1787_e_text+modern_researcher",
+      "anchor": "A376 original print; B266/B272/B279 electronic; BSB/ETH catalog",
+      "warrant": "因果表象与真实对象不同；限于逻辑反例和明确有界原典访问。",
+      "alternatives": [
+        "Kant只用任意内部规则就证明任何梦物真实",
+        "1787原版的书目等于印刷页已目视"
+      ],
+      "revision_trigger": "D54 对象真实性许可证和B版历史印页。"
+    },
+    {
+      "id": "I-D53-E05",
+      "from": "I-D53-01",
+      "to": "Q-D53-01",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "A1781+B1787_e_text+modern_researcher",
+      "anchor": "A376 original print; B266/B272/B279 electronic; BSB/ETH catalog",
+      "warrant": "因果表象与真实对象不同；限于逻辑反例和明确有界原典访问。",
+      "alternatives": [
+        "Kant只用任意内部规则就证明任何梦物真实",
+        "1787原版的书目等于印刷页已目视"
+      ],
+      "revision_trigger": "D54 对象真实性许可证和B版历史印页。"
+    },
+    {
+      "id": "I-D53-E06",
+      "from": "Q-D53-01",
+      "to": "Q-D52-01",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "A1781+B1787_e_text+modern_researcher",
+      "anchor": "A376 original print; B266/B272/B279 electronic; BSB/ETH catalog",
+      "warrant": "因果表象与真实对象不同；限于逻辑反例和明确有界原典访问。",
+      "alternatives": [
+        "Kant只用任意内部规则就证明任何梦物真实",
+        "1787原版的书目等于印刷页已目视"
+      ],
+      "revision_trigger": "D54 对象真实性许可证和B版历史印页。"
+    },
+    {
+      "id": "I-D53-E07",
+      "from": "S-D53-02",
+      "to": "Q-D53-01",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "A1781+B1787_e_text+modern_researcher",
+      "anchor": "A376 original print; B266/B272/B279 electronic; BSB/ETH catalog",
+      "warrant": "因果表象与真实对象不同；限于逻辑反例和明确有界原典访问。",
+      "alternatives": [
+        "Kant只用任意内部规则就证明任何梦物真实",
+        "1787原版的书目等于印刷页已目视"
+      ],
+      "revision_trigger": "D54 对象真实性许可证和B版历史印页。"
+    },
+    {
+      "id": "I-D53-E08",
+      "from": "Q-D53-01",
+      "to": "Q-D39-01",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "A1781+B1787_e_text+modern_researcher",
+      "anchor": "A376 original print; B266/B272/B279 electronic; BSB/ETH catalog",
+      "warrant": "因果表象与真实对象不同；限于逻辑反例和明确有界原典访问。",
+      "alternatives": [
+        "Kant只用任意内部规则就证明任何梦物真实",
+        "1787原版的书目等于印刷页已目视"
+      ],
+      "revision_trigger": "D54 对象真实性许可证和B版历史印页。"
+    },
+    {
+      "id": "I-D53-E09",
+      "from": "Q-D53-01",
+      "to": "Q-D43-01",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "A1781+B1787_e_text+modern_researcher",
+      "anchor": "A376 original print; B266/B272/B279 electronic; BSB/ETH catalog",
+      "warrant": "因果表象与真实对象不同；限于逻辑反例和明确有界原典访问。",
+      "alternatives": [
+        "Kant只用任意内部规则就证明任何梦物真实",
+        "1787原版的书目等于印刷页已目视"
+      ],
+      "revision_trigger": "D54 对象真实性许可证和B版历史印页。"
     }
   ]
 }
