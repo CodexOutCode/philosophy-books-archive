@@ -2792,6 +2792,15 @@
       "read_scope": "D Futter, 'Plutarch, Plato and Sparta', Akroterion 57 (2012):35–51, official open journal 17-page PDF. Directly read substantive sections I–IX in text form. PDF screenshot visual inspection on printed pp35,43,48,49,50 (PDF indices 0,8,13,14,15); not every single page image exhaustively checked.",
       "supports": "Academic counterweight to a simple historical Sparta = Plato Republic state equivalence: socio-economic and educational model comparisons exist, while Spartan mixed regime differs sharply from Plato's meritocratic philosopher government; Plato's advanced mathematical and dialectical education not Spartan. Separates historical causal priority from resemblance.",
       "does_not_support": "The paper does not establish historical causal direction from Sparta to Plato; author expressly sets actual historical priority and Plutarch's possible retrojection aside. Not a Plato manuscript, Russell first printing, an empirical science-freedom test, or a universal consensus."
+    },
+    {
+      "id": "S313",
+      "type": "Cambridge_Elements_open_access_scholarly_book_selected_substantive_HTML_read",
+      "url": "https://www.cambridge.org/core/elements/plato-was-not-a-mathematical-platonist/2FF89336EF3515936066778687EE383A",
+      "access": "PUBLISHER_CC_BY_NC_2023_OPEN_HTML_SELECTION_READ_NO_PDF_SCREENSHOTS",
+      "read_scope": "Elaine Landry, Plato Was Not a Mathematical Platonist, Cambridge Elements in Philosophy of Mathematics, 2023, DOI10.1017/9781009313797. Cambridge publisher full HTML openly available; actually read introduction, section 2 competing positions in part, section 4 on Republic 528c, 529–531d; did not exhaustively read entire book or view any PDF page images.",
+      "supports": "Book VII mathematics as hypothetical problem-solving distinct from philosophical metaphysical dialectic; visible astronomy used as models for mathematical problems; 528c civic sponsorship of unfinished stereometric investigation; Landry explicitly contests Burnyeat, Tait, Benson and Broadie on methodological/metaphysical details.",
+      "does_not_support": "Conjectural identification of stereometry's director as Theaetetus is not textually explicit and is debated. Does not prove autonomous empirical science, actual innovations, modern scientific freedom, or Russell's 1945 wording; book is not ancient textual witness or an independent external review of this project."
     }
   ]
 }

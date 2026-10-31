@@ -376,3 +376,10 @@ All exact access limits and next steps: [R01-K cards](../02-annotations/R01-k-wi
 - **旧S11/S291** Russell自标第四印网络文本：本批核XII pp93–103现实与神话的区别、XIII pp104–106政治/哲学多源解释、XIV pp113–115对艺术科学衰竭的假设预测；无实体1945第一印。
 - **旧S18/S19/S20《理想国》数字古典文本** Book VII522–532、VIII544c与548c、X595–607a/e希腊文+英译：数学课程、斯巴达式政体处于劣等、诗艺禁令下保留颂歌及条件性申辩；不能宣告柏拉图现代科学自由，也不能写完全禁止一切艺术/数学。
 - 研究正文[点此](../02-annotations/R02-m-sparta-myth-arts-science-critique.md)、[矩阵](../03-comparisons/R02M-SPARTA-SCIENCE-CAUSAL-TEST.md)、[访读范围](../05-audit/R02M-ACCESS-LOG.md)、[六卡定向复核](../05-audit/R02M-TARGETED-REVIEW.json)。**R02候选仍27张provisional；source_cards 311→312**；未独立学术审读、未原印校勘、不启用/运行/触发Actions/CI。
+
+## R02-N（2026-11-01）｜新增剑桥开放学术著作和原文范围修正
+
+- **S313新**：Elaine Landry，Plato Was Not a Mathematical Platonist，Cambridge Elements in the Philosophy of Mathematics（2023-01-10）DOI10.1017/9781009313797，官方Open Access https://www.cambridge.org/core/elements/plato-was-not-a-mathematical-platonist/2FF89336EF3515936066778687EE383A 。本批实读引言、第2节对竞争学派的部分介绍及第4节涉及528c–531d的主要连续段。Landry主张数学假设/物理模型的解题方法与哲学辩证法区别；Theaetetus导师身份为推测，Burnyeat/Tait/Benson等不同学术解释不因此自动错误。**未读全书所有章/无PDF影页**，不算古典手稿独立见证。
+- **旧Russell S11/S291** 同一网络第四印转录 XIV页-114-至-115-，原词almost certainly produce no art or science，保留概率限定及产出含义。
+- **旧古典S18/S20** Republic VII528b–e：立体几何尚未充分开展，城邦赞助有助持续探索新发现；VII529d–530b：可见天象供数学模型；X607a/c–e：少数准入诗歌和论辩机会。电子希腊文与旧译、Perseus再现不是古抄本。
+- [分析](../02-annotations/R02-n-science-innovation-probability-and-stereometry.md)、[矩阵](../03-comparisons/R02N-FORECAST-GRADES-MATRIX.md)、[访问](../05-audit/R02N-ACCESS-LOG.md)、[勘误及6卡复核](../05-audit/R02N-REVIEW-ERRATA.json)。来源卡312→313，R02卡27张全部provisional；无独审/实体印页/Actions/CI。

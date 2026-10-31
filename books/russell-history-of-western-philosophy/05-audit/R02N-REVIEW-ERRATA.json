@@ -1,0 +1,103 @@
+{
+  "schema_version": "0.1",
+  "batch": "R02-N",
+  "date": "2026-11-01",
+  "source_cards_before": 312,
+  "source_cards_after": 313,
+  "new_source_ids": [
+    "S313"
+  ],
+  "r02_claims_before": 27,
+  "r02_claims_after": 27,
+  "independent_review": false,
+  "russell_1945_print_checked": false,
+  "ancient_manuscript_checked": false,
+  "github_actions_ci_used": false,
+  "targeted_reviews": [
+    {
+      "id": "R02-C06",
+      "finding": "Russell uses almost certainly produce no art or science; strong probabilistic forecast not universal explicit legal ban.",
+      "evidence_ids": [
+        "S11",
+        "S291"
+      ],
+      "status": "provisional"
+    },
+    {
+      "id": "R02C-C02",
+      "finding": "Republic 528b-e state support for research into not-yet-complete solid geometry stronger reply than mere existing math curriculum.",
+      "evidence_ids": [
+        "S18",
+        "S20",
+        "S313"
+      ],
+      "status": "provisional"
+    },
+    {
+      "id": "R02D-C02",
+      "finding": "Conservative cultural laws may coexist with promoted research in select mathematics; do not extrapolate unconstrained free inquiry.",
+      "evidence_ids": [
+        "S294",
+        "S313"
+      ],
+      "status": "provisional"
+    },
+    {
+      "id": "R02C-C03",
+      "finding": "Hymns exception in X607a does not prove new art production autonomy.",
+      "evidence_ids": [
+        "S18",
+        "S20"
+      ],
+      "status": "provisional"
+    },
+    {
+      "id": "R02-C01",
+      "finding": "VII529d-530b visible astronomy model plus mathematical problems, and competing Landry methodological interpretation; no categorical observational ban.",
+      "evidence_ids": [
+        "S18",
+        "S20",
+        "S313"
+      ],
+      "status": "provisional"
+    },
+    {
+      "id": "R02B-C04",
+      "finding": "Laws restricted legal revision does not logically ban all scholarly new discovery in different domain.",
+      "evidence_ids": [
+        "S284",
+        "S293",
+        "S313"
+      ],
+      "status": "provisional"
+    }
+  ],
+  "errata": [
+    {
+      "id": "R02N-E01",
+      "scope": "R02M",
+      "finding": "Curriculum and preserved hymns rebut absolute activity absence, not qualified new-output forecast."
+    },
+    {
+      "id": "R02N-E02",
+      "scope": "R02M",
+      "finding": "Republic VII528b-e gives a stronger institutionally encouraged original research plan, not observed output."
+    },
+    {
+      "id": "R02N-E03",
+      "scope": "R02M",
+      "finding": "Republic VII529–530 uses visible phenomena as models; avoid unqualified no observation law."
+    },
+    {
+      "id": "R02N-E04",
+      "scope": "R02M",
+      "finding": "Preserve Russell's almost certainly probability modifier."
+    }
+  ],
+  "outstanding": [
+    "Russell1945/1946 original pages",
+    "independent philological review",
+    "actual research freedom and production under unimplemented state",
+    "Morrow print provenance of 713d vs 715d"
+  ]
+}
