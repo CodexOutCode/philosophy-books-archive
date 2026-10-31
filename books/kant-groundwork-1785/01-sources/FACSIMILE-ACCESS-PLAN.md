@@ -41,6 +41,14 @@
 - 当前单Canvas接口仍无法访问，整本约40MB PDF仍不可提取；**但单章PDF可以截图，印页12–17已经按印刷页码与PDF索引核对，不能继续将1786版全部写成“图像尚未查看”**。
 - 若将来获取图像，应在真实网页浏览器从Canvas的 annotation `resource.service.@id` 找图像URI，并按馆方IIIF Image API请求单页，勿一次批量下载整本。
 
+## 2026-10-31 补找新1785馆藏；第80页单页接口仍失败
+
+**新发现一个此前未列的馆藏**：[Google Books ID `f3MPAAAAQAAJ`](https://books.google.com/books?id=f3MPAAAAQAAJ)，其页面明列Riga/Hartknoch **1785**、128页，数字化来源**Ghent University（根特大学），2008-02-14**。这是相对BSB和NYPL/IA的**另一份1785初印馆藏候选书目**，需要先核目录/题名页；当前工具对`?pg=PA80`及图像查看请求失败，**未取得1785印80页的原印影像**。也查得Google Books另一旧候选 `DtNRAAAAcAAJ`，其印页参数同样无法返回可读扫描。不可因为馆藏页面的`Full view`标记即升级D3。
+
+**再试1786精确页下载**：[Paderborn1786 IIIF manifest](https://digital.ub.uni-paderborn.de/i3f/v20/8074371/manifest)所列Section II候选Canvas `8079002`，除原先失败的分章PDF(18.9MB)、Canvas JSON和zoom外，还尝试了`/download/pdf/8079002.pdf`、`/download/jpg/8079002`、`/eab/content/pageview/8079002/1`及IIIF图像URI的直接网页访问，**都未取得可读像素**。这些是访问失败日志，不是新原印。继续保存V008第二版`facsimile_1786=not_checked`。
+
+已将可用D1工作转为[AA436–437完整中文译稿+原印p80脚注](../02-annotations/AA436-437-V008-THREE-FORMULAE-VERSIONED-CHINESE-CONTINUOUS-2026.md)；必要时由有网页图像访问能力的授权浏览器分别取得两版**实际图像**后再按印页+原文升级。
+
 ## 第三种候选及临时工作文本
 
 - 1785原版Google Books馆藏：https://books.google.de/books?id=DtNRAAAAcAAJ （馆藏元数据已核，PDF/图像在当前环境不可读）。
