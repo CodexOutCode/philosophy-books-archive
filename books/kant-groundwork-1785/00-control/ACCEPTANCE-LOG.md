@@ -1,5 +1,12 @@
 # 验收与修订日志
 
+## 2026-10-31｜1786 Hartknoch第二版原印p12–16直接图证；1785原版仅馆藏目录
+
+- **核了真实什么**：[Paderborn原书书目](https://digital.ub.uni-paderborn.de/eab/content/titleinfo/8074371)对`1786`、`Zweyte Auflage`、`Riga Hartknoch`和影像版权做馆方核实。已实际用网页PDF原生`screenshot`检查[原印第一节PDF](https://digital.ub.uni-paderborn.de/download/pdf/8078921.pdf)零起第**12/13/14/15/16**页=书印12–16，看到原始Fraktur、纸页脚注、p14→p15跨页折行。此前仅有AA-D1的第二命题和`Maxime`脚注，现在**有1786第二版原印图证**；主要AA400.25–29法则敬重对象子句和29–33`Nun soll eine Handlung aus Pflicht`新句**可按原印页面分界**，不能为了Kahn弱化`ganz absondern`，也不能武断判Wood/Herman或Kahn胜。
+- **仍未过关**：[BSB/MDZ馆藏`bsb10926990` 1785初版](https://www.digitale-sammlungen.de/en/details/bsb10926990)真实存在，但**原书对应页图没有加载成功、未人工目视**。`SECOND_ED_1786_SELECTED_PRINT_D3=YES`；`FIRST_ED_1785_SELECTED_PRINT_D3=NO`；`DUAL_AB_IMAGE_COLLATION=NO`，没有印本逐词异文结论。AA401 p16脚注只跨段，不扩试验范围。
+- **实际提交**：[1786真原印回源/句法审计](../05-audit/BK3-1786-SECOND-EDITION-PRINT12-16-IMAGE-SYNTAX-AA399-401-2026.md)、P002主论文**第30节**、[JSON v1.14](../03-comparisons/BK3-COUNTERFACTUAL-BASING-EVIDENCE-PROTOCOL-2026.json)以及校验器、SOURCE-REGISTER新**K-PRI-41/K-PRI-42**、HANDOFF/TODO同步。原10E/4A/5U不增，独立哲学7义务**0/7**，PR38 Draft不合并、未运行Actions/CI。
+
+
 ## 2026-10-31｜AA400 Maxime主观原则脚注与真实友情正面动机的形式决定争议（作者侧）
 
 - **直接一手原文核**：[AA4:399.35–37](https://korpora.org/kant/aa04/399.html)第二命题仅对已`aus Pflicht`行动，特殊W在“`Maxime, nach der sie beschlossen wird`”；[AA4:400.01–16及Maxime脚注](https://korpora.org/kant/aa04/400.html)客观实践法则/主观意愿准则**明确定义分离**、形式先天原则与质料后天动机、`wenn aus Pflicht`条件与`alles materielle Princip entzogen`强排除；AA400.25–29法则敬重对象和29–33`ganz absondern`的适用句法范围不混淆。**无1785首版/V008双边原印图证，不冒称D3校勘。**
