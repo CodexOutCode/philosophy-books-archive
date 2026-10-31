@@ -1,5 +1,9 @@
 # 验收与修订日志
 
+## 2026-10-31 增量实交付｜KG-P001自然目的论辩证功能＋连续翻译正文
+
+已提交两份新实物：[(1)AA394–397原典＋Kleingeld2025§V竞争性解读及逻辑反模型](../05-audit/P001-AA394-397-TELEOLOGY-OBJECTION-REPLY-KLEINGELD-2025-2026.md)；[(2)AA394.32–397.10完整连续中文候选工作稿](../02-annotations/pilot/KG-P001-AA394-397-CONTIGUOUS-CHINESE-DRAFT-2026.md)，填补原本只节译的AA395.08–396.13，标明翻译范围不等于首轮全书完成。已修改[P001知识图JSON](../04-visuals/pilot/KG-P001-argument-network.json)只增加5节点辩证角色注释，节点8/8、边6/6、无悬空，图SVG无新增箭头；作者侧JS核对6块译文、3逻辑模型。网页BSB IIIF v2/v3及IA PDF仍不可读1785原页，未制造D3。**验收门**：作者侧文本和结构检查已做、双版原印A1×A2 D3未过、H1/H2未完成形式/哲学独证、独立哲学0/7、未执行完整checkout Python与GitHub CI、PR38保持Draft不合并。
+
 ## 2026-10-31 P001 AA395–396原印证据/翻译交付记录（作者侧，非独审）
 
 新增[页图审计](../05-audit/P001-1786-PRINT6-7-SCHEINEN-MISOLOGIE-TELEOLOGY-2026.md)、[AAE-002](../01-sources/aa-editorial-errata-watchlist-2026.json)A2-D3、[P001译文](../02-annotations/pilot/KG-P001-good-will-opening.md)两种标识明确的节译/完整句法译稿。实际目视1786 **原印p6/p7**；A1仍D1而非D3，AA395.36初版对校FALSE。更新源与访问计划、异文观察、旧研究审计状态。作者侧认定AA396自然合目的论桥H1/H2仍开放，没有假称已逻辑证明康德自然目的论、也未改变既有七项独立哲学验收**0/7**。未执行GitHub Actions/CI，不更改其他项目、不merge PR38。
