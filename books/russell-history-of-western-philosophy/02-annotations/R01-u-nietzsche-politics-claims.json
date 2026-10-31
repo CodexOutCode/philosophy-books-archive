@@ -1,0 +1,165 @@
+{
+  "schema_version": "0.1",
+  "batch": "R01-U",
+  "date": "2026-10-31",
+  "status": "provisional",
+  "claims": [
+    {
+      "id": "R01U-C01",
+      "title": "Russell不是把Nietzsche直接等同国家主义或政治反犹运动者",
+      "kind": "preserve_fair_author_reading",
+      "loc": "Russell S42 ChXXV pp766–767/770; Broad1947 review p262 S111",
+      "sources": [
+        "S42",
+        "S111",
+        "S43"
+      ],
+      "observation": "R04旧稿与Broad独立书评均确认Russell强调Nietzsche的英雄个人而非国家、其不崇拜德意志民族，亦不简单属于当时原则性反犹政治鼓动阵营；Broad因此称此章公允。但Russell S42书面网站本次无法重新打开，引用的是以前读取记录+Broad已读PDF文字层。",
+      "best": "修正把‘Russell将Nietzsche简单写成Nazi’的二手流行说法；应保留罗素精准判断，而非一律驳倒。",
+      "counter": "Broad赞赏不等于其所有解读正确；后来纳粹引用与伦理学权力等级原著的实际关系仍需逐句证史。",
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01U-C02",
+      "title": "BGE251必须全文连读：厌恶反犹鼓动、援引排外社会本能、赞犹太人并主张接纳",
+      "kind": "primary_mixed_rhetoric_not_binary",
+      "loc": "Nietzsche JGB §§250–251, original German PG S43",
+      "sources": [
+        "S43",
+        "S244",
+        "S245"
+      ],
+      "observation": "§250感谢犹太文化贡献；§251先把反犹民族激进归为德国‘愚蠢’，再用德国对犹太人/血液难消化、不能继续移入的口吻概述当时民族本能，随后突出犹太力量、强调其没有称霸阴谋及追求融入，提出驱逐煽动者而非犹太人。",
+      "best": "确有对当时反犹政治动员的明确反对，不能只抽排外句宣尼采主张把犹太人驱出德国。",
+      "counter": "同节反复把犹太群体本质化为固定‘种族’、血液/消化等概念，并非平等主义反种族偏见；也不能用结尾一句抹去前文问题。",
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01U-C03",
+      "title": "JGB251编订成稿的变化具有伦理语气和叙述立场作用",
+      "kind": "editorial_genetic_specific_variant",
+      "loc": "Sommer 2016 critical commentary printed pp708–709 on KGW IX4 W I5 8 and KSA5 192–193",
+      "sources": [
+        "S244",
+        "S245"
+      ],
+      "observation": "Sommer p708据KGW指出民族政治‘感染’段落是较后加入的框架；p709据手稿校勘显示原先'煽动性(agitatorisch)'转写为出版时'可耻(schandbar)'的反犹表述评价，并有‘审慎者’→‘审慎者与政治人’的主体变化。",
+      "best": "比只按晚出版词义做人物政治归类强：读到编辑者的明确版本链和具体改变方向。",
+      "counter": "本批读了批判注释OCR，没有独立看KGW IX4具体手稿原页或1886首印图，不得把现代编者核见说成自己笔迹校勘。",
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01U-C04",
+      "title": "BGE256的‘欧洲统一’视野反对民族主义；但不是平等社会政治的同义词",
+      "kind": "primary_antinationalism_caveat",
+      "loc": "Nietzsche JGB §256 German S43",
+      "sources": [
+        "S43",
+        "S244"
+      ],
+      "observation": "尼采把民族主义称为欧洲人民的病态隔离，描述未来欧洲新综合和跨文化艺术观，并以法国、德国、意大利的作家音乐家互相借鉴为证；其个人英雄与跨国文化并列。",
+      "best": "支持Russell和Broad认为尼采不是德国国家主义者的基本观察。",
+      "counter": "跨国欧洲共同体并不能保证其对弱者、奴役或殖民等级的立场属平等主义。",
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01U-C05",
+      "title": "BGE257–259直接为奴役和对人的工具化提供文本，Russell严厉批评有坚实根据",
+      "kind": "published_original_ethical_criticism_grounded",
+      "loc": "Nietzsche JGB §§257–259 German S43",
+      "sources": [
+        "S43",
+        "S251"
+      ],
+      "observation": "§257赞社会等级与不同意义奴役，§258把多数人降为使少数杰出人充分发展的工具，§259辩生命不可避免的剥削与支配，同时也在强度相近的组织内部设相互不侵犯的有限规范。",
+      "best": "抵制用尼采反反犹就认定其整个伦理学与等级/压迫无关的洗白，保留Russell把弱者代价作为检验问题的有效哲学批判。",
+      "counter": "作者对生物学社会命题用了复杂隐喻，伦理评判不等于直接因果证成他造成20世纪具体纳粹政策。",
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01U-C06",
+      "title": "魏玛馆藏的尼采1888年《反对瓦格纳》作者付印稿提供可定位早期见证",
+      "kind": "museum_identified_primary_author_transcript",
+      "loc": "GSA71/30 D23 fol6(page10), 1888 print autograph, S246",
+      "sources": [
+        "S246",
+        "S43"
+      ],
+      "observation": "德国数字图书馆展览和歌德席勒档案馆列出作者1888年手写付印稿的馆藏编号/单叶，同时公开馆方转录称瓦格纳甚至沦向反犹主义，此为与瓦格纳疏离理由；展览说明原书作者精神失常前停止刊印、1895身后发表。",
+      "best": "将作者自我陈述和机构拥有实物原稿的物质证据明确联接，比引用后人二手传说坚实。",
+      "counter": "机构在线转录实际读到，但本项目没有逐像素核其笔迹、划改；此处不是证明尼采与所有反犹措辞脱离的定理。",
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01U-C07",
+      "title": "遗稿与妹妹编纂必须独立检验，不能把‘权力意志’当生前定稿书",
+      "kind": "editorial_authority_limit",
+      "loc": "NietzscheSource DFGA archive explanation; old R04-C06",
+      "sources": [
+        "S249",
+        "S47",
+        "S42"
+      ],
+      "observation": "NietzscheSource编辑机构说明其数字影印计划含亲笔遗稿、信札、初刊，并明确提《权力意志》是作者本人未写成的身后汇编标题；现存稿与晚期著作各有不同文献地位。",
+      "best": "给Russell引用《权力意志》时建立‘片段真伪/写作年代/后人取舍/哲学解释’四栏，不因此自动删去所有遗稿对思想的真实价值。",
+      "counter": "这一轮没有独立取得Russell具体引用段对应KGW片段及手稿图；不能说已鉴定尼采妹妹对该句的删改。",
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01U-C08",
+      "title": "1888《瞧！这个人》反追随者自述可以修正领袖神话，不能抵消作者的先知式姿态",
+      "kind": "posthumous_self_presentation_two_sided",
+      "loc": "Ecce Homo 'Warum ich ein Schicksal bin' §1 S250",
+      "sources": [
+        "S250",
+        "S249",
+        "S43"
+      ],
+      "observation": "德文文本一面说害怕别人把自己神化、拒绝‘信徒’、不愿成为宗教创始人；另一面又把自己称作炸药、宣示将震动整个人类价值。这既反对简单立宗教团体又自带宏大的历史使命修辞。",
+      "best": "辨别尼采生前写作的自述和后来政治团体将之视作领袖权威的接受史，不反向将一句自谦解释成全部政治后果中立。",
+      "counter": "此书1888年成稿但身后发表，在线后出文本未校作者手稿、不同印次与曾被编辑删改页。",
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01U-C09",
+      "title": "Holub和Bernasconi让反反犹、反种族偏见、殖民/奴役分属可争研究问题",
+      "kind": "competing_scholarly_pressures_abstract_only",
+      "loc": "Holub PUP2016 S247 book synopsis; Bernasconi OUP2017 S251 abstract",
+      "sources": [
+        "S247",
+        "S251",
+        "S43",
+        "S245"
+      ],
+      "observation": "Holub书籍出版简介认为尼采反对19世纪群众性反犹政治并未消除其反犹偏见；Bernasconi2017摘要另强调奴役殖民及反黑人种族主义，不能因某些支持犹太人的句子就泛化其彻底反种族主义。两本本批只读公开介绍/摘要。",
+      "best": "提供不以政治标签互斥去裁史的专业竞争解释，要求分别对犹太人、民族国家、奴役、其他种族和殖民有不同的文本证据清单。",
+      "counter": "这不是两篇完整论文被本项目通读，更不是专家意见直接替代尼采原典；具体论证须以后续合法全文及作者引文核证。",
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01U-C10",
+      "title": "巴塞尔2025年开启1887《道德谱系学》付印稿、校样、首印三个实物层，不能把入口视为逐页已读",
+      "kind": "archive_publication_witness_upgrade_not_manuscript_review",
+      "loc": "University Basel digital Nietzsche edition GM D20 / K11 / E40 2025 S248",
+      "sources": [
+        "S248",
+        "S249",
+        "S45"
+      ],
+      "observation": "巴塞尔门户公开标记1887尼采《道德谱系学》原作者付印稿D20、校样K11、第一印E40三类文献，目录能按第一论文§10找到a11r–a12r手写稿的落点。说明前批仅PG旧英译完全可提升来源等级。",
+      "best": "把今后R04修订路径具体到GM I §10：同一段的人物言语按D20→K11→E40做附图/字形/删改三联审核。",
+      "counter": "此轮只读了巴塞尔机构目录和官方项目文字，**没有打开任一手稿图页或完成1887首印影像**，不冒充已核的具体字面异文。",
+      "status": "provisional",
+      "independent_review": false
+    }
+  ]
+}

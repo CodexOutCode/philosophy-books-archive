@@ -395,8 +395,8 @@
       "type": "nietzsche_primary_text_or_translation",
       "url": "https://www.gutenberg.org/cache/epub/7204/pg7204.html",
       "access": "selected_sections_read",
-      "read_scope": "§§238–239, 257–260; digital transcription not first-print facsimile",
-      "supports": "Nietzsche Jenseits von Gut und Böse German",
+      "read_scope": "§§238–239, 257–260; digital transcription not first-print facsimile; R01-U reread German text §§250–251 in full and §256 cross-European nationalism, §§257–260 rank/slavery/exploitation/mixed master-slave morals; PG transcribed later 2005/2020 no 1886 first edition physical page.",
+      "supports": "Nietzsche Jenseits von Gut und Böse German; JGB251 full anti-political-antisemitism plus racialized generalized Jew language and German nationalist quotation framed as claimed 'Volksinstinkt', concluding inviting integration and banishing agitators; nuanced policy rhetoric and no equation with Nazi ideology.",
       "does_not_support": "No first-impression physical page collation, independent scholarly adjudication, or whole-volume verification"
     },
     {
@@ -1007,7 +1007,7 @@
       "type": "C_D_Broad_1947_journal_review_scanned_text",
       "url": "https://www.stafforini.com/broad/Broad%20-%20Review%20of%20Russell%27s%20A%20history%20of%20Western%20philosophy.pdf",
       "access": "full_nine_page_text_extraction_read_visual_screenshot_attempt_failed",
-      "read_scope": "C. D. Broad, Philosophy 22(83), 1947, pp256–264. Nine-page scan parsed text including sections (1) Ground Covered and (2) Plan of the Book; inspected textual excerpts p256–264; screenshot via web image view failed after redirect",
+      "read_scope": "C. D. Broad, Philosophy 22(83), 1947, pp256–264. Nine-page scan parsed text including sections (1) Ground Covered and (2) Plan of the Book; inspected textual excerpts p256–264; screenshot via web image view failed after redirect; R01-U re-opened scan PDF via web PDF text (focus p262 reviews Russell's Nietzsche fairness); PDF screen p5 returned 500 redirect, so visual audit remains failed, not silently upgraded.",
       "supports": "Broad's actual positions on Plato, Aquinas, Kant borrowing misstatement, Nietzsche, Bergson, method and absent references",
       "does_not_support": "Visual page-to-text collation and author handwritten original not completed; review positions are arguments, not automatically proven facts"
     },
@@ -2171,6 +2171,78 @@
       "read_scope": "Stanford Encyclopedia scholar technical discussion on Rhet I.2 1357a32–b14 and Prior Analytics II.27 about argumentative signs and different figures (some rebuttable) read; modern expert support only.",
       "supports": "Prevents conflating all persuasive signs with valid strict syllogisms and limits anachronistic retrojection of modern truth-table semantics.",
       "does_not_support": "Not an ancient primary witness, nor proof of exact copies or studentship between Averroes and Ibn Tumlus."
+    },
+    {
+      "id": "S244",
+      "type": "Heidelberg_Academy_Nietzsche_critical_commentary_JGB251_2016_p708",
+      "url": "https://digi.hadw-bw.de/view/nietzsche_kom5_1/0728",
+      "access": "PUBLISHED_CRITICAL_COMMENTARY_PAGE_OCR_DIRECT_READ_NOT_PDF_SCREEN",
+      "read_scope": "A.U. Sommer Heidelberger Akademie 2016 Historischer und kritischer Kommentar zu Jenseits von Gut und Böse vol5/1 original printed commentary p708, web OCR; direct reading §251 textual genesis based KGW IX4 W I5 variants and added framing lines KSA5:192,18–193,4, anti-Semitism context. Heidelberg page offers facsimile but no independent pixel comparison or all cited draft images.",
+      "supports": "Precise scholarly editorial findings: §251 later received opening nationalistic infection distancing frame, early draft locators independently traceable; ideological position requires reading entire paragraph.",
+      "does_not_support": "Not first-hand read of draft KGW IX4 fascicles, not author original print 1886 photographs; scholarly commentary page is a separate 2016 source, not Nietzsche directly speaking."
+    },
+    {
+      "id": "S245",
+      "type": "Heidelberg_Academy_Nietzsche_critical_commentary_JGB251_2016_p709",
+      "url": "https://digi.hadw-bw.de/view/nietzsche_kom5_1/0729",
+      "access": "PUBLISHED_CRITICAL_COMMENTARY_PAGE_OCR_DIRECT_READ_NOT_PDF_SCREEN",
+      "read_scope": "Same A.U. Sommer 2016 specialist commentary next printed p709. Direct read two precise textual changes: KGW prior 'abgeschmackten und agitatorischen Ausdruck' to published 'abgeschmackten und schandbaren Ausdruck', 'aller Besonnenen'→'aller Vorsichtigen und Politischen'; background Treitschke1879 anti-Jewish immigration arguments; comments Nietzsche earlier Wagner group connections and repudiation. Same work family as S244, not independent second scholar.",
+      "supports": "Documentable evolution of evaluative language and contemporaneous political rhetoric behind §251; distinguishes modern editorial variant collation from reading draft itself.",
+      "does_not_support": "No original KGW IX manuscript page examined, no proof all §251 racism objections resolved, no assertion of two independent scholars by counting S244 and S245."
+    },
+    {
+      "id": "S246",
+      "type": "Goethe_Schiller_Archiv_1888_Nietzsche_contra_Wagner_D23_manuscript_object_and_institution_transcription",
+      "url": "https://ausstellungen.deutsche-digitale-bibliothek.de/nietzsche-komponiert",
+      "access": "MUSEUM_EXHIBITION_PRIMARY_AUTHOR_TRANSCRIPTION_READ_PHYSICAL_OBJECT_CATALOG",
+      "read_scope": "Institutional exhibition by Klassik Stiftung Weimar / Goethe-Schiller-Archiv, 'Nietzsche contra Wagner' 1888 author handwritten printer's copy, shelfmark GSA71/30 D23 fol6('10'), page10. Read exhibit catalog and museum German diplomatic-style excerpt 'Wie ich von Wagner loskam' saying Wagner even descended toward antisemitism. Image item shown as exhibit, but no pixel-level archival handwriting collation performed; editorial statement says prepared 1888, withheld publishing, printed posthumously 1895.",
+      "supports": "A precisely identifiable object, provenance, year, physical leaf, contemporaneous author-meaning anti-Wagner and anti-antisemitism with institutional transcription, deeper than unsigned online general Nietzsche quotation.",
+      "does_not_support": "Not personally inspected archival autograph physical leaf or compared image strokes; a single self-described 1888 break does not prove prejudice absent in other Nietzsche writings or prove Nazi appropriation genealogy."
+    },
+    {
+      "id": "S247",
+      "type": "Robert_Holub_Nietzsches_Jewish_Problem_2016_PUP_JSTOR_book_abstract",
+      "url": "https://www.jstor.org/stable/j.ctvc77mvq",
+      "access": "SCHOLARLY_PUBLISHER_BOOK_DESCRIPTION_AND_SECTION_EXCERPTS_ONLY",
+      "read_scope": "Princeton University Press 2016 Robert C. Holub Nietzsche's Jewish Problem: Between Anti-Semitism and Anti-Judaism via JSTOR publication summary and chapter list/snippets; publisher explicitly argues anti-political-antisemitism != no anti-Jewish prejudices, because historical categories vary. Full book chapters behind institution access, not read.",
+      "supports": "Credible competing modern thesis countering simplistic totally-nonprejudiced reading of Nietzsche §251, requiring case-by-case original texts.",
+      "does_not_support": "Not independently full monograph read, no proof every Nietzsche passage shares those prejudices or anyone has definitive uncontested final judgment."
+    },
+    {
+      "id": "S248",
+      "type": "Basel_Digital_Nietzsche_edition_2025_GM_first_print_manuscript_proofs_portal",
+      "url": "https://nietzsche.philhist.unibas.ch/gm/",
+      "access": "INSTITUTIONAL_DIGITAL_EDITION_SCOPE_AND_INDEX_READ_NO_LEAF_IMAGES",
+      "read_scope": "University of Basel portal displays distinct linked 'Druckmanuskript D20', 'Korrekturbogen K11', 'Erstdruck E40' for Nietzsche 1887 Zur Genealogie der Moral; Basel project and independent support publisher overview says launched Dec2025 and includes diplomatic transcript, variant corrections, original 1887 printed pages. Project checked landing/index and manuscript table of contents locating GM I §10 at dm a11r–a12r; original manuscript/scans and first print individual pages NOT opened or visually collated.",
+      "supports": "Real source-critical path for exact 1887 original printing and editorial genetic study; no more need treat Project Gutenberg as the highest available witness.",
+      "does_not_support": "Does not claim a single original manuscript leaf personally read, any exact variant between autograph, corrections and print, or complete original 1887 page image audit."
+    },
+    {
+      "id": "S249",
+      "type": "Nietzsche_Source_DFGA_editors_archival_edition_scope",
+      "url": "https://doc.nietzschesource.org/en/dfga",
+      "access": "PROJECT_EDITOR_DOCUMENTATION_READ_ONLY",
+      "read_scope": "NietzscheSource/Paolo D'Iorio explanation of full Digital Facsimile edition covering Nietzsche manuscripts, letters and first editions; discusses authenticity and the compiling of a 'Will to Power' book which Nietzsche himself did not author; example manuscript stable locator format. Actual DFGA folio not opened.",
+      "supports": "Primary archive documentation for legacy Will to Power compilation vs published authorial work distinction and real archival verification routes.",
+      "does_not_support": "Not a directly opened 1888/1901 specific manuscript image nor full editorial reconstruction of Elisabeth's intervention."
+    },
+    {
+      "id": "S250",
+      "type": "Nietzsche_Ecce_Homo_German_1888_composed_posthumously_published_digital_text",
+      "url": "https://www.gutenberg.org/cache/epub/7202/pg7202.html",
+      "access": "AUTHOR_GERMAN_FULL_SECTION_WARUM_ICH_EIN_SCHICKSAL_BIN_1_READ",
+      "read_scope": "Direct German Nietzsche Ecce homo composed 1888, site full text of 'Warum ich ein Schicksal bin' §1 including 'Dynamit', fear of being sanctified and refusing believers. Publication and editing happened after his incapacitation, not an 1888 published finalized book; site Project Gutenberg transcription from Projekt Gutenberg DE, not variant-critical original first printing.",
+      "supports": "Self-presentation explicitly rejects followers and sanctification but includes highly inflated self-prophetic rhetoric, warning against simple causal Nazi appropriation or rational institutional platform.",
+      "does_not_support": "Does not exculpate ranking/slavery statements in lifetime-published BGE, nor establish author's actual future political reception/interpretation; no original Ecce Homo draft inspected."
+    },
+    {
+      "id": "S251",
+      "type": "Robert_Bernasconi_2017_Nietzsche_Racialized_Breeding_Oxford_Handbook_abstract",
+      "url": "https://academic.oup.com/edited-volume/28299/chapter-abstract/214978161",
+      "access": "PUBLISHER_BOOK_CHAPTER_ABSTRACT_ONLY",
+      "read_scope": "Oxford Handbook of Philosophy and Race, Robert Bernasconi 'Nietzsche as a Philosopher of Racialized Breeding', pp54–64, published Jan10 2017; scholarly abstract argues historical racialized breeding, defense of slavery/colonialism and anti-Black racism overlooked by claims Nietzsche favorable to Jews. Full chapter Get access, not read.",
+      "supports": "Independent specialist competing pressure against broad 'anti-antisemitism => never racist' inference; lists distinct race, slavery, colonial and Jewish categories to verify.",
+      "does_not_support": "No proof entire Oxford chapter read; cannot assert specific German textual interpretation not contained in public abstract."
     }
   ]
 }

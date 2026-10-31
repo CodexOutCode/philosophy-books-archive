@@ -230,3 +230,15 @@ All exact access limits and next steps: [R01-K cards](../02-annotations/R01-k-wi
 - R01-S旧S238仍仅1967《修辞》馆藏，旧S232/原S228依然是**学者发表、自己校Escorial649的Ibn Tumlus**文本而非我们亲见手稿。本批R01-T新增研究不倒改R01-S当时的访问事实。
 
 [八卡全文](../02-annotations/R01-t-rhetoric-sign.md) · [矩阵](../03-comparisons/R01T-RHETORIC-SIGN-TRANSMISSION.md) · [访问审计](../05-audit/R01T-ACCESS-LOG.md)。
+## R01-U｜尼采1886作者原著与1888手稿来源证据升级（2026-10-31）
+
+- **S244、S245**：Heidelberger Akademie Sommer2016《JGB》评论印页708、709，§251的KGW IX4手稿异文及'政治感染'前框、旧'煽动性'→出刊'可耻'可据**现代专家报告**核；两页属于同一注释作者/同一研究成果，未亲读草稿照片。
+- **S246**：Weimar GSA71/30 D23 bl6《Nietzsche contra Wagner》1888作者亲笔付印稿的馆方直接转录、对象著录、1888/1895出版说明；**馆方确有手稿不等于本项目逐字目视**。
+- **S247**：Princeton University Press Robert Holub2016《Nietzsche's Jewish Problem》正式JSTOR书目/出版简介及分章简短excerpt；**全书未读**。区分对粗俗反犹政治行动反感与是否有反犹成见。
+- **S248**：Basel2025.12《道德谱系学》1887 D20/K11/E40原稿/校样/首印数字工程**仅入口目录与项目说明**，GM I§10手稿a11r–a12r有标；不要宣页图已经看过。
+- **S249**：NietzscheSource DFGA正式档案项目说明及遗稿《权力意志》非作者完成著作的文献学提醒；并未看某一遗稿。
+- **S250**：Nietzsche1888写作身后发表Ecce homo《为何我是命运》§1 PG德文直接读；不作为1888公开出版的作者定稿影印。
+- **S251**：Robert Bernasconi2017 OUP《Nietzsche as a Philosopher of Racialized Breeding》**仅公开章摘要**，提出奴役/殖民/反黑人偏见需独立于对犹太人的评价；不假称章正文全读。
+- **旧S43**本批完整德文JGB250–251与§256、257–260追加读取；**旧S111** Broad PDF文字p262再读、`screen`失败，1945 Russell初印仍未核。
+
+[十卡分析](../02-annotations/R01-u-nietzsche-witness.md) | [对照矩阵](../03-comparisons/R01U-NIETZSCHE-POLITICS-EDITIONS-CROSSWALK.md) | [访问负账](../05-audit/R01U-ACCESS-LOG.md)。

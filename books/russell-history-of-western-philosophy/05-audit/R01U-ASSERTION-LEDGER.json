@@ -1,0 +1,132 @@
+{
+  "batch": "R01-U",
+  "date": "2026-10-31",
+  "candidate_count": 10,
+  "cumulative_r01_candidates": 169,
+  "sources_added": [
+    "S244",
+    "S245",
+    "S246",
+    "S247",
+    "S248",
+    "S249",
+    "S250",
+    "S251"
+  ],
+  "sources_total": 251,
+  "provisional": true,
+  "independent_review": false,
+  "source_checks": {
+    "JGB_German_250_251_256_257_260_read": true,
+    "Sommer_KGW_variant_editor_notes_read": true,
+    "KGW_draft_manuscript_images_personally_read": false,
+    "Weimar_museum_catalog_and_mss_transcript_read": true,
+    "Weimar_autograph_paleographic_check": false,
+    "Basel_GM_1887_first_print_image_personally_read": false,
+    "Holub_monograph_full_read": false,
+    "Bernasconi_handbook_chapter_full_read": false,
+    "Broad_PDF_text_selected_read": true,
+    "Broad_PDF_screenshot_success": false,
+    "Russell_1945_first_print_screenshot": false,
+    "github_actions_ci_run": false
+  },
+  "claims": [
+    {
+      "id": "R01U-C01",
+      "source_ids": [
+        "S42",
+        "S111",
+        "S43"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01U-C02",
+      "source_ids": [
+        "S43",
+        "S244",
+        "S245"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01U-C03",
+      "source_ids": [
+        "S244",
+        "S245"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01U-C04",
+      "source_ids": [
+        "S43",
+        "S244"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01U-C05",
+      "source_ids": [
+        "S43",
+        "S251"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01U-C06",
+      "source_ids": [
+        "S246",
+        "S43"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01U-C07",
+      "source_ids": [
+        "S249",
+        "S47",
+        "S42"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01U-C08",
+      "source_ids": [
+        "S250",
+        "S249",
+        "S43"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01U-C09",
+      "source_ids": [
+        "S247",
+        "S251",
+        "S43",
+        "S245"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01U-C10",
+      "source_ids": [
+        "S248",
+        "S249",
+        "S45"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    }
+  ]
+}
