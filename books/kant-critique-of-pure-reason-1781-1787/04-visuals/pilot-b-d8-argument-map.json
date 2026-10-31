@@ -2613,6 +2613,102 @@
         "KCPR-069"
       ],
       "revision_trigger": "形式化非因果客观事件认识并审查是否偷预设客观时钟、事件定义或一般先验规律。"
+    },
+    {
+      "id": "P-D38-01",
+      "kind": "PREMISE",
+      "label": "A197–201/B242–246：对象性时间定位以现象相互的规则化关系，而非可被直接感知的绝对时间为条件",
+      "version": "A+B",
+      "anchors": [
+        "A197–201; AA III 172–174"
+      ],
+      "status": "text_transcription_checked",
+      "evidence_type": "T",
+      "rationale": "D38 原典转录与研究者条件性论证严格分层；暂不宣称原印版页图或独立哲学审查。",
+      "source_refs": [
+        "KCPR-070"
+      ],
+      "revision_trigger": "独立构造非因果事件经验模型，核 A/B 原印图像，审计 N3-EX 的非循环性。"
+    },
+    {
+      "id": "P-D38-02",
+      "kind": "PREMISE",
+      "label": "A202–204/B247–249：原因与结果可以同时存在；动态规定关系与正的时钟间隔不能等同",
+      "version": "A+B",
+      "anchors": [
+        "A202–204; AA III 175–176; B247–249"
+      ],
+      "status": "text_transcription_checked",
+      "evidence_type": "T",
+      "rationale": "D38 原典转录与研究者条件性论证严格分层；暂不宣称原印版页图或独立哲学审查。",
+      "source_refs": [
+        "KCPR-070"
+      ],
+      "revision_trigger": "独立构造非因果事件经验模型，核 A/B 原印图像，审计 N3-EX 的非循环性。"
+    },
+    {
+      "id": "I-D38-01",
+      "kind": "INTERPRETATION",
+      "label": "从时间秩序规则到唯一因果先行条件仍需单独、非循环的 N3-EX 排他性桥梁",
+      "version": "A+B+researcher",
+      "anchors": [
+        "D38 §2–3"
+      ],
+      "status": "research_reconstruction",
+      "evidence_type": "I",
+      "rationale": "D38 原典转录与研究者条件性论证严格分层；暂不宣称原印版页图或独立哲学审查。",
+      "source_refs": [
+        "KCPR-070"
+      ],
+      "revision_trigger": "独立构造非因果事件经验模型，核 A/B 原印图像，审计 N3-EX 的非循环性。"
+    },
+    {
+      "id": "O-D38-01",
+      "kind": "OBJECTION",
+      "label": "CM38-T：若非因果客观时间索引也能确认对象事件，是否可反驳因果规则的唯一性？",
+      "version": "researcher",
+      "anchors": [
+        "D38 §3; AA III 173–175"
+      ],
+      "status": "countermodel_open",
+      "evidence_type": "I",
+      "rationale": "D38 原典转录与研究者条件性论证严格分层；暂不宣称原印版页图或独立哲学审查。",
+      "source_refs": [
+        "KCPR-070"
+      ],
+      "revision_trigger": "独立构造非因果事件经验模型，核 A/B 原印图像，审计 N3-EX 的非循环性。"
+    },
+    {
+      "id": "O-D38-02",
+      "kind": "OBJECTION",
+      "label": "CM38-S：同时发生驳倒严格时刻先于的过强刻画，并不驳倒康德的动态因果顺序",
+      "version": "A+B+researcher",
+      "anchors": [
+        "A203; AA III 175–176"
+      ],
+      "status": "countermodel_qualified",
+      "evidence_type": "I",
+      "rationale": "D38 原典转录与研究者条件性论证严格分层；暂不宣称原印版页图或独立哲学审查。",
+      "source_refs": [
+        "KCPR-070"
+      ],
+      "revision_trigger": "独立构造非因果事件经验模型，核 A/B 原印图像，审计 N3-EX 的非循环性。"
+    },
+    {
+      "id": "Q-D38-01",
+      "kind": "OPEN_QUESTION",
+      "label": "哪些独立对象经验条件排除非因果时间排序，而又不先行假定因果范畴已被证明？",
+      "version": "A+B+researcher",
+      "anchors": [
+        "D38 §3–5"
+      ],
+      "status": "open",
+      "evidence_type": "I",
+      "rationale": "D38 原典转录与研究者条件性论证严格分层；暂不宣称原印版页图或独立哲学审查。",
+      "source_refs": [
+        "KCPR-070"
+      ],
+      "revision_trigger": "独立构造非因果事件经验模型，核 A/B 原印图像，审计 N3-EX 的非循环性。"
     }
   ],
   "edges": [
@@ -5199,6 +5295,104 @@
         "B 版才首次指出经验归纳无法产生因果必然性"
       ],
       "revision_trigger": "核两版本完整第二类比与异文层级。"
+    },
+    {
+      "id": "I-D38-E01",
+      "from": "P-D38-01",
+      "to": "I-D38-01",
+      "relation": "SUPPORTS",
+      "status": "text_anchor_only",
+      "version_scope": "A+B+researcher",
+      "anchor": "A197–204; AA III 172–176",
+      "warrant": "D38 的有限文本支持与研究者的非循环证明义务分层，不把支持关系误作完整演绎。",
+      "alternatives": [
+        "任意客观时间排序自动是因果规则"
+      ],
+      "revision_trigger": "独立学术评审与原印版页图核验。"
+    },
+    {
+      "id": "I-D38-E02",
+      "from": "I-D38-01",
+      "to": "Q-D36-01",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "A+B+researcher",
+      "anchor": "A197–204; AA III 172–176",
+      "warrant": "D38 的有限文本支持与研究者的非循环证明义务分层，不把支持关系误作完整演绎。",
+      "alternatives": [
+        "任意客观时间排序自动是因果规则"
+      ],
+      "revision_trigger": "独立学术评审与原印版页图核验。"
+    },
+    {
+      "id": "I-D38-E03",
+      "from": "O-D38-01",
+      "to": "Q-D38-01",
+      "relation": "SUPPORTS",
+      "status": "open",
+      "version_scope": "A+B+researcher",
+      "anchor": "A197–204; AA III 172–176",
+      "warrant": "D38 的有限文本支持与研究者的非循环证明义务分层，不把支持关系误作完整演绎。",
+      "alternatives": [
+        "任意客观时间排序自动是因果规则"
+      ],
+      "revision_trigger": "独立学术评审与原印版页图核验。"
+    },
+    {
+      "id": "I-D38-E04",
+      "from": "P-D38-02",
+      "to": "O-D38-02",
+      "relation": "SUPPORTS",
+      "status": "text_anchor_only",
+      "version_scope": "A+B+researcher",
+      "anchor": "A197–204; AA III 172–176",
+      "warrant": "D38 的有限文本支持与研究者的非循环证明义务分层，不把支持关系误作完整演绎。",
+      "alternatives": [
+        "任意客观时间排序自动是因果规则"
+      ],
+      "revision_trigger": "独立学术评审与原印版页图核验。"
+    },
+    {
+      "id": "I-D38-E05",
+      "from": "O-D38-02",
+      "to": "Q-D36-01",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "A+B+researcher",
+      "anchor": "A197–204; AA III 172–176",
+      "warrant": "D38 的有限文本支持与研究者的非循环证明义务分层，不把支持关系误作完整演绎。",
+      "alternatives": [
+        "任意客观时间排序自动是因果规则"
+      ],
+      "revision_trigger": "独立学术评审与原印版页图核验。"
+    },
+    {
+      "id": "I-D38-E06",
+      "from": "Q-D38-01",
+      "to": "Q-D36-01",
+      "relation": "DEPENDS_ON",
+      "status": "open",
+      "version_scope": "A+B+researcher",
+      "anchor": "A197–204; AA III 172–176",
+      "warrant": "D38 的有限文本支持与研究者的非循环证明义务分层，不把支持关系误作完整演绎。",
+      "alternatives": [
+        "任意客观时间排序自动是因果规则"
+      ],
+      "revision_trigger": "独立学术评审与原印版页图核验。"
+    },
+    {
+      "id": "I-D38-E07",
+      "from": "P-D38-01",
+      "to": "O-D38-01",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "A+B+researcher",
+      "anchor": "A197–204; AA III 172–176",
+      "warrant": "D38 的有限文本支持与研究者的非循环证明义务分层，不把支持关系误作完整演绎。",
+      "alternatives": [
+        "任意客观时间排序自动是因果规则"
+      ],
+      "revision_trigger": "独立学术评审与原印版页图核验。"
     }
   ]
 }
