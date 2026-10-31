@@ -1,5 +1,9 @@
 # 初版与再版原始扫描：精准访问与核验协议（2026-10-28）
 
+## 2026-10-31 V008 p80访问回归：已经定位目标Canvas，但本轮仍没有图片
+
+直接打开[Paderborn1786第二节分章PDF](https://digital.ub.uni-paderborn.de/download/pdf/8078946.pdf)，得到**文件长度18,941,157字节、超出网页抓取上限**；本轮尝试直接打开[IIIF Canvas候选8079002](https://digital.ub.uni-paderborn.de/i3f/v20/8074371/canvas/8079002)与[zoom页面](https://digital.ub.uni-paderborn.de/eab/content/zoom/8079002)均不可访问。真实可读的[总manifest](https://digital.ub.uni-paderborn.de/i3f/v20/8074371/manifest)的有序Section II范围从印p25的`8078947`延至印p96的`8079018`；按顺序对应印p80的Canvas应为`8079002`，但**画布ID和图像内的页码/文字不是一个证据级**。[BSB1785官方manifest](https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10926990/manifest)、[NYPL/IA原PDF](https://archive.org/download/grundlegungzurm00vorlgoog/grundlegungzurm00vorlgoog.pdf)仍打不开。新[页80两类读法校勘](../05-audit/V008-AA436-PRINT80-TWO-DIFFERENT-EDITION-EVENTS-2026.md)基于Orr D1完成概念与版别分层，**绝不标p80已D3**。
+
 **状态更新（2026-10-28）：已成功取得1786年第二版第一部分的分章PDF，并肉眼检查印页12–17的扫描图像；1785年初版仍未取得可见影像。** 该文献列出可复核的访问路径、优先核验页与工具阻碍；**不能**把“找到Canvas”当作“核实该Canvas里的德文”。
 
 ## 2026-10-31 P001版别突破：1786原印p6/p7真实页图，1785初印p6仍缺
