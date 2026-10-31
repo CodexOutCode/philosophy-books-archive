@@ -1,5 +1,9 @@
 # 来源登记与证据范围
 
+## 2026-10-31 第二部分收束AA441–445与初版p94异文直接来源核读
+
+实读[AA441](https://korpora.org/kant/aa04/441.html)、[AA442](https://korpora.org/kant/aa04/442.html)、[AA443](https://korpora.org/kant/aa04/443.html)、[AA444](https://korpora.org/kant/aa04/444.html)、[AA445](https://korpora.org/kant/aa04/445.html)德文数字正文，逐印页对照[Stephen Orr1785第一版p89–96分版转录](https://groundlaying.appspot.com/html/gms1785_table.html)及[差异注释#125–133](https://groundlaying.appspot.com/html/diffNotes.html)，交付[连续中文工作稿](../02-annotations/AA441-445-HETERONOMY-TAXONOMY-SECOND-SECTION-CLOSE-VERSIONED-2026.md)、[四分类/本体论与神学循环/第二部分证明门审计](../05-audit/AA441-445-FOUR-HETERONOMY-SYSTEMS-ORIGINAL-P94-SECOND-SECTION-GATE-2026.md)及[第二部分X类旁支登记](ADJACENT-SECOND-SECTION-EDITION-LOCI-2026.json)新增p90–94七项。区分初版p94.17–20的完善性及依赖关系与二版该处知性/理性从对象取得满足的句法重排。**历史A1/A2第90–96印页没有目视原印图**，不升D3；AA1903网页版只是稳定行号，论文未重复统计新读完。
+
 ## ## 2026-10-31 AA440–441德文新锚与R-B2/O1证成分层来源
 
 已[逐行重核AA439–441网页德文](https://korpora.org/kant/aa04/440.html)，以[AA445.01–15](https://korpora.org/kant/aa04/445.html)确认康德明区分第二部分已做的分析性原则识别与其综合先天命题效力尚未证明；[AA441](https://korpora.org/kant/aa04/441.html)则说明他律不只是倾向，也可根据理性表象而形成对某个欲求对象有条件的命令。[Orr1785数字原印p86–89](https://groundlaying.appspot.com/html/gms1785_table.html)与[分版#120–124](https://groundlaying.appspot.com/html/diffNotes.html)提供第87/88印页A1/A2 D1异文，**没有原印p87–89图片**。新增自译[AA439.35–441.24](../02-annotations/AA439-441-DIGNITY-AUTONOMY-HETERONOMY-VERSIONED-CHINESE-2026.md)、[G2/O1哲学审计](../05-audit/AA440-441-ANALYTIC-ID-SYNTHETIC-BINDING-HETERONOMY-2026.md)，[新邻接异文X登记](ADJACENT-SECOND-SECTION-EDITION-LOCI-2026.json)与[O1机读层](../03-comparisons/O1-FORM-OBJECTIVITY-EDITION-PRESSURE.json)。现代学术并列参考：[SEP Kant's Moral Philosophy](https://plato.stanford.edu/entries/kant-moral/)与[Eckert-Kuang2025](https://onlinelibrary.wiley.com/doi/full/10.1111/ejop.13026)，并未新完成两篇论文的独立盲审；不将意见当原书D3或外部证明。
