@@ -1,5 +1,14 @@
 # 验收与修订日志
 
+## 2026-10-31｜Wood预览第19页核实及Ripstein2014书评分层（作者侧，哲学未独审）
+
+- **材料与纠错事实**：Pageplace/OUP排印原书[PDF](https://api.pageplace.de/preview/DT0400.9780191508745_A23533256/preview-9780191508745_A23533256.pdf)本轮实际截图打开零起PDF35=书印**19**，此前止于印18的记录**错误并已逐处修正**，目前目视核读印**13–19**；印19下端截断，Wood §1.5正文印21起**仍未读**。更正旧报告/P002§24/K-SEC-74、旧JSON来源范围，严禁将原书页13–19与全章13–39混同。
+- **新直接正文**：Wood印19展示高自我牺牲的同情行善功绩／广义道德评价可能高于毫无牺牲的义务偿债，但前者无Wood所理解的特定严格W、后者有；这是学者本人原书页图论证，不是我们凭摘要推的未见内容。
+- **新署名二级反方**：[Ripstein2014 NDPR书评](https://ndpr.nd.edu/reviews/the-free-development-of-each-studies-on-freedom-right-and-ethics-in-classical-german-philosophy/)把Wood读法表述为**当别的动机足以做到合义时，此次正面行为的自我约束无从发挥**；这是对Wood第1章的书评解释，**不等于Wood §1.5直接原文，也不是独立项目盲审**。本轮直接复核康德AA397商人及AA398同情案例D1，Kahn2026正式全文提供不同`LAW_PRIORITY`结构。
+- **交付**：[新Wood/Ripstein对抗报告](../05-audit/BK3-WOOD-PRINT19-RIPSTEIN2014-SELF-CONSTRAINT-KAHN-SECONDARY-2026.md)、P002**第25节**及§24纠正、[原JSON v1.9](../03-comparisons/BK3-COUNTERFACTUAL-BASING-EVIDENCE-PROTOCOL-2026.json)并补离线守卫、来源K-SEC-74纠正/K-SEC-75新增、HANDOFF/TODO同步。保留`FRIENDSHIP_SUFFICIENT_ABSENT_GATE`=NOT_ESTABLISHED、`ACTUAL_SELF_CONSTRAINT`=UNDETERMINED。Wood和Kahn的解释性桥均OPEN，独立哲学7义务仍**0/7**。
+- **不升级**：没有合法取得Wood§1.5全文、1785初印/V008双边D3、哲学独验，也没有运行GitHub Actions/CI；PR#38仍Draft不合并。
+
+
 ## 2026-10-31｜Wood2014印13–18原书排印预览直读／§1.5仍不可见（作者侧，非哲学独验）
 
 - **实际核验了什么**：从[Pageplace公开预览PDF](https://api.pageplace.de/preview/DT0400.9780191508745_A23533256/preview-9780191508745_A23533256.pdf)直读并实际检查Wood2014第一章印13–18的页图（PDF零基29–34），这是**实在的排印原书文本而非仅搜索摘要**。与[OUP官方章节记录](https://academic.oup.com/book/11801/chapter-abstract/160864001)交叉检查全章印13–39；预览在18页中段截止，§1.5「从义务」始于印21，**该节未读**。保留旧OUP摘要关于“道德动机优先不足”的来源等级，不假报整章到手、无Wood2014对Kahn2026直接回应。
