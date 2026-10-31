@@ -1,5 +1,9 @@
 # 接手说明｜当前阶段
 
+## 2026-10-31 最新断点｜AA441–445第二部分全部连译完成；第94印页A1/A2整段句法异文
+
+这轮**真实新增**：[AA4:441.25–445.15连续候选中文版](../02-annotations/AA441-445-HETERONOMY-TAXONOMY-SECOND-SECTION-CLOSE-VERSIONED-2026.md)、[四种他律系统和原印p94异文专项](../05-audit/AA441-445-FOUR-HETERONOMY-SYSTEMS-ORIGINAL-P94-SECOND-SECTION-GATE-2026.md)、[X旁支JSON](../01-sources/ADJACENT-SECOND-SECTION-EDITION-LOCI-2026.json)新增7组共11组、[O1机器模型](../03-comparisons/O1-FORM-OBJECTIVITY-EDITION-PRESSURE.json)加入四种候选和缺桥。A1 1785原印p94.17–20的数字转录`an Vollkommenheit überhaupt nimmt (deren Existenz...)`与A2/AA`Verstandes und der Vernunft, die ... an einem Objecte sich mit Wohlgefallen üben`存在整段语法改变；**初版语法仍有歧义，译稿只作并列候选，不假冒正式终译**。另p90.6 `dem/den`、p91.14 `treibt/bleibt`、p93.24`Es/Er`、p93.01 AA编辑`weil er`等均已分级登记；早印p90–96两侧**只D1，没有看过原图**。第二部分末AA444.35–445.15明确说**未证明自律必然为真**，故R-B2/G2的`J`仍OPEN、独立哲学0/7不变。先前连续稿到AA441.24已接完第二部分，下一条直接开始AA446的第三部分自由论证；勿重复改计划。V主9（1786 D3 8/9、1785 0/9）、U01案例10E/4A/5U、PR#38 Draft、不merge/Ready、不Actions/CI均不变。
+
 ## ## 2026-10-31 补充视觉证据｜AA1903印439–441真截图见证，早期作者原印仍缺
 
 [AA1903原印439/440/441图像目视审计](../05-audit/AA1903-PRINT439-441-VISUAL-CHECK-MIT-BEGRIFFEN-2026.md)：从公开[1903学院版PDF](https://upload.wikimedia.org/wikipedia/commons/7/7e/Immanuel_Kant%27s_gesammelte_Schriften._Band_4_-_Grundlegung_zur_Metaphysik_der_Sitten.pdf)截图PDF**零基57/58/59**，图上纸印页码分别**439/440/441**。真正目视p440的`mit begriffen`、同页既“综合效力不可仅分析证成”又“自律唯一原则可分析说明”、p441他律中`indem er`、理性表象及促进他人幸福段。**新D3只给1903 AA编辑印本，不给Hartknoch1785/1786**；X87/88仍D1，原作者异文9项A2 D3=8/9与A1=0/9不变，V008仍p80未见。关联[中文稿](../02-annotations/AA439-441-DIGNITY-AUTONOMY-HETERONOMY-VERSIONED-CHINESE-2026.md)及[专项哲学审计](../05-audit/AA440-441-ANALYTIC-ID-SYNTHETIC-BINDING-HETERONOMY-2026.md)。主AA393–400、哲学独审0/7、PR38 Draft和禁CI维持。
