@@ -1,0 +1,110 @@
+{
+  "schema_version": "0.1",
+  "batch": "R02-Q",
+  "date": "2026-11-01",
+  "r02_claims_before": 27,
+  "r02_claims_after": 27,
+  "new_claims": 0,
+  "source_cards_before": 315,
+  "source_cards_after": 316,
+  "new_source_ids": [
+    "S316"
+  ],
+  "independent_review": false,
+  "russell_1945_print_checked": false,
+  "ancient_manuscript_checked": false,
+  "github_actions_ci_used": false,
+  "method": "same_agent_primary_text_speaker_philology_and_fully_read_open_cambridge_research_HTML",
+  "targeted_reviews": [
+    {
+      "id": "R02B-C04",
+      "status": "provisional",
+      "source_ids": [
+        "S284",
+        "S315",
+        "S316"
+      ],
+      "finding": "Statesman 296a persuasion-before-reform voiced as opinion of many introduced with φασὶ; Stranger replies ἴσως and contests strict necessary condition using true physician. Not final unconditional rule."
+    },
+    {
+      "id": "R02C-C04",
+      "status": "provisional",
+      "source_ids": [
+        "S293",
+        "S287",
+        "S316"
+      ],
+      "finding": "Laws 772d strong all-officials/demos/oracles agreement and opposition prevails after fixed-rule phase; objector's exact identity and procedural scope not specified in passage."
+    },
+    {
+      "id": "R02D-C03",
+      "status": "provisional",
+      "source_ids": [
+        "S285",
+        "S293",
+        "S287"
+      ],
+      "finding": "Do not read amendment consensus as universal individual veto against all ancient laws; near context festivals/choruses and referent ὧν πέρι need legal coverage argument."
+    },
+    {
+      "id": "R02C-C03",
+      "status": "provisional",
+      "source_ids": [
+        "S285",
+        "S287",
+        "S316"
+      ],
+      "finding": "Laws IV/X persuasion prooimia is moral reason-giving and education, but does not itself grant ratification or law-repeal rights. Solis offers developmental/proleptic competing explanation."
+    },
+    {
+      "id": "R02C-C01",
+      "status": "provisional",
+      "source_ids": [
+        "S291",
+        "S284",
+        "S293"
+      ],
+      "finding": "Russell identifying wise rulers remains a challenge; ideal expert can bypass persuasion while ordinary stable laws require diverse consultative consensus; different ideal and institutional domains."
+    },
+    {
+      "id": "R02D-C06",
+      "status": "provisional",
+      "source_ids": [
+        "S297",
+        "S308",
+        "S310",
+        "S287"
+      ],
+      "finding": "Neither Statesman override nor Laws 772d alone determine later Dawn Council corporate jurisdiction; keep X968c contested and law amendment procedure separate."
+    }
+  ],
+  "scope_corrections": [
+    {
+      "id": "R02Q-E01",
+      "prior": "R02-P",
+      "finding": "296a persuasion precondition is attributed to the many and challenged, not Stranger's own final unconditional law."
+    },
+    {
+      "id": "R02Q-E02",
+      "prior": "R02-P",
+      "finding": "772d states broad consensus plus objector's legal victory but does not name personal franchise or voting procedures; don't claim any citizen individual lifetime veto."
+    },
+    {
+      "id": "R02Q-E03",
+      "prior": "R02-P",
+      "finding": "772a–c concerns ritual/choral amendment after decade of adjustment. Don't silently generalize to every clause of all statutes; ὧν πέρι scope merits separate research."
+    },
+    {
+      "id": "R02Q-E04",
+      "prior": "R02-C",
+      "finding": "Law preambles' educational persuasion is neither the mandatory city consent in Statesman nor the explicit unanimity process of settled Laws rules."
+    }
+  ],
+  "unresolved": [
+    "1945/1946 Russell print and philological editions",
+    "773/772 scope of 'ὧν πέρι' in VI772c",
+    "whether 'τὸν κωλύοντα' refers to any individual or institutional objector, requiring separate authority",
+    "Morrow/Klosko/Marquez complete unavailable papers and Dawn Council power",
+    "independent academic review"
+  ]
+}

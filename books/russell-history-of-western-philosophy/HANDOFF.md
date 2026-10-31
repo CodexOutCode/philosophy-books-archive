@@ -164,3 +164,15 @@ R02-P下一步：对“善”的可辩论与政治修正作程序性检验；区
 新增[R02-P论证](02-annotations/R02-p-knowledge-law-amendment-accountability.md)、[授权链矩阵](03-comparisons/R02P-KNOWLEDGE-TO-LAW-PROCEDURE.md)、[真实访问及PDF图页失败日志](05-audit/R02P-ACCESS-LOG.md)、[六旧卡与四条限缩JSON](05-audit/R02P-TARGETED-REVIEW.json)，同步机器可读源卡source_cards314→315、SOURCE-REGISTER、TODO。R02 27候选全部provisional；Russell1945/1946实体页、柏拉图手稿及独立审稿均缺。保持同一Draft PR#41、不合并、不触发Actions/CI。
 
 下一R02-Q：先检《政治家篇》296a–d先说服市民是被挑战的通行制度意见而非成熟民主正当化，以及《法律篇》772c–d提出异议和否决权的具体范围。尽量不依赖未经全文读取的现代书目；避免重复搜索已知不可得的Morrow/Klosko论文。
+
+## R02-Q｜296a“多数人说”不是陌生人最终原则，772d“阻却者”不能自动写成任一公民（2026-11-01）
+
+本批直接复读Greek+Fowler Statesman295e–297c，确认296a先说服城邦是陌生人引述 **λόγον τὸν παρὰ τῶν πολλῶν λεγόμενον / φασὶ γὰρ** 的通俗立场；年轻苏格拉底认可，但陌生人随即 **ἴσως** 和医师强制改善之例挑战必要性，真正技术知识可使理想改善优先于原先说服手续。必须与300a–301a现实非专家守法分开。
+
+本批Greek+Bury及Horan译本可见片段核Laws VI772a–d：语境从祭祀/歌舞经过约十年修订变为固定，**772d**征询各官署、全体人民和全部神谕，必须 **ἐὰν συμφωνῶσι πάντες**；**τὸν κωλύοντα ... κρατεῖν** 强阻却，但本句没有明确“任一普通公民必对全部法律有一人个人否决权”或具体投票步骤。前批“阻却地位强”的结论留存，本批R02Q-E02/E03限缩对象资格与**ὧν πέρι**范围，旧文件不覆盖。
+
+新开放可全文实读 **S316 Eric Solis**, “Preambular Persuasion as Proleptic Engagement: The Legislative Strategy of Plato’s Laws,” *Classical Quarterly*74(2)(2024):485–498，2025-04-23在线，Cambridge CC-BY全文HTML。读了§1–§4实质论证及部分注释，阐释法律前言提供暂时、发展中的理由，引导公民在经历中更成熟理解德性；不同于“公民已获得正式批准/否决法令权”，也不同于《政治家篇》296a被挑战的先说服条件。没有PDF页图或本人独立审稿。Bobonich1991官方仅开头/摘要不算新实读全文。
+
+本批新增[R02-Q对读正文](02-annotations/R02-q-consent-objection-and-preludes.md)、[发话者/主体矩阵](03-comparisons/R02Q-CONSENT-OBJECTION-MATRIX.md)、[真实阅读日志](05-audit/R02Q-ACCESS-LOG.md)、[六旧卡四范围勘误JSON](05-audit/R02Q-TARGETED-REVIEW.json)，source_cards315→316，R02旧27卡全部provisional不新增；更新TODO/SOURCE-REGISTER/机器可读卡。继续同一PR#41 Draft，未独审/未Russell初印核证，不启用/运行/触发Actions/CI。
+
+下一R02-R只需围绕 **Laws VI772c 的“ὧν πέρι”回指范围与772d“τὸν κωλύοντα”资格** 开展独立语言学/法学对照，检是否有直接反例；同时关注立法前言在实际法律纠错上的地位，避免把教育当投票。
