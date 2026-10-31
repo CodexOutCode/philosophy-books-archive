@@ -1,5 +1,9 @@
 # 接手说明｜当前阶段
 
+## 2026-11-01 最新断点｜AA451–454双立场已经给出作者答复，独立非循环验收仍OPEN
+
+已真实交付[AA450.35–454.19逐段连续中文自译](../02-annotations/AA450-454-TWO-STANDPOINTS-CIRCLE-CATEGORICAL-IMPERATIVE-2026.md)、[作者明确主张与独立证明分账专项](../05-audit/AA451-454-TWO-STANDPOINTS-CLAIM-VS-NONCIRCULAR-PROOF-2026.md)和[AA451–454 A1/A2异文JSON](../01-sources/THIRD-SECTION-AA451-454-EDITION-LOCI-2026.json)，同步[第三部分GIII模型](../03-comparisons/GIII-AA446-450-FREEDOM-AUTONOMY-CIRCLE-PROOF-GATES.json)与[O1旧证成门](../03-comparisons/O1-FORM-OBJECTIVITY-EDITION-PRESSURE.json)。**非常重要的阶段性纠错**：原先“AA450只是提出双立场方案”仅适用于**AA450的当页断点**；到了**AA453.03–15康德已经明确宣告循环嫌疑被消除**，而**AA454.06–19明说定言命令如何可能，并以纯粹知性意志作为受感性影响意志的最高条件解释先天综合‘应当’**。这是作者真实论证成果，不是仅有提案；但作者宣告解除≠独立审稿已证明其非循环。待审核心是AA453.31–454.05知性世界对感性世界的**根据性**是否足以赋予自律普遍规范优先性。亲眼查看1903学院版印451/452/453/454四张PDF零基69–72图，**仅D3_AA1903**；1785/1786历史原印p106–112仍未见图，异文仅Orr D1；AA453.01 `das`为1903后期编辑插入，不是1786增字，p110.04/06–07的`seiner/ihrer`与`gehörig`句法差异已记录。**接下来直接读AA454.20–455（道德愿望案例）及AA455–457，然后AA459–461解释限度**；不重复规划、不合并PR38、不触发Actions/CI。旧V主九项A2 8/9、A1 0/9，旧X11、T3上轮9，哲学独审0/7均不改。
+
 ## 2026-10-31 最新断点｜第三部分AA446–450全文候选、实践自由脚注与AA450显性循环
 
 **直接从[本轮AA446–450连续译稿](../02-annotations/AA446-450-FREEDOM-AUTONOMY-IDEA-CIRCLE-VERSIONED-CHINESE-2026.md)及[原典哲学专项](../05-audit/AA446-450-FREEDOM-PRACTICAL-IDEA-FOOTNOTE-EXPLICIT-CIRCLE-2026.md)继续，不要重复规划。** 真正实证AA1903原印446–450五页截图PDF零基64/65/66/67/68、印页446/447/448/449/450，属于**D3_AA1903_ONLY**，1785/1786 Hartknoch原印p99–105没有图证、只Orr D1。新[第三部分校勘JSON](../01-sources/THIRD-SECTION-AA446-450-EDITION-LOCI-2026.json)隔离9项事件（重点A1/A2都不含后来AA448`gehörig`）；[GIII证明门JSON](../03-comparisons/GIII-AA446-450-FREEDOM-AUTONOMY-CIRCLE-PROOF-GATES.json)9节点6关系4测试，禁止从自由理念I自动推出理论自由T/客观规范效力J。AA447“自由意志与受道德法则约束意志同一”只是作者概念关联；AA448脚注明确**不承担自由在理论上的证明**；AA449没有先行利益不等于主体不需解释对道德法则的关切；AA450.18–29**自提循环疑虑**，AA450.30–34**仅提出另一个立场候选**。**下次直接做AA451–453**逐句原文/1785分版与AA1903图核，审视两立场是否真正避免不正当循环；再进AA461解释限度。原V9/A2 8/9/A1 0/9、第二部分X11、哲学独审0/7，PR38 Draft不merge/Ready、不触发Actions/CI。
@@ -8,7 +12,7 @@
 
 这轮**真实新增**：[AA4:441.25–445.15连续候选中文版](../02-annotations/AA441-445-HETERONOMY-TAXONOMY-SECOND-SECTION-CLOSE-VERSIONED-2026.md)、[四种他律系统和原印p94异文专项](../05-audit/AA441-445-FOUR-HETERONOMY-SYSTEMS-ORIGINAL-P94-SECOND-SECTION-GATE-2026.md)、[X旁支JSON](../01-sources/ADJACENT-SECOND-SECTION-EDITION-LOCI-2026.json)新增7组共11组、[O1机器模型](../03-comparisons/O1-FORM-OBJECTIVITY-EDITION-PRESSURE.json)加入四种候选和缺桥。A1 1785原印p94.17–20的数字转录`an Vollkommenheit überhaupt nimmt (deren Existenz...)`与A2/AA`Verstandes und der Vernunft, die ... an einem Objecte sich mit Wohlgefallen üben`存在整段语法改变；**初版语法仍有歧义，译稿只作并列候选，不假冒正式终译**。另p90.6 `dem/den`、p91.14 `treibt/bleibt`、p93.24`Es/Er`、p93.01 AA编辑`weil er`等均已分级登记；早印p90–96两侧**只D1，没有看过原图**。第二部分末AA444.35–445.15明确说**未证明自律必然为真**，故R-B2/G2的`J`仍OPEN、独立哲学0/7不变。先前连续稿到AA441.24已接完第二部分，下一条直接开始AA446的第三部分自由论证；勿重复改计划。V主9（1786 D3 8/9、1785 0/9）、U01案例10E/4A/5U、PR#38 Draft、不merge/Ready、不Actions/CI均不变。
 
-## ## 2026-10-31 补充视觉证据｜AA1903印439–441真截图见证，早期作者原印仍缺
+## 2026-10-31 补充视觉证据｜AA1903印439–441真截图见证，早期作者原印仍缺
 
 [AA1903原印439/440/441图像目视审计](../05-audit/AA1903-PRINT439-441-VISUAL-CHECK-MIT-BEGRIFFEN-2026.md)：从公开[1903学院版PDF](https://upload.wikimedia.org/wikipedia/commons/7/7e/Immanuel_Kant%27s_gesammelte_Schriften._Band_4_-_Grundlegung_zur_Metaphysik_der_Sitten.pdf)截图PDF**零基57/58/59**，图上纸印页码分别**439/440/441**。真正目视p440的`mit begriffen`、同页既“综合效力不可仅分析证成”又“自律唯一原则可分析说明”、p441他律中`indem er`、理性表象及促进他人幸福段。**新D3只给1903 AA编辑印本，不给Hartknoch1785/1786**；X87/88仍D1，原作者异文9项A2 D3=8/9与A1=0/9不变，V008仍p80未见。关联[中文稿](../02-annotations/AA439-441-DIGNITY-AUTONOMY-HETERONOMY-VERSIONED-CHINESE-2026.md)及[专项哲学审计](../05-audit/AA440-441-ANALYTIC-ID-SYNTHETIC-BINDING-HETERONOMY-2026.md)。主AA393–400、哲学独审0/7、PR38 Draft和禁CI维持。
 
