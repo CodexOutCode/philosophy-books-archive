@@ -2709,6 +2709,86 @@
         "KCPR-070"
       ],
       "revision_trigger": "独立构造非因果事件经验模型，核 A/B 原印图像，审计 N3-EX 的非循环性。"
+    },
+    {
+      "id": "P-D39-01",
+      "kind": "PREMISE",
+      "label": "康德 A204–205/B249–250 明确从因果性转向行动、力量、实体，并自提推得持存主体的错误循环风险",
+      "version": "A+B",
+      "anchors": [
+        "A204–205; AA III 176:19–177:04"
+      ],
+      "status": "transcription_checked",
+      "evidence_type": "T",
+      "rationale": "原典转录事实与研究者的循环风险测试分开；不可把经验判据当作无前提先天证明。",
+      "source_refs": [
+        "KCPR-071"
+      ],
+      "revision_trigger": "D40 独立回核第一类比证明，检查 C39-DEP 与原版印影。"
+    },
+    {
+      "id": "P-D39-02",
+      "kind": "PREMISE",
+      "label": "行动可成为实体性的经验判据；A205–206/B250–251 的论证使用此前的因果原则与持存基底",
+      "version": "A+B",
+      "anchors": [
+        "A205–206; AA III 177:04–22"
+      ],
+      "status": "transcription_checked",
+      "evidence_type": "T",
+      "rationale": "原典转录事实与研究者的循环风险测试分开；不可把经验判据当作无前提先天证明。",
+      "source_refs": [
+        "KCPR-071"
+      ],
+      "revision_trigger": "D40 独立回核第一类比证明，检查 C39-DEP 与原版印影。"
+    },
+    {
+      "id": "P-D39-03",
+      "kind": "PREMISE",
+      "label": "A206–207/B252–253：具体实际力量须经验认识，但变化的一般时间形式可先天地审议",
+      "version": "A+B",
+      "anchors": [
+        "AA III 178:03–14; A206–207"
+      ],
+      "status": "transcription_checked",
+      "evidence_type": "T",
+      "rationale": "原典转录事实与研究者的循环风险测试分开；不可把经验判据当作无前提先天证明。",
+      "source_refs": [
+        "KCPR-071"
+      ],
+      "revision_trigger": "D40 独立回核第一类比证明，检查 C39-DEP 与原版印影。"
+    },
+    {
+      "id": "O-D39-01",
+      "kind": "OBJECTION",
+      "label": "CM39-C1/C2：若从行动证明持存又以持存证明因果，何时构成坏循环，何时只是已证前提的合法应用？",
+      "version": "researcher",
+      "anchors": [
+        "D39 §2; AA III 176:30–177:15"
+      ],
+      "status": "open",
+      "evidence_type": "I",
+      "rationale": "原典转录事实与研究者的循环风险测试分开；不可把经验判据当作无前提先天证明。",
+      "source_refs": [
+        "KCPR-071"
+      ],
+      "revision_trigger": "D40 独立回核第一类比证明，检查 C39-DEP 与原版印影。"
+    },
+    {
+      "id": "Q-D39-01",
+      "kind": "OPEN_QUESTION",
+      "label": "C39-DEP：第一类比的独立持存许可证与第二类比的因果许可证之间的具体依赖方向如何证明？",
+      "version": "A+B+researcher",
+      "anchors": [
+        "D39 §2–4; B224–232/B249–251"
+      ],
+      "status": "open",
+      "evidence_type": "I",
+      "rationale": "原典转录事实与研究者的循环风险测试分开；不可把经验判据当作无前提先天证明。",
+      "source_refs": [
+        "KCPR-071"
+      ],
+      "revision_trigger": "D40 独立回核第一类比证明，检查 C39-DEP 与原版印影。"
     }
   ],
   "edges": [
@@ -5393,6 +5473,90 @@
         "任意客观时间排序自动是因果规则"
       ],
       "revision_trigger": "独立学术评审与原印版页图核验。"
+    },
+    {
+      "id": "I-D39-E01",
+      "from": "P-D39-01",
+      "to": "O-D39-01",
+      "relation": "SUPPORTS",
+      "status": "open",
+      "version_scope": "A+B+researcher",
+      "anchor": "AA III 176–179; A204–208",
+      "warrant": "只证明有文本支持的概念关系或未决依赖问题，不将经验层反向当作先天演绎的独立依据。",
+      "alternatives": [
+        "将实体经验判据错当持存先天原理的独立证明"
+      ],
+      "revision_trigger": "D40 单独审查第一类比，独立复核 A/B 页图。"
+    },
+    {
+      "id": "I-D39-E02",
+      "from": "P-D39-02",
+      "to": "O-D39-01",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "A+B+researcher",
+      "anchor": "AA III 176–179; A204–208",
+      "warrant": "只证明有文本支持的概念关系或未决依赖问题，不将经验层反向当作先天演绎的独立依据。",
+      "alternatives": [
+        "将实体经验判据错当持存先天原理的独立证明"
+      ],
+      "revision_trigger": "D40 单独审查第一类比，独立复核 A/B 页图。"
+    },
+    {
+      "id": "I-D39-E03",
+      "from": "O-D39-01",
+      "to": "Q-D39-01",
+      "relation": "SUPPORTS",
+      "status": "open",
+      "version_scope": "A+B+researcher",
+      "anchor": "AA III 176–179; A204–208",
+      "warrant": "只证明有文本支持的概念关系或未决依赖问题，不将经验层反向当作先天演绎的独立依据。",
+      "alternatives": [
+        "将实体经验判据错当持存先天原理的独立证明"
+      ],
+      "revision_trigger": "D40 单独审查第一类比，独立复核 A/B 页图。"
+    },
+    {
+      "id": "I-D39-E04",
+      "from": "Q-D39-01",
+      "to": "Q-D36-01",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "A+B+researcher",
+      "anchor": "AA III 176–179; A204–208",
+      "warrant": "只证明有文本支持的概念关系或未决依赖问题，不将经验层反向当作先天演绎的独立依据。",
+      "alternatives": [
+        "将实体经验判据错当持存先天原理的独立证明"
+      ],
+      "revision_trigger": "D40 单独审查第一类比，独立复核 A/B 页图。"
+    },
+    {
+      "id": "I-D39-E05",
+      "from": "P-D39-03",
+      "to": "Q-D35-01",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "A+B+researcher",
+      "anchor": "AA III 176–179; A204–208",
+      "warrant": "只证明有文本支持的概念关系或未决依赖问题，不将经验层反向当作先天演绎的独立依据。",
+      "alternatives": [
+        "将实体经验判据错当持存先天原理的独立证明"
+      ],
+      "revision_trigger": "D40 单独审查第一类比，独立复核 A/B 页图。"
+    },
+    {
+      "id": "I-D39-E06",
+      "from": "P-D39-02",
+      "to": "Q-D39-01",
+      "relation": "DEPENDS_ON",
+      "status": "open",
+      "version_scope": "A+B+researcher",
+      "anchor": "AA III 176–179; A204–208",
+      "warrant": "只证明有文本支持的概念关系或未决依赖问题，不将经验层反向当作先天演绎的独立依据。",
+      "alternatives": [
+        "将实体经验判据错当持存先天原理的独立证明"
+      ],
+      "revision_trigger": "D40 单独审查第一类比，独立复核 A/B 页图。"
     }
   ]
 }
