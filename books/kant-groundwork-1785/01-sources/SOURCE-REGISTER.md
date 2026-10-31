@@ -48,6 +48,10 @@
 - **1786 p80候选已有定位但无影像**：[Paderborn1786馆藏](https://digital.ub.uni-paderborn.de/eab/content/titleinfo/8074371)，[IIIF manifest](https://digital.ub.uni-paderborn.de/i3f/v20/8074371/manifest) Section II序列所推出Canvas`8079002`；单页PDF/JPG/zoom均访问失败，分章PDF超抓取限额；不得写成D3已见。
 - **新中文正文研究产物不是新的外部原印**：[AA4:436.08–437.04连续中文自译及脚注](../02-annotations/AA436-437-V008-THREE-FORMULAE-VERSIONED-CHINESE-CONTINUOUS-2026.md)以[AA436–437电子版](https://korpora.org/kant/aa04/436.html)和[Orr1785印p80 D1](https://groundlaying.appspot.com/html/gms1785_table.html)为底，同时用[Orr异文说明#113–115](https://groundlaying.appspot.com/html/diffNotes.html)控制V008的版别状态。全样本V008两侧D3仍未核。
 
+## 2026-10-31 新视觉源K-PRI-46｜1903学院版原印439/440/441实见（非1785/1786）
+
+- [Wikimedia Commons 1903《Kant's gesammelte Schriften》Band IV 原印扫描PDF](https://upload.wikimedia.org/wikipedia/commons/7/7e/Immanuel_Kant%27s_gesammelte_Schriften._Band_4_-_Grundlegung_zur_Metaphysik_der_Sitten.pdf) **PDF零基57→纸印439、58→纸印440、59→纸印441，三张已真正截图目视**，189?（不做无依据PDF页数统计）。纸印440的`mit begriffen`和`synthetischer Satz`及另句“可通过分析说明自律唯一原则”均实核；纸印441核他律句中的`indem er`及理性表象/促进他人幸福例。图证细节：[AA1903第439–441页视觉核验](../05-audit/AA1903-PRINT439-441-VISUAL-CHECK-MIT-BEGRIFFEN-2026.md)。**证据等级D3仅限AA1903编辑版**；1785/1786原印p87–89并未见，不得据此将作者两版的第87–88印页X类差异升D3。
+
 ## 主原典与版本定位
 
 ### K-PRI-01｜学院版第四卷目录与可读转录
