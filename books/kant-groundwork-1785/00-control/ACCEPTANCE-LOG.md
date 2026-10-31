@@ -1,5 +1,9 @@
 # 验收与修订日志
 
+## 2026-10-31 交付验收：AA437–439连续中文与连接词D1新异文（非图证）
+
+交付了[AA437.05–439.34新完整候选译稿](../02-annotations/AA437-439-GOOD-WILL-TO-KINGDOM-AUTONOMY-DUTY-VERSIONED-2026.md)、[AA438–439论证/异文审计](../05-audit/AA438-439-DENN-DEM-KINGDOM-PERMISSIBILITY-VALIDITY-AUDIT-2026.md)、[独立p83.23 X类D1机器登记](../01-sources/ADJACENT-SECOND-SECTION-EDITION-LOCI-2026.json)，并给[既存P002机器模型](../03-comparisons/KG-P002-BK3-VALUATION-COMPARISON.json)增加AA439许可/客观约束/实际动机价值的跨部分注释，旧案例与规模未变；[AA436–437稿](../02-annotations/AA436-437-V008-THREE-FORMULAE-VERSIONED-CHINESE-CONTINUOUS-2026.md)已回校`Eingang verschaffen`。实际原典：AA437–439德文网页+D1的Orr1785 p81–85+diff#117。**没有任何新原印D3、没有自称已经证明康德道德原则客观有效、没有独立审稿签名**；p80/p83原印均受馆藏工具网络/大小限制。作者侧结构/状态检查须在本次末尾核验，GitHub CI/Actions均禁止。V主ID9、A2 8/9、A1 0/9、独立哲学0/7、PR38 Draft不合并。
+
 ## 2026-10-31 V008翻译实物交付及0-D3访问失败审计
 
 真正的新交付：[连续中文自译AA4:436.08–437.04和原印p80脚注](../02-annotations/AA436-437-V008-THREE-FORMULAE-VERSIONED-CHINESE-CONTINUOUS-2026.md)、[O1–V008 JSON七段译文映射](../03-comparisons/O1-MAXIME-V008-BIONDI-STEELMAN.json)，并回链[旧V008实证报告](../05-audit/V008-AA436-PRINT80-TWO-DIFFERENT-EDITION-EVENTS-2026.md)、异文政策、来源登记。译文不仅概述三式，还写出**AA436.29–437.04一般严格判准优先与三式说明用途**，另把1785原印p80脚注的自然目的论理论理念/道德实践理念译出、标D1。新候选原件目录[Ghent University 1785（Google Books f3MPAAAAQAAJ）](https://books.google.com/books?id=f3MPAAAAQAAJ)确列书目，但目标印页p80图像不可取得，**绝不计D3**；Paderborn二版p80单图接口及分章PDF亦失败，V008`facsimile_1785/1786`维持`not_checked`。保留原V001–009九条主ID、第二版D3 8/9、初版D3 0/9、独立哲学0/7、首轮AA393–400分母与PR38 Draft；未运行Actions/CI。
