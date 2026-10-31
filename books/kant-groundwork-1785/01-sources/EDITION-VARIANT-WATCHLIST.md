@@ -1,5 +1,9 @@
 # 《奠基》1785 / 1786 / 1903 异文研究清单 v0.2
 
+## AA441–445校勘新收获｜初版印p94.17–20整段句法异文，比普通拼写差异更关键
+
+[新连续中文版](../02-annotations/AA441-445-HETERONOMY-TAXONOMY-SECOND-SECTION-CLOSE-VERSIONED-2026.md)与[实质版别审计](../05-audit/AA441-445-FOUR-HETERONOMY-SYSTEMS-ORIGINAL-P94-SECOND-SECTION-GATE-2026.md)确认为**两种早期版数字转录D1**：印p94.17–20初版`an Vollkommenheit überhaupt nimmt (deren Existenz ...)`讨论一般完善性及其存在根据，二版`die nach der besonderen Einrichtung ihrer Natur an einem Objecte sich mit Wohlgefallen üben`强调知性理性按自然构造从对象获得满足。异文对句法和汉译有明显影响，**A1读法语法指称尚存疑，不假造流利终译**。另印p90.6 `dem/den Willen Gottes`、p91.14 `treibt/bleibt`影响局部表达；p91.17/26 `sondern/ondern`与`man/mau`疑似第二版排印错误；p93.1的`weil er`仅为1786v编辑改字（A1/A2两版均`weil`），p93.24 `Es/Er mag`是另一项作者版间代词差别。[第二部分X类证据表](ADJACENT-SECOND-SECTION-EDITION-LOCI-2026.json)新增7项、总11项，**不增加原九条V异文编号**；所有新增X均D1、A1/A2原印p90–96未目视，历史A2原V项目D3仍8/9、A1仍0/9。
+
 ## ## 2026-10-31 AA440–441双版第87–88印页新邻接异文（仍D1）
 
 [Orr分版比较#120–124](https://groundlaying.appspot.com/html/diffNotes.html)显示：**p87.17**初版`an ihr`、二版`an sie`（AA440自律命令对所有理性意志的约束句）；**p88.13–14**初版`wenn er über sich selbst hinausgeht, und in der Beschaffenheit`，二版新增`indem er`并省略`und`（AA441他律定义的**联合句法修改**）；p88.22/24初版`anders`与二版`anderes`（假言/定言对比中的形态调整）。已存入[独立X类机读证据表](ADJACENT-SECOND-SECTION-EDITION-LOCI-2026.json)，总计X类4条；**不增V010、不提升1785/1786 D3**。新的[AA439.35–441.24连续中文稿](../02-annotations/AA439-441-DIGNITY-AUTONOMY-HETERONOMY-VERSIONED-CHINESE-2026.md)有版别译注，哲学影响见[分析/综合论证门审计](../05-audit/AA440-441-ANALYTIC-ID-SYNTHETIC-BINDING-HETERONOMY-2026.md)。原V主9条A2单侧D3仍8/9，A1仍0/9。
