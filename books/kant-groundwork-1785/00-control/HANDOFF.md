@@ -1,5 +1,14 @@
 # 接手说明｜当前阶段
 
+## 2026-10-31 当前接力｜Wood2008印41–42与Kahn2026注53第一次直接原文对接
+
+- **本轮新核真正的一手直接交锋**：[Wood《Kantian Ethics》作者原书2008印41–42、第三方Cambridge排印PDF](https://circuitdebater.org/w/images/4/49/Allen_W._Wood_-_Kantian_Ethics_%282007%29.pdf)本次实际网页截图PDF零基60–61=印41–42；Wood印41承认`PRINCIPLE_CONSTRAINTS_ON_PERMISSIBLE_MEANS`真实存在，§5将AA393–402的善良意志/严义W解释为普通理性认识向普遍法则过渡的**预备性策略**，并在印42明确说二者不是康德伦理整个体系特别基础/中心的东西。[Kahn2026 Wiley正式开放全文§3第254–258行、**注53**](https://onlinelibrary.wiley.com/doi/full/10.1111/phin.70036)**直接写“Wood (2008, 42)”并以两点反对**：价值是善良意志的一个方面、二者具有基础性地位。这是真实的**学者本人引用并正面回应**，不再是假设Kahn与Wood只有我们编排的虚拟争论；**反驳靶子是体系中心性，不等于Kahn专门反驳Wood印26–27自约束必要条件**。Kahn同文注6也肯定Wood2008第2章某些批评回驳。
+- **全新的逻辑审计**：同一U01中`N_C(g,m)`：法则作为构成同一次受意愿`MAX_WUNIT_U01`准则的真实规范必要（**TRUE_STIPULATED**）；`N_B(g,a)`：不受该法则约束时是否仍产生**外显**友访a（**UNDETERMINED**）；`N_X(g,a)`：实际实行理性**自我约束**（**UNDETERMINED**）。**`N_C⊬N_B`、`N_B⊬N_C`、`N_B⊬N_X`**；形式化仅作者研究模型非康德/学者原用定理。**Wood印41自己承认许可约束，不得说他排除真实法律限制；Wood印26需要实际自我约束，不得说Kahn只要准则写法则就证明Wood式严格W。**外显行为与完整受意愿准则身份不自动同一。
+- **实质新提交**：[Wood2008印41–42↔Kahn2026注53一手引用链/两种必要性报告](../05-audit/BK3-WOOD2008-P41-42-KAHN2026-DIRECT-REPLY-TWO-NECESSITIES-2026.md)、P002论文**§二十七**、SOURCE-REGISTER新**K-SEC-77**、[原JSON v1.11](../03-comparisons/BK3-COUNTERFACTUAL-BASING-EVIDENCE-PROTOCOL-2026.json)新增三谓词与13错误推论拦截、原位离线校验器、TODO/验收同步。保留旧E10/A4/U5、U01身份和所有旧OPEN状态，**独立哲学7项0/7**。
+- **下一自然论证任务**：用AA4:399–400的`Prinzip des Wollens/Bestimmungsgrund`判断Kahn的**规范准则必要**能否严格算**整个可做可不做的正面行动**的义务根据，Wood的“外显行为反事实必要”能否当作**每一项严格W的必要条件**；需同时写`ACTION_AS_WILLED`与`OUTWARD_TOKEN`的替代判据，杜绝预设结论。可另核Wood§5是否有后出2014修订实文，但**Wood2014 §1.5仍未读**。不拿未读书页、网络摘要或编辑模型冒充历史定论。
+- **红线**：AA4:393–400首批范围不扩，1785首版/V008两版D3未见；PR#38 Draft未合并，不运行GitHub Actions/CI。
+
+
 ## 2026-10-31 当前接力｜Wood《Kantian Ethics》一手原作的必要自我约束；P002第26节
 
 - **真正脱离Ripstein二级书评，读到了Wood自己直接的论证**：合法打开[Wood另一部Cambridge作者原著《Kantian Ethics》第2章印24–42之第三方排印PDF](https://circuitdebater.org/w/images/4/49/Allen_W._Wood_-_Kantian_Ethics_%282007%29.pdf)，本轮实际连续核读印**25–34**并网页截图目视印**24/26/27/28/30/33/34**。**不是2014 OUP《The Free Development of Each》§1.5，后者印21起全文依然缺；不把两本作品的学说/措辞认作逐字再版**。[Cambridge版权页](https://assets.cambridge.org/97805216/71149/frontmatter/9780521671149_frontmatter.pdf)©/首次出版2008，而Cambridge部分网页索引印2007，记**年份元数据冲突**，不凭PDF文件名定年。不复制上传版权书。
