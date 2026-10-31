@@ -1,5 +1,9 @@
 # 康德《道德形而上学奠基》原典研究
 
+## 2026-11-01 原典中文译稿实际里程碑｜第一部分AA393–405可连续阅读
+
+**第一部分已形成AA393.01–405.35四份连续中文候选工作稿**：[从开篇到第一部分结尾的总入口](02-annotations/pilot/KG-FIRST-PART-AA393-405-CONTIGUOUS-READING-INDEX-2026.md)。新增[开篇393–394](02-annotations/pilot/KG-P000-AA393-394-GOOD-WILL-OPENING-CHINESE-2026.md)、[P002 397–401正文与双脚注](02-annotations/pilot/KG-P002-AA397-401-CONTIGUOUS-CHINESE-DRAFT-2026.md)、[第一部分收尾402–405](02-annotations/pilot/KG-P002-AA402-405-UNIVERSAL-LAW-FIRST-SECTION-CLOSE-CHINESE-2026.md)，并衔接原有[394–397的P001连续稿](02-annotations/pilot/KG-P001-AA394-397-CONTIGUOUS-CHINESE-DRAFT-2026.md)。原有顶部“规划与底本核验阶段”的短状态**不代表项目完全没有正文**；本里程碑只表示文本候选连续，不意味已获得1785/1786并排原印认证或哲学独审通过。第二部分仍缺AA406–436完整连续稿；第三部分已有[AA446–463完整候选](02-annotations/THIRD-SECTION-AA446-463-CONTIGUOUS-READING-INDEX-2026.md)。
+
 状态：规划与底本核验阶段；AA 4:393–400 两个微样本为待审工作稿。尚未启动全书系统逐章译本及完成正式独立审查；已有AA4:393–400试验稿及AA4:394–397、436–441若干连续中文候选稿，均不冒称原印双版定稿。
 
 ## 当前入口
