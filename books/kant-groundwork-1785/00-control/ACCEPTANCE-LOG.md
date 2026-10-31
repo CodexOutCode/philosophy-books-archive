@@ -1,5 +1,9 @@
 # 验收与修订日志
 
+## 2026-10-31 验收增量｜4个新1786原印D3，校验器状态同步
+
+新增[逐页实读报告](../05-audit/KG-1786-A2-FOUR-VARIANTS-PRINT-P2-P6-P7-P11-2026.md)，覆盖1786原印p2(新增V001)、p6(V007)、p7(V006)、p11(V002)，真实印页号与PDF零基页码相等，单侧原版Fraktur短语已目视。已将[作者异文表](../01-sources/variant-register.json)更至schema 0.4，A2=8/9、A1=0/9；[离线数据校验器](../05-audit/validate_variant_register.py)与[说明](../05-audit/VARIANT-CHECK.md)一同升级，避免原校验器“仅4项允许”的硬编码误报。作者侧JS直接比对登记中的9项、8项页码、每条短语/单侧scope、A1与独立编辑状态、校验器版本与[连续中文稿](../02-annotations/pilot/KG-P001-AA394-397-CONTIGUOUS-CHINESE-DRAFT-2026.md)的新增译句，**0异常**；未运行完整Python脚本、未执行Actions/CI。A1目标页图仍不可读取、双版D3=FALSE、V008 A2页80仍未检查、哲学独审0/7。其他项目路径没有编辑，PR38 Draft未merge。
+
 ## 2026-10-31 增量实交付｜KG-P001自然目的论辩证功能＋连续翻译正文
 
 已提交两份新实物：[(1)AA394–397原典＋Kleingeld2025§V竞争性解读及逻辑反模型](../05-audit/P001-AA394-397-TELEOLOGY-OBJECTION-REPLY-KLEINGELD-2025-2026.md)；[(2)AA394.32–397.10完整连续中文候选工作稿](../02-annotations/pilot/KG-P001-AA394-397-CONTIGUOUS-CHINESE-DRAFT-2026.md)，填补原本只节译的AA395.08–396.13，标明翻译范围不等于首轮全书完成。已修改[P001知识图JSON](../04-visuals/pilot/KG-P001-argument-network.json)只增加5节点辩证角色注释，节点8/8、边6/6、无悬空，图SVG无新增箭头；作者侧JS核对6块译文、3逻辑模型。网页BSB IIIF v2/v3及IA PDF仍不可读1785原页，未制造D3。**验收门**：作者侧文本和结构检查已做、双版原印A1×A2 D3未过、H1/H2未完成形式/哲学独证、独立哲学0/7、未执行完整checkout Python与GitHub CI、PR38保持Draft不合并。
