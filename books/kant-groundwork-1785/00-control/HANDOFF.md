@@ -1,5 +1,14 @@
 # 接手说明｜当前阶段
 
+## 2026-10-31 重要接力｜首次原印D3：1786第二版p12–16已目视，1785初版仍缺页图
+
+- **本批首次取得真正原印，而非现代数字转录或历史书目**：[UB Paderborn原书书目](https://digital.ub.uni-paderborn.de/eab/content/titleinfo/8074371)确认为1786 Riga Hartknoch **`Zweyte Auflage`**。本轮实际在[馆方第一节25页影像PDF](https://digital.ub.uni-paderborn.de/download/pdf/8078921.pdf)中用网页PDF截图**亲眼检查零基第12、13、14、15、16页=书原印第12、13、14、15、16页**，真实Fraktur纸张及脚注图像存在，**`1786_SECOND_EDITION_ORIGINAL_PRINT_P12_16_D3=VERIFIED`**。不是1903学院版，**不说整卷逐页校过**。AA401第16页仅跨段旁证；原AA393–400主卡不扩。
+- **直接页图带来的新句法证据**：书印p13下半第二命题`Der zweyte Satz`；p14上半`Princip a priori/formell`与`Triebfeder a posteriori/materiell`，明确`wenn eine Handlung aus Pflicht geschieht`的形式前件和`alles materielle Princip entzogen`；**p14页末关于法则敬重对象的句子被截断**，p15页首用`bey der Wahl ganz ausschließt`收尾；**之后p15另起`Nun soll eine Handlung aus Pflicht ... ganz absondern`**，故AA400.25–29敬重对象论和29–33从义务行动决定根据**两个范围不能合成一个充分性句子**。p15下端原印`Maxime ist das subjective Princip des Wollens`及客观`praktisches Gesetz`脚注已经亲眼看到；p16敬重法则对主体的效果脚注同样可见。
+- **1785初版严格缺口不能假报完成**：[BSB/MDZ `bsb10926990`](https://www.digitale-sammlungen.de/en/details/bsb10926990)已确认为**1785原书馆藏**（Warda90、VD18 `14482908`、152扫描、签号`Res/Ph.pr.705`），但**工具侧MDZ影像加载失败**，尚未亲眼看到1785年对应p13–16页。别用1786第二版页图冒充初版、别用Google图书目录冒充初版影像。**`1785_FIRST_EDITION_PAGES_D3=NOT_VISUALLY_CHECKED`、`DUAL_A_B_COLLATED=FALSE`**；下一轮可集中争取可读1785首印图片接口并真正做小样对勘。
+- **哲学目标不因图证而冒然闭桥**：真实原书稳定了AA400两句法层次，但`H_STRICT_ENTIRE_ACTION/H_INTEGRATED_PRIORITY`谁满足其意义仍OPEN。U01仍`F_POSITIVE_SELECTOR=TRUE`、`LIVE_LAW_GATE=TRUE`，Wood`N_B/N_X`未决。图证验收≠哲学独立验收，**仍0/7**。
+- **实交付**：[1786第二版印页12–16独立图证审计](../05-audit/BK3-1786-SECOND-EDITION-PRINT12-16-IMAGE-SYNTAX-AA399-401-2026.md)、P002 **§30**、[同U01研究模型v1.14](../03-comparisons/BK3-COUNTERFACTUAL-BASING-EVIDENCE-PROTOCOL-2026.json)与离线校验器、SOURCE-REGISTER **K-PRI-41/K-PRI-42**、TODO/ACCEPTANCE交接。旧10E/4A/5U全保留，PR38 Draft未合并，不运行Github Actions/CI。
+
+
 ## 2026-10-31 最新接力｜AA400主观准则脚注与友情正面选择的真正冲突
 
 - **原典本轮推进不再只是引用AA400强词**：[AA4:399.35–37](https://korpora.org/kant/aa04/399.html)第二命题仅对**已经从义务行动**把特殊W归于决定它的`Maxime`；[AA4:400.01–16](https://korpora.org/kant/aa04/400.html)形式先天意愿原则对后天质料`Triebfeder`的排斥，具明确`wenn Handlung aus Pflicht`条件前件；**本次首次将[AA4:400同页`Maxime`脚注](https://korpora.org/kant/aa04/400.html)列成主证据：`Maxime`是意愿的**主观原则**，`praktisches Gesetz`是**客观原则**，二者不能直接等同**。AA400.25–29法则能成为敬重对象的句法范围与29–33从义务行动`ganz absondern`强排除仍需分离；**不是情感存在就无W，也绝不能将真实许可门直接充作完整严义W证明**。
