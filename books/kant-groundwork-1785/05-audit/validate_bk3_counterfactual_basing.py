@@ -10,7 +10,7 @@ DATA = Path(__file__).resolve().parent.parent / "03-comparisons" / "BK3-COUNTERF
 
 def validate(d):
     s=d["scope"]
-    assert d["schema_version"] == "1.13"
+    assert d["schema_version"] == "1.14"
     assert d["research_status"] == "AUTHOR_STUDY_OPEN"
     options=d["proof_target_protocol"]["options"]
     assert {x["id"] for x in options} == {"K_DEED","K_ACTION_QUA_MAXIM","K_END_WITHIN_PLAN"}
@@ -26,6 +26,41 @@ def validate(d):
     assert s["github_actions_ci_executed"] is False
     assert s["independent_philosophical_proofs_passed"] == 0
     assert s["proof_obligations_total"] == 7
+
+    original=d["original_1786_print_visual_audit"]
+    assert original["status"]=="1786_SECOND_EDITION_PRINT12_16_VISUAL_DIRECT_1785_FIRST_EDITION_PAGES_NOT_VERIFIED"
+    assert original["unit"]=="WUNIT_U01"==d["gw_value_transmission_audit"]["target_action_unit_id"]
+    assert original["maxim"]=="MAX_WUNIT_U01"==d["gw_value_transmission_audit"]["target_actual_maxim_id"]
+    assert original["main_pilot"]=="AA4:393-400" and original["cross_AA401_only"] is True
+    second=original["edition1786"]
+    assert second["issued"]=="Riga Johann Friedrich Hartknoch 1786 Zweyte Auflage"
+    assert second["book_record"]=="https://digital.ub.uni-paderborn.de/eab/content/titleinfo/8074371"
+    assert second["first_section_pdf"]=="https://digital.ub.uni-paderborn.de/download/pdf/8078921.pdf"
+    assert second["pdf_page_count"]==25
+    assert second["original_print_pages_directly_viewed"]==[12,13,14,15,16]
+    assert second["pdf_zero_pages_directly_screenshotted"]==[12,13,14,15,16]
+    assert second["selected_pages_witness_tier"]=="1786_SECOND_EDITION_ORIGINAL_PRINT_DIRECT_PAGE_IMAGES"
+    assert second["complete_1786_book_collated"] is False
+    first=original["edition1785"]
+    assert first["id"]=="bsb10926990"
+    assert first["catalog_year"]==1785
+    assert first["catalog_vd18"]=="14482908"
+    assert first["matching_original_print_page_images_seen"] is False
+    assert first["accessible_catalog_only_not_same_as_facsimile_visual"] is True
+    assert first["two_original_editions_side_by_side_completed"] is False
+    pages=original["print_page_anchors"]
+    assert len(pages)==5 and [x["page"] for x in pages]==[12,13,14,15,16]
+    assert pages[2]["seen"]=="IF_FROM_DUTY_FORMAL_GROUND_MATERIAL_WITHDRAWN_THIRD_PROPOSITION_P14_END_INCOMPLETE_RESPECT_SENTENCE"
+    assert "MAXIME_SUBJECTIVE_NOTE" in pages[3]["seen"]
+    syn=original["verified_syntax"]
+    assert all(v is True for k,v in syn.items() if k not in ["first_1785_corresponding_pages_visual","historic_Kant_W_verdict"])
+    assert syn["first_1785_corresponding_pages_visual"] is False
+    assert syn["historic_Kant_W_verdict"]=="OPEN"
+    assert len(original["forbidden_inferences"])==10
+    assert {z["id"] for z in original["forbidden_inferences"]}=={f"ORIG_B{i:02}" for i in range(1,11)}
+    assert all(z["reject"] is True for z in original["forbidden_inferences"])
+    assert original["independent_philosophical_proofs_accepted"]==0
+
 
     mx=d["aa400_maxim_law_positive_selection_audit"]
     assert mx["status"]=="KANT_AA399_400_D1_TEXT_AND_KAHN2026_DIRECT_SEMANTIC_CLASH_HISTORICAL_EXEGESIS_OPEN"
@@ -663,6 +698,15 @@ def negative_tests(d):
         lambda z:z["aa400_maxim_law_positive_selection_audit"]["non_inferences"][4].update(reject=False),
         lambda z:z["aa400_maxim_law_positive_selection_audit"].update(first_1785_v008_original_edition_facsims_unchecked=False),
         lambda z:z["aa400_maxim_law_positive_selection_audit"].update(independent_philosophical_acceptance=True),
+        lambda z:z["original_1786_print_visual_audit"].update(main_pilot="AA4:393-401"),
+        lambda z:z["original_1786_print_visual_audit"]["edition1786"].update(original_print_pages_directly_viewed=[12,13,14,15]),
+        lambda z:z["original_1786_print_visual_audit"]["edition1786"].update(selected_pages_witness_tier="1785_AND_1786_FULLY_VISUALLY_COLLATED"),
+        lambda z:z["original_1786_print_visual_audit"]["edition1785"].update(matching_original_print_page_images_seen=True),
+        lambda z:z["original_1786_print_visual_audit"]["edition1785"].update(two_original_editions_side_by_side_completed=True),
+        lambda z:z["original_1786_print_visual_audit"]["verified_syntax"].update(p15_maxime_subjective_vs_law_objective_note_visible=False),
+        lambda z:z["original_1786_print_visual_audit"]["verified_syntax"].update(historic_Kant_W_verdict="KAHN_PROVEN"),
+        lambda z:z["original_1786_print_visual_audit"]["forbidden_inferences"][0].update(reject=False),
+        lambda z:z["original_1786_print_visual_audit"].update(independent_philosophical_proofs_accepted=7),
         lambda z:z["respect_necessity_and_basing_audit"]["wood_2014"].update(preview_printed_pages_checked="13-39")
     ]
     for mutate in mutations:
