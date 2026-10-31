@@ -252,3 +252,11 @@ All exact access limits and next steps: [R01-K cards](../02-annotations/R01-k-wi
 - **S258**出版商Goldie《The Reception of Locke's Politics》Vol2规范ISBN9781003552109（目录包括1705 The Rehearsal/An Essay upon Government）用于**纠正S191曾错误搭配Torre美国启蒙卷二路径**。已原位更新S191.url，旧错误链接留[修复审计](../05-audit/R01V-PROVENANCE-CORRECTIONS.md)。Routledge直接页403，未读原小册子及合集全文。
 
 所有研究卡provisional；不重复把S252/S253当不同学者，把S191/S258当两份反Locke文献。
+## R01-W（2026-10-31）｜第三同期评论真实开头与1941–47档案两条新来源链
+
+- **S259** Nature出版方 **Lindsay Birker1947 159:723–724正式书评开头实际可读**，若认可Russell把哲学界在神学与科学间，可条件地称本书重要成就；后续订阅封闭，**partial_review_real_stance**，不是第三份完整评论。
+- **S260** 早稻田Russell Research Centre §38核1945–47 Hook/Somerville/Cross/Boas/Ratner/Franciscan分专题及Berlin、Joad等，只可用来定位，不替作者编立场。
+- **S261** Stanford Hoover官方Sidney Hook馆藏 Finding Aid：90003 **Box47 Folder18**，1945Nation书评打字稿及后续1945–51通信，**目录已见/原稿未见**，PDF文本read、截图502；**S262** McMaster RA3 1832 Box16.81 1941–42 Barnes学生讲课笔记，书前身，**馆方允许复制但此次未索取或收到**。
+- **S263** 1946 John Somerville `Philosophy of Science 13(1):67–71` JSTOR书目（Waseda误记67–70），**正文JS限制**；**S264** Felix Kaufmann1947 PPR7(3)461–466 JSTOR目录；**S265** Giulio Muratore1946 Science&Society10(2)219–223 SAGE；**S266** George Boas1947 JHI8(1)117–123 DOI10.2307/2707445，均metadata-only。
+
+必须在计数时保持：Berlin/S205、Broad/S111是2位已读全篇评论家，Birker/S259为第三位仅亲读开头，余为期刊档案；R05/R06等全部继续provisional。

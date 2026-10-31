@@ -1,0 +1,115 @@
+{
+  "batch": "R01-W",
+  "date": "2026-10-31",
+  "cards_added": 8,
+  "cumulative_r01_candidate_cards": 185,
+  "total_source_cards": 266,
+  "source_ids_added": [
+    "S259",
+    "S260",
+    "S261",
+    "S262",
+    "S263",
+    "S264",
+    "S265",
+    "S266"
+  ],
+  "number_of_contemporary_full_reviewers_read": 2,
+  "number_of_additional_contemporary_reviewers_with_readable_original_evaluative_opening": 1,
+  "Lindsay_Birker_original_publisher_opening_read": true,
+  "Lindsay_Birker_full_review_read": false,
+  "Hoover_Hook_actual_typescripts_read": false,
+  "McMaster_Barnes_lecture_note_original_read": false,
+  "Basel_GM_original_folio_image_checked": false,
+  "Russell_1945_first_print_image_checked": false,
+  "third_full_1940s_reviewer_found": false,
+  "github_actions_ci_run": false,
+  "independent_review": false,
+  "claims": [
+    {
+      "id": "R01W-C01",
+      "source_ids": [
+        "S259",
+        "S205",
+        "S111"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01W-C02",
+      "source_ids": [
+        "S259",
+        "S205",
+        "S111",
+        "S01",
+        "S03"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01W-C03",
+      "source_ids": [
+        "S260",
+        "S264",
+        "S265",
+        "S266",
+        "S216"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01W-C04",
+      "source_ids": [
+        "S260"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01W-C05",
+      "source_ids": [
+        "S261",
+        "S260"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01W-C06",
+      "source_ids": [
+        "S262",
+        "S207",
+        "S209"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01W-C07",
+      "source_ids": [
+        "S260",
+        "S263"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01W-C08",
+      "source_ids": [
+        "S259",
+        "S260",
+        "S263",
+        "S264",
+        "S265",
+        "S266",
+        "S205",
+        "S111"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    }
+  ]
+}

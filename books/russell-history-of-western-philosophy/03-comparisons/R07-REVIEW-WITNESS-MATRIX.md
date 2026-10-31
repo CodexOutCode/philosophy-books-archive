@@ -40,3 +40,11 @@
 - **S216 G. Watts Cunningham**，1946年11月《Philosophical Review》55(6):694–698，JSTOR DOI 10.2307/2181652。刊物目录确认篇名/评论人/页码，XML、全文打不开，仅呈JS。**stance=null, full_read=false, peer_independent_text_evidence=false**。
 - **S104 Sabine、S105 Janzen、S106 Roberts**的完整评论正文仍不可读；这些人不得被给定正反立场。已读具体评论仍只有Berlin(S205现代官方整理全文)和Broad(S111扫描PDF文字层)，Popper1947英译仅节录。
 - R01-P已直接拿Russell对应Plato、Kant、Aquinas的转排文字和哲学家原著核Berlin/Broad评语，但这**不是第三人独立学术盲审**；见[三元矩阵](R01P-PLATO-KANT-AQUINAS-CLAIM-CROSSWALK.md)。
+
+## R01-W 2026-10-31：增加可读的第三评论家片段，不伪造第三篇全文
+
+- **S259 Lindsay Birker** *Nature* 159:723–724 (1947-05-31) review of Russell **UK Allen&Unwin 1946 916pp**：官方网页只显示开头：**若认可Russell哲学界定则视本书为重要成就**，这是第三位不同评论者的具体可见评价，`partial_stance_read=true`,`full_read=false`。网页随后仅Get access；不能推Birker全篇意见。
+- **S260 Waseda Russell Centre §38** 列1945–47 Hook、Somerville、Cross、Boas、Ratner、Mercier/Tongue/Collins/Allers、Joad等；**S264 Kaufmann1947** JSTOR目录、**S265 Muratore1946** SAGE metadata、**S266 Boas1947** PhilPapers+JSTOR目录。全部**stance=null**直到实际正文可读。
+- **S261 Hoover Hook Papers Collection90003 Box47 Folder18** 有Hook1945 Nation评论打字稿及通信；**S262 McMaster RA3 1832 Box16.81**有Russell1941–42 Barnes Foundation学生讲课笔记，作为1945书的课堂前身。馆藏目录能定位但**未核实际稿页**。
+- **S263 Somerville1946 JSTOR页67–71** vs Waseda目录67–70冲突，按出版社文献元数据暂记67–71并保留目视页码待验。
+- 现状：同时代长评实际读两位Berlin/Broad，第三位Birker只读开头；**严禁写'三篇完整1940s评论已读'或将档案馆书目当原始稿件。**

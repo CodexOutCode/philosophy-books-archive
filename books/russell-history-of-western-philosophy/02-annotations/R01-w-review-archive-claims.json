@@ -1,0 +1,142 @@
+{
+  "schema_version": "0.1",
+  "batch": "R01-W",
+  "date": "2026-10-31",
+  "status": "provisional",
+  "count": 8,
+  "claims": [
+    {
+      "id": "R01W-C01",
+      "title": "第三位同时代评论者Birker的条件性赞语已读，但全篇仍封闭",
+      "kind": "partial_contemporaneous_review_direct",
+      "source_ids": [
+        "S259",
+        "S205",
+        "S111"
+      ],
+      "location": "Lindsay Birker Nature 159 (1947)723–724 opening paragraph; publication May31",
+      "observed": "Nature官方HTML显示书评真实开篇：作者先把Russell视哲学为介乎神学科学之间的探索作为前提，若接受这一前提则认为其书颇为卓越。与Berlin1947对社会政治联系的实质批评、Broad1947技术性评估可三人分尺度讨论。",
+      "benefit": "明确得到第三个评论家的可用**具体实际立场片段**，能避免误说1947全部专家只有两人；也可说明为什么同一本书可被按教育目标或专业历史任务分开评定。",
+      "limit": "读到的开头不代表书评全篇，禁止标为third_full_review或推测Birker结语；Nature仅网页摘要，原印页图未见。",
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01W-C02",
+      "title": "Birker采用1946年英国本916页，Berlin等涉及1945美国本：版本层不可不加说明",
+      "kind": "edition_context_vs_textual_variant",
+      "source_ids": [
+        "S259",
+        "S205",
+        "S111",
+        "S01",
+        "S03"
+      ],
+      "location": "Nature 1947 review bibliographic line 916pp Allen&Unwin1946; US Simon&Schuster1945 pp895",
+      "observed": "Birker书目明确London Allen & Unwin1946 916pp，Sabine/Muratore等1945 US书目多xxiii+895pp，书本页数并非同一物理对象。版本长度和出版社不同本身不能证明哲学正文有差异。",
+      "benefit": "读者若比较Birker/ Berlin/Broad对特定章节的定位，须先按英国/美国排版分页恢复原文层级，不得把916与895当学术内容取舍的证据。",
+      "limit": "没有两版同段影像或版权页实际相对检查，可能纯属版式/页码处理；此卡只是版本来源防误判。",
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01W-C03",
+      "title": "专业史学、政治学、神学与报刊同时评此书：两位评论家不是接受史总体",
+      "kind": "sampling_frame_bias",
+      "source_ids": [
+        "S260",
+        "S264",
+        "S265",
+        "S266",
+        "S216"
+      ],
+      "location": "Waseda Russell Centre review list; JSTOR Kaufmann1947 and Boas1947; SAGE Muratore1946",
+      "observed": "Waseda列出11条1945–1947评论或专题（含1947 Franciscan Studies Mercier/Tongue/Collins/Allers分卷论述），JSTOR可独立补Kaufmann1947，SAGE可独立补Muratore1946，另有已登记Cunningham1946。现有Berlin与Broad仅为目的性已读全篇样本，不是全部评论者。",
+      "benefit": "研究总体评价应按历史分期、刊物、哲学领域和文本访问状态分层，而非据两篇褒贬计算20世纪学界对Russell的总体比例。",
+      "limit": "列表只证明有期刊文章，不能判断其它任何评论人的立场；Waseda部分页码与JSTOR不符需源头更正。",
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01W-C04",
+      "title": "Franciscan Studies 1947年按古代/天主教中世纪/现代分篇批评，是罕见的结构性对读路线",
+      "kind": "sectioned_competing_review_program",
+      "source_ids": [
+        "S260"
+      ],
+      "location": "Franciscan Studies7 1947 Mercier pp72–78, Tongue pp78–89, Collins pp193–219, Allers pp219–242",
+      "observed": "Waseda研究中心索引能确证一个跨期刊辑次的分工批评结构：Mercier导言、Tongue古代哲学、Collins中世纪天主教、Allers现代哲学。它与Russell三书大范围覆盖恰有可映射关系。",
+      "benefit": "R02柏拉图、R03现代哲学康德、R06中世纪可分别引入不同同期专业批评的独立审查，而不期待同一评论兼具所有领域能力。",
+      "limit": "四篇1947论文原文没有直接阅读，不得推它们持赞/反Russell意见；不能仅凭宗教身份假设其结论。",
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01W-C05",
+      "title": "Sidney Hook 1945书评还有打字原稿和后续通信：可以做‘评论形成史’，而不只读刊稿",
+      "kind": "review_generation_archival_source",
+      "source_ids": [
+        "S261",
+        "S260"
+      ],
+      "location": "Stanford Hoover Sidney Hook Papers 90003 Box47 Folder18 (Finding Aid printed p41)",
+      "observed": "Hoover官方索引指向1945年Nation书评原始打字稿及1945–1951年与Melvin Lasky等通信；该书评1945年12月1日刊出，时距美国1945年出版极近。",
+      "benefit": "可把“评论者公开论断”和“事前改写、事后回应”分成不同版本，再分析早期冷战/知识圈语境，而不直接用后来回忆代替1945初态。",
+      "limit": "索引页非稿件本体；档案标No online items，PDF本身截图502；没有看过Hook任何稿子、信件，不得描述其观点或修改方向。",
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01W-C06",
+      "title": "麦克马斯特1941—42讲课学生笔记提供《西方哲学史》出版前成书过程的具体原始来源",
+      "kind": "book_composition_lecture_archive",
+      "source_ids": [
+        "S262",
+        "S207",
+        "S209"
+      ],
+      "location": "Bertrand Russell Archives McMaster RA3 1832, Box16.81, Barnes Foundation 1941 Jan–1942 Dec",
+      "observed": "麦克马斯特明确列出作为本书前身的Barnes Foundation课程学生讲义笔记，且‘Copies allowed’；这个收藏与Russell1945出版社成书之间有明确机构指出的关联。",
+      "benefit": "以后可检某个哲学家的立场究竟来自1941–42课堂讲法，还是后来出版修改；这比直接由1945观点推作者一生固有偏见更有可证伪性。",
+      "limit": "现阶段**只看到馆藏描述**，未调阅或收到任何讲义；学生记录未经Russell本人逐字认可，不能冒充亲笔出版前手稿。",
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01W-C07",
+      "title": "John Somerville 1946开放信的页码在早稻田与JSTOR冲突：源头索引必须校正",
+      "kind": "bibliography_discrepancy_repair",
+      "source_ids": [
+        "S260",
+        "S263"
+      ],
+      "location": "JSTOR Philosophy of Science 13(1)(Jan1946)67–71 stable184242; Waseda 67–70",
+      "observed": "JSTOR出版社文献卡记Somerville《An Open Letter to Bertrand Russell》1946年1月5页67–71；Waseda书评列表记67–70。正确储存双方原始声明并以具体期刊页码优先，仍把正文访问标记false。",
+      "benefit": "为R07历史接受史消除一个会导致引文漏末页的实用小错，还避免把开放信自动当作普通第三人综述评论。",
+      "limit": "期刊文章正文打开是JS空壳；未查扫描页，因此准确终页仍按出版平台元数据记录、尚未视觉复核。",
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01W-C08",
+      "title": "真实初步评论与仅有书目必须使用不同样本分母",
+      "kind": "reception_evidence_levels_and_selection",
+      "source_ids": [
+        "S259",
+        "S260",
+        "S263",
+        "S264",
+        "S265",
+        "S266",
+        "S205",
+        "S111"
+      ],
+      "location": "R07 matrix and access log chronology 1945–1947",
+      "observed": "研究样本现在至少包含两个真正读过评论正文的评论家Berlin/Broad、第三位Birker真实开头、多个有机构来源的其他同时代正式书评，但后面的人只确认存在性。一个关于学界评价总体的统计不得将'列在参考文献里'一律视为同一信息量的评价样本。",
+      "benefit": "建立可机器检查的评级：full-text / partial-stance / bibliography-only / manuscript-archive-metadata。直接对抗AI研究中‘找到了文章标题=读懂作者观点’的系统误差。",
+      "limit": "还不能说‘第三篇完整书评已解决’；所有原始审稿件（包括Hook馆藏）未进入可逐句审读状态。",
+      "status": "provisional",
+      "independent_review": false
+    }
+  ]
+}

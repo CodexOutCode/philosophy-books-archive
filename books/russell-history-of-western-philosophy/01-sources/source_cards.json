@@ -2306,6 +2306,78 @@
       "read_scope": "Routledge publisher search engine verified exact canonical ISBN 9781003552109 title Goldie The Reception of Locke's Politics Vol2 editor Mark Goldie copyright2000 TOC includes 1705 Rehearsal issue numbers and anonymous 1705 Essay upon Government. Previous S191 URL combined 'The Enlightenment in America 1720-1825 Vol2/Torre' with the same Goldie ISBN; separate search proved Torre volume2 correct ISBN 9781003551683. Both direct publisher pages are blocked 403. Same Goldie anthology family as corrected S191, NOT second independent source.",
       "supports": "Verifies exact ISBN→canonical title mapping and correct 1705 anthology list for bibliography reconciliation and documentation of publisher URL malformation.",
       "does_not_support": "No original pamphlet, volume's full text, or exclusive 'earliest' reviewer chronological proof; not evidence that any one selection has primary original manuscript inspected."
+    },
+    {
+      "id": "S259",
+      "type": "Lindsay_Birker_1947_Nature_Russell_HWP_review_opening_only",
+      "url": "https://www.nature.com/articles/159723a0",
+      "access": "PUBLISHER_PRIMARY_CONTEMPORARY_REVIEW_OPENING_PARAGRAPH_READ_NOT_FULL",
+      "read_scope": "Nature 159 pp723–724 published 31 May 1947 'Philosophy and its Background' review by Lindsay Birker. Nature HTML 'Abstract' shows reviewer first paragraph: conditional major praise IF Russell's definition of philosophical inquiry as between theology and science is granted; mentions Russell's introduction and history of speculative beliefs, then cuts off at subscription message. The review references London Allen & Unwin 1946 edition 916pp at 21s. Full pp723–724 not read and original printed page image not viewed.",
+      "supports": "A third distinct 1947 contemporaneous reviewer's specific actual evaluative opening, with carefully delimited conditional praise and British-edition bibliographic context; does not count as third complete contemporaneous review.",
+      "does_not_support": "No conclusion, any criticisms after initial paragraph, reviewer final judgment, or exact 1946 UK/1945 US textual variants; cannot classify whole review favorable from opening only."
+    },
+    {
+      "id": "S260",
+      "type": "Waseda_Russell_Centre_review_bibliography_1945_47_multiple_venues",
+      "url": "https://russell-j.com/RCAT-32.HTM",
+      "access": "RESEARCH_CENTRE_BIBLIOGRAPHIC_LIST_SECTION_38_READ",
+      "read_scope": "Waseda Russell Research Centre section (38) lists book-specific 1945–1947 reviewers and page spans: Sidney Hook Nation Dec1 1945 586/588/590, John Somerville Philosophy of Science 1946 67–70 (see S263 pages correction), R N Cross Hibbert Journal 45 (1946) 193–201, George Boas JHI 8(1)1947 117–123, Joseph Ratner Journal of Philosophy 44(2)1947 39–49, L J A Mercier Franciscan Studies7 72–78, W R Tongue 78–89, J Collins 193–219, R Allers 219–242, C E M Joad Proceedings of Aristotelian Society47 pp85–104, Isaiah Berlin Mind56(222)151–166. Not all listed reviewers' texts accessible.",
+      "supports": "Demonstrates contemporaneous disciplinary diversity and a sectioned three-part critical symposium; provides precise targets beyond Broad/Berlin and avoids treating existing pair as representative reception.",
+      "does_not_support": "The listed critiques' substantive positions and objections not read; catalog has some wrong page-span details and cannot be sole authority for article-end pages."
+    },
+    {
+      "id": "S261",
+      "type": "Hoover_Sidney_Hook_1945_original_review_typescripts_and_correspondence_finding_aid",
+      "url": "https://cdn.calisphere.org/data/13030/hn/tf5n39n7hn/files/tf5n39n7hn.pdf",
+      "access": "ARCHIVAL_FINDING_AID_FULL_INDEX_TEXT_FIND_READ_PDF_SCREEN_502",
+      "read_scope": "Hoover Institution Archives Sidney Hook papers 90003 Stanford PDF finding aid, printed register around p41, Box47 Folder18 clearly catalogs 'Bertrand Russell among the Sages' Nation Dec1 1945 review of HWP, ORIGINAL typescripts and correspondence with Melvin Lasky and others 1945–1951. Finding aid PDF text read lines 4307–4325, web screenshot of PDF p0 returned 502. Neither folder original typescripts nor letters personally read. Note catalog states 'No online items'.",
+      "supports": "A specific first-generation review composition/afterlife archival trail enabling prepublication versus published revisions and review–correspondence analysis by actual shelf locator.",
+      "does_not_support": "No content from Hook original reviews or Lasky letters available from this find-aid record, cannot attribute his opinion or claims; archive text not equivalent to manuscript reading."
+    },
+    {
+      "id": "S262",
+      "type": "McMaster_Bertrand_Russell_archives_1941_42_Barnes_Foundation_student_notes",
+      "url": "https://library.mcmaster.ca/finding-aid/brRA3",
+      "access": "ARCHIVE_ORIGINAL_LECTURE_NOTES_HOLDING_INVENTORY_ONLY",
+      "read_scope": "Official McMaster Bertrand Russell Archives Recent Acquisitions record '1832. Barnes Foundation lecture notes, Philadelphia, January 1941 to December 1942', class student-created notes, source base for Russell's 1945 History of Western Philosophy, Box16.81 RA3 1832, 'Copies allowed'. Finding aid explicitly gives archives contact russarch@mcmaster.ca and warns third-party copies from other institutions may require permission. Did not request scans or read the notebooks.",
+      "supports": "Concrete prepublication scholarly source to compare Russell's lecture framing and manuscript composition with printed philosophical history, including real archival call number and availability note.",
+      "does_not_support": "Does not establish a word/paragraph difference between 1941/42 student notes and 1945 book or that copies have been received; student notes not author-approved autograph."
+    },
+    {
+      "id": "S263",
+      "type": "John_Somerville_1946_open_letter_to_Bertrand_Russell_original_JSTOR_bibliographic_record",
+      "url": "https://www.jstor.org/stable/184242",
+      "access": "JSTOR_PRIMARY_PUBLISHED_ARTICLE_METADATA_ONLY_HTML_JAVASCRIPT_SHELL",
+      "read_scope": "JSTOR public search/listing: John Somerville 'An Open Letter to Bertrand Russell', Philosophy of Science13(1) January1946 pp67–71 FIVE pages, stable184242. Waseda S260 lists pp67–70 (four) erroneously/inconsistently. The JSTOR article body itself opens JS-only shell. Waseda classifies letter under HWP response, but article text must be read before inferring targeted objections.",
+      "supports": "Early 1946 author/name/publication/page count, bibliographic discrepancy in Waseda secondary index, and a separate open-letter response format unlike ordinary later review.",
+      "does_not_support": "No 1946 contents read and hence no political/religious/philosophical stance; note that article title alone not enough to prove its whole scope."
+    },
+    {
+      "id": "S264",
+      "type": "Felix_Kaufmann_1947_Journal_philosophy_phenomenological_research_review_metadata",
+      "url": "https://www.jstor.org/stable/2102800",
+      "access": "JSTOR_ISSUE_CONTENTS_METADATA_ONLY",
+      "read_scope": "JSTOR vol7 no3 Mar1947 Philosophy and Phenomenological Research issue table lists Felix Kaufmann review of Russell HWP pp461–466 DOI10.2307/2102800; review body direct JSTOR JS-only shell, no text read. A separate reviewer not previously enumerated in Waseda section38; real venue distinct from 1947 Mind/Philosophy.",
+      "supports": "Correction to closed historical-review sampling frame and specific additional professional 1947 reviewer to obtain, without guessing his perspective.",
+      "does_not_support": "No Felix Kaufmann evaluative conclusion, no proof he agrees with Berlin or Broad, and no full article access."
+    },
+    {
+      "id": "S265",
+      "type": "Giulio_Muratore_1946_Science_and_Society_Russell_review_publisher_metadata",
+      "url": "https://journals.sagepub.com/doi/abs/10.1177/003682374601000216",
+      "access": "PUBLISHER_BOOK_REVIEW_METADATA_PAYWALL_NO_BODY",
+      "read_scope": "SAGE Science & Society journal Volume10 issue2 April1946 pp219–223 names Giulio Muratore book review of Russell HWP; site says restricted access/Get access, body not available. This provides earlier 1946 social-theory/Marxist journal context and exact legal entry point, no review content.",
+      "supports": "Independent venue and specific reviewer whose placement in 1946 Science & Society widens bibliographic reception coverage outside academic philosophy/history journals.",
+      "does_not_support": "Never assume political opinion just from journal focus, author's institutional profile, or title. No 1946 actual opinion or review paragraphs read."
+    },
+    {
+      "id": "S266",
+      "type": "George_Boas_1947_Journal_History_of_Ideas_russell_review_bibliography",
+      "url": "https://philpapers.org/rec/BOAAHO",
+      "access": "PHILPAPERS_BIBLIOGRAPHY_JSTOR_FULL_BODY_BLOCKED",
+      "read_scope": "PhilPapers independently lists George Boas 1947 review in Journal of the History of Ideas 8(1) p117, DOI10.2307/2707445. Waseda S260 specifies full pp117–123. Direct JSTOR stable2707445 page returned JS-only; no paragraphs read.",
+      "supports": "Professional history-of-ideas disciplinary comparator to Berlin's and Broad's judgments, target with exact journal/volume/pages/DOI.",
+      "does_not_support": "No Boas actual evaluation, no evidence of his particular critique or independent endorsement of project."
     }
   ]
 }
