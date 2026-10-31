@@ -1,5 +1,9 @@
 # 唯一长期 TODO｜《道德形而上学奠基》
 
+## 2026-11-01 已完成AA451–454｜双重立场回应和CI综合可能性审计，下一步实读AA454.20起
+
+[AA450.35–454.19连续中文工作稿](../02-annotations/AA450-454-TWO-STANDPOINTS-CIRCLE-CATEGORICAL-IMPERATIVE-2026.md)已接续上轮AA450.34，包括“现象/物自身”认识论限制、理性自发性、**同一主体两种立场**、AA453.03作者明说“循环嫌疑解除”、AA454.06–19对先天综合定言‘应当’的正面解释，并避免截断AA453–454跨页一句。[论证审计](../05-audit/AA451-454-TWO-STANDPOINTS-CLAIM-VS-NONCIRCULAR-PROOF-2026.md)将作者自称已解与独立OPEN区分：关键未审前提是知性世界作为感性世界的根据能否给予纯粹意志规范权威，而不是“康德只提出方案，没有答复”。[GIII](../03-comparisons/GIII-AA446-450-FREEDOM-AUTONOMY-CIRCLE-PROOF-GATES.json)及[O1](../03-comparisons/O1-FORM-OBJECTIVITY-EDITION-PRESSURE.json)仅作者侧更新，不改变7个独立哲学门0/7。AA1903原印451–454四页D3已直接截图，1785/1786对应印p106–112仍D1，[新第三部分异文JSON](../01-sources/THIRD-SECTION-AA451-454-EDITION-LOCI-2026.json)5组独立于V9、X11、上轮T3九组；不把1903后期添加`das`误认二版原文。下一次从AA454.20普通人/恶人道德理想案例实质研究开始，再审AA455–457、AA459–461；PR38 Draft、CI/Actions禁用。
+
 ## 2026-10-31 第三部分实际交付｜AA446–450自由、自律、自由理念脚注、关切与循环疑虑
 
 已写好[AA446.01–450.34连续中文候选稿](../02-annotations/AA446-450-FREEDOM-AUTONOMY-IDEA-CIRCLE-VERSIONED-CHINESE-2026.md)，包括AA448“实践上在自由理念下行动即可用其法则、不承担理论证明”的**脚注全译**、AA449`kein Interesse treibt`与`Interesse nehmen`角色区分、AA450自由/自律互换概念不能相互作为证明根据的**明确循环风险**，以及末句“双立场”**仅提出、未完成**。真实目视**1903学院版原印446–450五张PDF截图**（零基64–68），该单侧`D3_AA1903_ONLY`，**历史1785/1786对应印p99–105仍未见原图**，没有新A1/A2 D3。新增[哲学审计](../05-audit/AA446-450-FREEDOM-PRACTICAL-IDEA-FOOTNOTE-EXPLICIT-CIRCLE-2026.md)、[第三部分版别隔离表](../01-sources/THIRD-SECTION-AA446-450-EDITION-LOCI-2026.json)9个事件和[9节点/6关系/4认识论测试的机器证明门](../03-comparisons/GIII-AA446-450-FREEDOM-AUTONOMY-CIRCLE-PROOF-GATES.json)，[原O1模型](../03-comparisons/O1-FORM-OBJECTIVITY-EDITION-PRESSURE.json)只加跨部分链接，J始终OPEN。次任务是**AA451–453双立场路线**的逐句翻译和反方审计，辨别是否解决AA450自提循环；后续AA459–461检验实践理性关切/解释极限。主V9/A2 D3 8/9/A1 0/9、X11、U01、首轮AA393–400与哲学独审0/7不动，PR38 Draft禁merge和Actions/CI。
@@ -8,11 +12,11 @@
 
 已完成[AA441.25–445.15连续中文自译](../02-annotations/AA441-445-HETERONOMY-TAXONOMY-SECOND-SECTION-CLOSE-VERSIONED-2026.md)，承接先前AA439.35–441.24，**完整覆盖第二部分终点**：身体性感受、道德感、一般完善性、神意四类他律候选；经验/理性两类分别缺普遍性与陷入循环；E2较E1、R1较R2**相对可取不等于有效奠基**。新[专项哲学审计](../05-audit/AA441-445-FOUR-HETERONOMY-SYSTEMS-ORIGINAL-P94-SECOND-SECTION-GATE-2026.md)着重显示**原印p94.17–20初版完善性依赖括注与二版对象愉悦论之间的真实句法重排**，A1局部语法不够确定，明确留`TRANSLATION_UNCERTAIN`。已更新[邻接异文X JSON](../01-sources/ADJACENT-SECOND-SECTION-EDITION-LOCI-2026.json)，新增p90–94七项（现X11，V主9不变，均不升A1/A2 D3），并在[O1机读](../03-comparisons/O1-FORM-OBJECTIVITY-EDITION-PRESSURE.json)加入E1/E2/R1/R2及**排除所有他律方案不能自动推出自律规范效力已证成**的禁止边；J维持OPEN。**真正下一步**优先推进第三部分AA446–450的自由/自律、正反自由、循环风险和定言命令综合效力试验，若能获取A1/A2原印p94才做字形和句法升级。原主AA393–400、独立哲学0/7、10E/4A/5U不变；PR38 Draft，禁Actions/CI与合并。
 
-## ## 2026-10-31 AA1903真图证补强｜第439–441印页D3(仅AA)，绝不冒充初二版
+## 2026-10-31 AA1903真图证补强｜第439–441印页D3(仅AA)，绝不冒充初二版
 
 新[AA1903原印页图审计](../05-audit/AA1903-PRINT439-441-VISUAL-CHECK-MIT-BEGRIFFEN-2026.md)首次为本批AA440–441段取得**真的纸本影像侧证**：开放[1903《Kant's gesammelte Schriften》IV原印PDF](https://upload.wikimedia.org/wikipedia/commons/7/7e/Immanuel_Kant%27s_gesammelte_Schriften._Band_4_-_Grundlegung_zur_Metaphysik_der_Sitten.pdf)截图PDF零基57/58/59，分别实见原纸页码439/440/441。真实目视AA440的`mit begriffen`不能误译“借助概念”，同页综合效力不能仅靠分析证明、自律唯一原则可经分析识别的并列句，以及AA441理性表象也可能产生他律与促进他人幸福的具体例证。已回归[中文候选](../02-annotations/AA439-441-DIGNITY-AUTONOMY-HETERONOMY-VERSIONED-CHINESE-2026.md)、[哲学审计](../05-audit/AA440-441-ANALYTIC-ID-SYNTHETIC-BINDING-HETERONOMY-2026.md)、[O1机读](../03-comparisons/O1-FORM-OBJECTIVITY-EDITION-PRESSURE.json)和[X邻接异文JSON](../01-sources/ADJACENT-SECOND-SECTION-EDITION-LOCI-2026.json)；`D3_AA1903_ONLY`，**新A1/A2 D3=0**，既有A2 8/9、A1 0/9不变，V008p80未取得两版影像。后续优先真正两版原印图与第三部分规范性证成，哲学独审0/7、PR38 Draft、不Actions/CI。
 
-## ## 2026-10-31 实际研究新成果｜AA439.35–441.24自律/他律连续译文与「分析识别≠综合证成」证明门
+## 2026-10-31 实际研究新成果｜AA439.35–441.24自律/他律连续译文与「分析识别≠综合证成」证明门
 
 已由[AA439–441德文原典](https://korpora.org/kant/aa04/440.html)与[Orr1785原印p86–89数字转录](https://groundlaying.appspot.com/html/gms1785_table.html)写出[**AA439.35–441.24真正逐段连续中文工作稿**](../02-annotations/AA439-441-DIGNITY-AUTONOMY-HETERONOMY-VERSIONED-CHINESE-2026.md)，承接上轮AA437.05–439.34而不跳过尊严过渡，专门译出AA440意志自律定义及AA441理性表象也可能构成他律、说谎/促进他人幸福的对照。发现影响整个研究门槛的关键：[AA440–441专项审计](../05-audit/AA440-441-ANALYTIC-ID-SYNTHETIC-BINDING-HETERONOMY-2026.md)清楚证明康德**区分可由概念分析识别自律为唯一原则**与**对所有理性者的综合先天必然约束之证成需额外工作**；AA445再次声明第二部分没有证明道德性为真，后续第三部分要研究自由。已在[O1比较JSON](../03-comparisons/O1-FORM-OBJECTIVITY-EDITION-PRESSURE.json)将IDENTIFY / BIND / JUSTIFY分账，J保留OPEN；[X版别JSON](../01-sources/ADJACENT-SECOND-SECTION-EDITION-LOCI-2026.json)新增第87印页`ihr/sie`、88印页`indem er`+省`und`和`anders/anderes`三个独立D1项目，总共X4项，不混入V主9项。原V主9项D3状态A2 8/9、A1 0/9，额外原印p80/p83/p87/p88影像依旧未取得，**本轮新D3=0**。下一步优先AA441之后各种他律原则的完整分类及AA445分析/综合转界的真正译文，而不是继续重复尝试超限PDF；原版页图如果真正可读取才改状态。独立哲学0/7，PR38 Draft，禁Actions/CI。
 
