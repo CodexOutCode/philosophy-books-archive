@@ -14,6 +14,8 @@
 - [来源登记及已核范围](01-sources/SOURCE-REGISTER.md)
 - [1785/1786/1903 异文观察清单（含重要编辑异文）](01-sources/EDITION-VARIANT-WATCHLIST.md)
 - [机器可读异文登记](01-sources/variant-register.json)
+- [AA学院版的文本校订与标点风险：Kraft/Schönecker2000三页实读、AA395.36定位纠错](01-sources/AA-MENZER-KRAFT-SCHOENECKER-2000-TEXTCRITICAL-AUDIT-2026.md)
+- [AA编辑层独立观察表：8条风险、不与作者1785/1786异文合计](01-sources/aa-editorial-errata-watchlist-2026.json)
 - [1785/1786原版影像精确定位及访问阻碍](01-sources/FACSIMILE-ACCESS-PLAN.md)
 - [1786第二版印页12–17原始图像实际核验记录](01-sources/FACSIMILE-1786-VERIFIED-13-17.md)
 - [1785初版NYPL原书扫描文件与待核页面](01-sources/FACSIMILE-1785-NYPL-IA-RECORD.md)
