@@ -204,5 +204,144 @@
   "original_Hartknoch_p99_105_visual": false,
   "PR": 38,
   "draft": true,
-  "never_use_GitHub_Actions_CI": true
+  "never_use_GitHub_Actions_CI": true,
+  "AA451_454_actual_reply_2026": {
+    "date": "2026-11-01",
+    "scope": "AA4:450.35–454.19 third-section cross-scope",
+    "translation": "books/kant-groundwork-1785/02-annotations/AA450-454-TWO-STANDPOINTS-CIRCLE-CATEGORICAL-IMPERATIVE-2026.md",
+    "audit": "books/kant-groundwork-1785/05-audit/AA451-454-TWO-STANDPOINTS-CLAIM-VS-NONCIRCULAR-PROOF-2026.md",
+    "version_registry": "books/kant-groundwork-1785/01-sources/THIRD-SECTION-AA451-454-EDITION-LOCI-2026.json",
+    "printed_AA1903_images": [
+      451,
+      452,
+      453,
+      454
+    ],
+    "author_reply_status": "AUTHOR_EXPLICITLY_CLAIMS_CIRCLE_LIFTED_AT_AA453_03_15",
+    "author_positive_deduction_status": "AUTHOR_PROVIDES_SYNTHETIC_CATEGORICAL_OUGHT_ACCOUNT_AT_AA454_06_19",
+    "independent_non_circular_verification_status": "OPEN",
+    "correction_to_previous_stage": "F9 at AA450.30-34 was only a proposed route, but after AA451-454 author has executed a substantial two-standpoints reply. Never describe the whole AA450-454 as proposal-only.",
+    "nodes": [
+      {
+        "id": "S1",
+        "AA": "451.01-17",
+        "claim": "Phenomena knowable, things in themselves not determinately cognizable",
+        "role": "epistemic_bound",
+        "status": "text_attested"
+      },
+      {
+        "id": "S2",
+        "AA": "451.18-452.21",
+        "claim": "Person conceives pure activity and pure spontaneity of reason",
+        "role": "rational_spontaneity",
+        "status": "text_attested"
+      },
+      {
+        "id": "S3",
+        "AA": "452.23-30",
+        "claim": "Same rational being has sensuous natural-heteronomous and intelligible rational-law standpoints",
+        "role": "two_standpoints",
+        "status": "text_attested"
+      },
+      {
+        "id": "S4",
+        "AA": "452.31-453.02",
+        "claim": "Freedom-idea entails autonomy and moral principle under intelligible standpoint",
+        "role": "conceptual_link",
+        "status": "text_attested"
+      },
+      {
+        "id": "S5",
+        "AA": "453.03-15",
+        "claim": "Kant says the suspicion of a covert circle has now been removed",
+        "role": "author_claim",
+        "status": "explicit_author_claim_not_independent_verdict"
+      },
+      {
+        "id": "S6",
+        "AA": "453.16-454.05",
+        "claim": "Intelligible world contains ground of sensible world and is immediately legislative for will; its laws appear as imperatives to sensible rational agents",
+        "role": "normative_priority_bridge",
+        "status": "author_argued_independent_verification_open"
+      },
+      {
+        "id": "S7",
+        "AA": "454.06-19",
+        "claim": "Idea of free pure will as supreme condition of sensibly affected will generates categorical ought as synthetic a priori",
+        "role": "positive_CI_possibility_account",
+        "status": "author_argued_independent_verification_open"
+      }
+    ],
+    "critical_edges": [
+      {
+        "from": "S1",
+        "to": "S2",
+        "question": "What justifies practical membership beyond epistemic limit alone?",
+        "status": "independent_open"
+      },
+      {
+        "from": "S2",
+        "to": "S3",
+        "question": "Is two-standpoint self-ascription warranted non-empirically?",
+        "status": "independent_open"
+      },
+      {
+        "from": "S3",
+        "to": "S6",
+        "question": "Why does intelligible priority give unconditional moral legislative authority?",
+        "status": "independent_open"
+      },
+      {
+        "from": "S6",
+        "to": "S7",
+        "question": "Is the higher condition enough to entail binding categorical ought to a sensibly affected rational agent?",
+        "status": "independent_open"
+      }
+    ],
+    "formal_anti_equivocation": [
+      {
+        "id": "NO_S_TO_J",
+        "premises": [
+          "two_standpoints_available"
+        ],
+        "rejected_conclusion": "independent_non_circular_justification_completed",
+        "reason": "standpoint distinction does not alone entail normative authority"
+      },
+      {
+        "id": "AUTHOR_GEHOBEN_NOT_VALIDATION",
+        "premises": [
+          "Kant_explicitly_claims_circularity_lifted"
+        ],
+        "rejected_conclusion": "reviewer_non_circularity_pass",
+        "reason": "author conclusion is a primary source fact, not external validation"
+      },
+      {
+        "id": "NONVALIDATION_NOT_NONREPLY",
+        "premises": [
+          "reviewer_non_circularity_not_yet_passed"
+        ],
+        "rejected_conclusion": "Kant_only_proposed_and_never_answered",
+        "reason": "AA453 and AA454 contain explicit reply and CI possibility demonstration"
+      }
+    ],
+    "follow_up": [
+      {
+        "AA": "454.20–455",
+        "goal": "Moral admiration by ordinary rational subject, even wicked person; stress-test whether illustrative case warrants general necessity"
+      },
+      {
+        "AA": "455–457",
+        "goal": "Freedom as idea and dual standpoint justification strength"
+      },
+      {
+        "AA": "459–461",
+        "goal": "Limit to explanation of moral interest and reason as incentive"
+      }
+    ],
+    "historical_Hartknoch_A1_D3_new": 0,
+    "historical_Hartknoch_A2_D3_new": 0,
+    "independent_philosophy_gate_count": "0/7",
+    "proof_status": "OPEN",
+    "no_Actions_CI": true
+  }
 }
