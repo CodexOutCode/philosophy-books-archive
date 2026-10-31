@@ -10,7 +10,7 @@ DATA = Path(__file__).resolve().parent.parent / "03-comparisons" / "BK3-COUNTERF
 
 def validate(d):
     s=d["scope"]
-    assert d["schema_version"] == "1.10"
+    assert d["schema_version"] == "1.11"
     assert d["research_status"] == "AUTHOR_STUDY_OPEN"
     options=d["proof_target_protocol"]["options"]
     assert {x["id"] for x in options} == {"K_DEED","K_ACTION_QUA_MAXIM","K_END_WITHIN_PLAN"}
@@ -26,6 +26,50 @@ def validate(d):
     assert s["github_actions_ci_executed"] is False
     assert s["independent_philosophical_proofs_passed"] == 0
     assert s["proof_obligations_total"] == 7
+
+    nn=d["wood_kahn_direct_reply_and_necessity_audit"]
+    assert nn["audit_status"]=="AUTHOR_PRIMARY_TEXT_ARGUMENT_EXAMINED_HISTORICAL_KANT_NOT_RESOLVED"
+    assert nn["target_action_unit_id"]=="WUNIT_U01"==d["gw_value_transmission_audit"]["target_action_unit_id"]
+    assert nn["target_maxim_id"]=="MAX_WUNIT_U01"==d["gw_value_transmission_audit"]["target_actual_maxim_id"]
+    assert len(nn["research_sources"])==5
+    assert {r["key"] for r in nn["research_sources"]}=={"WOOD_P41_42","KAHN_2026_SEC3_NOTE53","WOOD_P26_27","KANT_AA397","KANT_AA400"}
+    edge=nn["direct_citation_edge"]
+    assert edge["citing"]=="KAHN2026" and edge["cited"]=="WOOD2008"
+    assert edge["cited_printed_page"]==42 and edge["citation_note"]==53
+    assert edge["response_location"]=="KAHN_2026_SEC3_PARAS254_258"
+    assert edge["target_scope"]=="CENTRALITY_AND_GOODWILL_VALUE_RELATION_NOT_A_POINT_BY_POINT_REFUTATION_OF_WOOD_PP26_27_SELF_CONSTRAINT"
+    assert edge["a_direct_textual_disagreement"] is True
+    assert edge["later_author_kahn_responds_to_earlier_wood"] is True
+    assert edge["earlier_author_wood_replied_to_future_kahn"] is False
+    assert edge["kahn_note6_also_pos_refers_to_wood2008_chapter2"] is True
+    ns={r["id"]:r for r in nn["formalized_necessities"]}
+    assert set(ns)=={"NC","NB","NX"}
+    assert ns["NC"]["symbol"]=="N_C(g,m)" and ns["NC"]["U01"]=="TRUE_STIPULATED"
+    assert ns["NB"]["symbol"]=="N_B(g,a)" and ns["NB"]["U01"]=="UNDETERMINED"
+    assert ns["NX"]["symbol"]=="N_X(g,a)" and ns["NX"]["U01"]=="UNDETERMINED"
+    neq={r["id"]:r for r in nn["non_entailments"]}
+    assert set(neq)=={"NC_NOT_NB","NB_NOT_NC","NB_NOT_NX","NOT_OPPOSING_IMPULSE"}
+    assert all(r["valid"] is True for r in neq.values())
+    same=nn["same_unit_guard"]
+    assert same["actual_action_unit_id"]=="WUNIT_U01" and same["actual_maxim_id"]=="MAX_WUNIT_U01"
+    assert same["actual_law_priority"]=="TRUE_STIPULATED"
+    assert same["friendship_selects_a_among_permitted"]=="TRUE_STIPULATED"
+    assert same["normative_maxim_necessity_NC"]=="TRUE_STIPULATED"
+    assert same["outward_behavior_necessity_NB"]=="UNDETERMINED"
+    assert same["actual_self_constraint_NX"]=="UNDETERMINED"
+    assert same["cannot_delete_constitutive_law_and_preserve_identical_actual_maxim"] is True
+    assert same["wood2008_optional_scope"]=="OPEN" and same["kant_AA400_choice_ground"]=="OPEN"
+    bridges={r["id"]:r for r in nn["the_two_rival_bridges"]}
+    assert set(bridges)=={"WOOD_W2","KAHN_K2","WOOD_KAHN_DIRECT_DIALOGUE_EXEGETICAL_SCOPE"}
+    assert bridges["WOOD_W2"]["status"]=="OPEN" and bridges["KAHN_K2"]["status"]=="OPEN"
+    assert bridges["WOOD_KAHN_DIRECT_DIALOGUE_EXEGETICAL_SCOPE"]["status"]=="RESTRICTED_AND_VERIFIED"
+    assert len(nn["false_inferences"])==13
+    assert {r["id"] for r in nn["false_inferences"]}=={f"N_B{i:02}" for i in range(1,14)}
+    assert all(r["reject"] is True for r in nn["false_inferences"])
+    assert nn["independent_philosophical_acceptance"] is False
+    assert nn["historical_kant_verdict"]=="OPEN"
+    assert nn["independently_accepted_philosophical_proofs"]==0
+
 
     wp=d["wood_primary_self_constraint_audit"]
     assert wp["schema_version"]=="1.0"
@@ -480,6 +524,20 @@ def negative_tests(d):
         lambda z:z["wood_primary_self_constraint_audit"]["forbidden_inferences"][0].update(reject=False),
         lambda z:z["wood_primary_self_constraint_audit"]["outstanding"][0].update(status="CLOSED"),
         lambda z:z["wood_primary_self_constraint_audit"].update(independent_philosophical_acceptance=True),
+        lambda z:z["wood_kahn_direct_reply_and_necessity_audit"].update(target_action_unit_id="WUNIT_U02"),
+        lambda z:z["wood_kahn_direct_reply_and_necessity_audit"]["direct_citation_edge"].update(cited_printed_page=26),
+        lambda z:z["wood_kahn_direct_reply_and_necessity_audit"]["direct_citation_edge"].update(citation_note=6),
+        lambda z:z["wood_kahn_direct_reply_and_necessity_audit"]["direct_citation_edge"].update(target_scope="PROVEN_REFUTATION_OF_ALL_WOOD_ARGUMENTS"),
+        lambda z:z["wood_kahn_direct_reply_and_necessity_audit"]["direct_citation_edge"].update(earlier_author_wood_replied_to_future_kahn=True),
+        lambda z:z["wood_kahn_direct_reply_and_necessity_audit"]["formalized_necessities"][0].update(U01="UNDETERMINED"),
+        lambda z:z["wood_kahn_direct_reply_and_necessity_audit"]["formalized_necessities"][1].update(U01="PROVEN_TRUE"),
+        lambda z:z["wood_kahn_direct_reply_and_necessity_audit"]["formalized_necessities"][2].update(U01="PROVEN_FALSE"),
+        lambda z:z["wood_kahn_direct_reply_and_necessity_audit"]["non_entailments"][0].update(valid=False),
+        lambda z:z["wood_kahn_direct_reply_and_necessity_audit"]["same_unit_guard"].update(outward_behavior_necessity_NB="TRUE"),
+        lambda z:z["wood_kahn_direct_reply_and_necessity_audit"]["same_unit_guard"].update(cannot_delete_constitutive_law_and_preserve_identical_actual_maxim=False),
+        lambda z:z["wood_kahn_direct_reply_and_necessity_audit"]["the_two_rival_bridges"][0].update(status="PROVEN"),
+        lambda z:z["wood_kahn_direct_reply_and_necessity_audit"]["false_inferences"][1].update(reject=False),
+        lambda z:z["wood_kahn_direct_reply_and_necessity_audit"].update(independent_philosophical_acceptance=True),
         lambda z:z["respect_necessity_and_basing_audit"]["wood_2014"].update(preview_printed_pages_checked="13-39")
     ]
     for mutate in mutations:
