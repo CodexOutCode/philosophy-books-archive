@@ -1,5 +1,9 @@
 # 《奠基》1785 / 1786 / 1903 异文研究清单 v0.2
 
+## 2026-10-31 V008译文实交付｜从纲要推进到AA436–437连续译文和原印脚注
+
+新[AA436.08–437.04版别连续中文稿](../02-annotations/AA436-437-V008-THREE-FORMULAE-VERSIONED-CHINESE-CONTINUOUS-2026.md)真正逐段译出同一法则三公式、形式、目的/质料、完全规定、范畴进展、**严格道德判断应优先使用一般公式**、借三式使**同一行为**更接近直观；另补[1785原印p80脚注的数字转录D1](https://groundlaying.appspot.com/html/gms1785_table.html)，区分**自然目的论作为理论理念解释现存**与**道德目的王国作为实践理念由作为/不作为实现未来可能秩序**。在读本附注中，AA的`Materie`仅列为编辑读法，A1/A2的`Maxime`保留原印候选；`als/aus`明确分版，语法未定。跨到AA437.04只作第二部分研究附页，不扩P001/P002首轮。**1785 p80、1786 p80影像均未见；A2-D3 8/9不变**。对照[机器研究压力记录](../03-comparisons/O1-MAXIME-V008-BIONDI-STEELMAN.json)的七段翻译锚。
+
 ## 2026-10-31 V-008新校勘区分｜同页两个字词事件＋一项排版事件（D1，不改8/9图证）
 
 [新专题](../05-audit/V008-AA436-PRINT80-TWO-DIFFERENT-EDITION-EVENTS-2026.md)直接按[Orr两版差异说明第113–115项](https://groundlaying.appspot.com/html/diffNotes.html)与[AA4:436.19–28](https://korpora.org/kant/aa04/436.html)分出**原印80.7**（1785/1786都是`eine Maxime`，后期1786v/AA修成`eine Materie`，**编辑层**）和**原印80.14**（1785`als eigener Gesetzgebung`→1786`aus eigener Gesetzgebung`，**实际作者印本间D1用词差异**）；印80.2–3另有首项段落排版调整。**不能将编辑性Maxime/Materie误写为康德初版→二版亲改**，也不能因`als/aus`句法可疑而未经两版原印影像就断言是印刷错误/思想转折。现有[variant-register.json](variant-register.json)在V-008内新增三条不计数子项，保留九项主ID、A2原印8/9、A1原印0/9。Paderborn [IIIF manifest](https://digital.ub.uni-paderborn.de/i3f/v20/8074371/manifest)可推出待查Canvas`8079002`，但[第二部分PDF](https://digital.ub.uni-paderborn.de/download/pdf/8078946.pdf)超过抓取上限，未目视此画布原图，**V008双侧D3仍为not_checked**。译法：原印`Maxime`存疑直译、AA`Materie`可译质料并明确编辑来源；`als/aus`分别标版别候选，暂不冒充终译。
