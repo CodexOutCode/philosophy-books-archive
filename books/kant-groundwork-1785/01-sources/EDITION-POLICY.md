@@ -9,6 +9,19 @@
 - **编辑改字层**：1786v 为现代理解下的校订本；1903 AA 可能采取编辑性修订。例如在 AA 4:436 将原两版的 Maxime 写作 Materie。读者必须看校勘表明白何者是作者所印、何者是编辑校改。
 - **原版影像层**：BSB/Google Books的1785版馆藏已找到但其图像仍未看见；Paderborn的1786版印页12–17已直接通过其分章PDF检视，V-003/004/005/009为单侧D3-1786；影像仍未并排检查，因此暂不把任何单一数字版提升为“全书经版本校验主底本”。
 
+## 2026-10-31 增补｜明确AA编辑层，与A1/A2作者版本差异分开
+
+本次直接读取[Kraft / Schönecker 2000三页文本编辑专题](AA-MENZER-KRAFT-SCHOENECKER-2000-TEXTCRITICAL-AUDIT-2026.md)；原论文虽称AA总体可用，同时指明Menzer对字句、标点及校勘报告有实际编辑介入（作者报告删除两种早期版共有的500多个逗号，**本项目未独立清点这些标点**）。[Schönecker 2015词条](https://www.uni-siegen.de/phil/philosophie/mitarbeiter/schoenecker/schriften/grundlegung_zur_metaphysik_der_sitten.pdf)称1786第二版总体最可靠，是**正文底本优先级的学术意见**而不是“康德原稿仍存/每处二版即定论”的证明。初版原印影像仍缺，底本冻结门仍不放行。
+
+因此每条研究卡现在**必须在概念上区分**：
+- `A1_1785` / `A2_1786`：两部历史原印的**作者版本见证**，各自的D1/D3等级独立；
+- `AA_MENZER`：1903/1911现代学院版**编辑见证**，是引用锚，但其字词及逗号不能先验等同任何历史初印；
+- `MODERN_EMENDATION`：学者建议的改字，不自动是历史作者实际采纳；
+- `APPARATUS_METADATA_ERROR`：校勘报告中的页码或引文归属错误，需复核而不能以其替代原版。
+- `SOURCE_LOCATOR_CHECK`：论文所标AA坐标必须回查实际AA页行。已见Kraft/Schönecker文章表列`396,36`却与实际[AA395.36](https://korpora.org/kant/aa04/395.html)对应的`scheint/scheinen`读法相冲突；暂作为学术报告坐标待印本核对项。
+
+有关不改动既有V001–V009的作者/编辑异文**独立监测表**见[AA编辑层观察JSON](aa-editorial-errata-watchlist-2026.json)。如果论证依赖具体德语逗号/分号，必须先在**该句**对照A1/A2，不得借“总计500+处”反推AA400某个特定标点必遭删改。建议继续AA作统一索引、1786作可辩护候选正文、1785作首印对照；**不因此自动改译或冻结长期主底本**。
+
 ## 每段记录格式
 
 `KG-P002 / AA 4:399-400 / 1785:13.13-17 / 1786:13.13-18 / 1903 AA reading / editorial status / self-translation`
