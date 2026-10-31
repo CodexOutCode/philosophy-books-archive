@@ -269,3 +269,13 @@ All exact access limits and next steps: [R01-K cards](../02-annotations/R01-k-wi
 - **S278**：`#121560`1941/01/10除名Sam Soffer反向指`#121559`，但`#121559`机构显示**1941/10/01**且`#121561`1/12借书又指同一信，内部时间矛盾需馆员/原件确定，不在研究卡擅改。
 
 12张源卡为**12个归属同一BRACERS馆藏群的具体原始文件定位**，绝不等于12个独立历史研究作者。接力见[九卡](../02-annotations/R01-x-barnes-archival-chain.md)、[采购时间轴](../03-comparisons/R01X-BARNES-PRIMARY-ARCHIVAL-CHAIN.md)、[访问/矛盾账](../05-audit/R01X-ACCESS-AND-DATE-AUDIT.md)。
+## R01-Y（2026-10-31）｜McMaster九册课堂速记和1945前Russell美学双向原文研究
+
+- **S279** McMaster档案人员Whittle/Blackwell《Russell》n.s.41(2021):179–180正式馆藏增补PDF文本实读：RA3-1832 9册约1061pp 1941/01/02–1942/12/10 Barnes课含书单、讨论，Bob/Sandy London捐；PDF web截图Not Authorized，没看原九册。
+- **S262与S279身份矛盾**：在线RA3 1832 Box16.81馆目称`student notes`，2021专业馆员报告称`Barnes’ stenographer`，两者**同一RA3号不得算两个独立课堂见证**，尚不知是否学生兼速记员。
+- **S280** Bertrand Russell / Andrew Bone《Social and Moral Aspects of the War》*Russell* 42(1)(2022):52–62 DOI10.15173/russell.v42i1.5212；只读刊物在PhilPapers开放的**编者导言**：1941/03/02特别政治讲演14页两份、并非逐字/作者批准未证；文章/讲演正文仍未全文取得。
+- **S281** C Oliver O'Donnell2024开放获取Routledge专章DOI10.4324/9781003380955-5 PDF全文缓存文本可检、读主要pp77–83和相关论证段（截图403）：1941首讲短引属于学者引述不是本人原稿直读；“少美学艺术词”数量为作者报告未独立复算。
+- **S282** Russell1917《Mysticism and Logic》Gutenberg作者自己1903《A Free Man's Worship》、1907《The Study of Mathematics》与1917本人前言选段实读：悲剧/抽象/数学美、自承1903伦理主张后来调整；不等于当年1903/1907初印目视。
+- **S283** Simon&Schuster官方Russell HWP ChapterI原作者英文摘录实读：希腊文明评价、埃及美索先有文化、命运与自然法则的可能联系；现代网页不是1945第一印实体页。
+
+结论：有数学美/悲剧审美**不等于**完整艺术哲学；美学词低频**不等于**作者无审美观。其余原教材卡和研究总量不变。[新八卡](../02-annotations/R01-y-lecture-aesthetics.md) · [访问审计](../05-audit/R01Y-ACCESS-LOG.md)。

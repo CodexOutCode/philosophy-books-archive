@@ -2339,9 +2339,9 @@
       "type": "McMaster_Bertrand_Russell_archives_1941_42_Barnes_Foundation_student_notes",
       "url": "https://library.mcmaster.ca/finding-aid/brRA3",
       "access": "ARCHIVE_ORIGINAL_LECTURE_NOTES_HOLDING_INVENTORY_ONLY",
-      "read_scope": "Official McMaster Bertrand Russell Archives Recent Acquisitions record '1832. Barnes Foundation lecture notes, Philadelphia, January 1941 to December 1942', class student-created notes, source base for Russell's 1945 History of Western Philosophy, Box16.81 RA3 1832, 'Copies allowed'. Finding aid explicitly gives archives contact russarch@mcmaster.ca and warns third-party copies from other institutions may require permission. Did not request scans or read the notebooks.",
-      "supports": "Concrete prepublication scholarly source to compare Russell's lecture framing and manuscript composition with printed philosophical history, including real archival call number and availability note.",
-      "does_not_support": "Does not establish a word/paragraph difference between 1941/42 student notes and 1945 book or that copies have been received; student notes not author-approved autograph."
+      "read_scope": "Official McMaster Bertrand Russell Archives Recent Acquisitions record '1832. Barnes Foundation lecture notes, Philadelphia, January 1941 to December 1942', class student-created notes, source base for Russell's 1945 History of Western Philosophy, Box16.81 RA3 1832, 'Copies allowed'. Finding aid explicitly gives archives contact russarch@mcmaster.ca and warns third-party copies from other institutions may require permission. Did not request scans or read the notebooks. R01-Y documentation conflict: authoritative current McMaster RA3 finding aid explicitly calls these notes 'created by a student in the class', whereas its own archivists' published 2021 accession report S279 calls RA3 1832 a set of 9 c.1061pp stenographer transcripts with reading lists/discussion, and Bone2022 S280 describes stenographer transcription. Cannot resolve whether student and stenographer are same person or divergent descriptions without internal volume inspection. Do NOT count this as a second collection of original pages.",
+      "supports": "Concrete prepublication scholarly source to compare Russell's lecture framing and manuscript composition with printed philosophical history, including real archival call number and availability note. R01-Y cross-witness confirmation: physical call number RA3 1832 Box16.81 and two discrepant institutional document descriptions to reconcile.",
+      "does_not_support": "Does not establish a word/paragraph difference between 1941/42 student notes and 1945 book or that copies have been received; student notes not author-approved autograph. Does not prove transcription exclusively student-authored OR exclusively stenographer-authored, or that Foundation's reported copies and McMaster nine volumes are two separate independent textual witnesses."
     },
     {
       "id": "S263",
@@ -2486,6 +2486,51 @@
       "read_scope": "BRACERS record121560 Jan10 1941 Barnes secretary letter expelling student Sam Soffer; 'for real reason see 121559'. Record121559 date displayed October1 1941; Jan12 121561 also explicitly crossref 121559 booklist and classroom event. These timestamps are inconsistent absent additional archival clarification, not enough to identify correct month/day of 121559.",
       "supports": "Second independent institutional record showing chronology/crossreference inconsistency in same RA3 1683 group, enabling a precise bibliographical quality-control flag.",
       "does_not_support": "No authority to emend primary letter's date, no reason to infer intentional backdating, and not relevant to correctness of Russell's argument itself."
+    },
+    {
+      "id": "S279",
+      "type": "McMaster_Russell_2021_official_acquisitions_nine_Barnes_lecture_volumes_1061_pages",
+      "url": "https://mulpress.mcmaster.ca/russelljournal/article/download/5049/4083/17542",
+      "access": "OFFICIAL_2021_PUBLISHED_ARCHIVAL_INVENTORY_PDF_TEXT_READ_SCREENSHOT_DENIED",
+      "read_scope": "Archivists Bridget Whittle and Kenneth Blackwell 'Recent Acquisitions 2020–21', Russell journal n.s.41 winter2021 pp179–180; printed p180 lines80–98 explicitly 'Barnes Lectures' 9 loose-leaf volumes c1061 pages from 2 Jan1941 to 10 Dec1942, transcripts by Dr Barnes' stenographer incl reading lists and discussion, gift of Bob and Sandy London, rec.acq.1832; 2 March1941 political speech in vol1a. Web PDF text parsed and read; web screen p0/p1 returns Not Authorized, no photographic page audit.",
+      "supports": "Independent formal archivist account of 9-volume/1061-page extant transcribed lecture corpus and actual 2020–21 gift accession, much stronger than vague 'some notes'; substantive provenance details and distinction from a 1941 letter's claim about Barnes files.",
+      "does_not_support": "Not the 1061 manuscript pages themselves, no text of Plato/Aristotle lectures read or variant from 1945 first printing; identity of note taker disputed by McMaster S262 webpage ('student') and S280 editor ('stenographer'), so don't treat as two physically separate sets without examination."
+    },
+    {
+      "id": "S280",
+      "type": "Russell_Bone_2022_social_moral_aspects_war_published_one_1941_Barnes_transcript_partial_editorial_excerpt",
+      "url": "https://philpapers.org/rec/RUSSAM-9",
+      "access": "PUBLISHED_2022_ARTICLE_BIBLIOGRAPHY_AND_EDITORIAL_INTRODUCTION_EXCERPT_READ_NOT_FULL_1941_TRANSCRIPT",
+      "read_scope": "Bertrand Russell and Andrew G Bone, 'Social and Moral Aspects of the War', Russell: the Journal of Bertrand Russell Studies42(1)2022 pp52–62 DOI10.15173/russell.v42i1.5212; PhilPapers exposes substantial Bone editorial beginning: two copies of 14-page stenographic March2 1941 Sunday lecture in nine Barnes folders, 160 listeners, between lectures on Socrates and Sparta, transcript notes-like/nonverbatim, no evidence Russell approved text and title may not be his; wartime reversal of earlier pacifism discussed in editor's summary. Journal full original 1941 published lecture pages not directly read; McMaster journal download direct could not be opened.",
+      "supports": "Real publication path for one prepublication recorded lecture plus detailed witness-critical limits, separate from the much larger 9-folder corpus; notes editorial distinction between stenographer's record and Russell-authored settled prose.",
+      "does_not_support": "NOT full 2022 paper read nor 14-page 1941 transcript read; cannot quote any wartime assertions as personally independently transcribed from original pages, and cannot use a special political Sunday lecture as representative of normal philosophy-class content."
+    },
+    {
+      "id": "S281",
+      "type": "ODonnell_2024_2025_open_access_chapter_Russell_Barnes_aesthetics_lecture_reference",
+      "url": "https://www.taylorfrancis.com/chapters/oa-edit/10.4324/9781003380955-5/bertrand-russell-albert-barnes-place-aesthetics-history-western-philosophy-oliver-donnell",
+      "access": "2024_OA_ACADEMIC_CHAPTER_MANY_TEXT_SECTIONS_READ_FROM_SEARCH_CACHED_PDF_SCREEN_FORBIDDEN",
+      "read_scope": "C Oliver O'Donnell, 'Bertrand Russell, Albert Barnes, and the Place of Aesthetics in the History of Western Philosophy', in Ambrosio & Sánchez-Dorado, Abstraction in Science and Art, Routledge open-access DOI10.4324/9781003380955-5, indexed pp77–93. Cached full chapter PDF text returned, read pp77–83 and selected later sections on Russell Greek abstraction, Barnes/Dewey pragmatism, aesthetic neglect, comparisons with Walter Pater; source directly quotes Russell 1941 first lecture p1 but present project did not access Russell1941 page itself. PDF image tool screenshot failed 403 expired signed URL; publisher direct webpage 403, chapter OA stated CC-BY-NC-ND.",
+      "supports": "A genuine new scholarly argument about disjunction between art-rich Barnes classroom and Russell's tacit mathematical aesthetic, with a short 1941 lecture quotation at second-hand level; interpretable and criticizable, not just a book's abstract.",
+      "does_not_support": "Do not count 1941 first lecture as personally independently read, do not adopt O'Donnell's word frequency 'aesthetics eight/pain(t) six' as verified without separate corpus scan or known edition; no original PDF page visual verification and no proof Pater literary dependence from stylistic similarity alone."
+    },
+    {
+      "id": "S282",
+      "type": "Bertrand_Russell_Mysticism_and_Logic_1917_preface_1903_1907_original_author_essays_edited_text",
+      "url": "https://www.gutenberg.org/cache/epub/25447/pg25447-images.html",
+      "access": "DIRECT_AUTHOR_ENGLISH_REPRINTED_FULL_SELECTED_SECTIONS_AND_AUTHOR_1917_PREFACE_READ",
+      "read_scope": "Project Gutenberg retypeset Russell Mysticism and Logic and Other Essays, 1917 preface lines107–114 directly read (essays written1902; Free Man's Worship appeared1903, Study of Mathematics1907; author notes changed position on objective good/evil by1917); 'A Free Man's Worship' printed pp46–57 selected text lines466–489 on imaginative beauty, tragedy, fate and sympathy, plus 'The Study of Mathematics' printed pp58–70 lines499–560 directly read on supreme mathematical beauty, sculpture vs painting/music, rigid logic and aesthetic imagination. Neither 1903 nor 1907 original periodical first impression checked; 1917 digital edited reprint only.",
+      "supports": "Two genuine pre-1945 original author philosophical texts specifying mathematical beauty and aesthetic emotion directly, qualifying the crude 'Russell had no aesthetics' argument; plus demonstrable author-recognized ethical shift in preface (1917).",
+      "does_not_support": "No 1903/1907 serial first edition textual collation and no proof Russell held absolutely unchanged 1902 ethical objectivism in 1941/1945; many possible aesthetic commitments are not comprehensive aesthetics theory."
+    },
+    {
+      "id": "S283",
+      "type": "Official_Simon_Schuster_Russell_HWP_Chapter_I_open_excerpt_original_author",
+      "url": "https://www.simonandschuster.com/books/History-of-Western-Philosophy/Bertrand-Russell/9781416599159",
+      "access": "OFFICIAL_PUBLISHER_OPEN_EXCERPT_CHAPTER_I_READ_NON1945_FACSIMILE",
+      "read_scope": "Simon & Schuster official edition excerpt opening 'The Rise of Greek Civilization' read: Russell says Egypt and Mesopotamia already had much civilization, attributes distinctive mathematics, sciences, philosophical freedom to Greeks, then qualifies poetry/religion and Fate as possible source of science's natural-law concept. Exact text compared conceptually to S282 earlier Russell on Fate/math beauty and O'Donnell S281 interpretation. Modern publisher HTML excerpt not 1945 first printing page facsimile or entire book.",
+      "supports": "Publisher-author text context for proper reading of Russell's extraordinary Greek-civilization claims and his admission of pre-Greek civilization and speculative causal hypothesis; enables text-level but not edition-critical comparison with 1903/1907 essays.",
+      "does_not_support": "Does not establish Greece invented all calculation in historical fact, or prove Fate→science cause, or show first-impression 1945 wording/variants; publisher excerpt is same Russell book as S01, not independent reviewer."
     }
   ]
 }

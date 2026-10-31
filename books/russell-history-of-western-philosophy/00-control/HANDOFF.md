@@ -1,20 +1,21 @@
-# 罗素《西方哲学史》接力｜R01-X 1940–41课程、购书和稿本的BRACERS原档引录（2026-10-31）
+# 罗素《西方哲学史》断点续连｜R01-Y：九册速记档案与潜在美学（2026-10-31）
 
-仓库`Urizums/edit-Philosophy-book-adaptation` 分支`research/russell-r00-r03-migration`，仅`books/russell-history-of-western-philosophy/`，继续原[Draft PR #41](https://github.com/Urizums/edit-Philosophy-book-adaptation/pull/41)，不Ready、不合并，不运行或触发GitHub Actions/CI。
+仓库`Urizums/edit-Philosophy-book-adaptation` 分支`research/russell-r00-r03-migration` 项目`books/russell-history-of-western-philosophy/`。[Draft PR #41](https://github.com/Urizums/edit-Philosophy-book-adaptation/pull/41)，不得Ready、merge、force push、触发Actions/CI。
 
-## 成果不重复
+## 这轮真实成果
 
-R01**194张provisional候选卡**：A7+B8+C9+D4+E7+F4+G8+H8+I6+J6+K7+L10+M10+N9+O10+P9+Q10+R10+S9+T8+U10+V8+W8+X9。源卡总**278**；X新增S267–S278十二条，都是McMaster BRACERS之RA3 1683群中12个可定位原始信件/会议/提纲的**馆员公开引录**，**不是**我们看到12份信件原页。R02原7、R04原8、R05原22、R06原18、R07既有卡不双计。
+R01累计**202张provisional候选卡**，公式A7+B8+C9+D4+E7+F4+G8+H8+I6+J6+K7+L10+M10+N9+O10+P9+Q10+R10+S9+T8+U10+V8+W8+X9+Y8。来源从278升**283**（新S279–S283），S262原位增加同一RA3编号身份冲突。R02、R03、R04、R05、R06、R07原卡数未改/不双计。
 
-1. `#121553`1940/12哲学与欧洲文化发展课程大纲仅目录；`#121552`Barnes会议记录Russell推荐Murray《Five Stages Greek Religion》与Plutarch《Lives of Lycurgus/ Alexander》，未实读原会议纸。
-2. `#121559`古典研究书单Bury、Murray、Jowett Plato、Oxford Aristotle；`#121561`Russell**1941/01/12实际借到Barnes个人Plato**；`#121564`1/27 Oxford Aristotle四卷缺货，但`#121569`2/25他确收到三卷，其中Metaphysics与Ethics最受重视。**直接可证资料获取，而非直接证明1945某页的思想影响**。
-3. `#121574`3/24 Russell拟每周5000词请人打字并将短摘要和不能出版者分开；`#121576`3/28有Phaedo讲课摘要，且馆员明确说Barnes Foundation files contains **very large typescript of Russell's HWP lectures**。这比只有McMaster RA3 1832 Box16.81学生笔记提供额外作者近文本线索；原课稿一页未读、今天的实际可访问性尚未问清。
-4. `#121580`5/10Russell拟5/22前结束Aristotle、5/29讲希腊科学/天文；`#121594`9/24向Barnes要求《Cambridge Medieval History》多卷本，以备秋季中世纪课程。计划不等于实际完成；书单与请求不等于书被读。
-5. **新纠错标记**：`#121559`登记日期**1941/10/01**，但`#121560`是1/10 Sam Soffer被逐且指向121559、`#121561`是1/12借Plato且指向121559，`#121562`1/14又谈购书。明显至少有一个档案日期或交叉引用信息不一致。**不擅自纠正成1/10**，等原始信件或机构回复。
-6. R01-W想要第三位完整同时代评论家仍未获得；R01-X这次选择真正直接历史形成史证据，不谎称Birker全文、Cunningham/Sabine全文或Barnes课程正文已得。
+**S279档案实证级跃迁**：McMaster 2021馆员Kenneth Blackwell/Bridget Whittle在《Russell》n.s.41(2021):179–180正式公布 RA3 1832 Bob/Sandy London捐的9册约1061页Barnes 1941/01/02至1942/12/10课堂速记，含书单/讨论，原址PDF文字读取；PDF截图被Not Authorized拦，**没有读任何1061页原稿**。已有S262 McMaster Box16.81网页称`Notes created by a student`，2021馆员报告则称`Barnes stenographer`；2022编辑也说速记稿。**不能把同一馆藏号算两套独立课稿**，也不知学生=速记员或馆目差异。
 
-成果：[九卡](../02-annotations/R01-x-barnes-archival-chain.md) · [文献取得/课程时间矩阵](../03-comparisons/R01X-BARNES-PRIMARY-ARCHIVAL-CHAIN.md) · [访问/日期矛盾](../05-audit/R01X-ACCESS-AND-DATE-AUDIT.md) · [JSON断言](../05-audit/R01X-ASSERTION-LEDGER.json)。
+**S280课堂原始发表路径**：Russell原讲与Andrew Bone2022《Social and Moral Aspects of the War》，Russell journal42(1):52–62 DOI10.15173/russell.v42i1.5212。PhilPapers露编辑导言可读：3/2/1941周日特殊政治讲演有两份14页速记本，160听众、夹在苏格拉底/斯巴达两堂周四哲学课之间。**编辑强调其更像摘要/没有罗素本人批准的证据**；2022完整发表讲稿正文仍未取得，别声称已读完整第一手稿。
 
-## R01-Y操作目标
+**S281真实OA学术章对读**：C Oliver O'Donnell2024《Bertrand Russell, Albert Barnes, and the Place of Aesthetics...》Routledge DOI10.4324/9781003380955-5 pp77–93正文缓存PDF文字可读、实际读主要页77–83+后文若干，屏幕截图403过期；其引用Russell**1941开讲第一页**属学者引句，不等于我们读了那张速记原页；关于Russell和Barnes/Dewey科学观、逻辑原子论与艺术教育不匹配是实质可论辩观点，`aesthetics=8,paint+painting=6`尚未本项目按版次复核。
 
-优先实得：Barnes Foundation现有HWP大型打字课稿可查目录/申请方式，McMaster RA3 1832/Box16.81学生笔记原扫描，BRACERS#121559原纸日期（当前矛盾）；有真原件才对比R02 Phaedo/R05 Aristotle/R06 medieval。馆方明确No public transcription，尚未请求/收到任何文件。若访问受限，**立即转向其他哲学家篇的直接原典，不要重复12张馆藏记录凑卡**。不得创建Actions/CI、不编辑其他分书/根README/PR37、无force/merge/Ready。
+**S282/S283直接作者原文**：1903《A Free Man's Worship》、1907《The Study of Mathematics》Russell1917结集的本人文章真正英文本直接读：悲剧/命运/人造理想、数学的冷峻审美/严格逻辑和纯粹形态；1917序言自己说早年善恶客观性信念已变化。出版社HWP ChapterI原文公开摘录可读，希腊思想、先有埃及美索文化、命运/自然律的推测；1945first-print仍未看。
+
+**本批新论证**：‘罗素一生没有审美观’直接不成立；‘1945哲学史缺系统美学理论/教学未适应Barnes美术院校’仍可能成立，但不能只数关键词或把私人数学美感当完整艺术哲学。跨年Fate共词不能自动建立1903→1945逐句引用链。详见[八卡](../02-annotations/R01-y-lecture-aesthetics.md)、[证据矩阵](../03-comparisons/R01Y-LECTURES-AESTHETICS-WITNESS-CROSSWALK.md)、[访问账](../05-audit/R01Y-ACCESS-LOG.md)。
+
+## 后续R01-Z明确动作
+
+不要重复十余张馆目。只有取得McMaster **RA3 1832 Box16.81**真实一页、Barnes Early Education Records IV作者课稿真实一页、或Bone2022已发表14页讲稿正文任一，才做新课堂原文研究。现有档案馆材料请求信息见旧S262、S279；无需声称外部请求已发。第三位1940年代完整评论仍未读。若访问继续限制，向R02/R03直接原典推进；R01不会靠只做文件目录无休止计数。全部provisional，绝不创建、运行、触发CI/Actions；不动其它书、PR37或根README。

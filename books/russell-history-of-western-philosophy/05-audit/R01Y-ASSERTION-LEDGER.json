@@ -1,0 +1,109 @@
+{
+  "date": "2026-10-31",
+  "batch": "R01-Y",
+  "card_count": 8,
+  "r01_cumulative_count": 202,
+  "source_cards_after": 283,
+  "source_ids_added": [
+    "S279",
+    "S280",
+    "S281",
+    "S282",
+    "S283"
+  ],
+  "S262_documentary_witness_identity_conflict_flagged": true,
+  "acquisition_1832_nine_volumes_approx1061_pages_institutional_report_read": true,
+  "any_of_1061_original_lecture_pages_read": false,
+  "any_Russell_approved_stenographic_lecture_transcript_authenticated": false,
+  "published_2022_editors_open_excerpt_read": true,
+  "published_2022_full_paper_read": false,
+  "ODonnell2024_academic_pdf_text_sections_read": true,
+  "ODonnell2024_pdf_screen_visual_read": false,
+  "Russell_original_essays_1903_1907_later_1917_reprints_selected_read": true,
+  "original_1903_1907_periodical_scans_seen": false,
+  "Russell_1945_first_print_seen": false,
+  "Russell_1945_aesthetics_word_counts_independently_recomputed": false,
+  "github_actions_ci_triggered": false,
+  "independent_review": false,
+  "items": [
+    {
+      "id": "R01Y-C01",
+      "status": "provisional",
+      "sources": [
+        "S279",
+        "S262",
+        "S275"
+      ],
+      "independent_review": false
+    },
+    {
+      "id": "R01Y-C02",
+      "status": "provisional",
+      "sources": [
+        "S262",
+        "S279",
+        "S280"
+      ],
+      "independent_review": false
+    },
+    {
+      "id": "R01Y-C03",
+      "status": "provisional",
+      "sources": [
+        "S280",
+        "S279",
+        "S273"
+      ],
+      "independent_review": false
+    },
+    {
+      "id": "R01Y-C04",
+      "status": "provisional",
+      "sources": [
+        "S281",
+        "S279",
+        "S267"
+      ],
+      "independent_review": false
+    },
+    {
+      "id": "R01Y-C05",
+      "status": "provisional",
+      "sources": [
+        "S282",
+        "S281"
+      ],
+      "independent_review": false
+    },
+    {
+      "id": "R01Y-C06",
+      "status": "provisional",
+      "sources": [
+        "S282",
+        "S283",
+        "S281"
+      ],
+      "independent_review": false
+    },
+    {
+      "id": "R01Y-C07",
+      "status": "provisional",
+      "sources": [
+        "S282",
+        "S281"
+      ],
+      "independent_review": false
+    },
+    {
+      "id": "R01Y-C08",
+      "status": "provisional",
+      "sources": [
+        "S281",
+        "S282",
+        "S283",
+        "S11"
+      ],
+      "independent_review": false
+    }
+  ]
+}

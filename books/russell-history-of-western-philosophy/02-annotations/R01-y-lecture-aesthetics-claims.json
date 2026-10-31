@@ -1,0 +1,135 @@
+{
+  "schema_version": "0.1",
+  "date": "2026-10-31",
+  "batch": "R01-Y",
+  "status": "provisional",
+  "cards": [
+    {
+      "id": "R01Y-C01",
+      "title": "九册约1061页课堂转录已正式入藏：不再只称'可能有学生笔记'",
+      "sources": [
+        "S279",
+        "S262",
+        "S275"
+      ],
+      "locator": "2021 McMaster published acquisitions p180; RA3 1832 Box16.81",
+      "observation": "档案人员正式记载1941-01-02至1942-12-10的9册约1061页转录，带阅读书单和师生讨论，2020–21年由Bob/Sandy London捐入；旧S275的Barnes 'very large typescript'与这些是否同套/复制仍待实体核。",
+      "value": "真实的独立档案持有与范围已确定，大幅收窄原始课堂论证证据链的定位，不必假定所有讲课材料都已消失。",
+      "limit": "我们没有打开1061页任一实际正文，报告本身是现代档案库存，不是完整原典已读或三次独立文本见证。",
+      "status": "provisional",
+      "independent_review": false,
+      "original_1941_typescript_page_viewed": false
+    },
+    {
+      "id": "R01Y-C02",
+      "title": "同一家大学对笔记者的身份出现分歧，阻止错误地拆出两套档案",
+      "sources": [
+        "S262",
+        "S279",
+        "S280"
+      ],
+      "locator": "McMaster live RA3 1832 finding aid 'student'; 2021 archivists 'stenographer'; Bone2022 notes",
+      "observation": "McMaster动态馆目明说'Notes created by a student in the class'，该校档案研究人员在2021印刊却写'Barnes’ stenographer'。2022编辑亦把个别讲稿称为速记稿，并对原作者认证提出质疑。",
+      "value": "采用同一accession/Box最先按一套材料处理；可能学生兼速记员或编目时概称学生，但无法根据现有资料选一或认定两个藏本。",
+      "limit": "没有名单、馆内物件交叉登记、扫描和手写/打字特征；也不知道Barnes Foundation原藏大打字稿和McMaster获赠九册是否是同一来源复印。",
+      "status": "provisional",
+      "independent_review": false,
+      "original_1941_typescript_page_viewed": false
+    },
+    {
+      "id": "R01Y-C03",
+      "title": "1941年3月2日的特殊政治讲演已有正式编校发表，但并非罗素亲自审定的课稿",
+      "sources": [
+        "S280",
+        "S279",
+        "S273"
+      ],
+      "locator": "Russell/Bone2022 pp52–62 editorial exposed segment; Mar2 1941 14-page special talk",
+      "observation": "书目和编辑导言确证该政治讲演速记稿十四页两份、当日星期日独立于周四哲学课程，关注美国介入战争、孤立主义与和平立场改变；编辑明确提醒纪要并非逐字稿且无作者审批证据。",
+      "value": "可检首次真实刊行一个Barnes原始讲稿的文本路线，而且把自然历史课/特殊时事演讲分开，避免用战时政见一次讲座代表Russell全部哲学史课程。",
+      "limit": "本批只读编辑公开说明，不把2022正文后半/讲演原文说成已全文亲读；目前也没有与1945章段一对一匹配内容。",
+      "status": "provisional",
+      "independent_review": false,
+      "original_1941_typescript_page_viewed": false
+    },
+    {
+      "id": "R01Y-C04",
+      "title": "2024专题研究首次引到1941年1月首讲原话，读到的是学者引用而不是我们亲开速记页",
+      "sources": [
+        "S281",
+        "S279",
+        "S267"
+      ],
+      "locator": "O'Donnell2024 open-access pp77–81, quotes Russell1941 first lecture p1",
+      "observation": "O'Donnell基于Barnes Foundation 1941档案把Russell首讲写成一项从有文明的思想起源到现代的思想史课程；又记录在画作充满的画廊里讲科学/哲学史的教学反差。",
+      "value": "课稿形成时的文化史学目标不仅有书目，出现了一个可追溯至1941原讲录p1的真实短引，可以在以后对照1945前言对历史与文化关联的承诺。",
+      "limit": "原1941 p1并非本研究本人直接打开；O'Donnell的解读与其引的短句必须分开，PDF文字层可读但独立截图403。",
+      "status": "provisional",
+      "independent_review": false,
+      "original_1941_typescript_page_viewed": false
+    },
+    {
+      "id": "R01Y-C05",
+      "title": "‘数学具有冷峻的美’不是2024学者回填：Russell 1907作者原文自己说的",
+      "sources": [
+        "S282",
+        "S281"
+      ],
+      "locator": "Russell 'The Study of Mathematics', 1907; 1917 collection pp58–70",
+      "observation": "直接读1917编辑转录的作者原著：数学除了真理还追求雕塑一般的冷峻美，逻辑严格性和审美价值互相联结；数学世界被说成不同于暂时欲望的非人类必然性。",
+      "value": "更精准评价Russell是有明确的理性/抽象审美观，但1945史书中对造型艺术和审美理论的系统阐释比较薄弱，不能把‘缺美学章节’等同‘作者不具有审美价值判断’。",
+      "limit": "1907期刊首印未目视，2017以后作者不一定完全不变；这不等于给罗素发明完整艺术哲学。",
+      "status": "provisional",
+      "independent_review": false,
+      "original_1941_typescript_page_viewed": false
+    },
+    {
+      "id": "R01Y-C06",
+      "title": "《自由人的崇拜》的悲剧美与命运观连到1945自然律溯源，但不是同一因果证明",
+      "sources": [
+        "S282",
+        "S283",
+        "S281"
+      ],
+      "locator": "Russell 'A Free Man's Worship' 1903; 1917 collected pp46–57; HWP Chapter I official extract",
+      "observation": "Russell1903文章以悲剧、想象和反抗命运表达人的价值创造；1945《希腊文明的兴起》另猜测命运/必然观可能激起自然律信仰。两者原作者文本可直接比：前者伦理审美理想，后者文化史经验因果假说。",
+      "value": "建立跨书主题联系时必须问用词如何跨修辞/认识论/历史学三层转换：共同Fate不自动证明希腊的科学产生是受神学命运观造成。",
+      "limit": "没有1930-40年代作者形成史札记串起两者，书外跨年语词相似不能宣作者在1945逐句自我引用。",
+      "status": "provisional",
+      "independent_review": false,
+      "original_1941_typescript_page_viewed": false
+    },
+    {
+      "id": "R01Y-C07",
+      "title": "1917罗素本人承认1903伦理观变化，长线审美不能抹平其思想发展",
+      "sources": [
+        "S282",
+        "S281"
+      ],
+      "locator": "1917 Russell preface for Mysticism and Logic; Independent Review1903",
+      "observation": "Russell在1917序言明确称自己对《自由人的崇拜》所含善恶客观性的确信下降，虽然仍赞同其面临非宗教困境的总体人生立场。",
+      "value": "不能用1903浪漫化伦理话语直接定义1941讲师或1945史学者的全部哲学承诺；要把稳定审美偏好与已承认变动的伦理认识论前提区分。",
+      "limit": "其1917声明非1945全部自我修订，可能仍有未说明的细化，需以后独立时段原文核验。",
+      "status": "provisional",
+      "independent_review": false,
+      "original_1941_typescript_page_viewed": false
+    },
+    {
+      "id": "R01Y-C08",
+      "title": "Barnes的Dewey式整体艺术教育与Russell逻辑原子论的实际张力，且Russell并非对艺术全无认识",
+      "sources": [
+        "S281",
+        "S282",
+        "S283",
+        "S11"
+      ],
+      "locator": "O'Donnell2024 pp80–83; Russell 1907 full selected; HWP official Chapter I and Russell Plato chapter S11",
+      "observation": "O'Donnell把Barnes教育里有机体—环境整体的实用主义与Russell分析元素的逻辑原子论相对照，指出书中'aesthetics'词很少、Painting等也少；但Russell自己1907明确谈数学美，1945在Plato论审美对象/美本身与认识论。",
+      "value": "保留强批评‘课程处在艺术机构，却没有充分回答艺术训练诉求’；同时反证更粗的‘罗素著作没有艺术/美的论题’。在评读时区分关键词计数、哲学论题覆盖、教学对象匹配和美学专论四个不同量。",
+      "limit": "O'Donnell的八次/六次是他自己的词频报告，尚未按所用印次亲自重跑；Barnes与Russell政治/教学摩擦还有其他因素，不能单凭审美错位推断课程终止因果。",
+      "status": "provisional",
+      "independent_review": false,
+      "original_1941_typescript_page_viewed": false
+    }
+  ]
+}
