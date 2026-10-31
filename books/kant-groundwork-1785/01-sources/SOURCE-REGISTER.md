@@ -1,5 +1,9 @@
 # 来源登记与证据范围
 
+## 2026-10-31 AA437–439连续来源与p83.23邻接异文（数字D1）
+
+新增[AA437](https://korpora.org/kant/aa04/437.html)、[AA438](https://korpora.org/kant/aa04/438.html)、[AA439](https://korpora.org/kant/aa04/439.html)行级德文复核，与[1785初版Orr原印p81–85数字转录](https://groundlaying.appspot.com/html/gms1785_table.html)对照，并由[Orr差异说明#117](https://groundlaying.appspot.com/html/diffNotes.html)确立1785p83.23`Dennoch`/1786p83.23`Demnach`的**D1**读法。交付[AA437.05–439.34连续中文自译](../02-annotations/AA437-439-GOOD-WILL-TO-KINGDOM-AUTONOMY-DUTY-VERSIONED-2026.md)、[两个评价层级哲学审计](../05-audit/AA438-439-DENN-DEM-KINGDOM-PERMISSIBILITY-VALIDITY-AUDIT-2026.md)和独立[机器登记](ADJACENT-SECOND-SECTION-EDITION-LOCI-2026.json)。**完全没有获得1785或1786原印p83图像**；前次BSB/IA与Paderborn分节大PDF及Canvas仍有访问限制；无新D3。不得将学术AA网页或作者数字转录写成原始书页。
+
 状态：已完成AA 4:393–400转录阅读，并于2026-10-28首次实际检视1786第二版印页12–17图像。**1785初版图像仍未核验，故双版底本未冻结。** 原典图像、转录、书目与现代研究严格分层。
 
 ## 2026-10-31 新增专题来源：学院版AA的编辑错误、标点与真实版本证据
