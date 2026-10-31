@@ -1,5 +1,9 @@
 # 来源登记与证据范围
 
+## ## 2026-10-31 AA440–441德文新锚与R-B2/O1证成分层来源
+
+已[逐行重核AA439–441网页德文](https://korpora.org/kant/aa04/440.html)，以[AA445.01–15](https://korpora.org/kant/aa04/445.html)确认康德明区分第二部分已做的分析性原则识别与其综合先天命题效力尚未证明；[AA441](https://korpora.org/kant/aa04/441.html)则说明他律不只是倾向，也可根据理性表象而形成对某个欲求对象有条件的命令。[Orr1785数字原印p86–89](https://groundlaying.appspot.com/html/gms1785_table.html)与[分版#120–124](https://groundlaying.appspot.com/html/diffNotes.html)提供第87/88印页A1/A2 D1异文，**没有原印p87–89图片**。新增自译[AA439.35–441.24](../02-annotations/AA439-441-DIGNITY-AUTONOMY-HETERONOMY-VERSIONED-CHINESE-2026.md)、[G2/O1哲学审计](../05-audit/AA440-441-ANALYTIC-ID-SYNTHETIC-BINDING-HETERONOMY-2026.md)，[新邻接异文X登记](ADJACENT-SECOND-SECTION-EDITION-LOCI-2026.json)与[O1机读层](../03-comparisons/O1-FORM-OBJECTIVITY-EDITION-PRESSURE.json)。现代学术并列参考：[SEP Kant's Moral Philosophy](https://plato.stanford.edu/entries/kant-moral/)与[Eckert-Kuang2025](https://onlinelibrary.wiley.com/doi/full/10.1111/ejop.13026)，并未新完成两篇论文的独立盲审；不将意见当原书D3或外部证明。
+
 ## 2026-10-31 AA437–439连续来源与p83.23邻接异文（数字D1）
 
 新增[AA437](https://korpora.org/kant/aa04/437.html)、[AA438](https://korpora.org/kant/aa04/438.html)、[AA439](https://korpora.org/kant/aa04/439.html)行级德文复核，与[1785初版Orr原印p81–85数字转录](https://groundlaying.appspot.com/html/gms1785_table.html)对照，并由[Orr差异说明#117](https://groundlaying.appspot.com/html/diffNotes.html)确立1785p83.23`Dennoch`/1786p83.23`Demnach`的**D1**读法。交付[AA437.05–439.34连续中文自译](../02-annotations/AA437-439-GOOD-WILL-TO-KINGDOM-AUTONOMY-DUTY-VERSIONED-2026.md)、[两个评价层级哲学审计](../05-audit/AA438-439-DENN-DEM-KINGDOM-PERMISSIBILITY-VALIDITY-AUDIT-2026.md)和独立[机器登记](ADJACENT-SECOND-SECTION-EDITION-LOCI-2026.json)。**完全没有获得1785或1786原印p83图像**；前次BSB/IA与Paderborn分节大PDF及Canvas仍有访问限制；无新D3。不得将学术AA网页或作者数字转录写成原始书页。
