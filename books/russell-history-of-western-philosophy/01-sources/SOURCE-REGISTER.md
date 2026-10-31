@@ -193,3 +193,13 @@ All exact access limits and next steps: [R01-K cards](../02-annotations/R01-k-wi
 - **S216** 新发现G. Watts Cunningham1946《Philosophical Review》55(6):694–698书评正式目录，JSTOR正文/所谓XML仍无可读文本；不得给评论者凭空安立正反观点。Sabine/Janzen/Roberts仍只metadata。
 
 [九卡](../02-annotations/R01-p-triangle.md) · [对照矩阵](../03-comparisons/R01P-PLATO-KANT-AQUINAS-CLAIM-CROSSWALK.md) · [访问日志](../05-audit/R01P-ACCESS-LOG.md)。
+## R01-Q 2026-10-31｜Russell跨章逻辑史、阿拉伯哲学原创和传递的双向回审
+
+- **S217**：狄奥根尼·拉尔修VII§§79–81（R.D.Hicks1925 Loeb英译Wikisource）**五种斯多葛不可证式实读**，虽有古代叙述但不是克律西波原稿/Wikisource未连底本扫描。
+- **S218**：SEP Strobino2018《伊本·西那逻辑》§§5.1.2/6.7实读，明列五类纯/混合假言三段论、模态推理和科学证明，作者阿语Qiyās IV–VI原页**本批没直接读**。
+- **S219**：2025新版SEP《Ibn Rushd》§9.1阿语接受史，实际读具名后继者/争论者与希伯来/拉丁三路区分；条目引Ben Sharīfa39门生统计但本批未亲阅39篇原书。
+- **S220**：Cambridge2005阿拉伯哲学原文选集导论**publisher摘要**，支持希腊承袭与原创性并存，但未读xi–xl全文。
+- **S221**：Ibn Sina逻辑卷《三段论》**现代阿语编辑者导言p14**对条件/析取推理旧源的争议，**不是伊本西那作者原文**。保留相反解释，不自动判任何人独创全部五式。
+- **S222**：Griffel2009 OUP《安萨里哲学神学》第6章论第17论因果理论双解释**仅公开摘要**，不宣读完第147–174页。
+- **S223**：UConn2016中世纪后承逻辑简短研究演讲简介，具1285–1341研究高活动时间轴，**非完整讲座或拉丁原著**。
+- **旧S65/S66**：SEP古代逻辑、拉丁中世纪后承理论进一步核读；**旧S80/S88**：SEP安萨里§7和安萨里1963 Kamali翻译**作者第4序/Problem XVII指定段实际扩读**。前述中文原创研究在[Q十卡](../02-annotations/R01-q-logic-medieval.md)；全部provisional。

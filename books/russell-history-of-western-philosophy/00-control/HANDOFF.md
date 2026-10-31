@@ -1,21 +1,21 @@
-# 罗素《西方哲学史》2026-10-31 接力断点｜R01-P / R07-C
+# 罗素《西方哲学史》长期研究接力：R01-Q实证完成（2026-10-31）
 
-`Urizums/edit-Philosophy-book-adaptation` / `research/russell-r00-r03-migration` / `books/russell-history-of-western-philosophy/`；沿用[Draft PR #41](https://github.com/Urizums/edit-Philosophy-book-adaptation/pull/41)，保持Draft。
+仓库`Urizums/edit-Philosophy-book-adaptation`，分支`research/russell-r00-r03-migration`，目录`books/russell-history-of-western-philosophy/`，[PR #41](https://github.com/Urizums/edit-Philosophy-book-adaptation/pull/41)依然Draft。不新开PR、不合并、不要CI。
 
-## 本轮做完的真实研究
+## R01-Q已完成的突破
 
-R01现 **122张候选卡**：A7+B8+C9+D4+E7+F4+G8+H8+I6+J6+K7+L10+M10+N9+O10+P9。不是独立审核通过。R02/R03/R04/R05/R06/R07的旧正文、候选卡状态不静默升级。本轮是跨读后的新增九卡和对应矩阵。
+R01累计**132张provisional候选卡**，构成为 A7+B8+C9+D4+E7+F4+G8+H8+I6+J6+K7+L10+M10+N9+O10+P9+Q10。R05仍A8+B6+C8=22卡；R06仍A8+B3+C7=18卡；R07情况不改变。本批Q是跨分支研究增量，不往R05/R06重复新增计算研究卡。
 
-- Russell重新排印PDF（新登记S210）在Book I Plato p126–128、Phaedo p141–142、Kant p710–711、Aquinas p459–462**实际读到上下文文字**；PDF截图p0/88/92/104/318/412虽可见，但中心争点的原书印刷摄影均没读到；PDF目录/编码存在噪声，不等于1945首印。
-- **Plato**：Russell批‘柏拉图所画Socrates’不诚实，明示是角色而非历史人物；又赞Parmenides理念论自我反省。Ad Fontes希腊+英语Parm 130–135实读，SEP2026说明多种诠释争议。区别情节人物/写作者，不乱说严格自相矛盾。
-- **Kant**：Korpora原德文AA4:422完整细核有钱荒、明知还不起、故意作虚假承诺，Russell p710却写普通借钱与钱会用光；这是一处可定位的行动准则对象变更。其自杀论证亦有maxim压缩，要分别核。**尚非初版图片认证，不据单处判康德整个道德体系已胜。**
-- **Aquinas**：《De aeternitate mundi》基于1976 Leonine英译完整短文与《神学大全》I q46 a1–2英文译文实读：作者对世界无时间开端的逻辑可能/实际上信开始有清晰区分。Russell自己p461先赞其陈述对立论证的公平，p462才做总否定；Broad1947反论不是简单宗教好恶。后出译本不是中世纪原印/作者原笔。
-- **R07-C只新增第三评家的可核目录**：G Watts Cunningham, Philosophical Review55(6)1946 pp694–698 DOI10.2307/2181652，JSTOR正文和XML只见JS壳；旧Sabine、Janzen、Roberts仍无具体观点可读。不能声称已读三位1940年代书评。
+1. Russell Book I chXXII Aristotle's Logic p194–202称死路与二千年停滞，但他在Book I Stoicism p256–258明载Chrysippus发明假言/选言推理。这是**跨章范围/量词冲突**而不是‘Russell完全不知道斯多葛逻辑’。S217 Diogenes Laertius VII79–81(Hicks1925英译)古代次级转述列出五个不可证式，S66布里丹14世纪中世纪逻辑创新；仍不画Stoic→Buridan直接继承箭头。
+2. Russell II.X p426对Avicenna/Averroes仅称评论家、阿语思想无原创。S218 SEP Ibn Sina's Logic §§5.1.2/6.7具体论五类条件/选言/直言假言式和模态技术，S221阿文编辑preface又对部分式的古人先驱作反方。**没有阅读Qiyās原阿文主章**；此前R06-C已看Ilāhiyyāt I.5–7阿文，别混两卷。
+3. Russell把Algazel当拒绝所有哲学的正统派。S88 Kamali1963英译《哲学家的矛盾》Preface IV作者本人明确认可逻辑数学、限定争论形上学的特定证明；Problem17否定感知随伴证明必然，而不是说观察到的火棉结合不发生。S80 SEP和S222 Griffel摘要说明偶因论/次级因果学界仍分歧（Griffel2009只摘要）。
+4. Russell说Averroes在穆斯林哲学是死路、欧洲新起点，S219 SEP Ibn Rushd 2025 §9.1指39学生学者研究与具名Ibn Tumlus、al-Miklati、Ibn Haydur、Ibn Taymiyya、Ibn Khaldun等（后学文字未由本项目亲读）。相对强弱可以接受，‘完全无后继’不可接受。
+5. 正面保存Russell阿拉伯—拉丁—犹太翻译渠道、当时亚里士多德逻辑先驱贡献；后见原创不否定传播意义。
 
-详细成果：[九卡正文](../02-annotations/R01-p-triangle.md)／[三元对照](../03-comparisons/R01P-PLATO-KANT-AQUINAS-CLAIM-CROSSWALK.md)／[访问和反证](../05-audit/R01P-ACCESS-LOG.md)。源卡S210–S216，原有S111/205未重复计新评论。
+成果：[十卡正文](../02-annotations/R01-q-logic-medieval.md)、[跨文明逻辑/传播矩阵](../03-comparisons/R01Q-LOGIC-TRANSMISSION-CRITIQUE.md)、[访问日志](../05-audit/R01Q-ACCESS-LOG.md)、[断言账](../05-audit/R01Q-ASSERTION-LEDGER.json)。新增来源S217–S223；S65/S66/S80/S88按本轮真实读段升级访问范围。
 
-## 下轮建议：按实际工作继续，而不是再规划
+## R01-R实际行动接力
 
-R01-Q转到另一条Russell跨区域思想谱系（如R06古典阿拉伯到拉丁、R05逻辑创新）挑具名强批+强成功；或R07-C从Cunningham、Sabine等合法原文渠道取得第三评家一个真正段落，必须正文可读才升级，否则不阻塞整体研究。
+优先R05-D与R06-D正向取证：一项阿拉伯原文真正属于Ibn Sina Qiyās五种假言式之一、一项布里丹拉丁原著《论后承》、一项Ibn Rushd具名学生/神学反驳者原书；成功则能从SEP二手论证走向真正原语核证。找不到可暂换R07第三位1940s书评全文，但不得重做过去已经有的原创卡。
 
-**操作边界**：从不运行、触发、启用、创建GitHub Actions/CI（额度已耗尽）；禁止修改其他书、仓库根、PR #37、workflow；不把Draft Ready/merge；不把候选叫独立专家核准；原书版权文字不上传全本。
+必须继续遵守用户的GitHub Actions/CI配额禁令：不创建启用触发或运行GitHub Actions；不动工作流、根README、其他书或PR37；不Ready、merge/force push；不上传受版权保护的整本书；所有卡provisional，不冒充独立终审、原印摄影校勘。

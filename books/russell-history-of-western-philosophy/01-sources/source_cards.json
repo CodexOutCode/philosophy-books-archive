@@ -593,8 +593,8 @@
       "type": "scholarly_secondary",
       "url": "https://plato.stanford.edu/entries/logic-ancient/",
       "access": "scoped_read",
-      "read_scope": "SEP Ancient Logic, Aristotle and Stoic sections",
-      "supports": "Term and sentence logic historical distinctions",
+      "read_scope": "SEP Ancient Logic, Aristotle and Stoic sections; R01-Q rereread SEP §5 Stoic vs Aristotle and §1 peripatetic successors, in combination with Diogenes Book VII S217; distinct scholastic work, not primary Greek.",
+      "supports": "Term and sentence logic historical distinctions; identifies Stoic propositional logic as genuine original theoretical development after Aristotle.",
       "does_not_support": "Not a Greek primary source"
     },
     {
@@ -602,8 +602,8 @@
       "type": "scholarly_secondary",
       "url": "https://plato.stanford.edu/entries/consequence-medieval/",
       "access": "scoped_read",
-      "read_scope": "SEP Medieval Theories of Consequence intro and Buridan section",
-      "supports": "Medieval sentential consequence and formal validity",
+      "read_scope": "SEP Medieval Theories of Consequence intro and Buridan section; R01-Q direct fuller SEP 2024 section3.3 Buridan treatise c1330s, formal/material consequences and passage warning Stoic logic had little direct transmission; separate novelty versus influence.",
+      "supports": "Medieval sentential consequence and formal validity; fourteenth-century Buridan and predecessors demonstrate genuine non-stagnant medieval logic.",
       "does_not_support": "Not independent reading of Buridan Latin primary"
     },
     {
@@ -728,8 +728,8 @@
       "type": "specialist_encyclopedia",
       "url": "https://plato.stanford.edu/entries/al-ghazali/",
       "access": "scoped_text_or_specialist_analysis_read",
-      "read_scope": "SEP al-Ghazali 2026 entry §§3,7, Incoherence 20 disputations and causality 17",
-      "supports": "Challenge to demonstrative status and complex adoption of philosophy, not total hostility",
+      "read_scope": "SEP al-Ghazali 2026 entry §§3,7, Incoherence 20 disputations and causality 17; R01-Q extended full SEP §7.1–7.4 alternate occasionalism and dependent secondary causation including fourfold Problem17, and discussion §3 'refutations' not math/logic blanket prohibition; 2026 study date.",
+      "supports": "Challenge to demonstrative status and complex adoption of philosophy, not total hostility; epistemic non-necessity vs ontic disavowal of all causes and complex adoption of philosophical arguments.",
       "does_not_support": "No direct reading of Ghazali Arabic Incoherence 17th disputation or full critical edition"
     },
     {
@@ -800,8 +800,8 @@
       "type": "al_ghazali_english_primary_translation_1963",
       "url": "https://www.ghazali.org/incoherence-of-the-philosophers-s-kamali/",
       "access": "discussion_17_scoped_read",
-      "read_scope": "Kamali 1963 English translation of al-Ghazali Tahafut Problem XVII, first position fire-and-cotton and second reply regarding changed properties",
-      "supports": "Distinguishes observed conjunction from necessary connection and presents alternative natural-disposition response",
+      "read_scope": "Kamali 1963 English translation of al-Ghazali Tahafut Problem XVII, first position fire-and-cotton and second reply regarding changed properties; R01-Q additionally read Kamali1963 entire preface fourth on validity of mathematics/logic, logical instruments, three independent critique domains; ProblemXVII opening and its context, not Arabic original.",
+      "supports": "Distinguishes observed conjunction from necessary connection and presents alternative natural-disposition response; self-authored admission of logic's usefulness directly rebuts absolute 'all philosophy dangerous' label.",
       "does_not_support": "Not Arabic original; no collation with modern scholarly bilingual edition; Kamali translation reliability disputed"
     },
     {
@@ -1928,6 +1928,69 @@
       "read_scope": "JSTOR Philosophical Review volume55 number6 Nov1946 TOC names G. Watts Cunningham review of Russell A History of Western Philosophy pp694–698 DOI 10.2307/2181652. Attempts to open full article and XML both returned one-line JS shell, no readable argument. Existing 1946 Sabine AHR pp485–486, Janzen APSR pp603–605, 1948 Roberts Isis pp268–270 remain publisher catalog only, not misrepresented as read.",
       "supports": "One additional independent contemporaneous review candidate in a philosophy-specific venue and a narrower next retrieval target.",
       "does_not_support": "No author evaluation, criticism or endorsement attributable to Cunningham; third-reviewer full text still blocked."
+    },
+    {
+      "id": "S217",
+      "type": "Diogenes_Laertius_Loeb_1925_English_Book_VII_Stoic_indemonstrables",
+      "url": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_VII",
+      "access": "DIRECT_READ_BOOK_VII_SECTIONS_79_81_WEB_TRANSCRIPT",
+      "read_scope": "Read Robert Drew Hicks 1925 Loeb English translation of Diogenes Laertius Lives Book VII §§79–81 via Wikisource. Contains five indemonstrables attributed to Chrysippus, including if p then q; p; q and if p then q; not q; not p plus negative conjunction and exclusive disjunction cases. Site explicitly says this text not based on a scanned proofread copy; late antique compiler testimony, not third-century BCE Chrysippus authored manuscript.",
+      "supports": "Direct historical testimony of ancient propositional inferential forms; demonstrates a distinct ancient logic tradition between Aristotle and nineteenth-century logic.",
+      "does_not_support": "Does not show all five Stoic patterns are modern unqualified material-implication truth functions, cannot equate Diogenes' report to Chrysippus' original wording or directly show transmission into later Arabic/Latin systems."
+    },
+    {
+      "id": "S218",
+      "type": "SEP_Ibn_Sina_Logic_Strobino_2018_full_sections",
+      "url": "https://plato.stanford.edu/entries/ibn-sina-logic/",
+      "access": "DIRECT_READ_SCHOLARLY_SECTIONS_1_5_1_2_6_7",
+      "read_scope": "Read 2018 Stanford Encyclopedia article Introduction §§1, 5.1.1 modal syllogistic, 5.1.2 hypothetical syllogistic, 6.7–6.8. Five classes of Avicenna hypothetical connective syllogisms (conditional+conditional, conditional+disjunctive, disjunctive+disjunctive, conditional+categorical, disjunctive+categorical); differentiated necessity readings and scientific demonstration, original specific Qiyas/Naǧāt references indexed.",
+      "supports": "A differentiated, specialist-supported technical case that Ibn Sina innovated within, not merely copied, Aristotelian logic, with precise primary work references.",
+      "does_not_support": "Full Arabic Qiyās IV–VI and Burhān primary pages not read by project; classification alone does not prove historical continuity to every 19th-century logical formalism."
+    },
+    {
+      "id": "S219",
+      "type": "SEP_Ibn_Rushd_revised_2025_reception_research",
+      "url": "https://plato.stanford.edu/entries/ibn-rushd/",
+      "access": "DIRECT_READ_SCHOLARLY_SECTIONS_1_9_1_9_2_9_3",
+      "read_scope": "Directly read SEP Ibn Rushd revised Aug 20 2025: §9.1 Arabic reception names 39 direct pupils as per Ben Sharīfa 1999, Ibn Ṭumlūs, al-Miklātī, Ibn Haydūr, Ibn Sabʿīn, Ibn Taymiyya, Ibn Khaldūn and intellectual/scholastic circulation; §§9.2–9.3 Hebrew/Latin reception. Explicitly admits weaker Arabic influence than Avicenna/Latin context; primary cited manuscripts or original receiver pages not independently inspected.",
+      "supports": "Specific named counterexamples to Russell's 'dead end in Muslim philosophy' absolute; can preserve Russell's relative European importance claim without asserting no Arabic readers.",
+      "does_not_support": "The 39 pupils not individually checked; no proof every named writer adopted specific Averroes concept; no direct original 12th–14th century manuscript checked."
+    },
+    {
+      "id": "S220",
+      "type": "Cambridge_medieval_Islamic_philosophical_writings_editor_2005_introduction",
+      "url": "https://www.cambridge.org/core/books/abs/medieval-islamic-philosophical-writings/introduction/E8EF96D519A4AF0594235752D2A1F5F3",
+      "access": "PUBLISHER_INTRO_SUMMARY_ONLY",
+      "read_scope": "Cambridge publisher introduction online 2012 to edited 2005 book Medieval Islamic Philosophical Writings by Muhammad Ali Khalidi, pages xi–xl summary: Greek-source borrowing alongside own innovative Arabic thought and subsequent European influence. Full introduction chapter behind Get access.",
+      "supports": "Secondary professional historiographical frame that original contributions and European transmission coexisted, discrediting their forced either/or opposition.",
+      "does_not_support": "Not individual Arabic first-hand philosophical demonstration and not complete introduction/chapter read."
+    },
+    {
+      "id": "S221",
+      "type": "Ibn_Sina_Qiyas_modern_Arabic_editor_preface_on_conditionals",
+      "url": "https://ablibrary.net/book_content/b/15413/20?lang=ar",
+      "access": "EDITORIAL_ARABIC_INTRO_EXCERPT_READ_NOT_AVICENNA_BODY",
+      "read_scope": "Read Arabic modern scholar's introduction to Avicenna's al-Shifa logic Qiyās digital page prefatory 14; discusses conditional/hypothetical combinations and contrasts with Theophrastus and Stoics, skeptical of originality of some repetitive forms. This is a later editor's historical judgment and citations to Qiyās pp231–407, not Ibn Sina's own Qiyās direct Arabic argumentative passage.",
+      "supports": "Live scholarly counter-position limiting novelty of some hypothetical inference forms; guards against assuming every Avicennan syllogism is invented from scratch.",
+      "does_not_support": "Not independent original-language direct read of Qiyās chapter and not proof Ibn Sina lacked innovation in modal/temporal semantics."
+    },
+    {
+      "id": "S222",
+      "type": "Griffel_2009_al_Ghazali_Seventeenth_Discussion_OUP_abstract",
+      "url": "https://academic.oup.com/book/27461/chapter-abstract/197349992",
+      "access": "PUBLISHER_ABSTRACT_ONLY",
+      "read_scope": "Oxford Academic publisher abstract for Frank Griffel Al-Ghazali's Philosophical Theology chapter6, pp147–174 (2009); abstract says Discussion XVII admits occasionalism and secondary causes as possible under dependent-on-God condition; complete chapter Get access and not read.",
+      "supports": "Contemporary expert alternative to simplistic al-Ghazali-rejects-all-causation narrative, with named text location and tension with Marmura.",
+      "does_not_support": "Not full academic chapter and not complete Arabic original text collation; cannot settle Griffel/Marmura scholarly dispute."
+    },
+    {
+      "id": "S223",
+      "type": "UConn_history_formal_material_consequence_2016_research_abstract",
+      "url": "https://logic.uconn.edu/2016/02/12/the-development-of-the-distinction-between-formal-and-material-consequence-in-medieval-logic/",
+      "access": "UNIVERSITY_RESEARCH_TALK_SUMMARY_READ",
+      "read_scope": "University of Connecticut Logic Group 2016 research-talk abstract (Paula Olmos? site authorship not assumed): stages c1285–1341 involving Buridan, Ockham, Burley and form/matter and substitution in logic. Full seminar talk not accessed.",
+      "supports": "Independent institutional summary of specific short medieval innovation period complementing SEP medieval consequence history.",
+      "does_not_support": "Not a Latin original, full monograph, or exact proof of a continuous uninterrupted Stoic→medieval→modern transmission chain."
     }
   ]
 }

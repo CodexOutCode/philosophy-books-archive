@@ -1,0 +1,144 @@
+{
+  "batch": "R01-Q",
+  "date": "2026-10-31",
+  "cards": 10,
+  "cumulative_r01_candidate_cards": 132,
+  "total_sources": 223,
+  "source_ids_added": [
+    "S217",
+    "S218",
+    "S219",
+    "S220",
+    "S221",
+    "S222",
+    "S223"
+  ],
+  "independent_review": false,
+  "russell_1945_first_print_image_checked": false,
+  "stoic_greek_direct_original_document_checked": false,
+  "ibn_sina_qiyas_original_arabic_passage_read": false,
+  "ibn_sina_illahiyyat_arabic_earlier_batch_read": true,
+  "al_ghazali_Kamali_1963_preamble_and_XVII_read": true,
+  "al_ghazali_original_arabic_manuscript_read": false,
+  "ibn_rushd_39_pupils_original_documents_checked": false,
+  "github_actions_ci_run": false,
+  "items": [
+    {
+      "id": "R01Q-C01",
+      "source_ids": [
+        "S58",
+        "S59",
+        "S65",
+        "S217"
+      ],
+      "status": "provisional",
+      "original_page_photo_checked": false,
+      "independent_review": false
+    },
+    {
+      "id": "R01Q-C02",
+      "source_ids": [
+        "S217",
+        "S65"
+      ],
+      "status": "provisional",
+      "original_page_photo_checked": false,
+      "independent_review": false
+    },
+    {
+      "id": "R01Q-C03",
+      "source_ids": [
+        "S66",
+        "S223"
+      ],
+      "status": "provisional",
+      "original_page_photo_checked": false,
+      "independent_review": false
+    },
+    {
+      "id": "R01Q-C04",
+      "source_ids": [
+        "S58",
+        "S59",
+        "S60",
+        "S61",
+        "S65"
+      ],
+      "status": "provisional",
+      "original_page_photo_checked": false,
+      "independent_review": false
+    },
+    {
+      "id": "R01Q-C05",
+      "source_ids": [
+        "S76",
+        "S218",
+        "S91",
+        "S93",
+        "S97"
+      ],
+      "status": "provisional",
+      "original_page_photo_checked": false,
+      "independent_review": false
+    },
+    {
+      "id": "R01Q-C06",
+      "source_ids": [
+        "S221",
+        "S218",
+        "S65"
+      ],
+      "status": "provisional",
+      "original_page_photo_checked": false,
+      "independent_review": false
+    },
+    {
+      "id": "R01Q-C07",
+      "source_ids": [
+        "S76",
+        "S88",
+        "S80"
+      ],
+      "status": "provisional",
+      "original_page_photo_checked": false,
+      "independent_review": false
+    },
+    {
+      "id": "R01Q-C08",
+      "source_ids": [
+        "S88",
+        "S80",
+        "S222"
+      ],
+      "status": "provisional",
+      "original_page_photo_checked": false,
+      "independent_review": false
+    },
+    {
+      "id": "R01Q-C09",
+      "source_ids": [
+        "S76",
+        "S219"
+      ],
+      "status": "provisional",
+      "original_page_photo_checked": false,
+      "independent_review": false
+    },
+    {
+      "id": "R01Q-C10",
+      "source_ids": [
+        "S76",
+        "S122",
+        "S65",
+        "S66",
+        "S218",
+        "S219",
+        "S220",
+        "S49"
+      ],
+      "status": "provisional",
+      "original_page_photo_checked": false,
+      "independent_review": false
+    }
+  ]
+}
