@@ -1,5 +1,9 @@
 # 唯一长期 TODO｜《道德形而上学奠基》
 
+## 2026-10-31 新实研｜AA学院版并非原印：Kraft/Schönecker2000与AA395.36错引定位
+
+已实际阅读全文文本（页图请求失败）[Kraft/Schönecker 2000专门校勘AA的三页论文](../01-sources/AA-MENZER-KRAFT-SCHOENECKER-2000-TEXTCRITICAL-AUDIT-2026.md)；新建[8项AA编辑错误型观察JSON](../01-sources/aa-editorial-errata-watchlist-2026.json)并更新[底本政策](../01-sources/EDITION-POLICY.md)。重要实证：论文在一条异文上写`396,36`，但实际AA为**395.36**；1785 Orr D1是`scheint`、AA及1786数字层为`scheinen`；没有取得1785/1786这两页新的原印D3，不能把论文定位直接当图证。文章另报告Menzer删去A1/A2共有500余个逗号（**本项目未重算**），因此须区分`AUTHOR_A1/A2`、`AA_EDITORIAL`、`SCHOLARLY_EMENDATION`、`APPARATUS_LOCATOR_ERROR`，不可把编辑者改字归功于康德。Schönecker2015专书词条认为1786总体最可靠，支持候选底本而**不构成全文冻结**。下一项：按AA395.36和原P002 AA400→401对照真实A1/A2页图；1785 P0印13–16仍缺，7项哲学独立0/7。PR38 Draft、旧10E/4A/5U和V001–V009原样保留，禁Actions/CI。
+
 ## 2026-10-31 接续实研｜AA4:400→401整句与1786原印p14–15二次目视
 
 [新句法/译注/个案压力审计](../05-audit/BK3-AA400-401-MAXIME-CONTINUATION-FIRST-SECOND-EDITION-SCOPE-2026.md)已提交：独立重看Paderborn **1786第二版**原印PDF零基14/15页，确认p14页末→p15页首`bey der Wahl`为上一句收尾，而原印**p15单页**连续载有`Nun soll ... mithin die Maxime ... Folge zu leisten`，不应把学院版AA400/401人为断页当作原印句界。已给AA400.29–401.02候选中文译注，并对原**同一U01**补`LIVE_LAW_GATE`≠整项严格`AUS_PFLICHT/W`的可失败检验；不增10E/4A/5U案例、**不改变既有v1.14 JSON主模型**。1785初印p15仍只见数字转录D1，**1785原印D3与1785↔1786双版原印对校仍缺**；独立哲学7门仍0/7。下一项实证优先获取BSB/其他1785原印题名页及p13–16清晰图像，再与1786逐词对校。PR38保持Draft，勿合并/Ready，禁止Actions/CI。
