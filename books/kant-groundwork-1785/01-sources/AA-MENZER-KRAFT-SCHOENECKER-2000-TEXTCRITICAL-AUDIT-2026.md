@@ -2,6 +2,10 @@
 
 **研究日期：2026-10-31；作者侧证据研究，不是独立哲学或双版原印验收。** 第一轮研究分母仍AA4:393–400；其余页仅是后续风险哨兵，不扩大已译正文。
 
+## 2026-10-31 增量：AA395.36的1786第二版**原印**已实际核出
+
+后续本轮直接打开[Paderborn1786第二版第一部分原印PDF](https://digital.ub.uni-paderborn.de/download/pdf/8078921.pdf)并肉眼看**零基第6页＝原书印页6**，清楚显示`Wissenschaften (die ... zu seyn scheinen)`、括号前**无逗号**。此前本报告“1786第6页截图失败、仅A2-D1”的说法仅是前一阶段历史记录，现在本**确切位置**证据升级为**A2-D3**；1785年一侧仍Orr数字转录D1且记录`Wissenschaften, (die ... zu seyn scheint)`。不能把二版原印已无的逗号直接归因于Menzer首次删除。第7印页也已实见，支撑AA396中`wo anders`条件及善良意志“不是唯一全部善”的句法。新研究详见[专项页证及P001候选译文](../05-audit/P001-1786-PRINT6-7-SCHEINEN-MISOLOGIE-TELEOLOGY-2026.md)；[AAE-002](aa-editorial-errata-watchlist-2026.json)同步升级。**1785原印D3仍缺，A1/A2双原印校勘仍FALSE；此前学术论文396.36坐标冲突仍独立待审**。
+
 ## 1. 真正获得的专题研究，而非仅查书目
 
 Bernd Kraft / Dieter Schönecker, “Kants Grundlegung zur Metaphysik der Sitten in der Edition der Akademieausgabe”, *Kant-Studien* 91 (2000), Sonderheft, pp.20–22。作者公开的三页论文PDF：
