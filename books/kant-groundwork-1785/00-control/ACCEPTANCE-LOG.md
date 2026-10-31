@@ -1,5 +1,9 @@
 # 验收与修订日志
 
+## 2026-10-31 P001 AA395–396原印证据/翻译交付记录（作者侧，非独审）
+
+新增[页图审计](../05-audit/P001-1786-PRINT6-7-SCHEINEN-MISOLOGIE-TELEOLOGY-2026.md)、[AAE-002](../01-sources/aa-editorial-errata-watchlist-2026.json)A2-D3、[P001译文](../02-annotations/pilot/KG-P001-good-will-opening.md)两种标识明确的节译/完整句法译稿。实际目视1786 **原印p6/p7**；A1仍D1而非D3，AA395.36初版对校FALSE。更新源与访问计划、异文观察、旧研究审计状态。作者侧认定AA396自然合目的论桥H1/H2仍开放，没有假称已逻辑证明康德自然目的论、也未改变既有七项独立哲学验收**0/7**。未执行GitHub Actions/CI，不更改其他项目、不merge PR38。
+
 ## 2026-10-31 增量验收记录｜AA编辑层新证据（仅作者侧）
 
 实际交付：[Kraft/Schönecker2000文本校勘专项报告](../01-sources/AA-MENZER-KRAFT-SCHOENECKER-2000-TEXTCRITICAL-AUDIT-2026.md)、[独立AA编辑风险清单](../01-sources/aa-editorial-errata-watchlist-2026.json)、底本政策增补。学术论文三页可提取正文全部读取，PDF页面截图返回503，不能声称已影像审读论文；AA395.36/AA396.36原网页对照与1785 D1确已核对，发现论文定位冲突，未冒充学者文内原页印刷错字已复核；Schönecker2015词条文本核并记录其1786总体可靠评价。新增**0个1785原印目标D3**、新增**0项双版D3完成**、**0/7独立哲学证明通过**，不修改现有V001–V009、10E/4A/5U或P002图谱，不运行GitHub Actions/CI，不合并PR38。
