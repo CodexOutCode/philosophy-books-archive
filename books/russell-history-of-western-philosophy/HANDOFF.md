@@ -90,3 +90,11 @@ S153 Folger1681原书及S154 Grub Street同ESTC书目明确`[8],136,97–160,209
 ## R02-H 同一分支实读法治反方（2026-10-31）
 
 完成`S310` Gold2022剑桥古典学博士论文公开PDF selected p151–154（正文真读，p153和p154用web PDF截图亲核），与此前`S308` Verlinsky2016具体权限解释构成真实两方学术正文对读：Gold主张会议高教/讨论且成员`qua Council`无处罚权、法律保持最高，引用Morrow1960书pp507–514；Verlinsky主张968c未来立法能给更强护法实权。**Gold的Morrow引文仍属二次引证，未亲读原书章**。另确认`S311` Glenn Morrow 1960同名`Archiv für Geschichte der Philosophie`42(3):229–246论文不同于同年`Plato's Cretan City`章IX，期刊全文未取得、不能假称同文或异文。六张旧卡定向自审，原27全部provisional，不新增候选卡，来源309→311。下一R02-I优先Morrow1960两个文本的合法全文与Klosko/Marquez原论文，其次逐项核Council身份权、官员身份权、法庭裁定、法律修订者。Russell1945/1946实体初印、古希腊古稿、独立审稿仍缺。**保持PR#41 Draft，不运行/启用/触发Actions/CI。**
+
+## R02-I 同一Draft分支续研与引文坐标修复（2026-10-31）
+
+commit 88a99d2：新增对读正文、权限主体矩阵及实际访问日志三份文件。继R02-H后**未新增R02哲学候选卡（仍27张provisional）**，来源定位卡仍311。研究首次在JSTOR 1993再版总目录实际看见Morrow XI《The Rule of Law》（544–572）与XII《The Rule of Philosophy》（573–590）的章首节录；与IX《The Nocturnal Council》（500–518）构成后续须联读的三个章节，**没有获得三章全文**。对照AdFontes希腊语/英译《法律篇》IV确认官吏为法仆句是**715d**，但JSTOR目录XI章显示**713d**。列为LOCUS-R02I-01 unresolved_print_vs_preview；未见Morrow印页，不能归因作者。Klosko2008仍仅456–457页正文，Marquez2011仅官方摘要、SSRN29页预印目录搜索，直开403；不冒称全文。
+
+本批仅本书目录，GitHub commit 和3新文件远端回读成功；PR#41仍Draft、main未合并。没有运行/触发GitHub Actions或CI，也不做独立审稿完成宣称。
+
+**接续 R02-J**：优先合法访问Morrow IX/XI/XII、1960期刊全文及Klosko/Marquez/2011回应；如受限不扩写元数据卡。进一步核1960/1993印本是否错位，然后用实际文本厘清修法、法院、委员会主体的权限；1945/1946 Russell 首印和独立审读仍缺，禁止Actions/CI。

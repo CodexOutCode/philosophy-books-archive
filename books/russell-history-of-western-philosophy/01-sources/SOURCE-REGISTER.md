@@ -341,3 +341,10 @@ All exact access limits and next steps: [R01-K cards](../02-annotations/R01-k-wi
 - **S311** 同一Glenn R. Morrow在1960年另有 `Archiv für Geschichte der Philosophie 42(3):229–246` 同题期刊论文，DOI10.1515/agph.1960.42.3.229：**只读书目，未读论文正文**。和S298`Plato's Cretan City`书第九章500–518是两个出版物，是否同文未证、不能算两个独立学者。
 - 与S308 Verlinsky2016正式长文形成真反方：二人争的是`Council自身有什么法权`与`委员会成员原本任职官员能做什么`、以及968c未来立法的授权链。旧R02G关于`Council自授权`语法过强的更正继续生效。六张重点卡仅同Agent定向复核、全R02仍27张provisional；source总309→311。
 - 新增[实读对读正文](../02-annotations/R02-h-gold-morrow-counterreading.md)、[权限矩阵](../03-comparisons/R02H-MORROW-GOLD-VERLINSKY-TEST.md)、[六卡状态账](../05-audit/R02H-TARGETED-REVIEW.json)。不更新其它书或旧历史审计。Draft PR#41，Actions/CI未启用/触发/运行。
+
+## R02-I（2026-10-31）｜Morrow 同书章节公开节录与《法律篇》715d 引文坐标
+
+- **继续使用S298同一专著资料族，不虚增独立作者**：JSTOR 1993再版卷目录公开可见Morrow1960书第IX章 *The Nocturnal Council* pp500–518、第XI章 *The Rule of Law* pp544–572和第XII章 *The Rule of Philosophy* pp573–590，各仅章首短节录；完整章节、脚注与1960第一印**未读**。索引 https://www.jstor.org/stable/j.ctv25wxcpb 。
+- **原典坐标纠错**：卷目录第XI章引“法律为官吏主人”句标713d；重新核AdFontes（旧S285同源）希腊语+英语《法律篇》IV**715d**才出现该句，713c–d是克洛诺斯神代人统治。错位究竟来自JSTOR预览或Morrow实体书尚未判定，保留 LOCUS-R02I-01，不改历史审核。
+- 旧S300 Klosko2008重新复读vLex可见的印页456–457，不冒称其余458–474页已读；S301 Marquez2011仍只有正式摘要和SSRN作者稿29页的目录信息（直开403），非正文。既有S308、S310原来实读范围保留。
+- [R02-I新研究](../02-annotations/R02-i-law-philosophy-authority-audit.md)、[主体权限矩阵](../03-comparisons/R02I-AUTHORITY-LOCUS-MATRIX.md)、[访问日志](../05-audit/R02I-ACCESS-LOG.md)；27张R02卡仍provisional，source_cards总数**311不变**，无新卡、无首次印页或独审。仅同一Draft PR#41，无Actions/CI。
