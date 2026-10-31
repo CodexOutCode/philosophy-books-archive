@@ -1,5 +1,9 @@
 # 《奠基》1785 / 1786 / 1903 异文研究清单 v0.2
 
+## ## 2026-10-31 AA440–441双版第87–88印页新邻接异文（仍D1）
+
+[Orr分版比较#120–124](https://groundlaying.appspot.com/html/diffNotes.html)显示：**p87.17**初版`an ihr`、二版`an sie`（AA440自律命令对所有理性意志的约束句）；**p88.13–14**初版`wenn er über sich selbst hinausgeht, und in der Beschaffenheit`，二版新增`indem er`并省略`und`（AA441他律定义的**联合句法修改**）；p88.22/24初版`anders`与二版`anderes`（假言/定言对比中的形态调整）。已存入[独立X类机读证据表](ADJACENT-SECOND-SECTION-EDITION-LOCI-2026.json)，总计X类4条；**不增V010、不提升1785/1786 D3**。新的[AA439.35–441.24连续中文稿](../02-annotations/AA439-441-DIGNITY-AUTONOMY-HETERONOMY-VERSIONED-CHINESE-2026.md)有版别译注，哲学影响见[分析/综合论证门审计](../05-audit/AA440-441-ANALYTIC-ID-SYNTHETIC-BINDING-HETERONOMY-2026.md)。原V主9条A2单侧D3仍8/9，A1仍0/9。
+
 ## 2026-10-31 AA438.18追加真正初二版邻接异文：p83.23 `Dennoch`/`Demnach`
 
 [Orr分版记录第117条](https://groundlaying.appspot.com/html/diffNotes.html)核得**1785初版原印页83.23转录`Dennoch`（然而），1786二版同位置转录`Demnach`（因此）**；[AA4:438.18](https://korpora.org/kant/aa04/438.html)为`Demnach`。这是真正A1/A2**数字转录D1**对比，未见任何版次83页实际原印图像，因此不得称已D3，也不得武断称康德改变道德法则的效力。新[隔离旁支机器登记](ADJACENT-SECOND-SECTION-EDITION-LOCI-2026.json)用`X-438-DENN-DEM`，不是在p80的V008三个子项目中硬添p83，也不新增V-010；详见[新哲学/版别压力审计](../05-audit/AA438-439-DENN-DEM-KINGDOM-PERMISSIBILITY-VALIDITY-AUDIT-2026.md)和[双读中文连续译稿](../02-annotations/AA437-439-GOOD-WILL-TO-KINGDOM-AUTONOMY-DUTY-VERSIONED-2026.md)。原主V001–V009九项D3状态维持A2 8/9、A1 0/9。
