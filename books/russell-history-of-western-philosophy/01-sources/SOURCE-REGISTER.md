@@ -327,3 +327,10 @@ All exact access limits and next steps: [R01-K cards](../02-annotations/R01-k-wi
 - **S306** Richard D Parry2014在`International Journal of the Platonic Tradition`对Marquez另一本`A Stranger's Knowledge`的**学术书评印页231–234文字层**可读，重点疑问是若知识退为理想，优秀法律与哲学意见足以治理，真实专家的必要性何在？Brill PDF screenshot403，**没视觉页核**，且不是2011回应Klosko的直接评价。
 - **S307** Luke W Hunt `Polis`35(1)(2018)已刊论文之公开PhilArchive作者稿，**只读摘要与结尾pp32–33议事会选段**，把Council研究嵌入美德道德目标；PDF screenshot403，非学术全文目视。
 - 新增[R02-F研究正文](../02-annotations/R02-f-law-and-knowledge-evidence-audit.md)、[正式勘误表](../05-audit/R02F-2011-ERRATUM-MAP.json)、[论证矩阵](../03-comparisons/R02F-RULE-OF-LAW-ARGUMENT-TEST.md)及本批访问日志。R02 27卡保持provisional，来源卡304→307；不调用Actions/CI。
+
+## R02-G（2026-10-31）｜全文论文的希腊文勘误：不覆盖另一会话R02-F
+
+- **S308** Verlinsky2016 《The Nocturnal Council in Plato's Laws》，《Philologia Classica》11(2):180–222，官方**43页正式PDF可以阅读**；实读pp180–184、190–197、200–218若干重要段并在web截图抽验**印页180、193、204、217**；不是43页全脚注审完。
+- **S309** 柏拉图《法律篇》XII968b–969c公开希腊语电子文本直接读；和旧S297不是**两个独立古希腊手稿**，不冒称古代一印校勘。
+- **重要纠错**：旧R02D-C06把968c说成“Council自行立法自定权限”过强，`νομοθετεῖν`的语法主语未明确指Council；应解释为**有待未来立法授权**，其高权限仍需由其它文本争论。对X909法院与Council的后续评价、XII952c–d禁令、IX875神赐知者现实难与逻辑不可能作细分。旧档不静默覆写，见[正式更正](../05-audit/R02G-968C-ERRATA.md)。
+- R02 27卡全部provisional，来源307→309，R01不动；不运行Actions/CI。

@@ -1,0 +1,69 @@
+{
+  "schema_version": "0.1",
+  "batch": "R02-G",
+  "date": "2026-10-31",
+  "head_before": "7c1fb66b0dc01e44825e30c5ca373d507eacd30e",
+  "new_claim_cards": 0,
+  "r02_total_candidate_cards": 27,
+  "source_count_before": 307,
+  "source_count_after": 309,
+  "new_sources": [
+    "S308",
+    "S309"
+  ],
+  "official_full_paper_available": true,
+  "exhaustive_full_43_page_read": false,
+  "read_portions": "selected substantive passages printed pp180–184,190–197,200–209,209–218",
+  "visually_checked_print_pages": [
+    180,
+    193,
+    204,
+    217
+  ],
+  "original_plato_manuscript_checked": false,
+  "russell_1945_first_print_checked": false,
+  "independent_review": false,
+  "github_actions_ci_used": false,
+  "corrections": [
+    {
+      "id": "R02G-E01",
+      "linked": "R02D-C06",
+      "disposition": "supersede overstrong Council itself legislates its own prerogatives at 968c",
+      "evidence": [
+        "S308",
+        "S309"
+      ],
+      "status": "provisional"
+    },
+    {
+      "id": "R02G-E02",
+      "linked": "R02D-C03",
+      "disposition": "separate first court, council ongoing assessment inference and travellers ban with later court",
+      "evidence": [
+        "S308",
+        "S296"
+      ],
+      "status": "provisional"
+    },
+    {
+      "id": "R02G-E03",
+      "linked": "R02D-C01",
+      "disposition": "IX875 near impossibility in current human practice not necessary metaphysical impossibility",
+      "evidence": [
+        "S308",
+        "S295"
+      ],
+      "status": "provisional"
+    },
+    {
+      "id": "R02G-E04",
+      "linked": "R02D-C04",
+      "disposition": "Council meetings not demonstrated same thing as future philosophical school",
+      "evidence": [
+        "S308",
+        "S297"
+      ],
+      "status": "provisional"
+    }
+  ]
+}

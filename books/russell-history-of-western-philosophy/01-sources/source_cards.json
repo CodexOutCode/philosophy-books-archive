@@ -2747,6 +2747,24 @@
       "read_scope": "Text-extracted paper titled 'The Law in Plato's Laws: A Reading of the Classical Thesis', published Polis35(1)(2018)102–126. Read abstract/introduction and concluding postscript XII section on nocturnal council printed preprint pp32–33 (web extract lines856–895); paper interprets council as safeguarding virtue-aim and moral standards of the law, not merely adjudicating which official can amend it. PDF screenshot page0 web403; not full systematic visual review or entire manuscript line-by-line.",
       "supports": "Substantive additional dimension: political/legal aim is virtuous moral character, council's philosophical curriculum preserves law's moral normativity. Helps avoid treating legal changes as only technical procedural issue.",
       "does_not_support": "Does not independently prove statutory law revision jurisdiction or vindicate moral paternalism; preprint distinct from publisher PDF, 2018 paper is not a direct historical participant in 2008–2011 debate."
+    },
+    {
+      "id": "S308",
+      "type": "Verlinsky_2016_Philologia_Classica_peer_reviewed_original_full_article_pdf",
+      "url": "https://pureportal.spbu.ru/files/36426060/Verlinsky_Nocturnal_Council.pdf",
+      "access": "OFFICIAL_FULL_43_PAGE_PDF_AVAILABLE_AND_EXTENSIVE_ARGUMENT_SECTIONS_READ_WITH_4_PAGES_VISUAL_SAMPLED",
+      "read_scope": "Full official 43-page PDF available. Actually studied introduction pp180–184, debate pp190–193, school critique pp193–197, detailed Greek syntax at Laws968c pp200–209, legal examples pp209–213 and knowledge/law pp213–218 (selected extensive paragraphs, not every word of every footnote). PDF screenshot visual inspection on original printed pages 180,193,204,217. Not all 43 pages exhaustively reviewed.",
+      "supports": "Substantial distinct scholarly argument: distinguish daily NC meeting from future philosophical school; 968c 'Council legislates its own powers' unsupported as literal Greek; legislation to authorize NC is future contingent after education; X909 council prison visit and possible final evaluation inference, XII952c-d council ban followed by judicial penalty; conditional strong philosophical guardianship as alternative to law immutability.",
+      "does_not_support": "Verlinsky's thesis remains disputed; not a 1945 Russell first-print or ancient manuscript; never attribute author's inferential findings as exact words of Plato."
+    },
+    {
+      "id": "S309",
+      "type": "Plato_Laws_XII_968b_969c_open_Greek_electronic_text_additional_locus",
+      "url": "https://www.hellenicaworld.com/Greece/Literature/Platon/gr/Nomoi12.html",
+      "access": "DIRECT_GREEK_ELECTRONIC_TEXT_READ_968B_969C",
+      "read_scope": "Read original-language passage XII968b–969c with speaker roles and surrounding reference, including νόμους/νομοθετεῖν and κυρίους ὧν αὐτοὺς δεῖ γίγνεσθαι. Cross-checked loci XII951c–952d with https://classics.andrewgadsden.com/library/plato/laws/12, but that page is another digital text and not an independently collated ancient manuscript.",
+      "supports": "968c does not by itself explicitly make the future Council the grammatical legislator of its own powers; 969b entrusting city is conditional on properly selected educated members.",
+      "does_not_support": "No photographic ancient manuscript, no established manuscript stemma or critical apparatus, no settled philological choice between all commentators."
     }
   ]
 }
