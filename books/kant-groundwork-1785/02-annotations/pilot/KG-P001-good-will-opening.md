@@ -6,6 +6,10 @@
 
 已交付[**AA4:394.32–397.10完整连续中文候选稿**](KG-P001-AA394-397-CONTIGUOUS-CHINESE-DRAFT-2026.md)，补齐本卡此前只有节译的AA395.08–396.13，逐段落实自然合目的性问题的内部质疑、理性/本能比较、厌理、主次目的、最高而非唯一的善，以及转入义务的AA397.01–10。其独立[哲学/句法审计](../../05-audit/P001-AA394-397-TELEOLOGY-OBJECTION-REPLY-KLEINGELD-2025-2026.md)把**回应质疑**与**严格独一证明**分开。以下旧短译和研究论述继续保留为历史候选；**引用连续正文时请优先新稿，不将旧节译拼接伪充整段逐句翻译**。1785初版原印未核D3；七项独立哲学验收仍0/7。
 
+## 2026-10-31 P001其余版别实核：V-001、V-006、V-007
+
+除前一轮已读A2原印p6/p7的AA395.36语法外，今直接目视Paderborn**1786版印页2、6、7**，把原有V-001（`Hochschätzung`，p2）、V-006（`Erfüllung eines Zwecks`，p7）、V-007（`scheinen`及比较介词移位，p6）的A2证据逐项升为**D3**；A1初版对应页均仍只依赖[Orr分版转录](https://groundlaying.appspot.com/html/gms1785_table.html) D1。详见[四条原印实核审计](../../05-audit/KG-1786-A2-FOUR-VARIANTS-PRINT-P2-P6-P7-P11-2026.md)。[P001连续中文稿](KG-P001-AA394-397-CONTIGUOUS-CHINESE-DRAFT-2026.md)已在AA396.35按二版`eines`精修“实现**一个唯有理性能够规定的目的**”，并保留初版`des`的“**那一目的**”候选注记。**V-001词义强度不等于善良意志理论改写；V-007联动语法不等于否定科学价值；V-006不定冠词不许可随意指任何目的**。七项哲学独审仍0/7。
+
 ## 定位与来源
 
 - 原典：Immanuel Kant, *Grundlegung zur Metaphysik der Sitten*。
