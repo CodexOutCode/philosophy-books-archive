@@ -343,5 +343,111 @@
     "independent_philosophy_gate_count": "0/7",
     "proof_status": "OPEN",
     "no_Actions_CI": true
+  },
+  "AA454_461_interest_and_boundary_2026": {
+    "date": "2026-11-01",
+    "range": "AA4:454.20–461.35",
+    "scope": "Third-section author-side continuation; no new independent gate passed",
+    "translation_files": [
+      "books/kant-groundwork-1785/02-annotations/AA454-458-WICKED-WILL-FREEDOM-NATURE-BOUNDARY-CHINESE-2026.md",
+      "books/kant-groundwork-1785/02-annotations/AA458-461-INTEREST-PURE-REASON-EXPLANATION-LIMIT-CHINESE-2026.md"
+    ],
+    "audit": "books/kant-groundwork-1785/05-audit/AA454-461-MORAL-WILL-FREEDOM-INTEREST-EXPLANATION-LIMIT-2026.md",
+    "edition": "books/kant-groundwork-1785/01-sources/THIRD-SECTION-AA454-461-EDITION-LOCI-2026.json",
+    "AA1903_print_image_checked": [
+      455,
+      456,
+      457,
+      458,
+      459,
+      460,
+      461
+    ],
+    "old_Hartknoch_A1_p112_127_D3_new": 0,
+    "old_Hartknoch_A2_p112_127_D3_new": 0,
+    "nodes": [
+      {
+        "id": "L1",
+        "AA": "454.20–455.09",
+        "claim": "Even villain may wish for excellent disposition; Kant calls it confirmation of deduction",
+        "author_claim": true,
+        "independent_empirical_universality": "UNVERIFIED"
+      },
+      {
+        "id": "L2",
+        "AA": "455.11–456.11",
+        "claim": "Freedom a nonempirical practical idea; natural necessity a necessary theoretical concept; apparent conflict must be resolved",
+        "status": "text_attested"
+      },
+      {
+        "id": "L3",
+        "AA": "456.12–458.05",
+        "claim": "Two standpoints avoid contradictory predication of same subject in same respect; indulgence of impulses remains imputable",
+        "status": "conditional_argument"
+      },
+      {
+        "id": "L4",
+        "AA": "458.06–35",
+        "claim": "Intelligible world only necessary practical standpoint, not intuition or object/motive knowledge",
+        "status": "text_attested"
+      },
+      {
+        "id": "L5",
+        "AA": "458.36–459.31",
+        "claim": "Cannot explain freedom's causal mechanism; philosophical defence shows no contradiction",
+        "status": "scope_boundary"
+      },
+      {
+        "id": "L6",
+        "AA": "459.32–460.07 and footnote spanning 459–460",
+        "claim": "Interest: immediate when maxim universality sufficient to determine will, mediate if desire object/feeling presupposed; moral feeling effect not objective ground",
+        "status": "text_attested"
+      },
+      {
+        "id": "L7",
+        "AA": "460.08–461.06",
+        "claim": "Why pure rational thought produces pleasure or aversion is not explicable a priori; normative authority cannot be grounded by interest",
+        "status": "mechanism_explanation_unavailable"
+      },
+      {
+        "id": "L8",
+        "AA": "461.07–17",
+        "claim": "Freedom idea necessary practical presupposition is enough according to Kant for conviction of categorical law's validity",
+        "status": "KANT_CLAIMS_PRACTICAL_SUFFICIENCY_NOT_EXTERNAL_VERDICT"
+      },
+      {
+        "id": "L9",
+        "AA": "461.18–35",
+        "claim": "How pure reason by itself generates pure moral interest remains beyond all human explanation",
+        "status": "explicit_limit"
+      }
+    ],
+    "distinct_verdicts": {
+      "KANT_PROVIDES_POSITIVE_TWO_STANDPOINT_REPLY": true,
+      "KANT_CLAIMS_PRACTICAL_SUFFICIENCY": true,
+      "KANT_CLAIMS_THEORETICAL_CAUSAL_MECHANISM_EXPLAINED": false,
+      "KANT_CLAIMS_MORAL_INTEREST_CAUSAL_MECHANISM_EXPLAINED": false,
+      "INDEPENDENT_NONCIRCULAR_JUSTIFICATION": "OPEN",
+      "independent_acceptance": "0/7"
+    },
+    "direct_indirect_interest": {
+      "direct": "Maxim universality is itself sufficient determining ground for practical reason",
+      "indirect": "Reason operates only via another desire object or special subjective feeling",
+      "normative_origin": "rational moral law",
+      "subjective_effect": "moral feeling",
+      "prohibited_inference": "MORAL_FEELING⇒LAW_OBJECTIVELY_VALID",
+      "order_claim": "VALIDITY⇒MORAL_INTEREST, not MORAL_INTEREST⇒VALIDITY"
+    },
+    "prohibited_inferences": [
+      "VILLAIN_WISHES_TO_BE_GOOD⇒ACTUALLY_ACTS_FROM_DUTY",
+      "FREE_NATURE_NONCONTRADICTION_DEFENDED⇒FREEDOM_MECHANISM_THEORETICALLY_EXPLAINED",
+      "NO_THEORETICAL_ACCOUNT_OF_INTEREST⇒MORAL_LAW_INVALID",
+      "KANT_PRACTICALLY_SUFFICIENT⇒INDEPENDENT_NONCIRCULAR_PROOF_PASSED",
+      "MORAL_FEELING_EFFECT⇒MORAL_FEELING_FOUNDATION",
+      "INTELLIGIBLE_STANDPOINT_AVAILABLE⇒KNOWN_INTELLIGIBLE_CAUSAL_OBJECT"
+    ],
+    "next_range": "AA461.36–463 closing sentences, and critical reconciliation with AA453.31–454.19 grounding bridge",
+    "original_pilot_count_unchanged": true,
+    "no_actions_ci": true
   }
 }
