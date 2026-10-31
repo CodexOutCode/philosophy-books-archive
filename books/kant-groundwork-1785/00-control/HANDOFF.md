@@ -1,5 +1,9 @@
 # 接手说明｜当前阶段
 
+## 2026-10-31 接力｜V008新识别印80.14 `als`/`aus`，严格勿混入印80.7编辑改字
+
+本轮[两类文本变动/中文版区分报告](../05-audit/V008-AA436-PRINT80-TWO-DIFFERENT-EDITION-EVENTS-2026.md)已实交付；原有[variant-register V008](../01-sources/variant-register.json)增加`adjacent_print80_loci_2026.events`（三条子项，**不增加V主ID**）。第一项印80.7：**1785/1786数字转录皆`Maxime`**，1786v/1903才改`Materie`（现代编辑）；第二项印80.14：**1785`als`→1786`aus eigener Gesetzgebung`**（康德两次印本之间D1真正不同，尚不能辨印刷错误/思想修订）；第三项印80.2–3：第1枚举点的分段变动。新校注保留原版难句与AA顺译的分叉，不用哲学顺畅代替初版文字。帕德博恩二版原印p80目标Canvas由manifest排序推得`8079002`，但第二节18.9MB PDF太大且Canvas取图失败，**没有任何原印p80页图被实际看到**。本轮Biondi2024出版社论文PDF只截图其零基首页，不能声称独立重看整篇PDF；旧完整HTML研究档案保留。阶段数据：A2原印8/9、A1原印0/9、V008两侧未核、哲学独审0/7、PR38 Draft、Actions/CI禁用。
+
 ## 2026-10-31 最新断点｜已实核1786 p2/p6/p7/p11；V001/002/006/007完成第二版单侧D3
 
 **真正的新证据**：[四条变体原印页图/译注审计](../05-audit/KG-1786-A2-FOUR-VARIANTS-PRINT-P2-P6-P7-P11-2026.md)：Paderborn1786第一节PDF零起页2/6/7/11直接目视，分别V001 `Hochschätzung`、V002 `ist`、V006 `Erfüllung eines Zwecks`、V007 `scheinen`及比较介词移位；均已逐项写回[variant-register.json schema v0.4](../01-sources/variant-register.json)，和旧V003/004/005/009合计**A2-D3 8/9**。旧[validate_variant_register.py](../05-audit/validate_variant_register.py)原先只允许四条，**现已同步升级版本和8条与印页映射**，作者侧JS静态交叉检查通过；**不是GitHub CI或独立哲学验收**。P001[连续中文工作稿](../02-annotations/pilot/KG-P001-AA394-397-CONTIGUOUS-CHINESE-DRAFT-2026.md)已精修AA4:396.35的A2“一个唯有理性能够规定的目的”、初版`des`脚注仍仅A1-D1；[P002研究卡](../02-annotations/pilot/KG-P002-duty-and-moral-worth.md)也补`wäre/ist`不使假设实验变历史事件的限制。访问[BSB1785 IIIF](https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10926990/manifest)和[NYPL/IA1785 PDF](https://archive.org/download/grundlegungzurm00vorlgoog/grundlegungzurm00vorlgoog.pdf)本轮仍失败，**A1原印0/9、双侧D3=FALSE，V008二版p80未图核，哲学独立证明0/7**。下一动作首先再取1785本页图像，若仍被阻则推进原A1-D1与A2-D3逐条版本译注和V008的馆藏验证，不虚构成果。PR#38 Draft、不合并/Ready，禁Actions/CI。
