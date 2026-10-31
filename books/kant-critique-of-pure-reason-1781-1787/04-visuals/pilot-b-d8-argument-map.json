@@ -3414,6 +3414,107 @@
         "KCPR-080"
       ],
       "revision_trigger": "D45 第三类比互惠因果的先验排他性审计。"
+    },
+    {
+      "id": "P-D45-01",
+      "kind": "PREMISE",
+      "label": "G45-P/I：B新增月地可逆感知不足与 A/B 共有隔绝实体反例，只排除两类不充分经验凭证",
+      "version": "A+B",
+      "anchors": [
+        "AA IV141–142; AA III180–182"
+      ],
+      "status": "text_reconstruction",
+      "evidence_type": "I",
+      "rationale": "四门是研究者推理架构，图论/时间信号反模型仅反驳不恰当加强解释，非独立康德原理否证。",
+      "source_refs": [
+        "KCPR-081",
+        "KCPR-080"
+      ],
+      "revision_trigger": "D46 先验因果排他性和 Guyer/Watkins 完整学术实证审核。"
+    },
+    {
+      "id": "O-D45-01",
+      "kind": "OBJECTION",
+      "label": "G45-C：从客观共时需有规则到只有互惠因果的排他性，仍可能循环借 N3-EX",
+      "version": "researcher",
+      "anchors": [
+        "D45 §1/4"
+      ],
+      "status": "open",
+      "evidence_type": "I",
+      "rationale": "四门是研究者推理架构，图论/时间信号反模型仅反驳不恰当加强解释，非独立康德原理否证。",
+      "source_refs": [
+        "KCPR-081",
+        "KCPR-080"
+      ],
+      "revision_trigger": "D46 先验因果排他性和 Guyer/Watkins 完整学术实证审核。"
+    },
+    {
+      "id": "O-D45-02",
+      "kind": "OBJECTION",
+      "label": "CM45-G 三节点U-V-W连通但非完全图：间接作用不等于每对直接作用",
+      "version": "researcher",
+      "anchors": [
+        "D45 §2"
+      ],
+      "status": "formal_model_only",
+      "evidence_type": "I",
+      "rationale": "四门是研究者推理架构，图论/时间信号反模型仅反驳不恰当加强解释，非独立康德原理否证。",
+      "source_refs": [
+        "KCPR-081",
+        "KCPR-080"
+      ],
+      "revision_trigger": "D46 先验因果排他性和 Guyer/Watkins 完整学术实证审核。"
+    },
+    {
+      "id": "O-D45-03",
+      "kind": "OBJECTION",
+      "label": "CM45-S 远端t0发光t2接收到信号不直接证明远端在t2的同一具体状态",
+      "version": "researcher",
+      "anchors": [
+        "D45 §3"
+      ],
+      "status": "formal_model_only",
+      "evidence_type": "I",
+      "rationale": "四门是研究者推理架构，图论/时间信号反模型仅反驳不恰当加强解释，非独立康德原理否证。",
+      "source_refs": [
+        "KCPR-081",
+        "KCPR-080"
+      ],
+      "revision_trigger": "D46 先验因果排他性和 Guyer/Watkins 完整学术实证审核。"
+    },
+    {
+      "id": "S-D45-01",
+      "kind": "SOURCE",
+      "label": "Guyer 1987 Cambridge 正式摘要：第三类比补完第一类比且经验世界有多种数值实体互惠",
+      "version": "secondary",
+      "anchors": [
+        "Guyer 1987 ch11 publisher abstract"
+      ],
+      "status": "abstract_only",
+      "evidence_type": "E",
+      "rationale": "四门是研究者推理架构，图论/时间信号反模型仅反驳不恰当加强解释，非独立康德原理否证。",
+      "source_refs": [
+        "KCPR-083"
+      ],
+      "revision_trigger": "D46 先验因果排他性和 Guyer/Watkins 完整学术实证审核。"
+    },
+    {
+      "id": "Q-D45-01",
+      "kind": "OPEN_QUESTION",
+      "label": "G45-U 全域互惠共同体为何必要？P1和P3联合基础如何免于恶性证明循环？",
+      "version": "researcher",
+      "anchors": [
+        "D45 §1/4"
+      ],
+      "status": "open",
+      "evidence_type": "I",
+      "rationale": "四门是研究者推理架构，图论/时间信号反模型仅反驳不恰当加强解释，非独立康德原理否证。",
+      "source_refs": [
+        "KCPR-083",
+        "KCPR-081"
+      ],
+      "revision_trigger": "D46 先验因果排他性和 Guyer/Watkins 完整学术实证审核。"
     }
   ],
   "edges": [
@@ -6902,6 +7003,126 @@
         "版本差异自动证明因果唯一性"
       ],
       "revision_trigger": "D45 更强反例/非循环桥核验。"
+    },
+    {
+      "id": "I-D45-E01",
+      "from": "P-D45-01",
+      "to": "O-D45-01",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "A+B+researcher+secondary",
+      "anchor": "AA IV141–143 / AA III180–183 / Guyer 1987 publisher abstract",
+      "warrant": "图中负证仅反驳过强解读，未替代可能经验的先验证明或独立专家评价。",
+      "alternatives": [
+        "动态共同体要求每对直接互动",
+        "感知信号等于对象当前状态"
+      ],
+      "revision_trigger": "独立审查实物原典、G45-C 排他性、P1/P3 联合基础。"
+    },
+    {
+      "id": "I-D45-E02",
+      "from": "O-D45-01",
+      "to": "Q-D44-01",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "A+B+researcher+secondary",
+      "anchor": "AA IV141–143 / AA III180–183 / Guyer 1987 publisher abstract",
+      "warrant": "图中负证仅反驳过强解读，未替代可能经验的先验证明或独立专家评价。",
+      "alternatives": [
+        "动态共同体要求每对直接互动",
+        "感知信号等于对象当前状态"
+      ],
+      "revision_trigger": "独立审查实物原典、G45-C 排他性、P1/P3 联合基础。"
+    },
+    {
+      "id": "I-D45-E03",
+      "from": "O-D45-02",
+      "to": "P-D44-04",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "A+B+researcher+secondary",
+      "anchor": "AA IV141–143 / AA III180–183 / Guyer 1987 publisher abstract",
+      "warrant": "图中负证仅反驳过强解读，未替代可能经验的先验证明或独立专家评价。",
+      "alternatives": [
+        "动态共同体要求每对直接互动",
+        "感知信号等于对象当前状态"
+      ],
+      "revision_trigger": "独立审查实物原典、G45-C 排他性、P1/P3 联合基础。"
+    },
+    {
+      "id": "I-D45-E04",
+      "from": "O-D45-03",
+      "to": "O-D44-01",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "A+B+researcher+secondary",
+      "anchor": "AA IV141–143 / AA III180–183 / Guyer 1987 publisher abstract",
+      "warrant": "图中负证仅反驳过强解读，未替代可能经验的先验证明或独立专家评价。",
+      "alternatives": [
+        "动态共同体要求每对直接互动",
+        "感知信号等于对象当前状态"
+      ],
+      "revision_trigger": "独立审查实物原典、G45-C 排他性、P1/P3 联合基础。"
+    },
+    {
+      "id": "I-D45-E05",
+      "from": "S-D45-01",
+      "to": "Q-D45-01",
+      "relation": "SUPPORTS",
+      "status": "open",
+      "version_scope": "A+B+researcher+secondary",
+      "anchor": "AA IV141–143 / AA III180–183 / Guyer 1987 publisher abstract",
+      "warrant": "图中负证仅反驳过强解读，未替代可能经验的先验证明或独立专家评价。",
+      "alternatives": [
+        "动态共同体要求每对直接互动",
+        "感知信号等于对象当前状态"
+      ],
+      "revision_trigger": "独立审查实物原典、G45-C 排他性、P1/P3 联合基础。"
+    },
+    {
+      "id": "I-D45-E06",
+      "from": "Q-D45-01",
+      "to": "Q-D43-01",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "A+B+researcher+secondary",
+      "anchor": "AA IV141–143 / AA III180–183 / Guyer 1987 publisher abstract",
+      "warrant": "图中负证仅反驳过强解读，未替代可能经验的先验证明或独立专家评价。",
+      "alternatives": [
+        "动态共同体要求每对直接互动",
+        "感知信号等于对象当前状态"
+      ],
+      "revision_trigger": "独立审查实物原典、G45-C 排他性、P1/P3 联合基础。"
+    },
+    {
+      "id": "I-D45-E07",
+      "from": "P-D45-01",
+      "to": "Q-D45-01",
+      "relation": "DEPENDS_ON",
+      "status": "open",
+      "version_scope": "A+B+researcher+secondary",
+      "anchor": "AA IV141–143 / AA III180–183 / Guyer 1987 publisher abstract",
+      "warrant": "图中负证仅反驳过强解读，未替代可能经验的先验证明或独立专家评价。",
+      "alternatives": [
+        "动态共同体要求每对直接互动",
+        "感知信号等于对象当前状态"
+      ],
+      "revision_trigger": "独立审查实物原典、G45-C 排他性、P1/P3 联合基础。"
+    },
+    {
+      "id": "I-D45-E08",
+      "from": "O-D45-01",
+      "to": "Q-D45-01",
+      "relation": "SUPPORTS",
+      "status": "open",
+      "version_scope": "A+B+researcher+secondary",
+      "anchor": "AA IV141–143 / AA III180–183 / Guyer 1987 publisher abstract",
+      "warrant": "图中负证仅反驳过强解读，未替代可能经验的先验证明或独立专家评价。",
+      "alternatives": [
+        "动态共同体要求每对直接互动",
+        "感知信号等于对象当前状态"
+      ],
+      "revision_trigger": "独立审查实物原典、G45-C 排他性、P1/P3 联合基础。"
     }
   ]
 }
