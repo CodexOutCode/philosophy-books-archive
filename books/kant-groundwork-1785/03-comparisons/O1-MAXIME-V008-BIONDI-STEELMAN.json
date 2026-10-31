@@ -304,5 +304,79 @@
     "do_not_claim_GIII_fails_to_reply_to_circle": true,
     "independent_philosophy_acceptance": "not_passed",
     "future_image_check_required": true
+  },
+  "versioned_translation_and_footnote_2026": {
+    "status": "AUTHOR_SIDE_CROSS_SECTION_READ_WITH_D1_NO_NEW_D3",
+    "chinese_draft": "books/kant-groundwork-1785/02-annotations/AA436-437-V008-THREE-FORMULAE-VERSIONED-CHINESE-CONTINUOUS-2026.md",
+    "range": "AA4:436.08–437.04 plus first-edition printed page80 footnote",
+    "edition_variants": {
+      "edition_A1": "eine Maxime; als eigener Gesetzgebung",
+      "edition_A2": "eine Maxime; aus eigener Gesetzgebung",
+      "edition_1903": "eine Materie; aus eigener Gesetzgebung",
+      "original_image_A1": false,
+      "original_image_A2": false,
+      "decisions": [
+        "preserve awkward Maxime in original-witness translation",
+        "Materie is editorial emendation, usable only labeled AA1903",
+        "als/aus remains D1 variant with uncertain grammar, not proven authorial conceptual change"
+      ]
+    },
+    "translation_anchors": [
+      {
+        "id": "V8-T1",
+        "AA": "4:436.08-14",
+        "function": "three formulae of same law; predominantly subjective communicative difference",
+        "source_grade": "AA_D1"
+      },
+      {
+        "id": "V8-T2",
+        "AA": "4:436.15-18",
+        "function": "formal universality akin to general laws of nature",
+        "source_grade": "AA_D1_AND_A1_D1"
+      },
+      {
+        "id": "V8-T3",
+        "AA": "4:436.19-22",
+        "function": "ends or matter; rational beings as limiting ends-in-themselves",
+        "source_grade": "AA_D1_ORIGINAL_A1_A2_D1_ONLY"
+      },
+      {
+        "id": "V8-T4",
+        "AA": "4:436.23-26",
+        "function": "complete determination and possible kingdom of ends; als/aus",
+        "source_grade": "AA_D1_ORIGINAL_A1_A2_D1_ONLY"
+      },
+      {
+        "id": "V8-T5",
+        "AA": "4:436.26-29",
+        "function": "unity plurality totality; not a propositional derivation",
+        "source_grade": "AA_D1_AND_A1_D1"
+      },
+      {
+        "id": "V8-T6",
+        "AA": "4:436.29–437.04",
+        "function": "strict moral evaluation uses general formula; three views aid intuitive presentation",
+        "source_grade": "AA_D1_AND_A1_D1"
+      },
+      {
+        "id": "V8-T7",
+        "AA": "4:436 footnote p80",
+        "function": "teleological theoretical explanation of what is vs practical kingdom of ends through action and omission",
+        "source_grade": "A1_Orr_D1_NO_ORIGINAL_IMAGE"
+      }
+    ],
+    "distinct_teleological_roles": {
+      "groundwork_I_AA395_396": "purposive_NATURE_ASSUMPTION supports conditional answer to the doubt about reason's assigned practical function",
+      "groundwork_II_AA436_footnote": "theoretical explanatory kingdom of ends in existing nature versus practical kingdom becoming actual through human deeds",
+      "bridge_equivalence": "NOT_ESTABLISHED",
+      "scope": "semantic guard across parts, not a new independent philosophy proof"
+    },
+    "systematic_qualification": {
+      "Biondi_2024_can_rely_on_other_matter_mentions": true,
+      "quoted_original_1786_Materie_proven": false,
+      "strict_method_prioritizes_universal_formula": true,
+      "additional_independent_philosophy_proofs_passed": 0,
+      "scope_extension_of_pilot": false
+    }
   }
 }
