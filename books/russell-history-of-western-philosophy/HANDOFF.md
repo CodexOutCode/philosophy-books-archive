@@ -98,3 +98,11 @@ commit 88a99d2：新增对读正文、权限主体矩阵及实际访问日志三
 本批仅本书目录，GitHub commit 和3新文件远端回读成功；PR#41仍Draft、main未合并。没有运行/触发GitHub Actions或CI，也不做独立审稿完成宣称。
 
 **接续 R02-J**：优先合法访问Morrow IX/XI/XII、1960期刊全文及Klosko/Marquez/2011回应；如受限不扩写元数据卡。进一步核1960/1993印本是否错位，然后用实际文本厘清修法、法院、委员会主体的权限；1945/1946 Russell 首印和独立审读仍缺，禁止Actions/CI。
+
+## R02-J 连续实证与权能主体复核（2026-10-31）
+
+直接重读柏拉图《法律篇》VI772c–e、IX874e–876a、XII951c–952d与968c–969c公开希腊语及Bury英译，发现**IX875e–876a承认法庭必须保留事实裁量、具体刑罚不可能由普遍立法完全穷尽**；XII951–952拆出观察者报告/长者批准学习、会议授荣誉、腐化观察者禁令、服从官员、法庭定罪的不同主体。952c**并未直接明说会议自行以正式决议签发禁令**，旧R02G-E02中若有过强归属以本批R02J-01范围限缩；历史审计仍保持原貌。这是同一Agent的直接原典数字文本复核，不是学术独审。Tufts Perseus和Horan独立英语译本共同核IV715d，未见Morrow原印，故JSTOR XI「713d」错位来源未判。
+
+新增[R02-J论证](02-annotations/R02-j-procedural-limits-evidence.md)、[权能矩阵](03-comparisons/R02J-PROCEDURAL-CHAIN.md)、[五卡定向账](05-audit/R02J-TARGETED-REVIEW.json)、[访问失败日志](05-audit/R02J-ACCESS-LOG.md)。Morrow1960同名AGPh论文、三章完整书文与Klosko/Marquez正文仍受限：不凭公开摘要偷换成全文。**R02仍27张provisional，source_cards仍311，不做数量增长**。PR#41同分支继续Draft，不Ready、不自动合并、不运行/触发任何Actions/CI。
+
+下一断点R02-K：优先核1970/1993 Morrow印页与716/715d异位、Morrow1960 AGPh正文，同步获得2008/11争辩全文及Russell1945/1946首印页；取得不了就明确受阻，切到有真实原典增量的校核，不再堆查无全文的同类目录。

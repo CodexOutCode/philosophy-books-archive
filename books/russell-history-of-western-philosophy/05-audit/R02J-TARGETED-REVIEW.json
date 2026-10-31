@@ -1,0 +1,78 @@
+{
+  "schema_version": "0.1",
+  "batch": "R02-J",
+  "date": "2026-10-31",
+  "claims_before": 27,
+  "claims_after": 27,
+  "new_claims": 0,
+  "source_cards_before": 311,
+  "source_cards_after": 311,
+  "independent_review": false,
+  "original_1945_print_checked": false,
+  "github_actions_ci_used": false,
+  "review_basis": "same_agent_direct_digital_Greek_and_parallel_English_passage_check",
+  "targeted_reviews": [
+    {
+      "id": "R02D-C01",
+      "range": "Laws IX874e–876a",
+      "new_finding": "875e–876a follows second-best law argument with ineliminable judicial fact finding and limited penalty adjudication; neither purely rigid law nor unconditional philosophic sovereignty",
+      "evidence_ids": [
+        "S295"
+      ],
+      "status": "provisional"
+    },
+    {
+      "id": "R02D-C03",
+      "range": "Laws X909; XII952c–d",
+      "new_finding": "keep X909 religious educational contact separate from XII952c normative ban and XII952d magistrate referral plus court conviction; NC independent sentencing unproved",
+      "evidence_ids": [
+        "S296",
+        "S297"
+      ],
+      "status": "provisional"
+    },
+    {
+      "id": "R02D-C04",
+      "range": "Laws XII951d–952b",
+      "new_finding": "conference reporting, elder-approved education, and synod honors are real organizational roles; none alone grants unrestricted law revision",
+      "evidence_ids": [
+        "S297"
+      ],
+      "status": "provisional"
+    },
+    {
+      "id": "R02C-C04",
+      "range": "Laws VI772c–d",
+      "new_finding": "requirements include officials, whole demos, oracles, protections for objection; no direct assignment of universal final amendment to NC",
+      "evidence_ids": [
+        "S293"
+      ],
+      "status": "provisional"
+    },
+    {
+      "id": "R02D-C06",
+      "range": "Laws XII968c–969c",
+      "new_finding": "future authorization and conditional entrustment are weighty but do not identify NC as own legislator or cancel VI772d by express wording",
+      "evidence_ids": [
+        "S297",
+        "S309"
+      ],
+      "status": "provisional"
+    }
+  ],
+  "corrections": [
+    {
+      "id": "R02J-01",
+      "related_prior": "R02G-E02",
+      "assessment": "scope_narrowed_not_retroactive_override",
+      "finding": "XII952c text normatively prohibits corrupted inspector contact without expressly naming the synod as an independent ballot/author of the ban; magistrates and court are explicitly mentioned nearby. Any stronger agency attribution requires additional argument."
+    }
+  ],
+  "unresolved": [
+    "Morrow1960 full book chapters and same-title AGPh article",
+    "JSTOR Morrow XI quote 713d vs Plato IV715d printed-page origin",
+    "Klosko and Marquez full debate",
+    "Russell1945/1946 facsimiles",
+    "independent ancient Greek peer review"
+  ]
+}

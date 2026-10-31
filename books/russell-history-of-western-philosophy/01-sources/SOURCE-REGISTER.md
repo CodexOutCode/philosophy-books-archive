@@ -348,3 +348,11 @@ All exact access limits and next steps: [R01-K cards](../02-annotations/R01-k-wi
 - **原典坐标纠错**：卷目录第XI章引“法律为官吏主人”句标713d；重新核AdFontes（旧S285同源）希腊语+英语《法律篇》IV**715d**才出现该句，713c–d是克洛诺斯神代人统治。错位究竟来自JSTOR预览或Morrow实体书尚未判定，保留 LOCUS-R02I-01，不改历史审核。
 - 旧S300 Klosko2008重新复读vLex可见的印页456–457，不冒称其余458–474页已读；S301 Marquez2011仍只有正式摘要和SSRN作者稿29页的目录信息（直开403），非正文。既有S308、S310原来实读范围保留。
 - [R02-I新研究](../02-annotations/R02-i-law-philosophy-authority-audit.md)、[主体权限矩阵](../03-comparisons/R02I-AUTHORITY-LOCUS-MATRIX.md)、[访问日志](../05-audit/R02I-ACCESS-LOG.md)；27张R02卡仍provisional，source_cards总数**311不变**，无新卡、无首次印页或独审。仅同一Draft PR#41，无Actions/CI。
+
+## R02-J（2026-10-31）｜直接原典扩读与既有源卡复用（新增来源卡0）
+
+- 在原S295《法律篇》IX874e–876a实际扩读**875e–876a**：紧随知识者与次优法治之后，明言事实认定须由法庭处理、立法者难穷尽伤害案件所有裁量。不要将法庭混入夜间议事会。
+- 旧S297同一篇希腊文与Bury英译原典扩读**XII951c–952d**：晨会议员审核观察者学习/荣誉，952c禁令句是规范命令、并未显式写成会议独立发禁令的表决程序，随后具名**官员与法庭**负责服从/判罪；旧R02G-E02的若干解读须由新R02J-01限缩，不重写历史记录。
+- 旧S293 **VI772c–d**例外修法含官员、民众、神谕与反对者权利；旧S297/S309 **XII968c/969b**未来法定权与附条件托付仍并存，不推出议事会自己授权自己。
+- 旧S285/S286句子IV**715d**已借 Tufts Bury1926及Horan现代独立英文译本交叉验证，非第二古代手稿；JSTOR Morrow XI开头 **713d** 仍待原印核，别先定罪作者。正式出版商仍只开放Klosko/Marquez摘要；Morrow1960同名论文只元数据，**未取得全文**。
+- 新材料见[R02-J正文](../02-annotations/R02-j-procedural-limits-evidence.md)、[权限矩阵](../03-comparisons/R02J-PROCEDURAL-CHAIN.md)、[审计账](../05-audit/R02J-TARGETED-REVIEW.json)、[访问记录](../05-audit/R02J-ACCESS-LOG.md)。27张候选卡全部provisional，来源总数**311不变**；PR #41保持Draft，Actions/CI未运行。
