@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.10",
+  "schema_version": "1.11",
   "project": "kant-groundwork-1785",
   "scope": {
     "primary_pilot": "AA4:393-400",
@@ -2001,5 +2001,217 @@
     "historical_kant_accepted": false,
     "independent_philosophical_acceptance": false,
     "report": "../05-audit/BK3-WOOD-KANTIAN-ETHICS-PRIMARY-2008-SELF-CONSTRAINT-OVERDETERMINATION-2026.md"
+  },
+  "wood_kahn_direct_reply_and_necessity_audit": {
+    "audit_status": "AUTHOR_PRIMARY_TEXT_ARGUMENT_EXAMINED_HISTORICAL_KANT_NOT_RESOLVED",
+    "target_action_unit_id": "WUNIT_U01",
+    "target_maxim_id": "MAX_WUNIT_U01",
+    "research_sources": [
+      {
+        "key": "WOOD_P41_42",
+        "kind": "AUTHOR_BOOK_TYPESET_THIRD_PARTY_HOSTED_PDF_VISUALLY_CHECKED",
+        "locator": "Wood Kantian Ethics Cambridge chapter2 printed 41-42 PDF zero pages 60-61",
+        "url": "https://circuitdebater.org/w/images/4/49/Allen_W._Wood_-_Kantian_Ethics_%282007%29.pdf",
+        "proof": "WOOD_FIRST_SECTION_PREPARATORY_AND_NOT_CENTRAL; NORMATIVE_CONSTRAINTS_ON_PERMISSIBLE_MEANS_ACKNOWLEDGED"
+      },
+      {
+        "key": "KAHN_2026_SEC3_NOTE53",
+        "kind": "AUTHOR_PUBLISHER_OPEN_FULL_HTML",
+        "locator": "Kahn Philosophical Investigations 2026 section3 paragraphs 243-260 note53",
+        "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/phin.70036",
+        "proof": "KAHN_EXPLICITLY_QUOTES_WOOD_2008_P42_AND_DISAGREES_ABOUT_CENTRALITY_AND_GOOD_WILL_WORTH_RELATION"
+      },
+      {
+        "key": "WOOD_P26_27",
+        "kind": "AUTHOR_BOOK_TYPESET_PDF_VISUALLY_CHECKED_PRIOR",
+        "locator": "Wood Kantian Ethics chapter2 printed 26-27",
+        "url": "https://circuitdebater.org/w/images/4/49/Allen_W._Wood_-_Kantian_Ethics_%282007%29.pdf",
+        "proof": "WOOD_NEEDS_ACTUAL_RATIONAL_SELF_CONSTRAINT_WHEN_EMPIRICAL_MOTIVES_INSUFFICIENT"
+      },
+      {
+        "key": "KANT_AA397",
+        "kind": "AA4_D1_DIGITAL_GERMAN_NOT_1785_FACSIMILE",
+        "locator": "AA4:397.15-32 merchant and inclination distinction",
+        "url": "https://korpora.org/kant/aa04/397.html",
+        "proof": "DIRECT_INCLINATION_DIFFICULT_TO_DISCERN_SHOPKEEPER_ACTUAL_SELF_INTEREST"
+      },
+      {
+        "key": "KANT_AA400",
+        "kind": "AA4_D1_DIGITAL_GERMAN_NOT_1785_FACSIMILE",
+        "locator": "AA4:400.13-16 25-33 formal determining ground and exclusion",
+        "url": "https://korpora.org/kant/aa04/400.html",
+        "proof": "AUS_PFLICHT_IMPLIES_FORMAL_GROUND_NOT_EXPLICIT_OUTWARD_ACTION_COUNTERFACTUAL"
+      }
+    ],
+    "direct_citation_edge": {
+      "citing": "KAHN2026",
+      "cited": "WOOD2008",
+      "cited_printed_page": 42,
+      "citation_note": 53,
+      "target_claim": "GOOD_WILL_UNCONDITIONAL_VALUE_AND_ACTING_FROM_DUTY_SPECIAL_W_NOT_PARTICULARLY_CENTRAL_OR_FUNDAMENTAL",
+      "response_location": "KAHN_2026_SEC3_PARAS254_258",
+      "response_claim": "GOOD_WILL_AND_DERIVATIVE_SPECIAL_W_ARE_CENTRAL_AND_FUNDAMENTAL",
+      "target_scope": "CENTRALITY_AND_GOODWILL_VALUE_RELATION_NOT_A_POINT_BY_POINT_REFUTATION_OF_WOOD_PP26_27_SELF_CONSTRAINT",
+      "a_direct_textual_disagreement": true,
+      "later_author_kahn_responds_to_earlier_wood": true,
+      "earlier_author_wood_replied_to_future_kahn": false,
+      "kahn_note6_also_pos_refers_to_wood2008_chapter2": true
+    },
+    "formalized_necessities": [
+      {
+        "id": "NC",
+        "symbol": "N_C(g,m)",
+        "unit": "ACTION_AS_WILLED_MAXIM",
+        "interpretation": "WITHOUT_NORMATIVE_LAW_PRIORITY_ACTOR_WOULD_NOT_HAVE_ADOPTED_SAME_INTEGRATED_MAXIM",
+        "U01": "TRUE_STIPULATED_REAL_GATE",
+        "philosophical_status": "KAHN_ACTUAL_SECONDARY_MOTIVE_CONSTITUTIVE_NECESSITY_RECONSTRUCTION"
+      },
+      {
+        "id": "NB",
+        "symbol": "N_B(g,a)",
+        "unit": "OUTWARD_VISIT_EVENT",
+        "interpretation": "WITHOUT_LAW_MOTIVE_SAME_OUTWARD_VISIT_WOULD_NOT_OCCUR_IN_RELEVANT_COUNTERFACTUAL",
+        "U01": "UNDETERMINED",
+        "philosophical_status": "WOOD_ACTUAL_BEHAVIOR_SELF_CONSTRAINT_RECONSTRUCTION_NOT_WOOD_FORMULA_VERBATIM"
+      },
+      {
+        "id": "NX",
+        "symbol": "N_X(g,a)",
+        "unit": "ACTUAL_REASON_EXERCISE",
+        "interpretation": "INWARD_RATIONAL_SELF_CONSTRAINT_WAS_ACTUALLY_EXERCISED_AS_NEEDED_TO_DO_DUTIFUL_ACTION",
+        "U01": "UNDETERMINED",
+        "philosophical_status": "WOOD2008_PP26_27_REQUIRES_RATIONAL_CONSTRAINT_NOT_JUST_ANY_CAUSALLY_NECESSARY_DISINCENTIVE"
+      }
+    ],
+    "non_entailments": [
+      {
+        "id": "NC_NOT_NB",
+        "claim": "N_C_DOES_NOT_LOGICALLY_ENTAIL_N_B",
+        "valid": true,
+        "reason": "CONSTITUTIVE_REASON_FOR_SAME_ACTUAL_MAXIM_DOES_NOT_ESTABLISH_OUTWARD_VISIT_WOULD_FAIL_ABSENT_LAW"
+      },
+      {
+        "id": "NB_NOT_NC",
+        "claim": "N_B_DOES_NOT_LOGICALLY_ENTAIL_N_C",
+        "valid": true,
+        "reason": "BEHAVIOR_DEPENDS_ON_GATING_FACTOR_NOT_SUFFICIENT_FOR_NORMATIVE_RESPECT_IN_ACTUAL_MAXIM"
+      },
+      {
+        "id": "NB_NOT_NX",
+        "claim": "N_B_DOES_NOT_LOGICALLY_ENTAIL_EXERCISED_RATIONAL_SELF_CONSTRAINT",
+        "valid": true,
+        "reason": "OUTWARD_BEHAVIOR_MAY_DEPEND_ON_NONMORAL_FEAR_NOT_ACTUAL_RESPECT"
+      },
+      {
+        "id": "NOT_OPPOSING_IMPULSE",
+        "claim": "WOOD_NX_DOES_NOT_REQUIRE_STRONG_COUNTERVAILING_DESIRE_PRESENT_EVERY_TIME",
+        "valid": true,
+        "reason": "WOOD_PRINT_P26_OFTEN_BUT_NOT_ALWAYS"
+      }
+    ],
+    "same_unit_guard": {
+      "actual_action_unit_id": "WUNIT_U01",
+      "actual_maxim_id": "MAX_WUNIT_U01",
+      "actual_law_priority": "TRUE_STIPULATED",
+      "friendship_selects_a_among_permitted": "TRUE_STIPULATED",
+      "objective_conformity": "TRUE_STIPULATED",
+      "deontic_status": "MERELY_PERMITTED_STIPULATED",
+      "normative_maxim_necessity_NC": "TRUE_STIPULATED",
+      "outward_behavior_necessity_NB": "UNDETERMINED",
+      "actual_self_constraint_NX": "UNDETERMINED",
+      "hypothetical_fear_example_is_not_U01": true,
+      "cannot_delete_constitutive_law_and_preserve_identical_actual_maxim": true,
+      "wood2008_optional_scope": "OPEN",
+      "kant_AA400_choice_ground": "OPEN",
+      "kahn_worth_conditional": "YES_ONLY_WITHIN_KAHN_THESIS"
+    },
+    "the_two_rival_bridges": [
+      {
+        "id": "WOOD_W2",
+        "status": "OPEN",
+        "claim": "AA400_FORMAL_DETERMINATION_IMPLIES_WOOD_NEEDED_SELF_CONSTRAINT_FOR_OUTWARD_ACT"
+      },
+      {
+        "id": "KAHN_K2",
+        "status": "OPEN",
+        "claim": "ACTUAL_NORMATIVE_MAXIM_PRIORITY_SUFFICES_FOR_WHOLE_OPTIONAL_ACT_STRICT_W"
+      },
+      {
+        "id": "WOOD_KAHN_DIRECT_DIALOGUE_EXEGETICAL_SCOPE",
+        "status": "RESTRICTED_AND_VERIFIED",
+        "claim": "KAHN_DIRECT_REPLY_ONLY_CENTRALITY_WOOD_2008_P42_NOT_ALL_SELF_CONSTRAINT_PP26_27"
+      }
+    ],
+    "false_inferences": [
+      {
+        "id": "N_B01",
+        "bad": "WOOD2008_DENIES_ANY_GENUINE_NORMATIVE_PERMISSION_LIMIT",
+        "reject": true
+      },
+      {
+        "id": "N_B02",
+        "bad": "KAHN2026_NEVER_EXPLICITLY_CITES_OR_RESPONDS_TO_WOOD2008",
+        "reject": true
+      },
+      {
+        "id": "N_B03",
+        "bad": "KAHN2026_NOTE53_REFUTES_WOOD2008_PP26_27_SELF_CONSTRAINT_POINT_BY_POINT",
+        "reject": true
+      },
+      {
+        "id": "N_B04",
+        "bad": "WOOD2008_COULD_HISTORICALLY_HAVE_RESPONDED_TO_KAHN2026_PAPER",
+        "reject": true
+      },
+      {
+        "id": "N_B05",
+        "bad": "NC_LOGICALLY_IMPLIES_NB",
+        "reject": true
+      },
+      {
+        "id": "N_B06",
+        "bad": "NB_LOGICALLY_IMPLIES_NC",
+        "reject": true
+      },
+      {
+        "id": "N_B07",
+        "bad": "NB_PROVES_MORAL_SELF_CONSTRAINT_NX",
+        "reject": true
+      },
+      {
+        "id": "N_B08",
+        "bad": "WOOD_SELF_CONSTRAINT_ALWAYS_MEANS_VISIBLE_STRONG_OPPOSING_IMPULSE",
+        "reject": true
+      },
+      {
+        "id": "N_B09",
+        "bad": "FRIENDSHIP_SELECTS_A_PROVES_NB_FALSE_FOR_THIS_U01",
+        "reject": true
+      },
+      {
+        "id": "N_B10",
+        "bad": "REMOVE_CONSTITUTIVE_LAW_FROM_U01_AND_KEEP_SAME_MAXIM_BY_IDENTITY",
+        "reject": true
+      },
+      {
+        "id": "N_B11",
+        "bad": "KAHN_AND_WOOD_ON_CENTRALITY_AGREE_BECAUSE_BOTH_MENTION_GOOD_WILL",
+        "reject": true
+      },
+      {
+        "id": "N_B12",
+        "bad": "WOOD2014_SECTION1_5_ACCESSED_USING_WOOD2008_BOOK",
+        "reject": true
+      },
+      {
+        "id": "N_B13",
+        "bad": "AA400_DIRECTLY_STATES_MODAL_COUNTERFACTUAL_N_B_OR_PHILOSOPHICALLY_RESOLVES_WOOD_KAHN",
+        "reject": true
+      }
+    ],
+    "source_report": "../05-audit/BK3-WOOD2008-P41-42-KAHN2026-DIRECT-REPLY-TWO-NECESSITIES-2026.md",
+    "independent_philosophical_acceptance": false,
+    "historical_kant_verdict": "OPEN",
+    "independently_accepted_philosophical_proofs": 0
   }
 }
