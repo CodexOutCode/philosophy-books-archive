@@ -1,5 +1,16 @@
 # 接手说明｜当前阶段
 
+## 2026-10-31 最新接力｜Wood印19页实证与Ripstein2014自我约束反方；第25节完成
+
+- **有一次确切原始证据勘误**：上一轮仓库误记Pageplace预览截止于Wood2014**印18**，现通过[同一OUP排印预览PDF](https://api.pageplace.de/preview/DT0400.9780191508745_A23533256/preview-9780191508745_A23533256.pdf)实际目视**印19（PDF零基图页35）**及可提取文字，校正完整可见范围为**印13–19/PDF29–35**。在旧BK3-WOOD审计、P002 §24、SOURCE-REGISTER **K-SEC-74**、JSON v1.9旧源等级字段均做了原位纠错，不是仅把正确结果写在新文件。书章全13–39，**§1.5始印21但未读到正文**，无全文伪装。
+- **Wood原作者印19新证**：高代价同情施惠可比低代价履行小额偿债**更有功绩、甚至广义道德上更可嘉**，但Wood所理解的严格`special W`可能前者无、后者有——证明不能将`MERIT/W/OVERALL_MORAL_GOODNESS`作同一数值标尺。此对比**不是**U01已有成本数据，U01功绩仍OPEN。
+- **首次具体到“对抗性自我约束”的新反方**：[Arthur Ripstein 2014-09-10 NDPR署名书评](https://ndpr.nd.edu/reviews/the-free-development-of-each-studies-on-freedom-right-and-ethics-in-classical-german-philosophy/)清楚转述Wood的**理性自我约束**读法：若其他动机已经足够促成同一合义行动，那种自我约束可能根本无从在**该行动**实际发挥，书评点名AA397商人。**严格标签`SIGNED_NDPR_BOOK_REVIEW_SECONDARY`，不能说Wood§1.5原书直接已读，更不能充当本项目七项独立哲学盲审**。AA397商人及AA398同情／义务对比本轮D1重新核过，都是文本压力，不足让Wood历史阅读独占胜利。
+- **仍固定原U01**：`WUNIT_U01/MAX_WUNIT_U01`、`LIVE_GATE=true`、友情合法a/b间择a、`C=true`及`MERELY_PERMITTED`为设例；`FRIENDSHIP_SUFFICIENT_ABSENT_GATE=NOT_ESTABLISHED`与`ACTUAL_SELF_CONSTRAINT_EXERCISED=UNDETERMINED`，因为一层择取不够证完整反事实因果。不能写“Kahn守法门=Wood现场自我约束已证”，不能把Wood书评直接判`U01_W_WOOD=NO`。
+- **本轮文件**：[新综合审计](../05-audit/BK3-WOOD-PRINT19-RIPSTEIN2014-SELF-CONSTRAINT-KAHN-SECONDARY-2026.md)、P002**第25节**及§24页码更正、[原同U01模型v1.9](../03-comparisons/BK3-COUNTERFACTUAL-BASING-EVIDENCE-PROTOCOL-2026.json)的Wood印19/二级书评/值类型与自约束门、离线守卫、K-SEC-74纠错+K-SEC-75新来源、TODO/ACCEPTANCE。旧E10/A4/U5原样、独验0/7。
+- **下一自然工作**：继续合法查Wood§1.5原文印21–23及其他**作者自己**写过的自我约束论证；将AA397的“商业利益已足够”与AA398的“同情已足够”作文本判据，研究Wood的**约束必须当次发生**条件是否有原典普遍量词支持；用Kahn2026 §1/§3强答复并保留`WOOD_BRIDGE_W1/KAHN_BRIDGE_K1/BRIDGE_S/V` OPEN。
+- **操作红线**：AA4:393–400主样本、V008与1785初版D3缺、七义务哲学独审**0/7**；PR38 Draft不合并，不运行GitHub Actions/CI。
+
+
 ## 2026-10-31 当前接力｜Wood2014原书印13–18页实际视觉核实；价值类型边界落地
 
 - **首次突破上一轮的来源瓶颈**：找到[Pageplace公开的OUP原书预览PDF](https://api.pageplace.de/preview/DT0400.9780191508745_A23533256/preview-9780191508745_A23533256.pdf)，**实际打开并目视Wood2014第一章印页13–18（PDF零基页29–34）及相应文本**；OUP[官方章节记录](https://academic.oup.com/book/11801/chapter-abstract/160864001)证全章13–39。预览在印18中途截断，**§1.5“From Duty”的正文自印21才开始，未取得**；其「混合动机中法则优先≠从义务」观点至今只可引OUP摘要，不能冒充§1.5全文论证。新登记**K-SEC-74**明确了“印13–18直接页图证/后文仅摘要”的分段来源等级。
