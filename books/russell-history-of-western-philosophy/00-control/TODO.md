@@ -5,7 +5,7 @@
 | 批次 | 优先级 | 可验证目标 | 当前状态 | 依赖/下一动作 |
 |---|---|---|---|---|
 | R00 | P0 | 架构、底本政策、批判鉴赏协议、试验卡和脚本 | `review`（现有共享仓库 Draft PR #41，未合并/独审） | 维持罗素分书目录，正常审计和 main 验收 |
-| R01 | P0 | 罗素跨文明逻辑史、哲学原创与传播审查 | `in-progress`（A7+B8+C9+D4+E7+F4+G8+H8+I6+J6+K7+L10+M10+N9+O10+P9+Q10=132卡；Q直接对Russell亚氏逻辑/斯多葛/阿语哲学三章；Diogenes VII79–81五式、安萨里Preface IV与XVII译本、Ibn Sina Strobino逻辑学新论、Ibn Rushd2025 SEP阿语接受史；明确来源层级） | R01-R/R05-D优先取得Ibn Sina Qiyās IV–VI阿语指定篇、Buridan Tractatus de consequentiis拉丁文本和R06 Ibn Rushd后继者具体原文；勿把哲学原创、传播、传译和影响等值或新开洛克无限考证 |
+| R01 | P0 | 跨文化逻辑学原语论证及其传播界限 | `in-progress`（A7+B8+C9+D4+E7+F4+G8+H8+I6+J6+K7+L10+M10+N9+O10+P9+Q10+R10=142卡；R首次直接核Ibn Sina al-Shifāʾ al-Qiyās p66阿文与另著al-Najāt pp38–43、Buridan《论后承》拉丁文I.3–1.4、Ibn Ṭumlūs《诗学》现代校本阿文folio158r-v；保留真正手稿/传承原书阻塞） | R01-S按Ibn Rushd《修辞学/诗学》阿语原文与Ibn Ṭumlūs 158r-v逐句比，或拿Pal.lat.994真实可见叶校布里丹；并行扩展其他书章，不把同一本次级材料重复提成独立证据 |
 | R02 | P0 | 柏拉图：政治批判和原典归属 | `in-progress`（七张 S11 转录/Stephanus 原典对读卡，待独审） | 第一印次页图、完整邻章与希腊语细词；远端 Draft PR |
 | R03 | P0 | 康德：知识限度、先验综合判断、物自身 | `in-progress`（10张双原典定位/批判卡；非原印版或独审） | 1945第一印次、1781 A/1787 B原页及1785《奠基》细核、独立审读、远端 Draft PR |
 | R04 | P0 | 尼采：立场表述、反讽、政治归因与历史语境 | `review`（8张可追溯草稿，未独审） | 核1945印页、德文原印、KSA/KGW遗稿片段和政治接受史 |

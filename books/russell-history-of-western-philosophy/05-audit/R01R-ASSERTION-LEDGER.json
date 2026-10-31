@@ -1,0 +1,146 @@
+{
+  "batch": "R01-R",
+  "date": "2026-10-31",
+  "candidate_count": 10,
+  "cumulative_r01_candidates": 142,
+  "source_ids_added": [
+    "S224",
+    "S225",
+    "S226",
+    "S227",
+    "S228",
+    "S229",
+    "S230"
+  ],
+  "total_sources": 230,
+  "status": "provisional",
+  "ibn_sina_qiyas_p66_arabic_original_author_edited_read": true,
+  "ibn_sina_qiyas_IV_VI_complete_arabic_read": false,
+  "ibn_sina_najat_pp38_43_original_author_arabic_read": true,
+  "buridan_Liber_I_1_3_1_4_Latin_edited_text_read": true,
+  "buridan_Vatican_PalLat994_manuscript_pages_seen": false,
+  "ibn_tumlus_poetics_f158r_v_scholarly_edited_original_arabic_read": true,
+  "ibn_rushd_direct_primary_text_compared_to_tumlus": false,
+  "russell_1945_first_print_photographed": false,
+  "github_actions_ci_run": false,
+  "independent_peer_review": false,
+  "claims": [
+    {
+      "id": "R01R-C01",
+      "source_ids": [
+        "S224",
+        "S221",
+        "S218"
+      ],
+      "status": "provisional",
+      "author_original_language_edition_only": true,
+      "original_manuscript_photo_checked": false,
+      "independent_review": false
+    },
+    {
+      "id": "R01R-C02",
+      "source_ids": [
+        "S225",
+        "S224"
+      ],
+      "status": "provisional",
+      "author_original_language_edition_only": true,
+      "original_manuscript_photo_checked": false,
+      "independent_review": false
+    },
+    {
+      "id": "R01R-C03",
+      "source_ids": [
+        "S225",
+        "S218"
+      ],
+      "status": "provisional",
+      "author_original_language_edition_only": true,
+      "original_manuscript_photo_checked": false,
+      "independent_review": false
+    },
+    {
+      "id": "R01R-C04",
+      "source_ids": [
+        "S226",
+        "S66"
+      ],
+      "status": "provisional",
+      "author_original_language_edition_only": true,
+      "original_manuscript_photo_checked": false,
+      "independent_review": false
+    },
+    {
+      "id": "R01R-C05",
+      "source_ids": [
+        "S226",
+        "S230"
+      ],
+      "status": "provisional",
+      "author_original_language_edition_only": true,
+      "original_manuscript_photo_checked": false,
+      "independent_review": false
+    },
+    {
+      "id": "R01R-C06",
+      "source_ids": [
+        "S226"
+      ],
+      "status": "provisional",
+      "author_original_language_edition_only": true,
+      "original_manuscript_photo_checked": false,
+      "independent_review": false
+    },
+    {
+      "id": "R01R-C07",
+      "source_ids": [
+        "S227",
+        "S226"
+      ],
+      "status": "provisional",
+      "author_original_language_edition_only": true,
+      "original_manuscript_photo_checked": false,
+      "independent_review": false
+    },
+    {
+      "id": "R01R-C08",
+      "source_ids": [
+        "S228",
+        "S229"
+      ],
+      "status": "provisional",
+      "author_original_language_edition_only": true,
+      "original_manuscript_photo_checked": false,
+      "independent_review": false
+    },
+    {
+      "id": "R01R-C09",
+      "source_ids": [
+        "S228",
+        "S219",
+        "S229"
+      ],
+      "status": "provisional",
+      "author_original_language_edition_only": true,
+      "original_manuscript_photo_checked": false,
+      "independent_review": false
+    },
+    {
+      "id": "R01R-C10",
+      "source_ids": [
+        "S224",
+        "S225",
+        "S226",
+        "S227",
+        "S228",
+        "S218",
+        "S219",
+        "S76"
+      ],
+      "status": "provisional",
+      "author_original_language_edition_only": true,
+      "original_manuscript_photo_checked": false,
+      "independent_review": false
+    }
+  ]
+}

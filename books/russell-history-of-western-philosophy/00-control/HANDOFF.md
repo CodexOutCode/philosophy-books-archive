@@ -1,21 +1,21 @@
-# 罗素《西方哲学史》长期研究接力：R01-Q实证完成（2026-10-31）
+# 罗素《西方哲学史》断点接力：R01-R取得三组原语文本（2026-10-31）
 
-仓库`Urizums/edit-Philosophy-book-adaptation`，分支`research/russell-r00-r03-migration`，目录`books/russell-history-of-western-philosophy/`，[PR #41](https://github.com/Urizums/edit-Philosophy-book-adaptation/pull/41)依然Draft。不新开PR、不合并、不要CI。
+仓库`Urizums/edit-Philosophy-book-adaptation`，分支`research/russell-r00-r03-migration`，范围`books/russell-history-of-western-philosophy/`，同一[Draft PR #41](https://github.com/Urizums/edit-Philosophy-book-adaptation/pull/41)。禁止Ready/merge/触发任何GitHub Actions或CI。
 
-## R01-Q已完成的突破
+## 本轮直接执行成果
 
-R01累计**132张provisional候选卡**，构成为 A7+B8+C9+D4+E7+F4+G8+H8+I6+J6+K7+L10+M10+N9+O10+P9+Q10。R05仍A8+B6+C8=22卡；R06仍A8+B3+C7=18卡；R07情况不改变。本批Q是跨分支研究增量，不往R05/R06重复新增计算研究卡。
+R01 **142张**`provisional`候选：A7+B8+C9+D4+E7+F4+G8+H8+I6+J6+K7+L10+M10+N9+O10+P9+Q10+R10。**R05仍22张，R06仍18张，不把R01跨研究卡计两遍**。
 
-1. Russell Book I chXXII Aristotle's Logic p194–202称死路与二千年停滞，但他在Book I Stoicism p256–258明载Chrysippus发明假言/选言推理。这是**跨章范围/量词冲突**而不是‘Russell完全不知道斯多葛逻辑’。S217 Diogenes Laertius VII79–81(Hicks1925英译)古代次级转述列出五个不可证式，S66布里丹14世纪中世纪逻辑创新；仍不画Stoic→Buridan直接继承箭头。
-2. Russell II.X p426对Avicenna/Averroes仅称评论家、阿语思想无原创。S218 SEP Ibn Sina's Logic §§5.1.2/6.7具体论五类条件/选言/直言假言式和模态技术，S221阿文编辑preface又对部分式的古人先驱作反方。**没有阅读Qiyās原阿文主章**；此前R06-C已看Ilāhiyyāt I.5–7阿文，别混两卷。
-3. Russell把Algazel当拒绝所有哲学的正统派。S88 Kamali1963英译《哲学家的矛盾》Preface IV作者本人明确认可逻辑数学、限定争论形上学的特定证明；Problem17否定感知随伴证明必然，而不是说观察到的火棉结合不发生。S80 SEP和S222 Griffel摘要说明偶因论/次级因果学界仍分歧（Griffel2009只摘要）。
-4. Russell说Averroes在穆斯林哲学是死路、欧洲新起点，S219 SEP Ibn Rushd 2025 §9.1指39学生学者研究与具名Ibn Tumlus、al-Miklati、Ibn Haydur、Ibn Taymiyya、Ibn Khaldun等（后学文字未由本项目亲读）。相对强弱可以接受，‘完全无后继’不可接受。
-5. 正面保存Russell阿拉伯—拉丁—犹太翻译渠道、当时亚里士多德逻辑先驱贡献；后见原创不否定传播意义。
+1. **S224** 在线阿拉伯文《治愈之书·逻辑·三段论》p66第七章**作者正文**确实读到条件推理定义反例，非S221编者前言；但完整《三段论》IV–VI/页231–407未读，**绝不可称五类原书已验**。
+2. **S225** 伊本西那另一部《拯救之书》pp38–43阿文作者连续章节直读：肯定/否定关系、全称特称条件、前后件混合、选言条件/排中条件和肯定前件/否定后件。**和《治愈》分书**，可能有线上排字错误。
+3. **S226** Buridan《Tractatus de consequentiis》拉丁文Liber I §1.3–1.4直接读：后承定义争论、形式/实质、通过补必要前提把非形式推论还原、`ut nunc`条件。其编辑依据Hubien1976拉丁校本，不是14世纪手稿页。**S227** Biblissima定位梵蒂冈Pal.lat.994 fol140ra–152va，海德堡图像Anubis拒绝，不能宣‘见到原手稿’。
+4. **S228** Maroun Aouad/Fouad Ben Ahmed文章在HTML编辑刊出伊本图姆卢斯《诗学》**folio158r-v的作者阿文短段**及自己的哲学解释。蜂蜜/黄色与苦物推理乃特定诗性误认、还谈狮子比喻。专业作者认为其《修辞学》《诗学》回应/借鉴伊本鲁世德的同类注释，但本项目**没有读伊本鲁世德独立阿语相同段**，不得升级成独立对应校验。S229只是1916图书目录。
+5. **S230** Stephen Read2014英文《论后承》机构书目（全文未读）。原语直接阅读不是学者终审。
 
-成果：[十卡正文](../02-annotations/R01-q-logic-medieval.md)、[跨文明逻辑/传播矩阵](../03-comparisons/R01Q-LOGIC-TRANSMISSION-CRITIQUE.md)、[访问日志](../05-audit/R01Q-ACCESS-LOG.md)、[断言账](../05-audit/R01Q-ASSERTION-LEDGER.json)。新增来源S217–S223；S65/S66/S80/S88按本轮真实读段升级访问范围。
+完整成果：[R十卡](../02-annotations/R01-r-original-language-logic.md)、[三作者逻辑对照](../03-comparisons/R01R-ORIGINAL-LANGUAGE-LOGIC-CROSSWALK.md)、[访问与失败](../05-audit/R01R-ACCESS-LOG.md)、[断言JSON](../05-audit/R01R-ASSERTION-LEDGER.json)。
 
-## R01-R实际行动接力
+## 继续 R01-S 的动作不是空泛再规划
 
-优先R05-D与R06-D正向取证：一项阿拉伯原文真正属于Ibn Sina Qiyās五种假言式之一、一项布里丹拉丁原著《论后承》、一项Ibn Rushd具名学生/神学反驳者原书；成功则能从SEP二手论证走向真正原语核证。找不到可暂换R07第三位1940s书评全文，但不得重做过去已经有的原创卡。
+直接挑一项补**真正缺口**：查伊本鲁世德《论修辞》《论诗》已出版阿文中的某一实例，与Ibn Tumlus阿文《诗学》fol158r-v的蜂蜜/狮子比喻**两个原著真正平行对读**；或经合法访问打开Pal.lat.994 fol140ra—152va看具体稿页，核Hubien1976 §1.4。另一目标是Ibn Sina Qiyās完整条件推理章的真阿文原段（别把《拯救》当作同一书）。R02/R03/R04/R05/R06/R07其余批次按此前交接并行覆盖，不反复同一传承史。
 
-必须继续遵守用户的GitHub Actions/CI配额禁令：不创建启用触发或运行GitHub Actions；不动工作流、根README、其他书或PR37；不Ready、merge/force push；不上传受版权保护的整本书；所有卡provisional，不冒充独立终审、原印摄影校勘。
+硬边界：Russell1945美初印未见，原稿手迹未读，全部provisional；不碰其他书/根README/PR37或`.github/workflows`，不运行/启用/触发GitHub Actions CI、不强推、不自动合并、不上传版权书本体。

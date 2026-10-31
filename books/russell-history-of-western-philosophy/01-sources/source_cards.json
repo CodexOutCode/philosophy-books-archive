@@ -1991,6 +1991,69 @@
       "read_scope": "University of Connecticut Logic Group 2016 research-talk abstract (Paula Olmos? site authorship not assumed): stages c1285–1341 involving Buridan, Ockham, Burley and form/matter and substitution in logic. Full seminar talk not accessed.",
       "supports": "Independent institutional summary of specific short medieval innovation period complementing SEP medieval consequence history.",
       "does_not_support": "Not a Latin original, full monograph, or exact proof of a continuous uninterrupted Stoic→medieval→modern transmission chain."
+    },
+    {
+      "id": "S224",
+      "type": "Ibn_Sina_Al_Shifa_al_Qiyas_Arabic_edited_text_page_66",
+      "url": "https://ablibrary.net/book_content/b/15413/92?lang=ar",
+      "access": "DIRECT_AUTHOR_ARABIC_EDITED_PAGE_TEXT_READ",
+      "read_scope": "Directly read the text credited to Ibn Sina's al-Shifāʾ Logic, Kitāb al-Qiyās (The Syllogism) printed p66, chapter7 on objections to definitions of qiyās; the example 'if sun risen then daylight' plus affirmed antecedent and consequent; objection that a conditional syllogism can appear to yield a proposition already contained within a premise; the numbered critical apparatus cites variant witnesses (b,s,sa etc). It is a contemporary online retypesetting of a later Arabic critical edition, not medieval manuscript image.",
+      "supports": "Direct original-language author passage about conditions of logical inference, possible-vs-necessary consequence and adequacy of the definition of syllogism; major upgrade over S221 modern editor preface only.",
+      "does_not_support": "This is page66, NOT the full al-Qiyās conditional-syllogism chapters pp231–407 and no complete authorial five-class system directly read; critical sigla alone are not original manuscripts visually inspected."
+    },
+    {
+      "id": "S225",
+      "type": "Ibn_Sina_al_Najat_Arabic_author_text_web_transcription_conditional_chapters",
+      "url": "https://ar.wikisource.org/wiki/ابن_سينا_–_النجاة",
+      "access": "DIRECT_AUTHOR_ARABIC_CONTINUOUS_TEXT_PRINTED_PP38_43",
+      "read_scope": "Read al-Najāt section Logic Arabic web text printed pp38–43, from taxonomy of positive/negative, universal/particular conditionals and antecedent/consequent through categorical+conditional and disjunctive syllogisms, affirmative antecedent/negated consequent exception and chained arguments. Online page appears to be scraped/retypeset from an unspecified later Arabic edition, visible OCR corruption and repetitive small segments. This is a distinct Avicenna work, not al-Shifāʾ Qiyās.",
+      "supports": "Concrete direct Arabic inferential examples for an Avicennan argument-space not reducible to Greek textual preservation; enables exact technical comparison with S224 and later specialists.",
+      "does_not_support": "Not an original 11th-century manuscript nor proof all five classifications in al-Shifāʾ Qiyās personally read; some examples (even/odd) require exclusive-and-exhaustive disjunction and cannot be generalized to inclusive or."
+    },
+    {
+      "id": "S226",
+      "type": "John_Buridan_Tractatus_de_consequentiis_Liber_1_full_Latin_transcription_Hubien_1976",
+      "url": "https://www.logicmuseum.com/wiki/Authors/Buridan/Tractatus_de_Consequentiis/Liber_1",
+      "access": "FULL_BOOK_ONE_LATIN_EDITED_TEXT_SCOPED_DIRECT_READ_1_3_1_4",
+      "read_scope": "Logic Museum introduction says Latin text transcribed from Hubert Hubien 1976 scholarly edition with Peter King 1985 paragraph numbering. Directly read author Latin Liber1 §1.3.1–13 and §1.4.1–13. Includes hypothetical consequence si/ergo, truth and necessary-preserving relation, challenge to simplistic antecedent/consequent definitions, formal validity under uniform substitution, material validity depending on special term meanings, formalizable additional necessary premise and contingent 'ut nunc' cases.",
+      "supports": "Primary author Latin-edition witness for nontrivial medieval logical research directly addressing validity, lexical assumptions and scope of substitution; supersedes SEP-only level for Buridan's specified paragraphs.",
+      "does_not_support": "Not medieval autograph or Vatican manuscript facsimile, not a direct comparison of three manuscripts underlying 1976 edition, and Modern Logic Museum HTML may have typos; formal consequence's medieval semantics should not be silently rewritten as modern untyped schema."
+    },
+    {
+      "id": "S227",
+      "type": "Vatican_Pal_lat_994_medieval_Buridan_manuscript_catalog",
+      "url": "https://iiif.biblissima.fr/collections/manifest/f02b08cd20ad4b710edbd85cfb1bfda90cc337b5",
+      "access": "IIIF_MANIFEST_CATALOG_METADATA_READ_IMAGE_BLOCKED",
+      "read_scope": "Biblissima lists Vatican Biblioteca Apostolica Vaticana Pal.lat.994 14th-century Latin codex, fols 140ra–152va containing Buridan's Tractatus de consequentiis after Summa logicae. Heidelberg digitization catalog at /diglit/bav_pal_lat_994/0293 returned Anubis Access Denied. Biblissima manuscript locator read as catalog; target leaf image not seen.",
+      "supports": "Exact independent codex witness locator for future Latin critical text/copy verification, separate from printed 1976 edition.",
+      "does_not_support": "Does not prove Buridan's precise quoted words match the codex, nor that folios 140–152 were visually inspected, nor a full variant comparison."
+    },
+    {
+      "id": "S228",
+      "type": "Maroun_Aouad_edited_Ibn_Tumlus_poetic_syllogism_arabic_folios_158",
+      "url": "https://philosmus.org/archives/2313",
+      "access": "SCHOLARLY_EDITION_WITH_PUBLISHED_SHORT_ARABIC_PRIMARY_PASSAGE_READ",
+      "read_scope": "Read Maroun Aouad / Fouad Ben Ahmed Arabic article including a newly edited passage of Ibn Ṭumlūs al-Madkhal fī ṣināʿat al-manṭiq Book of Poetry, marked manuscript folio 158r–v (line near site section after list of books): imitative simile, honey-yellow versus bitter/yellow (misconverting an affirmative universal), symbolic poetry in the second/first figures and voluntary behavior; the modern editor directly compares other sections of Ibn Tumlus's Rhetoric/Poetics with Averroes' summaries, but latter actual full text not personally read here.",
+      "supports": "A named later Arabic intellectual's original-language argument and a scholarly testable, specific reworking of traditions linked to Averroes, strong evidence against no subsequent work or pure mechanical copying.",
+      "does_not_support": "Not the manuscript photo, not a complete edition of Ibn Tumlus, and does NOT prove the folio158 poetic syllogism directly quotes or cites Averroes; editorial reconstruction/commentary must be separated from Ibn Tumlus's own words."
+    },
+    {
+      "id": "S229",
+      "type": "Ibn_Tumlus_1916_early_print_and_2006_second_edition_book_catalog",
+      "url": "https://www.nli.org.il/ar/books/NNL_ALEPH990018592260205171/NLI",
+      "access": "NATIONAL_LIBRARY_BIBLIOGRAPHIC_METADATA_ONLY",
+      "read_scope": "National Library of Israel catalog first Palacios edition Kitāb al-Madkhal fī ṣināʿat al-manṭiq, Madrid 1916; 2006 revised edition separately located at /NNL_ALEPH990025722650205171, not read; neither volume used to personally inspect Arabic folio158 text.",
+      "supports": "Edition chronology and work identity, prevents treating twenty-first-century edited article as a photographed medieval source or unvetted 1916 first edition.",
+      "does_not_support": "No text reading of the first or revised print; catalogue is not new proof of pupil–teacher intellectual dependence."
+    },
+    {
+      "id": "S230",
+      "type": "St_Andrews_Stephen_Read_2014_Buridan_treatise_publisher_meta",
+      "url": "https://research-portal.st-andrews.ac.uk/en/publications/treatise-on-consequences-john-buridan/",
+      "access": "ACADEMIC_INSTITUTIONAL_METADATA_AND_ABSTRACT_ONLY",
+      "read_scope": "University of St Andrews research portal identifies Stephen Read's 2014 full English translation, 194pp, with Latin text Hubien1976 in its apparatus and separate philosophical analysis; the book body was not read here. Fordham/Oxford publisher describes distribution and modal ampliation as important Buridan original developments.",
+      "supports": "Independent professional publishing provenance and interpretive caution for Latin Liber1 direct reading, plus exact route to rigorous second translation.",
+      "does_not_support": "Not a full 2014/2015 translation read, no Latin variant collation, not another direct medieval primary source."
     }
   ]
 }
