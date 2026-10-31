@@ -4239,6 +4239,137 @@
         "KCPR-096"
       ],
       "revision_trigger": "D52 检 B279经验真假判准、继续原印A183–184和B278–279影像。"
+    },
+    {
+      "id": "S-D52-01",
+      "kind": "SOURCE",
+      "label": "A183 1781原版Fraktur印页图实际目视：时间底层与持续Dauer",
+      "version": "A1781",
+      "anchors": [
+        "A183 visual historic image"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "E",
+      "rationale": "A183/184真实原版图、BBAW仅数字馆目录、A376/1783/1787文字转录及SEP二手/研究者模型不可混为一谈。",
+      "source_refs": [
+        "KCPR-097"
+      ],
+      "revision_trigger": "D53 B版历史真印图与现实性判准独立审查。"
+    },
+    {
+      "id": "S-D52-02",
+      "kind": "SOURCE",
+      "label": "A184 1781原版Fraktur印页图实际目视：Substanz oder Substanzen及实体定义/证明区别",
+      "version": "A1781",
+      "anchors": [
+        "A184 visual historic image"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "E",
+      "rationale": "A183/184真实原版图、BBAW仅数字馆目录、A376/1783/1787文字转录及SEP二手/研究者模型不可混为一谈。",
+      "source_refs": [
+        "KCPR-097"
+      ],
+      "revision_trigger": "D53 B版历史真印图与现实性判准独立审查。"
+    },
+    {
+      "id": "P-D52-01",
+      "kind": "PREMISE",
+      "label": "A376已有梦/虚构与经验规律区分，不是B278–279首创",
+      "version": "A1781",
+      "anchors": [
+        "A376 proofread"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "T",
+      "rationale": "A183/184真实原版图、BBAW仅数字馆目录、A376/1783/1787文字转录及SEP二手/研究者模型不可混为一谈。",
+      "source_refs": [
+        "KCPR-098"
+      ],
+      "revision_trigger": "D53 B版历史真印图与现实性判准独立审查。"
+    },
+    {
+      "id": "P-D52-02",
+      "kind": "PREMISE",
+      "label": "1783 AA IV290真实与梦不由表象性质决定而由规则连接及单一经验决定",
+      "version": "1783",
+      "anchors": [
+        "AA IV290:24–33"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "T",
+      "rationale": "A183/184真实原版图、BBAW仅数字馆目录、A376/1783/1787文字转录及SEP二手/研究者模型不可混为一谈。",
+      "source_refs": [
+        "KCPR-099"
+      ],
+      "revision_trigger": "D53 B版历史真印图与现实性判准独立审查。"
+    },
+    {
+      "id": "P-D52-03",
+      "kind": "PREMISE",
+      "label": "B266/B272–273现实第二公设需感觉质料或连实际知觉；B279特定表象需全经验检验",
+      "version": "B1787",
+      "anchors": [
+        "B266/B272–273/B279"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "T",
+      "rationale": "A183/184真实原版图、BBAW仅数字馆目录、A376/1783/1787文字转录及SEP二手/研究者模型不可混为一谈。",
+      "source_refs": [
+        "KCPR-093"
+      ],
+      "revision_trigger": "D53 B版历史真印图与现实性判准独立审查。"
+    },
+    {
+      "id": "O-D52-01",
+      "kind": "OBJECTION",
+      "label": "CM52-LOCAL/BOOT：梦的局部时序与自我标真的内在规则不证明真实外部对象",
+      "version": "researcher",
+      "anchors": [
+        "D52 §4"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "I",
+      "rationale": "A183/184真实原版图、BBAW仅数字馆目录、A376/1783/1787文字转录及SEP二手/研究者模型不可混为一谈。",
+      "source_refs": [
+        "KCPR-099",
+        "KCPR-100"
+      ],
+      "revision_trigger": "D53 B版历史真印图与现实性判准独立审查。"
+    },
+    {
+      "id": "S-D52-03",
+      "kind": "SOURCE",
+      "label": "BBAW有B1787原版G18<2>数字馆藏但当前Digicat JS阻断；B原印未真正观看",
+      "version": "archive",
+      "anchors": [
+        "BBAW gallery"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "E",
+      "rationale": "A183/184真实原版图、BBAW仅数字馆目录、A376/1783/1787文字转录及SEP二手/研究者模型不可混为一谈。",
+      "source_refs": [
+        "KCPR-101"
+      ],
+      "revision_trigger": "D53 B版历史真印图与现实性判准独立审查。"
+    },
+    {
+      "id": "Q-D52-01",
+      "kind": "OPEN_QUESTION",
+      "label": "G52-O/P/T：外界一般、具体对象实在、特定表象真实三种许可证及实际知觉的非循环入口",
+      "version": "researcher",
+      "anchors": [
+        "D52 §2–4"
+      ],
+      "status": "open",
+      "evidence_type": "I",
+      "rationale": "A183/184真实原版图、BBAW仅数字馆目录、A376/1783/1787文字转录及SEP二手/研究者模型不可混为一谈。",
+      "source_refs": [
+        "KCPR-093",
+        "KCPR-099",
+        "KCPR-100"
+      ],
+      "revision_trigger": "D53 B版历史真印图与现实性判准独立审查。"
     }
   ],
   "edges": [
@@ -8733,6 +8864,171 @@
         "有一致时标的梦中钟可证明实际对象共时"
       ],
       "revision_trigger": "D52 真值判准非循环验证与原印扩展。"
+    },
+    {
+      "id": "I-D52-E01",
+      "from": "S-D52-01",
+      "to": "Q-D41-01",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "A1781+1783+B1787+secondary+researcher",
+      "anchor": "A183/A184 historic images; A376; AA IV290; B266/B272/B279",
+      "warrant": "证据访问等级和认识论反例有界，未独立哲学验收。",
+      "alternatives": [
+        "梦局部规则即现实",
+        "目录存在即B原图目视"
+      ],
+      "revision_trigger": "D53 真实B版页图与实际知觉非循环许可证。"
+    },
+    {
+      "id": "I-D52-E02",
+      "from": "S-D52-02",
+      "to": "P-D50-01",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "A1781+1783+B1787+secondary+researcher",
+      "anchor": "A183/A184 historic images; A376; AA IV290; B266/B272/B279",
+      "warrant": "证据访问等级和认识论反例有界，未独立哲学验收。",
+      "alternatives": [
+        "梦局部规则即现实",
+        "目录存在即B原图目视"
+      ],
+      "revision_trigger": "D53 真实B版页图与实际知觉非循环许可证。"
+    },
+    {
+      "id": "I-D52-E03",
+      "from": "P-D52-01",
+      "to": "P-D52-02",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "A1781+1783+B1787+secondary+researcher",
+      "anchor": "A183/A184 historic images; A376; AA IV290; B266/B272/B279",
+      "warrant": "证据访问等级和认识论反例有界，未独立哲学验收。",
+      "alternatives": [
+        "梦局部规则即现实",
+        "目录存在即B原图目视"
+      ],
+      "revision_trigger": "D53 真实B版页图与实际知觉非循环许可证。"
+    },
+    {
+      "id": "I-D52-E04",
+      "from": "P-D52-02",
+      "to": "P-D52-03",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "A1781+1783+B1787+secondary+researcher",
+      "anchor": "A183/A184 historic images; A376; AA IV290; B266/B272/B279",
+      "warrant": "证据访问等级和认识论反例有界，未独立哲学验收。",
+      "alternatives": [
+        "梦局部规则即现实",
+        "目录存在即B原图目视"
+      ],
+      "revision_trigger": "D53 真实B版页图与实际知觉非循环许可证。"
+    },
+    {
+      "id": "I-D52-E05",
+      "from": "P-D52-03",
+      "to": "Q-D52-01",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "A1781+1783+B1787+secondary+researcher",
+      "anchor": "A183/A184 historic images; A376; AA IV290; B266/B272/B279",
+      "warrant": "证据访问等级和认识论反例有界，未独立哲学验收。",
+      "alternatives": [
+        "梦局部规则即现实",
+        "目录存在即B原图目视"
+      ],
+      "revision_trigger": "D53 真实B版页图与实际知觉非循环许可证。"
+    },
+    {
+      "id": "I-D52-E06",
+      "from": "O-D52-01",
+      "to": "Q-D52-01",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "A1781+1783+B1787+secondary+researcher",
+      "anchor": "A183/A184 historic images; A376; AA IV290; B266/B272/B279",
+      "warrant": "证据访问等级和认识论反例有界，未独立哲学验收。",
+      "alternatives": [
+        "梦局部规则即现实",
+        "目录存在即B原图目视"
+      ],
+      "revision_trigger": "D53 真实B版页图与实际知觉非循环许可证。"
+    },
+    {
+      "id": "I-D52-E07",
+      "from": "S-D52-03",
+      "to": "Q-D52-01",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "A1781+1783+B1787+secondary+researcher",
+      "anchor": "A183/A184 historic images; A376; AA IV290; B266/B272/B279",
+      "warrant": "证据访问等级和认识论反例有界，未独立哲学验收。",
+      "alternatives": [
+        "梦局部规则即现实",
+        "目录存在即B原图目视"
+      ],
+      "revision_trigger": "D53 真实B版页图与实际知觉非循环许可证。"
+    },
+    {
+      "id": "I-D52-E08",
+      "from": "Q-D52-01",
+      "to": "Q-D51-01",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "A1781+1783+B1787+secondary+researcher",
+      "anchor": "A183/A184 historic images; A376; AA IV290; B266/B272/B279",
+      "warrant": "证据访问等级和认识论反例有界，未独立哲学验收。",
+      "alternatives": [
+        "梦局部规则即现实",
+        "目录存在即B原图目视"
+      ],
+      "revision_trigger": "D53 真实B版页图与实际知觉非循环许可证。"
+    },
+    {
+      "id": "I-D52-E09",
+      "from": "Q-D52-01",
+      "to": "Q-D43-01",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "A1781+1783+B1787+secondary+researcher",
+      "anchor": "A183/A184 historic images; A376; AA IV290; B266/B272/B279",
+      "warrant": "证据访问等级和认识论反例有界，未独立哲学验收。",
+      "alternatives": [
+        "梦局部规则即现实",
+        "目录存在即B原图目视"
+      ],
+      "revision_trigger": "D53 真实B版页图与实际知觉非循环许可证。"
+    },
+    {
+      "id": "I-D52-E10",
+      "from": "P-D52-03",
+      "to": "Q-D42-02",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "A1781+1783+B1787+secondary+researcher",
+      "anchor": "A183/A184 historic images; A376; AA IV290; B266/B272/B279",
+      "warrant": "证据访问等级和认识论反例有界，未独立哲学验收。",
+      "alternatives": [
+        "梦局部规则即现实",
+        "目录存在即B原图目视"
+      ],
+      "revision_trigger": "D53 真实B版页图与实际知觉非循环许可证。"
+    },
+    {
+      "id": "I-D52-E11",
+      "from": "O-D52-01",
+      "to": "P-D51-01",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "A1781+1783+B1787+secondary+researcher",
+      "anchor": "A183/A184 historic images; A376; AA IV290; B266/B272/B279",
+      "warrant": "证据访问等级和认识论反例有界，未独立哲学验收。",
+      "alternatives": [
+        "梦局部规则即现实",
+        "目录存在即B原图目视"
+      ],
+      "revision_trigger": "D53 真实B版页图与实际知觉非循环许可证。"
     }
   ]
 }
