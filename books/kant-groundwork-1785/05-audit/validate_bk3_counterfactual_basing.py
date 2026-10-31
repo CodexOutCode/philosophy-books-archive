@@ -10,7 +10,7 @@ DATA = Path(__file__).resolve().parent.parent / "03-comparisons" / "BK3-COUNTERF
 
 def validate(d):
     s=d["scope"]
-    assert d["schema_version"] == "1.12"
+    assert d["schema_version"] == "1.13"
     assert d["research_status"] == "AUTHOR_STUDY_OPEN"
     options=d["proof_target_protocol"]["options"]
     assert {x["id"] for x in options} == {"K_DEED","K_ACTION_QUA_MAXIM","K_END_WITHIN_PLAN"}
@@ -26,6 +26,57 @@ def validate(d):
     assert s["github_actions_ci_executed"] is False
     assert s["independent_philosophical_proofs_passed"] == 0
     assert s["proof_obligations_total"] == 7
+
+    mx=d["aa400_maxim_law_positive_selection_audit"]
+    assert mx["status"]=="KANT_AA399_400_D1_TEXT_AND_KAHN2026_DIRECT_SEMANTIC_CLASH_HISTORICAL_EXEGESIS_OPEN"
+    assert mx["eval_unit_id"]=="WUNIT_U01"==d["gw_value_transmission_audit"]["target_action_unit_id"]
+    assert mx["actual_maxim_id"]=="MAX_WUNIT_U01"==d["gw_value_transmission_audit"]["target_actual_maxim_id"]
+    assert len(mx["source_anchors"])==7
+    anchor_ids={a["id"]:a for a in mx["source_anchors"]}
+    assert set(anchor_ids)=={"KANT_MAXIM_SECOND_THESIS","KANT_PRIOR_FORMAL_MATERIAL","KANT_AA400_RESPECT_SELECTION_SCOPE","KANT_AA400_FROM_DUTY_EXCLUSION","KANT_AA400_MAXIM_FOOTNOTE","KAHN_SEC1_110_115","KAHN_SEC1_124_128"}
+    assert anchor_ids["KANT_AA400_MAXIM_FOOTNOTE"]["claim"]=="MAXIM_SUBJECTIVE_PRINCIPLE_OF_VOLITION_PRACTICAL_LAW_OBJECTIVE_PRINCIPLE"
+    assert anchor_ids["KANT_AA400_FROM_DUTY_EXCLUSION"]["claim"]=="ACTION_FROM_DUTY_ABSTRACTS_ALL_INFLUENCE_OF_INCLINATION_IN_WILL_DETERMINATION"
+    assert anchor_ids["KAHN_SEC1_110_115"]["claim"]=="MERE_PERMISSIBILITY_SECONDARY_DUTY_MAXIM_MUST_CONTAIN_NON_DUTY_POSITIVE_MOTIVE_ALSO_REAL_LAW_LIMIT"
+    dictionary=mx["kant_concept_dictionary"]
+    assert len(dictionary)==6
+    assert dictionary["MAXIME"]["function"]=="SUBJECTIVE_PRINCIPLE_OF_VOLITION"
+    assert dictionary["MAXIME"]["equals_objective_law_by_definition"] is False
+    assert dictionary["PRAKTISCHES_GESETZ"]["function"]=="OBJECTIVE_PRACTICAL_PRINCIPLE"
+    assert dictionary["PRAKTISCHES_GESETZ"]["equals_personal_maxim_by_definition"] is False
+    assert dictionary["PRINCIP_DES_WOLLENS"]["identical_word_to_BESTIMMUNGSGRUND"] is False
+    assert dictionary["TRIEBFEDER_APOSTERIORI"]["identical_to_every_feeling"] is False
+    assert dictionary["FORMELLES_PRINCIP_APRIORI"]["holds_unconditionally_for_any_live_gate"] is False
+    logic=mx["kant_logic"]
+    assert logic["antecedent"]=="ACTION_AUS_PFLICHT"
+    assert logic["consequent"]=="WILL_DETERMINED_BY_FORMAL_PRINCIPLE_WITH_MATERIAL_PRINCIPLE_WITHDRAWN"
+    assert logic["converse_permission_gate_to_aus_pflicht"] is False
+    assert logic["AA400_29_33_inclination_influence_exclusion_strict_not_a_decorative_veto"] is True
+    assert logic["cannot_identity_maxim_with_objective_practical_law"] is True
+    km=mx["kahn_actual_mixed_maxim"]
+    assert km["is_merely_permitted"] is True
+    assert km["real_law_gate"]=="TRUE_STIPULATED"
+    assert km["requires_other_than_duty_positive_motive"]=="KAHN_2026_SEC1_EXPLICIT"
+    assert km["positive_motive"]=="FRIENDSHIP_SELECTS_A_OVER_B"
+    assert km["pos_motive_in_actual_maxim"]=="TRUE_STIPULATED"
+    assert km["priority_of_law_over_positive_friendship"]=="TRUE_STIPULATED"
+    assert km["positive_motive_reduced_to_just_affect"] is False
+    assert km["strict_AA400_worth_for_whole_optional_a"]=="OPEN_HISTORICAL_KANT"
+    roles={z["id"]:z for z in mx["friendship_role_types"]}
+    assert set(roles)=={"F_AFFECT","F_END","F_POSITIVE_SELECTOR","F_ULTIMATE_AUTHORITY"}
+    assert roles["F_POSITIVE_SELECTOR"]["U01"]=="TRUE_STIPULATED"
+    assert roles["F_ULTIMATE_AUTHORITY"]["U01"]=="FALSE_STIPULATED"
+    views={z["id"]:z for z in mx["rival_readings"]}
+    assert set(views)=={"H_STRICT_ENTIRE_ACTION","H_INTEGRATED_PRIORITY"}
+    assert all(z["status"]=="OPEN_HISTORICAL" for z in views.values())
+    assert len(mx["no_conclusion_without"])==4
+    assert all(z["status"]=="OPEN" for z in mx["no_conclusion_without"])
+    assert len(mx["non_inferences"])==14
+    assert {z["id"] for z in mx["non_inferences"]}=={f"MAXIM_B{i:02}" for i in range(1,15)}
+    assert all(z["reject"] is True for z in mx["non_inferences"])
+    assert mx["historical_kant_verdict"]=="OPEN"
+    assert mx["independent_philosophical_acceptance"] is False
+    assert mx["first_1785_v008_original_edition_facsims_unchecked"] is True
+
 
     ee=d["aa401_effect_causation_vs_action_necessity_audit"]
     assert ee["status"]=="AUTHOR_PRIMARY_KANT_D1_AND_WOOD_2008_CH2_NEW_SECTION4_READING_HISTORICAL_KANT_VERDICT_OPEN"
@@ -597,6 +648,21 @@ def negative_tests(d):
         lambda z:z["aa401_effect_causation_vs_action_necessity_audit"]["logical_scope_guards"].update(NE_DOES_NOT_ENTAIL_NB_TRUE_OR_FALSE=False),
         lambda z:z["aa401_effect_causation_vs_action_necessity_audit"]["outstanding"][1].update(status="PROVEN"),
         lambda z:z["aa401_effect_causation_vs_action_necessity_audit"].update(historical_kant_verdict="WOOD_PROVEN"),
+        lambda z:z["aa400_maxim_law_positive_selection_audit"].update(eval_unit_id="WUNIT_U02"),
+        lambda z:z["aa400_maxim_law_positive_selection_audit"]["source_anchors"][4].update(claim="MAXIME_EQUALS_OBJECTIVE_LAW"),
+        lambda z:z["aa400_maxim_law_positive_selection_audit"]["source_anchors"][5].update(claim="KAHN_REQUIRES_ONLY_DUTY"),
+        lambda z:z["aa400_maxim_law_positive_selection_audit"]["kant_concept_dictionary"]["MAXIME"].update(equals_objective_law_by_definition=True),
+        lambda z:z["aa400_maxim_law_positive_selection_audit"]["kant_concept_dictionary"]["TRIEBFEDER_APOSTERIORI"].update(identical_to_every_feeling=True),
+        lambda z:z["aa400_maxim_law_positive_selection_audit"]["kant_logic"].update(converse_permission_gate_to_aus_pflicht=True),
+        lambda z:z["aa400_maxim_law_positive_selection_audit"]["kahn_actual_mixed_maxim"].update(pos_motive_in_actual_maxim="FALSE"),
+        lambda z:z["aa400_maxim_law_positive_selection_audit"]["kahn_actual_mixed_maxim"].update(strict_AA400_worth_for_whole_optional_a="PROVEN"),
+        lambda z:z["aa400_maxim_law_positive_selection_audit"]["friendship_role_types"][2].update(U01="MERELY_EMOTION"),
+        lambda z:z["aa400_maxim_law_positive_selection_audit"]["friendship_role_types"][3].update(U01="TRUE_STIPULATED"),
+        lambda z:z["aa400_maxim_law_positive_selection_audit"]["rival_readings"][0].update(status="KANT_HISTORICALLY_PROVEN"),
+        lambda z:z["aa400_maxim_law_positive_selection_audit"]["rival_readings"][1].update(status="KANT_HISTORICALLY_PROVEN"),
+        lambda z:z["aa400_maxim_law_positive_selection_audit"]["non_inferences"][4].update(reject=False),
+        lambda z:z["aa400_maxim_law_positive_selection_audit"].update(first_1785_v008_original_edition_facsims_unchecked=False),
+        lambda z:z["aa400_maxim_law_positive_selection_audit"].update(independent_philosophical_acceptance=True),
         lambda z:z["respect_necessity_and_basing_audit"]["wood_2014"].update(preview_printed_pages_checked="13-39")
     ]
     for mutate in mutations:
