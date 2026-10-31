@@ -1,8 +1,8 @@
 {
-  "schema_version": "0.3",
+  "schema_version": "0.4",
   "project": "kant-groundwork-1785",
-  "last_checked": "2026-10-28",
-  "verification_level": "D1_two_edition_transcriptions_plus_D3_selected_1786_original_pages",
+  "last_checked": "2026-10-31",
+  "verification_level": "D1_two_edition_transcriptions_plus_D3_eight_of_nine_selected_1786_original_variant_pages",
   "sources": {
     "ORR_1785": "https://groundlaying.appspot.com/html/gms1785_table.html",
     "ORR_1786": "https://groundlaying.appspot.com/html/gms1786_table.html",
@@ -30,12 +30,23 @@
         "digital_transcription": "checked",
         "independent_editor": "not_checked",
         "facsimile_1785": "not_checked",
-        "facsimile_1786": "not_checked"
+        "facsimile_1786": "checked"
       },
       "readings_are_from": [
         "Stephen Orr 1785 and 1786/1903 parallel transcription"
       ],
-      "notes": "哲学影响只作研究命题；不得视为已证明的作者修订意图。"
+      "notes": "哲学影响只作研究命题；不得视为已证明的作者修订意图。",
+      "facsimile_1786_evidence": {
+        "source_id": "PADERBORN_1786_SECTION1_PDF",
+        "url": "https://digital.ub.uni-paderborn.de/download/pdf/8078921.pdf",
+        "date_checked": "2026-10-31",
+        "printed_page": 2,
+        "pdf_page_index": 2,
+        "confirmed_short_reading": "Hochschätzung",
+        "comment": "Printed p2 lower half contains 'der die Hochschätzung, die man übrigens ...'; direct Fraktur image sighting.",
+        "scope": "1786 second-edition printed page image only; 1785 side remains digital transcription D1; no independent-editor check"
+      },
+      "research_audit": "books/kant-groundwork-1785/05-audit/KG-1786-A2-FOUR-VARIANTS-PRINT-P2-P6-P7-P11-2026.md"
     },
     {
       "id": "V-002",
@@ -50,12 +61,23 @@
         "digital_transcription": "checked",
         "independent_editor": "not_checked",
         "facsimile_1785": "not_checked",
-        "facsimile_1786": "not_checked"
+        "facsimile_1786": "checked"
       },
       "readings_are_from": [
         "Stephen Orr 1785 and 1786/1903 parallel transcription"
       ],
-      "notes": "哲学影响只作研究命题；不得视为已证明的作者修订意图。"
+      "notes": "哲学影响只作研究命题；不得视为已证明的作者修订意图。",
+      "facsimile_1786_evidence": {
+        "source_id": "PADERBORN_1786_SECTION1_PDF",
+        "url": "https://digital.ub.uni-paderborn.de/download/pdf/8078921.pdf",
+        "date_checked": "2026-10-31",
+        "printed_page": 11,
+        "pdf_page_index": 11,
+        "confirmed_short_reading": "weil er mit seiner eigenen gnug beschäftigt ist",
+        "comment": "Printed p11 upper section; 'ist' read within 'Gesetzt...' thought experiment; do not treat modal shift as abolition of hypothetical frame.",
+        "scope": "1786 second-edition printed page image only; 1785 side remains digital transcription D1; no independent-editor check"
+      },
+      "research_audit": "books/kant-groundwork-1785/05-audit/KG-1786-A2-FOUR-VARIANTS-PRINT-P2-P6-P7-P11-2026.md"
     },
     {
       "id": "V-003",
@@ -160,12 +182,23 @@
         "digital_transcription": "checked",
         "independent_editor": "not_checked",
         "facsimile_1785": "not_checked",
-        "facsimile_1786": "not_checked"
+        "facsimile_1786": "checked"
       },
       "readings_are_from": [
         "Stephen Orr 1785 and 1786/1903 parallel transcription"
       ],
-      "notes": "哲学影响只作研究命题；不得视为已证明的作者修订意图。"
+      "notes": "哲学影响只作研究命题；不得视为已证明的作者修订意图。",
+      "facsimile_1786_evidence": {
+        "source_id": "PADERBORN_1786_SECTION1_PDF",
+        "url": "https://digital.ub.uni-paderborn.de/download/pdf/8078921.pdf",
+        "date_checked": "2026-10-31",
+        "printed_page": 7,
+        "pdf_page_index": 7,
+        "confirmed_short_reading": "Erfüllung eines Zwecks",
+        "comment": "Printed p7 near bottom; contrast A1 D1 'Erfüllung des Zwecks'. The following verb 'bestimmt' is on next printed page, not asserted verified in this screenshot.",
+        "scope": "1786 second-edition printed page image only; 1785 side remains digital transcription D1; no independent-editor check"
+      },
+      "research_audit": "books/kant-groundwork-1785/05-audit/KG-1786-A2-FOUR-VARIANTS-PRINT-P2-P6-P7-P11-2026.md"
     },
     {
       "id": "V-007",
@@ -180,12 +213,23 @@
         "digital_transcription": "checked",
         "independent_editor": "not_checked",
         "facsimile_1785": "not_checked",
-        "facsimile_1786": "not_checked"
+        "facsimile_1786": "checked"
       },
       "readings_are_from": [
         "Stephen Orr 1785 and 1786/1903 parallel transcription"
       ],
-      "notes": "哲学影响只作研究命题；不得视为已证明的作者修订意图。"
+      "notes": "哲学影响只作研究命题；不得视为已证明的作者修订意图。",
+      "facsimile_1786_evidence": {
+        "source_id": "PADERBORN_1786_SECTION1_PDF",
+        "url": "https://digital.ub.uni-paderborn.de/download/pdf/8078921.pdf",
+        "date_checked": "2026-10-31",
+        "printed_page": 6,
+        "pdf_page_index": 6,
+        "confirmed_short_reading": "zu seyn scheinen; mehr Mühseligkeit auf den Hals gezogen, als an Glückseligkeit gewonnen",
+        "comment": "Printed p6 upper section; 'scheinen', without comma before parenthesis; comparative preposition placement also directly visible. A1 D1 'scheint' / 'mehr an Mühseligkeit ... als Glückseligkeit'.",
+        "scope": "1786 second-edition printed page image only; 1785 side remains digital transcription D1; no independent-editor check"
+      },
+      "research_audit": "books/kant-groundwork-1785/05-audit/KG-1786-A2-FOUR-VARIANTS-PRINT-P2-P6-P7-P11-2026.md"
     },
     {
       "id": "V-008",
@@ -242,6 +286,6 @@
   "two_edition_facsimile_collation_completed": false,
   "facsimile_1785_inspected": false,
   "facsimile_1786_key_pages_inspected": true,
-  "facsimile_status_note": "D3-1786 verified on V-003 p13, V-004 p14, V-009 p15, V-005 p17. D3-1785 remains false. Bilateral collation and independent audit pending.",
+  "facsimile_status_note": "2026-10-31 direct 1786 Fraktur print images: V001 p2, V002 p11, V003 p13, V004 p14, V005 p17, V006 p7, V007 p6, V009 p15 = 8/9. V008 AA436 p80 still not viewed. 1785 images 0/9, all independent editors pending, bilateral collation FALSE.",
   "facsimile_1785_access": "physical-original-PDF-located; page images not visually verified; screenshot redirect blocked"
 }
