@@ -1,5 +1,14 @@
 # 接手说明｜当前阶段
 
+## 2026-10-31 最新接力｜AA401预期效果可由别因产生≠同一外显行动的因果必要
+
+- **真原典证据增量**：本轮逐行检查[AA4:399.35–37](https://korpora.org/kant/aa04/399.html)第二命题（特殊行动W在准则不在目的）、[AA4:400.01–33](https://korpora.org/kant/aa04/400.html)“若出于义务则形式原则决定、第三命题`Pflicht ist die Nothwendigkeit einer Handlung aus Achtung fürs Gesetz`、对象作为效果可为倾向对象但敬重对象是法则”，尤其首次将[AA4:401.03–16](https://korpora.org/kant/aa04/401.html)“`diese Wirkungen`可由**其他原因**产生”作为逻辑核心。康德论的是**行动预期效果e**可由别因实现，不是“移除义务动机后**同一主体外显行动a**必不发生”，更不是“真实许可门令整个仅许可访友立即有W”。AA401只跨段D1，原AA393–400主分母不扩。
+- **既有三必要性 + 新文义边界**：`N_C(g,m)`对**实际准则身份**的构成性规范必要在U01由设例为真；`N_B(g,a)`对**外显访友行为**的反事实必要、`N_X(g,a)`当次实际内在理性自约束仍UNDETERMINED。新`N_E(e)`专记`OTHER_CAUSES_CAN_PRODUCE_EXPECTED_EFFECT`的可能性而非对U01效果有实际观测。**`N_E ⇏ N_B`、`N_B ⇏ N_X`、`N_C ⇏ HISTORICAL_KANT_W`**；`AA400_NOTWENDIGKEIT`也未直接给`REMOVE_G⇒NO_OUTWARD_ACTION`反事实公式。不可把e/a/m统称“行动”而不分单位。
+- **新增Wood同本书的真实新段而非2014全文**：[Wood《Kantian Ethics》Cambridge排印作者原书、第三方托管PDF](https://circuitdebater.org/w/images/4/49/Allen_W._Wood_-_Kantian_Ethics_%282007%29.pdf)本轮继续阅读第二章§4印**35–38**、截图实际目视**印35/PDF54与印38/PDF57**，他区分**理性决定意志后随之发生的感情/欲求**与**先在经验倾向对准则的推动**，故“出于义务”不等于情感欲求完全消失。**没有**据此证明U01友情属于理性所生关怀；AA400强词`ganz absondern`对Kahn仍有压力。
+- **实质交付**：[本轮AA399–401结果因果／Wood理性感情审计](../05-audit/BK3-AA399-401-EFFECT-ALTERNATIVE-CAUSES-NECESSITY-AND-RATIONAL-FEELING-2026.md)、P002正文**§二十八**、[原U01模型v1.12](../03-comparisons/BK3-COUNTERFACTUAL-BASING-EVIDENCE-PROTOCOL-2026.json)新增结果`NE`与12项失败推论拒绝、离线校验器、SOURCE-REGISTER新**K-PRI-39/K-SEC-78**、本次TODO/验收日志。旧E10/A4/U5及U01准则身份原样；**独立哲学0/7**、1785初印/V008双印D3未核、PR38 Draft不merge、禁Actions/CI。
+- **下一项实质哲学工作**：逐语义判定AA400`Prinzip des Wollens`、AA401`Vorstellung des Gesetzes`之间价值承载者究竟是**带高阶法则许可限制的整合意愿**，还是从义务行动实施中**实际自我约束**；如再求Wood2014§1.5需直接原章而不能用Wood2008跨著作替换。优先不扩反事实案例，不把模型检查当独立原典证明。
+
+
 ## 2026-10-31 当前接力｜Wood2008印41–42与Kahn2026注53第一次直接原文对接
 
 - **本轮新核真正的一手直接交锋**：[Wood《Kantian Ethics》作者原书2008印41–42、第三方Cambridge排印PDF](https://circuitdebater.org/w/images/4/49/Allen_W._Wood_-_Kantian_Ethics_%282007%29.pdf)本次实际网页截图PDF零基60–61=印41–42；Wood印41承认`PRINCIPLE_CONSTRAINTS_ON_PERMISSIBLE_MEANS`真实存在，§5将AA393–402的善良意志/严义W解释为普通理性认识向普遍法则过渡的**预备性策略**，并在印42明确说二者不是康德伦理整个体系特别基础/中心的东西。[Kahn2026 Wiley正式开放全文§3第254–258行、**注53**](https://onlinelibrary.wiley.com/doi/full/10.1111/phin.70036)**直接写“Wood (2008, 42)”并以两点反对**：价值是善良意志的一个方面、二者具有基础性地位。这是真实的**学者本人引用并正面回应**，不再是假设Kahn与Wood只有我们编排的虚拟争论；**反驳靶子是体系中心性，不等于Kahn专门反驳Wood印26–27自约束必要条件**。Kahn同文注6也肯定Wood2008第2章某些批评回驳。
