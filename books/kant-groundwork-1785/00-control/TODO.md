@@ -1,5 +1,10 @@
 # 唯一长期 TODO｜《道德形而上学奠基》
 
+## 2026-10-31 1786第二版原印p12–16已核／1785第一版双边图证仍待
+
+**本轮确有实物成果**：[Paderborn馆藏](https://digital.ub.uni-paderborn.de/eab/content/titleinfo/8074371)明确`Zweyte Auflage`1786，实际网页PDF截图检查[第一节原印图页PDF](https://digital.ub.uni-paderborn.de/download/pdf/8078921.pdf)**PDF零基12–16=书印12–16**。可直接看到p13第二命题、p14先天形式/后天质料与“`wenn aus Pflicht`”“`alles materielle Princip entzogen`”、p14末→p15初“`wenigstens ... bey der Wahl ganz ausschließt`”及p15新起“`Nun soll eine Handlung aus Pflicht ... ganz absondern`”，p15下端准则主观原则脚注、p16敬重脚注。**从纯D1升级至局部1786原印D3**，AA401仅跨段。新[原印审计](../05-audit/BK3-1786-SECOND-EDITION-PRINT12-16-IMAGE-SYNTAX-AA399-401-2026.md)、P002 **§30**、[原模型v1.14](../03-comparisons/BK3-COUNTERFACTUAL-BASING-EVIDENCE-PROTOCOL-2026.json)及本地校验器、`K-PRI-41/42`来源登记、控制交接均已执行。**下一真正有价值的工作是打开[BSB/MDZ `bsb10926990` 1785年原版馆藏](https://www.digitale-sammlungen.de/en/details/bsb10926990)的p13–16图页，建立`1785_FIRST_D3`独立目视证据，再将这一四页与1786第二版对应页作精确A/B词句与脚注对校。**目前MDZ网页读取失败，只有1785版权/目录/152扫描的馆藏证明，不得声称图证已过。`DUAL_A_B=FALSE`，独立哲学**0/7**，旧E10/A4/U5不变，PR38 Draft不merge、禁GitHub Actions/CI。
+
+
 ## 2026-10-31 AA400主观准则与客观法则、Kahn友情正面选取（新证据落地）
 
 **已实研并提交**：[AA4:400脚注](https://korpora.org/kant/aa04/400.html)明定`Maxime`为主观意愿原则、实践法则为客观原则；[AA399.35–37](https://korpora.org/kant/aa04/399.html)出于义务行动的W在`Maxime`；AA400.10–16以`wenn Handlung aus Pflicht`限制形式原则及`alles materielle Princip entzogen`，AA400.29–33仍强说`ganz absondern`。与[Kahn2026 Wiley原作§1第110–115行](https://onlinelibrary.wiley.com/doi/full/10.1111/phin.70036)**仅许可次要义务动机准则必须有另一非义务动机**直接比较，这是比“友情情感可共存”更强的反方压力。在原U01中友情**真实**正面择a而非同许可b、法则**真实**限制，故`F_POSITIVE_SELECTOR=true`与`F_ULTIMATE_AUTHORITY=false`同时成立；**不能以其中一项直接推出整项严义W真假**。[独立报告](../05-audit/BK3-AA400-MAXIM-LAW-SUBJECTIVE-OBJECTIVE-POSITIVE-SELECTION-2026.md)、P002**§29**、[旧E10/A4/U5同U01机器模型v1.13](../03-comparisons/BK3-COUNTERFACTUAL-BASING-EVIDENCE-PROTOCOL-2026.json)和离线校验器、SOURCE-REGISTER新增`K-PRI-40/K-SEC-79`。**下一证明点**：`AA400_FORMAT_GROUND`是否控制**整项具体选取a**还是仅“准则被规范许可”的顶层条件；`H_STRICT_ENTIRE_ACTION/H_INTEGRATED_PRIORITY`双桥仍OPEN。七项哲学独立0/7，1785初印/V008双版D3未查，Wood2014 OUP§1.5原文未见，PR38 Draft未合并、禁Actions/CI。
