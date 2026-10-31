@@ -50,7 +50,7 @@
 
 ## 2026-10-31 新视觉源K-PRI-46｜1903学院版原印439/440/441实见（非1785/1786）
 
-- [Wikimedia Commons 1903《Kant's gesammelte Schriften》Band IV 原印扫描PDF](https://upload.wikimedia.org/wikipedia/commons/7/7e/Immanuel_Kant%27s_gesammelte_Schriften._Band_4_-_Grundlegung_zur_Metaphysik_der_Sitten.pdf) **PDF零基57→纸印439、58→纸印440、59→纸印441，三张已真正截图目视**，189?（不做无依据PDF页数统计）。纸印440的`mit begriffen`和`synthetischer Satz`及另句“可通过分析说明自律唯一原则”均实核；纸印441核他律句中的`indem er`及理性表象/促进他人幸福例。图证细节：[AA1903第439–441页视觉核验](../05-audit/AA1903-PRINT439-441-VISUAL-CHECK-MIT-BEGRIFFEN-2026.md)。**证据等级D3仅限AA1903编辑版**；1785/1786原印p87–89并未见，不得据此将作者两版的第87–88印页X类差异升D3。
+- [Wikimedia Commons 1903《Kant's gesammelte Schriften》Band IV 原印扫描PDF](https://upload.wikimedia.org/wikipedia/commons/7/7e/Immanuel_Kant%27s_gesammelte_Schriften._Band_4_-_Grundlegung_zur_Metaphysik_der_Sitten.pdf) **PDF零基57→纸印439、58→纸印440、59→纸印441，三张已真正截图目视**。纸印440的`mit begriffen`和`synthetischer Satz`及另句“可通过分析说明自律唯一原则”均实核；纸印441核他律句中的`indem er`及理性表象/促进他人幸福例。图证细节：[AA1903第439–441页视觉核验](../05-audit/AA1903-PRINT439-441-VISUAL-CHECK-MIT-BEGRIFFEN-2026.md)。**证据等级D3仅限AA1903编辑版**；1785/1786原印p87–89并未见，不得据此将作者两版的第87–88印页X类差异升D3。
 
 ## 主原典与版本定位
 
