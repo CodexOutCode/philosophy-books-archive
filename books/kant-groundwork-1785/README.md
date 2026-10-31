@@ -40,6 +40,7 @@
 - [AA438 原印第83页「然而/因此」初二版异文与 AA439 允许/义务专题审计](05-audit/AA438-439-DENN-DEM-KINGDOM-PERMISSIBILITY-VALIDITY-AUDIT-2026.md)
 - [AA439.35–441.24尊严—自律—他律连续中文译稿（含第87–88印页分版注）](02-annotations/AA439-441-DIGNITY-AUTONOMY-HETERONOMY-VERSIONED-CHINESE-2026.md)
 - [AA440–441专项：分析识别≠综合效力证成；他律≠凡有目的](05-audit/AA440-441-ANALYTIC-ID-SYNTHETIC-BINDING-HETERONOMY-2026.md)
+- [1903学院版原印439–441实图审计：mit begriffen与分析／综合证成（仅AA-D3）](05-audit/AA1903-PRINT439-441-VISUAL-CHECK-MIT-BEGRIFFEN-2026.md)
 - [P002 义务与道德价值研究卡](02-annotations/pilot/KG-P002-duty-and-moral-worth.md)
 - [P002两版候选译法与论证回归](02-annotations/pilot/KG-P002-VERSIONED-CLOSE-READING.md)
 - [P002原版印页15–17：准则、敬重与普遍立法推理桥](02-annotations/pilot/KG-P002-TRANSITION-15-17.md)
