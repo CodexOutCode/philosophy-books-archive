@@ -5,7 +5,7 @@
 ## 定位与来源
 
 - 原典：Immanuel Kant, *Grundlegung zur Metaphysik der Sitten*。
-- 学院版定位：[AA 4:393](https://korpora.org/Kant/aa04/393.html)、[394](https://korpora.org/Kant/aa04/394.html)、[395](https://korpora.org/Kant/aa04/395.html)、[396](https://korpora.org/Kant/aa04/396.html)、[397](https://korpora.org/Kant/aa04/397.html)。
+- 学院版定位：[AA 4:393](https://korpora.org/kant/aa04/393.html)、[394](https://korpora.org/kant/aa04/394.html)、[395](https://korpora.org/kant/aa04/395.html)、[396](https://korpora.org/kant/aa04/396.html)、[397](https://korpora.org/kant/aa04/397.html)。
 - 连续德文转录：https://projekt-gutenberg.org/authors/immanuel-kant/books/grundlegung-zur-metaphysik-der-sitten/chapter/3/
 - 1785 初版候选：https://books.google.de/books?id=DtNRAAAAcAAJ；馆藏元数据可读，但当前访问环境未能读取扫描图像。
 - 已核范围：AA 4:393–397 的可读转录文本；Gutenberg 第一部分的连续语境。
@@ -81,3 +81,23 @@ AA 4:393–397 至少包含两项不同任务：先分析善良意志的无条�
 ## 2026-10-28 善良意志价值V与行动道德价值W的跨卡校准
 
 AA4:394.13–27说善良意志的善不取决于目的成功，但并非仅仅空愿望。**目标没有实现**不等于**行动客观违背义务**。对读[Kahn2026§3与脚注3](https://onlinelibrary.wiley.com/doi/10.1111/phin.70036)，其学者解释明确主张行动W当且仅当C（实际合乎义务）且D（出于义务）。意志自身的无条件价值V如何传递给行动W，仍需要独立哲学论证，见[G-B1审计](../../05-audit/G-B1-GOOD-WILL-TO-ACTION-VALUE.md)。本卡范围不变。
+
+## 2026-10-31 原印页图实核与可直接使用的译稿片段（AA4:395–396）
+
+这不是单纯的“版本继续寻找”记录：本轮**实际目视**[1786第二版第一部分原印第6/7页](https://digital.ub.uni-paderborn.de/download/pdf/8078921.pdf)（PDF零基6/7，图上真实印页号6/7），而1785第一版印页6仍仅有[Orr数字转录](https://groundlaying.appspot.com/html/gms1785_table.html)。完整页级校核、术语/逻辑分析见[独立审计](../../05-audit/P001-1786-PRINT6-7-SCHEINEN-MISOLOGIE-TELEOLOGY-2026.md)，AA编辑风险记录[AAE-002](../../01-sources/aa-editorial-errata-watchlist-2026.json)已从A2-D1改为**A2-D3**，A1保持D1。
+
+**本轮新候选自译，AA4:395.33–396.13（不代表已经双版定稿）：**
+
+> 那些善于运用理性的人，衡量各种生活收益之后，甚至可能觉得学问不过是理智生活中的某种奢侈，却没有使自己因此得到更多幸福；他们反而积攒了更多烦扰，遂生出厌恶理性的情绪。但这不必被理解为怨怼世界的安排；他们的判断里也许隐含着另一种更值得追求的生存目的，而人的私己幸福应当在相当程度上服从它。
+
+**本轮新候选自译，AA4:396.18–26：**
+
+> 理性虽然并不是可靠地满足我们一切需要的最佳向导，却仍被赋予影响意志的实践能力。因此，倘若自然在分配禀赋时确实遵循合目的性，它的真正使命便应当是形成一种并非只因别的用途才有价值、而是自身即善的意志。善良意志当然不是唯一的善，更不是一切善的总和，却必须是最高的善，并成为其他善、甚至幸福追求的条件。
+
+**必须保留的推论边界**：
+
+- AA4:395.36，1786页图的 `Wissenschaften (die ... zu seyn scheinen)`：复数`scheinen`和无括号前逗号已实见；1785数字转录为`Wissenschaften, (die ... zu seyn scheint)`，**不是初版图证**。不能据此宣称康德否定科学的规范价值或AA编辑者首创删逗号。
+- AA4:396.18–23中的`wo anders die Natur ... zweckmäßig`是**条件性自然目的论假定**。原P001的H1/H2解释桥依旧OPEN，`T∧I∧R`自身不能逻辑推出善良意志是唯一候选目的。
+- AA4:396.24–26明确`nicht das einzige und das ganze`，同时称`höchste Gut`；不可译成“善良意志是唯一全部的善”，亦不要与《实践理性批判》中系统化的“最高善”概念未经论证直接等同。
+- 既有AA4:393–397首轮样本与P001论证图结构均保持原状；这是**新候选正文片段＋原书证据提升**，没有伪造独立哲学审查通过或1785双版D3。
+
