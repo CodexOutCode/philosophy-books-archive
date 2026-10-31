@@ -1,5 +1,9 @@
 # 底本、版本与引用政策 v0.2
 
+## 2026-10-31 两版p94整段差异的译文冻结禁令
+
+[原典与哲学专题](../05-audit/AA441-445-FOUR-HETERONOMY-SYSTEMS-ORIGINAL-P94-SECOND-SECTION-GATE-2026.md)确认[Orr#133](https://groundlaying.appspot.com/html/diffNotes.html)记录初版原印p94.17–20与1786第94页**不是几个拼写差异，而是整句法重组**。目前唯D1分版转录：A1包含`an Vollkommenheit überhaupt nimmt (deren Existenz ...)`，A2/AA采用`Verstandes und der Vernunft, die ... an einem Objecte sich mit Wohlgefallen üben`。**初版`nimmt`的语法主语、`deren`的确切先行词仍待原印和语境审查，明确标`A1_TRANSLATION_GRAMMAR_UNCERTAIN`**；不得用二版或AA通行读法去“补全并锁定”初版中文句子。p93.01 `weil er`为1786v现代编辑增字，p91.17/26的`ondern/mau`疑为排印错误；三种来源类别不能合为“作者修订”。两版p90–96原页图均未见，全部新X仅D1、现有V九项D3等级不变。
+
 ## 2026-10-31 V008的「三类编辑/作者/版面」决定（重要于简单挑一版）
 
 [V008页80细审](../05-audit/V008-AA436-PRINT80-TWO-DIFFERENT-EDITION-EVENTS-2026.md)表明，在同一印页同时出现：①历史两版都转录`Maxime`、现代AA作`Materie`的**后期编辑改字**；②历史A1`als`与A2`aus eigener Gesetzgebung`的**初版→第二版真实D1读法差异**；③枚举第一点在两版的段落**排版变化**。长线译文必须分别设`ORIGINAL_A1_A2_SHARED_D1_BUT_EDITOR_EMENDED`、`AUTHOR_EDITION_DIFF_D1`、`LAYOUT_DIFF_D1`，不以哲学文本合理性把`Materie`说成康德1786自己写了，更不应因语法冲突删除`als`。**取得两个原印第80页D3前，任何含这几个词的中文稿仍是明示版别的候选，不能锁定底本。** 1786已核的8/9单侧D3与A1仍0/9不变；Biondi2024的形质论解读属于现代哲学解释，不承担版本影像证明。
