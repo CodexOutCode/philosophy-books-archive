@@ -1,5 +1,9 @@
 # 唯一长期 TODO｜《道德形而上学奠基》
 
+## ## 2026-10-31 AA1903真图证补强｜第439–441印页D3(仅AA)，绝不冒充初二版
+
+新[AA1903原印页图审计](../05-audit/AA1903-PRINT439-441-VISUAL-CHECK-MIT-BEGRIFFEN-2026.md)首次为本批AA440–441段取得**真的纸本影像侧证**：开放[1903《Kant's gesammelte Schriften》IV原印PDF](https://upload.wikimedia.org/wikipedia/commons/7/7e/Immanuel_Kant%27s_gesammelte_Schriften._Band_4_-_Grundlegung_zur_Metaphysik_der_Sitten.pdf)截图PDF零基57/58/59，分别实见原纸页码439/440/441。真实目视AA440的`mit begriffen`不能误译“借助概念”，同页综合效力不能仅靠分析证明、自律唯一原则可经分析识别的并列句，以及AA441理性表象也可能产生他律与促进他人幸福的具体例证。已回归[中文候选](../02-annotations/AA439-441-DIGNITY-AUTONOMY-HETERONOMY-VERSIONED-CHINESE-2026.md)、[哲学审计](../05-audit/AA440-441-ANALYTIC-ID-SYNTHETIC-BINDING-HETERONOMY-2026.md)、[O1机读](../03-comparisons/O1-FORM-OBJECTIVITY-EDITION-PRESSURE.json)和[X邻接异文JSON](../01-sources/ADJACENT-SECOND-SECTION-EDITION-LOCI-2026.json)；`D3_AA1903_ONLY`，**新A1/A2 D3=0**，既有A2 8/9、A1 0/9不变，V008p80未取得两版影像。后续优先真正两版原印图与第三部分规范性证成，哲学独审0/7、PR38 Draft、不Actions/CI。
+
 ## ## 2026-10-31 实际研究新成果｜AA439.35–441.24自律/他律连续译文与「分析识别≠综合证成」证明门
 
 已由[AA439–441德文原典](https://korpora.org/kant/aa04/440.html)与[Orr1785原印p86–89数字转录](https://groundlaying.appspot.com/html/gms1785_table.html)写出[**AA439.35–441.24真正逐段连续中文工作稿**](../02-annotations/AA439-441-DIGNITY-AUTONOMY-HETERONOMY-VERSIONED-CHINESE-2026.md)，承接上轮AA437.05–439.34而不跳过尊严过渡，专门译出AA440意志自律定义及AA441理性表象也可能构成他律、说谎/促进他人幸福的对照。发现影响整个研究门槛的关键：[AA440–441专项审计](../05-audit/AA440-441-ANALYTIC-ID-SYNTHETIC-BINDING-HETERONOMY-2026.md)清楚证明康德**区分可由概念分析识别自律为唯一原则**与**对所有理性者的综合先天必然约束之证成需额外工作**；AA445再次声明第二部分没有证明道德性为真，后续第三部分要研究自由。已在[O1比较JSON](../03-comparisons/O1-FORM-OBJECTIVITY-EDITION-PRESSURE.json)将IDENTIFY / BIND / JUSTIFY分账，J保留OPEN；[X版别JSON](../01-sources/ADJACENT-SECOND-SECTION-EDITION-LOCI-2026.json)新增第87印页`ihr/sie`、88印页`indem er`+省`und`和`anders/anderes`三个独立D1项目，总共X4项，不混入V主9项。原V主9项D3状态A2 8/9、A1 0/9，额外原印p80/p83/p87/p88影像依旧未取得，**本轮新D3=0**。下一步优先AA441之后各种他律原则的完整分类及AA445分析/综合转界的真正译文，而不是继续重复尝试超限PDF；原版页图如果真正可读取才改状态。独立哲学0/7，PR38 Draft，禁Actions/CI。
