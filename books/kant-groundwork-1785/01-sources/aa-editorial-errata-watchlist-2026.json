@@ -1,5 +1,5 @@
 {
-  "schema_version": "0.1",
+  "schema_version": "0.2",
   "project": "kant-groundwork-1785",
   "kind": "AA_EDITION_EDITORIAL_RISKS_SEPARATE_FROM_AUTHORED_A1_A2_VARIANTS",
   "checked_on": "2026-10-31",
@@ -61,11 +61,27 @@
       "reading_AA_D1": "scheinen",
       "reading_A2_1786_D1": "scheinen",
       "evidence_A1": "ORR_TRANSCRIPTION_ONLY",
-      "evidence_A2": "DIGITAL_TEXT_ONLY",
+      "evidence_A2": "PADERBORN_1786_PRINT_PAGE6_DIRECT_IMAGE",
       "facsimile_A1": false,
-      "facsimile_A2": false,
+      "facsimile_A2": true,
       "scope": "P001_AA395_36",
-      "status": "PARTIAL_TEXTUAL_CHECK_NOT_FULL_FACSIMILE"
+      "status": "A2_1786_DIRECT_FACSIMILE_VERIFIED_A1_1785_D1_ONLY",
+      "a2_facsimile_evidence": {
+        "witness": "PADERBORN_1786_SECOND_EDITION",
+        "library_record": "https://digital.ub.uni-paderborn.de/eab/content/titleinfo/8074371",
+        "first_section_pdf": "https://digital.ub.uni-paderborn.de/download/pdf/8078921.pdf",
+        "original_print_page": 6,
+        "pdf_zero_index": 6,
+        "image_directly_checked_on": "2026-10-31",
+        "reading_visible": "Wissenschaften (die ihnen ... zu seyn scheinen)",
+        "comma_before_parenthesis": false,
+        "printed_page_number_visible": true,
+        "scope": "AA4:395.35-36; 1786-A2 original only",
+        "first_edition_image_checked": false,
+        "dual_edition_print_collation": false
+      },
+      "translation_consequence": "No demonstrated ethical-theory shift from singular/plural grammatical correction. A1 comma only attested by transcription; A2 printed comma absent; do not attribute comma removal uniquely to AA editor.",
+      "related_audit": "../05-audit/P001-1786-PRINT6-7-SCHEINEN-MISOLOGIE-TELEOLOGY-2026.md"
     },
     {
       "id": "AAE-003",
