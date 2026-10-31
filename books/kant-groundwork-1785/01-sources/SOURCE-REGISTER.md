@@ -28,6 +28,12 @@
 - **K-PRI-44**：[Paderborn 1786 第二版第一部分原印影像PDF](https://digital.ub.uni-paderborn.de/download/pdf/8078921.pdf)，现独立目视印页p2、p6、p7、p11的真实Fraktur与印页号；分别可见V-001 `Hochschätzung`、V-002 `ist`、V-006 `Erfüllung eines Zwecks`、V-007 `scheinen`与比较介词位置。馆藏书目[确认为1786「Zweyte Auflage」](https://digital.ub.uni-paderborn.de/eab/content/titleinfo/8074371)。原有p13/14/15/17的V003/004/009/005影像不重算为本次新增；作者版别九项合计**A2-D3=8/9**。证据原页、PDF索引、校勘及译注见[四项专项](../05-audit/KG-1786-A2-FOUR-VARIANTS-PRINT-P2-P6-P7-P11-2026.md)、[机器登记0.4](variant-register.json)。
 - **A1证据仍非原印**：[Orr1785首版转录](https://groundlaying.appspot.com/html/gms1785_table.html)在上述四处提供D1对应；[BSB1785 manifest](https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10926990/manifest)仍无法取得、[NYPL/IA1785 PDF](https://archive.org/download/grundlegungzurm00vorlgoog/grundlegungzurm00vorlgoog.pdf)重定向失败。不得把A2的8/9误称双侧校勘；A1原印**0/9**。无GitHub CI。
 
+## 2026-10-31 版本原典的不同性质证据｜V008原印80.7/80.14与Biondi2024的来源分离
+
+- **不是新增原印D3来源**：[Orr对版原文注释第113–115项](https://groundlaying.appspot.com/html/diffNotes.html)确给**原书印p80.7**的两个初印/二印`Maxime`、后期编辑`Materie`，与**p80.14**的1785`als`/1786`aus`这项真初二版转录差异，另有p80首项分段差别。详情[专项审计](../05-audit/V008-AA436-PRINT80-TWO-DIFFERENT-EDITION-EVENTS-2026.md)及[variant-register V008 subloci](variant-register.json)。**三者均为D1/编辑层，不冒充原印页图。**
+- **原印查图仍被阻**：[Paderborn1786分章第二节PDF](https://digital.ub.uni-paderborn.de/download/pdf/8078946.pdf)约18.9MB网页超限；[Paderborn IIIF manifest](https://digital.ub.uni-paderborn.de/i3f/v20/8074371/manifest)可推目标Canvas `8079002`但不能读取实际像素；[BSB1785 manifest](https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10926990/manifest)及[NYPL/IA1785 PDF](https://archive.org/download/grundlegungzurm00vorlgoog/grundlegungzurm00vorlgoog.pdf)无法实际看到目标印页80。两版V008`facsimile`仍全`not_checked`。
+- **已存在的现代学术来源，不重复新增**：Biondi2024 `K-SEC-04`已在本库完成正式Cambridge HTML阅读，今只另核[官方PDF](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/63C2D0844178F5B089FA531D1FC6B4DD/S1369415424000414a.pdf/matter_and_form_of_kants_moral_law.pdf)零基第一页视觉，不能说全篇PDF目视；其哲学形质论≠1785/1786印版校对。
+
 ## 主原典与版本定位
 
 ### K-PRI-01｜学院版第四卷目录与可读转录
