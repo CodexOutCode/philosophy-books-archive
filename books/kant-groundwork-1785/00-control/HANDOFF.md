@@ -1,5 +1,9 @@
 # 接手说明｜当前阶段
 
+## 2026-11-01 下一段主线新成果｜第二部分AA406.01–408.27实际中文连译
+
+除本轮已形成[第一部分AA393–405连续四稿](../02-annotations/pilot/KG-FIRST-PART-AA393-405-CONTIGUOUS-READING-INDEX-2026.md)外，**已经直接新译[AA406.01–408.27第二部分开篇](../02-annotations/SECOND-SECTION-AA406-408-EXPERIENCE-DUTY-APRIORI-CHINESE-2026.md)**：区分人能否通过经验确证某次行动纯粹出于义务，与道德法则是否可由经验归纳奠立；后者须为一切理性存在者普遍、必要而先天地成立。下一步从AA408.28继续“为什么道德范例必须先经法则评价”，不要重问规划。第一部分完整连续候选、第三部分完整连续候选均已写入，第二部分仍有缺口AA408.28–436；主V九项/旧独立哲学0/7、禁Actions/CI、PR38 Draft不变。
+
 ## 2026-11-01 接力最新版｜第一部分AA393–405候选译文整段连续，工作转向第二部分AA406–436
 
 本轮**正文成果**而非计划：[第一部分AA393–405四稿导航](../02-annotations/pilot/KG-FIRST-PART-AA393-405-CONTIGUOUS-READING-INDEX-2026.md)，新增[393.01–394.31开篇](../02-annotations/pilot/KG-P000-AA393-394-GOOD-WILL-OPENING-CHINESE-2026.md)、[397.11–401.16完整P002及400/401双脚注](../02-annotations/pilot/KG-P002-AA397-401-CONTIGUOUS-CHINESE-DRAFT-2026.md)、[402.01–405.35普遍法则、虚假承诺与普通理性辩证收束](../02-annotations/pilot/KG-P002-AA402-405-UNIVERSAL-LAW-FIRST-SECTION-CLOSE-CHINESE-2026.md)，衔接旧[394.32–397.10 P001](../02-annotations/pilot/KG-P001-AA394-397-CONTIGUOUS-CHINESE-DRAFT-2026.md)。重要历史注释：V001`Schätzung/Hochschätzung`；V002`wäre/ist`；V003二版增显式`Maxime`；V004二版`Wirkung und nicht Thätigkeit`；V005二版敬重脚注增加练习括号；V009`also/daher`。**新增1785/1786实物D3=0**，原V9中A2 8/9、A1 0/9不变；独立哲学0/7与AA393–400核心试验分母不改变。前期AA401上下文只作补全不断句。下一轮**从AA406.05开始真正翻译第二部分的前段，逐段接到已经有的AA436–445译稿**；不要因HANDOFF很长而继续只写审计日志。PR38 Draft，禁Actions/CI和擅自合并。
