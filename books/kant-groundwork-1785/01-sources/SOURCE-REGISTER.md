@@ -1,5 +1,9 @@
 # 来源登记与证据范围
 
+## 2026-10-31 第三部分AA446–450原始学院版印页D3与历史初二版D1严格分账
+
+本轮打开[公开1903《Kant's gesammelte Schriften》IV纸印扫描](https://upload.wikimedia.org/wikipedia/commons/7/7e/Immanuel_Kant%27s_gesammelte_Schriften._Band_4_-_Grundlegung_zur_Metaphysik_der_Sitten.pdf)，通过PDF工具**真正截屏五张：零基PDF页64、65、66、67、68 → AA原印446、447、448、449、450**。确见AA446第三部分标题及自由因果性开篇，AA447自由↔自律和第三者尚未找到，AA448**实践理念免除理论证明**整段页脚注，AA449不能靠先行利益却必须解释实践关切，AA450作者明确**循环风险**及提出双立场；因此所见部分标`D3_AA1903_ONLY`。同页1785和1786 Hartknoch旧印p99–105并没有目视原图；[Orr历史分版对照#134–144](https://groundlaying.appspot.com/html/diffNotes.html)仍只有两版数字`D1`。新[AA446–450连续中文译稿](../02-annotations/AA446-450-FREEDOM-AUTONOMY-IDEA-CIRCLE-VERSIONED-CHINESE-2026.md)、[哲学审计](../05-audit/AA446-450-FREEDOM-PRACTICAL-IDEA-FOOTNOTE-EXPLICIT-CIRCLE-2026.md)、[独立第三部分异文登记](THIRD-SECTION-AA446-450-EDITION-LOCI-2026.json)及[证明门模型](../03-comparisons/GIII-AA446-450-FREEDOM-AUTONOMY-CIRCLE-PROOF-GATES.json)。不把后期AA448`gehörig`冒充1785、1786初印字面。
+
 ## 2026-10-31 第二部分收束AA441–445与初版p94异文直接来源核读
 
 实读[AA441](https://korpora.org/kant/aa04/441.html)、[AA442](https://korpora.org/kant/aa04/442.html)、[AA443](https://korpora.org/kant/aa04/443.html)、[AA444](https://korpora.org/kant/aa04/444.html)、[AA445](https://korpora.org/kant/aa04/445.html)德文数字正文，逐印页对照[Stephen Orr1785第一版p89–96分版转录](https://groundlaying.appspot.com/html/gms1785_table.html)及[差异注释#125–133](https://groundlaying.appspot.com/html/diffNotes.html)，交付[连续中文工作稿](../02-annotations/AA441-445-HETERONOMY-TAXONOMY-SECOND-SECTION-CLOSE-VERSIONED-2026.md)、[四分类/本体论与神学循环/第二部分证明门审计](../05-audit/AA441-445-FOUR-HETERONOMY-SYSTEMS-ORIGINAL-P94-SECOND-SECTION-GATE-2026.md)及[第二部分X类旁支登记](ADJACENT-SECOND-SECTION-EDITION-LOCI-2026.json)新增p90–94七项。区分初版p94.17–20的完善性及依赖关系与二版该处知性/理性从对象取得满足的句法重排。**历史A1/A2第90–96印页没有目视原印图**，不升D3；AA1903网页版只是稳定行号，论文未重复统计新读完。
