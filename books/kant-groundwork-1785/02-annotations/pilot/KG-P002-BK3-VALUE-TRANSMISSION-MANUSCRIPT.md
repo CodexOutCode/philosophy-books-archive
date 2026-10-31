@@ -515,3 +515,33 @@ AA401脚注的`Achtung`是**法则对于主体的效果，而非法则本身之�
 
 **正式结论仍开放**：`AA400_STRONG_EXCLUSION_VS_POSITIVE_SELECTION=OPEN`；`KAHN_BRIDGE_S/V=OPEN`；`WOOD_N_B/N_X=UNDETERMINED`。本节使用AA399–400学院版德文D1、Kahn2026学者Wiley正式原作；未新增1785初印/V008原印D3，未读取Wood2014 OUP§1.5正文；七项哲学独立验收0/7，PR38 Draft不合并、不运行GitHub Actions/CI。与[原同U01研究模型v1.13](../../03-comparisons/BK3-COUNTERFACTUAL-BASING-EVIDENCE-PROTOCOL-2026.json)对应。
 
+## 三十、2026-10-31 首次原印图证：1786第二版第13–16页固定AA399–401两类排除句法
+
+这一节不是再从现代学者的论点猜测康德文字，而是**实际看到一部1786年第二版的原版书页**。[Paderborn馆藏书目](https://digital.ub.uni-paderborn.de/eab/content/titleinfo/8074371)确认 *Zweyte Auflage*、Riga：Hartknoch 1786；其[第一节独立影像PDF](https://digital.ub.uni-paderborn.de/download/pdf/8078921.pdf)共25个PDF页，已使用网页PDF页图工具**亲眼检查PDF零基12、13、14、15、16**，对应**1786书印页12、13、14、15、16**。这是原来最难推进的**早期原印D3实证升级（**只限1786第二版这些被看过的页面**）**，不是1791/1794再版，也不是1903/1911学院版的翻印。此批全部具体页位与原文对照另存[独立原书影像审计](../../05-audit/BK3-1786-SECOND-EDITION-PRINT12-16-IMAGE-SYNTAX-AA399-401-2026.md)。
+
+### 一、书印p13/p14：第二命题和形式—质料之分的原本结构是真实存在的
+
+在1786**书印13**页图的下半，确实可以看到第二命题从`Der zweyte Satz ist`开始，继续写出行动价值不在意图而在`Maxime`；**书印14**页上半延续`Princip des Wollens`，接着清楚呈现`Princip a priori, welches formell ist`、`Triebfeder a posteriori, welche materiell ist`和`wenn eine Handlung aus Pflicht geschieht`，后接`alles materielle Princip entzogen`。对应[学院版AA4:399.35–AA4:400.16](https://korpora.org/kant/aa04/400.html)。因此“**只有在已是出于义务行动时，才需要以形式原则决定意志**”这条条件链，不再只由D1转录提供，亦有**1786第二版原版字形、分页和句子承载**的页图依据。它仍不可倒推`LIVE_LAW_GATE⇒AUS_PFLICHT`，也不可凭第二版影像宣称1785初印无异文。
+
+### 二、书印p14→p15：两个“排除倾向”**跨页但句法不同**，不该被合成一个大句
+
+**第一句**在1786原印p14下半开始，页末还没有写完`wenigstens diese von deren Ueberschlage ...`，其**跨到p15页首**才补`bey der Wahl ganz ausschließt`，然后完成`mithin das bloße Gesetz für sich kann ein Gegenstand der Achtung und hiemit ein Gebot seyn`：这是一段关于**为什么法则能成为敬重对象及命令**的语法范围（对应AA4:400.25–29）。**第二句**紧接在同一p15开始，以`Nun soll eine Handlung aus Pflicht`为新主语，明确要求**出于义务的行动**`den Einfluß der Neigung ... ganz absondern`，然后留下`objectiv das Gesetz`与`subjectiv reine Achtung`（对应AA4:400.29–33）。这样一来，上一节对AA400两段排除词的**句法范围区别**有了真实的**跨页印刷版见证**。
+
+这也说明必须同时坚持两项不对称的解释责任：对Kahn，不可将强烈的`ganz absondern`随意弱化为“守许可门”就足够；对Wood/Herman强解释，也不可只因有友情情感、追求友谊对象就认定它已**越过了法则的最终规范权威**。Kahn的`F_POSITIVE_SELECTOR`仍在真实准则中积极择a，恰好是需被判断**是否构成康德要排除的决定根据**的核心，不可删除为纯感觉。
+
+### 三、书印p15脚注/p16敬重脚注：我们终于有了真实原版字形与所在页
+
+1786**印15**下端有真正印刷的Maxime脚注，明确给出“`Maxime ist das subjective Princip des Wollens`”，并区分`objective Princip`作为`praktische Gesetz`。不再只有现代脚注位置的书面记载；本次在原页图可直接核查其**下端所在位置、上下文和字形**。
+
+另在**印15下段和印16开头**，原书继续讨论目标效果可能由其他原因产生；**印16**下半另有`Achtung`解释脚注，能看见“法则对主体的效果、不是法则本身原因”的句意。这让上轮第28节的“`N_E`只涉及结果，不等同本次外显行动的反事实`N_B`”也获得**1786原印旁证**，同时AA401仍只是**跨段**读法，不能把主试验AA393–400暗中扩到AA401。
+
+### 四、1785初版的进度必须严格分开：**有权威馆藏目录，尚无同页视觉证据**
+
+[巴伐利亚州立图书馆 MDZ `bsb10926990`条目](https://www.digitale-sammlungen.de/en/details/bsb10926990)确认馆藏原书**1785年Riga Hartknoch初印**，含128正文页、152个扫描、`Warda Nr.90`、`VD18 14482908`、签号`Res/Ph.pr.705`。但本轮工具无法加载其影像阅读器；Google Books另外也有标1785的Ghent/NYPL馆藏书目，却不能由“书目能找到”伪称“p13–16实见”。故**1786第二版所见页面有直接D3局部图证，1785初印对应页仍待图证**。项目需要的真正**A/B两版本逐行对校**在这一块尚未完成，独立哲学7门仍0/7。
+
+**可用于译注的稳健结论**：
+
+> 从1786年第二版的原书第14至15页可直接看出，康德一方面讨论法则何以有资格成为敬重的对象，另一方面另起一句讨论一项行动既然出于义务，它必须怎样排除倾向的决定作用。两者相连，但不应误为同一个充分条件。准则与实践法则的区分，也在第15页原印脚注中得到明确确认。因此，仅在主体准则中找到真实的法则限制，尚不足以证明由友情积极选取的整项行动已有严格特殊价值；反过来，仅知道友情在场，也不足以否定它。
+
+**技术与权限边界**：本次没有将整本1786 PDF上传到仓库，只存馆藏链接、PDF页码和作者侧学术分析。文献证据升级仅限**第二版原印p12–16**而不是1785双版完成；原10E、4A、5U和U01准则身份不变，`BRIDGE_S/V`及`H_STRICT/H_INTEGRATED`继续OPEN，PR38 Draft不合并，GitHub Actions/CI不运行。对应机读模型升级至[同U01 v1.14](../../03-comparisons/BK3-COUNTERFACTUAL-BASING-EVIDENCE-PROTOCOL-2026.json)。
+
