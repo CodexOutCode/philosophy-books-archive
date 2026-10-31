@@ -1,5 +1,7 @@
 # D44｜第三类比 A/B 有界论证校勘：B 版新增开端与互惠因果证明许可证
 
+> **后续访问级别修订（D46）**：原下文将 Watkins 2010 标作「仅 Cambridge 摘要+第三方 pp164–167 节选」是 D44 当时的真实阅读状态；D46 已取得[大学课程提供的原书完整章节 PDF](https://eclass.uoa.gr/modules/document/file.php/PHS414/%5BPaul_Guyer%5D_The_Cambridge_Companion_to_Kant%27s_Critique%20of%20Pure%20Reason.pdf)，其第151–167页文本可读、关键165–166页图已目视。以 [D46](d46-reciprocity-uniqueness-watkins-alfadli.md) 与 KCPR-082 最新来源状态为准。
+
 > 2026-10-31；接 D43。实际核读 A211–215 第三类比及 A215–218 后续三类比总论的 [1781 Wikisource 校对转录](https://de.wikisource.org/wiki/Critik_der_reinen_Vernunft_(1781)/C._Dritte_Analogie._Grundsatz_der_Gemeinschaft.) 和 [AA IV 141](https://www.korpora.org/kant/aa04/141.html)–[143](https://www.korpora.org/kant/aa04/143.html) 行号转录，对读 B256–260 第三类比及 B260–265 后记的 [AA III 180](https://www.korpora.org/kant/aa03/180.html)–[183](https://www.korpora.org/kant/aa03/183.html)、[1787 B 版按章德文转录](https://projekt-gutenberg.org/authors/immanuel-kant/books/immanuel-kant-kritik-der-reinen-vernunft-2-auflage/chapter/63/)。不是 1781/1787 原印版影像逐页目视，也不是整本 critical collation。
 
 ## 一、A/B 真正变在哪里

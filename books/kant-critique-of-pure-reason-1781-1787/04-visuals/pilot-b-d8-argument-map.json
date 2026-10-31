@@ -3515,6 +3515,122 @@
         "KCPR-081"
       ],
       "revision_trigger": "D46 先验因果排他性和 Guyer/Watkins 完整学术实证审核。"
+    },
+    {
+      "id": "P-D46-01",
+      "kind": "PREMISE",
+      "label": "A212–213/AA IV142：仅原因能规定他者时间位置是康德原文的关键排他性桥，但论证充分性未独验",
+      "version": "A+B",
+      "anchors": [
+        "AA IV142:03–14; AA III182"
+      ],
+      "status": "primary_transcription",
+      "evidence_type": "T",
+      "rationale": "Watkins 全章文本及印页165–166可视、Al-Fadli论文全文仅可提取文本；独立哲学验收与1781/1787印影不同层级。",
+      "source_refs": [
+        "KCPR-081",
+        "KCPR-080"
+      ],
+      "revision_trigger": "D47 反模型和最强非循环论证、MFNS AA IV 原典核对。"
+    },
+    {
+      "id": "S-D46-01",
+      "kind": "SOURCE",
+      "label": "Watkins 2010 全章大学课程 PDF 文本读核，印页165–166完成PDF视觉截图，提出联合因果力量而非独立事件箭头",
+      "version": "secondary",
+      "anchors": [
+        "Watkins 2010 pp151–167"
+      ],
+      "status": "full_chapter_text_key_pages_image_checked",
+      "evidence_type": "E",
+      "rationale": "Watkins 全章文本及印页165–166可视、Al-Fadli论文全文仅可提取文本；独立哲学验收与1781/1787印影不同层级。",
+      "source_refs": [
+        "KCPR-082"
+      ],
+      "revision_trigger": "D47 反模型和最强非循环论证、MFNS AA IV 原典核对。"
+    },
+    {
+      "id": "S-D46-02",
+      "kind": "SOURCE",
+      "label": "Al-Fadli 2024 正式刊物原论文16页全文文本核读，截图DisabledError；瞬时协调与MFNS动力学为竞争解释",
+      "version": "secondary",
+      "anchors": [
+        "Al-Fadli 2024 pp303–318"
+      ],
+      "status": "full_paper_text_visual_unverified",
+      "evidence_type": "E",
+      "rationale": "Watkins 全章文本及印页165–166可视、Al-Fadli论文全文仅可提取文本；独立哲学验收与1781/1787印影不同层级。",
+      "source_refs": [
+        "KCPR-084"
+      ],
+      "revision_trigger": "D47 反模型和最强非循环论证、MFNS AA IV 原典核对。"
+    },
+    {
+      "id": "O-D46-01",
+      "kind": "OBJECTION",
+      "label": "E46-2：从需要客观规则不能直接排除非因果共时规则；N3-EX 仍开放",
+      "version": "researcher",
+      "anchors": [
+        "D46 §2"
+      ],
+      "status": "open",
+      "evidence_type": "I",
+      "rationale": "Watkins 全章文本及印页165–166可视、Al-Fadli论文全文仅可提取文本；独立哲学验收与1781/1787印影不同层级。",
+      "source_refs": [
+        "KCPR-081",
+        "KCPR-080"
+      ],
+      "revision_trigger": "D47 反模型和最强非循环论证、MFNS AA IV 原典核对。"
+    },
+    {
+      "id": "O-D46-02",
+      "kind": "OBJECTION",
+      "label": "CM46-ECHO：A端发0收10，往返(3,7)或(7,3)同记录而B反射时位不同；额外对称律不可省",
+      "version": "researcher",
+      "anchors": [
+        "D46 §3"
+      ],
+      "status": "logic_model",
+      "evidence_type": "I",
+      "rationale": "Watkins 全章文本及印页165–166可视、Al-Fadli论文全文仅可提取文本；独立哲学验收与1781/1787印影不同层级。",
+      "source_refs": [
+        "KCPR-084"
+      ],
+      "revision_trigger": "D47 反模型和最强非循环论证、MFNS AA IV 原典核对。"
+    },
+    {
+      "id": "I-D46-01",
+      "kind": "INTERPRETATION",
+      "label": "Watkins联合施作力与Al-Fadli瞬时动力学模型只处理因果互惠之两类缺口，不能相互充作独立证成",
+      "version": "secondary+researcher",
+      "anchors": [
+        "D46 §4"
+      ],
+      "status": "competitive_interpretation",
+      "evidence_type": "I",
+      "rationale": "Watkins 全章文本及印页165–166可视、Al-Fadli论文全文仅可提取文本；独立哲学验收与1781/1787印影不同层级。",
+      "source_refs": [
+        "KCPR-082",
+        "KCPR-084"
+      ],
+      "revision_trigger": "D47 反模型和最强非循环论证、MFNS AA IV 原典核对。"
+    },
+    {
+      "id": "Q-D46-01",
+      "kind": "OPEN_QUESTION",
+      "label": "MFNS特殊物理力、守恒与瞬时配置如何非循环衔接CPR普遍先天时间/实体原则？",
+      "version": "researcher",
+      "anchors": [
+        "D46 §2–6"
+      ],
+      "status": "open",
+      "evidence_type": "I",
+      "rationale": "Watkins 全章文本及印页165–166可视、Al-Fadli论文全文仅可提取文本；独立哲学验收与1781/1787印影不同层级。",
+      "source_refs": [
+        "KCPR-084",
+        "KCPR-072"
+      ],
+      "revision_trigger": "D47 反模型和最强非循环论证、MFNS AA IV 原典核对。"
     }
   ],
   "edges": [
@@ -7123,6 +7239,141 @@
         "感知信号等于对象当前状态"
       ],
       "revision_trigger": "独立审查实物原典、G45-C 排他性、P1/P3 联合基础。"
+    },
+    {
+      "id": "I-D46-E01",
+      "from": "P-D46-01",
+      "to": "O-D46-01",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "A+B+secondary+researcher",
+      "anchor": "AA IV142; AA III182; Watkins2010 pp162–167; Al-Fadli2024 pp303–318",
+      "warrant": "原文断言、二手重构与研究者远距同步逻辑模型不能替代排他性先验论证。",
+      "alternatives": [
+        "瞬时协调不需任何额外经验/物理定律",
+        "两条互相因果边保证所有状态共时"
+      ],
+      "revision_trigger": "D47 非因果共同时间定位与 MFNS 条文反证。"
+    },
+    {
+      "id": "I-D46-E02",
+      "from": "S-D46-01",
+      "to": "I-D46-01",
+      "relation": "SUPPORTS",
+      "status": "open",
+      "version_scope": "A+B+secondary+researcher",
+      "anchor": "AA IV142; AA III182; Watkins2010 pp162–167; Al-Fadli2024 pp303–318",
+      "warrant": "原文断言、二手重构与研究者远距同步逻辑模型不能替代排他性先验论证。",
+      "alternatives": [
+        "瞬时协调不需任何额外经验/物理定律",
+        "两条互相因果边保证所有状态共时"
+      ],
+      "revision_trigger": "D47 非因果共同时间定位与 MFNS 条文反证。"
+    },
+    {
+      "id": "I-D46-E03",
+      "from": "S-D46-02",
+      "to": "I-D46-01",
+      "relation": "SUPPORTS",
+      "status": "open",
+      "version_scope": "A+B+secondary+researcher",
+      "anchor": "AA IV142; AA III182; Watkins2010 pp162–167; Al-Fadli2024 pp303–318",
+      "warrant": "原文断言、二手重构与研究者远距同步逻辑模型不能替代排他性先验论证。",
+      "alternatives": [
+        "瞬时协调不需任何额外经验/物理定律",
+        "两条互相因果边保证所有状态共时"
+      ],
+      "revision_trigger": "D47 非因果共同时间定位与 MFNS 条文反证。"
+    },
+    {
+      "id": "I-D46-E04",
+      "from": "O-D46-02",
+      "to": "Q-D46-01",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "A+B+secondary+researcher",
+      "anchor": "AA IV142; AA III182; Watkins2010 pp162–167; Al-Fadli2024 pp303–318",
+      "warrant": "原文断言、二手重构与研究者远距同步逻辑模型不能替代排他性先验论证。",
+      "alternatives": [
+        "瞬时协调不需任何额外经验/物理定律",
+        "两条互相因果边保证所有状态共时"
+      ],
+      "revision_trigger": "D47 非因果共同时间定位与 MFNS 条文反证。"
+    },
+    {
+      "id": "I-D46-E05",
+      "from": "O-D46-01",
+      "to": "Q-D45-01",
+      "relation": "SUPPORTS",
+      "status": "open",
+      "version_scope": "A+B+secondary+researcher",
+      "anchor": "AA IV142; AA III182; Watkins2010 pp162–167; Al-Fadli2024 pp303–318",
+      "warrant": "原文断言、二手重构与研究者远距同步逻辑模型不能替代排他性先验论证。",
+      "alternatives": [
+        "瞬时协调不需任何额外经验/物理定律",
+        "两条互相因果边保证所有状态共时"
+      ],
+      "revision_trigger": "D47 非因果共同时间定位与 MFNS 条文反证。"
+    },
+    {
+      "id": "I-D46-E06",
+      "from": "I-D46-01",
+      "to": "Q-D45-01",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "A+B+secondary+researcher",
+      "anchor": "AA IV142; AA III182; Watkins2010 pp162–167; Al-Fadli2024 pp303–318",
+      "warrant": "原文断言、二手重构与研究者远距同步逻辑模型不能替代排他性先验论证。",
+      "alternatives": [
+        "瞬时协调不需任何额外经验/物理定律",
+        "两条互相因果边保证所有状态共时"
+      ],
+      "revision_trigger": "D47 非因果共同时间定位与 MFNS 条文反证。"
+    },
+    {
+      "id": "I-D46-E07",
+      "from": "Q-D46-01",
+      "to": "Q-D42-02",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "A+B+secondary+researcher",
+      "anchor": "AA IV142; AA III182; Watkins2010 pp162–167; Al-Fadli2024 pp303–318",
+      "warrant": "原文断言、二手重构与研究者远距同步逻辑模型不能替代排他性先验论证。",
+      "alternatives": [
+        "瞬时协调不需任何额外经验/物理定律",
+        "两条互相因果边保证所有状态共时"
+      ],
+      "revision_trigger": "D47 非因果共同时间定位与 MFNS 条文反证。"
+    },
+    {
+      "id": "I-D46-E08",
+      "from": "O-D46-02",
+      "to": "Q-D43-01",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "A+B+secondary+researcher",
+      "anchor": "AA IV142; AA III182; Watkins2010 pp162–167; Al-Fadli2024 pp303–318",
+      "warrant": "原文断言、二手重构与研究者远距同步逻辑模型不能替代排他性先验论证。",
+      "alternatives": [
+        "瞬时协调不需任何额外经验/物理定律",
+        "两条互相因果边保证所有状态共时"
+      ],
+      "revision_trigger": "D47 非因果共同时间定位与 MFNS 条文反证。"
+    },
+    {
+      "id": "I-D46-E09",
+      "from": "P-D46-01",
+      "to": "Q-D39-01",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "A+B+secondary+researcher",
+      "anchor": "AA IV142; AA III182; Watkins2010 pp162–167; Al-Fadli2024 pp303–318",
+      "warrant": "原文断言、二手重构与研究者远距同步逻辑模型不能替代排他性先验论证。",
+      "alternatives": [
+        "瞬时协调不需任何额外经验/物理定律",
+        "两条互相因果边保证所有状态共时"
+      ],
+      "revision_trigger": "D47 非因果共同时间定位与 MFNS 条文反证。"
     }
   ]
 }

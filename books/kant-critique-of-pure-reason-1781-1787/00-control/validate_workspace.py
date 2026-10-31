@@ -48,6 +48,7 @@ CHECKED_CSVS = (
     "d43-third-analogy-dependency-ledger.csv",
     "d44-a-b-reciprocity-license-ledger.csv",
     "d45-reciprocity-exclusivity-ledger.csv",
+    "d46-causal-uniqueness-echo-ledger.csv",
 )
 GRAPH = ROOT / "04-visuals" / "pilot-b-d8-argument-map.json"
 TODO = ROOT / "00-control" / "TODO.md"
