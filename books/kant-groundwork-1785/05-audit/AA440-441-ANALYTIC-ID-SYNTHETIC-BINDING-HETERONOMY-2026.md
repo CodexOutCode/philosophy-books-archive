@@ -2,6 +2,10 @@
 
 **2026-10-31，作者侧原典逐句与竞争学术审读；不是哲学独立验收。** 中文对应稿：[AA439.35–441.24连续自译](../02-annotations/AA439-441-DIGNITY-AUTONOMY-HETERONOMY-VERSIONED-CHINESE-2026.md)；德文证据：[AA439](https://korpora.org/kant/aa04/439.html)、[AA440](https://korpora.org/kant/aa04/440.html)、[AA441](https://korpora.org/kant/aa04/441.html)，[1785印p86–89数字转录](https://groundlaying.appspot.com/html/gms1785_table.html)、[Orr异文#120–124](https://groundlaying.appspot.com/html/diffNotes.html)。此处1785/1786原印页影像未见，**不能升级D3**；此项不扩AA4:393–400首轮的验收分母。
 
+## 2026-10-31 1903版原印第439–441页的独立页图证据
+
+本专题完成初稿后又通过[1903学院版原印PDF](https://upload.wikimedia.org/wikipedia/commons/7/7e/Immanuel_Kant%27s_gesammelte_Schriften._Band_4_-_Grundlegung_zur_Metaphysik_der_Sitten.pdf)的**PDF零基页57/58/59**亲眼核对真正的纸面印页439/440/441，详见[独立视觉审计](AA1903-PRINT439-441-VISUAL-CHECK-MIT-BEGRIFFEN-2026.md)。**原印D3仅属1903 AA**：p439→440中间同一过渡句，p440的`mit begriffen`、`synthetischer Satz`和`Zergliederung`两相反语气实际同页可见，p441有`indem er`及理性表象/促进他人幸福的例子。这提升了*现代学院版读法*的证据质量，却**没有**补足Hartknoch 1785/1786的原印影像，旧A1 A2历史异文仍D1，哲学独审0/7仍不变。
+
 ## 1. 一处导致全项目证成门混乱的主词偷换
 
 |AA定位|原文具体断言|证成对象|当前本项目允许的结论|
