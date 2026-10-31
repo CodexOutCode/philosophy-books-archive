@@ -1,5 +1,9 @@
 # 验收与修订日志
 
+## 2026-10-31 V008翻译实物交付及0-D3访问失败审计
+
+真正的新交付：[连续中文自译AA4:436.08–437.04和原印p80脚注](../02-annotations/AA436-437-V008-THREE-FORMULAE-VERSIONED-CHINESE-CONTINUOUS-2026.md)、[O1–V008 JSON七段译文映射](../03-comparisons/O1-MAXIME-V008-BIONDI-STEELMAN.json)，并回链[旧V008实证报告](../05-audit/V008-AA436-PRINT80-TWO-DIFFERENT-EDITION-EVENTS-2026.md)、异文政策、来源登记。译文不仅概述三式，还写出**AA436.29–437.04一般严格判准优先与三式说明用途**，另把1785原印p80脚注的自然目的论理论理念/道德实践理念译出、标D1。新候选原件目录[Ghent University 1785（Google Books f3MPAAAAQAAJ）](https://books.google.com/books?id=f3MPAAAAQAAJ)确列书目，但目标印页p80图像不可取得，**绝不计D3**；Paderborn二版p80单图接口及分章PDF亦失败，V008`facsimile_1785/1786`维持`not_checked`。保留原V001–009九条主ID、第二版D3 8/9、初版D3 0/9、独立哲学0/7、首轮AA393–400分母与PR38 Draft；未运行Actions/CI。
+
 ## 2026-10-31 V008专题验收增量：D1校勘成功，D3失败必须明说
 
 新增[原印80页两个不同字词事件＋一个排版事件审计](../05-audit/V008-AA436-PRINT80-TWO-DIFFERENT-EDITION-EVENTS-2026.md)，更新[九条作者异文JSON的V008子项](../01-sources/variant-register.json)、版本政策、初二版异文观察表、访问回归日志与接力文件。**D1原典对照已成功**：1785/1786相同`Maxime`、后期AA`Materie`；真正初/二版差异为80.14`als/aus`，另有80.2–3排版调整。**D3试验失败**：Paderborn1786 Section II PDF 18,941,157B超限，候选Canvas`8079002`及Zoom不可读，BSB和NYPL/IA1785页面不可读；所有版本p80影像状态维持`not_checked`。Biondi2024 PDF仅第一页实际截图，新学术内容不虚称首次发现/完整PDF页图审查。自动化/CI未调用；独立哲学0/7，A2总计8/9、A1 0/9，PR38 Draft不合并。
