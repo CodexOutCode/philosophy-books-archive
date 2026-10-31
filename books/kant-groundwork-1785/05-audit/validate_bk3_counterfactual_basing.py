@@ -10,7 +10,7 @@ DATA = Path(__file__).resolve().parent.parent / "03-comparisons" / "BK3-COUNTERF
 
 def validate(d):
     s=d["scope"]
-    assert d["schema_version"] == "1.9"
+    assert d["schema_version"] == "1.10"
     assert d["research_status"] == "AUTHOR_STUDY_OPEN"
     options=d["proof_target_protocol"]["options"]
     assert {x["id"] for x in options} == {"K_DEED","K_ACTION_QUA_MAXIM","K_END_WITHIN_PLAN"}
@@ -26,6 +26,48 @@ def validate(d):
     assert s["github_actions_ci_executed"] is False
     assert s["independent_philosophical_proofs_passed"] == 0
     assert s["proof_obligations_total"] == 7
+
+    wp=d["wood_primary_self_constraint_audit"]
+    assert wp["schema_version"]=="1.0"
+    assert wp["target_action_unit_id"]=="WUNIT_U01"==d["gw_value_transmission_audit"]["target_action_unit_id"]
+    assert wp["target_actual_maxim_id"]=="MAX_WUNIT_U01"==d["gw_value_transmission_audit"]["target_actual_maxim_id"]
+    assert wp["epistemic_status"]=="PRIMARY_AUTHOR_WOOD_OTHER_BOOK_2008_NOT_WOOD2014_SECTION1_5_AND_NOT_KANT_V008_D3"
+    ws=wp["source"]
+    assert ws["chapter"]=="2 Moral Worth"
+    assert ws["actually_read_printed_pages"]=="25-34 CONTINUOUS EXTRACTED PROSE PLUS SELECTED PRINTED PAGE SCREENSHOTS"
+    assert ws["visually_checked_printed_pages"]==[24,26,27,28,30,33,34]
+    assert ws["corresponding_pdf_zero_based"]==[43,45,46,47,49,52,53]
+    assert ws["hosting"]=="THIRD_PARTY_HOSTED_CAMBRIDGE_TYPESET_BOOK_PDF_NOT_PUBLISHER_OFFICIAL_FREE_FULLTEXT"
+    assert ws["copyright_page_year"]==2008 and ws["copyright_page_first_published"]==2008
+    assert ws["cambridge_core_index_print_year"]==2007
+    assert ws["publication_year_metadata_discrepancy_open"] is True
+    assert ws["wood2014_1_5_actual_text_unavailable"] is True
+    assert ws["screenshot_required_and_done_in_web"] is True
+    assert ws["copied_copyright_text_into_repo"] is False
+    claims={z["id"]:z for z in wp["source_claims"]}
+    assert len(claims)==7 and set(claims)=={f"WOOD08_S{i}" for i in range(1,8)}
+    assert claims["WOOD08_S2"]["claim"]=="NO_SUFFICIENT_SELF_INTERESTED_OR_EMPIRICAL_INCLINATION_NEEDED_FOR_FROM_DUTY"
+    assert claims["WOOD08_S3"]["claim"]=="COUNTERVAILING_INCLINATION_OFTEN_BUT_NOT_ALWAYS_PRESENT"
+    assert claims["WOOD08_S6"]["claim"]=="GOOD_WILL_WITH_INCLINATIONS_CAN_EXIST_WHEN_NO_STRICT_SPECIAL_W"
+    assert len(wp["direct_philosophical_clashes"])==3
+    assert all(z["status"]=="OPEN" for z in wp["direct_philosophical_clashes"])
+    x=wp["action_identity_and_counterfactual"]
+    assert x["actual_action_unit_id"]=="WUNIT_U01"
+    assert x["actual_maxim_id"]=="MAX_WUNIT_U01"
+    assert x["actual_duty_gate_stipulated"] is True
+    assert x["friendship_selects_a_among_permitted"] is True
+    assert x["motive_sufficiency_for_outer_event_absent_gate"]=="UNDETERMINED"
+    assert x["same_action_as_willed_if_constitutive_gate_removed"]=="NOT_PRESUMED"
+    assert x["wood2008_required_action_exegesis_generalizes_to_optional"]=="OPEN"
+    assert x["wood2008_strict_w_u01"]=="NOT_ESTABLISHED"
+    assert x["wood_counterinclination_necessary"]=="NO_IN_WOOD2008_EXPLICITLY_OFTEN_NOT_ALWAYS"
+    assert x["kant_strict_w_u01"]=="OPEN"
+    assert wp["necessary_vs_sufficient"][1]["status"]=="NOT_VALID_FOR_WOOD_2008_UNCONDITIONALLY"
+    assert len(wp["forbidden_inferences"])==12 and all(z["reject"] is True for z in wp["forbidden_inferences"])
+    assert len(wp["outstanding"])==4 and all(z["status"]=="OPEN" for z in wp["outstanding"])
+    assert wp["historical_kant_accepted"] is False
+    assert wp["independent_philosophical_acceptance"] is False
+
 
     wc=d["wood_value_categories_audit"]
     assert wc["status"]=="SOURCE_PP19_CUTOFF_CORRECTED_WITH_INDEPENDENT_SIGNED_BOOK_REVIEW"
@@ -424,6 +466,20 @@ def negative_tests(d):
         lambda z:z["wood_value_categories_audit"]["self_constraint_vs_priority"].update(wood_view_U01_strict_W="DEFINITIVELY_FALSE"),
         lambda z:z["wood_value_categories_audit"]["open_wood_kahn_bridges"][0].update(status="PROVEN"),
         lambda z:z["wood_value_categories_audit"]["inference_blocks"][12].update(reject=False),
+        lambda z:z["wood_primary_self_constraint_audit"].update(target_action_unit_id="WUNIT_U02"),
+        lambda z:z["wood_primary_self_constraint_audit"]["source"].update(wood2014_1_5_actual_text_unavailable=False),
+        lambda z:z["wood_primary_self_constraint_audit"]["source"].update(hosting="CAMBRIDGE_OFFICIAL_OPEN_ACCESS_PDF"),
+        lambda z:z["wood_primary_self_constraint_audit"]["source"].update(cambridge_core_index_print_year=2008),
+        lambda z:z["wood_primary_self_constraint_audit"]["source"].update(copied_copyright_text_into_repo=True),
+        lambda z:z["wood_primary_self_constraint_audit"]["source_claims"][2].update(claim="STRONG_COUNTERINCLINATION_ALWAYS_PRESENT"),
+        lambda z:z["wood_primary_self_constraint_audit"]["source_claims"][5].update(claim="GOODWILL_ALWAYS_STRICT_W"),
+        lambda z:z["wood_primary_self_constraint_audit"]["action_identity_and_counterfactual"].update(motive_sufficiency_for_outer_event_absent_gate="PROVEN_SUFFICIENT"),
+        lambda z:z["wood_primary_self_constraint_audit"]["action_identity_and_counterfactual"].update(same_action_as_willed_if_constitutive_gate_removed="PROVEN"),
+        lambda z:z["wood_primary_self_constraint_audit"]["action_identity_and_counterfactual"].update(wood2008_required_action_exegesis_generalizes_to_optional="PROVEN"),
+        lambda z:z["wood_primary_self_constraint_audit"]["action_identity_and_counterfactual"].update(wood2008_strict_w_u01="PROVEN_NO"),
+        lambda z:z["wood_primary_self_constraint_audit"]["forbidden_inferences"][0].update(reject=False),
+        lambda z:z["wood_primary_self_constraint_audit"]["outstanding"][0].update(status="CLOSED"),
+        lambda z:z["wood_primary_self_constraint_audit"].update(independent_philosophical_acceptance=True),
         lambda z:z["respect_necessity_and_basing_audit"]["wood_2014"].update(preview_printed_pages_checked="13-39")
     ]
     for mutate in mutations:
