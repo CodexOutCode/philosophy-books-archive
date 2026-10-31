@@ -61,6 +61,10 @@
 
 各条均有[Orr异文说明#120–124](https://groundlaying.appspot.com/html/diffNotes.html)，而此处**两版原印影像都尚未目视**。为了避免泛滥重编号，收在[第二部分邻接异文JSON](../01-sources/ADJACENT-SECOND-SECTION-EDITION-LOCI-2026.json)的X类附属记录，不改变原V001–V009主9项。
 
+## 2026-10-31 1903学院版三页原印影像D3：只校AA，不冒充1785/1786
+
+已直接**截图并肉眼检查**[1903学院版原印PDF](https://upload.wikimedia.org/wikipedia/commons/7/7e/Immanuel_Kant%27s_gesammelte_Schriften._Band_4_-_Grundlegung_zur_Metaphysik_der_Sitten.pdf)的**PDF零基57/58/59**，纸面确为学院版印439/440/441页，见[页级专项](../05-audit/AA1903-PRINT439-441-VISUAL-CHECK-MIT-BEGRIFFEN-2026.md)。第440页原印清楚是`in demselben Wollen zugleich als allgemeines Gesetz mit begriffen sein`，并实见同页“综合命题不能靠分析证明”与“自律唯一原则可据概念分析说明”的两个不同句子；441页原印直接可见`indem er`、`Vorstellungen der Vernunft`及促进他人幸福的例子。这些是**AA1903的局部D3证据**，本稿其余所述1785p87/88和1786p87/88版别仍仅D1；主V-001至V-009的D3数量不得改变。
+
 ## 五、论证检查：能证明什么，不能证明什么
 
 1. **分析层**：如果已经有“道德性要求绝对的、非经验条件的定言命令”这一概念前提，那么把自律认定为其形式与原理，是一个可论证的**概念识别**任务。但该识别有其内在假定：哪些关于“道德性”“法则”“自主立法”的概念联结被允许，仍应接受独立审查。
