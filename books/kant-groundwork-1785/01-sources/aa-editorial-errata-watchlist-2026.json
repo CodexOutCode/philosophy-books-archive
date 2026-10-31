@@ -1,0 +1,143 @@
+{
+  "schema_version": "0.1",
+  "project": "kant-groundwork-1785",
+  "kind": "AA_EDITION_EDITORIAL_RISKS_SEPARATE_FROM_AUTHORED_A1_A2_VARIANTS",
+  "checked_on": "2026-10-31",
+  "evidence_policy": {
+    "primary_scope": "AA4:393-400",
+    "extending_primary_pilot": false,
+    "first_edition_pages_seen": false,
+    "dual_A1_A2_facsimile_collation": false,
+    "independent_philosophy_proofs_passed": 0,
+    "actions_ci_executed": false,
+    "proof_gate": "author_side_textual_audit_only"
+  },
+  "secondary_sources": [
+    {
+      "id": "KS2000",
+      "authors": [
+        "Bernd Kraft",
+        "Dieter Schönecker"
+      ],
+      "year": 2000,
+      "article": "Kants Grundlegung zur Metaphysik der Sitten in der Edition der Akademieausgabe",
+      "journal": "Kant-Studien",
+      "volume": 91,
+      "pages": "Sonderheft 20-22",
+      "url": "https://www.uni-siegen.de/phil/philosophie/mitarbeiter/schoenecker/schriften/2000_kants_grundlegung_zur_metaphysik_der_sitten_in_der_edition_der_akademieausgabe.pdf",
+      "reading": "FULL_EXTRACTABLE_TEXT_READ",
+      "page_images": "FAILED_503_NOT_VERIFIED"
+    },
+    {
+      "id": "S2015",
+      "author": "Dieter Schönecker",
+      "year": 2015,
+      "article": "Grundlegung zur Metaphysik der Sitten",
+      "book": "Kant-Lexikon",
+      "pages": "947-954",
+      "url": "https://www.uni-siegen.de/phil/philosophie/mitarbeiter/schoenecker/schriften/grundlegung_zur_metaphysik_der_sitten.pdf",
+      "reading": "EXTRACTABLE_TEXT_REVIEWED",
+      "page_images": "FAILED_503_NOT_VERIFIED"
+    }
+  ],
+  "records": [
+    {
+      "id": "AAE-001",
+      "author_source_ref": "KS2000",
+      "paper_citation": "391,26",
+      "actual_AA_locator_status": "NOT_INDEPENDENTLY_CHECKED",
+      "type": "A1_VARIANT_NOT_LISTED_IN_AA",
+      "risk": "extra der in early text"
+    },
+    {
+      "id": "AAE-002",
+      "author_source_ref": "KS2000",
+      "paper_citation": "396,36",
+      "verified_AA_locator": "395,36",
+      "locator_mismatch": true,
+      "verified_AA_url": "https://korpora.org/kant/aa04/395.html",
+      "verified_nonmatching_url": "https://korpora.org/kant/aa04/396.html",
+      "reading_A1_1785_D1": "scheint",
+      "reading_AA_D1": "scheinen",
+      "reading_A2_1786_D1": "scheinen",
+      "evidence_A1": "ORR_TRANSCRIPTION_ONLY",
+      "evidence_A2": "DIGITAL_TEXT_ONLY",
+      "facsimile_A1": false,
+      "facsimile_A2": false,
+      "scope": "P001_AA395_36",
+      "status": "PARTIAL_TEXTUAL_CHECK_NOT_FULL_FACSIMILE"
+    },
+    {
+      "id": "AAE-003",
+      "author_source_ref": "KS2000",
+      "paper_citation": "404,22",
+      "verified_AA_url": "https://korpora.org/kant/aa04/404.html",
+      "reading_AA_D1": "Belehrung",
+      "reading_A1_reported": "Belohnung",
+      "status": "SCHOLARLY_REPORTED_A1_NOT_FACSIMILE_CHECKED",
+      "scope": "OUTSIDE_PILOT"
+    },
+    {
+      "id": "AAE-004",
+      "author_source_ref": "KS2000",
+      "paper_citation": "423,37",
+      "contrast": "Abteilung / suggested Ableitung",
+      "type": "SCHOLARLY_CONJECTURAL_EMENDATION_NOT_AUTHORIAL_REVISION",
+      "scope": "OUTSIDE_PILOT",
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": "AAE-005",
+      "author_source_ref": "KS2000",
+      "paper_citation": "441,23",
+      "contrast": "allgemeinen / allgemeines / allgemeinem",
+      "type": "COMPETING_EDITS",
+      "scope": "OUTSIDE_PILOT",
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": "AAE-006",
+      "author_source_ref": "KS2000",
+      "paper_citation": "442,30",
+      "contrast": "bleibt / treibt",
+      "type": "REPORTED_A1_VARIANT",
+      "scope": "OUTSIDE_PILOT",
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": "AAE-007",
+      "author_source_ref": "KS2000",
+      "paper_citation": "449,7",
+      "contrast": "Ideen / Idee",
+      "type": "HARTENSTEIN_CONJECTURE",
+      "scope": "OUTSIDE_PILOT",
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": "AAE-008",
+      "author_source_ref": "KS2000",
+      "paper_citation": "444,2",
+      "corrected_locator": "444,5",
+      "type": "MENZER_APPARATUS_LOCATOR_CORRECTION",
+      "scope": "OUTSIDE_PILOT",
+      "status": "SECONDARY_REPORTED"
+    }
+  ],
+  "punctuation_findings": {
+    "source_id": "KS2000",
+    "reported_original_editions_shared_commas_removed_by_menzer": "more than 500",
+    "reported_commas_before_open_parenthesis": 41,
+    "independently_recounted": false,
+    "applies_to_exact_AA400_401_punctuation": "NOT_ESTABLISHED",
+    "requirement": "PER_LOCUS_A1_A2_PRINT_IMAGE_OR_AT_MINIMUM_VERSIONED_TRANSCRIPTION_CHECK_BEFORE_MAKING_AUTHOR_INTENT_CLAIM"
+  },
+  "explicit_prohibitions": [
+    "DO_NOT_TREAT_AA_EDITING_AS_KANT_1785_TO_1786_REVISION",
+    "DO_NOT_TREAT_1785_D1_AS_1785_D3",
+    "DO_NOT_CITE_KS2000_396_36_WITHOUT_AA395_36_LOCATOR_WARNING",
+    "DO_NOT_ASSERT_THE_REPORTED_500_COMMAS_WERE_IN_AA400_401_WITHOUT_EXACT_COLLATION",
+    "DO_NOT_REPLACE_EXISTING_V001_V009_WITH_UNVERIFIED_EDITORIAL_CASES",
+    "DO_NOT_CLAIM_INDEPENDENT_PHILOSOPHICAL_VALIDATION"
+  ],
+  "related_audit": "AA-MENZER-KRAFT-SCHOENECKER-2000-TEXTCRITICAL-AUDIT-2026.md"
+}
