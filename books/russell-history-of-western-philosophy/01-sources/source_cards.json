@@ -2801,6 +2801,15 @@
       "read_scope": "Elaine Landry, Plato Was Not a Mathematical Platonist, Cambridge Elements in Philosophy of Mathematics, 2023, DOI10.1017/9781009313797. Cambridge publisher full HTML openly available; actually read introduction, section 2 competing positions in part, section 4 on Republic 528c, 529–531d; did not exhaustively read entire book or view any PDF page images.",
       "supports": "Book VII mathematics as hypothetical problem-solving distinct from philosophical metaphysical dialectic; visible astronomy used as models for mathematical problems; 528c civic sponsorship of unfinished stereometric investigation; Landry explicitly contests Burnyeat, Tait, Benson and Broadie on methodological/metaphysical details.",
       "does_not_support": "Conjectural identification of stereometry's director as Theaetetus is not textually explicit and is debated. Does not prove autonomous empirical science, actual innovations, modern scientific freedom, or Russell's 1945 wording; book is not ancient textual witness or an independent external review of this project."
+    },
+    {
+      "id": "S314",
+      "type": "Revista_Archai_2022_peer_reviewed_open_html_original_article_substantive_sections_read",
+      "url": "https://www.scielo.br/j/archai/a/GVBDkB3qzzwVWjTmtBdrvkp/?format=html&lang=en",
+      "access": "OPEN_FULL_Scielo_JOURNAL_HTML_ACTUALLY_READ_SELECTED_SECTIONS_1_2_3_CONCLUSION_NO_PDF_PAGE_IMAGES",
+      "read_scope": "Graciela Marcos, 'Dialectic and Refutation in Plato. On the Role of Refutation in the Search for Truth', Revista Archai 32 (2022), article DOI10.14195/1984-249X_32_14. Open article HTML; examined introduction, detailed Republic/Phaedo discussion §1, Parmenides exercise passages §2, Sophist refutation discussion §3 selected substantive arguments, and concluding paragraphs. No claim to have read every footnote, independently reproduced the author's Parmenides or Sophist Greek citations, or inspected a PDF page screenshot.",
+      "supports": "Author-developed scholarly interpretive argument that Plato Republic VII533c-534c demands dialectical interrogation of hypotheses and endurance of objections, with refutation used to test even one's own adopted theory; traces Phaedo/Parmenides/Sophist continuation. Supplies an independently argued counterweight to any literal view that Plato's ideal philosopher is simply forbidden to question prior theses.",
+      "does_not_support": "Does not establish universal civic free speech, unrestricted dialectic for youth, a procedure to formally overturn the Form of Good as a political standard, legal immunity for dissenters, or scholarly consensus. Independent reading by project author does not count as independent review of project. Not a Russell first printing or Plato ancient manuscript."
     }
   ]
 }

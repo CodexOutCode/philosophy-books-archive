@@ -383,3 +383,10 @@ All exact access limits and next steps: [R01-K cards](../02-annotations/R01-k-wi
 - **旧Russell S11/S291** 同一网络第四印转录 XIV页-114-至-115-，原词almost certainly produce no art or science，保留概率限定及产出含义。
 - **旧古典S18/S20** Republic VII528b–e：立体几何尚未充分开展，城邦赞助有助持续探索新发现；VII529d–530b：可见天象供数学模型；X607a/c–e：少数准入诗歌和论辩机会。电子希腊文与旧译、Perseus再现不是古抄本。
 - [分析](../02-annotations/R02-n-science-innovation-probability-and-stereometry.md)、[矩阵](../03-comparisons/R02N-FORECAST-GRADES-MATRIX.md)、[访问](../05-audit/R02N-ACCESS-LOG.md)、[勘误及6卡复核](../05-audit/R02N-REVIEW-ERRATA.json)。来源卡312→313，R02卡27张全部provisional；无独审/实体印页/Actions/CI。
+
+## R02-O（2026-11-01）｜真正读入辩证法反驳学术正文与原典范围
+
+- **新S314**：Graciela Marcos (2022), "Dialectic and Refutation in Plato. On the Role of Refutation in the Search for Truth", Revista Archai 32, DOI10.14195/1984-249X_32_14, 官方SciELO开放HTML https://www.scielo.br/j/archai/a/GVBDkB3qzzwVWjTmtBdrvkp/?format=html&lang=en 。实读引言、§1 Phaedo/Republic对假设和VII534c反驳的论证，§2 Parmenides、§3 Sophist选段及结论。研究对哲学假设的自我反驳，**不是**柏拉图理想城邦有广泛政治言论自由的证据、也非项目独立审稿；无PDF原页图核验。
+- **旧S11/S291** Russell第四印网络转录XIV -114-至-115-（行3633–3649）说哲人必须始终同意Plato，是Russell自身讽刺性政治评价，不是柏拉图希腊文成文禁令。仍无1945/1946初印图。
+- **旧S18/S19/S20** Republic VII533b–534c（对基础假设和善的知识须接受反驳）、VII537d–539d（成年选拔、辩难不守法风险、限制青少年辩难）、VII539e–541a（五年研修、十五年治理与建设城邦时儿童统一再教育），数字希腊文+Shorey旧译电子校本；非古代抄本影页。
+- [正文](../02-annotations/R02-o-dialectic-scrutiny-and-political-orthodoxy.md)、[矩阵](../03-comparisons/R02O-INQUIRY-AUTHORITY-MATRIX.md)、[访问](../05-audit/R02O-ACCESS-LOG.md)、[定向审核](../05-audit/R02O-TARGETED-REVIEW.json)。来源卡313→314，R02卡27张provisional，未独立学术终审，不做Actions/CI。

@@ -146,3 +146,11 @@ commit 88a99d2：新增对读正文、权限主体矩阵及实际访问日志三
 归档[R02-N分析](02-annotations/R02-n-science-innovation-probability-and-stereometry.md)、[七级预测证据矩阵](03-comparisons/R02N-FORECAST-GRADES-MATRIX.md)、[访问账](05-audit/R02N-ACCESS-LOG.md)、[六卡四勘误](05-audit/R02N-REVIEW-ERRATA.json)。R02仍27张全provisional，来源312→313，未取得Russell1945/46原印或独立审校；PR #41保持Draft，不合并、不启用/运行/触发Actions/CI。
 
 R02-O：核Russell将哲学者描绘为必须永远赞同柏拉图的论证及其语境，对照Plato自由调查、政治教化和指导制度；不反复搜只见元数据的论文。
+
+## R02-O｜罗素“哲人只能同意柏拉图”句与辩证法政治准入（2026-11-01）
+
+本批直接重读Russell Fourth Printing转录XIV -114-/-115-，澄清“哲学家必须永远赞同柏拉图”出自Russell对制度僵化的**批判性推断**，非柏拉图原文法令。古典文本Republic VII533b–534c强调疑难假设与反驳检验，真正的哲人必须抵御一切反驳、能够说清何为善，不能把此教法写成只需记诵权威。但VII537d–539d把高阶辩证训练限定为三十岁以上、经过选拔且性格稳定者，防止年轻人因反驳而不尊重法俗；VII539e–540c约五年论辩加十五年实际政务考验；VII540e–541a设想把十岁以上人迁离、集中儿童另行教育以建政体。**方法上的批判性**与**城邦内广泛、受法律保障的异议权**不等同，是本批最主要的双轴结论。
+
+新开放同行学术来源S314 Graciela Marcos 2022《Dialectic and Refutation in Plato》正式Revista Archai开放HTML，实读引言、§1 Republic/Phaedo、§2 Parmenides、§3 Sophist选段和结语；说明高级反驳甚至对自己接受的理论有效，不等于公民言论权的主张。未读每条注脚或PDF图页。新增[哲学正文](02-annotations/R02-o-dialectic-scrutiny-and-political-orthodoxy.md)、[双轴矩阵](03-comparisons/R02O-INQUIRY-AUTHORITY-MATRIX.md)、[访读账](05-audit/R02O-ACCESS-LOG.md)、[六旧卡/三条勘误](05-audit/R02O-TARGETED-REVIEW.json)并更新来源表、sources JSON、TODO。R02仍27张全provisional；source_cards313→314；无Russell1945/1946实印、古稿和独立学术审稿，不Ready/不合并、不使用Actions/CI。
+
+R02-P下一步：对“善”的可辩论与政治修正作程序性检验；区分少数哲人内部论证/公共政治权利，不以Morrow/Klosko/Marquez摘要做全文冒称。

@@ -1,0 +1,106 @@
+{
+  "schema_version": "0.1",
+  "batch": "R02-O",
+  "date": "2026-11-01",
+  "r02_cards_before": 27,
+  "r02_cards_after": 27,
+  "new_cards": 0,
+  "source_cards_before": 313,
+  "source_cards_after": 314,
+  "new_source_ids": [
+    "S314"
+  ],
+  "independent_review": false,
+  "russell_1945_print_checked": false,
+  "ancient_manuscript_facsimile_checked": false,
+  "github_actions_ci_used": false,
+  "targeted_reviews": [
+    {
+      "id": "R02-C06",
+      "source_ids": [
+        "S11",
+        "S291",
+        "S18",
+        "S20"
+      ],
+      "status": "provisional",
+      "judgment": "Russell XIV describes agreement with Plato as consequence of political rigidity, not exact reported Plato law. Restrict attribution to Russell critique."
+    },
+    {
+      "id": "R02C-C02",
+      "source_ids": [
+        "S11",
+        "S291",
+        "S18",
+        "S314"
+      ],
+      "status": "provisional",
+      "judgment": "Republic 533c/534c makes questioning assumptions and endurance of refutations positive philosophical qualifications; literal total mental conformity interpretation too strong."
+    },
+    {
+      "id": "R02-C01",
+      "source_ids": [
+        "S18",
+        "S20",
+        "S314"
+      ],
+      "status": "provisional",
+      "judgment": "Dialectical procedure tests even accepted premises, but may stop at Good and is reserved for a qualified few; method freedom not public rights."
+    },
+    {
+      "id": "R02C-C03",
+      "source_ids": [
+        "S11",
+        "S18",
+        "S20"
+      ],
+      "status": "provisional",
+      "judgment": "State-curated early education and myth/poetry censorship plausibly support Russell worries even if advanced qualified rulers must reason rigorously."
+    },
+    {
+      "id": "R02-C06",
+      "source_ids": [
+        "S11",
+        "S18",
+        "S19",
+        "S314"
+      ],
+      "status": "provisional",
+      "judgment": "Separate philosophical self-criticism from political dissent and institutional legal change; revised scope does not refute Russell's censorship warning."
+    },
+    {
+      "id": "R02D-C04",
+      "source_ids": [
+        "S297",
+        "S285",
+        "S314"
+      ],
+      "status": "provisional",
+      "judgment": "Cross-dialogue Laws governance constraints may inform critique but are not the same constitution as Republic: no automatic transfer of amendment powers."
+    }
+  ],
+  "errata": [
+    {
+      "id": "R02O-E01",
+      "related": "R02-N",
+      "finding": "Russell phrase philosophers agree with Plato is Russell analytic polemic, not a quotation from Republic. Preserve provenance."
+    },
+    {
+      "id": "R02O-E02",
+      "related": "R02-N",
+      "finding": "S314 shows substantive refutation of hypotheses within Plato; does not show democratic rights to dissent."
+    },
+    {
+      "id": "R02O-E03",
+      "related": "R02-L",
+      "finding": "Selection and dialectics 537–540 are intellectual testing plus political filtering; do not describe as pure indoctrination or unrestricted education."
+    }
+  ],
+  "unresolved": [
+    "1945/1946 print collation",
+    "relevant Greek variant apparatus",
+    "formal protection if dialectical inquiry disputes civic Good",
+    "modern independent review",
+    "Morrow/Klosko/Marquez full text separate dossier"
+  ]
+}
