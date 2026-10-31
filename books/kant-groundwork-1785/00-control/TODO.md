@@ -1,5 +1,9 @@
 # 唯一长期 TODO｜《道德形而上学奠基》
 
+## 2026-10-31 续研｜AA394–397自然目的论异议—回应校准＋连续中文稿已交付
+
+已对[AA394.32–395.03](https://korpora.org/kant/aa04/394.html)、395–396与Kleingeld2025§V再做实质原典/学术对照，确认此前只作独立自然目的演绎的框架**须补「康德自提质疑→在自然合目的前提内回应」的论证功能**。交付[新三重功能/反模型审计](../05-audit/P001-AA394-397-TELEOLOGY-OBJECTION-REPLY-KLEINGELD-2025-2026.md)、真正[AA394.32–397.10连续中文候选译稿](../02-annotations/pilot/KG-P001-AA394-397-CONTIGUOUS-CHINESE-DRAFT-2026.md)（补齐原AA395.08–396.13节译缺口）、[P001论证图仅元数据升级](../04-visuals/pilot/KG-P001-argument-network.json)，保留8节点/6边、SVG6箭头，不新增关系。作者侧JS核对段落六块均覆盖、边端点无悬空、三逻辑赋值可区分相容性/唯一性；**不等于**运行Python/CI或独立哲学审查。1785初版原印影像BSB v2/v3及IA仍不可读取，不升D3；后续应优先对本连续稿逐段作A1/A2原印勘校，再复核H1/H2、Kleingeld竞争解释。V001–V009、10E/4A/5U、独立7门0通过、Draft PR38及禁Actions/CI不变。
+
 ## 2026-10-31 P001实质落地｜1786原印p6/p7 D3 + AA396整句翻译
 
 **实交付**：[1786原印6/7页图证、AA395.36异文及理性目的论审计](../05-audit/P001-1786-PRINT6-7-SCHEINEN-MISOLOGIE-TELEOLOGY-2026.md)，更新[AAE-002证据层](../01-sources/aa-editorial-errata-watchlist-2026.json)为**A2-D3**（A1仍D1），并向[P001研究卡](../02-annotations/pilot/KG-P001-good-will-opening.md)提交AA395–396**节译**与AA396.14–26**逐句候选译稿**；修复旧AA网页大小写URL。实见1786原印p6`scheinen`和无括号前逗号、原印p7`wo anders`条件及“最高但非唯一”的善。**下步**取得1785原印p6与原既定p13–16影像逐词校勘，A1-D3/双版D3仍缺；哲学H1/H2和独审7门仍OPEN/0通过。V001–V009、P002案例结构不变；PR38 Draft不合并，不运行Actions/CI。
