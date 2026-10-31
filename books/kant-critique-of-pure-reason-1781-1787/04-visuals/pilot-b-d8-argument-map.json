@@ -2917,6 +2917,123 @@
         "KCPR-074"
       ],
       "revision_trigger": "D41 独立证明门槛、原印影像与竞争反模型复审。"
+    },
+    {
+      "id": "P-D41-01",
+      "kind": "PREMISE",
+      "label": "A188–189/B231–232 康德以单一时间反对实体任意生灭的反模型",
+      "version": "A+B",
+      "anchors": [
+        "A188–189; AA III 166"
+      ],
+      "status": "text_transcription_checked",
+      "evidence_type": "T",
+      "rationale": "区分原典转录、摘要级二手文献和研究者逻辑反模型；不能宣称独立哲学验收。",
+      "source_refs": [
+        "KCPR-072"
+      ],
+      "revision_trigger": "D42 一时间回应和实体量化进一步压力测试。"
+    },
+    {
+      "id": "I-D41-01",
+      "kind": "INTERPRETATION",
+      "label": "第一类比的四道门：经验时间参照、跨时同一、实体覆盖、B Quantum 恒量",
+      "version": "researcher",
+      "anchors": [
+        "D41 §一"
+      ],
+      "status": "research_reconstruction",
+      "evidence_type": "I",
+      "rationale": "区分原典转录、摘要级二手文献和研究者逻辑反模型；不能宣称独立哲学验收。",
+      "source_refs": [
+        "KCPR-075",
+        "KCPR-077"
+      ],
+      "revision_trigger": "D42 一时间回应和实体量化进一步压力测试。"
+    },
+    {
+      "id": "O-D41-01",
+      "kind": "OBJECTION",
+      "label": "CM41-O：∀t∃s 为真而 ∃s∀t 为假的三时点重叠参照模型，不能直接推翻康德",
+      "version": "researcher",
+      "anchors": [
+        "D41 §二"
+      ],
+      "status": "logic_countermodel",
+      "evidence_type": "I",
+      "rationale": "区分原典转录、摘要级二手文献和研究者逻辑反模型；不能宣称独立哲学验收。",
+      "source_refs": [
+        "KCPR-076"
+      ],
+      "revision_trigger": "D42 一时间回应和实体量化进一步压力测试。"
+    },
+    {
+      "id": "O-D41-02",
+      "kind": "OBJECTION",
+      "label": "CM41-C/Q：持存参照不保证普遍实体覆盖，跨时身份不直接保证 Quantum 恒定",
+      "version": "researcher",
+      "anchors": [
+        "D41 §二"
+      ],
+      "status": "open_countermodel",
+      "evidence_type": "I",
+      "rationale": "区分原典转录、摘要级二手文献和研究者逻辑反模型；不能宣称独立哲学验收。",
+      "source_refs": [
+        "KCPR-077",
+        "KCPR-078"
+      ],
+      "revision_trigger": "D42 一时间回应和实体量化进一步压力测试。"
+    },
+    {
+      "id": "S-D41-01",
+      "kind": "SOURCE",
+      "label": "Landy 2014 索引摘要：量词范围与 A188–189/B231–232 一时间回应",
+      "version": "secondary",
+      "anchors": [
+        "D41 §三"
+      ],
+      "status": "abstract_only",
+      "evidence_type": "E",
+      "rationale": "区分原典转录、摘要级二手文献和研究者逻辑反模型；不能宣称独立哲学验收。",
+      "source_refs": [
+        "KCPR-076"
+      ],
+      "revision_trigger": "D42 一时间回应和实体量化进一步压力测试。"
+    },
+    {
+      "id": "S-D41-02",
+      "kind": "SOURCE",
+      "label": "Dicker、Roche、Hamada 的摘要级竞争解释，非全文哲学验收",
+      "version": "secondary",
+      "anchors": [
+        "D41 §三"
+      ],
+      "status": "abstract_only",
+      "evidence_type": "E",
+      "rationale": "区分原典转录、摘要级二手文献和研究者逻辑反模型；不能宣称独立哲学验收。",
+      "source_refs": [
+        "KCPR-075",
+        "KCPR-077",
+        "KCPR-078"
+      ],
+      "revision_trigger": "D42 一时间回应和实体量化进一步压力测试。"
+    },
+    {
+      "id": "Q-D41-01",
+      "kind": "OPEN_QUESTION",
+      "label": "为何重叠参照的相互校准不能产生 Kant 的一个统一经验时间？",
+      "version": "researcher",
+      "anchors": [
+        "D41 §二–四"
+      ],
+      "status": "open",
+      "evidence_type": "I",
+      "rationale": "区分原典转录、摘要级二手文献和研究者逻辑反模型；不能宣称独立哲学验收。",
+      "source_refs": [
+        "KCPR-072",
+        "KCPR-076"
+      ],
+      "revision_trigger": "D42 一时间回应和实体量化进一步压力测试。"
     }
   ],
   "edges": [
@@ -5835,6 +5952,141 @@
         "把经验行动判据当成持存先天原理的证明"
       ],
       "revision_trigger": "独立哲学审查 P40-EX 和 C40，原印页图检查。"
+    },
+    {
+      "id": "I-D41-E01",
+      "from": "P-D41-01",
+      "to": "O-D41-01",
+      "relation": "REPLIES_TO",
+      "status": "open",
+      "version_scope": "A+B+researcher",
+      "anchor": "A182–189/B224–232",
+      "warrant": "仅表示文本回应/逻辑挑战，不以摘要、反例或节点数量替代独立哲学论证。",
+      "alternatives": [
+        "裸量词反例足以驳倒原典",
+        "二手摘要已经正式证成"
+      ],
+      "revision_trigger": "D42 实体持存条件的最强论证。"
+    },
+    {
+      "id": "I-D41-E02",
+      "from": "S-D41-01",
+      "to": "O-D41-01",
+      "relation": "INTERPRETS",
+      "status": "open",
+      "version_scope": "A+B+researcher",
+      "anchor": "A182–189/B224–232",
+      "warrant": "仅表示文本回应/逻辑挑战，不以摘要、反例或节点数量替代独立哲学论证。",
+      "alternatives": [
+        "裸量词反例足以驳倒原典",
+        "二手摘要已经正式证成"
+      ],
+      "revision_trigger": "D42 实体持存条件的最强论证。"
+    },
+    {
+      "id": "I-D41-E03",
+      "from": "O-D41-01",
+      "to": "Q-D41-01",
+      "relation": "SUPPORTS",
+      "status": "open",
+      "version_scope": "A+B+researcher",
+      "anchor": "A182–189/B224–232",
+      "warrant": "仅表示文本回应/逻辑挑战，不以摘要、反例或节点数量替代独立哲学论证。",
+      "alternatives": [
+        "裸量词反例足以驳倒原典",
+        "二手摘要已经正式证成"
+      ],
+      "revision_trigger": "D42 实体持存条件的最强论证。"
+    },
+    {
+      "id": "I-D41-E04",
+      "from": "I-D41-01",
+      "to": "Q-D41-01",
+      "relation": "REQUIRES",
+      "status": "open",
+      "version_scope": "A+B+researcher",
+      "anchor": "A182–189/B224–232",
+      "warrant": "仅表示文本回应/逻辑挑战，不以摘要、反例或节点数量替代独立哲学论证。",
+      "alternatives": [
+        "裸量词反例足以驳倒原典",
+        "二手摘要已经正式证成"
+      ],
+      "revision_trigger": "D42 实体持存条件的最强论证。"
+    },
+    {
+      "id": "I-D41-E05",
+      "from": "O-D41-02",
+      "to": "I-D41-01",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "A+B+researcher",
+      "anchor": "A182–189/B224–232",
+      "warrant": "仅表示文本回应/逻辑挑战，不以摘要、反例或节点数量替代独立哲学论证。",
+      "alternatives": [
+        "裸量词反例足以驳倒原典",
+        "二手摘要已经正式证成"
+      ],
+      "revision_trigger": "D42 实体持存条件的最强论证。"
+    },
+    {
+      "id": "I-D41-E06",
+      "from": "S-D41-02",
+      "to": "I-D41-01",
+      "relation": "SUPPORTS",
+      "status": "open",
+      "version_scope": "A+B+researcher",
+      "anchor": "A182–189/B224–232",
+      "warrant": "仅表示文本回应/逻辑挑战，不以摘要、反例或节点数量替代独立哲学论证。",
+      "alternatives": [
+        "裸量词反例足以驳倒原典",
+        "二手摘要已经正式证成"
+      ],
+      "revision_trigger": "D42 实体持存条件的最强论证。"
+    },
+    {
+      "id": "I-D41-E07",
+      "from": "Q-D41-01",
+      "to": "Q-D39-01",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "A+B+researcher",
+      "anchor": "A182–189/B224–232",
+      "warrant": "仅表示文本回应/逻辑挑战，不以摘要、反例或节点数量替代独立哲学论证。",
+      "alternatives": [
+        "裸量词反例足以驳倒原典",
+        "二手摘要已经正式证成"
+      ],
+      "revision_trigger": "D42 实体持存条件的最强论证。"
+    },
+    {
+      "id": "I-D41-E08",
+      "from": "P-D41-01",
+      "to": "Q-D39-01",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "A+B+researcher",
+      "anchor": "A182–189/B224–232",
+      "warrant": "仅表示文本回应/逻辑挑战，不以摘要、反例或节点数量替代独立哲学论证。",
+      "alternatives": [
+        "裸量词反例足以驳倒原典",
+        "二手摘要已经正式证成"
+      ],
+      "revision_trigger": "D42 实体持存条件的最强论证。"
+    },
+    {
+      "id": "I-D41-E09",
+      "from": "O-D41-01",
+      "to": "P-D41-01",
+      "relation": "CONTRADICTS",
+      "status": "open",
+      "version_scope": "A+B+researcher",
+      "anchor": "A182–189/B224–232",
+      "warrant": "仅表示文本回应/逻辑挑战，不以摘要、反例或节点数量替代独立哲学论证。",
+      "alternatives": [
+        "裸量词反例足以驳倒原典",
+        "二手摘要已经正式证成"
+      ],
+      "revision_trigger": "D42 实体持存条件的最强论证。"
     }
   ]
 }

@@ -43,6 +43,7 @@ CHECKED_CSVS = (
     "d38-objective-time-causality-countermodels.csv",
     "d39-action-force-substance-dependency-ledger.csv",
     "d40-first-analogy-continuity-ledger.csv",
+    "d41-permanence-quantifier-proof-gates-ledger.csv",
 )
 GRAPH = ROOT / "04-visuals" / "pilot-b-d8-argument-map.json"
 TODO = ROOT / "00-control" / "TODO.md"
