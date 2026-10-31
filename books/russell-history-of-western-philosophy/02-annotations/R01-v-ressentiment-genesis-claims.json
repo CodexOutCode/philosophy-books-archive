@@ -1,0 +1,125 @@
+{
+  "schema_version": "0.1",
+  "batch": "R01-V",
+  "date": "2026-10-31",
+  "status": "provisional",
+  "cards": [
+    {
+      "id": "R01V-C01",
+      "title": "道德谱系第一论文§10：把反应性情绪变成价值，不等于所有弱者的道德均如此",
+      "source_ids": [
+        "S254",
+        "S253",
+        "S45"
+      ],
+      "locator": "Nietzsche GM I§10 German modern edit; Sommer2019 p147–150",
+      "observation": "尼采原语明确设若无力直接反击，想象的复仇可能使ressentiment‘创造’价值，以对外部者的否定作为起点；与贵族价值从自我肯定开始的结构作对照。",
+      "charity": "Russell可据此评价部分平等、同情或基督教道德的心理起源论，但即使原作者给的是强叙事，批评者仍可合理问经验史料和规范推导。",
+      "limitation": "不能据单一发生学假说宣‘所有穷人怨恨’、所有同情都是报复；逻辑上起源也不演绎出道德的无效。",
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01V-C02",
+      "title": "尼采同时承认贵族道德亦会误认下层：‘主人道德’不是完美心理学范式",
+      "source_ids": [
+        "S254",
+        "S253"
+      ],
+      "locator": "GM I§10 German last third and Sommer2019 p147",
+      "observation": "尼采写贵族自信的价值也可能因不了解被看轻者而误认现实；他认为这种误认较无力者的想象复仇轻微，但本身仍是价值判断，不是实证比较完成。",
+      "charity": "保留作者自给的局部反证条件，比把尼采画作贵族永远认识可靠、奴隶永远错误更准确。",
+      "limitation": "他自己排定两种误认的权重未经现代历史心理验证；不能由其文本自证更高道德正当性。",
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01V-C03",
+      "title": "反政治反犹与《道德谱系》犹太群体贬抑并存，不能用二元标签洗去原文",
+      "source_ids": [
+        "S254",
+        "S246",
+        "S244",
+        "S247"
+      ],
+      "locator": "GM I§7–8 against Jews, BGE§251, 1888 GSA author manuscript transcription",
+      "observation": "GM I§7–8本人的德文转录可读将犹太共同体与报复、憎恨和价值逆转联系并用广泛群体归纳；别处JGB251和1888反瓦格纳亲笔稿馆方转录反对政治反犹。文本同时存在，两者不形成'一处推出另一处不存在'的关系。",
+      "charity": "Russell既可区分尼采与纳粹政党反犹，又保留对阶级压迫、群体化道德评判与群体偏见的严肃批评。",
+      "limitation": "政治受用、理论源起、族群本质化语言和作者的具体个人关系是四种不同对象；此研究不是宣读任何晚期手稿实体，也不凭此断言20世纪纳粹从他那里直接继承因果。",
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01V-C04",
+      "title": "Sommer版本史：尼采‘二十天写完’与分三次形成的三篇正文不是同一口径",
+      "source_ids": [
+        "S252",
+        "S255"
+      ],
+      "locator": "Sommer2019 intro pp3,18; Basel D20/K11/E40 index",
+      "observation": "作者1888年致Brandes自报10至30 July 1887急速成稿；Sommer核出版过程：7月17日送交原计划第一篇，7月29日已经有两篇，8月28日第三篇方完成，并且9月经过校样过程。",
+      "charity": "尼采强调灵感和速写可理解为修辞性自我呈现，不能忽略实际继续扩充的事实；成稿过程的差异本身有助于解释论证层次。",
+      "limitation": "本项目没有亲读1887原信和分篇发稿原稿；日期信息来自2019学者细核，不是我们从古信件亲验。",
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01V-C05",
+      "title": "Ressentiment不是凭一个德文概念就能指定唯一来源：Dühring与地下室人的竞争解释",
+      "source_ids": [
+        "S253",
+        "S254"
+      ],
+      "locator": "Sommer2019 commentary p149; Nietzsche GM I§10",
+      "observation": "Sommer记1885/86与1887遗稿前身、Dühring通常被引为来源之一，但语词有更宽辞书流通；Orsucci提出法文改写的Dostoevsky《地下室手记》人与行动/内心复仇对照，与GM I§10相似。",
+      "charity": "不能把‘哲学家没有原创精神’从源头相似直接推出：来源接受、概念改造和价值判断可以分开；若有法语文学吸收，也应评价尼采转换为群体道德谱系的理论步骤。",
+      "limitation": "没有直接核1886法文地下室读本、Dühring原著或作者1887草稿；Orsucci是合理的候选解释，非证实尼采唯一抄自Dostoevsky。",
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01V-C06",
+      "title": "GM I§10‘怨恨创造价值’本身受专业反例挑战，不能用学者人数代替原典论证",
+      "source_ids": [
+        "S253",
+        "S254"
+      ],
+      "locator": "Sommer2019 commentary p150 summarizes Poellner, Solomon, Bittner",
+      "observation": "Sommer介绍Poellner认为怨恨寄生既有价值，Solomon强调怨恨与巧智可有道德能量，Bittner质疑无实际复仇的奴隶如何能成功制造并传播新价值；三个问题针对‘原创起源/心理动力/集体传播’不同环节。",
+      "charity": "Russell道德批判若忽略起源→传播→制度胜利之间缺失中介，很难只用尼采心理动机推真实历史；现代争论可细化问题而非简单否定尼采。",
+      "limitation": "这三个学者的完整论著本文没直接读取，全部通过Sommer2019二级综述，绝不可称三篇论文全文亲核或三位独立审稿。",
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01V-C07",
+      "title": "Basel D20/K11/E40的版本链具体定位到a11r/a12r，但图像访问仍失败",
+      "source_ids": [
+        "S255",
+        "S256",
+        "S257",
+        "S248"
+      ],
+      "locator": "Basel GM manuscript index a11r I§9–10 a12r I§10–11, K11, E40; 1887 dealer title page; 1892 Commons bibliographic scan",
+      "observation": "巴塞尔数字版确有打印底稿、校样、1887首印三类，a11r–a12r明确包含GM I§10。2022古书商目录举1887首版标题照片及页数，Commons另有1892德文印本整本扫描元数据。",
+      "charity": "建立真正可继续核对的版本串，防止随便以电子转录冒充1887原印。",
+      "limitation": "本次Basel索引未显示实际folio叶图，古书商PDF screenshot 400超大，Commons1892 PDF也超大未通过web截图；**1887正文初版真实影页一页都未成功目视**，不存在已校出的具体异文。",
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R01V-C08",
+      "title": "洛克来源S191出版社路径有污染：ISBN属Goldie并非Torre，公开修复以保全可重现性",
+      "source_ids": [
+        "S191",
+        "S258"
+      ],
+      "locator": "Routledge canonical ISBN9781003552109 Goldie vol2, old malformed URL /The-Enlightenment-in-America.../Torre/",
+      "observation": "S191旧URL将另书Jose R Torre 2008年美国启蒙卷二的路径与Mark Goldie 2000年《洛克政治思想接受史》卷二的ISBN混接；Routledge搜索公开Goldie规范URL和1705 Rehearsal/Essay章节目录，另Torre卷二ISBN9781003551683。",
+      "charity": "纠正链接溯源而不作无根据证据推翻：实际目录属于Goldie，因此两个1705反对文本的现代书目仍可信，先前跨章时间线结论仍为书目级。",
+      "limitation": "Routledge直接页面403，仍未读1705小册子正文、无Goldie合集正文；修复URL≠发现新的初版原典或第二位史家。",
+      "status": "provisional",
+      "independent_review": false
+    }
+  ]
+}

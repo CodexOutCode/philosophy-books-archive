@@ -242,3 +242,13 @@ All exact access limits and next steps: [R01-K cards](../02-annotations/R01-k-wi
 - **旧S43**本批完整德文JGB250–251与§256、257–260追加读取；**旧S111** Broad PDF文字p262再读、`screen`失败，1945 Russell初印仍未核。
 
 [十卡分析](../02-annotations/R01-u-nietzsche-witness.md) | [对照矩阵](../03-comparisons/R01U-NIETZSCHE-POLITICS-EDITIONS-CROSSWALK.md) | [访问负账](../05-audit/R01U-ACCESS-LOG.md)。
+## R01-V（2026-10-31）：《道德谱系》一论文§10史学、版本与S191规范书目修复
+
+- **S252** 2019 Andreas Urs Sommer海德堡科学院《道德谱系》批判注释p3、p18直接读：1887年7/17第一篇、7/29两篇、8/28第三篇，不以1888作者‘20天’回忆当完整三篇史实。2019出版社PDF只有标题页截图成功，非1887初印。
+- **S253** 同一Sommer2019批判注释pp147/149/150实际读：GM I§10原典来路Dühring和1886 Dostoevsky法文本争议，笔记KGW IX位置，Poellner/Solomon/Bittner专业不同解释**仅由Sommer转述**，不算各自全文已读。
+- **S254** Nietzsche《道德谱系》I§7–10现代德文转录直接读：犹太群体归纳、奴隶价值作为ressentiment/外部否定、贵族也可能误认下层；**不是1887初印原页**。
+- **S255** Basel大学2025 D20/K11/E40目录、D20 a11r–a12r为I§10的档案定位；**目录可读但具体手稿/校样/首印页图没读**；同此前S248的项目家族。
+- **S256** Commons德文C.G.Naumann**1892印本**扫描馆藏元数据，PDF过大未截图。**S257**2022古书商描述1887原版及标题照片，网页PDF可读但screen超限，不能等同本研究已核1887初印页图。
+- **S258**出版商Goldie《The Reception of Locke's Politics》Vol2规范ISBN9781003552109（目录包括1705 The Rehearsal/An Essay upon Government）用于**纠正S191曾错误搭配Torre美国启蒙卷二路径**。已原位更新S191.url，旧错误链接留[修复审计](../05-audit/R01V-PROVENANCE-CORRECTIONS.md)。Routledge直接页403，未读原小册子及合集全文。
+
+所有研究卡provisional；不重复把S252/S253当不同学者，把S191/S258当两份反Locke文献。

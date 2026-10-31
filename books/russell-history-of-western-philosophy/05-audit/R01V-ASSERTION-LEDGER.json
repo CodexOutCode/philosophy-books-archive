@@ -1,0 +1,115 @@
+{
+  "batch": "R01-V",
+  "date": "2026-10-31",
+  "candidate_count": 8,
+  "cumulative_r01_candidates": 177,
+  "sources_total": 258,
+  "new_source_ids": [
+    "S252",
+    "S253",
+    "S254",
+    "S255",
+    "S256",
+    "S257",
+    "S258"
+  ],
+  "provenance_repair_source_id": "S191",
+  "original_malformed_goldie_url_fixed": true,
+  "heidelberg_2019_Sommer_I10_commentary_read": true,
+  "Nietzsche_GM_I7_I10_German_retypeset_read": true,
+  "Basel_D20_K11_E40_index_read": true,
+  "Basel_actual_folio_a11r_a12r_manuscript_images_seen": false,
+  "Nietzsche_1887_GM_I10_first_print_photographic_page_checked": false,
+  "Nietzsche_1892_scan_body_pages_checked": false,
+  "russell_1945_first_print_image_checked": false,
+  "other_1946_reviewer_full_body_read": false,
+  "independent_review": false,
+  "github_actions_ci_run": false,
+  "items": [
+    {
+      "id": "R01V-C01",
+      "status": "provisional",
+      "source_ids": [
+        "S254",
+        "S253",
+        "S45"
+      ],
+      "independent_review": false,
+      "original_first_print_page_image_checked": false
+    },
+    {
+      "id": "R01V-C02",
+      "status": "provisional",
+      "source_ids": [
+        "S254",
+        "S253"
+      ],
+      "independent_review": false,
+      "original_first_print_page_image_checked": false
+    },
+    {
+      "id": "R01V-C03",
+      "status": "provisional",
+      "source_ids": [
+        "S254",
+        "S246",
+        "S244",
+        "S247"
+      ],
+      "independent_review": false,
+      "original_first_print_page_image_checked": false
+    },
+    {
+      "id": "R01V-C04",
+      "status": "provisional",
+      "source_ids": [
+        "S252",
+        "S255"
+      ],
+      "independent_review": false,
+      "original_first_print_page_image_checked": false
+    },
+    {
+      "id": "R01V-C05",
+      "status": "provisional",
+      "source_ids": [
+        "S253",
+        "S254"
+      ],
+      "independent_review": false,
+      "original_first_print_page_image_checked": false
+    },
+    {
+      "id": "R01V-C06",
+      "status": "provisional",
+      "source_ids": [
+        "S253",
+        "S254"
+      ],
+      "independent_review": false,
+      "original_first_print_page_image_checked": false
+    },
+    {
+      "id": "R01V-C07",
+      "status": "provisional",
+      "source_ids": [
+        "S255",
+        "S256",
+        "S257",
+        "S248"
+      ],
+      "independent_review": false,
+      "original_first_print_page_image_checked": false
+    },
+    {
+      "id": "R01V-C08",
+      "status": "provisional",
+      "source_ids": [
+        "S191",
+        "S258"
+      ],
+      "independent_review": false,
+      "original_first_print_page_image_checked": false
+    }
+  ]
+}

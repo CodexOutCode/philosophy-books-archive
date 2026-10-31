@@ -1,23 +1,20 @@
-# 罗素研究接力：R01-U尼采政治修辞与原稿校勘（2026-10-31）
+# 《西方哲学史》断点：R01-V 已完成尼采《道德谱系》批判注释与S191纠错（2026-10-31）
 
-仓库`Urizums/edit-Philosophy-book-adaptation`／分支`research/russell-r00-r03-migration`／路径`books/russell-history-of-western-philosophy/`，沿用Draft PR #41保持开放不合并，不触发Actions。
+仓库`Urizums/edit-Philosophy-book-adaptation` 分支`research/russell-r00-r03-migration`，PR #41保持Draft/open。只改`books/russell-history-of-western-philosophy/`，没有GitHub Actions或CI。
 
-## 本次已经完成
+## 本次实质成果
 
-R01累积**169张候选卡**：A7+B8+C9+D4+E7+F4+G8+H8+I6+J6+K7+L10+M10+N9+O10+P9+Q10+R10+S9+T8+U10。R04原8张仍保持`provisional`，不双算，R07既有Berlin/Broad仍未独立验收，第三评家全文未得。
+R01累计**177张候选卡**（A7+B8+C9+D4+E7+F4+G8+H8+I6+J6+K7+L10+M10+N9+O10+P9+Q10+R10+S9+T8+U10+V8），全部`provisional`。R04旧8张、R05旧22、R06旧18、R07 Berlin/Broad旧各8/10不双计，不夸大独立同行审计。
 
-- R01-U真实检查尼采《善恶的彼岸》JGB德文§250/251/256/257–260，避免两极化：作者反政治反犹与民族主义，但在§251使用种族/血液等本质化归纳，§257–259等级奴役与剥削话语有直接文字，不能用反纳粹读法掩盖。
-- **关键正面纠偏**：Russell并非一概把Nietzsche等于德国民族主义/党派反犹；Broad1947 p262称他公平、懂其英雄个人主义。旧Russell S42这轮URL不可重开，取先前已读记录，Broad PDF本轮重开文字成功但截图p5仍500。
-- **S244+S245**：海德堡科学院Sommer2016《善恶的彼岸》批判注释印页708–709核网页OCR，§251有新加‘政治感染’框架，草稿'煽动性'→出书'可耻'等具体编辑异文，**未亲核KGW IX4手稿影页**。
-- **S246**：魏玛歌德—席勒档案馆GSA71/30 D23 bl6（页10）1888《尼采反对瓦格纳》亲笔付印稿馆方转录，明载反瓦格纳走向反犹，**本人没有逐像素亲核馆藏照片**。
-- **S248**：巴塞尔大学2025.12上线的《道德谱系》1887 D20付印稿/K11校样/E40首印数字工程已核机构入口和DM第一论文§10的手写稿叶a11r–a12r目录；**尚无1887首印逐页目视**。
-- **S247 Holub2016**与**S251 Bernasconi2017**均为专业有力的竞争解释，只有出版社简介/摘要，未通读正文。
-- **S249** NietzscheSource编辑说明《权力意志》并非尼采写成完成专著；**S250** Ecce Homo《我是命运》§1德文以反追随/自我预言两面必须并读。后出编辑史须另查。
+- **S254 Nietzsche原德文I§7–10**重读：奴隶道德从外部否定/想象复仇创造价值，贵族自我肯定但亦可误认下层；I§7–8犹太群体贬抑并存于JGB§251反党派反犹，不能二元洗白或指控简单纳粹同一。
+- **S252/S253 Sommer2019海德堡科学院逐节注释**：GM I§10 pp147–150介绍杜林、1886法文陀氏《地下室人》候选和Poellner/Solomon/Bittner不同争议，来源只作为同一学者研究综述，未直接阅读所有被引文献。其写作史p3/p18核7/17仅第一篇、7/29两篇、8/28才第三篇，反衬作者1888'20days'自述；不把史家调查称原信亲核。
+- **S255 Basel机构D20/K11/E40索引**：GM I§10确在打印底稿a11r/a12r，**本轮无法实际打开对应手稿/首版页图**，不可宣有异文。S256 Wikimedia Commons一份1892 C.G.Naumann原书扫描**仅元数据**（12.6MB截屏受限）；S257 ILAB2022古书商1887首本含书名页照片的目录**只读PDF文字/内图说明，因20MB截图失败**。注意1887≠1892。
+- **S191修复**：此前Goldie卷二ISBN9781003552109的链接误拼Torre《Enlightenment in America》路径，Routledge现检Goldie官方规范URL证Goldie 1705反Locke两篇目录仍真。`source_cards.json`已原位修正，S258登记纠错，同一原书不计成两个独立史家；具体旧路径和逻辑见[修复账](../05-audit/R01V-PROVENANCE-CORRECTIONS.md)。
 
-具体文件：[10卡](../02-annotations/R01-u-nietzsche-witness.md)、[德国文本与政治接受矩阵](../03-comparisons/R01U-NIETZSCHE-POLITICS-EDITIONS-CROSSWALK.md)、[访问审计](../05-audit/R01U-ACCESS-LOG.md)、[断言](../05-audit/R01U-ASSERTION-LEDGER.json)。新增S244–S251，更新S43全文实读范围。
+成果：[八卡正文](../02-annotations/R01-v-ressentiment-genesis.md) · [起源/价值/传播矩阵](../03-comparisons/R01V-NIETZSCHE-GENEALOGY-TEXTGENESIS.md) · [访问审计](../05-audit/R01V-ACCESS-LOG.md) · [修复账](../05-audit/R01V-PROVENANCE-CORRECTIONS.md)。
 
-## 下一次实际工作
+## 下一批不再重复同一尼采政治研究
 
-R01-V优先使用Basel 2025工程**直接查看一页**GM I§10的手稿/校样/1887原版同一论断（不能只再抄目录）；或者尝试合法公开完整阅读Cunningham1946/Sabine1946等第三个同时代书评及其原典核对；无需再重复Nazi分类常识。保留全部provisional，不能把老师审读或藏书目录当作自己已经核了实体原页。
+R01-W优先R07第三位 contemporaneous reviewer 本文（Cunningham1946 PR55(6):694–698 或Sabine1946 AHR51(3):485–486）取得正文才引观点；或真正目视Basel《道德谱系》D20 a11r/a12r+K11+E40一处页面，绝不据三个目录项造异文。如果这两项受限，再扩尼采以外R02/R03其他哲学家。并继续原有R05/R06确实原语研究，不反复一条锁定选例。
 
-绝对禁令：GitHub Actions/CI配额已用尽，不创建/启用/触发/运行CI，不动其他书、根README、PR37、`.github/workflows`；不force、不Ready、不merge、不上传版权全文。
+禁止创建、运行、触发、启用GitHub Actions/CI（额度尽）；不更改PR37、根README、其他书或`.github/workflows`；不强推、不Ready、不merge，不上传版权书全文，所有卡仍provisional。

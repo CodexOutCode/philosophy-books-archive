@@ -1698,11 +1698,11 @@
     {
       "id": "S191",
       "type": "Goldie_edited_Reception_of_Locke_Politics_volume2_publisher_table_of_contents",
-      "url": "https://www.routledge.com/The-Enlightenment-in-America-1720-1825-Vol-2/Torre/p/book/9781003552109",
+      "url": "https://www.routledge.com/The-Reception-of-Lockes-Politics-Vol-2-From-the-1690s-to-the-1830s/Goldie/p/book/9781003552109",
       "access": "PUBLISHER_SEARCH_INDEX_TABLE_OF_CONTENTS_NO_VOLUME_FULL_TEXT",
-      "read_scope": "Routledge publisher search result for Mark Goldie edited The Reception of Locke's Politics vol2 explicitly lists Charles Leslie The Rehearsal nos36– etc 1705 and anonymous An Essay upon Government wherein ... Mr Lock ... Refuted 1705, plus later contested Locke reception texts; direct publisher page opened 403.",
-      "supports": "Independent modern editorial selection of two named anti-Locke print documents (1705) and later responses, not duplicate of Thompson's exact pages.",
-      "does_not_support": "Not printed original 1705 text; chapter extraction from publisher preview is not full text; bibliographical corpus selection is not quantitative comprehensive census."
+      "read_scope": "R01-V source-provenance CORRECTION: earlier URL wrongly combined Jose R Torre/Enlightenment America in path with ISBN 9781003552109, which actually resolves in publisher search index to Goldie The Reception of Locke's Politics Vol 2. Independently re-found canonical official Goldie URL and publisher searchable complete TOC entries The Rehearsal 1705 and anonymous Essay upon Government 1705; direct Routledge page still returns 403 to web open. Original old path preserved in R01V-PROVENANCE-CORRECTIONS.md. The Goldie chapter volume, year and listed texts are bibliographic evidence only, NOT accessed 1705 pamphlet body.",
+      "supports": "Verified modern Goldie publisher Volume 2 anthology contents include two adversarial anti-Locke printed works (The Rehearsal 1705, An Essay upon Government 1705); demonstrates specific modern scholarly editorial selection and 1705 opposition texts' bibliographic presence, not 1705 pamphlet arguments.",
+      "does_not_support": "Neither two primary 1705 works' actual printed text nor the anthology full text read. Publisher direct open 403. ISBN and canonical book title must not be inferred from an erroneous URL path segment. This correction is a bibliographic repair, not a new source witness."
     },
     {
       "id": "S192",
@@ -2243,6 +2243,69 @@
       "read_scope": "Oxford Handbook of Philosophy and Race, Robert Bernasconi 'Nietzsche as a Philosopher of Racialized Breeding', pp54–64, published Jan10 2017; scholarly abstract argues historical racialized breeding, defense of slavery/colonialism and anti-Black racism overlooked by claims Nietzsche favorable to Jews. Full chapter Get access, not read.",
       "supports": "Independent specialist competing pressure against broad 'anti-antisemitism => never racist' inference; lists distinct race, slavery, colonial and Jewish categories to verify.",
       "does_not_support": "No proof entire Oxford chapter read; cannot assert specific German textual interpretation not contained in public abstract."
+    },
+    {
+      "id": "S252",
+      "type": "Sommer_2019_Heidelberg_Academy_GM_genesis_p3_p18",
+      "url": "https://digi.hadw-bw.de/view/nietzsche_kom5_2/0022/text_ocr",
+      "access": "SCHOLARLY_2019_CRITICAL_COMMENTARY_SELECTED_PAGES_FULL_OCR_READ_AND_PUBLISHER_PDF_COVER_SCREENED",
+      "read_scope": "Heidelberg Academy Andreas Urs Sommer 2019 Commentary to Genealogy p3 OCR (digital scan /0022): Nietzsche self-claim 10–30 July1887 in 1888 Brandes letter vs movement and proof process; p18 /0037 OCR chronology: one-essay printing sent 17 Jul, two essays by 29 Jul, third added 28 Aug; PUBLISHER modern PDF preview screenshot pages p2 and p18 only (cover/title section), not original 1887 Nietzsche paper. Same work family as S253, not two researchers.",
+      "supports": "Documented, more complex 1887 writing and printing sequence, controlling against treating Nietzsche's 1888 '20-day' self-presentation as entire three-essay production history.",
+      "does_not_support": "Not original July/Aug 1887 autograph correspondence directly read; do not treat p18 2019 scholar as an 1887 handwritten leaf or first print."
+    },
+    {
+      "id": "S253",
+      "type": "Sommer_2019_Heidelberg_Academy_GM_I10_line_by_line_commentary_p147_150",
+      "url": "https://digi.hadw-bw.de/view/nietzsche_kom5_2/0166/text_ocr",
+      "access": "SCHOLARLY_AUTHORITY_ORIGINAL_GERMAN_COMMENTARY_P147_150_READ",
+      "read_scope": "Sommer2019 printed pp147 (/0166),149 (/0168),150 (/0169) entire online page OCR directly read. GM I§10 Dühring word-history, early Nietzsche notebooks KGW IX5 W I8 and 1887 KSA12 8[4], Orsucci proposes 1886 French Dostoevsky L'esprit souterrain rival source, not proven; Poellner1994/2011, Solomon1994, Bittner1994 opposing interpretations about whether ressentiment can create moral values. Same Sommer monograph as S252, not independent specialist endorsement by page count.",
+      "supports": "Precise contested sub-claims about genealogy, manuscript precursors and competing sources; separates published primary text, later scholar research, and original source hypotheses.",
+      "does_not_support": "No direct reading of cited 1886 French Dostoevsky edition, Dühring, all cited Poellner/Solomon/Bittner papers, or Nietzsche manuscript originals; no 1887 first-print facsimile."
+    },
+    {
+      "id": "S254",
+      "type": "Nietzsche_GM_I7_I10_German_later_retypesetting",
+      "url": "https://projekt-gutenberg.org/authors/friedrich-wilhelm-nietzsche/books/friedrich-nietzsche-zur-genealogie-der-moral/chapter/2/",
+      "access": "PUBLISHED_AUTHOR_GERMAN_TEXT_DIRECT_READ_SPECIFIED_SECTIONS",
+      "read_scope": "Directly read online German work with I§7–8 on Jewish moral reversal and anti-Jewish sweeping rhetoric, I§10 on slave revolt, reactivity/imaginative revenge, nobility spontaneous self-affirmation, and the final qualification that noble people may misrecognize common people. Electronic modern retypesetting claims dtv/deGruyter modern text, not 1887 photographed first edition; same Nietzsche author-text family as existing S45 English and S248 Basel links.",
+      "supports": "Specific self-authored Nietzsche claims, ensures that anti-party antisemitism in BGE251 does not cancel racialized or anti-Jewish generalization in GM I7–8; and positivity of master valuations is not a logical disproof of ethics for the oppressed.",
+      "does_not_support": "Not proof of author's actual involvement in Nazi ideology, nor a statistically measured 19th-century psychological process, nor an edited original 1887 page."
+    },
+    {
+      "id": "S255",
+      "type": "Basel_2025_GM_D20_K11_E40_edition_index_specific_folios",
+      "url": "https://nietzsche.philhist.unibas.ch/dm/index.html",
+      "access": "INSTITUTIONAL_PUBLIC_FOLIO_INDEX_AND_TRIPARTITE_DOCUMENT_PORTAL_NO_IMAGE",
+      "read_scope": "Opened Universität Basel GM digital 2025 project landing and its dm D20 index, located original print-manuscript a11r GM I9–10 and a12r GM I10–11, and tabs K11 corrected proofs and E40 first print via gm links. Web-accessible HTML index did not give leaf images or actual diplomatic text for a11r/a12r and E40 target. Same project witness family as S248; no duplicated independent archive.",
+      "supports": "Specific verifiable future three-witness path for source-critical collation D20 author printer copy→K11 proof→E40 1887 first print, with manuscript folio location GM I10.",
+      "does_not_support": "No GM I10 original document picture actually viewed; no variant at that locus asserted; not equivalent to 1887 paper-page authentication."
+    },
+    {
+      "id": "S256",
+      "type": "Wikimedia_Commons_1892_Nauman_GM_photographic_scan_metadata",
+      "url": "https://commons.wikimedia.org/wiki/File:Zur_Genealogie_der_Moral_-_eine_Streitschrift_(IA_zurgenealogieder00niet).pdf",
+      "access": "SCAN_ITEM_METADATA_ONLY_PDF_TOO_LARGE_FOR_WEB_SCREEN",
+      "read_scope": "Commons file page item IA zurgenealogieder00niet identifies scanned Leipzig C.G. Naumann German publication YEAR1892 and 208-page PDF, digitization University North Carolina/InternetArchive; direct full PDF open failed size 12.6MB and web screenshot was not achieved. Distinct historical reprint, not first 1887 edition.",
+      "supports": "Separates 1892 book printing witness from 1887 first printed edition, providing legitimate collation candidate without collapsing edition dates.",
+      "does_not_support": "No photographed interior page visually inspected, cannot assert text variants or call this photo a first impression; Commons scan metadata identifies edition 1892."
+    },
+    {
+      "id": "S257",
+      "type": "2022_rarebook_catalog_Nietzsche_GM_1887_first_titlepage_photo_record",
+      "url": "https://ilab.org/assets/catalogues/KROMP_precious_books_high.pdf",
+      "access": "ANTIQUARIAN_2022_CATALOG_PDF_VISUAL_ELEMENT_TEXT_DESCRIPTION_SCREENSHOT_FAILED",
+      "read_scope": "Daniela Kromp Rare & Unique Books Nov2022 catalogue has described photographic title page of a claimed 1887 Leipzig C.G. Naumann first edition, item gives XIV+(1)+182+(2) pp publisher gray wrappers, says second edition 1892; exact catalogue prose reached via PDF find near lines553–579, web screen attempts p10/11 failed due 19MB oversized file. The dealer's speculative claim that copy could be personal presentation to Max von Baden is not authenticated and is NOT adopted.",
+      "supports": "Independent market witness for 1887 first-edition title and 1892 second-edition chronology, helps distinguish an actual pictured 1887 title page from 1892 Commons PDF metadata.",
+      "does_not_support": "No cropped original image manually examined by this project, no body page I§10 photographed, no proof of seller provenance conjecture or any textual variant."
+    },
+    {
+      "id": "S258",
+      "type": "Routledge_Goldie_Locke_Volume_2_Canonical_Publisher_Search_Index_reconciliation",
+      "url": "https://www.routledge.com/The-Reception-of-Lockes-Politics-Vol-2-From-the-1690s-to-the-1830s/Goldie/p/book/9781003552109",
+      "access": "CANONICAL_PUBLISHER_SEARCH_INDEX_TO_CORRECT_S191_PAGE_DIRECT_OPEN_403",
+      "read_scope": "Routledge publisher search engine verified exact canonical ISBN 9781003552109 title Goldie The Reception of Locke's Politics Vol2 editor Mark Goldie copyright2000 TOC includes 1705 Rehearsal issue numbers and anonymous 1705 Essay upon Government. Previous S191 URL combined 'The Enlightenment in America 1720-1825 Vol2/Torre' with the same Goldie ISBN; separate search proved Torre volume2 correct ISBN 9781003551683. Both direct publisher pages are blocked 403. Same Goldie anthology family as corrected S191, NOT second independent source.",
+      "supports": "Verifies exact ISBN→canonical title mapping and correct 1705 anthology list for bibliography reconciliation and documentation of publisher URL malformation.",
+      "does_not_support": "No original pamphlet, volume's full text, or exclusive 'earliest' reviewer chronological proof; not evidence that any one selection has primary original manuscript inspected."
     }
   ]
 }
