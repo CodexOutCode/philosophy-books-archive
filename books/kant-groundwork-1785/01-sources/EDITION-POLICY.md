@@ -1,5 +1,9 @@
 # 底本、版本与引用政策 v0.2
 
+## 2026-10-31 AA448编辑补字`gehörig`不能用于两种Hartknoch原印定本
+
+根据[Orr#137](https://groundlaying.appspot.com/html/diffNotes.html)，初版/二版印p100.12均为`überhaupt beweisen`，后期1786v/1903学院版才写`überhaupt gehörig beweisen`。尽管本轮**真的看见了1903 AA第448印页原图**，它只能验证`D3_AA1903`，**绝不能升级`D3_A1/A2`**。相关初版`a`（p100.29）疑排印缺损，A1/A2`ihn/dasselbe`才是实际数字转录间变动；新[第三部分异文隔离表](THIRD-SECTION-AA446-450-EDITION-LOCI-2026.json)明确类型。对[自由理念/实践自由连续译稿](../02-annotations/AA446-450-FREEDOM-AUTONOMY-IDEA-CIRCLE-VERSIONED-CHINESE-2026.md)可优先用已图核AA1903文本作**明标编辑版工作层**，但初版校勘译注仍仅A1/A2 D1，须继续标`NOT_PRINT_VERIFIED`。
+
 ## 2026-10-31 两版p94整段差异的译文冻结禁令
 
 [原典与哲学专题](../05-audit/AA441-445-FOUR-HETERONOMY-SYSTEMS-ORIGINAL-P94-SECOND-SECTION-GATE-2026.md)确认[Orr#133](https://groundlaying.appspot.com/html/diffNotes.html)记录初版原印p94.17–20与1786第94页**不是几个拼写差异，而是整句法重组**。目前唯D1分版转录：A1包含`an Vollkommenheit überhaupt nimmt (deren Existenz ...)`，A2/AA采用`Verstandes und der Vernunft, die ... an einem Objecte sich mit Wohlgefallen üben`。**初版`nimmt`的语法主语、`deren`的确切先行词仍待原印和语境审查，明确标`A1_TRANSLATION_GRAMMAR_UNCERTAIN`**；不得用二版或AA通行读法去“补全并锁定”初版中文句子。p93.01 `weil er`为1786v现代编辑增字，p91.17/26的`ondern/mau`疑为排印错误；三种来源类别不能合为“作者修订”。两版p90–96原页图均未见，全部新X仅D1、现有V九项D3等级不变。
