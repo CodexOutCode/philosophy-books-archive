@@ -1865,6 +1865,69 @@
       "read_scope": "DiText public full Russell 1900 first preface all paragraphs, especially distinction history vs philosophy, criterion of actual philosophical truth, appendix exact quotations with dates, translation audit with G.E. Moore checking Latin, dated September 1900. Complements S207 Cambridge reproduced printed ppv-vii; same primary preface family not independent work.",
       "supports": "Specific primary author self-description of editorial quotations, Appendix reference index, dated passage locator and checking translations—contrasts with 1947 Broad's complaint about 1945 popular history sourcing.",
       "does_not_support": "Non-academic HTML itself not physically authenticated as 1900 printing; not another independent author; monograph critical apparatus and popular history have different intended scopes."
+    },
+    {
+      "id": "S210",
+      "type": "russell_HWP_non_first_print_digitally_retypeset_full_PDF",
+      "url": "https://thephilosopher.net/russell/wp-content/uploads/sites/148/2024/10/The-History-of-Western-Philosophy-Bertrand-Russell.pdf",
+      "access": "selected_original_Russell_chapters_direct_pdf_text_and_visual_screens_other_pages",
+      "read_scope": "Web PDF text directly located Plato Chapter XVI printed pp126–128 (digital lines 1686–1706) and Chapter XVI on Phaedo printed pp141–142 (lines1849–1852); Kant printed pp710–711 (lines8100–8112); Aquinas printed pp459–462 (lines5507–5547). Screens succeeded for digital PDF p0,p88 (printed122–123), p92 (printed129), p104 (printed147), p318 (printed475), p412 (printed625); target screens p98,p468,p669 timed out. This PDF is an unauthenticated modern retypesetting, contains obvious textual encoding/TOC errors; not an original 1945 physical scan.",
+      "supports": "Selected Russell statements and their exact internal printed-page markers as present in this retyped digital witness; context qualifiers around Socrates's character, Parmenides self-criticism, Kant loan, Aquinas strengths and special pleading.",
+      "does_not_support": "No 1945 first-print photographic authentication, no target PDF image check for the central disputed Plato p142, Kant p710 or Aquinas pp461–462, and is not independent authorial evidence from existing S11/S171 transcriptions."
+    },
+    {
+      "id": "S211",
+      "type": "plato_parmenides_edited_Greek_English_dialogue",
+      "url": "https://adfonteslibrary.org/work-plato-parmenides",
+      "access": "section_126_132_135_full_context_read",
+      "read_scope": "Directly read Parmenides dramatis personae and fictional transmission frame at 126–127, youth Socrates' indecision about hair/mud/dirt 130c–e, difficulties of whole-part participation 131 and regress 132a–b, restrictions on knowing Forms 133–134, pedagogical return 135b–e; online Greek/English edition, not manuscript/ancient original leaf.",
+      "supports": "Locates actual dialogue speaker roles and challenges to theory of Forms; authorial staging of criticism is demonstrable but motive and historical chronology not guaranteed.",
+      "does_not_support": "No modern consensus that Plato abandoned Forms, no certainty that the dramatic Socrates speaks the historical Socrates' own words, no original papyrus manuscript proof."
+    },
+    {
+      "id": "S212",
+      "type": "SEP_plato_Parmenides_substantively_revised_2026",
+      "url": "https://plato.stanford.edu/entries/plato-parmenides/",
+      "access": "entry_intro_sections_4_and_7_read",
+      "read_scope": "SEP scholarly entry revised 2026-03-13, especially opening identification of dramatic fictitious meeting, Socrates' theory and Parmenides' challenges, detailed 130–135 sections, and conclusion canvassing competing resolutions of theory of Forms.",
+      "supports": "Places modern interpretation disagreement behind Russell's self-criticism judgment and warns dialogue cannot be naively read as historical author confession.",
+      "does_not_support": "Does not prove any one rival interpretation unequivocally correct; not Plato's Greek primary text."
+    },
+    {
+      "id": "S213",
+      "type": "Kant_AA_4_422_Groundwork_original_German_critical_edition_line_transcription",
+      "url": "https://korpora.org/kant/aa04/422.html",
+      "access": "FULL_GERMAN_AA04_422_LINES_15_36_DIRECT_READ",
+      "read_scope": "Original German words AA IV p422 lines15–36. Need leads someone to borrow, knows he cannot repay, nonetheless promises payment; if generalized, false promising would undermine credible promising. It's a university scholarly critical-text transcription AA page, not photographed 1785 printing.",
+      "supports": "Direct, precise contrast of Kant's maxim of intentional false promise under inability to repay versus Russell's generic assertion that borrowing itself is wrong or borrowing would exhaust money.",
+      "does_not_support": "Not proof the categorical imperative is universally philosophically valid, and no AA 1785 first-print physical leaf seen."
+    },
+    {
+      "id": "S214",
+      "type": "Aquinas_De_aeternitate_mundi_Leonine1976_based_English_text",
+      "url": "https://scholathomistica.com/works/de-aeternitate-mundi?lang=en&sec=10040",
+      "access": "COMPLETE_SHORT_WORK_ENGLISH_WEB_TEXT_DIRECT_READ",
+      "read_scope": "Read Aquinas short treatise on eternity: distinguishes created yet beginningless duration versus independently self-existent other-than-God; efficient cause need not temporally precede instantaneous effect; alternative interpretations of creation ex nihilo and temporal 'after'. Website describes Leonine tXLIII 1976 critical text; English translation from a later online provider, not the Latin original critical edition page photograph.",
+      "supports": "Primary philosophical argument establishing conceptual compatibility of creaturely dependence on God with possible no temporal start; supports Broad's critique of overly complete apologist characterization.",
+      "does_not_support": "Does not mean Aquinas actually professed the physical world always existed; no autograph medieval leaf, Latin critical passage not independently collated here."
+    },
+    {
+      "id": "S215",
+      "type": "Aquinas_Summa_theologiae_I_q46_a2_public_English_translation",
+      "url": "https://www.newadvent.org/summa/1046.htm",
+      "access": "FIRST_PART_Q46_ARTICLES_1_2_ENGLISH_READ",
+      "read_scope": "Directly read Summa I q46 a1–2: Aquinas distinguishes a necessary eternal God from a non-necessarily eternal created world, holds the world's temporal beginning as faith not demonstrable by reason, and concedes causal priority need not equal temporal priority for instantaneous creation. Old public English translation not handwritten original.",
+      "supports": "Independent work of the same medieval author corroborating philosophical distinction between creation and temporal start, and between theological belief and demonstrative proof.",
+      "does_not_support": "Not a second independent thinker or a physical medieval manuscript witness; cannot derive from this that Aquinas denied theological creation at a finite time."
+    },
+    {
+      "id": "S216",
+      "type": "G_Watts_Cunningham_1946_Russell_review_JSTOR_metadata",
+      "url": "https://www.jstor.org/stable/2181652",
+      "access": "JSTOR_JOURNAL_TOC_METADATA_ONLY_XML_AND_RECORD_UNAVAILABLE",
+      "read_scope": "JSTOR Philosophical Review volume55 number6 Nov1946 TOC names G. Watts Cunningham review of Russell A History of Western Philosophy pp694–698 DOI 10.2307/2181652. Attempts to open full article and XML both returned one-line JS shell, no readable argument. Existing 1946 Sabine AHR pp485–486, Janzen APSR pp603–605, 1948 Roberts Isis pp268–270 remain publisher catalog only, not misrepresented as read.",
+      "supports": "One additional independent contemporaneous review candidate in a philosophy-specific venue and a narrower next retrieval target.",
+      "does_not_support": "No author evaluation, criticism or endorsement attributable to Cunningham; third-reviewer full text still blocked."
     }
   ]
 }

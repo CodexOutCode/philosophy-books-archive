@@ -184,3 +184,12 @@ All exact access limits and next steps: [R01-K cards](../02-annotations/R01-k-wi
 - 旧**S101、S103**仍作历史读取记录，但新S205官方优先，S103对应digest现已经由S206文本层读到；**S111 Broad**此前九页原刊OCR已读，本批重看pp262–264并再次尝试截图失败，不伪称图像验收。
 
 [R01-O十卡](../02-annotations/R01-o-method-reviews.md) · [比较表](../03-comparisons/R01O-METHOD-REVIEW-CROSSWALK.md) · [访问日志](../05-audit/R01O-ACCESS-LOG.md)。
+## R01-P / R07-C：跨柏拉图、康德、阿奎那的定位式原典核验（2026-10-31）
+
+- **S210** Russell网络再排《西方哲学史》PDF：实际查Plato p126–128、Phaedo p141–142、Kant p710–711、Aquinas p459–462转排文字，页图只成功截图p0/88/92/104/318/412等非目标，核心争点原印未视觉认证，PDF含乱码/目录错误。不是S171之外的独立作者印次证据。
+- **S211** Plato《巴门尼德篇》希腊语+英译网上校本文字130–135（含对苏格拉底Form参与问题的质询）直接实读；**S212** SEP2026-03-13版本综述不同解释，不判作者最终放弃理念论。
+- **S213** 康德《道德形而上学奠基》**德文AA4:422**第15–36行直接读，虚假承诺还钱与一般借钱是不同的maxim，能具体检Russell p710转述；未看1785首印影像。
+- **S214** 阿奎那《论世界永恒》Leonine1976据本后出英译完整短文读过，**S215**《神学大全》I q46 a1–2后出英译读过；均能区分信世界有时间开端、理性上可能无始的造物，**不是中世纪拉丁手稿已校**。
+- **S216** 新发现G. Watts Cunningham1946《Philosophical Review》55(6):694–698书评正式目录，JSTOR正文/所谓XML仍无可读文本；不得给评论者凭空安立正反观点。Sabine/Janzen/Roberts仍只metadata。
+
+[九卡](../02-annotations/R01-p-triangle.md) · [对照矩阵](../03-comparisons/R01P-PLATO-KANT-AQUINAS-CLAIM-CROSSWALK.md) · [访问日志](../05-audit/R01P-ACCESS-LOG.md)。

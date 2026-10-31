@@ -35,3 +35,8 @@
 - **S208**：Wahl2025 Oxford Handbook相同对照仅摘要，禁止宣全文。Broad的影页仍未视觉独立核对，Popper仍节录，Sabine/Janzen/Roberts仍只有书目。
 
 另见[十项新对照](R01O-METHOD-REVIEW-CROSSWALK.md)。
+## R01-P / R07-C 2026-10-31 新增同期第三评论者目录（NOT full read）
+
+- **S216 G. Watts Cunningham**，1946年11月《Philosophical Review》55(6):694–698，JSTOR DOI 10.2307/2181652。刊物目录确认篇名/评论人/页码，XML、全文打不开，仅呈JS。**stance=null, full_read=false, peer_independent_text_evidence=false**。
+- **S104 Sabine、S105 Janzen、S106 Roberts**的完整评论正文仍不可读；这些人不得被给定正反立场。已读具体评论仍只有Berlin(S205现代官方整理全文)和Broad(S111扫描PDF文字层)，Popper1947英译仅节录。
+- R01-P已直接拿Russell对应Plato、Kant、Aquinas的转排文字和哲学家原著核Berlin/Broad评语，但这**不是第三人独立学术盲审**；见[三元矩阵](R01P-PLATO-KANT-AQUINAS-CLAIM-CROSSWALK.md)。

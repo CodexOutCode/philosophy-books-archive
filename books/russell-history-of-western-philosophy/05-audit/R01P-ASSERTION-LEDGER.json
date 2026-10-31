@@ -1,0 +1,125 @@
+{
+  "batch": "R01-P",
+  "date": "2026-10-31",
+  "candidate_count": 9,
+  "total_sources_after": 216,
+  "original_1945_Russell_first_print_image_read": false,
+  "russell_modern_PDF_target_P142_P710_P461_scanned_images_read": false,
+  "Greek_editorial_text_parmenides_read": true,
+  "Kant_GMS_AA04_422_German_read": true,
+  "Aquinas_DeAeternitate_English_read": true,
+  "Aquinas_Summa_I_Q46_2_English_read": true,
+  "third_contemporary_reviewer_full_text_read": false,
+  "third_reviewer_bibliography_added": "G Watts Cunningham 1946",
+  "independent_review": false,
+  "github_actions_ci_run": false,
+  "items": [
+    {
+      "id": "R01P-C01",
+      "source_ids": [
+        "S210",
+        "S111"
+      ],
+      "status": "provisional",
+      "original_edition_image_checked": false,
+      "independent_review": false
+    },
+    {
+      "id": "R01P-C02",
+      "source_ids": [
+        "S210",
+        "S211",
+        "S212",
+        "S111"
+      ],
+      "status": "provisional",
+      "original_edition_image_checked": false,
+      "independent_review": false
+    },
+    {
+      "id": "R01P-C03",
+      "source_ids": [
+        "S210",
+        "S211",
+        "S212"
+      ],
+      "status": "provisional",
+      "original_edition_image_checked": false,
+      "independent_review": false
+    },
+    {
+      "id": "R01P-C04",
+      "source_ids": [
+        "S210",
+        "S213",
+        "S111",
+        "S09"
+      ],
+      "status": "provisional",
+      "original_edition_image_checked": false,
+      "independent_review": false
+    },
+    {
+      "id": "R01P-C05",
+      "source_ids": [
+        "S210",
+        "S213",
+        "S30"
+      ],
+      "status": "provisional",
+      "original_edition_image_checked": false,
+      "independent_review": false
+    },
+    {
+      "id": "R01P-C06",
+      "source_ids": [
+        "S214",
+        "S215",
+        "S111"
+      ],
+      "status": "provisional",
+      "original_edition_image_checked": false,
+      "independent_review": false
+    },
+    {
+      "id": "R01P-C07",
+      "source_ids": [
+        "S210",
+        "S214",
+        "S215",
+        "S111"
+      ],
+      "status": "provisional",
+      "original_edition_image_checked": false,
+      "independent_review": false
+    },
+    {
+      "id": "R01P-C08",
+      "source_ids": [
+        "S210",
+        "S211",
+        "S213",
+        "S214",
+        "S205",
+        "S111"
+      ],
+      "status": "provisional",
+      "original_edition_image_checked": false,
+      "independent_review": false
+    },
+    {
+      "id": "R01P-C09",
+      "source_ids": [
+        "S216",
+        "S104",
+        "S105",
+        "S106",
+        "S111",
+        "S205"
+      ],
+      "status": "provisional",
+      "original_edition_image_checked": false,
+      "independent_review": false
+    }
+  ]
+}
