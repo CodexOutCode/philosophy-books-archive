@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.13",
+  "schema_version": "1.14",
   "project": "kant-groundwork-1785",
   "scope": {
     "primary_pilot": "AA4:393-400",
@@ -2686,5 +2686,140 @@
     "first_1785_v008_original_edition_facsims_unchecked": true,
     "manuscript": "../02-annotations/pilot/KG-P002-BK3-VALUE-TRANSMISSION-MANUSCRIPT.md",
     "audit": "../05-audit/BK3-AA400-MAXIM-LAW-SUBJECTIVE-OBJECTIVE-POSITIVE-SELECTION-2026.md"
+  },
+  "original_1786_print_visual_audit": {
+    "status": "1786_SECOND_EDITION_PRINT12_16_VISUAL_DIRECT_1785_FIRST_EDITION_PAGES_NOT_VERIFIED",
+    "unit": "WUNIT_U01",
+    "maxim": "MAX_WUNIT_U01",
+    "main_pilot": "AA4:393-400",
+    "cross_AA401_only": true,
+    "edition1786": {
+      "institution": "Universitaetsbibliothek Paderborn Erzbischofliche Akademische Bibliothek",
+      "issued": "Riga Johann Friedrich Hartknoch 1786 Zweyte Auflage",
+      "book_record": "https://digital.ub.uni-paderborn.de/eab/content/titleinfo/8074371",
+      "first_section_pdf": "https://digital.ub.uni-paderborn.de/download/pdf/8078921.pdf",
+      "pdf_page_count": 25,
+      "source_rights": "CC-BY-4.0",
+      "original_print_pages_directly_viewed": [
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "pdf_zero_pages_directly_screenshotted": [
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "selected_pages_witness_tier": "1786_SECOND_EDITION_ORIGINAL_PRINT_DIRECT_PAGE_IMAGES",
+      "complete_1786_book_collated": false
+    },
+    "edition1785": {
+      "institution": "Bayerische Staatsbibliothek Muenchen",
+      "record": "https://www.digitale-sammlungen.de/en/details/bsb10926990",
+      "id": "bsb10926990",
+      "catalog_year": 1785,
+      "publisher": "Riga Hartknoch",
+      "shelfmark": "Res/Ph.pr. 705",
+      "catalog_vd18": "14482908",
+      "number_of_scans_catalogued": 152,
+      "matching_original_print_page_images_seen": false,
+      "accessible_catalog_only_not_same_as_facsimile_visual": true,
+      "two_original_editions_side_by_side_completed": false
+    },
+    "print_page_anchors": [
+      {
+        "page": 12,
+        "aa": "AA4:399 surrounding context",
+        "seen": "HAPPINESS_AND_INCLINATION"
+      },
+      {
+        "page": 13,
+        "aa": "AA4:399.27-400.03",
+        "seen": "PRACTICAL_LOVE_SECOND_PROPOSITION_MAXIME"
+      },
+      {
+        "page": 14,
+        "aa": "AA4:400.01-27",
+        "seen": "IF_FROM_DUTY_FORMAL_GROUND_MATERIAL_WITHDRAWN_THIRD_PROPOSITION_P14_END_INCOMPLETE_RESPECT_SENTENCE"
+      },
+      {
+        "page": 15,
+        "aa": "AA4:400.27-33 plus note; AA401 start",
+        "seen": "BEY_DER_WAHL_COMPLETES_P14_SENTENCE_NEW_NUN_SOLL_FROM_DUTY_SENTENCE_MAXIME_SUBJECTIVE_NOTE"
+      },
+      {
+        "page": 16,
+        "aa": "AA4:401 cross-passage",
+        "seen": "EFFECT_NOT_WORTH_AND_RESPECT_EFFECT_OF_LAW_FOOTNOTE"
+      }
+    ],
+    "verified_syntax": {
+      "printed_p14_end_continues_on_p15_beginning": true,
+      "respect_object_clause_completes_before_new_Nun_soll": true,
+      "Nun_soll_eine_Handlung_aus_Pflicht_is_new_sentence": true,
+      "p14_formal_ground_is_conditional_wenn_aust_Pflicht": true,
+      "p15_maxime_subjective_vs_law_objective_note_visible": true,
+      "p16_respect_note_visible": true,
+      "first_1785_corresponding_pages_visual": false,
+      "historic_Kant_W_verdict": "OPEN"
+    },
+    "forbidden_inferences": [
+      {
+        "id": "ORIG_B01",
+        "false": "1786_PRINT_PAGE_VISUAL_IS_1785_PRINT_PAGE_VISUAL",
+        "reject": true
+      },
+      {
+        "id": "ORIG_B02",
+        "false": "FIRST_EDITION_CATALOG_METADATA_EQUALS_IMAGE_VIEW_OF_P14",
+        "reject": true
+      },
+      {
+        "id": "ORIG_B03",
+        "false": "TWO_EDITION_A_B_VARIANTS_FULLY_COLLATED",
+        "reject": true
+      },
+      {
+        "id": "ORIG_B04",
+        "false": "1786_PRINT_IMAGE_EQUALS_ACADEMY_1903_PAGE",
+        "reject": true
+      },
+      {
+        "id": "ORIG_B05",
+        "false": "P14_END_AND_P15_NUN_SOLL_ONE_SYNTAX_CLAUSE",
+        "reject": true
+      },
+      {
+        "id": "ORIG_B06",
+        "false": "1786_P15_MISSING_MAXIME_FOOTNOTE",
+        "reject": true
+      },
+      {
+        "id": "ORIG_B07",
+        "false": "1786_P14_FORMAL_PRINCIPLE_NOT_CONDITIONAL_ON_AUS_PFLICHT",
+        "reject": true
+      },
+      {
+        "id": "ORIG_B08",
+        "false": "1786_P16_RESPECT_NOTE_EXPANDS_MAIN_PILOT_TO_401",
+        "reject": true
+      },
+      {
+        "id": "ORIG_B09",
+        "false": "FACSIMILE_PROVES_KAHN_OR_WOOD_WORTH_VERDICT_U01",
+        "reject": true
+      },
+      {
+        "id": "ORIG_B10",
+        "false": "FACSIMILE_COMPLETES_SEVEN_INDEPENDENT_PHILOSOPHICAL_PROOFS",
+        "reject": true
+      }
+    ],
+    "independent_philosophical_proofs_accepted": 0,
+    "audit": "../05-audit/BK3-1786-SECOND-EDITION-PRINT12-16-IMAGE-SYNTAX-AA399-401-2026.md"
   }
 }
