@@ -2,6 +2,23 @@
 
 状态：已完成AA 4:393–400转录阅读，并于2026-10-28首次实际检视1786第二版印页12–17图像。**1785初版图像仍未核验，故双版底本未冻结。** 原典图像、转录、书目与现代研究严格分层。
 
+## 2026-10-31 新增专题来源：学院版AA的编辑错误、标点与真实版本证据
+
+### K-SEC-80｜Kraft / Schönecker (2000)：AA IV文本校勘的明确错误与逗号变化
+
+- Bernd Kraft / Dieter Schönecker, “Kants Grundlegung zur Metaphysik der Sitten in der Edition der Akademieausgabe,” *Kant-Studien* 91 (2000), Sonderheft, 20–22.
+- 作者公开PDF：https://www.uni-siegen.de/phil/philosophie/mitarbeiter/schoenecker/schriften/2000_kants_grundlegung_zur_metaphysik_der_sitten_in_der_edition_der_akademieausgabe.pdf
+- **实际阅读范围**：三页**全部可提取文字**；PDF原生截图请求503，**未完成原版PDF页图审读**。
+- 独立回核：文章写`396,36`的`scheint/scheinen`处，对应原[AA395.36](https://korpora.org/kant/aa04/395.html)，非[AA396.36](https://korpora.org/kant/aa04/396.html)。目前标论文坐标冲突、待实拍印刷PDF排版证，不能无保留照抄。
+- 论文报告Menzer从A1/A2共同文本中删去500余个逗号，**是学者计数，不是本项目独立复算**。不能凭总量推断具体AA400/401标点被改。其他差异见[专项全文研读](AA-MENZER-KRAFT-SCHOENECKER-2000-TEXTCRITICAL-AUDIT-2026.md)与[独立机读登记](aa-editorial-errata-watchlist-2026.json)。
+
+### K-SEC-81｜Schönecker (2015)：1786第二版的编辑可靠性与第一部分争点
+
+- Dieter Schönecker, “Grundlegung zur Metaphysik der Sitten,” in *Kant-Lexikon* (2015)，印页约947–954（作者词条）；作者公开PDF：https://www.uni-siegen.de/phil/philosophie/mitarbeiter/schoenecker/schriften/grundlegung_zur_metaphysik_der_sitten.pdf
+- **实际阅读范围**：专题的可提取正文；PDF原生截图请求失败，**未完成页图复核**；[Siegen作者出版目录](https://www.uni-siegen.de/person/dieter-schoenecker)支持2015 *Kant-Lexikon*收录。
+- 具体引用层级：该学者认为1786第二版总体最可靠，并指出康德手稿未存、第一命题无明示编号和敬重/直接倾向共存的争议；这些均是**学者解释或书籍史判断**，不等于1785首印图像D3或“1786每一改字都代表作者最终理论”。
+- 项目执行：AA只用作统一索引；A1/A2两历史版本与AA编辑层分开；现有P001/P002完成分母、七项哲学独审0/7不变。
+
 ## 主原典与版本定位
 
 ### K-PRI-01｜学院版第四卷目录与可读转录
