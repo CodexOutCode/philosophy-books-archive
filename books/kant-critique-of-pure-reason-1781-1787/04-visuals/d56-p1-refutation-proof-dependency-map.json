@@ -304,11 +304,11 @@
       "id": "I-D56-E05",
       "from": "P-D56-02",
       "to": "P-D56-03",
-      "relation": "REQUIRES",
+      "relation": "QUALIFIES",
       "status": "open",
       "version_scope": "B1787_primary_transcription+secondary_access_graded+researcher_models",
       "anchor": "B224–225/B275–279; D56 §2–4",
-      "warrant": "The move to actual outer objects needs more than persistence; it needs exhaustive exclusion of inner candidates",
+      "warrant": "R (persistence needed) does not entail N (all inner candidates fail). N must be established as an independent and exhaustive auxiliary premise before the inference to actual outer objects.",
       "alternatives": [
         "Dependency is assumed independent without proof",
         "Application edges are mistaken for justificatory prerequisites"
