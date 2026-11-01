@@ -1,5 +1,7 @@
 # X03｜接受史关系图：直接引用、批评、比较、主题相似的分层
 
+> **第八轮来源/时间线补证（当前优先）**：[Sighele→Tarde藏书流通与Ferri/Tarde原刊的版本等级审计](../01-sources/X03-TARDE-ARCHIVE-1892-1894-FERRI-CHAIN.md)。ENAP官方确认**Tarde后人2002年赠与其个人藏书**，存世1891 Sighele册题名题词及Fonds Tarde戳有明确机构背景，但单册签赠/本人阅读未证。Tarde **1892〈Les crimes des foules〉pp.353–386**有ENAP/Criminocorpus双目录，1895结集中另有**1894年11月署期《Psychologie des foules》附录**；二者不可被当成回应Le Bon1895。Ferri**1884二版**书目已核，但p.483–484原句仍是通过Sighele1891具名注脚所知，未自行阅Ferri该页。故时代/同名相似≠实际传播或剽窃有证。
+
 > **第七轮最重要的原典升级**：已亲自目检 [**Sighele1891意大利首版 × 1892法译初版**对应页](../01-sources/X03-SIGHELE-1891-1892-DIRECT-VARIANTS.md)。1891 p.8已出现Ferri气体→液体类比，p.43–44有Ferri心理发酵和Schützenberger细胞化学注释，p.69–71已有法律责任层次，1892法译均有对应内容。1892导论另出现1891相应位置未见的Schopenhauer对照段。**1891藏本题名页可见指向G. Tarde的手写题词及Fonds Tarde戳**，是馆藏/流通线索，不证明Tarde本人已读，更不证明Le Bon读过。旧“1891未读”已过时；争议中的**实际借用与抄袭仍未证**。
 
 > **第六轮证据等级更新**：已亲读 [Sighele《La foule criminelle》1892法译初版原印影页并对校Le Bon1895](../01-sources/X03-SIGHELE-1892-FIRST-FRENCH-DIRECT-COLLATION.md)：**p.16–17聚合体与Spencer例外、p.17 Ferri气体→液体化学比喻、p.80–81情绪的化学反应、p.126–127与146–147的群体/个体法律责任**。因此下文旧“1892全文未取得”“Sighele原作未独核”“细胞化学仅1901”属早轮历史快照，现以直接原印为准。**R1：1892已写相关内容是实证；R2：1900Sighele确实提出归属指控是实证；“Le Bon是否借用特定文字”依然未证**，Ferri及共享19世纪类比构成竞争解释。
