@@ -626,3 +626,14 @@
 - 追加 R55-22：B223–224 将经验类比界定为从给定知觉形成经验统一性的调节性原则，而非构成性对象生成原则；因此三类比不得被误作具体对象的先验生成器。D55 图更新为 15 节点/14 边。
 - 新增 KCPR-116 Heidemann 2023 Springer OA 全文、KCPR-117 Chignell 2011 作者上传全文；KCPR-110 Dicker 2011 仍摘要级，Chignell 的回应仅构成间接覆盖。新增 R55-23–25，G55-M 材料依赖与 G55-P 个案对象判定分开。D55 局部图更新为 19 节点/20 边。
 - D55 结构静态预检：来源登记 115 条、8 列且无重复 ID；D55 ledger 25 条、10 列；局部图 19 节点/20 边，来源引用、边端点及关系类型均有效；TODO 65 项且编号唯一。`validate_workspace.py` 已接入 D55 ledger/graph，但本轮未执行该 Python 脚本；未运行 Actions/CI。
+
+ 
+## 2026-11-01｜D56 P1 / B275 非循环前提和模态证明审计（非独立学术验收）
+
+- 提交 D56 研究备忘录、R56-01–23 CSV、14节点16边独立局部图；来源 KCPR-118–122，K66 IN_PROGRESS。
+- Korpora 德文转录已实际核对 B223–225 与 B275–279；B版 1787 原始历史印页 **尚未取得视觉图像**，OCR/书目不能代替原印影像。
+- 论证三道桥 BR56-1（持存）、BR56-2（内在参照排除）、BR56-3（实际外指）分立；DER56/JUST56/SCOPE56/EXH56 风险均 OPEN，不能将形式依赖环直接宣判为康德的实际恶性循环。
+- 2026新文献 Jędrczak *Kantian Review* Cambridge 开放获取网页全文已读；Bennett/Guyer 为出版社章节预览，Sacks2006 与 Dicker2012 仅摘要；Chignell2010/2011、Heidemann2023、Watt2017 的 D55 证据等级不变。对于 Jędrczak 实在论前提，标为争议解释。
+- 逻辑限定：`T∧□(T→E)⇒E` 不能在无附加模态前提下升级为 `□E`，作者侧 CM56-MODAL 仅为两世界有限模型，不冒充康德原典证明/反驳。
+- IA PDF 下载重定向至本轮无法访问域名；BookReader 需要 JavaScript；Google Books B224/B278 页锚失败。没有宣称原印页图或独立学术验收成功。
+- 静态检查目标为来源登记/CSV 列数、图谱端点和引用、TODO 重复 ID；`validate_workspace.py` 已纳 D56 CSV/图谱，**没有执行 Actions/CI**。
