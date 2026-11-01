@@ -65,7 +65,7 @@
 
 ## 3. 新增跨部分风险：AA395“自然目的”与AA436的脚注不能共享一个未定义谓词
 
-本项目早前[KG-P001自然目的论异议—回应审计](../../05-audit/P001-AA394-397-TELEOLOGY-OBJECTION-REPLY-KLEINGELD-2025-2026.md)正确区分`T`（有机自然禀赋分配合目的）、`I`（理性不如本能擅长幸福）、`R`（理性仍有实践作用）和`G`（产生善良意志）。AA436脚注的`TELEOLOGY_EXPLAINS_EXISTING_NATURE`与`MORAL_PRACTICAL_IDEA_GUIDES_POSSIBLE_KINGDOM`是**另一组命题**，不能在JSON/推理图里仅因都含“目的”就把他们的论证作用设成`equivalent`：
+本项目早前[KG-P001自然目的论异议—回应审计](../05-audit/P001-AA394-397-TELEOLOGY-OBJECTION-REPLY-KLEINGELD-2025-2026.md)正确区分`T`（有机自然禀赋分配合目的）、`I`（理性不如本能擅长幸福）、`R`（理性仍有实践作用）和`G`（产生善良意志）。AA436脚注的`TELEOLOGY_EXPLAINS_EXISTING_NATURE`与`MORAL_PRACTICAL_IDEA_GUIDES_POSSIBLE_KINGDOM`是**另一组命题**，不能在JSON/推理图里仅因都含“目的”就把他们的论证作用设成`equivalent`：
 
 - **第一部分**：自然目的作为解释性前提，回应“无用的善良意志是否违背自然给理性分工”的疑问；H1/H2的唯一性证明缺口不自动弥合。
 - **第二部分**：脚注明确把已有自然的**理论解释**与理性行动可以实现的**实践理念**区分。它有助于避免将目的王国当作经验自然事实，也不因提出可实现的社会秩序就独立证明定言令式对所有理性存在者有无条件效力。

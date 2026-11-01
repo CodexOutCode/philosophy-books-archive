@@ -1,5 +1,9 @@
 # 康德《道德形而上学奠基》原典研究
 
+## 2026-11-01 阶段性合并准备度（不是正式终译验收）
+
+[PR #38 合并准备度审计](05-audit/PR38-MERGE-READINESS-2026-11-01.md)已核 GitHub `clean`、205文件全部处于本项目目录、24篇连续候选正文、8份核心JSON可解析及重要导航链接，并修两处内部交叉引用。**工作台阶段性入main在仓库整合意义上有合理性，但旧章程Gate4独立审核缺失（0次提交审查），不能当作正式终译或已通过原典证明门的发布**。当前仍为 Draft、未合并；不运行Actions/CI。
+
 ## 2026-11-01 AA431实质精校回修
 
 [已修订中文版](02-annotations/SECOND-SECTION-AA430-433-UNIVERSAL-LEGISLATING-WILL-AUTONOMY-KINGDOM-2026.md)的初版`so wenig, wie`否定比较误读；详[专项审计](05-audit/AA431-432-SO-WENIG-WIE-NEGATION-SCOPE-REVIEW-2026.md)。不因1785缺`nicht`就称本部分可证明命令实在性，也不伪称A1/A2原印双侧已核。24份候选、独审0/7、PR38 Draft、禁Actions/CI不变。
