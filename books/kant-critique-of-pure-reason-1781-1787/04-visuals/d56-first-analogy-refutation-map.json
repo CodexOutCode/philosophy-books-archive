@@ -1,0 +1,468 @@
+{
+  "schema_version": "0.1",
+  "status": "AUTHOR_SIDE_D56_PRIMARY_TRANSCRIPTION_CHECKED_NOT_IMAGE_OR_INDEPENDENTLY_AUDITED",
+  "note": "D56 bounded proof-dependency map. This is separate from D55 and D8 graphs; no counts should be merged. B1787 source is Korpora scholarly transcription; the 1787 historical page images have NOT been visually inspected. Jędrczak 2026 read as competing interpretation, Guyer 1987 chapter extract only, Dicker 2012 abstract only. Edges record proposed dependencies, not proven entailments.",
+  "nodes": [
+    {
+      "id": "S-D56-01",
+      "kind": "SOURCE",
+      "label": "B224–227 First Analogy: time not perceivable, persisting substratum in appearances",
+      "version": "B1787",
+      "anchors": [
+        "B224–227"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "E",
+      "rationale": "Text anchor and interpretation separated; a dependency edge is a hypothesis unless the original text itself states it.",
+      "source_refs": [
+        "KCPR-093"
+      ],
+      "revision_trigger": "D57 non-circular proof gate and 1787 historical image inspection."
+    },
+    {
+      "id": "S-D56-02",
+      "kind": "SOURCE",
+      "label": "B275–279 Refutation: empirical self-time, persistent, outer objects, dream casewise distinction",
+      "version": "B1787",
+      "anchors": [
+        "B275–279"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "E",
+      "rationale": "Text anchor and interpretation separated; a dependency edge is a hypothesis unless the original text itself states it.",
+      "source_refs": [
+        "KCPR-093"
+      ],
+      "revision_trigger": "D57 non-circular proof gate and 1787 historical image inspection."
+    },
+    {
+      "id": "S-D56-03",
+      "kind": "SOURCE",
+      "label": "Bxxxix–xli author-revised B275 phrasing and outer sense versus imagination",
+      "version": "B1787",
+      "anchors": [
+        "Bxxxix–xli"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "E",
+      "rationale": "Text anchor and interpretation separated; a dependency edge is a hypothesis unless the original text itself states it.",
+      "source_refs": [
+        "KCPR-093"
+      ],
+      "revision_trigger": "D57 non-circular proof gate and 1787 historical image inspection."
+    },
+    {
+      "id": "P-D56-01",
+      "kind": "PREMISE",
+      "label": "I: empirically determined consciousness of self in time",
+      "version": "B1787",
+      "anchors": [
+        "B275",
+        "B277"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "T",
+      "rationale": "Text anchor and interpretation separated; a dependency edge is a hypothesis unless the original text itself states it.",
+      "source_refs": [
+        "KCPR-093"
+      ],
+      "revision_trigger": "D57 non-circular proof gate and 1787 historical image inspection."
+    },
+    {
+      "id": "P-D56-02",
+      "kind": "PREMISE",
+      "label": "P: a persisting perceptual reference is needed for objective time determination",
+      "version": "B1787",
+      "anchors": [
+        "B224–227",
+        "B275"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "T",
+      "rationale": "Text anchor and interpretation separated; a dependency edge is a hypothesis unless the original text itself states it.",
+      "source_refs": [
+        "KCPR-093"
+      ],
+      "revision_trigger": "D57 non-circular proof gate and 1787 historical image inspection."
+    },
+    {
+      "id": "P-D56-03",
+      "kind": "PREMISE",
+      "label": "X: the required persistent reference cannot simply be an intuition/representation within me",
+      "version": "B1787",
+      "anchors": [
+        "B275",
+        "Bxxxix–xli"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "T",
+      "rationale": "Text anchor and interpretation separated; a dependency edge is a hypothesis unless the original text itself states it.",
+      "source_refs": [
+        "KCPR-093"
+      ],
+      "revision_trigger": "D57 non-circular proof gate and 1787 historical image inspection."
+    },
+    {
+      "id": "C-D56-01",
+      "kind": "CONCLUSION",
+      "label": "E: real spatial things perceived outside me are required for empirically determined self-time",
+      "version": "B1787",
+      "anchors": [
+        "B275–276"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "T",
+      "rationale": "Text anchor and interpretation separated; a dependency edge is a hypothesis unless the original text itself states it.",
+      "source_refs": [
+        "KCPR-093"
+      ],
+      "revision_trigger": "D57 non-circular proof gate and 1787 historical image inspection."
+    },
+    {
+      "id": "Q-D56-01",
+      "kind": "OPEN_QUESTION",
+      "label": "Can P1 persistence be justified independently of the actuality of exterior objects?",
+      "version": "researcher",
+      "anchors": [
+        "D56 §2, §4"
+      ],
+      "status": "open",
+      "evidence_type": "T",
+      "rationale": "Text anchor and interpretation separated; a dependency edge is a hypothesis unless the original text itself states it.",
+      "source_refs": [
+        "KCPR-093",
+        "KCPR-111"
+      ],
+      "revision_trigger": "D57 non-circular proof gate and 1787 historical image inspection."
+    },
+    {
+      "id": "Q-D56-02",
+      "kind": "OPEN_QUESTION",
+      "label": "Does X exclude all possible internal time-reference models without begging E?",
+      "version": "researcher",
+      "anchors": [
+        "Bxxxix–xli",
+        "D56 §3"
+      ],
+      "status": "open",
+      "evidence_type": "T",
+      "rationale": "Text anchor and interpretation separated; a dependency edge is a hypothesis unless the original text itself states it.",
+      "source_refs": [
+        "KCPR-093",
+        "KCPR-109"
+      ],
+      "revision_trigger": "D57 non-circular proof gate and 1787 historical image inspection."
+    },
+    {
+      "id": "Q-D56-03",
+      "kind": "OPEN_QUESTION",
+      "label": "Does E follow without adopting transcendentally real space or identifying appearances with noumena?",
+      "version": "researcher",
+      "anchors": [
+        "B66–70",
+        "B275–279"
+      ],
+      "status": "open",
+      "evidence_type": "T",
+      "rationale": "Text anchor and interpretation separated; a dependency edge is a hypothesis unless the original text itself states it.",
+      "source_refs": [
+        "KCPR-093",
+        "KCPR-118"
+      ],
+      "revision_trigger": "D57 non-circular proof gate and 1787 historical image inspection."
+    },
+    {
+      "id": "O-D56-01",
+      "kind": "OBJECTION",
+      "label": "CM56-INTERNAL: subjectively ordered internal markers do not yet establish objective time",
+      "version": "researcher",
+      "anchors": [
+        "D56 §4"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "T",
+      "rationale": "Text anchor and interpretation separated; a dependency edge is a hypothesis unless the original text itself states it.",
+      "source_refs": [
+        "KCPR-093",
+        "KCPR-109"
+      ],
+      "revision_trigger": "D57 non-circular proof gate and 1787 historical image inspection."
+    },
+    {
+      "id": "O-D56-02",
+      "kind": "OBJECTION",
+      "label": "CM56-DREAM: prior outer sensory materials do not guarantee current dream object reality",
+      "version": "researcher",
+      "anchors": [
+        "B278–279",
+        "D56 §4"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "T",
+      "rationale": "Text anchor and interpretation separated; a dependency edge is a hypothesis unless the original text itself states it.",
+      "source_refs": [
+        "KCPR-093",
+        "KCPR-116"
+      ],
+      "revision_trigger": "D57 non-circular proof gate and 1787 historical image inspection."
+    },
+    {
+      "id": "I-D56-01",
+      "kind": "INTERPRETATION",
+      "label": "Jędrczak 2026: strict modal/semantic/pragmatic conditionals and contested absolute-external reading",
+      "version": "secondary",
+      "anchors": [
+        "Jędrczak 2026 §3"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "I",
+      "rationale": "Text anchor and interpretation separated; a dependency edge is a hypothesis unless the original text itself states it.",
+      "source_refs": [
+        "KCPR-118"
+      ],
+      "revision_trigger": "D57 non-circular proof gate and 1787 historical image inspection."
+    },
+    {
+      "id": "I-D56-02",
+      "kind": "INTERPRETATION",
+      "label": "Guyer 1987 publisher excerpt: first analogy may combine three distinct proofs",
+      "version": "secondary",
+      "anchors": [
+        "Guyer 1987 ch9 excerpt"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "I",
+      "rationale": "Text anchor and interpretation separated; a dependency edge is a hypothesis unless the original text itself states it.",
+      "source_refs": [
+        "KCPR-119"
+      ],
+      "revision_trigger": "D57 non-circular proof gate and 1787 historical image inspection."
+    }
+  ],
+  "edges": [
+    {
+      "id": "I-D56-E01",
+      "from": "S-D56-01",
+      "to": "P-D56-02",
+      "relation": "SUPPORTS",
+      "status": "open",
+      "version_scope": "B1787_transcription_and_competing_scholarly_interpretation",
+      "anchor": "B224–227 first analogy",
+      "warrant": "This is a textual-functional or contested justificatory relation, not a mechanically proven logical entailment.",
+      "alternatives": [
+        "Distinct premises may remain insufficient for full Kantian necessity."
+      ],
+      "revision_trigger": "Independently audit inferential sufficiency and 1787 image witness."
+    },
+    {
+      "id": "I-D56-E02",
+      "from": "S-D56-02",
+      "to": "P-D56-01",
+      "relation": "SUPPORTS",
+      "status": "open",
+      "version_scope": "B1787_transcription_and_competing_scholarly_interpretation",
+      "anchor": "B275 empirical inner time",
+      "warrant": "This is a textual-functional or contested justificatory relation, not a mechanically proven logical entailment.",
+      "alternatives": [
+        "Distinct premises may remain insufficient for full Kantian necessity."
+      ],
+      "revision_trigger": "Independently audit inferential sufficiency and 1787 image witness."
+    },
+    {
+      "id": "I-D56-E03",
+      "from": "S-D56-02",
+      "to": "P-D56-03",
+      "relation": "SUPPORTS",
+      "status": "open",
+      "version_scope": "B1787_transcription_and_competing_scholarly_interpretation",
+      "anchor": "B275 internal exclusion",
+      "warrant": "This is a textual-functional or contested justificatory relation, not a mechanically proven logical entailment.",
+      "alternatives": [
+        "Distinct premises may remain insufficient for full Kantian necessity."
+      ],
+      "revision_trigger": "Independently audit inferential sufficiency and 1787 image witness."
+    },
+    {
+      "id": "I-D56-E04",
+      "from": "S-D56-03",
+      "to": "P-D56-03",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B1787_transcription_and_competing_scholarly_interpretation",
+      "anchor": "Bxxxix author revision",
+      "warrant": "This is a textual-functional or contested justificatory relation, not a mechanically proven logical entailment.",
+      "alternatives": [
+        "Distinct premises may remain insufficient for full Kantian necessity."
+      ],
+      "revision_trigger": "Independently audit inferential sufficiency and 1787 image witness."
+    },
+    {
+      "id": "I-D56-E05",
+      "from": "P-D56-02",
+      "to": "C-D56-01",
+      "relation": "REQUIRES",
+      "status": "open",
+      "version_scope": "B1787_transcription_and_competing_scholarly_interpretation",
+      "anchor": "P1 employed as premise but not sufficient",
+      "warrant": "This is a textual-functional or contested justificatory relation, not a mechanically proven logical entailment.",
+      "alternatives": [
+        "Distinct premises may remain insufficient for full Kantian necessity."
+      ],
+      "revision_trigger": "Independently audit inferential sufficiency and 1787 image witness."
+    },
+    {
+      "id": "I-D56-E06",
+      "from": "P-D56-03",
+      "to": "C-D56-01",
+      "relation": "REQUIRES",
+      "status": "open",
+      "version_scope": "B1787_transcription_and_competing_scholarly_interpretation",
+      "anchor": "exclusive outside bridge",
+      "warrant": "This is a textual-functional or contested justificatory relation, not a mechanically proven logical entailment.",
+      "alternatives": [
+        "Distinct premises may remain insufficient for full Kantian necessity."
+      ],
+      "revision_trigger": "Independently audit inferential sufficiency and 1787 image witness."
+    },
+    {
+      "id": "I-D56-E07",
+      "from": "P-D56-01",
+      "to": "C-D56-01",
+      "relation": "REQUIRES",
+      "status": "open",
+      "version_scope": "B1787_transcription_and_competing_scholarly_interpretation",
+      "anchor": "empirical time antecedent",
+      "warrant": "This is a textual-functional or contested justificatory relation, not a mechanically proven logical entailment.",
+      "alternatives": [
+        "Distinct premises may remain insufficient for full Kantian necessity."
+      ],
+      "revision_trigger": "Independently audit inferential sufficiency and 1787 image witness."
+    },
+    {
+      "id": "I-D56-E08",
+      "from": "Q-D56-01",
+      "to": "P-D56-02",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B1787_transcription_and_competing_scholarly_interpretation",
+      "anchor": "independent support of first analogy unresolved",
+      "warrant": "This is a textual-functional or contested justificatory relation, not a mechanically proven logical entailment.",
+      "alternatives": [
+        "Distinct premises may remain insufficient for full Kantian necessity."
+      ],
+      "revision_trigger": "Independently audit inferential sufficiency and 1787 image witness."
+    },
+    {
+      "id": "I-D56-E09",
+      "from": "Q-D56-02",
+      "to": "P-D56-03",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B1787_transcription_and_competing_scholarly_interpretation",
+      "anchor": "internal clock exclusion unresolved",
+      "warrant": "This is a textual-functional or contested justificatory relation, not a mechanically proven logical entailment.",
+      "alternatives": [
+        "Distinct premises may remain insufficient for full Kantian necessity."
+      ],
+      "revision_trigger": "Independently audit inferential sufficiency and 1787 image witness."
+    },
+    {
+      "id": "I-D56-E10",
+      "from": "O-D56-01",
+      "to": "Q-D56-02",
+      "relation": "SUPPORTS",
+      "status": "open",
+      "version_scope": "B1787_transcription_and_competing_scholarly_interpretation",
+      "anchor": "limited internal countermodel",
+      "warrant": "This is a textual-functional or contested justificatory relation, not a mechanically proven logical entailment.",
+      "alternatives": [
+        "Distinct premises may remain insufficient for full Kantian necessity."
+      ],
+      "revision_trigger": "Independently audit inferential sufficiency and 1787 image witness."
+    },
+    {
+      "id": "I-D56-E11",
+      "from": "O-D56-02",
+      "to": "C-D56-01",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B1787_transcription_and_competing_scholarly_interpretation",
+      "anchor": "general outer objects versus current dream object",
+      "warrant": "This is a textual-functional or contested justificatory relation, not a mechanically proven logical entailment.",
+      "alternatives": [
+        "Distinct premises may remain insufficient for full Kantian necessity."
+      ],
+      "revision_trigger": "Independently audit inferential sufficiency and 1787 image witness."
+    },
+    {
+      "id": "I-D56-E12",
+      "from": "I-D56-01",
+      "to": "Q-D56-03",
+      "relation": "SUPPORTS",
+      "status": "open",
+      "version_scope": "B1787_transcription_and_competing_scholarly_interpretation",
+      "anchor": "absolute-space interpretation is contested",
+      "warrant": "This is a textual-functional or contested justificatory relation, not a mechanically proven logical entailment.",
+      "alternatives": [
+        "Distinct premises may remain insufficient for full Kantian necessity."
+      ],
+      "revision_trigger": "Independently audit inferential sufficiency and 1787 image witness."
+    },
+    {
+      "id": "I-D56-E13",
+      "from": "I-D56-01",
+      "to": "P-D56-01",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B1787_transcription_and_competing_scholarly_interpretation",
+      "anchor": "antecedent may presuppose E dialectically",
+      "warrant": "This is a textual-functional or contested justificatory relation, not a mechanically proven logical entailment.",
+      "alternatives": [
+        "Distinct premises may remain insufficient for full Kantian necessity."
+      ],
+      "revision_trigger": "Independently audit inferential sufficiency and 1787 image witness."
+    },
+    {
+      "id": "I-D56-E14",
+      "from": "I-D56-02",
+      "to": "Q-D56-01",
+      "relation": "SUPPORTS",
+      "status": "open",
+      "version_scope": "B1787_transcription_and_competing_scholarly_interpretation",
+      "anchor": "first analogy proof decomposition",
+      "warrant": "This is a textual-functional or contested justificatory relation, not a mechanically proven logical entailment.",
+      "alternatives": [
+        "Distinct premises may remain insufficient for full Kantian necessity."
+      ],
+      "revision_trigger": "Independently audit inferential sufficiency and 1787 image witness."
+    },
+    {
+      "id": "I-D56-E15",
+      "from": "Q-D56-03",
+      "to": "C-D56-01",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B1787_transcription_and_competing_scholarly_interpretation",
+      "anchor": "empirical realism not noumenal spatiality",
+      "warrant": "This is a textual-functional or contested justificatory relation, not a mechanically proven logical entailment.",
+      "alternatives": [
+        "Distinct premises may remain insufficient for full Kantian necessity."
+      ],
+      "revision_trigger": "Independently audit inferential sufficiency and 1787 image witness."
+    },
+    {
+      "id": "I-D56-E16",
+      "from": "S-D56-02",
+      "to": "O-D56-02",
+      "relation": "SUPPORTS",
+      "status": "open",
+      "version_scope": "B1787_transcription_and_competing_scholarly_interpretation",
+      "anchor": "B278–279 note3",
+      "warrant": "This is a textual-functional or contested justificatory relation, not a mechanically proven logical entailment.",
+      "alternatives": [
+        "Distinct premises may remain insufficient for full Kantian necessity."
+      ],
+      "revision_trigger": "Independently audit inferential sufficiency and 1787 image witness."
+    }
+  ]
+}
