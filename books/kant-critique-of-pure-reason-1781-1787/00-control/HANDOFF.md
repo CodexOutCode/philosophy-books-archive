@@ -713,3 +713,14 @@ D31 两份 ledger 的 R31 裸编号会碰撞；跨文件必须引用路径#ID，
 - 当前结构：来源登记 115 条；D55 证据表 25 条；D55 局部图 19 节点/20 边；TODO 65 项，K65 为当前接续任务。D55 局部图不与 D8 的 265 节点主图混算。
 - D56：取得 B224/B278–279 原印页图；直接获取 Dicker 2011/2008 全文；审查 G55-M → G55-P 与第一类比 → B275 的非循环依赖；进行外部独立哲学盲审。
 - PR #40 保持 Open + Draft；不合并，不创建、启用、触发或运行 GitHub Actions/CI。
+
+ 
+## D56｜第一类比／观念论驳斥的非循环证明闸门（2026-11-01）
+
+- [D56 研究正文](../02-research/d56-first-analogy-refutation-neutrality-and-modal-proof.md)、[23 条 R56 审计](../01-sources/d56-first-analogy-refutation-proof-audit.csv)、[D56 独立局部论证图](../04-visuals/d56-p1-refutation-proof-dependency-map.json) 已提交；K66=IN_PROGRESS。
+- **一手原典**：通过 Korpora 德文学术转录核 B223–225/B275–279，B224–225 证明结论在“现象中的实体”论域；B275 要由持存参照推到实际外在对象还需“内在不可承当”与“真实外指”两道独立桥。B278–279 注3明确一般外在经验≠个案梦境对象必真。
+- **学术分歧**：新增 KCPR-118 Jędrczak 2026 *Kantian Review* Cambridge 开放获取全文；KCPR-119 Bennett 2016 在线版书章预览、KCPR-120 Guyer 1987书章预览、KCPR-121 Sacks2006摘要、KCPR-122 Dicker2012摘要。绝不把三篇非全文资料记为全文核读；Jędrczak 采用有争议的较强外在实在论解读，不是康德共识。
+- **实质审计**：DER56 推导依赖、JUST56 正当化依赖、SCOPE56 现象实体与具体外物的论域置换、EXH56 B275 内在参照排他性四门均 OPEN；图谱依赖环不自动等于恶性循环。模态测试 `T∧□(T→E)⇒E` 在通常语义可成立，不由此单独得 `□E`。
+- **原版访问**：Internet Archive 1787 完整扫描记录可检，但本轮点击 PDF 被重定向至不可访问下载服务器，BookReader 需 JS、Google Books B224/B278 访问失败；**没有看到 B1787 目标正文原印页图**，此前 B 标题页不算正文验收。
+- 当前新增 R56 23条；D56图谱14节点16边；与主图和 D55 局部图独立，不能把数量相加当成单图审计或渲染。无外部独立哲学盲审、无 GitHub CI 验证。
+- **D57**：B225–231 一手范围细读；B275“内在无法承担”的最强非循环许可证；经验对象/物自身的论域区分；仍未解决的 B原印目标页；合法取得 Dicker 原文；保持 Draft/不运行 Actions/CI。
