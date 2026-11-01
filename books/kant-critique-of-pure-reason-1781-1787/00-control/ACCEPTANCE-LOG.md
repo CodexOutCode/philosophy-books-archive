@@ -637,3 +637,4 @@
 - 逻辑限定：`T∧□(T→E)⇒E` 不能在无附加模态前提下升级为 `□E`，作者侧 CM56-MODAL 仅为两世界有限模型，不冒充康德原典证明/反驳。
 - IA PDF 下载重定向至本轮无法访问域名；BookReader 需要 JavaScript；Google Books B224/B278 页锚失败。没有宣称原印页图或独立学术验收成功。
 - 静态检查目标为来源登记/CSV 列数、图谱端点和引用、TODO 重复 ID；`validate_workspace.py` 已纳 D56 CSV/图谱，**没有执行 Actions/CI**。
+- D56X并行补充结构：新增同轮20条 R56X-01–20（专属文件ID），14节点/16边独立局部图和 Bxxxix–xli、B66–70 审计；来源 ID 已按实时登记纠正，**KCPR-119 Bennett / KCPR-120 Guyer / KCPR-122 Dicker 2012**；不覆盖另一个 Agent 的 D56 主稿23条、14/16图。该并行补充不是独立哲学盲审，不能重复计算“学术进度”。
