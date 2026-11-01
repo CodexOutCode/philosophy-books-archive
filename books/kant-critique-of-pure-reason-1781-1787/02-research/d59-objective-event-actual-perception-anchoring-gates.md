@@ -109,3 +109,11 @@ AA III191:12–16 把驳斥的目标说成：笛卡尔主义者认为只有内�
 - Dicker 2008 publisher: https://onlinelibrary.wiley.com/doi/10.1111/j.1468-0068.2007.00674.x
 - Dicker 2011 publisher: https://onlinelibrary.wiley.com/doi/10.1111/j.1467-9213.2010.682.x
 - Internet Archive IIIF manifest attempted, not accessed: https://iiif.archive.org/iiif/bub_gb_qZEPAAAAQAAJ/manifest.json
+
+## 8. 追加一手原典：AA III172对“表象再指向表象”之自举的直接警戒
+
+再次核读 AA III172:17–35：即便主体明白意识到自己有各种表象，这些仍然只是内在时间规定。解释表象的对象意义时，若仅引入另一个表象，问题会重新出现：后者何以具有对象意义？康德将对象意义归于表象按照一定规则的必要联结。这使 D59 的 bootstrap 反模型获得直接一手原典的论证对应，但仍不证明所有经验内相互核验都是恶性循环。
+
+AA III174:17–29 又将现象的时间位置依规则确认为对象经验的可能条件。因此四种许可证（形式规则、经验假说、知觉锚点、外在经验一般）不是康德自己宣称互不相干的四种机器；形式规则构成经验可对象化的条件。必须坚持的是：构成条件不自动证明某个目标因果假说是真或某个具体外物真实。
+
+追加证据 R59-25/26。B版材料仍是 AA 德文转录，不是历史原印页图；该发现不能当成全部非循环性证明已经完成。
