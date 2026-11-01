@@ -21,13 +21,6 @@
   "anchors_found": 215,
   "claim_ids_found": 30,
   "link_annotations": 11,
-  "lins": {
-    "kinsoku_line_start_violations": 0,
-    "kinsoku_line_end_violations": 0,
-    "text_spans_outside_page": 0,
-    "replacement_chars": 0,
-    "unembedded_actually_used_fonts": 0
-  },
   "CJK_font": "AR PL UMing CN Light TrueType TTC face 0, embedded as subset; verify license before distributing",
   "latin_font": "DejaVu Sans, embedded subset",
   "visual_inspection": "all 32 pages rendered to PNG and three contact sheets manually overviewed; not 32 full-resolution pages independently proofread",
@@ -40,5 +33,25 @@
     "Publication-specific font-licence obligations and accessibility check not completed"
   ],
   "github_actions_ci": "not created/enabled/triggered/run",
-  "pr": "Draft / open, not merged"
+  "pr": "Draft / open, not merged",
+  "lint": {
+    "kinsoku_line_start_violations": 0,
+    "kinsoku_line_end_violations": 0,
+    "text_spans_outside_page": 0,
+    "replacement_chars": 0,
+    "unembedded_actually_used_fonts": 0
+  },
+  "manual_unit_tests": {
+    "passed": 8,
+    "failed": 0,
+    "runner": "python -m unittest -v test_g_kinsoku_paragraph test_g_reader_integration",
+    "note": "8 local tests; no Actions/CI"
+  },
+  "negative_control": {
+    "mutated_claim": "LB-17",
+    "mutated_field": "critical_annotation",
+    "expected_status": "FAIL",
+    "observed_exit_code": 1,
+    "matched_error": "LB-17 critical_annotation"
+  }
 }
