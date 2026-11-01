@@ -1,5 +1,7 @@
 # X02｜19 世纪历史语境：原典来源与访问分级
 
+> **第九轮直接阅读Tarde正文补证**：Tarde [1895《Essais et mélanges sociologiques》重刊1892《Les crimes des foules》](https://www.classiques.uqam.ca/classiques/tarde_gabriel/essais_melanges_sociologiques/essais_et_melanges.pdf) 的UQAM现代排版PDF 0起页50/51（race/共同目标排序与Sighele具名归属）、73/75（刑事责任与催眠推论）已**直接截图目检**；与Le Bon1895 LB-11/16/25比较见[新增论证](../03-comparisons/X02-TARDE-1892-REPRINT-RACE-RESPONSIBILITY.md)。其1892原刊确有ENAP/Criminocorpus目录p.353–386，但**重刊原句是否逐字同1892初刊尚未独校**。
+
 > **第八轮新增自引前著原文**：[Le Bon《Lois psychologiques de l'évolution des peuples》**1895第二修订增补版** Gutenberg #54397](https://www.gutenberg.org/files/54397/54397-h/54397-h.htm)已经读取：第一卷民族心理、等级分类及历史race，第二至第三卷制度、语言与文化迁移论述。1894**第一版**可由[CiNii馆藏](https://ci.nii.ac.jp/ncid/BA63656510)及[Google Books1894书目](https://books.google.com.pa/books?hl=fr&id=DxNaAAAAcAAJ)核其存在，**1894影页与1895修订本逐句异文未校**。详见[跨书LB-16补证](../03-comparisons/X02-LEBON-CROSSBOOK-RACE-PREMISE-1894-1895.md)。下方旧“作者前书未读”只代表过去访问状态，不能作为当前判断。
 
 > **第七轮实页新增**：**[1891 Sighele意大利首版Fratelli Bocca馆藏影像](https://data.decalog.net/enap1/Liens/fonds/T7D43.pdf)**现已实读p.2–9、42–45、70–71等关键页；与ENAP法译1892 [T7B31](https://data.decalog.net/enap1/Liens/fonds/T7B31.pdf)的p.16–17、80–81、126–127比较。印页号码不可直接对齐，1891 p.43–44对应法译1892 p.80–81的心理发酵。详见[1891原典历史对照](../03-comparisons/X02-1891-ITALIAN-PRIMARY-COUNTERCHECK.md)。旧“1891未读”属于历史访问状态；不是全本异文校勘完成。
