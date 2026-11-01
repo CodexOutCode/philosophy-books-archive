@@ -1,5 +1,9 @@
 # 接手说明｜当前阶段
 
+## 2026-11-01 最新断点｜卷首序言与三部分AA387–463均有连续候选；转入逐句质量校审
+
+**最新进展优先于下方历史断点，不要再从AA419.36重译。** 真实新译：第二部分中段[AA419.36–436.07六稿](../02-annotations/SECOND-SECTION-AA406-445-FULL-CONTIGUOUS-READING-INDEX-2026.md)；补译[卷首《序言》AA387.01–392.28](../02-annotations/PREFACE-AA387-392-CONTIGUOUS-CHINESE-2026.md)，已经直接截图1903学院版纸印387–392（PDF零基5–10）。[**整书AA387–463候选阅读入口**](../02-annotations/WORKING-FULL-TEXT-AA387-463-READING-INDEX-2026.md)现衔接序言1、第一部分4、第二部分14、第三部分5，共24份**真实中文工作译稿**，不是正式校订终译。先前AA419–436缺口已全部实际写成正文并接旧AA436.08；AA426末行是.30，次页**AA427.01**，已修正误写的426.31。AA1903本轮确实目视AA419–436的18页以及序言387–392的6页，均只是`D3_AA1903_ONLY`。历史作者版本1785与1786早印依旧**没有新增D3**（主V九项A1 0/9、A2 8/9、V008双侧仍未核），独立哲学证明0/7、原AA393–400微样本不变。**下一项直接进行原典→中文的实质性逐句校审**，优先核查否定/条件/跨页句界/四个脚注，尤其历史印p71.17初版无`nicht`、二版有`nicht`，和p80.07`Maxime/Materie`编辑差异；如发现汉译错误直接修改相应正文，别继续只写计划/空审计。PR38 Draft、未merge/Ready、严格禁止任何GitHub Actions/CI。
+
 ## 2026-11-01 最新断点｜已连译AA406.01–419.35，直接从AA419.36续上
 
 **本轮实际已提交三个新正文文件**：[AA408.28–412.25](../02-annotations/SECOND-SECTION-AA408-412-EXAMPLES-POPULARITY-PURE-PRACTICAL-METAPHYSICS-2026.md)（含AA410纯粹/应用道德学脚注和苏尔策脚注）、[AA412.26–416.28](../02-annotations/SECOND-SECTION-AA412-416-WILL-IMPERATIVE-SKILL-PRUDENCE-MORALITY-2026.md)（含AA413对行动产生关切/出于利益行动脚注、AA416审慎两义脚注）、[AA416.29–419.35](../02-annotations/SECOND-SECTION-AA416-419-PRUDENCE-HAPPINESS-CATEGORICAL-POSSIBILITY-2026.md)（含AA417`pragmatisch`脚注），形成[AA406–419完整四稿中文入口](../02-annotations/SECOND-SECTION-AA406-419-CONTIGUOUS-READING-INDEX-2026.md)。**不要再从AA408.28重译。** 真正未连译缺口**AA419.36–436.07**，从AA419.36“必须先天地研究定言命令”新句继续，先完成AA419–423，再依原句越过印页推进至AA436.07，与已存AA436.08–445.15拼接。初版1785印p30.21`die Wahrheit`与二版1786印p30.21`das Uebergewicht`必须分开译；AA412附近初版p36.10`Beyspiele, die denen adäquart waren`也是实质句法差异；AA413注脚初版`des Willens`与二版`eines zufällig bestimmbaren Willens`不能混；所有本批历史异文仅Orr数字D1，**没有新A1/A2原印图证**。主V九项A2 8/9、A1 0/9不变，独立哲学0/7。保留PR38 Draft，不合并，不创建/启用/触发/运行GitHub Actions或CI。
