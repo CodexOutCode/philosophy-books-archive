@@ -104,6 +104,8 @@
 
 | K69 | P1 | D59 第二类比客观事件与第二公设实际知觉锚点的非循环入门审计 | K40,K52,K55,K56,K57,K58,K65,K66,K67,K68 | d59-objective-event-actual-perception-anchoring-gates.md、d59-objective-event-actuality-ledger.csv、d59-objective-event-actuality-proof-gates-map.json、KCPR-128–129 | 一手 AA III169 明分经验真理形式条件；III172 拒绝仅以另一表象证明对象意义、III174 客观事件按规则置入可能经验；III170–175 客观相继的规则与梦境；III189–190 实际知觉锚点与依类比间接存在；Hutton2018/19官方OA全文：推论规范必然性不证个案因果假说真；I-THINK与T-DETERMINED分立 | IN_PROGRESS | R59-01–26、独立局部图19节点23边；本轮有限布尔枚举已执行；L59-RULE/HYP/ANCHOR/GLOBAL独立非循环许可OPEN，B1787原印内页0新图，无独立哲学盲审，Dicker2008/11仍摘要级 | D60围绕“我思”与已确定内在经验的许可及Bxxxix/B150/B156实据做非循环压力测试；不扩系统综述，不运行Actions/CI，保持Draft |
 
+| K70 | P1 | D60 我思与经验时间确定的差别、B150/B156/B157自我感发、B前言Bxxxix–xli作者修改与B275外物证明非循环性 | K39,K52,K55,K56,K57,K58,K59,K65,K66,K67,K68,K69 | d60-inner-time-self-affection-refutation-proof-gates.md、d60-inner-sense-temporal-determination-ledger.csv、d60-inner-time-externality-proof-gates-map.json、KCPR-130–132 | AA III119–124：形象综合/思维I-am/感性自我直观/时间确定四级分立；B156时间线≠已证实实际外物，外在变化时间测量是较强作者主张；AA III023同一B版提出B275“不能是我内直观”修订并区分持存者表象与持存表象；B277注1/2证前提限制 | IN_PROGRESS | R60-01–22，D60局部图16节点19边，历史B原印正文页图仍未目视；强内钟、感性材料、外感官现实性和时间确定的非循环许可证OPEN；无独立哲学盲审 | D61只核B156外在变化的时间参照与B292–294内在无持存直观之桥及强内钟可容许性；保持Draft、禁Actions/CI |
+
 ## 固定阶段终点
 
 本阶段目标是建立研究工作台和明确下一项原典核验任务；不宣称完成全书校勘、全书翻译或现代研究系统综述。遇到新问题时新增 TODO，不扩大已冻结批次。
