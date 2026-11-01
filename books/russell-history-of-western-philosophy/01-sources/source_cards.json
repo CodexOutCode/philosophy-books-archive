@@ -2882,6 +2882,15 @@
       "read_scope": "Malcolm Schofield ed., Tom Griffith trans., Plato: Laws, Cambridge Texts in the History of Political Thought (2016), official Cambridge appendix landing page for Appendix 'Variations from the Greek text of the Budé edition' pp471–475; only publisher-provided approximately 220-word Summary read, not actual appendix table. It describes Burnet's conservative OCT 1907, Bury Loeb 1926 following more conjectures including England 1921, Budé des Places/Diès more comprehensive variant apparatus; A Parisinus gr1807 and O Vaticanus gr1 cease to be independent after V746b8. No actual entry VI767e or XII948b displayed on official page.",
       "supports": "Methodological edition independence: Bury's English disagreement with Burnet may reflect Bury's text-critical editorial emendation, not necessarily a different ancient manuscript reading; publication strongly advises Budé/Schöpsdau/apparatus for individual loci; A and O witnesses cannot be blindly double counted after 746b8.",
       "does_not_support": "Cannot infer Cambridge appendix itself directly supports either of the two numerical variants; full text pp471–475 paywalled/not read. Cannot claim that its edition notes identify Ritter VI767e or XII948b details specifically: this comes solely from Lisi's variant table for VI767e."
+    },
+    {
+      "id": "S323",
+      "type": "Plato_Laws_VIII846b_c_Burnet_Greek_and_Bury_English_direct_full_locus_read",
+      "url": "https://plato.johnhboyer.com/Laws/book/8/",
+      "access": "PRIMARY_GREEK_BURNET_OLD_BURY_PARALLEL_TEXT_DIRECT_READ_LOCUS_VIII846A_846D_NO_MANUSCRIPT",
+      "read_scope": "2026-11-01 R02-X directly read Laws VIII845e–846d displayed Greek Burnet/OCT1907 and Bury1926 alongside official Horan English VIII846b–c: 846b unjust official decisions about damage use τῶν διπλασίων ὑπόδικος (answerable for double damages) and any willing party may bring official misconduct before common courts; 846c younger lawgivers can fill countless procedural details modelling prior laws until sufficiently detailed and then fixed. Independent passage within the SAME Plato Laws and Greek edition lineage, not another ancient manuscript.",
+      "supports": "An independent passage-level internal analogy for C. Ritter's conjectural emendation at VI767e: Laws VIII846b directly gives double damages for unjust ruling by official over injury. Both address unjust rulings by officials but VIII846b specifically concerns damages within fruit/property/official determinations whereas VI767e covers selected judges deliberately unjust verdict. VIII846c exemplifies law-detail supplementation then stabilization, not unlimited right to repeal mature code.",
+      "does_not_support": "Does not show Ritter actually cited VIII846b on original II404 (original page could not be read). Does not verify VI767e double as Plato authentic text; analogy alone not Greek codex support. Does not resolve XII948b Horan 3 vs Greek/Bury/Jowett 2. Does not independently attest a separate ancient Greek manuscript or full 2016 Cambridge variant appendix."
     }
   ]
 }

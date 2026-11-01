@@ -1,0 +1,116 @@
+{
+  "schema_version": "0.1",
+  "batch": "R02-X",
+  "date": "2026-11-01",
+  "source_cards_before": 322,
+  "source_cards_after": 323,
+  "new_source_ids": [
+    "S323"
+  ],
+  "r02_claims_before": 27,
+  "r02_claims_after": 27,
+  "new_claim_cards": 0,
+  "ritter_original_page_404_read": false,
+  "russell_first_print_verified": false,
+  "ancient_manuscript_checked": false,
+  "independent_review": false,
+  "github_actions_ci_used": false,
+  "targeted_reviews": [
+    {
+      "id": "R02D-C03",
+      "status": "provisional",
+      "source_ids": [
+        "S293",
+        "S319",
+        "S320",
+        "S321",
+        "S323"
+      ],
+      "finding": "VI767e half vs Ritter-double editorial conjecture has newly verified internally comparable but distinct VIII846b double-damages law. Does not prove Ritter's own reason."
+    },
+    {
+      "id": "R02C-C02",
+      "status": "provisional",
+      "source_ids": [
+        "S285",
+        "S293",
+        "S323"
+      ],
+      "finding": "VIII846b another positive judicial accountability: unjust property/damage assessment by magistrate liable double and can be taken to public courts; distinct from VI767e law guardian forum."
+    },
+    {
+      "id": "R02C-C01",
+      "status": "provisional",
+      "source_ids": [
+        "S293",
+        "S323"
+      ],
+      "finding": "VIII846c allows younger legislators to detail many procedural rules until adequately formulated and thereafter immutable; supports supplementation not free permanent repeal."
+    },
+    {
+      "id": "R02C-C04",
+      "status": "provisional",
+      "source_ids": [
+        "S319",
+        "S320",
+        "S322"
+      ],
+      "finding": "XII948b two vs three remains without item-specific critical apparatus; Ritter catalogue or parallel VIII846b cannot resolve an unrelated numeral."
+    },
+    {
+      "id": "R02D-C06",
+      "status": "provisional",
+      "source_ids": [
+        "S297",
+        "S287",
+        "S308",
+        "S323"
+      ],
+      "finding": "Additional redress vs magistrate through public courts does not solve NC corporate punishment or independent recusal."
+    },
+    {
+      "id": "R02-C06",
+      "status": "provisional",
+      "source_ids": [
+        "S11",
+        "S291",
+        "S293",
+        "S323"
+      ],
+      "finding": "Russell blanket no-supervision readings weakened by two separate official misconduct suit avenues; technical damages remain edition-sensitive."
+    }
+  ],
+  "scope_corrections": [
+    {
+      "id": "R02X-E01",
+      "finding": "Ritter1896 original catalogue and archive link located, but original volII404 text/page NOT read. Do not claim his stated reasons."
+    },
+    {
+      "id": "R02X-E02",
+      "finding": "VIII846b is internal comparandum for double damages, not an ancient independent manuscript nor proven Ritter motivation."
+    },
+    {
+      "id": "R02X-E03",
+      "finding": "VI767e intent/unjust selected judge in law guardians forum differs from VIII846b unjust magistrate damage decision before public courts."
+    },
+    {
+      "id": "R02X-E04",
+      "finding": "VIII846c younger successor lawmakers explicitly fill procedural details then fix; no inference of unlimited established legal repeal."
+    },
+    {
+      "id": "R02X-E05",
+      "finding": "XII948b Horan three vs Greek/Bury/Jowett two remains unresolved, regardless of success of VI internal analogy."
+    },
+    {
+      "id": "R02X-E06",
+      "finding": "Archive download/pdf/ocr links failed and do not count as direct read; no new source card for bibliography-only Ritter catalogue."
+    }
+  ],
+  "unresolved": [
+    "Ritter Platos Gesetze vII printed p404 actual German argument",
+    "Budé and other annotated ancient Greek readings for VI767e, XII948b",
+    "Horan 948b 3 official correction or textual explanation",
+    "Russell original 1945/1946 editions",
+    "special auditor tribunal independent recusal rights and external specialist review"
+  ]
+}

@@ -238,3 +238,13 @@ R02-W优先查有独立校勘注释的OCT/Diès希腊版对应两处；如果拿
 新[研究正文](02-annotations/R02-w-ritter-conjecture-and-specific-recusal.md)、[双轴矩阵](03-comparisons/R02W-TEXTUAL-RECUSAL-DECISION-MATRIX.md)、[异文进度](05-audit/R02W-VARIANT-STATUS-UPDATE.json)、[实际访问含PDF屏幕失败](05-audit/R02W-ACCESS-LOG.md)、[六旧卡六处勘误](05-audit/R02W-TARGETED-REVIEW.json)；TODO、SOURCE-REGISTER、机器来源卡已同步。**R02旧27张全provisional，source_cards 320→322**，不Ready不合并PR#41，不用GitHub Actions/CI，Russell首印/古稿/独立审稿仍缺。
 
 下一R02-X优先拿到Ritter卷II404的原书论证，验证他为何从half改double；同时争取Budé/Schöpsdau对XII948b是否有古稿三的校记，未找到就继续标未解，避免重复刷译本。
+
+## R02-X｜Ritter书源明确但页404不可访问；VIII846b独立法条直接提供double赔偿类比（2026-11-01）
+
+本批沿R02-W正向追Ritter《Platos Gesetze: Kommentar zum griechischen Text》(1896, Leipzig Teubner)原书第二部分第404页。Open Library实际列扫描标识**platosgesetzekom00plat**、约415页；HathiTrust/CiNii与1898 REG书评核书目。但archive.org原书details网页超时，原PDF无法用web读取，djvu.txt跳镜像后不可访问，container下载亦失败，**没有实际读到Ritter II404一字或页图**。不能将Lisi1999归Ritter校订记成Ritter本人原页实读，不能虚构作者动机。除非有新可访问馆藏来源，不要连续重复失败链接。
+
+真正的实证新材料：**Laws VIII846b**希腊文 **τῶν διπλασίων ὑπόδικος ἔστω τῷ βλαφθέντι**，直接规定赔偿裁定不公官员对受害者**双倍**责任，Bury/Horan VIII英译都作double；此与VI767e精选法官故意错判的“half/Burnet、double/Ritter校订”是**可比较的不同法庭和不同案件**。篇内对应可为校订双倍的语境合理性提供支持，但**未证Ritter是否如此推理，更不是独立古稿异文**。紧接**VIII846c**给年轻立法者依旧法补诉讼程序琐碎规范、待完备后永久固定，是先补缺后固定的第二条文本明确支持。为新实读原典段落建S323，**source_cards322→323，R02 27张研究候选全部provisional**。
+
+新增[论证正文](02-annotations/R02-x-ritter-internal-parallel-and-source-barriers.md)、[比较矩阵](03-comparisons/R02X-INTERNAL-DOUBLE-DAMAGES-MATRIX.md)、[来源失败账](05-audit/R02X-ACCESS-LOG.md)、[数字异文进度](05-audit/R02X-VARIANT-STATUS.json)、[六卡六条限缩](05-audit/R02X-TARGETED-REVIEW.json)；源总表/TODO同步。XII948b Greek/Bury/Jowett二 vs Horan三**未解决**；无原希腊抄本、Russell首印、独立学者审读；同一PR#41 Draft未合并、不运行或触发Actions/CI。
+
+**下一R02-Y**按证据门槛，只通过新的合法馆藏/扫描渠道尝试一次Ritter原II404；若还不通，转为专门检查VI767e和VIII846b罪名、法庭与赔偿额文本关系，避免“Ritter原稿全无新证却每回都开新来源卡”的循环。

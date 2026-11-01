@@ -1,0 +1,44 @@
+{
+  "schema_version": "0.1",
+  "batch": "R02-X",
+  "date": "2026-11-01",
+  "source_cards_before": 322,
+  "source_cards_after": 323,
+  "r02_claims_before": 27,
+  "r02_claims_after": 27,
+  "ritter_original_full_text_read": false,
+  "ritter_original_page404_image_read": false,
+  "independent_ancient_codex_read": false,
+  "independent_project_review": false,
+  "analyses": [
+    {
+      "id": "R02V-V02",
+      "locus": "VI767e",
+      "prior": "R02-W identified Lisi1999 attribution to Ritter (double) versus Burnet half",
+      "new_evidence": "Laws VIII846b Greek τῶν διπλασίων gives genuinely comparable double-damages rule in same dialogue; S323 direct locus read",
+      "inference_level": "RESEARCHER_INTERNAL_ANALOGY_NOT_RITTER_ATTESTED_REASON",
+      "current_status": "PARTIAL_EMENDATION_IDENTIFIED_PLUS_INTERNAL_ANALOGY_NO_ORIGINAL_RITTER_REASON",
+      "next_needed": "Ritter1896 original volume II print page404 and modern critical apparatus for VI767e"
+    },
+    {
+      "id": "R02V-V01",
+      "locus": "XII948b",
+      "prior": "Greek/Bury/Jowett two vs Horan three",
+      "new_evidence": "No primary critical edition with specific XII948b variant reading obtained; catalogues only",
+      "inference_level": "NO_NEW_TEXT_CRITICAL_RESOLUTION",
+      "current_status": "UNRESOLVED_TWO_VERSUS_THREE",
+      "next_needed": "Horan official corrected translation or Budé/Schöpsdau edition-specific 948b apparatus"
+    }
+  ],
+  "access_failures": [
+    "Internet Archive details page timeout",
+    "Internet Archive djvu.txt redirect inaccessible to web, container download also failed",
+    "archive.org direct PDF web access failed"
+  ],
+  "citations": {
+    "s323": "https://plato.johnhboyer.com/Laws/book/8/",
+    "ritter_catalog": "https://openlibrary.org/works/OL16065178W/Platos_Gesetze--Kommentar_zum_griechischen_Text",
+    "lsi_study": "S321"
+  },
+  "github_actions_ci_used": false
+}
