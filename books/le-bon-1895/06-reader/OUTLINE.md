@@ -7,7 +7,7 @@
 1. 先按以下 **1895 年原书的序言、导论、三卷十三章** 阅读，别拿研究批次 N 代替章节。章节/段号沿用 [CHAPTERS](../01-sources/CHAPTERS.md) 的 Gutenberg HTML 定位约定；每个 P 标记是**项目自建的 HTML p 序列**，非初版印刷页码。
 2. 每章表内“选段”是 [30 项当前批注](../02-annotations/annotations.json) **已入选的源段锚**，不是宣称全文已核阅；LB 可以跨章出现。
 3. 正式论证、反证与改判条件在 [N32 覆盖表](../03-comparisons/N32-CLOSING-COVERAGE.md)；句级结构见各条的句册。下列 PDF 是**历史可视化辅助**，不等于新书终稿，修订后以当前 JSON/主批注为准。
-4. 按原书顺序连续试读**九节**：[第一卷第一章·什么是心理群体](PILOT-00-CROWD-DEFINITION.md) → [第一卷第二章§1·冲动与道德双向](PILOT.md) → [同章§2·共有观察与纠错](PILOT-02-OBSERVATION.md) → [第一卷第三章·推理与影像](PILOT-03-REASON-IMAGES.md) → [第一卷第四章·政治信念与宗教形式](PILOT-04-RELIGIOUS-FORM.md) → [第二卷第一章·远近因、制度与教育](PILOT-05-REMOTE-CAUSES.md) → [第二卷第二章·词语、幻想、经验与理性](PILOT-06-IMMEDIATE-FACTORS.md) → [第二卷第三章·领袖、重复与威望](PILOT-07-LEADERS-PRESTIGE.md) → [第二卷第四章·持久信念、浮动意见与制度滞后](PILOT-08-FIXED-MOBILE-BELIEFS.md)。这是依原书次序编排的**九节原创中文连续精读**，不是全章逐句翻译，不重复N01–N32旧审读句数。
+4. 按原书顺序连续试读**十节**：[第一卷第一章·心理群体](PILOT-00-CROWD-DEFINITION.md) → [第一卷第二章§1·冲动与道德](PILOT.md) → [同章§2·证言与纠错](PILOT-02-OBSERVATION.md) → [第一卷第三章·推理与图像](PILOT-03-REASON-IMAGES.md) → [第一卷第四章·政治信念与宗教形式](PILOT-04-RELIGIOUS-FORM.md) → [第二卷第一章·远近因、制度与教育](PILOT-05-REMOTE-CAUSES.md) → [第二卷第二章·词语、幻想、经验与理性](PILOT-06-IMMEDIATE-FACTORS.md) → [第二卷第三章·领袖、重复与威望](PILOT-07-LEADERS-PRESTIGE.md) → [第二卷第四章·持久信念与浮动意见](PILOT-08-FIXED-MOBILE-BELIEFS.md) → [第三卷第一章·匿名、同质与异质群体分类](PILOT-09-GROUP-TAXONOMY.md)。上述十节为原创中文连贯精读解说，不是原书逐句翻译或N01–N32新增句数。
 
 ## 可连读的拟编排目录（章节顺序与源段）
 
