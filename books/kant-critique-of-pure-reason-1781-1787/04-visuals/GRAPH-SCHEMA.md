@@ -225,3 +225,10 @@ D53 256节点/330边，D54新增9节点/12边→**265节点/342边**。S-D54-01�
 - D57 local map: d57-empirical-criterion-outer-reference-map.json (10 nodes, 11 edges), distinct from D8/D55/D56/D56X.
 - A188–189/B231–232 principle-to-empirical-criterion edge stays QUALIFIES, not an automatic implication to token-object reality.
 - All relevant B1787 historical printed page images remain pending; text anchors refer to Academy transcription. Interpretive inference edges are OPEN and require independent scholarly review. No visual rendering or Actions/CI.
+
+ 
+## D58｜行动到现实性的五道门
+
+- d58-criterion-gates-argument-map.json = 独立局部15节点15边；不与主图D8、D55–D57等局部图混算，也未视觉渲染。
+- 边含义严格分离：P1规定持存原则；P2以**已具有客观资格的行动**经验判认现象实体；P3互惠连结；第二公设由实际知觉及类比联结许可间接现实性；B279逐案区分梦与现实。
+- A204–206原印页图已目视，B249–251未目视。解释性QUALIFIES、DEPENDS_ON、SUPPORTS不等于已证明演绎或外部审稿。
