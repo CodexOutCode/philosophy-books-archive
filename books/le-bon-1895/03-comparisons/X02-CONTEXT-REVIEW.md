@@ -57,3 +57,7 @@
 **第三轮的1895原版页坐标**：[X02初版页对齐文本的LB-11/16/25定位表](../01-sources/X02-1895-PAGE-LOCUS-RECHECK.md)。该证据是与1895印本关联的校订逐页转录，**不是图页已亲校**；因此不抢做N03异文。
 
 后续继续核读了 [Galton 1892 再版序言/人群比较章节与 Durkheim 1919 版方法论章节的交叉比较](X02-GALTON-DURKHEIM-CROSSREAD.md)，特别补上 Galton 自己对先天/后天能力证据不足的限定，以及他的模型假设。旧文三项判定不改，新增的是反面证据与版本分级；首印页图仍未实见。
+
+## 第五轮｜补入1892意大利犯罪学的反面历史框架
+
+新增 [X02-ITALIAN-CRIMINOLOGY-CONTEXT.md](X02-ITALIAN-CRIMINOLOGY-CONTEXT.md)：直接读Lombroso1892法文著作p.98–104可检索文字层对Sighele1891的具名介绍，再对照Bovo2018学术研究可视p.111–112，分别对LB-11的等级类比、LB-16的race强优先与LB-25的主观责任“零值”进行来源分层对读。**Lombroso介绍Sighele不等Sighele1891/1892原句已核；法律可减轻责任≠主观责任感为零。** 本轮不更改原三案主判断。
