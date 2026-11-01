@@ -4,7 +4,7 @@
 
 ## 如何使用这本读本
 
-1. 先按以下 **1895 年原书的序言、导论、三卷十二章** 阅读，别拿研究批次 N 代替章节。章节/段号沿用 [CHAPTERS](../01-sources/CHAPTERS.md) 的 Gutenberg HTML 定位约定；每个 P 标记是**项目自建的 HTML p 序列**，非初版印刷页码。
+1. 先按以下 **1895 年原书的序言、导论、三卷十三章** 阅读，别拿研究批次 N 代替章节。章节/段号沿用 [CHAPTERS](../01-sources/CHAPTERS.md) 的 Gutenberg HTML 定位约定；每个 P 标记是**项目自建的 HTML p 序列**，非初版印刷页码。
 2. 每章表内“选段”是 [30 项当前批注](../02-annotations/annotations.json) **已入选的源段锚**，不是宣称全文已核阅；LB 可以跨章出现。
 3. 正式论证、反证与改判条件在 [N32 覆盖表](../03-comparisons/N32-CLOSING-COVERAGE.md)；句级结构见各条的句册。下列 PDF 是**历史可视化辅助**，不等于新书终稿，修订后以当前 JSON/主批注为准。
 4. 先试读 [连续精读样稿 PILOT](PILOT.md)，再决定是否逐节扩写。
