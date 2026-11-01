@@ -1,5 +1,9 @@
 # 来源登记与证据范围
 
+## 2026-11-01 1903学院版原印新增24页实图｜序言AA387–392与第二部分AA419–436
+
+本轮用[公开1903学院版卷IV原印PDF](https://upload.wikimedia.org/wikipedia/commons/7/7e/Immanuel_Kant%27s_gesammelte_Schriften._Band_4_-_Grundlegung_zur_Metaphysik_der_Sitten.pdf)逐页**实际截图查看**序言纸印**AA387、388、389、390、391、392**（PDF零基5、6、7、8、9、10），以及第二部分**AA419–436**连续18页（PDF零基37–54）。**证据等级仅`D3_AA1903_ONLY`，不能据此说1785/1786 Hartknoch两版旧印的任一新增页已肉眼核准**；作者两版有关p71.17的`nicht`、p80.07的`Maxime`等仍[Orr版别数字D1](https://groundlaying.appspot.com/html/diffNotes.html)。[卷首序言完整中译](../02-annotations/PREFACE-AA387-392-CONTIGUOUS-CHINESE-2026.md)、[AA419–436原印与初二版分账研究记录](../05-audit/AA419-436-PRINTED-AA1903-EDITION-GRADE-CRITICAL-NEGATION-2026.md)、[全书译稿索引](../02-annotations/WORKING-FULL-TEXT-AA387-463-READING-INDEX-2026.md)。项目原9条V（1785侧D3 0/9，1786侧8/9）未更改。
+
 ## 2026-11-01 第三部分AA455–463原印图证与初二版原印数字D1分账
 
 直接[1903学院版公开原印PDF](https://upload.wikimedia.org/wikipedia/commons/7/7e/Immanuel_Kant%27s_gesammelte_Schriften._Band_4_-_Grundlegung_zur_Metaphysik_der_Sitten.pdf)截图**零基73–81**，纸面印页**455、456、457、458、459、460、461、462、463**确已目视；含459→460页的`Interesse`长脚注，以及462→463句末和**463`Schlußanmerkung`结语**。新三稿分别[AA454.20–458.35](../02-annotations/AA454-458-WICKED-WILL-FREEDOM-NATURE-BOUNDARY-CHINESE-2026.md)、[AA458.36–461.35](../02-annotations/AA458-461-INTEREST-PURE-REASON-EXPLANATION-LIMIT-CHINESE-2026.md)、[AA461.36–463.33](../02-annotations/AA461-463-FINAL-LIMIT-AND-CLOSING-NOTE-CHINESE-2026.md)。这**只为AA1903版本印页D3**，不作1785/1786 Hartknoch原印p112–128实图证，后者据[Orr作者两版分版数字记录#151–163](https://groundlaying.appspot.com/html/diffNotes.html)仍D1，分别登记[10个p112–121事件](THIRD-SECTION-AA454-461-EDITION-LOCI-2026.json)与[3个p127–128事件](THIRD-SECTION-AA461-463-CLOSING-EDITION-LOCI-2026.json)。特别不同层：1786增`d. i. Unabhängigkeit`是真的两版转录差异；1786v删`der nicht`、补`ein`或改`müßte`为后期编辑，不冒充1785–1786作者改版。
