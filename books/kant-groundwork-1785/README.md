@@ -1,5 +1,9 @@
 # 康德《道德形而上学奠基》原典研究
 
+## 2026-11-01 AA420/429原典反校交付
+
+[实际校订AA420脚注译文](02-annotations/SECOND-SECTION-AA419-421-CATEGORICAL-FORMULA-SYNTHETIC-2026.md)：将`das Wollen einer Handlung`明确译作**“意愿实行某项行动”**而非仅“这一行动”；[实际修订AA429公设脚注释义](02-annotations/SECOND-SECTION-AA427-430-HUMANITY-END-IN-ITSELF-POSULATE-2026.md)：记录`Diesen Satz`就近指向由第一人称自我表象推广到其他理性存在者的命题，其向客观原则的推论仍待证。新的[AA420/429详细原典—现代论文审计](05-audit/AA420-429-WOLLEN-AND-POSTULATE-SCOPE-AUDIT-2026.md)保存依据与反方。两处都已直接改正文，不是增加空计划；**独立哲学Review与早印双侧D3仍未通过**，PR38 Draft、禁Actions/CI。
+
 ## 2026-11-01 阶段性合并准备度（不是正式终译验收）
 
 [PR #38 合并准备度审计](05-audit/PR38-MERGE-READINESS-2026-11-01.md)已核 GitHub `clean`、205文件全部处于本项目目录、24篇连续候选正文、8份核心JSON可解析及重要导航链接，并修两处内部交叉引用。**工作台阶段性入main在仓库整合意义上有合理性，但旧章程Gate4独立审核缺失（0次提交审查），不能当作正式终译或已通过原典证明门的发布**。当前仍为 Draft、未合并；不运行Actions/CI。

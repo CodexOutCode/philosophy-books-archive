@@ -1,5 +1,10 @@
 # 唯一长期 TODO｜《道德形而上学奠基》
 
+## 2026-11-01 原典逐句校译｜AA420 `Wollen einer Handlung`与AA429 `Postulat`指称
+
+已经**直接修订两份正文文件**，并新建[原典句法及现代解释竞争审计](../05-audit/AA420-429-WOLLEN-AND-POSTULATE-SCOPE-AUDIT-2026.md)。AA420注脚此前误将“对行动的意愿”缩写成“这一行动”，现按`das Wollen einer Handlung`改为意愿对象；AA429注脚`Diesen Satz`实际标记紧贴“**其他每个理性者根据相同理性根据同样表象自己的存在**”，必须把主观到客观的普遍化桥作为公设指称重点，不能只把脚注抽离附在上一句“理性本性自身为目的”后。两项新审计均使用实际核到的AA德文与现代研究；**作者侧校阅而非独立Review**。1785原印D3 0/9、1786 8/9，哲学独审0/7均不变；PR#38保持Draft，禁Actions/CI。
+
+
 ## 2026-11-01 AA431真实精校｜`so wenig, wie`作用域纠错
 
 已实际修改[AA430–433连续中文稿](../02-annotations/SECOND-SECTION-AA430-433-UNIVERSAL-LEGISLATING-WILL-AUTONOMY-KINGDOM-2026.md)：1785初版印p71.17虽缺`nicht`，但整句由`so wenig, wie`否定比较支配，不能据局部词组译作“第二部分还能证明”。1786新增`nicht`仍是有待旧印双侧图证的D1异文，不推定其语法完全冗余。见[专题审计](../05-audit/AA431-432-SO-WENIG-WIE-NEGATION-SCOPE-REVIEW-2026.md)。**直接继续逐句校译**，优先AA420/421注脚、AA429、AA430、AA436与V008，不重做研究规划。原24稿连续候选覆盖、主V9原印状态A1 0/9/A2 8/9、七项独审0/7、PR38 Draft、禁Actions/CI均保持。
