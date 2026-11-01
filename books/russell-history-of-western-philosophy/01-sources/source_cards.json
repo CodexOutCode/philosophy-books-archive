@@ -2546,8 +2546,8 @@
       "type": "Plato_Laws_IV715_V739_Greek_English_digital_text",
       "url": "https://adfonteslibrary.org/plato-laws",
       "access": "DIRECT_PLATO_GREEK_AUTHOR_TEXT_AND_ENGLISH_READ_BOOK_IV_V_EXCERPTS",
-      "read_scope": "Directly read Laws IV 714a–715e including 715a–d public-common-good law, rich/strength/birth not sufficient office criteria, magistrates ministers/slaves of law; Laws V 739a–740a best/common property vs second-best actual founding settlements, family land. Modern classical text plus English rendering, not ancient manuscript or original 4th century BCE scroll. Athenian Stranger is separate dialogue speaker from Statesman Eleatic Stranger.",
-      "supports": "Direct philosophical contrast across two actual Plato dialogues and text-specific norms in 715d and 739a, against blanket claim that Platonic politics always puts rulers above any law or always recommends extreme communism.",
+      "read_scope": "Directly read Laws IV 714a–715e including 715a–d public-common-good law, rich/strength/birth not sufficient office criteria, magistrates ministers/slaves of law; Laws V 739a–740a best/common property vs second-best actual founding settlements, family land. Modern classical text plus English rendering, not ancient manuscript or original 4th century BCE scroll. Athenian Stranger is separate dialogue speaker from Statesman Eleatic Stranger. R02-W 2026-11-01 added directly read Greek Laws IX878e–879a via public digital Greek witnesses: συγγενῶν τοῦ δράσαντος μηδένα δικάζειν explicitly excludes offender's kin from judges in parent–child wounding cases, even if old enough. Same Plato author/text, not independent manuscript; no general recusal procedure inferred for XII948a.",
+      "supports": "Direct philosophical contrast across two actual Plato dialogues and text-specific norms in 715d and 739a, against blanket claim that Platonic politics always puts rulers above any law or always recommends extreme communism. R02-W Book IX879a positive case-specific kin exclusion from judging; not a blanket auditor-trial recusal.",
       "does_not_support": "Cannot conclude Plato became a liberal democrat, abolishes slavery or property restrictions, fully endorses modern separation of powers; no dated original autograph witnesses exist."
     },
     {
@@ -2864,6 +2864,24 @@
       "read_scope": "Direct reading of Benjamin Jowett English translation: Laws Book VI 767c–768b (especially 767e intentional unjust judge, damage half); Laws Book XII 947e–948b (fourth-class false-low-vote auditor prosecutor fine two). Second URL https://classics.mit.edu/Plato/laws.12.xii.html. Historical independent translator, NOT a different surviving ancient Greek text. No physical Jowett printed page inspected.",
       "supports": "Jowett VI767e reads half the injury, aligning with publicly displayed Greek τὸ ἥμισυ against Bury and Horan 'double damages'; Jowett XII948b reads two minae, aligning with extant Greek τετάρτου δὲ δύο and Bury against Horan three; judges can be sued for deliberate unjust judgment through law guardians, distinct from XII948a auditor tribunal.",
       "does_not_support": "Does not establish a real Greek-manuscript half/double or two/three variant; neither Horan nor Bury has been proven mistaken without text-critical apparatus. It does not establish an explicit recusal procedure for auditor trials. Cannot treat multiple digital sites using the same Greek base as independent ancient witnesses."
+    },
+    {
+      "id": "S321",
+      "type": "Lisi_1999_Gredos_Plato_Dialogos_VIII_Laws_I_VI_spanish_translation_editorial_variant_table_PDF_parsed_print_p160_read",
+      "url": "https://www.hermanosdearmas.es/wp-content/uploads/2017/12/platon-dialogos-08-leyes_-libros-I-VI.pdf",
+      "access": "EXTERNAL_PUBLIC_PDF_PARSED_TABLE_PRINT_PAGE160_AND_FOOTNOTE55_DIRECT_READ_PDF_WEB_SCREENSHOT_FAILED_400_SIZE22MB",
+      "read_scope": "Plato, Dialogos VIII. Leyes (Libros I–VI), introduction, translation and notes Francisco Lisi, Editorial Gredos/Biblioteca Clasica Gredos 265, 1999; actually read cover title, edition credits, and textual-variant table at printed page 160 under passage 767e6 plus footnote 55. The table records Burnet ἡμισύ and author's chosen διπλάσιον with attribution RITTER; footnote 55 C. Ritter, Platos Gesetze vol II p404. Screenshot requested at PDF index159 but web returned HTTP400 content too large 22MB; no printed page image visually validated. No claim to have read entire 500-page Spanish volume, Ritter original page, Budé apparatus, or manuscript witnesses.",
+      "supports": "Strong substantive evidence about genesis of Laws VI767e half/double discrepancy: scholar/editor Lisi explicitly juxtaposes Burnet's half with editorial conjecture double attributed to Ritter, rather than two independently verified ancient manuscript variants. Documented partial resolution: a named conjecture exists and Lisi translates it, without asserting Bury/Horan personally followed Ritter. Specific locus and bibliographic trail Ritter Gesetze II404.",
+      "does_not_support": "No original Ritter vol II page was directly seen; no independent Budé critical apparatus or ancient A/O/K manuscript was inspected. Does not settle whether any source Greek XII948b actually reads 'three' rather than 'two'. No full Spanish volume read nor PDF image screenshot success."
+    },
+    {
+      "id": "S322",
+      "type": "Schofield_Griffith_2016_Cambridge_Plato_Laws_appendix_official_publisher_summary_only_read",
+      "url": "https://www.cambridge.org/highereducation/books/plato-laws/D2172D76D06A50CEAE4E4368F9E00479/appendix/ECFFCBAEEBB117841E8B4EA068C53D6C",
+      "access": "OFFICIAL_CAMBRIDGE_PUBLISHER_APPENDIX_FREE_SUMMARY_ONLY_READ_FULL_APPENDIX_PP471_475_NOT_OPEN",
+      "read_scope": "Malcolm Schofield ed., Tom Griffith trans., Plato: Laws, Cambridge Texts in the History of Political Thought (2016), official Cambridge appendix landing page for Appendix 'Variations from the Greek text of the Budé edition' pp471–475; only publisher-provided approximately 220-word Summary read, not actual appendix table. It describes Burnet's conservative OCT 1907, Bury Loeb 1926 following more conjectures including England 1921, Budé des Places/Diès more comprehensive variant apparatus; A Parisinus gr1807 and O Vaticanus gr1 cease to be independent after V746b8. No actual entry VI767e or XII948b displayed on official page.",
+      "supports": "Methodological edition independence: Bury's English disagreement with Burnet may reflect Bury's text-critical editorial emendation, not necessarily a different ancient manuscript reading; publication strongly advises Budé/Schöpsdau/apparatus for individual loci; A and O witnesses cannot be blindly double counted after 746b8.",
+      "does_not_support": "Cannot infer Cambridge appendix itself directly supports either of the two numerical variants; full text pp471–475 paywalled/not read. Cannot claim that its edition notes identify Ritter VI767e or XII948b details specifically: this comes solely from Lisi's variant table for VI767e."
     }
   ]
 }

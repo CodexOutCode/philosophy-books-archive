@@ -1,0 +1,128 @@
+{
+  "schema_version": "0.1",
+  "batch": "R02-W",
+  "date": "2026-11-01",
+  "source_cards_before": 320,
+  "source_cards_after": 322,
+  "new_source_ids": [
+    "S321",
+    "S322"
+  ],
+  "r02_claims_before": 27,
+  "r02_claims_after": 27,
+  "new_claim_cards": 0,
+  "independent_review": false,
+  "ancient_manuscript_checked": false,
+  "russell_first_print_checked": false,
+  "pdf_screenshot_requested": true,
+  "pdf_screenshot_verified": false,
+  "github_actions_ci_used": false,
+  "targeted_reviews": [
+    {
+      "id": "R02D-C03",
+      "source_ids": [
+        "S293",
+        "S319",
+        "S320",
+        "S321"
+      ],
+      "status": "provisional",
+      "finding": "Lisi specific VI767e6 table attributes double to Ritter conjecture while Burnet half; English translator divergence alone does not establish manuscript variant, whereas XII948b still unresolved."
+    },
+    {
+      "id": "R02C-C02",
+      "source_ids": [
+        "S285",
+        "S293",
+        "S321",
+        "S322"
+      ],
+      "status": "provisional",
+      "finding": "Laws IX879a positive explicit disqualification of offender kin as judge for children wounding parents refutes blanket absence of recusal; no automatic transfer to XII948a."
+    },
+    {
+      "id": "R02C-C01",
+      "source_ids": [
+        "S287",
+        "S293",
+        "S321"
+      ],
+      "status": "provisional",
+      "finding": "Judicial damages under VI767e are editorially disputed half vs Ritter double; preserve accountability even while monetary size pending editorial review."
+    },
+    {
+      "id": "R02D-C06",
+      "source_ids": [
+        "S297",
+        "S287",
+        "S308",
+        "S310"
+      ],
+      "status": "provisional",
+      "finding": "XII948a office overlap and NC dual memberships remain procedural impartiality question, not now solved by IX879a specific relative bar."
+    },
+    {
+      "id": "R02C-C04",
+      "source_ids": [
+        "S293",
+        "S319",
+        "S320",
+        "S322"
+      ],
+      "status": "provisional",
+      "finding": "Cambridge publisher summary warns OCT/Bury/Bude editorial independence; A/O after V746b8 not independent, no direct locus details in summary."
+    },
+    {
+      "id": "R02-C06",
+      "source_ids": [
+        "S11",
+        "S291",
+        "S285",
+        "S293",
+        "S321"
+      ],
+      "status": "provisional",
+      "finding": "Russell identification/accountability challenge must take judicial kin bar and judge recourse seriously without assuming full independent judiciary."
+    }
+  ],
+  "scope_corrections": [
+    {
+      "id": "R02W-E01",
+      "prior": "R02-V",
+      "finding": "VI767e 'double' is positively linked via Lisi1999 p160 table to C. Ritter editorial conjecture (Gesetze II404), not merely unexplained translation divergence."
+    },
+    {
+      "id": "R02W-E02",
+      "prior": "R02-V",
+      "finding": "Do not promote Ritter conjecture to confirmed ancient manuscript variant or infer Bury/Horan directly derived from Ritter without personal sources."
+    },
+    {
+      "id": "R02W-E03",
+      "prior": "R02-V",
+      "finding": "IX879a proves kin exclusion in a specified parent-child injury trial; 'no recusal anywhere in Plato Laws' would be false, but auditor court XII948a remains unproven."
+    },
+    {
+      "id": "R02W-E04",
+      "prior": "R02-R",
+      "finding": "A/O major Laws Greek manuscripts not wholly independent after V746b8 per Cambridge summary; digital repetitions do not furnish independent witness."
+    },
+    {
+      "id": "R02W-E05",
+      "prior": "R02-V",
+      "finding": "S322 Cambridge appendix publicly read only Summary, not actual pp471–475 numerical variant entries."
+    },
+    {
+      "id": "R02W-E06",
+      "prior": "R02-V",
+      "finding": "XII948b Horan3 vs Greek/Bury/Jowett2 remains open without text-critical locus, despite VI767e substantial advance."
+    }
+  ],
+  "unresolved": [
+    "direct original Ritter Gesetze II p404",
+    "Budé or OCT specific critical apparatus at VI767e and XII948b",
+    "Horan 948b textual basis and official emendation",
+    "XII948a recusal and law guardian conflict rules",
+    "Russell1945/46 original printings",
+    "independent classical philologist review"
+  ]
+}

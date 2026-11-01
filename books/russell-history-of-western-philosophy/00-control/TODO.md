@@ -6,7 +6,7 @@
 |---|---|---|---|---|
 | R00 | P0 | 架构、底本政策、批判鉴赏协议、试验卡和脚本 | `review`（现有共享仓库 Draft PR #41，未合并/独审） | 维持罗素分书目录，正常审计和 main 验收 |
 | R01 | P0 | 1941 Barnes课程速记档案/史学形成链 | `in-progress`（A–Y共202张provisional卡；Z本轮查可开放课程页受限，**没有新的原始课堂页**，已依交接停止重复登记；R02-B转做直接希腊原典，不将R02卡计入R01） | 只有取得RA3 1832 Box16.81九册任一真实课稿页/1945第一印后恢复逐字校勘；不再以馆藏目录扩增R01卡 |
-| R02 | P0 | 双司法赔偿数字校勘（VI767e半/双倍，XII948b末级2/3米那）及诉讼法官问责 | `in-progress`（R02-V新增实读Jowett历史译本S320：VI767e Greek/Jowett损害额一半vs Bury/Horan两倍；XII948b Greek/Bury/Jowett2米那vs Horan3米那；Horan译者官网OCT一般说明及现行勘误未解决两处；VI767e法官故意错判可告守法官，VI768a不能直接套成XII948a回避规则。R02 27卡provisional、来源320） | R02-W优先获取真正带希腊校勘记的独立Laws VI767e/XII948b版本或Horan明确勘误；若仍不可得，核特殊法庭回避/被告权利并记录无法确认；保持Draft不合并不运行CI |
+| R02 | P0 | 文本校订与法官回避：VI767e Ritter具名twofold校订，XII948b二/三未决；IX879a亲属排除 | `in-progress`（R02-W查Lisi1999西译印p160表：Burnet ἡμισύ vs Ritter διπλάσιον、脚注Gesetze II404；Cambridge2016出版社附录摘要说明Burnet保守、Bury较多校订及古稿依赖关系；Greek/Bury IX879a子女伤父母案排除行为人亲属任法官。Lisi PDF截图400/22MB未成；S321/322各有真实范围，不是直接古代手稿；R02 27provisional、sources322） | R02-X优先看Ritter II404原始编辑论证及Budé或Schöpsdau原注，再核XII948b是否有确切改读/官方更新；保留审查官专庭回避待证；不Ready不合并不运行CI |
 | R03 | P0 | 康德：知识限度、先验综合判断、物自身 | `in-progress`（10张双原典定位/批判卡；非原印版或独审） | 1945第一印次、1781 A/1787 B原页及1785《奠基》细核、独立审读、远端 Draft PR |
 | R04 | P0 | 尼采：立场表述、反讽、政治归因与历史语境 | `review`（8张可追溯草稿，未独审） | 核1945印页、德文原印、KSA/KGW遗稿片段和政治接受史 |
 | R05 | P1 | 逻辑谱系：亚里士多德、斯多葛、经院至现代逻辑 | `in-progress`（R05-A8 + B6 + C8，仍为22张候选） | 继续中世纪拉丁原典、Frege1879符号页、Peano1889原印、Russell同期书信，并接R06 |

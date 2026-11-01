@@ -228,3 +228,13 @@ Horan本人Intro明确其全书利用Oxford Classical Text系列，但没有具�
 VI767c–e精选法官由官署提名及审核、公开审判，VI767e准许故意不公法官遭向守法官提出控告；VI768a一般公共案件双方同意三高级官员调查，**不等于**XII948a审查官腐败特殊审判庭已有独立法官回避权。新增[研究](02-annotations/R02-v-two-numerals-and-judge-remedies.md)、[矩阵](03-comparisons/R02V-JUDICIAL-MONEY-AND-ACCOUNTABILITY.md)、[数字异文JSON](05-audit/R02V-TEXTUAL-VARIANTS.json)、[访问审计](05-audit/R02V-ACCESS-LOG.md)、[六旧卡和六项纠错](05-audit/R02V-TARGETED-REVIEW.json)；TODO、来源总表同步。Russell1945/46原印、希腊古稿、外部审稿未完成。保持原Draft PR #41、不合并、不运行/触发Actions/CI。
 
 R02-W优先查有独立校勘注释的OCT/Diès希腊版对应两处；如果拿不到，不重复堆转载来源，改检审判庭正式回避、诉讼救济的被告/原告资格。
+
+## R02-W｜Ritter两倍校订具名溯源与IX879a特定法官回避（2026-11-01）
+
+最重要实质研究：新S321 Francisco Lisi 1999 Gredos《Diálogos VIII: Leyes I–VI》**印p160可解析编辑对照表**直接写VI767e6 **Burnet ἡμισύ** 与其采用 **διπλάσιον RITTER**，脚注55精确追到Ritter《Platos Gesetze》卷II p404。上批VI767e半/双争议不再只是译本理由未知：至少确实存在*具名编辑校订方案*，**不是**已核原古稿异文或已证明Bury/Horan直接来自Ritter。该PDF约22MB，web screenshot索引159按规则尝试失败HTTP400，故**无页图目视验收、仅PDF文字表真实实读**。S322 Cambridge Schofield/Griffith2016官方《Laws》附录仅**免费Summary**（不是全文pp471–475）：Burnet保守、Bury多现代改订、Budé有较全校记，古抄本A/O在5.746b8后失去完全独立；摘要不含两处数字具体表，因此仅作编辑方法背景。source_cards320→322，均严格标直接阅读范围。XII948b Greek/Bury/Jowett2 vs Horan3 **仍未解决**。
+
+新增真正独立的法律正面条款：**Laws IX879a** Greek **συγγενῶν τοῦ δράσαντος μηδένα δικάζειν**，子女伤父母案法官必须排除伤人者亲属（即使合资格年龄），证明柏拉图在明确领域认识到亲属利益冲突和案件排除。不可外推“XII948a腐败审查官特殊庭必有同样全体回避权”；前批局部未找到相应程序的记录不等于全书绝无回避。
+
+新[研究正文](02-annotations/R02-w-ritter-conjecture-and-specific-recusal.md)、[双轴矩阵](03-comparisons/R02W-TEXTUAL-RECUSAL-DECISION-MATRIX.md)、[异文进度](05-audit/R02W-VARIANT-STATUS-UPDATE.json)、[实际访问含PDF屏幕失败](05-audit/R02W-ACCESS-LOG.md)、[六旧卡六处勘误](05-audit/R02W-TARGETED-REVIEW.json)；TODO、SOURCE-REGISTER、机器来源卡已同步。**R02旧27张全provisional，source_cards 320→322**，不Ready不合并PR#41，不用GitHub Actions/CI，Russell首印/古稿/独立审稿仍缺。
+
+下一R02-X优先拿到Ritter卷II404的原书论证，验证他为何从half改double；同时争取Budé/Schöpsdau对XII948b是否有古稿三的校记，未找到就继续标未解，避免重复刷译本。

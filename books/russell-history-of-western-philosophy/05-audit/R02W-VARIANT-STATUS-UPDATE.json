@@ -1,0 +1,65 @@
+{
+  "schema_version": "0.1",
+  "batch": "R02-W",
+  "date": "2026-11-01",
+  "supersedes_or_amends": "05-audit/R02V-TEXTUAL-VARIANTS.json",
+  "historical_prior_file_preserved": true,
+  "external_independent_review": false,
+  "ancient_codex_visual_exam": false,
+  "critical_apparatus_full_read": false,
+  "results": [
+    {
+      "id": "R02V-V02",
+      "loc": "Plato Laws VI767e6",
+      "status": "PARTIALLY_RESOLVED_NAMED_SCHOLARLY_CONJECTURE_IDENTIFIED",
+      "greek_burnet": "ἡμισύ / τὸ ἥμισυ (half)",
+      "reading_other": "διπλάσιον (double)",
+      "who": "C. Ritter",
+      "proof": "Francisco Lisi 1999 Gredos Diálogos VIII printed p160 variant-table row 767e6, explicit annotation RITTER, footnote55 C. Ritter Platos Gesetze volII p404",
+      "witness_card_id": "S321",
+      "context_card_id": "S322",
+      "not_proven": [
+        "Ritter original p404 directly read",
+        "any ancient manuscript actually reads διπλάσιον",
+        "Bury/Horan independently consulted Ritter rather than another editor",
+        "which reading Plato himself wrote"
+      ],
+      "translation_policy": "preserve half (Burnet/Jowett) and double (Ritter editorial conjecture adopted by Lisi; Bury/Horan translate double); mark conjectural intervention"
+    },
+    {
+      "id": "R02V-V01",
+      "loc": "Plato Laws XII948b",
+      "status": "UNRESOLVED_TWO_VERSUS_THREE",
+      "greek_online": "τετάρτου δὲ δύο",
+      "prior_translation_witnesses": [
+        "Bury two",
+        "Jowett two",
+        "Horan three"
+      ],
+      "proof": "No new specific XII948b manuscript or emendation found in this batch; Cambridge appendix SUMMARY has no locus-specific entry",
+      "not_proven": [
+        "why Horan reads three",
+        "existence of ancient three reading",
+        "official Horan correction"
+      ],
+      "translation_policy": "base Greek two with parenthetic Horan three until actual apparatus"
+    }
+  ],
+  "judicial_conflict_case": {
+    "locus": "Laws IX879a",
+    "greek": "συγγενῶν τοῦ δράσαντος μηδένα δικάζειν",
+    "meaning": "no offender relatives may judge parent-child wounding case, even if age-qualified",
+    "source_ids": [
+      "S285"
+    ],
+    "status": "VERIFIED_DIRECT_DIGITAL_GREEK_AND_PUBLISHED_OLD_TRANSLATION",
+    "scope_limit": "not a general court-wide recusal statute for Laws XII948a; no independent ancient manuscript checked"
+  },
+  "pdf_access": {
+    "lisi_pdf_print_p160_parsed": true,
+    "web_screenshot_index159_attempted": true,
+    "web_screenshot_success": false,
+    "reason": "web 400 content too large approximately 22MB"
+  },
+  "next": "Seek original Ritter II404 and specific Greek manuscript apparatus; investigate categorical judge qualification rather than claiming universal recusal"
+}
