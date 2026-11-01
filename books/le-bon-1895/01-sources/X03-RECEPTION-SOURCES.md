@@ -1,5 +1,7 @@
 # X03｜勒庞思想接受史：一手位置、版本及实读程度
 
+> **第十轮新的一手馆刊目录和原作者印本**：[《Critica Sociale》1894官方文章档案](https://www.criticasociale.net/archivio-storico-articoli-it.php?anno=1894)现在可复现21期Sighele p326/Ferri p329、22期Sighele p344、23期Tarde/Venturi p361，均是**原刊目录/起页**而非可读原文。[Sighele1897《La delinquenza settaria》PDF](https://www.mori.bz.it/exmeislibris/Sighele%20-%20La%20delinquenza%20setteriai.pdf) 0起索引**193–194**原印**p190–191**已经截图实读作者对Ferri批评的回顾和静态/动态差别。[详见新增可核往返链](X03-1894-CRITICA-SOCIALE-PRIMARY-INDEX-1897-AUTHOR-RECALL.md)；不能将1897作者后出解释当1894信件原文。
+
 > **第九轮读到真正的Tarde具名争论**：[UQAM排版的1895《Essais et mélanges sociologiques》全文PDF](https://www.classiques.uqam.ca/classiques/tarde_gabriel/essais_melanges_sociologiques/essais_et_melanges.pdf)已目检0起页48/50/51/73/75/321–325，可直接核查**重刊1892论文赞许并批评Sighele**，以及**署1894年11月附录明言致Sighele并回应《Critica sociale》争论**。详细页码、原文逻辑和原刊尚缺见[第九轮专题](X03-TARDE-1892-1894-DIRECT-DEBATE-CROSSREAD.md)。以前“1892 Tarde论文只读目录、1894附录正文未读”是过去状态；**本轮仍未拿到1892初刊影页和1894 Sighele原回应**，不能静默将重刊标初刊实页。
 
 > **第八轮新增真实机构来源**：[ENAP官方2002年接收Tarde藏书及3,000册藏书介绍、1892年Tarde〈Les crimes des foules〉原刊书目、1895集所收1894署期附录及Ferri1884二版书目](X03-TARDE-ARCHIVE-1892-1894-FERRI-CHAIN.md)。这提高藏书来历与Tarde在1892—1894间公开讨论群体的年代可信度，**但没有独立读完Tarde1892文章、1894附录或Ferri1884第483–484原印**，不画无据具名引用/直接影响线。
