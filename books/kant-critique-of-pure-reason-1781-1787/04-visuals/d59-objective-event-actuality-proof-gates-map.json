@@ -1,0 +1,620 @@
+{
+  "schema_version": "0.1",
+  "status": "D59_AUTHOR_SIDE_DEPENDENCY_MAP_NO_HISTORIC_B_PRINT_OR_BLIND_REVIEW",
+  "note": "20 edges, 17 nodes. Distinguishes formal rules, hypotheses, actual perceptual anchors, global exteriority and token veridicality. Historical B print page images not viewed; no CI or graph rendering.",
+  "nodes": [
+    {
+      "id": "S59-FORM",
+      "kind": "TEXT_ANCHOR",
+      "label": "AA III169:8–16 formal conditions of empirical truth and objective representation",
+      "version": "B1787_AA_III_German_scholarly_transcription+researcher_diagnostics",
+      "anchors": [
+        "AA III169–175",
+        "AA III189–193",
+        "D59 §§1–6"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "T",
+      "rationale": "D59 objective representation versus token actuality. Scholarly transcription and Hutton OA fulltext; not original 1787 print facsimile or independent philosophy review.",
+      "source_refs": [
+        "KCPR-129"
+      ],
+      "revision_trigger": "D60 premises, semantic versus epistemic reading and noncircularity audit."
+    },
+    {
+      "id": "S59-EVENT",
+      "kind": "TEXT_ANCHOR",
+      "label": "AA III170–175 objective event needs nonarbitrary law-governed temporal connection",
+      "version": "B1787_AA_III_German_scholarly_transcription+researcher_diagnostics",
+      "anchors": [
+        "AA III169–175",
+        "AA III189–193",
+        "D59 §§1–6"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "T",
+      "rationale": "D59 objective representation versus token actuality. Scholarly transcription and Hutton OA fulltext; not original 1787 print facsimile or independent philosophy review.",
+      "source_refs": [
+        "KCPR-129"
+      ],
+      "revision_trigger": "D60 premises, semantic versus epistemic reading and noncircularity audit."
+    },
+    {
+      "id": "S59-POST",
+      "kind": "TEXT_ANCHOR",
+      "label": "AA III189–190 Second Postulate requires actual perception or analogies-linked perception",
+      "version": "B1787_AA_III_German_scholarly_transcription+researcher_diagnostics",
+      "anchors": [
+        "AA III169–175",
+        "AA III189–193",
+        "D59 §§1–6"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "T",
+      "rationale": "D59 objective representation versus token actuality. Scholarly transcription and Hutton OA fulltext; not original 1787 print facsimile or independent philosophy review.",
+      "source_refs": [
+        "KCPR-129"
+      ],
+      "revision_trigger": "D60 premises, semantic versus epistemic reading and noncircularity audit."
+    },
+    {
+      "id": "S59-IDEAL",
+      "kind": "TEXT_ANCHOR",
+      "label": "AA III191–193 inner determined time versus general external experience and token dream",
+      "version": "B1787_AA_III_German_scholarly_transcription+researcher_diagnostics",
+      "anchors": [
+        "AA III169–175",
+        "AA III189–193",
+        "D59 §§1–6"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "T",
+      "rationale": "D59 objective representation versus token actuality. Scholarly transcription and Hutton OA fulltext; not original 1787 print facsimile or independent philosophy review.",
+      "source_refs": [
+        "KCPR-129"
+      ],
+      "revision_trigger": "D60 premises, semantic versus epistemic reading and noncircularity audit."
+    },
+    {
+      "id": "P59-RULE",
+      "kind": "PREMISE",
+      "label": "L59-RULE: norm for objectively representing an event not mere subjective sequence",
+      "version": "B1787_AA_III_German_scholarly_transcription+researcher_diagnostics",
+      "anchors": [
+        "AA III169–175",
+        "AA III189–193",
+        "D59 §§1–6"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "I",
+      "rationale": "D59 objective representation versus token actuality. Scholarly transcription and Hutton OA fulltext; not original 1787 print facsimile or independent philosophy review.",
+      "source_refs": [
+        "KCPR-129"
+      ],
+      "revision_trigger": "D60 premises, semantic versus epistemic reading and noncircularity audit."
+    },
+    {
+      "id": "P59-HYP",
+      "kind": "PREMISE",
+      "label": "L59-HYP: empirical causal assumption must be independently warranted and revisable",
+      "version": "B1787_AA_III_German_scholarly_transcription+researcher_diagnostics",
+      "anchors": [
+        "AA III169–175",
+        "AA III189–193",
+        "D59 §§1–6"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "I",
+      "rationale": "D59 objective representation versus token actuality. Scholarly transcription and Hutton OA fulltext; not original 1787 print facsimile or independent philosophy review.",
+      "source_refs": [
+        "KCPR-128",
+        "KCPR-129"
+      ],
+      "revision_trigger": "D60 premises, semantic versus epistemic reading and noncircularity audit."
+    },
+    {
+      "id": "P59-ANCHOR",
+      "kind": "PREMISE",
+      "label": "L59-ANCHOR: conscious sensation plus actual perception linked by empirical law",
+      "version": "B1787_AA_III_German_scholarly_transcription+researcher_diagnostics",
+      "anchors": [
+        "AA III169–175",
+        "AA III189–193",
+        "D59 §§1–6"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "I",
+      "rationale": "D59 objective representation versus token actuality. Scholarly transcription and Hutton OA fulltext; not original 1787 print facsimile or independent philosophy review.",
+      "source_refs": [
+        "KCPR-129"
+      ],
+      "revision_trigger": "D60 premises, semantic versus epistemic reading and noncircularity audit."
+    },
+    {
+      "id": "P59-GLOBAL",
+      "kind": "PREMISE",
+      "label": "L59-GLOBAL: time-determined inner experience presupposes outer experience generally",
+      "version": "B1787_AA_III_German_scholarly_transcription+researcher_diagnostics",
+      "anchors": [
+        "AA III169–175",
+        "AA III189–193",
+        "D59 §§1–6"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "I",
+      "rationale": "D59 objective representation versus token actuality. Scholarly transcription and Hutton OA fulltext; not original 1787 print facsimile or independent philosophy review.",
+      "source_refs": [
+        "KCPR-129",
+        "KCPR-116"
+      ],
+      "revision_trigger": "D60 premises, semantic versus epistemic reading and noncircularity audit."
+    },
+    {
+      "id": "P59-TOKEN",
+      "kind": "PREMISE",
+      "label": "L59-TOKEN: each particular external-looking intuitive object requires special reality criteria",
+      "version": "B1787_AA_III_German_scholarly_transcription+researcher_diagnostics",
+      "anchors": [
+        "AA III169–175",
+        "AA III189–193",
+        "D59 §§1–6"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "I",
+      "rationale": "D59 objective representation versus token actuality. Scholarly transcription and Hutton OA fulltext; not original 1787 print facsimile or independent philosophy review.",
+      "source_refs": [
+        "KCPR-129"
+      ],
+      "revision_trigger": "D60 premises, semantic versus epistemic reading and noncircularity audit."
+    },
+    {
+      "id": "I59-HUTTON",
+      "kind": "INTERPRETATION",
+      "label": "Hutton 2019 epistemic normativity from hypothetical causal presuppositions",
+      "version": "B1787_AA_III_German_scholarly_transcription+researcher_diagnostics",
+      "anchors": [
+        "AA III169–175",
+        "AA III189–193",
+        "D59 §§1–6"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "I",
+      "rationale": "D59 objective representation versus token actuality. Scholarly transcription and Hutton OA fulltext; not original 1787 print facsimile or independent philosophy review.",
+      "source_refs": [
+        "KCPR-128"
+      ],
+      "revision_trigger": "D60 premises, semantic versus epistemic reading and noncircularity audit."
+    },
+    {
+      "id": "I59-WATT",
+      "kind": "INTERPRETATION",
+      "label": "Watt 2017 reading of Refutation as response to Second Postulate objection",
+      "version": "B1787_AA_III_German_scholarly_transcription+researcher_diagnostics",
+      "anchors": [
+        "AA III169–175",
+        "AA III189–193",
+        "D59 §§1–6"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "I",
+      "rationale": "D59 objective representation versus token actuality. Scholarly transcription and Hutton OA fulltext; not original 1787 print facsimile or independent philosophy review.",
+      "source_refs": [
+        "KCPR-111"
+      ],
+      "revision_trigger": "D60 premises, semantic versus epistemic reading and noncircularity audit."
+    },
+    {
+      "id": "C59-NORM",
+      "kind": "COUNTEREXAMPLE",
+      "label": "CM59-NORM: valid hypothetical reasoning with false belief is not token truth",
+      "version": "B1787_AA_III_German_scholarly_transcription+researcher_diagnostics",
+      "anchors": [
+        "AA III169–175",
+        "AA III189–193",
+        "D59 §§1–6"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "I",
+      "rationale": "D59 objective representation versus token actuality. Scholarly transcription and Hutton OA fulltext; not original 1787 print facsimile or independent philosophy review.",
+      "source_refs": [
+        "KCPR-128"
+      ],
+      "revision_trigger": "D60 premises, semantic versus epistemic reading and noncircularity audit."
+    },
+    {
+      "id": "C59-DREAM",
+      "kind": "COUNTEREXAMPLE",
+      "label": "CM59-DREAM: stable inner dream law not necessarily veridical outer event",
+      "version": "B1787_AA_III_German_scholarly_transcription+researcher_diagnostics",
+      "anchors": [
+        "AA III169–175",
+        "AA III189–193",
+        "D59 §§1–6"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "I",
+      "rationale": "D59 objective representation versus token actuality. Scholarly transcription and Hutton OA fulltext; not original 1787 print facsimile or independent philosophy review.",
+      "source_refs": [
+        "KCPR-129",
+        "KCPR-099"
+      ],
+      "revision_trigger": "D60 premises, semantic versus epistemic reading and noncircularity audit."
+    },
+    {
+      "id": "C59-BOOT",
+      "kind": "COUNTEREXAMPLE",
+      "label": "CM59-BOOTSTRAP: target existence used solely to authorize its own anchor",
+      "version": "B1787_AA_III_German_scholarly_transcription+researcher_diagnostics",
+      "anchors": [
+        "AA III169–175",
+        "AA III189–193",
+        "D59 §§1–6"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "I",
+      "rationale": "D59 objective representation versus token actuality. Scholarly transcription and Hutton OA fulltext; not original 1787 print facsimile or independent philosophy review.",
+      "source_refs": [
+        "KCPR-129"
+      ],
+      "revision_trigger": "D60 premises, semantic versus epistemic reading and noncircularity audit."
+    },
+    {
+      "id": "C59-THINK",
+      "kind": "COUNTEREXAMPLE",
+      "label": "CM59-THINK: bare I think can be granted without T-determined inner experience",
+      "version": "B1787_AA_III_German_scholarly_transcription+researcher_diagnostics",
+      "anchors": [
+        "AA III169–175",
+        "AA III189–193",
+        "D59 §§1–6"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "I",
+      "rationale": "D59 objective representation versus token actuality. Scholarly transcription and Hutton OA fulltext; not original 1787 print facsimile or independent philosophy review.",
+      "source_refs": [
+        "KCPR-129"
+      ],
+      "revision_trigger": "D60 premises, semantic versus epistemic reading and noncircularity audit."
+    },
+    {
+      "id": "Q59-ANCHOR",
+      "kind": "OPEN_QUESTION",
+      "label": "How to certify actual anchor and individual causal hypothesis without presupposing token x?",
+      "version": "B1787_AA_III_German_scholarly_transcription+researcher_diagnostics",
+      "anchors": [
+        "AA III169–175",
+        "AA III189–193",
+        "D59 §§1–6"
+      ],
+      "status": "open",
+      "evidence_type": "I",
+      "rationale": "D59 objective representation versus token actuality. Scholarly transcription and Hutton OA fulltext; not original 1787 print facsimile or independent philosophy review.",
+      "source_refs": [
+        "KCPR-129",
+        "KCPR-128"
+      ],
+      "revision_trigger": "D60 premises, semantic versus epistemic reading and noncircularity audit."
+    },
+    {
+      "id": "Q59-GLOBAL",
+      "kind": "OPEN_QUESTION",
+      "label": "Can B275 exclude inner clocks with a premise acceptable to a weak Cartesian sceptic?",
+      "version": "B1787_AA_III_German_scholarly_transcription+researcher_diagnostics",
+      "anchors": [
+        "AA III169–175",
+        "AA III189–193",
+        "D59 §§1–6"
+      ],
+      "status": "open",
+      "evidence_type": "I",
+      "rationale": "D59 objective representation versus token actuality. Scholarly transcription and Hutton OA fulltext; not original 1787 print facsimile or independent philosophy review.",
+      "source_refs": [
+        "KCPR-129",
+        "KCPR-116"
+      ],
+      "revision_trigger": "D60 premises, semantic versus epistemic reading and noncircularity audit."
+    }
+  ],
+  "edges": [
+    {
+      "id": "I-D59-E01",
+      "from": "S59-FORM",
+      "to": "P59-RULE",
+      "relation": "ANCHORED_IN",
+      "status": "open",
+      "version_scope": "B1787 primary scholarly transcription + Hutton2019 OA",
+      "anchor": "AA III169–175 / 189–193, Hutton EJP §§2–6, D59 memo",
+      "warrant": "AA III169 explicitly discusses formal truth conditions",
+      "alternatives": [
+        "Interpreting semantic condition as proof of object existence",
+        "Promoting subjective causal hypothesis to empirical law without evidence"
+      ],
+      "revision_trigger": "D60 independent premise-origin test"
+    },
+    {
+      "id": "I-D59-E02",
+      "from": "S59-EVENT",
+      "to": "P59-RULE",
+      "relation": "SUPPORTS",
+      "status": "open",
+      "version_scope": "B1787 primary scholarly transcription + Hutton2019 OA",
+      "anchor": "AA III169–175 / 189–193, Hutton EJP §§2–6, D59 memo",
+      "warrant": "AA III171–175 introduces necessary empirical succession rule",
+      "alternatives": [
+        "Interpreting semantic condition as proof of object existence",
+        "Promoting subjective causal hypothesis to empirical law without evidence"
+      ],
+      "revision_trigger": "D60 independent premise-origin test"
+    },
+    {
+      "id": "I-D59-E03",
+      "from": "S59-POST",
+      "to": "P59-ANCHOR",
+      "relation": "ANCHORED_IN",
+      "status": "open",
+      "version_scope": "B1787 primary scholarly transcription + Hutton2019 OA",
+      "anchor": "AA III169–175 / 189–193, Hutton EJP §§2–6, D59 memo",
+      "warrant": "B272–273 perception and analogies-linked actuality",
+      "alternatives": [
+        "Interpreting semantic condition as proof of object existence",
+        "Promoting subjective causal hypothesis to empirical law without evidence"
+      ],
+      "revision_trigger": "D60 independent premise-origin test"
+    },
+    {
+      "id": "I-D59-E04",
+      "from": "S59-IDEAL",
+      "to": "P59-GLOBAL",
+      "relation": "ANCHORED_IN",
+      "status": "open",
+      "version_scope": "B1787 primary scholarly transcription + Hutton2019 OA",
+      "anchor": "AA III169–175 / 189–193, Hutton EJP §§2–6, D59 memo",
+      "warrant": "B275 actual outer existence from determined inner experience",
+      "alternatives": [
+        "Interpreting semantic condition as proof of object existence",
+        "Promoting subjective causal hypothesis to empirical law without evidence"
+      ],
+      "revision_trigger": "D60 independent premise-origin test"
+    },
+    {
+      "id": "I-D59-E05",
+      "from": "S59-IDEAL",
+      "to": "P59-TOKEN",
+      "relation": "ANCHORED_IN",
+      "status": "open",
+      "version_scope": "B1787 primary scholarly transcription + Hutton2019 OA",
+      "anchor": "AA III169–175 / 189–193, Hutton EJP §§2–6, D59 memo",
+      "warrant": "B279 note3 expressly restricts token conclusions",
+      "alternatives": [
+        "Interpreting semantic condition as proof of object existence",
+        "Promoting subjective causal hypothesis to empirical law without evidence"
+      ],
+      "revision_trigger": "D60 independent premise-origin test"
+    },
+    {
+      "id": "I-D59-E06",
+      "from": "P59-RULE",
+      "to": "P59-HYP",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B1787 primary scholarly transcription + Hutton2019 OA",
+      "anchor": "AA III169–175 / 189–193, Hutton EJP §§2–6, D59 memo",
+      "warrant": "Formal objectivity norms do not select a correct empirical cause",
+      "alternatives": [
+        "Interpreting semantic condition as proof of object existence",
+        "Promoting subjective causal hypothesis to empirical law without evidence"
+      ],
+      "revision_trigger": "D60 independent premise-origin test"
+    },
+    {
+      "id": "I-D59-E07",
+      "from": "P59-HYP",
+      "to": "P59-ANCHOR",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B1787 primary scholarly transcription + Hutton2019 OA",
+      "anchor": "AA III169–175 / 189–193, Hutton EJP §§2–6, D59 memo",
+      "warrant": "Supported causal hypotheses cannot replace actual perceptual matter",
+      "alternatives": [
+        "Interpreting semantic condition as proof of object existence",
+        "Promoting subjective causal hypothesis to empirical law without evidence"
+      ],
+      "revision_trigger": "D60 independent premise-origin test"
+    },
+    {
+      "id": "I-D59-E08",
+      "from": "P59-ANCHOR",
+      "to": "Q59-ANCHOR",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B1787 primary scholarly transcription + Hutton2019 OA",
+      "anchor": "AA III169–175 / 189–193, Hutton EJP §§2–6, D59 memo",
+      "warrant": "Identifying anchor as actual requires a warrant not identical with target x",
+      "alternatives": [
+        "Interpreting semantic condition as proof of object existence",
+        "Promoting subjective causal hypothesis to empirical law without evidence"
+      ],
+      "revision_trigger": "D60 independent premise-origin test"
+    },
+    {
+      "id": "I-D59-E09",
+      "from": "P59-GLOBAL",
+      "to": "Q59-GLOBAL",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B1787 primary scholarly transcription + Hutton2019 OA",
+      "anchor": "AA III169–175 / 189–193, Hutton EJP §§2–6, D59 memo",
+      "warrant": "Sceptic may contest determined-inner-experience premise and exclusion of internal bearer",
+      "alternatives": [
+        "Interpreting semantic condition as proof of object existence",
+        "Promoting subjective causal hypothesis to empirical law without evidence"
+      ],
+      "revision_trigger": "D60 independent premise-origin test"
+    },
+    {
+      "id": "I-D59-E10",
+      "from": "P59-TOKEN",
+      "to": "Q59-ANCHOR",
+      "relation": "DEPENDS_ON",
+      "status": "open",
+      "version_scope": "B1787 primary scholarly transcription + Hutton2019 OA",
+      "anchor": "AA III169–175 / 189–193, Hutton EJP §§2–6, D59 memo",
+      "warrant": "A specific appearance reality decision must link to warranted actual experience",
+      "alternatives": [
+        "Interpreting semantic condition as proof of object existence",
+        "Promoting subjective causal hypothesis to empirical law without evidence"
+      ],
+      "revision_trigger": "D60 independent premise-origin test"
+    },
+    {
+      "id": "I-D59-E11",
+      "from": "I59-HUTTON",
+      "to": "P59-RULE",
+      "relation": "INTERPRETS",
+      "status": "open",
+      "version_scope": "B1787 primary scholarly transcription + Hutton2019 OA",
+      "anchor": "AA III169–175 / 189–193, Hutton EJP §§2–6, D59 memo",
+      "warrant": "Hutton reads necessity as epistemic/inferential normativity",
+      "alternatives": [
+        "Interpreting semantic condition as proof of object existence",
+        "Promoting subjective causal hypothesis to empirical law without evidence"
+      ],
+      "revision_trigger": "D60 independent premise-origin test"
+    },
+    {
+      "id": "I-D59-E12",
+      "from": "I59-HUTTON",
+      "to": "P59-HYP",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B1787 primary scholarly transcription + Hutton2019 OA",
+      "anchor": "AA III169–175 / 189–193, Hutton EJP §§2–6, D59 memo",
+      "warrant": "Specific causal assumptions may be false while the inference is normatively required",
+      "alternatives": [
+        "Interpreting semantic condition as proof of object existence",
+        "Promoting subjective causal hypothesis to empirical law without evidence"
+      ],
+      "revision_trigger": "D60 independent premise-origin test"
+    },
+    {
+      "id": "I-D59-E13",
+      "from": "I59-WATT",
+      "to": "P59-GLOBAL",
+      "relation": "INTERPRETS",
+      "status": "open",
+      "version_scope": "B1787 primary scholarly transcription + Hutton2019 OA",
+      "anchor": "AA III169–175 / 189–193, Hutton EJP §§2–6, D59 memo",
+      "warrant": "Refutation at the second postulate addresses challenge of indirect existence",
+      "alternatives": [
+        "Interpreting semantic condition as proof of object existence",
+        "Promoting subjective causal hypothesis to empirical law without evidence"
+      ],
+      "revision_trigger": "D60 independent premise-origin test"
+    },
+    {
+      "id": "I-D59-E14",
+      "from": "C59-NORM",
+      "to": "P59-HYP",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B1787 primary scholarly transcription + Hutton2019 OA",
+      "anchor": "AA III169–175 / 189–193, Hutton EJP §§2–6, D59 memo",
+      "warrant": "Conditional inferential validity not token veridicality",
+      "alternatives": [
+        "Interpreting semantic condition as proof of object existence",
+        "Promoting subjective causal hypothesis to empirical law without evidence"
+      ],
+      "revision_trigger": "D60 independent premise-origin test"
+    },
+    {
+      "id": "I-D59-E15",
+      "from": "C59-DREAM",
+      "to": "P59-TOKEN",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B1787 primary scholarly transcription + Hutton2019 OA",
+      "anchor": "AA III169–175 / 189–193, Hutton EJP §§2–6, D59 memo",
+      "warrant": "Dream ordering cannot alone establish a specific outer object",
+      "alternatives": [
+        "Interpreting semantic condition as proof of object existence",
+        "Promoting subjective causal hypothesis to empirical law without evidence"
+      ],
+      "revision_trigger": "D60 independent premise-origin test"
+    },
+    {
+      "id": "I-D59-E16",
+      "from": "C59-BOOT",
+      "to": "Q59-ANCHOR",
+      "relation": "SUPPORTS",
+      "status": "open",
+      "version_scope": "B1787 primary scholarly transcription + Hutton2019 OA",
+      "anchor": "AA III169–175 / 189–193, Hutton EJP §§2–6, D59 memo",
+      "warrant": "Self-certifying target x produces an explicit epistemic cycle",
+      "alternatives": [
+        "Interpreting semantic condition as proof of object existence",
+        "Promoting subjective causal hypothesis to empirical law without evidence"
+      ],
+      "revision_trigger": "D60 independent premise-origin test"
+    },
+    {
+      "id": "I-D59-E17",
+      "from": "C59-THINK",
+      "to": "Q59-GLOBAL",
+      "relation": "SUPPORTS",
+      "status": "open",
+      "version_scope": "B1787 primary scholarly transcription + Hutton2019 OA",
+      "anchor": "AA III169–175 / 189–193, Hutton EJP §§2–6, D59 memo",
+      "warrant": "I-think alone does not establish temporal self-determination",
+      "alternatives": [
+        "Interpreting semantic condition as proof of object existence",
+        "Promoting subjective causal hypothesis to empirical law without evidence"
+      ],
+      "revision_trigger": "D60 independent premise-origin test"
+    },
+    {
+      "id": "I-D59-E18",
+      "from": "P59-GLOBAL",
+      "to": "P59-ANCHOR",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B1787 primary scholarly transcription + Hutton2019 OA",
+      "anchor": "AA III169–175 / 189–193, Hutton EJP §§2–6, D59 memo",
+      "warrant": "General external-experience dependence is a possible anti-sceptical starting point but not token proof",
+      "alternatives": [
+        "Interpreting semantic condition as proof of object existence",
+        "Promoting subjective causal hypothesis to empirical law without evidence"
+      ],
+      "revision_trigger": "D60 independent premise-origin test"
+    },
+    {
+      "id": "I-D59-E19",
+      "from": "P59-RULE",
+      "to": "P59-TOKEN",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B1787 primary scholarly transcription + Hutton2019 OA",
+      "anchor": "AA III169–175 / 189–193, Hutton EJP §§2–6, D59 memo",
+      "warrant": "Objective representational content is distinct from target x actually existing",
+      "alternatives": [
+        "Interpreting semantic condition as proof of object existence",
+        "Promoting subjective causal hypothesis to empirical law without evidence"
+      ],
+      "revision_trigger": "D60 independent premise-origin test"
+    },
+    {
+      "id": "I-D59-E20",
+      "from": "P59-ANCHOR",
+      "to": "P59-TOKEN",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B1787 primary scholarly transcription + Hutton2019 OA",
+      "anchor": "AA III169–175 / 189–193, Hutton EJP §§2–6, D59 memo",
+      "warrant": "Actual lawful connection must still support a specific token identity",
+      "alternatives": [
+        "Interpreting semantic condition as proof of object existence",
+        "Promoting subjective causal hypothesis to empirical law without evidence"
+      ],
+      "revision_trigger": "D60 independent premise-origin test"
+    }
+  ]
+}
