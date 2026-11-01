@@ -87,7 +87,7 @@ def draw_pdf(path, items, rows, column):
                     c.setFont('STSong-Light', 9)
                     c.drawString(x, y, item['id'] + ' / ' + row['field'] + ' (续)')
                     y -= 18
-            y -= 12
+            y -= 8
     c.save()
     return pages, drawn
 
