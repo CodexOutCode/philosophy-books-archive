@@ -46,4 +46,6 @@ Reicher 1984 年两篇期刊文章的**摘要**能让我们确认现代研究把
 
 ## 2026-11-01 原典对读增量索引
 
+**第三轮前驱文献链**：[1892 Valbert当代书评、1893 Tarde具名引用Sighele、1898 Tarde公众论文连载位置](../01-sources/X03-SIGHELE-TARDE-EARLY-CHAIN.md)。请将1893与1898、1901区分：1893不能被标成回应1895 Le Bon；并记录Tarde 1901自序与ENAP关于1893期刊月份的差异。
+
 详见 [Tarde 2003数字化1989再版第12页、Freud 1921/1925德文数字版及Sighele归属审查](X03-FREUD-TARDE-PRIMARY-CROSSREAD.md)。补充区分“Freud直接点名Sighele为前驱”与“本项目已独立核验Sighele原作”的证据级别，后者仍为**否**；并记1922英译正文迁注脚的版次警告。既有三案例仍是有界结论，不替换历史主数据。
