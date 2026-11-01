@@ -15,7 +15,7 @@
 | S-C03 | Gabriel Tarde, **1893**, “Foules et Sectes au point de vue criminel”, *Revue des Deux Mondes*, 第120卷，**印页349–387** | [对应1893期刊文本转录](https://fr.wikisource.org/wiki/Foules_et_Sectes_au_point_de_vue_criminel)：读关于社会传播、二人关系、暗示、群体形成及附注；在分析连结如何由二人扩展为社团时**明确点名 Sighele**；注4另指向Sighele *La folla delinquente* | **Tarde→Sighele：确证的具名引证（Tarde 1893文本转录）**，不是“只由Freud 1921转述”；但Tarde读哪一版/是否全盘采纳未证。页图未本人目检 |
 | S-C04 | Gabriel Tarde, “Le public et la foule”, ***Revue de Paris* 1898年7月15日印页287–306、8月1日印页615–635** | [法国国家监狱行政学院 ENAP/Tarde专门书目](https://www.enap.justice.fr/histoire/gabriel-tarde-bibliographie)、[1901自序电子转录](https://classiques.uqam.ca/classiques/tarde_gabriel/opinion_et_la_foule/opinion_et_foule_avant_pr.html)及[1901结集所据1989再版电子本](https://classiques.uqam.ca/classiques/tarde_gabriel/opinion_et_la_foule/opinion_et_foule.pdf) | 1898**连载日期和印页来自权威书目，不是本次逐页实读1898刊本**；1901结集电子本确实在第12页点名Le Bon并反对“群众时代”；**1898相应句是否完全同字形仍未核** |
 
-**时间纠错**：Tarde 1901前言脚注把旧“群众”论文写作1893年12月发表于 *Revue des Deux Mondes*；ENAP书目及Wikisource期刊定位为**1893年11月15日**，第120卷349–387页。这一**月份分歧需保留，不将二者同时断定为精确初刊日**；本文优先报告已可确证的1893年、刊名、卷数、印页，若要确定当期日期须打开期刊原封面/目录。该1893文章并非1895 Le Bon 著作的回顾性批评。
+**时间纠错（已进一步解消日期冲突）**：Tarde 1901前言脚注把旧“群众”论文回忆为1893年12月；但[《Revue des Deux Mondes》1893年第120卷原刊目录转录](https://fr.wikisource.org/wiki/Revue_des_Deux_Mondes/1893)把此文印页349–387**明确排在“11月15日发行”下**，后面直到印页481才开始12月1日发行。另有[司法史文献数据库Criminocorpus](https://criminocorpus.org/fr/bibliographie/ouvrages/131023/)及ENAP独立书目将此文章明确列作**1893年11月15日**。因此在现有可见的原期目录与两条书目支持下，**首刊应记1893-11-15（高度可信，依据同期目录转录，尚未逐页目检目录图像）**；Tarde1901回忆的“12月”保留为**晚出作者自述与原期目录不一致**，不再把它说成两个日期同等未决。该1893文章仍不可能是对1895年Le Bon著作的回顾性批评。
 
 ## 2｜1892年的当代评论：“平均能力必下降”的反证当时就有人提出
 
@@ -48,4 +48,4 @@ Tarde的1893原刊转录在由少数人到多人群体的论证中，**直接提
 
 **真正增加的知识**不是“又出现一位名人”，而是把一条原先靠 Freud 的优先权评价支撑的模糊关系，拆成了**1892独立当代书评→1893 Tarde真实具名引证→1901 Tarde对Le Bon具名批评→1921 Freud自陈先行者**，同时把“早于”与“直接受到影响”严格分开。
 
-**自检**：4项新源有年代/标题/已读程度/具体页段，5条边有正证与不能推导。未读到Sighele1891首印和1892法译正文图页，未直接检查1898《Revue de Paris》原刊对应页，1893刊期月份还存在书目冲突；到此按证据限制停止，不无限找镜像。此研究没有更改旧N32结论，未外部独立审稿，未创建、启用、触发、重跑任何GitHub Actions/CI。
+**自检**：4项新源有年代/标题/已读程度/具体页段，5条边有正证与不能推导。未读到Sighele1891首印和1892法译正文图页，未直接检查1898《Revue de Paris》原刊对应页，1893刊期月份现凭同期目录转录与司法史书目暂定为11月15日；作者1901回忆的12月作为异文注记，封面图尚未实见；到此按证据限制停止，不无限找镜像。此研究没有更改旧N32结论，未外部独立审稿，未创建、启用、触发、重跑任何GitHub Actions/CI。
