@@ -1,0 +1,435 @@
+{
+  "schema_version": "0.1",
+  "status": "PARTIAL_D55_OCR_CROSSCHECK_NOT_VISUALLY_VERIFIED_OR_INDEPENDENTLY_AUDITED",
+  "note": "D55 local argument map. The IA 1787 scan record and scan-derived OCR locate B224 and B278–280, but no target interior page image has been visually inspected. Chignell 2010 and Watt 2017 accepted manuscript were read in full; Dicker 2011 remains abstract-only. This map is separate from the D8 pilot graph and does not change its node/edge count.",
+  "nodes": [
+    {
+      "id": "S-D55-01",
+      "kind": "SOURCE",
+      "label": "Internet Archive record for a complete 1787 B-edition digitization",
+      "version": "B1787",
+      "anchors": [
+        "bub_gb_qZEPAAAAQAAJ"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "E",
+      "rationale": "The record identifies the Riga 1787 edition and a full digitization; target interior images have not been visually inspected.",
+      "source_refs": [
+        "KCPR-112"
+      ],
+      "revision_trigger": "Directly display and inspect B224 and B278–279 page images."
+    },
+    {
+      "id": "S-D55-02",
+      "kind": "SOURCE",
+      "label": "Scan-derived OCR locates B224 and B266–280 page anchors",
+      "version": "B1787",
+      "anchors": [
+        "Internet Archive DjVu OCR"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "E",
+      "rationale": "Automated Fraktur OCR is a cross-check only and may contain recognition errors.",
+      "source_refs": [
+        "KCPR-113"
+      ],
+      "revision_trigger": "Compare OCR against the actual page images and Korpora/AA text."
+    },
+    {
+      "id": "T-D55-01",
+      "kind": "TEXT_ANCHOR",
+      "label": "B224 First Analogy includes the Quantum wording",
+      "version": "B1787",
+      "anchors": [
+        "B224",
+        "AA III162"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "T",
+      "rationale": "Korpora/AA provide the main textual basis; IA OCR independently locates the wording but does not supply visual page verification.",
+      "source_refs": [
+        "KCPR-093",
+        "KCPR-113"
+      ],
+      "revision_trigger": "Visually collate the B224 page image."
+    },
+    {
+      "id": "T-D55-02",
+      "kind": "TEXT_ANCHOR",
+      "label": "B278–279 note 3 distinguishes outer experience in general from each token outer-looking intuition",
+      "version": "B1787",
+      "anchors": [
+        "B278–279 note 3",
+        "Bxxxix–xli"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "T",
+      "rationale": "Korpora text and scan-derived OCR agree on the note's general-versus-particular distinction; image-level collation remains open.",
+      "source_refs": [
+        "KCPR-093",
+        "KCPR-113"
+      ],
+      "revision_trigger": "Visually inspect B278–279 and collate the exact note."
+    },
+    {
+      "id": "P-D55-01",
+      "kind": "PREMISE",
+      "label": "G55-O: outer experience in general is a condition of determinate inner experience",
+      "version": "B1787",
+      "anchors": [
+        "B275–278",
+        "Bxxxix–xli"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "T",
+      "rationale": "This is a general transcendental condition, not a guarantee that every apparent external object exists.",
+      "source_refs": [
+        "KCPR-093"
+      ],
+      "revision_trigger": "Audit the proof of the First Analogy and the Refutation separately."
+    },
+    {
+      "id": "P-D55-02",
+      "kind": "PREMISE",
+      "label": "G55-P: a particular outer-looking intuition must be classified case by case",
+      "version": "B1787",
+      "anchors": [
+        "Bxxxix–xli",
+        "B278–279 note 3"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "T",
+      "rationale": "Kant invokes special determinations and criteria of actual experience but does not give an infallible token-level algorithm in the note.",
+      "source_refs": [
+        "KCPR-093",
+        "KCPR-113"
+      ],
+      "revision_trigger": "Reconstruct the criteria without circularly presupposing the target object's actuality."
+    },
+    {
+      "id": "P-D55-03",
+      "kind": "PREMISE",
+      "label": "G55-I: an unperceived target may be actual if connected with actual perception according to the Analogies",
+      "version": "B1787",
+      "anchors": [
+        "B266",
+        "B272–273"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "T",
+      "rationale": "The target need not be immediately perceived, but its connection to an actual perception must be licensed; the plural Analogies wording must be preserved.",
+      "source_refs": [
+        "KCPR-093",
+        "KCPR-113"
+      ],
+      "revision_trigger": "Separate the roles of persistence, succession and coexistence in each indirect-existence inference."
+    },
+    {
+      "id": "P-D55-04",
+      "kind": "PREMISE",
+      "label": "P1 First Analogy: persistence is required for time-determination",
+      "version": "B1787",
+      "anchors": [
+        "B224",
+        "B275",
+        "B278 note 2"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "T",
+      "rationale": "The Refutation's time-reference premise is commonly linked to the First Analogy; the proof-dependency remains open.",
+      "source_refs": [
+        "KCPR-093",
+        "KCPR-113"
+      ],
+      "revision_trigger": "Check whether the First Analogy is independently established or relies on the Refutation."
+    },
+    {
+      "id": "P-D55-05",
+      "kind": "PREMISE",
+      "label": "P2 Second Analogy: causal law determines objective succession",
+      "version": "B1787",
+      "anchors": [
+        "B232–248",
+        "B272–273"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "T",
+      "rationale": "Causality is one experiential rule and must not be treated as the sole meaning of the plural Analogies.",
+      "source_refs": [
+        "KCPR-093"
+      ],
+      "revision_trigger": "Test causal readings against non-causal/material-dependence interpretations."
+    },
+    {
+      "id": "P-D55-06",
+      "kind": "PREMISE",
+      "label": "P3 Third Analogy: reciprocal interaction contributes to objective coexistence",
+      "version": "B1787",
+      "anchors": [
+        "B256–265",
+        "B272–273"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "T",
+      "rationale": "The principle governs coexistence and reciprocal community; arithmetic network consistency is not an empirical license.",
+      "source_refs": [
+        "KCPR-093"
+      ],
+      "revision_trigger": "Audit the empirical warrant for synchronization and coexistence."
+    },
+    {
+      "id": "I-D55-01",
+      "kind": "INTERPRETATION",
+      "label": "Chignell's full-text critique of causal reconstructions",
+      "version": "secondary",
+      "anchors": [
+        "Chignell 2010 §§II–V"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "I",
+      "rationale": "Bennett-like episodes, clock-like inner features, inner causation and contingent psychological premises pressure causal readings; this does not refute every non-causal reading.",
+      "source_refs": [
+        "KCPR-109"
+      ],
+      "revision_trigger": "Compare with the full Dicker reply and non-causal alternatives."
+    },
+    {
+      "id": "I-D55-02",
+      "kind": "INTERPRETATION",
+      "label": "Watt's B274 placement explanation and indirect-realist objection",
+      "version": "secondary",
+      "anchors": [
+        "Watt 2017 §§I–VI"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "I",
+      "rationale": "Watt distinguishes an objection against the Second Postulate's indirect-existence rules from an objection against the Analogies themselves.",
+      "source_refs": [
+        "KCPR-111"
+      ],
+      "revision_trigger": "Test Watt's reading against B274 and the First Analogy's proof."
+    },
+    {
+      "id": "O-D55-01",
+      "kind": "OBJECTION",
+      "label": "The operational criteria for distinguishing a particular real experience from imagination remain underspecified",
+      "version": "researcher",
+      "anchors": [
+        "B279 note 3",
+        "D55 §5"
+      ],
+      "status": "open",
+      "evidence_type": "I",
+      "rationale": "The text names special determinations and criteria of actual experience but does not provide a complete algorithm in the note.",
+      "source_refs": [
+        "KCPR-093",
+        "KCPR-113"
+      ],
+      "revision_trigger": "Reconstruct necessary and sufficient conditions from the wider system without circularity."
+    },
+    {
+      "id": "Q-D55-01",
+      "kind": "OPEN_QUESTION",
+      "label": "Can G55-O/P/I and P1/P2/P3 be joined in a non-circular proof architecture?",
+      "version": "researcher",
+      "anchors": [
+        "D55 §§2–5"
+      ],
+      "status": "open",
+      "evidence_type": "I",
+      "rationale": "The First Analogy's persistence principle is used in the Refutation; Watt's location argument blocks one circular reading but does not settle all dependencies.",
+      "source_refs": [
+        "KCPR-093",
+        "KCPR-109",
+        "KCPR-111"
+      ],
+      "revision_trigger": "Complete premise-by-premise dependency audit and independent blind review."
+    }
+  ],
+  "edges": [
+    {
+      "id": "I-D55-E01",
+      "from": "S-D55-02",
+      "to": "T-D55-01",
+      "relation": "SUPPORTS",
+      "status": "open",
+      "version_scope": "B1787_scan_OCR_crosscheck",
+      "anchor": "B224",
+      "warrant": "The OCR locates the Quantum wording in the scanned 1787 copy.",
+      "alternatives": [
+        "OCR is treated as a diplomatic transcription",
+        "OCR location is mistaken for page-image visual verification"
+      ],
+      "revision_trigger": "Inspect B224 image."
+    },
+    {
+      "id": "I-D55-E02",
+      "from": "S-D55-02",
+      "to": "T-D55-02",
+      "relation": "SUPPORTS",
+      "status": "open",
+      "version_scope": "B1787_scan_OCR_crosscheck",
+      "anchor": "B278–279 note 3",
+      "warrant": "The OCR locates the note and corroborates the general-versus-particular distinction.",
+      "alternatives": [
+        "OCR errors change a consequential reading",
+        "The page image is assumed to have been visually checked"
+      ],
+      "revision_trigger": "Inspect B278–279 images."
+    },
+    {
+      "id": "I-D55-E03",
+      "from": "T-D55-02",
+      "to": "P-D55-01",
+      "relation": "SUPPORTS",
+      "status": "open",
+      "version_scope": "B1787_primary_text",
+      "anchor": "B278–279 note 3",
+      "warrant": "The note states that outer experience in general is required for determinate self-consciousness.",
+      "alternatives": [
+        "The note is read as a token-level guarantee"
+      ],
+      "revision_trigger": "Read with B275–278 and Bxxxix–xli."
+    },
+    {
+      "id": "I-D55-E04",
+      "from": "T-D55-02",
+      "to": "P-D55-02",
+      "relation": "SUPPORTS",
+      "status": "open",
+      "version_scope": "B1787_primary_text",
+      "anchor": "B278–279 note 3",
+      "warrant": "The note explicitly denies that every outer-looking intuition includes the existence of its object and requires casewise comparison.",
+      "alternatives": [
+        "Every dream-object is treated as real because outer experience in general is necessary"
+      ],
+      "revision_trigger": "Compare with Bxxxix–xli."
+    },
+    {
+      "id": "I-D55-E05",
+      "from": "P-D55-01",
+      "to": "P-D55-02",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B1787_primary_text",
+      "anchor": "B278–279 note 3",
+      "warrant": "The general condition of outer experience supplies a background condition but does not decide each token object's actuality.",
+      "alternatives": [
+        "General outer experience entails every token object"
+      ],
+      "revision_trigger": "Specify the casewise empirical criteria."
+    },
+    {
+      "id": "I-D55-E06",
+      "from": "P-D55-03",
+      "to": "P-D55-02",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B1787_primary_text",
+      "anchor": "B272–273; B278–279",
+      "warrant": "Indirect actuality via an actual perception is a different task from classifying a particular dream or hallucination.",
+      "alternatives": [
+        "Any actual anchor perception verifies every represented target"
+      ],
+      "revision_trigger": "Keep G55-I and G55-P as separate inference tasks."
+    },
+    {
+      "id": "I-D55-E07",
+      "from": "P-D55-04",
+      "to": "P-D55-01",
+      "relation": "SUPPORTS",
+      "status": "open",
+      "version_scope": "B1787_primary_text",
+      "anchor": "B224; B275; B278 note 2",
+      "warrant": "Persistence is required for time-determination and is used in the Refutation's proof background.",
+      "alternatives": [
+        "The Refutation is used to prove P1 and P1 is then used to prove the Refutation"
+      ],
+      "revision_trigger": "Audit P1 independently."
+    },
+    {
+      "id": "I-D55-E08",
+      "from": "P-D55-05",
+      "to": "P-D55-03",
+      "relation": "DEPENDS_ON",
+      "status": "open",
+      "version_scope": "B1787_primary_text",
+      "anchor": "B232–248; B272–273",
+      "warrant": "Causal succession can license some indirect actuality judgments.",
+      "alternatives": [
+        "All indirect actuality is reduced to causality"
+      ],
+      "revision_trigger": "Check object-specific empirical laws."
+    },
+    {
+      "id": "I-D55-E09",
+      "from": "P-D55-06",
+      "to": "P-D55-03",
+      "relation": "DEPENDS_ON",
+      "status": "open",
+      "version_scope": "B1787_primary_text",
+      "anchor": "B256–265; B272–273",
+      "warrant": "Reciprocal interaction can license coexistence relations within experience.",
+      "alternatives": [
+        "Mathematical synchronization alone establishes coexistence"
+      ],
+      "revision_trigger": "Check the empirical interaction warrant."
+    },
+    {
+      "id": "I-D55-E10",
+      "from": "I-D55-01",
+      "to": "P-D55-03",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "secondary_interpretation",
+      "anchor": "Chignell 2010 §§II–V",
+      "warrant": "Chignell's critique pressures causal reconstructions and their contingent psychological premises.",
+      "alternatives": [
+        "Chignell's critique is treated as a refutation of all interpretations"
+      ],
+      "revision_trigger": "Compare with non-causal and material-dependence readings."
+    },
+    {
+      "id": "I-D55-E11",
+      "from": "I-D55-02",
+      "to": "Q-D55-01",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "secondary_interpretation",
+      "anchor": "Watt 2017 §§II–VI",
+      "warrant": "Watt blocks one circular explanation of B274 placement but leaves other proof-dependency questions open.",
+      "alternatives": [
+        "Watt's explanation is treated as a complete solution to all circularity"
+      ],
+      "revision_trigger": "Test P1's own proof-dependency."
+    },
+    {
+      "id": "I-D55-E12",
+      "from": "I-D55-01",
+      "to": "O-D55-01",
+      "relation": "SUPPORTS",
+      "status": "open",
+      "version_scope": "secondary_interpretation",
+      "anchor": "Chignell 2010 §§II–V",
+      "warrant": "The causal route's dependence on contingent psychological facts motivates a separate audit of the criteria used in particular experience judgments.",
+      "alternatives": [
+        "A causal-reading objection is generalized to every route"
+      ],
+      "revision_trigger": "Separate the empirical criteria issue from the causal proof issue."
+    },
+    {
+      "id": "I-D55-E13",
+      "from": "O-D55-01",
+      "to": "Q-D55-01",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "researcher_audit",
+      "anchor": "B279 note 3",
+      "warrant": "The underspecified casewise criteria are a central open condition for a non-circular architecture.",
+      "alternatives": [
+        "A complete algorithm is attributed to Kant without textual support"
+      ],
+      "revision_trigger": "Reconstruct the wider system's criteria."
+    }
+  ]
+}
