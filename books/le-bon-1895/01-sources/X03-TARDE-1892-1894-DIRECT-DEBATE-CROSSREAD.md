@@ -1,5 +1,7 @@
 # X03｜Tarde–Sighele 1892–1894明确争论：从仅见目录升级为实际重刊正文
 
+> **第十轮后续可查条目更新**：现已从[1894《Critica Sociale》原刊官方目录](X03-1894-CRITICA-SOCIALE-PRIMARY-INDEX-1897-AUTHOR-RECALL.md)锁定Sighele→Tarde**21期p326**、Ferri当期**p329**、Sighele答Ferri**22期p344**、Tarde和Venturi**23期p361**；并在**Sighele1897原印p190–191**可视核实作者回顾。下文的“1894意刊连具体起页未得”缺口已关闭，**真正未完成的是1894这些文章正文、和Tarde1895结集对应的逐字异文**；不应把原刊目录升格为原篇正文已读。
+
 > **第九轮实质原文交付（2026-11-02）**。关键新增不是“发现这两人同时研究群体”，而是读到 **Gabriel Tarde 1895 年《Essais et mélanges sociologiques》公开重刊本**中对**1892《Les crimes des foules》**和**1894年11月《Psychologie des foules》回复**的**具名争议原句**。本项目直接对照PDF文字层及0起页 **48、50、51、73、75、321、322、323、324、325** 的可视图（部分关键页），但**不是1892期刊原影或1894《Critica sociale》原刊**；1895重刊有否文字修订仍待对校。原文和直接引文不当现代群体科学事实。
 
 ## 一｜严格的馆藏来源分级
