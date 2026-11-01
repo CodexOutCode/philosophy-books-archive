@@ -1,0 +1,63 @@
+{
+  "nodes": [
+    {
+      "id": "LB",
+      "label": "Le Bon 1895 transcription",
+      "status": "names Guillot, no title/page"
+    },
+    {
+      "id": "G01",
+      "label": "Guillot 1890 book",
+      "status": "1890 title previously visually recorded; actual printed p312 facsimile visually verified 2026-11-02 for 6 rows, accused denominator and explicit citation of tableau XIX; p315 seen"
+    },
+    {
+      "id": "G02",
+      "label": "Dupuy 1890 pp456-457",
+      "status": "two page images inspected"
+    },
+    {
+      "id": "G03",
+      "label": "Reville 1890 pp520-527",
+      "status": "catalog candidate; not read"
+    },
+    {
+      "id": "TABLE",
+      "label": "cited tableau XIX (report identity unverified)",
+      "status": "Guillot p312 directly names 'dernière statistique (tableau XIX)'; original official report title, printed table, date/year and identity still NOT verified"
+    }
+  ],
+  "edges": [
+    {
+      "from": "LB",
+      "to": "G01",
+      "type": "candidate_not_established",
+      "evidence": "LB only names author; no work identified"
+    },
+    {
+      "from": "G02",
+      "to": "G01",
+      "type": "explicit_named_book",
+      "evidence": "Dupuy p456 names book"
+    },
+    {
+      "from": "G02",
+      "to": "G03",
+      "type": "explicit_report_of_review",
+      "evidence": "Dupuy p456 names Reville/Revue bleue; catalog supplies pages"
+    },
+    {
+      "from": "G01",
+      "to": "TABLE",
+      "type": "explicit_table_reference_on_original_p312",
+      "evidence": "2026-11-02 original Gallica-sourced facsimile PDF 0-based p5, printed p312; only explicit textual citation verified, not table identity or original stats"
+    }
+  ],
+  "provenance": {
+    "audit_date": "2026-11-02",
+    "original_source_network": "SOURCE-NETWORK.json",
+    "new_primary_audit": "F-GUILLOT-PRINT-P312-VISUAL-AUDIT-20261102.md",
+    "verification": "Gallica facsimile chapter PDF 0-based page 5 = actual printed page 312",
+    "facsimile_url": "https://enfantsenjustice.fr/IMG/pdf/les_enfants_et_la_prison_a_paris_a_guillot_1889_-2.pdf#page=6",
+    "warning": "Only an explicit citation of a tableau XIX is witnessed; official tableau XIX itself, report year, data lineage and Reville full article remain unverified. Historical network not overwritten."
+  }
+}
