@@ -1,5 +1,9 @@
 # 验收与修订日志
 
+## 2026-11-01 工作译稿覆盖验收｜AA387–463全段候选、24份稿件与印本证据隔离
+
+**已实际提交**序言[AA387.01–392.28六页原创中文工作稿](../02-annotations/PREFACE-AA387-392-CONTIGUOUS-CHINESE-2026.md)，及第二部分中段**AA419.36–436.07六份连续原创中文工作稿**：[整段十四稿索引](../02-annotations/SECOND-SECTION-AA406-445-FULL-CONTIGUOUS-READING-INDEX-2026.md)。合并原先的第一、二、三部分连续译稿后，[**AA387.01–463.33完整工作译文入口**](../02-annotations/WORKING-FULL-TEXT-AA387-463-READING-INDEX-2026.md)实际可依页行浏览序言1+第一部分4+第二部分14+第三部分5=24份。**原典图证确实目视**1903 AA卷IV纸印387–392六页（PDF零基5–10）、419–436十八页（PDF零基37–54），严格只赋`D3_AA1903_ONLY`；历史1785/1786原印新增目视0，原V主九条1785 D3 0/9、1786 D3 8/9不变。**新增重要未决**：早印p71.17 A1无`nicht`、A2有`nicht`（D1）；旧印p80.07初二版`Maxime`、AA后期编辑`Materie`。已修正AA426结束行应该是.30、下一页AA427.01的错误接缝说明。**只验收“候选译文覆盖”**，未进行全书逐句A/B校定、独立哲学0/7无新通过、原AA393–400试验分母不变。本批未启动GitHub Actions/CI，PR38保持Draft、不合并。
+
 ## 2026-11-01 AA408–419真实译文增量验收｜三份正文及四份连续索引
 
 实物文件：[408.28–412.25连续中译](../02-annotations/SECOND-SECTION-AA408-412-EXAMPLES-POPULARITY-PURE-PRACTICAL-METAPHYSICS-2026.md)、[412.26–416.28连续中译](../02-annotations/SECOND-SECTION-AA412-416-WILL-IMPERATIVE-SKILL-PRUDENCE-MORALITY-2026.md)、[416.29–419.35连续中译](../02-annotations/SECOND-SECTION-AA416-419-PRUDENCE-HAPPINESS-CATEGORICAL-POSSIBILITY-2026.md)和[第二部分406–419四稿总入口](../02-annotations/SECOND-SECTION-AA406-419-CONTIGUOUS-READING-INDEX-2026.md)。译文均为候选而非正式出版定稿，AA410纯粹/应用与苏尔策双脚注、AA413`Interesse`长脚注、AA416`Klugheit`、AA417`pragmatisch`脚注均保留。只据Korpora AA德文数字和Orr初二版数字对照，早期两版原印**无新增D3**；主V001–009九项、1785侧D3 0/9与1786侧8/9、独立哲学0/7与原AA393–400试验分母不变。静态/远端检查不触发Github Actions/CI；PR38保持Draft且不合并。
