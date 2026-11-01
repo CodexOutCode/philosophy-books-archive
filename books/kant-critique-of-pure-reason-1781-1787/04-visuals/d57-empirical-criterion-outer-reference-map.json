@@ -1,0 +1,348 @@
+{
+  "schema_version": "0.1",
+  "status": "D57_BOUNDED_PRIMARY_TRANSCRIPTION_NOT_FACSIMILE_OR_INDEPENDENTLY_REVIEWED",
+  "note": "Local graph separate from pilot D8, D55 and D56, not merged or rendered; source_refs are unique register IDs. Interpreted edges do not certify proof validity.",
+  "nodes": [
+    {
+      "id": "S57-A",
+      "kind": "TEXT_ANCHOR",
+      "label": "A188–189: persistence principle then empirical criterion deferred",
+      "version": "A",
+      "anchors": [
+        "A188–189",
+        "AA IV128"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "T",
+      "rationale": "D57 Academy German transcription-based bounded audit; historical original print images and independent content review remain pending.",
+      "source_refs": [
+        "KCPR-124"
+      ],
+      "revision_trigger": "D58 empirical criteria and proof dependency adjudication."
+    },
+    {
+      "id": "S57-B",
+      "kind": "TEXT_ANCHOR",
+      "label": "B231–232: empirical criterion of persistence and substantiality postponed",
+      "version": "B",
+      "anchors": [
+        "B231–232",
+        "AA III166"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "T",
+      "rationale": "D57 Academy German transcription-based bounded audit; historical original print images and independent content review remain pending.",
+      "source_refs": [
+        "KCPR-123"
+      ],
+      "revision_trigger": "D58 empirical criteria and proof dependency adjudication."
+    },
+    {
+      "id": "R57-P1",
+      "kind": "PREMISE",
+      "label": "The First Analogy provides a necessary persistence principle for objective temporal experience",
+      "version": "A+B",
+      "anchors": [
+        "A182–189",
+        "B224–232"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "I",
+      "rationale": "D57 Academy German transcription-based bounded audit; historical original print images and independent content review remain pending.",
+      "source_refs": [
+        "KCPR-123",
+        "KCPR-124"
+      ],
+      "revision_trigger": "D58 empirical criteria and proof dependency adjudication."
+    },
+    {
+      "id": "Q57-ID",
+      "kind": "OPEN_QUESTION",
+      "label": "Which particular empirical object satisfies the persistence criterion?",
+      "version": "researcher",
+      "anchors": [
+        "D57 §2",
+        "B231–232"
+      ],
+      "status": "open",
+      "evidence_type": "I",
+      "rationale": "D57 Academy German transcription-based bounded audit; historical original print images and independent content review remain pending.",
+      "source_refs": [
+        "KCPR-123",
+        "KCPR-124"
+      ],
+      "revision_trigger": "D58 empirical criteria and proof dependency adjudication."
+    },
+    {
+      "id": "R57-1783",
+      "kind": "TEXT_ANCHOR",
+      "label": "1783 Prolegomena §§47–49 distinguish pure I from empirical persistence and spatial appearances from things in themselves",
+      "version": "secondary_primary",
+      "anchors": [
+        "AA IV334–337"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "T",
+      "rationale": "D57 Academy German transcription-based bounded audit; historical original print images and independent content review remain pending.",
+      "source_refs": [
+        "KCPR-125"
+      ],
+      "revision_trigger": "D58 empirical criteria and proof dependency adjudication."
+    },
+    {
+      "id": "Q57-BRIDGE",
+      "kind": "OPEN_QUESTION",
+      "label": "Does G57-TIME justify a numerically identical bearer and actual outer spatial reference?",
+      "version": "researcher",
+      "anchors": [
+        "D57 §4"
+      ],
+      "status": "open",
+      "evidence_type": "I",
+      "rationale": "D57 Academy German transcription-based bounded audit; historical original print images and independent content review remain pending.",
+      "source_refs": [
+        "KCPR-123",
+        "KCPR-076"
+      ],
+      "revision_trigger": "D58 empirical criteria and proof dependency adjudication."
+    },
+    {
+      "id": "O57-CLOCK",
+      "kind": "OBJECTION",
+      "label": "A strong objective internal clock would challenge the exhaustiveness of B275 inner exclusion if admissible",
+      "version": "researcher",
+      "anchors": [
+        "B275–278",
+        "D57 §3"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "I",
+      "rationale": "D57 Academy German transcription-based bounded audit; historical original print images and independent content review remain pending.",
+      "source_refs": [
+        "KCPR-123"
+      ],
+      "revision_trigger": "D58 empirical criteria and proof dependency adjudication."
+    },
+    {
+      "id": "Q57-EXH",
+      "kind": "OPEN_QUESTION",
+      "label": "B275 separately needs an exhaustive warrant for excluding empirical inner clocks",
+      "version": "researcher",
+      "anchors": [
+        "B275–278",
+        "D57 §3"
+      ],
+      "status": "open",
+      "evidence_type": "I",
+      "rationale": "D57 Academy German transcription-based bounded audit; historical original print images and independent content review remain pending.",
+      "source_refs": [
+        "KCPR-123",
+        "KCPR-125"
+      ],
+      "revision_trigger": "D58 empirical criteria and proof dependency adjudication."
+    },
+    {
+      "id": "P57-OUT",
+      "kind": "PREMISE",
+      "label": "Empirically outside is a spatial appearance, not a spatial thing-in-itself",
+      "version": "A+B",
+      "anchors": [
+        "1783 Prolegomena §49",
+        "B275"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "I",
+      "rationale": "D57 Academy German transcription-based bounded audit; historical original print images and independent content review remain pending.",
+      "source_refs": [
+        "KCPR-125",
+        "KCPR-123"
+      ],
+      "revision_trigger": "D58 empirical criteria and proof dependency adjudication."
+    },
+    {
+      "id": "Q57-TRUTH",
+      "kind": "OPEN_QUESTION",
+      "label": "A general external-content origin is not a token-specific dream/waking veridicality test",
+      "version": "researcher",
+      "anchors": [
+        "B278–279 note3",
+        "1783 §49"
+      ],
+      "status": "open",
+      "evidence_type": "I",
+      "rationale": "D57 Academy German transcription-based bounded audit; historical original print images and independent content review remain pending.",
+      "source_refs": [
+        "KCPR-123",
+        "KCPR-125"
+      ],
+      "revision_trigger": "D58 empirical criteria and proof dependency adjudication."
+    }
+  ],
+  "edges": [
+    {
+      "id": "I-D57-E01",
+      "from": "S57-A",
+      "to": "Q57-ID",
+      "relation": "SUPPORTS",
+      "status": "open",
+      "version_scope": "A1781_B1787_Prolegomena1783_primary_transcriptions_researcher_gates",
+      "anchor": "A188–189/B231–232; B275–279; Prolegomena §§47–49",
+      "warrant": "A version explicitly postpones empirical identification criterion",
+      "alternatives": [
+        "Treat prior conditional as full external-object proof",
+        "Collapse empirical and noumenal spatial reality"
+      ],
+      "revision_trigger": "D58 empirical criterion resolution and independent review."
+    },
+    {
+      "id": "I-D57-E02",
+      "from": "S57-B",
+      "to": "Q57-ID",
+      "relation": "SUPPORTS",
+      "status": "open",
+      "version_scope": "A1781_B1787_Prolegomena1783_primary_transcriptions_researcher_gates",
+      "anchor": "A188–189/B231–232; B275–279; Prolegomena §§47–49",
+      "warrant": "B version explicitly postpones empirical identification criterion",
+      "alternatives": [
+        "Treat prior conditional as full external-object proof",
+        "Collapse empirical and noumenal spatial reality"
+      ],
+      "revision_trigger": "D58 empirical criterion resolution and independent review."
+    },
+    {
+      "id": "I-D57-E03",
+      "from": "R57-P1",
+      "to": "Q57-ID",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "A1781_B1787_Prolegomena1783_primary_transcriptions_researcher_gates",
+      "anchor": "A188–189/B231–232; B275–279; Prolegomena §§47–49",
+      "warrant": "The necessary rule does not by itself select a particular empirical substance",
+      "alternatives": [
+        "Treat prior conditional as full external-object proof",
+        "Collapse empirical and noumenal spatial reality"
+      ],
+      "revision_trigger": "D58 empirical criterion resolution and independent review."
+    },
+    {
+      "id": "I-D57-E04",
+      "from": "Q57-ID",
+      "to": "Q57-BRIDGE",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "A1781_B1787_Prolegomena1783_primary_transcriptions_researcher_gates",
+      "anchor": "A188–189/B231–232; B275–279; Prolegomena §§47–49",
+      "warrant": "Identification is distinct from the existence proof and from unity-of-time requirements",
+      "alternatives": [
+        "Treat prior conditional as full external-object proof",
+        "Collapse empirical and noumenal spatial reality"
+      ],
+      "revision_trigger": "D58 empirical criterion resolution and independent review."
+    },
+    {
+      "id": "I-D57-E05",
+      "from": "R57-1783",
+      "to": "P57-OUT",
+      "relation": "SUPPORTS",
+      "status": "open",
+      "version_scope": "A1781_B1787_Prolegomena1783_primary_transcriptions_researcher_gates",
+      "anchor": "A188–189/B231–232; B275–279; Prolegomena §§47–49",
+      "warrant": "Pre-B author text distinguishes empirical spatial reality from things-in-themselves",
+      "alternatives": [
+        "Treat prior conditional as full external-object proof",
+        "Collapse empirical and noumenal spatial reality"
+      ],
+      "revision_trigger": "D58 empirical criterion resolution and independent review."
+    },
+    {
+      "id": "I-D57-E06",
+      "from": "P57-OUT",
+      "to": "Q57-BRIDGE",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "A1781_B1787_Prolegomena1783_primary_transcriptions_researcher_gates",
+      "anchor": "A188–189/B231–232; B275–279; Prolegomena §§47–49",
+      "warrant": "Outer must remain empirical-spatial, not noumenal-spatial",
+      "alternatives": [
+        "Treat prior conditional as full external-object proof",
+        "Collapse empirical and noumenal spatial reality"
+      ],
+      "revision_trigger": "D58 empirical criterion resolution and independent review."
+    },
+    {
+      "id": "I-D57-E07",
+      "from": "O57-CLOCK",
+      "to": "Q57-EXH",
+      "relation": "SUPPORTS",
+      "status": "open",
+      "version_scope": "A1781_B1787_Prolegomena1783_primary_transcriptions_researcher_gates",
+      "anchor": "A188–189/B231–232; B275–279; Prolegomena §§47–49",
+      "warrant": "Admissible objective inner clock would challenge bare exhaustion",
+      "alternatives": [
+        "Treat prior conditional as full external-object proof",
+        "Collapse empirical and noumenal spatial reality"
+      ],
+      "revision_trigger": "D58 empirical criterion resolution and independent review."
+    },
+    {
+      "id": "I-D57-E08",
+      "from": "Q57-EXH",
+      "to": "Q57-BRIDGE",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "A1781_B1787_Prolegomena1783_primary_transcriptions_researcher_gates",
+      "anchor": "A188–189/B231–232; B275–279; Prolegomena §§47–49",
+      "warrant": "Inner-exclusion proof remains an independent gate",
+      "alternatives": [
+        "Treat prior conditional as full external-object proof",
+        "Collapse empirical and noumenal spatial reality"
+      ],
+      "revision_trigger": "D58 empirical criterion resolution and independent review."
+    },
+    {
+      "id": "I-D57-E09",
+      "from": "Q57-ID",
+      "to": "Q57-TRUTH",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "A1781_B1787_Prolegomena1783_primary_transcriptions_researcher_gates",
+      "anchor": "A188–189/B231–232; B275–279; Prolegomena §§47–49",
+      "warrant": "An empirical object criterion is not automatically the token dream/waking test",
+      "alternatives": [
+        "Treat prior conditional as full external-object proof",
+        "Collapse empirical and noumenal spatial reality"
+      ],
+      "revision_trigger": "D58 empirical criterion resolution and independent review."
+    },
+    {
+      "id": "I-D57-E10",
+      "from": "R57-1783",
+      "to": "Q57-TRUTH",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "A1781_B1787_Prolegomena1783_primary_transcriptions_researcher_gates",
+      "anchor": "A188–189/B231–232; B275–279; Prolegomena §§47–49",
+      "warrant": "1783 discusses lawful dream/experience discrimination before B refutation",
+      "alternatives": [
+        "Treat prior conditional as full external-object proof",
+        "Collapse empirical and noumenal spatial reality"
+      ],
+      "revision_trigger": "D58 empirical criterion resolution and independent review."
+    },
+    {
+      "id": "I-D57-E11",
+      "from": "R57-P1",
+      "to": "Q57-BRIDGE",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "A1781_B1787_Prolegomena1783_primary_transcriptions_researcher_gates",
+      "anchor": "A188–189/B231–232; B275–279; Prolegomena §§47–49",
+      "warrant": "Persistence is not enough to conclude a particular external object without further premises",
+      "alternatives": [
+        "Treat prior conditional as full external-object proof",
+        "Collapse empirical and noumenal spatial reality"
+      ],
+      "revision_trigger": "D58 empirical criterion resolution and independent review."
+    }
+  ]
+}
