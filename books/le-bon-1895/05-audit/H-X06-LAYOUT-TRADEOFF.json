@@ -1,0 +1,66 @@
+{
+  "task": "H/X06",
+  "date": "2026-11-01",
+  "method": "Read three full 69-node JSON Canvas files via GitHub connector; in-memory geometry and side-port straight-segment proxy; not actual Obsidian routing",
+  "checks": [
+    {
+      "label": "source",
+      "blob": "b6ba9355cfef0b316480a8d2c49ce79bcbbb6bf7",
+      "nodes": 69,
+      "edges": 119,
+      "overlaps": [
+        [
+          "LB-14",
+          "LB-15"
+        ],
+        [
+          "LB-29",
+          "LB-30"
+        ],
+        [
+          "D-N06-HIERARCHY",
+          "D-N07-OBSERVATION"
+        ]
+      ],
+      "straight_line_crossings_proxy": 1068,
+      "edges_identical": true,
+      "all_node_content_preserved": true
+    },
+    {
+      "label": "V1",
+      "blob": "6a8032037fa6939bd18e2df1d05305bc6e5ae5b7",
+      "nodes": 69,
+      "edges": 119,
+      "overlaps": [],
+      "straight_line_crossings_proxy": 1093,
+      "edges_identical": true,
+      "all_node_content_preserved": true
+    },
+    {
+      "label": "V2",
+      "blob": "6c94bb0cd8842327a715b2deeb5f99eb2038cb57",
+      "nodes": 69,
+      "edges": 119,
+      "overlaps": [],
+      "straight_line_crossings_proxy": 1081,
+      "edges_identical": true,
+      "all_node_content_preserved": true
+    }
+  ],
+  "conclusion": "V2 removes original 3 rectangle overlaps, preserves nodes and edges, lowers straight-segment crossings vs V1 1093->1081 but remains above original 1068. No native-app editable roundtrip.",
+  "native_app_import_test": "NOT PERFORMED",
+  "source": [
+    {
+      "name": "source",
+      "git_blob": "b6ba9355cfef0b316480a8d2c49ce79bcbbb6bf7"
+    },
+    {
+      "name": "V1",
+      "git_blob": "6a8032037fa6939bd18e2df1d05305bc6e5ae5b7"
+    },
+    {
+      "name": "V2",
+      "git_blob": "6c94bb0cd8842327a715b2deeb5f99eb2038cb57"
+    }
+  ]
+}
