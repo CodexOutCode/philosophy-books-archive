@@ -755,3 +755,15 @@ D31 两份 ledger 的 R31 裸编号会碰撞；跨文件必须引用路径#ID，
 - McNulty 2023 Cambridge OA 正式全文 KCPR-127 为竞争系统解释：现实性须接入实际知觉和关系范畴的法则网络，不能从单个概念或数学可能性直接推出具体物的存在。
 - **仍OPEN**：客观行动初次认证是否先预设现实外物；实际知觉锚点如何非循环地证明；磁性作用等推断无法自动唯一确定其解释机制；B275强内钟排他性；B版原印页图、全段逐字 A/B 校勘和外部独立哲学盲审。
 - D59 只做客观行动及实际知觉锚点的独立许可审计，不扩新大专题。PR #40 Open+Draft，禁 GitHub Actions/CI。
+
+ 
+## D59｜客观事件与实际知觉四道非循环许可（2026-11-01）
+
+- 实质成果：[D59主研究](../02-research/d59-objective-event-actual-perception-anchoring-gates.md)、[R59 24条审计](../01-sources/d59-objective-event-actuality-ledger.csv)、[D59局部论证图17节点20边](../04-visuals/d59-objective-event-actuality-proof-gates-map.json)；新增 KCPR-128–129；任务 K69。
+- **独立原典文本对读**：AA III169:8–16 康德只问经验真理之 **形式条件**；III170–175 事件客观顺序需法则约束，III175明说无规则只是想象活动或梦；III189–190/B272–273 认识现实性要知觉/感觉或按类比连结实际知觉；III193/B279 注3仍逐案决定幻象与真实。这不等于证明某个外观对象当然真实。
+- **学术新证据**：Hutton, Epistemic Normativity in Kant's Second Analogy, *European Journal of Philosophy* 27(3):593–609 (2019), 2018在线首发，Wiley开放获取全文已读。其推论规范说解释因果前提如何约束判断与知觉综合，并承认具体因果假说可能错误。故 **规范上有理由推断** ≠ **所有个案前提真实**。非独立项目盲审。
+- 四道许可证 L59-RULE（形式客观事件）、L59-HYP（具体因果假说的可修正经验支持）、L59-ANCHOR（实际知觉锚点与目标物依经验法则连接）、L59-GLOBAL（时间确定内在经验何以需要外在经验一般）明确分离；由其中任何一道不能无理由跳到具体对象必真。
+- **怀疑论者前提强度**：B275 以 T-DETERMINED（时间中确定的内在经验）为起点，不能擅自从较弱 I-THINK（当下仅有自我意识）替代它；这限定论证范围，仍须独立审 B275 的 inner-clock 排除。B279 的个案现实性限制保持开放。
+- D59 作者侧模型 CM59-NORM/DREAM/BOOTSTRAP/THINK 均是逻辑压力测试，不构成康德体系判决。已执行有限 JS 真值枚举，证实真前提下有效推论得结论，而只是**相信**一个错误因果前提不保证对象真实；I=1,T=0,E=0满足T→E却不能由I推出E。此非GitHub Actions/CI。
+- 本轮尝试 Internet Archive IIIF 1787 B扫描 manifest 端点，无法由阅读器获取；B1787原印内页本轮仍0张。Dicker 2008/2011正式出版摘要可读，全文不可得；保持未读原文。不渲染图谱、不合并 PR。
+- **D60 下一步**：精查 I-THINK/T-DETERMINED 的区别与 Bxxxix–xli、B150/B156 及时间客观性的独立证成；仅对 L59-GLOBAL/ANCHOR 做强怀疑论者的非循环审计，记录未解决，不做新大纲。PR #40 Draft，禁Actions/CI。
