@@ -1,5 +1,11 @@
 # 唯一长期 TODO｜《道德形而上学奠基》
 
+## 2026-11-01 AA436–438原典句法纠错与实质推论回校｜直接修订两稿
+
+已从[AA436–437连续译文](../02-annotations/AA436-437-V008-THREE-FORMULAE-VERSIONED-CHINESE-CONTINUOUS-2026.md)正文修复**确定错误**：“其中任意一个公式”改为“**其中有一种公式**”，按德文`deren die eine`而非`jede`；Wood 2008 p.80与Timmermann 2011编辑注p.171（**本轮真实核看印页图**）也明言此常见误译，两者把有整合作用者解释为第三式，但不能把解释塞入原文没有写出的序数。另在[AA437–439候选](../02-annotations/AA437-439-GOOD-WILL-TO-KINGDOM-AUTONOMY-DUTY-VERSIONED-2026.md)具体补入AA437.21–438.07的`Denn`**康德已给出的实际理由**，而非只标公式同一、独立证明未通过；新[专项原典及三种解释读法审计](../05-audit/AA436-438-ONE-FORMULA-NOT-EACH-AND-DIRECT-BRIDGE-2026.md)，同步既有[跨部分推理模型](../03-comparisons/AA429-448-453-UNIVERSALITY-BRIDGE-2026.json)的`B_CONTENT`。Biondi2024正式全文HTML核读§3/§4局部，其形质结构读法为竞争性解释，不自动修订1785/1786原印p80两版`Maxime`成AA1903的`Materie`。主V A1 D3 0/9、A2 D3 8/9，七项独立哲学0/7，PR38 Draft均不变；没有CI/Actions。下一步应交独立审稿人检验“每个理性主体作为使用手段的最高限制条件”是否确实由普遍立法正当推出；不要重做本次已修译文。
+
+
+
 ## 2026-11-01 断点续连｜AA429公设与AA448、AA453–454跨部分证明链
 
 **已在三份既有中文候选中直接添加实质反校注**：[AA429人性/公设](../02-annotations/SECOND-SECTION-AA427-430-HUMANITY-END-IN-ITSELF-POSULATE-2026.md)、[AA447–450自由普遍归属](../02-annotations/AA446-450-FREEDOM-AUTONOMY-IDEA-CIRCLE-VERSIONED-CHINESE-2026.md)、[AA453–454双重立场与定言应当](../02-annotations/AA450-454-TWO-STANDPOINTS-CIRCLE-CATEGORICAL-IMPERATIVE-2026.md)。原典中“**所有理性者在实践上须处于自由理念之下**”与“**其他理性者是目的、我不能只当作手段**”的论证目标不等同；作者在AA436主张三公式同一、在AA453–454给出双重立场的规范桥，须保留**最强可辩护解答**，也须检查独立推论前提。新增[文本-哲学反例审计](../05-audit/AA429-448-453-UNIVERSALITY-BRIDGE-REVIEW-2026.md)及[机器可读证明关系与反例](../03-comparisons/AA429-448-453-UNIVERSALITY-BRIDGE-2026.json)。此次未新取得1785/1786两侧原印图证；A1主V0/9、A2主V8/9；独立哲学0/7、24份中文候选覆盖不变。**不要把作者侧证明桥分析冒称为独立Review**。下一项直接检验AA436三公式“同一法则”的等值是否能承担从一般形式到人性公式的推论，再推进AA429与AA453的逐句术语回归；PR#38继续Draft、不合并，禁止Actions/CI。

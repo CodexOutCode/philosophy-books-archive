@@ -1,5 +1,9 @@
 # 康德《道德形而上学奠基》原典研究
 
+## 2026-11-01 AA436单复量词真实纠错、AA437–438已有理由归位
+
+[AA436–437中文原典译稿](02-annotations/AA436-437-V008-THREE-FORMULAE-VERSIONED-CHINESE-CONTINUOUS-2026.md)把误译“**其中任意一个公式**包含另两式”恢复为“**其中有一种公式**把另两式统一在自身中”；[AA437–439](02-annotations/AA437-439-GOOD-WILL-TO-KINGDOM-AUTONOMY-DUTY-VERSIONED-2026.md)增注作者真实存在的`Denn`手段使用／主体目的地位联结论证；[专门审计](05-audit/AA436-438-ONE-FORMULA-NOT-EACH-AND-DIRECT-BRIDGE-2026.md)和[机读推论桥](03-comparisons/AA429-448-453-UNIVERSALITY-BRIDGE-2026.json)将**作者理由确实存在**与**理由是否独立有效**分离，核Wood2008、Timmermann2011、Biondi2024出版物，原印V008仍只D1、独审0/7、PR38 Draft/禁CI不变。
+
 ## 2026-11-01 AA420/429原典反校交付
 
 [实际校订AA420脚注译文](02-annotations/SECOND-SECTION-AA419-421-CATEGORICAL-FORMULA-SYNTHETIC-2026.md)：将`das Wollen einer Handlung`明确译作**“意愿实行某项行动”**而非仅“这一行动”；[实际修订AA429公设脚注释义](02-annotations/SECOND-SECTION-AA427-430-HUMANITY-END-IN-ITSELF-POSULATE-2026.md)：记录`Diesen Satz`就近指向由第一人称自我表象推广到其他理性存在者的命题，其向客观原则的推论仍待证。新的[AA420/429详细原典—现代论文审计](05-audit/AA420-429-WOLLEN-AND-POSTULATE-SCOPE-AUDIT-2026.md)保存依据与反方。两处都已直接改正文，不是增加空计划；**独立哲学Review与早印双侧D3仍未通过**，PR38 Draft、禁Actions/CI。

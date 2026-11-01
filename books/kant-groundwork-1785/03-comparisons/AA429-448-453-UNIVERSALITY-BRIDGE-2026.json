@@ -7,7 +7,8 @@
     "AA4:436.06-13",
     "AA4:447.28-448.22",
     "AA4:449.11-450.17",
-    "AA4:453.03-454.19"
+    "AA4:453.03-454.19",
+    "AA4:437.21-438.07"
   ],
   "source_level": "AA digital text checked here; earlier AA1903 facsimile checks are separate; no new A1/A2 D3 evidence",
   "claims": [
@@ -32,8 +33,8 @@
     {
       "id": "THREE_FORMULAE",
       "at": "AA4:436.06-13",
-      "claim": "Autonomy grounds dignity; three formulae said to be one law",
-      "type": "attested_author_claim_not_independent_derivation"
+      "claim": "Three formulae present the same law; grammatically ONE of the three unites the other two, not EACH",
+      "type": "attested_author_claim_with_singular_quantifier_not_mutual_analytic_equivalence"
     },
     {
       "id": "F_FOR_ALL",
@@ -52,6 +53,12 @@
       "at": "AA4:453.03-454.19",
       "claim": "Two standpoints and intelligible-world ground offered as Kant's positive reply",
       "type": "attested_author_answer_not_independent_proof"
+    },
+    {
+      "id": "H_LOCAL_REASON",
+      "at": "AA4:437.21-438.07",
+      "claim": "Kant provides an explicit reason (Denn) connecting universal validity of maxims when using means to rational subjects as supreme limiting ends",
+      "type": "attested_author_reasoning_not_independently_soundness_verified"
     }
   ],
   "bridge_obligations": [
@@ -68,11 +75,12 @@
       "id": "B_CONTENT",
       "from": [
         "H_COMMON_REASON",
-        "THREE_FORMULAE"
+        "THREE_FORMULAE",
+        "H_LOCAL_REASON"
       ],
       "to": "H_OBJECTIVE",
-      "missing_if_not_secured": "Derive other-regarding not-merely-means content from rational universal legislation",
-      "verdict": "independent_OPEN"
+      "missing_if_not_secured": "Kant DOES offer an explicit local argument in AA437.21–438.07 (not merely juxtaposition): objective universal law applied to each subject in the use of means is said to amount to each rational subject as supreme limiting end. Independently test the premise that every such subject must be given this normative limiting status rather than extracting it from formal universality alone.",
+      "verdict": "AUTHOR_EXPLICIT_REASON_AT_AA437_438_INDEPENDENT_SOUNDNESS_OPEN"
     },
     {
       "id": "B_FREEDOM",
@@ -137,7 +145,10 @@
     "AUTHOR_STATES_THREE_FORMULAE_ONE_LAW_IMPLIES_INDEPENDENT_EQUIVALENCE_PROVEN",
     "AUTHOR_CLAIMS_CIRCLE_LIFTED_IMPLIES_ALL_PHILOSOPHICAL_GATES_PASSED",
     "NO_NEW_A1_A2_FACSIMILE_BUT_D3_UPGRADE",
-    "COUNTERMODEL_OF_SHORTCUT_DISPROVES_KANT_WITH_OMITTED_PREMISES"
+    "COUNTERMODEL_OF_SHORTCUT_DISPROVES_KANT_WITH_OMITTED_PREMISES",
+    "ONE_OF_THREE_UNIFIES_OTHER_TWO_IMPLES_EACH_ONE_DOES_SO",
+    "AA437_438_CONTAINS_NO_ARGUMENT_FOR_FORMULA_RELATION",
+    "SAME_LAW_AUTHOR_CLAIM_ENTAILS_MUTUAL_ANALYTIC_EQUIVALENCE_PROVEN"
   ],
   "review": {
     "independent_philosophy_review": "0/7 unchanged",
@@ -147,5 +158,44 @@
     "draft": true,
     "CI_disabled": true
   },
-  "followup": "Read AA436.08–437.04 and compare A1/A2/AA editorial matter before deciding B_CONTENT; independent scholar review is outstanding"
+  "followup": "AA436 literal singular quantifier repaired and AA437-438 local Denn-bridge added; next independent reviewer should assess the premise from universally valid use-of-means law to each rational subject as supreme limiting end. A1/A2 p80 visual check and external philosophical review still open.",
+  "formula_unity_436_438_2026": {
+    "text_436_08_10": "deren die eine die anderen zwei von selbst in sich vereinigt",
+    "literal_scope": "ONE of the three contains the other two; not EACH of the three",
+    "old_chinese_translation_error": "其中任意一个公式就其自身而言也包含其余两个",
+    "revised_chinese": "其中有一种公式凭其自身便把另外两种统一在自身之中",
+    "favored_identification_as_third_formula": "Wood 2008 and Timmermann 2011 identify the third; this is scholarly contextual interpretation, not directly written as ordinal in the clause",
+    "authoritative_anchors": [
+      "https://korpora.org/kant/aa04/436.html",
+      "https://korpora.org/kant/aa04/437.html",
+      "https://korpora.org/kant/aa04/438.html"
+    ],
+    "proof_character": "AA437–438 gives explicit author argument, not independent validity proof",
+    "editorial_variant_guard": "A1/A2 digital 1785/1786 p80.7 Maxime, AA1903 Materie is later editorial emendation, not A2 print reading",
+    "scholarship": {
+      "Wood_2008": {
+        "work": "Kantian Ethics",
+        "section": "The Moral Law",
+        "printed_page": 80,
+        "read_level": "full printed page visually checked",
+        "link": "https://circuitdebater.org/w/images/4/49/Allen_W._Wood_-_Kantian_Ethics_%282007%29.pdf"
+      },
+      "Timmermann_2011": {
+        "work": "Kant's Groundwork of the Metaphysics of Morals German-English",
+        "section": "Editorial notes IV436.9",
+        "printed_page": 171,
+        "read_level": "full printed page visually checked",
+        "link": "https://platypus1917.org/wp-content/uploads/2011/07/kant_groundworkmetaphysicsmorals_german-english.pdf"
+      },
+      "Biondi_2024": {
+        "work": "The Matter and Form of Kant's Moral Law",
+        "read_level": "publisher HTML §§3.1–3.4, §4.1 selectively read",
+        "link": "https://www.cambridge.org/core/journals/kantian-review/article/matter-and-form-of-kants-moral-law/63C2D0844178F5B089FA531D1FC6B4DD",
+        "summary": "hylomorphic unity of universality as form and rational end as matter, without claiming closed independent proof of Humanity Formula from bare formal universality"
+      }
+    },
+    "independent_review": "0/7 unchanged",
+    "original_facsimile_new_A1_D3": 0,
+    "original_facsimile_new_A2_D3": 0
+  }
 }
