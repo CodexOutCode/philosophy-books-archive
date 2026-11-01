@@ -1,0 +1,56 @@
+{
+  "date": "2026-11-01",
+  "scope": "All 30 existing research annotations, five exact source fields; isolated G/T02 proof PDFs (NOT N01-N32 publications or external scholarly audit)",
+  "source": "books/le-bon-1895/02-annotations/annotations.json",
+  "source_git_blob": "56fa4845ef5a98e9e34c62c0ee3c90fa29fd7021",
+  "transfer_fidelity": "Projected five source fields transferred to local runtime; remote/local per-card UTF-16 FNV1a32 signatures exactly identical for 30/30 and field lengths 150/150. Fingerprints in G-FULL30-FINGERPRINTS.json.",
+  "method": "ReportLab 4.4.9, STSong-Light CID + embedded DejaVu Sans Latin; exact-preserving line breaks; 8pt gap; A4; three column widths. PDF proof rendered using local script with equivalent layout to Draft PR #48, minor title metadata differences may change byte-level PDF hash.",
+  "runs": [
+    {
+      "width_pt": 208,
+      "pages": 26,
+      "source_fields": 150,
+      "body_lines": 685,
+      "kinsoku_and_margin_violations": 0,
+      "exact_character_losses": 0,
+      "pdf_sha256": "0e7c03c30623819385303805360c74f3b29ee2838d1ae998cd7ad5d76673e03e",
+      "pdf_bytes": 76618,
+      "pdf_text_spans_outside_safe_region": 0,
+      "last_page_body_spans": 17
+    },
+    {
+      "width_pt": 300,
+      "pages": 20,
+      "source_fields": 150,
+      "body_lines": 478,
+      "kinsoku_and_margin_violations": 0,
+      "exact_character_losses": 0,
+      "pdf_sha256": "5d0618181e4b9d32b94849bec7497ce7f5f285b4d75bda33cf857862afd59983",
+      "pdf_bytes": 70212,
+      "pdf_text_spans_outside_safe_region": 0,
+      "last_page_body_spans": 18
+    },
+    {
+      "width_pt": 460,
+      "pages": 16,
+      "source_fields": 150,
+      "body_lines": 331,
+      "kinsoku_and_margin_violations": 0,
+      "exact_character_losses": 0,
+      "pdf_sha256": "ca0640dde47ec14f6bad40f00ae888b040e40bb9b58fc4e01f8e84d65f2d8ffa",
+      "pdf_bytes": 65530,
+      "pdf_text_spans_outside_safe_region": 0,
+      "last_page_body_spans": 7
+    }
+  ],
+  "manual_test": "4/4 isolated unittest checks passed, no GitHub CI",
+  "visual_test": "All 62 pages rendered into contact sheets and visually overviewed; sampled page 12 at 460pt inspected full-scale. Page-level PDF text-span bounds checked on all 62 pages; no offpage spans found. No claim of high-resolution professional verification of every page.",
+  "font_portability_warning": "STSong-Light CID Chinese font NOT embedded according to pdffonts; DejaVu Sans embedded as a subset. Not distribution-ready on all devices.",
+  "outstanding": [
+    "Independent full-resolution typography review and other OS/PDF reader testing",
+    "Embedding real CJK TTF or equivalent legally usable font with glyph coverage",
+    "Integrating corrected wrapping into official new reader workflow; frozen Nxx PDFs not modified"
+  ],
+  "github_actions_ci": "not created/enabled/triggered/run",
+  "branch_state": "Draft, not merged"
+}
