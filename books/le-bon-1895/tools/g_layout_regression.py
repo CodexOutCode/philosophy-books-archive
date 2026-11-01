@@ -47,37 +47,36 @@ def naive_tokens(text):
     return result
 
 def safe_tokens(text):
-    """Keep closing punctuation with preceding unit, opening punctuation with next."""
+    """Bind CJK punctuation without reordering source characters.
+
+    Opening punctuation binds to the next token, closing to the previous one.
+    Source-level impossible cases (leading close / trailing open) stay unchanged
+    so inspect() can report them instead of silently correcting quotations.
+    """
     tokens = []
-    pending = ''
     for token in naive_tokens(text):
-        if token in OPEN:
-            pending += token
-        elif token in CLOSE:
-            if tokens:
-                tokens[-1] += token
-            else:
-                # Leading punctuation in source cannot be cured without rewriting it.
-                tokens.append(pending + token)
-                pending = ''
+        if tokens and (token in CLOSE or tokens[-1][-1] in OPEN):
+            tokens[-1] += token
         else:
-            tokens.append(pending + token)
-            pending = ''
-    if pending:
-        tokens.append(pending)  # diagnosed as a source-level invalid suffix
+            tokens.append(token)
+    assert ''.join(tokens) == text, 'Safe tokenization must be lossless'
     return tokens
 
+
 def make_lines(text, max_width, safe):
+    """Break to width while preserving exact source text, including spaces."""
     lines, current = [], ''
     for token in (safe_tokens(text) if safe else naive_tokens(text)):
         if current and width(current + token) > max_width:
-            lines.append(current.rstrip())
-            current = token.lstrip()
+            lines.append(current)
+            current = token
         else:
             current += token
     if current:
-        lines.append(current.rstrip())
+        lines.append(current)
+    assert ''.join(lines) == text, 'Line breaks must be lossless'
     return lines
+
 
 def inspect(lines, max_width):
     violations = []
