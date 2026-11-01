@@ -7,7 +7,7 @@
 1. 先按以下 **1895 年原书的序言、导论、三卷十三章** 阅读，别拿研究批次 N 代替章节。章节/段号沿用 [CHAPTERS](../01-sources/CHAPTERS.md) 的 Gutenberg HTML 定位约定；每个 P 标记是**项目自建的 HTML p 序列**，非初版印刷页码。
 2. 每章表内“选段”是 [30 项当前批注](../02-annotations/annotations.json) **已入选的源段锚**，不是宣称全文已核阅；LB 可以跨章出现。
 3. 正式论证、反证与改判条件在 [N32 覆盖表](../03-comparisons/N32-CLOSING-COVERAGE.md)；句级结构见各条的句册。下列 PDF 是**历史可视化辅助**，不等于新书终稿，修订后以当前 JSON/主批注为准。
-4. 按原书次序连续试读三节：[第一卷第一章·什么是心理群体](PILOT-00-CROWD-DEFINITION.md) → [第一卷第二章§1·冲动与双向道德](PILOT.md) → [同章§2·共有观察、证言依赖与纠错](PILOT-02-OBSERVATION.md)。三者是新编中文连读，不是新增 N07/N06/N25/N26 句级覆盖。
+4. 按原书次序连续试读**四节**：[第一卷第一章·什么是心理群体](PILOT-00-CROWD-DEFINITION.md) → [第一卷第二章§1·冲动与双向道德](PILOT.md) → [同章§2·共有观察、证言依赖与纠错](PILOT-02-OBSERVATION.md) → [第一卷第三章·推理、联想与影像](PILOT-03-REASON-IMAGES.md)。四者是新编中文连读，不是新增 N07/N06/N14/N25/N26 句级覆盖。
 
 ## 可连读的拟编排目录（章节顺序与源段）
 
