@@ -208,3 +208,13 @@ R02-P下一步：对“善”的可辩论与政治修正作程序性检验；区
 新增[R02-T正文](02-annotations/R02-t-impiety-auditors-future-grant-tests.md)、[九段司法机构矩阵](03-comparisons/R02T-AUTHORITY-PROCEDURE-CHAIN.md)、[实读及PDF失败](05-audit/R02T-ACCESS-LOG.md)、[六旧卡六条限缩](05-audit/R02T-TARGETED-REVIEW.json)；source_cards从317→318，R02旧27候选provisional未增长，TODO和SOURCE-REGISTER同步。保留Russell1945/1946第一印、希腊手稿、独立学术审查缺，PR#41 Draft、不合并、不运行GitHub Actions/CI。
 
 下一R02-U：沿调查机制深入检XII948b控诉门槛是否让弱势财产阶级受不同比例负担，以及XII961a成员兼任是否可能使司法审查受同群体影响。对969b未来托付保持政治张力，不把条件式抹平成没有权力。
+
+## R02-U｜诉讼触发门槛、四档罚款的实测译本差异与议事会入选保密（2026-11-01）
+
+新增一项**明确可实测的翻译/文本差异**：Laws XII948b原公开Burnet希腊文 **τετάρτου δὲ δύο** 与R.G.Bury英文都认为第四财产等级控告者罚款**2米那**；新核David Horan 2025正式Book XII在线英译则写**3米那**。本轮没有古代抄本异文校记或Horan译者说明，不能说必为译者排印错、更不能冒称发现古希腊新异文。为此把真正新阅读的现代翻译S319注册，source_cards318→319。其他三档均12、8、6。原告罚款仅在**票数不足1/5**时发生，非每次败诉皆罚。V744c–745a四财富等级和土地限额只能做财产等级制度比较，**不能凭此计算个人现金收入负担和实际威慑效应**。
+
+XII948a审查官被控告时由守法官、其他审查官、精选法官构成法庭；961a夜间议事会至少包含十名最资深守法官、奖誉者和符合资格的观察者，构成官职与委员会成员**实际重叠的制度条件**，但不是会议法人拥有审查官/法官的全部法权。特别新增961b年轻成员至少30岁、由成员提出并经其余成员同意，**拒绝人选应对包括候选本人在内的人保密**，显示精英内部资格控制；不能推广到所有国家职位。968c未来另立法与969b有条件的托付必须结合，既不能将会议说成无政治意义的俱乐部，也不能宣布直接拥有无限修法/判刑权。
+
+本批新增[论证正文](02-annotations/R02-u-fine-variant-council-overlap-procedure.md)、[九项对照矩阵](03-comparisons/R02U-FINE-COUNCIL-OVERLAP-MATRIX.md)、[真实访读账](05-audit/R02U-ACCESS-LOG.md)、[六旧卡六勘误](05-audit/R02U-TARGETED-REVIEW.json)；更新source_cards及SOURCE-REGISTER/TODO。**R02旧27卡全provisional**；未Russell1945/46初印、希腊手稿及独立学者审稿，未分析任何PDF（本批网页都是HTML）。PR#41继续Draft不合并、不创建/运行/触发Actions/CI。
+
+下批R02-V直接对译本2/3差异取证：优先查Horan底本/更新日志及不同权威希腊电子底本，不冒称其误印已定；其次审守法官和获奖审查官的职务交叠如何影响正式回避与监察。若找不到先记受阻，不要每次重检同一书目。

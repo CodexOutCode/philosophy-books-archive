@@ -1,0 +1,121 @@
+{
+  "schema_version": "0.1",
+  "batch": "R02-U",
+  "date": "2026-11-01",
+  "r02_claims_before": 27,
+  "r02_claims_after": 27,
+  "new_claims": 0,
+  "source_cards_before": 318,
+  "source_cards_after": 319,
+  "new_source_ids": [
+    "S319"
+  ],
+  "independent_review": false,
+  "russell_1945_print_checked": false,
+  "ancient_manuscript_checked": false,
+  "pdf_images_checked_this_batch": false,
+  "github_actions_ci_used": false,
+  "targeted_reviews": [
+    {
+      "id": "R02C-C04",
+      "status": "provisional",
+      "source_ids": [
+        "S285",
+        "S287",
+        "S319"
+      ],
+      "finding": "XII948b contested fourth-class unsuccessful-auditor-accuser fine: Greek Burnet and Bury two, Horan modern translation three; no critical-apparatus source attribution."
+    },
+    {
+      "id": "R02D-C03",
+      "status": "provisional",
+      "source_ids": [
+        "S285",
+        "S287",
+        "S297"
+      ],
+      "finding": "Failure to win one fifth of votes, not every lost case, triggers accuser fine. Mixed auditing court contains law guardians, other auditors, selected judges."
+    },
+    {
+      "id": "R02C-C02",
+      "status": "provisional",
+      "source_ids": [
+        "S287",
+        "S297",
+        "S319"
+      ],
+      "finding": "V744c-e wealth classes cannot infer each litigant's actual disposable income. Relative class burden and deterrence remain unproven empirical predictions."
+    },
+    {
+      "id": "R02D-C06",
+      "status": "provisional",
+      "source_ids": [
+        "S287",
+        "S297",
+        "S308",
+        "S310"
+      ],
+      "finding": "XII961a overlap via 10 senior law guardians and honour holders, whereas corporate NC powers do not automatically absorb each officer's own judicial competence."
+    },
+    {
+      "id": "R02C-C01",
+      "status": "provisional",
+      "source_ids": [
+        "S287",
+        "S297"
+      ],
+      "finding": "XII961b selects junior member over thirty by nomination then collective acceptance; unsuccessful nomination to be concealed even from nominee, a documented internal opacity but not evidence all state offices lack appeals."
+    },
+    {
+      "id": "R02-C06",
+      "status": "provisional",
+      "source_ids": [
+        "S11",
+        "S291",
+        "S297",
+        "S308"
+      ],
+      "finding": "968a-c calls for future legal authorization and education; 969b strong conditional civic delegation does not itself establish immediate unrestricted judicial and legal amendment power."
+    }
+  ],
+  "scope_corrections": [
+    {
+      "id": "R02U-E01",
+      "prior": "R02-T",
+      "finding": "Fine applies when prosecutor gains fewer than 1/5 votes; mere losing does not automatically meet this condition."
+    },
+    {
+      "id": "R02U-E02",
+      "prior": "R02-T",
+      "finding": "Greek and Bury give class four two minae, Horan official modern version gives three; unresolved translation/text discrepancy, not proven ancient manuscript variant."
+    },
+    {
+      "id": "R02U-E03",
+      "prior": "R02-T",
+      "finding": "Cannot rank practical income-relative fine burdens from V744 property classes without income/cash and exact personal valuation data."
+    },
+    {
+      "id": "R02U-E04",
+      "prior": "R02-K/T",
+      "finding": "XII961a elite law guardian officers overlap with auditor-trial panel, but membership and jurisdiction do not merge corporate NC with auditor judiciary."
+    },
+    {
+      "id": "R02U-E05",
+      "prior": "R02-T",
+      "finding": "XII961b rejection secrecy is specific to selected junior candidates; no basis for asserting all administrative recruitment is secret or unreviewable."
+    },
+    {
+      "id": "R02U-E06",
+      "prior": "R02-S",
+      "finding": "XII969b conditional handing over and 968c future legislation are simultaneously strong political authority signals and incomplete enforceable powers."
+    }
+  ],
+  "unresolved": [
+    "Horan Book XII 948b two vs three base text, translator correction or compositorial accident",
+    "Ancient manuscript critical apparatus and printed edition collation",
+    "Money income relative fine impact and actual cases",
+    "Conflicts of interest due to overlap and possible recusal mechanics",
+    "XII968c authorization mechanism vs 969b conditional delegation",
+    "Independent scholar adjudication and Russell first printing"
+  ]
+}
