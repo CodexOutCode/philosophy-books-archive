@@ -218,3 +218,10 @@ D53 256节点/330边，D54新增9节点/12边→**265节点/342边**。S-D54-01�
 - `d56-first-analogy-refutation-map.json` 是同批 D56X 作者侧补充图，14节点/16边，全部 IDs 在 D56X 专属命名空间，不与 `d56-p1-refutation-proof-dependency-map.json`（14节点/16边）合并。
 - 补充强调 Bxxxix 同版本作者修订、B66–70 的经验现象/物自身边界、主观时间索引与客观确定时间区分；图谱中学术转录、竞争性现代解释、研究者反例分层。
 - 结构可检验不等于图像渲染、1787 原印视觉或独立哲学评审验收。
+
+
+## D57｜经验判准延后与真实外物判别
+
+- D57 local map: d57-empirical-criterion-outer-reference-map.json (10 nodes, 11 edges), distinct from D8/D55/D56/D56X.
+- A188–189/B231–232 principle-to-empirical-criterion edge stays QUALIFIES, not an automatic implication to token-object reality.
+- All relevant B1787 historical printed page images remain pending; text anchors refer to Academy transcription. Interpretive inference edges are OPEN and require independent scholarly review. No visual rendering or Actions/CI.
