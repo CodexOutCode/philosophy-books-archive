@@ -1,0 +1,589 @@
+{
+  "schema_version": "0.1",
+  "status": "D60_PRIMARY_GERMAN_TRANSCRIPT_LIMITED_PUBLISHED_AND_EMENDATION_DISTINGUISHED",
+  "note": "Local D60 graph separate from D8/D55–D59; author-proposed B xxxix correction is a same-B-edition change request, not A/B variant. No B historical print image visually inspected, no graph rendering or external blind review.",
+  "nodes": [
+    {
+      "id": "P60-THINK",
+      "kind": "PREMISE",
+      "label": "Self-consciousness I think/I am is thought of existing, not empirical time-determined self-knowledge",
+      "version": "B1787_AA_III_B_Preface_revision_in_same_edition",
+      "anchors": [
+        "AA III023",
+        "AA III119–124",
+        "AA III191–193"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "I",
+      "rationale": "Source-graded B German textual witnesses and D60 author-side diagnostic; original B page image and external philosophy review absent.",
+      "source_refs": [
+        "KCPR-130",
+        "KCPR-132"
+      ],
+      "revision_trigger": "D61 temporal measure versus persistent outer referent audit"
+    },
+    {
+      "id": "P60-SYN",
+      "kind": "PREMISE",
+      "label": "Figurative synthesis determines inner sense's form by active imagination, with line drawing exhibiting succession",
+      "version": "B1787_AA_III_B_Preface_revision_in_same_edition",
+      "anchors": [
+        "AA III023",
+        "AA III119–124",
+        "AA III191–193"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "I",
+      "rationale": "Source-graded B German textual witnesses and D60 author-side diagnostic; original B page image and external philosophy review absent.",
+      "source_refs": [
+        "KCPR-130"
+      ],
+      "revision_trigger": "D61 temporal measure versus persistent outer referent audit"
+    },
+    {
+      "id": "P60-INT",
+      "kind": "PREMISE",
+      "label": "Intuitive givenness of manifold in sensible inner time needed for self-cognition",
+      "version": "B1787_AA_III_B_Preface_revision_in_same_edition",
+      "anchors": [
+        "AA III023",
+        "AA III119–124",
+        "AA III191–193"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "I",
+      "rationale": "Source-graded B German textual witnesses and D60 author-side diagnostic; original B page image and external philosophy review absent.",
+      "source_refs": [
+        "KCPR-130"
+      ],
+      "revision_trigger": "D61 temporal measure versus persistent outer referent audit"
+    },
+    {
+      "id": "Q60-DET",
+      "kind": "OPEN_QUESTION",
+      "label": "Does inner temporal synthesis plus manifold independently warrant objectively determined actual inner experience?",
+      "version": "B1787_AA_III_B_Preface_revision_in_same_edition",
+      "anchors": [
+        "AA III023",
+        "AA III119–124",
+        "AA III191–193"
+      ],
+      "status": "open",
+      "evidence_type": "I",
+      "rationale": "Source-graded B German textual witnesses and D60 author-side diagnostic; original B page image and external philosophy review absent.",
+      "source_refs": [
+        "KCPR-130",
+        "KCPR-132"
+      ],
+      "revision_trigger": "D61 temporal measure versus persistent outer referent audit"
+    },
+    {
+      "id": "P60-OUTCHANGE",
+      "kind": "PREMISE",
+      "label": "B156 says time length and locations of inner perceptions draw upon changing outer things",
+      "version": "B1787_AA_III_B_Preface_revision_in_same_edition",
+      "anchors": [
+        "AA III023",
+        "AA III119–124",
+        "AA III191–193"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "I",
+      "rationale": "Source-graded B German textual witnesses and D60 author-side diagnostic; original B page image and external philosophy review absent.",
+      "source_refs": [
+        "KCPR-130"
+      ],
+      "revision_trigger": "D61 temporal measure versus persistent outer referent audit"
+    },
+    {
+      "id": "P60-PERMINNER",
+      "kind": "PREMISE",
+      "label": "B Preface: representations as inner determinations require permanent different from themselves",
+      "version": "B1787_AA_III_B_Preface_revision_in_same_edition",
+      "anchors": [
+        "AA III023",
+        "AA III119–124",
+        "AA III191–193"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "I",
+      "rationale": "Source-graded B German textual witnesses and D60 author-side diagnostic; original B page image and external philosophy review absent.",
+      "source_refs": [
+        "KCPR-131"
+      ],
+      "revision_trigger": "D61 temporal measure versus persistent outer referent audit"
+    },
+    {
+      "id": "P60-AMEND",
+      "kind": "TEXT_ANCHOR",
+      "label": "Author-proposed revision: B275 cannot be an intuition in me, not already-replaced main text",
+      "version": "B1787_AA_III_B_Preface_revision_in_same_edition",
+      "anchors": [
+        "AA III023",
+        "AA III119–124",
+        "AA III191–193"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "T",
+      "rationale": "Source-graded B German textual witnesses and D60 author-side diagnostic; original B page image and external philosophy review absent.",
+      "source_refs": [
+        "KCPR-131"
+      ],
+      "revision_trigger": "D61 temporal measure versus persistent outer referent audit"
+    },
+    {
+      "id": "P60-MAIN",
+      "kind": "TEXT_ANCHOR",
+      "label": "B275 main printed claim: cannot be something in me; empirically time-determined existence requires outside permanent",
+      "version": "B1787_AA_III_B_Preface_revision_in_same_edition",
+      "anchors": [
+        "AA III023",
+        "AA III119–124",
+        "AA III191–193"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "T",
+      "rationale": "Source-graded B German textual witnesses and D60 author-side diagnostic; original B page image and external philosophy review absent.",
+      "source_refs": [
+        "KCPR-132"
+      ],
+      "revision_trigger": "D61 temporal measure versus persistent outer referent audit"
+    },
+    {
+      "id": "Q60-EXHAUST",
+      "kind": "OPEN_QUESTION",
+      "label": "Is every objectively calibrated inner experiential clock exhausted by the author amendment?",
+      "version": "B1787_AA_III_B_Preface_revision_in_same_edition",
+      "anchors": [
+        "AA III023",
+        "AA III119–124",
+        "AA III191–193"
+      ],
+      "status": "open",
+      "evidence_type": "I",
+      "rationale": "Source-graded B German textual witnesses and D60 author-side diagnostic; original B page image and external philosophy review absent.",
+      "source_refs": [
+        "KCPR-131",
+        "KCPR-132"
+      ],
+      "revision_trigger": "D61 temporal measure versus persistent outer referent audit"
+    },
+    {
+      "id": "Q60-EXTERNAL",
+      "kind": "OPEN_QUESTION",
+      "label": "Can empirical actual external things be warranted without assuming outer sense real by definition?",
+      "version": "B1787_AA_III_B_Preface_revision_in_same_edition",
+      "anchors": [
+        "AA III023",
+        "AA III119–124",
+        "AA III191–193"
+      ],
+      "status": "open",
+      "evidence_type": "I",
+      "rationale": "Source-graded B German textual witnesses and D60 author-side diagnostic; original B page image and external philosophy review absent.",
+      "source_refs": [
+        "KCPR-131",
+        "KCPR-132"
+      ],
+      "revision_trigger": "D61 temporal measure versus persistent outer referent audit"
+    },
+    {
+      "id": "P60-PERMREP",
+      "kind": "PREMISE",
+      "label": "Representation of permanent is not a permanently enduring representation",
+      "version": "B1787_AA_III_B_Preface_revision_in_same_edition",
+      "anchors": [
+        "AA III023",
+        "AA III119–124",
+        "AA III191–193"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "I",
+      "rationale": "Source-graded B German textual witnesses and D60 author-side diagnostic; original B page image and external philosophy review absent.",
+      "source_refs": [
+        "KCPR-131"
+      ],
+      "revision_trigger": "D61 temporal measure versus persistent outer referent audit"
+    },
+    {
+      "id": "P60-TOKEN",
+      "kind": "PREMISE",
+      "label": "General necessary outer experience does not imply veridicality of every particular apparent outer token",
+      "version": "B1787_AA_III_B_Preface_revision_in_same_edition",
+      "anchors": [
+        "AA III023",
+        "AA III119–124",
+        "AA III191–193"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "I",
+      "rationale": "Source-graded B German textual witnesses and D60 author-side diagnostic; original B page image and external philosophy review absent.",
+      "source_refs": [
+        "KCPR-132"
+      ],
+      "revision_trigger": "D61 temporal measure versus persistent outer referent audit"
+    },
+    {
+      "id": "C60-LINE",
+      "kind": "COUNTEREXAMPLE",
+      "label": "Pure line imagery does not independently certify a particular existing outer pen or motion",
+      "version": "B1787_AA_III_B_Preface_revision_in_same_edition",
+      "anchors": [
+        "AA III023",
+        "AA III119–124",
+        "AA III191–193"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "I",
+      "rationale": "Source-graded B German textual witnesses and D60 author-side diagnostic; original B page image and external philosophy review absent.",
+      "source_refs": [
+        "KCPR-130"
+      ],
+      "revision_trigger": "D61 temporal measure versus persistent outer referent audit"
+    },
+    {
+      "id": "C60-CART",
+      "kind": "COUNTEREXAMPLE",
+      "label": "Weak sceptic grants I-think but not empirically determined T, limiting the scope of T implies E",
+      "version": "B1787_AA_III_B_Preface_revision_in_same_edition",
+      "anchors": [
+        "AA III023",
+        "AA III119–124",
+        "AA III191–193"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "I",
+      "rationale": "Source-graded B German textual witnesses and D60 author-side diagnostic; original B page image and external philosophy review absent.",
+      "source_refs": [
+        "KCPR-130",
+        "KCPR-132"
+      ],
+      "revision_trigger": "D61 temporal measure versus persistent outer referent audit"
+    },
+    {
+      "id": "I60-MATERIAL",
+      "kind": "INTERPRETATION",
+      "label": "Material dependence of inner experience on outer sense is distinct from token referent verification",
+      "version": "B1787_AA_III_B_Preface_revision_in_same_edition",
+      "anchors": [
+        "AA III023",
+        "AA III119–124",
+        "AA III191–193"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "I",
+      "rationale": "Source-graded B German textual witnesses and D60 author-side diagnostic; original B page image and external philosophy review absent.",
+      "source_refs": [
+        "KCPR-116",
+        "KCPR-131"
+      ],
+      "revision_trigger": "D61 temporal measure versus persistent outer referent audit"
+    },
+    {
+      "id": "Q60-PROOF",
+      "kind": "OPEN_QUESTION",
+      "label": "Strongest noncircular transition from time-determined inner experience to actual outer existence remains open",
+      "version": "B1787_AA_III_B_Preface_revision_in_same_edition",
+      "anchors": [
+        "AA III023",
+        "AA III119–124",
+        "AA III191–193"
+      ],
+      "status": "open",
+      "evidence_type": "I",
+      "rationale": "Source-graded B German textual witnesses and D60 author-side diagnostic; original B page image and external philosophy review absent.",
+      "source_refs": [
+        "KCPR-131",
+        "KCPR-132"
+      ],
+      "revision_trigger": "D61 temporal measure versus persistent outer referent audit"
+    }
+  ],
+  "edges": [
+    {
+      "id": "I-D60-E01",
+      "from": "P60-THINK",
+      "to": "Q60-DET",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B1787_published_main_and_same_B_preface_emendation",
+      "anchor": "AA III023 / AA III119–124 / AA III191–193",
+      "warrant": "Bare I am does not supply how self-existence is determined in inner time",
+      "alternatives": [
+        "Treating formal presentation as token empirical object",
+        "Mixing author-proposed replacement with edited main printed text"
+      ],
+      "revision_trigger": "D61 independent referential warrant and premise-strength review"
+    },
+    {
+      "id": "I-D60-E02",
+      "from": "P60-SYN",
+      "to": "Q60-DET",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B1787_published_main_and_same_B_preface_emendation",
+      "anchor": "AA III023 / AA III119–124 / AA III191–193",
+      "warrant": "Figurative synthesis gives succession representation but not actual objective temporal content alone",
+      "alternatives": [
+        "Treating formal presentation as token empirical object",
+        "Mixing author-proposed replacement with edited main printed text"
+      ],
+      "revision_trigger": "D61 independent referential warrant and premise-strength review"
+    },
+    {
+      "id": "I-D60-E03",
+      "from": "P60-INT",
+      "to": "Q60-DET",
+      "relation": "REQUIRES",
+      "status": "open",
+      "version_scope": "B1787_published_main_and_same_B_preface_emendation",
+      "anchor": "AA III023 / AA III119–124 / AA III191–193",
+      "warrant": "Sensible manifold needed for empirical self-cognition, beyond thinking",
+      "alternatives": [
+        "Treating formal presentation as token empirical object",
+        "Mixing author-proposed replacement with edited main printed text"
+      ],
+      "revision_trigger": "D61 independent referential warrant and premise-strength review"
+    },
+    {
+      "id": "I-D60-E04",
+      "from": "P60-OUTCHANGE",
+      "to": "Q60-DET",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B1787_published_main_and_same_B_preface_emendation",
+      "anchor": "AA III023 / AA III119–124 / AA III191–193",
+      "warrant": "Time measures borrow external changes but their actuality still needs justification",
+      "alternatives": [
+        "Treating formal presentation as token empirical object",
+        "Mixing author-proposed replacement with edited main printed text"
+      ],
+      "revision_trigger": "D61 independent referential warrant and premise-strength review"
+    },
+    {
+      "id": "I-D60-E05",
+      "from": "P60-PERMINNER",
+      "to": "Q60-EXHAUST",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B1787_published_main_and_same_B_preface_emendation",
+      "anchor": "AA III023 / AA III119–124 / AA III191–193",
+      "warrant": "Internal representations vary and need a distinct persistent correlate",
+      "alternatives": [
+        "Treating formal presentation as token empirical object",
+        "Mixing author-proposed replacement with edited main printed text"
+      ],
+      "revision_trigger": "D61 independent referential warrant and premise-strength review"
+    },
+    {
+      "id": "I-D60-E06",
+      "from": "P60-AMEND",
+      "to": "P60-PERMINNER",
+      "relation": "SUPPORTS",
+      "status": "open",
+      "version_scope": "B1787_published_main_and_same_B_preface_emendation",
+      "anchor": "AA III023 / AA III119–124 / AA III191–193",
+      "warrant": "B Preface explicitly gives reasons for author-proposed revised exclusion",
+      "alternatives": [
+        "Treating formal presentation as token empirical object",
+        "Mixing author-proposed replacement with edited main printed text"
+      ],
+      "revision_trigger": "D61 independent referential warrant and premise-strength review"
+    },
+    {
+      "id": "I-D60-E07",
+      "from": "P60-AMEND",
+      "to": "P60-MAIN",
+      "relation": "VARIANT_OF",
+      "status": "open",
+      "version_scope": "B1787_published_main_and_same_B_preface_emendation",
+      "anchor": "AA III023 / AA III119–124 / AA III191–193",
+      "warrant": "Same 1787 B edition author correction proposal versus main printed wording; not 1781 A / 1787 B variant",
+      "alternatives": [
+        "Treating formal presentation as token empirical object",
+        "Mixing author-proposed replacement with edited main printed text"
+      ],
+      "revision_trigger": "D61 independent referential warrant and premise-strength review"
+    },
+    {
+      "id": "I-D60-E08",
+      "from": "P60-MAIN",
+      "to": "Q60-PROOF",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B1787_published_main_and_same_B_preface_emendation",
+      "anchor": "AA III023 / AA III119–124 / AA III191–193",
+      "warrant": "Main B275 proof's inner exclusion and outer existence rely on a controversial bridge",
+      "alternatives": [
+        "Treating formal presentation as token empirical object",
+        "Mixing author-proposed replacement with edited main printed text"
+      ],
+      "revision_trigger": "D61 independent referential warrant and premise-strength review"
+    },
+    {
+      "id": "I-D60-E09",
+      "from": "P60-PERMREP",
+      "to": "Q60-EXHAUST",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B1787_published_main_and_same_B_preface_emendation",
+      "anchor": "AA III023 / AA III119–124 / AA III191–193",
+      "warrant": "Recurring internal sound does not automatically count as enduring external object",
+      "alternatives": [
+        "Treating formal presentation as token empirical object",
+        "Mixing author-proposed replacement with edited main printed text"
+      ],
+      "revision_trigger": "D61 independent referential warrant and premise-strength review"
+    },
+    {
+      "id": "I-D60-E10",
+      "from": "C60-LINE",
+      "to": "P60-SYN",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B1787_published_main_and_same_B_preface_emendation",
+      "anchor": "AA III023 / AA III119–124 / AA III191–193",
+      "warrant": "Imagined space-line motion is not verified actual spatial object motion",
+      "alternatives": [
+        "Treating formal presentation as token empirical object",
+        "Mixing author-proposed replacement with edited main printed text"
+      ],
+      "revision_trigger": "D61 independent referential warrant and premise-strength review"
+    },
+    {
+      "id": "I-D60-E11",
+      "from": "C60-CART",
+      "to": "Q60-DET",
+      "relation": "SUPPORTS",
+      "status": "open",
+      "version_scope": "B1787_published_main_and_same_B_preface_emendation",
+      "anchor": "AA III023 / AA III119–124 / AA III191–193",
+      "warrant": "Weaker I-think does not necessarily grant T determined",
+      "alternatives": [
+        "Treating formal presentation as token empirical object",
+        "Mixing author-proposed replacement with edited main printed text"
+      ],
+      "revision_trigger": "D61 independent referential warrant and premise-strength review"
+    },
+    {
+      "id": "I-D60-E12",
+      "from": "Q60-DET",
+      "to": "Q60-PROOF",
+      "relation": "DEPENDS_ON",
+      "status": "open",
+      "version_scope": "B1787_published_main_and_same_B_preface_emendation",
+      "anchor": "AA III023 / AA III119–124 / AA III191–193",
+      "warrant": "Determined inner experience is the premise of the Refutation proof",
+      "alternatives": [
+        "Treating formal presentation as token empirical object",
+        "Mixing author-proposed replacement with edited main printed text"
+      ],
+      "revision_trigger": "D61 independent referential warrant and premise-strength review"
+    },
+    {
+      "id": "I-D60-E13",
+      "from": "Q60-EXHAUST",
+      "to": "Q60-PROOF",
+      "relation": "DEPENDS_ON",
+      "status": "open",
+      "version_scope": "B1787_published_main_and_same_B_preface_emendation",
+      "anchor": "AA III023 / AA III119–124 / AA III191–193",
+      "warrant": "Exclusion of all valid inner temporal referents must be independently warranted",
+      "alternatives": [
+        "Treating formal presentation as token empirical object",
+        "Mixing author-proposed replacement with edited main printed text"
+      ],
+      "revision_trigger": "D61 independent referential warrant and premise-strength review"
+    },
+    {
+      "id": "I-D60-E14",
+      "from": "Q60-EXTERNAL",
+      "to": "Q60-PROOF",
+      "relation": "DEPENDS_ON",
+      "status": "open",
+      "version_scope": "B1787_published_main_and_same_B_preface_emendation",
+      "anchor": "AA III023 / AA III119–124 / AA III191–193",
+      "warrant": "Actuality of outer sense needs proof not mere vocabulary",
+      "alternatives": [
+        "Treating formal presentation as token empirical object",
+        "Mixing author-proposed replacement with edited main printed text"
+      ],
+      "revision_trigger": "D61 independent referential warrant and premise-strength review"
+    },
+    {
+      "id": "I-D60-E15",
+      "from": "P60-TOKEN",
+      "to": "Q60-EXTERNAL",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B1787_published_main_and_same_B_preface_emendation",
+      "anchor": "AA III023 / AA III119–124 / AA III191–193",
+      "warrant": "Global exteriority cannot certify a particular apparent spatial object",
+      "alternatives": [
+        "Treating formal presentation as token empirical object",
+        "Mixing author-proposed replacement with edited main printed text"
+      ],
+      "revision_trigger": "D61 independent referential warrant and premise-strength review"
+    },
+    {
+      "id": "I-D60-E16",
+      "from": "I60-MATERIAL",
+      "to": "Q60-EXTERNAL",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B1787_published_main_and_same_B_preface_emendation",
+      "anchor": "AA III023 / AA III119–124 / AA III191–193",
+      "warrant": "Material source dependence does not independently establish target's present referent",
+      "alternatives": [
+        "Treating formal presentation as token empirical object",
+        "Mixing author-proposed replacement with edited main printed text"
+      ],
+      "revision_trigger": "D61 independent referential warrant and premise-strength review"
+    },
+    {
+      "id": "I-D60-E17",
+      "from": "P60-OUTCHANGE",
+      "to": "Q60-PROOF",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B1787_published_main_and_same_B_preface_emendation",
+      "anchor": "AA III023 / AA III119–124 / AA III191–193",
+      "warrant": "External change may be a stronger empirical temporal reference than a purely formal line image",
+      "alternatives": [
+        "Treating formal presentation as token empirical object",
+        "Mixing author-proposed replacement with edited main printed text"
+      ],
+      "revision_trigger": "D61 independent referential warrant and premise-strength review"
+    },
+    {
+      "id": "I-D60-E18",
+      "from": "P60-THINK",
+      "to": "C60-CART",
+      "relation": "SUPPORTS",
+      "status": "open",
+      "version_scope": "B1787_published_main_and_same_B_preface_emendation",
+      "anchor": "AA III023 / AA III119–124 / AA III191–193",
+      "warrant": "Self-existence awareness is a weaker premise than determined temporal experience",
+      "alternatives": [
+        "Treating formal presentation as token empirical object",
+        "Mixing author-proposed replacement with edited main printed text"
+      ],
+      "revision_trigger": "D61 independent referential warrant and premise-strength review"
+    },
+    {
+      "id": "I-D60-E19",
+      "from": "P60-PERMINNER",
+      "to": "P60-MAIN",
+      "relation": "INTERPRETS",
+      "status": "open",
+      "version_scope": "B1787_published_main_and_same_B_preface_emendation",
+      "anchor": "AA III023 / AA III119–124 / AA III191–193",
+      "warrant": "Preface proposed narrower wording explains main text's intended inner intuition exclusion",
+      "alternatives": [
+        "Treating formal presentation as token empirical object",
+        "Mixing author-proposed replacement with edited main printed text"
+      ],
+      "revision_trigger": "D61 independent referential warrant and premise-strength review"
+    }
+  ]
+}
