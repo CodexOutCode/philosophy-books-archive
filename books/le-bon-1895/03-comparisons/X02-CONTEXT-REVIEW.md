@@ -1,5 +1,7 @@
 # X02｜历史语境限缩复核：LB-11 / LB-16 / LB-25
 
+> **第六轮增量**：Sighele 1892年法译初版已取得并目检 [X02-SIGHELE-1892-DIRECT历史对照](X02-1892-SIGHELE-DIRECT-HISTORICAL-CHECK.md)，可直接从原书核查集体性质非简单相加、Ferri化学类比和群体刑事归责，替代此前只通过Lombroso同代转述的部分；**不改变LB-11/16/25旧批注判定或将思想相似认成抄袭**。
+
 > **第四轮证据升级**：现已直接目检Gallica来源1895初印影页 **24/27/69/144/146**，逐页索引与原句核见 [X02影像审查表](../01-sources/X02-1895-SCAN-VERIFICATION.md)。下方“原印页未实见”只代表此前状态；以上五页现已目检，但全书影像校勘与外审均未完成。p.67是第二卷章首提要，race最强的正式正文在p.69。
 
 > 2026-11-01，任务 B。来源逐项见 [X02-HISTORICAL-SOURCES](../01-sources/X02-HISTORICAL-SOURCES.md)。复用 N06、N10、N27 与当前[30项主数据](../02-annotations/annotations.json)，不重做N01–N32、不改冻结判定。
