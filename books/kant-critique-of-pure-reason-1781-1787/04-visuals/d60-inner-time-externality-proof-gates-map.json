@@ -394,11 +394,11 @@
       "id": "I-D60-E07",
       "from": "P60-AMEND",
       "to": "P60-MAIN",
-      "relation": "VARIANT_OF",
+      "relation": "QUALIFIES",
       "status": "open",
       "version_scope": "B1787_published_main_and_same_B_preface_emendation",
       "anchor": "AA III023 / AA III119–124 / AA III191–193",
-      "warrant": "Same 1787 B edition author correction proposal versus main printed wording; not 1781 A / 1787 B variant",
+      "warrant": "Author's explicit proposed amendment to B275 is preserved separately from the same 1787 edition's printed B275 sentence; not an A/B variant.",
       "alternatives": [
         "Treating formal presentation as token empirical object",
         "Mixing author-proposed replacement with edited main printed text"
