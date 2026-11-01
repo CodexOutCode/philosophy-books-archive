@@ -27,3 +27,9 @@
 - 关于性别、所谓race、职业与群体能力的可靠同条件对照数据不在本任务中；历史语境不能代替其经验核证。
 - 历史用语是被检视的对象，绝不等同今天的人口学分类或人格价值。
 - 记录时间2026-11-01；已读范围仅如上。作者自检而非独立审稿；未创建、启用、触发或运行 GitHub Actions/CI；若有首印页/真正引证链另作增量，不静默改历史结论。
+
+## 第五轮新增来源：意大利犯罪学同期证词（版本等级）
+
+**Lombroso, Cesare**，[《Les Applications de l'anthropologie criminelle》，Paris: Félix Alcan, 1892](https://data.decalog.net/enap1/Liens/fonds/T7F7.pdf)：原刊同期著作p.98–104具名讨论Sighele1891研究。**仅PDF全文文字层可检索/读，截图工具因17.6MB文件大小拒绝，未直接目检印影**。Lombroso介绍他人的观点属**同时代二手叙述**，不可假称读到Sighele本人1891意文/1892法译原句。
+
+**Bovo, Elena**，2018学术研究，[《Il carattere della nazione》中的《La folla: principio di costruzione o di dissoluzione della nazione?》](https://www.unistrapg.it/sites/default/files/docs/university-press/il-carattere-di-una-nazione.pdf#page=111)：p.111–112**截图已目检**；可为Le Bon的民族本质解释与意大利学派的司法/情境问题提供后出史学对照；该文脚注51称1892法译序言p.VI–VII某段未见于1891意文本，此版本区别**仅由后出研究指出，本站还未实页双版核对**。结果应用与限制见[独立X02对照](../03-comparisons/X02-ITALIAN-CRIMINOLOGY-CONTEXT.md)。
