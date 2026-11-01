@@ -1,0 +1,504 @@
+{
+  "schema_version": "0.1",
+  "status": "D58_BOUNDED_ACTION_CRITERION_AND_REALITY_INTERPRETATION_A_FACSIMILE_B_TRANSCRIPTION",
+  "note": "Local graph not merged into D8 master; edge labels indicate support/qualification, not deductive proof. A204–206 original page images directly visually read. B249–251 historic print images not seen. No external independent review, CI or graph visual rendering.",
+  "nodes": [
+    {
+      "id": "S58-A204",
+      "kind": "TEXT_ANCHOR",
+      "label": "A204 historic Fraktur: action force substance and explicit circle warning",
+      "version": "A1781",
+      "anchors": [
+        "A204"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "T",
+      "rationale": "D58 evidence-graded cross-passages; original A204–206 visually verified, B249–251 only scholarly line transcription; not externally blind-reviewed.",
+      "source_refs": [
+        "KCPR-126"
+      ],
+      "revision_trigger": "D59 actuality-anchor and action independent admissibility audit."
+    },
+    {
+      "id": "S58-A205",
+      "kind": "TEXT_ANCHOR",
+      "label": "A205 historic Fraktur: action is a sufficient empirical criterion of phenomenal substantiality",
+      "version": "A1781",
+      "anchors": [
+        "A205"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "T",
+      "rationale": "D58 evidence-graded cross-passages; original A204–206 visually verified, B249–251 only scholarly line transcription; not externally blind-reviewed.",
+      "source_refs": [
+        "KCPR-126"
+      ],
+      "revision_trigger": "D59 actuality-anchor and action independent admissibility audit."
+    },
+    {
+      "id": "S58-A206",
+      "kind": "TEXT_ANCHOR",
+      "label": "A206 historic Fraktur: action proof remains restricted to substance as appearance",
+      "version": "A1781",
+      "anchors": [
+        "A206"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "T",
+      "rationale": "D58 evidence-graded cross-passages; original A204–206 visually verified, B249–251 only scholarly line transcription; not externally blind-reviewed.",
+      "source_refs": [
+        "KCPR-126"
+      ],
+      "revision_trigger": "D59 actuality-anchor and action independent admissibility audit."
+    },
+    {
+      "id": "S58-B",
+      "kind": "TEXT_ANCHOR",
+      "label": "B249–251 AA III176–177: action criterion and warning retained in B text",
+      "version": "B1787",
+      "anchors": [
+        "B249–251"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "T",
+      "rationale": "D58 evidence-graded cross-passages; original A204–206 visually verified, B249–251 only scholarly line transcription; not externally blind-reviewed.",
+      "source_refs": [
+        "KCPR-071"
+      ],
+      "revision_trigger": "D59 actuality-anchor and action independent admissibility audit."
+    },
+    {
+      "id": "P58-P1",
+      "kind": "PREMISE",
+      "label": "First Analogy requires persistence for objective temporal determination",
+      "version": "A+B",
+      "anchors": [
+        "A188–189",
+        "B231–232"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "I",
+      "rationale": "D58 evidence-graded cross-passages; original A204–206 visually verified, B249–251 only scholarly line transcription; not externally blind-reviewed.",
+      "source_refs": [
+        "KCPR-072",
+        "KCPR-123"
+      ],
+      "revision_trigger": "D59 actuality-anchor and action independent admissibility audit."
+    },
+    {
+      "id": "C58-ACTION",
+      "kind": "CONCLUSION",
+      "label": "Empirically qualified action can be a sufficient criterion for a substance as appearance",
+      "version": "A+B",
+      "anchors": [
+        "A204–206",
+        "B249–251"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "I",
+      "rationale": "D58 evidence-graded cross-passages; original A204–206 visually verified, B249–251 only scholarly line transcription; not externally blind-reviewed.",
+      "source_refs": [
+        "KCPR-071",
+        "KCPR-126"
+      ],
+      "revision_trigger": "D59 actuality-anchor and action independent admissibility audit."
+    },
+    {
+      "id": "Q58-ADMIT",
+      "kind": "OPEN_QUESTION",
+      "label": "Which warrants independently establish a genuinely objective action rather than a dream narrative?",
+      "version": "researcher",
+      "anchors": [
+        "D58 §§2,4"
+      ],
+      "status": "open",
+      "evidence_type": "I",
+      "rationale": "D58 evidence-graded cross-passages; original A204–206 visually verified, B249–251 only scholarly line transcription; not externally blind-reviewed.",
+      "source_refs": [
+        "KCPR-071",
+        "KCPR-099"
+      ],
+      "revision_trigger": "D59 actuality-anchor and action independent admissibility audit."
+    },
+    {
+      "id": "P58-P3",
+      "kind": "PREMISE",
+      "label": "Reciprocal influence enables objective coexistence of empirically interconnected spatial substances",
+      "version": "A+B",
+      "anchors": [
+        "A211–215",
+        "B256–262"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "I",
+      "rationale": "D58 evidence-graded cross-passages; original A204–206 visually verified, B249–251 only scholarly line transcription; not externally blind-reviewed.",
+      "source_refs": [
+        "KCPR-093"
+      ],
+      "revision_trigger": "D59 actuality-anchor and action independent admissibility audit."
+    },
+    {
+      "id": "P58-P2P",
+      "kind": "PREMISE",
+      "label": "Second Postulate: target actuality requires actual perception or law-governed connection to one",
+      "version": "A+B",
+      "anchors": [
+        "A225–226",
+        "B272–273"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "I",
+      "rationale": "D58 evidence-graded cross-passages; original A204–206 visually verified, B249–251 only scholarly line transcription; not externally blind-reviewed.",
+      "source_refs": [
+        "KCPR-093"
+      ],
+      "revision_trigger": "D59 actuality-anchor and action independent admissibility audit."
+    },
+    {
+      "id": "Q58-ANCHOR",
+      "kind": "OPEN_QUESTION",
+      "label": "Is the actual perception anchor independently warranted without presupposing the targeted external token?",
+      "version": "researcher",
+      "anchors": [
+        "D58 §§2.3,4"
+      ],
+      "status": "open",
+      "evidence_type": "I",
+      "rationale": "D58 evidence-graded cross-passages; original A204–206 visually verified, B249–251 only scholarly line transcription; not externally blind-reviewed.",
+      "source_refs": [
+        "KCPR-093",
+        "KCPR-111"
+      ],
+      "revision_trigger": "D59 actuality-anchor and action independent admissibility audit."
+    },
+    {
+      "id": "P58-DREAM",
+      "kind": "PREMISE",
+      "label": "A376 / 1783 AA IV290 / B278–279: token waking reality must be assessed by lawful coherence with actual experience",
+      "version": "A1781+1783+B1787",
+      "anchors": [
+        "A376",
+        "AA IV290",
+        "B278–279"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "I",
+      "rationale": "D58 evidence-graded cross-passages; original A204–206 visually verified, B249–251 only scholarly line transcription; not externally blind-reviewed.",
+      "source_refs": [
+        "KCPR-102",
+        "KCPR-099",
+        "KCPR-123"
+      ],
+      "revision_trigger": "D59 actuality-anchor and action independent admissibility audit."
+    },
+    {
+      "id": "Q58-TOKEN",
+      "kind": "OPEN_QUESTION",
+      "label": "Do empirical rules suffice for a decisive, universally applicable token dream/waking verdict?",
+      "version": "researcher",
+      "anchors": [
+        "D58 §§3–4"
+      ],
+      "status": "open",
+      "evidence_type": "I",
+      "rationale": "D58 evidence-graded cross-passages; original A204–206 visually verified, B249–251 only scholarly line transcription; not externally blind-reviewed.",
+      "source_refs": [
+        "KCPR-099",
+        "KCPR-123"
+      ],
+      "revision_trigger": "D59 actuality-anchor and action independent admissibility audit."
+    },
+    {
+      "id": "O58-CLOCK",
+      "kind": "OBJECTION",
+      "label": "Strong independently objective inner clock remains a countermodel obligation for B275",
+      "version": "researcher",
+      "anchors": [
+        "B275",
+        "D58 §4"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "I",
+      "rationale": "D58 evidence-graded cross-passages; original A204–206 visually verified, B249–251 only scholarly line transcription; not externally blind-reviewed.",
+      "source_refs": [
+        "KCPR-123"
+      ],
+      "revision_trigger": "D59 actuality-anchor and action independent admissibility audit."
+    },
+    {
+      "id": "O58-MAGNET",
+      "kind": "OBJECTION",
+      "label": "One observed iron-filings movement underdetermines which exact unseen explanatory mechanism is actual",
+      "version": "researcher",
+      "anchors": [
+        "B273",
+        "D58 §4"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "I",
+      "rationale": "D58 evidence-graded cross-passages; original A204–206 visually verified, B249–251 only scholarly line transcription; not externally blind-reviewed.",
+      "source_refs": [
+        "KCPR-093"
+      ],
+      "revision_trigger": "D59 actuality-anchor and action independent admissibility audit."
+    },
+    {
+      "id": "I58-MCN",
+      "kind": "INTERPRETATION",
+      "label": "McNulty 2023 reads actuality through perception and relational causal nexus, not bare mathematical possibility",
+      "version": "secondary",
+      "anchors": [
+        "Kantian Review 2023 §3"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "I",
+      "rationale": "D58 evidence-graded cross-passages; original A204–206 visually verified, B249–251 only scholarly line transcription; not externally blind-reviewed.",
+      "source_refs": [
+        "KCPR-127"
+      ],
+      "revision_trigger": "D59 actuality-anchor and action independent admissibility audit."
+    }
+  ],
+  "edges": [
+    {
+      "id": "I-D58-E01",
+      "from": "S58-A204",
+      "to": "C58-ACTION",
+      "relation": "ANCHORED_IN",
+      "status": "open",
+      "version_scope": "A1781_historic_print_A204-206+B1787_German_academy_transcription+1783_German_academy_transcription",
+      "anchor": "A188–189/A204–206/B249–251/B272–279/AA IV290",
+      "warrant": "A204 supplies action/force/substance route and circularity warning",
+      "alternatives": [
+        "Principle-to-application mistaken for mutual proof",
+        "Apparent dream action mistaken for empirically warranted action",
+        "Indirect inference treated as a unique target identification"
+      ],
+      "revision_trigger": "D59 independent actuality and objectivity admissibility test."
+    },
+    {
+      "id": "I-D58-E02",
+      "from": "S58-A205",
+      "to": "C58-ACTION",
+      "relation": "ANCHORED_IN",
+      "status": "open",
+      "version_scope": "A1781_historic_print_A204-206+B1787_German_academy_transcription+1783_German_academy_transcription",
+      "anchor": "A188–189/A204–206/B249–251/B272–279/AA IV290",
+      "warrant": "A205 explicitly names action as sufficient empirical criterion",
+      "alternatives": [
+        "Principle-to-application mistaken for mutual proof",
+        "Apparent dream action mistaken for empirically warranted action",
+        "Indirect inference treated as a unique target identification"
+      ],
+      "revision_trigger": "D59 independent actuality and objectivity admissibility test."
+    },
+    {
+      "id": "I-D58-E03",
+      "from": "S58-A206",
+      "to": "C58-ACTION",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "A1781_historic_print_A204-206+B1787_German_academy_transcription+1783_German_academy_transcription",
+      "anchor": "A188–189/A204–206/B249–251/B272–279/AA IV290",
+      "warrant": "A206 explicitly limits the result to substance as phenomenon",
+      "alternatives": [
+        "Principle-to-application mistaken for mutual proof",
+        "Apparent dream action mistaken for empirically warranted action",
+        "Indirect inference treated as a unique target identification"
+      ],
+      "revision_trigger": "D59 independent actuality and objectivity admissibility test."
+    },
+    {
+      "id": "I-D58-E04",
+      "from": "S58-B",
+      "to": "C58-ACTION",
+      "relation": "ANCHORED_IN",
+      "status": "open",
+      "version_scope": "A1781_historic_print_A204-206+B1787_German_academy_transcription+1783_German_academy_transcription",
+      "anchor": "A188–189/A204–206/B249–251/B272–279/AA IV290",
+      "warrant": "B counterpart retains same functional criterion",
+      "alternatives": [
+        "Principle-to-application mistaken for mutual proof",
+        "Apparent dream action mistaken for empirically warranted action",
+        "Indirect inference treated as a unique target identification"
+      ],
+      "revision_trigger": "D59 independent actuality and objectivity admissibility test."
+    },
+    {
+      "id": "I-D58-E05",
+      "from": "P58-P1",
+      "to": "C58-ACTION",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "A1781_historic_print_A204-206+B1787_German_academy_transcription+1783_German_academy_transcription",
+      "anchor": "A188–189/A204–206/B249–251/B272–279/AA IV290",
+      "warrant": "The P1 transcendental rule is conceptually prior to later empirical identification, not proved anew by its application",
+      "alternatives": [
+        "Principle-to-application mistaken for mutual proof",
+        "Apparent dream action mistaken for empirically warranted action",
+        "Indirect inference treated as a unique target identification"
+      ],
+      "revision_trigger": "D59 independent actuality and objectivity admissibility test."
+    },
+    {
+      "id": "I-D58-E06",
+      "from": "Q58-ADMIT",
+      "to": "C58-ACTION",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "A1781_historic_print_A204-206+B1787_German_academy_transcription+1783_German_academy_transcription",
+      "anchor": "A188–189/A204–206/B249–251/B272–279/AA IV290",
+      "warrant": "Genuinely objective action cannot be a merely subjective dream succession",
+      "alternatives": [
+        "Principle-to-application mistaken for mutual proof",
+        "Apparent dream action mistaken for empirically warranted action",
+        "Indirect inference treated as a unique target identification"
+      ],
+      "revision_trigger": "D59 independent actuality and objectivity admissibility test."
+    },
+    {
+      "id": "I-D58-E07",
+      "from": "C58-ACTION",
+      "to": "P58-P2P",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "A1781_historic_print_A204-206+B1787_German_academy_transcription+1783_German_academy_transcription",
+      "anchor": "A188–189/A204–206/B249–251/B272–279/AA IV290",
+      "warrant": "Empirical substantiality alone does not make every target object actual without the actuality postulate",
+      "alternatives": [
+        "Principle-to-application mistaken for mutual proof",
+        "Apparent dream action mistaken for empirically warranted action",
+        "Indirect inference treated as a unique target identification"
+      ],
+      "revision_trigger": "D59 independent actuality and objectivity admissibility test."
+    },
+    {
+      "id": "I-D58-E08",
+      "from": "P58-P3",
+      "to": "P58-P2P",
+      "relation": "SUPPORTS",
+      "status": "open",
+      "version_scope": "A1781_historic_print_A204-206+B1787_German_academy_transcription+1783_German_academy_transcription",
+      "anchor": "A188–189/A204–206/B249–251/B272–279/AA IV290",
+      "warrant": "Reciprocity is a distinct relation among the Analogies used for lawful perception connections",
+      "alternatives": [
+        "Principle-to-application mistaken for mutual proof",
+        "Apparent dream action mistaken for empirically warranted action",
+        "Indirect inference treated as a unique target identification"
+      ],
+      "revision_trigger": "D59 independent actuality and objectivity admissibility test."
+    },
+    {
+      "id": "I-D58-E09",
+      "from": "P58-P2P",
+      "to": "Q58-ANCHOR",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "A1781_historic_print_A204-206+B1787_German_academy_transcription+1783_German_academy_transcription",
+      "anchor": "A188–189/A204–206/B249–251/B272–279/AA IV290",
+      "warrant": "Target reality inference requires an actual anchor and a licensed empirical link",
+      "alternatives": [
+        "Principle-to-application mistaken for mutual proof",
+        "Apparent dream action mistaken for empirically warranted action",
+        "Indirect inference treated as a unique target identification"
+      ],
+      "revision_trigger": "D59 independent actuality and objectivity admissibility test."
+    },
+    {
+      "id": "I-D58-E10",
+      "from": "P58-DREAM",
+      "to": "Q58-TOKEN",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "A1781_historic_print_A204-206+B1787_German_academy_transcription+1783_German_academy_transcription",
+      "anchor": "A188–189/A204–206/B249–251/B272–279/AA IV290",
+      "warrant": "General outer actuality is not token-level verdict",
+      "alternatives": [
+        "Principle-to-application mistaken for mutual proof",
+        "Apparent dream action mistaken for empirically warranted action",
+        "Indirect inference treated as a unique target identification"
+      ],
+      "revision_trigger": "D59 independent actuality and objectivity admissibility test."
+    },
+    {
+      "id": "I-D58-E11",
+      "from": "Q58-ANCHOR",
+      "to": "Q58-TOKEN",
+      "relation": "DEPENDS_ON",
+      "status": "open",
+      "version_scope": "A1781_historic_print_A204-206+B1787_German_academy_transcription+1783_German_academy_transcription",
+      "anchor": "A188–189/A204–206/B249–251/B272–279/AA IV290",
+      "warrant": "Casewise decision relies on independent actual-experience standards",
+      "alternatives": [
+        "Principle-to-application mistaken for mutual proof",
+        "Apparent dream action mistaken for empirically warranted action",
+        "Indirect inference treated as a unique target identification"
+      ],
+      "revision_trigger": "D59 independent actuality and objectivity admissibility test."
+    },
+    {
+      "id": "I-D58-E12",
+      "from": "O58-CLOCK",
+      "to": "Q58-ADMIT",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "A1781_historic_print_A204-206+B1787_German_academy_transcription+1783_German_academy_transcription",
+      "anchor": "A188–189/A204–206/B249–251/B272–279/AA IV290",
+      "warrant": "B275 still needs to exclude an independently objective internal time reference",
+      "alternatives": [
+        "Principle-to-application mistaken for mutual proof",
+        "Apparent dream action mistaken for empirically warranted action",
+        "Indirect inference treated as a unique target identification"
+      ],
+      "revision_trigger": "D59 independent actuality and objectivity admissibility test."
+    },
+    {
+      "id": "I-D58-E13",
+      "from": "O58-MAGNET",
+      "to": "Q58-ANCHOR",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "A1781_historic_print_A204-206+B1787_German_academy_transcription+1783_German_academy_transcription",
+      "anchor": "A188–189/A204–206/B249–251/B272–279/AA IV290",
+      "warrant": "An actual effect need not uniquely identify the precise unseen cause",
+      "alternatives": [
+        "Principle-to-application mistaken for mutual proof",
+        "Apparent dream action mistaken for empirically warranted action",
+        "Indirect inference treated as a unique target identification"
+      ],
+      "revision_trigger": "D59 independent actuality and objectivity admissibility test."
+    },
+    {
+      "id": "I-D58-E14",
+      "from": "I58-MCN",
+      "to": "P58-P2P",
+      "relation": "INTERPRETS",
+      "status": "open",
+      "version_scope": "A1781_historic_print_A204-206+B1787_German_academy_transcription+1783_German_academy_transcription",
+      "anchor": "A188–189/A204–206/B249–251/B272–279/AA IV290",
+      "warrant": "Modern interpretive nexus, no independence of specific object proof",
+      "alternatives": [
+        "Principle-to-application mistaken for mutual proof",
+        "Apparent dream action mistaken for empirically warranted action",
+        "Indirect inference treated as a unique target identification"
+      ],
+      "revision_trigger": "D59 independent actuality and objectivity admissibility test."
+    },
+    {
+      "id": "I-D58-E15",
+      "from": "P58-P1",
+      "to": "Q58-ADMIT",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "A1781_historic_print_A204-206+B1787_German_academy_transcription+1783_German_academy_transcription",
+      "anchor": "A188–189/A204–206/B249–251/B272–279/AA IV290",
+      "warrant": "Rule applicability to object experience does not automatically certify a token event",
+      "alternatives": [
+        "Principle-to-application mistaken for mutual proof",
+        "Apparent dream action mistaken for empirically warranted action",
+        "Indirect inference treated as a unique target identification"
+      ],
+      "revision_trigger": "D59 independent actuality and objectivity admissibility test."
+    }
+  ]
+}
