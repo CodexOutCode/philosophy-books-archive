@@ -100,6 +100,8 @@
 
 | K67 | P1 | D57 A188–189/B231–232 持存经验判准延后、1783《导论》§§47–49 与 B275 内在持存排他性审计 | K41,K42,K63,K64,K65,K66 | d57-permanence-empirical-criterion-and-prolegomena-1783.md、d57-permanence-empirical-criterion-ledger.csv、d57-empirical-criterion-outer-reference-map.json、KCPR-123–125 | 双版第一类比将经验判准留待后文；1783已区分经验空间实在与物自身；I57-PURE/STATE/CLOCK三分，G57-TIME/BEARER/OUTER独立证明门 | IN_PROGRESS | R57-01–16、局部图10节点11边；德文学术转录已核，1787正文原印页图未见；强内钟及量词推论仍OPEN；无独立哲学盲审 | D58追查判准由第二/第三类比和经验公设如何兑现，交叉A376/1783§49/B279；保持Draft禁CI |
 
+| K68 | P1 | D58 第一类比延后经验判准由第二类比“行动”兑现：另核 P3互惠、第二公设现实性、A376/1783 IV290/B279 梦境准则 | K39,K42,K43,K52,K53,K55,K56,K57,K65,K66,K67 | d58-action-substantiality-actuality-dream-criteria.md、d58-action-actuality-criteria-ledger.csv、d58-criterion-gates-argument-map.json、KCPR-126–127 | A204–205 与 B249–251 将行动（Handlung）明定为实体性的充分经验判准，康德提示避免错误循环；A204–206首版原印3张目视；第二公设真实知觉或依类比间接实在性；1783真梦规则在 AA IV290注III而非§49 | IN_PROGRESS | R58-01–22、局部图15节点15边；B历史印页图未见；主观似行动与实际客观行动的入门许可OPEN；B275强内钟排除未获独立证成；无独立哲学盲审 | D59聚焦“客观行动”和“实际知觉锚点”的非循环认证，避免自证；取得B249–251及B278–279原印页；Draft禁Actions/CI |
+
 ## 固定阶段终点
 
 本阶段目标是建立研究工作台和明确下一项原典核验任务；不宣称完成全书校勘、全书翻译或现代研究系统综述。遇到新问题时新增 TODO，不扩大已冻结批次。
