@@ -9,9 +9,15 @@
 - 两个连接词不只是新旧拼写。A1选择可能强调“即便只是可能之王国，仍应立法式行动”的让步；A2可能突出“正因自我立法使王国可能，故应如此行动”的推导；**两者是解释性候选，不代表已经复核印字、证成作者动机或逻辑有效性**。
 - 为避免污染V008仅跟踪原印p80三件事的定义，单独编号`X-438-DENN-DEM`，类别`ADJACENT_OTHER_PAGE_AUTHOR_EDITION_DIFFERENCE_D1`、初印p83.23、AA438.18。**不新增主V-010，不把V008认成已核，也不扩大主P001/P002分母**。
 
+## 新发现｜原印p84.13 `aller`（两早版）与AA438.30–31 `allen`（后期修订）
+
+[Orr异文说明#119](https://groundlaying.appspot.com/html/diffNotes.html)明确列：1785初版p84.13与1786第二版p84.13均为`der categorische Imperativ **aller** vernünftigen Wesen vorschreibt`，而后期校改本1786v及1903学院版采用`**allen** vernünftigen Wesen`。前者可按**属格**读成“所有理性存在者的定言命令规定其规则”，后者按**与格**读成“定言命令向所有理性存在者规定规则”；二者**主谓宾／受令者的局部句法关系不一样**，但不据此臆测康德在1786改变普遍道德原则。此前中文正文按AA与格层处理；现已**在连续译稿加入早印候选分译**，没有把编辑修订回写两种早版。
+
+**原印证据限制**：目标1785初版可在[巴伐利亚州立图书馆BSB书目](https://www.digitale-sammlungen.de/en/details/bsb10926990)定位（152 scans）；1786二版可在[帕德博恩馆藏](https://digital.ub.uni-paderborn.de/eab/content/titleinfo/8074371)定位（其IIIF目录含第80印页的画布定位），但本轮这些网页/IIIF未能实际交付可核读的目标页影像，另整书下载接口有体积限制；**未取得1785/1786 p80或p84的D3**，不得给主V九项或本X项增验收分。Orr数字转录不应冒充实印原件。详细见[专项审计](AA438-ALLER-ALLEN-AND-COLEGISLATOR-STANDPOINT-2026.md)与[邻接异文登记](../01-sources/ADJACENT-SECOND-SECTION-EDITION-LOCI-2026.json)。
+
 ## 二、别把两层“目的王国可能”揉成“已经实现”
 
-[AA4:438.16–21](https://korpora.org/kant/aa04/438.html)由人格的普遍立法得出一个*可能*的目的王国及“按立法成员准则行动”的要求。但[AA4:438.29–439.03](https://korpora.org/kant/aa04/438.html)随即承认：普遍遵守才可能实际形成对应秩序，个体不能保证其他人遵守，也不能保证自然状况以幸福奖偿自己。**这不是康德取消义务的条件**。
+[AA4:438.16–21](https://korpora.org/kant/aa04/438.html)由人格的普遍立法得出一个*可能*的目的王国及“按立法成员准则行动”的要求。但[AA4:438.29–439.03](https://korpora.org/kant/aa04/438.html)接着提出：若普遍遵守即可实际形成对应秩序（`R → E`），但个体不能保证其他人遵守，也不能保证自然状况以幸福奖偿自己。**这不是康德取消义务的条件**。
 
 正式分三层：
 1. **POSSIBILITY**：理性存在者能够设想并作为自主立法者参与可能的目的王国（不是“此国已现实存在”的史实断言）。

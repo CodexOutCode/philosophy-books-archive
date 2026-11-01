@@ -1,5 +1,9 @@
 # 唯一长期 TODO｜《道德形而上学奠基》
 
+## 2026-11-01 1785/1786 p84 `aller`与AA`allen`版别隔离及AA438立法者视角
+
+已直接更新[AA437–439译文与版别候选](../02-annotations/AA437-439-GOOD-WILL-TO-KINGDOM-AUTONOMY-DUTY-VERSIONED-2026.md)：AA438.30–31的`allen`为后期AA与格读法，但1785和1786作者两版p84.13据Orr#119**均为`aller`属格**，属于后期修订而非作者1786改字；新增[邻接异文X-438-ALLER-ALLEN](../01-sources/ADJACENT-SECOND-SECTION-EDITION-LOCI-2026.json)和[专门学术/来源审计](../05-audit/AA438-ALLER-ALLEN-AND-COLEGISLATOR-STANDPOINT-2026.md)。AA438.13–16“站在每一其他理性立法者立场选准则”也已补进原译注、[论证模型](../03-comparisons/AA429-448-453-UNIVERSALITY-BRIDGE-2026.json)，不与经验同情或命令客观性已证成混淆。旧审计残留“普遍遵守**才可能**实现”与此前`R→E`矛盾，亦已修复。本轮已定位BSB1785、Paderborn1786书目与IIIF目录，但**未成功打开目标历史纸印图**：1785 D3主V0/9、1786 D3主V8/9、新X D3零、哲学独审0/7均不变。PR38继续Draft，禁Actions/CI；不要重复数字D1检索，可先取可目视的作者双版页图或组织真实独立审读。
+
 ## 2026-11-01 AA438条件方向与AA440中文句法修订｜直接改原译与原审计
 
 [AA437–439连续工作译稿](../02-annotations/AA437-439-GOOD-WILL-TO-KINGDOM-AUTONOMY-DUTY-VERSIONED-2026.md)已修`wenn sie allgemein befolgt würden`：旧“**只有当普遍遵守，目的王国才会形成**”把原文条件`R→E`误写为必要条件`E→R`；现改“**如果普遍遵守，目的王国就会实际形成**”。同时修订[AA438–439专项审计](../05-audit/AA438-439-DENN-DEM-KINGDOM-PERMISSIBILITY-VALIDITY-AUDIT-2026.md)，并在[机器模型](../03-comparisons/AA429-448-453-UNIVERSALITY-BRIDGE-2026.json)加入条件方向与反向误译反模型。另把[AA439–441译稿](../02-annotations/AA439-441-DIGNITY-AUTONOMY-HETERONOMY-VERSIONED-CHINESE-2026.md)AA440.08–13由分号碎句修成完整的“作为普遍立法主体的理念中意志→敬重对象”关系。Kleingeld2020《How to Use Someone ‘Merely as a Means’》官方开放全文§3.1–3.2提供“准则约束的是行动者实践推理”的解释，**她明确未在此文论证禁止仅作为手段的正当性**，故不改变独立审读0/7。1785/1786旧印D3未新增，PR38仍Draft，禁GitHub Actions/CI。下一项针对AA437–438从普遍法则到各主体作为最高限制条件的非循环理由，寻求**独立的审稿判断**，不再重复同一作者自审。

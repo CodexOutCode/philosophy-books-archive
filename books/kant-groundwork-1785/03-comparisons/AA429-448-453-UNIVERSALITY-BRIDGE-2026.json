@@ -10,7 +10,9 @@
     "AA4:453.03-454.19",
     "AA4:437.21-438.07",
     "AA4:438.29-439.03",
-    "AA4:440.08-13"
+    "AA4:440.08-13",
+    "AA4:438.08-16",
+    "AA4:438.30-31"
   ],
   "source_level": "AA digital text checked here; earlier AA1903 facsimile checks are separate; no new A1/A2 D3 evidence",
   "claims": [
@@ -67,6 +69,12 @@
       "at": "AA4:438.29-32",
       "claim": "Kant states if prescribed maxims were generally followed, a kingdom of ends would actually arise",
       "type": "text_attested_counterfactual_sufficient_condition_not_necessity_proved"
+    },
+    {
+      "id": "CO_LEGISLATOR_STANDPOINT",
+      "at": "AA4:438.13-16",
+      "claim": "Choose maxims from one's standpoint and that of every other rational being considered as a legislator",
+      "type": "explicit_text_author_reason_not_psychological_empathy"
     }
   ],
   "bridge_obligations": [
@@ -84,7 +92,8 @@
       "from": [
         "H_COMMON_REASON",
         "THREE_FORMULAE",
-        "H_LOCAL_REASON"
+        "H_LOCAL_REASON",
+        "CO_LEGISLATOR_STANDPOINT"
       ],
       "to": "H_OBJECTIVE",
       "missing_if_not_secured": "Kant DOES offer an explicit local argument in AA437.21–438.07 (not merely juxtaposition): objective universal law applied to each subject in the use of means is said to amount to each rational subject as supreme limiting end. Independently test the premise that every such subject must be given this normative limiting status rather than extracting it from formal universality alone.",
@@ -182,7 +191,9 @@
     "AA437_438_CONTAINS_NO_ARGUMENT_FOR_FORMULA_RELATION",
     "SAME_LAW_AUTHOR_CLAIM_ENTAILS_MUTUAL_ANALYTIC_EQUIVALENCE_PROVEN",
     "WENN_R_DANN_E_TRANSLATED_AS_ONLY_IF_R_THEN_E",
-    "REALIZATION_IF_COMPLIANCE_IMPLIES_NORMATIVE_VALIDITY_INDEPENDENTLY_PROVEN"
+    "REALIZATION_IF_COMPLIANCE_IMPLIES_NORMATIVE_VALIDITY_INDEPENDENTLY_PROVEN",
+    "A1_AND_A2_ALLER_CONTRAST_WRONGLY_REPORTED_AS_1786_ALLEN",
+    "ALLE_VERNUNFTIGE_WESEN_GRAMMATICAL_SCOPE_CHANGE_IMPUGNS_THEORY_WITHOUT_ARGUMENT"
   ],
   "review": {
     "independent_philosophy_review": "0/7 unchanged",
@@ -192,7 +203,7 @@
     "draft": true,
     "CI_disabled": true
   },
-  "followup": "Next academic independent review should test AA437-438 normativity of rational person as highest restricting condition while keeping AA438.29-32 R⇒E conditional direction; Kleingeld2020 §3.2 clarifies maxim-use but expressly defers justification of prohibition.",
+  "followup": "New AA438 print p84.13 ALLER/ALLEN editor-vs-author guard and distinct co-legislator standpoint; obtain readable 1785/1786 p80/p84 originals (D3 absent), then ask external reviewer to adjudicate normative transition in AA437–438",
   "formula_unity_436_438_2026": {
     "text_436_08_10": "deren die eine die anderen zwei von selbst in sich vereinigt",
     "literal_scope": "ONE of the three contains the other two; not EACH of the three",
@@ -242,5 +253,15 @@
     "NOT_text_proven": "E⇒R (necessary condition), K⇒E (law validity guarantees empirical realization), E⇒K (realization establishes validity)",
     "correction": "Old Chinese 只有当R才E changed to 如果R就E; old report logic also revised",
     "proof_boundary": "This conditional is within Kant's argument; formalization by project not stand-alone proof of feasibility or unconditional bindingness"
+  },
+  "edition_specific_clause_AA438_30": {
+    "A1_1785_D1": "aller vernünftigen Wesen (genitive)",
+    "A2_1786_D1": "aller vernünftigen Wesen (genitive)",
+    "AA1903_DIGITAL": "allen vernünftigen Wesen (dative)",
+    "editorial_revision_not_author_1786": true,
+    "locus": "Print p84.13 = AA4:438.30-31, Orr #119",
+    "original_A1_A2_image_checked": false,
+    "related_registry": "01-sources/ADJACENT-SECOND-SECTION-EDITION-LOCI-2026.json",
+    "semantic_boundary": "recipient in AA differs from belonging in original; neither reading by itself establishes rational beings' mutual respect or objective law justification"
   }
 }

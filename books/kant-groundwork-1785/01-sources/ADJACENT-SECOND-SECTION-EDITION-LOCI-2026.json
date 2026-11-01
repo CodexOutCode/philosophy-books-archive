@@ -35,6 +35,37 @@
       "audit": "books/kant-groundwork-1785/05-audit/AA438-439-DENN-DEM-KINGDOM-PERMISSIBILITY-VALIDITY-AUDIT-2026.md"
     },
     {
+      "id": "X-438-ALLER-ALLEN",
+      "page_1785": 84,
+      "line_1785": 13,
+      "reading_1785": "der categorische Imperativ aller vernünftigen Wesen vorschreibt",
+      "page_1786": 84,
+      "line_1786": 13,
+      "reading_1786": "der categorische Imperativ aller vernünftigen Wesen vorschreibt",
+      "AA": "4:438.30-31",
+      "AA_reading": "der kategorische Imperativ allen vernünftigen Wesen vorschreibt",
+      "category": "A1_A2_AGREE_VS_LATER_EDITORIAL_EMENDATION_D1_GENITIVE_TO_DATIVE",
+      "source_diffNotes_number": 119,
+      "source_1785_edition_original_image_seen": false,
+      "source_1786_edition_original_image_seen": false,
+      "a1_evidence": "D1_Orr_1785_printline_transcription_NOT_FACSIMILE",
+      "a2_evidence": "D1_Orr_1786_printline_transcription_NOT_FACSIMILE",
+      "AA_evidence": "D1_online_AA_text_checked_this_turn_not_new_print_image_sighting",
+      "grammar_1785_1786": "aller = genitive plural (all rational beings' categorical imperative); plausibly the genitive dependent on Imperativ",
+      "grammar_AA": "allen = dative plural (the categorical imperative prescribes the rule to all rational beings)",
+      "translation_early_candidate": "如果所有理性存在者的定言命令所规定规则对应的准则得到普遍遵守……",
+      "translation_AA": "如果定言命令要求一切理性存在者遵循的那些准则得到普遍遵守……",
+      "logic_guard": "Conditional remains R⇒E; change of case affects local attribution/recipient, does not itself change universal practical law",
+      "philosophical_conclusion": "OPEN until dual facsimile visual check; cannot infer author's 1786 philosophical revision from an editor's later emendation",
+      "source_1785": "https://groundlaying.appspot.com/html/gms1785_table.html",
+      "source_diff": "https://groundlaying.appspot.com/html/diffNotes.html",
+      "source_AA": "https://korpora.org/kant/aa04/438.html",
+      "source_1785_collection": "https://www.digitale-sammlungen.de/en/details/bsb10926990",
+      "source_1786_collection": "https://digital.ub.uni-paderborn.de/eab/content/titleinfo/8074371",
+      "audit": "books/kant-groundwork-1785/05-audit/AA438-ALLER-ALLEN-AND-COLEGISLATOR-STANDPOINT-2026.md",
+      "translation_work": "books/kant-groundwork-1785/02-annotations/AA437-439-GOOD-WILL-TO-KINGDOM-AUTONOMY-DUTY-VERSIONED-2026.md"
+    },
+    {
       "id": "X-440-IHR-SIE",
       "page_1785": 87,
       "line_1785": 17,
@@ -291,5 +322,5 @@
     "keep_D3_count_hartknoch_A2": 8,
     "audit": "books/kant-groundwork-1785/05-audit/AA1903-PRINT439-441-VISUAL-CHECK-MIT-BEGRIFFEN-2026.md"
   },
-  "last_extended": "2026-10-31"
+  "last_extended": "2026-11-01"
 }

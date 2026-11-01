@@ -42,11 +42,15 @@
 
 [Orr版别对照第117项](https://groundlaying.appspot.com/html/diffNotes.html)明记原印p83.23：A1`Dennoch`，A2`Demnach`；[AA438.18](https://korpora.org/kant/aa04/438.html)为`Demnach`。这是*真实初版与二版数字转录间*的论证连接词差异，而非两者同印、后来AA编辑者删改。**两侧原印p83均尚未目视**，所以A1/A2此处均D1；不用一条连词证明康德改变道德原理。
 
+**AA438.08–18理论推进（2026-11-01）**：此处德文`aus dem Gesichtspunkte seiner selbst, zugleich aber auch jedes andern vernünftigen als gesetzgebenden Wesens`并非只要求“站在他人感受上想一想”。它是**从自己以及每一其他理性存在者作为立法者的立场**选取准则的原则。在AA437–438将他者作为目的与普遍法则挂接之后，作者进一步提出共同立法的**相互立场要求**。这给“从形式到他者”提供一条比纯粹`∀x`全称量化更强的作者理由，但其规范必然性和他者地位的根据仍需独立证明。参见[AA438原印词形与立法者立场审计](../05-audit/AA438-ALLER-ALLEN-AND-COLEGISLATOR-STANDPOINT-2026.md)。
+
 ### AA4:438.23–439.03｜两个“王国”的生成机制不同；现实不配合时法则仍然有效
 
 目的王国因此只有**类比于自然王国**才是可能的：前者依靠准则，也就是存在者**自为自己规定的规则**；后者则按照外在的必然性使起作用的原因发挥效力的法则。尽管如此，人们仍把整个自然——即使它被看作一架机器——在与理性存在者作为其目的相关的范围内，也称为自然王国。
 
 如果定言命令要求一切理性存在者遵循的那些准则**得到普遍遵守**，这样一个目的王国就会**实际形成**。
+
+**AA438.30–31原版分读（2026-11-01）**：上述按1903学院版`der kategorische Imperativ **allen** vernünftigen Wesen vorschreibt`中`allen`的**与格受令者**关系译作“命令**向所有理性存在者**规定……”。但据[Stephen Orr分版校记第119项](https://groundlaying.appspot.com/html/diffNotes.html)，1785和1786两版第84印页第13行都是`der categorische Imperativ **aller** vernünftigen Wesen vorschreibt`，其中`aller`可作**属格**限定“**所有理性存在者的定言命令**”，并不显式构成向所有理性存在者发令的与格。早版候选可译：**“如果所有理性存在者的定言命令所规定规则对应的准则得到普遍遵守，这样一个目的王国就会实际形成。”** 两个早版均`aller`，不是“初版属格、二版改与格”。不过这些仍是**Orr数字转录D1**，不是作者早期原印图像D3；这一词形差异本身不否定此前AA434–438已经明确提出的普遍立法原则，也不改变此句后半`R → E`的条件方向。
 
 **2026-11-01 AA438.29–32 条件方向主译纠错**：原文是`Ein solches Reich der Zwecke würde ... wirklich zu Stande kommen, wenn sie allgemein befolgt würden`，即假设条件**普遍遵守R → 实际形成E**。旧译“只有当R，才E”在逻辑上表示**E → R**，误把德文给出的充分条件写成必要条件；仅凭这个句子不能声称E的其他可能性均已被排除。前段“目的王国按准则而可能”和下一段“不保证别人实际遵守，法则仍有效”另属**可能性与规范效力**，不得与`R → E`混为一谈。相关条件方向已同步修订[AA438–439审计](../05-audit/AA438-439-DENN-DEM-KINGDOM-PERMISSIBILITY-VALIDITY-AUDIT-2026.md)和[机器模型](../03-comparisons/AA429-448-453-UNIVERSALITY-BRIDGE-2026.json)，不只是润饰中文措辞。
 
