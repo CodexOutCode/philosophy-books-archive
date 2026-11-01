@@ -1,5 +1,7 @@
 # X03｜接受史关系图：直接引用、批评、比较、主题相似的分层
 
+> **第九轮最重要的正证（取代此前“1892 Tarde只有书目”状态）**：实际打开并可视核读[Tarde1895结集重刊的1892《Les crimes des foules》及1894年11月署期的致Sighele附录](../01-sources/X03-TARDE-1892-1894-DIRECT-DEBATE-CROSSREAD.md)。重刊PDF现代p.51–52**具名赞同Sighele反Spencer简单求和，又细化同质群体produit/异质群体combinaison**；p.74与p.76**直接批评Sighele群体与个体责任反比、暗示推理**。p.322–326的附录明说答复Sighele发表于《Critica sociale》的质疑，还主动修订自己关于“智力/道德”的两分为“数量/质量、模仿/创新”。**这是1895重刊正文已证，不等1892期刊和1894《Critica sociale》原始字句全部已核，实际Le Bon借鉴/抄袭仍未证。**
+
 > **第八轮来源/时间线补证（当前优先）**：[Sighele→Tarde藏书流通与Ferri/Tarde原刊的版本等级审计](../01-sources/X03-TARDE-ARCHIVE-1892-1894-FERRI-CHAIN.md)。ENAP官方确认**Tarde后人2002年赠与其个人藏书**，存世1891 Sighele册题名题词及Fonds Tarde戳有明确机构背景，但单册签赠/本人阅读未证。Tarde **1892〈Les crimes des foules〉pp.353–386**有ENAP/Criminocorpus双目录，1895结集中另有**1894年11月署期《Psychologie des foules》附录**；二者不可被当成回应Le Bon1895。Ferri**1884二版**书目已核，但p.483–484原句仍是通过Sighele1891具名注脚所知，未自行阅Ferri该页。故时代/同名相似≠实际传播或剽窃有证。
 
 > **第七轮最重要的原典升级**：已亲自目检 [**Sighele1891意大利首版 × 1892法译初版**对应页](../01-sources/X03-SIGHELE-1891-1892-DIRECT-VARIANTS.md)。1891 p.8已出现Ferri气体→液体类比，p.43–44有Ferri心理发酵和Schützenberger细胞化学注释，p.69–71已有法律责任层次，1892法译均有对应内容。1892导论另出现1891相应位置未见的Schopenhauer对照段。**1891藏本题名页可见指向G. Tarde的手写题词及Fonds Tarde戳**，是馆藏/流通线索，不证明Tarde本人已读，更不证明Le Bon读过。旧“1891未读”已过时；争议中的**实际借用与抄袭仍未证**。
