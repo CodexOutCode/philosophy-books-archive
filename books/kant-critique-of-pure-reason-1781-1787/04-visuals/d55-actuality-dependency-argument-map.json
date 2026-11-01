@@ -1,7 +1,7 @@
 {
   "schema_version": "0.1",
   "status": "PARTIAL_D55_OCR_CROSSCHECK_NOT_VISUALLY_VERIFIED_OR_INDEPENDENTLY_AUDITED",
-  "note": "D55 local argument map. The IA 1787 scan record and scan-derived OCR locate B224 and B278–280, but no target interior page image has been visually inspected. Chignell 2010 and Watt 2017 accepted manuscript were read in full; Dicker 2011 remains abstract-only. This map is separate from the D8 pilot graph and does not change its node/edge count. B223–224 explicitly classifies the Analogies as regulative rather than constitutive; D55 therefore does not treat them as object-generating rules.",
+  "note": "D55 local argument map. The IA 1787 scan record and scan-derived OCR locate B224 and B278–280, but no target interior page image has been visually inspected. Chignell 2010 and Watt 2017 accepted manuscript were read in full; Dicker 2011 remains abstract-only. This map is separate from the D8 pilot graph and does not change its node/edge count. B223–224 explicitly classifies the Analogies as regulative rather than constitutive; D55 therefore does not treat them as object-generating rules. D55 now includes G55-M material dependence, Chignell 2011's full rejoinder, Heidemann 2023's full open-access interpretation, and the unresolved gap between historical content origin and current token-object reference.",
   "nodes": [
     {
       "id": "S-D55-01",
@@ -262,6 +262,79 @@
         "KCPR-113"
       ],
       "revision_trigger": "Visually collate B223–224 and test each analogy's regulative function against its proof."
+    },
+    {
+      "id": "I-D55-03",
+      "kind": "INTERPRETATION",
+      "label": "Chignell 2011 rejoinder: re-encounterability and revised correlation principle remain contested",
+      "version": "secondary",
+      "anchors": [
+        "Chignell 2011 pp.184–186"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "I",
+      "rationale": "The full rejoinder reports Dicker's new move and challenges the re-encounterability requirement and the revised perception-correlation principle; it is not Dicker's own text.",
+      "source_refs": [
+        "KCPR-117",
+        "KCPR-110"
+      ],
+      "revision_trigger": "Read Dicker 2011 directly and compare the exchange line by line."
+    },
+    {
+      "id": "I-D55-04",
+      "kind": "INTERPRETATION",
+      "label": "Heidemann 2023: material dependence of inner sense on outer sense",
+      "version": "secondary",
+      "anchors": [
+        "Heidemann 2023 §§4–5",
+        "Bxxxix note",
+        "B277 note",
+        "B278–279"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "I",
+      "rationale": "Inner sense is passive with respect to content and depends on the material given in outer sense; this is not identical to temporal clock-correlation or strict object-dependent intuition.",
+      "source_refs": [
+        "KCPR-116"
+      ],
+      "revision_trigger": "Test the reading against B278–279 note 3 and the casewise actuality problem."
+    },
+    {
+      "id": "P-D55-07",
+      "kind": "PREMISE",
+      "label": "G55-M: the content/material of inner experience is dependent on what is given in outer sense",
+      "version": "B1787_plus_interpretation",
+      "anchors": [
+        "Bxxxix note",
+        "B277 note",
+        "B278–279 note 3"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "I",
+      "rationale": "This cross-cutting content-dependence claim explains why inner sense cannot independently generate its own material; it does not automatically guarantee current token-object correspondence.",
+      "source_refs": [
+        "KCPR-093",
+        "KCPR-116"
+      ],
+      "revision_trigger": "Distinguish material origin, present reference and empirical criteria."
+    },
+    {
+      "id": "O-D55-02",
+      "kind": "OBJECTION",
+      "label": "Historical outer-sense origin of content does not by itself prove that the current apparent object exists",
+      "version": "researcher",
+      "anchors": [
+        "B278–279 note 3",
+        "Heidemann 2023 §4"
+      ],
+      "status": "open",
+      "evidence_type": "I",
+      "rationale": "Dreams may reproduce former outer perceptions; this explains content provenance but leaves the present token-object relation to be tested.",
+      "source_refs": [
+        "KCPR-093",
+        "KCPR-116"
+      ],
+      "revision_trigger": "Determine whether the Refutation's target is content-origin, ontological independence, epistemic access or token veridicality."
     }
   ],
   "edges": [
@@ -463,6 +536,91 @@
         "The Analogies are treated as a complete token-level dream detector"
       ],
       "revision_trigger": "Read the B223–224 systematic note together with B272–273 and inspect the page image."
+    },
+    {
+      "id": "I-D55-E15",
+      "from": "I-D55-03",
+      "to": "I-D55-01",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "secondary_interpretation",
+      "anchor": "Chignell 2011 pp.184–186",
+      "warrant": "The 2011 rejoinder adds the re-encounterability and revised correlation-principle exchange to Chignell's earlier critique.",
+      "alternatives": [
+        "Treat Chignell's report as Dicker's direct text"
+      ],
+      "revision_trigger": "Read Dicker 2011 directly."
+    },
+    {
+      "id": "I-D55-E16",
+      "from": "I-D55-04",
+      "to": "P-D55-07",
+      "relation": "INTERPRETS",
+      "status": "open",
+      "version_scope": "secondary_interpretation",
+      "anchor": "Heidemann 2023 §§4–5",
+      "warrant": "Heidemann interprets Bxxxix/B277/B278–279 as supporting material dependence of inner sense on outer sense.",
+      "alternatives": [
+        "Reduce material dependence to temporal causal correlation",
+        "Treat it as strict object-dependent relationalism"
+      ],
+      "revision_trigger": "Audit the original Kant passages and representation taxonomy."
+    },
+    {
+      "id": "I-D55-E17",
+      "from": "P-D55-07",
+      "to": "P-D55-01",
+      "relation": "SUPPORTS",
+      "status": "open",
+      "version_scope": "B1787_plus_interpretation",
+      "anchor": "Bxxxix note; B275–278",
+      "warrant": "The material source of inner content helps explain why inner experience is not self-sufficient and depends on outer sense.",
+      "alternatives": [
+        "Inner sense generates all content independently"
+      ],
+      "revision_trigger": "Check the role of passivity and discursive cognition."
+    },
+    {
+      "id": "I-D55-E18",
+      "from": "P-D55-07",
+      "to": "P-D55-02",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B1787_plus_interpretation",
+      "anchor": "B278–279 note 3; Heidemann 2023 §4",
+      "warrant": "Material dependence explains content provenance but does not automatically decide whether a particular apparent object exists now.",
+      "alternatives": [
+        "Historical outer origin is treated as token-level veridicality"
+      ],
+      "revision_trigger": "Reconstruct the criteria of actual experience."
+    },
+    {
+      "id": "I-D55-E19",
+      "from": "O-D55-02",
+      "to": "P-D55-07",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "researcher_audit",
+      "anchor": "B278–279 note 3",
+      "warrant": "The dream/reproduction passage requires separating the source of representational material from the current object represented.",
+      "alternatives": [
+        "Historical source and current reference are collapsed"
+      ],
+      "revision_trigger": "Specify the target of the Refutation precisely."
+    },
+    {
+      "id": "I-D55-E20",
+      "from": "O-D55-02",
+      "to": "Q-D55-01",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "researcher_audit",
+      "anchor": "D55 §4.4 and §5",
+      "warrant": "The content-origin/token-reference gap is a central test for a non-circular proof architecture.",
+      "alternatives": [
+        "The gap is ignored"
+      ],
+      "revision_trigger": "Independent review of G55-M → G55-P."
     }
   ]
 }
