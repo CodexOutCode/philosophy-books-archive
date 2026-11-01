@@ -11,7 +11,10 @@ from reportlab.pdfgen import canvas
 from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.cidfonts import UnicodeCIDFont
 from reportlab.pdfbase.ttfonts import TTFont
+import g_layout_regression as layout
 from g_layout_regression import make_lines, inspect, font_runs, FONT_SIZE
+
+CJK_HEADING_FONT = 'STSong-Light'
 
 FIELDS = ('title', 'translation_zh', 'critical_annotation', 'conditions_and_alternative', 'verdict')
 
@@ -46,14 +49,14 @@ def draw_pdf(path, items, rows, column):
         pages += 1
         y = A4[1] - 48
 
-    c.setFont('STSong-Light', 12)
+    c.setFont(CJK_HEADING_FONT, 12)
     c.drawString(x, y, f'G / T02 实际批注检查，栏宽 {column} pt')
     y -= 34
     for item in items:
         for row in (r for r in rows if r['id'] == item['id']):
             if y < 18 + 75 + 21:
                 new_page()
-            c.setFont('STSong-Light', 9)
+            c.setFont(CJK_HEADING_FONT, 9)
             c.drawString(x, y, item['id'] + ' / ' + row['field'])
             y -= 18
             all_lines = row['_lines']
@@ -63,7 +66,7 @@ def draw_pdf(path, items, rows, column):
                 remaining = len(all_lines) - i
                 if capacity < 2 and remaining >= 2:
                     new_page()
-                    c.setFont('STSong-Light', 9)
+                    c.setFont(CJK_HEADING_FONT, 9)
                     c.drawString(x, y, item['id'] + ' / ' + row['field'] + ' (续)')
                     y -= 18
                     continue
@@ -84,7 +87,7 @@ def draw_pdf(path, items, rows, column):
                 i += amount
                 if i < len(all_lines):
                     new_page()
-                    c.setFont('STSong-Light', 9)
+                    c.setFont(CJK_HEADING_FONT, 9)
                     c.drawString(x, y, item['id'] + ' / ' + row['field'] + ' (续)')
                     y -= 18
             y -= 8
@@ -97,6 +100,10 @@ def main():
     ap.add_argument('--annotations', type=Path, required=True)
     ap.add_argument('--out-dir', type=Path, required=True)
     ap.add_argument('--widths', default='208,300,460')
+    ap.add_argument('--embedded-cjk-font', type=Path,
+                    help='Explicit TrueType CJK font path (.ttf or TrueType-outline .ttc)')
+    ap.add_argument('--embedded-cjk-subfont', type=int, default=0,
+                    help='TTC font face index, default 0')
     args = ap.parse_args()
     items = json.loads(args.annotations.read_text(encoding='utf-8'))
     if not isinstance(items, list) or not all(isinstance(x, dict) and isinstance(x.get('id'), str) for x in items):
@@ -108,7 +115,44 @@ def main():
     if out.exists() and any(out.iterdir()):
         ap.error('Output directory must be empty to preserve earlier evidence')
     out.mkdir(parents=True, exist_ok=True)
-    pdfmetrics.registerFont(UnicodeCIDFont('STSong-Light'))
+    global CJK_HEADING_FONT
+    if args.embedded_cjk_font is None:
+        pdfmetrics.registerFont(UnicodeCIDFont('STSong-Light'))
+        font_metadata = {'font_name': 'STSong-Light', 'embedded_mode': False}
+    else:
+        font_path = args.embedded_cjk_font.expanduser().resolve()
+        if not font_path.is_file():
+            ap.error('embedded CJK font file not found')
+        if args.embedded_cjk_subfont < 0:
+            ap.error('embedded CJK subfont index must be nonnegative')
+        try:
+            font_obj = TTFont('G-Embedded-CJK', str(font_path),
+                              subfontIndex=args.embedded_cjk_subfont)
+        except Exception as exc:
+            ap.error('cannot embed TrueType CJK face: %s; try a TTF/TrueType TTC instead of a CFF TTC' % exc)
+        pdfmetrics.registerFont(font_obj)
+        layout.CJK_FONT = 'G-Embedded-CJK'
+        CJK_HEADING_FONT = 'G-Embedded-CJK'
+        # ReportLab otherwise may silently substitute .notdef for absent glyphs.
+        coverage = font_obj.face.charWidths
+        missing = sorted(set(
+            ch
+            for card in items for field in FIELDS
+            for font, run in layout.font_runs(card.get(field, ''))
+            if font == 'G-Embedded-CJK'
+            for ch in run if ord(ch) not in coverage
+        ))
+        extra = 'G / T02 实际批注检查，栏宽 208300460 pt续'
+        missing += sorted(set(ch for ch in extra if ord(ch) not in coverage))
+        if missing:
+            ap.error('CJK font missing corpus or heading glyphs: ' +
+                     ''.join(sorted(set(missing))[:30]))
+        font_metadata = {'font_name': font_obj.face.name.decode('latin1')
+                         if isinstance(font_obj.face.name, bytes) else str(font_obj.face.name),
+                         'embedded_mode': True,
+                         'font_file_path_for_reproduction': str(font_path),
+                         'subfont_index': args.embedded_cjk_subfont,
+                         'missing_glyphs': []}
     font = Path('/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf')
     if not font.is_file():
         ap.error('DejaVuSans.ttf missing; no guessed font fallback')
@@ -126,6 +170,7 @@ def main():
     final = {'source': str(args.annotations.resolve()), 'annotation_count': len(items),
              'tested_ids': [x['id'] for x in items], 'fields': list(FIELDS),
              'results': reports, 'historical_pdf_modified': False,
+             'cjk_font': font_metadata,
              'scope': 'Layout/text checks, not complete content or visual audit'}
     (out / 'G-corpus-report.json').write_text(json.dumps(final, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
     print(json.dumps(final, ensure_ascii=False, indent=2))
