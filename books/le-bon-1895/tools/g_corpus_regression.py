@@ -23,9 +23,9 @@ def analyse(items, column):
                 continue
             text = card[field]
             lines = make_lines(text, column, True)
-            preserved = ''.join(''.join(lines).split()) == ''.join(text.split())
+            preserved = ''.join(lines) == text
             rows.append({'id': card['id'], 'field': field, 'lines': len(lines),
-                         'character_content_preserved': preserved,
+                         'exact_character_content_preserved': preserved,
                          'violations': inspect(lines, column), '_lines': lines})
     return rows
 
@@ -87,7 +87,7 @@ def main():
         rows = analyse(items, column)
         violations = [{'id': r['id'], 'field': r['field'], 'issue': v}
                       for r in rows for v in r['violations']]
-        content_losses = [r['id'] + ':' + r['field'] for r in rows if not r['character_content_preserved']]
+        content_losses = [r['id'] + ':' + r['field'] for r in rows if not r['exact_character_content_preserved']]
         pages, drawn = draw_pdf(out / f'G-annotations-{column}pt.pdf', items, rows, column)
         reports.append({'column_width_pt': column, 'fields_tested': len(rows),
                         'text_lines': drawn, 'pages': pages,
