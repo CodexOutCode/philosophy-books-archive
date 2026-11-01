@@ -1,5 +1,7 @@
 # X02｜19 世纪历史语境：原典来源与访问分级
 
+> **第六轮馆藏来源升级（当前最优先）**：已直接取得 **Sighele, *La foule criminelle*，Paris: Félix Alcan，1892法译初版** 的[ENAP/Tarde馆藏原印扫描PDF](https://data.decalog.net/enap1/Liens/fonds/T7B31.pdf)，图像目检序言印页VI–VII、导论1–17、正文80–81、126–127、146–147指定页；详细原文/Le Bon1895 LB-11/16/25比较见[新增源档](../03-comparisons/X02-1892-SIGHELE-DIRECT-HISTORICAL-CHECK.md)。下面最初来源台账“Le Bon未实见初印页”、第五轮“Sighele仅同期转述”均已被后续影像阅读**按指定页范围**升级；**不宣称整书逐页/意法双本异文已校完**。
+
 > 2026-11-01；任务 B。记录确实可核的源文本及版本，区别初刊年、实际阅读的电子版，不代替19世纪思想史通览。
 
 ## 来源台账
