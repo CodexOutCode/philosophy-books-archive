@@ -1,5 +1,8 @@
 # F续研｜Guillot p314 六行选录：类别混合、分母与「3:1」转引风险
 
+> **【2026-11-02 新原印证据已纠正本篇历史状态】**：本文件过去反复称「Guillot 印页314仅OCR／目标页不可视」，**现已过时**。通过合法可读的 Gallica/BnF 选章原书扫描，直接目视到六组数字及对 `tableau XIX` 的引用实际印于**第312页**（选章PDF零基第5页），且原印315页承接说明；**并非第314页**。见 [新原印逐行核查](F-GUILLOT-PRINT-P312-VISUAL-AUDIT-20261102.md) 及 [有来源等级的新版关系图](SOURCE-NETWORK-F-20261102.json)。下文旧“未见p314”“仅OCR”只是历史查找快照，不再代表当前状态；Réville印页520–527、官方tableau XIX原表及勒庞数值转引仍未核。
+
+
 > 2026-11-01；对[旧NUMERIC-CHECKS.json](NUMERIC-CHECKS.json)保存的**OCR六行**进行新条件性审计，沿用[旧来源链](SOURCE-CHAIN.md)的证据等级。不重取已受限Guillot p314图，不将计算变为页图实见。本稿供PR审读者直接对照数字，**绝不升级LB→Guillot p314或TABLE XIX引文边**。
 
 ## 输入的证据性质
