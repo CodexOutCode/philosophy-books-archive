@@ -1,0 +1,29 @@
+# X02｜19 世纪历史语境：原典来源与访问分级
+
+> 2026-11-01；任务 B。记录确实可核的源文本及版本，区别初刊年、实际阅读的电子版，不代替19世纪思想史通览。
+
+## 来源台账
+
+| 编号 | 作品和原作年代 | 实际阅读位置与链接 | 已读层级及限制 |
+|---|---|---|---|
+| X02-LB | Gustave Le Bon, Psychologie des foules (1895) | [Gutenberg 法文转录 #24007](https://www.gutenberg.org/files/24007/24007-h/24007-h.htm)；本仓库 B1C2-P004–P007、P012；B2C1-P004–P011；B3C1-P015–P020 | 法文电子转录和仓库已保存段落已读；不是1895原印图页；P是本项目HTML段号 |
+| X02-G | Francis Galton, Hereditary Genius，1869初刊；**1892第二版** | [Galton.org 1892版电子校订转录](https://galton.org/books/hereditary-genius/text/v5/galton-1869-hereditary-genius-v5.htm) 的第二版序言以及章节 The Comparative Worth of Different Races（印本约p.336起） | 阅读后版文字而不是1869首印扫描；能作时代等级修辞参照，不能证明Le Bon引用Galton |
+| X02-D | Émile Durkheim, Les Règles de la méthode sociologique (1895，前有期刊连载) | [Wikisource 第1章](https://fr.wikisource.org/wiki/Les_R%C3%A8gles_de_la_m%C3%A9thode_sociologique/Chapitre_1)及[第2章](https://fr.wikisource.org/wiki/Les_R%C3%A8gles_de_la_m%C3%A9thode_sociologique/Chapitre_2)：社会事实的外在性、约束与观察方法 | 所见为标注1919版的电子转录，非1895原印图页；用作同时代方法对照，不认作作者之间已证实对话 |
+| X02-H | 法国1848年普选史背景 | 既有[N04最小历史语境](N04-HISTORICAL-CONTEXT.md)及其法国国民议会公开说明 | 复用仓库已有现代官方制度史简介；本轮未独立阅1848法令，不据此推断1895所有选举制度 |
+
+## 原文定位与相互区别
+
+**Le Bon B1C2-P004** 把群体的冲动、缺乏判断等，与所谓较低演化形式的女人、他称作野蛮人的人和儿童类比，但随即承认这里不展开证明。P005将观察对象限为大多数群体；P006从无意识转为脊髓与脑的生理比喻；P007保留慷慨/残酷、英勇/怯懦双向结果。已有[N06连续14句](../02-annotations/sentence-samples/N06-hierarchy-reading.md)可核这些语气与衔接。类比存在是文本事实；类比经证实不是。
+
+**Galton 1892后版**展示等级/遗传话语可以在19世纪学术化表达中出现，属于此前已出版、题材可比的历史参照；与 Le Bon 的现场群体心理、刺激和证言论并非同一个因变量，也无已证直接引证链。**不能**将本轮所见1892页码和措辞伪称1869首印校勘。
+
+**Durkheim 1895原作，1919转录本**提出从社会事实的界定、外在约束与方法着手，对以印象迅速上升为心理/生理原因的写法，构成一个时期邻近的研究方法参照；不能说Durkheim曾反驳这一具体Le Bon段落，也不能以今日教科书概括取代实际所读的章节。
+
+## 证据缺口和停工条件
+
+- 未见上述三个作品的同一首印逐页图像，**不声称完成初版逐字对校**。
+- 尚无 Le Bon 直接引用 Galton 或 Durkheim 的本轮证据，标为**传承未证**。年代先后不自动产生影响关系。
+- 少量作者不能代表十九世纪普遍立场，**不声称统计出时代共识比例**。
+- 关于性别、所谓race、职业与群体能力的可靠同条件对照数据不在本任务中；历史语境不能代替其经验核证。
+- 历史用语是被检视的对象，绝不等同今天的人口学分类或人格价值。
+- 记录时间2026-11-01；已读范围仅如上。作者自检而非独立审稿；未创建、启用、触发或运行 GitHub Actions/CI；若有首印页/真正引证链另作增量，不静默改历史结论。
