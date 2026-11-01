@@ -1,10 +1,10 @@
 {
   "schema_version": "0.1",
-  "status": "AUTHOR_SIDE_D56_PRIMARY_TRANSCRIPTION_CHECKED_NOT_IMAGE_OR_INDEPENDENTLY_AUDITED",
-  "note": "D56 bounded proof-dependency map. This is separate from D55 and D8 graphs; no counts should be merged. B1787 source is Korpora scholarly transcription; the 1787 historical page images have NOT been visually inspected. Jędrczak 2026 read as competing interpretation, Guyer 1987 chapter extract only, Dicker 2012 abstract only. Edges record proposed dependencies, not proven entailments.",
+  "status": "AUTHOR_SIDE_D56X_SUPPLEMENT_PRIMARY_TRANSCRIPTION_CHECKED_NOT_IMAGE_OR_INDEPENDENTLY_AUDITED",
+  "note": "D56X is a complementary, separately named audit to the primary D56 files in this PR. It emphasizes Bxxxix authorial correction, B66–70 empirical/noumenal scope and I/P/X/E/V/S gates. It must not be counted as independent peer review or mixed with D56/D55/D8 graphs.",
   "nodes": [
     {
-      "id": "S-D56-01",
+      "id": "S-D56X-01",
       "kind": "SOURCE",
       "label": "B224–227 First Analogy: time not perceivable, persisting substratum in appearances",
       "version": "B1787",
@@ -20,7 +20,7 @@
       "revision_trigger": "D57 non-circular proof gate and 1787 historical image inspection."
     },
     {
-      "id": "S-D56-02",
+      "id": "S-D56X-02",
       "kind": "SOURCE",
       "label": "B275–279 Refutation: empirical self-time, persistent, outer objects, dream casewise distinction",
       "version": "B1787",
@@ -36,7 +36,7 @@
       "revision_trigger": "D57 non-circular proof gate and 1787 historical image inspection."
     },
     {
-      "id": "S-D56-03",
+      "id": "S-D56X-03",
       "kind": "SOURCE",
       "label": "Bxxxix–xli author-revised B275 phrasing and outer sense versus imagination",
       "version": "B1787",
@@ -52,7 +52,7 @@
       "revision_trigger": "D57 non-circular proof gate and 1787 historical image inspection."
     },
     {
-      "id": "P-D56-01",
+      "id": "P-D56X-01",
       "kind": "PREMISE",
       "label": "I: empirically determined consciousness of self in time",
       "version": "B1787",
@@ -69,7 +69,7 @@
       "revision_trigger": "D57 non-circular proof gate and 1787 historical image inspection."
     },
     {
-      "id": "P-D56-02",
+      "id": "P-D56X-02",
       "kind": "PREMISE",
       "label": "P: a persisting perceptual reference is needed for objective time determination",
       "version": "B1787",
@@ -86,7 +86,7 @@
       "revision_trigger": "D57 non-circular proof gate and 1787 historical image inspection."
     },
     {
-      "id": "P-D56-03",
+      "id": "P-D56X-03",
       "kind": "PREMISE",
       "label": "X: the required persistent reference cannot simply be an intuition/representation within me",
       "version": "B1787",
@@ -103,7 +103,7 @@
       "revision_trigger": "D57 non-circular proof gate and 1787 historical image inspection."
     },
     {
-      "id": "C-D56-01",
+      "id": "C-D56X-01",
       "kind": "CONCLUSION",
       "label": "E: real spatial things perceived outside me are required for empirically determined self-time",
       "version": "B1787",
@@ -119,7 +119,7 @@
       "revision_trigger": "D57 non-circular proof gate and 1787 historical image inspection."
     },
     {
-      "id": "Q-D56-01",
+      "id": "Q-D56X-01",
       "kind": "OPEN_QUESTION",
       "label": "Can P1 persistence be justified independently of the actuality of exterior objects?",
       "version": "researcher",
@@ -136,7 +136,7 @@
       "revision_trigger": "D57 non-circular proof gate and 1787 historical image inspection."
     },
     {
-      "id": "Q-D56-02",
+      "id": "Q-D56X-02",
       "kind": "OPEN_QUESTION",
       "label": "Does X exclude all possible internal time-reference models without begging E?",
       "version": "researcher",
@@ -154,7 +154,7 @@
       "revision_trigger": "D57 non-circular proof gate and 1787 historical image inspection."
     },
     {
-      "id": "Q-D56-03",
+      "id": "Q-D56X-03",
       "kind": "OPEN_QUESTION",
       "label": "Does E follow without adopting transcendentally real space or identifying appearances with noumena?",
       "version": "researcher",
@@ -172,7 +172,7 @@
       "revision_trigger": "D57 non-circular proof gate and 1787 historical image inspection."
     },
     {
-      "id": "O-D56-01",
+      "id": "O-D56X-01",
       "kind": "OBJECTION",
       "label": "CM56-INTERNAL: subjectively ordered internal markers do not yet establish objective time",
       "version": "researcher",
@@ -189,7 +189,7 @@
       "revision_trigger": "D57 non-circular proof gate and 1787 historical image inspection."
     },
     {
-      "id": "O-D56-02",
+      "id": "O-D56X-02",
       "kind": "OBJECTION",
       "label": "CM56-DREAM: prior outer sensory materials do not guarantee current dream object reality",
       "version": "researcher",
@@ -207,7 +207,7 @@
       "revision_trigger": "D57 non-circular proof gate and 1787 historical image inspection."
     },
     {
-      "id": "I-D56-01",
+      "id": "I-D56X-01",
       "kind": "INTERPRETATION",
       "label": "Jędrczak 2026: strict modal/semantic/pragmatic conditionals and contested absolute-external reading",
       "version": "secondary",
@@ -223,7 +223,7 @@
       "revision_trigger": "D57 non-circular proof gate and 1787 historical image inspection."
     },
     {
-      "id": "I-D56-02",
+      "id": "I-D56X-02",
       "kind": "INTERPRETATION",
       "label": "Guyer 1987 publisher excerpt: first analogy may combine three distinct proofs",
       "version": "secondary",
@@ -234,16 +234,16 @@
       "evidence_type": "I",
       "rationale": "Text anchor and interpretation separated; a dependency edge is a hypothesis unless the original text itself states it.",
       "source_refs": [
-        "KCPR-119"
+        "KCPR-120"
       ],
       "revision_trigger": "D57 non-circular proof gate and 1787 historical image inspection."
     }
   ],
   "edges": [
     {
-      "id": "I-D56-E01",
-      "from": "S-D56-01",
-      "to": "P-D56-02",
+      "id": "I-D56X-E01",
+      "from": "S-D56X-01",
+      "to": "P-D56X-02",
       "relation": "SUPPORTS",
       "status": "open",
       "version_scope": "B1787_transcription_and_competing_scholarly_interpretation",
@@ -255,9 +255,9 @@
       "revision_trigger": "Independently audit inferential sufficiency and 1787 image witness."
     },
     {
-      "id": "I-D56-E02",
-      "from": "S-D56-02",
-      "to": "P-D56-01",
+      "id": "I-D56X-E02",
+      "from": "S-D56X-02",
+      "to": "P-D56X-01",
       "relation": "SUPPORTS",
       "status": "open",
       "version_scope": "B1787_transcription_and_competing_scholarly_interpretation",
@@ -269,9 +269,9 @@
       "revision_trigger": "Independently audit inferential sufficiency and 1787 image witness."
     },
     {
-      "id": "I-D56-E03",
-      "from": "S-D56-02",
-      "to": "P-D56-03",
+      "id": "I-D56X-E03",
+      "from": "S-D56X-02",
+      "to": "P-D56X-03",
       "relation": "SUPPORTS",
       "status": "open",
       "version_scope": "B1787_transcription_and_competing_scholarly_interpretation",
@@ -283,9 +283,9 @@
       "revision_trigger": "Independently audit inferential sufficiency and 1787 image witness."
     },
     {
-      "id": "I-D56-E04",
-      "from": "S-D56-03",
-      "to": "P-D56-03",
+      "id": "I-D56X-E04",
+      "from": "S-D56X-03",
+      "to": "P-D56X-03",
       "relation": "QUALIFIES",
       "status": "open",
       "version_scope": "B1787_transcription_and_competing_scholarly_interpretation",
@@ -297,9 +297,9 @@
       "revision_trigger": "Independently audit inferential sufficiency and 1787 image witness."
     },
     {
-      "id": "I-D56-E05",
-      "from": "P-D56-02",
-      "to": "C-D56-01",
+      "id": "I-D56X-E05",
+      "from": "P-D56X-02",
+      "to": "C-D56X-01",
       "relation": "REQUIRES",
       "status": "open",
       "version_scope": "B1787_transcription_and_competing_scholarly_interpretation",
@@ -311,9 +311,9 @@
       "revision_trigger": "Independently audit inferential sufficiency and 1787 image witness."
     },
     {
-      "id": "I-D56-E06",
-      "from": "P-D56-03",
-      "to": "C-D56-01",
+      "id": "I-D56X-E06",
+      "from": "P-D56X-03",
+      "to": "C-D56X-01",
       "relation": "REQUIRES",
       "status": "open",
       "version_scope": "B1787_transcription_and_competing_scholarly_interpretation",
@@ -325,9 +325,9 @@
       "revision_trigger": "Independently audit inferential sufficiency and 1787 image witness."
     },
     {
-      "id": "I-D56-E07",
-      "from": "P-D56-01",
-      "to": "C-D56-01",
+      "id": "I-D56X-E07",
+      "from": "P-D56X-01",
+      "to": "C-D56X-01",
       "relation": "REQUIRES",
       "status": "open",
       "version_scope": "B1787_transcription_and_competing_scholarly_interpretation",
@@ -339,9 +339,9 @@
       "revision_trigger": "Independently audit inferential sufficiency and 1787 image witness."
     },
     {
-      "id": "I-D56-E08",
-      "from": "Q-D56-01",
-      "to": "P-D56-02",
+      "id": "I-D56X-E08",
+      "from": "Q-D56X-01",
+      "to": "P-D56X-02",
       "relation": "QUALIFIES",
       "status": "open",
       "version_scope": "B1787_transcription_and_competing_scholarly_interpretation",
@@ -353,9 +353,9 @@
       "revision_trigger": "Independently audit inferential sufficiency and 1787 image witness."
     },
     {
-      "id": "I-D56-E09",
-      "from": "Q-D56-02",
-      "to": "P-D56-03",
+      "id": "I-D56X-E09",
+      "from": "Q-D56X-02",
+      "to": "P-D56X-03",
       "relation": "QUALIFIES",
       "status": "open",
       "version_scope": "B1787_transcription_and_competing_scholarly_interpretation",
@@ -367,9 +367,9 @@
       "revision_trigger": "Independently audit inferential sufficiency and 1787 image witness."
     },
     {
-      "id": "I-D56-E10",
-      "from": "O-D56-01",
-      "to": "Q-D56-02",
+      "id": "I-D56X-E10",
+      "from": "O-D56X-01",
+      "to": "Q-D56X-02",
       "relation": "SUPPORTS",
       "status": "open",
       "version_scope": "B1787_transcription_and_competing_scholarly_interpretation",
@@ -381,9 +381,9 @@
       "revision_trigger": "Independently audit inferential sufficiency and 1787 image witness."
     },
     {
-      "id": "I-D56-E11",
-      "from": "O-D56-02",
-      "to": "C-D56-01",
+      "id": "I-D56X-E11",
+      "from": "O-D56X-02",
+      "to": "C-D56X-01",
       "relation": "QUALIFIES",
       "status": "open",
       "version_scope": "B1787_transcription_and_competing_scholarly_interpretation",
@@ -395,9 +395,9 @@
       "revision_trigger": "Independently audit inferential sufficiency and 1787 image witness."
     },
     {
-      "id": "I-D56-E12",
-      "from": "I-D56-01",
-      "to": "Q-D56-03",
+      "id": "I-D56X-E12",
+      "from": "I-D56X-01",
+      "to": "Q-D56X-03",
       "relation": "SUPPORTS",
       "status": "open",
       "version_scope": "B1787_transcription_and_competing_scholarly_interpretation",
@@ -409,9 +409,9 @@
       "revision_trigger": "Independently audit inferential sufficiency and 1787 image witness."
     },
     {
-      "id": "I-D56-E13",
-      "from": "I-D56-01",
-      "to": "P-D56-01",
+      "id": "I-D56X-E13",
+      "from": "I-D56X-01",
+      "to": "P-D56X-01",
       "relation": "QUALIFIES",
       "status": "open",
       "version_scope": "B1787_transcription_and_competing_scholarly_interpretation",
@@ -423,9 +423,9 @@
       "revision_trigger": "Independently audit inferential sufficiency and 1787 image witness."
     },
     {
-      "id": "I-D56-E14",
-      "from": "I-D56-02",
-      "to": "Q-D56-01",
+      "id": "I-D56X-E14",
+      "from": "I-D56X-02",
+      "to": "Q-D56X-01",
       "relation": "SUPPORTS",
       "status": "open",
       "version_scope": "B1787_transcription_and_competing_scholarly_interpretation",
@@ -437,9 +437,9 @@
       "revision_trigger": "Independently audit inferential sufficiency and 1787 image witness."
     },
     {
-      "id": "I-D56-E15",
-      "from": "Q-D56-03",
-      "to": "C-D56-01",
+      "id": "I-D56X-E15",
+      "from": "Q-D56X-03",
+      "to": "C-D56X-01",
       "relation": "QUALIFIES",
       "status": "open",
       "version_scope": "B1787_transcription_and_competing_scholarly_interpretation",
@@ -451,9 +451,9 @@
       "revision_trigger": "Independently audit inferential sufficiency and 1787 image witness."
     },
     {
-      "id": "I-D56-E16",
-      "from": "S-D56-02",
-      "to": "O-D56-02",
+      "id": "I-D56X-E16",
+      "from": "S-D56X-02",
+      "to": "O-D56X-02",
       "relation": "SUPPORTS",
       "status": "open",
       "version_scope": "B1787_transcription_and_competing_scholarly_interpretation",
