@@ -197,8 +197,9 @@ D53 256节点/330边，D54新增9节点/12边→**265节点/342边**。S-D54-01�
   
 ## D55｜B224/B278–279 actuality and analogy dependency map
 
-- New local map: `d55-actuality-dependency-argument-map.json`; 14 nodes / 13 edges.
+- New local map: `d55-actuality-dependency-argument-map.json`; 15 nodes / 14 edges.
 - Scope: G55-O general outer experience, G55-P casewise object-reference, G55-I indirect actuality; P1 persistence, P2 objective succession, P3 coexistence/reciprocity; Chignell 2010 and Watt 2017 full-text interpretations.
 - The map is separate from `pilot-b-d8-argument-map.json`; do not add its counts to the D8 graph or the prior D54 graph count.
 - Source state: IA 1787 scan metadata and OCR page anchors are verified; target B224/B278–279 page images are **not** visually inspected. Chignell full text and Watt accepted manuscript full text read; Dicker 2011 remains abstract-only.
 - Structural status: graph IDs, edge endpoints, allowed relations and source references are checked by `validate_workspace.py`; this does not constitute visual rendering, independent philosophical audit, or facsimile collation.
+- B223–224 明确将三类比标记为调节性原则（regulative），不是构成具体对象或直观内容的原则；D55 图以 T-D55-03 → P-D55-03 的 QUALIFIES 边记录此限制。
