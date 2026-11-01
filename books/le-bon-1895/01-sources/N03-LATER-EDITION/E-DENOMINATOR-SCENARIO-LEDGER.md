@@ -1,5 +1,8 @@
 # E续研｜227/552 的分母敏感性表与字形验收闸门
 
+> **2026-11-01 后续原页发现（状态已被新证据更新）**：此前记录的「1895初版印页80未实见/分母未知」是**检索当时的历史快照，现已被新取得的Gallica原印影像推翻**。本轮实际目视同一1895 Félix Alcan PDF内的扉页及**原印80页（PDF零基96页）**，读数为**227 pour 100.000 habitants**，不是Wikisource文字层的400.000。详见唯一的新一手证据文件 [E-1895-PRINT-P80-VISUAL-VERIFICATION.md](E-1895-PRINT-P80-VISUAL-VERIFICATION.md)。**后文原始不确定性陈述仅供追溯，不再代表当前结论。**
+
+
 > 2026-11-01；纯条件性分析，不是新原印发现。对应 [E-1895-BOUNDED-RECHECK](E-1895-BOUNDED-RECHECK.md) 和 [E-TRANSCRIPTION-DEPENDENCE-REVIEW](E-TRANSCRIPTION-DEPENDENCE-REVIEW.md)。只处理一个窄问题：**在分母字形未核的情况下，有哪些完全不同的算术结论？**
 
 ## 已知证据（与本次计算区别）
