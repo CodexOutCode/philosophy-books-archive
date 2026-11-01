@@ -699,14 +699,17 @@ D31 两份 ledger 的 R31 裸编号会碰撞；跨文件必须引用路径#ID，
 - **D55**：取得真正1787 B224/B278–279正文历史印页；把G54-O/P/I与第一/第二/第三类比做非循环证明依赖图；全文审查Chignell/Dicker/Watt；另请独立哲学审稿，不把作者侧反模型算独立验收。
 
   
-## D55｜1787 B版扫描 OCR、B278–279 个案标准与二手争论全文审查（2026-11-01）
 
-- 研究正文：[D55](../02-research/d55-b-scan-actuality-criteria-and-refutation-dependency.md)；证据表：[R55-01–21](../01-sources/d55-actuality-casewise-analogies-ledger.csv)；局部论证图：[D55 graph](../04-visuals/d55-actuality-dependency-argument-map.json)。
-- 新增 KCPR-112/113：Internet Archive 1787 第二版完整扫描记录及扫描派生 OCR；B224、B266、B272–280 已定位。**扫描 OCR 不等于原印页图视觉核验**，B224/B278–279 目标内页仍未目视。
-- KCPR-109 Chignell 2010 已升级为同行评审全文阅读；KCPR-111 Watt 2017 已升级为同行评审接受稿全文阅读；KCPR-110 Dicker 2011 仍摘要级。
-- D55 明确区分 G55-O 一般外在经验、G55-P 个案对象归属、G55-I 间接现实性；P1/P2/P3 分别为持存、客观先后、共存互惠，不能把 B272 的复数“经验类比”缩成单一因果律。
-- Watt 的 B274 位置解释避开一种“用驳斥证明类比、又用类比证明驳斥”的循环读法，但第一类比自身证明与 B275 的关系仍需单独审计。
-- D56：获取 B224/B278–279 原印页图；取得 Dicker 全文；逐条审查非循环依赖；外部独立盲审。
-- PR #40 保持 Open + Draft；不合并，不创建/启用/触发/运行 GitHub Actions 或 CI。
-- 新增 R55-22：B223–224 明确将经验类比界定为调节性原则，而非构成性原则；它们规定如何从给定知觉形成经验统一性，不构造具体对象或直观内容。D55 局部图现为 15 节点/14 边。
-- D55 扩展：新增 KCPR-116 Heidemann 2023 开放获取全文、KCPR-117 Chignell 2011 作者上传全文；Dicker 2011 仍摘要级，但 Chignell 的回应可间接还原其 re-encounterability 与 correlation-principle 新论证。新增 G55-M（内感官内容对外感官材料的依赖），并明确 G55-M 不自动推出 G55-P（当前个案对象存在）。D55 局部图现为 19 节点/20 边，证据表 R55-01–25。
+## D55｜1787 B版扫描 OCR、个案真实性、三类比与材料依赖（2026-11-01）
+
+- 研究正文：[D55](../02-research/d55-b-scan-actuality-criteria-and-refutation-dependency.md)；证据表：[R55-01–25](../01-sources/d55-actuality-casewise-analogies-ledger.csv)；局部论证图：[D55 graph](../04-visuals/d55-actuality-dependency-argument-map.json)。
+- 新增 KCPR-112/113：Internet Archive 的 1787 B版完整扫描记录及扫描派生 OCR；已定位 B223–224、B266、B272–280。**B224/B278–279 正文原印页图尚未目视**，不得把扫描记录或 OCR 当作视觉验收。
+- B223–224 明确将经验类比界定为调节性原则：它们规定如何从给定知觉形成经验统一性，不构成具体对象或直观内容；B224 的 Quantum 用语获得扫描 OCR 交叉印证。
+- D55 区分 G55-O（外在经验一般）、G55-P（具体表象的对象归属）、G55-I（间接现实性）与 G55-M（内感官内容对外感官材料的依赖）。G55-M 强化内容来源的外在依赖，但不自动推出 G55-P 的当前对象真实。
+- P1/P2/P3 分别承担持存、客观先后、共存互惠；三类比是调节性经验联结规则，不能缩成单一因果律或对象生成器。
+- 已全文阅读：KCPR-109 Chignell 2010；KCPR-117 Chignell 2011 作者上传回应；KCPR-111 Watt 2017 同行评审接受稿；KCPR-116 Heidemann 2023 Springer 开放获取版本。KCPR-110 Dicker 2011 仍只有正式摘要；Chignell 2011 对 Dicker 的报告是间接覆盖，不冒充直接读过 Dicker 全文。
+- Watt 的 B274 位置解释把异议定位为针对第二公设的间接存在规则，而不是三类比法则本身；第一类比与 B275 的证明依赖仍需单独审计。
+- Heidemann 的材料依赖解释拒绝把直观简单等同于当前对象真实，并承认没有完备的醒梦判准；G55-M 与 G55-P 之间的推论仍 OPEN。
+- 当前结构：来源登记 116 条；D55 证据表 25 条；D55 局部图 19 节点/20 边；TODO 65 项，K65 为当前接续任务。D55 局部图不与 D8 的 265 节点主图混算。
+- D56：取得 B224/B278–279 原印页图；直接获取 Dicker 2011/2008 全文；审查 G55-M → G55-P 与第一类比 → B275 的非循环依赖；进行外部独立哲学盲审。
+- PR #40 保持 Open + Draft；不合并，不创建、启用、触发或运行 GitHub Actions/CI。
