@@ -60,11 +60,13 @@ CHECKED_CSVS = (
     "d55-actuality-casewise-analogies-ledger.csv",
     "d56-first-analogy-refutation-proof-audit.csv",
     "d56-persistence-externality-proof-ledger.csv",
+    "d57-permanence-empirical-criterion-ledger.csv",
 )
 GRAPH = ROOT / "04-visuals" / "pilot-b-d8-argument-map.json"
 D55_GRAPH = ROOT / "04-visuals" / "d55-actuality-dependency-argument-map.json"
 D56_GRAPH = ROOT / "04-visuals" / "d56-p1-refutation-proof-dependency-map.json"
 D56X_GRAPH = ROOT / "04-visuals" / "d56-first-analogy-refutation-map.json"
+D57_GRAPH = ROOT / "04-visuals" / "d57-empirical-criterion-outer-reference-map.json"
 TODO = ROOT / "00-control" / "TODO.md"
 
 
@@ -196,11 +198,12 @@ def main() -> int:
     graph_count = validate_graph(GRAPH, source_ids, errors, "pilot argument map")
     d55_graph_count = validate_graph(D55_GRAPH, source_ids, errors, "D55 argument map")
     d56_graph_count = validate_graph(D56_GRAPH, source_ids, errors, "D56 argument map")
+    d57_graph_count = validate_graph(D57_GRAPH, source_ids, errors, "D57 argument map")
     d56x_graph_count = validate_graph(D56X_GRAPH, source_ids, errors, "D56X supplemental argument map")
     todo_count = validate_todo(errors)
     print(json.dumps(
         {"ok": not errors, "csv_records": csv_counts,
-         "graphs": {"pilot": graph_count, "d55": d55_graph_count, "d56": d56_graph_count, "d56x": d56x_graph_count},
+         "graphs": {"pilot": graph_count, "d55": d55_graph_count, "d56": d56_graph_count, "d56x": d56x_graph_count, "d57": d57_graph_count},
          "todo_tasks": todo_count, "errors": errors},
         indent=2, ensure_ascii=False
     ))
