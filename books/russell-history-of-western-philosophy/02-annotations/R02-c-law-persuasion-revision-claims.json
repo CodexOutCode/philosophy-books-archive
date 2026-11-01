@@ -78,19 +78,23 @@
     {
       "id": "R02C-C05",
       "title": "夜间议事会权力争论不能被偷换成'《法律篇》已确立绝对哲人王'",
-      "loc": "Laws X 909a, XII 960–969: current secondary analysis only",
-      "observed": "SEP2026 §6.4明确展示两种以上竞争解读：把Council当最高几乎无限主权、把它当主要教育/咨询机构，以及有真实影响而不无限集权的中间读法；原著12.969b措辞强但本批未直接对照希腊原文整段。",
+      "loc": "Laws X909a, XII960–969 electronic Greek/Bury directly read in subsequent R02-D/S/T, SEP and comparative scholarship",
+      "observed": "SEP列议事会强主权、教育咨询和有限实权等竞争解释。R02-D/S/T已直接查Greek/Bury X909a（法官判刑、会议成员教化）及XII961a/968c/969b（成员构成、未定授权主语及条件性托付）。旧“仅二手/未直接读XII”状态已过时。Spinassi2021提出太阳和阿波罗象征善与一的哲学权威解释，不等于直接授予立法/判刑权。",
       "charity": "某种较高哲学教育确是制度反思条件，且研究可承认Council可能有强权限。",
-      "counter": "仅凭官方学术概述和一个被转引的单句无法定论Council的具体法定权能；不把二手争论冒作作者本人已证明意图。",
+      "counter": "即使969b强政治托付，968c未来立法具体主语和制度授权仍不明；学者象征论不是法权文本。Russell初印、古稿及独立审读仍缺。",
       "plato_relation": "R02B-C06 '法律仆役'不能自动抵消可能的哲学机关权威；反之也不可由Council存在宣告法治为空话。",
       "source_ids": [
         "S287",
-        "S285"
+        "S285",
+        "S297",
+        "S308",
+        "S310",
+        "S324"
       ],
       "status": "provisional",
       "independent_review": false,
       "russell_1945_first_print_verified": false,
-      "primary_laws_XII_direct_checked": false
+      "primary_laws_XII_direct_checked": true
     },
     {
       "id": "R02C-C06",

@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.1",
+  "batch": "R02-Y",
+  "date": "2026-11-01",
+  "sources_before": 323,
+  "sources_after": 324,
+  "source_new_ids": [
+    "S324"
+  ],
+  "claims_reviewed": 27,
+  "claims_still_provisional": 27,
+  "claims_promoted": 0,
+  "independent_project_review": false,
+  "github_actions_ci_used": false,
+  "real_existing_claim_changes": [
+    {
+      "id": "R02D-C06",
+      "fields": [
+        "title",
+        "observed",
+        "challenge",
+        "source_ids"
+      ],
+      "finding": "Self-authorizing Greek legislative subject is not directly specified; Bury strong reading separated from future grant of authority"
+    },
+    {
+      "id": "R02C-C05",
+      "fields": [
+        "loc",
+        "observed",
+        "counter",
+        "primary_laws_XII_direct_checked",
+        "source_ids"
+      ],
+      "finding": "Correction of outdated secondary-only claim; Greek/Bury X909 and XII961/968/969 already read in later batches"
+    }
+  ],
+  "scope_corrections": [
+    "Ritter Scribd Kommentar-labelled content is actually separate first-volume Darstellung, not target second-volume page404",
+    "Spinassi2021 symbolic Sun/Good-Apollo/One argument is scholarship and not a law granting Council jurisdiction",
+    "Historical Athens euthyna is not automatically Magnesia legal procedure",
+    "Direct ancient electronic passage check is not verification of full political-philosophy historical claim",
+    "No independent review, Russell 1945 printing, or original Greek manuscript audit",
+    "All twenty-seven remain provisional"
+  ]
+}

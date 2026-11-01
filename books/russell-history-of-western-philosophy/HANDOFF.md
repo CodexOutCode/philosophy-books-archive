@@ -248,3 +248,15 @@ R02-W优先查有独立校勘注释的OCT/Diès希腊版对应两处；如果拿
 新增[论证正文](02-annotations/R02-x-ritter-internal-parallel-and-source-barriers.md)、[比较矩阵](03-comparisons/R02X-INTERNAL-DOUBLE-DAMAGES-MATRIX.md)、[来源失败账](05-audit/R02X-ACCESS-LOG.md)、[数字异文进度](05-audit/R02X-VARIANT-STATUS.json)、[六卡六条限缩](05-audit/R02X-TARGETED-REVIEW.json)；源总表/TODO同步。XII948b Greek/Bury/Jowett二 vs Horan三**未解决**；无原希腊抄本、Russell首印、独立学者审读；同一PR#41 Draft未合并、不运行或触发Actions/CI。
 
 **下一R02-Y**按证据门槛，只通过新的合法馆藏/扫描渠道尝试一次Ritter原II404；若还不通，转为专门检查VI767e和VIII846b罪名、法庭与赔偿额文本关系，避免“Ritter原稿全无新证却每回都开新来源卡”的循环。
+
+## R02-Y｜27张原候选卡逐一质量验收与两处机器旧卡实改（2026-11-01）
+
+真正读取原R02 7张、R02-B8张、R02-C6张、R02-D6张合计27张机器原卡，并分别记录原典定位、一个特别需限缩的逻辑判断、下一次可解锁证据。[27卡完整机器审查](05-audit/R02Y-27-CLAIM-EVIDENCE-GATES.json)、[人类可读质量矩阵](03-comparisons/R02Y-27-CLAIM-PROMOTION-GATE.md)。**27张仍全部provisional、0 verified**，单个古文已经直接核实不代表其Russell解读及所有政治历史推论都完成原印、希腊古稿和外审。
+
+发现并真正修复**原始数据**两张而不是只写审计：R02D-C06原称议事会“自己决定适宜权能”，把Bury强译写成Greek已指明立法主语，已改title/observed/challenge为XII968c主语未定、未来可能经正式立法赋予强权、969b仍条件性政治托付；R02C-C05原仍标“only secondary, primary_laws_XII_direct_checked:false”，与后续R02-D/S/T实际上读Greek+Bury不符，已改为true和新实读范围，来源更新，仍未古代手稿审验。
+
+新增**S324** Spinassi2021，*Nova Tellus*39(2):73–92同行评议正式开放全文，通过SciELO HTML实读导言、I–III、结论/注释。将《法律篇》XII审查官的太阳/阿波罗象征连接《理想国》的善和一，强调哲学统治精神仍在制度中；**这是可争议符号学解释，不是夜间议事会获得无限修法/刑事判刑权的成文授权**，古雅典euthyna不等于Magnesia官署。官方PDF截图尝试页0/11未成功，未冒称页图验收/外部本项目审稿。来源323→324。
+
+排除Ritter访问假阳性：Scribd标题写`Platos Gesetze Kommentar`，真实扉页`Darstellung des Inhalts`是第一册，非所需第二册Kommentar p404。未读Ritter本人改读理由；XII948b 2/3仍待希腊校记。原PR#41保持Draft、不合并、不做Actions/CI；Russell1945/46实体首印/古稿/项目外部审稿缺。
+
+下一R02-Z按机器门槛挑可核对的Russell印本或Greek单一文本争议，若无法访问给其他Agent明确的外审输入和受理标准，而不是重跑同一失败馆藏链接。

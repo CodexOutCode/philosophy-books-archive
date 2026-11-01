@@ -1,0 +1,434 @@
+{
+  "schema_version": "0.1",
+  "batch": "R02-Y",
+  "date": "2026-11-01",
+  "source_cards_before": 323,
+  "source_cards_after": 324,
+  "claims_reviewed": 27,
+  "claims_provisional": 27,
+  "claims_promoted": 0,
+  "russell_1945_first_print_checked": false,
+  "ancient_manuscript_checked": false,
+  "independent_project_review": false,
+  "github_actions_ci_used": false,
+  "claim_gates": [
+    {
+      "id": "R02-C01",
+      "original_file": "02-annotations/R02-plato-claims.json",
+      "primary_locator": "Republic II 368c–369a; IV 434d–435a; IV 443c–444a",
+      "scope_guard": "城市正义论证与伦理理由不是同一层",
+      "primary_source_ids": [
+        "S11",
+        "S17",
+        "S20"
+      ],
+      "current_status": "provisional",
+      "verified_entire_claim": false,
+      "independent_review": false,
+      "next_evidence": "Russell 1945/1946 original printing plus passage-level scholarly challenge"
+    },
+    {
+      "id": "R02-C02",
+      "original_file": "02-annotations/R02-plato-claims.json",
+      "primary_locator": "Republic III 414c–415d; IV 433a–434e",
+      "scope_guard": "调升调降后代例外反对绝对世袭说",
+      "primary_source_ids": [
+        "S11",
+        "S16",
+        "S17",
+        "S20"
+      ],
+      "current_status": "provisional",
+      "verified_entire_claim": false,
+      "independent_review": false,
+      "next_evidence": "Russell 1945/1946 original printing plus passage-level scholarly challenge"
+    },
+    {
+      "id": "R02-C03",
+      "original_file": "02-annotations/R02-plato-claims.json",
+      "primary_locator": "Republic III 414b–415d; III 416e–417b",
+      "scope_guard": "高贵谎言神话功能/受教层次要分",
+      "primary_source_ids": [
+        "S11",
+        "S16",
+        "S20",
+        "S23"
+      ],
+      "current_status": "provisional",
+      "verified_entire_claim": false,
+      "independent_review": false,
+      "next_evidence": "Russell 1945/1946 original printing plus passage-level scholarly challenge"
+    },
+    {
+      "id": "R02-C04",
+      "original_file": "02-annotations/R02-plato-claims.json",
+      "primary_locator": "Republic V 451d–456e, especially 455d–455e",
+      "scope_guard": "女性政治准入不等所有能力平等",
+      "primary_source_ids": [
+        "S11",
+        "S18",
+        "S20"
+      ],
+      "current_status": "provisional",
+      "verified_entire_claim": false,
+      "independent_review": false,
+      "next_evidence": "Russell 1945/1946 original printing plus passage-level scholarly challenge"
+    },
+    {
+      "id": "R02-C05",
+      "original_file": "02-annotations/R02-plato-claims.json",
+      "primary_locator": "Republic V 459d–460d, 461b–461d",
+      "scope_guard": "不抚养/隐藏不能无条件等同主动杀婴",
+      "primary_source_ids": [
+        "S11",
+        "S18",
+        "S22",
+        "S23"
+      ],
+      "current_status": "provisional",
+      "verified_entire_claim": false,
+      "independent_review": false,
+      "next_evidence": "Russell 1945/1946 original printing plus passage-level scholarly challenge"
+    },
+    {
+      "id": "R02-C06",
+      "original_file": "02-annotations/R02-plato-claims.json",
+      "primary_locator": "Republic V 473c–474c; VII 519c–521c; I 347b–347d",
+      "scope_guard": "哲人不爱权不解决外界真智者验证",
+      "primary_source_ids": [
+        "S11",
+        "S18",
+        "S19",
+        "S20"
+      ],
+      "current_status": "provisional",
+      "verified_entire_claim": false,
+      "independent_review": false,
+      "next_evidence": "Russell 1945/1946 original printing plus passage-level scholarly challenge"
+    },
+    {
+      "id": "R02-C07",
+      "original_file": "02-annotations/R02-plato-claims.json",
+      "primary_locator": "Republic I 338c–343c, 344a–c, 347a–d, 352a–354c; VI 498d",
+      "scope_guard": "第一卷局部反驳不能覆盖现实主义全部最强论点",
+      "primary_source_ids": [
+        "S11",
+        "S20",
+        "S21"
+      ],
+      "current_status": "provisional",
+      "verified_entire_claim": false,
+      "independent_review": false,
+      "next_evidence": "Russell 1945/1946 original printing plus passage-level scholarly challenge"
+    },
+    {
+      "id": "R02B-C01",
+      "original_file": "02-annotations/R02-b-statesman-laws-claims.json",
+      "primary_locator": "Statesman 293a–d Greek/English, dialogue Eleatic Stranger",
+      "scope_guard": "理想政治技术需真知识，不是自称",
+      "primary_source_ids": [
+        "S284",
+        "S11",
+        "S21"
+      ],
+      "current_status": "provisional",
+      "verified_entire_claim": false,
+      "independent_review": false,
+      "next_evidence": "Independent ancient passage and original-language critical edition or external skeptical review"
+    },
+    {
+      "id": "R02B-C02",
+      "original_file": "02-annotations/R02-b-statesman-laws-claims.json",
+      "primary_locator": "Statesman 293d–e",
+      "scope_guard": "强制放逐/杀人理想许可不等现实合法",
+      "primary_source_ids": [
+        "S284",
+        "S11",
+        "S287"
+      ],
+      "current_status": "provisional",
+      "verified_entire_claim": false,
+      "independent_review": false,
+      "next_evidence": "Independent ancient passage and original-language critical edition or external skeptical review"
+    },
+    {
+      "id": "R02B-C03",
+      "original_file": "02-annotations/R02-b-statesman-laws-claims.json",
+      "primary_locator": "Statesman 294a–b, 295c–296a",
+      "scope_guard": "法律一般性之缺陷不意味着应废尽法治",
+      "primary_source_ids": [
+        "S284",
+        "S288",
+        "S289"
+      ],
+      "current_status": "provisional",
+      "verified_entire_claim": false,
+      "independent_review": false,
+      "next_evidence": "Independent ancient passage and original-language critical edition or external skeptical review"
+    },
+    {
+      "id": "R02B-C04",
+      "original_file": "02-annotations/R02-b-statesman-laws-claims.json",
+      "primary_locator": "Statesman 300b–e",
+      "scope_guard": "次优守法与理想专家例外分层",
+      "primary_source_ids": [
+        "S284",
+        "S288",
+        "S289"
+      ],
+      "current_status": "provisional",
+      "verified_entire_claim": false,
+      "independent_review": false,
+      "next_evidence": "Independent ancient passage and original-language critical edition or external skeptical review"
+    },
+    {
+      "id": "R02B-C05",
+      "original_file": "02-annotations/R02-b-statesman-laws-claims.json",
+      "primary_locator": "Statesman 302e–303b, Greek + older academic book",
+      "scope_guard": "六现实政体和第七理想政体不混同",
+      "primary_source_ids": [
+        "S284",
+        "S290",
+        "S11"
+      ],
+      "current_status": "provisional",
+      "verified_entire_claim": false,
+      "independent_review": false,
+      "next_evidence": "Independent ancient passage and original-language critical edition or external skeptical review"
+    },
+    {
+      "id": "R02B-C06",
+      "original_file": "02-annotations/R02-b-statesman-laws-claims.json",
+      "primary_locator": "Laws IV 714a–715d, Greek original plus Bury 1926 English",
+      "scope_guard": "法律仆役表述是规范非现实执行证明",
+      "primary_source_ids": [
+        "S285",
+        "S286",
+        "S287"
+      ],
+      "current_status": "provisional",
+      "verified_entire_claim": false,
+      "independent_review": false,
+      "next_evidence": "Independent ancient passage and original-language critical edition or external skeptical review"
+    },
+    {
+      "id": "R02B-C07",
+      "original_file": "02-annotations/R02-b-statesman-laws-claims.json",
+      "primary_locator": "Laws V 739a–740a; SEP2026 section3.1",
+      "scope_guard": "最优/次佳之政体读法有竞争",
+      "primary_source_ids": [
+        "S285",
+        "S287"
+      ],
+      "current_status": "provisional",
+      "verified_entire_claim": false,
+      "independent_review": false,
+      "next_evidence": "Independent ancient passage and original-language critical edition or external skeptical review"
+    },
+    {
+      "id": "R02B-C08",
+      "original_file": "02-annotations/R02-b-statesman-laws-claims.json",
+      "primary_locator": "Statesman 306a–311c; Cambridge chapter summary and Oxford abstract related",
+      "scope_guard": "织工协调不排除奴隶制度",
+      "primary_source_ids": [
+        "S284",
+        "S288",
+        "S289"
+      ],
+      "current_status": "provisional",
+      "verified_entire_claim": false,
+      "independent_review": false,
+      "next_evidence": "Independent ancient passage and original-language critical edition or external skeptical review"
+    },
+    {
+      "id": "R02C-C01",
+      "original_file": "02-annotations/R02-c-law-persuasion-revision-claims.json",
+      "primary_locator": "Russell HWP I.II XIII, fourth-printing transcription -106- to -107-",
+      "scope_guard": "认识智慧者困难不形式证明所有民主政体最优",
+      "primary_source_ids": [
+        "S291",
+        "S284",
+        "S287"
+      ],
+      "current_status": "provisional",
+      "verified_entire_claim": false,
+      "independent_review": false,
+      "next_evidence": "Russell 1945/1946 original printing plus passage-level scholarly challenge"
+    },
+    {
+      "id": "R02C-C02",
+      "original_file": "02-annotations/R02-c-law-persuasion-revision-claims.json",
+      "primary_locator": "Russell HWP I.II XIV -113- to -118-; XV opening -119-",
+      "scope_guard": "罗素承认文学与伦理不等放弃制度批评",
+      "primary_source_ids": [
+        "S291",
+        "S11",
+        "S285"
+      ],
+      "current_status": "provisional",
+      "verified_entire_claim": false,
+      "independent_review": false,
+      "next_evidence": "Russell 1945/1946 original printing plus passage-level scholarly challenge"
+    },
+    {
+      "id": "R02C-C03",
+      "original_file": "02-annotations/R02-c-law-persuasion-revision-claims.json",
+      "primary_locator": "Laws IV 719e–723a Greek/English and Bury1926",
+      "scope_guard": "立法前言教育不生成公民法定否决权",
+      "primary_source_ids": [
+        "S285",
+        "S292",
+        "S287"
+      ],
+      "current_status": "provisional",
+      "verified_entire_claim": false,
+      "independent_review": false,
+      "next_evidence": "Independent ancient passage and original-language critical edition or external skeptical review"
+    },
+    {
+      "id": "R02C-C04",
+      "original_file": "02-annotations/R02-c-law-persuasion-revision-claims.json",
+      "primary_locator": "Laws VI 769c–772d Greek/English",
+      "scope_guard": "补遗漏/改现行法/否决主体要区分",
+      "primary_source_ids": [
+        "S293",
+        "S287",
+        "S284"
+      ],
+      "current_status": "provisional",
+      "verified_entire_claim": false,
+      "independent_review": false,
+      "next_evidence": "Greek original or critical apparatus at statutory-locus plus external competing scholarship"
+    },
+    {
+      "id": "R02C-C05",
+      "original_file": "02-annotations/R02-c-law-persuasion-revision-claims.json",
+      "primary_locator": "Laws X909a, XII960–969 electronic Greek/Bury directly read in subsequent R02-D/S/T, SEP and comparative scholarship",
+      "scope_guard": "原典已核，但NC立法/刑事法权仍无明晰授权",
+      "primary_source_ids": [
+        "S287",
+        "S285",
+        "S297",
+        "S308",
+        "S310",
+        "S324"
+      ],
+      "current_status": "provisional",
+      "verified_entire_claim": false,
+      "independent_review": false,
+      "next_evidence": "Greek original or critical apparatus at statutory-locus plus external competing scholarship"
+    },
+    {
+      "id": "R02C-C06",
+      "original_file": "02-annotations/R02-c-law-persuasion-revision-claims.json",
+      "primary_locator": "Russell HWP I.II XIII–XV selected web text, Plato Statesman/Laws loci",
+      "scope_guard": "选中章节未见不等全书不存在",
+      "primary_source_ids": [
+        "S291",
+        "S292",
+        "S293",
+        "S284"
+      ],
+      "current_status": "provisional",
+      "verified_entire_claim": false,
+      "independent_review": false,
+      "next_evidence": "Independent ancient passage and original-language critical edition or external skeptical review"
+    },
+    {
+      "id": "R02D-C01",
+      "original_file": "02-annotations/R02-d-nocturnal-council-claims.json",
+      "primary_locator": "Laws IX 874e–876a; esp 875a–d",
+      "scope_guard": "IX875有现实权力约束，XII969未来条件需同看",
+      "primary_source_ids": [
+        "S295",
+        "S291",
+        "S284",
+        "S287"
+      ],
+      "current_status": "provisional",
+      "verified_entire_claim": false,
+      "independent_review": false,
+      "next_evidence": "Independent ancient passage and original-language critical edition or external skeptical review"
+    },
+    {
+      "id": "R02D-C02",
+      "original_file": "02-annotations/R02-d-nocturnal-council-claims.json",
+      "primary_locator": "Laws VII 797a–799a",
+      "scope_guard": "儿童游戏革新导致社会崩溃非已实证因果",
+      "primary_source_ids": [
+        "S294",
+        "S291",
+        "S293"
+      ],
+      "current_status": "provisional",
+      "verified_entire_claim": false,
+      "independent_review": false,
+      "next_evidence": "Independent ancient passage and original-language critical edition or external skeptical review"
+    },
+    {
+      "id": "R02D-C03",
+      "original_file": "02-annotations/R02-d-nocturnal-council-claims.json",
+      "primary_locator": "Laws X 908a–909d; esp 909a",
+      "scope_guard": "X909a是法官判监、NC成员教化",
+      "primary_source_ids": [
+        "S296",
+        "S292",
+        "S287"
+      ],
+      "current_status": "provisional",
+      "verified_entire_claim": false,
+      "independent_review": false,
+      "next_evidence": "Independent ancient passage and original-language critical edition or external skeptical review"
+    },
+    {
+      "id": "R02D-C04",
+      "original_file": "02-annotations/R02-d-nocturnal-council-claims.json",
+      "primary_locator": "Laws XII 960c–962c, with 961a–c",
+      "scope_guard": "职位兼任不等NC法人取得同样权限",
+      "primary_source_ids": [
+        "S297",
+        "S291",
+        "S287"
+      ],
+      "current_status": "provisional",
+      "verified_entire_claim": false,
+      "independent_review": false,
+      "next_evidence": "Greek original or critical apparatus at statutory-locus plus external competing scholarship"
+    },
+    {
+      "id": "R02D-C05",
+      "original_file": "02-annotations/R02-d-nocturnal-council-claims.json",
+      "primary_locator": "Laws XII 963b–967a",
+      "scope_guard": "德性神学知识不等可被社会核证的治理知识",
+      "primary_source_ids": [
+        "S297",
+        "S287",
+        "S295"
+      ],
+      "current_status": "provisional",
+      "verified_entire_claim": false,
+      "independent_review": false,
+      "next_evidence": "Independent ancient passage and original-language critical edition or external skeptical review"
+    },
+    {
+      "id": "R02D-C06",
+      "original_file": "02-annotations/R02-d-nocturnal-council-claims.json",
+      "primary_locator": "Laws XII 968a–969c; esp 968c, 969b; IV715d and IX875a–d",
+      "scope_guard": "968c自立法是强译，969b条件托付未给具体管辖",
+      "primary_source_ids": [
+        "S297",
+        "S295",
+        "S285",
+        "S287",
+        "S291",
+        "S308",
+        "S310",
+        "S324"
+      ],
+      "current_status": "provisional",
+      "verified_entire_claim": false,
+      "independent_review": false,
+      "next_evidence": "Greek original or critical apparatus at statutory-locus plus external competing scholarship"
+    }
+  ]
+}

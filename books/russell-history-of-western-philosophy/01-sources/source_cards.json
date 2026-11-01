@@ -2891,6 +2891,15 @@
       "read_scope": "2026-11-01 R02-X directly read Laws VIII845e–846d displayed Greek Burnet/OCT1907 and Bury1926 alongside official Horan English VIII846b–c: 846b unjust official decisions about damage use τῶν διπλασίων ὑπόδικος (answerable for double damages) and any willing party may bring official misconduct before common courts; 846c younger lawgivers can fill countless procedural details modelling prior laws until sufficiently detailed and then fixed. Independent passage within the SAME Plato Laws and Greek edition lineage, not another ancient manuscript.",
       "supports": "An independent passage-level internal analogy for C. Ritter's conjectural emendation at VI767e: Laws VIII846b directly gives double damages for unjust ruling by official over injury. Both address unjust rulings by officials but VIII846b specifically concerns damages within fruit/property/official determinations whereas VI767e covers selected judges deliberately unjust verdict. VIII846c exemplifies law-detail supplementation then stabilization, not unlimited right to repeal mature code.",
       "does_not_support": "Does not show Ritter actually cited VIII846b on original II404 (original page could not be read). Does not verify VI767e double as Plato authentic text; analogy alone not Greek codex support. Does not resolve XII948b Horan 3 vs Greek/Bury/Jowett 2. Does not independently attest a separate ancient Greek manuscript or full 2016 Cambridge variant appendix."
+    },
+    {
+      "id": "S324",
+      "type": "Spinassi_2021_Nova_Tellus_peer_reviewed_full_open_HTML_read",
+      "url": "https://www.scielo.org.mx/scielo.php?pid=S0185-30582021000200073&script=sci_arttext_plus&tlng=es",
+      "access": "FULL_SCIELO_HTML_READ_INTRO_I_II_III_CONCLUSIONS_AND_GREEK_FOOTNOTES_PDF_SCREENSHOTS_UNSUPPORTED",
+      "read_scope": "Miguel Ángel Spinassi, 'En el recinto común dedicado a Apolo y Helios (Platón, Lg., 945 b-948 b)', Nova Tellus 39(2)(2021), 73–92. Official SciELO full Spanish HTML introduction, §§I–III and conclusions substantially and directly read, with footnotes and Greek quotations. Journal publisher PDF available as parsed text but web screenshot page0/11 failed unsupported PDF-type resolution; no image page verification. Scholarly argument links Helios/Apollo to Good/One and Plato Republic's philosophical governance, especially auditors euthynoi, age 50, law guardians; contrasts Athens historical auditors with Magnesia.",
+      "supports": "Independent modern peer-reviewed scholarly interpretation of philosophical Good/One symbolic foundations for city auditors and Night Council, balancing overly weak merely conversational readings. Researcher reads whole main argument, not abstract-only.",
+      "does_not_support": "No explicit ancient legal authorization for corporate Council to legislate, condemn criminals or overrule courts; symbolism and Academy reader address are contestable scholarly interpretation, not Greek statute. Athens auditors and Magnesia different; published peer review is not independent review of GitHub project; Greek ancient codex not visually checked."
     }
   ]
 }
