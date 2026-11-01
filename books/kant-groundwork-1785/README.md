@@ -1,5 +1,9 @@
 # 康德《道德形而上学奠基》原典研究
 
+## 2026-11-01 实际译文里程碑｜《序言》加三部分AA387–463完整候选阅读链
+
+**原典翻译已真实推进到一套可以连续阅读的候选文本。** [**整书AA387–463中文候选总入口**](02-annotations/WORKING-FULL-TEXT-AA387-463-READING-INDEX-2026.md)：[《序言》AA387–392](02-annotations/PREFACE-AA387-392-CONTIGUOUS-CHINESE-2026.md)、[第一部分AA393–405](02-annotations/pilot/KG-FIRST-PART-AA393-405-CONTIGUOUS-READING-INDEX-2026.md)、[第二部分AA406–445十四稿](02-annotations/SECOND-SECTION-AA406-445-FULL-CONTIGUOUS-READING-INDEX-2026.md)、[第三部分AA446–463](02-annotations/THIRD-SECTION-AA446-463-CONTIGUOUS-READING-INDEX-2026.md)。本轮实质**新增第二部分中段AA419.36–436.07六份连续中文稿，并补全此前未译卷首序言AA387.01–392.28**。原始1903学院版纸印：本轮真正目视**AA419–436十八页、AA387–392六页**，只能记`D3_AA1903_ONLY`，**不是**1785或1786作者两版原印的双版D3。需要重点进一步校审的作者版间数字读法是旧印p71.17初版**无`nicht`**、二版**有`nicht`**，以及V008旧印p80两版`Maxime`/后期AA`Materie`。严格说“**全书中文候选覆盖已形成**”，**不能**说已得到可靠的历史双版校定、逐字终译或独立哲学审稿PASS（仍0/7）**。接下来集中逐句校译、脚注和否定词校证，绝不重复空规划；PR38 Draft，不合并，不触发Actions/CI。
+
 ## 2026-11-01 正文里程碑｜第二部分AA406–419已连续翻译
 
 本轮新增三份**真实原创中文候选正文**：[AA408.28–412.25榜样与纯粹道德学、AA410双脚注](02-annotations/SECOND-SECTION-AA408-412-EXAMPLES-POPULARITY-PURE-PRACTICAL-METAPHYSICS-2026.md)、[AA412.26–416.28意志/命令与技能-审慎-道德的三分、AA413与AA416脚注](02-annotations/SECOND-SECTION-AA412-416-WILL-IMPERATIVE-SKILL-PRUDENCE-MORALITY-2026.md)、[AA416.29–419.35幸福难题/命令式可能性和AA417脚注](02-annotations/SECOND-SECTION-AA416-419-PRUDENCE-HAPPINESS-CATEGORICAL-POSSIBILITY-2026.md)，连同旧[AA406.01–408.27](02-annotations/SECOND-SECTION-AA406-408-EXPERIENCE-DUTY-APRIORI-CHINESE-2026.md)构成[AA406–419四段连续阅读入口](02-annotations/SECOND-SECTION-AA406-419-CONTIGUOUS-READING-INDEX-2026.md)。核心历史版别：1785印p30的`die Wahrheit`与1786印p30的`das Uebergewicht`是有意义的**真理/意见占优**差异，数字D1而非新图证D3；p36.10初版范例有限定，p38.14二版新增有限意志限定，p42.14–16二版添加`und a priori`与`Natur/Wesen`变化。下一缺口**AA419.36–436.07**，直做译文，不重做研究规划。
@@ -8,7 +12,7 @@
 
 **第一部分已形成AA393.01–405.35四份连续中文候选工作稿**：[从开篇到第一部分结尾的总入口](02-annotations/pilot/KG-FIRST-PART-AA393-405-CONTIGUOUS-READING-INDEX-2026.md)。新增[开篇393–394](02-annotations/pilot/KG-P000-AA393-394-GOOD-WILL-OPENING-CHINESE-2026.md)、[P002 397–401正文与双脚注](02-annotations/pilot/KG-P002-AA397-401-CONTIGUOUS-CHINESE-DRAFT-2026.md)、[第一部分收尾402–405](02-annotations/pilot/KG-P002-AA402-405-UNIVERSAL-LAW-FIRST-SECTION-CLOSE-CHINESE-2026.md)，并衔接原有[394–397的P001连续稿](02-annotations/pilot/KG-P001-AA394-397-CONTIGUOUS-CHINESE-DRAFT-2026.md)。原有顶部“规划与底本核验阶段”的短状态**不代表项目完全没有正文**；本里程碑只表示文本候选连续，不意味已获得1785/1786并排原印认证或哲学独审通过。第二部分仍缺AA406–436完整连续稿；第三部分已有[AA446–463完整候选](02-annotations/THIRD-SECTION-AA446-463-CONTIGUOUS-READING-INDEX-2026.md)。
 
-状态：**原典研究与中文候选翻译持续推进**；第一部分AA393–405和第三部分AA446–463均已有连续候选，第二部分已连译AA406–419及AA436–445，**中间AA419.36–436.07仍缺正文**。1785/1786原印尚未完成双版校勘，七项哲学独立验收仍未通过，所有译文均非正式定稿。
+状态：**AA387–463序言及三部分均已形成连续中文候选**，现在进入逐句精校、历史原印双版核证与独立哲学审稿阶段。1785/1786原印尚未完成双版校勘，七项哲学独立验收仍未通过，所有译文均非正式定稿。
 
 ## 当前入口
 
