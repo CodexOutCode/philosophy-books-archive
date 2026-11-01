@@ -148,3 +148,11 @@ A 版扫描图像检查与 B 版学术转录核读是两种不同证据。任何
 - KCPR-117：Chignell 2011《Causal Refutations of Idealism Revisited》，ResearchGate 作者上传全文，已阅读；对 Dicker 2011 的 re-encounterability 和 correlation principle 作回应。
 - KCPR-110 Dicker 2011 本文仍只有出版社摘要；Chignell 2011 是对该回复的间接报告与反驳，不得登记为直接读过 Dicker 全文。
 - 新增 G55-M：内感官内容的材料依赖。它强化外感官材料来源的论证，但不能直接等同于 G55-P 的当前对象真实性判定。
+
+ 
+## 2026-11-01｜D56 B1787正文历史原印目标页访问记录
+
+- 原典文字已重新核读 `https://www.korpora.org/kant/pi2/3-test.htm` 中 B223–225、B275–279 原页锚及 AA 对应行段：这是**可靠德文转录核读**，不是1787年印刷图像目验。
+- Internet Archive `bub_gb_qZEPAAAAQAAJ` 目录可见；点击PDF时重定向到无法由当前Web阅读器访问的 `dn721907.ca.archive.org` 下载端点；其BookReader需要JavaScript。尝试Google Books原版 B224/B278页锚，当前接口不能打开。
+- 新增学术资源：Jędrczak2026 OA出版全文可访问；Bennett/Guyer Cambridge原书章节页面可见的是节选/书章摘要，Sacks2006 和 Dicker2012只摘要。直接阅读等级与历史印本视觉等级分开记账。
+- **验收结论**：本轮新增 B1787 正文原印目标页目视 **0张**；后续获得具体图像之前，不标记 SCAN_IMAGE_VERIFIED。
