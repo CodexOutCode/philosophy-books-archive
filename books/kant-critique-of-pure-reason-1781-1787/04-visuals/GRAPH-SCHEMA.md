@@ -204,3 +204,11 @@ D53 256节点/330边，D54新增9节点/12边→**265节点/342边**。S-D54-01�
 - Structural status: graph IDs, edge endpoints, allowed relations and source references are checked by `validate_workspace.py`; this does not constitute visual rendering, independent philosophical audit, or facsimile collation.
 - B223–224 明确将三类比标记为调节性原则（regulative），不是构成具体对象或直观内容的原则；D55 图以 T-D55-03 → P-D55-03 的 QUALIFIES 边记录此限制。
 - D55 新增 G55-M（内感官内容对外感官材料的依赖）、Heidemann 2023 与 Chignell 2011 两个全文解释节点；另以 O-D55-02 明确区分历史内容来源与当前个案对象真实性。D55 图现为 19 nodes / 20 edges。
+
+ 
+## D56｜P1 与 B275：依赖边的语义标注
+
+- 新局部图：`d56-p1-refutation-proof-dependency-map.json`，14节点/16边，独立于 D8 主图与 D55 局部图。
+- 三个层级：文本明确命题/研究者隐含桥/二手竞争解释；由节点证据等级与 source_refs 回链控制。Bennett、Guyer、Sacks 等非全文资料不能标记学术全文验收。
+- 图内 P1→外在经验关系仅反映候选论证依赖，**不等于**恶性循环结论。真正的正当化循环须独立证明各环边是互为证明前提，而非后续应用、解释性关联或论域条件。
+- 1787 B历史印页仍未目视；Korpora逐行转录和 D55 OCR 不能冒充原印图。未进行真实图谱渲染或外部哲学盲审。
