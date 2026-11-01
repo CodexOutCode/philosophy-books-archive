@@ -1,5 +1,7 @@
 # X02｜19 世纪历史语境：原典来源与访问分级
 
+> **第七轮实页新增**：**[1891 Sighele意大利首版Fratelli Bocca馆藏影像](https://data.decalog.net/enap1/Liens/fonds/T7D43.pdf)**现已实读p.2–9、42–45、70–71等关键页；与ENAP法译1892 [T7B31](https://data.decalog.net/enap1/Liens/fonds/T7B31.pdf)的p.16–17、80–81、126–127比较。印页号码不可直接对齐，1891 p.43–44对应法译1892 p.80–81的心理发酵。详见[1891原典历史对照](../03-comparisons/X02-1891-ITALIAN-PRIMARY-COUNTERCHECK.md)。旧“1891未读”属于历史访问状态；不是全本异文校勘完成。
+
 > **第六轮馆藏来源升级（当前最优先）**：已直接取得 **Sighele, *La foule criminelle*，Paris: Félix Alcan，1892法译初版** 的[ENAP/Tarde馆藏原印扫描PDF](https://data.decalog.net/enap1/Liens/fonds/T7B31.pdf)，图像目检序言印页VI–VII、导论1–17、正文80–81、126–127、146–147指定页；详细原文/Le Bon1895 LB-11/16/25比较见[新增源档](../03-comparisons/X02-1892-SIGHELE-DIRECT-HISTORICAL-CHECK.md)。下面最初来源台账“Le Bon未实见初印页”、第五轮“Sighele仅同期转述”均已被后续影像阅读**按指定页范围**升级；**不宣称整书逐页/意法双本异文已校完**。
 
 > 2026-11-01；任务 B。记录确实可核的源文本及版本，区别初刊年、实际阅读的电子版，不代替19世纪思想史通览。
