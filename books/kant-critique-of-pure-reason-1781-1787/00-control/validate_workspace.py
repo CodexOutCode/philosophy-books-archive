@@ -57,8 +57,10 @@ CHECKED_CSVS = (
     "d52-actual-experience-criteria-ledger.csv",
     "d53-object-reference-actuality-ledger.csv",
     "d54-material-dependence-casewise-criteria-ledger.csv",
+    "d55-actuality-casewise-analogies-ledger.csv",
 )
 GRAPH = ROOT / "04-visuals" / "pilot-b-d8-argument-map.json"
+D55_GRAPH = ROOT / "04-visuals" / "d55-actuality-dependency-argument-map.json"
 TODO = ROOT / "00-control" / "TODO.md"
 
 
@@ -104,14 +106,14 @@ def read_csv(filename: str, errors: list[str]) -> tuple[list[dict[str, str]], li
     return result, header
 
 
-def validate_graph(source_ids: set[str], errors: list[str]) -> dict[str, int]:
-    if not GRAPH.is_file():
-        errors.append("missing argument map JSON")
+def validate_graph(graph_path: Path, source_ids: set[str], errors: list[str], label: str) -> dict[str, int]:
+    if not graph_path.is_file():
+        errors.append(f"missing {label} JSON: {graph_path.relative_to(ROOT)}")
         return {"nodes": 0, "edges": 0}
     try:
-        graph = json.loads(GRAPH.read_text(encoding="utf-8"))
+        graph = json.loads(graph_path.read_text(encoding="utf-8"))
     except (OSError, UnicodeError, json.JSONDecodeError) as exc:
-        errors.append(f"argument map invalid JSON: {exc}")
+        errors.append(f"{label} invalid JSON: {exc}")
         return {"nodes": 0, "edges": 0}
     if not isinstance(graph, dict):
         errors.append("argument map root must be an object")
@@ -187,10 +189,12 @@ def main() -> int:
         csv_counts[filename] = len(records)
         if filename == "source-register.csv" and header:
             source_ids = {r[header[0]] for r in records}
-    graph_count = validate_graph(source_ids, errors)
+    graph_count = validate_graph(GRAPH, source_ids, errors, "pilot argument map")
+    d55_graph_count = validate_graph(D55_GRAPH, source_ids, errors, "D55 argument map")
     todo_count = validate_todo(errors)
     print(json.dumps(
-        {"ok": not errors, "csv_records": csv_counts, "graph": graph_count,
+        {"ok": not errors, "csv_records": csv_counts,
+         "graphs": {"pilot": graph_count, "d55": d55_graph_count},
          "todo_tasks": todo_count, "errors": errors},
         indent=2, ensure_ascii=False
     ))
