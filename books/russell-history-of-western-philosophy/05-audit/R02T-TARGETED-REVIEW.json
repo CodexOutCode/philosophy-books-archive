@@ -1,0 +1,125 @@
+{
+  "schema_version": "0.1",
+  "batch": "R02-T",
+  "date": "2026-11-01",
+  "r02_claims_before": 27,
+  "r02_claims_after": 27,
+  "new_claims": 0,
+  "source_cards_before": 317,
+  "source_cards_after": 318,
+  "new_source_ids": [
+    "S318"
+  ],
+  "independent_review": false,
+  "russell_1945_first_print_verified": false,
+  "ancient_manuscript_verified": false,
+  "pdf_image_verified": false,
+  "pdf_image_failure": "University of Pennsylvania Parker2017 screenshot PDF page indexes 0 and 225 both 403 Forbidden",
+  "github_actions_ci_used": false,
+  "targeted_reviews": [
+    {
+      "id": "R02D-C06",
+      "status": "provisional",
+      "source_ids": [
+        "S287",
+        "S297",
+        "S308",
+        "S310",
+        "S318"
+      ],
+      "finding": "X909a the judge orders corrective imprisonment, NC members have admonition visits; 969b conditional civic handover after education/selection, not proven immediate powers to sentence or enact all laws."
+    },
+    {
+      "id": "R02C-C02",
+      "status": "provisional",
+      "source_ids": [
+        "S19",
+        "S287",
+        "S318"
+      ],
+      "finding": "XII945–948 all-city auditor selection, appeal to selected judges, possibility of suit against auditors responds partially to Russell's expert identification and incentives, while no guaranteed perfect qualification."
+    },
+    {
+      "id": "R02C-C01",
+      "status": "provisional",
+      "source_ids": [
+        "S291",
+        "S287",
+        "S297"
+      ],
+      "finding": "Auditor powers are attached to distinct office; office overlap with NC at XII961a does not formally transfer authority to the corporate NC without text."
+    },
+    {
+      "id": "R02C-C04",
+      "status": "provisional",
+      "source_ids": [
+        "S287",
+        "S293",
+        "S297"
+      ],
+      "finding": "948d expressly calls for changing laws when religious practices change, but in context this designs trial-oath rules at foundation; not proof of permanent amendment of existing Magnesia statutes."
+    },
+    {
+      "id": "R02D-C03",
+      "status": "provisional",
+      "source_ids": [
+        "S287",
+        "S297",
+        "S310",
+        "S318"
+      ],
+      "finding": "947e–948b permits accusation of auditors but unsuccessful complainant below 20 percent votes pays tiered fines, and audit tribunal includes peer auditors; formal accountability not cost-free independent judiciary."
+    },
+    {
+      "id": "R02-C06",
+      "status": "provisional",
+      "source_ids": [
+        "S11",
+        "S291",
+        "S287",
+        "S308"
+      ],
+      "finding": "Russell criticism retained as testable costs and epistemic verification, not unsupported blanket 'Plato no oversight' nor 'no ideological repression'."
+    }
+  ],
+  "scope_corrections": [
+    {
+      "id": "R02T-E01",
+      "prior": "R02-K",
+      "finding": "Add the under-one-fifth-vote plaintiff fine under XII948b and peer-auditor membership under XII948a; oversight is real but costly, not fully independent."
+    },
+    {
+      "id": "R02T-E02",
+      "prior": "R02-J",
+      "finding": "X909a direct judge-and-council differentiation: NC visits for admonition, judge orders correction-house sentence; repeat conviction for death, not NC death order."
+    },
+    {
+      "id": "R02T-E03",
+      "prior": "R02-S",
+      "finding": "XII948d 'laws must change' explicitly supports changing rules given changed beliefs across historical contexts; does NOT provide a post-founding free statutory revision vote."
+    },
+    {
+      "id": "R02T-E04",
+      "prior": "R02-S",
+      "finding": "XII969b paradoteon is conditionally stated after successful formation/education, not a perfect-tense historical transfer, but strong political endorsement not empty compliment."
+    },
+    {
+      "id": "R02T-E05",
+      "prior": "R02-K",
+      "finding": "XII961a committee overlaps with senior law guardians and honor winners including auditors, yet roles are not legally merged into corporate NC powers without express instrument."
+    },
+    {
+      "id": "R02T-E06",
+      "prior": "R02-R",
+      "finding": "Parker 2017 PhD actual read scope limited to intro pp25-28 and chapter6 pp183-187 plus front matter; PDF screenshots 403, not peer-reviewed article, no full thesis exhaustive read."
+    }
+  ],
+  "unresolved": [
+    "Russell1945/46 first-print textual collations",
+    "Greek ancient manuscript apparatus and expert review",
+    "institutional legal consequences of 969b after NC qualification",
+    "NC exact lawmaking and criminal-jurisdiction powers",
+    "cost and unbiased composition of auditor review",
+    "Parker2017 PDF image 403 and rest of doctoral thesis unreviewed"
+  ]
+}
