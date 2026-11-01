@@ -1,0 +1,151 @@
+{
+  "schema_version": "0.1",
+  "date": "2026-11-01",
+  "status": "author_side_cross_scope_audit_OPEN_not_external_review",
+  "scope": [
+    "AA4:429.02-12",
+    "AA4:436.06-13",
+    "AA4:447.28-448.22",
+    "AA4:449.11-450.17",
+    "AA4:453.03-454.19"
+  ],
+  "source_level": "AA digital text checked here; earlier AA1903 facsimile checks are separate; no new A1/A2 D3 evidence",
+  "claims": [
+    {
+      "id": "H_SELF",
+      "at": "AA4:429.02-04",
+      "claim": "Agent represents its own rational nature as an end in itself",
+      "type": "attested_text"
+    },
+    {
+      "id": "H_COMMON_REASON",
+      "at": "AA4:429.05-07",
+      "claim": "Every other rational agent so represents its existence on the same reason",
+      "type": "author_claim_postulated"
+    },
+    {
+      "id": "H_OBJECTIVE",
+      "at": "AA4:429.07-12",
+      "claim": "Objective principle and duty not to treat others merely as means",
+      "type": "author_claim"
+    },
+    {
+      "id": "THREE_FORMULAE",
+      "at": "AA4:436.06-13",
+      "claim": "Autonomy grounds dignity; three formulae said to be one law",
+      "type": "attested_author_claim_not_independent_derivation"
+    },
+    {
+      "id": "F_FOR_ALL",
+      "at": "AA4:447.28-448.22",
+      "claim": "All rational beings with a will must act under the idea of freedom",
+      "type": "attested_author_argument"
+    },
+    {
+      "id": "OUGHT_QUESTION",
+      "at": "AA4:449.11-450.17",
+      "claim": "Why obey general law remains unanswered by freedom-idea alone at this stage",
+      "type": "attested_author_objection"
+    },
+    {
+      "id": "OUGHT_ANSWER",
+      "at": "AA4:453.03-454.19",
+      "claim": "Two standpoints and intelligible-world ground offered as Kant's positive reply",
+      "type": "attested_author_answer_not_independent_proof"
+    }
+  ],
+  "bridge_obligations": [
+    {
+      "id": "B_SCOPE",
+      "from": [
+        "H_SELF"
+      ],
+      "to": "H_COMMON_REASON",
+      "missing_if_not_secured": "Common rational reason must apply to each agent and not be an empirical self preference",
+      "verdict": "author_postulated_independent_OPEN"
+    },
+    {
+      "id": "B_CONTENT",
+      "from": [
+        "H_COMMON_REASON",
+        "THREE_FORMULAE"
+      ],
+      "to": "H_OBJECTIVE",
+      "missing_if_not_secured": "Derive other-regarding not-merely-means content from rational universal legislation",
+      "verdict": "independent_OPEN"
+    },
+    {
+      "id": "B_FREEDOM",
+      "from": [
+        "F_FOR_ALL"
+      ],
+      "to": "OUGHT_ANSWER",
+      "missing_if_not_secured": "How the practical standpoint grants non-circular normative authority",
+      "verdict": "author_supplied_reply_independent_OPEN"
+    },
+    {
+      "id": "B_CROSS",
+      "from": [
+        "F_FOR_ALL",
+        "OUGHT_ANSWER",
+        "THREE_FORMULAE"
+      ],
+      "to": "H_OBJECTIVE",
+      "missing_if_not_secured": "Freedom universalization plus normativity must justify Humanity Formula content rather than merely universal law form",
+      "verdict": "independent_OPEN"
+    }
+  ],
+  "countermodels": [
+    {
+      "id": "CM1",
+      "domain": [
+        "a",
+        "b"
+      ],
+      "facts": {
+        "OwnEnd_a": true,
+        "OwnEnd_b": true,
+        "FreedomIdea_a": true,
+        "FreedomIdea_b": true,
+        "Respect_ab": false
+      },
+      "target": "OwnEnd_for_all_and_FreedomIdea_for_all_implies_Respect_for_all_pairs",
+      "expected": "INVALID_without_common_reason_and_normative_bridge",
+      "scope": "Only defeats shortcut, not Kant's complete stated argument"
+    },
+    {
+      "id": "CM2",
+      "domain": [
+        "a",
+        "b"
+      ],
+      "facts": {
+        "FreedomIdea_a": true,
+        "FreedomIdea_b": true,
+        "LawBound_a": true,
+        "LawBound_b": true,
+        "Respect_ab": false
+      },
+      "target": "LawBound_for_all_implies_Respect_ab",
+      "expected": "INVALID_without_moral_law_content_and_its_justification",
+      "scope": "Does not deny Kant's AA436 claim of one law across formulae"
+    }
+  ],
+  "forbidden_inferences": [
+    "UNIVERSAL_PRACTICAL_FREEDOM_IS_SAME_CLAIM_AS_UNIVERSAL_HUMANITY_END",
+    "SAME_QUANTIFIER_IMPLIES_SAME_PREDICATE",
+    "AUTHOR_STATES_THREE_FORMULAE_ONE_LAW_IMPLIES_INDEPENDENT_EQUIVALENCE_PROVEN",
+    "AUTHOR_CLAIMS_CIRCLE_LIFTED_IMPLIES_ALL_PHILOSOPHICAL_GATES_PASSED",
+    "NO_NEW_A1_A2_FACSIMILE_BUT_D3_UPGRADE",
+    "COUNTERMODEL_OF_SHORTCUT_DISPROVES_KANT_WITH_OMITTED_PREMISES"
+  ],
+  "review": {
+    "independent_philosophy_review": "0/7 unchanged",
+    "author_side_verified": true,
+    "all_validator_scripts_run": false,
+    "pr": 38,
+    "draft": true,
+    "CI_disabled": true
+  },
+  "followup": "Read AA436.08–437.04 and compare A1/A2/AA editorial matter before deciding B_CONTENT; independent scholar review is outstanding"
+}

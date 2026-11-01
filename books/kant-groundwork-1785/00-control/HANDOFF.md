@@ -1,5 +1,10 @@
 # 接手说明｜当前阶段
 
+## 2026-11-01 断点续连｜AA429公设与AA448、AA453–454跨部分证明链
+
+**已在三份既有中文候选中直接添加实质反校注**：[AA429人性/公设](../02-annotations/SECOND-SECTION-AA427-430-HUMANITY-END-IN-ITSELF-POSULATE-2026.md)、[AA447–450自由普遍归属](../02-annotations/AA446-450-FREEDOM-AUTONOMY-IDEA-CIRCLE-VERSIONED-CHINESE-2026.md)、[AA453–454双重立场与定言应当](../02-annotations/AA450-454-TWO-STANDPOINTS-CIRCLE-CATEGORICAL-IMPERATIVE-2026.md)。原典中“**所有理性者在实践上须处于自由理念之下**”与“**其他理性者是目的、我不能只当作手段**”的论证目标不等同；作者在AA436主张三公式同一、在AA453–454给出双重立场的规范桥，须保留**最强可辩护解答**，也须检查独立推论前提。新增[文本-哲学反例审计](../05-audit/AA429-448-453-UNIVERSALITY-BRIDGE-REVIEW-2026.md)及[机器可读证明关系与反例](../03-comparisons/AA429-448-453-UNIVERSALITY-BRIDGE-2026.json)。此次未新取得1785/1786两侧原印图证；A1主V0/9、A2主V8/9；独立哲学0/7、24份中文候选覆盖不变。**不要把作者侧证明桥分析冒称为独立Review**。下一项直接检验AA436三公式“同一法则”的等值是否能承担从一般形式到人性公式的推论，再推进AA429与AA453的逐句术语回归；PR#38继续Draft、不合并，禁止Actions/CI。
+
+
 ## 2026-11-01 原典逐句校译｜AA420 `Wollen einer Handlung`与AA429 `Postulat`指称
 
 已经**直接修订两份正文文件**，并新建[原典句法及现代解释竞争审计](../05-audit/AA420-429-WOLLEN-AND-POSTULATE-SCOPE-AUDIT-2026.md)。AA420注脚此前误将“对行动的意愿”缩写成“这一行动”，现按`das Wollen einer Handlung`改为意愿对象；AA429注脚`Diesen Satz`实际标记紧贴“**其他每个理性者根据相同理性根据同样表象自己的存在**”，必须把主观到客观的普遍化桥作为公设指称重点，不能只把脚注抽离附在上一句“理性本性自身为目的”后。两项新审计均使用实际核到的AA德文与现代研究；**作者侧校阅而非独立Review**。1785原印D3 0/9、1786 8/9，哲学独审0/7均不变；PR#38保持Draft，禁Actions/CI。
