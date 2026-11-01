@@ -179,3 +179,11 @@ A 版扫描图像检查与 B 版学术转录核读是两种不同证据。任何
 - **学术全文实读**：KCPR-128 James Hutton, *Epistemic Normativity in Kant's Second Analogy*, 2018年12月6日首次出版线上，2019年期刊卷27(3):593–609，Wiley OA全文、关键论证及脚注已读。
 - Internet Archive IIIF指南提示按物件ID可请求manifest.json；针对本项目 B 1787 物件尝试 https://iiif.archive.org/iiif/bub_gb_qZEPAAAAQAAJ/manifest.json 当前 web 接口读取失败，**未能获得或展示目标原印正文页图**。
 - Georges Dicker 2008/2011正式期刊元数据/摘要仍可见，但不能据此登记为全文直接阅读；保留既有访问等级。
+
+ 
+## 2026-11-01｜D60 B150–159与B前言同版修订文本状态
+
+- KCPR-130：直接核读 Bonner Kant-Korpus AA III119–124，1787 B版的§24/25自我感发、形象综合、时间线、I am与经验时间确定。KCPR-131：AA III023 1787 B前言Bxxxix–xli同版作者修订请求。KCPR-132：AA III191–193 B274–279《观念论驳斥》三注。
+- 这些是**后世学术德文文本转录**，并非1787原印本对应B150/B156/B275等正文Fraktur图片。历史B正文原印页本轮新增目视0张。
+- B前言“此持存者不能为我内之直观”的替代建议需在以后审稿档案中作为**B版作者订正提议**单列，而不是标 A→B 修订。来源中如见其他译本只能为理解辅助，不升级为原印图验证。
+- Dicker2008/2011全文未取得；当前其摘要级状态不变。已读Heidemann/Chignell/Watt等的先前访问等级沿用，不声称此次新读全篇。
