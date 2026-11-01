@@ -1,0 +1,298 @@
+{
+  "date": "2026-11-01",
+  "task": "H/X06 semantic consistency audit",
+  "source_graph": "04-visuals/argument-network-complete.json",
+  "source_graph_git_blob": "6d2135ea747dc0941cd0b4dfaf8e9d0f22882a6d",
+  "source_canvas": "04-visuals/claim-workbench.canvas",
+  "source_canvas_git_blob": "b6ba9355cfef0b316480a8d2c49ce79bcbbb6bf7",
+  "nodes": 69,
+  "edges": 119,
+  "edge_order_preserved": true,
+  "endpoint_mismatches": [],
+  "direction_mismatches": [],
+  "visible_label_equals_semantic_type": 88,
+  "visible_label_differs_from_semantic_type": 31,
+  "explanation": "The 31 differences are natural-language UI labels for technical graph relationship types. They are not automatically incorrect, but canvas-only export cannot recover a unique original semantic type without source-graph sidecar. Mapping uses exact edge order and ID and should be revalidated if sources change.",
+  "mappings": [
+    {
+      "canvas_edge_id": "E-N06-LB11",
+      "position": 88,
+      "from": "D-N06-HIERARCHY",
+      "to": "LB-11",
+      "semantic_type": "deepens_sentence_precision_not_new_claim",
+      "visible_label": "深化句级精度",
+      "graph_edge_id": null
+    },
+    {
+      "canvas_edge_id": "E-N06-LB10",
+      "position": 89,
+      "from": "D-N06-HIERARCHY",
+      "to": "LB-10",
+      "semantic_type": "preserves_positive_and_negative_outcomes",
+      "visible_label": "保留正负双向",
+      "graph_edge_id": null
+    },
+    {
+      "canvas_edge_id": "E-N07-LB12",
+      "position": 90,
+      "from": "D-N07-OBSERVATION",
+      "to": "LB-12",
+      "semantic_type": "deepens_sentence_precision",
+      "visible_label": "句级精度深化",
+      "graph_edge_id": "E-N07-LB12"
+    },
+    {
+      "canvas_edge_id": "E-N08-LB22",
+      "position": 91,
+      "from": "D-N08-REPETITION",
+      "to": "LB-22",
+      "semantic_type": "deepens_sentence_precision",
+      "visible_label": "句级精度深化",
+      "graph_edge_id": "E-N08-LB22"
+    },
+    {
+      "canvas_edge_id": "E-N09-LB23",
+      "position": 92,
+      "from": "D-N09-PRESTIGE",
+      "to": "LB-23",
+      "semantic_type": "deepens_sentence_precision",
+      "visible_label": "句级精度深化",
+      "graph_edge_id": "E-N09-LB23"
+    },
+    {
+      "canvas_edge_id": "E-N10-LB25",
+      "position": 93,
+      "from": "D-N10-CLASSIFICATION",
+      "to": "LB-25",
+      "semantic_type": "deepens_sentence_precision",
+      "visible_label": "句级精度深化与原表补充",
+      "graph_edge_id": "E-N10-LB25"
+    },
+    {
+      "canvas_edge_id": "E-N11-LB26",
+      "position": 94,
+      "from": "D-N11-RESPONSIBILITY",
+      "to": "LB-26",
+      "semantic_type": "sentence_precision",
+      "visible_label": "句级深化，非新增观点",
+      "graph_edge_id": "E-N11-LB26"
+    },
+    {
+      "canvas_edge_id": "E-N12-LB27",
+      "position": 95,
+      "from": "D-N12-JURY-EVIDENCE",
+      "to": "LB-27",
+      "semantic_type": "sentence_precision",
+      "visible_label": "连续句精读，非新增观点",
+      "graph_edge_id": "E-N12-LB27"
+    },
+    {
+      "canvas_edge_id": "E-N13-LB19",
+      "position": 96,
+      "from": "D-N13-WORD-MEANING",
+      "to": "LB-19",
+      "semantic_type": "sentence_precision",
+      "visible_label": "句级精度，不重算观点",
+      "graph_edge_id": "E-N13-LB19"
+    },
+    {
+      "canvas_edge_id": "E-N14-LB20",
+      "position": 97,
+      "from": "D-N14-REASONING",
+      "to": "LB-20",
+      "semantic_type": "sentence_precision",
+      "visible_label": "连续句级深化",
+      "graph_edge_id": "E-N14-LB20"
+    },
+    {
+      "canvas_edge_id": "E-N15-LB10",
+      "position": 98,
+      "from": "D-N15-MORALITY",
+      "to": "LB-10",
+      "semantic_type": "sentence_precision",
+      "visible_label": "两组句级深化",
+      "graph_edge_id": "E-N15-LB10"
+    },
+    {
+      "canvas_edge_id": "E-N16-LB15",
+      "position": 99,
+      "from": "D-N16-RELIGIOUS",
+      "to": "LB-15",
+      "semantic_type": "sentence_precision",
+      "visible_label": "四段连续句级深化",
+      "graph_edge_id": "E-N16-LB15"
+    },
+    {
+      "canvas_edge_id": "E-N17-LB14",
+      "position": 100,
+      "from": "D-N17-THEATRE",
+      "to": "LB-14",
+      "semantic_type": "sentence_precision",
+      "visible_label": "两段连续句级深化",
+      "graph_edge_id": "E-N17-LB14"
+    },
+    {
+      "canvas_edge_id": "E-N18-LB24",
+      "position": 101,
+      "from": "D-N18-DECLINE",
+      "to": "LB-24",
+      "semantic_type": "sentence_precision",
+      "visible_label": "三段连续句级深化",
+      "graph_edge_id": "E-N18-LB24"
+    },
+    {
+      "canvas_edge_id": "E-N19-LB29",
+      "position": 102,
+      "from": "D-N19-PARLIAMENT",
+      "to": "LB-29",
+      "semantic_type": "sentence_precision_and_revision",
+      "visible_label": "句级深化并回修观点",
+      "graph_edge_id": "E-N19-LB29"
+    },
+    {
+      "canvas_edge_id": "E-N20-LB29",
+      "position": 103,
+      "from": "D-N20-TECHNICAL",
+      "to": "LB-29",
+      "semantic_type": "sentence_precision",
+      "visible_label": "条件与归因精读",
+      "graph_edge_id": "E-N20-LB29"
+    },
+    {
+      "canvas_edge_id": "E-N21-LB29",
+      "position": 104,
+      "from": "D-N21-FEEDBACK",
+      "to": "LB-29",
+      "semantic_type": "sentence_precision",
+      "visible_label": "定义/机制/责任分层",
+      "graph_edge_id": "E-N21-LB29"
+    },
+    {
+      "canvas_edge_id": "E-N22-LB18",
+      "position": 105,
+      "from": "D-N22-EDUCATION",
+      "to": "LB-18",
+      "semantic_type": "sentence_precision",
+      "visible_label": "教育类型/因果/价值精读",
+      "graph_edge_id": "E-N22-LB18"
+    },
+    {
+      "canvas_edge_id": "E-N23-LB17",
+      "position": 106,
+      "from": "D-N23-INSTITUTIONS",
+      "to": "LB-17",
+      "semantic_type": "sentence_precision",
+      "visible_label": "来源/作用/评价分层",
+      "graph_edge_id": "E-N23-LB17"
+    },
+    {
+      "canvas_edge_id": "E-N24-LB13",
+      "position": 107,
+      "from": "D-N24-REVOLUTION",
+      "to": "LB-13",
+      "semantic_type": "sentence_precision",
+      "visible_label": "时间尺度/实质/反事实分层",
+      "graph_edge_id": "E-N24-LB13"
+    },
+    {
+      "canvas_edge_id": "E-N25-LB07",
+      "position": 108,
+      "from": "D-N25-COLLECTIVE",
+      "to": "LB-07",
+      "semantic_type": "sentence_precision",
+      "visible_label": "观察/原因与类比边界",
+      "graph_edge_id": "E-N25-LB07"
+    },
+    {
+      "canvas_edge_id": "E-N26-LB08",
+      "position": 109,
+      "from": "D-N26-UNCONSCIOUS",
+      "to": "LB-08",
+      "semantic_type": "sentence_precision",
+      "visible_label": "历史机制/认识层次与比较边界",
+      "graph_edge_id": "E-N26-LB08"
+    },
+    {
+      "canvas_edge_id": "E-N27-LB16",
+      "position": 110,
+      "from": "D-N27-FACTORS",
+      "to": "LB-16",
+      "semantic_type": "sentence_precision",
+      "visible_label": "背景触发/排序与跨书证成边界",
+      "graph_edge_id": "E-N27-LB16"
+    },
+    {
+      "canvas_edge_id": "E-N28-LB21",
+      "position": 111,
+      "from": "D-N28-LEADERSHIP",
+      "to": "LB-21",
+      "semantic_type": "sentence_precision",
+      "visible_label": "类型与组织条件不等天性需要",
+      "graph_edge_id": "E-N28-LB21"
+    },
+    {
+      "canvas_edge_id": "E-N29-LB28",
+      "position": 112,
+      "from": "D-N29-ELECTION",
+      "to": "LB-28",
+      "semantic_type": "sentence_precision",
+      "visible_label": "工具性建议/事实证据/制度取舍分层",
+      "graph_edge_id": "E-N29-LB28"
+    },
+    {
+      "canvas_edge_id": "E-N30-LB30",
+      "position": 113,
+      "from": "D-N30-FISCAL",
+      "to": "LB-30",
+      "semantic_type": "sentence_precision",
+      "visible_label": "成本/受益/法律/能力各层桥接",
+      "graph_edge_id": "E-N30-LB30"
+    },
+    {
+      "canvas_edge_id": "E-N31-LB30",
+      "position": 114,
+      "from": "D-N31-CYCLE",
+      "to": "LB-30",
+      "semantic_type": "sentence_precision",
+      "visible_label": "阶段/机制/必然律边界",
+      "graph_edge_id": "E-N31-LB30"
+    },
+    {
+      "canvas_edge_id": "E-N31-LB04",
+      "position": 115,
+      "from": "D-N31-CYCLE",
+      "to": "LB-04",
+      "semantic_type": "evidence_based_revision",
+      "visible_label": "明确分层已促部分修订，非彻底自洽",
+      "graph_edge_id": "E-N31-LB04"
+    },
+    {
+      "canvas_edge_id": "E-N32-LB01",
+      "position": 116,
+      "from": "D-N32-METHOD",
+      "to": "LB-01",
+      "semantic_type": "sentence_precision",
+      "visible_label": "方法/范围句级核查，非全部实证",
+      "graph_edge_id": "E-N32-LB01"
+    },
+    {
+      "canvas_edge_id": "E-N32-LB03",
+      "position": 117,
+      "from": "D-N32-METHOD",
+      "to": "LB-03",
+      "semantic_type": "sentence_precision",
+      "visible_label": "方法/范围句级核查，非全部实证",
+      "graph_edge_id": "E-N32-LB03"
+    },
+    {
+      "canvas_edge_id": "E-N32-LB05",
+      "position": 118,
+      "from": "D-N32-METHOD",
+      "to": "LB-05",
+      "semantic_type": "sentence_precision",
+      "visible_label": "方法/范围句级核查，非全部实证",
+      "graph_edge_id": "E-N32-LB05"
+    }
+  ],
+  "native_canvas_app_tested": false
+}
