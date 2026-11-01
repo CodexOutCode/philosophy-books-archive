@@ -171,3 +171,11 @@ A 版扫描图像检查与 B 版学术转录核读是两种不同证据。任何
 - 本轮实际打开三张1781初版德国 Fraktur 原版影像：A204 https://upload.wikimedia.org/wikipedia/commons/a/a8/Kant_Critik_der_reinen_Vernunft_204.png；A205 https://upload.wikimedia.org/wikipedia/commons/b/bd/Kant_Critik_der_reinen_Vernunft_205.png；A206 https://upload.wikimedia.org/wikipedia/commons/2/22/Kant_Critik_der_reinen_Vernunft_206.png。可见页码204、205、206，原印字形和行动、力、实体、循环警告以及充分经验判准段落；来源登记KCPR-126。
 - A版原印本轮新页=3；此前A182/183/184/185/376的历史视觉记录保留，不作新计数。B1787原版正文页仍未目视，AA III176–177、182–183、189–193 只是学术转录，不是B版影像校勘。
 - 1783《导论》AA IV290 注III被重新核读以定位真梦判别，与§49 AA IV336–337严格区分。Michael Bennett McNulty 2023 Cambridge OA全文KCPR-127已阅读。
+
+ 
+## 2026-11-01｜D59 实际知觉与客观事件源级
+
+- **原典文字实读**：KCPR-129，1787 B版 AA III169–175、189–193 的 Bonner Kant-Korpus 德文 Academy 逐页转录。**1787历史正文页图本轮仍未取得、目视0张**。未用A版原印页冒充B版视觉验证。
+- **学术全文实读**：KCPR-128 James Hutton, *Epistemic Normativity in Kant's Second Analogy*, 2018年12月6日首次出版线上，2019年期刊卷27(3):593–609，Wiley OA全文、关键论证及脚注已读。
+- Internet Archive IIIF指南提示按物件ID可请求manifest.json；针对本项目 B 1787 物件尝试 https://iiif.archive.org/iiif/bub_gb_qZEPAAAAQAAJ/manifest.json 当前 web 接口读取失败，**未能获得或展示目标原印正文页图**。
+- Georges Dicker 2008/2011正式期刊元数据/摘要仍可见，但不能据此登记为全文直接阅读；保留既有访问等级。
