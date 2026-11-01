@@ -1,0 +1,115 @@
+{
+  "schema_version": "0.1",
+  "batch": "R02-V",
+  "date": "2026-11-01",
+  "r02_claims_before": 27,
+  "r02_claims_after": 27,
+  "new_r02_claims": 0,
+  "source_cards_before": 319,
+  "source_cards_after": 320,
+  "new_source_ids": [
+    "S320"
+  ],
+  "independent_review": false,
+  "russell_1945_first_print_checked": false,
+  "ancient_manuscripts_checked": false,
+  "github_actions_ci_used": false,
+  "targeted_reviews": [
+    {
+      "id": "R02D-C03",
+      "status": "provisional",
+      "source_ids": [
+        "S293",
+        "S319",
+        "S320"
+      ],
+      "finding": "XII948b Greek/Bury/Jowett two vs Horan three; new historical translator confirms difference without source of variation."
+    },
+    {
+      "id": "R02C-C02",
+      "status": "provisional",
+      "source_ids": [
+        "S293",
+        "S287",
+        "S319",
+        "S320"
+      ],
+      "finding": "VI767e complaint to law guardians against judge intentionally unjust; Greek/Jowett half but Bury/Horan double, unresolved penalty multiple."
+    },
+    {
+      "id": "R02C-C01",
+      "status": "provisional",
+      "source_ids": [
+        "S287",
+        "S293",
+        "S320"
+      ],
+      "finding": "VI768a ordinary public cases joint selection of three senior magistrates cannot automatically supply recusal in XII948a special auditors tribunal."
+    },
+    {
+      "id": "R02D-C06",
+      "status": "provisional",
+      "source_ids": [
+        "S287",
+        "S297",
+        "S308",
+        "S310"
+      ],
+      "finding": "Overlap between law guardians and NC remains institutional risk; VI767e judge complaint suggests some accountability without resolving impartiality."
+    },
+    {
+      "id": "R02C-C04",
+      "status": "provisional",
+      "source_ids": [
+        "S293",
+        "S319",
+        "S320"
+      ],
+      "finding": "Horan first party introduction uses OCT in general and corrigenda has no listed VI767e or XII948b; no determination of Greek variant."
+    },
+    {
+      "id": "R02-C06",
+      "status": "provisional",
+      "source_ids": [
+        "S11",
+        "S291",
+        "S293",
+        "S320"
+      ],
+      "finding": "Russell expert-rule scepticism must take VI767e judicial remedy seriously while monetary liability and external oversight remain unresolved."
+    }
+  ],
+  "scope_corrections": [
+    {
+      "id": "R02V-E01",
+      "finding": "Jowett XII 948b also two, supplementing the translation witnesses without a second ancient Greek manuscript."
+    },
+    {
+      "id": "R02V-E02",
+      "finding": "Horan OCT general intro and current corrigenda absence cannot prove specific variant or translator error."
+    },
+    {
+      "id": "R02V-E03",
+      "finding": "VI767e judges can be formally accused of intentional injustice, previously under-documented."
+    },
+    {
+      "id": "R02V-E04",
+      "finding": "VI767e Greek/Jowett half versus Bury/Horan double must be separately registered, not used as settled monetary sanction."
+    },
+    {
+      "id": "R02V-E05",
+      "finding": "VI768a public tribunal choice does not itself establish legal disqualification of X948a auditors judges."
+    },
+    {
+      "id": "R02V-E06",
+      "finding": "No claim of ancient Greek manuscript split or Russell 1945 print verification; source cards count modern translators accurately."
+    }
+  ],
+  "unresolved": [
+    "Greek printed critical apparatus for VI767e and XII948b",
+    "Official Horan editorial point-by-point note for numerals",
+    "Specific judicial recusal process for XII948a",
+    "Russell 1945/46 print",
+    "Independent Greek and political philosophy review"
+  ]
+}

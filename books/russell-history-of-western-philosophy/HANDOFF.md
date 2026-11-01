@@ -218,3 +218,13 @@ XII948a审查官被控告时由守法官、其他审查官、精选法官构成�
 本批新增[论证正文](02-annotations/R02-u-fine-variant-council-overlap-procedure.md)、[九项对照矩阵](03-comparisons/R02U-FINE-COUNCIL-OVERLAP-MATRIX.md)、[真实访读账](05-audit/R02U-ACCESS-LOG.md)、[六旧卡六勘误](05-audit/R02U-TARGETED-REVIEW.json)；更新source_cards及SOURCE-REGISTER/TODO。**R02旧27卡全provisional**；未Russell1945/46初印、希腊手稿及独立学者审稿，未分析任何PDF（本批网页都是HTML）。PR#41继续Draft不合并、不创建/运行/触发Actions/CI。
 
 下批R02-V直接对译本2/3差异取证：优先查Horan底本/更新日志及不同权威希腊电子底本，不冒称其误印已定；其次审守法官和获奖审查官的职务交叠如何影响正式回避与监察。若找不到先记受阻，不要每次重检同一书目。
+
+## R02-V｜两处数字争议、法官故意错判追责与译本来源（2026-11-01）
+
+R02-U之后没有绕回宏观计划，而是真正独立读到**Benjamin Jowett历史英译**：《法律篇》XII948b四档低票控诉罚款最后一级**two**，一致于目前公开Greek **τετάρτου δὲ δύο** 与Bury、而非Horan **three**；VI767e更发现一处更严重的差异：Greek **τὸ ἥμισυ** 与Jowett **half the injury**，Bury/Horan旧/新英译却都是 **double damages**。这两处确实可能影响司法评价，按**两个独立编号异文待证**写进机器归档 R02V-TEXTUAL-VARIANTS.json；不能在没有独立批判希腊校本或手稿时指控Bury/Horan必误译，更不能说我们找到古稿读法不一致。
+
+Horan本人Intro明确其全书利用Oxford Classical Text系列，但没有具体解释这两个版本节点；官网Corrigenda也没有两点，不因此推断作者承认或否认争议。新增S320仅为新直接访问的**另一历史英译者Jowett**（BookVI/XII）；旧S319 metadata已追记本次确实访问Horan Book VI。**sources319→320，R02 27候选卡全provisional**。
+
+VI767c–e精选法官由官署提名及审核、公开审判，VI767e准许故意不公法官遭向守法官提出控告；VI768a一般公共案件双方同意三高级官员调查，**不等于**XII948a审查官腐败特殊审判庭已有独立法官回避权。新增[研究](02-annotations/R02-v-two-numerals-and-judge-remedies.md)、[矩阵](03-comparisons/R02V-JUDICIAL-MONEY-AND-ACCOUNTABILITY.md)、[数字异文JSON](05-audit/R02V-TEXTUAL-VARIANTS.json)、[访问审计](05-audit/R02V-ACCESS-LOG.md)、[六旧卡和六项纠错](05-audit/R02V-TARGETED-REVIEW.json)；TODO、来源总表同步。Russell1945/46原印、希腊古稿、外部审稿未完成。保持原Draft PR #41、不合并、不运行/触发Actions/CI。
+
+R02-W优先查有独立校勘注释的OCT/Diès希腊版对应两处；如果拿不到，不重复堆转载来源，改检审判庭正式回避、诉讼救济的被告/原告资格。

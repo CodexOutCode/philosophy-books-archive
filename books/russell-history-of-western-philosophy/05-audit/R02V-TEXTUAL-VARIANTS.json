@@ -1,0 +1,75 @@
+{
+  "schema_version": "0.1",
+  "batch": "R02-V",
+  "date": "2026-11-01",
+  "status": "UNRESOLVED_TEXT_TRANSLATION_NUMERALS",
+  "ancient_manuscripts_checked": false,
+  "independent_scholar_checked": false,
+  "sources_before": 319,
+  "sources_after": 320,
+  "r02_claim_cards": 27,
+  "entries": [
+    {
+      "id": "R02V-V01",
+      "loc": "Laws XII948b",
+      "issue": "fourth-property-class unsuccessful auditor prosecutor fine after fewer than one fifth of votes",
+      "greek_reading": "τετάρτου δὲ δύο",
+      "observations": [
+        {
+          "source_id": "S293",
+          "text": "Greek/Bury",
+          "value": "2 minae"
+        },
+        {
+          "source_id": "S320",
+          "text": "Jowett historical translation Book XII",
+          "value": "2 minae"
+        },
+        {
+          "source_id": "S319",
+          "text": "Horan official Book XII",
+          "value": "3 minae"
+        }
+      ],
+      "temporary_chinese": "第四财产等级罚2米那〔Horan译3；原因待考〕",
+      "missing": "verified critical apparatus and Horan translator explanation"
+    },
+    {
+      "id": "R02V-V02",
+      "loc": "Laws VI767e",
+      "issue": "compensation payable by judge convicted of intentionally unjust decision",
+      "greek_reading": "τοῦ βλάβους τῷ βλαφθέντι τὸ ἥμισυ τίνειν",
+      "observations": [
+        {
+          "source_id": "S293",
+          "text": "Greek display",
+          "value": "half of harm"
+        },
+        {
+          "source_id": "S320",
+          "text": "Jowett historical translation Book VI",
+          "value": "half of harm"
+        },
+        {
+          "source_id": "S293",
+          "text": "Bury1926 Loeb Book VI English",
+          "value": "double damages"
+        },
+        {
+          "source_id": "S319",
+          "text": "Horan official Book VI updated read scope",
+          "value": "double damages"
+        }
+      ],
+      "temporary_chinese": "故意不公判案可告守法官并判赔；数额在现有Greek/Jowett一半与Bury/Horan两倍之间待校",
+      "missing": "independent Greek critical edition, Greek variant apparatus, translator/editorial note"
+    }
+  ],
+  "metadata": {
+    "translator_intro": "https://www.platonicfoundation.org/translation/introduction/",
+    "findings": "Horan says OCT family is source, no point-specific explanation",
+    "public_corrigenda": "https://www.platonicfoundation.org/translation/corrigenda/",
+    "observed": "no public entries for VI767e or XII948b; absence does not prove anything about original manuscripts"
+  },
+  "policy": "retain all witnesses with numeric disagreement; do not attribute a historical manuscript variant or editorial mistake without evidence; Greek working translation requires note"
+}
