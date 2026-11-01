@@ -39,7 +39,17 @@ Google Books 1892目录还将书的主体分成社会学/集体心理、犯罪�
 | 1891意大利与1892法文之间存在差异 | Bovo2018 p.111注明某序言段不存在于意大利本 | **后出学者的有出处对照主张，须保留出处身份** | 本项目本人已完成意法双版异文鉴定 |
 | Sighele→Le Bon是具体借鉴 | 1900本人提出具名指控 + 1892外部同期介绍 + 1895 Le Bon 同问题框架 | **证据更充分、需要正式对校的“具体影响候选”** | **直接借鉴事实仍未证；抄袭未证** |
 
-## 6. 未解事项与可复核操作
+## 6. 原句并排：究竟是“同一术语”“同一种类比”，还是同一段文字？
+
+| 位置 | 可核的短原文片段 | 只对此句准许的解释 |
+|---|---|---|
+| **Lombroso1892，p.98–100转述Sighele** | “les caractères de l'agrégat sont toujours déterminés par les caractères des unités qui le composent”——作为要限定的**Spencer命题** | 同期已有围绕聚合体/组成单位的争论；说的是**Lombroso如何记述Sighele**，不是未经核证的Sighele1891逐字引句 |
+| **Le Bon 1895，B1C1-P014** | “il n'y a nullement somme et moyenne des éléments, il y a combinaison et création de nouveaux caractères” | 1895勒庞明确反对群体只是成员之和或平均；框架相近，但这两条句子**并不完全逐字一致**，且共同指向更早Spencer问题 |
+| **Sighele 1901重写法文版《Introduction》** | “Il y a dans les collectivités humaines des réactions psychiques mystérieuses” 并接“collectivité de cellules”及“réactions chimiques imprévues” | [1901重写导论](https://classiques.uqam.ca/classiques/sighele_scipio/foule_criminelle/foule_criminelle_intro.html)确出现**细胞、化学反应**的同题比喻；然而**1901晚于Le Bon1895**，若没有1891/1892版实句对照，该段反而是**警惕错误倒置影响箭头**的证据，绝不可直接说Le Bon从1901 Sighele取材 |
+
+这一对照改变了对“抄袭”的证据门槛：**同一Spencer论题且都谈集体非相加**可支持“必须调查具体传承”，但**精确共享比喻目前在1901 Sighele版才独立读到**，不能把晚出版次的词句冒充早期先见。下一步应先找1892法译前言、导论和Spencer页，核其是否已有这个具体比喻；若没有，可能的传承关系就必须重新考虑。
+
+## 7. 未解事项与可复核操作
 
 1. 设法取得**1892法译初版PDF的可读原扫描**，以书内p.1–20（聚合体和Spencer）、约p.70–90（传播/情绪例）、p.126附近（集体责任）为**目录指向的检索候选**，其起止页必须实读后校，不能把此候选写成已核页。
 2. 取相对应的1895勒庞 **B1C1-P012–P015**、**B1C2暗示章**、**B3C2犯罪章**，逐段列两书共同特异措辞、结构差、论证例、早版/译者新增及共同第三方来源。
