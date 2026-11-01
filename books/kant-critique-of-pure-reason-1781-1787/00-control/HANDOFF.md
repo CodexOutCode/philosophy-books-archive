@@ -724,3 +724,11 @@ D31 两份 ledger 的 R31 裸编号会碰撞；跨文件必须引用路径#ID，
 - **原版访问**：Internet Archive 1787 完整扫描记录可检，但本轮点击 PDF 被重定向至不可访问下载服务器，BookReader 需 JS、Google Books B224/B278 访问失败；**没有看到 B1787 目标正文原印页图**，此前 B 标题页不算正文验收。
 - 当前新增 R56 23条；D56图谱14节点16边；与主图和 D55 局部图独立，不能把数量相加当成单图审计或渲染。无外部独立哲学盲审、无 GitHub CI 验证。
 - **D57**：B225–231 一手范围细读；B275“内在无法承担”的最强非循环许可证；经验对象/物自身的论域区分；仍未解决的 B原印目标页；合法取得 Dicker 原文；保持 Draft/不运行 Actions/CI。
+
+## D56X｜Bxxxix 作者修订与 B66–70 论域补充（2026-11-01；并行审计，不重复 K66）
+
+- D56 主稿已有 [三桥审计](../02-research/d56-first-analogy-refutation-neutrality-and-modal-proof.md)、R56-01–23、14节点16边主局部图；另一条并行研究补充 [D56X 原典论域审计](../02-research/d56-first-analogy-refutation-noncircular-proof-gates.md)、[R56X-01–20](../01-sources/d56-persistence-externality-proof-ledger.csv)、[D56X 14节点16边图](../04-visuals/d56-first-analogy-refutation-map.json)。**同批主/补成果互有重叠，不能加总冒充独立学术覆盖。**
+- D56X 特别核 Bxxxix–xli 的**同一1787版本作者修订提议**：将 B275“不能在我内部”进一步精确为“不能是我内部的直观”，且内部各表象需要与其区分的持存者。此不是 A/B 版异文，不能只凭修订一句话排尽所有内在时间参考可能性。
+- D56X 特别对读 B66–70：康德说空间/时间为人的直观形式、感性对象为现象但非仅仅幻象。Jędrczak 2026 对 B 版“绝对外物/双空间”的强读法须与此抵牾做独立可反驳审查；**不把它当作康德定论**。
+- **并行来源ID已对齐实时登记**：KCPR-118 Jędrczak2026 全文、KCPR-120 Guyer1987 章节预览、KCPR-122 Dicker2012摘要。KCPR-119 是 Bennett，不是 Guyer。D56X 证据 CSV 使用 R56X 唯一局部编号、图谱使用 D56X 专属节点边ID，避免与 D56 主稿冲撞。
+- 只读 JS 结构检查与后续非CI本地脚本可检查 D56 / D56X 两组文件；原印 B内页、正式论文独立盲审和图谱真实渲染仍未完成。PR #40 保持 Draft，禁 Actions/CI。
