@@ -1,5 +1,7 @@
 # X02｜19 世纪历史语境：原典来源与访问分级
 
+> **第十轮原刊条目与后出原印**：[《Critica Sociale》1894官方全文目录](https://www.criticasociale.net/archivio-storico-articoli-it.php?anno=1894)有21期p326/329、22期p344、23期p361的Sighele/Ferri/Tarde/Venturi连续争论条目。另[Sighele1897《La delinquenza settaria》扫描](https://www.mori.bz.it/exmeislibris/Sighele%20-%20La%20delinquenza%20setteriai.pdf) **PDF索引193–194/印页190–191**已截图目检，作者回忆Ferri按全称解释自己的1894论述，强调静态集合与历时联合不同。限缩分析见[新增原典历史对照](../03-comparisons/X02-1894-FERRI-SIGHELE-GROUP-MORALITY-LIMITS.md)。**未读1894原刊正文、Ferri1884 p483–484原印**；不能把目录或1897回顾算原信逐字核。
+
 > **第九轮直接阅读Tarde正文补证**：Tarde [1895《Essais et mélanges sociologiques》重刊1892《Les crimes des foules》](https://www.classiques.uqam.ca/classiques/tarde_gabriel/essais_melanges_sociologiques/essais_et_melanges.pdf) 的UQAM现代排版PDF 0起页50/51（race/共同目标排序与Sighele具名归属）、73/75（刑事责任与催眠推论）已**直接截图目检**；与Le Bon1895 LB-11/16/25比较见[新增论证](../03-comparisons/X02-TARDE-1892-REPRINT-RACE-RESPONSIBILITY.md)。其1892原刊确有ENAP/Criminocorpus目录p.353–386，但**重刊原句是否逐字同1892初刊尚未独校**。
 
 > **第八轮新增自引前著原文**：[Le Bon《Lois psychologiques de l'évolution des peuples》**1895第二修订增补版** Gutenberg #54397](https://www.gutenberg.org/files/54397/54397-h/54397-h.htm)已经读取：第一卷民族心理、等级分类及历史race，第二至第三卷制度、语言与文化迁移论述。1894**第一版**可由[CiNii馆藏](https://ci.nii.ac.jp/ncid/BA63656510)及[Google Books1894书目](https://books.google.com.pa/books?hl=fr&id=DxNaAAAAcAAJ)核其存在，**1894影页与1895修订本逐句异文未校**。详见[跨书LB-16补证](../03-comparisons/X02-LEBON-CROSSBOOK-RACE-PREMISE-1894-1895.md)。下方旧“作者前书未读”只代表过去访问状态，不能作为当前判断。
