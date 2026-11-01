@@ -1,5 +1,7 @@
 # X03｜勒庞思想接受史：一手位置、版本及实读程度
 
+> **第八轮新增真实机构来源**：[ENAP官方2002年接收Tarde藏书及3,000册藏书介绍、1892年Tarde〈Les crimes des foules〉原刊书目、1895集所收1894署期附录及Ferri1884二版书目](X03-TARDE-ARCHIVE-1892-1894-FERRI-CHAIN.md)。这提高藏书来历与Tarde在1892—1894间公开讨论群体的年代可信度，**但没有独立读完Tarde1892文章、1894附录或Ferri1884第483–484原印**，不画无据具名引用/直接影响线。
+
 > **第七轮补齐最早原典**：[ENAP 1891年意大利首版原印影像T7D43](https://data.decalog.net/enap1/Liens/fonds/T7D43.pdf) 已打开指定印页与题名页；[逐页对照1892法译](X03-SIGHELE-1891-1892-DIRECT-VARIANTS.md)确认Spencer聚合论例外、Ferri化学与心理发酵、Schützenberger注释、责任层次在**1891**即出现。馆藏本另有指向G.Tarde题词/馆藏戳；真实性、送达和阅读须另证。此资料可推进先行思想的年代界限，**不自动证实Sighele→Le Bon借用**。
 
 > **2026-11-01 第六轮重要来源升级**：从原来的1901后版与1892 Lombroso转述，实际获取[ENAP馆藏1892年Sighele法译**初版印影**](X03-SIGHELE-1892-FIRST-FRENCH-DIRECT-COLLATION.md)；阅读题名、序言VI–VII、导论1–17、正文80–81、126–127、146–147指定印页，确认**1892已经存在Spencer反例、Ferri气体化学比喻和集体新情绪的化学反应**。旧来源台账只涵盖第一轮，不能继续称“Sighele1892原本未读”。这升级的是**原书句页存在和先行问题的证据**，不是Le Bon实质抄袭事实。
