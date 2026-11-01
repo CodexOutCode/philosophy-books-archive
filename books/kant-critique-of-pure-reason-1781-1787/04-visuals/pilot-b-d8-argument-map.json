@@ -4490,6 +4490,156 @@
         "KCPR-080"
       ],
       "revision_trigger": "D54 1787原版直接页图与对象实际性的非循环许可证。"
+    },
+    {
+      "id": "S-D54-01",
+      "kind": "SOURCE",
+      "label": "Bxxxix–xli序言脚注真实逐行转录：个案外物对应须依规则判定，外在经验一般为基础",
+      "version": "B1787",
+      "anchors": [
+        "Bxxxix–xli Preface note"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "E",
+      "rationale": "Bxxxix–xli为康德作者自释的电子德文转录；Heidemann为同行评审全文解释；Chignell/Dicker/Watt仅摘要；B版标题页图不等于B正文页图。",
+      "source_refs": [
+        "KCPR-093"
+      ],
+      "revision_trigger": "D55获取B224/B278–279内页图并独立检验G54-O/P/I及三类比依赖。"
+    },
+    {
+      "id": "P-D54-01",
+      "kind": "PREMISE",
+      "label": "康德明确要求每个具体直观逐案判别外感官对象对应还是想象，不能由外在经验一般直接推出个案对象真实",
+      "version": "B1787",
+      "anchors": [
+        "Bxxxix–xli"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "T",
+      "rationale": "Bxxxix–xli为康德作者自释的电子德文转录；Heidemann为同行评审全文解释；Chignell/Dicker/Watt仅摘要；B版标题页图不等于B正文页图。",
+      "source_refs": [
+        "KCPR-093"
+      ],
+      "revision_trigger": "D55获取B224/B278–279内页图并独立检验G54-O/P/I及三类比依赖。"
+    },
+    {
+      "id": "P-D54-02",
+      "kind": "PREMISE",
+      "label": "B272现实性公设要求有意识感觉/实际知觉，目标物可间接但须按经验类比进入真实经验联结",
+      "version": "B1787",
+      "anchors": [
+        "B266/B272–273"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "T",
+      "rationale": "Bxxxix–xli为康德作者自释的电子德文转录；Heidemann为同行评审全文解释；Chignell/Dicker/Watt仅摘要；B版标题页图不等于B正文页图。",
+      "source_refs": [
+        "KCPR-093"
+      ],
+      "revision_trigger": "D55获取B224/B278–279内页图并独立检验G54-O/P/I及三类比依赖。"
+    },
+    {
+      "id": "P-D54-03",
+      "kind": "PREMISE",
+      "label": "B278–279一般外在经验必要不保证每个外观真；梦表象可再现先前真实外感官材料",
+      "version": "B1787",
+      "anchors": [
+        "B278–279 note3"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "T",
+      "rationale": "Bxxxix–xli为康德作者自释的电子德文转录；Heidemann为同行评审全文解释；Chignell/Dicker/Watt仅摘要；B版标题页图不等于B正文页图。",
+      "source_refs": [
+        "KCPR-093"
+      ],
+      "revision_trigger": "D55获取B224/B278–279内页图并独立检验G54-O/P/I及三类比依赖。"
+    },
+    {
+      "id": "P-D54-04",
+      "kind": "PREMISE",
+      "label": "B279第三公设转向材料必然性，因果法则只让已给原因的效果状态获得条件性必然性",
+      "version": "B1787",
+      "anchors": [
+        "B279–280"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "T",
+      "rationale": "Bxxxix–xli为康德作者自释的电子德文转录；Heidemann为同行评审全文解释；Chignell/Dicker/Watt仅摘要；B版标题页图不等于B正文页图。",
+      "source_refs": [
+        "KCPR-093"
+      ],
+      "revision_trigger": "D55获取B224/B278–279内页图并独立检验G54-O/P/I及三类比依赖。"
+    },
+    {
+      "id": "I-D54-01",
+      "kind": "INTERPRETATION",
+      "label": "Heidemann 2022将Bxxxix、B150、B156读作内感官对外感官材料的质料依赖",
+      "version": "scholar",
+      "anchors": [
+        "Heidemann 2022 §§4–5"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "I",
+      "rationale": "Bxxxix–xli为康德作者自释的电子德文转录；Heidemann为同行评审全文解释；Chignell/Dicker/Watt仅摘要；B版标题页图不等于B正文页图。",
+      "source_refs": [
+        "KCPR-108",
+        "KCPR-093"
+      ],
+      "revision_trigger": "D55获取B224/B278–279内页图并独立检验G54-O/P/I及三类比依赖。"
+    },
+    {
+      "id": "O-D54-01",
+      "kind": "OBJECTION",
+      "label": "Chignell质疑因果性Refutation解释，Dicker提出回应；Watt说明B274放置与第二公设的结构关系",
+      "version": "scholar",
+      "anchors": [
+        "Chignell 2010/Dicker 2011/Watt 2017 abstracts"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "I",
+      "rationale": "Bxxxix–xli为康德作者自释的电子德文转录；Heidemann为同行评审全文解释；Chignell/Dicker/Watt仅摘要；B版标题页图不等于B正文页图。",
+      "source_refs": [
+        "KCPR-109",
+        "KCPR-110",
+        "KCPR-111"
+      ],
+      "revision_trigger": "D55获取B224/B278–279内页图并独立检验G54-O/P/I及三类比依赖。"
+    },
+    {
+      "id": "S-D54-02",
+      "kind": "SOURCE",
+      "label": "1787第二版标题页图已目视；MaNDA 884页PDF档案确认但B224/B278–279内页未取到",
+      "version": "bibliography",
+      "anchors": [
+        "Warda#60/Manchester and MaNDA"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "E",
+      "rationale": "Bxxxix–xli为康德作者自释的电子德文转录；Heidemann为同行评审全文解释；Chignell/Dicker/Watt仅摘要；B版标题页图不等于B正文页图。",
+      "source_refs": [
+        "KCPR-106",
+        "KCPR-107"
+      ],
+      "revision_trigger": "D55获取B224/B278–279内页图并独立检验G54-O/P/I及三类比依赖。"
+    },
+    {
+      "id": "Q-D54-01",
+      "kind": "OPEN_QUESTION",
+      "label": "G54-O/P/I三层许可证与第一/第二/第三类比时钟同步网络是否可非循环结合",
+      "version": "researcher",
+      "anchors": [
+        "D54 §5–6"
+      ],
+      "status": "open",
+      "evidence_type": "I",
+      "rationale": "Bxxxix–xli为康德作者自释的电子德文转录；Heidemann为同行评审全文解释；Chignell/Dicker/Watt仅摘要；B版标题页图不等于B正文页图。",
+      "source_refs": [
+        "KCPR-093",
+        "KCPR-100",
+        "KCPR-108"
+      ],
+      "revision_trigger": "D55获取B224/B278–279内页图并独立检验G54-O/P/I及三类比依赖。"
     }
   ],
   "edges": [
@@ -9284,6 +9434,198 @@
         "1787原版的书目等于印刷页已目视"
       ],
       "revision_trigger": "D54 对象真实性许可证和B版历史印页。"
+    },
+    {
+      "id": "I-D54-E01",
+      "from": "S-D54-01",
+      "to": "P-D54-01",
+      "relation": "SUPPORTS",
+      "status": "open",
+      "version_scope": "B1787_primary_transcription+secondary_2022_2026+researcher_models",
+      "anchor": "Bxxxix–xli; B266/B272–280; B150/B156; Heidemann 2022; Chignell/Dicker/Watt abstracts",
+      "warrant": "区分一般外感官条件、个案对象对应、间接现实性与必然性；证据级别严格标明。",
+      "alternatives": [
+        "外在经验一般证明每个外观都真实",
+        "现实性公设可缩减为单一因果规律",
+        "标题页视觉等于B278内页已核"
+      ],
+      "revision_trigger": "D55 B版正文原印页、全文学术争议审查和三类比非循环依赖。"
+    },
+    {
+      "id": "I-D54-E02",
+      "from": "S-D54-01",
+      "to": "P-D54-02",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B1787_primary_transcription+secondary_2022_2026+researcher_models",
+      "anchor": "Bxxxix–xli; B266/B272–280; B150/B156; Heidemann 2022; Chignell/Dicker/Watt abstracts",
+      "warrant": "区分一般外感官条件、个案对象对应、间接现实性与必然性；证据级别严格标明。",
+      "alternatives": [
+        "外在经验一般证明每个外观都真实",
+        "现实性公设可缩减为单一因果规律",
+        "标题页视觉等于B278内页已核"
+      ],
+      "revision_trigger": "D55 B版正文原印页、全文学术争议审查和三类比非循环依赖。"
+    },
+    {
+      "id": "I-D54-E03",
+      "from": "P-D54-02",
+      "to": "P-D54-03",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B1787_primary_transcription+secondary_2022_2026+researcher_models",
+      "anchor": "Bxxxix–xli; B266/B272–280; B150/B156; Heidemann 2022; Chignell/Dicker/Watt abstracts",
+      "warrant": "区分一般外感官条件、个案对象对应、间接现实性与必然性；证据级别严格标明。",
+      "alternatives": [
+        "外在经验一般证明每个外观都真实",
+        "现实性公设可缩减为单一因果规律",
+        "标题页视觉等于B278内页已核"
+      ],
+      "revision_trigger": "D55 B版正文原印页、全文学术争议审查和三类比非循环依赖。"
+    },
+    {
+      "id": "I-D54-E04",
+      "from": "P-D54-03",
+      "to": "Q-D54-01",
+      "relation": "SUPPORTS",
+      "status": "open",
+      "version_scope": "B1787_primary_transcription+secondary_2022_2026+researcher_models",
+      "anchor": "Bxxxix–xli; B266/B272–280; B150/B156; Heidemann 2022; Chignell/Dicker/Watt abstracts",
+      "warrant": "区分一般外感官条件、个案对象对应、间接现实性与必然性；证据级别严格标明。",
+      "alternatives": [
+        "外在经验一般证明每个外观都真实",
+        "现实性公设可缩减为单一因果规律",
+        "标题页视觉等于B278内页已核"
+      ],
+      "revision_trigger": "D55 B版正文原印页、全文学术争议审查和三类比非循环依赖。"
+    },
+    {
+      "id": "I-D54-E05",
+      "from": "P-D54-04",
+      "to": "P-D54-02",
+      "relation": "DISTINGUISHES",
+      "status": "open",
+      "version_scope": "B1787_primary_transcription+secondary_2022_2026+researcher_models",
+      "anchor": "Bxxxix–xli; B266/B272–280; B150/B156; Heidemann 2022; Chignell/Dicker/Watt abstracts",
+      "warrant": "区分一般外感官条件、个案对象对应、间接现实性与必然性；证据级别严格标明。",
+      "alternatives": [
+        "外在经验一般证明每个外观都真实",
+        "现实性公设可缩减为单一因果规律",
+        "标题页视觉等于B278内页已核"
+      ],
+      "revision_trigger": "D55 B版正文原印页、全文学术争议审查和三类比非循环依赖。"
+    },
+    {
+      "id": "I-D54-E06",
+      "from": "P-D54-02",
+      "to": "I-D54-01",
+      "relation": "INTERPRETED_BY",
+      "status": "open",
+      "version_scope": "B1787_primary_transcription+secondary_2022_2026+researcher_models",
+      "anchor": "Bxxxix–xli; B266/B272–280; B150/B156; Heidemann 2022; Chignell/Dicker/Watt abstracts",
+      "warrant": "区分一般外感官条件、个案对象对应、间接现实性与必然性；证据级别严格标明。",
+      "alternatives": [
+        "外在经验一般证明每个外观都真实",
+        "现实性公设可缩减为单一因果规律",
+        "标题页视觉等于B278内页已核"
+      ],
+      "revision_trigger": "D55 B版正文原印页、全文学术争议审查和三类比非循环依赖。"
+    },
+    {
+      "id": "I-D54-E07",
+      "from": "I-D54-01",
+      "to": "O-D54-01",
+      "relation": "CHALLENGED_BY",
+      "status": "open",
+      "version_scope": "B1787_primary_transcription+secondary_2022_2026+researcher_models",
+      "anchor": "Bxxxix–xli; B266/B272–280; B150/B156; Heidemann 2022; Chignell/Dicker/Watt abstracts",
+      "warrant": "区分一般外感官条件、个案对象对应、间接现实性与必然性；证据级别严格标明。",
+      "alternatives": [
+        "外在经验一般证明每个外观都真实",
+        "现实性公设可缩减为单一因果规律",
+        "标题页视觉等于B278内页已核"
+      ],
+      "revision_trigger": "D55 B版正文原印页、全文学术争议审查和三类比非循环依赖。"
+    },
+    {
+      "id": "I-D54-E08",
+      "from": "O-D54-01",
+      "to": "Q-D54-01",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B1787_primary_transcription+secondary_2022_2026+researcher_models",
+      "anchor": "Bxxxix–xli; B266/B272–280; B150/B156; Heidemann 2022; Chignell/Dicker/Watt abstracts",
+      "warrant": "区分一般外感官条件、个案对象对应、间接现实性与必然性；证据级别严格标明。",
+      "alternatives": [
+        "外在经验一般证明每个外观都真实",
+        "现实性公设可缩减为单一因果规律",
+        "标题页视觉等于B278内页已核"
+      ],
+      "revision_trigger": "D55 B版正文原印页、全文学术争议审查和三类比非循环依赖。"
+    },
+    {
+      "id": "I-D54-E09",
+      "from": "S-D54-02",
+      "to": "Q-D54-01",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B1787_primary_transcription+secondary_2022_2026+researcher_models",
+      "anchor": "Bxxxix–xli; B266/B272–280; B150/B156; Heidemann 2022; Chignell/Dicker/Watt abstracts",
+      "warrant": "区分一般外感官条件、个案对象对应、间接现实性与必然性；证据级别严格标明。",
+      "alternatives": [
+        "外在经验一般证明每个外观都真实",
+        "现实性公设可缩减为单一因果规律",
+        "标题页视觉等于B278内页已核"
+      ],
+      "revision_trigger": "D55 B版正文原印页、全文学术争议审查和三类比非循环依赖。"
+    },
+    {
+      "id": "I-D54-E10",
+      "from": "Q-D54-01",
+      "to": "Q-D42-01",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B1787_primary_transcription+secondary_2022_2026+researcher_models",
+      "anchor": "Bxxxix–xli; B266/B272–280; B150/B156; Heidemann 2022; Chignell/Dicker/Watt abstracts",
+      "warrant": "区分一般外感官条件、个案对象对应、间接现实性与必然性；证据级别严格标明。",
+      "alternatives": [
+        "外在经验一般证明每个外观都真实",
+        "现实性公设可缩减为单一因果规律",
+        "标题页视觉等于B278内页已核"
+      ],
+      "revision_trigger": "D55 B版正文原印页、全文学术争议审查和三类比非循环依赖。"
+    },
+    {
+      "id": "I-D54-E11",
+      "from": "Q-D54-01",
+      "to": "Q-D43-01",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B1787_primary_transcription+secondary_2022_2026+researcher_models",
+      "anchor": "Bxxxix–xli; B266/B272–280; B150/B156; Heidemann 2022; Chignell/Dicker/Watt abstracts",
+      "warrant": "区分一般外感官条件、个案对象对应、间接现实性与必然性；证据级别严格标明。",
+      "alternatives": [
+        "外在经验一般证明每个外观都真实",
+        "现实性公设可缩减为单一因果规律",
+        "标题页视觉等于B278内页已核"
+      ],
+      "revision_trigger": "D55 B版正文原印页、全文学术争议审查和三类比非循环依赖。"
+    },
+    {
+      "id": "I-D54-E12",
+      "from": "Q-D54-01",
+      "to": "Q-D53-01",
+      "relation": "REFINES",
+      "status": "open",
+      "version_scope": "B1787_primary_transcription+secondary_2022_2026+researcher_models",
+      "anchor": "Bxxxix–xli; B266/B272–280; B150/B156; Heidemann 2022; Chignell/Dicker/Watt abstracts",
+      "warrant": "区分一般外感官条件、个案对象对应、间接现实性与必然性；证据级别严格标明。",
+      "alternatives": [
+        "外在经验一般证明每个外观都真实",
+        "现实性公设可缩减为单一因果规律",
+        "标题页视觉等于B278内页已核"
+      ],
+      "revision_trigger": "D55 B版正文原印页、全文学术争议审查和三类比非循环依赖。"
     }
   ]
 }
