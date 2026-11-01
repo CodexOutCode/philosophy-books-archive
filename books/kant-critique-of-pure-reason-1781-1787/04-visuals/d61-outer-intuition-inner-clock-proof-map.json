@@ -1,0 +1,621 @@
+{
+  "schema_version": "0.1",
+  "status": "D61_AA_GERMAN_TEXTUAL_AUDIT_ONLY_NO_FACSIMILE_OR_EXTERNAL_BLIND_REVIEW",
+  "note": "17 nodes 19 edges; separate from D8/D55–D60 maps. Objective reality of category ≠ empirical actuality of token object. B293–294 explicitly says prior Refutation is confirmed not independently re-proved. No historic 1787 interior print images, graph rendering or CI.",
+  "nodes": [
+    {
+      "id": "S61-B156",
+      "kind": "TEXT_ANCHOR",
+      "label": "B156: internal time lengths and positions measured by displayed changes of outer things",
+      "version": "B1787 AA German later scholarly transcription",
+      "anchors": [
+        "AA III121–122",
+        "AA III200–201",
+        "AA III023",
+        "AA III191–193"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "T",
+      "rationale": "B291–294 textual proof scope; original 1787 body page images absent. Modern research-side countermodels not external academic peer review.",
+      "source_refs": [
+        "KCPR-134"
+      ],
+      "revision_trigger": "D62 separate category applicability from object actuality with source-qualified premises"
+    },
+    {
+      "id": "S61-B291",
+      "kind": "TEXT_ANCHOR",
+      "label": "B291: objective reality of relation categories requires outer intuition; matter is substance's persistent intuitive correlate",
+      "version": "B1787 AA German later scholarly transcription",
+      "anchors": [
+        "AA III121–122",
+        "AA III200–201",
+        "AA III023",
+        "AA III191–193"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "T",
+      "rationale": "B291–294 textual proof scope; original 1787 body page images absent. Modern research-side countermodels not external academic peer review.",
+      "source_refs": [
+        "KCPR-133"
+      ],
+      "revision_trigger": "D62 separate category applicability from object actuality with source-qualified premises"
+    },
+    {
+      "id": "S61-B292",
+      "kind": "TEXT_ANCHOR",
+      "label": "B292: change needs permanent intuition; inner sense finds no such permanent intuition",
+      "version": "B1787 AA German later scholarly transcription",
+      "anchors": [
+        "AA III121–122",
+        "AA III200–201",
+        "AA III023",
+        "AA III191–193"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "T",
+      "rationale": "B291–294 textual proof scope; original 1787 body page images absent. Modern research-side countermodels not external academic peer review.",
+      "source_refs": [
+        "KCPR-133"
+      ],
+      "revision_trigger": "D62 separate category applicability from object actuality with source-qualified premises"
+    },
+    {
+      "id": "S61-B293",
+      "kind": "TEXT_ANCHOR",
+      "label": "B292–293: community needs reciprocal spatial appearance relations",
+      "version": "B1787 AA German later scholarly transcription",
+      "anchors": [
+        "AA III121–122",
+        "AA III200–201",
+        "AA III023",
+        "AA III191–193"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "T",
+      "rationale": "B291–294 textual proof scope; original 1787 body page images absent. Modern research-side countermodels not external academic peer review.",
+      "source_refs": [
+        "KCPR-133"
+      ],
+      "revision_trigger": "D62 separate category applicability from object actuality with source-qualified premises"
+    },
+    {
+      "id": "S61-B294",
+      "kind": "TEXT_ANCHOR",
+      "label": "B293–294: remark confirms earlier Refutation and limits pure inward self-knowledge",
+      "version": "B1787 AA German later scholarly transcription",
+      "anchors": [
+        "AA III121–122",
+        "AA III200–201",
+        "AA III023",
+        "AA III191–193"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "T",
+      "rationale": "B291–294 textual proof scope; original 1787 body page images absent. Modern research-side countermodels not external academic peer review.",
+      "source_refs": [
+        "KCPR-133"
+      ],
+      "revision_trigger": "D62 separate category applicability from object actuality with source-qualified premises"
+    },
+    {
+      "id": "S61-LINE",
+      "kind": "TEXT_ANCHOR",
+      "label": "B154–155: imagined line and movement as act of subject are not actual object motion",
+      "version": "B1787 AA German later scholarly transcription",
+      "anchors": [
+        "AA III121–122",
+        "AA III200–201",
+        "AA III023",
+        "AA III191–193"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "T",
+      "rationale": "B291–294 textual proof scope; original 1787 body page images absent. Modern research-side countermodels not external academic peer review.",
+      "source_refs": [
+        "KCPR-134"
+      ],
+      "revision_trigger": "D62 separate category applicability from object actuality with source-qualified premises"
+    },
+    {
+      "id": "P61-FIG",
+      "kind": "PREMISE",
+      "label": "L61-FIG pure spatial imagery renders time and motion intelligible",
+      "version": "B1787 AA German later scholarly transcription",
+      "anchors": [
+        "AA III121–122",
+        "AA III200–201",
+        "AA III023",
+        "AA III191–193"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "I",
+      "rationale": "B291–294 textual proof scope; original 1787 body page images absent. Modern research-side countermodels not external academic peer review.",
+      "source_refs": [
+        "KCPR-134"
+      ],
+      "revision_trigger": "D62 separate category applicability from object actuality with source-qualified premises"
+    },
+    {
+      "id": "P61-MEASURE",
+      "kind": "PREMISE",
+      "label": "L61-MEASURE empirical time measure uses outer change and persistence",
+      "version": "B1787 AA German later scholarly transcription",
+      "anchors": [
+        "AA III121–122",
+        "AA III200–201",
+        "AA III023",
+        "AA III191–193"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "I",
+      "rationale": "B291–294 textual proof scope; original 1787 body page images absent. Modern research-side countermodels not external academic peer review.",
+      "source_refs": [
+        "KCPR-133",
+        "KCPR-134"
+      ],
+      "revision_trigger": "D62 separate category applicability from object actuality with source-qualified premises"
+    },
+    {
+      "id": "P61-CAT",
+      "kind": "PREMISE",
+      "label": "L61-CAT empirical objective reality of relation concepts needs intuition, in some cases specifically outer spatial intuition",
+      "version": "B1787 AA German later scholarly transcription",
+      "anchors": [
+        "AA III121–122",
+        "AA III200–201",
+        "AA III023",
+        "AA III191–193"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "I",
+      "rationale": "B291–294 textual proof scope; original 1787 body page images absent. Modern research-side countermodels not external academic peer review.",
+      "source_refs": [
+        "KCPR-133"
+      ],
+      "revision_trigger": "D62 separate category applicability from object actuality with source-qualified premises"
+    },
+    {
+      "id": "Q61-EXIST",
+      "kind": "OPEN_QUESTION",
+      "label": "What independently connects concept's objective reality and outer intuition to an actual outside object existing?",
+      "version": "B1787 AA German later scholarly transcription",
+      "anchors": [
+        "AA III121–122",
+        "AA III200–201",
+        "AA III023",
+        "AA III191–193"
+      ],
+      "status": "open",
+      "evidence_type": "I",
+      "rationale": "B291–294 textual proof scope; original 1787 body page images absent. Modern research-side countermodels not external academic peer review.",
+      "source_refs": [
+        "KCPR-133",
+        "KCPR-132"
+      ],
+      "revision_trigger": "D62 separate category applicability from object actuality with source-qualified premises"
+    },
+    {
+      "id": "Q61-CLOCK",
+      "kind": "OPEN_QUESTION",
+      "label": "Could a wholly autonomous Kant-admissible inner clock meet objective time/persistence/calibration without exteriority?",
+      "version": "B1787 AA German later scholarly transcription",
+      "anchors": [
+        "AA III121–122",
+        "AA III200–201",
+        "AA III023",
+        "AA III191–193"
+      ],
+      "status": "open",
+      "evidence_type": "I",
+      "rationale": "B291–294 textual proof scope; original 1787 body page images absent. Modern research-side countermodels not external academic peer review.",
+      "source_refs": [
+        "KCPR-133",
+        "KCPR-131"
+      ],
+      "revision_trigger": "D62 separate category applicability from object actuality with source-qualified premises"
+    },
+    {
+      "id": "M61-PULSE",
+      "kind": "COUNTEREXAMPLE",
+      "label": "Subjective periodic pulse in awareness lacks independent permanent intuitable bearer",
+      "version": "B1787 AA German later scholarly transcription",
+      "anchors": [
+        "AA III121–122",
+        "AA III200–201",
+        "AA III023",
+        "AA III191–193"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "I",
+      "rationale": "B291–294 textual proof scope; original 1787 body page images absent. Modern research-side countermodels not external academic peer review.",
+      "source_refs": [
+        "KCPR-133"
+      ],
+      "revision_trigger": "D62 separate category applicability from object actuality with source-qualified premises"
+    },
+    {
+      "id": "M61-MEM",
+      "kind": "COUNTEREXAMPLE",
+      "label": "Recurring remembered inner sound is not yet intuition of persistent substance",
+      "version": "B1787 AA German later scholarly transcription",
+      "anchors": [
+        "AA III121–122",
+        "AA III200–201",
+        "AA III023",
+        "AA III191–193"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "I",
+      "rationale": "B291–294 textual proof scope; original 1787 body page images absent. Modern research-side countermodels not external academic peer review.",
+      "source_refs": [
+        "KCPR-131"
+      ],
+      "revision_trigger": "D62 separate category applicability from object actuality with source-qualified premises"
+    },
+    {
+      "id": "M61-BODY",
+      "kind": "COUNTEREXAMPLE",
+      "label": "Bodily heartbeat as space-physical process is not purely inner sense",
+      "version": "B1787 AA German later scholarly transcription",
+      "anchors": [
+        "AA III121–122",
+        "AA III200–201",
+        "AA III023",
+        "AA III191–193"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "I",
+      "rationale": "B291–294 textual proof scope; original 1787 body page images absent. Modern research-side countermodels not external academic peer review.",
+      "source_refs": [
+        "KCPR-133"
+      ],
+      "revision_trigger": "D62 separate category applicability from object actuality with source-qualified premises"
+    },
+    {
+      "id": "M61-AUTONOM",
+      "kind": "COUNTEREXAMPLE",
+      "label": "Hypothetical fully objective inner clock without external empirical reference is an open admissibility challenge",
+      "version": "B1787 AA German later scholarly transcription",
+      "anchors": [
+        "AA III121–122",
+        "AA III200–201",
+        "AA III023",
+        "AA III191–193"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "I",
+      "rationale": "B291–294 textual proof scope; original 1787 body page images absent. Modern research-side countermodels not external academic peer review.",
+      "source_refs": [
+        "KCPR-133"
+      ],
+      "revision_trigger": "D62 separate category applicability from object actuality with source-qualified premises"
+    },
+    {
+      "id": "P61-PREFACE",
+      "kind": "PREMISE",
+      "label": "B Preface separates representation of permanence from permanence of representation",
+      "version": "B1787 AA German later scholarly transcription",
+      "anchors": [
+        "AA III121–122",
+        "AA III200–201",
+        "AA III023",
+        "AA III191–193"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "I",
+      "rationale": "B291–294 textual proof scope; original 1787 body page images absent. Modern research-side countermodels not external academic peer review.",
+      "source_refs": [
+        "KCPR-131"
+      ],
+      "revision_trigger": "D62 separate category applicability from object actuality with source-qualified premises"
+    },
+    {
+      "id": "Q61-INDEP",
+      "kind": "OPEN_QUESTION",
+      "label": "Is B291–294 corroborative of B275 or non-circularly independent proof of actual exteriority?",
+      "version": "B1787 AA German later scholarly transcription",
+      "anchors": [
+        "AA III121–122",
+        "AA III200–201",
+        "AA III023",
+        "AA III191–193"
+      ],
+      "status": "open",
+      "evidence_type": "I",
+      "rationale": "B291–294 textual proof scope; original 1787 body page images absent. Modern research-side countermodels not external academic peer review.",
+      "source_refs": [
+        "KCPR-133",
+        "KCPR-132"
+      ],
+      "revision_trigger": "D62 separate category applicability from object actuality with source-qualified premises"
+    }
+  ],
+  "edges": [
+    {
+      "id": "I-D61-E01",
+      "from": "S61-LINE",
+      "to": "P61-FIG",
+      "relation": "SUPPORTS",
+      "status": "open",
+      "version_scope": "B1787_AA_III_transcription_researcher_dependency_model",
+      "anchor": "AA III121–122,200–201; B156/B291–294; D61 memo",
+      "warrant": "subject's imaginative line movement is a synthetic form, not real object movement",
+      "alternatives": [
+        "Conflate category objective reality with token existence",
+        "Treat post-refutation corroboration as independent existence proof"
+      ],
+      "revision_trigger": "D62 existential quantifier and proof-independence audit"
+    },
+    {
+      "id": "I-D61-E02",
+      "from": "S61-B156",
+      "to": "P61-MEASURE",
+      "relation": "ANCHORED_IN",
+      "status": "open",
+      "version_scope": "B1787_AA_III_transcription_researcher_dependency_model",
+      "anchor": "AA III121–122,200–201; B156/B291–294; D61 memo",
+      "warrant": "B156 says inner duration/positions use changes represented by outer things",
+      "alternatives": [
+        "Conflate category objective reality with token existence",
+        "Treat post-refutation corroboration as independent existence proof"
+      ],
+      "revision_trigger": "D62 existential quantifier and proof-independence audit"
+    },
+    {
+      "id": "I-D61-E03",
+      "from": "S61-B291",
+      "to": "P61-CAT",
+      "relation": "ANCHORED_IN",
+      "status": "open",
+      "version_scope": "B1787_AA_III_transcription_researcher_dependency_model",
+      "anchor": "AA III121–122,200–201; B156/B291–294; D61 memo",
+      "warrant": "the objective reality predicate applies to pure relational concepts and their intuition",
+      "alternatives": [
+        "Conflate category objective reality with token existence",
+        "Treat post-refutation corroboration as independent existence proof"
+      ],
+      "revision_trigger": "D62 existential quantifier and proof-independence audit"
+    },
+    {
+      "id": "I-D61-E04",
+      "from": "S61-B292",
+      "to": "Q61-CLOCK",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B1787_AA_III_transcription_researcher_dependency_model",
+      "anchor": "AA III121–122,200–201; B156/B291–294; D61 memo",
+      "warrant": "inner sense contains no persistent intuition; strong clock needs another independent warrant",
+      "alternatives": [
+        "Conflate category objective reality with token existence",
+        "Treat post-refutation corroboration as independent existence proof"
+      ],
+      "revision_trigger": "D62 existential quantifier and proof-independence audit"
+    },
+    {
+      "id": "I-D61-E05",
+      "from": "S61-B293",
+      "to": "P61-CAT",
+      "relation": "SUPPORTS",
+      "status": "open",
+      "version_scope": "B1787_AA_III_transcription_researcher_dependency_model",
+      "anchor": "AA III121–122,200–201; B156/B291–294; D61 memo",
+      "warrant": "community category needs spatially intuited reciprocal coexistence",
+      "alternatives": [
+        "Conflate category objective reality with token existence",
+        "Treat post-refutation corroboration as independent existence proof"
+      ],
+      "revision_trigger": "D62 existential quantifier and proof-independence audit"
+    },
+    {
+      "id": "I-D61-E06",
+      "from": "S61-B294",
+      "to": "Q61-INDEP",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B1787_AA_III_transcription_researcher_dependency_model",
+      "anchor": "AA III121–122,200–201; B156/B291–294; D61 memo",
+      "warrant": "Kant expressly calls B291–294 a confirmation of previous Refutation",
+      "alternatives": [
+        "Conflate category objective reality with token existence",
+        "Treat post-refutation corroboration as independent existence proof"
+      ],
+      "revision_trigger": "D62 existential quantifier and proof-independence audit"
+    },
+    {
+      "id": "I-D61-E07",
+      "from": "P61-FIG",
+      "to": "P61-MEASURE",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B1787_AA_III_transcription_researcher_dependency_model",
+      "anchor": "AA III121–122,200–201; B156/B291–294; D61 memo",
+      "warrant": "time line schema does not itself certify empirically calibrated actual time measure",
+      "alternatives": [
+        "Conflate category objective reality with token existence",
+        "Treat post-refutation corroboration as independent existence proof"
+      ],
+      "revision_trigger": "D62 existential quantifier and proof-independence audit"
+    },
+    {
+      "id": "I-D61-E08",
+      "from": "P61-MEASURE",
+      "to": "Q61-EXIST",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B1787_AA_III_transcription_researcher_dependency_model",
+      "anchor": "AA III121–122,200–201; B156/B291–294; D61 memo",
+      "warrant": "outer change used as measure does not automatically prove given external object's actuality",
+      "alternatives": [
+        "Conflate category objective reality with token existence",
+        "Treat post-refutation corroboration as independent existence proof"
+      ],
+      "revision_trigger": "D62 existential quantifier and proof-independence audit"
+    },
+    {
+      "id": "I-D61-E09",
+      "from": "P61-CAT",
+      "to": "Q61-EXIST",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B1787_AA_III_transcription_researcher_dependency_model",
+      "anchor": "AA III121–122,200–201; B156/B291–294; D61 memo",
+      "warrant": "objective validity of categories cannot simply become token-level existential truth",
+      "alternatives": [
+        "Conflate category objective reality with token existence",
+        "Treat post-refutation corroboration as independent existence proof"
+      ],
+      "revision_trigger": "D62 existential quantifier and proof-independence audit"
+    },
+    {
+      "id": "I-D61-E10",
+      "from": "M61-PULSE",
+      "to": "Q61-CLOCK",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B1787_AA_III_transcription_researcher_dependency_model",
+      "anchor": "AA III121–122,200–201; B156/B291–294; D61 memo",
+      "warrant": "mere ordered pulses do not grant persistence in intuition",
+      "alternatives": [
+        "Conflate category objective reality with token existence",
+        "Treat post-refutation corroboration as independent existence proof"
+      ],
+      "revision_trigger": "D62 existential quantifier and proof-independence audit"
+    },
+    {
+      "id": "I-D61-E11",
+      "from": "M61-MEM",
+      "to": "Q61-CLOCK",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B1787_AA_III_transcription_researcher_dependency_model",
+      "anchor": "AA III121–122,200–201; B156/B291–294; D61 memo",
+      "warrant": "re-encountered inner presentation not yet intuitable permanent bearer",
+      "alternatives": [
+        "Conflate category objective reality with token existence",
+        "Treat post-refutation corroboration as independent existence proof"
+      ],
+      "revision_trigger": "D62 existential quantifier and proof-independence audit"
+    },
+    {
+      "id": "I-D61-E12",
+      "from": "M61-BODY",
+      "to": "Q61-CLOCK",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B1787_AA_III_transcription_researcher_dependency_model",
+      "anchor": "AA III121–122,200–201; B156/B291–294; D61 memo",
+      "warrant": "space-physical inner-to-body is outer spatial object for Kantian sense distinction",
+      "alternatives": [
+        "Conflate category objective reality with token existence",
+        "Treat post-refutation corroboration as independent existence proof"
+      ],
+      "revision_trigger": "D62 existential quantifier and proof-independence audit"
+    },
+    {
+      "id": "I-D61-E13",
+      "from": "M61-AUTONOM",
+      "to": "Q61-CLOCK",
+      "relation": "SUPPORTS",
+      "status": "open",
+      "version_scope": "B1787_AA_III_transcription_researcher_dependency_model",
+      "anchor": "AA III121–122,200–201; B156/B291–294; D61 memo",
+      "warrant": "maximally strong independent inner objective calibration is not disproved by merely labeling it subjective",
+      "alternatives": [
+        "Conflate category objective reality with token existence",
+        "Treat post-refutation corroboration as independent existence proof"
+      ],
+      "revision_trigger": "D62 existential quantifier and proof-independence audit"
+    },
+    {
+      "id": "I-D61-E14",
+      "from": "P61-PREFACE",
+      "to": "M61-MEM",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B1787_AA_III_transcription_researcher_dependency_model",
+      "anchor": "AA III121–122,200–201; B156/B291–294; D61 memo",
+      "warrant": "representation permanence and permanence of represented object differ",
+      "alternatives": [
+        "Conflate category objective reality with token existence",
+        "Treat post-refutation corroboration as independent existence proof"
+      ],
+      "revision_trigger": "D62 existential quantifier and proof-independence audit"
+    },
+    {
+      "id": "I-D61-E15",
+      "from": "P61-CAT",
+      "to": "Q61-INDEP",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B1787_AA_III_transcription_researcher_dependency_model",
+      "anchor": "AA III121–122,200–201; B156/B291–294; D61 memo",
+      "warrant": "if premise presupposes real outer empirical existence, independence fails; if only schema, it is too weak alone",
+      "alternatives": [
+        "Conflate category objective reality with token existence",
+        "Treat post-refutation corroboration as independent existence proof"
+      ],
+      "revision_trigger": "D62 existential quantifier and proof-independence audit"
+    },
+    {
+      "id": "I-D61-E16",
+      "from": "Q61-INDEP",
+      "to": "Q61-EXIST",
+      "relation": "DEPENDS_ON",
+      "status": "open",
+      "version_scope": "B1787_AA_III_transcription_researcher_dependency_model",
+      "anchor": "AA III121–122,200–201; B156/B291–294; D61 memo",
+      "warrant": "must type proof edges as support, semantic condition, or existential proof",
+      "alternatives": [
+        "Conflate category objective reality with token existence",
+        "Treat post-refutation corroboration as independent existence proof"
+      ],
+      "revision_trigger": "D62 existential quantifier and proof-independence audit"
+    },
+    {
+      "id": "I-D61-E17",
+      "from": "S61-B292",
+      "to": "P61-MEASURE",
+      "relation": "SUPPORTS",
+      "status": "open",
+      "version_scope": "B1787_AA_III_transcription_researcher_dependency_model",
+      "anchor": "AA III121–122,200–201; B156/B291–294; D61 memo",
+      "warrant": "change requires permanent intuitive correlate",
+      "alternatives": [
+        "Conflate category objective reality with token existence",
+        "Treat post-refutation corroboration as independent existence proof"
+      ],
+      "revision_trigger": "D62 existential quantifier and proof-independence audit"
+    },
+    {
+      "id": "I-D61-E18",
+      "from": "S61-B291",
+      "to": "Q61-EXIST",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B1787_AA_III_transcription_researcher_dependency_model",
+      "anchor": "AA III121–122,200–201; B156/B291–294; D61 memo",
+      "warrant": "a category gaining empirical objective reality is not a proof of any specified outer object",
+      "alternatives": [
+        "Conflate category objective reality with token existence",
+        "Treat post-refutation corroboration as independent existence proof"
+      ],
+      "revision_trigger": "D62 existential quantifier and proof-independence audit"
+    },
+    {
+      "id": "I-D61-E19",
+      "from": "S61-B294",
+      "to": "Q61-CLOCK",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B1787_AA_III_transcription_researcher_dependency_model",
+      "anchor": "AA III121–122,200–201; B156/B291–294; D61 memo",
+      "warrant": "Kant emphasizes limits of self-knowledge without outer empirical intuition",
+      "alternatives": [
+        "Conflate category objective reality with token existence",
+        "Treat post-refutation corroboration as independent existence proof"
+      ],
+      "revision_trigger": "D62 existential quantifier and proof-independence audit"
+    }
+  ]
+}
