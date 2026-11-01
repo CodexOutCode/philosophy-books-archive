@@ -1,5 +1,9 @@
 # 唯一长期 TODO｜《道德形而上学奠基》
 
+## 2026-11-01 AA438条件方向与AA440中文句法修订｜直接改原译与原审计
+
+[AA437–439连续工作译稿](../02-annotations/AA437-439-GOOD-WILL-TO-KINGDOM-AUTONOMY-DUTY-VERSIONED-2026.md)已修`wenn sie allgemein befolgt würden`：旧“**只有当普遍遵守，目的王国才会形成**”把原文条件`R→E`误写为必要条件`E→R`；现改“**如果普遍遵守，目的王国就会实际形成**”。同时修订[AA438–439专项审计](../05-audit/AA438-439-DENN-DEM-KINGDOM-PERMISSIBILITY-VALIDITY-AUDIT-2026.md)，并在[机器模型](../03-comparisons/AA429-448-453-UNIVERSALITY-BRIDGE-2026.json)加入条件方向与反向误译反模型。另把[AA439–441译稿](../02-annotations/AA439-441-DIGNITY-AUTONOMY-HETERONOMY-VERSIONED-CHINESE-2026.md)AA440.08–13由分号碎句修成完整的“作为普遍立法主体的理念中意志→敬重对象”关系。Kleingeld2020《How to Use Someone ‘Merely as a Means’》官方开放全文§3.1–3.2提供“准则约束的是行动者实践推理”的解释，**她明确未在此文论证禁止仅作为手段的正当性**，故不改变独立审读0/7。1785/1786旧印D3未新增，PR38仍Draft，禁GitHub Actions/CI。下一项针对AA437–438从普遍法则到各主体作为最高限制条件的非循环理由，寻求**独立的审稿判断**，不再重复同一作者自审。
+
 ## 2026-11-01 AA436–438原典句法纠错与实质推论回校｜直接修订两稿
 
 已从[AA436–437连续译文](../02-annotations/AA436-437-V008-THREE-FORMULAE-VERSIONED-CHINESE-CONTINUOUS-2026.md)正文修复**确定错误**：“其中任意一个公式”改为“**其中有一种公式**”，按德文`deren die eine`而非`jede`；Wood 2008 p.80与Timmermann 2011编辑注p.171（**本轮真实核看印页图**）也明言此常见误译，两者把有整合作用者解释为第三式，但不能把解释塞入原文没有写出的序数。另在[AA437–439候选](../02-annotations/AA437-439-GOOD-WILL-TO-KINGDOM-AUTONOMY-DUTY-VERSIONED-2026.md)具体补入AA437.21–438.07的`Denn`**康德已给出的实际理由**，而非只标公式同一、独立证明未通过；新[专项原典及三种解释读法审计](../05-audit/AA436-438-ONE-FORMULA-NOT-EACH-AND-DIRECT-BRIDGE-2026.md)，同步既有[跨部分推理模型](../03-comparisons/AA429-448-453-UNIVERSALITY-BRIDGE-2026.json)的`B_CONTENT`。Biondi2024正式全文HTML核读§3/§4局部，其形质结构读法为竞争性解释，不自动修订1785/1786原印p80两版`Maxime`成AA1903的`Materie`。主V A1 D3 0/9、A2 D3 8/9，七项独立哲学0/7，PR38 Draft均不变；没有CI/Actions。下一步应交独立审稿人检验“每个理性主体作为使用手段的最高限制条件”是否确实由普遍立法正当推出；不要重做本次已修译文。

@@ -8,7 +8,9 @@
     "AA4:447.28-448.22",
     "AA4:449.11-450.17",
     "AA4:453.03-454.19",
-    "AA4:437.21-438.07"
+    "AA4:437.21-438.07",
+    "AA4:438.29-439.03",
+    "AA4:440.08-13"
   ],
   "source_level": "AA digital text checked here; earlier AA1903 facsimile checks are separate; no new A1/A2 D3 evidence",
   "claims": [
@@ -59,6 +61,12 @@
       "at": "AA4:437.21-438.07",
       "claim": "Kant provides an explicit reason (Denn) connecting universal validity of maxims when using means to rational subjects as supreme limiting ends",
       "type": "attested_author_reasoning_not_independently_soundness_verified"
+    },
+    {
+      "id": "KINGDOM_REALIZATION_CONDITIONAL",
+      "at": "AA4:438.29-32",
+      "claim": "Kant states if prescribed maxims were generally followed, a kingdom of ends would actually arise",
+      "type": "text_attested_counterfactual_sufficient_condition_not_necessity_proved"
     }
   ],
   "bridge_obligations": [
@@ -101,6 +109,16 @@
       "to": "H_OBJECTIVE",
       "missing_if_not_secured": "Freedom universalization plus normativity must justify Humanity Formula content rather than merely universal law form",
       "verdict": "independent_OPEN"
+    },
+    {
+      "id": "B_IMPLEMENTATION",
+      "from": [
+        "KINGDOM_REALIZATION_CONDITIONAL",
+        "THREE_FORMULAE"
+      ],
+      "to": "H_OBJECTIVE",
+      "missing_if_not_secured": "Do NOT derive objective bindingness of Humanity Formula from society reaching or failing to reach realization. Text gives R implies E under counterfactual compliance, does not establish E implies R nor validity from actual realization.",
+      "verdict": "INVALID_shortcut_blocked_independent_foundation_OPEN"
     }
   ],
   "countermodels": [
@@ -137,6 +155,20 @@
       "target": "LawBound_for_all_implies_Respect_ab",
       "expected": "INVALID_without_moral_law_content_and_its_justification",
       "scope": "Does not deny Kant's AA436 claim of one law across formulae"
+    },
+    {
+      "id": "CM3_DIRECTION",
+      "domain": [
+        "R",
+        "E"
+      ],
+      "facts": {
+        "R": false,
+        "E": true
+      },
+      "target": "R⇒E compared with E⇒R",
+      "expected": "R⇒E_TRUE_but_E⇒R_FALSE_in_this_assignment",
+      "scope": "Pure logic truth-table witness; does not claim empirical or Kantian metaphysical possibility of actual end-kingdom with no compliance"
     }
   ],
   "forbidden_inferences": [
@@ -148,7 +180,9 @@
     "COUNTERMODEL_OF_SHORTCUT_DISPROVES_KANT_WITH_OMITTED_PREMISES",
     "ONE_OF_THREE_UNIFIES_OTHER_TWO_IMPLES_EACH_ONE_DOES_SO",
     "AA437_438_CONTAINS_NO_ARGUMENT_FOR_FORMULA_RELATION",
-    "SAME_LAW_AUTHOR_CLAIM_ENTAILS_MUTUAL_ANALYTIC_EQUIVALENCE_PROVEN"
+    "SAME_LAW_AUTHOR_CLAIM_ENTAILS_MUTUAL_ANALYTIC_EQUIVALENCE_PROVEN",
+    "WENN_R_DANN_E_TRANSLATED_AS_ONLY_IF_R_THEN_E",
+    "REALIZATION_IF_COMPLIANCE_IMPLIES_NORMATIVE_VALIDITY_INDEPENDENTLY_PROVEN"
   ],
   "review": {
     "independent_philosophy_review": "0/7 unchanged",
@@ -158,7 +192,7 @@
     "draft": true,
     "CI_disabled": true
   },
-  "followup": "AA436 literal singular quantifier repaired and AA437-438 local Denn-bridge added; next independent reviewer should assess the premise from universally valid use-of-means law to each rational subject as supreme limiting end. A1/A2 p80 visual check and external philosophical review still open.",
+  "followup": "Next academic independent review should test AA437-438 normativity of rational person as highest restricting condition while keeping AA438.29-32 R⇒E conditional direction; Kleingeld2020 §3.2 clarifies maxim-use but expressly defers justification of prohibition.",
   "formula_unity_436_438_2026": {
     "text_436_08_10": "deren die eine die anderen zwei von selbst in sich vereinigt",
     "literal_scope": "ONE of the three contains the other two; not EACH of the three",
@@ -197,5 +231,16 @@
     "independent_review": "0/7 unchanged",
     "original_facsimile_new_A1_D3": 0,
     "original_facsimile_new_A2_D3": 0
+  },
+  "kingdom_ends_conditions_2026": {
+    "source": "https://korpora.org/kant/aa04/438.html",
+    "sentence": "Ein solches Reich der Zwecke würde ... wirklich zu Stande kommen, wenn sie allgemein befolgt würden",
+    "R": "maxims prescribed by Categorical Imperative are universally followed",
+    "E": "kingdom of ends actually realized",
+    "K": "validity of categorical law remains even without guaranteed cooperation",
+    "text_asserted": "R⇒E (hypothetical sufficient condition)",
+    "NOT_text_proven": "E⇒R (necessary condition), K⇒E (law validity guarantees empirical realization), E⇒K (realization establishes validity)",
+    "correction": "Old Chinese 只有当R才E changed to 如果R就E; old report logic also revised",
+    "proof_boundary": "This conditional is within Kant's argument; formalization by project not stand-alone proof of feasibility or unconditional bindingness"
   }
 }

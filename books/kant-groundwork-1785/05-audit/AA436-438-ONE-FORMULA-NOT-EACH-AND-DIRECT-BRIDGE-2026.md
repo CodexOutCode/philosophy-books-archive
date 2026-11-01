@@ -28,6 +28,10 @@
 
 **历史版别隔离**：Stephen Orr [差异#113–115](https://groundlaying.appspot.com/html/diffNotes.html)记初版/二版印p80.07均写`Maxime`，而后期1786v及1903学院版改成`Materie`；又记A1印p80.14`als`、A2`aus`。形质解释可使用[AA436.27–29](https://korpora.org/kant/aa04/436.html)不依赖第2小项争议处的`Vielheit der Materie`作为文本支撑，但**不能**因此断言历史1786原印第80页实写`Materie`。V008两早版原印页图均未本轮获得，等级仍D1；主V九条1785D3=0/9、1786D3=8/9。
 
+## 2026-11-01后续对照：公式含义、运用场景、正当化与实现条件四门必须拆开
+
+继续核查[AA438.29–32](https://korpora.org/kant/aa04/438.html)发现，`würde ... wirklich zu Stande kommen, wenn sie allgemein befolgt würden`提出的是**普遍遵守R → 目的王国实现E**的条件句。旧中文“只有当R才E”把充分条件换成必要条件，已在[AA437–439连续稿](../02-annotations/AA437-439-GOOD-WILL-TO-KINGDOM-AUTONOMY-DUTY-VERSIONED-2026.md)与[AA438–439审计](AA438-439-DENN-DEM-KINGDOM-PERMISSIBILITY-VALIDITY-AUDIT-2026.md)更正。不能混淆四层：①**公式内容**（人性作为限制条件）；②**适用到准则**（行动者如何使用手段，Kleingeld2020开放正文§3.2作竞争解释）；③**规范正当性**（为何此限制对所有主体必然有效，仍需哲学审查）；④**目的王国的实践实现**（现实中成员是否普遍遵守与幸福是否配合）。如果作者只是宣称法则有效而现实并无合作，第四层未达成**不自动反驳**第三层；同样第四层条件句的逻辑正确也**不能证明**第三层已经有效。
+
 ## 四、已落盘成果及验收边界
 
 - [AA436–437直接修正主译](../02-annotations/AA436-437-V008-THREE-FORMULAE-VERSIONED-CHINESE-CONTINUOUS-2026.md)；不是只添注。
