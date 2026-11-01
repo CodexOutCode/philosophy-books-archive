@@ -26,11 +26,11 @@
 |#91 p56.17|`wo man nur kann`|`wo er nur kann`|泛指人与具体“他”之间的代词变化，需分别落入历史版引用|
 |#92–93 p57.23/p58.14|`aufgestellt werden`；`denn aber`|`aufgestellt worden`；`dann aber`|完成时与理性/倾向两视角转换词；不冒充新的范畴学|
 |#100–101 p70.06/26|`Zweck des Menschen`；`nicht als lediglich`|`Zweck der Menschen`；`nicht lediglich`|单/复数和`als`变动，影响第三公式引入句法|
-|**#102 p71.17**|**`auch hier noch geschehen kann`（没有`nicht`）**|**`auch hier noch nicht geschehen kann`（带`nicht`）**|**最危险！会直接影响“此部分是否能够给出证明”的字面否定；AA1903跟二版。A1语法/印刷/作者意图未独立验收，不可默补，也不可利用它谎称A1已完成规范证明。**|
+|**#102 p71.17**|**`auch hier noch geschehen kann`（没有`nicht`）**|**`auch hier noch nicht geschehen kann`（带`nicht`）**|**重要但不能截句：初版`so wenig, wie`已有否定比较，缺`nicht`不意味着“本部分可以证明”。二版多出的`nicht`仍需历史旧印D3与独立句法解释，见[专项校审](AA431-432-SO-WENIG-WIE-NEGATION-SCOPE-REVIEW-2026.md)。**|
 |#103 p72.16|`unter möglichen Imperativen`|`unter allen möglichen Imperativen`|二版新增`allen`，强调**所有可能**命令式中的唯一无条件性|
 |#104–105 p73.13/19|两次`nach`；`von etwas andern`|前一个`nach`删除；`von etwas anderm`|自律和外来动因语法调整，须同原印句子一起看|
 
-以上全部仅**Orr双版转录D1**，在缺乏早印p49–74图像时不得声称“亲眼看到初/二版”。没有超出原V主登记另行新增其编号。尤其#102否定词是**下一轮若获得A1历史影像最值得优先校验的字位**。
+以上全部仅**Orr双版转录D1**，在缺乏早印p49–74图像时不得声称“亲眼看到初/二版”。没有超出原V主登记另行新增其编号。尤其#102仍是**A1历史影像优先校验的字位**，但已纠正将初版`geschehen kann`切离`so wenig, wie`而造成的论证极性误判。
 
 ## 三、语义和哲学逻辑的六个必留门
 

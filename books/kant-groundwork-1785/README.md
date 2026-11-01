@@ -1,5 +1,9 @@
 # 康德《道德形而上学奠基》原典研究
 
+## 2026-11-01 AA431实质精校回修
+
+[已修订中文版](02-annotations/SECOND-SECTION-AA430-433-UNIVERSAL-LEGISLATING-WILL-AUTONOMY-KINGDOM-2026.md)的初版`so wenig, wie`否定比较误读；详[专项审计](05-audit/AA431-432-SO-WENIG-WIE-NEGATION-SCOPE-REVIEW-2026.md)。不因1785缺`nicht`就称本部分可证明命令实在性，也不伪称A1/A2原印双侧已核。24份候选、独审0/7、PR38 Draft、禁Actions/CI不变。
+
 ## 2026-11-01 实际译文里程碑｜《序言》加三部分AA387–463完整候选阅读链
 
 **原典翻译已真实推进到一套可以连续阅读的候选文本。** [**整书AA387–463中文候选总入口**](02-annotations/WORKING-FULL-TEXT-AA387-463-READING-INDEX-2026.md)：[《序言》AA387–392](02-annotations/PREFACE-AA387-392-CONTIGUOUS-CHINESE-2026.md)、[第一部分AA393–405](02-annotations/pilot/KG-FIRST-PART-AA393-405-CONTIGUOUS-READING-INDEX-2026.md)、[第二部分AA406–445十四稿](02-annotations/SECOND-SECTION-AA406-445-FULL-CONTIGUOUS-READING-INDEX-2026.md)、[第三部分AA446–463](02-annotations/THIRD-SECTION-AA446-463-CONTIGUOUS-READING-INDEX-2026.md)。本轮实质**新增第二部分中段AA419.36–436.07六份连续中文稿，并补全此前未译卷首序言AA387.01–392.28**。原始1903学院版纸印：本轮真正目视**AA419–436十八页、AA387–392六页**，只能记`D3_AA1903_ONLY`，**不是**1785或1786作者两版原印的双版D3。需要重点进一步校审的作者版间数字读法是旧印p71.17初版**无`nicht`**、二版**有`nicht`**，以及V008旧印p80两版`Maxime`/后期AA`Materie`。严格说“**全书中文候选覆盖已形成**”，**不能**说已得到可靠的历史双版校定、逐字终译或独立哲学审稿PASS（仍0/7）**。接下来集中逐句校译、脚注和否定词校证，绝不重复空规划；PR38 Draft，不合并，不触发Actions/CI。

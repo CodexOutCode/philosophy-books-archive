@@ -1,5 +1,10 @@
 # 唯一长期 TODO｜《道德形而上学奠基》
 
+## 2026-11-01 AA431真实精校｜`so wenig, wie`作用域纠错
+
+已实际修改[AA430–433连续中文稿](../02-annotations/SECOND-SECTION-AA430-433-UNIVERSAL-LEGISLATING-WILL-AUTONOMY-KINGDOM-2026.md)：1785初版印p71.17虽缺`nicht`，但整句由`so wenig, wie`否定比较支配，不能据局部词组译作“第二部分还能证明”。1786新增`nicht`仍是有待旧印双侧图证的D1异文，不推定其语法完全冗余。见[专题审计](../05-audit/AA431-432-SO-WENIG-WIE-NEGATION-SCOPE-REVIEW-2026.md)。**直接继续逐句校译**，优先AA420/421注脚、AA429、AA430、AA436与V008，不重做研究规划。原24稿连续候选覆盖、主V9原印状态A1 0/9/A2 8/9、七项独审0/7、PR38 Draft、禁Actions/CI均保持。
+
+
 ## 2026-11-01 新真实工作阶段｜AA387–463候选全覆盖，今后优先修改译文质量
 
 已交付[AA387–463含序言及三大正文部分的中文候选总入口](../02-annotations/WORKING-FULL-TEXT-AA387-463-READING-INDEX-2026.md)，包含[《序言》六页自译](../02-annotations/PREFACE-AA387-392-CONTIGUOUS-CHINESE-2026.md)和[第二部分中段AA419–436六份新译](../02-annotations/SECOND-SECTION-AA406-445-FULL-CONTIGUOUS-READING-INDEX-2026.md)。这是**文本覆盖的完成**，**不是**文字独立校读、1785/1786双版实印校定、规范论证学术独审的完成。后续直接做A1/A2原印图证获取与重点**否定词p71.17**检验；按源文逐句复核AA420/421跨页脚注、AA429`Postulat`、AA430黄金律批评、AA431/432作者版间否定词、AA436.07/08接缝与V008`Maxime/Materie`。另以读者连读方式检查23份正文稿及1份序言的口吻、术语、主语归属、遗漏的脚注。发现实错需直接修复译稿，不能只开新审计台账。状态仍A1历史D3 0/9、A2 8/9、独立哲学0/7、原AA393–400试验规模保持；PR38 Draft禁Actions/CI。
