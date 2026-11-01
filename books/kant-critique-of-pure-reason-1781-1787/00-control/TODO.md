@@ -98,6 +98,8 @@
 
 | K66 | P1 | D56 第一类比 P1 与 B275 外在论证明的中立前提、排他性、循环与模态审计 | K40,K50,K55,K60,K63,K64,K65 | d56-first-analogy-refutation-neutrality-and-modal-proof.md、d56-first-analogy-refutation-proof-audit.csv、d56-p1-refutation-proof-dependency-map.json、D56X并行补充：d56-first-analogy-refutation-noncircular-proof-gates.md／d56-persistence-externality-proof-ledger.csv／d56-first-analogy-refutation-map.json、KCPR-118–122 | 逐行核读 B223–225/B275–279；BR56-1/2/3 三道桥、DER56/JUST56/SCOPE56/EXH56 四种依赖风险；Bennett/Guyer/Sacks 竞争解释与 Jędrczak 2026 正式 OA 全文；5 组有限逻辑压力测试 | IN_PROGRESS | R56-01–23；B1787目标原印内页 0 张视觉核验；Bennett/Guyer仅书章预览，Sacks/Dicker2012摘要；非独立哲学盲审，逻辑模型非康德决定性反证 | D57 聚焦 B225–231 的 P1 证明论域、B275 排除“内在持存者”的穷尽性、经验外在与物自身区分、Dicker 2008/2011 直接全文及原印 B 页视觉；保持 Draft、禁 Actions/CI |
 
+| K67 | P1 | D57 A188–189/B231–232 持存经验判准延后、1783《导论》§§47–49 与 B275 内在持存排他性审计 | K41,K42,K63,K64,K65,K66 | d57-permanence-empirical-criterion-and-prolegomena-1783.md、d57-permanence-empirical-criterion-ledger.csv、d57-empirical-criterion-outer-reference-map.json、KCPR-123–125 | 双版第一类比将经验判准留待后文；1783已区分经验空间实在与物自身；I57-PURE/STATE/CLOCK三分，G57-TIME/BEARER/OUTER独立证明门 | IN_PROGRESS | R57-01–16、局部图10节点11边；德文学术转录已核，1787正文原印页图未见；强内钟及量词推论仍OPEN；无独立哲学盲审 | D58追查判准由第二/第三类比和经验公设如何兑现，交叉A376/1783§49/B279；保持Draft禁CI |
+
 ## 固定阶段终点
 
 本阶段目标是建立研究工作台和明确下一项原典核验任务；不宣称完成全书校勘、全书翻译或现代研究系统综述。遇到新问题时新增 TODO，不扩大已冻结批次。
