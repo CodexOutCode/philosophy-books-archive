@@ -759,8 +759,8 @@ D31 两份 ledger 的 R31 裸编号会碰撞；跨文件必须引用路径#ID，
  
 ## D59｜客观事件与实际知觉四道非循环许可（2026-11-01）
 
-- 实质成果：[D59主研究](../02-research/d59-objective-event-actual-perception-anchoring-gates.md)、[R59 24条审计](../01-sources/d59-objective-event-actuality-ledger.csv)、[D59局部论证图17节点20边](../04-visuals/d59-objective-event-actuality-proof-gates-map.json)；新增 KCPR-128–129；任务 K69。
-- **独立原典文本对读**：AA III169:8–16 康德只问经验真理之 **形式条件**；III170–175 事件客观顺序需法则约束，III175明说无规则只是想象活动或梦；III189–190/B272–273 认识现实性要知觉/感觉或按类比连结实际知觉；III193/B279 注3仍逐案决定幻象与真实。这不等于证明某个外观对象当然真实。
+- 实质成果：[D59主研究](../02-research/d59-objective-event-actual-perception-anchoring-gates.md)、[R59 26条审计](../01-sources/d59-objective-event-actuality-ledger.csv)、[D59局部论证图19节点23边](../04-visuals/d59-objective-event-actuality-proof-gates-map.json)；新增 KCPR-128–129；任务 K69。
+- **独立原典文本对读**：AA III169:8–16 康德只问经验真理之 **形式条件**；**III172:17–35 直言仅凭表象指向另一表象仍无法说明对象意义，III174:17–29 以规则确定事件在可能经验中的时间位置**；III170–175 事件客观顺序需法则约束，III175明说无规则只是想象活动或梦；III189–190/B272–273 认识现实性要知觉/感觉或按类比连结实际知觉；III193/B279 注3仍逐案决定幻象与真实。这不等于证明某个外观对象当然真实。
 - **学术新证据**：Hutton, Epistemic Normativity in Kant's Second Analogy, *European Journal of Philosophy* 27(3):593–609 (2019), 2018在线首发，Wiley开放获取全文已读。其推论规范说解释因果前提如何约束判断与知觉综合，并承认具体因果假说可能错误。故 **规范上有理由推断** ≠ **所有个案前提真实**。非独立项目盲审。
 - 四道许可证 L59-RULE（形式客观事件）、L59-HYP（具体因果假说的可修正经验支持）、L59-ANCHOR（实际知觉锚点与目标物依经验法则连接）、L59-GLOBAL（时间确定内在经验何以需要外在经验一般）明确分离；由其中任何一道不能无理由跳到具体对象必真。
 - **怀疑论者前提强度**：B275 以 T-DETERMINED（时间中确定的内在经验）为起点，不能擅自从较弱 I-THINK（当下仅有自我意识）替代它；这限定论证范围，仍须独立审 B275 的 inner-clock 排除。B279 的个案现实性限制保持开放。
