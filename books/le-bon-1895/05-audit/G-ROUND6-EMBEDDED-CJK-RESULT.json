@@ -1,0 +1,59 @@
+{
+  "task": "G/T02",
+  "date": "2026-11-01",
+  "version": "round6-embedded-cjk",
+  "source_git_blob": "56fa4845ef5a98e9e34c62c0ee3c90fa29fd7021",
+  "source_claims": 30,
+  "source_fields": 150,
+  "source_unique_characters": 982,
+  "font_cjk": "AR PL UMing CN Light",
+  "font_file_example": "/usr/share/fonts/truetype/arphic/uming.ttc",
+  "font_ttc_face": 0,
+  "font_outline": "TrueType",
+  "font_cjk_missing_glyphs": 0,
+  "font_pdf_cjk_embedded": true,
+  "font_pdf_latin_embedded": true,
+  "font_license_note": "Arphic Public License per installed fonts-arphic-uming documentation; review any distribution obligations before release. No font files distributed.",
+  "negative_control": "Previous STSong-Light 300pt PDF has 0 embedded bytes for the used CJK font; new PDFs have zero used unembedded fonts.",
+  "samples": [
+    {
+      "width_pt": 208,
+      "pages": 26,
+      "body_lines": 685,
+      "pdf_bytes": 399288,
+      "sha256": "ac83623762b7ddd510be6767c4c6fa8cfbc1fdffb5b184b888a0266d9811a79f",
+      "error_count": 0,
+      "characters_lost": 0,
+      "unembedded_used_fonts": 0,
+      "replacement_chars": 0,
+      "out_of_page_text_spans": 0
+    },
+    {
+      "width_pt": 300,
+      "pages": 20,
+      "body_lines": 478,
+      "pdf_bytes": 393588,
+      "sha256": "ae66351c589de31dedee31a883d4ebd55d05434ac8dd3ad3bf5de6b535f89469",
+      "error_count": 0,
+      "characters_lost": 0,
+      "unembedded_used_fonts": 0,
+      "replacement_chars": 0,
+      "out_of_page_text_spans": 0
+    },
+    {
+      "width_pt": 460,
+      "pages": 16,
+      "body_lines": 331,
+      "pdf_bytes": 389433,
+      "sha256": "e0df021fe3365ab605b08d512248936e93ef668edf58965c25c7bbfbbddf381c",
+      "error_count": 0,
+      "characters_lost": 0,
+      "unembedded_used_fonts": 0,
+      "replacement_chars": 0,
+      "out_of_page_text_spans": 0
+    }
+  ],
+  "rasterization": "All 62 pages MuPDF; contact sheets checked; 300pt page 11 inspected at larger scale and rendered with Poppler.",
+  "limitation": "Provisional PDF stress-proof only; official reader workflow not integrated and independent publication-level typography/reader compatibility still pending.",
+  "github_ci": "No Actions/CI tools invoked or intentionally triggered."
+}
