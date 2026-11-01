@@ -1,0 +1,29 @@
+{
+  "task": "H/X06",
+  "date": "2026-11-01",
+  "target_application": "Inkscape 1.4 (e7c3feb100, 2024-10-09)",
+  "source_svg": "04-visuals/N32-argument-controls.svg",
+  "source_svg_git_blob": "861dc3830e31b4932f2b28591cf1fffe428bee3b",
+  "reference_canvas": "04-visuals/N32-argument-controls.canvas",
+  "method": "opened original N32 SVG, rendered PNG, selected node1, flipped horizontal in Inkscape, exported SVG, opened exported SVG, rendered second PNG",
+  "checks": {
+    "input_nodes": 9,
+    "input_edges": 8,
+    "output_nodes": 9,
+    "output_edges": 8,
+    "unique_node_titles_preserved": true,
+    "chinese_text_present_before_and_after": true,
+    "edit_transform_written": "matrix(-1,0,0,1,287,0)",
+    "png_before_after_created": true,
+    "original_svg_hyperlinks": 0,
+    "edited_svg_hyperlinks": 0
+  },
+  "limits": [
+    "Visual SVG import/edit/export is demonstrated, not JSON Canvas native roundtrip.",
+    "After moving or flipping a node, drawn edges do not semantically follow it.",
+    "Selected glyphs are mirrored; editing may harm readability.",
+    "No true hyperlink present in input SVG, so link-preservation behavior untested.",
+    "SVG graph node/edge metadata stays in SVG group/title but is not a native semantic graph in Inkscape.",
+    "No independent peer review or GitHub CI executed."
+  ]
+}
