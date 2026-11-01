@@ -164,3 +164,10 @@ A 版扫描图像检查与 B 版学术转录核读是两种不同证据。任何
 - 实际核读另一部 1783 年《未来形而上学导论》§§47–49 所在 AA IV334–337，严格标记为**不同著作**，不是 A/B异文。
 - 两版均有“经验判准延后”文本。**1787 B版原印正文目标页图仍未目视**，不能从 Academy/Korpora 的后世学术转录推断完成原印视觉核验。
 - 本轮补充三条来源 KCPR-123–125；此前扫描目录、OCR 与标题页的访问限制继续有效。
+
+ 
+## 2026-11-01｜D58 首版 A204–A206 真印视觉升级
+
+- 本轮实际打开三张1781初版德国 Fraktur 原版影像：A204 https://upload.wikimedia.org/wikipedia/commons/a/a8/Kant_Critik_der_reinen_Vernunft_204.png；A205 https://upload.wikimedia.org/wikipedia/commons/b/bd/Kant_Critik_der_reinen_Vernunft_205.png；A206 https://upload.wikimedia.org/wikipedia/commons/2/22/Kant_Critik_der_reinen_Vernunft_206.png。可见页码204、205、206，原印字形和行动、力、实体、循环警告以及充分经验判准段落；来源登记KCPR-126。
+- A版原印本轮新页=3；此前A182/183/184/185/376的历史视觉记录保留，不作新计数。B1787原版正文页仍未目视，AA III176–177、182–183、189–193 只是学术转录，不是B版影像校勘。
+- 1783《导论》AA IV290 注III被重新核读以定位真梦判别，与§49 AA IV336–337严格区分。Michael Bennett McNulty 2023 Cambridge OA全文KCPR-127已阅读。
