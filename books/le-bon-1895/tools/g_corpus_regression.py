@@ -30,36 +30,67 @@ def analyse(items, column):
     return rows
 
 def draw_pdf(path, items, rows, column):
+    """Write a proof PDF with two-line continuation guard.
+
+    A PDF may pass character/width tests yet leave a single body line on a
+    nearly empty final page. Split each field into bounded chunks with a
+    minimum two-line continuation whenever its length permits.
+    """
     c = canvas.Canvas(str(path), pagesize=A4)
     c.setTitle('G / T02 actual annotation layout regression')
     x, y, pages, drawn = 48, A4[1] - 46, 1, 0
+
+    def new_page():
+        nonlocal y, pages
+        c.showPage()
+        pages += 1
+        y = A4[1] - 48
+
     c.setFont('STSong-Light', 12)
     c.drawString(x, y, f'G / T02 实际批注检查，栏宽 {column} pt')
     y -= 34
     for item in items:
         for row in (r for r in rows if r['id'] == item['id']):
-            if y < 105:
-                c.showPage()
-                pages += 1
-                y = A4[1] - 48
+            if y < 18 + 75 + 21:
+                new_page()
             c.setFont('STSong-Light', 9)
             c.drawString(x, y, item['id'] + ' / ' + row['field'])
             y -= 18
-            for line in row['_lines']:
-                if y < 75:
-                    c.showPage()
-                    pages += 1
-                    y = A4[1] - 48
-                px = x
-                for font, segment in font_runs(line):
-                    c.setFont(font, FONT_SIZE)
-                    c.drawString(px, y, segment)
-                    px += pdfmetrics.stringWidth(segment, font, FONT_SIZE)
-                drawn += 1
-                y -= 21
+            all_lines = row['_lines']
+            i = 0
+            while i < len(all_lines):
+                capacity = max(0, int((y - 75) // 21) + 1)
+                remaining = len(all_lines) - i
+                if capacity < 2 and remaining >= 2:
+                    new_page()
+                    c.setFont('STSong-Light', 9)
+                    c.drawString(x, y, item['id'] + ' / ' + row['field'] + ' (续)')
+                    y -= 18
+                    continue
+                if capacity == 0:
+                    new_page()
+                    continue
+                amount = min(remaining, capacity)
+                if remaining > amount and remaining - amount == 1 and amount >= 2:
+                    amount -= 1
+                for line in all_lines[i:i + amount]:
+                    px = x
+                    for font, segment in font_runs(line):
+                        c.setFont(font, FONT_SIZE)
+                        c.drawString(px, y, segment)
+                        px += pdfmetrics.stringWidth(segment, font, FONT_SIZE)
+                    drawn += 1
+                    y -= 21
+                i += amount
+                if i < len(all_lines):
+                    new_page()
+                    c.setFont('STSong-Light', 9)
+                    c.drawString(x, y, item['id'] + ' / ' + row['field'] + ' (续)')
+                    y -= 18
             y -= 15
     c.save()
     return pages, drawn
+
 
 def main():
     ap = argparse.ArgumentParser()
