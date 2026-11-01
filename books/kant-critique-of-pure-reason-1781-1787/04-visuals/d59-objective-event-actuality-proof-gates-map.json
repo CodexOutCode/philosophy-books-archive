@@ -1,7 +1,7 @@
 {
   "schema_version": "0.1",
   "status": "D59_AUTHOR_SIDE_DEPENDENCY_MAP_NO_HISTORIC_B_PRINT_OR_BLIND_REVIEW",
-  "note": "20 edges, 17 nodes. Distinguishes formal rules, hypotheses, actual perceptual anchors, global exteriority and token veridicality. Historical B print page images not viewed; no CI or graph rendering.",
+  "note": "Updated 19 nodes, 23 edges after auditing AA III172/174. No B historical print image, external blind review, graph rendering or CI.",
   "nodes": [
     {
       "id": "S59-FORM",
@@ -313,6 +313,38 @@
         "KCPR-116"
       ],
       "revision_trigger": "D60 premises, semantic versus epistemic reading and noncircularity audit."
+    },
+    {
+      "id": "S59-REGRESS",
+      "kind": "TEXT_ANCHOR",
+      "label": "AA III172: subjective awareness and a chain of representations cannot by themselves account for objective significance without necessary rule",
+      "version": "B1787_AA_III_172_174_German_transcription",
+      "anchors": [
+        "AA III172:17–35"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "T",
+      "rationale": "New primary evidence: a representation-of-representation regress and objective rule-constituted experiential event. Not historical B facsimile.",
+      "source_refs": [
+        "KCPR-129"
+      ],
+      "revision_trigger": "D60 semantic and epistemic bridge audit"
+    },
+    {
+      "id": "S59-OBJECT",
+      "kind": "TEXT_ANCHOR",
+      "label": "AA III174: possible experiential event has determinable objective temporal position through a rule",
+      "version": "B1787_AA_III_172_174_German_transcription",
+      "anchors": [
+        "AA III174:17–29"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "T",
+      "rationale": "New primary evidence: a representation-of-representation regress and objective rule-constituted experiential event. Not historical B facsimile.",
+      "source_refs": [
+        "KCPR-129"
+      ],
+      "revision_trigger": "D60 semantic and epistemic bridge audit"
     }
   ],
   "edges": [
@@ -615,6 +647,48 @@
         "Promoting subjective causal hypothesis to empirical law without evidence"
       ],
       "revision_trigger": "D60 independent premise-origin test"
+    },
+    {
+      "id": "I-D59-E21",
+      "from": "S59-REGRESS",
+      "to": "P59-RULE",
+      "relation": "SUPPORTS",
+      "status": "open",
+      "version_scope": "B1787 AA German transcription",
+      "anchor": "AA III172 and 174",
+      "warrant": "Objective significance requires more than one representation directed at another; a necessary relation is needed",
+      "alternatives": [
+        "Mistaking objective semantics for empirical token reality"
+      ],
+      "revision_trigger": "D60 review"
+    },
+    {
+      "id": "I-D59-E22",
+      "from": "S59-REGRESS",
+      "to": "C59-BOOT",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B1787 AA German transcription",
+      "anchor": "AA III172 and 174",
+      "warrant": "Kant's own representational regress supports but does not settle all proposed epistemic bootstrap diagnoses",
+      "alternatives": [
+        "Mistaking objective semantics for empirical token reality"
+      ],
+      "revision_trigger": "D60 review"
+    },
+    {
+      "id": "I-D59-E23",
+      "from": "S59-OBJECT",
+      "to": "P59-RULE",
+      "relation": "SUPPORTS",
+      "status": "open",
+      "version_scope": "B1787 AA German transcription",
+      "anchor": "AA III172 and 174",
+      "warrant": "An event's empirical objectivity involves rule-constrained objective temporal determination",
+      "alternatives": [
+        "Mistaking objective semantics for empirical token reality"
+      ],
+      "revision_trigger": "D60 review"
     }
   ]
 }
