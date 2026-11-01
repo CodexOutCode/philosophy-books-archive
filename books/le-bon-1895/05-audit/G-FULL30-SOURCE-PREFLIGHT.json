@@ -1,0 +1,789 @@
+{
+  "task": "G/T02",
+  "date": "2026-11-01",
+  "source_path": "books/le-bon-1895/02-annotations/annotations.json",
+  "source_blob": "56fa4845ef5a98e9e34c62c0ee3c90fa29fd7021",
+  "access_level": "GitHub remote source JSON fetched and parsed; source structural audit only, not local PDF output",
+  "total_annotations": 30,
+  "total_fields": 150,
+  "complete_30_ids": true,
+  "fields": {
+    "title": {
+      "present": 30,
+      "codepoints": 627
+    },
+    "translation_zh": {
+      "present": 30,
+      "codepoints": 958
+    },
+    "critical_annotation": {
+      "present": 30,
+      "codepoints": 4691
+    },
+    "conditions_and_alternative": {
+      "present": 30,
+      "codepoints": 3028
+    },
+    "verdict": {
+      "present": 30,
+      "codepoints": 1030
+    }
+  },
+  "rows": [
+    {
+      "id": "LB-01",
+      "source_fields": {
+        "title": {
+          "present": true,
+          "codepoints": 17
+        },
+        "translation_zh": {
+          "present": true,
+          "codepoints": 42
+        },
+        "critical_annotation": {
+          "present": true,
+          "codepoints": 112
+        },
+        "conditions_and_alternative": {
+          "present": true,
+          "codepoints": 73
+        },
+        "verdict": {
+          "present": true,
+          "codepoints": 29
+        }
+      }
+    },
+    {
+      "id": "LB-02",
+      "source_fields": {
+        "title": {
+          "present": true,
+          "codepoints": 18
+        },
+        "translation_zh": {
+          "present": true,
+          "codepoints": 27
+        },
+        "critical_annotation": {
+          "present": true,
+          "codepoints": 109
+        },
+        "conditions_and_alternative": {
+          "present": true,
+          "codepoints": 73
+        },
+        "verdict": {
+          "present": true,
+          "codepoints": 24
+        }
+      }
+    },
+    {
+      "id": "LB-03",
+      "source_fields": {
+        "title": {
+          "present": true,
+          "codepoints": 23
+        },
+        "translation_zh": {
+          "present": true,
+          "codepoints": 31
+        },
+        "critical_annotation": {
+          "present": true,
+          "codepoints": 123
+        },
+        "conditions_and_alternative": {
+          "present": true,
+          "codepoints": 58
+        },
+        "verdict": {
+          "present": true,
+          "codepoints": 20
+        }
+      }
+    },
+    {
+      "id": "LB-04",
+      "source_fields": {
+        "title": {
+          "present": true,
+          "codepoints": 18
+        },
+        "translation_zh": {
+          "present": true,
+          "codepoints": 14
+        },
+        "critical_annotation": {
+          "present": true,
+          "codepoints": 178
+        },
+        "conditions_and_alternative": {
+          "present": true,
+          "codepoints": 112
+        },
+        "verdict": {
+          "present": true,
+          "codepoints": 48
+        }
+      }
+    },
+    {
+      "id": "LB-05",
+      "source_fields": {
+        "title": {
+          "present": true,
+          "codepoints": 11
+        },
+        "translation_zh": {
+          "present": true,
+          "codepoints": 34
+        },
+        "critical_annotation": {
+          "present": true,
+          "codepoints": 91
+        },
+        "conditions_and_alternative": {
+          "present": true,
+          "codepoints": 67
+        },
+        "verdict": {
+          "present": true,
+          "codepoints": 25
+        }
+      }
+    },
+    {
+      "id": "LB-06",
+      "source_fields": {
+        "title": {
+          "present": true,
+          "codepoints": 21
+        },
+        "translation_zh": {
+          "present": true,
+          "codepoints": 30
+        },
+        "critical_annotation": {
+          "present": true,
+          "codepoints": 98
+        },
+        "conditions_and_alternative": {
+          "present": true,
+          "codepoints": 68
+        },
+        "verdict": {
+          "present": true,
+          "codepoints": 25
+        }
+      }
+    },
+    {
+      "id": "LB-07",
+      "source_fields": {
+        "title": {
+          "present": true,
+          "codepoints": 16
+        },
+        "translation_zh": {
+          "present": true,
+          "codepoints": 20
+        },
+        "critical_annotation": {
+          "present": true,
+          "codepoints": 98
+        },
+        "conditions_and_alternative": {
+          "present": true,
+          "codepoints": 66
+        },
+        "verdict": {
+          "present": true,
+          "codepoints": 19
+        }
+      }
+    },
+    {
+      "id": "LB-08",
+      "source_fields": {
+        "title": {
+          "present": true,
+          "codepoints": 15
+        },
+        "translation_zh": {
+          "present": true,
+          "codepoints": 23
+        },
+        "critical_annotation": {
+          "present": true,
+          "codepoints": 133
+        },
+        "conditions_and_alternative": {
+          "present": true,
+          "codepoints": 91
+        },
+        "verdict": {
+          "present": true,
+          "codepoints": 37
+        }
+      }
+    },
+    {
+      "id": "LB-09",
+      "source_fields": {
+        "title": {
+          "present": true,
+          "codepoints": 12
+        },
+        "translation_zh": {
+          "present": true,
+          "codepoints": 31
+        },
+        "critical_annotation": {
+          "present": true,
+          "codepoints": 114
+        },
+        "conditions_and_alternative": {
+          "present": true,
+          "codepoints": 63
+        },
+        "verdict": {
+          "present": true,
+          "codepoints": 33
+        }
+      }
+    },
+    {
+      "id": "LB-10",
+      "source_fields": {
+        "title": {
+          "present": true,
+          "codepoints": 22
+        },
+        "translation_zh": {
+          "present": true,
+          "codepoints": 25
+        },
+        "critical_annotation": {
+          "present": true,
+          "codepoints": 96
+        },
+        "conditions_and_alternative": {
+          "present": true,
+          "codepoints": 63
+        },
+        "verdict": {
+          "present": true,
+          "codepoints": 29
+        }
+      }
+    },
+    {
+      "id": "LB-11",
+      "source_fields": {
+        "title": {
+          "present": true,
+          "codepoints": 22
+        },
+        "translation_zh": {
+          "present": true,
+          "codepoints": 35
+        },
+        "critical_annotation": {
+          "present": true,
+          "codepoints": 191
+        },
+        "conditions_and_alternative": {
+          "present": true,
+          "codepoints": 114
+        },
+        "verdict": {
+          "present": true,
+          "codepoints": 42
+        }
+      }
+    },
+    {
+      "id": "LB-12",
+      "source_fields": {
+        "title": {
+          "present": true,
+          "codepoints": 19
+        },
+        "translation_zh": {
+          "present": true,
+          "codepoints": 30
+        },
+        "critical_annotation": {
+          "present": true,
+          "codepoints": 143
+        },
+        "conditions_and_alternative": {
+          "present": true,
+          "codepoints": 100
+        },
+        "verdict": {
+          "present": true,
+          "codepoints": 41
+        }
+      }
+    },
+    {
+      "id": "LB-13",
+      "source_fields": {
+        "title": {
+          "present": true,
+          "codepoints": 24
+        },
+        "translation_zh": {
+          "present": true,
+          "codepoints": 27
+        },
+        "critical_annotation": {
+          "present": true,
+          "codepoints": 177
+        },
+        "conditions_and_alternative": {
+          "present": true,
+          "codepoints": 119
+        },
+        "verdict": {
+          "present": true,
+          "codepoints": 33
+        }
+      }
+    },
+    {
+      "id": "LB-14",
+      "source_fields": {
+        "title": {
+          "present": true,
+          "codepoints": 27
+        },
+        "translation_zh": {
+          "present": true,
+          "codepoints": 39
+        },
+        "critical_annotation": {
+          "present": true,
+          "codepoints": 190
+        },
+        "conditions_and_alternative": {
+          "present": true,
+          "codepoints": 113
+        },
+        "verdict": {
+          "present": true,
+          "codepoints": 29
+        }
+      }
+    },
+    {
+      "id": "LB-15",
+      "source_fields": {
+        "title": {
+          "present": true,
+          "codepoints": 24
+        },
+        "translation_zh": {
+          "present": true,
+          "codepoints": 30
+        },
+        "critical_annotation": {
+          "present": true,
+          "codepoints": 178
+        },
+        "conditions_and_alternative": {
+          "present": true,
+          "codepoints": 111
+        },
+        "verdict": {
+          "present": true,
+          "codepoints": 29
+        }
+      }
+    },
+    {
+      "id": "LB-16",
+      "source_fields": {
+        "title": {
+          "present": true,
+          "codepoints": 25
+        },
+        "translation_zh": {
+          "present": true,
+          "codepoints": 43
+        },
+        "critical_annotation": {
+          "present": true,
+          "codepoints": 193
+        },
+        "conditions_and_alternative": {
+          "present": true,
+          "codepoints": 103
+        },
+        "verdict": {
+          "present": true,
+          "codepoints": 32
+        }
+      }
+    },
+    {
+      "id": "LB-17",
+      "source_fields": {
+        "title": {
+          "present": true,
+          "codepoints": 20
+        },
+        "translation_zh": {
+          "present": true,
+          "codepoints": 32
+        },
+        "critical_annotation": {
+          "present": true,
+          "codepoints": 181
+        },
+        "conditions_and_alternative": {
+          "present": true,
+          "codepoints": 118
+        },
+        "verdict": {
+          "present": true,
+          "codepoints": 30
+        }
+      }
+    },
+    {
+      "id": "LB-18",
+      "source_fields": {
+        "title": {
+          "present": true,
+          "codepoints": 21
+        },
+        "translation_zh": {
+          "present": true,
+          "codepoints": 35
+        },
+        "critical_annotation": {
+          "present": true,
+          "codepoints": 174
+        },
+        "conditions_and_alternative": {
+          "present": true,
+          "codepoints": 124
+        },
+        "verdict": {
+          "present": true,
+          "codepoints": 33
+        }
+      }
+    },
+    {
+      "id": "LB-19",
+      "source_fields": {
+        "title": {
+          "present": true,
+          "codepoints": 20
+        },
+        "translation_zh": {
+          "present": true,
+          "codepoints": 38
+        },
+        "critical_annotation": {
+          "present": true,
+          "codepoints": 158
+        },
+        "conditions_and_alternative": {
+          "present": true,
+          "codepoints": 109
+        },
+        "verdict": {
+          "present": true,
+          "codepoints": 40
+        }
+      }
+    },
+    {
+      "id": "LB-20",
+      "source_fields": {
+        "title": {
+          "present": true,
+          "codepoints": 21
+        },
+        "translation_zh": {
+          "present": true,
+          "codepoints": 47
+        },
+        "critical_annotation": {
+          "present": true,
+          "codepoints": 170
+        },
+        "conditions_and_alternative": {
+          "present": true,
+          "codepoints": 121
+        },
+        "verdict": {
+          "present": true,
+          "codepoints": 43
+        }
+      }
+    },
+    {
+      "id": "LB-21",
+      "source_fields": {
+        "title": {
+          "present": true,
+          "codepoints": 25
+        },
+        "translation_zh": {
+          "present": true,
+          "codepoints": 24
+        },
+        "critical_annotation": {
+          "present": true,
+          "codepoints": 175
+        },
+        "conditions_and_alternative": {
+          "present": true,
+          "codepoints": 136
+        },
+        "verdict": {
+          "present": true,
+          "codepoints": 37
+        }
+      }
+    },
+    {
+      "id": "LB-22",
+      "source_fields": {
+        "title": {
+          "present": true,
+          "codepoints": 25
+        },
+        "translation_zh": {
+          "present": true,
+          "codepoints": 43
+        },
+        "critical_annotation": {
+          "present": true,
+          "codepoints": 162
+        },
+        "conditions_and_alternative": {
+          "present": true,
+          "codepoints": 120
+        },
+        "verdict": {
+          "present": true,
+          "codepoints": 35
+        }
+      }
+    },
+    {
+      "id": "LB-23",
+      "source_fields": {
+        "title": {
+          "present": true,
+          "codepoints": 27
+        },
+        "translation_zh": {
+          "present": true,
+          "codepoints": 24
+        },
+        "critical_annotation": {
+          "present": true,
+          "codepoints": 199
+        },
+        "conditions_and_alternative": {
+          "present": true,
+          "codepoints": 113
+        },
+        "verdict": {
+          "present": true,
+          "codepoints": 37
+        }
+      }
+    },
+    {
+      "id": "LB-24",
+      "source_fields": {
+        "title": {
+          "present": true,
+          "codepoints": 26
+        },
+        "translation_zh": {
+          "present": true,
+          "codepoints": 28
+        },
+        "critical_annotation": {
+          "present": true,
+          "codepoints": 180
+        },
+        "conditions_and_alternative": {
+          "present": true,
+          "codepoints": 121
+        },
+        "verdict": {
+          "present": true,
+          "codepoints": 38
+        }
+      }
+    },
+    {
+      "id": "LB-25",
+      "source_fields": {
+        "title": {
+          "present": true,
+          "codepoints": 23
+        },
+        "translation_zh": {
+          "present": true,
+          "codepoints": 48
+        },
+        "critical_annotation": {
+          "present": true,
+          "codepoints": 184
+        },
+        "conditions_and_alternative": {
+          "present": true,
+          "codepoints": 105
+        },
+        "verdict": {
+          "present": true,
+          "codepoints": 35
+        }
+      }
+    },
+    {
+      "id": "LB-26",
+      "source_fields": {
+        "title": {
+          "present": true,
+          "codepoints": 23
+        },
+        "translation_zh": {
+          "present": true,
+          "codepoints": 33
+        },
+        "critical_annotation": {
+          "present": true,
+          "codepoints": 182
+        },
+        "conditions_and_alternative": {
+          "present": true,
+          "codepoints": 113
+        },
+        "verdict": {
+          "present": true,
+          "codepoints": 36
+        }
+      }
+    },
+    {
+      "id": "LB-27",
+      "source_fields": {
+        "title": {
+          "present": true,
+          "codepoints": 26
+        },
+        "translation_zh": {
+          "present": true,
+          "codepoints": 20
+        },
+        "critical_annotation": {
+          "present": true,
+          "codepoints": 144
+        },
+        "conditions_and_alternative": {
+          "present": true,
+          "codepoints": 105
+        },
+        "verdict": {
+          "present": true,
+          "codepoints": 34
+        }
+      }
+    },
+    {
+      "id": "LB-28",
+      "source_fields": {
+        "title": {
+          "present": true,
+          "codepoints": 13
+        },
+        "translation_zh": {
+          "present": true,
+          "codepoints": 32
+        },
+        "critical_annotation": {
+          "present": true,
+          "codepoints": 132
+        },
+        "conditions_and_alternative": {
+          "present": true,
+          "codepoints": 90
+        },
+        "verdict": {
+          "present": true,
+          "codepoints": 44
+        }
+      }
+    },
+    {
+      "id": "LB-29",
+      "source_fields": {
+        "title": {
+          "present": true,
+          "codepoints": 20
+        },
+        "translation_zh": {
+          "present": true,
+          "codepoints": 21
+        },
+        "critical_annotation": {
+          "present": true,
+          "codepoints": 234
+        },
+        "conditions_and_alternative": {
+          "present": true,
+          "codepoints": 155
+        },
+        "verdict": {
+          "present": true,
+          "codepoints": 57
+        }
+      }
+    },
+    {
+      "id": "LB-30",
+      "source_fields": {
+        "title": {
+          "present": true,
+          "codepoints": 23
+        },
+        "translation_zh": {
+          "present": true,
+          "codepoints": 52
+        },
+        "critical_annotation": {
+          "present": true,
+          "codepoints": 192
+        },
+        "conditions_and_alternative": {
+          "present": true,
+          "codepoints": 104
+        },
+        "verdict": {
+          "present": true,
+          "codepoints": 36
+        }
+      }
+    }
+  ],
+  "pdf_generated_for_all_30": false,
+  "pdf_page_visual_review_all_30": false,
+  "known_pdf_run": "Prior 5 card / 15 fields in isolated local sample only",
+  "limit": "This report is not a pixel check, print proof or full 30 PDF run; scripts in PR require explicit execution in a full source checkout",
+  "github_actions_ci": "not executed"
+}
