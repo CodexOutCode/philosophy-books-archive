@@ -1,7 +1,7 @@
 {
   "schema_version": "0.1",
   "status": "PARTIAL_D55_OCR_CROSSCHECK_NOT_VISUALLY_VERIFIED_OR_INDEPENDENTLY_AUDITED",
-  "note": "D55 local argument map. The IA 1787 scan record and scan-derived OCR locate B224 and B278–280, but no target interior page image has been visually inspected. Chignell 2010 and Watt 2017 accepted manuscript were read in full; Dicker 2011 remains abstract-only. This map is separate from the D8 pilot graph and does not change its node/edge count.",
+  "note": "D55 local argument map. The IA 1787 scan record and scan-derived OCR locate B224 and B278–280, but no target interior page image has been visually inspected. Chignell 2010 and Watt 2017 accepted manuscript were read in full; Dicker 2011 remains abstract-only. This map is separate from the D8 pilot graph and does not change its node/edge count. B223–224 explicitly classifies the Analogies as regulative rather than constitutive; D55 therefore does not treat them as object-generating rules.",
   "nodes": [
     {
       "id": "S-D55-01",
@@ -244,6 +244,24 @@
         "KCPR-111"
       ],
       "revision_trigger": "Complete premise-by-premise dependency audit and independent blind review."
+    },
+    {
+      "id": "T-D55-03",
+      "kind": "TEXT_ANCHOR",
+      "label": "B223–224: the Analogies are regulative rules for unity of experience from perceptions, not constitutive generators of specific objects",
+      "version": "B1787",
+      "anchors": [
+        "B223–224",
+        "Analogies of Experience"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "T",
+      "rationale": "This limits the Analogies to rules for connecting given perceptions into unified experience; it does not supply the specific empirical intuition or a token-level actuality algorithm.",
+      "source_refs": [
+        "KCPR-093",
+        "KCPR-113"
+      ],
+      "revision_trigger": "Visually collate B223–224 and test each analogy's regulative function against its proof."
     }
   ],
   "edges": [
@@ -430,6 +448,21 @@
         "A complete algorithm is attributed to Kant without textual support"
       ],
       "revision_trigger": "Reconstruct the wider system's criteria."
+    },
+    {
+      "id": "I-D55-E14",
+      "from": "T-D55-03",
+      "to": "P-D55-03",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B1787_primary_text",
+      "anchor": "B223–224; B272–273",
+      "warrant": "The Analogies regulate how given perceptions are connected into experience; they do not constitute the specific perception or object that an indirect actuality judgment requires.",
+      "alternatives": [
+        "The Analogies are treated as constitutive generators of object-existence",
+        "The Analogies are treated as a complete token-level dream detector"
+      ],
+      "revision_trigger": "Read the B223–224 systematic note together with B272–273 and inspect the page image."
     }
   ]
 }
