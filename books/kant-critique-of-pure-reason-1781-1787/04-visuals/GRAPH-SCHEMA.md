@@ -193,3 +193,12 @@ D52 249/321，D53 +7节点/9关系→**256节点/330关系**。S-D53-01 A376历�
 ## D54｜Bxxxix–xli个案规则、外感官材料依赖与三类比的统一经验
 
 D53 256节点/330边，D54新增9节点/12边→**265节点/342边**。S-D54-01与P-D54-01记录康德在1787序言Bxxxix–xli亲自要求每个具体直观的外物对应/外感官归属按经验与想象规则逐案判断，外在经验一般始终为基础；P-D54-02/B272实际性需要有意识感觉和按经验类比联到实际知觉，P-D54-04将B279第三公设的必然性与实际性区分。I-D54-01是Heidemann2022质料依赖解释；O-D54-01保留Chignell/Dicker/Watt竞争路线。S-D54-02仅1787 B标题页图可视，B224/B278–279内页仍未核。Q-D54-01将G54-O/P/I接回D42/D43三类比时钟问题；图谱尚未真实渲染、没有独立哲学盲审。
+
+  
+## D55｜B224/B278–279 actuality and analogy dependency map
+
+- New local map: `d55-actuality-dependency-argument-map.json`; 14 nodes / 13 edges.
+- Scope: G55-O general outer experience, G55-P casewise object-reference, G55-I indirect actuality; P1 persistence, P2 objective succession, P3 coexistence/reciprocity; Chignell 2010 and Watt 2017 full-text interpretations.
+- The map is separate from `pilot-b-d8-argument-map.json`; do not add its counts to the D8 graph or the prior D54 graph count.
+- Source state: IA 1787 scan metadata and OCR page anchors are verified; target B224/B278–279 page images are **not** visually inspected. Chignell full text and Watt accepted manuscript full text read; Dicker 2011 remains abstract-only.
+- Structural status: graph IDs, edge endpoints, allowed relations and source references are checked by `validate_workspace.py`; this does not constitute visual rendering, independent philosophical audit, or facsimile collation.
