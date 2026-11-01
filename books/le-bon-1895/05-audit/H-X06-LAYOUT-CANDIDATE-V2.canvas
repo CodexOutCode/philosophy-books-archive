@@ -1,0 +1,1605 @@
+{
+  "nodes": [
+    {
+      "id": "LB-01",
+      "type": "text",
+      "x": 0,
+      "y": 0,
+      "width": 560,
+      "height": 250,
+      "text": "LB-01 “不依附学派”是否足以保证科学中立\n\n方法自述有价值；仅凭不依附学派不能保证中立，须逐命题核验。\n\n原典：PREF-P004, PREF-P012\n\n详情：books/le-bon-1895/02-annotations/annotations.json"
+    },
+    {
+      "id": "LB-02",
+      "type": "text",
+      "x": 0,
+      "y": 300,
+      "width": 560,
+      "height": 250,
+      "text": "LB-02 制度源于民族性，所以不能改变民族性？\n\n强式结论未由前提推出；弱式路径依赖假说值得保留。\n\n原典：PREF-P006\n\n详情：books/le-bon-1895/02-annotations/annotations.json"
+    },
+    {
+      "id": "LB-03",
+      "type": "text",
+      "x": 0,
+      "y": 600,
+      "width": 560,
+      "height": 250,
+      "text": "LB-03 社会复杂性与实践后果：合理警告如何变成保守结论\n\n不确定性警告合理；单向保守政策推论不足。\n\n原典：PREF-P006, PREF-P007, PREF-P010\n\n详情：books/le-bon-1895/02-annotations/annotations.json"
+    },
+    {
+      "id": "LB-04",
+      "type": "text",
+      "x": 0,
+      "y": 900,
+      "width": 560,
+      "height": 250,
+      "text": "LB-04 群体只会破坏，与群体创造语言是否矛盾\n\n书末已有明确对象与时间分层线索，原疑点应部分收窄；导论破坏与序言文化创造的适用范围仍未完全澄清。\n\n原典：INTRO-P014, INTRO-P017, PREF-P010, B3C5-P065, B3C5-P067\n\n详情：books/le-bon-1895/02-annotations/annotations.json"
+    },
+    {
+      "id": "LB-05",
+      "type": "text",
+      "x": 0,
+      "y": 1200,
+      "width": 560,
+      "height": 250,
+      "text": "LB-05 心理群体不等于人群密度\n\n概念区分有启发性；心理统一与人格消失仍需分别证明。\n\n原典：B1C1-P003, B1C1-P004, B1C1-P005, B1C1-P006\n\n详情：books/le-bon-1895/02-annotations/annotations.json"
+    },
+    {
+      "id": "LB-06",
+      "type": "text",
+      "x": 0,
+      "y": 1500,
+      "width": 560,
+      "height": 250,
+      "text": "LB-06 只选“完全组织”状态是否让统一规律不可反驳\n\n范围限制值得保留；经验规律与定义之间需进一步拆分。\n\n原典：B1C1-P004, B1C1-P010, B1C1-P011\n\n详情：books/le-bon-1895/02-annotations/annotations.json"
+    },
+    {
+      "id": "LB-07",
+      "type": "text",
+      "x": 0,
+      "y": 1800,
+      "width": 560,
+      "height": 250,
+      "text": "LB-07 涌现类比能否证明单一“集体灵魂”\n\n涌现直觉可保留；类比不能承担机制证明。\n\n原典：B1C1-P013, B1C1-P014, B1C1-P020\n\n详情：books/le-bon-1895/02-annotations/annotations.json"
+    },
+    {
+      "id": "LB-08",
+      "type": "text",
+      "x": 0,
+      "y": 2100,
+      "width": 560,
+      "height": 250,
+      "text": "LB-08 从共有普通品质推到智力必然下降\n\n全称降智缺少固定基线；互动既可改善也可失效，不能据窄任务裁定一切心理群体。\n\n原典：B1C1-P004, B1C1-P011, B1C1-P017, B1C1-P018, B1C1-P019, B1C1-P020, B1C1-P030\n\n详情：books/le-bon-1895/02-annotations/annotations.json"
+    },
+    {
+      "id": "LB-09",
+      "type": "text",
+      "x": 0,
+      "y": 2400,
+      "width": 560,
+      "height": 250,
+      "text": "LB-09 匿名意味着责任完全消失？\n\n若干机制候选值得检验；匿名→完全无责任的必然链条不成立为已证推断。\n\n原典：B1C1-P021, B1C1-P022, B1C1-P023, B1C1-P024\n\n详情：books/le-bon-1895/02-annotations/annotations.json"
+    },
+    {
+      "id": "LB-10",
+      "type": "text",
+      "x": 0,
+      "y": 2700,
+      "width": 560,
+      "height": 250,
+      "text": "LB-10 群体可更有德：不能用互助案例反驳作者未说的话\n\n道德双向性是原著确有的让步；机制解释仍待证，必须防稻草人。\n\n原典：INTRO-P017, B1C1-P029, B1C1-P030\n\n详情：books/le-bon-1895/02-annotations/annotations.json"
+    },
+    {
+      "id": "LB-11",
+      "type": "text",
+      "x": 620,
+      "y": 0,
+      "width": 560,
+      "height": 250,
+      "text": "LB-11 “女性、野蛮人和儿童”：等级预设如何代替解释\n\n类比中的等级前提和跨群体因果推断未获本书支持；可疑证词须个别核验，不据身份全盘排除。\n\n原典：B1C2-P004, B1C2-P012, B1C2-P033, B1C2-P040\n\n详情：books/le-bon-1895/02-annotations/annotations.json"
+    },
+    {
+      "id": "LB-12",
+      "type": "text",
+      "x": 620,
+      "y": 300,
+      "width": 560,
+      "height": 250,
+      "text": "LB-12 证人一致未必独立：最多人观察就最可疑吗\n\n证言依赖警告获有限实证适配；最多人观察最可疑及历史虚构总论仍无现有材料的充分支持。\n\n原典：B1C2-P017, B1C2-P023, B1C2-P024, B1C2-P025, B1C2-P026, B1C2-P034, B1C2-P035, B1C2-P036\n\n详情：books/le-bon-1895/02-annotations/annotations.json"
+    },
+    {
+      "id": "LB-13",
+      "type": "text",
+      "x": 620,
+      "y": 600,
+      "width": 560,
+      "height": 250,
+      "text": "LB-13 群体革命而保守：分层解释，还是把反例移到“表面”\n\n多时间尺度的解释有用；把一切实质变化排除在外的遗传决定论论证不足。\n\n原典：B1C2-P053, B1C2-P054, B2C1-P016, B2C1-P018, B2C4-P007\n\n详情：books/le-bon-1895/02-annotations/annotations.json"
+    },
+    {
+      "id": "LB-14",
+      "type": "text",
+      "x": 620,
+      "y": 900,
+      "width": 560,
+      "height": 420,
+      "text": "LB-14 鲜明形象胜过分散数字：有用的问题，不是“群体只看图像”\n\n值得保留的传播与注意假说；不能据此确立群体普遍无推理能力。\n\n原典：B1C3-P016, B1C3-P018, B1C3-P023, B1C3-P027, B1C3-P028\n\nN19修订前后：02-annotations/revisions/N19-CLAIM-REVISIONS.json\n当前：02-annotations/annotations.json"
+    },
+    {
+      "id": "LB-15",
+      "type": "text",
+      "x": 620,
+      "y": 1440,
+      "width": 560,
+      "height": 250,
+      "text": "LB-15 把政治信念叫作“宗教”，解释了什么，又预设了什么\n\n相似性框架有启发；普遍化与单因解释没有被所举材料充分支持。\n\n原典：B1C4-P004, B1C4-P005, B1C4-P007, B1C4-P008, B1C4-P012, B1C4-P013, B1C4-P014\n\n详情：books/le-bon-1895/02-annotations/annotations.json"
+    },
+    {
+      "id": "LB-16",
+      "type": "text",
+      "x": 620,
+      "y": 1740,
+      "width": 560,
+      "height": 250,
+      "text": "LB-16 远因与近因的区分可取，“种族灵魂”却承担了过多解释\n\n多层原因框架有贡献；“种族因素压倒其余一切”的排序未在本书建立。\n\n原典：B2C1-P004, B2C1-P005, B2C1-P006, B2C1-P007, B2C1-P010, B2C1-P011, B3C5-P065\n\n详情：books/le-bon-1895/02-annotations/annotations.json"
+    },
+    {
+      "id": "LB-17",
+      "type": "text",
+      "x": 620,
+      "y": 2040,
+      "width": 560,
+      "height": 250,
+      "text": "LB-17 制度同名而结果不同，不能证明制度完全无效\n\n形式与实际的区分成立；零效应与必然内战等强结论超出比较例证。\n\n原典：B2C1-P024, B2C1-P025, B2C1-P026, B2C1-P027, B2C1-P028, B2C1-P029\n\n详情：books/le-bon-1895/02-annotations/annotations.json"
+    },
+    {
+      "id": "LB-18",
+      "type": "text",
+      "x": 620,
+      "y": 2340,
+      "width": 560,
+      "height": 250,
+      "text": "LB-18 教育会增加犯罪？先问人数的分母和教育的类型\n\n反机械教学的论点值得保留；教育致罪和文凭必致反叛未由所列数据证明。\n\n原典：B2C1-P030, B2C1-P031, B2C1-P032, B2C1-P033, B2C1-P034, B2C1-P035, B2C1-P042, B2C1-P046, B2C1-P054\n\n详情：books/le-bon-1895/02-annotations/annotations.json"
+    },
+    {
+      "id": "LB-19",
+      "type": "text",
+      "x": 620,
+      "y": 2640,
+      "width": 560,
+      "height": 250,
+      "text": "LB-19 词语的力量依赖语境，不等于与意义毫无关系\n\n语境化的词义分析有价值；词语力量与所有意义无关、改名即可可靠操纵的强式说法不足。\n\n原典：B2C2-P005, B2C2-P006, B2C2-P008, B2C2-P009, B2C2-P010, B2C2-P013, B2C2-P014, B2C2-P015, B2C2-P017\n\n详情：books/le-bon-1895/02-annotations/annotations.json"
+    },
+    {
+      "id": "LB-20",
+      "type": "text",
+      "x": 620,
+      "y": 2940,
+      "width": 560,
+      "height": 250,
+      "text": "LB-20 经验能教会群体而推理全无作用：边界不能省略\n\n沟通需顾及情绪与学习条件的提醒可取；经验近乎唯一、逻辑推理零效应的普遍化未获充分支持。\n\n原典：B1C3-P016, B1C3-P018, B2C2-P022, B2C2-P024, B2C2-P025, B2C2-P026, B2C2-P035\n\n详情：books/le-bon-1895/02-annotations/annotations.json"
+    },
+    {
+      "id": "LB-21",
+      "type": "text",
+      "x": 1240,
+      "y": 0,
+      "width": 560,
+      "height": 250,
+      "text": "LB-21 领袖也先被理念引领：不能把领导等同于群众天性求奴役\n\n对信念与组织的关注有益；群体普遍必需统领、天然渴望奴役未被给出的例证建立。\n\n原典：B2C3-P004, B2C3-P005, B2C3-P006, B2C3-P007, B2C3-P008, B2C3-P011, B2C3-P012, B2C3-P013, B3C5-P022\n\n详情：books/le-bon-1895/02-annotations/annotations.json"
+    },
+    {
+      "id": "LB-22",
+      "type": "text",
+      "x": 1240,
+      "y": 300,
+      "width": 560,
+      "height": 250,
+      "text": "LB-22 断言、重复与传播：熟悉不等于证实，也不保证人人相信\n\n重复与来源问题是有价值的研究线索；无条件必信及跨现象统一机制未获证成。\n\n原典：B2C3-P020, B2C3-P021, B2C3-P022, B2C3-P023, B2C3-P024, B2C3-P025, B2C3-P026, B2C3-P031\n\n详情：books/le-bon-1895/02-annotations/annotations.json"
+    },
+    {
+      "id": "LB-23",
+      "type": "text",
+      "x": 1240,
+      "y": 600,
+      "width": 560,
+      "height": 250,
+      "text": "LB-23 威望的解释力：不要用“能令人服从”解释“为何令人服从”\n\n概念区分及成功反馈有启发；威望不可讨论与支配万能论易循环，须增加独立指标。\n\n原典：B2C3-P034, B2C3-P035, B2C3-P036, B2C3-P037, B2C3-P038, B2C3-P039, B2C3-P049, B2C3-P051, B2C3-P054, B2C3-P055\n\n详情：books/le-bon-1895/02-annotations/annotations.json"
+    },
+    {
+      "id": "LB-24",
+      "type": "text",
+      "x": 1240,
+      "y": 900,
+      "width": 560,
+      "height": 250,
+      "text": "LB-24 固定信念与流动意见：有层次的模型，也要允许变化真发生\n\n层次与时间尺度的划分可用；关于固定性、媒体单向反映及必然冷漠的总论证据不足。\n\n原典：B2C4-P003, B2C4-P004, B2C4-P005, B2C4-P007, B2C4-P008, B2C4-P012, B2C4-P023, B2C4-P027, B2C4-P031, B2C4-P035, B2C4-P036\n\n详情：books/le-bon-1895/02-annotations/annotations.json"
+    },
+    {
+      "id": "LB-25",
+      "type": "text",
+      "x": 1240,
+      "y": 1200,
+      "width": 560,
+      "height": 250,
+      "text": "LB-25 群体分类提供差异，不能又把差异全部交给“种族”\n\n有助于限定研究对象；分类不是优劣证明，责任程度与遗传排名仍需独立论证。\n\n原典：B3C1-P003, B3C1-P005, B3C1-P006, B3C1-P010, B3C1-P013, B3C1-P014, B3C1-P015, B3C1-P016, B3C1-P017, B3C1-P018, B3C1-P019, B3C1-P020\n\n详情：books/le-bon-1895/02-annotations/annotations.json"
+    },
+    {
+      "id": "LB-26",
+      "type": "text",
+      "x": 1240,
+      "y": 1500,
+      "width": 560,
+      "height": 250,
+      "text": "LB-26 “心理上不犯罪”混淆了自觉正当、意识与行为责任\n\n暴力与规范感并存的观察有价值；由此推出完全无意识、心理上非犯罪并不充分。\n\n原典：B3C2-P003, B3C2-P004, B3C2-P006, B3C2-P007, B3C2-P008, B3C2-P010, B3C2-P011, B3C2-P012, B3C2-P013, B3C2-P015, B3C2-P017\n\n详情：books/le-bon-1895/02-annotations/annotations.json"
+    },
+    {
+      "id": "LB-27",
+      "type": "text",
+      "x": 1240,
+      "y": 1800,
+      "width": 560,
+      "height": 250,
+      "text": "LB-27 陪审团的组成“无关紧要”？保留制衡理由，重审统计推论\n\n制衡与比较制度的理由有价值；组成完全无效和所有错案单向归责证据不足。\n\n原典：B3C1-P016, B3C1-P018, B3C1-P019, B3C3-P003, B3C3-P004, B3C3-P005, B3C3-P006, B3C3-P007, B3C3-P009, B3C3-P013, B3C3-P015, B3C3-P016\n\n详情：books/le-bon-1895/02-annotations/annotations.json"
+    },
+    {
+      "id": "LB-28",
+      "type": "text",
+      "x": 1240,
+      "y": 2100,
+      "width": 560,
+      "height": 250,
+      "text": "LB-28 选举操纵论不等于取消普选论\n\n实用保留与群众批评不必形式矛盾；其中等级前提、全称与当下不可撼动及唯时间论仍需独立论证。\n\n原典：B3C4-P003, B3C4-P005, B3C4-P006, B3C4-P007, B3C4-P008, B3C4-P011, B3C4-P018, B3C4-P021, B3C4-P024, B3C4-P025, B3C4-P026, B3C4-P027, B3C4-P028, B3C4-P029\n\n详情：books/le-bon-1895/02-annotations/annotations.json"
+    },
+    {
+      "id": "LB-29",
+      "type": "text",
+      "x": 1240,
+      "y": 2400,
+      "width": 560,
+      "height": 420,
+      "text": "LB-29 议会不是时刻都像群众：作者自己的重要限缩\n\n情境限定与现实制度比较应保留；用定义排除理性协作、把功归个体而过归群体会削弱理论。 稳定投票不能直接证明意见不变。\n\n原典：B3C5-P004, B3C5-P008, B3C5-P009, B3C5-P010, B3C5-P011, B3C5-P012, B3C5-P019, B3C5-P022, B3C5-P041, B3C5-P048, B3C5-P049, B3C5-P073\n\nN19修订前后：02-annotations/revisions/N19-CLAIM-REVISIONS.json\n当前：02-annotations/annotations.json"
+    },
+    {
+      "id": "LB-30",
+      "type": "text",
+      "x": 1240,
+      "y": 2870,
+      "width": 560,
+      "height": 250,
+      "text": "LB-30 议会支出与文明衰落：具体机制不能直接升格为命运\n\n局部制度机制有研究价值；不可据此确立支出必坏、法规必损自由及文明宿命论。\n\n原典：B3C5-P049, B3C5-P050, B3C5-P051, B3C5-P052, B3C5-P053, B3C5-P056, B3C5-P057, B3C5-P058, B3C5-P059, B3C5-P060, B3C5-P065, B3C5-P068, B3C5-P070, B3C5-P072\n\n详情：books/le-bon-1895/02-annotations/annotations.json"
+    },
+    {
+      "id": "M01",
+      "type": "link",
+      "x": 1900,
+      "y": 0,
+      "width": 520,
+      "height": 210,
+      "url": "https://doi.org/10.1177/01461672012710001"
+    },
+    {
+      "id": "M02",
+      "type": "link",
+      "x": 1900,
+      "y": 300,
+      "width": 520,
+      "height": 210,
+      "url": "https://doi.org/10.1177/028072700902700104"
+    },
+    {
+      "id": "M03",
+      "type": "link",
+      "x": 1900,
+      "y": 600,
+      "width": 520,
+      "height": 210,
+      "url": "https://doi.org/10.3758/BRM.41.3.957"
+    },
+    {
+      "id": "M04",
+      "type": "link",
+      "x": 1900,
+      "y": 900,
+      "width": 520,
+      "height": 210,
+      "url": "https://doi.org/10.1348/014466605X41986"
+    },
+    {
+      "id": "M05",
+      "type": "link",
+      "x": 1900,
+      "y": 1200,
+      "width": 520,
+      "height": 210,
+      "url": "https://doi.org/10.1037/xge0000098"
+    },
+    {
+      "id": "M06",
+      "type": "link",
+      "x": 1900,
+      "y": 1500,
+      "width": 520,
+      "height": 210,
+      "url": "https://doi.org/10.1016/j.cognition.2019.104054"
+    },
+    {
+      "id": "M07",
+      "type": "link",
+      "x": 1900,
+      "y": 1800,
+      "width": 520,
+      "height": 210,
+      "url": "https://doi.org/10.1002/acp.885"
+    },
+    {
+      "id": "M08",
+      "type": "link",
+      "x": 1900,
+      "y": 2100,
+      "width": 520,
+      "height": 210,
+      "url": "https://doi.org/10.1111/lcrp.12097"
+    },
+    {
+      "id": "M09",
+      "type": "link",
+      "x": 1900,
+      "y": 2400,
+      "width": 520,
+      "height": 210,
+      "url": "https://doi.org/10.1037/0022-3514.90.4.644"
+    },
+    {
+      "id": "M10",
+      "type": "link",
+      "x": 1900,
+      "y": 2700,
+      "width": 520,
+      "height": 210,
+      "url": "https://doi.org/10.1037/0022-3514.48.6.1467"
+    },
+    {
+      "id": "D-N04-JURY",
+      "type": "text",
+      "x": 2500,
+      "y": 0,
+      "width": 540,
+      "height": 270,
+      "text": "陪审制度：连续4句\n\nB3C3-P016\n\n实用保留/制衡不等于认知优越；连续句与邻文见N04-institution-units.json。"
+    },
+    {
+      "id": "D-N04-SUFFRAGE",
+      "type": "text",
+      "x": 2500,
+      "y": 400,
+      "width": 540,
+      "height": 270,
+      "text": "普选保留：连续18句\n\nB3C4-P024, B3C4-P025, B3C4-P026\n\n实用保留/制衡不等于认知优越；连续句与邻文见N04-institution-units.json。"
+    },
+    {
+      "id": "D-N06-HIERARCHY",
+      "type": "text",
+      "x": 0,
+      "y": 6000,
+      "width": 520,
+      "height": 240,
+      "text": "N06连续14句，深化LB-11\n保大多数/双向结果，区分等级预设、举证豁免、器官机制跳跃与反例。\n详图：N06-argument-controls.canvas\n原句：B1C2-P003–P007"
+    },
+    {
+      "id": "D-N07-OBSERVATION",
+      "type": "text",
+      "x": 800,
+      "y": 6300,
+      "width": 400,
+      "height": 230,
+      "text": "N07 观察故事到机制归因\nB1C2-P018–P024连续20句\n深化LB-12，故事史实未核；见N07模块，不是因果已证"
+    },
+    {
+      "id": "D-N08-REPETITION",
+      "type": "text",
+      "x": 900,
+      "y": 6000,
+      "width": 400,
+      "height": 230,
+      "text": "N08 断言与重复条件\nB2C3-P021–P024连续18句\n深化LB-22，不把作者机制当现代定律；见N08模块"
+    },
+    {
+      "id": "D-N09-PRESTIGE",
+      "type": "text",
+      "x": 1350,
+      "y": 6000,
+      "width": 400,
+      "height": 230,
+      "text": "N09 威望定义/预测/类型\nB2C3-P034–P037连续15句\n深化LB-23，未操作化不等全错，见N09模块"
+    },
+    {
+      "id": "D-N10-CLASSIFICATION",
+      "type": "text",
+      "x": 1800,
+      "y": 6000,
+      "width": 400,
+      "height": 230,
+      "text": "N10 分类/责任感/本书范围\nB3C1-P015–P020连续13句+原分类表\n深化LB-25，表行不计句数"
+    },
+    {
+      "id": "D-N11-RESPONSIBILITY",
+      "type": "text",
+      "x": 0,
+      "y": 6350,
+      "width": 500,
+      "height": 200,
+      "text": "N11：命名/义务感/自动机前提，15句。\n02-annotations/sentence-samples/N11-responsibility-reading.md\n精选非全书，故事未独立核实。"
+    },
+    {
+      "id": "D-N12-JURY-EVIDENCE",
+      "type": "text",
+      "x": 0,
+      "y": 6700,
+      "width": 500,
+      "height": 200,
+      "text": "N12：构成代理指标/比较/解释竞争\n16完整句+3省略引文单元，未独核历史统计\n02-annotations/sentence-samples/N12-jury-evidence-reading.md"
+    },
+    {
+      "id": "D-N13-WORD-MEANING",
+      "type": "text",
+      "x": 0,
+      "y": 7050,
+      "width": 500,
+      "height": 200,
+      "text": "N13：词义/图像/失效条件15句\n159精选非全书覆盖，N12另3片段不计\n02-annotations/sentence-samples/N13-word-meaning-reading.md"
+    },
+    {
+      "id": "D-N14-REASONING",
+      "type": "text",
+      "x": 0,
+      "y": 7400,
+      "width": 500,
+      "height": 200,
+      "text": "N14：推理命名/加工/影响，10完整句\n相关LB20/LB14，169精选非全书\n02-annotations/sentence-samples/N14-reasoning-boundaries-reading.md"
+    },
+    {
+      "id": "D-N15-MORALITY",
+      "type": "text",
+      "x": 0,
+      "y": 7750,
+      "width": 500,
+      "height": 200,
+      "text": "N15：道德定义与评价条件，11完整句\n相关LB10，180精选非全书\n02-annotations/sentence-samples/N15-morality-conditions-reading.md"
+    },
+    {
+      "id": "D-N16-RELIGIOUS",
+      "type": "text",
+      "x": 0,
+      "y": 8100,
+      "width": 500,
+      "height": 200,
+      "text": "N16：宗教形式定义/必要性，10完整句\n相关LB15，190精选非全书\n02-annotations/sentence-samples/N16-religious-form-reading.md"
+    },
+    {
+      "id": "D-N17-THEATRE",
+      "type": "text",
+      "x": 0,
+      "y": 8450,
+      "width": 500,
+      "height": 200,
+      "text": "N17：图像与剧场识别，12完整句\n相关LB14，202精选非全书\n02-annotations/sentence-samples/N17-theatre-recognition-reading.md"
+    },
+    {
+      "id": "D-N18-DECLINE",
+      "type": "text",
+      "x": 0,
+      "y": 8800,
+      "width": 500,
+      "height": 200,
+      "text": "N18：信念衰退/制度滞后，11句\nLB24/LB13，213精选非全书\n02-annotations/sentence-samples/N18-belief-decline-reading.md"
+    },
+    {
+      "id": "D-N19-PARLIAMENT",
+      "type": "text",
+      "x": 0,
+      "y": 9150,
+      "width": 500,
+      "height": 200,
+      "text": "N19：议会边界/脚注/旧观点回修，11句\nLB29，224精选非全书\n02-annotations/sentence-samples/N19-parliament-limits-reading.md"
+    },
+    {
+      "id": "D-N20-TECHNICAL",
+      "type": "text",
+      "x": 0,
+      "y": 9500,
+      "width": 500,
+      "height": 200,
+      "text": "N20：技术法律、心理群体与制度比较，12句\n236精选非全书\n02-annotations/sentence-samples/N20-technical-institutions-reading.md"
+    },
+    {
+      "id": "D-N21-FEEDBACK",
+      "type": "text",
+      "x": 0,
+      "y": 9850,
+      "width": 500,
+      "height": 200,
+      "text": "N21：两组7句，定义排除/反馈/责任\n243精选22组，非全书\n02-annotations/sentence-samples/N21-leader-feedback-reading.md"
+    },
+    {
+      "id": "D-N22-EDUCATION",
+      "type": "text",
+      "x": 0,
+      "y": 10200,
+      "width": 500,
+      "height": 200,
+      "text": "N22：教育用途/背诵/社会地位评价，12句\n255精选23组，非全书\n02-annotations/sentence-samples/N22-education-mobility-reading.md"
+    },
+    {
+      "id": "D-N23-INSTITUTIONS",
+      "type": "text",
+      "x": 0,
+      "y": 10550,
+      "width": 500,
+      "height": 200,
+      "text": "N23：制度生成/反馈/情境价值12句\n267精选24组，联系LB17与旧LB02\n02-annotations/sentence-samples/N23-institution-origins-reading.md"
+    },
+    {
+      "id": "D-N24-REVOLUTION",
+      "type": "text",
+      "x": 0,
+      "y": 10900,
+      "width": 500,
+      "height": 200,
+      "text": "N24：革命/保守/技术反事实13句\n280精选25组，关联LB13既有判断\n02-annotations/sentence-samples/N24-revolution-conservatism-reading.md"
+    },
+    {
+      "id": "D-N25-COLLECTIVE",
+      "type": "text",
+      "x": 0,
+      "y": 11250,
+      "width": 500,
+      "height": 200,
+      "text": "N25：整体/心灵/类比7句\n287精选26组，关联LB07既有判断\n02-annotations/sentence-samples/N25-collective-analogy-reading.md"
+    },
+    {
+      "id": "D-N26-UNCONSCIOUS",
+      "type": "text",
+      "x": 0,
+      "y": 11600,
+      "width": 500,
+      "height": 200,
+      "text": "N26：无意识/遗传/共同品质14句\n301精选27组，关联LB08及N02旧分析\n02-annotations/sentence-samples/N26-unconscious-heredity-reading.md"
+    },
+    {
+      "id": "D-N27-FACTORS",
+      "type": "text",
+      "x": 0,
+      "y": 11950,
+      "width": 500,
+      "height": 200,
+      "text": "N27：远因/近因/race优先19句\n320精选28组，关联LB16旧分析\n02-annotations/sentence-samples/N27-remote-immediate-reading.md"
+    },
+    {
+      "id": "D-N28-LEADERSHIP",
+      "type": "text",
+      "x": 0,
+      "y": 12300,
+      "width": 500,
+      "height": 200,
+      "text": "N28：信念/组织依赖/求奴役26句\n346精选29组，关联LB21旧分析\n02-annotations/sentence-samples/N28-leadership-dependence-reading.md"
+    },
+    {
+      "id": "D-N29-ELECTION",
+      "type": "text",
+      "x": 0,
+      "y": 12650,
+      "width": 500,
+      "height": 200,
+      "text": "N29：承诺/证据责任/监督21句\n367精选30组，关联LB28旧分析\n02-annotations/sentence-samples/N29-election-promises-reading.md"
+    },
+    {
+      "id": "D-N30-FISCAL",
+      "type": "text",
+      "x": 0,
+      "y": 13000,
+      "width": 500,
+      "height": 200,
+      "text": "N30：财政互惠/行政自由30句\n397精选31组，关联LB30旧分析\n02-annotations/sentence-samples/N30-fiscal-administration-reading.md"
+    },
+    {
+      "id": "D-N31-CYCLE",
+      "type": "text",
+      "x": 0,
+      "y": 13350,
+      "width": 500,
+      "height": 200,
+      "text": "N31：文明周期/群体命名37单位\n434精选32组，LB04已实质回修\n02-annotations/sentence-samples/N31-civilisation-cycle-reading.md"
+    },
+    {
+      "id": "D-N32-METHOD",
+      "type": "text",
+      "x": 0,
+      "y": 13700,
+      "width": 500,
+      "height": 200,
+      "text": "N32：方法与对象范围24句\n458精选35组，本轮整合关闭\n02-annotations/sentence-samples/N32-method-range-reading.md"
+    }
+  ],
+  "edges": [
+    {
+      "id": "e000",
+      "fromNode": "LB-01",
+      "toNode": "LB-06",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "none",
+      "label": "reading-comparison"
+    },
+    {
+      "id": "e001",
+      "fromNode": "LB-02",
+      "toNode": "LB-03",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "none",
+      "label": "reading-comparison"
+    },
+    {
+      "id": "e002",
+      "fromNode": "LB-02",
+      "toNode": "LB-20",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "none",
+      "label": "reading-comparison"
+    },
+    {
+      "id": "e003",
+      "fromNode": "LB-03",
+      "toNode": "LB-04",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "none",
+      "label": "reading-comparison"
+    },
+    {
+      "id": "e004",
+      "fromNode": "LB-04",
+      "toNode": "LB-10",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "none",
+      "label": "reading-comparison"
+    },
+    {
+      "id": "e005",
+      "fromNode": "LB-05",
+      "toNode": "LB-06",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "none",
+      "label": "reading-comparison"
+    },
+    {
+      "id": "e006",
+      "fromNode": "LB-05",
+      "toNode": "LB-07",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "none",
+      "label": "reading-comparison"
+    },
+    {
+      "id": "e007",
+      "fromNode": "LB-06",
+      "toNode": "LB-08",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "none",
+      "label": "reading-comparison"
+    },
+    {
+      "id": "e008",
+      "fromNode": "LB-07",
+      "toNode": "LB-08",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "none",
+      "label": "reading-comparison"
+    },
+    {
+      "id": "e009",
+      "fromNode": "LB-07",
+      "toNode": "LB-09",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "none",
+      "label": "reading-comparison"
+    },
+    {
+      "id": "e010",
+      "fromNode": "LB-08",
+      "toNode": "LB-10",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "none",
+      "label": "reading-comparison"
+    },
+    {
+      "id": "e011",
+      "fromNode": "LB-09",
+      "toNode": "LB-10",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "none",
+      "label": "reading-comparison"
+    },
+    {
+      "id": "e012",
+      "fromNode": "LB-08",
+      "toNode": "LB-11",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "none",
+      "label": "reading-comparison"
+    },
+    {
+      "id": "e013",
+      "fromNode": "LB-11",
+      "toNode": "LB-12",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "none",
+      "label": "reading-comparison"
+    },
+    {
+      "id": "e014",
+      "fromNode": "LB-11",
+      "toNode": "LB-16",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "none",
+      "label": "reading-comparison"
+    },
+    {
+      "id": "e015",
+      "fromNode": "LB-09",
+      "toNode": "LB-12",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "none",
+      "label": "reading-comparison"
+    },
+    {
+      "id": "e016",
+      "fromNode": "LB-02",
+      "toNode": "LB-13",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "none",
+      "label": "reading-comparison"
+    },
+    {
+      "id": "e017",
+      "fromNode": "LB-03",
+      "toNode": "LB-13",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "none",
+      "label": "reading-comparison"
+    },
+    {
+      "id": "e018",
+      "fromNode": "LB-13",
+      "toNode": "LB-24",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "none",
+      "label": "reading-comparison"
+    },
+    {
+      "id": "e019",
+      "fromNode": "LB-08",
+      "toNode": "LB-14",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "none",
+      "label": "reading-comparison"
+    },
+    {
+      "id": "e020",
+      "fromNode": "LB-14",
+      "toNode": "LB-19",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "none",
+      "label": "reading-comparison"
+    },
+    {
+      "id": "e021",
+      "fromNode": "LB-14",
+      "toNode": "LB-20",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "none",
+      "label": "reading-comparison"
+    },
+    {
+      "id": "e022",
+      "fromNode": "LB-15",
+      "toNode": "LB-21",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "none",
+      "label": "reading-comparison"
+    },
+    {
+      "id": "e023",
+      "fromNode": "LB-15",
+      "toNode": "LB-24",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "none",
+      "label": "reading-comparison"
+    },
+    {
+      "id": "e024",
+      "fromNode": "LB-15",
+      "toNode": "LB-26",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "none",
+      "label": "reading-comparison"
+    },
+    {
+      "id": "e025",
+      "fromNode": "LB-03",
+      "toNode": "LB-16",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "none",
+      "label": "reading-comparison"
+    },
+    {
+      "id": "e026",
+      "fromNode": "LB-13",
+      "toNode": "LB-16",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "none",
+      "label": "reading-comparison"
+    },
+    {
+      "id": "e027",
+      "fromNode": "LB-16",
+      "toNode": "LB-30",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "none",
+      "label": "reading-comparison"
+    },
+    {
+      "id": "e028",
+      "fromNode": "LB-02",
+      "toNode": "LB-17",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "none",
+      "label": "reading-comparison"
+    },
+    {
+      "id": "e029",
+      "fromNode": "LB-03",
+      "toNode": "LB-17",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "none",
+      "label": "reading-comparison"
+    },
+    {
+      "id": "e030",
+      "fromNode": "LB-16",
+      "toNode": "LB-17",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "none",
+      "label": "reading-comparison"
+    },
+    {
+      "id": "e031",
+      "fromNode": "LB-17",
+      "toNode": "LB-30",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "none",
+      "label": "reading-comparison"
+    },
+    {
+      "id": "e032",
+      "fromNode": "LB-11",
+      "toNode": "LB-18",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "none",
+      "label": "reading-comparison"
+    },
+    {
+      "id": "e033",
+      "fromNode": "LB-16",
+      "toNode": "LB-18",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "none",
+      "label": "reading-comparison"
+    },
+    {
+      "id": "e034",
+      "fromNode": "LB-17",
+      "toNode": "LB-18",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "none",
+      "label": "reading-comparison"
+    },
+    {
+      "id": "e035",
+      "fromNode": "LB-17",
+      "toNode": "LB-19",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "none",
+      "label": "reading-comparison"
+    },
+    {
+      "id": "e036",
+      "fromNode": "LB-19",
+      "toNode": "LB-22",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "none",
+      "label": "reading-comparison"
+    },
+    {
+      "id": "e037",
+      "fromNode": "LB-19",
+      "toNode": "LB-28",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "none",
+      "label": "reading-comparison"
+    },
+    {
+      "id": "e038",
+      "fromNode": "LB-12",
+      "toNode": "LB-20",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "none",
+      "label": "reading-comparison"
+    },
+    {
+      "id": "e039",
+      "fromNode": "LB-19",
+      "toNode": "LB-20",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "none",
+      "label": "reading-comparison"
+    },
+    {
+      "id": "e040",
+      "fromNode": "LB-21",
+      "toNode": "LB-22",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "none",
+      "label": "reading-comparison"
+    },
+    {
+      "id": "e041",
+      "fromNode": "LB-21",
+      "toNode": "LB-23",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "none",
+      "label": "reading-comparison"
+    },
+    {
+      "id": "e042",
+      "fromNode": "LB-21",
+      "toNode": "LB-29",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "none",
+      "label": "reading-comparison"
+    },
+    {
+      "id": "e043",
+      "fromNode": "LB-12",
+      "toNode": "LB-22",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "none",
+      "label": "reading-comparison"
+    },
+    {
+      "id": "e044",
+      "fromNode": "LB-22",
+      "toNode": "LB-24",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "none",
+      "label": "reading-comparison"
+    },
+    {
+      "id": "e045",
+      "fromNode": "LB-19",
+      "toNode": "LB-23",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "none",
+      "label": "reading-comparison"
+    },
+    {
+      "id": "e046",
+      "fromNode": "LB-22",
+      "toNode": "LB-23",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "none",
+      "label": "reading-comparison"
+    },
+    {
+      "id": "e047",
+      "fromNode": "LB-23",
+      "toNode": "LB-29",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "none",
+      "label": "reading-comparison"
+    },
+    {
+      "id": "e048",
+      "fromNode": "LB-16",
+      "toNode": "LB-24",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "none",
+      "label": "reading-comparison"
+    },
+    {
+      "id": "e049",
+      "fromNode": "LB-05",
+      "toNode": "LB-25",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "none",
+      "label": "reading-comparison"
+    },
+    {
+      "id": "e050",
+      "fromNode": "LB-09",
+      "toNode": "LB-25",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "none",
+      "label": "reading-comparison"
+    },
+    {
+      "id": "e051",
+      "fromNode": "LB-11",
+      "toNode": "LB-25",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "none",
+      "label": "reading-comparison"
+    },
+    {
+      "id": "e052",
+      "fromNode": "LB-16",
+      "toNode": "LB-25",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "none",
+      "label": "reading-comparison"
+    },
+    {
+      "id": "e053",
+      "fromNode": "LB-25",
+      "toNode": "LB-27",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "none",
+      "label": "reading-comparison"
+    },
+    {
+      "id": "e054",
+      "fromNode": "LB-25",
+      "toNode": "LB-29",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "none",
+      "label": "reading-comparison"
+    },
+    {
+      "id": "e055",
+      "fromNode": "LB-09",
+      "toNode": "LB-26",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "none",
+      "label": "reading-comparison"
+    },
+    {
+      "id": "e056",
+      "fromNode": "LB-10",
+      "toNode": "LB-26",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "none",
+      "label": "reading-comparison"
+    },
+    {
+      "id": "e057",
+      "fromNode": "LB-21",
+      "toNode": "LB-26",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "none",
+      "label": "reading-comparison"
+    },
+    {
+      "id": "e058",
+      "fromNode": "LB-08",
+      "toNode": "LB-27",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "none",
+      "label": "reading-comparison"
+    },
+    {
+      "id": "e059",
+      "fromNode": "LB-17",
+      "toNode": "LB-27",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "none",
+      "label": "reading-comparison"
+    },
+    {
+      "id": "e060",
+      "fromNode": "LB-27",
+      "toNode": "LB-28",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "none",
+      "label": "reading-comparison"
+    },
+    {
+      "id": "e061",
+      "fromNode": "LB-27",
+      "toNode": "LB-29",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "none",
+      "label": "reading-comparison"
+    },
+    {
+      "id": "e062",
+      "fromNode": "LB-08",
+      "toNode": "LB-28",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "none",
+      "label": "reading-comparison"
+    },
+    {
+      "id": "e063",
+      "fromNode": "LB-21",
+      "toNode": "LB-28",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "none",
+      "label": "reading-comparison"
+    },
+    {
+      "id": "e064",
+      "fromNode": "LB-28",
+      "toNode": "LB-29",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "none",
+      "label": "reading-comparison"
+    },
+    {
+      "id": "e065",
+      "fromNode": "LB-05",
+      "toNode": "LB-29",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "none",
+      "label": "reading-comparison"
+    },
+    {
+      "id": "e066",
+      "fromNode": "LB-06",
+      "toNode": "LB-29",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "none",
+      "label": "reading-comparison"
+    },
+    {
+      "id": "e067",
+      "fromNode": "LB-08",
+      "toNode": "LB-29",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "none",
+      "label": "reading-comparison"
+    },
+    {
+      "id": "e068",
+      "fromNode": "LB-02",
+      "toNode": "LB-30",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "none",
+      "label": "reading-comparison"
+    },
+    {
+      "id": "e069",
+      "fromNode": "LB-03",
+      "toNode": "LB-30",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "none",
+      "label": "reading-comparison"
+    },
+    {
+      "id": "e070",
+      "fromNode": "LB-24",
+      "toNode": "LB-30",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "none",
+      "label": "reading-comparison"
+    },
+    {
+      "id": "e071",
+      "fromNode": "LB-29",
+      "toNode": "LB-30",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "none",
+      "label": "reading-comparison"
+    },
+    {
+      "id": "e072",
+      "fromNode": "M01",
+      "toNode": "LB-09",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "scope-limitation"
+    },
+    {
+      "id": "e073",
+      "fromNode": "M01",
+      "toNode": "LB-25",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "mechanism-refinement"
+    },
+    {
+      "id": "e074",
+      "fromNode": "M02",
+      "toNode": "LB-10",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "compatible-with-qualification"
+    },
+    {
+      "id": "e075",
+      "fromNode": "M03",
+      "toNode": "LB-10",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "alternative-mechanism"
+    },
+    {
+      "id": "e076",
+      "fromNode": "M04",
+      "toNode": "LB-21",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "limited-analogy"
+    },
+    {
+      "id": "e077",
+      "fromNode": "M04",
+      "toNode": "LB-23",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "relational-refinement"
+    },
+    {
+      "id": "e078",
+      "fromNode": "M05",
+      "toNode": "LB-22",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "narrow-support"
+    },
+    {
+      "id": "e079",
+      "fromNode": "M06",
+      "toNode": "LB-22",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "boundary-condition"
+    },
+    {
+      "id": "e080",
+      "fromNode": "M07",
+      "toNode": "LB-12",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "source-dependence"
+    },
+    {
+      "id": "e081",
+      "fromNode": "M08",
+      "toNode": "LB-12",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "error-correction-condition"
+    },
+    {
+      "id": "e082",
+      "fromNode": "M09",
+      "toNode": "LB-08",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "conditional-task-comparison"
+    },
+    {
+      "id": "e083",
+      "fromNode": "M10",
+      "toNode": "LB-08",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "information-distribution"
+    },
+    {
+      "id": "e084",
+      "fromNode": "M09",
+      "toNode": "LB-29",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "limited-method-reference"
+    },
+    {
+      "id": "e085",
+      "fromNode": "M10",
+      "toNode": "LB-29",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "limited-method-reference"
+    },
+    {
+      "id": "e086",
+      "fromNode": "D-N04-JURY",
+      "toNode": "LB-27",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "continuous-close-reading"
+    },
+    {
+      "id": "e087",
+      "fromNode": "D-N04-SUFFRAGE",
+      "toNode": "LB-28",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "continuous-close-reading"
+    },
+    {
+      "id": "E-N06-LB11",
+      "fromNode": "D-N06-HIERARCHY",
+      "toNode": "LB-11",
+      "label": "深化句级精度"
+    },
+    {
+      "id": "E-N06-LB10",
+      "fromNode": "D-N06-HIERARCHY",
+      "toNode": "LB-10",
+      "label": "保留正负双向"
+    },
+    {
+      "id": "E-N07-LB12",
+      "fromNode": "D-N07-OBSERVATION",
+      "toNode": "LB-12",
+      "label": "句级精度深化"
+    },
+    {
+      "id": "E-N08-LB22",
+      "fromNode": "D-N08-REPETITION",
+      "toNode": "LB-22",
+      "label": "句级精度深化"
+    },
+    {
+      "id": "E-N09-LB23",
+      "fromNode": "D-N09-PRESTIGE",
+      "toNode": "LB-23",
+      "label": "句级精度深化"
+    },
+    {
+      "id": "E-N10-LB25",
+      "fromNode": "D-N10-CLASSIFICATION",
+      "toNode": "LB-25",
+      "label": "句级精度深化与原表补充"
+    },
+    {
+      "id": "E-N11-LB26",
+      "fromNode": "D-N11-RESPONSIBILITY",
+      "toNode": "LB-26",
+      "label": "句级深化，非新增观点"
+    },
+    {
+      "id": "E-N12-LB27",
+      "fromNode": "D-N12-JURY-EVIDENCE",
+      "toNode": "LB-27",
+      "label": "连续句精读，非新增观点"
+    },
+    {
+      "id": "E-N13-LB19",
+      "fromNode": "D-N13-WORD-MEANING",
+      "toNode": "LB-19",
+      "label": "句级精度，不重算观点"
+    },
+    {
+      "id": "E-N14-LB20",
+      "fromNode": "D-N14-REASONING",
+      "toNode": "LB-20",
+      "label": "连续句级深化"
+    },
+    {
+      "id": "E-N15-LB10",
+      "fromNode": "D-N15-MORALITY",
+      "toNode": "LB-10",
+      "label": "两组句级深化"
+    },
+    {
+      "id": "E-N16-LB15",
+      "fromNode": "D-N16-RELIGIOUS",
+      "toNode": "LB-15",
+      "label": "四段连续句级深化"
+    },
+    {
+      "id": "E-N17-LB14",
+      "fromNode": "D-N17-THEATRE",
+      "toNode": "LB-14",
+      "label": "两段连续句级深化"
+    },
+    {
+      "id": "E-N18-LB24",
+      "fromNode": "D-N18-DECLINE",
+      "toNode": "LB-24",
+      "label": "三段连续句级深化"
+    },
+    {
+      "id": "E-N19-LB29",
+      "fromNode": "D-N19-PARLIAMENT",
+      "toNode": "LB-29",
+      "label": "句级深化并回修观点"
+    },
+    {
+      "id": "E-N20-LB29",
+      "fromNode": "D-N20-TECHNICAL",
+      "toNode": "LB-29",
+      "label": "条件与归因精读"
+    },
+    {
+      "id": "E-N21-LB29",
+      "fromNode": "D-N21-FEEDBACK",
+      "toNode": "LB-29",
+      "label": "定义/机制/责任分层"
+    },
+    {
+      "id": "E-N22-LB18",
+      "fromNode": "D-N22-EDUCATION",
+      "toNode": "LB-18",
+      "label": "教育类型/因果/价值精读"
+    },
+    {
+      "id": "E-N23-LB17",
+      "fromNode": "D-N23-INSTITUTIONS",
+      "toNode": "LB-17",
+      "label": "来源/作用/评价分层"
+    },
+    {
+      "id": "E-N24-LB13",
+      "fromNode": "D-N24-REVOLUTION",
+      "toNode": "LB-13",
+      "label": "时间尺度/实质/反事实分层"
+    },
+    {
+      "id": "E-N25-LB07",
+      "fromNode": "D-N25-COLLECTIVE",
+      "toNode": "LB-07",
+      "label": "观察/原因与类比边界"
+    },
+    {
+      "id": "E-N26-LB08",
+      "fromNode": "D-N26-UNCONSCIOUS",
+      "toNode": "LB-08",
+      "label": "历史机制/认识层次与比较边界"
+    },
+    {
+      "id": "E-N27-LB16",
+      "fromNode": "D-N27-FACTORS",
+      "toNode": "LB-16",
+      "label": "背景触发/排序与跨书证成边界"
+    },
+    {
+      "id": "E-N28-LB21",
+      "fromNode": "D-N28-LEADERSHIP",
+      "toNode": "LB-21",
+      "label": "类型与组织条件不等天性需要"
+    },
+    {
+      "id": "E-N29-LB28",
+      "fromNode": "D-N29-ELECTION",
+      "toNode": "LB-28",
+      "label": "工具性建议/事实证据/制度取舍分层"
+    },
+    {
+      "id": "E-N30-LB30",
+      "fromNode": "D-N30-FISCAL",
+      "toNode": "LB-30",
+      "label": "成本/受益/法律/能力各层桥接"
+    },
+    {
+      "id": "E-N31-LB30",
+      "fromNode": "D-N31-CYCLE",
+      "toNode": "LB-30",
+      "label": "阶段/机制/必然律边界"
+    },
+    {
+      "id": "E-N31-LB04",
+      "fromNode": "D-N31-CYCLE",
+      "toNode": "LB-04",
+      "label": "明确分层已促部分修订，非彻底自洽"
+    },
+    {
+      "id": "E-N32-LB01",
+      "fromNode": "D-N32-METHOD",
+      "toNode": "LB-01",
+      "label": "方法/范围句级核查，非全部实证"
+    },
+    {
+      "id": "E-N32-LB03",
+      "fromNode": "D-N32-METHOD",
+      "toNode": "LB-03",
+      "label": "方法/范围句级核查，非全部实证"
+    },
+    {
+      "id": "E-N32-LB05",
+      "fromNode": "D-N32-METHOD",
+      "toNode": "LB-05",
+      "label": "方法/范围句级核查，非全部实证"
+    }
+  ]
+}
