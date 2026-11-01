@@ -1,5 +1,7 @@
 # X03｜Sighele 1891意大利首版 × 1892法译初版：原印影页对校与Tarde馆藏线索
 
+> **第八轮档案来源升级**：ENAP[官方Gabriel Tarde藏书介绍](https://www.enap.justice.fr/histoire/gabriel-tarde-1843-1904)证实其后人于**2002年将个人藏书交予ENAP**；[Fonds馆藏清单](https://www.enap.justice.fr/histoire/liste-de-la-bibliotheque-gabriel-tarde)称逾3,000件。这为本文件所见**1891册题词及Fonds Tarde戳**提供机构级来源背景，详见[第八轮专档](X03-TARDE-ARCHIVE-1892-1894-FERRI-CHAIN.md)。但**不因此认证Sighele亲笔题词、Tarde当年实际收到/阅读或Le Bon借阅**。
+
 > **第七轮原典突破，2026-11-01。** 本项目从“1891只有书目，1892有实页”升级到**两个前1895版本都找到原版逐页扫描**，并对同一论证按**印本页号而非PDF页序**定位。此档为**精选段影像对校**，没有把123页意大利本、185页法文译本全部逐字比较，不声称1891书被Le Bon亲自阅读。历史旧档的“1891未读”均属于当时访问状态。
 
 ## 1｜馆藏、书页与可重复查看的 PDF 位置
