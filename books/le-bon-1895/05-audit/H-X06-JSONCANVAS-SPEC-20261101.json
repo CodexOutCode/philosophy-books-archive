@@ -1,0 +1,66 @@
+{
+  "date": "2026-11-01",
+  "task": "H/X06",
+  "reference": "JSON Canvas 1.0 (2024-03-11) https://github.com/obsidianmd/jsoncanvas/blob/main/spec/1.0.md",
+  "method": "Read actual three .canvas files through GitHub connector; parse/validate each object in memory against required keys, node types and edge semantics; not a GUI/application test",
+  "files": [
+    {
+      "name": "original",
+      "path": "04-visuals/claim-workbench.canvas",
+      "git_blob": "b6ba9355cfef0b316480a8d2c49ce79bcbbb6bf7",
+      "nodes": 69,
+      "edges": 119,
+      "text_nodes": 59,
+      "link_nodes": 10,
+      "violations": [],
+      "overlapping_pairs": 3,
+      "proxy_crossings": 1068
+    },
+    {
+      "name": "V1",
+      "path": "05-audit/H-X06-LAYOUT-CANDIDATE.canvas",
+      "git_blob": "6a8032037fa6939bd18e2df1d05305bc6e5ae5b7",
+      "nodes": 69,
+      "edges": 119,
+      "text_nodes": 59,
+      "link_nodes": 10,
+      "violations": [],
+      "overlapping_pairs": 0,
+      "proxy_crossings": 1093
+    },
+    {
+      "name": "V2",
+      "path": "05-audit/H-X06-LAYOUT-CANDIDATE-V2.canvas",
+      "git_blob": "6c94bb0cd8842327a715b2deeb5f99eb2038cb57",
+      "nodes": 69,
+      "edges": 119,
+      "text_nodes": 59,
+      "link_nodes": 10,
+      "violations": [],
+      "overlapping_pairs": 0,
+      "proxy_crossings": 1081
+    }
+  ],
+  "checked": [
+    "unique node and edge IDs",
+    "valid node types text/link/file/group",
+    "integer x,y,width,height and positive dimensions",
+    "required text or url or file fields per node type",
+    "valid endpoint IDs and fromSide/toSide enum",
+    "fromEnd/toEnd enum",
+    "edge labels string type where present"
+  ],
+  "not_checked": [
+    "Obsidian native import/edit/export",
+    "actual visual routing/semantic reanchoring",
+    "internet DOI click access",
+    "text truncation in Obsidian",
+    "full professional design audit"
+  ],
+  "scripts": [
+    "tools/h_jsoncanvas_schema_guard.py",
+    "tools/h_canvas_geometry_guard.py",
+    "tools/h_canvas_crossing_proxy.py"
+  ],
+  "policy": "no Github Actions/CI, no main or historical file modification, PR Draft"
+}
