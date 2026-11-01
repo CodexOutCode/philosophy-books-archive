@@ -1,0 +1,134 @@
+{
+  "source_path": "books/le-bon-1895/02-annotations/annotations.json",
+  "source_git_blob": "56fa4845ef5a98e9e34c62c0ee3c90fa29fd7021",
+  "fields": [
+    "title",
+    "translation_zh",
+    "critical_annotation",
+    "conditions_and_alternative",
+    "verdict"
+  ],
+  "hash_method": "FNV1a32 over five fields joined by U+001F; UTF-16 code units",
+  "rows": [
+    {
+      "id": "LB-01",
+      "fnv1a32_utf16_fields": "ee4d3fab"
+    },
+    {
+      "id": "LB-02",
+      "fnv1a32_utf16_fields": "01bb9bda"
+    },
+    {
+      "id": "LB-03",
+      "fnv1a32_utf16_fields": "42d5b3d6"
+    },
+    {
+      "id": "LB-04",
+      "fnv1a32_utf16_fields": "9ed177a1"
+    },
+    {
+      "id": "LB-05",
+      "fnv1a32_utf16_fields": "fec54e3b"
+    },
+    {
+      "id": "LB-06",
+      "fnv1a32_utf16_fields": "366cbd71"
+    },
+    {
+      "id": "LB-07",
+      "fnv1a32_utf16_fields": "b07bebf8"
+    },
+    {
+      "id": "LB-08",
+      "fnv1a32_utf16_fields": "cbd0216a"
+    },
+    {
+      "id": "LB-09",
+      "fnv1a32_utf16_fields": "066ef56d"
+    },
+    {
+      "id": "LB-10",
+      "fnv1a32_utf16_fields": "555b9a0d"
+    },
+    {
+      "id": "LB-11",
+      "fnv1a32_utf16_fields": "988b8132"
+    },
+    {
+      "id": "LB-12",
+      "fnv1a32_utf16_fields": "0f98d06a"
+    },
+    {
+      "id": "LB-13",
+      "fnv1a32_utf16_fields": "b0d14f1b"
+    },
+    {
+      "id": "LB-14",
+      "fnv1a32_utf16_fields": "a787b2b8"
+    },
+    {
+      "id": "LB-15",
+      "fnv1a32_utf16_fields": "1f2ff16e"
+    },
+    {
+      "id": "LB-16",
+      "fnv1a32_utf16_fields": "f43286c9"
+    },
+    {
+      "id": "LB-17",
+      "fnv1a32_utf16_fields": "56bb3aef"
+    },
+    {
+      "id": "LB-18",
+      "fnv1a32_utf16_fields": "314f853e"
+    },
+    {
+      "id": "LB-19",
+      "fnv1a32_utf16_fields": "df7ded78"
+    },
+    {
+      "id": "LB-20",
+      "fnv1a32_utf16_fields": "4e37ec83"
+    },
+    {
+      "id": "LB-21",
+      "fnv1a32_utf16_fields": "b03a18b5"
+    },
+    {
+      "id": "LB-22",
+      "fnv1a32_utf16_fields": "dcd67df6"
+    },
+    {
+      "id": "LB-23",
+      "fnv1a32_utf16_fields": "f0d05746"
+    },
+    {
+      "id": "LB-24",
+      "fnv1a32_utf16_fields": "49e251c9"
+    },
+    {
+      "id": "LB-25",
+      "fnv1a32_utf16_fields": "903e20c3"
+    },
+    {
+      "id": "LB-26",
+      "fnv1a32_utf16_fields": "a253c590"
+    },
+    {
+      "id": "LB-27",
+      "fnv1a32_utf16_fields": "bf8b78e8"
+    },
+    {
+      "id": "LB-28",
+      "fnv1a32_utf16_fields": "81e6317b"
+    },
+    {
+      "id": "LB-29",
+      "fnv1a32_utf16_fields": "95777948"
+    },
+    {
+      "id": "LB-30",
+      "fnv1a32_utf16_fields": "c949a922"
+    }
+  ]
+}
