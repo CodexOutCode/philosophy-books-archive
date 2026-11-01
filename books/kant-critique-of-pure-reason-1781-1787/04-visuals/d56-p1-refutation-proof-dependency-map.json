@@ -1,0 +1,484 @@
+{
+  "schema_version": "0.1",
+  "status": "PARTIAL_D56_PRIMARY_TRANSCRIPTION_AND_COMPETING_INTERPRETATIONS_NOT_FACSIMILE_OR_BLIND_REVIEWED",
+  "note": "D56 local graph is separate from the D8 master graph and D55 local graph. Primary B lines verified on Korpora transcription, no B224/B278–279 historic interior facsimiles visually inspected. Bennett/Guyer only Cambridge chapter summary, Jędrczak 2026 Cambridge open-access full HTML, Watt 2017 accepted manuscript full text from D55. Relationships are author-side argumentative reconstructions, not external review.",
+  "nodes": [
+    {
+      "id": "P-D56-01",
+      "kind": "PREMISE",
+      "label": "T: determinate empirical self-consciousness in time",
+      "version": "B1787",
+      "anchors": [
+        "B275–276"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "T",
+      "rationale": "2026-11-01 D56, B 1787 Korpora transcript verified, historical B page images pending; competing interpretations read at their declared evidence grade.",
+      "source_refs": [
+        "KCPR-093"
+      ],
+      "revision_trigger": "D57 original B-print image and independent premise-by-premise audit."
+    },
+    {
+      "id": "P-D56-02",
+      "kind": "PREMISE",
+      "label": "R: time determination requires something persistent in perception",
+      "version": "B1787",
+      "anchors": [
+        "B224–225",
+        "B275"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "T",
+      "rationale": "2026-11-01 D56, B 1787 Korpora transcript verified, historical B page images pending; competing interpretations read at their declared evidence grade.",
+      "source_refs": [
+        "KCPR-093"
+      ],
+      "revision_trigger": "D57 original B-print image and independent premise-by-premise audit."
+    },
+    {
+      "id": "P-D56-03",
+      "kind": "PREMISE",
+      "label": "N: no merely inner candidate can satisfy the required persistence",
+      "version": "B1787",
+      "anchors": [
+        "B275",
+        "B278 note 2"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "T",
+      "rationale": "2026-11-01 D56, B 1787 Korpora transcript verified, historical B page images pending; competing interpretations read at their declared evidence grade.",
+      "source_refs": [
+        "KCPR-093"
+      ],
+      "revision_trigger": "D57 original B-print image and independent premise-by-premise audit."
+    },
+    {
+      "id": "C-D56-01",
+      "kind": "CONCLUSION",
+      "label": "E: actual things in space outside me are perceived",
+      "version": "B1787",
+      "anchors": [
+        "B275–276"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "T",
+      "rationale": "2026-11-01 D56, B 1787 Korpora transcript verified, historical B page images pending; competing interpretations read at their declared evidence grade.",
+      "source_refs": [
+        "KCPR-093"
+      ],
+      "revision_trigger": "D57 original B-print image and independent premise-by-premise audit."
+    },
+    {
+      "id": "Q-D56-01",
+      "kind": "OPEN_QUESTION",
+      "label": "Is P1 a neutral time-condition or already about objective appearances?",
+      "version": "researcher",
+      "anchors": [
+        "B224–225",
+        "B275"
+      ],
+      "status": "open",
+      "evidence_type": "I",
+      "rationale": "2026-11-01 D56, B 1787 Korpora transcript verified, historical B page images pending; competing interpretations read at their declared evidence grade.",
+      "source_refs": [
+        "KCPR-093",
+        "KCPR-119",
+        "KCPR-120"
+      ],
+      "revision_trigger": "D57 original B-print image and independent premise-by-premise audit."
+    },
+    {
+      "id": "Q-D56-02",
+      "kind": "OPEN_QUESTION",
+      "label": "Does B275 exhaust all eligible inner persistent anchors?",
+      "version": "researcher",
+      "anchors": [
+        "B275",
+        "B278 note 2"
+      ],
+      "status": "open",
+      "evidence_type": "I",
+      "rationale": "2026-11-01 D56, B 1787 Korpora transcript verified, historical B page images pending; competing interpretations read at their declared evidence grade.",
+      "source_refs": [
+        "KCPR-093"
+      ],
+      "revision_trigger": "D57 original B-print image and independent premise-by-premise audit."
+    },
+    {
+      "id": "O-D56-01",
+      "kind": "OBJECTION",
+      "label": "Bennett: the First Analogy cannot serve as an inner/outer-neutral premise without prior object-domain commitments",
+      "version": "secondary",
+      "anchors": [
+        "Bennett Cambridge chapter 14 preview"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "I",
+      "rationale": "2026-11-01 D56, B 1787 Korpora transcript verified, historical B page images pending; competing interpretations read at their declared evidence grade.",
+      "source_refs": [
+        "KCPR-119"
+      ],
+      "revision_trigger": "D57 original B-print image and independent premise-by-premise audit."
+    },
+    {
+      "id": "O-D56-02",
+      "kind": "OBJECTION",
+      "label": "Guyer: First Analogy presents multiple conflated argument styles",
+      "version": "secondary",
+      "anchors": [
+        "Guyer Cambridge chapter 9 preview"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "I",
+      "rationale": "2026-11-01 D56, B 1787 Korpora transcript verified, historical B page images pending; competing interpretations read at their declared evidence grade.",
+      "source_refs": [
+        "KCPR-120"
+      ],
+      "revision_trigger": "D57 original B-print image and independent premise-by-premise audit."
+    },
+    {
+      "id": "I-D56-01",
+      "kind": "INTERPRETATION",
+      "label": "Jędrczak 2026: strict implication versus presupposition and their distinct anti-sceptical strengths",
+      "version": "secondary",
+      "anchors": [
+        "Jędrczak 2026 Cambridge OA §3"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "I",
+      "rationale": "2026-11-01 D56, B 1787 Korpora transcript verified, historical B page images pending; competing interpretations read at their declared evidence grade.",
+      "source_refs": [
+        "KCPR-118"
+      ],
+      "revision_trigger": "D57 original B-print image and independent premise-by-premise audit."
+    },
+    {
+      "id": "I-D56-02",
+      "kind": "INTERPRETATION",
+      "label": "Watt 2017: B274 challenges indirect-existence rules, not the Analogies as such",
+      "version": "secondary",
+      "anchors": [
+        "Watt 2017 full accepted manuscript"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "I",
+      "rationale": "2026-11-01 D56, B 1787 Korpora transcript verified, historical B page images pending; competing interpretations read at their declared evidence grade.",
+      "source_refs": [
+        "KCPR-111"
+      ],
+      "revision_trigger": "D57 original B-print image and independent premise-by-premise audit."
+    },
+    {
+      "id": "C-D56-02",
+      "kind": "COUNTEREXAMPLE",
+      "label": "CM56-MODAL: □(T→E) and actual T entail E, not □E by themselves",
+      "version": "researcher",
+      "anchors": [
+        "D56 §4"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "C",
+      "rationale": "2026-11-01 D56, B 1787 Korpora transcript verified, historical B page images pending; competing interpretations read at their declared evidence grade.",
+      "source_refs": [
+        "KCPR-118"
+      ],
+      "revision_trigger": "D57 original B-print image and independent premise-by-premise audit."
+    },
+    {
+      "id": "C-D56-03",
+      "kind": "COUNTEREXAMPLE",
+      "label": "CM56-DREAM: external historical content origin does not entail current token-object reality",
+      "version": "researcher",
+      "anchors": [
+        "B278–279 note 3"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "C",
+      "rationale": "2026-11-01 D56, B 1787 Korpora transcript verified, historical B page images pending; competing interpretations read at their declared evidence grade.",
+      "source_refs": [
+        "KCPR-093",
+        "KCPR-116"
+      ],
+      "revision_trigger": "D57 original B-print image and independent premise-by-premise audit."
+    },
+    {
+      "id": "Q-D56-03",
+      "kind": "OPEN_QUESTION",
+      "label": "Derivational and justificatory dependence between P1 and external actuality must be separated",
+      "version": "researcher",
+      "anchors": [
+        "D56 §2"
+      ],
+      "status": "open",
+      "evidence_type": "I",
+      "rationale": "2026-11-01 D56, B 1787 Korpora transcript verified, historical B page images pending; competing interpretations read at their declared evidence grade.",
+      "source_refs": [
+        "KCPR-093",
+        "KCPR-111"
+      ],
+      "revision_trigger": "D57 original B-print image and independent premise-by-premise audit."
+    },
+    {
+      "id": "S-D56-01",
+      "kind": "SOURCE",
+      "label": "1787 B source: scholarly transcript; target historic interior images not viewed",
+      "version": "B1787",
+      "anchors": [
+        "Korpora B224/B275/B278",
+        "IA bub_gb_qZEPAAAAQAAJ"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "E",
+      "rationale": "2026-11-01 D56, B 1787 Korpora transcript verified, historical B page images pending; competing interpretations read at their declared evidence grade.",
+      "source_refs": [
+        "KCPR-093",
+        "KCPR-112",
+        "KCPR-113"
+      ],
+      "revision_trigger": "D57 original B-print image and independent premise-by-premise audit."
+    }
+  ],
+  "edges": [
+    {
+      "id": "I-D56-E01",
+      "from": "S-D56-01",
+      "to": "P-D56-01",
+      "relation": "ANCHORED_IN",
+      "status": "open",
+      "version_scope": "B1787_primary_transcription+secondary_access_graded+researcher_models",
+      "anchor": "B224–225/B275–279; D56 §2–4",
+      "warrant": "B275 empirical time consciousness",
+      "alternatives": [
+        "Dependency is assumed independent without proof",
+        "Application edges are mistaken for justificatory prerequisites"
+      ],
+      "revision_trigger": "D57 causal and noncausal premise audit with primary image verification."
+    },
+    {
+      "id": "I-D56-E02",
+      "from": "S-D56-01",
+      "to": "P-D56-02",
+      "relation": "ANCHORED_IN",
+      "status": "open",
+      "version_scope": "B1787_primary_transcription+secondary_access_graded+researcher_models",
+      "anchor": "B224–225/B275–279; D56 §2–4",
+      "warrant": "B224–225 persistence requirement",
+      "alternatives": [
+        "Dependency is assumed independent without proof",
+        "Application edges are mistaken for justificatory prerequisites"
+      ],
+      "revision_trigger": "D57 causal and noncausal premise audit with primary image verification."
+    },
+    {
+      "id": "I-D56-E03",
+      "from": "S-D56-01",
+      "to": "P-D56-03",
+      "relation": "ANCHORED_IN",
+      "status": "open",
+      "version_scope": "B1787_primary_transcription+secondary_access_graded+researcher_models",
+      "anchor": "B224–225/B275–279; D56 §2–4",
+      "warrant": "B275 inner exclusion",
+      "alternatives": [
+        "Dependency is assumed independent without proof",
+        "Application edges are mistaken for justificatory prerequisites"
+      ],
+      "revision_trigger": "D57 causal and noncausal premise audit with primary image verification."
+    },
+    {
+      "id": "I-D56-E04",
+      "from": "P-D56-01",
+      "to": "P-D56-02",
+      "relation": "REQUIRES",
+      "status": "open",
+      "version_scope": "B1787_primary_transcription+secondary_access_graded+researcher_models",
+      "anchor": "B224–225/B275–279; D56 §2–4",
+      "warrant": "Kant's Refutation starts from time-determined inner experience and requires persistent reference",
+      "alternatives": [
+        "Dependency is assumed independent without proof",
+        "Application edges are mistaken for justificatory prerequisites"
+      ],
+      "revision_trigger": "D57 causal and noncausal premise audit with primary image verification."
+    },
+    {
+      "id": "I-D56-E05",
+      "from": "P-D56-02",
+      "to": "P-D56-03",
+      "relation": "REQUIRES",
+      "status": "open",
+      "version_scope": "B1787_primary_transcription+secondary_access_graded+researcher_models",
+      "anchor": "B224–225/B275–279; D56 §2–4",
+      "warrant": "The move to actual outer objects needs more than persistence; it needs exhaustive exclusion of inner candidates",
+      "alternatives": [
+        "Dependency is assumed independent without proof",
+        "Application edges are mistaken for justificatory prerequisites"
+      ],
+      "revision_trigger": "D57 causal and noncausal premise audit with primary image verification."
+    },
+    {
+      "id": "I-D56-E06",
+      "from": "P-D56-03",
+      "to": "C-D56-01",
+      "relation": "SUPPORTS",
+      "status": "open",
+      "version_scope": "B1787_primary_transcription+secondary_access_graded+researcher_models",
+      "anchor": "B224–225/B275–279; D56 §2–4",
+      "warrant": "Kant concludes actual outer existence once inner reference is ruled out",
+      "alternatives": [
+        "Dependency is assumed independent without proof",
+        "Application edges are mistaken for justificatory prerequisites"
+      ],
+      "revision_trigger": "D57 causal and noncausal premise audit with primary image verification."
+    },
+    {
+      "id": "I-D56-E07",
+      "from": "Q-D56-01",
+      "to": "P-D56-02",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B1787_primary_transcription+secondary_access_graded+researcher_models",
+      "anchor": "B224–225/B275–279; D56 §2–4",
+      "warrant": "First Analogy text already discusses appearances and objects of perception",
+      "alternatives": [
+        "Dependency is assumed independent without proof",
+        "Application edges are mistaken for justificatory prerequisites"
+      ],
+      "revision_trigger": "D57 causal and noncausal premise audit with primary image verification."
+    },
+    {
+      "id": "I-D56-E08",
+      "from": "O-D56-01",
+      "to": "Q-D56-01",
+      "relation": "SUPPORTS",
+      "status": "open",
+      "version_scope": "B1787_primary_transcription+secondary_access_graded+researcher_models",
+      "anchor": "B224–225/B275–279; D56 §2–4",
+      "warrant": "Bennett Cambridge preview motivates the neutrality objection",
+      "alternatives": [
+        "Dependency is assumed independent without proof",
+        "Application edges are mistaken for justificatory prerequisites"
+      ],
+      "revision_trigger": "D57 causal and noncausal premise audit with primary image verification."
+    },
+    {
+      "id": "I-D56-E09",
+      "from": "O-D56-02",
+      "to": "Q-D56-01",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B1787_primary_transcription+secondary_access_graded+researcher_models",
+      "anchor": "B224–225/B275–279; D56 §2–4",
+      "warrant": "Guyer overview indicates multiple proof structures",
+      "alternatives": [
+        "Dependency is assumed independent without proof",
+        "Application edges are mistaken for justificatory prerequisites"
+      ],
+      "revision_trigger": "D57 causal and noncausal premise audit with primary image verification."
+    },
+    {
+      "id": "I-D56-E10",
+      "from": "Q-D56-02",
+      "to": "P-D56-03",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B1787_primary_transcription+secondary_access_graded+researcher_models",
+      "anchor": "B224–225/B275–279; D56 §2–4",
+      "warrant": "Exhaustiveness is not automatically established by the rejection of the pure I",
+      "alternatives": [
+        "Dependency is assumed independent without proof",
+        "Application edges are mistaken for justificatory prerequisites"
+      ],
+      "revision_trigger": "D57 causal and noncausal premise audit with primary image verification."
+    },
+    {
+      "id": "I-D56-E11",
+      "from": "I-D56-01",
+      "to": "Q-D56-03",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B1787_primary_transcription+secondary_access_graded+researcher_models",
+      "anchor": "B224–225/B275–279; D56 §2–4",
+      "warrant": "Interpretive force differs for strict implication and presupposition",
+      "alternatives": [
+        "Dependency is assumed independent without proof",
+        "Application edges are mistaken for justificatory prerequisites"
+      ],
+      "revision_trigger": "D57 causal and noncausal premise audit with primary image verification."
+    },
+    {
+      "id": "I-D56-E12",
+      "from": "I-D56-02",
+      "to": "Q-D56-03",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B1787_primary_transcription+secondary_access_graded+researcher_models",
+      "anchor": "B224–225/B275–279; D56 §2–4",
+      "warrant": "Watt's reading blocks one circular gloss without proving every antecedent independently",
+      "alternatives": [
+        "Dependency is assumed independent without proof",
+        "Application edges are mistaken for justificatory prerequisites"
+      ],
+      "revision_trigger": "D57 causal and noncausal premise audit with primary image verification."
+    },
+    {
+      "id": "I-D56-E13",
+      "from": "C-D56-02",
+      "to": "I-D56-01",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B1787_primary_transcription+secondary_access_graded+researcher_models",
+      "anchor": "B224–225/B275–279; D56 §2–4",
+      "warrant": "Necessary conditional does not alone prove necessary consequent",
+      "alternatives": [
+        "Dependency is assumed independent without proof",
+        "Application edges are mistaken for justificatory prerequisites"
+      ],
+      "revision_trigger": "D57 causal and noncausal premise audit with primary image verification."
+    },
+    {
+      "id": "I-D56-E14",
+      "from": "C-D56-03",
+      "to": "C-D56-01",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B1787_primary_transcription+secondary_access_graded+researcher_models",
+      "anchor": "B224–225/B275–279; D56 §2–4",
+      "warrant": "The general actual outer world does not certify each particular dream object's actuality",
+      "alternatives": [
+        "Dependency is assumed independent without proof",
+        "Application edges are mistaken for justificatory prerequisites"
+      ],
+      "revision_trigger": "D57 causal and noncausal premise audit with primary image verification."
+    },
+    {
+      "id": "I-D56-E15",
+      "from": "Q-D56-03",
+      "to": "C-D56-01",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B1787_primary_transcription+secondary_access_graded+researcher_models",
+      "anchor": "B224–225/B275–279; D56 §2–4",
+      "warrant": "Unresolved P1 proof-dependency affects whether the external existence conclusion is independently justified",
+      "alternatives": [
+        "Dependency is assumed independent without proof",
+        "Application edges are mistaken for justificatory prerequisites"
+      ],
+      "revision_trigger": "D57 causal and noncausal premise audit with primary image verification."
+    },
+    {
+      "id": "I-D56-E16",
+      "from": "P-D56-02",
+      "to": "Q-D56-03",
+      "relation": "DEPENDS_ON",
+      "status": "open",
+      "version_scope": "B1787_primary_transcription+secondary_access_graded+researcher_models",
+      "anchor": "B224–225/B275–279; D56 §2–4",
+      "warrant": "The necessity of persistent reference is textually asserted, but its prior objective-domain assumptions remain contested",
+      "alternatives": [
+        "Dependency is assumed independent without proof",
+        "Application edges are mistaken for justificatory prerequisites"
+      ],
+      "revision_trigger": "D57 causal and noncausal premise audit with primary image verification."
+    }
+  ]
+}
