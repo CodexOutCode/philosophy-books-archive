@@ -18,6 +18,7 @@ LATIN = re.compile(r"[A-Za-zÀ-ÿ0-9]+(?:[-’'][A-Za-zÀ-ÿ0-9]+)*")
 FONT_SIZE = 12
 LEADING = 22
 COLUMN = 208
+CJK_FONT = 'STSong-Light'  # configurable only for explicit embedded-font PDF proofs
 
 def font_runs(text):
     """Track CJK vs Latin script exactly; no unrecorded font fallback."""
@@ -25,11 +26,11 @@ def font_runs(text):
     at = 0
     for match in LATIN.finditer(text):
         if match.start() > at:
-            result.append(('STSong-Light', text[at:match.start()]))
+            result.append((CJK_FONT, text[at:match.start()]))
         result.append(('DejaVuSans-G', match.group()))
         at = match.end()
     if at < len(text):
-        result.append(('STSong-Light', text[at:]))
+        result.append((CJK_FONT, text[at:]))
     return result
 
 def width(text):
