@@ -131,3 +131,12 @@ A 版扫描图像检查与 B 版学术转录核读是两种不同证据。任何
 ### D8 的判断边界
 
 文本层面可以确认康德声称 §26 补足 §21 的任务；哲学层面仍须独立审查从纯粹直观形式到范畴客观有效性的推论是否充分、是否有循环风险。SEP 来源用于定位争论，不替代原文或代表性论文。
+
+  
+## 2026-11-01｜D55 Internet Archive 1787 B版扫描与 OCR 路径
+
+- 新增 KCPR-112：Internet Archive `bub_gb_qZEPAAAAQAAJ`，记录为 Riga 1787 第二版，印刷页数为前置罗马数字页加 884 页，整本数字扫描可检索。
+- 新增 KCPR-113：扫描派生 DjVu OCR，已定位 B224、B266、B272–280。它是自动 Fraktur OCR，不是外交式转录。
+- B224 的 Quantum、B272–273 的实际知觉/间接对象、B278–279 注3及 B279–280 第三公设均可在 OCR 中定位，并与 Korpora B版德文转录交叉核对。
+- **视觉状态不变**：B224/B278–279 原印页图尚未实际显示并目视；不得将整本扫描记录、OCR 页标或 B版标题页图算作正文页图验收。
+- 直接入口：[扫描记录](https://archive.org/details/bub_gb_qZEPAAAAQAAJ)；[扫描派生 OCR](https://archive.org/stream/bub_gb_qZEPAAAAQAAJ/bub_gb_qZEPAAAAQAAJ_djvu.txt)。
