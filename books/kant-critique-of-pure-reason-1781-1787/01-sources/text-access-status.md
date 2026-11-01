@@ -140,3 +140,11 @@ A 版扫描图像检查与 B 版学术转录核读是两种不同证据。任何
 - B224 的 Quantum、B272–273 的实际知觉/间接对象、B278–279 注3及 B279–280 第三公设均可在 OCR 中定位，并与 Korpora B版德文转录交叉核对。
 - **视觉状态不变**：B224/B278–279 原印页图尚未实际显示并目视；不得将整本扫描记录、OCR 页标或 B版标题页图算作正文页图验收。
 - 直接入口：[扫描记录](https://archive.org/details/bub_gb_qZEPAAAAQAAJ)；[扫描派生 OCR](https://archive.org/stream/bub_gb_qZEPAAAAQAAJ/bub_gb_qZEPAAAAQAAJ_djvu.txt)。
+
+  
+## 2026-11-01｜D55 Heidemann 与 Chignell 2011 全文
+
+- KCPR-116：Heidemann 2023《Material Dependence and Kant’s Refutation of Idealism》，Springer Topoi 开放获取版本记录，已全文阅读；主张内感官内容对外感官材料的依赖，并将其与 mental content externalism 联系。
+- KCPR-117：Chignell 2011《Causal Refutations of Idealism Revisited》，ResearchGate 作者上传全文，已阅读；对 Dicker 2011 的 re-encounterability 和 correlation principle 作回应。
+- KCPR-110 Dicker 2011 本文仍只有出版社摘要；Chignell 2011 是对该回复的间接报告与反驳，不得登记为直接读过 Dicker 全文。
+- 新增 G55-M：内感官内容的材料依赖。它强化外感官材料来源的论证，但不能直接等同于 G55-P 的当前对象真实性判定。
