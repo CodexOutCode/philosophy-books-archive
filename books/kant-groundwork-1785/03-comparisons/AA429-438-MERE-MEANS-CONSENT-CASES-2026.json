@@ -1,0 +1,134 @@
+{
+  "schema_version": "0.1",
+  "date": "2026-11-02",
+  "status": "interpretation_pressure_test_not_independent_validation",
+  "work": "Kant GMS AA4:429–430, 437–438",
+  "interpretations": [
+    "Kleingeld 2024 agent-focused actual-consent",
+    "possible-consent / possible-rational-consent criticism, discussed but not adopted"
+  ],
+  "evidence": [
+    "https://korpora.org/kant/aa04/429.html",
+    "https://korpora.org/kant/aa04/430.html",
+    "https://korpora.org/kant/aa04/438.html",
+    "https://link.springer.com/article/10.1007/s42048-024-00181-6"
+  ],
+  "predicates": {
+    "U": "agent uses another in practical reasoning as means to own end",
+    "M": "agent makes use conditional as a matter of moral principle on the other's genuine consent",
+    "A": "valid actual consent is in fact present",
+    "B": "agent reasonably believes consent obtained after due care",
+    "N": "agent culpably fails to check or pressures the other",
+    "MM": "merely-as-means under Kleingeld interpretation; NOT directly Kant textual verdict",
+    "P": "whole action morally permitted; distinct from not-MM",
+    "H": "positive duty to promote another's permissible ends"
+  },
+  "cases": [
+    {
+      "id": "F_PROMISE",
+      "origin": "Kant AA4:429.29–430.09",
+      "scenario": "Deceptive promise to borrow money where creditor cannot endorse the borrower's real end",
+      "readings": {
+        "Kant": "mere-means violation offered by author",
+        "Kleingeld": "agent acts without genuine consent as moral constraint",
+        "P": "not_permitted"
+      },
+      "why": "false content and instrumental deceit; not proof consent alone is supreme moral law"
+    },
+    {
+      "id": "TWIN_RESEARCHER",
+      "origin": "Kleingeld 2024 §4",
+      "scenario": "Researcher takes due care, sincerely believes subject consented, but an identical twin perpetrated deception",
+      "readings": {
+        "Kleingeld": "not merely means under her agent-focused view despite A=false",
+        "external_consent_fact": "absent",
+        "P": "whole permission requires further norms"
+      },
+      "why": "agent-responsibility and factual assent must be kept in distinct fields"
+    },
+    {
+      "id": "NEGLIGENT_CONSENT",
+      "origin": "Kleingeld 2024 §4",
+      "scenario": "Agent claims assent but ignores material signs of disagreement or has culpably induced a 'yes'",
+      "readings": {
+        "Kleingeld": "merely means despite agent's professed belief",
+        "A": "potentially invalid",
+        "P": "not automatically permitted"
+      },
+      "why": "mere subjective belief does not excuse avoidable or coercive misperception"
+    },
+    {
+      "id": "CONSENT_TO_WRONG",
+      "origin": "Kleingeld 2024 §5",
+      "scenario": "Subject genuinely agrees to harmful project that other independent moral duties prohibit",
+      "readings": {
+        "Kleingeld": "not-mere-means alone insufficient to license project",
+        "P": "not_permitted_if_independent_duty_violated"
+      },
+      "why": "NOT_MM does not imply P; actual assent does not override other duties"
+    },
+    {
+      "id": "CPR_VS_GLORY",
+      "origin": "Kleingeld 2024 §7",
+      "scenario": "Person gives emergency rescue to unconscious stranger; countercase uses rescue to make publicity image for hero status",
+      "readings": {
+        "Kleingeld": "presumptive consent to lifesaving CPR defeasible; not blanket consent to hero's personal project",
+        "P": "rescue in accord with duty can coexist with separately wrongful use"
+      },
+      "why": "external action, adopted end, and presumption of consent to that particular use cannot be merged"
+    },
+    {
+      "id": "BENEFICENCE",
+      "origin": "Kant AA4:430.18–27",
+      "scenario": "Agent refrains from deceit and coercion but intentionally never supports others' permissible purposes",
+      "readings": {
+        "Kant": "only negative not positive conformity with humanity formula",
+        "Kleingeld": "not-MM does not satisfy distinct imperfect duties",
+        "H": "unfulfilled_in_Kant_example"
+      },
+      "why": "negative restriction vs positive promotion are different test branches"
+    }
+  ],
+  "inferential_gates": [
+    {
+      "id": "G_APP",
+      "question": "Is action-level use U identified from practical reasoning, not merely causal contact?",
+      "status": "apply_case_by_case"
+    },
+    {
+      "id": "G_LIMIT",
+      "question": "Is M moral-principled and is belief B reasonable / omission N culpable?",
+      "status": "apply_case_by_case"
+    },
+    {
+      "id": "G_ACTUAL",
+      "question": "Has factual A been separated from B, legal form, and rational-possible endorsement?",
+      "status": "apply_case_by_case"
+    },
+    {
+      "id": "G_PERM",
+      "question": "Are other restrictions and positive duty H considered before concluding entire action P?",
+      "status": "requires_separate_duties"
+    },
+    {
+      "id": "G_FOUNDATION",
+      "question": "Can the normative standing of each rational agent as end be justified noncircularly from autonomy, rather than assumed by the consent procedure?",
+      "status": "OPEN_independent_philosophy_0_of_7"
+    }
+  ],
+  "forbidden": [
+    "NOT_MM⇒P",
+    "A⇒P",
+    "A_FALSE⇒MM_IN_ALL_EXCUSED_DECEPTION_CASES",
+    "BELIEF_OF_A_TRUE⇒NOT_MM_WITHOUT_DUE_CARE",
+    "NOT_MM⇒H_COMPLETE",
+    "CASE_SUCCESS⇒MORAL_FOUNDATION_PROVEN"
+  ],
+  "source_quality": "AA 1903 HTML digital, third party 2024 full publisher HTML; no original 1785/1786 page images examined",
+  "review": {
+    "original_print_A1_D3_added": 0,
+    "original_print_A2_D3_added": 0,
+    "independent_philosophy_passes_added": 0,
+    "GitHub_Actions_CI": "not_run"
+  }
+}

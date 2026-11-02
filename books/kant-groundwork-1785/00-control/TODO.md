@@ -1,5 +1,9 @@
 # 唯一长期 TODO｜《道德形而上学奠基》
 
+## 2026-11-02 断点续连｜Kleingeld2024回复批评者：同意三层／六案双门审查
+
+本轮真正核读Kleingeld [2024开放回复全文§2–8](https://link.springer.com/article/10.1007/s42048-024-00181-6)，不是重复2020论文：补强“行动者准则将实际同意作为道德条件”“无过错合理误认与可归责疏忽分离”“未仅作手段≠整体获许可”“消极限制≠AA430积极帮助义务”。已直接更新[AA429–430译注](../02-annotations/SECOND-SECTION-AA427-430-HUMANITY-END-IN-ITSELF-POSULATE-2026.md)及[AA437–438译注](../02-annotations/AA437-439-GOOD-WILL-TO-KINGDOM-AUTONOMY-DUTY-VERSIONED-2026.md)，新增[六个有来源案例与竞争学说审计](../05-audit/AA429-438-CONSENT-2024-REPLY-CASE-GATES-2026.md)、[可解析案例矩阵](../03-comparisons/AA429-438-MERE-MEANS-CONSENT-CASES-2026.json)，并同步原有[AA429↔448↔453推理JSON](../03-comparisons/AA429-448-453-UNIVERSALITY-BRIDGE-2026.json)。Korsgaard1996、Kerstein2002本轮**只读出版社章节摘要**，不得假称读完整专著。1785 BSB原印IIIF manifest尝试报错，1786 Paderborn第2部分PDF~19MB网页体积过大，canvas未取可目视页；**主V A1D3=0/9，A2D3=8/9，独审0/7不变**。下一实际门：让独立读者评估同意理论适用外延 vs 普遍立法到他者目的的非循环正当性两门，或利用真正能打开单页影像的浏览器核作者原印。PR38 Draft、禁止Actions/CI。
+
 ## 2026-11-01 1785/1786 p84 `aller`与AA`allen`版别隔离及AA438立法者视角
 
 已直接更新[AA437–439译文与版别候选](../02-annotations/AA437-439-GOOD-WILL-TO-KINGDOM-AUTONOMY-DUTY-VERSIONED-2026.md)：AA438.30–31的`allen`为后期AA与格读法，但1785和1786作者两版p84.13据Orr#119**均为`aller`属格**，属于后期修订而非作者1786改字；新增[邻接异文X-438-ALLER-ALLEN](../01-sources/ADJACENT-SECOND-SECTION-EDITION-LOCI-2026.json)和[专门学术/来源审计](../05-audit/AA438-ALLER-ALLEN-AND-COLEGISLATOR-STANDPOINT-2026.md)。AA438.13–16“站在每一其他理性立法者立场选准则”也已补进原译注、[论证模型](../03-comparisons/AA429-448-453-UNIVERSALITY-BRIDGE-2026.json)，不与经验同情或命令客观性已证成混淆。旧审计残留“普遍遵守**才可能**实现”与此前`R→E`矛盾，亦已修复。本轮已定位BSB1785、Paderborn1786书目与IIIF目录，但**未成功打开目标历史纸印图**：1785 D3主V0/9、1786 D3主V8/9、新X D3零、哲学独审0/7均不变。PR38继续Draft，禁Actions/CI；不要重复数字D1检索，可先取可目视的作者双版页图或组织真实独立审读。

@@ -12,7 +12,8 @@
     "AA4:438.29-439.03",
     "AA4:440.08-13",
     "AA4:438.08-16",
-    "AA4:438.30-31"
+    "AA4:438.30-31",
+    "AA4:429.29-430.09 (false promise and consent); AA4:430.18-27 (positive duty)"
   ],
   "source_level": "AA digital text checked here; earlier AA1903 facsimile checks are separate; no new A1/A2 D3 evidence",
   "claims": [
@@ -75,6 +76,12 @@
       "at": "AA4:438.13-16",
       "claim": "Choose maxims from one's standpoint and that of every other rational being considered as a legislator",
       "type": "explicit_text_author_reason_not_psychological_empathy"
+    },
+    {
+      "id": "NEGATIVE_VS_POSITIVE_HUMANITY",
+      "at": "AA4:429.29-430.27",
+      "claim": "Kant distinguishes not using others merely as means (strict duty) from contributing to others' ends/happiness (meritorious duty); nonviolation of former does not establish complete conformity with latter",
+      "type": "attested_text_distinction"
     }
   ],
   "bridge_obligations": [
@@ -128,6 +135,17 @@
       "to": "H_OBJECTIVE",
       "missing_if_not_secured": "Do NOT derive objective bindingness of Humanity Formula from society reaching or failing to reach realization. Text gives R implies E under counterfactual compliance, does not establish E implies R nor validity from actual realization.",
       "verdict": "INVALID_shortcut_blocked_independent_foundation_OPEN"
+    },
+    {
+      "id": "B_CONSENT_APPLICATION_VS_VALIDITY",
+      "from": [
+        "H_OBJECTIVE",
+        "H_LOCAL_REASON",
+        "NEGATIVE_VS_POSITIVE_HUMANITY"
+      ],
+      "to": "H_OBJECTIVE",
+      "missing_if_not_secured": "Consent theory (Kleingeld 2020 and 2024) specifies how to apply the mere-means constraint to an agent's maxim; application conditions and permission for an entire action are not identical, and consent cases cannot independently justify the highest normative premise. Self-edge is only a consistency guard, not a proof of moral validity.",
+      "verdict": "CONSISTENCY_GATE_NOT_DERIVATION; objective_justification_OPEN"
     }
   ],
   "countermodels": [
@@ -193,7 +211,11 @@
     "WENN_R_DANN_E_TRANSLATED_AS_ONLY_IF_R_THEN_E",
     "REALIZATION_IF_COMPLIANCE_IMPLIES_NORMATIVE_VALIDITY_INDEPENDENTLY_PROVEN",
     "A1_AND_A2_ALLER_CONTRAST_WRONGLY_REPORTED_AS_1786_ALLEN",
-    "ALLE_VERNUNFTIGE_WESEN_GRAMMATICAL_SCOPE_CHANGE_IMPUGNS_THEORY_WITHOUT_ARGUMENT"
+    "ALLE_VERNUNFTIGE_WESEN_GRAMMATICAL_SCOPE_CHANGE_IMPUGNS_THEORY_WITHOUT_ARGUMENT",
+    "ACTUAL_CONSENT_EXISTS_IMPLIES_ENTIRE_ACTION_PERMITTED",
+    "NOT_MERE_MEANS_IMPLIES_POSITIVE_BENEFICENCE_DUTIES_DISCHARGED",
+    "UNAVOIDABLY_CANNOT_CONSENT_PHRASE_PROVES_ACTUAL_OR_POSSIBLE_CONSENT_READING_EXCLUSIVELY",
+    "AGENT_FOCUSED_CONSENT_THEORY_2024_IS_ALREADY_KANT_1785_LITERAL_THESIS"
   ],
   "review": {
     "independent_philosophy_review": "0/7 unchanged",
@@ -203,7 +225,7 @@
     "draft": true,
     "CI_disabled": true
   },
-  "followup": "New AA438 print p84.13 ALLER/ALLEN editor-vs-author guard and distinct co-legislator standpoint; obtain readable 1785/1786 p80/p84 originals (D3 absent), then ask external reviewer to adjudicate normative transition in AA437–438",
+  "followup": "Independent substantive challenge: compare Kleingeld 2024 actual consent agent-maxim interpretation, Blöser/Sensen possible consent alternatives, and AA429–430 false-promise/positive-duty cases against AA437–438 universal norm bridge; A1/A2 original pages p80/p84 remain image-unverified.",
   "formula_unity_436_438_2026": {
     "text_436_08_10": "deren die eine die anderen zwei von selbst in sich vereinigt",
     "literal_scope": "ONE of the three contains the other two; not EACH of the three",
@@ -263,5 +285,21 @@
     "original_A1_A2_image_checked": false,
     "related_registry": "01-sources/ADJACENT-SECOND-SECTION-EDITION-LOCI-2026.json",
     "semantic_boundary": "recipient in AA differs from belonging in original; neither reading by itself establishes rational beings' mutual respect or objective law justification"
+  },
+  "consent_2024_interpretation_pressure_test": {
+    "date": "2026-11-02",
+    "kind": "third_party_interpretation_not_external_review",
+    "scholar": "Pauline Kleingeld, Agents, Actions, and Mere Means: A Reply to Critics, Zeitschrift für Ethik und Moralphilosophie 7:165–181 (2024)",
+    "source": "https://link.springer.com/article/10.1007/s42048-024-00181-6",
+    "scope_read": "publisher open HTML §§2–8 especially §§4–5,7–8",
+    "audit": "books/kant-groundwork-1785/05-audit/AA429-438-CONSENT-2024-REPLY-CASE-GATES-2026.md",
+    "case_matrix": "books/kant-groundwork-1785/03-comparisons/AA429-438-MERE-MEANS-CONSENT-CASES-2026.json",
+    "three_levels": [
+      "agent's maxim with consent as moral limiting condition",
+      "particular person's factual or reasonably assessed actual consent",
+      "all-things-considered action permission + positive duties"
+    ],
+    "caveat": "An argued scholarly exegetical proposal does not establish Kantian prohibitions' normative foundation",
+    "philosophy_independent_passes_added": 0
   }
 }
