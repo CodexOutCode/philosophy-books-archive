@@ -1,0 +1,824 @@
+{
+  "schema_version": "0.1",
+  "status": "D65_AUTHOR_BOUNDED_COMPLETE_MASTER_REVIEW_REQUIRED",
+  "note": "Independent D65 local author-side graph, 20 nodes/24 edges, not rendered or merged with master D8. Form/sensory/object actuality kept distinct. No original 1787 B interior print image, no independent philosophical blind review, no Actions/CI.",
+  "nodes": [
+    {
+      "id": "S65-B34",
+      "kind": "TEXT_ANCHOR",
+      "label": "B33–34/AA III050 sensation as material effect of an object; pure forms abstracted from empirical matter",
+      "version": "B1787 AA III scholarly German text + Heidemann 2023 publisher OA",
+      "anchors": [
+        "AA III050–052",
+        "AA III070",
+        "AA III074–075",
+        "AA III120–123",
+        "AA III189",
+        "AA III192–193"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "T",
+      "rationale": "D65 source-graded stage closeout, no 1787 B original print body image or independent blind review.",
+      "source_refs": [
+        "KCPR-144"
+      ],
+      "revision_trigger": "Master agent to decide missing original facsimile and independent noncircularity review; no automatic D66."
+    },
+    {
+      "id": "S65-B37",
+      "kind": "TEXT_ANCHOR",
+      "label": "B37–38/AA III051–052 outer sense situates objects in space, inner sense inner states in time",
+      "version": "B1787 AA III scholarly German text + Heidemann 2023 publisher OA",
+      "anchors": [
+        "AA III050–052",
+        "AA III070",
+        "AA III074–075",
+        "AA III120–123",
+        "AA III189",
+        "AA III192–193"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "T",
+      "rationale": "D65 source-graded stage closeout, no 1787 B original print body image or independent blind review.",
+      "source_refs": [
+        "KCPR-144"
+      ],
+      "revision_trigger": "Master agent to decide missing original facsimile and independent noncircularity review; no automatic D66."
+    },
+    {
+      "id": "S65-B74",
+      "kind": "TEXT_ANCHOR",
+      "label": "B74/AA III074: empirical sensation presupposes actual presence of an object, unspecified as spatial token",
+      "version": "B1787 AA III scholarly German text + Heidemann 2023 publisher OA",
+      "anchors": [
+        "AA III050–052",
+        "AA III070",
+        "AA III074–075",
+        "AA III120–123",
+        "AA III189",
+        "AA III192–193"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "T",
+      "rationale": "D65 source-graded stage closeout, no 1787 B original print body image or independent blind review.",
+      "source_refs": [
+        "KCPR-145"
+      ],
+      "revision_trigger": "Master agent to decide missing original facsimile and independent noncircularity review; no automatic D66."
+    },
+    {
+      "id": "S65-B75",
+      "kind": "TEXT_ANCHOR",
+      "label": "B75/AA III075 finite human intuition is sensible reception, distinct from conceptual spontaneity",
+      "version": "B1787 AA III scholarly German text + Heidemann 2023 publisher OA",
+      "anchors": [
+        "AA III050–052",
+        "AA III070",
+        "AA III074–075",
+        "AA III120–123",
+        "AA III189",
+        "AA III192–193"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "T",
+      "rationale": "D65 source-graded stage closeout, no 1787 B original print body image or independent blind review.",
+      "source_refs": [
+        "KCPR-145"
+      ],
+      "revision_trigger": "Master agent to decide missing original facsimile and independent noncircularity review; no automatic D66."
+    },
+    {
+      "id": "S65-B67",
+      "kind": "TEXT_ANCHOR",
+      "label": "B67/AA III070 outer sensory representations form proper material of inner intuition",
+      "version": "B1787 AA III scholarly German text + Heidemann 2023 publisher OA",
+      "anchors": [
+        "AA III050–052",
+        "AA III070",
+        "AA III074–075",
+        "AA III120–123",
+        "AA III189",
+        "AA III192–193"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "T",
+      "rationale": "D65 source-graded stage closeout, no 1787 B original print body image or independent blind review.",
+      "source_refs": [
+        "KCPR-141"
+      ],
+      "revision_trigger": "Master agent to decide missing original facsimile and independent noncircularity review; no automatic D66."
+    },
+    {
+      "id": "S65-B156",
+      "kind": "TEXT_ANCHOR",
+      "label": "B156/AA III122 outer things' presented changes used in duration and position of inner perceptions",
+      "version": "B1787 AA III scholarly German text + Heidemann 2023 publisher OA",
+      "anchors": [
+        "AA III050–052",
+        "AA III070",
+        "AA III074–075",
+        "AA III120–123",
+        "AA III189",
+        "AA III192–193"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "T",
+      "rationale": "D65 source-graded stage closeout, no 1787 B original print body image or independent blind review.",
+      "source_refs": [
+        "KCPR-146"
+      ],
+      "revision_trigger": "Master agent to decide missing original facsimile and independent noncircularity review; no automatic D66."
+    },
+    {
+      "id": "S65-B157",
+      "kind": "TEXT_ANCHOR",
+      "label": "B157/AA III123 I am pure apperception not empirically determined temporal self-awareness",
+      "version": "B1787 AA III scholarly German text + Heidemann 2023 publisher OA",
+      "anchors": [
+        "AA III050–052",
+        "AA III070",
+        "AA III074–075",
+        "AA III120–123",
+        "AA III189",
+        "AA III192–193"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "T",
+      "rationale": "D65 source-graded stage closeout, no 1787 B original print body image or independent blind review.",
+      "source_refs": [
+        "KCPR-146"
+      ],
+      "revision_trigger": "Master agent to decide missing original facsimile and independent noncircularity review; no automatic D66."
+    },
+    {
+      "id": "S65-B272",
+      "kind": "TEXT_ANCHOR",
+      "label": "B272–273/AA III189 actual perception or analogies-linked perception required for real object existence",
+      "version": "B1787 AA III scholarly German text + Heidemann 2023 publisher OA",
+      "anchors": [
+        "AA III050–052",
+        "AA III070",
+        "AA III074–075",
+        "AA III120–123",
+        "AA III189",
+        "AA III192–193"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "T",
+      "rationale": "D65 source-graded stage closeout, no 1787 B original print body image or independent blind review.",
+      "source_refs": [
+        "KCPR-146"
+      ],
+      "revision_trigger": "Master agent to decide missing original facsimile and independent noncircularity review; no automatic D66."
+    },
+    {
+      "id": "S65-B279",
+      "kind": "TEXT_ANCHOR",
+      "label": "B279/AA III193 dream reproduces former outer perceptions; general exterior not every current token",
+      "version": "B1787 AA III scholarly German text + Heidemann 2023 publisher OA",
+      "anchors": [
+        "AA III050–052",
+        "AA III070",
+        "AA III074–075",
+        "AA III120–123",
+        "AA III189",
+        "AA III192–193"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "T",
+      "rationale": "D65 source-graded stage closeout, no 1787 B original print body image or independent blind review.",
+      "source_refs": [
+        "KCPR-146"
+      ],
+      "revision_trigger": "Master agent to decide missing original facsimile and independent noncircularity review; no automatic D66."
+    },
+    {
+      "id": "P65-GIVEN",
+      "kind": "PREMISE",
+      "label": "G65-GIVEN: discursive cognition needs singular sensible givenness beyond concepts",
+      "version": "B1787 AA III scholarly German text + Heidemann 2023 publisher OA",
+      "anchors": [
+        "AA III050–052",
+        "AA III070",
+        "AA III074–075",
+        "AA III120–123",
+        "AA III189",
+        "AA III192–193"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "I",
+      "rationale": "D65 source-graded stage closeout, no 1787 B original print body image or independent blind review.",
+      "source_refs": [
+        "KCPR-145",
+        "KCPR-108"
+      ],
+      "revision_trigger": "Master agent to decide missing original facsimile and independent noncircularity review; no automatic D66."
+    },
+    {
+      "id": "P65-FORM",
+      "kind": "PREMISE",
+      "label": "G65-SPATIAL: representations of external spatial objects require outer sense and space form",
+      "version": "B1787 AA III scholarly German text + Heidemann 2023 publisher OA",
+      "anchors": [
+        "AA III050–052",
+        "AA III070",
+        "AA III074–075",
+        "AA III120–123",
+        "AA III189",
+        "AA III192–193"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "I",
+      "rationale": "D65 source-graded stage closeout, no 1787 B original print body image or independent blind review.",
+      "source_refs": [
+        "KCPR-144"
+      ],
+      "revision_trigger": "Master agent to decide missing original facsimile and independent noncircularity review; no automatic D66."
+    },
+    {
+      "id": "P65-SPECIAL",
+      "kind": "PREMISE",
+      "label": "G65-MATERIAL-SPECIAL: objectively determined empirical inner time allegedly requires specially outer materials",
+      "version": "B1787 AA III scholarly German text + Heidemann 2023 publisher OA",
+      "anchors": [
+        "AA III050–052",
+        "AA III070",
+        "AA III074–075",
+        "AA III120–123",
+        "AA III189",
+        "AA III192–193"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "I",
+      "rationale": "D65 source-graded stage closeout, no 1787 B original print body image or independent blind review.",
+      "source_refs": [
+        "KCPR-141",
+        "KCPR-146",
+        "KCPR-108"
+      ],
+      "revision_trigger": "Master agent to decide missing original facsimile and independent noncircularity review; no automatic D66."
+    },
+    {
+      "id": "P65-ACTUAL",
+      "kind": "PREMISE",
+      "label": "G65-ACTUAL: outer experience in general actually real; B275 Kantian antiskeptical aim",
+      "version": "B1787 AA III scholarly German text + Heidemann 2023 publisher OA",
+      "anchors": [
+        "AA III050–052",
+        "AA III070",
+        "AA III074–075",
+        "AA III120–123",
+        "AA III189",
+        "AA III192–193"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "I",
+      "rationale": "D65 source-graded stage closeout, no 1787 B original print body image or independent blind review.",
+      "source_refs": [
+        "KCPR-146",
+        "KCPR-132"
+      ],
+      "revision_trigger": "Master agent to decide missing original facsimile and independent noncircularity review; no automatic D66."
+    },
+    {
+      "id": "P65-TOKEN",
+      "kind": "PREMISE",
+      "label": "G65-TOKEN: any given outward-looking token x requires casewise actual-experience verification",
+      "version": "B1787 AA III scholarly German text + Heidemann 2023 publisher OA",
+      "anchors": [
+        "AA III050–052",
+        "AA III070",
+        "AA III074–075",
+        "AA III120–123",
+        "AA III189",
+        "AA III192–193"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "I",
+      "rationale": "D65 source-graded stage closeout, no 1787 B original print body image or independent blind review.",
+      "source_refs": [
+        "KCPR-146"
+      ],
+      "revision_trigger": "Master agent to decide missing original facsimile and independent noncircularity review; no automatic D66."
+    },
+    {
+      "id": "Q65-G2SPEC",
+      "kind": "OPEN_QUESTION",
+      "label": "Does general sensory givenness necessitate specifically outer spatial sense without importing E?",
+      "version": "B1787 AA III scholarly German text + Heidemann 2023 publisher OA",
+      "anchors": [
+        "AA III050–052",
+        "AA III070",
+        "AA III074–075",
+        "AA III120–123",
+        "AA III189",
+        "AA III192–193"
+      ],
+      "status": "open",
+      "evidence_type": "I",
+      "rationale": "D65 source-graded stage closeout, no 1787 B original print body image or independent blind review.",
+      "source_refs": [
+        "KCPR-144",
+        "KCPR-145",
+        "KCPR-108"
+      ],
+      "revision_trigger": "Master agent to decide missing original facsimile and independent noncircularity review; no automatic D66."
+    },
+    {
+      "id": "Q65-REAL",
+      "kind": "OPEN_QUESTION",
+      "label": "Are T and non-inner permanence independently licensed to yield external experience generally?",
+      "version": "B1787 AA III scholarly German text + Heidemann 2023 publisher OA",
+      "anchors": [
+        "AA III050–052",
+        "AA III070",
+        "AA III074–075",
+        "AA III120–123",
+        "AA III189",
+        "AA III192–193"
+      ],
+      "status": "open",
+      "evidence_type": "I",
+      "rationale": "D65 source-graded stage closeout, no 1787 B original print body image or independent blind review.",
+      "source_refs": [
+        "KCPR-146",
+        "KCPR-132"
+      ],
+      "revision_trigger": "Master agent to decide missing original facsimile and independent noncircularity review; no automatic D66."
+    },
+    {
+      "id": "Q65-DEFINITION",
+      "kind": "OPEN_QUESTION",
+      "label": "B74 constitutive actual-presence claim versus what a skeptic independently grants as real perception",
+      "version": "B1787 AA III scholarly German text + Heidemann 2023 publisher OA",
+      "anchors": [
+        "AA III050–052",
+        "AA III070",
+        "AA III074–075",
+        "AA III120–123",
+        "AA III189",
+        "AA III192–193"
+      ],
+      "status": "open",
+      "evidence_type": "I",
+      "rationale": "D65 source-graded stage closeout, no 1787 B original print body image or independent blind review.",
+      "source_refs": [
+        "KCPR-145",
+        "KCPR-146"
+      ],
+      "revision_trigger": "Master agent to decide missing original facsimile and independent noncircularity review; no automatic D66."
+    },
+    {
+      "id": "M65-DREAM",
+      "kind": "COUNTEREXAMPLE",
+      "label": "Dream of x may originate in earlier outer perception yet x does not now exist",
+      "version": "B1787 AA III scholarly German text + Heidemann 2023 publisher OA",
+      "anchors": [
+        "AA III050–052",
+        "AA III070",
+        "AA III074–075",
+        "AA III120–123",
+        "AA III189",
+        "AA III192–193"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "I",
+      "rationale": "D65 source-graded stage closeout, no 1787 B original print body image or independent blind review.",
+      "source_refs": [
+        "KCPR-146"
+      ],
+      "revision_trigger": "Master agent to decide missing original facsimile and independent noncircularity review; no automatic D66."
+    },
+    {
+      "id": "I65-HEID",
+      "kind": "INTERPRETATION",
+      "label": "Heidemann material plus finite-discursive cognition is stronger than historical content provenance alone",
+      "version": "B1787 AA III scholarly German text + Heidemann 2023 publisher OA",
+      "anchors": [
+        "AA III050–052",
+        "AA III070",
+        "AA III074–075",
+        "AA III120–123",
+        "AA III189",
+        "AA III192–193"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "I",
+      "rationale": "D65 source-graded stage closeout, no 1787 B original print body image or independent blind review.",
+      "source_refs": [
+        "KCPR-108",
+        "KCPR-140"
+      ],
+      "revision_trigger": "Master agent to decide missing original facsimile and independent noncircularity review; no automatic D66."
+    },
+    {
+      "id": "C65-HANDOFF",
+      "kind": "CONCLUSION",
+      "label": "D65 bounded original-text audit complete; remaining noncircular proof and original B print require master review, not another unbounded research loop",
+      "version": "B1787 AA III scholarly German text + Heidemann 2023 publisher OA",
+      "anchors": [
+        "AA III050–052",
+        "AA III070",
+        "AA III074–075",
+        "AA III120–123",
+        "AA III189",
+        "AA III192–193"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "I",
+      "rationale": "D65 source-graded stage closeout, no 1787 B original print body image or independent blind review.",
+      "source_refs": [
+        "KCPR-144",
+        "KCPR-145",
+        "KCPR-146"
+      ],
+      "revision_trigger": "Master agent to decide missing original facsimile and independent noncircularity review; no automatic D66."
+    }
+  ],
+  "edges": [
+    {
+      "id": "I-D65-E01",
+      "from": "S65-B34",
+      "to": "P65-GIVEN",
+      "relation": "SUPPORTS",
+      "status": "open",
+      "version_scope": "B1787 AA German scholarly text only / reused 2023 OA fulltext",
+      "anchor": "AA III050/051/052/070/074/075/120–123/189/192–193",
+      "warrant": "Empirical sensation is posteriori given matter; space/time are forms",
+      "alternatives": [
+        "Assume specific outer spatial thing from generic sensible givenness",
+        "Use B74 definition as skeptic-granted evidence",
+        "Confuse pure time synthesis with empirically fixed T"
+      ],
+      "revision_trigger": "Only reopen with new facsimile, full rival original or independent reviewer correction"
+    },
+    {
+      "id": "I-D65-E02",
+      "from": "S65-B37",
+      "to": "P65-FORM",
+      "relation": "SUPPORTS",
+      "status": "open",
+      "version_scope": "B1787 AA German scholarly text only / reused 2023 OA fulltext",
+      "anchor": "AA III050/051/052/070/074/075/120–123/189/192–193",
+      "warrant": "Outer sense spatial and inner sense temporal are distinct",
+      "alternatives": [
+        "Assume specific outer spatial thing from generic sensible givenness",
+        "Use B74 definition as skeptic-granted evidence",
+        "Confuse pure time synthesis with empirically fixed T"
+      ],
+      "revision_trigger": "Only reopen with new facsimile, full rival original or independent reviewer correction"
+    },
+    {
+      "id": "I-D65-E03",
+      "from": "S65-B74",
+      "to": "Q65-DEFINITION",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B1787 AA German scholarly text only / reused 2023 OA fulltext",
+      "anchor": "AA III050/051/052/070/074/075/120–123/189/192–193",
+      "warrant": "B74 genuine empirical sensation presupposes actual presence, not independently skeptic-admissible spatial token",
+      "alternatives": [
+        "Assume specific outer spatial thing from generic sensible givenness",
+        "Use B74 definition as skeptic-granted evidence",
+        "Confuse pure time synthesis with empirically fixed T"
+      ],
+      "revision_trigger": "Only reopen with new facsimile, full rival original or independent reviewer correction"
+    },
+    {
+      "id": "I-D65-E04",
+      "from": "S65-B75",
+      "to": "P65-GIVEN",
+      "relation": "ANCHORED_IN",
+      "status": "open",
+      "version_scope": "B1787 AA German scholarly text only / reused 2023 OA fulltext",
+      "anchor": "AA III050/051/052/070/074/075/120–123/189/192–193",
+      "warrant": "Finite sensible receptivity plus concept must cooperate",
+      "alternatives": [
+        "Assume specific outer spatial thing from generic sensible givenness",
+        "Use B74 definition as skeptic-granted evidence",
+        "Confuse pure time synthesis with empirically fixed T"
+      ],
+      "revision_trigger": "Only reopen with new facsimile, full rival original or independent reviewer correction"
+    },
+    {
+      "id": "I-D65-E05",
+      "from": "S65-B67",
+      "to": "P65-SPECIAL",
+      "relation": "SUPPORTS",
+      "status": "open",
+      "version_scope": "B1787 AA German scholarly text only / reused 2023 OA fulltext",
+      "anchor": "AA III050/051/052/070/074/075/120–123/189/192–193",
+      "warrant": "Proper inner representational matter traced to outer sense",
+      "alternatives": [
+        "Assume specific outer spatial thing from generic sensible givenness",
+        "Use B74 definition as skeptic-granted evidence",
+        "Confuse pure time synthesis with empirically fixed T"
+      ],
+      "revision_trigger": "Only reopen with new facsimile, full rival original or independent reviewer correction"
+    },
+    {
+      "id": "I-D65-E06",
+      "from": "S65-B156",
+      "to": "P65-SPECIAL",
+      "relation": "SUPPORTS",
+      "status": "open",
+      "version_scope": "B1787 AA German scholarly text only / reused 2023 OA fulltext",
+      "anchor": "AA III050/051/052/070/074/075/120–123/189/192–193",
+      "warrant": "Empirical inner temporal metrics use changes presented by outer things",
+      "alternatives": [
+        "Assume specific outer spatial thing from generic sensible givenness",
+        "Use B74 definition as skeptic-granted evidence",
+        "Confuse pure time synthesis with empirically fixed T"
+      ],
+      "revision_trigger": "Only reopen with new facsimile, full rival original or independent reviewer correction"
+    },
+    {
+      "id": "I-D65-E07",
+      "from": "S65-B157",
+      "to": "Q65-REAL",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B1787 AA German scholarly text only / reused 2023 OA fulltext",
+      "anchor": "AA III050/051/052/070/074/075/120–123/189/192–193",
+      "warrant": "Bare I-think is not objectively time-determined inner T",
+      "alternatives": [
+        "Assume specific outer spatial thing from generic sensible givenness",
+        "Use B74 definition as skeptic-granted evidence",
+        "Confuse pure time synthesis with empirically fixed T"
+      ],
+      "revision_trigger": "Only reopen with new facsimile, full rival original or independent reviewer correction"
+    },
+    {
+      "id": "I-D65-E08",
+      "from": "S65-B272",
+      "to": "P65-TOKEN",
+      "relation": "ANCHORED_IN",
+      "status": "open",
+      "version_scope": "B1787 AA German scholarly text only / reused 2023 OA fulltext",
+      "anchor": "AA III050/051/052/070/074/075/120–123/189/192–193",
+      "warrant": "Specific actuality requires actual perception or lawful empirical association",
+      "alternatives": [
+        "Assume specific outer spatial thing from generic sensible givenness",
+        "Use B74 definition as skeptic-granted evidence",
+        "Confuse pure time synthesis with empirically fixed T"
+      ],
+      "revision_trigger": "Only reopen with new facsimile, full rival original or independent reviewer correction"
+    },
+    {
+      "id": "I-D65-E09",
+      "from": "S65-B279",
+      "to": "P65-TOKEN",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B1787 AA German scholarly text only / reused 2023 OA fulltext",
+      "anchor": "AA III050/051/052/070/074/075/120–123/189/192–193",
+      "warrant": "General outside real does not universally guarantee specified apparent token",
+      "alternatives": [
+        "Assume specific outer spatial thing from generic sensible givenness",
+        "Use B74 definition as skeptic-granted evidence",
+        "Confuse pure time synthesis with empirically fixed T"
+      ],
+      "revision_trigger": "Only reopen with new facsimile, full rival original or independent reviewer correction"
+    },
+    {
+      "id": "I-D65-E10",
+      "from": "P65-GIVEN",
+      "to": "Q65-G2SPEC",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B1787 AA German scholarly text only / reused 2023 OA fulltext",
+      "anchor": "AA III050/051/052/070/074/075/120–123/189/192–193",
+      "warrant": "Generic given not logically identical to spatial outer sensory material",
+      "alternatives": [
+        "Assume specific outer spatial thing from generic sensible givenness",
+        "Use B74 definition as skeptic-granted evidence",
+        "Confuse pure time synthesis with empirically fixed T"
+      ],
+      "revision_trigger": "Only reopen with new facsimile, full rival original or independent reviewer correction"
+    },
+    {
+      "id": "I-D65-E11",
+      "from": "P65-FORM",
+      "to": "Q65-G2SPEC",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B1787 AA German scholarly text only / reused 2023 OA fulltext",
+      "anchor": "AA III050/051/052/070/074/075/120–123/189/192–193",
+      "warrant": "Outer form for spatial cognition is conditional, not proof of current activation",
+      "alternatives": [
+        "Assume specific outer spatial thing from generic sensible givenness",
+        "Use B74 definition as skeptic-granted evidence",
+        "Confuse pure time synthesis with empirically fixed T"
+      ],
+      "revision_trigger": "Only reopen with new facsimile, full rival original or independent reviewer correction"
+    },
+    {
+      "id": "I-D65-E12",
+      "from": "Q65-G2SPEC",
+      "to": "P65-SPECIAL",
+      "relation": "DEPENDS_ON",
+      "status": "open",
+      "version_scope": "B1787 AA German scholarly text only / reused 2023 OA fulltext",
+      "anchor": "AA III050/051/052/070/074/075/120–123/189/192–193",
+      "warrant": "Distinct special-material noncircularity step not resolved solely by dual stems",
+      "alternatives": [
+        "Assume specific outer spatial thing from generic sensible givenness",
+        "Use B74 definition as skeptic-granted evidence",
+        "Confuse pure time synthesis with empirically fixed T"
+      ],
+      "revision_trigger": "Only reopen with new facsimile, full rival original or independent reviewer correction"
+    },
+    {
+      "id": "I-D65-E13",
+      "from": "P65-SPECIAL",
+      "to": "Q65-REAL",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B1787 AA German scholarly text only / reused 2023 OA fulltext",
+      "anchor": "AA III050/051/052/070/074/075/120–123/189/192–193",
+      "warrant": "Kant's stronger inner-time/exterior material thesis has empirical reality bridge",
+      "alternatives": [
+        "Assume specific outer spatial thing from generic sensible givenness",
+        "Use B74 definition as skeptic-granted evidence",
+        "Confuse pure time synthesis with empirically fixed T"
+      ],
+      "revision_trigger": "Only reopen with new facsimile, full rival original or independent reviewer correction"
+    },
+    {
+      "id": "I-D65-E14",
+      "from": "Q65-DEFINITION",
+      "to": "P65-ACTUAL",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B1787 AA German scholarly text only / reused 2023 OA fulltext",
+      "anchor": "AA III050/051/052/070/074/075/120–123/189/192–193",
+      "warrant": "Defining sensation with object actuality cannot be sole skeptic-neutral proof",
+      "alternatives": [
+        "Assume specific outer spatial thing from generic sensible givenness",
+        "Use B74 definition as skeptic-granted evidence",
+        "Confuse pure time synthesis with empirically fixed T"
+      ],
+      "revision_trigger": "Only reopen with new facsimile, full rival original or independent reviewer correction"
+    },
+    {
+      "id": "I-D65-E15",
+      "from": "Q65-REAL",
+      "to": "P65-ACTUAL",
+      "relation": "DEPENDS_ON",
+      "status": "open",
+      "version_scope": "B1787 AA German scholarly text only / reused 2023 OA fulltext",
+      "anchor": "AA III050/051/052/070/074/075/120–123/189/192–193",
+      "warrant": "T premise and inner-permanence exclusion must support E generally independently",
+      "alternatives": [
+        "Assume specific outer spatial thing from generic sensible givenness",
+        "Use B74 definition as skeptic-granted evidence",
+        "Confuse pure time synthesis with empirically fixed T"
+      ],
+      "revision_trigger": "Only reopen with new facsimile, full rival original or independent reviewer correction"
+    },
+    {
+      "id": "I-D65-E16",
+      "from": "P65-ACTUAL",
+      "to": "P65-TOKEN",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B1787 AA German scholarly text only / reused 2023 OA fulltext",
+      "anchor": "AA III050/051/052/070/074/075/120–123/189/192–193",
+      "warrant": "General exterior existence insufficient for token x",
+      "alternatives": [
+        "Assume specific outer spatial thing from generic sensible givenness",
+        "Use B74 definition as skeptic-granted evidence",
+        "Confuse pure time synthesis with empirically fixed T"
+      ],
+      "revision_trigger": "Only reopen with new facsimile, full rival original or independent reviewer correction"
+    },
+    {
+      "id": "I-D65-E17",
+      "from": "M65-DREAM",
+      "to": "P65-TOKEN",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B1787 AA German scholarly text only / reused 2023 OA fulltext",
+      "anchor": "AA III050/051/052/070/074/075/120–123/189/192–193",
+      "warrant": "Reproduced earlier experience need not certify current token",
+      "alternatives": [
+        "Assume specific outer spatial thing from generic sensible givenness",
+        "Use B74 definition as skeptic-granted evidence",
+        "Confuse pure time synthesis with empirically fixed T"
+      ],
+      "revision_trigger": "Only reopen with new facsimile, full rival original or independent reviewer correction"
+    },
+    {
+      "id": "I-D65-E18",
+      "from": "I65-HEID",
+      "to": "P65-SPECIAL",
+      "relation": "INTERPRETS",
+      "status": "open",
+      "version_scope": "B1787 AA German scholarly text only / reused 2023 OA fulltext",
+      "anchor": "AA III050/051/052/070/074/075/120–123/189/192–193",
+      "warrant": "Material dependence plus discursive finitude is a serious positive rival reconstruction",
+      "alternatives": [
+        "Assume specific outer spatial thing from generic sensible givenness",
+        "Use B74 definition as skeptic-granted evidence",
+        "Confuse pure time synthesis with empirically fixed T"
+      ],
+      "revision_trigger": "Only reopen with new facsimile, full rival original or independent reviewer correction"
+    },
+    {
+      "id": "I-D65-E19",
+      "from": "I65-HEID",
+      "to": "Q65-G2SPEC",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B1787 AA German scholarly text only / reused 2023 OA fulltext",
+      "anchor": "AA III050/051/052/070/074/075/120–123/189/192–193",
+      "warrant": "Heidemann §5 generic sensory given needs extra special-space premise and §4 addresses it",
+      "alternatives": [
+        "Assume specific outer spatial thing from generic sensible givenness",
+        "Use B74 definition as skeptic-granted evidence",
+        "Confuse pure time synthesis with empirically fixed T"
+      ],
+      "revision_trigger": "Only reopen with new facsimile, full rival original or independent reviewer correction"
+    },
+    {
+      "id": "I-D65-E20",
+      "from": "P65-GIVEN",
+      "to": "C65-HANDOFF",
+      "relation": "SUPPORTS",
+      "status": "open",
+      "version_scope": "B1787 AA German scholarly text only / reused 2023 OA fulltext",
+      "anchor": "AA III050/051/052/070/074/075/120–123/189/192–193",
+      "warrant": "Generic sensitivity premise text verified",
+      "alternatives": [
+        "Assume specific outer spatial thing from generic sensible givenness",
+        "Use B74 definition as skeptic-granted evidence",
+        "Confuse pure time synthesis with empirically fixed T"
+      ],
+      "revision_trigger": "Only reopen with new facsimile, full rival original or independent reviewer correction"
+    },
+    {
+      "id": "I-D65-E21",
+      "from": "P65-FORM",
+      "to": "C65-HANDOFF",
+      "relation": "SUPPORTS",
+      "status": "open",
+      "version_scope": "B1787 AA German scholarly text only / reused 2023 OA fulltext",
+      "anchor": "AA III050/051/052/070/074/075/120–123/189/192–193",
+      "warrant": "Conditional outer space form text verified",
+      "alternatives": [
+        "Assume specific outer spatial thing from generic sensible givenness",
+        "Use B74 definition as skeptic-granted evidence",
+        "Confuse pure time synthesis with empirically fixed T"
+      ],
+      "revision_trigger": "Only reopen with new facsimile, full rival original or independent reviewer correction"
+    },
+    {
+      "id": "I-D65-E22",
+      "from": "Q65-G2SPEC",
+      "to": "C65-HANDOFF",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B1787 AA German scholarly text only / reused 2023 OA fulltext",
+      "anchor": "AA III050/051/052/070/074/075/120–123/189/192–193",
+      "warrant": "Proof independence not accepted; explicit reviewer gate",
+      "alternatives": [
+        "Assume specific outer spatial thing from generic sensible givenness",
+        "Use B74 definition as skeptic-granted evidence",
+        "Confuse pure time synthesis with empirically fixed T"
+      ],
+      "revision_trigger": "Only reopen with new facsimile, full rival original or independent reviewer correction"
+    },
+    {
+      "id": "I-D65-E23",
+      "from": "Q65-REAL",
+      "to": "C65-HANDOFF",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B1787 AA German scholarly text only / reused 2023 OA fulltext",
+      "anchor": "AA III050/051/052/070/074/075/120–123/189/192–193",
+      "warrant": "General outer actuality not independently reviewed",
+      "alternatives": [
+        "Assume specific outer spatial thing from generic sensible givenness",
+        "Use B74 definition as skeptic-granted evidence",
+        "Confuse pure time synthesis with empirically fixed T"
+      ],
+      "revision_trigger": "Only reopen with new facsimile, full rival original or independent reviewer correction"
+    },
+    {
+      "id": "I-D65-E24",
+      "from": "P65-TOKEN",
+      "to": "C65-HANDOFF",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B1787 AA German scholarly text only / reused 2023 OA fulltext",
+      "anchor": "AA III050/051/052/070/074/075/120–123/189/192–193",
+      "warrant": "Only empirically casewise token criteria, no universal verification",
+      "alternatives": [
+        "Assume specific outer spatial thing from generic sensible givenness",
+        "Use B74 definition as skeptic-granted evidence",
+        "Confuse pure time synthesis with empirically fixed T"
+      ],
+      "revision_trigger": "Only reopen with new facsimile, full rival original or independent reviewer correction"
+    }
+  ]
+}
