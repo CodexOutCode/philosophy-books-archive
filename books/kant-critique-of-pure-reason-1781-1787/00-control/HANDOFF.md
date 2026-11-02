@@ -850,3 +850,11 @@ D31 两份 ledger 的 R31 裸编号会碰撞；跨文件必须引用路径#ID，
 - 已正式创建 [Issue #53](https://github.com/Urizums/edit-Philosophy-book-adaptation/issues/53)（1787 B印本指定内页实图）与 [Issue #54](https://github.com/Urizums/edit-Philosophy-book-adaptation/issues/54)（B275独立哲学盲审）。**不得直接在已读D55–65作者意见的代理上自称完成盲审**，也不得拿未显示实页的馆藏入口冒充1787正文视觉验收。当前两项均未执行。
 - [具体证据/PR审阅状态更新](./MASTER-REVIEW-EVIDENCE-UPDATE-2026-11-02.md)记录 AA III023/B前言与III200/B291 `objective Realität` **同词异指**，另记录PR#40当前形式reviews=0、行内线程=0、讨论评论=12；这些都是GitHub读回快照。主代理从此按照Issue分别审查原印和哲学，不再无条件追加作者侧D66。
 - `main`相对旧merge-base的新增内容仅见乌合之众TODO，康德PR改动未见同路径重叠；PR仍报mergeable=false，其真实原因尚需在合并前由主代理另行诊断，**不能保证PR目前可合并**。禁所有Actions/CI。
+
+
+## D65后补查｜1787数字化误标排除与正本视觉门（2026-11-02）
+
+- 新实交：[误标排除报告](./ORIGINAL-B-IMAGE-GATE-CHECK-2026-11-02.md)、[B版原印10候选核验表](../01-sources/b1787-original-print-candidate-ledger.csv)，KCPR-150。发现日语百科将ETH e-rara DOI`10.3931/e-rara-24939`叫1787第二版原本，但ETH馆目录明确**1790第三未改印版**；不得拿来充当B1787的页图。
+- 另一组公开PDF是1781/1791/1794印本，虽然是原始历史书影，不是目标1787；2016后世排印“第二版本文”也不满足原印校勘证据。此次并未分析PDF页面，只核书目元数据。
+- BBAW 1787正本FU Berlin G 18 <2>目录及拍摄事实确认，Digicat仍不可稳定取得B74/B156/B275/B279/B291真实正文图；目标原印目视0，状态`BLOCKED`。在取得正确版次具体印页前不许接受B版原印证明。
+- GitHub此轮在前一HEAD返回`mergeable=true`，更正旧`mergeable=false`仅为动态快照，不等于已合并或学术验收；PR#40始终Draft、未运行Actions/CI。请主代理照`MASTER-REVIEW-D65.md`和增补报告按门验收，不无界复述D66。
