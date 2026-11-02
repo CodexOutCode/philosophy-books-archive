@@ -32,7 +32,24 @@
       "editorial_conjecture": false,
       "philosophical_conclusion": "OPEN: changed connective may shift rhetorical/inferential framing, not proven change of moral principle",
       "translation_work": "books/kant-groundwork-1785/02-annotations/AA437-439-GOOD-WILL-TO-KINGDOM-AUTONOMY-DUTY-VERSIONED-2026.md",
-      "audit": "books/kant-groundwork-1785/05-audit/AA438-439-DENN-DEM-KINGDOM-PERMISSIBILITY-VALIDITY-AUDIT-2026.md"
+      "audit": "books/kant-groundwork-1785/05-audit/AA438-439-DENN-DEM-KINGDOM-PERMISSIBILITY-VALIDITY-AUDIT-2026.md",
+      "independent_editor_evidence": {
+        "editor": "Gustav Hartenstein",
+        "edition_year": 1867,
+        "work": "Immanuel Kant's sämmtliche Werke IV, Vorrede VI",
+        "print_image_verified": "historical editorial 1867 preface page VI only, NOT author 1785/1786 paper",
+        "original_source": "https://www.e-rara.ch/download/pdf/28916280.pdf#page=5",
+        "edition_locus": "286, 14 u.",
+        "reading_quoted": "demnach st. dennoch",
+        "editorial_group": "1786 second edition corrections to 1785 first edition",
+        "interpreted_A1": "Dennoch",
+        "interpreted_A2": "Demnach",
+        "grade": "D2_INDEPENDENT_HISTORICAL_EDITORIAL_ATTESTATION_A1_A2",
+        "grade_not": "D3_author_original_print",
+        "caveat": "Hartenstein claims second edition corrected first-edition print errors; do not infer Kant personally authorized this exact correction; 286 is 1867 volume pagination, u. counts from page foot",
+        "source_independent_of_2013_orr": true,
+        "author_A1_A2_original_page_pixels_viewed": false
+      }
     },
     {
       "id": "X-438-ALLER-ALLEN",
@@ -63,7 +80,24 @@
       "source_1785_collection": "https://www.digitale-sammlungen.de/en/details/bsb10926990",
       "source_1786_collection": "https://digital.ub.uni-paderborn.de/eab/content/titleinfo/8074371",
       "audit": "books/kant-groundwork-1785/05-audit/AA438-ALLER-ALLEN-AND-COLEGISLATOR-STANDPOINT-2026.md",
-      "translation_work": "books/kant-groundwork-1785/02-annotations/AA437-439-GOOD-WILL-TO-KINGDOM-AUTONOMY-DUTY-VERSIONED-2026.md"
+      "translation_work": "books/kant-groundwork-1785/02-annotations/AA437-439-GOOD-WILL-TO-KINGDOM-AUTONOMY-DUTY-VERSIONED-2026.md",
+      "independent_editor_evidence": {
+        "editor": "Gustav Hartenstein",
+        "edition_year": 1867,
+        "work": "Immanuel Kant's sämmtliche Werke IV, Vorrede VI",
+        "original_source": "https://www.e-rara.ch/download/pdf/28916280.pdf#page=5",
+        "edition_locus": "286, 2 u.",
+        "reading_quoted": "allen st. aller",
+        "editorial_group": "editor's own amendments to text left after 1786 second-edition corrections",
+        "original_early_reading_attested_from_editors_second_edition_base": "aller",
+        "editor_emendation": "allen",
+        "first_attested_editorial_emendation_at_least_by": 1867,
+        "historical_editor_page_viewed": true,
+        "grade": "D2_1867_EDITORIAL_EMENDATION_ATTESTED",
+        "grade_not": "D3_author_original_print",
+        "precision_warning": "1867 reprint body target sentence should be separately checked, while original 1785/1786 p84 still image-blocked",
+        "author_A1_A2_original_page_pixels_viewed": false
+      }
     },
     {
       "id": "X-440-IHR-SIE",
@@ -322,5 +356,21 @@
     "keep_D3_count_hartknoch_A2": 8,
     "audit": "books/kant-groundwork-1785/05-audit/AA1903-PRINT439-441-VISUAL-CHECK-MIT-BEGRIFFEN-2026.md"
   },
-  "last_extended": "2026-11-01"
+  "last_extended": "2026-11-02",
+  "partial_independent_editorial_attestations_2026": {
+    "agent_B_PR": 51,
+    "date": "2026-11-02",
+    "source": "https://www.e-rara.ch/download/pdf/28916280.pdf#page=5",
+    "verified_visually": true,
+    "editor_print_year": 1867,
+    "loci": [
+      "X-438-DENN-DEM",
+      "X-438-ALLER-ALLEN"
+    ],
+    "all_loci_verified": false,
+    "original_print_D3_new": 0,
+    "original_1785_D3_for_these_loci": 0,
+    "original_1786_D3_for_these_loci": 0,
+    "additional_context": "AA404.22 Belehrung / Belohnung independently attested by this editor but is outside second section and stored separately"
+  }
 }
