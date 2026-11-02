@@ -1,0 +1,59 @@
+# Agent B｜康德《道德形而上学奠基》1785／1786原印p80、83、84证据核验
+
+- 核验日期：2026-11-02
+- 独立审计分支：`audit/agent-b-groundwork-1785-1786-print80-83-84-20261102`（从 `main` 建立，**未**修改PR #38的研究分支）
+- 最终判定：**BLOCKED — 未获得可目视核读的1785／1786目标原印页图像**。本次没有新增任何作者早版D3。
+- 证据等级：**馆藏书目已核（D0）；Orr分版逐行数字转录已独立对照（D1）；Paderborn全册PDF被网页服务预处理出的文本是机器/派生文本，非原印目视；AA 1903通过学院版数字文本单独核对（D1-AA）。**
+- 本文的“转录”均为**候选逐字转录／转录见证**，不是Agent B按实物影像逐字新抄。**D3实物目视逐字转录：0／8（4处×2早版）**。
+
+## A. 版本身份与馆藏链
+
+| 身份 | 书目信息 | 馆藏及固定入口 | 目标页图状态 |
+|---|---|---|---|
+| A1，1785作者初版 | Immanuel Kant, *Grundlegung zur Metaphysik der Sitten*, Riga: Johann Friedrich Hartknoch, 1785；[8] Bl., 128 S. | Bayerische Staatsbibliothek München，馆藏号 **Res/Ph.pr. 705**，对象 **bsb10926990**，URN **urn:nbn:de:bvb:12-bsb10926990-7**；152扫描幅，馆方[书目](https://www.digitale-sammlungen.de/en/details/bsb10926990) | **BLOCKED**；正式[IIIF v2 manifest入口](https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10926990/manifest)未取得可用JSON；不猜页图序号 |
+| A2，1786作者第二版 | Kant, *Grundlegung zur Metaphysik der Sitten*, **Zweyte Auflage**, Riga: Hartknoch, 1786；8 Bl., 128 S. | Erzbischöfliche Akademische Bibliothek Paderborn，Paderborn大学图书馆数字平台；URN **urn:nbn:de:hbz:466:1-94348**，[馆藏](https://digital.ub.uni-paderborn.de/eab/content/titleinfo/8074371)、[有序IIIF manifest](https://digital.ub.uni-paderborn.de/i3f/v20/8074371/manifest)、[整册PDF](https://digital.ub.uni-paderborn.de/download/pdf/8074371.pdf) | **BLOCKED**；虽获取到全册派生文字及Canvas定位，未获得目标页可读像素 |
+| AA，1903学院版第IV卷 | 普鲁士科学院编《康德全集》IV，1903；此处定位AA4:436／438 | [学院版卷次权威说明](https://kant.bbaw.de/de/akademieausgabe/werke)、[AA436](https://korpora.org/kant/aa04/436.html)、[AA438](https://korpora.org/kant/aa04/438.html) | 单独的**编辑文本见证**，不得标注为作者1785或1786原版目视 |
+
+Paderborn原册图像许可标注CC BY 4.0，BSB对象页面标注No Copyright - Non-Commercial Use Only；本PR不重新分发任何扫描页像素。
+
+## B. 四项优先逐字读法（严格区分D1与D3）
+
+| ID / 原印页行 | 1785初版：Orr D1 | 1786第二版：Orr D1 | 1903学院版数字文本D1 | 对PR #38既有登记的独立比对 |
+|---|---|---|---|---|
+| B-80-MAX，印p80.7，AA4:436.19 | `2) Eine Maxime, nämlich einen Zweck, und da sagt` | `2) eine Maxime, nemlich einen Zweck, und da sagt` | `2) eine Materie, nämlich einen Zweck` | **一致**：两种作者早印在关键词上都是`Maxime`，后期1786v及AA1903为`Materie`；不得称1786本人已改为Materie。初版/二版字母大小写和`nämlich/nemlich`形式须原印再核 |
+| B-80-ALS，印p80.14，AA4:436.24 | `als eigener Gesetzgebung zu einem möglichen Reiche der` | `aus eigener Gesetzgebung zu einem möglichen Reiche der` | `aus eigener Gesetzgebung` | **一致**：这是分版D1的`als/aus`差异，与上行编辑改字是**不同事件**；A1语法疑难，未经图像不能纠定印误/作者意图 |
+| B-83-DENN，印p83.23，AA4:438.18 | `Personen als Glieder. Dennoch muß ein jedes vernünf-` | `Personen als Glieder. Demnach muß ein jedes vernünf-` | `Demnach muß ein jedes vernünftige Wesen so handeln` | **一致**：X-438-DENN-DEM的D1区分；让步与推论的不同只构成待解释问题，不等于两版D3完成 |
+| B-84-ALLER，印p84.13，AA4:438.30–31 | `tegorische Imperativ aller vernünftigen Wesen vorschreibt,` | `tegorische Imperativ aller vernünftigen Wesen vorschreibt,` | `der kategorische Imperativ allen vernünftigen Wesen vorschreibt` | **一致**：两种早印D1均为`aller`；1786v及AA的`allen`是后期编辑修字，不能登记为康德1785→1786版间修订 |
+
+**辅助观察**：Orr #113 指出p80.2–3首项是否另起段；Orr #118又报告p84.6初版`auch äusserlich`、二版`äußerlich`，属于另一处真正作者印本间D1差异。两项**不因本轮而新增D3**，也不往PR #38的V主表强塞新编号。
+
+转录见证：[Orr #113–119（页80／83／84）](https://groundlaying.appspot.com/html/diffNotes.html)，[Orr 1785分版](https://groundlaying.appspot.com/html/gms1785_table.html)，[Orr 1786分版](https://groundlaying.appspot.com/html/gms1786_table.html)。该网站整理者的不同页面不能作为完全独立的两份古书原始图证。Paderborn整册PDF的文本索引另出现`eine Maxime`、`aus eigener Gesetzgebung`、`Demnach`、`aller`，但属于**从PDF生成的文本抽取/识别层**，即便与Orr符合也不得升级影像等级。
+
+## C. 单页定位，不等于单页目视
+
+Paderborn IIIF总manifest中第二部分range `8078946`列出有序Canvas：印p25候选`8078947`，据连续顺序可定位下列**尚未打开图像**的候选：
+
+| 目标印页 | Paderborn 1786 IIIF Canvas（仅manifest序列定位） | PDF阅读器的试验性页定位（整册前置页计数推算，待现场核号） |
+|---|---|---|
+| p80 | [canvas/8079002](https://digital.ub.uni-paderborn.de/i3f/v20/8074371/canvas/8079002) | [整册PDF#page=100](https://digital.ub.uni-paderborn.de/download/pdf/8074371.pdf#page=100) |
+| p83 | [canvas/8079005](https://digital.ub.uni-paderborn.de/i3f/v20/8074371/canvas/8079005) | [整册PDF#page=103](https://digital.ub.uni-paderborn.de/download/pdf/8074371.pdf#page=103) |
+| p84 | [canvas/8079006](https://digital.ub.uni-paderborn.de/i3f/v20/8074371/canvas/8079006) | [整册PDF#page=104](https://digital.ub.uni-paderborn.de/download/pdf/8074371.pdf#page=104) |
+
+**以上只是可供浏览器下一轮核读的路径候选，未确认像素、印页页码、Fraktur字形或PDF索引。** 此项任务所要求的“已可直接核读的目标页图像来源”在本执行环境中**尚无任何一处满足**；禁止在汇报中把这些链接升级为“已亲眼核验”。BSB 1785目前只能给官方书目/manifest入口，不知道对应目标页的真实Canvas。
+
+## D. 对现有PR #38的核对结论
+
+核过PR #38头部版本及以下基线文件：
+- `01-sources/variant-register.json`：V008 p80保持A1/A2双侧影像未核；九条主V的A1 D3仍0/9、A2 D3既有8/9，不从本轮多算。
+- `01-sources/ADJACENT-SECOND-SECTION-EDITION-LOCI-2026.json`：X-438-DENN-DEM、X-438-ALLER-ALLEN维持D1。
+- `05-audit/V008-AA436-PRINT80-TWO-DIFFERENT-EDITION-EVENTS-2026.md`、`05-audit/AA438-439-DENN-DEM-KINGDOM-PERMISSIBILITY-VALIDITY-AUDIT-2026.md`：分类与本次D1交叉检查相符。
+- **本轮没有发现需要直接改写主稿的新原印证据**，因此不触碰上述文件，更不改主中文翻译、论证模型、PR #38。
+
+## E. 未解决问题、交接条件
+
+1. **BLOCKED-A1-80/83/84**：BSB IIIF manifest及目标图无法取得；即使找到其他1785馆藏也须核其题名页、持有机构和连续印页，不能用1785书目年份代替身份确认。
+2. **BLOCKED-A2-80/83/84**：Paderborn全册及第二节PDF超出当前网页截图抓取限制；Canvas URI访问失败；本地容器DNS失败。只有派生文本，不是目视D3。
+3. **BLOCKED-GLYPH**：需要在同页图中确认字形、原印页号、前后句、换行、标点、页边，尤其`als/aus`首字、`aller/allen`末字；并保存原图URL/Canvas annotation Image Service、读取日期、人工审读说明。
+4. **PR合并门**：本独立Draft仅是**受限访问的证据核验报告**，不意味着本任务“取得作者双版实印页图”验收完成，也不构成PR #38合并同意。**不使用GitHub Actions/CI**；所有检查仅为对外部网页文字、来源身份和仓库登记的静态人工核对。
+
+若新环境可读取图像，先在本分支增加按各印页×版本的图像验收记录（明确实际见到的文字），再请求独立复核后向主研究者递交可移植证据，不自动改写现行注册。
