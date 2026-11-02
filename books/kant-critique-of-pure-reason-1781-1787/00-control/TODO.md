@@ -108,6 +108,8 @@
 
 | K71 | P1 | D61 B156外物变化时间测度与B291–294关系范畴客观实在性的外部直观要求，审计强内钟可容许性 | K39,K41,K42,K43,K52,K55,K56,K57,K58,K59,K60,K65,K66,K67,K68,K69,K70 | d61-outer-change-inner-permanence-and-strong-clock-proof.md、d61-outer-intuition-inner-clock-ledger.csv、d61-outer-intuition-inner-clock-proof-map.json、KCPR-133–134 | 1787 B291–294/AA III200–201：实体需要空间物质持存直观、因果性以空间运动示变化、共同体依空间互惠；B292内感官无持存直观；B293–294明确此一般注是确认先前驳斥；B156区分思想画线与用外在事物变化测量内感官时长 | IN_PROGRESS | R61-01–20、独立局部图17节点19边；强内钟分主观节拍/记忆表象/身体空间过程/纯内独立时钟，末者仍OPEN；范畴客观实在性不等于某token实在；B1787原印页视觉未通过，独立盲审未做 | D62限于范畴可应用、外在直观存在、实际外在对象存在三道证明门，核验B291–294能否独立证明B275；保持Draft、禁Actions/CI |
 
+| K72 | P1 | D62 B291–294范畴客观实在性与B272–279经验对象实存的三门证明、模态及量词审计 | K39,K41,K42,K52,K53,K55,K56,K57,K58,K59,K60,K65,K66,K67,K68,K69,K70,K71 | d62-category-objectivity-versus-actuality-independent-proof-audit.md、d62-category-actuality-proof-licenses-ledger.csv、d62-category-objectivity-actuality-proof-map.json、KCPR-135–136 | AA III199直接说明范畴单独为思维形式；III200–201客观实在性指范畴直观的可应用，后文明确确认前面驳斥；III189–190第二公设须实际知觉或经验法则联结；III193一般外物与个案梦象分开；III193–194存在必然性限经验状态效果 | IN_PROGRESS | R62-01–22、局部图19节点20边；B291–294作为独立B275外物存在完备证明未通过，CORROBORATIVE/INDEPENDENCE_NOT_SHOWN；真值检验非康德决定性反证；B原版内页0目视，未独立盲审 | D63只核B277注1外感官立即性、B前言Bxxxix–xli接受性与想象分离能否独立许可外在经验一般，保持Draft禁Actions/CI |
+
 ## 固定阶段终点
 
 本阶段目标是建立研究工作台和明确下一项原典核验任务；不宣称完成全书校勘、全书翻译或现代研究系统综述。遇到新问题时新增 TODO，不扩大已冻结批次。
