@@ -1,6 +1,6 @@
 # 《乌合之众》｜研究型中文精读本 V1（全卷合辑）
 
-> **2026-11-02独立审读后阅读精简版；十六篇源稿与全卷同步，研究限制集中归档，尚非出版级终审。** 这是Gustave Le Bon 1895年《Psychologie des foules》的**原创中文批评性精读**，不是法文全书逐句中文译本，不意味着19世纪遗传和人群等级理论已被现代科学验证。原典：[Project Gutenberg #24007](https://www.gutenberg.org/files/24007/24007-h/24007-h.htm)；[原文段号及版次](../01-sources/CHAPTERS.md)、[V1编辑审核](V1-EDITORIAL-AUDIT.md)、[16篇实际修订日志](V1-REVISION-LOG.md)。
+> **2026-11-02独立审读后阅读精简版；十六篇源稿与全卷同步，研究限制集中归档，尚非出版级终审。** 这是Gustave Le Bon 1895年《Psychologie des foules》的**原创中文批评性精读**，不是法文全书逐句中文译本，不意味着19世纪遗传和人群等级理论已被现代科学验证。原典：[Project Gutenberg #24007](https://www.gutenberg.org/files/24007/24007-h/24007-h.htm)；[原文段号及版次](../01-sources/CHAPTERS.md)、[V1编辑审核](V1-EDITORIAL-AUDIT.md)、[16篇实际修订日志](V1-REVISION-LOG.md)、[两处关键原文核查](V1-DIRECT-SOURCE-SPOTCHECK-20261102.md)。
 
 **读法**：可用下列目录**在当前文件内跳转**，按序言、导论、三卷十三章阅读。第一卷第二章分上下两篇，故十五个原书阅读单位对应十六篇研究稿。需要修改时请先改独立章节源稿，再重新生成本文件。文件下方记录原稿GitHub blob，防止合辑与分章互相漂移。每篇原作者阶段的资料边界和过程说明均逐字保存于[十六篇来源附注](V1-CHAPTER-SOURCE-NOTES.md)，以免审计口吻反复打断阅读；目前独立审读状态以[复审记录](V1-INDEPENDENT-ACCEPTANCE-20261102.md)为准。
 
@@ -210,6 +210,8 @@
 勒庞用细胞和化学反应来形容整体的变化，却还欠缺解释：这些人究竟凭什么彼此联结？1921年，弗洛伊德在《群体心理学与自我分析》第二章**直接引述并评论勒庞**，正是从这里提出疑问：假如个体结合成一个整体，应有某种纽带使他们相连，但勒庞没有回答纽带是什么。这是对**机制缺口**的具名批评，并非证明勒庞描述过的所有现象都不存在。
 
 弗洛伊德后来尝试用力比多、认同等概念建立自己的解释；那属于后来的理论，不能回填为1895年勒庞已经完成的因果证明。他同时提醒，勒庞所用的“无意识”也**不等于**精神分析特别提出的“被压抑的无意识”。两人的分歧至少说明：**描述一群人一起行动、解释其共同状态如何形成、断言该状态令人人丧失判断**，仍然是三个不同的问题。
+
+**原文核对新增**：在[1921年《群体心理学与自我分析》Project Gutenberg德文转录第二章](https://www.gutenberg.org/files/30843/30843-h/30843-h.htm)，弗洛伊德先问群体成员之间是否有某种 *Bindemittel*（联结物），随即明说勒庞没有回答，后面再区分自己关于被压抑无意识的概念与勒庞的说法。与下述1921/1925数字编辑本互证的是**德文本所表达的判断**，不是1895法文原印的译文逐字同一，也不等于弗洛伊德理论获得现代经验验证。
 
 **版本提示**：这项接受史根据[弗洛伊德1921年德文版数字转录](https://freud-digital.github.io/frd-static/sfe-1921-001__1921.html)第二章与[1925版数字文本](https://freud-digital.github.io/frd-static/sfe-1921-001__1925.html)对照；弗洛伊德的书页脚注标明其引用了Rudolf Eisler的1912年德译二版，因此不可把德文引句冒充1895年法文原印的逐字引文。[X03接受史PR #47](https://github.com/Urizums/edit-Philosophy-book-adaptation/pull/47)保存了更完整的来源等级。这里仅核有文本依据的引述和追问，不宣称精神分析机制已获现代实证确认。
 
@@ -583,6 +585,8 @@ N01 已使用现代证言研究讨论信息来源依赖，但它们并不是直�
 ### 一组可以核算，却还不能查明转引来路的数字
 
 本章教育争论的1895年Félix Alcan初版原印第80页写的是**227（每10万人）到552**，同时标为增加**133%**；两数共享同一口径时，实际增幅是**143.17%**。[E原印校勘PR #43](https://github.com/Urizums/edit-Philosophy-book-adaptation/pull/43)已具扉页和原印页图。另据[F来源链PR #44](https://github.com/Urizums/edit-Philosophy-book-adaptation/pull/44)，Guillot原印**312页**列出六类**被告**数字并明确提及“tableau XIX”，第315页续接，但**官方原表XIX本身尚未取得**。不能仅凭这六类合计785/2227与勒庞的3000/1000接近，就判定原始引用路线已经闭合。**算术偏差、文本归属、官方数据身份、教育是否致罪**四个问题须分开处理。
+
+这里还存在一个**不能忽略的数字转录差异**：[Wikisource逐印页第80页的文字转录（DjVu索引94）](https://fr.wikisource.org/wiki/Page:Le_Bon_-_Psychologie_des_foules,_Alcan,_1895.djvu/94)将分母排作 **`400.000`**，而[Project Gutenberg #24007第80页文本](https://www.gutenberg.org/cache/epub/24007/pg24007-images.html)写作 **`100.000`**；此前[E任务PR #43](https://github.com/Urizums/edit-Philosophy-book-adaptation/pull/43)根据初版原印影页记录为`100.000`。所以**不能把Wiki文字转录与原印影像视为独立且一致的两份证据**，也不能拿“400.000”自动解决133%和143.17%的算术差额。此次新增的是两种数字转录的直接对照；原印目视结论引用既有E研究，不冒称本轮重新对影页做了目检。
 
 ### 怎样使用这套区分，才不会重复作者的缺口？
 
@@ -1176,16 +1180,16 @@ B3C4-P008附近的论述将竞选承诺和当选后的表现联系起来，作�
 
 ## 章节源稿及本次合辑指纹
 
-本合辑由PR #45的十六篇分章重新生成，仅降低标题等级；目录和16个固定跳转锚点均位于分章正文之外。章节原文与GitHub blob签名一一对应。**正文可在一份Markdown中连读，但相邻史料、审计及外部原文仍需访问仓库或原链接**。
+2026-11-02第五阶段定点来源复查后重新合辑。十六份章节完整正文只降低一级Markdown标题，目录及16个固定阅读锚点位于章节源稿之外。这里保存每篇本次真实GitHub blob与字符长度。
 
 1. `PILOT-PREF-SCIENCE-AND-LIMITS.md`｜GitHub blob `5211f8fee6ce29e37a1dd1684bcabf869eff93db`｜3123字符
 2. `PILOT-INTRO-ERA-OF-CROWDS.md`｜GitHub blob `005728ad2a89d7bf0307621000f1c70e4c50d032`｜3520字符
-3. `PILOT-00-CROWD-DEFINITION.md`｜GitHub blob `db432900b27f890f08e94ae432a5055b61faf0d6`｜4036字符
+3. `PILOT-00-CROWD-DEFINITION.md`｜GitHub blob `05d94e45508a34a8f02807b9eb2c3f2b522732e2`｜4298字符
 4. `PILOT.md`｜GitHub blob `8968cfbd21bb56e2789842925114ef528260bba4`｜3024字符
 5. `PILOT-02-OBSERVATION.md`｜GitHub blob `ac357a18f85c6f7a1c2826f86033cc6b813cc5cf`｜3396字符
 6. `PILOT-03-REASON-IMAGES.md`｜GitHub blob `8c8449b0aa144e4ee41319d2359422dacd6b1d18`｜3574字符
 7. `PILOT-04-RELIGIOUS-FORM.md`｜GitHub blob `609f9da65eb519b3cf5108813b86fc1c7e3592e1`｜3079字符
-8. `PILOT-05-REMOTE-CAUSES.md`｜GitHub blob `a86030fa49b6d772f7ebfdfbe9eca89df6646e45`｜4100字符
+8. `PILOT-05-REMOTE-CAUSES.md`｜GitHub blob `318d6a3ed909390c18d399a472648588cb963910`｜4602字符
 9. `PILOT-06-IMMEDIATE-FACTORS.md`｜GitHub blob `5b42846721943a3963d975f0f0d526864d96035d`｜3549字符
 10. `PILOT-07-LEADERS-PRESTIGE.md`｜GitHub blob `dc8478c01241304e64c5aafb163b829d3316d0cd`｜3742字符
 11. `PILOT-08-FIXED-MOBILE-BELIEFS.md`｜GitHub blob `50404bef2ac61fa0ab955c34f50b1f56bf3728e0`｜3526字符
@@ -1195,4 +1199,4 @@ B3C4-P008附近的论述将竞选承诺和当选后的表现联系起来，作�
 15. `PILOT-12-ELECTORAL-CROWDS.md`｜GitHub blob `d6b6571b6d9894db95c0e2ce5fe1cc60b9a5163e`｜3488字符
 16. `PILOT-13-PARLIAMENT-END.md`｜GitHub blob `74e24162cd3aba486ef8bd0d5d52942c8252ae4a`｜4276字符
 
-**出版边界**：历史N01–N32的冻结来源不因本稿编辑变化。未完成1895全卷印页逐字校勘、全部历史引证链证实及正式排版审校。
+**出版边界**：冻结N01–N32未改；并未完成1895/1921整本原印逐页校勘、所有历史引用链认证或出版级校样。
