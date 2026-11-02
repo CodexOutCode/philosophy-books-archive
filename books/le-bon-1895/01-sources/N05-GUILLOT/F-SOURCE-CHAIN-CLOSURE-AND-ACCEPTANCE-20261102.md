@@ -6,7 +6,7 @@
 
 | 证据问题 | 当前最高级别 | 直接原件或具体可查出处 | 状态 |
 |---|---|---|---|
-| **1895 Le Bon 本文教育犯罪统计的原印分母** | **初版同一PDF扉页＋印页80原印图像已见**（E独立PR#43） | [1895 Alcan初版见证](../../N03-LATER-EDITION/E-1895-PRINT-P80-VISUAL-VERIFICATION.md)：227/100,000→552仍印133%；同分母数学上为约143.17% | **已证排印、不等于已证统计来源** |
+| **1895 Le Bon 本文教育犯罪统计的原印分母** | **初版同一PDF扉页＋印页80原印图像已见**（E独立PR#43） | [1895 Alcan初版见证](../N03-LATER-EDITION/E-1895-PRINT-P80-VISUAL-VERIFICATION.md)：227/100,000→552仍印133%；同分母数学上为约143.17% | **已证排印、不等于已证统计来源** |
 | **Guillot实际印页及六项数字** | **原印图像已见**；不是此前p314仅OCR | [Guillot原书印页312](F-GUILLOT-PRINT-P312-VISUAL-AUDIT-20261102.md)：73/218、5/14、67/113、214/610、15/56、411/1216；手动合计785/2227 | **已证，旧误页码312/314已纠正** |
 | **Guillot对表XIX的指称** | **Guillot p312原印图字已见** | 原印 `dernière statistique (tableau XIX)` 和 `accusés`，仅证明书中明确提及一张表；[带页证新版关系图](SOURCE-NETWORK-F-20261102.json) | **“指称”已证，“官方表本体”未证** |
 | **1890 Dupuy如何描述Guillot/Réville** | **1890评论原印两页历史已见** | [Ernest Dupuy《Revue pédagogique》16(1):456–457](https://education.persee.fr/doc/revpe_2021-4111_1890_num_16_1_7389_t1_0456_0000_1)。可直接说“Dupuy转述Réville”，不能写成Réville亲笔 | **已证二手同时代报道** |
@@ -28,6 +28,11 @@
 - 六组记录是**被告按被起诉事实和文化程度的类别计数**，不是两个教育层次中各自被告比例。就算1,000名不识字者对应2,837名识字被告，也不能在缺乏**同一时点、同地区和年龄结构相应人口分母**时，比较两种教育层次的刑事被告风险，更不能评价教育的因果影响。
 - [Maurice Yvernès 1887和Émile Yvernès 1895原刊文字层核查](F-1887-1895-STATISTICIANS-PRIMARY-TEXT-RECHECK.md)证明十九世纪同期统计学界确已明言这种分母缺口。两篇不是Réville、不是官方表XIX、不是Guillot的直接出处。
 - Dupuy在1890年发表的评论给出按人口分母计算的示范（约每百万不识字者152名 vs 识字者65名），但**评论者的人口比例、四舍五入、年度和被告抽样口径均不能自动代表官方原表方法**；也不能把它回填为Réville原文。
+
+
+### 本轮追加的原印跨页反向证据（Guillot 312 → 315）
+
+**2026-11-02再次实际打开原书影像**：[Guillot印页312（PDF第6页）](https://enfantsenjustice.fr/IMG/pdf/les_enfants_et_la_prison_a_paris_a_guillot_1889_-2.pdf#page=6)与[印页315（PDF第9页）](https://enfantsenjustice.fr/IMG/pdf/les_enfants_et_la_prison_a_paris_a_guillot_1889_-2.pdf#page=9)，跨插图和空白页续接。Guillot在列出6项数字之后，明确写**所引报告表达了“brutalité accompagne souvent l'ignorance”**（暴行常与无知相伴）的方向，随即自己借六行原始计数主张某种教育与恶性犯罪“不互斥”。这是**原始统计报告的转述意见**与**Guillot自身从绝对数作的推论**之间的明显张力；但因表XIX官方报告原件没看到，不能将他对报告的转述直接说成报告全文已独立核实。须将「报告原表事实」「Guillot对报告的转述」「Guillot的政治与教育论断」列为三种不同证据层次。
 
 ## D. 对PR#44的验收建议与停止条件
 
