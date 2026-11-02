@@ -1,7 +1,7 @@
 {
   "schema_version": "0.4",
   "project": "kant-groundwork-1785",
-  "last_checked": "2026-10-31",
+  "last_checked": "2026-11-02",
   "verification_level": "D1_two_edition_transcriptions_plus_D3_eight_of_nine_selected_1786_original_variant_pages",
   "sources": {
     "ORR_1785": "https://groundlaying.appspot.com/html/gms1785_table.html",
@@ -211,7 +211,7 @@
       "priority": "P2",
       "verification": {
         "digital_transcription": "checked",
-        "independent_editor": "not_checked",
+        "independent_editor": "checked",
         "facsimile_1785": "not_checked",
         "facsimile_1786": "checked"
       },
@@ -229,7 +229,23 @@
         "comment": "Printed p6 upper section; 'scheinen', without comma before parenthesis; comparative preposition placement also directly visible. A1 D1 'scheint' / 'mehr an Mühseligkeit ... als Glückseligkeit'.",
         "scope": "1786 second-edition printed page image only; 1785 side remains digital transcription D1; no independent-editor check"
       },
-      "research_audit": "books/kant-groundwork-1785/05-audit/KG-1786-A2-FOUR-VARIANTS-PRINT-P2-P6-P7-P11-2026.md"
+      "research_audit": "books/kant-groundwork-1785/05-audit/KG-1786-A2-FOUR-VARIANTS-PRINT-P2-P6-P7-P11-2026.md",
+      "independent_editor_evidence": {
+        "source": "Bernd Kraft / Dieter Schönecker, Kants Grundlegung zur Metaphysik der Sitten in der Edition der Akademieausgabe, Kant-Studien 91 Sonderheft (2000), printed p20",
+        "original_article_image_seen": true,
+        "visual_source": "https://www.uni-siegen.de/files/default/media/documents/2026-01/2000_kants_grundlegung_zur_metaphysik_der_sitten_in_der_edition_der_akademieausgabe_0.pdf",
+        "author_A1_reading_attested": "scheint",
+        "AA_1903_reading_attested": "scheinen",
+        "article_locator_as_printed": "396,36",
+        "correct_AA_locator": "395,36",
+        "locator_warning": "Scholarly article likely typographical wrong AA page line reference; main PR original AA395.36–396.01 unchanged",
+        "witness_type": "INDEPENDENT_SECONDARY_EDITORIAL_A1_vs_AA",
+        "A1_first_edition_original_page_seen": false,
+        "A2_second_edition_image_status": "preexisting 1786 original p6 D3 checked, not newly checked by this scholarly article",
+        "allowed_change": "independent_editor evidence only; not new A1 or A2 D3",
+        "agent_B_PR51": "https://github.com/Urizums/edit-Philosophy-book-adaptation/pull/51",
+        "related_report": "books/kant-groundwork-1785/05-audit/PR51-AGENT-B-INDEPENDENT-PRINT-EVIDENCE-INTAKE-2026-11-02.md"
+      }
     },
     {
       "id": "V-008",
@@ -339,6 +355,6 @@
   "two_edition_facsimile_collation_completed": false,
   "facsimile_1785_inspected": false,
   "facsimile_1786_key_pages_inspected": true,
-  "facsimile_status_note": "2026-10-31 direct 1786 Fraktur print images: V001 p2, V002 p11, V003 p13, V004 p14, V005 p17, V006 p7, V007 p6, V009 p15 = 8/9. V008 AA436 p80 still not viewed. 1785 images 0/9, all independent editors pending, bilateral collation FALSE.",
+  "facsimile_status_note": "2026-10-31 direct 1786 Fraktur print images: V001 p2, V002 p11, V003 p13, V004 p14, V005 p17, V006 p7, V007 p6, V009 p15 = 8/9. V008 AA436 p80 still not viewed. 1785 images 0/9, all independent editors pending, bilateral collation FALSE. 2026-11-02: PR51 independent Kraft/Schönecker 2000 p20 print attests V007 A1 scheint versus AA scheinen; correct AA locator is 395.36, article says 396.36. This adds independent editorial support only, no D3.",
   "facsimile_1785_access": "physical-original-PDF-located; page images not visually verified; screenshot redirect blocked"
 }
