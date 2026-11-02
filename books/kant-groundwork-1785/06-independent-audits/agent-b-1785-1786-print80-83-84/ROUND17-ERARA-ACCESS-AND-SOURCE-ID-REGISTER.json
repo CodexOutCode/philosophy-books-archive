@@ -1,0 +1,52 @@
+{
+  "round": 17,
+  "date": "2026-11-02",
+  "pr": 51,
+  "main_pr": 38,
+  "issue": 56,
+  "source": {
+    "name": "Hartenstein Vol IV, 1867",
+    "institution": "ETH-Bibliothek Zürich",
+    "volume_VLID": "28137156",
+    "catalog": "https://www.e-rara.ch/zut/content/titleinfo/28137156",
+    "official_documentation": "https://www.e-rara.ch/wiki/apiinfo",
+    "image_api_docs": "https://data.zb.uzh.ch/map/books/data-map-der-zentralbibliothek-zurich/page/e-rara-iiif",
+    "verified_manifest_route": "https://www.e-rara.ch/i3f/v20/28137156/manifest",
+    "manifest_obtained": false,
+    "actual_image_VLIDs_obtained": [],
+    "image_endpoint_template_from_official_docs": "https://www.e-rara.ch/i3f/v21/{imageVLID}/full/0/0/default.jpg"
+  },
+  "source_mismatch": {
+    "search_index_candidate": "https://www.e-rara.ch/download/pdf/28916300.pdf",
+    "indexed_text_example": "p284: 2) eine Maxime; aus eigener Gesetzgebung",
+    "web_open_redirect": "https://www.e-rara.ch/download/pdf/28916320.pdf#page=1",
+    "web_open_actual_content": "Kritik der praktischen Vernunft: Methodenlehre",
+    "conclusion": "SEARCH_RESULT_AND_RETRIEVED_PDF_IDENTITY_MISMATCH",
+    "do_not_cite_as_image": true,
+    "actual_server_state_not_proven": true
+  },
+  "prior_chapter_pdf": {
+    "url": "https://www.e-rara.ch/download/pdf/28916310.pdf",
+    "web_direct_response": "400 Content length is too large: 18582993",
+    "actual_image_visually_checked": false,
+    "source_grade": "SEARCH_OR_DERIVED_TEXT_CANDIDATE_NOT_VISUAL"
+  },
+  "software": {
+    "filename": "erara_page_probe.py",
+    "locally_run_tests_passed": 10,
+    "locally_run_tests_total": 10,
+    "syntax_passed": true,
+    "local_and_github_identical_blob": "4a3b31200de72115c146b63670fa3c573de1196e",
+    "real_network_attempt": "URLError: [Errno -3] Temporary failure in name resolution",
+    "evidence_json_written": true,
+    "live_images_retrieved": 0
+  },
+  "early_print_original_A1_D3_new": 0,
+  "early_print_original_A2_D3_new": 0,
+  "constraints": {
+    "ci_run": false,
+    "main_PR38_modified": false,
+    "PR51_draft": true,
+    "paid_or_external_orders_sent": false
+  }
+}
