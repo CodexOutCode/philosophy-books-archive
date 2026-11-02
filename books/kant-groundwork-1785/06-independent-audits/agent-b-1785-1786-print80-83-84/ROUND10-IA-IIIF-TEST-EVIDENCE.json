@@ -1,0 +1,66 @@
+{
+  "schema_version": "agent-b-round10",
+  "date": "2026-11-02",
+  "research_pr": 38,
+  "independent_pr": 51,
+  "source_script": "ia_iiif_print_probe.py",
+  "source_identical_to_local_run": {
+    "git_blob_sha": "3443276474559ef9f18ac4b17bf1c2043b57199e",
+    "bytes": 9293,
+    "validated_equal": true
+  },
+  "actual_local_tests": {
+    "unittest_count": 8,
+    "unittest_passed": 8,
+    "syntax_check": "python -m py_compile",
+    "syntax_passed": true,
+    "run_network_edition": 1786,
+    "run_network_IA_item": "grundlegungzurm01kantgoog",
+    "run_network_canvas_index": 90,
+    "meaning_of_index": "zero-based test index only, NOT verified printed page",
+    "network_result": "URLError: [Errno -3] Temporary failure in name resolution",
+    "wrote_failure_evidence_json": true,
+    "live_manifest_retrieved": false,
+    "live_image_pixels_retrieved": false
+  },
+  "IIIF_official_spec_source": "https://iiif.io/guides/guides/archive.org/",
+  "unverified_IIIF_candidates": [
+    {
+      "edition": 1785,
+      "IA_id": "grundlegungzurm00vorlgoog",
+      "holding": "NYPL",
+      "v3_manifest": "https://iiif.archive.org/iiif/3/grundlegungzurm00vorlgoog/manifest.json",
+      "real_manifest_obtained": false
+    },
+    {
+      "edition": 1786,
+      "IA_id": "grundlegungzurm01kantgoog",
+      "holding": "University of Lausanne",
+      "v3_manifest": "https://iiif.archive.org/iiif/3/grundlegungzurm01kantgoog/manifest.json",
+      "real_manifest_obtained": false
+    }
+  ],
+  "external_original_title_leaf_candidate": {
+    "url": "https://www.philosophyforfuture.org/easyUp/image/grundlegung~1.jpg",
+    "apparent_edition": 1785,
+    "holding_institution_verified": false,
+    "supports_target_page_D3": false
+  },
+  "independent_academic_source": {
+    "url": "https://www.uni-siegen.de/phil/philosophie/mitarbeiter/schoenecker/schriften/grundlegung_zur_metaphysik_der_sitten.pdf",
+    "claims": [
+      "1786 2nd edition involved many minor revisions",
+      "manuscript no longer extant",
+      "1786 usually considered most reliable"
+    ],
+    "kind": "MODERN_SCHOLARLY_CONTEXT_NOT_PRINT_FACSIMILE"
+  },
+  "core_target_original_print_D3_added": 0,
+  "early_editions_target_pages_all_blocked": true,
+  "constraints": {
+    "pr38_modified": false,
+    "pr51_draft": true,
+    "ci_actions_run": false,
+    "external_copy_request_sent": false
+  }
+}
