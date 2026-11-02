@@ -1,0 +1,196 @@
+{
+  "schema_version": "1.0",
+  "date": "2026-11-02",
+  "project": "kant-groundwork-1785",
+  "agent": "A",
+  "stage": "post_blind_fifth_round",
+  "verdict": "REVISE",
+  "binding_gates": [
+    {
+      "id": "G2_PUBLICITY_GRANT",
+      "claim": "Equal private rational standing confers normatively binding public claims by others",
+      "status": "REVISE",
+      "proof_target": "Not just equality of each agent's private reasons; show reasons of b can normatively constrain a"
+    },
+    {
+      "id": "G3_NORMATIVE_BITE",
+      "claim": "Agency standing generates specific, violable duties against deception and coercion and positive beneficence",
+      "status": "REVISE",
+      "proof_target": "Distinguish persisting minimal agency, violated exercise/standing and unconditionally binding duty"
+    },
+    {
+      "id": "TEXT_AA429_430_436_438",
+      "status": "PASS_TEXT_ONLY",
+      "claim": "Kant supplies explicit verbal humanity and good-will case links",
+      "proof_target": "Evidence of an author-argued bridge does not establish soundness"
+    }
+  ],
+  "predicates": {
+    "R": "x has rational agency",
+    "OWN_REASON": "x treats own agency as providing reasons for x",
+    "PRIVATE_PARITY": "x grants b corresponding reasons-for-b",
+    "PUBLIC_AUTHORITY": "x recognizes reasons-of-b that can constrain x",
+    "STANDING": "x recognizes b as co-legislator in a normatively relevant sense",
+    "MINIMAL_AGENCY": "b retains ability to deliberate after interaction",
+    "DECEIVES": "x deceives b to secure x's separate plan",
+    "BAN_DECEPTION": "A normative principle binds x not to deceive b in the described context",
+    "OUGHT_BENEFICENCE": "x has a positive duty to promote at least some permissible ends of b"
+  },
+  "model_checks": [
+    {
+      "id": "M_PUBLIC_PRIVATE_GAP",
+      "given": [
+        "R(a)",
+        "R(b)",
+        "OWN_REASON(a)",
+        "OWN_REASON(b)",
+        "PRIVATE_PARITY(a,b)"
+      ],
+      "countermodel": [
+        "not PUBLIC_AUTHORITY(a,b)"
+      ],
+      "result": "weak_form_non_entailment",
+      "not_a_claim": "Does not refute Kant's full AA429 'same rational ground' or a defended publicity principle",
+      "source": "de_Maagt_2018_section_2"
+    },
+    {
+      "id": "M_RECOGNIZE_ALL_NO_PROHIBITION",
+      "given": [
+        "R(a)",
+        "R(b)",
+        "STANDING(a,b)",
+        "STANDING(b,a)"
+      ],
+      "countermodel": [
+        "not BAN_DECEPTION(a,b)"
+      ],
+      "result": "weak_form_non_entailment",
+      "not_a_claim": "Does not make actual deception morally permissible; shows a bridge is needed",
+      "source": "de_Maagt_2018_sections_4_5"
+    },
+    {
+      "id": "M_AGENCY_INTACT_BUT_WRONG",
+      "given": [
+        "MINIMAL_AGENCY(b)",
+        "DECEIVES(a,b)",
+        "STANDING(a,b)"
+      ],
+      "countermodel": [
+        "BAN_DECEPTION(a,b)"
+      ],
+      "result": "conceptual_consistency",
+      "insight": "Status can be violated even when the bare capacity persists; Korsgaard's ballot-tampering reply defeats an overly narrow reading of de Maagt",
+      "source": "Korsgaard_2021_author_manuscript_page_31_32"
+    },
+    {
+      "id": "M_STATUS_WITHOUT_POSITIVE_DUTY",
+      "given": [
+        "STANDING(a,b)",
+        "MINIMAL_AGENCY(b)"
+      ],
+      "countermodel": [
+        "not OUGHT_BENEFICENCE(a,b)"
+      ],
+      "result": "weak_form_non_entailment",
+      "source": "Kant_AA430_18_27",
+      "caveat": "AA430 itself supplies a candidate additional positive-duty argument"
+    },
+    {
+      "id": "M_PRESENT_CAPACITY_ENDANGERED",
+      "given": [
+        "R(b)",
+        "STANDING(a,b)",
+        "DECEIVES(a,b)"
+      ],
+      "countermodel": [
+        "not MINIMAL_AGENCY(b)"
+      ],
+      "result": "open_time_dependent_case",
+      "insight": "Duty cannot simply cease upon the agency-destroying act; temporality and patient-rights require independent treatment",
+      "caveat": "This is a conceptual stress test not a legal ruling"
+    },
+    {
+      "id": "M_FORM_MATTER_SELECTION",
+      "given": [
+        "GeneralFormOfLaw",
+        "LawHasMatter"
+      ],
+      "countermodel": [
+        "MatterIsNotHumanity"
+      ],
+      "result": "weak_form_non_entailment",
+      "source": "Biondi_2024_sections_3_1_3_3",
+      "caveat": "Does not refute Biondi's actual rich interpretation or Kant's AA436 statement; reveals that generic hylomorphism does not identify the uniquely required matter"
+    }
+  ],
+  "finite_witness": {
+    "problem": "Given universal standing, does a duty prohibiting deception follow without a bridge?",
+    "assumptions": [
+      "Standing(a,b) = true",
+      "Standing(b,a) = true"
+    ],
+    "free_boolean": "ban_deception_a_to_b",
+    "assignments": [
+      false,
+      true
+    ],
+    "satisfying_weak_premises": 2,
+    "counterexamples_to_implied_ban": 1,
+    "after_explicit_bridge": "Standing(a,b) -> ban_deception_a_to_b",
+    "satisfying_stronger_premises": 1,
+    "remaining_counterexamples": 0,
+    "epistemic_limit": "The added norm is a substantive premise, not a derivation from standing alone; this does not test Kant's full practical reasoning"
+  },
+  "refs": [
+    {
+      "id": "KANT429",
+      "url": "https://korpora.org/kant/aa04/429.html",
+      "kind": "digital_AA_not_1785_1786_image",
+      "lines": "02-12"
+    },
+    {
+      "id": "KANT430",
+      "url": "https://korpora.org/kant/aa04/430.html",
+      "kind": "digital_AA",
+      "lines": "01-09,18-27"
+    },
+    {
+      "id": "KANT436",
+      "url": "https://korpora.org/kant/aa04/436.html",
+      "kind": "digital_AA",
+      "lines": "01-10,15-28"
+    },
+    {
+      "id": "KANT438",
+      "url": "https://korpora.org/kant/aa04/438.html",
+      "kind": "digital_AA",
+      "lines": "01-16"
+    },
+    {
+      "id": "DEMAAGT2018",
+      "url": "https://link.springer.com/article/10.1007/s10677-018-9925-3",
+      "kind": "open_publisher_HTML_sections_2_to_6"
+    },
+    {
+      "id": "KORSGAARD2021",
+      "url": "https://bpb-us-e1.wpmucdn.com/sites.harvard.edu/dist/e/97/files/2022/05/CMK.Valuing.Our_.Humanity.pdf",
+      "kind": "author_manuscript_section_III_IV_with_two_screenshots",
+      "published_doi": "10.1093/oso/9780198824930.003.0009"
+    },
+    {
+      "id": "BIONDI2024",
+      "url": "https://www.cambridge.org/core/journals/kantian-review/article/matter-and-form-of-kants-moral-law/63C2D0844178F5B089FA531D1FC6B4DD",
+      "kind": "open_publisher_HTML_sections_3_1_to_3_3"
+    },
+    {
+      "id": "REATH2013",
+      "url": "https://academic.oup.com/book/9050/chapter-abstract/155574288",
+      "kind": "official_abstract_and_third_party_academic_book_review_only",
+      "review_url": "https://ndpr.nd.edu/reviews/kant-on-practical-justification-interpretive-essays/"
+    }
+  ],
+  "no_CI": true,
+  "early_print_A1_A2_D3": "not_examined_here",
+  "philosophical_proof_engine": "not_run",
+  "old_blind_review_commit": "e28c7a7767aec1eace506a481459fe401c8cb13b"
+}
