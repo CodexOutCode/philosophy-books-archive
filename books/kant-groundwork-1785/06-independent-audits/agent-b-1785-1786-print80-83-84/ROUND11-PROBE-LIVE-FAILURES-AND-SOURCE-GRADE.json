@@ -1,0 +1,68 @@
+{
+  "round": 11,
+  "date": "2026-11-02",
+  "project": "Kant Groundwork original print Agent B",
+  "pr": 51,
+  "main_pr": 38,
+  "script": "ia_iiif_print_probe.py",
+  "verification": {
+    "repo_blob_sha": "a433792bd562efc1fa2efee551be933a5099e934",
+    "local_git_hash": "a433792bd562efc1fa2efee551be933a5099e934",
+    "byte_identical": true,
+    "local_python_tests_passed": 13,
+    "local_python_tests_total": 13,
+    "syntax_py_compile_passed": true,
+    "github_actions_ci_ran": false
+  },
+  "functional_changes": [
+    "auto v3 to v2 fallback",
+    "reject HTTP-200 JSON without Canvas",
+    "log exact endpoints for both protocol failures",
+    "manual printed-page anchor mapping only",
+    "deny printed page requests with no anchor",
+    "example unverified anchor no longer downloads"
+  ],
+  "live_attempts": [
+    {
+      "year": 1785,
+      "holding": "NYPL",
+      "IA_id": "grundlegungzurm00vorlgoog",
+      "manifest_v3": "https://iiif.archive.org/iiif/3/grundlegungzurm00vorlgoog/manifest.json",
+      "manifest_v2": "https://iiif.archive.org/iiif/grundlegungzurm00vorlgoog/manifest.json",
+      "v3_error": "URLError [Errno -3] Temporary failure in name resolution",
+      "v2_error": "URLError [Errno -3] Temporary failure in name resolution",
+      "local_output": "/mnt/data/ia_probe_round11_a1/evidence.json",
+      "downloaded_images": 0,
+      "D3": false
+    },
+    {
+      "year": 1786,
+      "holding": "University of Lausanne",
+      "IA_id": "grundlegungzurm01kantgoog",
+      "manifest_v3": "https://iiif.archive.org/iiif/3/grundlegungzurm01kantgoog/manifest.json",
+      "manifest_v2": "https://iiif.archive.org/iiif/grundlegungzurm01kantgoog/manifest.json",
+      "v3_error": "URLError [Errno -3] Temporary failure in name resolution",
+      "v2_error": "URLError [Errno -3] Temporary failure in name resolution",
+      "local_output": "/mnt/data/ia_probe_round11_a2/evidence.json",
+      "downloaded_images": 0,
+      "D3": false
+    }
+  ],
+  "scholarly_source": {
+    "uri": "https://groundlaying.appspot.com/faq.html",
+    "classification": "Stephen Orr first-person FAQ",
+    "key_distinction": "1786v is a first-published 2013 born-digital emended second edition; not an 1786 author printed edition; Maxime→Materie is an emendation",
+    "source_grade": "EDITORIAL_AUTHORITY_NOT_PRINT_IMAGE"
+  },
+  "core_print_targets": {
+    "A1_pages_80_83_84": "BLOCKED",
+    "A2_pages_80_83_84": "BLOCKED",
+    "new_D3": 0
+  },
+  "governance": {
+    "PR38_unmodified": true,
+    "PR51_draft": true,
+    "CI_or_actions_ran": false,
+    "external_repro_requests_sent": false
+  }
+}
