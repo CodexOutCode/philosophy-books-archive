@@ -186,6 +186,5 @@ def main():
     print(json.dumps(result,indent=2,ensure_ascii=False))
     return 0 if result['status'].startswith('MANIFEST_PARSED') else 2
 
-
 if __name__=='__main__':
     raise SystemExit(main())
