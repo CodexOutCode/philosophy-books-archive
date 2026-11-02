@@ -1,6 +1,6 @@
-# A｜统一精读读本·第九节：信念不轻易改变，为什么观念却天天翻新？
+# 第二卷第四章｜信念不轻易改变，为什么观念却天天翻新？
 
-> **第九轮新写的第二卷第四章《群体的信念和意见的变易范围》连续原创中文精读**（B2C4-P005–P016等主干，详核 P007–P010 及该章后文意见变化）。接[第二卷第三章·领袖、重复与威望](PILOT-07-LEADERS-PRESTIGE.md)。基础为[1895法文公版原典](https://www.gutenberg.org/files/24007/24007-h/24007-h.htm)、[N18信念衰退11句及邻文](../02-annotations/sentence-samples/N18-belief-decline-reading.md)、[N24革命与保守作用的跨章批注](../02-annotations/sentence-samples/N24-revolution-conservatism-reading.md)。全程只写研究评论，不将历史作者关于革命、社会控制的论述改写成实际行动指南；也不重计N01–N32。
+> **第二卷第四章《群体的信念和意见的变易范围》连续原创中文精读**（B2C4-P005–P016等主干，详核 P007–P010 及该章后文意见变化）。接[第二卷第三章·领袖、重复与威望](PILOT-07-LEADERS-PRESTIGE.md)。基础为[1895法文公版原典](https://www.gutenberg.org/files/24007/24007-h/24007-h.htm)、[N18信念衰退11句及邻文](../02-annotations/sentence-samples/N18-belief-decline-reading.md)、[N24革命与保守作用的跨章批注](../02-annotations/sentence-samples/N24-revolution-conservatism-reading.md)。全程只写研究评论，不将历史作者关于革命、社会控制的论述改写成实际行动指南；也不重计N01–N32。
 
 ## 第一处冲突：变动的意见，是否意味着变动的社会？
 
