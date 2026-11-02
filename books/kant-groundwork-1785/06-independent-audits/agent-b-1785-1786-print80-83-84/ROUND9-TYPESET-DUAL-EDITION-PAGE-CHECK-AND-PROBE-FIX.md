@@ -3,7 +3,7 @@
 **本轮实际交付（非重复书目）**：
 - 新增对1785和1786两版**各p80、p83、p84共六个页位置**的已渲染PDF截图逐页核对；
 - 修复本PR的`facsimile_probe.py`：**优先使用IIIF画布真实Annotation中声明的图片URL**，不再先拼一个可能失效的缩小图片URL；适配IIIF ImageService3；对异常短的伪图片响应拒绝；当Manifest或DNS失败，仍写出`probe.json`明确`D3_verified=false`；
-- 本地另写一个重构实现的9项离线fixture测试，均通过；对实际仓库补丁完成了静态断言和Github回读。**不可将本地同类实现测试等同为已直接运行GitHub字节级补丁**。没有调用GitHub Actions/CI；
+- 本地另写一个重构实现的10项离线fixture测试，均通过；对实际仓库补丁完成了静态断言和Github回读。**不可将本地同类实现测试等同为已直接运行GitHub字节级补丁**。没有调用GitHub Actions/CI；
 - 真实容器网络对Paderborn DNS失败（`URLError [Errno -3] Temporary failure in name resolution`）；**本轮1785/1786目标原印像素仍0张**，D3全部BLOCKED。
 
 ## 1. 六幅页图的身份说明：它们是**Orr重新排印**，不是1785或1786古书摄影影像
@@ -54,8 +54,8 @@ https://digital.ub.uni-paderborn.de/i3f/v20/8074371/manifest
 1. 优先选用Annotation声明的HTTPS `resource.@id`；若无，才根据明确声明的`service.@id`和API版本推导图片URL；
 2. IIIF 3的`ImageService3`采用`/full/max/0/default.jpg`，IIIF 2使用`/full/!2400,2400/0/default.jpg`；
 3. 响应少于16字节时拒绝认作JPEG/PNG候选；避免短HTML/伪图片冒充；
-4. Manifest读取、页序定位失败也写`probe.json`，记录异常，整体仍`D3_verified=false`；
-5. 将脚本内离线测试扩为9项（原6项+直接资源优先+v3服务+DNS失败留痕）。补丁经GitHub回读及静态结构校验；同时在本地重构实现进行了9/9 fixture测试与`py_compile`检查。**此处不宣称仓库脚本本身已被下载到本地执行**（当前从GitHub连接器到离线容器无法自动文件同步）。
+4. 新增源路径回退：直接图片URL下载失败或返回伪图片时，再尝试同一Canvas真正声明的IIIF Image Service，逐一保留失败原因；\n5. Manifest读取、页序定位失败也写`probe.json`，记录异常，整体仍`D3_verified=false`；
+6. 将脚本内离线测试扩为10项（原6项+直接资源优先+v3服务+DNS失败留痕+直接资源失败时回退Image Service）。补丁经GitHub回读及静态结构校验；同时在本地重构实现进行了10/10 fixture测试与`py_compile`检查。**此处不宣称仓库脚本本身已被下载到本地执行**（当前从GitHub连接器到离线容器无法自动文件同步）。
 
 测试均是离线虚构机构`example.edu`的fixture，绝非对1786官方馆藏实际图片的联网集成通过。联网探针实际运行失败；不能升级D3。
 
