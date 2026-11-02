@@ -1,13 +1,13 @@
 # A｜《乌合之众》统一精读读本：编排与双向索引
 
-> 2026-11-01；状态：有界新编排样稿。**不是新译全书、不是出版稿、不是重做 N01–N32。**
+> 2026-11-02；状态：**V1章节齐稿，进入统稿静态审查**。本成果是以原书顺序重写的**批评性中文精读**，不是1895全文逐句新译、不是最终学术出版稿、不是重做N01–N32。
 
 ## 如何使用这本读本
 
 1. 先按以下 **1895 年原书的序言、导论、三卷十三章** 阅读，别拿研究批次 N 代替章节。章节/段号沿用 [CHAPTERS](../01-sources/CHAPTERS.md) 的 Gutenberg HTML 定位约定；每个 P 标记是**项目自建的 HTML p 序列**，非初版印刷页码。
 2. 每章表内“选段”是 [30 项当前批注](../02-annotations/annotations.json) **已入选的源段锚**，不是宣称全文已核阅；LB 可以跨章出现。
 3. 正式论证、反证与改判条件在 [N32 覆盖表](../03-comparisons/N32-CLOSING-COVERAGE.md)；句级结构见各条的句册。下列 PDF 是**历史可视化辅助**，不等于新书终稿，修订后以当前 JSON/主批注为准。
-4. 按原书顺序连续试读**十节**：[第一卷第一章·心理群体](PILOT-00-CROWD-DEFINITION.md) → [第一卷第二章§1·冲动与道德](PILOT.md) → [同章§2·证言与纠错](PILOT-02-OBSERVATION.md) → [第一卷第三章·推理与图像](PILOT-03-REASON-IMAGES.md) → [第一卷第四章·政治信念与宗教形式](PILOT-04-RELIGIOUS-FORM.md) → [第二卷第一章·远近因、制度与教育](PILOT-05-REMOTE-CAUSES.md) → [第二卷第二章·词语、幻想、经验与理性](PILOT-06-IMMEDIATE-FACTORS.md) → [第二卷第三章·领袖、重复与威望](PILOT-07-LEADERS-PRESTIGE.md) → [第二卷第四章·持久信念与浮动意见](PILOT-08-FIXED-MOBILE-BELIEFS.md) → [第三卷第一章·匿名、同质与异质群体分类](PILOT-09-GROUP-TAXONOMY.md)。上述十节为原创中文连贯精读解说，不是原书逐句翻译或N01–N32新增句数。
+4. **V1现有16篇连续精读草稿**，按原书顺序：[序言](PILOT-PREF-SCIENCE-AND-LIMITS.md) → [导论](PILOT-INTRO-ERA-OF-CROWDS.md) → [第一卷第一章](PILOT-00-CROWD-DEFINITION.md) → [第一卷第二章·上](PILOT.md) → [第一卷第二章·下](PILOT-02-OBSERVATION.md) → [第一卷第三章](PILOT-03-REASON-IMAGES.md) → [第一卷第四章](PILOT-04-RELIGIOUS-FORM.md) → [第二卷第一章](PILOT-05-REMOTE-CAUSES.md) → [第二卷第二章](PILOT-06-IMMEDIATE-FACTORS.md) → [第二卷第三章](PILOT-07-LEADERS-PRESTIGE.md) → [第二卷第四章](PILOT-08-FIXED-MOBILE-BELIEFS.md) → [第三卷第一章](PILOT-09-GROUP-TAXONOMY.md) → [第三卷第二章](PILOT-10-CRIMINAL-CROWDS.md) → [第三卷第三章](PILOT-11-CRIMINAL-JURIES.md) → [第三卷第四章](PILOT-12-ELECTORAL-CROWDS.md) → [第三卷第五章](PILOT-13-PARLIAMENT-END.md)。**此处“覆盖”指每个原书位置都有一篇研究性连读稿，不是全文逐句翻译、全部史料页图校勘或外部学术审稿完成。**
 
 ## 可连读的拟编排目录（章节顺序与源段）
 
