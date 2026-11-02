@@ -1,0 +1,189 @@
+{
+  "schema_version": "0.1",
+  "date": "2026-11-02",
+  "status": "author_side_formal_gap_tests_not_independent_philosophy_pass",
+  "question": "Does interest-independent validity entail self-legislation, universal scope, and Humanity Formula's material end?",
+  "sources": [
+    {
+      "id": "K431",
+      "url": "https://korpora.org/kant/aa04/431.html",
+      "read_level": "AA1903 digital original German lines10-24"
+    },
+    {
+      "id": "K432",
+      "url": "https://korpora.org/kant/aa04/432.html",
+      "read_level": "AA1903 digital original German lines05-24"
+    },
+    {
+      "id": "K440",
+      "url": "https://korpora.org/kant/aa04/440.html",
+      "read_level": "AA1903 digital original German lines16-24"
+    },
+    {
+      "id": "KLEINGELD_2023",
+      "url": "https://link.springer.com/article/10.1007/s11406-023-00642-z",
+      "read_level": "publisher open HTML §§2,4,6 selectively read"
+    },
+    {
+      "id": "BAIASU_2023",
+      "url": "https://link.springer.com/article/10.1007/s11406-023-00613-4",
+      "read_level": "publisher open HTML §§2-3 selectively read"
+    },
+    {
+      "id": "OSHEA_2015",
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/ejop.12044",
+      "read_level": "publisher open HTML §§III-IV selectively read"
+    },
+    {
+      "id": "REATH_2006",
+      "url": "https://academic.oup.com/book/6528/chapter/150441098",
+      "read_level": "publisher indexed excerpt/search preview ONLY; direct open failed"
+    }
+  ],
+  "predicates": {
+    "I": "Highest law's authority depends on agent's contingent interest",
+    "C": "Law is categorical/unconditionally binding by the hypothesized normative account",
+    "S": "Agent regards herself as source/author of universally applicable law rather than only subject to external authority",
+    "W": "Agent arbitrarily chooses her own private law ('self' in weak voluntaristic sense)",
+    "U": "Public universal legislation has same law applicable to everyone including legislator",
+    "H": "Every rational person treated as material limiting end (and positive duties separately derived)",
+    "P": "Agent can use public-legislation formula as an evaluative test",
+    "N": "That procedure has been independently shown to possess supreme binding force"
+  },
+  "obligations": [
+    {
+      "id": "P0_NO_INTEREST",
+      "premises": [
+        "C"
+      ],
+      "target": "not I",
+      "anchor": "AA4:432.05-11",
+      "status": "AUTHOR_SUPPORT_NOT_BASE_PROOF"
+    },
+    {
+      "id": "P1_AUTHORSHIP",
+      "premises": [
+        "not I",
+        "C"
+      ],
+      "target": "S",
+      "anchor": "AA4:431.19-24 + 432.12-24",
+      "status": "REVISE_INSUFFICIENT_FROM_NO_INTEREST_ALONE"
+    },
+    {
+      "id": "P2_UNIVERSAL",
+      "premises": [
+        "W"
+      ],
+      "target": "U",
+      "anchor": "AA4:431.16-18 + 433.12-19",
+      "status": "REVISE_BARE_SELF_AUTHORSHIP_IS_WEAKER_THAN_KANTS_COMPLETE_FORMULA"
+    },
+    {
+      "id": "P3_MATERIAL_END",
+      "premises": [
+        "U"
+      ],
+      "target": "H",
+      "anchor": "AA4:431.12-17 + 437.21-438.07",
+      "status": "REVISE_REQUIRES_SECOND_FORMULA_MATERIAL_PREMISE"
+    },
+    {
+      "id": "P4_UNCONDITIONAL_NORMATIVITY",
+      "premises": [
+        "P"
+      ],
+      "target": "N",
+      "anchor": "AA4:432.18-24 + AA4:440.20-24",
+      "status": "REVISE_TEST_IS_NOT_INDEPENDENT_DEDUCTION_OF_BINDINGNESS"
+    }
+  ],
+  "countermodels": [
+    {
+      "id": "CM_EXTERNAL_RATIONAL_AUTHORITY",
+      "targets": [
+        "P1_AUTHORSHIP"
+      ],
+      "facts": {
+        "I": false,
+        "C": true,
+        "S": false
+      },
+      "explanation": "Non-interest-dependent categorical rational standard modeled as externally authoritative; a logical rival account, not proof that Kant adopts it",
+      "source_ids": [
+        "REATH_2006",
+        "OSHEA_2015"
+      ]
+    },
+    {
+      "id": "CM_PRIVATE_VOLUNTARISM",
+      "targets": [
+        "P2_UNIVERSAL"
+      ],
+      "facts": {
+        "W": true,
+        "U": false
+      },
+      "explanation": "Bare personal choice does not yield common universally valid law; not a counterexample to Kant's stronger self-universal-legislation concept",
+      "source_ids": [
+        "K431",
+        "KLEINGELD_2023",
+        "BAIASU_2023"
+      ]
+    },
+    {
+      "id": "CM_PUBLIC_TEST_NO_FOUNDATION",
+      "targets": [
+        "P4_UNCONDITIONAL_NORMATIVITY"
+      ],
+      "facts": {
+        "P": true,
+        "N": false
+      },
+      "explanation": "Taking public legislation as a test is compatible at minimal semantics with disputing the test's unconditional authority",
+      "source_ids": [
+        "K432",
+        "K440",
+        "OSHEA_2015"
+      ]
+    },
+    {
+      "id": "CM_UNIVERSAL_FORM_WITH_UNDETERMINED_END",
+      "targets": [
+        "P3_MATERIAL_END"
+      ],
+      "facts": {
+        "U": true,
+        "H": false
+      },
+      "explanation": "Universal form proposition alone does not include independent value premise of every rational subject as end",
+      "source_ids": [
+        "K431",
+        "KLEINGELD_2023"
+      ]
+    }
+  ],
+  "source_scope_boundaries": [
+    "No 1785 A1 or 1786 A2 actual print-page facsimiles inspected; no D3 increment",
+    "Countermodels refute logical shortcuts defined by project, not Kant's complete theory",
+    "P0 exclusion of interests does not by itself prove existence of an unconditional law",
+    "Kleingeld's autonomy political analogy interprets maxims/legislative model but does not itself independently validate moral authority",
+    "O'Shea's radical constructivism critique is not Kant's literal position",
+    "Reath's chapter only publisher indexed excerpt was accessible"
+  ],
+  "prohibited_inferences": [
+    "NOT_INTEREST_GROUNDED⇒SELF_LEGISLATION_UNIQUE_PROVEN",
+    "SELF_LAW_WEAK_PERSONAL_CHOICE⇒UNIVERSAL_MORAL_LAW",
+    "AS_IF_UNIVERSAL_LEGISLATION_TEST⇒CATEGORICAL_LAW_EXISTS_AND_IS_BINDING",
+    "UNIVERSAL_FORM⇒HUMANITY_ENDS_MATERIAL_WITHOUT_EXTRA_PREMISE",
+    "POLITICAL_REPRESENTATION_ANALOGY⇒MORAL_LEGISLATIVE_AUTHORITY_IS_FULLY_PROVED",
+    "FOUR_MINIMAL_COUNTERMODELS⇒KANTS_COMPLETE_ARGUMENT_DISPROVED"
+  ],
+  "review": {
+    "agent_a_PR52": "independent two core gates REVISE",
+    "project_final_philosophy_passes": "0/7",
+    "agent_b_print_p80_p83_p84": "separate task unresolved",
+    "github_actions_ci": "not_run",
+    "pr38": "Draft unmerged"
+  }
+}
