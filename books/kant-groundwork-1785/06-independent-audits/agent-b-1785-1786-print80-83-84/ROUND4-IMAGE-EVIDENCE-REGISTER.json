@@ -1,0 +1,95 @@
+{
+  "schema_version": "1.0",
+  "audit": "Agent B round 4 original print direct JPEG",
+  "date": "2026-11-02",
+  "main_pr": 38,
+  "independent_pr": 51,
+  "collection": {
+    "institution": "Erzbischöfliche Akademische Bibliothek Paderborn / Universitätsbibliothek Paderborn digital",
+    "item_id": "8074371",
+    "edition": "1786 Zweyte Auflage Riga Hartknoch",
+    "catalog_url": "https://digital.ub.uni-paderborn.de/eab/content/titleinfo/8074371",
+    "official_manifest": "https://digital.ub.uni-paderborn.de/i3f/v20/8074371/manifest",
+    "rights": "CC BY 4.0"
+  },
+  "actual_pixel_images_seen": [
+    {
+      "printed_page": "title",
+      "image_id": "8078904",
+      "url": "https://digital.ub.uni-paderborn.de/eab/download/webcache/0/8078904",
+      "content_seen": [
+        "Immanuel Kant",
+        "Zweyte Auflage",
+        "Riga bey Johann Friedrich Hartknoch",
+        "1786"
+      ],
+      "status": "D3_VISUALLY_READ"
+    },
+    {
+      "printed_page": 25,
+      "image_id": "8078947",
+      "url": "https://digital.ub.uni-paderborn.de/eab/download/webcache/0/8078947",
+      "content_seen": [
+        "printed page 25",
+        "Zweyter Abschnitt"
+      ],
+      "status": "D3_VISUALLY_READ"
+    },
+    {
+      "printed_page": 87,
+      "image_id": "8079009",
+      "url": "https://digital.ub.uni-paderborn.de/eab/download/webcache/0/8079009",
+      "content_seen": [
+        "printed page 87",
+        "Die Autonomie des Willens als oberstes Princip der Sittlichkeit",
+        "der Wille jedes vernünftigen Wesens an sie",
+        "als Bedingung nothwendig gebunden sey"
+      ],
+      "status": "D3_VISUALLY_READ"
+    }
+  ],
+  "independent_adjacent_locus": {
+    "id": "X-440-IHR-SIE",
+    "printed_page": 87,
+    "original_line": 17,
+    "AA": "4:440.21-23",
+    "A1_1785": "an ihr",
+    "A1_evidence_level": "D1_Orr_only",
+    "A1_image_seen": false,
+    "A2_1786": "an sie",
+    "A2_evidence_level": "D3_ORIGINAL_PRINT_DIRECT_VISUAL",
+    "A2_image_seen": true,
+    "A2_direct_image_url": "https://digital.ub.uni-paderborn.de/eab/download/webcache/0/8079009",
+    "full_dual_edition_D3": false,
+    "upgrades_main_register": false
+  },
+  "target_pages": [
+    {
+      "printed_page": 80,
+      "expected_canvas_id": "8079002",
+      "image_url_tested": "https://digital.ub.uni-paderborn.de/eab/download/webcache/0/8079002",
+      "image_seen": false,
+      "status": "BLOCKED"
+    },
+    {
+      "printed_page": 83,
+      "expected_canvas_id": "8079005",
+      "image_url_tested": "https://digital.ub.uni-paderborn.de/eab/download/webcache/0/8079005",
+      "image_seen": false,
+      "status": "BLOCKED"
+    },
+    {
+      "printed_page": 84,
+      "expected_canvas_id": "8079006",
+      "image_url_tested": "https://digital.ub.uni-paderborn.de/eab/download/webcache/0/8079006",
+      "image_seen": false,
+      "status": "BLOCKED"
+    }
+  ],
+  "A1_1785_any_new_image_seen": false,
+  "target_page_1785_1786_D3_new": 0,
+  "adjacent_A2_p87_D3_new": 1,
+  "no_actions_ci": true,
+  "no_merge": true,
+  "PR38_files_changed": false
+}
