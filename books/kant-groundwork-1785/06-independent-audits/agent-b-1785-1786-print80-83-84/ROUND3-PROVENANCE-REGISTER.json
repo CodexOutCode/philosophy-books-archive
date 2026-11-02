@@ -1,0 +1,113 @@
+{
+  "schema": "agent-b-source-provenance-v1",
+  "date": "2026-11-02",
+  "project": "kant-groundwork-1785",
+  "parent_pr": 51,
+  "main_research_pr": 38,
+  "scope": {
+    "printed_pages": [
+      80,
+      83,
+      84
+    ],
+    "priority_readings": [
+      "p80.7 Maxime/Materie",
+      "p80.14 als/aus",
+      "p83.23 Dennoch/Demnach",
+      "p84.13 aller/allen"
+    ],
+    "adjacent": "p84.6 auch"
+  },
+  "witnesses": [
+    {
+      "id": "A2-LAUSANNE-GBOOKS",
+      "edition": "1786_original_2nd_printed_edition",
+      "holding": "University of Lausanne",
+      "platform": "Google Books",
+      "id_on_platform": "CV4OAAAAQAAJ",
+      "url": "https://books.google.com/books/about/Grundlegung_zur_Metaphysik_der_Sitten.html?id=CV4OAAAAQAAJ",
+      "published": "Riga: J. F. Hartknoch, 1786",
+      "digitized_on": "2007-11-15",
+      "bibliography_confirmed": true,
+      "physical_title_leaf_visual_checked": false,
+      "target_print_page_pixels_visible": false,
+      "download_attempt": "Google Books PDF link returns 403 Forbidden",
+      "evidence": "CATALOG_ONLY"
+    },
+    {
+      "id": "A1-BNF-8R42361",
+      "edition": "1785_original_1st_printed_edition",
+      "holding": "Bibliothèque nationale de France",
+      "shelfmark": "8-R-42361",
+      "catalog_id": "ark:/12148/cb326369696",
+      "url": "https://catalogue.bnf.fr/ark:/12148/cb326369696",
+      "bibliography_confirmed": true,
+      "physical_title_leaf_visual_checked": false,
+      "target_print_page_pixels_visible": false,
+      "evidence": "PHYSICAL_CATALOG_ONLY"
+    },
+    {
+      "id": "A1-BNF-FURSTENBERG",
+      "edition": "1785_original_1st_printed_edition",
+      "holding": "Bibliothèque nationale de France",
+      "shelfmark": "Z FURSTENBERG-143",
+      "catalog_id": "ark:/12148/cb32298817q",
+      "url": "https://catalogue.bnf.fr/ark:/12148/cb32298817q",
+      "bibliography_confirmed_from_search": true,
+      "direct_open_on_second_attempt": "TIMEOUT",
+      "physical_title_leaf_visual_checked": false,
+      "target_print_page_pixels_visible": false,
+      "evidence": "PHYSICAL_CATALOG_ONLY"
+    },
+    {
+      "id": "A1-HATHITRUST-DISCOVERY",
+      "edition": "1785_original_1st_printed_edition_CANDIDATE",
+      "holding": "UNKNOWN",
+      "platform": "HathiTrust via UPenn Online Books Page",
+      "url": "https://onlinebooks.library.upenn.edu/webbin/who/Kant%2C%20Immanuel%2C%201724-1804",
+      "hathitrust_volume_id": null,
+      "target_print_page_pixels_visible": false,
+      "evidence": "INDIRECT_DISCOVERY_ONLY"
+    }
+  ],
+  "confirmed_access_failures": [
+    {
+      "source": "BSB-IIIF-manifest",
+      "url": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10926990/manifest",
+      "error": "UNREACHABLE"
+    },
+    {
+      "source": "Paderborn-IIIF-Canvas-p80",
+      "url": "https://digital.ub.uni-paderborn.de/i3f/v20/8074371/canvas/8079002",
+      "error": "UNREACHABLE"
+    },
+    {
+      "source": "Paderborn-Section2-PDF",
+      "url": "https://digital.ub.uni-paderborn.de/download/pdf/8078946.pdf",
+      "error": "CONTENT_SIZE_EXCEEDS_TOOL_LIMIT",
+      "reported_length_bytes": 18941157
+    },
+    {
+      "source": "GoogleBooks-Lausanne-PDF-download",
+      "url": "https://books.google.com/books/about/Grundlegung_zur_Metaphysik_der_Sitten.html?id=CV4OAAAAQAAJ",
+      "error": "403_FORBIDDEN"
+    },
+    {
+      "source": "GoogleBooks-Lausanne-page80",
+      "url": "https://books.google.com/books?id=CV4OAAAAQAAJ&pg=PA80",
+      "error": "UNREACHABLE"
+    }
+  ],
+  "evidence_gate": {
+    "D3_1785_new": 0,
+    "D3_1786_new": 0,
+    "printed_page_images_visually_inspected": 0,
+    "can_upgrade_main_variant_register": false
+  },
+  "programmatic_policy": {
+    "ci_actions_executed": false,
+    "pr38_untouched": true,
+    "main_branch_untouched": true,
+    "draft_only": true
+  }
+}
