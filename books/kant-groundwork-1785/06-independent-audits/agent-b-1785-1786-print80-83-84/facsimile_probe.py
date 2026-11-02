@@ -206,8 +206,10 @@ class OfflineTests(unittest.TestCase):
     def test_missing_service_fails_closed(self):
         self.assertIsNone(image_ref({"@id": "https://example.edu/c/25"}))
     def test_png_and_jpeg_magic(self):
-        self.assertEqual(ensure_image(b"\xff\xd8\xffabc"), ".jpg")
-        self.assertEqual(ensure_image(b"\x89PNG\r\n\x1a\nabc"), ".png")
+        self.assertEqual(ensure_image(b"\xff\xd8\xff" + bytes(20)), ".jpg")
+        self.assertEqual(ensure_image(b"\x89PNG\r\n\x1a\n" + bytes(20)), ".png")
+        with self.assertRaises(ValueError):
+            ensure_image(b"\xff\xd8\xff")
         with self.assertRaises(ValueError):
             ensure_image(b"<html>not image</html>")
     def test_no_fake_out_of_bounds(self):
