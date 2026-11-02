@@ -756,3 +756,10 @@
 - 已创建 [Issue #54](https://github.com/Urizums/edit-Philosophy-book-adaptation/issues/54)：哲学非循环性**第一阶段盲审隔离**与冻结后作者材料对照。此时只是分工，不称独立盲审已执行。
 - GitHub只读正式 Review 数=0、行内 Review Thread 数=0；PR讨论评论12条均不能等同独立审核；head当时 `1d15e5a68a5ad39739baa9a7c17578940bc6339c` 的commit status列表0条，绝非CI PASS。未运行任何GitHub Actions/CI，PR仍Draft未合并。文本定点AA III074:19–20括注实核准确，原印视觉仍阻塞。
 - [详细审查附录](./MASTER-REVIEW-EVIDENCE-UPDATE-2026-11-02.md)包含B前言/B291术语不同宾语及主线分支交叉比较。下一步请分别指派Issue #53、#54；勿自动重做D55–65。
+
+
+## 2026-11-02｜真实原印来源误标排除和PR可合并状态变化（D65后，非D66）
+
+- 找到**版本身份误导风险**：日语维基外链标注1787第二版原本，却指向DOI`10.3931/e-rara-24939`；ETH官方e-rara书目明确1790年第三未改印版，不能代替1787年原印。另检Wikimedia/BSB 1781、1791、1794原印PDF仅目录元数据、未读取页内文字，现代2016B版重排也不可认作1787实印。
+- 新增`ORIGINAL-B-IMAGE-GATE-CHECK-2026-11-02.md`及10条候选CSV、KCPR-150。BBAW真正1787二版G18<2>纸本与数字拍摄确存，但B74/B156/B275/B279/B291的可直接目视正文图**仍为0张、BLOCKED**。因此这是**排除假阳性和确认馆藏**，不是完成原印校勘。
+- 同日对PR#40的远端read报告早前head`7b66513e...`上`mergeable=true`，更正上一快照false；实际branch与main主线2提交的文件路径无重合，但true/false均为瞬时API输出。依然Draft、未合并、未运行Actions/CI；非学术/原印验收。
