@@ -1,5 +1,7 @@
 # Agent B｜康德《道德形而上学奠基》1785／1786原印p80、83、84证据核验
 
+> **2026-11-02 接力更新｜独立外部图证工单 #56**：已将长期无法取得A1/A2原印第80、83、84页的阻塞收敛到 [GitHub Issue #56](https://github.com/Urizums/edit-Philosophy-book-adaptation/issues/56)。它精确列出BSB1785（Res/Ph.pr.705）、Paderborn1786（8074371）及BnF两版馆藏、六页目标与D3通过条件；**没有对外联系馆方、下单或付款**。本轮检查时[主PR #38](https://github.com/Urizums/edit-Philosophy-book-adaptation/pull/38)头部提交为`7195769ff0915ad4521c86da706fcf4f79ac833d`，其`01-sources/variant-register.json`及`ADJACENT-SECOND-SECTION-EDITION-LOCI-2026.json`依然保留上述主异文原图未验，**A1主九项D3 0/9、A2 8/9，目标p80/83/84双版D3仍未完成**。请不要再反复提交相同网络DNS失败日志；只有拿到原书目标页像素、新独立馆藏真实照片或发现会影响校勘的确实错误，才新增D3或升级验收。PR #51维持Draft；禁止Actions/CI。
+
 > **持续接力索引（截至2026-11-02第十二次推进）**：本文A–E为第一轮图证基线，不能据其篇名把本系列11轮后续调研或工具测试计为新增目标页D3。独立取证的**原印p80/p83/p84六张跨版目标页仍全部未目视**。后续详细证据在同目录`ACCESS-BLOCKERS.md`及`ROUND2–ROUND11`文件中；优先实际执行[BSB单页影像/文献传递](https://www.digitale-sammlungen.de/de/faq)对1785原书`Res/Ph.pr. 705`的p80/83/84取证，与[已备好的BnF八页双版咨询包](./ROUND7-BNF-SINDBAD-EIGHT-PAGE-REQUEST-PACKET.md)并行。官方[帕德博恩1786二版馆藏](https://digital.ub.uni-paderborn.de/eab/content/titleinfo/8074371)及其IIIF Range仍只能定位Canvas，p80/83/84没有可阅览像素。**未对任何馆方发信、付款；不运行CI；本分支只供独立证据交付。**
 
 - 核验日期：2026-11-02
