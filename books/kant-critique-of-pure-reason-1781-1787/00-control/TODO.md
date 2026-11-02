@@ -114,6 +114,8 @@
 
 | K74 | P1 | D64 Heidemann2023材料依赖的敌意审计：原始外感官输入/当前感受能力/现实外在经验/特定外物时间指称 | K52,K55,K56,K57,K58,K59,K60,K61,K62,K63,K65,K66,K67,K68,K69,K70,K71,K72,K73 | d64-heidemann-material-dependence-time-indexed-adversarial-audit.md、d64-material-origin-present-reality-audit-ledger.csv、d64-material-dependence-time-indexed-proof-map.json、KCPR-141–143（重复全文旧KCPR-108/140不计独立来源） | B279注3原典明定梦/幻象可再现既往外感官知觉，一般外在经验与当前个案分开；AA III070 B67内在经验表象材料来自外感官；Heidemann全文4-5节同时提出自我感发/材料依赖与有限话语性认识及需要感性给予，结尾承认非终极全能反怀疑论 | IN_PROGRESS | R64-01–26、独立局部图20节点23边；PAST→当前token不蕴含，FINITE→泛感性给予比外物现时存在弱；T→E一般的无循环支持仍OPEN；B1787原印正文页图0，新独立盲审0 | D65只核“一般感性给予→专门外在空间感官实际给予”桥，标PASS/OPEN并考虑交主代理，无限综述停止；PR #40 Draft且禁Actions/CI |
 
+| K75 | P1 | D65 收束“泛感性给予→空间外感官材料→真实外在经验”三门独立性，交主代理有界验收，不自动展开D66 | K39,K41,K42,K43,K52,K55,K56,K57,K58,K59,K60,K65,K66,K67,K68,K69,K70,K71,K72,K73,K74 | d65-sensible-givenness-outer-actuality-final-gate.md、d65-sensibility-outer-actuality-evidence-ledger.csv、d65-sensible-givenness-outer-reality-gates.json、00-control/MASTER-REVIEW-D65.md、KCPR-144–146 | B74 AA III074明确经验性感觉“预设对象实际在场”但非特定空间外物的独立存在证明；B33–38外感官空间/内感官时间形式有别；B67/B156与Heidemann材料依赖为更强系统主张；B279历史外知觉复现不保证当前token；GEN-SENSORY→SPEC-OUTER→ACTUAL-OUTER门未获独立证明 | AUTHOR_RESEARCH_BOUNDED_COMPLETE / MASTER_REVIEW_REQUIRED | R65-01–26、局部图20节点24边、主代理验收包；原典AA文本核验已到达本批停止条件，B1787原印正文页目视0，独立哲学盲审0，B275完全非循环证成OPEN，Dicker全文未得 | 停止无限重复研究；主代理按MASTER-REVIEW-D65审阅并裁决，只有新原印页/原论文全文/独立盲审意见或具体原典错位才开启定向任务；PR保持Draft禁Actions/CI |
+
 ## 固定阶段终点
 
 本阶段目标是建立研究工作台和明确下一项原典核验任务；不宣称完成全书校勘、全书翻译或现代研究系统综述。遇到新问题时新增 TODO，不扩大已冻结批次。
