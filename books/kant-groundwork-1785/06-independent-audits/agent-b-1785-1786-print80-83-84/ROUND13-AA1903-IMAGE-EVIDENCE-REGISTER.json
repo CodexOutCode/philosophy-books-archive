@@ -1,0 +1,96 @@
+{
+  "schema_version": "Agent-B-AA1903-visual-round13",
+  "date": "2026-11-02",
+  "scope": "AA 1903 IV:436/438 separate printed editorial edition",
+  "work": "Grundlegung zur Metaphysik der Sitten",
+  "source": {
+    "institution": "Wikimedia Commons hosted scan",
+    "historical_print": "Königlich-Preußische Akademie der Wissenschaften, Band IV, 1903, ed. Paul Menzer",
+    "scan_landing": "https://commons.wikimedia.org/wiki/File:Immanuel_Kant%27s_gesammelte_Schriften._Band_4_-_Grundlegung_zur_Metaphysik_der_Sitten.pdf",
+    "original_pdf": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Immanuel_Kant%27s_gesammelte_Schriften._Band_4_-_Grundlegung_zur_Metaphysik_der_Sitten.pdf",
+    "pages_total": 82,
+    "file_size_approx": "1.63MB",
+    "visual_evidence_source": "web.run screen of PDF after opening original file"
+  },
+  "visual_pages": [
+    {
+      "AA_printed_page": 436,
+      "pdf_page_zero_based": 54,
+      "pdf_page_reader_one_based": 55,
+      "pdf_page_link": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Immanuel_Kant%27s_gesammelte_Schriften._Band_4_-_Grundlegung_zur_Metaphysik_der_Sitten.pdf#page=55",
+      "physical_print_page_heading_visually_seen": true,
+      "readings": [
+        "2) eine Materie",
+        "aus eigener Gesetzgebung"
+      ],
+      "grade": "AA1903_PRINT_IMAGE_VISUAL_NOT_A1_A2"
+    },
+    {
+      "AA_printed_page": 438,
+      "pdf_page_zero_based": 56,
+      "pdf_page_reader_one_based": 57,
+      "pdf_page_link": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Immanuel_Kant%27s_gesammelte_Schriften._Band_4_-_Grundlegung_zur_Metaphysik_der_Sitten.pdf#page=57",
+      "physical_print_page_heading_visually_seen": true,
+      "readings": [
+        "Demnach muß",
+        "Gesetzen äußerlich",
+        "(aller vernünftigen Wesen)",
+        "allen vernünftigen Wesen vorschreibt"
+      ],
+      "grade": "AA1903_PRINT_IMAGE_VISUAL_NOT_A1_A2",
+      "disambiguation": "Early parenthetical '(aller vernünftigen Wesen)' is NOT the later 'allen ... vorschreibt' variant locus"
+    }
+  ],
+  "variant_map": [
+    {
+      "id": "p80-maxime",
+      "A1_1785_D1": "Maxime",
+      "A2_1786_D1": "Maxime",
+      "AA1903_visual": "Materie",
+      "author_A1_paper_visual_verified": false,
+      "author_A2_paper_visual_verified": false
+    },
+    {
+      "id": "p80-als-aus",
+      "A1_1785_D1": "als",
+      "A2_1786_D1": "aus",
+      "AA1903_visual": "aus",
+      "author_A1_paper_visual_verified": false,
+      "author_A2_paper_visual_verified": false
+    },
+    {
+      "id": "p83-denn",
+      "A1_1785_D1": "Dennoch",
+      "A2_1786_D1": "Demnach",
+      "AA1903_visual": "Demnach",
+      "author_A1_paper_visual_verified": false,
+      "author_A2_paper_visual_verified": false
+    },
+    {
+      "id": "p84-auch",
+      "A1_1785_D1": "auch äusserlich",
+      "A2_1786_D1": "äußerlich",
+      "AA1903_visual": "äußerlich",
+      "author_A1_paper_visual_verified": false,
+      "author_A2_paper_visual_verified": false
+    },
+    {
+      "id": "p84-aller",
+      "A1_1785_D1": "aller",
+      "A2_1786_D1": "aller",
+      "AA1903_visual": "allen",
+      "author_A1_paper_visual_verified": false,
+      "author_A2_paper_visual_verified": false
+    }
+  ],
+  "new_AA1903_print_pages_visually_verified": 2,
+  "new_A1_1785_target_print_pages": 0,
+  "new_A2_1786_target_print_pages": 0,
+  "D3_1785_1786_change": false,
+  "controls": {
+    "PR38_modified": false,
+    "PR51_keep_draft": true,
+    "GitHub_Actions_CI_run": false,
+    "external_reproduction_order_sent": false
+  }
+}
