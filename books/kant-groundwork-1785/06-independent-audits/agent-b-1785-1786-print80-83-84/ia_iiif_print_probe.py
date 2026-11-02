@@ -5,7 +5,7 @@ Examples:
   python ia_iiif_print_probe.py --self-test
   python ia_iiif_print_probe.py --item grundlegungzurm01kantgoog --inspect
   python ia_iiif_print_probe.py --item grundlegungzurm00vorlgoog --indices 90 91 92 --download
-  python ia_iiif_print_probe.py --item grundlegungzurm01kantgoog --anchor-index 30 --anchor-print-page 25 --printed-pages 80 83 84 --download
+  python ia_iiif_print_probe.py --item grundlegungzurm01kantgoog --anchor-index 30 --anchor-print-page 25 --printed-pages 80 83 84
 The --indices are ZERO-BASED CANVAS SEQUENCE INDICES, NOT PRINTED PAGE NUMBERS.
 The example anchor is illustrative only; verify any anchor against original print pixels.
 """
