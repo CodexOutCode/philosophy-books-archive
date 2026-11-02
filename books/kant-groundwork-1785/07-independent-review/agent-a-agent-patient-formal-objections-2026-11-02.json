@@ -1,0 +1,249 @@
+{
+  "schema_version": "1.0",
+  "title": "Agent A Round 03: bad-will protection, normative standing and typed non-entailment tests",
+  "date": "2026-11-02",
+  "project": "kant-groundwork-1785",
+  "repo": "Urizums/edit-Philosophy-book-adaptation",
+  "branch": "review/kant-groundwork-agent-a-blind-20261102",
+  "prior_blind_commit": "e28c7a7767aec1eace506a481459fe401c8cb13b",
+  "state": "POST_UNBLINDING_INDEPENDENT_ADVERSARIAL_REVIEW",
+  "verdict": "REVISE",
+  "evidence": {
+    "KANT_AA429": {
+      "url": "https://korpora.org/kant/aa04/429.html",
+      "lines": "02-12,footnote",
+      "level": "AA_digital_German_not_1785_folio",
+      "supports": "same rational ground, formula of humanity, postulate"
+    },
+    "KANT_AA437": {
+      "url": "https://korpora.org/kant/aa04/437.html",
+      "lines": "27-37",
+      "level": "AA_digital_German",
+      "supports": "rational being as subject of possible absolutely good will"
+    },
+    "KANT_AA438": {
+      "url": "https://korpora.org/kant/aa04/438.html",
+      "lines": "01-20,29-37",
+      "level": "AA_digital_German",
+      "supports": "Denn argument, co-legislator, universal compliance not guaranteed"
+    },
+    "KANT_AA439": {
+      "url": "https://korpora.org/kant/aa04/439.html",
+      "lines": "01-10,24-34",
+      "level": "AA_digital_German",
+      "supports": "law retains full force irrespective of other compliance; non-absolutely-good will has moral obligation"
+    },
+    "KANT_AA440": {
+      "url": "https://korpora.org/kant/aa04/440.html",
+      "lines": "08-13,16-27",
+      "level": "AA_digital_German",
+      "supports": "dignity as capacity to legislate, synthetically binding rule"
+    },
+    "KERSTEIN_2006": {
+      "url": "https://bpb-us-e1.wpmucdn.com/blog.umd.edu/dist/5/1068/files/2022/07/BonnKersteinrev.pdf",
+      "level": "author_text_2006_pages_19_21_with_screen_sample",
+      "supports": "Formula of the Good Will actual GW competitor; epistemic equivalence; future ability does not change original FGW"
+    },
+    "KORSGAARD_2021": {
+      "url": "https://bpb-us-e1.wpmucdn.com/sites.harvard.edu/dist/e/97/files/2022/05/CMK.Valuing.Our_.Humanity.pdf",
+      "published_doi": "10.1093/oso/9780198824930.003.0009",
+      "level": "author_manuscript_relevant_pages6_27_30_checked_and_sample_screens",
+      "supports": "actual moral realization vs capacity to be moral; normative standing view; civic standing analogy"
+    },
+    "DEAN_2006": {
+      "url": "https://philpapers.org/rec/DEATAF-7",
+      "level": "publisher_bibliography_abstract_only",
+      "supports": "common ends as second-stage bridge"
+    },
+    "MULLER_2022": {
+      "url": "https://link.springer.com/chapter/10.1007/978-3-031-01930-2_4",
+      "level": "publisher_open_html_chapter_section_4_5",
+      "supports": "formal construal of FH; separate obligatory ends as moral concern"
+    }
+  },
+  "vocabulary": {
+    "R": "Rational agency capacity possessed",
+    "GW": "Present actual good will",
+    "CanGW": "Capacity for possible good will",
+    "BAD": "Actual present absence of good will",
+    "LAW": "Agent is bound by practical law",
+    "ST": "Patient holds objective normative legislative standing",
+    "PAT": "Recipient is protected against use merely as means",
+    "PROH_FGW": "Formula of Good Will alone forbids this use",
+    "PROH_FH": "Formula of Humanity alone forbids this use",
+    "TOTAL_ALLOWED": "Action permitted with all moral requirements considered",
+    "KNOW": "Agent has reliable knowledge of recipient's present GW status"
+  },
+  "cases": [
+    {
+      "id": "T01_BAD_AGENT_STILL_BOUND",
+      "facts": [
+        "R(a)",
+        "BAD(a)",
+        "LAW(a)"
+      ],
+      "queried": "PAT(a)",
+      "conclusion": "NOT_ENTAILED_FROM_FACTS_ALONE",
+      "kind": "non_entailment",
+      "explanation": "agent duty and recipient standing have different argument positions; AA439 supports LAW not direct PAT"
+    },
+    {
+      "id": "T02_NONCOMPLIANCE_DOESNT_TERMINATE_LAW",
+      "facts": [
+        "R(a)",
+        "R(b)",
+        "BAD(b)",
+        "not FollowsLaw(b)"
+      ],
+      "queried": "LAW(a)",
+      "conclusion": "TEXTUALLY_SUPPORTED_WITH_KANT_AA438_439_BRIDGE",
+      "kind": "textual_bridge",
+      "explanation": "the law retains force even when other members fail to obey; does not prove its ultimate validity"
+    },
+    {
+      "id": "T03_FGW_ACTUAL_BAD_RECIPIENT",
+      "facts": [
+        "R(b)",
+        "not GW(b)",
+        "FGW_A_entitles_only_current_GW"
+      ],
+      "queried": "PROH_FGW(b)",
+      "conclusion": "NOT_GENERATED_BY_FGW_A",
+      "kind": "scope_counterexample",
+      "explanation": "no prohibition from only this formula; do not conclude TOTAL_ALLOWED"
+    },
+    {
+      "id": "T04_NO_PROHIBITION_NOT_PERMISSION",
+      "facts": [
+        "not PROH_FGW(b)"
+      ],
+      "queried": "TOTAL_ALLOWED(b)",
+      "conclusion": "NOT_ENTAILED",
+      "kind": "non_entailment",
+      "explanation": "an absent local prohibition is not all-things-considered positive permission"
+    },
+    {
+      "id": "T05_FGW_P_IS_NOT_FGW_A",
+      "facts": [
+        "R(b)",
+        "CanGW(b)",
+        "not GW(b)"
+      ],
+      "queried": "PROH_FGW(b)",
+      "conclusion": "NOT_ENTAILED_BY_FGW_A",
+      "kind": "equivocation_guard",
+      "explanation": "capacity-based FGW-P is a different principle; must not silently broaden actual-GW formula"
+    },
+    {
+      "id": "T06_UNCERTAIN_GW_EPISTEMIC_PROTECTION",
+      "facts": [
+        "R(b)",
+        "not KNOW(GW(b))",
+        "not KNOW(not GW(b))"
+      ],
+      "queried": "ST(b)",
+      "conclusion": "NOT_ENTAILED_BY_PRECAUTION_ALONE",
+      "kind": "epistemic_vs_normative",
+      "explanation": "precautionary treating-as-protected does not metaphysically ground equal standing"
+    },
+    {
+      "id": "T07_KNOWINGLY_BAD_RECIPIENT",
+      "facts": [
+        "R(b)",
+        "KNOW(not GW(b))"
+      ],
+      "queried": "PROH_FH(b)",
+      "conclusion": "FH_SAYS_PROHIBITED_BUT_JUSTIFICATION_NOT_SETTLED",
+      "kind": "competing_theory",
+      "explanation": "this hypothetical separates FGW-A and FH. FH textual stance is yes; normative derivation remains G1/G2 REVISE"
+    },
+    {
+      "id": "T08_SAME_CAPACITY_NOT_STANDING_WITHOUT_GRANT",
+      "facts": [
+        "R(a)",
+        "R(b)"
+      ],
+      "queried": "ST(b)",
+      "conclusion": "NOT_ENTAILED_FROM_CAPABILITY_FACT_ALONE",
+      "kind": "normative_bridge",
+      "explanation": "requires non-circular rule R(x) -> ST(x)"
+    },
+    {
+      "id": "T09_STANDING_GRANT_ASSUMED",
+      "facts": [
+        "forall x (R(x) -> ST(x))",
+        "R(a)",
+        "R(b)"
+      ],
+      "queried": "ST(b)",
+      "conclusion": "CONDITIONALLY_ENTAILED",
+      "kind": "conditional_validity",
+      "explanation": "valid instantiation does not prove moral authority of the universal grant"
+    },
+    {
+      "id": "T10_STANDING_DOES_NOT_AUTOMATICALLY_SATISFY_POSITIVE_DUTIES",
+      "facts": [
+        "ST(a)",
+        "ST(b)",
+        "R(a)",
+        "R(b)"
+      ],
+      "queried": "SpecificBeneficence(a,b)",
+      "conclusion": "NOT_ENTAILED_WITHOUT_DUTY_CONTENT_BRIDGE",
+      "kind": "normative_content_gap",
+      "explanation": "AA430 has a positive duty distinct from non-instrumental constraint"
+    },
+    {
+      "id": "T11_COMMON_ENDS_AS_A_PREMISE",
+      "facts": [
+        "R(a)",
+        "R(b)",
+        "MoralPrincipleMustHaveCommonEnds"
+      ],
+      "queried": "ST(b)",
+      "conclusion": "NOT_ENTAILED_UNLESS_COMMON_ENDS_IMPLIES_EQUAL_STANDING_EXPLAINED",
+      "kind": "Dean_abstract_level_stress",
+      "explanation": "do not turn Dean's common-ends condition into assumed equal standing without text-level full argument"
+    },
+    {
+      "id": "T12_FORMAL_FH_SCOPE_STRESS",
+      "facts": [
+        "FormalFHDefinesAutonomousWill",
+        "NoIndependentObligatoryEnds"
+      ],
+      "queried": "NoDeceptivePromising(a,b)",
+      "conclusion": "NOT_ENTAILED_FROM_FORMAL_LABEL_ALONE",
+      "kind": "Muller_2022_stress",
+      "explanation": "must reconstruct AA429-430 specific false promise/beneficence application"
+    }
+  ],
+  "gates": [
+    {
+      "id": "G1_GOOD_WILL_COMPETITOR",
+      "status": "REVISE",
+      "condition_to_pass": "justify why capacity not actual moral disposition determines who is protected even with hypothetical knowledge of bad disposition"
+    },
+    {
+      "id": "G2_EQUAL_STANDING_GRANT",
+      "status": "REVISE",
+      "condition_to_pass": "independently defend general rule giving legislative standing to every rational subject, not just consistency after the rule is adopted"
+    },
+    {
+      "id": "G3_AGENT_BINDING_VS_PATIENT_PROTECTION",
+      "status": "REVISE",
+      "condition_to_pass": "show action-specific duty from universal grant without presupposing victim right; maintain bad-agent/bad-patient distinction"
+    },
+    {
+      "id": "TEXT_AA438_440_CONTENT",
+      "status": "PASS_TEXT_ONLY",
+      "condition_to_pass": "AA German text is verified, not normative soundness or first-edition facsimile"
+    }
+  ],
+  "restrictions": {
+    "CI_actions": "NEVER_RUN_OR_TRIGGER",
+    "original_facsimile_1785_1786": "NOT_VERIFIED",
+    "empirical_permission": "NOT_A_JURIDICAL_OR_CLINICAL_ASSESSMENT",
+    "future_reviewer": "independent cross-reader recommended",
+    "validation": "in-memory JSON syntax/schema plausibility only; no proof engine"
+  }
+}
