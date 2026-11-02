@@ -37,7 +37,7 @@
 
 对读者而言，这并不是无关紧要的术语设置。若我们预先接受了民族具有可以遗传固定的心理灵魂，那么后面每当某个国家的群体行为不同，作者都可能把差异归因于先在的民族性格，而不必逐一讨论教育、制度、机会和历史环境。相反，如果这些所谓先在特征本身只由后来观察到的行为概括而来，因果关系便需要重新验证。
 
-我们已经在[B组自引前著研究](../03-comparisons/N32-CLOSING-COVERAGE.md)追踪到作者在别书展开过的论证，并由后续B组Draft补充前著版本对照。需要明确：**前著存在，不等于其种族等级理论获得现代科学认证**；本书若使用该理论作前提，就应承担相同的证据负担。
+项目已有的[观点覆盖表](../03-comparisons/N32-CLOSING-COVERAGE.md)标出了这一前提，另在[B组历史语境 Draft PR #46](https://github.com/Urizums/edit-Philosophy-book-adaptation/pull/46)补充了勒庞自引前著的1894/1895版本分级与论证限度。需要明确：**前著存在，不等于其种族等级理论获得现代科学认证**；本书若使用该理论作前提，就应承担相同的证据负担。
 
 ### 他反对教条，是否代表他没有自己的教条？
 
@@ -1148,7 +1148,7 @@ B3C4-P008附近的论述将竞选承诺和当选后的表现联系起来，作�
 
 **本次生成前直接从A分支读回下列16份原稿，并以相同顺序拼入；这是源稿blob指纹，后续修订如发生变更需重新生成：**
 
-1. `PILOT-PREF-SCIENCE-AND-LIMITS.md`｜GitHub blob `4da0b1b8e9ebcba4cb2ffbd231b01eaec56fc709`｜3095字符
+1. `PILOT-PREF-SCIENCE-AND-LIMITS.md`｜GitHub blob `2ea195e25e285d29bd05c0a74b2d83512bcce5fe`｜3185字符
 2. `PILOT-INTRO-ERA-OF-CROWDS.md`｜GitHub blob `aa5a85a81ed8652493ce6c7a1b9d458e14d2d32f`｜3255字符
 3. `PILOT-00-CROWD-DEFINITION.md`｜GitHub blob `3a1b5001c54b79e9f2280ca80e5a4a3f69041e67`｜3546字符
 4. `PILOT.md`｜GitHub blob `4a9ca6dbcaef81c73a6d25f2c54778778e7bb4e7`｜3170字符
