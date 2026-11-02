@@ -1,0 +1,61 @@
+{
+  "project": "kant-groundwork-1785",
+  "agent": "B",
+  "date": "2026-11-02",
+  "round": 2,
+  "author_print_visual_verifications_added": 0,
+  "D3_A1_added": 0,
+  "D3_A2_added": 0,
+  "main_loci": 4,
+  "main_loci_status": "D1_ONLY_IMAGE_BLOCKED",
+  "new_adjacent_locus": {
+    "id": "B-84-AUCH-D1",
+    "print_page": 84,
+    "print_line": 6,
+    "author_print_1785_ocr_or_transcription": "nach Gesetzen auch äusserlich genöthigter wirkenden Ur-",
+    "author_print_1786_ocr_or_transcription": "nur nach Gesetzen äußerlich genöthigter wirkenden Ur-",
+    "source": "https://groundlaying.appspot.com/html/diffNotes.html",
+    "source_note": 118,
+    "level": "D1_Orr_not_facsimile",
+    "A1_image_seen": false,
+    "A2_image_seen": false,
+    "warning": "Line-initial nur is due to different line wraps; only claim omission of auch after inspecting full preceding context."
+  },
+  "alternative_1786_catalog": {
+    "institution": "Open Library / Internet Archive (catalog)",
+    "archive_id": "grundlegungzurm01kantgoog",
+    "catalog": "https://openlibrary.org/books/OL20439612M/Grundlegung_zur_Metaphysik_der_Sitten",
+    "published_year": 1786,
+    "publisher": "Hartknoch",
+    "printed_pages": 128,
+    "image_seen": false,
+    "physical_identity_confirmed_from_scan": false,
+    "grade": "CATALOG_ONLY"
+  },
+  "verified_wrong_edition_exclusions": [
+    {
+      "name": "ETH Zürich Rar 6413",
+      "year": 1792,
+      "edition": "Dritte Auflage",
+      "uri": "https://www.e-rara.ch/zut/doi/10.3931/e-rara-25009"
+    },
+    {
+      "name": "Wikimedia Commons IA 10042443bsb",
+      "year": 1794,
+      "uri": "https://commons.wikimedia.org/wiki/File:Grundlegung_zur_Metaphysik_der_Sitten_(IA_10042443bsb).pdf"
+    },
+    {
+      "name": "Göttingen PPN671877194",
+      "year": 1797,
+      "uri": "https://gdz.sub.uni-goettingen.de/id/PPN671877194"
+    },
+    {
+      "name": "Wikimedia Commons Akademie edition",
+      "year": 1903,
+      "uri": "https://commons.wikimedia.org/wiki/File:Immanuel_Kant%27s_gesammelte_Schriften._Band_4_-_Grundlegung_zur_Metaphysik_der_Sitten.pdf"
+    }
+  ],
+  "no_CI_triggered": true,
+  "main_PR38_touched": false,
+  "ready_for_merge": false
+}
