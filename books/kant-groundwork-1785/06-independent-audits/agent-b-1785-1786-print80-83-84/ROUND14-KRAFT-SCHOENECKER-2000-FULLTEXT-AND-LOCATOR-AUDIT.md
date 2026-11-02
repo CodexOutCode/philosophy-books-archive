@@ -22,7 +22,7 @@
 **差错复核**：[AA395.36数字正文](https://korpora.org/kant/aa04/395.html)在`Luxus des Verstandes zu sein scheinen`处出现`scheinen`，[AA396.36](https://korpora.org/kant/aa04/396.html)却是`fähig ist, sollte dieses ...`，不涉及`scheinen`。因此论文的`396,36`**很可能属于论文自身行号误写**，不能据其引用位置将已有V-007改错。当前[主PR#38 V-007](https://github.com/Urizums/edit-Philosophy-book-adaptation/pull/38)已经把此处定位成**AA4:395.36–396.01**，主登记定位正确，暂无需主代理修号。
 
 这一独立文章**确实直接陈述A1 `scheint`与AA `scheinen`对照**，因此可作为**独立于Stephen Orr数字分版页面的学者级旁证**，但范围**仅此词位**。作者此处并未展示1785原印像素，也未在同条直接指名1786 A2是否为`scheinen`，故建议证据标签：
-`INDEPENDENT_EDITORIAL_ATTESTATION_A1_vs_AA_NO_A1_IMAGE`。不能把学者文章推成“1795/1786双版D3”或将V-007的A1影像字段更新为checked。
+`INDEPENDENT_EDITORIAL_ATTESTATION_A1_vs_AA_NO_A1_IMAGE`。不能把学者文章推成“1785/1786双版D3”或将V-007的A1影像字段更新为checked。
 
 **重要：本文完全没有点名p80.7、p80.14、p83.23或p84.13这组本Agent负责的AA4:436/438异文。不能因为“已取得另一编辑者全文”便称这四项都已获D2独立认证。**
 
