@@ -1,0 +1,68 @@
+{
+  "round": 16,
+  "date": "2026-11-02",
+  "pr": 51,
+  "main_pr": 38,
+  "issue": 56,
+  "source": {
+    "editor": "Gustav Hartenstein",
+    "year": 1867,
+    "holding": "ETH-Bibliothek Zürich",
+    "work_pdf": "https://www.e-rara.ch/download/pdf/28916310.pdf",
+    "preface_pdf": "https://www.e-rara.ch/download/pdf/28916280.pdf",
+    "preface_VI_pdf_zero_index": 4,
+    "preface_image_visually_inspected": true,
+    "body_printed_pages_from_pdf_derived_text": [
+      252,
+      284,
+      286
+    ],
+    "body_pages_visually_inspected": false,
+    "body_pdf_screenshot_error": "400 Content length is too large: 18582993"
+  },
+  "readings": [
+    {
+      "locus": "A1/A2 p80.7; AA4:436.19",
+      "A1_Orr_D1": "Maxime",
+      "A2_Orr_D1": "Maxime",
+      "Hartenstein1867_body_pdf_derived": "Maxime",
+      "AA1903_print_visual": "Materie"
+    },
+    {
+      "locus": "A1/A2 p80.14; AA4:436.24",
+      "A1_Orr_D1": "als",
+      "A2_Orr_D1": "aus",
+      "Hartenstein1867_body_pdf_derived": "aus",
+      "AA1903_print_visual": "aus"
+    },
+    {
+      "locus": "A1/A2 p83.23; AA4:438.18",
+      "A1_Orr_D1": "Dennoch",
+      "A2_Orr_D1": "Demnach",
+      "Hartenstein1867_body_pdf_derived": "Demnach",
+      "Hartenstein1867_preface_print_visual": "demnach st. dennoch",
+      "AA1903_print_visual": "Demnach"
+    },
+    {
+      "locus": "A1/A2 p84.6; AA4:438",
+      "A1_Orr_D1": "auch äusserlich",
+      "A2_Orr_D1": "äußerlich",
+      "Hartenstein1867_body_pdf_derived": "äusserlich no auch"
+    },
+    {
+      "locus": "A1/A2 p84.13; AA4:438.30",
+      "A1_Orr_D1": "aller",
+      "A2_Orr_D1": "aller",
+      "Hartenstein1867_body_pdf_derived": "allen",
+      "Hartenstein1867_preface_print_visual": "allen st. aller",
+      "AA1903_print_visual": "allen"
+    }
+  ],
+  "adjacent_1867_page252": "Belehrung",
+  "chronology": "1867 body still Maxime; AA1903 Materie; 1867 editor corrected aller to allen",
+  "first_ever_use_of_Materie_edit_known": false,
+  "author_original_1785_1786_target_page_D3_new": 0,
+  "ci_run": false,
+  "main_branch_modified": false,
+  "outbound_request_sent": false
+}
