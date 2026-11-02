@@ -1,0 +1,63 @@
+{
+  "schema_version": "0.1",
+  "created": "2026-11-02",
+  "scope": "additional neighboring early edition variant outside frozen V-001..V-009, no new V ID or denominator",
+  "locus": {
+    "AA": "4:404.22",
+    "original_print_page": "22",
+    "edition_1785_A1_D1": "Belohnung",
+    "edition_1786_A2_D1": "Belehrung",
+    "AA1903": "Belehrung",
+    "semantic": "reward vs instruction, material sense difference in self-determination passage",
+    "translation_decision": "do not silently revise candidate translation without consulting full sentence in corresponding edition"
+  },
+  "witnesses": [
+    {
+      "id": "ORR",
+      "kind": "D1 digital variant note #38",
+      "url": "https://groundlaying.appspot.com/html/diffNotes.html",
+      "image_viewed": false,
+      "claim": "A1 Belohnung versus A2 Belehrung"
+    },
+    {
+      "id": "KRAFT_SCHOENECKER_2000",
+      "kind": "D2 independent scholarly printed article p20 screenshot verified",
+      "url": "https://www.uni-siegen.de/files/default/media/documents/2026-01/2000_kants_grundlegung_zur_metaphysik_der_sitten_in_der_edition_der_akademieausgabe_0.pdf",
+      "original_article_page_viewed": true,
+      "claim": "A1 Belohnung vs AA Belehrung",
+      "missing": "A2 explicit reading not independently attested by article alone"
+    },
+    {
+      "id": "HARTENSTEIN_1867",
+      "kind": "D2 historical independent editor printed preface VI screenshot verified",
+      "url": "https://www.e-rara.ch/download/pdf/28916280.pdf#page=5",
+      "original_editor_page_viewed": true,
+      "editor_locus": "252, 20 o.",
+      "editor_note": "Belehrung st. Belohnung",
+      "claim": "A2 1786 corrected A1 1785 in Hartenstein's account"
+    }
+  ],
+  "visual_evidence": {
+    "early_1785_A1_image_viewed": false,
+    "early_1786_A2_image_viewed": false,
+    "AA1903_direct_image_this_turn": false,
+    "secondary_Hartenstein_1867_image_viewed": true,
+    "secondary_Kraft_Schoenecker_2000_image_viewed": true,
+    "primary_author_early_D3_new": 0
+  },
+  "interpretation_guard": [
+    "Do not read editor's 1867 volume page 252 as Kant original page 252",
+    "Do not equate historical editor report with author first/second print facsimile",
+    "No expansion of original V-001..V-009 fixed core count",
+    "No categorical inference about Kant's authorial intention from the edition difference alone"
+  ],
+  "references": {
+    "agent_B_PR": "https://github.com/Urizums/edit-Philosophy-book-adaptation/pull/51",
+    "agent_B_Hartenstein": "books/kant-groundwork-1785/06-independent-audits/agent-b-1785-1786-print80-83-84/ROUND15-HARTENSTEIN-1867-INDEPENDENT-EDITORIAL-PRINT-ATTESTATION.md",
+    "agent_B_Kraft": "books/kant-groundwork-1785/06-independent-audits/agent-b-1785-1786-print80-83-84/ROUND14-KRAFT-SCHOENECKER-2000-FULLTEXT-AND-LOCATOR-AUDIT.md",
+    "main_intake": "books/kant-groundwork-1785/05-audit/PR51-AGENT-B-INDEPENDENT-PRINT-EVIDENCE-INTAKE-2026-11-02.md",
+    "external_print_issue": "https://github.com/Urizums/edit-Philosophy-book-adaptation/issues/56"
+  },
+  "decision": "ACCEPT_EDITORIAL_SECONDARY_CROSSWITNESS__ORIGINAL_D3_BLOCKED__TRANSLATION_UNCHANGED",
+  "github_actions_ci": "not_run"
+}
