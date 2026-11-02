@@ -58,6 +58,10 @@
 
 **跨页质量控制**：AA453末句持续至AA454.05；不许把`Weil aber die Verstandeswelt den Grund der Sinnenwelt ... enthält`抛在上一份稿的结尾而无后文。这一“根据性/规范优先性”的桥是后续独立审读的重点，不因作者声称“循环消除”就自动通过。
 
+**2026-11-02对AA453.31–454.05逻辑桥的实证审查（修订说明，不改写作者的汉译主句）**：德文原文`Weil aber ... Grund ... mithin ... also ... unmittelbar gesetzgebend`在句法上**确实**是康德给出的正面理由，不是只堆砌“知性世界”和“感性世界”两个标签；但“知性世界构成感性世界之根据”是**存在论/说明根据**，而“法则对有限意志直接具有立法权威”是**实践规范优先性**。若没有进一步说明，把`Grund`本身当作`sollen`的充分逻辑根据，会把两种关系混用。另需分清：**自然律不可在事实上违反**与**有限主体虽能违背道德律却应当服从**并非同一个“必然”。
+
+**正面最强补桥与其反问**：[O’Neill《Reason and Autonomy in Grundlegung III》](https://cla.csulb.edu/departments/philosophy/wp-content/uploads/2022/05/rdgrp_ethicsONeill6.pdf)（初版1989，公开PDF）将理性权威重构为**必须接受公共、反身、可普遍批评的理性自我约束**，而不靠一幅可知识的“高层知性宇宙”示意图；这有助于说明“只凭偶然私人欲望”不能取得最高法则资格，但**公共可批评的理由为何定言地约束每一次选择**，以及**他人的人格为什么必成不可仅当手段的实质目的**，依然是两道独立的桥。[Sticker2014开放全文](https://www.cambridge.org/core/journals/hegel-bulletin/article/how-can-common-rational-capacities-confirm-the-correctness-of-the-deduction-in-groundwork-iiiand-why-does-it-matter/19E1BA13EF4EF015FD749C2218C3C2F5)解释普通理性者能如何承认知性立场的道德优先地位，不能把“常人会后悔/恶人会向往善”当成所有主体皆有道德义务的独立经验归纳证明。[Saunders2024开放论文](https://doi.org/10.1080/0020174X.2021.1997798)进一步指出，“必须把自己想作自由”与“自由实际上为何有根据”仍须分开。详细见[AA453–454专项重构](../05-audit/AA453-454-ONTOLOGICAL-GROUND-TO-NORMATIVE-PRIORITY-RECONSTRUCTION-2026-11-02.md)及[五道桥/四反例模型](../03-comparisons/AA453-454-NORMATIVE-PRIORITY-STEELMAN-STRESS-TEST-2026-11-02.json)；当前作者侧增强论证**不改变Agent A独审REVISE与项目最终0/7**，未涉及1785/1786早印图证。
+
 **AA429公设的跨章归位（2026-11-01）**：此处知性世界作为感性世界**根据**、纯粹意志对有限意志的**最高条件**，是康德为“为什么定言的**应当**能约束有限理性者”提供的真实论证；它可为AA429脚注所许诺的“最后一部分提供理由”提供一条**候选解释路线**。但AA429还负担**每个他者也具有同样目的地位，以及该地位如何限制我的行动**。要完成这一步，须说明从普遍立法/自律如何进入**他者作为目的**的具体内容；AA436作者明言三公式是同一法则，因此是一条严肃的补证路径，然而这仍是**作者侧串联、待独审**，不可直接推出`FREE_IDEA_FOR_ALL => MUTUAL_RESPECT_PROVEN`。实质拆解、反模型和开放的版本门见[AA429/448/453跨章审计](../05-audit/AA429-448-453-UNIVERSALITY-BRIDGE-REVIEW-2026.md)。
 
 ### 454.06–19｜康德确实给出了定言命令可能性的正面说明
@@ -90,4 +94,4 @@
 - **GROUND_AND_AUTHORITY**：AA453.31–454.19“知性世界包含感性世界根据”及纯粹意志作为有限意志最高条件，是否证明其规范优先性？若此点以道德律为预设，循环可能回归。
 - **LIMITS**：AA454确有先天综合“应当”的解释，但AA459–461对行动动因、实践理性的不可说明之处还需同一尺度审查。
 
-**下一实质任务**：AA454.20以后普通人、甚至极端恶人的德性愿望案例；AA455–457自由与感性约束，再到AA459–461康德明确的解释限度。当前仅作者侧原文审计；七项独立哲学验收仍0/7。PR #38继续Draft，禁止GitHub Actions/CI。
+**当前断点（2026-11-02更新，撤销旧的未完成提示）**：AA454.20–463.33已经在[AA454–458](AA454-458-WICKED-WILL-FREEDOM-NATURE-BOUNDARY-CHINESE-2026.md)、[AA458–461](AA458-461-INTEREST-PURE-REASON-EXPLANATION-LIMIT-CHINESE-2026.md)、[AA461–463](AA461-463-FINAL-LIMIT-AND-CLOSING-NOTE-CHINESE-2026.md)形成连续工作译文，旧句“下一步续译AA454以后”已过时。下一步只研究**公共理性立法为何具有定言的规范权威**、**从其普遍形式到他者的实质人格目的地位**两门实质论证；七项哲学最终验收仍0/7，PR #38 Draft，不触发GitHub Actions/CI。
