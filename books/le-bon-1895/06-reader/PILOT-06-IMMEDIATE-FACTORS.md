@@ -1,4 +1,4 @@
-# A｜统一精读读本·第七节：一句话改变了什么？词义、幻想、经验与理性的四次换位
+# 第二卷第二章｜一句话改变了什么？词义、幻想、经验与理性的四次换位
 
 > 第二卷第二章《群体意见的直接因素》连续精读新稿；承接[第二卷第一章远近因](PILOT-05-REMOTE-CAUSES.md)。本节阅读原书 §1“词语、图像与套语”至§4“理性”；直接核原书[法语1895电子转录](https://fr.wikisource.org/wiki/Psychologie_des_foules/Livre_II)和[N13词义、联想及失效边界句册](../02-annotations/sentence-samples/N13-word-meaning-reading.md)，同时复用[N14关于群体是否能够推理的句级界线](../02-annotations/sentence-samples/N14-reasoning-boundaries-reading.md)。以下是**有出处的中文连读研究**，不是原书全文翻译，未新计历史审读句数；不把对心理影响的历史描述变成现实受众操纵指南。
 
