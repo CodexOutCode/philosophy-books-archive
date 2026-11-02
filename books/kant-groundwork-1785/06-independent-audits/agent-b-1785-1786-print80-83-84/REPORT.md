@@ -1,5 +1,7 @@
 # Agent B｜康德《道德形而上学奠基》1785／1786原印p80、83、84证据核验
 
+> **2026-11-02 第十四轮：独立编辑学旁证首次取得全文。** 已从锡根大学公开原文[逐页截图核对Kraft/Schönecker 2000三页论文](./ROUND14-KRAFT-SCHOENECKER-2000-FULLTEXT-AND-LOCATOR-AUDIT.md)及其[机读来源表](./ROUND14-INDEPENDENT-SCHOLARLY-COLLATION-REGISTER.json)：对已有V-007的A1`scheint`/AA`scheinen`增加一条**与Orr独立的学者二级旁证**，并识别该论文将实际AA4:395.36误写为`396,36`（主PR#38 V-007原定位正确）；论文还提供AA404.22 A1`Belohnung`/AA`Belehrung`待核邻项，揭示Menzer对A1/A2均有的逗号另删去500多处。**这篇论文未核述本Agent p80/83/84的全部异文，不计作者原印D3**；Issue #56继续OPEN。
+
 > **第十三轮新增真实印页核验｜AA1903，不计作者早印D3**：通过Wikimedia Commons所存**1903年科学院版实体印刷页PDF**，目视PDF零起页**54→印AA IV:436**及**56→印AA IV:438**。新核`Materie`、`aus eigener Gesetzgebung`、`Demnach`和`allen vernünftigen Wesen vorschreibt`，并发现**AA438本页还有另一处独立的`(aller vernünftigen Wesen)`**，必须按上下文区分。此为`AA1903_PRINT_IMAGE_VISUAL`，不可记为作者1785或1786印页目视。见[ROUND13直接PDF截图审读](./ROUND13-AA1903-ORIGINAL-PRINT-P436-P438-VISUAL.md)、[证据登记](./ROUND13-AA1903-IMAGE-EVIDENCE-REGISTER.json)。**A1/A2原印p80/83/84仍六张BLOCKED，Issue #56不得关闭。**
 
 > **取证优先序修订：BSB免费DaFo 300 ppi JPEG**。本轮依据[MDZ官方PDF/DaFo下载指南](https://www.digitale-sammlungen.de/en/p/7455edd7-40d8-44ec-8314-6307884e71b2)确认，DaFo允许针对部分旧书选择**扫描幅序范围**申请免费的高分辨率JPEG。应首先在BSB的`bsb10926990`馆藏页核验此对象是否提供DaFo选项，确定原印p80、83、84与**扫描image number**的映射，再由操作者自行完成邮箱与验证码；**不能直接把实印页号当扫描序号**。故BSB A1目前的合理优先序是：现成IIIF／单页JPEG→**DaFo免费限定范围**→馆方损坏链接反馈→必要时付费古籍单页重扫。具体操作边界见[ACCESS-BLOCKERS.md](./ACCESS-BLOCKERS.md)。没有提交DaFo申请，也未获得新原印目标像素，D3仍BLOCKED。
