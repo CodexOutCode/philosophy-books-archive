@@ -1,0 +1,42 @@
+# V1 第一次统稿／法文原文复核与修订记录
+
+> 2026-11-02；关联 [Issue #50](https://github.com/Urizums/edit-Philosophy-book-adaptation/issues/50) 与 [Draft PR #45](https://github.com/Urizums/edit-Philosophy-book-adaptation/pull/45)。这轮是**作者侧审读，绝非不同审稿人的独立审读**。核对的是[勒庞1895法文公版Gutenberg电子转录](https://www.gutenberg.org/files/24007/24007-h/24007-h.htm)中各章的高风险关键语句，不能替代印本整页校勘或19世纪历史材料原始档案阅读。16篇原稿确有正文、标题或导读修改，历史N01–N32不动。
+
+## 三项影响论证的实质改动
+
+**序言**：原文不是单纯提醒制度改革有风险，而还宣称制度由所谓民族心灵产生，制度自身无法改变它，变化的力量唯属时间。初稿补明这一强因果，不能让批评对象被悄然软化。
+
+**导论**：作者论普通阶层力量兴起，明确说最初并非由普选直接标记；还提观念逐渐传播、结社、劳动组织。初稿补入此细节，避免以现代常见的普选解释替换他的历史叙事。
+
+**第一卷第二章下**：原书印页34–35不止有海上误认，还把尸体辨认误判向妇女和儿童证言推广，并以小孩‘总是说谎’作强泛化。初稿新增独立评析，分开记忆错误、暗示效应、真实诚实性和诉讼程序，不把作者偏见当现代证言规律。
+
+## 每篇定位、亲核焦点、实际改动与未证范围
+
+| 原书 | 分章原稿 | 法文直接核对的焦点 | 已改内容 | 没有冒称已完成 |
+|---|---|---|---|---|
+| PREF | [PILOT-PREF-SCIENCE-AND-LIMITS.md](PILOT-PREF-SCIENCE-AND-LIMITS.md) | 印页II–III：exclusivement scientifiques 与 Le temps seul possède un tel pouvoir；制度与法律不能改变所谓民族心灵 | 内容改：补充‘只有时间有此能力’这项强断，不再仅写改革风险 | 历史因果尚无实证 |
+| INTRO | [PILOT-INTRO-ERA-OF-CROWDS.md](PILOT-INTRO-ERA-OF-CROWDS.md) | 印页1–4：两种时代转型因素；Ce n'est pas ... par le suffrage universel；结社与工会 | 内容改：补充作者不以普选作为最早的大众力量起点 | 工会与19世纪选举数据未独核 |
+| B1C1 | [PILOT-00-CROWD-DEFINITION.md](PILOT-00-CROWD-DEFINITION.md) | 印页11–13：Mille individus偶然聚集尚非心理群体，分散人群亦可能构成 | 编辑改：改卷章标题与‘先读’过时导航 | 心理群体独立判准仍待经验核 |
+| B1C2上 | [PILOT.md](PILOT.md) | 印页21–22：作者群体智力低的强断，同时承认情感与行动可 better/worse | 编辑改：去掉试节封面并统一为第一卷第二章上 | 历史个案未经独核 |
+| B1C2下 | [PILOT-02-OBSERVATION.md](PILOT-02-OBSERVATION.md) | 印页30–35：远望误认/近察纠错；妇女儿童证言与小孩总说谎的全称 | 内容+编辑改：补该章身份偏见，分开记忆错误与故意欺骗 | Félix原始来源及案件记录未独核 |
+| B1C3 | [PILOT-03-REASON-IMAGES.md](PILOT-03-REASON-IMAGES.md) | 印页53–55：不能绝对说群体不推理，随即又强称逻辑推理难理解 | 编辑改：统一第一卷第三章标题；保留强弱差异 | 流感与事件数据待核 |
+| B1C4 | [PILOT-04-RELIGIOUS-FORM.md](PILOT-04-RELIGIOUS-FORM.md) | 印页64–65：各种信念采取宗教形式；toujours是原书全称 | 编辑改：统一第一卷第四章标题 | 宗教史类比原始史料未核 |
+| B2C1 | [PILOT-05-REMOTE-CAUSES.md](PILOT-05-REMOTE-CAUSES.md) | 印页69–70：race主因排第一、自引前著 | 编辑改：统一第二卷第一章标题 | 前著1894首版影印尚未校 |
+| B2C2 | [PILOT-06-IMMEDIATE-FACTORS.md](PILOT-06-IMMEDIATE-FACTORS.md) | 印页94–95：significations mobiles et transitoires强调词义变化 | 编辑改：统一第二卷第二章标题 | 跨国文化比较未现代检验 |
+| B2C3 | [PILOT-07-LEADERS-PRESTIGE.md](PILOT-07-LEADERS-PRESTIGE.md) | 印页106–107：Le meneur a d'abord été le plus souvent un mené，量词是经常 | 编辑改：去第八轮标记，统一第二卷第三章标题 | 领袖传记心理因果未独核 |
+| B2C4 | [PILOT-08-FIXED-MOBILE-BELIEFS.md](PILOT-08-FIXED-MOBILE-BELIEFS.md) | 印页130：短暂意见易形成，持久信念难形成；革命限定le plus souvent | 编辑改：去第九轮标记，统一第二卷第四章标题 | 观念变迁实证时序未核 |
+| B3C1 | [PILOT-09-GROUP-TAXONOMY.md](PILOT-09-GROUP-TAXONOMY.md) | 印页144–146：匿名群体主观责任感nul，非匿名、同质三类 | 编辑改：去第十轮标记，统一第三卷第一章标题 | 类型与责任感心理指标未证 |
+| B3C2 | [PILOT-10-CRIMINAL-CROWDS.md](PILOT-10-CRIMINAL-CROWDS.md) | 印页147–150：dites criminelles、il semble difficile、légalement mais non psychologiquement | 内容改：新增一节并读两种语气与法律心理边界 | 原历史案卷未核、不得当法律免责 |
+| B3C3 | [PILOT-11-CRIMINAL-JURIES.md](PILOT-11-CRIMINAL-JURIES.md) | 印页153–155：la statistique prouve ... decisions ... identiques，未给可复算原表 | 内容改：新增统计为作者声称的明确提示 | Bérard des Glajeux完整原书未校 |
+| B3C4 | [PILOT-12-ELECTORAL-CROWDS.md](PILOT-12-ELECTORAL-CROWDS.md) | 印页163/168–170：ne s'est jamais préoccupé，作者明确不反对保留普选 | 内容改：注明从不关心是作者原文强词，而非新译加码 | 选举统计未核 |
+| B3C5 | [PILOT-13-PARLIAMENT-END.md](PILOT-13-PARLIAMENT-END.md) | 印页183–184：Elles ne sont foules qu'à certains moments；专家与技术法律 | 内容改：直补仅某些时刻的法文限定 | 议事记录及法案证据未独核 |
+
+## 审校层级与剩余门槛
+
+**本次实际内容改动**：PREF、INTRO、B1C2下、B3C2、B3C3、B3C4、B3C5 共七篇增加源文限定、历史歧视警示或原句强弱说明；其余九篇清理旧‘第X轮’‘试节’标签、改为原书卷章标题，并修复前后导读。这样合辑的章节导航与新增序言/导论对齐。**全部16篇均实际更新**，不是只提供意见。
+
+**不能宣称**：对原书每个历史事件、引注、原印字形都已独立核验；也未开展现代社会心理学全面实证综述。原书文字在电子转录中的精读是原文访问，不等同1895初印所有影页亲眼看过。
+
+**Issue #50独立审稿仍未完成**：本轮作者自核，即使文本与链接检查合格也不能视为第二位审稿人通读。独立审读应查全部16篇风格、逻辑、原典，提出可核修改并记录处理结果；B/C史学资料保留各Draft独立状态。
+
+**下一项**：必须从本轮修订的16篇原稿重新生成 [READER-V1.md](READER-V1.md)，比对16份原文全文与GitHub blob指纹，复查相对链接；将回归结果按实际数字写回本日志和编辑审查。禁止创建、触发、启用或运行GitHub Actions/CI。
