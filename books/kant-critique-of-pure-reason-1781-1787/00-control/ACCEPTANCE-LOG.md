@@ -740,3 +740,11 @@
 - 新 KCPR-147 直接核读学院版德文`AA III023:22`的`objectiven Realität der äußeren Anschauung`与`AA III200:6–15`中`objective Realität der letzteren`/ `dieses Begriffs`：前者谈**外在直观的客观实在性**（作者声称新增反唯心论证明），后者谈**范畴/实体概念**需要外部直观予以展示。两处不可当同一语法目标，D62须限于B291局部语境。仍不接受B275非循环证成为已证。
 - 只读真实GitHub `compare_commits`：main新SHA`15a657af...`相对分支基线多2提交，仅改`books/le-bon-1895/00-control/TODO.md`；研究分支ahead710/behind2，PR当时变更151文件全在康德目录，双方路径不重合。GitHub`mergeable=false`原因未诊断。没有重置分支/合并/启用或运行CI。
 - 1787 B正版BBAW馆藏与数字化入口存在；Digicat只报必须启用JS，Google Books B275页直链不可由网页读，Internet Archive候选超时；只有馆藏书目及不同版次/标题页信息，本轮新增**可目视1787 B正文原印页数0**，历史影印仍BLOCKED。已归档`MASTER-REVIEW-EVIDENCE-UPDATE-2026-11-02.md`，为**作者侧非盲审**补充，不是新的独立哲学审稿。
+
+
+## 2026-11-02｜主代理补充访问纠偏｜KCPR-148/149与PR状态变化
+
+- 官方BBAW新数字版网址说明三部批判书仍**拟在未来纳入**该新数字版；旧BBAW项目的1787 B版 `G 18 <2>` Digitallaufnahmen虽存在，实际正文图本轮仍0张目视。新KCPR-148只是数字发布**入口状态**，不能标成B版原印页完成。
+- 新KCPR-149馆藏目录确认看似相似的BSB `bsb10044864` 是Grätz **1795**《Critik der reinen Vernunft. Zweyter Band》，e-rara `7834525` 是**1790第三版**，均不能充当1787正文影印。
+- PR#40在HEAD`7b66513e...`曾被GitHub返回`mergeable=true`（Draft，152变更文件均在康德目录）；后续HEAD`d63c06d1...`及`237aa206...`再返回`mergeable=false`。不据一次状态认定可稳定合并或必有冲突；main相对原分叉点只有两个Le-Bon TODO提交、无同路径变更。主代理接力书8条本地相对链接以PR当前文件清单核查目标全部存在。
+- 本段仅为**资料访问/版本错配与GitHub远端静态复读**；不构成主代理最终哲学验收、1787原印正文视觉、Python全量验证或CI。PR保持Draft、没有合并、不触发Actions/CI。
