@@ -68,3 +68,10 @@ B279明示梦中的具体外物形象可复现过去外感官知觉，故“曾�
 - **合并风险实核**：GitHub比较分支ahead 710、behind 2；main两次新提交只更改`books/le-bon-1895/00-control/TODO.md`，PR当时151变更文件全部在康德子项目，两边路径没有重叠。但GitHub仍报`mergeable=false`，原因未证；不许自动合并/改Ready或触发Actions/CI。
 - **影印受阻并非图像已见**：BBAW 1787正版`G 18 <2>`对应Digicat需要JS无法显示；Google Books B275候选直链访问失败、Archive镜像超时；1790第三版、1781/1794公开PDF、1787标题页均不能替代真正1787 B74/B156/B275/B279/B291正文图。新增合格B原印正文页目视0张。
 - 当前原作者已知晓D55–65结论，**本补充不是独立哲学盲审**；若要宣布最终学术验收仍需新独立审稿证据。
+
+
+## 2026-11-02正式审稿与原印核验工单
+
+- [Issue #53：1787年B版目标原印正文真实目视核验](https://github.com/Urizums/edit-Philosophy-book-adaptation/issues/53)，与旧学院版转录严格隔离。
+- [Issue #54：B275非循环性独立哲学盲审](https://github.com/Urizums/edit-Philosophy-book-adaptation/issues/54)，先冻结不接触作者材料的原始结论，再阅读D55–65和本接力书。**这两个工单已真实创建、尚未有人完成任务**。
+- PR#40截至本轮GitHub接口反馈**0正式reviews、0行内review threads**；12条PR讨论评论不能等同独立哲学外审。上一HEAD commit statuses为空并不表示CI PASS。两项硬门均不能因立项而自动标已验收，Draft继续保留。
