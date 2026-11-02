@@ -2,9 +2,9 @@
 
 **阅读入口：[READER-V1.md｜一文件全卷合辑](READER-V1.md)**
 
-> **2026-11-02 状态：作者首次统稿和独立审读修订均已有交付；独立修订目前位于 `review/lebon-v1-independent-20261102` 分支，未合并到PR #45或main。** 十五个原书位置对应十六篇研究性连续章稿；现已完成内容修订、合辑再生成和内部引用回归。**独立审读已定向完成、正式出版排版与全面史料校勘仍未完成。** 这里的“完整”指读本按原书结构无空白章节，不是1895原著逐句全译或出版终稿。
+> **2026-11-02 状态：作者首次统稿和独立审读修订均已有交付；独立修订已非强制快进整合到 [PR #45](https://github.com/Urizums/edit-Philosophy-book-adaptation/pull/45) 的研究分支，**main尚未合并**。** 十五个原书位置对应十六篇研究性连续章稿；现已完成内容修订、合辑再生成和内部引用回归。**独立审读已定向完成、正式出版排版与全面史料校勘仍未完成。** 这里的“完整”指读本按原书结构无空白章节，不是1895原著逐句全译或出版终稿。
 
-独立审读证据：[盲首读记录](V1-INDEPENDENT-FIRST-READ-20261102.md) · [十六篇复核、具体修订和B/C证据分层](V1-INDEPENDENT-ACCEPTANCE-20261102.md)。请勿将此独立分支成果误报为PR #45原作者分支已自动吸收。
+独立审读证据：[盲首读记录](V1-INDEPENDENT-FIRST-READ-20261102.md) · [十六篇复核、具体修订和B/C证据分层](V1-INDEPENDENT-ACCEPTANCE-20261102.md)。原始独立审读分支作为历史基线保留；本次快进整合保留其提交历史，正式出版与main整合仍需另行验收。
 
 ## 推荐阅读方式
 
@@ -32,6 +32,6 @@
 
 已经逐篇检查关键法文论断、章序与术语，并对六篇实质修改、重新生成全卷合辑；详细审稿及缺口见上述独立报告。待核实不存在触发任何Actions/CI的合并路径后，再由整合Agent复核 A [Draft PR#45](https://github.com/Urizums/edit-Philosophy-book-adaptation/pull/45) 与 B/C 两个史学Draft的交叉引用，不改N01–N32冻结结论，避免CI额度消耗。
 
-**独立审读工单**：[Issue #50｜16篇统稿、原文复核和合辑回归验收](https://github.com/Urizums/edit-Philosophy-book-adaptation/issues/50)。该工单已有独立审读成果提交到单独分支，但在实际整合进入A或main前，原A PR仍应保持Draft。
+**独立审读工单**：[Issue #50｜16篇统稿、原文复核和合辑回归验收](https://github.com/Urizums/edit-Philosophy-book-adaptation/issues/50)。该工单的独立审读成果现已整合至A的PR分支，但因未核实外部CI/Webhook门禁，PR仍保留Draft、main不变。
 
 **独立修订版全卷目前可读；最终出版定稿与安全合并仍未完成。**
