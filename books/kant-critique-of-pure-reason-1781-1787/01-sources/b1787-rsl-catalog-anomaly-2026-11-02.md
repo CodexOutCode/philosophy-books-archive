@@ -56,3 +56,44 @@ Google Play [1787书目](https://play.google.com/store/books/details?id=qZEPAAAA
 - `ISSUE_53=OPEN`；`ISSUE_54=OPEN`；`D65=AUTHOR_BOUNDED_RESEARCH_COMPLETE`；`PR_40=REMAINS_DRAFT`。
 
 **注意**：本次独立分支只交付馆藏证据，不改原主研究PR的哲学论证，也不进行无依据的全文OCR；无CI/Actions操作。
+
+
+## 五、2026-11-02 续核：以两个独立馆藏和1878校勘版限定RSL的证据位置
+
+### 5.1 独立实物版次对照：Indiana University Lilly Library
+
+[Indiana University IUCAT 1426377](https://iucat.iu.edu/iub/1426377) 由 Lilly Library 登记为 **`Critik der reinen Vernunft`、1787、第二版、Riga J. F. Hartknoch、xliv+884 pp.、21 cm（8vo）**，索书号 **B2775 1787**。这与[BBAW的柏林自由大学1787第二版馆藏](https://kant.bbaw.de/de/abt-i/die-drei-kritiken)书目彼此独立，构成对**正确版次书目信息**的第二机构交叉核验。
+
+但 IUCAT 目前展示的是**实体藏本目录和阅览预约**，没有确认可直接访问目标原印扫描；因此它能作为核对 RSL `260/300` 的对照，**不能**让RSL `245` 自动被改判为笔误，更不能算作 B275 页图已看。RSL 的页数命中两家参考目录与实物本同型，很值得实核，但是**同型≠同一部书的物理身份已经核准**。
+
+### 5.2 一个次级替代：1878 Kehrbach A/B异文装置，不代1787实物
+
+[巴伐利亚州立图书馆 MDZ bsb11173057](https://www.digitale-sammlungen.de/de/details/bsb11173057) 目录显示，Karl Kehrbach 编辑的《Kritik der reinen Vernunft: Text der Ausgabe 1781 mit Beifügung sämmtlicher Abweichungen der Ausgabe 1787》约 **1878年** Leipzig Reclam 版，**736次扫描**，明确将1781 A版主文与1787 B版的异文并置/登记。这是**19世纪编辑整理及所据文本证人**，可作为两个版本的**校勘线索**，但经过后期编辑、排字和选录，**不是1787 B原印版，也不等于各异文已经亲自逐字验过**。
+
+应用边界：如原印扫描继续被技术访问挡住，可先用 Kehrbach 的**编校性质**寻找 B275《观念论驳斥》在 A/B 上是否属于新增材料及其前后关联，再回校真正1787原版。若其数字阅读器仍不可视，须标 `SECONDARY_EDITION_CATALOG_ONLY`，不得假装亲眼看过本书的第几页。
+
+### 5.3 “1787年《实践理性批判》”的一个真实历史语境，不能给RSL错误正名
+
+[Manchester Kant WritingsData 年表](https://users.manchester.edu/facstaff/ssnaragon/kant/Helps/WritingsData.htm) 根据1786年11月21日《Allgemeine Literatur-Zeitung》书讯，记载当时即将推出的《纯粹理性批判》新版曾预告包括“对纯粹实践理性的批判”，后来该材料被移出扩写、到**1788年**另成《实践理性批判》（292页）。这是**书讯和成书史的二手史料整理**，而不是证明RSL现存藏本是混装本，也不是1787确实出版了同名独立著作。
+
+因此必须坚持两个命题分离：
+- 1786年的出版预告出现实践理性批判内容：**有二手书讯史料支持**；
+- RSL MARC 245 的`Critik der practischen Vernunft`准确标记了1787出版物的题名：**目前没有原书题名页证据，且与260/300明显矛盾**。
+
+### 5.4 检索伪阳性的实测排除
+
+- [Wikisource `Seite:Kant Critik der reinen Vernunft 275.png`](https://de.wikisource.org/wiki/Seite:Kant_Critik_der_reinen_Vernunft_275.png) 虽为真实逐页校对历史页面，但该站明注 **1781 A版**，其印页275是“反思概念的歧义”，**与1787 B275的《观念论驳斥》根本不是同一篇**。严禁因为页面文件名正好有`275`就当作B275影像。
+- [Google Books `GnUaAAAAIAAJ`](https://books.google.com/books?id=GnUaAAAAIAAJ) 搜索元数据的`Publisher=Insel-Verlag, 1787` 与“Wilhelm Weischedel Werke in sechs Bänden”并列，构成可能的数据混配风险。未核原书题名和印页，不列合格1787原印候选。
+- [Google Play `Fa-LWPzjauQC`](https://play.google.com/store/books/details?id=Fa-LWPzjauQC) 标为1787，但给出**304页**，与 B 原版 XLIV+884 不符；只能作为`METADATA_DISCREPANCY`，不能简单排除某个后期电子文本，更不能拿它代替原印图。
+- 1781/1790/1791/1794/1795影印和2016新排版，无论页面数、文字多接近，均不符 Issue #53 的**1787第二版**版本要求。
+
+### 5.5 本轮对原候选置信度的变化
+
+| 对象 | 此前等级 | 本轮新交叉核实 | 结论 |
+| --- | --- | --- | --- |
+| RSL 01004695644 | MARC内部矛盾、实书未见 | 新添Indiana Lilly 1787二版官方目录作对照；两者在年份、版次、页数、21cm形制相合 | **调查优先级提高，身份确定性不增加**：`AMBIGUOUS` |
+| Indiana IUCAT 1426377 | 本研究未列 | 实体馆藏1787二版/xliv+884/B2775 1787官方目录 | `SECOND_INSTITUTION_VERSION_CONTROL`，未见内页 |
+| BSB Kehrbach bsb11173057 | 本研究未列 | 1878编辑校勘版、736扫描记录 | `COLLATION_AID_NOT_ORIGINAL_B`，未见内页 |
+| RSL在线阅览器 | 标称全卷公开 | 页面文字确认`Документ в свободном доступе`，链接由网页脚本而非可抓取静态超链接提供 | `VIEWER_NOT_VISUALLY_READ`，维持阻塞 |
+
+**停止条件**：仅当能看到 RSL 真实题名页或 BBAW/MaNDA 的历史 B 目标印页，才升级`1787_B_FACSIMILE`；否则不再把增加书目对照误报为哲学发现或校勘完成。当前`ISSUE_53=OPEN`，`PR_55=DRAFT`，`ISSUE_54`独立哲学盲审不受此轮影响。继续严格禁止 Actions/CI。
