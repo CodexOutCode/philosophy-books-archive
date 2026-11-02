@@ -75,3 +75,12 @@
 5. AA III023:B前言目标为“外在直观的客观实在性”、AA III200/B291指“范畴的客观实在性”已登记KCPR-147，仍只证明**同词异指的局部文本勘误**；此节不重复开启D66或宣布B275非循环证明通过。
 
 **更新后的检验状态**：`MERGEABLE_TRUE_AT_HEAD_7b66513e`（操作层快照；仍为Draft）、`FACSIMILE_B1787_INTERIOR_BLOCKED`、`PHILOSOPHICAL_NONCIRCULARITY_OPEN`、`K75_BOUNDED_COMPLETE_MASTER_REVIEW_REQUIRED`。主代理应以后续HEAD为准重新读取mergeable；禁止GitHub Actions/CI及自动合并。
+
+
+## F. 合并状态复读：不是稳定的merge-ready裁决
+
+上文E节所记 `mergeable=true` 是对**准确HEAD `7b66513e...`** 的可复查历史快照，不是当前一切后继提交的永久合并许可。提交本次影印/来源纠偏后，PR资料对随后 HEAD `d63c06d1...` 返回 `mergeable=false`；另一次读取HEAD继续变化为 `237aa206...` 并返回 `mergeable=false`。但 `compare(main,branch)` 仍是behind2、ahead719，先前对main新增的2次提交的文件级比较仍只有Le Bon TODO。**故当前准确结论是：GitHub在不同HEAD上返回不同`mergeable`值，未能给出稳定、独立确认的冲突原因；没有进行模拟合并/更新基线。**
+
+- [主代理接力书](./MASTER-REVIEW-D65.md)中的8个相对本地文档链接已与GitHub PR实际变更路径只读逐一比对：**目标都存在**（这不是Markdown渲染/完整全库链接检验）。
+- 新注册KCPR-148/149分别记录BBAW新数字版**尚未把三部批判书纳入该入口**的官方分阶段状态，以及BSB `bsb10044864` 其实是**1795 Grätz第二卷**、ETH `Rar6368` 是**1790第三版**的排除证据。原印1787正文页仍未目视，**新增合格影印图数0**。
+- **操作纪律**：在主代理准备修改Draft状态或合并前，以那个确切HEAD现场重新获取Mergeability和要求的保护条件；本研究绝不触发Actions/CI，不因一次`true`自动合并。
