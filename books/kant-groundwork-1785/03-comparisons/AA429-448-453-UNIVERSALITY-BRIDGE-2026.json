@@ -82,6 +82,12 @@
       "at": "AA4:429.29-430.27",
       "claim": "Kant distinguishes not using others merely as means (strict duty) from contributing to others' ends/happiness (meritorious duty); nonviolation of former does not establish complete conformity with latter",
       "type": "attested_text_distinction"
+    },
+    {
+      "id": "CONSENT_APPLICATION_THEORY",
+      "at": "AA4:429.29-430.09; 437.34-438.07, third-party reconstruction Kleingeld 2020/2024",
+      "claim": "Agent-focused actual-consent theory offered as contested interpretation of how to apply mere-means prohibition; it does not itself prove that the prohibition is objectively binding",
+      "type": "third_party_exegetical_hypothesis_NOT_KANT_TEXT"
     }
   ],
   "bridge_obligations": [
@@ -140,12 +146,12 @@
       "id": "B_CONSENT_APPLICATION_VS_VALIDITY",
       "from": [
         "H_OBJECTIVE",
-        "H_LOCAL_REASON",
-        "NEGATIVE_VS_POSITIVE_HUMANITY"
+        "NEGATIVE_VS_POSITIVE_HUMANITY",
+        "H_LOCAL_REASON"
       ],
-      "to": "H_OBJECTIVE",
-      "missing_if_not_secured": "Consent theory (Kleingeld 2020 and 2024) specifies how to apply the mere-means constraint to an agent's maxim; application conditions and permission for an entire action are not identical, and consent cases cannot independently justify the highest normative premise. Self-edge is only a consistency guard, not a proof of moral validity.",
-      "verdict": "CONSISTENCY_GATE_NOT_DERIVATION; objective_justification_OPEN"
+      "to": "CONSENT_APPLICATION_THEORY",
+      "missing_if_not_secured": "Whether the third-party consent account accurately characterizes application of Kant's Humanity Formula under AA429/AA430/AA438, including consent under mistake and independent duties. Connection is interpretive reconstruction, NOT derivation of objective morality; objective foundation remains separately OPEN.",
+      "verdict": "INTERPRETIVE_TEST_OPEN_NOT_NORMATIVE_DERIVATION"
     }
   ],
   "countermodels": [
@@ -225,7 +231,7 @@
     "draft": true,
     "CI_disabled": true
   },
-  "followup": "Independent substantive challenge: compare Kleingeld 2024 actual consent agent-maxim interpretation, Blöser/Sensen possible consent alternatives, and AA429–430 false-promise/positive-duty cases against AA437–438 universal norm bridge; A1/A2 original pages p80/p84 remain image-unverified.",
+  "followup": "Six consent-case matrix and Kleingeld 2024 add an interpretation gate, distinct from independent normative proof. New bridge B_CONSENT_APPLICATION_VS_VALIDITY points outward to the separate theory (no circular self-edge), not backward as proof of H_OBJECTIVE. A1/A2 original p80/p84 images still missing.",
   "formula_unity_436_438_2026": {
     "text_436_08_10": "deren die eine die anderen zwei von selbst in sich vereinigt",
     "literal_scope": "ONE of the three contains the other two; not EACH of the three",
