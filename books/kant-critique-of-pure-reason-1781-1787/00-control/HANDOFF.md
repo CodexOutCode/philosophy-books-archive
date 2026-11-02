@@ -843,3 +843,10 @@ D31 两份 ledger 的 R31 裸编号会碰撞；跨文件必须引用路径#ID，
 - 补充[主代理原典/原印/PR状态证据](./MASTER-REVIEW-EVIDENCE-UPDATE-2026-11-02.md)的 E/F节：KCPR-148 BBAW新数字版三部批判书仍将来纳入，旧BBAW G18<2>影印入口当前未直出目标正文；KCPR-149确认BSB `bsb10044864` 是1795印本、ETH `7834525` 是1790第三版，均排除。真正1787 B版正文图**0张目视，仍BLOCKED**。
 - 同一PR曾于HEAD`7b66513e...`显示`mergeable=true`，后续HEAD`d63c06d1...`及`237aa206...`显示`false`；只保存精确快照、不认定稳定可合并/有确定冲突。main新增2次提交只有Le Bon TODO，PR作者侧文档的8个相对链接有实际文件目标。Draft不动、Actions/CI绝对禁用。
 - **仍应由主代理作学术验收，而不是机械D66研究**；可用新原印图、独立哲学审稿或具体原典问题重新有界开工。
+
+
+## D65验收执行分工：原印与哲学审稿隔离（2026-11-02）
+
+- 已正式创建 [Issue #53](https://github.com/Urizums/edit-Philosophy-book-adaptation/issues/53)（1787 B印本指定内页实图）与 [Issue #54](https://github.com/Urizums/edit-Philosophy-book-adaptation/issues/54)（B275独立哲学盲审）。**不得直接在已读D55–65作者意见的代理上自称完成盲审**，也不得拿未显示实页的馆藏入口冒充1787正文视觉验收。当前两项均未执行。
+- [具体证据/PR审阅状态更新](./MASTER-REVIEW-EVIDENCE-UPDATE-2026-11-02.md)记录 AA III023/B前言与III200/B291 `objective Realität` **同词异指**，另记录PR#40当前形式reviews=0、行内线程=0、讨论评论=12；这些都是GitHub读回快照。主代理从此按照Issue分别审查原印和哲学，不再无条件追加作者侧D66。
+- `main`相对旧merge-base的新增内容仅见乌合之众TODO，康德PR改动未见同路径重叠；PR仍报mergeable=false，其真实原因尚需在合并前由主代理另行诊断，**不能保证PR目前可合并**。禁所有Actions/CI。
