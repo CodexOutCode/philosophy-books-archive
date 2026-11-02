@@ -1,0 +1,262 @@
+{
+  "schema_version": "0.1",
+  "date": "2026-11-02",
+  "purpose": "O'Neill original book chapter 7 full public HTML transcription vs Kant German AA and rival Kleingeld 2017/2024",
+  "evidence": [
+    {
+      "id": "O_CH7",
+      "url": "https://www.scribd.com/document/796749243/Onora-O-Neill-Constructions-of-Reason-Exploration",
+      "read_level": "third-party publicly displayed complete chapter7 text transcription, book printed pp126-144, approx HTML lines5315-6103; NOT verified Cambridge PDF page image",
+      "claim": "two-pair intensional-equivalence proposal and scope conditions"
+    },
+    {
+      "id": "CAMBRIDGE",
+      "url": "https://www.cambridge.org/core/books/abs/constructions-of-reason/universal-laws-and-endsinthemselves/FF638CBA018EC0E78FE0ABA6E584A46C",
+      "read_level": "publisher summary + bibliographic confirmation ONLY"
+    },
+    {
+      "id": "K421",
+      "url": "https://korpora.org/kant/aa04/421.html",
+      "read_level": "AA1903 German digital text"
+    },
+    {
+      "id": "K424",
+      "url": "https://korpora.org/kant/aa04/424.html",
+      "read_level": "AA1903 German digital text"
+    },
+    {
+      "id": "K429",
+      "url": "https://korpora.org/kant/aa04/429.html",
+      "read_level": "AA1903 German digital text"
+    },
+    {
+      "id": "K430",
+      "url": "https://korpora.org/kant/aa04/430.html",
+      "read_level": "AA1903 German digital text"
+    },
+    {
+      "id": "K431",
+      "url": "https://korpora.org/kant/aa04/431.html",
+      "read_level": "AA1903 German digital text"
+    },
+    {
+      "id": "K436",
+      "url": "https://korpora.org/kant/aa04/436.html",
+      "read_level": "AA1903 German digital text"
+    },
+    {
+      "id": "KLEINGELD_2017",
+      "url": "https://www.degruyterbrill.com/document/doi/10.1515/kant-2017-0006/html",
+      "read_level": "publisher OA HTML §§1.1–2.2 substantive content read; volitional self-contradiction vs standard O'Neill reading"
+    },
+    {
+      "id": "KLEINGELD_2024",
+      "url": "https://link.springer.com/article/10.1007/s42048-024-00181-6",
+      "read_level": "previous author-side full publisher HTML §§2–8 excerpts"
+    }
+  ],
+  "levels": {
+    "original_first_two_print": "NOT_CHECKED_this_turn; D3 unchanged",
+    "modern_1990_ch7": "third-party web text reproduction; not publisher original page images",
+    "formula_equivalence": "substantive modern proposal, not Kant 1785 literal proof or independent PASS",
+    "normative_validity": "still independent REVISE"
+  },
+  "claims": [
+    {
+      "id": "C_NEGATIVE",
+      "source_ids": [
+        "O_CH7",
+        "K424",
+        "K429"
+      ],
+      "claim": "O'Neill proposes FUL contradiction-in-conception INTENSIONALLY parallels FEI prohibition on treating others as mere means by blocking simultaneous agency/participation in maxim"
+    },
+    {
+      "id": "C_POSITIVE",
+      "source_ids": [
+        "O_CH7",
+        "K424",
+        "K430"
+      ],
+      "claim": "O'Neill proposes FUL contradiction-in-will parallels FEI positive imperfect duty to sustain finite vulnerable agents' ability to pursue permissible ends"
+    },
+    {
+      "id": "C_TWO_PREMISES",
+      "source_ids": [
+        "K431",
+        "K436",
+        "O_CH7"
+      ],
+      "claim": "Kant AA431 combines FUL universal form with FEI rational humanity as objective end as material premise for third autonomy formula; avoid inferring FEI from form alone"
+    },
+    {
+      "id": "C_EXT_INT",
+      "source_ids": [
+        "O_CH7"
+      ],
+      "claim": "Extensional same judgments are weaker than explaining why tests yield same classifications; O'Neill explicitly seeks intensional rather than mere case verdict agreement"
+    },
+    {
+      "id": "C_POSSIBLE_CONSENT",
+      "source_ids": [
+        "O_CH7",
+        "K429",
+        "K430"
+      ],
+      "claim": "O'Neill ch7 footnote12 prefers possible adoption/consent to actual consent as general negative principle; actual participation and fact-specific impact still matter"
+    },
+    {
+      "id": "C_ACTUAL_CONSENT_COMPETITOR",
+      "source_ids": [
+        "KLEINGELD_2024",
+        "K429",
+        "K430"
+      ],
+      "claim": "Kleingeld 2024 competing maxim-level morally conditioned actual consent and mistaken-belief attribution"
+    },
+    {
+      "id": "C_SIMULTANEOUS",
+      "source_ids": [
+        "KLEINGELD_2017",
+        "K421",
+        "K436"
+      ],
+      "claim": "Kleingeld 2017 argues zugleich requires one can simultaneously will own maxim and universal law; her critique disputes O'Neill simplifying simultaneous universal adoptability"
+    },
+    {
+      "id": "C_DUTY_VS_RIGHT",
+      "source_ids": [
+        "O_CH7",
+        "K430"
+      ],
+      "claim": "Imperfect beneficence not distributively equivalent to specified rights held by all particular others"
+    },
+    {
+      "id": "C_NORM_FOUNDATION",
+      "source_ids": [
+        "K429",
+        "O_CH7"
+      ],
+      "claim": "Chapter7 takes rational agents' end-status as provisional Kantian postulate and does not supply unconditional authority proof from no normative premises"
+    }
+  ],
+  "gates": [
+    {
+      "id": "G_STRICT_EQ",
+      "sources": [
+        "C_NEGATIVE",
+        "C_SIMULTANEOUS"
+      ],
+      "question": "Does negative no-mere-means criterion correspond to contradiction-in-conception for all well-specified maxims, not only successful deception or coercion?",
+      "status": "STRONG_POSITIVE_INTERPRETATION_DISPUTED"
+    },
+    {
+      "id": "G_WIDE_EQ",
+      "sources": [
+        "C_POSITIVE",
+        "C_DUTY_VS_RIGHT"
+      ],
+      "question": "Does finite agency vulnerability warrant an imperfect beneficence duty but not every individual's unconditional specific claim?",
+      "status": "STRONG_POSITIVE_INTERPRETATION_DISPUTED"
+    },
+    {
+      "id": "G_SCOPE_CONSENT",
+      "sources": [
+        "C_POSSIBLE_CONSENT",
+        "C_ACTUAL_CONSENT_COMPETITOR"
+      ],
+      "question": "How do possible consent vs genuine actual consent theories classify reasonable mistake, coercion, unaffected third parties and self-deception?",
+      "status": "COMPETING_EXEGESIS_REVISE"
+    },
+    {
+      "id": "G_FOUNDATION",
+      "sources": [
+        "C_NORM_FOUNDATION",
+        "C_TWO_PREMISES"
+      ],
+      "question": "Why does shared preservation of rational agency have independent supreme normative status, rather than being silently assumed in describing what agents can will?",
+      "status": "NORMATIVE_GATE_REVISE"
+    },
+    {
+      "id": "G_INTENSIONAL",
+      "sources": [
+        "C_EXT_INT",
+        "C_NEGATIVE",
+        "C_POSITIVE"
+      ],
+      "question": "Can explicit structures show same classifications under identical maxim specification, without simply noting two formulas condemn same Kant example?",
+      "status": "RECONSTRUCTION_NOT_INDEPENDENT_PASS"
+    }
+  ],
+  "cases": [
+    {
+      "id": "H_DECEIT_DETECTED",
+      "gates": [
+        "G_STRICT_EQ",
+        "G_SCOPE_CONSENT"
+      ],
+      "premises": "Agent's deceptive maxim remains although victim recognizes deceit",
+      "test": "Distinguish agent maxim from empirical failure of deceit"
+    },
+    {
+      "id": "H_UNAFFECTED_OBSERVER",
+      "gates": [
+        "G_SCOPE_CONSENT"
+      ],
+      "premises": "A third party is uninvolved/entirely unaffected and never asked to consent",
+      "test": "Does actual consent of wholly unaffected parties matter?"
+    },
+    {
+      "id": "H_PRESSURED_SIGNING",
+      "gates": [
+        "G_STRICT_EQ",
+        "G_SCOPE_CONSENT"
+      ],
+      "premises": "Formal signature under coercive economic threat",
+      "test": "Possible co-agency and valid morally grounded actual consent differ from mere signature"
+    },
+    {
+      "id": "H_ZERO_RECIPROCAL_HELP",
+      "gates": [
+        "G_WIDE_EQ",
+        "G_FOUNDATION"
+      ],
+      "premises": "Finite nonself-sufficient agents universally refuse all aid",
+      "test": "Can agency-condition contradiction in will yield public duty without presupposing agency's moral worth?"
+    },
+    {
+      "id": "H_COMPETING_ENDS",
+      "gates": [
+        "G_WIDE_EQ"
+      ],
+      "premises": "Photographer's plan vs passerby responding to emergency",
+      "test": "An imperfect duty must leave contextual latitude; not every preference creates strict claim"
+    },
+    {
+      "id": "H_MAXIM_GRAIN",
+      "gates": [
+        "G_STRICT_EQ",
+        "G_INTENSIONAL"
+      ],
+      "premises": "Victim can imitate exploiter in another transaction but cannot act knowingly as co-agent in the current scheme",
+      "test": "Do not equate abstract future maxim mimicry with present collaborative agency"
+    }
+  ],
+  "forbidden": [
+    "EXTENSIONAL_SHARED_SINGLE_CASE⇒INTENSIONAL_EQUIVALENCE_PROVEN",
+    "FINITE_AGENTS_NEED_HELP⇒EACH_CHOSEN_END_CREATES_IMMEDIATE_DEFINITE_CLAIM_RIGHT",
+    "IMPOSSIBILITY_OF_CONSENT⇒KLEINGELD_ACTUAL_CONSENT_ACCOUNT_REFUTED",
+    "ONEILL_POSSIBLE_CONSENT⇒KANT_HISTORICAL_POSTULATE_INDEPENDENTLY_PROVEN",
+    "THIRD_PARTY_FULL_TEXT_TRANSCRIPTION⇒PUBLISHER_FACSIMILE_VERIFIED",
+    "CAN_SIMULTANEOUSLY_UNIVERSALIZE⇒EVERYONE_IN_FACT_WILLS_SAME_MAXIM",
+    "ALL_RATIONAL_AGENTS_ARE_VALUABLE_IN_RECONSTRUCTION⇒VALUE_HAS_BEEN_NONCIRCULARLY_DERIVED"
+  ],
+  "status": {
+    "independent_A": "REVISE",
+    "final_philosophy_pass": "0/7",
+    "AgentB_D3_added": 0,
+    "PR38": "Draft unmerged",
+    "CI": "not run"
+  },
+  "audit": "books/kant-groundwork-1785/05-audit/ONEILL-CH07-FUL-FEI-INTENSIONAL-EQUIVALENCE-AND-POSSIBLE-CONSENT-2026-11-02.md"
+}
