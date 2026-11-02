@@ -731,3 +731,5 @@
 - **公平竞争解释**：Heidemann官方OA§§4–5是“材料依赖+有限话语性认识+被给予的单称直观”的组合，不只证明旧材料源；它支持更强康德式T论证但没在本项目获得独立外审闭合。
 - `GIVEN=TEXT_PASS`, `SPATIAL=TEXT_PASS_CONDITIONAL`, `OUTER_MATERIAL=SYSTEMATIC_SUPPORT/INDEPENDENCE_OPEN`, `OUTER_ACTUALITY=OPEN`, `TOKEN_REALITY=PASS_METHOD_ONLY`。康德B275完整非循环性与内在强钟排除**不可被本轮标成已证或已反证**。
 - 已提交D65研究正文、R65-01–26来源账本、独立20节点24边图及`00-control/MASTER-REVIEW-D65.md`主代理接力。K75本链作者侧有界完工转主代理审稿；**不自动生成D66**。康德1787原印Fraktur正文页尚未目视（本轮0）、Dicker全文未取得、独立哲学盲审未发生，图谱没有真实渲染。未创建/启用/触发/运行GitHub Actions/CI，PR仍Draft未合并。
+
+- **D65 远端只读结构核验（2026-11-02）**：source-register.csv 144条来源、8列、编号唯一；R65证据CSV26条、10列；D65论证局部图20节点24边，引用来源及端点/关系均有效；TODO75项无重复，K75已标`AUTHOR_RESEARCH_BOUNDED_COMPLETE / MASTER_REVIEW_REQUIRED`；PR #40共151变更文件均位于康德项目目录，结构错误0；主代理接力文件已真实回读。对GEN-SENSORY→SPEC-OUTER仅执行作者侧有限布尔反例诊断，不是康德哲学模态真实性验收。**未运行仓库Python全量验证或GitHub Actions/CI，未视觉核对1787 B原印页，未进行独立哲学盲审，未合并PR。** Github元数据`mergeable=false`但未诊断原因，不得将本轮结构通过等同合并通过。
