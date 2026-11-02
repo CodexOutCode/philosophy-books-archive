@@ -1,0 +1,176 @@
+{
+  "schema_version": "agent-b-round6-search-v1",
+  "date": "2026-11-02",
+  "scope": "A1 1785 / A2 1786 original printed pages 80,83,84",
+  "main_pr": 38,
+  "audit_pr": 51,
+  "discovery": {
+    "id": "A2-BNF-R11999",
+    "edition": "1786 second edition",
+    "institution": "Bibliothèque nationale de France",
+    "collection_location": "Tolbiac, Rez-de-jardin, magasin",
+    "shelfmark": "R-11999",
+    "catalog_id": "ark:/12148/cb30673081d",
+    "url": "https://catalogue.bnf.fr/ark:/12148/cb30673081d",
+    "confirmed_fields": [
+      "2te Auflage",
+      "Riga : J. F. Hartknoch, 1786",
+      "In-8, sign. *1-*5 et 128 p.",
+      "R-11999"
+    ],
+    "access": "physical catalog only",
+    "facsimile_images_seen": false,
+    "reproduction_service_present": true,
+    "reproduction_order_created": false
+  },
+  "physical_scan_families": [
+    {
+      "id": "A1-BSB",
+      "edition": "1785",
+      "institution": "BSB",
+      "identifier": "Res/Ph.pr.705",
+      "url": "https://www.digitale-sammlungen.de/en/details/bsb10926990",
+      "target_pages_visually_verified": false
+    },
+    {
+      "id": "A1-NYPL",
+      "edition": "1785",
+      "institution": "NYPL",
+      "identifier": "sVoNAAAAYAAJ = grundlegungzurm00vorlgoog",
+      "url": "https://books.google.com/books?id=sVoNAAAAYAAJ",
+      "target_pages_visually_verified": false
+    },
+    {
+      "id": "A1-GHENT",
+      "edition": "1785",
+      "institution": "Ghent University",
+      "identifier": "f3MPAAAAQAAJ",
+      "url": "https://books.google.com/books?id=f3MPAAAAQAAJ",
+      "target_pages_visually_verified": false
+    },
+    {
+      "id": "A1-BNF-42361",
+      "edition": "1785",
+      "institution": "BnF",
+      "identifier": "8-R-42361",
+      "url": "https://catalogue.bnf.fr/ark:/12148/cb326369696",
+      "target_pages_visually_verified": false
+    },
+    {
+      "id": "A1-BNF-FURSTENBERG",
+      "edition": "1785",
+      "institution": "BnF",
+      "identifier": "Z FURSTENBERG-143",
+      "url": "https://catalogue.bnf.fr/ark:/12148/cb32298817q",
+      "target_pages_visually_verified": false
+    },
+    {
+      "id": "A2-PADERBORN",
+      "edition": "1786",
+      "institution": "Paderborn",
+      "identifier": "8074371",
+      "url": "https://digital.ub.uni-paderborn.de/eab/content/titleinfo/8074371",
+      "target_pages_visually_verified": false
+    },
+    {
+      "id": "A2-LAUSANNE",
+      "edition": "1786",
+      "institution": "University of Lausanne",
+      "identifier": "CV4OAAAAQAAJ = grundlegungzurm01kantgoog = OL20439612M",
+      "url": "https://books.google.com/books?id=CV4OAAAAQAAJ",
+      "target_pages_visually_verified": false
+    },
+    {
+      "id": "A2-BNF",
+      "edition": "1786",
+      "institution": "BnF",
+      "identifier": "R-11999",
+      "url": "https://catalogue.bnf.fr/ark:/12148/cb30673081d",
+      "target_pages_visually_verified": false
+    }
+  ],
+  "undetermined": {
+    "id": "A1-HATHI-1785",
+    "known_catalog_pointer": "https://onlinebooks.library.upenn.edu/webbin/book/search?amode=start&author=Kant%2C+Immanuel%2C+1724-1804",
+    "hathi_volume_id": null,
+    "overlap_with_other_scans": "UNKNOWN",
+    "count_as_independent": false,
+    "target_pages_seen": false
+  },
+  "test_failures": [
+    {
+      "source": "Paderborn full scan PDF",
+      "url": "https://digital.ub.uni-paderborn.de/download/pdf/8074371.pdf",
+      "action": "web screenshot of inferred PDF zero-based pages 99, 102, 103",
+      "result": "400 Content length too large: 40025253; NO pixels inspected"
+    },
+    {
+      "source": "Paderborn printed 80 JPEG",
+      "url": "https://digital.ub.uni-paderborn.de/eab/download/webcache/0/8079002",
+      "action": "web open",
+      "result": "URL not accessible; not original page reading"
+    },
+    {
+      "source": "BSB 1785 IIIF manifest",
+      "url": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10926990/manifest",
+      "action": "web open",
+      "result": "URL not accessible"
+    },
+    {
+      "source": "container network requests",
+      "targets": [
+        "archive.org",
+        "digital.ub.uni-paderborn.de",
+        "api.digitale-sammlungen.de"
+      ],
+      "action": "requests.get",
+      "result": "DNS NameResolutionError for all three"
+    }
+  ],
+  "false_positive_exclusions": [
+    {
+      "id": "VUYZAAAAYAAJ",
+      "listed_year": "1786",
+      "publisher": "Philipp Reclam",
+      "pages": 106,
+      "reason": "Reclam editorial issue, not Riga Hartknoch 1786 original"
+    },
+    {
+      "id": "OL20620199M",
+      "listed_year": "1797",
+      "reason": "work-level 1786 is not item edition year"
+    },
+    {
+      "id": "AA1903",
+      "listed_year": "1903",
+      "reason": "works date 1785 does not make it 1785 original printing"
+    },
+    {
+      "id": "PPN671877194",
+      "listed_year": "1797",
+      "reason": "historical fourth edition"
+    },
+    {
+      "id": "ETH-e-rara-25009",
+      "listed_year": "1792",
+      "reason": "third edition"
+    }
+  ],
+  "target_original_page_evidence": {
+    "page80_A1": "BLOCKED",
+    "page80_A2": "BLOCKED",
+    "page83_A1": "BLOCKED",
+    "page83_A2": "BLOCKED",
+    "page84_A1": "BLOCKED",
+    "page84_A2": "BLOCKED"
+  },
+  "new_target_D3_1785": 0,
+  "new_target_D3_1786": 0,
+  "permissions_and_controls": {
+    "paid_reproduction_order_created": false,
+    "external_messages_sent": false,
+    "CI_or_Actions_triggered": false,
+    "PR38_modified": false,
+    "PR51_should_remain_draft": true
+  }
+}
