@@ -30,4 +30,6 @@
 
 针对每章选至少一条高风险的历史或因果断言，核对法文原句及证据层级；通读连贯性、术语一致性、引句与评语区分，记录修改；再生成稳定的V1合辑。合并前由整合Agent复核 A [Draft PR#45](https://github.com/Urizums/edit-Philosophy-book-adaptation/pull/45) 与 B/C 两个史学Draft的交叉引用，不改N01–N32冻结结论，避免CI额度消耗。
 
+**独立审读工单**：[Issue #50｜16篇统稿、原文复核和合辑回归验收](https://github.com/Urizums/edit-Philosophy-book-adaptation/issues/50)。这是下一位Agent可以直接执行的有限任务；未进行独立审读之前，A PR继续保留Draft。
+
 **全卷目前可读；最终出版定稿仍未完成。**
