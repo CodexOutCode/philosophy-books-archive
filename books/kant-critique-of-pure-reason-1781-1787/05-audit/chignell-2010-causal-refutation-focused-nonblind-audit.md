@@ -2,6 +2,8 @@
 
 **日期：2026-11-02。** `NEW-SCHOLARSHIP-CHIGNELL-2010`，承接 D65 / `MASTER-REVIEW-D65.md`，但**不**重开 D66 同一作者侧证明循环。本文件系已读D65之后的**非盲**文献评审；不满足 [Issue #54](https://github.com/Urizums/edit-Philosophy-book-adaptation/issues/54)“先封存独立一审”的验收；不代替 [Issue #53](https://github.com/Urizums/edit-Philosophy-book-adaptation/issues/53)1787 B原印内页。
 
+> **2026-11-02 续核更正（较此文件原始写作时间为新事实）**：Chignell 2011 *Causal Refutations of Idealism Revisited* **pp.184–186全文现已直接读到**，详见[2011原论文三门定点审稿](chignell-2011-revisited-fulltext-three-objections-nonblind.md)。原稿中“Chignell2011原文全文未取得”系当时状态，**已由新审稿替换**；Dicker2011 pp.175–183及Dicker2012 pp.191–195仍仅有摘要及Chignell所转述的少量内容，不能写成Dicker全文已读。独立盲审Issue#54与1787原印Issue#53仍未完成。
+
 ## 1. 本轮确实取得与通读的新一手学术文献
 
 - Andrew Chignell, **“Causal Refutations of Idealism,”** *The Philosophical Quarterly* **60/240** (2010): **487–507**, DOI [10.1111/j.1467-9213.2009.636.x](https://doi.org/10.1111/j.1467-9213.2009.636.x).
