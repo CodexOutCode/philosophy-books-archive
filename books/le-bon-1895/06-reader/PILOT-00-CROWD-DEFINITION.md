@@ -1,6 +1,6 @@
-# A｜统一精读读本·开篇：人站在一起，何时才成为“心理群体”？
+# 第一卷第一章｜人站在一起，何时才成为“心理群体”？
 
-> **原书顺序的第一节**：第一卷第一章（B1C1），以 B1C1-P003–P020 为主读段，并用P021与P029–P030检查责任和道德方向；本稿不是该章全段译本。按 [OUTLINE](OUTLINE.md) 应**先读此节**，随后才读[冲动与道德双向](PILOT.md)、[证言与近察纠错](PILOT-02-OBSERVATION.md)。
+> **原书顺序的第一节**：第一卷第一章（B1C1），以 B1C1-P003–P020 为主读段，并用P021与P029–P030检查责任和道德方向；本稿不是该章全段译本。按 [OUTLINE](OUTLINE.md) 应在**序言、导论后读此章**，随后才读[冲动与道德双向](PILOT.md)、[证言与近察纠错](PILOT-02-OBSERVATION.md)。
 >
 > 底本：现行 [30条批注主数据](../02-annotations/annotations.json)、[N32方法与范围精读](../02-annotations/sentence-samples/N32-method-range-reading.md)、[N25整体类比](../02-annotations/sentence-samples/N25-collective-analogy-reading.md)、[N26无意识与遗传](../02-annotations/sentence-samples/N26-unconscious-heredity-reading.md)。另从[1895 Alcan 本的版次标记与第一卷原文转录](https://fr.wikisource.org/wiki/Psychologie_des_foules/Livre_I)核该章节的原书位置。项目B1C1-P键是 HTML 段序，不是印页。
 
