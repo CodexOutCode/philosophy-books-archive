@@ -110,6 +110,8 @@
 
 | K72 | P1 | D62 B291–294范畴客观实在性与B272–279经验对象实存的三门证明、模态及量词审计 | K39,K41,K42,K52,K53,K55,K56,K57,K58,K59,K60,K65,K66,K67,K68,K69,K70,K71 | d62-category-objectivity-versus-actuality-independent-proof-audit.md、d62-category-actuality-proof-licenses-ledger.csv、d62-category-objectivity-actuality-proof-map.json、KCPR-135–136 | AA III199直接说明范畴单独为思维形式；III200–201客观实在性指范畴直观的可应用，后文明确确认前面驳斥；III189–190第二公设须实际知觉或经验法则联结；III193一般外物与个案梦象分开；III193–194存在必然性限经验状态效果 | IN_PROGRESS | R62-01–22、局部图19节点20边；B291–294作为独立B275外物存在完备证明未通过，CORROBORATIVE/INDEPENDENCE_NOT_SHOWN；真值检验非康德决定性反证；B原版内页0目视，未独立盲审 | D63只核B277注1外感官立即性、B前言Bxxxix–xli接受性与想象分离能否独立许可外在经验一般，保持Draft禁Actions/CI |
 
+| K73 | P1 | D63 B277注1及星号脚注、B前言接受性/想象力区分和外物实在性的独立许可 | K39,K52,K55,K56,K57,K58,K59,K60,K65,K66,K67,K68,K69,K70,K71,K72 | d63-outer-receptivity-imagination-and-reality-proof-gates.md、d63-outer-sense-imagination-reality-ledger.csv、d63-outer-sense-imagination-reality-proof-map.json、KCPR-137–140 | AA III192星号脚注直接说明外物直接意识不预设而应证明；想象外在需外感官接受能力、非想象力自发；AA III023 B前言以已确定内在经验T→外在经验E一般作积极证明而非仅词语定义，B279与前言均要求逐案验实；Heidemann2023材料依赖旧全文再核 | IN_PROGRESS | R63-01–24、局部图18节点21边；A63-CAP原典能力门有界通过、B63-GLOBAL非循环许可仍OPEN、C63-TOKEN仅有经验核验方法；1787 B原印正文目视0，无外部独立盲审或Dicker全文 | D64只审Heidemann材料依赖的历史外感官来源/当前真实外物以及B275时间论证之间的桥，记录敌意审计和有界OPEN，保持Draft、禁Actions/CI |
+
 ## 固定阶段终点
 
 本阶段目标是建立研究工作台和明确下一项原典核验任务；不宣称完成全书校勘、全书翻译或现代研究系统综述。遇到新问题时新增 TODO，不扩大已冻结批次。
