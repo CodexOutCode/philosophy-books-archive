@@ -222,6 +222,24 @@
       "at": "O'Neill Reason and Autonomy in Grundlegung III 1989",
       "claim": "Autonomous reason may require reciprocally criticisable, public standards rather than private contingent authority; unconditional force and material humanity remain disputed.",
       "type": "modern_competing_reconstruction"
+    },
+    {
+      "id": "ONEILL_AUTHORITY_CONDITIONAL",
+      "at": "O'Neill Constructions of Reason ch3 book pp54 and 64 (visually checked), AA4:448/453/463",
+      "claim": "O'Neill expressly admits: if reason has authority it has authority for all rational agents, but authority existence/content is not yet established; theoretical knowledge supporting practical agency is still a conditional not unconditional deduction",
+      "type": "directly_verified_third_party_limit_not_Kant_original_claim"
+    },
+    {
+      "id": "ONEILL_CAN_HOLD_NOT_ACTUALLY_HOLD",
+      "at": "O'Neill ch3 book pp58-59 visual pp59, AA4:421/431",
+      "claim": "Universalizability tests whether maxims CAN hold for all rational agents, not whether everyone actually agrees or follows; practical reason is strategy not automated decision algorithm",
+      "type": "third_party_primary_text_read_checked"
+    },
+    {
+      "id": "KANT_AA431_DUAL_FORM_MATTER",
+      "at": "AA4:431.10-18",
+      "claim": "Kant explicitly derives autonomy/third formulation by using first formula's universal form AND second formula's rational being as an end as its subjective end. Author does not present that passage as derivation of Humanity matter from form alone.",
+      "type": "author_explicit_two_premise_structure"
     }
   ],
   "bridge_obligations": [
@@ -431,6 +449,26 @@
       "to": "UNIVERSAL_LEGISLATOR_SCOPE",
       "missing_if_not_secured": "Why reciprocal public standards are categorically binding on all choices rather than only conditionally on participation in public discourse.",
       "verdict": "REVISE"
+    },
+    {
+      "id": "B_ONEILL_SCOPE_CONDITIONAL",
+      "from": [
+        "ONEILL_AUTHORITY_CONDITIONAL",
+        "CRITICAL_PUBLIC_REASON_CANDIDATE"
+      ],
+      "to": "UNIVERSAL_LEGISLATOR_SCOPE",
+      "missing_if_not_secured": "Source pp54 and64 says authority conditional and science-to-agency support not unconditional. Can-hold-for-all alone is a formal scope requirement, not categorical existence/force proof.",
+      "verdict": "DIRECT_SCHOLARLY_LIMIT_CONFIRMED__PHILOSOPHICAL_GATE_REVISE"
+    },
+    {
+      "id": "B_KANT_AA431_TWO_PREMISES",
+      "from": [
+        "KANT_AA431_DUAL_FORM_MATTER",
+        "ONEILL_CAN_HOLD_NOT_ACTUALLY_HOLD"
+      ],
+      "to": "THREE_FORMULAE",
+      "missing_if_not_secured": "AA431 objectively universal law form plus subjective rational agent as end (from second formula) jointly gives autonomy formulation. Do not use this as independent proof of second formula from form only. O'Neill ch7 formula-equivalence work reviewed only publisher abstract.",
+      "verdict": "TEXT_STRUCTURE_PASS_AUTHOR_SIDE__FORM_TO_HUMANITY_DERIVATION_REVISE"
     }
   ],
   "countermodels": [
@@ -523,7 +561,11 @@
     "AA463_CANNOT_EXPLAIN_ABSOLUTE_NECESSITY_IMPLIES_DEDUCTION_RETRACTED",
     "NO_MORALITY_NEUTRAL_AXIOMS_PROVEN_IMPLIES_KANT_EXPLICIT_RESGRESSIVE_EXEGESIS_FAILS",
     "CATEGORIES_TO_SENSIBILITY_ANALOGY_ENTAILS_THEORETICAL_PROOF_OF_FREEDOM",
-    "NEW_2026_SCHOLARLY_READING_OVERRIDES_AGENT_A_REVISE_OR_EARLY_PRINT_VERIFICATION"
+    "NEW_2026_SCHOLARLY_READING_OVERRIDES_AGENT_A_REVISE_OR_EARLY_PRINT_VERIFICATION",
+    "ONEILL_REASON_AUTHORITY_IF_ANY_APPLIES_TO_ALL⇒REASON_AUTHORITY_EXISTS_PROVED",
+    "CAN_HOLD_FOR_ALL⇒ALL_ACTUALLY_AGREE",
+    "KANT_AA431_FIRST_AND_SECOND_FORM_PREMISES⇒SECOND_FORM_FROM_FIRST_FORM_ALONE",
+    "ONEILL_CH3_READ⇒CH7_FULL_FORMULA_EQUIVALENCE_ARGUMENT_READ"
   ],
   "review": {
     "independent_philosophy_review": "Agent A PR52 received independent two core gate REVISE; final project proof passes 0/7 (not no independent review)",
@@ -546,7 +588,7 @@
       "main_acceptance": "05-audit/PR52-AGENT-A-INDEPENDENT-REVIEW-INTAKE-2026-11-02.md"
     }
   },
-  "followup": "Review the noncircular priority of pure reason/intelligible standpoint over sensuously affected will in AA453-454, distinguishing Kant's historical nonphantasm deduction aim from modern morality-neutral skeptic proof. Agent A REVISE still valid; Agent B primary facsimiles separate.",
+  "followup": "O'Neill pp54/64 conditionals are now directly sourced: public reason can hold for all, but unconditional normativity still requires positive authority proof; AA431 third formula explicitly assumes FH as second input rather than deriving it from form alone. Agent B historical print independent.",
   "formula_unity_436_438_2026": {
     "text_436_08_10": "deren die eine die anderen zwei von selbst in sich vereinigt",
     "literal_scope": "ONE of the three contains the other two; not EACH of the three",
@@ -706,5 +748,21 @@
     "agent_a": "REVISE",
     "full_proof_passes": 0,
     "new_historical_D3": 0
+  },
+  "oneill_1989_primary_page_correction_2026": {
+    "verified_book_pages": [
+      54,
+      59,
+      64
+    ],
+    "pdf_url": "https://cla.csulb.edu/departments/philosophy/wp-content/uploads/2022/05/rdgrp_ethicsONeill6.pdf",
+    "ch3_argument": "recursive self-critical autonomy; public principles can hold for all",
+    "ch3_explicit_limits": [
+      "p54 reason's authority if any general for all, content/existence not established",
+      "p64 theoretical understanding presupposes practical agency only within a conditional argument; no unconditional refutation of skeptic"
+    ],
+    "ch7_formulas": "O'Neill Universal Laws and Ends-in-Themselves 1990 pp126-144: publisher abstract checked only; not yet read",
+    "kant_original_parallel": "AA431.10-18 explicitly uses first-form universal form and second-form rational humanity as end as separate inputs for third formula",
+    "assessment": "Correct earlier potential overclaim of unconditional O'Neill proof; still author side REVISE, final independent 0/7"
   }
 }
