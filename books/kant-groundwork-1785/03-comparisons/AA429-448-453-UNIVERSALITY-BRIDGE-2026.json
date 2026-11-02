@@ -13,7 +13,11 @@
     "AA4:440.08-13",
     "AA4:438.08-16",
     "AA4:438.30-31",
-    "AA4:429.29-430.09 (false promise and consent); AA4:430.18-27 (positive duty)"
+    "AA4:429.29-430.09 (false promise and consent); AA4:430.18-27 (positive duty)",
+    "AA4:431.10-24",
+    "AA4:432.05-24",
+    "AA4:433.12-19",
+    "AA4:440.20-24"
   ],
   "source_level": "AA digital text checked here; earlier AA1903 facsimile checks are separate; no new A1/A2 D3 evidence",
   "claims": [
@@ -106,6 +110,24 @@
       "at": "Kleingeld 2024 §3; Agent A PR52",
       "claim": "Wrongful harm may occur with no instrumental use; violating FH is broader than mere-means cases; positive-beneficence-only account disputed",
       "type": "third_party_argument_NOT_1785_text"
+    },
+    {
+      "id": "INTEREST_INDEPENDENCE_REQUIREMENT",
+      "at": "AA4:432.05-11",
+      "claim": "Supreme self-legislating rational will cannot be dependent on any interest as constitutive ground; dependent will would need another universal law to constrain self-love",
+      "type": "author_reason_against_interest_foundation"
+    },
+    {
+      "id": "AUTHORITY_SOURCE_UNIQUENESS",
+      "at": "AA4:431.19-24, 432.12-24",
+      "claim": "Only rational self-universal legislation can be the source of unconditional moral authority rather than any possible interest-independent external rational law",
+      "type": "needed_nontrivial_uniqueness_premise_NOT_AUTHOR_PROVEN_AS_ANALYTIC"
+    },
+    {
+      "id": "UNIVERSAL_LEGISLATOR_SCOPE",
+      "at": "AA4:431.16-18; 433.12-19",
+      "claim": "Every rational being ought to regard itself as legislation for all rational beings through maxims (including itself); stronger than arbitrary private lawgiving",
+      "type": "author_text_claim_normative_justification_OPEN"
     }
   ],
   "bridge_obligations": [
@@ -180,6 +202,34 @@
       "to": "THREE_FORMULAE",
       "missing_if_not_secured": "Same verdict against one deceptive promise maxim does not establish equivalence of universal law and humanity formulas for all possible maxims or normativity of each formula",
       "verdict": "LOCAL_PASS_TEXT_GLOBAL_EQUIVALENCE_REVISE"
+    },
+    {
+      "id": "B_INTEREST_TO_UNIQUE_AUTHORSHIP",
+      "from": [
+        "INTEREST_INDEPENDENCE_REQUIREMENT"
+      ],
+      "to": "AUTHORITY_SOURCE_UNIQUENESS",
+      "missing_if_not_secured": "Rejecting contingent interest grounds does not logically reject unconditional objective norms that are interest-independent yet externally authoritative (Reath rational intuitionist rival). Supply an independent argument ruling out this third model.",
+      "verdict": "REVISE_NON_ENTAILMENT_OF_WEAK_PREMISES"
+    },
+    {
+      "id": "B_SELF_AUTHORSHIP_TO_ALL",
+      "from": [
+        "AUTHORITY_SOURCE_UNIQUENESS"
+      ],
+      "to": "UNIVERSAL_LEGISLATOR_SCOPE",
+      "missing_if_not_secured": "Explain why genuine self-legislation is public-to-all, including the self, rather than bare arbitrary private authoring; Kleingeld 2023 political analogy suggests content but cannot alone establish moral normativity.",
+      "verdict": "KANT_CLAIMS_PUBLIC_SCOPE__FOUNDATION_REVISE"
+    },
+    {
+      "id": "B_PUBLIC_TO_MATERIAL_END",
+      "from": [
+        "UNIVERSAL_LEGISLATOR_SCOPE",
+        "H_LOCAL_REASON"
+      ],
+      "to": "H_OBJECTIVE",
+      "missing_if_not_secured": "AA431 already invokes rational agents as ends from prior second formula and AA437-438 gives Denn. Independent proof must ground rational agent's material limiting status noncircularly, not define it into general legislation.",
+      "verdict": "REVISE_CONTENT_BRIDGE_NOT_FRESH_PROOF"
     }
   ],
   "countermodels": [
@@ -253,7 +303,11 @@
     "SINGLE_FALSE_PROMISE_COVERDICT_PROVES_UNIVERSAL_FORMULA_EQUIVALENCE",
     "NONINSTRUMENTAL_HARM_MUST_ONLY_BE_FAILURE_OF_POSITIVE_BENEFICENCE",
     "EINSTIMMEN_ONLY_MEANS_VALID_CONTRACT_AUTHORIZATION",
-    "AGENT_A_ARCHIVAL_READY_PROVES_SEVEN_PHILOSOPHY_GATES"
+    "AGENT_A_ARCHIVAL_READY_PROVES_SEVEN_PHILOSOPHY_GATES",
+    "INTEREST_INDEPENDENCE_BY_ITSELF_IMPLIES_SELF_LEGISLATION_UNIQUE",
+    "SELF_GIVES_LAW_TO_HIMSELF_WEAK_READING_IMPLIES_LAW_VALID_FOR_ALL",
+    "UNIVERSAL_LEGISLATION_ANALOGY_IS_ITSELF_PROOF_OF_ABSOLUTE_NORMATIVE_AUTHORITY",
+    "AA431_THIRD_FORMULA_MATERIAL_PREMISE_REUSE_IS_NEW_INDEPENDENT_PROOF_OF_SECOND_FORMULA"
   ],
   "review": {
     "independent_philosophy_review": "Agent A PR52 received independent two core gate REVISE; final project proof passes 0/7 (not no independent review)",
@@ -276,7 +330,7 @@
       "main_acceptance": "05-audit/PR52-AGENT-A-INDEPENDENT-REVIEW-INTAKE-2026-11-02.md"
     }
   },
-  "followup": "Agent A PR52 independent review accepted as REVISE; two hard gates autonomy-to-universal moral law and universal moral law-to-humanity material end still need direct non-circular proof. Agent B historical facsimile evidence remains unverified.",
+  "followup": "AA431-433 five-layer proof task with rival interest-independent external rational norms recorded; next demand an independent premise to rule out the Reath countercandidate, while Agent B works on historic p80/83/84 scans.",
   "formula_unity_436_438_2026": {
     "text_436_08_10": "deren die eine die anderen zwei von selbst in sich vereinigt",
     "literal_scope": "ONE of the three contains the other two; not EACH of the three",
@@ -352,5 +406,25 @@
     ],
     "caveat": "An argued scholarly exegetical proposal does not establish Kantian prohibitions' normative foundation",
     "philosophy_independent_passes_added": 0
+  },
+  "aa431_433_additional_audit": {
+    "audit": "books/kant-groundwork-1785/05-audit/AA431-433-NO-INTEREST-TO-UNIVERSAL-AUTONOMY-PROOF-2026-11-02.md",
+    "countermodels": "books/kant-groundwork-1785/03-comparisons/AA431-433-AUTONOMY-AUTHORITY-COUNTERMODELS-2026-11-02.json",
+    "reasoning_layers": [
+      "interest exclusion",
+      "unique unconditional authority source",
+      "legislation to all with legislator among bound subjects",
+      "specific rational other as limiting material end",
+      "synthetic a priori categorical ought"
+    ],
+    "scholarship": {
+      "Kleingeld_2023": "Publisher HTML relevant §§2,4,6; universal-law-to-all legislative analogy, historical change disputed",
+      "Baiasu_2023": "Publisher HTML relevant §§2-3; disputes late-works loss of autonomy formula",
+      "OShea_2015": "Wiley publisher open HTML §§III-IV; radical constructivism arbitrary-or-redundant critique",
+      "Reath_2006": "Oxford indexed excerpt only, not full chapter; non-interest-dependent rational intuitionist rival"
+    },
+    "new_early_print_D3_added": 0,
+    "independent_project_7_gate_passes_added": 0,
+    "agent_a_PR52": "REVISE evidence already received"
   }
 }
