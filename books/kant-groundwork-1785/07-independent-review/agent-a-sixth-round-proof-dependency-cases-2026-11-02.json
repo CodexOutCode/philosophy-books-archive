@@ -1,0 +1,319 @@
+{
+  "schema_version": "1.0",
+  "date": "2026-11-02",
+  "agent": "A",
+  "stage": "post_blind_round_06",
+  "project": "kant-groundwork-1785",
+  "pr_review": 52,
+  "pr_main": 38,
+  "status": {
+    "false_promise_case": "CONDITIONAL_PASS_ONLY",
+    "G2_PUBLIC_AUTHORITY": "REVISE",
+    "G3_ACTION_RULE": "REVISE",
+    "ROOT_FH_AUTHORITY": "REVISE",
+    "independent_seven_proof_gates": "NOT_AUTO_UPGRADED",
+    "original_print_D3": "NOT_VERIFIED_BY_AGENT_A"
+  },
+  "notions": {
+    "U": "Agent uses patient as a means in her practical reasoning",
+    "MC": "Agent treats genuine, situation-specific consent as moral-principled constraint on her use",
+    "DS": "Previously established consent-sensitive duty breached in this particular use",
+    "DI": "Previously established consent-insensitive duty breached in this particular use",
+    "MM_K": "Kleingeld 2024 agent-focused mere-means label",
+    "MM_F": "Fahmy 2023 duty-based mere-means label",
+    "P": "All-things-considered permissibility: cannot be inferred from absence of MM",
+    "ST": "Co-legislator's objective standing (normative fact not just shared rational capacity)"
+  },
+  "nodes": [
+    {
+      "id": "FACT_PROMISE",
+      "kind": "case_fact",
+      "status": "PASS_CASE_STIPULATION",
+      "source": "KANT_429_430"
+    },
+    {
+      "id": "FACT_OTHER_AS_AGENT",
+      "kind": "case_fact",
+      "status": "PASS_CASE_STIPULATION",
+      "source": "KANT_429"
+    },
+    {
+      "id": "T2_INSTRUMENTAL_USE",
+      "kind": "case_fact_and_interpretation",
+      "status": "CASE_PASS",
+      "source": "KANT_429"
+    },
+    {
+      "id": "T3_ESSENTIAL_INFORMATION_WITHHELD",
+      "kind": "case_fact",
+      "status": "CASE_PASS",
+      "source": "KANT_429_430"
+    },
+    {
+      "id": "T4_PATIENT_CANNOT_ENDORSE_ACTUAL_PROCEDURE",
+      "kind": "case_interpretation",
+      "status": "CONDITIONAL_CASE_PASS",
+      "source": "KANT_429_430"
+    },
+    {
+      "id": "G2_STANDING",
+      "kind": "normative_premise",
+      "status": "REVISE",
+      "source": "KANT_429_438"
+    },
+    {
+      "id": "B_PARTICIPATION",
+      "kind": "normative_bridge",
+      "status": "REVISE",
+      "source": "KANT_429_430_438"
+    },
+    {
+      "id": "G3_FALSE_PROMISE_CONDEMNATION",
+      "kind": "local_deduction",
+      "status": "CONDITIONAL_PASS",
+      "source": "AGENT_A_RECONSTRUCTION"
+    },
+    {
+      "id": "F_DUTIES",
+      "kind": "normative_premise",
+      "status": "REVISE",
+      "source": "FAHMY_2023"
+    },
+    {
+      "id": "K_CONSENT_MAXIM",
+      "kind": "interpretive_test",
+      "status": "CASE_DEPENDENT",
+      "source": "KLEINGELD_2024"
+    },
+    {
+      "id": "MM_CLASSIFICATION",
+      "kind": "application_diagnosis",
+      "status": "CASE_DEPENDENT",
+      "source": "FAHMY_2023_KLEINGELD_2024"
+    },
+    {
+      "id": "ROOT_FH_AUTHORITY",
+      "kind": "foundational_normative_warrant",
+      "status": "REVISE",
+      "source": "KANT_440_453_454"
+    }
+  ],
+  "edges": [
+    [
+      "FACT_PROMISE",
+      "T2_INSTRUMENTAL_USE"
+    ],
+    [
+      "FACT_PROMISE",
+      "T3_ESSENTIAL_INFORMATION_WITHHELD"
+    ],
+    [
+      "FACT_OTHER_AS_AGENT",
+      "T4_PATIENT_CANNOT_ENDORSE_ACTUAL_PROCEDURE"
+    ],
+    [
+      "T2_INSTRUMENTAL_USE",
+      "T4_PATIENT_CANNOT_ENDORSE_ACTUAL_PROCEDURE"
+    ],
+    [
+      "T3_ESSENTIAL_INFORMATION_WITHHELD",
+      "T4_PATIENT_CANNOT_ENDORSE_ACTUAL_PROCEDURE"
+    ],
+    [
+      "G2_STANDING",
+      "B_PARTICIPATION"
+    ],
+    [
+      "T4_PATIENT_CANNOT_ENDORSE_ACTUAL_PROCEDURE",
+      "G3_FALSE_PROMISE_CONDEMNATION"
+    ],
+    [
+      "B_PARTICIPATION",
+      "G3_FALSE_PROMISE_CONDEMNATION"
+    ],
+    [
+      "T2_INSTRUMENTAL_USE",
+      "MM_CLASSIFICATION"
+    ],
+    [
+      "F_DUTIES",
+      "MM_CLASSIFICATION"
+    ],
+    [
+      "K_CONSENT_MAXIM",
+      "MM_CLASSIFICATION"
+    ]
+  ],
+  "forbidden_inference_edges": [
+    {
+      "from": "MM_CLASSIFICATION",
+      "to": "F_DUTIES",
+      "problem": "diagnostic duty account used to independently prove the exact same duty"
+    },
+    {
+      "from": "MM_CLASSIFICATION",
+      "to": "ROOT_FH_AUTHORITY",
+      "problem": "case application success used to establish unconditional authority"
+    },
+    {
+      "from": "G3_FALSE_PROMISE_CONDEMNATION",
+      "to": "ROOT_FH_AUTHORITY",
+      "problem": "particular conditional case used to justify supreme rule"
+    },
+    {
+      "from": "K_CONSENT_MAXIM",
+      "to": "G2_STANDING",
+      "problem": "application test alone used to prove objective status of others"
+    },
+    {
+      "from": "G2_STANDING",
+      "to": "ROOT_FH_AUTHORITY",
+      "problem": "standing assumed to justify root status which purported to ground it"
+    }
+  ],
+  "labels": [
+    {
+      "id": "KLEINGELD_TEST",
+      "illustrative_logic": "U and not MC -> MM_K",
+      "scope": "interpretive simplified arrow only; beliefs and moral responsibility affect MC"
+    },
+    {
+      "id": "FAHMY_TEST",
+      "illustrative_logic": "U and (DS or DI) -> MM_F",
+      "scope": "presupposes independently justified relevant duty; author also claims necessity"
+    },
+    {
+      "id": "ACTION_PERMISSION",
+      "illustrative_logic": "not MM_K does not entail P; not MM_F does not entail P",
+      "scope": "other obligations remain"
+    }
+  ],
+  "cases": [
+    {
+      "id": "F1_FALSE_PROMISE",
+      "flags": {
+        "uses": true,
+        "consent_valid": false,
+        "principled_consent_limit": false,
+        "prior_duty_established": true
+      },
+      "verdict": "KANT_PROHIBITED",
+      "scope": "foundational_relevance_still_REVISE"
+    },
+    {
+      "id": "F2_INFORMED_LOAN",
+      "flags": {
+        "uses": true,
+        "consent_valid": true,
+        "principled_consent_limit": true,
+        "prior_duty_breached": false
+      },
+      "verdict": "NO_MM_UNDER_STIPULATED_TESTS",
+      "scope": "not_all_things_considered_permission"
+    },
+    {
+      "id": "F3_PRESSURED_YES",
+      "flags": {
+        "uses": true,
+        "consent_valid": false,
+        "principled_consent_limit": false
+      },
+      "verdict": "CANDIDATE_MM_BOTH",
+      "scope": "requires coercion and valid-consent analysis"
+    },
+    {
+      "id": "F4_CONSENTED_GRAVE_WRONG",
+      "flags": {
+        "uses": true,
+        "consent_valid": true,
+        "prior_nonwaivable_duty_breached": "if_established"
+      },
+      "verdict": "FAHMY_MM_IF_NONWAIVABLE_DUTY; KLEINGELD_MAXIM_DEPENDENT",
+      "scope": "contested, not a factual outcome"
+    },
+    {
+      "id": "F5_UNCONSCIOUS_RESCUE",
+      "flags": {
+        "uses": "depends_on_maxim",
+        "consent_valid": false
+      },
+      "verdict": "BOTH_REQUIRE_MORE_REASONING",
+      "scope": "presumed/revocable consent and independent protective duties"
+    },
+    {
+      "id": "F6_RECKLESS_NONUSE",
+      "flags": {
+        "uses": false,
+        "external_harm": true
+      },
+      "verdict": "NEITHER_MERE_MEANS_TEST_APPLIES; SEPARATE_WRONG_POSSIBLE",
+      "scope": "Schumski 2024 and Kleingeld 2024 critique and reply"
+    },
+    {
+      "id": "F7_NEIGHBOR_WELL_DUMPING",
+      "flags": {
+        "uses": "depends_on_specific_maxim",
+        "external_harm": true
+      },
+      "verdict": "CONTEXT_DEPENDENT",
+      "scope": "Kleingeld 2024 distinction negligent pollution vs deliberate instrumental disposal"
+    },
+    {
+      "id": "F8_NEVER_BENEFICENT",
+      "flags": {
+        "uses": false,
+        "positive_duty_unfulfilled": true
+      },
+      "verdict": "NOT_MM_INSufficient_for_TOTAL_DUTY",
+      "scope": "Kant AA430.18-27"
+    },
+    {
+      "id": "F9_DECEIVED_BY_THIRD_PARTY",
+      "flags": {
+        "uses": true,
+        "consent_valid": false,
+        "due_diligence": true
+      },
+      "verdict": "KLEINGELD_MAY_NOT_MM; OTHER_DUTY_ASSESSMENT_REQUIRED",
+      "scope": "Kleingeld 2024 §4"
+    }
+  ],
+  "sources": [
+    {
+      "id": "KANT_429",
+      "url": "https://korpora.org/kant/aa04/429.html",
+      "level": "digital_German_AA_only"
+    },
+    {
+      "id": "KANT_429_430",
+      "url": "https://korpora.org/kant/aa04/430.html",
+      "level": "digital_German_AA_only"
+    },
+    {
+      "id": "KANT_429_438",
+      "url": "https://korpora.org/kant/aa04/438.html",
+      "level": "digital_German_AA_only"
+    },
+    {
+      "id": "KANT_440_453_454",
+      "url": "https://korpora.org/kant/aa04/453.html",
+      "level": "digital_German_AA_only_and_440_reference"
+    },
+    {
+      "id": "FAHMY_2023",
+      "url": "https://www.cambridge.org/core/journals/kantian-review/article/never-merely-as-a-means-rethinking-the-role-and-relevance-of-consent/E41236696E7B0A65C5F3DC261F8ED3DA",
+      "level": "publisher_open_full_html_sections_1_to_5"
+    },
+    {
+      "id": "KLEINGELD_2024",
+      "url": "https://link.springer.com/article/10.1007/s42048-024-00181-6",
+      "level": "publisher_open_full_html_selected_sections_2_to_8"
+    },
+    {
+      "id": "SCHUMSKI_2024",
+      "url": "https://link.springer.com/article/10.1007/s42048-024-00184-3",
+      "level": "publisher_open_full_html_selected_sections_1_to_4"
+    }
+  ],
+  "verification": "static in-memory graph and cases check, not Kant philosophy proof engine, no GitHub Actions / CI"
+}
