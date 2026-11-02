@@ -17,7 +17,12 @@
     "AA4:431.10-24",
     "AA4:432.05-24",
     "AA4:433.12-19",
-    "AA4:440.20-24"
+    "AA4:440.20-24",
+    "AA4:441.03-15",
+    "AA4:442.01-05",
+    "AA4:443.03-19",
+    "AA4:444.01-27",
+    "AA4:444.28-445.15"
   ],
   "source_level": "AA digital text checked here; earlier AA1903 facsimile checks are separate; no new A1/A2 D3 evidence",
   "claims": [
@@ -146,6 +151,30 @@
       "at": "AA4:431.19-24;432.05-24;440.01-13",
       "claim": "Reath2006 holds agent bound by unconditional norms is a legislator possessing capacity for critical rational process through which norms acquire authority; not arbitrary personal choice",
       "type": "competing_scholarly_reconstruction"
+    },
+    {
+      "id": "KANT_RATIONAL_PERFECTION_OBJECTION",
+      "at": "AA4:442.01-05; 443.03-19; 444.01-27",
+      "claim": "Kant explicitly criticizes reason-guided object-of-perfection and divine perfection as prior determining grounds of moral obligation: indeterminate/circular or hypothetical and heteronomous",
+      "type": "author_direct_argument_responds_to_subclass_of_external_rational_foundations"
+    },
+    {
+      "id": "KANT_SECOND_PART_UNPROVEN_BINDINGNESS",
+      "at": "AA4:444.28-445.15",
+      "claim": "The analytic account identifies autonomy as sole principle under received concept of morality, but author expressly does not claim here to have asserted truth or produced proof of synthetic categorical bindingness",
+      "type": "author_explicit_proof_boundary"
+    },
+    {
+      "id": "CONSTITUTIVE_SELF_LEGISLATION_RECONSTRUCTION",
+      "at": "AA4:441.03-15; Eckert-Kuang 2025 §3",
+      "claim": "Self-legislated may mean grounded in the rational will's nature, without discretionary exercise creating moral law; AA441 alone supports constitutivist, not necessarily constructivist reading",
+      "type": "third_party_open_fulltext_interpretation_NOT_KANT_EXPLICIT_DEFINITION"
+    },
+    {
+      "id": "PARTICULAR_DUTY_VS_ENDSETTING_REASON",
+      "at": "AA4:431,433,438; Eckert-Kuang 2025 §4",
+      "claim": "A rational agent's ends may furnish reasons and particular duties to others only through an already-justified higher-order universal law; individual ends alone do not prove every specific categorical restriction",
+      "type": "third_party_positive_model_under_main_agent_pressure"
     }
   ],
   "bridge_obligations": [
@@ -277,6 +306,36 @@
       "to": "AUTHORITY_SOURCE_UNIQUENESS",
       "missing_if_not_secured": "Reath's rational legislative capacity is not mere volitional fiat; determine whether the capacity's constitutive norm has independent authority or presupposes what it purports to explain.",
       "verdict": "COMPETING_REATH2006_RECONSTRUCTION_REVISE"
+    },
+    {
+      "id": "B_REPLY_TO_EXTERNAL_REASON",
+      "from": [
+        "INTEREST_INDEPENDENCE_REQUIREMENT",
+        "KANT_RATIONAL_PERFECTION_OBJECTION"
+      ],
+      "to": "AUTHORITY_SOURCE_UNIQUENESS",
+      "missing_if_not_secured": "Kant's AA443-444 directly rejects reason-based perfection as desired object and divine object as moral first ground. The remaining rival must be narrower: nonobject, noncontingent rational norm purportedly external to will. Show why such norm is genuinely external rather than grounded in practical reason's nature; no proof merely by calling it heteronomy.",
+      "verdict": "PARTIAL_AUTHOR_RESPONSE_PASS_TEXT_NARROW_PROOF_REVISE"
+    },
+    {
+      "id": "B_CONSTITUTIVE_VS_CONSTRUCTIVE",
+      "from": [
+        "KANT_RATIONAL_PERFECTION_OBJECTION",
+        "KANT_SECOND_PART_UNPROVEN_BINDINGNESS"
+      ],
+      "to": "CONSTITUTIVE_SELF_LEGISLATION_RECONSTRUCTION",
+      "missing_if_not_secured": "Eckert-Kuang 2025 differentiates law grounded in nature of practical will from law made by discretionary exercise. This is a positive construal of self-legislation, not an independent synthetic proof that all finite agents must accept categorical law.",
+      "verdict": "POSITIVE_COMPETING_SCHOLARLY_EXPLANATION_NOT_FINAL_GATE_PASS"
+    },
+    {
+      "id": "B_AGENT_ENDS_TO_DIRECTED_DUTIES",
+      "from": [
+        "UNIVERSAL_LEGISLATOR_SCOPE",
+        "CONSTITUTIVE_SELF_LEGISLATION_RECONSTRUCTION"
+      ],
+      "to": "PARTICULAR_DUTY_VS_ENDSETTING_REASON",
+      "missing_if_not_secured": "Need noncircular justification of shared authority, plus mediating higher-order universal law distinguishing defeasible reason to consider another's end, specific directed duty, and strict categorical prohibition; competing ends/emergency/public-space countercases.",
+      "verdict": "SCHOLARLY_POSITIVE_BRIDGE_STILL_REVISE"
     }
   ],
   "countermodels": [
@@ -359,7 +418,12 @@
     "KW2019_INTERPRETATION_KANT_HAS_ONLY_ONE_ACCEPTABLE_VIEW",
     "REATH_LEGISLATIVE_CAPACITY_EQUALS_PRIVATE_ARBITRARY_WILL",
     "AA440_IMPERATIVE_COMMANDS_AUTONOMY_PROVES_IMPERATIVE_AUTHORITY_CREATED_BY_SELF_WILL_ACT",
-    "APRIORI_META_PRINCIPLE_APPLIED_TO_MAXIM_IMPLES_ALL_POSITIVE_AND_NEGATIVE_DUTIES_FULLY_PROVEN"
+    "APRIORI_META_PRINCIPLE_APPLIED_TO_MAXIM_IMPLES_ALL_POSITIVE_AND_NEGATIVE_DUTIES_FULLY_PROVEN",
+    "KANT_ADDRESSES_ONLY_SELF_INTEREST_NEVER_RATIONAL_PERFECTION",
+    "NON_INTEREST_OBJECT_BASED_PERFECTION_WAS_NOT_TARGETED_BY_KANT",
+    "SELF_LEGISLATED_REQUIRES_PERSONALLY_ENACTING_OR_REVOKING_MORAL_LAW",
+    "ONE_PERSON_CHOOSES_AN_END_IMPLIES_ANY_OTHER_PERSON_ABSOLUTELY_BANNED_FROM_INTERFERING",
+    "KANT_AA445_UNPROVED_TRUTH_MEANS_KANT_MORALITY_IS_FALSE"
   ],
   "review": {
     "independent_philosophy_review": "Agent A PR52 received independent two core gate REVISE; final project proof passes 0/7 (not no independent review)",
@@ -382,7 +446,7 @@
       "main_acceptance": "05-audit/PR52-AGENT-A-INDEPENDENT-REVIEW-INTAKE-2026-11-02.md"
     }
   },
-  "followup": "Compare highest M as a priori pure practical reason principle (KW2019) versus Reath rational legislator authority, separately from substantive laws m. Independent philosophical review of M categorical force and derivation of material Humanity Formula remains REVISE. Agent B historic facsimile separate.",
+  "followup": "AA441-445 Kantian rebuttal of rational perfection now integrated. Recast C-A1 as nonobject independent reason rather than perfection object; distinguish constitutive self-legislation vs individual act; test if others' ends create reasons vs strict duties under prior universally valid law. Independent full-gate REVISE, Agent B historical images pending.",
   "formula_unity_436_438_2026": {
     "text_436_08_10": "deren die eine die anderen zwei von selbst in sich vereinigt",
     "literal_scope": "ONE of the three contains the other two; not EACH of the three",
@@ -495,5 +559,25 @@
     ],
     "no_early_print_D3_added": 0,
     "independent_final_philosophy_passes": "0/7"
+  },
+  "aa441_445_reply_2026": {
+    "path": "books/kant-groundwork-1785/05-audit/AA441-445-RATIONAL-PERFECTION-AND-CONSTITUTIVE-LEGISLATION-REPLY-2026-11-02.md",
+    "opponent_sort": {
+      "object_perfection": "author objection AA443-444",
+      "divine_perfection": "author objection AA443",
+      "nonobject_independent_reason": "narrower rival remains contested",
+      "rational_will_nature": "constitutivist self-legislation positive interpretation",
+      "arbitrary_personal_lawmaking": "not Kant's strongest self-legislation"
+    },
+    "scholar_source": "https://onlinelibrary.wiley.com/doi/10.1111/ejop.13026",
+    "scholar_read_level": "2025 Wiley full open HTML §§2-4 and conclusion substantially read",
+    "scholar_notes": "Eckert-Kuang accepts only constitutive entailment from AA441, calls constructivist act extra; offers others' end-setting as grounds of particular directed duty; admits Reath textual dispute not fully resolved",
+    "directed_duty_stress": [
+      "emergency aid versus discretionary photography",
+      "conflicting public-space ends",
+      "positive beneficence must retain latitude and not become every instantaneous desire's direct legal claim"
+    ],
+    "philosophy_external_gate_change": "REVISE unchanged",
+    "original_A1_A2_D3_added": 0
   }
 }
