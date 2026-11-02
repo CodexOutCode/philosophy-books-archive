@@ -5,7 +5,8 @@
   "work": "Kant GMS AA4:429–430, 437–438",
   "interpretations": [
     "Kleingeld 2024 agent-focused actual-consent",
-    "possible-consent / possible-rational-consent criticism, discussed but not adopted"
+    "possible-consent / possible-rational-consent criticism, discussed but not adopted",
+    "Kahn 2024 end-alignment theory contrasted with Kleingeld 2020/2024 consent theory"
   ],
   "evidence": [
     "https://korpora.org/kant/aa04/429.html",
@@ -21,7 +22,10 @@
     "N": "agent culpably fails to check or pressures the other",
     "MM": "merely-as-means under Kleingeld interpretation; NOT directly Kant textual verdict",
     "P": "whole action morally permitted; distinct from not-MM",
-    "H": "positive duty to promote another's permissible ends"
+    "H": "positive duty to promote another's permissible ends",
+    "Q": "potentially wrongful noninstrumental harm distinct from use as means",
+    "X": "deceptive maxim independent of success of deception",
+    "FH_ALIGN": "practical purpose alignment as contested interpretation of einstimmen"
   },
   "cases": [
     {
@@ -87,6 +91,34 @@
         "H": "unfulfilled_in_Kant_example"
       },
       "why": "negative restriction vs positive promotion are different test branches"
+    },
+    {
+      "id": "MINE_RUNOFF_NEGLIGENCE",
+      "origin": "Kleingeld 2024 §3; Agent A PR52",
+      "scenario": "Negligent toxic runoff poisons a neighbor's well; miner does not use neighbor's property as a means",
+      "reading": "Noninstrumental harm may violate FH and a distinct noninjury duty; classification as merely failed beneficence contested",
+      "status": "REVISE"
+    },
+    {
+      "id": "MINE_RUNOFF_DELIBERATE_USE",
+      "origin": "Kleingeld 2024 §3",
+      "scenario": "Miner deliberately uses neighbor's property as a convenient waste disposal place without consent",
+      "reading": "Deliberate instrumental use unlike negligent harm, even if physical effect similar",
+      "status": "CONDITIONAL_EXEGESIS"
+    },
+    {
+      "id": "DECEPTION_DETECTED",
+      "origin": "Agent A PR52 round07 counterfactual (not Kant original)",
+      "scenario": "Borrower attempts dishonest promise; lender sees through deception and volunteers funds independently",
+      "reading": "Failure of deception does not eliminate deceiver's dishonest maxim; FUL and FH interpretations separate",
+      "status": "REVISE"
+    },
+    {
+      "id": "INFORMED_GIFT",
+      "origin": "Agent A PR52 round07 counterfactual (not Kant original)",
+      "scenario": "Borrower truthfully discloses inability to repay; lender knowingly gives gift",
+      "reading": "Different action and maxim from deceptive borrowing; no automatic carry-over of original case verdict",
+      "status": "DISTINCT_MAXIM"
     }
   ],
   "inferential_gates": [
@@ -114,6 +146,21 @@
       "id": "G_FOUNDATION",
       "question": "Can the normative standing of each rational agent as end be justified noncircularly from autonomy, rather than assumed by the consent procedure?",
       "status": "OPEN_independent_philosophy_0_of_7"
+    },
+    {
+      "id": "G_HARM",
+      "question": "Do duties against noninstrumental injury differ from positive beneficence and mere-means prohibition?",
+      "status": "REVISE"
+    },
+    {
+      "id": "G_FORMULAE_CO_VERDICT",
+      "question": "Does one original false-promise verdict show global equivalence of universal-law and humanity formulae?",
+      "status": "NO_REVISE_GLOBAL"
+    },
+    {
+      "id": "G_EINSTIMMEN",
+      "question": "Is einstimmen a consent act or end alignment in AA429-430?",
+      "status": "CONTESTED_REVISE"
     }
   ],
   "forbidden": [
@@ -122,13 +169,21 @@
     "A_FALSE⇒MM_IN_ALL_EXCUSED_DECEPTION_CASES",
     "BELIEF_OF_A_TRUE⇒NOT_MM_WITHOUT_DUE_CARE",
     "NOT_MM⇒H_COMPLETE",
-    "CASE_SUCCESS⇒MORAL_FOUNDATION_PROVEN"
+    "CASE_SUCCESS⇒MORAL_FOUNDATION_PROVEN",
+    "NONINSTRUMENTAL_HARM_IMPLIES_ONLY_BENEFICENCE",
+    "FALSE_PROMISE_CO_VERDICT_IMPLIES_GLOBAL_EQUIVALENCE",
+    "EINSTIMMEN_ALWAYS_EQUALS_CONTRACT_AUTHORIZATION"
   ],
   "source_quality": "AA 1903 HTML digital, third party 2024 full publisher HTML; no original 1785/1786 page images examined",
   "review": {
     "original_print_A1_D3_added": 0,
     "original_print_A2_D3_added": 0,
     "independent_philosophy_passes_added": 0,
-    "GitHub_Actions_CI": "not_run"
+    "GitHub_Actions_CI": "not_run",
+    "agent_a_pr52": {
+      "state": "DRAFT_REVISE_RECEIVED",
+      "url": "https://github.com/Urizums/edit-Philosophy-book-adaptation/pull/52",
+      "full_project_proof_passes": 0
+    }
   }
 }
