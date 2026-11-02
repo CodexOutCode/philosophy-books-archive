@@ -79,10 +79,12 @@ def locate_canvas(manifest, canvas_url):
     return None
 
 
-def image_ref(canvas):
-    """Return only actual IIIF annotation resource/service URLs, never fabricated IDs."""
+def image_refs(canvas):
+    """Ordered, source-grounded candidates: first the declared direct image,
+    then derived paths from the declared IIIF image service. Never invent IDs.
+    """
     if not isinstance(canvas, dict):
-        return None
+        return []
     if canvas.get("images"):
         resource = canvas["images"][0].get("resource", {})
     else:
@@ -92,13 +94,11 @@ def image_ref(canvas):
     if isinstance(resource, list):
         resource = resource[0] if resource else {}
     if not isinstance(resource, dict):
-        return None
-    # Prefer the resource URL actually declared in the Canvas annotation.
-    # Older code always synthesized a resized Image Service URL first, which
-    # could fail even if this direct image was fetchable.
-    root = resource.get("@id", resource.get("id"))
-    if root and urlparse(root).scheme == "https":
-        return root, "ANNOTATION_IMAGE_URL_ADVERTISED"
+        return []
+    choices = []
+    raw = resource.get("@id", resource.get("id"))
+    if raw and urlparse(raw).scheme == "https":
+        choices.append((raw, "ANNOTATION_IMAGE_URL_ADVERTISED"))
     service = resource.get("service", [])
     if isinstance(service, dict):
         service = [service]
@@ -111,9 +111,15 @@ def image_ref(canvas):
             kind = str(entry.get("type", entry.get("@type", "")))
             suffix = ("/full/max/0/default.jpg" if "ImageService3" in kind
                       or "image/3" in context else "/full/!2400,2400/0/default.jpg")
-            return root.rstrip("/") + suffix, "IIIF_IMAGE_SERVICE_DERIVED_FROM_ADVERTISED_URL"
-    return None
+            choices.append((root.rstrip("/") + suffix,
+                            "IIIF_IMAGE_SERVICE_DERIVED_FROM_ADVERTISED_URL"))
+    return list(dict.fromkeys(choices))
 
+
+def image_ref(canvas):
+    """Backward-compatible first candidate helper, used by older tests."""
+    choices = image_refs(canvas)
+    return choices[0] if choices else None
 
 def ensure_image(raw):
     if len(raw) < 16:
@@ -153,21 +159,31 @@ def run(manifest_url, range_label, first_page, pages, outdir, download=False):
         try:
             if canvas is None:
                 canvas = fetch_json(item["canvas_url"])
-            image = image_ref(canvas)
-            if not image:
+            choices = image_refs(canvas)
+            if not choices:
                 raise ValueError("Canvas has no declared Image URL / Image Service")
-            item["declared_image_url"] = image[0]
-            item["image_ref_type"] = image[1]
+            item["declared_image_url"] = choices[0][0]
+            item["image_ref_type"] = choices[0][1]
+            item["image_candidates"] = [{"url": u, "type": kind} for u, kind in choices]
             state = "IMAGE_URL_DECLARED_NOT_VIEWED"
             if download:
-                raw = fetch_bytes(image[0], MAX_IMAGE)
-                ext = ensure_image(raw)
-                filename = f"candidate_print_{item['requested_print_page']}{ext}"
-                (outdir / filename).write_bytes(raw)
-                item["local_image_file"] = filename
-                item["sha256"] = hashlib.sha256(raw).hexdigest()
-                item["size_bytes"] = len(raw)
-                state = "IMAGE_DOWNLOADED_AWAITING_HUMAN_PRINT_PAGE_AND_GLYPH_CHECK"
+                errors = []
+                for url, kind in choices:
+                    try:
+                        raw = fetch_bytes(url, MAX_IMAGE)
+                        ext = ensure_image(raw)
+                        filename = f"candidate_print_{item['requested_print_page']}{ext}"
+                        (outdir / filename).write_bytes(raw)
+                        item["local_image_file"] = filename
+                        item["downloaded_image_url"] = url
+                        item["sha256"] = hashlib.sha256(raw).hexdigest()
+                        item["size_bytes"] = len(raw)
+                        state = "IMAGE_DOWNLOADED_AWAITING_HUMAN_PRINT_PAGE_AND_GLYPH_CHECK"
+                        break
+                    except Exception as failure:
+                        errors.append(f"{kind}: {type(failure).__name__}: {failure}")
+                if state != "IMAGE_DOWNLOADED_AWAITING_HUMAN_PRINT_PAGE_AND_GLYPH_CHECK":
+                    raise ValueError("All declared image candidates failed: " + "; ".join(errors))
         except Exception as exc:
             item["error"] = f"{type(exc).__name__}: {exc}"
             state = "BLOCKED_FETCH_OR_IMAGE_SERVICE"
@@ -231,6 +247,27 @@ class OfflineTests(unittest.TestCase):
             "service": [{"id": "https://example.edu/iiif/26", "type": "ImageService3"}]
         }}]}]}
         self.assertEqual(image_ref(c)[0], "https://example.edu/iiif/26/full/max/0/default.jpg")
+
+    def test_image_service_fallback_if_direct_url_fails(self):
+        import tempfile
+        from pathlib import Path
+        from unittest.mock import patch
+        fixture = {"@id": "https://example.edu/c/26", "images": [{"resource": {
+            "@id": "https://example.edu/direct.jpg",
+            "service": {"@id": "https://example.edu/iiif/26"}}}]}
+        self.manifest["sequences"][0]["canvases"] = [fixture]
+        valid_jpeg = bytes([0xff, 0xd8, 0xff]) + bytes(20)
+        # Mock only the network layer: first direct link refuses, next IIIF succeeds.
+        with tempfile.TemporaryDirectory() as tmp:
+            with patch(__name__ + ".fetch_json", return_value=self.manifest):
+                with patch(__name__ + ".fetch_bytes",
+                           side_effect=[OSError("direct unavailable"), valid_jpeg]):
+                    result = run("https://example.edu/manifest", "Zweyter", 25,
+                                 [26], Path(tmp), download=True)
+            self.assertEqual(result["items"][0]["status"],
+                             "IMAGE_DOWNLOADED_AWAITING_HUMAN_PRINT_PAGE_AND_GLYPH_CHECK")
+            self.assertIn("/iiif/26/full/", result["items"][0]["downloaded_image_url"])
+            self.assertFalse(result["items"][0]["D3_verified"])
 
     def test_manifest_network_failure_is_recorded(self):
         import tempfile
