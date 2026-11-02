@@ -59,3 +59,35 @@
 | Actions/CI | 禁止创建或运行；只用手动只读访问与常规GitHub提交 |
 
 **下一次可切实升级状态的条件**：1904年印本第193页真实图像（解决电子转录可靠性）**或**1787第二版B275–279原版页实图（满足主目标）；如果只有新增二手搜索摘要，不再追加“已验印”结论。
+
+
+## 6. 2026-11-02 续查：局部缺字诊断及文本传播链去重（新增实查）
+
+本节追加在早先只发现`mu`/`muß`差异的报告之后；不是把疑点伪报为已经核定。新增机器可审读的[六条文本见证审查账本](aa-iii-193-line22-digital-witness-audit.csv)。
+
+### 6.1 同页的“ß可显示”阳性对照
+
+[AA III193在线行号表](https://www.korpora.org/kant/aa03/193.html) 同页至少在第13行`daß`和第32行`muß`正常显示 `ß`，而**仅第22行**显示`mu`。因此可以排除“该HTML页面/检索输出完全不能显示ß字形”这种宽泛解释。可能是**单词级文本缺漏**、历史版排印异常、或此页面特定字符处理问题；目前无法确定是哪一种，故保持 `LOCAL_DIGITAL_WITNESS_ANOMALY`，不能定为 `CERTAIN_TRANSCRIPTION_TYPO`。
+
+### 6.2 传播链不是四份独立文本
+
+- [Bonner单页AA III193](https://www.korpora.org/kant/aa03/193.html) 与[Bonner整卷读本](https://www.korpora.org/kant/pi2/3-test.htm) 均显示`mu`，但同属**Bonner Kant-Korpus**，不能当两份互相独立的原书证人。
+- [Project Gutenberg 6343](https://www.gutenberg.org/cache/epub/6343/pg6343-images.html) 显示 `muß`，**其书目页明确写源自 Projekt Gutenberg DE、Gerd Bouillon处理**；[Projekt Gutenberg DE 当前第65节](https://projekt-gutenberg.org/authors/immanuel-kant/books/immanuel-kant-kritik-der-reinen-vernunft-2-auflage/chapter/65/) 也显示 `muß`，但存在共同来源关系，**不能**按两个独立历史证人计票。
+- 因此当前是**两条数字文本传播链**出现不同读法，而不是“四份独立的历史印本”3:1多数意见。德文句法支持候选读法`muß`，仅足以作为后续目视校勘的优先测试假说。
+
+### 6.3 1904年册子的图像级现状
+
+[Commons 601页AA III1904扫描件](https://commons.wikimedia.org/wiki/File:Immanuel_Kant%27s_gesammelte_Schriften._Band_3..pdf) 的**PDF第1页预览图**已直接打开，可见卷三、柏林Georg Reimer、1904的题名页，这证明数字馆藏的可识别书卷外观；**并没有**打开书中印刷第193页。尝试整PDF下载仍由网页读取端以约11.55MB过大拒绝；当前运行容器还不能解析下载域名。尝试逐页跳转并未实际返回目标第193纸页对应的图像；强制PDF截图请求因没有成功获取PDF资源返回 `screenshot is not enabled`。这些限制不是康德原文异文证据。
+
+### 6.4 修订后的单字裁决
+
+| 问题 | 本轮判定 |
+|---|---|
+| 两条电子传播链确实不同 | `YES`：Bonner `mu`；Projekt-Gutenberg链 `muß` |
+| 在线页面缺乏显示ß能力 | `NO`：同一AA页13、32行可显示 |
+| 1904纸印第193页已真正目视 | **`NO`** |
+| 1787B原版第279页已真正目视 | **`NO`** |
+| 能否以“AA版本错误”写入定本 | **`NO`**；只登记 `POSSIBLE_DIGITAL_TRANSCRIPTION_OMISSION` |
+| 对B275–279哲学论证的影响 | 此时**无须**修改已做的对象实在性/梦境量词解释，只需要提示引文审校 |
+
+**最小后续验收门**：在1904年**原印印页193**的对应行可视时，记录像素足以辨认的`mu`、`muß`或其他字形、页面图像URL、印页号与PDF页序；完成后再探1787 Hartknoch 第二版 B279。若这两个纸面层次都不可视，保留问题为待证，不通过更多电子复本多数表决“修正原文”。
