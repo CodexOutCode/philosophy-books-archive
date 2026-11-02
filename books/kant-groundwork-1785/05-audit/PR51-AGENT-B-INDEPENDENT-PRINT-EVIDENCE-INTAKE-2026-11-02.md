@@ -1,12 +1,18 @@
 # 主代理验收Agent B原印取证PR#51｜独立研究已交付，作者1785/1786原印影像仍 BLOCKED
 
-**2026-11-02，主研究PR #38，主代理对Agent B第1–15轮独立取证的逐项接收。最终状态：`RESEARCH_DELIVERABLE_ACCEPTED / HISTORIC_EDITORIAL_D2_PARTIAL / TARGET_EARLY_AUTHOR_FACSIMILE_D3_BLOCKED`。** 并非两版原印已获图证，不擅自改变终译/哲学独立审稿状态。
+**2026-11-02，主研究PR #38，主代理对Agent B第1–16轮独立取证的逐项接收。最终状态：`RESEARCH_DELIVERABLE_ACCEPTED / HISTORIC_EDITORIAL_D2_PARTIAL / TARGET_EARLY_AUTHOR_FACSIMILE_D3_BLOCKED`。** 并非两版原印已获图证，不擅自改变终译/哲学独立审稿状态。
 
 ## 一、真实验收对象与冻结边界
 
-- [Agent B独立Draft PR #51](https://github.com/Urizums/edit-Philosophy-book-adaptation/pull/51)：本轮GitHub实读其元数据、全31件新增文件、最后的第15轮报告、EVIDENCE-REGISTER与公开讨论记录；head `e5facc58fd8286f46f9c9a06d61bf115e75a9ef4`，48次提交，**只新建** `books/kant-groundwork-1785/06-independent-audits/agent-b-1785-1786-print80-83-84/` 内文件，不覆盖现有PR#38正文与源登记。PR#51保留Draft，未合并。
+- [Agent B独立Draft PR #51](https://github.com/Urizums/edit-Philosophy-book-adaptation/pull/51)：本轮GitHub实读其元数据、全33件新增文件、最后的第15轮报告、EVIDENCE-REGISTER与公开讨论记录；head `e5facc58fd8286f46f9c9a06d61bf115e75a9ef4`，51次提交，**只新建** `books/kant-groundwork-1785/06-independent-audits/agent-b-1785-1786-print80-83-84/` 内文件，不覆盖现有PR#38正文与源登记。PR#51保留Draft，未合并。
 - 原任务共有**六张作者原印物理页**：A1 1785的p80/p83/p84各一张，A2 1786同三张；其上对应**四处词形×两早版=8个核读槽位**（第80页两处）。`six physical pages`与`eight textual attestations`是两种分母，**全部仍BLOCKED**（本轮新增双版原印可目视页图0张；核心8处逐字图证0/8）。此前主V-001..009中的A2已成功另核**8/9**（不属本次目标p80、83、84），A1依然**0/9**；不能误把“Agent B六页失败”读作推翻原先其他8张A2的真实页图验收。
 - [外部影像取证Issue #56](https://github.com/Urizums/edit-Philosophy-book-adaptation/issues/56)已经存在并开放，将六张真实作者原印页图继续外部依赖化。**审计资料可阶段收尾，并不意味着图像取得任务验收通过**；如果没有新可核像素或新独立材料，不再反复让Agent B提交DNS失败日志。
+
+## 第十六轮增量：1867编辑本正文派生文本的`Maxime`延续——比此前范围更进一步
+
+PR #51在本轮验收过程中继续新增了[第16轮正文对勘](https://github.com/Urizums/edit-Philosophy-book-adaptation/blob/audit/agent-b-groundwork-1785-1786-print80-83-84-20261102/books/kant-groundwork-1785/06-independent-audits/agent-b-1785-1786-print80-83-84/ROUND16-HARTENSTEIN-BODY-AND-EDITORIAL-CHRONOLOGY.md)及[机读对照](https://github.com/Urizums/edit-Philosophy-book-adaptation/blob/audit/agent-b-groundwork-1785-1786-print80-83-84-20261102/books/kant-groundwork-1785/06-independent-audits/agent-b-1785-1786-print80-83-84/ROUND16-1867-BODY-CROSSWALK.json)。它从[ETH馆藏1867 Hartenstein编辑本正文PDF](https://www.e-rara.ch/download/pdf/28916310.pdf)的**派生可检索文本**确认本编辑本印页284仍使用`2) eine Maxime, nämlich einen Zweck`，而1903学院版印p436为`eine Materie`。因此**不能说1867的Hartenstein已经把Maxime改为Materie**，也**不能证明1903是历史最先改字**；尚有中间编辑本未全部检验。
+
+同一1867编辑本派生文本在印p284见`aus eigener Gesetzgebung`，印p286见`Demnach`和`allen ... vorschreibt`，印p252见`Belehrung`。与其前言VI已经目视的`demnach st. dennoch`／`allen st. aller`形成**同一编辑藏本内部**互证，**不是两套彼此独立的实物原件**。第16轮该正文PDF约18.6MB，web截图因体积拒绝；正文p252/284/286**未目视**，与1867前言VI真正目视严格分级。**这轮已在主V-008附加`later_editors_1867_comparison`D1派生文本来源，不提升`independent_editor`为全面通过、不改变A1/A2 D3状态。** 此次接受报告相应更新时间后，Agent B独立PR HEAD为`6e98710fe7a2eb638587a31c02e45aea8a9a283c`、51 commits、33 files。B迄今目标原作者双版六页依然BLOCKED。
 
 ## 二、确实有实质研究进展——可正式采纳到主PR38
 
@@ -30,7 +36,7 @@
 ## 四、主代理集成策略和验收矩阵
 
 - 现在可正式认定 **B交付审计资料：`ACCEPTED_AS_RESEARCH`**；图证目标：`BLOCKED_EXTERNAL_ACCESS`；主学术译稿：继续`WORKING_BASELINE/UNVERIFIED_TRANSLATION`。
-- **主PR#38直接实修**[V-007源登记](../01-sources/variant-register.json)、[AA438邻项](../01-sources/ADJACENT-SECOND-SECTION-EDITION-LOCI-2026.json)及[AA404.22独立邻项](../01-sources/AA404-22-BELOHNUNG-BELEHRUNG-1867-EDITORIAL-WITNESS-2026-11-02.json)，并将来源层级与对外阻塞写回TODO/HANDOFF。其余B的31件原始证据保留在[独立Draft PR #51](https://github.com/Urizums/edit-Philosophy-book-adaptation/pull/51)，**不复制/篡改B证据原件**。
+- **主PR#38直接实修**[V-007源登记](../01-sources/variant-register.json)、[AA438邻项](../01-sources/ADJACENT-SECOND-SECTION-EDITION-LOCI-2026.json)及[AA404.22独立邻项](../01-sources/AA404-22-BELOHNUNG-BELEHRUNG-1867-EDITORIAL-WITNESS-2026-11-02.json)，并将来源层级与对外阻塞写回TODO/HANDOFF。其余B的33件原始证据保留在[独立Draft PR #51](https://github.com/Urizums/edit-Philosophy-book-adaptation/pull/51)，**不复制/篡改B证据原件**。
 - **PR#51的归档是否合并**：技术上该PR独立目录、对main无冲突，但合并不是D3验收条件。若为了留存历史研究资料而合并，须明确仓库标签`ARCHIVAL_ONLY / FACSIMILE_BLOCKED`；本轮未获用户合并授权，不执行合并（GitHub Actions额度限制亦禁止触发CI）。
 - **下一外部行动优先级**：①BSB `bsb10926990`现成IIIF/DaFo免费范围下载（需要网页选页、邮箱与验证码）；②Paderborn `8074371` IIIF Canvas p80 `8079002`、p83 `8079005`、p84 `8079006` 真图；③BnF馆藏A1 `8-R-42361` 与A2 `R-11999` 的八页SINDBAD馆员少量摄影申请；必要时先询价后决定付费。**未代用户注册、发信、支付**。
 - 主研究哲学Agent A两门REVISE及七项全项目终审PASS0/7仍独立于本次版本旁证；不能因D2升级误判哲学论证通过；Agent B在本轮**可收工，不必再产出同质取证失败日志**。
