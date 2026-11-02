@@ -95,3 +95,11 @@
 - 阅读到独立书目/版本综述（Ina Goy等）时须按其来源等级另登记，**不能因 PDF 网页仅可取得抽取文字、截图被403拒绝，就假称看到了历史版影印图**。
 
 **门槛判定**：`ISSUES_CREATED_NOT_EXECUTED`；`B_ORIGINAL_TEXT_VISUAL_BLOCKED`；`INDEPENDENT_FORMAL_REVIEW_ZERO`；`AUTHOR_SIDE_RESEARCH_READY_FOR_MASTER_REVIEW`。下一步应领取Issue #53与#54的不同分工，不要由已读作者判断的同一代理假扮盲审。
+
+
+## 2026-11-02补查：e-rara 1787误标与PR动态状态
+
+- **新的可核事实**：日语维基外链`Critik der reinen Vernunft（第２版原本）`所指`https://doi.org/10.3931/e-rara-24939`，ETH Zürich e-rara的官方书目`https://www.e-rara.ch/zut/content/titleinfo/7834525`却明确写**1790年、Dritte unveränderte Auflage、Rar 6368**，即原始第三版而不是1787第二版。不可因“未改印”三字或XLIV+884页数相同将其算作1787版正文实页。BBAW FU Berlin `G 18 <2>` 是可确认的**真正1787二版**，但Digicat目标正文页本次仍未显示。
+- Commons/BSB多份真实古印PDF的书目亦分属于**1781 A版（00073694bsb）、1791（10043577bsb）、1794（10044876bsb）**；2016现代B版排印本不满足1787原印视觉条件。本次只核其书目HTML，**不称PDF原印页已分析**。来源KCPR-149/150，完整[10候选证据表](../01-sources/b1787-original-print-candidate-ledger.csv)和[版本误标及图像验收报告](./ORIGINAL-B-IMAGE-GATE-CHECK-2026-11-02.md)。
+- **PR状态发生动态变化**：同日初次重新调用GitHub PR API，在研究分支head `7b66513e8f242378e16d1a527fcd47e71b14a800` 回报 `mergeable=true`，与之前 `mergeable=false` 不同。路径对比已有main新增改动仅《乌合之众》TODO、研究分支全部康德目录；所以旧false不可冒称已证明持久冲突。上述true是**当时head快照**，并非新提交后的保证、更不是哲学/原印/CI验收通过；最新head需再读。
+- 坚持`B1787_INTERIOR_VISUAL_BLOCKED`，不得由第三版或现代排印来替代。D65仍`AUTHOR_RESEARCH_BOUNDED_COMPLETE`；提交主代理做具体审稿裁决，不自动生成新理论研究轮。
