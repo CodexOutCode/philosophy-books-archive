@@ -48,3 +48,8 @@
 [全卷合辑](READER-V1.md)从最新16分章实际重生成，63,706字符；逐章正文16/16、Git blob指纹16/16一致；独立校验23份Markdown内358个相对链接，无缺失目标。静态回归不是GitHub Actions/CI。新插入的B/C前驱研究依旧指向[PR #46](https://github.com/Urizums/edit-Philosophy-book-adaptation/pull/46)/[PR #47](https://github.com/Urizums/edit-Philosophy-book-adaptation/pull/47)，没有冒称其内容已并入main。
 
 **剩余门禁**：正式出版级逐字原印校勘、部分历史引证来源链、外部Webhook/CI安全合并条件。#45仍应保留Draft，未合并main。
+
+
+## 第三阶段：独立审读后的阅读清理（2026-11-02）
+
+本阶段保留已完成独立审稿结论，并将十六篇正文末尾属于作者工作流的陈旧状态与操作备注完整存入[逐章历史来源附注](V1-CHAPTER-SOURCE-NOTES.md)。十六份源稿不再在结尾重复“本轮自检/禁止CI/未外审”，但章节内的论证限定、未核材料与证据列表保留，源文随后重生一文件全卷及新的blob指纹。更新后应以最终提交读回作为本阶段静态回归。

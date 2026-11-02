@@ -66,5 +66,3 @@
 | B1C1-P012–P015 | 整体新性质、细胞/化学类比、原因难寻的承认 | 斯宾塞原文未独核；类比不等机制检验 |
 | B1C1-P016–P020 | 无意识—遗传—共同品质—能力变化的因果链 | 仍缺独立变量与同任务比较；不能移植现代遗传概念 |
 | B1C1-P021及P029–P030 | 匿名责任与道德双向检查 | 心理责任感不是法律责任；高尚行为不保证机制正确 |
-
-**复核依据**：[B1C1原书电子转录](https://fr.wikisource.org/wiki/Psychologie_des_foules/Livre_I)、[N32](../02-annotations/sentence-samples/N32-method-range-reading.md)、[N25](../02-annotations/sentence-samples/N25-collective-analogy-reading.md)、[N26](../02-annotations/sentence-samples/N26-unconscious-heredity-reading.md)、[当前LB主数据](../02-annotations/annotations.json)。所读为原书数字转录与仓库句册；**未做1895原印每页影像验读或斯宾塞先驱文献核对**。只做同一作者的内容自检，无外部学术独审，未运行、触发或配置GitHub Actions/CI。
