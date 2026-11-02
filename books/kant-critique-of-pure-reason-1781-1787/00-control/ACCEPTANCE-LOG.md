@@ -733,3 +733,10 @@
 - 已提交D65研究正文、R65-01–26来源账本、独立20节点24边图及`00-control/MASTER-REVIEW-D65.md`主代理接力。K75本链作者侧有界完工转主代理审稿；**不自动生成D66**。康德1787原印Fraktur正文页尚未目视（本轮0）、Dicker全文未取得、独立哲学盲审未发生，图谱没有真实渲染。未创建/启用/触发/运行GitHub Actions/CI，PR仍Draft未合并。
 
 - **D65 远端只读结构核验（2026-11-02）**：source-register.csv 144条来源、8列、编号唯一；R65证据CSV26条、10列；D65论证局部图20节点24边，引用来源及端点/关系均有效；TODO75项无重复，K75已标`AUTHOR_RESEARCH_BOUNDED_COMPLETE / MASTER_REVIEW_REQUIRED`；PR #40共151变更文件均位于康德项目目录，结构错误0；主代理接力文件已真实回读。对GEN-SENSORY→SPEC-OUTER仅执行作者侧有限布尔反例诊断，不是康德哲学模态真实性验收。**未运行仓库Python全量验证或GitHub Actions/CI，未视觉核对1787 B原印页，未进行独立哲学盲审，未合并PR。** Github元数据`mergeable=false`但未诊断原因，不得将本轮结构通过等同合并通过。
+
+
+## 2026-11-02｜主代理补充验收｜B前言/B291语法所指及主线差异
+
+- 新 KCPR-147 直接核读学院版德文`AA III023:22`的`objectiven Realität der äußeren Anschauung`与`AA III200:6–15`中`objective Realität der letzteren`/ `dieses Begriffs`：前者谈**外在直观的客观实在性**（作者声称新增反唯心论证明），后者谈**范畴/实体概念**需要外部直观予以展示。两处不可当同一语法目标，D62须限于B291局部语境。仍不接受B275非循环证成为已证。
+- 只读真实GitHub `compare_commits`：main新SHA`15a657af...`相对分支基线多2提交，仅改`books/le-bon-1895/00-control/TODO.md`；研究分支ahead710/behind2，PR当时变更151文件全在康德目录，双方路径不重合。GitHub`mergeable=false`原因未诊断。没有重置分支/合并/启用或运行CI。
+- 1787 B正版BBAW馆藏与数字化入口存在；Digicat只报必须启用JS，Google Books B275页直链不可由网页读，Internet Archive候选超时；只有馆藏书目及不同版次/标题页信息，本轮新增**可目视1787 B正文原印页数0**，历史影印仍BLOCKED。已归档`MASTER-REVIEW-EVIDENCE-UPDATE-2026-11-02.md`，为**作者侧非盲审**补充，不是新的独立哲学审稿。
