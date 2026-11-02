@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
 """Fetch candidate historical page images directly from Digilib Scaler.
 
-This does NOT confirm historical edition or printed page. `pn` is a sorted
+BBAW's confirmed servlet context is /digitallibrary/servlet/Scaler.\nDigilib's `cont` means contrast, NOT content type. Use `mo=fit,jpg,errcode`.\nThis does NOT confirm historical edition or printed page. `pn` is a sorted
 image-index, not Kant's B pagination. No OCR or Actions/CI.
 
 Example:
- python fetch_digilib.py --base https://digilib.bbaw.de/digilib \
+ python fetch_digilib.py --base https://digilib.bbaw.de/digitallibrary \
     --fn /silo10/KANT/CrvB_1787/ --start 1 --end 12 --out ./kantB
 """
 from __future__ import annotations
@@ -21,16 +21,16 @@ from pathlib import Path
 
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--base", required=True)
+    parser.add_argument("--base", default="https://digilib.bbaw.de/digitallibrary")
     parser.add_argument("--fn", required=True)
     parser.add_argument("--start", type=int, required=True)
     parser.add_argument("--end", type=int, required=True)
     parser.add_argument("--out", type=Path, required=True)
     parser.add_argument("--width", type=int, default=1200)
     parser.add_argument("--height", type=int, default=1800)
-    parser.add_argument("--timeout", type=int, default=15)
+    parser.add_argument("--timeout", type=int, default=15)\n    parser.add_argument("--dry-run", action="store_true", help="print generated URLs, no network")
     args = parser.parse_args()
-    if (not args.base.startswith("https://") or args.start < 0 or
+    if (not args.base.startswith("https://") or args.start < 1 or
             args.end < args.start or args.end - args.start > 39 or
             args.width < 300 or args.height < 300):
         parser.error("Require HTTPS, pn range <=40, size >=300")
@@ -43,9 +43,9 @@ def main() -> None:
     for pn in range(args.start, args.end + 1):
         query = urllib.parse.urlencode({
             "fn": args.fn, "pn": pn, "dw": args.width,
-            "dh": args.height, "mo": "fit", "cont": "jpg"})
+            "dh": args.height, "mo": "fit,jpg,errcode"})
         url = args.base.rstrip("/") + "/servlet/Scaler?" + query
-        rec = {"pn": pn, "url": url, "edition_verified": False,
+        if args.dry_run:\n            print(url)\n            continue\n        rec = {"pn": pn, "url": url, "edition_verified": False,
                "printed_page_verified": False, "status": "BLOCKED"}
         try:
             request = urllib.request.Request(
@@ -70,7 +70,7 @@ def main() -> None:
             rec["error"] = str(exc)[:220]
         records.append(rec)
         print(pn, rec["status"])
-    report = args.out / f"manifest_pn_{args.start:04d}_{args.end:04d}.json"
+    if args.dry_run:\n        print("DRY RUN ONLY; no images retrieved; target status BLOCKED")\n        return\n    report = args.out / f"manifest_pn_{args.start:04d}_{args.end:04d}.json"
     report.write_text(json.dumps(records, ensure_ascii=False, indent=2) + "\n",
                       encoding="utf-8")
     print("Access log:", report)
