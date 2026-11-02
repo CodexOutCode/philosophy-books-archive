@@ -1,0 +1,192 @@
+{
+  "schema_version": "0.1",
+  "date": "2026-11-02",
+  "status": "AUTHOR_SIDE_COMPETING_EXEGETICAL_HYPOTHESES_NOT_PHILOSOPHY_PROOF",
+  "audit": "books/kant-groundwork-1785/05-audit/AA431-447-MORAL-LAW-VS-SUBSTANTIVE-LAWS-KLEINGELD-WILLASCHEK-REATH-2026-11-02.md",
+  "terms": {
+    "M": "Moral Law singular, the fundamental a priori supreme normative criterion on choice of maxims",
+    "m": "substantive moral laws plural, e.g. no deceptive promises and promote others' happiness",
+    "L": "rational agent taking self as universal legislator of substantive laws through its maxims",
+    "C": "M's unconditional bindingness for finite rational agents",
+    "E": "end-in-itself/material Humanity Formula content"
+  },
+  "hypotheses": [
+    {
+      "id": "KW2019_A_PRIORI_META",
+      "scholars": [
+        "Pauline Kleingeld",
+        "Marcus Willaschek"
+      ],
+      "origin": "Philosophers' Imprint 19(6) 2019",
+      "core": "M is fundamental a priori principle of pure practical reason, neither self-created by volitional act nor imposed by an alien authority; L is counterfactual test for m",
+      "support": [
+        "AA431.19-24",
+        "AA432.12-24",
+        "AA440.16-32",
+        "AA447.01-10"
+      ],
+      "open": [
+        "Why is M objectively binding as basic a priori normative principle?",
+        "How do humanity/material duties follow from M rather than presupposing the second formula?",
+        "Can all apparently generic Gesetz references be safely assigned to m?"
+      ]
+    },
+    {
+      "id": "REATH2006_SOVEREIGNTY",
+      "scholars": [
+        "Andrews Reath"
+      ],
+      "origin": "Agency and Autonomy in Kant's Moral Theory 2006 ch.5",
+      "core": "Agent subject to an unconditional law must count as a legislator whose rational procedure confers normative authority; FUL constitutes the legislative capacity",
+      "support": [
+        "AA431.19-24",
+        "AA432.05-24",
+        "AA440.01-13",
+        "AA444.28-34"
+      ],
+      "open": [
+        "Why does this constitutive rational process have categorical force?",
+        "Is normativity already presupposed in the legislative procedure?",
+        "How is each other rational agent's material status defended?"
+      ]
+    },
+    {
+      "id": "OSHEA2015_RADICAL_CONSTRUCTIVISM_CRITICISM",
+      "scholars": [
+        "Tom O'Shea"
+      ],
+      "origin": "European Journal of Philosophy 23(4) 2015",
+      "core": "If all normative force arises only through radical self-legislation, the activity faces arbitrary-versus-redundant dilemma; this is a critique, not automatically Kant's own thesis",
+      "support": [
+        "AA431.19-24"
+      ],
+      "open": [
+        "Does radical constructivism accurately describe Reath or Kant?",
+        "Can a prior law-of-reason view explain categorical authority without an infinite regress?"
+      ]
+    }
+  ],
+  "anchors": [
+    {
+      "id": "A431_OBJECT_AND_END",
+      "at": "AA4:431.10-18",
+      "observation": "Third formula explicitly depends on prior rule/form and each rational subject as end; not pure deduction of material end from form"
+    },
+    {
+      "id": "A431_VIEW_AS_LEGISLATOR",
+      "at": "AA4:431.19-24",
+      "observation": "als selbstgesetzgebend / sich als Urheber betrachten: as-viewed language with scope disputed"
+    },
+    {
+      "id": "A432_CONDITIONAL",
+      "at": "AA4:432.12-24",
+      "observation": "wenn ... Richtigkeit hätte / wenn es einen kategorischen Imperativ giebt: conditional analysis"
+    },
+    {
+      "id": "A440_META_AND_BINDING",
+      "at": "AA4:440.16-32",
+      "observation": "imperative commands autonomy, with analytic identification distinguished from synthetic bindingness"
+    },
+    {
+      "id": "A444_SELF_IMPOSE",
+      "at": "AA4:444.28-34",
+      "observation": "will imposes formal maxim universality test on itself; no simple equivalence of imposition vs creating higher norm"
+    },
+    {
+      "id": "A447_WILL_LAW_TO_SELF",
+      "at": "AA4:447.01-10",
+      "observation": "free will/self-law equivalence stated, synthetic problem also noted"
+    }
+  ],
+  "tests": [
+    {
+      "id": "T_LEVEL_SCOPE",
+      "question": "At each Gesetz/Gesetzgebung reference, is the object M or a possible universally legislated law m?",
+      "status": "REVISE_CASE_BY_CASE",
+      "candidates": [
+        "KW2019_A_PRIORI_META",
+        "REATH2006_SOVEREIGNTY"
+      ]
+    },
+    {
+      "id": "T_NORMATIVE_AUTHORITY",
+      "question": "What independently justifies absolute force C of M?",
+      "status": "OPEN_REVISE",
+      "candidates": [
+        "KW2019_A_PRIORI_META",
+        "REATH2006_SOVEREIGNTY"
+      ]
+    },
+    {
+      "id": "T_LEGISLATIVE_CAPACITY",
+      "question": "Does role of legislating m through maxims support agent's sovereignty without an arbitrary volitional choice?",
+      "status": "OPEN_REVISE",
+      "candidates": [
+        "REATH2006_SOVEREIGNTY",
+        "KW2019_A_PRIORI_META"
+      ]
+    },
+    {
+      "id": "T_HUMANITY_CONTENT",
+      "question": "Under either theory, why does M yield E for every other rational subject?",
+      "status": "OPEN_REVISE",
+      "candidates": [
+        "KW2019_A_PRIORI_META",
+        "REATH2006_SOVEREIGNTY"
+      ]
+    },
+    {
+      "id": "T_REATH_KW_DIFFERENCE",
+      "question": "Does Reath ground M itself in the rational legislative process or only particular m in its exercise? Read precise claim, not label alone",
+      "status": "REVISE_WITH_TEXTUAL_EVIDENCE",
+      "candidates": [
+        "KW2019_A_PRIORI_META",
+        "REATH2006_SOVEREIGNTY"
+      ]
+    }
+  ],
+  "forbidden": [
+    "EXCLUSION_OF_INTEREST_IMPLIES_M_MUST_BE_CREATED_BY_ACT_OF_SELF_LEGISLATION",
+    "KW2019_META_PRINCIPLE_DISTINCTION_PROVES_M_OBJECTIVELY_BINDING",
+    "REATH_LEGISLATIVE_SOVEREIGNTY_IS_THE_SAME_AS_PRIVATE_VOLUNTARISM",
+    "FUL_TEST_OF_MAXIM_SUCCESS_IMPLIES_HUMANITY_ENDS_CONTENT_PROVEN",
+    "AA440_AUTONOMY_IS_SUPREME_PRINCIPLE_IMPLIES_SUPREME_LAW_M_IS_LITERALLY_CREATED_BY_AN_ACT",
+    "OSHEA_CRITIQUE_OF_RADICAL_CONSTRUCTIVISM_DISPROVES_ALL_KANT_INTERPRETATIONS"
+  ],
+  "sources": [
+    {
+      "id": "KW2019",
+      "url": "https://philarchive.org/archive/KLEAWP",
+      "access": "FULL_ARTICLE_EXTRACTED_TEXT_RELEVANT_SECTIONS_READ__COVER_PDF_SCREENSHOT_VISUAL_ONLY__OTHER_SCREENSHOTS_403",
+      "pages": "printed 1-18"
+    },
+    {
+      "id": "KW2023",
+      "url": "https://link.springer.com/article/10.1007/s11406-023-00643-y",
+      "access": "OPEN_PUBLISHER_HTML_RELEVANT_ARGUMENTS_READ"
+    },
+    {
+      "id": "REATH2006",
+      "url": "https://academic.oup.com/book/6528/chapter/150442824",
+      "access": "OXFORD_PUBLISHER_HTML_OPEN_SECTIONS_AND_CORE_PASSAGES_NOT_PRINTED_BOOK_FULL_VISUAL"
+    },
+    {
+      "id": "OSHEA2015",
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/ejop.12044",
+      "access": "OPEN_PUBLISHER_HTML_RELEVANT_SECTIONS"
+    },
+    {
+      "id": "KANT_AA",
+      "url": "https://korpora.org/kant/aa04/431.html",
+      "access": "AA1903_DIGITAL_GERMAN_NOT_A1_A2_FACSIMILE"
+    }
+  ],
+  "review": {
+    "independent_agent_a_PR52": "REVISE",
+    "project_philosophy_full_proof_passes": "0/7",
+    "early_print_facsimile_new_D3": 0,
+    "Agent_B": "ongoing independent evidence",
+    "GitHub_Actions_CI": "not_run",
+    "PR38": "Draft unmerged"
+  }
+}
