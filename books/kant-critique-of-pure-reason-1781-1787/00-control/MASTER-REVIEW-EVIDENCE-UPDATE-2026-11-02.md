@@ -62,3 +62,16 @@
 - 没有运行本地Python全库脚本、GitHub Actions/CI，也没有合并/改Ready。
 
 **状态**：`MASTER_ACCEPTANCE_SUPPLEMENT_ADDED`，`B_PRINT_BLOCKED`，`B275_NONCIRCULARITY_OPEN`，`MERGEABILITY_UNDIAGNOSED`，`D65_BOUNDED_RESEARCH_COMPLETE`。
+
+
+## E. 2026-11-02再次复核：真实PR可合并状态恢复与版本误检排除
+
+**本节晚于上文C节的`mergeable=false`快照，属于有新HEAD条件的事实更新，而非自相矛盾。**
+
+1. GitHub`get_pr_info`在研究分支HEAD `7b66513e8f242378e16d1a527fcd47e71b14a800`上实际返回：PR #40 `state=open`、`draft=true`、`merged=false`、**`mergeable=true`**；PR文件**152条**，全部属于本康德子目录。另一次 `compare_commits(main, branch)` 为 `ahead_by=716`、`behind_by=2`。main的2条新增提交只修改`books/le-bon-1895/00-control/TODO.md`，与全部康德PR文件没有相同路径。这解决上文C节“mergeability无法判断”的**即时GitHub接口问题**，但不是“满足分支保护/独立哲学审稿/最终合并条件”。没有尝试合并。
+2. 来源KCPR-148复核BBAW新数字版 https://kant-digital.bbaw.de/edigital.html 官方称三部批判作品**未来计划**纳入该新数字出版入口；不能把其新数字版网页当作现成的1787 B正文印影。独立BBAW老项目 https://kant.bbaw.de/de/abt-i/die-drei-kritiken 仍确认柏林自由大学馆藏 `G 18 <2>` 的真正1787第二版及数字化摄影，但直接原印正文读图被Digicat界面阻断。**这两个BBAW入口功能不同，不可混用来宣称已经目视原印。**
+3. 来源KCPR-149核实：看似有关的BSB数字藏品 `bsb10044864`，目录实为**Grätz 1795年《Critik der reinen Vernunft. Zweyter Band》**（不是1787 Hartknoch二版），必须从B1787合格图源中明确排除；ETH Rar6368 e-rara仍是**1790第三次未改印版**，也不符合1787原印B版的版本控制。
+4. 本轮从图像检索看到的1787版本封面、书脊及标题页照片只能验证**外观/馆藏出版信息**，不是所需B74、B156、B275、B279、B291内页图。**本轮真正新增可目视1787 B正文印页数仍为0。**
+5. AA III023:B前言目标为“外在直观的客观实在性”、AA III200/B291指“范畴的客观实在性”已登记KCPR-147，仍只证明**同词异指的局部文本勘误**；此节不重复开启D66或宣布B275非循环证明通过。
+
+**更新后的检验状态**：`MERGEABLE_TRUE_AT_HEAD_7b66513e`（操作层快照；仍为Draft）、`FACSIMILE_B1787_INTERIOR_BLOCKED`、`PHILOSOPHICAL_NONCIRCULARITY_OPEN`、`K75_BOUNDED_COMPLETE_MASTER_REVIEW_REQUIRED`。主代理应以后续HEAD为准重新读取mergeable；禁止GitHub Actions/CI及自动合并。
