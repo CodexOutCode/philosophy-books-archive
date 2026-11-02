@@ -1,0 +1,133 @@
+{
+  "schema_version": "1.0",
+  "audited_on": "2026-11-02",
+  "agent": "B",
+  "project": "kant-groundwork-1785",
+  "source_pr": 38,
+  "branch": "audit/agent-b-groundwork-1785-1786-print80-83-84-20261102",
+  "intended_base": "main",
+  "strict_grade_rule": "Only directly inspected pixel images of original 1785/1786 pages may be D3",
+  "original_images_visually_read_count": 0,
+  "target_edition_page_pairs": 6,
+  "target_loci_count": 4,
+  "result": "BLOCKED_IMAGE_ACCESS",
+  "collections": {
+    "A1_1785": {
+      "institution": "Bayerische Staatsbibliothek München",
+      "shelfmark": "Res/Ph.pr. 705",
+      "object_id": "bsb10926990",
+      "urn": "urn:nbn:de:bvb:12-bsb10926990-7",
+      "catalog": "https://www.digitale-sammlungen.de/en/details/bsb10926990",
+      "manifest": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10926990/manifest",
+      "print_pages": [
+        80,
+        83,
+        84
+      ],
+      "image_viewed": false
+    },
+    "A2_1786": {
+      "institution": "Erzbischöfliche Akademische Bibliothek Paderborn, digitized by Universitätsbibliothek Paderborn",
+      "edition": "Zweyte Auflage",
+      "urn": "urn:nbn:de:hbz:466:1-94348",
+      "catalog": "https://digital.ub.uni-paderborn.de/eab/content/titleinfo/8074371",
+      "manifest": "https://digital.ub.uni-paderborn.de/i3f/v20/8074371/manifest",
+      "full_pdf": "https://digital.ub.uni-paderborn.de/download/pdf/8074371.pdf",
+      "image_viewed": false,
+      "provisional_canvases": {
+        "80": "https://digital.ub.uni-paderborn.de/i3f/v20/8074371/canvas/8079002",
+        "83": "https://digital.ub.uni-paderborn.de/i3f/v20/8074371/canvas/8079005",
+        "84": "https://digital.ub.uni-paderborn.de/i3f/v20/8074371/canvas/8079006"
+      }
+    }
+  },
+  "contexts": [
+    {
+      "id": "B-80-MAX",
+      "print_page": 80,
+      "print_line": 7,
+      "AA": "4:436.19",
+      "A1_1785_D1": "2) Eine Maxime, nämlich einen Zweck, und da sagt",
+      "A2_1786_D1": "2) eine Maxime, nemlich einen Zweck, und da sagt",
+      "AA1903_D1": "2) eine Materie, nämlich einen Zweck",
+      "kind": "EDITORIAL_EMENDATION_NOT_1785_1786_CHANGE",
+      "Orr_note": 114,
+      "A1_image_visual_status": "BLOCKED",
+      "A2_image_visual_status": "BLOCKED",
+      "transcription_provenance": "Stephen Orr line-level digital edition, NOT new print image transcription"
+    },
+    {
+      "id": "B-80-ALS",
+      "print_page": 80,
+      "print_line": 14,
+      "AA": "4:436.24",
+      "A1_1785_D1": "als eigener Gesetzgebung zu einem möglichen Reiche der",
+      "A2_1786_D1": "aus eigener Gesetzgebung zu einem möglichen Reiche der",
+      "AA1903_D1": "aus eigener Gesetzgebung",
+      "kind": "AUTHOR_PRINT_EDITIONS_D1_DIFFER",
+      "Orr_note": 115,
+      "A1_image_visual_status": "BLOCKED",
+      "A2_image_visual_status": "BLOCKED",
+      "transcription_provenance": "Stephen Orr line-level digital edition, NOT new print image transcription"
+    },
+    {
+      "id": "B-83-DENN",
+      "print_page": 83,
+      "print_line": 23,
+      "AA": "4:438.18",
+      "A1_1785_D1": "Personen als Glieder. Dennoch muß ein jedes vernünf-",
+      "A2_1786_D1": "Personen als Glieder. Demnach muß ein jedes vernünf-",
+      "AA1903_D1": "Demnach muß ein jedes vernünftige Wesen so handeln",
+      "kind": "AUTHOR_PRINT_EDITIONS_D1_DIFFER",
+      "Orr_note": 117,
+      "A1_image_visual_status": "BLOCKED",
+      "A2_image_visual_status": "BLOCKED",
+      "transcription_provenance": "Stephen Orr line-level digital edition, NOT new print image transcription"
+    },
+    {
+      "id": "B-84-ALLER",
+      "print_page": 84,
+      "print_line": 13,
+      "AA": "4:438.30-31",
+      "A1_1785_D1": "tegorische Imperativ aller vernünftigen Wesen vorschreibt,",
+      "A2_1786_D1": "tegorische Imperativ aller vernünftigen Wesen vorschreibt,",
+      "AA1903_D1": "der kategorische Imperativ allen vernünftigen Wesen vorschreibt",
+      "kind": "EDITORIAL_EMENDATION_NOT_1785_1786_CHANGE",
+      "Orr_note": 119,
+      "A1_image_visual_status": "BLOCKED",
+      "A2_image_visual_status": "BLOCKED",
+      "transcription_provenance": "Stephen Orr line-level digital edition, NOT new print image transcription"
+    }
+  ],
+  "ancillary_D1": [
+    {
+      "print_page": 80,
+      "print_lines": "2-3",
+      "topic": "item 1 paragraph break",
+      "Orr_note": 113
+    },
+    {
+      "print_page": 84,
+      "print_line": 6,
+      "topic": "1785 auch äusserlich vs 1786 äußerlich",
+      "Orr_note": 118
+    }
+  ],
+  "sources": {
+    "Orr_notes": "https://groundlaying.appspot.com/html/diffNotes.html",
+    "Orr_1785": "https://groundlaying.appspot.com/html/gms1785_table.html",
+    "Orr_1786": "https://groundlaying.appspot.com/html/gms1786_table.html",
+    "AA_436": "https://korpora.org/kant/aa04/436.html",
+    "AA_438": "https://korpora.org/kant/aa04/438.html"
+  },
+  "source_branch_files_compared": [
+    "books/kant-groundwork-1785/01-sources/variant-register.json",
+    "books/kant-groundwork-1785/01-sources/ADJACENT-SECOND-SECTION-EDITION-LOCI-2026.json",
+    "books/kant-groundwork-1785/05-audit/V008-AA436-PRINT80-TWO-DIFFERENT-EDITION-EVENTS-2026.md",
+    "books/kant-groundwork-1785/05-audit/AA438-439-DENN-DEM-KINGDOM-PERMISSIBILITY-VALIDITY-AUDIT-2026.md"
+  ],
+  "main_pr38_edited": false,
+  "main_pr38_merged": false,
+  "ci_invoked": false,
+  "ready_for_dual_facsimile_claim": false
+}
