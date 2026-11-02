@@ -1,0 +1,168 @@
+{
+  "schema_version": "1.0",
+  "project": "kant-groundwork-1785",
+  "agent": "A",
+  "round": "02",
+  "date": "2026-11-02",
+  "blind_review_frozen_commit": "e28c7a7767aec1eace506a481459fe401c8cb13b",
+  "after_unblinding": true,
+  "main_pr_ref_snapshot": "163ce422cab6a1a283bcf163d12c0a59749e927e",
+  "verdict": "REVISE",
+  "gates": [
+    {
+      "id": "G0_CONDITIONAL_GROUND",
+      "verdict": "REVISE",
+      "claim": "A categorical imperative needs unconditional objective value",
+      "anchor": "AA4:428.03-06",
+      "pressure": "conditional statement not an independently established value fact"
+    },
+    {
+      "id": "G1_SELECTION",
+      "verdict": "REVISE",
+      "claim": "Rational nature rather than good will alone is the ground",
+      "anchor": "AA4:428.07-28,437.21-33",
+      "pressure": "Kerstein 2006 formula of the good will alternative"
+    },
+    {
+      "id": "G2_EQUAL_STANDING",
+      "verdict": "REVISE",
+      "claim": "All rational agents have equal co-legislating standing",
+      "anchor": "AA4:429.02-09,438.01-16,440.08-13",
+      "pressure": "Korsgaard normative standing grants symmetry only with independently justified standing rule"
+    },
+    {
+      "id": "G3_BINDINGNESS_AND_CONTENT",
+      "verdict": "REVISE",
+      "claim": "That standing unconditionally binds finite agents and yields duties",
+      "anchor": "AA4:429-430,440.16-24,450,453-454",
+      "pressure": "synthetic a priori practical warrant, application and validity distinct"
+    }
+  ],
+  "predicates": {
+    "R": "x possesses relevant rational agency",
+    "GW": "x actually has a good will",
+    "Standing": "x possesses equal objective normative standing",
+    "Respect": "x has an obligation not to use y merely as means",
+    "ValOwn": "x sets value on own rational choice capacity",
+    "ConditionalConsent": "agent makes the use of y conditional upon genuine consent as a moral principle"
+  },
+  "test_cases": [
+    {
+      "id": "M1_SELF_VALUATION_ONLY",
+      "facts": [
+        "R(a)",
+        "R(b)",
+        "ValOwn(a)",
+        "ValOwn(b)",
+        "not Respect(a,b)"
+      ],
+      "valid_against": "R+ValOwn only",
+      "result": "countermodel_to_simplified_inference",
+      "not_valid_against": "complete Kant AA429 + AA438 with common normative reason premise"
+    },
+    {
+      "id": "M2_STANDING_RULE_ASSUMED",
+      "facts": [
+        "forall x (R(x) -> Standing(x))",
+        "forall x,y ((Standing(x) and Standing(y)) -> Respect(x,y))",
+        "R(a)",
+        "R(b)"
+      ],
+      "result": "valid_conditional_deduction_but_normative_premises_unproved",
+      "missing": "justify two universal standing and duty principles non-circularly"
+    },
+    {
+      "id": "M3_GOOD_WILL_COMPETITOR",
+      "facts": [
+        "R(a)",
+        "R(b)",
+        "GW(a)",
+        "not GW(b)"
+      ],
+      "result": "FormulaHumanity forbids mere means to b; FormulaGoodWill as defined by Kerstein does not",
+      "missing": "justify why R rather than actual GW grounds equal protection"
+    },
+    {
+      "id": "M4_EPISTEMIC_VS_STATUS",
+      "facts": [
+        "R(b)",
+        "no agent can verify GW(b)"
+      ],
+      "result": "prudential/epistemic treat-b-as-protected does not itself establish b's unconditional status",
+      "missing": "a normative basis that remains if GW(b) known false"
+    },
+    {
+      "id": "M5_UNIVERSAL_FORM_VS_CONTENT",
+      "facts": [
+        "all agents follow same formal rule",
+        "rule discriminates by arbitrary status characteristic"
+      ],
+      "result": "universality of descriptive rule alone not moral authority or equal co-legislative standing",
+      "missing": "rule must be justified as universally co-legislated without arbitrary privilege"
+    },
+    {
+      "id": "M6_CONSENT_APPLICATION",
+      "facts": [
+        "rescuer gives CPR to unconscious person",
+        "rescuer has no independent instrumental end"
+      ],
+      "result": "not-use may decide mere-means subcase; cannot certify entire humanity formula",
+      "missing": "independent beneficence and legal/consent issues"
+    }
+  ],
+  "sources": [
+    {
+      "id": "KANT_AA",
+      "level": "D1_akademie_digital_text_not_author_facsimile",
+      "urls": [
+        "https://korpora.org/kant/aa04/428.html",
+        "https://korpora.org/kant/aa04/429.html",
+        "https://korpora.org/kant/aa04/436.html",
+        "https://korpora.org/kant/aa04/437.html",
+        "https://korpora.org/kant/aa04/438.html",
+        "https://korpora.org/kant/aa04/440.html",
+        "https://korpora.org/kant/aa04/450.html",
+        "https://korpora.org/kant/aa04/453.html"
+      ]
+    },
+    {
+      "id": "KORSGAARD_VALUING",
+      "level": "direct_read_manuscript_sections_III_and_context_with_page_images_sampled",
+      "url": "https://bpb-us-e1.wpmucdn.com/sites.harvard.edu/dist/e/97/files/2022/05/CMK.Valuing.Our_.Humanity.pdf"
+    },
+    {
+      "id": "KERSTEIN_2006",
+      "level": "direct_read_full_author_manuscript_sections_I_to_V_with_pdf_visual_sample",
+      "url": "https://bpb-us-e1.wpmucdn.com/blog.umd.edu/dist/5/1068/files/2022/07/BonnKersteinrev.pdf",
+      "published_pages": "200-221"
+    },
+    {
+      "id": "WOOD_2008",
+      "level": "publisher_abstract_only",
+      "url": "https://www.cambridge.org/core/books/abs/kantian-ethics/humanity/0C35AC058AA08AC6579CE9C125CE3C32"
+    },
+    {
+      "id": "KLEINGELD_2020",
+      "level": "publisher_open_fulltext_core_sections",
+      "url": "https://www.cambridge.org/core/journals/kantian-review/article/how-to-use-someone-merely-as-a-means/4DDF60DF29EB55D3DF64633B8BBC9C96"
+    },
+    {
+      "id": "KLEINGELD_2024",
+      "level": "publisher_open_HTML_core_sections",
+      "url": "https://link.springer.com/article/10.1007/s42048-024-00181-6"
+    }
+  ],
+  "tests_executed": "static_reading_and_reasoned_countermodels_only; no automated scripts or CI",
+  "primary_1785_1786_facsimile": "not_verified_by_agent_a",
+  "next_owner_tasks": [
+    "G1_GOOD_WILL_COMPETITOR",
+    "G2_STANDING_GRANT",
+    "G3_SYNTHETIC_A_PRIORI_WARRANT"
+  ],
+  "must_not_upgrade": [
+    "author_accepted",
+    "all_7_independent_gates_pass",
+    "historical_facsimile_verified",
+    "CI_pass"
+  ]
+}
