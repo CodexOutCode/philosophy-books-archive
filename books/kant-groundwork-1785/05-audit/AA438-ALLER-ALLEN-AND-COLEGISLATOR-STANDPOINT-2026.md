@@ -10,6 +10,17 @@
 
 **语法**：`aller`属格复数可从属于`Imperativ`（所有理性者的定言命令），`allen`与格复数是`vorschreibt`受令者（向所有理性者规定）。前者不是语义上“没有普遍性”，也不是一条仅对作者个人有效的命令；康德AA434/438已多次独立论述普遍立法。属格解释是**合理句法候选**，仍须原印D3双侧字形核验及校勘人员精读早版上下文。AA层主译不因见到D1就被静默换成初版句法，双层对照已在译稿中并存。
 
+## 2026-11-02 独立Agent B回传后更新：1867年已有`aller→allen`编辑性修字
+
+独立[Agent B PR#51](https://github.com/Urizums/edit-Philosophy-book-adaptation/pull/51)新取得Hartenstein, *Immanuel Kant's sämmtliche Werke* IV（1867）[ETH e-rara前言VI实印页](https://www.e-rara.ch/download/pdf/28916280.pdf#page=5)的**历史编辑者原印影像**。主代理本轮亦直接用PDF截图核到两段不同校勘类型：
+
+- `286, 14 u. demnach st. dennoch`在“1786第二版改正1785初版印误”一组，独立支持**A1`Dennoch`→A2`Demnach`**。
+- `286, 2 u. allen st. aller`在“第二版仍有需改处、编辑本人另作校正”一组。故`aller→allen`作为编辑性字形修订**至少1867年已可见**，绝不是“1903 Menzer首次改动”；此证独立支持Hartenstein据1786二版工作底本中`aller`的读法，但早版A1/A2第84印页**没有获得任何新图像**。
+- `286`是**1867重排本自己的页码**，`u.`意为从页底计行；不可把`286, 2 u.`当作康德1785原印p84.2。Hartenstein编辑前言的真正图像被核，不等于他所声称的作者初版/二版纸页已核。
+- 同一前言还记录AA404.22原作者p22处A1 `Belohnung`、A2 `Belehrung`，已列入[第一部分单独新增邻项](../01-sources/AA404-22-BELOHNUNG-BELEHRUNG-1867-EDITORIAL-WITNESS-2026-11-02.json)，没有扩本文件第二部分12项或主V九项分母。
+
+现主源登记[两条X项](../01-sources/ADJACENT-SECOND-SECTION-EDITION-LOCI-2026.json)增加D2历史编辑见证字段，同时保留两早版`source_..._original_image_seen=false`；新证据、局限、归档决策汇入[主代理B接收裁决](PR51-AGENT-B-INDEPENDENT-PRINT-EVIDENCE-INTAKE-2026-11-02.md)。Issue #56仍要求六张真正1785/1786目标印页，不可关闭。
+
 ## 二、AA438.08–18有新增正面证据：立法者立场不是经验同情
 
 [AA438.13–16](https://korpora.org/kant/aa04/438.html)写`aus dem Gesichtspunkte seiner selbst, zugleich aber auch jedes andern vernünftigen als gesetzgebenden Wesens`。它要求主体选择准则时，同时采纳**其他理性存在者作为立法者的立场**，而非纯粹“站在他人心情上想想”的经验同情。此段补足上一轮只关注AA437.34–438.07的`Denn`：康德不只提供一般全称量化，还有共同立法者的视角要求；后续AA438.18的目的王国设想正以此接续。
