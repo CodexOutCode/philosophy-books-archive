@@ -319,6 +319,23 @@
           "second_edition_image_seen": false,
           "bilateral_original_image_collation_completed": false
         }
+      },
+      "later_editors_1867_comparison": {
+        "historical_editor": "Gustav Hartenstein, Immanuel Kant's sämmtliche Werke IV (1867)",
+        "source": "https://www.e-rara.ch/download/pdf/28916310.pdf",
+        "editor_print_page": 284,
+        "AA": "4:436.19",
+        "reported_1867_reading": "2) eine Maxime, nämlich einen Zweck",
+        "comparison_1903": "2) eine Materie, nämlich einen Zweck",
+        "image_1867_body_visually_checked": false,
+        "evidence_level": "D1_1867_PDF_DERIVED_SEARCHABLE_TEXT_NOT_VISUAL",
+        "source_1867_preface_page_VI_visually_checked": true,
+        "source_1867_preface_relevance": "Preface VI documents other variants but does NOT mention this Maxime/Materie locus",
+        "author_A1_1785_early_print_image_checked": false,
+        "author_A2_1786_early_print_image_checked": false,
+        "chronology_guard": "1867 Hartenstein text still Maxime; 1903 AA uses Materie; cannot assert AA1903 first-ever editor to introduce Materie or that all 19th century editors changed it",
+        "agent_B_PR51": "https://github.com/Urizums/edit-Philosophy-book-adaptation/pull/51",
+        "agent_B_round16": "books/kant-groundwork-1785/06-independent-audits/agent-b-1785-1786-print80-83-84/ROUND16-HARTENSTEIN-BODY-AND-EDITORIAL-CHRONOLOGY.md"
       }
     },
     {
