@@ -54,7 +54,8 @@ https://digital.ub.uni-paderborn.de/i3f/v20/8074371/manifest
 1. 优先选用Annotation声明的HTTPS `resource.@id`；若无，才根据明确声明的`service.@id`和API版本推导图片URL；
 2. IIIF 3的`ImageService3`采用`/full/max/0/default.jpg`，IIIF 2使用`/full/!2400,2400/0/default.jpg`；
 3. 响应少于16字节时拒绝认作JPEG/PNG候选；避免短HTML/伪图片冒充；
-4. 新增源路径回退：直接图片URL下载失败或返回伪图片时，再尝试同一Canvas真正声明的IIIF Image Service，逐一保留失败原因；\n5. Manifest读取、页序定位失败也写`probe.json`，记录异常，整体仍`D3_verified=false`；
+4. 新增源路径回退：直接图片URL下载失败或返回伪图片时，再尝试同一Canvas真正声明的IIIF Image Service，逐一保留失败原因；
+5. Manifest读取、页序定位失败也写`probe.json`，记录异常，整体仍`D3_verified=false`；
 6. 将脚本内离线测试扩为10项（原6项+直接资源优先+v3服务+DNS失败留痕+直接资源失败时回退Image Service）。补丁经GitHub回读及静态结构校验；同时在本地重构实现进行了10/10 fixture测试与`py_compile`检查。**此处不宣称仓库脚本本身已被下载到本地执行**（当前从GitHub连接器到离线容器无法自动文件同步）。
 
 测试均是离线虚构机构`example.edu`的fixture，绝非对1786官方馆藏实际图片的联网集成通过。联网探针实际运行失败；不能升级D3。
