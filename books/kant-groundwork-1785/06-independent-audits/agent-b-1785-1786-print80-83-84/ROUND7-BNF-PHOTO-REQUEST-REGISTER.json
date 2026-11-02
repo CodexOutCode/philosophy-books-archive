@@ -1,0 +1,119 @@
+{
+  "schema_version": "1.0",
+  "round": 7,
+  "date": "2026-11-02",
+  "agent": "B",
+  "pr": 51,
+  "main_pr": 38,
+  "breakthrough": "BnF SINDBAD may provide up to about 10 ad hoc photos of public-domain pages free at staff discretion; request 8 pages across 1785 and 1786 copies",
+  "sources": [
+    {
+      "role": "free_referral_and_possible_ad_hoc_photos",
+      "url": "https://www.bnf.fr/fr/une-question-pensez-sindbad",
+      "limits": {
+        "max_pages_about": 10,
+        "min_days_between_requests": 7
+      },
+      "guaranteed": false,
+      "fee": 0,
+      "scope": "photos ponctuelles de documents libres de droits (à titre de dépannage)"
+    },
+    {
+      "role": "fee_based_reproduction_fallback",
+      "url": "https://www.bnf.fr/fr/commander-une-reproduction-sans-utilisation-commerciale",
+      "quote_rate_text": "0.70 EUR/page hors taxes for digitised printed-text page PDF; 3 EUR excl tax minimum; eligible under-35 students 50 percent reduction subject to proof",
+      "order_created": false
+    },
+    {
+      "role": "partial_copy_quote_form",
+      "url": "https://achatsreproduction.bnf.fr/views/vel/demande_devis.jsf",
+      "requires_account_to_submit": true
+    },
+    {
+      "role": "BnF_1785_catalog",
+      "url": "https://catalogue.bnf.fr/ark:/12148/cb326369696",
+      "shelfmark": "8-R-42361"
+    },
+    {
+      "role": "BnF_1786_catalog",
+      "url": "https://catalogue.bnf.fr/ark:/12148/cb30673081d",
+      "shelfmark": "R-11999"
+    }
+  ],
+  "requested_imagery": [
+    {
+      "edition": 1785,
+      "holding": "BnF",
+      "shelfmark": "8-R-42361",
+      "printed_pages": [
+        "title",
+        80,
+        83,
+        84
+      ],
+      "requested_count": 4,
+      "original_images_seen": false
+    },
+    {
+      "edition": 1786,
+      "holding": "BnF",
+      "shelfmark": "R-11999",
+      "printed_pages": [
+        "title",
+        80,
+        83,
+        84
+      ],
+      "requested_count": 4,
+      "original_images_seen": false
+    }
+  ],
+  "core_loci": [
+    {
+      "id": "B-80-MAX",
+      "A1": "Maxime",
+      "A2": "Maxime",
+      "AA1903": "Materie",
+      "evidence": "D1_previous_transcription_only",
+      "target_images_received": false,
+      "grade": "BLOCKED_D3"
+    },
+    {
+      "id": "B-80-ALS",
+      "A1": "als",
+      "A2": "aus",
+      "AA1903": "aus",
+      "evidence": "D1_previous_transcription_only",
+      "target_images_received": false,
+      "grade": "BLOCKED_D3"
+    },
+    {
+      "id": "B-83-DENN",
+      "A1": "Dennoch",
+      "A2": "Demnach",
+      "AA1903": "Demnach",
+      "evidence": "D1_previous_transcription_only",
+      "target_images_received": false,
+      "grade": "BLOCKED_D3"
+    },
+    {
+      "id": "B-84-ALLER",
+      "A1": "aller",
+      "A2": "aller",
+      "AA1903": "allen",
+      "evidence": "D1_previous_transcription_only",
+      "target_images_received": false,
+      "grade": "BLOCKED_D3"
+    }
+  ],
+  "approval_guard": {
+    "request_sent": false,
+    "external_contact_made": false,
+    "purchase_or_quote_submitted": false,
+    "fee_incurred": false,
+    "main_PR38_changed": false,
+    "actions_ci_triggered": false,
+    "keep_PR51_draft": true
+  },
+  "post_receipt_rule": "D3 only if genuinely visual source pixels show edition identity, printed page number and legible reading; OCR alone insufficient."
+}
