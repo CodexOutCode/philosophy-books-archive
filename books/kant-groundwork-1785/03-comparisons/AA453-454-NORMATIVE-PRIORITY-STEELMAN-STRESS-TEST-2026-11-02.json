@@ -1,0 +1,243 @@
+{
+  "schema_version": "0.1",
+  "date": "2026-11-02",
+  "status": "AUTHOR_SIDE_NORMATIVE_PRIORITY_RECONSTRUCTION_NOT_INDEPENDENT_PASS",
+  "locus": [
+    "AA4:452.07-30",
+    "AA4:453.25-454.19",
+    "AA4:454.20-455.09",
+    "AA4:461.07-17"
+  ],
+  "sources": [
+    {
+      "id": "K452",
+      "url": "https://korpora.org/kant/aa04/452.html",
+      "scope": "reason's spontaneity and two standpoints",
+      "read": "AA1903 German digital text"
+    },
+    {
+      "id": "K453",
+      "url": "https://korpora.org/kant/aa04/453.html",
+      "scope": "Weil aber Grund... mithin... also unmittelbar gesetzgebend",
+      "read": "AA1903 German digital text"
+    },
+    {
+      "id": "K454",
+      "url": "https://korpora.org/kant/aa04/454.html",
+      "scope": "sensuous finite will and synthetical a priori ought",
+      "read": "AA1903 German digital text"
+    },
+    {
+      "id": "K461",
+      "url": "https://korpora.org/kant/aa04/461.html",
+      "scope": "practically necessary idea of freedom as sufficient for practical conviction",
+      "read": "AA1903 German digital text"
+    },
+    {
+      "id": "STICKER_2014",
+      "url": "https://www.cambridge.org/core/journals/hegel-bulletin/article/how-can-common-rational-capacities-confirm-the-correctness-of-the-deduction-in-groundwork-iiiand-why-does-it-matter/19E1BA13EF4EF015FD749C2218C3C2F5",
+      "scope": "common agents' norm recognition, priority of intelligible law, scoundrel illustration",
+      "read": "Cambridge full publisher HTML II-III including role of remorse; author expressly not claiming to settle entire deduction"
+    },
+    {
+      "id": "ONEILL_1989",
+      "url": "https://cla.csulb.edu/departments/philosophy/wp-content/uploads/2022/05/rdgrp_ethicsONeill6.pdf",
+      "scope": "recursive public self-criticism in rational thought/action; self-discipline rather than alien authority",
+      "read": "public PDF parsed selected pages 51–59 onward; screenshot page0 printed51 successful; not all pages visually checked"
+    },
+    {
+      "id": "SAUNDERS_2024",
+      "url": "https://doi.org/10.1080/0020174X.2021.1997798",
+      "scope": "free will rational agency, criticism of self-certifying practical standpoint, narrower phantasm deduction",
+      "read": "publisher PDF parsed text abstract and §5.2–5.3, page screenshots 403 so not visually checked"
+    },
+    {
+      "id": "ALLISON_2011",
+      "url": "https://academic.oup.com/book/9330/chapter-abstract/156112017",
+      "scope": "practical freedom and two standpoints",
+      "read": "publisher abstract only; full chapter unavailable"
+    },
+    {
+      "id": "KLEINGELD_2026",
+      "url": "https://philarchive.org/archive/KLETSS-3",
+      "scope": "regressive method and practical nonphantasm deduction target",
+      "read": "previous turn parsed full text relevant §§5, screenshots blocked"
+    }
+  ],
+  "states": [
+    {
+      "id": "R",
+      "definition": "Agent can deliberate from standpoint of giving reasons rather than merely report a causal inclination"
+    },
+    {
+      "id": "G",
+      "definition": "Intelligible standpoint contains ontological/explanatory ground of sensible appearances in Kant's asserted argument"
+    },
+    {
+      "id": "L",
+      "definition": "Rational/critical standpoint offers a maxim standard able to withstand reflexive and intersubjective general scrutiny"
+    },
+    {
+      "id": "N",
+      "definition": "Pure reason's public standard binds the finite will categorically, not just conditional on desire to participate in public justification"
+    },
+    {
+      "id": "F",
+      "definition": "Idea of freedom practically required for rational action, distinct from proof of theoretical/causal noumenal reality"
+    },
+    {
+      "id": "H",
+      "definition": "Each rational person a material end-in-itself with both negative and positive other-directed duties"
+    }
+  ],
+  "bridges": [
+    {
+      "id": "B_GROUND_AUTHORITY",
+      "from": [
+        "G"
+      ],
+      "to": "N",
+      "evaluative_status": "REVISE",
+      "missing": "Constitutive/explanatory ground is not as such normative authority; AA453 uses also/gesetzgebend as asserted inferential move, must explain normative force",
+      "source_ids": [
+        "K453",
+        "K454",
+        "STICKER_2014"
+      ]
+    },
+    {
+      "id": "B_CRITICAL_PUBLIC_FORM",
+      "from": [
+        "R"
+      ],
+      "to": "L",
+      "evaluative_status": "POSITIVE_SCHOLARLY_RECONSTRUCTION_NOT_DIRECT_KANT_1785_TEXT",
+      "missing": "Every maxim of practical deliberation being subject to reciprocal universal scrutiny needs account beyond narrow instrumental rationality",
+      "source_ids": [
+        "ONEILL_1989",
+        "K452"
+      ]
+    },
+    {
+      "id": "B_PUBLIC_FORM_TO_CATEGORICAL",
+      "from": [
+        "L"
+      ],
+      "to": "N",
+      "evaluative_status": "REVISE_HIGH_PRIORITY",
+      "missing": "Why publicly shareable rational standards impose unconditional moral authority rather than a conditional discourse norm or an instrumentally useful strategy",
+      "source_ids": [
+        "ONEILL_1989",
+        "STICKER_2014",
+        "SAUNDERS_2024"
+      ]
+    },
+    {
+      "id": "B_FREEDOM_PRACTICAL_NOT_THEORETICAL",
+      "from": [
+        "R"
+      ],
+      "to": "F",
+      "evaluative_status": "AUTHOR_ARGUMENT_NOT_FINAL_PROOF",
+      "missing": "Saunders challenges whether mere practical necessity to represent agency freely is epistemic warrant for actually having causal freedom; no demand for theoretical mechanism should be silently imposed",
+      "source_ids": [
+        "K452",
+        "K461",
+        "SAUNDERS_2024"
+      ]
+    },
+    {
+      "id": "B_PUBLIC_TO_HUMANITY",
+      "from": [
+        "L",
+        "N"
+      ],
+      "to": "H",
+      "evaluative_status": "REVISE_HUMANITY_MATERIAL_MISSING",
+      "missing": "Why reciprocal public justifiability establishes each rational being's independent end-status and beneficence, rather than mere law-like consistency",
+      "source_ids": [
+        "K453",
+        "ONEILL_1989",
+        "KLEINGELD_2026"
+      ]
+    }
+  ],
+  "stress_cases": [
+    {
+      "id": "CM1_ONTIC_NORM",
+      "premises": {
+        "G": true,
+        "N": false
+      },
+      "targets": [
+        "B_GROUND_AUTHORITY"
+      ],
+      "interpretation": "Minimal logical separation: ground of phenomena exists but normativity is not derived from that descriptive proposition alone",
+      "scope": "Not metaphysical possibility claim against whole Kantian position"
+    },
+    {
+      "id": "CM2_PUBLIC_INSTRUMENTAL",
+      "premises": {
+        "R": true,
+        "L": true,
+        "N": false
+      },
+      "targets": [
+        "B_PUBLIC_FORM_TO_CATEGORICAL"
+      ],
+      "interpretation": "Reasoner adopts sharable, internally coherent instrumental deliberation but disputes categorical obligation from that alone",
+      "scope": "Challenges whether O'Neill's additional full critical premise is supplied"
+    },
+    {
+      "id": "CM3_GUILT_PRIOR",
+      "premises": {
+        "R": true,
+        "N": false
+      },
+      "targets": [
+        "B_PUBLIC_FORM_TO_CATEGORICAL"
+      ],
+      "interpretation": "Agent can explain guilt/remorse as antecedent moral socialization; observed remorse alone does not independently establish normativity",
+      "scope": "Not claim that all real remorse lacks moral insight"
+    },
+    {
+      "id": "CM4_FREEDOM_AS_IDEA",
+      "premises": {
+        "R": true,
+        "F": true
+      },
+      "targets": [
+        "B_FREEDOM_PRACTICAL_NOT_THEORETICAL"
+      ],
+      "interpretation": "Necessary to reason under idea of freedom does not by itself provide observational/theoretical causal proof",
+      "scope": "Cannot use to refute Kant's narrower practical account"
+    }
+  ],
+  "limits": [
+    "AA453 contains real inferential Weil aber/also text, not only juxtaposition",
+    "Natural laws as descriptive necessity vs moral laws as normative constraint are not one modality",
+    "Sticker explains confirmation by common rational agents and explicitly does not settle whole deduction",
+    "O'Neill's 1989/1990 reason critique imports CPR and Orientation texts, not literal AA453 proof content",
+    "Allison ch11 only abstract read, not full chapter",
+    "Saunders 2024 PDF extracted text available but screenshot access 403",
+    "Early Kant A1/A2 original p80/83/84 images not obtained; no D3 change"
+  ],
+  "forbidden": [
+    "INTELLIGIBLE_WORLD_GROUND_OF_SENSIBLE⇒FINITE_AGENTS_MUST_OBEY_ITS_LAW_WITHOUT_ADDITIONAL_NORMATIVE_PREMISE",
+    "PUBLIC_RATIONAL_STANDARD⇒UNCONDITIONAL_MORAL_DUTY_WITHOUT_AUTHORITY_ARGUMENT",
+    "COHERENT_PUBLIC_MAXIM⇒EVERY_OTHER_RATIONAL_AGENT_AS_MATERIAL_END",
+    "NATURAL_LAWS_INVIOLABLE⇒MORAL_LAWS_ARE_CAUSALLY_INVIOLABLE",
+    "SCANDREL_REMORSE_EMPIRICAL_EXAMPLE⇒UNIVERSAL_MORAL_LAW_OBJECTIVELY_PROVEN",
+    "TO_ACT_AS_IF_FREE⇒THEORETICALLY_DEMONSTRATED_NOUMENAL_FREEDOM",
+    "ONEILL_CRITICAL_AUTONOMY⇒KANT_1785_LITERALLY_PROVED_ALL_FUL_FH_DUTIES",
+    "AGENT_A_REVISE_OVERRIDDEN_BY_MAIN_AUTHOR_RESEARCH"
+  ],
+  "review": {
+    "agent_A_independent": "REVISE",
+    "project_philosophy_proof_passes": "0/7",
+    "Agent_B_old_print": "not newly verified",
+    "PR38": "Draft",
+    "CI": "not_run"
+  },
+  "audit": "books/kant-groundwork-1785/05-audit/AA453-454-ONTOLOGICAL-GROUND-TO-NORMATIVE-PRIORITY-RECONSTRUCTION-2026-11-02.md"
+}
