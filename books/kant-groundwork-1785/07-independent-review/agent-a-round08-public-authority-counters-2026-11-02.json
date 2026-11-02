@@ -1,0 +1,356 @@
+{
+  "schema_version": "1.0",
+  "project": "kant-groundwork-1785",
+  "agent": "A",
+  "round": 8,
+  "date": "2026-11-02",
+  "review_pr": 52,
+  "blind_stage": "post_unblinding_addendum",
+  "blind_commit_unchanged": "e28c7a7767aec1eace506a481459fe401c8cb13b",
+  "status": "REVISE_CORE_FOUNDATION",
+  "gates": [
+    {
+      "id": "G8_DEMAND_VALIDITY",
+      "status": "PASS_DESCRIPTION_NOT_FOUNDATION",
+      "claim": "Addressing a request is not sufficient for validity; demand requires normative warrant."
+    },
+    {
+      "id": "G8_REPRESENTATIVE_PRIORITY",
+      "status": "PASS_SOURCE_DESCRIPTION_ONLY",
+      "claim": "Schaab explains priority of representative over individual second-person authority."
+    },
+    {
+      "id": "G8_UNRELATED_THIRD_PERSON",
+      "status": "REVISE",
+      "claim": "Norms of bilateral interactions alone require a defended extension to absent third persons."
+    },
+    {
+      "id": "G8_UNAVOIDABLE_BINDING",
+      "status": "REVISE",
+      "claim": "Optional interaction cannot alone yield categorical obligation for nonparticipant."
+    },
+    {
+      "id": "G8_CONTENT_POSITIVE_DUTY",
+      "status": "PARTIAL_PASS_DESCRIPTION",
+      "claim": "Beneficence is an imperfect duty involving adoption of maxims rather than automatic compulsion of any requested act."
+    },
+    {
+      "id": "G8_NO_BOOTSTRAP_CI",
+      "status": "REVISE",
+      "claim": "Representative moral authority defined by CI warrant cannot independently justify that same CI's validity."
+    }
+  ],
+  "predicates": {
+    "R": "Rational agent has relevant second-personal competence",
+    "I": "Actual interaction between actors",
+    "ADDRESS": "A demand is uttered to other actor",
+    "VALID": "Demand legitimately warranted by universal CI / shared standpoint",
+    "REP": "Representative authority exercised from the moral community standpoint",
+    "IND": "Individual authority of patient concerning one directed duty",
+    "LAW": "A universally justified practical law",
+    "PAT": "Person has protection independent of actual encounters",
+    "PART": "Agent participates in relevant morally charged interaction or dialogue",
+    "OUGHT": "The categorical duty binds the agent irrespective of participation",
+    "BENEFIT_MAXIM": "General imperfect duty to adopt beneficent maxim",
+    "EXACT_ACT": "Immediate performance of a particular requested beneficent act"
+  },
+  "nodes": [
+    {
+      "id": "ACTUAL_INTERACTION",
+      "kind": "empirical_or_case_fact",
+      "status": "SUPPORTED_IN_STIPULATED_CASE"
+    },
+    {
+      "id": "SECOND_PERSON_COMPETENCE",
+      "kind": "agent_capacity",
+      "status": "SUPPORTED_IN_STIPULATED_CASE"
+    },
+    {
+      "id": "ACTUAL_DEMAND",
+      "kind": "empirical_or_case_fact",
+      "status": "SUPPORTED_IN_STIPULATED_CASE"
+    },
+    {
+      "id": "REPRESENTATIVE_AUTHORITY",
+      "kind": "normative_role",
+      "status": "SOURCE_DESCRIPTION_KANTIAN_INTERPRETATION"
+    },
+    {
+      "id": "CI_WARRANT",
+      "kind": "moral_foundation",
+      "status": "REVISE"
+    },
+    {
+      "id": "LEGITIMATE_DEMAND",
+      "kind": "application_verdict",
+      "status": "CONDITIONAL"
+    },
+    {
+      "id": "INDIVIDUAL_AUTHORITY",
+      "kind": "directed_normative_claim",
+      "status": "CONDITIONAL"
+    },
+    {
+      "id": "THIRD_PARTY_PROTECTED",
+      "kind": "universal_patient_scope",
+      "status": "REVISE"
+    },
+    {
+      "id": "INTERACTION_TO_UNIVERSAL_BRIDGE",
+      "kind": "missing_normative_principle",
+      "status": "REVISE"
+    },
+    {
+      "id": "OPT_OUT_TO_CATEGORICAL_BRIDGE",
+      "kind": "missing_normative_principle",
+      "status": "REVISE"
+    },
+    {
+      "id": "IMPERFECT_BENEFICENCE_MAXIM",
+      "kind": "duty_kind",
+      "status": "TEXT_COMPATIBLE"
+    },
+    {
+      "id": "SPECIFIC_REQUEST_FULFILLED_NOW",
+      "kind": "token_action",
+      "status": "NOT_ENTAILED_FROM_IMPERFECT_DUTY_ALONE"
+    }
+  ],
+  "edges": [
+    [
+      "SECOND_PERSON_COMPETENCE",
+      "REPRESENTATIVE_AUTHORITY"
+    ],
+    [
+      "CI_WARRANT",
+      "LEGITIMATE_DEMAND"
+    ],
+    [
+      "ACTUAL_DEMAND",
+      "LEGITIMATE_DEMAND"
+    ],
+    [
+      "REPRESENTATIVE_AUTHORITY",
+      "LEGITIMATE_DEMAND"
+    ],
+    [
+      "LEGITIMATE_DEMAND",
+      "INDIVIDUAL_AUTHORITY"
+    ],
+    [
+      "THIRD_PARTY_PROTECTED",
+      "INTERACTION_TO_UNIVERSAL_BRIDGE"
+    ]
+  ],
+  "forbidden_edges": [
+    {
+      "from": "ACTUAL_DEMAND",
+      "to": "CI_WARRANT",
+      "reason": "utterance is not independent proof of universal law"
+    },
+    {
+      "from": "ACTUAL_INTERACTION",
+      "to": "THIRD_PARTY_PROTECTED",
+      "reason": "bilateral interaction does not alone warrant standing of an unencountered c"
+    },
+    {
+      "from": "LEGITIMATE_DEMAND",
+      "to": "CI_WARRANT",
+      "reason": "circular validation if demand is defined via preexisting CI warrant"
+    },
+    {
+      "from": "INDIVIDUAL_AUTHORITY",
+      "to": "REPRESENTATIVE_AUTHORITY",
+      "reason": "would invert source-priority in Schaab's account"
+    },
+    {
+      "from": "IMPERFECT_BENEFICENCE_MAXIM",
+      "to": "SPECIFIC_REQUEST_FULFILLED_NOW",
+      "reason": "general imperfect duty does not license precise token demand without circumstances"
+    }
+  ],
+  "countermodels": [
+    {
+      "id": "M8-1",
+      "premises": {
+        "R_a": true,
+        "R_b": true,
+        "R_c": true,
+        "interacts_a_b": true,
+        "legitimate_demand_b_on_a": true
+      },
+      "free_boolean": "standing_c_for_a",
+      "candidate_values": [
+        false,
+        true
+      ],
+      "query": "standing_c_for_a",
+      "expected_countermodels": 1,
+      "scope": "Weak move from one legitimate bilateral demand to unrelated competent c",
+      "observed": {
+        "id": "M8-1",
+        "total": 2,
+        "counterexamples": 1,
+        "witness": {
+          "R_a": true,
+          "R_b": true,
+          "R_c": true,
+          "interacts_a_b": true,
+          "legitimate_demand_b_on_a": true,
+          "standing_c_for_a": false
+        }
+      },
+      "result": "non_entailment_against_restricted_premises_only"
+    },
+    {
+      "id": "M8-2",
+      "premises": {
+        "R_a": true,
+        "R_b": true,
+        "addresses_demand_b_to_a": true
+      },
+      "free_boolean": "demand_is_justified",
+      "candidate_values": [
+        false,
+        true
+      ],
+      "query": "demand_is_justified",
+      "expected_countermodels": 1,
+      "scope": "Actual address not sufficient for warranted authority",
+      "observed": {
+        "id": "M8-2",
+        "total": 2,
+        "counterexamples": 1,
+        "witness": {
+          "R_a": true,
+          "R_b": true,
+          "addresses_demand_b_to_a": true,
+          "demand_is_justified": false
+        }
+      },
+      "result": "non_entailment_against_restricted_premises_only"
+    },
+    {
+      "id": "M8-3",
+      "premises": {
+        "capable_of_interaction_a": true,
+        "participates_a": false,
+        "rule_if_participates_then_obey": true
+      },
+      "free_boolean": "a_has_unconditional_duty",
+      "candidate_values": [
+        false,
+        true
+      ],
+      "query": "a_has_unconditional_duty",
+      "expected_countermodels": 1,
+      "scope": "Optional practice's internal conditional requirement alone cannot entail categorical obligation",
+      "observed": {
+        "id": "M8-3",
+        "total": 2,
+        "counterexamples": 1,
+        "witness": {
+          "capable_of_interaction_a": true,
+          "participates_a": false,
+          "rule_if_participates_then_obey": true,
+          "a_has_unconditional_duty": false
+        }
+      },
+      "result": "non_entailment_against_restricted_premises_only"
+    },
+    {
+      "id": "M8-4",
+      "premises": {
+        "R_a": true,
+        "R_b": true,
+        "recognition_of_general_duty_to_benefit_others": true,
+        "currently_specific_request_from_b": true
+      },
+      "free_boolean": "must_do_this_specific_act_now",
+      "candidate_values": [
+        false,
+        true
+      ],
+      "query": "must_do_this_specific_act_now",
+      "expected_countermodels": 1,
+      "scope": "General maxim of imperfect beneficence not an automatic right to compel exact act",
+      "observed": {
+        "id": "M8-4",
+        "total": 2,
+        "counterexamples": 1,
+        "witness": {
+          "R_a": true,
+          "R_b": true,
+          "recognition_of_general_duty_to_benefit_others": true,
+          "currently_specific_request_from_b": true,
+          "must_do_this_specific_act_now": false
+        }
+      },
+      "result": "non_entailment_against_restricted_premises_only"
+    }
+  ],
+  "source_register": [
+    {
+      "id": "AA429",
+      "url": "https://korpora.org/kant/aa04/429.html",
+      "access": "digital_AA_deutsch_not_original_A1_A2_D3",
+      "claim": "same rational ground of each other rational being, noted Postulat"
+    },
+    {
+      "id": "AA438",
+      "url": "https://korpora.org/kant/aa04/438.html",
+      "access": "digital_AA_deutsch",
+      "claim": "Denn, every subject and other's legislative standpoint"
+    },
+    {
+      "id": "AA448",
+      "url": "https://korpora.org/kant/aa04/448.html",
+      "access": "digital_AA_deutsch",
+      "claim": "freedom idea for all rational beings with wills"
+    },
+    {
+      "id": "AA450",
+      "url": "https://korpora.org/kant/aa04/450.html",
+      "access": "digital_AA_deutsch",
+      "claim": "Kant raises circle/why law binds"
+    },
+    {
+      "id": "AA453",
+      "url": "https://korpora.org/kant/aa04/453.html",
+      "access": "digital_AA_deutsch",
+      "claim": "Kant's affirmative two standpoint circle reply"
+    },
+    {
+      "id": "AA454",
+      "url": "https://korpora.org/kant/aa04/454.html",
+      "access": "digital_AA_deutsch",
+      "claim": "categorical ought as synthetic a priori"
+    },
+    {
+      "id": "SCHAAB2021",
+      "url": "https://www.cambridge.org/core/journals/journal-of-the-american-philosophical-association/article/kant-and-the-second-person/D2559F1CA5DE5F17842A477AD99B1983",
+      "access": "open_full_publisher_HTML_sections_1_to_5"
+    },
+    {
+      "id": "DEMAAGT2019",
+      "url": "https://link.springer.com/article/10.1007/s11098-018-1150-3",
+      "access": "open_full_publisher_HTML_sections_1_to_5"
+    },
+    {
+      "id": "DEMAAGT2018",
+      "url": "https://link.springer.com/article/10.1007/s10677-018-9925-3",
+      "access": "open_publisher_HTML_prior_round_refreshed_section_2"
+    },
+    {
+      "id": "DARWALL2006",
+      "url": "https://www.jstor.org/stable/j.ctv1bzfp0f",
+      "access": "not_full_read_directly; mediated_through_Schaab_and_de_Maagt"
+    }
+  ],
+  "verification": {
+    "performed": "in-memory Boolean witness enumeration and typed DAG / forbidden edge static check",
+    "formal_philosophical_proof": false,
+    "github_actions_ci_triggered": false,
+    "primary_print_A1_A2_visual": false
+  }
+}
