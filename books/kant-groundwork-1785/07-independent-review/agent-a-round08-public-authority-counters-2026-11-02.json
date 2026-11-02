@@ -138,8 +138,8 @@
       "INDIVIDUAL_AUTHORITY"
     ],
     [
-      "THIRD_PARTY_PROTECTED",
-      "INTERACTION_TO_UNIVERSAL_BRIDGE"
+      "INTERACTION_TO_UNIVERSAL_BRIDGE",
+      "THIRD_PARTY_PROTECTED"
     ]
   ],
   "forbidden_edges": [
@@ -351,6 +351,7 @@
     "performed": "in-memory Boolean witness enumeration and typed DAG / forbidden edge static check",
     "formal_philosophical_proof": false,
     "github_actions_ci_triggered": false,
-    "primary_print_A1_A2_visual": false
+    "primary_print_A1_A2_visual": false,
+    "inference_direction": "Foundational bridge -> third-person conclusion, never conclusion -> premise"
   }
 }
