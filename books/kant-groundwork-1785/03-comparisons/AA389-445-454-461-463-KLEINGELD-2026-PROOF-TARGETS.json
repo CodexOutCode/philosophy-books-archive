@@ -1,0 +1,184 @@
+{
+  "schema_version": "0.1",
+  "date": "2026-11-02",
+  "status": "AUTHOR_SIDE_NEW_SCHOLARSHIP_2026_REVIEW_GATES_NOT_PHILOSOPHY_PASS",
+  "sources": [
+    {
+      "id": "K389",
+      "at": "AA4:389.11-23",
+      "url": "https://korpora.org/kant/aa04/389.html",
+      "role": "analytic moral-recognition starting point"
+    },
+    {
+      "id": "K445",
+      "at": "AA4:445.01-15",
+      "url": "https://korpora.org/kant/aa04/445.html",
+      "role": "Part II analytic and proof not claimed there"
+    },
+    {
+      "id": "K454",
+      "at": "AA4:454.06-19",
+      "url": "https://korpora.org/kant/aa04/454.html",
+      "role": "freedom idea added to sensuously affected will roughly like categories to intuitions"
+    },
+    {
+      "id": "K461",
+      "at": "AA4:461.07-35",
+      "url": "https://korpora.org/kant/aa04/461.html",
+      "role": "practical conviction of CI validity from necessary freedom idea, theoretical explanation impossible"
+    },
+    {
+      "id": "K463",
+      "at": "AA4:463.21-33",
+      "url": "https://korpora.org/kant/aa04/463.html",
+      "role": "Kant calls result a Deduction, admits absolute necessity not comprehensible"
+    },
+    {
+      "id": "KLEINGELD2026",
+      "at": "Kant-Studien 117(2):166-195 June 4 2026",
+      "url": "https://philarchive.org/archive/KLETSS-3",
+      "role": "Prolegomena/Groundwork analytic-to-synthetic regression and phantasm problem",
+      "read_level": "PDF extracted text §§5.1-5.6 and comparison table read; requested screenshots pages 17,23,24 failed HTTP403, no visual claim"
+    },
+    {
+      "id": "ALLISON2011",
+      "at": "Oxford chapter 12",
+      "url": "https://academic.oup.com/book/9330/chapter-abstract/156114177",
+      "role": "deduction and explanatory limit comparison",
+      "read_level": "abstract only"
+    },
+    {
+      "id": "AGENTA52",
+      "at": "independent reviewer PR52",
+      "url": "https://github.com/Urizums/edit-Philosophy-book-adaptation/pull/52",
+      "role": "core normative gates REVISE"
+    }
+  ],
+  "gates": [
+    {
+      "id": "E1_INTENDED_DEDUCTION",
+      "question": "Is Kant's task nonphantasm practical validity from acknowledged moral law and a priori moral cognition (rather than pure nonmoral derivation)?",
+      "source_ids": [
+        "K389",
+        "K445",
+        "K454",
+        "K461",
+        "K463",
+        "KLEINGELD2026"
+      ],
+      "decision": "EXEGETICAL_COMPETITOR_NEEDS_REVIEW"
+    },
+    {
+      "id": "E2_PRACTICAL_PRIORITY",
+      "question": "Does intelligible/practical standpoint give a genuinely binding reason for finite sensuously affected agents?",
+      "source_ids": [
+        "K454",
+        "K461",
+        "K463",
+        "AGENTA52"
+      ],
+      "decision": "INDEPENDENT_REVISE"
+    },
+    {
+      "id": "E3_MORAL_NEUTRAL_SKEPTIC",
+      "question": "Can categorical obligation be derived without any moral-intuition starting point?",
+      "source_ids": [
+        "K389",
+        "K445",
+        "KLEINGELD2026"
+      ],
+      "decision": "STRONGER_EXTERNAL_CHALLENGE_NOT_AUTOMATIC_AUTHOR_INTENDED_TASK"
+    },
+    {
+      "id": "E4_THEORETICAL_MECHANISM",
+      "question": "Must we have causal understanding of freedom and how reason produces moral feeling?",
+      "source_ids": [
+        "K461",
+        "K463"
+      ],
+      "decision": "AUTHOR_EXPLICIT_LIMIT_NOT_PROOF_OF_E2_FAILURE"
+    },
+    {
+      "id": "E5_HUMANITY_CONTENT",
+      "question": "Can the general practical moral law yield each other's material end-status and duties?",
+      "source_ids": [
+        "K389",
+        "K454",
+        "K461",
+        "AGENTA52"
+      ],
+      "decision": "INDEPENDENT_REVISE_SEPARATE_BRIDGE"
+    }
+  ],
+  "argument_steps": [
+    {
+      "from": "K389",
+      "to": "K445",
+      "type": "regressive analysis of accepted moral concepts, truth proof yet needed"
+    },
+    {
+      "from": "K445",
+      "to": "K454",
+      "type": "synthetic conditional ought of sensuously affected will"
+    },
+    {
+      "from": "K454",
+      "to": "K461",
+      "type": "freedom assumption taken sufficient for practical conviction; contested"
+    },
+    {
+      "from": "K461",
+      "to": "K463",
+      "type": "practical sufficiency consistent with limits on theoretical explanation"
+    }
+  ],
+  "tests": [
+    {
+      "id": "T_SKEPTIC",
+      "gate_ids": [
+        "E2_PRACTICAL_PRIORITY",
+        "E3_MORAL_NEUTRAL_SKEPTIC"
+      ],
+      "case": "rational instrumental deliberator refuses moral law"
+    },
+    {
+      "id": "T_PRIORITY",
+      "gate_ids": [
+        "E2_PRACTICAL_PRIORITY"
+      ],
+      "case": "dual standpoints descriptive but why rational standpoint normatively higher?"
+    },
+    {
+      "id": "T_MECHANISM",
+      "gate_ids": [
+        "E4_THEORETICAL_MECHANISM",
+        "E2_PRACTICAL_PRIORITY"
+      ],
+      "case": "no theoretical mechanics does not logically refute normative argument"
+    },
+    {
+      "id": "T_PRIVATE_END",
+      "gate_ids": [
+        "E5_HUMANITY_CONTENT"
+      ],
+      "case": "other's freely chosen photography project vs my competing duty or freedom"
+    }
+  ],
+  "forbidden": [
+    "AA463_EXPLANATORY_LIMIT⇒AA461_DEDUCTION_RETRACTED",
+    "AA461_AUTHOR_PRACTICAL_SUFFICIENCY⇒INDEPENDENT_PASS",
+    "NO_MORAL_NEUTRAL_START⇒TEXT_EXEGESIS_FAILS",
+    "KLEINGELD2026_INTERPRETATION⇒ALL_PHILOSOPHICAL_OBJECTIONS_RESOLVED",
+    "AA454_COGNITION_ANALOGY⇒FREEDOM_THEORETICALLY_PROVED",
+    "HIGHER_ORDER_CI⇒ALL_SPECIFIC_DUTIES_IMMEDIATELY_PROVED"
+  ],
+  "review": {
+    "independent_agent_A": "REVISE",
+    "final_project_proof_passes": "0/7",
+    "agent_B_original_print_status": "pending_unverified",
+    "new_early_print_D3": 0,
+    "PR38": "Draft unmerged",
+    "github_actions_ci": "not_run"
+  },
+  "audit": "books/kant-groundwork-1785/05-audit/AA389-445-454-461-463-2026-KLEINGELD-PHANTASM-PRACTICAL-DEDUCTION-GATE.md"
+}
