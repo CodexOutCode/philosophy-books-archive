@@ -1,0 +1,677 @@
+{
+  "schema_version": "0.1",
+  "status": "D63_BOUNDED_PASS_CAP_OPEN_GLOBAL_PASS_METHOD_TOKEN",
+  "note": "18 nodes and 21 edges; author-side textual/exegetical graph, not added to master. Gate A faculty difference text-supported, Gate B noncircular actual exteriority OPEN, Gate C casewise method text-supported but no universal token algorithm. AA transcription not B original print, no CI or scholarly blind review.",
+  "nodes": [
+    {
+      "id": "S63-NOTE1",
+      "kind": "TEXT_ANCHOR",
+      "label": "B277 note1: Outer experience is immediate but Kant argues for it; inner determined temporal experience depends on it",
+      "version": "B1787 Acad III German transcription / author same-edition Preface amendment",
+      "anchors": [
+        "AA III023",
+        "AA III074–075",
+        "AA III191–193"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "T",
+      "rationale": "Faculty-receptivity status separate from existence claim. Not based on historical 1787 B print images, independent philosophy blind review absent.",
+      "source_refs": [
+        "KCPR-137"
+      ],
+      "revision_trigger": "D64 adversarial test material dependence versus actual present outer reality."
+    },
+    {
+      "id": "S63-STAR",
+      "kind": "TEXT_ANCHOR",
+      "label": "B277 star footnote: immediate outer things consciousness is not presupposed but proved; external imagination requires outer sense",
+      "version": "B1787 Acad III German transcription / author same-edition Preface amendment",
+      "anchors": [
+        "AA III023",
+        "AA III074–075",
+        "AA III191–193"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "T",
+      "rationale": "Faculty-receptivity status separate from existence claim. Not based on historical 1787 B print images, independent philosophy blind review absent.",
+      "source_refs": [
+        "KCPR-137"
+      ],
+      "revision_trigger": "D64 adversarial test material dependence versus actual present outer reality."
+    },
+    {
+      "id": "S63-FAC",
+      "kind": "TEXT_ANCHOR",
+      "label": "AA III074–075 receptive sensitivity and spontaneous cognition are different faculties",
+      "version": "B1787 Acad III German transcription / author same-edition Preface amendment",
+      "anchors": [
+        "AA III023",
+        "AA III074–075",
+        "AA III191–193"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "T",
+      "rationale": "Faculty-receptivity status separate from existence claim. Not based on historical 1787 B print images, independent philosophy blind review absent.",
+      "source_refs": [
+        "KCPR-139"
+      ],
+      "revision_trigger": "D64 adversarial test material dependence versus actual present outer reality."
+    },
+    {
+      "id": "S63-PREF",
+      "kind": "TEXT_ANCHOR",
+      "label": "Bxxxix–xli Preface distinguishes outer-sense actuality from imagination by dependence on determined inner experience",
+      "version": "B1787 Acad III German transcription / author same-edition Preface amendment",
+      "anchors": [
+        "AA III023",
+        "AA III074–075",
+        "AA III191–193"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "T",
+      "rationale": "Faculty-receptivity status separate from existence claim. Not based on historical 1787 B print images, independent philosophy blind review absent.",
+      "source_refs": [
+        "KCPR-138"
+      ],
+      "revision_trigger": "D64 adversarial test material dependence versus actual present outer reality."
+    },
+    {
+      "id": "S63-PREF-TOKEN",
+      "kind": "TEXT_ANCHOR",
+      "label": "B Preface individual external intuitions require distinct empirical truth tests",
+      "version": "B1787 Acad III German transcription / author same-edition Preface amendment",
+      "anchors": [
+        "AA III023",
+        "AA III074–075",
+        "AA III191–193"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "T",
+      "rationale": "Faculty-receptivity status separate from existence claim. Not based on historical 1787 B print images, independent philosophy blind review absent.",
+      "source_refs": [
+        "KCPR-138"
+      ],
+      "revision_trigger": "D64 adversarial test material dependence versus actual present outer reality."
+    },
+    {
+      "id": "S63-B279",
+      "kind": "TEXT_ANCHOR",
+      "label": "B279 note3 explicitly distinguishes general outer reality from token imagined outer objects",
+      "version": "B1787 Acad III German transcription / author same-edition Preface amendment",
+      "anchors": [
+        "AA III023",
+        "AA III074–075",
+        "AA III191–193"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "T",
+      "rationale": "Faculty-receptivity status separate from existence claim. Not based on historical 1787 B print images, independent philosophy blind review absent.",
+      "source_refs": [
+        "KCPR-132"
+      ],
+      "revision_trigger": "D64 adversarial test material dependence versus actual present outer reality."
+    },
+    {
+      "id": "G63-CAP",
+      "kind": "PREMISE",
+      "label": "A63-CAP ability/receptive faculty for outer intuition differs from spontaneous imagination",
+      "version": "B1787 Acad III German transcription / author same-edition Preface amendment",
+      "anchors": [
+        "AA III023",
+        "AA III074–075",
+        "AA III191–193"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "I",
+      "rationale": "Faculty-receptivity status separate from existence claim. Not based on historical 1787 B print images, independent philosophy blind review absent.",
+      "source_refs": [
+        "KCPR-137",
+        "KCPR-139"
+      ],
+      "revision_trigger": "D64 adversarial test material dependence versus actual present outer reality."
+    },
+    {
+      "id": "G63-T",
+      "kind": "PREMISE",
+      "label": "The specific antecedent of B275 is empirically determined inner existence T, not bare subjective I-think or outer image",
+      "version": "B1787 Acad III German transcription / author same-edition Preface amendment",
+      "anchors": [
+        "AA III023",
+        "AA III074–075",
+        "AA III191–193"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "I",
+      "rationale": "Faculty-receptivity status separate from existence claim. Not based on historical 1787 B print images, independent philosophy blind review absent.",
+      "source_refs": [
+        "KCPR-132",
+        "KCPR-130"
+      ],
+      "revision_trigger": "D64 adversarial test material dependence versus actual present outer reality."
+    },
+    {
+      "id": "G63-PERM",
+      "kind": "PREMISE",
+      "label": "For T, Kant requires an objectively permanent correlate not an inner fluctuating intuition",
+      "version": "B1787 Acad III German transcription / author same-edition Preface amendment",
+      "anchors": [
+        "AA III023",
+        "AA III074–075",
+        "AA III191–193"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "I",
+      "rationale": "Faculty-receptivity status separate from existence claim. Not based on historical 1787 B print images, independent philosophy blind review absent.",
+      "source_refs": [
+        "KCPR-138",
+        "KCPR-131"
+      ],
+      "revision_trigger": "D64 adversarial test material dependence versus actual present outer reality."
+    },
+    {
+      "id": "G63-E",
+      "kind": "PREMISE",
+      "label": "B63-GLOBAL conclusion: outer experience generally is actually real for a subject with T",
+      "version": "B1787 Acad III German transcription / author same-edition Preface amendment",
+      "anchors": [
+        "AA III023",
+        "AA III074–075",
+        "AA III191–193"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "I",
+      "rationale": "Faculty-receptivity status separate from existence claim. Not based on historical 1787 B print images, independent philosophy blind review absent.",
+      "source_refs": [
+        "KCPR-138",
+        "KCPR-132"
+      ],
+      "revision_trigger": "D64 adversarial test material dependence versus actual present outer reality."
+    },
+    {
+      "id": "G63-TOKEN",
+      "kind": "PREMISE",
+      "label": "C63-TOKEN: particular outer-appearing representation's reality is established only by empirical rules",
+      "version": "B1787 Acad III German transcription / author same-edition Preface amendment",
+      "anchors": [
+        "AA III023",
+        "AA III074–075",
+        "AA III191–193"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "I",
+      "rationale": "Faculty-receptivity status separate from existence claim. Not based on historical 1787 B print images, independent philosophy blind review absent.",
+      "source_refs": [
+        "KCPR-132",
+        "KCPR-138"
+      ],
+      "revision_trigger": "D64 adversarial test material dependence versus actual present outer reality."
+    },
+    {
+      "id": "Q63-TENT",
+      "kind": "OPEN_QUESTION",
+      "label": "How is empirically determined T certified to a skeptic without previously granting E?",
+      "version": "B1787 Acad III German transcription / author same-edition Preface amendment",
+      "anchors": [
+        "AA III023",
+        "AA III074–075",
+        "AA III191–193"
+      ],
+      "status": "open",
+      "evidence_type": "I",
+      "rationale": "Faculty-receptivity status separate from existence claim. Not based on historical 1787 B print images, independent philosophy blind review absent.",
+      "source_refs": [
+        "KCPR-132"
+      ],
+      "revision_trigger": "D64 adversarial test material dependence versus actual present outer reality."
+    },
+    {
+      "id": "Q63-INNER",
+      "kind": "OPEN_QUESTION",
+      "label": "Are all pure-inner empirical persistent candidates excluded independently?",
+      "version": "B1787 Acad III German transcription / author same-edition Preface amendment",
+      "anchors": [
+        "AA III023",
+        "AA III074–075",
+        "AA III191–193"
+      ],
+      "status": "open",
+      "evidence_type": "I",
+      "rationale": "Faculty-receptivity status separate from existence claim. Not based on historical 1787 B print images, independent philosophy blind review absent.",
+      "source_refs": [
+        "KCPR-131",
+        "KCPR-133"
+      ],
+      "revision_trigger": "D64 adversarial test material dependence versus actual present outer reality."
+    },
+    {
+      "id": "Q63-RECEPT",
+      "kind": "OPEN_QUESTION",
+      "label": "What justifies upgrading receptive faculty CAP to actual present outer reception rather than a mere disposition?",
+      "version": "B1787 Acad III German transcription / author same-edition Preface amendment",
+      "anchors": [
+        "AA III023",
+        "AA III074–075",
+        "AA III191–193"
+      ],
+      "status": "open",
+      "evidence_type": "I",
+      "rationale": "Faculty-receptivity status separate from existence claim. Not based on historical 1787 B print images, independent philosophy blind review absent.",
+      "source_refs": [
+        "KCPR-137",
+        "KCPR-138"
+      ],
+      "revision_trigger": "D64 adversarial test material dependence versus actual present outer reality."
+    },
+    {
+      "id": "Q63-CIRC",
+      "kind": "OPEN_QUESTION",
+      "label": "Is the description of outer sense as already related to actual things being improperly used as the argument's only premise?",
+      "version": "B1787 Acad III German transcription / author same-edition Preface amendment",
+      "anchors": [
+        "AA III023",
+        "AA III074–075",
+        "AA III191–193"
+      ],
+      "status": "open",
+      "evidence_type": "I",
+      "rationale": "Faculty-receptivity status separate from existence claim. Not based on historical 1787 B print images, independent philosophy blind review absent.",
+      "source_refs": [
+        "KCPR-138"
+      ],
+      "revision_trigger": "D64 adversarial test material dependence versus actual present outer reality."
+    },
+    {
+      "id": "M63-DREAM",
+      "kind": "COUNTEREXAMPLE",
+      "label": "Having a vivid outward image and sensory faculty need not entail the named outward object now exists",
+      "version": "B1787 Acad III German transcription / author same-edition Preface amendment",
+      "anchors": [
+        "AA III023",
+        "AA III074–075",
+        "AA III191–193"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "I",
+      "rationale": "Faculty-receptivity status separate from existence claim. Not based on historical 1787 B print images, independent philosophy blind review absent.",
+      "source_refs": [
+        "KCPR-132"
+      ],
+      "revision_trigger": "D64 adversarial test material dependence versus actual present outer reality."
+    },
+    {
+      "id": "M63-CAP",
+      "kind": "COUNTEREXAMPLE",
+      "label": "A faculty's availability by itself need not entail its current activation by a real object",
+      "version": "B1787 Acad III German transcription / author same-edition Preface amendment",
+      "anchors": [
+        "AA III023",
+        "AA III074–075",
+        "AA III191–193"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "I",
+      "rationale": "Faculty-receptivity status separate from existence claim. Not based on historical 1787 B print images, independent philosophy blind review absent.",
+      "source_refs": [
+        "KCPR-137"
+      ],
+      "revision_trigger": "D64 adversarial test material dependence versus actual present outer reality."
+    },
+    {
+      "id": "I63-HEID",
+      "kind": "INTERPRETATION",
+      "label": "Heidemann's material-dependence strategy reads B as reliance of inner on real outer sensory content rather than only immediacy",
+      "version": "B1787 Acad III German transcription / author same-edition Preface amendment",
+      "anchors": [
+        "AA III023",
+        "AA III074–075",
+        "AA III191–193"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "I",
+      "rationale": "Faculty-receptivity status separate from existence claim. Not based on historical 1787 B print images, independent philosophy blind review absent.",
+      "source_refs": [
+        "KCPR-108",
+        "KCPR-140"
+      ],
+      "revision_trigger": "D64 adversarial test material dependence versus actual present outer reality."
+    }
+  ],
+  "edges": [
+    {
+      "id": "I-D63-E01",
+      "from": "S63-NOTE1",
+      "to": "G63-T",
+      "relation": "SUPPORTS",
+      "status": "open",
+      "version_scope": "B1787 published main text and same-B Preface author amendment",
+      "anchor": "AA III023/074–075/191–193",
+      "warrant": "Kant's theorem starts from determined inner experience and attempts reversal of the skeptic's priority",
+      "alternatives": [
+        "Treating faculty difference as actuality proof",
+        "Presupposing target outer things within T's entitlement",
+        "Mistaking token image for real empirical external referent"
+      ],
+      "revision_trigger": "D64 discriminate past material source and present actuality."
+    },
+    {
+      "id": "I-D63-E02",
+      "from": "S63-STAR",
+      "to": "G63-CAP",
+      "relation": "ANCHORED_IN",
+      "status": "open",
+      "version_scope": "B1787 published main text and same-B Preface author amendment",
+      "anchor": "AA III023/074–075/191–193",
+      "warrant": "External imaginative presentation requires outer sense capacity distinct from spontaneous imagination",
+      "alternatives": [
+        "Treating faculty difference as actuality proof",
+        "Presupposing target outer things within T's entitlement",
+        "Mistaking token image for real empirical external referent"
+      ],
+      "revision_trigger": "D64 discriminate past material source and present actuality."
+    },
+    {
+      "id": "I-D63-E03",
+      "from": "S63-STAR",
+      "to": "Q63-CIRC",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B1787 published main text and same-B Preface author amendment",
+      "anchor": "AA III023/074–075/191–193",
+      "warrant": "Immediate existence consciousness is expressly not to be taken as already proven",
+      "alternatives": [
+        "Treating faculty difference as actuality proof",
+        "Presupposing target outer things within T's entitlement",
+        "Mistaking token image for real empirical external referent"
+      ],
+      "revision_trigger": "D64 discriminate past material source and present actuality."
+    },
+    {
+      "id": "I-D63-E04",
+      "from": "S63-FAC",
+      "to": "G63-CAP",
+      "relation": "SUPPORTS",
+      "status": "open",
+      "version_scope": "B1787 published main text and same-B Preface author amendment",
+      "anchor": "AA III023/074–075/191–193",
+      "warrant": "Passive reception and spontaneity perform different epistemic functions",
+      "alternatives": [
+        "Treating faculty difference as actuality proof",
+        "Presupposing target outer things within T's entitlement",
+        "Mistaking token image for real empirical external referent"
+      ],
+      "revision_trigger": "D64 discriminate past material source and present actuality."
+    },
+    {
+      "id": "I-D63-E05",
+      "from": "S63-PREF",
+      "to": "G63-E",
+      "relation": "SUPPORTS",
+      "status": "open",
+      "version_scope": "B1787 published main text and same-B Preface author amendment",
+      "anchor": "AA III023/074–075/191–193",
+      "warrant": "Kant relates actual outer sense to empirical inner-time dependence",
+      "alternatives": [
+        "Treating faculty difference as actuality proof",
+        "Presupposing target outer things within T's entitlement",
+        "Mistaking token image for real empirical external referent"
+      ],
+      "revision_trigger": "D64 discriminate past material source and present actuality."
+    },
+    {
+      "id": "I-D63-E06",
+      "from": "S63-PREF-TOKEN",
+      "to": "G63-TOKEN",
+      "relation": "ANCHORED_IN",
+      "status": "open",
+      "version_scope": "B1787 published main text and same-B Preface author amendment",
+      "anchor": "AA III023/074–075/191–193",
+      "warrant": "Casewise experiential reality tests explicitly required",
+      "alternatives": [
+        "Treating faculty difference as actuality proof",
+        "Presupposing target outer things within T's entitlement",
+        "Mistaking token image for real empirical external referent"
+      ],
+      "revision_trigger": "D64 discriminate past material source and present actuality."
+    },
+    {
+      "id": "I-D63-E07",
+      "from": "S63-B279",
+      "to": "G63-TOKEN",
+      "relation": "SUPPORTS",
+      "status": "open",
+      "version_scope": "B1787 published main text and same-B Preface author amendment",
+      "anchor": "AA III023/074–075/191–193",
+      "warrant": "Global E does not universally imply every image token exists",
+      "alternatives": [
+        "Treating faculty difference as actuality proof",
+        "Presupposing target outer things within T's entitlement",
+        "Mistaking token image for real empirical external referent"
+      ],
+      "revision_trigger": "D64 discriminate past material source and present actuality."
+    },
+    {
+      "id": "I-D63-E08",
+      "from": "G63-CAP",
+      "to": "Q63-RECEPT",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B1787 published main text and same-B Preface author amendment",
+      "anchor": "AA III023/074–075/191–193",
+      "warrant": "Capability distinction alone does not show a currently active and veridical outer sense",
+      "alternatives": [
+        "Treating faculty difference as actuality proof",
+        "Presupposing target outer things within T's entitlement",
+        "Mistaking token image for real empirical external referent"
+      ],
+      "revision_trigger": "D64 discriminate past material source and present actuality."
+    },
+    {
+      "id": "I-D63-E09",
+      "from": "G63-T",
+      "to": "Q63-TENT",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B1787 published main text and same-B Preface author amendment",
+      "anchor": "AA III023/074–075/191–193",
+      "warrant": "T is stronger than mere I-think and requires independent entitlement",
+      "alternatives": [
+        "Treating faculty difference as actuality proof",
+        "Presupposing target outer things within T's entitlement",
+        "Mistaking token image for real empirical external referent"
+      ],
+      "revision_trigger": "D64 discriminate past material source and present actuality."
+    },
+    {
+      "id": "I-D63-E10",
+      "from": "G63-PERM",
+      "to": "Q63-INNER",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B1787 published main text and same-B Preface author amendment",
+      "anchor": "AA III023/074–075/191–193",
+      "warrant": "Inner representations lack unargued persistence but autonomous clock challenges require exhaustiveness",
+      "alternatives": [
+        "Treating faculty difference as actuality proof",
+        "Presupposing target outer things within T's entitlement",
+        "Mistaking token image for real empirical external referent"
+      ],
+      "revision_trigger": "D64 discriminate past material source and present actuality."
+    },
+    {
+      "id": "I-D63-E11",
+      "from": "G63-T",
+      "to": "G63-E",
+      "relation": "DEPENDS_ON",
+      "status": "open",
+      "version_scope": "B1787 published main text and same-B Preface author amendment",
+      "anchor": "AA III023/074–075/191–193",
+      "warrant": "T entails E only if noncircularly validated time-to-outer relation holds",
+      "alternatives": [
+        "Treating faculty difference as actuality proof",
+        "Presupposing target outer things within T's entitlement",
+        "Mistaking token image for real empirical external referent"
+      ],
+      "revision_trigger": "D64 discriminate past material source and present actuality."
+    },
+    {
+      "id": "I-D63-E12",
+      "from": "G63-PERM",
+      "to": "G63-E",
+      "relation": "SUPPORTS",
+      "status": "open",
+      "version_scope": "B1787 published main text and same-B Preface author amendment",
+      "anchor": "AA III023/074–075/191–193",
+      "warrant": "Persistent distinct correlate is positive Kantian bridge for outer experience general",
+      "alternatives": [
+        "Treating faculty difference as actuality proof",
+        "Presupposing target outer things within T's entitlement",
+        "Mistaking token image for real empirical external referent"
+      ],
+      "revision_trigger": "D64 discriminate past material source and present actuality."
+    },
+    {
+      "id": "I-D63-E13",
+      "from": "Q63-RECEPT",
+      "to": "G63-E",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B1787 published main text and same-B Preface author amendment",
+      "anchor": "AA III023/074–075/191–193",
+      "warrant": "Receiving faculty cannot be treated as empirically actual exteriority by semantic fiat",
+      "alternatives": [
+        "Treating faculty difference as actuality proof",
+        "Presupposing target outer things within T's entitlement",
+        "Mistaking token image for real empirical external referent"
+      ],
+      "revision_trigger": "D64 discriminate past material source and present actuality."
+    },
+    {
+      "id": "I-D63-E14",
+      "from": "Q63-TENT",
+      "to": "G63-E",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B1787 published main text and same-B Preface author amendment",
+      "anchor": "AA III023/074–075/191–193",
+      "warrant": "Unlicensed stronger T undermines an unconditioned inference from only I-think",
+      "alternatives": [
+        "Treating faculty difference as actuality proof",
+        "Presupposing target outer things within T's entitlement",
+        "Mistaking token image for real empirical external referent"
+      ],
+      "revision_trigger": "D64 discriminate past material source and present actuality."
+    },
+    {
+      "id": "I-D63-E15",
+      "from": "Q63-INNER",
+      "to": "G63-E",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B1787 published main text and same-B Preface author amendment",
+      "anchor": "AA III023/074–075/191–193",
+      "warrant": "Internal clock exclusion is part of the E proof burden",
+      "alternatives": [
+        "Treating faculty difference as actuality proof",
+        "Presupposing target outer things within T's entitlement",
+        "Mistaking token image for real empirical external referent"
+      ],
+      "revision_trigger": "D64 discriminate past material source and present actuality."
+    },
+    {
+      "id": "I-D63-E16",
+      "from": "Q63-CIRC",
+      "to": "G63-E",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B1787 published main text and same-B Preface author amendment",
+      "anchor": "AA III023/074–075/191–193",
+      "warrant": "If E in premise is sole basis E in conclusion this is circular",
+      "alternatives": [
+        "Treating faculty difference as actuality proof",
+        "Presupposing target outer things within T's entitlement",
+        "Mistaking token image for real empirical external referent"
+      ],
+      "revision_trigger": "D64 discriminate past material source and present actuality."
+    },
+    {
+      "id": "I-D63-E17",
+      "from": "G63-E",
+      "to": "G63-TOKEN",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B1787 published main text and same-B Preface author amendment",
+      "anchor": "AA III023/074–075/191–193",
+      "warrant": "General existence of outer experience does not settle token hallucination",
+      "alternatives": [
+        "Treating faculty difference as actuality proof",
+        "Presupposing target outer things within T's entitlement",
+        "Mistaking token image for real empirical external referent"
+      ],
+      "revision_trigger": "D64 discriminate past material source and present actuality."
+    },
+    {
+      "id": "I-D63-E18",
+      "from": "M63-DREAM",
+      "to": "G63-TOKEN",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B1787 published main text and same-B Preface author amendment",
+      "anchor": "AA III023/074–075/191–193",
+      "warrant": "Dreaming a named object does not make token veridical even if outer experiences generally exist",
+      "alternatives": [
+        "Treating faculty difference as actuality proof",
+        "Presupposing target outer things within T's entitlement",
+        "Mistaking token image for real empirical external referent"
+      ],
+      "revision_trigger": "D64 discriminate past material source and present actuality."
+    },
+    {
+      "id": "I-D63-E19",
+      "from": "M63-CAP",
+      "to": "G63-CAP",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B1787 published main text and same-B Preface author amendment",
+      "anchor": "AA III023/074–075/191–193",
+      "warrant": "Ability may remain available in absence of presently actual external sensory input",
+      "alternatives": [
+        "Treating faculty difference as actuality proof",
+        "Presupposing target outer things within T's entitlement",
+        "Mistaking token image for real empirical external referent"
+      ],
+      "revision_trigger": "D64 discriminate past material source and present actuality."
+    },
+    {
+      "id": "I-D63-E20",
+      "from": "I63-HEID",
+      "to": "G63-PERM",
+      "relation": "INTERPRETS",
+      "status": "open",
+      "version_scope": "B1787 published main text and same-B Preface author amendment",
+      "anchor": "AA III023/074–075/191–193",
+      "warrant": "Material dependence may offer stronger than a merely definitional explanatory route",
+      "alternatives": [
+        "Treating faculty difference as actuality proof",
+        "Presupposing target outer things within T's entitlement",
+        "Mistaking token image for real empirical external referent"
+      ],
+      "revision_trigger": "D64 discriminate past material source and present actuality."
+    },
+    {
+      "id": "I-D63-E21",
+      "from": "I63-HEID",
+      "to": "Q63-CIRC",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B1787 published main text and same-B Preface author amendment",
+      "anchor": "AA III023/074–075/191–193",
+      "warrant": "Scholarly interpretation not independent review or a token actual proof",
+      "alternatives": [
+        "Treating faculty difference as actuality proof",
+        "Presupposing target outer things within T's entitlement",
+        "Mistaking token image for real empirical external referent"
+      ],
+      "revision_trigger": "D64 discriminate past material source and present actuality."
+    }
+  ]
+}
