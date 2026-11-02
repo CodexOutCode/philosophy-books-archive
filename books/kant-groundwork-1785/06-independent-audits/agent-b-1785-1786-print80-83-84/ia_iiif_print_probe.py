@@ -5,7 +5,9 @@ Examples:
   python ia_iiif_print_probe.py --self-test
   python ia_iiif_print_probe.py --item grundlegungzurm01kantgoog --inspect
   python ia_iiif_print_probe.py --item grundlegungzurm00vorlgoog --indices 90 91 92 --download
+  python ia_iiif_print_probe.py --item grundlegungzurm01kantgoog --anchor-index 30 --anchor-print-page 25 --printed-pages 80 83 84 --download
 The --indices are ZERO-BASED CANVAS SEQUENCE INDICES, NOT PRINTED PAGE NUMBERS.
+The example anchor is illustrative only; verify any anchor against original print pixels.
 """
 import argparse
 import hashlib
@@ -34,11 +36,28 @@ def get(url, limit):
     return blob
 
 
-def read_manifest(item, preferred="3"):
+def read_manifest(item, preferred="auto"):
+    """Fetch v3 first, then v2 if needed. Exact attempted URLs appear in failures.
+
+    A successful manifest must contain Canvas objects. Merely returning HTTP 200
+    or a JSON error document does not qualify as obtaining book images.
+    """
     if item not in KNOWN_ITEMS:
         raise ValueError("Unknown item; review physical source identity first")
-    url = f"https://iiif.archive.org/iiif/{preferred}/{item}/manifest.json" if preferred == "3" else f"https://iiif.archive.org/iiif/{item}/manifest.json"
-    return url, json.loads(get(url, LIMIT_JSON))
+    versions = ("3", "2") if preferred == "auto" else (preferred,)
+    failures = []
+    for version in versions:
+        url = (f"https://iiif.archive.org/iiif/3/{item}/manifest.json"
+               if version == "3" else
+               f"https://iiif.archive.org/iiif/{item}/manifest.json")
+        try:
+            manifest = json.loads(get(url, LIMIT_JSON))
+            if not isinstance(manifest, dict) or not all_canvases(manifest):
+                raise ValueError("Valid JSON but no IIIF Canvas objects")
+            return url, manifest
+        except (OSError, ValueError, KeyError, TypeError) as exc:
+            failures.append(f"{url}: {type(exc).__name__}: {exc}")
+    raise RuntimeError("IIIF manifest attempts failed: " + " | ".join(failures))
 
 
 def all_canvases(m):
@@ -90,11 +109,22 @@ def check_image(blob):
     raise ValueError("Not JPEG or PNG")
 
 
-def probe(item, indices, target, download=False, api="3"):
+def probe(item, indices, target, download=False, api="auto",
+          anchor_index=None, anchor_print_page=None, printed_pages=None):
     """Always persist a result, including if DNS/manifest fails."""
     target.mkdir(parents=True, exist_ok=True)
+    if printed_pages is not None and (anchor_index is None or anchor_print_page is None):
+        raise ValueError("Printed page requests require a manually inspected anchor")
+    if printed_pages is not None and indices is not None:
+        raise ValueError("Use either --indices or --printed-pages with an anchor")
     report = {"item": item, "edition_catalog_year": KNOWN_ITEMS[item],
               "requested_canvas_indices_zero_based": indices,
+              "requested_print_pages_UNVERIFIED": printed_pages,
+              "manual_anchor_UNVERIFIED_BY_TOOL": (
+                  {"canvas_index_zero_based": anchor_index,
+                   "printed_page_number": anchor_print_page,
+                   "must_be_verified_from_original_pixels": True}
+                  if printed_pages is not None else None),
               "item_physical_identity_confirmed_from_page_pixels": False,
               "D3_verified": False, "human_page_and_glyph_check": False,
               "pages": [], "status": "BLOCKED"}
@@ -103,13 +133,21 @@ def probe(item, indices, target, download=False, api="3"):
         report["manifest_url"] = manifest_url
         canvases = all_canvases(manifest)
         report["total_canvases"] = len(canvases)
-        selected = range(len(canvases)) if indices is None else indices
-        for index in selected:
+        if printed_pages is not None:
+            selected = [anchor_index + page - anchor_print_page for page in printed_pages]
+        else:
+            selected = range(len(canvases)) if indices is None else indices
+        for position, index in enumerate(selected):
             if index < 0 or index >= len(canvases):
                 report["pages"].append({"index": index, "status": "BLOCKED_INDEX_OUT_OF_RANGE"})
                 continue
             canvas = canvases[index]
             entry = {"index": index,
+                     "inferred_print_page_UNVERIFIED": (
+                         printed_pages[position] if printed_pages is not None else None),
+                     "mapping_status": (
+                         "ANCHOR_OFFSET_ASSUMPTION_NOT_IMAGE_VERIFIED"
+                         if printed_pages is not None else "CANVAS_INDEX_ONLY"),
                      "canvas_id": canvas.get("id", canvas.get("@id")),
                      "canvas_label": canvas.get("label"),
                      "printed_page_number_visually_confirmed": False,
@@ -166,6 +204,48 @@ class Tests(unittest.TestCase):
     def test_bad_item(self):
         with self.assertRaises(ValueError):
             read_manifest("NOT_REAL")
+    def test_automatic_v3_to_v2_fallback(self):
+        from unittest.mock import patch
+        sample = {"sequences": [{"canvases": [{"@id": "https://example.org/c/1"}]}]}
+        with patch(__name__ + ".get", side_effect=[OSError("v3 blocked"),
+                                                   json.dumps(sample).encode()]) as mock:
+            url, record = read_manifest("grundlegungzurm01kantgoog", "auto")
+        self.assertIn("/iiif/grundlegungzurm01kantgoog/manifest.json", url)
+        self.assertEqual(len(all_canvases(record)), 1)
+        self.assertEqual(mock.call_count, 2)
+
+    def test_reject_empty_manifest_then_v2(self):
+        from unittest.mock import patch
+        sample = {"sequences": [{"canvases": [{"@id": "https://example.org/c/1"}]}]}
+        with patch(__name__ + ".get", side_effect=[b"{}", json.dumps(sample).encode()]):
+            url, _ = read_manifest("grundlegungzurm01kantgoog", "auto")
+        self.assertNotIn("/iiif/3/", url)
+
+    def test_both_manifest_protocol_failures_reported(self):
+        from unittest.mock import patch
+        with patch(__name__ + ".get", side_effect=OSError("network blocked")):
+            with self.assertRaisesRegex(RuntimeError, "iiif/3/.*iiif/grundlegung"):
+                read_manifest("grundlegungzurm01kantgoog", "auto")
+
+    def test_anchor_page_mapping_remains_unverified(self):
+        from unittest.mock import patch
+        canvases = [{"@id": f"https://example.org/c/{n}",
+                     "images": [{"resource": {"@id": f"https://example.org/i/{n}.jpg"}}]}
+                    for n in range(85)]
+        with tempfile.TemporaryDirectory() as td:
+            with patch(__name__ + ".read_manifest", return_value=("https://example.org/manifest", {"sequences": [{"canvases": canvases}]})):
+                result = probe("grundlegungzurm01kantgoog", None, Path(td),
+                               anchor_index=10, anchor_print_page=25,
+                               printed_pages=[80, 83, 84])
+        self.assertEqual([x["index"] for x in result["pages"]], [65, 68, 69])
+        self.assertTrue(all(x["D3_verified"] is False for x in result["pages"]))
+        self.assertTrue(all(x["mapping_status"].startswith("ANCHOR_OFFSET") for x in result["pages"]))
+
+    def test_printed_page_without_anchor_rejected(self):
+        with tempfile.TemporaryDirectory() as td:
+            with self.assertRaisesRegex(ValueError, "manually inspected anchor"):
+                probe("grundlegungzurm01kantgoog", None, Path(td), printed_pages=[80])
+
     def test_offline_manifest_failure_creates_json(self):
         from unittest.mock import patch
         with tempfile.TemporaryDirectory() as td:
@@ -179,18 +259,30 @@ def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--self-test", action="store_true")
     p.add_argument("--item", choices=list(KNOWN_ITEMS), default="grundlegungzurm01kantgoog")
-    p.add_argument("--indices", type=int, nargs="*", default=None)
+    p.add_argument("--indices", type=int, nargs="*", default=None,
+                   help="zero-based Canvas indices; not original print page numbers")
+    p.add_argument("--anchor-index", type=int, default=None,
+                   help="visually verified zero-based canvas index on an anchor print page")
+    p.add_argument("--anchor-print-page", type=int, default=None,
+                   help="printed page number visibly read on the anchor image")
+    p.add_argument("--printed-pages", type=int, nargs="+", default=None,
+                   help="candidate printed pages; NEEDS both manually inspected anchor flags")
     p.add_argument("--inspect", action="store_true", help="Manifest only, no image download")
     p.add_argument("--download", action="store_true")
-    p.add_argument("--api", choices=["2", "3"], default="3")
+    p.add_argument("--api", choices=["auto", "2", "3"], default="auto")
     p.add_argument("--out", type=Path, default=Path("./ia-facsimile"))
     a = p.parse_args()
     if a.self_test:
         suite = unittest.defaultTestLoader.loadTestsFromTestCase(Tests)
         return 0 if unittest.TextTestRunner(verbosity=2).run(suite).wasSuccessful() else 1
-    if a.indices is None and a.download:
-        p.error("Use --indices with --download to avoid accidentally requesting a whole book")
-    out = probe(a.item, a.indices, a.out, a.download, a.api)
+    if a.download and a.indices is None and a.printed_pages is None:
+        p.error("Use --indices or anchored --printed-pages with --download; never download whole book")
+    if a.printed_pages is not None and (a.anchor_index is None or a.anchor_print_page is None):
+        p.error("--printed-pages requires BOTH --anchor-index and --anchor-print-page")
+    if a.indices is not None and a.printed_pages is not None:
+        p.error("Cannot combine --indices and --printed-pages")
+    out = probe(a.item, a.indices, a.out, a.download, a.api,
+                a.anchor_index, a.anchor_print_page, a.printed_pages)
     print(json.dumps({k: v for k, v in out.items() if k != "pages"}, ensure_ascii=False, indent=2))
     print("Image URLs/canvas indices are not human verification of printed pages. D3: NO")
     return 0 if out["status"] == "MANIFEST_PARSED_NO_D3" else 2
