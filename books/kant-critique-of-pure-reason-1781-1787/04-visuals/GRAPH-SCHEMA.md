@@ -274,3 +274,10 @@ D53 256节点/330边，D54新增9节点/12边→**265节点/342边**。S-D54-01�
 - 独立图`d64-material-dependence-time-indexed-proof-map.json` 20节点23边，非D8主图合并版本，也未渲染为图片。将过去真实外感官输入t0、现在复现的表象内容t1、外感官接受能力、现在实际外部输入、一般外部经验E、具体token x 分不同节点。
 - B279注3在文字上证明**历史输入可能与当下梦象并存而当前对应token不存在**；图中QUALIFIES表示限制推论效力，不是已证明当下没有任何真实外物。
 - Heidemann的FINITE/DISCURSIVE→SENSORY-GIVEN作为认真实读的第二条正面路径，不能仅靠PAST→NOW反例抹掉；从一般感性给予到特别空间外感官真实输入需D65继续审查。AA级原典非1787原印图，作者侧图谱非学者盲审。
+
+
+## D65｜终点证明门与主代理审稿用途
+
+- `d65-sensible-givenness-outer-reality-gates.json` 独立作者侧局部图20节点24边，非D8主图更新、**未视觉渲染**；主代理应使用`MASTER-REVIEW-D65.md`的源级审查。
+- G65-GIVEN（一般感性给予）、G65-SPATIAL（空间对象的外感官条件）、G65-MATERIAL-SPECIAL（内在客观T特别需要外材）、G65-ACTUAL（真实外在经验一般）、G65-TOKEN（具体外物实在）的每条关系带源ID。**“B74感觉预设对象实际在场”不直接等价于“每个自报似外物表象都真实对应某个目前存在空间token”**。
+- QUALIFIES/DEPENDS_ON是缺口或需要条件的作者侧标记，不能误认已执行独立形式证明；旧梦材料反例也不否定真实外在经验一般的康德论证。图谱及主代理接力标记`MASTER_REVIEW_REQUIRED`，不无限扩展D66，禁Actions/CI。
