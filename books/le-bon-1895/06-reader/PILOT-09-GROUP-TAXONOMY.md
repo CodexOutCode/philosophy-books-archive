@@ -1,6 +1,6 @@
-# A｜统一精读读本·第十节：群体能够被分成几类？匿名、教派、职业与阶级
+# 第三卷第一章｜群体能够被分成几类？匿名、教派、职业与阶级
 
-> **第十轮新稿（2026-11-02）**，正式进入**第三卷第一章《群体的分类》**，承接[第二卷第四章信念与意见](PILOT-08-FIXED-MOBILE-BELIEFS.md)。这是一篇**可连续阅读的中文批评性解说**，不是把既有N10批注换个标题，也不是原著的整章逐句翻译；逐句核对沿用冻结[N10分类、匿名和范围13句](../02-annotations/sentence-samples/N10-classification-reading.md)、[N11法律/心理命名](../02-annotations/sentence-samples/N11-responsibility-reading.md)、[N12陪审构成与解释竞争](../02-annotations/sentence-samples/N12-jury-evidence-reading.md)和[《乌合之众》1895法语电子转录](https://www.gutenberg.org/files/24007/24007-h/24007-h.htm)。原书分类表B3C1-T01已单独保存，**本篇复用，不重建、不断言历史表格缺失**。
+> 本章正式进入**第三卷第一章《群体的分类》**，承接[第二卷第四章信念与意见](PILOT-08-FIXED-MOBILE-BELIEFS.md)。这是一篇**可连续阅读的中文批评性解说**，不是把既有N10批注换个标题，也不是原著的整章逐句翻译；逐句核对沿用冻结[N10分类、匿名和范围13句](../02-annotations/sentence-samples/N10-classification-reading.md)、[N11法律/心理命名](../02-annotations/sentence-samples/N11-responsibility-reading.md)、[N12陪审构成与解释竞争](../02-annotations/sentence-samples/N12-jury-evidence-reading.md)和[《乌合之众》1895法语电子转录](https://www.gutenberg.org/files/24007/24007-h/24007-h.htm)。原书分类表B3C1-T01已单独保存，**本篇复用，不重建、不断言历史表格缺失**。
 
 ## 一张整齐的表，是否真的意味着对象都能整齐分开？
 
