@@ -93,20 +93,31 @@ def image_ref(canvas):
         resource = resource[0] if resource else {}
     if not isinstance(resource, dict):
         return None
-    service = resource.get("service", [])
-    if isinstance(service, dict):
-        service = [service]
-    if service and isinstance(service[0], dict):
-        root = service[0].get("@id", service[0].get("id"))
-        if root and urlparse(root).scheme == "https":
-            return root.rstrip("/") + "/full/!2400,2400/0/default.jpg", "IIIF_IMAGE_SERVICE_ADVERTISED"
+    # Prefer the resource URL actually declared in the Canvas annotation.
+    # Older code always synthesized a resized Image Service URL first, which
+    # could fail even if this direct image was fetchable.
     root = resource.get("@id", resource.get("id"))
     if root and urlparse(root).scheme == "https":
         return root, "ANNOTATION_IMAGE_URL_ADVERTISED"
+    service = resource.get("service", [])
+    if isinstance(service, dict):
+        service = [service]
+    for entry in service:
+        if not isinstance(entry, dict):
+            continue
+        root = entry.get("@id", entry.get("id"))
+        if root and urlparse(root).scheme == "https":
+            context = str(entry.get("@context", ""))
+            kind = str(entry.get("type", entry.get("@type", "")))
+            suffix = ("/full/max/0/default.jpg" if "ImageService3" in kind
+                      or "image/3" in context else "/full/!2400,2400/0/default.jpg")
+            return root.rstrip("/") + suffix, "IIIF_IMAGE_SERVICE_DERIVED_FROM_ADVERTISED_URL"
     return None
 
 
 def ensure_image(raw):
+    if len(raw) < 16:
+        raise ValueError("Too short to be a readable image response")
     if raw.startswith(b"\xff\xd8\xff"):
         return ".jpg"
     if raw.startswith(b"\x89PNG\r\n\x1a\n"):
@@ -115,9 +126,26 @@ def ensure_image(raw):
 
 
 def run(manifest_url, range_label, first_page, pages, outdir, download=False):
-    manifest = fetch_json(manifest_url)
-    selected = indexed_targets(manifest, range_label, first_page, pages)
     outdir.mkdir(parents=True, exist_ok=True)
+    try:
+        manifest = fetch_json(manifest_url)
+        selected = indexed_targets(manifest, range_label, first_page, pages)
+    except Exception as exc:
+        # Fail closed but write the failure report, even if DNS or Manifest fails.
+        evidence = {
+            "manifest_url": manifest_url,
+            "range_label": range_label,
+            "requested_pages": pages,
+            "items": [],
+            "status": "BLOCKED_MANIFEST_OR_PAGE_MAPPING",
+            "error": f"{type(exc).__name__}: {exc}",
+            "global_grade": "NOT_D3_UNTIL_HUMAN_VISUAL_VERIFICATION",
+            "human_visual_checked": False,
+            "D3_verified": False,
+        }
+        (outdir / "probe.json").write_text(
+            json.dumps(evidence, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+        return evidence
     rows = []
     for item in selected:
         canvas = locate_canvas(manifest, item["canvas_url"])
@@ -188,6 +216,30 @@ class OfflineTests(unittest.TestCase):
     def test_non_https_rejected(self):
         with self.assertRaises(ValueError):
             fetch_bytes("file:///etc/passwd")
+
+    def test_direct_resource_preferred(self):
+        c = {"images": [{"resource": {
+            "@id": "https://example.edu/direct/26.jpg",
+            "service": {"@id": "https://example.edu/iiif/26"}}}]}
+        self.assertEqual(image_ref(c), (
+            "https://example.edu/direct/26.jpg", "ANNOTATION_IMAGE_URL_ADVERTISED"))
+
+    def test_image_service3_supported(self):
+        c = {"items": [{"items": [{"body": {
+            "service": [{"id": "https://example.edu/iiif/26", "type": "ImageService3"}]
+        }}]}]}
+        self.assertEqual(image_ref(c)[0], "https://example.edu/iiif/26/full/max/0/default.jpg")
+
+    def test_manifest_network_failure_is_recorded(self):
+        import tempfile
+        from pathlib import Path
+        from unittest.mock import patch
+        with tempfile.TemporaryDirectory() as tmp:
+            with patch(__name__ + ".fetch_json", side_effect=OSError("DNS failure")):
+                result = run("https://example.edu/manifest", "Zweyter", 25,
+                             [80], Path(tmp))
+            self.assertEqual(result["status"], "BLOCKED_MANIFEST_OR_PAGE_MAPPING")
+            self.assertFalse(json.loads((Path(tmp) / "probe.json").read_text())["D3_verified"])
 
 
 def main():
