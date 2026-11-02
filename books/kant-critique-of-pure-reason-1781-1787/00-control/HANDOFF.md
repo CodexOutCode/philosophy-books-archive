@@ -819,3 +819,12 @@ D31 两份 ledger 的 R31 裸编号会碰撞；跨文件必须引用路径#ID，
 - **不得把Heidemann稻草人化**：Heidemann 2023 Topoi OA全文4–5节除了外感官材料的原始/最终来源，还用有限、话语性人类认知说明概念只能抽象一般，而感性需要被给予具体直观。其结尾仍承认不能给无可置疑的终极反怀疑论，怀疑者可挑战感官能力现实性；作者将举证负担转给声称能超越有限认知者。该转换是争议论辩而非形式逻辑定理。
 - 有界判定：历史外材来源→当前token现实性 **NOT_ENTAILED**；有限话语认知→**某种感性给予**有学术解释支持，但→**此刻实际空间外感官输入**还需专门许可证，**OPEN**；T→外在经验一般的康德完整非循环证明仍 **OPEN**，不能从梦反例推出其失败。
 - D65只核一般感性给予（GEN-SENSORY）到外在空间直观（SPEC-OUTER）再到实际外感官作用（ACTUAL-OUTER）的**一个链条**；若无法独立核实就形成STOP/主代理验收交接，不重做D39–64，不额外扩传统文献。仍保留B原印页、Dicker全文、独立哲学盲审缺口；PR#40仍Draft，禁GitHub Actions/CI。
+
+
+## D65｜泛感性给予至现实外感官的最后证明门（2026-11-02）
+
+- 本链有界终点**已交付**：[D65原典研究](../02-research/d65-sensible-givenness-outer-actuality-final-gate.md)、[R65-01–26证据账](../01-sources/d65-sensibility-outer-actuality-evidence-ledger.csv)、[D65局部图20节点24边](../04-visuals/d65-sensible-givenness-outer-reality-gates.json)、**[主代理验收接力书](./MASTER-REVIEW-D65.md)**。K75标 `AUTHOR_RESEARCH_BOUNDED_COMPLETE / MASTER_REVIEW_REQUIRED`，不自动启动D66。
+- **本轮新实质原典对读**：AA III074/B74实际感觉明确预设对象真实在场，但 `Gegenstand` 不能在论证外界真实性时无证转化为**此刻特定空间外物**；AA III050–052/B33–38分感性材料与纯形式、外在空间感官与内在时间感官；AA III120–123/B151–159区分想象/自我感发与真实经验时间T；AA III189/B272–273实际存在须现实知觉/经验类比；AA III193/B279梦象复现历史外感官内容而不能证明当前对应token实在。
+- Heidemann2023 `Topoi` 官网OA §4–5复核仍保留其最强的双线论证：内容材料外在来源、有限话语认知需要被给予单称直观；不要误判成“纯历史记忆”稻草人。**泛感性给予→特别空间外感官材料→一般外在经验现实**三个推理门未全部取得不依赖所求结论的充分独立许可证，B275非循环性仍OPEN；未宣布康德证明失败。
+- **分级**：`TEXT_PASS`（经验认识需感性直观）；`TEXT_PASS_CONDITIONAL`（空间外物认识需外感官形式）；`SYSTEMATIC_SUPPORT/OPEN`（内在客观经验特需外感官材料）；`OPEN`（证明外在经验一般实际存在）；`PASS_METHOD_ONLY`（特定token逐案经验判定）。这是原典文本与作者侧解经等级，**不是独立哲学外审批准**。
+- 仍缺1787 B版历史原印正文页图、独立哲学盲审、Dicker 2008/11全文及B275最终证明；禁Actions/CI，不合并PR。**下一动作由主代理按接力书对具体门做审稿裁决；仅有新来源或具体错误再开定向研究**，不重复D55–65。
