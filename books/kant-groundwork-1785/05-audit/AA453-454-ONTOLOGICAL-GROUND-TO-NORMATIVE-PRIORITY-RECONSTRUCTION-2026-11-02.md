@@ -34,6 +34,19 @@ Onora O’Neill, [“Reason and Autonomy in Grundlegung III”](https://cla.csul
 
 **O’Neill的原始解释上下文**：这是跨越《奠基》与《纯粹理性批判》的哲学重构，她自己明言是可供批评的尝试，**不是**1785书中AA453一句`Weil aber`已经完整表达的演绎过程。其重点强调`can hold for all`，不能误写成“所有人事实上都会赞同”。
 
+## 3.1 原书页直接回读后的必要修正（2026-11-02）：O’Neill本人的论证是**有条件的**，不能替她宣布无条件证明已完成
+
+此次不再只读前几页或引用“批判／公共理性”的概括，而是实际回读[O’Neill1989/1990原书印页54、58–59、63–64](https://cla.csulb.edu/departments/philosophy/wp-content/uploads/2022/05/rdgrp_ethicsONeill6.pdf)；已从可读的15页PDF全文文本核读这些相互制约的段落，并经Web PDF截图**目视印页54、59、64**。此处证据级别是现代学术原书页图，不是历史1785/1786初印影像。**两条直接限制必须修正前一节“更强补桥”的读法**：
+
+1. **印页54**：O’Neill说仅由“不受偶然原因决定、准则可普遍化”只能形成条件性推断——**如果理性有权威，它对全部理性者同样有效**；由此**还没有学到具体理性原则是什么以及它们为何有权威**。若把`∀x AuthorityIfAny(x)`写成`AuthorityExists`，就是从条件后件误证存在。她也承认对只持工具理性概念的人，理性→自由→道德的连接未闭。
+2. **印页58–59**：她主张定言命令不是一个机械算法，而是公共、反身的“原则能为所有人采纳”之理性纪律，即 **`can hold for all`，而不是`do hold for all`**。这没有要求所有人事实上采取同一行动或赞同同一观点，亦不保证每个私人目的自动成为普遍义务。
+3. **印页63–64**：她另外提出更大胆的**理论知识→实践立场**论证：接受自然界客观因果知识的人，必须在判断“哪些事可由我控制”的意义上已使用实践能动性；她据《纯粹理性批判》第二类比重读这一点。她随即**明确承认**这**不是**一项无条件证明实践立场不可或缺的论证，却给承认理论知识的人提供强烈的相互要求：若拒绝实践立场，也须承担对知识／科学的怀疑代价。这里的`KnowledgeNeedsAgency`仍是**可争的现代哲学解释**，并不等于`ScientificKnowledgeProvesNoumenalFreedom`。
+4. **下一证据门不应混接两篇O’Neill章节**：本轮另核[O’Neill《Universal Laws and Ends-in-Themselves》1990 ch.7（Cambridge出版社摘要，pp126–144）](https://www.cambridge.org/core/books/abs/constructions-of-reason/universal-laws-and-endsinthemselves/FF638CBA018EC0E78FE0ABA6E584A46C)。**这篇才专门声称讨论普遍法则公式、人性公式、目的王国公式的等价性和实际运用**；但主代理本轮**仅读出版社摘要，没取得全文**，所以不能偷用那篇可能存在的完整论证填满本报告`S5`。原ch.3可用于理性权威的候选桥，**不能当已全文证得FUL→FH双向等价的直接证据**。
+
+**可检验的最强积极路径**：`ACCEPT_THEORETICAL_KNOWLEDGE`（T）→`PRACTICAL_AGENCY_REQUIRED_FOR_OBJECTIVE_CAUSAL_JUDGMENT`（A，O’Neill自己提出并可能遭反对）→`AUTONOMOUS_PUBLIC_CRITIQUE`（P）→`FORMALLY_UNIVERSAL_MAXIMS`（U）。再欲推出`CATEGORICALLY_BINDING_TO_EVERY_FINITE_AGENT`（C）和`EACH_OTHER_PERSON_IS_END_IN_ITSELF`（H），还需两道额外理由：①为什么P/U不是“凡自愿参与公共论证者所须遵守”的条件规则；②为什么普遍可采用的**形式准则**赋予每个具体他者**独立不可工具化的实质地位**。AA431.10–18原文其实把“客观方面的普遍形式”与“每个理性者自身为目的的主观方面”**同时列为前提**，所以不能把作者第三公式的“由此”当作从U单独推出H。
+
+**这不是反驳O’Neill全部理论**：她恰恰试图通过反身批判给理性权威一个非基础主义答案，且在印页64主动承认外部终极证明的条件性。因此主研究要将`TEXT_AUTHOR_GIVES_REASON`、`ONEILL_CONDITIONAL_INTERNAL_VINDICATION`与`FULL_MORALITY_NEUTRAL_INDEPENDENT_DEDUCTION`分离，不强行要求第二者声称做到第三者。对Agent A的两道规范桥判定仍**REVISE**，2026-11-02不增加任何PASS。
+
 ## 4. 最强反对不应被新补桥盖掉：Saunders／Allison
 
 Joe Saunders, [“Some hope for Kant’s Groundwork III”, *Inquiry* 67(9) (2024):2902–2929](https://doi.org/10.1080/0020174X.2021.1997798)，**期刊开放PDF可提取全文实际读摘要、§5.2–5.3及主要论证片段；PDF页图截图HTTP403，未视觉核验**：他的积极看法是康德从理性自发性/自由说明对自己具有意志的合理确信，且自由概念不必在关键前提间偷换。但他明确承认先前自己与Allison试图令实践立场自我认证的论证**过于快地预设了要证明的东西**（论文p2917），并且`必须如此想`不自动证明`事实上如此`。他也有更窄的“从自由保障道德不只是空想”的目标，所以不能被简单归为“康德不可能成功”。
