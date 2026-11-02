@@ -38,6 +38,26 @@
       "id": "REATH_2006",
       "url": "https://academic.oup.com/book/6528/chapter/150441098",
       "read_level": "publisher indexed excerpt/search preview ONLY; direct open failed"
+    },
+    {
+      "id": "K443",
+      "url": "https://korpora.org/kant/aa04/443.html",
+      "read_level": "AA1903 German digital text: rational ontological perfection and divine-will critique"
+    },
+    {
+      "id": "K444",
+      "url": "https://korpora.org/kant/aa04/444.html",
+      "read_level": "AA1903 German digital text: rational object-grounded determining principles remain heteronomous"
+    },
+    {
+      "id": "K445",
+      "url": "https://korpora.org/kant/aa04/445.html",
+      "read_level": "AA1903 German digital text: explicitly denies proof within analytic part"
+    },
+    {
+      "id": "ECKERT_KUANG_2025",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1111/ejop.13026",
+      "read_level": "Wiley open publisher full HTML substantial §§2–4 + conclusion read, not historical original print"
     }
   ],
   "predicates": {
@@ -96,6 +116,24 @@
       "target": "N",
       "anchor": "AA4:432.18-24 + AA4:440.20-24",
       "status": "REVISE_TEST_IS_NOT_INDEPENDENT_DEDUCTION_OF_BINDINGNESS"
+    },
+    {
+      "id": "P1a_CONSTITUTIVE_VS_CONSTRUCTIVE",
+      "premises": [
+        "S"
+      ],
+      "target": "C",
+      "anchor": "AA4:441.03-15; Eckert-Kuang 2025 §3",
+      "status": "TEXT_INTERPRETATION_PARTIAL_RESPONSE_STILL_NORMATIVE_REVISE"
+    },
+    {
+      "id": "P3a_ENDSETTING_TO_DUTY",
+      "premises": [
+        "U"
+      ],
+      "target": "H",
+      "anchor": "AA4:431/433/438; Eckert-Kuang 2025 §4",
+      "status": "REVISE_DEFEASIBLE_REASONS_VS_PARTICULAR_CATEGORICAL_DUTY"
     }
   ],
   "countermodels": [
@@ -109,10 +147,13 @@
         "C": true,
         "S": false
       },
-      "explanation": "Non-interest-dependent categorical rational standard modeled as externally authoritative; a logical rival account, not proof that Kant adopts it",
+      "explanation": "NARROW rival: unconditional, interest-independent, non-object-prior rational norm not created by individual's discretionary act. If it is a rational perfection-object standard, Kant AA443–444 explicitly attacks it; if it arises from practical reason's nature, Eckert-Kuang 2025 argues this counts as constitutive autonomy. The remaining logical question concerns a purported rational norm independent of practical reason's own lawgiving.",
       "source_ids": [
-        "REATH_2006",
-        "OSHEA_2015"
+        "K431",
+        "K440",
+        "ECKERT_KUANG_2025",
+        "K443",
+        "K444"
       ]
     },
     {
@@ -161,6 +202,61 @@
         "K431",
         "KLEINGELD_2023"
       ]
+    },
+    {
+      "id": "CM_RATIONAL_PERFECTION_OBJECT",
+      "targets": [
+        "P1_AUTHORSHIP"
+      ],
+      "facts": {
+        "I": false,
+        "C": false,
+        "S": false
+      },
+      "explanation": "Kant AA443-444 explicitly responds to this rational but object/anticipated-effect based heteronomous source (indeterminacy, disguised presupposition of morality, still hypothetical). This case is NOT a clean counterexample to Kant's full argument; label it ANSWERED_AUTHOR_TEXT, not logical proof that a perfection system is never morally usable.",
+      "source_ids": [
+        "K443",
+        "K444",
+        "ECKERT_KUANG_2025"
+      ],
+      "status": "AUTHOR_HAS_DIRECT_OBJECTION"
+    },
+    {
+      "id": "CM_CONSTITUTIVIST_NOT_CONSTRUCTIVIST",
+      "targets": [
+        "P1_AUTHORSHIP",
+        "P2_UNIVERSAL"
+      ],
+      "facts": {
+        "I": false,
+        "C": true,
+        "S": true,
+        "W": false
+      },
+      "explanation": "Categorical rule grounded in nature of rational will, without specific act of personally creating it. Eckert-Kuang 2025 §3 regards this as constitutive autonomy, showing lack of arbitrary personal legislative act does not imply heteronomy; normative authority is still to be defended.",
+      "source_ids": [
+        "ECKERT_KUANG_2025",
+        "K431",
+        "K444"
+      ],
+      "status": "COMPETITIVE_KANTIAN_REPLY_NOT_PROOF"
+    },
+    {
+      "id": "CM_ENDSETTING_PRIVILEGE_OVERGENERATION",
+      "targets": [
+        "P3_MATERIAL_END"
+      ],
+      "facts": {
+        "U": true,
+        "H": false
+      },
+      "explanation": "On the modern particular-duty reading, person's photography goal may give another a defeasible reason to consider noninterference; categorical non-obstruction does not follow in emergencies or public-purpose collisions without a higher-order general duty. Does not falsify Kant's original FH, only overstrong reconstruction.",
+      "source_ids": [
+        "ECKERT_KUANG_2025",
+        "K431",
+        "K444"
+      ],
+      "status": "MODERN_INTERPRETATION_PRESSURE_TEST"
     }
   ],
   "source_scope_boundaries": [
@@ -169,7 +265,8 @@
     "P0 exclusion of interests does not by itself prove existence of an unconditional law",
     "Kleingeld's autonomy political analogy interprets maxims/legislative model but does not itself independently validate moral authority",
     "O'Shea's radical constructivism critique is not Kant's literal position",
-    "Reath's chapter only publisher indexed excerpt was accessible"
+    "Reath's chapter only publisher indexed excerpt was accessible",
+    "Author AA443–444 directly addresses rational perfection and divine-will cases, so CM_EXTERNAL_RATIONAL_AUTHORITY cannot use those as untouched refutations"
   ],
   "prohibited_inferences": [
     "NOT_INTEREST_GROUNDED⇒SELF_LEGISLATION_UNIQUE_PROVEN",
@@ -177,13 +274,44 @@
     "AS_IF_UNIVERSAL_LEGISLATION_TEST⇒CATEGORICAL_LAW_EXISTS_AND_IS_BINDING",
     "UNIVERSAL_FORM⇒HUMANITY_ENDS_MATERIAL_WITHOUT_EXTRA_PREMISE",
     "POLITICAL_REPRESENTATION_ANALOGY⇒MORAL_LEGISLATIVE_AUTHORITY_IS_FULLY_PROVED",
-    "FOUR_MINIMAL_COUNTERMODELS⇒KANTS_COMPLETE_ARGUMENT_DISPROVED"
+    "FOUR_MINIMAL_COUNTERMODELS⇒KANTS_COMPLETE_ARGUMENT_DISPROVED",
+    "CONSTITUTIVIST_AUTONOMY_REQUIRES_DISCRETIONARY_ACT_OF_CREATING_MORAL_LAW",
+    "ANY_AGENT_CHOOSES_AN_END⇒EVERY_OTHER_AGENT_ABSOLUTELY_BOUND_TO_SPECIFIC_END",
+    "KANT_DID_NOT_REFUTE_RATIONAL_PERFECTION_THEORIES"
   ],
   "review": {
     "agent_a_PR52": "independent two core gates REVISE",
     "project_final_philosophy_passes": "0/7",
     "agent_b_print_p80_p83_p84": "separate task unresolved",
     "github_actions_ci": "not_run",
-    "pr38": "Draft unmerged"
+    "pr38": "Draft unmerged",
+    "post_AA441_445_correction": "AUTHOR_TEXT_REPLY_CONFIRMED_ECKERT_KUANG_2025_STRONG_INTERPRETIVE_REPLY_PROOF_REVISE"
+  },
+  "rival_classification_2026": {
+    "rational_perfection_object_based": {
+      "status": "KANT_HAS_DIRECT_ANSWER_AA443_444",
+      "source": "K443",
+      "guard": "not all rationalist external law options identical"
+    },
+    "divine_perfection_external_cause": {
+      "status": "KANT_HAS_DIRECT_ANSWER_AA443",
+      "source": "K443"
+    },
+    "independent_nonobject_rational_norm": {
+      "status": "REVISE_NARROW_UNEXCLUDED_CANDIDATE",
+      "source": "ECKERT_KUANG_2025"
+    },
+    "nature_of_practical_will_constitutivism": {
+      "status": "STRONG_KANTIAN_INTERPRETIVE_REPLY_NOT_FULL_PROOF",
+      "source": "ECKERT_KUANG_2025"
+    },
+    "discretionary_private_constructivism": {
+      "status": "NOT_SAME_AS_KANTIAN_UNIVERSAL_SELF_LEGISLATION",
+      "source": "K431"
+    },
+    "higher_order_law_for_particular_duties": {
+      "status": "REVISE_REQUIRES_RULE_TO_MEDIATE_PRIVATE_ENDS",
+      "source": "ECKERT_KUANG_2025"
+    }
   }
 }
