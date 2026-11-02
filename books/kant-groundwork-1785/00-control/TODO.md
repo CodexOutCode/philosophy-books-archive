@@ -1,5 +1,9 @@
 # 唯一长期 TODO｜《道德形而上学奠基》
 
+## 2026-11-02 主代理正式接收独立Agent A PR#52（REVISE）：已直接修译注与十案论证
+
+已核[PR #52](https://github.com/Urizums/edit-Philosophy-book-adaptation/pull/52)：20份独立`07-independent-review/`新文件、22提交；冻结V1在commit `e28c7a7`与当前文件blob均为`6afe3184`，未回写；独立哲学**两个核心门REVISE**，不是全项目七门PASS。[主代理逐项接收裁决](../05-audit/PR52-AGENT-A-INDEPENDENT-REVIEW-INTAKE-2026-11-02.md)已真实落地；[AA429–430译注](../02-annotations/SECOND-SECTION-AA427-430-HUMANITY-END-IN-ITSELF-POSULATE-2026.md)直接补Kahn2024关于`einstimmen`与“目的契合”竞争解释，以及FUL/FH同一虚假承诺的两种不同论证；[同意案例矩阵](../03-comparisons/AA429-438-MERE-MEANS-CONSENT-CASES-2026.json)从6案扩至10案，补故意／疏忽矿井污染及骗术被识破／真实赠与；[跨部分图](../03-comparisons/AA429-448-453-UNIVERSALITY-BRIDGE-2026.json)现15个主张、7道桥，检查无缺引用和自环。旧作者侧审计的“尚OPEN无独审”已更新为**独立REVISE，完整证明PASS仍0/7**。主PR#38继续Draft/候选未验译本、PR#52保留独立Draft，未合并任一；早印A1 D3主V0/9、A2 8/9未变，Agent B仍负责两版p80/83/84影像。下一步只推进`自律→普遍道德法则`与`普遍法则→他人作为目的的实质内容`两项非循环证明，不追加泛泛摘要，禁止GitHub Actions/CI。
+
 ## 2026-11-02 断点续连｜Kleingeld2024回复批评者：同意三层／六案双门审查
 
 本轮真正核读Kleingeld [2024开放回复全文§2–8](https://link.springer.com/article/10.1007/s42048-024-00181-6)，不是重复2020论文：补强“行动者准则将实际同意作为道德条件”“无过错合理误认与可归责疏忽分离”“未仅作手段≠整体获许可”“消极限制≠AA430积极帮助义务”。已直接更新[AA429–430译注](../02-annotations/SECOND-SECTION-AA427-430-HUMANITY-END-IN-ITSELF-POSULATE-2026.md)及[AA437–438译注](../02-annotations/AA437-439-GOOD-WILL-TO-KINGDOM-AUTONOMY-DUTY-VERSIONED-2026.md)，新增[六个有来源案例与竞争学说审计](../05-audit/AA429-438-CONSENT-2024-REPLY-CASE-GATES-2026.md)、[可解析案例矩阵](../03-comparisons/AA429-438-MERE-MEANS-CONSENT-CASES-2026.json)，并同步原有[AA429↔448↔453推理JSON](../03-comparisons/AA429-448-453-UNIVERSALITY-BRIDGE-2026.json)。Korsgaard1996、Kerstein2002本轮**只读出版社章节摘要**，不得假称读完整专著。1785 BSB原印IIIF manifest尝试报错，1786 Paderborn第2部分PDF~19MB网页体积过大，canvas未取可目视页；**主V A1D3=0/9，A2D3=8/9，独审0/7不变**。下一实际门：让独立读者评估同意理论适用外延 vs 普遍立法到他者目的的非循环正当性两门，或利用真正能打开单页影像的浏览器核作者原印。PR38 Draft、禁止Actions/CI。
