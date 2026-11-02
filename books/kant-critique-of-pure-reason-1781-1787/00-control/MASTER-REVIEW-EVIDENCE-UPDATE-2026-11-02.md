@@ -1,0 +1,64 @@
+# D65后的新增证据与PR合并阻塞核查（不重开D66）
+
+日期：2026-11-02；状态：**作者侧非盲审补充 / 主代理验收资料**。接`MASTER-REVIEW-D65.md`。仍严禁创建、启用、触发或运行任何GitHub Actions/CI；本文件不批准Draft→Ready，不批准合并。
+
+## A. 新发现：同样的“客观实在性”有不同指向
+
+这不是笼统重讲D62，而是逐一核读主语/属格，发现主代理验收时**必须纠正可能跨段泛化的术语混写**。
+
+1. **1787 B版前言长注 AA III023:22**：康德直接写新加入的反心理唯心论证明是“`objectiven Realität der äußeren Anschauung`”的严格证明，故这里的**证明目标是外在直观的客观实在性**；同一长注 III023:24–34又明确要求把 B275 某句从“不能是我内某物”改写为“不能是我内的直观”，并提出时间中的经验自身存在与外在物的关系。这里是**外在经验一般**的先验反怀疑论，而不是“只说明实体范畴能用于可能经验”这么弱的命题。
+2. **1787 B291 / AA III200:6–15**：主句说，为说明`客观实在性（der letzteren）`，必须有包括外在直观在内的直观；`der letzteren`在语法上回指 **`Kategorien`**，随后`objective Realität dieses Begriffs`又回指**实体概念**。因此D62说“在B291语境里客观实在性直接谈的是**范畴/概念**、不是某件空间物体的当前实存”，**准确**。
+3. **修订后的不可偷换判断**：**B前言的外在直观实在性**、**B291关系范畴的客观实在性**以及**B272第二公设下某个经验对象的现实存在**三种谓词共享部分词语，却在不同章节有不同主语、论证目标和存在量词。不得把D62对B291的语法判决推广为“康德全书`objectiv Realität`只指范畴”，亦不得从B前言的肯定句断言其非循环证明已经完成。
+4. **一个尤其容易误报的版本点**：AA III023:24–25的改写建议发表于**同一个1787 B版前言内**，不是1781 A→1787 B两次印刷之间的对应异文；该建议也不能未经历史印页核证就标为“1787 B275正文已经完成替换”。
+
+**本轮接受等级**：`PRIMARY_TRANSCRIPTION_TEXT_VERIFIED`、`GRAMMATICAL_REFERENT_DISAMBIGUATED`、`B275_NONCIRCULARITY_OPEN`。新登记KCPR-147。主代理应对照 D62、D63、D65的“客观实在性”总结引用，要求跨章节写明具体所指。
+
+### 可直接打开的原始德文学术转录
+
+- [AA III023 B序言长注（含第22行和作者同版订正）](https://www.korpora.org/kant/aa03/023.html)
+- [AA III200/B291](https://www.korpora.org/kant/aa03/200.html)
+- [AA III074/B74 对象在场限定](https://www.korpora.org/kant/aa03/074.html)
+- [AA III192/B277脚注](https://www.korpora.org/kant/aa03/192.html)
+- [AA III193/B279梦境与当前token](https://www.korpora.org/kant/aa03/193.html)
+
+## B. 1787年原印图像获取：本轮真实检索、访问与失败等级
+
+| 候选 | 此次可确认的事实 | 未能取得的东西与判定 |
+|---|---|---|
+| [BBAW Kant-Edition 官方页面](https://kant.bbaw.de/de/abt-i/die-drei-kritiken) | 明确标1787年**第二版**、Riga Hartknoch、XLIV+884页，原书由柏林自由大学图书馆所藏、索书号 `G 18 <2>`，有该版本的`Digitalaufnahmen`链接 | 链到`https://digilib.bbaw.de/digilib/jquery/digicat.html?fn=silo10/KANT/CrvB_1787/`的阅读界面仅报Javascript不可用，**1787 B74/B156/B275/B279/B291原印正文实际目视0页** |
+| [Google Books 1787候选馆藏](https://books.google.com/books?id=qZEPAAAAQAAJ&pg=PA275) | 书目和先前材料均指向该1787版Google Books书卷ID `qZEPAAAAQAAJ`，可作为授权访问时的馆藏入口 | 本轮B275直链无法由网页阅读器访问；container网络DNS也不可用。**不得把URL当成影印页已看到** |
+| [Internet Archive关联入口](https://archive.org/details/bub_gb_qZEPAAAAQAAJ) | 与同Google Books版本有关的Archive镜像候选 | 本轮网页请求超时，未获取有效1787原版内页 |
+| [1790年ETH e-rara第三次未改印版](https://www.e-rara.ch/zut/content/titleinfo/7834525) | 数字图像/IIIF可用的馆藏目录，印载**1790第三版**，虽与B版内容关系紧密但版本不同 | **不允许**将1790影像冒称1787二版原印 |
+| [Wikimedia 1781、1794馆藏扫描](https://commons.wikimedia.org/wiki/File:Critik_der_reinen_Vernunft_(IA_00073694bsb).pdf) | 公开PDF目录可见，但文件标1781初版，另一PDF`IA 10044876bsb`明确为1794版 | 两者均**不能**用于1787 B版原印核验 |
+| 1787年原书**标题页**私人藏品照片 | 图中可见1787版`Zweyte hin und wieder verbesserte Auflage`标题页；此前D54已有同类标题页核验 | 标题页并非 B74/B275等文字内页，**不新增为正文视觉验收** |
+
+**本轮影印验收结论**：`FACSIMILE_B1787_INTERIOR_BLOCKED`，`VISUALLY_VERIFIED_INTERIOR_PAGES_THIS_TURN=0`。不能再从院校/馆藏“有数字化”直接写成“原印正文目视完成”。
+
+## C. PR #40 真实分支比较：无跨目录重叠≠merge-ready
+
+通过GitHub只读`compare_commits`比较：
+
+- `main`当前头提交 `15a657af1b7d9c44d51ca9aaa6588b8156605cbf`；
+- PR分支基线 `52f398b2c077d2f2b2c9ebac5d53c6d066fc89fc`；
+- `main ... research/kant-critique-a-b-plan`：分支`ahead_by=710`、`behind_by=2`，`status=diverged`；
+- **从共同祖先到目前main的这2个提交，其变更文件仅** `books/le-bon-1895/00-control/TODO.md`（该路径之外没有其它改动文件）；
+- PR当时 151 个变更文件**全部**在 `books/kant-critique-of-pure-reason-1781-1787/` 目录；**与main新变更在文件路径上没有重合**。
+- GitHub PR详情仍返回 `mergeable=false`，这说明**不能直接标为Ready/可合并**。基于上述文件路径事实，当前没有看见“main同步修改同一份康德文件”的证据；`mergeable=false`的**实际原因未独立解析**，也许涉及合并服务状态/分支规则/其他问题。不得擅称“必定永久合并冲突”或“保证可以合并”。
+
+**禁用的操作**：不靠触发Actions、CI或工作流来“试验合并”；不重置主线、不覆盖任何le-bon文件、不直接合并Draft PR、也不以大量作者侧文本检查代替完整代码或哲学审稿。
+
+## D. 主代理接收后的最少必要动作
+
+1. 先基于[主代理接力书](./MASTER-REVIEW-D65.md)判断D65的文字/解释`ACCEPT_BOUNDED`与非循环证明`OPEN`，并核查本补充的**B前言与B291同词异指**。本会话已读D62–65历史判断，**不可假冒完全独立盲审**。
+2. 历史影印若为合并硬门，需通过能实际显示原页的正式馆藏浏览器/人工授权途径查看**1787 B74/B156/B275/B279/B291**。缺图则记`BLOCKED`，不可用1790版、学术转录或标题页代替。
+3. 有了原印页或真正独立的哲学评议之后，才有必要继续定向修改文本；**不应再通过“继续研究”自动产生D66、D67同内容循环**。
+4. 在拟合并时另外对**当前HEAD**复查 `mergeable`和保护条件，且仍严格不得触发Actions/CI。若发现真实文件冲突，再以具体文件为单位解决；眼前的文件比较不支持“现有冲突来自两侧修改同一条康德路径”的说法。
+
+## 本次不宣称完成
+
+- 没有1787 B版正文印页目视 / 没有A/B完全印本逐字校勘；
+- 没有新的外部独立哲学盲审；没有Dicker2008/2011原文全文；
+- 没有主代理正式给出全链非循环证明通过判决；
+- 没有运行本地Python全库脚本、GitHub Actions/CI，也没有合并/改Ready。
+
+**状态**：`MASTER_ACCEPTANCE_SUPPLEMENT_ADDED`，`B_PRINT_BLOCKED`，`B275_NONCIRCULARITY_OPEN`，`MERGEABILITY_UNDIAGNOSED`，`D65_BOUNDED_RESEARCH_COMPLETE`。
