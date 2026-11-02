@@ -1,5 +1,7 @@
 # Agent B 第十六轮｜1867编辑本正文与前言交叉审校（2026-11-02）
 
+> **第十七轮来源核查更正（2026-11-02）**：网上检索命中的另一个分章PDF `28916300.pdf` 把《奠基》p284及`Maxime`放在摘要里，但当前直接打开竟重定向到 `28916320.pdf#page=1` 的另一作品《实践理性批判》。**不可把索引文本与该次打开的错误正文认作同一份原书。** 本报告中的1867正文p252/284/286仅保留为待图像复核的搜索／派生文本候选；`28916310.pdf`直接请求又因18.6MB超限，尚不能给任何1867正文页记图像目视。已另按馆方IIIF规范建立可实际跑的[Round17取证探针](./erara_page_probe.py)，详细见[Round17审计](./ROUND17-ERARA-IIIF-API-AND-PDF-IDENTITY-MISMATCH-AUDIT.md)。已目视的Hartenstein 1867前言VI不受此次其他章节错配影响。
+
 ## 新发现：1867年仍用 Maxime，而1903年已经用 Materie
 
 历史书目：Gustav Hartenstein编 Immanuel Kant's sämmtliche Werke，第四卷，Leipzig，1867。实体见证为ETH-Bibliothek Zürich馆藏；当前已从 [e-rara官方全集目录](https://www.e-rara.ch/zut/content/structure/28135495) 定位其第IV卷《Grundlegung》。
