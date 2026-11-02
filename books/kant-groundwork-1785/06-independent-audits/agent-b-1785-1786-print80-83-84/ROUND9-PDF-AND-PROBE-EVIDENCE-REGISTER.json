@@ -56,14 +56,16 @@
       "prefer declared annotation image URL to derived IIIF path",
       "IIIF ImageService3 correctly constructs full/max",
       "reject sub-16-byte fake image responses",
-      "write probe.json when manifest DNS fails"
+      "write probe.json when manifest DNS fails",
+      "fallback to the same canvas's declared IIIF image service when the direct resource fails"
     ],
     "static_readback": true,
-    "local_independent_refactor_test_count": 9,
-    "local_refactor_tests_passed": 9,
+    "local_independent_refactor_test_count": 10,
+    "local_refactor_tests_passed": 10,
     "repo_script_byte_identical_run": false,
     "live_network_integration": false,
-    "live_network_error": "DNS NameResolutionError"
+    "live_network_error": "DNS NameResolutionError",
+    "repository_test_definitions": 10
   },
   "original_image_still_blocked": [
     {
