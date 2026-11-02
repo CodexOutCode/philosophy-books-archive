@@ -1,4 +1,4 @@
-# A｜统一精读读本·第五节：一项政治理想，为什么会被勒庞称为“宗教”？
+# 第一卷第四章｜一项政治理想，为什么会被勒庞称为“宗教”？
 
 > **第一卷第四章《群体信念的宗教形式》连续精读**。核读原书 **B1C4-P003–P008**（主要审B1C4-P004–P007十句，P003/P008保留邻文）；不是该章全部字句的新中文翻译。承上节[观念、推理和想象力](PILOT-03-REASON-IMAGES.md)，并接到之后第二卷关于信念的形成因素。本文独立连读写作复用[N16宗教形式十句细读](../02-annotations/sentence-samples/N16-religious-form-reading.md)、[LB-15及主数据](../02-annotations/annotations.json)、[1895法语电子原文](https://www.gutenberg.org/cache/epub/24007/pg24007-images.html)，不重计历史句数。
 
