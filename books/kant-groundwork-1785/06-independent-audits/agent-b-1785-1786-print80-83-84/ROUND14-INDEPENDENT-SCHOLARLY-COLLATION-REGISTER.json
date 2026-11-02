@@ -1,0 +1,76 @@
+{
+  "round": 14,
+  "date": "2026-11-02",
+  "research_pr": 38,
+  "audit_pr": 51,
+  "issue": 56,
+  "independent_secondary": {
+    "authors": [
+      "Bernd Kraft",
+      "Dieter Schönecker"
+    ],
+    "year": 2000,
+    "journal": "Kant-Studien",
+    "volume": 91,
+    "part": "Sonderheft",
+    "printed_pages": [
+      20,
+      21,
+      22
+    ],
+    "full_original_article_url": "https://www.uni-siegen.de/files/default/media/documents/2026-01/2000_kants_grundlegung_zur_metaphysik_der_sitten_in_der_edition_der_akademieausgabe_0.pdf",
+    "actual_pdf_pages_0_based_visually_inspected": [
+      0,
+      1,
+      2
+    ],
+    "actual_full_text_read": true,
+    "source_type": "INDEPENDENT_SCHOLARLY_EDITORIAL_COMMENTARY_NOT_1785_1786_ORIGINAL_PRINT",
+    "loci": [
+      {
+        "id": "V-007-AA39536",
+        "scholar_cited_location": "AA 396,36",
+        "verified_AA_location": "AA 395,36",
+        "verified_AA_reading": "scheinen",
+        "secondary_asserted_A1": "scheint",
+        "A2_attested_by_this_article": false,
+        "independent_against_Orr": true,
+        "correction_type": "probable_scholar_article_line_reference_error",
+        "underlying_A1_original_photo_seen": false
+      },
+      {
+        "id": "X-404-BELOHNUNG-BELEHRUNG",
+        "scholar_cited_location": "AA404,22",
+        "verified_AA_location": "AA404,22",
+        "verified_AA_reading": "Belehrung",
+        "secondary_asserted_A1": "Belohnung",
+        "A2_attested_by_this_article": false,
+        "original_A1_photo_seen": false,
+        "status": "RESEARCH_CANDIDATE_NOT_MAIN_REGISTER"
+      }
+    ],
+    "editorial_fact": {
+      "AA_Menzer_removed_over_500_commas_present_in_A1_and_A2": true,
+      "of_those_commas_before_open_parens": 41,
+      "semantic_effect": "possible not demonstrated at individual locus"
+    },
+    "not_attested_in_paper": [
+      "p80 Maxime/Materie",
+      "p80 als/aus",
+      "p83 Dennoch/Demnach",
+      "p84 auch",
+      "p84 aller/allen"
+    ]
+  },
+  "original_target_evidence": {
+    "A1_p80_83_84_D3": 0,
+    "A2_p80_83_84_D3": 0,
+    "new_D3": 0
+  },
+  "governance": {
+    "no_CI": true,
+    "no_main_PR38_file_mutation": true,
+    "PR51_stays_draft": true,
+    "no_external_reproduction_requests": true
+  }
+}
