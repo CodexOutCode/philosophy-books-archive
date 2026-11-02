@@ -1,0 +1,346 @@
+{
+  "schema_version": "1.0",
+  "date": "2026-11-02",
+  "project": "kant-groundwork-1785",
+  "agent": "A",
+  "stage": "POST_BLIND_ROUND_07",
+  "blind_v1_frozen_commit": "e28c7a7767aec1eace506a481459fe401c8cb13b",
+  "verdicts": {
+    "G7_FUL_CASE": "CONDITIONAL_PASS_AS_EXEGESIS",
+    "G7_FH_CASE": "CONDITIONAL_PASS_AS_EXEGESIS",
+    "G7_CASE_CO_VERDICT": "PASS_TEXT_ONLY",
+    "G7_LEXICAL_CONSENT": "REVISE",
+    "G7_FORMULA_UNITY": "REVISE",
+    "G7_PUBLIC_AUTHORITY": "REVISE",
+    "G7_ROOT_AUTHORITY": "REVISE"
+  },
+  "paths": [
+    {
+      "id": "FUL",
+      "preconditions": [
+        "FUL_NORMATIVE_AUTHORITY",
+        "F_PROMISSORY_MAXIM",
+        "F_GENERAL_AWARENESS"
+      ],
+      "test": "Agent wills own deceptive-borrowing maxim and wills its general law at the same time; universal known rule makes belief-based means unavailable",
+      "author": "KANT_421_422",
+      "interpreters": [
+        "KLEINGELD_2017",
+        "KLEINGELD_2023"
+      ],
+      "scope": "conditional norm application and exegetical account not Kant root justification"
+    },
+    {
+      "id": "FH",
+      "preconditions": [
+        "FH_NORMATIVE_AUTHORITY",
+        "F_PROMISSORY_MAXIM",
+        "F_OTHER_RATIONAL_PATIENT",
+        "B_END_ALIGNMENT"
+      ],
+      "test": "Patient could not include the borrower's real deceitful objective in own rational end; consent mechanism is contested, end compatibility is substantive",
+      "author": "KANT_429_430",
+      "interpreters": [
+        "KAHN_2024",
+        "KLEINGELD_2024"
+      ],
+      "scope": "conditional norm application not a general informed-consent iff rule"
+    },
+    {
+      "id": "PUBLIC_STANDING",
+      "preconditions": [
+        "G2_EQUAL_STANDING",
+        "B_PUBLIC_AUTHORITY"
+      ],
+      "test": "Explain why other's rational reasons actually constrain the actor without presupposing their normative rights",
+      "author": "KANT_429_437_438",
+      "scope": "normative justification openly REVISE"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "F_PROMISSORY_MAXIM",
+      "type": "maxim",
+      "status": "KANT_CASE_ATTESTED"
+    },
+    {
+      "id": "F_GENERAL_AWARENESS",
+      "type": "stipulated_universal_law_world",
+      "status": "INTERPRETIVE_PREMISE"
+    },
+    {
+      "id": "F_OTHER_RATIONAL_PATIENT",
+      "type": "case_fact",
+      "status": "CASE_STIPULATION"
+    },
+    {
+      "id": "FUL_NORMATIVE_AUTHORITY",
+      "type": "root_normative_warrant",
+      "status": "REVISE"
+    },
+    {
+      "id": "FH_NORMATIVE_AUTHORITY",
+      "type": "root_normative_warrant",
+      "status": "REVISE"
+    },
+    {
+      "id": "G2_EQUAL_STANDING",
+      "type": "normative_warrant",
+      "status": "REVISE"
+    },
+    {
+      "id": "B_PUBLIC_AUTHORITY",
+      "type": "normative_warrant",
+      "status": "REVISE"
+    },
+    {
+      "id": "B_END_ALIGNMENT",
+      "type": "normative_interpretive_bridge",
+      "status": "REVISE"
+    },
+    {
+      "id": "B_CONSENT_IMPLEMENTATION",
+      "type": "optional_interpretive_mechanism",
+      "status": "CONTESTED"
+    },
+    {
+      "id": "FUL_UNIVERSAL_SELF_DEFEAT",
+      "type": "reasoned_case_test",
+      "status": "CONDITIONAL_PASS_AS_EXEGESIS"
+    },
+    {
+      "id": "FH_PATIENT_PURPOSE_CONFLICT",
+      "type": "reasoned_case_test",
+      "status": "CONDITIONAL_PASS_AS_EXEGESIS"
+    },
+    {
+      "id": "KAHN_EINSTIMMEN_ALIGNMENT",
+      "type": "interpretation_proposal",
+      "status": "FULL_AUTHOR_TEXT_EXTRACTED_PDF_VISUAL_NOT_CHECKED"
+    },
+    {
+      "id": "CASE_CO_VERDICT",
+      "type": "single_case_comparison",
+      "status": "PASS_TEXT_ONLY"
+    },
+    {
+      "id": "ALL_MAXIMS_FORMULA_EQUIVALENCE",
+      "type": "global_normative_formula_identity",
+      "status": "REVISE"
+    }
+  ],
+  "edges": [
+    [
+      "F_PROMISSORY_MAXIM",
+      "FUL_UNIVERSAL_SELF_DEFEAT"
+    ],
+    [
+      "F_GENERAL_AWARENESS",
+      "FUL_UNIVERSAL_SELF_DEFEAT"
+    ],
+    [
+      "FUL_NORMATIVE_AUTHORITY",
+      "FUL_UNIVERSAL_SELF_DEFEAT"
+    ],
+    [
+      "F_PROMISSORY_MAXIM",
+      "FH_PATIENT_PURPOSE_CONFLICT"
+    ],
+    [
+      "F_OTHER_RATIONAL_PATIENT",
+      "FH_PATIENT_PURPOSE_CONFLICT"
+    ],
+    [
+      "FH_NORMATIVE_AUTHORITY",
+      "FH_PATIENT_PURPOSE_CONFLICT"
+    ],
+    [
+      "B_END_ALIGNMENT",
+      "FH_PATIENT_PURPOSE_CONFLICT"
+    ],
+    [
+      "G2_EQUAL_STANDING",
+      "B_PUBLIC_AUTHORITY"
+    ],
+    [
+      "KAHN_EINSTIMMEN_ALIGNMENT",
+      "B_END_ALIGNMENT"
+    ],
+    [
+      "B_CONSENT_IMPLEMENTATION",
+      "FH_PATIENT_PURPOSE_CONFLICT"
+    ],
+    [
+      "FUL_UNIVERSAL_SELF_DEFEAT",
+      "CASE_CO_VERDICT"
+    ],
+    [
+      "FH_PATIENT_PURPOSE_CONFLICT",
+      "CASE_CO_VERDICT"
+    ]
+  ],
+  "absent_or_forbidden_edges": [
+    [
+      "CASE_CO_VERDICT",
+      "ALL_MAXIMS_FORMULA_EQUIVALENCE"
+    ],
+    [
+      "FUL_UNIVERSAL_SELF_DEFEAT",
+      "G2_EQUAL_STANDING"
+    ],
+    [
+      "FH_PATIENT_PURPOSE_CONFLICT",
+      "FH_NORMATIVE_AUTHORITY"
+    ],
+    [
+      "B_CONSENT_IMPLEMENTATION",
+      "B_PUBLIC_AUTHORITY"
+    ],
+    [
+      "KAHN_EINSTIMMEN_ALIGNMENT",
+      "FH_NORMATIVE_AUTHORITY"
+    ],
+    [
+      "CASE_CO_VERDICT",
+      "FUL_NORMATIVE_AUTHORITY"
+    ]
+  ],
+  "lexical_gates": {
+    "einstimmen": {
+      "locus": "AA4:429.34-430.01",
+      "literal_options": [
+        "agree with",
+        "be in accord with",
+        "accord or attune",
+        "consent to [context-dependent]"
+      ],
+      "contested_act": "Whether it necessarily denotes a norm-changing, explicit authorization act",
+      "complementary_phrase": "selbst den Zweck dieser Handlung enthalten",
+      "evidence_levels": [
+        "Kant digital AA text",
+        "Kahn 2024 author PDF extracted text; screenshot failed",
+        "Møller 2025 publisher open HTML civic context",
+        "Kleingeld 2024 publisher open HTML agent-focused consent"
+      ],
+      "verdict": "REVISE_CONTEXT_NEEDED"
+    },
+    "consent": {
+      "fact_of_assent": "distinct",
+      "principled_maxim_limit": "distinct",
+      "valid_waiver_of_duty": "distinct",
+      "shared_end_alignment": "distinct",
+      "normative_standing": "distinct"
+    }
+  },
+  "case_matrix": [
+    {
+      "id": "C1_CLASSIC_FALSE_PROMISE",
+      "borrower_maxim": "intentionally_deceive_to_borrow",
+      "lender_awareness": "mistaken_about_repayment",
+      "lender_payment": "induced_by_false_belief",
+      "FUL": "KANT_REJECTS",
+      "FH": "KANT_REJECTS",
+      "status": "PASS_TEXT_CO_VERDICT_NOT_GLOBAL_EQUIVALENCE"
+    },
+    {
+      "id": "C2_AWARE_BUT_BENEVOLENT_LENDER",
+      "borrower_maxim": "still_intends_to_deceive",
+      "lender_awareness": "already_knows_borrower_cannot_repay",
+      "lender_payment": "independently_willing_to_give",
+      "FUL": "MAXIM_UNIVERSALIZATION_STILL_NEEDS_TEST; SINGLE_FAILURE_NOT_CURE",
+      "FH": "ACTOR_MAXIM_AND_PURPOSE_ALIGNMENT_REQUIRE_COMPETING_INTERPRETATIONS",
+      "status": "OPEN_MAXIM_VS_OUTCOME_COUNTERFACTUAL",
+      "not_a_claim": "Kleingeld or Kahn gave direct ruling on this precise novel case"
+    },
+    {
+      "id": "C3_OPEN_REQUEST_FOR_GIFT",
+      "borrower_maxim": "fully_disclosed_request_for_gift",
+      "lender_awareness": "knows_no_repayment",
+      "lender_payment": "voluntary_gift",
+      "FUL": "DIFFERENT_MAXIM_NOT_AUTOMATICALLY_REJECTED",
+      "FH": "NOT_THE_ORIGINAL_DECEIT_USE",
+      "status": "DISTINCT_MAXIM_REQUIRED"
+    },
+    {
+      "id": "C4_THIRD_PARTY_DECEIVES_ACTOR",
+      "borrower_maxim": "principled_due_care_but_mistaken_about_consent",
+      "lender_awareness": "actual_consent_missing",
+      "FUL": "NOT_AUTOMATICALLY_SAME_AS_WILLFUL_FALSE_PROMISE",
+      "FH": "KLEINGELD_2024_CULPABILITY_GATE",
+      "status": "APPLICATION_CONTEXT_DEPENDENT"
+    },
+    {
+      "id": "C5_URGENT_PROTECTIVE_INTERVENTION",
+      "borrower_maxim": "not_applicable",
+      "lender_awareness": "temporarily_unconscious",
+      "lender_payment": "none",
+      "FUL": "NO_FALSE_PROMISE_TEST",
+      "FH": "ACTUAL_ASSENT_NOT_UNIVERSAL_VETO; OTHER_DUTIES_APPLY",
+      "status": "OPEN_FOR_INDEPENDENT_DUTY_ANALYSIS"
+    },
+    {
+      "id": "C6_CONSENT_TO_INDEPENDENT_WRONG",
+      "borrower_maxim": "involves_independent_nonwaivable_duty_breach",
+      "lender_awareness": "fully_informed",
+      "lender_payment": "consented",
+      "FUL": "NEEDS_FULL_MAXIM",
+      "FH": "ACTUAL_CONSENT_NOT_SUFFICIENT",
+      "status": "FAHMY_KAHN_KLEINGELD_DISAGREE_ON_DIAGNOSTIC"
+    },
+    {
+      "id": "C7_NONINSTRUMENTAL_NEGLECT",
+      "borrower_maxim": "does_not_use_patient_as_means",
+      "lender_awareness": "not_applicable",
+      "lender_payment": "none",
+      "FUL": "TEST_ITS_OWN_MAXIM",
+      "FH": "SEPARATE_HUMANITY_POSITIVE_DUTY_NOT_IDENTICAL_TO_MERE_MEANS",
+      "status": "NO_MM_DOES_NOT_IMPLY_WHOLE_PERMISSION"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "KANT_421_422",
+      "url": "https://korpora.org/kant/aa04/422.html",
+      "level": "digital AA4 text not historical early print"
+    },
+    {
+      "id": "KANT_429_430",
+      "url": "https://korpora.org/kant/aa04/429.html",
+      "level": "digital AA4 text not historical early print"
+    },
+    {
+      "id": "KANT_429_437_438",
+      "url": "https://korpora.org/kant/aa04/438.html",
+      "level": "digital AA4 text"
+    },
+    {
+      "id": "KLEINGELD_2017",
+      "url": "https://www.degruyterbrill.com/document/doi/10.1515/kant-2017-0006/html",
+      "level": "publisher open text relevant sections"
+    },
+    {
+      "id": "KLEINGELD_2023",
+      "url": "https://link.springer.com/article/10.1007/s11406-023-00641-0",
+      "level": "publisher open text relevant sections"
+    },
+    {
+      "id": "KLEINGELD_2024",
+      "url": "https://link.springer.com/article/10.1007/s42048-024-00181-6",
+      "level": "publisher open HTML selected sections"
+    },
+    {
+      "id": "KAHN_2024",
+      "url": "https://scholarworks.indianapolis.iu.edu/bitstreams/8e38690c-c23e-460a-9ebf-09243861df79/download",
+      "level": "public author manuscript PDF extract text inspected; web screenshots timed out, no visual page proof",
+      "published_doi": "10.1007/s10790-022-09909-2"
+    },
+    {
+      "id": "MOLLER_2025",
+      "url": "https://www.cambridge.org/core/journals/kantian-review/article/kant-and-fichte-on-freedom-and-citizens-assent/D322CB27156FA475C2B518322727856C",
+      "level": "publisher open HTML section 3, different later juridical context"
+    }
+  ],
+  "checked": "in-memory JSON parse, edge referential integrity, permitted-edge DAG, no forbidden edges, case count; NOT a philosophical proof engine",
+  "gitHub_actions_ci": "NOT_STARTED_NOT_ENABLED",
+  "early_print_1785_1786_D3": "NOT_EXAMINED_BY_AGENT_A"
+}
