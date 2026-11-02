@@ -1,23 +1,23 @@
 # 《乌合之众》｜研究型中文精读本 V1（全卷合辑）
 
-> **合辑快照：2026-11-02；章节初稿齐备，待独立通读与史实高风险项复审。** 本书是对Gustave Le Bon 1895年《Psychologie des foules》的**中文批评性精读**，并不是1895法文原作的全文逐句翻译，不代表所引19世纪人群等级论、心理结论已获现代实证支持。源本：[Project Gutenberg #24007](https://www.gutenberg.org/files/24007/24007-h/24007-h.htm)。项目段号与原书印页不同，详见[原典索引](../01-sources/CHAPTERS.md)、[30观点覆盖](../03-comparisons/N32-CLOSING-COVERAGE.md)以及[V1编辑审核](V1-EDITORIAL-AUDIT.md)。
+> **2026-11-02第一轮统稿修订后再生成；十六篇原稿齐备，作者侧原文复核完成，仍待独立审读。** 这是Gustave Le Bon 1895年《Psychologie des foules》的**原创中文批评性精读**，不是法文全书逐句中文译本，不意味着19世纪遗传和人群等级理论已被现代科学验证。原典：[Project Gutenberg #24007](https://www.gutenberg.org/files/24007/24007-h/24007-h.htm)；[原文段号及版次](../01-sources/CHAPTERS.md)、[V1编辑审核](V1-EDITORIAL-AUDIT.md)、[16篇实际修订日志](V1-REVISION-LOG.md)。
 
-**如何阅读**：从序言至第三卷第五章顺序阅读；原书13章对应14篇研究稿（第一卷第二章两篇），另加序言和导论，共16篇。分章源稿仍各自保留，**此文件是同一批稿件的可连读快照**；后续修订必须重新生成合辑，避免单篇/合辑不一致。文中的来源链接相对于本目录有效；部分补充历史史料仍在各自Draft PR，不能视为自动并入main。
+**读法**：按序言、导论、三卷十三章阅读。第一卷第二章分上下两篇，故十五个原书阅读单位对应十六篇研究稿。需要修改时请先改独立章节源稿，再重新生成本文件。文件下方记录原稿GitHub blob，防止合辑与分章互相漂移。
 
 ## 全书目录
 
 1. [序言｜“只研究事实”的人，为什么仍然需要被追问前提？](PILOT-PREF-SCIENCE-AND-LIMITS.md)
 2. [导论｜群众时代：时代诊断、精英焦虑与一个未经证明的未来](PILOT-INTRO-ERA-OF-CROWDS.md)
-3. [A｜统一精读读本·开篇：人站在一起，何时才成为“心理群体”？](PILOT-00-CROWD-DEFINITION.md)
-4. [A｜精读试节：冲动为何能通向暴行，也能通向英勇？](PILOT.md)
-5. [A｜统一精读读本·第二节：一船人都看见了，为什么仍可能弄错？](PILOT-02-OBSERVATION.md)
-6. [A｜统一精读读本·第四节：群体真的不能推理，还是只偏爱令人难忘的故事？](PILOT-03-REASON-IMAGES.md)
-7. [A｜统一精读读本·第五节：一项政治理想，为什么会被勒庞称为“宗教”？](PILOT-04-RELIGIOUS-FORM.md)
-8. [A｜统一精读读本·第六节：为什么一场突发事件背后，往往有漫长的准备？](PILOT-05-REMOTE-CAUSES.md)
-9. [A｜统一精读读本·第七节：一句话改变了什么？词义、幻想、经验与理性的四次换位](PILOT-06-IMMEDIATE-FACTORS.md)
-10. [A｜统一精读读本·第八节：领袖从哪里来？从确信、重复到威望的解释链](PILOT-07-LEADERS-PRESTIGE.md)
-11. [A｜统一精读读本·第九节：信念不轻易改变，为什么观念却天天翻新？](PILOT-08-FIXED-MOBILE-BELIEFS.md)
-12. [A｜统一精读读本·第十节：群体能够被分成几类？匿名、教派、职业与阶级](PILOT-09-GROUP-TAXONOMY.md)
+3. [第一卷第一章｜人站在一起，何时才成为“心理群体”？](PILOT-00-CROWD-DEFINITION.md)
+4. [第一卷第二章（上）｜冲动为何能通向暴行，也能通向英勇？](PILOT.md)
+5. [第一卷第二章（下）｜一船人都看见了，为什么仍可能弄错？](PILOT-02-OBSERVATION.md)
+6. [第一卷第三章｜群体真的不能推理，还是偏爱令人难忘的故事？](PILOT-03-REASON-IMAGES.md)
+7. [第一卷第四章｜一项政治理想，为什么会被勒庞称为“宗教”？](PILOT-04-RELIGIOUS-FORM.md)
+8. [第二卷第一章｜为什么一场突发事件背后，往往有漫长的准备？](PILOT-05-REMOTE-CAUSES.md)
+9. [第二卷第二章｜一句话改变了什么？词义、幻想、经验与理性的四次换位](PILOT-06-IMMEDIATE-FACTORS.md)
+10. [第二卷第三章｜领袖从哪里来？从确信、重复到威望的解释链](PILOT-07-LEADERS-PRESTIGE.md)
+11. [第二卷第四章｜信念不轻易改变，为什么观念却天天翻新？](PILOT-08-FIXED-MOBILE-BELIEFS.md)
+12. [第三卷第一章｜群体能够被分成几类？匿名、教派、职业与阶级](PILOT-09-GROUP-TAXONOMY.md)
 13. [第三卷第二章｜所谓犯罪群体：当一个人觉得自己在尽义务](PILOT-10-CRIMINAL-CROWDS.md)
 14. [第三卷第三章｜陪审团：为什么批评群体的人，又劝人保留它？](PILOT-11-CRIMINAL-JURIES.md)
 15. [第三卷第四章｜选民群体：怀疑投票，却为什么仍保留普选？](PILOT-12-ELECTORAL-CROWDS.md)
@@ -53,7 +53,7 @@
 
 这里必须分清**事实判断和实践判断**。即便某制度有经证实的缺陷，也需要比较实际替代方案、改革成本和纠错渠道，而不是凭缺陷本身推出“马上废除”。这一点到了陪审团、普选与议会篇都会重复出现。
 
-不过，作者从“改革有风险”跳到“几乎只有漫长时间才能改变民族心理”，仍依赖他的强遗传、传统惯性与所谓民族灵魂理论。这也不应被偷换为已经证实的社会改革不可能性。谨慎地比较制度替代，与认定任何主动制度改革都无法有效改变行为，是两种不同主张。
+不过，作者在原序言中还明确断言，制度与法律出自民族心灵，因此**制度本身不能改变这种心灵**，并将深层变化的力量归给**时间一项**。这远比“仓促改革有风险”更强；它依赖他的遗传、传统惯性与所谓民族灵魂理论。这也不应被偷换为已经证实的社会改革不可能性。谨慎地比较制度替代，与认定任何主动制度改革都无法有效改变行为，是两种不同主张。
 
 ### 几何图形与人们眼中的图形：理论、实践为何不同？
 
@@ -112,7 +112,7 @@
 
 勒庞接着断言现代社会进入“群众时代”，民众的集体力量开始压过君主的个人意志。原书提到普通阶层政治参与、工会及劳动组织、议会代表和集体要求，这使“群众”并非只指街上的一群人，而是还涉及**政治动员和长期组织**。
 
-恰恰在此，概念可能滑移。一个人参与工会、一个群体共同罢工、一国拥有普选、一个街头集合短时形成共同情绪，它们不必共享同一套心理机制。历史上公共权利扩大，可以是制度设计、组织协商及长期社会变动的结果，不能只因参与人数增加，就称每个人的有意识判断都在消失。
+恰恰在此，概念可能滑移。一个人参与工会、一个群体共同罢工、一国拥有普选、一个街头集合短时形成共同情绪，它们不必共享同一套心理机制。作者甚至特别强调：在他看来，普通阶层力量的兴起**最初并不是由普选本身直接标记**，更重要的过程是观念逐渐传播、个人结社、工会等组织的形成。这个细节应保留，否则会误把他整套历史解释简化为“有选举便有群众权力”。历史上公共权利扩大，可以是制度设计、组织协商及长期社会变动的结果，不能只因参与人数增加，就称每个人的有意识判断都在消失。
 
 第一卷开头勒庞其实将补一条关键限制：**许多人偶然站在一起还不是心理群体**。因此导论的“群众政治力量上升”，不能自动转成第一卷更强的心理主张：“参与者普遍失去独立自觉”。后者需要观察具体情境中何时发生共同反应、哪些人保留不同意见、多少人参与组织程序。
 
@@ -167,9 +167,9 @@
 
 <!-- V1 原稿 3: PILOT-00-CROWD-DEFINITION.md -->
 
-## A｜统一精读读本·开篇：人站在一起，何时才成为“心理群体”？
+## 第一卷第一章｜人站在一起，何时才成为“心理群体”？
 
-> **原书顺序的第一节**：第一卷第一章（B1C1），以 B1C1-P003–P020 为主读段，并用P021与P029–P030检查责任和道德方向；本稿不是该章全段译本。按 [OUTLINE](OUTLINE.md) 应**先读此节**，随后才读[冲动与道德双向](PILOT.md)、[证言与近察纠错](PILOT-02-OBSERVATION.md)。
+> **原书顺序的第一节**：第一卷第一章（B1C1），以 B1C1-P003–P020 为主读段，并用P021与P029–P030检查责任和道德方向；本稿不是该章全段译本。按 [OUTLINE](OUTLINE.md) 应在**序言、导论后读此章**，随后才读[冲动与道德双向](PILOT.md)、[证言与近察纠错](PILOT-02-OBSERVATION.md)。
 >
 > 底本：现行 [30条批注主数据](../02-annotations/annotations.json)、[N32方法与范围精读](../02-annotations/sentence-samples/N32-method-range-reading.md)、[N25整体类比](../02-annotations/sentence-samples/N25-collective-analogy-reading.md)、[N26无意识与遗传](../02-annotations/sentence-samples/N26-unconscious-heredity-reading.md)。另从[1895 Alcan 本的版次标记与第一卷原文转录](https://fr.wikisource.org/wiki/Psychologie_des_foules/Livre_I)核该章节的原书位置。项目B1C1-P键是 HTML 段序，不是印页。
 
@@ -241,9 +241,9 @@
 
 <!-- V1 原稿 4: PILOT.md -->
 
-## A｜精读试节：冲动为何能通向暴行，也能通向英勇？
+## 第一卷第二章（上）｜冲动为何能通向暴行，也能通向英勇？
 
-> 试节范围：第一卷第二章 §1「冲动、易变和激惹」的 **B1C2-P004–P010**。这是一段连贯阅读单元，不声称读完该章其他小节。原书节标题从 P006 开始；P004–P005 为必要的上文前提，P008–P010 为结论的相邻限制。
+> 精读范围：第一卷第二章 §1「冲动、易变和激惹」的 **B1C2-P004–P010**。这是一段连贯阅读单元，不声称读完该章其他小节。原书节标题从 P006 开始；P004–P005 为必要的上文前提，P008–P010 为结论的相邻限制。
 >
 > 对照：[法文公版电子原文](https://www.gutenberg.org/files/24007/24007-h/24007-h.htm) · [已有 N06 十四句逐句核读](../02-annotations/sentence-samples/N06-hierarchy-reading.md) · [LB-11 当前批注](../02-annotations/02-beliefs-and-institutions.md) · [N06 历史 PDF](../04-visuals/N06-hierarchy-reading.pdf)。P 编号系仓库内 HTML 段序，不是印页。
 
@@ -303,9 +303,9 @@
 
 <!-- V1 原稿 5: PILOT-02-OBSERVATION.md -->
 
-## A｜统一精读读本·第二节：一船人都看见了，为什么仍可能弄错？
+## 第一卷第二章（下）｜一船人都看见了，为什么仍可能弄错？
 
-> 章节：**第一卷第二章第二小节（暗示性与轻信）**。连续阅读主段：**B1C2-P018–P024**，向前借用 P017 的故事引子，向后以 P025 的任务范围限定作边界对照。第一节见 [PILOT](PILOT.md)。这是读本新撰的中文连续论证，不重新计作 N07 句级成果。
+> 章节：**第一卷第二章第二小节（暗示性与轻信）**。连续阅读主段：**B1C2-P018–P024**，向前借用 P017 的故事引子，向后以 P025 的任务范围限定作边界对照。本章上篇见 [冲动与道德](PILOT.md)。这是读本新撰的中文连续论证，不重新计作 N07 句级成果。
 >
 > 原始文本坐标来自 [CHAPTERS](../01-sources/CHAPTERS.md) 的 Gutenberg HTML 段序；[法文转录](https://www.gutenberg.org/files/24007/24007-h/24007-h.htm)、[N07 七段二十句逐句校读](../02-annotations/sentence-samples/N07-observation-reading.md)、[N07 论证复核](../03-comparisons/N07-ARGUMENT-REVIEW.md) 和 [原有证据分级](../01-sources/N07-EVIDENCE-LEVELS.md)。未独立查见 Félix 原书或《科学评论》对应原页。
 
@@ -337,6 +337,10 @@ P018 把此前说明推广为这类集体误认“总是”的机制；P019 进�
 
 尤其 P019 的强句子本身也需要公平阅读：勒庞说的是**群体状态下**的观察，而没有直接声称专家永久失去能力。批评的重心应是“无论任务与个体差异，一律同样不能观察”的强范围是否有证据，而不是自己额外加进“永远”之后再驳倒它。P025 对任务领域的进一步限定亦提醒我们要核邻文。
 
+### 一处不能被海上故事掩盖的证言偏见
+
+在海上误认和尸体辨认的故事之后，勒庞将部分错误特别归给**妇女与儿童**，并把针对儿童的泛化说得非常绝对：他批评司法官通常说孩子不会说谎，随后自己又宣称儿童在那个年龄**总是说谎**，甚至以掷硬币决定被告命运作尖锐夸张的对照（原书第一卷第二章，法文转录印页34–35附近）。这里既发生了**从个别辨认失败到整类人可信度低**的扩大，又混合了**诚实、记忆正确性、受暗示倾向和证言程序**四个不同因素。误认并不等于有意说谎；一次辨认错误不能替全部女性、儿童建立固定能力等级，作者强断也不构成当代司法规则。此前本节主要讲海上集体误认，若不指出同章随后这段带身份偏见的强推，读者容易误以为勒庞只是中性讨论来源依赖。此处只核原书叙述，**没有单独验证历史案件，也没有对现代不同年龄证人可信率作实证结论**。
+
 ### 多人一致，到底还能说明什么？
 
 如果每个人都从一个共同的错误消息获得同样的内容，那么“有十个人同意”不会自动等于十次独立确认。这个提醒比“人多所以必错”更有保存价值，因为它把证言质量的中心从人数移到**来源关系和可交叉核验性**。
@@ -366,9 +370,9 @@ N01 已使用现代证言研究讨论信息来源依赖，但它们并不是直�
 
 <!-- V1 原稿 6: PILOT-03-REASON-IMAGES.md -->
 
-## A｜统一精读读本·第四节：群体真的不能推理，还是只偏爱令人难忘的故事？
+## 第一卷第三章｜群体真的不能推理，还是偏爱令人难忘的故事？
 
-> 原书顺序：**第一卷第三章《群体的观念、推理与想象》**。本节用B1C3-P016–P018的论证转折作为主轴，并从同章§1的观念分类与§3的影像/戏剧/灾难例子接续；不是本章全文新译。前文三节见[读本目录](OUTLINE.md)。群体、个体和同一任务的边界须与[第一卷第一章开篇](PILOT-00-CROWD-DEFINITION.md)一致。
+> 原书顺序：**第一卷第三章《群体的观念、推理与想象》**。本节用B1C3-P016–P018的论证转折作为主轴，并从同章§1的观念分类与§3的影像/戏剧/灾难例子接续；不是本章全文新译。前文按原书顺序见[读本目录](OUTLINE.md)。群体、个体和同一任务的边界须与[第一卷第一章开篇](PILOT-00-CROWD-DEFINITION.md)一致。
 >
 > 直接参照：[1895原书Gutenberg电子转录第一卷第三章](https://www.gutenberg.org/cache/epub/24007/pg24007-images.html)、[N14十句逐句复核](../02-annotations/sentence-samples/N14-reasoning-boundaries-reading.md)、[当前30项批注](../02-annotations/annotations.json)。本篇为**连续可读分析稿**，不是句册重算、现代认知心理学系统综述或针对现实人群的说服术指南。
 
@@ -441,7 +445,7 @@ N01 已使用现代证言研究讨论信息来源依赖，但它们并不是直�
 
 <!-- V1 原稿 7: PILOT-04-RELIGIOUS-FORM.md -->
 
-## A｜统一精读读本·第五节：一项政治理想，为什么会被勒庞称为“宗教”？
+## 第一卷第四章｜一项政治理想，为什么会被勒庞称为“宗教”？
 
 > **第一卷第四章《群体信念的宗教形式》连续精读**。核读原书 **B1C4-P003–P008**（主要审B1C4-P004–P007十句，P003/P008保留邻文）；不是该章全部字句的新中文翻译。承上节[观念、推理和想象力](PILOT-03-REASON-IMAGES.md)，并接到之后第二卷关于信念的形成因素。本文独立连读写作复用[N16宗教形式十句细读](../02-annotations/sentence-samples/N16-religious-form-reading.md)、[LB-15及主数据](../02-annotations/annotations.json)、[1895法语电子原文](https://www.gutenberg.org/cache/epub/24007/pg24007-images.html)，不重计历史句数。
 
@@ -509,7 +513,7 @@ N01 已使用现代证言研究讨论信息来源依赖，但它们并不是直�
 
 <!-- V1 原稿 8: PILOT-05-REMOTE-CAUSES.md -->
 
-## A｜统一精读读本·第六节：为什么一场突发事件背后，往往有漫长的准备？
+## 第二卷第一章｜为什么一场突发事件背后，往往有漫长的准备？
 
 > 进入**第二卷第一章《群体信念和意见的间接因素》**。从 B2C1-P004–P011 的“远因/近因”分层起步，再依原章 B2C1-P024–P035 的制度与教育段落追踪论证，不宣称本节覆盖该章全部未读文字。本篇连读稿接[第一卷第四章信念形式](PILOT-04-RELIGIOUS-FORM.md)，依据[N27远因近因与历史race排序的逐句核读](../02-annotations/sentence-samples/N27-remote-immediate-reading.md)、[N23制度来源](../02-annotations/sentence-samples/N23-institution-origins-reading.md)、[N22教育与流动](../02-annotations/sentence-samples/N22-education-mobility-reading.md)，保留三者已验收的句级研究，不另加任何新计数。
 
@@ -588,7 +592,7 @@ N01 已使用现代证言研究讨论信息来源依赖，但它们并不是直�
 
 <!-- V1 原稿 9: PILOT-06-IMMEDIATE-FACTORS.md -->
 
-## A｜统一精读读本·第七节：一句话改变了什么？词义、幻想、经验与理性的四次换位
+## 第二卷第二章｜一句话改变了什么？词义、幻想、经验与理性的四次换位
 
 > 第二卷第二章《群体意见的直接因素》连续精读新稿；承接[第二卷第一章远近因](PILOT-05-REMOTE-CAUSES.md)。本节阅读原书 §1“词语、图像与套语”至§4“理性”；直接核原书[法语1895电子转录](https://fr.wikisource.org/wiki/Psychologie_des_foules/Livre_II)和[N13词义、联想及失效边界句册](../02-annotations/sentence-samples/N13-word-meaning-reading.md)，同时复用[N14关于群体是否能够推理的句级界线](../02-annotations/sentence-samples/N14-reasoning-boundaries-reading.md)。以下是**有出处的中文连读研究**，不是原书全文翻译，未新计历史审读句数；不把对心理影响的历史描述变成现实受众操纵指南。
 
@@ -658,9 +662,9 @@ N01 已使用现代证言研究讨论信息来源依赖，但它们并不是直�
 
 <!-- V1 原稿 10: PILOT-07-LEADERS-PRESTIGE.md -->
 
-## A｜统一精读读本·第八节：领袖从哪里来？从确信、重复到威望的解释链
+## 第二卷第三章｜领袖从哪里来？从确信、重复到威望的解释链
 
-> **第八轮新增原书顺序精读，2026-11-02**。对应勒庞1895《Psychologie des foules》**第二卷第三章**（§1领袖，§2断言、重复与传染，§3威望），接[第二卷第二章](PILOT-06-IMMEDIATE-FACTORS.md)。直接对照[原版法语公开电子正文](https://fr.wikisource.org/wiki/Psychologie_des_foules/Livre_II)、[N08断言与重复逐句](../02-annotations/sentence-samples/N08-repetition-reading.md)、[N09威望逐句](../02-annotations/sentence-samples/N09-prestige-reading.md)、[N28领袖依附逐句](../02-annotations/sentence-samples/N28-leadership-dependence-reading.md)和[现行总批注](../02-annotations/annotations.json)。**本文不是向现实受众实施影响的操作指南**，只检查历史作者的解释是否符合他自己提供的邻文与限制。并非全文逐句翻译，也未将N01–N32旧句册当成新增研究计数。
+> **原书顺序的中文批评性精读**。对应勒庞1895《Psychologie des foules》**第二卷第三章**（§1领袖，§2断言、重复与传染，§3威望），接[第二卷第二章](PILOT-06-IMMEDIATE-FACTORS.md)。直接对照[原版法语公开电子正文](https://fr.wikisource.org/wiki/Psychologie_des_foules/Livre_II)、[N08断言与重复逐句](../02-annotations/sentence-samples/N08-repetition-reading.md)、[N09威望逐句](../02-annotations/sentence-samples/N09-prestige-reading.md)、[N28领袖依附逐句](../02-annotations/sentence-samples/N28-leadership-dependence-reading.md)和[现行总批注](../02-annotations/annotations.json)。**本文不是向现实受众实施影响的操作指南**，只检查历史作者的解释是否符合他自己提供的邻文与限制。并非全文逐句翻译，也未将N01–N32旧句册当成新增研究计数。
 
 ### 一位领袖本来可能也是追随者
 
@@ -730,9 +734,9 @@ N01 已使用现代证言研究讨论信息来源依赖，但它们并不是直�
 
 <!-- V1 原稿 11: PILOT-08-FIXED-MOBILE-BELIEFS.md -->
 
-## A｜统一精读读本·第九节：信念不轻易改变，为什么观念却天天翻新？
+## 第二卷第四章｜信念不轻易改变，为什么观念却天天翻新？
 
-> **第九轮新写的第二卷第四章《群体的信念和意见的变易范围》连续原创中文精读**（B2C4-P005–P016等主干，详核 P007–P010 及该章后文意见变化）。接[第二卷第三章·领袖、重复与威望](PILOT-07-LEADERS-PRESTIGE.md)。基础为[1895法文公版原典](https://www.gutenberg.org/files/24007/24007-h/24007-h.htm)、[N18信念衰退11句及邻文](../02-annotations/sentence-samples/N18-belief-decline-reading.md)、[N24革命与保守作用的跨章批注](../02-annotations/sentence-samples/N24-revolution-conservatism-reading.md)。全程只写研究评论，不将历史作者关于革命、社会控制的论述改写成实际行动指南；也不重计N01–N32。
+> **第二卷第四章《群体的信念和意见的变易范围》连续原创中文精读**（B2C4-P005–P016等主干，详核 P007–P010 及该章后文意见变化）。接[第二卷第三章·领袖、重复与威望](PILOT-07-LEADERS-PRESTIGE.md)。基础为[1895法文公版原典](https://www.gutenberg.org/files/24007/24007-h/24007-h.htm)、[N18信念衰退11句及邻文](../02-annotations/sentence-samples/N18-belief-decline-reading.md)、[N24革命与保守作用的跨章批注](../02-annotations/sentence-samples/N24-revolution-conservatism-reading.md)。全程只写研究评论，不将历史作者关于革命、社会控制的论述改写成实际行动指南；也不重计N01–N32。
 
 ### 第一处冲突：变动的意见，是否意味着变动的社会？
 
@@ -802,9 +806,9 @@ B2C4-P008写出强烈的诊断：某种重大信念开始遭受价值讨论的**
 
 <!-- V1 原稿 12: PILOT-09-GROUP-TAXONOMY.md -->
 
-## A｜统一精读读本·第十节：群体能够被分成几类？匿名、教派、职业与阶级
+## 第三卷第一章｜群体能够被分成几类？匿名、教派、职业与阶级
 
-> **第十轮新稿（2026-11-02）**，正式进入**第三卷第一章《群体的分类》**，承接[第二卷第四章信念与意见](PILOT-08-FIXED-MOBILE-BELIEFS.md)。这是一篇**可连续阅读的中文批评性解说**，不是把既有N10批注换个标题，也不是原著的整章逐句翻译；逐句核对沿用冻结[N10分类、匿名和范围13句](../02-annotations/sentence-samples/N10-classification-reading.md)、[N11法律/心理命名](../02-annotations/sentence-samples/N11-responsibility-reading.md)、[N12陪审构成与解释竞争](../02-annotations/sentence-samples/N12-jury-evidence-reading.md)和[《乌合之众》1895法语电子转录](https://www.gutenberg.org/files/24007/24007-h/24007-h.htm)。原书分类表B3C1-T01已单独保存，**本篇复用，不重建、不断言历史表格缺失**。
+> 本章正式进入**第三卷第一章《群体的分类》**，承接[第二卷第四章信念与意见](PILOT-08-FIXED-MOBILE-BELIEFS.md)。这是一篇**可连续阅读的中文批评性解说**，不是把既有N10批注换个标题，也不是原著的整章逐句翻译；逐句核对沿用冻结[N10分类、匿名和范围13句](../02-annotations/sentence-samples/N10-classification-reading.md)、[N11法律/心理命名](../02-annotations/sentence-samples/N11-responsibility-reading.md)、[N12陪审构成与解释竞争](../02-annotations/sentence-samples/N12-jury-evidence-reading.md)和[《乌合之众》1895法语电子转录](https://www.gutenberg.org/files/24007/24007-h/24007-h.htm)。原书分类表B3C1-T01已单独保存，**本篇复用，不重建、不断言历史表格缺失**。
 
 ### 一张整齐的表，是否真的意味着对象都能整齐分开？
 
@@ -914,6 +918,10 @@ B2C4-P008写出强烈的诊断：某种重大信念开始遭受价值讨论的**
 
 下一章讨论陪审团时，这个分层会变得格外重要。勒庞一方面批评集体判断易受暗示，一方面又为陪审制度辩护。如果本章已将所有群体的判断都认定为自动机产物，后章为什么还能把陪审的灵活性当成制度优点？答案不应靠替他临时改变群体定义，而应认真比较其对不同任务和机构的证据。
 
+### 再回到章节题目里的“所谓”：一个精确的强弱区分
+
+原书不仅在章题中加上 *dites*，还在 B3C2-P003–P004区分作者先提出的“似乎难以称为犯罪群体”与后来 B3C2-P008 所作的**法律上可称犯罪、心理学上不可称犯罪**的明确分层。前者含 *il semble difficile* 的语气，后者的 *mais non psychologiquement* 更强。两处并读才不会把前者简化成绝对免责，也不应因为它有“似乎”就把后者的概念排除说成含糊。此处的心理学分类是**勒庞历史语境中自行提出的特殊用法**，并非已被现代法律或心理诊断准则认可。
+
 ### 本章的小结：何处值得保留，何处必须拒绝跳跃
 
 | 作者给出的线索 | 有价值的问题 | 不能直接推出 |
@@ -948,6 +956,8 @@ B2C4-P008写出强烈的诊断：某种重大信念开始遭受价值讨论的**
 更大的困难是**职业类别不是“智力”直接量尺**。教授与商人之间的职业差异不能替作者直接量化推理能力，甚至一位受过法学训练的陪审员与从未接触法律证据的人也不一定在所有具体案件上判断更好。作者从“群体决策变化不明显”升级为“个人智力完全不起作用”，已经把一个可能的总体描述扩大成因果零效应。
 
 需要问：裁决“相同”是指不同年份的有罪率接近、惩罚严厉程度接近，还是在完全相同证据条件下对同一案作出相同决定？三者毫不等价。不同年代案件的犯罪类型、法庭指示、证据条件、起诉标准和法律环境都可能改变。若不解释这些差异，所谓“统计证明”还不能承担群体心智能力零效应的强结论。
+
+原句中的 *la statistique prouve que leurs décisions ont été identiques*（原书第三卷第三章、印页154附近）是**勒庞自己声称统计能够证明**，而不是本研究已经复算的结果。这里“identiques（相同）”并没有随附原始样本、统计口径或排除时期变化的比较设计；因此即便引文真实，也必须停在**可追问的历史统计断言**，不能直接升级成“不同教育与职业组成对于任何案件均为零效应”。
 
 ### 引用司法官的话，又为什么不接受他的解释？
 
@@ -1018,7 +1028,7 @@ B2C4-P008写出强烈的诊断：某种重大信念开始遭受价值讨论的**
 
 ### “选民绝不追究承诺”，是一个多强的主张？
 
-B3C4-P008附近的论述将竞选承诺和当选后的表现联系起来，作者进一步断言选民**从来不关心**当选者是否践行其获得支持时的宣言。这里的“从来不”是范围极广的全称。即使某些承诺没有兑现，且某些支持者没有立即追究，也无法据此推出**没有一名选民曾追究**。
+B3C4-P008附近的论述将竞选承诺和当选后的表现联系起来，作者进一步断言选民**从来不关心**当选者是否践行其获得支持时的宣言。这里的“从来不”对应法文原文的 *ne s'est jamais préoccupé*，不是我们替作者加重的语气；但他并未提供能覆盖所有选民的调查样本。这里的“从来不”是范围极广的全称。即使某些承诺没有兑现，且某些支持者没有立即追究，也无法据此推出**没有一名选民曾追究**。
 
 要解释问责，必须把几种完全不同的结果拆开：选民是否**知道**承诺落空、是否**认为**存在客观障碍、是否**重视**这项承诺、是否**有机会**在之后的选举或公共活动中表达不满，以及实际是否**改变支持**。一项问责行为没有成功发生，也不等于当事人从未在意。关于群体“不记得”的心理推断因此需要跨期和个体资料，而不能从某位胜选者继续胜选便倒推全部支持者失忆。
 
@@ -1099,7 +1109,7 @@ B3C4-P008附近的论述将竞选承诺和当选后的表现联系起来，作�
 
 勒庞引用法国革命和1848年议会的不少激烈场景，认为在某些危险时期，议会成员可能表现出极端情绪、迅速改变决定，甚至反过来损害自己的利益。他用这些事例说明群众状态可能**短时占据制度内部**。
 
-然而，接下来的 B3C5-P041前后又说：这种状态并非持续出现，议员在很多情况下能保持个人性。优秀的专业法案可能经过专家长时间准备，议会在技术议题上能够发挥较好的结果。这是全书最重要的**允许范围收缩**的材料之一。
+然而，接下来的 B3C5-P041前后又说：这种状态并非持续出现，议员在很多情况下能保持个人性。此处法文 *Elles ne sont foules qu'à certains moments* 将群体状态限定为**某些时刻**，不是“绝大多数议员始终失去判断力”的松散推测。优秀的专业法案可能经过专家长时间准备，议会在技术议题上能够发挥较好的结果。这是全书最重要的**允许范围收缩**的材料之一。
 
 作者随即试图说优秀法律实质出自一个专业个人，不是群体本身，并把专家称为议会中的临时领袖。可以承认专家贡献重要，但不必因此把**集体审议、修正和监督**全部从产出中剔除。如果某份法案成功便把成绩分给单独专家，失败则全归群体，评价规则便对个人与集体不对称。需要对同一类案件同样记录**成功与失败、个人准备与集体修订的具体贡献**，而不是以结果定义谁是真正作者。
 
@@ -1144,25 +1154,25 @@ B3C4-P008附近的论述将竞选承诺和当选后的表现联系起来，作�
 
 ---
 
-## 合辑溯源与版本清单
+## 章节原稿来源与本次合辑指纹
 
-**本次生成前直接从A分支读回下列16份原稿，并以相同顺序拼入；这是源稿blob指纹，后续修订如发生变更需重新生成：**
+本合辑生成前重新从A Draft分支读取下列十六份原稿，并只做一级标题降一层以便在整卷中保持章层级。每篇内容与分章原稿应逐字一致，除了标题层级变化；下列SHA为本次读取的真实GitHub blob：
 
-1. `PILOT-PREF-SCIENCE-AND-LIMITS.md`｜GitHub blob `2ea195e25e285d29bd05c0a74b2d83512bcce5fe`｜3185字符
-2. `PILOT-INTRO-ERA-OF-CROWDS.md`｜GitHub blob `aa5a85a81ed8652493ce6c7a1b9d458e14d2d32f`｜3255字符
-3. `PILOT-00-CROWD-DEFINITION.md`｜GitHub blob `3a1b5001c54b79e9f2280ca80e5a4a3f69041e67`｜3546字符
-4. `PILOT.md`｜GitHub blob `4a9ca6dbcaef81c73a6d25f2c54778778e7bb4e7`｜3170字符
-5. `PILOT-02-OBSERVATION.md`｜GitHub blob `f6b80f236fa3140e11c1ab40ec44fd19f736dfde`｜3147字符
-6. `PILOT-03-REASON-IMAGES.md`｜GitHub blob `f875f46046c6082376514cf6145d99ccad5f7ab8`｜3625字符
-7. `PILOT-04-RELIGIOUS-FORM.md`｜GitHub blob `9ea30478c8ff155ffc43a167c25a5460b4ceaca0`｜3273字符
-8. `PILOT-05-REMOTE-CAUSES.md`｜GitHub blob `c39fe7e43a5cc00b636552085631b4b80464f372`｜3976字符
-9. `PILOT-06-IMMEDIATE-FACTORS.md`｜GitHub blob `33ade8eadcbe8ca0557a05b82823e8518473f959`｜3928字符
-10. `PILOT-07-LEADERS-PRESTIGE.md`｜GitHub blob `4364b23ed4edb94c3cdc681e6929af6ad8695a1d`｜3949字符
-11. `PILOT-08-FIXED-MOBILE-BELIEFS.md`｜GitHub blob `747081fddd5e0d6f27f362d345c118f659e53e9a`｜3720字符
-12. `PILOT-09-GROUP-TAXONOMY.md`｜GitHub blob `22f5b617e71804da76ddebd6c00a6e89e350ecc7`｜3847字符
-13. `PILOT-10-CRIMINAL-CROWDS.md`｜GitHub blob `c520e4765e517273258c3c9607728777306f31e6`｜3069字符
-14. `PILOT-11-CRIMINAL-JURIES.md`｜GitHub blob `81744eabd07b6f7bb9418408ba43ca1702d2b34c`｜3267字符
-15. `PILOT-12-ELECTORAL-CROWDS.md`｜GitHub blob `f0e63a21a23e9adb6f1ffe2e4712c784551d5bd6`｜3544字符
-16. `PILOT-13-PARLIAMENT-END.md`｜GitHub blob `04e8b3746f35a6d0257cf33c57e21c3d53c88f0d`｜4168字符
+1. `PILOT-PREF-SCIENCE-AND-LIMITS.md`｜GitHub blob `adff53efff0ed9d8e3e3e7c961903f8589b53ec2`｜3232字符
+2. `PILOT-INTRO-ERA-OF-CROWDS.md`｜GitHub blob `e5ce09be076f89426139b16930fb5bd407210422`｜3360字符
+3. `PILOT-00-CROWD-DEFINITION.md`｜GitHub blob `5f150c077c4465c3caa725c122406f9898f56f9e`｜3547字符
+4. `PILOT.md`｜GitHub blob `bbb08ffcf6ee5a7b2e74bd1946b0e91d99f90712`｜3173字符
+5. `PILOT-02-OBSERVATION.md`｜GitHub blob `506461fe6fe54dd01aa2af7b6b79cb16ff3b1e14`｜3517字符
+6. `PILOT-03-REASON-IMAGES.md`｜GitHub blob `a12ae8aaaa9e8d775bfce700a8397c54ad2bbe15`｜3621字符
+7. `PILOT-04-RELIGIOUS-FORM.md`｜GitHub blob `c515d4fdf4ba0bb284661313816c70194a483c92`｜3267字符
+8. `PILOT-05-REMOTE-CAUSES.md`｜GitHub blob `95227fb88568c8a0c595f3720c02e0fcce748b9f`｜3970字符
+9. `PILOT-06-IMMEDIATE-FACTORS.md`｜GitHub blob `3fc809ce0e36c212219cbe5453f0fddf85bc65a5`｜3922字符
+10. `PILOT-07-LEADERS-PRESTIGE.md`｜GitHub blob `ab2a84d2ae4ab6ef96748465247ae5eedaa86c8b`｜3933字符
+11. `PILOT-08-FIXED-MOBILE-BELIEFS.md`｜GitHub blob `d7c72fa4d82040a99fad190360c08d1d6ca4297c`｜3708字符
+12. `PILOT-09-GROUP-TAXONOMY.md`｜GitHub blob `eb9e3dc287e881f9379edb930bea58e62f82b6ab`｜3821字符
+13. `PILOT-10-CRIMINAL-CROWDS.md`｜GitHub blob `7f86cf0b8b63e9b9d7e280fcc83aaf4c90e840c7`｜3356字符
+14. `PILOT-11-CRIMINAL-JURIES.md`｜GitHub blob `701523541e9348ba63293d256149bb5488238141`｜3490字符
+15. `PILOT-12-ELECTORAL-CROWDS.md`｜GitHub blob `3dd7a0813caf4ed4ea108ec20273bc20fde0debf`｜3620字符
+16. `PILOT-13-PARLIAMENT-END.md`｜GitHub blob `52b70ce2bfe1d88d7ea892045292e7e636df6379`｜4258字符
 
-**验收边界**：已从GitHub回读并拼接16个章节源稿，不等于全文完成出版级人类校对、1895首印逐页对校、现代证据系统审查，也不代表B/C历史研究分支已合并。没有启动/运行/触发/创建GitHub Actions/CI。
+**校核限制**：作者侧法文回读与内部路径检验不构成独立人类审读、1895全部印页逐字校勘或现代实证的同行审查。B/C历史研究在另外两个Draft PR。未运行、启用、创建或触发GitHub Actions/CI。
