@@ -1,0 +1,375 @@
+{
+  "schema_version": "1.0",
+  "project": "kant-groundwork-1785",
+  "agent": "A",
+  "review_round": 9,
+  "date": "2026-11-02",
+  "blind_stage": "independent_post_unblind_addendum",
+  "frozen_blind_v1": "e28c7a7767aec1eace506a481459fe401c8cb13b",
+  "head_at_beginning": {
+    "main_pr38": "163ce422cab6a1a283bcf163d12c0a59749e927e",
+    "agent_pr52": "f462bc78064b5eae59fd5242597ceee9998503f9"
+  },
+  "overall_verdict": "REVISE",
+  "typed_claims": {
+    "PRATICAL_FREE_IDEA": "Agent must take itself under idea of freedom in practical deliberation (not knowledge of noumenal freedom)",
+    "MORAL_LAW_CONTENT": "The substantive principle of autonomous universal practical legislation",
+    "INTELLIGIBLE_PRIORITY": "Law of intelligible standpoint claims grounded normative precedence over sensuous inclinations",
+    "CATEGORICAL_BINDING": "Moral law has unconditional authority for finite rational agents",
+    "F_HUMANITY_CONTENT": "Law's specific requirement not merely to use each other rational subject as means",
+    "MOTIVATION_CAUSAL_EXPLANATION": "Explanatory causal theory of how pure reason creates sensuous motives",
+    "SCOUNDREL_RECOGNITION": "Even a corrupted rational agent may express respect/admiration for moral exemplars",
+    "PRACTICAL_SUFFICIENCY_CLAIM": "Kant says freedom idea sufficient for practical confidence in CI despite theoretical limit"
+  },
+  "nodes": [
+    {
+      "id": "RATIONAL_WILL",
+      "kind": "case_agent_type",
+      "status": "assumed_for_conditional_argument",
+      "anchor": "AA448.04-17"
+    },
+    {
+      "id": "FREE_IDEA",
+      "kind": "practical_presupposition",
+      "status": "PASS_AUTHOR_ARGUMENT_TEXT; SOUNDNESS_OPEN",
+      "anchor": "AA448.04-17"
+    },
+    {
+      "id": "AUTONOMY_RECIPROCITY",
+      "kind": "author_conceptual_connection",
+      "status": "PASS_TEXT; SOUNDNESS_OPEN",
+      "anchor": "AA447.01-09"
+    },
+    {
+      "id": "TWO_STANDPOINTS",
+      "kind": "author_practical_architecture",
+      "status": "PASS_TEXT; SUFFICIENCY_OPEN",
+      "anchor": "AA451.01-453.15"
+    },
+    {
+      "id": "GROUND_OF_SENSIBLE",
+      "kind": "grounding_relation_not_normative_by_definition",
+      "status": "PASS_AUTHOR_CLAIM; INTERPRETATION_OPEN",
+      "anchor": "AA453.31-454.05"
+    },
+    {
+      "id": "GROUND_HAS_NORMATIVE_FORCE",
+      "kind": "substantive_normative_bridge",
+      "status": "REVISE",
+      "anchor": "AA453.31-454.05"
+    },
+    {
+      "id": "FINITE_OUGHT_EXPLANATION",
+      "kind": "author_answer_to_imperative_possibility",
+      "status": "PASS_AUTHOR_HAS_REASON; NONCIRCULAR_SOUNDNESS_OPEN",
+      "anchor": "AA454.06-19"
+    },
+    {
+      "id": "MORAL_LAW_CONTENT",
+      "kind": "substantive_universal_law",
+      "status": "REVISE",
+      "anchor": "AA446-447, AA429-438"
+    },
+    {
+      "id": "UNCONDITIONAL_NORMATIVE_PRIORITY",
+      "kind": "core_normative_authority",
+      "status": "REVISE",
+      "anchor": "AA453-454, AA461"
+    },
+    {
+      "id": "COMMON_SCOUNDREL_RECOGNITION",
+      "kind": "common_practical_reason_confirmation",
+      "status": "AUTHOR_CASE_PRESENT; STATUS_NOT_JUSTIFICATION",
+      "anchor": "AA454.20-455.09"
+    },
+    {
+      "id": "SPECIFIC_HUMANITY_RESTRICTION",
+      "kind": "interpersonal_normative_content",
+      "status": "REVISE",
+      "anchor": "AA429, AA437-438"
+    },
+    {
+      "id": "FORMULA_MATERIAL_BRIDGE",
+      "kind": "normative_interpretive_link",
+      "status": "REVISE",
+      "anchor": "AA436-438"
+    },
+    {
+      "id": "PRACTICAL_SUFFICIENCY",
+      "kind": "author_metaphilosophical_scope_claim",
+      "status": "PASS_TEXT_NOT_INDEPENDENT_VERDICT",
+      "anchor": "AA461.07-17"
+    },
+    {
+      "id": "THEORETICAL_FREEDOM_EXPLANATION",
+      "kind": "explanatory_beyond_scope",
+      "status": "AUTHOR_DENIES_KNOWLEDGE; NOT_REQUIRED_FOR_PASS",
+      "anchor": "AA458-459, AA461-462"
+    }
+  ],
+  "edges": [
+    [
+      "RATIONAL_WILL",
+      "FREE_IDEA"
+    ],
+    [
+      "FREE_IDEA",
+      "AUTONOMY_RECIPROCITY"
+    ],
+    [
+      "FREE_IDEA",
+      "TWO_STANDPOINTS"
+    ],
+    [
+      "TWO_STANDPOINTS",
+      "GROUND_OF_SENSIBLE"
+    ],
+    [
+      "GROUND_OF_SENSIBLE",
+      "GROUND_HAS_NORMATIVE_FORCE"
+    ],
+    [
+      "AUTONOMY_RECIPROCITY",
+      "FINITE_OUGHT_EXPLANATION"
+    ],
+    [
+      "TWO_STANDPOINTS",
+      "FINITE_OUGHT_EXPLANATION"
+    ],
+    [
+      "GROUND_HAS_NORMATIVE_FORCE",
+      "FINITE_OUGHT_EXPLANATION"
+    ],
+    [
+      "MORAL_LAW_CONTENT",
+      "FINITE_OUGHT_EXPLANATION"
+    ],
+    [
+      "FINITE_OUGHT_EXPLANATION",
+      "UNCONDITIONAL_NORMATIVE_PRIORITY"
+    ],
+    [
+      "GROUND_HAS_NORMATIVE_FORCE",
+      "UNCONDITIONAL_NORMATIVE_PRIORITY"
+    ],
+    [
+      "MORAL_LAW_CONTENT",
+      "FORMULA_MATERIAL_BRIDGE"
+    ],
+    [
+      "FORMULA_MATERIAL_BRIDGE",
+      "SPECIFIC_HUMANITY_RESTRICTION"
+    ],
+    [
+      "UNCONDITIONAL_NORMATIVE_PRIORITY",
+      "SPECIFIC_HUMANITY_RESTRICTION"
+    ],
+    [
+      "COMMON_SCOUNDREL_RECOGNITION",
+      "PRACTICAL_SUFFICIENCY"
+    ],
+    [
+      "FREE_IDEA",
+      "PRACTICAL_SUFFICIENCY"
+    ]
+  ],
+  "forbidden_edges": [
+    {
+      "from": "COMMON_SCOUNDREL_RECOGNITION",
+      "to": "UNCONDITIONAL_NORMATIVE_PRIORITY",
+      "reason": "Sticker 2014 explicitly warns greater inner worth is not yet unconditional priority"
+    },
+    {
+      "from": "PRACTICAL_SUFFICIENCY",
+      "to": "UNCONDITIONAL_NORMATIVE_PRIORITY",
+      "reason": "Kant's report of practical sufficiency not external proof of its own adequacy"
+    },
+    {
+      "from": "UNCONDITIONAL_NORMATIVE_PRIORITY",
+      "to": "GROUND_HAS_NORMATIVE_FORCE",
+      "reason": "would bootstrap same warrant into alleged independent normative source"
+    },
+    {
+      "from": "SPECIFIC_HUMANITY_RESTRICTION",
+      "to": "FORMULA_MATERIAL_BRIDGE",
+      "reason": "reverse proof direction from conclusion to link"
+    },
+    {
+      "from": "FREE_IDEA",
+      "to": "SPECIFIC_HUMANITY_RESTRICTION",
+      "reason": "freedom idea alone does not entail a particular FH duty"
+    },
+    {
+      "from": "THEORETICAL_FREEDOM_EXPLANATION",
+      "to": "FREE_IDEA",
+      "reason": "mistaken requirement of theoretical freedom proof; Kant explicitly separates practical assumption"
+    }
+  ],
+  "gates": [
+    {
+      "id": "G9_FREE_IDEA_SCOPE",
+      "status": "PASS_TEXT_ONLY",
+      "decision": "Do not conflate presupposition for practical use with theoretical cognition"
+    },
+    {
+      "id": "G9_RECIPROCITY",
+      "status": "PASS_AUTHOR_TEXT; REVISE_JUSTIFICATION",
+      "decision": "free will/moral will connection is argued from positive freedom concept"
+    },
+    {
+      "id": "G9_TWO_STANDPOINTS",
+      "status": "PASS_AUTHOR_ARGUMENT; REVISE_SOUNDNESS",
+      "decision": "Kant explicitly answers circle concern; external philosophical scrutiny still needed"
+    },
+    {
+      "id": "G9_PRIORITY",
+      "status": "REVISE",
+      "decision": "show grounding relation has unconditional normative force rather than merely explanatory force"
+    },
+    {
+      "id": "G9_SCOUTNDREL",
+      "status": "PARTIAL_CONFIRMATION_ONLY",
+      "decision": "admiration of worthy conduct does not prove unconditional precedence"
+    },
+    {
+      "id": "G9_PRACTICAL_SUFFICIENCY",
+      "status": "PASS_AUTHOR_CLAIM; REVISE_INDEPENDENT",
+      "decision": "AA461 says free-idea suffices in practical use, not theoretical explanation of freedom"
+    },
+    {
+      "id": "G9_SPECIFIC_HUMANITY_CONTENT",
+      "status": "REVISE",
+      "decision": "connect abstract authority to protected rational patients by defended AA437-438 material premise"
+    },
+    {
+      "id": "G9_MOTIVATION_EXPLANATION",
+      "status": "NOT_REQUIRED_AS_EXTERNAL_MECHANISM",
+      "decision": "AA459-461 declines causal-explanatory account, no automatic failure of practical morality"
+    }
+  ],
+  "minimal_countermodels": [
+    {
+      "id": "CM9_FREE_AND_HIGH_VALUE",
+      "premise_names": [
+        "free_idea",
+        "higher_worth"
+      ],
+      "bool_variables": [
+        "categorical_authority"
+      ],
+      "fixed": {
+        "free_idea": true,
+        "higher_worth": true
+      },
+      "candidate_models": [
+        {
+          "categorical_authority": false
+        },
+        {
+          "categorical_authority": true
+        }
+      ],
+      "expected_nonentailment_witness": {
+        "categorical_authority": false
+      },
+      "invalid_weak_shortcut": "FREE_IDEA and HIGHER_WORTH entail CATEGORICAL_AUTHORITY",
+      "limitation": "does NOT model Kant AA453-454 grounding and authority bridge"
+    },
+    {
+      "id": "CM9_GROUND_AND_NORM",
+      "premise_names": [
+        "intelligible_is_explanatory_ground"
+      ],
+      "bool_variables": [
+        "normative_priority",
+        "specific_respect"
+      ],
+      "fixed": {
+        "intelligible_is_explanatory_ground": true
+      },
+      "candidate_models": [
+        {
+          "normative_priority": false,
+          "specific_respect": false
+        },
+        {
+          "normative_priority": true,
+          "specific_respect": true
+        }
+      ],
+      "expected_nonentailment_witness": {
+        "normative_priority": false,
+        "specific_respect": false
+      },
+      "invalid_weak_shortcut": "EXPLANATORY_GROUND entails NORMATIVE_PRIORITY and FH_CONTENT",
+      "limitation": "grounding relation is deliberately stipulated weaker than Kant's normative claim"
+    },
+    {
+      "id": "CM9_MORAL_CONTENT_ONLY",
+      "premise_names": [
+        "law_content_known"
+      ],
+      "bool_variables": [
+        "categorical_binding"
+      ],
+      "fixed": {
+        "law_content_known": true
+      },
+      "candidate_models": [
+        {
+          "categorical_binding": false
+        },
+        {
+          "categorical_binding": true
+        }
+      ],
+      "expected_nonentailment_witness": {
+        "categorical_binding": false
+      },
+      "invalid_weak_shortcut": "knowing what the law says entails knowing why it is unconditionally binding",
+      "limitation": "does not prove the actual law non-binding"
+    }
+  ],
+  "academic_positions": [
+    {
+      "id": "ALLISON_2011",
+      "claim": "circle closer to begging the question about presumed freedom; two standpoints offer defense for presupposition and morality",
+      "level": "publisher_official_chapter_abstract_only",
+      "url": "https://academic.oup.com/book/9330/chapter-abstract/156112017"
+    },
+    {
+      "id": "SCHONECKER_2012",
+      "claim": "critical review of Allison stresses AA453 last sentence and 454 synthetic imperative",
+      "level": "authoritative_signed_full_book_review_HTML",
+      "url": "https://ndpr.nd.edu/reviews/kant-s-groundwork-for-the-metaphysics-of-morals-a-commentary/"
+    },
+    {
+      "id": "WARE_2017",
+      "claim": "moral conception of intelligible world already present in GMS III, no simple 1785/1788 proof-reversal",
+      "level": "public_PDF_extracted_select_sections_screen_403",
+      "url": "https://philarchive.org/archive/WARKDO-2"
+    },
+    {
+      "id": "SAUNDERS_2024",
+      "claim": "defends freedom-based route but explicitly not attempting independent proof of moral-law normative authority",
+      "level": "open_publisher_PDF_extracted_select_sections_screen_403",
+      "url": "https://www.tandfonline.com/doi/pdf/10.1080/0020174X.2021.1997798"
+    },
+    {
+      "id": "STICKER_2014",
+      "claim": "scoundrel ordinary reason confirms deduction only partially; higher worth not absolute priority",
+      "level": "publisher_full_HTML_read",
+      "url": "https://www.cambridge.org/core/journals/hegel-bulletin/article/how-can-common-rational-capacities-confirm-the-correctness-of-the-deduction-in-groundwork-iiiand-why-does-it-matter/19E1BA13EF4EF015FD749C2218C3C2F5"
+    }
+  ],
+  "primary_evidence": {
+    "range": "AA4:446-463",
+    "url_pattern": "https://korpora.org/kant/aa04/NNN.html",
+    "access": "digital_AA_German_D1_only_no_1785_or_1786_A1_A2_original_folio"
+  },
+  "validation": {
+    "kind": "in_memory_boolean_models_json_and_edge_acyclicity_only",
+    "not_philosophical_proof_engine": true,
+    "actions_ci": "NEVER_RUN"
+  }
+}
