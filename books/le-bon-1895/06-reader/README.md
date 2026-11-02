@@ -26,9 +26,11 @@
 | 第二卷四章 | [第一章](PILOT-05-REMOTE-CAUSES.md) · [第二章](PILOT-06-IMMEDIATE-FACTORS.md) · [第三章](PILOT-07-LEADERS-PRESTIGE.md) · [第四章](PILOT-08-FIXED-MOBILE-BELIEFS.md) |
 | 第三卷五章 | [第一章](PILOT-09-GROUP-TAXONOMY.md) · [第二章](PILOT-10-CRIMINAL-CROWDS.md) · [第三章](PILOT-11-CRIMINAL-JURIES.md) · [第四章](PILOT-12-ELECTORAL-CROWDS.md) · [第五章](PILOT-13-PARLIAMENT-END.md) |
 
-## 当前一次性静态验收结果
+## 静态验收（按时间线区分）
 
 2026-11-02，作者首次齐稿阶段核查过19份文件、309条相对链接；第一次统稿修订后又回读**21份文件、349条Markdown内部相对链接，0条目标路径缺失**；重新生成的全卷与**16篇修订源稿正文和GitHub blob指纹一致**。逐章改动见[修订日志](V1-REVISION-LOG.md)。该验证是**文件结构/源文一致性检查**，**没有触发或运行GitHub Actions/CI**，也不构成独立的史实同行审查。
+
+**当前阅读整理版（续接核验）**：在PR #45最新分支回读十六篇与合辑，**16/16篇正文块相同，16/16源稿GitHub blob指纹一致**；全卷由63,706字符精简为**60,847字符**，清出16条生产阶段自检末注并将原话存入[逐章来源附注](V1-CHAPTER-SOURCE-NOTES.md)。独立检查24份Markdown共**361条内部相对链接，0个文件路径目标缺失**；结果只证明结构，不宣称外部链接可用或内容终审。
 
 ## 独立审读后的下一步是安全整合与出版级后续检查
 
