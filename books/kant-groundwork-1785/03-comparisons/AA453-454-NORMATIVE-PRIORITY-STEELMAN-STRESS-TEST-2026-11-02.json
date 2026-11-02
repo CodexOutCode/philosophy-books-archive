@@ -43,7 +43,7 @@
       "id": "ONEILL_1989",
       "url": "https://cla.csulb.edu/departments/philosophy/wp-content/uploads/2022/05/rdgrp_ethicsONeill6.pdf",
       "scope": "recursive public self-criticism in rational thought/action; self-discipline rather than alien authority",
-      "read": "public PDF parsed selected pages 51–59 onward; screenshot page0 printed51 successful; not all pages visually checked"
+      "read": "Full 15-page PDF substantial passages checked; parsed text and screenshots actually visually checked book printed pp54 (PDF p3), p59 (PDF p8), p64 (PDF p13). Explicit conditionality in pp54 and 64. NOT 1785 first-print facsimile."
     },
     {
       "id": "SAUNDERS_2024",
@@ -62,6 +62,12 @@
       "url": "https://philarchive.org/archive/KLETSS-3",
       "scope": "regressive method and practical nonphantasm deduction target",
       "read": "previous turn parsed full text relevant §§5, screenshots blocked"
+    },
+    {
+      "id": "ONEILL_1990_CH7",
+      "url": "https://www.cambridge.org/core/books/abs/constructions-of-reason/universal-laws-and-endsinthemselves/FF638CBA018EC0E78FE0ABA6E584A46C",
+      "scope": "Different chapter 'Universal laws and ends-in-themselves', 1990 book pp126–144; specifically discusses FUL/FEI/FKE interpretation",
+      "read": "Publisher summary ONLY; chapter full text not read; no specific inferential conclusions may be attributed"
     }
   ],
   "states": [
@@ -88,6 +94,18 @@
     {
       "id": "H",
       "definition": "Each rational person a material end-in-itself with both negative and positive other-directed duties"
+    },
+    {
+      "id": "T",
+      "definition": "Agent accepts the legitimacy of objective empirical or scientific causal cognition"
+    },
+    {
+      "id": "A",
+      "definition": "Recognition of objective causal order requires the practice of discriminating what agents can and cannot control (O'Neill reconstruction from CPR second analogy)"
+    },
+    {
+      "id": "C",
+      "definition": "Practical public reason norm is unconditionally binding on every sensuously affected rational agent, not contingent on voluntary entry into public discourse"
     }
   ],
   "bridges": [
@@ -160,6 +178,60 @@
         "ONEILL_1989",
         "KLEINGELD_2026"
       ]
+    },
+    {
+      "id": "B_SCIENCE_TO_AGENCY_CONDITIONAL",
+      "from": [
+        "T"
+      ],
+      "to": "A",
+      "evaluative_status": "ONEILL_POSITIVE_ARGUMENT_CONDITIONAL_NOT_INDEPENDENT_PASS",
+      "missing": "O'Neill book p64 explicitly disclaims unconditional proof; objections include whether objective causal judgment requires robust practical freedom or only cognitive discrimination",
+      "source_ids": [
+        "ONEILL_1989",
+        "K452"
+      ]
+    },
+    {
+      "id": "B_AGENCY_TO_PUBLIC_FORM",
+      "from": [
+        "A",
+        "R"
+      ],
+      "to": "L",
+      "evaluative_status": "RECONSTRUCTION_REVISE",
+      "missing": "Distinguish basic practice of cognitive agency from the authority of public practical reason over all proposed moral action; no identity merely by giving names",
+      "source_ids": [
+        "ONEILL_1989",
+        "K452"
+      ]
+    },
+    {
+      "id": "B_CAPACITY_NOT_ACTUAL_UNANIMITY",
+      "from": [
+        "L"
+      ],
+      "to": "C",
+      "evaluative_status": "REVISE_SEPARATE_FROM_MERE_GENERALIZABILITY",
+      "missing": "O'Neill book pp58–59: principles CAN hold for all; this is not that all in fact adopt, assent to, or obey a shared maxim. Requires distinct premise for unconditional authority of every practical action.",
+      "source_ids": [
+        "ONEILL_1989",
+        "K453"
+      ]
+    },
+    {
+      "id": "B_CONDITIONAL_AUTHORITY_TO_HUMANITY",
+      "from": [
+        "C"
+      ],
+      "to": "H",
+      "evaluative_status": "REVISE_CH3_NOT_FULL_FH_EQUIVALENCE_SOURCE",
+      "missing": "Kant AA431.10–18 uses rational beings as ends from second principle as an additional premise; O'Neill ch7 is relevant but only publisher summary checked, so cannot attribute full proof to ch3.",
+      "source_ids": [
+        "K453",
+        "ONEILL_1990_CH7",
+        "ONEILL_1989"
+      ]
     }
   ],
   "stress_cases": [
@@ -211,6 +283,46 @@
       ],
       "interpretation": "Necessary to reason under idea of freedom does not by itself provide observational/theoretical causal proof",
       "scope": "Cannot use to refute Kant's narrower practical account"
+    },
+    {
+      "id": "CM5_SCIENTIFIC_COGNITION_MORAL_SKEPTIC",
+      "premises": {
+        "T": true,
+        "A": true,
+        "R": true,
+        "L": false,
+        "C": false
+      },
+      "targets": [
+        "B_AGENCY_TO_PUBLIC_FORM",
+        "B_CAPACITY_NOT_ACTUAL_UNANIMITY"
+      ],
+      "interpretation": "Agent accepts science and cognitive agency but asks why this demands shared categorical practical standards; to defeat requires O'Neill stronger practice-of-reason self-critique, not just general capability to observe causality",
+      "scope": "Logical test of weak links, not proof this is a coherent full Kantian practical rational agent"
+    },
+    {
+      "id": "CM6_POSSIBLE_UNIVERSAL_NOT_ACTUAL",
+      "premises": {
+        "L": true,
+        "C": false
+      },
+      "targets": [
+        "B_CAPACITY_NOT_ACTUAL_UNANIMITY"
+      ],
+      "interpretation": "Maxim could be adopted by all but is not actually adopted by all; avoid changing 'can' into 'do'. Separate factual unanimity from categorical bindingness; not a Kantian counterexample itself",
+      "scope": "Simple modal-quantifier guard, not critique of O'Neill's careful text"
+    },
+    {
+      "id": "CM7_FORM_RULE_NO_MATERIAL_END",
+      "premises": {
+        "C": true,
+        "H": false
+      },
+      "targets": [
+        "B_CONDITIONAL_AUTHORITY_TO_HUMANITY"
+      ],
+      "interpretation": "Even categorically binding public form at abstract level does not assign end-in-itself status without a premise for respecting rational subjects, as Kant AA431 explicitly uses the second principle",
+      "scope": "Logical non-entailment of reduced premises; not complete critique of Kant's three-formula framework"
     }
   ],
   "limits": [
@@ -230,7 +342,12 @@
     "SCANDREL_REMORSE_EMPIRICAL_EXAMPLE⇒UNIVERSAL_MORAL_LAW_OBJECTIVELY_PROVEN",
     "TO_ACT_AS_IF_FREE⇒THEORETICALLY_DEMONSTRATED_NOUMENAL_FREEDOM",
     "ONEILL_CRITICAL_AUTONOMY⇒KANT_1785_LITERALLY_PROVED_ALL_FUL_FH_DUTIES",
-    "AGENT_A_REVISE_OVERRIDDEN_BY_MAIN_AUTHOR_RESEARCH"
+    "AGENT_A_REVISE_OVERRIDDEN_BY_MAIN_AUTHOR_RESEARCH",
+    "IF_REASON_HAS_AUTHORITY_FOR_ALL=>REASON_HAS_AUTHORITY_PROVEN",
+    "SCIENCE_REQUIRES_PRACTICAL_STANDPOINT_IN_ONEILL=>UNCONDITIONAL_DEDUCTION_CLAIMED_BY_ONEILL",
+    "CAN_HOLD_FOR_ALL=>ALL_ACTUALLY_ADOPT_SAME_ACTION_OR_ASSENT",
+    "ONEILL_CH3_READ=>ONEILL_CH7_FORMULA_EQUIVALENCE_PROVEN",
+    "AA431_THIRD_FORMULA_PREMISE_FROM_SECOND=>FORM_ALONE_DERIVES_HUMANITY"
   ],
   "review": {
     "agent_A_independent": "REVISE",
@@ -239,5 +356,18 @@
     "PR38": "Draft",
     "CI": "not_run"
   },
-  "audit": "books/kant-groundwork-1785/05-audit/AA453-454-ONTOLOGICAL-GROUND-TO-NORMATIVE-PRIORITY-RECONSTRUCTION-2026-11-02.md"
+  "audit": "books/kant-groundwork-1785/05-audit/AA453-454-ONTOLOGICAL-GROUND-TO-NORMATIVE-PRIORITY-RECONSTRUCTION-2026-11-02.md",
+  "conditionality_2026_11_02": {
+    "original_book_pages_checked_visually": [
+      54,
+      59,
+      64
+    ],
+    "O_NEILL_ch3_conditional_p54": "If reason has authority, it is impartial across rational agents; neither specific content nor why it has authority yet established",
+    "O_NEILL_ch3_conditional_p64": "Theoretical knowledge to practical agency argument is not unconditional, raises stakes for the theoretical skeptic",
+    "ONEILL_ch7": "separate text on formula equivalence: publisher abstract only, cannot import whole proof",
+    "quantifier_guard": "can hold for all !== all actually do hold/agree",
+    "agent_A": "REVISE unchanged",
+    "overall_proof_passes": 0
+  }
 }
