@@ -1,0 +1,94 @@
+{
+  "round": 9,
+  "date": "2026-11-02",
+  "agent": "B",
+  "pr": 51,
+  "main_pr": 38,
+  "transcription_visual_checks": {
+    "kind": "TYPESET_Orr_EDITORIAL_PDFS_NOT_AUTHOR_ORIGINAL_IMAGES",
+    "independent_source_groups": 1,
+    "first_pdf": "https://groundlaying.appspot.com/pdf/gms1785.pdf",
+    "second_pdf": "https://groundlaying.appspot.com/pdf/gms1786.pdf",
+    "pdf_0_based_screens": [
+      94,
+      97,
+      98
+    ],
+    "grade": "D1_ORDINATED_TRANSCRIPTION",
+    "readings": [
+      {
+        "id": "p80-MAXIME",
+        "year1785": "Maxime",
+        "year1786": "Maxime",
+        "later1903": "Materie",
+        "author_print_D3": false
+      },
+      {
+        "id": "p80-ALS-AUS",
+        "year1785": "als eigener Gesetzgebung",
+        "year1786": "aus eigener Gesetzgebung",
+        "author_print_D3": false
+      },
+      {
+        "id": "p83-DENN",
+        "year1785": "Dennoch muß",
+        "year1786": "Demnach muß",
+        "author_print_D3": false
+      },
+      {
+        "id": "p84-AUCH",
+        "year1785": "Gesetzen auch äusserlich",
+        "year1786": "Gesetzen äußerlich",
+        "author_print_D3": false
+      },
+      {
+        "id": "p84-ALLER",
+        "year1785": "aller vernünftigen Wesen",
+        "year1786": "aller vernünftigen Wesen",
+        "later1903": "allen",
+        "author_print_D3": false
+      }
+    ]
+  },
+  "script_patch": {
+    "file": "facsimile_probe.py",
+    "fixes": [
+      "prefer declared annotation image URL to derived IIIF path",
+      "IIIF ImageService3 correctly constructs full/max",
+      "reject sub-16-byte fake image responses",
+      "write probe.json when manifest DNS fails"
+    ],
+    "static_readback": true,
+    "local_independent_refactor_test_count": 9,
+    "local_refactor_tests_passed": 9,
+    "repo_script_byte_identical_run": false,
+    "live_network_integration": false,
+    "live_network_error": "DNS NameResolutionError"
+  },
+  "original_image_still_blocked": [
+    {
+      "year": 1785,
+      "pages": [
+        80,
+        83,
+        84
+      ],
+      "D3_new": 0
+    },
+    {
+      "year": 1786,
+      "pages": [
+        80,
+        83,
+        84
+      ],
+      "D3_new": 0
+    }
+  ],
+  "governance": {
+    "CI_run": false,
+    "PR38_modified": false,
+    "PR51_draft": true,
+    "paid_requests_sent": false
+  }
+}
