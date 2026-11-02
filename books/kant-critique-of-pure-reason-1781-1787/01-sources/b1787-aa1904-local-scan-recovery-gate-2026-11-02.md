@@ -51,3 +51,16 @@ python books/kant-critique-of-pure-reason-1781-1787/01-sources/tools/scan_contac
 - 新工具与本文只进入独立 PR #55 `01-sources/`，与主 PR #40的D65有界停止规则一致。
 - **本轮仍无1787 B275–279任何目标页实际视觉、无1904 AA III193纸面实图。** Issue #53 OPEN，主研究#40与独立哲学审查#54不作PASS判定。
 - 仅本地 `py_compile` 和合成PDF离线功能测试；**不创建、启用、触发、运行任何GitHub Actions/CI**。PR继续Draft，不合并。
+
+
+## 2026-11-02｜Digilib 官方接口纠错（修复已提交脚本，不是取得页图）
+
+**已发现上一提交 `fetch_digilib.py@54c2af2` 有两个具体参数错误，已在后续修订 `e3eeda8` 更正：**
+
+1. BBAW 公开机构图像引用采用 `https://digilib.bbaw.de/digitallibrary/servlet/Scaler` 作为 servlet base；不是工具旧例子的 `https://digilib.bbaw.de/digilib/servlet/Scaler`。可复查 [BBAW原版馆藏页面](https://kant.bbaw.de/de/abt-i/die-drei-kritiken) 的1787二版馆录与 [引用同一BBAW digilib域名的独立历史研究材料](https://callingchristians.com/wp-content/uploads/2020/11/the_insignificance_of_corrections_in_ear.pdf) 中的 `digitallibrary/servlet/Scaler?fn=...` 实例。**这验证公共可见的URL语法，不代表当前域名所有目标文件实际可取。**
+2. Digilib [官方Scaler API](https://robcast.github.io/digilib/scaler-api.html)明确 `cont` 是**对比度数值**（不可填 `jpg`），`mo` 可用逗号分隔 `fit,jpg,errcode`。现改为 `mo=fit,jpg,errcode`；后者能够尽量把服务端错误作为HTTP状态返回，避免错误图片被误记为真实原书。原代码默认示例与生成URL路径均已纠正。
+3. 新增 `--dry-run`，只打印构造的URL并声明未取回任何原页，以便由可联网代理先核参数再尝试。默认 `--base` 也改为机构实际context；`pn` 起始必须大于等于1，符合官方目录编号说明。
+
+**本次实际限制：** 网页工具尝试纠正后的 `digitallibrary/servlet/Scaler?fn=/silo10/KANT/CrvB_1787/&pn=1...` 与 `pn=335`，均返回访问不可用；没有任何1787页图返回，不能声称服务端证明目录`pn`的目标索引，也不能认定Script真正端到端通过。1904 AAIII193仍未目视。
+
+**证据门不变**：`B1787_TARGET_PRINT_VISUAL=BLOCKED`、`AA1904_III193_PRINT_VISUAL=BLOCKED`。修复只是**原工具明确缺陷的静态API核对**；不得把功能修复写为「原印页已拿到」或「1904纸面\`muß\`已经证实」。Issue #53保持OPEN，PR #55 Draft，不触发 CI/Actions。
