@@ -68,6 +68,7 @@ CHECKED_CSVS = (
     "d62-category-actuality-proof-licenses-ledger.csv",
     "d63-outer-sense-imagination-reality-ledger.csv",
     "d64-material-origin-present-reality-audit-ledger.csv",
+    "d65-sensibility-outer-actuality-evidence-ledger.csv",
 )
 GRAPH = ROOT / "04-visuals" / "pilot-b-d8-argument-map.json"
 D55_GRAPH = ROOT / "04-visuals" / "d55-actuality-dependency-argument-map.json"
@@ -81,6 +82,7 @@ D61_GRAPH = ROOT / "04-visuals" / "d61-outer-intuition-inner-clock-proof-map.jso
 D62_GRAPH = ROOT / "04-visuals" / "d62-category-objectivity-actuality-proof-map.json"
 D63_GRAPH = ROOT / "04-visuals" / "d63-outer-sense-imagination-reality-proof-map.json"
 D64_GRAPH = ROOT / "04-visuals" / "d64-material-dependence-time-indexed-proof-map.json"
+D65_GRAPH = ROOT / "04-visuals" / "d65-sensible-givenness-outer-reality-gates.json"
 TODO = ROOT / "00-control" / "TODO.md"
 
 
@@ -220,11 +222,12 @@ def main() -> int:
     d62_graph_count = validate_graph(D62_GRAPH, source_ids, errors, "D62 argument map")
     d63_graph_count = validate_graph(D63_GRAPH, source_ids, errors, "D63 argument map")
     d64_graph_count = validate_graph(D64_GRAPH, source_ids, errors, "D64 argument map")
+    d65_graph_count = validate_graph(D65_GRAPH, source_ids, errors, "D65 argument map")
     d56x_graph_count = validate_graph(D56X_GRAPH, source_ids, errors, "D56X supplemental argument map")
     todo_count = validate_todo(errors)
     print(json.dumps(
         {"ok": not errors, "csv_records": csv_counts,
-         "graphs": {"pilot": graph_count, "d55": d55_graph_count, "d56": d56_graph_count, "d56x": d56x_graph_count, "d57": d57_graph_count, "d58": d58_graph_count, "d59": d59_graph_count, "d60": d60_graph_count, "d61": d61_graph_count, "d62": d62_graph_count, "d63": d63_graph_count, "d64": d64_graph_count},
+         "graphs": {"pilot": graph_count, "d55": d55_graph_count, "d56": d56_graph_count, "d56x": d56x_graph_count, "d57": d57_graph_count, "d58": d58_graph_count, "d59": d59_graph_count, "d60": d60_graph_count, "d61": d61_graph_count, "d62": d62_graph_count, "d63": d63_graph_count, "d64": d64_graph_count, "d65": d65_graph_count},
          "todo_tasks": todo_count, "errors": errors},
         indent=2, ensure_ascii=False
     ))
