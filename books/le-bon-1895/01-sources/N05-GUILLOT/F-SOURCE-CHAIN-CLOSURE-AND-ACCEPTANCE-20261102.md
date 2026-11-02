@@ -6,7 +6,7 @@
 
 | 证据问题 | 当前最高级别 | 直接原件或具体可查出处 | 状态 |
 |---|---|---|---|
-| **1895 Le Bon 本文教育犯罪统计的原印分母** | **初版同一PDF扉页＋印页80原印图像已见**（E独立PR#43） | [1895 Alcan初版见证](../N03-LATER-EDITION/E-1895-PRINT-P80-VISUAL-VERIFICATION.md)：227/100,000→552仍印133%；同分母数学上为约143.17% | **已证排印、不等于已证统计来源** |
+| **1895 Le Bon 本文教育犯罪统计的原印分母** | **初版同一PDF扉页＋印页80原印图像已见**（E独立PR#43） | [1895 Alcan初版见证](https://github.com/Urizums/edit-Philosophy-book-adaptation/blob/research/lebon-E-first-edition-variants-20261101/books/le-bon-1895/01-sources/N03-LATER-EDITION/E-1895-PRINT-P80-VISUAL-VERIFICATION.md)：227/100,000→552仍印133%；同分母数学上为约143.17% | **已证排印、不等于已证统计来源** |
 | **Guillot实际印页及六项数字** | **原印图像已见**；不是此前p314仅OCR | [Guillot原书印页312](F-GUILLOT-PRINT-P312-VISUAL-AUDIT-20261102.md)：73/218、5/14、67/113、214/610、15/56、411/1216；手动合计785/2227 | **已证，旧误页码312/314已纠正** |
 | **Guillot对表XIX的指称** | **Guillot p312原印图字已见** | 原印 `dernière statistique (tableau XIX)` 和 `accusés`，仅证明书中明确提及一张表；[带页证新版关系图](SOURCE-NETWORK-F-20261102.json) | **“指称”已证，“官方表本体”未证** |
 | **1890 Dupuy如何描述Guillot/Réville** | **1890评论原印两页历史已见** | [Ernest Dupuy《Revue pédagogique》16(1):456–457](https://education.persee.fr/doc/revpe_2021-4111_1890_num_16_1_7389_t1_0456_0000_1)。可直接说“Dupuy转述Réville”，不能写成Réville亲笔 | **已证二手同时代报道** |
