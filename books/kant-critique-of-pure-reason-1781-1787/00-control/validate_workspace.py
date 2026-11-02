@@ -20,6 +20,7 @@ ROOT = Path(__file__).resolve().parents[1]
 SOURCE_DIR = ROOT / "01-sources"
 CHECKED_CSVS = (
     "source-register.csv",
+    "b1787-original-print-candidate-ledger.csv",
     "pilot-b-section26-premise-bridge-audit.csv",
     "pilot-b-recognition-b16-b20-crosswalk.csv",
     "pilot-b-section26-three-route-comparison.csv",
