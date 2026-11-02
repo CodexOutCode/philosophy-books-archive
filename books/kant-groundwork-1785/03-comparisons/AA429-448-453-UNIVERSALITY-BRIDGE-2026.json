@@ -88,6 +88,24 @@
       "at": "AA4:429.29-430.09; 437.34-438.07, third-party reconstruction Kleingeld 2020/2024",
       "claim": "Agent-focused actual-consent theory offered as contested interpretation of how to apply mere-means prohibition; it does not itself prove that the prohibition is objectively binding",
       "type": "third_party_exegetical_hypothesis_NOT_KANT_TEXT"
+    },
+    {
+      "id": "FALSE_PROMISE_FUL_CASE",
+      "at": "AA4:421-422",
+      "claim": "False promise fails universal law test because its practical means is undermined by simultaneously willed universal maxim",
+      "type": "attested_Kant_case_author_argument"
+    },
+    {
+      "id": "FALSE_PROMISE_FH_CASE",
+      "at": "AA4:429.29-430.09",
+      "claim": "False promise violates recipient's status because agent's deception cannot be endorsed as treatment/purpose, with einstimmen meaning contested",
+      "type": "attested_Kant_case_competing_exegesis"
+    },
+    {
+      "id": "NONINSTRUMENTAL_HARM_SCOPE",
+      "at": "Kleingeld 2024 §3; Agent A PR52",
+      "claim": "Wrongful harm may occur with no instrumental use; violating FH is broader than mere-means cases; positive-beneficence-only account disputed",
+      "type": "third_party_argument_NOT_1785_text"
     }
   ],
   "bridge_obligations": [
@@ -152,6 +170,16 @@
       "to": "CONSENT_APPLICATION_THEORY",
       "missing_if_not_secured": "Whether the third-party consent account accurately characterizes application of Kant's Humanity Formula under AA429/AA430/AA438, including consent under mistake and independent duties. Connection is interpretive reconstruction, NOT derivation of objective morality; objective foundation remains separately OPEN.",
       "verdict": "INTERPRETIVE_TEST_OPEN_NOT_NORMATIVE_DERIVATION"
+    },
+    {
+      "id": "B_TWO_FORMULAE_ONE_CASE",
+      "from": [
+        "FALSE_PROMISE_FUL_CASE",
+        "FALSE_PROMISE_FH_CASE"
+      ],
+      "to": "THREE_FORMULAE",
+      "missing_if_not_secured": "Same verdict against one deceptive promise maxim does not establish equivalence of universal law and humanity formulas for all possible maxims or normativity of each formula",
+      "verdict": "LOCAL_PASS_TEXT_GLOBAL_EQUIVALENCE_REVISE"
     }
   ],
   "countermodels": [
@@ -221,17 +249,34 @@
     "ACTUAL_CONSENT_EXISTS_IMPLIES_ENTIRE_ACTION_PERMITTED",
     "NOT_MERE_MEANS_IMPLIES_POSITIVE_BENEFICENCE_DUTIES_DISCHARGED",
     "UNAVOIDABLY_CANNOT_CONSENT_PHRASE_PROVES_ACTUAL_OR_POSSIBLE_CONSENT_READING_EXCLUSIVELY",
-    "AGENT_FOCUSED_CONSENT_THEORY_2024_IS_ALREADY_KANT_1785_LITERAL_THESIS"
+    "AGENT_FOCUSED_CONSENT_THEORY_2024_IS_ALREADY_KANT_1785_LITERAL_THESIS",
+    "SINGLE_FALSE_PROMISE_COVERDICT_PROVES_UNIVERSAL_FORMULA_EQUIVALENCE",
+    "NONINSTRUMENTAL_HARM_MUST_ONLY_BE_FAILURE_OF_POSITIVE_BENEFICENCE",
+    "EINSTIMMEN_ONLY_MEANS_VALID_CONTRACT_AUTHORIZATION",
+    "AGENT_A_ARCHIVAL_READY_PROVES_SEVEN_PHILOSOPHY_GATES"
   ],
   "review": {
-    "independent_philosophy_review": "0/7 unchanged",
+    "independent_philosophy_review": "Agent A PR52 received independent two core gate REVISE; final project proof passes 0/7 (not no independent review)",
     "author_side_verified": true,
     "all_validator_scripts_run": false,
     "pr": 38,
     "draft": true,
-    "CI_disabled": true
+    "CI_disabled": true,
+    "agent_a_pr52": {
+      "pr_url": "https://github.com/Urizums/edit-Philosophy-book-adaptation/pull/52",
+      "blind_v1_commit": "e28c7a7767aec1eace506a481459fe401c8cb13b",
+      "blind_blob_unchanged_sha": "6afe318446d9b9900ec9fdbf1c6023baf4ef4479",
+      "head_at_intake": "13eaae3d8bef499291572c693bc6a27d4aa052b2",
+      "files": 20,
+      "scope": "07-independent-review only",
+      "archival_status": "REVIEW_READY",
+      "gate_A": "REVISE",
+      "gate_B": "REVISE",
+      "total_philosophy_proof_passes": 0,
+      "main_acceptance": "05-audit/PR52-AGENT-A-INDEPENDENT-REVIEW-INTAKE-2026-11-02.md"
+    }
   },
-  "followup": "Six consent-case matrix and Kleingeld 2024 add an interpretation gate, distinct from independent normative proof. New bridge B_CONSENT_APPLICATION_VS_VALIDITY points outward to the separate theory (no circular self-edge), not backward as proof of H_OBJECTIVE. A1/A2 original p80/p84 images still missing.",
+  "followup": "Agent A PR52 independent review accepted as REVISE; two hard gates autonomy-to-universal moral law and universal moral law-to-humanity material end still need direct non-circular proof. Agent B historical facsimile evidence remains unverified.",
   "formula_unity_436_438_2026": {
     "text_436_08_10": "deren die eine die anderen zwei von selbst in sich vereinigt",
     "literal_scope": "ONE of the three contains the other two; not EACH of the three",
