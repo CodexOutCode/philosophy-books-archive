@@ -836,3 +836,10 @@ D31 两份 ledger 的 R31 裸编号会碰撞；跨文件必须引用路径#ID，
 - **真实PR差异审计**：GitHub compare main vs branch behind 2/ahead 710；main新增改动唯一目标`books/le-bon-1895/00-control/TODO.md`，与康德分支151文件无同路径重合；当前`mergeable=false`仍不能推成“已证真实冲突”或“已证可合并”，不做合并/触发CI。
 - 官方BBAW 1787二版G18<2>原印正文Digicat阅读器JS受阻，Google Books与IA本轮也未给出B正文实页；**新核B1787正文原印页0张**。1790第三版与1781/1794影印、1787标题页均不可算二版正文验收。
 - D65本链`AUTHOR_RESEARCH_BOUNDED_COMPLETE`不撤销；下一步请主代理按`MASTER-REVIEW-D65.md`加本补充按门判决，新增非循环性结论或原印图必须有新证据，不再机械开启D66。
+
+
+## D65后｜2026-11-02 原印误检/PR状态再核
+
+- 补充[主代理原典/原印/PR状态证据](./MASTER-REVIEW-EVIDENCE-UPDATE-2026-11-02.md)的 E/F节：KCPR-148 BBAW新数字版三部批判书仍将来纳入，旧BBAW G18<2>影印入口当前未直出目标正文；KCPR-149确认BSB `bsb10044864` 是1795印本、ETH `7834525` 是1790第三版，均排除。真正1787 B版正文图**0张目视，仍BLOCKED**。
+- 同一PR曾于HEAD`7b66513e...`显示`mergeable=true`，后续HEAD`d63c06d1...`及`237aa206...`显示`false`；只保存精确快照、不认定稳定可合并/有确定冲突。main新增2次提交只有Le Bon TODO，PR作者侧文档的8个相对链接有实际文件目标。Draft不动、Actions/CI绝对禁用。
+- **仍应由主代理作学术验收，而不是机械D66研究**；可用新原印图、独立哲学审稿或具体原典问题重新有界开工。
