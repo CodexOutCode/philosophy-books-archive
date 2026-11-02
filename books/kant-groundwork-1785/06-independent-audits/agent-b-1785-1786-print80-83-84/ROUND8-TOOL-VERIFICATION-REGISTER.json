@@ -1,0 +1,64 @@
+{
+  "date": "2026-11-02",
+  "round": 8,
+  "agent": "B",
+  "repo": "Urizums/edit-Philosophy-book-adaptation",
+  "pr": 51,
+  "main_pr": 38,
+  "delivered_script": "facsimile_probe.py",
+  "local_checks": {
+    "command": "python facsimile_probe.py --self-test",
+    "tests_passed": 6,
+    "tests_failed": 0,
+    "syntax_check": "python -m py_compile facsimile_probe.py",
+    "syntax_passed": true,
+    "network_integration_passed": false,
+    "network_failure": "URLError [Errno -3] Temporary failure in name resolution"
+  },
+  "manifest": {
+    "url": "https://digital.ub.uni-paderborn.de/i3f/v20/8074371/manifest",
+    "retrieved_as_json_via_web": true,
+    "section_range_label": "Zweyter Abschnitt.",
+    "first_canvas_url": "https://digital.ub.uni-paderborn.de/i3f/v20/8074371/canvas/8078947",
+    "range_first_print_page_assumed": 25
+  },
+  "candidate_targets": [
+    {
+      "printed_page": 80,
+      "range_index_zero_based": 55,
+      "canvas_id": "8079002",
+      "is_page_number_verified_by_pixels": false,
+      "all_image_access": "BLOCKED"
+    },
+    {
+      "printed_page": 83,
+      "range_index_zero_based": 58,
+      "canvas_id": "8079005",
+      "is_page_number_verified_by_pixels": false,
+      "all_image_access": "BLOCKED"
+    },
+    {
+      "printed_page": 84,
+      "range_index_zero_based": 59,
+      "canvas_id": "8079006",
+      "is_page_number_verified_by_pixels": false,
+      "all_image_access": "BLOCKED"
+    }
+  ],
+  "artifact_policy": {
+    "script_download_does_not_imply_D3": true,
+    "stores_sha256": true,
+    "image_magic_check": true,
+    "only_manifest_declared_image_urls": true,
+    "visual_human_approval_required": true
+  },
+  "disqualified_material": {
+    "url": "https://mouseia.org/texts/kant-groundwork",
+    "type": "1911 AA-derived original German text, not historical 1785/1786 scan"
+  },
+  "new_D3_A1": 0,
+  "new_D3_A2": 0,
+  "pr38_unmodified": true,
+  "pr51_draft": true,
+  "CI_or_actions_ran": false
+}
