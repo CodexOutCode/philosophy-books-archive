@@ -51,7 +51,7 @@ E_NOW:   现在确实存在某特定外在对象
 
 1. Chignell 正文 pp.488、506–507 **主动限定**自己攻击的是`causal refutation`、并提倡日后研究 `conceptual-semantic` 的空间表象条件进路。不能将他的“因果式路线失败”偷换成“康德一切反观念论证明均失败”。
 2. “内部时钟”是在揭示从经验偶然性到必然性升级的问题；**并非**已构造康德一切先验条件都允许的有效无外物世界。D65对强反模型的自限继续有效。
-3. Dicker 2011对Chignell的正式回应确实存在（另有Chignell2011答复及Dicker2012），本次未读全文，因此不能报“学术争论已经裁定”。
+3. Dicker 2011对Chignell的正式回应确实存在，且Dicker 2012再次发表答辩；**Dicker这两篇的完整正文仍未取得**。Chignell2011的回应全文已在[2011续核审稿](chignell-2011-revisited-fulltext-three-objections-nonblind.md)中直接读取、审查；这不等于已读Dicker本人全文，也不意味着学术争论已经裁定。
 4. 本轮另外读了 Francis K. Peddle, [*Kant's Refutation of Idealism and the Ontological Argument*](https://archive.dominicanu.ca/sites/default/files/pdfs/Kant%27s%20Refutation%20of%20Idealism%20and%20the%20Ontological%20Argument.pdf), **2014年7月稿**，涵盖B275修订、A370–380和本体论证明联系。它提出更强的超验对象/非时间性持存解释，但在AA III191–193的语法上，**经验持存者与物自身/超验对象不允许直接同一化**；故列为`COMPETING_NONCAUSAL_METAPHYSICAL_READING`，不是该文已经证明外在者即noumenon。Peddle文件可提取全文，截图接口显示`DisabledError`，没有PDF印刷页目视。其论文编成2014，不能根据搜索引擎最近抓取或新上传日期误报为2024新作。
 
 ## 4. 对 PR #40 / D65 的实际验收增量
