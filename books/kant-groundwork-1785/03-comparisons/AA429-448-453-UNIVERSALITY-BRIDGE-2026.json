@@ -22,7 +22,12 @@
     "AA4:442.01-05",
     "AA4:443.03-19",
     "AA4:444.01-27",
-    "AA4:444.28-445.15"
+    "AA4:444.28-445.15",
+    "AA4:389.11-23",
+    "AA4:445.01-15",
+    "AA4:454.06-19",
+    "AA4:461.07-17",
+    "AA4:463.21-33"
   ],
   "source_level": "AA digital text checked here; earlier AA1903 facsimile checks are separate; no new A1/A2 D3 evidence",
   "claims": [
@@ -175,6 +180,36 @@
       "at": "AA4:431,433,438; Eckert-Kuang 2025 §4",
       "claim": "A rational agent's ends may furnish reasons and particular duties to others only through an already-justified higher-order universal law; individual ends alone do not prove every specific categorical restriction",
       "type": "third_party_positive_model_under_main_agent_pressure"
+    },
+    {
+      "id": "GIII_START_MORAL_CONCEPT",
+      "at": "AA4:389.11-23; AA4:445.01-15",
+      "claim": "Kant starts from socially acknowledged unconditional moral concepts and Part II analyses their formal principle; this is not deduction from completely morality-neutral assumptions",
+      "type": "author_text_plus_Kleingeld2026_regressive_method_interpretation"
+    },
+    {
+      "id": "GIII_NONPHANTASM_TASK",
+      "at": "AA4:445.08-15",
+      "claim": "Need synthetic practical inquiry to show that categorical morality is not a mere Hirngespinst; Third Part aims to justify possibility and validity of imperatives for finite rational wills",
+      "type": "author_explicit_proof_task_scholar_interpretation"
+    },
+    {
+      "id": "GIII_SYNTHETIC_ADD_PURE_WILL",
+      "at": "AA4:454.06-19",
+      "claim": "Kant adds the idea of a pure rational will to sensuously affected will as ground of categorical ought, roughly as categories are added to sensible intuition",
+      "type": "author_explicit_analogy_not_theoretical_freedom_proof"
+    },
+    {
+      "id": "GIII_AUTHOR_PRACTICAL_SUFFICIENCY",
+      "at": "AA4:461.07-17",
+      "claim": "Necessary practical presupposition of idea of freedom is said by Kant to suffice for practical conviction of CI and moral law validity",
+      "type": "author_positive_practical_argument_not_independent_acceptance"
+    },
+    {
+      "id": "GIII_EXPLANATION_LIMIT",
+      "at": "AA4:463.21-33",
+      "claim": "Author calls argument Deduction while recognizing absolute practical necessity cannot be made fully intelligible, and reason refuses to ground it in empirical interest",
+      "type": "author_explicit_limit_not_deduction_retraction"
     }
   ],
   "bridge_obligations": [
@@ -336,6 +371,35 @@
       "to": "PARTICULAR_DUTY_VS_ENDSETTING_REASON",
       "missing_if_not_secured": "Need noncircular justification of shared authority, plus mediating higher-order universal law distinguishing defeasible reason to consider another's end, specific directed duty, and strict categorical prohibition; competing ends/emergency/public-space countercases.",
       "verdict": "SCHOLARLY_POSITIVE_BRIDGE_STILL_REVISE"
+    },
+    {
+      "id": "B_GIII_NONPHANTASM_METHODOLOGY",
+      "from": [
+        "GIII_START_MORAL_CONCEPT"
+      ],
+      "to": "GIII_NONPHANTASM_TASK",
+      "missing_if_not_secured": "Historical-exegetical aim E1 starts from acknowledged moral concepts, then asks about a priori validity. Kleingeld 2026 compares Prolegomena; interpretive support is not an independent proof that initial moral cognition is veridical.",
+      "verdict": "NEW_SCHOLARLY_INTERPRETATION_SUPPORTED_TEXT_NOT_INDEPENDENT_PASS"
+    },
+    {
+      "id": "B_GIII_PRACTICAL_NORMATIVE_PRIORITY",
+      "from": [
+        "GIII_NONPHANTASM_TASK",
+        "GIII_SYNTHETIC_ADD_PURE_WILL",
+        "F_FOR_ALL"
+      ],
+      "to": "GIII_AUTHOR_PRACTICAL_SUFFICIENCY",
+      "missing_if_not_secured": "Why does pure/intelligible standpoint have unconditionally normative priority over a finite agent's sensible motives? Freedom idea practical necessity is not sufficient by itself unless this bridge is justified. No inference from scientific categories analogy to theoretical reality of freedom.",
+      "verdict": "AGENT_A_REVISE_REMAINS"
+    },
+    {
+      "id": "B_GIII_LIMIT_VS_JUSTIFICATION",
+      "from": [
+        "GIII_AUTHOR_PRACTICAL_SUFFICIENCY"
+      ],
+      "to": "GIII_EXPLANATION_LIMIT",
+      "missing_if_not_secured": "Recognize Kant's simultaneous practical conviction claim (461) and theoretical explanatory limit (463). Does not validate normativity, nor make prior argument collapse because no causal explanation of freedom/interest is given.",
+      "verdict": "TEXT_COMPATIBILITY_PASS_AUTHOR_SIDE__INDEPENDENT_VALIDITY_REVISE"
     }
   ],
   "countermodels": [
@@ -423,7 +487,12 @@
     "NON_INTEREST_OBJECT_BASED_PERFECTION_WAS_NOT_TARGETED_BY_KANT",
     "SELF_LEGISLATED_REQUIRES_PERSONALLY_ENACTING_OR_REVOKING_MORAL_LAW",
     "ONE_PERSON_CHOOSES_AN_END_IMPLIES_ANY_OTHER_PERSON_ABSOLUTELY_BANNED_FROM_INTERFERING",
-    "KANT_AA445_UNPROVED_TRUTH_MEANS_KANT_MORALITY_IS_FALSE"
+    "KANT_AA445_UNPROVED_TRUTH_MEANS_KANT_MORALITY_IS_FALSE",
+    "AA461_PRACTICAL_SUFFICIENCY_IMMEDIATELY_ENTAILS_EXTERNAL_PROOF_PASS",
+    "AA463_CANNOT_EXPLAIN_ABSOLUTE_NECESSITY_IMPLIES_DEDUCTION_RETRACTED",
+    "NO_MORALITY_NEUTRAL_AXIOMS_PROVEN_IMPLIES_KANT_EXPLICIT_RESGRESSIVE_EXEGESIS_FAILS",
+    "CATEGORIES_TO_SENSIBILITY_ANALOGY_ENTAILS_THEORETICAL_PROOF_OF_FREEDOM",
+    "NEW_2026_SCHOLARLY_READING_OVERRIDES_AGENT_A_REVISE_OR_EARLY_PRINT_VERIFICATION"
   ],
   "review": {
     "independent_philosophy_review": "Agent A PR52 received independent two core gate REVISE; final project proof passes 0/7 (not no independent review)",
@@ -446,7 +515,7 @@
       "main_acceptance": "05-audit/PR52-AGENT-A-INDEPENDENT-REVIEW-INTAKE-2026-11-02.md"
     }
   },
-  "followup": "AA441-445 Kantian rebuttal of rational perfection now integrated. Recast C-A1 as nonobject independent reason rather than perfection object; distinguish constitutive self-legislation vs individual act; test if others' ends create reasons vs strict duties under prior universally valid law. Independent full-gate REVISE, Agent B historical images pending.",
+  "followup": "Review the noncircular priority of pure reason/intelligible standpoint over sensuously affected will in AA453-454, distinguishing Kant's historical nonphantasm deduction aim from modern morality-neutral skeptic proof. Agent A REVISE still valid; Agent B primary facsimiles separate.",
   "formula_unity_436_438_2026": {
     "text_436_08_10": "deren die eine die anderen zwei von selbst in sich vereinigt",
     "literal_scope": "ONE of the three contains the other two; not EACH of the three",
@@ -579,5 +648,25 @@
     ],
     "philosophy_external_gate_change": "REVISE unchanged",
     "original_A1_A2_D3_added": 0
+  },
+  "aa389_445_454_461_463_new_2026": {
+    "source": "https://philarchive.org/archive/KLETSS-3",
+    "published": "2026-06-04",
+    "doi": "10.1515/kant-2025-0040",
+    "screenshot_attempt": "PDF pages 17,23,24 web screenshot HTTP403; source read via parsed full-text only",
+    "interpretation": "Kleingeld 2026 Prolegomena regressive analytic to synthetic validity of moral-practical knowledge",
+    "gates": {
+      "E1": "historical/exegetical task under competing interpretations",
+      "E2": "practical normativity priority REVISE",
+      "E3": "extra modern morality-neutral skeptical derivation not necessarily intended by original",
+      "E4": "theoretical causal explanation formally beyond human knowledge",
+      "E5": "humanity material content and duties still REVISE"
+    },
+    "files": [
+      "books/kant-groundwork-1785/05-audit/AA389-445-454-461-463-2026-KLEINGELD-PHANTASM-PRACTICAL-DEDUCTION-GATE.md",
+      "books/kant-groundwork-1785/03-comparisons/AA389-445-454-461-463-KLEINGELD-2026-PROOF-TARGETS.json"
+    ],
+    "independent_proof_passes_added": 0,
+    "agent_B_historical_D3_added": 0
   }
 }
