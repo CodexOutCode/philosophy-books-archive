@@ -27,7 +27,8 @@
     "AA4:445.01-15",
     "AA4:454.06-19",
     "AA4:461.07-17",
-    "AA4:463.21-33"
+    "AA4:463.21-33",
+    "AA4:421-424 and AA4:429-430 paired strict/wide structural equivalence (O'Neill ch7)"
   ],
   "source_level": "AA digital text checked here; earlier AA1903 facsimile checks are separate; no new A1/A2 D3 evidence",
   "claims": [
@@ -240,6 +241,30 @@
       "at": "AA4:431.10-18",
       "claim": "Kant explicitly derives autonomy/third formulation by using first formula's universal form AND second formula's rational being as an end as its subjective end. Author does not present that passage as derivation of Humanity matter from form alone.",
       "type": "author_explicit_two_premise_structure"
+    },
+    {
+      "id": "ONEILL_CH7_INTENSIONAL_EQUIVALENCE",
+      "at": "O'Neill 1990 Constructions of Reason ch7 pp126-144 public third-party HTML text transcription",
+      "claim": "Same outputs on a few maxims (extensional) are insufficient; O'Neill proposes an explanation of WHY FUL and FEI give same maxim verdicts (intensional); normative justification of principle remains distinct",
+      "type": "third_party_full_chapter_text_transcription_not_original_print_facsimile"
+    },
+    {
+      "id": "ONEILL_CH7_STRICT_BRIDGE",
+      "at": "Kant AA4:424 and 429-430; O'Neill ch7 pp131-139",
+      "claim": "FUL contradiction-in-conception and FEI no-mere-means are proposed to align via the possibility of affected rational agents participating in maxims without bypassed agency",
+      "type": "scholarly_structural_equivalence_claim_open"
+    },
+    {
+      "id": "ONEILL_CH7_WIDE_BRIDGE",
+      "at": "Kant AA4:424 and 430; O'Neill ch7 pp133-140",
+      "claim": "FUL contradiction-in-will and FEI positive imperfect beneficence are proposed to align via vulnerable finite rational agents preserving capacity for agency and providing selective aid",
+      "type": "scholarly_structural_equivalence_claim_open"
+    },
+    {
+      "id": "ONEILL_V_KLEINGELD_CONSENT",
+      "at": "O'Neill ch7 pp138-139 footnote12 vs Kleingeld 2020/2024",
+      "claim": "O'Neill possible reciprocal maxim adoption/possible consent contrasts with Kleingeld maxim-level morally conditioned actual consent; Kant AA429-430 examples alone do not uniquely settle the dispute",
+      "type": "independent_scholarly_theory_disagreement_unresolved"
     }
   ],
   "bridge_obligations": [
@@ -469,6 +494,38 @@
       "to": "THREE_FORMULAE",
       "missing_if_not_secured": "AA431 objectively universal law form plus subjective rational agent as end (from second formula) jointly gives autonomy formulation. Do not use this as independent proof of second formula from form only. O'Neill ch7 formula-equivalence work reviewed only publisher abstract.",
       "verdict": "TEXT_STRUCTURE_PASS_AUTHOR_SIDE__FORM_TO_HUMANITY_DERIVATION_REVISE"
+    },
+    {
+      "id": "B_CH7_NEGATIVE_EQ",
+      "from": [
+        "ONEILL_CH7_INTENSIONAL_EQUIVALENCE",
+        "ONEILL_CH7_STRICT_BRIDGE",
+        "FALSE_PROMISE_FUL_CASE",
+        "FALSE_PROMISE_FH_CASE"
+      ],
+      "to": "THREE_FORMULAE",
+      "missing_if_not_secured": "Test same precise maxim, affected participants' practical consent/adoption, and Kleingeld 2017 zugleich critique: equal verdict in one deception case cannot itself establish universal intensional equivalence.",
+      "verdict": "STRONG_SCHOLARLY_HYPOTHESIS_INDEPENDENT_REVISE"
+    },
+    {
+      "id": "B_CH7_POSITIVE_EQ",
+      "from": [
+        "ONEILL_CH7_WIDE_BRIDGE",
+        "NEGATIVE_VS_POSITIVE_HUMANITY"
+      ],
+      "to": "THREE_FORMULAE",
+      "missing_if_not_secured": "Does finite vulnerability logically create a limited positive beneficence duty, without assuming unconditionally valuable agency as a protected end? Do not transform an imperfect obligation into a unique individual claim-right.",
+      "verdict": "STRONG_SCHOLARLY_HYPOTHESIS_INDEPENDENT_REVISE"
+    },
+    {
+      "id": "B_CH7_POSSIBLE_ACTUAL_CONSENT",
+      "from": [
+        "ONEILL_V_KLEINGELD_CONSENT",
+        "CONSENT_APPLICATION_THEORY"
+      ],
+      "to": "H_OBJECTIVE",
+      "missing_if_not_secured": "Possible consent vs actual consent as morally limiting agent maxim remains contested, especially on mistaken consent, coercion, and unaffected persons; application convergence must not stand in for objective humanity valuation.",
+      "verdict": "COMPETING_EXEGESIS_OPEN_NO_NORMATIVE_PASS"
     }
   ],
   "countermodels": [
@@ -565,7 +622,12 @@
     "ONEILL_REASON_AUTHORITY_IF_ANY_APPLIES_TO_ALL⇒REASON_AUTHORITY_EXISTS_PROVED",
     "CAN_HOLD_FOR_ALL⇒ALL_ACTUALLY_AGREE",
     "KANT_AA431_FIRST_AND_SECOND_FORM_PREMISES⇒SECOND_FORM_FROM_FIRST_FORM_ALONE",
-    "ONEILL_CH3_READ⇒CH7_FULL_FORMULA_EQUIVALENCE_ARGUMENT_READ"
+    "ONEILL_CH3_READ⇒CH7_FULL_FORMULA_EQUIVALENCE_ARGUMENT_READ",
+    "FUL_AND_FEI_ONE_EXAMPLE_CO_VERDICT⇒INTENSIONAL_EQUIVALENCE_ESTABLISHED",
+    "ONEILL_CH7_POSSIBLE_CONSENT_IDENTICAL_TO_KLEINGELD_2024_ACTUAL_CONSENT",
+    "FINITE_AGENCY_VULNERABILITY_DESCRIPTION⇒UNCONDITIONAL_AGENCY_VALUE_INDEPENDENTLY_PROVED",
+    "IMPERFECT_BENEFICENCE_DUTY⇒SPECIFIC_RIGHT_TO_ANY_PERSONAL_END",
+    "ONEILL_CH7_THIRD_PARTY_WEB_FULL_TEXT⇒CAMBRIDGE_PRINT_PAGE_VISUALLY_VERIFIED"
   ],
   "review": {
     "independent_philosophy_review": "Agent A PR52 received independent two core gate REVISE; final project proof passes 0/7 (not no independent review)",
@@ -588,7 +650,7 @@
       "main_acceptance": "05-audit/PR52-AGENT-A-INDEPENDENT-REVIEW-INTAKE-2026-11-02.md"
     }
   },
-  "followup": "O'Neill pp54/64 conditionals are now directly sourced: public reason can hold for all, but unconditional normativity still requires positive authority proof; AA431 third formula explicitly assumes FH as second input rather than deriving it from form alone. Agent B historical print independent.",
+  "followup": "O'Neill 1990 ch7 now read in public third-party full text: test strict (contradiction-in-conception/no-mere-means) and wide (contradiction-in-will/positive-beneficence) intensional equivalence against Kleingeld 2017 zugleich and 2024 actual consent. Do not conflate action-level equivalence with unconditional normativity or treat vulnerable agency's value as proved.",
   "formula_unity_436_438_2026": {
     "text_436_08_10": "deren die eine die anderen zwei von selbst in sich vereinigt",
     "literal_scope": "ONE of the three contains the other two; not EACH of the three",
@@ -764,5 +826,15 @@
     "ch7_formulas": "O'Neill Universal Laws and Ends-in-Themselves 1990 pp126-144: publisher abstract checked only; not yet read",
     "kant_original_parallel": "AA431.10-18 explicitly uses first-form universal form and second-form rational humanity as end as separate inputs for third formula",
     "assessment": "Correct earlier potential overclaim of unconditional O'Neill proof; still author side REVISE, final independent 0/7"
+  },
+  "oneill_ch7_first_read_2026": {
+    "publisher": "https://www.cambridge.org/core/books/abs/constructions-of-reason/universal-laws-and-endsinthemselves/FF638CBA018EC0E78FE0ABA6E584A46C",
+    "text_source": "https://www.scribd.com/document/796749243/Onora-O-Neill-Constructions-of-Reason-Exploration",
+    "read_level": "third-party public readable chapter 7 web text with original printed page markers126-144, not inspected publisher facsimile",
+    "report": "05-audit/ONEILL-CH07-FUL-FEI-INTENSIONAL-EQUIVALENCE-AND-POSSIBLE-CONSENT-2026-11-02.md",
+    "cases": "03-comparisons/ONEILL-CH07-TWO-PAIR-FORMULA-EQUIVALENCE-TESTS-2026-11-02.json",
+    "competing": "Kleingeld 2017 zugleich modal contradiction and Kleingeld 2020/2024 actual consent",
+    "status": "author-side positive proposal, two root Agent A gates remain REVISE, final philosophy 0/7",
+    "original_A1_A2_D3_added": 0
   }
 }
