@@ -1,0 +1,78 @@
+{
+  "round": 15,
+  "date": "2026-11-02",
+  "pr": 51,
+  "main_pr": 38,
+  "issue": 56,
+  "source": {
+    "author_editor": "Gustav Hartenstein",
+    "work": "Immanuel Kant's sämmtliche Werke",
+    "volume": 4,
+    "publisher": "Leopold Voss",
+    "city": "Leipzig",
+    "year": 1867,
+    "holding": "ETH-Bibliothek Zürich",
+    "shelfmark": "Rar 43932",
+    "doi": "10.3931/e-rara-101877",
+    "meta": "https://www.e-rara.ch/zut/content/titleinfo/28135495",
+    "pdf": "https://www.e-rara.ch/download/pdf/28916280.pdf",
+    "printed_page": "VI",
+    "pdf_zero_based_page": 4,
+    "pdf_one_based_page": 5,
+    "direct_image_seen": true,
+    "source_edition": "1867 EDITORIAL PREFACE NOT 1785/1786 PRINT PAGE",
+    "visual_grade": "HARTENSTEIN_1867_EDITORIAL_PREFACE_PRINT_IMAGE_VISUAL"
+  },
+  "attestations": [
+    {
+      "historical_editor_page_locus": "252, 20 o.",
+      "hartenstein_note": "Belehrung st. Belohnung",
+      "interpretation": "A2 1786 corrects A1 1785",
+      "source_1785_print_page": 22,
+      "AA": "4:404.22",
+      "A1_reading": "Belohnung",
+      "A2_reading": "Belehrung",
+      "independent_A1A2_secondary_attestation": true,
+      "A1_original_print_image_approved": false,
+      "A2_original_print_image_approved": false
+    },
+    {
+      "historical_editor_page_locus": "286, 14 u.",
+      "hartenstein_note": "demnach st. dennoch",
+      "interpretation": "A2 1786 corrects A1 1785",
+      "source_1785_print_page": 83,
+      "AA": "4:438.18",
+      "A1_reading": "Dennoch",
+      "A2_reading": "Demnach",
+      "independent_A1A2_secondary_attestation": true,
+      "A1_original_print_image_approved": false,
+      "A2_original_print_image_approved": false
+    },
+    {
+      "historical_editor_page_locus": "286, 2 u.",
+      "hartenstein_note": "allen st. aller",
+      "interpretation": "editorial emendation retained source reading aller in 1786 print; not A1->A2",
+      "source_1785_print_page": 84,
+      "AA": "4:438.30ff",
+      "historical_early_reading": "aller",
+      "editorial_reading_1867": "allen",
+      "evidence_of_early_print_from_editorial_note": true,
+      "actual_A2_original_print_image_approved": false,
+      "actual_A1_original_print_image_approved": false,
+      "precise_text_locus_requires_1867_body_review": true
+    }
+  ],
+  "outside_this_source": [
+    "p80 Maxime/Materie",
+    "p80 als/aus"
+  ],
+  "CAUTION": "1867 retypes and critically edits historic versions. Historical 1867 editorial notes are independently observed, not the 1785/1786 original print pixels.",
+  "new_A1_original_print_D3": 0,
+  "new_A2_original_print_D3": 0,
+  "governance": {
+    "do_not_merge": true,
+    "do_not_run_CI": true,
+    "no_external_contact": true,
+    "no_paid_action": true
+  }
+}
