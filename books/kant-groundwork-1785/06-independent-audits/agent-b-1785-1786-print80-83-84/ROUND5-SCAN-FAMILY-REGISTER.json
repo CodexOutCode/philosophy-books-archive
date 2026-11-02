@@ -1,0 +1,125 @@
+{
+  "schema_version": "1.0",
+  "date": "2026-11-02",
+  "agent": "B",
+  "pr": 51,
+  "base_pr": 38,
+  "deduplication_rule": "Count distinct physical source/scan families, not number of hosting platforms",
+  "scan_families": [
+    {
+      "scan_family_id": "A1-NYPL-GOOGLE-20070913",
+      "edition": 1785,
+      "holding": "New York Public Library",
+      "platform_ids": {
+        "google_books": "sVoNAAAAYAAJ",
+        "internet_archive": "grundlegungzurm00vorlgoog"
+      },
+      "source_evidence": "https://archive.org/details/grundlegungzurm00vorlgoog",
+      "target_images_checked_this_round": 0
+    },
+    {
+      "scan_family_id": "A2-LAUSANNE-GOOGLE-20071115",
+      "edition": 1786,
+      "holding": "University of Lausanne",
+      "platform_ids": {
+        "google_books": "CV4OAAAAQAAJ",
+        "internet_archive": "grundlegungzurm01kantgoog",
+        "open_library": "OL20439612M"
+      },
+      "source_evidence": "https://archive.org/details/grundlegungzurm01kantgoog",
+      "target_images_checked_this_round": 0
+    },
+    {
+      "scan_family_id": "A1-BSB-MDZ-20131018",
+      "edition": 1785,
+      "holding": "Bayerische Staatsbibliothek",
+      "platform_ids": {
+        "bsb_object": "bsb10926990"
+      },
+      "target_images_checked_this_round": 0
+    },
+    {
+      "scan_family_id": "A1-GHENT-GOOGLE-20080214",
+      "edition": 1785,
+      "holding": "Ghent University",
+      "platform_ids": {
+        "google_books": "f3MPAAAAQAAJ"
+      },
+      "target_images_checked_this_round": 0
+    },
+    {
+      "scan_family_id": "A2-PADERBORN-UB-2025",
+      "edition": 1786,
+      "holding": "Erzbischöfliche Akademische Bibliothek Paderborn",
+      "platform_ids": {
+        "paderborn": "8074371"
+      },
+      "target_images_checked_this_round": 0
+    }
+  ],
+  "mirror_clusters": [
+    {
+      "canonical": "CV4OAAAAQAAJ",
+      "mirrors": [
+        "grundlegungzurm01kantgoog",
+        "OL20439612M"
+      ],
+      "physical_independence": false
+    },
+    {
+      "canonical": "sVoNAAAAYAAJ",
+      "mirrors": [
+        "grundlegungzurm00vorlgoog"
+      ],
+      "physical_independence": false
+    }
+  ],
+  "ia_1786_download": {
+    "pdf": "https://archive.org/download/grundlegungzurm01kantgoog/grundlegungzurm01kantgoog.pdf",
+    "directory": "https://archive.org/download/grundlegungzurm01kantgoog",
+    "pdf_size_display": "6.6MB",
+    "djvu_size_display": "7.2MB",
+    "tif_zip_size_display": "10.5MB",
+    "pdf_access_error": "Redirected to dn760109.eu.archive.org inaccessible in current web tool",
+    "actually_downloaded": false,
+    "original_pixels_seen": false
+  },
+  "other_false_edition": {
+    "open_library": "OL20620199M",
+    "published": 1797,
+    "archive_id": "grundlegungzurm00kantgoog",
+    "warning": "site heading (1786) belongs to related work grouping, NOT this edition's publication year"
+  },
+  "original_1786_target_page_candidates": [
+    {
+      "printed_page": 80,
+      "canvas_id": 8079002,
+      "jpeg_url": "https://digital.ub.uni-paderborn.de/eab/download/webcache/0/8079002",
+      "image_visual_status": "BLOCKED"
+    },
+    {
+      "printed_page": 83,
+      "canvas_id": 8079005,
+      "jpeg_url": "https://digital.ub.uni-paderborn.de/eab/download/webcache/0/8079005",
+      "image_visual_status": "BLOCKED"
+    },
+    {
+      "printed_page": 84,
+      "canvas_id": 8079006,
+      "jpeg_url": "https://digital.ub.uni-paderborn.de/eab/download/webcache/0/8079006",
+      "image_visual_status": "BLOCKED"
+    }
+  ],
+  "previous_round_p87": {
+    "status": "PREVIOUS_ROUND_REPORTED_D3_A2",
+    "reproduced_visually_this_round": false,
+    "reason": "JPEG URL not accessible this round"
+  },
+  "new_d3_A1": 0,
+  "new_d3_A2": 0,
+  "policy": {
+    "CI_not_triggered": true,
+    "pr38_not_modified": true,
+    "pr51_stays_draft": true
+  }
+}
