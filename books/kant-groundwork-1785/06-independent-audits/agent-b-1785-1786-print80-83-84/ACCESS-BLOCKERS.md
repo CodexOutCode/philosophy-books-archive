@@ -47,3 +47,23 @@ Vielen Dank und freundliche Grüße
 [德语Wikisource的《Grundlegung》DjVu](https://de.wikisource.org/wiki/Datei:Grundlegung_zur_metaphysik_der_sitten.djvu)虽提供468张可翻页扫描，文件来源页明确标注**1870年，Kirchmann编辑，L. Heimann出版**。它是真实书页图，但**不是作者1785初版/1786第二版**，不能作为A1/A2印p80、83、84的D3。将“有古德文纸页扫描”与“恰是作者早版印页”分开。另[Wikisource的康德作者目录](https://de.wikisource.org/wiki/Immanuel_Kant)将Google Books与Internet Archive以“=”关联展示，1785 NYPL与1786洛桑链接为同一扫描的分发镜像，不能重复计独立藏本。
 
 **本轮实际网络再测**：Paderborn manifest仍可由网页工具返回IIIF JSON；原印p80候选的webcache/0和webcache/1000 JPEG仍无法获取；IA1786的v3 manifest无法获取；容器对Paderborn、IA及BSB域名DNS解析失败。**新的目标页图像0张，D3=0；PR #51继续Draft，不触发CI，不动PR #38。**
+
+
+## 最新补录｜2026-11-02：BSB官方免费DaFo JPEG优先于付费古籍重扫（新渠道，未申请）
+
+此前的路径只强调“馆方付费单页重扫”，遗漏了BSB/MDZ**已经开放的免费高分辨率原图下载服务DaFo**。这是本轮根据馆方正式服务指南确认的、对A1初版更优先的方案：
+
+- **机构一手说明：[MDZ Download Options / PDF/DaFo Step by Step](https://www.digitale-sammlungen.de/en/p/7455edd7-40d8-44ec-8314-6307884e71b2)**：DaFo（Daten für die Forschung）向全球用户提供部分数字馆藏**免费300 ppi JPEG**及已有机器文本；馆方说明可以选择页码范围，而不是必须获得整册。是否包含`bsb10926990`，要进入该馆藏下载菜单确认，**本轮尚未实际确认此具体对象可下单**。
+- 身份必须固定为**A1 1785，BSB Res/Ph.pr.705，数字对象bsb10926990，152扫描**，见[官方藏本详情](https://www.digitale-sammlungen.de/en/details/bsb10926990)。下载框里有非常重要的“**image number（扫描序号）≠ page number（实印页号）**”区别；应在viewer先用真正页图核定原印p80、83、84各自的扫描序号，再只选需要的少量幅面。不能直接输入80/83/84作为扫描序号并以为拿到了对应印页。
+- **操作链（均未执行外部表单）**：馆藏页→viewer下载图标→PDF/DaFo→选择图片范围→选DaFo 300 ppi JPEG→输入由用户自己提供的邮箱→人工处理验证码→收到邮件后点击确认→收到下载链接→实际下载并目视核对Fraktur字形。DaFo**不是无需交互的公开图片API**，不能要求脚本绕过人工验证。
+- **路径排序修正**：①已公开IIIF直接图片／Mirador单幅JPEG；②**DaFo免费选定扫描范围**（本轮新确定）；③向馆方反馈坏链接；④最后才考虑付费“Dokumentlieferung Altes Buch”重新扫描。旧的德文询问稿仍保留为上述第③、④路径。
+- 使用要求：馆方要求引用持有馆及藏本号、页号/叶号、URN；本数字对象版权标识为**No Copyright – Non-Commercial Use Only**，禁止未经许可的商业再利用。没有在本仓库重传任何馆藏图片。
+- **状态纪律**：已验证DaFo项目服务规则≠已验证此书符合DaFo订购条件；没有向馆方提交邮箱/验证码、没有下单、没有付费、没有收到原书页图。因此1785原印p80／83／84仍BLOCKED（D3=0）。
+
+## 新增独立校勘学术来源：证据支持范围不能夸大
+
+[Kraft & Schönecker, “Kants Grundlegung zur Metaphysik der Sitten in der Edition der Akademieausgabe,” *Kant-Studien* 91(S1), 2000, pp.20–22](https://doi.org/10.1515/kant.2000.91.s1.20)，出版方直接可核篇名、作者及书目信息。网页访问显示订阅限制，检索索引的可见摘要提示他们注意到1903年AA编辑有未充分报告的异文与局部转录差错；**本轮未取得可核的全文第20–22页**，更不能声称他们独立见证了Agent B四处p80/p83/p84读法。此文作为**待补全文的独立编辑学审查线索**，与Orr数字分版转录保持不同证据分组，绝不算原印D3或“D2已通过”。
+
+## 版本误判补充
+
+另一个可读PDF来自[Wikimedia Commons的1792第三版扫描](https://commons.wikimedia.org/wiki/File:Grundlegung_zur_Metaphysik_der_Sitten_-_Our_Digital_Library_(IA_dlibra.bibliotekaelblaska_pl.91569.157241294).pdf)，不能因为扫描像原书、出版社是Hartknoch、页数为128，就称之为1785或1786作者早版。此来源已按真实元数据排除。
