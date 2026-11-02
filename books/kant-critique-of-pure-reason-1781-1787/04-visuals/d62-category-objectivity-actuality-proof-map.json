@@ -1,0 +1,636 @@
+{
+  "schema_version": "0.1",
+  "status": "D62_AUTHOR_SIDE_SCOPE_ADJUDICATION_NO_HISTORIC_B_PRINT_OR_INDEPENDENT_BLIND_REVIEW",
+  "note": "19 nodes, 20 edges; separate from prior local graphs; B291–294 categorized as corroborative of B275, not proven independent existential argument. No graph image rendered, no GitHub Actions/CI.",
+  "nodes": [
+    {
+      "id": "S62-188",
+      "kind": "TEXT_ANCHOR",
+      "label": "AA III188 rules out invented merely noncontradictory powers as empirical objects",
+      "version": "B1787 Academy III German transcript, no original B print page inspection",
+      "anchors": [
+        "AA III188–194",
+        "AA III199–201"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "T",
+      "rationale": "D62 bounded categorical versus existential proof audit; independent philosophical review and historical print image unverified.",
+      "source_refs": [
+        "KCPR-135"
+      ],
+      "revision_trigger": "D63 test outer-sense receptivity and B Preface proof terms with no definitional shortcut."
+    },
+    {
+      "id": "S62-199",
+      "kind": "TEXT_ANCHOR",
+      "label": "AA III199 categories alone are thought forms without object cognition",
+      "version": "B1787 Academy III German transcript, no original B print page inspection",
+      "anchors": [
+        "AA III188–194",
+        "AA III199–201"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "T",
+      "rationale": "D62 bounded categorical versus existential proof audit; independent philosophical review and historical print image unverified.",
+      "source_refs": [
+        "KCPR-135"
+      ],
+      "revision_trigger": "D63 test outer-sense receptivity and B Preface proof terms with no definitional shortcut."
+    },
+    {
+      "id": "S62-200",
+      "kind": "TEXT_ANCHOR",
+      "label": "AA III200 objectiv Realität applies to relational category and its required outer intuition",
+      "version": "B1787 Academy III German transcript, no original B print page inspection",
+      "anchors": [
+        "AA III188–194",
+        "AA III199–201"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "T",
+      "rationale": "D62 bounded categorical versus existential proof audit; independent philosophical review and historical print image unverified.",
+      "source_refs": [
+        "KCPR-133"
+      ],
+      "revision_trigger": "D63 test outer-sense receptivity and B Preface proof terms with no definitional shortcut."
+    },
+    {
+      "id": "S62-201",
+      "kind": "TEXT_ANCHOR",
+      "label": "AA III201 expressly calls the general remark a confirmation of previous Refutation",
+      "version": "B1787 Academy III German transcript, no original B print page inspection",
+      "anchors": [
+        "AA III188–194",
+        "AA III199–201"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "T",
+      "rationale": "D62 bounded categorical versus existential proof audit; independent philosophical review and historical print image unverified.",
+      "source_refs": [
+        "KCPR-133"
+      ],
+      "revision_trigger": "D63 test outer-sense receptivity and B Preface proof terms with no definitional shortcut."
+    },
+    {
+      "id": "S62-189",
+      "kind": "TEXT_ANCHOR",
+      "label": "AA III189 actuality requires actual perception or lawful relation to one",
+      "version": "B1787 Academy III German transcript, no original B print page inspection",
+      "anchors": [
+        "AA III188–194",
+        "AA III199–201"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "T",
+      "rationale": "D62 bounded categorical versus existential proof audit; independent philosophical review and historical print image unverified.",
+      "source_refs": [
+        "KCPR-136"
+      ],
+      "revision_trigger": "D63 test outer-sense receptivity and B Preface proof terms with no definitional shortcut."
+    },
+    {
+      "id": "S62-190",
+      "kind": "TEXT_ANCHOR",
+      "label": "AA III190 indirect actuality inference and material-idealism challenge",
+      "version": "B1787 Academy III German transcript, no original B print page inspection",
+      "anchors": [
+        "AA III188–194",
+        "AA III199–201"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "T",
+      "rationale": "D62 bounded categorical versus existential proof audit; independent philosophical review and historical print image unverified.",
+      "source_refs": [
+        "KCPR-136"
+      ],
+      "revision_trigger": "D63 test outer-sense receptivity and B Preface proof terms with no definitional shortcut."
+    },
+    {
+      "id": "S62-191",
+      "kind": "TEXT_ANCHOR",
+      "label": "AA III191 B275 argues from time-determined inner experience T to general external actuality E",
+      "version": "B1787 Academy III German transcript, no original B print page inspection",
+      "anchors": [
+        "AA III188–194",
+        "AA III199–201"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "T",
+      "rationale": "D62 bounded categorical versus existential proof audit; independent philosophical review and historical print image unverified.",
+      "source_refs": [
+        "KCPR-132",
+        "KCPR-136"
+      ],
+      "revision_trigger": "D63 test outer-sense receptivity and B Preface proof terms with no definitional shortcut."
+    },
+    {
+      "id": "S62-193",
+      "kind": "TEXT_ANCHOR",
+      "label": "AA III193 note3 distinguishes outer experience in general from token hallucination",
+      "version": "B1787 Academy III German transcript, no original B print page inspection",
+      "anchors": [
+        "AA III188–194",
+        "AA III199–201"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "T",
+      "rationale": "D62 bounded categorical versus existential proof audit; independent philosophical review and historical print image unverified.",
+      "source_refs": [
+        "KCPR-136"
+      ],
+      "revision_trigger": "D63 test outer-sense receptivity and B Preface proof terms with no definitional shortcut."
+    },
+    {
+      "id": "S62-194",
+      "kind": "TEXT_ANCHOR",
+      "label": "AA III194 third Postulate: conditioned necessity of states and effects not substance existence in itself",
+      "version": "B1787 Academy III German transcript, no original B print page inspection",
+      "anchors": [
+        "AA III188–194",
+        "AA III199–201"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "T",
+      "rationale": "D62 bounded categorical versus existential proof audit; independent philosophical review and historical print image unverified.",
+      "source_refs": [
+        "KCPR-136"
+      ],
+      "revision_trigger": "D63 test outer-sense receptivity and B Preface proof terms with no definitional shortcut."
+    },
+    {
+      "id": "G62-CAT",
+      "kind": "PREMISE",
+      "label": "Empirical objective reality of categories is about possibility of intuition-governed application",
+      "version": "B1787 Academy III German transcript, no original B print page inspection",
+      "anchors": [
+        "AA III188–194",
+        "AA III199–201"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "I",
+      "rationale": "D62 bounded categorical versus existential proof audit; independent philosophical review and historical print image unverified.",
+      "source_refs": [
+        "KCPR-133",
+        "KCPR-135"
+      ],
+      "revision_trigger": "D63 test outer-sense receptivity and B Preface proof terms with no definitional shortcut."
+    },
+    {
+      "id": "G62-FORM",
+      "kind": "PREMISE",
+      "label": "Outer spatial intuition form makes relational phenomena exhibitable",
+      "version": "B1787 Academy III German transcript, no original B print page inspection",
+      "anchors": [
+        "AA III188–194",
+        "AA III199–201"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "I",
+      "rationale": "D62 bounded categorical versus existential proof audit; independent philosophical review and historical print image unverified.",
+      "source_refs": [
+        "KCPR-133"
+      ],
+      "revision_trigger": "D63 test outer-sense receptivity and B Preface proof terms with no definitional shortcut."
+    },
+    {
+      "id": "G62-GIVEN",
+      "kind": "PREMISE",
+      "label": "Actual perceptual givenness and empirical rule furnish material existence credentials",
+      "version": "B1787 Academy III German transcript, no original B print page inspection",
+      "anchors": [
+        "AA III188–194",
+        "AA III199–201"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "I",
+      "rationale": "D62 bounded categorical versus existential proof audit; independent philosophical review and historical print image unverified.",
+      "source_refs": [
+        "KCPR-136"
+      ],
+      "revision_trigger": "D63 test outer-sense receptivity and B Preface proof terms with no definitional shortcut."
+    },
+    {
+      "id": "G62-GLOBAL",
+      "kind": "PREMISE",
+      "label": "B275 independent anti-sceptical claim: T empirically determined entails some outer experience E generally",
+      "version": "B1787 Academy III German transcript, no original B print page inspection",
+      "anchors": [
+        "AA III188–194",
+        "AA III199–201"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "I",
+      "rationale": "D62 bounded categorical versus existential proof audit; independent philosophical review and historical print image unverified.",
+      "source_refs": [
+        "KCPR-132"
+      ],
+      "revision_trigger": "D63 test outer-sense receptivity and B Preface proof terms with no definitional shortcut."
+    },
+    {
+      "id": "G62-TOKEN",
+      "kind": "PREMISE",
+      "label": "Target x actual existence requires independent perception and particular empirical verification",
+      "version": "B1787 Academy III German transcript, no original B print page inspection",
+      "anchors": [
+        "AA III188–194",
+        "AA III199–201"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "I",
+      "rationale": "D62 bounded categorical versus existential proof audit; independent philosophical review and historical print image unverified.",
+      "source_refs": [
+        "KCPR-136"
+      ],
+      "revision_trigger": "D63 test outer-sense receptivity and B Preface proof terms with no definitional shortcut."
+    },
+    {
+      "id": "Q62-ANCHOR",
+      "kind": "OPEN_QUESTION",
+      "label": "What noncircularly licenses actual outer perceptual anchor apart from the target x to be proved?",
+      "version": "B1787 Academy III German transcript, no original B print page inspection",
+      "anchors": [
+        "AA III188–194",
+        "AA III199–201"
+      ],
+      "status": "open",
+      "evidence_type": "I",
+      "rationale": "D62 bounded categorical versus existential proof audit; independent philosophical review and historical print image unverified.",
+      "source_refs": [
+        "KCPR-136"
+      ],
+      "revision_trigger": "D63 test outer-sense receptivity and B Preface proof terms with no definitional shortcut."
+    },
+    {
+      "id": "Q62-INDEP",
+      "kind": "OPEN_QUESTION",
+      "label": "Can B291–294 independently establish E generally rather than merely confirm B275?",
+      "version": "B1787 Academy III German transcript, no original B print page inspection",
+      "anchors": [
+        "AA III188–194",
+        "AA III199–201"
+      ],
+      "status": "open",
+      "evidence_type": "I",
+      "rationale": "D62 bounded categorical versus existential proof audit; independent philosophical review and historical print image unverified.",
+      "source_refs": [
+        "KCPR-133",
+        "KCPR-132"
+      ],
+      "revision_trigger": "D63 test outer-sense receptivity and B Preface proof terms with no definitional shortcut."
+    },
+    {
+      "id": "Q62-CLOCK",
+      "kind": "OPEN_QUESTION",
+      "label": "Does B292 rule out all empirically objective inner clocks without importing outer experience?",
+      "version": "B1787 Academy III German transcript, no original B print page inspection",
+      "anchors": [
+        "AA III188–194",
+        "AA III199–201"
+      ],
+      "status": "open",
+      "evidence_type": "I",
+      "rationale": "D62 bounded categorical versus existential proof audit; independent philosophical review and historical print image unverified.",
+      "source_refs": [
+        "KCPR-133"
+      ],
+      "revision_trigger": "D63 test outer-sense receptivity and B Preface proof terms with no definitional shortcut."
+    },
+    {
+      "id": "M62-MODAL",
+      "kind": "COUNTEREXAMPLE",
+      "label": "Schematic applicability and formal outer intuition do not in bare logic imply currently actual E",
+      "version": "B1787 Academy III German transcript, no original B print page inspection",
+      "anchors": [
+        "AA III188–194",
+        "AA III199–201"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "I",
+      "rationale": "D62 bounded categorical versus existential proof audit; independent philosophical review and historical print image unverified.",
+      "source_refs": [
+        "KCPR-133",
+        "KCPR-135"
+      ],
+      "revision_trigger": "D63 test outer-sense receptivity and B Preface proof terms with no definitional shortcut."
+    },
+    {
+      "id": "M62-TOKEN",
+      "kind": "COUNTEREXAMPLE",
+      "label": "Some outer experience E generally may coexist with a particular false outer-seeming a",
+      "version": "B1787 Academy III German transcript, no original B print page inspection",
+      "anchors": [
+        "AA III188–194",
+        "AA III199–201"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "I",
+      "rationale": "D62 bounded categorical versus existential proof audit; independent philosophical review and historical print image unverified.",
+      "source_refs": [
+        "KCPR-136"
+      ],
+      "revision_trigger": "D63 test outer-sense receptivity and B Preface proof terms with no definitional shortcut."
+    }
+  ],
+  "edges": [
+    {
+      "id": "I-D62-E01",
+      "from": "S62-188",
+      "to": "G62-CAT",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B1787_primaries_AA_transcription_only",
+      "anchor": "AA III188–194 / AA III199–201; D62 memo",
+      "warrant": "Bare noncontradictory fiction does not attain objective-possible-experience status",
+      "alternatives": [
+        "Conflate category possibility with token actuality",
+        "Treat corroborative remark as logically independent global proof"
+      ],
+      "revision_trigger": "D63 independent existential licensing and B277 outer-sense footnote."
+    },
+    {
+      "id": "I-D62-E02",
+      "from": "S62-199",
+      "to": "G62-CAT",
+      "relation": "ANCHORED_IN",
+      "status": "open",
+      "version_scope": "B1787_primaries_AA_transcription_only",
+      "anchor": "AA III188–194 / AA III199–201; D62 memo",
+      "warrant": "Categories without intuition are mere thought forms",
+      "alternatives": [
+        "Conflate category possibility with token actuality",
+        "Treat corroborative remark as logically independent global proof"
+      ],
+      "revision_trigger": "D63 independent existential licensing and B277 outer-sense footnote."
+    },
+    {
+      "id": "I-D62-E03",
+      "from": "S62-200",
+      "to": "G62-FORM",
+      "relation": "ANCHORED_IN",
+      "status": "open",
+      "version_scope": "B1787_primaries_AA_transcription_only",
+      "anchor": "AA III188–194 / AA III199–201; D62 memo",
+      "warrant": "Outer intuition needed to exhibit relational categories",
+      "alternatives": [
+        "Conflate category possibility with token actuality",
+        "Treat corroborative remark as logically independent global proof"
+      ],
+      "revision_trigger": "D63 independent existential licensing and B277 outer-sense footnote."
+    },
+    {
+      "id": "I-D62-E04",
+      "from": "S62-200",
+      "to": "G62-CAT",
+      "relation": "SUPPORTS",
+      "status": "open",
+      "version_scope": "B1787_primaries_AA_transcription_only",
+      "anchor": "AA III188–194 / AA III199–201; D62 memo",
+      "warrant": "Grammatical object of objective Realität is a relational concept/category",
+      "alternatives": [
+        "Conflate category possibility with token actuality",
+        "Treat corroborative remark as logically independent global proof"
+      ],
+      "revision_trigger": "D63 independent existential licensing and B277 outer-sense footnote."
+    },
+    {
+      "id": "I-D62-E05",
+      "from": "S62-201",
+      "to": "Q62-INDEP",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B1787_primaries_AA_transcription_only",
+      "anchor": "AA III188–194 / AA III199–201; D62 memo",
+      "warrant": "Kant names B291–294 a confirmation of previous Refutation",
+      "alternatives": [
+        "Conflate category possibility with token actuality",
+        "Treat corroborative remark as logically independent global proof"
+      ],
+      "revision_trigger": "D63 independent existential licensing and B277 outer-sense footnote."
+    },
+    {
+      "id": "I-D62-E06",
+      "from": "S62-189",
+      "to": "G62-GIVEN",
+      "relation": "ANCHORED_IN",
+      "status": "open",
+      "version_scope": "B1787_primaries_AA_transcription_only",
+      "anchor": "AA III188–194 / AA III199–201; D62 memo",
+      "warrant": "Actuality requires actual perception or experience-law connection",
+      "alternatives": [
+        "Conflate category possibility with token actuality",
+        "Treat corroborative remark as logically independent global proof"
+      ],
+      "revision_trigger": "D63 independent existential licensing and B277 outer-sense footnote."
+    },
+    {
+      "id": "I-D62-E07",
+      "from": "S62-190",
+      "to": "Q62-ANCHOR",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B1787_primaries_AA_transcription_only",
+      "anchor": "AA III188–194 / AA III199–201; D62 memo",
+      "warrant": "Indirect target inference presupposes actual perception rather than creating it",
+      "alternatives": [
+        "Conflate category possibility with token actuality",
+        "Treat corroborative remark as logically independent global proof"
+      ],
+      "revision_trigger": "D63 independent existential licensing and B277 outer-sense footnote."
+    },
+    {
+      "id": "I-D62-E08",
+      "from": "S62-191",
+      "to": "G62-GLOBAL",
+      "relation": "ANCHORED_IN",
+      "status": "open",
+      "version_scope": "B1787_primaries_AA_transcription_only",
+      "anchor": "AA III188–194 / AA III199–201; D62 memo",
+      "warrant": "B275 argument from determined inner T to generally existing outer experience E",
+      "alternatives": [
+        "Conflate category possibility with token actuality",
+        "Treat corroborative remark as logically independent global proof"
+      ],
+      "revision_trigger": "D63 independent existential licensing and B277 outer-sense footnote."
+    },
+    {
+      "id": "I-D62-E09",
+      "from": "S62-193",
+      "to": "G62-TOKEN",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B1787_primaries_AA_transcription_only",
+      "anchor": "AA III188–194 / AA III199–201; D62 memo",
+      "warrant": "Token outer-appearance reality is not guaranteed by general outer experience",
+      "alternatives": [
+        "Conflate category possibility with token actuality",
+        "Treat corroborative remark as logically independent global proof"
+      ],
+      "revision_trigger": "D63 independent existential licensing and B277 outer-sense footnote."
+    },
+    {
+      "id": "I-D62-E10",
+      "from": "S62-194",
+      "to": "G62-TOKEN",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B1787_primaries_AA_transcription_only",
+      "anchor": "AA III188–194 / AA III199–201; D62 memo",
+      "warrant": "Causal necessity of empirical states must not become absolute existence of specific substance",
+      "alternatives": [
+        "Conflate category possibility with token actuality",
+        "Treat corroborative remark as logically independent global proof"
+      ],
+      "revision_trigger": "D63 independent existential licensing and B277 outer-sense footnote."
+    },
+    {
+      "id": "I-D62-E11",
+      "from": "G62-CAT",
+      "to": "G62-FORM",
+      "relation": "REQUIRES",
+      "status": "open",
+      "version_scope": "B1787_primaries_AA_transcription_only",
+      "anchor": "AA III188–194 / AA III199–201; D62 memo",
+      "warrant": "Category-objective-reality needs available corresponding intuitive conditions",
+      "alternatives": [
+        "Conflate category possibility with token actuality",
+        "Treat corroborative remark as logically independent global proof"
+      ],
+      "revision_trigger": "D63 independent existential licensing and B277 outer-sense footnote."
+    },
+    {
+      "id": "I-D62-E12",
+      "from": "G62-FORM",
+      "to": "Q62-INDEP",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B1787_primaries_AA_transcription_only",
+      "anchor": "AA III188–194 / AA III199–201; D62 memo",
+      "warrant": "Formal intuition availability alone cannot assert actual outside object without empirical premise",
+      "alternatives": [
+        "Conflate category possibility with token actuality",
+        "Treat corroborative remark as logically independent global proof"
+      ],
+      "revision_trigger": "D63 independent existential licensing and B277 outer-sense footnote."
+    },
+    {
+      "id": "I-D62-E13",
+      "from": "G62-GIVEN",
+      "to": "Q62-ANCHOR",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B1787_primaries_AA_transcription_only",
+      "anchor": "AA III188–194 / AA III199–201; D62 memo",
+      "warrant": "Material actual perception anchor cannot borrow target-token existence as its only warrant",
+      "alternatives": [
+        "Conflate category possibility with token actuality",
+        "Treat corroborative remark as logically independent global proof"
+      ],
+      "revision_trigger": "D63 independent existential licensing and B277 outer-sense footnote."
+    },
+    {
+      "id": "I-D62-E14",
+      "from": "G62-GIVEN",
+      "to": "G62-TOKEN",
+      "relation": "SUPPORTS",
+      "status": "open",
+      "version_scope": "B1787_primaries_AA_transcription_only",
+      "anchor": "AA III188–194 / AA III199–201; D62 memo",
+      "warrant": "A lawfully secured actual perception can warrant target existence casewise",
+      "alternatives": [
+        "Conflate category possibility with token actuality",
+        "Treat corroborative remark as logically independent global proof"
+      ],
+      "revision_trigger": "D63 independent existential licensing and B277 outer-sense footnote."
+    },
+    {
+      "id": "I-D62-E15",
+      "from": "G62-GLOBAL",
+      "to": "G62-TOKEN",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B1787_primaries_AA_transcription_only",
+      "anchor": "AA III188–194 / AA III199–201; D62 memo",
+      "warrant": "General externality not any named or dreamed outer token",
+      "alternatives": [
+        "Conflate category possibility with token actuality",
+        "Treat corroborative remark as logically independent global proof"
+      ],
+      "revision_trigger": "D63 independent existential licensing and B277 outer-sense footnote."
+    },
+    {
+      "id": "I-D62-E16",
+      "from": "G62-GLOBAL",
+      "to": "Q62-INDEP",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B1787_primaries_AA_transcription_only",
+      "anchor": "AA III188–194 / AA III199–201; D62 memo",
+      "warrant": "B291–294 cannot derive B275 conclusion by presupposing that conclusion",
+      "alternatives": [
+        "Conflate category possibility with token actuality",
+        "Treat corroborative remark as logically independent global proof"
+      ],
+      "revision_trigger": "D63 independent existential licensing and B277 outer-sense footnote."
+    },
+    {
+      "id": "I-D62-E17",
+      "from": "M62-MODAL",
+      "to": "Q62-INDEP",
+      "relation": "SUPPORTS",
+      "status": "open",
+      "version_scope": "B1787_primaries_AA_transcription_only",
+      "anchor": "AA III188–194 / AA III199–201; D62 memo",
+      "warrant": "Possible intuitability alone does not infer actual E in a finite countermodel",
+      "alternatives": [
+        "Conflate category possibility with token actuality",
+        "Treat corroborative remark as logically independent global proof"
+      ],
+      "revision_trigger": "D63 independent existential licensing and B277 outer-sense footnote."
+    },
+    {
+      "id": "I-D62-E18",
+      "from": "M62-TOKEN",
+      "to": "G62-TOKEN",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B1787_primaries_AA_transcription_only",
+      "anchor": "AA III188–194 / AA III199–201; D62 memo",
+      "warrant": "Existing general outer world compatible with failed reference of a particular apparent token",
+      "alternatives": [
+        "Conflate category possibility with token actuality",
+        "Treat corroborative remark as logically independent global proof"
+      ],
+      "revision_trigger": "D63 independent existential licensing and B277 outer-sense footnote."
+    },
+    {
+      "id": "I-D62-E19",
+      "from": "Q62-CLOCK",
+      "to": "G62-GLOBAL",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B1787_primaries_AA_transcription_only",
+      "anchor": "AA III188–194 / AA III199–201; D62 memo",
+      "warrant": "Independently excluding inner persistent referents is still needed for noncircular global proof",
+      "alternatives": [
+        "Conflate category possibility with token actuality",
+        "Treat corroborative remark as logically independent global proof"
+      ],
+      "revision_trigger": "D63 independent existential licensing and B277 outer-sense footnote."
+    },
+    {
+      "id": "I-D62-E20",
+      "from": "G62-CAT",
+      "to": "Q62-ANCHOR",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B1787_primaries_AA_transcription_only",
+      "anchor": "AA III188–194 / AA III199–201; D62 memo",
+      "warrant": "Subjective categorial rule recognition alone does not certify initial perception as actually outer",
+      "alternatives": [
+        "Conflate category possibility with token actuality",
+        "Treat corroborative remark as logically independent global proof"
+      ],
+      "revision_trigger": "D63 independent existential licensing and B277 outer-sense footnote."
+    }
+  ]
+}
