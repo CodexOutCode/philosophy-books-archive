@@ -210,6 +210,18 @@
       "at": "AA4:463.21-33",
       "claim": "Author calls argument Deduction while recognizing absolute practical necessity cannot be made fully intelligible, and reason refuses to ground it in empirical interest",
       "type": "author_explicit_limit_not_deduction_retraction"
+    },
+    {
+      "id": "GIII_GROUND_AUTHORITY_GAP",
+      "at": "AA4:453.31-454.05",
+      "claim": "The author's Weil aber/also argument moves from intelligible grounding of sensibility to immediate legislation for finite will. A normative priority premise needs separate justification.",
+      "type": "author_argument_and_critical_inference"
+    },
+    {
+      "id": "CRITICAL_PUBLIC_REASON_CANDIDATE",
+      "at": "O'Neill Reason and Autonomy in Grundlegung III 1989",
+      "claim": "Autonomous reason may require reciprocally criticisable, public standards rather than private contingent authority; unconditional force and material humanity remain disputed.",
+      "type": "modern_competing_reconstruction"
     }
   ],
   "bridge_obligations": [
@@ -400,6 +412,25 @@
       "to": "GIII_EXPLANATION_LIMIT",
       "missing_if_not_secured": "Recognize Kant's simultaneous practical conviction claim (461) and theoretical explanatory limit (463). Does not validate normativity, nor make prior argument collapse because no causal explanation of freedom/interest is given.",
       "verdict": "TEXT_COMPATIBILITY_PASS_AUTHOR_SIDE__INDEPENDENT_VALIDITY_REVISE"
+    },
+    {
+      "id": "B_GROUND_TO_NORM",
+      "from": [
+        "GIII_GROUND_AUTHORITY_GAP",
+        "GIII_SYNTHETIC_ADD_PURE_WILL"
+      ],
+      "to": "GIII_AUTHOR_PRACTICAL_SUFFICIENCY",
+      "missing_if_not_secured": "Explanatory grounding does not itself entail moral bindingness. Need independent authority of rational standpoint.",
+      "verdict": "REVISE"
+    },
+    {
+      "id": "B_PUBLIC_REASON_TO_MORAL_AUTHORITY",
+      "from": [
+        "CRITICAL_PUBLIC_REASON_CANDIDATE"
+      ],
+      "to": "UNIVERSAL_LEGISLATOR_SCOPE",
+      "missing_if_not_secured": "Why reciprocal public standards are categorically binding on all choices rather than only conditionally on participation in public discourse.",
+      "verdict": "REVISE"
     }
   ],
   "countermodels": [
@@ -668,5 +699,12 @@
     ],
     "independent_proof_passes_added": 0,
     "agent_B_historical_D3_added": 0
+  },
+  "aa453_454_priority_2026": {
+    "audit": "05-audit/AA453-454-ONTOLOGICAL-GROUND-TO-NORMATIVE-PRIORITY-RECONSTRUCTION-2026-11-02.md",
+    "model": "03-comparisons/AA453-454-NORMATIVE-PRIORITY-STEELMAN-STRESS-TEST-2026-11-02.json",
+    "agent_a": "REVISE",
+    "full_proof_passes": 0,
+    "new_historical_D3": 0
   }
 }
