@@ -64,5 +64,16 @@
   "author_original_1785_1786_target_page_D3_new": 0,
   "ci_run": false,
   "main_branch_modified": false,
-  "outbound_request_sent": false
+  "outbound_request_sent": false,
+  "round17_source_access_erratum": {
+    "date": "2026-11-02",
+    "source": "https://www.e-rara.ch/download/pdf/28916300.pdf",
+    "search_index_cites_hartenstein_p284": true,
+    "web_direct_open_redirects_to": "https://www.e-rara.ch/download/pdf/28916320.pdf#page=1",
+    "redirected_pdf_is_wrong_work": "Kritik der praktischen Vernunft",
+    "different_original_chapter_28916310_still_400_big": true,
+    "actual_original_1867_body_pages_visually_seen": false,
+    "correct_evidence_scope": "HARTENSTEIN_1867_SEARCH_OR_DERIVED_TEXT_UNVERIFIED_DIRECT_IMAGE",
+    "cross_reference": "ROUND17-ERARA-IIIF-API-AND-PDF-IDENTITY-MISMATCH-AUDIT.md"
+  }
 }
