@@ -1,4 +1,4 @@
-# A｜统一精读读本·第六节：为什么一场突发事件背后，往往有漫长的准备？
+# 第二卷第一章｜为什么一场突发事件背后，往往有漫长的准备？
 
 > 进入**第二卷第一章《群体信念和意见的间接因素》**。从 B2C1-P004–P011 的“远因/近因”分层起步，再依原章 B2C1-P024–P035 的制度与教育段落追踪论证，不宣称本节覆盖该章全部未读文字。本篇连读稿接[第一卷第四章信念形式](PILOT-04-RELIGIOUS-FORM.md)，依据[N27远因近因与历史race排序的逐句核读](../02-annotations/sentence-samples/N27-remote-immediate-reading.md)、[N23制度来源](../02-annotations/sentence-samples/N23-institution-origins-reading.md)、[N22教育与流动](../02-annotations/sentence-samples/N22-education-mobility-reading.md)，保留三者已验收的句级研究，不另加任何新计数。
 
