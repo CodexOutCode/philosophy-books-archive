@@ -1,6 +1,6 @@
-# A｜统一精读读本·第八节：领袖从哪里来？从确信、重复到威望的解释链
+# 第二卷第三章｜领袖从哪里来？从确信、重复到威望的解释链
 
-> **第八轮新增原书顺序精读，2026-11-02**。对应勒庞1895《Psychologie des foules》**第二卷第三章**（§1领袖，§2断言、重复与传染，§3威望），接[第二卷第二章](PILOT-06-IMMEDIATE-FACTORS.md)。直接对照[原版法语公开电子正文](https://fr.wikisource.org/wiki/Psychologie_des_foules/Livre_II)、[N08断言与重复逐句](../02-annotations/sentence-samples/N08-repetition-reading.md)、[N09威望逐句](../02-annotations/sentence-samples/N09-prestige-reading.md)、[N28领袖依附逐句](../02-annotations/sentence-samples/N28-leadership-dependence-reading.md)和[现行总批注](../02-annotations/annotations.json)。**本文不是向现实受众实施影响的操作指南**，只检查历史作者的解释是否符合他自己提供的邻文与限制。并非全文逐句翻译，也未将N01–N32旧句册当成新增研究计数。
+> **原书顺序的中文批评性精读**。对应勒庞1895《Psychologie des foules》**第二卷第三章**（§1领袖，§2断言、重复与传染，§3威望），接[第二卷第二章](PILOT-06-IMMEDIATE-FACTORS.md)。直接对照[原版法语公开电子正文](https://fr.wikisource.org/wiki/Psychologie_des_foules/Livre_II)、[N08断言与重复逐句](../02-annotations/sentence-samples/N08-repetition-reading.md)、[N09威望逐句](../02-annotations/sentence-samples/N09-prestige-reading.md)、[N28领袖依附逐句](../02-annotations/sentence-samples/N28-leadership-dependence-reading.md)和[现行总批注](../02-annotations/annotations.json)。**本文不是向现实受众实施影响的操作指南**，只检查历史作者的解释是否符合他自己提供的邻文与限制。并非全文逐句翻译，也未将N01–N32旧句册当成新增研究计数。
 
 ## 一位领袖本来可能也是追随者
 
