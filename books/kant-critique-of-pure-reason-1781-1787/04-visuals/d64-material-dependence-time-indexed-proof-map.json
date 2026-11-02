@@ -1,0 +1,762 @@
+{
+  "schema_version": "0.1",
+  "status": "D64_HOSTILE_REVIEW_HISTORIC_SOURCE_TO_CURRENT_TOKEN_NOT_ENTAILED_GLOBAL_T_TO_E_OPEN",
+  "note": "Local D64 graph 20 nodes 23 edges independent from D8 and D55–D63; no original B1787 page image, rendered graph, scholarly blind review, or CI. Source-graded author-side interpretation.",
+  "nodes": [
+    {
+      "id": "T64-B67",
+      "kind": "TEXT_ANCHOR",
+      "label": "AA III070/B67: matter for inner representations comes from representations of outer sense",
+      "version": "Kant_B1787_AA_III_transcription+Heidemann_2023_publisher_OA_HTML",
+      "anchors": [
+        "AA III023",
+        "AA III070",
+        "AA III192–193",
+        "Heidemann 2023 §§4–5"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "T",
+      "rationale": "Time-indexed material dependence: bare historic origin does not infer present token; stronger Kantian T→E argument remains an open noncircular proof gate. Scholarly secondary article not blind review.",
+      "source_refs": [
+        "KCPR-141"
+      ],
+      "revision_trigger": "D65 sensory-givenness to specifically external spatial matter bridge."
+    },
+    {
+      "id": "T64-B279",
+      "kind": "TEXT_ANCHOR",
+      "label": "AA III193/B279: dreamed outer perceptions reproduce former real outer perceptions and do not certify current token",
+      "version": "Kant_B1787_AA_III_transcription+Heidemann_2023_publisher_OA_HTML",
+      "anchors": [
+        "AA III023",
+        "AA III070",
+        "AA III192–193",
+        "Heidemann 2023 §§4–5"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "T",
+      "rationale": "Time-indexed material dependence: bare historic origin does not infer present token; stronger Kantian T→E argument remains an open noncircular proof gate. Scholarly secondary article not blind review.",
+      "source_refs": [
+        "KCPR-142"
+      ],
+      "revision_trigger": "D65 sensory-givenness to specifically external spatial matter bridge."
+    },
+    {
+      "id": "T64-PREF",
+      "kind": "TEXT_ANCHOR",
+      "label": "AA III023/Bxxxix–xli: cognitive matter from outer; temporally determined T and real outer experience linked",
+      "version": "Kant_B1787_AA_III_transcription+Heidemann_2023_publisher_OA_HTML",
+      "anchors": [
+        "AA III023",
+        "AA III070",
+        "AA III192–193",
+        "Heidemann 2023 §§4–5"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "T",
+      "rationale": "Time-indexed material dependence: bare historic origin does not infer present token; stronger Kantian T→E argument remains an open noncircular proof gate. Scholarly secondary article not blind review.",
+      "source_refs": [
+        "KCPR-143"
+      ],
+      "revision_trigger": "D65 sensory-givenness to specifically external spatial matter bridge."
+    },
+    {
+      "id": "T64-NOTE",
+      "kind": "TEXT_ANCHOR",
+      "label": "AA III192/B277 note1: direct outer existence to be proved not presupposed",
+      "version": "Kant_B1787_AA_III_transcription+Heidemann_2023_publisher_OA_HTML",
+      "anchors": [
+        "AA III023",
+        "AA III070",
+        "AA III192–193",
+        "Heidemann 2023 §§4–5"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "T",
+      "rationale": "Time-indexed material dependence: bare historic origin does not infer present token; stronger Kantian T→E argument remains an open noncircular proof gate. Scholarly secondary article not blind review.",
+      "source_refs": [
+        "KCPR-143"
+      ],
+      "revision_trigger": "D65 sensory-givenness to specifically external spatial matter bridge."
+    },
+    {
+      "id": "H64-HEID-MAT",
+      "kind": "INTERPRETATION",
+      "label": "Heidemann 2023 §4: passive inner sense materially depends on outer representations and self-affection",
+      "version": "Kant_B1787_AA_III_transcription+Heidemann_2023_publisher_OA_HTML",
+      "anchors": [
+        "AA III023",
+        "AA III070",
+        "AA III192–193",
+        "Heidemann 2023 §§4–5"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "I",
+      "rationale": "Time-indexed material dependence: bare historic origin does not infer present token; stronger Kantian T→E argument remains an open noncircular proof gate. Scholarly secondary article not blind review.",
+      "source_refs": [
+        "KCPR-108"
+      ],
+      "revision_trigger": "D65 sensory-givenness to specifically external spatial matter bridge."
+    },
+    {
+      "id": "H64-HEID-FIN",
+      "kind": "INTERPRETATION",
+      "label": "Heidemann 2023 §5: finite discursive concepts need sensory particular intuitions they cannot spontaneously generate",
+      "version": "Kant_B1787_AA_III_transcription+Heidemann_2023_publisher_OA_HTML",
+      "anchors": [
+        "AA III023",
+        "AA III070",
+        "AA III192–193",
+        "Heidemann 2023 §§4–5"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "I",
+      "rationale": "Time-indexed material dependence: bare historic origin does not infer present token; stronger Kantian T→E argument remains an open noncircular proof gate. Scholarly secondary article not blind review.",
+      "source_refs": [
+        "KCPR-108"
+      ],
+      "revision_trigger": "D65 sensory-givenness to specifically external spatial matter bridge."
+    },
+    {
+      "id": "H64-HEID-QUAL",
+      "kind": "INTERPRETATION",
+      "label": "Heidemann 2023 §5: argument persuasive not ultimate knock-down; faculty-realism skeptic challenge acknowledged",
+      "version": "Kant_B1787_AA_III_transcription+Heidemann_2023_publisher_OA_HTML",
+      "anchors": [
+        "AA III023",
+        "AA III070",
+        "AA III192–193",
+        "Heidemann 2023 §§4–5"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "I",
+      "rationale": "Time-indexed material dependence: bare historic origin does not infer present token; stronger Kantian T→E argument remains an open noncircular proof gate. Scholarly secondary article not blind review.",
+      "source_refs": [
+        "KCPR-108"
+      ],
+      "revision_trigger": "D65 sensory-givenness to specifically external spatial matter bridge."
+    },
+    {
+      "id": "P64-PAST",
+      "kind": "PREMISE",
+      "label": "Real outer perception / inputs at past t0 can furnish material for present images",
+      "version": "Kant_B1787_AA_III_transcription+Heidemann_2023_publisher_OA_HTML",
+      "anchors": [
+        "AA III023",
+        "AA III070",
+        "AA III192–193",
+        "Heidemann 2023 §§4–5"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "I",
+      "rationale": "Time-indexed material dependence: bare historic origin does not infer present token; stronger Kantian T→E argument remains an open noncircular proof gate. Scholarly secondary article not blind review.",
+      "source_refs": [
+        "KCPR-142"
+      ],
+      "revision_trigger": "D65 sensory-givenness to specifically external spatial matter bridge."
+    },
+    {
+      "id": "P64-CONTENT",
+      "kind": "PREMISE",
+      "label": "Mental representation at t1 can consist of reproduced former outer material",
+      "version": "Kant_B1787_AA_III_transcription+Heidemann_2023_publisher_OA_HTML",
+      "anchors": [
+        "AA III023",
+        "AA III070",
+        "AA III192–193",
+        "Heidemann 2023 §§4–5"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "I",
+      "rationale": "Time-indexed material dependence: bare historic origin does not infer present token; stronger Kantian T→E argument remains an open noncircular proof gate. Scholarly secondary article not blind review.",
+      "source_refs": [
+        "KCPR-141",
+        "KCPR-142"
+      ],
+      "revision_trigger": "D65 sensory-givenness to specifically external spatial matter bridge."
+    },
+    {
+      "id": "P64-CAP",
+      "kind": "PREMISE",
+      "label": "Availability of receptive outer-sense capacity differs from current activation",
+      "version": "Kant_B1787_AA_III_transcription+Heidemann_2023_publisher_OA_HTML",
+      "anchors": [
+        "AA III023",
+        "AA III070",
+        "AA III192–193",
+        "Heidemann 2023 §§4–5"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "I",
+      "rationale": "Time-indexed material dependence: bare historic origin does not infer present token; stronger Kantian T→E argument remains an open noncircular proof gate. Scholarly secondary article not blind review.",
+      "source_refs": [
+        "KCPR-143"
+      ],
+      "revision_trigger": "D65 sensory-givenness to specifically external spatial matter bridge."
+    },
+    {
+      "id": "P64-SENSORY",
+      "kind": "PREMISE",
+      "label": "Finite human cognition requires received singular sensory intuitions, not only abstract concepts",
+      "version": "Kant_B1787_AA_III_transcription+Heidemann_2023_publisher_OA_HTML",
+      "anchors": [
+        "AA III023",
+        "AA III070",
+        "AA III192–193",
+        "Heidemann 2023 §§4–5"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "I",
+      "rationale": "Time-indexed material dependence: bare historic origin does not infer present token; stronger Kantian T→E argument remains an open noncircular proof gate. Scholarly secondary article not blind review.",
+      "source_refs": [
+        "KCPR-108"
+      ],
+      "revision_trigger": "D65 sensory-givenness to specifically external spatial matter bridge."
+    },
+    {
+      "id": "P64-T",
+      "kind": "PREMISE",
+      "label": "Kant's positive anti-skeptic starts from actual objectively time-determined inner self-experience T",
+      "version": "Kant_B1787_AA_III_transcription+Heidemann_2023_publisher_OA_HTML",
+      "anchors": [
+        "AA III023",
+        "AA III070",
+        "AA III192–193",
+        "Heidemann 2023 §§4–5"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "I",
+      "rationale": "Time-indexed material dependence: bare historic origin does not infer present token; stronger Kantian T→E argument remains an open noncircular proof gate. Scholarly secondary article not blind review.",
+      "source_refs": [
+        "KCPR-143"
+      ],
+      "revision_trigger": "D65 sensory-givenness to specifically external spatial matter bridge."
+    },
+    {
+      "id": "P64-EGEN",
+      "kind": "PREMISE",
+      "label": "Outer experience in general as necessary condition of T; author/Heidemann substantive conclusion",
+      "version": "Kant_B1787_AA_III_transcription+Heidemann_2023_publisher_OA_HTML",
+      "anchors": [
+        "AA III023",
+        "AA III070",
+        "AA III192–193",
+        "Heidemann 2023 §§4–5"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "I",
+      "rationale": "Time-indexed material dependence: bare historic origin does not infer present token; stronger Kantian T→E argument remains an open noncircular proof gate. Scholarly secondary article not blind review.",
+      "source_refs": [
+        "KCPR-143",
+        "KCPR-108"
+      ],
+      "revision_trigger": "D65 sensory-givenness to specifically external spatial matter bridge."
+    },
+    {
+      "id": "P64-NOW",
+      "kind": "PREMISE",
+      "label": "Currently active actual exterior input is stronger than former sensory origin",
+      "version": "Kant_B1787_AA_III_transcription+Heidemann_2023_publisher_OA_HTML",
+      "anchors": [
+        "AA III023",
+        "AA III070",
+        "AA III192–193",
+        "Heidemann 2023 §§4–5"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "I",
+      "rationale": "Time-indexed material dependence: bare historic origin does not infer present token; stronger Kantian T→E argument remains an open noncircular proof gate. Scholarly secondary article not blind review.",
+      "source_refs": [
+        "KCPR-142",
+        "KCPR-143"
+      ],
+      "revision_trigger": "D65 sensory-givenness to specifically external spatial matter bridge."
+    },
+    {
+      "id": "P64-TOKEN",
+      "kind": "PREMISE",
+      "label": "Named token external x actually exists now, requiring specific empirical criteria",
+      "version": "Kant_B1787_AA_III_transcription+Heidemann_2023_publisher_OA_HTML",
+      "anchors": [
+        "AA III023",
+        "AA III070",
+        "AA III192–193",
+        "Heidemann 2023 §§4–5"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "I",
+      "rationale": "Time-indexed material dependence: bare historic origin does not infer present token; stronger Kantian T→E argument remains an open noncircular proof gate. Scholarly secondary article not blind review.",
+      "source_refs": [
+        "KCPR-142"
+      ],
+      "revision_trigger": "D65 sensory-givenness to specifically external spatial matter bridge."
+    },
+    {
+      "id": "Q64-FIN2OUT",
+      "kind": "OPEN_QUESTION",
+      "label": "Does generic sensory givenness independently entail specifically outer spatial input?",
+      "version": "Kant_B1787_AA_III_transcription+Heidemann_2023_publisher_OA_HTML",
+      "anchors": [
+        "AA III023",
+        "AA III070",
+        "AA III192–193",
+        "Heidemann 2023 §§4–5"
+      ],
+      "status": "open",
+      "evidence_type": "I",
+      "rationale": "Time-indexed material dependence: bare historic origin does not infer present token; stronger Kantian T→E argument remains an open noncircular proof gate. Scholarly secondary article not blind review.",
+      "source_refs": [
+        "KCPR-141",
+        "KCPR-108"
+      ],
+      "revision_trigger": "D65 sensory-givenness to specifically external spatial matter bridge."
+    },
+    {
+      "id": "Q64-T2E",
+      "kind": "OPEN_QUESTION",
+      "label": "Can T with non-inner permanent and outer reception yield E generally without pre-licensed E?",
+      "version": "Kant_B1787_AA_III_transcription+Heidemann_2023_publisher_OA_HTML",
+      "anchors": [
+        "AA III023",
+        "AA III070",
+        "AA III192–193",
+        "Heidemann 2023 §§4–5"
+      ],
+      "status": "open",
+      "evidence_type": "I",
+      "rationale": "Time-indexed material dependence: bare historic origin does not infer present token; stronger Kantian T→E argument remains an open noncircular proof gate. Scholarly secondary article not blind review.",
+      "source_refs": [
+        "KCPR-143"
+      ],
+      "revision_trigger": "D65 sensory-givenness to specifically external spatial matter bridge."
+    },
+    {
+      "id": "Q64-ACTUAL",
+      "kind": "OPEN_QUESTION",
+      "label": "Does overall material origin prove a presently active actual external sensory episode?",
+      "version": "Kant_B1787_AA_III_transcription+Heidemann_2023_publisher_OA_HTML",
+      "anchors": [
+        "AA III023",
+        "AA III070",
+        "AA III192–193",
+        "Heidemann 2023 §§4–5"
+      ],
+      "status": "open",
+      "evidence_type": "I",
+      "rationale": "Time-indexed material dependence: bare historic origin does not infer present token; stronger Kantian T→E argument remains an open noncircular proof gate. Scholarly secondary article not blind review.",
+      "source_refs": [
+        "KCPR-142",
+        "KCPR-143"
+      ],
+      "revision_trigger": "D65 sensory-givenness to specifically external spatial matter bridge."
+    },
+    {
+      "id": "M64-DREAM",
+      "kind": "COUNTEREXAMPLE",
+      "label": "Former outer perception at t0, vivid dream token at t1 without corresponding present token",
+      "version": "Kant_B1787_AA_III_transcription+Heidemann_2023_publisher_OA_HTML",
+      "anchors": [
+        "AA III023",
+        "AA III070",
+        "AA III192–193",
+        "Heidemann 2023 §§4–5"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "I",
+      "rationale": "Time-indexed material dependence: bare historic origin does not infer present token; stronger Kantian T→E argument remains an open noncircular proof gate. Scholarly secondary article not blind review.",
+      "source_refs": [
+        "KCPR-142"
+      ],
+      "revision_trigger": "D65 sensory-givenness to specifically external spatial matter bridge."
+    },
+    {
+      "id": "M64-WEAK",
+      "kind": "COUNTEREXAMPLE",
+      "label": "Pure discursive concept and generic sensory need are insufficient alone for named current outer object",
+      "version": "Kant_B1787_AA_III_transcription+Heidemann_2023_publisher_OA_HTML",
+      "anchors": [
+        "AA III023",
+        "AA III070",
+        "AA III192–193",
+        "Heidemann 2023 §§4–5"
+      ],
+      "status": "bounded_evidence",
+      "evidence_type": "I",
+      "rationale": "Time-indexed material dependence: bare historic origin does not infer present token; stronger Kantian T→E argument remains an open noncircular proof gate. Scholarly secondary article not blind review.",
+      "source_refs": [
+        "KCPR-108"
+      ],
+      "revision_trigger": "D65 sensory-givenness to specifically external spatial matter bridge."
+    }
+  ],
+  "edges": [
+    {
+      "id": "I-D64-E01",
+      "from": "T64-B67",
+      "to": "P64-CONTENT",
+      "relation": "ANCHORED_IN",
+      "status": "open",
+      "version_scope": "B1787 Academy III German transcription and 2023 secondary article",
+      "anchor": "Kant AA III023/070/192/193; Heidemann 2023 §§4–5",
+      "warrant": "Inner content borrows matter from outer sense according to B67",
+      "alternatives": [
+        "Conflating prior content source with present token",
+        "Reducing Heidemann to a merely historical material claim",
+        "Generic sensibility already means external spatial real input"
+      ],
+      "revision_trigger": "D65 proof specificity audit"
+    },
+    {
+      "id": "I-D64-E02",
+      "from": "T64-B279",
+      "to": "P64-PAST",
+      "relation": "SUPPORTS",
+      "status": "open",
+      "version_scope": "B1787 Academy III German transcription and 2023 secondary article",
+      "anchor": "Kant AA III023/070/192/193; Heidemann 2023 §§4–5",
+      "warrant": "Earlier real outer perceptions are explicit in B279 dream explanation",
+      "alternatives": [
+        "Conflating prior content source with present token",
+        "Reducing Heidemann to a merely historical material claim",
+        "Generic sensibility already means external spatial real input"
+      ],
+      "revision_trigger": "D65 proof specificity audit"
+    },
+    {
+      "id": "I-D64-E03",
+      "from": "T64-B279",
+      "to": "P64-TOKEN",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B1787 Academy III German transcription and 2023 secondary article",
+      "anchor": "Kant AA III023/070/192/193; Heidemann 2023 §§4–5",
+      "warrant": "Dreamed current image does not always have matching present external object",
+      "alternatives": [
+        "Conflating prior content source with present token",
+        "Reducing Heidemann to a merely historical material claim",
+        "Generic sensibility already means external spatial real input"
+      ],
+      "revision_trigger": "D65 proof specificity audit"
+    },
+    {
+      "id": "I-D64-E04",
+      "from": "T64-PREF",
+      "to": "P64-T",
+      "relation": "SUPPORTS",
+      "status": "open",
+      "version_scope": "B1787 Academy III German transcription and 2023 secondary article",
+      "anchor": "Kant AA III023/070/192/193; Heidemann 2023 §§4–5",
+      "warrant": "B Preface explicitly conditions outer experience proof on temporally determinate inner existence",
+      "alternatives": [
+        "Conflating prior content source with present token",
+        "Reducing Heidemann to a merely historical material claim",
+        "Generic sensibility already means external spatial real input"
+      ],
+      "revision_trigger": "D65 proof specificity audit"
+    },
+    {
+      "id": "I-D64-E05",
+      "from": "T64-PREF",
+      "to": "P64-EGEN",
+      "relation": "SUPPORTS",
+      "status": "open",
+      "version_scope": "B1787 Academy III German transcription and 2023 secondary article",
+      "anchor": "Kant AA III023/070/192/193; Heidemann 2023 §§4–5",
+      "warrant": "Author's asserted T-to-exteriority connection is substantive, not bare material etymology",
+      "alternatives": [
+        "Conflating prior content source with present token",
+        "Reducing Heidemann to a merely historical material claim",
+        "Generic sensibility already means external spatial real input"
+      ],
+      "revision_trigger": "D65 proof specificity audit"
+    },
+    {
+      "id": "I-D64-E06",
+      "from": "T64-NOTE",
+      "to": "Q64-T2E",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B1787 Academy III German transcription and 2023 secondary article",
+      "anchor": "Kant AA III023/070/192/193; Heidemann 2023 §§4–5",
+      "warrant": "The actual immediacy of outer existence is not to be presupposed",
+      "alternatives": [
+        "Conflating prior content source with present token",
+        "Reducing Heidemann to a merely historical material claim",
+        "Generic sensibility already means external spatial real input"
+      ],
+      "revision_trigger": "D65 proof specificity audit"
+    },
+    {
+      "id": "I-D64-E07",
+      "from": "H64-HEID-MAT",
+      "to": "P64-CONTENT",
+      "relation": "INTERPRETS",
+      "status": "open",
+      "version_scope": "B1787 Academy III German transcription and 2023 secondary article",
+      "anchor": "Kant AA III023/070/192/193; Heidemann 2023 §§4–5",
+      "warrant": "Passive inner sense and self-affection draw on outer content",
+      "alternatives": [
+        "Conflating prior content source with present token",
+        "Reducing Heidemann to a merely historical material claim",
+        "Generic sensibility already means external spatial real input"
+      ],
+      "revision_trigger": "D65 proof specificity audit"
+    },
+    {
+      "id": "I-D64-E08",
+      "from": "H64-HEID-FIN",
+      "to": "P64-SENSORY",
+      "relation": "INTERPRETS",
+      "status": "open",
+      "version_scope": "B1787 Academy III German transcription and 2023 secondary article",
+      "anchor": "Kant AA III023/070/192/193; Heidemann 2023 §§4–5",
+      "warrant": "Finite discursive understanding needs particular intuitive givenness",
+      "alternatives": [
+        "Conflating prior content source with present token",
+        "Reducing Heidemann to a merely historical material claim",
+        "Generic sensibility already means external spatial real input"
+      ],
+      "revision_trigger": "D65 proof specificity audit"
+    },
+    {
+      "id": "I-D64-E09",
+      "from": "H64-HEID-QUAL",
+      "to": "Q64-T2E",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B1787 Academy III German transcription and 2023 secondary article",
+      "anchor": "Kant AA III023/070/192/193; Heidemann 2023 §§4–5",
+      "warrant": "Faculty realism skeptic and no ultimate knock-down remain acknowledged",
+      "alternatives": [
+        "Conflating prior content source with present token",
+        "Reducing Heidemann to a merely historical material claim",
+        "Generic sensibility already means external spatial real input"
+      ],
+      "revision_trigger": "D65 proof specificity audit"
+    },
+    {
+      "id": "I-D64-E10",
+      "from": "P64-PAST",
+      "to": "P64-CONTENT",
+      "relation": "SUPPORTS",
+      "status": "open",
+      "version_scope": "B1787 Academy III German transcription and 2023 secondary article",
+      "anchor": "Kant AA III023/070/192/193; Heidemann 2023 §§4–5",
+      "warrant": "Earlier material may enter later present mental image",
+      "alternatives": [
+        "Conflating prior content source with present token",
+        "Reducing Heidemann to a merely historical material claim",
+        "Generic sensibility already means external spatial real input"
+      ],
+      "revision_trigger": "D65 proof specificity audit"
+    },
+    {
+      "id": "I-D64-E11",
+      "from": "P64-CONTENT",
+      "to": "Q64-ACTUAL",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B1787 Academy III German transcription and 2023 secondary article",
+      "anchor": "Kant AA III023/070/192/193; Heidemann 2023 §§4–5",
+      "warrant": "Reproductive image does not certify presently receptive actual outer input",
+      "alternatives": [
+        "Conflating prior content source with present token",
+        "Reducing Heidemann to a merely historical material claim",
+        "Generic sensibility already means external spatial real input"
+      ],
+      "revision_trigger": "D65 proof specificity audit"
+    },
+    {
+      "id": "I-D64-E12",
+      "from": "P64-PAST",
+      "to": "P64-TOKEN",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B1787 Academy III German transcription and 2023 secondary article",
+      "anchor": "Kant AA III023/070/192/193; Heidemann 2023 §§4–5",
+      "warrant": "Historical causal origin cannot guarantee a token currently exists",
+      "alternatives": [
+        "Conflating prior content source with present token",
+        "Reducing Heidemann to a merely historical material claim",
+        "Generic sensibility already means external spatial real input"
+      ],
+      "revision_trigger": "D65 proof specificity audit"
+    },
+    {
+      "id": "I-D64-E13",
+      "from": "P64-CAP",
+      "to": "Q64-ACTUAL",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B1787 Academy III German transcription and 2023 secondary article",
+      "anchor": "Kant AA III023/070/192/193; Heidemann 2023 §§4–5",
+      "warrant": "Available outer sense is not itself presently activated",
+      "alternatives": [
+        "Conflating prior content source with present token",
+        "Reducing Heidemann to a merely historical material claim",
+        "Generic sensibility already means external spatial real input"
+      ],
+      "revision_trigger": "D65 proof specificity audit"
+    },
+    {
+      "id": "I-D64-E14",
+      "from": "P64-SENSORY",
+      "to": "Q64-FIN2OUT",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B1787 Academy III German transcription and 2023 secondary article",
+      "anchor": "Kant AA III023/070/192/193; Heidemann 2023 §§4–5",
+      "warrant": "Generic sensitivity does not logically select outer spatial senses",
+      "alternatives": [
+        "Conflating prior content source with present token",
+        "Reducing Heidemann to a merely historical material claim",
+        "Generic sensibility already means external spatial real input"
+      ],
+      "revision_trigger": "D65 proof specificity audit"
+    },
+    {
+      "id": "I-D64-E15",
+      "from": "Q64-FIN2OUT",
+      "to": "P64-EGEN",
+      "relation": "DEPENDS_ON",
+      "status": "open",
+      "version_scope": "B1787 Academy III German transcription and 2023 secondary article",
+      "anchor": "Kant AA III023/070/192/193; Heidemann 2023 §§4–5",
+      "warrant": "Need specifically outer sensory premise in finite cognition proof",
+      "alternatives": [
+        "Conflating prior content source with present token",
+        "Reducing Heidemann to a merely historical material claim",
+        "Generic sensibility already means external spatial real input"
+      ],
+      "revision_trigger": "D65 proof specificity audit"
+    },
+    {
+      "id": "I-D64-E16",
+      "from": "P64-T",
+      "to": "Q64-T2E",
+      "relation": "DEPENDS_ON",
+      "status": "open",
+      "version_scope": "B1787 Academy III German transcription and 2023 secondary article",
+      "anchor": "Kant AA III023/070/192/193; Heidemann 2023 §§4–5",
+      "warrant": "Premise must be legitimate to the Cartesian skeptic independently",
+      "alternatives": [
+        "Conflating prior content source with present token",
+        "Reducing Heidemann to a merely historical material claim",
+        "Generic sensibility already means external spatial real input"
+      ],
+      "revision_trigger": "D65 proof specificity audit"
+    },
+    {
+      "id": "I-D64-E17",
+      "from": "Q64-T2E",
+      "to": "P64-EGEN",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B1787 Academy III German transcription and 2023 secondary article",
+      "anchor": "Kant AA III023/070/192/193; Heidemann 2023 §§4–5",
+      "warrant": "Independent permanent/exteriority argument still required",
+      "alternatives": [
+        "Conflating prior content source with present token",
+        "Reducing Heidemann to a merely historical material claim",
+        "Generic sensibility already means external spatial real input"
+      ],
+      "revision_trigger": "D65 proof specificity audit"
+    },
+    {
+      "id": "I-D64-E18",
+      "from": "P64-EGEN",
+      "to": "P64-TOKEN",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B1787 Academy III German transcription and 2023 secondary article",
+      "anchor": "Kant AA III023/070/192/193; Heidemann 2023 §§4–5",
+      "warrant": "General existence does not entail named present external object",
+      "alternatives": [
+        "Conflating prior content source with present token",
+        "Reducing Heidemann to a merely historical material claim",
+        "Generic sensibility already means external spatial real input"
+      ],
+      "revision_trigger": "D65 proof specificity audit"
+    },
+    {
+      "id": "I-D64-E19",
+      "from": "M64-DREAM",
+      "to": "P64-TOKEN",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B1787 Academy III German transcription and 2023 secondary article",
+      "anchor": "Kant AA III023/070/192/193; Heidemann 2023 §§4–5",
+      "warrant": "B279 dream model demonstrates token may fail while historical external experience remains",
+      "alternatives": [
+        "Conflating prior content source with present token",
+        "Reducing Heidemann to a merely historical material claim",
+        "Generic sensibility already means external spatial real input"
+      ],
+      "revision_trigger": "D65 proof specificity audit"
+    },
+    {
+      "id": "I-D64-E20",
+      "from": "M64-WEAK",
+      "to": "Q64-FIN2OUT",
+      "relation": "SUPPORTS",
+      "status": "open",
+      "version_scope": "B1787 Academy III German transcription and 2023 secondary article",
+      "anchor": "Kant AA III023/070/192/193; Heidemann 2023 §§4–5",
+      "warrant": "Discursivity alone is weaker than specifically outer actual sense reception",
+      "alternatives": [
+        "Conflating prior content source with present token",
+        "Reducing Heidemann to a merely historical material claim",
+        "Generic sensibility already means external spatial real input"
+      ],
+      "revision_trigger": "D65 proof specificity audit"
+    },
+    {
+      "id": "I-D64-E21",
+      "from": "H64-HEID-MAT",
+      "to": "Q64-T2E",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B1787 Academy III German transcription and 2023 secondary article",
+      "anchor": "Kant AA III023/070/192/193; Heidemann 2023 §§4–5",
+      "warrant": "A serious material-dependence steelman has stronger T-based argument, not refuted by dream token alone",
+      "alternatives": [
+        "Conflating prior content source with present token",
+        "Reducing Heidemann to a merely historical material claim",
+        "Generic sensibility already means external spatial real input"
+      ],
+      "revision_trigger": "D65 proof specificity audit"
+    },
+    {
+      "id": "I-D64-E22",
+      "from": "P64-NOW",
+      "to": "P64-TOKEN",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B1787 Academy III German transcription and 2023 secondary article",
+      "anchor": "Kant AA III023/070/192/193; Heidemann 2023 §§4–5",
+      "warrant": "Present external perception generically does not identify any particular intended outer token",
+      "alternatives": [
+        "Conflating prior content source with present token",
+        "Reducing Heidemann to a merely historical material claim",
+        "Generic sensibility already means external spatial real input"
+      ],
+      "revision_trigger": "D65 proof specificity audit"
+    },
+    {
+      "id": "I-D64-E23",
+      "from": "P64-CONTENT",
+      "to": "P64-T",
+      "relation": "QUALIFIES",
+      "status": "open",
+      "version_scope": "B1787 Academy III German transcription and 2023 secondary article",
+      "anchor": "Kant AA III023/070/192/193; Heidemann 2023 §§4–5",
+      "warrant": "Having representational material is weaker than objectively determined internal temporal experience",
+      "alternatives": [
+        "Conflating prior content source with present token",
+        "Reducing Heidemann to a merely historical material claim",
+        "Generic sensibility already means external spatial real input"
+      ],
+      "revision_trigger": "D65 proof specificity audit"
+    }
+  ]
+}
