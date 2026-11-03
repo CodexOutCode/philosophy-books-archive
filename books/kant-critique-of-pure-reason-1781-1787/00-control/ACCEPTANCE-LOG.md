@@ -830,3 +830,11 @@
 - 新增B144–B169逐页CSV，共26行、9列，所有页面均标记NOT_VISUALLY_CHECKED；新增访问审计报告，明确无扫描序号、无图像永久链接、无原印异文结论。
 - 已创建Draft PR #61，base为research/kant-critique-a-b-plan。逐页原印视觉核验仍BLOCKED；不得将本次来源发现写成facsimile audit passed。
 - 未运行Actions/CI；未修改作者正文；未合并PR #40。
+
+
+## 2026-11-03补充｜AA III 124–128定位与§26两条脚注区分
+
+- 新增KCPR-158，直接记录AA III 124–128逐页文本定位。
+- 新增 02-research/B1787-AAIII-Gutenberg-section26-transcription-crosscheck.md，记录AA III 125形式直观脚注与AA III 126另一条“同一自发性”脚注的分离，以及与Gutenberg电子转录的拼写/标点差异。
+- B1787逐页CSV增加AA III分节定位列，共26行、10列；所有B印刷页仍标记NOT_VISUALLY_CHECKED。AA III页码不等于B版印刷页码，未做直接换算。
+- 原印页图视觉验收仍BLOCKED；本轮无原印异文结论。
