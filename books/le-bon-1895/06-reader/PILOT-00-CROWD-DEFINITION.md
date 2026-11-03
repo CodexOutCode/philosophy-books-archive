@@ -40,7 +40,23 @@
 
 **版本提示**：这项接受史根据[弗洛伊德1921年德文版数字转录](https://freud-digital.github.io/frd-static/sfe-1921-001__1921.html)第二章与[1925版数字文本](https://freud-digital.github.io/frd-static/sfe-1921-001__1925.html)对照；弗洛伊德的书页脚注标明其引用了Rudolf Eisler的1912年德译二版，因此不可把德文引句冒充1895年法文原印的逐字引文。[X03接受史PR #47](https://github.com/Urizums/edit-Philosophy-book-adaptation/pull/47)保存了更完整的来源等级。这里仅核有文本依据的引述和追问，不宣称精神分析机制已获现代实证确认。
 
-在该书的同期版本转录中，作者还以斯宾塞为其“总和/平均论”对立面。但本轮没有打开斯宾塞相应原作，**只可说勒庞在本书中如此归属**，不把它当作已核实的斯宾塞原句，也不以此判定谁先提出了现代意义上的涌现论。
+勒庞在这里将斯宾塞作为“总和／平均论”的对立面。关于斯宾塞本人的论证，本读本仍只把它作为勒庞的归属陈述，不冒充已经逐句核过斯宾塞原作。**但“整体不只是个体相加”这一问题，并不是直到勒庞才出现。**
+
+## 这个类比并非从勒庞开始：1891—1901年的先行论争
+
+把细胞、化学反应和群体放在一起比较，确实能帮助读者理解勒庞想说的“组合会产生新性质”。但若把它直接写成勒庞独创的发现，就会漏掉他之前已经存在的讨论。
+
+1891年，Scipio Sighele 的意大利文初版 *La folla delinquente* 已在讨论 Spencer 的聚合原则及其例外。ENAP 保存的原印扫描显示：印页2–5先讨论一般聚合论；印页8–9转向某些集合不能被简单看作成员相加，并**明确引述 Enrico Ferri** 的化学比喻——两种气体结合可以生成液体。再往后，印页43–44出现 *fermentazione psicologica*（心理发酵），同样把论述归给 Ferri，并引入 Schützenberger 关于化学发酵、细胞和组织的类比。这里至少有三层来源：Spencer 提供被讨论的聚合原则，Ferri 是被 Sighele 明确援引的化学／心理发酵来源，Sighele 则把这些材料用于群体心理与法律问题。不能把三人的贡献压成一个“谁最先发明”的简单答案。
+
+1892年 Paul Vigny 法译本保留了相应论述，但页码已发生变化：意大利本 p.8–9 的气体—液体类比在法译本 p.17；意大利本 p.43–44 的心理发酵在法译本 p.80–81。**同一数字页码并不代表同一段落**，也不能把法译本的增补自动倒写成1891意文本已有。项目已对指定页做过原印影像对照，但没有把两版全书逐字校完。
+
+随后，Tarde 1895年结集重刊其署期为1892年的《Les crimes des foules》，明确赞许 Sighele 关于“社会复合体不只是其个人元素之和”的观察，同时又把同质成员的强化与异质成员的组合区分开来。他还在同一篇重刊中批评 Sighele 关于群体责任与个人责任反比的推论。该结集另收一篇署为**1894年11月**、直接答复 Sighele 的附录，Tarde 在其中回顾并修正自己原先的“智力／道德”区分，转而讨论“数量／质量”与“模仿／创新”。这说明当时不是只有一个作者在独自提出理论，而是已经存在可定位的公开争论。需要注意：本项目实读的是**1895结集重刊**，不是1892期刊原影，也不是1894年《Critica sociale》相关文章的原刊正文。
+
+最后，Sighele 在署年1900年、收入1901年法文重写第二版的作者序言中，确实点名指责 Le Bon 使用了自己的观察而未注明来源。这能证明**Sighele提出过具名的借鉴指控**，却不能独自证明指控属实。现有材料尚未提供 Le Bon 阅读 Sighele 的直接记录，也没有找到足以排除 Ferri、Spencer、Schützenberger 等共同来源的独特长段逐字对应。尤其两边使用的例子并不完全相同：Sighele/Ferri 引的是“两种气体生成液体”，勒庞这里使用的是酸碱反应。相似的结构类比足以要求比较，尚不足以裁定抄袭。
+
+这段思想史真正改变的是提问方式：我们不再问“究竟谁一个人发明了群体涌现”，而应分别问：**哪些问题在1895年前已经被提出，哪些类比有明确的更早来源，Tarde与Sighele各自怎样修订或反驳，勒庞又把这些问题组织成了怎样的群体心理、遗传与政治理论？** 勒庞的综合方式和影响范围仍值得研究，但不能把“后来最有名”当作“所有构想均由他首创”。
+
+**原典入口与证据边界**：[Sighele 1891意大利初版ENAP原印扫描](https://data.decalog.net/enap1/Liens/fonds/T7D43.pdf) · [Sighele 1892法译初版ENAP原印扫描](https://data.decalog.net/enap1/Liens/fonds/T7B31.pdf) · [Tarde 1895结集重刊PDF](https://www.classiques.uqam.ca/classiques/tarde_gabriel/essais_melanges_sociologiques/essais_et_melanges.pdf)。具体页图、版次差异和未核原刊见[X03原印对照](https://github.com/Urizums/edit-Philosophy-book-adaptation/blob/ff209f45a09816bf2c51d32d956f1ef359e23e39/books/le-bon-1895/01-sources/X03-SIGHELE-1891-1892-DIRECT-VARIANTS.md)、[Tarde对读](https://github.com/Urizums/edit-Philosophy-book-adaptation/blob/ff209f45a09816bf2c51d32d956f1ef359e23e39/books/le-bon-1895/01-sources/X03-TARDE-1892-1894-DIRECT-DEBATE-CROSSREAD.md)和[接受史关系图](https://github.com/Urizums/edit-Philosophy-book-adaptation/blob/ff209f45a09816bf2c51d32d956f1ef359e23e39/books/le-bon-1895/03-comparisons/X03-RECEPTION-MAP.md)。
 
 ## 无意识的普遍性，为什么尚不能说明群体差异？
 
