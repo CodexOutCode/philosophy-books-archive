@@ -848,3 +848,16 @@
 - PB-05问题细化为M段功能及脚注是否被过度当作唯一证明；PB-06聚焦§24→§26的综合依赖桥梁；PB-07保留B164“就其结合而言”的范围限定。
 - 未增加PB-12；没有将本文件列为Issue #59第一阶段材料；该材料仅供第一阶段意见冻结后的Issue #57第二阶段对照。
 - 未运行Actions/CI；未合并PR #40。
+
+
+## 2026-11-03｜B §§21–27连续中文精读V1
+
+新增文件：02-annotations/pilot-b-b21-b27-continuous-close-reading-v1.md。该稿连续呈现B版§21注至§27，并区分：
+- §21对§20证明边界的说明；
+- §§22–23范畴对象认识的经验限制；
+- §24形象综合、生产性/再生性想象力与内感官自我感发；
+- §25自我意识与自我认识；
+- §26M段形式直观、L段想象力双重依赖，以及两条不同脚注；
+- §27发生论与主观预成论批判。
+
+本稿状态为AUTHOR_TRANSLATION_DRAFT_COMPLETE / INDEPENDENT_REVIEW_PENDING / B1787_PRINT_IMAGE_BLOCKED。AA III/Gutenberg文本不是1787 Hartknoch原印页图。已列入Issue #59第一阶段盲审材料；未运行Actions/CI，未合并PR #40。
