@@ -128,4 +128,4 @@
 本阶段目标是建立研究工作台和明确下一项原典核验任务；不宣称完成全书校勘、全书翻译或现代研究系统综述。遇到新问题时新增 TODO，不扩大已冻结批次。
 
 | K80 | P1 | Pilot B第一阶段独立盲读：只读A/B原典与中文样稿，冻结独立意见 | K76,K79 | Issue #59；A110–A129连续精读及既有局部读本 | 逐段译审、A/B独立映射、证明结构重构、术语/量词/模态核验；不得预先看作者proof map和审计 | OPEN / REVIEWER_NOT_ASSIGNED | 独立审稿人尚未指定；Issue #57与PR #40包含作者解释，第一阶段禁止打开 | 第一轮报告冻结前不做作者材料对照；冻结后才进入Issue #57第二阶段 | 
-| K81 | P1 | B1787第二版原印页图核验：先验演绎B144–B169 | K77,K79 | Issue #60；KCPR-051官方BBAW影像；KCPR-154页码导航 | 核验1787 Hartknoch版本身份、B144–169页图、§21–27页码锚点、B160–164形式直观脚注；记录图像URL/扫描序号/实际印页码 | OPEN / OFFICIAL_SCAN_FOUND / PAGE_IMAGES_NOT_VISUALLY_CHECKED | BBAW Digilib查看器需JavaScript；当前文本工具无法读取图像；不得猜测扫描序号或替代版本 | 由可访问图像查看器的审读者/代理完成；逐页证据到位前保持BLOCKED | 
+| K81 | P1 | B1787第二版原印页图核验：先验演绎B144–B169 | K77,K79 | Issue #60；KCPR-051 BBAW官方影像；KCPR-154页码导航；KCPR-155根特大学Google Books；KCPR-156巴塞尔大学Google Books；KCPR-157巴伐利亚州立图书馆Google Books | 核验1787 Hartknoch版本身份、B144–169页图、§21–27页码锚点、B159–164形式直观脚注；记录图像URL/扫描序号/实际印页码 | PARTIAL_SOURCE_IDENTIFICATION_COMPLETE / PAGE_IMAGE_AUDIT_BLOCKED | BBAW查看器需JavaScript；Google Books记录可核实版本但当前工具未取得内页图；304页Basel记录连续覆盖情况未知；全部26页仍NOT_VISUALLY_CHECKED | 由具备完整浏览器图像访问能力的审读者继续；取得实际页图前保持BLOCKED；不得猜扫描序号或以转录替代原印 |
