@@ -187,7 +187,7 @@
 
 ## 9. 当前立即执行顺序
 
-1. **M0 已完成首版**：[CORE-TENSIONS-ATLAS.md](../06-reader/CORE-TENSIONS-ATLAS.md) 已在 PR #45 提交；LB-04/20/29 为主案例，LB-10 已有局部核查结论。
+1. **M0 已完成首版**：[CORE-TENSIONS-ATLAS.md](https://github.com/Urizums/edit-Philosophy-book-adaptation/blob/fbcf33b17b922e99a12f56fb999c8754e8edc6d7/books/le-bon-1895/06-reader/CORE-TENSIONS-ATLAS.md) 已在 PR #45 提交；LB-04/20/29 为主案例，LB-10 已有局部核查结论。
 2. **M1 已完成工作稿（PR #45 Draft）**：`06-reader/PILOT.md` 与 `READER-V1.md` 已整合 §1 P004–P012 和 §5 P055–P061 主题回读；新增 P012 历史案例复核、Taine 例证上下文核查及 T0/T2 结论。
 3. **下一优先任务 M2**：完成第一卷第二章 P013–P054 的缺口，尤其补 §2 未读段落及 §3–§4；复用现有 P018–P024 工作和 N06/N15，不重复句级研究。每轮仍按第 6 节完成原典核查、正文写作、合辑重生成和静态回归。
 
