@@ -446,11 +446,12 @@ PB-05/06继续保持OPEN，M-ID继续保持未证明。没有新增PB-12，也�
 
 ## 原典与版本依据
 
-- Kant, *Critik der reinen Vernunft* (1781), A115–A130：Project Gutenberg德文全文转录；与既有Wikisource页级校对转录配合使用。A117、A127–A130既有原印页图目视记录按来源登记使用；本轮没有声称重新目视A115–A126全部页图。  
-  https://www.gutenberg.org/cache/epub/6342/pg6342.html
-- Kant, *Kritik der reinen Vernunft*, 2. Auflage (1787), §§21–27：Project Gutenberg德文全文转录；与AA III学院版转录交叉定位。它不是1787年Hartknoch原印页图。  
-  https://www.gutenberg.org/cache/epub/6343/pg6343.html
-- Kant-Korpus / Akademie-Ausgabe, Band III：  
-  https://www.korpora.org/kant/aa03/
+- A版A115–A129：KCPR-151，Wikisource页级德文转录，已登记为两次校对；A128–A130标题与总结、A117脚注及A127–A130原印页图锚点沿用KCPR-162。A115–A126不声称本轮重新目视全部历史原印页图。
+- A版A97–A109的前轮连续阅读：KCPR-166，仅作为术语和结构衔接，不在本轮重做。
+- B版 §§21–27：KCPR-152（AA III学院版页级德文转录）与KCPR-153（1787第二版Project Gutenberg全文交叉核对）；B §§15–21及§24、§26–27的前轮连续阅读记录见KCPR-167。
+- 1787 Gutenberg全文转录源自Projekt Gutenberg DE，不是1787年Hartknoch原印页图；AA III学院版数字转录也不能替代原印页图视觉核验。
+- Project Gutenberg A版全文： https://www.gutenberg.org/cache/epub/6342/pg6342.html
+- Project Gutenberg B版全文： https://www.gutenberg.org/cache/epub/6343/pg6343.html
+- Kant-Korpus / Akademie-Ausgabe, Band III： https://www.korpora.org/kant/aa03/
 
 **最终定位：** 本文件完成的是A/B连续论证结构的作者侧整合。它提高了现有读本的解释连续性，但不替代独立审稿，不替代1787原印页图核验，也不把康德的论证有效性争议提前关闭。
