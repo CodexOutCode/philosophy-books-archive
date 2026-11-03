@@ -16,7 +16,7 @@
 | **PREF** | 序言｜方法、自称独立与历史评价 | PREF-P004、PREF-P006、PREF-P007、PREF-P010、PREF-P012 | LB-01、LB-02、LB-03、LB-04 | [PDF](../04-visuals/N32-method-range-reading.pdf) |
 | **INTRO** | 导论｜群体时代与文明叙事 | INTRO-P014、INTRO-P017 | LB-04、LB-10 | [PDF](../04-visuals/annotated-reader-30.pdf) |
 | **B1C1** | 第一卷·第一章｜心理群体的特征与统一 | B1C1-P003、B1C1-P004、B1C1-P005、B1C1-P006、B1C1-P010、B1C1-P011、B1C1-P013、B1C1-P014、B1C1-P017、B1C1-P018、B1C1-P019、B1C1-P020、B1C1-P021、B1C1-P022、B1C1-P023、B1C1-P024、B1C1-P029、B1C1-P030 | LB-05、LB-06、LB-07、LB-08、LB-09、LB-10 | [PDF](../04-visuals/N26-unconscious-heredity-reading.pdf) |
-| **B1C2** | 第一卷·第二章｜群体的情感、冲动、证言与道德 | P004–P012（§1）；P017–P024（§2选段）；P053–P054（§4关联）；P055–P061（§5回读）；其余段落待补 | LB-10、LB-11、LB-12、LB-13 | [N06](../02-annotations/sentence-samples/N06-hierarchy-reading.md) · [N15](../02-annotations/sentence-samples/N15-morality-conditions-reading.md) |
+| **B1C2** | 第一卷·第二章｜群体的情感、冲动、证言与道德 | P004–P012（§1）；P017–P024（§2选段）；P039–P047（§3）；P048–P054（§4）；P055–P061（§5）；§2其余段落待补 | LB-10、LB-11、LB-12、LB-13 | [N06](../02-annotations/sentence-samples/N06-hierarchy-reading.md) · [N15](../02-annotations/sentence-samples/N15-morality-conditions-reading.md) |
 | **B1C3** | 第一卷·第三章｜观念、推理与想象 | B1C3-P016、B1C3-P018、B1C3-P023、B1C3-P027、B1C3-P028 | LB-14、LB-20 | [PDF](../04-visuals/N14-reasoning-boundaries-reading.pdf) |
 | **B1C4** | 第一卷·第四章｜群体信念的宗教形式 | B1C4-P004、B1C4-P005、B1C4-P007、B1C4-P008、B1C4-P012、B1C4-P013、B1C4-P014 | LB-15 | [PDF](../04-visuals/N16-religious-form-reading.pdf) |
 | **B2C1** | 第二卷·第一章｜间接因素：传统、制度、教育 | B2C1-P004、B2C1-P005、B2C1-P006、B2C1-P007、B2C1-P010、B2C1-P011、B2C1-P016、B2C1-P018、B2C1-P024、B2C1-P025、B2C1-P026、B2C1-P027、B2C1-P028、B2C1-P029、B2C1-P030、B2C1-P031、B2C1-P032、B2C1-P033、B2C1-P034、B2C1-P035、B2C1-P042、B2C1-P046、B2C1-P054 | LB-13、LB-16、LB-17、LB-18 | [PDF](../04-visuals/N27-remote-immediate-reading.pdf) |
@@ -29,7 +29,7 @@
 | **B3C4** | 第三卷·第四章｜选民群体 | B3C4-P003、B3C4-P005、B3C4-P006、B3C4-P007、B3C4-P008、B3C4-P011、B3C4-P018、B3C4-P021、B3C4-P024、B3C4-P025、B3C4-P026、B3C4-P027、B3C4-P028、B3C4-P029 | LB-28 | [PDF](../04-visuals/N29-election-promises-reading.pdf) |
 | **B3C5** | 第三卷·第五章｜议会与文明结局 | B3C5-P004、B3C5-P008、B3C5-P009、B3C5-P010、B3C5-P011、B3C5-P012、B3C5-P019、B3C5-P022、B3C5-P041、B3C5-P048、B3C5-P049、B3C5-P050、B3C5-P051、B3C5-P052、B3C5-P053、B3C5-P056、B3C5-P057、B3C5-P058、B3C5-P059、B3C5-P060、B3C5-P065、B3C5-P067、B3C5-P068、B3C5-P070、B3C5-P072、B3C5-P073 | LB-04、LB-16、LB-21、LB-29、LB-30 | [PDF](../04-visuals/N30-fiscal-administration-reading.pdf) |
 
-**编排原则**：同一观点跨卷时保留两处阅读理由，不将后卷的分类倒置进前卷；段号为入口而非每章全部段落。第一卷第二章上篇目前主题连读§1并回读§5，下篇覆盖§2若干选段；§3–§4及§2其余段落仍待补。目录列出的段号不等于这些段落均已进入连续正文，界面图、句册及 PDF 不因本轮重新生成，也不据此增加句级覆盖统计。
+**编排原则**：同一观点跨卷时保留两处阅读理由，不将后卷的分类倒置进前卷；段号为入口而非每章全部段落。第一卷第二章上篇现以主题方式连读§1、§3–§5；下篇覆盖§2的P017–P024选段；§2其余段落仍待补。目录列出的段号不等于这些段落均已进入连续正文，界面图、句册及 PDF 不因本轮重新生成，也不据此增加句级覆盖统计。
 
 ## 30 项观点反向索引（从 LB 回原书与句册）
 
@@ -47,7 +47,7 @@
 | LB-10 | 群体可更有德：不能用互助案例反驳作者未说的话 | INTRO-P017、B1C1-P029、B1C1-P030 | [句册](../02-annotations/sentence-samples/N15-morality-conditions-units.json) · [当前主数据](../02-annotations/annotations.json) |
 | LB-11 | “女性、野蛮人和儿童”：等级预设如何代替解释 | B1C2-P004、B1C2-P012、B1C2-P033、B1C2-P040 | [句册](../02-annotations/sentence-samples/N06-hierarchy-units.json) · [当前主数据](../02-annotations/annotations.json) |
 | LB-12 | 证人一致未必独立：最多人观察就最可疑吗 | B1C2-P017、B1C2-P023、B1C2-P024、B1C2-P025、B1C2-P026、B1C2-P034、B1C2-P035、B1C2-P036 | [句册](../02-annotations/sentence-samples/N07-observation-units.json) · [当前主数据](../02-annotations/annotations.json) |
-| LB-13 | 群体革命而保守：分层解释，还是把反例移到“表面” | B1C2-P053、B1C2-P054、B2C1-P016、B2C1-P018、B2C4-P007 | [句册](../02-annotations/sentence-samples/N24-revolution-conservatism-units.json) · [当前主数据](../02-annotations/annotations.json) |
+| LB-13 | 群体革命而保守：分层解释，还是把反例移到“表面” | B1C2-P048–P054、B2C1-P016、B2C1-P018、B2C4-P007 | [句册](../02-annotations/sentence-samples/N24-revolution-conservatism-units.json) · [当前主数据](../02-annotations/annotations.json) |
 | LB-14 | 鲜明形象胜过分散数字：有用的问题，不是“群体只看图像” | B1C3-P016、B1C3-P018、B1C3-P023、B1C3-P027、B1C3-P028 | [句册](../02-annotations/sentence-samples/N17-theatre-recognition-units.json) · [当前主数据](../02-annotations/annotations.json) |
 | LB-15 | 把政治信念叫作“宗教”，解释了什么，又预设了什么 | B1C4-P004、B1C4-P005、B1C4-P007、B1C4-P008、B1C4-P012、B1C4-P013、B1C4-P014 | [句册](../02-annotations/sentence-samples/N16-religious-form-units.json) · [当前主数据](../02-annotations/annotations.json) |
 | LB-16 | 远因与近因的区分可取，“种族灵魂”却承担了过多解释 | B2C1-P004、B2C1-P005、B2C1-P006、B2C1-P007、B2C1-P010、B2C1-P011、B3C5-P065 | [句册](../02-annotations/sentence-samples/N27-remote-immediate-units.json) · [当前主数据](../02-annotations/annotations.json) |
