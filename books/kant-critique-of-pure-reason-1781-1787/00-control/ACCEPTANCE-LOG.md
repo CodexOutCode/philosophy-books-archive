@@ -315,7 +315,7 @@
 
 ### D22 结构审计与交接防错（2026-10-28）
 
-- 新增 \`00-control/validate_workspace.py\`，作为后续会话/子代理的离线只读预检工具；未增设可能意外失败的 Actions 工作流。
+- 新增 00-control/validate_workspace.py，作为后续会话/子代理的离线只读预检工具；未增设可能意外失败的 Actions 工作流。
 - 基于 GitHub 远端文件本轮独立复检：source-register 54 行，S26 46 行，RC 31 行，三路线 6 行，D22 5 行；论证图 72 节点、89 条边，32 个 TODO 编号。
 - CSV 记录列数与表头一致、无重复主 ID；图谱无重复节点/边 ID、缺失端点、失效来源引用或非法关系类型；TODO 编号无重复。
 - 结构审计不代表脚本在 GitHub CI 中已经运行，不代表哲学内容、原版影像或译文已经独立验收。PR 保持 Draft。
@@ -925,7 +925,7 @@
 
 ## 2026-11-03｜A115–A130 × B §§21–27连续论证整合验收
 
-新增文件：\`02-annotations/pilot-b-a115-a130-b21-b27-integrated-argument-v1.md\`（约10.6k字符）。
+新增文件：02-annotations/pilot-b-a115-a130-b21-b27-integrated-argument-v1.md（约10.6k字符）。
 
 实质成果：
 - 将A版A115–119自上而下路线、A119–125自下而上路线和A125–130自然法则性/演绎总结放进同一论证结构。
