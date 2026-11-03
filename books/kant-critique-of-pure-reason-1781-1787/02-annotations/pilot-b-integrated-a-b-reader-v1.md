@@ -177,3 +177,8 @@ A版“范畴可能性的初步说明”与B版“客观统一—判断—范畴
 - [A110–A130连续中文精读V1.1](pilot-b-a110-a129-continuous-close-reading-v1.md)：在原A110–A129文件路径上扩展至A130，补入A117脚注和A128–A130总结。
 - [B §§21–27连续中文精读V1.1](pilot-b-b21-b27-continuous-close-reading-v1.md)：补齐§24、§26、§27脚注及§27总结；尚待补充独立译审。
 - [第一阶段独立审查报告的第二阶段整合](../02-reviews/phase-ii-independent-review-integration-v1.md)：记录采纳、修订、拒绝及原典复核依据。
+
+
+## 证明模型入口｜第二阶段（2026-11-03）
+
+- [PB-05/06非循环桥梁模型V1](../02-research/pilot-b-pb05-pb06-noncircular-bridge-model-v1.md)：贯通§15–20与§24–27，拆解同一自发性、形式/功能/因果依赖及PB-06A–D。
