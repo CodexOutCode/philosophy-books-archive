@@ -838,3 +838,13 @@
 - 新增 02-research/B1787-AAIII-Gutenberg-section26-transcription-crosscheck.md，记录AA III 125形式直观脚注与AA III 126另一条“同一自发性”脚注的分离，以及与Gutenberg电子转录的拼写/标点差异。
 - B1787逐页CSV增加AA III分节定位列，共26行、10列；所有B印刷页仍标记NOT_VISUALLY_CHECKED。AA III页码不等于B版印刷页码，未做直接换算。
 - 原印页图视觉验收仍BLOCKED；本轮无原印异文结论。
+
+
+## 2026-11-03｜B §26论证重心定向复核
+
+- 新增KCPR-159：Pendlebury 2026关于BD2核心功能与想象力综合的开放获取同行评审论文；KCPR-160：Onof 2023关于空间单一性/形式直观的同行评审论文；KCPR-161：Kim 2023关于B版演绎证明结构的同行评审论文。
+- 新增 02-research/pilot-b-b26-2026-pendlebury-imaginative-synthesis-review.md，区分§26 M段（B160–161形式直观）与L段（B163–164想象力双重依赖）。
+- 主要更新：§26核心桥梁可能是§24先验形象综合对§26经验性领会综合的规制，而不只是形式直观脚注；但“依赖”性质及其非循环性仍OPEN。Pendlebury本人也承认该桥梁未被康德充分解释。
+- PB-05问题细化为M段功能及脚注是否被过度当作唯一证明；PB-06聚焦§24→§26的综合依赖桥梁；PB-07保留B164“就其结合而言”的范围限定。
+- 未增加PB-12；没有将本文件列为Issue #59第一阶段材料；该材料仅供第一阶段意见冻结后的Issue #57第二阶段对照。
+- 未运行Actions/CI；未合并PR #40。
