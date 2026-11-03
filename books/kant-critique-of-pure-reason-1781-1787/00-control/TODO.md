@@ -118,6 +118,11 @@
 
 | K75 | P1 | D65 收束“泛感性给予→空间外感官材料→真实外在经验”三门独立性，交主代理有界验收，不自动展开D66 | K39,K41,K42,K43,K52,K55,K56,K57,K58,K59,K60,K65,K66,K67,K68,K69,K70,K71,K72,K73,K74 | d65-sensible-givenness-outer-actuality-final-gate.md、d65-sensibility-outer-actuality-evidence-ledger.csv、d65-sensible-givenness-outer-reality-gates.json、00-control/MASTER-REVIEW-D65.md、KCPR-144–146 | B74 AA III074明确经验性感觉“预设对象实际在场”但非特定空间外物的独立存在证明；B33–38外感官空间/内感官时间形式有别；B67/B156与Heidemann材料依赖为更强系统主张；B279历史外知觉复现不保证当前token；GEN-SENSORY→SPEC-OUTER→ACTUAL-OUTER门未获独立证明 | AUTHOR_RESEARCH_BOUNDED_COMPLETE / MASTER_REVIEW_REQUIRED | R65-01–26、局部图20节点24边、主代理验收包；原典AA文本核验已到达本批停止条件，B1787原印正文页目视0，独立哲学盲审0，B275完全非循环证成OPEN，Dicker全文未得 | 停止无限重复研究；主代理按MASTER-REVIEW-D65审阅并裁决，只有新原印页/原论文全文/独立盲审意见或具体原典错位才开启定向任务；PR保持Draft禁Actions/CI |
 
+| K76 | P1 | Pilot B：A110–A129连续中文精读，保留A110–114/A115正式分节及两条论证路线 | K13,K18,K20,K21 | 02-annotations/pilot-b-a110-a129-continuous-close-reading-v1.md；KCPR-151 | A110–114既有译文整合；A115–119自上而下；A119–125自下而上；A126–129自然法则性与特殊经验规律限制 | AUTHOR_DRAFT_READY / TEXT_READING_DONE | 作者侧项目自译；Wikisource校对转录已读；未做本轮全页原印复核；非独立盲审 | 交Issue #57第一阶段盲读；只修订具体译文/原典错位，不重做已完成局部样稿 |
+| K77 | P1 | Pilot B：B §§21–27完整推理审计，重点§21脚注、§24形象综合、§26形式直观与双重依赖、§27发生论 | K13,K18,K20,K21,K76 | 02-research/pilot-b-b21-b27-proof-audit-v1.md；KCPR-152,KCPR-153 | PB-09–PB-11；逐节区分明示前提、隐含前提、推理桥梁、结论、范围限制 | AUTHOR_AUDIT_READY / PROOF_VALIDITY_OPEN | AA III学院版转录/Gutenberg转录不是1787原印正文页图；独立审查未做；不把康德完成宣称当作证明通过 | 交Issue #57第二阶段；PB-09–PB-11保持OPEN直到独立裁决 |
+| K78 | P1 | Pilot B：A/B段落级多对多交叉表，检验A115–129与B §§15–27的功能重排 | K76,K77 | 01-sources/pilot-b-a110-a129-b15-b27-paragraph-crosswalk-v1.csv | 16项段落/功能映射；区分FUNCTIONAL_OVERLAP、REORGANIZATION、NOT_EQUIVALENT、OPEN_BRIDGE | AUTHOR_MAP_READY / INDEPENDENT_REVIEW_PENDING | 交叉表为作者侧映射，不是独立验收；不强制一对一章节配对 | 交Issue #57第二阶段；按独立意见定向修订 |
+| K79 | P1 | Pilot B整组独立盲审与修订：Issue #57第一阶段冻结独立意见，再进入作者材料对照 | K76,K77,K78 | Issue #57；A110–A129连续精读；B §§21–27审计；A/B段落交叉表 | 第一阶段只读原典和中文样稿；第二阶段才读proof map、审计、交叉表；逐项裁决PB-01–PB-11 | OPEN / REVIEWER_NOT_ASSIGNED | 当前没有独立审稿提交；作者侧自查不得冒充盲审；B1787原印页图仍BLOCKED | 不继续扩展D66或相邻综述；取得独立意见后只做定向修订；PR保持Draft，禁Actions/CI |
+
 ## 固定阶段终点
 
 本阶段目标是建立研究工作台和明确下一项原典核验任务；不宣称完成全书校勘、全书翻译或现代研究系统综述。遇到新问题时新增 TODO，不扩大已冻结批次。
