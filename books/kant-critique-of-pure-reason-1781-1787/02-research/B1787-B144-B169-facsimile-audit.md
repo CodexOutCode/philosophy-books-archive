@@ -121,3 +121,20 @@ Gutenberg 1787转录中，§26从以下命题开始：解释范畴如何使我�
 本轮完成了1787版书目身份复核、额外馆藏扫描入口发现、B页码导航矩阵和访问障碍记录。**没有完成B144–B169逐页原印视觉核验。** 本文件不能被标记为“facsimile audit passed”，也不能作为PB-09–PB-11哲学证明已通过的证据。
 
 作者侧审计不替代Issue #59的独立盲审；本轮没有运行或触发GitHub Actions/CI，没有修改作者正文，也没有合并PR #40。
+
+
+## 9. AA III与Gutenberg转录交叉定位（非原印页码换算）
+
+本轮进一步打开AA III 124–128逐页转录，确认：
+
+- AA III 124：§26标题与开头；
+- AA III 125行28–30：**形式直观脚注**；
+- AA III 126行37：另一条关于领会综合与统觉综合“同一自发性”的脚注；
+- AA III 127行01–32：想象力双重依赖、自然一般法则性及特殊经验规律边界；
+- AA III 128：§27标题及结果论。
+
+这纠正了可能把§26两条脚注混为一谈的风险。AA III 125是学院版页码，不能直接换算为1787原印B页码。
+
+AA III 125–126与Gutenberg §26转录之间还发现若干大小写、历史拼写和标点差异（如Gegebenen/gegebenen、giebt/gibt、Apperception/Apperzeption、nothwendig/notwendig，以及若干逗号/括号位置）。逐项清单见 [B1787-AAIII-Gutenberg-section26-transcription-crosscheck.md](B1787-AAIII-Gutenberg-section26-transcription-crosscheck.md)。
+
+**裁决边界：** 这些目前只是电子转录之间的呈现差异，不能称为1787原印异文。所有差异仍OPEN，须在BBAW或其他确切1787第二版原印页图上逐项核验。
