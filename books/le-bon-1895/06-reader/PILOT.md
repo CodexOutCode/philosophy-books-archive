@@ -1,6 +1,6 @@
 # 第一卷第二章（上）｜冲动、情感放大与群体的道德两面
 
-> **本篇范围**：本篇以主题连读方式覆盖第一卷第二章 §1「冲动、易变和激惹」B1C2-P004–P012、§3「情感的夸张与简单化」P039–P047、§4「不宽容、专制主义与保守主义」P048–P054，并回读 §5「群体的道德」P055–P061。原书 §2 的部分材料见[下篇](PILOT-02-OBSERVATION.md)，目前仅精读 P017–P024；P013–P016、P025–P038 仍未进入连续正文。因此本篇不是第二章连续全文精读，阅读时须区分原书小节顺序与本篇主题交叉编排。
+> **本篇范围**：本篇以主题连读方式覆盖第一卷第二章 §1（P004–P012）、§3（P039–P047）、§4（P048–P054），并回读 §5（P055–P061）。原书 §2 的连续研究性中文正文现由[下篇](PILOT-02-OBSERVATION.md)覆盖 P013–P038，其中 P018–P024 复用 N07 句级成果，P013–P016 与 P025–P038 为本轮补齐。两篇合读覆盖第二章五个小节，但不等于逐句全译或全部历史案例已获原始档案认证。
 >
 > **版本与定位**：P 编号沿用仓库 Gutenberg HTML 段序，不是印刷页码。本轮另核了 1895 年 Félix Alcan 版逐页转录：§1 对应印刷第24–27页，§3–§4 对应第38–44页，§5 对应第44–47页；这些 Wikisource 页面均标注由两位贡献者校验：[p.24](https://fr.wikisource.org/wiki/Page:Le_Bon_-_Psychologie_des_foules,_Alcan,_1895.djvu/38) · [p.25](https://fr.wikisource.org/wiki/Page:Le_Bon_-_Psychologie_des_foules,_Alcan,_1895.djvu/39) · [p.26](https://fr.wikisource.org/wiki/Page:Le_Bon_-_Psychologie_des_foules,_Alcan,_1895.djvu/40) · [p.27](https://fr.wikisource.org/wiki/Page:Le_Bon_-_Psychologie_des_foules,_Alcan,_1895.djvu/41) · [p.38](https://fr.wikisource.org/wiki/Page:Le_Bon_-_Psychologie_des_foules,_Alcan,_1895.djvu/52) · [p.39](https://fr.wikisource.org/wiki/Page:Le_Bon_-_Psychologie_des_foules,_Alcan,_1895.djvu/53) · [p.40](https://fr.wikisource.org/wiki/Page:Le_Bon_-_Psychologie_des_foules,_Alcan,_1895.djvu/54) · [p.41](https://fr.wikisource.org/wiki/Page:Le_Bon_-_Psychologie_des_foules,_Alcan,_1895.djvu/55) · [p.42](https://fr.wikisource.org/wiki/Page:Le_Bon_-_Psychologie_des_foules,_Alcan,_1895.djvu/56) · [p.43](https://fr.wikisource.org/wiki/Page:Le_Bon_-_Psychologie_des_foules,_Alcan,_1895.djvu/57) · [p.44](https://fr.wikisource.org/wiki/Page:Le_Bon_-_Psychologie_des_foules,_Alcan,_1895.djvu/58) · [p.45](https://fr.wikisource.org/wiki/Page:Le_Bon_-_Psychologie_des_foules,_Alcan,_1895.djvu/59) · [p.46](https://fr.wikisource.org/wiki/Page:Le_Bon_-_Psychologie_des_foules,_Alcan,_1895.djvu/60) · [p.47](https://fr.wikisource.org/wiki/Page:Le_Bon_-_Psychologie_des_foules,_Alcan,_1895.djvu/61)
 >
@@ -229,4 +229,4 @@ P061 说群体实践这些品质时往往是无意识的，“那又有什么关
 
 **本篇读后操作**：不要问“群体到底好还是坏”。先问勒庞说的“道德”是哪一种、他举的是哪一种行为、他在比较可能性还是频率、他是否证明了动机和目标正当性，以及他的历史案例有没有被抽掉决定性上下文。
 
-下一轮应补齐第二章 §2 尚未进入连续正文的 P013–P016、P025–P038；重点还原暗示与轻信的完整论证链，不重复 N07 句级工作。
+下一轮进入 M3：以 LB-20 为主锚点，跨读现有 B1C3、B2C2、B3C5，追踪勒庞对推理、经验、图像和制度判断的不同证据标准；不重写已经存在的章节。
