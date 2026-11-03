@@ -193,3 +193,19 @@ B §24 关于生产性与再生性想象力区分的暂定译法：
 - Stanford Encyclopedia of Philosophy, “Kant’s View of the Mind and Consciousness of Self” (substantive revision 2020): https://plato.stanford.edu/entries/kant-mind/
 - Alexander Stoltzfus Host, “Kant's Schematisms,” *European Journal of Philosophy* 33(3), 2025, 890–909: https://doi.org/10.1111/ejop.13055
 - Michael Pendlebury, “Imaginative Synthesis and the Basic Function of the Second Part of Kant's Transcendental Deduction in B,” *European Journal of Philosophy* 34(1), 2025, 33–50: https://doi.org/10.1111/ejop.70016
+
+## 2026-11-03｜主线整合后的重要校正：A115–119已明确区分生产性综合与经验再生
+
+此前若只读A100–102，容易把“使再现成为可能的纯粹先验综合”直接称作“先天的再生综合”；但这会遗漏A版第三节的明确澄清。A115–119说：统觉的综合统一预设综合；若该统一先天必然，所预设的综合也必须先天；**只有生产性的想象力综合能够先天地发生，再生综合依赖经验条件**。随后康德将纯粹（生产性）想象力综合置于经验可能性的先天根据位置。
+
+这意味着A版内部已经区分：
+- 经验性的再生/联想活动；
+- 使这种经验性再生能够依规则发生的先天生产性综合。
+
+所以，B §24并非首次创造“生产性/再生性”区分。B版的变化应更谨慎地描述为：它把这一区分明确术语化（productive/reproductive imagination），并将生产性/形象综合放进“范畴如何应用于人类感性”的论证位置；§26再把经验领会与范畴统一连接起来。A100–102、A115–119、B§24、B§26必须连续阅读，不能仅凭A小节标题或B术语出现判断功能是否被删除或新创。
+
+**修订后的工作假说：** 不是“B版新发明先验生产性综合以替代A版先验再生综合”，而是“A版在第二节的再生综合小节中提出可再现性的先天根据，并在第三节明确将其先天根据定位为生产性想象力综合；B版进一步显式区分经验性再生与先验形象综合，并重排其与范畴应用、内感官和经验领会的关系”。
+
+本校正已同步到[整合型主线论证图](pilot-b-integrated-mainline-proof-map.md)、[A/B主线功能交叉表](../01-sources/pilot-b-integrated-mainline-crosswalk.csv)及[再生综合交叉表](../01-sources/pilot-b-reproduction-b24-crosswalk.csv)。
+
+验收边界不变：A版Wikisource转录层回读；B版AA III/Gutenberg数字转录层回读；B1787原印页图仍BLOCKED；此为作者侧解释修订，非独立审稿。
