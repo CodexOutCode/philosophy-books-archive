@@ -121,8 +121,11 @@
 | K76 | P1 | Pilot B：A110–A129连续中文精读，保留A110–114/A115正式分节及两条论证路线 | K13,K18,K20,K21 | 02-annotations/pilot-b-a110-a129-continuous-close-reading-v1.md；KCPR-151 | A110–114既有译文整合；A115–119自上而下；A119–125自下而上；A126–129自然法则性与特殊经验规律限制 | AUTHOR_DRAFT_READY / TEXT_READING_DONE | 作者侧项目自译；Wikisource校对转录已读；未做本轮全页原印复核；非独立盲审 | 交Issue #57第一阶段盲读；只修订具体译文/原典错位，不重做已完成局部样稿 |
 | K77 | P1 | Pilot B：B §§21–27完整推理审计，重点§21脚注、§24形象综合、§26形式直观与双重依赖、§27发生论 | K13,K18,K20,K21,K76 | 02-research/pilot-b-b21-b27-proof-audit-v1.md；KCPR-152,KCPR-153 | PB-09–PB-11；逐节区分明示前提、隐含前提、推理桥梁、结论、范围限制 | AUTHOR_AUDIT_READY / PROOF_VALIDITY_OPEN | AA III学院版转录/Gutenberg转录不是1787原印正文页图；独立审查未做；不把康德完成宣称当作证明通过 | 交Issue #57第二阶段；PB-09–PB-11保持OPEN直到独立裁决 |
 | K78 | P1 | Pilot B：A/B段落级多对多交叉表，检验A115–129与B §§15–27的功能重排 | K76,K77 | 01-sources/pilot-b-a110-a129-b15-b27-paragraph-crosswalk-v1.csv | 16项段落/功能映射；区分FUNCTIONAL_OVERLAP、REORGANIZATION、NOT_EQUIVALENT、OPEN_BRIDGE | AUTHOR_MAP_READY / INDEPENDENT_REVIEW_PENDING | 交叉表为作者侧映射，不是独立验收；不强制一对一章节配对 | 交Issue #57第二阶段；按独立意见定向修订 |
-| K79 | P1 | Pilot B整组独立盲审与修订：Issue #57第一阶段冻结独立意见，再进入作者材料对照 | K76,K77,K78 | Issue #57；A110–A129连续精读；B §§21–27审计；A/B段落交叉表 | 第一阶段只读原典和中文样稿；第二阶段才读proof map、审计、交叉表；逐项裁决PB-01–PB-11 | OPEN / REVIEWER_NOT_ASSIGNED | 当前没有独立审稿提交；作者侧自查不得冒充盲审；B1787原印页图仍BLOCKED | 不继续扩展D66或相邻综述；取得独立意见后只做定向修订；PR保持Draft，禁Actions/CI |
+| K79 | P1 | Pilot B整组独立盲审与修订：先完成第一阶段冻结，再进入作者材料对照 | K76,K77,K78,K80 | Issue #59第一阶段；Issue #57第二阶段；Issue #60原印页图 | 第一阶段只读原典和中文样稿，冻结独立意见；第二阶段才读proof map、审计、交叉表，逐项裁决PB-01–PB-11；原印页图单独验收 | OPEN / PHASE_I_REVIEWER_NOT_ASSIGNED | 当前独立审稿人尚未指定；作者侧自查不得冒充盲审；B1787官方影像入口已确认但页图未目视 | 不继续扩展相邻理论综述；先完成#59和#60；第一阶段冻结后再启动第二阶段；PR保持Draft，禁Actions/CI |
 
 ## 固定阶段终点
 
 本阶段目标是建立研究工作台和明确下一项原典核验任务；不宣称完成全书校勘、全书翻译或现代研究系统综述。遇到新问题时新增 TODO，不扩大已冻结批次。
+
+| K80 | P1 | Pilot B第一阶段独立盲读：只读A/B原典与中文样稿，冻结独立意见 | K76,K79 | Issue #59；A110–A129连续精读及既有局部读本 | 逐段译审、A/B独立映射、证明结构重构、术语/量词/模态核验；不得预先看作者proof map和审计 | OPEN / REVIEWER_NOT_ASSIGNED | 独立审稿人尚未指定；Issue #57与PR #40包含作者解释，第一阶段禁止打开 | 第一轮报告冻结前不做作者材料对照；冻结后才进入Issue #57第二阶段 | 
+| K81 | P1 | B1787第二版原印页图核验：先验演绎B144–B169 | K77,K79 | Issue #60；KCPR-051官方BBAW影像；KCPR-154页码导航 | 核验1787 Hartknoch版本身份、B144–169页图、§21–27页码锚点、B160–164形式直观脚注；记录图像URL/扫描序号/实际印页码 | OPEN / OFFICIAL_SCAN_FOUND / PAGE_IMAGES_NOT_VISUALLY_CHECKED | BBAW Digilib查看器需JavaScript；当前文本工具无法读取图像；不得猜测扫描序号或替代版本 | 由可访问图像查看器的审读者/代理完成；逐页证据到位前保持BLOCKED | 
