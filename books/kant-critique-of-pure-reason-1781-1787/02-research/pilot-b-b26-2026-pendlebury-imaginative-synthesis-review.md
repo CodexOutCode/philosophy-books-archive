@@ -159,3 +159,12 @@ Hyoung Sung Kim提出，B版先验演绎不能只按§§15–20与§§21–27的
 - Kim, Hyoung Sung (2023), “Revisiting the Proof-Structure of Kant’s Transcendental Deduction,” *Kantian Review*, 28(1), 81–103. DOI: 10.1017/S1369415422000449. Open access: <https://www.cambridge.org/core/journals/kantian-review/article/revisiting-the-proofstructure-of-kants-transcendental-deduction/D503C331DD6C65547B5F4458742C06CF>
 
 **证据限制：** AA III是学院版德文转录，不是1787 Hartknoch原印页图。Pendlebury、Onof、Kim均为二手学术解释，不替代原典，也不构成Issue #59独立盲审。本文件不宣称§26证明已通过。
+
+
+### 3.3 B162“同一自发性”脚注的有限作用
+
+AA III 126行37（对应B162脚注）明确说：经验性的领会综合必须符合知性的统觉综合；在想象力与知性这两个名称下，把结合带入直观杂多的是“同一自发性”。
+
+这条脚注支持L段的桥梁解释：想象力与知性不是两个互不相干、偶然协调的结合来源。但它不能被扩大成“想象力与知性是同一个认识能力”，也不能单凭“同一自发性”就推出每一次经验领会综合都必然符合十二范畴。更稳妥的读法是：二者在结合活动的自发性来源上有统一性，但在其作用对象/功能位置上仍有区别——想象力在感性杂多上进行形象综合，知性则提供统觉统一及其范畴形式。
+
+因此，这条脚注为“形式/构成性依赖”提供文本支持，却仍需说明：为何这种共同的自发性必然使经验性领会综合实现范畴所表达的统一形式，而不是仅仅表明二者共享某种抽象的结合能力。
