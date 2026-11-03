@@ -10,15 +10,15 @@
 
 - 建立项目 README、来源登记表、A/B 版本比较、全书理论问题地图和唯一 TODO。
 - 将 A/B 差异进一步定位到序言、导论、先验感性论、先验演绎、反驳唯心论、谬误推理、现象/本体章节、二律背反脚注与目录等区域。
-- 建立 A/B 差异登记表：\`01-sources/a-b-difference-ledger.csv\`。
-- 建立先验演绎试验备忘录：\`02-research/pilot-b-transcendental-deduction.md\`。
+- 建立 A/B 差异登记表：01-sources/a-b-difference-ledger.csv。
+- 建立先验演绎试验备忘录：02-research/pilot-b-transcendental-deduction.md。
 - 已找到可读的两版文本入口：A 版 Wikisource（全文、逐页链接、标注经两次校对）、DTA A 版数字文本/元数据、B 版 Bonner Kant-Korpus AA III、以及 Project Gutenberg 的 1787 文本（只作搜索辅助）。
 - 已进行先验演绎的第一轮转录核对：A 版 A84 起与 B 版 AA III p.99 的 §13 都有 quid iuris / quid facti 法律类比；B 版 AA III p.104 的 §14 是过渡；A 版随后明确分列领会、再生、认取三种综合，B 版 AA III pp.107–109 的 §15–16 转入结合/综合与统觉统一。结构差异必须从共同开场之后追踪。
 - 主要依据还包括 BBAW Kant-Edition、SEP “Kant’s Transcendental Idealism”、SEP “Kant’s Transcendental Arguments” 和 Cambridge Edition 的编辑导论。二手研究帮助定位，不等于已核验原版图像。
 
 ## 必须记住的证据边界
 
-当前多处差异状态为 \`SECONDARY_LOCATED_PRIMARY_VERIFY\`：即学术来源已经定位了差异，但项目尚未逐项目验 A/B 原版扫描。不能声称已完成逐页校勘，也不能把二手摘要写成康德原文。A/B 标准页码可用作研究锚点，但最终引文要回查原版或可靠校勘装置。
+当前多处差异状态为 SECONDARY_LOCATED_PRIMARY_VERIFY：即学术来源已经定位了差异，但项目尚未逐项目验 A/B 原版扫描。不能声称已完成逐页校勘，也不能把二手摘要写成康德原文。A/B 标准页码可用作研究锚点，但最终引文要回查原版或可靠校勘装置。
 
 ## 当前决定
 
@@ -40,8 +40,8 @@
 ## 以后会话的接手顺序
 
 1. 读本 HANDOFF。
-2. 读 \`README.md\` 和 \`00-control/TODO.md\`。
-3. 读 \`01-sources/a-b-difference-ledger.csv\`，只选一个差异区域继续。
+2. 读 README.md 和 00-control/TODO.md。
+3. 读 01-sources/a-b-difference-ledger.csv，只选一个差异区域继续。
 4. 更新文件与来源登记；在 PR #40 中保持 Draft，直到有真实原文核验和独立审查。
 5. 每次只认定一个有界批次完成；不得因为上下文变化而重做或忘掉之前的决定。
 
@@ -396,7 +396,7 @@ Pendlebury 对“仅仅预设另一种综合并不能继承它的所有属性”
 
 ### D22 结构预检与 PR 安全边界
 
-新增 \`00-control/validate_workspace.py\`（Python 标准库，无外部依赖），只读检查 CSV 结构、ID、图谱端点和来源引用、TODO 编号。在仓库根目录执行 \`python3 books/kant-critique-of-pure-reason-1781-1787/00-control/validate_workspace.py\`。
+新增 00-control/validate_workspace.py（Python 标准库，无外部依赖），只读检查 CSV 结构、ID、图谱端点和来源引用、TODO 编号。在仓库根目录执行 python3 books/kant-critique-of-pure-reason-1781-1787/00-control/validate_workspace.py。
 
 本轮已通过独立的远端文件内容结构复检：来源登记 54 条、S26 审计 46 条、RC 交叉表 31 条、三路线表 6 条、D22 假说账本 5 条；论证图 72 节点/89 边、TODO 32 项，未发现 CSV 字段不匹配、重复 ID、缺失边端点、失效 source_refs 或非法关系类型。此结果不等于 Python 脚本已经在 GitHub CI 中运行。**PR 不自动转 Ready、不合并；正式工作流状态需对最新 head 单独核实。**
 
@@ -1105,7 +1105,7 @@ B §§20–21与§26的结构也进一步明确：§20先从判断功能和统�
 ## 2026-11-03｜A115–A130 × B §§21–27连续论证整合
 
 新增作者侧整合文件：
-- \`02-annotations/pilot-b-a115-a130-b21-b27-integrated-argument-v1.md\`
+- 02-annotations/pilot-b-a115-a130-b21-b27-integrated-argument-v1.md
 
 本轮没有重做A110–A130或B §§21–27逐节翻译，而是将两份连续读本、A97–A109 × B §§15–21研究与PB-05/06模型放在同一条论证链中对读。
 
