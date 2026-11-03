@@ -104,7 +104,7 @@
 ### 阶段 II｜完成第一卷第二章的连续覆盖
 
 - [x] **M1 工作稿已完成（PR #45 Draft）**：第一卷第二章 §1 P004–P012、§3 P039–P047、§4 P048–P054 与 §5 P055–P061 已形成主题连读；补足 P012 历史比较、Taine 例证上下文、道德双定义和相关条件分析。Issue #50 独立审读已完成并整合；不重做 N06/N15 句级审计。
-- [x] **M2 已完成（PR #45 Draft）**：补齐第一卷第二章 §2 P013–P038 连续研究性中文正文；P017–P024复用 N07，新增 P013–P016、P025–P038；新增 N07-CASE-SOURCE-REVIEW.md，区分 Davey、Wallace、Wolseley、d'Harcourt、L'Éclair、Julien Félix 等来源状态。READER-V1 已同步；不修改冻结 N01–N32。
+- [x] **M2 已完成（PR #45 Draft）**：补齐第一卷第二章 §2 P013–P038 连续研究性中文正文；P018–P024复用 N07 句级核读，P017沿用 LB-12 原有锚点作邻接背景；新增 P013–P016、P025–P038；新增 N07-CASE-SOURCE-REVIEW.md，区分 Davey、Wallace、Wolseley、d'Harcourt、L'Éclair、Julien Félix 等来源状态。READER-V1 已同步；不修改冻结 N01–N32。
 - [ ] 将 LB-10 的定义区分与证据问题、LB-13 的革命/保守张力，写入相应章节，保持正文连续阅读，而非额外插入一串审计编号。
 
 ### 阶段 III｜完成第二卷：从形成机制到信念存续
