@@ -137,3 +137,5 @@
 
 
 | K89 | P1 | PB-06第三轮：生产性/再生想象力、经验领会与范畴依赖分层审计 | K82,K87,K88 | 02-research/pilot-b-pb06-productive-reproductive-synthesis-dependence-audit-v1.md；KCPR-164–165；B152/B160/B162/B164 | 区分生产性先验形象综合、再生联想综合、B160经验领会、客观判断；对读Sethi 2022、Indregard 2021、Pendlebury 2026；新增CM-06/07并修订CM-01/03 | AUTHOR_SIDE_ADVERSARIAL_RECONSTRUCTION_COMPLETE / PB06_BRIDGE_REFINED_NOT_CLOSED / INDEPENDENT_REVIEW_PENDING | B152明确区分生产性/再生想象力；B160领会综合定义未直接等同再生综合；B162同一自发性如何覆盖两者仍OPEN；B164依赖是否传递范畴规则仍OPEN；关系范畴是否构成每种知觉有争议 | Issue #57第二阶段独立敌意审查；Issue #65继续盲读隔离；不新增PB编号，不回写PR #62冻结报告，禁Actions/CI |
+
+| K90 | P1 | A97–A109 × B §§15–21连续原典精读与A/B结构重构 | K19,K20,K87,K89 | 02-annotations/pilot-b-a97-a109-b15-b21-continuous-reading-v1.md；KCPR-166/167 | 连续解释领会、再生、认取、对象=X、统觉、判断、范畴；厘清A版“再生综合”与B版“再生想象力”的层次变化；接入B§24/§26 | AUTHOR_SIDE_CONTINUOUS_PRIMARY_READING_COMPLETE / INDEPENDENT_REVIEW_PENDING | 本轮完成14,036字符连续精读；核心判断：A版同一论述包含经验联想与其先验可再现性根据，B版将先验工作明确交给生产性/形象综合；A版认取与B版判断功能连续但不可同义化；B §§20–21与§26构成两阶段证明 | 不重复本段；下一轮直接推进A115–129与B §§21–27的连续论证整合，聚焦两条路线与范畴感性应用；禁Actions/CI |
