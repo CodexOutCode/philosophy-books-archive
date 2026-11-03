@@ -974,3 +974,13 @@ D31 两份 ledger 的 R31 裸编号会碰撞；跨文件必须引用路径#ID，
 **当前阶段纪律：** 第一阶段盲审必须先冻结；不能由作者侧模型先读完作者审计后，再把自己的意见称为独立盲审。B版页图核验可以并行，但必须单独记录证据。第二阶段才对照PB-01–PB-11和作者proof map。
 
 **本轮停止条件：** 不新增一般性理论综述；等待Issue #59第一轮报告与Issue #60页图证据。若审稿人未指派，向用户明确说明阻塞，不虚构外部代理已启动。PR #40继续Open + Draft；禁止Actions/CI。
+
+
+## 2026-11-03｜B1787 B144–B169原印页图来源与访问审计
+
+- 官方BBAW页面确认1787年Hartknoch第二版及FU Berlin馆藏G 18 <2>；Digilib查看器当前返回JavaScript错误，未取得目标页图。
+- 新发现三条Google Books第二版记录：KCPR-155（Ghent University，884页）、KCPR-156（University Library Basel，304页，目录有B144/B157锚点）、KCPR-157（Bavarian State Library，884页）。均已登记；目标内页图未由当前工具取得。
+- 新增报告02-research/B1787-B144-B169-facsimile-audit.md及逐页矩阵01-sources/B1787-B144-B169-page-visual-audit.csv。CSV覆盖B144–B169共26页，全部NOT_VISUALLY_CHECKED。
+- TODO K81更新为PARTIAL_SOURCE_IDENTIFICATION_COMPLETE / PAGE_IMAGE_AUDIT_BLOCKED。不能宣称原印视觉验收通过，也没有报告任何原印异文。
+- 已在独立分支research/kant-b1787-facsimile-audit创建Draft PR #61，base为research/kant-critique-a-b-plan；等待主线审查。
+- 禁止Actions/CI要求继续有效；本轮没有创建、启用、触发或运行任何Actions/CI；未修改作者正文、未合并PR #40。
