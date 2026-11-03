@@ -169,3 +169,11 @@ A版“范畴可能性的初步说明”与B版“客观统一—判断—范畴
 - [B §§21–27连续中文精读V1](pilot-b-b21-b27-continuous-close-reading-v1.md)：补齐§21注至§27，供第一阶段独立审稿者逐段核查。
 - [B §§21–27完整推理审计V1](../02-research/pilot-b-b21-b27-proof-audit-v1.md)：作者侧证明义务与开放问题，只能在独立意见冻结后的第二阶段阅读。
 - [B §26 2026年研究补充](../02-research/pilot-b-b26-2026-pendlebury-imaginative-synthesis-review.md)：只在第二阶段阅读，不得污染第一阶段。
+
+
+## 新增连续读本入口｜第二阶段补充（2026-11-03）
+
+- [B §15「一般结合的可能性」连续中文精读V1](pilot-b-b15-close-reading-v1.md)：补齐§15的完整正文与脚注，重点区分先于结合的统一与§10的统一范畴。
+- [A110–A130连续中文精读V1.1](pilot-b-a110-a129-continuous-close-reading-v1.md)：在原A110–A129文件路径上扩展至A130，补入A117脚注和A128–A130总结。
+- [B §§21–27连续中文精读V1.1](pilot-b-b21-b27-continuous-close-reading-v1.md)：补齐§24、§26、§27脚注及§27总结；尚待补充独立译审。
+- [第一阶段独立审查报告的第二阶段整合](../02-reviews/phase-ii-independent-review-integration-v1.md)：记录采纳、修订、拒绝及原典复核依据。
