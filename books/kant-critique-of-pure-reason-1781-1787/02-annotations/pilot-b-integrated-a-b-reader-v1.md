@@ -162,3 +162,10 @@ A版“范畴可能性的初步说明”与B版“客观统一—判断—范畴
 - [A/B段落级交叉表 V1](../01-sources/pilot-b-a110-a129-b15-b27-paragraph-crosswalk-v1.csv)：16项多对多功能映射。
 
 这三份文件均为作者侧工作稿，不代表独立审稿通过。Issue #57第一阶段只应使用原典与A连续中文精读；B审计、交叉表及proof map必须留到独立意见冻结后的第二阶段。
+
+
+## 新增连续正文（2026-11-03）
+
+- [B §§21–27连续中文精读V1](pilot-b-b21-b27-continuous-close-reading-v1.md)：补齐§21注至§27，供第一阶段独立审稿者逐段核查。
+- [B §§21–27完整推理审计V1](../02-research/pilot-b-b21-b27-proof-audit-v1.md)：作者侧证明义务与开放问题，只能在独立意见冻结后的第二阶段阅读。
+- [B §26 2026年研究补充](../02-research/pilot-b-b26-2026-pendlebury-imaginative-synthesis-review.md)：只在第二阶段阅读，不得污染第一阶段。
