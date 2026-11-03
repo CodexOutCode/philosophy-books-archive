@@ -984,3 +984,10 @@ D31 两份 ledger 的 R31 裸编号会碰撞；跨文件必须引用路径#ID，
 - TODO K81更新为PARTIAL_SOURCE_IDENTIFICATION_COMPLETE / PAGE_IMAGE_AUDIT_BLOCKED。不能宣称原印视觉验收通过，也没有报告任何原印异文。
 - 已在独立分支research/kant-b1787-facsimile-audit创建Draft PR #61，base为research/kant-critique-a-b-plan；等待主线审查。
 - 禁止Actions/CI要求继续有效；本轮没有创建、启用、触发或运行任何Actions/CI；未修改作者正文、未合并PR #40。
+
+
+## 2026-11-03补充｜§26两条脚注的AA III精确定位
+
+新增KCPR-158及文件 02-research/B1787-AAIII-Gutenberg-section26-transcription-crosscheck.md。AA III 124为§26开头；AA III 125行28–30是形式直观脚注；AA III 126行37是另一条关于领会综合/统觉综合及“同一自发性”的脚注；AA III 127含双重依赖和特殊经验规律范围限制；AA III 128开始§27。两条脚注必须分开审查。AA III页码不是1787原印B页码，不能直接换算。
+
+AA III与Gutenberg转录在这两条脚注的大小写、历史拼写及标点上存在呈现差异，已单独列出；这些差异目前不构成原印异文判断。逐页矩阵增加AA III分节定位列，但26个B页仍全部NOT_VISUALLY_CHECKED。
