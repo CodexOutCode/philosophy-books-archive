@@ -96,7 +96,7 @@
 
 ### 阶段 I｜恢复并系统整理核心冲突图谱
 
-- [ ] 建立跨章节的“自我冲突图谱”初版，以 LB-04、LB-20、LB-29 为三个主案例。
+- [x] **首版已交付**：[核心思想冲突图谱 V1]( https://github.com/Urizums/edit-Philosophy-book-adaptation/blob/08de70a09335d3f8bc0632e979e51cff1d25f87c/books/le-bon-1895/06-reader/CORE-TENSIONS-ATLAS.md )，以 LB-04、LB-20、LB-29 为三个主案例；当前在 PR #45 Draft，待独立审读与正文整合。
 - [ ] 将 LB-10、LB-13、LB-23、LB-24、LB-02、LB-06、LB-08 列为待检验候选。
 - [ ] 把已被原文收窄的部分与尚未解决的部分分别记录，不能把 N32 已完成的修订重新包装成新发现。
 - [ ] 将图谱与 V1 读本章节建立双向索引，最后把真正重要的冲突写入正文，而不是让读者必须读审计报告才能理解。
