@@ -51,6 +51,10 @@ BBAW Kant-Edition页面明确说明，第二版依据1787年Riga、J.F. Hartknoc
 - Google Books数字化日期：2024-04-22。
 - 页面所列长度为304页；目录导航列出Section 9于144页、Section 10于157页。
 
+**可直接测试的目录页入口：**
+- [Google Books巴塞尔藏本：目录定位第144页](https://books.google.com/books?cad=2&id=Fa-LWPzjauQC&pg=PA144&source=gbs_toc_r)
+- [Google Books巴塞尔藏本：目录定位第157页](https://books.google.com/books?cad=2&id=Fa-LWPzjauQC&pg=PA157&source=gbs_toc_r)
+
 **价值与限制：** 该记录提供了一个可能覆盖B144、B157及相邻§§的页码导航候选，适合后续尝试直接定位。但304页记录并非已确认的完整884页连续影像；当前未取得任何目标内页图像，不能据其目录导航推断页面完整性。
 
 ### 2.5 其他辅助资料
