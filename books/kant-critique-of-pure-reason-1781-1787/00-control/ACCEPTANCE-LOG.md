@@ -781,3 +781,9 @@
 - 新增文件：`02-research/pilot-b-integrated-mainline-proof-map.md`、`02-annotations/pilot-b-integrated-a-b-reader-v1.md`、`01-sources/pilot-b-integrated-mainline-crosswalk.csv`。修订宏观交叉表、recognition/reproduction CSV、两份研究备忘录及两组局部读本的主线说明；TODO/HANDOFF同步。
 - 建立PB-01–PB-08八项证明义务，聚焦统觉—对象性、判断—范畴、经验再生/联想的先天根据、形式直观统一、想象力依赖的必要性、全称范围与经验规律限制。
 - **验收边界**：作者侧转录回读与结构整合完成；B1787原印正文页图仍未目视，完整连续译文仍待补，A/B外交式校勘未完成，独立盲审未执行，哲学证明充分性未判定。PR #40保持Open+Draft；无GitHub Actions/CI创建、启用、触发或运行；未合并。
+
+## 2026-11-03｜A110–A114 × B §§18–20连续精读交付
+
+- 新增`02-annotations/pilot-b-a110-a114-b18-b20-close-reading-v1.md`，覆盖A110–114第四小节与B §§18–20逐段项目自译及解释。
+- 明确A版经验联想与客观亲和性之别；B §18客观统一与主观经验统一之别；B §19经验判断内容可以偶然、但判断仍须依客观统一原则；B §20推理链及§21证明边界。
+- 更新整合型主线论证图、整合读本V1、TODO/HANDOFF。仍未通过B1787原印页图、完整A/B外交式校勘、独立审查和哲学证明充分性验收。
