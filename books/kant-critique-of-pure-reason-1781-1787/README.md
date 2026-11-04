@@ -2,6 +2,13 @@
 
 研究对象：Immanuel Kant, Kritik der reinen Vernunft；A 版（1781）与 B 版（1787）。
 
+## 当前执行入口（2026-11-04）
+
+- **[RESEARCH-FLOW｜研究执行流程 v1.0](00-control/RESEARCH-FLOW.md)**：每轮断点续连、原典阅读、自译、论证压力测试、A/B对照、独立盲审、来源与交付验收的统一SOP。
+- [研究章程](00-control/CHARTER.md)：研究原则与边界。
+- [唯一 TODO](00-control/TODO.md) · [最新 HANDOFF](00-control/HANDOFF.md) · [验收日志](00-control/ACCEPTANCE-LOG.md)。
+- 当前作者侧延续分支为 research/kant-phase-ii-review-integration；PR #66保持Draft。K94–K96已推进第二、第三类比，下一主线为第一类比B224–B232，随后整合三类比。
+
 ## 项目目标
 
 本项目不把“选定一个底本”当成终点，而是尽可能完整、准确、可追溯地呈现康德的理论、论证和文本修订。A、B 两版都是康德正式出版的文本状态，不能把 B 版简单视为无条件更好的 A 版，也不能因 A 版较早就默认它更接近作者全部意图。
