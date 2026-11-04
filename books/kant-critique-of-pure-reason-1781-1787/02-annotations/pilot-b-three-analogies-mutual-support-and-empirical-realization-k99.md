@@ -356,6 +356,8 @@ K99不把未解决问题隐藏在“系统整体”之下。下一轮只做一�
 
 ---
 
+**独立依赖图文件：** [pilot-b-three-analogies-dependency-map-k99.mmd](../02-research/pilot-b-three-analogies-dependency-map-k99.mmd)。
+
 ## 九、证据与交付边界
 
 **本轮直接核读：**
