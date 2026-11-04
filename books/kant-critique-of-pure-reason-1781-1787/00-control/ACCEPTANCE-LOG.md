@@ -1009,3 +1009,14 @@
 **证明义务：** THIRD-BRIDGE（对象时间可比性→客观相互动力影响）开放；A-GATE/M-ID-R开放。哲学观点不因正文写完自动视作独立证明通过。
 
 **审查与版本：** 非作者哲学/译文独立盲审未完成；B1787 Hartknoch原印页图仍未视觉核对。Issue #57第一阶段冻结意见后方可读取作者资料，Issue #65补充独立译审继续隔离K96，PR #62冻结报告不回写。PR #66保持Draft、未合并，禁止创建/启用/触发/运行GitHub Actions/CI。
+
+
+## 2026-11-04｜研究执行流程RESEARCH-FLOW v1.0建立
+
+**新增权威SOP：** 00-control/RESEARCH-FLOW.md（ACTIVE / OPERATIONAL SOP）。该文件统一每轮启动、任务收窄、原典与来源分级、连续阅读/自译、论证压力测试、A/B多对多比较、二手研究使用、每轮交付组合、独立审读隔离、原印视觉门、质量验收、GitHub纪律和HANDOFF断点续连。
+
+**既有文件职责明确：** CHARTER规定研究目标/证据原则；RESEARCH-FLOW规定每轮可执行步骤；PILOT-PLAN记录原始Pilot B试验范围；TODO是唯一任务状态；HANDOFF负责接力；ACCEPTANCE-LOG记录实际验收事实。
+
+README、CHARTER、PILOT-PLAN、TODO和HANDOFF已添加流程入口或状态说明。TODO新增K97：第一类比B224–B232连续精读，核A版对应结构与AA III映射。K94–K96作为后续三类比扩展，不反向扩大原始Pilot B样本边界。
+
+**当前状态：** PR #66 Open/Draft/未合并；Issue #59/PR #62第一阶段报告冻结；Issue #57、#65独立审读继续隔离；Issue #60原印页图B144–B169仍BLOCKED。禁止Actions/CI。
