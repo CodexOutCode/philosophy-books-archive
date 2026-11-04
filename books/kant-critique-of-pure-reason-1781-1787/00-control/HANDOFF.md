@@ -1400,3 +1400,21 @@ B §§20–21与§26的结构也进一步明确：§20先从判断功能和统�
 **当前状态：** B256–262作者侧连续句义自译=DELIVERED；MEDIATE_COMMUNITY=TEXTUALLY_EXPLICIT；WEAK_NETWORK_TRANSMISSION_GAP=OPEN；AL-FADLI_INSTANTANEOUS_RECONSTRUCTION=PLAUSIBLE_NEWTONIAN_REALIZATION_BUT_NOT_TEXTUALLY_UNIQUE；LIGHT_RECEIPT_ALONE_NOT_ENOUGH=MODEL_CONFIRMED；KANT_PERSONAL_KNOWLEDGE_OF_ROMER=UNDETERMINED；CARRIER_FULLTEXT_PENDING；原印页图和独立审读均未完成。
 
 **K110：** 获取AA4:508–509、537–550德文，核对Al-Fadli从局部碰撞/作用反作用到远隔同刻的每一步；区分碰撞事件、全局同步与守恒定律的时间切片；获取Carrier全文；核查Kant本人是否明确讨论Rømer有限光速。Issue #65/#73第一阶段不得读K109及其作者侧自译/判决；PR #66继续Draft不合并，禁Actions/CI。
+
+
+## 2026-11-04｜K110：AA IV508–550康德力学原典与Al-Fadli全局同步重构的五门槛审计
+
+**作者侧主稿已提交：** [K110｜作用反作用与远隔同步桥梁](../02-research/pilot-b-k110-mfns-action-reaction-and-distant-synchrony-audit.md)，来源KCPR-261–268。实际直读学院版德文AA IV508–509、537、544–550。AA IV546/547、509直接URL一度失败，改由相邻网页链接成功取得，含546图文字说明及547长脚注。AA IV540–543依前轮资料，本轮未逐句重新检验；AA IV488仅由学者材料及前轮定位，**没有**声称重新德文核读。
+
+**重要纠偏：** AA IV508–509是Dynamik Lehrsatz 5「物质的可能性需要原初吸引力作为第二基本力」，不是直接证明远距影响瞬时传播的理论。AA IV544 Lehrsatz 4才是「第三条机械法则」，讲一切运动传递中作用反作用相等。AA IV549康德明说自己的构造先天地证明牛顿只是经验论证的定律——不是「只做文字包装」。AA IV547区分Phoronomie与Mechanik，明确加入物质量及双向原初力。最关键的独立证明负担仍是K102的IP-EQ，不能简单把质量反比分速的代数正确性当作从纯空间关系推得的物理必然性。
+
+**实证压力门槛G1–G5：**
+G1从相对运动u=vA+vB到等量机械运动量mAvA=mBvB的独立根据=OPEN；
+G2局部接触碰撞两条世界线交于同一事件=成立，但不推出远隔同时；
+G3局部碰撞到远隔唯一同时切片=无足够证明，SR类空间分离事件跨惯性系不保持相同时刻；
+G4往返信号总时长到去返单程各半=需传播各向同性/同步额外前提；
+G5扩展系统动量/能量守恒到唯一全局时标=尚缺独立时间切片与边界校准。康德AA IV546碰后两体同速构造可对应理想完全非弹性碰撞，不可当作所有弹性碰撞结果。
+
+**Al-Fadli、Carrier、Friedman材料状态：** Al-Fadli 2024出版商PDF**文本全文可读**，但尝试PDF截图失败(DisabledError)，故图的视觉验收仍OPEN；Al-Fadli的“加倍空间/自相交因果线/恒定能量”是后世解释的额外构造，不能冒充AA IV546自身原文。Carrier 2003 ScienceDirect摘要/章节预览读到，Bielefeld部分网页列“files available”但合法全文直链未取得；Friedman 2004 Cambridge仅公开节选/摘要，全文未得。不能自称已读这些全文。
+
+**K111起步（Polish+Extension）：** 真正验AA IV546图的版本和几何关系（原印若不可得标明数字图等级）、专测完全非弹性与弹性碰撞及G1桥梁，继续Bielefeld合法Carrier全文；不重复K110综论。K103 Issue #73仍未指派独立审稿人，Issue #65亦然；作者侧K110不得在其第一阶段泄露。PR #66 Open/Draft/未合并；严禁Actions/CI。
