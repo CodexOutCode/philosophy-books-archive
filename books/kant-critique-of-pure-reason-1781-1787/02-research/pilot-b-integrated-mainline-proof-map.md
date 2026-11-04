@@ -762,3 +762,37 @@ AA IV546碰后双方同速的具体构造与理想完全非弹性碰撞相容；
 **对照反模型：** 非零双向因果/相反方向/相对关系均可成立而α≠β，缺数值等值（仅逻辑充分性检验，非现实违反Newton第三定律的观测）；加入单一对称势及力负梯度则可导出等值，展示必须明示额外独立条件。A1781与B1787原则首句确有可知觉共存限定的版本差别，不能倒灌回A版。
 
 **证据边界：** DIGITAL_A_B_AND_AA_TEXT_READ / THIRD_ANALOGY_QUANTITATIVE_LICENSE_NOT_TEXTUALLY_GIVEN / AA514_MECHANICAL_RATIO_CLARIFIED / IP_EQ_OPEN / STRICT_CIRCULARITY_NOT_PROVED / INDEPENDENT_REVIEW_PENDING。K114精核局部Druck/Gegendruck、Zug/Gegenzug；Issue #65/#73第一阶段不能先读此图谱；PR #66 Draft未合并、禁Actions/CI。
+
+
+## 34. 2026-11-05｜K114：共同边界≠自动等力；机械第三律与动力学第三律需分轨
+
+**主稿：** [K114｜AA IV512接触、IV548–549牵引/压力的等值桥梁](pilot-b-k114-contact-boundary-stress-vs-reaction-proof.md)；来源KCPR-289–296。
+
+### 34.1 非循环最小依赖图
+
+\`\`\`text
+AA IV512 mathematical contact: shared boundary (GEOMETRY)
+    + original repulsive force / impenetrability (DYNAMICS)
+    -> physical contact = reciprocal repulsive influence   [TEXT PASS]
+                         |
+AA IV548-549 same approach/separation described from A or B [TEXT PASS]
+                         |
+                    [MISSING LICENSE]
+                         v
+two endpoint traction magnitudes equal |F_AB|=|F_BA| [ASSERTED; PROOF OPEN]
+                         |
+                + force/momentum calibration
+                         v
+equal opposite Δp and general mechanical third law [IP-EQ OPEN]
+\`\`\`
+
+**重要纠偏：** 「康德只是几何」为错，AA IV512定义的物理接触已经加入实在的相互排斥；但是实在双向作用+相对描述互换仍没有独立提供**数值同量**公理。IV548:26–29明确分出\`dynamisches Gesetz\`，不能把机械运动传递与原初牵引/压力看作完全同一语义对象。
+
+### 34.2 两个条件性补桥，不许倒置论证顺序
+
+- **Interface-Balance**：若有独立局部动量守恒、共同边界无独立惯性/外部面力，\`t_A+t_B=0\`，但不能在该平衡本身由待证第三律导出后又宣称非循环。
+- **Single-Potential**：若真实互动由单一\`U(x_B-x_A)\`决定且\`F_i=-∂U/∂x_i\`，则\`F_A=-F_B\`；这是现代充分条件，不是AA IV512的明示假设。
+
+**Stan 2013全文新进展：** 全文PDF可得并实读§1、§3.1、§3.2；其核心批评机械第三律的莱布尼茨—Wolff谱系、正面非弹性构造与斜碰普遍化；作者明确**未研究动力学第三律**（故不能将其直接等同于AA548–549专论的独立裁决）。Watkins2019只有章节预览。现代反模型反驳的是**弱前提的蕴含关系**，不能当作封闭真实牛顿体系的实验反证。
+
+**总体状态：** \`GEOMETRIC_CONTACT_DISTINCTION=CONFIRMED\`；\`DYNAMIC_LAW_TEXT=CONFIRMED\`；\`CONTACT_TO_EQUAL_FORCE_LICENSE=OPEN\`；\`STRICT_CIRCULARITY=UNPROVED\`；\`ISSUE_65_73=UNASSIGNED\`。K115转向\`Wirkung/Gegenwirkung/Handlung/vis motrix\`与Newton力、冲量和动量差的量纲/指称及斜碰／转动，不重复K114。
