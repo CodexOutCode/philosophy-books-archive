@@ -198,7 +198,7 @@ AA IV550继续批判将运动理解为某种从一个实体流入另一个实体
 ## 八、与现代研究进行有界对话
 
 - **Stanford Encyclopedia of Philosophy**, “Kant’s Philosophy of Science”, §2.4（2023实质修订；本轮该节直接阅读）：将三条力学法则分别解释为从一般三类比到物质的具体领域化；指出第二法则的文字原则与牛顿惯性括注尚有一步推理，并重构第三法则的相对运动、外因、相等反作用三个环节。这与本轮架构方向一致，但SEP不是康德本人的证明。
-- **Howard Duncan (2022)**，“Inertia, the Communication of Motion, and Kant’s Third Law of Mechanics”, *Philosophy of Science*：**仅期刊网页摘要已读，正文未取得**。摘要提出值得正面回应的批评：康德第三力学法则的具体分析更多依赖运动学构造、没有真正解释碰撞的动力学因果机制；其论点不能未经全文阅读就夸大为全面证明该法则无效。本轮AA IV547脚注及AA IV550的原初力讨论，构成对这种摘要层次批评的初步文本回应；但也不因此宣称已经推翻Duncan。
+- **Howard Duncan (1984; Cambridge online record 2022)**，“Inertia, the Communication of Motion, and Kant’s Third Law of Mechanics”, *Philosophy of Science*：**仅期刊网页摘要已读，正文未取得**。摘要提出值得正面回应的批评：康德第三力学法则的具体分析更多依赖运动学构造、没有真正解释碰撞的动力学因果机制；其论点不能未经全文阅读就夸大为全面证明该法则无效。本轮AA IV547脚注及AA IV550的原初力讨论，构成对这种摘要层次批评的初步文本回应；但也不因此宣称已经推翻Duncan。
 
 **竞争解释的判断标准：** 若仅有相对几何运动→双方实际等量因果作用，Duncan式批评加强；若能由原初力、实体量与逆质量加权提供不预支结论的桥梁，康德的证明会更强。下一轮需要定向看Duncan全文或其他持不同意见的学术著作，不能以摘要代替论文。
 
@@ -218,7 +218,7 @@ AA IV550继续批判将运动理解为某种从一个实体流入另一个实体
 
 **B. 第三力学法则的原创异议：** 重读AA IV545–550，检查把相对速度按质量反比拆分是否已预设要证明的相等作用；并核对「absoluter Raum」在本章只是理念中的构造条件还是被当成可经验的实体坐标背景。禁止以现代动量守恒公式直接替换康德的每一证明句。
 
-**C. 学术对话：** 尝试获取Duncan 2022论文合法开放预印本或其他关于第三法则的反对解释；目前仅有摘要，不得冒充全文。读后由真实独立审读者先形成原创意见，再作者侧定向回应；若无法取得，就保留摘要等级。
+**C. 学术对话：** 尝试获取Duncan 1984论文合法开放预印本或其他关于第三法则的反对解释；目前仅有摘要，不得冒充全文。读后由真实独立审读者先形成原创意见，再作者侧定向回应；若无法取得，就保留摘要等级。
 
 **停止规则：** K102以一份「物质量—运动量—作用等量」专门审计及真实独审任务状态为交付，不扩大成整个《自然科学的形而上学初始根据》新译本。原印页图校勘与补充盲读照旧分轨。
 
@@ -228,4 +228,4 @@ AA IV550继续批判将运动理解为某种从一个实体流入另一个实体
   AA IV538 https://korpora.org/kant/aa04/538.html；539 https://korpora.org/kant/aa04/539.html；540 https://korpora.org/kant/aa04/540.html；541 https://korpora.org/kant/aa04/541.html；542 https://korpora.org/kant/aa04/542.html；543 https://korpora.org/kant/aa04/543.html；544 https://korpora.org/kant/aa04/544.html；545 https://korpora.org/kant/aa04/545.html；546 https://korpora.org/kant/aa04/546.html；547 https://korpora.org/kant/aa04/547.html；548 https://korpora.org/kant/aa04/548.html；549 https://korpora.org/kant/aa04/549.html；550 https://korpora.org/kant/aa04/550.html。  
   **实际阅读状态：** 本轮542–550直接打开核读，540–541、546由已开的相邻页点击成功取得；538–539亦核读。K101覆盖的是相关句群的论证核译，不是所有句子都逐一翻译。数字转录不是1786历史原印图。
 - SEP “Kant’s Philosophy of Science” §2.4, https://plato.stanford.edu/entries/kant-science/，本轮读完整该节；二手解释。
-- Howard Duncan (2022), Cambridge *Philosophy of Science* webpage, https://www.cambridge.org/core/journals/philosophy-of-science/article/abs/inertia-the-communication-of-motion-and-kants-third-law-of-mechanics/0BC21799DA46D14071E7203DA53E1F3F ，**仅摘要**。
+- Howard Duncan (1984; Cambridge online record 2022), Cambridge *Philosophy of Science* webpage, https://www.cambridge.org/core/journals/philosophy-of-science/article/abs/inertia-the-communication-of-motion-and-kants-third-law-of-mechanics/0BC21799DA46D14071E7203DA53E1F3F ，**仅摘要**。
