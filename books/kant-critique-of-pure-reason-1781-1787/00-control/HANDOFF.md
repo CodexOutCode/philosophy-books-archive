@@ -1418,3 +1418,18 @@ G5扩展系统动量/能量守恒到唯一全局时标=尚缺独立时间切片�
 **Al-Fadli、Carrier、Friedman材料状态：** Al-Fadli 2024出版商PDF**文本全文可读**，但尝试PDF截图失败(DisabledError)，故图的视觉验收仍OPEN；Al-Fadli的“加倍空间/自相交因果线/恒定能量”是后世解释的额外构造，不能冒充AA IV546自身原文。Carrier 2003 ScienceDirect摘要/章节预览读到，Bielefeld部分网页列“files available”但合法全文直链未取得；Friedman 2004 Cambridge仅公开节选/摘要，全文未得。不能自称已读这些全文。
 
 **K111起步（Polish+Extension）：** 真正验AA IV546图的版本和几何关系（原印若不可得标明数字图等级）、专测完全非弹性与弹性碰撞及G1桥梁，继续Bielefeld合法Carrier全文；不重复K110综论。K103 Issue #73仍未指派独立审稿人，Issue #65亦然；作者侧K110不得在其第一阶段泄露。PR #66 Open/Draft/未合并；严禁Actions/CI。
+
+
+## 2026-11-05｜K111：1903学院版Fig.5首次实看＋弹性碰撞错误归因纠正
+
+**本轮作者侧主稿：** [K111｜AA IV546印刷图形与碰撞反模型](../02-research/pilot-b-k111-mfns-original-figure-and-collision-countermodels.md)，已提交；来源KCPR-269–274。
+
+**真正的图像证据进展：** 通过web PDF screenshot实际核对Wikimedia的**1903学院版**MFNS AA IV546原印页（PDF零基85）、AA IV547脚注页（86）和AA IV549脚注页（88）。AA IV546 Fig.5画有A—c—B…d，c较靠近B、Ac>Bc，文本明确Bd=Bc；质量加权的相等机械运动量不是图段等长。**这不是1786年初版页图**。东京经济大学1786 xxiv+158页PDF目录、Google Books BSB 1786数字化目录，以及BSB/Wikimedia 1787年117MB PDF目录确已发现，但目标图页未实看。不得冒充“1786/1787原印验收通过”。
+
+**新纠正：** AA IV549（同样实看1903印页）明确谈弹性身体的碰撞，康德反对“运动从一个身体倒进另一个身体”的Transfusion说；因此K110 §3.3中将AA IV546同速构造对应现代完全非弹性碰撞只是**类比这幅构造**，不是说Kant相信所有碰撞必须黏在一起。原图Ac>Bc的示例方向暗示mA<mB；K110中mA=2,mB=1算例展示通用代数，但不是该原图形状的模拟。已在K110原稿新增显式K111勘误说明（不静默改写旧结论）。
+
+**物理压力测试：** 一维闭合两体mA=1,mB=2,uA=3,uB=0，取恢复系数e=0/0.5/1，分别后态(1,1)/(0,1.5)/(-1,2)；总动量均为3，初动能4.5，对应末动能1.5/2.25/4.5；A/B双方冲量等量反向但大小J=2/3/4。说明**同速结局特殊，等量反向冲量可普遍**。纯相对运动u=vA+vB本身允许无穷多质量加权分配，不能独立推出mA vA=mB vB；排除其他分配需额外动力学/物质量条件，K102 IP-EQ仍OPEN。
+
+**Carrier状态：** ScienceDirect摘要/小节预览可读，Bielefeld作者站点列书目及General PUB访问，但未取得确切可访问的2003论文全文；不能由“Dateien verfügbar”推断已读全文。图像、出版书目、现代作者碰撞方程各自身份明晰。
+
+**K112（Polish + Extension）：** 直接核读MFNS《动力学》AA IV496–536，寻找AA IV547“双方原初力总等量”的独立先行证明；检验压力/反压力、牵引/反牵引的量值从何而来，形成DYN-TO-MECH依赖图。继续优先争取1786/1787原印Fig5的可视页图，但不能因目录已查就关闭OPEN。Issue #65/#73仍未指派审稿人，首阶段禁作者侧K111以及proof map/HANDOFF。PR #66 Open/Draft，禁合并、禁Actions/CI。
