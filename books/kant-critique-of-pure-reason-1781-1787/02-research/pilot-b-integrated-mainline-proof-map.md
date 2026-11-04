@@ -796,3 +796,53 @@ equal opposite Δp and general mechanical third law [IP-EQ OPEN]
 **Stan 2013全文新进展：** 全文PDF可得并实读§1、§3.1、§3.2；其核心批评机械第三律的莱布尼茨—Wolff谱系、正面非弹性构造与斜碰普遍化；作者明确**未研究动力学第三律**（故不能将其直接等同于AA548–549专论的独立裁决）。Watkins2019只有章节预览。现代反模型反驳的是**弱前提的蕴含关系**，不能当作封闭真实牛顿体系的实验反证。
 
 **总体状态：** `GEOMETRIC_CONTACT_DISTINCTION=CONFIRMED`；`DYNAMIC_LAW_TEXT=CONFIRMED`；`CONTACT_TO_EQUAL_FORCE_LICENSE=OPEN`；`STRICT_CIRCULARITY=UNPROVED`；`ISSUE_65_73=UNASSIGNED`。K115转向`Wirkung/Gegenwirkung/Handlung/vis motrix`与Newton力、冲量和动量差的量纲/指称及斜碰／转动，不重复K114。
+
+
+## 35. 2026-11-05｜K115：机械第三法则不等于Newton III；等量份额与参考系选择
+
+**主稿：** [K115｜机械第三法则的对象、中心质量构造与斜碰／旋转审计](pilot-b-k115-mechanical-third-law-scope-cm-frame-oblique-rotation-audit.md)，来源KCPR-297–309。
+
+### 35.1 两条法则、两个研究轨道
+
+\`\`\`text
+AA IV544: Drittes mechanisches Gesetz
+"In aller Mittheilung der Bewegung ..."
+        |
+        +-- IV545 relative motion is reciprocal
+        |
+        +-- PSR: no reason to give one body a greater share
+        |
+        +-- IV545-546 split relative speed inversely to masses
+        |       |
+        |       +-- equal opposite mass×speed quantities
+        |       +-- direct/head-on inelastic construction
+        |
+        +-- IV547 footnote: repulsion and attraction act bilaterally,
+        |                   in opposite directions and equally
+        |                   [independent premise status OPEN]
+        |
+        +-- IV548-550: a separate dynamical law of original forces
+                    [K114 track; not Stan 2013's target]
+\`\`\`
+
+### 35.2 中心质量系代数同构，不等于证明物理相互作用等值
+
+Given relative velocity \`u=v_A-v_B\`, total mass \`M=m_A+m_B\`:
+
+\`\`\`text
+v_A = V + (m_B/M)u
+v_B = V - (m_A/M)u
+p_A + p_B = M V
+\`\`\`
+
+Only when \`V=0\` do we obtain \`p_A=-p_B\`. Kant's inverse-mass split is algebraically the same construction, but \`u\` alone does not select \`V=0\`. His PSR/equal-share argument and account of absolute space must do the work. A frame construction is not by itself a derivation of equal causal forces.
+
+### 35.3 IV547 footnote dependency
+
+The footnote states that both original force kinds—repulsion for approach and attraction for departure—act bilaterally in opposite directions and equally. This is a direct textual equality claim. K112 found no explicit independent two-body equal-magnitude proof in AA IV496–536; K114 finds IV548–549's separate dynamic-law argument still needs its own license. Therefore mark **dependency risk**, not proven circularity.
+
+### 35.4 Oblique/rotation scope
+
+Stan2013 §3.2: direct frontal impact is the demonstrated paradigm; oblique collision needs direction of action and line-of-centers/normal-tangential decomposition; rotational bodies need additional angular-momentum mechanics. These are generalization gaps, not empirical refutations of equal/opposite interaction. The modern normal-impulse and angular-impulse models in K115 are scope probes only.
+
+**Status:** \`MECHANICAL_LAW_SCOPE=COMMUNICATION_OF_MOTION\`; \`NEWTON_III_EQUIVALENCE=NOT_ESTABLISHED\`; \`CM_FRAME_EQUIVALENCE=ALGEBRAICALLY_CONFIRMED\`; \`PSR_EQUAL_SHARE_LICENSE=OPEN\`; \`AA547_EQUAL_FORCE_DEPENDENCY=TEXTUALLY_FLAGGED\`; \`OBLIQUE_AND_ROTATIONAL_GENERALIZATION=OPEN\`; \`IP_EQ=OPEN\`; \`STRICT_CIRCULARITY=NOT_PROVED\`. K116 targets PSR, absolute space, and Kant's 1758 prior account.
