@@ -770,7 +770,7 @@ AA IV546碰后双方同速的具体构造与理想完全非弹性碰撞相容；
 
 ### 34.1 非循环最小依赖图
 
-\`\`\`text
+```text
 AA IV512 mathematical contact: shared boundary (GEOMETRY)
     + original repulsive force / impenetrability (DYNAMICS)
     -> physical contact = reciprocal repulsive influence   [TEXT PASS]
@@ -784,15 +784,15 @@ two endpoint traction magnitudes equal |F_AB|=|F_BA| [ASSERTED; PROOF OPEN]
                 + force/momentum calibration
                          v
 equal opposite Δp and general mechanical third law [IP-EQ OPEN]
-\`\`\`
+```
 
-**重要纠偏：** 「康德只是几何」为错，AA IV512定义的物理接触已经加入实在的相互排斥；但是实在双向作用+相对描述互换仍没有独立提供**数值同量**公理。IV548:26–29明确分出\`dynamisches Gesetz\`，不能把机械运动传递与原初牵引/压力看作完全同一语义对象。
+**重要纠偏：** 「康德只是几何」为错，AA IV512定义的物理接触已经加入实在的相互排斥；但是实在双向作用+相对描述互换仍没有独立提供**数值同量**公理。IV548:26–29明确分出`dynamisches Gesetz`，不能把机械运动传递与原初牵引/压力看作完全同一语义对象。
 
 ### 34.2 两个条件性补桥，不许倒置论证顺序
 
-- **Interface-Balance**：若有独立局部动量守恒、共同边界无独立惯性/外部面力，\`t_A+t_B=0\`，但不能在该平衡本身由待证第三律导出后又宣称非循环。
-- **Single-Potential**：若真实互动由单一\`U(x_B-x_A)\`决定且\`F_i=-∂U/∂x_i\`，则\`F_A=-F_B\`；这是现代充分条件，不是AA IV512的明示假设。
+- **Interface-Balance**：若有独立局部动量守恒、共同边界无独立惯性/外部面力，`t_A+t_B=0`，但不能在该平衡本身由待证第三律导出后又宣称非循环。
+- **Single-Potential**：若真实互动由单一`U(x_B-x_A)`决定且`F_i=-∂U/∂x_i`，则`F_A=-F_B`；这是现代充分条件，不是AA IV512的明示假设。
 
 **Stan 2013全文新进展：** 全文PDF可得并实读§1、§3.1、§3.2；其核心批评机械第三律的莱布尼茨—Wolff谱系、正面非弹性构造与斜碰普遍化；作者明确**未研究动力学第三律**（故不能将其直接等同于AA548–549专论的独立裁决）。Watkins2019只有章节预览。现代反模型反驳的是**弱前提的蕴含关系**，不能当作封闭真实牛顿体系的实验反证。
 
-**总体状态：** \`GEOMETRIC_CONTACT_DISTINCTION=CONFIRMED\`；\`DYNAMIC_LAW_TEXT=CONFIRMED\`；\`CONTACT_TO_EQUAL_FORCE_LICENSE=OPEN\`；\`STRICT_CIRCULARITY=UNPROVED\`；\`ISSUE_65_73=UNASSIGNED\`。K115转向\`Wirkung/Gegenwirkung/Handlung/vis motrix\`与Newton力、冲量和动量差的量纲/指称及斜碰／转动，不重复K114。
+**总体状态：** `GEOMETRIC_CONTACT_DISTINCTION=CONFIRMED`；`DYNAMIC_LAW_TEXT=CONFIRMED`；`CONTACT_TO_EQUAL_FORCE_LICENSE=OPEN`；`STRICT_CIRCULARITY=UNPROVED`；`ISSUE_65_73=UNASSIGNED`。K115转向`Wirkung/Gegenwirkung/Handlung/vis motrix`与Newton力、冲量和动量差的量纲/指称及斜碰／转动，不重复K114。
