@@ -286,3 +286,16 @@ B163–164明说“所有可能知觉”与“一切可能进入经验意识的�
 ### 13.4 AB-17/18/19与停止条件
 
 A/B交叉表新增AB-17（A-GATE与亲和性）、AB-18（B §26量词范围纠正）、AB-19（M-ID-F/R区分），没有新增PB编号。下一步交Issue #57第二阶段独立哲学审查，不以作者侧不断生成新备忘录取代盲审；Issue #65补充译审仍完全隔离。A版Wikisource及B版Gutenberg/AA III为电子文本核读，不是B1787原印页图校勘。PR Draft，不触发Actions/CI。
+
+
+## 14. 2026-11-04｜K93：演绎D、图型S、经验原理P的三阶段关系
+
+本轮不另造PB编号，而是给K92的A-GATE和M-ID-R一份有界哲学裁决，并补充读者真正需要的阅读桥梁。
+
+- [K93有界哲学裁决](./pilot-b-k93-deduction-schematism-second-analogy-decision-v1.md)：A版A116–123“分散经验意识不可属于统一自我”的反证，在对象性经验条件的意义上有力，但不是从主体自我同一性的形式逻辑就能推出客观亲和性。A-GATE状态：TEXTUAL_ARGUMENT_PRESENT / TRANSCENDENTAL_RECONSTRUCTION_DEFENSIBLE / DEDUCTIVE_SUFFICIENCY_NOT_PROVED。
+- B §26的同一自发性与范畴符合主张，虽非空言，却不能把M-ID-F背景条件依赖无条件传递为M-ID-R全部具体类别规则。状态：GENERAL_SYNTHETIC_UNITY_SUPPORTED / ALL_CATEGORY_APPLICATION_NOT_CLOSED。
+- B176–187图型法明确处理范畴与感性直观异质以及先验时间规定作为使用媒介；B232–234第二类比房屋与船的对照区别主观观察相继与对象事件的客观相继。区分D（范畴正当性）、S（感性使用中介）、P（特殊关系的先天原理），互相衔接但不可相互替代。
+- [新增连续中文精读过渡](../02-annotations/pilot-b-b26-schematism-second-analogy-continuous-reader-bridge-v1.md)：用房屋、冻结与航船把§26→图型法→第二类比串为可阅读的解释，不冒充B§§21–27原文或已通过独立译审。
+- 新增KCPR-168（B版同一Gutenberg文本的**新阅读范围**，不算新独立底本）、KCPR-169（Allison 2015图书与章节**摘要**，不冒充全章已读）。Pendlebury原KCPR-159，不重复记来源。
+
+**研究门槛：** 别把“条件性的适用领域”与“该领域内部可以随意不遵守范畴”混为一谈；保留B164广泛知觉量词，主客观联想的区别以“对象性联结形式”解释，而不是删掉量词。A-GATE/M-ID-R未关闭。下一轮应转向实质读本内容和外部独立哲学审查，不再继续同一反模型无限循环。PR #66仍Draft，Issue #65盲读隔离，B原印图像未核验，禁Actions/CI。
