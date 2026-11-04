@@ -1,6 +1,6 @@
 # A｜《乌合之众》统一精读读本：编排与双向索引
 
-> 2026-11-02；状态：**V1章节齐稿，进入统稿静态审查**。本成果是以原书顺序重写的**批评性中文精读**，不是1895全文逐句新译、不是最终学术出版稿、不是重做N01–N32。
+> 更新2026-11-04｜**16篇章节源稿与M6新后记均已进入合辑，M7正做作者侧定点修订与独立审稿交接。** 早期2026-11-02审读不覆盖新后记；这是一份批评性中文精读，不是原书逐句译本，也不是最终学术出版稿。冻结N01–N32仍不重做。
 
 ## 如何使用这本读本
 
@@ -79,4 +79,4 @@
 
 ## 下一 Agent 接力
 
-M3 / LB-20 已完成，见[推理与经验跨章节复核](../03-comparisons/LB-20-CROSS-CHAPTER-REVIEW.md)；M4 / LB-04 已完成，见[文化创造与破坏复核](../03-comparisons/LB-04-CULTURE-CREATION-DESTRUCTION-REVIEW.md)。**M5 / LB-29已完成**：[跨制度功过归因研究](../03-comparisons/LB-29-INSTITUTIONAL-ATTRIBUTION-AUDIT.md)，以陪审、普选和议会为相互对照，评估专家信息与集体选择的双向贡献。**M6作者侧全卷综合稿已提交**：[全卷后记](AFTERWORD-V2-SYNTHESIS.md)及[证据整合账](../03-comparisons/M6-EVIDENCE-INTEGRATION-LEDGER.md)均已进入读本，16篇章稿结构不变。**下一唯一优先环节**：先独立阅读全文和历史来源等级盲审，再针对性修订、整合堆叠Draft PR并决定是否出版；严禁改冻结N01–N32和触发CI。
+M3 / LB-20 已完成，见[推理与经验跨章节复核](../03-comparisons/LB-20-CROSS-CHAPTER-REVIEW.md)；M4 / LB-04 已完成，见[文化创造与破坏复核](../03-comparisons/LB-04-CULTURE-CREATION-DESTRUCTION-REVIEW.md)。**M5 / LB-29已完成**：[跨制度功过归因研究](../03-comparisons/LB-29-INSTITUTIONAL-ATTRIBUTION-AUDIT.md)，以陪审、普选和议会为相互对照，评估专家信息与集体选择的双向贡献。**M6作者侧全卷综合稿已提交**：[全卷后记](AFTERWORD-V2-SYNTHESIS.md)及[证据整合账](../03-comparisons/M6-EVIDENCE-INTEGRATION-LEDGER.md)均已进入读本，16篇章稿结构不变。**下一唯一优先环节**：[M7新版独立阅读入口](M7-INDEPENDENT-READING-PACKET.md)要求另一位未参与作者侧写作的审读者先完整阅读并锁定第一份报告；之后才能看[M7作者侧修改审查表](M7-CURRENT-EDITION-QA.md)和来源日志，再处理有界修订及堆叠PR。不能将本轮作者侧校阅声称为独立盲审；严禁改冻结N01–N32和触发CI。
