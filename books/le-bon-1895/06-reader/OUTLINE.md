@@ -66,6 +66,10 @@
 | LB-29 | 议会的群体状态边界与专家/集体功过归因对称性 | B3C3-P003–P016、B3C4-P024–P029、B3C5-P008–P012/P019/P022/P041/P048–P052/P073 | [M5跨制度审查](../03-comparisons/LB-29-INSTITUTIONAL-ATTRIBUTION-AUDIT.md) · [既有N19句册](../02-annotations/sentence-samples/N19-parliament-limits-reading.md) · [冻结主数据](../02-annotations/annotations.json) |
 | LB-30 | 议会支出与文明衰落：具体机制不能直接升格为命运 | B3C5-P049、B3C5-P050、B3C5-P051、B3C5-P052、B3C5-P053、B3C5-P056、B3C5-P057、B3C5-P058、B3C5-P059、B3C5-P060、B3C5-P065、B3C5-P068、B3C5-P070、B3C5-P072 | [句册](../02-annotations/sentence-samples/N30-fiscal-administration-units.json) · [当前主数据](../02-annotations/annotations.json) |
 
+## 全卷研究性后记（M6新增，不计入16篇原书单位）
+
+[《读完〈乌合之众〉以后：群体究竟改变了什么？》](AFTERWORD-V2-SYNTHESIS.md)与[源证整合账](../03-comparisons/M6-EVIDENCE-INTEGRATION-LEDGER.md)已经独立落稿，并嵌入[READER-V1](READER-V1.md#v1-afterword)。顺序上接第三卷第五章；思想上总合M3/LB-20、M4/LB-04、M5/LB-29，并据X02/X03的现行Draft限定1894/1895前著、Sighele1891/1892同题先行及1900署年指控、Tarde与Freud具名比较。**不因时间顺序判借用、不把指控定抄袭、不把后记当第17章或独立终审。**
+
 ## 来源、取舍与未完成部分
 
 - **已直接读取**：本仓库现行 `annotations.json` 的全部 30 项锚点、`N32-CLOSING-COVERAGE.md`、`READING-ROUTE.md`、`CHAPTERS.md`、`TODO.md`；本样稿所需的 N06 连续原句与邻文。外部核对：Gutenberg 1895 标题页及第一卷第二章 §1 电子转录（[原文](https://www.gutenberg.org/files/24007/24007-h/24007-h.htm)）；并非实见全部 1895 印本页图。
@@ -75,4 +79,4 @@
 
 ## 下一 Agent 接力
 
-M3 / LB-20 已完成，见[推理与经验跨章节复核](../03-comparisons/LB-20-CROSS-CHAPTER-REVIEW.md)；M4 / LB-04 已完成，见[文化创造与破坏复核](../03-comparisons/LB-04-CULTURE-CREATION-DESTRUCTION-REVIEW.md)。**M5 / LB-29已完成**：[跨制度功过归因研究](../03-comparisons/LB-29-INSTITUTIONAL-ATTRIBUTION-AUDIT.md)，以陪审、普选和议会为相互对照，评估专家信息与集体选择的双向贡献。**下一轮唯一优先任务 M6 / 全卷合读**：整合M3/M4/M5与X02/X03已有历史语境及接受史，完善16篇读本末章总结，分清T0–T3、确定修订/停工边界，不重写N01–N32。
+M3 / LB-20 已完成，见[推理与经验跨章节复核](../03-comparisons/LB-20-CROSS-CHAPTER-REVIEW.md)；M4 / LB-04 已完成，见[文化创造与破坏复核](../03-comparisons/LB-04-CULTURE-CREATION-DESTRUCTION-REVIEW.md)。**M5 / LB-29已完成**：[跨制度功过归因研究](../03-comparisons/LB-29-INSTITUTIONAL-ATTRIBUTION-AUDIT.md)，以陪审、普选和议会为相互对照，评估专家信息与集体选择的双向贡献。**M6作者侧全卷综合稿已提交**：[全卷后记](AFTERWORD-V2-SYNTHESIS.md)及[证据整合账](../03-comparisons/M6-EVIDENCE-INTEGRATION-LEDGER.md)均已进入读本，16篇章稿结构不变。**下一唯一优先环节**：先独立阅读全文和历史来源等级盲审，再针对性修订、整合堆叠Draft PR并决定是否出版；严禁改冻结N01–N32和触发CI。
