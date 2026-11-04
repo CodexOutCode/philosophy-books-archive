@@ -38,7 +38,7 @@
 | LB-01 | “不依附学派”是否足以保证科学中立 | PREF-P004、PREF-P012 | [句册](../02-annotations/sentence-samples/N32-method-range-units.json) · [当前主数据](../02-annotations/annotations.json) |
 | LB-02 | 制度源于民族性，所以不能改变民族性？ | PREF-P006 | [句册](../02-annotations/sentence-samples/sentence-units.json) · [当前主数据](../02-annotations/annotations.json) |
 | LB-03 | 社会复杂性与实践后果：合理警告如何变成保守结论 | PREF-P006、PREF-P007、PREF-P010 | [句册](../02-annotations/sentence-samples/N32-method-range-units.json) · [当前主数据](../02-annotations/annotations.json) |
-| LB-04 | 群体只会破坏，与群体创造语言是否矛盾 | INTRO-P014、INTRO-P017、PREF-P010、B3C5-P065、B3C5-P067 | [N32 关联与修订](../03-comparisons/N32-CLOSING-COVERAGE.md) · [当前主数据](../02-annotations/annotations.json) |
+| LB-04 | 群体“只有破坏”，如何与语言生成和文化保存相容 | PREF-P010、INTRO-P014/P017、B2C1传统段（印页71–73）、B2C2幻想段（印页97–98）、B3C1分类段（印页144–145）、B3C5-P065–P072 | [M4跨章节复核](../03-comparisons/LB-04-CULTURE-CREATION-DESTRUCTION-REVIEW.md) · [N32既有校勘](../03-comparisons/N32-CLOSING-COVERAGE.md) · [冻结观点主数据](../02-annotations/annotations.json) |
 | LB-05 | 心理群体不等于人群密度 | B1C1-P003、B1C1-P004、B1C1-P005、B1C1-P006 | [句册](../02-annotations/sentence-samples/N32-method-range-units.json) · [当前主数据](../02-annotations/annotations.json) |
 | LB-06 | 只选“完全组织”状态是否让统一规律不可反驳 | B1C1-P004、B1C1-P010、B1C1-P011 | [句册](../02-annotations/sentence-samples/sentence-units.json) · [当前主数据](../02-annotations/annotations.json) |
 | LB-07 | 涌现类比能否证明单一“集体灵魂” | B1C1-P013、B1C1-P014、B1C1-P020 | [句册](../02-annotations/sentence-samples/N25-collective-analogy-units.json) · [当前主数据](../02-annotations/annotations.json) |
@@ -75,4 +75,4 @@
 
 ## 下一 Agent 接力
 
-M3 / LB-20 已完成，详见[跨章节复核](../03-comparisons/LB-20-CROSS-CHAPTER-REVIEW.md)。下一轮唯一优先任务为 M4 / LB-04：对照序言、导论与第三卷，区分文化创造、传递、保存和破坏；复用现有正文，不重写已完成章节。不要修改冻结 N01–N32 文件。
+M3 / LB-20 已完成，见[推理与经验跨章节复核](../03-comparisons/LB-20-CROSS-CHAPTER-REVIEW.md)；M4 / LB-04 已完成，见[文化创造与破坏复核](../03-comparisons/LB-04-CULTURE-CREATION-DESTRUCTION-REVIEW.md)。**下一轮唯一优先任务 M5 / LB-29**：从陪审、普选与议会现稿出发，检查专家起草、集体审议、修订与制度结果的对称归因。不重写N19句册，不修改冻结N01–N32。
