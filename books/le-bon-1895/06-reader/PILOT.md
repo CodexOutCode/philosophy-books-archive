@@ -1,8 +1,8 @@
 # 第一卷第二章（上）｜冲动、情感放大与群体的道德两面
 
-> **本篇范围**：本篇以主题连读方式覆盖第一卷第二章 §1（P004–P012）、§3（P039–P047）、§4（P048–P054），并回读 §5（P055–P061）。原书 §2 的连续研究性中文正文现由[下篇](PILOT-02-OBSERVATION.md)覆盖 P013–P038，其中 P018–P024 复用 N07 句级成果，P013–P016 与 P025–P038 为本轮补齐。两篇合读覆盖第二章五个小节，但不等于逐句全译或全部历史案例已获原始档案认证。
+> **本篇范围**：本篇以主题连读方式覆盖第一卷第二章 §1（P004–P012）、§3（P039–P047）、§4（P048–P054），并回读 §5（P055–P061）。原书 §2 的连续研究性中文正文现由[下篇](PILOT-02-OBSERVATION.md)覆盖 P013–P038，其中 P018–P024 复用 N07 句级成果，P013–P016 与 P025–P038 已补齐。两篇合读覆盖第二章五个小节，但不等于逐句全译或全部历史案例已获原始档案认证。
 >
-> **版本与定位**：P 编号沿用仓库 Gutenberg HTML 段序，不是印刷页码。本轮另核了 1895 年 Félix Alcan 版逐页转录：§1 对应印刷第24–27页，§3–§4 对应第38–44页，§5 对应第44–47页；这些 Wikisource 页面均标注由两位贡献者校验：[p.24](https://fr.wikisource.org/wiki/Page:Le_Bon_-_Psychologie_des_foules,_Alcan,_1895.djvu/38) · [p.25](https://fr.wikisource.org/wiki/Page:Le_Bon_-_Psychologie_des_foules,_Alcan,_1895.djvu/39) · [p.26](https://fr.wikisource.org/wiki/Page:Le_Bon_-_Psychologie_des_foules,_Alcan,_1895.djvu/40) · [p.27](https://fr.wikisource.org/wiki/Page:Le_Bon_-_Psychologie_des_foules,_Alcan,_1895.djvu/41) · [p.38](https://fr.wikisource.org/wiki/Page:Le_Bon_-_Psychologie_des_foules,_Alcan,_1895.djvu/52) · [p.39](https://fr.wikisource.org/wiki/Page:Le_Bon_-_Psychologie_des_foules,_Alcan,_1895.djvu/53) · [p.40](https://fr.wikisource.org/wiki/Page:Le_Bon_-_Psychologie_des_foules,_Alcan,_1895.djvu/54) · [p.41](https://fr.wikisource.org/wiki/Page:Le_Bon_-_Psychologie_des_foules,_Alcan,_1895.djvu/55) · [p.42](https://fr.wikisource.org/wiki/Page:Le_Bon_-_Psychologie_des_foules,_Alcan,_1895.djvu/56) · [p.43](https://fr.wikisource.org/wiki/Page:Le_Bon_-_Psychologie_des_foules,_Alcan,_1895.djvu/57) · [p.44](https://fr.wikisource.org/wiki/Page:Le_Bon_-_Psychologie_des_foules,_Alcan,_1895.djvu/58) · [p.45](https://fr.wikisource.org/wiki/Page:Le_Bon_-_Psychologie_des_foules,_Alcan,_1895.djvu/59) · [p.46](https://fr.wikisource.org/wiki/Page:Le_Bon_-_Psychologie_des_foules,_Alcan,_1895.djvu/60) · [p.47](https://fr.wikisource.org/wiki/Page:Le_Bon_-_Psychologie_des_foules,_Alcan,_1895.djvu/61)
+> **版本与定位**：P 编号沿用仓库 Gutenberg HTML 段序，不是印刷页码。本篇另参考 1895 年 Félix Alcan 版逐页校订转录：§1 对应印刷第24–27页，§3–§4 对应第38–44页，§5 对应第44–47页；这些 Wikisource 页面均标注由两位贡献者校验：[p.24](https://fr.wikisource.org/wiki/Page:Le_Bon_-_Psychologie_des_foules,_Alcan,_1895.djvu/38) · [p.25](https://fr.wikisource.org/wiki/Page:Le_Bon_-_Psychologie_des_foules,_Alcan,_1895.djvu/39) · [p.26](https://fr.wikisource.org/wiki/Page:Le_Bon_-_Psychologie_des_foules,_Alcan,_1895.djvu/40) · [p.27](https://fr.wikisource.org/wiki/Page:Le_Bon_-_Psychologie_des_foules,_Alcan,_1895.djvu/41) · [p.38](https://fr.wikisource.org/wiki/Page:Le_Bon_-_Psychologie_des_foules,_Alcan,_1895.djvu/52) · [p.39](https://fr.wikisource.org/wiki/Page:Le_Bon_-_Psychologie_des_foules,_Alcan,_1895.djvu/53) · [p.40](https://fr.wikisource.org/wiki/Page:Le_Bon_-_Psychologie_des_foules,_Alcan,_1895.djvu/54) · [p.41](https://fr.wikisource.org/wiki/Page:Le_Bon_-_Psychologie_des_foules,_Alcan,_1895.djvu/55) · [p.42](https://fr.wikisource.org/wiki/Page:Le_Bon_-_Psychologie_des_foules,_Alcan,_1895.djvu/56) · [p.43](https://fr.wikisource.org/wiki/Page:Le_Bon_-_Psychologie_des_foules,_Alcan,_1895.djvu/57) · [p.44](https://fr.wikisource.org/wiki/Page:Le_Bon_-_Psychologie_des_foules,_Alcan,_1895.djvu/58) · [p.45](https://fr.wikisource.org/wiki/Page:Le_Bon_-_Psychologie_des_foules,_Alcan,_1895.djvu/59) · [p.46](https://fr.wikisource.org/wiki/Page:Le_Bon_-_Psychologie_des_foules,_Alcan,_1895.djvu/60) · [p.47](https://fr.wikisource.org/wiki/Page:Le_Bon_-_Psychologie_des_foules,_Alcan,_1895.djvu/61)
 >
 > **复用成果**：[N06 等级类比与十四句核读](../02-annotations/sentence-samples/N06-hierarchy-reading.md) · [N15 道德定义句册](../02-annotations/sentence-samples/N15-morality-conditions-reading.md) · [N15 论证复核](../03-comparisons/N15-ARGUMENT-REVIEW.md) · [N15 独立复核](../05-audit/N15/INDEPENDENT-REVIEW.md) · [N24 革命与保守](../02-annotations/sentence-samples/N24-revolution-conservatism-reading.md) · [核心思想冲突图谱](CORE-TENSIONS-ATLAS.md)。
 
@@ -182,7 +182,7 @@ P059 引用 Taine：九月屠杀的参与者把从受害者身上找到的钱包
 
 但 Taine 同一叙述还给出勒庞没有带入的背景：这些执行屠杀的人有事先约定的报酬，按日领取六法郎，并由组织提供食物和酒；Taine 还记载他们曾就报酬问题向管理者提出要求。也就是说，他们不私吞死者财物，与他们参与有报酬的集体暴力，可以同时成立。
 
-这会改变 P059 的证据分量：它能支持一个窄判断——某些参与者遵守了“不私自占有死者财物”的规则；却不足以单独证明他们完全不计个人利益，更不能把这项局部克制直接升级成整体道德优越。Taine 的更完整叙述还记录了对获释囚犯的亲近与同情，但这同样不能抹去他们参与杀戮的事实。[Taine 相关章节，1904年第24版数字转录](https://fr.wikisource.org/wiki/Les_Origines_de_la_France_contemporaine/Volume_6/Livre_III/Chapitre_1)。该书相关卷最初出版于1881年；本轮核的是1904年第24版文本，尚未逐页对照1881年初版影像。
+这会改变 P059 的证据分量：它能支持一个窄判断——某些参与者遵守了“不私自占有死者财物”的规则；却不足以单独证明他们完全不计个人利益，更不能把这项局部克制直接升级成整体道德优越。Taine 的更完整叙述还记录了对获释囚犯的亲近与同情，但这同样不能抹去他们参与杀戮的事实。[Taine 相关章节，1904年第24版数字转录](https://fr.wikisource.org/wiki/Les_Origines_de_la_France_contemporaine/Volume_6/Livre_III/Chapitre_1)。该书相关卷最初出版于1881年；这里所据是1904年第24版文本，尚未逐页对照1881年初版影像。
 
 ### 3. 罢工、剧院和“虚幻理想”：道德表现不等于道德正当
 
@@ -206,7 +206,7 @@ P061 说群体实践这些品质时往往是无意识的，“那又有什么关
 
 把 §1、§3、§4、§5 连起来，勒庞的论证并非几句彼此无关的偏激格言，而是一条有顺序的解释链：群体容易受刺激牵引；情感通过暗示与赞同被放大；判断趋于简单和绝对；异议可能被视为威胁；群体尊重强力；短期反抗又可能回到传统和服从。这个结构值得研究，但每一环都需要不同证据。
 
-本轮判定：
+由这些原文可以形成以下判断：
 
 1. **P047：不判直接矛盾。** 情感强度上升与认知水平下降是两个不同维度；真正未证的是智力下降是否普遍、如何测量。
 2. **P054：不判直接矛盾。** 反抗弱权威、服从强权威是条件不同的反应；但强弱、强制力和合法性没有被独立定义。
@@ -218,7 +218,7 @@ P061 说群体实践这些品质时往往是无意识的，“那又有什么关
 
 ## 九、证据与边界表
 
-| 位置 | 本轮核查 | 可以支持 | 不能推出 |
+| 位置 | 核查材料 | 可以支持 | 不能推出 |
 |---|---|---|---|
 | P004–P012 | N06 邻文 + 1895初版印页24–27逐页转录 | 作者关于冲动、刺激、种族/性别比较的实际措辞 | 脊髓主导、群体没有抑制能力或拉丁人群天生更冲动 |
 | P012：1870 | Ems Dispatch 原始与删节文本 | 电报传播经过政治编辑，战争涉及国家决策 | 战争由一条电报和群众情绪单独造成 |
