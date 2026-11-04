@@ -221,3 +221,20 @@ Pendlebury的可访问全文把B版后半部分重心放在想象力的综合与
 **核验说明：** 该文件使用既有KCPR-151/152/153/162/167及新阅读范围B176–187、B232–234的电子转录；**尚未将新阅读范围注册为已检查原印**。如需在来源CSV增补，应明确写“digital transcription only”而不是“historic scan visually checked”。
 
 **最终状态：** K93_AUTHOR_SIDE_BOUNDED_PHILOSOPHICAL_VERDICT / A_GATE_SUFFICIENCY_OPEN / M_ID_R_FULL_PROOF_OPEN / D_S_P_FUNCTIONS_DISTINGUISHED / READER_TRANSITION_NEXT / ISSUE57_INDEPENDENT_REVIEW_PENDING / ISSUE65_BLIND_REVIEW_ISOLATED / B1787_HISTORIC_PRINT_BLOCKED.
+
+
+---
+
+## 2026-11-04｜K94连续精读后对D/S/P“三阶段”表述的限定
+
+K93将D（先验演绎的权利）／S（图型的感性中介）／P（经验原理的具体关系规则）区分，是有效的**读本顺序与论证问题分工**；但不能写成三套彼此无接触的心理能力机制。
+
+本轮直接核读图型法B176–187与第二类比B232–244的关键义群，新增：
+- [图型法连续锚点精读](../02-annotations/pilot-b-schematism-b176-b187-anchored-close-reading-v1.md)，包括B185–187图型同时“实现”并“限制”范畴的双重结论；
+- [第二类比核心连续锚点精读](../02-annotations/pilot-b-second-analogy-b232-b244-anchored-close-reading-v1.md)，说明第二类比房屋是主客观相继的对照，并非§26房屋的重复数量例证。
+
+Host 2025的开放全文（KCPR-172）提出竞争性思想史解释：B版§24的形象综合与原有图型法有功能重叠，1787版保留旧图型章节因而形成机制归属张力。这一解释支持对K93的限定，但其历史主张需要另外核对手稿和书信，**不等于已获原典证明**。
+
+此外，图型法Realität（质的实在性）与Wirklichkeit（模态现实性）必须分译。第二类比航船“不可倒置”的对象是一次**已按规则认识的事件次序**，而不是录像、回忆、报道的主观播放顺序不得反转。
+
+K93的A-GATE与M-ID-R有界裁决不因新增读本文字自动关闭。B1787原印页图仍阻塞，Issue #65继续盲读隔离。来源见KCPR-170/171（AA III数字转录）和KCPR-172（Host开放正文）。
