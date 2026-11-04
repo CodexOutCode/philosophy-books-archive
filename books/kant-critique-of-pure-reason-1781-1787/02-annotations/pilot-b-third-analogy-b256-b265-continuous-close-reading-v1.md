@@ -234,3 +234,20 @@
 ---
 
 **最终标签：** AUTHOR_SIDE_THIRD_ANALOGY_CONTINUOUS_READING / A_AND_B_STRUCTURE_COMPARED / THIRD_BRIDGE_OPEN / PRINT_FACSIMILE_UNVERIFIED / INDEPENDENT_TRANSLATION_AND_PHILOSOPHY_REVIEW_PENDING.
+
+## 二十一、Extension：二手研究中的两种强烈不同判断
+
+**Paul Guyer（公开章节摘要）**：将第三类比视为康德为经验时间/空间定位和牛顿式普遍相互作用提供根据的一次关键尝试，尤其强调康德既拒绝独立于经验主体的绝对空间实体，又不愿接受完全孤立实体的客观共存论。在这种读法中，第三类比与第一类比共同构成更强的对象经验理论。
+
+**Jonathan Bennett（公开章节摘要）**：承认康德第三类比的基本主张是“若要经验地知道两个事物共存，需有因果上的共同体”，但对康德在此提供的证明给出非常否定的评价。
+
+这两种看法都能推动本项目的哲学质量：
+
+- 不应因某些现代理论难以接受康德的贯通相互作用，就忽略第三类比在他自身经验可能性理论里的结构位置；
+- 也不能因为康德声称所有经验对象需要共同体，就忽略可能存在的“客观时间可比较性≠相互因果作用”证明缺口。
+
+**证据等级：** 本轮只读取Cambridge可见的书籍/章节摘要，不把二手作者的全书完整论证说成已审阅。记录KCPR-180：
+- https://www.cambridge.org/core/books/abs/kant-and-the-claims-of-knowledge/third-analogy-interaction/73ABC5135C42C42A09CD364CFB3D853A
+- https://www.cambridge.org/core/books/abs/kants-analytic/first-analogy/9C9A06AF126CF136F375BCC1243306EE
+
+**交接优先序：** 下一轮的主线仍是第一类比原典正文与三类比的整体文本，而不是对Guyer/Bennett单独开无止境的审计清单。
