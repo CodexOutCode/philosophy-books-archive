@@ -63,7 +63,7 @@
 | LB-26 | “心理上不犯罪”混淆了自觉正当、意识与行为责任 | B3C2-P003、B3C2-P004、B3C2-P006、B3C2-P007、B3C2-P008、B3C2-P010、B3C2-P011、B3C2-P012、B3C2-P013、B3C2-P015、B3C2-P017 | [句册](../02-annotations/sentence-samples/N11-responsibility-units.json) · [当前主数据](../02-annotations/annotations.json) |
 | LB-27 | 陪审团的组成“无关紧要”？保留制衡理由，重审统计推论 | B3C1-P016、B3C1-P018、B3C1-P019、B3C3-P003、B3C3-P004、B3C3-P005、B3C3-P006、B3C3-P007、B3C3-P009、B3C3-P013、B3C3-P015、B3C3-P016 | [句册](../02-annotations/sentence-samples/N04-institution-units.json) · [当前主数据](../02-annotations/annotations.json) |
 | LB-28 | 选举操纵论不等于取消普选论 | B3C4-P003、B3C4-P005、B3C4-P006、B3C4-P007、B3C4-P008、B3C4-P011、B3C4-P018、B3C4-P021、B3C4-P024、B3C4-P025、B3C4-P026、B3C4-P027、B3C4-P028、B3C4-P029 | [句册](../02-annotations/sentence-samples/N04-institution-units.json) · [当前主数据](../02-annotations/annotations.json) |
-| LB-29 | 议会不是时刻都像群众：作者自己的重要限缩 | B3C5-P004、B3C5-P008、B3C5-P009、B3C5-P010、B3C5-P011、B3C5-P012、B3C5-P019、B3C5-P022、B3C5-P041、B3C5-P048、B3C5-P049、B3C5-P073 | [句册](../02-annotations/sentence-samples/N19-parliament-limits-units.json) · [当前主数据](../02-annotations/annotations.json) |
+| LB-29 | 议会的群体状态边界与专家/集体功过归因对称性 | B3C3-P003–P016、B3C4-P024–P029、B3C5-P008–P012/P019/P022/P041/P048–P052/P073 | [M5跨制度审查](../03-comparisons/LB-29-INSTITUTIONAL-ATTRIBUTION-AUDIT.md) · [既有N19句册](../02-annotations/sentence-samples/N19-parliament-limits-reading.md) · [冻结主数据](../02-annotations/annotations.json) |
 | LB-30 | 议会支出与文明衰落：具体机制不能直接升格为命运 | B3C5-P049、B3C5-P050、B3C5-P051、B3C5-P052、B3C5-P053、B3C5-P056、B3C5-P057、B3C5-P058、B3C5-P059、B3C5-P060、B3C5-P065、B3C5-P068、B3C5-P070、B3C5-P072 | [句册](../02-annotations/sentence-samples/N30-fiscal-administration-units.json) · [当前主数据](../02-annotations/annotations.json) |
 
 ## 来源、取舍与未完成部分
@@ -75,4 +75,4 @@
 
 ## 下一 Agent 接力
 
-M3 / LB-20 已完成，见[推理与经验跨章节复核](../03-comparisons/LB-20-CROSS-CHAPTER-REVIEW.md)；M4 / LB-04 已完成，见[文化创造与破坏复核](../03-comparisons/LB-04-CULTURE-CREATION-DESTRUCTION-REVIEW.md)。**下一轮唯一优先任务 M5 / LB-29**：从陪审、普选与议会现稿出发，检查专家起草、集体审议、修订与制度结果的对称归因。不重写N19句册，不修改冻结N01–N32。
+M3 / LB-20 已完成，见[推理与经验跨章节复核](../03-comparisons/LB-20-CROSS-CHAPTER-REVIEW.md)；M4 / LB-04 已完成，见[文化创造与破坏复核](../03-comparisons/LB-04-CULTURE-CREATION-DESTRUCTION-REVIEW.md)。**M5 / LB-29已完成**：[跨制度功过归因研究](../03-comparisons/LB-29-INSTITUTIONAL-ATTRIBUTION-AUDIT.md)，以陪审、普选和议会为相互对照，评估专家信息与集体选择的双向贡献。**下一轮唯一优先任务 M6 / 全卷合读**：整合M3/M4/M5与X02/X03已有历史语境及接受史，完善16篇读本末章总结，分清T0–T3、确定修订/停工边界，不重写N01–N32。
