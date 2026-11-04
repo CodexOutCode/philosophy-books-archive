@@ -60,7 +60,7 @@ AA IV530又区分机械冲击中的运动传递与物质即使静止仍凭自身
 
 ## 二、DYN-TO-MECH真正的证明依赖图
 
-\`\`\`mermaid
+```mermaid
 flowchart TD
 D0["D0 空间关系和可动者：Phoronomie"] --> D1["D1 物质填充空间 = 抵抗进入 AA IV496–497"]
 D1 --> D2["D2 原初排斥、弹性 AA IV498–500"]
@@ -76,7 +76,7 @@ M --> Q["Q 以质量和速度比较机械运动量 AA IV537,545–547"]
 EQ --> Q
 Q --> N["N 第三机械法则：作用反作用量值相等"]
 N -. "AA IV514已援引相互作用相等，须分层" .-> M
-\`\`\`
+```
 
 **图中虚线不是宣称一定逻辑循环，而是指出“作者可能已使用、尚待独立证明”的依赖。**
 
@@ -160,7 +160,7 @@ AA IV512–516中，康德反驳“没有接触就不可能直接作用”的质
 5. Carrier 2003全文只在找到**真实公开附件**时才能升级为FULL_TEXT，馆藏书目“文件可用”不等于打开文章。独立Issue #65与#73继续分轨。
 6. **工程停止条件**：一份K112原典与依赖图已交，不扩张为整本《动力学》重译；PR #66保持Draft不合并；严禁创建、启用、触发或运行GitHub Actions/CI。
 
-**K112状态：** \`AUTHOR_SIDE_DYN_TEXT_AUDITED / MUTUALITY_TO_EQUAL_MAGNITUDE_BRIDGE_OPEN / AA_IV514_CROSS_REFERENCE_IDENTIFIED / FORCE_LAW_EMPIRICAL_LIMIT_CONFIRMED / STRICT_CIRCULARITY_NOT_YET_PROVED / INDEPENDENT_REVIEW_PENDING\`.
+**K112状态：** `AUTHOR_SIDE_DYN_TEXT_AUDITED / MUTUALITY_TO_EQUAL_MAGNITUDE_BRIDGE_OPEN / AA_IV514_CROSS_REFERENCE_IDENTIFIED / FORCE_LAW_EMPIRICAL_LIMIT_CONFIRMED / STRICT_CIRCULARITY_NOT_YET_PROVED / INDEPENDENT_REVIEW_PENDING`.
 
 ## 八、来源与实读范围（不得冒充更高等级）
 
