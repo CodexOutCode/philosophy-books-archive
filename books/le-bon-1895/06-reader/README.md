@@ -122,3 +122,10 @@ M3已完成：新增[LB-20跨章节复核](../03-comparisons/LB-20-CROSS-CHAPTER
 **静态验收**：当前16篇源稿/合辑主体、SHA/字符长度、marker及章节锚点/目录跳转16/16，后记正文/指纹和`v1-afterword`正常；17组Markdown表格列数均一致，关键新文件链接可读。未重查所有历史相对路径或网页。冻结N01–N32和.github未变，没有运行CI。
 
 **真正独立首读仍待完成**：[Issue #72](https://github.com/Urizums/edit-Philosophy-book-adaptation/issues/72)现为公开的独立审稿任务入口（尚未指派审读者）；让不参与M3–M7写作的人先读[无作者结论的审阅包](M7-INDEPENDENT-READING-PACKET.md)及全卷提交第一次意见，后查作者QA。**本轮作者侧校阅、Issue已建和静态验收均不能宣称新稿已盲审、已出版终审或已合并main。**
+
+
+### M7补充核验：全读本链接与Tarde刊年（2026-11-04）
+
+[本轮可复查的链接及历史时间线报告](M7-LINK-AND-CHRONOLOGY-AUDIT.md)记录：以PR #71当次递归Git tree为准，原读本目录30份Markdown中的**451条相对文件链接目标均存在**；16个章节及后记目录跳转可解析，另外有186条外部链接引用尚未逐一查可访问性。这是基于当次快照的路径验收，不是“全部外部引文都有效”或“全仓库所有文件已查”。
+
+后记还纠正Tarde具体批评的刊期边界：1901著作汇编了1893年有关群众的旧研究和1898–1899年有关公众/舆论的文章，**不能未经异文定位便把1901具名反对Le Bon的表述倒填到1895年**。已同步修订[独立后记](AFTERWORD-V2-SYNTHESIS.md)和[全卷合辑](READER-V1.md)。新真正独立盲审仍见[Issue #72](https://github.com/Urizums/edit-Philosophy-book-adaptation/issues/72)，未完成。
