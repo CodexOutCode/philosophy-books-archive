@@ -192,3 +192,10 @@ AA IV550：他坚持必须把双方原初动力看作碰撞时相互作用的必
 6. **工程：** 不创建/启用/触发/运行Actions/CI，PR #66维持Draft，合并须后续单独审查，不在作者侧轮次擅自合并。
 
 **当前收束标签：** AUTHOR_SIDE_K110_MFNS_MECHANICS_DIRECT_DIGITAL_AUDIT_DELIVERED / IP_EQ_OPEN / LOCAL_EVENT_TO_GLOBAL_SYNCHRONY_NOT_PROVED / PRIMARY_FACSIMILE_OPEN / INDEPENDENT_REVIEW_PENDING.
+
+
+## 2026-11-05｜K111显式勘误／补证（保留原有K110研究轨迹）
+
+K110 §3.3把AA IV546碰后两体共同速度类比现代“完全非弹性碰撞”，**这只能描述该图中的一类构造结果，不意味着康德认为所有碰撞都黏合**。本轮在1903学院版印页PDF实际截图核验AA IV546 Fig.5和AA IV549长脚注：后者明确讨论弹性身体的碰撞，反对“运动从一个物体倒进另一个物体”的Transfusion理解，要求真实反向作用。旧句读者若将其推成“康德忽略弹性碰撞”须撤回。
+
+此外，K110例子mA=2,mB=1对一般逆质量分速公式是合法算例，却不对应AA IV546 Fig.5中Ac>Bc的示意长短方向；K111改用mA=1,mB=2,u=3使质心参考速度分为Ac=2、Bc=1，更接近原图。1903印页**不等于1786初版**；仍须另作初版视觉验收。详细现代e=0/0.5/1碰撞测试、量值与G1开放问题见K111主稿，主线证明图谱§31。
