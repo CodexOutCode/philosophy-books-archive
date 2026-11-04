@@ -220,3 +220,12 @@ A版“范畴可能性的初步说明”与B版“客观统一—判断—范畴
 **回溯文件：** [K95 B244–B256后半段原始精读V1](pilot-b-second-analogy-b244-b256-continuous-reading-v1.md)（10,747字符）；前半段K94文件继续保留。与[图型法B176–187](pilot-b-schematism-b176-b187-anchored-close-reading-v1.md)前后对读。
 
 关键提醒：原因与直接结果可以同时存在；因果的时间秩序与可测的时间间隔不同。第二类比的连续性论证还需严谨评估。所有内容是作者侧原典锚点精读＋重点句义译，**不是德文逐句全译或独立盲审通过**，B1787原印页图尚未验收。Issue #65盲审隔离，PR Draft，禁Actions/CI。
+
+
+## K96｜第三类比及第二类比句级校译（2026-11-04）
+
+**新增正文入口**：[第三类比B256–B265连续中文精读](pilot-b-third-analogy-b256-b265-continuous-close-reading-v1.md)，包含月亮/地球、知觉可逆与客观同时性的区别、时间不可直接知觉、孤立实体反设、直接和间接交互作用、communio与commercium辨析、1781/1787版本结构比较，以及三类比最终总结。
+
+**精度核校**：[第二类比B232–B256关键句核译K96](pilot-b-second-analogy-b232-b256-targeted-sentence-check-k96.md)，检查时间秩序和时间经过、作用/力/实体、Moment等术语。Gutenberg转录中的Behandlung与AA III176的Handlung有疑似文本差异，等待历史原印核验。
+
+阅读顺序：第一类比持存（下一轮补正文）→[第二类比整合V2](pilot-b-second-analogy-b232-b256-integrated-reader-v2.md)→第三类比同时存在与交互作用。本轮是作者侧重点句自主义译和论证精读，不是逐句完整译本，Issue #65盲审隔离，原印页图未验收，禁Actions/CI。
