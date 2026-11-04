@@ -1,6 +1,13 @@
 # HANDOFF — 康德《纯粹理性批判》A/B 版工作台
 
-最后更新：2026-11-03。主线总PR：[#40](https://github.com/Urizums/edit-Philosophy-book-adaptation/pull/40)（Draft）。当前工作分支：research/kant-phase-ii-review-integration；当前叠加Draft PR：[#66](https://github.com/Urizums/edit-Philosophy-book-adaptation/pull/66)，依赖PR #64 → #63 → #61。补充独立译审：[Issue #65](https://github.com/Urizums/edit-Philosophy-book-adaptation/issues/65)。
+最后更新：2026-11-04。**执行流程：** [RESEARCH-FLOW v1.0](./RESEARCH-FLOW.md)。较早Pilot B工作PR：[#40](https://github.com/Urizums/edit-Philosophy-book-adaptation/pull/40)（Draft，现场复读状态）；当前作者侧延续分支：research/kant-phase-ii-review-integration；当前Draft PR：[#66](https://github.com/Urizums/edit-Philosophy-book-adaptation/pull/66)（Open、未合并）。PR #62为Issue #59第一阶段冻结报告（仍Draft，不扩大覆盖范围）。独立审读轨道：[Issue #57](https://github.com/Urizums/edit-Philosophy-book-adaptation/issues/57)、[Issue #59](https://github.com/Urizums/edit-Philosophy-book-adaptation/issues/59)、[Issue #65](https://github.com/Urizums/edit-Philosophy-book-adaptation/issues/65)；原印页图专项：[Issue #60](https://github.com/Urizums/edit-Philosophy-book-adaptation/issues/60)。
+
+## 当前状态摘要｜2026-11-04
+
+- K94–K96：第二类比B232–B256连续精读与重点句核译、第三类比B256–B265连续精读，均为作者侧成果，不是逐句全译/独立审读/1787原印校勘。
+- K97下一主线：第一类比B224–B232连续原典精读，并核A版对应结构及AA III映射；随后整合“持存—相继—同时”。
+- Issue #65仍只审指定B §15与B §§21–27，不得把K94–K97塞入其盲审材料。
+- 禁止创建、启用、触发或运行GitHub Actions/CI；PR #66继续Draft，不合并。
 
 ## 项目目标（不要丢失）
 
