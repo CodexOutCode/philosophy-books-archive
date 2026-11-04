@@ -248,3 +248,14 @@ M-ID目前没有获得充分证明。它是本轮最重要的新增证明义务�
 - Indregard, Jonas Jervell (2021), “Kant and the Pre-Conceptual Use of the Understanding”, *Archiv für Geschichte der Philosophie* 103(1), 93–119, DOI 10.1515/agph-2017-0125：完整预印稿已读；出版信息由期刊页面交叉核对。
 - Pendlebury, Michael (2026), “Imaginative Synthesis and the Basic Function of the Second Part of Kant's Transcendental Deduction in B”, *European Journal of Philosophy* 34(1), 33–50, DOI 10.1111/ejop.70016：全文HTML已读；属于作者侧解释，不是独立审查结论。
 - 本文件是作者侧第三轮论证审计。它不宣称B162/B164证明已经通过，也不替代原印页图验收或独立哲学盲审。
+
+
+---
+
+## 2026-11-04｜K92后续原典复核补充（不改写第三轮历史判断）
+
+此前CM-01和PB-06B对“所有可能知觉”范围的压力测试仍有效，但K92核读B163–164后明确：康德原文不仅说所有可能知觉，也把一切可能进入经验意识的现象纳入“就其联结而言受范畴支配”的结论。**不得为化解主观联想反模型而直接缩窄为已判断对象知觉。**
+
+当前最强善意重构：宽量词保留，受先天规制的是统一经验所需的联结形式，偶然经验联想的内容不自动得到客观必然性。但这需要独立证明，而非作为定义直接纳入结论。M-ID拆成M-ID-F（形式条件依赖，原典支持较强）与M-ID-R（范畴规则形式构成性同一，仍CENTRAL_OPEN）。请以[K92定向研究](pilot-b-k92-affinity-category-double-bridge-20261104.md)与交叉表AB-18/19为准，不把旧范围收紧表述当作已验收结论。
+
+本增补只进入Issue #57第二阶段作者材料，不得提供给Issue #65盲读者；不修改PR #62冻结报告，不启动Actions/CI。
