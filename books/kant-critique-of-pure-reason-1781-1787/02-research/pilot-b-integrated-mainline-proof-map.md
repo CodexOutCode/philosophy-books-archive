@@ -744,3 +744,21 @@ AA IV546碰后双方同速的具体构造与理想完全非弹性碰撞相容；
 **McNulty 2023（Open Access全文）**区分数学构造所给formal grounding与物质因果所给material grounding，善意解释为何动力学并不直接构造全部具体力学数值；但“工作分工”不能自动关闭第三法则声称先天证明的数量桥梁。本文不判康德严格形式循环已被证明；最强负面裁决是独立性不足、交叉引用与量值缺口仍在。
 
 **下一轮K113：** 定向核对《纯批》第三类比B256–262之互惠因果是否足以授权IV514/547“等量”的数值结论；最小公理比较并保护Issue #65/#73第一阶段盲审隔离。PR #66 Draft、不合并、禁Actions/CI。
+
+
+## 33. 2026-11-05｜K113：客观共存的相互作用与力的数值等量不等同
+
+**研究主稿：** [K113原典与最小公理独立性审查](pilot-b-k113-third-analogy-to-equal-force-axiom-independence.md)，KCPR-282–288。
+
+| 论证节点 | 文本 | 初步裁决 |
+|---|---|---|
+| 互相影响/真实共同体 | A211–215、B256–262 | 先验经验条件；明确允许中介，**未写两体力幅等值** |
+| 相对空间关系互惠 | AA IV545 | 一个距离变化有双面表述，未唯一决定质量加权速度 |
+| 机械质量—运动比例的先用 | AA IV514–515 | “Gleichheit der Wechselwirkung”引用力学原则，**不等于吸引力本身的大小定律** |
+| actio mutua→reactio | AA IV544–545 | 康德明确提出需作增量证明，不能指控“他认为完全同义” |
+| 等值原初力、动量式量 | AA IV547–549 | 康德确实主张等值，但独立非循环证明IP-EQ尚OPEN |
+| 两体量值等同的形式充分条件 | K113现代构造 | 共同对称势U(r)与负梯度可推出等大反向；此额外对称前提**不是第三类比原典结论** |
+
+**对照反模型：** 非零双向因果/相反方向/相对关系均可成立而α≠β，缺数值等值（仅逻辑充分性检验，非现实违反Newton第三定律的观测）；加入单一对称势及力负梯度则可导出等值，展示必须明示额外独立条件。A1781与B1787原则首句确有可知觉共存限定的版本差别，不能倒灌回A版。
+
+**证据边界：** DIGITAL_A_B_AND_AA_TEXT_READ / THIRD_ANALOGY_QUANTITATIVE_LICENSE_NOT_TEXTUALLY_GIVEN / AA514_MECHANICAL_RATIO_CLARIFIED / IP_EQ_OPEN / STRICT_CIRCULARITY_NOT_PROVED / INDEPENDENT_REVIEW_PENDING。K114精核局部Druck/Gegendruck、Zug/Gegenzug；Issue #65/#73第一阶段不能先读此图谱；PR #66 Draft未合并、禁Actions/CI。
