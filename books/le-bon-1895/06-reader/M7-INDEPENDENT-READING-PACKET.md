@@ -41,4 +41,4 @@
 
 ## 交付位置
 
-在专门的M7独立审读Issue中提交一份**第一版报告**（先于作者侧QA文件的阅读），或由独立审读者创建自己的 `review/lebon-M7-independent-...` 分支/PR；切勿由本轮作者自称替代此独立角色。审稿应优先在书稿正文上给出可执行修改建议，而非只给“看着不错”式表态。
+在[**M7独立首读Issue #72**](https://github.com/Urizums/edit-Philosophy-book-adaptation/issues/72)提交一份**第一版报告**（先于作者侧QA文件的阅读），或由独立审读者创建自己的 `review/lebon-M7-independent-...` 分支/PR；切勿由本轮作者自称替代此独立角色。审稿应优先在书稿正文上给出可执行修改建议，而非只给“看着不错”式表态。
