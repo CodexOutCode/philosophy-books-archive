@@ -1,8 +1,8 @@
 # 《乌合之众》｜研究型中文精读本 V1（全卷合辑）
 
-> **2026-11-04 M6三卷合读增订版；十六篇正文与源稿同步，新增独立可读的全卷后记，尚未通过M3–M6新增内容的独立学术审稿，也不是出版级终审。** 这是Gustave Le Bon 1895年《Psychologie des foules》的**原创中文批评性精读**，不是法文全书逐句中文译本，不意味着19世纪遗传和人群等级理论已被现代科学验证。原典：[Project Gutenberg #24007](https://www.gutenberg.org/files/24007/24007-h/24007-h.htm)；[原文段号及版次](../01-sources/CHAPTERS.md)、[V1编辑审核](V1-EDITORIAL-AUDIT.md)、[16篇实际修订日志](V1-REVISION-LOG.md)、[两处关键原文核查](V1-DIRECT-SOURCE-SPOTCHECK-20261102.md)、[本轮具体内容架构](V1-CONTENT-ARCHITECTURE-20261103.md)。
+> **2026-11-04 M7定点校阅版：十六篇章节正文与合辑重新校准，全卷后记补充了可反驳的读者例子；这属于作者侧质量修订，M3–M7新增内容尚未通过新版独立学术审稿，也不是出版级终审。** 这是Gustave Le Bon 1895年《Psychologie des foules》的**原创中文批评性精读**，不是法文全书逐句中文译本，不意味着19世纪遗传和人群等级理论已被现代科学验证。原典：[Project Gutenberg #24007](https://www.gutenberg.org/files/24007/24007-h/24007-h.htm)；[原文段号及版次](../01-sources/CHAPTERS.md)、[V1编辑审核](V1-EDITORIAL-AUDIT.md)、[16篇实际修订日志](V1-REVISION-LOG.md)、[两处关键原文核查](V1-DIRECT-SOURCE-SPOTCHECK-20261102.md)、[本轮具体内容架构](V1-CONTENT-ARCHITECTURE-20261103.md)。
 
-**读法**：可用下列目录**在当前文件内跳转**，按序言、导论、三卷十三章阅读。第一卷第二章分上下两篇，故十五个原书阅读单位对应十六篇研究稿。需要修改时请先改独立章节源稿，再重新生成本文件。文件下方记录原稿GitHub blob，防止合辑与分章互相漂移。每篇原作者阶段的资料边界和过程说明均逐字保存于[十六篇来源附注](V1-CHAPTER-SOURCE-NOTES.md)，以免审计口吻反复打断阅读；目前独立审读状态以[复审记录](V1-INDEPENDENT-ACCEPTANCE-20261102.md)为准。
+**读法**：可用下列目录**在当前文件内跳转**，按序言、导论、三卷十三章阅读。第一卷第二章分上下两篇，故十五个原书阅读单位对应十六篇研究稿。需要修改时请先改独立章节源稿，再重新生成本文件。文件下方记录原稿GitHub blob，防止合辑与分章互相漂移。每篇原作者阶段的资料边界和过程说明均逐字保存于[十六篇来源附注](V1-CHAPTER-SOURCE-NOTES.md)，以免审计口吻反复打断阅读；**2026-11-02的[旧版复审记录](V1-INDEPENDENT-ACCEPTANCE-20261102.md)仅为历史基线，不覆盖M3–M7新增正文和后记；新版独立通读须按[M7阅读任务包](M7-INDEPENDENT-READING-PACKET.md)另行完成。**
 
 ## 全书目录
 
@@ -185,7 +185,7 @@
 
 最强的调和解释并不是“勒庞从来没说群体会破坏”，而是：**心理群体在高度动员的短时政治行动中未必擅长独立设计稳定制度；长期集体生活则可能为文化的保存、更新与创造提供条件。** 这一版解释有其合理性，但它比原句的排他强断言窄得多，不能装作二者具有相同证据范围。
 
-本轮进一步区分**推翻旧秩序**、**清除有害传统**和**使知识与合作能力永久损失**；前两项不能自动归为第三项。详见[LB-04文化创造与破坏跨章研究](../03-comparisons/LB-04-CULTURE-CREATION-DESTRUCTION-REVIEW.md)。
+因此需要区分**推翻旧秩序**、**清除有害传统**和**使知识与合作能力持续受损**；前两项不能自动归为第三项。详见[LB-04文化创造与破坏跨章研究](../03-comparisons/LB-04-CULTURE-CREATION-DESTRUCTION-REVIEW.md)。
 
 ---
 
@@ -296,9 +296,9 @@
 
 ## 第一卷第二章（上）｜冲动、情感放大与群体的道德两面
 
-> **本篇范围**：本篇以主题连读方式覆盖第一卷第二章 §1（P004–P012）、§3（P039–P047）、§4（P048–P054），并回读 §5（P055–P061）。原书 §2 的连续研究性中文正文现由[下篇](PILOT-02-OBSERVATION.md)覆盖 P013–P038，其中 P018–P024 复用 N07 句级成果，P013–P016 与 P025–P038 为本轮补齐。两篇合读覆盖第二章五个小节，但不等于逐句全译或全部历史案例已获原始档案认证。
+> **本篇范围**：本篇以主题连读方式覆盖第一卷第二章 §1（P004–P012）、§3（P039–P047）、§4（P048–P054），并回读 §5（P055–P061）。原书 §2 的连续研究性中文正文现由[下篇](PILOT-02-OBSERVATION.md)覆盖 P013–P038，其中 P018–P024 复用 N07 句级成果，P013–P016 与 P025–P038 已补齐。两篇合读覆盖第二章五个小节，但不等于逐句全译或全部历史案例已获原始档案认证。
 >
-> **版本与定位**：P 编号沿用仓库 Gutenberg HTML 段序，不是印刷页码。本轮另核了 1895 年 Félix Alcan 版逐页转录：§1 对应印刷第24–27页，§3–§4 对应第38–44页，§5 对应第44–47页；这些 Wikisource 页面均标注由两位贡献者校验：[p.24](https://fr.wikisource.org/wiki/Page:Le_Bon_-_Psychologie_des_foules,_Alcan,_1895.djvu/38) · [p.25](https://fr.wikisource.org/wiki/Page:Le_Bon_-_Psychologie_des_foules,_Alcan,_1895.djvu/39) · [p.26](https://fr.wikisource.org/wiki/Page:Le_Bon_-_Psychologie_des_foules,_Alcan,_1895.djvu/40) · [p.27](https://fr.wikisource.org/wiki/Page:Le_Bon_-_Psychologie_des_foules,_Alcan,_1895.djvu/41) · [p.38](https://fr.wikisource.org/wiki/Page:Le_Bon_-_Psychologie_des_foules,_Alcan,_1895.djvu/52) · [p.39](https://fr.wikisource.org/wiki/Page:Le_Bon_-_Psychologie_des_foules,_Alcan,_1895.djvu/53) · [p.40](https://fr.wikisource.org/wiki/Page:Le_Bon_-_Psychologie_des_foules,_Alcan,_1895.djvu/54) · [p.41](https://fr.wikisource.org/wiki/Page:Le_Bon_-_Psychologie_des_foules,_Alcan,_1895.djvu/55) · [p.42](https://fr.wikisource.org/wiki/Page:Le_Bon_-_Psychologie_des_foules,_Alcan,_1895.djvu/56) · [p.43](https://fr.wikisource.org/wiki/Page:Le_Bon_-_Psychologie_des_foules,_Alcan,_1895.djvu/57) · [p.44](https://fr.wikisource.org/wiki/Page:Le_Bon_-_Psychologie_des_foules,_Alcan,_1895.djvu/58) · [p.45](https://fr.wikisource.org/wiki/Page:Le_Bon_-_Psychologie_des_foules,_Alcan,_1895.djvu/59) · [p.46](https://fr.wikisource.org/wiki/Page:Le_Bon_-_Psychologie_des_foules,_Alcan,_1895.djvu/60) · [p.47](https://fr.wikisource.org/wiki/Page:Le_Bon_-_Psychologie_des_foules,_Alcan,_1895.djvu/61)
+> **版本与定位**：P 编号沿用仓库 Gutenberg HTML 段序，不是印刷页码。本篇另参考 1895 年 Félix Alcan 版逐页校订转录：§1 对应印刷第24–27页，§3–§4 对应第38–44页，§5 对应第44–47页；这些 Wikisource 页面均标注由两位贡献者校验：[p.24](https://fr.wikisource.org/wiki/Page:Le_Bon_-_Psychologie_des_foules,_Alcan,_1895.djvu/38) · [p.25](https://fr.wikisource.org/wiki/Page:Le_Bon_-_Psychologie_des_foules,_Alcan,_1895.djvu/39) · [p.26](https://fr.wikisource.org/wiki/Page:Le_Bon_-_Psychologie_des_foules,_Alcan,_1895.djvu/40) · [p.27](https://fr.wikisource.org/wiki/Page:Le_Bon_-_Psychologie_des_foules,_Alcan,_1895.djvu/41) · [p.38](https://fr.wikisource.org/wiki/Page:Le_Bon_-_Psychologie_des_foules,_Alcan,_1895.djvu/52) · [p.39](https://fr.wikisource.org/wiki/Page:Le_Bon_-_Psychologie_des_foules,_Alcan,_1895.djvu/53) · [p.40](https://fr.wikisource.org/wiki/Page:Le_Bon_-_Psychologie_des_foules,_Alcan,_1895.djvu/54) · [p.41](https://fr.wikisource.org/wiki/Page:Le_Bon_-_Psychologie_des_foules,_Alcan,_1895.djvu/55) · [p.42](https://fr.wikisource.org/wiki/Page:Le_Bon_-_Psychologie_des_foules,_Alcan,_1895.djvu/56) · [p.43](https://fr.wikisource.org/wiki/Page:Le_Bon_-_Psychologie_des_foules,_Alcan,_1895.djvu/57) · [p.44](https://fr.wikisource.org/wiki/Page:Le_Bon_-_Psychologie_des_foules,_Alcan,_1895.djvu/58) · [p.45](https://fr.wikisource.org/wiki/Page:Le_Bon_-_Psychologie_des_foules,_Alcan,_1895.djvu/59) · [p.46](https://fr.wikisource.org/wiki/Page:Le_Bon_-_Psychologie_des_foules,_Alcan,_1895.djvu/60) · [p.47](https://fr.wikisource.org/wiki/Page:Le_Bon_-_Psychologie_des_foules,_Alcan,_1895.djvu/61)
 >
 > **复用成果**：[N06 等级类比与十四句核读](../02-annotations/sentence-samples/N06-hierarchy-reading.md) · [N15 道德定义句册](../02-annotations/sentence-samples/N15-morality-conditions-reading.md) · [N15 论证复核](../03-comparisons/N15-ARGUMENT-REVIEW.md) · [N15 独立复核](../05-audit/N15/INDEPENDENT-REVIEW.md) · [N24 革命与保守](../02-annotations/sentence-samples/N24-revolution-conservatism-reading.md) · [核心思想冲突图谱](CORE-TENSIONS-ATLAS.md)。
 
@@ -478,7 +478,7 @@ P059 引用 Taine：九月屠杀的参与者把从受害者身上找到的钱包
 
 但 Taine 同一叙述还给出勒庞没有带入的背景：这些执行屠杀的人有事先约定的报酬，按日领取六法郎，并由组织提供食物和酒；Taine 还记载他们曾就报酬问题向管理者提出要求。也就是说，他们不私吞死者财物，与他们参与有报酬的集体暴力，可以同时成立。
 
-这会改变 P059 的证据分量：它能支持一个窄判断——某些参与者遵守了“不私自占有死者财物”的规则；却不足以单独证明他们完全不计个人利益，更不能把这项局部克制直接升级成整体道德优越。Taine 的更完整叙述还记录了对获释囚犯的亲近与同情，但这同样不能抹去他们参与杀戮的事实。[Taine 相关章节，1904年第24版数字转录](https://fr.wikisource.org/wiki/Les_Origines_de_la_France_contemporaine/Volume_6/Livre_III/Chapitre_1)。该书相关卷最初出版于1881年；本轮核的是1904年第24版文本，尚未逐页对照1881年初版影像。
+这会改变 P059 的证据分量：它能支持一个窄判断——某些参与者遵守了“不私自占有死者财物”的规则；却不足以单独证明他们完全不计个人利益，更不能把这项局部克制直接升级成整体道德优越。Taine 的更完整叙述还记录了对获释囚犯的亲近与同情，但这同样不能抹去他们参与杀戮的事实。[Taine 相关章节，1904年第24版数字转录](https://fr.wikisource.org/wiki/Les_Origines_de_la_France_contemporaine/Volume_6/Livre_III/Chapitre_1)。该书相关卷最初出版于1881年；这里所据是1904年第24版文本，尚未逐页对照1881年初版影像。
 
 #### 3. 罢工、剧院和“虚幻理想”：道德表现不等于道德正当
 
@@ -502,7 +502,7 @@ P061 说群体实践这些品质时往往是无意识的，“那又有什么关
 
 把 §1、§3、§4、§5 连起来，勒庞的论证并非几句彼此无关的偏激格言，而是一条有顺序的解释链：群体容易受刺激牵引；情感通过暗示与赞同被放大；判断趋于简单和绝对；异议可能被视为威胁；群体尊重强力；短期反抗又可能回到传统和服从。这个结构值得研究，但每一环都需要不同证据。
 
-本轮判定：
+由这些原文可以形成以下判断：
 
 1. **P047：不判直接矛盾。** 情感强度上升与认知水平下降是两个不同维度；真正未证的是智力下降是否普遍、如何测量。
 2. **P054：不判直接矛盾。** 反抗弱权威、服从强权威是条件不同的反应；但强弱、强制力和合法性没有被独立定义。
@@ -514,7 +514,7 @@ P061 说群体实践这些品质时往往是无意识的，“那又有什么关
 
 ### 九、证据与边界表
 
-| 位置 | 本轮核查 | 可以支持 | 不能推出 |
+| 位置 | 核查材料 | 可以支持 | 不能推出 |
 |---|---|---|---|
 | P004–P012 | N06 邻文 + 1895初版印页24–27逐页转录 | 作者关于冲动、刺激、种族/性别比较的实际措辞 | 脊髓主导、群体没有抑制能力或拉丁人群天生更冲动 |
 | P012：1870 | Ems Dispatch 原始与删节文本 | 电报传播经过政治编辑，战争涉及国家决策 | 战争由一条电报和群众情绪单独造成 |
@@ -570,7 +570,7 @@ P061 说群体实践这些品质时往往是无意识的，“那又有什么关
 
 这三者可能同时发生，却不是同一件事。仅凭“最后大家都这样报告”，还不能判定究竟是哪一种机制起主导作用。
 
-原书称这一材料来自海军军官 Julien Félix 关于海流的著作，并说曾由《Revue Scientifique》转载；本轮尚未取得 Félix 原书和转载页。因而目前能确认的是勒庞如何使用这个故事，而不是故事的每个细节都已独立核实。N07 的句级核读和论证边界仍保留，见 [N07 观察句级读本](../02-annotations/sentence-samples/N07-observation-reading.md)、[N07 论证复核](../03-comparisons/N07-ARGUMENT-REVIEW.md) 与 [N07 证据等级记录](../01-sources/N07-EVIDENCE-LEVELS.md)。
+原书称这一材料来自海军军官 Julien Félix 关于海流的著作，并说曾由《Revue Scientifique》转载；当前来源记录尚未取得 Félix 原书和转载页。因而目前能确认的是勒庞如何使用这个故事，而不是故事的每个细节都已独立核实。N07 的句级核读和论证边界仍保留，见 [N07 观察句级读本](../02-annotations/sentence-samples/N07-observation-reading.md)、[N07 论证复核](../03-comparisons/N07-ARGUMENT-REVIEW.md) 与 [N07 证据等级记录](../01-sources/N07-EVIDENCE-LEVELS.md)。
 
 ### 三、Davey 案：证言失误不等于群体传染：P025
 
@@ -590,9 +590,9 @@ Wallace 的角色也需要谨慎处理。1891 年的信件是对已发表实验�
 
 勒庞随后给出两起儿童尸体辨认的故事。
 
-第一起说，两名女孩被认为溺亡，尸体被打捞后，十二名目击者都确认身份，甚至办理了死亡证明；但女孩后来被发现仍然活着。这个故事很适合说明“十二个人都说一样”并不必然等于十二份独立证据。不过，勒庞没有给出可定位的报纸名称、日期或完整来源，本轮也没有找到原始报道。人数、死亡证明和辨认过程目前都只能视为勒庞的转述，不能当作已经核实的历史事实。
+第一起说，两名女孩被认为溺亡，尸体被打捞后，十二名目击者都确认身份，甚至办理了死亡证明；但女孩后来被发现仍然活着。这个故事很适合说明“十二个人都说一样”并不必然等于十二份独立证据。不过，勒庞没有给出可定位的报纸名称、日期或完整来源，当前来源记录也没有找到原始报道。人数、死亡证明和辨认过程目前都只能视为勒庞的转述，不能当作已经核实的历史事实。
 
-第二起是 Philibert 儿童尸体误认案。勒庞称，最初有儿童认出尸体，随后母亲、姻亲、邻居和教师也确认身份；六周后才发现，尸体实际属于另一名来自波尔多、遭到杀害并被运往巴黎的孩子。勒庞在脚注中把这件事指向 1895 年 4 月 21 日的《L'Éclair》，但本轮尚未取得该期报纸原件。与第一起相比，它至少留下了更明确的同期报刊线索；在原报未取得前，仍应保留为有界缺口。
+第二起是 Philibert 儿童尸体误认案。勒庞称，最初有儿童认出尸体，随后母亲、姻亲、邻居和教师也确认身份；六周后才发现，尸体实际属于另一名来自波尔多、遭到杀害并被运往巴黎的孩子。勒庞在脚注中把这件事指向 1895 年 4 月 21 日的《L'Éclair》，但当前来源记录尚未取得该期报纸原件。与第一起相比，它至少留下了更明确的同期报刊线索；在原报未取得前，仍应保留为有界缺口。
 
 这两起故事的共同问题，不是“目击者多就必然错”，而是需要追问：第一个辨认者是谁？后续辨认者是否先听到他的判断？他们是否分别记录了辨认依据？是否存在共同的伤痕、衣物、年龄或外貌线索？错误是否在相互确认后被固定进记忆？
 
@@ -639,11 +639,11 @@ Wallace 的角色也需要谨慎处理。1891 年的信件是对已发表实验�
 - 官方叙述修订与普通目击者误认；
 - 历史人物形象变化与某个具体事件的事实真伪。
 
-因此，LB-12 当前适合定为 **T2：方法、来源与因果归属的不对称**，不升级为 T3 直接矛盾。它对项目最初提出的“左右脑互搏”主线有价值：勒庞用证言不可靠来批评群体，却又依赖来源不完整的二手案例；他批评历史书不可靠，又选择性使用 Wolseley 的历史书来纠正其他叙述。下一步不是急着给作者贴标签，而是追踪他在全书不同章节中是否持续采用不同的证据标准。
+因此，LB-12 当前适合定为 **T2：方法、来源与因果归属的不对称**，不升级为 T3 直接矛盾。它对项目最初提出的“左右脑互搏”主线有价值：勒庞用证言不可靠来批评群体，却又依赖来源不完整的二手案例；他批评历史书不可靠，又选择性使用 Wolseley 的历史书来纠正其他叙述。与其急着给作者贴标签，不如继续追问：他在同一本书里，是否始终采用相同的证据标准？
 
 ### 八、证据边界与继续阅读
 
-| 锚点 | 本轮判断 | 仍需补证 |
+| 锚点 | 本节判断 | 仍需补证 |
 |---|---|---|
 | P013–P016 | 暗示—传染—图像化机制已还原；“易受暗示”不自动推出“内容为假” | 巴黎烛光脚注的同期来源 |
 | P017–P024 | 海上误认适合分析期待与共同线索；N07 已有句级成果 | Julien Félix 原书与《Revue Scientifique》转载 |
@@ -652,9 +652,9 @@ Wallace 的角色也需要谨慎处理。1891 年的信件是对已发表实验�
 | P027–P033 | 错误辨认与相互确认有分析价值；不能推出儿童故意说谎 | 《L'Éclair》1895-04-21原报 |
 | P034–P038 | 战场报告、官方编辑、史学叙述和政治记忆必须分层 | 塞当原始证言、d'Harcourt 原始出处及 Wolseley 所据档案 |
 
-初版页图和来源链细节见 [M2 历史案例与证言链复核](../01-sources/N07-CASE-SOURCE-REVIEW.md)。本轮复用 N07、N01 既有成果，不修改冻结的 N01–N32。
+初版页图和来源链细节见 [M2 历史案例与证言链复核](../01-sources/N07-CASE-SOURCE-REVIEW.md)。本节的证据追溯沿用N07、N01既有成果；冻结的N01–N32保持不变。
 
-**读完这一节应当记住的不是“群众不能作证”，而是：证言数量只有在证言来源相互独立时，才有资格被当成证据数量。**
+**读完这一节应当记住的不是“群众不能作证”，而是：要先查证证言是否共享线索、互相影响，才能判断多一位证人究竟增加了多少独立证据。即使观察相互独立，也仍可能受到同一环境条件误导。**
 
 ---
 
@@ -876,7 +876,7 @@ Wallace 的角色也需要谨慎处理。1891 年的信件是对已发表实验�
 
 本章教育争论的1895年Félix Alcan初版原印第80页写的是**227（每10万人）到552**，同时标为增加**133%**；两数共享同一口径时，实际增幅是**143.17%**。[E原印校勘PR #43](https://github.com/Urizums/edit-Philosophy-book-adaptation/pull/43)已具扉页和原印页图。另据[F来源链PR #44](https://github.com/Urizums/edit-Philosophy-book-adaptation/pull/44)，Guillot原印**312页**列出六类**被告**数字并明确提及“tableau XIX”，第315页续接，但**官方原表XIX本身尚未取得**。不能仅凭这六类合计785/2227与勒庞的3000/1000接近，就判定原始引用路线已经闭合。**算术偏差、文本归属、官方数据身份、教育是否致罪**四个问题须分开处理。
 
-这里还存在一个**不能忽略的数字转录差异**：[Wikisource逐印页第80页的文字转录（DjVu索引94）](https://fr.wikisource.org/wiki/Page:Le_Bon_-_Psychologie_des_foules,_Alcan,_1895.djvu/94)将分母排作 **`400.000`**，而[Project Gutenberg #24007第80页文本](https://www.gutenberg.org/cache/epub/24007/pg24007-images.html)写作 **`100.000`**；此前[E任务PR #43](https://github.com/Urizums/edit-Philosophy-book-adaptation/pull/43)根据初版原印影页记录为`100.000`。所以**不能把Wiki文字转录与原印影像视为独立且一致的两份证据**，也不能拿“400.000”自动解决133%和143.17%的算术差额。此次新增的是两种数字转录的直接对照；原印目视结论引用既有E研究，不冒称本轮重新对影页做了目检。
+这里还存在一个**不能忽略的数字转录差异**：[Wikisource逐印页第80页的文字转录（DjVu索引94）](https://fr.wikisource.org/wiki/Page:Le_Bon_-_Psychologie_des_foules,_Alcan,_1895.djvu/94)将分母排作 **`400.000`**，而[Project Gutenberg #24007第80页文本](https://www.gutenberg.org/cache/epub/24007/pg24007-images.html)写作 **`100.000`**；此前[E任务PR #43](https://github.com/Urizums/edit-Philosophy-book-adaptation/pull/43)根据初版原印影页记录为`100.000`。所以**不能把Wiki文字转录与原印影像视为独立且一致的两份证据**，也不能拿“400.000”自动解决133%和143.17%的算术差额。此次新增的是两种数字转录的直接对照；原印目视结论引用既有E研究，不冒称这里重新完成了印本影像目检。
 
 ### 怎样使用这套区分，才不会重复作者的缺口？
 
@@ -1557,11 +1557,11 @@ P041与P048把议会的高激动群体状态和保留个体判断的常态区分
 
 同一批成员可能同时承担起草、传播、协作、实施、保存和改造的不同角色。不能“建成了归个人，失败了归集体”，也不能因为现场动员产生公共事业，就把一切专业与制度贡献抹掉。[M4 / LB-04跨章节复核](../03-comparisons/LB-04-CULTURE-CREATION-DESTRUCTION-REVIEW.md)给出了六种文化作用、四种破坏类型及T0–T3判定。
 
-### M5：不能“好法律算专家，坏法律算议会”
+### 谁写出好法案？谁应当为错误修订负责？
 
 议会篇B3C5-P048紧接“议会并非一直是群体”的自限，把优秀技术法律的真正作者归给独自在书斋起草的专家；集体修正案使法律受损，又被写成“法律变得集体化”。这是一个非常强的**作者身份—功过归因**结构。它并不自动错误：专业草案可能确有高质量，修订也可能造成恶果。但作者没有列出足以区分专家独作成功、专业核查纠错、集体修订成功、集体修订失败的对称案例。
 
-为此，本轮将议会的最终结果拆为五个阶段：
+要公平评价一次议会决定，可以把过程拆成五个阶段：
 
 1. **草案来源**：专家或其他起草者提供了什么资料与设计？原稿能否独立实施？
 2. **专业核验**：有没有经其他专家、委员会或反对意见确认、修正的错误？
@@ -1571,7 +1571,7 @@ P041与P048把议会的高激动群体状态和保留个体判断的常态区分
 
 每个阶段都需要**正、负两种贡献**和可追溯材料；不是把它们按直觉拆成百分比。即使最终文本几乎原封不动，集体审议的选择、质询和合法授权仍可能产生因果或制度贡献；即使最终修正案造成损害，也要检查初稿原有缺陷和事前约束。我们不能在缺失法国实名法案完整档案时，假称已经实际量出这些影响。
 
-尤其值得与陪审团对读：B3C3-P015称陪审错误可能先由司法官造成，继而把责任几乎全部追溯给专业司法；议会篇却把好法案归专家、坏修改归集体。两处相对角色并不同构，所以尚不构成T3形式矛盾；但**要使这种不对称归因有经验说服力，作者必须给出独立、可重复的过程判断规则**。这一层成为本轮LB-29 T2判定的核心。
+尤其值得与陪审团对读：B3C3-P015称陪审错误可能先由司法官造成，继而把责任几乎全部追溯给专业司法；议会篇却把好法案归专家、坏修改归集体。两处相对角色并不同构，所以尚不构成T3形式矛盾；但**要使这种不对称归因有经验说服力，作者必须给出独立、可重复的过程判断规则**。这正是本章与陪审团章节相互照见的核心疑问。
 
 还必须保留B3C5-P041/P048的状态限制：议会并非在每个时刻都是心理群体。群体状态应由激动程度、讨论结构、发言/质询机会等事前信息识别，不能好结果时说“专家个人在起作用”、坏结果时说“议会才真正成为群体”。
 
@@ -1655,11 +1655,16 @@ P041与P048把议会的高激动群体状态和保留个体判断的常态区分
 
 第三组是**专家与集体的功过**。若把好的技术成果说成个体的真实创造，把集体只看成必要的认可机器；而一旦出现缺陷，便让集体为修订负责，理论就能逃过大量反面例子。它也因此更加难以检验。若要解除这个问题，专家的原始错误、集体纠错的可能性、专业网络的知识积累和制度授权的价值都必须同时纳入。
 
-我们可以把这三次调和付出的代价归纳为一件事：**作者越希望自己关于群体的全称成立，就越需要将相反情形排除为“不是那种群体”“不在那个时刻”或“真正作者另有其人”。** 这些区分有时非常必要，但必须能在事情发生前得到说明，而不能只在结果出现后用来解释不合意的材料。
+我们可以把这三次调和付出的代价归纳为一件事：**如果解释者想原封不动地保留原书关于群体的强全称，就容易把相反情形排除为“不是那种群体”“不在那个时刻”或“真正作者另有其人”。** 这些区分有时非常必要，但必须能在事情发生前得到说明，而不能只在结果出现后用来解释不合意的材料。这里批评的是一种可能的论证方法，不声称已掌握勒庞本人的写作动机。
 
 这便是本书总体的研究结论：**勒庞没有被三组简短反话直接推翻；但若要保留他的很多强断言，解释者就必须不断增加原书并未充分证明的条件。** 让理论变得更温和、更精确是一种进步；不应把这种后来的改善回写为作者在1895年已经完成的科学论证。
 
 这也说明我们的T0–T3分级为什么有必要。两个概念本来不同，是T0；同一现象在不同时间与任务下表现不同，可能是T1；当作者选择性使用事实、全称词、责任规则时，真正的问题是T2；只有同一个对象在同一条件下被同时断言互相否定，我们才应当说是T3。前面三案的主判定都在T2，不是因为我们不敢批评，而是因为更精确的批评必须承担自己的证据责任。
+
+不妨再回到开篇的公共会议，做一次真正可能失败的检验。研究者在会议开始**以前**，就把成员是否长期共事、能否相互质询、是否共享证据、有没有稳定议程和责任规则记录下来；在讨论过程中另记情绪强度、信息被忽略或纠正的时点。会议结束后，再比较原方案、讨论后的方案与后来的执行结果。如果讨论纠正了专家错误，我们不能把这段过程事后改称“根本不是心理群体”；如果讨论强化了错误，我们也不能就此宣布“所有集体都是同样的”。关键不是提前保证群体成功，而是允许自己的解释在两种结果面前承担相同的检验。
+
+这也为“个人与集体谁更好”设置了一个不太舒服但必要的前提：只有任务、可用材料、评价尺度和时间范围足够可比，才能谈表现差异。一个为期半年的委员会同一位临时发言者，或一项法律的实施效果同一次现场鼓掌，不能仅凭同属“政治”就放在同一张胜负表里。
+
 
 ### 六｜把勒庞放回1895年：他的时代从来不是只有他一个人在思考
 
@@ -1718,20 +1723,20 @@ Tarde后来在《舆论与群众》中公开点名反对勒庞的“群众时代
 
 **改判原则**：同对象、同条件的原典反向命题才能考虑T3；独立版本、原始统计与可重复对照可改变T2的范围；新的概念区分只有在事前能识别，才有资格帮助调和。冻结N01–N32不可因M6后记被悄悄重写。独立学术审阅仍待开展；此前Issue #50只覆盖更早版本的V1审读。
 
-> **M6编辑与来源说明**：后记独立源稿为[AFTERWORD-V2-SYNTHESIS.md](AFTERWORD-V2-SYNTHESIS.md)，blob `a52e42a06a5f82cac9c8414426cd96c1b89b1a84`，8750字符。该研究于2026-11-04写入，早前Issue #50的独立审读并不覆盖M3–M6新增全文。详见[本轮证据整合账](../03-comparisons/M6-EVIDENCE-INTEGRATION-LEDGER.md)和[逐章来源附注](V1-CHAPTER-SOURCE-NOTES.md)。
+> **M7阅读与证据说明**：独立后记源稿为[AFTERWORD-V2-SYNTHESIS.md](AFTERWORD-V2-SYNTHESIS.md)，Git blob `73098c56c493ce67ba87d3960ab5fc8a421202e7`，9152字符。本稿完成作者侧定点修订，**新版独立盲审仍未完成**。请先查[独立阅读入口](M7-INDEPENDENT-READING-PACKET.md)并提交初读意见，再看[作者侧质量审查](M7-CURRENT-EDITION-QA.md)；早期[2026-11-02复审](V1-INDEPENDENT-ACCEPTANCE-20261102.md)不覆盖新后记。
 
 ## 章节源稿及本次合辑指纹
 
 2026-11-04 M6后记同步后，16份分章正文依旧与现行源稿一一匹配；后记单独保留自己的来源指纹。目录与固定锚点位于源章marker外；章节正文只统一降低一级标题。以下为本轮真实GitHub blob与源稿字符数。
 
 1. `PILOT-PREF-SCIENCE-AND-LIMITS.md`｜GitHub blob `aadf04e49040860c4bca4088ec4faa588a2a43b2`｜3557字符
-2. `PILOT-INTRO-ERA-OF-CROWDS.md`｜GitHub blob `db812689db44f9d3e4b75e35aa6d662699b921b5`｜3982字符
+2. `PILOT-INTRO-ERA-OF-CROWDS.md`｜GitHub blob `514a3fe0c80f71603a6b59bf8112231e09161af9`｜3981字符
 3. `PILOT-00-CROWD-DEFINITION.md`｜GitHub blob `ea51a0f4dfc35b5f22105cd2612acf3141b45819`｜6628字符
-4. `PILOT.md`｜GitHub blob `3b133813a4682d433230080abab5ced44517649d`｜14991字符
-5. `PILOT-02-OBSERVATION.md`｜GitHub blob `0e8133dea942ae357782a0c02612081cb1ff3aef`｜6253字符
+4. `PILOT.md`｜GitHub blob `16b46e0a07d01ea1eebbddb574205b13b229d387`｜15000字符
+5. `PILOT-02-OBSERVATION.md`｜GitHub blob `dde0f4a80a64258f3f3b97e7f775f64e6858e844`｜6301字符
 6. `PILOT-03-REASON-IMAGES.md`｜GitHub blob `b1cd67375213cab89b15221b0ae1a0c99ba6db73`｜3817字符
 7. `PILOT-04-RELIGIOUS-FORM.md`｜GitHub blob `609f9da65eb519b3cf5108813b86fc1c7e3592e1`｜3079字符
-8. `PILOT-05-REMOTE-CAUSES.md`｜GitHub blob `7482e7decab027f0cef89efcde769aa7035171ca`｜6175字符
+8. `PILOT-05-REMOTE-CAUSES.md`｜GitHub blob `831f017aaf07fe71d1049dc6fe700ed2de8aca79`｜6177字符
 9. `PILOT-06-IMMEDIATE-FACTORS.md`｜GitHub blob `0477d61521f64526523d26c76a7a300e866cabd7`｜4181字符
 10. `PILOT-07-LEADERS-PRESTIGE.md`｜GitHub blob `dc8478c01241304e64c5aafb163b829d3316d0cd`｜3742字符
 11. `PILOT-08-FIXED-MOBILE-BELIEFS.md`｜GitHub blob `8dfe1c9c68ac83423dd8ae7633a6a3be575294e2`｜4290字符
@@ -1739,6 +1744,6 @@ Tarde后来在《舆论与群众》中公开点名反对勒庞的“群众时代
 13. `PILOT-10-CRIMINAL-CROWDS.md`｜GitHub blob `219ed296a84a2659318bb181b78e5734b67a99ee`｜3239字符
 14. `PILOT-11-CRIMINAL-JURIES.md`｜GitHub blob `939390aefbb186cc21879de1762fd8adaaa0c503`｜4031字符
 15. `PILOT-12-ELECTORAL-CROWDS.md`｜GitHub blob `7a83d87182adc9afca3858569fa102bb94780225`｜4097字符
-16. `PILOT-13-PARLIAMENT-END.md`｜GitHub blob `e833dce1a1bebbdcc8865a53aa3ea9dff22bdb23`｜7393字符
+16. `PILOT-13-PARLIAMENT-END.md`｜GitHub blob `9c44b76faa146401e8fb80f3842a39988d27e592`｜7395字符
 
 **出版边界**：冻结N01–N32未改；本轮不等于全书原印逐页校勘、所有历史引证链认证或出版级校样。
