@@ -1020,3 +1020,16 @@
 README、CHARTER、PILOT-PLAN、TODO和HANDOFF已添加流程入口或状态说明。TODO新增K97：第一类比B224–B232连续精读，核A版对应结构与AA III映射。K94–K96作为后续三类比扩展，不反向扩大原始Pilot B样本边界。
 
 **当前状态：** PR #66 Open/Draft/未合并；Issue #59/PR #62第一阶段报告冻结；Issue #57、#65独立审读继续隔离；Issue #60原印页图B144–B169仍BLOCKED。禁止Actions/CI。
+
+
+## 2026-11-04｜K97 第一类比连续精读验收
+
+**交付：** 02-annotations/pilot-b-first-analogy-b224-b232-continuous-close-reading-v1.md（12,147字符）；来源KCPR-181–186；TERMS.md新增第一类比术语候选；集成读本目录和proof map §18已更新。
+
+**核验：** B1787 Gutenberg B224–B232连续数字文本；A1781 Gutenberg A182–A189连续数字文本；AA III162–166五页数字文本直接阅读。三者是数字文本核对，不是原印页图校勘。Baek博士论文仅第一章pp.19–49全文阅读；Del Pinal文章全文阅读；Roche只读公开摘要。
+
+**研究成果：** A/B命题和证明结构差异；时间作为经验时间规定的基底；实体/偶性及内属/自存术语；Veränderung/Wechsel；绝对发生/消灭；一个经验时间的统一；第一类比与第二、第三类比经验标准的依赖关系。
+
+**未验收：** B224–232逐句完整翻译、独立哲学/译文审读、B1787 Hartknoch原印页图；全局量词、绝对持存、实体量守恒及经验标准仍开放。作者侧连续精读不等于独立证明通过。
+
+**下一任务：** K98第一类比句级核译与B231–232全局持存桥梁反模型，随后再整合三类比。PR #66保持Draft，Issue #65盲审隔离，PR #62冻结报告不改，禁Actions/CI。
