@@ -7,7 +7,7 @@
 - **[RESEARCH-FLOW｜研究执行流程 v1.0](00-control/RESEARCH-FLOW.md)**：每轮断点续连、原典阅读、自译、论证压力测试、A/B对照、独立盲审、来源与交付验收的统一SOP。
 - [研究章程](00-control/CHARTER.md)：研究原则与边界。
 - [唯一 TODO](00-control/TODO.md) · [最新 HANDOFF](00-control/HANDOFF.md) · [验收日志](00-control/ACCEPTANCE-LOG.md)。
-- 当前作者侧延续分支为 research/kant-phase-ii-review-integration；PR #66保持Draft。K94–K96已推进第二、第三类比，下一主线为第一类比B224–B232，随后整合三类比。
+- 当前作者侧延续分支为 research/kant-phase-ii-review-integration；PR #66保持Draft。K94–K97已完成三类比作者侧连续精读（第二类比句级核译仍待继续）；下一主线为第一类比B224–B232的句级校译、全局量词与实体经验标准压力测试，随后整合三类比。
 
 ## 项目目标
 
