@@ -259,7 +259,7 @@ HANDOFF可保留较长历史，但最上方必须有最新状态摘要；TODO只
 以下是本版本建立时的状态，不是永久状态；每轮启动都必须现场复读：
 
 - 当前作者侧延续分支：research/kant-phase-ii-review-integration。
-- PR #66：Pilot B第二阶段整合，Open / Draft / 未合并；K94–K96作者侧研究已在该分支。
+- PR #66：Pilot B第二阶段整合，Open / Draft / 未合并；K94–K98作者侧研究已在该分支。
 - PR #62：Issue #59第一阶段独立报告，Open / Draft；报告内容已冻结，不能把评论或后续作者材料算作独立审读。
 - PR #40：较早Pilot B工作PR，仍须现场复读，不自动合并。
 - Issue #57：A/B整合读本与先验演绎论证链独立盲审。
