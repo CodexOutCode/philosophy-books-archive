@@ -1294,7 +1294,7 @@ B §§20–21与§26的结构也进一步明确：§20先从判断功能和统�
 
 ## 2026-11-04｜K102 已交付：物质量测量与等量反作用构造的依赖审计
 
-**主稿：** \`02-research/pilot-b-k102-mass-measurement-vs-equal-reaction-proof.md\`。直接核读AA IV536–542与545–549德文数字文本，回读AA IV518–521；补充Early Modern Texts英文翻译对照及SEP §2.4、Carrier、Duncan、Stan、Watkins的可得摘要／书目信息。来源登记KCPR-201–208；KCPR-200已更正为Duncan 1984（Cambridge online record 2022），不再把在线记录日期当发表年。
+**主稿：** \`02-research/pilot-b-k102-mass-measurement-vs-equal-reaction-proof.md\`。直接核读AA IV536–542与545–549德文数字文本，回读AA IV518–521；补充Early Modern Texts英文翻译对照及SEP §2.4、Carrier、Duncan、Stan、Watkins的可得摘要／书目信息。来源登记KCPR-201–207；KCPR-200已更正为Duncan 1984（Cambridge online record 2022），不再把在线记录日期当发表年。
 
 **本轮核心推进：**
 - 术语层：区分物质量、Masse（在此文本中亦涉及各部分同时作用）、机械运动量与纯运动学速度；项目不用SEP不标准的“impulse i=mv”，改称动量式运动量。
