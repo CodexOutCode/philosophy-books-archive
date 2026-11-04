@@ -229,3 +229,12 @@ A版“范畴可能性的初步说明”与B版“客观统一—判断—范畴
 **精度核校**：[第二类比B232–B256关键句核译K96](pilot-b-second-analogy-b232-b256-targeted-sentence-check-k96.md)，检查时间秩序和时间经过、作用/力/实体、Moment等术语。Gutenberg转录中的Behandlung与AA III176的Handlung有疑似文本差异，等待历史原印核验。
 
 阅读顺序：第一类比持存（下一轮补正文）→[第二类比整合V2](pilot-b-second-analogy-b232-b256-integrated-reader-v2.md)→第三类比同时存在与交互作用。本轮是作者侧重点句自主义译和论证精读，不是逐句完整译本，Issue #65盲审隔离，原印页图未验收，禁Actions/CI。
+
+
+## K97｜第一类比B224–B232：持存与实体（2026-11-04）
+
+**新增主阅读入口：** [第一类比A182–A189/B224–B232连续中文精读V1](pilot-b-first-analogy-b224-b232-continuous-close-reading-v1.md)。本篇对照A/B两版命题与证明开头，连读持存基底、时间不可直接感知、实体与偶性、Inhärenz/Subsistenz、Veränderung/Wechsel、绝对发生/消灭与一个经验时间的统一。
+
+**重要研究结构：** 第一类比至少有三个不同证明目标：持存论证、持存实体论证、绝对持存实体论证。这个三分是Baek（2019）为分析方便提出的重构，不是康德原文小标题。K97还将B232“经验标准待后文说明”与第二类比B249–251的Handlung/Kraft实体经验标准连接起来。
+
+**新增来源：** KCPR-181/182/183为B1787、AA III162–166、A1781的数字文本范围；KCPR-184为Baek博士论文第一章pp.19–49全文；KCPR-185为Del Pinal文章全文；KCPR-186仅Roche 2025摘要。原印页图、全德文逐句全译和独立审读仍未完成。
