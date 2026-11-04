@@ -804,7 +804,7 @@ equal opposite Δp and general mechanical third law [IP-EQ OPEN]
 
 ### 35.1 两条法则、两个研究轨道
 
-\`\`\`text
+```text
 AA IV544: Drittes mechanisches Gesetz
 "In aller Mittheilung der Bewegung ..."
         |
@@ -823,19 +823,19 @@ AA IV544: Drittes mechanisches Gesetz
         |
         +-- IV548-550: a separate dynamical law of original forces
                     [K114 track; not Stan 2013's target]
-\`\`\`
+```
 
 ### 35.2 中心质量系代数同构，不等于证明物理相互作用等值
 
-Given relative velocity \`u=v_A-v_B\`, total mass \`M=m_A+m_B\`:
+Given relative velocity `u=v_A-v_B`, total mass `M=m_A+m_B`:
 
-\`\`\`text
+```text
 v_A = V + (m_B/M)u
 v_B = V - (m_A/M)u
 p_A + p_B = M V
-\`\`\`
+```
 
-Only when \`V=0\` do we obtain \`p_A=-p_B\`. Kant's inverse-mass split is algebraically the same construction, but \`u\` alone does not select \`V=0\`. His PSR/equal-share argument and account of absolute space must do the work. A frame construction is not by itself a derivation of equal causal forces.
+Only when `V=0` do we obtain `p_A=-p_B`. Kant's inverse-mass split is algebraically the same construction, but `u` alone does not select `V=0`. His PSR/equal-share argument and account of absolute space must do the work. A frame construction is not by itself a derivation of equal causal forces.
 
 ### 35.3 IV547 footnote dependency
 
@@ -845,4 +845,4 @@ The footnote states that both original force kinds—repulsion for approach and 
 
 Stan2013 §3.2: direct frontal impact is the demonstrated paradigm; oblique collision needs direction of action and line-of-centers/normal-tangential decomposition; rotational bodies need additional angular-momentum mechanics. These are generalization gaps, not empirical refutations of equal/opposite interaction. The modern normal-impulse and angular-impulse models in K115 are scope probes only.
 
-**Status:** \`MECHANICAL_LAW_SCOPE=COMMUNICATION_OF_MOTION\`; \`NEWTON_III_EQUIVALENCE=NOT_ESTABLISHED\`; \`CM_FRAME_EQUIVALENCE=ALGEBRAICALLY_CONFIRMED\`; \`PSR_EQUAL_SHARE_LICENSE=OPEN\`; \`AA547_EQUAL_FORCE_DEPENDENCY=TEXTUALLY_FLAGGED\`; \`OBLIQUE_AND_ROTATIONAL_GENERALIZATION=OPEN\`; \`IP_EQ=OPEN\`; \`STRICT_CIRCULARITY=NOT_PROVED\`. K116 targets PSR, absolute space, and Kant's 1758 prior account.
+**Status:** `MECHANICAL_LAW_SCOPE=COMMUNICATION_OF_MOTION`; `NEWTON_III_EQUIVALENCE=NOT_ESTABLISHED`; `CM_FRAME_EQUIVALENCE=ALGEBRAICALLY_CONFIRMED`; `PSR_EQUAL_SHARE_LICENSE=OPEN`; `AA547_EQUAL_FORCE_DEPENDENCY=TEXTUALLY_FLAGGED`; `OBLIQUE_AND_ROTATIONAL_GENERALIZATION=OPEN`; `IP_EQ=OPEN`; `STRICT_CIRCULARITY=NOT_PROVED`. K116 targets PSR, absolute space, and Kant's 1758 prior account.

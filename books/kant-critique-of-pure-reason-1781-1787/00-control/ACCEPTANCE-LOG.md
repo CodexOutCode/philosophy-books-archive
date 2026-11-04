@@ -1325,12 +1325,12 @@ G5扩展系统动量/能量守恒到唯一全局时标=尚缺独立时间切片�
 
 ## 2026-11-05｜K115：机械第三法则的对象、质量加权构造与普遍性审查
 
-**实际交付：** K115主稿、KCPR-297–309来源条目、proof map §35、集成读本K115导航、TODO K115验收与K116 handoff。直接核读AA IV537、544–550，重点IV545–547及IV548–550。确认康德机械第三法则以运动传递为范围，不能直接等同Newton III；\`Größe der Bewegung\`不可误称现代冲量。Stan2013全篇PDF打开，实读§1、§3.1、§3.2与脚注87–96，核实正面碰撞、斜碰和旋转的适用域争议。
+**实际交付：** K115主稿、KCPR-297–309来源条目、proof map §35、集成读本K115导航、TODO K115验收与K116 handoff。直接核读AA IV537、544–550，重点IV545–547及IV548–550。确认康德机械第三法则以运动传递为范围，不能直接等同Newton III；`Größe der Bewegung`不可误称现代冲量。Stan2013全篇PDF打开，实读§1、§3.1、§3.2与脚注87–96，核实正面碰撞、斜碰和旋转的适用域争议。
 
 **新发现：** AA IV545–546的质量反比分速在代数上等价于选择零总动量中心质量参考系；相对速度本身不能唯一决定共同速度参数V，PSR／绝对空间选择需独立说明。AA IV547脚注明言两种原初力在双方反向等量作用，构成新的潜在前提依赖；尚未据此宣布形式循环。IV548–549另立动力学法则，Stan2013明确不研究该法则。
 
 **反模型边界：** 斜碰法向／切向冲量模型与旋转角冲量模型均为现代辅助模型，不是康德原典，也不是违反Newton III的经验反例；它们说明完整扩展需交代作用方向、中心连线、切向摩擦、转动惯量及角动量等额外结构。
 
-**验收：** K115作者侧机械范围与术语审计交付；\`PSR_EQUAL_SHARE_LICENSE=OPEN\`、\`AA547_EQUAL_FORCE_DEPENDENCY=TEXTUALLY_FLAGGED\`、\`OBLIQUE_AND_ROTATIONAL_GENERALIZATION=OPEN\`、\`IP_EQ_OPEN\`、\`STRICT_CIRCULARITY_UNPROVEN\`。Watkins1998/2019全文、1786原印、Issue #73独立审读仍未完成。未创建／启用／触发／运行GitHub Actions/CI；PR #66维持Open/Draft未合并。
+**验收：** K115作者侧机械范围与术语审计交付；`PSR_EQUAL_SHARE_LICENSE=OPEN`、`AA547_EQUAL_FORCE_DEPENDENCY=TEXTUALLY_FLAGGED`、`OBLIQUE_AND_ROTATIONAL_GENERALIZATION=OPEN`、`IP_EQ_OPEN`、`STRICT_CIRCULARITY_UNPROVEN`。Watkins1998/2019全文、1786原印、Issue #73独立审读仍未完成。未创建／启用／触发／运行GitHub Actions/CI；PR #66维持Open/Draft未合并。
 
 **K116承接：** 追查1758《新阐明》与1786证明中的PSR等量份额、绝对空间和真实运动关系；把IV547脚注与IV550原初力前提放进同一非循环依赖图。
