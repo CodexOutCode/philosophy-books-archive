@@ -64,7 +64,7 @@
 
 本章教育争论的1895年Félix Alcan初版原印第80页写的是**227（每10万人）到552**，同时标为增加**133%**；两数共享同一口径时，实际增幅是**143.17%**。[E原印校勘PR #43](https://github.com/Urizums/edit-Philosophy-book-adaptation/pull/43)已具扉页和原印页图。另据[F来源链PR #44](https://github.com/Urizums/edit-Philosophy-book-adaptation/pull/44)，Guillot原印**312页**列出六类**被告**数字并明确提及“tableau XIX”，第315页续接，但**官方原表XIX本身尚未取得**。不能仅凭这六类合计785/2227与勒庞的3000/1000接近，就判定原始引用路线已经闭合。**算术偏差、文本归属、官方数据身份、教育是否致罪**四个问题须分开处理。
 
-这里还存在一个**不能忽略的数字转录差异**：[Wikisource逐印页第80页的文字转录（DjVu索引94）](https://fr.wikisource.org/wiki/Page:Le_Bon_-_Psychologie_des_foules,_Alcan,_1895.djvu/94)将分母排作 **`400.000`**，而[Project Gutenberg #24007第80页文本](https://www.gutenberg.org/cache/epub/24007/pg24007-images.html)写作 **`100.000`**；此前[E任务PR #43](https://github.com/Urizums/edit-Philosophy-book-adaptation/pull/43)根据初版原印影页记录为`100.000`。所以**不能把Wiki文字转录与原印影像视为独立且一致的两份证据**，也不能拿“400.000”自动解决133%和143.17%的算术差额。此次新增的是两种数字转录的直接对照；原印目视结论引用既有E研究，不冒称本轮重新对影页做了目检。
+这里还存在一个**不能忽略的数字转录差异**：[Wikisource逐印页第80页的文字转录（DjVu索引94）](https://fr.wikisource.org/wiki/Page:Le_Bon_-_Psychologie_des_foules,_Alcan,_1895.djvu/94)将分母排作 **`400.000`**，而[Project Gutenberg #24007第80页文本](https://www.gutenberg.org/cache/epub/24007/pg24007-images.html)写作 **`100.000`**；此前[E任务PR #43](https://github.com/Urizums/edit-Philosophy-book-adaptation/pull/43)根据初版原印影页记录为`100.000`。所以**不能把Wiki文字转录与原印影像视为独立且一致的两份证据**，也不能拿“400.000”自动解决133%和143.17%的算术差额。此次新增的是两种数字转录的直接对照；原印目视结论引用既有E研究，不冒称这里重新完成了印本影像目检。
 
 ## 怎样使用这套区分，才不会重复作者的缺口？
 
