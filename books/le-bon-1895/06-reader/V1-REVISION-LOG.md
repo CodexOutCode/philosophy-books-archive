@@ -157,3 +157,12 @@
 **阅读体验与状态修复**：导论和第一卷第二章上下篇调整“本轮”“下一步”等生产用语，第三卷议会篇M5标题改为真正的问题句、五阶段分析改成读者表述，第二卷第一章保留“非本轮图像目检”的来源限定但改为可持续阅读文字。READER-V1首页把旧2026-11-02审稿状态缩至历史基线；README、OUTLINE补M7现状。16篇源稿及后记内容重新同步。
 
 **质量与门禁**：16/16原稿正文、源稿SHA/字符数、来源marker、章节锚点及目录跳转全部一致；后记源码与合辑对应，17组Markdown表格列数一致。作者侧改动为[PR #71 Draft](https://github.com/Urizums/edit-Philosophy-book-adaptation/pull/71)，新版独立首读另开[Issue #72](https://github.com/Urizums/edit-Philosophy-book-adaptation/issues/72)，**目前无审稿者提交新版独立报告**。冻结N01–N32及.github/不改，未运行CI；旧Issue #50独审的历史事实仍在，但不能继承到M7新版。
+
+
+## 第十六阶段：M7全读本相对链接及Tarde年代校正（2026-11-04）
+
+本阶段针对前一M7审读报告承认的“所有历史相对链接尚未重扫”风险，读取当前GitHub递归树（694对象，完整、不截断），从`06-reader/`当时30份Markdown中提取并归一化**451条相对文件链接**，对应目标全部存在；检查16+1目录本地锚点及一处跨文件锚点。**186条外部链接仅完成抽取计数、没有逐站访问**。证据和方法见[M7-LINK-AND-CHRONOLOGY-AUDIT.md](M7-LINK-AND-CHRONOLOGY-AUDIT.md)。
+
+另复核M6后记第七节并实读Tarde1901年作者序言的刊期说明：1893年的群众论文与1898–1899年公众/舆论文章分开，1901具名否定Le Bon“群众时代”的实际结集可证，不能作为1895已存在同一具体公开批评的直接证明。已将后记改成“十九世纪末存在不同观察方向”，直接附1901年序言来源并同步READER-V1；[Sighele1900序言原文](https://classiques.uqam.ca/classiques/sighele_scipio/foule_criminelle/foule_criminelle_av_propos.html)进一步确认当事人确有具名指控，仍不代表抄袭事实已被第三方独核。
+
+**审稿状态不变**：此为作者侧定点事实纠错与GitHub静态目标扫描，未开展Issue #72所需的独立全文首读，未触发GitHub Actions/CI，不改N01–N32，不自动合并Draft PR。
