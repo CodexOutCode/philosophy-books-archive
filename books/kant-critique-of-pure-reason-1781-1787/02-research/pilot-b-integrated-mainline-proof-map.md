@@ -899,3 +899,17 @@ m_Av_A+m_Bv_B=MV
 The relative relation alone leaves V free. Equal opposite mass-weighted motion requires V=0. The selection of that frame and the interpretation of equal share therefore need more than mutuality alone. A model with distinct, grounded bilateral couplings alpha and beta, alpha≠beta, also shows that general determining grounds plus reciprocal influence do not logically entail equal magnitude.
 
 **Status:** PSR_TO_EQUAL_MAGNITUDE=NOT_DERIVED; ND1755_SUCCESSION=RECIPROCAL_CHANGE_ONLY; ND1755_COEXISTENCE=RELATIONAL_COMMUNITY_NOT_QUANTITATIVE_EQUALITY; NLBR1758_EQUAL_SHARE=EXPLICIT_SYMMETRY_ARGUMENT; MFNS1786_TEXTUAL_CONTINUITY=STRONG; ABSOLUTE_SPACE_1758=REJECTED_AS_CONTAINER; ABSOLUTE_SPACE_1786=REGULATIVE_IDEA; GLOBAL_CM_FRAME_INTERPRETATION=CONTESTED; IP_EQ=OPEN; STRICT_CIRCULARITY=NOT_PROVED. K117 examines the transition through 1768/1770 to the 1786 total-matter center-of-gravity framework.
+
+## 37. 2026-11-05｜K117：空间理念、三条现象学命题和宇宙质心的非循环桥梁
+
+**主稿**：[K117原典与竞争解释专项审计](pilot-b-k117-absolute-space-cosmic-centre-rotation-dependency-audit.md)，来源KCPR-321–336。
+
+**历史轨道**：1768 AA II378/381–383尝试绝对空间实在性的几何直观论证；1770 AA II402–403空间成为单一纯直观、主观理想形式；1786 AA IV481–482/559–560绝对空间非经验对象、作为规约性理念统一相对运动。不要把1768手性论证、1770先验直观和1786惯性参考系问题等同。
+
+**现象学依赖**：AA IV555–556直线运动为可互换表象；IV556–557圆周运动以持续动力效果可判为真实；IV558机械的必然等量相反运动**明文借入第三机械律IV544–549**。IV559星注的alternative/disjunctive/distributive分别对应Phoronomie/Dynamik/Mechanik。IV561真旋转不等于脱离一切物质关系的绝对运动。
+
+**宇宙重心最强候选**：IV562–563称反作用不等会移动全物质共同重心，导致不可能的宇宙整体绝对直线运动；IV563又承认全球旋转概念可能。现代分析须明列额外Newtonian前提：可定义M及R、惯性系、力等于动量变化率、无外力，方有 M R'' = Σ_pairs(F_ij+F_ji)。如果这些量值前提来自待证明的第三律，就不能充当独立证明；仅把原点附着于R不构成物理守恒。COM固定不能定全球转动。此处既不能宣布IP-EQ证明成功，也不能断言形式循环已证明。
+
+**文献增量**：Slowik2017 Huygens式质心关系论（未证康德直接读过Huygens），Stan2015/2016预印有关旋转非惯性框架的困难，Massimi2022爱丁堡公开出版社PDF本轮从摘要/预览升级为重点§§10.2–10.4实读且首页截图。Massimi与Friedman都承认理念规约性，分歧在是否视之为理想特权惯性系；Friedman本轮未直接读取全文。2016 Asymmetry仅出版商摘要。
+
+**状态**：AUTHOR_SIDE_K117_DELIVERED / PHENOM_III_BORROWS_MECH_III / COSMIC_COM_REDUCTIO_TEXT_PASS / COM_TO_FORCE_EQUALITY_BRIDGE_OPEN / IP_EQ_OPEN / STRICT_CIRCULARITY_UNPROVEN / INDEPENDENT_REVIEW_PENDING。K118应专注Newton Corollaries IV/V、COM匀速和旋转动力学的独立量值条件，不重复本轮思想发展概论。
