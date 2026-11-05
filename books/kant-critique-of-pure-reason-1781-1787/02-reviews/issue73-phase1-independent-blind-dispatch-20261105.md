@@ -23,12 +23,14 @@
 - 逐页从上述页面沿页码浏览 537–551，不能只看链接列出的四页。
 
 **仅限必要追根的补充原典：** 《纯粹理性批判》B版三条经验类比 B224–265、B278脚注、B288–294；只能独立理解原典，不读取作者对这些段落的解释。
-- 学院版B版《纯粹理性批判》数字德文原典（按 B 页号自校）：https://korpora.org/kant/aa03/180.html
-- B1787版本原印图像馆藏/版别入口（可用于版别区分，不预设目标页图已目视）：https://kant.bbaw.de/de/abt-i/die-drei-kritiken
+- 《纯粹理性批判》B版 AA III 德文数字转录，第一经验类比标题可从 https://korpora.org/kant/aa03/162.html 进入，第三经验类比标题可从 https://korpora.org/kant/aa03/180.html 进入；两者只是**定位示例**，不是对 B224–265、B278 脚注及 B288–294 全范围的替代。
+- **重要页码警示**：AA III 162/180 是学院版卷三页码，不是1787年B版页码B162/B180。审稿报告必须分别填写 `B-page` 和 `AA III page:line`，仅在实际逐句核对后建立映射，不可按页码数字直接互换。
+- BBAW 学院版卷别与版本书目信息（**不是1786年原印影像**）：https://kant.bbaw.de/de/akademieausgabe/werke
+- AA IV 537 的第一行承接前页文本；当前获准正文范围仍为 AA IV 537–551，发现边界上下文不足时仅记录 `SCOPE_BOUNDARY_QUERY` 并向协调者申请增补许可，不要自行扩大阅读范围。
 
 如自行引入学术文献，须列出版次、作者、年份、准确章节/页码、真实阅读范围和检索方式；只看摘要不得写成读过全文。
 
-**证据等级规则：** AA IV 数字德文是可定位的转录来源，不等于1786原印本目视校勘；必须把 DIGITAL_TRANSCRIPTION 与 ORIGINAL_PRINT_VISUAL_CHECK 分开记录。外部现代物理学结论不能取代18世纪论证文本的前提核查。
+**证据等级规则：** 区分 `AA_DIGITAL_TRANSCRIPTION`（可定位页/行的学院版电子转录）、`B1787_ORIGINAL_PRINT_VISUAL`（B1787《纯粹理性批判》原印图像，若实际看过）、`MFNS1786_ORIGINAL_PRINT_VISUAL`（1786《自然科学的形而上学初始根据》原印图像，若实际看过）及 `MODERN_SECONDARY`（现代研究）；未实际目视原印页不得填写为已验。AA IV 卷别及数字转录与1786年原印版不能等同。外部现代物理学结论不能取代18世纪论证文本的前提核查。
 
 ## 2. 六项独立审查任务（不给参考答案）
 
@@ -48,7 +50,7 @@
 ### A. 隔离声明
 - Reviewer ID / 是否参与作者写作 / 是否读过禁读材料
 - 阅读时间与日期 / 已读链接、版次与真实页码范围
-- 电子转录 vs 原印影像的核验等级 / 其它不能确认的资料
+- `AA_DIGITAL_TRANSCRIPTION` vs `B1787_ORIGINAL_PRINT_VISUAL` vs `MFNS1786_ORIGINAL_PRINT_VISUAL`：逐条记录真实已核验等级 / 其它不能确认的资料 / B页码与AA页码映射方式
 - `INDEPENDENT` 或 `INDEPENDENCE_COMPROMISED`
 
 ### B. 原文证据与推理表（六题分别填写）
