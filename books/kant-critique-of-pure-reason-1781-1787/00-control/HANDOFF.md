@@ -1526,3 +1526,22 @@ G5扩展系统动量/能量守恒到唯一全局时标=尚缺独立时间切片�
 **K119 Polish+Extension**：精核AA IV548–551，尤其动力学等量法则如何由吸引/排斥和抵抗得到数值可比性；分析Kant是否有质量加权力—动量变化桥；研究Phoronomy向量合成、Dynamics接触排斥力是否能给出斜碰撞作用方向与角动量；继续检查两两可分离性和Stan的非惯性旋转批评。交付K119、KCPR来源、proof map、验收和K120 handoff。
 
 **盲审/工程边界**：Issue #73第一阶段独立审稿不得预读K118/K119作者侧材料；PR #66保持Open/Draft、不合并；不创建、启用、触发或运行Actions/CI。
+
+
+
+## 2026-11-05｜K119：动力学等量、Solicitation、斜向运动与角动量
+
+**作者侧主稿：** [K119｜动力学作用反作用、Solicitation与斜碰撞／旋转扩展审计](../02-research/pilot-b-k119-dynamics-action-reaction-solicitation-oblique-angular-momentum-separability-audit.md)，来源KCPR-347–351，proof map §39。
+
+**关键发现：**
+- AA IV548–549确实提出与机械运动传递法则不同的动力学等量作用反作用法则；康德明示牵引/反牵引、压力/反压力等量。缺口是从相对关系对称到真实力幅数值相等的独立测度桥，而不是文本是否宣称等量。
+- AA IV551的Sollicitation与加速度瞬间是局部微分式概念，但没有建立一般的质量加权力—动量变化定律；不得写成已证明Newton II或F=ma。
+- Phoronomy确有任意斜角运动合成；但AA IV493–494区分数学合成与机械因果生成，IV495仅覆盖直线运动。AA IV498给点相互作用的中心作用线。斜碰撞的完整动力学仍缺冲量、切向/摩擦和材料规则。
+- 中心双体等力且中心作用线可条件推出内部总力矩为零；再加Newton式力矩—角动量变化律才有角动量守恒。MFNS未建立一般角动量或刚体转动定律。
+- 两两反对称、总力可加、强两体独立性是三种不同条件。第三类比共同体与AA IV498的两点作用线不推出后两项。K118中Newton Cor IV“pairwise decomposition”已精化为“pairwise aggregation”，不再暗示独立二体势已获证明。
+
+**状态：** AUTHOR_SIDE_K119_DELIVERED / DYNAMIC_EQUALITY_TEXT_EXPLICIT / FORCE_TO_MOMENTUM_BRIDGE_OPEN / OBLIQUE_KINEMATICS_CONFIRMED / OBLIQUE_COLLISION_DYNAMICS_OPEN / ANGULAR_MOMENTUM_LAW_NOT_ESTABLISHED / PAIRWISE_INDEPENDENCE_NOT_DERIVED / ROTATION_FRAME_CONTESTED / IP_EQ_OPEN / STRICT_CIRCULARITY_UNPROVEN / INDEPENDENT_REVIEW_PENDING。
+
+**K120启动任务：** 只研究康德是否拥有独立于Newton II、第三法则和现代对称势的力值测度。将AA IV537质量/运动量、IV547原初力等量脚注、IV548–551动力学等量/Sollicitation放进一张量值依赖图；对照Newton Definition VIII、Law II与现代冲量；检查不借待证法则的力幅测度。继续寻找Watkins1998b/2019、Warren2010、Smith2013合法全文，但只有实际取得才升级证据等级。不要重做K118–K119的Newton Corollary、斜向运动、旋转框架研究。
+
+**盲审/工程边界：** Issue #73第一阶段禁止预读K119主稿、proof map §39及相关HANDOFF/ACCEPTANCE结论；不得改变原Issue允许材料范围。PR #66保持Open/Draft、不合并；不创建、启用、触发或运行GitHub Actions/CI。
