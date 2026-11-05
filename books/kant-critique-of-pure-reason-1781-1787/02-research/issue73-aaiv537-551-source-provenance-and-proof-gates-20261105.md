@@ -80,3 +80,61 @@
 - **实证路径3（对照）**：待独立审稿人交付有记录阅读范围与 commit SHA 的冻结报告后，才能把本非盲证据索引和K100–K126材料与之逐项对照；保留独立意见原件。
 - **当前验收**：协调者侧 AA IV537–551 数字页行核读：`DONE`；1786书目：`CONFIRMED`；1786目标内页原印目视：`BLOCKED`；独立审稿：`NOT_STARTED`。
 - 不建立或触发 GitHub Actions/CI，不修改/合并 PR #66 Draft，不动PR #62冻结报告，不扩大Issue #65，不启动K127。
+
+
+## F. 2026-11-05 续查｜1903 学院版印刷页图目视 + 1786 东京馆藏新线索
+
+**阶段属性：** `NONBLIND_COORDINATOR_SOURCE_QA`。本节是对上文审计的来源补强，不是 Issue #73 第一阶段的独立意见，不可先交给审稿人。
+
+### F1. 1903 年学院版：不是1786初版，但实际完成“印刷页图”检查
+
+Wikimedia Commons 公共领域扫描 [Immanuel Kant's gesammelte Schriften, Band 4 – Metaphysische Anfangsgründe der Naturwissenschaft (1903)](https://commons.wikimedia.org/wiki/File:Immanuel_Kant%27s_gesammelte_Schriften._Band_4_-_Metaphysische_Anfangsgr%C3%BCnde_der_Naturwissenschaft.pdf)；105页，编者 Alois Höfler。已通过浏览器实际打开 PDF 并查看以下零基数字页序（**不是1786原印书页**）：
+
+| PDF页序（0基） | 目视印刷页码（AA IV） | 验证对象 | 结论等级 |
+|---:|---:|---|---|
+| 75 | 536 | 《力学》章题、`Erklärung 1`；确认章节起点早于Issue许可537 | `AA1903_PRINT_IMAGE_VISUALLY_CHECKED` |
+| 79 | 540 | 质量/物质量概念、经验称量与循环反驳段落连续排印 | 同上 |
+| 80 | 541 | 称重论证接续、第一力学法则的章内位置 | 同上 |
+| 84 | 545 | `actio mutua / reactio`、相对空间与运动份额推论；页末有跨页断句 | 同上 |
+| 86 | 547 | 主证明收尾和**整段脚注的排版归属**；脚注独立成段并占本页大部分 | 同上 |
+
+可用PDF原始路径：https://upload.wikimedia.org/wikipedia/commons/6/6c/Immanuel_Kant%27s_gesammelte_Schriften._Band_4_-_Metaphysische_Anfangsgr%C3%BCnde_der_Naturwissenschaft.pdf （可在PDF浏览器选择0基页序75、79、80、84、86）。
+**特别重要**：这是`1903学院版印刷本扫描`，而非`1786初版原印本扫描`；其实际视觉检查提高了对 AA 行号、脚注及图文位置的信心，但**不能**升级为 `MFNS1786_ORIGINAL_PRINT_VISUAL`，更不能自行推出“版别无差异”。
+
+### F2. 1786 年东京经济大学藏本：独立于Google Books的数字化候选
+
+- [东京经济大学机构知识库，馆藏条目11150/1460](https://repository.tku.ac.jp/dspace/handle/11150/1460) 公共搜索索引列出：Immanuel Kant，Riga / J. F. Hartknoch，**1786**，xxiv + 158p；文件 `00700000.pdf`，17.02 MB。
+- 本轮对条目页面的直接访问返回 HTTP 502；从已知 DSpace 文件命名格式尝试定位数字文件也未获得可读取的目标页。文件路径不能当作真实已成功下载的永久链接；仅保留机构的 canonical handle 与文件名称。
+- 登记 `1786_INSTITUTIONAL_DIGITAL_RECORD / PDF_LISTED / PAGE_UNVERIFIED / ACCESS_502`，将其置于原印取证优先队列第1位（不绕过访问控制、不声称已取得内容）。
+- 可行后续：网页/馆藏恢复后先开原PDF书名页和版权页，确认具体册本；再定位原印《力学》相关页、页序，建立 `AA IV page:line ↔ physical page ↔ PDF page`，最后核对540、545、547、549关键句及脚注。
+
+### F3. 1909 年 Otto Buek 校订本的版本差异预警
+
+来源：[Otto Buek, *Immanuel Kants kleinere Schriften zur Naturphilosophie*, 1909, “Verzeichnis der Texte”](https://upload.wikimedia.org/wikipedia/commons/e/ed/Immanuel_Kants_kleinere_Schriften_zur_Naturphilosophie_%28IA_immanuelkantskle01buek%29.pdf)，电子PDF可检索文本中列：
+- 1786 Hartknoch：XXIV + 158页；
+- 1787 Hartknoch，标注第二版：XXIV + 158页；
+- 1800 Hartknoch，第三版：XXIV + 126页；
+- Buek认为主要文字差异很少，并**转述**学院版 Höfler 的观察：1787年同一版本另有排印形态/印次，标题装饰、字体可见差异；即使断词和行内排布高度相似，也不能仅凭封面年份假定具体印刷同一性。
+
+来源等级为 `HISTORICAL_EDITORIAL_TESTIMONY`，**并非本轮逐册重新校勘的1786/1787原印实物**。当前浏览器未成功获取该17MB PDF的截图，因此此处仅依据可读的文本段落，不标注 `VISUALLY_CHECKED`。 
+衍生严格要求：未来“初版页图验收”应核对**年份、装饰/字体、原印页码、关键句、脚注、示意图**，不能把不同册本统称“1786/1787同版”。Buek称差异“很少”只是其历史编辑判断，不能在未目视目标段落时宣称特定的540/545/547无异文。
+
+### F4. 非盲论证闸口的实际收紧（仍不作哲学PASS）
+
+- **540**：存在于印刷页上的回应，并不等于证明物质量可独立操作测定。要求把量的**定义—称量仪器—校准前提—应用场景**逐步列出，避免文字上“定义/应用”区分代替因果/量值非循环证明。
+- **545**：印刷页用 `kein Grund da ist`（没有理由将较大运动份额归给任一方）支持运动份额的对称分配；需要审查“理由对称性”是否足以推出运动量值对称，还是把目标定律作为前提。这不是断言失败，是真正需写出推理式的检查点。
+- **547**：脚注独立占据较多印刷篇幅，必须纳入报告审查；特别检验它对空间的 phoronomisch 视角与 Mechanik 中真实相互作用的区别，及是否引入可独立核证的新前提。
+- **版本/哲学双层隔离**：印刷校勘是否完成与证明是否成立是不同轴，任何一轴不能代替另一轴；并且**协调者来源审计**与**独立审稿人冻结判断**也不可替换。
+
+### F5. 更新后的验收状态
+
+| 门槛 | 本轮状态 |
+|---|---|
+| AA IV 537–551 数字逐页核读 | `DONE`（上轮） |
+| 1903 学院版 AA IV 536/540/541/545/547 印刷页图目视 | **`DONE_PARTIAL_VISUAL_CROSSCHECK`（本轮新增）** |
+| 1786 东京馆藏目录及文件名 | **`FOUND_ACCESS_BLOCKED_502`（本轮新增）** |
+| 1786 初版目标段落逐页原印影像 | `BLOCKED` |
+| 1787 多印次个体比对与关键段异文 | `NOT_STARTED` |
+| 真正未接触作者材料的独立审稿人的冻结报告 | `NOT_STARTED` |
+
+**下一轮按优先级：** (1) 恢复/另渠道读取东京藏本1786的真实页图；(2) 准备确定的 `AA ↔ 原印 ↔ 数字页序` 对照，尤其脚注；(3) 有真实独立审稿人时，完成既定的第一阶段报告，先冻结再作者侧对照。绝不把版别排查当成新的K编号成果；不动Draft PR和CI。
