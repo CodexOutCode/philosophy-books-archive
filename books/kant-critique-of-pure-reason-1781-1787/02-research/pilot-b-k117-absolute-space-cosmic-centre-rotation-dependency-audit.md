@@ -96,3 +96,7 @@ IV562:24–36：所谓绝对运动若完全不涉及其它物质，就只可能�
 - Stan preprint: https://philarchive.org/archive/STAASA-9v7
 
 **终态**：K117作者侧研究交付；IP_EQ_OPEN / STRICT_CIRCULARITY_NOT_PROVED / INDEPENDENT_REVIEW_PENDING。
+
+## K118回补K117｜全局质心与局部作用反作用的逻辑强度（2026-11-05）
+
+K118对AA IV562–563作进一步限定：全宇宙共同重心不发生绝对平动，只约束全系统内部作用不平衡量的总和；它不能单独推出每一对局部相互作用分别等量反向。三体模型中AB与AC两组作用分别不平衡、彼此抵消，整体COM仍无加速度。若将Kant归谬用于孤立双体系统，推论较强；若推广到实际多体宇宙，则需要两两可分离性、相互作用独立性或叠加原则。Newton Cor IV的多体推广明确假定两两作用分解，但其证明已预先使用Newton Law III，不能反向给Kant提供独立证明。另须区分Kant机械第三法则与AA IV548–549另提的动力学作用反作用等量法则。详见K118。

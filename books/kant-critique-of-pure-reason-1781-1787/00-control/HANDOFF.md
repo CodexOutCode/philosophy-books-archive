@@ -1514,3 +1514,15 @@ G5扩展系统动量/能量守恒到唯一全局时标=尚缺独立时间切片�
 **来源升级**：Massimi2022 Cambridge章节合法出版社PDF通过爱丁堡大学取得，关键段和结论实际阅读，正文第一页截图。Stan2015/16预印、Slowik2017可读PDF相关段，原站截图403未完成视觉页图；Friedman本轮只在这些论文中间接引用，2016 Asymmetry仅摘要。无1786 Hartknoch初版校勘、无真正独立审稿人。
 
 **K118 Polish+Extension**：首先核AA IV543→544–549→555–558→562–563的非循环顺序，随后对照Newton Principia Corollary IV/V、惯性系中COM静止或匀速、旋转/非惯性系中的动力效果，明确何种意义上是规约性框架、何种意义上是物理数量定律。继续Friedman原著及原印获取。Issue #73独立盲审第一阶段禁读K117/K118；PR #66 Draft不合并、不运行/启用/触发/创建Actions/CI。
+
+## 2026-11-05｜K118：Newton推论IV/V、Kant双重反作用法则与全局—局部缺口
+
+**作者侧主稿**：[K118研究报告](../02-research/pilot-b-k118-newton-corollaries-kant-reciprocity-and-global-com-audit.md)，来源KCPR-337–346，proof map §38。Newton Motte 1846 Laws II/III、Corollaries III–V已核；Kant AA IV543–551、562–563已核；Watkins1997全文、Stan2013全文、Massimi2023开放全文相关章节已读。
+
+**本轮最重要结论**：Newton Cor IV是Law III+II的后果，Cor V只含无旋转的匀速直线平移；二者不能独立证明Newton III或覆盖旋转。Kant的机械K3（运动传递等量）和动力学作用反作用等量法则（吸引/排斥、牵引/反牵引、压力/反压力）必须分开。IV563全宇宙COM归谬在孤立双体情形有力，但整体COM不动只约束全系统不平衡量之和；三体不平衡互相抵消的逻辑反模型表明，它不能单独推出每一对局部相互作用都等量，除非补充两两可分离性或叠加。
+
+**状态**：IP-EQ仍OPEN，严格形式循环未证。Kant动力学法则可能提供独立力对称路线，但Solicitation/瞬时加速度尚未证明等价于Newton II；斜碰撞、角动量、旋转惯性框架也未解决。Smith2013仅摘要，Watkins1998b/2019与Warren2010仍待全文。
+
+**K119 Polish+Extension**：精核AA IV548–551，尤其动力学等量法则如何由吸引/排斥和抵抗得到数值可比性；分析Kant是否有质量加权力—动量变化桥；研究Phoronomy向量合成、Dynamics接触排斥力是否能给出斜碰撞作用方向与角动量；继续检查两两可分离性和Stan的非惯性旋转批评。交付K119、KCPR来源、proof map、验收和K120 handoff。
+
+**盲审/工程边界**：Issue #73第一阶段独立审稿不得预读K118/K119作者侧材料；PR #66保持Open/Draft、不合并；不创建、启用、触发或运行Actions/CI。

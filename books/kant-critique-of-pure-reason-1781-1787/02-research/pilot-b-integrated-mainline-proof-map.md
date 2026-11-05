@@ -913,3 +913,19 @@ The relative relation alone leaves V free. Equal opposite mass-weighted motion r
 **文献增量**：Slowik2017 Huygens式质心关系论（未证康德直接读过Huygens），Stan2015/2016预印有关旋转非惯性框架的困难，Massimi2022爱丁堡公开出版社PDF本轮从摘要/预览升级为重点§§10.2–10.4实读且首页截图。Massimi与Friedman都承认理念规约性，分歧在是否视之为理想特权惯性系；Friedman本轮未直接读取全文。2016 Asymmetry仅出版商摘要。
 
 **状态**：AUTHOR_SIDE_K117_DELIVERED / PHENOM_III_BORROWS_MECH_III / COSMIC_COM_REDUCTIO_TEXT_PASS / COM_TO_FORCE_EQUALITY_BRIDGE_OPEN / IP_EQ_OPEN / STRICT_CIRCULARITY_UNPROVEN / INDEPENDENT_REVIEW_PENDING。K118应专注Newton Corollaries IV/V、COM匀速和旋转动力学的独立量值条件，不重复本轮思想发展概论。
+
+## 38. 2026-11-05｜K118：Newton Corollaries IV/V与Kant全局—局部证明缺口
+
+**主稿**：[K118原典与证明依赖审计](pilot-b-k118-newton-corollaries-kant-reciprocity-and-global-com-audit.md)，来源KCPR-337–346。
+
+**Newton依赖图**：Law III两两等大反向 + Law II力与运动量变化比例 → Corollary III总运动量守恒 → Corollary IV共同重心静止或匀速直线。Cor IV多体推广明确假设内部作用由两两作用组成。Corollary V只证明空间静止或匀速直线平移（明文排除圆周运动）时内部运动不变；不是旋转系等价定理。
+
+**Kant法则分层**：AA IV543第二机械法则“物质变化有外因”不等于Newton II；AA IV545–547机械第三法则是运动传递等量；AA IV548–549另有动力学作用反作用等量法则，涉及原初吸引/排斥、牵引/反牵引、压力/反压力。AA IV551的Solicitation/瞬时加速度提供局部概念桥，但尚未给出一般质量加权动量变化定律。
+
+**全局—局部缺口**：IV562–563全宇宙COM归谬在孤立双体系统中有较强成立可能；多体整体COM不动只约束所有内部不平衡量之和，不推出每一对单独等量。K118三体模型中AB、AC各自不平衡但合计抵消，COM仍无加速度。若Kant要从宇宙整体推回每对作用，须证明两两可分离性/独立性/叠加。Newton Cor IV的两两分解以Law III为前提，不可反向挪用。
+
+**旋转**：质心原点不决定旋转轴和非旋转惯性方向；Newton Cor V不含旋转；Stan指出Kant关系论旋转解释可能依赖非惯性旋转框架。此项仍OPEN。
+
+**文献**：Watkins1997全文；Stan2013全文；Massimi2023开放全文相关章节；SEP Fall 2023；Smith2013仅摘要。Watkins 1998b/2019、Warren2010仍待全文。  
+**状态**：NEWTON_COR_IV_DEPENDS_ON_LAW_III_AND_II / NEWTON_COR_V_GALILEAN_BOOST_ONLY / KANT_MECHANICAL_VS_DYNAMIC_REACTION_DISTINCT / GLOBAL_TO_LOCAL_GAP_IDENTIFIED / ISOLATED_TWO_BODY_REDUCTIO_CONDITIONALLY_STRONG / N_BODY_PAIRWISE_SEPARABILITY_OPEN / ROTATION_FRAME_PROBLEM_OPEN / IP_EQ_OPEN / STRICT_CIRCULARITY_NOT_PROVED / INDEPENDENT_REVIEW_PENDING。  
+**K119**：深读AA IV548–551动力学等量法则与Newton II桥；研究斜碰撞、力的作用线、角动量及全局—局部可分离性，不重复K118。

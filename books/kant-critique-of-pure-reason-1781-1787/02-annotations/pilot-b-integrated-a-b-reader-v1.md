@@ -323,3 +323,7 @@ B291–292进一步要求外部直观：物质直观展示持存，空间运动�
 ## 2026-11-05｜K117：绝对空间理念与宇宙共同重心
 
 [阅读K117专项原典研究](../02-research/pilot-b-k117-absolute-space-cosmic-centre-rotation-dependency-audit.md)。1768AAII378/381–383为独立绝对空间实在性尝试，1770AAII402–403改作纯直观/主观理想形式，1786AAIV481–482/559–560则规定绝对空间为统一相对运动经验的理性理念而不是物体。IV555–558分别讨论直线相对运动表象、真实旋转动力效果、必然的等量反向运动；第三现象学命题显式借用第三机械法则。IV562–563从可能的全宇宙质心运动归谬支持相互抗衡，但原文还承认全球转动概念可能性，COM动力学等值桥未独立建立。Massimi2022出版社全文关键节本轮升级实读；Slowik2017和Stan2015/2016提供不同物理解释，Friedman本轮未直接读完整原著。IP-EQ仍OPEN，Issue #73独审第一阶段禁读，PR #66 Draft、禁Actions/CI。
+
+## 2026-11-05｜K118：Newton质心推论与Kant作用反作用法则
+
+[阅读K118专项研究](../02-research/pilot-b-k118-newton-corollaries-kant-reciprocity-and-global-com-audit.md)。Newton Law III+II推出Corollary III总运动量守恒，再推出Cor IV质心静止或匀速直线；Cor V只保证静止/匀速直线平移下内部运动不变，明确不包括旋转。Kant第二机械法则（物质变化有外因）不等于Newton II；机械第三法则（运动传递等量）与AA IV548–549动力学作用反作用等量法则必须分开。IV563全宇宙共同重心归谬在孤立双体情形有力，但三体不平衡相互抵消模型说明整体COM不动不能单独推出每对相互作用都等量；需要两两可分离性。质心原点不决定旋转轴，Newton Cor V不含旋转。Watkins1997、Stan2013全文及Massimi2023开放全文相关节已读；IP-EQ仍OPEN，Issue #73独立盲审第一阶段禁读，PR #66 Draft、禁Actions/CI。

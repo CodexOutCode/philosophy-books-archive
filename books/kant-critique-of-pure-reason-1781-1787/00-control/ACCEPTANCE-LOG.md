@@ -1357,3 +1357,11 @@ G5扩展系统动量/能量守恒到唯一全局时标=尚缺独立时间切片�
 **正文证据**：IV558明文借用第三机械律；IV563以全世界质心归谬论证物质相互抗衡，且容许全球旋转在概念上可设想。将其转成独立Newtonian数量守恒需要额外质量、动力方程、孤立系统与惯性系前提。严格逻辑循环未证，IP-EQ继续OPEN。
 
 **文献**：Massimi2022出版社PDF本轮真正取得、重点正文阅读且首页截图通过；Stan预印PDF与Slowik2017PDF正文相关段读取，截图403不可验；Friedman新全文未取得，2016空间不对称解释仅摘要。只算作者侧审查，不计Issue #73独立盲审通过；PR #66 Draft未合并；未运行/创建/触发/启用Actions/CI。
+
+## 2026-11-05｜K118：Newton推论与Kant全局—局部作用反作用证明
+
+交付K118研究稿、KCPR-337–346来源登记、proof map §38、集成读本导航、K118 TODO核销/K119 TODO建立及HANDOFF。直接核Newton Motte 1846 Law II/III、Corollary III–V（Wikisource验证转录），Kant AA IV543–551/562–563学院版数字德文转录；Watkins1997、Stan2013全文，Massimi2023开放全文相关章节及SEP Fall 2023相关节。
+
+**关键验收**：Newton Cor IV依赖Law III+II；Cor V只涵盖无旋转的匀速直线平移。Kant机械K3与动力学等量作用反作用不同。Kant IV563全宇宙质心归谬在孤立双体系统有力，但多体整体COM约束不推出每对局部等量；三体相互作用不平衡抵消模型成立。两两可分离性仍需证明。质心不动不决定旋转；Newton Cor V不覆盖旋转系。
+
+**状态**：AUTHOR_SIDE_K118_DELIVERED / GLOBAL_TO_LOCAL_GAP_IDENTIFIED / KANT_DYNAMIC_LAW_SEPARATED / IP_EQ_OPEN / STRICT_CIRCULARITY_NOT_PROVED / INDEPENDENT_REVIEW_PENDING。Smith2013仅摘要；Watkins1998b/2019、Warren2010全文仍待取得。PR #66 Draft未合并；未创建/启用/触发/运行Actions/CI。
