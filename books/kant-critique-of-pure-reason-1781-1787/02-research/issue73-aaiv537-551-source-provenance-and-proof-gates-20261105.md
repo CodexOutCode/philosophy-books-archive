@@ -350,3 +350,92 @@ F_B = -∂V/∂x_B = - V'(r)
 3. 对照IV514与IV518，区分“吸引能力随物质量变化”“共同相互作用强度”“质量加权运动份额”三种比例命题。只有真正找到独立的量值公理/原典证明，才能考虑升级。
 4. 独立审稿仍为唯一证明最终验收入口：调度者研究留在此分支，第一阶段只给隔离审稿题面，先提交冻结意见，再开放对照。
 5. 未取得1786原印目标图像仍为`BLOCKED`。保留PR #66 Draft，不创建或运行Actions/CI，不改PR #62冻结材料，不污染Issue #65。
+
+
+## J. 2026-11-06｜AA IV546 数学力学导入：定理依赖、非弹性范例及斜向适用域
+
+**身份：** `NONBLIND_COORDINATOR_MATH_MECHANICS_AUDIT`；延续H/I节，不作为Issue #73第一阶段独立审稿意见，也不对独立审稿人公开。本节不给出“康德第三定律已证伪/通过”的超范围裁决；不自动开启K127。
+
+### J1. 本轮确实核读的原典与文本句锚
+
+- 康德[AA IV545:23–36](https://korpora.org/kant/aa04/545.html)：从两物体相对接近及“无理由多给任何一方运动份额”，转入质量反比的速度份额。
+- 康德[AA IV546:8–16、19–32](https://korpora.org/kant/aa04/546.html)：将AB分为Ac/Bc，相对运动量反向等同，构造碰撞后两物体以相同速度 `Bd=Bc` 相对观察空间运动；**该计算场景是正面、非弹性共同运动范例**（参看Stan下列完整论文相关段）。
+- 康德[AA IV546:32–37](https://korpora.org/kant/aa04/546.html)：`wie die mathematische Mechanik lehrt` 一句的直接作用，是宣称该法则不因**从撞击静止物体改为撞击同样在运动的物体**而变化，随后又宣称牵引与碰撞仅方向有别；并没有独立列出被引用数学定理的假设和证明。
+- 康德[AA IV547:1–5及脚注](https://korpora.org/kant/aa04/547.html)：推广为所有运动传递中作用与反作用等量；脚注仍要独立审查力值等同输入。
+- **证据等级：** `AA_DIGITAL_TRANSCRIPTION_LINE_CHECK`；此前1903学院版相关印刷页图核读可用于排印对照，但不是1786初版页图。
+
+### J2. 比对牛顿：直接输入第三定律的数学碰撞推论不能用来独立证明第三定律
+
+- [Newton, *Principia*, Laws of Motion, Corollary III (1846英译扫描的校对转录，第86页)](https://en.wikisource.org/wiki/Page:Newton%27s_Principia_(1846).djvu/92)明确以 `Law III` 的等量反作用及 `Law II` 的运动量变化，推出系统内部作用不改变方向性总运动量；**依赖顺序 III+II → conservation of momentum**。
+- [Corollary IV，第87页](https://en.wikisource.org/wiki/Page:Newton%27s_Principia_(1846).djvu/93)陈述无外力时系统质心静止或匀速；在牛顿的这套推论链中属于已使用作用反作用关系后的结果。
+- 因而，若AA IV546的“数学力学”**恰好**引用这一牛顿式推论，再反向将它用作第三定律的独立证明，则在依赖次序上循环；但康德并**未命名牛顿的推论III/IV**，所以不能推断他必定引用它。状态 `NEWTONIAN_IMPORT_CONDITIONAL_CIRCULARITY`，不是历史来源的确定识别。
+
+### J3. 比对惠更斯：历史上存在其他碰撞推导，不能把“一切数学力学”判成同一个循环
+
+- George E. Smith (2006) 的公开历史分析：[Physics Today, *The vis viva dispute: A controversy at the dawn of dynamics*](https://physicstoday.aip.org/features/the-vis-viva-dispute-a-controversy-at-the-dawn-of-dynamics) §Huygens gets it right，记载 Huygens 1669 的正面硬球碰撞结果包括方向性总动量守恒、`Σmv²`恒定、质心匀速；1703年死后发表的详尽证明依据相对运动原则、具体碰撞假设及 Torricelli 原理。
+- Huygens历史论证发生于牛顿《原理》1687出版之前，不会通过“援引牛顿第三定律”取得结论；但它有自己的非平凡动力学与碰撞假设，不能简化为“纯几何相对性→力值相等”。
+- **尚未取得/逐页核读1669或1703原印原文**；此处为 `SECONDARY_HISTORICAL_RECONSTRUCTION`，不能假装已读Huygens原文。状态 `HUYGENSIAN_ALTERNATIVE_PREMISES_KNOWN / DIRECT_KANT_ATTRIBUTION_UNVERIFIED`。
+
+### J4. 关键突破：Stan 2013 的**可访问完整论文**，实际定向阅读第498–503页，目视501–503印刷页图
+
+来源：[Marius Stan, *Kant's third law of mechanics: The long shadow of Leibniz*, *Studies in History and Philosophy of Science* 44 (2013), 493–504](https://pgrim.org/philosophersannual/2014nominations/stankant.pdf)。本轮获得该12页**全文PDF**；实际查读与本Issue相关的第498–503页（尤其500–503）；已目视PDF **0基页序8、9、10＝印刷501、502、503**。这**升级**先前I4节“只有摘要”的当时状态：当时的访问记录历史上仍真实，但截至本节已可对所读范围标记 `STAN_2013_FULLTEXT_ACCESS / TARGETED_PAGES_READ / PRINT_PAGES_501_503_VISUAL`；不宣称2013全文所有页都逐句通读。
+
+**Stan的解释（应当作为竞争性二手学术结论，不是我们独立发现的原典事实）：**
+1. **方法分两层：** 第502页区分先论证互反作用的推理（inference）和以**正面非弹性碰撞**为例的几何构造（construction）；后者用于描述两物体由相对速度出发、在质心系中对称，并获得碰撞后速度。
+2. **历史来源：** 第499–503页追溯 Leibniz → Jakob Hermann → Christian Wolff → Kant 1758与1786。认为康德“等量作用”带有莱布尼茨式`moving force`色彩，与Newton`impressed force`与第二定律构成的力学法则不是不加区分地同义。
+3. **作用/反作用的量值不明：** 第501–502页指出 `Wirkung`、`Handlung`、`Gegenwirkung` 指向的可能是初态动量、变化量或运动力；在特例中若干量值恰好一致，可能掩盖一般场景中不相同。
+4. **推广问题：** 第502–503页指出从正面非弹性撞击到牵引、斜向撞击甚至旋转/轨道运动，存在方向、受力线、运动分量和角动量的独立证明负担；正面一维模型不能一举替代。
+5. **边界：** Stan的核心解释具有充分文献锚点，但仍是**可争论的历史哲学重构**；不能把他的评价直接写成我们的第一阶段独立审稿人判决，亦不能据此宣布康德全部哲学基础失败。
+
+### J5. 数学拆解：三类陈述必须分开
+
+**情景：** 一维正面撞击，`m_A=1, m_B=3`，碰前 `u_A=4,u_B=0`。
+
+1. **纯运动学质心系分解**（不谈碰撞动力）：
+```text
+U_CM=(m_A*u_A+m_B*u_B)/(m_A+m_B)=1.
+u_A-U_CM=3,   u_B-U_CM=-1.
+m_A*(u_A-U_CM)=3,   m_B*(u_B-U_CM)=-3.
+```
+此为**质量加权坐标选择的恒等式**；若把`U_CM`当作特权力学参考系，就需要进一步证明为什么动力学会选择它。不能因为能选出该系，便认定第三法则已经成立。
+
+2. **正面完全非弹性共同速度**（特定碰撞规律）：
+```text
+若碰后共同速度w=1:
+Δp_A = 1*(1-4)=-3
+Δp_B = 3*(1-0)=+3   => Δp_A+Δp_B=0
+
+若只假设碰后共同速度而取w=2:
+Δp_A=-2; Δp_B=+6  => Δp_A+Δp_B=4.
+```
+`w=2`是一个形式独立性测试：它**违反额外的闭合二体总动量守恒原则**，所以不能用来推翻同时包含该原则的理论；它仅说明“共同运动”一条**并不足以决定w或等量冲量**。若求`w=U_CM`，需动量守恒或其他具有独立论证的等效动力原则。
+
+3. **完全弹性正面撞击**（不同碰撞规律）：
+```text
+以动量守恒+弹性回复速度（e=1）为已给前提：
+u'_A=-2, u'_B=2; Δp_A=-6, Δp_B=+6.
+```
+两个物体碰后速度**不相同**但冲量变化仍等量反向；因此AA IV546构造的碰后共同速度不能自动涵盖弹性碰撞。该计算**显式使用动量守恒**，只是比较不同碰撞模型，并非独立证明动量守恒。
+
+一般恢复系数`0≤e≤1`下，在额外假定动量守恒时：
+```text
+u'_A=(m_A-e*m_B)/(m_A+m_B) * u
+u'_B=(1+e)*m_A/(m_A+m_B) * u
+Δp_A=-(1+e)*m_A*m_B/(m_A+m_B)*u
+Δp_B=+(1+e)*m_A*m_B/(m_A+m_B)*u
+```
+以上数值与符号公式已做本轮简单静态数值核查；只作为**前提透明化的现代对照**，而非1687/1786原始数学表述。
+
+### J6. 非盲审计的有界判断与下一轮行动
+
+| 检查口 | 截至本轮状态 | 下一步实证任务 |
+|---|---|---|
+| `MATH-01`：546引入具体用途 | `DONE`：静止目标→运动目标、撞击→牵引的推广声明 | 明确某个具体历史碰撞命题，而非笼统“数学力学” |
+| `MATH-02`：牛顿路径 | `CONDITIONALLY_DEPENDS_ON_LAW_III` | 勿把它当作无条件的康德史料 |
+| `MATH-03`：惠更斯路径 | `HISTORICAL_ALTERNATIVE_RECONSTRUCTED_SECONDARY` | 找1669/1703原典验证所需假设与适用范围 |
+| `MATH-04`：Stan 2013全文 | `TARGETED_FULLTEXT_READ`（498–503；目视501–503） | 与Friedman/Watkins提出对照，避免只读一种解释 |
+| `MATH-05`：非弹性→弹性/斜向/吸引 | `OPEN_EXTENSIONS` | 按不同情形分别列动量、冲量、能量/恢复系数、方向、角动量的附加条件 |
+| `MATH-06`：1786目标页图 | `BLOCKED` | 延续1786馆藏获取；勿借用1903替代 |
+| `MATH-07`：独立审稿 | `NOT_STARTED` | 未接触本材料的审稿人先仅凭许可原典冻结判断 |
+
+**交接优先级：** 后续先选一篇持不同立场的Watkins/Friedman全文实核，与Stan的“非弹性范例—规则推广”逐项争论；其次寻找 Huygens 原典和更广范围碰撞规则。不要机械添加K编号；不碰独立盲审分支、PR #62冻结报告和Issue #65范围；PR #66维持Draft，不启用、触发或运行任何GitHub Actions/CI。
