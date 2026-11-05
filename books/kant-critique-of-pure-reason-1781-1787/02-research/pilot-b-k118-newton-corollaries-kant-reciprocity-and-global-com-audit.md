@@ -260,3 +260,9 @@ Stan 2015/2016批评Kant为说明旋转实际上借用了Huygens式旋转参考�
   https://www.academia.edu/9995522/Absolute_Space_and_the_Riddle_of_Rotation_Kants_Response_to_Newton
 
 **K118终态：** AUTHOR_SIDE_NEWTON_KANT_DEPENDENCY_AUDIT_DELIVERED / GLOBAL_TO_LOCAL_GAP_IDENTIFIED / KANT_DYNAMIC_LAW_SEPARATED / IP_EQ_OPEN / STRICT_CIRCULARITY_NOT_PROVED / INDEPENDENT_REVIEW_PENDING.
+
+
+
+## K119术语精化｜Corollary IV的两两聚合不等于强两体独立性
+
+K118 §1.2/§1.4中“Newton多体推广假定两两分解”应作严格限定：Corollary IV的证明以双体相互作用为基本步骤，再将其聚合到多体系统；Law III提供两两反向作用，Corollaries I–II提供力的合成结构。但这不等于Newton已在Corollary IV中证明每一对力只依赖该两体、完全不受第三体影响。应区分（1）两两反对称，（2）总力按两两贡献可加，（3）每一对作用独立于第三体。K119 §5用平移不变三体势说明全局质心守恒与强两体独立性可以分离。此项是K118表述精化，不撤回其全局—局部推论缺口。
