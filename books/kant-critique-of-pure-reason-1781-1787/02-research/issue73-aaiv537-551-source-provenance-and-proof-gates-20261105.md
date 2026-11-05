@@ -138,3 +138,71 @@ Wikimedia Commons 公共领域扫描 [Immanuel Kant's gesammelte Schriften, Band
 | 真正未接触作者材料的独立审稿人的冻结报告 | `NOT_STARTED` |
 
 **下一轮按优先级：** (1) 恢复/另渠道读取东京藏本1786的真实页图；(2) 准备确定的 `AA ↔ 原印 ↔ 数字页序` 对照，尤其脚注；(3) 有真实独立审稿人时，完成既定的第一阶段报告，先冻结再作者侧对照。绝不把版别排查当成新的K编号成果；不动Draft PR和CI。
+
+
+## G. 2026-11-05 续查｜1786初版访问复测、1787见证本与非盲形式反模型
+
+阶段标签：`NONBLIND_COORDINATOR_EXTENDED_AUDIT / NOT_BLIND_REVIEW`。本节不能发给第一阶段独立审稿者；只能在其独立报告冻结后对照。本轮**不增K编号**。
+
+### G1. 1786初版取得情况与可复现障碍
+
+| 入口 | 本轮重测及分级 | 不可偷换的结论 |
+|---|---|---|
+| 东京经济大学，https://repository.tku.ac.jp/dspace/handle/11150/1460 | 搜索引擎保留书目：1786 Riga/Hartknoch、xxiv+158页、`00700000.pdf`、17.02MB；打开handle得到HTTP502。状态 `HOLDING_AND_FILE_INDEXED / CONTENT_INACCESSIBLE_502` | PDF名称不等于已获得图像或可验证具体页码 |
+| Google Books，https://books.google.ch/books?id=MnmcfItBLeMC | 1786 Vollansicht条目已实际打开；点击 `Nur Text` 和 `PDF` 均403；点击EPUB遇到验证码页面。状态 `CATALOG_FULLVIEW / DOWNLOAD_403_OR_CAPTCHA` | 不绕过验证码，不声称读到目标内页 |
+| Google Books，https://books.google.ch/books?id=JbUBCWf9elwC | 1786馆藏书目；页内“其他版本”指向上一条目；本身的PDF也403。状态 `1786_RECORD_ONLY` | “全文”标签不是经本轮已读取 |
+| BnF，https://catalogue.bnf.fr/ark:/12148/cb32636163x | 1786独立馆藏书目，印地Riga，XXIV+158页，未有本轮可读数字目标页。状态 `PHYSICAL_HOLDING_ONLY` | 不能代替原印数字校勘 |
+| Dominic Winter Auction Lot 361，https://www.dominicwinter.co.uk/Auction/Lot/361-kant-immanuel-metaphysische-anfangsgrunde-der-naturwissenschaft-1786-1st-edition/?lot=397226&sd=1 | 2023年拍卖记录确实列出一册1786 first edition，附有标题页局部图、书目参考 Warda 103 / Adickes 64。状态 `1786_TITLE_PAGE_PHOTO_CANDIDATE` | 照片不能证明内页异文、插图或脚注；拍卖条目亦不代表现可借阅 |
+
+本轮未取得**任何新的1786正文原印页**，保留 `MFNS1786_ORIGINAL_PRINT_TARGET_PAGES=BLOCKED`。不要把馆藏截图、商品图片、OCR、后印本、历史校订本充当1786正文已校勘。
+
+### G2. 替代见证本：1787版本可公开访问，但需处理图像质量
+
+Wikimedia Commons 公共领域馆藏索引提供独立1787版本：
+- https://commons.wikimedia.org/wiki/File:Metaphysische_Anfangsgr%C3%BCnde_der_Naturwissenschaft_(IA_b28738615).pdf
+- 记录为1787 Riga/Hartknoch，Wellcome Library / Medical Heritage Library相关藏本，约12.62MB，190页；说明指出**包括29/43/47/53/61/63/65/69/71/75/77/79/81/83/89/91/93/95/97/105/107/109/111/113/121/123/125/127/129/139/141等原书页的书脊侧文字被裁切**。
+- 另一1787版本：巴伐利亚州立图书馆 `10043572bsb`（约117MB，191页）: https://commons.wikimedia.org/wiki/File:Metaphysische_Anfangsgr%C3%BCnde_der_Naturwissenschaft_(IA_10043572bsb).pdf 。目录版别为1787，不能写成1786。
+- 本轮已经确认上述可公开检索的**文件级元数据**；尝试经文本浏览器取得Wellcome整册PDF时遇大小限制（非书本权限结论）。由于**本轮未逐页目视1787目标正文**，仍定级 `1787_METADATA_AND_FILE_ENTRY_CONFIRMED / TARGET_PAGE_VISUAL_PENDING`，不可虚报页码映射完成。
+
+**使用优先级**：如要以1787为校勘辅助见证本，先确认标题页和实物书页码，再借较清晰藏本核对在Wellcome扫描中出现装订遮挡的目标页，不得用未确认的数字PDF索引号代替原书印刷页码。
+
+### G3. 新的形式独立性压力测试：相对运动不自动选定零总动量的参考系
+
+此次重看1903学院版排印版的 AA IV 540与545页（公开PDF：https://upload.wikimedia.org/wikipedia/commons/6/6c/Immanuel_Kant%27s_gesammelte_Schriften._Band_4_-_Metaphysische_Anfangsgr%C3%BCnde_der_Naturwissenschaft.pdf ；PDF零基页79和84）。545页讨论 `actio mutua` / `reactio`，并使用 `kein Grund da ist`（无理由偏向任一份额）的对称式表达。这一论述应被视作明确**待检查的逻辑跃迁点**，而不是一条现成证成。
+
+下面是非盲协调者构造的**有限反模型测试**，仅用于检测“纯粹相对速度充分推出反向等量动量”的解释，不是对康德全套动力学前提的已成功反驳，也不是独立审稿人的发现。
+
+设同一直线上的两物体质量分别为 `m_A = 1`、`m_B = 3`，原来某坐标系速度为 `v_A = 4`、`v_B = 0`（仅作无量纲的逻辑赋值）。取任何匀速参考系的坐标速度：
+```text
+v'_A = v_A - U
+v'_B = v_B - U
+
+v'_A - v'_B = v_A - v_B = 4  [相对速度不随U改变]
+
+p'_A + p'_B = m_A(v_A-U)+m_B(v_B-U) = 4 - 4U
+
+U=0  => (v'_A,v'_B)=(4,0),    (p'_A,p'_B)=(4,0)
+U=1  => (v'_A,v'_B)=(3,-1),   (p'_A,p'_B)=(3,-3)   [合动量0]
+U=3  => (v'_A,v'_B)=(1,-3),   (p'_A,p'_B)=(1,-9)
+```
+
+这些情形对**同一相对速度**有完全相同的描述，而各物体在坐标系中的总动量不同；若希望 `p'_A + p'_B=0`，须另选择
+```text
+U_COM = (m_A*v_A + m_B*v_B)/(m_A + m_B).
+```
+
+因此，**仅凭相对运动关系**，不能唯一选定满足等量反向动量的参考系；必须找出质量权重和特定参考系选择的额外依据。
+
+**此反模型的严格边界：**
+1. 它并未反驳牛顿第三定律，也未反驳任何由实际相互作用独立推出的**冲量增量等量反向**：`Δp_A + Δp_B = 0` 在固定质量下对伽利略匀速平移变换是协变/不变的。
+2. 若康德的论证使用了特殊的空间构造、实体互相作用原则、称量前提或动力条件，那么上述仅凭运动学的模型可能不足以反驳**完整版**证明；应要求逐条列出并核验那些前提的独立性。
+3. 区分 `p_A+p_B=0`（总动量在特定系为零）与 `Δp_A+Δp_B=0`（两体相互作用导致的总动量变化为零）；两者不能凭同一个“相对性”词汇互换。
+4. 质量必须独立测定；如 `m_A:m_B` 的测量需依赖等量反作用，反而把待证法则偷带回证明，应单独回到 AA IV540–541核查。
+5. “绝对空间”的康德含义与现代伽利略参考系不应直接等同；本模型是**依赖关系测试/有限解释反例**，不是无条件反驳历史文本。
+
+### G4. 下一步的最小高收益取证
+
+- 第一优先：取得1786正文图像（东京机构仓储恢复或经馆藏合法请求；Google验证码不绕过），核对 AA IV540/545/547/549 所对应的原书印刷页，并保存实物页码、PDF索引、原文短句、图像/脚注与馆藏签名。
+- 第二优先：利用1787年两个独立藏本 **先完成标题页、原书页码与目标页可读性验收**；逐页实物目视后才能新增 `1787_PRINT_VISUAL`，不能直接推定与1786无异。
+- 第三优先：Issue #73 实际独立审稿人依既有盲审题面形成冻结报告，再把本节有限数学反模型与作者侧K100–K126逐项对照，独立报告不可回写。
+- 维持：`REVIEWER_NOT_ASSIGNED / REVIEW_NOT_STARTED`；PR #66 Draft；K127暂停；Actions/CI零执行。
