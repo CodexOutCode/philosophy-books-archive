@@ -1,3 +1,29 @@
+# 罗素《西方哲学史》最新交接｜R02-Z完成，下一轮进入文本史与独审门槛（2026-11-06）
+
+仓库 `Urizums/edit-Philosophy-book-adaptation`；分支 `research/russell-r00-r03-migration`；[Draft PR #41](https://github.com/Urizums/edit-Philosophy-book-adaptation/pull/41)；目录 `books/russell-history-of-western-philosophy/`。**禁止任何 GitHub Actions/CI**：不创建、启用、触发、运行；不Ready、不合并、不force push；不改根README、其他书。
+
+## 本轮已提交的实质进度
+
+已对截图R02-Y核对，旧R02D-C06“议事会自己立法确定其权力”及R02C-C05“XII只见二手”两项**都已在此前远端提交7874942实际修正**，无需反复修同一问题。R02-Y27卡仍0 verified。
+
+**R02-Z新问题**：Russell对《理想国》V460c与461c“秘密处理、不得养育、堕胎/杀婴”的强叙事，是否遗漏柏拉图自己《蒂迈欧篇》19a“秘密转送较差卫士子女、成长后重审调升”的明确非致死路径？本轮新增希腊文原典S325及Desmond Lee译注S326的真实限定阅读；修订原卡 `02-annotations/R02-plato-claims.json` 的 **R02-C05**（原典、推理界限、来源ID）并保留provisional。新增研究正文、四分群矩阵、访问日志及机读定向复核；见：
+
+- [原典论证](../02-annotations/R02-z-republic-timaeus-infant-disposition.md)
+- [人群与译词矩阵](../03-comparisons/R02Z-INFANT-DISPOSITION-WITNESS-MATRIX.md)
+- [实际来源范围](../05-audit/R02Z-ACCESS-LOG.md)
+- [机器审计](../05-audit/R02Z-TARGETED-REVIEW.json)
+- [唯一状态表](TODO.md)
+
+核心结论：仅针对“较差卫士的子女”，`Timaeus 19a`已提供存活转送/之后晋升的作者内证；**《理想国》V460c另外提及残障者，V461c另讲超龄出生不予养育，Timaeus摘要未替它们给出逐项去向**。故不能从局部反例推断柏拉图没有过度干预或残酷法条，也不能把所有出生类别直接等同“已明确命令杀害”。Desmond Lee的竞争解释不是古代原稿或整个学界共识。
+
+## 实际状态与下一轮优先事项
+
+来源定位卡从324到**326**；R01仍202张provisional；R02仍**27张provisional / 0 verified**（原7+B8+C6+D6）；R03仍10张、R04仍8张。R05–R07沿旧TODO进展，未在本轮变动。历史R02Y完整27卡门禁保持原样，不静默覆写审计快照。所有研究仍未完成Russell1945/46实体原版页、古典希腊抄本校记、独立项目审稿，不计PR合并。
+
+**下一轮真正值得做**：①获取1945美版《Plato's Utopia》指定印页实体图，精确区分Russell引号内容是翻译引文还是自己的推断，并对1946英版核差异；②《理想国》V460c和461c具有校记的希腊版本（不是重复复制电子Burnet）；③获得真正合法可读的现代古希腊残障/弃养史论文正文，判断子群B/C命题强度；④分配不读作者评判的独立哲学审稿角色。若一手材料受访问限制，转R03康德或R07早期书评新完整正文，不无限堆馆藏清单。不能为凑卡数制造独立来源。
+
+## 历史交接存档（2026-10-31 R02-B；下文不代表当前状态）
+
 # 罗素《西方哲学史》R02-B续接：柏拉图真知统治/法治次优航程两晚期对话的原语证据（2026-10-31）
 
 repo `Urizums/edit-Philosophy-book-adaptation` branch `research/russell-r00-r03-migration` root `books/russell-history-of-western-philosophy/` [Draft PR #41](https://github.com/Urizums/edit-Philosophy-book-adaptation/pull/41)。用户明确禁**任何Actions/CI**（额度尽），不创建不运行不触发不启用；不改根README、其他书、PR37，PR41不Ready/merge、不force push。
