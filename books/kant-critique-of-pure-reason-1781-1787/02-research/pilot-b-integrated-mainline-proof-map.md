@@ -1041,3 +1041,40 @@ AA IV548 Note 2明确区分机械法则（A、B分享运动，等量反向运动
 
 **K123 handoff：** 只审AA XI246–247 Hellwag信、AA II134与CPR B293的空间根据，判断空间互惠/均衡几何是否足以约束真实动力学等量；不重复K122质心速度分配数学模型。
 
+
+
+## 43. 2026-11-05｜K123：空间的均衡性质与动力学等量
+
+**主稿：** [K123｜空间的“均衡性质”是否足以证明动力学等量？](pilot-b-k123-space-equitability-and-dynamical-equality-audit.md)，来源KCPR-372–378。
+
+### 43.1 文本层级必须分开
+- CPR B256–258第三类比：共存实体必须处于相互作用/共同体关系。
+- CPR B293 / AA III201一般注释：空间包含先验形式外部关系，作为现实作用与反作用及共同体关系的可能条件；该段没有明说量值相等。
+- 1791致Hellwag信AA XI246–247：康德进一步断言空间中主动作用力关系必然相互、相反且始终相等，并称空间性质是这些定律的唯一充分根据。
+
+### 43.2 Hellwag往返信
+Hellwag AA XI241–243提出连续、均匀、贯穿空间和可动物体的真实媒介，以解释自由运动、机械抵抗和等量作用反作用。康德AA XI246–247拒绝另设积极的特殊反作用原因，改以空间关系的互惠、相反、相等作为根据。该信中的“第二定律”指往返信中讨论的第二项定律（作用反作用），对应MAN的第三机械定律，不是Newton第二运动定律。
+
+康德的线段例子直接展示A—B关系可以反向描述，但没有给出线段数目到力值测度的独立规则。信中“始终相等”是强前提，不是从单纯互惠关系自动推出的结论。
+
+### 43.3 1763思想前史
+AA II133–134从圆形、正多边形和中心—边界距离均等出发，把几何最大—最小关系与自然的节约法则联系，并列举碰撞法则中的必要均等（非弹性碰撞后的共同速度、弹性反弹、重心状态不变）。这处于物理神学/自然完善性脉络，支持几何均等思想的前史，但不是等量反向力的逐步证明。
+
+### 43.4 Prolegomena §38的限制
+AA IV321–322明确说纯粹空间均匀且不确定，不是自然法则的仓库；知性构造圆、圆锥、球体并规定对象统一性。空间是特定直观的基底与可能性条件，知性则是经验形式的一般秩序之来源。故不能把1791信的“空间唯一充分根据”简单读成纯空间单独生成所有具体自然法则。
+
+### 43.5 RL AA VI232–233
+法权论用物体在作用与反作用相等法则下自由运动的可能性，类比纯直观中构造相互强制关系。该段支持第三定律的形式可构造性与可能性展示，但不等于证明现实物质相互作用必然符合该模型。
+
+### 43.6 Messina两阶段解释
+Messina 2022先构造空间模型和等量运动形式规律，再诉诸空间“有效且均衡”的性质解释现实运动为何符合模型。其“efficient”不是物理因果效率：Messina明确称空间因果惰性，空间形式是非因果的实在根据（rationes essendi），不是物理媒介。该解释与Prolegomena §38可通过“纯空间”与“知性构造的特定空间模型”区分而调和。
+
+但Messina脚注50承认，第三定律案例中尚不清楚什么保证没有特殊附加原因使实际运动偏离模型。这是两阶段解释的未完成处。
+
+### 43.7 反模型与裁决
+空间几何关系可以完全互惠，而两方向作用强度仍设为2与1；空间关系本身并未被破坏。这说明互惠几何不自动蕴含量值相等。它不是对康德全部前提的经验反例，而是对“B256/B293单独蕴含等量力”这一推论的逻辑反模型。
+
+**裁决：** SPACE_AS_FORMAL_CONDITION_FOR_OUTER_COMMUNITY=SUPPORTED；THIRD_ANALOGY_ENTAILS_MUTUAL_INTERACTION=YES；B293_ENTAILS_QUANTITATIVE_EQUALITY=NOT_TEXTUALLY_ESTABLISHED；AA_XI_ASSERTS_EQUALITY_AS_SPACE_PROPERTY=YES；LINE_MODEL_PROVES_EQUAL_FORCE_MAGNITUDE=NO；AA_II134_GEOMETRIC_EQUALITY_GENEALOGY=PARTIAL/ANALOGICAL；PROLEGOMENA_38_PURE_SPACE_ALONE_CONTAINS_LAWS=NO；MESSINA_TWO_STAGE_ACCOUNT=STRONGEST_DEFENSE/SECOND_STAGE_OPEN；SPACE_IS_PHYSICAL_CAUSAL_MEDIUM=NO；SPECIAL_CAUSE_EXCLUSION=OPEN；STRICT_CIRCULARITY=NOT_PROVED；SPATIAL_RECIPROCITY_TO_DYNAMIC_EQUALITY=UNDERJUSTIFIED；IP-EQ=OPEN。
+
+**K124 handoff：** 追踪1758 AA II019–024相对运动与碰撞构造，如何经过1763几何均等、1786绝对空间构造，转变为1791空间形式根据及1797纯直观构造。另核验Prolegomena英文版法权—机械力类比注释在德文原版中的准确锚点。
+
