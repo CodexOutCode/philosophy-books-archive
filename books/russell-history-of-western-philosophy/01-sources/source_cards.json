@@ -2900,6 +2900,24 @@
       "read_scope": "Miguel Ángel Spinassi, 'En el recinto común dedicado a Apolo y Helios (Platón, Lg., 945 b-948 b)', Nova Tellus 39(2)(2021), 73–92. Official SciELO full Spanish HTML introduction, §§I–III and conclusions substantially and directly read, with footnotes and Greek quotations. Journal publisher PDF available as parsed text but web screenshot page0/11 failed unsupported PDF-type resolution; no image page verification. Scholarly argument links Helios/Apollo to Good/One and Plato Republic's philosophical governance, especially auditors euthynoi, age 50, law guardians; contrasts Athens historical auditors with Magnesia.",
       "supports": "Independent modern peer-reviewed scholarly interpretation of philosophical Good/One symbolic foundations for city auditors and Night Council, balancing overly weak merely conversational readings. Researcher reads whole main argument, not abstract-only.",
       "does_not_support": "No explicit ancient legal authorization for corporate Council to legislate, condemn criminals or overrule courts; symbolism and Academy reader address are contestable scholarly interpretation, not Greek statute. Athens auditors and Magnesia different; published peer review is not independent review of GitHub project; Greek ancient codex not visually checked."
+    },
+    {
+      "id": "S325",
+      "type": "Plato_Timaeus_18e_19a_Burnet_Greek_Bury1929_and_Horan_direct_text_read",
+      "url": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0059.tlg031.perseus-grc2:19/",
+      "access": "PRIMARY_EDITED_GREEK_BURNET_AND_BURY1929_HORAN_PARALLEL_DIGITAL_TEXT_DIRECT_LOCUS_READ_NO_ANCIENT_MANUSCRIPT",
+      "read_scope": "2026-11-06 R02-Z actually read Greek edited Timaeus 18e–19a and through 19b context (Perseus Burnet, plato.johnhboyer.com/Timaeus/book/1/), Bury 1929 English direct alongside same passage; read Horan modern translator official webpage https://www.platonicfoundation.org/translation/platos-timaeus/ at 18d–19b. Direct Greek line 19a says offspring of bad parents secretly distributed (λάθρᾳ διαδοτέον) into τὴν ἄλλην ... πόλιν and rulers watch them grow and bring back worthy children, swapping unworthy; Bury English says various other parts of State; Horan modern translation says another city. No facsimile or codex checked.",
+      "supports": "A cross-dialogue primary authored recapitulation: for the inferior guardians' children Timaeus 19a envisages a live reassignment and later upward and downward mobility, an affirmative limitation on inferring that all such children were killed under Republic V460c. Also independently restates secret arranged mating lottery.",
+      "does_not_support": "Does not determine fate of disabled newborns as separate class in Republic V460c, over-age births in V461c, or all extralegal births; Timaeus brief retrospective is not a verbatim restatement. Other city vs other part of city remains editorial/translation question. Not second independent ancient manuscript, Russell 1945 first printing, or modern external review."
+    },
+    {
+      "id": "S326",
+      "type": "Desmond_Lee_Penguin_Republic_translator_note_Promotion_Demotion_Infanticide_online_selection_read",
+      "url": "https://erenow.org/ancient/the-republic/8.php",
+      "access": "TRANSLATOR_EDITED_TEXT_ONLINE_CHAPTER_NOTE_DIRECTLY_READ_NO_PHYSICAL_EDITION_PAGES",
+      "read_scope": "2026-11-06 R02-Z read visible translated Republic V459e–461e and note titled 'Promotion, Demotion and Infanticide' on an online presentation of Desmond Lee's translation and commentary; this is selected chapter/note not full book. Exact Penguin printing/dated edition not independently verified from book page images. Text distinguishes subordinate guardian children redistributed in Timaeus 19a from disabled children, out-of-age births, unapproved parentage, for which it argues historically probable infanticide/exposure; discusses but only references Adam, Popper, Levinson, Rankin.",
+      "supports": "One genuine, directly read modern translator/editor's nuanced argument showing intra-modern-scholarship nonidentity of reclassification and infant exposure, and putting the Plato Timaeus 19a comparandum to use. Highlights missing administrative details for class transfer.",
+      "does_not_support": "Does not prove infanticide for each ancient child group, does not constitute scholarly consensus or independent review of this project; no original page images verified; author citations to Rankin, Levinson, Adam, Popper not independently read here. Does not verify Russell 1945 original printing."
     }
   ]
 }
