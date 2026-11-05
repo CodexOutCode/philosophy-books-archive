@@ -973,3 +973,27 @@ Newton Definitions I–II给出物质量、运动量测度；Definitions VI–VI
 **状态：** MASS_CONCEPT_EXPLICIT / MECHANICAL_MOTION_QUANTITY_EXPLICIT / MASS_BALANCE_CALIBRATION_PARTIAL / SOLLICITATION_LOCAL_EFFECT_EXPLICIT / GENERAL_MOTIVE_FORCE_MEASURE_NOT_ESTABLISHED / NEWTON_FORCE_MEASURE_SCHEMA_EXPLICIT / IP_EQ_OPEN / STRICT_CIRCULARITY_UNPROVEN / INDEPENDENT_REVIEW_PENDING。
 
 **K121 handoff：** 只审AA IV540–541称重/天平校准是否独立于定量等反作用；区分互惠因果与等量力幅，比较Newton Def I/Def VIII静态校准。
+
+
+
+## 41. 2026-11-05｜K121：称重/天平校准与等量反作用的独立性
+
+**主稿：** [K121｜AA IV540–541称重/天平校准能否独立于等量反作用？](pilot-b-k121-weighing-calibration-and-reciprocity-independence-audit.md)，来源KCPR-352、KCPR-356–361。
+
+AA IV540:21–36回应物质量与运动量互相定义的表面循环：概念说明与经验应用不是两个同一概念的相互定义；物质量在经验中通过相同速度下的运动量比较来证明，例如通过平衡。AA IV540:35–44明确区分物质量与吸引/排斥性质的强度。
+
+AA IV541:12–28说明物质量必须机械地、通过物质自身运动数量估量，而不能直接以原初运动力大小估量；称重看似是动力学测量，但康德认为它通过吸引者因被吸引者抵抗而自身获得运动，间接成为机械测量。原文明确给出互惠抵抗、自身运动和部分数量比例；该段未直接逐字引用机械第三定律。
+
+静态天平平衡满足重量×力臂相等，直接给重量/力矩比例；它不单独给惯性质量比。把重量比例转换成质量比例，需要重量/引力耦合与惯性物质量之间的桥梁。
+
+Stan 2014评述Friedman 2013时，将康德称重重构为虚拟速度增量与力臂相关，并由机械第三定律把速度交换转为质量比。因此，康德的质量比称重程序在该重构下依赖第三定律；这属于二手解释，不得冒充AA IV541单句直接写出的推导。
+
+**最小模型：** 若惯性质量m与引力耦合量μ分开，天平在同一g下比较的是μ；只有μ/m为普遍常数，才等于惯性质量比。模型m_A=2、m_B=1、μ_A=μ_B=1可在等臂天平上平衡，同时保留每一对相互作用中的等大反向力，说明第三定律本身不单独推出引力耦合量与惯性质量相等。该模型违反康德试图采用的吸引作用对物质部分数量成比例之桥梁，故它是对“天平单独足够”的反模型，不是对康德全部前提的反例。
+
+互惠因果也不自动推出定量等反作用；需额外证明双方作用量相等。静态平衡在全局力值同比缩放下不变，故只给比例，不给绝对力单位。
+
+Newton Definition I的质量—重量比例来自摆实验；Book II Prop XXIV明确援引第二运动定律，Book III Prop VI报告实验并引用该命题。Newton的质量校准依赖Law II，但本轮没有发现它必须依赖Law III。Definition VIII给重量/centripetal motive force一个等大反向力比较入口；这与Definition I的质量校准不可混为一谈。
+
+**裁决：** BALANCE_DIRECTLY_MEASURES_WEIGHT_OR_TORQUE_RATIO=YES；BALANCE_ALONE_ESTABLISHES_INERTIAL_MASS_RATIO=NO；KANT_MASS_RATIO_FROM_BALANCE_DEPENDS_ON_MECHANICAL_THIRD_LAW=SUPPORTED_BY_STAN/FRIEDMAN_RECONSTRUCTION；IV541_SENTENCE_ITSELF_EXPLICITLY_CITES_THIRD_LAW=NO；NEWTON_PENDULUM_MASS_CALIBRATION_DEPENDS_ON_LAW_II=TEXTUALLY_EXPLICIT；NEWTON_PENDULUM_MASS_CALIBRATION_DEPENDS_ON_LAW_III=NOT_SHOWN；STRICT_CIRCULARITY=NOT_PROVED；IP-EQ=OPEN。
+
+**K122 handoff：** 审AA IV545–547第三定律证明中质量比是否已独立给定；区分相对位移、绝对速度分配、运动量相等与力值相等；检查共同体原则是否足以推出定量等反作用。
