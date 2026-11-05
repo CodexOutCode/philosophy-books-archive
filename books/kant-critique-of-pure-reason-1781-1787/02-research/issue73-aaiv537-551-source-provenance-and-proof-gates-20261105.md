@@ -260,7 +260,7 @@ U: r'' = (-6 k r)/3 - (2 k r)/1 = -4 k r
 - 核对了 Wellcome 1787 扫描的 Commons 元数据：https://commons.wikimedia.org/wiki/File:Metaphysische_Anfangsgr%C3%BCnde_der_Naturwissenschaft_(IA_b28738615).pdf ，明确为1787、约12.62MB、190页，原书若干页内侧装订遮挡。
 - Web PDF原件点击因 `Content length too large (13238050 bytes)` 未能进入逐页截图。因此只能记录 `1787_SCAN_FILE_CONFIRMED/TARGET_PAGES_NOT_VISUALLY_CHECKED`，**不能**说完成1787正文页码映射。
 - 1903学院版2.86MB PDF在本轮重新成功打开，并用PDF页序**84 (AA IV545)**、**86 (AA IV547)** 的截图核对正文、行标与脚注的真实排版；这两张页图已目视，但不代表1786原印。
-- 东京大学的1786馆藏网页再次返回502（本轮校验：https://repository.tku.ac.jp/dspace/handle/11150/1460），仍无真实1786目标内页。
+- 东京经济大学的1786馆藏网页再次返回502（本轮校验：https://repository.tku.ac.jp/dspace/handle/11150/1460），仍无真实1786目标内页。
 
 ### H5. 明确的下一轮闸口（不是追加泛化研究）
 
