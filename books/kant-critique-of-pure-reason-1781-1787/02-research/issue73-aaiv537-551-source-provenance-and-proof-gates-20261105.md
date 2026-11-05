@@ -451,3 +451,17 @@ Stan 2013 的**印刷497页**注34详细指出：Jakob Hermann的 *Phoronomia* (
 - 更不能把 `energy / vis viva conservation` 单独等同为 `linear momentum conservation`：**某个具体历史推导**是否有额外相对性或中心速度条件需要直接阅读§§218–220，避免误称“能量守恒自动推出动量守恒”。
 
 **下一轮优先于继续发明反模型：** 定向获取 Hermann, *Phoronomia* (1716), Chap. VI §§218–220 原典，并逐项列假设/定理证明；同时独立核对 Kant 1758 AA II的碰撞构造，确定Stan的解释是否与康德原文一致。第一阶段独立审稿隔离规则不改变。
+
+
+### J8. 1716《Phoronomia》原印馆藏确实定位：尚未核读§§218–220
+
+本轮新增**原书的可公开数字化馆藏**，把J7的二手史料来源推进到“可定向取得原印”的书目/影像入口，但目标两节**尚未目视，不能升级为直接论证核验**：
+
+| 原书候选 | 已证实 | 阻塞或尚未完成 |
+|---|---|---|
+| ETH Zürich / e-rara：[Hermann *Phoronomia* 1716，馆藏 Rar 5519](https://doi.org/10.3931/e-rara-3670)；可访问的部分PDF https://www.e-rara.ch/download/pdf/1332471.pdf | 1716年 Amsterdam 印本的实物馆藏、已扫描的前言/预备段；本轮目视该PDF封页（标题、藏馆、签名） | 该**特定PDF是前言/Praenotanda部分**，并非已核验的整册§218–220内页 |
+| GWLB Hanover：[Leibniz私人批注藏本](https://digitale-sammlungen.gwlb.de/resolve?PPN=1066518432)，签名`Leibn. Marg. 182` | 1716年原书扫描馆藏目录，含Leibniz相关边注/标记的来源信息，可用于追查读者接受史 | 未取得该藏本的§218/§220可读图片，更未验出Leibniz在相应页的边注 |
+| Wikimedia Commons：[另一1716年扫描，428页、26.52MB](https://commons.wikimedia.org/wiki/File:Phoronomia,_sive_De_viribus_et_motibus_corporum_solidorum_et_fluidorum_libri_duo_(IA_phoronomiasived01conggoog).pdf) | 文件存在、版本年份与PDF页数、来源美国馆藏数字化元数据均可复核 | 本轮原件点击因文件过大未能用网页截图打开，工作环境直接下载也未成功；所以目标页仍没有目视 |
+| Wellcome：[1716年公开在线馆藏](https://wellcomecollection.org/works/fs8m9eab) | 1716版本书目与公共领域授权、401页及12折页信息 | 目标§218/§220未读取 |
+
+**下一次精确行动**：从任一可用读本定位原书**章节VI的印刷页码**，再按原书的**section §218、§220而非PDF总页序**转到内页；依次记录(1) §218中的守恒假设文字，(2) §220所证的精确定理，(3) 两节之间是否有其它引理/前提，(4) Reaction Principle 是否出现在推理中。若可顺带看GWLB藏本，应另记录莱布尼茨边注，切勿仅凭“provenance”猜测他确曾在这两节批注。
