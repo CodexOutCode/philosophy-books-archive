@@ -997,3 +997,47 @@ Newton Definition I的质量—重量比例来自摆实验；Book II Prop XXIV�
 **裁决：** BALANCE_DIRECTLY_MEASURES_WEIGHT_OR_TORQUE_RATIO=YES；BALANCE_ALONE_ESTABLISHES_INERTIAL_MASS_RATIO=NO；KANT_MASS_RATIO_FROM_BALANCE_DEPENDS_ON_MECHANICAL_THIRD_LAW=SUPPORTED_BY_STAN/FRIEDMAN_RECONSTRUCTION；IV541_SENTENCE_ITSELF_EXPLICITLY_CITES_THIRD_LAW=NO；NEWTON_PENDULUM_MASS_CALIBRATION_DEPENDS_ON_LAW_II=TEXTUALLY_EXPLICIT；NEWTON_PENDULUM_MASS_CALIBRATION_DEPENDS_ON_LAW_III=NOT_SHOWN；STRICT_CIRCULARITY=NOT_PROVED；IP-EQ=OPEN。
 
 **K122 handoff：** 审AA IV545–547第三定律证明中质量比是否已独立给定；区分相对位移、绝对速度分配、运动量相等与力值相等；检查共同体原则是否足以推出定量等反作用。
+
+
+
+## 42. 2026-11-05｜K122：第三机械定律证明与质量比独立性
+
+**主稿：** [K122｜康德第三机械定律的证明是否独立于质量比的经验校准？](pilot-b-k122-third-law-proof-mass-ratio-independence-audit.md)，来源KCPR-362–371。
+
+### 42.1 证明结构
+AA IV544–547先从一般形而上学借用“外部作用皆为相互作用”，再将物质主动关系变化理解为互惠运动；A接近B多少，B也相应接近A。康德随后说双方在绝对空间中平等分享运动，因而按物质量反比分配速度，得到等量反向运动量。再以正面、完全非弹性碰撞为范例，构造运动传递，并将结论推广到其他运动传递。
+
+### 42.2 逻辑层级
+必须分开：
+1. 互惠因果（双方都参与因果变化）；
+2. 互惠距离变化（同一相对关系的双向描述）；
+3. 绝对速度分配；
+4. 等量反向运动量；
+5. 作用/反作用力值相等。
+
+共同体原则可支持1；空间关系几何互惠支持2；3需要参考系分配条件；4需要质量加权等量份额；5还需要对“作用”的量值定义或动力学桥梁。
+
+### 42.3 质心速度诊断
+令u=v_A-v_B，质心速度V_CM=(m_Av_A+m_Bv_B)/(m_A+m_B)。转换到质心静止系后，v'_A=m_Bu/(m_A+m_B)，v'_B=-m_Au/(m_A+m_B)，故m_Av'_A=-m_Bv'_B。此等式是选择V_CM=0后的坐标构造结果；相对速度u本身并不固定V_CM。因而等量反向动量在构造中可被展示，但不能仅由相对距离变化证明所有真实相互作用都服从这一分配。要使质心系在整个相互作用过程中保持惯性静止，还需要总动量守恒或等量反作用，不能仅靠单时刻坐标选择。
+
+### 42.4 反模型
+取m_A=2、m_B=1，设一次相互作用中Δv_A=1、Δv_B=-3，则Δp_A=2、Δp_B=-3。两物体都发生运动变化且可互为因果，但动量变化不等。相对速度变化为4；空间关系仍可互惠。该模型是对“共同体原则单独蕴含定量等量”的逻辑反模型，而非经验物理主张。
+
+### 42.5 学术解释
+- Watkins 1997全文：认为康德与Newton项目不同；先确立双方都参与，再论证相等；证明依赖物质本体论和互惠关系。
+- Stan 2013全文：把“没有理由偏向一方”解释为PSR推论，分析等量份额、质量反比分配、绝对运动构造及正面非弹性碰撞范式；指出action/reaction量值含混。
+- Messina 2022全文预印本：以空间的有效且均衡性质而非PSR单独解释等量分配；但承认实际相互作用为何必须符合模型、如何排除特殊原因仍有缺口。
+- Watkins 1998全文未取得；仅登记摘要/书目信息及Stan引文。Watkins 2019第四章仅取得出版商预览及Queck 2023相关章节转述。Friedman 2013全书未取得，只核对Messina/Queck引用，不冒充全书直读。
+- Queck 2023全文：比较Friedman的measurability/constitutivity解释与Watkins的transcendental argument解释。
+- CPR B256–258第三类比英译原典核读：共同体原则说明共存实体的相互作用，但其表述本身没有给出力值的定量等式。
+
+### 42.6 质量比与循环
+康德的速度构造将m_A/m_B作为给定参数，形式上可对任意正质量比成立，不需要在该局部推导中实际称重。经验应用则需要质量比具有测量意义；K121提示称重校准可能依赖第三定律。因此经验应用存在理论互依风险，但本轮未证明形式证明严格循环。
+
+### 42.7 机械与动力学等量法则
+AA IV548 Note 2明确区分机械法则（A、B分享运动，等量反向运动量）与动力学法则（原初吸引/排斥中的牵引—反牵引、压力—反压力等量）。不得把运动量相等直接等同于力值相等。
+
+**裁决：** GENERAL_COMMUNITY_ENTAILS_MUTUAL_CAUSATION=YES；GENERAL_COMMUNITY_ALONE_ENTAILS_QUANTITATIVE_EQUALITY=NO；RELATIONAL_DISTANCE_CHANGE_UNIQUELY_FIXES_ABSOLUTE_VELOCITIES=NO；KANT_EQUAL_SHARE_PREMISE=REQUIRED；MASS_RATIO_IN_SPEED_CONSTRUCTION=ASSUMED_AS_GIVEN_PARAMETER；MASS_RATIO_EMPIRICAL_CALIBRATION_IN_FORMAL_PROOF=NOT_REQUIRED；EMPIRICAL_APPLICATION_MAY_BE_THEORY_DEPENDENT=YES；MECHANICAL_AND_DYNAMICAL_EQUALITY=DISTINCT；STRICT_CIRCULARITY=NOT_PROVED；PROOF_BRIDGE_SUFFICIENCY=OPEN/UNDERJUSTIFIED；IP-EQ=OPEN。
+
+**K123 handoff：** 只审AA XI246–247 Hellwag信、AA II134与CPR B293的空间根据，判断空间互惠/均衡几何是否足以约束真实动力学等量；不重复K122质心速度分配数学模型。
+
