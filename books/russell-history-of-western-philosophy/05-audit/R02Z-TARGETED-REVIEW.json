@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1",
+  "batch": "R02-Z",
+  "date": "2026-11-06",
+  "target_card": "R02-C05",
+  "source_cards_before": 324,
+  "source_cards_after": 326,
+  "new_source_ids": [
+    "S325",
+    "S326"
+  ],
+  "claim_count_before": 27,
+  "claim_count_after": 27,
+  "claims_promoted": 0,
+  "status": "provisional",
+  "new_primary_locus": "Timaeus 18e–19a Burnet Greek / Bury1929; Horan translation",
+  "finding": "Timaeus 19a says the inferior guardian offspring are secretly distributed and subsequently eligible for promotion, so do not infer universal killing from Republic V460c. It does not specifically settle defective infants or over-age births, which remain separate high-risk clauses.",
+  "observed_scope": {
+    "Republic_460c": "Greek secret hiding, no explicit killing verb; inferior and impaired subgroups distinguished",
+    "Timaeus_19a": "Greek distribution/reclassifying with growth and re-promotion",
+    "Republic_461c": "Prevent birth and no rearing; specific enforcement mode unresolved",
+    "Lee_commentary": "Translator scholarly argument read on web, exact edition/page not verified"
+  },
+  "explicit_limits": [
+    "No Russell 1945 original printed scan read",
+    "No independent ancient manuscript or critical apparatus cross-collation",
+    "Not every kind of unwanted infant is transferred alive",
+    "Desmond Lee explanatory note is one interpretive argument; other authors cited therein not independently read",
+    "R02-Y historical snapshot preserved",
+    "No independent project peer reviewer"
+  ],
+  "independent_review": false,
+  "russell_1945_first_print_verified": false,
+  "ancient_manuscript_checked": false,
+  "github_actions_ci_used": false
+}
