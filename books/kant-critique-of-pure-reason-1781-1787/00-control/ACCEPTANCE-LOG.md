@@ -1365,3 +1365,21 @@ G5扩展系统动量/能量守恒到唯一全局时标=尚缺独立时间切片�
 **关键验收**：Newton Cor IV依赖Law III+II；Cor V只涵盖无旋转的匀速直线平移。Kant机械K3与动力学等量作用反作用不同。Kant IV563全宇宙质心归谬在孤立双体系统有力，但多体整体COM约束不推出每对局部等量；三体相互作用不平衡抵消模型成立。两两可分离性仍需证明。质心不动不决定旋转；Newton Cor V不覆盖旋转系。
 
 **状态**：AUTHOR_SIDE_K118_DELIVERED / GLOBAL_TO_LOCAL_GAP_IDENTIFIED / KANT_DYNAMIC_LAW_SEPARATED / IP_EQ_OPEN / STRICT_CIRCULARITY_NOT_PROVED / INDEPENDENT_REVIEW_PENDING。Smith2013仅摘要；Watkins1998b/2019、Warren2010全文仍待取得。PR #66 Draft未合并；未创建/启用/触发/运行Actions/CI。
+
+
+
+## 2026-11-05｜K119：动力学等量、Solicitation与斜碰撞／旋转边界
+
+**实际交付：** K119主稿、KCPR-347–351来源登记、proof map §39、TODO K119核销/K120建立、HANDOFF K119总结/K120接续、Issue #73第一阶段K119禁读补充；并给K118补充两两分解术语精化。所有文件写入既有PR分支，未合并。
+
+**原典实际核读：** Kant AA IV489–495（Phoronomy）、497–500（Dynamics）、537、548–551（Mechanics与Sollicitation）学院版数字德文转录。IV548–549明确另立动力学等量作用反作用法则；IV551明确Sollicitation和加速度瞬间；IV498明确点化相互作用沿两点连线；IV489–495明确斜角运动合成、数学构造与机械因果构造区分，以及Phoronomy只覆盖直线运动。
+
+**Newton对照：** Motte/Cajori 1846验证转录pp.83–84直接核Law II/III与Corollaries I–II；George Smith, SEP Winter 2024相关§§4–5直接阅读。Newton Law II不是Principia原文中的现代F=ma；其适用包括瞬时冲量与连续力，“change in motion”的历史解释须保留限定。Cor I–II明确力的平行四边形合成与斜向力分解。
+
+**实质结果：** Kant Phoronomy已经有斜向运动学合成，不能说完全没有向量结构；但不能因此说他已解斜碰撞。中心双体等力且中心作用线可条件推出内力矩零，但MFNS没有一般角动量定律。共同体与二点作用线不推出强两体独立性。K118的pairwise措辞已作精化。
+
+**学术取证限制：** Stan 2015/16公开稿本轮实际阅读有关非惯性旋转框架的重点段；Smith2013仅摘要、Warren2010仅书目记录、Watkins1998b/2019全文未取得。不得将其升级为全文阅读。Korpora为学院版AA数字转录，不是1786 Hartknoch初版影像校勘；Newton文本为1846验证转录，不是1687初版校勘。
+
+**未完成：** 独立力值测度、一般力—动量变化律、动力学等量证明的独立充分性、斜碰撞完整动力学、角动量/刚体转动定律、旋转框架争议、强两体可分离性、IP-EQ及严格循环裁决。作者侧K119交付不等于Issue #73独立审稿通过。
+
+**工程与盲审：** PR #66保持Open/Draft、未合并；未创建、启用、触发或运行Actions/CI。Issue #73仍无受指派审稿人；K119主稿与proof map §39已加入第一阶段禁读范围。
