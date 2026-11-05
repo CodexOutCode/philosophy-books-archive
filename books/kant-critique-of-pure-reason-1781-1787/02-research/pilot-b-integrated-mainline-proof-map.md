@@ -955,3 +955,21 @@ AA IV489–490、492–493确有同一点不同方向/任意斜角的运动合�
 Newton Cor IV的证明采用两体作用聚合，不应把这直接等同于独立二体势/强两体可分离性。K118三体不平衡抵消模型仅作逻辑反模型；K119另以平移不变三体势展示全局质心守恒与强两体独立性可以分离。
 
 **状态：** DYNAMIC_EQUALITY_TEXT=EXPLICIT; DYNAMIC_EQUALITY_PROOF_INDEPENDENCE=OPEN; SOLLICITATION_TO_NEWTON_II=NOT_ESTABLISHED; OBLIQUE_KINEMATICS=TEXTUALLY_ESTABLISHED; OBLIQUE_COLLISION_DYNAMICS=OPEN; CENTRAL_FORCE_LINE=TEXTUALLY_ESTABLISHED_FOR_POINT_INTERACTION; ANGULAR_MOMENTUM_LAW=NOT_ESTABLISHED; PAIRWISE_INDEPENDENCE=NOT_DERIVED; ROTATION_FRAME=CONTESTED; IP-EQ=OPEN; STRICT_CIRCULARITY=NOT_PROVED. K120只研究独立力值测度，不重复K118–K119。
+
+
+
+## 40. 2026-11-05｜K120：原初力、Sollicitation与独立力值测度
+
+**主稿：** [K120｜原初力、Solicitation与运动量：康德是否拥有独立的力值测度？](pilot-b-k120-independent-force-measure-and-solicitation-bridge-audit.md)，来源KCPR-352–355。
+
+AA IV537–538定义物质量与机械运动量；IV539讨论均匀阻力下运动体整体效果，但不是一般力幅定义。IV540明言物质量不等于吸引/排斥强度，并以平衡/称重说明经验应用。IV541称原初吸引可通过称重间接测量物质量，但互惠抵抗链是否预设定量等反作用仍OPEN。
+
+AA IV551将运动力瞬时作用称为Sollicitation，并把产生的无限小速度增量称为Moment der Acceleration；IV551–552提供局部瞬时效果概念，不提供一般跨物体motive force量值桥。固定试验物体可比较其响应，但跨不同质量比较还需独立质量尺度与质量—速度变化关系。
+
+Newton Definitions I–II给出物质量、运动量测度；Definitions VI–VIII区分absolute、accelerative、motive force。Def VIII以足以阻止下落的等大反向力作为重量比较入口。Law II将运动改变与施加的motive force相连；不得倒写为现代F=ma。Newton量值架构更明确，但不解释物理原因，且与Law II紧密关联。
+
+**识别性测试：** 对同一试验物体，Sollicitation/速度增量可形成局部效果指标；换成不同质量物体，仅比较速度增量不足以比较motive force。加入质量加权速度变化，需要独立质量标准与一般力—运动量变化规则。此为缺口定位，不是严格循环证明。
+
+**状态：** MASS_CONCEPT_EXPLICIT / MECHANICAL_MOTION_QUANTITY_EXPLICIT / MASS_BALANCE_CALIBRATION_PARTIAL / SOLLICITATION_LOCAL_EFFECT_EXPLICIT / GENERAL_MOTIVE_FORCE_MEASURE_NOT_ESTABLISHED / NEWTON_FORCE_MEASURE_SCHEMA_EXPLICIT / IP_EQ_OPEN / STRICT_CIRCULARITY_UNPROVEN / INDEPENDENT_REVIEW_PENDING。
+
+**K121 handoff：** 只审AA IV540–541称重/天平校准是否独立于定量等反作用；区分互惠因果与等量力幅，比较Newton Def I/Def VIII静态校准。
