@@ -1603,3 +1603,25 @@ G5扩展系统动量/能量守恒到唯一全局时标=尚缺独立时间切片�
 **K123 handoff：** 只审空间均衡性质的文本根据：AA XI246–247 Hellwag信、AA II134《上帝存在的唯一可能证据》、CPR B293；判断空间互惠/均衡几何是否足以约束真实动力学等量。对照Messina 2022、Stan 2013、Watkins 1997/1998/2019；严格标注全文可得性。不要重复K122的质心速度分配模型。
 
 **边界：** 不重复K119斜碰撞/角动量/多体；不重复K120力值测度；不重复K121天平校准；不重复K122相对/绝对速度分配数学诊断。Issue #73第一阶段禁止预读K122主稿与proof map §42。PR #66保持Open/Draft、不合并；不创建、启用、触发或运行GitHub Actions/CI。
+
+
+
+## 2026-11-05｜K123：空间的均衡性质与动力学等量
+
+**作者侧主稿：** [K123｜空间的“均衡性质”是否足以证明动力学等量？](../02-research/pilot-b-k123-space-equitability-and-dynamical-equality-audit.md)，来源KCPR-372–378，proof map §43。
+
+**核心裁决：**
+- B256–258第三类比要求共存实体处于相互作用；B293/AA III201说空间包含先验形式外部关系，作为现实作用与反作用/共同体的可能条件；B293没有明说量值相等。
+- 1791致Hellwag信AA XI246–247明确把空间中的主动作用关系说成相互、相反且始终相等，并称空间性质为唯一充分根据。Hellwag此前提出真实连续媒介；康德拒绝另设积极的特殊反作用原因。
+- 线段模型展示关系互惠，但没有从线段数量到力值测度的独立规则。几何关系对称并不自动排除不等量的相互作用。
+- 1763 AA II134把几何均等与自然节约、碰撞规律联系，支持前批判思想连续性；但处于自然完善性/物理神学脉络，不是后期先验证明。
+- Prolegomena §38否认纯粹空间本身是自然法则仓库；知性构造特定图形并规定对象统一性。空间为形式条件，不是物理媒介。
+- RL AA VI232–233把等量作用反作用作为纯直观构造的可能性类比，不等于现实定律的独立证明。
+- Messina 2022两阶段解释是最强辩护，但特殊附加原因排除在第三定律案例中仍未解决（其脚注50）。
+
+**状态：** AUTHOR_SIDE_K123_DELIVERED / SPACE_FORMAL_CONDITION_SUPPORTED / THIRD_ANALOGY_MUTUAL_INTERACTION_NOT_QUANTITATIVE_EQUALITY / B293_SPATIAL_CONDITION_NOT_EQUALITY_PROOF / AA_XI_EXPLICITLY_ASSERTS_EQUAL_SPATIAL_RELATIONS / LINE_MODEL_FORCE_MAGNITUDE_BRIDGE_NOT_ESTABLISHED / PROLEGOMENA_38_PURE_SPACE_NOT_LAW_STOREHOUSE / MESSINA_TWO_STAGE_ACCOUNT_STRONG_SECOND_STAGE_OPEN / SPECIAL_CAUSE_EXCLUSION_OPEN / STRICT_CIRCULARITY_UNPROVEN / DYNAMICAL_EQUALITY_GROUND_UNDERJUSTIFIED / IP-EQ-OPEN / INDEPENDENT_REVIEW_PENDING。
+
+**K124 handoff：** 比较1758 AA II019–024相对运动/质量反比分配/等量碰撞，1763 AA II133–134几何均等与自然完善性，1786 AA IV544–550绝对空间构造，1791 AA XI246–247空间形式根据，以及1797 AA VI232–233纯直观构造。判断这是同一证明的深化、早期关系运动论的批判改造，还是不同论证的重新整合。另核验Prolegomena英文版法权—机械力类比注释在德文原版的准确锚点。
+
+**边界：** 不重复K119斜碰撞/角动量/多体；不重复K120力值测度；不重复K121称重校准；不重复K122质量比/质心速度诊断；不重复K123空间线段与Messina两阶段审计。Issue #73第一阶段禁止预读K123主稿与proof map §43。PR #66保持Open/Draft、不合并；不创建、启用、触发或运行GitHub Actions/CI。
+
