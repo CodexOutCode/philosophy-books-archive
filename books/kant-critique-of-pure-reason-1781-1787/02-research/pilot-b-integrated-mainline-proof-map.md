@@ -846,3 +846,56 @@ The footnote states that both original force kinds—repulsion for approach and 
 Stan2013 §3.2: direct frontal impact is the demonstrated paradigm; oblique collision needs direction of action and line-of-centers/normal-tangential decomposition; rotational bodies need additional angular-momentum mechanics. These are generalization gaps, not empirical refutations of equal/opposite interaction. The modern normal-impulse and angular-impulse models in K115 are scope probes only.
 
 **Status:** `MECHANICAL_LAW_SCOPE=COMMUNICATION_OF_MOTION`; `NEWTON_III_EQUIVALENCE=NOT_ESTABLISHED`; `CM_FRAME_EQUIVALENCE=ALGEBRAICALLY_CONFIRMED`; `PSR_EQUAL_SHARE_LICENSE=OPEN`; `AA547_EQUAL_FORCE_DEPENDENCY=TEXTUALLY_FLAGGED`; `OBLIQUE_AND_ROTATIONAL_GENERALIZATION=OPEN`; `IP_EQ=OPEN`; `STRICT_CIRCULARITY=NOT_PROVED`. K116 targets PSR, absolute space, and Kant's 1758 prior account.
+
+
+## 36. 2026-11-05｜K116：PSR、双体互惠与等量份额的思想发展
+
+**主稿：** [K116｜决定根据、相互作用与等量运动份额：从1755到1786的思想发展审计](pilot-b-k116-psr-reciprocity-equal-share-and-absolute-space-development-audit.md)，来源KCPR-310–320。
+
+### 36.1 书目与文本链
+
+1755 Nova Dilucidatio, AA I 387–416:
+- AA I 392: determining ground.
+- AA I 410: principle of succession.
+- AA I 413–415: principle of coexistence / universal commerce.
+
+1758 Neuer Lehrbegriff, AA II 13–25:
+- AA II 16–17: motion is relative; empty absolute space rejected.
+- AA II 18–19: mutual approach → equal share → inverse-mass speed split.
+- AA II 20: equal action/reaction in impact.
+
+1786 MFNS, AA IV 545–547:
+- mass-weighted motion construction and absolute-space reduction.
+- IV547 footnote still flags equal original-force dependency.
+
+1786 MFNS, AA IV 560–563:
+- absolute space as idea/rule; common center of gravity of all matter.
+
+### 36.2 PSR is not a numerical symmetry theorem
+
+AA I 392 distinguishes antecedently determining grounds from grounds of knowing. AA I 410 derives reciprocal dependence for state change; AA I 413–415 discusses the common origin and universal commerce of coexisting substances. None gives a formula that two interacting magnitudes must be equal.
+
+### 36.3 The equal-share premise appears explicitly in 1758
+
+AA II 18–20: Kant treats the approach of two bodies as equally attributable to both, says there is no reason to allot one a larger share, divides relative speed inversely to masses, and concludes equality of action and reaction in impact. This is a dyadic symmetry/no-privilege argument. It is not shown to be a formal deduction from the 1755 definition of determining ground.
+
+### 36.4 1786 continuity and spatial shift
+
+AA IV545 repeats the no-ground/equal-share construction with inverse-mass speed division. But 1758 rejects absolute space as a container, whereas 1786 uses absolute space as a necessary idea/rule and relates it to ever larger relative spaces and the common center of gravity of all matter. Slowik 2017 offers a Huygensian relational reading; Stan 2009 warns that a global center-of-mass interpretation risks reintroducing global-frame relationism.
+
+### 36.5 Minimal independence test
+
+For relative speed u, masses mA,mB, M=mA+mB:
+
+\[
+v_A=V+\frac{m_B}{M}u,\qquad
+v_B=V-\frac{m_A}{M}u
+\]
+
+\[
+m_Av_A+m_Bv_B=MV
+\]
+
+The relative relation alone leaves V free. Equal opposite mass-weighted motion requires V=0. The selection of that frame and the interpretation of equal share therefore need more than mutuality alone. A model with distinct, grounded bilateral couplings alpha and beta, alpha≠beta, also shows that general determining grounds plus reciprocal influence do not logically entail equal magnitude.
+
+**Status:** PSR_TO_EQUAL_MAGNITUDE=NOT_DERIVED; ND1755_SUCCESSION=RECIPROCAL_CHANGE_ONLY; ND1755_COEXISTENCE=RELATIONAL_COMMUNITY_NOT_QUANTITATIVE_EQUALITY; NLBR1758_EQUAL_SHARE=EXPLICIT_SYMMETRY_ARGUMENT; MFNS1786_TEXTUAL_CONTINUITY=STRONG; ABSOLUTE_SPACE_1758=REJECTED_AS_CONTAINER; ABSOLUTE_SPACE_1786=REGULATIVE_IDEA; GLOBAL_CM_FRAME_INTERPRETATION=CONTESTED; IP_EQ=OPEN; STRICT_CIRCULARITY=NOT_PROVED. K117 examines the transition through 1768/1770 to the 1786 total-matter center-of-gravity framework.

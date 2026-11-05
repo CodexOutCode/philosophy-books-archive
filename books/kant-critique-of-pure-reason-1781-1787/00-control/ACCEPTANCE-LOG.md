@@ -1334,3 +1334,18 @@ G5扩展系统动量/能量守恒到唯一全局时标=尚缺独立时间切片�
 **验收：** K115作者侧机械范围与术语审计交付；`PSR_EQUAL_SHARE_LICENSE=OPEN`、`AA547_EQUAL_FORCE_DEPENDENCY=TEXTUALLY_FLAGGED`、`OBLIQUE_AND_ROTATIONAL_GENERALIZATION=OPEN`、`IP_EQ_OPEN`、`STRICT_CIRCULARITY_UNPROVEN`。Watkins1998/2019全文、1786原印、Issue #73独立审读仍未完成。未创建／启用／触发／运行GitHub Actions/CI；PR #66维持Open/Draft未合并。
 
 **K116承接：** 追查1758《新阐明》与1786证明中的PSR等量份额、绝对空间和真实运动关系；把IV547脚注与IV550原初力前提放进同一非循环依赖图。
+
+
+## 2026-11-05｜K116：决定根据、相互作用与等量运动份额
+
+**实际交付：** K116主稿、KCPR-310–320来源条目、proof map §36、集成读本K116导航、TODO K116验收与K117 handoff；同步修正K115中把1758《运动与静止的新学说》误称为《新阐明》的书目错误，并为K114加入早期原典交叉核对。
+
+**原典核读：** AA I 392、410、413–415拉丁文；AA II 16–25学院版第二卷扫描与数字文本；AA IV545德文数字文本。Watkins2003公开全文、Stan2009全文、Slowik2017全文已取得并阅读相关章节。Watkins1998与2019章节全文仍未取得。
+
+**关键结论：** 1755决定根据原则、相继原则与共存原则均未给出双体数值等量公式；1758《运动与静止的新学说》才明确提出互相接近的双方应有等量运动份额，并按质量反比分配速度；1786 AA IV545延续该论证。1758拒绝绝对空间容器，1786则把绝对空间作为理性理念/构造规则。PSR单独不能推出数值等量，运动学关系仍留有共同速度参数V。
+
+**状态：** PSR_TO_EQUAL_MAGNITUDE=NOT_DERIVED；ND1755_SUCCESSION=RECIPROCAL_CHANGE_ONLY；ND1755_COEXISTENCE=RELATIONAL_COMMUNITY_NOT_QUANTITATIVE_EQUALITY；NLBR1758_EQUAL_SHARE=EXPLICIT_SYMMETRY_ARGUMENT；MFNS1786_TEXTUAL_CONTINUITY=STRONG；GLOBAL_CM_FRAME_INTERPRETATION=CONTESTED；IP_EQ=OPEN；STRICT_CIRCULARITY=NOT_PROVED；INDEPENDENT_REVIEW=PENDING。
+
+**边界：** 本轮逻辑反模型检验前提充分性，不是现实力学实验反例；1755 AA I 415的行动/反行动与普遍和谐必须在上下文中解释，不可抽取成现代Newton III。作者侧研究不得进入Issue #73第一阶段。PR #66仍Open/Draft未合并；未创建／启用／触发／运行Actions/CI。
+
+**K117承接：** 审查1758关系论到1768/1770/1786绝对空间理念的转变，重点是全物质共同重心是否能成为经验运动的唯一统一框架。
