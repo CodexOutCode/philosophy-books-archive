@@ -275,6 +275,7 @@ U: r'' = (-6 k r)/3 - (2 k r)/1 = -4 k r
 ## I. 2026-11-05｜547脚注等量根据追溯：前置引用≠先行证明，兼正向可证桥梁
 
 - 状态：`NONBLIND_COORDINATOR_DEPENDENCY_AUDIT`，本节不能给Issue #73第一阶段独立审稿人，不能当作冻结意见，更不能宣布K101或任何其它已开放证明缺口已经关闭。
+- **本轮印刷页图交叉验收：** 已用1903学院版数字扫描 PDF [Immanuel Kant's gesammelte Schriften Band IV](https://upload.wikimedia.org/wikipedia/commons/6/6c/Immanuel_Kant%27s_gesammelte_Schriften._Band_4_-_Metaphysische_Anfangsgr%C3%BCnde_der_Naturwissenschaft.pdf) 的0基页序 **53=AA IV514**、**54=AA IV515** 目视确认页末「等量相互作用法则」与次页「力学而非动力学」的紧邻句序。等级 `AA1903_PRINT_IMAGE_VISUAL_514_515`；不是1786原印影像。
 - 本轮目标：逐句检验 **F1＝AA IV547脚注“双方等量反向力”** 的前文独立来源；对旧H2反模型给出最强可能辩护而非只批评。
 
 ### I1. 发现的前提依赖表（AA页码为学院版页码，并非1786原印物理页）
