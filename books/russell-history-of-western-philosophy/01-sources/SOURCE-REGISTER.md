@@ -456,3 +456,11 @@ All exact access limits and next steps: [R01-K cards](../02-annotations/R01-k-wi
 - **新增S324** Miguel Ángel Spinassi, “En el recinto común dedicado a Apolo y Helios (Platón, Lg., 945 b-948 b)”, *Nova Tellus*39(2)(2021):73–92，SciELO开放完整HTML https://www.scielo.org.mx/scielo.php?pid=S0185-30582021000200073&script=sci_arttext_plus&tlng=es ，本批直接读导言、I–III、结语与希腊词注；作者主张Helios/Good、Apollo/One象征贯通审查官与《理想国》哲人统治，并研究Athenian euthyna历史对照。学术**象征解释不等于柏拉图明文赋予NC判刑或修法权**；古典雅典和Magnesia不能等同。官方PDF可解析文本，web截图页0/11不支持，未影页校验，正规同行评议论文不等于独立审读本仓库。
 - **排除Ritter错误卷**：https://de.scribd.com/document/414241687/Platos-Gesetze-Kommentar 虽题为Kommentar，正文扉页实际`Darstellung des Inhalts`第一册，不能替代Kommentar第二册第404页。旧S321 Lisi1999的Ritter校订是合法已读的具名**间接**证据，原RitterII404未读；XII948b二/三依然没有独立Greek批判版本。
 - **项目内直接审计27张原claims**，R02原7+B8+C6+D6全provisional；[机器证据门槛](../05-audit/R02Y-27-CLAIM-EVIDENCE-GATES.json)与[人工可读对照](../03-comparisons/R02Y-27-CLAIM-PROMOTION-GATE.md)。实际修R02D-C06曾宣“议事会自己决定权能”过强措辞、R02C-C05不符后来实读的旧XII flag。参[阅读日志](../05-audit/R02Y-ACCESS-LOG.md)、[审计](../05-audit/R02Y-TARGETED-REVIEW.json)。来源323→324；缺Russell初印、Greek历史手稿和独立外审，**不启用/运行/触发/创建Actions/CI**。
+
+## R02-Z（2026-11-06）｜《理想国》与《蒂迈欧篇》儿童处置的同作者交叉证据
+
+- **S325** Plato《蒂迈欧篇》18e–19a电子Burnet Greek与Bury1929旧译（Perseus https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0059.tlg031.perseus-grc2:19/ 和 https://plato.johnhboyer.com/Timaeus/book/1/），另实读Horan现代英译 https://www.platonicfoundation.org/translation/platos-timaeus/ ；原语 **λάθρᾳ διαδοτέον** 和随后成长、合格者可再升的制度支持**较差卫士子女的秘密转送、而非无条件全部杀死**。Bury的“本城其他部分”与Horan“另一座城”有翻译空间之别，未做古抄本原页校核。
+- **S326** Desmond Lee《理想国》英译注“Promotion, Demotion and Infanticide”通过 https://erenow.org/ancient/the-republic/8.php **选段直接阅读**，明确区分较差卫士子女的阶层转送与残障、超龄、非许可出生的可能弃养/杀婴读法；该意见不代表学界一致，未核在线所示印次实体页，也未实读其提及的Adam、Popper、Levinson、Rankin著作。
+- **旧S18扩核**：《理想国》V459d–461d电子希腊文+Shorey英译 https://plato.johnhboyer.com/Republic/book/5/ ，区分460c秘密藏匿、461b未授权子女及461c出生后不养育的原词与解释。
+- 已实际回写 **R02-C05**，增S325/S326引用、原典定位和证据限制；不是只生成新说明。见[研究](../02-annotations/R02-z-republic-timaeus-infant-disposition.md)、[矩阵](../03-comparisons/R02Z-INFANT-DISPOSITION-WITNESS-MATRIX.md)、[访问审计](../05-audit/R02Z-ACCESS-LOG.md)、[机读复核](../05-audit/R02Z-TARGETED-REVIEW.json)。
+- **来源定位卡324→326**，R02仍27张全部provisional，0张verified；Russell1945原印、古希腊手稿、外部项目审稿依旧没有完成；PR#41 Draft，不使用GitHub Actions/CI。
