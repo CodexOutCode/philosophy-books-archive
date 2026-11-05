@@ -1645,3 +1645,21 @@ G5扩展系统动量/能量守恒到唯一全局时标=尚缺独立时间切片�
 
 **边界：** 不重复K119–K124已经完成的碰撞、质量、力值、空间均衡和第三定律证明。Issue #73第一阶段禁止预读K124主稿与proof map §44。PR #66保持Open/Draft、不合并；不创建、启用、触发或运行GitHub Actions/CI。
 
+
+
+## 2026-11-05｜K125：1768—1770空间方位→纯粹直观转折
+
+**作者侧主稿：** [K125｜1768—1770空间方位、纯粹直观与第三定律证明的中间转折](../02-research/pilot-b-k125-1768-1770-transition-to-pure-intuition.md)。来源KCPR-383–386，proof map §45。
+
+**本轮结果：** 1768以Lage/Gegend与左右手不可重合对应物支持原初绝对世界空间自身现实性；1770在§15保留对应物问题，却改为空间作为单一纯粹直观及主观感性形式。两年间不是简单平滑过渡，而有明确的空间本体论重释。KrV A22/B37–A26/B42延续这一空间认识论路线，但1770与1781整套哲学不完全同一。
+
+**重要新增：** 1770《就职论文》§16–17明确区分外部空间的形式协调与实体之间真实相互交往；空间的可直观协调不自动给出真实因果纽带。该点限制1786/1791从空间互惠推出定量等力的强解释，却不是对第三定律的现成经验反例。
+
+**证据级别：** 1768德文转录直接读；1770英译连续原典直接读并部分拉丁AA页校核；KrV英译直接读；SEP二手综述。未完成原初印页逐页校勘。
+
+**状态：** AUTHOR_SIDE_K125_DELIVERED / 1768_ABSOLUTE_SPACE_REALITY_ASSERTED / 1770_PURE_INTUITION_IDEAL_FORM_EXPLICIT / SAME_COUNTERPART_CHANGED_EXPLANATORY_ROLE / FORMAL_COORDINATION_VS_REAL_COMMERCE_EXPLICIT / SPATIAL_FORM_TO_DYNAMIC_EQUALITY_OPEN / IP_EQ_OPEN / STRICT_CIRCULARITY_UNPROVEN / INDEPENDENT_REVIEW_PENDING。
+
+**K126 handoff：** 只核1770 §16–18、KrV B256–258、1786 AA IV544–549、1791 AA XI246–247，列三层依赖：空间形式→真实相互因果→定量等力。注明每条已证明/仅主张/未证明，并优先阶段性收束，安排Issue #73独立盲审，而非无限开新研究编号。
+
+**边界：** 不重做K119–K125撞击/质量/力值/空间方位研究。Issue #73第一阶段禁读K125及proof map §45。PR #66保持Open/Draft、不合并；禁Actions/CI。
+
