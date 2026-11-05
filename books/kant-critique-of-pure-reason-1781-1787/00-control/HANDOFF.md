@@ -1564,3 +1564,22 @@ G5扩展系统动量/能量守恒到唯一全局时标=尚缺独立时间切片�
 **K121 handoff：** 只审AA IV540–541称重/天平校准能否独立于定量等反作用、Newton II或同类动力学规则。逐句拆解等距离、吸引与部分数量成比例、被吸引者抵抗、吸引者获得速度等步骤；区分互惠因果与等量力幅；对照Newton Definition I的重量/摆实验质量校准与Definition VIII的静态反向力比较；构造独立质量比但力值不等的替代模型，以及平衡但未定绝对力尺度的模型。
 
 **盲审/工程边界：** Issue #73第一阶段禁止预读K120主稿、proof map §40及相关HANDOFF/ACCEPTANCE结论；不得改变原Issue允许材料范围。PR #66保持Open/Draft、不合并；不创建、启用、触发或运行GitHub Actions/CI。
+
+
+
+## 2026-11-05｜K121：称重/天平校准与等量反作用的独立性
+
+**作者侧主稿：** [K121｜AA IV540–541称重/天平校准能否独立于等量反作用？](../02-research/pilot-b-k121-weighing-calibration-and-reciprocity-independence-audit.md)，来源KCPR-352、KCPR-356–361，proof map §41。
+
+**核心裁决：**
+- AA IV540说物质量在经验中通过相同速度下的运动量比较来证明，例如通过平衡；并明确区分物质量与吸引/排斥性质强度。
+- AA IV541说称重表面上是动力学测量，但因被吸引者抵抗、吸引者自身获得运动，所以间接仍属机械测量。原文明确互惠抵抗与自身运动；未在这几行直接逐字引用机械第三定律。
+- 静态天平平衡直接给重量/力矩比例，不单独给惯性质量比。Stan 2014评述Friedman 2013，将康德称重重构为虚拟速度增量与力臂相关、再由机械第三定律转为质量比；据此称重不是独立于第三定律的经验校准。此为二手解释，不伪装成原文逐步推导。
+- Newton Definition I的质量—重量比例来自摆实验；Book II Prop XXIV明确援引第二运动定律，Book III Prop VI报告实验并引用该命题。Newton质量校准有理论依赖，但本轮未发现依赖第三定律。Definition VIII是重量/力的反向平衡比较，不等于质量校准。
+- 质量测量依赖第三定律不自动证明第三定律的证明循环；康德可能另有基于一般形而上学共同体原则的先验论证，尚需单独审查。
+
+**状态：** AUTHOR_SIDE_K121_DELIVERED / BALANCE_WEIGHT_RATIO_ONLY / MASS_RATIO_REQUIRES_WEIGHT_MASS_BRIDGE / KANT_THIRD_LAW_DEPENDENCE_SUPPORTED_BY_STAN_FRIEDMAN_RECONSTRUCTION / IV541_DIRECT_THIRD_LAW_CITATION_NOT_EXPLICIT / NEWTON_PENDULUM_CALIBRATION_DEPENDS_ON_LAW_II / NEWTON_LAW_III_DEPENDENCE_NOT_SHOWN / STRICT_CIRCULARITY_UNPROVEN / IP-EQ_OPEN / INDEPENDENT_REVIEW_PENDING。
+
+**K122 handoff：** 只审AA IV545–547第三定律证明中的质量比是否已独立给定。逐句重建共同体原则、相互位移、逆质量比例分配速度、等量反向运动量；区分相对距离变化、绝对速度、运动量与力值；构造互惠因果但定量不等的反模型；核查Stan 2013、Watkins 1997/1998b/2019、Friedman 2013的可得全文及真实证据等级。
+
+**边界：** 不重复K119第三定律全案、斜碰撞/角动量/多体分析；不重复K120一般力值测度；不重复K121称重校准总表。Issue #73第一阶段禁止预读K121主稿与proof map §41。PR #66保持Open/Draft、不合并；不创建、启用、触发或运行GitHub Actions/CI。
