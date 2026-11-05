@@ -1625,3 +1625,23 @@ G5扩展系统动量/能量守恒到唯一全局时标=尚缺独立时间切片�
 
 **边界：** 不重复K119斜碰撞/角动量/多体；不重复K120力值测度；不重复K121称重校准；不重复K122质量比/质心速度诊断；不重复K123空间线段与Messina两阶段审计。Issue #73第一阶段禁止预读K123主稿与proof map §43。PR #66保持Open/Draft、不合并；不创建、启用、触发或运行GitHub Actions/CI。
 
+
+
+## 2026-11-05｜K124：1758—1791第三机械定律证明的概念迁移
+
+**作者侧主稿：** [K124｜1758—1791：第三机械定律证明的概念迁移](../02-research/pilot-b-k124-third-law-proof-genealogy-1758-1791.md)，来源KCPR-377–382，proof map §44。
+
+**核心裁决：**
+- 1758 AA II017–024已经有相对运动互惠、等份分配、质量反比分速及碰撞中等量作用反作用；并拒绝空绝对空间作为物理容器。
+- 1786 AA IV480–482把绝对空间界定为非经验理念/确定运动的框架，不是真实容器；AA IV544–545保留1758等份分配结构，但纳入一般形而上学共同体原则与批判哲学的纯粹自然科学体系。
+- 1763 AA II133–134几何均等、AA II179/195弹簧与守恒论证是相关但不同的支线。
+- Prolegomena §58脚注AA IV357–358（不是§38）是法权—机械力关系类比，不是物理证明。
+- 1791信明确澄清空间互惠根据；1797法权论把机械等量结构用作纯直观构造类比。
+- Stan 2013支持1758/1786核心架构高度连续，同时指出量值概念含混、正面非弹性碰撞范例与普遍推广限制。
+
+**状态：** AUTHOR_SIDE_K124_DELIVERED / 1758_TO_1786_CORE_ARGUMENT_CONTINUITY_STRONG / PROOF_FOUNDATION_AND_ARCHITECTONIC_CHANGED / ABSOLUTE_SPACE_NOT_SIMPLE_CONTRADICTION / 1763_NEGATIVE_MAGNITUDES_RELATED_EXTENSION_NOT_SAME_PROOF / PROLEGOMENA_NOTE_AT_58_AA_IV357_358 / 1791_SPATIAL_GROUNDING_RETROSPECTIVE_CLARIFICATION / 1797_RIGHTS_ANALOGY_NOT_PHYSICAL_PROOF / NEWTON_THIRD_LAW_EQUIVALENCE_NOT_ESTABLISHED / GENERALITY_BEYOND_FRONTAL_IMPACT_OPEN / INDEPENDENT_REVIEW_PENDING。
+
+**K125 handoff：** 研究1768《空间方位差异的最初根据》AA II375–383，尤其Lage/Gegend、左右手/不可重合对应物与绝对世界空间；研究1770《就职论文》§13–15、AA II398–405，空间作为感性世界形式原则和纯直观；必要时对照KrV A22/B37–A26/B42。判断1758关系运动论如何经过1768/1770转入批判哲学空间先验形式。
+
+**边界：** 不重复K119–K124已经完成的碰撞、质量、力值、空间均衡和第三定律证明。Issue #73第一阶段禁止预读K124主稿与proof map §44。PR #66保持Open/Draft、不合并；不创建、启用、触发或运行GitHub Actions/CI。
+
