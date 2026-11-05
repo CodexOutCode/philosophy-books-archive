@@ -91,21 +91,26 @@
       "status": "provisional",
       "focus": "婚育抽签与婴儿处置的文字精度",
       "russell_locator": "S11: ch XIV, transcribed printed -111- to -112-, web lines 3534–3565",
-      "primary_text_locator": "Republic V 459d–460d, 461b–461d",
+      "primary_text_locator": "Republic V 459d–460d, 461b–461d; new intra-Plato comparison Timaeus 18e–19a",
       "speaker": "Socrates proposes secret reproductive selection; Russell paraphrases the administrative policy",
       "russell_summary": "罗素叙述统治者干预配偶选择、借抽签掩饰选择、使儿童不知亲生父母，并将特定年龄外生育与流产/弃婴写得很强。",
-      "primary_findings": "V 459d–460a 有选配及操纵抽签；460c 有将某些婴儿秘密藏匿/排除，具体处置方式仍需译法审慎；461c 明言年龄限外的怀孕应尽量避免出生、出生后不予养育。",
-      "strongest_reading": "罗素关于生殖权受制度操控的批判有高度贴近的一手依据，不应因现代道德不适而否认原文。",
-      "logical_pressure": "需细分“不予养育”“藏匿处置”“必须堕胎或杀婴”三种强度，不能将推论与原典明言混为同义。",
+      "primary_findings": "《理想国》V460c的κατακρύψουσιν（秘密藏匿）并非字面明确杀死动词；同句分别提及较差卫士后代与另一类中残障婴儿。新增《蒂迈欧篇》19a原语λάθρᾳ διαδοτέον（秘密分送）及成长后可升降，支持较差卫士后代至少有实际转送/继续存活的制度解释；并未单独解释残障婴儿。V461c对超龄生育强调避免出生、不予养育，仍是另一组更强的规范压力。",
+      "strongest_reading": "罗素关于国家操纵婚配、生育、亲属身份、养育与秘密行政处置的严厉批评有坚实原典基础；但较差卫士后代在《蒂迈欧篇》19a出现存活并可调升的作者内证，不能将其与残障、超龄后代的可能弃养后果一概同化。",
+      "logical_pressure": "明确区分A较差卫士后代的秘密转送/调阶、B残障儿童的秘密去向、C超龄生育子女的避免出生与不予养育、D未经批准婚育的非法性。不能从Timaeus19a推断B/C全部安全，也不能直接把460c的藏匿动词翻译成无争议的主动杀害；Lee译注只是有竞争性的现代解释。",
       "historical_pressure": "注意所谓 “eugenic principles” 是罗素的现代分析术语，不可说柏拉图使用了这个现代词。",
       "positive_appraisal": "对婚育仪式和实际选择机制的揭露使理想秩序之代价可见。",
-      "revision_trigger": "对照希腊语 460c 与 461c、古代婴儿弃养惯例研究，修订强制方式的断言。",
+      "revision_trigger": "R02-Z已直接对读《蒂迈欧篇》19a及译注：下一门槛是Russell1945首印相邻页、Republic460c/461c希腊批判校记、现代历史学关于古代弃养/残障婴儿的完整反方研究和外部独审。",
       "source_ids": [
         "S11",
         "S18",
         "S22",
-        "S23"
-      ]
+        "S23",
+        "S325",
+        "S326"
+      ],
+      "last_targeted_review_batch": "R02-Z",
+      "independent_review": false,
+      "russell_1945_first_print_verified": false
     },
     {
       "id": "R02-C06",
