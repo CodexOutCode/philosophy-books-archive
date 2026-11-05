@@ -1383,3 +1383,21 @@ G5扩展系统动量/能量守恒到唯一全局时标=尚缺独立时间切片�
 **未完成：** 独立力值测度、一般力—动量变化律、动力学等量证明的独立充分性、斜碰撞完整动力学、角动量/刚体转动定律、旋转框架争议、强两体可分离性、IP-EQ及严格循环裁决。作者侧K119交付不等于Issue #73独立审稿通过。
 
 **工程与盲审：** PR #66保持Open/Draft、未合并；未创建、启用、触发或运行Actions/CI。Issue #73仍无受指派审稿人；K119主稿与proof map §39已加入第一阶段禁读范围。
+
+
+
+## 2026-11-05｜K120：独立力值测度审计
+
+**实际交付：** K120主稿、KCPR-352–355来源登记、proof map §40、TODO K120核销/K121建立、HANDOFF K120总结/K121接续、Issue #73第一阶段K120禁读补充。
+
+**原典实际核读：** Kant AA IV539–541、551–552学院版德文数字转录；结合此前已核读的IV537–538、547–550。IV540明文区分物质量与吸引/排斥强度；IV541称重是间接质量测量；IV551–552给出Sollicitation与Moment der Acceleration以及表面/穿透力分析。不是1786 Hartknoch初版逐页影像校勘。
+
+**Newton对照：** Motte/Cajori 1846验证转录Definitions I–VIII及Law II；George Smith SEP Newton Principia条目相关定义/第二定律段落；Watkins 1997《The Laws of Motion from Newton to Kant》可访问全文，直接核读Newton Law II历史歧义及Kant法则与Newton法则的项目差异。不是1687初版影像校勘。
+
+**实质结果：** Kant有物质量、机械运动量、平衡/称重质量比较与局部Sollicitation/加速度瞬间，但本轮核读MFNS中未找到独立、普遍、跨不同受力物体的motive force测度。Newton Definitions VI–VIII明确区分absolute/accelerative/motive force，并以重量的反向平衡提供操作比较；但它是数学量值结构，不解释物理原因，且与Law II紧密关联。IV541称重互惠链是否预设定量等反作用仍OPEN。此为缺口定位，不是严格循环证明。
+
+**学术取证限制：** Watkins 1998文章、Watkins 2019章节、Warren 2010全文本轮未取得；Smith 2013仅摘要/书目；不升级为全文阅读。Dunlop 2023章节全文未取得，未作为实质裁决依据。
+
+**未完成：** IV541称重程序的独立性、质量比经验校准与IP-EQ之间的关系、一般motive force测度、严格循环裁决、独立盲审。K121专门审称重/天平校准。
+
+**工程与盲审：** PR #66保持Open/Draft、未合并；未创建、启用、触发或运行Actions/CI。Issue #73仍无受指派审稿人；K120主稿与proof map §40已加入第一阶段禁读范围。
