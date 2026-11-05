@@ -1401,3 +1401,23 @@ G5扩展系统动量/能量守恒到唯一全局时标=尚缺独立时间切片�
 **未完成：** IV541称重程序的独立性、质量比经验校准与IP-EQ之间的关系、一般motive force测度、严格循环裁决、独立盲审。K121专门审称重/天平校准。
 
 **工程与盲审：** PR #66保持Open/Draft、未合并；未创建、启用、触发或运行Actions/CI。Issue #73仍无受指派审稿人；K120主稿与proof map §40已加入第一阶段禁读范围。
+
+
+
+## 2026-11-05｜K121：称重/天平校准独立性审计
+
+**实际交付：** K121主稿；KCPR-356–361来源登记；proof map §41；TODO K121核销/K122建立；HANDOFF更新；ACCEPTANCE-LOG更新；Issue #73第一阶段K121禁读补充。
+
+**原典核读：** Kant AA IV540–541、545–549学院版德文数字转录。IV540明确以相同速度下运动量比较（如平衡）作为物质量经验判据，并区分物质量与吸引/排斥强度；IV541以互惠抵抗与吸引者自身运动解释称重的间接机械性质；IV545–549提供机械与动力学作用—反作用论证的必要上下文。不是1786 Hartknoch初版逐页影像校勘。
+
+**Newton核读：** Motte/Cajori 1846验证转录Definition I、Definition VIII与Book II Proposition XXIV（第309–310页）；Book III Proposition VI核读1846译本数字转录。Book II Prop XXIV明确将速度关系归于第二运动定律；Book III Prop VI通过摆实验将物质量与重量联系起来。Newton的质量校准依赖Law II，但本轮没有发现依赖第三定律。Definition VIII的等大反向力是重量/力比较，不等于Definition I的质量校准。
+
+**二手研究：** Marius Stan 2014, “Once More Unto the Breach: Kant and Newton,” Metascience 23:233–242，直接核读质量测量与虚拟速度—力臂—机械第三定律重构；该文评述Friedman 2013，故将这条依赖标为二手解释。Biener & Smeenk 2004摆实验与Newton—Cotes讨论全文相关段落；SEP Kant’s Philosophy of Science 2023修订版Mechanics/Laws相关段落。
+
+**实质结果：** 天平静态平衡直接给重量/力矩比例，不单独给惯性质量比。康德AA IV541提出互惠抵抗—吸引者自身运动桥梁；Stan/Friedman重构显示称重质量比依赖机械第三定律。IV541单句没有直接逐字列出该定律，需保留证据层级。Newton摆实验的质量—重量桥依赖Book II Prop XXIV，而该命题明确援引Law II；不能说Newton完全不依赖动力学，也不能把其方法说成依赖Law III。
+
+**反模型：** 分离惯性质量m与引力耦合量μ，天平只测μ比例；即使每对相互作用等大反向，μ/m仍可能不普遍。故平衡或一般第三定律本身不充分；还需引力耦合与物质量的桥梁。互惠因果也不自动等于定量等反作用。
+
+**未完成：** 第三定律证明是否预设经验质量比；AA IV545–547的逆质量分配速度是否独立给定；共同体原则能否独立推出定量等反作用；IP-EQ及严格循环裁决。K122接手。
+
+**工程与盲审：** PR #66保持Open/Draft、未合并；未创建、启用、触发或运行Actions/CI。Issue #73第一阶段禁读范围增加K121主稿与proof map §41；独立审稿仍未开始/未指派。
