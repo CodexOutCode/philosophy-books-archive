@@ -1545,3 +1545,22 @@ G5扩展系统动量/能量守恒到唯一全局时标=尚缺独立时间切片�
 **K120启动任务：** 只研究康德是否拥有独立于Newton II、第三法则和现代对称势的力值测度。将AA IV537质量/运动量、IV547原初力等量脚注、IV548–551动力学等量/Sollicitation放进一张量值依赖图；对照Newton Definition VIII、Law II与现代冲量；检查不借待证法则的力幅测度。继续寻找Watkins1998b/2019、Warren2010、Smith2013合法全文，但只有实际取得才升级证据等级。不要重做K118–K119的Newton Corollary、斜向运动、旋转框架研究。
 
 **盲审/工程边界：** Issue #73第一阶段禁止预读K119主稿、proof map §39及相关HANDOFF/ACCEPTANCE结论；不得改变原Issue允许材料范围。PR #66保持Open/Draft、不合并；不创建、启用、触发或运行GitHub Actions/CI。
+
+
+
+## 2026-11-05｜K120：原初力、Sollicitation与独立力值测度
+
+**作者侧主稿：** [K120｜原初力、Solicitation与运动量：康德是否拥有独立的力值测度？](../02-research/pilot-b-k120-independent-force-measure-and-solicitation-bridge-audit.md)，来源KCPR-352–355，proof map §40。
+
+**核心裁决：**
+- AA IV537–538有物质量与机械运动量构造；IV539讨论均匀阻力下运动体整体效果，不是一般力幅测度。
+- AA IV540明言物质量不等于吸引/排斥强度；IV541称原初吸引可通过称重间接提供物质量尺度，但目标是质量，不是一般力幅。被吸引者抵抗、吸引者获得运动的链是否预设定量等反作用，仍OPEN。
+- AA IV551–552确有Sollicitation与Moment der Acceleration，提供瞬时局部效果概念；但没有一般跨不同质量受力物体的motive force量值桥。
+- Newton Definitions I–VIII区分物质量、运动量及absolute/accelerative/motive force；Def VIII给出阻止下落的等大反向力作为重量比较入口。Newton的量值架构更明确，但不解释物理原因，且与Law II紧密相连。Law II不能直接倒写成现代F=ma。
+- 固定试验物体可比较局部响应；跨不同质量比较motive force还需独立质量标准和一般质量—速度变化关系。康德本轮核读文本未给完整普遍桥梁。
+
+**状态：** AUTHOR_SIDE_K120_DELIVERED / MASS_CONCEPT_EXPLICIT / MECHANICAL_MOTION_QUANTITY_EXPLICIT / MASS_BALANCE_CALIBRATION_PARTIAL / SOLLICITATION_LOCAL_EFFECT_EXPLICIT / GENERAL_MOTIVE_FORCE_MEASURE_NOT_ESTABLISHED / NEWTON_FORCE_MEASURE_SCHEMA_EXPLICIT / IP_EQ_OPEN / STRICT_CIRCULARITY_UNPROVEN / INDEPENDENT_REVIEW_PENDING。
+
+**K121 handoff：** 只审AA IV540–541称重/天平校准能否独立于定量等反作用、Newton II或同类动力学规则。逐句拆解等距离、吸引与部分数量成比例、被吸引者抵抗、吸引者获得速度等步骤；区分互惠因果与等量力幅；对照Newton Definition I的重量/摆实验质量校准与Definition VIII的静态反向力比较；构造独立质量比但力值不等的替代模型，以及平衡但未定绝对力尺度的模型。
+
+**盲审/工程边界：** Issue #73第一阶段禁止预读K120主稿、proof map §40及相关HANDOFF/ACCEPTANCE结论；不得改变原Issue允许材料范围。PR #66保持Open/Draft、不合并；不创建、启用、触发或运行GitHub Actions/CI。
