@@ -1583,3 +1583,23 @@ G5扩展系统动量/能量守恒到唯一全局时标=尚缺独立时间切片�
 **K122 handoff：** 只审AA IV545–547第三定律证明中的质量比是否已独立给定。逐句重建共同体原则、相互位移、逆质量比例分配速度、等量反向运动量；区分相对距离变化、绝对速度、运动量与力值；构造互惠因果但定量不等的反模型；核查Stan 2013、Watkins 1997/1998b/2019、Friedman 2013的可得全文及真实证据等级。
 
 **边界：** 不重复K119第三定律全案、斜碰撞/角动量/多体分析；不重复K120一般力值测度；不重复K121称重校准总表。Issue #73第一阶段禁止预读K121主稿与proof map §41。PR #66保持Open/Draft、不合并；不创建、启用、触发或运行GitHub Actions/CI。
+
+
+
+## 2026-11-05｜K122：第三机械定律证明与质量比独立性
+
+**作者侧主稿：** [K122｜康德第三机械定律的证明是否独立于质量比的经验校准？](../02-research/pilot-b-k122-third-law-proof-mass-ratio-independence-audit.md)，来源KCPR-362–371，proof map §42。
+
+**核心裁决：**
+- AA IV544–547先借用一般形而上学的相互作用原则，再从互惠关系变化转向双方共同运动，随后要求双方在绝对空间中平等分享运动，并按质量反比分配速度。
+- 一般共同体原则支持相互因果，不单独蕴含定量等反作用。相对距离变化只确定相对速度，不唯一确定绝对速度分配。
+- 质心静止系中等量反向动量是坐标构造结果；它不能单独证明真实相互作用的动量变化相等。反模型可保留互惠因果但让两边动量变化不等。
+- Stan 2013以PSR解释“没有理由偏向一方”；Messina 2022以空间有效且均衡性质补强，但实际运动为何必须符合模型、如何排除特殊不对称原因仍未完全解决。
+- 质量比在形式构造中作为给定参数，不需要本地经验测量；真实经验应用的质量校准可能依赖第三定律（K121），故存在认识论互依风险，但严格循环未证。
+- AA IV548明确区分机械等量运动法则与动力学牵引/反牵引、压力/反压力等量法则。
+
+**状态：** AUTHOR_SIDE_K122_DELIVERED / COMMUNITY_IMPLIES_MUTUAL_CAUSATION_NOT_QUANTITATIVE_EQUALITY / RELATIONAL_MOTION_UNDERDETERMINES_ABSOLUTE_VELOCITY_SPLIT / EQUAL_SHARE_PREMISE_REQUIRED / MASS_RATIO_ASSUMED_PARAMETER / EMPIRICAL_APPLICATION_MAY_BE_THEORY_DEPENDENT / MECHANICAL_AND_DYNAMICAL_EQUALITY_DISTINCT / STRICT_CIRCULARITY_UNPROVEN / PROOF_BRIDGE_UNDERJUSTIFIED_OPEN / IP-EQ-OPEN / INDEPENDENT_REVIEW_PENDING。
+
+**K123 handoff：** 只审空间均衡性质的文本根据：AA XI246–247 Hellwag信、AA II134《上帝存在的唯一可能证据》、CPR B293；判断空间互惠/均衡几何是否足以约束真实动力学等量。对照Messina 2022、Stan 2013、Watkins 1997/1998/2019；严格标注全文可得性。不要重复K122的质心速度分配模型。
+
+**边界：** 不重复K119斜碰撞/角动量/多体；不重复K120力值测度；不重复K121天平校准；不重复K122相对/绝对速度分配数学诊断。Issue #73第一阶段禁止预读K122主稿与proof map §42。PR #66保持Open/Draft、不合并；不创建、启用、触发或运行GitHub Actions/CI。
