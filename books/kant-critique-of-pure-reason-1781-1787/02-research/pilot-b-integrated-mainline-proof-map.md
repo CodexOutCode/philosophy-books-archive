@@ -929,3 +929,29 @@ The relative relation alone leaves V free. Equal opposite mass-weighted motion r
 **文献**：Watkins1997全文；Stan2013全文；Massimi2023开放全文相关章节；SEP Fall 2023；Smith2013仅摘要。Watkins 1998b/2019、Warren2010仍待全文。  
 **状态**：NEWTON_COR_IV_DEPENDS_ON_LAW_III_AND_II / NEWTON_COR_V_GALILEAN_BOOST_ONLY / KANT_MECHANICAL_VS_DYNAMIC_REACTION_DISTINCT / GLOBAL_TO_LOCAL_GAP_IDENTIFIED / ISOLATED_TWO_BODY_REDUCTIO_CONDITIONALLY_STRONG / N_BODY_PAIRWISE_SEPARABILITY_OPEN / ROTATION_FRAME_PROBLEM_OPEN / IP_EQ_OPEN / STRICT_CIRCULARITY_NOT_PROVED / INDEPENDENT_REVIEW_PENDING。  
 **K119**：深读AA IV548–551动力学等量法则与Newton II桥；研究斜碰撞、力的作用线、角动量及全局—局部可分离性，不重复K118。
+
+
+
+## 39. 2026-11-05｜K119：动力学等量、Solicitation、斜向合成与角动量条件桥
+
+**主稿：** [K119｜动力学作用反作用、Solicitation与斜碰撞／旋转扩展审计](pilot-b-k119-dynamics-action-reaction-solicitation-oblique-angular-momentum-separability-audit.md)，来源KCPR-347–351。
+
+### 39.1 动力学作用反作用与机械法则分轨
+AA IV548明确说，除运动传递的机械等量法则外，还有原初地赋予运动、并通过对方抵抗在自身中产生反作用的动力学等量法则。IV548–549以A吸引/排斥B、相对接近/远离可互换为理由，明文得出牵引/反牵引、压力/反压力等量。故“康德只谈机械碰撞”不成立；真正争点是关系对称能否独立授权真实力幅的数值相等。
+
+### 39.2 Solicitation不是Newton II
+AA IV551定义某一瞬间运动力对物体的作用为Sollicitation，并将与时间同比增长的极小速度增量称为加速度的瞬间；AA IV537把机械运动量按物质量与速度共同估计。两处构成局部量化概念，但未建立一般质量加权动量变化/冲量与力值的比例、方向和时间规则。Newton《原理》Law II也不能无说明地改写为现代F=ma；其原文、离散冲量与连续力适用及“change in motion”解释均须保留历史限定。
+
+### 39.3 斜向运动合成与斜碰撞动力学
+AA IV489–490、492–493确有同一点不同方向/任意斜角的运动合成；IV493–494区分数学合成与由力产生第三运动的机械构造；IV495限定Phoronomy只处理直线、不处理曲线运动。AA IV498又规定点化的两物质作用沿两点连线。故斜向运动学合成已文本成立，斜碰撞完整动力学仍OPEN：缺冲量—运动量变化桥、接触材料/摩擦与切向规则。
+
+### 39.4 角动量条件桥与旋转争议
+若双体作用等大反向且沿中心连线，内部总力矩为零；若再给出Newton式力矩—角动量变化律，才可推出系统角动量守恒。MFNS在本轮核读范围未给一般角动量/刚体转动定律。Stan 2015/16对康德旋转框架的Huygens式非惯性读法构成重要批评，但仍是有争议的解释，不能当作已裁定结论。
+
+### 39.5 两两可分离性的三层区别
+分开两两反对称、总力可加、每对作用独立于第三体。全局质心守恒不推出强两体独立性；三体对称势可保持总内力为零，同时让任一对的力依赖第三体。Kant共同体原则与IV498的二点作用线均未证明多体力叠加或第三体独立性。
+
+### 39.6 K118术语精化与终态
+Newton Cor IV的证明采用两体作用聚合，不应把这直接等同于独立二体势/强两体可分离性。K118三体不平衡抵消模型仅作逻辑反模型；K119另以平移不变三体势展示全局质心守恒与强两体独立性可以分离。
+
+**状态：** DYNAMIC_EQUALITY_TEXT=EXPLICIT; DYNAMIC_EQUALITY_PROOF_INDEPENDENCE=OPEN; SOLLICITATION_TO_NEWTON_II=NOT_ESTABLISHED; OBLIQUE_KINEMATICS=TEXTUALLY_ESTABLISHED; OBLIQUE_COLLISION_DYNAMICS=OPEN; CENTRAL_FORCE_LINE=TEXTUALLY_ESTABLISHED_FOR_POINT_INTERACTION; ANGULAR_MOMENTUM_LAW=NOT_ESTABLISHED; PAIRWISE_INDEPENDENCE=NOT_DERIVED; ROTATION_FRAME=CONTESTED; IP-EQ=OPEN; STRICT_CIRCULARITY=NOT_PROVED. K120只研究独立力值测度，不重复K118–K119。
