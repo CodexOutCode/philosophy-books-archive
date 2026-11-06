@@ -464,3 +464,11 @@ All exact access limits and next steps: [R01-K cards](../02-annotations/R01-k-wi
 - **旧S18扩核**：《理想国》V459d–461d电子希腊文+Shorey英译 https://plato.johnhboyer.com/Republic/book/5/ ，区分460c秘密藏匿、461b未授权子女及461c出生后不养育的原词与解释。
 - 已实际回写 **R02-C05**，增S325/S326引用、原典定位和证据限制；不是只生成新说明。见[研究](../02-annotations/R02-z-republic-timaeus-infant-disposition.md)、[矩阵](../03-comparisons/R02Z-INFANT-DISPOSITION-WITNESS-MATRIX.md)、[访问审计](../05-audit/R02Z-ACCESS-LOG.md)、[机读复核](../05-audit/R02Z-TARGETED-REVIEW.json)。
 - **来源定位卡324→326**，R02仍27张全部provisional，0张verified；Russell1945原印、古希腊手稿、外部项目审稿依旧没有完成；PR#41 Draft，不使用GitHub Actions/CI。
+
+## R02-AA（2026-11-06）｜古希腊残障婴儿的考古证据与《理想国》“杀婴”解释分层
+
+- **S327（指定页实读 + 部分页图实核）**：Deborah Sneed，2018，UCLA博士论文 *The Life Cycle of Disability in Ancient Greece*，https://escholarship.org/content/qt9jg5z235/qt9jg5z235.pdf ；本轮具体阅读印页**44–47、71–72、74–75**，PDF图片成功核44–47、71–72、75，74截图超时；并阅读摘要和目录，**并非整本博士论文逐页精读**。Sneed亲自比较Republic460c与Timaeus19a，认为“秘密隐藏”非字面杀害且较差卫士子女有转送路径；同时提出将残障者理解为失去社会身份的解释，不过Timaeus并未单独具体处理残障组。这是可争辩的学者推断。她另转引Liston/Rotroff2013雅典井约449名婴儿遗骸、护理器具和死亡证据，**本批未读Liston/Rotroff原论文，不能重复记为新实读来源**。井葬晚至公元前2世纪，不能证明柏拉图时代普遍实践。
+- **S328（官方期刊摘要）**：Debby Sneed, “Disability and Infanticide in Ancient Greece”, *Hesperia* 90(4)(2021):747–772，https://www.ascsa.edu.gr/publications/hesperia/article/90/4/747-772 ，本批只读出版社书目和摘要。与S327**同一学者**而非独立学术作者两票；没有实际取得并阅读2021论文整篇。
+- **S329（独立竞争学说，仅机构库摘要）**：Matthew P. Dillon, “Legal (and Customary?) Approaches to the Disabled in Ancient Greece”, *Disabilities in Antiquity* (2016):167–181，https://rune.une.edu.au/entities/publication/b49346e6-dfa1-4d32-8393-a7919036bc42 ，大学机构库摘要确有与Sneed相反的弃养可容许论，但完整正文与脚注未读，不能声称已最终反驳或支持任一方。
+- R02-AA实质改动：原始 **R02-C05** 的 `historical_pressure` / `logical_pressure` / `revision_trigger` / `source_ids` 已修订。详见[原典与历史分析](../02-annotations/R02-aa-disability-infanticide-historical-evidence.md)、[四层矩阵](../03-comparisons/R02AA-NORM-PRACTICE-CRITIQUE-MATRIX.md)、[访问范围](../05-audit/R02AA-ACCESS-LOG.md)、[机读定向判决](../05-audit/R02AA-TARGETED-REVIEW.json)。
+- 来源**326→329**，R02仍**27张provisional、0 verified**；无Russell1945/46原印页、古手稿校勘、外部项目独立审稿。仅本分书目录写入，不运行/创建/触发/启用任何Actions/CI。
