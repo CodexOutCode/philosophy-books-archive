@@ -2945,6 +2945,60 @@
       "read_scope": "2026-11-06 R02-AA read University of New England official repository title, author, publication year 2016, Routledge chapter in Disabilities in Antiquity pp167–181 and the full publicly posted abstract. Abstract states author considers Spartan infant inspection/disposal law and widespread permission of exposure, contrary to Sneed, but actual scholarly footnotes, material corpus, and precise caveats in 15-page chapter were not read.",
       "supports": "Documented contrary scholarly position exists and should not be suppressed when assessing historical exposure in Greek cities; specifically challenges overly categorical minimization of ancient infanticide. Provides precise full-text retrieval target.",
       "does_not_support": "Cannot adjudicate whether Dillon misreads Plutarch or adduces independent evidence, cannot claim his full argument or footnotes checked, cannot automatically transfer Spartan or abstract historical exposure to Plato's hypothetical guardian policy."
+    },
+    {
+      "id": "S330",
+      "type": "Liston_Rotroff_2013_Babies_in_the_Well_author_uploaded_OUP_chapter_direct_substantive_sections_read",
+      "url": "https://www.researchgate.net/publication/342082359_Babies_in_the_Well_Archeological_Evidence_for_Newborn_Disposal_in_Hel_lenistic_Greece_of_a_single_chapter_of_a_title_in_Oxford_Handbooks_Online_for_personal_use_for_details_see_Privacy_Policy_and_Lega",
+      "access": "AUTHOR_MARIA_LISTON_UPLOADED_FULL_CHAPTER_HTML_PARSED_SELECTED_PRINT_PP63_64_69_70_73_77_READ_PDF_DOWNLOAD_404_NO_PRINT_PAGE_IMAGE",
+      "read_scope": "2026-11-06 R02-AB directly read print page excerpts of Liston and Rotroff 2013 Oxford Handbook Babies in the Well pp62–82 from Maria Liston's 2020-06-10 author uploaded public chapter text on ResearchGate, chiefly p63–64,69–70,73–77. Page text states 2013 MNI at least 449 based on right femora; 12,808 identifiable human infant bones exclusive of small cranial fragments. Reports gestational/preterm and cranial infection lesions; says majority likely died naturally but a minority may have been exposed or killed; visible deformity risk inference is author-historical inference. Web attempted direct PDF link returned 404; no true page image of this OUP chapter obtained, no exhaustive full footnote review.",
+      "supports": "Primary investigator direct methods and interpretation, not Sneed's retelling. Specifically defines numeric denominator MNI vs bone fragments, disputes universal killing while leaving possible minority deliberate disposal. Original chapter published 2013, distinct stage from definitive 2018 monograph.",
+      "does_not_support": "Cannot infer each child was murdered or naturally dead; no per-individual diagnosis possible from commingled bone. Does not establish law or actual practices in Plato 4th-century imaginary city or verify Russell 1945 first print. No 2018 final bone count or apparatus verified."
+    },
+    {
+      "id": "S331",
+      "type": "Liston_Rotroff_Snyder_2018_Agora_Bone_Well_primary_publisher_preview_print_p1_visual_checked_and_ASCSA_metadata",
+      "url": "https://api.pageplace.de/preview/DT0400.9781621390350_A36048306/preview-9781621390350_A36048306.pdf",
+      "access": "PUBLISHER_LEGAL_PREVIEW_PDF_PREFACE_TOC_AND_CHAPTER_1_PRINT_PAGE1_DIRECT_SCREENSHOT_WEB_P15_2018_CHAPTER_2_NOT_OPEN",
+      "read_scope": "2026-11-06 R02-AB directly opened 21-page Pageplace official publisher eBook preview Hesperia Supplement 50 (2018), looked at preface/contents and chapter1 print page1, and successfully visually screen-verified zero-indexed PDF page15. Intro states more than450 newborns, second quarter of second century BCE, majority natural death and use as burial location for those denied conventional funeral rites; full chapter2 Human Skeletal Material begins p25 and inaccessible in preview. Crosschecked ASCSA publisher 2018 announcement approximately460 newborns plus older individuals and 150+ dogs https://www.ascsa.edu.gr/news/newsDetails/new-publication-the-agora-bone-well",
+      "supports": "Authentic visual 2018 original book opening and exact scope, author attribution, chapter plan, publisher approximate population and second-quarter dating; directly refutes treating old 2013 449 as only final numeric wording.",
+      "does_not_support": "Does not visually verify 2018 original chapter2 MNI459, bones 13018/13019, full illness analysis or figures, raw metrics, final chapter5 conclusions; independent reanalysis and Russell print absent."
+    },
+    {
+      "id": "S332",
+      "type": "Liston_Rotroff_Snyder_2018_ASCSA_official_interview_authors_statements_direct_full_read",
+      "url": "https://www.ascsa.edu.gr/news/newsDetails/mystery-of-the-bones-in-the-well",
+      "access": "PUBLISHER_OFFICIAL_2018_AUTHOR_INTERVIEW_FULL_TEXT_DIRECT_READ_NOT_EMPIRICAL_RAW_DATA",
+      "read_scope": "2026-11-06 R02-AB read 2018-10-04 American School of Classical Studies authors interview fully, including Rotroff day-to-day high infant mortality rather than catastrophe or mass infanticide, Liston on infant grief and methodological progress, Snyder on deliberately deposited dog remains and uncertainty about ritual reasons. Dates and book publication description directly available.",
+      "supports": "Primary author own statement of general interpretation of published 2018 report, distinction from previous catastrophic/infanticide scenarios and ritual-dog conjecture, not proof all bodies naturally died.",
+      "does_not_support": "An interview is not technical chapter2 bone measurements or verified bacterial autopsy diagnoses. Same investigator group as S330 and S331, not three independent archaeological samples."
+    },
+    {
+      "id": "S333",
+      "type": "W_Flint_Dibble_2019_AJA_book_review_Agora_Bone_Well_full_HTML_read_independent_methodological_critique",
+      "url": "https://ajaonline.org/book-review/3969/",
+      "access": "AJA_2019_OPEN_FULL_BOOK_REVIEW_HTML_DIRECT_READ_NOT_ORIGINAL_2018_MONOGRAPH_CH2",
+      "read_scope": "2026-11-06 R02-AB read complete W. Flint Dibble 2019 American Journal of Archaeology book review of 2018 The Agora Bone Well including summaries of chapter2 (13,018 human bone specimens/nearly460 infants, 16–18 month previously abused infant, 6–8 month hydrocephalic infant survived months with care, preterm/undersized births 34%, cranial infection pathologies 25%) and his two methodological challenges: lack of raw individual bone length biometric appendix prevents independent replication of age modeling, and caution about prematurely excluding future DNA/isotopic methods. No original chapter2 pages obtained.",
+      "supports": "A distinct specialist's full argument and serious reproducibility criticism; a counterexample to blanket absence of care (hydrocephalic infant) alongside evidence repeated child harm within same deposit. Reviewer distinguishes cemetery mortality from infanticide, no guaranteed individual cause.",
+      "does_not_support": "Not primary 2018 report page or full raw data; bone count differs by 1 from another reviewer S334, cannot determine which exact value applies without original table. Independent review of this book not independent philosophical review of GitHub project."
+    },
+    {
+      "id": "S334",
+      "type": "Debby_Sneed_2019_BMCR_full_book_review_Agora_Bone_Well_same_author_as_2018_thesis_and_2021_article",
+      "url": "https://bmcr.brynmawr.edu/2019/2019.07.38/",
+      "access": "BRYN_MAWR_CLASSICAL_REVIEW_2019_COMPLETE_BOOK_REVIEW_HTML_READ_SAME_RESEARCHER_AS_S327_S328",
+      "read_scope": "2026-11-06 R02-AB read entire main 2019.07.38 review of the 2018 book written by Debby Sneed (S327 2018 thesis and S328 2021 article same scholar). Reports author's 2018 book at least459 infants/fetuses, 13,019 bone fragments, ca165–150 BCE (p8 of book) and accounts of trauma/child abuse vs severely impaired hydrocephalus older infant surviving with care; emphasizes book argument broadly natural mortality and cautions complex mixed causes. Original 2018 book chapter2 not read directly.",
+      "supports": "Informed external book review, specific finalized count and nuanced mixed-case interpretation, a direct reading of 2019 scholarly opinion; supports comparing 2013 449 MNI with 2018 459 final reported MNI.",
+      "does_not_support": "Does not independently verify published 2018 raw bone table; same researcher as earlier S327 and S328, not independent vote or external audit of GitHub work; does not prove one extra bone relative to S333 is a known typo."
+    },
+    {
+      "id": "S335",
+      "type": "Maria_Liston_2017_medical_research_interview_neonatal_cranial_infection_methodology_full_open_read",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5639337/",
+      "access": "OPEN_PMC_2017_EXP_THER_MED_PUBLISHED_INTERVIEW_FULL_DIRECT_READ_NOT_BONE_CULTURE_OR_2018_MONOGRAPH",
+      "read_scope": "2026-11-06 R02-AB read 2017 published medical interview full relevant text. Liston says circa one-third of inspected infant occipital bones exhibit reactive new endocranial deposition consistent with infection, but no soft tissue or blood can establish specific bacterial rather than viral causes; commingled cranial bones cannot reliably be reassembled into individuals, so bone-level frequencies must not be directly restated as share of distinct infants laboratory diagnosed. Mentions 165–150 BCE and phrase third-quarter of second century BCE, while 2018 monograph print p1 says second quarter; remain unresolved calendar-label inconsistency.",
+      "supports": "Direct investigator's methodological distinction pathological bone appearance vs definitive microbiological diagnosis, specimen denominator caution, separate from interviewer's introduction.",
+      "does_not_support": "Not 2018 final human-bone table; no confirmation which bacteria or proportion of all individual infants died from meningitis, and same Liston researcher does not count as independent replication."
     }
   ]
 }
