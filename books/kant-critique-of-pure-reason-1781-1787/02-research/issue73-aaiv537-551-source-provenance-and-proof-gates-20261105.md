@@ -611,3 +611,43 @@ COMP  <=>  m_A w+m_B w-m_A u_A-m_B u_B = 0  <=>  IMP
 - **还要读的真正上游问题**：`pro ratione inertiae materiae`的操作性含义、在更早的§§12–44或相关命题中是否被独立证明；需要查先行静力学/动力学文本，而不依赖本段再次声称。
 - **下一次页图目标已经具体化**：1716原书印刷第**13–14、112–116页**（尤其**114–115页/图48–49**），借e-rara Rar 5519、GWLB或Commons/IA任一能打开的1716扫描本做视觉复核，登记`bibliographic shelfmark + printed page + scan index + image URL + key line/figure`。在完成前不得声称1716原印已目视。
 - **独立审稿与工程约束不变**：Issue #73第一阶段审稿人须完全隔离先冻结再对照；PR #66仍Draft，K127不启动；不创建/启用/运行GitHub Actions/CI。
+
+
+## K. 2026-11-06｜赫尔曼Praenotanda §§11–12：上游的作用—反作用等量已被直接提出
+
+**隔离与范围**：`NONBLIND_COORDINATOR_UPSTREAM_PROOF_AUDIT`；不得交给Issue #73第一阶段独立审稿者；所有原典核查仍不等于最终哲学判决。不启动K127。
+
+### K1. 本轮新来源与实际核验等级
+
+1. **1716原印本的分节扫描PDF，可提取原印文字**：ETH-Bibliothek Zürich, Rar 5519, [*Phoronomia*, *Praenotanda*](https://www.e-rara.ch/download/pdf/1332471.pdf)，e-rara平台。已取得PDF正文文字并定位原印印刷页**3**（§§11–12），可辨拉丁关键句及上下文。尝试 web PDF 截图 p2/p3 多次超时，**本轮未成功目视该来源的目标页图**；证据定为 `1716_ORIGINAL_EDITION_SCAN_PDF_TEXT_LOCATED / PRINT_PAGE_VISUAL_NOT_VERIFIED`，不能写成已完成原印目视校勘。
+2. **2015双语译注：已目视**：Ian Bruce, [*Phoronomia Preface and Notes*](https://www.17centurymaths.com/contents/hermann/phoronomiapreface%26notes.pdf)，译文印刷第7–8页、拉丁重排第16页（PDF零基页7/15截图核查）；与1716扫描PDF可提取文字相互对照。证据 `2015_TRANSLATION_AND_LATIN_RETYPES_VISUAL_CHECKED`。
+3. **独立二手论证**：Marius Stan, [*Newton's Concepts of Force among the Leibnizians* (2017)](https://philpapers.org/archive/STANCO-2.pdf)，相关§§11–12与原书后段378–379讨论见印刷265–266页；本轮阅读公开PDF可提取文本，目视截图接口403，登记 `SECONDARY_PAPER_TEXT_READ/TARGET_PAGE_VISUAL_NOT_VERIFIED`。Stan的解释仍是竞争性历史哲学研究。
+
+### K2. §11–12的原文及论证职责
+
+[1716 §11—§12](https://www.e-rara.ch/download/pdf/1332471.pdf)的原印扫描文本和Ian Bruce 2015拉丁重排均呈现：
+- **§11** 将 `vis inertiae` 描述为**被动的抵抗力**（`Vis quaedam passiva`），可抗拒外来力量使物体静止/运动状态改变。例证为运动物体A撞向静止B，A失去部分运动力，B获得运动；若B没有抵抗，A不应失去相应运动。这里能证明至少要考虑阻力或双向反应，但**没有给出两端作用力强度或动量变化的完整数量等式**。
+- **§12** 写 `In hac Vi inertiae materiae fundata est Naturae lex, qua Cuilibet actioni aequalis & contraria est reactio`（1716 PDF OCR有长s及连字误识；引用采用经2015拉丁重排核正的形态）。即“在物质的惯性力中奠基一条自然法则，每个作用都有等量反向的反作用”。随后以`luctatio`（施动者与受动者的抗争）说明任何作用均离不开抗衡。
+- 所以 **§12是已被提前提出的等量法则**，并非从§220碰撞代数首次凭空诞生。这是本轮对旧J7–J12“上游依据未找到”说法的**实质修正**。应区分“文本上先于”与“证明上独立成立”。
+
+### K3. 新依赖图与未闭合桥梁
+
+```text
+§11 经验/概念层：无被动抵抗则碰撞无法改变运动
+     └──> §12 主张：作用—反作用量值等同且方向相反
+                         └──? §220 碰后整体运动量等于碰前和/差 [COMP]
+                                      └──> 非弹性共同后速 / 质心速度不变
+```
+
+- `§11→§12`：定性抵抗或`luctatio`可以支持“存在反作用”，但**量值等于多少**并未凭一句“双方在斗争”被证明。旧H2相同相对轨迹但不等强的弱模型可作**有限逻辑测试**，不宣称覆盖赫尔曼所有定义。
+- `§12→§220`：作为**学说中先已提出的原则**，§12可能提供§220合成动量规则的背景根据。但§220显见推导**没有直接写§12为引用节号**，因此既不能宣称他明确以§12作演绎前提，也不能仅凭未写节号就认定完全证明独立。
+- `§220 COMP⇔IMP`：在封闭、固定质量、完全非弹性、共享后速的二体模型内，`(m_A+m_B)w=m_Au_A+m_Bu_B`与`m_A(w-u_A)=-m_B(w-u_B)`代数等价（J11已详列）；故如把§12等量法则用作COMP的论据，再把COMP宣称为等量法则之独立证明，将陷入依赖上的循环。若§220借`pro ratione inertiae materiae`的别的独立公理，必须找到、完整复核。
+- 此处**不能**判`PROVEN_CIRCULAR`，因为赫尔曼全书前后具体力学论证尚未穷尽，尤其附录**原书378–379页**还对作用/反作用作定义区别。可暂判 `EXPLICIT_UPSTREAM_EQUAL_REACTION_FOUND / QUANTITATIVE_DERIVATION_NOT_ESTABLISHED_IN_§11_12`。
+
+### K4. 与康德AA IV546–547的真正关系
+
+- 赫尔曼是康德“数学力学”可能沿袭的**历史传统候选**；现有材料仍未直接证明康德1786在AA IV546指名援引赫尔曼§220。
+- 康德的哲学证明缺口需按两条路径分别核验：`Hermann §11→§12→§220`的量值根基，和`Kant AA IV545–547`从空间相对关系/物质量度到动量及力值等量的转换。
+- 赫尔曼的`vis inertiae`—主动/受动对抗框架是牛顿`vis impressa`—相互作用框架的**竞争解释**，不应把两者的`action/reaction`词面相同当作物理量完全等同，参见 Stan 2017。
+- 下一轮优先核读 **原书附录378–379** 对`actio/reactio`的进一步解释，以及对§12量值等同的真正证明效力；并争取用GWLB/e-rara完成1716原印§§11–12及§220目标页图视觉确认。
+- Issue #73真实独立盲审仍待未预读的审稿人完成；当前项目继续原材料隔离。保留PR #66 Draft、PR #62冻结报告、不触发Actions/CI，不启动K127。
