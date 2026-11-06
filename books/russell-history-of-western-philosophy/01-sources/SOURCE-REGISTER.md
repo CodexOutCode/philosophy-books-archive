@@ -483,3 +483,11 @@ All exact access limits and next steps: [R01-K cards](../02-annotations/R01-k-wi
 - **S335** Maria Liston 2017 《Experimental and Therapeutic Medicine》完整访谈 https://pmc.ncbi.nlm.nih.gov/articles/PMC5639337/ ：枕骨颅内新骨形成可支持感染病因推断、但缺乏血液/软组织和个体归属，不能把病理骨片百分比写成婴儿的病原学确诊率；“第三季度”的英文季度标签与2018原书p1“第二季度”矛盾，待进一步核出版原文/含义。
 
 R02原卡 **R02-C05** 已回写新的`historical_pressure`、`logical_pressure`、`revision_trigger`及引用S330–S335。见[研究正文](../02-annotations/R02-ab-agora-primary-reports-review-audit.md)、[判决矩阵](../03-comparisons/R02AB-AGORA-WELL-EVIDENCE-REVISION-MATRIX.md)、[访问](../05-audit/R02AB-ACCESS-LOG.md)、[机读审计](../05-audit/R02AB-TARGETED-REVIEW.json)。当前来源**329→335**，27卡仍provisional、0 verified，不运行Actions/CI。
+
+## R02-AC（2026-11-07）｜《理想国》460c／《蒂迈欧篇》19a一致还是冲突？真正的两支古典学解释
+
+- **S336**：A. S. Ferguson, “Marriage Regulations in the Republic”, *The Classical Quarterly* **10(4),1916:177–189**，官方Cambridge https://www.cambridge.org/core/journals/classical-quarterly/article/abs/marriage-regulations-in-the-republic/57BAD159C3526987AC4A68FB971C9A77 。本轮**实读出版社Extract及公开原刊脚注**，重点p186 n2对Tim19a转送、p188 n1–2对是否仅第三卷、p189 n1/3对总结与原对话相容性的论据；**完整13页文章主体未取得，不能称全文读毕**。这提供“跨篇协调”的确切学者解释方向。网页2009发布日期是电子上架，不是该论文最初发表年份。
+- **S337**：G. M. A. Grube, “The Marriage Laws in Plato's Republic”, *The Classical Quarterly* **21(2),1927:95–99**，官方Cambridge https://www.cambridge.org/core/journals/classical-quarterly/article/abs/marriage-laws-in-platos-republic/F0ED07E46B723F3DF3466778EA462E4F 。本轮**实读出版社Extract和原刊p95 n4、p99 n3等公开脚注**：一条直接声称柏拉图主张杀婴，后一条断言Timaeus与Republic在此冲突、引Adam附录。**完整论文主体没有读到；Grube所引Adam原作也未本轮直接读取**。其将反对者归因“基督教偏见”的评价不是文献学证据，也不能拿去攻击当代学者。
+- 本批真正修改原卡 **R02-C05**：**Timaeus19a的非致死转送旁证依然成立，但跨篇相容性/两者是否同一子群仍是必需证明的桥梁，不能将其作为绝对推翻Republic460c致死解释的唯一证据**。历史R02-Z/AA/AB审计保留，无虚假新verified。
+- **2018《The Agora Bone Well》第二章仍阻塞**：合法21页出版社PDF预览 https://api.pageplace.de/preview/DT0400.9781621390350_A36048306/preview-9781621390350_A36048306.pdf ，本轮明确目视PDF索引7目录、10插图表、15初章p1，图24骨统计所在印p40**不在预览**；不假定13,018 vs 13,019已解决。Russell1945真正First Printing pp111–112与1946版原页亦未得到；不得将网络Fourth Printing假称首印。
+- [研究正文](../02-annotations/R02-ac-ferguson-grube-conflict-of-witnesses.md)｜[最强解释竞争矩阵](../03-comparisons/R02AC-CROSS-DIALOGUE-COMPETING-READINGS.md)｜[真实访问](../05-audit/R02AC-ACCESS-LOG.md)｜[机器审核](../05-audit/R02AC-TARGETED-REVIEW.json)。来源定位卡**335→337**，R02原27卡全provisional、0 verified，不运行/触发Actions/CI。
