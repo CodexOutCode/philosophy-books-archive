@@ -2918,6 +2918,33 @@
       "read_scope": "2026-11-06 R02-Z read visible translated Republic V459e–461e and note titled 'Promotion, Demotion and Infanticide' on an online presentation of Desmond Lee's translation and commentary; this is selected chapter/note not full book. Exact Penguin printing/dated edition not independently verified from book page images. Text distinguishes subordinate guardian children redistributed in Timaeus 19a from disabled children, out-of-age births, unapproved parentage, for which it argues historically probable infanticide/exposure; discusses but only references Adam, Popper, Levinson, Rankin.",
       "supports": "One genuine, directly read modern translator/editor's nuanced argument showing intra-modern-scholarship nonidentity of reclassification and infant exposure, and putting the Plato Timaeus 19a comparandum to use. Highlights missing administrative details for class transfer.",
       "does_not_support": "Does not prove infanticide for each ancient child group, does not constitute scholarly consensus or independent review of this project; no original page images verified; author citations to Rankin, Levinson, Adam, Popper not independently read here. Does not verify Russell 1945 original printing."
+    },
+    {
+      "id": "S327",
+      "type": "Deborah_Sneed_2018_UCLA_archaeology_doctoral_dissertation_full_open_PDF_selected_substantive_pages_read",
+      "url": "https://escholarship.org/content/qt9jg5z235/qt9jg5z235.pdf",
+      "access": "OFFICIAL_UCLA_OPEN_DISSERTATION_PDF_SELECT_PAGES_READ_AND_MOST_SCREENSHOTS_VERIFIED_NOT_ENTIRE_DISSERTATION_READ",
+      "read_scope": "2026-11-06 R02-AA directly read Deborah Sneed (2018), The Life Cycle of Disability in Ancient Greece, UCLA PhD Archaeology, dissertation Ch1 printed pp44–47 (Plato Republic460c and Timaeus19a, Aristotle Politics1335b), pp71–72 (feeding vessel/cleft-palate evidentiary limits and 449 infant Agora well deposit), pp74–75 (natural deaths vs disputed exposure). Actually successful original PDF page screenshot 0-index63,64,65,66,90,91,94; index93 screenshot failed timeout, printed 74 inspected via extracted PDF text. Read table of contents and abstract. DID NOT read entire PhD, all chapter 1, source studies Liston and Rotroff 2013, Adam/Patterson/Viljoen originals.",
+      "supports": "External substantive scholarship explicitly contrasts Republic 460c's no explicit killing verb with Timaeus 19a redistribution plus later re-promotion for inferior offspring, while advancing contested interpretive extension to disabled children. Separates philosophical ideal prescriptions from actual fourth century practice; counterevidence from medical treatises and care tools. Well with 449 infant remains is not proof all died by infanticide; object-to-individual association is indeterminate.",
+      "does_not_support": "Cannot prove disabled Republic subgroup always lives, nor that Republic conceals no lethal euphemism. Cannot verify all infants never killed, nor frequency estimates for all Greek city-states. The well is later Hellenistic (175–150 BCE), not contemporary state in the Republic; Liston-Rotroff original not read. No Greek textual critical manuscript or Russell original 1945 printing."
+    },
+    {
+      "id": "S328",
+      "type": "Sneed_2021_Hesperia_peer_reviewed_published_study_OFFICIAL_ABSTRACT_ONLY",
+      "url": "https://www.ascsa.edu.gr/publications/hesperia/article/90/4/747-772",
+      "access": "OFFICIAL_HESPERIA_JOURNAL_TITLE_BIBLIOGRAPHIC_AND_ABSTRACT_READ_FULL_ARTICLE_NOT_READ",
+      "read_scope": "2026-11-06 R02-AA read official Hesperia American School of Classical Studies at Athens publisher page for Debby Sneed, Disability and Infanticide in Ancient Greece, Hesperia 90(4)(2021):747–772, including title, date, volume and the publisher-hosted ABSTRACT. Did not fetch actual 26pp journal article or review its citations and page images. SAME SCHOLAR as S327 2018 thesis, NOT a second independent person's confirmation.",
+      "supports": "Official peer-reviewed publication abstract reports author contests supposed universal or lawful disabled-infant killing/exposure in ancient Greece based on literary, material and osteological evidence; useful chronology for modern scholarly debate and distinction between historical reality and Plato's utopian proposal.",
+      "does_not_support": "No substantive original article paragraphs beyond publisher abstract read, so cannot claim 2021 full article reviewed or specific methodological revisions from 2018 thesis; publication not independent external peer review of this project; cannot prove absolute historical zero-exposure."
+    },
+    {
+      "id": "S329",
+      "type": "Matthew_Dillon_2016_Disabilities_in_Antiquity_book_chapter_university_repository_OFFICIAL_ABSTRACT_ONLY_opposing_position",
+      "url": "https://rune.une.edu.au/entities/publication/b49346e6-dfa1-4d32-8393-a7919036bc42",
+      "access": "UNIVERSITY_OF_NEW_ENGLAND_REPOSITORY_OFFICIAL_BOOK_CHAPTER_ABSTRACT_METADATA_ONLY_NO_FULL_CHAPTER",
+      "read_scope": "2026-11-06 R02-AA read University of New England official repository title, author, publication year 2016, Routledge chapter in Disabilities in Antiquity pp167–181 and the full publicly posted abstract. Abstract states author considers Spartan infant inspection/disposal law and widespread permission of exposure, contrary to Sneed, but actual scholarly footnotes, material corpus, and precise caveats in 15-page chapter were not read.",
+      "supports": "Documented contrary scholarly position exists and should not be suppressed when assessing historical exposure in Greek cities; specifically challenges overly categorical minimization of ancient infanticide. Provides precise full-text retrieval target.",
+      "does_not_support": "Cannot adjudicate whether Dillon misreads Plutarch or adduces independent evidence, cannot claim his full argument or footnotes checked, cannot automatically transfer Spartan or abstract historical exposure to Plato's hypothetical guardian policy."
     }
   ]
 }
