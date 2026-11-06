@@ -6,8 +6,8 @@ Repo `Urizums/edit-Philosophy-book-adaptation`, branch `research/russell-r00-r03
 
 - [R07-E原创研究正文](../02-annotations/R07-e-locke-condillac-french-sensationism-impact.md)：洛克两种观念来源→孔狄亚克1746符号/语言理论→1754雕像与作者对视觉距离自我更正→19世纪已存在的影响史Fowler。
 - [四张定点新论证卡](../02-annotations/R07E-LOCKE-CONDILLAC-CLAIMS.json)｜[原典影响矩阵](../03-comparisons/R07E-LOCKE-CONDILLAC-IMPACT-MATRIX.md)｜[实际访问日志](../05-audit/R07E-ACCESS-LOG.md)｜[机读自审](../05-audit/R07E-TARGETED-REVIEW.json)。
-- 原`R07D-C03`真实回写`original_work_followup`和`critic_expertise`：不再只写六个名字“缺席”，给出哲学变化的具体部分和1846/1946版本禁外推；总史研究`R07-reception.md`已追加新的修订论证。
-- 来源卡**343→349**：S344 Locke1853再版II.i.2–4；S345 Condillac1746两个法文一印页的**尚未校对在线文字**（没有原扫描影像目视）；S346 Condillac1754`Dessein`作者直接承认178?注意是**1746**误判视觉空间，`Avis`与嗅觉雕像第一部及触觉第二部（1754Wikisource标proofread/validated，但没看古原页图）；S347 SEP Condillac2017研究§1、3–6；S348 Fowler19世纪《Locke》第XII章**直接读本人旧史学论证**；S349 Le Monde1947年原档实际可见段落谈Georges Le Roy同年编辑Condillac著作、此前学位研究Condillac和Maine de Biran，并有1937书/1940评论和SEP出版社书目互证。
+- 原`R07D-C03`真实回写`original_work_followup`和`critic_expertise`：不再只写六个名字“缺席”，给出哲学变化的具体部分和1945/1946版本禁外推；总史研究`R07-reception.md`已追加新的修订论证。
+- 来源卡**343→349**：S344 Locke1853再版II.i.2–4；S345 Condillac1746两个法文一印页的**尚未校对在线文字**（没有原扫描影像目视）；S346 Condillac1754`Dessein`作者直接承认在**1746**旧作中误判视觉空间，`Avis`与嗅觉雕像第一部及触觉第二部（1754Wikisource标proofread/validated，但没看古原页图）；S347 SEP Condillac2017研究§1、3–6；S348 Fowler19世纪《Locke》第XII章**直接读本人旧史学论证**；S349 Le Monde1947年原档实际可见段落谈Georges Le Roy同年编辑Condillac著作、此前学位研究Condillac和Maine de Biran，并有1937书/1940评论和SEP出版社书目互证。
 - 旧S11/S24 Russell第四印次衍生正文新增实读范围：BookIII XIII约604–608、XV约641–642、XIX约688–690；**Russell确实写法国非Rousseau派的Locke继承、Voltaire传播、Helvétius和Condorcet的思想**，因此**法国传统彻底缺席指控为错**。但他没有解释Condillac特殊的语言与感官发生论、1754作者内修订，**此支哲学论证被压缩/遗漏**是真正可操作的批评。
 - **Le Roy个人背景的新解释**：这位1947年的Dijon书评人也是1947《Oeuvres philosophiques de Condillac》编辑且研究过Maine de Biran；不应用“他自己专研所以一定对/一定偏私”的粗糙推理替代内容讨论。其书评所评是1946 UK一印，而我们查的是第四印衍生网稿，`find Condillac`没命中只属于该见证，**不能宣已核1946UK全书零次提名**。
 
