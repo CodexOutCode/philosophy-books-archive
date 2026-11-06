@@ -2999,6 +2999,24 @@
       "read_scope": "2026-11-06 R02-AB read 2017 published medical interview full relevant text. Liston says circa one-third of inspected infant occipital bones exhibit reactive new endocranial deposition consistent with infection, but no soft tissue or blood can establish specific bacterial rather than viral causes; commingled cranial bones cannot reliably be reassembled into individuals, so bone-level frequencies must not be directly restated as share of distinct infants laboratory diagnosed. Mentions 165–150 BCE and phrase third-quarter of second century BCE, while 2018 monograph print p1 says second quarter; remain unresolved calendar-label inconsistency.",
       "supports": "Direct investigator's methodological distinction pathological bone appearance vs definitive microbiological diagnosis, specimen denominator caution, separate from interviewer's introduction.",
       "does_not_support": "Not 2018 final human-bone table; no confirmation which bacteria or proportion of all individual infants died from meningitis, and same Liston researcher does not count as independent replication."
+    },
+    {
+      "id": "S336",
+      "type": "A_S_Ferguson_1916_Classical_Quarterly_Marriage_Regulations_in_the_Republic_publisher_extract_and_numbered_notes_partial_direct_read",
+      "url": "https://www.cambridge.org/core/journals/classical-quarterly/article/abs/marriage-regulations-in-the-republic/57BAD159C3526987AC4A68FB971C9A77",
+      "access": "CAMBRIDGE_OFFICIAL_PUBLISHER_EXTRACT_AND_PRINT_PAGE_ANNOTATED_FOOTNOTES_186_188_189_DIRECT_READ_FULL_ARTICLE_BODY_NOT_READ",
+      "read_scope": "2026-11-07 R02-AC visited Cambridge original journal article A. S. Ferguson 1916 The Classical Quarterly 10(4):177–189; specifically directly read publisher full Extract and public Notes at original printed p186 n2 (Timaeus 19a Greek statement of transfer), p188 n1–2 (Timaeus not solely referencing Republic book3; Aristotle class interchange noted) and p189 n1,3 (summary allows supplement/reconciliation, author warns against assumed contradiction); reviewed p177 original note2 specifying interpretative not historical question. Publisher online publication dated 2009-02-11 but original journal is 1916. Article main body pp177–189 NOT legally read in full; no PDF original page image.",
+      "supports": "An author-developed 1916 scholarly harmonization view of Republic guardian offspring displacement and Timaeus 19a later education/promotability as explanatory supplement, shows this is a genuine textual debate historically rather than a recent novel discovery.",
+      "does_not_support": "Does not demonstrate an uncontested meaning of Republic460c or fate of disabled children; cannot claim Ferguson full argument / all text or original printed scans have been read; does not itself give ancient manuscript variants; any claim he was directly answered by Grube1927 not established."
+    },
+    {
+      "id": "S337",
+      "type": "G_M_A_Grube_1927_Classical_Quarterly_Marriage_Laws_in_Plato_Republic_publisher_extract_and_specific_footnotes_partial_direct_read",
+      "url": "https://www.cambridge.org/core/journals/classical-quarterly/article/abs/marriage-laws-in-platos-republic/F0ED07E46B723F3DF3466778EA462E4F",
+      "access": "CAMBRIDGE_OFFICIAL_PUBLISHER_EXTRACT_AND_PRINT_PAGE_95_NOTE4_99_NOTE3_DIRECT_READ_ARTICLE_BODY_UNAVAILABLE",
+      "read_scope": "2026-11-07 R02-AC visited Cambridge original paper by G. M. A. Grube The Classical Quarterly vol21 issue2 April 1927 pp95–99. Directly read official publisher abstract/extract, publicly visible footnote at printed p95 n4 claiming Plato unambiguously recommends infanticide (and asserting Christian prejudice in opponents), printed p99 n3 stating Timaeus directly contradicts Republic on infanticide and citing J. Adam Book V appendix; further some notes on guardian marriage groups. Full article main narrative not read or page image verified. 2009 online posting is NOT original publication year.",
+      "supports": "Direct author scholarly counter-reading explicitly holds Timaeus does not simply settle Republic lethal interpretation, due to actual tension across summaries; necessary competing interpretation against too strong inference from Timaeus19a. Read source's words and page-note attribution, not secondhand summary.",
+      "does_not_support": "Author confidence and jab at opponent motives not an independently proven fact; cannot claim J. Adam original 1902 appendix inspected or Grube's full line-by-line proofs read; can't infer historical Greek infant mortality or any specific first printing of Russell from this."
     }
   ]
 }
