@@ -1,0 +1,8 @@
+# R07-D｜真正阅读范围、版次和验证级别（2026-11-07）
+
+- **新S343：Georges Le Roy 1947完整原始书评**，*Revue Philosophique de Louvain* tome45 no8 pp355–357。已逐页进入Persée单篇正文： https://www.persee.fr/doc/phlou_0035-3841_1947_num_45_8_4116_t1_0355_0000_2 （p355）、?pageId=T1_356（p356）、?pageId=T1_357（p357）。**三页完整可见法文HTML文字已逐页实读**，包括p355思想/社会史框架、p356宗教/科学与凝聚/自由、p357拉丁教父批评和法国哲学家遗漏；末页有Georges Le Roy (Dijon)署名。网站标出原印页、可看页图，但本次仅实际读在线文字、**没对原刊影印三页逐页目视检查，也没有PDF图**；仅作为完整开放评论原文的文字见证，不主张影像学核验。
+- **评论对象的版次**：Le Roy p355首句记1946 London George Allen & Unwin **916pp**，不是S11/S24美国自称1945 Fourth Printing重排稿，二者可比较结构不可保证逐字同文。1954 Gueroult书评的法译本是另一个书评、另一个版本，不能混同。
+- **原Russell S11/S24旧见证新用**： https://russell-j.sakura.ne.jp/cool/HWP_1945.pdf 网页PDF在本批打开、PDF screen index0**成功**显示版权1945而`Fourth Printing`和PDFCROWD；通过文本层读Preface/Intro约ix–xvi及目录（各章类型与人物分配）用于比对Le Roy。没有1945美版**第一印次实页**，没有1946英版实体目录与索引；`find`在PDF文本源的某些人名未命中，但只凭该部分可检索工具**不能证明整个1946英国版零次提及**。仅能说目录无其独立章、原书评称一些人未获处理。
+- **旧S109：Russell Wahl**“The Reception of Russell’s A History of Western Philosophy” ，*Russell: the Journal of Bertrand Russell Studies* n.s.39 Summer **2019** pp46–56（旧卡误写2026）。官方 https://mulpress.mcmaster.ca/russelljournal/article/download/4069/4493/11384 现通过Web **PDF文字解析成功**，实读p46–54关于Berlin、Ratner、Cunningham、Broad与**p53–54 Le Roy及1954 Gueroult**，浏览结语与引文目录；**Web screenshot index0返回Not Authorized**（可能页面服务对截图跳转限制），不声称此PDF原页图已经视觉校验。这是2019现代**二手比较研究**；引述各原评论人须回到他们各自原始评论，不把Wahl转述当新一位1947评论家。
+- **已有其余**：Berlin1947旧S101/S205与Broad1947旧S111分别已在旧轮有主体读证；本批没有重作其原刊影像校验，第三位Le Roy的独立性只相对评论**作者身份**，不是本项目盲审。
+- **未得**：1946 UK一印全页影印与索引、1945US第一印、对六名哲学家逐一可复现的全书零提及统计、外部审读研究卡。全部claim provisional；不创建/启用/触发/运行GitHub Actions/CI；仅本私有仓库Russell分目录变更。
