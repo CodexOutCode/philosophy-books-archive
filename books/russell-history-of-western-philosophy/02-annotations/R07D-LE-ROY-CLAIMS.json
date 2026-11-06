@@ -50,10 +50,19 @@
         "S343",
         "S11",
         "S24",
-        "S109"
+        "S109",
+        "S344",
+        "S345",
+        "S346",
+        "S347",
+        "S348",
+        "S349"
       ],
       "status": "provisional",
-      "independent_review": false
+      "independent_review": false,
+      "original_work_followup": "R07-E真原典对读给出可验证理论损失：Locke II.i.2–4 sensation/reflection → Condillac1746语言和符号对记忆/想象 → 1754作者明说修正旧视觉空间判断，嗅觉雕像不能直接认识外物，触觉引入空间。但Russell第四印衍生正文Book III ChXIII/XV/ChXIX明确写法国非Rousseau之Locke继承人、Voltaire传播以及Helvétius/Condorcet；故批评是遗漏‘独特理论改造链’，不是漏掉所有法国经验论。",
+      "critic_expertise": "R07-E发现Le Roy(Dijon)本人在1947年主持出版Condillac Oeuvres philosophiques首卷，Le Monde 1947-09-12介绍他曾以Condillac/Maine de Biran为学位研究对象；有1937专著La psychologie de Condillac的1940 Persée学刊评述与SEP书目佐证。此处只是评论人的专业背景，既不能保证‘UK1946全书名字无一次’，也不能人格化揣测偏私。",
+      "last_targeted_review_batch": "R07-E"
     },
     {
       "id": "R07D-C04",
