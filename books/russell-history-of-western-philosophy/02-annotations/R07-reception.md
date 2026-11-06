@@ -141,3 +141,9 @@
 此轮实读**Le Roy 1947法语评论p355–357**，不把他当柏林和Broad的简单第三票。Le Roy主要肯定Russell的政治社会背景和科学/神学之间的整体论题，批评部分拉丁教父处理浅及法国哲学人物严重缺位；与Berlin“社会材料常与具体思想脱节”的重点形成可研究的**评价标准差异**，而非证明某人掌握了真理。回读Russell第四印次转录序言的自选标准：人物所占篇幅按历史**影响力**分配，Spinoza哲学更优秀但Locke影响更广；为了避免流于几句摘要而刻意舍弃若干人物。因此Le Roy的批评应转为研究问题：被舍弃的Condillac/Maine de Biran/Comte等是否形成Russell“哲学与社会互为因果”的**实际缺失连接**，不能只从目录缺章节就推全书未出现某人名字。
 
 本轮还直接读Russell Wahl2019 McMaster官方PDF正文重点页46–54，旧S109/S06记载应更正原初2019而非2026，且属于**同一现代研究**，不是第四名1947评论家；PDF page screenshot被限制没有图核。见[完整R07-D研究](R07-d-georges-le-roy-1947-complete-review.md)、[四卡](R07D-LE-ROY-CLAIMS.json)、[比较矩阵](../03-comparisons/R07D-LE-ROY-SELECTION-CRITIQUE-MATRIX.md)。新增四卡依然provisional，独立审读和UK1946原书索引仍未完成。
+
+## R07-E：Le Roy1947的删选批评可以用原典反驳和部分证实
+
+继续对照[真实洛克—孔狄亚克原典研究](R07-e-locke-condillac-french-sensationism-impact.md)而非堆更多1947评论书目。本轮查明评论者Georges Le Roy在**1947年本身正作为Condillac作品编辑者**（同期《Le Monde》报导其此前研究Condillac和Maine de Biran）——这是研究专业性提示，不是他评价的中立性/正确性证明。Russell第三卷`Locke's Influence`确实说法国非卢梭派启蒙学人承继Locke、Voltaire推广英国思想；在别章谈Helvétius和Condorcet，并明确Helvétius将Locke简化成感觉论。**故“他完全不讨论法国感觉论”是过强的指控**。
+
+但从Locke《人类理解论》II.i.2–4 **感觉+反省两种经验来源**，到Condillac1746 **符号/语言促进记忆想象**，再到1754作者亲自更改视觉距离见解并用嗅觉与触觉分层的**雕像思想实验**，确有一条在Russell目录人物选择中难见的**理论改造史**。Fowler旧历史学第XII章已有这条过渡，而非今天突然创造。Le Roy的争议因此可以化成“罗素为了政治传播宏观线索而压缩认知心理学改造，使其自设历史影响标准出现何种内容损失”，不能说“所有被遗漏者都要单列专章”。对应机读`R07E-C01..C04`、原`R07D-C03`皆未独立审定。
