@@ -805,3 +805,36 @@ Q1=(1-3e)²+3(1+e)²=4+12e²
 - 对1716原印页§§11–12（p3）与附录pp378–379，已用e-rara实际截图再次核验，保持`ORIGINAL_PRINT_VISUAL_DONE`。仅§§220–221仍为`1716_SCAN_OCR + 2015_LATIN_RETYPE_VISUAL, ORIGINAL_TARGET_IMAGE_PENDING`。
 - **新研究的实质完成点：** `GATE-VIS-01 / SEMANTIC_CROSSWALK_DONE_WITH_OPEN_BRIDGE`、`RESTITUTION_DIAGNOSTIC_DONE`；**未完成：** `GATE-SCAN-220`、`ORIGINAL_KANT_1786_PRINT`、`ISSUE_73_INDEPENDENT_REVIEW`。
 - 下轮优先不是再写抽象反例，而是获得1716原印印刷p114–115/图48–49的实际图像，进行同页公式与图编号校勘；或在独立审稿人真正交付冻结报告后进行本非盲材料的第二阶段对照。不要触发CI，不改PR #66 Draft，不启动K127。
+
+
+## N. 2026-11-07｜1716书中图版的校勘分流：§220正文 ≠ Fig.48–49 图版本身
+
+**属性**：`NONBLIND_COORDINATOR_MATERIAL_BIBLIOGRAPHY`，只更新研究方法与实证材料定位；不得透露给Issue #73尚未冻结意见的独立审稿者；不启动K127。
+
+### N1. 本轮真正新核实的实物结构
+
+- 1716原书**不只是连续正文**。德国GWLB所存《Phoronomia》[1716年莱布尼茨藏本（Leibn. Marg. 182）](https://digitale-sammlungen.gwlb.de/resolve?PPN=1066518432)的馆藏结构明确在正文、附录和`Emendanda`之后**另列`In Figuris Supplenda`**，并逐张标出 **[Illustration:] No.1至No.12**。书目著录为`[11] Blatt, 401 Seiten, [1] Blatt, 12 gef. Blatt`，即含12张独立折叠图版。可见的[GWLB网页结构记录](https://digitale-sammlungen.gwlb.de/sammlungen/sammlungsliste/werksansicht?cHash=c1cb2fe7ac59fd69ef5f0c2bf67f16fc&tx_dlf%5Bdouble%5D=0&tx_dlf%5Bid%5D=4468&tx_dlf%5Bpage%5D=434&tx_dlf%5Bpointer%5D=13)支持该结构；[Wellcome另一1716藏本](https://wellcomecollection.org/works/fs8m9eab)亦记12幅折页图。
+- **注意双重编号：**`No.1–12`是整张折叠图版的编号，`Fig.48/49`是正文引用的**图号**，绝不能假设`Fig.48`与图版No.48同义、也不能把印刷页114–115称为“图48–49所在页面”。后续要先在图版里确认Fig.48/49具体画在哪张折叠版上，然后将**正文页面和图版页面分别**做原印目视。
+- 书内还有`In Figuris Supplenda`：这意味着**存在原书自己的图版补遗记录**，不能在未读取该记录时断言Fig.48/49未受补遗影响。**本轮没有获取补遗的原始内容**，故影响状态为`PLATE_ADDENDUM_RELEVANCE_UNKNOWN`，而非`FIG48_49_CORRECTED`。
+- Ian Bruce重排版的英文导言[2015双语译者入口](https://kirkmcd.princeton.edu/17centurymaths/contents/hermanphoronomia.htm)公开说明他为改善原书图版可读性，利用根特大学图版资源**重绘全部160幅图**，并指出原书文字与图表存在排印/标注错误。因此，先前在2015译注看到的Fig.48/49为**编辑重绘见证**，不能充当原印图形/符号已完成校勘。
+
+### N2. 针对§220–221的验收步骤由“二页”改为“四份证据”
+
+| 要核验的对象 | 当前已知可靠入口 | 必须得到的可验证结果 | 本轮状态 |
+|---|---|---|---|
+| `T114/T115`：1716原印正文pp114–115 | ETH Rar 5519、GWLB Leibn. Marg.182、IA University of Michigan扫描；原页号此前由IA扫描OCR定位 | 实物图像、段落/公式及图号引用，核对§220和§221，不混用2015重排页 | `ORIGINAL_TEXT_PAGE_VISUAL_PENDING` |
+| `PL48/PL49`：原印Fig48/49 | GWLB藏本明确有12张折叠图版的独立索引 | 找到具体`No.X`图版，目视Fig.48/49实际线条、字母、箭头、标注及其与正文几何等式的对应 | `PLATE_NUMBER_NOT_YET_MAPPED` |
+| `ERR`：原书图版补遗 | GWLB藏本`In Figuris Supplenda`条目 | 读取补遗原文，明确是否点名Fig.48、Fig.49或相关图版；未读取前不作“无更正”判断 | `CORRECTION_CONTENT_NOT_READ` |
+| `RETYPE`：2015译注/拉丁重排图 | Ian Bruce 2015 Chapter VI PDF，之前已目视英译/重排对应图 | 逐处登记现代重绘与1716印本的**证据等级差别**、命题XXXVIII的`211→221`笔误候选 | `MODERN_REDRAW_VISUAL_DONE / ORIGINAL_DIFF_PENDING` |
+
+### N3. 数字页序定位仅作为候选，不能写成已验
+
+- GWLB馆藏目录中`Praenotanda`入口指向阅览器 `tx_dlf[page]=29`。在无缺页/双页重叠的假定下，若原印p1对应该页，原印p114**可能**对应数字页序142，p115对应143；**未经实际打开这些PDF并看到页眉前，数字索引不能从算术候选升级为真值**。
+- 已真实通过GWLB阅览器点击并打开过一份单页PDF，结构为`https://digitale-sammlungen.gwlb.de/content/1066518432/pdf/00000434.pdf`，浏览器原页截图只显示折页前的空白衬页；它**只能证明该藏本有单页PDF接口**，不能证明任一目标页已获取、图版编号已对应。
+- E-rara平台的官方[接口文档](https://www.e-rara.ch/wiki/apiinfo)说明可通过题名视图的IIIF Manifest和单页VLID读取高清图像，或通过结构节点取得分章PDF；此前已成功取得同藏本`Praenotanda`与`Appendix`分章PDF。但本轮试探的若干未经实际链接证实的连续节点数字`1332472–1332479`均无法从当前浏览器验证，**不能杜撰它们为可用下载地址**。
+
+### N4. 对哲学证明的实质影响与交接
+
+康德AA IV546“数学力学已告诉我们”的推广问题仍是**数学定理前提**问题，而赫尔曼§220图像只能说明其**几何构造究竟表示什么**；一张可画出的几何图本身不能证明`collision momentum conservation`作为动力学前提非循环。若图版补遗影响线段/矢量标签，必须先校正图，再评估是否改变命题里的几何步骤。
+
+**本轮真实完成：**`ORIGINAL_1716_BOOK_STRUCTURE_AND_PLATE_APPENDUM_CONFIRMED`，将原“§220正文两页+图48/49”的含混任务拆为`T114/T115 + PL48/PL49 + ERR`；**尚未完成**1716原印目标页图、Fig48/49原印线条或补遗原文的目视。继续隔离独立审稿、保持PR #66 Draft、不运行Actions/CI、不启动K127。
