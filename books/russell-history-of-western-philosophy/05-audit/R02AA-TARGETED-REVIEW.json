@@ -1,0 +1,42 @@
+{
+  "schema_version": "0.1",
+  "batch": "R02-AA",
+  "date": "2026-11-06",
+  "previous": "R02-Z",
+  "target_card": "R02-C05",
+  "new_source_ids": [
+    "S327",
+    "S328",
+    "S329"
+  ],
+  "source_cards_before": 326,
+  "source_cards_after": 329,
+  "claim_count_before": 27,
+  "claim_count_after": 27,
+  "verified_after": 0,
+  "claim_status_after": "provisional",
+  "evidence_levels": {
+    "S327": "FULL_DISSERTATION_PUBLIC_SELECTED_PAGES_44_47_71_75_ACTUALLY_READ_AND_SCREENSHOTS_EXCEPT_74",
+    "S328": "PEER_REVIEWED_PUBLISHER_OFFICIAL_ABSTRACT_ONLY",
+    "S329": "UNIVERSITY_REPOSITORY_BOOK_CHAPTER_ABSTRACT_ONLY"
+  },
+  "findings": [
+    "Republic 460c lacks explicit kill verb; Timaeus 19a provides live reassignment for subgroup of lesser-guardian offspring, not full disabled/overage outcome",
+    "Sneed2018 textual analysis independently supports primary wording but same author's Sneed2021 journal abstract not second scholar",
+    "Historical disposal/infanticide frequency cannot be inferred from Plato's ideal legislation or Plutarch's later narrative",
+    "Agora well includes at least 449 infant remains and a feeder, but neither universally proves infanticide nor links feeder to a particular cleft-palate infant",
+    "Dillon2016 publisher abstract offers contrary interpretation about Spartan/Greek abandonment; full chapter remains unread",
+    "Russell transcription carries stronger compulsory abortion or infanticide summary, first print not verified"
+  ],
+  "unresolved": [
+    "Russell 1945 and 1946 physical pages",
+    "Greek scholarly critical apparatus at Rep 460c/461c",
+    "Original Liston and Rotroff 2013 article read directly",
+    "Sneed 2021 full article and Dillon 2016 full chapter",
+    "Independent project blind review"
+  ],
+  "russell_1945_first_print_verified": false,
+  "ancient_manuscript_checked": false,
+  "independent_project_review": false,
+  "github_actions_ci_used": false
+}
