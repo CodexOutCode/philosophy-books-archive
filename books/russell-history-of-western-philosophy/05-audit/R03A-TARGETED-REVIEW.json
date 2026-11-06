@@ -1,0 +1,63 @@
+{
+  "schema_version": "0.1",
+  "batch": "R03-A",
+  "date": "2026-11-07",
+  "target_card": "R03-C05",
+  "previous": "R02-AC",
+  "new_source_ids": [
+    "S338",
+    "S339"
+  ],
+  "sources_before": 337,
+  "sources_after": 339,
+  "R03_claims_before": 10,
+  "R03_claims_after": 10,
+  "claims_promoted": 0,
+  "all_R03_provisional": true,
+  "russell_1945_first_print_checked": false,
+  "original_kant_AB_facsimile_checked": false,
+  "independent_project_review": false,
+  "github_actions_ci_used": false,
+  "direct_primary_loci": [
+    "Russell S24 Fourth Printing-derived online Kant ch XX p715 lightning-thunder",
+    "Kant 1781 A-edition German electronic Second Analogy A189–A203 existing S26 expanded",
+    "Kant 1787 B-edition German electronic Second Analogy B232–B246 new S338"
+  ],
+  "new_scholarship": {
+    "id": "S339",
+    "scholar": "James Hutton",
+    "title": "Epistemic normativity in Kant's Second Analogy",
+    "journal_year": 2019,
+    "first_online": 2018,
+    "access": "Publisher official open FULL HTML, major argument sections actually read",
+    "limits": "Does not prove noumenal affection or verify Kant first editions, not project peer review"
+  },
+  "logical_gates": [
+    {
+      "issue": "Empirical objective order",
+      "finding": "Kant explicitly treats subjective apprehension vs object temporal succession in Second Analogy A189–211/B232–256; Russell cannot be credited with discovering that Kant never discussed this question",
+      "status": "DIRECT_TEXT_ESTABLISHED"
+    },
+    {
+      "issue": "Noumenal affection",
+      "finding": "Russell's dilemma about timeless things-in-themselves producing temporally ordered perceptions is stronger under two-object literal causal reading, and not answered by Second Analogy's causal law for appearances",
+      "status": "INTERPRETIVE_TENSION_OPEN"
+    },
+    {
+      "issue": "A/B edition conflation",
+      "finding": "A189 Principle of Production and B232 Principle of Temporal Succession according to Causality have distinct wording",
+      "status": "ELECTRONIC_ORIGINAL_LANGUAGE_PASSAGE_READ_NOT_FACSIMILE"
+    },
+    {
+      "issue": "Epistemic versus psychological causal explanation",
+      "finding": "Hutton2019 open full article argues inferential and normative constraints help make objective temporal content possible, against some causal readings",
+      "status": "PEER_REVIEWED_INTERPRETATION_NOT_CONSENSUS"
+    }
+  ],
+  "blocked": [
+    "Russell1945 and1946 genuine printed editions",
+    "Kant A/B actual original facsimile and textual apparatus",
+    "Independent philosophical project reviewer"
+  ],
+  "status": "provisional"
+}
