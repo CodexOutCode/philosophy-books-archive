@@ -1,0 +1,48 @@
+{
+  "schema_version": "0.1",
+  "batch": "R07-D",
+  "date": "2026-11-07",
+  "previous": "R03-B",
+  "source_count_before": 342,
+  "source_count_after": 343,
+  "source_new_ids": [
+    "S343"
+  ],
+  "existing_source_updates": [
+    "S109"
+  ],
+  "new_claim_file": "02-annotations/R07D-LE-ROY-CLAIMS.json",
+  "new_claim_ids": [
+    "R07D-C01",
+    "R07D-C02",
+    "R07D-C03",
+    "R07D-C04"
+  ],
+  "new_claims": 4,
+  "new_claims_status": "provisional",
+  "third_contemporary_review_full_prose_read": true,
+  "third_review_author": "Georges Le Roy",
+  "third_review_publication": "Revue Philosophique de Louvain 45(8)(1947):355–357",
+  "third_review_source_scope": "All THREE numbered French HTML transcription pages 355,356,357 via Persée actually read",
+  "third_review_page_facsimile_verified": false,
+  "reviewed_original_book_edition": "1946 UK London George Allen & Unwin, 916pp",
+  "russell_1945_first_print_verified": false,
+  "uk_1946_full_book_index_or_physical_pages_checked": false,
+  "wahl2019_text_selected_read": true,
+  "wahl2019_pdf_screenshot_success": false,
+  "independent_project_review": false,
+  "github_actions_ci_used": false,
+  "evidence_classes": {
+    "S343": "FULL_THREE_PAGE_CONTEMPORANEOUS_ORIGINAL_REVIEW_HTML_TEXT_NOT_FACSIMILE_COLLATION",
+    "S109": "2019_FULL_PDF_TEXT_EXTRACTED_SELECTED_SUBSTANTIVE_SECTIONS_READ_SCANNED_SCREENSHOT_FAILED",
+    "S11": "US_FOURTH_PRINTING_DERIVATIVE_PREFACE_AND_TABLE_CONTENTS_NOT_1946_UK_ENG_FIRST"
+  },
+  "discoveries": [
+    "Le Roy simultaneously praises Russell's socially contextual history of philosophy and clear synthesis and criticizes superficial treatment of Latin Fathers and omissions of influential French philosophers",
+    "Full review makes no claim that every other philosopher summary is inaccurate",
+    "Russell explicit Preface selection policy is historical influence and avoidance of very short digests, creates testable internal tension rather than requirement to include all thinkers",
+    "Reviewer claims Condillac/Biran/Comte/Renouvier absent in 1946 UK, but only no stand-alone chapter verified in separate fourth-printing US derivative, zero name frequency NOT independently verified",
+    "Modern Wahl citation page states original 2019, previous repository source S109 wrongly called 2026"
+  ],
+  "next": "Direct read of original French philosophical works paired with Russell Locke or Rise of Science and influence-chain audit, or independent review, not more metadata"
+}
