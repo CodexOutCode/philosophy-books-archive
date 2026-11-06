@@ -1,0 +1,75 @@
+{
+  "schema_version": "0.1",
+  "batch": "R07-E",
+  "status": "provisional_not_independently_reviewed",
+  "scope": "Russell Locke XIII/XV and Rousseau XIX fourth-printing online text vs Locke II.i, Condillac1746/1754 first edition indexed French pages, Fowler nineteenth-century Locke history, Le Roy editorial expertise",
+  "claims": [
+    {
+      "id": "R07E-C01",
+      "focus": "Russell的法国经验主义不是空白，但缺孔狄亚克的概念改造",
+      "review_locator": "R07-D Le Roy1947 p357; Russell online Book III XIII p604–608, XV pp641–642, XIX Rousseau Helvetius/Condorcet paragraphs",
+      "russell_primary_comparison": "XV explicitly has non-Rousseau French philosophers as Locke heirs and Voltaire as main transmitter; XIX treats Helvetius and Condorcet, describing Helvetius as a simplified Locke, while Condillac search in this one fourth-printing descendant returned no match.",
+      "finding": "Reject all-or-nothing charge that Russell ignores French Locke followers. More precise claim: selection preserves diffusion/politics and one simplified sensationist route, but neglects Condillac's psychology of experience and sensory genesis.",
+      "caveat": "No original 1946 UK full index or 1945 US first print search, thus 1947 review's ‘not even names’ remains reviewer's claim not project-verified zero hit.",
+      "source_ids": [
+        "S343",
+        "S11",
+        "S24",
+        "S344",
+        "S345",
+        "S346",
+        "S347"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R07E-C02",
+      "focus": "Locke两源与孔狄亚克从观念起源到心理能力产生的方法变动",
+      "primary_locator": "Locke Essay II.i.2–4; Condillac 1746 vol1 Section II chapter IV (signs and memory), vol2 Section I chap I (language action); Condillac1754 first part chap I and second part touch",
+      "finding": "Locke takes sensation+reflection as empirical sources of ideas; Condillac develops a more ambitious experiential genesis of operations and signs, and 1754 sensory-statue thought experiment differentiates odor from recognition of spatial externality. Explicit 1754 author admission retracts prior innate depth-vision claim against Locke.",
+      "strongest_reading": "Missing Condillac means Russell's abridged history underrepresents a nontrivial theory-construction branch rather than merely one French proper name.",
+      "counterpoint": "Condillac project itself has empirical and philosophical weaknesses (SEP §6 strong vs weak reading); Locke II.xix already contains differentiated attention/memory operations. Do not declare Condillac originated all elements ex nihilo.",
+      "source_ids": [
+        "S344",
+        "S345",
+        "S346",
+        "S347",
+        "S11"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R07E-C03",
+      "focus": "1947评论家的研究身份与同年孔狄亚克文献工程",
+      "review_locator": "Le Roy review1947 p357 signature Dijon; Le Monde Actualité de Condillac 12 Sep1947; SEP bibliography Le Roy ed. 1947–51; Persée 1940 review of 1937 Le Roy monograph",
+      "finding": "Georges Le Roy (Dijon) writing Russell review had his own Condillac/Maine de Biran research and edited Condillac philosophical works in 1947; this is documented contextual expertise and explains why he considered their omission consequential.",
+      "counterpoint": "Professional expertise does not prove a critic's factual assertion that particular 1946 UK book never prints a name; do not infer improper motivation or that he represents all France.",
+      "source_ids": [
+        "S343",
+        "S349",
+        "S347"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R07E-C04",
+      "focus": "先于罗素的Locke继承史已明列孔狄亚克并评其1746至1754转向",
+      "primary_locator": "Thomas Fowler Locke chapter XII original printed pp194–200 and modern Project Gutenberg transcription; comparison to Condillac original 1746/1754 and SEP",
+      "finding": "Fowler already identifies Condillac1746 to1754 sensory-source generalization, and tracks Helvetius, Condorcet, Maine de Biran, Comte as complex descendants or critics. Thus the missing conceptual chain is historically available in older Locke scholarship, not solely modern post-1945 projection.",
+      "counterpoint": "Fowler claims the 1746 Essay simply follows Locke dual-source too strongly; Condillac1746 itself analyzes signs/language and 1754 retrospectively criticizes his 1746 visual-distance view. Fowler is secondary historiography, not original eighteenth-century reception archive.",
+      "source_ids": [
+        "S348",
+        "S345",
+        "S346",
+        "S347",
+        "S11",
+        "S24"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    }
+  ]
+}
