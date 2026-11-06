@@ -43,11 +43,12 @@
     },
     {
       "id": "S06",
-      "type": "scholarly_study",
+      "type": "Russell_Wahl_2019_reception_study_duplicate_of_S109_same_PDF",
       "url": "https://mulpress.mcmaster.ca/russelljournal/article/download/4069/4493/11384",
-      "access": "abstract_or_candidate",
-      "supports": "topic and potential reception research",
-      "does_not_support": "specific review interpretations not read in full"
+      "access": "UPGRADED_VIA_S109_R07D_OFFICIAL_PDF_TEXT_SELECTED_SECTIONS_READ_NO_PDF_SCREENSHOT",
+      "supports": "Same 2019 review reception article as S109, not a separate scholar; comparative context for Berlin Broad Georges Le Roy, but first-hand historic claims only from their own reviews.",
+      "does_not_support": "Do not cite Wahl's report of 1947 criticism as if original 1947 reviewer was independently read; 2019 modern research, no full PDF visual page collation.",
+      "read_scope": "Exact same Russell Wahl n.s.39 (Summer 2019):46–56 official McMaster journal PDF as S109. Updated R07-D 2026-11-07 after directly reading substantial text pp46–54 and bibliography; screenshot failed access, never count S06 and S109 as independent authors or additional works."
     },
     {
       "id": "S07",
@@ -986,12 +987,12 @@
     },
     {
       "id": "S109",
-      "type": "2026_Wahl_reception_search_excerpt_access_denied",
+      "type": "Russell_Wahl_2019_Russell_Journal_The_Reception_of_Russells_History_official_PDF_text_full_substantive_sections_read",
       "url": "https://mulpress.mcmaster.ca/russelljournal/article/download/4069/4493/11384",
-      "access": "metadata_or_abstract_only",
-      "read_scope": "Russell Wahl The Reception of Russell's A History of Western Philosophy indexed abstract and opening only; direct download access denied during read",
-      "supports": "Candidate comparative reception mapping across Berlin/Broad/etc",
-      "does_not_support": "No full paper read; cannot paraphrase reviewers' positions through Wahl"
+      "access": "MCMASTER_OFFICIAL_2019_JOURNAL_PDF_FULL_TEXT_LAYER_AVAILABLE_SELECTED_SUBSTANTIVE_PP46_54_AND_BIBLIOGRAPHY_READ_SCREENSHOT_NOT_AUTHORIZED_NOT_VISUAL_VERIFIED",
+      "read_scope": "2026-11-07 R07-D official McMaster Russell n.s.39 Summer 2019 pp46–56 PDF https://mulpress.mcmaster.ca/russelljournal/article/download/4069/4493/11384 via web PDF text extraction directly read early reception method pp46–52, p53–54 Georges Le Roy and Martial Gueroult discussion, rest bibliographic pages; PDF screenshot page 0 failed Not Authorized. NOT 2026 publication, despite prior source card type; neither entirety of historical primary cited reviews nor each original manuscript inspected. Same journal study as S06, count once as scholar, and Le Roy discussed there is a later secondary retelling of 1947 original newly directly read S343.",
+      "supports": "Direct 2019 modern scholarly reception comparison in open PDF text; Le Roy1947 is relatively favorable and points to French philosophical omissions; Gueroult1954 reviewed separate French translation; real original reviewer perspectives require original individual texts.",
+      "does_not_support": "Original PDF page images for Wahl not visually verified, due to Not Authorized screenshot; citations to Paton or Joad etc in Wahl are indirect not first-hand reading by this project. Not a 1947 reviewer, not independent from original Le Roy source for specific Le Roy positions."
     },
     {
       "id": "S110",
@@ -3062,6 +3063,15 @@
       "read_scope": "2026-11-07 R03-B directly read publisher official Wiley summary/abstract and bibliography Henry (publisher site prints Henri) E. Allison, Things in Themselves, Noumena, and the Transcendental Object, Dialectica 32(1)(March 1978):41–76 DOI10.1111/j.1746-8361.1978.tb01301.x. Author rejects separate transcendental/double-affection event and proposes empirical vs transcendental ways of considering affection; regards category talk in transcendental consideration as analytic thought, not illegitimate determinant empirical cause. The body pp41–76 is not available/read, and no original print page screenshots.",
       "supports": "Official summary documenting a materially different methodological two-aspect resolution of noumenal affection than literal independently occurring event; opposing interpretation that narrows Russell's causal charge if its premises are accepted.",
       "does_not_support": "No full argument or precise textual support from 36-page essay has been read; cannot claim all Allison proof steps checked, no proof of Kantian scholarly consensus, no warrant to mark GitHub claim verified."
+    },
+    {
+      "id": "S343",
+      "type": "Georges_Le_Roy_1947_Revue_Philosophique_de_Louvain_full_three_page_contemporaneous_review_direct_Perse_HTML_text_read",
+      "url": "https://www.persee.fr/doc/phlou_0035-3841_1947_num_45_8_4116_t1_0355_0000_2",
+      "access": "PERSEE_1947_ORIGINAL_FRENCH_REVIEW_ALL_THREE_PRINT_NUMBERED_PAGES_355_356_357_FULL_HTML_PROSE_DIRECT_READ_NOT_PAGE_FACSIMILE_COLLATION",
+      "read_scope": "2026-11-07 R07-D direct reading original Georges Le Roy 1947 review in Revue Philosophique de Louvain 3rd series 45(8):355–357, all three Persée per-page full French text at canonical page, ?pageId=T1_356, ?pageId=T1_357. p355 Russell philosophy as socially embedded and intermediate science/theology; p356 two tensions cohesion/individual liberty and religion/science and history overview; p357 reviewer praises succinct lively clear synthesis, says Latin church Fathers sometimes superficial, regrets almost incidental Pascal/Malebranche and claims complete omission of Condillac, Maine de Biran, Auguste Comte, Renouvier etc. Original review explicitly targets London George Allen & Unwin 1946 916-page edition, not US 1945 first printing. Site offers page-images but no successful visual image comparison of pages was performed, and no review print PDF image verified.",
+      "supports": "Third distinguishable 1945–47 contemporaneous reviewer's complete written judgment with both appreciation and concrete criticism of editorial omissions; documentary evidence of immediate reception in French-speaking journal and a testable link between Russell's own historical influence selection policy and French coverage.",
+      "does_not_support": "Cannot independently prove that each of these names is absent everywhere in Russell 1946 UK original, for this project did not verify complete 1946 UK searchable index or original physical book. US fourth-printing derivative has no separate chapters for them, not a substitute for UK exact text. No reason to infer Le Roy has established every actual historical causal impact or that one French reviewer represents all scholarly opinion."
     }
   ]
 }
