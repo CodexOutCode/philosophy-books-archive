@@ -1,0 +1,48 @@
+{
+  "schema_version": "0.1",
+  "batch": "R07-E",
+  "date": "2026-11-07",
+  "previous": "R07-D",
+  "sources_before": 343,
+  "new_source_ids": [
+    "S344",
+    "S345",
+    "S346",
+    "S347",
+    "S348",
+    "S349"
+  ],
+  "sources_after": 349,
+  "new_claim_file": "02-annotations/R07E-LOCKE-CONDILLAC-CLAIMS.json",
+  "new_claim_count": 4,
+  "existing_claim_revised": "R07D-C03",
+  "new_status": "provisional",
+  "claims_promoted": 0,
+  "russell_1945_US_first_print_checked": false,
+  "russell_1946_UK_original_index_checked": false,
+  "locke_1690_first_print_checked": false,
+  "condillac_1746_1754_eyewitness_facsimile_checked": false,
+  "independent_project_review": false,
+  "github_actions_ci_used": false,
+  "main_verdicts": [
+    "Russell has non-Rousseau French Enlightenment thinkers as Locke heirs, and directly describes Helvetius and Condorcet, so absence of all French sensualism is false",
+    "The specific conceptual transformation Locke two empirical idea sources to Condillac developmental sensationist account, linguistic signs and self-revising Molyneux/vision theory receives insufficient attention",
+    "Condillac1754 Dessein explicitly revises Condillac1746 disagreement with Locke about initial visual depth; own author revises prior position, not a smooth one-way influence",
+    "Georges Le Roy1947 critic was himself Condillac/Maine de Biran specialist and editor of Condillac Oeuvres Philosophiques contemporaneously, documented in 1947 Le Monde and SEP bibliography",
+    "Thomas Fowler19c Locke chXII already described Condillac1746/1754 and broader French influence chain, but his earlier-work characterization was oversimplified"
+  ],
+  "access_levels": {
+    "S344": "LOCKE_1853_EDITION_CHAPTER_PASSAGES_NOT_1690_FIRSTPRINT",
+    "S345": "CONDILLAC_1746_ORIGINAL_EDITION_WIKISOURCE_PAGE_TEXT_SELECTED_NOT_PROOFREAD_NOT_VISUAL_FACSIMILE",
+    "S346": "CONDILLAC_1754_ORIGINAL_EDITION_WIKISOURCE_PROOFREAD_VALIDATED_TEXT_SELECTED_NOT_1754_IMAGE_DIRECT_INSPECTION",
+    "S347": "SEP_SPECIALIST_ARTICLE_2017_REVISED_SELECTED_SECTIONS_READ",
+    "S348": "THOMAS_FOWLER_NINETEENTH_CENTURY_ORIGINAL_HISTORY_BOOK_CHXII_SUBSTANTIVE_TEXT_READ_NOT_OLD_PRINT_FACSIMILE",
+    "S349": "LE_MONDE_1947_SAME_TIME_EDITORIAL_CREDENTIALS_VISIBLE_PARAGRAPHS_WITH_1940_PERSÉE_REVIEW_AND_SEP_BIBLIOGRAPHY"
+  },
+  "research_scope": "Russell full selection claim and French chapter plus Locke II.i, Condillac1746/1754 own arguments, nineteenth-century historical secondary, 1947 reviewer's professional context",
+  "next": [
+    "Condillac 1754 touch and spatial object discrimination vs Locke Essay II.ix / Molyneux problem, with primary printed chapter locators",
+    "Check 1946UK original index before claiming Le Roy no-name assertion true",
+    "Independent philosophy/content reviewer before verification"
+  ]
+}
