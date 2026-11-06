@@ -1,0 +1,9 @@
+# R02-AB｜来源获取的真实能力边界及截图记录（2026-11-06）
+
+- **S330 Liston/Rotroff 2013** DOI10.1093/oxfordhb/9780199781546.013.003，Oxford官方仅摘要；发现Maria Liston2020-06-10亲自上传的ResearchGate章节全文**HTML文字展示**，实读可见印页约63–64,69–70,73–77、相邻解释与结论，未穷读所有23页脚注。https://www.researchgate.net/publication/342082359_Babies_in_the_Well_Archeological_Evidence_for_Newborn_Disposal_in_Hel_lenistic_Greece_of_a_single_chapter_of_a_title_in_Oxford_Handbooks_Online_for_personal_use_for_details_see_Privacy_Policy_and_Lega 。尝试网页PDF下载链接，Web返回404，**没有该论文PDF的成功视觉页图检查**。不能把网站里的排版“Page n/23”误称原刊影印图核；也不在GitHub保存有版权的PDF本体。
+- **S331 *The Agora Bone Well* 2018** 官方ASCSA公开号https://www.ascsa.edu.gr/news/newsDetails/new-publication-the-agora-bone-well ；Pageplace合法书籍预览https://api.pageplace.de/preview/DT0400.9781621390350_A36048306/preview-9781621390350_A36048306.pdf ，实际用web PDF open和**screen(pageno=15)**读取**第1章第1印页**，并核目录/前言部分（21页预览范围）；另一瑞士图书馆目录预览 https://toc.library.ethz.ch/objects/pdf03/z01_978-0-87661-550-8_01.pdf 已用screen(0)核题名页，只给目录，不是全书；**第2章与第5章尚未读取**。作者2018 p1直接说多数自然死亡，年代第二季度/公元前2世纪；后续篇章不因目录列出就等于已读。
+- **S332 ASCSA 2018-10-04三位作者采访** https://www.ascsa.edu.gr/news/newsDetails/mystery-of-the-bones-in-the-well ，实读全部主要正文。作者声明大多数自然高死亡率；狗骨解释还不是定论。采访=作者直接表达，不是样本原始观测表。
+- **S333 W. Flint Dibble 2019 AJA开放书评** https://ajaonline.org/book-review/3969/ ，整篇HTML正文实读，包括书评的**方法性批评**（作者未提供完整原始骨长测量，进而无法复算骨龄建模），及脑积水儿童存活被护理、虐待案件同存，2018专书中的感染、早产、潜在缺陷等段落。2018专书p25–52本轮没拿到，**引用书中细节均经Dibble转述**。
+- **S334 Debby Sneed 2019 BMCR开放书评** https://bmcr.brynmawr.edu/2019/2019.07.38/ 整篇HTML主论证实读；给“至少459人”“约13019片”和165–150 BCE。**此Sneed就是S327/S328同一研究者**，不是独立竞争者三人票数；书评可读不代表原书p39–40核。
+- **S335 Maria Liston2017医学访谈** https://pmc.ncbi.nlm.nih.gov/articles/PMC5639337/ 整篇访谈全文实读，包括她对某类颅内新骨沉积与感染病因不能凭缺乏软组织/血液确定、散骨个体无法归组、年代约165–150 BCE的讨论。此医访的“第三季度”与2018原著第1章“第二季度”说法冲突，保持未定的编辑/口径问题，不标特定已解决印误。
+- 未查Russell1945美版**第一印次原页**、1946UK实体页，也没有古代柏拉图手稿或公认校勘记。没有第三方审读此GitHub项目。本批没有创建/启用/触发/运行GitHub Actions/CI。
