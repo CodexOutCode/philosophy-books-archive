@@ -1,4 +1,4 @@
-# 唯一状态表（2026-11-07；R03-B增量）
+# 唯一状态表（2026-11-07；R07-D增量）
 
 状态词：`planned` / `in-progress` / `blocked` / `review` / `merged`。这里的“已备稿”不是“已远端提交”。
 
@@ -11,7 +11,7 @@
 | R04 | P0 | 尼采：立场表述、反讽、政治归因与历史语境 | `review`（8张可追溯草稿，未独审） | 核1945印页、德文原印、KSA/KGW遗稿片段和政治接受史 |
 | R05 | P1 | 逻辑谱系：亚里士多德、斯多葛、经院至现代逻辑 | `in-progress`（R05-A8 + B6 + C8，仍为22张候选） | 继续中世纪拉丁原典、Frege1879符号页、Peano1889原印、Russell同期书信，并接R06 |
 | R06 | P1 | 伊斯兰—犹太哲学史与原典论证 | `in-progress`（A8+B3+C7；C读Ibn Sina I.5–7阿语选页，未经独审/古代稿校勘） | 补读I.5–7剩余页、Marmura英阿、al-Farabi以及Ghazali/后古典原著；接R07真实书评接受史 |
-| R07 | P1 | 1945年以来书评及其对应原典 | `in-progress`（Berlin1947及Broad1947仍是两位已读完整评论家；**新增Birker Nature1947实际开头可读，full_read=false**；已核1945–47 Hook、Somerville、Kaufmann、Muratore、Boas、Franciscan Studies等书目和原稿库，所有未读文章不写立场） | 第三篇完整评论仍未取得；R07-D合法获Nature 159:723–724或Cunningham1946、Sabine1946、Hoover Hook Box47/F18文章，逐字对读Russell具体原典；不要把Birker开放开头冒充全文 |
+| R07 | P1 | R07-D：完成第三位1947独立评论家Georges Le Roy法语原评p355–357逐页全文实读，正反评价与Russell序言自定影响力选材标准对照；Wahl期刊年份订正2019 | `in-progress`（新增S343，来源总343；Berlin/Broad/Le Roy三位同时代评论家已有内容级阅读但影像验收程度不同；新R07D四卡provisional、0 verified；1946英版全书索引未校） | 下轮用原始Condillac/Comte等与Russell相关章节核具体影响链，而非继续数人物；须外部独立哲学审读，Draft不合并/禁Actions/CI |
 | T01 | P1 | OCR、文本版本/页标双向索引和引用管理 | `planned` | 有权使用的底本文件、单次抽样人工验证 |
 | T02 | P2 | 章际论证网与可编辑源图 | `planned` | 累积 ≥3 个审定 dossier，非凭假设生成因果边 |
 | T03 | P2 | 中文现代译本术语对读 | `blocked` | 合法拥有的中文版本元数据、译者和版次 |
