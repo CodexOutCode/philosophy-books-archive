@@ -472,3 +472,14 @@ All exact access limits and next steps: [R01-K cards](../02-annotations/R01-k-wi
 - **S329（独立竞争学说，仅机构库摘要）**：Matthew P. Dillon, “Legal (and Customary?) Approaches to the Disabled in Ancient Greece”, *Disabilities in Antiquity* (2016):167–181，https://rune.une.edu.au/entities/publication/b49346e6-dfa1-4d32-8393-a7919036bc42 ，大学机构库摘要确有与Sneed相反的弃养可容许论，但完整正文与脚注未读，不能声称已最终反驳或支持任一方。
 - R02-AA实质改动：原始 **R02-C05** 的 `historical_pressure` / `logical_pressure` / `revision_trigger` / `source_ids` 已修订。详见[原典与历史分析](../02-annotations/R02-aa-disability-infanticide-historical-evidence.md)、[四层矩阵](../03-comparisons/R02AA-NORM-PRACTICE-CRITIQUE-MATRIX.md)、[访问范围](../05-audit/R02AA-ACCESS-LOG.md)、[机读定向判决](../05-audit/R02AA-TARGETED-REVIEW.json)。
 - 来源**326→329**，R02仍**27张provisional、0 verified**；无Russell1945/46原印页、古手稿校勘、外部项目独立审稿。仅本分书目录写入，不运行/创建/触发/启用任何Actions/CI。
+
+## R02-AB（2026-11-06）｜发掘者原文、2018正式原页与2019反证书评
+
+- **S330** Liston/Rotroff 2013 *Babies in the Well*，作者Liston亲自在ResearchGate上传的章PDF**HTML文字公开展示**实读印页约63–64、69–70、73–77：其2013年**449为右股骨计算的最小个体数（MNI）**，计12808件可辨认骨（排除小颅片）；大多数自然死，但作者明确不排除少量弃养/杀害，尤其明显先天异常被遗弃的强推论只是研究者历史解释。直链PDF下载404，**无该文原页图验证**。https://www.researchgate.net/publication/342082359_Babies_in_the_Well_Archeological_Evidence_for_Newborn_Disposal_in_Hel_lenistic_Greece_of_a_single_chapter_of_a_title_in_Oxford_Handbooks_Online_for_personal_use_for_details_see_Privacy_Policy_and_Lega
+- **S331** Liston/Rotroff/Snyder 2018 *The Agora Bone Well*，合法出版社21页PDF预览 https://api.pageplace.de/preview/DT0400.9781621390350_A36048306/preview-9781621390350_A36048306.pdf ，**印页1已Web PDF screen index15目视核证**：逾450名、绝大多数自然死亡、井作为不循常规葬礼者的安置处、公元前2世纪第二季度；出版方2018报道概称约460人 https://www.ascsa.edu.gr/news/newsDetails/new-publication-the-agora-bone-well。书籍**第2章骨骼统计与第5章全部未读**。
+- **S332** ASCSA 2018-10-04发掘者本人采访 https://www.ascsa.edu.gr/news/newsDetails/mystery-of-the-bones-in-the-well **全文读**：日常高婴儿死亡率，而非集体杀害；狗骨是否祭祀仍有解释不确定。采访不是骨骼微数据。
+- **S333** W. Flint Dibble 2019 *AJA* 123.4 2018专书**全文专业书评** https://ajaonline.org/book-review/3969/ ：报告患脑积水儿童生存数月可能被照料，另一名多次伤害儿童并存；主要新风险为**缺少全套骨长原始测量，年龄模型难以第三方复算**；书评本人报13018件人骨。属于真正独立考古书评人，不是本研究项目独立哲学审稿。
+- **S334** Debby Sneed 2019 BMCR *The Agora Bone Well* **完整书评** https://bmcr.brynmawr.edu/2019/2019.07.38/ ，记定本至少459婴儿/胎儿、约13019骨片、165–150BCE；与Dibble书评的骨片数**差1**，不能未经读取定本第2章就定性为一方笔误。此Sneed与既有S327/S328 **同一作者**，不多计为独立研究者。
+- **S335** Maria Liston 2017 《Experimental and Therapeutic Medicine》完整访谈 https://pmc.ncbi.nlm.nih.gov/articles/PMC5639337/ ：枕骨颅内新骨形成可支持感染病因推断、但缺乏血液/软组织和个体归属，不能把病理骨片百分比写成婴儿的病原学确诊率；“第三季度”的英文季度标签与2018原书p1“第二季度”矛盾，待进一步核出版原文/含义。
+
+R02原卡 **R02-C05** 已回写新的`historical_pressure`、`logical_pressure`、`revision_trigger`及引用S330–S335。见[研究正文](../02-annotations/R02-ab-agora-primary-reports-review-audit.md)、[判决矩阵](../03-comparisons/R02AB-AGORA-WELL-EVIDENCE-REVISION-MATRIX.md)、[访问](../05-audit/R02AB-ACCESS-LOG.md)、[机读审计](../05-audit/R02AB-TARGETED-REVIEW.json)。当前来源**329→335**，27卡仍provisional、0 verified，不运行Actions/CI。
