@@ -1,0 +1,60 @@
+{
+  "schema_version": "0.1",
+  "batch": "R03-B",
+  "date": "2026-11-07",
+  "previous": "R03-A",
+  "target_card": "R03-C03",
+  "source_cards_before": 339,
+  "source_cards_after": 342,
+  "new_source_ids": [
+    "S340",
+    "S341",
+    "S342"
+  ],
+  "r03_claims_before": 10,
+  "r03_claims_after": 10,
+  "claims_promoted": 0,
+  "verified_after": 0,
+  "russell_1945_first_print_checked": false,
+  "kant_1781_1787_original_print_images_checked": false,
+  "independent_project_review": false,
+  "github_actions_ci_used": false,
+  "direct_reading": [
+    {
+      "id": "S340",
+      "kind": "PRIMARY_RUSSELL_1912_DIGITAL_TRANSCRIPTION",
+      "scope": "The Problems of Philosophy chVIII footnote(1) and critique paragraphs",
+      "weight": "EARLY_AUTHOR_POSITION_NOT_1945_PRINT"
+    },
+    {
+      "id": "S341",
+      "kind": "PEER_REVIEWED_FULL_OPEN_JOURNAL_PDF_SELECTED_SUBSTANTIVE_SECTIONS",
+      "scope": "Oberst2015 Kantian Review pp53–75 major §1–6 and Conclusion; screenshot pdf0/6/17",
+      "weight": "SCHOLAR_OWN_ARGUMENT_NOT_CONSENSUS"
+    },
+    {
+      "id": "S342",
+      "kind": "PUBLISHER_OFFICIAL_ABSTRACT_ONLY",
+      "scope": "Allison1978 Wiley summary only",
+      "weight": "COMPETING_PHILOSOPHICAL_PROGRAM_NOT_FULL_ARGUMENT"
+    }
+  ],
+  "primary_loci": [
+    "KrV 1781/1787 A19–20/B33–34: Gegenstand affiziert, Wirkung",
+    "KrV Bxxvi–xxvii: same object can be thought but not cognized as thing in itself",
+    "KrV A251: appearance and independent ground / regress argument",
+    "KrV B306–309: negative noumenon and limit of determinative category use"
+  ],
+  "logical_result": {
+    "russell_core": "Strong internal objection when noumenal thing as separate unknowable entity is literally an efficient cause using determinative category of causality",
+    "counterreadings": "Allison denies separate transcendental affection event (abstract only); Oberst mediates appearing-object/appearance and aspect/two-world splits (full major sections)",
+    "remaining": "Whether transcendent affection/grounding can be used non-determinatively and still explain sensations, no adjudicated consensus"
+  },
+  "claim_status": "provisional",
+  "blocked": [
+    "Russell1945/1946 actual print",
+    "Kant A/B first printed pages or critical apparatus",
+    "Allison1978 full text",
+    "Independent project reviewer"
+  ]
+}
