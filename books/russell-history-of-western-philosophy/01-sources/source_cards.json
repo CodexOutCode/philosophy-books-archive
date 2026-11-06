@@ -241,10 +241,10 @@
       "id": "S26",
       "type": "primary_transcription_A",
       "url": "https://www.gutenberg.org/cache/epub/6342/pg6342.html",
-      "access": "target_section_and_index_read",
-      "supports": "Kant 1781 A German transcription; table of judgments, analytic/synthetic and causality context",
-      "does_not_support": "not 1787 B version, may not preserve historical page layout; do not invent dual A/B quotes",
-      "read_scope": "1781 contents and key loci, no actual full-page German facsimile collation"
+      "access": "1781_A_GERMAN_TRANSCRIPTION_TARGET_SECOND_ANALOGY_ACTUALLY_READ_2026_11_07_NO_PRINT_FACSIMILE",
+      "supports": "Kant 1781 A German transcription; table of judgments, analytic/synthetic and causality context; A189 principle of production is not B232 same wording; precondition of event representation is rule-governed objective succession.",
+      "does_not_support": "not 1787 B version, may not preserve historical page layout; do not invent dual A/B quotes; No original print-page facsimile or expert collation, not proof of concrete noumenal affection.",
+      "read_scope": "1781 contents and key loci, no actual full-page German facsimile collation; 2026-11-07 R03-A expanded genuine direct reading: 1781 German electronic A-edition Second Analogy (Grundsatz der Erzeugung) A189–A203 selected paragraphs on appearance as subjective succession and objective temporal event according to a rule, plus web counterpart https://projekt-gutenberg.org/authors/immanuel-kant/books/kritik-der-reinen-vernunft-1-auflage/chapter/45/ . Both are modern digital original-language transcriptions, not separate eighteenth-century manuscripts or original 1781 printed page images."
     },
     {
       "id": "S27",
@@ -3017,6 +3017,24 @@
       "read_scope": "2026-11-07 R02-AC visited Cambridge original paper by G. M. A. Grube The Classical Quarterly vol21 issue2 April 1927 pp95–99. Directly read official publisher abstract/extract, publicly visible footnote at printed p95 n4 claiming Plato unambiguously recommends infanticide (and asserting Christian prejudice in opponents), printed p99 n3 stating Timaeus directly contradicts Republic on infanticide and citing J. Adam Book V appendix; further some notes on guardian marriage groups. Full article main narrative not read or page image verified. 2009 online posting is NOT original publication year.",
       "supports": "Direct author scholarly counter-reading explicitly holds Timaeus does not simply settle Republic lethal interpretation, due to actual tension across summaries; necessary competing interpretation against too strong inference from Timaeus19a. Read source's words and page-note attribution, not secondhand summary.",
       "does_not_support": "Author confidence and jab at opponent motives not an independently proven fact; cannot claim J. Adam original 1902 appendix inspected or Grube's full line-by-line proofs read; can't infer historical Greek infant mortality or any specific first printing of Russell from this."
+    },
+    {
+      "id": "S338",
+      "type": "Kant_1787_B_German_second_edition_digital_original_language_Second_Analogy_direct_selected_passages_read",
+      "url": "https://www.gutenberg.org/cache/epub/6343/pg6343-images.html",
+      "access": "FULL_OPEN_PROJECT_GUTENBERG_GERMAN_1787_B_EDITION_ELECTRONIC_TRANSCRIPTION_SELECTED_B232_B246_READ_NOT_1787_ORIGINAL_PAGE_IMAGE",
+      "read_scope": "2026-11-07 R03-A read Kant Kritik der reinen Vernunft 1787 B-edition German via Project Gutenberg transcription section Zweite Analogie Grundsatz der Zeitfolge nach dem Gesetze der Kausalität B232 through B246 selected passages, including B principle all alterations follow cause-effect law, subjective manifold apprehension, house scanning and ship downstream. Cross-checked separate modern 1787 transcript https://projekt-gutenberg.org/authors/immanuel-kant/books/immanuel-kant-kritik-der-reinen-vernunft-2-auflage/chapter/60/ . Both modern digital transcriptions, not original 1787 facsimile, not independent manuscript witnesses. Compared A version existing S26 1781 A189 principle wording.",
+      "supports": "Direct German B-edition passage evidence that Kant discusses objective temporal order of appearances and the causal-rule condition for event succession; B232 wording distinct from A189. Distinguishes order of subjective apprehension and objective event sequence, central to Russell lightning/thunder critique.",
+      "does_not_support": "Not scanned print of 1787 first issue or apparatus, cannot prove Kant solved the noumenal affection problem; cannot conflate objective phenomenal causality with causal interaction of timeless things-in-themselves."
+    },
+    {
+      "id": "S339",
+      "type": "James_Hutton_2019_European_Journal_Philosophy_Wiley_open_full_scholarly_article_substantive_sections_directly_read",
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/ejop.12424",
+      "access": "PUBLISHER_WILEY_OPEN_ACCESS_FULL_HTML_ARTICLE_READ_MAJOR_SECTIONS_1_7_NO_PDF_FACSIMILE_NO_ALL_EXTERNAL_CITATIONS",
+      "read_scope": "2026-11-07 R03-A read publisher open HTML James Hutton, Epistemic normativity in Kant's 'Second Analogy', European Journal of Philosophy 27(3) (2019):593–609 DOI10.1111/ejop.12424; first published online 2018-12-06. Read Abstract, detailed sections 1–5, especially §2 Second Analogy, §3 causal versus conceptual readings, §4 inferential role of causes and necessitation of perception order, §5 epistemic normativity, §6 objections, §7 conclusion. Not every citation's original text or every note independently verified; article itself accessible in full.",
+      "supports": "Actually argued contemporary specialist interpretation: empirical temporal content's necessity comes from normatively structured inferences / causal presuppositions, not just causal dependence of sensory sequence on world states. The interpretation directly rebuts overstrong inference that Kant provides no account of objective sequence and specifies an objection to traditional psychological causal readings.",
+      "does_not_support": "Does not establish consensus across Kant scholarship or prove correctness of noumenal affection, Kant A/B print facsimile or Russell 1945 first-print wording. Hutton's quotations of Strawson, Beck, Van Cleve etc are secondhand to this project, not independently read primary scholarly sources. Peer-reviewed article is not an independent review of this GitHub dossier."
     }
   ]
 }
