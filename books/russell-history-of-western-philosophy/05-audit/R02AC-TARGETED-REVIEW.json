@@ -1,0 +1,52 @@
+{
+  "schema_version": "0.1",
+  "batch": "R02-AC",
+  "date": "2026-11-07",
+  "target_card": "R02-C05",
+  "previous": "R02-AB",
+  "new_source_ids": [
+    "S336",
+    "S337"
+  ],
+  "sources_before": 335,
+  "sources_after": 337,
+  "R02_claims_before": 27,
+  "R02_claims_after": 27,
+  "R02_claims_verified_after": 0,
+  "claims_promoted": 0,
+  "independent_project_review": false,
+  "russell_1945_first_print_checked": false,
+  "plato_greek_critical_apparatus_checked": false,
+  "github_actions_ci_used": false,
+  "main_findings": [
+    "Timaeus19a offers textual evidence of secret distribution and later re-promotion, but using it to disprove a lethal Republic460c reading assumes identity of populations and an authoritative harmonization rule",
+    "Ferguson1916 prefers interpreting Timaeus summary as consistent elaboration of Republic social redistribution; publisher extract and printed-page footnotes available but article body is not read",
+    "Grube1927 says Plato advocates infanticide (p95 n4) and Timaeus directly contradicts Republic (p99 n3); publisher footnotes read but article body not read",
+    "A consensus, original author intent, or historical conduct cannot be established by contradictory scholar notes",
+    "2018 Agora Bone Well publisher PDF preview genuinely lacks full Chapter2 p25–52; original 13018 vs 13019 review-difference remains open",
+    "Russell1945 original first printing p111–112 not acquired; fourth-printing transcription is still only passage witness"
+  ],
+  "risk_corrections": [
+    {
+      "id": "R02AC-01",
+      "issue": "R02-Z may overinterpret Timaeus19a as definitive refutation",
+      "action": "Downgrade to strong intra-author counter-reading; keep alternative interdialogue contradiction interpretation explicit"
+    },
+    {
+      "id": "R02AC-02",
+      "issue": "Potential confusion 2009 digital date with 1916/1927 print publication",
+      "action": "Record original journal year and Cambridge electronic posting separately"
+    },
+    {
+      "id": "R02AC-03",
+      "issue": "Potential to count Cambridge references as full scholarly article",
+      "action": "Official extract and numbered notes only; mark FULL_TEXT_NOT_READ"
+    },
+    {
+      "id": "R02AC-04",
+      "issue": "BONE_COUNT and Russell 1945 first printing",
+      "action": "Keep blocked, no synthetic resolution"
+    }
+  ],
+  "status": "provisional"
+}
