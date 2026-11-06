@@ -1,58 +1,31 @@
-# 最新断点（2026-11-06）｜R02-AA完成，下一轮正向追原印和独立全文
+# 最新交接｜罗素《西方哲学史》R02-AB → 下一轮（2026-11-06）
 
-**现分支**：`research/russell-r00-r03-migration` / Draft PR #41（仍未合并）。**本轮总来源编号 S329；R02 27 张候选、全provisional、0 verified**。R01仍202，未动R03–R07。本轮没有创建/启用/触发/运行Actions/CI，不改其他分书、根README，不合并/Ready/force push。
+仓库 `Urizums/edit-Philosophy-book-adaptation`，分支 `research/russell-r00-r03-migration`，Draft [PR #41](https://github.com/Urizums/edit-Philosophy-book-adaptation/pull/41)。**绝不创建/启用/触发/运行 GitHub Actions/CI；不Ready、merge、force push；本批仅改本书目录**。上一轮历史交接可在原commit `74281bc8625af29877b3a6278747e49b8a320706` 的本文件中查看；不在当前HANDOFF无限拼接旧全文以避免上下文膨胀。
 
-## 当前已实写
+## 新增的实质研究及已写原始卡
 
-[新研究](../02-annotations/R02-aa-disability-infanticide-historical-evidence.md) | [文本/制度/历史/价值四层矩阵](../03-comparisons/R02AA-NORM-PRACTICE-CRITIQUE-MATRIX.md) | [访问日志](../05-audit/R02AA-ACCESS-LOG.md) | [审计JSON](../05-audit/R02AA-TARGETED-REVIEW.json)。**原R02-C05机器卡已真正更新** historical_pressure/logical_pressure/revision_trigger/source_ids，增S327–S329而仍未升格。
+[研究正文](../02-annotations/R02-ab-agora-primary-reports-review-audit.md)｜[统计/史实与归因矩阵](../03-comparisons/R02AB-AGORA-WELL-EVIDENCE-REVISION-MATRIX.md)｜[真实访问日志](../05-audit/R02AB-ACCESS-LOG.md)｜[机器定点判决](../05-audit/R02AB-TARGETED-REVIEW.json)。
 
-核心成果：S327=Deborah Sneed 2018 UCLA博士论文直接读**指定印页44–47/71–72/74–75**并目视部分原PDF页；她将Republic460c秘密藏匿与Timaeus19a阶层转送对读，认为不能以字面直接证普遍杀婴，但其对残障婴儿去向同样有解释推断，不能冒称明确原典。她论文中雅典井449婴儿/辅食器具是**比柏拉图晚约两个世纪**的历史情境；器具不能配对到一位特定患儿，井葬不能统计全希腊杀婴率。S328=Sneed2021正式*Hesperia* **仅期刊官方摘要**；同一作者，不当两独立证人。S329=Dillon2016反向“普遍容许弃养”主张**仅大学库摘要**；没有读全章，保持解释竞争。不能拿研究者对历史的推论消解柏拉图生育控制设计的道德风险。
+原R02-C05已有**实际远端文件内容修订**，不只是新说明。新增**S330–S335**，source_cards现335（此前329），R02仍**原7+B8+C6+D6=27张候选，全部provisional、0 verified**。R01 202、R03 10、R04 8以及R05–R07内容不改。
 
-**下一轮优先顺序**：①合法取得Russell1945/46指定印页实图确认其强语气和印次；②Plato Republic460c/461c真正古典校勘记，不在电子Burnet之间重复倒数；③独立实读Liston/Rotroff2013雅典井的原始报告，或Dillon2016整章和Sneed2021完整论文，不以摘要假装论证；④由独立审读者判断“理想制度/现实实践/规范评价”是否被混淆。取不到就明确标blocked并转到R03或R07实质新题，切勿无限堆卡/目录。
+- S330 Liston与Rotroff2013牛津章节作者本人上传全文HTML文字：**印页约63–64、69–70、73–77实读**；2013年449是按右股骨估算的**最小个体数MNI**；12808件识别骨片的统计排除了部分小颅片。发掘者自己强调大部分自然死亡，但没有排除个别显著残障者被弃养/杀害可能。这份2013原作者文本已取得，不能再写“只通过Sneed二手报告”。
+- S331 2018定本官方出版社PDF预览第1章**印页1 Web screen截图成功**，作者直接倾向多数自然死亡，定年**公元前2世纪第二季度**；官方概述约460。第2章25–52页**未读**，没有完整骨骼表和年龄原始测量，不能称全书已读。
+- S332 2018 ASCSA三位作者官方访谈全文：日常高婴儿死亡率而非大屠杀；S335 2017 Liston医学访谈全文：反应性颅骨沉积并不能在没有血液/软组织下确诊全部个体的特定细菌感染，且“第三季度”标签与2018原页“第二季度”未完全对齐（165–150BCE更稳定）。
+- S333 **独立书评者W. Flint Dibble 2019 AJA全文**：既有脑积水婴儿存活数月而有照顾迹象，也有儿童长期伤害；质疑定本未附全套骨长原始微数据，妨碍独立复算；报13018骨片。
+- S334 Debby Sneed 2019 BMCR全文书评（**与S327博士论文及S328期刊论文同作者**）：至少459婴儿、13019骨片、165–150BCE。两个书评报13,018/13,019的**一片差异未解决**；须核原2018第2章表，不可作确定纠错。
+- 以上**考古书评不能算本项目哲学独立审稿**。原R02-Y/Z/AA历史文件未更改。
 
-## 上次R02-Z交接快照（历史保留；其数值326已由上文329替代）
+## 新的实质解释
 
-# 罗素《西方哲学史》最新交接｜R02-Z完成，下一轮进入文本史与独审门槛（2026-11-06）
+2013原作者报告及2018定本均倾向**大多数自然死亡**，但没有据此否认**少数被弃养/暴力**的可能。另一面，2019书评引述定本中的脑积水儿童长期存活反例说明古代照料实在存在。不能把这几组学术材料视为对《理想国》460c里每一子群制度安排的直接实证；那是柏拉图早约两世纪的规范哲学文本。罗素关于秘密安排婚配/育儿的伦理批评仍有力量，但不得把希腊社会的频率或后世考古井直接回填为柏拉图的无歧义杀婴法令。
 
-仓库 `Urizums/edit-Philosophy-book-adaptation`；分支 `research/russell-r00-r03-migration`；[Draft PR #41](https://github.com/Urizums/edit-Philosophy-book-adaptation/pull/41)；目录 `books/russell-history-of-western-philosophy/`。**禁止任何 GitHub Actions/CI**：不创建、启用、触发、运行；不Ready、不合并、不force push；不改根README、其他书。
+## 下一轮优先且避免无效检索
 
-## 本轮已提交的实质进度
+1. **首选**：合法获取Liston/Rotroff/Snyder2018定本第2章p25–52，重点p39–43骨长MNI表、13,018 vs 13,019书评差数和2013数值关系；不通过另十个书目冒充原文。如果未开放，记blocked。
+2. **并行优先**：Russell1945美版**第一印次**《Plato’s Utopia》页约111–112真实影印与1946英版异文，不把Fourth Printing/Pdfcrowd转排冒首印。
+3. Plato Republic V460c/461c 带校勘记的原语编辑本文；独立作者评判者盲审R02-C05的四层方法。若合法来源确实不可得，转R03或R07可读实质全文，不无限拓宽同一议题目录。
+4. 本批Git提交后须远端compare与source IDs/27卡重新核，禁止用GitHub Actions/CI。
 
-已对截图R02-Y核对，旧R02D-C06“议事会自己立法确定其权力”及R02C-C05“XII只见二手”两项**都已在此前远端提交7874942实际修正**，无需反复修同一问题。R02-Y27卡仍0 verified。
+## 基本验收门槛
 
-**R02-Z新问题**：Russell对《理想国》V460c与461c“秘密处理、不得养育、堕胎/杀婴”的强叙事，是否遗漏柏拉图自己《蒂迈欧篇》19a“秘密转送较差卫士子女、成长后重审调升”的明确非致死路径？本轮新增希腊文原典S325及Desmond Lee译注S326的真实限定阅读；修订原卡 `02-annotations/R02-plato-claims.json` 的 **R02-C05**（原典、推理界限、来源ID）并保留provisional。新增研究正文、四分群矩阵、访问日志及机读定向复核；见：
-
-- [原典论证](../02-annotations/R02-z-republic-timaeus-infant-disposition.md)
-- [人群与译词矩阵](../03-comparisons/R02Z-INFANT-DISPOSITION-WITNESS-MATRIX.md)
-- [实际来源范围](../05-audit/R02Z-ACCESS-LOG.md)
-- [机器审计](../05-audit/R02Z-TARGETED-REVIEW.json)
-- [唯一状态表](TODO.md)
-
-核心结论：仅针对“较差卫士的子女”，`Timaeus 19a`已提供存活转送/之后晋升的作者内证；**《理想国》V460c另外提及残障者，V461c另讲超龄出生不予养育，Timaeus摘要未替它们给出逐项去向**。故不能从局部反例推断柏拉图没有过度干预或残酷法条，也不能把所有出生类别直接等同“已明确命令杀害”。Desmond Lee的竞争解释不是古代原稿或整个学界共识。
-
-## 实际状态与下一轮优先事项
-
-来源定位卡从324到**326**；R01仍202张provisional；R02仍**27张provisional / 0 verified**（原7+B8+C6+D6）；R03仍10张、R04仍8张。R05–R07沿旧TODO进展，未在本轮变动。历史R02Y完整27卡门禁保持原样，不静默覆写审计快照。所有研究仍未完成Russell1945/46实体原版页、古典希腊抄本校记、独立项目审稿，不计PR合并。
-
-**下一轮真正值得做**：①获取1945美版《Plato's Utopia》指定印页实体图，精确区分Russell引号内容是翻译引文还是自己的推断，并对1946英版核差异；②《理想国》V460c和461c具有校记的希腊版本（不是重复复制电子Burnet）；③获得真正合法可读的现代古希腊残障/弃养史论文正文，判断子群B/C命题强度；④分配不读作者评判的独立哲学审稿角色。若一手材料受访问限制，转R03康德或R07早期书评新完整正文，不无限堆馆藏清单。不能为凑卡数制造独立来源。
-
-## 历史交接存档（2026-10-31 R02-B；下文不代表当前状态）
-
-# 罗素《西方哲学史》R02-B续接：柏拉图真知统治/法治次优航程两晚期对话的原语证据（2026-10-31）
-
-repo `Urizums/edit-Philosophy-book-adaptation` branch `research/russell-r00-r03-migration` root `books/russell-history-of-western-philosophy/` [Draft PR #41](https://github.com/Urizums/edit-Philosophy-book-adaptation/pull/41)。用户明确禁**任何Actions/CI**（额度尽），不创建不运行不触发不启用；不改根README、其他书、PR37，PR41不Ready/merge、不force push。
-
-## R01-Z取证失败后的真正换题成果
-
-R01还是**202**卡，不伪增；九册Barnes RA3 1832约1061pp确实在McMaster被记录（旧S279），**本轮未合法获得任何课程真正正文页**。按旧HANDOFF移入R02，未继续复制十几件馆藏目录。
-
-**本次R02-B**：新8张候选`R02B-C01–C08`，R02旧7+新8=**15**张。累计来源**290**，新S284–S290七条（希腊语第一手跨两对话、Bury1926 Loeb译本、学术研究）。
-
-- S284 Plato《Statesman》293a–e希腊原语与英文直接读：政治真expert episteme优越于仅有法律及自称，有杀/放逐的暴力治理许可。294a–b法律概括性困难；**300b–e的`δεύτερος πλοῦς`守法次优航程**在缺真正专家时仍应认真尊重。302e–303b六种模仿政体有守法/失法条件排序，守法君主较优、无序民主相对可居，第七真正科学政体另列。306–311c政治织工协调勇敢/审慎，也包括奴隶，不能洗白。
-- S285 Plato《Laws》IV715b–d / V739a–740a希腊语及Bury1926旧英译S286实际核：统治者是**法律仆役**、法律应为全城公共利益、不以财富门第配权；V739仍将现实分田分户的城邦叫**次优**，并不等于Plato转化成现代平权民主。
-- S287 2026 SEP《Plato's Laws》多节真全文阅读、S290 UC Press公开1994专著选段直接读；S288 Catherine McKeen2025 Archai与S289 Cambridge2022 Kamtekar/Singpurwalla都**仅开放摘要**，未读全文。
-- 旧Russell S11《Plato's Utopia》导言与原R02-C06关于资格认证的批评依然可保留；但没查全书而不能写Russell从未引用《法律篇》。初印实体页、希腊古抄本、独立审读均未核。请阅读[八卡](../02-annotations/R02-b-statesman-laws.md)、[并行矩阵](../03-comparisons/R02B-STATESMAN-LAWS-ORIGINAL-ARGUMENT-MATRIX.md)、[真实访问](../05-audit/R02B-ACCESS-LOG.md)、[机读账](../05-audit/R02B-ASSERTION-LEDGER.json)。
-
-## 下一轮R02-C真实方向
-
-不要继续研究同一两段不增实证：优先比较Russell其他柏拉图篇及原典真正相邻论证（《法律篇》3.693 mixed monarchy–democracy，4.720–723法律前言/劝说，9.875的法律修订争议）或者转R03康德/不同作者新未读希腊原典。维持每项原文/学术正文/摘要/馆藏分别登记，不重复计同作者英译为两位古代独立证人。
+329→335来源六条按全文局部/原书预览/访谈/外部书评单独标级；27卡全provisional；无1945初印实体影像、Greek古稿、哲学独立审读，不Ready、不合并。
