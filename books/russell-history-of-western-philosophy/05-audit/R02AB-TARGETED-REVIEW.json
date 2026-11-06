@@ -1,0 +1,83 @@
+{
+  "schema_version": "0.1",
+  "batch": "R02-AB",
+  "date": "2026-11-06",
+  "previous_batch": "R02-AA",
+  "target_card": "R02-C05",
+  "sources_before": 329,
+  "new_source_ids": [
+    "S330",
+    "S331",
+    "S332",
+    "S333",
+    "S334",
+    "S335"
+  ],
+  "sources_after": 335,
+  "claims_reviewed": 1,
+  "R02_claims_after": 27,
+  "R02_claims_provisional": 27,
+  "claims_promoted": 0,
+  "original_Russell_1945_printed_pages_checked": false,
+  "independent_project_review": false,
+  "github_actions_ci_used": false,
+  "observations": [
+    {
+      "id": "MNI-2013",
+      "claim": "At least 449 infants/fetuses from count of right femora",
+      "witness": "S330 2013 author original manuscript hosted text",
+      "grade": "DIRECT_AUTHOR_TEXT_PARTIAL_READ"
+    },
+    {
+      "id": "MNI-2018",
+      "claim": "2018 publisher ca.460; Sneed 2019 review at least 459",
+      "witness": "S331,S334",
+      "grade": "PRIMARY_INTRO_PRINT_PAGE_AND_REVIEW_INDIRECT_FOR_COUNT_TABLE"
+    },
+    {
+      "id": "BONE-COUNT",
+      "claim": "2013 12808 identifiable bones (small cranial fragments excluded), 2019 Dibble 13018, 2019 Sneed 13019; one-sample review discrepancy unresolved",
+      "witness": "S330,S333,S334",
+      "grade": "EVOLVING_COUNT_UNRESOLVED_FINAL_TABLE"
+    },
+    {
+      "id": "MORTALITY",
+      "claim": "2013 research authors and 2018 opening explicitly majority natural mortality, while some abandoned/exposed remain possible",
+      "witness": "S330,S331,S332",
+      "grade": "DIRECT_AUTHOR_ARGUMENT_NOT_INDIVIDUAL_CAUSE_OF_DEATH"
+    },
+    {
+      "id": "CARE-ABUSE",
+      "claim": "Hydrocephalic infant survived months under probable care; another older infant exposed to repeated injury in same deposit",
+      "witness": "S333,S334",
+      "grade": "PEER_BOOK_REVIEWS_OF_2018_PRIMARY_CH2_NOT_CH2_DIRECT"
+    },
+    {
+      "id": "REPRODUCIBILITY",
+      "claim": "Independent reviewer W. Flint Dibble specifically notes missing raw bone-length measurements prevents independent model recalculation",
+      "witness": "S333",
+      "grade": "FULL_EXTERNAL_BOOK_REVIEW_NOT_PROJECT_BLIND_REVIEW"
+    },
+    {
+      "id": "DATING",
+      "claim": "2017 interview quarter label vs 2018 book first page quarter label differ; ca165-150 BCE, period mismatch unresolved",
+      "witness": "S331,S335,S334",
+      "grade": "NOT_A_RESOLVED_TYPO"
+    }
+  ],
+  "blocked": [
+    "2018 book Chapter2 pp25–52 and raw bone metrics",
+    "Russell1945 first actual printing and 1946 UK printing",
+    "Greek critical apparatus Republic460c/461c",
+    "Independent philosophy-specific project review"
+  ],
+  "limits": [
+    "Different publications by same investigators not independent skeleton samples",
+    "Sneed 2019 review and Sneed 2018 dissertation same researcher",
+    "Only 2018 original publisher preview p1 checked visually; not full book",
+    "2013 author PDF via ResearchGate rendered text; download returned 404 so no original PDF screenshot",
+    "2017 meningitis proposed based on cranial lesions, not specific bacterial culture proof",
+    "Neither 2013 nor 2018 cemetery establishes governance in Plato ideal Republic"
+  ],
+  "status": "provisional"
+}
