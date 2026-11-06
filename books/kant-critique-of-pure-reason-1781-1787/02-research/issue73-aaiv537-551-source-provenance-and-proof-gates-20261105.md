@@ -651,3 +651,36 @@ COMP  <=>  m_A w+m_B w-m_A u_A-m_B u_B = 0  <=>  IMP
 - 赫尔曼的`vis inertiae`—主动/受动对抗框架是牛顿`vis impressa`—相互作用框架的**竞争解释**，不应把两者的`action/reaction`词面相同当作物理量完全等同，参见 Stan 2017。
 - 下一轮优先核读 **原书附录378–379** 对`actio/reactio`的进一步解释，以及对§12量值等同的真正证明效力；并争取用GWLB/e-rara完成1716原印§§11–12及§220目标页图视觉确认。
 - Issue #73真实独立盲审仍待未预读的审稿人完成；当前项目继续原材料隔离。保留PR #66 Draft、PR #62冻结报告、不触发Actions/CI，不启动K127。
+
+
+### K5. 1716年原印附录第378–379页：赫尔曼自己声称§12由§11推出，并澄清“力≠作用”
+
+本轮进一步读取 [ETH Zürich／e-rara，1716原印附录独立分节扫描PDF](https://www.e-rara.ch/download/pdf/1332499.pdf)的可提取原印文字（**印刷第378–379页**），与Stan 2017印刷265–266页对照。该e-rara PDF web截图接口超时，故证据等级为`1716_ORIGINAL_SCAN_DERIVED_TEXT_READ / ORIGINAL_PAGE_IMAGE_VISUAL_PENDING`，**不是**视觉校勘通过。
+
+**反向纠正旧K2的措辞精度：**
+- 附录I开头直接说，作用—反作用等量这条著名自然法则是 **`quam ex §. 11. derivatam in sequenti §. 12. retuli`**，即作者**自称由§11推得并在§12陈述**；不宜只将§12描述成无解释的预设。
+- 附录以“马拉绳系石头，为何两者没有完全静止”为反对意见，区分 **`Vis corporum non est actio ipsa`（物体拥有的力不等于一次作用本身）**。仅将主体抵抗所承受、实际参与克服抵抗的一部分施动力称为`actio`；并非主体总力都在相互作用中消耗。
+- 附录第379页落到一个**损益对等**的界定：一项物体作用中施动者失去多少力量，受动者获得多少力量。它把“作用等于反作用”解释为**被转移的量值相等**，而非两个物体**各自总力**必须相等。
+- 因而应区分 `F_TOTAL_AGENT`、`ACTION_APPLIED`、`PATIENT_RESISTANCE`、`TRANSFERRED_QUANTITY`。这增强了赫尔曼的**概念辩护**；但**“正好转移多少”可被独立计量且在所有碰撞中守恒**仍是强前提，不能从“有抗阻”一条定性事实独立推出。
+
+**与§220数学推理的直接接口：**
+```text
+§11: 被动惯性抗阻，撞击会有双方运动变化
+§12: 作用等于反作用（作者宣称据§11导出）
+附录378–379: “作用”＝实际克服阻力而被传递的力之部分；
+               施动者失去量＝受动者获得量
+§220: 非弹性碰撞：碰后共同运动量＝碰前定向运动量和／差
+```
+这说明 `§220` 的`COMP`输入在赫尔曼学说中有**可追溯的明示上游原则**；不能再说全书只出现不明缘由的运动量合成公式。**但这条上游原则是否在数值层面非循环地从§11得出，仍未定案。**
+
+**历史解释和逻辑效力分开：** 赫尔曼这一路径可能是`inertia + active/passive resistance + transfer-loss/gain`，而非Newton的`Law II+Law III`路径。Stan 2017也强调主动/受动不对称以及“力”和“作用”不同义。尽管如此，不能把赫尔曼的`transferred force`未经定义就同一化为现代`impulse Δp`；也不能从该作者自身的解释推出康德AA IV546直接依赖此附录。
+
+**现在的有界分级**：
+- `HERMANN_§11_§12_AS_STATED_DERIVATION`: **EXPLICITLY_CLAIMED_BY_AUTHOR**。
+- `HERMANN_1716_APPENDIX_378_379_TEXT`: **DIRECT_ORIGINAL_SCAN_TEXT_READ**，目标图像未目视。
+- `HERMANN_CONCEPTUAL_TRANSFER_ACCOUNT`: **FOUND**。
+- `HERMANN_QUANTITATIVE_NONCIRCULAR_DERIVATION`: **OPEN**。
+- `KANT_1786_IMPORTS_HERMANN_§220`: **HISTORICAL_LINK_NOT_PROVED**。
+- `ISSUE_73_INDEPENDENT_BLIND_REVIEW`: **NOT_STARTED**。
+
+下一轮不再无目标地寻找一般碰撞文献。优先尝试完成原印附录378–379及Praenotanda第3页**实际扫描页目视**；之后围绕§11→§12的量值转移与现代冲量关系作严格语义区分，继续隔离第一阶段盲审材料。PR #66保持Draft，不运行Actions/CI、不新开K127。
