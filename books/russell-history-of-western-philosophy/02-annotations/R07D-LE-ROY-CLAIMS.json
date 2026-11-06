@@ -1,0 +1,76 @@
+{
+  "schema_version": "0.1",
+  "batch": "R07-D",
+  "scope": "Georges Le Roy 1947 French three-page full text directly read online through Persée per-page transcription; compare to Russell fourth-printing preface and modern Wahl2019 contextualization",
+  "status": "research_draft_complete_review_text_read_original_print_scan_not_collated",
+  "claims": [
+    {
+      "id": "R07D-C01",
+      "focus": "Le Roy为何肯定社会—政治情境中的哲学史",
+      "review_locator": "Georges Le Roy, Revue philosophique de Louvain 45(8)(1947), p355 through p356",
+      "reviewer_claim": "Russell拒绝孤立、纯学院式的体系史；哲学是时代社会宗教科学条件中的思想，也是其反作用；宗教/科学、凝聚/自由两张力构成史学结构。",
+      "direct_observation": "三页法语评论p355–357直接在线阅读全文；p355–356以主要篇幅转述这一编史框架，较少给单一哲学家的逐段裁断。",
+      "russell_primary_compare": "S11或S24第四印次网页转录Preface ix–xi与Intro xiii–xvi；罗素自述社会政治生活中哲学的效果与原因、哲学在科学与神学之间。",
+      "positive_appraisal": "此为对通史旨趣的实质肯定，不只是好写、好看；重视读者怎样理解宗教、科学与权威的历史张力。",
+      "counterpoint": "Le Roy复述论证结构不等于已 independently 证明史实因果；须检查具体章节‘背景→命题’连接句。",
+      "source_ids": [
+        "S343",
+        "S11",
+        "S24",
+        "S109"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R07D-C02",
+      "focus": "教父哲学略浅：不应把一句轻微保留写成全盘否定",
+      "review_locator": "Le Roy1947 p357 paragraph on book II Catholic philosophy",
+      "reviewer_claim": "对一些拉丁教父的重要学说论述有时稍显表面，但仍承认Russell总叙事广度和极高可读性。",
+      "direct_observation": "评论者表达的是‘有时’，不是‘所有教父全部错误’。",
+      "positive_appraisal": "对跨千年读者导向写法的宽容，与具体深度要求共存。",
+      "counterpoint": "需要一例Augustine或其他教父原典、Russell对应章段，才能判断该压缩遗漏了什么哲学前提。",
+      "source_ids": [
+        "S343",
+        "S11",
+        "S109"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R07D-C03",
+      "focus": "遗漏的法国哲学家不是人数问题，而是社会历史影响力标准的内在一致性",
+      "review_locator": "Le Roy1947 p357 closing two paragraphs; Russell Preface c. ix–xi fourth-printing online witness",
+      "reviewer_claim": "Pascal、Malebranche仅偶尔提到；Condillac、Maine de Biran、Auguste Comte、Renouvier及他人据书评甚至未提名字；评价因此认为通史选择有重大遗憾。",
+      "direct_observation": "书评三页全部实读且末页明确署名Georges Le Roy (Dijon)。第四印次网络转录目录已检查无这些人独立章节，但未拥有1946UK全书可核索引和全部逐字检索。",
+      "strongest_reading": "Russell自己坚持历史影响力而不只是哲学质量作为篇幅分配标准，故遗漏会否断开法国感觉主义、意志哲学、实证主义、近代宗教理性链比泛泛‘谁没写’更值得追问。",
+      "counterpoint": "Russell公开声明须严选篇幅并略去小人物，不可能对全部支流独立成章；Le Roy的‘未出现名字’是1946版原始接收者断言，未被1945/46实体检索独立认证。",
+      "source_ids": [
+        "S343",
+        "S11",
+        "S24",
+        "S109"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R07D-C04",
+      "focus": "第三位原评与现代评论史不得互冒独立见证",
+      "review_locator": "Le Roy1947 p355–357; Russell Wahl 2019 printed pp53–54 overview",
+      "reviewer_claim": "Le Roy为1947年独立评论人，温和、部分批评；Wahl2019再次转述Le Roy的法国人物缺漏，并对照1954年Gueroult对法译本的不同评价。",
+      "direct_observation": "Wahl2019期刊PDF原始文字层已读 pp46–54主要段落和书目；Web screenshot本轮失败Not Authorized，因此未图像校勘；不是另一篇1947独立原始评论。",
+      "strongest_reading": "现在接受史可分成Berlin1947、Broad1947、Le Roy1947三位不同原始评论者，第三位具有真正逐页可读全篇见证；不能视这三篇结论代表评论总体的比例。",
+      "counterpoint": "2019 Wahl本批只读主体选段/书目、未核全部外引原评；Birker1947 Nature仅摘要照旧不能列全文，Gueroult1954也不属于1945–47第三位。",
+      "source_ids": [
+        "S343",
+        "S109",
+        "S101",
+        "S111"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    }
+  ]
+}
