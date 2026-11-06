@@ -1,0 +1,9 @@
+# R03-A｜真实来源访问与证据状态（2026-11-07）
+
+1. Russell 既有S24与S11同来源树或相近网络转录：本批实际回读《Kant》章第三部分“Time”约转录标p715，定位“先闪电后雷声”、无时间things-in-themselves A/B使感知发生，并上读“主观排列何以如此”；参 https://studylib.net/doc/8038761/-a-history-of-western-philosophy.-2nd-ed.-bertrand-russel... 。网页首页混合1961/1984二手目录与自标“Fourth Printing”，**没有实际核到1945第一印或1946英国版**。
+2. 旧S26扩读：Kant 1781 A版德文 https://www.gutenberg.org/cache/epub/6342/pg6342.html 、《第二类比》`Grundsatz der Erzeugung`、主观摄取/对象顺序/A189–A203选段。校验另一公开站 https://projekt-gutenberg.org/authors/immanuel-kant/books/kritik-der-reinen-vernunft-1-auflage/chapter/45/ 见A原理措辞；**同一1771?** 注意年份是**1781**，第二站系后世整理电子转录，绝不可合称两份独立古版手稿。
+3. 新S338：Kant 1787 B版德文，https://www.gutenberg.org/cache/epub/6343/pg6343-images.html ；实际读`Grundsatz der Zeitfolge nach dem Gesetze der Kausalität`及A/B232–B246周边、房屋与顺流船例；另一后世电子出版页面 https://projekt-gutenberg.org/authors/immanuel-kant/books/immanuel-kant-kritik-der-reinen-vernunft-2-auflage/chapter/60/ 核一致。**不是1787实体页/批判校记**。和A版是真正不同的原作版次文本，但目前的接触媒介都只是晚出电子转录。
+4. 旧S32：Stanford教学材料转录Kemp Smith旧英译 https://web.stanford.edu/class/history34q/readings/Kant/CritiquePrincples.html  直接对照B232/ A189、A190/B235、A193/B238段；只是现代教学截取的**译本**，不是Kant自写英文。
+5. 新S339：James Hutton, “Epistemic normativity in Kant's ‘Second Analogy’”, *European Journal of Philosophy* 27(3)(2019):593–609，首先在线2018-12-06，DOI10.1111/ejop.12424，https://onlinelibrary.wiley.com/doi/full/10.1111/ejop.12424 ；官网标明OPEN ACCESS，此轮**直接阅读全文HTML的Abstract/§1–5重要论证及§6–7和Conclusion**，未穷尽脚注与其中引用的所有原论文。Hutton区分causal/conceptual，主张epistemic normativity；不是独立审查我们的R03卡。
+6. 既有S28 SEP Kant条目作为二对象/二方面引导，及2026-10-24新修订SEP Transcendental Arguments https://plato.stanford.edu/entries/kant-transcendental/ §1与Second Analogy引例，实际浏览指定段；**不新增来源卡**以免把同一编辑释义当新的古典原典，也未完整读SEP所有附注。
+7. **未得**：Russell1945/1946真正实体印页、Kant1781/1787批判版图像与正式校勘记、独立哲学项目盲审。未启用/创建/触发/运行GitHub Actions/CI；本轮仅本分书目录变更。
