@@ -1,3 +1,17 @@
+# 最新断点（2026-11-06）｜R02-AA完成，下一轮正向追原印和独立全文
+
+**现分支**：`research/russell-r00-r03-migration` / Draft PR #41（仍未合并）。**本轮总来源编号 S329；R02 27 张候选、全provisional、0 verified**。R01仍202，未动R03–R07。本轮没有创建/启用/触发/运行Actions/CI，不改其他分书、根README，不合并/Ready/force push。
+
+## 当前已实写
+
+[新研究](../02-annotations/R02-aa-disability-infanticide-historical-evidence.md) | [文本/制度/历史/价值四层矩阵](../03-comparisons/R02AA-NORM-PRACTICE-CRITIQUE-MATRIX.md) | [访问日志](../05-audit/R02AA-ACCESS-LOG.md) | [审计JSON](../05-audit/R02AA-TARGETED-REVIEW.json)。**原R02-C05机器卡已真正更新** historical_pressure/logical_pressure/revision_trigger/source_ids，增S327–S329而仍未升格。
+
+核心成果：S327=Deborah Sneed 2018 UCLA博士论文直接读**指定印页44–47/71–72/74–75**并目视部分原PDF页；她将Republic460c秘密藏匿与Timaeus19a阶层转送对读，认为不能以字面直接证普遍杀婴，但其对残障婴儿去向同样有解释推断，不能冒称明确原典。她论文中雅典井449婴儿/辅食器具是**比柏拉图晚约两个世纪**的历史情境；器具不能配对到一位特定患儿，井葬不能统计全希腊杀婴率。S328=Sneed2021正式*Hesperia* **仅期刊官方摘要**；同一作者，不当两独立证人。S329=Dillon2016反向“普遍容许弃养”主张**仅大学库摘要**；没有读全章，保持解释竞争。不能拿研究者对历史的推论消解柏拉图生育控制设计的道德风险。
+
+**下一轮优先顺序**：①合法取得Russell1945/46指定印页实图确认其强语气和印次；②Plato Republic460c/461c真正古典校勘记，不在电子Burnet之间重复倒数；③独立实读Liston/Rotroff2013雅典井的原始报告，或Dillon2016整章和Sneed2021完整论文，不以摘要假装论证；④由独立审读者判断“理想制度/现实实践/规范评价”是否被混淆。取不到就明确标blocked并转到R03或R07实质新题，切勿无限堆卡/目录。
+
+## 上次R02-Z交接快照（历史保留；其数值326已由上文329替代）
+
 # 罗素《西方哲学史》最新交接｜R02-Z完成，下一轮进入文本史与独审门槛（2026-11-06）
 
 仓库 `Urizums/edit-Philosophy-book-adaptation`；分支 `research/russell-r00-r03-migration`；[Draft PR #41](https://github.com/Urizums/edit-Philosophy-book-adaptation/pull/41)；目录 `books/russell-history-of-western-philosophy/`。**禁止任何 GitHub Actions/CI**：不创建、启用、触发、运行；不Ready、不合并、不force push；不改根README、其他书。
