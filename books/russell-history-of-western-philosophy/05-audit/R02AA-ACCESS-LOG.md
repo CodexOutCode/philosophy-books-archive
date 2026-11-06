@@ -1,0 +1,9 @@
+# R02-AA｜资料阅读日志、验证边界与技术检查（2026-11-06）
+
+- **S327**：Deborah Sneed 2018 UCLA博士论文 *The Life Cycle of Disability in Ancient Greece*，https://escholarship.org/content/qt9jg5z235/qt9jg5z235.pdf。官方校库PDF全文可访问，但只实际阅读第一章印页44–47（Plato / Aristotle理想社会文字）、71–72（器具、腭裂、雅典井）以及74–75（井葬与自然死/杀婴竞争）；目视web screenshot成功0-index **63、64、65、66、90、91、94**，索引93尝试超时（印页74文字层可读取，未声称其页图核验）；另阅读论文摘要、目录及引文邻段。绝非全博士论文已完成逐页独审。对原文使用网站PDF，不上传书籍复制件。
+- **S328**：Debby Sneed, “Disability and Infanticide in Ancient Greece”, *Hesperia* 90(4),2021,747–772, https://www.ascsa.edu.gr/publications/hesperia/article/90/4/747-772。**只读期刊官方页面标题、期次、页数和摘要**，未读全文，也未取得期刊印页图。作者与S327相同，不能计算为独立学者第二份核验。
+- **S329**：Matthew P. Dillon, “Legal (and Customary?) Approaches to the Disabled in Ancient Greece”, *Disabilities in Antiquity* (2016),167–181, https://rune.une.edu.au/entities/publication/b49346e6-dfa1-4d32-8393-a7919036bc42。**仅读University of New England官方存储条目摘要与书目信息**；没有读取完整章节。该摘要明确倾向古代弃养容许论，可作为竞争命题，不可当已完成逐段对审。
+- **独立学者异议，仅新闻采访层**：Andrew Curry, AAAS *Science*, 2021-12-10, https://www.science.org/content/article/ancient-greeks-didn-t-kill-weak-babies-new-study-argues （搜索站曾以doi链接跳转）；Christian Laes和Lesley Beaumont的保留意见属记者采访引述，不算已实读他们的论文正文，且不能自动反驳Sneed考古材料。
+- **文本主语**：原Republic V460c/461c仍引旧S18/S11并已复查公开Greek/英文电子文本 https://plato.johnhboyer.com/Republic/book/5/ 及Horan公开译文 https://www.platonicfoundation.org/translation/republic/；Timaeus19a仍为旧S325。网上Russell转录 https://thephilosopher.net/russell/tvorchestvo/the-history-of-western-philosophy/pagen/30/ 有确切“abortion or infanticide is to be compulsory”之转录措辞，**但不是1945原印实页**。Google Books1945目录页及Open Library只能给版次书目，不能证具体印页一致。
+- **版本障碍**：尚未获得Russell1945首印/1946英版实体指定页、Greek古代抄本或正式apparatus。Sneed PDF封面版权2018，不代表《理想国》或《西方哲学史》的原印影像。
+- **审计边界**：本批自读及源分级不能升级独立项目审核；未新建/启用/运行/触发 GitHub Actions/CI。上一R02-Z审计保留；27张候选全部provisional。
