@@ -1,4 +1,4 @@
-# 唯一状态表（2026-11-07；R07-D增量）
+# 唯一状态表（2026-11-07；R07-E增量）
 
 状态词：`planned` / `in-progress` / `blocked` / `review` / `merged`。这里的“已备稿”不是“已远端提交”。
 
@@ -11,7 +11,7 @@
 | R04 | P0 | 尼采：立场表述、反讽、政治归因与历史语境 | `review`（8张可追溯草稿，未独审） | 核1945印页、德文原印、KSA/KGW遗稿片段和政治接受史 |
 | R05 | P1 | 逻辑谱系：亚里士多德、斯多葛、经院至现代逻辑 | `in-progress`（R05-A8 + B6 + C8，仍为22张候选） | 继续中世纪拉丁原典、Frege1879符号页、Peano1889原印、Russell同期书信，并接R06 |
 | R06 | P1 | 伊斯兰—犹太哲学史与原典论证 | `in-progress`（A8+B3+C7；C读Ibn Sina I.5–7阿语选页，未经独审/古代稿校勘） | 补读I.5–7剩余页、Marmura英阿、al-Farabi以及Ghazali/后古典原著；接R07真实书评接受史 |
-| R07 | P1 | R07-D：完成第三位1947独立评论家Georges Le Roy法语原评p355–357逐页全文实读，正反评价与Russell序言自定影响力选材标准对照；Wahl期刊年份订正2019 | `in-progress`（新增S343，来源总343；Berlin/Broad/Le Roy三位同时代评论家已有内容级阅读但影像验收程度不同；新R07D四卡provisional、0 verified；1946英版全书索引未校） | 下轮用原始Condillac/Comte等与Russell相关章节核具体影响链，而非继续数人物；须外部独立哲学审读，Draft不合并/禁Actions/CI |
+| R07 | P1 | R07-E：以Russell《洛克的知识论/影响》及《卢梭》中的法国支线，真正对读Locke II.i与Condillac1746/1754原著、Fowler旧史学及Le Roy1947编辑身份 | `in-progress`（来源总349；4张R07E新卡provisional、R07D-C03已实质修订；Russell有Helvétius/Condorcet而缺Condillac认知发生改造，不是全法经验论空白；1946UK未校） | 下轮直接检Condillac1754触觉空间与Locke II.ix视觉/莫利纽问题，或另一影响支线；取不到实页就保持blocked，独立哲学审读前不得verified，Draft不合并/禁ActionsCI |
 | T01 | P1 | OCR、文本版本/页标双向索引和引用管理 | `planned` | 有权使用的底本文件、单次抽样人工验证 |
 | T02 | P2 | 章际论证网与可编辑源图 | `planned` | 累积 ≥3 个审定 dossier，非凭假设生成因果边 |
 | T03 | P2 | 中文现代译本术语对读 | `blocked` | 合法拥有的中文版本元数据、译者和版次 |
