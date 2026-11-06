@@ -29,10 +29,12 @@
       "revision_trigger": "抽样R01方法与R02/R03/R05章节各三段，给背景材料与具体论点边进行可复现编码。",
       "source_ids": [
         "S101",
-        "S102"
+        "S102",
+        "S343"
       ],
       "status": "provisional",
-      "independent_review": false
+      "independent_review": false,
+      "cross_review_context": "R07-D newly directly read independent contemporary Georges Le Roy1947 full 3pp S343: unlike Berlin's accusation about context being tangential, Le Roy spends most of the review accepting/faithfully retelling Russell's science/theology and cohesion/liberty social-historical framework, with only later omissions critique. This is genuine difference of evaluative emphasis, not evidence that Le Roy proved all causal bridges sound."
     },
     {
       "id": "R07-C03",
@@ -95,10 +97,12 @@
         "S101",
         "S102",
         "S76",
-        "S97"
+        "S97",
+        "S343"
       ],
       "status": "provisional",
-      "independent_review": false
+      "independent_review": false,
+      "cross_review_context": "R07-D Georges Le Roy1947 p357 S343 briefly says Russell's treatments of some Latin Fathers are sometimes a little superficial; Berlin S101 criticism about medieval, Aquinas and Byzantium is broader and must not be falsely attributed to Le Roy. Both distinct reviews, no independent original patristic text proof."
     },
     {
       "id": "R07-C07",
