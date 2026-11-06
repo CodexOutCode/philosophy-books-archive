@@ -113,7 +113,7 @@
       "access": "preface_and_intro_read",
       "supports": "This repost identifies Simon & Schuster and Fourth Printing, and visibly contains a Preface beginning with a statement of aims, plus an Introduction. The text was read in its web transcription only.",
       "does_not_support": "1945 first-printing identity, page-image verification, reproduction rights, or conclusion that this text equals the 1946 edition",
-      "read_scope": "PREFACE through INTRO opening and selected continuing paragraphs; web line offsets are unstable"
+      "read_scope": "PREFACE through INTRO opening and selected continuing paragraphs; web line offsets are unstable; R07-E 2026-11-07 reused Russell fourth-printing derivative Book III Pt I XIII Locke Knowledge printed 604–608, XV Locke Influence 641–642, XIX Rousseau Helvetius and Condorcet ~686–689, looked up one HTML derivative search Condillac=not found, NOT 1946 UK full index and NOT 1945US first print."
     },
     {
       "id": "S12",
@@ -227,7 +227,7 @@
       "access": "selected_chapter_read_pdf_text_and_4_pages_visual",
       "supports": "Russell Book III, Part II, Ch. XX, printed-page labels 701–718 in third-party PDF derived with PDFCROWD; screenshots of converted PDF pages 464, 466, 467, 471",
       "does_not_support": "not a scan of first printing; no page-image authentication of 1945/1946; do not redistribute full copyrighted text",
-      "read_scope": "PDF pages 461–472 chapter text inspected through extraction, visually sampled 464/466/467/471"
+      "read_scope": "PDF pages 461–472 chapter text inspected through extraction, visually sampled 464/466/467/471; R07-E 2026-11-07 chapter-anchor extension to Locke XIII and XV, Rousseau XIX, same Russell derivative publication family as S11 and other online copies, not second author or independent first print."
     },
     {
       "id": "S25",
@@ -3072,6 +3072,60 @@
       "read_scope": "2026-11-07 R07-D direct reading original Georges Le Roy 1947 review in Revue Philosophique de Louvain 3rd series 45(8):355–357, all three Persée per-page full French text at canonical page, ?pageId=T1_356, ?pageId=T1_357. p355 Russell philosophy as socially embedded and intermediate science/theology; p356 two tensions cohesion/individual liberty and religion/science and history overview; p357 reviewer praises succinct lively clear synthesis, says Latin church Fathers sometimes superficial, regrets almost incidental Pascal/Malebranche and claims complete omission of Condillac, Maine de Biran, Auguste Comte, Renouvier etc. Original review explicitly targets London George Allen & Unwin 1946 916-page edition, not US 1945 first printing. Site offers page-images but no successful visual image comparison of pages was performed, and no review print PDF image verified.",
       "supports": "Third distinguishable 1945–47 contemporaneous reviewer's complete written judgment with both appreciation and concrete criticism of editorial omissions; documentary evidence of immediate reception in French-speaking journal and a testable link between Russell's own historical influence selection policy and French coverage.",
       "does_not_support": "Cannot independently prove that each of these names is absent everywhere in Russell 1946 UK original, for this project did not verify complete 1946 UK searchable index or original physical book. US fourth-printing derivative has no separate chapters for them, not a substitute for UK exact text. No reason to infer Le Roy has established every actual historical causal impact or that one French reviewer represents all scholarly opinion."
+    },
+    {
+      "id": "S344",
+      "type": "John_Locke_Essay_Concerning_Human_Understanding_II_i_2_4_secondary_1853_print_source_Wikisource_selected_primary_passages",
+      "url": "https://en.wikisource.org/wiki/Page:An_Essay_Concerning_Human_Understanding_-_Locke_-_1853.djvu/83",
+      "access": "LOCKE_AUTHOR_PRIMARY_TEXT_IN_LATER_1853_EDITED_PRINT_WIKISOURCE_PROOFREAD_NOT_VALIDATED_PASSAGES_DIRECT_READ_NOT_1690_FIRSTPRINT_IMAGE",
+      "read_scope": "2026-11-07 R07-E directly read Locke Essay Book II chapter1 §§2–4 in 1853 print Wikisource p75 and adjacent page, and II.xix modes of thinking on barryfvaughan.org. Both texts contain Locke original argument on sensation and reflection, but NOT photographic 1690 first edition or edition-by-edition proof. Wikisource 1853 p75 text marked proofread not yet validated; no actual scan page image manually inspected.",
+      "supports": "Locke identifies both external sensation and mental-operation reflection as sources of ideas; reflection remains an experiential original source and is not simply another name for sensory inputs. II.xix acknowledges different acts of memory, attention and contemplation (so do not misrepresent him as having no psychology).",
+      "does_not_support": "Does not itself prove Condillac's later theory correct or original, nor 1690/1700 successive wording identical; not enough to infer Locke theory says nothing about cognitive genesis."
+    },
+    {
+      "id": "S345",
+      "type": "Condillac_1746_Essai_sur_origine_des_connaissances_humaines_French_Mortier_original_edition_page_transcriptions_signs_language_selected",
+      "url": "https://fr.wikisource.org/wiki/Page:Condillac_-_Essai_sur_l%E2%80%99origine_des_connaissances_humaines,_Mortier,_1746,_tome_1.djvu/95",
+      "access": "1746_ORIGINAL_PUBLICATION_EDITION_WIKISOURCE_DIGITIZED_TRANSCRIPT_SELECTED_UNPROOFREAD_PAGES_READ_NO_FACSIMILE_EYEBALL_CHECK",
+      "read_scope": "2026-11-07 R07-E selected original French 1746 Mortier first publication vol1 Section II Chapter IV on signs and imagination/contemplation/memory, approximately printed p65 corresponds djvu image index95, and vol2 Part II / Section I Ch I on language of action and articulated sounds print p4 djvu index14 at https://fr.wikisource.org/wiki/Page:Condillac_-_Essai_sur_l%E2%80%99origine_des_connaissances_humaines,_Mortier,_1746,_tome_2.djvu/14 . Web pages show text 'not proofread', no actual first-edition original scanned image visually opened or verified; not complete two-volume reading.",
+      "supports": "Condillac 1746 explicitly treats developmental role of instituted, natural and accidental signs in exercising memory and imagination, and social-origin account of language and mental operations: not simply Locke's source classification reprinted unchanged.",
+      "does_not_support": "Not a proof of complete 1746 critical collation, not that 1746 holds the same sensory-geometry theory as 1754; OCR/proofread errors possible."
+    },
+    {
+      "id": "S346",
+      "type": "Condillac_1754_Traite_des_sensations_French_first_edition_transcribed_author_self_correction_statue_odor_touch_sections_direct_read",
+      "url": "https://fr.wikisource.org/wiki/Trait%C3%A9_des_sensations/Dessein_de_cet_ouvrage",
+      "access": "WIKISOURCE_1754_ORIGINAL_EDITION_TRANSCRIBED_DESSEIN_AVIS_PART1_ODOR_PART2_TOUCH_SELECTED_READ_31_VALIDATED_32_PROOFREAD_NO_DIRECT_PAPER_FACSIMILE",
+      "read_scope": "2026-11-07 R07-E read 1754 Traité Dessein de cet ouvrage printed pp1–16, Avis important au lecteur prelims, First Part ChI smell-only statue print17–18 through Wikisource validated image-index31 and proofread index32; Part Two touch chapters beginning and main terms https://fr.wikisource.org/wiki/Trait%C3%A9_des_sensations/Seconde_partie . Dessein directly admits author held mistaken claim against Locke during writing his 1746 Essay that vision naturally judges shapes and distances. Pages are 1754-first-edition-indexed modern transcription, not original bound page scan manually seen; NOT all two volume primary work read.",
+      "supports": "Author's own recorded correction from 1746 to1754 regarding Molyneux/visual distance; smell-only statue lacks a concept of extended outer things, and touch is a subsequent route to exteriority. Explains sensations as developmental explanatory scheme, not simply a one-sentence slogan that all ideas come from senses.",
+      "does_not_support": "Not controlled empirical evidence that all human innate cognition absent, and does not settle mind/extension contradiction or all later influence claims. Not each first edition original page-image personally collated."
+    },
+    {
+      "id": "S347",
+      "type": "Lorne_Falkenstein_Giovanni_Grandi_2017_SEP_Condillac_advanced_specialist_encyclopedia_selected_substantive_sections_read",
+      "url": "https://plato.stanford.edu/entries/condillac/",
+      "access": "STANFORD_ENCYCLOPEDIA_SPECIALIST_REVISED_2017_SECTIONS_1_3_5_6_SELECTED_READ_NOT_PRIMARY",
+      "read_scope": "2026-11-07 R07-E directly read academic SEP Condillac article first published2002 substantively revised2017 sections intro, 1 Condillac career and two works1746/1754, 3 earlier Essay vision vs later Treatise, 4 sensory statue, 5 higher cognitive faculties, 6 strong versus weak empiricist reading and incompatibility of mental nonextension/extended color, plus primary bibliography entry Georges Le Roy edited Condillac works 1947–1951 and dissertation on Condillac; NOT read all footnoted work originals.",
+      "supports": "Expertly explains Condillac as Locke heir and critic, developmental sensationism, change from innate visual-depth claim to learned perception, distinctive role of language in earlier Essay, and surviving rival strong/weak readings. Credible secondary support Le Roy editing three volumes.",
+      "does_not_support": "Not a direct 1746/1754 source, cannot turn any interpretive disagreement into unanimity; editor's listing alone does not tell Le Roy's motive in his 1947 review."
+    },
+    {
+      "id": "S348",
+      "type": "Thomas_Fowler_19thcentury_Locke_biography_history_ChXII_French_influence_primary_to_historiographer_read_substantive_text",
+      "url": "https://www.gutenberg.org/files/46130/46130-h/46130-h.htm",
+      "access": "PROJECT_GUTENBERG_ORIGINAL_19TH_CENTURY_HISTORIOGRAPHICAL_BOOK_CHAPTER_XII_PRINTED_194_200_PARAGRAPHS_READ_NOT_ORIGINAL_BOOK_SCAN",
+      "read_scope": "2026-11-07 R07-E directly read Thomas Fowler Locke in English Men of Letters, chapter XII 'Locke's Influence on Thought' original printed pp194–200 passages on Voltaire, Condillac 1746 Essay Locke sensation/reflection relation, Condillac 1754 statue and development of sensory faculties, French Helvetius/Cabanis/Condorcet/Destutt de Tracy, critique and reaction Maine de Biran, Comte linked through Hume. Project Gutenberg transcription printed editor Harper & Brothers, exact original first edition year/edition photo not independently checked.",
+      "supports": "A pre-Russell historian already narrated real Locke→Condillac1754 conceptual transformation and later French branch, so meaningful critique can rely on older identifiable historiography rather than hindsight; named chain is substantive, includes differentiation of stage of Condillac thought.",
+      "does_not_support": "Fowler's first 1746 Essay 'simply adopts Locke two sources' may oversimplify symbols/language and earlier disagreement; FOWLER is historical SECONDARY author, not an original Condillac-era reception witness; publishing date not facsimile authenticated."
+    },
+    {
+      "id": "S349",
+      "type": "Le_Monde_1947_Actualite_de_Condillac_Georges_Le_Roy_editor_Condillac_Maine_de_Biran_credentials_same_year",
+      "url": "https://www.lemonde.fr/archives/article/1947/09/12/actualite-de-condillac_1898241_1819218.html",
+      "access": "LE_MONDE_1947_09_12_ARCHIVAL_ARTICLE_VISIBLE_BODY_DIRECT_READ_WITH_1940_PERSEE_AND_SEP_BIBLIOGRAPHY_CHECK",
+      "read_scope": "2026-11-07 R07-E read visible contemporaneous Le Monde 12 Sep1947 Actualité de Condillac article on launch of corpus general philosophers: Georges Le Roy edited, prefaced and annotated Condillac's collected philosophical works as first volume in 1947 and had already completed work on Condillac and Maine de Biran. Cross-linked 1940 Persée review Joseph Dopp of Georges Le Roy La psychologie de Condillac published1937 at https://www.persee.fr/doc/phlou_0776-555x_1940_num_43_67_4031_t1_0311_0000_1, editor same Dijon based identity as signed 1947 Le Roy review S343, and SEP S347 bibliography Le Roy Oeuvres philosophiques1947–1951. Not entire 1947 book edited by Le Roy read.",
+      "supports": "Specific contextual documented scholarly expertise of the 1947 Russell reviewer Le Roy (Dijon) in Condillac and Maine de Biran as he chose those names in critic's omissions; gives a grounded contextual interpretation rather than supposing reviewer just nationalistically counted names.",
+      "does_not_support": "Professional specialization does not automatically prove his 1946 UK absence claim literally correct, or he had an improper conflict of interest; not a full copy of Le Roy's introductions or his thesis."
     }
   ]
 }
