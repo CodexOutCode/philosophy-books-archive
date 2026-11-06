@@ -563,3 +563,51 @@ COMP  <=>  m_A w+m_B w-m_A u_A-m_B u_B = 0  <=>  IMP
 3. 与康德AA IV546分拆的**运动目标推广**、**牵引推广**逐项对照：正面黏合碰撞已成立的代数不能自动成为弹性／斜向／持续吸引之一般律。
 4. 第一阶段独立审稿仍必须先冻结自己的判断；本节和前面的H–J节只供冻结后的二阶段比对。保持PR #66 Draft、不启用或运行CI、不启动K127。
 
+
+
+### J12. 1716原印扫描本OCR定位与2015拉丁重排交叉校勘（2026-11-06）
+
+**身份/证据层级：** `NONBLIND_COORDINATOR_HISTORICAL_SOURCE_CHECK`。本节只供本研究作者侧与Issue #73**独立冻结后的第二阶段**使用，第一阶段审稿人不得预读。直接来源由此升级为：`1716_ORIGINAL_SCAN_DERIVED_OCR_TEXT_LOCATED`＋`2015_LATIN_RETYPES_VISUALLY_CHECKED`＋`2015_ENGLISH_TRANSLATION_CHECKED`；**并未升级为`1716_PRINT_PAGE_IMAGE_VISUALLY_CHECKED`**，因为尚未把1716年原书的目标印刷页图实际打开核读。印刷页序可在原扫描OCR内直接锚定，但OCR对长s、数字、图形和公式有大量错识，必须以拉丁重排/译文核对并标明来源。
+
+#### A. 本轮真正取得的1716扫描OCR（不再仅依赖2015版）
+
+原始来源：University of Michigan / Google扫描，Internet Archive公开的[1716年《Phoronomia》整书OCR](https://archive.org/stream/phoronomiasived01conggoog/phoronomiasived01conggoog_djvu.txt)；整册扫描文件[Wikimedia Commons / IA](https://commons.wikimedia.org/wiki/File:Phoronomia,_sive_De_viribus_et_motibus_corporum_solidorum_et_fluidorum_libri_duo_(IA_phoronomiasived01conggoog).pdf)。与[2015 Ian Bruce 双语版 PDF](https://www.17centurymaths.com/contents/hermann/bk1sect2ch6.pdf)比对（后一文件PDF零基页3–6英文译注、17–19拉丁再排；截图已核PDF零基页3、4、17、18）。
+
+| 1716**原书印刷页号**（由1716扫描OCR自身的页眉定位） | 内容/节号 | 可查证锚点 | 目前证据 |
+|---|---|---|---|
+| **13–14** | §44 重心—质量加权静力学引理 | OCR中`PROPOSITIO IV. LEMMA`、`44.`及第14页页眉；2015双语版前文对照 | `1716_SCAN_OCR_LOCATED`，未目视该印刷页图 |
+| **112–113** | §§217–219 弹性/惰性区别、§218标作`HYPOTHESIS`、§219绝对力估计 | OCR在第112页出现`HYPOTHESIS`与§218，并跨第113页延续 | 同上 |
+| **114** | §220 `PROPOSITIO XXXVII. Theorema`；**图48和黏合撞击后合成运动量** | OCR印刷第114页页眉后紧接该命题及证明 | 同上 |
+| **115** | §221 `PROPOSITIO XXXVIII`、斜向撞击的速度分量原则 | 第115页页眉之前已出现命题题头 | 同上 |
+| **115–116** | §222 弹性碰撞、质量×速度平方的关系；在证明中明确回指§218 | 第115页末至第116页起 | 同上 |
+
+**必须避免将不同分页体系等同：** 1716原书印刷页114 ≠ Ian Bruce重排版印刷页230–231 ≠ PDF零基页17–18 ≠ Internet Archive扫描图像页序。此表只补上**1716年印刷页号—命题号**的文字级对应，尚未核出`1716扫描PDF第几张图=原书第114页`。
+
+#### B. §220拉丁文的关键证据：不是2015译者凭空加出的运动量合成规则
+
+1716年OCR在原书**印刷114页**、`Demonstr.`之后，虽字形错误密集，但对应词组可辨；2015拉丁重排（PDF零基**18** / 其印刷页**231**）清楚写出：
+
+- `pro ratione inertiae materiae`：以物质惯性比例限定碰撞运动变化。它说明赫尔曼想给出物理根据，但本句**没有展示该比例律本身独立的证明**；
+- `corpora conjuncta, ac velut sibi invicem agglutinata`：将两个物体看作碰后黏合的整体；
+- `quantitate motus aequali excessui ... vel etiam aequali aggregato quantitatum motus utriusque corporis`：对冲/同向时，**碰后整体运动量等于碰前运动量的差/和**；
+- `B·BD − A·AD = (A+B)·CD` 与 `A·AD + B·BD = (A+B)·CD`：是按方向写出的总运动量等式。
+
+以上不是仅有译者现代措辞的重述，而是**扫描本OCR与拉丁重排本相互印证的措辞**。但OCR取自原印扫描的机器识别，文字校勘等级仍低于目视原印页图。应区分：
+1. `m_Au_A+m_Bu_B=(m_A+m_B)w` 是**碰撞前后**的动态等式；
+2. §44的`m_Ax_A+m_Bx_B=(m_A+m_B)x_{CM}` 是**某时刻**的静力学/几何重心定义；
+3. 从(2)及碰后共同速度`w`，**不能**在不加动力学前提时得出(1)。
+
+在`m_A,m_B>0`、固定质量、共同后速、无外冲量等强假设下，(1)与`m_A(w-u_A)=-m_B(w-u_B)`等价；这证明的是**特定条件下命题强度相同**，而不是该拉丁段落独立推导了牛顿第三定律的一切持续力形式。
+
+#### C. 2015拉丁重排编号疑点：§221被排为“211.”
+
+2015双语 PDF **零基页18**（拉丁重排印刷231页）的命题XXXVIII下，将段首写为 `211. Fig.49.`；但同一PDF的英文译注**零基页4**明确作`221.`，而1716扫描OCR原书印刷115页也作`221.`。这是**2015拉丁重排的明显编号笔误候选**：`LATIN_RETYPES_SECTION_NUMBER_POSSIBLE_TYPO: 211→221`。最后仍待原印页图目视以确认，不能反向将2015重排页称为原印影像。
+
+#### D. 新的有限来源结论与取证下一步
+
+- **可新增`ORIGINAL_PRINT_PAGINATION_FROM_SCAN_OCR`**：比“只读2015年译注”前进一步；但`ORIGINAL_PRINT_VISUAL_CHECK`仍是`BLOCKED`。
+- **文本证据增强**：运动量“和/差”不是2015英译者添加的解释，而是拉丁原文含义；§220内的假设层与演算层应单独验收。
+- **方法论检查**：`§44`提供质量加权关系，`§218`提供弹性活力假设，`§220`处理非弹性定理。三种功能不同，不能画单向无条件`§218→§220`或`§44→等量冲量`箭头。
+- **还要读的真正上游问题**：`pro ratione inertiae materiae`的操作性含义、在更早的§§12–44或相关命题中是否被独立证明；需要查先行静力学/动力学文本，而不依赖本段再次声称。
+- **下一次页图目标已经具体化**：1716原书印刷第**13–14、112–116页**（尤其**114–115页/图48–49**），借e-rara Rar 5519、GWLB或Commons/IA任一能打开的1716扫描本做视觉复核，登记`bibliographic shelfmark + printed page + scan index + image URL + key line/figure`。在完成前不得声称1716原印已目视。
+- **独立审稿与工程约束不变**：Issue #73第一阶段审稿人须完全隔离先冻结再对照；PR #66仍Draft，K127不启动；不创建/启用/运行GitHub Actions/CI。
