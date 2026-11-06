@@ -1,31 +1,25 @@
-# 最新交接｜罗素《西方哲学史》R02-AB → 下一轮（2026-11-06）
+# 罗素《西方哲学史》最新断点｜R02-AC完成 → 下一轮转向原典校勘/不同研究主线（2026-11-07）
 
-仓库 `Urizums/edit-Philosophy-book-adaptation`，分支 `research/russell-r00-r03-migration`，Draft [PR #41](https://github.com/Urizums/edit-Philosophy-book-adaptation/pull/41)。**绝不创建/启用/触发/运行 GitHub Actions/CI；不Ready、merge、force push；本批仅改本书目录**。上一轮历史交接可在原commit `74281bc8625af29877b3a6278747e49b8a320706` 的本文件中查看；不在当前HANDOFF无限拼接旧全文以避免上下文膨胀。
+- Repo：`Urizums/edit-Philosophy-book-adaptation`；branch：`research/russell-r00-r03-migration`；[Draft PR #41](https://github.com/Urizums/edit-Philosophy-book-adaptation/pull/41)，**未Ready/未合并**。
+- **禁令：不能创建、启用、运行或触发任何GitHub Actions/CI；绝不force push、不能越权改根README或其他分书**。
+- 当前R02 **27张全provisional/0 verified**，来源**S337**（上一轮S335）；R01仍202、R03仍10、R04仍8，其余工作流按TODO。新增两条是**证据定位卡，不是独立作者两次验证最终答案**。
 
-## 新增的实质研究及已写原始卡
+## 本轮有证据的新突破与真修改
 
-[研究正文](../02-annotations/R02-ab-agora-primary-reports-review-audit.md)｜[统计/史实与归因矩阵](../03-comparisons/R02AB-AGORA-WELL-EVIDENCE-REVISION-MATRIX.md)｜[真实访问日志](../05-audit/R02AB-ACCESS-LOG.md)｜[机器定点判决](../05-audit/R02AB-TARGETED-REVIEW.json)。
+[研究正文](../02-annotations/R02-ac-ferguson-grube-conflict-of-witnesses.md) ｜[竞争矩阵](../03-comparisons/R02AC-CROSS-DIALOGUE-COMPETING-READINGS.md) ｜[实际读到的资料](../05-audit/R02AC-ACCESS-LOG.md) ｜[机器核验](../05-audit/R02AC-TARGETED-REVIEW.json) 。
 
-原R02-C05已有**实际远端文件内容修订**，不只是新说明。新增**S330–S335**，source_cards现335（此前329），R02仍**原7+B8+C6+D6=27张候选，全部provisional、0 verified**。R01 202、R03 10、R04 8以及R05–R07内容不改。
+**原机器卡R02-C05已回写** `primary_findings`, `strongest_reading`, `logical_pressure`, `revision_trigger` 与 `source_ids`。旧R02-Z曾过强地将 `Timaeus19a` 较差卫士孩子“暗中转送及成长后再升”作为 `Republic460c` 无致死设计的决定性反证；**R02-AC把它改为强作者内旁证但共指/篇际相容是未证明前提**，不能静默倒填前一批审计。
 
-- S330 Liston与Rotroff2013牛津章节作者本人上传全文HTML文字：**印页约63–64、69–70、73–77实读**；2013年449是按右股骨估算的**最小个体数MNI**；12808件识别骨片的统计排除了部分小颅片。发掘者自己强调大部分自然死亡，但没有排除个别显著残障者被弃养/杀害可能。这份2013原作者文本已取得，不能再写“只通过Sneed二手报告”。
-- S331 2018定本官方出版社PDF预览第1章**印页1 Web screen截图成功**，作者直接倾向多数自然死亡，定年**公元前2世纪第二季度**；官方概述约460。第2章25–52页**未读**，没有完整骨骼表和年龄原始测量，不能称全书已读。
-- S332 2018 ASCSA三位作者官方访谈全文：日常高婴儿死亡率而非大屠杀；S335 2017 Liston医学访谈全文：反应性颅骨沉积并不能在没有血液/软组织下确诊全部个体的特定细菌感染，且“第三季度”标签与2018原页“第二季度”未完全对齐（165–150BCE更稳定）。
-- S333 **独立书评者W. Flint Dibble 2019 AJA全文**：既有脑积水婴儿存活数月而有照顾迹象，也有儿童长期伤害；质疑定本未附全套骨长原始微数据，妨碍独立复算；报13018骨片。
-- S334 Debby Sneed 2019 BMCR全文书评（**与S327博士论文及S328期刊论文同作者**）：至少459婴儿、13019骨片、165–150BCE。两个书评报13,018/13,019的**一片差异未解决**；须核原2018第2章表，不可作确定纠错。
-- 以上**考古书评不能算本项目哲学独立审稿**。原R02-Y/Z/AA历史文件未更改。
+- **S336**：A. S. Ferguson1916 *Classical Quarterly* 原刊pp177–189，官方Cambridge网页**仅Extract+公开的有页码脚注实读**（p186 n2,p188 n1–2,p189 n1/3），偏向从《蒂迈欧篇》补充说明共和国城邦子女阶层再分配、协调两篇。
+- **S337**：G. M. A. Grube1927同刊pp95–99，官方Cambridge **仅Extract+公开页标脚注实读**（p95 n4,p99 n3），直接提出杀婴强读，且认为两篇冲突；其“反对者属宗教偏见”的归因不是可接受的文本证据，Adam1902是Grube脚注转引，未直接实读原注。两篇官网2009时间是电子上架，不能误称2009年新发表。
+- 双方**都不是整篇全文读毕**，没有完成古代抄本或Russell1945第一印。也没证实Grube明确逐条回应Ferguson，双方只是形成不相容的解读传统。
+- 2018考古专书 *The Agora Bone Well* 合法PDF预览**只有21页**；本轮web截图pageno7目录、10插图列表、15原印章1页1；图24所在的原印p40和骨骼统计第二章25–52**没有真正公开在该预览中**；两位书评人13,018/13,019差1继续未决，不可造“已复算”。Russell1945真First Printing的第111–112页和1946UK印页，目录/第四印转载无法替代。
 
-## 新的实质解释
+## 下一轮不得无限追原来同一文件
 
-2013原作者报告及2018定本均倾向**大多数自然死亡**，但没有据此否认**少数被弃养/暴力**的可能。另一面，2019书评引述定本中的脑积水儿童长期存活反例说明古代照料实在存在。不能把这几组学术材料视为对《理想国》460c里每一子群制度安排的直接实证；那是柏拉图早约两世纪的规范哲学文本。罗素关于秘密安排婚配/育儿的伦理批评仍有力量，但不得把希腊社会的频率或后世考古井直接回填为柏拉图的无歧义杀婴法令。
+1. 如果能合法取得Ferguson1916或Grube1927**整篇正文**、Adam1902真正附录、柏拉图`Republic460c/461c`的现代批判校记，才继续R02-C05逐句争论，不然将此判为**局部不可继续核证**，无需重复元数据。
+2. 2018定本p25–52及Russell1945/46印页需要图书馆/授权影像；无访问条件**明确blocked**，不再搜索一个目录算一次新来源。
+3. 为避免长年沉迷同一个子题，下轮优先转到**R03康德A/B与罗素叙事**或**R07第三位早期书评全文**，以项目可读完整原典、相互对照、真实反驳为目标。注意这与康德《纯粹理性批判》独立盲审仓库任务不同，不把其盲审结果偷偷混入作者侧材料。
+4. 保留R02-Y至AB所有历史审计快照；需外部独立哲学审稿才可把卡片升级verified；仍保持Draft未Ready/merge，禁Actions/CI。
 
-## 下一轮优先且避免无效检索
-
-1. **首选**：合法获取Liston/Rotroff/Snyder2018定本第2章p25–52，重点p39–43骨长MNI表、13,018 vs 13,019书评差数和2013数值关系；不通过另十个书目冒充原文。如果未开放，记blocked。
-2. **并行优先**：Russell1945美版**第一印次**《Plato’s Utopia》页约111–112真实影印与1946英版异文，不把Fourth Printing/Pdfcrowd转排冒首印。
-3. Plato Republic V460c/461c 带校勘记的原语编辑本文；独立作者评判者盲审R02-C05的四层方法。若合法来源确实不可得，转R03或R07可读实质全文，不无限拓宽同一议题目录。
-4. 本批Git提交后须远端compare与source IDs/27卡重新核，禁止用GitHub Actions/CI。
-
-## 基本验收门槛
-
-329→335来源六条按全文局部/原书预览/访谈/外部书评单独标级；27卡全provisional；无1945初印实体影像、Greek古稿、哲学独立审读，不Ready、不合并。
+上一轮R02-AB交接历史可在git commit `f45f5e8e45044805cca6e878d8799689df00daab` 找回，不在此文件无限粘贴历史。
