@@ -893,3 +893,54 @@ Q1=(1-3e)²+3(1+e)²=4+12e²
 - 新核实另一份独立藏本的数字目录：[BEIC意大利馆藏，1716年`DIGITOOL101545`](https://preserver.beic.it/view/action/ieViewer.do?dps_pid=IE7570777)将`[Tabulae]`和`Errata corrige`作为独立内容块；网站当前浏览入口无可用单页目标截图，故登记`INDEPENDENT_DIGITAL_COPY_CATALOG_CONFIRMED / TARGET_PAGE_IMAGE_NOT_ACQUIRED`。这只是备用来源，**不能冒充图版补遗已经查清**。
 
 下一轮优先做到`T114/T115 + ORIGINAL_FIG48/49 + PLATE_ADDENDUM`三源闭合；若仍无法访问，转向明确独立的动量合成前提史料，不继续重复扩展抽象反例。Issue #73仍需真正隔离的第一阶段审稿报告；PR #66保持Draft，禁止Actions/CI。
+
+
+## P. 2026-11-07｜1729年Poleni原印实证：Hermann §221的同时代碰撞定理接受史
+
+**工作身份**：`NONBLIND_COORDINATOR_HISTORICAL_RECEPTION`；本节不提供给Issue #73第一阶段独立审稿人，不重启K127。本轮与前轮O的区别是：找到**1729年作者直接在实物文献中写出1716年原书第115页引用**，并以原印单页图像核验，而非仅现代史家二手追述。
+
+### P1. 直接文献：Poleni 1729 的原书实际引用
+
+- 来源：Giovanni Poleni, [*Epistolarum mathematicarum fasciculus* (Padua, 1729)](https://www.e-rara.ch/download/pdf/1259026.pdf)，ETH-Bibliothek Zürich藏本 `Rar 5205`，e-rara ID `1259127` 的[原印单页图像（JPEG medium）](https://www.e-rara.ch/zut/download/webcache/304/1259127)及[全文文字页](https://www.e-rara.ch/zut/content/pagetext/1259127)。**本轮确实目视单页图像**，且将可检索的该页原文第16段与图像核对；整本PDF 37MB超出Web PDF截图载入限制，故不标`POLENI_FULL_PDF_VISUAL`，但单页原印图像**已目视**。`POLENI_1729_PRINT_LEAF_VISUAL=VERIFIED`。
+- 此叶为相关书信**本身页眉`( o )`/无常规连续书页码**的页，与e-rara数字页面`1259127`不同。为避免自创印刷页码，用其可靠定位`e-rara view ID 1259127, paragraph 16`。
+- 该页围绕牛顿与莱布尼茨关于坠落小球在可压缩软物质中留下相同压痕的实验解释争论。Poleni承认Newton的贡献，但辩称此类实验在`vis`定义上的解释可争；随后把已得到的碰撞定理放在同一实验证据语境下讨论。
+- 关键一小段拉丁原印/可检索文字（本节只引短语）：`Hermannus in Phoronomia pag. 115`。Poleni同句并列 `Io: Bernoullius` (1727)、`Chr. Wolfius` `Mechanica`、`G. Jac. Gravesandius` (1711)，明确说这些作者建立的**物体互相撞击运动的定理**与已接受的碰撞理论相符合。原文对应[该页e-rara可检索文字](https://www.e-rara.ch/zut/content/pagetext/1259127?query=Isaac+Duc) §16；PDF长文[同馆藏PDF](https://www.e-rara.ch/download/pdf/1259026.pdf) 的抽取文本亦可定位。
+- **独立性和范围**：`CONCURRENT_RECEPTION_CITATION_CONFIRMED`。1716 Hermann p115 的**1729年同时代明确引用**成立，比现代Stan回溯更强地证明§221附近碰撞计算在18世纪学术语境的实际流通。**它不能**仅凭“页号115”证明Poleni具体认同§221图49中的所有附加假设，更不能据此宣称Kant AA IV546直接引用了Hermann 1716原书；需不同层级史料才能建立那条传递链。
+
+### P2. 这份文献为何改变了AA IV546的问题设定
+
+```text
+1716 Hermann §220–221:
+  一维非弹性碰撞的动量合成 + 斜向分量限制
+                   |
+                   | 1729 Poleni直接注明 Phoronomia p.115
+                   v
+1729 Poleni, 实验—碰撞定理争论:
+  Hermann与Bernoulli/Wolff/'s Gravesande并列为已知数学路线
+                   |
+                   | 时代上可理解的数学传统，尚无康德直接引用证据
+                   v
+1786 Kant AA IV546:
+  "wie die mathematische Mechanik lehrt"
+  从静止目标推广至运动目标，再延伸牵引
+```
+
+**证明上的控制点：**
+1. 1729材料使`Hermann这一套碰撞公式属于康德以前可流通的数学力学资源`成为有当时人直接提及的历史事实。
+2. 它**不解决**§220`COMP`（按方向守恒/合成运动量）的非循环前提；Poleni讨论碰撞实验与Newton/Leibniz分歧，**恰好提醒**不要把数学公式的可复算性等同为其哲学量值定义的唯一性。
+3. 所以Kant AA IV546须分别核`KANT_HAS_ACCESS_TO_TRADITION`（历史可能）与`KANT_HAS_INDEPENDENT_PROOF`（逻辑要求）；现代研究者即使找到一个严格证明过的数学模型，亦不可用它的**物理假设**在康德的`先天`论证中无说明地代替前提证明。
+
+### P3. 原印图版的阻塞没有因1729资料而被错误清零
+
+本轮另外核对德国GWLB [1716 `Leibn. Marg. 182`馆藏结构目录](https://digitale-sammlungen.gwlb.de/resolve?PPN=1066518432)：
+- `In Figuris Supplenda`是**图版补遗单独结构节点**，GWLB网页链接指向**数字阅览页序431**（该索引号码并非原印正文页431）；12张折叠图版又分别具备`No.1–No.12`索引。
+- 使用该网页的现有下载机制，已真实打开单页[扫描页序434](https://digitale-sammlungen.gwlb.de/content/1066518432/pdf/00000434.pdf)并截图：**它是一张空白衬页**。不能把434当补遗内容，更不能把**尚未成功打开的页431/原印正文114–115**当作已验。
+- GWLB网页`tx_dlf[page]=431`能提供**索引定位**，但直接尝试`/pdf/00000431.pdf`及推测的`00000142.pdf`请求均未通过本轮访问接口。状态`GWLB_INDEX_431_LOCATED / FIGURE_ADDENDUM_CONTENT_UNREAD / TEXT_P114_115_ORIGINAL_VISUAL_PENDING / PLATE_48_49_VISUAL_PENDING`。
+- 基于O、N节已成立的**现代重绘图**分析仍有效，不能宣称1716原印图49的几何标注/补遗已校勘成功。
+
+### P4. 继承断点与最小有效行动
+
+- 接下去先争取1716原印正文p114/p115、12张折叠版中的Fig48/49以及图版补遗单页431的**可读实际影像**。对于GWLB数字页序无需重复做整册书目研究；若某单页接口继续不可访问，转向ETH IIIF分页。
+- 次优先在Poleni 1729相关书信的**更完整上下文**核查他把`Hermann p115`具体用于何种碰撞经验争论，避免根据单句越级归纳。
+- 坚持区分`原典图像`、`原印衍生OCR`、`2015现代重排`、`二手哲学解释`四种等级，报告的这一条新收获是**1729原印单页实证的接受史**，而不是§220量值证明已通过。
+- 独立审稿Issue #73未接手/冻结，第一阶段审稿人不得阅读本节或非盲文件；PR #66仍Draft，不运行GitHub Actions/CI，K127暂停。
