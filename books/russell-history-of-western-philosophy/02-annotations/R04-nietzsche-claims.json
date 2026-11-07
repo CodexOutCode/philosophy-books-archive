@@ -45,38 +45,46 @@
       "id": "R04-C03",
       "focus": "贵族阶级、奴役、牺牲和剥削",
       "russell_locator": "S42: III/II/Ch XXV, online print labels 762–763、766、769–771",
-      "primary_text_locator": "《善恶的彼岸》§§257–259（德文和Zimmern英译）",
-      "russell_summary": "罗素认为尼采的少数卓越者价值论使多数人成为工具。",
-      "strongest_reading": "原典确实有强等级、奴役及将社会当脚手架的措辞，批评不是稻草人。",
-      "logical_pressure": "BGE§259仍有限度地认可同一组织内成员互不侵犯；这一让步不可删。但历史上存在压迫也不证明文化必须压迫。",
-      "positive_appraisal": "把抽象“权力”转成弱者代价与制度正当性的公开问题。",
-      "revision_trigger": "完成§257–259德文近邻、修辞层级和历史论据细核。",
+      "primary_text_locator": "Nietzsche Jenseits von Gut und Böse (1886) §§257–260 German modern digital author text S43 (also S48 English Zimmern, not independent); Sommer2016 Heidelberg Academy published critical commentary printed pp729–746 authoritative interpretation S359 (same book as S244–245); Russell HWP Nietzsche chXXV retypeset full paragraph pp766–771 old S11/S42, no first print",
+      "russell_summary": "罗素先明确区分贵族伦理与贵族政体：民主伦理者也可能认为精英管理是增进多数人幸福的工具；但Nietzsche§258令贵族自认社会目的、把多数人降作脚手架，不能同义解成多数福利的制度技艺。Russell还问‘desirable’不同于Nietzsche个人所欲；警察国会反向毁掉勇气与创造力的批评明确限‘our time’而非时代普适。他再以‘It is not clear … I shall therefore assume’亲自标记其为分析方便增加生物世袭优势假设，不能认定Nietzsche原文已给出生物遗传证据。",
+      "strongest_reading": "Nietzsche§257首次同时说过去贵族社会带来人类类型提升与将来也需要‘Rangordnung’/某种意义上的‘Sklaverei’；§258说少数人作为目的、多数人‘Sklaven’‘Werkzeuge’被压缩，Russell把多数人的独立道德地位作为严肃挑战是正中靶心。§257也把外在阶层距离联系灵魂内在自我超越，因此思想具有解释性雄心，不只是残忍的偏好陈述；不能用纯‘精神贵族’读法抹去社会现实指涉。",
+      "logical_pressure": "三关：H（历史上等级与文化发展共现）不自动推N（未来提升必须继续等级/奴役）；N也不自动推O（牺牲非精英作为工具在规范上正当）。更深的§259内部推理：Nietzsche允许力量相近的贵族团体成员相互不侵害，却说将其扩为一般社会法则即全盘否定生命。Sommer2016原印p742–743逐段指出这是一种false dilemma/推论缺口：仅限制对他人侵犯并非放弃自己的利益、反而能防止反击；同一个贵族团体存在本身需内在部分放弃暴力。若生物‘Ausbeutung’广义=营养/占有，不等于政治以人作奴隶天然获合法性。这一论证压力不依赖每人对同情的终极感情立场。",
+      "positive_appraisal": "保留Russell对贵族伦理/制度治理的严密区分、对现代警察国手段自毁目标的内在后果论、以及追问高贵值得追求的独立价值根据；不把Russell‘I shall assume’模型误标为Nietzsche生物学原句。他甚至承认尼采对恐惧驱动的部分宗教德性批评可能有道理。这种鉴赏比‘Russell骂Nietzsche=错误’更公允。",
+      "revision_trigger": "R04-B已完成德国作者原文§§257–260、Russell伦理政体区别和I-shall-assume原文及Sommer2016 §§257–259 pp729–746定点学者论证实读。下轮优先R04-C08佛陀虚构发言/价值冲突，或只有真的取得KGW IX5 W I8, 263–259作者手稿和1886一印时再重启本题；未独审不得verified。",
       "source_ids": [
         "S42",
         "S43",
-        "S48"
+        "S48",
+        "S11",
+        "S359"
       ],
       "status": "provisional",
-      "independent_review": false
+      "independent_review": false,
+      "historical_pressure": "旧S43本轮实际德文全文细读Neuntes Hauptstück §§257–260; 旧S11/S42 Russell2024重排PDF原卷印页768–771具体原句实读，web PDF screen pageno0确认是现代目录而非1945 First Printing。旧S359同一本Sommer2016批判注释（和S244/245同著者同书）本轮扩读官方印页729–746/OCR index0749–0766，特别p731–732现实社会等级不能只精神化/稿本育种强于成稿；p737贵族自我理解拟态与震撼修辞；p742–743 §259全盘非侵害=生命否定的形式推论断裂和团体内部妥协。Sommer是强解释但不是公认唯一学说；实际1886原印、KGW稿页和Russell1945首印未见。",
+      "last_targeted_review_batch": "R04-B"
     },
     {
       "id": "R04-C04",
       "focus": "罗素的生物优越性假设应由谁承担？",
       "russell_locator": "S42: III/II/Ch XXV, online print labels 769–770",
-      "primary_text_locator": "《善恶的彼岸》§257/§260、《道德谱系学》第一论文",
-      "russell_summary": "罗素承认尼采没有说清贵族优势源自遗传还是环境，随后自己提出后代生物优越的假设。",
-      "strongest_reading": "显性设定假设有分析价值：若优势来自培养，就难以证明剥夺他人培养机会的正当性。",
-      "logical_pressure": "征服史、社会等级和生物可遗传的卓越不是同一命题；评判罗素补充模型不能充作尼采直接文本反证。",
-      "positive_appraisal": "对未说明的选择机制提出强条件检验。",
-      "revision_trigger": "细核德文Rang、Stand、Rasse、Zucht和生物继承论的直接证据。",
+      "primary_text_locator": "Russell HWP Nietzsche pp768–769 specifically 'It is not clear whether Nietzsche regards the superiority of the aristocrat as congenital or as due to education and environment' then 'I shall therefore assume'; Nietzsche German JGB§257 `seelisch` over `physisch`, §258/259 group structure, §260 mixing moralities (S43); Sommer2016 pp731 and p737 author published text vs 1885/86 Nachlass different intensity (S359)",
+      "russell_summary": "Russell不是无意识误引成‘Nietzsche明确宣生物高等民族’。他明说不知贵族优越究竟是生得还是环境，若后者反对剥夺其他人获得培育的同等机会，故主动以‘I shall therefore assume’加入‘征服贵族后裔是生物上更优秀’作为反驳的条件分析。后文又自称此为‘fair analysis’，此处可能过度把一个反事实检验变成唯一身份模型，需标示‘Russell own interpretive model’。",
+      "strongest_reading": "假设法揭露贵族价值论的制度可识别性难题：如果高贵品质需教育，剥夺他人培育机会造成循环证明；如果是世袭生物优越，如何非循环测量勇气、力量与同情，且为何这些品质足以授权专制？Russell是提出可证伪标准而非纯粹人身斥责，值得保留。",
+      "logical_pressure": "§257第一描述贵族‘übergewicht lag nicht vorerst in der physischen Kraft, sondern in der seelischen’即原作者先强调心理与精神并非纯肉体强健；旧草稿一些育种思想不能静默投影到§257正式成稿。且§260道德模式可混合的复杂度反对简单把所有人固定分成两个无变的生物种类。Russell将征服史→遗传优势→规范统治资格的桥接需要不同证据；其假设用作对方理论条件检验可成立，但不能冒作者一印原意已经证明此链。",
+      "positive_appraisal": "Russell自明引入前提而非隐藏推理，是很有价值的分析写法；下一步需与§257的心灵/文化提升及§259团体合作区别，不能因假设强就替尼采免去实际奴役的正面文本证据。",
+      "revision_trigger": "R04-B完成Russell 原句‘not clear’/‘I shall assume’/‘fair analysis’的三重限定，Nietzsche§257心灵相对身体、Sommer批评注释定点比较；后续真正值得的是初稿KGW照片和Nietzsche源作者同主题其他生前正式文本；不能拿后世族群理论二手摘摘要就promote。",
       "source_ids": [
         "S42",
         "S43",
         "S45",
-        "S46"
+        "S46",
+        "S11",
+        "S359"
       ],
       "status": "provisional",
-      "independent_review": false
+      "independent_review": false,
+      "historical_pressure": "旧S11/42完整数字重排Russell pp768–769句子已直接读；旧S43德国§257–260直接回读；S359 Sommer2016 p731指出此前NL1885/86更明确Züchtung，但1886发表版本相对节制，且本项目未直接读KGW IX5 W I8原稿；无Nietzsche1886纸页与Russell1945首印图。",
+      "last_targeted_review_batch": "R04-B"
     },
     {
       "id": "R04-C05",
