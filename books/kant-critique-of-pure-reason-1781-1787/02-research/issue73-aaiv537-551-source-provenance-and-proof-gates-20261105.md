@@ -1601,3 +1601,65 @@ Watkins介绍Carrier的可读解释:   L ──► W
 下一步仅在获取Carrier第6章可读全文/1786首版内页/真实冻结的Issue #73隔离审稿报告时，才进一步扩写作者侧；否则把Q/W/L/M区分留作第二阶段外部对照，先让真正没读作者材料的人独立阅读AA IV537–551。不修改现有盲审题面，不伪称盲审已完成，不触发CI。
 
 **状态**：`OUP_EDITOR_INTRO_P5_6_PDF_SCREENSHOTS_VERIFIED` / `CARRIER_MEASUREMENT_DEPENDENCY_EXPLICITLY_ATTRIBUTED` / `CARRIER_CH6_FULLTEXT_NOT_READ` / `WATKINS_1998_FULLTEXT_NOT_READ_THIS_TURN` / `MASS_CALIBRATION_LOOP_CONDITIONAL_NOT_PROVEN` / `1786_PRIMARY_TARGET_IMAGE_UNVERIFIED` / `ISSUE73_REVIEWER_UNASSIGNED` / `PR66_DRAFT` / `NO_CI`。
+
+
+## 补证 2026-11-08｜Friedman 2004原著导论：天平、伽利略落体与动量的两级量度
+
+**研究性质**：`NONBLIND_COORDINATOR_NEW_SCHOLARLY_FULL_INTRO`，只用于作者/协调侧。依上轮停止条件，这次**实际取得新的、可通读的学术解释文字**，不是再追加相似反例。Friedman的2004年导论及Carrier大学机构库索引都超出Issue #73首轮AA IV537–551的隔离材料，**不得向该首轮审稿者泄漏**；不改盲审题面、PR #62、Draft PR #66、不启动K127、不使用Actions/CI。
+
+### 1. 新实际阅读的直接著作，而不是把编者摘要重复记功
+
+[Michael Friedman, *Introduction* to *Kant: Metaphysical Foundations of Natural Science*, Cambridge University Press, 2004, pp. xix–xx, xxiii–xxv；Cambridge正式可读导论预览](https://assets.cambridge.org/97805218/36166/frontmatter/9780521836166_frontmatter.pdf)。**本轮实际核读这份由Friedman本人撰写的导论PDF解析全文**，重点:
+- pp. xix–xx明确说：不同类型物质（例：水/水银）的体积与密度比较缺乏普遍适用性；康德的普遍物质量比较需通过给定速度下的**动量/可能运动效应**。
+- p. xx给出具体的**天平平衡**说明：两物体使天平承受相等的重力作用，在该解释中有**等量动量变化**；再借**伽利略落体定律所说的相同初始速度和加速度**，把等量动量变化与等速比较联结，得到物质量相等。
+- pp. xix–xx叙述中“碰撞者损失的动量等于被撞者取得的动量”“总动量必守恒”已经作为动力学解释前提陈述，**在导论介绍质量量度之前**。这属于Friedman对康德全书的**后见体系性说明**，不能直接说1786原文已在AA IV540–541提前完成第三律证明。
+- pp. xxiii–xxv明确承认力学将相对运动的速度份额按反质量比分配，并认为两体质心可作为绝对空间的经验可及代理。这是**较强的构成性参考系辩护**，但Friedman导论在这些页里**没有独立阐明**怎样在不使用等量动量的前提下校准物质量。
+- 该导论是**比SEP总结更接近Friedman自己论证的原著解释材料**，但不是其1992或2013专著全文；也不是Martin Carrier章节全文。
+
+**影像证据诚实标注**：网页工具成功读取Cambridge官方PDF的带行号解析正文，但针对其零基22–24页的网页PDF截图工具返回**503**。因此只能登记`CAMBRIDGE_2004_FRIEDMAN_INTRO_TEXT_EXTRACT_READ`，**不能**登记`CAMBRIDGE_PAGE_IMAGE_VISUALLY_CONFIRMED`。康德1786年初版目标印页同样未目视。
+
+### 2. 两种完全不同的“测量证明”，不应混淆
+
+以Friedman第xx页的例子做现代**条件分析**（以下符号不是其原文公式，也不是康德1786年的数学表达）：
+
+```text
+W  = 两待测物在同一重力环境及等臂天平上平衡
+G  = 在适当理想条件下两物体自由落体加速度相同
+D  = 力与动量变化率之间存在可比较的动力学量值规则
+P  = 相同初速度（或选取同一有限比较时段）的动量变化可用来比较物质量
+
+If W -> equal magnitudes of gravitation on the two pans,
+and D -> equal time-integrated momentum changes,
+and G -> equal velocity increments,
+then `Δp_i=m_i Δv_i` gives m_A=m_B (provided Δv_i≠0).
+```
+
+细化三道闸口：
+
+1. **静力平衡**：等臂天平平衡可提供关于两盘**重力作用/力矩**相等的操作性证据；并非裸观测“物体A与B质量相同”。须说明等臂、环境、秤自身受力等条件。
+2. **力—动量变化转译**：`W→Δp_A=Δp_B`需要共同时间标准和**力与运动量变化的可比较量度原理**。在现代牛顿力学下，`F=dp/dt`可做到；但**不可未经原典证明就把现代第二定律塞进康德1786年正文**，Watkins 1997对此提出有针对性的异议（详前节）。
+3. **引力质量与惯性物质量的桥梁**：`G`（同一重力场自由落体加速度一致）帮助联结重力响应与动量式物质量，但要检验该伽利略条件在康德的论证中以**经验前提、先天原初吸引的推论、还是构成性规则**进入。不能把伽利略经验律未经说明地升级为纯先天质量测定。
+
+**对已有结论的一项重要降格**：Friedman的`W+G+D→量度`路线**不必逻辑上直接调用第三律L**；它可能调用某一独立力—动量定量对应法则D及可靠静力比较。故不应把`L→W`误当**所有**可想象天平测量的无条件必要前提。上轮Watkins编者介绍Carrier所指的更具体方案`L→W`，与Friedman的解释属于**不同的量度重构，需并列竞争**；两者都未在本轮阅读范围内完成一套完全不含待证动力学前提的量度演绎。
+
+### 3. 与编者介绍Carrier的异同，研究裁决因此更平衡
+
+| 材料 | 文本直接支持什么 | 不应偷换成什么 |
+|---|---|---|
+| OUP 2001 Watkins编者《Introduction》pp.5–6，旧节已实际目视 | 介绍Carrier以**等量作用与反作用**解释“天平/吸引”作为机械间接测量，并警告法则在章节**后面**才正式证明；体系次序尴尬 | “Carrier全文已经读完”或“循环已严格证明” |
+| Cambridge 2004 Friedman本人《Introduction》pp.xix–xx | 提供**天平平衡→相等重力作用/动量变化→伽利略相同落体速度→相等质量**的实际解释链 | “这是不含任何动力学先验的纯粹仪器读取”或“必须直接诉诸第三律” |
+| Cambridge 2004 Friedman pp.xxiii–xxv | 用质量加权质心框架解说第三律及真实运动参考系，并承认康德的世界整体参考框架是理性理念 | “从任意选取瞬时质心系就已独立证明两体总动量守恒” |
+
+**给康德最强的哲学说明**：质量概念、静力仪器、伽利略的自由落体经验、机械动量量度原则及第三律，可能作为一个**整体科学结构相互支持**；“架构相互依赖”可以合理，但其成功标准不是“严格从一组对第三律中立的前提推导出第三律”。
+
+**最小待验收问题因此更新为两组，而不是一条笼统的循环指控：**
+- **A：可操作性/测量链**：Friedman式`W,G,D,P`中的**D**能否独立于待证`L`确立，康德在AA IV537–541究竟承诺了哪种定量操作？
+- **B：结构证明/第三律链**：即使`W,G,D,P`足以独立测量`m_A/m_B`，AA IV545–549是否还能**不预设`Δp_A+Δp_B=0`**而证明两端相等？量度独立与第三律证明独立是**两道闸口**。
+
+### 4. Carrier全文可得性新定位，严格保持取证等级
+
+[比勒费尔德大学 Carrier 官方作者发表目录](https://www.uni-bielefeld.de/fakultaeten/philosophie/abteilung/personen/carrier/)指向[大学图书馆机构库的2001年论文条目](https://pub.uni-bielefeld.de/record/2457229)，并显示`Dateien verfügbar`（有可用文件）；本轮已从官方目录的“书章→2001→Carrier标题”逐级定位到准确`PUB-ID 2457229`。然而打开该记录被该站点的访问保护页面拒绝，**没有获得任何文件字节或章节正文**，不能把数据库的“有文件”标识等同于我们已读到PDF；也不绕过访问控制。
+
+**状态更新**：`FRIEDMAN_CAMBRIDGE_INTRO_DIRECT_FULL_TEXT_EXTRACT` / `PDF_SCREENSHOTS_503` / `TWO_COMPETING_MASS_MEASUREMENT_RECONSTRUCTIONS` / `CARRIER_INSTITUTIONAL_PUB_ID_2457229_LOCATED_ACCESS_DENIED` / `MASS_MEASUREMENT_NO_SINGLE_MANDATORY_L_DEPENDENCE` / `THIRD_LAW_QUANT_BRIDGE_STILL_OPEN` / `1786_PRIMARY_PRINT_NOT_VISUAL` / `ISSUE73_INDEPENDENT_REVIEW_NOT_STARTED` / `PR66_DRAFT` / `NO_CI`。
+
+**下一次真正有效的行动条件**：获得上述大学记录合法可读的Carrier正文、可核对德文1786初版目标页或真正隔离的Issue #73首轮冻结稿；没有新增材料时不再重复模型推演。二阶段（首轮冻结之后）把Friedman与Carrier两种量度链对照审稿人的完全独立重构。
