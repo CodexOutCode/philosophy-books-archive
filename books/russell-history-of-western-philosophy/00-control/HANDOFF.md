@@ -1,32 +1,25 @@
-# 罗素《西方哲学史》最新断点｜R07-F完成（2026-11-07）
+# 罗素《西方哲学史》最新断点｜R07-G已完成（2026-11-07）
 
-Repo `Urizums/edit-Philosophy-book-adaptation`；branch `research/russell-r00-r03-migration`；[Draft PR #41](https://github.com/Urizums/edit-Philosophy-book-adaptation/pull/41) 不Ready、不合并。**不得创建、启用、触发或运行 GitHub Actions/CI，不force-push，仅在Russell分书内写入；不混用另一私有康德盲审项目素材**。
+私有仓库 `Urizums/edit-Philosophy-book-adaptation`；分支 `research/russell-r00-r03-migration`；[Draft PR #41](https://github.com/Urizums/edit-Philosophy-book-adaptation/pull/41)，未合并、未转Ready。**禁止创建/启用/触发/运行GitHub Actions/CI**；不force push、不修改Russell分书之外，不调用另一康德盲审项目的内容。上一批R07-F交接快照可在提交 `99531896279c4b417bf824e81e19b2d3bade9010` 查看，不要在当前HANDOFF无止境粘贴旧长文。
 
-## 新增真正内容（不做同义审计循环）
+## 本轮真正新增的哲学史成果
 
-[论证正文：Molyneux–Locke–Berkeley–Condillac–Russell](../02-annotations/R07-f-molyneux-touch-externality-crossmodal.md) ｜[跨感官/身体/外界矩阵](../03-comparisons/R07F-MOLYNEUX-CROSSMODAL-MATRIX.md)。本轮仅**2个新研究文件**，真修订`R07E-LOCKE-CONDILLAC-CLAIMS.json`里的`R07E-C01`/`C02`，没有机械重复增加provisional候选数量；另外来源JSON、SOURCE-REGISTER、TODO与本HANDOFF更新。旧R07-E历史状态见commit `2c69a13c673a8ddf3c54985d83a5c0ad2e6429ad`，原老卡/历史审计保留。
+[研究正文](../02-annotations/R07-g-comte-mill-positive-science-society.md) | [孔德、密尔、罗素的三条解释链矩阵](../03-comparisons/R07G-COMTE-MILL-SCIENCE-AUTHORITY-MATRIX.md) | [三张新机读定点论证卡](../02-annotations/R07G-COMTE-CLAIMS.json)。
 
-### 论证四层
+先读**孔德本人1830《Cours de philosophie positive》第一、二课原法语**，继读**密尔本人1865《Auguste Comte and Positivism》Part I及II主要原论文段**，再读Russell《西方哲学史》四处实际段落：
+1. **Comte1830第一课**：三阶段知识史是其必要性**理论断言**而非现代历史科学认可的无争议事实；观察需要理论指引，理论又要经观察；反对将实证理解成“无理论累积数据”。学科分化不可造成知识失联，实证哲学要协调各学科的一般方法。
+2. **Comte1830第二课**：其六层（先列五类、再单独补数学为第一）**数学→天文学→物理→化学→生理→社会物理学**，强调社会科学的专属观察及互动/世代机制，不可直接还原成生理学；同时将**实际科学发展历史**与**理论分类逻辑顺序**区分，不说科学史都是完美按顺序发生。
+3. **Mill1865的接受与批评**：赞孔德早期科学哲学对知识结构和社会科学的组织力，但明确反对其取消独立内省心理学；Part II又批后期孔德将实证哲学延展为宗教/政治精神权威，给教育和探究规制。**本轮未直接读Comte1851–54《Système de politique positive》本人的四卷原文**，不能把Mill转述当孔德后期逐字原话。现代SEP专门条目（**2026-01-13修订**）记Mill–Comte **1841–46**通信，但**未读原信**。
+4. **Russell公平比较**：第三卷《Rise of Science》讲16–17世纪哥白尼至牛顿，Comte1830属于19世纪，不能因为此章没写Comte便判有错。需要比较的是全书《General Characteristics》科学权威局部、可改且非政府性；《The Utilitarians》对Bentham/James Mill/J.S.Mill的功利伦理政治；结尾《Logical Analysis》对局部科学式论证的肯定。Russell不是科学/社会知识完全空白，也提醒科技—战争/权力的危险；但**没有让Mill–Comte的科学方法、心理学正当性、社会研究与权威政治这个19世纪英法争论进入本书跨章因果链**。这比1947 Le Roy仅说Comte“缺席”更可检验。
+5. **原始版次谨慎**：本轮真目视1830第一课原刊影印**印页1、5**（Web PDF screenshots 0、4）；第二课通过PG原法语文本阅读，非原书每页影像核验。Russell仅2024重排PDF文字层和其首页重排目录截图；在该转换文本搜索Comte无匹配**不能宣1946UK原印全书零次提名**。Le Roy1947评论评的是1946UK916页，不能由另一版在线搜索反推。
 
-1. **Locke1694二印**《An Essay Concerning Human Understanding》`II.v`称figure/space/rest/motion为**视觉和触觉都能有的观念**；`II.ix.8`却同意Molyneux：生来盲者复明初次看见球和立方体**未必知道谁是谁**；`II.ix.8–9`已谈光影平面由习惯判断呈三维立体，**不能说Locke只知道观念从经验来、从不解释学习**。Molyneux1688来信、1693再来信，题目在Locke**1694第二版**才入书；`1690初版II.ix.8`不能当同一题原始本页。
-2. **Berkeley1709**《An Essay Towards a New Theory of Vision》§§1–3/41/132–133先论视觉距离依经验而非立即被看见，又以Molyneux反问视觉/触觉“共同形状”理论；Condillac1754第三部第四章明确感谢`Barclai`先说无需经验视觉无法知距离/形状，**不给Condillac盗记Berkeley贡献**。
-3. **Condillac1754**《Traité des sensations》第二部第四章真正解释自己双触回应与触及外物无“我”的回应、`résistance/solidité`怎样让雕像区分“我的身体/外界”；第三部第一章感觉源重新归物、第四章批Locke/Molyneux只讨论一部分空间认识，第五章叙Cheselden复明者旧报告，第六章提非诱导提问、初见暂禁再触摸及玻璃隔间**未来实验建议**。不是已执行的现代受控实验；其自身解释可能偷预设自我知觉，需要批判。
-4. **Russell本身并非零讨论**！后世电子转排全文《Berkeley》章印标p647–655（尤其约p651）**真写过1709《视觉新论》书名并说距离不是视觉即时知、须经验判断和复明者距离学习**；故`完全遗漏视觉学习`是错误强断言。但没串起Locke–Berkeley–Condillac关于身体/外界、跨模态对应和感觉发生的详细连续**论证链**；这是仍可成立的部分编史损失。后世重排PDF中Molyneux/Molineux/Condillac全文查无命中，只约束该文件，**不等于1946 UK原印全书索引已经验收零提及**。
+实际新增定位来源 **S354（1830 Comte原著）、S355（1865 Mill原著）、S356（SEP2026学术研究）**，总来源**353→356**。上轮R07旧26候选保留，新增差异化**R07G-C01..C03三张**全部provisional；原`R07D-C03`也已实际增加孔德原典与密尔争论的内容。**R07共29张provisional、0 verified**，R02 27、R03 10维持不变；项目作者自审不等于独立哲学审读。
 
-### 来源层级与状态
+## 下一轮从真正缺口继续，避免循环
 
-本轮**新增S350–S353**，项目来源定位卡**349→353**：
-- `S350` Locke II.v与II.ix.8–9公开英文电子原文本**实读**（无1694二印实体图）。
-- `S351` Berkeley1709作品的现代Project Gutenberg §1–3/41/132–133英原文**实读**（非1709初印纸页）。
-- 旧`S346` Condillac1754法语全文在线分章节 **直接扩读** II.4／III.1,4,5,6；Wikisource原著页面系初版编页转录，**古1754纸本页图未直接目视**。
-- `S352` Alexander Wentzell *Canadian Journal of Philosophy* 54(1)期次**2024年1月**30–42，而官方明确写 **2025-01-13在线发布**，全CC-BY开放HTML主干§§1–6+结论实际读；作者提出`sensible points`与复杂观念，试图调和Locke的两段张力，**未证学界共识**。
-- `S353` SEP Molyneux 2026-01-08修订§1–2已读：1688、1693信与1694二印的权威独立历史定位，二手学术参考。
-- Russell第四印/现代再排版原文是旧S11/S24再扩读，当前可取PDF图像仅**目录首页截图**确认它是重排目录，不是1945初印；《Berkeley》原章文字层实读，不能宣原印页图逐句比对。
+优先二选一：
+- **R07-H真升级**：寻找**孔德1851–54自己后期文本**中关于精神权威、教育、女性或政治治理的具体可读原文页，和Mill1865 Part II逐句对照，明确他是否公平转述，并与Russell“科学权威不是政府权威”在《General Characteristics》作真正的哲学辩论。只从公开目录/摘要找到另一个转载就没必要开新批。
+- **切换R04或R05**：如孔德后期原文实际受限，转尼采原德文与罗素政治归因，或Frege/亚里士多德逻辑谱系可直接读的实页。此前R07-D/E/F/G研究已经有足够延展，应避免长期留在某一新题上做无效来源收集。
+- Russell1945首印、1946UK英版完整索引和用户有权使用的精确印页仍blocked；外部真正独立项目审读前任何研究卡都不升格verified，不Ready、不merge，**绝不运行/创建Actions/CI**。
 
-R07-A Berlin 8卡+R07-B Broad 10卡+R07-D Le Roy 4卡+R07-E 4卡 = **R07 26张原provisional、0verified**；本轮仅修其中2卡而不增卡。R02 27张、R03 10张同样未动。只有项目外独立学者实际审阅论证、原印真页核证后，才能讨论改为verified，**PR保持Draft**。
-
-## 下一轮最佳实际研究
-
-**不必继续围绕Molyneux堆四次摘要**。转换Le Roy1947指出的另一遗漏：**Auguste Comte**如何被Russell《科学的兴起》／科学社会史叙事跳过？优先取`Comte Cours de philosophie positive` 第一课原法语实读，找一条具体的**科学秩序/社会研究/实证主义**命题，和Russell第三卷第六章真正同页对读，并查能确认影响传递的独立专业研究。与本轮同一原则：不把“人物没有专章”自动=“全书没有论点”，不以一位1947评论人声称“无名字”代替UK1946全本精确索引。
-
-备选若获1945 US初印或1946 UK一印实体页，再定点做Russell相关词、年表与篇际索引校验；不要用现代PDF抬升印次。**继续禁止Actions/CI/merge**。
+下轮直接读`TODO.md`该R07行及这三个新增文件，即可断点续接。
