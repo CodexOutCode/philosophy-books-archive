@@ -36,10 +36,14 @@
         "S42",
         "S43",
         "S45",
-        "S46"
+        "S46",
+        "S363",
+        "S364",
+        "S365"
       ],
       "status": "provisional",
-      "independent_review": false
+      "independent_review": false,
+      "cross_locus_new": "R04-C08研究与本卡发生真实联系：Nietzsche怨恨/怜悯的谱系心理说明与佛教Khp9普遍mettā和AC20 Nietzsche把佛教评价为反复仇的苦难疗法；注意从心理起源Ressentiment推规范无效仍须论证；早期佛教禁止嗔害并非简单所有平等主张都来自奴隶报复心。这次只加交叉定位，R04-C02自身没有开展单独GM I§10深度新研究，不能给其last_targeted_review_batch冒写R04-C。"
     },
     {
       "id": "R04-C03",
@@ -152,21 +156,32 @@
       "id": "R04-C08",
       "focus": "普遍同情与尼采的道德：论证还是价值承诺？",
       "russell_locator": "S42: III/II/Ch XXV, online print labels 767–772",
-      "primary_text_locator": "《善恶的彼岸》§260；《谱系学》第一论文§10；《查拉图斯特拉》II《狼蛛》",
-      "russell_summary": "罗素构造佛陀与尼采的虚构对话，承认最终价值分歧无法像数学命题一样证明，并表明自己倾向普遍同情。",
-      "strongest_reading": "区分经验可证问题与终极价值冲突是罗素的哲学诚实。",
-      "logical_pressure": "罗素把尼采的病痛、恐惧和个人性格当其哲学动机，属于证据不足的心理归因；思想实验不能当佛陀历史发言。",
-      "positive_appraisal": "同时反省分析方法能力边界和伦理立场。",
-      "revision_trigger": "核具体同情文本、人物叙事和罗素是否有更严谨的动机证据。",
+      "primary_text_locator": "Russell Nietzsche chXXV online fourth-print/2024 retypeset pp770–772 (S11/S42) imagined divine court Buddha/Nietzsche and author's explicit Buddha as I have imagined him; Nietzsche published Gay Science FW§338 German S362, Zarathustra II Von den Mitleidigen German old S358, BGE/JGB§225 and §260 German old S43; Nietzsche authored 1888 / POSTHUMOUSLY published 1895 Antichrist§20 German S363; early Buddhist Khp9=Sn1.8 Mettā modern English Thanissaro S364 and SN56.11 first sermon modern Thanissaro S365; Janaway 2023 journal ABSTRACT ONLY S366, SEP ethics Indian Buddhism 2024 revised specialist S367, Sommer2016 JGB225 p629 old S359",
+      "russell_summary": "Russell在Nietzsche章末页771–772主动设置《约伯记》式全能者面前Buddha与Nietzsche的虚构对话，其佛陀在天庭知道Jesus、现代医学和科学，明确声明'I agree with Buddha as I have imagined him'，并承认不知如何以数学/科学式论证确定最终伦理价值。他并不把Buddha的理想仅写消灭痛苦：虚构Buddha积极追求普遍爱、知识、医学、科学减劳、艺术与美。另一方面他把Nietzsche伦理表述为'complete absence of sympathy'并怀疑其喜欢旁人痛苦：若字面指尼采从无关怀或帮助能力，则被尼采本人多处文本削弱；若指尼采不把普遍慈悲当最高原则，则确有文本根据。",
+      "strongest_reading": "值得肯定的是Russell区分政治实现的经验因果反驳与终极伦理价值排序的论证限度；明确标明自己的虚构作品与主观立场，不伪作历史佛教经文；在对话中主动肯定爱、知识、艺术、医药和减少不必要痛苦等正面善，而不是仅反贵族残酷。Nietzsche的痛苦与卓越之争又提醒他人需要证明何时能让无同意者被强迫承担痛苦。",
+      "logical_pressure": "四层论证：①读者不得把Russell-imagined Buddha/ Nietzsche的戏台词当历史佛陀或尼采原话。②Nietzsche FW338针对施助者误解特定苦难、伤害受助者Wert/Willen；Zarathustra II Von den Mitleidigen承认帮助但反羞辱受助者；JGB225明有'höheres Mitleid'/'Mitleid gegen Mitleid'，故Rossell所谓complete absence可作为拒绝普遍同情伦理的简写，不能做字面人格能力判定。③Nietzsche Antichrist§20(1888作者成书、1895死后发表)赞佛教更现实且反报复、重善意，却仍定性décadence/Egoismus，这不是全面认同亦不是完全蔑视。④早期佛教Khp9/Sn1.8训练广泛mettā和自我戒行，SN56.11八正道/止息渴求并反两极及‘渴求不存在’，不等于消灭生命；同情不完全等同尼采的Mitleid或当代英语sympathy。即便终极目的不数学可证，也可就助人实践效果/受助者自主性/规则一致性提供公开可讨论的理由，而非情感终结所有合理讨论。",
+      "positive_appraisal": "Russell的思想实验文学形式在教学上积极、诚实且有辨识度：他清楚标明自己的佛陀是想象角色，承认价值冲突并非数学定理，不以政治后果自动代替伦理判断，赞赏现代知识、创造和减轻痛苦。尼采FW338和Zarathustra直接文本又对‘善意不羞辱’提出可吸收的行动改良；严肃批评他对弱者的轻蔑和等级必要性仍不因此被取消。",
+      "revision_trigger": "R04-C已实质跨三方对读：Russell完整戏剧末页 + 尼采实际德文对怜悯的精细区分 + 两篇佛教早期经藏现代英文译全文 + Janaway现代竞争观点摘要。下轮可转R04-C02奴隶怨恨与佛教反嗔修行的发生论/伦理桥接；或转R05/R06另一大题。不得将本批同类名言继续无限增卡；若真取得Russell1945初印、Pali批判原文或独立哲学审读，再决定verified。",
       "source_ids": [
         "S42",
         "S43",
         "S44",
         "S45",
-        "S46"
+        "S46",
+        "S11",
+        "S358",
+        "S359",
+        "S362",
+        "S363",
+        "S364",
+        "S365",
+        "S366",
+        "S367"
       ],
       "status": "provisional",
-      "independent_review": false
+      "independent_review": false,
+      "historical_pressure": "R04-C 2026-11-08真实读Russell2024后世转排PDF印标p770–772文字层；web screenshot index0确认现代重排不是1945US一印/1946UK原版。新S362 FW§338德国数字段落完整实读；旧S358新扩读Zarathustra II Von den Mitleidigen全章；旧S43扩读JGB225、旧S359 Sommer2016 Heidelberg Academy p629解释同一著作不可另计学者；新S363 AC§20尼采1888作者文本，1895身后首印，网络eKGWB标注德文完整段落；S364/365是Thanissaro对Khp9/Sn1.8与SN56.11的现代英译完整读，不是巴利原始写本；S366 Janaway 2023 European Journal Philosophy仅Wiley官方摘要(2022首次线上，全文403)；S367 SEP2010首发2024修订§1–3实读。未证Russell所编Nietzsche爱看他人痛苦的个人心理因果，未核古本/尼采作者纸本首次印页。",
+      "last_targeted_review_batch": "R04-C"
     }
   ]
 }
