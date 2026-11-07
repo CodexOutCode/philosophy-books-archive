@@ -586,3 +586,17 @@ R02原卡 **R02-C05** 已回写新的`historical_pressure`、`logical_pressure`�
 - **S365 早期《转法轮经》SN56.11同一Thanissaro现代译者** https://origin.dhammatalks.org/suttas/SN/SN56_11.html **完整主论证与译注实读**：反沉溺享乐与自我苦行两极、八正道、苦因的**贪爱含渴求不存在**、止苦乃止贪而非杀死生命，不能将“无痛就是全然不存在”当经典主张。两个经文本身是不同材料，译者仍一个人；未读巴利实物写本或批判校本。
 - **S366 Christopher Janaway**，“No-self and compassion: Nietzsche and Buddhism”，*European Journal of Philosophy* **31(4)(2023):950–966**，DOI10.1111/ejop.12826，Wiley https://onlinelibrary.wiley.com/doi/10.1111/ejop.12826 官方标**2022-09-05线上首次发表**。本轮**只读官方Abstract+出版信息**（全文按钮403），主张即使尼采和佛教都质疑独立自我，也不必推导规范意义上的普遍慈悲一致；包括与Śāntideva相关理论**只读Janaway摘要，未读寂天任何经论原段**。不声称全文已核或学界共识。
 - **S367 SEP** “Ethics in Indian Buddhism”，2010首发、**2024-02-01修订** https://plato.stanford.edu/entries/ethics-indian-buddhism/ 导论及§1–3正文实读，指出佛教伦理涵盖戒行、修心、善巧实践及多样传统，`mettā`不机械等于西方`sympathy`或Nietzsche的`Mitleid`；不是佛陀一手本人写作、也没有把各宗派完整研究。
+
+
+## R04-D（2026-11-08）｜怨恨发生学与反嗔恨的独立原著对读
+
+来源定位卡**367→371**（S368–S371新增4张；总数是定位卡而非371个独立研究者）。R04仍原**8张provisional/0verified**，本轮实质回写原R04-C02和其证据账；未改R01/R02/R03/R07候选数。研究正文：[R04-D](../02-annotations/R04-d-ressentiment-buddhist-anti-hatred.md)；[推论矩阵](../03-comparisons/R04D-RESSENTIMENT-ETHICAL-JUSTIFICATION-MATRIX.md)。
+
+- **旧S254扩读 Nietzsche GM I§§10–13** [逐节德文电子转录I§10](https://www.nietzschemind.com/books/on-the-genealogy-of-morality/read/de/gm-i-10/) 与§§11–13；非1887首印实物。§11认可贵族对外确有真实残酷，§12独立带入卓越反平庸价值，§13猛禽/羔羊涉及力量和主体同一，不应偷换“描述力量”与“压迫的正当性”。本批不重新虚增独立来源作者卡。
+- **Russell旧S11/S42实读pp765–768**：2024现代转排PDF文字层，截图index0只是现代排版目录，非1945首印。Russell承认Nietzsche对恐惧型宗教德性的批评可能有效，区分“自然慈爱”和“怕惩罚的圣徒”，但又以作者自己的尼采心理恐惧归因攻击其思想，有对称的发生学风险。
+- **S368 AN 5.161** [Thanissaro完整现代英译](https://www.dhammatalks.org/suttas/AN/AN5_161.html)，五种止嗔方法，包括“暂不留意”和“行为后果自负”，不等于对伤害放弃道德评价。
+- **S369 Dhp3–5** [巴利/多种现代英译并列](https://nanda.online-dhamma.net/tipitaka/sutta/khuddaka/dhammapada/dhp-contrast-reading/dhp-contrast-reading-en-chap01/)：反刍受害记忆与怨恨循环；与GM的`ressentiment`只能功能比较，不作语义严格同一宣称。
+- **S370 Poellner2011** Cambridge官方可见的是章节**引言节选**（不是整章！），作者自己提出发生学谬误的挑战和谱系如何补强的候选解释；前轮只通过Sommer2019二手提到该作者，这轮是直接看到原作者正式出版物的可见导论。[出版社](https://www.cambridge.org/core/books/abs/nietzsches-on-the-genealogy-of-morality/ressentiment-and-morality/FEA2777E18000E723A3C2832ADADDBE9)。
+- **S371 Prescott-Couch2024** *Mind* 133(531):623–650，[出版社/DOI](https://doi.org/10.1093/mind/fzae008) **摘要与书目级**：当代对谱系价值的竞争解释（现代道德实践统一性），**未读正文**，不冒充已否决其他路线。
+
+阻塞：Nietzsche1887/KGW实物页、Russell1945/46初印、佛典巴利专业批判校本、Poellner/Prescott-Couch全文与独立外部学术审读。仅罗素分书范围；Draft PR #41不Ready、不合并、没有创建或运行Actions/CI。

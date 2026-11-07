@@ -3288,6 +3288,42 @@
       "read_scope": "2026-11-08 R04-C directly read Ethics in Indian Buddhism SEP first published Jun22 2010, substantively revised Feb1 2024 introduction and §§1–3 on moral discipline, cultivation of kindness/compassion, goals of freedom from suffering, differences between moral rules and outcomes, variety of Buddhist theories; §4–8 indexes skimmed not claimed fully read. Explains no exact universal Western 'ethics' translation for Sanskrit/Pali moral terms, compassion and loving-kindness are important but multiple traditions and advanced practitioners differ; actions and reasons can be examined. Modern specialist encyclopedia, not source personally authored by Gautama Buddha.",
       "supports": "Supplies pluralism and conceptual controls for interpreting early Buddhist ethical goals and cautions against literalizing Russell's one invented Buddha as exhaustive Buddhism or reducing nirvana to utilitarian pain minimization.",
       "does_not_support": "Not original Pali testimony, not a verdict on Nietzsche philosophical truth or Russell book first edition, not evidence all schools have identical Buddha/karma/compassion metaphysics."
+    },
+    {
+      "id": "S368",
+      "type": "Early_Buddhist_AN5_161_Aghatapativinaya_Thanissaro_modern_complete_English_translation",
+      "url": "https://www.dhammatalks.org/suttas/AN/AN5_161.html",
+      "access": "COMPLETE_MODERN_ENGLISH_TRANSLATION_DIRECT_READ_NOT_PALI_MANUSCRIPT_OR_CRITICAL_PRINT",
+      "read_scope": "2026-11-08 R04-D directly read AN5.161 full Thanissaro translation: five ways to subdue hatred/aghata toward a person—goodwill, compassion, equanimity, nonattention, reflection on individual responsibility for deeds. Related alternate Ñanamoli English translation via AccessToInsight checked, not independent ancient text.",
+      "supports": "An explicit early Buddhist practice for handling arisen interpersonal hatred; distinctions among goodwill, compassion, equanimity, selective nonattention and karma-responsibility; supports comparison to ressentiment without identity claim.",
+      "does_not_support": "No proof this represents all Buddhist sects, modern democratic legal equality, or original Pali manuscript; no measured psychological efficacy."
+    },
+    {
+      "id": "S369",
+      "type": "Dhammapada_Dhp3_5_Pali_parallel_modern_English_comparative_witness",
+      "url": "https://nanda.online-dhamma.net/tipitaka/sutta/khuddaka/dhammapada/dhp-contrast-reading/dhp-contrast-reading-en-chap01/",
+      "access": "PALI_DISPLAY_PLUS_MULTIPLE_NAMED_MODERN_TRANSLATIONS_DHP3_5_DIRECT_READ_NOT_ANCIENT_MANUSCRIPT",
+      "read_scope": "2026-11-08 R04-D checked Dhp3–5 parallel Pali lines and translators including Thanissaro/Buddharakkhita: brooding over injury prolongs hostility, and hatred is not stilled by hatred. Translators of same gathas are not independent ancient works.",
+      "supports": "The textual practice of releasing retaliatory rumination and the distinction between nonhatred and affirmative moral judgment.",
+      "does_not_support": "No causal claim that all moral equality is Buddhist, no proof that Buddhist hatred/verā is identical with Nietzsche's historically situated ressentiment; not an ancient physical edition."
+    },
+    {
+      "id": "S370",
+      "type": "Peter_Poellner_2011_Ressentiment_and_morality_Cambridge_edited_volume_publisher_exposed_intro_excerpt",
+      "url": "https://www.cambridge.org/core/books/abs/nietzsches-on-the-genealogy-of-morality/ressentiment-and-morality/FEA2777E18000E723A3C2832ADADDBE9",
+      "access": "CAMBRIDGE_OFFICIAL_PUBLISHER_CHAPTER_SUMMARY_INTRO_EXCERPT_DIRECT_READ_REMAINDER_PAYWALLED",
+      "read_scope": "2026-11-08 R04-D read official publisher visible chapter introduction, not complete book chapter. Poellner distinguishes genealogical fallacy worry and potential replies: genealogy as propaedeutic to independent critiques; origin constitutive of moral content; or objectionable motives typically recurring in later practices. The older R01-V only encountered Poellner via Sommer2019's summary, not this original author excerpt.",
+      "supports": "An independently read contemporary author's published introductory framing of origin-versus-justification, including more than a binary valid/invalid dismissal.",
+      "does_not_support": "No claim to have read entire Poellner chapter or its fully defended final resolution; not independent review of this project."
+    },
+    {
+      "id": "S371",
+      "type": "Alexander_Prescott_Couch_2024_Mind_Nietzsche_and_the_Significance_of_Genealogy_official_abstract",
+      "url": "https://academic.oup.com/mind/article/133/531/623/7660971",
+      "access": "OXFORD_MIND_OFFICIAL_BIBLIOGRAPHY_AND_ABSTRACT_SEARCH_RESULT_ONLY_FULL_ARTICLE_NOT_READ",
+      "read_scope": "2026-11-08 R04-D read publisher search result official abstract and bibliographic metadata of Mind 133(531), 623–650 (July 2024), first published May1 2024. Abstract proposes deconstructive genealogy concerning unity of current morality and rejects contingency/pedigree/unmasking accounts; full content redirect inaccessible.",
+      "supports": "A contemporary competing hypothesis: genealogy may undermine supposed unity in moral practices, not merely condemn their origins.",
+      "does_not_support": "Not a full paper read, no proof its objections to three rival models succeed, no independent scholarly verdict on R04-C02."
     }
   ]
 }

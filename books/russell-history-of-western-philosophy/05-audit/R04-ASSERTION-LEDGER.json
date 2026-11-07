@@ -22,14 +22,23 @@
       "id": "R04-C02",
       "source_ids": [
         "S42",
+        "S11",
         "S43",
         "S45",
-        "S46"
+        "S46",
+        "S254",
+        "S363",
+        "S364",
+        "S368",
+        "S369",
+        "S370",
+        "S371"
       ],
       "status": "provisional",
       "russell_transcript_read": true,
       "original_print_collated": false,
-      "independent_review": false
+      "independent_review": false,
+      "last_targeted_review_batch": "R04-D"
     },
     {
       "id": "R04-C03",
