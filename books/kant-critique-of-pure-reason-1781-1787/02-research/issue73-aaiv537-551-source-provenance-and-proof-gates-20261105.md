@@ -981,3 +981,31 @@ Q1=(1-3e)²+3(1+e)²=4+12e²
 - 真正减少的待办是**补遗列表内容未知**这一项；下一步高收益动作转向1716原印**补遗实物页图**与折叠图版Fig.48/49以及正文p114–115三者互核，而不是再找一般历史学说。
 - 本节使`GATE-ERR-LIST`从`UNREAD`变为`READ_OCR_ONLY / NEGATIVE_FOR_48_49_WITH_CAVEAT`；`GATE-PLATE48_49`和`GATE-T114_T115`仍`VISUAL_PENDING`。保持Issue #73第一阶段盲审隔离、PR #66 Draft、不运行CI。
 
+
+## R. 2026-11-07｜ETH IIIF原印逐页索引与牛顿藏书H756的碰撞页折角
+
+**定位：非盲协调侧新实证，第一阶段独立审稿人不得预读。** 未经目视的目标页图不升级。PR #66维持Draft、K127暂停、Actions/CI禁用。
+
+### R1. 官方目录、独立分节文件与逐页映射
+
+本轮从[ETH Zürich / e-rara馆藏实际结构](https://www.e-rara.ch/zut/content/structure/1071804)及[其IIIF Manifest](https://www.e-rara.ch/i3f/v20/1071804/manifest)拿到确切的官方标识，不再猜测章节文件编号：
+
+| 对象 | 官方可核文件/元数据 | 新证据等级 |
+|---|---|---|
+| 1716原印第一卷第二节（印刷第50–124页，含§220–221） | [分节PDF 1332478](https://www.e-rara.ch/download/pdf/1332478.pdf)、IIIF range 1332478；manifest按页依次列出canvas 1071882起，按连续原书页号p114、p115对应canvas**1071946、1071947**的索引推导 | OFFICIAL_SECTION_CONFIRMED / TARGET_CANVAS_FROM_MANIFEST_ORDER / ACTUAL_TARGET_IMAGE_PENDING |
+| 12张独立折叠图版 | [图版分节PDF 1332503](https://www.e-rara.ch/download/pdf/1332503.pdf)，IIIF range 1332503 | PLATE_COLLECTION_CONFIRMED / FIG48_49_NOT_YET_MAPPED_TO_PLATE_NO |
+| 图版补遗 | 参见前文Q节Ghent 1716扫描OCR条目，未列Fig48/49 | OCR_CONTENT_READ / ORIGINAL_IMAGE_PENDING |
+
+此页序并非凭1716与2015的页码混算：同一IIIF manifest已显示原印第6页对应canvas 1071838，且[ETH第6页原印单页图像](https://www.e-rara.ch/zut/download/webcache/304/1071838)本轮真正目视印刷页头6；其后p50起的canvas编号连续。**但缺少114–115两张实际图像的反向验证，所以末端编号须按可校验索引候选登记，不能叫原印页图目视。**
+
+真实阻塞：章节PDF 1332478约15.86MB，超当前网页PDF逐页截图载入上限；图版PDF 1332503访问超时。官方[e-rara接口说明](https://www.e-rara.ch/wiki/apiinfo)明确提供IIIF按图片VLID获取原印单页；后续可直接从manifest中的canvas及图版range精确取图，不再重复搜藏本目录。
+
+### R2. 新的同时代藏书实物线索：Oxford Newton Project 的H756
+
+[Oxford Newton Project《Books in Newton's Library》，H756](https://newtonproject.ox.ac.uk/his-library/books-in-newtons-library)引John Harrison 1978年牛顿藏书目录：牛顿私人藏书目录中有1716年Hermann《Phoronomia》，该册**原书p113与p394有折角**，p394的折角与引用《Principia》第二卷命题XXXVII有关，藏书现址在旧编目中记作California Institute of Technology 的Milikan Memorial Library。
+
+原书p113正邻§218–219关于绝对力/碰撞的讨论，且下一页p114开始§220；因此这比一般书目更具体地显示该历史副本在碰撞段附近有翻阅痕迹。**严禁推断折角一定由Newton亲手制作、一定标记§220、或由此证明Kant曾阅读此本。**证据等级 NEWTON_LIBRARY_CATALOG_H756_VERIFIED / READER_ID_OF_DOGEAR_UNKNOWN。与P节1729年Poleni明确引Hermann p115是两种彼此不同的流通史证据。
+
+### R3. 仍开放的论证判断
+
+取得精确的ETH分节ID、页级canvas和Newton藏书记录，**不等于**取得1716年p114–115、Fig48/49原印图像或图版补遗的原印视觉校验；§220按方向合成运动量的独立动力学前提、以及Kant AA IV546–547的量值证明仍开放。下一步只需要对已定位的IIIF目标页图片实际视觉核验、识别Fig48/49所属折叠版和校验补遗，无须重复铺开馆藏搜索。
