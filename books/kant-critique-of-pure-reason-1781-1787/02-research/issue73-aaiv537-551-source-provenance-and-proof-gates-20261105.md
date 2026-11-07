@@ -944,3 +944,40 @@ Q1=(1-3e)²+3(1+e)²=4+12e²
 - 次优先在Poleni 1729相关书信的**更完整上下文**核查他把`Hermann p115`具体用于何种碰撞经验争论，避免根据单句越级归纳。
 - 坚持区分`原典图像`、`原印衍生OCR`、`2015现代重排`、`二手哲学解释`四种等级，报告的这一条新收获是**1729原印单页实证的接受史**，而不是§220量值证明已通过。
 - 独立审稿Issue #73未接手/冻结，第一阶段审稿人不得阅读本节或非盲文件；PR #66仍Draft，不运行GitHub Actions/CI，K127暂停。
+
+
+## Q. 2026-11-07｜图版补遗正文由1716扫描本OCR定位：原版补图列表没有Fig.48/49，但尚非原印页图校勘
+
+**证据隔离：** `NONBLIND_COORDINATOR_PLATE_ADDENDUM_TEXT_AUDIT`；只供Issue #73独立第一阶段冻结后的二阶段研究使用，不能提前送达独立审稿人。不启动K127、不创建/触发GitHub Actions/CI。
+
+### Q1. 直接取得的实质新材料
+
+- [Internet Archive，1716年Jacob Hermann《Phoronomia》完整扫描OCR，**Ghent University原藏本**，标识`phoronomiasived00conggoog`](https://archive.org/stream/phoronomiasived00conggoog/phoronomiasived00conggoog_djvu.txt)，原书最后 `IN FIGURIS SUEBLENDA`（OCR将`SUPPLENDA`误识为`SUEBLENDA`）段，Web可核文本**22542–22576行**。该扫描为**1716年印本的OCR衍生文本，实际原印影像对应页还未目视**；此前尝试的另一件`01conggoog`扫描OCR无法打开，本节是成功取得**另一件原藏本**的首个真正补遗正文来源。
+- [Internet Archive书目记录](https://archive.org/details/phoronomiasived00conggoog)明确本件为`Ghent University`所藏1716本，共469个图像页面，Google 2007年扫描；这与此前`01conggoog`的Michigan原藏本**不是同一件实物扫描**。不要混用两份扫描的OCR质量和图像页序。
+- [GWLB Leibn. Marg. 182目录](https://digitale-sammlungen.gwlb.de/resolve?PPN=1066518432)独立将`In Figuris Supplenda`列作正文末专门结构条目，后有12幅单独编号折叠图版；可证明确有这个**补遗栏目**，但GWLB补遗单页PDF仍未成功获取/目视。
+
+### Q2. 补遗直接列名的图号（1716 Ghent扫描OCR）
+
+该段落依次列出以下七幅，逐项给出补字母、补点、补连线或几何标注的操作：
+
+| OCR辨认号 | 1716 OCR附近可辨内容 | 强度 |
+|---|---|---|
+| `Fig.33` | 某两直线交点/弧标记T | **文字号清晰** |
+| `Fig.41` | 在点线下加注字母`e` | **文字号清晰** |
+| `Fig. I r7` | 两组直线交点加字母并加连线 | **疑似117**，原印未目视 |
+| `Fig. i2f` | `Jungatur MK`（连接M、K） | **疑似125**，原印未目视 |
+| `Fig.133` | 在DC下的线段加注 | 文字号清晰 |
+| `Fig.138` | 解释BC通过N与IK和曲率半径的关系 | 文字号清晰 |
+| `Fig.140` | 多条直线/点的字母重新标注 | 文字号清晰 |
+
+- 在这**一段直接列图补遗的OCR文字**中，**没有出现`Fig.48`或`Fig.49`**；因此可以把此前P3/N2的`FIGURE_ADDENDUM_CONTENT_UNREAD`升级为`ADDITIONS_LIST_READ_IN_1716_SCAN_DERIVED_OCR / FIG48_49_NOT_LISTED_IN_ACCESSIBLE_OCR`。
+- **禁止过度推论**：OCR可能误认数字与换行；这一阴性结果**不能**升格为`AUTHOR_DEFINITELY_MADE_NO_CORRECTION_TO_FIG48_49`、`ALL_PLATE_ERRORS_FIXED`或`ORIGINAL_FIG49_VISUALLY_VERIFIED`。原印补遗页影像目视与另一藏本交叉仍是必要收尾。
+- 特别区分三种更正入口：本段 `In Figuris Supplenda`专门**补图**；紧前面的`Emendanda`专门**正文勘误**（OCR中若干还引用图号，如Fig.132）；以及2015年Ian Bruce**编辑性重绘**。它们不是同一个校勘等级，不能因补遗中没列48/49就认定正文页114/115也没有需要处理的文字勘误。
+
+### Q3. 回到§221与康德AA IV546的证明责任
+
+- [同一份1716年原书扫描OCR §221的正文](https://archive.org/stream/phoronomiasived00conggoog/phoronomiasived00conggoog_djvu.txt) Web文本**7195–7247行**，明确指向Fig.49并使用接触中心连线、运动分量互不相互作用的条件，再导出相应的质心运动命题。这与前面O节基于2015双语重排的读法**一致**：斜向模型仅保持切向分量，不能理解为二维完全黏合。
+- 同一OCR **7152–7180行**（§220）显式使用`pro ratione inertiae materiae`及碰后合成运动量等于前运动量的差/和；从数学层面说，**图49没有被列在补图清单**，并不能改变这条动力学合成等式仍需独立根据的判断。
+- 真正减少的待办是**补遗列表内容未知**这一项；下一步高收益动作转向1716原印**补遗实物页图**与折叠图版Fig.48/49以及正文p114–115三者互核，而不是再找一般历史学说。
+- 本节使`GATE-ERR-LIST`从`UNREAD`变为`READ_OCR_ONLY / NEGATIVE_FOR_48_49_WITH_CAVEAT`；`GATE-PLATE48_49`和`GATE-T114_T115`仍`VISUAL_PENDING`。保持Issue #73第一阶段盲审隔离、PR #66 Draft、不运行CI。
+
