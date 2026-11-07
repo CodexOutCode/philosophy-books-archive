@@ -1098,3 +1098,62 @@ For t>0 after instantaneous contact,
 - 围绕AA II18–20和AA IV545–550列一个**逐句差异表**，检查1786新增的`Gemeinschaft`、`ursprünglich bewegende Kräfte`是否真的**证明**II18使用的逆质量比等量份额；目前它们主要承担两物体互动可思及的存在性/模态说明。
 - 仅在找到**逆质量比量值规则的独立可测量来源**时，才讨论升级`PROOF_BRIDGE_CLOSED`；否则维护`AUTHOR_INTERNAL_CONTINUITY_VERIFIED / MASS_WEIGHTED_SPLIT_OLD_PREMISE_NOT_PROVEN_INDEPENDENTLY`。
 - 本文证据属于作者侧非盲增益；Issue #73独立第一阶段仍只给许可内AA IV537–551且须由真正未受影响的审稿人先冻结意见。不能把本节T或先前作者侧材料交给审稿人；PR #66继续Draft、PR #62不改，K127不启动、不运行GitHub Actions/CI。
+
+## U. 2026-11-07｜第三类比的真实强度、AA IV515先行区分与“瞬时质心系”形式检验
+
+**隔离定位：** `NONBLIND_COORDINATOR_KANT_INTERNAL_PROOF_AUDIT`。新查《纯粹理性批判》第三类比与AA IV514–515属于Issue #73独立第一阶段的**范围外**文本，只供作者侧和独立冻结后的二阶段对照，不提前交给独立审稿人，不假称第一阶段结论；保持PR #66 Draft，PR #62冻结，不启动K127，不运行/触发Actions/CI。
+
+### U1. 反对过分削弱康德：他明确知道“运动量分配”与“吸引力本身的强度”不同
+
+**直接原典新核读**：[AA IV514:37–39](https://korpora.org/kant/aa04/514.html)在动力学章讨论异质物体彼此吸引时，已经使用`nach dem Gesetze der Gleichheit der Wechselwirkung`（按相互作用等量法则）的**逆质量比例相对接近**；这说明1786第三力学法则之前已**援引**该数量关系，不代表此前已经独立证明。下一页[AA IV515:1–10](https://korpora.org/kant/aa04/515.html)又在**同一个句子**里极其明确地区分：
+
+- 『这一法则只是力学（Mechanik）的原则，而非动力学（Dynamik）的原则』；
+- 它规定的是『从吸引力**产生的运动**的法则，而不是**吸引力本身的比例**』；
+- 举例：在磁铁上加一只两倍重量的木箱会改变相对运动的分配，但木材本身并不会使该磁铁拥有更大的磁吸能力。
+
+**论证上的正面结果**：不能批评康德『没有分清运动份额与吸引力强度』；原文已明确分开两者。需要追究的反而是：当[AA IV548:25–35](https://korpora.org/kant/aa04/548.html)–[IV549:1–4](https://korpora.org/kant/aa04/549.html)由『A远离B和B远离A是同一相对关系』跳至`Zug/Gegenzug`、`Druck/Gegendruck`**量值相等**时，他是否另外提供了独立的**力值量度/动力学桥梁**？IV515在另一个上下文的自我区分，使这里的证明责任更清晰，而非直接推翻本书。
+
+### U2. 以第三类比作最强支持性读法：它真正保证的是因果共在与互相影响
+
+[《纯粹理性批判》第三类比，A211/B256–B260（Stanford教学用英文校译文本）](https://web.stanford.edu/class/history34q/readings/Kant/CritiquePrincples.html)明确主张：能够被经验认识为同时共在的多个实体，必须处于`Gemeinschaft/commercium`，即**互相因果影响/规定**中；它的证明任务是**客观共在经验怎样可能**，不是测定两个物体的力值。B260区分`communio`（仅共同性）与`commercium`（真实动力学交往）。
+
+- [AA IV545:1–7](https://korpora.org/kant/aa04/545.html)直接把这个一般`Gemeinschaft`命题带入力学第三法则，**明确承认还需证明`actio mutua`同时是`reactio`**。这是康德自己的『额外证明需求』，绝非后世凭空增加。
+- [AA IV536:16–23](https://korpora.org/kant/aa04/536.html)又提出所有机械学法则以前提的动力学原有**排斥和吸引**为基础；[IV550:9–25](https://korpora.org/kant/aa04/550.html)说明这种原有动力令两体间的运动传递有可能。它强化『真实两体因果联系』，不能轻率归结为『纯空间相对主义』。
+- **桥梁却并未因此自动闭合**：第三类比`MUTUAL_CAUSAL_INFLUENCE`并没有给`F_{A←B}(t)=-F_{B←A}(t)`的量值比例；基本力的**同时存在**也不等于两端**数值相等**。现代SEP《Kant’s Philosophy of Science》§2.4总结支持性解读为`互相关系→等量运动变化→等量因果作用`；它是值得正面回应的学术重构，不应从综述直接升级成无缺证明。[SEP](https://plato.stanford.edu/entries/kant-science/)
+
+**有界正面结论**：`METAPHYSICAL_COMMUNITY_PLUS_ORIGINAL_FORCES`能够为运动传递为什么**必须包含双方**提供强于一张几何图的模态解释；但`CAUSAL_RECIPROCITY_TO_NUMERICAL_EQUALITY`仍需独立量值论证。
+
+### U3. 形式上的更窄检验：任何时刻都能选质心系，不能因此证明该系是惯性系
+
+这比旧H2的同一相对轨迹/不同力的反模型更直接对准康德AA IV545–546**反质量比分配的逻辑身份**。以下为**现代数学诊断**，不是康德使用过现代质心微分方程的历史断言。
+
+设两个质量在所考察过程中固定为`m_A,m_B>0`，任意可微的运动速度`v_A(t),v_B(t)`，总质量`M=m_A+m_B`，质心速度`V(t)=[m_Av_A(t)+m_Bv_B(t)]/M`。那么：
+
+```text
+v_A - V = (m_B/M)(v_A - v_B)
+v_B - V = -(m_A/M)(v_A - v_B)
+
+m_A(v_A-V) = -m_B(v_B-V)   [永真：瞬时质量加权运动份额相反]
+```
+
+这里相对速度`v_A-v_B`可以是任何值，两物体还可以分别受**不等强的相反力**。若再采用现代`m_i a_i=F_i`诊断，便有
+
+```text
+M dV/dt = F_A+F_B.
+```
+
+只有**再加**`dV/dt=0`（无外力且内部作用满足合适的总动量守恒定律）才得到真实`F_A+F_B=0`；选取**随时间加速变化**的瞬时质心系本身不会使真实作用相等反向。用旧H2反例U组`m_A=1,m_B=3,F_A=2kr,F_B=-6kr`时，任意瞬时仍有`m_A(v_A-V)=-m_B(v_B-V)`，但`dV/dt=-kr≠0`，只要`r>0`。相同的分配代数**没有**排除不等力模型。
+
+对此的**最强康德式辩护**不是坚持公式自行守恒，而是主张：AA IV545–546的`absoluter Raum`有先验权利被理解为物理学所需的非加速/特权分配场所，且动力学`Gemeinschaft`可使这种场所与双方运动实际因果分配相吻合。**验收问题**随即更窄：是否在IV545–547或前文给出`V'=0`所等价的**独立物理原则**？仅说『没有理由多分配给一方』是否已把要证明的守恒关系写进了选择规则？本节没有预先否认可能的另一种康德式超验论证，只标记缺失的明确推导。
+
+### U4. 新的证据矩阵与下一轮应测试的唯一关键点
+
+| 来源或推断 | 已证等级 | 不许可的越界 |
+|---|---|---|
+| AA IV514–515的法则分类与磁铁木箱案例 | `KANT_PRIMARY_DIGITAL_TEXT_DIRECT_READ`；新增一条康德自我区分 | 不可再说康德将运动比和引力比直接同义 |
+| KrV 第三类比 A211/B256–260 | `PRIMARY_TEXT_IN_ENGLISH_TRANSLATION_READ / GERMAN_ORIGINAL_NOT_COLLATION_CHECKED`，**只供非盲协调侧** | 不可用一般因果互反直接宣称已证等强受力 |
+| AA IV545–549与IV547脚注 | `KANT_PRIMARY_DIGITAL_TEXT_DIRECT_READ`；已有1903学院版印刷页图历史核验 | 不可说1786初版目标页图目视，亦不可用先行援引等同先行证明 |
+| 任意时刻质心系恒等式 | `MODERN_ALGEBRAIC_INDEPENDENCE_TEST`，数学可直接复算 | 不可将现代`V`定义逐字归给1786原典，也不可拿弱假设反例否认康德可能主张的更强超验背景 |
+| 缺失桥梁：`THIRD_ANALOGY→EQUAL_MASS_WEIGHTED_CHANGE/INERTIAL_COM_FRAME` | `OPEN_FOR_INDEPENDENT_PROOF` | 不得升级`FULL_CIRCULARITY_PROVEN` |
+
+**结论：** 康德1786的**机械学/动力学区分**和**第三类比+原有动力的模态解释**值得肯定，但最精确的开放问题是：从`关系与共同因果作用`到`必须选一个不因内部相互作用而加速的质心分配系`究竟有何非循环量值根据？这已把审查压缩到一条具体的可证明/可反驳桥梁，而不是继续重复历史碰撞材料。Issue #73的首轮独立审稿必须保持不被本节污染；PR #66保持Draft，不运行Actions/CI，不启动K127。
