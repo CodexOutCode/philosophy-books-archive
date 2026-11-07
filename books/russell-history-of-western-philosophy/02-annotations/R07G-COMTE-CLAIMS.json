@@ -42,18 +42,21 @@
     {
       "id": "R07G-C03",
       "focus": "Russell科学权威非政府权威的理想与孔德晚期社会权力方案",
-      "primary_loci": "Russell General Characteristics of Modern Philosophy c491–493 and final Logical Analysis c828–836, Mill1865 Part II on spiritual power, SEP Comte section5 later polity",
-      "finding": "Russell is right to distinguish rational revisionable scientific evidence from dogmatic governmental coercion, but Comte and Mill constitute a concrete nineteenth-century warning case where self-described positivist philosophy tries to become a corporate/educational spiritual authority. Excluding this example weakens Russell's historical account of how scientific method became socio-political ideology.",
-      "counterpoint": "This does NOT prove all scientific practice is coercive or Russell oblivious to technology and power: Russell openly discusses scientific role in warfare and later criticizes intoxication of power. Nor have we read Comte's 1851–54 System original pages, only Mill's contemporaneous criticism, so exact later polity wording requires source-passage direct check.",
+      "primary_loci": "Russell General Characteristics c491–493 (only online fourth-printing derivative); Comte original 1852 Système de politique positive II301–305,311–321,358–360,372,379–389 as modern edited extracts S357 with PDF editor pages51–54/58–59 visually checked; Mill1865 original authored Parts I/II, especially his criticism of the constituted Spiritual Power, education and science research constraints",
+      "finding": "R07-H已以Comte后期本人卷II法文原段而非只靠Mill1865转述建立三层差别：Comte明确要精神/世俗两权分离并禁止教士兼任行政、财富（II319–321），明确把前者定义为影响意志而非指挥行动（II311–314）；但赋予其普世调节、认可与教育的角色（II301–305、379–389），包括对女性分配道德光环而排除外部劳动与家庭直接世俗统治（II372）。Mill真正的担忧因此不是‘科学家做政府’而是非正式组织化舆论/教育权也可能形成精神专制；他又明白承认Comte方案存在一定言论出版结社的自由、研究者应免被视为天生没有任何政治权利。Russell把科学知识权威视为可修正且非政府的有价值，却没充分展示专家权威滑向全体道德指导的Comte–Mill案例。这是对其编史遗漏的具体内容评价。",
+      "counterpoint": "Comte主动反对教士直接任国家行政与财富，不可忽略；他试图精神权威对世俗资本政治施加约束，有真实防止物质统治的正面考量。Mill反对有组织精神权力的教育与生活监督，但Mill部分细节（比如限制具体天文学/数学研究、研究团体职务/份额）在本批直接读到的Comte卷II选段尚未逐条核原作者出处；本批不能宣全体Mill指控都经Comte原刊校验。所见原文是后世选编1912‘同初版’底本而现代排版删节，PDF截图只是编辑版，非1852实体原页；没有学术独审。",
       "source_ids": [
         "S355",
         "S356",
         "S11",
         "S24",
-        "S343"
+        "S343",
+        "S357"
       ],
       "status": "provisional",
-      "independent_review": false
+      "independent_review": false,
+      "direct_primary_followup": "R07-H直接Comte卷II原段S357 (modern selected edition, editor PDF indexes50/51/52/53/57/58 visually checked); Mill原本S355 Part I专家知识和自愿信赖之区别、Part II精神政治权力/女性和无用研究之评本批实读。真实对话轴是command acts vs modify wills、expert consensus vs central spiritual body、social moral pressure vs physical/legal force, not direct government philosopher. 书目未取得Comte全部四卷1851-54原初物理印页。",
+      "last_targeted_review_batch": "R07-H"
     }
   ]
 }
