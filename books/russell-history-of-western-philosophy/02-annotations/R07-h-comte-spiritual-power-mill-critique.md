@@ -4,7 +4,7 @@
 
 ## 摘要：Mill的批评并非“孔德要哲学家做总统”
 
-新S357为孔德《实证政治体系》II卷“社会静态/权力分工”原法语，源自UQAM《Classiques des sciences sociales》公开整理版。[后世编排PDF](https://classiques.uqam.ca/classiques/Comte_auguste/systeme_politique_positive/systeme_politique_positive.pdf)共146页，**确实通过web截图检查编辑PDF的索引50、51、52、53、57、58**，分别对应编辑页51–54和58–59（原引注原著卷页II 301–305、311–321、379–389）。编辑说明使用1912“与初版相同”版本，**现代改写正字法、增加编者标题、删节原文**，1951/1952古印原页并未验证；不是1951，**原第一卷1851、第二卷1852**。本批不照搬由编者自行加的“CHAPITRE V”小标题为孔德1852原版绝对同一章节设计，而主要用`II, xx–yy`的编者原卷页标定位。
+新S357为孔德《实证政治体系》II卷“社会静态/权力分工”原法语，源自UQAM《Classiques des sciences sociales》公开整理版。[后世编排PDF](https://classiques.uqam.ca/classiques/Comte_auguste/systeme_politique_positive/systeme_politique_positive.pdf)共146页，**确实通过web截图检查编辑PDF的索引50、51、52、53、57、58**，分别对应编辑页51–54和58–59（原引注原著卷页II 301–305、311–321、379–389）。编辑说明使用1912“与初版相同”版本，**现代改写正字法、增加编者标题、删节原文**，1851/1852古印原页并未验证；不是1951，**原第一卷1851、第二卷1852**。本批不照搬由编者自行加的“CHAPITRE V”小标题为孔德1852原版绝对同一章节设计，而主要用`II, xx–yy`的编者原卷页标定位。
 
 孔德自己的核心区别直白：
 - 一个权力**指挥行为**，另一种权力**影响意志**（`l'un qui commande les actes, l'autre qui modifie les volontés`；**II,311–314**）。
