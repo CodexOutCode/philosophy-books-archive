@@ -82,19 +82,25 @@
       "id": "R04-C05",
       "focus": "鞭子说法的戏剧角色归属及真实性别偏见",
       "russell_locator": "S42: III/II/Ch XXV, online print labels 764–765",
-      "primary_text_locator": "《查拉图斯特拉》I《论老妇人与少女》末句；《善恶的彼岸》§§238–239",
-      "russell_summary": "罗素用鞭子名句和其他文本批评尼采对女性的等级观。",
-      "strongest_reading": "BGE§§238–239明确提出反平等和占有女性的观念，罗素的批评有实据。",
-      "logical_pressure": "“别忘了鞭子”系场景中的老女人台词，不是查拉图斯特拉直接命令；纠正叙事层并不抹去BGE的强性别论。",
-      "positive_appraisal": "对无证据的普遍性别评价进行实质的经验和伦理质疑。",
-      "revision_trigger": "核德文原场景及不同英译，严格标注人物台词与作者立场。",
+      "primary_text_locator": "Nietzsche Zarathustra I 'Von alten und jungen Weiblein' and III 'Das andere Tanzlied' (German S358); published JGB1886 §§231,237[a],238–239 original author German S43; critical edited manuscript commentary Sommer2016 pp655,666–671 S359 KGW IX4 W I7,29 draft St. Mill/Eugen Dühring; Mill1869 The Subjection of Women I S360",
+      "russell_summary": "Russell《西方哲学史》Nietzsche章S42约转录p767确实引用‘Forget not thy whip’，由此讥讽尼采女人观是其自己恐惧的心理投射并猜九成女性会抢鞭子；然而他未保留文学场景中格言由老妇人而非查拉图斯特拉直接说出的情况。此处说‘Russell去语境化使用文本并作未证实心理归因’比声称他明说‘查拉图斯特拉本人直接命令鞭打女人’准确，后者不是Russell逐字原句。",
+      "strongest_reading": "对尼采真实反平等观点的伦理批评成立：1886 JGB§238明确拒绝女性同权、同教育和相同义务、要求看作Besitz/verschliessbares Eigenthum/Dienstbarkeit；§239抨击经济和法律独立。这不是用老妇人反讽就能化解的。2016科学院批判注释还证明先前草稿曾点名支持妇女解放的‘St. Mill’和‘Eugen Dühring’，正式发表删除名字，显示鲜明的同时代政治伦理争论对象。Mill1869第一章真实主张完整法律平等并以限制者承担证明责任，正面冲突不只是鞭子的修辞。",
+      "logical_pressure": "至少四层：①文学层鞭子格言由老妇人告诫查拉图斯特拉，她先揶揄他不了解女性，第三部女性化‘生命’亦将其鞭子消解为嘈杂；Graybeal1990出版社索引长段提供反讽、Weib/Frauen语义竞争读法，但不能强判唯一作者意图。②出版哲学层JGB238/239确凿反男女平权：故事换说话人不能消除它。③文献生成层Sommer2016对KGW IX4草稿直接转写Mill/Dühring，不能冒说1886成稿还点名或本项目看过原手稿图。④Russell认识/传记层他的‘恐惧’与‘九成女性会夺鞭’是未供实据的心理分析，不是尼采文稿证成。",
+      "positive_appraisal": "Russell敢于直接反驳尼采反平等、女性作为所有物的哲学后果，抓住真实伦理代价；但其犀利讽喻将文学话语与作者心理说明混同，若改用§238/239及Mill1869作为正文基础，会比把鞭子小品当唯一证据更有思想史价值。",
+      "revision_trigger": "R04-A已完成具体德文段落对读及Sommer2016首次发现§238早稿Mill/Dühring点名、Graybeal反讽学说与Mill1869作者原文；仍须合法读到KGW IX4 W I7,29手稿真实图、1883查拉图斯特拉第一部首印末句影像、1886 JGB§238首印、Russell1945第一印、Greybeal1990全文按页校验及项目独立学者盲审才能升级verified。下一轮宜改做R04-C03阶级剥削或R04-C08心理动机证据，不继续重搜同一句格言。",
       "source_ids": [
         "S42",
         "S43",
-        "S44"
+        "S44",
+        "S358",
+        "S359",
+        "S360",
+        "S361"
       ],
       "status": "provisional",
-      "independent_review": false
+      "independent_review": false,
+      "historical_pressure": "R04-A新读S358尼采德文《查拉图斯特拉》原场景和晚章回环；旧S43扩读《善恶的彼岸》§231/§237[a]/§238–239；S359 Sommer2016海德堡官方OCR pp655,666–671（KGW草稿由编者引，未核手稿笔迹）；S360 Mill1869第一章（区别旧R07 Mill1865孔德专著S355）；S361 Graybeal1990出版社长篇索引段落（动态web.open仅壳页，未当完整排版书本读完）。Russell S42仍第三方转录，无1945一印。",
+      "last_targeted_review_batch": "R04-A"
     },
     {
       "id": "R04-C06",
