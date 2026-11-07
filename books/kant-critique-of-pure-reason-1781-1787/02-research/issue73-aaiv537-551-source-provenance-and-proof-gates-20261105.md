@@ -1545,3 +1545,59 @@ Massimi, pp.384–385又依Watkins 2011, pp.51、56、60（同样仅**转引**�
 **最终裁决**：`WATKINS_1997_FULL_PDF_TEXT_READ / PDF_SCREENSHOT_TIMEOUT`; `MASSIMI_2023_FULL_TEXT_AND_P384_P385_IMAGES_READ`; `WATKINS_1998_2011_QUOTED_BY_MASSIMI_ONLY`; `CAUSAL_RECIPROCITY_STRONG_SUPPORT`; `NUMERICAL_FORCE_BRIDGE_NOT_CLOSED`; `1786_TWO_DIGITAL_HOLDINGS_LOCATED_NOT_VISUALLY_CHECKED`; `ISSUE73_INDEPENDENT_BLIND_PENDING`; `PR66_DRAFT`; `NO_CI`。
 
 **后续避免重复**：优先取Carrier 2001或Watkins 1998/2011可直接阅读的全文，以及初版内页真实图像；没有这些新增证据或Issue #73首轮冻结成果，就暂停作者侧小节连载。
+ 
+
+## 补证 2026-11-08｜Carrier论证的编者明示：称重依赖第三律与量度的先后次序
+
+**非盲协调者研究，禁止Issue #73第一阶段审稿人预读**。这次新取到的不是Martin Carrier第6章正文，而是出版社正式预览本内**Eric Watkins本人撰写的编者《Introduction》**，对Carrier观点提供了比“仅见摘要”更明确的直接证据。既有隔离首轮AA IV537–551题面不改，PR #66继续Draft，PR #62不动，不启动K127、不触发Actions/CI。
+
+### A. 新证据是什么？它证明了哪一层级？
+
+**出版源**：[Watkins (ed.), *Kant and the Sciences*, Oxford University Press, 2001，正式预览PDF](https://api.pageplace.de/preview/DT0400.9780198030492_A23605239/preview-9780198030492_A23605239.pdf)；**本轮实际打开31页PDF，并用网页PDF截图直接目视PDF零基第19–20页，印刷《Introduction》pp.5–6**。导言对第6章Martin Carrier明确说：
+- 康德原则上更倾向于利用**压力、碰撞**来机械地测定物质量，而不是直接采取“动力学”量法；
+- 康德后来又允许用**原初吸引力和天平**测量，尽管声称这只是“间接地”算作机械测量；
+- **Watkins作为编者明确转述Carrier的解释**：借助`law of the equality of action and reaction`（作用与反作用相等法则）可以讲通这种间接称重；
+- **编者本人明确注意到书中顺序问题**：这条律法在康德**说明如何测量物质量之后**才出现，因此援用它在`architectonically awkward`（论著的体系建筑/次序上尴尬）。
+
+**证据升级的准确性质**：`CARRIER_ABSTRACT_ONLY`升级为`WATKINS_EDITOR_INTRO_EXPLICITLY_SUMMARIZES_CARRIER_ARGUMENT_P5_6_VISUAL`，**不能**升级为`CARRIER_CH6_FULLTEXT_READ`。此预览只含卷首31页，目录在零基9页列Carrier章6 pp.117–135、Watkins章7 pp.136–160，**不包含两章正文**。Watkins 1998原论文及其2001再版仍未在本轮直接阅读；1997另一论文已由上轮核读，不能混充。
+
+### B. 与康德原典的三重依赖，不将“有先后逆转”过度判为恶性循环
+
+既有作者侧按[AA IV537:12–26](https://korpora.org/kant/aa04/537.html)、[IV538:1–22](https://www.korpora.org/kant/aa04/538.html)、[IV540–541](https://korpora.org/kant/aa04/541.html)及[IV545–547](https://korpora.org/kant/aa04/545.html)建立的**书内次序**：先定义/比较物质量，随后才作为第四力学命题证明第三律。作者侧此前还核实[AA IV514:37–39](https://korpora.org/kant/aa04/514.html)已**在前一章引用**等量相互作用规律，所以“在书中第一次提及第三律”与“**在力学章正式证明第三律**”是不同事情；这些都是现有旧证据，本轮未目视1786初版。
+
+需要区分如下链条（箭头是**解释依赖或证明依赖的候选**, 非声称康德自己绘出逻辑图）：
+
+```text
+Q = 物质量概念/比较命题（IV537–541）
+W = 天平-吸引力“间接机械”测量程序
+L = 作用与反作用相等律（力学第三律，IV545–549）
+M = 第三律证明所需的反质量比运动份额
+
+Watkins介绍Carrier的可读解释:   L ──► W
+本书作者的先后编排:           Q, W (先说明) ... L (后正式证明)
+我们此前独立指出的风险:       若 L 的证明把 M 的质量比
+                               直接作为无须测量/论证的既有数值，
+                               则 Q/W ──► M ──► L ──► W
+                               可能成为量值校准回路。
+```
+
+**但这张图还不能证出“恶性循环”**：
+1. 如果`Q`可在概念层确定比较关系，而`L`作为先验动力学原则有独立证成，则先介绍间接`W`、后证明`L`只是**呈现次序上的交叉依赖**，未必是逻辑循环；
+2. 如果`L`需要**先于它自身的证明**靠`W`来取得独立可测的质量比，且`W`又只能靠`L`校准，就出现对“独立量值证明”的实质障碍；
+3. 如果康德的目标是构成性科学框架，让法则与计量仪器相互约束，则`L`和`W`的**理论内共同校准**可能成立，但不能冒称“已由不含L的测量程序独立演绎出L”。
+
+这使现有Issue #73研究的**唯一数值关口**更可判定：**第三律的反质量比分配使用哪一种`Q`（概念规定还是独立操作校准）？天平`W`的有效性是否在论证`L`之前被预支？** 无须再堆碰撞反模型。
+
+### C. 来源版次与实物状态（纠错防混）
+
+- [Watkins作者发表目录](https://pages.ucsd.edu/faculty/ewatkins/Research.html)明列其1998论文《Kant's Justification of the Laws of Mechanics》，并指明2000/2001卷中再版，**二者是重印关系而非两篇独立新证据**。编者导言不是完整1998论文。
+- 本轮再次查Wikimedia Commons上1887/旧版德文扫描元数据，搜索到的[IA b28738615](https://commons.wikimedia.org/wiki/File:Metaphysische_Anfangsgr%C3%BCnde_der_Naturwissenschaft_(IA_b28738615).pdf)是**1787年第二版**；[IA 10043572bsb](https://commons.wikimedia.org/wiki/File:Metaphysische_Anfangsgr%C3%BCnde_der_Naturwissenschaft_(IA_10043572bsb).pdf)亦标注**1787**。不能将“老书可读PDF”错当1786首版。
+- 1786数字藏本仍只确定[Google Books BSB 1786书目信息](https://books.google.ch/books?id=JbUBCWf9elwC)及[东京经济大学馆藏1786信息](https://repository.tku.ac.jp/dspace/handle/11150/1460)；**目标正文页图没有实际目视**，原印图像证据级别不升级。
+
+### D. 本轮裁决与下一步的精简行动
+
+**新证据使研究从“自行怀疑质量测量依赖第三律”推进至“编者公开明确指出Carrier以第三律解释天平测量、且识别书内先后次序问题”**。这是新的、有名称、有页码、实际看过排印页面的学术依据。它**提高了核查优先级**，还没有关闭独立证明关口。
+
+下一步仅在获取Carrier第6章可读全文/1786首版内页/真实冻结的Issue #73隔离审稿报告时，才进一步扩写作者侧；否则把Q/W/L/M区分留作第二阶段外部对照，先让真正没读作者材料的人独立阅读AA IV537–551。不修改现有盲审题面，不伪称盲审已完成，不触发CI。
+
+**状态**：`OUP_EDITOR_INTRO_P5_6_PDF_SCREENSHOTS_VERIFIED` / `CARRIER_MEASUREMENT_DEPENDENCY_EXPLICITLY_ATTRIBUTED` / `CARRIER_CH6_FULLTEXT_NOT_READ` / `WATKINS_1998_FULLTEXT_NOT_READ_THIS_TURN` / `MASS_CALIBRATION_LOOP_CONDITIONAL_NOT_PROVEN` / `1786_PRIMARY_TARGET_IMAGE_UNVERIFIED` / `ISSUE73_REVIEWER_UNASSIGNED` / `PR66_DRAFT` / `NO_CI`。
