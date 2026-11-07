@@ -1493,3 +1493,55 @@ therefore m_A / m_B = - a_B / a_A  (when denominators nonzero).
 4. **作者侧下一步暂停自动扩写**：若未取得 Carrier 或 Watkins **可实际阅读全文**、原印目标页实际目视、AA IV498→548新的独立量值原典证据、或者Issue #73真正的第一阶段**隔离冻结报告**，则不继续堆同类非盲小节。已有独立题面不变，审稿人应从AA IV537–551独立建构意见并冻结，之后再对照本补编。
 
 **状态**：`AA_IV498_SOURCE_AGENT_SWITCH_ANCHORED` / `WEIGHING_VS_INERTIAL_MASS_MEASUREMENT_DISTINGUISHED` / `CARRIER_WATKINS_ABSTRACT_ONLY` / `BENNETT_EDITORIAL_OMISSION_CHECKED` / `1786_ORIGINAL_TARGET_IMAGE_PENDING` / `ISSUE73_REVIEWER_UNASSIGNED` / `PR66_DRAFT` / `NO_CI`。
+
+
+## 研究补证 2026-11-08｜Watkins与Massimi全文对读：最强本体论解释及其量值缺口
+
+**本轮目标**：依既定停止条件，仅在实际取得新的**可阅读学术全文**之后补充作者侧研究，不继续扩造数学反例。本节属于 `NONBLIND_COORDINATOR_SCHOLARLY_COUNTERREADING`；Watkins、Massimi、AA IV498及新初版数字化线索均不属于 Issue #73 首轮独立审稿允许的阅读清单，**禁止泄漏至该轮盲审者**。PR #66 仍Draft、PR #62不动、不启动K127、不创建/启用/触发/运行GitHub Actions/CI。
+
+### 1. 两篇真正读到实质文字的研究，及其版本边界
+
+- **Eric Watkins (1997), “The Laws of Motion from Newton to Kant,” *Perspectives on Science* 5(3), 311–348**；[特拉维夫大学教学镜像全文 PDF](https://www.tau.ac.il/~corry/teaching/histint/download/Watkins%20on%20KantNewtonLaws.pdf)。本轮网页PDF解析文本核读 pp.311–315（尤其 p.313 注4）及 pp.339–344（尤其 p.343），并直接读了前后论证；**PDF截图请求两次超时**，不能声称完成该镜像的页面图像目视。它是独立的一篇**1997年论文**，**不是**上轮待取的Watkins 1998《Kant's Justification...》或2001同题章，不得以此冒充后两者全文已读。
+- **Michela Massimi (2023), “Normative Foundations of Kant’s Cosmopolitan Right: The Overlooked Legacy of Kant’s Metaphysics of Nature,” *Kantian Review* 28, 373–395**；[Cambridge OA全文 PDF](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/9A0CED25076B2C67552636C09C4EAECA/S1369415423000158a.pdf/div-class-title-normative-foundations-of-kant-s-cosmopolitan-right-the-overlooked-legacy-of-kant-s-metaphysics-of-nature-div.pdf)。本轮实际查看印刷 p.378、384–385 的PDF截图，并核读 p.383–385相关整段。她的**主要目的**是利用自然哲学关系来重构世界公民权的规范基础，不是替康德提供现代物理学意义上完整严格的第三律计算证明；在本项目中只借用其**反弱化**的哲学解释。
+- **原典对照**：[AA IV498:17–23](https://korpora.org/kant/aa04/498.html)这轮实际直接读取数字德文定义；[AA IV548:25–35](https://korpora.org/kant/aa04/548.html)、[IV549:1–4](https://korpora.org/kant/aa04/549.html)也直接核对数字德文。第一处“**A吸引B = A抵抗B远离**”是**同一施力主体**的两种表述；后一处从同一彼此远离关系得出“**B抵抗A**”并判`Zug/Gegenzug`或`Druck/Gegendruck`强度相同。**施力者交换**是真正需要论证的推理节点，不过不应因这一点把康德整个动态本体论等同于几何文字游戏。
+
+### 2. Watkins 1997：把真正的正面重构加入研究竞争，而非只继续追查错误
+
+Watkins, pp.343–344，直接将康德第三律证明分成两段：
+
+1. **双边真实性／必要性**：任何物体都不能独自引起自己状态的变化；在运动传递中双方状态都变化；因此双方必须各自是使**对方**状态改变的原因。这里比“相对速度对称”强，属于**因果—本体论**约束，不应被我们先前的纯几何反模型直接略去。
+2. **量值相等**：运动作为关系具有双向对称性；因为双方互为对方状态变化的原因，而运动关系双向相同，Watkins认为康德据此推出等量的作用和反作用。
+
+**对Watkins最有价值的精确追问**：第2段使用的“相同运动／相同状态变化”若只指 `v_{A/B}=-v_{B/A}` 的双向相对表述，则它是**描述对称**，不自动给质量加权的`\Delta p_A=-\Delta p_B`；若指后者，就需交代康德如何**独立**选取质量加权的动力学划分。这个问题延续W、X、Y、Z及AA IV498的论证缺口，**不是**据此判定Watkins本人“没意识到质量”。与AA IV545–547的反质量比分配联合审查才公平。
+
+Watkins, p.313注4还专门反驳一种Friedman 1992式解释：**不能仅因为现代读者看见力、运动量、加速度，便说康德暗中预设了完整的`F=ma`**。他的证据是康德还为**动力学**的两端等力给出与机械运动分配不同的论证；若`F=ma`已经作为明示桥梁，后者便不需要如此解释。他还举出逻辑上不同的力—加速度单调对应关系来说明，从第三律样式不一定能唯一逆推出第二律。我们之前用于条件诊断的`F=ma`公式**严格只能标记为现代重构**，不能用它宣称康德原证既已给定或已被一式驳倒。
+
+### 3. Massimi 2023：更强的`commercium`读法，兼作Watkins 1998/2011的间接索引
+
+Massimi, p.384先用AA IV512的**物理接触必须是两侧排斥力真实交往**，以及AA IV549反对“把运动倒给另一物体”的输送模型，支持：反作用不是“被撞者仅仅静止地承受”，而是**被撞者自己有原初的、实际的积极动力学力**。她在该页**明确引用**Watkins 1998, p.556 认为反作用属于第二物体的积极运动力；这让我们确定Watkins 1998至少有一个可以核对的直接页锚，**但本轮只读Massimi转引，不能升级为Watkins 1998原文已核读**。
+
+Massimi, pp.384–385又依Watkins 2011, pp.51、56、60（同样仅**转引**）区分：
+- `communio`：空间毗邻、同时性等**状态之间的共同关系**；
+- `commercium`：物质之间真实的**相互因果决定／积极互动**。
+
+由此反对一个过弱批评：`关系对称→等力`不是唯一值得考虑的康德读法；他可主张每一方都有真实原初力、两者在同一物质交往中构成有源的相互制约。**但因果上的双边积极性尚不等于由独立量度推出两端的数值相等**。对Massimi所主张的**规范性形式**要与自然科学的**测得作用值**分别验收。该解释让康德取得更强的“真实交往为何可能”论证，却未在所核读页内提供可独立校准的强度互惠函数或反质量比分配证明。
+
+### 4. 1786初版实物追索：本轮升级的是“入口已找到”，不是“内页已校对”
+
+- [Google Books 1786版馆藏著录](https://books.google.ch/books?id=JbUBCWf9elwC)：原机构列作Bayerische Staatsbibliothek / Bamberg有关馆藏，2024-10-07数字化，原书 158页；本轮实际看到目录、书目信息和下载入口。**下载PDF收到403**，尚未看到所需初版正文及标题页的实物照片。
+- [东京经济大学馆藏1786原版](https://repository.tku.ac.jp/dspace/handle/11150/1460)：搜索索引明确列Riga / J. F. Hartknoch / 1786 / xxiv+158页，馆藏号134.2 K16m，列17.02MB扫描PDF。**网页打开502/直达PDF无法访问**，尚未完成原印目标页图目视。
+- [Warda 1919, bibliography entries #103/#104](https://users.manchester.edu/facstaff/ssnaragon/kant/helps/Warda1919.html)清楚将**1786首版**与**1787第二版**分开；不能拿可访问1787副本冒称1786首版。
+- **本轮实证进展**：由`ORIGINAL_1786_ACCESS_LOCATION_UNKNOWN`提升至`1786_FIRST_EDITION_BIBLIOGRAPHIC_AND_DIGITAL_CANDIDATES_IDENTIFIED`，但`FIRST_EDITION_TARGET_PAGES_VISUALLY_CHECKED = FALSE`。不猜测二者初版正文版式是否完全相同。
+
+### 5. 有界结论与下一次真正的行动触发
+
+| 争点 | 最强的正面解释 | 仍需证明 |
+|---|---|---|
+| 为什么双方都发生真实作用？ | Watkins 1997两阶段论证第1段 + Massimi 2023对原初排斥与真实`commercium`的解读 | 这可以给**双方积极作用**有力根据；并非被单一几何反例取消 |
+| 为什么两个积极作用的**可测量强度**必相等？ | Watkins第2段：双向关系的对称及双方互为原因；Massimi把交往理解为单一有动力的物理整体 | 从**关系相同性／双向因果**走到**质量加权动量份额和等量的作用值**需要的独立量度原则 |
+| 1786初印是否确认？ | 两处可核实书目／数字化候选及Warda版次目录 | 目标原印页**实际目视**，更不能宣称已逐字对校 |
+| 是否要将此发给Issue #73首轮？ | **否**；这是既有协调者论证和AA IV498、学术全文的非盲补证 | 审稿人应先独立只读AA IV537–551并冻结首轮，再进入二阶段 |
+
+**最终裁决**：`WATKINS_1997_FULL_PDF_TEXT_READ / PDF_SCREENSHOT_TIMEOUT`; `MASSIMI_2023_FULL_TEXT_AND_P384_P385_IMAGES_READ`; `WATKINS_1998_2011_QUOTED_BY_MASSIMI_ONLY`; `CAUSAL_RECIPROCITY_STRONG_SUPPORT`; `NUMERICAL_FORCE_BRIDGE_NOT_CLOSED`; `1786_TWO_DIGITAL_HOLDINGS_LOCATED_NOT_VISUALLY_CHECKED`; `ISSUE73_INDEPENDENT_BLIND_PENDING`; `PR66_DRAFT`; `NO_CI`。
+
+**后续避免重复**：优先取Carrier 2001或Watkins 1998/2011可直接阅读的全文，以及初版内页真实图像；没有这些新增证据或Issue #73首轮冻结成果，就暂停作者侧小节连载。
