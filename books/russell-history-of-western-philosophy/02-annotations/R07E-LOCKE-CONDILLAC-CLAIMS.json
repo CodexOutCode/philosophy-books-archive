@@ -9,7 +9,7 @@
       "focus": "Russell的法国经验主义不是空白，但缺孔狄亚克的概念改造",
       "review_locator": "R07-D Le Roy1947 p357; Russell online Book III XIII p604–608, XV pp641–642, XIX Rousseau Helvetius/Condorcet paragraphs",
       "russell_primary_comparison": "XV explicitly has non-Rousseau French philosophers as Locke heirs and Voltaire as main transmitter; XIX treats Helvetius and Condorcet, describing Helvetius as a simplified Locke, while Condillac search in this one fourth-printing descendant returned no match.",
-      "finding": "Reject all-or-nothing charge that Russell ignores French Locke followers. More precise claim: selection preserves diffusion/politics and one simplified sensationist route, but neglects Condillac's psychology of experience and sensory genesis.",
+      "finding": "R07-F纠正旧评语的强版本：Russell在线再排版《Berkeley》章约印页648明确提1709《视觉新论》，约印页651概述视觉并不直接知远近、复明盲人需经验才会判断距离；因此不是他把整个视觉习得论抹去。他在Locke/Descartes/Hume及Berkeley等章更偏重知识论与物质性，省去Condillac1754 II.4的触觉身体—外界形成、III.4跨感官空间全面学会、III.6实测设计这条具体发生史，而不只是省一个法国名字。Le Roy1947只就所评1946UK版提出不提Condillac，此处只能查后世再排版全文文字层，不具跨印次零出现证明。",
       "caveat": "No original 1946 UK full index or 1945 US first print search, thus 1947 review's ‘not even names’ remains reviewer's claim not project-verified zero hit.",
       "source_ids": [
         "S343",
@@ -18,27 +18,40 @@
         "S344",
         "S345",
         "S346",
-        "S347"
+        "S347",
+        "S350",
+        "S351",
+        "S352",
+        "S353"
       ],
       "status": "provisional",
-      "independent_review": false
+      "independent_review": false,
+      "counterevidence": "Berkeley1709§§1–3/41/132–133亲自提出触觉—视觉异质性，并且Condillac1754 III.4明确称Barclai为首倡者；Locke II.ix.8–9本身已有视觉经验判断的习得机制，不能给Condillac全部首创功劳。",
+      "version_correction": "Molyneux问题166?应正确写**1688**首提出，Locke**1694第二版**Essay II.ix.8才收录，不得写1690一印直接有。Russell Berkeley PDF为2024上传后世文本，非1945/1946印页。",
+      "last_targeted_review_batch": "R07-F"
     },
     {
       "id": "R07E-C02",
       "focus": "Locke两源与孔狄亚克从观念起源到心理能力产生的方法变动",
       "primary_locator": "Locke Essay II.i.2–4; Condillac 1746 vol1 Section II chapter IV (signs and memory), vol2 Section I chap I (language action); Condillac1754 first part chap I and second part touch",
-      "finding": "Locke takes sensation+reflection as empirical sources of ideas; Condillac develops a more ambitious experiential genesis of operations and signs, and 1754 sensory-statue thought experiment differentiates odor from recognition of spatial externality. Explicit 1754 author admission retracts prior innate depth-vision claim against Locke.",
-      "strongest_reading": "Missing Condillac means Russell's abridged history underrepresents a nontrivial theory-construction branch rather than merely one French proper name.",
-      "counterpoint": "Condillac project itself has empirical and philosophical weaknesses (SEP §6 strong vs weak reading); Locke II.xix already contains differentiated attention/memory operations. Do not declare Condillac originated all elements ex nihilo.",
+      "finding": "R07-F定点论证：Locke Essay II.v既说space/figure/rest/motion是视觉触觉共有观念，又在1694第二版II.ix.8否认复明者凭首次视觉立即认已知触觉球体，II.ix.9承认视觉判断习惯会快到像直接知觉；Berkeley1709 §41/132–133指出跨感官异质性并将Molyneux作为论据；Condillac1754 II.4用触摸自己两处的双向自我回应与碰外物不响应来说明身体及外部性，III.4批Locke/Molyneux只涉一部分，推广到大小/距离/方位/形状，III.5–6提Cheselden观察及避免诱导问句的玻璃隔室实验建议。学习、外界归属、身体本体与实验设定是多个问题，不能把Condillac思想实验说成科学实证完成。",
+      "strongest_reading": "没有Condillac，这段‘经验怎样产生了外在世界的认识’与‘如何实验区分未经训练视觉与触觉教会的判断’的系统化过程，在Russell主要章节确有内容损失；但Russell通过Berkeley章保存了部分视觉学习思想，其取舍也有通史篇幅正当性。",
+      "counterpoint": "Locke原文本就有习惯性判断，且II.v/II.ix.8之间的张力未必无法协调。Wentzell官方开放全文的sensible point view用感觉给予最小空间点、心智形成复合形状尝试调和，不是全部学者共识；孔狄亚克II.4自我回应的循环性/先预设‘同一感受者’也值得问。Berkeley早说视觉触觉异质性，Condillac公开承认，并非一人独创。",
       "source_ids": [
         "S344",
         "S345",
         "S346",
         "S347",
-        "S11"
+        "S11",
+        "S350",
+        "S351",
+        "S352",
+        "S353"
       ],
       "status": "provisional",
-      "independent_review": false
+      "independent_review": false,
+      "version_trigger": "Locke1690首印没有1694加入的Molyneux II.ix.8；要精校必须1694二印具体纸页。现Condillac1754只是初刊索引文本、未目视一印扫描；Russell 1945 US与1946 UK真实页仍未核。现代Wentzell是期次标2024却2025年1月13日在线发表。",
+      "last_targeted_review_batch": "R07-F"
     },
     {
       "id": "R07E-C03",
