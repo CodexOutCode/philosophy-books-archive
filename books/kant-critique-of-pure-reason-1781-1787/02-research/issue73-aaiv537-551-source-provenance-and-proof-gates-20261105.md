@@ -1009,3 +1009,43 @@ Q1=(1-3e)²+3(1+e)²=4+12e²
 ### R3. 仍开放的论证判断
 
 取得精确的ETH分节ID、页级canvas和Newton藏书记录，**不等于**取得1716年p114–115、Fig48/49原印图像或图版补遗的原印视觉校验；§220按方向合成运动量的独立动力学前提、以及Kant AA IV546–547的量值证明仍开放。下一步只需要对已定位的IIIF目标页图片实际视觉核验、识别Fig48/49所属折叠版和校验补遗，无须重复铺开馆藏搜索。
+## S. 2026-11-07｜§221的条件性可实现性：编辑注释质疑与无摩擦斜碰反实例
+
+**身份与隔离：** NONBLIND_COORDINATOR_GEOMETRY_AND_PHYSICS_QA。此为已读作者侧材料后的非盲检验，**不得**送Issue #73第一阶段独立审稿人。本节没有完成1716年原印Fig.48/49或p114–115的视觉核对；只依据2015双语重排及独立现代动力学讲义检查**编者对物理可实现性的评论**，不把后世模型反向归给赫尔曼。
+
+### S1. 本轮访问结果与真正新增的对照文本
+
+- 继续尝试此前R节ETH IIIF原书canvas候选 1071946/1071947，以及分节PDF 1332478和图版PDF 1332503；本轮web网页访问均报不可访问，容器也无法解析 www.e-rara.ch 域名。不能宣称1716年原印§220–221目标页或折页已经目视。**R节的画布编号仍是目录映射候选，不是新完成的校勘结论。**
+- 重新**实际截图**[Ian Bruce 2015双语重排 Ch VI PDF](https://www.17centurymaths.com/contents/hermann/bk1sect2ch6.pdf) 的PDF零基**p3（英文印刷216，Fig48）、p4（印刷217，Fig49）、p5（印刷218，编辑注释）和p18（拉丁重排231，Fig48/49）**。p5中译者方括号明确担心§221构造是否物理上可能，措辞带有“probably not”的猜测性质；这是**译者2015年的编辑判断，不是赫尔曼1716年的原文**。
+- 另**实际截图**[MIT OpenCourseWare, Dynamics Lecture 9 (Peraire/Widnall, 2009)](https://ocw.mit.edu/courses/16-07-dynamics-fall-2009/a867999737497c79fd8ffe97641c503f_MIT16_07F09_Lec09.pdf) PDF零基**p10（讲义印刷11）**：理想光滑球的斜向碰撞，接触冲量仅沿法向；每个球的切向速度保持，法向使用动量守恒与恢复系数。独立核对[Applied Mechanics / Jönköping University oblique impact](https://mechanics.ju.se/Kinetics/ImpulseMomentum.html)也明确同样条件。这些是**现代对照**，不能用于绕过§220历史证明前提。
+
+### S2. 一个物理允许的形式模型：法向零相对分离速度≠二维整体黏连
+
+在接触瞬间 t=0，两个光滑、无旋转球的中心 A=(0,0)、B=(d,0)，d=两球半径之和>0，接触法向为 x，切向为 y。取独立外力冲量可忽略、固定质量 m_A=1、m_B=3、法向恢复系数 e=0（完全非弹性**法向**），切向无冲量的理想瞬时接触模型。初速度与由法向动量守恒所得末速度：
+
+```text
+u_A=(4,2), u_B=(0,-1)
+v_A=(1,2), v_B=(1,-1)
+
+Normal postimpact: v_B,x - v_A,x = 0, so e_n=0.
+Tangential postimpact: v_A,y=2; v_B,y=-1, individually unchanged.
+Total momentum before = (4,-1) = after.
+Total translational kinetic energy: 23/2 -> 11/2, loss = 6.
+
+For t>0 after instantaneous contact,
+  r_B(t)-r_A(t)=(d,-3t).
+  separation(t)=sqrt(d^2+9t^2) > d  [t>0].
+```
+
+该例**没有穿透**：碰前在t<0两中心相对位移 (d-4t,-3t)，其距离大于d；碰后如上亦大于d。碰后只是接触瞬间法向相对速度归零，而切向不同使两球相对中心沿切线滑移并随即分离；不存在要求物体始终“二维黏合”的物理义务。这是现代光滑球**瞬时冲量模型**的有效例子；若要求持续长时间的黏附、无滑动、摩擦自旋或非刚性有限接触，则必须另加条件，不能混为一谈。
+
+**对译者注的限定性修正：** 其“probably not physically possible”是针对自己理解的一种2D完全黏合/非弹性构造的**推测评论**；至少在上述标准的光滑球、法向e=0、切向无冲量模型里并不能成立为一般性不可能命题。故不能再把2015编者注视为对§221图49构造物理不可能的已证结论。也不能反向说赫尔曼原作已完全严格建立此现代模型的所有条件；仍需原印图像及准确的接触几何限制。
+
+### S3. 与Kant AA IV546–547的论证位置
+
+1. 在**已给**无切向冲量、法向碰撞前提时，赫尔曼§221把§220的一维公式推广为斜向相对运动具有**条件有效性**，应给予正面评价，不宜因为“完全非弹性”四字就否决其所有几何步骤。
+2. 这个现代模型通过**显式给予**法向动量守恒/接触冲量，而非从纯几何推导；因而**不会填平**康德第三律中“关系互反→质量加权动量变化等量→实际作用力等量”的独立证明桥梁。
+3. 适用域不同：§221的光滑碰撞有法向/切向分割，康德AA IV546还提及运动目标、牵引并概括任意运动传递；不能用§221的特例将这些未经分析的外延全部抹平。
+4. 现有174页手稿/原印文件取证未升级；本轮实际完成的有效研究是**编辑评论的现代反证边界检验**，而不是原印图版视觉验收。下一轮若馆藏仍被访问限制，优先检查Kant AA IV546前后自身的独立前提，避免反复开相同“拉图”任务。
+
+**状态：** MODERN_SMOOTH_OBLIQUE_IMPACT_CONSISTENCY_VERIFIED；2015_EDITOR_PHYSICAL_IMPOSSIBILITY_GENERALIZATION_NOT_SUPPORTED；1716_ORIGINAL_TARGET_TEXT_AND_PLATE_VISUAL_PENDING；KANT_PROOF_BRIDGE_OPEN；ISSUE73_INDEPENDENT_REVIEW_NOT_STARTED；PR66_DRAFT；NO_CI。
