@@ -59,15 +59,18 @@
         "S349",
         "S354",
         "S355",
-        "S356"
+        "S356",
+        "S357"
       ],
       "status": "provisional",
       "independent_review": false,
       "original_work_followup": "R07-E真原典对读给出可验证理论损失：Locke II.i.2–4 sensation/reflection → Condillac1746语言和符号对记忆/想象 → 1754作者明说修正旧视觉空间判断，嗅觉雕像不能直接认识外物，触觉引入空间。但Russell第四印衍生正文Book III ChXIII/XV/ChXIX明确写法国非Rousseau之Locke继承人、Voltaire传播以及Helvétius/Condorcet；故批评是遗漏‘独特理论改造链’，不是漏掉所有法国经验论。",
       "critic_expertise": "R07-E发现Le Roy(Dijon)本人在1947年主持出版Condillac Oeuvres philosophiques首卷，Le Monde 1947-09-12介绍他曾以Condillac/Maine de Biran为学位研究对象；有1937专著La psychologie de Condillac的1940 Persée学刊评述与SEP书目佐证。此处只是评论人的专业背景，既不能保证‘UK1946全书名字无一次’，也不能人格化揣测偏私。",
-      "last_targeted_review_batch": "R07-G",
+      "last_targeted_review_batch": "R07-H",
       "comte_primary_followup": "R07-G已真正对读Comte1830《Cours de philosophie positive》首两课法语原典和Mill1865《Auguste Comte and Positivism》PartI/II。Comte强调理论—观察循环、数学至社会物理学六门分类与社会现象自有观察域，不是只讲三阶段口号；Mill对英国接受与心理学独立性的批评、对晚期政治精神权威的拒绝，构成具体跨英法影响/反论证。Russell第三卷The Rise of Science是17世纪科学革命，不能要求写1830 Comte；公平比较应是书首科学权威/19世纪Utilitarians的Mill/末章逻辑分析的跨章联系。Russell保留科学可修正的哲学价值，但没展现Comte–Mill方法与社会权力争论，作为内在影响选择标准的真实局部损失。",
-      "comte_limits": "对Le Roy评1946UK英文版的一次‘Comte无名’指控，现项目只有2024转排Russell全文PDF的Comte查无命中，无1946UK原版影印/正式可检索索引；Comte晚期1851–54自己写的政治原书没读，本批晚期主张来自Mill1865同时代批评及SEP分析，不能伪称原作者晚期原典直接核实。"
+      "comte_limits": "对Le Roy评1946UK英文版的一次‘Comte无名’指控，现项目只有2024转排Russell全文PDF的Comte查无命中，无1946UK原版影印/正式可检索索引；Comte晚期1851–54自己写的政治原书没读，本批晚期主张来自Mill1865同时代批评及SEP分析，不能伪称原作者晚期原典直接核实。",
+      "comte_late_original_confirmation": "R07-H新增Comte1852《Système de politique positive》第二卷部分**作者自己的法文段落**（S357，1912‘同初版’后世选编，编辑PDF成功截图对应编辑p51–54/58–59，非1852初印影像），明确分开政府对行动的命令与精神权力对意志的影响、教士不得直接拥有世俗权力或财富(II311–321)，却赋予精神权力对行政认可/道德规范和公众教育的普遍职能(II301–305/379–389)。因此Mill1865批孔德‘组织化精神专制’不能被扁平化成‘孔德要科学家直接当政府’，也不能以孔德区分政教两权便断定没有事实的社会控制风险。此新对读真正支持Le Roy1947对缺Comte导致政治/科学观念链压缩的批评；但Le Roy所评1946UK初印完整字面缺名仍未获校。",
+      "comte_late_source_limit": "S357是据1912声称‘与初版相同’版本重排的选集，编者现代正字法/删节，原卷II注明原印pp301–305/311–321/379–389，不是19世纪首印整册目视；Mill具体不准研究星体/无用数学的原作者详细原句不在这份卷II选段里，仍待直接定位。"
     },
     {
       "id": "R07D-C04",
