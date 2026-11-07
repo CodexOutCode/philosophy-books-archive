@@ -1,4 +1,4 @@
-# 唯一状态表（2026-11-08；R04-B增量）
+# 唯一状态表（2026-11-08；R04-C增量）
 
 状态词：`planned` / `in-progress` / `blocked` / `review` / `merged`。这里的“已备稿”不是“已远端提交”。
 
@@ -8,7 +8,7 @@
 | R01 | P0 | 1941 Barnes课程速记档案/史学形成链 | `in-progress`（A–Y共202张provisional卡；Z本轮查可开放课程页受限，**没有新的原始课堂页**，已依交接停止重复登记；R02-B转做直接希腊原典，不将R02卡计入R01） | 只有取得RA3 1832 Box16.81九册任一真实课稿页/1945第一印后恢复逐字校勘；不再以馆藏目录扩增R01卡 |
 | R02 | P0 | R02-AC：原R02-C05从“《蒂迈欧篇》19a反证杀婴”升级为检验跨篇共指/补充或冲突前提；Ferguson1916与Grube1927官方可见注释直接对读 | `in-progress`（27卡全部provisional/0 verified；来源337；原卡已修；2018考古定本第二章与Russell1945首印页被列为blocked，不能从目录强行解决） | 优先合法取得Ferguson/Grube完整主体、Adam原1902注、Plato460c批判校记或Russell1945/1946原页；若仍受限转R03/R07新主线，不再堆婴儿井元数据；PR继续Draft/禁Actions/CI |
 | R03 | P0 | R03-B：对R03-C03作物自身致因的条件式分析；Russell1912原著已证是长期异议；Kant A19/B33、Bxxvi/B307与Oberst2015全文、Allison1978摘要对读 | `in-progress`（10张全provisional/0 verified；来源342；R03-C03已回写；S340和S341实读、S342仅摘要，A/B原印与Russell1945实体仍blocked） | 下轮优先R07真实第三位早期书评全文或R03另一新卡；若需重开R03-C03仅在取得Allison1978完整论证、A/B原印校记、Russell1945/46实页之后；Draft未合并/禁CI |
-| R04 | P0 | R04-B：原著《善恶的彼岸》§257–260与罗素Nietzsche章768–771原话定点对读，辅Sommer2016批判注释pp731–745反证内外等级、§259全否生命二分、Russell主动生物假设 | `in-progress`（原8卡全provisional/0verified；R04-C03/C04已实质回写；总来源仍361，无同义来源/候选膨胀；Russell区分贵族伦理与政体是正面发现） | 下一轮优先R04-C08佛陀虚构对话与同情终极价值；真获得KGW IX5育种稿/1886/1945首印才重开R04-C04版本争论；PR Draft、禁Actions/CI |
+| R04 | P0 | R04-C：Russell Nietzsche章虚构佛陀辩论p770–772，对读Nietzsche FW§338/JGB§225/Zarathustra II《怜悯者》/1888写成1895后发AC§20及佛教Khp9/《慈经》、SN56.11《转法轮经》英译全文 | `in-progress`（R04仍8张全provisional/0 verified；R04-C08多字段回写、C02仅交叉定位；来源361→367，首次真正对读佛教经典，拒绝将Russell戏剧人物冒作真实佛陀） | 下轮优先跨R04-C02/GM怨恨发生学与佛教反瞋实践的具体原典论证，或改推进R05/R06全书主线；原印与独审仍blocked；PR Draft、绝不运行Actions/CI |
 | R05 | P1 | 逻辑谱系：亚里士多德、斯多葛、经院至现代逻辑 | `in-progress`（R05-A8 + B6 + C8，仍为22张候选） | 继续中世纪拉丁原典、Frege1879符号页、Peano1889原印、Russell同期书信，并接R06 |
 | R06 | P1 | 伊斯兰—犹太哲学史与原典论证 | `in-progress`（A8+B3+C7；C读Ibn Sina I.5–7阿语选页，未经独审/古代稿校勘） | 补读I.5–7剩余页、Marmura英阿、al-Farabi以及Ghazali/后古典原著；接R07真实书评接受史 |
 | R07 | P1 | R07-H：从孔德《实证政治体系》1852卷II后世选编中直接读作者原语、成功图核选本编辑p51–54/58–59，和密尔1865直接对读精神/世俗权力、普遍教育及科研自由；原R07G-C03/R07D-C03已修 | `in-progress`（总来源356→357；R07仍29卡全provisional/0verified；不把教士精神权力误读为亲任政府，同时保留教育/舆论控制的风险；Comte某具体科研禁令仍待原印出处） | R07此题有闭环，下一批优先切换R04尼采或R05逻辑谱系一手争论；只在取得Comte科研禁令原段或Russell1946 UK初印/独立专家审读后重开此题；Draft、禁Actions/CI |
