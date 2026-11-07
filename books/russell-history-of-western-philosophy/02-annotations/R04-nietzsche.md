@@ -173,3 +173,8 @@ Broad1947在《Philosophy》书评pp261–262（S111可读扫描文本层）认�
 ## R04-D（2026-11-08）｜R04-C02 真正展开：怨恨起源 ≠ 道德无效
 
 [研究正文](R04-d-ressentiment-buddhist-anti-hatred.md)｜[论证矩阵](../03-comparisons/R04D-RESSENTIMENT-ETHICAL-JUSTIFICATION-MATRIX.md)。原C02结构化卡及来源引用已实质修订；Nietzsche GM I§§10–13现代德文实读、Russell pp765–768现代转排本、佛典AN5.161与Dhp3–5的现代译本、Poellner2011出版社导论节选与Prescott-Couch2024摘要分层对读。关键新点：GM I§11承认贵族对外实际暴行，I§12引入自主的卓越价值判断，I§13猛禽/羔羊从力量与行动谈主体责任；不只贴“发生学谬误”标签，也不把反报复当必然无能。Russell承认恐惧型圣徒批评而同时心理化攻击Nietzsche，须作对称校验。原R04八卡全provisional/0verified；S368–S371新增4张定位卡，没有学术独立审核。
+
+
+## R04-E（2026-11-08）｜R04-C01原位推进：求真、认识视角和权力意志
+
+[研究正文](R04-e-truth-perspectivism-value-and-will.md)｜[双向矩阵](../03-comparisons/R04E-TRUTH-PERSPECTIVISM-ARGUMENT-MATRIX.md)。对Russell原文纠偏：他确实说Nietzsche没有创新**技术性**ontology/epistemology并选择伦理宗教作为通史重点，**并非说其毫无认识论内容**。Nietzsche BGE§1反问真理的价值、§4有用的错误、§23心理学研究程序、§34真与表象、§36条件式试验的权力意志；FW§110属1882原版而§344属1887新增第五卷；GM III§12承认视角约束同时强调有控制的多视角“客观性”。Sommer2019同本注释扩读GM III§12 pp468–469，Sebastian Kaufmann2022官方公开批判注释pp1283–1285实读，SEP Nietzsche2026新修订§§3、6扩读。原R04-C01机读卡与证据账已修；来源371→373、R04仍8张全provisional/0verified。另证技术意义不等于自证科学成功，未读原印/外部审读不升级状态。

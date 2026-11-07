@@ -600,3 +600,17 @@ R02原卡 **R02-C05** 已回写新的`historical_pressure`、`logical_pressure`�
 - **S371 Prescott-Couch2024** *Mind* 133(531):623–650，[出版社/DOI](https://doi.org/10.1093/mind/fzae008) **摘要与书目级**：当代对谱系价值的竞争解释（现代道德实践统一性），**未读正文**，不冒充已否决其他路线。
 
 阻塞：Nietzsche1887/KGW实物页、Russell1945/46初印、佛典巴利专业批判校本、Poellner/Prescott-Couch全文与独立外部学术审读。仅罗素分书范围；Draft PR #41不Ready、不合并、没有创建或运行Actions/CI。
+
+
+## R04-E（2026-11-08）｜认识论、真理价值与权力意志的条件推理
+
+研究正文：[R04-E](../02-annotations/R04-e-truth-perspectivism-value-and-will.md)；[证据/逻辑矩阵](../03-comparisons/R04E-TRUTH-PERSPECTIVISM-ARGUMENT-MATRIX.md)。**旧原C01实质回写**，R04不新增机械同义卡，仍8张provisional/0verified；来源定位**371→373**，新增S372–S373两张（一件尼采作品源＋一位现代学者批判注释），不是2个独立古典哲学家。
+
+- **Russell旧S11/S42扩读** *A History of Western Philosophy* Nietzsche chXXV 第759–761页及上一章第758–759页；2024网络文字重排版PDF https://thephilosopher.net/russell/wp-content/uploads/sites/148/2024/10/The-History-of-Western-Philosophy-Bertrand-Russell.pdf 。作者原句是没有创造新的**technical**本体论或认识论理论，且主动限定将讨论伦理/宗教，非“尼采没有任何知识论思想”。**Web PDF截图index0显示现代目录，非1945US/1946UK首印正文影页**。前章叔本华“意志优位知识下降”真实为该叙事铺垫。
+- **Nietzsche旧S43 JGB1886原作者德文电子版** https://www.gutenberg.org/cache/epub/7204/pg7204.html 本轮完整定点阅读§§1–5、22–23、34、36。§1追问求真价值；§4有利生存的错误判断不等于全盘真理否定；§23将心理解释通往根本问题；§34真/表象怀疑；**§36只提出多重条件假设与尝试推演**，不能冒称已证明物理宇宙只有权力意志。还在§22有解释相争而非简单否定一切观察的文字。
+- **新S372 Nietzsche FW**：§110的现代德文全文在[Textlog](https://www.textlog.de/nietzsche/schriften/froehliche-wissenschaft/ursprung-der-erkenntnis)、Projekt Gutenberg第三卷定位，属于**1882首版**；§344[Textlog全文](https://www.textlog.de/nietzsche/schriften/froehliche-wissenschaft/inwiefern-auch-wir-noch-fromm-sind)属于**1887扩充第二版新增第五卷**；eKGWB [尼采学术电子版目录](https://www.nietzschesource.org/texts/eKGWB/FW)交叉核。两节作者同书不同出版阶段，未核1882/1887实体书页。
+- **旧S253扩读**：Sommer2019科学院批判注释GM III §12 **印页468–469**，[Heidelberg /0487](https://digi.hadw-bw.de/view/nietzsche_kom5_2/0487/text_ocr)及[/0488](https://digi.hadw-bw.de/view/nietzsche_kom5_2/0488/text_ocr)官方OCR直接读。该段多视角的“客观性”有正面认知意图，也可作《道德谱系学》方法自我批评；他对Leiter/Dellinger的介绍属二手，非这些学者本文原著亲读。与前R01-V的Sommer2019是同作者同书，不增独立学者票。
+- **新S373 Sebastian Kaufmann**2022海德堡学院 *Historischer und kritischer Kommentar* FW§344，**印页1283–1285**，官方[数字OCR /0242](https://digi.hadw-bw.de/view/nietzsche_kom3_2_2/0242/text_ocr)及[/0243](https://digi.hadw-bw.de/view/nietzsche_kom3_2_2/0243/text_ocr)和[/0244](https://digi.hadw-bw.de/view/nietzsche_kom3_2_2/0244/text_ocr)真实读：解释科学的真理绝对承诺、求真意志的自我质疑、Walter Kaufmann–Danto–Stegmaier竞争诠释；**Sebastian与Walter Kaufmann不是同一人**，没有读所转述学者全文。
+- **旧S46 SEP Friedrich Nietzsche** https://plato.stanford.edu/entries/nietzsche/ ，2026-06-25实质修订条目的第3、6.1、6.2节本轮重读；客观概述权力意志是心理／形上／价值表达等不同学术竞争，不当独立定案。 
+
+本轮只有原件、明确已读学者OCR及综述；仍未见一印实体图、手稿、完整引用二手争论文献及外部学术独审。所有变更限定Russell分书，不创建/启用/运行/触发GitHub Actions/CI；PR #41 Draft、不合并。
