@@ -1049,3 +1049,52 @@ For t>0 after instantaneous contact,
 4. 现有174页手稿/原印文件取证未升级；本轮实际完成的有效研究是**编辑评论的现代反证边界检验**，而不是原印图版视觉验收。下一轮若馆藏仍被访问限制，优先检查Kant AA IV546前后自身的独立前提，避免反复开相同“拉图”任务。
 
 **状态：** MODERN_SMOOTH_OBLIQUE_IMPACT_CONSISTENCY_VERIFIED；2015_EDITOR_PHYSICAL_IMPOSSIBILITY_GENERALIZATION_NOT_SUPPORTED；1716_ORIGINAL_TARGET_TEXT_AND_PLATE_VISUAL_PENDING；KANT_PROOF_BRIDGE_OPEN；ISSUE73_INDEPENDENT_REVIEW_NOT_STARTED；PR66_DRAFT；NO_CI。
+## T. 2026-11-07｜康德1758→1786亲自重复的质量反比分配：旧几何核心、新形而上学包装、特殊惯性力的拒绝
+
+**隔离属性**：`NONBLIND_COORDINATOR_INTERNAL_GENEALOGY_AND_ARGUMENT_AUDIT`；1758年原作 **AA II** 超出Issue #73盲审许可的 AA IV537–551，**只供作者侧/协调侧、独立第一阶段冻结后的第二阶段**使用，不交给盲审人。此轮不启动K127、不触发Actions/CI，不改PR #66或PR #62。
+
+### T1. 重大发现：1758年原典中有1786证明的完全具体数值前身
+
+以前J4只根据Stan 2013二手史学知道Kant 1758有前身；现在从[1758《Neuer Lehrbegriff der Bewegung und Ruhe》，AA II18](https://korpora.org/kant/aa02/018.html) **原典数字转录逐行直接核读**：
+
+- AA II18:14–27：质量**3磅**的A接近质量**2磅**的B，距离5英尺1秒闭合；康德说只看双方的关系，『没有丝毫理由给一方更大的变化份额』，于是把总接近速度5按**物质量反比**分配为A的速度份额**2**、B的份额**3**。
+- 由此得到方向性的等量运动量：`m_A v_A = 3×2=6`、`m_B v_B=2×3=6`。但从给定相对速度 `v_A+v_B=5` **单独**无法推出这一分配；还必须加上`3v_A=2v_B`，而该等式正是量值上要说明的“等份/同强”的要求。
+- [AA II19:17–31](https://korpora.org/kant/aa02/019.html) 更清晰地把分配写作`(m_A+m_B):m_A = u:v_B`（同义形式`v_B=m_A u/(m_A+m_B)`），并将『撞击时作用与反作用总相等』列作**第二推论**；第一推论则是物体不可能相对于另一物体完全绝对静止。
+- 1786 [AA IV545:23–36](https://korpora.org/kant/aa04/545.html)、[IV546](https://korpora.org/kant/aa04/546.html) **重用相同的论证骨架**：拒绝以经验空间内的静止作绝对不动；从双方关系对称说“没有理由把运动多归给一方”；以反质量比把AB分为Ac/Bc，得到等量相反的运动量；再以Fig5画出碰撞后的共同运动。
+- 这不仅是『莱布尼茨传统一般相似』：**1758文本中的质量3:2、速度2:3是康德本人已经确切写出的量值规则**。因此1786几何核心的**作者内连续性**可直接证实；不需要先假设他1786必定逐字借用了Hermann 1716 §220。更不能用此证明他完全不受Hermann或Wolff影响：作者内连续性≠历史影响排他性。
+
+### T2. 两种证明结构：稳定的分配规则与新增的依据
+
+| 论证节点 | 1758 AA II18–20 | 1786 AA IV544–551 | 需要重新回答的证明问题 |
+|---|---|---|---|
+| 表象层：为何物体不能绝对静止 | 只看两物体彼此接近/相互位置，排除外部静止标志（II18–19） | 从一般形而上学的`Gemeinschaft / Wechselwirkung`出发、绝对空间作为纯表象/质量分配的场所（IV544–546） | 物体相互参照的双向运动是真正的关系事实；与其量值分配是两件事 |
+| 量值层：逆质量比 | `3:2`的物体，`5=2+3`的相对速度，“没有理由”导致`3×2=2×3`（II18–19） | `Ac/Bc`逆质量比分配、等动量反向（IV545–546） | 两次均须说明为何**等量动量方案**是由相互作用必然选出的物理方案，而非一种可选的零总动量坐标选择 |
+| 实物层：为何发生运动传递 | 1758对『静止体具有额外`vis inertiae`』提出反驳（II19–21） | 1786强调本来就有的排斥、吸引力，不能把运动当液体从一物倒到另一物；批判`Transfusion`（IV549–550） | 这使**传递为何可能**获得物理概念说明，却还未显示其作用值**为何恒等** |
+| 法律层：等量作用反作用 | 1758 II19直接作“第二推论” | 1786 IV544 Lehrsatz4；IV549称必要条件而非牛顿式经验律 | 论证任务从特例转到先天普遍性，证明义务是增强而非减轻 |
+
+**1903印刷本目视校验**：本轮实际重新截图1903学院版 Volume IV PDF零基页84–89，对应AA IV545–550的实物排印页，确认逆质量比图**Fig.5在印刷546页**、IV547包含整个重要脚注、IV549–550在连续两页标出Anmerkung 1/2。这是`AA1903_PRINT_VISUAL_CHECKED`，**不是1786原印**。来源：[1903 AA IV扫描](https://upload.wikimedia.org/wikipedia/commons/6/6c/Immanuel_Kant%27s_gesammelte_Schriften._Band_4_-_Metaphysische_Anfangsgr%C3%BCnde_der_Naturwissenschaft.pdf)。
+
+### T3. 另一条作者内连续性：1758反对“惯性力”，1786再次明确反对
+
+- [AA II19:32–36](https://korpora.org/kant/aa02/019.html)以`Von der Trägheitskraft`为节题，[AA II20:3–20](https://korpora.org/kant/aa02/020.html)说静止物体若在碰撞时自发产生一项正面的『惯性抵抗力』是不必要的实体化；主张从两物体相对运动解释抵抗。**关键温和限定**：同页20:21–29并不否认“反作用在经验中等量”的**经验规律**，而是拒绝把它变成额外、独立、天赋的特殊`vis inertiae`。
+- [AA IV544:2–7](https://korpora.org/kant/aa04/544.html)将惯性定义为物质的无生命/非自发运动，而不是正面的维持状态努力；[IV550:27–39](https://korpora.org/kant/aa04/550.html)、[IV551:1–10](https://korpora.org/kant/aa04/551.html)再次明确要求废弃`vis inertiae`的名称，并以原本就存在的吸引/排斥来解释运动传递。
+- **对Hermann §11–12的关系判断升级**：1716 Hermann在`vis inertiae materiae`中奠基等量反作用、并以被动抵抗的得失解释它；而1758与1786 Kant一直**拒绝将反作用归因于一种特殊的正面惯性抵抗力**。所以两者可能共享研究问题与数学法则，但其概念论证的基础不能不加说明地互换。`HERMANN_§11_12_AS_DIRECT_KANT_PREMISE = NOT_ESTABLISHED / CONCEPTUAL_TENSION_FOUND`。**注意**：Hermann的`vis inertiae`有“被动抵抗”的特定语境，不等于Kant反驳对象的每一版本；此为理论张力，不是历史剽窃/全盘反对的定案。
+- 新近独立研究：[Falk Wunderlich, *Kant on the metaphysical foundation of inertia*, *Annals of Science* 83(4), 2026, 651–665](https://pubmed.ncbi.nlm.nih.gov/41350616/) 的公开**摘要及搜索可见片段**确认学界把Kant的1758与1786反惯性力定位为长期立场；本轮**没有取得可读全文**，只登记`2026_SECONDARY_ABSTRACT_AND_EXCERPT_ONLY`，不伪称完整读过。
+
+### T4. 1786注释里“传递如何可能”与“作用为何数值相等”是两个不同的成功标准
+
+[AA IV549:6–19](https://korpora.org/kant/aa04/549.html)明确称自己给出了一个将等量反作用作为**运动传递必要条件**的`Construction`；批评牛顿依经验证明，又反对把动量`Transfusion`当作物质之间迁移的实体。[IV550:1–25](https://korpora.org/kant/aa04/550.html)解释『一物体将运动倒进另一物体』如液体倒杯子并不能说明**运动传递何以可能**；必须想象双方本有的动态排斥力，在相对接近时共同发生作用。这是对Kant最强且最公平的解释：他是在做**构成性/模态可能性论证**，并非仅提供一项实验碰撞公式。
+
+但是：
+
+1. `M0`：从关系与原有排斥/吸引力，可为**两物体都真正参与相互作用**提供解释。
+2. `M1`：为**有唯一质量权重、相等相反的动量份额**提供独立依据，需要的不只是`M0`，还有特定的量值测量与分配原理；早于1786的AA II18正好显示该原理已被作为平等选择提出。
+3. `M2`：为每一场景下的**瞬时相互作用力数值等量**提供依据，需要动力学定律/可测量的作用强度定义；不能从`M0`直接跳到`M2`。
+
+所以应将康德的证明做双重验收：`MODAL_EXPLANATION_OF_COMMUNICATION`可能具有独立哲学价值；`UNIVERSAL_QUANTITATIVE_EQUALITY_FROM_ONLY_RECIPROCITY`仍开放。康德不应被草率评价为只是错误地证明牛顿第三定律，也不应因为自称`notwendig`就免于量值桥梁检查。此结论相容于Stan 2013的竞争性历史重构，但不能把Stan的学说当作独立盲审结果。
+
+### T5. 新的实证任务比重复赫尔曼图版更有价值
+
+- 围绕AA II18–20和AA IV545–550列一个**逐句差异表**，检查1786新增的`Gemeinschaft`、`ursprünglich bewegende Kräfte`是否真的**证明**II18使用的逆质量比等量份额；目前它们主要承担两物体互动可思及的存在性/模态说明。
+- 仅在找到**逆质量比量值规则的独立可测量来源**时，才讨论升级`PROOF_BRIDGE_CLOSED`；否则维护`AUTHOR_INTERNAL_CONTINUITY_VERIFIED / MASS_WEIGHTED_SPLIT_OLD_PREMISE_NOT_PROVEN_INDEPENDENTLY`。
+- 本文证据属于作者侧非盲增益；Issue #73独立第一阶段仍只给许可内AA IV537–551且须由真正未受影响的审稿人先冻结意见。不能把本节T或先前作者侧材料交给审稿人；PR #66继续Draft、PR #62不改，K127不启动、不运行GitHub Actions/CI。
