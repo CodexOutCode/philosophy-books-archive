@@ -1,0 +1,59 @@
+{
+  "schema_version": "0.1",
+  "batch": "R07-G",
+  "date": "2026-11-07",
+  "scope": "Comte 1830 first and second lessons original French, Mill 1865 contemporaneous critical reception, Russell retyped science and utilitarians narratives, Le Roy1947 omission claim",
+  "status": "provisional_not_independently_reviewed",
+  "claims": [
+    {
+      "id": "R07G-C01",
+      "focus": "Comte1830正面知识论：理论与观察循环及社会科学的自主性",
+      "primary_loci": "Comte Cours de philosophie positive 1830 tome1 leçon1 three stages & theory/observation circularity; leçon2 final classification and social physics not appendage of physiology",
+      "finding": "Not naive inductivism: theory enables observation; science classification culminates in social physics governed by own domain and observation rather than physiological reduction. Clarifies significance of 19c science-philosophy problem absent from Russell selected sciences-to-ethics narrative.",
+      "counterpoint": "Three stage necessary succession is a grand philosophy-of-history claim inadequately justified by a simple individual-growth analogy; Comte science classification's iron hierarchy and exclusion of independent psychology challenged by Mill1865. Russell genuinely discusses mathematics, natural science, sociology/politics on other terms.",
+      "source_ids": [
+        "S354",
+        "S355",
+        "S356",
+        "S11",
+        "S24",
+        "S343"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R07G-C02",
+      "focus": "Mill1865真实跨英法接受与哲学反驳被罗素功利主义框架压缩",
+      "primary_loci": "Mill Auguste Comte and Positivism 1865 Parts I (science ranking, psychology criticism) and II (later religion and science authority), Russell The Utilitarians approx p773–780",
+      "finding": "There is first-person 1865 philosophical literature where J.S.Mill critically analyzes Comte classification and new social science while rejecting exclusion of inner psychology and late politico-religious authority. Russell treats J.S.Mill largely as modified Benthamite and criticizes utility ethical proof; this choice obscures independent modern philosophy-of-social-science debate.",
+      "counterpoint": "Russell's The Utilitarians is explicitly a thematic chapter and need not cover every Mill work. SEP identifies 1841–46 correspondence, but this project has not read original exchange, so do not claim precise quotation or causal degree of Mill's adoption solely from secondary report.",
+      "source_ids": [
+        "S355",
+        "S354",
+        "S356",
+        "S11",
+        "S24",
+        "S343"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R07G-C03",
+      "focus": "Russell科学权威非政府权威的理想与孔德晚期社会权力方案",
+      "primary_loci": "Russell General Characteristics of Modern Philosophy c491–493 and final Logical Analysis c828–836, Mill1865 Part II on spiritual power, SEP Comte section5 later polity",
+      "finding": "Russell is right to distinguish rational revisionable scientific evidence from dogmatic governmental coercion, but Comte and Mill constitute a concrete nineteenth-century warning case where self-described positivist philosophy tries to become a corporate/educational spiritual authority. Excluding this example weakens Russell's historical account of how scientific method became socio-political ideology.",
+      "counterpoint": "This does NOT prove all scientific practice is coercive or Russell oblivious to technology and power: Russell openly discusses scientific role in warfare and later criticizes intoxication of power. Nor have we read Comte's 1851–54 System original pages, only Mill's contemporaneous criticism, so exact later polity wording requires source-passage direct check.",
+      "source_ids": [
+        "S355",
+        "S356",
+        "S11",
+        "S24",
+        "S343"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    }
+  ]
+}
