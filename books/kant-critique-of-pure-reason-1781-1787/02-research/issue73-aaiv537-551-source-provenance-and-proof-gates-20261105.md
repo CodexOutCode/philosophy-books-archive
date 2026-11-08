@@ -1771,3 +1771,45 @@ Messina对这种空间解释的理解可接近一种**存在/构成根据**（`r
 
 **证据状态变化**：`AA_XI_461_FULL_GERMAN_NOT_DIRECTLY_READ → AA_XI_461_COMPLETE_DIGITAL_GERMAN_READ`。本轮满足上节明确设定的“有实质新原典才扩写”条件，**只添加这一次原典校勘**；不新建K127、不开新PR/Issue、不修改独立盲审题面、不触发Actions/CI。以后有价值的推进是：首次合法取得1786原版实物目标页或真实独立首轮冻结报告，再将1791强读交给独审者二阶段质询。
 
+ 
+
+## 版本学补证 2026-11-08｜Buek 1909校订本的1786/1787/1800版比较与1787异印风险
+
+**研究身份**：`NONBLIND_COORDINATOR_BIBLIOGRAPHIC_COLLATION_READING`。本轮优先追1786 Hartknoch首版印本第三律目标页；**未成功取得可以实际目视AA IV540/545/547/549对应1786原印内页的扫描**，不把找到 Google Books 的“1786”书目当作校勘完成。本轮真正新证据是1909年**直接比较多个原印版次的校订者**对版式和文本差异的公开论述。此节不属于Issue #73第一阶段AA IV537–551允许材料，不得先送独立首审者；不改独审题面、Draft PR #66、冻结 PR #62，不启动K127，不创建/触发/运行Actions/CI。
+
+### 1. Buek原书校订者证据：三版总体差别很少，但不是“完全同一版本”
+
+实际打开 [Otto Buek编《Immanuel Kants kleinere Schriften zur Naturphilosophie》，1909第二版，第一部，前言“Verzeichnis der Texte”约印刷 XXXVIII–XXXIX](https://upload.wikimedia.org/wikipedia/commons/e/ed/Immanuel_Kants_kleinere_Schriften_zur_Naturphilosophie_%28IA_immanuelkantskle01buek%29.pdf)，阅读出版社印本的公开**PDF文本抽取**（web源可检索行5778–5874）。校订者实际区分：
+
+- `A′`：1786 Riga / J. F. Hartknoch，初版，前言XXIV页、正文158页；
+- `A″`：1787 Riga，同出版社，标注“Zweite Auflage”，前言XXIV页、正文158页；
+- `A‴`：1800 Leipzig，同出版社，第三版，前言XXIV页、正文126页。
+
+Buek认为此三版间仅有**极少且不重要的文字变化**（`nur durch ganz wenige und unwesentliche Änderungen`）。这不是我们已独立校对1786/1787每一行的结论，而是**有名字、版次与原文锚的20世纪初校订者判断**。在正文暂时无法取得时，它提高了以可访问1787副本作**有条件辅助**的合理性，**仍不能把1787本直接认作1786原印或保证AA IV547脚注逐词一致**。
+
+### 2. 1787同年“不同印本”是必须记住的现实版本陷阱
+
+Buek引述学院版编者Alois Höfler在比较Worms Paulus-Museum诸藏本后的说明：
+- 1787“第二版”**另有一个排印极接近的印本**，不同于常见1787本；
+- 双方题页和页眉的装饰图样、字体细节**不完全一致**；
+- 大量抽检显示正文排字、甚至**音节断行**高度吻合；
+- Höfler**无法确定**该异印是未经许可的翻印，还是Hartknoch自己因某种原因另印；不应把编者提出“可能有不正当翻印”的怀疑定性成已经证实的盗版史实。
+
+**取证后果**：如果后续用两份1787扫描作交叉证据，至少记录标题页、出版社/年份、装饰纹样、所见原书页码与数字扫描来源；因为“1787”本身不足以唯一识别具体排印状态。异印发现不证明关键第三律段落存在实质异文，却说明核对时必须区别**版次、印次/异印、电子扫本**。
+
+### 3. 现有扫描尝试与严格标签
+
+- [Google Books 1786扫描入口A](https://books.google.ch/books?id=JbUBCWf9elwC)：可核实1786、158页、BSB原馆藏、2024数字化；PDF下载尝试**403**，页面书目与目录可见、目标原印正文未取得。
+- [Google Books 1786扫描入口B](https://books.google.com/books?id=8_VkAAAAcAAJ)及[Google Play相同ID免费电子书](https://play.google.com/store/books/details/Immanuel_Kant_Metaphysische_Anfangsgr%C3%BCnde_der_Natu?id=8_VkAAAAcAAJ)：这一ID是本轮**新增的另一条1786版数字入口**，但网页下载PDF及plain-text请求均**403**，未取得原页图；**未经馆藏印记对照，不将两Google ID当作两种确定独立的实物印本**。
+- [东京经济大学1786馆藏](https://repository.tku.ac.jp/dspace/handle/11150/1460)：旧可索引文件`00700000.pdf`约17.02MB；此轮未获得可读内页。
+- [Wikimedia/Wellcome 1787扫描 b28738615](https://commons.wikimedia.org/wiki/File:Metaphysische_Anfangsgr%C3%BCnde_der_Naturwissenschaft_(IA_b28738615).pdf)：该网页确实标“1787”，**不是1786**。同时馆藏元数据警告原书多处内沟裁切，所需页若受裁切，不可凭不完整文字做版本校勘。PDF本轮直接打开因体积限制报错。
+- [Warda 1919编目第103–104条](https://users.manchester.edu/facstaff/ssnaragon/kant/helps/Warda1919.html)明确区分1786初版和1787第二版，支持版本判定。
+- **PDF图像验收**：尝试使用网页PDF截图工具对Buek1909 PDF相应前言页，因文件体积（17.1MB）失败；故`BUEK_1909_EDITORIAL_TEXT_EXTRACT_READ`而**不是**`BUEK_PAGE_IMAGE_VISUALLY_CHECKED`。1786初版实物目标页同样绝不升级。
+
+### 4. 本轮对哲学结论的净影响与下游分工
+
+此轮**不改变**AA IV545–549第三律的哲学开放问题：从空间关系/两侧真实动力到反质量比的实际分配和可测等力，是否存在独立、非循环的普遍量值桥梁；1791年致Hellwag回信的先验空间辩护仍是重要正面材料。**真正变化**是取证策略：有可靠编辑史证据说明1787本大体保留1786论证文字，可以作为**待复核的工作见证**，但必须单列1786首次原印目标页为`NOT_VISUALLY_VERIFIED`，并对1787异印风险作具体登记。
+
+**最小可执行后续**：从一个合法可访问1786馆藏取得**AA IV540/545/547/549相应原书页码的标题页+正文页**，保存真实页面与扫描索引，再比对1903学院版和1787已辨版印本。当前作者侧没有隔离的真实审稿人，Issue #73仍`REVIEW_NOT_STARTED`，其阶段一仍仅准AA IV537–551，不得受本节污染。
+
+**状态**：`BUEK_1909_THREE_EDITION_COLLATION_STATEMENT_READ` / `1787_ALTERNATE_IMPRESSION_NOTED_NOT_ATTRIBUTED` / `1786_GOOGLE_ID_8_Vk_ENTRY_NEW` / `EDITION_METADATA_NOT_PAGE_IMAGE` / `1786_TARGET_PAGE_NOT_VISUAL` / `REVIEW_NOT_STARTED` / `PR66_DRAFT` / `NO_CI`。
