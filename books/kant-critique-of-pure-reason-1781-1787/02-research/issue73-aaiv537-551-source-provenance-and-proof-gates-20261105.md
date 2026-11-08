@@ -1663,3 +1663,54 @@ then `Δp_i=m_i Δv_i` gives m_A=m_B (provided Δv_i≠0).
 **状态更新**：`FRIEDMAN_CAMBRIDGE_INTRO_DIRECT_FULL_TEXT_EXTRACT` / `PDF_SCREENSHOTS_503` / `TWO_COMPETING_MASS_MEASUREMENT_RECONSTRUCTIONS` / `CARRIER_INSTITUTIONAL_PUB_ID_2457229_LOCATED_ACCESS_DENIED` / `MASS_MEASUREMENT_NO_SINGLE_MANDATORY_L_DEPENDENCE` / `THIRD_LAW_QUANT_BRIDGE_STILL_OPEN` / `1786_PRIMARY_PRINT_NOT_VISUAL` / `ISSUE73_INDEPENDENT_REVIEW_NOT_STARTED` / `PR66_DRAFT` / `NO_CI`。
 
 **下一次真正有效的行动条件**：获得上述大学记录合法可读的Carrier正文、可核对德文1786初版目标页或真正隔离的Issue #73首轮冻结稿；没有新增材料时不再重复模型推演。二阶段（首轮冻结之后）把Friedman与Carrier两种量度链对照审稿人的完全独立重构。
+
+
+## 补证 2026-11-08｜1791年致Hellwag回信与Messina两阶段构造
+
+**任务及隔离**：`NONBLIND_COORDINATOR_PRIMARY_LETTER_AND_CONTEMPORARY_STRONG_RECONSTRUCTION`。本轮确有相对于上一轮Friedman导论的新增材料：**康德本人1791年对第三律基础的答复**，以及James Messina从支持康德立场出发所作的**两阶段论证重构**。1790/1791书信、1740年代早期文本、Messina论文均**不在**Issue #73独立首轮AA IV537–551许可材料内，绝不提前发送独审人。PR #66维持Draft，PR #62冻结，不启动K127，不运行、触发或创建Actions/CI。
+
+### 一、康德不是在1786年无意识地把空间关系错当物理量：1791年的直接答复
+
+**历史原典定位**：Christoph Friedrich Hellwag于**1790-12-13**来信，见[AA XI236–244 / 编号460](https://www.korpora.org/Kant/briefe/460.html)；康德在**1791-01-03**答复，见[AA XI244–247 / 编号461](https://www.korpora.org/Kant/aa11/)（卷次及日期经AA XI书信索引核对）。Hellwag原信讨论惯性和相等反作用是否需借助遍在真实媒介或物质的特别`vis inertiae`，这不应被当成康德自己提出了“第三种力”。
+- **回复的核心**可由[Rudolf Eisler《康德词典》*Wirkung*条所引德文](https://www.textlog.de/eisler/kant-lexikon/wirkung)及[Messina可读研究手稿](https://philpapers.org/archive/MESSPI-2.pdf)对AA XI246–247的英文引文交叉定位：康德说作用与反作用等量的普遍且充分根据在于**空间的关系本身具有互相性与等同性**；空间不允许仅单方的关系。一物体推动另一物体时，关于两物体空间关系变化的双向描述必是彼此的。他说被推动物体不须**特别另加的积极反作用原因**，如同惯性不需要另加特殊惯性力。
+- **重要修正**：此前只读1786碰撞图时容易把这个论证说成康德“疏忽动力学而混同了空间和力”。1791回信表明：他**有意识地以空间关系的先天结构为第三律一般根据**。他的目标是使数值对称有先验基础，不仅是复述经验碰撞规律。因此，批评应正面检验其先天空间根据的证明力，不能使用弱版的“他没发现二者不同”来稻草人化。
+- **限缩**：康德反对的是为被推动者附加**特别**的第二积极原因，不应据此说他否认物体的**原初排斥、吸引等真实动力学作用**；1786 AA IV547–550仍诉诸双方真实原初动力。回信仍须同书中动态解释合读。
+- **证据等级必须诚实**：本轮AA XI完整回信的Bonner Kant-Korpus网页未能成功直接展开全篇，只确认书信索引、Eisler引文和Messina的长段英译引用；**不能**标为“康德1791全文德文直接逐行校勘”。德文全文、译者选择及异文仍可在合法可访问的原典页或信札印页取得后再核。原文所谓“第二定律”与《自然科学的形而上学初始根据》第三机械法则的编号有**来源/译注上的差异**，不能未经文献核对就错归其他定律。
+
+### 二、Messina的最强辩护：不仅“几何⇒等力”，而是“构造⇒现实服从构造”
+
+**直接阅读材料**：[James Messina, *Space, Pure Intuition, and Laws in the Metaphysical Foundations*，2020年作者存档长篇手稿全文PDF](https://philpapers.org/archive/MESSPI-2.pdf)，主要对读pp.23–27及其注脚；[该项目的2022年剑桥短版书章著录](https://www.cambridge.org/core/books/abs/kants-metaphysical-foundations-of-natural-science/space-pure-intuition-and-laws-in-the-metaphysical-foundations/F6A3B18862046267663E8FD0EC355855)。**本轮实际取得2020作者手稿的PDF解析正文，并非2022年缩写书章全文；PDF逐页截图遭403，故不声称已目视排印页图。** Messina的观点为有力学术竞争解释，不是Issue #73盲审结论。
+
+他将康德第三律最好读成两个相续而不相同的环节：
+
+1. **构造（construction）**：在AA IV545–547通过相对运动线段、两个物体及其物质量，构造反质量比分配的运动份额；在此模型里双方可被表示为等量相反的动量。这展示某种**空间—数学构造的可能性**。
+2. **现实符合（actual conformity）**：必须再说明**为什么现实中相互作用的物质必定遵循这个构造**。Messina给康德的最强解释不是“模型画好，所以实验事实自动如此”，而是**空间关系的普遍、互惠、无偏袒的结构**作为使真实动力学关系符合该构造的根据，加上物体间真实因果交往；康德1791回信正是该解释的第一手辅助证据。
+
+Messina对这种空间解释的理解可接近一种**存在/构成根据**（`ratio essendi`），不应直接翻译成“几何空间实体发出物理力”。它也不是已经由现代理论证实的普遍动力学定量规律。
+
+### 三、支持性研究自己承认的缺口：模型为什么被现实运动选中？
+
+此轮**真正新增且最值得保留的可判定结论**不是又构造一组不等力反例，而是Messina自己在讨论模型和现实运动的过渡时明确指出：
+
+- 在2020手稿pp.24–25，Messina直接表示：为什么有权假设**实际物体的真实运动**会符合前述空间构造，这件事**尚不特别清楚**；康德需要对这个推断提供解释。此为**支持性重构者提出的开放问题**，而非研究者故意敌意简化康德。
+- 其脚注50以扩散定律为对比，解释某些定律的偏离可以凭作用力的**基础性和直接性**排除额外原因；**但在这里，究竟凭什么保证“没有额外引起偏离的原因”，并不明确**。不能把这条自承直接算成“已证明康德错误”，却能让此前U–Z的“质心系形式构造不能直接变成非加速惯性分配”得到**具体的同向学术证据**。
+- **两项独立问题**：（a）空间/因果先验结构是否给出**现实必然符合这套分配模型**的理由；（b）即使模型适用于实验情形，物质量与力强度如何**独立定量校准**。二者不能因Messina强调空间存在根据而悄悄关闭。
+- **Watkins/Messina并非同一证明**：Messina在脚注还提示Watkins的另一套先验类比—因果解释；二者支持康德的强度和论证路线可以比较，但不能被写成同一条经独立证实的推导。
+
+**阶段性裁决**：`KANT_1791_SPATIAL_GROUND_EXPLICIT_SECONDARY_QUOTE_CONFIRMED` + `MESSINA_TWO_STAGE_MODEL_TO_ACTUAL_CONFORMITY` + `SUPPORTER_ACKNOWLEDGES_NO_DEVIATING_CAUSES_BRIDGE_OPEN`。康德的空间论证被**明显强化**为一个有自觉先验基础的哲学构造；然而本项目长期追查的“为何世界中两体运动必取等量反向的质量加权分配”并未因此得到非循环的独立验收。
+
+### 四、早期AA I136–137：慎用的一条更早的概念论材料
+
+另直接核读[AA I136](https://korpora.org/kant/aa01/136.html)—[AA I137](https://korpora.org/kant/aa01/137.html)的德文数字原典：康德批评把不同**条件下**的质量、时间、力的比例命题直接拼接为无条件定律，并把“行动/效应”描述为因果关系从不同参照方向表达。这说明他早期已有**条件转换必须核查**的论证自觉，也与AA IV498“同一施力者的吸引／抵抗远离”呼应。**但1740年代同一原因—效果关系的概念相对性不等于1786两施力者互反作用力的量值相等**；不可拿它当第三律先验证明已存在的证据，也不可假定1740年代与1791年所有术语完全稳定。
+
+### 五、对后续研究与独立审稿的最轻量交接
+
+| 已得到的新材料 | 能证明/支持什么 | 仍欠什么 |
+|---|---|---|
+| 康德1791年致Hellwag答复（AA XI246–247）——目前英译长引与词典德文转引 | 康德**主动选择空间互惠关系**作为相等反作用的充分根据，拒绝“特别追加的惯性/反作用实体原因” | 德文全信逐行校勘；从空间关系到可测量值的独立桥梁 |
+| Messina 2020作者手稿全文，pp.23–27及注50 | 最强的**数学构造+现实符合**两阶段辩护及其开放桥梁 | 为什么实际交互作用必然按所构造的对称分配运行、如何排除偏离原因 |
+| AA I136–137数字原典 | 康德早期明确注意到将有条件比例混为普遍规律的危险 | 不能替代1786第三律的量值证明 |
+
+**下一轮应优先尝试的唯二有价值行动**：（1）取得AA XI246–247回信**德文全页/完整可信译文**，严格核对其中“空间关系”的措辞、`actio est aequalis reactio`的编号与否定“特殊积极反作用力”的范围；（2）待真实隔离的Issue #73第一阶段审稿人**先独立冻结报告后**，再把Messina的“实际运动为何服从构造”交给其第二阶段对照。没有以上实质新材料，不再扩写重复反例，不创建K127，Draft PR #66与第一阶段材料均原样，绝不触发Actions/CI。
+
+**证据等级**：`AA_XI_461_FULL_GERMAN_NOT_DIRECTLY_READ` / `EISLER_LEXICON_QUOTED_GERMAN_PLUS_MESSINA_ENGLISH_EXCERPT` / `MESSINA_2020_AUTHOR_MANUSCRIPT_TEXT_READ_SCREENSHOT_403` / `AA_I136_137_GERMAN_DIGITAL_DIRECTLY_READ` / `1786_FIRST_PRINT_TARGET_PAGES_UNVERIFIED` / `ISSUE73_REVIEW_NOT_STARTED` / `PR66_DRAFT` / `NO_CI`。
