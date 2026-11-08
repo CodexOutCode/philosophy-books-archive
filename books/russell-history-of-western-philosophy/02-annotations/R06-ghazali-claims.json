@@ -30,11 +30,11 @@
       "id": "R06B-C02",
       "focus": "第二种解释：火或对象改变性质，并非只容一种偶因论",
       "russell_locator": "Russell S76 B2/P2/ChX p426",
-      "primary_locator": "S394 author Arabic Tahafut XVII second opponent position and its two maslak, especially Wikisource lines596–610; S80 specialist §7; original S88 translated witness.",
+      "primary_locator": "S394 author Arabic Tahafut XVII second opponent position and its two maslak, especially Wikisource lines596–610; S80 specialist §7; original S88 translated witness. R06-H Ghazali original Arabic discussion XX direct p288–292 S397; Ibn Rushd reply discussion XVII Arabic pp293–300 S396.",
       "russell_summary": "罗素没有展开安萨里对同一神迹可能性的多重回答。",
       "strongest_reading": "宗教神迹和因果必然性存在真实的哲学紧张，不能忽略其神学目标。",
-      "primary_reading": "Second position is determinist efflux from principles into receptively prepared matter, not identical with direct sole fire agency. First maslak denies obligatory emanation, retains divine choosing, and replies to book-turned-boy skeptical objection by stable divinely created knowledge; second maslak accepts fire's usual discriminating action yet allows altered fire/person disposition or accelerated natural transformations. 'Two paths' are responses inside the SECOND opposed position, not 'two positions total'.",
-      "critical_pressure": "The second path is a viable alternative for miracles, not a commitment to exactly one settled modern naturalistic causal theory. Cannot count divine creation of stable knowledge as independent empirical demonstration of its own necessity.",
+      "primary_reading": "Second position is determinist efflux from principles into receptively prepared matter, not identical with direct sole fire agency. First maslak denies obligatory emanation, retains divine choosing, and replies to book-turned-boy skeptical objection by stable divinely created knowledge; second maslak accepts fire's usual discriminating action yet allows altered fire/person disposition or accelerated natural transformations. 'Two paths' are responses inside the SECOND opposed position, not 'two positions total'. R06-H new direct cross-chapter author text in debate XX p288 says 'إما من غير واسطة أو بسبب من الأسباب وكلاهما ممكنان عندنا'; this explicitly treats both miraculous/nonmediated and cause-mediated unusual paths as possible within bodily resurrection argument. Its p292 summarizes creating outcomes without causes or introducing causes outside accustomed pattern. This is not simply SEP's description and not a declaration which is realized.",
+      "critical_pressure": "The second path is a viable alternative for miracles, not a commitment to exactly one settled modern naturalistic causal theory. Cannot count divine creation of stable knowledge as independent empirical demonstration of its own necessity. The author's debate XX context is resurrection, not an abstract universal causal ontology: 'both possible' here does not prove every conceivable event actually happens or define a global single causal metaphysics.",
       "positive_appraisal": "通过对照同一论中的多种回应，避免把反驳者伪装成只会重复教条。",
       "revision_trigger": "按阿拉伯原文核第二回答与现代学者拆分的段落/术语。",
       "source_ids": [
@@ -42,11 +42,13 @@
         "S80",
         "S88",
         "S394",
-        "S395"
+        "S395",
+        "S397",
+        "S396"
       ],
       "status": "provisional",
       "independent_review": false,
-      "last_targeted_review_batch": "R06-G"
+      "last_targeted_review_batch": "R06-H"
     },
     {
       "id": "R06B-C03",

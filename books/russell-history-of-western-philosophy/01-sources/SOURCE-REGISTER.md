@@ -669,3 +669,10 @@ R02原卡 **R02-C05** 已回写新的`historical_pressure`、`logical_pressure`�
 - **S395** [伊本·鲁世德《تهافت التهافت》阿语编页289–292](https://ablibrary.net/book_content/b/8193/289) 真正读取；p289–290先引用安萨里，p290`قلت`后为作者回应，承认原因是否自足/需外因待查；p291火能因其它关系被阻却，强调保有真实自然作用；p292取消原因将破坏定义、证明、科学知识。[Usul并行阿文文本](https://usul.ai/ar/t/tahafud-tahafud/494)含理智知因论段。**网页是现代阿文编辑转排，不是实际书页图**。
 - 旧**S76 Russell BookII PartII ChX**第四次印网络转录p425–427定位“Algazel反独立思辨/Arabic只是传递者”强史学判断，**不伪造Russell对棉花原段的直接错误译引**。新正文[这里](../02-annotations/R06-g-ghazali-averroes-causality-knowledge-primary-arabic.md)，[矩阵](../03-comparisons/R06G-CAUSATION-AND-KNOWLEDGE-DIALOGUE-MATRIX.md)。
 - `al-Shifāʾ al-ʿIbāra` Khudayri1970原文目标p72/74/117本轮仍未取得；Shamela同名PDF实际`al-Safsata/al-Khataba`，非目标卷，Web截图索引0返回NO REFERER，不登记为原典来源。原PR仍Draft、不合并、不运行/启用/触发Actions/CI。
+
+
+## R06-H（2026-11-09）｜因果自然本性、永恒知识及复活的两种路径
+R06原21张候选新增**一张跨未来知识论问题卡R06H-C01→22张provisional/0verified**，旧R06G-C01/R06B-C02/R06-C05定向实证回写。source_cards **395→397**；所有本批原文都是后世数字转录，非中世纪抄本照片或现代原印影页。
+- **S396** Ibn Rushd *Tahafut al-Tahafut*, [阿语在线编页p295](https://ablibrary.net/book_content/b/8193/295?lang=ar)等**pp293–300**(Dar al-Fikr Beirut)，实读p293/294/295/296/297/298/299/300；p301**不通，未读**。作者`قلت` p295把火致燃定为非绝对且以外部本原为条件；p300明示棉花附加性质可抗燃，p296–297讨论未来知识依`طبيعة`及神的先知，必要或多数发生；p294限制公开争论法的根本/有惩戒激烈表述。p298/299多数是`قال أبو حامد`引用，切勿误标为Ibn Rushd立场。
+- **S397** al-Ghazali *Tahafut al-Falasifa*, [阿语编页p288](https://ablibrary.net/book_content/b/8257/288?lang=ar)及p289–292；在XX肉体复活案作者直接允许不经中介或经**非通常原因**两种实现，p289磁石原因的知识边界，p290/291引用哲学家“永恒神意只会循环”的反论，p292提出不同秩序。此论属于复活条件的可能性争辩，不等于作者定案一切原因都不存在。
+[完整研究](../02-annotations/R06-h-causes-divine-knowledge-and-future-contingents.md)｜[因果/未来矩阵](../03-comparisons/R06H-CAUSAL-POWER-PROVIDENCE-FUTURE-MATRIX.md)｜[访问](../05-audit/R06H-ACCESS-LOG.md)。未完成Russell1945/46一印、阿文古抄本/版次校勘、外部独立审稿；Draft PR#41不合并、不Ready、不启用/运行/创建/触发Actions/CI。

@@ -1,0 +1,30 @@
+{
+  "batch": "R06-H",
+  "schema_version": "0.1",
+  "status": "provisional_not_independently_reviewed",
+  "previous_r06_claims": 21,
+  "added_r06_claims": 1,
+  "total_r06_claims": 22,
+  "claims": [
+    {
+      "id": "R06H-C01",
+      "focus": "因果本性、神的永恒知识与未来偶然事件：伊本·鲁世德在火棉花论争里的直接原文和R05未来论题的交叉",
+      "russell_locator": "S76 Russell A History of Western Philosophy BookII PartII ChX (web witness), generic narrative about Algazel/Arabic transmission only; Russell did not directly write the causal examples in this chapter.",
+      "primary_locator": "S396 Ibn Rushd Tahafut al-Tahafut original Arabic online pp295–297,300; S397 Ghazali Tahafut al-Falasifa discussion XX original Arabic pp288–292; S395 prior Ibn Rushd pp289–292; S394 prior Ghazali XVII; S385 prior scholarly Farabi two sea-battle readings as separately bounded comparison.",
+      "strongest_reading": "Ibn Rushd pp295/300 treats real intrinsic efficacy as compatible with antecedent external originating conditions and specific blockers. His p296–297 explains human ignorance of future event as ignorance of its determining nature and distinguishes divine prior knowledge from dependent knowledge; contingents can happen necessarily or for the most part (الأكثر). Ghazali p288/292 on resurrection expressly tolerates either nonmediated divine effect or different-than-familiar causes, but denies familiar regularity proves impossibility of new arrangements.",
+      "critical_pressure": "Ibn Rushd's reply to Ghazali's possible divine-changing knowledge is not automatically a logical proof that human foreknowledge of contingents is always secured; 'nature' may be known only via assumed causes. Ghazali's resurrection argument does not entail global causal skepticism. Modern analogies with Aristotle/Abelard/Al-Farabi/Avicenna are thematic not proven direct transmission. Ibn Rushd p294 restrictive political theology prevents reduction to free-thinking hero, but is a separate normative claim; no Arabic critical print collation, p301 not read.",
+      "positive_appraisal": "A real argument-level bridge between R05 future contingent truth, R06 Arabic modal logic, and R06 causality/knowledge; avoids same-story boilerplate and records both authors' serious rational claims and vulnerabilities.",
+      "revision_trigger": "If accessible examine Ibn Rushd p301–304 and critical edition of pp295–300; contextualize his p294 law/interpretation with Fasl al-Maqal and historical scholarly debate; independently analyze the relationship between prophecy and modal possibility before promoting beyond provisional.",
+      "source_ids": [
+        "S76",
+        "S385",
+        "S394",
+        "S395",
+        "S396",
+        "S397"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    }
+  ]
+}

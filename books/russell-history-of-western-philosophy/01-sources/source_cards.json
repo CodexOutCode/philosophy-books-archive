@@ -3542,6 +3542,24 @@
       "read_scope": "2026-11-09 R06-G directly read Ibn Rushd Tahafut al-Tahafut first natural-science issue responding to al-Ghazali discussion17, Dar al-Fikr Beirut online Arabic transcribed pp289–292 (page 289 quote, p290 'قلت' original reply, p291 specific natures and fire-blocking causal relations, p292 knowledge/definition/proof consequences and external assistance). Also crosscheck usul.ai/ar/t/tahafud-tahafud/494 for standalone paragraph on cognition by causes; no image-scanned original print or critical manuscript apparatus.",
       "supports": "Direct Arabic philosophical counterargument: distinguishing sensory causal powers from question of causal self-sufficiency, explicit inhibitory intermediates to fire, grounding knowledge/definition/demonstration in causes, not a simple unconditional fire always burns claim.",
       "does_not_support": "That every cause suffices without conditions, historical proof of any specific fire miracle, complete all of Ibn Rushd's book read, or independent scholarly verdict on the debate."
+    },
+    {
+      "id": "S396",
+      "type": "Ibn_Rushd_Tahafut_al_Tahafut_Arabic_direct_continuation_causes_foreknowledge_and_miracles",
+      "url": "https://ablibrary.net/book_content/b/8193/295?lang=ar",
+      "access": "DIRECT_ORIGINAL_AUTHOR_ARABIC_ONLINE_EDITED_TRANSCRIPTION_PAGES_293_300_PARTIALLY_ACCESSIBLE_NO_PRINT_SCAN_NO_PAGE301",
+      "read_scope": "2026-11-09 R06-H directly read and compared Ibn Rushd Tahafut al-Tahafut Arabic Dar al-Fikr Beirut paginated online original p293 (conditional cosmogony, author 'qult' following Abu Hamid), p294 (distinguishes separate intellect/causes and explicitly restrictive position on public argument about law's foundations), p295 (author 'qult' asserts fire's efficacy not absolute: external originating principle is a condition of fire's existence and burning; subsequent Abu Hamid reply), p296–297 (author causal nature and future knowledge/prophecy: may be necessary or more often, not always), p298–299 (mostly quoting Ghazali's extended argument on miracles, transformation and impossible cases), p300 (author 'qult' explicitly accepts fire may not burn if cotton has additional protective condition yet retains matter/form as conditions). Some pages sporadically return HTTP403 on open but text read through search snapshot; p301 could NOT be opened, so scope is 293–300 ONLY, page-specific discussion. Editor's web text not a verified critical Arabic print or medieval MS.",
+      "supports": "Primary-author responses on external originating conditions, disposition, foreknowledge and apparent necessity, public sacred discourse limits, and a second explicit blocker-concession p300. Crucial speaker distinction quotations of Ghazali vs Ibn Rushd own qult.",
+      "does_not_support": "Full pp293–301 visually collated, p301 read, original autograph, an unconditional acceptance of miracle as historical event, blanket freedom of philosophical public speech, a formal modern semantics of divine knowledge."
+    },
+    {
+      "id": "S397",
+      "type": "Al_Ghazali_Tahafut_al_Falasifa_Twentieth_Discussion_direct_vs_mediated_Arabic_reanimation",
+      "url": "https://ablibrary.net/book_content/b/8257/288?lang=ar",
+      "access": "DIRECT_AUTHOR_ARABIC_ONLINE_PAGINATED_DISCUSSION_XX_PRINT_LABEL_PP288_292_NOT_PAGE_PHOTO",
+      "read_scope": "2026-11-09 R06-H directly read al-Ghazali Tahafut al-Falasifa debate XX resurrection section, Tehran Shams Tabrizi web-edited Arabic printed p288 explicitly says becoming a human again may be achieved directly without intermediary or by causes and both are possible, and that causes need not be the customary ones; p289 magnet attracting iron and unknown causes, intellect's lack of exhaustive empirical inventory; p290–291 opponent argues eternal divine will enforces same recurrence, countered by al-Ghazali from creation-of-world line; p292 rebirth with new order, and summary either producing effects without causes or introducing different unusual causes. In p288 editor footnote explicitly distinguishes the two approaches. Scholarly book-specific scope; not a scanned critical edition, alternate Arabic variants not collated.",
+      "supports": "Firsthand cross-discussion reappearance of direct/non-mediated vs mediated/unusual cause alternatives in Ghazali's own words; his opposition to an inference that all actual causes have been observed, and his conditional divine-will rebuttal.",
+      "does_not_support": "That al-Ghazali fixes a single metaphysics of all events in this passage, actually demonstrates physical resurrection, physical original page photos, or an argument that every cause is only imaginary."
     }
   ]
 }

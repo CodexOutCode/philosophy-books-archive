@@ -1,4 +1,4 @@
-# 唯一状态表（2026-11-09；R06-G双原阿文论辩）
+# 唯一状态表（2026-11-09；R06-H因果/未来知识）
 
 状态词：`planned` / `in-progress` / `blocked` / `review` / `merged`。这里的“已备稿”不是“已远端提交”。
 
@@ -10,7 +10,7 @@
 | R03 | P0 | R03-B：对R03-C03作物自身致因的条件式分析；Russell1912原著已证是长期异议；Kant A19/B33、Bxxvi/B307与Oberst2015全文、Allison1978摘要对读 | `in-progress`（10张全provisional/0 verified；来源342；R03-C03已回写；S340和S341实读、S342仅摘要，A/B原印与Russell1945实体仍blocked） | 下轮优先R07真实第三位早期书评全文或R03另一新卡；若需重开R03-C03仅在取得Allison1978完整论证、A/B原印校记、Russell1945/46实页之后；Draft未合并/禁CI |
 | R04 | P0 | R04-F：原R04-C06引文真实来源链，Russell p763–764→WzM§943（1906扩编）→Ludovici1913英译→Nietzsche1885 Nachlass35[76]；后一引独立JGB1886§232；Zittel2021原论 | `in-progress`（8卡全部provisional/0verified；来源373→377） | C06停止同义重复；除非取得1885笔记亲笔、1901/1906初印、Russell1945初印或独审，否则转R05逻辑史/R06伊斯兰哲学原著；PR Draft、禁CI |
 | R05 | P1 | R05-E：Abelard《Dialectica》未来命题、神预知下的模态附着（原拉丁实读）；Buridan I.10 可见拉丁引文与Miquelanti现代时态语义比较（全文专家论文实读） | `in-progress`（A8+B6+C8+D1+E2＝**25张provisional/0verified**；来源定位382→384） | R05-F原完整Buridan van der Lecq1983 QSPH I.10仍未取得合法正文，已按交接转R06-D；待新权限再回测。Russell1945/46/古稿与独审仍blocked。Draft/禁CI |
-| R06 | P1 | R06-G：合法定位1970《治愈之书·逻辑·解释篇》目标页仍受限；依HANDOFF转《تهافت الفلاسفة》XVII安萨里阿文与《تهافت التهافت》伊本·鲁世德pp289–292阿文实读，对照因果认识论/火受阻/神的创造、定向回写R06B两卡与R06-C05 | `in-progress`（A8+B3+C7+D2+G1=**21张provisional/0verified**；来源393→395） | R06-H延伸读Ibn Rushd原阿文pp293–301及Ghazali《矛盾》XX论因果两可能的作者正文；只在可合法取到特定卷1970《解释篇》p72/p74/p117时重开旧文本核证；原PR Draft/禁CI |
+| R06 | P1 | R06-H：伊本·鲁世德《تهافت التهافت》原阿文pp293–300（不含不可读p301），火的因果能力有外源条件、棉花抗燃阻碍、未来事件`طبيعة`与神预知；安萨里《تهافت الفلاسفة》XX阿文pp288–292在复活语境直接承认神无中介/异样原因两种可能；实读作者宗教公共讨论限度p294 | `in-progress`（A8+B3+C7+D2+G1+H1=**22张provisional/0verified**；来源395→397；新增1跨问题卡、实质回写三旧卡） | R06-I优先合法直接读Ibn Rushd p301–304因果收束，若受阻改研究其《فصل المقال》阿文原典，解释法学阐释与公众/哲人界限；Draft/禁CI |
 | R07 | P1 | R07-H：从孔德《实证政治体系》1852卷II后世选编中直接读作者原语、成功图核选本编辑p51–54/58–59，和密尔1865直接对读精神/世俗权力、普遍教育及科研自由；原R07G-C03/R07D-C03已修 | `in-progress`（总来源356→357；R07仍29卡全provisional/0verified；不把教士精神权力误读为亲任政府，同时保留教育/舆论控制的风险；Comte某具体科研禁令仍待原印出处） | R07此题有闭环，下一批优先切换R04尼采或R05逻辑谱系一手争论；只在取得Comte科研禁令原段或Russell1946 UK初印/独立专家审读后重开此题；Draft、禁Actions/CI |
 | T01 | P1 | OCR、文本版本/页标双向索引和引用管理 | `planned` | 有权使用的底本文件、单次抽样人工验证 |
 | T02 | P2 | 章际论证网与可编辑源图 | `planned` | 累积 ≥3 个审定 dossier，非凭假设生成因果边 |
