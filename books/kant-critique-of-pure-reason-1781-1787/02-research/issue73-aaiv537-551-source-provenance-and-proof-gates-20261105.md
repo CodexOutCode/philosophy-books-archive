@@ -1856,3 +1856,55 @@ Buek引述学院版编者Alois Höfler在比较Worms Paulus-Museum诸藏本后�
 **本轮净进展**：新文献不是替康德“判赢/判输”，而是针对已冻结的哲学争点提供更精确的方法学验收尺度，并排除了一个可能让初版校勘出错的低质1787扫描见证。**停止条件仍生效**：没有真正新原典内页、Carrier全文或独立首轮冻结审稿时，不再机械追加更多无差异反模型或字母章节。
 
 **标签**：`HOEFLER_1904_GERMAN_P84_89_TEXT_READ_NOT_IMAGE` / `HOEFLER_1900_BOOK_METADATA_ONLY` / `CAUSAL_RECIPROCITY_NOT_NUMERICAL_LAW` / `EMPIRICAL_CALIBRATION_DISTINGUISHED_FROM_PROOF` / `1787_WELLCOME_GUTTER_CROP_METADATA_VERIFIED` / `1786_TARGET_PAGE_NOT_VISUAL` / `ISSUE73_INDEPENDENT_REVIEW_PENDING` / `PR66_DRAFT` / `NO_CI`。
+
+
+---
+
+## 方法论补证 2026-11-08｜Höfler 1900后记原文pp.139–141：物理循环、独立证明与历史归因（非盲协调侧）
+
+**轨道**：`NONBLIND_COORDINATOR_SOURCE_READ / FIRST_STAGE_REVIEW_PROHIBITED`。本轮读取的是 **Alois Höfler 1900年后记**，而非1904论文；没有声称取得1786首版目标页、没有发起真人独立盲审、没有将新的二手方法论观点归给康德本人。不改PR #62冻结材料，不改Issue #73第一阶段题面，不启动K127，不运行/创建/启用/触发Actions/CI；PR #66仍为Draft。
+
+### V1. 文献身份：1900年后记现在不仅是书目和目录
+
+- 具体著作：Alois Höfler, *Studien zur gegenwärtigen Philosophie der Mechanik*, in: Immanuel Kant, *Metaphysische Anfangsgründe der Naturwissenschaft*, neu herausgegeben mit Nachwort (Leipzig: C. E. M. Pfeffer, 1900), 后记 **印刷第139–141页**，章节题目为 `Über logische Zirkel in der Physik und was aus ihnen für die Metaphysik folgt`。
+- 新取得**可读取全本PDF之解析正文**：BCU Iași / Central University Library, [1900数字本](https://dspace.bcu-iasi.ro/bitstream/handle/123456789/60055/BCUIASI_SMI_1955-1511_1900.pdf?sequence=)。已定向读取印刷p139–141（网页PDF解析流相关位置约L18736–19111），不再只依赖Google Books目录标题或1904论文脚注。可交叉书目：[TU Darmstadt / Hertz 书目](https://hertz.ulb.tu-darmstadt.de/223/)。
+- **图像验收边界**：本轮对该PDF的页面截图请求返回403，独立下载亦失败。故等级为 `HOEFLER_1900_PRINTED_P139_141_PDF_TEXT_DIRECT_READ / PDF_FACSIMILE_PAGE_VISUAL_NOT_CHECKED`。纸面页码由解析文字中的页眉“139”“140”“141”确定，扫描识字有个别拼写与行序错乱，不能宣称版式逐词校勘或真正目视过1900原页。正文论证脉络和例证已经可辨。
+- **纠正先前缺口**：此前记录称1900后记“仅书目/目录、未读对应正文”，如今应更新为**pp139–141可提取正文已读、页图未目视**。1904 *Zur gegenwärtigen Naturphilosophie* pp84–89仍是**另一篇后出原文**，不互相混引。1904脚注中“以后详论”不能推断1900后记没有短论，也不能说明两篇所有论断完全相同。
+
+### V2. 1900后记的论证按原文顺序重新建模
+
+**(i) p139末—p140首：惯性框架与陀螺罗盘的自我凭据风险。** Höfler先批评：若把可供制定力学法则的“非旋转参照物”**正是凭借尚待确立的力学/陀螺测量准则来认定**，会出现理论及其测试框架彼此赋权。他接着问能否从关于桌面、地球与恒星天幕的日常相对运动经验建构一个不含此前提的“直线式”证明；并**没有宣布已证明存在这样的证明**。这个案例直接表明：`REFERENCE_FRAME_SELECTION`与`LAW_TEST_USING_SELECTED_FRAME`不可被误作互不依赖。
+
+**(ii) p140脚注：牛顿月球计算。** Höfler主张，若用地心作为引力作用的有效中心去支持平方反比定律，可能已经在该中心选取中预设了所欲证明的距离定律；但他随即指出可从开普勒行星运动入手，绕过月球计算的那一路历史圈套。此为**Höfler 1900对Newton史的解释**，本轮没有独立逐段回查《原理》与Newton手稿；不能升级成Newton本人在数学上被证实犯循环的结论，也不是康德1786第三力学法则的直接反证。
+
+**(iii) p140–141：可接受的物理知识与严格推导之间的差别。** 后记强调，即使某条历史发现路径含循环，定律仍可能真实；数学证明对逻辑循环更不宽容，而物理模型涉及超出单纯表象的现实，其命题在方法论上容许概率和迭代校验。**注意：这是一个关于证明/发现/证据形式的区分，不能直接用作“由循环可证明先天必然”。**
+
+**(iv) p141：托里拆利—Mariotte案例给出“如何拆环”的明确操作。** Höfler说明：用气体定律解释托里拆利实验，又用测得的水银柱高度定量核实气体定律，会产生方法上的互依。他同时**提出两条化解方式**：将最初的**定性**描述与后来**定量**刻画分开；或者暂时只把水银柱重量当作外部气压的**测量量**，暂不附带“整根空气柱重量与它相等”的更强理论解释。这比笼统说“科学允许循环”更精确：弱定义、可观察记录和强机制解释应分层进入证明链。
+
+**(v) p141自我限定，尤其重要。** Höfler写道他**绝不主张物理领域有或必须有一个真正不可解消的逻辑循环**；只是认为实践中的物理学，对无环表述的强调通常小于数学，并引Volkmann关于归纳—演绎交互、每次循环增加精确性与更正的意见。故若把1900 Höfler概括为“认定循环不可避免，所有物理定律无须独立证明”，即与文本正相反。
+
+### V3. 对康德AA IV540 / IV545–547的真实增量：三层验收而非机械套用
+
+| 目标层次 | Höfler1900实际提供的比较标准 | 可允许推论与限制 |
+|---|---|---|
+| `C1_CALIBRATION`：质量/重量/运动效果的测量互依 | p141的定性先行、仪器与中介量的有限校准；理论与实验可以交替精化 | **可以**支持一个物理测量系统的实践可用性；**不能**单凭可用性证明Kant的先天量值定律 |
+| `C2_FRAME`：相对运动的参照系选择 | pp139–141警惕用尚待建立的力学定律再担保惯性框架；局部“瞬时质心系”仍只是一种代数分配 | 从`m_A(v_A-V)=-m_B(v_B-V)`不能直接推出`V'=0`；**仍需独立说明框架的物理/超验资格** |
+| `C3_NECESSITY`：作用反作用的普遍量值等同 | p140–141区分成功经验验证、发现历史、无循环证明与认识论必然性 | 康德第三类比的`communitas/commercium`可能支持双向因果与共同经验对象性，但**是否推出各时刻可测等强**仍须额外可核的前提 |
+| `C4_SOURCE`：作者归责与历史谱系 | 1900年与1904年独立文本都曾论及循环；1900篇现在有可读具体正文 | 不把Höfler的后世科学认识论直接倒灌为1786康德自己对第三定律的承认 |
+
+**可复核的最小独立性判据**：
+
+- `T`：先确定可观察/可复算数据及测量映射，不以待证定律偷偷固定参数；
+- `H`：解释采用某一质量或惯性框架的独立性来源，若仅为约定则显式记为假设；
+- `L`：若要求形式上的康德式先天证明，须从未隐含`L`的前提推出等量规律；如果只能迭代实证确证，严格登记为`EMPIRICAL_CO_CALIBRATION`而不是`INDEPENDENT_APRIORI_DEDUCTION`。
+
+这既允许提出最强的**正面**康德式辩护（空间形式、真实相互作用、质量/参照系共同建构不必毫无价值），也保留最强的**负面**问题（这些构成性前提是否包含达到`equal measurable reaction`的实际数量桥梁）。反模型不能把`H`去掉后再称自己已击败包含`H`的最强康德论证；相反，辩护也不能把`H`作为结论的换名预设。
+
+### V4. 1786初版实际访问状态与停止规则
+
+- 本轮另确认Google Books两条1786年馆藏检索路径：[BSB/班贝格所藏1786记录](https://books.google.ch/books?id=JbUBCWf9elwC)；[另一1786数字本](https://books.google.ch/books?id=MnmcfItBLeMC)。书目列出版年及篇幅，但PDF直接下载响应403或验证码；正文目标页（AA IV540/545/547/549所对应的**1786原页**）**没有被截图检查**。不能因为1786书目“Full view”或目录列页106/108而声称内页验收通过。
+- 1787年Wellcome图像被报告有书脊内沟裁切风险；即便可作替代异印，也不可以替代1786首次原印和其中的图及脚注。
+- 本轮可确认完成的是`HOEFLER_1900_ARGUMENT_TEXT_READ`、`1900_1904_BIBLIOGRAPHICAL_DISAMBIGUATION`、`QUALITATIVE_QUANTITATIVE_DECOUPLING_TEST`；未完成`1786_FIRST_PRINT_TARGET_PAGES_VISUAL`、`HOEFLER_1900_FACSIMILE_VISUAL`、`ISSUE73_INDEPENDENT_PHASE1_FROZEN`。
+- **节制停止**：未取得新可读原始目标图或合规的真人独立审稿结果，不继续机械追加无差异的K编号/反例清单。下一步优先：合法可访问的1786原书内页影像；其次是与作者材料隔离的第一阶段独立报告。PR #66仍Draft，K127继续暂停，绝不启动CI。
+
+**证据标签**：`HOEFLER_1900_P139_141_PDF_TEXT_READ` / `HOEFLER_1900_IMAGE_403_NOT_VISUAL` / `HOEFLER_1904_SEPARATE_SOURCE` / `NEWTON_MOON_HISTORICAL_CLAIM_NOT_PRIMARY_REVALIDATED` / `TORRICELLI_MARIOTTE_QUAL_QUANT_DISTINCTION` / `1786_BSB_2024_CATALOG_ONLY` / `FIRST_EDITION_PAGE_STILL_BLOCKED` / `BLIND_REVIEW_UNSTARTED` / `PR66_DRAFT` / `NO_CI`.
