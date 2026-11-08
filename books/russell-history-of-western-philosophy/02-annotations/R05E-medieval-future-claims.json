@@ -1,0 +1,45 @@
+{
+  "batch": "R05-E",
+  "schema_version": "0.1",
+  "status": "provisional_not_independently_reviewed",
+  "scope": "Two genuinely distinct primary-text-driven continuations after R05D sea-battle survey",
+  "claims": [
+    {
+      "id": "R05E-C01",
+      "focus": "Abelard未来命题真值/认知确定性与神预知模态附着的独立拉丁分析",
+      "russell_locator": "S11/S58/S59 Book I ChXXII; comparative historical quantifier not Russell's direct quotation of Abelard",
+      "primary_text_locator": "S383 Abelard Dialectica Latin de Rijk1970 digital transcription pages /211/–/214/ and De fato and De solutione; Russell S58/S59; SEP S381 as comparison",
+      "strongest_reading": "Future contingent event indeterminate does not make neither contradictory true/false; certum differs determinatum; possible-to-do-otherwise vs possible-whole-contradiction-to-fixed-infallible-foreknowledge are different readings of a modal qualification.",
+      "logical_pressure": "Abelard's divine foreknowledge coherence depends on covarying alternate foreknowledge. No physical de Rijk printed image, Latin manuscript, full secondary dispute; modern □/◇ paraphrase not author notation.",
+      "positive_appraisal": "A concrete medieval argument technique qualifies Russell's universal two-thousand-year stagnation rhetoric while not eliminating the later symbolic revolution.",
+      "source_ids": [
+        "S58",
+        "S59",
+        "S378",
+        "S381",
+        "S383"
+      ],
+      "status": "provisional",
+      "independent_review": false,
+      "last_targeted_review_batch": "R05-E"
+    },
+    {
+      "id": "R05E-C02",
+      "focus": "Buridan I.10真实拉丁引文中的未来判真与Miquelanti的时态指称扩展解释",
+      "russell_locator": "S58/S59 Russell ChXXII broad historic claim, not alleged direct Buridan citation",
+      "primary_text_locator": "S384 Miquelanti dois pontos 18(1) printed pp168–176 full scholarly text, limited direct quoted Latin Buridan Questiones longe Perihermeneias I.10 van der Lecq1983 p45–49/56 only; S381 SEP",
+      "strongest_reading": "Quoted Buridan on ego legam cras and non-determinacy explicitly separates truth conditions and necessity; modern scholar explains ampliatio/suppositio and utterance versus evaluation contexts.",
+      "logical_pressure": "The full Buridan I.10 original Latin has not been read; the context distinction draws modern MacFarlane2003 analogy and cannot be retroactively attributed as his formal model. PDF screenshot attempt timeout, not page photograph.",
+      "positive_appraisal": "Distinct technical contribution to history of logic that weakens a universal stagnation claim without pretending modern temporal semantics or comprehensive textual collation.",
+      "source_ids": [
+        "S58",
+        "S59",
+        "S381",
+        "S384"
+      ],
+      "status": "provisional",
+      "independent_review": false,
+      "last_targeted_review_batch": "R05-E"
+    }
+  ]
+}

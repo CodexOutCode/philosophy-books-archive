@@ -632,3 +632,10 @@ R02原卡 **R02-C05** 已回写新的`historical_pressure`、`logical_pressure`�
 - **Russell旧S11/S58/S59**网络重排pp195–202实际读：他高评亚氏首次逻辑革新，批学校三段论僵化及2000年停滞，但没有在ChXXII具体翻译海战；本轮检验广义量词而不是纠正不存在的引文。Web PDF screenshot index0仅见现代目录，Russell1945首印没核。
 
 [研究正文](../02-annotations/R05-d-future-contingents-necessity-and-medieval-reception.md)｜[矩阵](../03-comparisons/R05D-FUTURE-CONTINGENTS-MODAL-MATRIX.md)。仍待Russell首印、古希腊/拉丁原始手稿、Abelard/Buridan原篇、Carter全文、独立同行研究审核。未运行/创建/启用/触发Actions/CI。
+
+
+## R05-E｜2026-11-08 Abelard真值与预知模态、Buridan时态语义一手升级
+新增S383–S384，来源定位卡**382→384**。R05此前23张候选，这批新增两个真正有独立论证内容的R05E-C01/02，**总25张provisional/0verified**；未声称外部专家独立审核，也不冒称1945/46 Russell原印、经院古稿校勘。旧R05-D原件与结论保留。
+- **S383** Peter Abelard，*Dialectica*，L.M.de Rijk1970编辑拉丁的[Logic Museum在线转录](https://www.logicmuseum.com/wiki/Authors/Abelard/dialectica/Pars_2/5)，本轮实际直接阅读 *De propositionibus de praeterito et de futuro* 至 *De fato seu providentia divina* 和 *De solutione suprapositae argumentationis*；[另站PDF](https://web.documentacatholicaomnia.eu/03d/1079-1142%2C_Abaelardus%2C_Dialectica%2C_LT.pdf)显示编辑来源/纸面/211/–/214/但仅文字层，screenshot请求502，未见印页照片。主要证据：`eventus indeterminatus`→`indeterminate verae vel falsae`，`certum`≠`determinatum`，神预知异议中`possibile`修饰域不同、`alterutra`（任一）不等于已指定一方。只有Abelard这一个古代作者，不把两个网站登记成两名。
+- **S384** Roberta Magalhães Miquelanti，“Buridan on Future Contingents”，*dois pontos*18(1)，[学术期刊完整PDF](https://revistas.ufpr.br/doispontos/article/download/71998/51858/386315)，**文件印页168–176写2021，部分数字书目写2023**，本轮论文正文 I–IV全文文字层实读；其中确实引 Buridan `Quaestiones longe super librum Perihermeneias` I.10 拉丁（脚注3/4/9/13，所据van der Lecq1983版p45–49/56），**仅原作者选段引语，非原完整篇独立直读**。论文介绍`suppositio`/`ampliatio`、未来时态指称与言说/评价语境；MacFarlane2003是论文现代类比，不宣称Buridan已提出整套现代形式模型。web PDF screenshot page7超时，未完成页图核验。
+- 研究全文：[R05-E](../02-annotations/R05-e-abelard-foreknowledge-buridan-temporal-semantics.md)，[跨层矩阵](../03-comparisons/R05E-TRUTH-FOREKNOWLEDGE-TEMPORAL-MATRIX.md)，[结构化候选卡](../02-annotations/R05E-medieval-future-claims.json)。保持原PR #41 Draft；不运行/创建/触发/启用Actions/CI，不合并。

@@ -3423,6 +3423,24 @@
       "read_scope": "2026-11-08 R05-D inspected Oxford publication abstract for Jason W. Carter in Oxford Studies in Ancient Philosophy LXIII (Winter2022 volume, OUP 2024 online chapter), pp49–88. Alternative hypothesis: certain future-contingent statements express necessity and both contradictory statements false; OUP redirect prevented reading body.",
       "supports": "One contemporary alternative reading to dogmatic Aristotle-denied-bivalence gloss.",
       "does_not_support": "Detailed argument from full publication or that alternative is established consensus."
+    },
+    {
+      "id": "S383",
+      "type": "Peter_Abelard_Dialectica_Latin_de_Rijk1970_digital_transcription",
+      "url": "https://www.logicmuseum.com/wiki/Authors/Abelard/dialectica/Pars_2/5",
+      "access": "DIRECT_AUTHOR_LATIN_TRANSCRIPTION_DE_RIJK1970_EDITORIAL_TEXT_PAGES211_TO_FOLLOWING_FUTURE_CONTINGENT_PROVIDENCE_ARGUMENT_READ_NOT_PRINT_PHOTOS",
+      "read_scope": "2026-11-08 R05-E: read Abelard Dialectica in Latin, chapter De propositionibus de praeterito et de futuro and subsequent De fato seu providentia divina plus solution of sea-battle argument (digital transcript). Cross-checked editor attribution L.M.de Rijk 1970 and pages /211/–/214/ in https://web.documentacatholicaomnia.eu/03d/1079-1142%2C_Abaelardus%2C_Dialectica%2C_LT.pdf text layer. Read distinctions between indeterminate event and indeterminately true/falsity; certum distinct from determinatum; true/false contradictory opposition remains; de dicto/de re-like alternative logical attachment of possibile in God's foreknowledge argument. Web PDF screenshot index0 failed 502; do not claim printed page visuals.",
+      "supports": "Direct author Latin source for a genuine independent medieval logical analysis of future truth, cognitive certainty and modal scope; supports R05E-C01.",
+      "does_not_support": "1970 physical edition page image, manuscript variants, absolute unanimity about Abelard or independent review; no reproduced copyright-critical-edition full text."
+    },
+    {
+      "id": "S384",
+      "type": "Roberta_Magalhaes_Miquelanti_Buridan_on_Future_Contingents_open_journal_full_text",
+      "url": "https://revistas.ufpr.br/doispontos/article/download/71998/51858/386315",
+      "access": "FULL_SCHOLARLY_ARTICLE_PDF_TEXT_READ_PRINTED_2021_PAGES168_TO176_INCLUDED_LATIN_QSPH_I10_QUOTATIONS_PAGE45_49_BUT_NOT_COMPLETE_BURIDAN_ORIGINAL",
+      "read_scope": "2026-11-08 R05-E: directly read Miquelanti, 'Buridan on Future Contingents', dois pontos vol18(1), article print imprint May2021 pp168–176 (some bibliographic metadata assigns digital year2023). Sections I–IV as text, including footnotes #2–5,#9,#13 which quote Latin from Buridan's 1983 van der Lecq edition of Questiones longe Perihermeneias I.10 pp45–49,56. Miquelanti interprets suppositio/ampliatio and distinct utterance/evaluation contexts, and explicitly frames MacFarlane2003 context distinction as a modern explanatory parallel. Journal PDF screenshot for page175 attempted but timed out; no visual-print verification. Buridan entire I.10 NOT read first-hand.",
+      "supports": "Second researcher full argument and bounded direct Latin quotations proving genuine medieval reasoning about future-term supposition and determinate true/false; supports R05E-C02 with source-tier distinction.",
+      "does_not_support": "Entire original critical edition, proof that Buridan himself used modern MacFarlane formal apparatus, ancient manuscript, no independent external expert review."
     }
   ]
 }
