@@ -1813,3 +1813,46 @@ Buek引述学院版编者Alois Höfler在比较Worms Paulus-Museum诸藏本后�
 **最小可执行后续**：从一个合法可访问1786馆藏取得**AA IV540/545/547/549相应原书页码的标题页+正文页**，保存真实页面与扫描索引，再比对1903学院版和1787已辨版印本。当前作者侧没有隔离的真实审稿人，Issue #73仍`REVIEW_NOT_STARTED`，其阶段一仍仅准AA IV537–551，不得受本节污染。
 
 **状态**：`BUEK_1909_THREE_EDITION_COLLATION_STATEMENT_READ` / `1787_ALTERNATE_IMPRESSION_NOTED_NOT_ATTRIBUTED` / `1786_GOOGLE_ID_8_Vk_ENTRY_NEW` / `EDITION_METADATA_NOT_PAGE_IMAGE` / `1786_TARGET_PAGE_NOT_VISUAL` / `REVIEW_NOT_STARTED` / `PR66_DRAFT` / `NO_CI`。
+
+
+## 方法论补证 2026-11-08｜Höfler 1904：关系/因果概念与量值规则，以及物理校准循环的有限正当性
+
+**身份与隔离**：`NONBLIND_COORDINATOR_HISTORY_OF_PHYSICS_METHOD`，在已确认暂时拿不到1786首版目标内页、Issue #73首轮无人接手后，限定新增为**一条已读取的早期科学方法论文献与一项可核查的扫描质量风险**。本节是与康德问题相联系的**1904年历史评论**，**不是康德本人1786/1791年的主张，不是Höfler专门对康德第三律的一项论证，也不是独立盲审**；绝不送Issue #73第一阶段审稿人。无新PR/Issue，不改原隔离任务包、PR #62或Draft PR #66，不启动K127、不运行/创建/启用/触发GitHub Actions/CI。
+
+### 1. 新读取材料的身份：Höfler 1904不能与Höfler 1900的另一部书合并
+
+- **本轮原文**：Alois Höfler, *Zur gegenwärtigen Naturphilosophie* (1904), 特别是印刷pp.84–85、87–89；[德国文原著可索引PDF](https://libarch.nmu.org.ua/bitstream/handle/GenofondUA/27655/fb05ef27327daf317bac8d650404b2d2.pdf?isAllowed=y&sequence=1)。直接读取 PDF **文本解析**，其中pp.84–85是`Kausalbegriff`与具体相互作用的界限，pp.87–89是科学概念、关系与循环校准。**本轮PDF截图功能返回站点HTML而非目标页影像，不能登记`1904_PAGES_VISUALLY_CHECKED`**。
+- **另一本不同著作**：Höfler 1900 *Studien zur gegenwärtigen Philosophie der Mechanik* 是康德《自然科学的形而上学初始根据》再版本的**后记**；[达姆施塔特大学Hertz书目](https://hertz.ulb.tu-darmstadt.de/223/)与[Google Books 1900书目/目录](https://books.google.com/books?id=7aXRAAAAMAAJ)给出出版信息，且目录中有“Über logische Zirkel in der Physik ...”标题。**这次并未读到1900后记该标题对应的完整正文，不将1904论文引文归到1900后记，也不以书目标题假装已读正文**。
+- 1904论文自己的脚注36提到日后准备进行专门的“物理学中的逻辑循环”研究，这同样不能证明1900已出版的后记恰是该未来计划的完整稿件。
+
+### 2. 两种不同的独立性，Höfler的论证为我们提供“非循环”要求的细分
+
+**A. 因果概念的量值欠定（1904，pp.84–85）**。Höfler明确区分非常一般的因果概念与有经验内容的**具体物理定律**：他举远距作用是否可能为例，认为单从因果概念不能演绎物理机制的具体准许/禁止；在脚注30还提醒“原因的效果既不必须与原因相等，甚至不要求相似”，不能将`Causa aequat effectum`当作无条件真理。
+
+**与Kant研究相接，但非历史归责**：这说明对于“双方有真实因果交往”与“两个可测作用量相等”，理论上确有可区分的证明任务。然而Höfler的观点属于**1904年的独立方法论论断**，不能反投为康德自己承认第三律不可能先验，也不能以“因果概念空泛”排除康德可能调用的**空间先验+物质原初力**更强前提。
+
+**B. 物理学可接受某些校准相互依赖（1904，pp.87–89）**。Höfler特别提出，在物理学实际工作中，某些在数学里令人无法接受的“逻辑循环”可以没有损害，但须**清醒承认其位置及性质**。他举三个不同层次的例子：
+- 酸与盐的相互依赖定义，说明**概念网络的互相界定**可在实践中有效；
+- 牛顿月球计算被他当作另一个`logischer Zirkel`例子——**本轮未直接读该早期月球计算分析，不能升级其判断为独立证实的历史事实**；
+- 度量衡的不变性通过**与其他量具比较**来检查，奥斯特瓦尔德提出相应校准回路，且承认可借助概率性论证使之在实践上无害。这个例子最直接对接本项目`Q/W/L/M`测量链。
+
+**关键限度**：Höfler的“科学实践中容许有条件相互依赖”**不是**“凡存在循环便自动证得普遍必然”。在给出一条明确要求**由对L保持中立的前提单向推出L**的形式证明任务时，含L的量度程序仍不能被伪装为独立前提。这是我们区分`EMPIRICAL_CO_CALIBRATION`与`INDEPENDENT_APRIORI_DEMONSTRATION`的可操作判据。
+
+### 3. 1787扫描的具体可读性风险（本轮新复核）
+
+[Wikimedia Commons / Wellcome Library / Internet Archive b28738615, 1787第二版](https://commons.wikimedia.org/wiki/File:Metaphysische_Anfangsgr%C3%BCnde_der_Naturwissenschaft_(IA_b28738615).pdf) 其原始馆藏元数据已明确列出大量`TEXT CUT OFF IN GUTTER`页，含**原书第105、107、109、111、113、121、123、125、127、129、139、141页**等；这不是我们根据残缺扫描猜出来的。作为第三律作者侧备用原印见证，这份副本**不得**独自支持涉及内沟缺词的逐字异文判定，也不能因有裁切便宣称1787年原印实际缺字；需要与未裁切藏本、学院版数字德文及印刷校本交叉。
+
+**没有获得1786实物页时不得“升级”**：[Google Books BSB 1786](https://books.google.ch/books?id=JbUBCWf9elwC)及[东京经济大学1786藏本](https://repository.tku.ac.jp/dspace/handle/11150/1460)仍只在书目/可索引文件层得到确认；本轮尝试馆藏页与直达PDF均因网关/访问限制失败。公开古书照片所示**1786标题页**若未经馆藏归属与目标内页连贯匹配，也不能证明本项目所需AA IV540/545/547/549初版正文已完成校勘。**真正的下一证明节点**只能是有来源的1786目标原页图及页码映射，或真实隔离的首轮哲学报告。
+
+### 4. 更新后的最小结论
+
+| 分类 | 现在可说什么 | 仍不得说什么 |
+|---|---|---|
+| `CONCEPTUAL_RECIPROCITY` | 康德1791信明确主张空间互反足以解释等量作用；本体论强辩护仍须照顾 | 原信已独立给所有可测力值的具体量度规则 |
+| `CAUSALITY_TO_QUANTITY` | Höfler 1904为“因果关系一般性不直接决定具体量值”提供更早方法论竞争观点 | Höfler1904已严格驳倒康德1786先验第三律 |
+| `OPERATIONAL_CALIBRATION` | 科学实践中的多仪器、法则、质量相互校准可能有效且不必恶性循环 | 用理论内相互校准自动取得从不含L的前提演绎L |
+| `FIRST_EDITION_PAGE_WITNESS` | 1786数字藏本有明确书目信息，1787 Wellcome扫本多页内沟裁切警告明确 | 已目视核查1786目标内页，或1787扫描缺字即正文异文 |
+
+**本轮净进展**：新文献不是替康德“判赢/判输”，而是针对已冻结的哲学争点提供更精确的方法学验收尺度，并排除了一个可能让初版校勘出错的低质1787扫描见证。**停止条件仍生效**：没有真正新原典内页、Carrier全文或独立首轮冻结审稿时，不再机械追加更多无差异反模型或字母章节。
+
+**标签**：`HOEFLER_1904_GERMAN_P84_89_TEXT_READ_NOT_IMAGE` / `HOEFLER_1900_BOOK_METADATA_ONLY` / `CAUSAL_RECIPROCITY_NOT_NUMERICAL_LAW` / `EMPIRICAL_CALIBRATION_DISTINGUISHED_FROM_PROOF` / `1787_WELLCOME_GUTTER_CROP_METADATA_VERIFIED` / `1786_TARGET_PAGE_NOT_VISUAL` / `ISSUE73_INDEPENDENT_REVIEW_PENDING` / `PR66_DRAFT` / `NO_CI`。
