@@ -1974,3 +1974,16 @@ Buek引述学院版编者Alois Höfler在比较Worms Paulus-Museum诸藏本后�
 ## 2026-11-08｜1786–1787 同时代评论的独立阅读（索引，不重复抄写）
 
 新增非盲实质研究文件：books/kant-critique-of-pure-reason-1781-1787/02-research/issue73-1786-1787-contemporary-reception-proof-gate-20261108.md（提交 efc36cac5e67c25ae1c85940de6c540e9913805c）。直接阅读经1991年历史评论重排OCR呈现的1786-05-09《Allgemeine Literatur-Zeitung》预告、1786-12-02《Göttingische Anzeigen》运动学→动力力值质疑、1787-03-05《Jenaische gelehrte Anzeigen》相对空间与原初力疑虑，以及1787-03-10《Neueste critische Nachrichten》**明确称赞等量作用—反作用证明**。请不要混同四篇评论；原报纸页图与1786初版目标内页依旧未目视。此证据有助定位“从几何运动关系到物理作用”跨层问题，但既非康德初版原印校勘、亦非Issue #73独立盲审冻结结论。PR #66保持Draft、K127未启动、未运行CI。
+
+
+---
+
+## 2026-11-08｜康德自笔摘录的跨版本新证据：AA XXI415–416
+
+**实质新来源与具体论证见已存在的独立文件**：books/kant-critique-of-pure-reason-1781-1787/02-research/issue73-1786-1787-contemporary-reception-proof-gate-20261108.md（已更新提交 b1550a7a8164a5396a0be40dc6004c508cbf2f6b）。本处只保留最短handoff：
+
+- 直接读取康德遗稿AA XXI415:2–26、416:1–5的学院版德文转录，其第25号散页明列“Göttingische Anzeigen 1786, 191. Stück”，并在评论者质疑Phoronomie为何能推出运动力的段落中有“NB”括注：康德称自己引用Phoronomie是为了说明**反向运动抵消运动**。这是一条有限度的作者自我说明，而非完整第三律证明或已公开发表的反驳。
+- AA IV496:11–16的1786正文其实明确**将动力学所增加的真实因果抵抗能力**与先行Phoronomie相区分。因此，不能再以“康德毫无区分地从纯运动学创造物理力”作为最强反方；须检验新增动力性前提的合法性以及**是否独立推出物质量和等量作用**。
+- 同一遗稿AA XXI415:20–26→416:1–5另区分排斥的面积性作用、密度、物质量及同距吸引关系。这是对以排斥直接衡量质量的一手限制性说明，但不等于已经证明引力与质量的普遍比例，更不等于作用反作用等值定理。
+- [BBAW约1786手稿IV41–42馆藏索引](https://kant.bbaw.de/de/abt-iii/faksimiles-op)、[BBAW在线编辑本](https://telota.bbaw.de/kant_op/)、[BSB digiPress 1786-12-02期日扫描入口](https://digipress.digitale-sammlungen.de/view/bsb10538862_00533_u001)均有真实定位；**没有目视手写目标页与报纸原印单页**，不可升级截图验收。
+- 未改Issue #73既定首轮阅读范围，首轮独立审稿人不得预读本节；PR #66 Draft保留，K127未启动，不运行CI。后续优先核对原始手写页和原报纸页图，其余重复反模型停止。
