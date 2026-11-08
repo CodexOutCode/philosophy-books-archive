@@ -3441,6 +3441,33 @@
       "read_scope": "2026-11-08 R05-E: directly read Miquelanti, 'Buridan on Future Contingents', dois pontos vol18(1), article print imprint May2021 pp168–176 (some bibliographic metadata assigns digital year2023). Sections I–IV as text, including footnotes #2–5,#9,#13 which quote Latin from Buridan's 1983 van der Lecq edition of Questiones longe Perihermeneias I.10 pp45–49,56. Miquelanti interprets suppositio/ampliatio and distinct utterance/evaluation contexts, and explicitly frames MacFarlane2003 context distinction as a modern explanatory parallel. Journal PDF screenshot for page175 attempted but timed out; no visual-print verification. Buridan entire I.10 NOT read first-hand.",
       "supports": "Second researcher full argument and bounded direct Latin quotations proving genuine medieval reasoning about future-term supposition and determinate true/false; supports R05E-C02 with source-tier distinction.",
       "does_not_support": "Entire original critical edition, proof that Buridan himself used modern MacFarlane formal apparatus, ancient manuscript, no independent external expert review."
+    },
+    {
+      "id": "S385",
+      "type": "Peter_Adamson_2006_Arabic_Sea_Battle_full_publisher_article_LMU_OA",
+      "url": "https://epub.ub.uni-muenchen.de/15825/1/oa_15825.pdf",
+      "access": "OFFICIAL_OPEN_ACCESS_FINAL_JOURNAL_PDF_AUTHOR_FULL_ARTICLE_SUBSTANTIVELY_READ_163_188_SCREENSHOT_PRINT166_AND177_SUCCESS",
+      "read_scope": "2026-11-08 R06-D directly read Peter Adamson, 'The Arabic Sea Battle: al-Farabi on the Problem of Future Contingents', Archiv für Geschichte der Philosophie 88(2) 2006 pp163-188; sections I–III and conclusion/notes. PDF screenshot actual printed pp166(index3) and177(index14) visually inspected. Key: al-Farabi Commentary 84.6-16 as reductio not dilemma; Commentary 82–97 first solution A (nonallocated determinate truth); Commentary 98–100 foreknowledge prompt to a second B-type modal scope solution, necessitation of consequence not necessity of consequent, Zayd travel/ability stay. Author cautious about self-endorsement/religious utility, alternative historical Plato/Philo attribution; published Arabic text Kutsch/Marrow not directly read.",
+      "supports": "A named academic argument with direct bounded English translations/romanized fragments of al-Farabi and text-critical reservations; illustrates different original problem scopes and nonstatistical modality.",
+      "does_not_support": "First-hand original Arabic critical edition or manuscript; claims that al-Farabi fully adopts second solution or privately denies divine foreknowledge; direct causal influence on Avicenna proven."
+    },
+    {
+      "id": "S386",
+      "type": "Ginevra_Tozzi_2025_Future_Contingents_Avicenna_De_Interpretatione_Open_Access_Peer_Reviewed_Chapter",
+      "url": "https://media.sefeditrice.it/files/4d4eaecf-b45f-4266-be9f-7ffaa80ac3de",
+      "access": "PUBLISHER_2025_OPEN_ACCESS_CC_BY_NC_ND_FULL_CHAPTER_TEXT_RELEVANT_PP29_TO49_READ_PDF_SCREENSHOT_ATTEMPT_TIMEOUT",
+      "read_scope": "2026-11-08 R06-D read Ginevra Tozzi, 'Future contingents in Avicenna’s reworking of De Interpretatione', in Anna Rodolfi/Maddalena Sartini (eds), Prescienza, profezia, determinismo e futuri contingenti tra Antichità e Medioevo, printed pp29–49 main sections and conclusion. Publisher fully legal OA 2025 CC-BY-NC-ND4.0. Discusses Avicenna Shifa al-'Ibara I.10 Arabic critical ed 1970 p70.10–75.13/p117.16–18 with her English original-author excerpt translations and secondary interpretation (past/present vs future; causal actuality; conditional necessity; bivalence realism); cites al-Najat 2011 Asad Ahmed translation pp20,36. Extracted PDF readable; attempted web screenshot index33 timed out, no direct visual scan of printing. Original Shifa 'Ibara Arabic not directly accessed this batch.",
+      "supports": "A recent independent modern scholarly reading and bounded translated excerpts with specific critical edition page-line coordinates, including the author's bivalence interpretation to test against Arabic al-Najat.",
+      "does_not_support": "Arabic author's full Shifa al-'Ibara chapter directly read, unique scholarly consensus, printing visually checked, author's whole edited volume read."
+    },
+    {
+      "id": "S387",
+      "type": "Avicenna_al_Najat_logical_chapter_contradictory_propositions_Arabic_Wikisource_transcription",
+      "url": "https://ar.wikisource.org/wiki/ابن_سينا_–_النجاة",
+      "access": "DIRECT_ARABIC_AUTHOR_TEXT_ONLINE_UNVERIFIED_EDITORIAL_WIKISOURCE_SECTION_LOGIC_P23_NOT_PRINT_OR_CRITICAL_APPARATUS",
+      "read_scope": "2026-11-08 R06-D directly read author Arabic in Ibn Sina al-Najat Logic 'فصل في القضيتين المتقابلتين' and following 'فصل في التناقض' at digital p23: 'وفي حمل الممكن المستقبل لا يتعين الصدق والكذب في أحد طرفي التقابل وإن كان لا يخرج منهما', example 'زيد يمشي - زيد ليس يمشي', consequences of forcing truth/falsehood in present 'وارتفع الاختبار والاستعداد وبطلت طبيعة الممكن جملة'. Tozzi2025 also cites this passage via Asad Q Ahmed2011 p20; the cited English book was not separately read. Wikisource has no verified edition or manuscript apparatus in this batch, and this is al-Najat, NOT Shifa al-'Ibara I.10.",
+      "supports": "Direct first-hand Arabic author passage distinguishes determinate truth assignment to individual future options from exhaustiveness of the contradictory pair; future determinism would annul choice/preparedness.",
+      "does_not_support": "Ancient autograph/codex or fully collated Arabic editions, conclusive exact interpretation of bivalence, direct verification of Shifa al-'Ibara I.10 chapter."
     }
   ]
 }

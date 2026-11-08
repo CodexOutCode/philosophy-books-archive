@@ -1,0 +1,48 @@
+{
+  "batch": "R06-D",
+  "schema_version": "0.1",
+  "status": "provisional_not_independently_reviewed",
+  "previous_candidate_count": 18,
+  "new_candidate_count": 2,
+  "total_candidate_count": 20,
+  "claims": [
+    {
+      "id": "R06D-C01",
+      "focus": "法拉比海战首解A、神预知第二解B：两种不同论证场景与不确定认同",
+      "russell_locator": "S76 Book II Part II ChX pp423-425 web witness; cross R05B-C01 and R05D-C01 broad stagnation question; no claim Russell cites this very commentary",
+      "primary_locator": "Al-Farabi Commentary on De Interpretatione 82–100 only bounded English quotes/Arabic transliterations within Adamson2006 S385; original Arabic Kutsch/Marrow1960 NOT read",
+      "strongest_reading": "Adamson A explains Aristotle via reductio and no fixed truth-value allocation for each future disjunct; B responds to divine foreknowledge by distinguishing necessary consequence from intrinsic necessary consequent and preserving unactualized possibilities, yet is presented tentatively as religiously more useful.",
+      "critical_pressure": "Modern secondary author's reconstruction has nontrivial alternatives, original Arabic edited manuscript needs emendations; severe necessity-of-divine-knowledge objection remains; no proof al-Farabi endorses B unequivocally or is first historical inventor.",
+      "positive_appraisal": "Concretely displays independent technical development in Arabic tradition omitted by overbroad mere-transmitter stereotype while preserving Russell's cross-language historical framing.",
+      "source_ids": [
+        "S76",
+        "S378",
+        "S381",
+        "S385"
+      ],
+      "status": "provisional",
+      "independent_review": false,
+      "last_targeted_review_batch": "R06-D"
+    },
+    {
+      "id": "R06D-C02",
+      "focus": "伊本·西那《拯救书》阿语未来真假不定归属与《治愈之书·解释篇》的时间和条件必要性",
+      "russell_locator": "S76 Book II Part II ChX pp423-425 universals/translation; R06C-C06 older Metaphysics I.6 'possible in itself, necessary through another' related but different chapter",
+      "primary_locator": "S387 Ibn Sina al-Najat Arabic Logic contradictory-pair section online p23 directly read unverified digital transcript; S386 Tozzi2025 fully read modern analysis of distinct al-Shifa al-Ibara I.10 Arabic ed1970 pp70–75 and II.4 p117 English translated short excerpts; original Shifa Arabic not read",
+      "strongest_reading": "al-Najat future mumkin pair does not determinate truth/falsehood to a named disjunct while restricting to contradictory alternatives; Tozzi identifies actuality/time and conditioned necessity in al-Ibara and defends universal bivalence as scholarly interpretation.",
+      "critical_pressure": "Disjunction exhaustion alone does not entail present determinate allocation, and nonallocation alone does not prove all future statements lack truth values. The two works and their editorial witnesses differ; no Arabic 1970 chapter or printed Arabic critical apparatus independently collated; scholar's bivalence conclusion remains contestable.",
+      "positive_appraisal": "Direct original-language verification of a genuine modal distinction gives a precise test case for Russell's narrow transmitter-first account and connects without collapsing Logic/Metaphysics.",
+      "source_ids": [
+        "S76",
+        "S93",
+        "S95",
+        "S385",
+        "S386",
+        "S387"
+      ],
+      "status": "provisional",
+      "independent_review": false,
+      "last_targeted_review_batch": "R06-D"
+    }
+  ]
+}
