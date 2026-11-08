@@ -30,7 +30,7 @@
       "russell_locator": "S76 Book II Part II ChX pp423-425 universals/translation; R06C-C06 older Metaphysics I.6 'possible in itself, necessary through another' related but different chapter",
       "primary_locator": "S387 Ibn Sina al-Najat Arabic Logic contradictory-pair section online p23 directly read unverified digital transcript; S386 Tozzi2025 fully read modern analysis of distinct al-Shifa al-Ibara I.10 Arabic ed1970 pp70–75 and II.4 p117 English translated short excerpts; original Shifa Arabic not read",
       "strongest_reading": "al-Najat future mumkin pair does not determinate truth/falsehood to a named disjunct while restricting to contradictory alternatives; Tozzi identifies actuality/time and conditioned necessity in al-Ibara and defends universal bivalence as scholarly interpretation.",
-      "critical_pressure": "Disjunction exhaustion alone does not entail present determinate allocation, and nonallocation alone does not prove all future statements lack truth values. The two works and their editorial witnesses differ; no Arabic 1970 chapter or printed Arabic critical apparatus independently collated; scholar's bivalence conclusion remains contestable.",
+      "critical_pressure": "Disjunction exhaustion alone does not entail present determinate allocation, and nonallocation alone does not prove all future statements lack truth values. The two works and their editorial witnesses differ; no Arabic 1970 chapter or printed Arabic critical apparatus independently collated; scholar's bivalence conclusion remains contestable. R06-E re-examined S386 printed p40 TEXT5's three alternatives and the p47-49 inference, showing neither disjunct's present necessary truth is different from global bivalence; in S387 uncollated Arabic the word الاختبار differs from Tozzi's cited Ahmed2011 choice/ikhtiyār (الاختيار), so its semantic role remains unconfirmed until a controlled Arabic print witness is found. Bäck2013 S389 reports Khudayri1970 editor text needs corrections. None of this settles the exact original reading.",
       "positive_appraisal": "Direct original-language verification of a genuine modal distinction gives a precise test case for Russell's narrow transmitter-first account and connects without collapsing Logic/Metaphysics.",
       "source_ids": [
         "S76",
@@ -38,11 +38,14 @@
         "S95",
         "S385",
         "S386",
-        "S387"
+        "S387",
+        "S388",
+        "S389"
       ],
       "status": "provisional",
       "independent_review": false,
-      "last_targeted_review_batch": "R06-D"
+      "last_targeted_review_batch": "R06-E",
+      "review_note": "R06-E is a scope/translation/reception investigation, NOT a new candidate claim; original R06-D claim retained with explicit unresolved local textual issue LOCUS-R06E-02."
     }
   ]
 }

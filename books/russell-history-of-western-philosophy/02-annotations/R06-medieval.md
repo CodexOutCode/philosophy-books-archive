@@ -194,3 +194,8 @@
 ## R06-D（2026-11-08）｜跨接R05-F的阿拉伯未来偶然命题研究
 
 布里丹QSPH I.10完整拉丁校本仍受限，本轮转做Adamson2006正式学术全文（S385，含法拉比具名英译段，**法拉比阿语全文未直读**）、Tozzi2025正式开放论文集研究章（S386，伊本·西那《治愈之书·逻辑·解释篇》英译引文，**该章阿语原本未直读**），以及伊本·西那另一书《拯救书》逻辑相关**作者阿语电子转录直接读**（S387，未核古稿/编辑本）。两项新的独立问题分别是法拉比神预知二层解、伊本·西那未来真假指定/因果条件。R06候选18→20、provisional/0verified；来源定位384→387；[R06-D正文](R06-d-arabic-future-contingents-farabi-avicenna.md)｜[矩阵](../03-comparisons/R06D-ARABIC-FUTURES-SOURCE-MODALITY-MATRIX.md)。不声称Russell曾对这三项文本逐段作错译，亦不触发CI/不合并Draft。
+
+
+## R06-E（2026-11-08）｜真假命题的语义细分与原阿语词形疑点
+
+本轮在新[论证研究](R06-e-bivalence-textual-witness-translation-crux.md)中将Tozzi2025 TEXT5的三方案与EXH/DET/BIV/COND四层逻辑展开，不把“未确定真值”偷作第三真值，也不将“两边穷尽”强行推成单句此刻二值已定。**出现真实对照问题**：《拯救书》阿文网络文本`الاختبار`与Tozzi转引Ahmed2011的choice/`الاختيار`不同，未见可信印本，不判错（LOCUS-R06E-02）；此外新2018阿语学者论文通过可读原文讨论伊本·西那翻译/讲解/诠释的真实哲学增量，并提出1952/1970编辑版本出处错位（LOCUS-R06E-01）。来源卡387→389，本轮不新增同义研究卡，R06仍20项provisional。详情[矩阵](../03-comparisons/R06E-TRUTH-DETERMINACY-EDITION-MATRIX.md)。

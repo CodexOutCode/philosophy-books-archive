@@ -3468,6 +3468,24 @@
       "read_scope": "2026-11-08 R06-D directly read author Arabic in Ibn Sina al-Najat Logic 'فصل في القضيتين المتقابلتين' and following 'فصل في التناقض' at digital p23: 'وفي حمل الممكن المستقبل لا يتعين الصدق والكذب في أحد طرفي التقابل وإن كان لا يخرج منهما', example 'زيد يمشي - زيد ليس يمشي', consequences of forcing truth/falsehood in present 'وارتفع الاختبار والاستعداد وبطلت طبيعة الممكن جملة'. Tozzi2025 also cites this passage via Asad Q Ahmed2011 p20; the cited English book was not separately read. Wikisource has no verified edition or manuscript apparatus in this batch, and this is al-Najat, NOT Shifa al-'Ibara I.10.",
       "supports": "Direct first-hand Arabic author passage distinguishes determinate truth assignment to individual future options from exhaustiveness of the contradictory pair; future determinism would annul choice/preparedness.",
       "does_not_support": "Ancient autograph/codex or fully collated Arabic editions, conclusive exact interpretation of bivalence, direct verification of Shifa al-'Ibara I.10 chapter."
+    },
+    {
+      "id": "S388",
+      "type": "Suad_Al_Juwayni_2018_Arabic_scholarly_article_Avicenna_explanation_interpretation",
+      "url": "https://library.mominoun.com/wp-content/uploads/2023/04/Tawelyat2.pdf",
+      "access": "ARABIC_SCHOLARLY_ARTICLE_TEXT_DIRECT_READ_PRINT_PP97_114_AND_WEB_PDF_SCREENSHOT_PAGE_INDEX112_PRINT113_VISUAL",
+      "read_scope": "2026-11-08 R06-E: read Arabic-language journal Ta'wiliyat volume2 autumn2018 pp97–114, title شرح ابن سينا كتاب (العبارة) لأرسطو, Arabic author by journal heading سعاد الجوييني (extraction name variations); discussion of classifying Ibn Sina as interpreter/commentator/expositor, three successive modes of transmission, interpretation, supplementation; specifically printed p101–103 on expanding Aristotelian exposition beyond Aristotle, pp112–114 on Arabic linguistic structure and textual correction, print p113 visually inspected via web screenshot index112. One article's footnote claims (العبارة) edited Khudayri Cairo1952, whereas official CiNii/Bäck identify the 1970 edition, leaving a bibliographic version-locus question open; 1952 cannot simply be assumed same witness.",
+      "supports": "Independent detailed Arabic-language academic criticism of the 'mere transmission' label; demonstrates concrete grammatical/linguistic and metaphysical reworking, plus another scholarly witness for bibliographic collation.",
+      "does_not_support": "Whole original Ibn Sina Arabic Ibara I.10 directly read, 1952 Ibara physically verified, scholar uniquely proves Avicenna's bivalence or resolves contested Arabic wording."
+    },
+    {
+      "id": "S389",
+      "type": "Allan_Back_2013_Al_Ibara_English_translation_JSTOR_official_excerpt_and_contents",
+      "url": "https://www.jstor.org/stable/j.ctv2nrzgvg",
+      "access": "JSTOR_PUBLISHER_BOOK_OFFICIAL_TABLE_OF_CONTENTS_AND_SHORT_EXCERPT_ONLY_NO_FULL_TEXT_UNAUTHORIZED",
+      "read_scope": "2026-11-08 R06-E read official JSTOR public chapter listings for 2013 Allan Bäck English translation Al-Ibārā Part One and Part Two; Introduction publisher excerpt explicitly states it translates Khudayri et al Cairo1970 edition and that the ostensibly critical edition requires corrections. Chapter Ten 'The Principle of Non-Contradiction and Future Contingent Propositions' appears English-translation pages92–102, starts with [66,5] corresponding to original Arabic editor page/line. Chapter IV in second part 'Modal Propositions' English pp139–151 starts [112,5]; note separate page systems. Restricted JSTOR redirected chapter XML to preview, not full book. CiNii Japanese national official record confirms Arabic work as Part Three of al-Shifa Logic and Cairo1970 edition, two listed Japanese library holdings.",
+      "supports": "Independent exact edition and chapter mapping as translation metadata; proper source-tier warning about editorial corrections before treating Tozzi's English excerpts as direct edition collation.",
+      "does_not_support": "Full 2013 English translation or Arabic original 1970 pages70–76, paid JSTOR chapter content, primary manuscript apparatus, agreement with Tozzi on a specific modal reading."
     }
   ]
 }
