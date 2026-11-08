@@ -1,0 +1,32 @@
+{
+  "batch": "R05-D",
+  "schema_version": "0.1",
+  "status": "provisional_not_independently_reviewed",
+  "scope": "Future contingency not duplicating Aristotle categorical syllogism cards",
+  "claims": [
+    {
+      "id": "R05D-C01",
+      "focus": "未来偶然命题、条件必然性与罗素对两千年逻辑史的评价",
+      "russell_locator": "Russell S11/S58/S59 Book I ChXXII modern digital retypeset pp195–202 'two thousand years of stagnation'; the chapter discusses syllogistic but not directly De interpretatione IX future sea-battle.",
+      "primary_text_locator": "Aristotle De interpretatione IX 18a28–19b4 Greek Minio-Paluello1949/Edghill1928 S378; Boethius Consolatio V.prosa6 §§25–31 Latin G.Weinberger1935 S379 plus 1918 I.T.1609/Stewart English bilingual S380; SEP2025 specialized S381; Carter2024 OUP abstract only S382.",
+      "russell_summary": "Russell fairly recognizes Aristotle as great original logician and attacks limited school syllogisms, but risks overgeneralizing their conservatism into two millennia of universal logical stagnation. Sea-battle episode is not an actual Russell misquotation in the bounded chapter.",
+      "strongest_reading": "The modal scope problem □(P∨¬P) versus □P∨□¬P is a useful MODERN reconstruction of Aristotle 19a23–39, not ancient notation; his 19a7–22 explicitly defends real alternatives. Boethius original Latin explicitly distinguishes simplex vs condicionis necessity with voluntary walking. SEP reports Abelard and Buridan kept truth-or-false but not determinate truth for future contingents, evidencing later logical innovation.",
+      "logical_pressure": "Law of excluded middle, bivalence of future singular assertions and truth-to-necessity are not identical. Aristotle's response in 19a35–19b4 admits rival scholarly interpretations; Carter2024 only abstract. Boethius V.6 original NOT the separate In Perihermeneias commentary; Abelard and Buridan primary Latin NOT directly read. Cannot claim Greek codex/printer first impression verified or unbroken causal path to modern logic.",
+      "positive_appraisal": "Russell's critique of particular pedagogical syllogistic limitations remains strong, while generalization that entire medieval logical inquiry stagnated requires a narrower qualifier. Preserve ancient and medieval evidence without romanticizing it into Frege-style modern formal calculus.",
+      "revision_trigger": "Read Abelard Dialectica 211/213 or Buridan Quaestiones longe Perihermeneias I.10 original Latin; Aristotle critical apparatus and Russell first-print photos; consider al-Farabi Arabic commentary for R06 crossover; external independent expert review needed before verified.",
+      "source_ids": [
+        "S11",
+        "S58",
+        "S59",
+        "S378",
+        "S379",
+        "S380",
+        "S381",
+        "S382"
+      ],
+      "status": "provisional",
+      "independent_review": false,
+      "last_targeted_review_batch": "R05-D"
+    }
+  ]
+}

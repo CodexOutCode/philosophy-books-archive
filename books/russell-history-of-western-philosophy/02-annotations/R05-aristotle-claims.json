@@ -13,17 +13,22 @@
       "primary_text_locator": "《前分析篇》I.1–7；SEP S61 的逻辑方法及发展史",
       "russell_summary": "罗素赞扬亚里士多德首创逻辑形式，却指责被后世奉为权威导致逻辑停滞两千年。",
       "strongest_reading": "把原作者的创造力与后世教育的固化分开，是罗素一开章已承认的有价值区分。",
-      "logical_pressure": "从部分形式失去扩展能力，不能推出两千年逻辑全无创新；斯多葛命题逻辑、阿拉伯与拉丁经院逻辑需另列实证。",
+      "logical_pressure": "R05-D以一个新问题组补足跨千年实证：Aristotle《解释篇》IX18a28–19b4讨论未来海战的真假/必然，Boethius《哲学的慰藉》V.6§§25–31拉丁本人区别simplex/condicionis，SEP2025记Abelard Dialectica与Buridan《解释篇》I.10不同真值解释。Russell第XXII章主要批三段论及其教学固化，‘two thousand years of stagnation’强概括在整个逻辑史层面过宽，但不能伪称他误译了自己未在该章讨论的海战原典。现代量词逻辑对特定词项形式的扩展仍值得肯定。",
       "positive_appraisal": "罗素提醒任何伟大体系也可能沦为妨碍发现的教条，但不应把后人历史后果直接归咎于原作者。",
       "revision_trigger": "具体核罗素原印版、斯多葛及中世纪阿拉伯/拉丁逻辑的一手接受史，再缩窄停滞量词。",
       "source_ids": [
         "S58",
         "S59",
         "S61",
-        "S62"
+        "S62",
+        "S378",
+        "S379",
+        "S381"
       ],
       "status": "provisional",
-      "independent_review": false
+      "independent_review": false,
+      "last_targeted_review_batch": "R05-D",
+      "cross_locus": "Single new distinct R05D-C01 and evidence matrix R05D-FUTURE-CONTINGENTS-MODAL-MATRIX.md; old R05B audit snapshot not silently overwritten."
     },
     {
       "id": "R05B-C02",

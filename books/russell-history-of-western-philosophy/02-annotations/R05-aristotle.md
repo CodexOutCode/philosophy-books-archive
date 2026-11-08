@@ -118,3 +118,8 @@ R05-A 的罗素末章说分析逻辑能够突破传统形式；R05-B 追究它�
 
 ## II.19新增一手原典证据（2026-10-29）
 《后分析篇》II.19（99b15–100b17）Ross校订希腊文与Mure英译已对读，S63记入R05B-C05；感知、记忆、经验及科学首原则的关系使‘亚氏只有演绎’的断言不成立。不能反过来诬指Russell否认归纳，因为他原章本有让步。旧审计作为历史快照保留，[R05-C](R05-genealogy.md)继续核缺口。
+
+
+## R05-D（2026-11-08）｜未来海战与经院模态创新
+
+[独立新问题研究](R05-d-future-contingents-necessity-and-medieval-reception.md)｜[矩阵](../03-comparisons/R05D-FUTURE-CONTINGENTS-MODAL-MATRIX.md)：原R05B-C01定向补强（旧审计快照不覆写），新增**恰好一张**非同义的`R05D-C01`。《解释篇》IX18a28–19b4希腊/英译全文已读；Boethius《慰藉》V.6拉丁原著直接读，1918另译核；Abelard和Buridan原篇仅经SEP2025间接定位。Russell批亚氏传统三段论的技术局限有根据，但不能直接概括中世纪全部逻辑研究均停滞；本章并未逐句评论海战，不捏造罗素错引。R05共23张候选全provisional/0verified。 
