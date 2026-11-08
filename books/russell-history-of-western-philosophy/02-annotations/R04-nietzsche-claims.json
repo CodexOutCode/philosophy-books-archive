@@ -130,22 +130,28 @@
     },
     {
       "id": "R04-C06",
-      "focus": "《权力意志》是遗稿编纂不是完成著作",
-      "russell_locator": "S42: III/II/Ch XXV, online print labels 764–765",
-      "primary_text_locator": "Russell 引《权力意志》；生前出版 BGE§§257–259；SEP遗稿史",
-      "russell_summary": "罗素在妇女观段落引用编辑出版的《权力意志》，未在这处充分交代它的遗稿性质。",
-      "strongest_reading": "遗稿可以是证据，不因身后整理就自动被判伪；也有正式出版材料支持部分批评。",
-      "logical_pressure": "不得把编者选择顺序当成尼采本人最终定稿体系；应追到具体Nachlass片段。",
-      "positive_appraisal": "区分文本真实性和编辑史，保留罗素能被独立核证的部分。",
-      "revision_trigger": "对被引语句按KSA/KGW片段与作年建来源链。",
+      "focus": "《权力意志》§943引用的1885原笔记和1906编本归属",
+      "russell_locator": "Russell HWP ch Nietzsche modern 2024 retyped print-label p763–764, S11/S42: explicitly labels first women/dance quote Will to Power; next 'Woman has so much cause for shame' explicitly Beyond Good and Evil, JGB§232.",
+      "primary_text_locator": "Nietzsche 1885 May–July Nachlass 35[76] (49), KSA11 pp543–544 S376; posthumous expanded WzM §943 German 1922 copy S374, English Ludovici1913 vol II §943 S375; Nietzsche lifetime JGB1886 §232 old S43; Claus Zittel2021 scholarly original pp12–14 S377.",
+      "russell_summary": "The first Russell quote 'We take pleasure in woman ... dancing and nonsense and finery' matches WP§943 English Ludovici1913 almost verbatim ('women' plural in that edition). 1885 KSA 35[76] verifies original Nietzsche authored German under header 'Was ist vornehm? Vorrede zu Vermischte Meinungen und Sprüche', not a completed Will-to-Power chapter. Second Russell quotation about shame/fear of man is JGB§232: Russell correctly separates the books. Near-identical English cannot prove his physical source volume.",
+      "strongest_reading": "Russell's ethical criticism is not based on a fabricated fragment: Nietzsche himself wrote the 1885 list and reiterated strong anti-female equality ideas in lifetime-published JGB§232 and §238–239. Russell correctly marks a distinction between two quoted works, which should be credited.",
+      "logical_pressure": "Text authenticity, historical authorial intended genre, posthumous editorial systematic placement, translation and Russell selective citation are five different responsibilities. WP§943 was edited into Book IV of a later compilation; handwritten Nietzsche 1885 note had a heading identifying an intended preface to a different work. The editor's order cannot establish Nietzsche's final authorized system. Zittel2021 argues the 1885 list cannot simply be called the draft nucleus of JGB Part IX, though it bears some conceptual relationship. Actual first 1901 WP compilation not compared: do not infer absence of same note just because its later number is 943.",
+      "positive_appraisal": "Russell flags actual problem in Nietzsche's gender stereotypes, reinforced in author-published BGE. But his reading could have improved by marking WP as an editorial selection from 1885 abandoned prefatory notes rather than author-completed chapter. Avoid using this editorial caveat to whitewash Nietzsche's genuine sex hierarchy texts.",
+      "revision_trigger": "R04-F textual identity chain demonstrated in digital witnesses: 1885 KSA35[76] -> 1906 expanded-family WP§943 (1922 German online) -> Ludovici1913 English -> Russell1945 quote (2024 modern layout). Zittel2021 original academic argument read by PDF text but screenshot403. Await 1885 autograph / earlier 34[65], physical 1901/1906 WP, Russell1945 printing and external independent review, do not promote provisional.",
       "source_ids": [
+        "S11",
         "S42",
         "S43",
-        "S46",
-        "S47"
+        "S47",
+        "S374",
+        "S375",
+        "S376",
+        "S377"
       ],
       "status": "provisional",
-      "independent_review": false
+      "independent_review": false,
+      "last_targeted_review_batch": "R04-F",
+      "historical_pressure": "The unedited author's 1885 header specifies contemplated 'Vermischte Meinungen und Sprüche' preface, not final Will to Power system; 1913 English 'women' plural vs Russell 'woman' singular, specific consultation unproven. Russell himself sources his immediately following condemnation from published JGB§232. Zittel references Sommer2016 p792 second-hand, which this batch has not independently read."
     },
     {
       "id": "R04-C07",

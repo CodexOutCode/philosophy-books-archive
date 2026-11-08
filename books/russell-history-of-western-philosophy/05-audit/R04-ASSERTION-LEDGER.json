@@ -86,15 +86,20 @@
     {
       "id": "R04-C06",
       "source_ids": [
+        "S11",
         "S42",
         "S43",
-        "S46",
-        "S47"
+        "S47",
+        "S374",
+        "S375",
+        "S376",
+        "S377"
       ],
       "status": "provisional",
       "russell_transcript_read": true,
       "original_print_collated": false,
-      "independent_review": false
+      "independent_review": false,
+      "last_targeted_review_batch": "R04-F"
     },
     {
       "id": "R04-C07",

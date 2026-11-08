@@ -178,3 +178,8 @@ Broad1947在《Philosophy》书评pp261–262（S111可读扫描文本层）认�
 ## R04-E（2026-11-08）｜R04-C01原位推进：求真、认识视角和权力意志
 
 [研究正文](R04-e-truth-perspectivism-value-and-will.md)｜[双向矩阵](../03-comparisons/R04E-TRUTH-PERSPECTIVISM-ARGUMENT-MATRIX.md)。对Russell原文纠偏：他确实说Nietzsche没有创新**技术性**ontology/epistemology并选择伦理宗教作为通史重点，**并非说其毫无认识论内容**。Nietzsche BGE§1反问真理的价值、§4有用的错误、§23心理学研究程序、§34真与表象、§36条件式试验的权力意志；FW§110属1882原版而§344属1887新增第五卷；GM III§12承认视角约束同时强调有控制的多视角“客观性”。Sommer2019同本注释扩读GM III§12 pp468–469，Sebastian Kaufmann2022官方公开批判注释pp1283–1285实读，SEP Nietzsche2026新修订§§3、6扩读。原R04-C01机读卡与证据账已修；来源371→373、R04仍8张全provisional/0verified。另证技术意义不等于自证科学成功，未读原印/外部审读不升级状态。
+
+
+## R04-F｜《权力意志》引文源头真正定位
+
+[完整研究](R04-f-will-to-power-943-origin-and-russell.md)｜[来源矩阵](../03-comparisons/R04F-WILL-TO-POWER-943-TEXTUAL-STEMMA.md)。Russell p763–764第一个女性引文确来自后编《权力意志》**§943**；1913 Ludovici英译有高度相同英语原句，作者德文追溯至**1885年Nachlass 35[76]**（原拟给《杂感和格言》写序），后编书籍地位不同于作者实际写作意图。Russell下一引则明标《善恶的彼岸》，即生前1886 JGB§232；两条来源不能混淆。Claus Zittel2021原创论文pp12–14实际可读文字证支持原稿及不同写作背景。原R04-C06多字段和证据账修订，来源373→377，R04原8卡均provisional/0verified。

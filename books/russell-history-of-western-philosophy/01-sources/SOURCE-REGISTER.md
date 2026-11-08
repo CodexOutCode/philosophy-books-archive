@@ -614,3 +614,8 @@ R02原卡 **R02-C05** 已回写新的`historical_pressure`、`logical_pressure`�
 - **旧S46 SEP Friedrich Nietzsche** https://plato.stanford.edu/entries/nietzsche/ ，2026-06-25实质修订条目的第3、6.1、6.2节本轮重读；客观概述权力意志是心理／形上／价值表达等不同学术竞争，不当独立定案。 
 
 本轮只有原件、明确已读学者OCR及综述；仍未见一印实体图、手稿、完整引用二手争论文献及外部学术独审。所有变更限定Russell分书，不创建/启用/运行/触发GitHub Actions/CI；PR #41 Draft、不合并。
+
+
+## R04-F｜2026-11-08 引文原笔记真正识别
+
+新增S374–S377，来源定位373→377，原8张R04论点卡全部provisional/0verified，不造同义卡。**Russell p763–764**实际先明引《权力意志》女性舞蹈句，来自后编§943；后一条“女性羞耻”明确引JGB§232（生前1886出版），不能混成两条遗稿。新S374读取[后编德文§943](https://projekt-gutenberg.org/authors/friedrich-wilhelm-nietzsche/books/der-wille-zur-macht-ii/chapter/8/)1922电子文本及[1906编辑者后记](https://projekt-gutenberg.org/authors/friedrich-wilhelm-nietzsche/books/der-wille-zur-macht-i/chapter/28/)数字文本；新S375读[1913 Ludovici英语§943](https://www.gutenberg.org/files/52915/52915-h/52915-h.htm)（同Russell极似但`women` vs `woman`，不得硬认特定实体底本）。新S376实读[Nietzsche原笔记1885 KSA11 35[76]](https://ksa.apoliteia.ru/11_35)，原题给`Vermischte Meinungen und Sprüche`拟写序，**非《权力意志》作者定稿**。新S377读[Claus Zittel2021原创研究](https://iris.unive.it/bitstream/10278/3745124/2/Briefaufsaufsatz_Nietzscheforschung2021.pdf)印页12–14文字层：该清单与信札、身份/掩饰有关，不能直接当JGB第九章稿本核心；PDF screenshot尝试403，不能称已视觉校勘。1901初编是否含该句其他号码、1885原亲笔和34[65]异文、1906初印及Russell1945初印仍未核。正文[这里](../02-annotations/R04-f-will-to-power-943-origin-and-russell.md)，[矩阵](../03-comparisons/R04F-WILL-TO-POWER-943-TEXTUAL-STEMMA.md)。不运行/创建/触发/启用Actions/CI。
