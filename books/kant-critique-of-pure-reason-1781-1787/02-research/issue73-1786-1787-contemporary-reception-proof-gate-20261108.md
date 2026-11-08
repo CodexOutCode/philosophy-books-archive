@@ -290,3 +290,76 @@ AA XXI415:3–5、8–17基本是评论者对Phoronomie的怀疑：运动合成�
 本节只保存在Issue #73非盲文件；独立首轮不得阅读；不改PR #62及PR #66的Draft状态，不增加K127，不创建/启用/触发/运行Actions/CI。
 
 **状态**：AA04_489_NONCAUSAL_SAME_POINT / AA04_490_KINEMATICS_ONLY / AA04_497_CAUSAL_PREMISE_SEPARATE / AA21_416_TRUE_ATTRACTION_NOT_IMPACT / AA04_515_MECHANICS_NOT_ATTRACTION_RATIO / AA04_518_ATTRACTION_MASS_CLAIM / MANUSCRIPT_AND_NEWSPAPER_IMAGE_NOT_VISUAL / INDEPENDENT_BLIND_PENDING / PR66_DRAFT / NO_CI。
+
+
+---
+
+## 11. 2026-11-09｜真实吸引的施动—受动区别与机械第三律跨力种推广
+
+**身份**：Issue #73非盲协调侧的受限新研究，绝非独立审稿人冻结意见。此轮不重复K120—K126既有质量测定/第三律反模型，而是由AA IV514–515、518、536–538与544–545的**实际先后关系**，构造一个新的“施动来源—受动响应—反作用数值相等”辨析。引用的是AA学院版**可读德文数字转录**；并没有目视1786 Hartknoch原书目标页或手写散页Conv. IV41–42。
+
+### 11.1 关键原典顺序：康德已提出强主张，却未把所有主张并为一项
+
+| 锚点 | 直接原文中的功能 | 本轮必须保留的限制 |
+|---|---|---|
+| [AA IV512:5–16、18–32](https://korpora.org/kant/aa04/512.html) | 物理接触不只是空间的数学边界，而需**排斥力量的相互作用**；原初吸引不以接触为条件 | 对“互相作用”提供本体论/动力学框架，**不以句子本身直接规定可测量值相等** |
+| [AA IV514:19–39](https://korpora.org/kant/aa04/514.html) | 真吸引与碰撞、压力造成的假象区分；最后第38–39行已经引用“nach dem Gesetze der Gleichheit der Wechselwirkung”来讨论相互趋近 | **等量规律此时已被援引**，不能把它误记成在后来的机械第三律AA IV544之后才首次进入论证 |
+| [AA IV515:1–10](https://korpora.org/kant/aa04/515.html) | 这种反质量比的**运动规律**属于Mechanik，不是吸引力本身的强度比例规律；同磁铁加重木盒例说明二者可分离 | 不能以物体相对运动的大小直接倒推某种具体吸引力的大小 |
+| [AA IV518:12–24](https://korpora.org/kant/aa04/518.html) | 提出原初吸引与物质量成比例、遍及无限距离；区分Gravitation与Schwere及原初Elasticität | 这是康德**正文的理论主张**，不是本项目独立测量得到的经验质量定律；也不能独自证明所有种类的碰撞反作用等量 |
+| [AA IV536:9–23、537:1–10](https://korpora.org/kant/aa04/536.html)及[AA IV537](https://korpora.org/kant/aa04/537.html) | 机械运动传递预设动力学的吸引、排斥。康德明言接下来**只研究排斥所致压力、撞击**；对吸引的应用只在方向上有别，其余相同 | “只在方向线不同”是作者给出的普遍化依据，**不能当成已逐独立证明无论何种力都有同一强度交换规律** |
+| [AA IV537:12–26、538:1–11](https://korpora.org/kant/aa04/538.html) | 物质量是可动之物的数量；相对不同性质物质，只有在速度相同条件下以运动量比较 | 比较定义并不自动提供一个不依赖第三律的仪器及动力校准程序 |
+| [AA IV544:32–36、545:1–4](https://korpora.org/kant/aa04/544.html)及[AA IV545:25–35](https://korpora.org/kant/aa04/545.html) | 第三律是**一切运动传递**中作用、反作用等量；先援引一般共同体原则，再用绝对空间中的反质量比运动分配证明 | 从关系互反到数字等同，需要独立解释为什么所选的分配规则并不把结论预设进来 |
+
+**重要的阅读改进**：AA IV514–515提早引用等量规律与AA IV537的“只差方向”应同时放入证明图。过去若只读AA IV545–547，容易漏掉前章**早期援用**与下一章**跨力种推广**这两项不同的证明责任。康德自己并未把机械运动、吸引力强度、磁性与一般万有吸引混作一个量；这个最强正面文本必须完整呈现。
+
+### 11.2 两个不同的“质量比例”并非自动同一：施动源与受动者
+
+为精准表达新争点，引入以下**现代形式逻辑模型，非康德1786符号**：
+
+- 对每一物体i，s_i 表示其作为**施动源**向外施加某类吸引的强度参数；
+- r_i 表示它作为**受动者**对另一源的响应系数；
+- h(d)>0 表示对称的相距d的距离因子；
+- 两物体A、B彼此朝向的作用强度分别设为
+  F[A受B]=h(d)*r_A*s_B，
+  F[B受A]=h(d)*r_B*s_A。
+
+如果仅给“原初吸引施动强度与源的物质量成比例”，即 s_i=k*m_i，那么能得到
+
+  F[A受B]=k*h(d)*r_A*m_B，
+  F[B受A]=k*h(d)*r_B*m_A。
+
+**等量互反恰好另需** r_A/m_A=r_B/m_B，或等价地在全体物体上有r_i=λ*m_i。仅知道每一物体都相互吸引（r_i、s_i为正），以及每个源的强度与其物质量成正比，尚不足以推出这一比值普遍常数。
+
+一个用于**展示逻辑欠定而非历史归罪**的二体数值例：m_A=1、m_B=2，s_A=1、s_B=2，r_A=1、r_B=3，令h=1，则B对A的强度为2，A对B为3。双方真实相互趋近、源强度与质量正比、距离律相同，但两向力值不等。不能拿此例否定**强版康德的全部前提**：若康德把双方受动力量也视作同一质量比例结构，或者把“相互作用等量”直接包含进普遍先验原则，这个例子自然就**不满足**其更强前提。它只证明“一种较弱的源比例读法”**自身**无法独立推出第三律。
+
+**真正可裁决的闭合点**：能否在AA IV511–518与IV536–547找到**不借用AA IV514/545中的等量第三律**的理由，使所有真实吸引的r_i与其物质量m_i呈普遍一致比例，并进一步论证此规范为何适用于**压力、碰撞、排斥**？若前提先认定r_i∝m_i，本研究须将其记为新增量值假设；若将它证明为来自物质概念或第三类比，则需要具体句锚与推导，而不是把“共同体”当作“等强”的同义词。
+
+### 11.3 为什么磁铁/木盒例子是重要控制组，却不能随便反驳万有引力
+
+[AA IV515:5–10](https://korpora.org/kant/aa04/515.html)中的装重木盒的磁铁，是康德自己提供的**同一吸引源、改变所带的普通物质量、观察相对运动**的区分案例：木盒不增加磁吸引强度，运动结果仍变化。这可排除“所有运动效果变化都等于该具体吸引强度增加”这一粗读。
+
+但康德并没有由此主张**原初万有吸引不与物质量成比例**。相反，他在AA IV518直接主张这种关系。故必须区别三种命题：
+
+1. 普遍原初吸引的性质及源物质量比例（关于Grundkraft/Gravitation的作者主张）。
+2. 磁性等某种具体吸引源的力值变化（同一磁铁加木盒并不能增强磁性）。
+3. 接触斥力传递中作用与反作用的通用等量（机械第三律的论证目标）。
+
+这三者不是一项从观测相对运动直接得出的单一规律。即使1成立、2得到解释，也还不能自动从中推出3。**此为限制性证明责任，不是康德物理学被证明失败的宣判**。
+
+### 11.4 对后世解释的有界引用：数学形式与物理因果不应互相冒充
+
+**新增真实全文网页阅读**：Michael Bennett McNulty, “What Mathematics and Metaphysics of Corporeal Nature Offer to Each Other: Kant on the Foundations of Natural Science,” *Kantian Review* 28(3), 2023, pp397–412，开放获取全文：https://www.cambridge.org/core/journals/kantian-review/article/what-mathematics-and-metaphysics-of-corporeal-nature-offer-to-each-other-kant-on-the-foundations-of-natural-science/98E42D8506877A7064A9A2248D799FA7 。已阅读引言、第2–4节及相关脚注（非仅摘要，亦非校勘原始文献）。其竞争性重构把**数学的形式奠基**与**形而上学关于存在及因果作用的质料奠基**严格区分；数学组合的正确性并不直接回答实际物质为何有某特定因果力。
+
+这给本轮二参数模型的**诠释边界**而不是“现代学者正式赞同本研究反模型”：McNulty并未在该论文里用这里的s_i/r_i模型验证Kant第三律，其主要目标是讨论数学/形而上学的分工。我们只借其警惕从形式上可构造的运动向具体动力量值跨层跳跃。
+
+**另一竞争研究可核身份但未读全文**：Martin Carrier, “Kant’s Mechanical Determination of Matter in the Metaphysical Foundations of Natural Science,” *Kant and the Sciences*, ed. Eric Watkins (Oxford UP, 2001), 117–135，出版页及摘要https://academic.oup.com/book/12677/chapter-abstract/162677500 。公开摘要明确将**引力式称重**与**碰撞/压力机械质量测度**之间的关系作为问题；此处不得用它的摘要冒充Carrier已证明康德第三律循环或已经驳回循环。
+
+### 11.5 本轮独立于既有结论的净交付
+
+**真正新增**：由AA IV514前置“等量规律”援用、IV515的吸引强度/运动律区分、IV537从排斥到吸引的方向推广，以及IV518的原初吸引源比例，提出**两个质量比例角色（源强度s_i与受动响应r_i）必须单独识别**这一受限、可检验命题。由此把“为何有真实吸引”与“为何双方可测作用等强”拆开，指出要用哪项证据才能让二者接合。
+
+**不能声称完成**：1786 Hartknoch原印页图、AA IV540/541的本轮逐行德文再校（网页入口仍出现访问错误，已有仓库前轮阅读有效但本节不追加伪新阅读）、手稿Conv.IV41–42实物图、Issue #73独立审稿冻结结果。**没有**把1个开放桥梁膨胀成多个K编号，也**没有**声称制造了可满足康德最强先验条件的决定性反例。
+
+后续只建议真正有新增事实时复查AA IV540–541的称重叙述及其测量程序，或者在可访问的1786初版图上比较AA IV514–515/537的措辞。独立审稿前严禁下发本文件；PR #66保持Draft，不合并，不创建/启用/触发/运行Actions/CI。
+
+**状态**：DYNAMICAL_SOURCE_VS_RECIPIENT_PARAMETER_DIAGNOSTIC / AA04_514_PRIOR_EQUALITY_USE / AA04_515_MOTION_LAW_NOT_FORCE_RATIO / AA04_518_PRIMITIVE_ATTRACTION_PROPORTIONAL_CLAIM / AA04_537_REPULSION_TO_ATTRACTION_DIRECTION_EXTENSION / MODERN_COUNTERMODEL_WEAK_PREMISE_ONLY / MCNULTY_2023_FULL_HTML_RELEVANT_SECTIONS_READ / CARRIER_2001_ABSTRACT_ONLY / ISSUE73_NONBLIND / PR66_DRAFT / NO_CI。
