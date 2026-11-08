@@ -3486,6 +3486,44 @@
       "read_scope": "2026-11-08 R06-E read official JSTOR public chapter listings for 2013 Allan Bäck English translation Al-Ibārā Part One and Part Two; Introduction publisher excerpt explicitly states it translates Khudayri et al Cairo1970 edition and that the ostensibly critical edition requires corrections. Chapter Ten 'The Principle of Non-Contradiction and Future Contingent Propositions' appears English-translation pages92–102, starts with [66,5] corresponding to original Arabic editor page/line. Chapter IV in second part 'Modal Propositions' English pp139–151 starts [112,5]; note separate page systems. Restricted JSTOR redirected chapter XML to preview, not full book. CiNii Japanese national official record confirms Arabic work as Part Three of al-Shifa Logic and Cairo1970 edition, two listed Japanese library holdings.",
       "supports": "Independent exact edition and chapter mapping as translation metadata; proper source-tier warning about editorial corrections before treating Tozzi's English excerpts as direct edition collation.",
       "does_not_support": "Full 2013 English translation or Arabic original 1970 pages70–76, paid JSTOR chapter content, primary manuscript apparatus, agreement with Tozzi on a specific modal reading."
+    },
+    {
+      "id": "S390",
+      "type": "Avicenna_al_Najat_Fakhry1982_edition_page64_scanned_primary_print",
+      "url": "https://muslimphilosophy.com/books/najat.pdf",
+      "access": "DIRECT_SCANNED_PRINT_IMAGE_WEB_PDF_SCREENSHOT_INDEX31_PRINTED_P64_SUCCESS_NOT_MANUSCRIPT",
+      "read_scope": "2026-11-08 R06-F directly visually inspected scan: PDF index0 cover confirms Majid Fakhry editor 1982 Beirut Dar al-Afaq al-Jadida; index30 shows printed pp62–63, index31 printed pp64–65. On p64 author Arabic reads وارتفع الاختيار والاستعداد and زيد يمشي / زيد ليس يمشي. Same PDF extracted text falsely turns يمشي into يحيى. Contrast with S387 Wikisource الاختبار. Edition-level finding only; no ancient codex checked.",
+      "supports": "1982 printed Arabic reading ikhtiyar choice and walks example confidently visually verified.",
+      "does_not_support": "original eleventh-century text or all manuscripts, original 1970 Al-Shifa Al-Ibara, externally reviewed philosophical interpretation."
+    },
+    {
+      "id": "S391",
+      "type": "Encyclopedia_of_Avicenna_Terminology_quotation_and_volume_bibliography",
+      "url": "https://najafdesertlibrary.com/book/موسوعة-مصطلحات-ابن-سينا-الشيخ-الرئيس/v/1/p/916",
+      "additional_url": "https://najafdesertlibrary.com/book/موسوعة-مصطلحات-ابن-سينا-الشيخ-الرئيس/v/1/p/33",
+      "access": "SECONDARY_ARABIC_EDITED_QUOTATION_AND_BIBLIOGRAPHY_DIRECT_READ",
+      "read_scope": "2026-11-08 R06-F read encyclopedia p916 quotation والاختيار والاستعداد, cited كنج 27،3; abbreviation not resolved to exact exemplar. Bibliography p33 explicitly distinguishes al-Shifa Logic al-Madkhal1951, al-Maqulat1959, al-Ibara1970. Does not provide new manuscript facsimile.",
+      "supports": "Different editorial route also prints ikhtiyar, and supports specific 1970 al-Ibara volume bibliographic anchor.",
+      "does_not_support": "Two independent medieval witnesses or identified exemplar underlying abbreviated citation."
+    },
+    {
+      "id": "S392",
+      "type": "British_Library_Qatar_Digital_Library_AddMS16659_al_Najat_metadata",
+      "url": "https://qdl.qa/en/archive/81055/vdc_100148048612.0x000007",
+      "access": "OFFICIAL_MANUSCRIPT_CATALOG_METADATA_ONLY",
+      "read_scope": "2026-11-08 R06-F read catalog for Add MS16659 fols35r–100v, dates 1182 AH (not CE), copied from 1593 Rome Medicean printed edition according to catalog; logic fols35v–51v. No folio text transcribed. Print-derived eighteenth-century witness cannot serve as independent pre-1593 manuscript.",
+      "supports": "Copy provenance, scope and chronology, preventing false claim of independent ancient manuscript collation.",
+      "does_not_support": "Direct reading of variant word or ancient original, direct 1593 print collation."
+    },
+    {
+      "id": "S393",
+      "type": "Al_Shifa_Logic_1952_set_level_vs_1970_specific_Ibara_volume_catalogs",
+      "url": "https://books.google.com/books/about/الشفاء.html?id=nxIhzgEACAAJ",
+      "additional_url": "https://femenrev.persee.fr/authority/1572798",
+      "access": "BIBLIOGRAPHIC_METADATA_ONLY_GOOGLEBOOKS_COLLECTION_AND_PERSEIDE_AUTHORITY",
+      "read_scope": "2026-11-08 R06-F read Google Books composite Logic volumes1–3 record carrying 1952 date; Perséide authority specific Al-Shifa vol3 al-Ibara edited Mahmoud al-Khudayri Cairo1970; compare S389 CiNii1970 and S388 Suad al-Juwayni article printed p98 footnote that instead cites al-Ibara Cairo1952. Source-date granularity explains likely confusion but no physical alleged 1952 vol3 inspected.",
+      "supports": "Series-level 1952 differs from volume-specific 1970 and 2018 footnote needs cautious attribution.",
+      "does_not_support": "Proof that no vol3 ever printed 1952 or access to 1970 original text."
     }
   ]
 }

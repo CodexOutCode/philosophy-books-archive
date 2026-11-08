@@ -199,3 +199,8 @@
 ## R06-E（2026-11-08）｜真假命题的语义细分与原阿语词形疑点
 
 本轮在新[论证研究](R06-e-bivalence-textual-witness-translation-crux.md)中将Tozzi2025 TEXT5的三方案与EXH/DET/BIV/COND四层逻辑展开，不把“未确定真值”偷作第三真值，也不将“两边穷尽”强行推成单句此刻二值已定。**出现真实对照问题**：《拯救书》阿文网络文本`الاختبار`与Tozzi转引Ahmed2011的choice/`الاختيار`不同，未见可信印本，不判错（LOCUS-R06E-02）；此外新2018阿语学者论文通过可读原文讨论伊本·西那翻译/讲解/诠释的真实哲学增量，并提出1952/1970编辑版本出处错位（LOCUS-R06E-01）。来源卡387→389，本轮不新增同义研究卡，R06仍20项provisional。详情[矩阵](../03-comparisons/R06E-TRUTH-DETERMINACY-EDITION-MATRIX.md)。
+
+
+## R06-F（2026-11-08）｜原阿文扫描纸本核字（不等于《解释篇》校勘）
+
+[研究全文](R06-f-najat-printed-ikhtiyar-and-edition-provenance.md)中已实际读Fakhry1982《النجاة》PDF index31原印p64，确认الاختيار而非旧网页الاختبار；同图证明PDF提取文字“زيد يحيى”是يمشي的OCR错字。术语百科p916另支持选择；QDL AddMS16659是1182**伊历**、复制1593罗马印本而非早期独立抄本。具体《العبارة》1970第三卷与1952系列级书目不应混写。来源389→393，R06研究卡仍20 provisional/0verified。另一书1970原阿文目标仍未可读，不跑Actions/CI。
