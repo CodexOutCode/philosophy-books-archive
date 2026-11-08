@@ -1967,3 +1967,10 @@ Buek引述学院版编者Alois Höfler在比较Worms Paulus-Museum诸藏本后�
 **确实完成**：1903学院版轻量分卷关键AA页图目视、1909 Buek前言新哲学读段、参考系加速与真实力值的形式辨析。**没有完成**：1786 Hartknoch原印AA IV540/545/547/549对应的页图/异文，1909 Buek前言影像，以及Issue #73独立盲审冻结。下一步先于任何新的反模型与编号：拿到1786初印关键内页，或者由隔离的真实独立审稿人完成阶段一；新段落仍严格不可提前发给其首审。
 
 标签：AA1903_LIGHTWEIGHT_FACSIMILE_VISUAL / NOT_1786_ORIGINAL / BUEK1909_FRAME_EPISTEMOLOGY_TEXT_READ / BUEK_PAGE_IMAGE_BLOCKED / GALILEAN_FRAME_INVARIANCE / ACCELERATING_COM_FRAME_PSEUDOFORCE / QUANTITY_BRIDGE_OPEN / INDEPENDENT_REVIEW_UNSTARTED / PR66_DRAFT / NO_CI。
+
+
+---
+
+## 2026-11-08｜1786–1787 同时代评论的独立阅读（索引，不重复抄写）
+
+新增非盲实质研究文件：books/kant-critique-of-pure-reason-1781-1787/02-research/issue73-1786-1787-contemporary-reception-proof-gate-20261108.md（提交 efc36cac5e67c25ae1c85940de6c540e9913805c）。直接阅读经1991年历史评论重排OCR呈现的1786-05-09《Allgemeine Literatur-Zeitung》预告、1786-12-02《Göttingische Anzeigen》运动学→动力力值质疑、1787-03-05《Jenaische gelehrte Anzeigen》相对空间与原初力疑虑，以及1787-03-10《Neueste critische Nachrichten》**明确称赞等量作用—反作用证明**。请不要混同四篇评论；原报纸页图与1786初版目标内页依旧未目视。此证据有助定位“从几何运动关系到物理作用”跨层问题，但既非康德初版原印校勘、亦非Issue #73独立盲审冻结结论。PR #66保持Draft、K127未启动、未运行CI。
