@@ -1908,3 +1908,62 @@ Buek引述学院版编者Alois Höfler在比较Worms Paulus-Museum诸藏本后�
 - **节制停止**：未取得新可读原始目标图或合规的真人独立审稿结果，不继续机械追加无差异的K编号/反例清单。下一步优先：合法可访问的1786原书内页影像；其次是与作者材料隔离的第一阶段独立报告。PR #66仍Draft，K127继续暂停，绝不启动CI。
 
 **证据标签**：`HOEFLER_1900_P139_141_PDF_TEXT_READ` / `HOEFLER_1900_IMAGE_403_NOT_VISUAL` / `HOEFLER_1904_SEPARATE_SOURCE` / `NEWTON_MOON_HISTORICAL_CLAIM_NOT_PRIMARY_REVALIDATED` / `TORRICELLI_MARIOTTE_QUAL_QUANT_DISTINCTION` / `1786_BSB_2024_CATALOG_ONLY` / `FIRST_EDITION_PAGE_STILL_BLOCKED` / `BLIND_REVIEW_UNSTARTED` / `PR66_DRAFT` / `NO_CI`.
+
+
+---
+
+## 原典与论证补证 2026-11-08｜1903学院版轻量页图、Buek1909参照系读法及加速坐标系检验
+
+**边界**：本节是Issue #73非盲协调侧的新阅读与可复算诊断；没有取得1786 Hartknoch初版目标页，也没有独立盲审者的第一阶段冻结报告。Buek的1909解释不是1786康德本人的论证。原PR #66维持Draft；PR #62冻结不改；不启动K127，不创建或触发Actions/CI。
+
+### W1. 找到并实际目视可复用的1903学院版分卷PDF
+
+**新增轻量校本入口**：[1903学院版第四卷《自然科学的形而上学初始根据》单篇PDF](https://upload.wikimedia.org/wikipedia/commons/6/6c/Immanuel_Kant%27s_gesammelte_Schriften._Band_4_-_Metaphysische_Anfangsgr%C3%BCnde_der_Naturwissenschaft.pdf)，[Wikimedia馆藏说明](https://commons.wikimedia.org/wiki/File:Immanuel_Kant%27s_gesammelte_Schriften._Band_4_-_Metaphysische_Anfangsgr%C3%BCnde_der_Naturwissenschaft.pdf)注明来源于1903学院版，Alois Höfler编辑，约2.86MB、105页。
+
+通过网页PDF截图真正目视下列0基页序（只适用这份单篇PDF，不适用整卷/其他馆藏）：p80对应印刷AA IV541；p82对应IV543；p84对应IV545；p85对应IV546；p86对应IV547；p88对应IV549。这些实测值构成临时映射“PDF零基索引＝AA IV印刷页码－461”；**只在列出各页上登记已目视**，其他页不能由公式推算而假称已看。p87（预计IV548）截图本轮超时，未验收。
+
+实际目视的重要句锚如下：
+
+1. **AA IV545**：康德以“kein Grund da ist, einem von beiden mehr davon als dem anderen beizulegen”（没有理由将更多运动份额归给一方）支持分配对称性；这个理由是否足以唯一决定**物理上质量加权的量值变化**，是独立证明的具体缺口，不能把“对称理由”直接计为“等量规律已证”。
+2. **AA IV546 Fig.5**：印页显示A、B、c、d点及AB、Ac、Bc速度段，把静止目标的撞击模型转换为互相相对运动。这是从运动学分割向动力学定律推进的显式位置；数学构造可用，并不意味着动力学的等量规则已经获得无关前提的证明。
+3. **AA IV547脚注**：鲜明区分Phoronomie中任意按空间关系重描绘运动与Mechanik中有另一物体阻抗时“nicht mehr beliebig, sondern nothwendig”的运动归属。细读所提出的实际证明责任是：**不任意**为何进一步强制得出**等量、相反、且质量加权**的唯一变化，而不只是由“物理约束存在”推出“某种约束存在”。
+4. **AA IV549**：在“Anmerkung 1”中康德宣称其构造把作用—反作用的等量作为运动传递的必要条件，并指出Newton不敢先天证明而诉诸经验。研究应认真对待这个更强的先天论证目标；不能借后世解释者降低为单纯经验归纳，再轻易宣布康德“部分通过”。
+
+等级只升级为：AA1903_EXCERPT_IMAGE_VISUAL_P541_543_545_546_547_549。新发现是一个可稳定调用的小体积校本路径，不等于1786初印文本或异文已完成验收。
+
+### W2. Buek 1909导论XXXIII–XXXV：不是单纯异印编目，而是参照系认识论
+
+[Otto Buek编《Immanuel Kants kleinere Schriften zur Naturphilosophie》，1909](https://upload.wikimedia.org/wikipedia/commons/e/ed/Immanuel_Kants_kleinere_Schriften_zur_Naturphilosophie_%28IA_immanuelkantskle01buek%29.pdf)此前只被本文件用于追踪1786/1787/1800版本差别。这轮**新阅读**其前言印刷XXXIII–XXXV的解析正文（网页解析行约4919–5085、5148–5279），得到另外三项实际内容：
+
+- **正面评价**（XXXIII–XXXIV）：Buek指出康德改以惯性定律替代“惯性力”，同时改进互相作用原则的表述。这是他认为康德力学具有进步性的核心，并不是将康德简单贬为“混淆物理量”。
+- **实在运动与相对运动**（XXXIV）：Buek同时区别运动学任意参照关系与力学的物理运动认定，承认“真实运动”如何确定是实质问题。
+- **法则与参照系的依赖关系**（XXXV）：如果凭借力学定律确定何者真正运动，这种确定本身就相对于所采用的法则；Buek并不把这些定律视为无条件和不可修正的终极权威。
+
+这与本项目上轮Höfler 1900论题相关、但不同：Höfler强调经验校准与发现循环可被拆分或由其他证据解开；Buek1909更直接追问“**用定律担保参照系，又用被担保的参照系证明定律**”的正当性次序。
+
+**限制**：PDF原件约17.1MB，网页页图截图请求因内容长度限制失败。本轮只读可解析正文，未目视该PDF印刷XXXIII–XXXV；证据等级为BUEK1909_INTRO_PARSED_TEXT_READ / NOT_PAGE_IMAGE_VISUAL。以上是Buek1909的后世解释，绝非康德1786自己承认先天证明失败。
+
+### W3. 伽利略系与加速质心系的分拆：更严格地检验“运动对称分配→等强”
+
+这是现代数学诊断，不能当作康德1786原文表述。
+
+设质量固定的两个物体，M=mA+mB，质心位置X=(mA*xA+mB*xB)/M，V=dX/dt。在采用通常力学方程m_i*d²x_i/dt²=F_i的前提下，有：
+
+    F_total = FA+FB = M*d²X/dt².
+
+**第一步，只变换惯性坐标系**。取x_i'=x_i-a-u*t，其中a和u为常数（位置平移和匀速平移）。此时d²X'/dt²=d²X/dt²，故F_total不变。任何伽利略变换都不能把真实的非零质心加速度“挑选”掉。另一方面，每一瞬间总有mA*(vA−V)=−mB*(vB−V)，它仅是质心速度的代数定义，不能证明FA=−FB。
+
+**第二步，特意选择随质心加速的坐标**。令x_i'=x_i-X(t)，于是X'恒为0；但对应的运动方程变成：
+
+    m_i*d²x_i'/dt² = F_i − m_i*d²X/dt².
+    sum_i(m_i*d²x_i'/dt²) = F_total − M*d²X/dt² = 0.
+
+右端减去m_i*d²X/dt²的项是坐标加速引入的**惯性/伪力项**。因此在这一坐标内两体“有效力”合计为零，只是依照质心原点定义所得的恒等式，不代表真实相互作用力FA与FB已等量相反。若事先以物理闭合二体且恒定质心速度为前提，自然得到零总力；问题恰是不能偷偷把这个强前提当成已经独立证明的第三法则。
+
+**更精确的证明闸口**：AA IV545–547应给出为什么其“绝对空间中反质量比分配”的参照场所，具有可用于非加速动力学推导的**独立资格**；或者明确从原始相互作用力/空间形式中另行导出独立的零总力条件。不能凭代数任意改写运动关系或选择一个带伪力的坐标就宣称普遍等量作用—反作用已经证明。同样，也不能因这种现代反例便断言已经穷尽并否定康德可能的更强先验论证。
+
+### W4. 有界收束与下游
+
+**确实完成**：1903学院版轻量分卷关键AA页图目视、1909 Buek前言新哲学读段、参考系加速与真实力值的形式辨析。**没有完成**：1786 Hartknoch原印AA IV540/545/547/549对应的页图/异文，1909 Buek前言影像，以及Issue #73独立盲审冻结。下一步先于任何新的反模型与编号：拿到1786初印关键内页，或者由隔离的真实独立审稿人完成阶段一；新段落仍严格不可提前发给其首审。
+
+标签：AA1903_LIGHTWEIGHT_FACSIMILE_VISUAL / NOT_1786_ORIGINAL / BUEK1909_FRAME_EPISTEMOLOGY_TEXT_READ / BUEK_PAGE_IMAGE_BLOCKED / GALILEAN_FRAME_INVARIANCE / ACCELERATING_COM_FRAME_PSEUDOFORCE / QUANTITY_BRIDGE_OPEN / INDEPENDENT_REVIEW_UNSTARTED / PR66_DRAFT / NO_CI。
