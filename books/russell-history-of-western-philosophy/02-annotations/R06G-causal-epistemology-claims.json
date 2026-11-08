@@ -1,0 +1,30 @@
+{
+  "batch": "R06-G",
+  "schema_version": "0.1",
+  "status": "provisional_not_independently_reviewed",
+  "scope": "Cross-author original-Arabic dialogue and causal epistemology distinct from R06-B one-author translation cards",
+  "previous_r06_claims": 20,
+  "added_r06_claims": 1,
+  "total_r06_claims": 21,
+  "claims": [
+    {
+      "id": "R06G-C01",
+      "focus": "安萨里—伊本·鲁世德原阿文论争的因果认识论：观察伴随/真实能力/科学证明条件",
+      "russell_locator": "S76 Russell Fourth Printing transcription Book II PartII ChX labeled p425–427; Russells generalization that Algazel rejects independent speculation and that Arabic philosophy was mainly transmitter, without claiming Russell quotes these Arabic sentences",
+      "primary_locator": "S394 al-Ghazali Tahafut discussionXVII original Arabic online whole argument including causal necessity, two maslak, epistemic reply; S395 Ibn Rushd Tahafut al-Tahafut Arabic Dar al-Fikr pagination pp289–292 direct original text; SEP S80 recent specialist analysis confirms opponent/answer topology",
+      "strongest_reading": "Al-Ghazali blocks inference from co-occurrence to unique self-sufficient causes and offers immediate creation or changed natures/conditions while retaining reliable knowledge. Ibn Rushd grants possible external causes and fire blockers, yet argues genuine causal dispositions are indispensable for definitions, demonstrative reason and science.",
+      "critical_pressure": "Ghazali's divinely generated stable knowledge may not independently justify why expectation remains reliable; Averroes' no-causes-no-knowledge argument attacks a much stronger denial than Ghazali's narrower no-unique-cause-from-observation thesis. Two modern online Arabic editor-transcriptions are not autographs or first-printed Arabic editions; no independent philosophical peer review.",
+      "positive_appraisal": "Shows an actual endogenous Arabic philosophical dispute about evidential sufficiency, metaphysical powers and conditions of knowledge, not a mere two-word report of orthodox rejection/Aristotle translation. Retains Russell's useful Latin-reception account.",
+      "revision_trigger": "Read Ibn Rushd continuation pp293–301 and Ghazali Tahafut discussionXX Arabic passage giving both routes, plus independent manuscript or critical edition of each; do not upgrade general claim from one local argumentative page.",
+      "source_ids": [
+        "S76",
+        "S80",
+        "S88",
+        "S394",
+        "S395"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    }
+  ]
+}

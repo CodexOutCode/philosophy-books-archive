@@ -3524,6 +3524,24 @@
       "read_scope": "2026-11-08 R06-F read Google Books composite Logic volumes1–3 record carrying 1952 date; Perséide authority specific Al-Shifa vol3 al-Ibara edited Mahmoud al-Khudayri Cairo1970; compare S389 CiNii1970 and S388 Suad al-Juwayni article printed p98 footnote that instead cites al-Ibara Cairo1952. Source-date granularity explains likely confusion but no physical alleged 1952 vol3 inspected.",
       "supports": "Series-level 1952 differs from volume-specific 1970 and 2018 footnote needs cautious attribution.",
       "does_not_support": "Proof that no vol3 ever printed 1952 or access to 1970 original text."
+    },
+    {
+      "id": "S394",
+      "type": "Al_Ghazali_Tahafut_al_Falasifa_discussion_17_original_Arabic_digital_transcription",
+      "url": "https://ar.wikisource.org/wiki/تهافت_الفلاسفة_(الغزالي)",
+      "access": "DIRECT_AUTHOR_ARABIC_ONLINE_TRANSCRIPTION_DISCUSSION17_BOUNDARY_READ_NOT_SCANNED_CRITICAL_ARABIC_EDITION",
+      "read_scope": "2026-11-09 R06-G directly read al-Ghazali Tahafut al-Falasifa discussion17 original Arabic in Wikisource lines588–611, including first position fire/cotton, al-husul indahu vs bihi, second position and two maslak responses, epistemological objection book turning into a boy, answer that God creates stable knowledge; second route changes fire/bodies' properties and accelerates material transformations. Crosschecked edited transcription in books.islam-db.com/book/تهافت_الفلاسفه/151-162 attributed to Sulayman Dunya, but did not obtain photographic page or a formal Arabic variant apparatus; Wikisource and secondary transcriptions may share ancestry.",
+      "supports": "Original-language text for distinction of concomitance and causal agency; three opponent positions vs two paths within second; epistemic reply and natural-property alternative; original problem's primary motivation is possibility of miracles.",
+      "does_not_support": "Arabic autograph, exact independent manuscript reading, that al-Ghazali claims every causal relation in all ontologies absent, or that modern Humean induction was already established."
+    },
+    {
+      "id": "S395",
+      "type": "Ibn_Rushd_Tahafut_al_Tahafut_discussion17_Arabic_reply_Dar_al_Fikr_text",
+      "url": "https://ablibrary.net/book_content/b/8193/290",
+      "access": "DIRECT_AUTHOR_ARABIC_PRINT_PAGINATED_ONLINE_TEXT_P289_TO292_NOT_PHOTOGRAPHED_FIRST_EDITION",
+      "read_scope": "2026-11-09 R06-G directly read Ibn Rushd Tahafut al-Tahafut first natural-science issue responding to al-Ghazali discussion17, Dar al-Fikr Beirut online Arabic transcribed pp289–292 (page 289 quote, p290 'قلت' original reply, p291 specific natures and fire-blocking causal relations, p292 knowledge/definition/proof consequences and external assistance). Also crosscheck usul.ai/ar/t/tahafud-tahafud/494 for standalone paragraph on cognition by causes; no image-scanned original print or critical manuscript apparatus.",
+      "supports": "Direct Arabic philosophical counterargument: distinguishing sensory causal powers from question of causal self-sufficiency, explicit inhibitory intermediates to fire, grounding knowledge/definition/demonstration in causes, not a simple unconditional fire always burns claim.",
+      "does_not_support": "That every cause suffices without conditions, historical proof of any specific fire miracle, complete all of Ibn Rushd's book read, or independent scholarly verdict on the debate."
     }
   ]
 }
