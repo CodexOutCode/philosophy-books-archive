@@ -33,7 +33,7 @@
       "russell_locator": "S76 Russell B2 PartII ChX web witness, Ibn Rushd's religious-philosophical originality underrepresented rather than explicit quoted mistake.",
       "primary_locator": "S401 al-Jabiri1998 edited Arabic Ibn Rushd al-Kashf §§284–318 printed pp186–194, especially §§295,297–305,308–317. Cross R06-H original Ibn Rushd Tahafut reply S396 pp295/296/300; Ibn Sina possible-through-another issue also pp113–114 in S401.",
       "strongest_reading": "He rejects both absolute human self-creation and absolute compulsion. Human capacities for opposites must combine with favorable external causes and absence of blockers; desires themselves follow imagined/assented external presentations. A sequence of natural internal/external reasons under divine providence fixes when action occurs; comprehensive divine knowledge of causes underwrites foreknowledge. Secondary causes retain reality/efficacy for accidents, while creation of substances belongs properly to God. This reveals a precise conditional model and conceptual consistency with his criticism that denying secondary causes undercuts knowledge.",
-      "critical_pressure": "If the antecedent causes also govern the rise of desire and stable action timing, how is responsibility more than causally conditioned 'compatibilist'-type agency? Modern term compatibilism is analytical analogy, not his self-designation. Divine knowledge that brings causes into being is not the same as neutral prediction, and may deepen modal pressure. His substance/accident distinction could be challenged on concrete biological transformation and must not be mechanically equated with Ghazali's separate options. Digitized text is 1998 edited Arabic not personally verified page photographs or all earlier codices. R06-K real alternate model S402 divine power chapter lines284–304 opposes human/every created thing’s independent efficient efficacy while asserting human created power and voluntary/involuntary differentiation. It is not the same as Averroes' intrinsic natural powers plus enabling conditions S401 §§295–317, even if both want to preserve moral accountability and reliable ordinary experience. Marmura1994 S404 publisher abstract explicitly favors single direct divine power in THIS treatise; SEP S80/Griffel work-wide qualification that Ghazali tolerates mediated causal accounts in other disputations must not be silenced.",
+      "critical_pressure": "If the antecedent causes also govern the rise of desire and stable action timing, how is responsibility more than causally conditioned 'compatibilist'-type agency? Modern term compatibilism is analytical analogy, not his self-designation. Divine knowledge that brings causes into being is not the same as neutral prediction, and may deepen modal pressure. His substance/accident distinction could be challenged on concrete biological transformation and must not be mechanically equated with Ghazali's separate options. Digitized text is 1998 edited Arabic not personally verified page photographs or all earlier codices. R06-K real alternate model S402 divine power chapter lines284–304 opposes human/every created thing’s independent efficient efficacy while asserting human created power and voluntary/involuntary differentiation. It is not the same as Averroes' intrinsic natural powers plus enabling conditions S401 §§295–317, even if both want to preserve moral accountability and reliable ordinary experience. Marmura1994 S404 publisher abstract explicitly favors single direct divine power in THIS treatise; SEP S80/Griffel work-wide qualification that Ghazali tolerates mediated causal accounts in other disputations must not be silenced. R06-L meaningful independent precursor comparison: later Juwayni al-Nizamiyya S407 invokes a chain 'action by created ability; ability and motives by God; divine knowledge of fixed outcomes', approaching Ibn Rushd al-Kashf S401's multi-layer account but NOT thereby proving Juwayni accepted Aristotelian natural substances/secondary causes, nor direct historical transmission. Earlier Juwayni Irshad p95–96 S406 explicitly rejects derivative movement of pushed stone as the agent's action, opposing easy assimilation across authors or work phases.",
       "positive_appraisal": "Direct cross-work verification tying R06-H natural causal powers to R05/R06 future contingent knowledge, resisting both cartoon fatalism and ahistorical claims of liberal free will.",
       "revision_trigger": "Compare original Kashf chapter §299–317 across manuscripts, Tahafut XVII full critical Arabic and Ibn Rushd causes/foreknowledge analysis against scholar counter-interpretations; examine concept of divine causal knowledge vs real alternatives with explicit modalities.",
       "source_ids": [
@@ -42,11 +42,14 @@
         "S397",
         "S401",
         "S402",
-        "S404"
+        "S404",
+        "S406",
+        "S407",
+        "S408"
       ],
       "status": "provisional",
       "independent_review": false,
-      "last_targeted_review_batch": "R06-K"
+      "last_targeted_review_batch": "R06-L"
     }
   ]
 }

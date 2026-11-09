@@ -31,7 +31,7 @@
       "russell_locator": "S76 Russell B2 PartII ChX web witness; chapter lacks a faithful mutual presentation of al-Iqtisad-created power and al-Kashf internal/external enabling causes.",
       "primary_locator": "S402 original Ghazali al-Iqtisad Arabic power chapter lines276–304: human voluntary vs trembling, two powers on one act, God alone creates act and human created power (kasb), movement of hand/bracelet/water and cotton/fire as concomitance rather than produced events; S403 Khalili edited witness p45 on relative possibilities. S401 Ibn Rushd al-Kashf p188–194 original al-Jabiri digitization on external causes and human power; S404 Marmura1994 publisher abstract focused interpretation; S80 SEP Griffel 2026 other Ghazali discussions qualifier.",
       "strongest_reading": "Al-Ghazali rejects both denying human voluntary power and granting created human power independent production. God directly creates the willing body’s movement and co-created ability; human power relates to it but is not efficient maker. He calls relation acquisition (kasb). He also argues observed generation of movement in another thing is not sufficient to prove one created event produces another, while necessary conditions and custom-associated effects must be distinguished. Ibn Rushd's natural powers can genuinely affect a result if outside causes cooperate and impediments are absent, so natural and psychological causality is not just temporal coincidence, although not isolated self-sufficiency. Both accept accountable behavior and divine overarching causes but offer incompatible mechanisms.",
-      "critical_pressure": "The human power that has no efficient effect looks hard to distinguish from impotence even when distinct phenomenologically (al-Ghazali explicitly tackles this objection); Ibn Rushd’s own desires are triggered by antecedent conditions, pressuring moral alternative possibility. S404 Marmura's strict direct-cause reading is based on a publisher ABSTRACT; do not claim full article read or that it closes Griffel S80 debate about al-Ghazali's entire career. Relative necessity given divine willing or knowledge must not be conflated with absolute event necessity; shared modal vocabulary does not imply shared cosmology.",
+      "critical_pressure": "The human power that has no efficient effect looks hard to distinguish from impotence even when distinct phenomenologically (al-Ghazali explicitly tackles this objection); Ibn Rushd’s own desires are triggered by antecedent conditions, pressuring moral alternative possibility. S404 Marmura's strict direct-cause reading is based on a publisher ABSTRACT; do not claim full article read or that it closes Griffel S80 debate about al-Ghazali's entire career. Relative necessity given divine willing or knowledge must not be conflated with absolute event necessity; shared modal vocabulary does not imply shared cosmology. R06-L adds actual third author Juwayni cross-work tension: in early Shamil S405 pp62/202 created power may relate as kasb without creating same thing in the same respect, and in al-Irshad S406 pp79–80/94–96 he limits derivative human production including arrow’s delayed consequences. Yet in later-attributed Nizamiyya S407 author pp99–105 he explicitly argues no causal effect would undermine normative responsibility and human acts truly arise through created capacity under divine causal creation. Thus Ghazali al-Iqtisad cannot stand for a timeless unified Ashari doctrine nor can Juwayni's own books be flattened into one phase. This is comparative author-text evidence, not proof Ghazali adopted Nizamiyya.",
       "positive_appraisal": "A real precise cross-author objection about what 'capacity' and 'cause' mean, not a rhetorical triumph of science over religion; avoids erasing serious liability of each theory.",
       "revision_trigger": "Get Marmura1994 full paper (including translation and critique of kasb) via legal library, then compare the editor's cited Ankara1962 Ghazali pp80–99; examine al-Juwayni al-Irshad original two-powers critique and Ibn Rushd al-Kashf human agency, especially whether efficacy of power has clear noncircular distinguishing tests.",
       "source_ids": [
@@ -41,10 +41,14 @@
         "S401",
         "S402",
         "S403",
-        "S404"
+        "S404",
+        "S405",
+        "S406",
+        "S407"
       ],
       "status": "provisional",
-      "independent_review": false
+      "independent_review": false,
+      "last_targeted_review_batch": "R06-L"
     }
   ]
 }

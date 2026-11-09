@@ -3635,6 +3635,54 @@
       "read_scope": "2026-11-09 R06-K directly read Cambridge Core publisher abstract and visible references for Michael E. Marmura, 'Ghazali's Chapter on Divine Power in the Iqtisad', Arabic Sciences and Philosophy 4(2), September 1994 pp279–315, DOI 10.1017/S0957423900001259, online repost date 24 October 2008 NOT original article year. Abstract emphasizes God's unitary exclusive direct creation, human-power coexists with act but does not efficaciously cause it; translator describes defense of kasb as controversial. Reference footnote says Marmura translated original Arabic critical edition Çubukçu/Atay Ankara1962 pp80–99; WE DID NOT READ THAT PHYSICAL EDITION OR PAPER FULLTEXT. In meaningful tension with existing S80 2026 Frank Griffel SEP's work-wide two permissible causal-model analysis: differentiate local positive doctrinal text of Iqtisad from polemical alternative-hypothesis method of Tahafut.",
       "supports": "Named major primary specialist's focused abstract confirming robust strict occasionalist reading of this particular Ghazali book's chapter, and gives exact earlier scholarly edition collation task; peer-reviewed publication existence and year.",
       "does_not_support": "Access to full publisher research article or full annotated Arabic chapter translation, a unanimous verdict on Ghazali's whole corpus, author's personal final metaphysics established solely from this abstract."
+    },
+    {
+      "id": "S405",
+      "type": "Al_Juwayni_al_Shāmil_fi_Usul_al_Din_author_Arabic_modern_digital_edition_three_key_loci",
+      "url": "https://ablibrary.net/book_content/b/9275/62?lang=ar",
+      "additional_urls": [
+        "https://ablibrary.net/book_content/b/9275/193?lang=ar",
+        "https://ablibrary.net/book_content/b/9275/202?lang=ar",
+        "https://ablibrary.net/book_content/b/9275/203?lang=ar"
+      ],
+      "access": "DIRECT_AUTHOR_ARABIC_PAGINATED_DIGITAL_TRANSCRIPTION_MODERN_BEIRUT_DAR_AL_KUTUB_440PP_NO_PRINT_FACSIMILE_OR_INDEPENDENT_MSS",
+      "read_scope": "2026-11-09 R06-L directly read Juwayni al-Shamil modern Arabic digital pages62,193,202–203. p62 Juwayni explicitly reports some of 'our imams' attribute an effect to created human power, others including 'our sheikh' deny effect, calling the latter al-tahqiq while explaining a relation without productive influence using knowing/desiring analogy. p193 in divine unicity/deity opposition (tamanu') distinguishes two-power one object different aspects not two powers causing same aspect, and acquisition must inhere in its human subject. p202–203 in argument for God’s oneness explicitly states divine side khalq, human side kasb, one item in two different respects and excludes two creators of one effect; page203 includes a reductio for two independent originators. This is material in discussion of divine unicity, NOT one uninterrupted human-freedom chapter. All digital Arabic pages not original parchment or edited physical page photographs.",
+      "supports": "First-hand textual differentiation of meaningful power-to-act, power-to-produce, qualified two-power relation, and distinct metaphysical and theological contexts; shows intra-school disagreement without claiming exact chronology settled solely by page numbers.",
+      "does_not_support": "That Juwayni always held a single belief, that human acquisition is itself necessarily efficient originating from human power, physical edited page collation, or the claim 'p193/202 are a sole dedicated al-qadar chapter'."
+    },
+    {
+      "id": "S406",
+      "type": "Al_Juwayni_al_Irshad_author_Arabic_human_actions_generated_effects_and_temporal_responsibility",
+      "url": "https://ablibrary.net/book_content/b/9163/79?lang=ar",
+      "additional_urls": [
+        "https://ablibrary.net/book_content/b/9163/80?lang=ar",
+        "https://ablibrary.net/book_content/b/9163/81?lang=ar",
+        "https://ablibrary.net/book_content/b/9163/94?lang=ar",
+        "https://ablibrary.net/book_content/b/9163/95?lang=ar",
+        "https://ablibrary.net/book_content/b/9163/96?lang=ar"
+      ],
+      "access": "DIRECT_AUTHOR_ARABIC_MODERN_PAGINATED_DIGITAL_TRANSCRIPTION_DAR_AL_KUTUB_174PP_NO_PHYSICAL_PAGE_SCAN",
+      "read_scope": "2026-11-09 R06-L directly read al-Irshad online Arabic pp79–83: all human acts are created by God, human power's object remains under God's authority, the divine ability existing before created human agency is not displaced by human power; well ordered acts performed in forgetfulness require a knowing creator; p94 created-power relation likened to relation of knowledge to known and acceptance of logically possible impossible burdens; p95 distinguishes what is possible in itself from what is divinely foreknown not to happen, and rejects human effective power over effects outside immediate locus e.g. a pushed stone's motion; p96 discusses what opponents claim is tawallud (effects derived from human cause), gives example arrow shot by living person then striking victim after shooter death, and argues it is absurd to ascribe subsequent years of pain/harm as acts of the deceased. This is HIS polemical argument, not a demonstrated logical truth: prior causation can persist after the cause or person ceases.",
+      "supports": "Firsthand juxtaposition of two-power commitment, creator-knowledge argument, temporal foreknowledge modality, and causal liability over spatially distant and delayed generated effects; unique independent counterargument subject from static two-power metaphysics.",
+      "does_not_support": "That post-mortem causal responsibility is actually impossible, that modern criminal negligence or moral guilt historically identical to these terms, direct ancient manuscript checked, or that Juwayni's later al-Nizamiyya can be substituted silently here."
+    },
+    {
+      "id": "S407",
+      "type": "Al_Juwayni_al_Aqida_al_Nizamiyya_al_Zubaydi_edited_Arabic_Shāmila_generated_PDF",
+      "url": "https://shamela.org/gen/b43d802ead54ebf81fbd62bb998c3df7_gen.pdf",
+      "access": "DIRECT_AUTHOR_ARABIC_MODERN_EDITED_PDF_TEXT_LAYER_WITH_EDITORIAL_FOOTNOTES_READ_WEB_SCREENSHOT_P98_P102_ATTEMPTS_NO_REFERER_NOT_PHOTO_VERIFIED",
+      "read_scope": "2026-11-09 R06-L read directly through PDF text returned by web for the named 2003 Dr Muhammad al-Zubaydi (Dar Sabil al-Rashad Beirut) edited version of al-Aqida al-Nizamiyya: front matter p? lines154–161 edition details, editor prologue lines178–225 where explicitly says studied Turkish codex reportedly written about26 years after author's death and collated against earlier Andalusian printed witness; these claims are EDITOR'S and are not independent manuscript viewing. In author section titled 'الركن الأول: في قدرة العبد وتأثيرها في مقدورها', printed pp99–105 in PDF-text around lines3974–4224, original Juwayni explicitly rejects a created power with no effect as contrary to accountability (p99–101), argues existing action necessarily realized through human created ability while God created ability and configured all enabling desires/causes and knows consequences (pp103–105), illustrates master's permission for servant to sell (p105); source PDF contains extensive editorial footnotes about modern Ashari and other groups and multiple bracketed manuscript readings not author statements. Developer-mandated web screenshot attempts indexes98 and102 returned NO REFERER; original printed page photo NOT visually checked, no physical ancient manuscript read. Shahristani medieval testimonial copied elsewhere could triangulate rhetoric, but wasn't independently collated with a dated codex this batch.",
+      "supports": "Specific direct readable Arabic edited author arguments establishing conditional productive human power with divine creation of antecedent ability/causes and clear difference from earlier al-Irshad/ al-Shamil. Editor identifies textual witnesses but unverified independently.",
+      "does_not_support": "Physical page sight-verified scan or medieval Turkish manuscript actually read, date of textual revision/proof of exact late chronology from autograph, equivalence with Ibn Rushd's system, editor's activist prologue as Juwayni voice."
+    },
+    {
+      "id": "S408",
+      "type": "Mokdad_Arfa_Mensia_2012_Regard_Ibn_Rushd_sur_al_Juwayni_Methodology_Publisher_Abstract",
+      "url": "https://www.cambridge.org/core/journals/arabic-sciences-and-philosophy/article/abs/regards-dibn-rushd-sur-aljuwayni-questions-de-methode/B17E6D6DE6C03B5B10DC3DEA45FBF7FC",
+      "access": "CAMBRIDGE_PEER_REVIEWED_ARTICLE_ABSTRACT_AND_METADATA_ONLY_FULL_ARTICLE_NOT_ACCESSED",
+      "read_scope": "2026-11-09 R06-L read Cambridge Core official abstract of Mokdad Arfa Mensia, 'Regards d’Ibn Rushd sur al-Juwaynī: questions de méthode', Arabic Sciences and Philosophy, published online 10 Aug2012 (print volume issue metadata as displayed); abstract studies relationship of kalam and falsafa, calls al-Juwayni al-Aqida al-Nizamiyya methodological evolution, notes Ibn Rushd al-Kashf critiques predication/creation, unity, human agency, and possible influence on al-Ghazali. No full paper, no specific Jaabiri page from it read. Interpretive competitor to simplistic 'entire school simply becomes another' narrative, not primary medieval evidence.",
+      "supports": "Relevant specialized research context for the cross-author questions, and reason to examine genre, change and reception cautiously.",
+      "does_not_support": "Direct full-text academic support for every claimed causality detail, proof that Ibn Rushd directly read al-Nizamiyya manuscript or borrowed its argument, chronology of specific revisions conclusively proven."
     }
   ]
 }

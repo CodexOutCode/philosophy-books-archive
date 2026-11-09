@@ -1,0 +1,51 @@
+{
+  "batch": "R06-L",
+  "schema_version": "0.1",
+  "status": "provisional_not_independently_reviewed",
+  "previous_r06_claims": 28,
+  "added_r06_claims": 2,
+  "total_r06_claims": 30,
+  "claims": [
+    {
+      "id": "R06L-C01",
+      "focus": "朱韦尼早期《الشامل》与《الإرشاد》同一行为两能力不同方面，兼作神唯一性证明与人间行为归责；不可混同两创造者",
+      "russell_locator": "S76 Russell History of Western Philosophy B2/PartII/ChX web transcription; Juwayni is not directly quoted and cannot be framed as Russell's misquotation.",
+      "primary_locator": "S405 Juwayni al-Shamil Arabic modern transcript p62 (intra-school effective/non-effective views), p193, p202–203 (divine tamanu' one-deity proof and creation/kasb two respects); S406 Juwayni al-Irshad Arabic modern transcript pp79–81,94–96 (God created human acts, human capacity related to same object, author argues inability to assign external effect to human created power). S402 Ghazali Iqtisad Arabic on two powers one act crosschecked separately.",
+      "strongest_reading": "Juwayni explicitly reports two Ashari positions (created power effects versus no productive effect) rather than homogeneous doctrine, while favoring in Shamil p62 a non-effective relation akin knowledge-to-known. In the divine-unicity argument, 'one possible object under two powers' has two ASPECTS (God originates, person acquires) and is not jointly produced by two originators in the SAME respect. Al-Irshad builds independently from God's eternal ability to create acts prior to endowing humans with their temporary capacities, and insists effects outside one's own power locus are not produced by the human power. Distinct terms 'power relates to' and 'efficiently produces' must never be equated.",
+      "critical_pressure": "Two different aspects may make the apparent contradiction verbal if acquisition lacks distinct ontic effect; p62 'some of our imams' truly differ and author's personal choice should be ascribed only to this paragraph, not his permanent lifetime position. The divine-unicity/tamanu' setting and human-responsibility issue are linked but not an uninterrupted argument in one chapter. It remains to show independently whether acquisition has explanatory moral/causal content beyond relabeling. No physical Arabic folio collated, no clean edition chronology beyond secondary/editor identification.",
+      "positive_appraisal": "First firsthand account of a third Muslim philosopher's technical distinction between the scope/role of two causes, showing kalam’s self-critical creativity beyond Russell's Latin-reception transmission frame.",
+      "revision_trigger": "Read an independently edited Arabic Juwayni Shamil qadar chapter beyond p202, locate his teacher and relevant Ashari internal disagreement, contrast al-Irshad print 1950/modern pagination and theology of divine creative power; do not infer identical stance across three named works.",
+      "source_ids": [
+        "S76",
+        "S401",
+        "S402",
+        "S405",
+        "S406",
+        "S407"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R06L-C02",
+      "focus": "朱韦尼《الإرشاد》射箭者死后因果效力的反例，与《العقيدة النظامية》能力真正致成行动的明显转向及责任问题",
+      "russell_locator": "S76 Russell BookII/PartII/ChX unverified print web transcription; this is a new cross-author philosophical historiography case, not Russell's word-for-word original.",
+      "primary_locator": "S406 al-Irshad Arabic paginated pp94–96, especially p95 pushed stone and p96 arrow continues after shooter's death; S407 al-Aqida al-Nizamiyya edited PDF author Arabic pp99–105 (printed text, no successful screenshot), editor foreword2003; S405 al-Shamil p62 & pp193/202; S408 Mensia2012 Cambridge official abstract; cross Ghazali Iqtisad S402 and Ibn Rushd al-Kashf S401.",
+      "strongest_reading": "Al-Irshad first argues human capacity is not efficacy over displaced moving stone or generated consequences after death of shooter; it uses the death interval to claim posthumous harm cannot be the ongoing ACT of a dead producer. Later-attributed al-Aqida al-Nizamiyya explicitly says treating created human capacity as entirely effectless collapses the grounds for commands/reward/blame; it claims actions DO occur through created powers, while God creates powers, motives, enabling conditions, and knows actions. The contrast is strong at text level, and modern editor/scholar treat it as intellectual evolution rather than only stable school orthodoxy.",
+      "critical_pressure": "The after-death example equivocates between current action, enduring past causal efficacy and moral/legal responsibility, since a cause need not exist at the effect's time; Juwayni gives an argumentative challenge not a demonstration that delayed causation is impossible. Later position remains dependent on God for the very conditions and desires: effective capacity need not establish unconditioned libertarian freedom. Nizamiyya editorial PDF text layer web screenshots returned NO REFERER, so no false print-image verification, and editor's inference about chronological late stance is not independently dated by manuscripts. Mensia 2012 S408 is publisher abstract only; no complete external expert review.",
+      "positive_appraisal": "Provides an actual reason internal kalam theorizing evolved under normative/causal pressure; independent philosophical criticism of delayed effects rather than copy-paste 'three school opinions' and refines the comparison with both Ghazali and Ibn Rushd.",
+      "revision_trigger": "Visually collate legitimate 2003 Zubaydi Nizamiyya print pp99–105 and independent Arabic editions/al-Irshad original print; seek full Mensia2012 article, primary dated manuscript evidence to establish chronology, and a principled notion of distributed causal agency across temporal delay.",
+      "source_ids": [
+        "S76",
+        "S401",
+        "S402",
+        "S405",
+        "S406",
+        "S407",
+        "S408"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    }
+  ]
+}
