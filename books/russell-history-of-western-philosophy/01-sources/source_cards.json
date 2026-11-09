@@ -3560,6 +3560,34 @@
       "read_scope": "2026-11-09 R06-H directly read al-Ghazali Tahafut al-Falasifa debate XX resurrection section, Tehran Shams Tabrizi web-edited Arabic printed p288 explicitly says becoming a human again may be achieved directly without intermediary or by causes and both are possible, and that causes need not be the customary ones; p289 magnet attracting iron and unknown causes, intellect's lack of exhaustive empirical inventory; p290–291 opponent argues eternal divine will enforces same recurrence, countered by al-Ghazali from creation-of-world line; p292 rebirth with new order, and summary either producing effects without causes or introducing different unusual causes. In p288 editor footnote explicitly distinguishes the two approaches. Scholarly book-specific scope; not a scanned critical edition, alternate Arabic variants not collated.",
       "supports": "Firsthand cross-discussion reappearance of direct/non-mediated vs mediated/unusual cause alternatives in Ghazali's own words; his opposition to an inference that all actual causes have been observed, and his conditional divine-will rebuttal.",
       "does_not_support": "That al-Ghazali fixes a single metaphysics of all events in this passage, actually demonstrates physical resurrection, physical original page photos, or an argument that every cause is only imaginary."
+    },
+    {
+      "id": "S398",
+      "type": "Ibn_Rushd_Fasl_al_Maqal_Arabic_primary_text_unverified_digitized_transcription",
+      "url": "https://www.arabic-keyboard.info/books/ar/read-book/%D9%81%D8%B5%D9%84-%D8%A7%D9%84%D9%85%D9%82%D8%A7%D9%84-%D9%84%D8%A7%D8%A8%D9%86-%D8%B1%D8%B4%D8%AF",
+      "additional_url": "https://www.islamarchive.cc/ketab_content/1391/p-37",
+      "access": "AUTHOR_ARABIC_LARGE_CONTIGUOUS_ONLINE_TRANSCRIPTION_DIRECT_READ_COMPARISON_WITH_YALE_TRANSLATION_NOT_PRINTED_EDITION_VISUAL_OR_MANUSCRIPT",
+      "read_scope": "2026-11-09 R06-I read Ibn Rushd Arabic author’s Decisive Treatise accessible full-page digital transcript lines44–75,99–115,121–155. Direct relevant phrases: philosophy from Qur'anic reflection and qiyas ('فاعتبروا يا أولي الأبصار'), juristic-analogy obligation, acceptable use of non-Muslim predecessor books, truth not contradict truth/ta'wil conditional on genuine demonstration, limited consensus on theoretical matters, expert's pardon via qualified doctor's/judge's error, three rhetorical/dialectical/demonstrative types and only expert right to read/disclose advanced interpretation, critical response to al-Ghazali exposing interpretations to general public. Alternative Shamela segmented pages p24, p32, p37 seen in web results, not counted independent ancient Arabic witnesses. Web text has apparent transcription glitches ('فع!' etc), so original book/critical editor page not asserted as visually inspected.",
+      "supports": "A contiguous set of firsthand original-language author arguments enabling cross-location analysis of legal obligation, tacwil, ijma difficulty, epistemic audience hierarchy, selective book access and culpability; Russell comparison grounded in actual independent Arabic philosophical/fiqh reasoning.",
+      "does_not_support": "A verified author autograph, complete manuscript variant apparatus, the exact pagination of al-Jabiri1997 critical edition or Imara1972, proof Averroes embraced universal liberty of publication, proof all his legal/philosophical arguments are apodeictic."
+    },
+    {
+      "id": "S399",
+      "type": "Peter_Adamson_2023_Averroes_Fasl_al_Maqal_as_dialectical_legal_argument_official_full_chapter",
+      "url": "https://epub.ub.uni-muenchen.de/120150/1/10.4324_9781003309895-17_chapterpdf.pdf",
+      "access": "PEER_REVIEWED_ACADEMIC_ORIGINAL_CHAPTER_FULL_OPEN_ACCESS_INSTITUTIONAL_PDF_RELEVANT_SECTIONS_READ_SCREENSHOT_INDEX0_5_11",
+      "read_scope": "2026-11-09 R06-I read Peter Adamson, 'Averroes’ Decisive Treatise (Fasl al-maqal) and Exposition (Kashf) as Dialectical Works', Contextualizing Premodern Philosophy, Routledge 2023 pp326–340: introduction, dialectic usefulness, juristic audience, epistemology of accepted premises, comparison with Kashf, conclusion, notes; screenshots PDF index0 printed p326, index5 p331, index11 p337 visually inspected. Argues treatise intentionally uses dialectical premises to persuade jurists and is not itself apodeictic; notes this does NOT prove Averroes concealed his true convictions. Author independently cites Jābirī1997 Arabic edition, Butlerworth2001 and Kashf1964, which were not independently read here. Modern academic thesis, not the ancient author's own declared self-classification.",
+      "supports": "Strong contemporary competing explanation for the methodological self-reference puzzle of a text advocating demonstrations through juristic analogies; critically separates context of legal dialectic from science and identifies standards for valid dialectic.",
+      "does_not_support": "Definitive consensus that text is dialectical, independent reading of al-Jabiri1997 Arabic collation or Ibn Rushd's Arabic Aristotelian Topics commentaries, proof literal public audience rather than jurists, an intent to hide contradictory beliefs."
+    },
+    {
+      "id": "S400",
+      "type": "Ibn_Rushd_Decisive_Treatise_Butterworth_English_translation_university_hosted_full_text",
+      "url": "https://iberian-connections.yale.edu/wp-content/uploads/2019/08/Averroes-DecisiveTreatise.pdf",
+      "access": "UNIVERSITY_HOSTED_FULL_MODERN_ENGLISH_TRANSLATION_READ_CORRESPONDING_PASSAGES_SCREENSHOT_INDEX0_SUCCESS_NOT_ARABIC_CRITICAL_COPY",
+      "read_scope": "2026-11-09 R06-I read Charles E. Butterworth, translated Decisive Treatise, Yale Iberian Connections hosted full PDF, selected numbered §§1–17, 27–37, 39–46 and 57–60; screenshot index0 shows translator and start/numbering. Confirms Arabic primary text on legality, non-Muslim Greek knowledge, theoretical ijma limits, three forms of assent, legal forgiveness for expert and restriction of advanced interpretations. More precise numbered segments than online Arabic text; however Yale PDF alone does not establish its printed edition or 2001 volume page images, so the host copy is identified by translator without claiming book autograph.",
+      "supports": "Independently edited modern translation witness with stable section numbering to control Arabic online transcription and disambiguate quote/source boundaries; distinct from S81 1921 Jamil-ur-Rehman older partial English translation.",
+      "does_not_support": "Original Arabic critical-edition text, first publication print authentication, proof exact Arabic phrase in ancient autograph, single scholarly consensus on correct modern interpretation."
     }
   ]
 }

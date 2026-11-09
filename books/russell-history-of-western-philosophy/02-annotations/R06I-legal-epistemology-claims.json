@@ -1,0 +1,48 @@
+{
+  "batch": "R06-I",
+  "schema_version": "0.1",
+  "status": "provisional_not_independently_reviewed",
+  "previous_r06_claims": 22,
+  "added_r06_claims": 2,
+  "total_r06_claims": 24,
+  "claims": [
+    {
+      "id": "R06I-C01",
+      "focus": "《决定性论说》如何用法学与教义承认的前提辩护哲学的宗教义务：论证体裁自身是否为论辩术",
+      "russell_locator": "S76 Russell Book II Part II Ch X pp425–427 web transcription; his Aristotelian commentary/Latin transmission narrative does not analyze the original Arabic legal defense syllogisms.",
+      "primary_locator": "S398 Ibn Rushd Fasl al-Maqal original Arabic digital transcription opening 'هل أوجب الشرع الفلسفة' through analogy with juridical qiyas, appeal to pre-Muslim authors, 'الحق لا يضاد الحق' and ta'wil law; S400 Butterworth §§1–15; S399 Adamson2023 pp326–337 scholarly full paper and conclusion.",
+      "strongest_reading": "For appropriately qualified investigators, Quranically commanded reflection on beings implies training in intellectual qiyas and a conditional obligation to use previous scientists regardless of religion; truth and true demonstration do not conflict with law, permitting Arabic-usage-bounded ta'wil. Adamson's distinct thesis: the treatise is itself a legal/dialectical rather than demonstrative argument addressed to jurists, using premises the opponent accepts and analogies to juristic practice.",
+      "critical_pressure": "The leap from scriptural reflective command to Aristotelian syllogistic necessity relies on analogy and the contested identity of demonstration, not a deduction all audiences must accept. The jurist-targeted dialectic reading is a plausible scholarly reconstruction but not Averroes' explicit authorial self-label; using dialectic for a law-level permission question is not necessarily hypocrisy. Do not conflate dialectical correctness with secretly held contrary metaphysical views.",
+      "positive_appraisal": "Shows a technically independent contribution in Arabic legal epistemology, rather than mere copying Aristotle, while preserving the value of Russell's account of translations and Latin reception.",
+      "revision_trigger": "Read edited al-Jabiri1997 Arabic pp85–110 and/or Ibn Rushd own Topics commentary plus al-Kashf Arabic, distinguish rhetorical analogy, legal analogy and genuine Aristotelian demonstration; compare translation page/section mapping.",
+      "source_ids": [
+        "S76",
+        "S81",
+        "S398",
+        "S399",
+        "S400"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R06I-C02",
+      "focus": "知识资格、解释权与公共传播：理论问题的公议不确定、专家可宽恕错误和禁止公开深奥释经的内在张力",
+      "russell_locator": "S76 Book II Part II Ch X Averroes discussion, web original Russell witness; cross R06H-C01 Tahafut p294 public law foundations S396.",
+      "primary_locator": "S398 Arabic Fasl al-Maqal sections on ijma, specialist error and three discourse types, 'فإذا الناس في الشريعة على ثلاثة أصناف', public ta'wil ban; S400 Butterworth §§15–17, 22–36, 39–45; S396 Ibn Rushd Tahafut al-Tahafut p294 distinct original work; S399 Adamson2023 scholarship p329–332.",
+      "strongest_reading": "The treatise doubts epistemic proof of consensus on esoteric theoretical interpretations, by analogy with jurist and doctor excuses learned specialists' fallible reasoning, distinguishes rhetorical/dialectical/demonstrative audiences and strongly restricts disclosure of expert interpretation to nonexperts. The audience hierarchy has an internally pedagogic reason: removing an apparent belief without establishing the deeper interpretation may harm assent. This contextualizes rather than erases Tahafut p294 restrictions.",
+      "critical_pressure": "It is not modern universal liberty: legal/epistemic license granted to a restricted set while public expression is explicitly coercively policed. Competence, which doctrines must remain apparent, and what qualifies as final demonstration may be decided by self-credentialing experts or political authority. Doubt about theoretical ijma is not rejection of all consensus or all doctrinal core beliefs. Text is an uncollated online Arabic transcript plus translation; no critical manuscript check, and Adamson thesis not historical certainty.",
+      "positive_appraisal": "Replaces two false caricatures ('all rational debate forbidden' vs 'Averroes modern speech-liberty champion') with a falsifiable multi-stage legal epistemology and precise target for Russell's selective historical treatment.",
+      "revision_trigger": "Compare original Arabic critical edition for three-classes section and threatened unbelief penalties; independently research juristic/physician analogy and 12th-century Almohad political context, including rival medieval voices about legitimate public ta'wil.",
+      "source_ids": [
+        "S76",
+        "S396",
+        "S398",
+        "S399",
+        "S400"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    }
+  ]
+}
