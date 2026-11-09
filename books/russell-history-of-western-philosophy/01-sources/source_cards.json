@@ -3988,6 +3988,76 @@
       "read_scope": "2026-11-10 R06-W read Oxford 2026 Jun16 abstract Mark Goldie 'Writing and Publishing the Two Treatises of Government', pp83–108; explores distinction Laslett early composition c1680 vs Locke's authorial act of publication during 1689 post Revolution allegiance controversies, publisher Awnsham Churchill and licenser James Fraser. Only summary of these positions, NO full body or new primary archives read.",
       "supports": "Modern specialist's explicit distinction early composition and political-context publication, making a correct double-stage historical-causal analysis necessary and qualifying Russell's post1688 dating.",
       "does_not_support": "Page-level full academic arguments, independent firsthand archival inspection by this project, all questions of precise order of both treatises resolved."
+    },
+    {
+      "id": "S433",
+      "type": "Locke_Two_Treatises_1690_first_impression_ESTC_R2930_bibliographic_record_1689_license",
+      "url": "https://www.grubstreetproject.net/publications/R2930/",
+      "additional_urls": [
+        "https://www.davidmhart.com/liberty/Books/1690-Locke_TwoTreatises/Locke_TwoTreatises1690-ebook.html"
+      ],
+      "access": "DIRECT_GROUND_FIRST_EDITION_BIBLIOGRAPHIC_METADATA_ONLY_NOT_FIRST_PRINT_SOURCE_PAGES",
+      "read_scope": "2026-11-10 R06-X read University Saskatchewan Grub Street/ESTC R2930 metadata for Two Treatises London printed for Awnsham Churchill title 1690, preliminary print license Aug23 1689 J Fraser, errata, quire Q in two settings and historical pagination. Found original-orthography Hart ebook via search results but webpage opening timed out; did not read or compare its full original text. 1690 title != 1689 permission != 1679–83 composition date.",
+      "supports": "First-impression bibliographic time windows and known variant print settings; precise separation of publication process events.",
+      "does_not_support": "Actual first-edition leaf images viewed, specific original author paragraphs collated, composition manuscript date definitively fixed or publisher intention proven from metadata alone."
+    },
+    {
+      "id": "S434",
+      "type": "Robert_Filmer_Patriarcha_1680_first_edition_EEBO_TCP_A41308_original_English_transcript",
+      "url": "https://classicslaunch.org/works/patriarcha/read/",
+      "additional_urls": [
+        "https://github.com/textcreationpartnership/A41308"
+      ],
+      "access": "DIRECT_EARLY_MODERN_AUTHOR_FULL_TEXT_FROM_1680_PRINT_EEBO_TCP_TRANSCRIPTION_NOT_FACSIMILE",
+      "read_scope": "2026-11-10 R06-X read Filmer Patriarcha 1680 Walter Davis EEBO-TCP A41308 full-text original English Ch I §§1–3, intro/editorial preface status, Ch II overview: attacks common natural liberty from scholastic divines and both Catholic/Protestant resistance arguments, asserts paternal/royal authority and criticizes people choosing rulers. His own statement 'subtile School-men' raised people to bring pope over king indeed located, independently agreeing with Russell B3 XIV quotation; motives alleged by Filmer, not proved about every medieval scholar. Publication1680 does not mean Filmer wrote it that year.",
+      "supports": "Direct rival author's full polemic text grounding Russell's opponent characterization and cross-medieval church/state reception trope.",
+      "does_not_support": "Filmer's accusations true as to schoolmen intentions, EEBO source facsimile page-level collated, transmission chain from an individual medieval author demonstrated."
+    },
+    {
+      "id": "S435",
+      "type": "Locke_First_Treatise_Ch_I_II_direct_author_English_later_1824_edited_transcript",
+      "url": "https://nlnrac.org/earlymodern/locke/documents/first-treatise-of-government.html",
+      "access": "DIRECT_LOCKE_FIRST_TREATISE_AUTHOR_ENGLISH_TEXT_BASED_ON_1824_COLLECTED_EDITION_NOT_1690_PRINT",
+      "read_scope": "2026-11-10 R06-X read First Treatise Ch I §§1–5, Ch II §6 in later 1824 editor witness, explicitly diagnoses Filmer's 'men not born free' premise and parental authority -> alleged absolute monarchy -> no political consent, and argues authority instead requires human reason and agreement. Text is Locke's treatise but online source basis explicitly later 1824 Rivington collected edition, not original 1690 impression.",
+      "supports": "Real Locke response to Filmer's first principles beyond Russell's summary, making available rival and respondent voices.",
+      "does_not_support": "First edition textual variants settled, exact historical draft year, all of First Treatise independently read."
+    },
+    {
+      "id": "S436",
+      "type": "Locke_Popple_1689_A_Letter_Concerning_Toleration_EEBO_TCP_A48884_first_English_translation",
+      "url": "https://classicslaunch.org/works/a-letter-concerning-toleration/read/",
+      "additional_urls": [
+        "https://slaverylawpower.org/chapters/whig-moments/john-locke-letter-concerning-toleration/",
+        "https://github.com/textcreationpartnership/A48884"
+      ],
+      "access": "DIRECT_LOCKE_WORK_FIRST_ENGLISH_TRANSLATION_1689_POPPLE_FULL_EEBO_TRANSCRIPT_WITH_PARTIAL_FIRST_PRINT_IMAGE_REFERENCE_NOT_AUTHOR_LATIN",
+      "read_scope": "2026-11-10 R06-X read entire online 1689 first English Popple translation from EEBO TCP A48884, focused civil interests and rational coercion limits lines118–161, religious voluntary society, nonChristian rights (pagans Muslims Jews) lines288–305 and396–400; exception to foreign prince-loyal church lines354–366 and outright exclusion of atheists lines367–368. Separate LoC 1689 front text transcribed/illustrated from slaverylawpower.org (title says licensed Oct3 1689, TO THE READER says original Latin printed Holland; that preface authored translator/editor not automatically Locke himself). Original 1685 Latin text and 1689 Latin publication not directly read; original physical first edition body not fully page-collated.",
+      "supports": "Ambitious religious liberty argument with substantial exclusions in identical first English translation witness; dates of English translation and source of translator prefatory voice; disaggregates Locke view and English translator's wording.",
+      "does_not_support": "Locke authored exact 1689 English diction, full Latin/English variant collation, all Muslim or Catholic believers excluded per se, state policy exactly enacted Locke rules."
+    },
+    {
+      "id": "S437",
+      "type": "Russell_History_BookIII_PartI_ChXIII_Locke_Theory_Knowledge_and_ChXV_Locke_Influence_HTML",
+      "url": "https://erenow.org/common/a-history-of-western-philosophy/59.php",
+      "additional_urls": [
+        "https://erenow.org/common/a-history-of-western-philosophy/61.php"
+      ],
+      "access": "DIRECT_RUSSELL_AUTHOR_TWO_SELECTED_CHAPTERS_THIRD_PARTY_WEB_TRANSCRIPTION_NOT_SEPARATE_1945_46_WITNESSES",
+      "read_scope": "2026-11-10 R06-X directly read Russell B3 Pt I Ch XIII Locke Theory Knowledge lines24–48 esp43–48 about partial certainty vs rationally bounded revelation, non-dogmatism and toleration; Ch XV Locke Influence lines25–30 and57–59 about English French reactions, gradual tentative reform. Compared B3 XIV S430 on Filmer and believer-in-God toleration line164. Both HTML chapters are same authored book and derivative textual family, not independent print witnesses.",
+      "supports": "Actual Russell multi-chapter historical thesis of knowledge reform and religious/political tolerance, plus cross-continental influence and caution about descendants.",
+      "does_not_support": "Independent first-print Russell collation or proven direct causal transmission for all his Locke successors."
+    },
+    {
+      "id": "S438",
+      "type": "SEP_John_Locke_Modern_Scholarly_Entry_Toleration_and_Political_Philosophy",
+      "url": "https://plato.stanford.edu/entries/locke/",
+      "additional_urls": [
+        "https://plato.stanford.edu/entries/locke-political/"
+      ],
+      "access": "DIRECT_MODERN_SCHOLARLY_SURVEY_READ_NOT_PRIMARY_AUTHOR_SOURCE",
+      "read_scope": "2026-11-10 R06-X direct read SEP John Locke §5 toleration/religious pluralism and Letters historical Dutch exile context, and Locke Political Philosophy §7 on church voluntary association vs civil obligations, note modern debate on Catholic and atheist exclusion and 1685 Epistola writing. Used as modern guide only, not early modern author original Latin and not independent scholar adjudication of project claims.",
+      "supports": "Independent modern contextualization of coercion, religious conflict and historically contingent exclusions and interpretive ambiguities.",
+      "does_not_support": "Every historical sect excluded equally, Locke's full original Latin directly read, source manuscripts or original 1689 book photographed."
     }
   ]
 }
