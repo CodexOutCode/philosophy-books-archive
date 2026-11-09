@@ -158,3 +158,9 @@
 旧R05-A-C05/C06的摹状词与`Scott exists`为**1945通史末章的技术简化**，不能直接从中推到Russell认为英语句子“Scott exists”无意义。新[S439 Russell末章](https://erenow.org/common/a-history-of-western-philosophy/77.php)与[S441 Russell1905原刊PDF](https://www.uvm.edu/~lderosse/courses/lang/Russell%281905%29.pdf)显示其实际解释的是不把描述短语当命题组成部分、以及`primary/secondary`否定作用域；[S440 Frege1892原德文](https://odysseetheater.org/ftp/bibliothek/Philosophie/Frege/Frege_Ueber_Sinn_und_Bedeutung.pdf)已经明确在开普勒句中区分名称指称**预设**与明说，这比只用`晨星/昏星`教学例子更复杂。
 
 新[S442 Strawson1950《On Referring》原刊](https://semantics.uchicago.edu/kennedy/classes/f09/semprag1/strawson50.pdf)研究日常句子一次使用是否成功说出可判真假的东西；更关键新[S443 Russell1957《Mr Strawson on Referring》原刊](https://fitelson.org/proseminar/russell_on_strawson.pdf)有作者亲自对“描述词≠指示词”和科技语法精确性的正面反击。**1957才写，不能说1945已听取或已回应后来论文**。全面原文与比较见[R05-G论文](R05-g-frege-russell-strawson-reference-debate.md)、[矩阵](../03-comparisons/R05G-REFERENCE-TRUTH-USE-TIMELINE-MATRIX.md)。旧卡不因此自动升为verified、新卡G01–G04也全provisional。
+
+## R05-H｜康德A/B、弗雷格与罗素逻辑主义的四种证据（2026-11-10）
+
+旧R05-C04现得到真正新原典：Kant A1781 A716与B1787 B15–16两个不同位置的7+5=12；Frege1884《算术基础》§5反康德、§6揭Leibniz证明2+2=4未交代结合律、§88分析判断可扩知识、§89部分肯定Kant、§90自认完整逻辑证明未完成；Russell1919 Ch XIII/XVII/XVIII自己承认无穷公理/可约性/逻辑真理定义的实质困难。这不是断言Kant已赢回整个数学，也不是抹除Frege/Russell形式化成就；而是具体检验1945 HWP“disproved Kant”与“merely verbal”强措辞的成立范围。
+
+[新R05-H论文](R05-h-kant-frege-russell-arithmetic-epistemology.md)｜[四面矩阵](../03-comparisons/R05H-KANT-FREGE-RUSSELL-FOUNDATIONS-MATRIX.md)。R05新增四张provisional研究卡，原R05-C04保留其状态；R03交叉入口已回链。
