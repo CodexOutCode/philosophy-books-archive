@@ -1,14 +1,17 @@
-# 罗素《西方哲学史》断点｜R06-P 真因果的经验身份识别与安萨里的隐藏原因反例（2026-11-09）
+# 罗素《西方哲学史》断点｜R06-R 多因共作与数目同一结果（2026-11-09）
 
-原私有[Draft PR#41](https://github.com/Urizums/edit-Philosophy-book-adaptation/pull/41)｜分支`research/russell-r00-r03-migration`。**仅改`books/russell-history-of-western-philosophy/`，不Ready不合并不force push，绝不创建/启用/触发/运行任何Actions/CI**。
+私有仓库 [Draft PR#41](https://github.com/Urizums/edit-Philosophy-book-adaptation/pull/41)，分支 `research/russell-r00-r03-migration`。**仅改 `books/russell-history-of-western-philosophy/`，不Ready、不合并、不force push；绝不创建、启用、触发、运行任何Actions/CI。**
 
-[本轮实证正文](../02-annotations/R06-p-qadi-ghazali-causal-identification-and-hidden-causes.md)｜[因果身份与五层检验矩阵](../03-comparisons/R06P-CAUSE-IDENTIFICATION-HIDDEN-CONDITIONS-MATRIX.md)｜[一张新问题卡](../02-annotations/R06P-causal-identification-claims.json)｜[实际访问](../05-audit/R06P-ACCESS-LOG.md)。
+## 本轮交付
 
-**这轮独立于旧R06-G“火棉花”总结的实质结果**：
-1. **Qadi真作者S410《المغني》v9 p109**不是笼统说观察必然有因：他先引反方`شبهة أخرى لهم`“神用真正中介/按习惯随我们的行为造事，如何区分？”再以`واعلم`作正面回话：只有**可接受主体＋障碍排除＋具有真正生成能力的原因**才须有结果。p135–136解释`سبب`、`علة`和`آلة`的不同位置，p108允许神阻碍自己已设的介因。单纯新闻→知识、酒→醉等属古代分析例，**不能当现今医学定理**。
-2. **Ghazali原著旧S394《تهافت》十七论**除了已读`عند/به`，这次直接读[Tehran阿文电子印pp225–234](https://ablibrary.net/book_content/b/8257/227?lang=ar)并对Wikisource行588–610。**p227–228盲者第一次看见颜色以为睁眼已足以产生视觉，日落后才发现原先忽略阳光**；甚至按哲学家自己的`واهب الصور`学说，阳光/眼/视物仅是准备者，最上游可能仍不可见。它**不是Ghazali自称已证明天使就是唯一实验致因**，而是对“完整条件已经观察完毕”的识别反例。
-3. **强反方不一锅端**：Ghazali p229第一`مسلك`神可在火接触时**不创造燃烧**，若物理条件全同会挑战封闭自然原因；p232第二`مسلك`却容许改变火或受者的物性，即**条件已变化**，与Qadi完整条件律并不自动冲突。p230“书变少年”的虚谬后果是对方`فإن قيل`，p231才是Ghazali“神造我们稳定习惯知识”的答复；日常预测稳定≠已辨真正产生者。
-4. **新抓到数字编辑层误归风险**：Tehran版数字p226很长脚注讲`هيوم/بركلي/مالبرانش`，p230–231有解释性注，都属于现代**编者**，**11世纪作者不可能亲自谈18世纪Hume**。两处数字证人不能作两个古写本。原Russell1945/46实体、Qadi p64–81、学术独审依旧缺。
-5. **研究设计**：仅**R06P-C01**新增“完整因果条件何以可独立识别？未见的更上游产生者能否令条件验证失效？”；旧R06O-C01、R06M-C02、R06G-C01、R06B-C01/C02做精准修订；source_cards **411不增**，R06从**35→36张provisional/0verified**，R05旧25。Qadi作者**早于**Ghazali，**跨文只是本研究独立比较**，不写成Qadi回应未来《تهافت》或两人互引。
+- [一手原文与论证](../02-annotations/R06-r-aristotle-aquinas-numerical-causal-identity.md)｜[三种“同一”矩阵](../03-comparisons/R06R-MULTICAUSE-TOKEN-IDENTITY-MATRIX.md)｜[新增唯一候选卡R06R-C01](../02-annotations/R06R-multilevel-token-causation-claims.json)｜[实读边界](../05-audit/R06R-ACCESS-LOG.md)。
+- **S413 Aristotle《物理学》II.3**：可读希腊文195a3–8说同一雕像有青铜/雕塑技艺等**不同类型原因**，195b7–9和195b20–29分辨“这尊雕像”与“雕像一般”，个别因应解释个别结果。不能误作“两个同阶生产者必共同创造同一个动作”。
+- **S414 Aquinas《神学大全》I q105 a5拉丁文**：arg2的`unus numero motus`是**反方问题**；作者在正文与ad2明确让受造物继续有真实作用，且`una et eadem actio`可以从第一与第二层级的行动者产生，**不能**由两个同一层级的行动者产生。拉丁网络编辑文本源自Leonine1889系，英译为辅助非第二手稿。
+- **独立增量**：法官《المغني》IX p110（旧S410）关心**更换因果路径后是否仍数目同一个结果**；Aquinas解决**同一现实行动的分层共作**；Aristotle解决**同一解释对象的多个因果类型**。三问不可代换。因果史若被写进个体身份定义，会循环；但单凭这条批评也尚无法确定跨情景个体同一规则。
+- **数量**：R06 **37→38张provisional/0verified**，source_cards **412→414**，只新增一张不同问题卡R06R-C01，旧卡不复计。既往R06-P/Q内容保留，未声称Russell书内提及这些具体引文。
 
-**R06-Q优先独立问题**：从另一位古代思想家真正可读的**新作者原语**检验“充分原因的独立识别”“隐因反例/可检测的物性”和`同类结果／同一个具体结果`的因果身份，而不是第三轮相同棉花；若找到合法**al-Mughnī v9 p64–81真正正文**，直接补对应的未读章，不重开目录或失败网址循环。保持真正原创学术反问与平衡，禁CI/Draft。
+## 明确的下一步 R06-S
+
+寻找真正可直接阅读的第三方古典作者本人关于 **两个同一层级独立充分原因/替代因果路径和数目同一效果** 的正反论证；将“个体身份是否独立于生产原因”做成非循环的可证伪对照。没有新作者原典时**不增卡**，改推进R05或R07其他实证目标。勿重复火棉花或老失败馆藏。
+
+未获取Russell1945/46纸本、Qadi阿文批判本纸页、Aristotle古抄本/OCT异文、Aquinas中世纪手稿和独立学者终审；新原典只代表可读网页文本，不能标成完整印本校勘。S413/414源码记录见 `01-sources/source_cards.json` 和 `01-sources/SOURCE-REGISTER.md`。不要运行CI，不给出“通过”的误导结论。
