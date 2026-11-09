@@ -1,0 +1,48 @@
+{
+  "batch": "R06-U",
+  "schema_version": "0.1",
+  "status": "provisional_not_independently_reviewed",
+  "previous_r06_claims": 42,
+  "added_r06_claims": 2,
+  "total_r06_claims": 44,
+  "claims": [
+    {
+      "id": "R06U-C01",
+      "focus": "Russell's actual Book II Part II Franciscan Schoolmen chapter recognizes Ockham's political and logical importance and explicitly endorses Moody's anti-anachronistic rejection of Ockham-as-proto-Descartes/Kant, while his explanatory social-historical bridge and terminal 'no more great schoolmen' deserve separate testing.",
+      "russell_locator": "New S419 Russell History of Western Philosophy Book II Part II XIV Franciscan Schoolmen long text section William of Occam (URL erenow /45.php), paragraphs politics/moody/logic/science and closing. Old S11 Russell Preface and old S76 Book II X background; old S101 Berlin1947 historian's critique. Not 1945/46 physical first-print.",
+      "primary_locator": "S419 Russell author third-party online full chapter transcription directly read; S420 Ockham Dialogus 1 Dial 6 ch85 and 94 political counter-text; S421 SEP Medieval Political Philosophy §13 modern independent contextual counter-reading.",
+      "strongest_reading": "Russell's chapter is not a crude dismissal of all scholasticism. It gives Ockham many levels of explanation, acknowledges political and logic independence, explicitly credits Moody and resists reading Ockham as merely precursor to modern philosophy. Yet 'fully democratic' council representation and post-Ockham terminal claim are high-amplitude summarizations, not proven by the sociopolitical narration alone.",
+      "critical_pressure": "Need to distinguish direct Russell chapter from Moody's position he endorses and from Ockham's own Dialogus; Russell Ch XIV does not establish two-total-cause Latin theory and cannot be criticized for specific failure to quote one paragraph without a stated relevance criterion. Source is web transcription not first print; first print and reception independent final review absent.",
+      "positive_appraisal": "Repairs prior myopic focus on Russell B2 X alone; aligns R06 with R01's dual historical causation selection and R07's both-praise-and-critique interpretation; widens book-level evaluative horizon.",
+      "revision_trigger": "Obtain Russell 1945/46 facsimile chapter XIV and targeted editions of Moody, then test what he actually transmits vs claims, plus Ockham primary texts for historical closure.",
+      "source_ids": [
+        "S11",
+        "S76",
+        "S101",
+        "S419",
+        "S420",
+        "S421"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R06U-C02",
+      "focus": "Ockham Dialogus ecclesiastical council representation includes lay participants and conditionally qualified women, but neither unrestricted modern democracy nor automatically an author's personal unqualified doctrine; qualifies Russell's 'completely democratic' summary.",
+      "russell_locator": "S419 Russell B2 part II ch XIV paragraphs on papal/imperial conflict, Marsilius and Occam 'completely democratic method' of choosing General Council. R01 S11 philosophy in social context, not a universal-suffrage axiom.",
+      "primary_locator": "S420 Ockham Dialogus (British Academy scholarly Latin/English edited online) 1 Dial 6 ch85 (council defined by representatives of all Christian regions, lay rulers and women subject to need, student dissent ch86), ch94 (women of exceptional wisdom/holiness etc permitted to be heard, not passim); S421 SEP Medieval Political Philosophy §13 modern essay on rights/consent and divergence from Marsilius.",
+      "strongest_reading": "Russell correctly identifies conciliar and lay-consent stakes but has a rhetorically maximal 'completely democratic' description. Dialogus argues about conditional representation in a confessional body and permits some women's participation in exceptional conditions; not a fully general secular democracy nor fully gender-equal suffrage. Dialogue's 'Master' voices positions and the Student can object.",
+      "critical_pressure": "The chapter85/94 Dialogus samples are not a survey of all Ockham political thought; under a different understanding of democracy (representative, constrained) Russell's historical characterization may be defensible, so don't dismiss it categorically. Editorial scholarly translation is same textual family not independent ancient witness.",
+      "positive_appraisal": "Adds substantive political history and close-reading of a genuinely different original work, providing positive and negative evaluation of Russell beyond nominalism/causal token puzzles.",
+      "revision_trigger": "Check actual Latin Dialogus 1.6 context vs critical edition apparatus and compare Russell 'fully democratic' with specific electoral procedures in Ockham's other writings and Marsilius original, without concluding modern suffrage.",
+      "source_ids": [
+        "S11",
+        "S419",
+        "S420",
+        "S421"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    }
+  ]
+}
