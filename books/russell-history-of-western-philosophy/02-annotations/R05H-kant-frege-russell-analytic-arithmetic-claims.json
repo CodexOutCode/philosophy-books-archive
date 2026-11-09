@@ -1,0 +1,84 @@
+{
+  "batch": "R05-H",
+  "schema_version": "0.1",
+  "status": "provisional_not_independently_reviewed",
+  "previous_r05_claims": 29,
+  "added_r05_claims": 4,
+  "total_r05_claims": 33,
+  "r03_claims_unchanged": 10,
+  "r06_claims_unchanged": 55,
+  "claims": [
+    {
+      "id": "R05H-C01",
+      "focus": "Kant 7+5=12 is already discussed in KrV A 1781 (A716ff within Axioms of Intuition) and is relocated/elaborated in the second-edition B1787 Introduction V B15–16; mathematics as synthetic a priori entails distinct construction/experience-application aims that cannot be reduced to empirical finger counting.",
+      "russell_locator": "Old S439 Russell History B3 PtII XXXI lines39–59 asserts Frege disproved synthetic arithmetic; old S24 Russell Book III II Ch XX on Kant judgement and mathematics.",
+      "primary_locator": "S445 Kant original German work A1781 Project Gutenberg transcription Axiome der Anschauung 7+5 passage; S446 Kant B1787 Introduction V B15–16 Project Gutenberg DE later edited transcription of German; no original-first-print paper or collation completed.",
+      "strongest_reading": "A edition explicitly distinguishes individual number formula from universal axioms and makes the objective applicability of mathematics to appearances a further question; B edition describes successive synthesis via pure intuition with fingers/points as aids, not a general claim arithmetic is observational induction.",
+      "critical_pressure": "Frege's critical question whether very large sums can be intuitively grasped and his aim to derive all number equations from common logical principles still meaningfully challenge Kant; mere invocation of pure intuition does not prove its necessity. Both are digital derivative text witnesses not 1781/1787 paper scan verified.",
+      "positive_appraisal": "Genuine two-edition author read, protects R03-Kant from confusion and clarifies exactly what Russell claims to overthrow.",
+      "revision_trigger": "Visually collate 1781 A716–718 and 1787 B15–16 original German print pages; compare Prolegomena 4:269 and exact mathematical construction under later Kant theory.",
+      "source_ids": [
+        "S24",
+        "S29",
+        "S439",
+        "S445",
+        "S446"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R05H-C02",
+      "focus": "Frege Grundlagen 1884 §5 challenges Kant on the provability of specific arithmetic formulas; §6 catches Leibniz's hidden associativity premise in a purported 2+2=4 proof, while §90 explicitly denies having delivered a complete logic-only proof chain in this book.",
+      "russell_locator": "Old S439 Russell HWP XXXI lines39–42 summarizes Frege's arithmetic grounding as settled victory, used alongside S447 direct author's own 1884 stated proof limitation.",
+      "primary_locator": "S447 Frege Die Grundlagen der Arithmetik 1884 original German Project Gutenberg transcription §3/§5/§6, §90–91: large sums counterexample, omission of a+(b+c)=(a+b)+c, full chain necessary and not yet provided; §91 discusses Begriffsschrift proof method.",
+      "strongest_reading": "Frege exposes genuine hidden assumptions and offers a research methodology capable of explaining number laws by logic, but is epistemically careful about status of completed demonstration in 1884. Russell's compressed result must not retroactively attribute a completed 1884 proof to Frege.",
+      "critical_pressure": "Frege's §90 self-limitation does not show logicism cannot be further developed (Frege's later Grundlagen/Grundgesetze and PM); Kant's A position on synthetic number formulas and his 1787 introduction must be compared without caricaturing intuition as empirical hand-counting.",
+      "positive_appraisal": "Moves from abstract slogans to exact proof-gap and author admission, a concrete example of strong logical critique and self-critique.",
+      "revision_trigger": "Read Frege's 1893/1903 Grundgesetze author prefaces and Russell1902 letter with exact proof dependencies, and actual 1884 print pages.",
+      "source_ids": [
+        "S439",
+        "S445",
+        "S446",
+        "S447"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R05H-C03",
+      "focus": "Frege Grundlagen §87–89 develops broadened analytic judgment that can still increase knowledge and even praises Kant's analytic/synthetic distinction and geometry; Russell 1945 'merely verbal knowledge' is a potentially misleading compression of that more nuanced position.",
+      "russell_locator": "Old S439 HWP final chapter XXXI lines42 and58–59: arithmetic analytic outcome, mathematics 'merely verbal' with example 4 defined via 3+1 or 2+2.",
+      "primary_locator": "S447 Frege original German 1884 §§87–89, esp definition combining to generate non-obvious consequences ('wie die Pflanze im Samen') and explicit praise of Kant's synthetic a priori geometry despite Frege rejection on arithmetic; S446 Kant B15–16 for actual Kant synthetic conception.",
+      "strongest_reading": "On Frege's own broad sense, a theorem derived through interconnected definitions and logical principles can be informative even if analytisch; therefore philosophical 'analytic' cannot be equated with uninformative verbal synonymy. Russell's popular book suggests ease but admits proof is long, preserving some pedagogical justification.",
+      "critical_pressure": "Russell 'merely verbal' may mean independent of empirical facts about the world, not literally psychologically trivial; do not quote it in isolation as saying proofs are all trivial. Frege does not thereby concede arithmetic synthetic as Kant said.",
+      "positive_appraisal": "Protects both the knowledge-generating power of proof and the original Frege's respectful historically situated disagreement with Kant; sharpens book-level rhetoric evaluation.",
+      "revision_trigger": "Compare Russell Principles of Mathematics1903 PartI analytic with Frege §88 terms and Kant's precise Kant-style concept inclusion, inspect first 1945 print wording.",
+      "source_ids": [
+        "S439",
+        "S446",
+        "S447"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R05H-C04",
+      "focus": "Russell Introduction to Mathematical Philosophy 1919 own Ch XIII/XVII/XVIII explicitly acknowledges axiom of infinity is not logically assertible, the axiom of reducibility is contentious, and a satisfactory definition of logical/tautological proposition remains unsettled, qualifying HWP1945 categorical 'disproved Kant' formulation without erasing logical deduction achievements.",
+      "russell_locator": "Old S439 Russell1945 HWP XXXI lines39–59 'Frege disproved Kant', mere verbal mathematics, detailed PM reduction; source still derivative not original printed first edition.",
+      "primary_locator": "S448 Russell 1919 original author Introduction to Mathematical Philosophy as Klement 2010 corrected online transcription of second printing 1920: Ch XIII printed pp131–42 axiom infinity possible finite worlds and no a priori assertive truth about actual world cardinal, Ch XVII pp187–193 reducibility doubt, Ch XVIII pp194–205 limitations on defining logical proposition and tautology, logicization success. Older S72 independent modern academic PM evidence.",
+      "strongest_reading": "1919 Russell simultaneously endorses deep continuity of maths and logic and candidly documents foundational assumptions that are not theorems of pure logic in every context; 1945 survey claim of conclusive refutation of Kant via all-mathematics-reduction needs qualification on axioms, interpretive targets, and certainty.",
+      "critical_pressure": "The inability to logically prove actual world's infinite individuals is not proof finite abstract arithmetic requires an empirical infinity axiom. Different formal systems' logical status remains contested; no complete PM axiomatization verification this turn.",
+      "positive_appraisal": "Returns to Russell as author rather than strawman: 1919's candid intellectual honesty and 1945's accessible summary are both real, and comparing them yields an exact and fair historiographic critique.",
+      "revision_trigger": "Collate 1919/1920 edition changes and PM selected actual proof dependencies, Kant original A/B and separate physical 1945 first print, read formal logicism modern specialist full work.",
+      "source_ids": [
+        "S24",
+        "S72",
+        "S439",
+        "S448"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    }
+  ]
+}
