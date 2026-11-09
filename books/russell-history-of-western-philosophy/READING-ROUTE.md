@@ -37,3 +37,9 @@
 [本轮正文](02-annotations/R06-v-aquinas-occam-historical-philosophical-bridges.md)直接检验 Russell B2 PtII Ch XIII和XIV：Aquinas哲学原典`De unitate intellectus`序言证明宗教争端确能产生哲学内部问题；1879 Leo XIII官方通谕§31又限制教廷“全盘照搬”的过强现代读法；拉丁“double truth”是争议历史标签（Giletti/Bianchi本轮只读摘要）。[B0–B3四层比较](03-comparisons/R06V-HISTORY-INSTITUTION-ARGUMENT-BRIDGE-MATRIX.md)与旧R01序言、R07 Berlin1947书评、R05逻辑连结。
 
 [FLOW F10](00-control/FLOW.md)增加“历史背景→论题触发→传播媒介→真实改写思想”的非强制判断方式；[HORIZON](00-control/HORIZON.md)记录未来如何用洛克/孔德等非中世纪案例挑战工具本身。并非宣布已完成整本书学术校勘，所有新卡继续provisional。
+
+## R06-W｜谁在说话？洛克究竟何时写、何时出版？（2026-11-10）
+
+[完整研究论文](02-annotations/R06-w-1277-condemnation-boethius-and-locke-composition-publication.md)把Tempier1277谴责“两个相反真理”的**控诉声部**与Boethius *De aeternitate mundi* §§1/7/12明确划分“按自然原因/按所有原因”的**作者声部**并读，同时把复生`idem numero`接回R06旧因果专题。[跨领域矩阵](03-comparisons/R06W-VOICES-CAUSES-CHRONOLOGY-MATRIX.md)另以Russell *Locke's Political Philosophy*和Locke §149、§211–221核实革命背景与信托政府、财产、个体同意/多数决的思想关系。Goldie2026只读摘要但提供“写作约1680/1689政治发表是两种因果行动”的新史学问题。
+
+[FLOW F11](00-control/FLOW.md)要求遇到归属/年代/论域有实际歧义时，主动问“谁的声音”“哪次写作或发表活动”“何种原则内命题”，**不新建机械审核表**。[HORIZON](00-control/HORIZON.md)保留R06拉丁校勘与R01/R05/R03/R07的独立深线。R06新卡均provisional，不声称Russell初印或拉丁古稿已完全审定。
