@@ -317,3 +317,15 @@ R02-W优先查有独立校勘注释的OCT/Diès希腊版对应两处；如果拿
 **FLOW已扩展到F7–F9**：深钻原典+跨章节/文化/制度打开一面+再回Russell全书，采用自适应研究路线，避免审核流水线与一题无限刷卡。新增[HORIZON](00-control/HORIZON.md)作为开放视野树，不是额外审批。
 
 **R06-V/R01/R07下一交叉**：直接拿Russell Ch XIII/XIV具体连续论段，检验政治背景是否真的支撑哲学解释；同时对照R07 Berlin对历史/论证连接的批评。也可从R05逻辑术语切入更宽研究；OTh V/VII有新原文权限才恢复微观题。保持原PR#41 Draft未合并，禁Actions/CI，仅改本书目录。
+
+## R06-V｜阿奎那/奥卡姆相邻章中的社会历史桥，及“double truth”标签（2026-11-10）
+
+真正换了中心问题：从中世纪因果个体身份的高精度小题，转向 Russell《西方哲学史》整体**如何将制度事件转换成哲学解释**。新S422 Russell Book II Pt II Ch XIII *St Thomas Aquinas* 全章相关段落；新S423 Thomas《De unitate intellectus contra Averroistas》原拉丁序言直接读，作者自己明确不愿仅凭与信仰相悖否定单一理智，还要从Aristotle哲学原则反驳。Russell Ch XIII大学争端→个体理智问题→信仰与理性论证，有**真实可指的思想桥**，不能机械套用Berlin“社会背景脱节”的批评。Russell Ch XIV（旧S419）政治论稿和教皇争论有实际连接，但他在介绍Occam逻辑时**自言现转向纯哲学学说**；政治争端到共相逻辑仍未形成作者原证的强影响边。
+
+另新S424真正读了1879 Leo XIII《Aeterni Patris》梵蒂冈官方网页§8、§17–19和§31：倡导复兴教会Thomism为真，**但§31又明确不主张复活不合后来发现、过分细琐或不可信的经院论点**。因此Russell“所有天主教哲学教授都必须接受每一命题”的强解读缺证，但实际院校实践亦不能凭例外句一笔勾销。新S425 Giletti2021期刊摘要提出“双重真理”概念重定义、S426 Bianchi2017大学摘要主张这个标签的历史谴责性；**都是摘要级，不是全文、不是中世纪原作者文本**。不能声称确认Latin Averroists每人是否主张相反真理并存；1277谴责文和Siger/Boethius待读。
+
+旧S205 Berlin1947官方编辑全文PDF（web screenshot本轮核其p2）指出背景/论证有时脱节，但同时肯定书为面向大众的精彩著作。前述Ch XIII正向、Ch XIV过渡断层是同一批的**正反样本**。新增可撤销的B0并置/B1问题触发/B2传播媒介/B3论证改变四层桥语言到[FLOW](00-control/FLOW.md)；[HORIZON](00-control/HORIZON.md)为跨阶段R05逻辑、R01洛克/R07孔德、R06拉丁/阿拉伯/教会争论给后续真实阅读路径，而非评审表。
+
+新增R06V-C01–04四张provisional，R06 **44→48、0 verified**，source_cards**421→426**；仅罗素分书目录原Draft PR#41，不Ready不合并，不创建/触发/运行GitHub Actions/CI。[本轮论文](02-annotations/R06-v-aquinas-occam-historical-philosophical-bridges.md)｜[矩阵](03-comparisons/R06V-HISTORY-INSTITUTION-ARGUMENT-BRIDGE-MATRIX.md)｜[四条机器卡](02-annotations/R06V-historical-causality-and-double-truth-claims.json)｜[原典阅读边界](05-audit/R06V-SOURCE-SCOPE.md)。
+
+**下一R06-W**：优先从正规馆藏实读1277巴黎谴责原文、Boethius de Dacia（如*De aeternitate mundi*）或Siger de Brabant真实拉丁作者论点，分清“自称/反方指控/现代史学标签”；同时在R05逻辑或R01/R07跨时代至少打开一条真正不同主题的证据链。没有目标原典则不扩“双真理”同义卡；OTh V/VII与Russell首印障碍照旧，不重试死链接。
