@@ -43,3 +43,9 @@
 [完整研究论文](02-annotations/R06-w-1277-condemnation-boethius-and-locke-composition-publication.md)把Tempier1277谴责“两个相反真理”的**控诉声部**与Boethius *De aeternitate mundi* §§1/7/12明确划分“按自然原因/按所有原因”的**作者声部**并读，同时把复生`idem numero`接回R06旧因果专题。[跨领域矩阵](03-comparisons/R06W-VOICES-CAUSES-CHRONOLOGY-MATRIX.md)另以Russell *Locke's Political Philosophy*和Locke §149、§211–221核实革命背景与信托政府、财产、个体同意/多数决的思想关系。Goldie2026只读摘要但提供“写作约1680/1689政治发表是两种因果行动”的新史学问题。
 
 [FLOW F11](00-control/FLOW.md)要求遇到归属/年代/论域有实际歧义时，主动问“谁的声音”“哪次写作或发表活动”“何种原则内命题”，**不新建机械审核表**。[HORIZON](00-control/HORIZON.md)保留R06拉丁校勘与R01/R05/R03/R07的独立深线。R06新卡均provisional，不声称Russell初印或拉丁古稿已完全审定。
+
+## R06-X / R01｜菲尔默与洛克真正的对手文本、宗教宽容与Russell三章（2026-11-10）
+
+[研究正文](02-annotations/R06-x-filmer-locke-toleration-intertextual-history.md) 从Filmer1680 *Patriarcha* EEBO-TCP与Locke *First Treatise* Ch I/II两方作者原语出发，解释Russell第三卷第十四章如何引用经院学派影响近代人民自由观，同时**区分Filmer控诉**与他者本来的动机；对读Locke 1689 Popple英译《Letter Concerning Toleration》全篇原则与无神论/政治臣属排除；再连Russell B3 XIII知识论—XIV政治哲学—XV影响。[三角核读矩阵](03-comparisons/R06X-FILMER-LOCKE-TOLERATION-HISTORY-MATRIX.md)区分写作/许可/出版/接受和第一版文本/后出转录。
+
+本轮[FLOW F12](00-control/FLOW.md)进一步允许研究“史家—论敌—论敌之论敌”实际文本三角，研究宽容边界的必要/充分条件，同时不增加表单审计。下轮请换向R05逻辑/R03康德/R07接受史打开新面；仅有Locke初印/拉丁异文等新材料才复开近义题，保持整个Russell哲学史研究视野。
