@@ -1,0 +1,82 @@
+{
+  "batch": "R06-V",
+  "schema_version": "0.1",
+  "status": "provisional_not_independently_reviewed",
+  "previous_r06_claims": 44,
+  "added_r06_claims": 4,
+  "total_r06_claims": 48,
+  "claims": [
+    {
+      "id": "R06V-C01",
+      "focus": "Russell Aquinas chapter makes a historically mediated explanatory link from Paris Averroist disputes over one intellect and immortality to philosophical argument, and Aquinas primary prologue refuses merely faith-based refutation.",
+      "russell_locator": "S422 Russell History Book II Part II Ch XIII St Thomas Aquinas third-party transcription lines 26–42 and 81–84,96–97.",
+      "primary_locator": "S423 Aquinas De unitate intellectus contra Averroistas proem Latin from 'Nec id nunc agendum...' to 'Intendimus autem ostendere...' plus introduction single potential intellect.",
+      "strongest_reading": "Political/institutional pressures help set the problem and theological stakes, but Aquinas directly commits to argument by principles of philosophy, and Russell devotes space to the reason/revelation distinction. Historical context is more than arbitrary decoration in this local passage.",
+      "critical_pressure": "Aquinas does not thereby conclusively refute Averroes or every Latin reader of his; Russell's alleged historical superiority of Moerbeke/Thomas interpretation and specific opponents need independent original readings. Faith still shapes topic selection.",
+      "positive_appraisal": "Saves a genuine successful history-to-concept bridge from the blanket Berlin critique, connects to R01 and R05 logical method.",
+      "revision_trigger": "Compare De unitate main argument and actual Siger/Boethius passages; acquire Russell 1945/46 print and scholarship on 1270–77 university controversy.",
+      "source_ids": [
+        "S11",
+        "S205",
+        "S422",
+        "S423"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R06V-C02",
+      "focus": "Russell's Latin Averroists 'double truth subterfuge' is an overgeneralized historian/category label; both consensus critique and revisionist defense need precisely separated, rather than declaring the doctrine straightforwardly true or wholly fictional.",
+      "russell_locator": "S422 Russell Book II II XIII lines 30–35 claims Averroists used 'double truth' escape in reason/revelation conflict.",
+      "primary_locator": "S423 Thomas De unitate intellectus proem identifies reason and faith separate warrants; S425 Giletti2021 journal ABSTRACT only on revisionist expanded definition, S426 Bianchi2017 academic ABSTRACT only on polemical construction of Latin double truth doctrine.",
+      "strongest_reading": "There was a serious historically documented debate over how to speak in philosophy and faith, and Aquinas attacks the unity of intellect on both philosophical and confessional grounds; modern specialists differ about whether 'double truth' is a faithful description. Russell's polemical blanket phrase must be marked contested.",
+      "critical_pressure": "No Siger/Boethius entire original Latin text or Tempier1277 condemnation text directly read this batch; two abstracts are not full studies, so neither the 'nobody held it' nor the revisionist view is project-verified as fact.",
+      "positive_appraisal": "Restores political and interpretative stakes rather than treating medieval opponents as evasive; preserves Russell's valid attention to controversy.",
+      "revision_trigger": "Read 1277 condemnation, Boethius de Dacia De aeternitate mundi, Siger targeted passages, Bianchi/Giletti full arguments before elevating truth-label adjudication.",
+      "source_ids": [
+        "S422",
+        "S423",
+        "S425",
+        "S426"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R06V-C03",
+      "focus": "Russell's universal compliance claim regarding Leo XIII's Thomist teaching policy conflates normative restoration, selective intellectual assent and evidence of actual institutional enforcement.",
+      "russell_locator": "S422 Russell St Thomas Aquinas Ch XIII opening lines 26–28 and 35: post-1879 authorized Thomism as universally binding on Catholic teaching.",
+      "primary_locator": "S424 Leo XIII Aeterni Patris original official Vatican English §8,§17–19,§31 on philosophy under faith and promotion of Thomas, plus explicit exceptions for obsolete/improbable/minute scholastic propositions and selective teachers/universities.",
+      "strongest_reading": "1879 encyclical genuinely calls for Thomist restoration and university instruction, not a harmless personal suggestion; text explicitly avoids mandating acceptance of any and all scholastic opinions against later discoveries.",
+      "critical_pressure": "The official policy's exceptions do not automatically demonstrate educational freedom in practice; actual 1879-1945 curricular enforcement or constraints need archives, follow-on regulations and school histories. Distinguish Thomas's own ideas from 19th-century Thomist implementation.",
+      "positive_appraisal": "Adds long-range institutional primary evidence outside 13th-century narrative, upgrading precise criticism rather than accusing Russell of entirely inventing Church influence.",
+      "revision_trigger": "Find contemporary seminary curricula / later Roman documents showing compliance scope, Russell primary first edition verbiage, historians of neo-Thomism.",
+      "source_ids": [
+        "S422",
+        "S424"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R06V-C04",
+      "focus": "The adjacent Aquinas and Occam chapters exhibit two different historical causal-bridge strengths: political conflict to religious-policy argument versus political narrative transitioned explicitly to separate formal logic; tests Berlin's critique on local evidence rather than overall reputational slogans.",
+      "russell_locator": "S422 Russell Aquinas Ch XIII opening/middle; old S419 Russell Franciscan Schoolmen Ch XIV lines 62–90, especially explicit transition at line88 to purely philosophical doctrines and Moody; old S11 Russell Preface principle.",
+      "primary_locator": "S423 Aquinas De unitate proem on philosophical versus doctrinal refutation; S420 Ockham Dialogus1.6 ch85/94 political arguments; old S205 Isaiah Berlin1947 full review official modern transcript PDF p2 historical information not sufficiently integrated, PDF screenshot p1 indexed directly checked this turn.",
+      "strongest_reading": "Russell convincingly connects Occam politics to his political works and university conflicts to Aquinas's intellectual subject matter, but does not establish that Occam's nominalist logic derived causally from emperor-papal struggle. This supports a nuanced reading of Berlin's 'some background detached' with at least one clear positive counterexample.",
+      "critical_pressure": "An explicit narrative transition need not be a flaw in a popular history; effects on ideas can occur outside explicit proof. Don't treat absence of causal proof as proof of historical absence. Modernly edited Berlin PDF is the same reviewer S101/S205 not two scholarly critics.",
+      "positive_appraisal": "Introduces a reusable B0–B3 bridge taxonomy without compulsory auditing or fake objective scoring; deepens cross-R01/R05/R07 while preserving R06 original research.",
+      "revision_trigger": "Apply bridge taxonomy to a second nonmedieval Russell chapter (Locke or Comte) and revise if the test unfairly rewards medieval institutional narratives.",
+      "source_ids": [
+        "S11",
+        "S205",
+        "S419",
+        "S420",
+        "S422",
+        "S423"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    }
+  ]
+}
