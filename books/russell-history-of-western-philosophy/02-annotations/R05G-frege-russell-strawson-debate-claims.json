@@ -1,0 +1,84 @@
+{
+  "batch": "R05-G",
+  "schema_version": "0.1",
+  "status": "provisional_not_independently_reviewed",
+  "previous_r05_claims": 25,
+  "added_r05_claims": 4,
+  "total_r05_claims": 29,
+  "r06_claims_unchanged": 55,
+  "claims": [
+    {
+      "id": "R05G-C01",
+      "focus": "Russell's 1945 historical presentation of descriptions and existence is a compressed and valid illustration of 1905 quantificational analysis, but his disqualification of 'Scott exists' is logical syntax, not empirical ungrammatical English; original 1905 text explicitly analyses negation scope.",
+      "russell_locator": "S439 Russell History of Western Philosophy B3 PtII XXXI lines43–59, golden mountain, Scott/Waverley, syntax, values. Not physical 1945 first print.",
+      "primary_locator": "S441 Russell On Denoting 1905 Mind NS14(56)479–493 original scanned pp479,488–491 screenshot PDF 0,10 and searchable original text; older S50 transcription same author's work not an independent second event.",
+      "strongest_reading": "Descriptions are incomplete symbols that can be eliminated within a whole statement; existence+uniqueness+predicate formal conditions solve a targeted semantical puzzle and two negation readings genuinely differ when none answers the description.",
+      "critical_pressure": "No inference that all ordinary uses of 'the F' always explicitly assert existence and uniqueness, nor that ordinary phrase 'Scott exists' is meaningless. Technical effectiveness should be preserved when considering later Strawson criticisms.",
+      "positive_appraisal": "Actual first journal page image and close source alignment sharpen R05 old C05/C06 without duplicating their claims, and show the 1945 book already admits total syntax theory too strong.",
+      "revision_trigger": "Collate Russell1945 and1946 printed Ch31, compare original 1905 footnotes and scope examples, and check critics' examples of referential/attributive use.",
+      "source_ids": [
+        "S49",
+        "S439",
+        "S441"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R05G-C02",
+      "focus": "Frege 1892 already distinguishes Sinn/Bedeutung and explicitly describes name reference as presupposed rather than separately asserted in a Kepler example; Russell 1905 responds to this differentiated theory, so later presupposition theories cannot be described as invented ex nihilo in 1950.",
+      "russell_locator": "S439 Russell B3 PtII XXXI history of Frege and syntactic reform (pp829–831 derivative); S441 Russell 1905 Mind pp483–488 independently cites and disputes Frege meaning/denotation distinction.",
+      "primary_locator": "S440 Frege Uber Sinn und Bedeutung original German source as modern reflow PDF with original journal page markers p25–27 morning/evening star, p32–34 Odyssey name may have sense but no reference, p39–41 Kepler assumption 'vorausgesetzt' of name signifying without assertion; web screenshots first page index0 and source index7.",
+      "strongest_reading": "A name can convey a cognitive route or sense even when reference is absent; Frege separates the presupposition of reference from the explicit predicate claim. Russell's formal paraphrase offers a competing analysis for definite descriptions and criticizes meaning/denotation treatments, not simply unaware of Frege's distinction.",
+      "critical_pressure": "Frege's use of 'presupposition' is not a comprehensive Strawsonian speech-act semantics; modern PDF has transcription/orthography convention and no original 1892 manuscript facsimile checked. Bedeutungs translation needs context; cannot claim direct historical transmission from Frege to Strawson without citations.",
+      "positive_appraisal": "Provides a genuine 1892 German-primary insight and bridges R05, R03 Kant's analytic/synthetic vocabulary and linguistic/cognitive identity arguments.",
+      "revision_trigger": "Collate 1892 original scan and Frege's later follow-up on concept/object, compare Russell 1905 exact quotation context and Strawson1950 explicit attribution.",
+      "source_ids": [
+        "S439",
+        "S440",
+        "S441",
+        "S444"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R05G-C03",
+      "focus": "Strawson 1950 makes distinct language-use and truth-value-gap objection to Russell's description theory without showing the quantificational formulas formally inconsistent; evaluate its contextual-usage thesis while keeping Russell's intended precision-based modeling.",
+      "russell_locator": "S439 Russell HWP 1945 Ch31 frames syntax/analysis as a technical method of settling certain puzzles, and says Carnap's universal syntax optimism goes too far.",
+      "primary_locator": "S442 Strawson On Referring Mind 59(235)1950 pp320–344 page image from UChicago JSTOR original screenshot original p329 and cover; §§II–III lines64–133 distinguish sentence/expression type, utterance, use and empty current King of France neither true nor false assertion. S441 Russell1905 original truth condition argument; S444 SEP Strawson modern independent academic analysis.",
+      "strongest_reading": "Real referential uses may presuppose, rather than assert, unique existence; a serious 1950 utterance about 'the King of France' may fail to make an assessable statement rather than assert an ordinary falsehood. Model is important for ordinary conversation and presupposition.",
+      "critical_pressure": "Intuitions about what hearer would say do not automatically determine one canonical semantics for all sentence purposes; Russellian formula may be useful as a formal regimented language. Not an objection Russell1945 could have already quoted, for chronological reasons.",
+      "positive_appraisal": "Introduces first-hand post-1945 rival author text and avoids declaring a technical contradiction on unmatching semantic/pragmatic aims.",
+      "revision_trigger": "Read Strawson 1964 Identifying Reference and Truth-Values and later Donnellan on attributive versus referential uses; assess speaker meaning and logical assertion without conflating them.",
+      "source_ids": [
+        "S439",
+        "S441",
+        "S442",
+        "S444"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R05G-C04",
+      "focus": "Russell's 1957 author-primary response to Strawson draws a powerful distinction between descriptions and egocentric/indexical words, explicitly defends formal exact language over common-use restriction and criticizes Strawson's generalization, but does not thereby answer every ordinary presupposition example.",
+      "russell_locator": "S439 Russell HWP Book III Ch31 pp830–832 first-published1945 claims about philosophical syntax, scientific accuracy, incremental progress and ultimate values, which set methodological stakes before 1950 criticism.",
+      "primary_locator": "S443 Russell Mr Strawson on Referring Mind 66(263) Jul1957 pp385–389 first journal pages scanned, screenshot PDF index0 and readable OCR pp385–389, compares 'present King of France' to fixed 'in 1905', Scott/Waverley and mathematical descriptions, defends modify/define ordinary language, references earlier Human Knowledge1948 on egocentric reference. S442 Strawson1950 actual counterargument p325–332. S444 independent SEP Strawson §2 context.",
+      "strongest_reading": "1957 Russell does not deny language use context matters; he claims descriptions and indexicals have separable theoretical questions and mathematical/dated examples require formal logical treatment; he advocates exact technical conventions over unquestionable common usage, a direct continuity with 1945 historical methodological self-defense.",
+      "critical_pressure": "A fixed year removes one indexical but does not eliminate presupposition/uniqueness and talk about reference in all settings; 'false is convenient' is a modeling choice not empirical proof ordinary usage always asserts existence. Russell's polemical psychological criticisms of Strawson not evidence the argument invalid.",
+      "positive_appraisal": "Completes true four-stage source conversation 1892→1905→1950→1957, protects against anachronistic 1945 omission criticism and highlights a live meta-philosophical conflict.",
+      "revision_trigger": "Read later Strawson1964 and Russell collected papers edited commentary; apply F13 to another semantic notion to avoid one-example overfitting.",
+      "source_ids": [
+        "S439",
+        "S440",
+        "S441",
+        "S442",
+        "S443",
+        "S444"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    }
+  ]
+}
