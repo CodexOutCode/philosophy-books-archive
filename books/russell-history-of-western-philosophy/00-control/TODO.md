@@ -1,4 +1,4 @@
-# 唯一状态表（2026-11-10；R06-W话语归属与写作/出版分层）
+# 唯一状态表（2026-11-10；R06-X菲尔默/洛克对手文本与宽容）
 
 状态词：`planned` / `in-progress` / `blocked` / `review` / `merged`。这里的“已备稿”不是“已远端提交”。
 
@@ -10,7 +10,7 @@
 | R03 | P0 | R03-B：对R03-C03作物自身致因的条件式分析；Russell1912原著已证是长期异议；Kant A19/B33、Bxxvi/B307与Oberst2015全文、Allison1978摘要对读 | `in-progress`（10张全provisional/0 verified；来源342；R03-C03已回写；S340和S341实读、S342仅摘要，A/B原印与Russell1945实体仍blocked） | 下轮优先R07真实第三位早期书评全文或R03另一新卡；若需重开R03-C03仅在取得Allison1978完整论证、A/B原印校记、Russell1945/46实页之后；Draft未合并/禁CI |
 | R04 | P0 | R04-F：原R04-C06引文真实来源链，Russell p763–764→WzM§943（1906扩编）→Ludovici1913英译→Nietzsche1885 Nachlass35[76]；后一引独立JGB1886§232；Zittel2021原论 | `in-progress`（8卡全部provisional/0verified；来源373→377） | C06停止同义重复；除非取得1885笔记亲笔、1901/1906初印、Russell1945初印或独审，否则转R05逻辑史/R06伊斯兰哲学原著；PR Draft、禁CI |
 | R05 | P1 | R05-E：Abelard《Dialectica》未来命题、神预知下的模态附着（原拉丁实读）；Buridan I.10 可见拉丁引文与Miquelanti现代时态语义比较（全文专家论文实读） | `in-progress`（A8+B6+C8+D1+E2＝**25张provisional/0verified**；来源定位382→384） | R05-F原完整Buridan van der Lecq1983 QSPH I.10仍未取得合法正文，已按交接转R06-D；待新权限再回测。Russell1945/46/古稿与独审仍blocked。Draft/禁CI |
-| R06 | P1 | R06-W：原典直读1277 Tempier谴责声部（S427）与Boethius *De aeternitate mundi* §1/§7/§12（S428），分清被指控的“双重真理”与作者限定自然因的论证；谴责第XVII条`idem numero`把旧因果研究接回大学历史。非中世纪检验：Russell Locke Ch XIV写作年代(S430)、Locke《政府论》§149/§211–221(S431)、Goldie2026只读摘要(S432)区分构思/发表；FLOW扩至F11 | `in-progress`（R06 **52张provisional/0verified**；source_cards **432**；R06W-C01–C04四个非同义论点） | 下一R06-X有原典则校Tempier/Boethius历史版和Siger原文；并择R01洛克出版史/R05逻辑/R03康德一条真段落进一步广角研究。Russell1945/46、Locke首印、OTh V/VII及专业独审仍未完成；PR#41继续Draft，绝不运行或触发CI |
+| R06 | P1 | R06-X：跨R01原著深读Filmer1680《Patriarcha》EEBO-TCP完整原拼写与Locke《First Treatise》Ch I/II的父权-王权辩论；Locke1689 Popple《Letter Concerning Toleration》首英译全文的信仰自由与无神论/外国主权例外；Russell B3 Ch XIII/XIV/XV三章对不专断→宽容→温和改革叙述；ESTC1690 R2930初版书目许可Aug23 1689非成书日期。FLOW延伸F12三角核读 | `in-progress`（R06 **55张provisional/0verified**；source_cards **438**；新R06X-C01–C03三条独立跨域候选） | 下一R06-Y优先换一条真正不同文本的R05逻辑/R03康德/R07政治伦理方向，已有Locke源足够不再刷同一问题；只有获得Locke原拉丁与初印或新传播证据才回本题。Russell1945/46首印、历史原书全页及独立终审依然blocked；PR#41 Draft/禁ActionsCI |
 | R07 | P1 | R07-H：从孔德《实证政治体系》1852卷II后世选编中直接读作者原语、成功图核选本编辑p51–54/58–59，和密尔1865直接对读精神/世俗权力、普遍教育及科研自由；原R07G-C03/R07D-C03已修 | `in-progress`（总来源356→357；R07仍29卡全provisional/0verified；不把教士精神权力误读为亲任政府，同时保留教育/舆论控制的风险；Comte某具体科研禁令仍待原印出处） | R07此题有闭环，下一批优先切换R04尼采或R05逻辑谱系一手争论；只在取得Comte科研禁令原段或Russell1946 UK初印/独立专家审读后重开此题；Draft、禁Actions/CI |
 | T01 | P1 | OCR、文本版本/页标双向索引和引用管理 | `planned` | 有权使用的底本文件、单次抽样人工验证 |
 | T02 | P2 | 章际论证网与可编辑源图 | `planned` | 累积 ≥3 个审定 dossier，非凭假设生成因果边 |
