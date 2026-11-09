@@ -3851,6 +3851,41 @@
       "read_scope": "2026-11-10 R06-T directly read publicly exposed 2017 Springer preprint 'Causation and Mental Content: Against the Externalist Reading of Ockham' pp13–14 and notes30–33: argues Ockham rejects two distinct total NATURAL causes of same numeric effect; edition targets OTh VII Reportatio IV q12 pp249–250 and OTh V Reportatio II qq12–13 pp288–289; notes Ockham himself anticipates objection of inconsistency and tries to resolve via effects' natural disposition to a determinate cause, with divine miraculous exceptions. This is research interpretation and textual quotation not direct read of Ockham full original pages. Web screenshot for preprint p13 failed 403; no image verification.",
       "supports": "Independent, full-argument modern critical check linking apparent Ockham inconsistency to precise unread original texts and non-miraculous dispositional causal identity; prevents glossing over genuine internal tension.",
       "does_not_support": "Full OTh V/VII author original text read, preprint=final published text identity, physical PDF page visual verified, or adjudicated unique natural cause as true empirical theory."
+    },
+    {
+      "id": "S419",
+      "type": "Russell_History_of_Western_Philosophy_Book_II_Part_II_Ch_XIV_Franciscan_Schoolmen_direct_transcription",
+      "url": "https://erenow.org/common/a-history-of-western-philosophy/45.php",
+      "additional_urls": [
+        "https://erenow.org/common/a-history-of-western-philosophy/44.php",
+        "https://erenow.org/common/a-history-of-western-philosophy/41.php"
+      ],
+      "access": "DIRECT_RUSSELL_AUTHOR_FULL_CHAPTER_THIRD_PARTY_HTML_TRANSCRIPTION_NOT_1945_46_FIRST_PRINT_SCAN",
+      "read_scope": "2026-11-10 R06-U directly read Russell B2 PtII XIV Franciscan Schoolmen full HTML, lines 27–129, especially William of Occam politics 61–87, Moody and anti-Ockham-as-Cartesian/Kantian precursor 88–90, Occam's razor/nominalism/first vs second intentions and understanding 91–124, sciences and chapter terminal 125–129. Compared same hosted witnesses B2 Ch X lines 25–60 Arabic/Syriac translatio and B2 Ch XIII lines 25–50 Aquinas/Aristotle/Averroism. Not page-image collated first 1945 US or 1946 UK print, and web chapter witness not independent original printing.",
+      "supports": "Russell's own sympathetic analytical and historical attention to Ockham's medieval political controversies, concepts of signs and logic, scientific inquiry, source reliance on Moody and warning against anachronistic Whig prefigurations; direct check against earlier R06 chapter-X-only contextual scope.",
+      "does_not_support": "Russell's first printing page-specific agreement, Russell explicitly quoted Ockham's total causal passages, new OTh V/VII causal identity proof, or categorical claim Russell's entire medieval narrative is right/wrong."
+    },
+    {
+      "id": "S420",
+      "type": "Ockham_Dialogus_I_Book6_Ch85_Ch94_British_Academy_edited_Latin_English",
+      "url": "https://ockhamdialogus.net/t1d6f79to90.html",
+      "additional_urls": [
+        "https://ockhamdialogus.net/t1d6g91to100.html",
+        "https://ockhamdialogus.net/"
+      ],
+      "access": "DIRECT_MEDIEVAL_PRIMARY_AUTHOR_DIALOGUE_LATIN_WITH_CRITICAL_EDITORS_PARALLEL_ENGLISH_NOT_MANUSCRIPT_IMAGE",
+      "read_scope": "2026-11-10 R06-U direct viewed British Academy editorial Latin and English translation Dialogus 1 Dial 6 ch85 (community-part representatives, pope convening not only criterion, lay people, women's contingent participation), ch86 student's explicit objection to women participation, ch94 limits women's general admission but permits hearing wise, holy and competent women and opposing general male doctrinal mistakes. Edited online lines/pages in site as at March2025, not physical medieval manuscript; Latin and English are same underlying work, not independent witnesses. Distinguished Magister opinions ('dicitur', some say) from personal categorical author endorsement.",
+      "supports": "Ockham Dialogus substantive political-theological critique of representation, ecclesiastical authority and conditional women participation; a calibrated check on Russell's 'completely democratic method' description.",
+      "does_not_support": "Universal secular democracy or unconditional female suffrage, that every Magister position is Ockham's unqualified final view, ancient manuscript-independent collation, or causal total cause theory OTh V/VII."
+    },
+    {
+      "id": "S421",
+      "type": "SEP_Medieval_Political_Philosophy_2025_independent_modern_scholarship_sections_1_12_13",
+      "url": "https://plato.stanford.edu/entries/medieval-political/",
+      "access": "DIRECT_MODERN_ACADEMIC_SURVEY_TEXT_READ_NOT_PRIMARY_CLASSICAL_SOURCE",
+      "read_scope": "2026-11-10 R06-U direct read 2025 first-published Stanford Encyclopedia Medieval Political Philosophy sections 1 broad multi-religious medieval political thought, 12 Marsilius collective conciliar body, and 13 William Ockham on Franciscan poverty, limits to papal plenitude, early rights/consent frameworks, explicit differences from Marsilius, disputed inventor status for natural rights. Used as modern critical historiographical interpretation, not author-text evidence or independent modern peer review of this project's claim card.",
+      "supports": "Independent contemporary contextual guardrails against translating late-medieval conciliar representation into full modern popular sovereignty, recognizes cross-Islamic/Jewish/Latin political philosophy and divergent theories.",
+      "does_not_support": "Ockham's Dialogus direct lexical meaning, proof every figure influenced each other, Russell's exact first printing or scholarly final adjudication."
     }
   ]
 }
