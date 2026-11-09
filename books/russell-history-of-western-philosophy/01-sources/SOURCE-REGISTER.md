@@ -762,3 +762,12 @@ R06新R06M-C01/C02两张**不同**问题卡、旧R06L-C02及R06K-C02定向有内
 - 直接拉丁网络编本文字，不把网站的“附1597 facsimile/多本校记”介绍当本轮**已看印页或已核异文**。现代[SEP Suárez](https://plato.stanford.edu/entries/suarez/)只为历史学界背景，不计为另一原典见证；旧S410 Qadi IX p110同类/同token与此构成**逻辑比较，不宣称历史直接对话**。
 - 新两张真正独立论点卡 R06S-C01（**同时**多因：总因/分因、行动/效果、绝对/自然）、R06S-C02（**分离替代**多因：能力/事实/个体身份）。R06 **38→40张provisional/0verified**，全部 source_cards **414→415**，两节来自同一古典作者一书故不虚增二份独立证人。
 - [正文](../02-annotations/R06-s-suarez-two-total-causes-and-counterfactual-numeric-identity.md)｜[矩阵](../03-comparisons/R06S-SIMULTANEOUS-VS-DISJUNCT-CAUSE-MATRIX.md)｜[阅读边界](../05-audit/R06S-ACCESS-LOG.md)。本轮未得到古典纸本影页、Russell1945/46实体页、学术独审。原PR#41保持Draft不合并，绝不运行/触发Actions/CI。
+
+
+## R06-T（2026-11-10）｜真正奥卡姆拉丁正文与完整原因的两重限定
+
+- **S416 奥卡姆本人**：1982年Franciscan Institute现代校订 *Opera Theologica* VI, *Reportatio III* q1印pp18–21，[Scribd可读印本OCR](https://www.scribd.com/document/396750898/William-of-Ockham-Opera-Theologica-Vol-06)。读到了对手Scotus“同阶不容两总因”的定义论证，以及奥卡姆**本人**反问“两太阳、两火各足量照亮/加热同一受者”和“两位足以维持同一静止状态”的例子，明指`idem ... effectus numero`。**现代编辑方括号标题和注释不是奥卡姆原著**；编者注释同时载旧第四卷`naturales`否定句且校记中有`idem...numero`传本省略。仅网页OCR文字，非现代实体印页或抄本图验。
+- **S417 真正目视了1960印本论文页，但并非1491原书**：Harry R. Klocker, *The Thomist* 23(1)印p109，[整期PDF](https://isidore.co/misc/Res%20pro%20Deo/Journals/The%20Thomist%20%281941-2024%29/OCR-layer-only-PDFs/1960_Volume23_Number1.pdf)，截图索引108成功，脚注3明注明Ockham *Quodlibeta* I.1据1491 Strasbourg版的拉丁摘引：`causa totalis`一义为仅凭自己**充分**，一义为缺其即不能有结果的`causa praecisa`；前者允许两个足够者，后者不允许两个各自排他必需者。[萨拉曼卡大学1491版馆藏](https://gredos.usal.es/handle/10366/124499)与[列日大学1491版馆藏](https://donum.uliege.be/handle/2268.1/10455?locale=fr)已经**目录定位**，但目标1491印页没有查看；1960脚注`color`对现代学者转引Wey1980版`calor`的差异只记为待对照点，不能算校订完成。
+- **S418 独立现代全文作者研究**：Susan Brower-Toland 2017 *Causation and Mental Content: Against the Externalist Reading of Ockham*，[出版前作者全文](https://philarchive.org/archive/BROCAM-4)，读可解析文本pp13–14和注30–33；直指 *Reportatio IV* q12现代OTh VII pp249–250以及 *II* qq12–13现代OTh V pp288–289，解释自然个体结果的特定原因**可致性**、神迹例外与对早期文本“表面矛盾”的自觉化解。网页截图尝试403、**未真正读这两个OTh作者原文**；不能把Brower-Toland的解释写成Ockham逐字自述。
+- **R06增量**：R06T-C01 区分**充分原因**与**排他完整原因**并在OTh VI原文独立见到两个相同层级施因反论；R06T-C02保留第四卷对两个**自然**完整因的否定与该理论**内部张力**；R06 **40→42张均provisional/0verified**，来源卡 **415→418**。新内容不是第三轮转述苏亚雷斯。未Russell1945/46纸页、奥卡姆1491原印目标页、OTh V/VII直接原文与学术独审。原PR#41不Ready不合并，禁Actions/CI。
+- [完整分析](../02-annotations/R06-t-ockham-total-cause-two-senses-and-internal-natural-causation-tension.md)｜[界限矩阵](../03-comparisons/R06T-OCKHAM-TWO-SENSES-NATURAL-MODAL-MATRIX.md)｜[真正实读与未读日志](../05-audit/R06T-ACCESS-LOG.md)。
