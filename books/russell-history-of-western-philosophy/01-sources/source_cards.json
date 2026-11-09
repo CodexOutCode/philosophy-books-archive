@@ -3816,6 +3816,41 @@
       "read_scope": "2026-11-10 R06-S directly read Suárez Disputationes metaphysicae XXVI III §1 initial taxonomy total/partial, same order, one effect vs one action; IV §§1–2 issue setup, 3–8 contrary schools, 9–16 author's absolute possibility and distinct full acts terminating one numerical effect, 17–20 author's natural simultaneous agents usually partial rather than total; V §§1–2 alternative lamp example, 9 and 12 cause identity and equality are different, 24–25 one source produces/another conserves light, 26 defeasible positive possibility for alternative total cause subject to individual specific restrictions, 27 explicitly 'quid possit fieri' vs 'quid fiat' and confesses unknown actual token across counterfactual cause replacement, 28–31 joint natural agency conditions. Web site reports early editions apparatus/1597 facsimile but NOT viewed; no print-image independent collation. Named Scotus, Ockham, Cajetan, Capreolus only reported by Suárez; their own primary texts not directly read. SEP 2026 revision used for historical background, NOT a separate historical witness.",
       "supports": "Author-primary precise distinction of coequal two total efficient agents' abstract possibility vs natural partial concurrence; two actions with same numerical effect; alternative sufficient causes' ability vs actual counterfactual token production, and limited individuation. Direct independent classical opposition to route-essentialism but not a historical Qadi reply.",
       "does_not_support": "That natural coequal independent full agents actually jointly produce numerically identical effect under ordinary conditions; that cause substitution necessarily preserves token identity in every counterfactual; actual observation of light-token individual sameness, Suárez 1597 facsimile or variants checked, Russell 1945/46 printed commentary, historical textual dialogue with Qadi, or independent expert final validation."
+    },
+    {
+      "id": "S416",
+      "type": "William_Ockham_Reportatio_III_q1_OThVI_1982_primary_Latin_modern_ed_OCR",
+      "url": "https://www.scribd.com/document/396750898/William-of-Ockham-Opera-Theologica-Vol-06",
+      "access": "DIRECT_PRIMARY_AUTHOR_LATIN_MODERN_CRITICAL_EDITION_WEB_OCR_WITH_EDITORIAL_APPARATUS_NOT_PHYSICAL_EDITED_PAGE",
+      "read_scope": "2026-11-10 R06-T directly read author Reportatio in III Sententiarum q1 1982 OTh VI printed pp18–21 in web-extracted OCR. Page18 opponent Scotus denies two same order total causes, p18-20 Ockham 'Contra opinionem Scoti' demonstrates two equally adequate causes incl two suns/two fires and this same effect 'numero', two adequate final motives, two sustainers of one rest, p21 author response on a human nature and the Trinity. Bracketed section headings added by modern editor, not author. Editorial footnote p19 notes quoted author from old 1495 Lyon IV Sent q10 J rejecting two NATURAL total causes of same effect and corrects earlier attribution under Ioannes, but full IV author context NOT read. Modern editor's footnotes have omission notes for 'idem ... numero' in witnesses, not independent manuscript inspection.",
+      "supports": "Direct medieval-author printed Latin text on two separate sufficient productive causes aimed at numerically same effect within theological anti-Scotus argument; notes of disagreement with natural causation, accurately separated from editor/quoted opponents.",
+      "does_not_support": "Edition's original print pages were visually checked, manuscripts directly viewed, context and numbering of IV q10J vs modern IV q12 verified, or a blanket naturally observed two-total-cause account."
+    },
+    {
+      "id": "S417",
+      "type": "Klocker1960_The_Thomist_23_1_Ockham_Quodlibeta_I1_original_passage_reproduced_secondary_1491_catalogs",
+      "url": "https://isidore.co/misc/Res%20pro%20Deo/Journals/The%20Thomist%20%281941-2024%29/OCR-layer-only-PDFs/1960_Volume23_Number1.pdf",
+      "additional_urls": [
+        "https://gredos.usal.es/handle/10366/124499",
+        "https://donum.uliege.be/handle/2268.1/10455?locale=fr",
+        "https://catalogo.upsa.es/cgi-bin/koha/opac-detail.pl?biblionumber=34510"
+      ],
+      "access": "DIRECT_READ_MODERN_SCHOLARLY_ARTICLE_PDF_PRINTED_PAGE_AND_OCKHAM_PRIMARY_EXCERPT_SECOND_HAND_NOT_1491_BOOK_LEAF",
+      "read_scope": "2026-11-10 R06-T directly viewed by web screenshot PDF page index108 (printed p109) Harry R Klocker Ockham and Efficient Causality 1960 The Thomist 23(1), footnote 3 quoting Quodlibeta I.1 from Argentine/Strasbourg1491. Quoted two definitions of total cause: first cause sufficient without other, second precise necessary cause; first admits two total causes of same effect, second double causes contradiction. Footnote printed 'idem color' whereas later modern Wey1980 scholar excerpt says 'idem calor'; do not infer formal textual variant until primary edition collations. Official Salamanca/ULiege digitized 1491 catalogs located scans, but Salamanca web403 and Liege huge PDF returned empty webpage; target 1491 leaf not read. Wey1980 OTh IX Quodlibeta full q1 p8 also not directly read.",
+      "supports": "Actual photographed printed 1960 scholarly article quotes precisely located primary Latin distinctions; official early edition repositories and limit of provenance clearly documented.",
+      "does_not_support": "That 1491 original page was visually read, modern Wey1980 edited page inspected, color/calor established printed variant, or full original Quodlibeta q1 paragraph checked."
+    },
+    {
+      "id": "S418",
+      "type": "Susan_Brower_Toland_2017_Causation_and_Mental_Content_Ockham_modern_primary_research_preprint",
+      "url": "https://philarchive.org/archive/BROCAM-4",
+      "additional_urls": [
+        "https://plato.stanford.edu/entries/ockham/"
+      ],
+      "access": "DIRECT_MODERN_SCHOLAR_PREPRINT_TEXT_READ_PDF_SCREENSHOT_REQUEST_403_NOT_AUTHOR_OCKHAM_PRIMARY",
+      "read_scope": "2026-11-10 R06-T directly read publicly exposed 2017 Springer preprint 'Causation and Mental Content: Against the Externalist Reading of Ockham' pp13–14 and notes30–33: argues Ockham rejects two distinct total NATURAL causes of same numeric effect; edition targets OTh VII Reportatio IV q12 pp249–250 and OTh V Reportatio II qq12–13 pp288–289; notes Ockham himself anticipates objection of inconsistency and tries to resolve via effects' natural disposition to a determinate cause, with divine miraculous exceptions. This is research interpretation and textual quotation not direct read of Ockham full original pages. Web screenshot for preprint p13 failed 403; no image verification.",
+      "supports": "Independent, full-argument modern critical check linking apparent Ockham inconsistency to precise unread original texts and non-miraculous dispositional causal identity; prevents glossing over genuine internal tension.",
+      "does_not_support": "Full OTh V/VII author original text read, preprint=final published text identity, physical PDF page visual verified, or adjudicated unique natural cause as true empirical theory."
     }
   ]
 }
