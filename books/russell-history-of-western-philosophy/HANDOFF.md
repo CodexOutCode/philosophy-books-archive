@@ -275,3 +275,17 @@ R02-W优先查有独立校勘注释的OCT/Diès希腊版对应两处；如果拿
 新S413/414，R06R-C01唯一新卡，R06 37→**38 provisional/0verified**，全source_cards 412→**414**。交付：[研究正文](02-annotations/R06-r-aristotle-aquinas-numerical-causal-identity.md)｜[矩阵](03-comparisons/R06R-MULTICAUSE-TOKEN-IDENTITY-MATRIX.md)｜[机器卡](02-annotations/R06R-multilevel-token-causation-claims.json)｜[访问](05-audit/R06R-ACCESS-LOG.md)。原Russell1945/46纸本印页、希腊/拉丁古稿校勘、Qadi纸本和独立终审未做。**保持Draft、不Ready、不合并、绝不创建/启用/触发/运行GitHub Actions/CI**；不改其他书籍目录。
 
 **下一R06-S：**严格检验`同层级两个独立充分原因能否共同生产一个数目同一事件`与`可能替代路径保留个体身份`。必须取得有可读范围、可分辨作者与反对者的另一位原典作者，不能以现代概念术语倒灌，也不能把亚里士多德/阿奎那的多因共作偷当已证明路径替换。若无新原文就停止同题计数，转其他研究主线。
+
+
+## R06-S｜Suárez：同阶二完整因与替代路径的数目同一（2026-11-10）
+
+取得比前次“不同类型原因/分层共作”更直接的一手原典：Francisco Suárez 1597 *Disputationes metaphysicae* XXVI.III–V **拉丁网页直接实读**，S415 一新作者来源，R06S-C01/C02两张分离问题卡。核心是三层不互相推出：
+1. **同阶两项完整因同时作用**（IV §§9、13–16）在绝对/逻辑上不矛盾，但若实际都是完整因，必须有**不同的两项完整行动**而可以终止于**同一个效果**，不是两个完整同阶者用一项共同完整行动；
+2. **自然通常同时作用**（IV §§17–20、V §29）则倾向于两方共同成为**部分因**；不能拿绝对可能性冒充自然实际证明；Suárez IV§8甚至指出对Ockham与Adam的某条老归属出处含混，不能硬归作者；
+3. **替代施因**（V §1、§9、§26、§27）有可能产生数目同一效果，**但该次具体换灯后是否真的仍是数目同一，作者坦言不知**。他明确区分`quid possit fieri`与`quid fiat`。
+
+这可精确对抗旧S410 Qadi *al-Mughni* IX p110“同类结果/这一个具体结果”可能预置原因路径的身份准则，但**没有独立证明所有替代情景保持同token**；也未证明作者彼此历史对答。Russell书内相关直接评价尚未通过1945/46实体印页确认，不能把此文当罗素本人说过或漏引的原文定论。
+
+**交付**：[正文](02-annotations/R06-s-suarez-two-total-causes-and-counterfactual-numeric-identity.md)｜[多层结论矩阵](03-comparisons/R06S-SIMULTANEOUS-VS-DISJUNCT-CAUSE-MATRIX.md)｜[两机器候选卡](02-annotations/R06S-suarez-numeric-effect-and-total-causes-claims.json)｜[访问范围与未做的校验](05-audit/R06S-ACCESS-LOG.md)｜[S415源记录](01-sources/source_cards.json)。R06 **38→40张provisional/0verified**；source_cards **414→415**；原PR#41继续Draft、不Ready、不合并、不触发Actions/CI。
+
+**R06-T更优方向**：追真正有拉丁原文的Ockham自身`causa totalis`与`idem effectus numero`表述，而不是把Suárez转引当Ockham独立一手；若合法文本仍难取，就转回Russell的实际相关章节逐句评析，停止以同一因果问题无谓扩卡。
