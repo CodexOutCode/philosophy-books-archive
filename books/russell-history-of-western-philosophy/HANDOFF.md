@@ -341,3 +341,15 @@ R02-W优先查有独立校勘注释的OCT/Diès希腊版对应两处；如果拿
 **FLOW新增F11（不是表单或审计关口）**：[FLOW](00-control/FLOW.md)在F10之上要求关键处询问“谁在发言”“构思/修订/出版/接受哪个时期”“依自然论证还是绝对断言”；[HORIZON](00-control/HORIZON.md)记录R06原稿、R01洛克出版史、R05/R03论证限域、R07接受史四条接续路线。下轮优先有确实新作者原文的其中一条，尤其可选Locke早期版与Russell章节真实影响链；不重试无效馆藏或为同义理论加卡。
 
 **未完成**：Tempier/Boethius原历史稿校读、Goldie2026全文、Locke1689与Russell1945首印、OTh V/VII自然因果原文、独立学术终审。所有卡保持provisional，PR#41保留Draft未合并、禁运行/触发Actions/CI，所有修改仅在Russell分书内。
+
+## R06-X｜从经院权威到早期近代王权：菲尔默、洛克与宽容边界（2026-11-10）
+
+本轮主动走出重复中世纪“同一token”研究，通过**可读双方原著+罗素三章交叉**提升广度。S434 Filmer1680 *Patriarcha* EEBO-TCP初版文本与S435 Locke *First Treatise* Ch I/II直接互证“父亲权威→王权”和“人生来不自由”争论；Russell B3 Ch XIV确引Filmer批`subtile schoolmen`因教皇/国王斗争抬人民，具有真实**近代引用中古政治术语的文本桥**，但那是Filmer控诉而非中古学者自承动机。
+
+S436 1689 William Popple**首英译**《Letter Concerning Toleration》EEBO-TCP完整转录直接实读：宗教自由原则与犹太人/穆斯林/异教徒权利，同时明确排斥无神论者和向外国王公输送臣属的某些社团；不能宣称Locke无条件包容所有人，也不能说他一概排斥全体穆斯林。1689英译文前读者序是译者/编辑声部；1685拉丁草稿与1689原拉丁尚未读。Russell旧B3 XIV `believer in God`概括**部分忠实**但并不表示信神即所有条件充分。新S437 Russell B3 Ch XIII认识论+XV影响和旧XIV相连说明其确有跨章叙事深度，尚需检验性情→政治的单向因果。
+
+S433 ESTC R2930独立书目证1690标题和1689 Aug23印刷许可，与旧R01早期成文和Goldie2026**摘要**的1689出版政治意义分开；Hart原1690版全文网页超时未读、不虚报。S438现代SEP只作背景。
+
+[本轮论证](02-annotations/R06-x-filmer-locke-toleration-intertextual-history.md)｜[比较矩阵](03-comparisons/R06X-FILMER-LOCKE-TOLERATION-HISTORY-MATRIX.md)｜[三张JSON](02-annotations/R06X-filmer-toleration-russell-claims.json)｜[访问边界](05-audit/R06X-SOURCE-SCOPE.md)。R06 **52→55 provisional/0verified**，来源432→**438**。
+
+[FLOW](00-control/FLOW.md)新增F12「Russell—论敌—论敌的论敌/同作者另一篇」**可选**原典三角，对时代/翻译/论断条件保持清晰而非加审计。新[HORIZON](00-control/HORIZON.md)推荐R05/R03/R07新方向，洛克这一轮已充分，非取得1689拉丁原文/初印异文就不重复刷卡。仅罗素目录PR#41 Draft未合并，禁Actions/CI。Russell1945/46原印和独立学术终审仍blocked。
