@@ -57,3 +57,7 @@
 [跨论证矩阵](03-comparisons/R05G-REFERENCE-TRUTH-USE-TIMELINE-MATRIX.md)明确原作者、时点、强反方与相对优势；[实读与PDF截图边界](05-audit/R05G-SOURCE-SCOPE.md)交代真正看到的原刊扫描和未读历史版。FLOW [F13](00-control/FLOW.md)作为一个**避免目标错位**的新工具，不必机械给每篇先贴评分。
 
 下一条适合从R03康德算术先天综合与Russell逻辑主义做跨章节新论证，不能继续只研究同一“法国国王”例子。R05现29张provisional、R06原55张不变。
+
+## R05-H／R03｜7＋5＝12与逻辑主义，原作者真正怎么论证（2026-11-10）
+
+[完整R05-H研究](02-annotations/R05-h-kant-frege-russell-arithmetic-epistemology.md)对读Kant A1781/B1787原德文的同一数式不同语境、Frege1884§6隐含结合律与§90自认未完成严格证明、Russell1919本人承认的无穷/可约性公理和tautology问题，以及他1945通史末章的强得胜概括。[横向矩阵](03-comparisons/R05H-KANT-FREGE-RUSSELL-FOUNDATIONS-MATRIX.md)清楚分出定义变化、完整推导、基础公理和知识论问题。新[FLOW F14](00-control/FLOW.md)是灵活研究方法，非新审批；已回链R03/R05原资料，不重复增加R03卡。
