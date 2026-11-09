@@ -143,3 +143,16 @@ Gerhardt编刊信**LX, Wolff an Leibniz, pp129–130, 落款1710年12月31日**�
 **下一轮仅建议进行一项实物核验**：如有可分段的Google Books/馆藏原始文本，实际打开1731/1737 §318与1746/1748 §§532–540，确认是否与上述一手通信及后学教材对齐；若持续访问受阻，停止重复检索，改完成Kant 1786两个证明路线的阶段性综合评价。**不得新增K127或向独立审稿人预送任何非盲素材**，PR #66保持Draft，PR #62冻结，禁用CI。
 
 **证据状态**：LEIBNIZ_WOLFF_1710_LETTERS_LX_LXI_PRIMARY_1860_PRINT_TEXT_READ / LEIBNIZ_WOLFF_LXVII_REACTION_INDEFINITE_READ / ORIGINAL_LETTER_MANUSCRIPT_NOT_VISUAL / BAUMEISTER1738_P177_INDEXED_LATIN_NOT_IMAGE / BAUMGARTEN_SEC432_DIRECT_LATIN_READ / BILFINGER218_ONLY_VIA_HOLBACH1770 / WOLFF_COSMOLOGIA318_NOT_READ / WOLFF_ELEMENTA532_540_NOT_READ / NEWTON1687_NATP00076_PRIMARY_LATIN / STAGE1_BLIND_PENDING / PR66_DRAFT / NO_CI。
+
+
+---
+
+## 七、历史纠错：康德1758年已拒绝内在惯性力，并把反质量比等量作用列为推论
+
+**这是真正新取到的康德一手证据，已在综合专题中全篇展开**：books/kant-critique-of-pure-reason-1781-1787/02-research/issue73-mechanics-three-laws-integrated-stage-assessment-20261109.md §9，提交 c29f03cd3338956b6149c030c3e393b8da8cd176。
+
+- 1758《运动与静止的新学说》[AA II17](https://korpora.org/kant/aa02/017.html)讨论一切运动的相对基准；[AA II18:14–34](https://korpora.org/kant/aa02/018.html)举A质量3磅、B质量2磅、相对靠近5英尺/秒之例，把速度反质量比分配为A=2、B=3，获得质量加权两侧各6；[AA II19:30–31](https://korpora.org/kant/aa02/019.html)**直接宣布碰撞中作用与反作用等量**。因此该类构造不是1786年第一次出现。
+- [AA II20:5–29](https://korpora.org/kant/aa02/020.html)已经拒绝把真实独立的“vis inertiae”当成静止体突然具有的自然力，**但允许把等强反作用形式上称为经验规律**；[AA II21:1–16](https://korpora.org/kant/aa02/021.html)进一步反对这种惯性力的独立因果机制。故上一轮“康德AA IV550对沃尔夫型惯性消耗机制进行了修正”的判断须加限定：**这种批评可追溯到1758本人，而非1786突然首创**。目前仍未证作者直接逐句针对Wolff §346。
+- 新取得Falk Wunderlich 2025-12-05网络出版／2026年纸刊的 *Annals of Science* 论文完整PDF**可解析正文已读**，目标截图403；其通过Kästner/Gehler比较说明康德的第二律更注重无生命物质缺少自发改变运动的能力，而非单纯经验上“觉得物体有惯性”。不能把Wunderlich对原书的二手概述冒充1858或1786的一手版本校勘；实际1758校对基于Kant AA II17–21。
+- 对沃尔夫史学结论的**新修订**：真实思想史链条应至少是Wolff1731的被动惯性力模型／Leibniz—Wolff通信的反转移问题 → **Kant1758已拒惯性力并以反质量比解释等量** → Kant1786在原初吸引/排斥、第一批判经验类比框架下重新奠基；不能缩写成“Wolff→1786康德才改正”。
+- 原著Wolff *Cosmologia* §318与 *Elementa Mechanicae* §§532–540目标拉丁文仍无法一手核验，保持明确的未完成标记，不再无限重复检索；Issue #73独立盲审隔离、PR #66 Draft，NO_CI。
