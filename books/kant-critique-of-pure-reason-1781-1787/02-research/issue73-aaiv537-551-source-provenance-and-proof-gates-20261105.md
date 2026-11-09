@@ -2157,3 +2157,16 @@ books/kant-critique-of-pure-reason-1781-1787/02-research/issue73-aaiv539-541-wei
 3. **新的科学史竞争解释**：Stephen Howard 2025 *Synthese*, “Noumenal forces? Essences, things in themselves, and dispositions in Kant”开放HTML的§§1、3、4、6.1实际读原文；其“基本力现实性只能经验认识、力的先天架构属于物质现象概念的逻辑本质”的解释与Messina/Massimi等较强本质论存在争论，切勿把Howard变成全学界定论。Howard 2025 *Kant-Studien* 116(2):248–265关于机械/动力力历史来源的文章**只有摘要**；Howard 2026 *Annals of Science* 83(4):666–688全文403，**只读摘要与部分公开引注**，不要虚报完整论文。
 4. **最窄待证关系**：结构S（相互因果/先天变化形式）、真实动力R（原初力与主动的反向作用）、普遍数值等同Q（每次作用反作用量值相等）不同。S/R原典支持强，Q是否**由一个不以等强为定义的共同真实作用量**独立推得，是Issue #73唯一高价值量值证明问题。不能因经验力存在论推出“Q不是先天律”，也不能以“一个共同关系”四字偷换等强定量公理。
 5. 研究仍为NONBLIND协调文件，不能泄露给未完成的Issue #73独立第一阶段；1903学院版前轮已有多页图，但**本轮没有新验收1786 Hartknoch初印**；PR #66 Draft、PR #62冻结、K127不启动、不创建/运行/触发/启用任何GitHub Actions/CI。**不继续制作同义循环模型**；除非拿到新的早期Leibniz/Wolff/Eberhard原典或真实独立首审结果，否则将本支线转为综合评估。
+
+
+---
+
+## 2026-11-09｜沃尔夫运动定律/碰撞规则之分与AA IV550明确拒绝vis inertiae
+
+**新增非盲专题研究**：books/kant-critique-of-pure-reason-1781-1787/02-research/issue73-wolff-1731-1746-impact-laws-rules-kant-vis-inertiae-20261109.md；commit 909e9232e4689acb495db945f629fefb31bd8641。用完整资料/证据等级请直接读该专题；此处只记防断点事实：
+
+1. **实质新历史依赖图**：直接核读Stan 2009《Kant's Early Theory of Motion》印刷pp31–34及p52–54脚注18–29，可精确定位Wolff Cosmologia generalis §§302–303、309、318关于**形而上学的运动定律**（惯性／反作用与作用相反）和 Elementa Mechanicae Ch.XII §§532–540的**数学碰撞规则**；Stan明确批评后者计算依赖**总动量守恒＋充足理由原则**，宣称应是根据的两条形而上学定律在该计算中“没有真正作为推导前提”。这不是我们直接逐页重算了Wolff原著。
+2. **更关键的康德一手反方**：[AA IV550:27–39](https://korpora.org/kant/aa04/550.html)明确排除将vis inertiae视为独立物理力，并直接否定“撞击者先耗一份运动去克服静止者的惯性，余份才推动它”的解释；而Stan2009引Wolff Cosmologia §346的模型恰采用运动力耗费于被动惯性抵抗。两者的**论证机制构成定点的实质反对**，但未在康德本段找到点名Wolff的证据，不能假称已确证逐句针对§346。
+3. **康德最强正面**：[AA IV549作者长脚注](https://korpora.org/kant/aa04/549.html)与IV550:1–25强调原先静止的被撞物凭原初排斥力真正主动反向施力，拒绝运动/属性像水“倒入”另一物体。这使Kant AA IV536“机械力预设原初动力”有明确的碰撞物理机制，不是纯几何学；然而“真实双向作用”仍未自动证明“统一的数值强度”，Q轴待独立核实。
+4. **材料等级**：Stan2009公开PDF全文的目标文字已读，但PDF截图403；Wolff1731原书Google Books及ILIESI-CNR登记了1737修订本128,475词全文，**目标拉丁§§并未直接读取**；Wolff1746数学力学扫描36.72MB可定位但web大小限制未读§532–540。Howard2025 Kant-Studien 的“教科书Euler派不区分原初/衍生力，Kant回Leibniz/Wolff”仍**仅据摘要**，不得冒充原著论文全文；Erxleben1772原文片段可在BBAW读，但不能外推到所有力学法则。
+5. **只剩两项真正一手核验**：Wolff Cosmologia §§302–303/309/318/346的拉丁真文是否确立等量及其测量标准；Elementa Mechanicae §§532–540在哪一步预设动量守恒。若得不到目标原文，停止复制已有的质量/碰撞反例，转向整个Kant力学结构的综合研究。Issue #73独立首轮未经冻结不可读本文件，PR #66保持Draft，PR #62冻结，K127停止，禁止任何GitHub Actions/CI。
