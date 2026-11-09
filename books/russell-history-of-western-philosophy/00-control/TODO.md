@@ -1,4 +1,4 @@
-# 唯一状态表（2026-11-10；R06-T奥卡姆双重总因与自然因限定）
+# 唯一状态表（2026-11-10；R06-U广角研究与Flow F7–F9）
 
 状态词：`planned` / `in-progress` / `blocked` / `review` / `merged`。这里的“已备稿”不是“已远端提交”。
 
@@ -10,7 +10,7 @@
 | R03 | P0 | R03-B：对R03-C03作物自身致因的条件式分析；Russell1912原著已证是长期异议；Kant A19/B33、Bxxvi/B307与Oberst2015全文、Allison1978摘要对读 | `in-progress`（10张全provisional/0 verified；来源342；R03-C03已回写；S340和S341实读、S342仅摘要，A/B原印与Russell1945实体仍blocked） | 下轮优先R07真实第三位早期书评全文或R03另一新卡；若需重开R03-C03仅在取得Allison1978完整论证、A/B原印校记、Russell1945/46实页之后；Draft未合并/禁CI |
 | R04 | P0 | R04-F：原R04-C06引文真实来源链，Russell p763–764→WzM§943（1906扩编）→Ludovici1913英译→Nietzsche1885 Nachlass35[76]；后一引独立JGB1886§232；Zittel2021原论 | `in-progress`（8卡全部provisional/0verified；来源373→377） | C06停止同义重复；除非取得1885笔记亲笔、1901/1906初印、Russell1945初印或独审，否则转R05逻辑史/R06伊斯兰哲学原著；PR Draft、禁CI |
 | R05 | P1 | R05-E：Abelard《Dialectica》未来命题、神预知下的模态附着（原拉丁实读）；Buridan I.10 可见拉丁引文与Miquelanti现代时态语义比较（全文专家论文实读） | `in-progress`（A8+B6+C8+D1+E2＝**25张provisional/0verified**；来源定位382→384） | R05-F原完整Buridan van der Lecq1983 QSPH I.10仍未取得合法正文，已按交接转R06-D；待新权限再回测。Russell1945/46/古稿与独审仍blocked。Draft/禁CI |
-| R06 | P1 | R06-T：奥卡姆 *Reportatio III* q1（OTh VI1982 pp18–21）作者拉丁直读；*Quodlibeta* I.1 两种causa totalis含义（Klocker1960 p109**原典转引而非原书直读**）；第四卷自然双总因否定的编辑引文和Brower-Toland2017全文反论 | `in-progress`（R06 **42张provisional/0verified**；source_cards **418**；新增T-C01/C02两条分离问题、S416–S418三条证据等级不同的新源） | R06-U优先实际读OTh VII(1984) *Reportatio IV* q12 pp249–250 与 OTh V(1981) *Reportatio II* qq12–13 pp288–289，再实读1491印页/1980 Wey Quodlibeta I1辨color/calor；有可读原文才推进判定，否则切回Russell具体章节论证，杜绝再刷近似卡；原印/独立终审blocked，PR Draft/禁Actions/CI |
+| R06 | P1 | R06-U：重新直接读Russell Book II Ch XIV Occam及Ch X/XIII对照，反现代回投史学优点/“完全民主”强概括；Ockham *Dialogus* 1.6 ch85/ch94拉丁+英译政治代表条件；**新增FLOW F7–F9/HORIZON开放研究面** | `in-progress`（R06 **44张provisional/0verified**；source_cards **421**；新增R06U-C01/C02跨领域两问题，微观OTh V/VII仍blocked） | R06-V优先Russell Ch XIII/XIV与R01序言、R07 Berlin的真实章际叙事检验，并并行选择R05逻辑/跨文化政治一条可读原典；只有合法拿到OTh V/VII pp才重开奥卡姆自然因果身份狭义争论；Draft/禁Actions/CI |
 | R07 | P1 | R07-H：从孔德《实证政治体系》1852卷II后世选编中直接读作者原语、成功图核选本编辑p51–54/58–59，和密尔1865直接对读精神/世俗权力、普遍教育及科研自由；原R07G-C03/R07D-C03已修 | `in-progress`（总来源356→357；R07仍29卡全provisional/0verified；不把教士精神权力误读为亲任政府，同时保留教育/舆论控制的风险；Comte某具体科研禁令仍待原印出处） | R07此题有闭环，下一批优先切换R04尼采或R05逻辑谱系一手争论；只在取得Comte科研禁令原段或Russell1946 UK初印/独立专家审读后重开此题；Draft、禁Actions/CI |
 | T01 | P1 | OCR、文本版本/页标双向索引和引用管理 | `planned` | 有权使用的底本文件、单次抽样人工验证 |
 | T02 | P2 | 章际论证网与可编辑源图 | `planned` | 累积 ≥3 个审定 dossier，非凭假设生成因果边 |
