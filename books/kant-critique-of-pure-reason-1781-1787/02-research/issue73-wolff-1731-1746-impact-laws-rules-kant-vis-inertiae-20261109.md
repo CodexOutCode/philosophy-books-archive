@@ -67,3 +67,79 @@ Howard 2025 _Kant-Studien_ 摘要**确实**报告：Kant在物理课使用的Ebe
 **阶段性结论**：已有强一手**康德文本**和带原著精确节号的**沃尔夫二手解析**，足以判断“1786康德针对被动惯性抵抗的理论改动”有很高研究价值；仍不足以宣布康德有意逐句反驳§346，或已经无环证明第三定律。该研究属于NONBLIND，只在协调侧保存，首轮审稿需隔离。PR #66继续Draft，Issue #73仍未冻结首轮意见，K127暂停，NO_CI。
 
 **证据等级**：STAN2009_P31_34_P52_54_TEXT_READ_SCREENSHOT403 / WOLFF1731_SEC_ANCHORS_FROM_STAN_NOT_ORIGINAL / WOLFF1737_ILIESI_CNR_DIGITAL_FULLTEXT_CATALOG_ONLY / WOLFF1746_MATH_SCAN_LOCATION_ONLY_36MB / KANT_AA_IV549_550_GERMAN_DIRECT_READ / KANT_VIS_INERTIAE_REJECTION_DIRECT / HOWARD2025_KANT_STUDIEN_ABSTRACT_ONLY / ERXLEBEN1772_BBAW_SELECTED_PARAGRAPHS / NONBLIND_PHASE1_ISOLATION / NO_CI.
+
+
+---
+
+## 六、2026-11-09｜前移到真正的一手争论：1710–1711莱布尼茨—沃尔夫通信与1738沃尔夫派定义
+
+### 6.1 本轮获得了哪些可以亲读的历史资料？
+
+**研究目标已调整**：原定直接查Wolff《Cosmologia》§318及《Elementa Mechanicae》§§532–540，现已取得一个更早、可直接查看双方真实措辞的材料链。仍然**没有**取得1731的§318、1746/1748的§532–540拉丁文目标内页，所以不能把下面结论写成“完成沃尔夫著作本体一手校勘”。
+
+**一手作者信件（十九世纪印本文字转录，非原笔迹）**：
+C. I. Gerhardt (ed.), *Briefwechsel zwischen Leibniz und Christian Wolf*, 1860，公开整本PDF：
+https://upload.wikimedia.org/wikipedia/commons/a/ac/Briefwechsel_zwischen_Leibniz_und_Christian_Wolf%3B_aus_den_handschriften_der_Koeniglichen_bibliothek_zu_Hannover_herausgegeben_%28IA_briefwechselzwis00leibiala%29.pdf
+
+本轮使用可解析的PDF文字，**实际读取印刷pp129–132（信LIX—LXI）及139–140（信LXVII）相关上下文**。web截图该PDF由于文件长10.6MB超过当前接口大小限制，无法目视真实内页；文本带OCR混淆如“Reaclionis”，因此短拉丁片段只采可识别的排印语义，不能用来判定手稿标点和书写次序。
+
+**1738年沃尔夫学派 contemporaneous 手册**：Friedrich Christian Baumeister, *Philosophia definitiva*, Wittenberg 1738，DEFINITIONES COSMOLOGICAE, 印刷p177，DCXX–DCXXIV；e-rara PDF目标搜索索引原文：
+https://www.e-rara.ch/download/pdf/12739209.pdf
+本轮检索到的p177具体拉丁定义可读，但web原PDF打开时站点把链接错误改写到一个仅含“道德哲学定义”的节选（12739202.pdf），**不能说已目视p177原印图片**。证据标记：BAUMEISTER1738_P177_SEARCH_INDEX_TEXT_NOT_PAGE_IMAGE。它是Baumeister本人1738整理的沃尔夫派定义，不是Wolff《Cosmologia》§318原文。
+
+**另一个真正可直接读取的系统文本**：A. G. Baumgarten, *Metaphysica*, §432（直接可读拉丁数字转录）
+https://korpora.org/kant/agb-metaphysica/II2.html
+将一般上位运动规律（leges）和下位特殊运动规则（regulae motus）区别；§433继续定义机械及机制。这说明区分不是Stan2009凭空发明的术语，但**也不是亲读了Wolff §302–303之后的结论**。
+
+**后代历史转引**：d’Holbach, *Système de la nature*, 1770，第一卷第2章脚注，
+https://fr.wikisource.org/wiki/Page:Holbach_-_Syst%C3%A8me_de_la_nature%2C_1770%2C_tome_1.djvu/33
+脚注将“作用与反作用相等且相反”引向Georg Bernhard Bilfinger *De Deo, anima et mundo* §218，p241，接着援引“受作用者向施动者反作用”的定义和vis inertiae解释。**Bilfinger原书§218本轮没有直接阅读**；这只能严格记作1770年的**明确引证**，不能把整段视为Bilfinger最初著作已全文核实，更不能说Wolff §318同样用了aequalis。
+
+### 6.2 第一手新发现：Wolff不是被动接收一个运动守恒公式，他自己追问“失去多少、对方获得多少”
+
+Gerhardt编刊信**LX, Wolff an Leibniz, pp129–130, 落款1710年12月31日**：Wolff询问本源力如何在物质数量不变时经由碰撞改变；特别将碰撞看作一个体失去的运动力正好由另一体获得的转换规则，怀疑这就像某种实体从一份物质流入另一份一样荒谬。随后他尝试从“完整效果应等于完整原因”公理估算活力，提出同质量、倍速物体的作用度量问题。
+
+**这是真正的新历史事实**：原来只通过Stan的论文间接说“沃尔夫混淆机械规则和形而上学原理”，现在作者1710年的信显示他**本人把碰撞中的量值转移以及活力测定作为尚待解释的难题**。不能以其疑问语气误记为已经证明自己的一套成熟碰撞律。
+
+**信LXI, Leibniz an Wolff, 印刷pp130–132**回应：
+
+- 莱布尼茨清楚否定“力从一物体搬到另一物体”：**vires non transire de corpore in corpus**（p131，译意：力不在物体之间直接转移）。物体已经具有自己表现出来的力；碰撞改变表达方式，并非发生实体搬运。
+- 对原先静止球的碰撞，他用其固有**弹性能力**解释响应，且说明可从看不见的内部运动理解它。这同康德1786 AA IV549–550拒绝运动像水转移的说法有很强文本关联；但不能由这条相似性**反推出康德直接读过LXI信原稿**。
+- 莱布尼茨随即追问Wolff用速度/行程估计力的计算：若把运动的作用按速度或冲量度量，必须说明比较的**时间范围**及为什么可用走过的空间替代时间；“原因和效果相等”这类形而上学口号不足以免除物理量的测量条件。它对本项目S（因果结构）到Q（量值等同）的区分是**一手历史依据**。
+
+**信LXVII, Leibniz an Wolff, pp139–140，信序在1711年书信中**：谈到派生力与反作用时，莱布尼茨说反作用方向同外来施动者相反、反作用固有于受撞体，但其程度在碰撞压缩、弹性恢复的具体过程中获得规定。他明确以“Reactio ... in se indefinita”说明尚未被这一抽象能力自身量化；实际发生的物理碰撞规定其表现程度。
+
+**禁止过读**：
+1. “in se indefinita”意为**在抽象、未被具体情况决定时数值未定**，不是公开断言真实碰撞里两向作用一定不相等，也不意味着莱布尼茨已经反对牛顿第三律；
+2. 莱布尼茨还保留Monad/Entelechia层的预定和谐，不能把他的“每物体自己有力”直接当作康德1786现象物质的真实相互因果模型，必须区别**单子层本体解释**和**可经验的物体碰撞层**；
+3. 正因为Leibniz要求运动力强度另有时间、碰撞过程和弹性量度，不能把这封信自动视作他已在现代意义上独立证明了所有作用—反作用力值相等。
+
+### 6.3 当代归属检验：定义中的“方向相反”与“量值相等”必须分开查
+
+**Baumeister 1738 p177** 的相邻定义给出异常精确的历史对照：
+
+- **DCXX**：运动规则是物体碰撞时运动力改变所遵循的特定规则。
+- **DCXXI**：运动定律是运动规则的一般原则；说明了两种理论层级，**但不负责自动推出某个计算公式**。
+- **DCXXII**：Reactio 是受作用者对施动者的作用，以牵绳拉石头、石头反向牵引人为例。这解释了**真实双向作用**的关系。
+- **DCXXIII**：反作用在方向上与另一体作用相反（原文写 per contrariam directionem）；只凭这一句没有“aequalis”，**不可宣称该定义自身已证明数值等量**。
+- **DCXXIV**：遥距作用按无接触定义；同样没有给其数值强度。
+
+但要防止过度概括成“沃尔夫学派都不主张等量”。同在18世纪，**Bilfinger §218被d'Holbach 1770明确引成‘相等且相反’**；数值“aequalis”确实在相关德国传统被讨论。**当前不确定的是它属于何种量（方向的运动力、mv动量变化、或牛顿意义的瞬时施加力），并且是否有严格独立证明**。直接读到Baumeister定义只足以证明这个作者此处**没有写明数值等量**，而不是其整本书否认等量，更不是所有沃尔夫派一致不谈等强。
+
+另[Baumgarten《形而上学》§432](https://korpora.org/kant/agb-metaphysica/II2.html)直接把leges和regulae分层，提供了康德可能接触的德语讲授语汇场。但不能只因为Kant读过Baumgarten著作，就推断康德1786物理学实际采纳了此节的一套完整数值系统。
+
+**牛顿作为校准控制组**：[1687《原理》第三律拉丁原文](https://dev-newtonproject.history.ox.ac.uk/view/texts/normalized/NATP00076)同时明言**aequales**和**in partes contrarias**，并明确说在碰撞中**动量变化而不是速度变化**相等；另牛顿以第二定律和第三定律导出系统动量守恒（参[1726版推论III](https://newtonproject.ox.ac.uk/view/texts/normalized/NATP00086)）。因此拿到“方向相反”或“两个体都能运动”都不足以说自己已证明牛顿意义的Q律。这是历史原典间的比较，不是康德自动必须与Newton术语完全同一的学术裁决。
+
+### 6.4 直接答复上一轮明确提出的两项问题
+
+**目标一：Wolff《Cosmologia》§318是否既写相反又写等量？**
+**STATUS = NOT_ORIGINAL_VERIFIED**。目前Stan2009把其概括为反作用与作用相反且数值未明确；Baumeister 1738对应定义仅有contraria；Bilfinger在1770年转引中用aequalis et contraria。三项证据已形成**学派内部差异的历史判定框架**，但不能替代直接打开Wolff 1731/1737 §318正文。原书扫描Google Books可定位；ILIESI 1737完整电子语料只查到馆藏目录，目标段未能取出。
+
+**目标二：Wolff《Elementa Mechanicae》§§532–540哪里引入总动量守恒？**
+**STATUS = NOT_ORIGINAL_VERIFIED**。Stan2009已指出其原著证明将“总动量守恒 + 充足理由原则”用作非弹性碰撞速度规则的计算前提，而非由两条形而上学运动定律推得；本轮未取得原书该节真实拉丁行，不能把Stan的判断升格为项目独立的一手复算。
+
+**本轮真正有成果的推进**不是误报两项均完成，而是通过**本人书信**直接找到比1731原书更早的活力度量与力不转移论争；通过**1738术语定义**确认方向/数值不必同一句论证；并以Bilfinger的明确等量引文防止将某一书页定义错误概括为整所学派。现对Kant AA IV549–550的哲学史判断可更有力度：他是在有高度相似的“物体各自施力而非力如物转移”的传统中重排原初排斥和碰撞关系，**但来源途径与其独立量值推导仍开放**。
+
+**下一轮仅建议进行一项实物核验**：如有可分段的Google Books/馆藏原始文本，实际打开1731/1737 §318与1746/1748 §§532–540，确认是否与上述一手通信及后学教材对齐；若持续访问受阻，停止重复检索，改完成Kant 1786两个证明路线的阶段性综合评价。**不得新增K127或向独立审稿人预送任何非盲素材**，PR #66保持Draft，PR #62冻结，禁用CI。
+
+**证据状态**：LEIBNIZ_WOLFF_1710_LETTERS_LX_LXI_PRIMARY_1860_PRINT_TEXT_READ / LEIBNIZ_WOLFF_LXVII_REACTION_INDEFINITE_READ / ORIGINAL_LETTER_MANUSCRIPT_NOT_VISUAL / BAUMEISTER1738_P177_INDEXED_LATIN_NOT_IMAGE / BAUMGARTEN_SEC432_DIRECT_LATIN_READ / BILFINGER218_ONLY_VIA_HOLBACH1770 / WOLFF_COSMOLOGIA318_NOT_READ / WOLFF_ELEMENTA532_540_NOT_READ / NEWTON1687_NATP00076_PRIMARY_LATIN / STAGE1_BLIND_PENDING / PR66_DRAFT / NO_CI。
