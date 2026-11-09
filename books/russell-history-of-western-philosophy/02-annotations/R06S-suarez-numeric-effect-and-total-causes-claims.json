@@ -1,0 +1,47 @@
+{
+  "batch": "R06-S",
+  "schema_version": "0.1",
+  "status": "provisional_not_independently_reviewed",
+  "previous_r06_claims": 38,
+  "added_r06_claims": 2,
+  "total_r06_claims": 40,
+  "claims": [
+    {
+      "id": "R06S-C01",
+      "focus": "Suárez distinguishes simultaneous coequal total causes in absolute possibility from how naturally concurrent agents operate as partial causes, and distinguishes distinct complete actions from one numerically identical effect.",
+      "russell_locator": "S76 third-party Russell Book II Part II Ch X web scope only; no asserted Russell quotation of Suárez or specific passage on total efficient causes.",
+      "primary_locator": "S415 Suárez Disputationes metaphysicae XXVI sectio III §1, IV §§1–2,3–9,13–20, esp IV9 logically possible, IV13–14 two distinct actions if same-rank agents are actually total, IV17–20 naturally cooperative agents partial.",
+      "strongest_reading": "Neither possibility nor sufficiency in potentia entails that two equally sufficient agents will naturally act as two total efficient causes at once. The author grants metaphysical/divine absolute possibility of two complete actions having one effect, but in naturally coincident cases favours one joint action from two partial agents, while first/second subordinate agents belong to a different order.",
+      "critical_pressure": "Author's distinction between numerically distinct actiones and numerically same effectus has a nontrivial effect-individuation premise; divine concurrence gives a modal model rather than independent physical verification. His §17 natural partial-causation thesis should not be quoted as absolute metaphysical impossibility; §9 should not be quoted as ordinary natural double-totality.",
+      "positive_appraisal": "A new author directly answers the same-order two-total-producer question, beyond Aristotle different causal kinds and Aquinas first/second agent. Correctly identifies author vs represented objections/other opinions and formal modal contrast.",
+      "revision_trigger": "Seek 1597 print facsimile/critical apparatus for DM XXVI IV; independently test effect-token individuation and actual simultaneous action, and compare Ockham original rather than indirect attribution in Suárez IV8.",
+      "source_ids": [
+        "S76",
+        "S410",
+        "S413",
+        "S414",
+        "S415"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R06S-C02",
+      "focus": "Suárez allows alternative separately sufficient causes to have the capacity to make numerically one effect, but declines to say a particular replacement situation would actually preserve that token; individuation is not inferred from equal power alone.",
+      "russell_locator": "S76 Russell contextual online transcription only; separate cross-cultural causal-history analysis by project, not Russell direct quotation.",
+      "primary_locator": "S415 Suárez DM XXVI sectio V §§1–2 lamp identity thought experiment, V §9 denial original-cause necessity is proved, V §12 equal powers not sufficient for numeric identity, V §§24–25 conservation and degrees, V §26 probable yes with individuated restrictions, V §27 potential vs actual and divine specific determination, V §§28–31 natural two-cause agency cases; old S410 Qadi al-Mughni IX p110 opposite route-dependent individuation approach.",
+      "strongest_reading": "Different number of natural causes may each have power to produce the very same individual effect under alternative settings, but this is not automatically true for effects with singular object-dependence; whether substituting a cause in a concrete counterfactual will indeed produce this same effect is unknown, in Suárez's view linked to divine particular determination.",
+      "critical_pressure": "The author’s example of second lamp conserving prior light does not by itself establish that if it had originally produced the light the token identity would be the same. The principle that individual effects do not intrinsically fix their origin remains debated. He has not provided an observational test to settle individual identity across absent possible histories.",
+      "positive_appraisal": "A genuine classical primary text supplies the independent counterargument and explicitly refuses to overstate modal possibility into actual outcome; fixes Qadi/Ockham identity disagreement as a real metaphysical question rather than tautology.",
+      "revision_trigger": "Get direct Ockham Latin Reportatio II qq12–13, IV q12 or Quodlibeta I q1 with editorial scope; compare with Suárez report of Ockham and archive full Russell printed chapter selection only with provenance; no new claim cards from bare cataloguing.",
+      "source_ids": [
+        "S76",
+        "S410",
+        "S412",
+        "S415"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    }
+  ]
+}
