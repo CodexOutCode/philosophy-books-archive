@@ -302,3 +302,18 @@ R02-W优先查有独立校勘注释的OCT/Diès希腊版对应两处；如果拿
 本轮新R06T-C01/C02两张provisional：40→**42张、0 verified**；总源415→**418**。研究交付：[一手原文与限定正文](02-annotations/R06-t-ockham-total-cause-two-senses-and-internal-natural-causation-tension.md)｜[矩阵](03-comparisons/R06T-OCKHAM-TWO-SENSES-NATURAL-MODAL-MATRIX.md)｜[机器卡](02-annotations/R06T-ockham-totality-natural-causation-claims.json)｜[审实读边界](05-audit/R06T-ACCESS-LOG.md)。
 
 **R06-U实际任务**：拿到并逐字读 OTh VII(1984) IV q12 pp249–250、OTh V(1981) II qq12–13 pp288–289，独立对照旧1495 IV q10J；另争取1491 Quodlibeta I1原影印页/1980 Wey OTh IX p8一页以处理`color/calor`及完整原因上下文。若材料不通，转Russell印本章节实际批判，而不是重复刷理论卡。PR#41保留Draft，禁CI，不改其他分书、不合并。
+
+
+## R06-U｜解锁Russell原章，扩展Flow并回到中世纪整体叙事（2026-11-10）
+
+**重新打开研究视野**：不再只续写Ockham同一因果结果。新S419直接读Russell *History* B2 PtII Ch XIV *Franciscan Schoolmen* [在线完整章节](https://erenow.org/common/a-history-of-western-philosophy/45.php)，发现他**高度重视Occam**：政治争论、逻辑与符号、科学与Moody的反时代错置解释都在。Russell承认自己依赖Moody并反对“Occam只是预演Descartes/Kant”的辉格史想象，必须正面保留这一优点；但公会议“completely democratic”和“奥卡姆后再无伟大经院学者”是需另证的强度词。书内跨读B2 Ch X伊斯兰文化和XIII阿奎那，连R01序言及旧R07柏林1947批评，不凭只一小节定整书。
+
+新S420真正读了英国学术院Ockham *Dialogus* I.6 [ch85](https://ockhamdialogus.net/t1d6f79to90.html)和[ch94](https://ockhamdialogus.net/t1d6g91to100.html)拉丁与并排英译：公会议代表区域和共同体、平信徒及有条件纳入女性，86章弟子反对，94章明确不是无条件全面参与。作者是对话体，教师列举的一项意见不能总当作者最后定论。S421 [SEP中世纪政治哲学](https://plato.stanford.edu/entries/medieval-political/)为独立现代背景，Marsilius和Occam理论差异/自然权利论争需留条件。
+
+**本轮新的两张候选卡并非旧两个充分因重复**：R06U-C01 Russell史学选择及Moody影响；R06U-C02公会议代表/“完全民主”强概括。R06 **42→44 provisional/0verified**、source_cards **418→421**。R06-U原定OTh V288–289、VII249–250 **仍未得到真正直接作者原文**，旧`color/calor`没校定、Russell1945/46首印亦无实体页，不宣称取得或关案。
+
+[深度与广角论文](02-annotations/R06-u-russell-ockham-broad-historiography-and-dialogus.md)｜[跨域矩阵](03-comparisons/R06U-RUSSELL-OCKHAM-POLITICAL-CAUSAL-HISTORIOGRAPHY-MATRIX.md)｜[两JSON](02-annotations/R06U-historiography-and-council-claims.json)｜[实际阅读日志](05-audit/R06U-ACCESS-LOG.md)。
+
+**FLOW已扩展到F7–F9**：深钻原典+跨章节/文化/制度打开一面+再回Russell全书，采用自适应研究路线，避免审核流水线与一题无限刷卡。新增[HORIZON](00-control/HORIZON.md)作为开放视野树，不是额外审批。
+
+**R06-V/R01/R07下一交叉**：直接拿Russell Ch XIII/XIV具体连续论段，检验政治背景是否真的支撑哲学解释；同时对照R07 Berlin对历史/论证连接的批评。也可从R05逻辑术语切入更宽研究；OTh V/VII有新原文权限才恢复微观题。保持原PR#41 Draft未合并，禁Actions/CI，仅改本书目录。
