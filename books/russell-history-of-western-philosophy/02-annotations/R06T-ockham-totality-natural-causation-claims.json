@@ -1,0 +1,50 @@
+{
+  "batch": "R06-T",
+  "schema_version": "0.1",
+  "status": "provisional_not_independently_reviewed",
+  "previous_r06_claims": 40,
+  "added_r06_claims": 2,
+  "total_r06_claims": 42,
+  "claims": [
+    {
+      "id": "R06T-C01",
+      "focus": "Ockham author-primary response in Reportatio III q1 uses two complete sufficient causes and one numerically identical effect; his Quodlibeta I.1 quoted formulation explicitly distinguishes sufficient total causation from indispensable/precise total causation.",
+      "russell_locator": "S76 Russell A History of Western Philosophy Book II Part II Chapter X third-party digital transcription is contextual only; not a direct Russell citation of Ockham q1 or Quodlibeta I.1; Russell1945/46 first print not checked.",
+      "primary_locator": "S416 Ockham Reportatio III Sententiarum q1 ed OTh VI 1982 pp18–21, author against Scotus two suns two fires sufficiently causing a single token effect, goal causes and two keepers of one rest; modern editorial headings and notes segregated. S417 Klocker1960 The Thomist vol23 no1 printed p109 footnote3 reproduces source attributed Quodlibeta I.1 Argentine1491 on two senses of causa totalis, first sufficient, second praecisa, but is a quoted primary excerpt THROUGH secondary paper, not original 1491 leaf read. Salamanca and Liege official catalog lists original 1491 scans, target leaf not inspected.",
+      "strongest_reading": "A cause sufficient to produce an effect by itself need not be counterfactually necessary for that effect; conflating sufficient cause with precise indispensable cause makes two independently adequate causes seem self-contradictory by definition. Ockham III q1 author response supports numerical identical effect cases across two equal agents in theological dialectic.",
+      "critical_pressure": "OTh VI is a web OCR of edited text, not physically checked print; editor notes omit parts 'idem...numero' in some witnesses and require manuscript collation. Klocker citation 'color' vs later Wey1980 citation 'calor' is a textual transmission inconsistency not yet documented edition variation. This alone does not show that two independent natural complete agents actually jointly generate an effect in ordinary natural order; later Ockham qualifications cannot be ignored.",
+      "positive_appraisal": "True author-primary medieval Latin was actually read, not merely mediated Suárez/Adam paraphrase, and a secondary paper's explicitly cited passage supplies a novel two-definition resolution of the total-cause ambiguity while preserving evidence levels.",
+      "revision_trigger": "Directly read Quodlibeta I1 Wey1980 p8 and 1491 Strasbourg original first question scan; collate color/calor and full author paragraph; consult Reportatio IV q12 and II qq12–13 to constrain natural/modal scope.",
+      "source_ids": [
+        "S76",
+        "S413",
+        "S414",
+        "S415",
+        "S416",
+        "S417"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R06T-C02",
+      "focus": "Ockham's apparent self-qualification: edited third-book argument permits two total causes in a modal theological dialectic, while a fourth-book passage quoted by an editor denies two total natural causes for one effect and a modern specialist develops a dispositional natural-cause individuation account.",
+      "russell_locator": "S76 contextual Russell online witness; this is independent cross-text philological criticism, not a specific Russell error proved.",
+      "primary_locator": "S416 OTh VI 1982 p19 note1 quoting Ockham In IV Sent q10 J in Lyon1495 edition 'Sed quod eiusdem effectus sint duae causae totales naturales est impossibile' and 'nec hoc unquam dixi nisi secundum opinionem Ioannis'; original IV book not directly read. S418 Brower-Toland 2017 Causation and Mental Content penultimate preprint pp13–14 reads OTh VII(1984) Rep IV q12 pp249–250 and OTh V(1981) Rep II qq12–13 pp288–289 with direct sourced modern textual interpretation. S416 III q1 1982 edited original primary text pp18–21. Old S415 Suárez DM XXVI IV/V independent 1597 late scholastic argument.",
+      "strongest_reading": "The third-book anti-Scotus argument cannot be generalized into a flat Ockham endorsement of two complete NATURAL agents in every real-world case. A later/other fourth-book reference explicitly rejects coequal natural total productive causes, potentially reconciled through distinction of effective disposition toward a particular natural cause vs God miraculously producing same effect. Modern author reports Ockham acknowledges and attempts to resolve an apparent inconsistency.",
+      "critical_pressure": "Do not assume identity of old 'IV q10 J' and modern 'IV q12' without edition concordance. Ockham's original full OTh V and VII passage remains unread; the 1982 note is later editorial citation and modern interpretation not direct author context. Dispositional identity natural dependence may be circular if effect individuation independently untestable. No historical direct dialogue with Qadi or Russell passage established.",
+      "positive_appraisal": "Pinpoints real internal author-text restriction and a modern fully readable scholarly counterposition, preventing uncritical victory narrative about Ockham's overdetermination or Suárez's earlier commentators.",
+      "revision_trigger": "Obtain and read OTh VII pp249–250 OTh V pp288–289 (and if relevant old Lyon1495 IV q10J), then check whether this distinction is chronological doctrinal revision, a modal scope change, or actual inconsistency; only promote with original full passages and independent editorial check.",
+      "source_ids": [
+        "S76",
+        "S410",
+        "S415",
+        "S416",
+        "S417",
+        "S418"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    }
+  ]
+}
