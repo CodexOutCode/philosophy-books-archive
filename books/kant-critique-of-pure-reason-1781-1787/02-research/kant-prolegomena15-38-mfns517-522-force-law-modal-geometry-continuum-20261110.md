@@ -116,3 +116,9 @@ AA IV521:24–35、IV522:1–13又直接拒绝“简单点先在，其排斥球�
 **下次广轴**：材料弹性/压力与实验量度，或19世纪对“先以力构造物质又先假定物质”的批评（如Hegel《逻辑学》第一卷“康德由吸引/排斥构造物质”的原典回应），均必须区分史料与作者重构。继续维护五研究岛的长期视野，不每轮都被同一条缺源牵住。
 
 标签：KANT_PROLEGOMENA15_38_DIRECT_GERMAN / GEOMETRY_DOES_NOT_IMPLY_FORCE_LAW_WITHOUT_D_M / KANT_MFNS519_FLUX_DISTRIBUTION_CONDITIONAL / REPULSION_CUBE_IDEALIZED_CONTINUUM / CONTINUOUS_MATTER_NOT_PRIOR_POINT_CLOUD / MFNS522_SCOPE_LIMIT_OPEN523 / FOUR_GATE_G_D_M_N / SOURCE_VISUAL_UNCHECKED / NONBLIND_ONLY / FLOW_V1_2_CANDIDATE / NO_K127 / PR66_DRAFT / NO_ACTIONS_CI.
+
+---
+
+## 2026-11-10｜上轮开放缺口现已补读，保留旧阅读状态的时间事实
+
+本文件在写成当时如实标注“AA IV523、524网页本轮访问受阻”，此事是**该轮访问记录**；之后**新一轮已经直接读到AA IV523—535的德文学院版数字转录**。可见 [1786最小先天动力学与材料学：AA IV523—535/Hegel](./kant-1786-minimal-dynamics-specific-matter-hegel-critique-20261110.md)。新原文的最强新增限制在AA IV534:15–20：具体吸引力、重力法则应由经验资料推求，化学亲和还须实验；故本文件原有对IV523/524的缺口不得被未来会话误读为**现仍不可访问**。新轮并没有完成1786年初印目标页图目视，不能把转录补读冒充印本校勘。
