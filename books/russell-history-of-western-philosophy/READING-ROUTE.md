@@ -49,3 +49,11 @@
 [研究正文](02-annotations/R06-x-filmer-locke-toleration-intertextual-history.md) 从Filmer1680 *Patriarcha* EEBO-TCP与Locke *First Treatise* Ch I/II两方作者原语出发，解释Russell第三卷第十四章如何引用经院学派影响近代人民自由观，同时**区分Filmer控诉**与他者本来的动机；对读Locke 1689 Popple英译《Letter Concerning Toleration》全篇原则与无神论/政治臣属排除；再连Russell B3 XIII知识论—XIV政治哲学—XV影响。[三角核读矩阵](03-comparisons/R06X-FILMER-LOCKE-TOLERATION-HISTORY-MATRIX.md)区分写作/许可/出版/接受和第一版文本/后出转录。
 
 本轮[FLOW F12](00-control/FLOW.md)进一步允许研究“史家—论敌—论敌之论敌”实际文本三角，研究宽容边界的必要/充分条件，同时不增加表单审计。下轮请换向R05逻辑/R03康德/R07接受史打开新面；仅有Locke初印/拉丁异文等新材料才复开近义题，保持整个Russell哲学史研究视野。
+
+## R05-G｜Frege→Russell→Strawson→Russell：不能把1950年的批评塞回1945年（2026-11-10）
+
+[原著四阶段研究](02-annotations/R05-g-frege-russell-strawson-reference-debate.md)从Frege1892德文`Sinn/Bedeutung`和`vorausgesetzt`、Russell1905《On Denoting》印页、Russell1945通史末章，读到Strawson1950`sentence/use/utterance`反论，最后真正核Russell1957在*Mind*上的书面回应。文中将**形式量化真值、现实指称成功、语言技术的规范性目标**分层；不是“Strawson击败全部Russell”或“Russell回应完美无缺”。
+
+[跨论证矩阵](03-comparisons/R05G-REFERENCE-TRUTH-USE-TIMELINE-MATRIX.md)明确原作者、时点、强反方与相对优势；[实读与PDF截图边界](05-audit/R05G-SOURCE-SCOPE.md)交代真正看到的原刊扫描和未读历史版。FLOW [F13](00-control/FLOW.md)作为一个**避免目标错位**的新工具，不必机械给每篇先贴评分。
+
+下一条适合从R03康德算术先天综合与Russell逻辑主义做跨章节新论证，不能继续只研究同一“法国国王”例子。R05现29张provisional、R06原55张不变。
