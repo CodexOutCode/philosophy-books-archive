@@ -1,0 +1,83 @@
+{
+  "batch": "R06-W",
+  "schema_version": "0.1",
+  "status": "provisional_not_independently_reviewed",
+  "previous_r06_claims": 48,
+  "added_r06_claims": 4,
+  "total_r06_claims": 52,
+  "claims": [
+    {
+      "id": "R06W-C01",
+      "focus": "Tempier 1277 condemnation preface's alleged 'two contrary truths' is a condemnatory attribution, while Boethius de Dacia author's De aeternitate mundi makes scoped natural-cause claims and expressly rejects two absolutely contradictory truths.",
+      "russell_locator": "S422 Russell Book II Part II Ch XIII St Thomas Aquinas web transcription on Latin Averroist 'double truth' as subterfuge; first print uncollated.",
+      "primary_locator": "S427 Bibliotheca Augustana Latin Tempier 7 Mar 1277 preface, 'Dicunt... vera secundum philosophiam sed non secundum fidem... quasi sint due contrarie veritates'; S428 Boethius De aeternitate mundi author edited Latin online §§1,7,10–13 especially 'accepta absolute falsa', noncontradiction. S429 SEP Condemnation 1277 scholarship on propagators vs originators of theses.",
+      "strongest_reading": "There was a real institutional accusation of an inconsistent truth-split, so Russell not inventing the polemical source. Yet Boethius's own position grants valid conclusions relative to natural causes and ultimate revealed claims rather than two contradictory absolute judgments. The condemnation disseminator need not author the condemned proposition.",
+      "critical_pressure": "The one surviving Boethius text does not exonerate all condemned masters; editor unknown in Wikisource and manuscript apparatus not collated. Tempier accusations may reflect genuine pedagogical ambivalence in audience, even if author articulated a scope-limited defense.",
+      "positive_appraisal": "Moves prior abstract-only debate to two directly accessible 13th century original Latin texts and distinguishes historical accusation from self-description.",
+      "revision_trigger": "Read critically edited Boethius, Tempier full manuscript witnesses and independent Siger author text; study full Bianchi/Giletti articles before categorical school attribution.",
+      "source_ids": [
+        "S422",
+        "S425",
+        "S426",
+        "S427",
+        "S428",
+        "S429"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R06W-C02",
+      "focus": "The same-kind versus numerically same individual result occurs in actual 1277 condemnation thesis XVII/XVIII and Boethius De aeternitate §§7,12 natural versus superior cause discussion, connecting prior causal-token technical research to its real medieval institutional stakes.",
+      "russell_locator": "S422 Book II XIII real philosophical stakes and older R06 essays; Russell not shown to quote the Tempier item XVII or Boethius specific lines.",
+      "primary_locator": "S427 Latin condemned items XVII 'corpus corruptum redire idem numero' and XVIII resurrection beyond reason; S428 Boethius De aeternitate §7(18th century text electronic lines173–182) and §12 lines240–247 'eandem in specie' vs 'eandem in numero' and higher/superior cause.",
+      "strongest_reading": "Numerical identity and causal-source scope are not abstract contemporary imports; medieval thinkers explicitly use same-number vs same-kind for resurrection and see limits of natural causes in such judgments.",
+      "critical_pressure": "No independent individual identity criterion supplied; theological belief does not entail observational proof. No evidence of direct Ockham/Suárez reading of these specific paragraphs, and note the historical Latin textual versions require critical collation.",
+      "positive_appraisal": "Integrates what had become a narrow isolated logic of cause/effect with genuine doctrinal stakes and book's contextual history.",
+      "revision_trigger": "Collate 1277 numbers and Boethius edited witnesses, compare Aquinas on resurrection and identity or relevant Ockham portions without presuming transmission.",
+      "source_ids": [
+        "S410",
+        "S415",
+        "S427",
+        "S428"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R06W-C03",
+      "focus": "Russell dates Locke's Two Treatises composition in 1689–1690 after Revolution of 1688, while scholarship supports substantially earlier composition and separate 1689 publication intention; historical production and political release cannot be conflated.",
+      "russell_locator": "S430 Russell Book III Part I Chapter XIV Locke's Political Philosophy first paragraph web transcription 'In the years 1689 and 1690 ... Locke wrote his two Treatises' and subsequent Revolution framing.",
+      "primary_locator": "S431 Locke Second Treatise Gutenberg direct author text §§149,150,211–221 and title-page transmission notes (not first printing). S432 Mark Goldie 2026 Oxford chapter ABSTRACT 'Writing and Publishing the Two Treatises': early writing circa 1680 vs political circumstances of publication 1689, distinction Laslett prioritization; earlier R01 E–H branch research on Tyrrell dating and 1690 first-print witness. Supplemental public modern scholarly background 2025 Waldmann not a new independent manuscript.",
+      "strongest_reading": "A book's text can be substantially written during Exclusion Crisis of 1679–83, revised/published around 1689 (1690 imprint), and deployed in Glorious Revolution aftermath. Russell's date conflates authoring and issue, obscuring earlier political causes; retroactively dating the whole work to Revolution is not adequate. Yet release after the Revolution can be meaningful independent political intervention.",
+      "critical_pressure": "Precise sequence of First/Second Treatise and 1679 vs1681 starts contested; Goldie2026 only abstract read, not full chapter; no direct 1689 publisher archive or 1945 Russell first edition examined.",
+      "positive_appraisal": "A rigorous cross-period F10 test that corrects Russell's temporal causal framing without deleting genuine 1689 publication significance.",
+      "revision_trigger": "Read Goldie full text and surviving 1680s Locke composition evidence / publisher records, compare early edition marginal corrections and Russell verified print witnesses.",
+      "source_ids": [
+        "S11",
+        "S430",
+        "S431",
+        "S432"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R06W-C04",
+      "focus": "Russell's criticism of Locke's individual consent versus majority-based taxation and political obedience is an actual argumentative success, while Locke's own fiduciary trust and dissolution conditions qualify blanket descriptions of instant, unrestricted popular sovereignty.",
+      "russell_locator": "S430 Russell Book III Part I Ch XIV sections C and D at consent/majority/property, esp online paragraphs lines145–160 and long-run property social history 169–212.",
+      "primary_locator": "S431 Locke Second Treatise original author English §149 fiduciary legislature, §150 legislature supreme while constituted government, §§211–221 society vs government dissolution and breaches of trust; online transcribed from later edited printing not manuscript.",
+      "strongest_reading": "Locke holds legislative authority fiduciary and conditioned on public ends; the community retains ultimate ability to replace legislative government on breach. Russell catches serious philosophical pressure between claimed voluntary consent, majority taxation and individuals' effective nonoption to leave the state, and also contextualizes property distribution, showing real history-to-argument linkage.",
+      "critical_pressure": "Russell's chapter may caricature some Locke qualifications; §149/150 do not license arbitrary immediate revolt by any person, nor does the distinction settle consent or property inequality questions. Scope to chosen sections, not entire Locke textual corpus.",
+      "positive_appraisal": "Keeps Russell's concrete analytic insight and style alongside a chronology correction; cross-tests F10 outside medieval Scholastic contexts without reducing everything to error-counting.",
+      "revision_trigger": "Read Locke §§95–99, §140, §221–243 in author-approved print witness, evaluate tacit consent and property with independent scholarship and historical franchise evidence.",
+      "source_ids": [
+        "S430",
+        "S431",
+        "S432"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    }
+  ]
+}
