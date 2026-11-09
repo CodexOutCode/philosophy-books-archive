@@ -1,0 +1,30 @@
+{
+  "batch": "R06-P",
+  "schema_version": "0.1",
+  "status": "provisional_not_independently_reviewed",
+  "previous_r06_claims": 35,
+  "added_r06_claims": 1,
+  "total_r06_claims": 36,
+  "claims": [
+    {
+      "id": "R06P-C01",
+      "focus": "“原因+可接受对象+无阻碍”是因果作用的经验判定标准还是先验定义？法官条件式生成和安萨里盲眼／隐因反例的识别难题",
+      "russell_locator": "S76 Russell History of Western Philosophy Book II Part II Ch X only generic narrative on Arabic/Latin intellectual influence; no literal Russell quotation on Qadi or Ghazali blind-man argument.",
+      "primary_locator": "S410 genuine Qadi al-Mughni vol9 original Arabic direct pp85–86,109,135–136 (and108 divine stopper), p109 speaks as both opponent and reply, not one unbroken author dogma; S394 Ghazali Tahafut XVII original Arabic Wikisource lines588–610 and paginated modern Shams Tabrizi witness pp225–234, p226 modern huge footnote to Hume NOT al-Ghazali. S80 SEP al-Ghazali specialist study modern separate interpretive layer.",
+      "strongest_reading": "Both authors agree conjunction does not identify its producer. Qadi insists a REAL generative cause implies effect once appropriate recipient and all blockers absent, while a 'customary' event (e.g. information→knowledge) can vary despite an apparent external correlate; this is a conditional causal connection, not naïve simple temporal succession. Ghazali's blind-eye/daylight case says the apparent input (opening eyes) looks sufficient under repeated daytime trials until hidden sunlight is changed, and even sunlight may only be a condition under the philosophical form-giver model, so the true producer can be observationally underdetermined. The first Ghazalian maslak allows God not to create effect despite identical observed contacts, but the second maslak modifies physical properties/recipients and is compatible with a qualified conditional law. Thus Qadi's law specifies what a sufficient productive cause would be, but does not by mere regularity identify which unobserved agent/condition is sufficient; Ghazali offers a serious epistemic underdetermination challenge but doesn't prove no ordinary local causes can exist.",
+      "critical_pressure": "When 'all blockers removed' and 'causally complete conditions' are defined only after E is observed, Qadi's criterion risks unfalsifiability/circularity; a legitimate defense needs independently testable contrasts/interventions and a substantive power ontology, which his i'timad account begins but whose existence remains contested. Yet Ghazali's hidden-form-giver illustration likewise depends on an opponent's metaphysical premises and does not empirically establish that particular invisible producer, nor give a practical criterion that always distinguishes two perfectly observationally equivalent models; preserving knowledge through divinely created stable habitual belief is an epistemic reply but not production proof. Conditional law under a DIVINE veto differs based on whether God choosing to veto is counted in the full antecedent conditions. The two theologians are not direct historical correspondents (Qadi died 1025, Ghazali died1111); textual parallel is modern analytic reconstruction. p226 modern Teheran Hume/Malebranche note not original Arabic author.",
+      "positive_appraisal": "Actual new philosophical contribution to project: separates (1) covariance, (2) conditional prediction, (3) counterfactual test, (4) identification of producer and (5) divine/modal override, and sets honest competing tests for both original thinkers. Retains Russell's historical overview strengths but exhibits underrepresented sophisticated Arabic causal epistemology.",
+      "revision_trigger": "Look for independent original Arabic criticisms of Qadi p109 condition-begging with specific counterfactual experiments, or retrieve al-Mughni v9 p64–81 reliable editable edition/printed scans; compare SEP causation historiography and Ghazali's separate Iqtisad strict creation doctrine without conflating polemical Tahafut explanations; obtain Shams Tabrizi print p226 photo if critical footnote attribution becomes central.",
+      "source_ids": [
+        "S76",
+        "S80",
+        "S394",
+        "S395",
+        "S397",
+        "S410"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    }
+  ]
+}

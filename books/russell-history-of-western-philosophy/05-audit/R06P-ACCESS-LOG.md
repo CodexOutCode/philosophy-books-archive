@@ -1,0 +1,8 @@
+# R06-P｜原语核读、发言者边界及止损（2026-11-09）
+
+- 基线PR#41 Draft HEAD `a83490bba71ed607aee58526f824397579c832fb`，source_cards411，R06 35 provisional。尝试[al-Mughnī v9 p64](https://ablibrary.net/book_content/b/9450/64?lang=ar)仍报Internal Error；**不声明读过p64–81**，仅转有意义原文对照。
+- **Qadi本人旧S410** [v9 p109](https://ablibrary.net/book_content/b/9450/109?lang=ar)成功直读：最前`شبهة أخرى لهم قالوا`对方提出“真派生/习惯创生区分不了”，`واعلم أن ما يتولد`后才是作者回答；列新闻→知识、饮食→饱、酒→醉/伤害→死作为当时分类，学术上仅作者的历史主张，**非当代医学定理**；[p135](https://ablibrary.net/book_content/b/9450/135?lang=ar)、[p136](https://ablibrary.net/book_content/b/9450/136?lang=ar)再次直接读`المحل محتمل / الموانع زائلة`和严格生成的充分条件、工具`آلة`不同；[p108](https://ablibrary.net/book_content/b/9450/108?lang=ar)神可介入阻碍自己先设原因。都属于**早已登记S410**同书真实作者原语，来源不再计新。
+- **Ghazali原作者旧S394** 原Wikisource XVII [行588–610](https://ar.wikisource.org/wiki/تهافت_الفلاسفة_(الغزالي))及不同现代Tehran印页数字转排[pp225](https://ablibrary.net/book_content/b/8257/225?lang=ar)–[234](https://ablibrary.net/book_content/b/8257/234?lang=ar)，实际直读：p226“伴随而非由它产生”；p227–228盲人睁眼/日落发现漏光照、对手自己的赋形者；p229第一途径＋对手“书变少年”；p230–231回应神稳定创造知识；p232第二途径改变火／受者属性；p233–234反问“未见到全部准备条件如何判不可能”。这里**Tehran现代编辑的长页注谈Hume/马勒伯朗士/贝克莱，不是古Ghazali作者声音**，特别p226脚注直接夹在阿文正文后、p230–231现代解释段随原文复制；同一古著两个现代数字见证不是两份独立中世纪手稿。
+- **文献社会史界限**：Qadi Abd al-Jabbar（卒1025）比Ghazali（卒1111）早，且此次没有书面证明后一位逐字讨论前者`المغني`的p109；比较属本研究现代重构，不能冒作相互通信/直接论战。Russell S76早已网络转录，并非第一次1945印的实体核证；S80现代SEP早已登记，重读不冒充新来源。
+- **实质增量**：新增**唯一**结构问题卡R06P-C01（完整条件本体定义 vs 经验可识别性及隐藏生产者）；旧R06O-C01、R06M-C02、R06G-C01、R06B-C01/C02只定向补原语与说话者，不新造同义原因卡。来源**411不变**，R06 **35→36张provisional/0verified**，旧R05 25不变。
+- **操作**：只改`books/russell-history-of-western-philosophy/`；不创建/启用/触发/运行GitHub Actions/CI，Draft不Ready不合并无force push。

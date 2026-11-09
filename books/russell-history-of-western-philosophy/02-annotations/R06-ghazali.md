@@ -76,3 +76,8 @@ R06-A-C05所列“安萨里=全面禁止思辨”的过度概括，本轮用具�
 ## R06-H 直接跨第20论作者阿文核实（2026-11-09）
 
 此前R06-B集中第17论英译，R06-G已核XVII阿文；今次新增[第二十论印p288](https://ablibrary.net/book_content/b/8257/288?lang=ar)与p292原阿文，作者明言复活时可以**不经中介直接成事，也可以通过不熟悉的原因达成，两种在他看来均有可能**。他并非声称每个实际事件已证明由神直接无中介创造。与[Ibn Rushd原阿文p295/300](https://ablibrary.net/book_content/b/8193/295?lang=ar)比较可知伊本·鲁世德同意外源本原可为火发挥作用的条件、火也可能被棉花特殊性质阻碍，但坚持实际自然本性对于知识的基础价值。延展了R06B-C02而不是新造同义第17论卡。完整见[R06-H](R06-h-causes-divine-knowledge-and-future-contingents.md)，仍provisional/禁CI。
+
+
+## R06-P（2026-11-09）｜盲人光照识别反例不能等同“世界无任何规律”
+
+[R06-P具体对读](R06-p-qadi-ghazali-causal-identification-and-hidden-causes.md)扩读S394同一部《تهافت》XVII 的不同[Tehran版数字印p225–234](https://ablibrary.net/book_content/b/8257/227?lang=ar)，真正新论证为**p227–228盲人恢复视觉，误认睁眼为完全原因，日落暴露未察的阳光**；更深`واهب الصور`是**对方哲学家前提**而非我们证明作者自信的隐天使。将之与Qadi作者《المغني》v9 S410 p109、135–136`合适受者+无阻碍的完整原因→效果`对论：稳定共现不足以辨认真正源出者，条件完整的独立判准是争论核心。Ghazali p229第一`مسلك`神可在火相遇时不造烧，p232**第二`مسلك`改变火/身体属性**并不在完整条件同一时推翻规律，p231以稳定习惯知识回答**对手**的“书变少年”。Tehran p226夹现代关于`Hume/Malebranche/Berkeley`之编者脚注，不可冒作Ghazali本人11世纪言辞。旧B1/B2/G1更新，新P-C01只一张。R06共36 provisional/0verified，source仍411，PR Draft/禁CI。

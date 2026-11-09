@@ -11,7 +11,7 @@
       "russell_summary": "罗素倾向将安萨里概括为不容自主哲学思辨的神学反对者。",
       "strongest_reading": "他确实要维护宗教所述神迹可能性，与部分法拉西法的强因果主张冲突。",
       "primary_reading": "Al-Ghazali's original wording denies that mere observation of occurrence-at-fire proves effective occurrence-by-fire or excludes another cause. He still defends stable learned expectation and discusses mediated/secondary causes as open possibility; the direct refutation is a necessity/exclusivity inference, not a proof that science can never know any cause.",
-      "critical_pressure": "Averroes actually concedes that whether proximal causes are self-sufficient or require external factors merits investigation (S395 p290), and that fire can be inhibited (p291). This undercuts a simple necessity-vs-total-denial caricature; however his response insists intrinsic capacities and definitions support science. Original Arabic was read online, not photo-critical edited.",
+      "critical_pressure": "Averroes actually concedes that whether proximal causes are self-sufficient or require external factors merits investigation (S395 p290), and that fire can be inhibited (p291). This undercuts a simple necessity-vs-total-denial caricature; however his response insists intrinsic capacities and definitions support science. Original Arabic was read online, not photo-critical edited. R06-P original Arabic Teheran edition text pp226–228 supports a stronger blind-man hidden sunlight counterexample: even perfect day-after-day eyelid-open correlation does not entail opening is producing sight or no unobserved originator; the philosophical view of separate 'giver of forms' is cited as an ad hominem constraint on philosophers, not proof Ghazali's own settled view. Compare Qadi S410 p109 complete recipient/no blocker criterion: requires independent identification of actual efficient cause. Edited page226 footnote explicitly Hume/Malebranche is modern prose, cannot be attributed to Ghazali.",
       "positive_appraisal": "罗素的压缩可作为宗教与理性论争入口，但须补出真正的哲学论证。",
       "revision_trigger": "核Marmura英阿平行第17论关键术语与Kamali翻译。",
       "source_ids": [
@@ -20,11 +20,12 @@
         "S88",
         "S89",
         "S394",
-        "S395"
+        "S395",
+        "S410"
       ],
       "status": "provisional",
       "independent_review": false,
-      "last_targeted_review_batch": "R06-G"
+      "last_targeted_review_batch": "R06-P"
     },
     {
       "id": "R06B-C02",
@@ -34,7 +35,7 @@
       "russell_summary": "罗素没有展开安萨里对同一神迹可能性的多重回答。",
       "strongest_reading": "宗教神迹和因果必然性存在真实的哲学紧张，不能忽略其神学目标。",
       "primary_reading": "Second position is determinist efflux from principles into receptively prepared matter, not identical with direct sole fire agency. First maslak denies obligatory emanation, retains divine choosing, and replies to book-turned-boy skeptical objection by stable divinely created knowledge; second maslak accepts fire's usual discriminating action yet allows altered fire/person disposition or accelerated natural transformations. 'Two paths' are responses inside the SECOND opposed position, not 'two positions total'. R06-H new direct cross-chapter author text in debate XX p288 says 'إما من غير واسطة أو بسبب من الأسباب وكلاهما ممكنان عندنا'; this explicitly treats both miraculous/nonmediated and cause-mediated unusual paths as possible within bodily resurrection argument. Its p292 summarizes creating outcomes without causes or introducing causes outside accustomed pattern. This is not simply SEP's description and not a declaration which is realized.",
-      "critical_pressure": "The second path is a viable alternative for miracles, not a commitment to exactly one settled modern naturalistic causal theory. Cannot count divine creation of stable knowledge as independent empirical demonstration of its own necessity. The author's debate XX context is resurrection, not an abstract universal causal ontology: 'both possible' here does not prove every conceivable event actually happens or define a global single causal metaphysics.",
+      "critical_pressure": "The second path is a viable alternative for miracles, not a commitment to exactly one settled modern naturalistic causal theory. Cannot count divine creation of stable knowledge as independent empirical demonstration of its own necessity. The author's debate XX context is resurrection, not an abstract universal causal ontology: 'both possible' here does not prove every conceivable event actually happens or define a global single causal metaphysics. R06-P printed-paginated Ghazali S394 pp229–232 clarifies two paths have different counterfactual content: direct divine not-creating combustion on unchanged apparent encounter p229; or p232 God/angel changes a property of fire or susceptible body (i.e. an effective blocking/change to background condition). The latter is NOT a refutation of qualified efficient cause under exact same COMPLETE antecedents, whereas the former pressures closure to natural causes; stable habit-induced knowledge at p231 is proposed by the author, not a concession all impossible worlds are actual. The Teheran electronic edition p226/230/231 interleaves long modern Hume/Malebranche editor footnotes and explanatory interpolations, not original al-Ghazali.",
       "positive_appraisal": "通过对照同一论中的多种回应，避免把反驳者伪装成只会重复教条。",
       "revision_trigger": "按阿拉伯原文核第二回答与现代学者拆分的段落/术语。",
       "source_ids": [
@@ -44,11 +45,12 @@
         "S394",
         "S395",
         "S397",
-        "S396"
+        "S396",
+        "S410"
       ],
       "status": "provisional",
       "independent_review": false,
-      "last_targeted_review_batch": "R06-H"
+      "last_targeted_review_batch": "R06-P"
     },
     {
       "id": "R06B-C03",
