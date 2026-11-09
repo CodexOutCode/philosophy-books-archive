@@ -23,3 +23,11 @@
 研究正向鉴赏与批判同等重要：对罗素值得保留的解释和有力的反驳都给出论证；对错误引述、过度历史概括和不当价值外推分别处理。
 
 **阅读范围提醒**：目前共 138 张候选研究卡，不能冒充通读全书。所有核证缺口以 [TODO](00-control/TODO.md) 和访问日志为准。
+
+
+## R06-U｜不要只看因果难题：回到Russell的奥卡姆章节（2026-11-10）
+
+- [深度论文](02-annotations/R06-u-russell-ockham-broad-historiography-and-dialogus.md)：先读Russell B2 PtII Ch XIV《Franciscan Schoolmen》对奥卡姆政治/逻辑/科学的完整论述；再与B2 Ch X阿拉伯文化、Ch XIII阿奎那及R01序言对照。不用“罗素忽略全部经院思想”的先验立场。
+- [跨领域矩阵](03-comparisons/R06U-RUSSELL-OCKHAM-POLITICAL-CAUSAL-HISTORIOGRAPHY-MATRIX.md)：世界事件的因果、思想传播的历史因果、史家的解释因果严格分开。
+- [原典对照和限制](05-audit/R06U-ACCESS-LOG.md)：奥卡姆*Dialogus* I.6 ch85/ch94讨论教会代表与女性条件参与；旧OTh V/VII完整原因原典依然未直接获取，不能混同两项任务。
+- [新增的研究Flow](00-control/FLOW.md)与[未来视野](00-control/HORIZON.md)：每轮从一个深度问题出发，进入一个不同的文本/社会/逻辑/接受史视角，再回到全书鉴赏，不以新增卡数衡量进度。
