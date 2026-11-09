@@ -31,3 +31,9 @@
 - [跨领域矩阵](03-comparisons/R06U-RUSSELL-OCKHAM-POLITICAL-CAUSAL-HISTORIOGRAPHY-MATRIX.md)：世界事件的因果、思想传播的历史因果、史家的解释因果严格分开。
 - [原典对照和限制](05-audit/R06U-ACCESS-LOG.md)：奥卡姆*Dialogus* I.6 ch85/ch94讨论教会代表与女性条件参与；旧OTh V/VII完整原因原典依然未直接获取，不能混同两项任务。
 - [新增的研究Flow](00-control/FLOW.md)与[未来视野](00-control/HORIZON.md)：每轮从一个深度问题出发，进入一个不同的文本/社会/逻辑/接受史视角，再回到全书鉴赏，不以新增卡数衡量进度。
+
+## R06-V｜史学桥：阿奎那与奥卡姆章节为什么应当正反并看（2026-11-10）
+
+[本轮正文](02-annotations/R06-v-aquinas-occam-historical-philosophical-bridges.md)直接检验 Russell B2 PtII Ch XIII和XIV：Aquinas哲学原典`De unitate intellectus`序言证明宗教争端确能产生哲学内部问题；1879 Leo XIII官方通谕§31又限制教廷“全盘照搬”的过强现代读法；拉丁“double truth”是争议历史标签（Giletti/Bianchi本轮只读摘要）。[B0–B3四层比较](03-comparisons/R06V-HISTORY-INSTITUTION-ARGUMENT-BRIDGE-MATRIX.md)与旧R01序言、R07 Berlin1947书评、R05逻辑连结。
+
+[FLOW F10](00-control/FLOW.md)增加“历史背景→论题触发→传播媒介→真实改写思想”的非强制判断方式；[HORIZON](00-control/HORIZON.md)记录未来如何用洛克/孔德等非中世纪案例挑战工具本身。并非宣布已完成整本书学术校勘，所有新卡继续provisional。
