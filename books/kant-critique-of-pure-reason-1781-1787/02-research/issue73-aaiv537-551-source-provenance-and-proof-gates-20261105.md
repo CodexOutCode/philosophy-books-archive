@@ -2255,3 +2255,13 @@ books/kant-critique-of-pure-reason-1781-1787/02-research/issue73-aaiv539-541-wei
 **长期FLOW已真正升级：** PR #66作者研究分支的[RESEARCH-FLOW v1.1](https://github.com/Urizums/edit-Philosophy-book-adaptation/blob/research/kant-phase-ii-review-integration/books/kant-critique-of-pure-reason-1781-1787/00-control/RESEARCH-FLOW.md)增加“深轴+广轴+有条件扩展”、五个长期研究岛、认知跨度五层与停止重复机制。**两分支未合并**，本索引属于nonblind分支；Issue #73第一阶段禁读本索引和所有非盲研究，仍需独立审稿者自行冻结。PR #66继续Draft，K127暂停，不启用/创建/运行/触发CI。
 
 **下一轮最佳深入轴：** 一般先天自然法则与经验特殊力律之间的关系（Kant *Prolegomena* §15/§38、MFNS AA IV524/544），同时横向考察点力/连续介质怎样从不同的构成理论产生可测的相互作用。1772 Horváth n145缺源继续OPEN，但不阻塞整个项目。
+
+---
+
+## 2026-11-10｜《导论》§38→1786动力学：从空间分布到具体物理规律（跨主题新主线）
+
+**本轮非盲实质正文：** [康德一般自然法则与具体力律：1783《导论》§15/38、1786 AA IV517–522及点力/连续物质](./kant-prolegomena15-38-mfns517-522-force-law-modal-geometry-continuum-20261110.md)。AA IV295、319–322、470、503/506–508、517–522 **学院版德文数字原文已直接核读**；1783/1786原印目标页图仍未目视。1786 AA IV523/524目标网页本轮不可访问，522末的作者限缩句及跨页续段仅由历史印本OCR和再版文字旁证，保持原印校勘OPEN。
+
+**主要增量**：1783《导论》§38由球面比例讨论平方反比引力，但同时指出空间并不是一个储存自然规律的宝库；1786 AA IV519借同一总量随球面面积摊薄的思路完善数学构造。**球对称本身无法推出r⁻²**，还须真实作用、均匀分布、跨球面总量不变及可比力值等非几何前提。1786 AA IV520–522将原初排斥的反立方作为连续物质在无限小理念距离下的体积分布构造，作者又不希望具体反立方方案成为整个物质形而上学必然的承诺。AA IV503/506–508与521–522进一步说明“先存简单力点＋力壳”不能无条件当作无限可分的连续物质，故Bošković式点力和Kant连续体不能被同样几个数学符号直接等同。
+
+**横向与FLOW更新**：研究由第三律的Q桥转入自然律模态/数学可构造性和物质本体的实证问题，保留对康德最强正面重构；PR #66作者研究分支[RESEARCH-FLOW v1.2](https://github.com/Urizums/edit-Philosophy-book-adaptation/blob/research/kant-phase-ii-review-integration/books/kant-critique-of-pure-reason-1781-1787/00-control/RESEARCH-FLOW.md)新增G（几何）、D（真实动力）、M（测量/分布）、N（先天性和适用域）四门检查，避免从几何公式直接跳至真实世界定律。这两个分支**仍未合并**。下轮优先追寻康德“最小先天动力学”，并用实验弹性/材料压缩或早期19世纪批评作独立横向对照；不重复第三律循环反例，不开K127。Issue #73首轮继续隔离，不创建/运行/触发CI。
