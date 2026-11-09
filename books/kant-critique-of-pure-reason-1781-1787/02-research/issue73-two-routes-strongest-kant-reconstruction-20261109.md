@@ -95,3 +95,22 @@ D3：AA IV548:30–35、549:1–4说A吸引B时，可以等价说A抵抗B远离�
 **真正建议的下一步**：无需继续无穷追加模型。只需在康德第三类比（共同体/Wechselwirkung）与AA IV548–549动力学补充之间找到一个**严格不预设等量的“共同相互作用强度”原则**，或者明确说明它必须作为新增独立前提。优先核读批判版的第三类比论证，而不是再重复AA IV545–547两个物体相对运动。
 
 **限制与工程**：AA 1786 Hartknoch初印目标页本轮未读；1903校本4页真实目视；Massimi2023§3完整HTML读而非全文逐页校勘；PR #66保持Draft，PR #62冻结，K127暂停，Issue #73首轮盲审不得看此侧文件；严禁创建、运行、启用、触发GitHub Actions/CI。
+
+
+---
+
+## 6. 实际完成下一步：第三类比A/B文本回核，1786只能从A版得到何种原则？
+
+**这不是原定“下一轮”的空泛计划，已在本轮直接阅读完成**：
+
+- [1781原版A211–213第三类比德文及原书页码对照](https://de.wikisource.org/wiki/Critik_der_reinen_Vernunft_(1781)/C._Dritte_Analogie._Grundsatz_der_Gemeinschaft.)：A211原始原则“Alle Substanzen, sofern sie zugleich seyn, stehen in durchgängiger Gemeinschaft”（共时实体有普遍相互作用）；A212–213证明诉诸必须由彼此因果影响才能将两份知觉对象理解为客观共时，并说明这种共同体可直接或间接实现。
+- [1787第二版B256、AA III180:21–30](https://korpora.org/kant/aa03/180.html)：原始表述改成“Alle Substanzen, so fern sie im Raume als zugleich wahrgenommen werden können, sind in durchgängiger Wechselwirkung”（在空间中可被感知为同时的实体彼此互相作用），对原则的**认知适用条件**明确作出限定。
+- [AA III181:16–27 / B258–259](https://korpora.org/kant/aa03/181.html)、[AA III182:11–33 / B259–260](https://korpora.org/kant/aa03/182.html)、[AA III183:13–31 / B261–262](https://korpora.org/kant/aa03/183.html)再次确认：论证对象是**知觉经验里的共时性如何依赖实在的双向因果联系**，并将communio（空间共处）与commercium（动力因果交往）区分；A版在相关段落亦有相应的commercium区别。
+
+**对历史顺序的实质修正**：1786《自然科学》AA IV545借用“形而上学的共同体原则”时，1787的B版还不存在。因此**原始1786解释必须先按1781的A211–215，不能将B256后来的限定当成1786康德已经写出的证据**。B版只能作为后续自我修订/回顾性澄清。这一简单年序约束比继续寻找一个现代反模型更具史学价值。
+
+**最强A版读法**：A212–213的根据不只是“两个对象互相看得到、距离可以反读”的静态几何，而是**彼此具有使对方规定变化的真实因果能力**，从而使共同经验里的客观共时性成为可能。这确实支持上面D线把两者理解为**一次真实共同事件**，不是两个独立几何量。1786的AA IV545将这个原则加入机械学，因而可以取得一条值得尊重的超验论证路线。
+
+**仍不可越级**：第三类比A/B两版论证的结论是**相互因果影响/共同经验的必要性**，不是任何一个地方明列双方力值必须相等的测量方程。若想从“相互影响是构成可能经验的条件”到“每次动力量值同值”，还要说明两种数值描述为何必定来自一个**只有一个强度的真实共同事件**。这不是把第三类比判为无效，而是限定其在定量物理学中的独立证明效力。
+
+**新证据等级**：KRVA_1781_A211_213_TEXT_DIRECT_READ / KRVB_1787_B256_262_AA03_180_183_TEXT_DIRECT_READ / ORIGINAL_1781_PHYSICAL_PAGE_IMAGES_NOT_VISUAL / ORIGINAL_1787_PHYSICAL_PAGE_IMAGES_NOT_VISUAL / CHRONOLOGICAL_B256_AFTER_MFNS1786 / CAUSAL_COMMUNITY_PRESENT / NUMERICAL_EQUALITY_NOT_DIRECTLY_STATED。保留Issue #73非盲隔离、PR #66 Draft、K127暂停、NO_CI。
