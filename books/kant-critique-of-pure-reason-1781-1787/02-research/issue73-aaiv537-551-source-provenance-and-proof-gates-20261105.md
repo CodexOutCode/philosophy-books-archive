@@ -2293,3 +2293,15 @@ books/kant-critique-of-pure-reason-1781-1787/02-research/issue73-aaiv539-541-wei
 **现代研究层级**：Michela Massimi 2011正式刊论文（DOI 10.1016/j.shpsa.2011.09.008）的2009开放**预印本全文文本**已读，提出Newton《光学》以太Queries→Hales气体实验→Boerhaave火物质→Kant1755的影响路线；预印本与正式刊本**未逐字校核**、PDF截图请求拒绝；Kant原典确有对Hales/Boerhaave的文本性引用，但不能据此冒充读完三家原著。
 
 **FLOW更新**：PR #66作者分支的[RESEARCH-FLOW v1.4](https://github.com/Urizums/edit-Philosophy-book-adaptation/blob/research/kant-phase-ii-review-integration/books/kant-critique-of-pure-reason-1781-1787/00-control/RESEARCH-FLOW.md)现在明确分写作/发表/接触三种时间；观察现象O≠唯一模型证成，优先寻找模型之间可检验的分歧（如静态阈值 vs 动态黏性）。两分支**未合并**。下一深轴应获取Hales1727 *Vegetable Staticks* Chapter VI原版气体体积/质量量度及AA I381转述的对应；横向可研究Amontons热度测量与气压沸点问题。Issue #73首轮禁止读取本非盲分析；PR #66 Draft未合并，K127继续暂停，不创建/启用/运行/触发Actions/CI。
+
+---
+
+## 2026-11-10｜Hales1727第六章原始实验：康德1755五比例的实证复算
+
+**新非盲专项**：[Hales1727初版实际读数→体积/重量换算→康德《论火》物质解释](./kant-deigne-hales1727-gas-measurement-and-inferential-bridge-20261110.md)。Hales《Vegetable Staticks》伦敦1727年初版（苏黎世ZB NP1857，https://doi.org/10.3931/e-rara-43498 ），本轮**整书OCR原文已直接读取** https://www.e-rara.ch/zuz/download/ftpack/plain/12461717 ，且从独立15页原印扫描分卷**实际目视第六章印页p157、p160和p165**（https://www.e-rara.ch/download/pdf/12581197.pdf）；实验数据页p167–179/188–189尚仅OCR核读与数学验证，不能算原页视觉通过。
+
+**真实突破**：逐一追到Kant1755 AA I381:31–35五个约数：Exp LI鹿角33/241≈1/7，Exp LV橡木30/（135鲜重−44水分＝91干重）≈1/3，Exp LXXIII莱茵酒石144/443≈1/3，Exp LXXII硝石90立方英寸×普通空气估定密度/211 grains≈1/8，p188–189人体结石516立方英寸对应气体重量估值＞1/2原料重。**橡木必须用干重分母**，若用鲜重则约22.2%。OCR硝石一处把90/(1/2)误成“130倍”，同书p179比较224:180反证正确应为180倍；虽可算术修订，p178图形尚未目视。
+
+**认识论层次**：Hales的**原读数是冷却后排水体积**，并用常见空气密度估“空气重量”，并非天平直接量到原材料中先存空气成分的质量。作者积极进行空蒸馏器对照、热膨胀校正、气体再吸收与烟气洗涤实验、酒石气体密度和可压缩性对照；故不能把Hales写成粗劣、毫无验证的实验者。但气体真正化学组成、所有样本物质同质性与“加热前作为固定空气先已存在”的实体解释**没有从体积数字中唯一证出**。Kant1755进一步采用这些数值作空气/极细蒸气同类的假说证据，必须记为解释层，不是实测等号。Hales原著p165直接引Newton《Opticks》Queries30/31，也为科学史链提供一手证据。
+
+**FLOW v1.5正式更新**：PR #66作者分支RESEARCH-FLOW新增长期可用的R（仪器读数）→C（换算所用密度、样本干湿分母与温压）→I（实体/材料机制解释）分层，继续深广双轴/五研究岛，不增审批。下一深轴寻找Black1756或Priestley1774真正**区分不同气体种类**的原始实验；横向连康德1786AA IV525–535材料可量度性。**研究报告仅在非盲分支，未合并到PR #66**。Issue #73首审隔离、K127不启动、PR #66 Draft、无Actions/CI。
