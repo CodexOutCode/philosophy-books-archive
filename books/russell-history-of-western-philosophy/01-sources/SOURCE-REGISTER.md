@@ -819,3 +819,12 @@ R06新R06M-C01/C02两张**不同**问题卡、旧R06L-C02及R06K-C02定向有内
 - **S443 Russell1957** [*Mr. Strawson on Referring*, *Mind*66(263)385–389](https://fitelson.org/proseminar/russell_on_strawson.pdf)直接读原刊扫描，**PDF截图索引0（印p385/386）成功**；论指示词`present`与没有指示词的摹状词区别、1905固定年/math例、为技术语言的精确化辩护。PDF为双栏，OCR按单栏误排需与截图辨别。不允许把1957发表反推罗素1945已读1950反方。
 - **S444 现代独立专业背景**：[SEP Strawson §2（2023修订）](https://plato.stanford.edu/entries/strawson/)指出其普通语言使用/预设批评的价值与是否真正否定Russell量词分析仍有争论，现代解释不是原著/独立审读项目。
 - **四个不重复候选 R05G-C01–04**：1945通史 vs1905原定描述理论、Frege1892先有`vorausgesetzt`、1950 Strawson句型与言语行为、1957Russell亲自方法论回击；R05 **25→29 provisional/0verified**；R06**保持55**；source_cards438→**444**。[完整论证](../02-annotations/R05-g-frege-russell-strawson-reference-debate.md)｜[矩阵](../03-comparisons/R05G-REFERENCE-TRUTH-USE-TIMELINE-MATRIX.md)｜[访问日志](../05-audit/R05G-SOURCE-SCOPE.md)｜[新FLOW](../00-control/FLOW.md)。PR#41 Draft禁Actions/CI。
+
+## R05-H（2026-11-10）｜康德A/B原德文、弗雷格1884和罗素1919的证明边界
+
+- **S445 Kant A1781作者德文电子转录真正读**：[1781《KrV》Project Gutenberg](https://www.gutenberg.org/cache/epub/6342/pg6342-images.html)，直观公理章惯用A716附近“7+5=12”综合但非普遍几何公理、数学适用于现象之先天条件；非1781原印图页。**不要误称该数式B版才新增**。
+- **S446 Kant B1787导论V德文真正读**：[后出1990编辑本网页](https://projekt-gutenberg.org/authors/immanuel-kant/books/immanuel-kant-kritik-der-reinen-vernunft-2-auflage/chapter/10/)B15–16五根手指/点作帮助说明逐次**纯直观**综合，不等于经验归纳；A/B分别存证，不是两个不同康德人物或两种独立理论立场。
+- **S447 Frege1884《算术基础》原德文全文转录直接读**：[Gutenberg](https://www.gutenberg.org/files/48312/48312-h/48312-h.htm) §§3/5/6/87–91：大数算式挑战康德、莱布尼茨2+2=4暗用加法结合律、分析性定义可以扩张知识、肯定康德分析/综合与几何、§90明确未完成`lückenlose Schlusskette`全程逻辑还原。**不是1884原印实体校读**。
+- **S448 Russell1919作者原作全文真正读**：[《Introduction to Mathematical Philosophy》Klement校订网页](https://courses.umass.edu/klement/imp/imp.html) Ch XIII pp131–142无穷公理在真实世界的存在资格、Ch XVII pp187–193可约性公理可疑、Ch XVIII pp194–205逻辑/数学同源但逻辑常量条件**必要非充分**且tautology未完全定义。网页2010校正、底本1920**第二印**，不能当1919首印。
+- **旧S439 Russell1945通史**末章直接复读：`disproved Kant`、`merely verbal`为强修辞，需按“数学形式构造确有突破”与“公理资格及康德知识论是否全部已回答”双向评价；Russell1945/46原印未核，原R03已有康德相关卡不重复计数。
+- 新**R05H-C01–C04四条不同研究问题卡**：康德A/B同例不同场景、Frege技术缺口/证明状态、Frege信息丰富的分析vsRussell“仅言词”、Russell1919自省基础公理vs1945历史宣告；**R05 29→33 provisional/0verified，R03保持10，R06保持55，来源444→448**。[论文](../02-annotations/R05-h-kant-frege-russell-arithmetic-epistemology.md)｜[矩阵](../03-comparisons/R05H-KANT-FREGE-RUSSELL-FOUNDATIONS-MATRIX.md)｜[阅读边界](../05-audit/R05H-SOURCE-SCOPE.md)。原PR Draft不合并/禁CI。
