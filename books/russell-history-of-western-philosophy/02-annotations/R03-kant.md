@@ -207,3 +207,9 @@
 ## R07-B 对R03-C06的公开回链（2026-10-29）
 
 C. D. Broad1947书评 p261（S111原刊扫描文本层）和 Anthony Gottlieb2008完整导论（S09）各自指出，Russell以“人借钱”概述康德的道德普遍化例子，遗漏了**明知不能还而作虚假还款承诺**这一具体行动准则；与本研究R03-C06既有AA4:422定位相一致。这增加**接受史证据**，却不意味着1945 Russell第一印或康德1785原版手稿已经核完，更不能证明康德伦理推导必然有效。[R07-B完整批评](R07-broad-popper.md)。
+
+## R03 ↔ R05-H｜“7＋5＝12”先在A版出现，B版进一步解释（2026-11-10）
+
+已实读[Kant 1781 A版原德文数字转录](https://www.gutenberg.org/cache/epub/6342/pg6342-images.html)直观公理A716附近：**已有7+5=12**，数式虽综合却不是普遍几何公理；[Kant 1787 B版导论V B15–16](https://projekt-gutenberg.org/authors/immanuel-kant/books/immanuel-kant-kritik-der-reinen-vernunft-2-auflage/chapter/10/)更明确将“和的概念”与“逐次直观综合得12”区分，**手指辅助不等于经验归纳**。此处不再误写成B版首次加入该例子。
+
+新直接原典[Frege《算术基础》1884 §§5–6、87–91](https://www.gutenberg.org/files/48312/48312-h/48312-h.htm)：大数可证反论、莱布尼茨2+2=4暗用结合律、分析判断可以扩增知识、§90承认纯逻辑全链尚未完成；[Russell1919《数理哲学导论》](https://courses.umass.edu/klement/imp/imp.html) Ch XIII/XVII/XVIII仍有无穷、可约性及“何为逻辑真理”的基础问题。以此限定HWP1945“disproved Kant”强叙述，**同时保留严格逻辑化的重要成就**。所有网页为后世作者文本编辑/转录，未目视初印图页；本段只回链，不升格原R03十张卡。详[研究正文](R05-h-kant-frege-russell-arithmetic-epistemology.md)、[矩阵](../03-comparisons/R05H-KANT-FREGE-RUSSELL-FOUNDATIONS-MATRIX.md)。
