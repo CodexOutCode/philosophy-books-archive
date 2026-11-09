@@ -78,3 +78,11 @@ Kant 1758 AA II18–20已经给出3/2质量、5相对速度拆分为2/3并据此
 **下轮停止规则：**只有真正取得Wolff §§313/318原文或Geßner相应页图、以及真正隔离的审稿人先冻结独立意见，才推进这个窄线的下一轮版本裁决；没有新证据不扩成K127。继续沿原研究分支保留非盲研究，与Issue #73独立阶段一严格隔离；PR #66维持Draft、PR #62冻结、不运行/启用/触发/创建Actions/CI。
 
 状态：GESSNER1746_CARRIAGE_PAIR_SCOPE_ANALYSIS / GESSNER1746_LEVER_BALANCE_VS_IMPACT_DISTINGUISHED / CONDITIONAL_EQUALITY_NOT_UNIVERSAL_FORCE_LAW / HISTORICAL_STAN2017_SECONDARY_TEXT_READ / GESSNER_PAGES_VISUAL_BLOCKED / WOLFF_TARGET_ORIGINAL_UNREAD / NONBLIND_RESEARCH_ONLY / NO_K127 / PR66_DRAFT / NO_ACTIONS_CI.
+
+---
+
+## 2026-11-10｜后见历史互校：Horváth1772原文主动拆出马—地面力对
+
+本文件针对**1746 Geßner原书**识别马—车直接牵引、车—地阻力可能混属多个作用对象的风险，仍成立为“需要区分”的解释要求；但**本次找到另一位作者在1772年确实主动区分不同相互作用的原文**，因此不得将此前对1746的一条受限批评扩大为“18世纪学者普遍不理解第三律不是单体净力平衡”。
+
+详见 [Horváth 1772/1780原典专题](./issue73-horvath-1772-1780-induction-reciprocity-and-inertia-20261110.md) §2.2。Horváth1772 *Institutiones metaphysicae* no.220原印p187–188明说**马用蹄后推地面、地面又前推马**，并讨论马与地球相反的运动量；其no.221 p188–189还用地球/石头强调等量运动量与等速度不同。这是**1772 Horváth自己的**论证，不能后移到1746 Geßner本人，也不能据此推断康德1786受其直接影响。两份原典的数字解析文本已读，原始页图与作者影响路径仍未完成。
