@@ -152,3 +152,9 @@
 [R05-B 亚里士多德逻辑对读](R05-aristotle.md) 已建立。此链接表示同一研究主线持续推进，不表示 R05 整体结束或全部古代逻辑完成。
 
 [R05-C八题逻辑史谱系](R05-genealogy.md)已核证原典/晚出证词/专业解释的等级，不代表全书逻辑史已终审。
+
+## R05-G的新检验：已读1905印本、1892德文与1950/1957真正论敌回复（2026-11-10）
+
+旧R05-A-C05/C06的摹状词与`Scott exists`为**1945通史末章的技术简化**，不能直接从中推到Russell认为英语句子“Scott exists”无意义。新[S439 Russell末章](https://erenow.org/common/a-history-of-western-philosophy/77.php)与[S441 Russell1905原刊PDF](https://www.uvm.edu/~lderosse/courses/lang/Russell%281905%29.pdf)显示其实际解释的是不把描述短语当命题组成部分、以及`primary/secondary`否定作用域；[S440 Frege1892原德文](https://odysseetheater.org/ftp/bibliothek/Philosophie/Frege/Frege_Ueber_Sinn_und_Bedeutung.pdf)已经明确在开普勒句中区分名称指称**预设**与明说，这比只用`晨星/昏星`教学例子更复杂。
+
+新[S442 Strawson1950《On Referring》原刊](https://semantics.uchicago.edu/kennedy/classes/f09/semprag1/strawson50.pdf)研究日常句子一次使用是否成功说出可判真假的东西；更关键新[S443 Russell1957《Mr Strawson on Referring》原刊](https://fitelson.org/proseminar/russell_on_strawson.pdf)有作者亲自对“描述词≠指示词”和科技语法精确性的正面反击。**1957才写，不能说1945已听取或已回应后来论文**。全面原文与比较见[R05-G论文](R05-g-frege-russell-strawson-reference-debate.md)、[矩阵](../03-comparisons/R05G-REFERENCE-TRUTH-USE-TIMELINE-MATRIX.md)。旧卡不因此自动升为verified、新卡G01–G04也全provisional。
