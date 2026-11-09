@@ -745,3 +745,11 @@ R06新R06M-C01/C02两张**不同**问题卡、旧R06L-C02及R06K-C02定向有内
 ## R06-Q（2026-11-09）｜S412伊本·鲁世德真正原文：原因与完备条件区别
 新S412：《تهافت التهافت》第十七问题作者阿文真实[读p290](https://ablibrary.net/book_content/b/8193/290)、[p291](https://ablibrary.net/book_content/b/8193/291)、[p292](https://ablibrary.net/book_content/b/8193/292)，且[核p289](https://ablibrary.net/book_content/b/8193/289)对手“قال أبو حامد”与作者“قلت”划界。真实可感原因存在不等于自己充分；是否需外因/何时必然或通常生效仍需研究；完备知识必须把握原因不等于已穷尽所有条件。阿文网络转排见证非初印纸页或古稿，Usul.ai同书片段不算新独立古稿。新增S412一个、R06Q-C01一张：R06 36→37全部provisional/0verified，来源411→412。仍未做Russell1945/46实页、版本校勘、独立学术审核，不合并、不触发CI。
 [正文](../02-annotations/R06-q-ibn-rushd-causal-knowledge-and-completeness.md)｜[矩阵](../03-comparisons/R06Q-IBN-RUSHD-CAUSE-SUFFICIENCY-KNOWLEDGE-MATRIX.md)｜[实读账](../05-audit/R06Q-ACCESS-LOG.md)。
+
+
+## R06-R（2026-11-09）｜S413–S414 原典：同一行动的多因归属，未必是可替代的同一事件
+
+- **S413 — 亚里士多德《物理学》II.3原希腊文**：[可直接阅读希腊文/英译对照](https://aristotle.johnhboyer.com/Phys/book/2/)，读195a3–8：`πολλὰ τοῦ αὐτοῦ αἴτια`，同一雕像因材料青铜与雕刻技艺存在不同类型、非偶然的因；195b7–9、195b20–29读“这尊雕像/雕像一般”以及个体因对个体结果、潜在/正在作用的原因，不能拿两个解释维度冒充两个完整的同阶制造者。MIT网页英译只是同著译文，不是希腊文独立古抄本。**访问级别：希腊作者文本在线直接实读，非印本影页/批判异文。**
+- **S414 — 阿奎那《神学大全》I q105 a5原拉丁**：[Corpus Thomisticum拉丁正文](https://www.corpusthomisticum.org/sth1103.html)，读arg2反方`unus numero motus`、作者正文及ad2答`una et eadem actio`可由第一/第二层级施为而不能由两个同阶行动者施为；[New Advent英译](https://www.newadvent.org/summa/1105.htm)只辅助校义。站点注明据Leonine Romae 1889整理，并非中世纪纸本手稿。**访问级别：拉丁作者文本在线直接实读，非物理原件。**
+- **跨书原创分歧**：S410法官《المغني》IX p110优先讨论“改变路径是否还是同一个具体结果”，Aquinas讨论“同一现实动作可否由分层原因共作”，Aristotle讨论“同一对象可否有多种不同性质的原因”；三者不能互相偷换，也不等于已发现全部隐藏条件。**R06 37→38张全部provisional/0verified，source_cards 412→414**，仅新增R06R-C01一张。
+- [R06-R正文](../02-annotations/R06-r-aristotle-aquinas-numerical-causal-identity.md)｜[矩阵](../03-comparisons/R06R-MULTICAUSE-TOKEN-IDENTITY-MATRIX.md)｜[阅读记录](../05-audit/R06R-ACCESS-LOG.md)；Russell1945/1946实体页、希腊/拉丁古代手稿校读、独立学术终审仍缺。PR#41保持Draft，禁Actions/CI。
