@@ -1,0 +1,68 @@
+{
+  "batch": "R06-X",
+  "schema_version": "0.1",
+  "status": "provisional_not_independently_reviewed",
+  "previous_r06_claims": 52,
+  "added_r06_claims": 3,
+  "total_r06_claims": 55,
+  "claims": [
+    {
+      "id": "R06X-C01",
+      "focus": "Russell accurately quotes Filmer 1680 Patriarcha accusing subtle schoolmen of raising popular liberty for papal interest, and Locke's First Treatise directly reconstructs and attacks Filmer's father-right argument; attribution of medieval motives must remain Filmer's polemical voice.",
+      "russell_locator": "Old S430 Russell HWP B3 PtI XIV Locke's Political Philosophy lines29–57 including Filmer Ch I quoted schoolmen, antihereditary and parent authority; old S419 Book II Occam institutional history for cross-era comparison.",
+      "primary_locator": "S434 Filmer Patriarcha 1680 first edition EEBO-TCP A41308 directly read Ch I §§1–3 and Ch II §§1–2 on natural liberty and schoolmen under papal sovereign interest; S435 Locke First Treatise ch I §§1–5 and II §6 original author English through 1824 edited transcription on father's authority and anti-Filmer; S433 ESTC R2930 1690 early edition targeted bibliography.",
+      "strongest_reading": "There is a truly attested early modern intertextual response connecting Filmer's Catholic/Protestant resistance narrative to Locke's two-treatise political anti-paternal structure; Russell largely reproduces the chain and can be praised for real opponent analysis.",
+      "critical_pressure": "Filmer's claim about schoolmen self-interested papal supremacy is uncorroborated as their own motive; Locke's First Treatise internet witness is 1824 reprint, Filmer text EEBO transcription not source scan, and no specific route to a 13th-century Latin master through Filmer is proven.",
+      "positive_appraisal": "Builds an evidence-grounded bridge between R06 medieval Church-state history and R01 Locke, beyond simple keywords; preserves historical reciprocity while flagging reported adversarial voice.",
+      "revision_trigger": "Read 1690 Locke First Treatise first edition printed page for §6 / preface and primary Bellarmine directly; verify Filmer source edition and Russell1945/46 first print.",
+      "source_ids": [
+        "S419",
+        "S420",
+        "S430",
+        "S433",
+        "S434",
+        "S435"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R06X-C02",
+      "focus": "Locke's 1689 first English Toleration letter makes strong principled case for protection of non-Christian religions and separation of church and state, but also rejects atheists and some foreign-political-allegiance religious organizations; Russell's summary for believers in God is a partial qualification, not all conditions.",
+      "russell_locator": "Old S430 Russell B3 PtI XIV lines159–164 against majority tyranny and claim Locke protects people who believe God; new S437 Russell B3 PtI XIII and XV on non-dogmatism and religion.",
+      "primary_locator": "S436 Locke 1689 Popple first English translation EEBO-TCP A48884, esp voluntary churches lines155–161, civil interests lines130–155, exemptions/foreign prince/atheists lines354–368, protected Jews Muslims pagans lines396–399. Same edition 1689 Library of Congress photographed selections at slaverylawpower.org confirms title license 3 Oct 1689 and Popple TO THE READER, but only selected pages. S438 SEP John Locke §5 toleration modern scholarship.",
+      "strongest_reading": "Locke distinguishes religious belief and civil protection and rejects forced belief, including non-Christian protection; he explicitly excludes atheists and conditional institutional foreign loyalty, while not excluding all members of the religion as such. Russell's 'believer in God' limits atheist inclusion but does not fully represent exceptions, making it necessary rather than logically sufficient.",
+      "critical_pressure": "Locke's atheist oath/security argument needs empirical and conceptual support and undermines inclusive protection, but categorical modern diagnosis of Catholic/Muslim exclusion conflates a claimed foreign-subordination condition with religion itself. Popple English translator is not identical to Locke's 1685 original Latin language, and source text has no manuscript collation.",
+      "positive_appraisal": "Introduces substantial religion/rights/knowledge across Russell XIII XIV XV, preserving both honest liberal achievement and exclusion boundaries, with first English source rather than cherry-picked modern quotes.",
+      "revision_trigger": "Obtain Latin Epistola de tolerantia 1689 original and compare specific English phrasing; independent legal context on Oaths/Toleration Act and modern scholarship full works, Russell printed text.",
+      "source_ids": [
+        "S430",
+        "S436",
+        "S437",
+        "S438"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R06X-C03",
+      "focus": "Russell connects epistemic tentativeness in Locke B3 XIII to religious tolerance and moderate reform in B3 XIV–XV, a substantive cross-chapter historical interpretation needing independent testing rather than automatic acceptance as character-to-politics causality.",
+      "russell_locator": "S437 Russell B3 PtI XIII 'Locke's Theory of Knowledge' lines43–48, XV 'Locke's Influence' lines25–29,57–59; old S430 Ch XIV lines159–169.",
+      "primary_locator": "S436 first English 1689 Locke/Popple Letter reason cannot coerce belief but categorical exclusions; S434 Filmer Patriarcha Ch I poles of political sovereignty; S438 SEP Locke toleration religious background and practical politics.",
+      "strongest_reading": "Russell's trans-chapter choice coherently connects epistemic humility, resistance to coercing conscience, and political concern about majority tyranny, with actual texts from Locke's political adversary and toleration essay. This is an explanatory hypothesis about interplay, not automatically a demonstrated causation of political opinions by his theory of ideas.",
+      "critical_pressure": "Locke excludes certain groups and remains strongly Christian; logical uncertainty in epistemology does not entail liberal universal toleration, and Russell's broad descendants genealogy (French philosophes, Marx) needs named transmission evidence rather than labeling shared temperament.",
+      "positive_appraisal": "Fulfills broad FLOW by evaluating a three-chapter argument in Russell with one concrete original opponent and a separate Locke treatise, leading back to the book's historiographic strengths and weaknesses.",
+      "revision_trigger": "Read Russell original chapters in 1945/46 scanned first-print and test the same method on R05 logic or R03 Kant after a new genuinely accessible original primary text appears.",
+      "source_ids": [
+        "S11",
+        "S430",
+        "S434",
+        "S436",
+        "S437",
+        "S438"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    }
+  ]
+}
