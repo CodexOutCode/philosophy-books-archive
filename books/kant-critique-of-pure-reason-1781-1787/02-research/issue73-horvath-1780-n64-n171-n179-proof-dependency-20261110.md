@@ -100,3 +100,15 @@ n.28与n.68援引作者更早的*Metaphysica* n.145说明物质点同质，后�
 **本轮结论标签：** HORVATH1780_N64_N171_N178_N179_DIRECT_OCR / N179_SCHOLIUM_ACKNOWLEDGES_EQUAL_FORCE_PREMISE / CONDITIONAL_PROOF_NOT_FORMAL_CIRCLE_PROVEN / HOMOGENEITY_FORCE_CURVE_BRIDGE_SUBSTANTIVE / COM_IMMOBILITY_NOT_A_DEFINITION / HISTORICAL_RIVAL_STRONGER_THAN_PREVIOUSLY_STATED / FACSIMILE_NOT_VISUALLY_COLLATED / NONBLIND_ONLY / PR66_DRAFT / NO_K127 / NO_ACTIONS_CI.
 
 **未来唯一需要的这条支线延伸：** 只有在新取得*Metaphysica* n.145的连续同版原文/原始页图或真实独立审稿意见时，才能对“同质性前提究竟有多独立”作进一步版别/证明裁决；若原典持续无法取得，停止重新制造质心反模型。
+
+---
+
+## 七、额外核查 2026-11-10｜n.145旧版原件受阻，与Bošković力曲线传统的二手确认
+
+**检索结果与失败边界**：本轮尝试打开1772 Horváth *Institutiones metaphysicae*（苏黎世ZB RRm 203,2；DOI https://doi.org/10.3931/e-rara-43706）在e-rara的整书OCR入口 `https://www.e-rara.ch/zuz/download/ftpack/plain/12479614` 及此前所记载的选段扫描 `https://www.e-rara.ch/download/pdf/12484164.pdf`，网页接口分别返回不可访问和取件错误。**所以1772版形而上学 n.145 这一次确实未读到原文，也未目视页图**；“被独立证明”“仅为假定”均不得替代它的实际论证。还需要考虑1772《形而上学》与1780第四版《普通物理学》的跨版引用可能发生编号变化，不能只凭共同编号自称已校页。
+
+**找到的独立历史背景（证据级别：会议摘要／二手，非Horváth原文）**：2013年第22届Frane Petrić研讨会英文摘要，“Horvath and Bošković’s Natural Philosophy”相关段落，会议材料 https://www.hrfd.hr/wp-content/uploads/2022/10/22.-DFP-2013.pdf ，印刷p173–174。其作者说明Horváth的通用物理教材沿用Bošković关于**无广延同质物质点、由距离决定的吸引/排斥及力曲线**的体系；并指出该教材在相关物质点命题后援引了自己的形而上学教材。这符合当前n.64的解释背景，但它不是对1772 n.145独立证明成功的直接证据。会议PDF全文文字可读，尝试截图目标页发生超时，不能称页图已验。
+
+**由此改进的学术判断**：1780的证明在形式上可按“H0同质且共同力曲线→H1真实成对同幅反向力→H2质心守恒→H3反质量比分速→H4等量运动量”成立。然而由“两个点同质”到“相同力曲线及对称实际受力”并非纯同一律：它需要额外的**力函数同一性、物理关系反转不改变幅度、跨对象度量公度性**。Horváth有相当强的当时物质理论前提，但本轮未取得其n.145所述独立依据；**不能从教材作者承认推导前提就推断已证形式循环，亦不能认定跨材料Q已被无需假设地先天证明**。
+
+研究状态补记：METAPHYSICA_1772_N145_NOT_READ / BOSKOVIC_CONTEXT_SECONDARY_CONFERENCE_ABSTRACT_ONLY / NO_FACSIMILE_VISUAL / STRONG_PREMISE_IDENTIFIED / NO_FORMAL_CIRCLE_VERDICT / FIRST_STAGE_BLIND_QUARANTINE.
