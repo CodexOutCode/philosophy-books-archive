@@ -264,3 +264,14 @@ R02-W优先查有独立校勘注释的OCT/Diès希腊版对应两处；如果拿
 
 ## R06-Q｜新古典作者伊本·鲁世德因果完备性（2026-11-09）
 续接R06-P；直接读《تهافت التهافت》古阿文网页p289–292，明确p290“قلت”前为安萨里引语，后才是伊本·鲁世德独立作者声部。他坚持现实因果作用，却说明作用是否独立足够或需外因**非自明需研究**；作用必然还是通常需查；知原因是完整知识标准，不是已发现所有原因的断言。新增S412+R06Q-C01各一，R06 **36→37张全provisional/0verified**，总来源**411→412**；仍不能解决旧法官p110同类效果/数目同一个效果。交付：[论证](02-annotations/R06-q-ibn-rushd-causal-knowledge-and-completeness.md)、[矩阵](03-comparisons/R06Q-IBN-RUSHD-CAUSE-SUFFICIENCY-KNOWLEDGE-MATRIX.md)、[JSON](02-annotations/R06Q-ibn-rushd-epistemic-causation-claims.json)、[读文账](05-audit/R06Q-ACCESS-LOG.md)；TODO与来源登记已更新。未做古阿文手稿/实体印本、Russell1945/1946原版印页、独立学术终审。原PR#41继续Draft、不Ready不合并、不运行或触发Actions/CI。R06-R优先独立古典作者关于结果同类型/同token的原文；无真新材料就不扩卡。
+
+
+## R06-R｜多因共作与同一个体结果的因果路径（2026-11-09）
+
+在同一[Draft PR#41](https://github.com/Urizums/edit-Philosophy-book-adaptation/pull/41)承接R06-Q，**直接实读**亚里士多德《物理学》II.3希腊文195a3–8/195b7–9/195b20–29，以及阿奎那《神学大全》I q105 a5 arg2、正文、ad2拉丁文。不同于旧安萨里火棉花、盲者看不见阳光等例：**这次获得了两位独立经典作者真正讨论同一对象/同一行动能有多因的原文**。
+
+三道互不等价的问题：①同一铜像有**不同类型**的原因（材料/技艺，Aristotle）②同一现实动作可由**第一与第二层级**作用者共同归属（Aquinas `una et eadem actio`，但作者排斥两个同阶者）③更换实际生成路径后能否仍称**数目同一个结果**（Qadi《المغني》IX p110仍未被前两者直接解答）。Aquinas arg2中`unus numero motus`是**反对者声部**，切勿颠倒；Qadi p110师Abu Hashim两个方案和法官偏好第二也不可颠倒。
+
+新S413/414，R06R-C01唯一新卡，R06 37→**38 provisional/0verified**，全source_cards 412→**414**。交付：[研究正文](02-annotations/R06-r-aristotle-aquinas-numerical-causal-identity.md)｜[矩阵](03-comparisons/R06R-MULTICAUSE-TOKEN-IDENTITY-MATRIX.md)｜[机器卡](02-annotations/R06R-multilevel-token-causation-claims.json)｜[访问](05-audit/R06R-ACCESS-LOG.md)。原Russell1945/46纸本印页、希腊/拉丁古稿校勘、Qadi纸本和独立终审未做。**保持Draft、不Ready、不合并、绝不创建/启用/触发/运行GitHub Actions/CI**；不改其他书籍目录。
+
+**下一R06-S：**严格检验`同层级两个独立充分原因能否共同生产一个数目同一事件`与`可能替代路径保留个体身份`。必须取得有可读范围、可分辨作者与反对者的另一位原典作者，不能以现代概念术语倒灌，也不能把亚里士多德/阿奎那的多因共作偷当已证明路径替换。若无新原文就停止同题计数，转其他研究主线。
