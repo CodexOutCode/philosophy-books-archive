@@ -1,0 +1,29 @@
+{
+  "batch": "R06-R",
+  "schema_version": "0.1",
+  "status": "provisional_not_independently_reviewed",
+  "previous_r06_claims": 37,
+  "added_r06_claims": 1,
+  "total_r06_claims": 38,
+  "claims": [
+    {
+      "id": "R06R-C01",
+      "focus": "Numerically identical effect versus same-kind effect: multicausal explanation, hierarchical co-agency, and alternative causal-history identity are three distinct claims.",
+      "russell_locator": "S76 third-party Russell A History of Western Philosophy Book II Part II Ch X web transcription as contextual horizon; neither the Aristotle II.3, Aquinas I105.5 nor Qadi p110 locators asserted to be quoted by Russell.",
+      "primary_locator": "New S413 Aristotle Physics II.3 Greek 195a3–8 many non-accidental causes of same statue (bronze/material vs statuary craft/source), 195b7–9 this-statue/general-statue and 195b20–29 particular/particular; new S414 Aquinas Summa Theologiae I q105 a5 arg2 (opponent's unus numero motus), corpus and ad2 (author una et eadem actio from first and second but not same-order agents); old S410 Qadi Abd al-Jabbar al-Mughni vol IX p110 mithl/bia'ynihi and his preference for second of Abu Hashim's presented positions.",
+      "strongest_reading": "Aristotle rejects single-explanatory-cause picture and demands particular explanatory granularity. Aquinas explicitly allows a single numerically identical action from different causal levels, while rejecting coequal simultaneous makers and the view creatures do not actually operate. Thus a blanket thesis that numeric-token effect cannot have multiple causal attributions is too strong. Yet Qadi p110 primarily challenges counterfactual substitution of mediator by direct divine production, which is different from simultaneous hierarchical co-production.",
+      "critical_pressure": "Aquinas' first/second-order co-agency does not prove that the same individual effect could occur in an alternative causal history; Aristotle's multiple kinds of cause are not multiple coequal productive agents. Qadi's individual-token identity may beg the question if individuation simply incorporates its actual causal genealogy; but the counterfactual identity objection remains live without independently specified persistence conditions. No ancient text supplies an experimentally terminating complete-cause test.",
+      "positive_appraisal": "Independently read Greek and Latin classical argument sources, discriminates opponent's objection from Aquinas' reply, opens a genuinely stronger argument without repeating Ghazali fire-cotton example, and avoids attributing direct textual error to Russell without a Russell first-edition passage.",
+      "revision_trigger": "Get manuscript/critical Greek textual apparatus for Aristotle Phys II.3, Aquinas primary Latin manuscript variant or reliable print scan, and a genuinely independent original-source argument about two same-order sufficient producers or alternative-path token identity; test an identity rule that does not encode actual causal route as definition.",
+      "source_ids": [
+        "S76",
+        "S410",
+        "S412",
+        "S413",
+        "S414"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    }
+  ]
+}
