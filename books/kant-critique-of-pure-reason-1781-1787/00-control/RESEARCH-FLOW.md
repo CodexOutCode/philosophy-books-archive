@@ -1,6 +1,6 @@
-# RESEARCH-FLOW｜《纯粹理性批判》原典研究执行流程 v1.3（v1.0核心规则兼容）
+# RESEARCH-FLOW｜《纯粹理性批判》原典研究执行流程 v1.4（v1.0核心规则兼容）
 
-**状态：** ACTIVE / OPERATIONAL SOP / v1.3 POSSIBILITY_VS_REALITY / GDMN PHYSICAL-LAW BRIDGE  
+**状态：** ACTIVE / OPERATIONAL SOP / v1.4 EXPERIMENTAL_IDENTIFIABILITY / GDMN PHYSICAL-LAW BRIDGE  
 **建立：** 2026-11-04  
 **适用范围：** 本工作台所有A/B原典阅读、项目自译、论证重构、竞争解释、独立审读、原印页图核验、交付与断点续连。  
 **权威关系：** 本文件规定“每轮如何执行”；CHARTER规定研究原则和边界；PILOT-PLAN规定特定试验批次；TODO是唯一任务状态表；HANDOFF负责跨会话接续；ACCEPTANCE-LOG记录验收事实。发生冲突时，先保留原始记录，再由最新明确的版本/任务决策修订，不能静默覆盖历史结论。
@@ -404,3 +404,33 @@ AA学院版数字文本与1783/1786首印页不同；1790或19世纪印本转录
 下轮深轴选择AA IV525–531的材料压缩、弹性与流动的经验解释边界，广轴可选1755Kant与Hales/Boerhaave的实验传统或Hegel自然哲学的进一步具体回应；有原典才能扩，**不可每轮只增一段流程制度代替研究**。Issue #73阶段一独立盲审原许可和禁读作者材料完全保持，PR #66继续Draft，不运行或触发Actions/CI。
 
 **状态标识**：FLOW_V1_3_MODAL_NEGATION_VS_EMPIRICAL_ASSERTION / BEST_OPPONENT_TARGET_MATCHING / MATERIALS_CONSTITUTIVE_BRIDGE / V1_2_GDMN_RETAINED / NO_NEW_APPROVAL / NO_K127 / NO_ACTIONS_CI.
+
+---
+
+## 18. v1.4｜未刊原稿的传播身份与材料实验的模型判别力（2026-11-10）
+
+延续v1.1“深研究+广视野”、v1.2 G–D–M–N、v1.3“可思不等于经验证实”，**不增加审批或表单**。研究1755《论火》和1786动力学后，新增两条今后可重复使用的实质方法。
+
+### 18.1 写作、发表、接受三种时间不可混同
+
+写作/提交年、首次出版年、可查证的学术传播年是**不同事实**。例如Kant《论火》1755年提交大学作为学位材料，**1839年才首次出版**；可用作康德个人思想的早期证据，不得称其1755年已公开流通并影响Horváth、Bošković或其他思想家。需要实际文献引用、往来书信或手稿可接触证明才可以断言影响；从类似议题不能推断传播。
+
+与之相对，《论火》拉丁原文直接明引de La Hire1705弹簧实验、Amontons测热、Hales《植物静力学》、Boerhaave转述Fahrenheit沸腾点随气压变化等，是**科学材料输入康德**的真实文本证据；不可把“康德转述Hales”写成“已独立读完Hales原版实验报告”。
+
+### 18.2 同一观察可符合多个模型，优先寻找真正的可区分预测
+
+每轮研究一个历史实验现象时，只问三个有用问题（可自然写进正文，不要新建表格）：
+
+- **观察O**是什么？例如细砂堆形成斜坡、水压传向侧壁、弹簧中等变形近乎成比例、连通管同一液体终态等液面。
+- **候选模型M1/M2**各输入了哪些非几何前提？例如额外的弹性火/光以太、物质自身原初弹性、粒子接触网络、现代流体的速度依赖黏性。
+- **能区分模型的实际观察P**是什么？例如流动达到平衡的时间、长期剪切应力是否能静态保持、弹簧加载曲线的材料及尺寸依赖，或者独立的温度—压力实验。
+
+**高价值新例**：Kant1786 AA IV528–529用U形管终态液面齐平攻击“液体也有内部摩擦”。在现代诊断中，带正黏度的牛顿液体仍可渐近恢复同一液面：黏性控制**过程时间**，静态屈服阈值则可能阻止运动。不要将这一现代测试冒充Kant本人的方程，也不因康德的理想化而忽略其区分凝聚与滑移的进步。
+
+### 18.3 研究理论变迁时，问“换了哪一层”，而非判决简单全部保留/推翻
+
+1755的弹性微粒夹层/火光以太理论在1786没有被彻底抹去：AA IV530仍允许热物质作为空气**派生弹性**的机制，却从**所有物质原初弹性**这个更一般层级把它分离出来。将跨期变化区分为基本条件、特定经验机制、操作量度及可检验性；在肯定思想史进展时也不把旧的媒介假说当作已证实。
+
+**本轮非盲深广原典研究路径（另一个分支，不在PR #66树内）：** research/issue73-nonblind-source-audit-20261105 下的02-research/kant-1755-de-igne-1786-fluidity-elasticity-empirical-program-20261110.md。此处提及不能使它成为Issue #73第一阶段可读材料。下一步优先Hales1727真实实验报告及康德转述数据，或同等级的Amontons/de La Hire一手报告；无法得到时换成材料/化学研究岛，而不回头再写同义第三律反例。PR #66继续Draft，不开K127，禁止Actions/CI。
+
+**状态**：FLOW_V1_4_COMPOSITION_PUBLICATION_RECEPTION / EXPERIMENTAL_DISCRIMINATION / DYNAMIC_VISCOSITY_VS_STATIC_YIELD / THEORY_LAYER_SHIFT / NO_EXTRA_APPROVAL / ISSUE73_BLIND_SEPARATE / NO_ACTIONS_CI。
