@@ -1,6 +1,6 @@
-# RESEARCH-FLOW｜《纯粹理性批判》原典研究执行流程 v1.4（v1.0核心规则兼容）
+# RESEARCH-FLOW｜《纯粹理性批判》原典研究执行流程 v1.5（v1.0核心规则兼容）
 
-**状态：** ACTIVE / OPERATIONAL SOP / v1.4 EXPERIMENTAL_IDENTIFIABILITY / GDMN PHYSICAL-LAW BRIDGE  
+**状态：** ACTIVE / OPERATIONAL SOP / v1.5 HISTORICAL_MEASUREMENT_INFERENCE / EXPERIMENTAL_IDENTIFIABILITY / GDMN PHYSICAL-LAW BRIDGE  
 **建立：** 2026-11-04  
 **适用范围：** 本工作台所有A/B原典阅读、项目自译、论证重构、竞争解释、独立审读、原印页图核验、交付与断点续连。  
 **权威关系：** 本文件规定“每轮如何执行”；CHARTER规定研究原则和边界；PILOT-PLAN规定特定试验批次；TODO是唯一任务状态表；HANDOFF负责跨会话接续；ACCEPTANCE-LOG记录验收事实。发生冲突时，先保留原始记录，再由最新明确的版本/任务决策修订，不能静默覆盖历史结论。
@@ -434,3 +434,23 @@ AA学院版数字文本与1783/1786首印页不同；1790或19世纪印本转录
 **本轮非盲深广原典研究路径（另一个分支，不在PR #66树内）：** research/issue73-nonblind-source-audit-20261105 下的02-research/kant-1755-de-igne-1786-fluidity-elasticity-empirical-program-20261110.md。此处提及不能使它成为Issue #73第一阶段可读材料。下一步优先Hales1727真实实验报告及康德转述数据，或同等级的Amontons/de La Hire一手报告；无法得到时换成材料/化学研究岛，而不回头再写同义第三律反例。PR #66继续Draft，不开K127，禁止Actions/CI。
 
 **状态**：FLOW_V1_4_COMPOSITION_PUBLICATION_RECEPTION / EXPERIMENTAL_DISCRIMINATION / DYNAMIC_VISCOSITY_VS_STATIC_YIELD / THEORY_LAYER_SHIFT / NO_EXTRA_APPROVAL / ISSUE73_BLIND_SEPARATE / NO_ACTIONS_CI。
+
+---
+
+## 19. v1.5｜原始读数→量值换算→物质解释：历史实验的三层论证（2026-11-10）
+
+继续v1.1深广双轴与五岛、v1.2 G-D-M-N、v1.3可能与实在、v1.4模型判别；此节只增加一个有实证价值的研究**思考习惯**，不设新增审批、Excel审计表或K编号。
+
+**本轮实证案例**：已取得1727年Hales《Vegetable Staticks》初版第六章完整OCR，**实际目视原印p157、p160、p165**；对其p167–179、188–189实验具体数值仅做OCR读与数学复核，不冒充图像验证。Hales用水位/预知重量的水换算气体体积，以所假定空气密度再换算“气体质量”；Kant1755《De igne》AA I381引用鹿角、橡木、酒石、硝石、人体结石五个分数。其中橡木的1/3须以**干重91 grains**为分母，不能不加说明用鲜木135 grains；硝石90立方英寸/原料半立方英寸**应为180倍**，OCR显示130时需用邻页224:180交叉核查，并保留目标页图尚待目视状态。
+
+**三层研究写法（直接写在研究正文，不要新表格）**：
+
+1. **R｜仪器读数与实验操作**：实际记录什么？如倒置接收器水位差、冷却后气体体积、样品加热前后质量。写清操作情境、对照与干扰。Hales曾空蒸馏器对照，并识别烟气重新吸收气体。
+2. **C｜计量转换与假定**：用了什么密度、单位、基准质量、分母、温压/溶解条件？计算可数学成立，却可能以材料种类相同等物理假设为输入；数字吻合不能消去这些输入。
+3. **I｜实体/机制解释**：是否声称气体先已固定在固体里、蒸气与空气同物、热的以太提供全部弹性？区分**数据支持**、**有独立对照的机制猜想**和**未得到唯一识别的本体解释**。
+
+**FLOW视野扩展的新方向**：当已经找到实验先例，不重复“谁引过谁”，而研究**什么新的测量使后来的科学家区分不同物质**。下一步可找Black1756 *Magnesia Alba* 或Priestley1774 *Experiments and Observations on Different Kinds of Air* 的原实验，比较Hales“不同样本产生多少弹性空气”与后来的“这些气态产物究竟是不是同一种气体”。这同时把1755康德的解释与1786 AA IV525–535真实材料差异之分工连接，而不再围绕Issue #73第三律循环反复审计。
+
+**跨分支位置**：Hales原典专题存research/issue73-nonblind-source-audit-20261105的02-research/kant-deigne-hales1727-gas-measurement-and-inferential-bridge-20261110.md。此FLOW位于PR #66作者分支；两分支没有合并，新研究**不属于独立盲审人第一阶段允许资料**。保留K127暂停、PR #66 Draft与禁Actions/CI。
+
+状态：FLOW_V1_5_INSTRUMENT_CONVERSION_INTERPRETATION / SAMPLE_DENOMINATOR_DISCIPLINE / SOURCE_VISUAL_SCOPE_PRECISE / V1_4_HORIZON_RETAINED / NONBLIND_ISOLATION / NO_K127 / NO_ACTIONS_CI。
