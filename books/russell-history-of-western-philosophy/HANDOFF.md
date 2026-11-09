@@ -260,3 +260,7 @@ R02-W优先查有独立校勘注释的OCT/Diès希腊版对应两处；如果拿
 排除Ritter访问假阳性：Scribd标题写`Platos Gesetze Kommentar`，真实扉页`Darstellung des Inhalts`是第一册，非所需第二册Kommentar p404。未读Ritter本人改读理由；XII948b 2/3仍待希腊校记。原PR#41保持Draft、不合并、不做Actions/CI；Russell1945/46实体首印/古稿/项目外部审稿缺。
 
 下一R02-Z按机器门槛挑可核对的Russell印本或Greek单一文本争议，若无法访问给其他Agent明确的外审输入和受理标准，而不是重跑同一失败馆藏链接。
+
+
+## R06-Q｜新古典作者伊本·鲁世德因果完备性（2026-11-09）
+续接R06-P；直接读《تهافت التهافت》古阿文网页p289–292，明确p290“قلت”前为安萨里引语，后才是伊本·鲁世德独立作者声部。他坚持现实因果作用，却说明作用是否独立足够或需外因**非自明需研究**；作用必然还是通常需查；知原因是完整知识标准，不是已发现所有原因的断言。新增S412+R06Q-C01各一，R06 **36→37张全provisional/0verified**，总来源**411→412**；仍不能解决旧法官p110同类效果/数目同一个效果。交付：[论证](02-annotations/R06-q-ibn-rushd-causal-knowledge-and-completeness.md)、[矩阵](03-comparisons/R06Q-IBN-RUSHD-CAUSE-SUFFICIENCY-KNOWLEDGE-MATRIX.md)、[JSON](02-annotations/R06Q-ibn-rushd-epistemic-causation-claims.json)、[读文账](05-audit/R06Q-ACCESS-LOG.md)；TODO与来源登记已更新。未做古阿文手稿/实体印本、Russell1945/1946原版印页、独立学术终审。原PR#41继续Draft、不Ready不合并、不运行或触发Actions/CI。R06-R优先独立古典作者关于结果同类型/同token的原文；无真新材料就不扩卡。

@@ -1,0 +1,28 @@
+{
+  "batch": "R06-Q",
+  "schema_version": "0.1",
+  "status": "provisional_not_independently_reviewed",
+  "previous_r06_claims": 36,
+  "added_r06_claims": 1,
+  "total_r06_claims": 37,
+  "claims": [
+    {
+      "id": "R06Q-C01",
+      "focus": "Ibn Rushd on real causal action versus independently sufficient causes, and the difference between a standard of fully knowing effects and proof that all explanatory conditions are already known.",
+      "russell_locator": "S76 Russell History of Western Philosophy Book II Part II Chapter X, scoped third-party online transcription only; not a direct Russell reference to this precise Ibn Rushd Arabic passage.",
+      "primary_locator": "New S412 Ibn Rushd Tahafut al-Tahafut ch17 modern Dar al-Fikr Arabic digitization p290 author response from 'qult' after Ghazali quotation, p291 intrinsic powers versus necessity/usually acting, p292 complete knowledge requires grasping causes and humans may confuse probable with necessary. Old S410 Qadi al-Mughni v9 pp109/135–136 and p110 token/type unresolved; old S394 Ghazali Tahafut XVII.",
+      "strongest_reading": "Ibn Rushd's direct reply simultaneously maintains sensible efficient action and concedes whether such action is independently sufficient or depends on an outside cause is not self-evident but requires investigation. Whether action is necessary or usually follows also remains to be investigated. Full knowledge requiring causes describes an epistemic standard, not present possession of all conditions.",
+      "critical_pressure": "Defense of causal action does not identify the unique complete producer in a particular case. Nature/essence arguments are contestable, and pp290–292 give no non-circular proof that the entire condition and inhibitor set has been enumerated. Ghazali's unobserved cause remains a possible alternative rather than established hidden reality; token identity question is untouched.",
+      "positive_appraisal": "Genuinely distinct additional classical author's primary original argument on explanatory sufficiency, causation and epistemic limits, not a third run of the same cotton example; correct speaker attribution at quoted Ghazali to author transition.",
+      "revision_trigger": "Independent legal critical print witness/edition, Russell 1945/1946 printed page check, and scholarly assessment; for R06-R locate original author's primary numeric-token versus same-kind result argument and explicit counterargument.",
+      "source_ids": [
+        "S76",
+        "S394",
+        "S410",
+        "S412"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    }
+  ]
+}

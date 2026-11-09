@@ -3763,6 +3763,21 @@
       "read_scope": "2026-11-09 R06-M read Hassan Ansari and Jan Thiele 'A Twelfth-Century Controversy on Mankdim’s Ta'liq Sharh al-Usul al-khamsa...', Shii Studies Review 8 (2024), pp260–288, publisher PDF text opening pp260–262 and relevant bibliography pp287–288, web PDF screenshot index1 was attempted and returned DisabledError so NO VISUAL PAGE CHECK. Opening printed pp261–262 summarizes Daniel Gimaret1979 correction: widely circulated 1965 Abd al-Karim Uthman ed issued as Qadi Abd al-Jabbar Sharh al-Usul al-khamsa is actually Mankdim Sheshdiw (d ca1034) recension/lecture commentary of Qadi Abd al-Jabbar (d1025) own lost Sharh, ultimately on his five principles; bibliography identifies Mankdim Sharh ed Uthman Cairo 1965. Article notes source chain via students and later commentary, and does not claim all Mankdim paraphrase lines are literally Qadi's words. Cross independently Wilferd Madelung Iranica1982 updated2018 and Fatih Han Brill modern research text but no new source cards for same single provenance fact.",
       "supports": "Critical authorship/provenance correction essential to R06-M, and methodological difference between lost original sharh, student lecture transcription and independent Qadi al-Mughni volume9, not just publisher metadata.",
       "does_not_support": "Specific medieval manuscript for S409 p286 direct physical view, proof Qadi original Sharh wording at arrow passage, screenshot visually verified, all 2024 article pages read."
+    },
+    {
+      "id": "S412",
+      "type": "Ibn_Rushd_Tahafut_al_Tahafut_ch17_primary_Arabic_online_Dar_al_Fikr",
+      "url": "https://ablibrary.net/book_content/b/8193/290",
+      "additional_urls": [
+        "https://ablibrary.net/book_content/b/8193/289",
+        "https://ablibrary.net/book_content/b/8193/291",
+        "https://ablibrary.net/book_content/b/8193/292",
+        "https://usul.ai/ar/t/tahafud-tahafud/494"
+      ],
+      "access": "DIRECT_ARABIC_ORIGINAL_AUTHOR_ONLINE_EDITED_TRANSCRIPTION_NOT_PRINT_SCAN",
+      "read_scope": "2026-11-09 R06-Q direct opened and read Ibn Rushd Tahafut al-Tahafut ch17 pp289–292, Dar al-Fikr Beirut 352-page online book. p289 to p290 before 'qult' is 'qala Abu Hamid' Ghazali quoted, NOT Ibn Rushd himself. p290 from 'qult': real efficient causes in sensible things do not imply self-sufficiency, whether they rely on an external completing cause is not self-evident and needs lengthy investigation. p291: specific natures and actions, but whether action is necessary or mostly/usually occurs or both is worthy of inquiry, and inhibiting relations may intervene. p292: complete knowledge of effects requires understanding causes; nevertheless human judgments may mistake merely probable matters for necessary ones; some causes depend on an external agent. Usul.ai fragment is same ancient work in different web pagination, not second independent manuscript. No historical manuscript, modern physical print photo, or critical editor variant apparatus examined.",
+      "supports": "Independent medieval primary philosophical argument that ontic natural action, actual causal sufficiency, modal necessity/frequency, and epistemic completeness are distinct; original text author/opponent quotation attribution.",
+      "does_not_support": "Proof all relevant enabling factors or blockers are identified; numeric individual-token vs same-kind effect resolved; full Russell 1945/1946 printed evidence or independent academic review."
     }
   ]
 }

@@ -740,3 +740,8 @@ R06新R06M-C01/C02两张**不同**问题卡、旧R06L-C02及R06K-C02定向有内
 - **S394** [《تهافت الفلاسفة》XVII Wikisource作者原阿文](https://ar.wikisource.org/wiki/تهافت_الفلاسفة_(الغزالي)) 旧已读，本轮**新直接阅Tehran Shams Tabrizi版数字印[p225](https://ablibrary.net/book_content/b/8257/225?lang=ar)–[234](https://ablibrary.net/book_content/b/8257/234?lang=ar)**，实证p227–228盲人首次睁眼见色→日落暴露未观察的阳光，哲学家`واهب الصور`是作者借对手理论做`未见的更深产生者`反问；p229第一`مسلك`神可以不造燃烧；p230书变少年的设问属于反方，p231神创造稳定经验知识是Ghazali回答；p232第二`مسلك`火/身体条件改变，不能直接推翻条件始终完全同一时的规律。**Tehran现代数字p226整段编者长脚注明确引Hume/Malebranche/Berkeley，p230–231又有解说注**，不能把18世纪作者名归到11世纪Ghazali，数字转排不是实体校勘版图片，两本转录不算独立古抄本。
 - **核心原创辨析**：条件预测的成功、真实因果产生、唯一产生者识别、可另样的反事实与神意是否算全部先件，是五个不同问题。新唯一卡R06P-C01，旧O-C01/M-C02/G-C01/B-C01/B-C02回写；R06**35→36张provisional/0verified**，R05仍25。Qadi卒于Ghazali之前，未证明历史直接对话，不宣称Russell1945实体页或古阿文手稿核完。
 [R06-P正文](../02-annotations/R06-p-qadi-ghazali-causal-identification-and-hidden-causes.md)｜[矩阵](../03-comparisons/R06P-CAUSE-IDENTIFICATION-HIDDEN-CONDITIONS-MATRIX.md)｜[访问](../05-audit/R06P-ACCESS-LOG.md)。PR Draft/禁CI。
+
+
+## R06-Q（2026-11-09）｜S412伊本·鲁世德真正原文：原因与完备条件区别
+新S412：《تهافت التهافت》第十七问题作者阿文真实[读p290](https://ablibrary.net/book_content/b/8193/290)、[p291](https://ablibrary.net/book_content/b/8193/291)、[p292](https://ablibrary.net/book_content/b/8193/292)，且[核p289](https://ablibrary.net/book_content/b/8193/289)对手“قال أبو حامد”与作者“قلت”划界。真实可感原因存在不等于自己充分；是否需外因/何时必然或通常生效仍需研究；完备知识必须把握原因不等于已穷尽所有条件。阿文网络转排见证非初印纸页或古稿，Usul.ai同书片段不算新独立古稿。新增S412一个、R06Q-C01一张：R06 36→37全部provisional/0verified，来源411→412。仍未做Russell1945/46实页、版本校勘、独立学术审核，不合并、不触发CI。
+[正文](../02-annotations/R06-q-ibn-rushd-causal-knowledge-and-completeness.md)｜[矩阵](../03-comparisons/R06Q-IBN-RUSHD-CAUSE-SUFFICIENCY-KNOWLEDGE-MATRIX.md)｜[实读账](../05-audit/R06Q-ACCESS-LOG.md)。
