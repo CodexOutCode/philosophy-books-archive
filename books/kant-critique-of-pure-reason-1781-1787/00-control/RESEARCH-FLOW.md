@@ -1,6 +1,6 @@
-# RESEARCH-FLOW｜《纯粹理性批判》原典研究执行流程 v1.5（v1.0核心规则兼容）
+# RESEARCH-FLOW｜《纯粹理性批判》原典研究执行流程 v1.6（v1.0核心规则兼容）
 
-**状态：** ACTIVE / OPERATIONAL SOP / v1.5 HISTORICAL_MEASUREMENT_INFERENCE / EXPERIMENTAL_IDENTIFIABILITY / GDMN PHYSICAL-LAW BRIDGE  
+**状态：** ACTIVE / OPERATIONAL SOP / v1.6 REVERSIBLE_INTERVENTION / HISTORICAL_MEASUREMENT_INFERENCE / EXPERIMENTAL_IDENTIFIABILITY / GDMN PHYSICAL-LAW BRIDGE  
 **建立：** 2026-11-04  
 **适用范围：** 本工作台所有A/B原典阅读、项目自译、论证重构、竞争解释、独立审读、原印页图核验、交付与断点续连。  
 **权威关系：** 本文件规定“每轮如何执行”；CHARTER规定研究原则和边界；PILOT-PLAN规定特定试验批次；TODO是唯一任务状态表；HANDOFF负责跨会话接续；ACCEPTANCE-LOG记录验收事实。发生冲突时，先保留原始记录，再由最新明确的版本/任务决策修订，不能静默覆盖历史结论。
@@ -454,3 +454,31 @@ AA学院版数字文本与1783/1786首印页不同；1790或19世纪印本转录
 **跨分支位置**：Hales原典专题存research/issue73-nonblind-source-audit-20261105的02-research/kant-deigne-hales1727-gas-measurement-and-inferential-bridge-20261110.md。此FLOW位于PR #66作者分支；两分支没有合并，新研究**不属于独立盲审人第一阶段允许资料**。保留K127暂停、PR #66 Draft与禁Actions/CI。
 
 状态：FLOW_V1_5_INSTRUMENT_CONVERSION_INTERPRETATION / SAMPLE_DENOMINATOR_DISCIPLINE / SOURCE_VISUAL_SCOPE_PRECISE / V1_4_HORIZON_RETAINED / NONBLIND_ISOLATION / NO_K127 / NO_ACTIONS_CI。
+
+---
+
+## 20. v1.6｜可逆干预与化学身份：让经验理论承担真正可能失败的预测（2026-11-10）
+
+保留v1.1“深轴/广轴/五岛”，v1.2 G–D–M–N，v1.3“可能不等于真实”，v1.4“模型判别力”，v1.5仪器读数R→换算C→物质解释I。**这一轮只把原典新发现变成有用的研究技能，不增加一套审批门或任务编号。**
+
+### 20.1 由历史观察进入因果身份：不止问“有多少”，而要问“失去后又怎样”
+
+Hales1727的气体排水与估重非常扎实，却未穷尽“不同材料出来的是不是同一气体”的辨别。Black1756论文真正的实质增量是将**某种可转移成分→材料失重与苛性/溶解/冒泡变化→经另一成分供给后部分恢复重量与原性状**串成可反驳的预测，并通过石灰水、酸中和、气泵对照检查其他解释。
+
+读一个有实验意义的历史理论时，**自然写在研究正文中**这五个问题即可，不需创建另一个审计表：①理论如果错误，什么可观察变化不会发生；②原始干预了什么；③能否逆向恢复被改变的物质性质；④实验残差与替代解释是什么；⑤哪些观察指向某种**特异**反应能力，哪些只说明普遍的体积/重量变化。
+
+### 20.2 证据强度也分层，不要求历史实验满足现代仪器才算有意义
+
+以Black1756为例，白镁120→52→110 grains、白垩120→68→118 grains 都**不是完美闭环**，且原始样本的水合/杂质、不同酸浓度、回收损失等未完全掌控。实验的力量在于**重量变化与反应性质恢复的共同模式**，并非已纯化与直接称量了游离CO₂。Black同时把“固定空气”与普通弹性空气按石灰/酸/碱的选择性反应区分，其化学身份判据比Hales仅估算空气总量更细，却不等于1756已经使用现代分子组成理论。
+
+从证据推到本体时，记住**行为上的可操作身份判别 ≠ 完备微观组成说明**；不要因为后者尚未做到就否定前者的科学价值。
+
+### 20.3 向康德自然哲学继续扩展，不要把化学史写成旁支人物目录
+
+从Kant1755《论火》空气/细蒸气猜想，到Black1756的选择亲和/恢复原性状，再到Kant1786 AA IV530**机械作用与化学作用相区分**、AA IV534**具体亲和须实验**，形成一条更完整的研究问题：**一般物质动力条件能提供哪些解释空间，而特定材料化学反应需额外哪些实验事实？**
+
+**重要思想史日期**：Kant《论火》1755年4月提交、1839首刊；Black论文1755年6月宣读、1756首刊。所以不能把后者当成康德1755手稿的已刊来源，亦不在缺少直接传播证据时宣布Black影响康德1786。
+
+**有界下轮深轴**：Priestley1774真正区分多个“空气”种类的实验（尤其气体对燃烧、生命及植物的不同作用），或Black本人[Pg43–46]与Geoffroy亲和力表如何解决二组相互竞争的反应；不为比较而扩展全部18世纪化学年表。广轴继续Kant AA IV530/534的哲学结构及实验分类。两个分支不合并；非盲研究在research/issue73-nonblind-source-audit-20261105，**不能向Issue #73未冻结的独立首审提供**。不启动K127，PR #66仍Draft，绝不创建/启用/运行/触发Actions/CI。
+
+状态：FLOW_V1_6_REVERSIBLE_INTERVENTION / CHEMICAL_SPECIFICITY_OVER_RAW_GAS_QUANTITY / RESIDUAL_NOT_PERFECT_RECOVERY / OPERATIONAL_IDENTITY_NOT_MOLECULAR_IDENTITY / V1_5_MEASUREMENT_RETAINED / NO_EXTRA_APPROVAL / BLIND_SEPARATE / NO_ACTIONS_CI。
