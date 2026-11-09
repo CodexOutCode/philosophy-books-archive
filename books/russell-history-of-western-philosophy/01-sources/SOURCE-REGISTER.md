@@ -789,3 +789,13 @@ R06新R06M-C01/C02两张**不同**问题卡、旧R06L-C02及R06K-C02定向有内
 - **S425、S426 不同现代学界摘要**：[Giletti2021期刊摘要](https://poj.peeters-leuven.be/content.php?id=3289285&journal_code=RTPM&url=article)要求重新界定“double truth”并重审部分拉丁作者；[Bianchi2017院校摘要](https://air.unimi.it/handle/2434/525370)强调它的谴责标签与历史构造；**两篇都没有读完整正文**，所以只是新研究方向，不定“史实真伪”的最后结论。
 - **旧S419与旧S205**复用：Russell Ch XIV Occam政治→逻辑有明确转场；[Berlin1947官方校排书评](https://berlin.wolf.ox.ac.uk/published_works/singles/ReviewofRussell.pdf) 的学术表达与历史背景脱节批评，PDF第2页已web screenshot目视，和旧S101是同一个评论作者，不增加独立见证计数。
 - **四张真正不同的候选卡**：R06V-C01哲学争点与制度触发、C02双重真理标签、C03 1879制度性倡议与逐条命题/实际课程分层、C04 Aquinas/Occam两章因果桥强度与Berlin解释。R06 **44→48张 provisional/0verified**；source_cards **421→426**，未改变旧卡验证等级。新[正文](../02-annotations/R06-v-aquinas-occam-historical-philosophical-bridges.md)、[矩阵](../03-comparisons/R06V-HISTORY-INSTITUTION-ARGUMENT-BRIDGE-MATRIX.md)、[阅读范围](../05-audit/R06V-SOURCE-SCOPE.md)。保持Draft PR#41，禁CI。
+
+## R06-W（2026-11-10）｜1277文书、当事人澄清与洛克的写作/发表分离
+
+- **S427 Tempier1277拉丁文书实读**：[Bibliotheca Augustana](https://www.tha.de/~harsch/Chronologia/Lspost13/OpinionesDamnatae/opi_dtxt.html)谴责序言写`quasi sint due contrarie veritates`，谴责者指控一些巴黎学者把哲学与信仰写成相反真理；第XVII/XVIII条提`idem numero`及复活。**原文是主教声部、不是学者自认；网页转排非古稿批判版**。
+- **S428 Boethius *De aeternitate mundi*拉丁作者文本实读**：[Wikisource网络拉丁转排](https://la.wikisource.org/wiki/De_aeternitate_mundi_(Boethius_de_Dacia))§1、§7–13：自然原因的有效范围内“世界不新”可以推，但其**无条件绝对化**错误；信仰创世与自然学科有效论证并不必然矛盾。§12复生“同一个体/同一种类”还连接此前R06因果身份专题。网站明确标`editio incognita`，不得冒充历史校勘。
+- **S429 独立现代背景**：[SEP 1277谴责](https://plato.stanford.edu/entries/condemnation/) §1/§3分析219条出处及传播者/作者身份不确定；论题被辩论不等于传播者必亲自赞同。
+- **S430 Russell另一时代原章实读**：[Book III Part I Ch XIV《Locke's Political Philosophy》](https://erenow.org/common/a-history-of-western-philosophy/60.php) 开头将两篇著作写于1689/90革命之后，而后世史学将主体写作放至更早；**Russell关于财产权、个体同意/多数税收的论证值得保留**，不以一个年代错误否定整章。
+- **S431 Locke *Second Treatise* §149/150/211–221原作者英语实读**：[Gutenberg全文](https://www.gutenberg.org/files/7370/7370-h/7370-h)对立法信托、政府解体、人民保留权利的前提设置；网络书版含后世重印/编辑元数据，非1689初刊纸本。
+- **S432 Mark Goldie2026 Oxford章**：[出版商摘要](https://academic.oup.com/book/63006/chapter-abstract/565845810)强调Laslett早期成文证据与1689出版政治动机须**同时**研究；**只读摘要、未读全文**。保留1679/1681起笔与篇章顺序争议。
+- **本批有内容的四条卡**：R06W-C01（谴责声部 vs Boethius原语）、C02（个体数目身份历史锚）、C03（Locke写作/出版时间窗）、C04（Locke信托和Russell个人同意/多数决批判）。R06 **48→52 provisional/0verified**、全库source_cards**426→432**。 [正文](../02-annotations/R06-w-1277-condemnation-boethius-and-locke-composition-publication.md)｜[矩阵](../03-comparisons/R06W-VOICES-CAUSES-CHRONOLOGY-MATRIX.md)｜[访问](../05-audit/R06W-SOURCE-SCOPE.md)。原PR#41 Draft，不触发CI。
