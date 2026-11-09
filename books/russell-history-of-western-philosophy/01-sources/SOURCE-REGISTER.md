@@ -753,3 +753,12 @@ R06新R06M-C01/C02两张**不同**问题卡、旧R06L-C02及R06K-C02定向有内
 - **S414 — 阿奎那《神学大全》I q105 a5原拉丁**：[Corpus Thomisticum拉丁正文](https://www.corpusthomisticum.org/sth1103.html)，读arg2反方`unus numero motus`、作者正文及ad2答`una et eadem actio`可由第一/第二层级施为而不能由两个同阶行动者施为；[New Advent英译](https://www.newadvent.org/summa/1105.htm)只辅助校义。站点注明据Leonine Romae 1889整理，并非中世纪纸本手稿。**访问级别：拉丁作者文本在线直接实读，非物理原件。**
 - **跨书原创分歧**：S410法官《المغني》IX p110优先讨论“改变路径是否还是同一个具体结果”，Aquinas讨论“同一现实动作可否由分层原因共作”，Aristotle讨论“同一对象可否有多种不同性质的原因”；三者不能互相偷换，也不等于已发现全部隐藏条件。**R06 37→38张全部provisional/0verified，source_cards 412→414**，仅新增R06R-C01一张。
 - [R06-R正文](../02-annotations/R06-r-aristotle-aquinas-numerical-causal-identity.md)｜[矩阵](../03-comparisons/R06R-MULTICAUSE-TOKEN-IDENTITY-MATRIX.md)｜[阅读记录](../05-audit/R06R-ACCESS-LOG.md)；Russell1945/1946实体页、希腊/拉丁古代手稿校读、独立学术终审仍缺。PR#41保持Draft，禁Actions/CI。
+
+
+## R06-S（2026-11-10）｜同一位古典作者的独立正反辩：Suárez《Disputationes metaphysicae》XXVI.III–V
+
+- **S415 唯一新来源卡**：[DM XXVI.III §1](https://www.scholathomistica.com/works/suarez-disputationes-metaphysicae?sec=14026)分类总因/部分因、同阶/异阶、结果/行动；[DM XXVI.IV §§1–20拉丁原典](https://www.scholathomistica.com/works/suarez-disputationes-metaphysicae?sec=14148)对同阶两项完整因**同时**造成同一数目效果辨别“绝对不矛盾”与“自然作用不如此”的差别：若逻辑上的双完整因出现，须有两项不同**完整行动**终止于同一个效果；自然的同时施因通常只能是**两部分因**。转述Scotus/Ockham/Cajetan非他们原书直接实读。
+- [DM XXVI.V §§1–31拉丁原典](https://www.scholathomistica.com/works/suarez-disputationes-metaphysicae?sec=14149)：§1此灯换彼灯仍是否数目同一光的严格反事实；§9/§12拒绝从同样能力直接推同一个体效果；§26允许在限定条件下**不同原因分别有能力**生成数目同一效果，§27**清楚不承诺具体替换情景真的会生出同一个token**（`quid possit fieri`不等于`quid fiat`）；§28–31自然并行施因常成部分因。
+- 直接拉丁网络编本文字，不把网站的“附1597 facsimile/多本校记”介绍当本轮**已看印页或已核异文**。现代[SEP Suárez](https://plato.stanford.edu/entries/suarez/)只为历史学界背景，不计为另一原典见证；旧S410 Qadi IX p110同类/同token与此构成**逻辑比较，不宣称历史直接对话**。
+- 新两张真正独立论点卡 R06S-C01（**同时**多因：总因/分因、行动/效果、绝对/自然）、R06S-C02（**分离替代**多因：能力/事实/个体身份）。R06 **38→40张provisional/0verified**，全部 source_cards **414→415**，两节来自同一古典作者一书故不虚增二份独立证人。
+- [正文](../02-annotations/R06-s-suarez-two-total-causes-and-counterfactual-numeric-identity.md)｜[矩阵](../03-comparisons/R06S-SIMULTANEOUS-VS-DISJUNCT-CAUSE-MATRIX.md)｜[阅读边界](../05-audit/R06S-ACCESS-LOG.md)。本轮未得到古典纸本影页、Russell1945/46实体页、学术独审。原PR#41保持Draft不合并，绝不运行/触发Actions/CI。
