@@ -329,3 +329,15 @@ R02-W优先查有独立校勘注释的OCT/Diès希腊版对应两处；如果拿
 新增R06V-C01–04四张provisional，R06 **44→48、0 verified**，source_cards**421→426**；仅罗素分书目录原Draft PR#41，不Ready不合并，不创建/触发/运行GitHub Actions/CI。[本轮论文](02-annotations/R06-v-aquinas-occam-historical-philosophical-bridges.md)｜[矩阵](03-comparisons/R06V-HISTORY-INSTITUTION-ARGUMENT-BRIDGE-MATRIX.md)｜[四条机器卡](02-annotations/R06V-historical-causality-and-double-truth-claims.json)｜[原典阅读边界](05-audit/R06V-SOURCE-SCOPE.md)。
 
 **下一R06-W**：优先从正规馆藏实读1277巴黎谴责原文、Boethius de Dacia（如*De aeternitate mundi*）或Siger de Brabant真实拉丁作者论点，分清“自称/反方指控/现代史学标签”；同时在R05逻辑或R01/R07跨时代至少打开一条真正不同主题的证据链。没有目标原典则不扩“双真理”同义卡；OTh V/VII与Russell首印障碍照旧，不重试死链接。
+
+## R06-W｜谴责者/古典作者声音与洛克早期写作、革命后出版的跨时代区分（2026-11-10）
+
+**首要原典突破**：直接读新S427[1277巴黎Tempier谴责令拉丁文](https://www.tha.de/~harsch/Chronologia/Lspost13/OpinionesDamnatae/opi_dtxt.html)序言“`dicunt...`/ `quasi sint due contrarie veritates`”及XVII、XVIII条；他将“哲学真信仰不真”说成一些学者被指观点，但此为**主教指控**。新S428直接读Boethius de Dacia [《De aeternitate mundi》拉丁文](https://la.wikisource.org/wiki/De_aeternitate_mundi_(Boethius_de_Dacia))§1/§7–13，作者明确自然原则内的结论不能外扩为绝对宇宙论，信仰与哲学并不必然矛盾；§12复活`idem numero`与第XVII条相连，把旧R06数目同一性狭义研究接回真实制度论争。这既支持Russell“双重真理”有历史**指控来源**，又纠正“指控=所有人自称”的不可接受推理。新S429 SEP1277史学明确提醒219条所记的**作者、传播者、被援引者**不可混淆。S425/426现代两篇“双真理”学者只读摘要，不宣称全审。
+
+**非中世纪广角**：新S430真正读Russell *Locke's Political Philosophy*第III卷第一部第十四章：开头说《政府论两篇》在1688后1689–90写成，现代成书考证将主体推至约1679–83；但新S432 Mark Goldie2026 **摘要**强调不能因早写就忽视1689**主动发表**的政治后果。新S431 Locke原著*Second Treatise* §149/§150/§211–221实际读信托立法权与政府解体条件，反而显示Russell对个人同意/多数税收之间张力的**积极哲学批判**可保留，不能凭年代错误否定整个章节。
+
+**四条不同问题卡**R06W-C01/C02/C03/C04，R06 **48→52 provisional/0verified**；source_cards **426→432**。新[论文](02-annotations/R06-w-1277-condemnation-boethius-and-locke-composition-publication.md)｜[矩阵](03-comparisons/R06W-VOICES-CAUSES-CHRONOLOGY-MATRIX.md)｜[候选卡](02-annotations/R06W-double-truth-locke-historical-causes-claims.json)｜[真实阅读记录](05-audit/R06W-SOURCE-SCOPE.md)。
+
+**FLOW新增F11（不是表单或审计关口）**：[FLOW](00-control/FLOW.md)在F10之上要求关键处询问“谁在发言”“构思/修订/出版/接受哪个时期”“依自然论证还是绝对断言”；[HORIZON](00-control/HORIZON.md)记录R06原稿、R01洛克出版史、R05/R03论证限域、R07接受史四条接续路线。下轮优先有确实新作者原文的其中一条，尤其可选Locke早期版与Russell章节真实影响链；不重试无效馆藏或为同义理论加卡。
+
+**未完成**：Tempier/Boethius原历史稿校读、Goldie2026全文、Locke1689与Russell1945首印、OTh V/VII自然因果原文、独立学术终审。所有卡保持provisional，PR#41保留Draft未合并、禁运行/触发Actions/CI，所有修改仅在Russell分书内。
