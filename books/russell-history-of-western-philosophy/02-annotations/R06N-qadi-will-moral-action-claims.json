@@ -1,0 +1,29 @@
+{
+  "batch": "R06-N",
+  "schema_version": "0.1",
+  "status": "provisional_not_independently_reviewed",
+  "previous_r06_claims": 32,
+  "added_r06_claims": 1,
+  "total_r06_claims": 33,
+  "claims": [
+    {
+      "id": "R06N-C01",
+      "focus": "法官《穆格尼》卷九如何从人的意图及恶行责任证明行为归属，且拒绝动机/信念机械生成意愿或懊悔",
+      "russell_locator": "S76 Russell Book II PartII ChX web transcription general Arabic philosophical history (not Russell's quotation or treatment of this Qadi).",
+      "primary_locator": "S410 authentic Qadi Abd al-Jabbar al-Mughni v9 'al-Tawlid' digital ORIGINAL AUTHOR pp15–18 and p20, pp130–131,133–134; cross S402 Ghazali al-Iqtisad Arabic direct action/kasb; S406 Juwayni al-Irshad earlier denial of human generated effects; S401 Ibn Rushd al-Kashf natural desires and environmental causes.",
+      "strongest_reading": "Qadi v9 pp15–18 explicitly uses a human Zayd's acts being according to his intention, motive and lack of obstruction, his materially variable bodily power, and human direct blame for injustice and lying, to argue both willing and willed bodily motion are acts of human agent. Otherwise if such blameworthy acts were solely God-created and divine wrongdoing predicated of them, divine truthfulness/goodness is undermined; p20 added capacity of one versus two hands carrying weight and cooperative lifting as real varying power. In volitional analysis pp131–134, motivations may occur without will given opposing motivations and a belief that one's act harms may occur without remorse; therefore neither motivation nor belief is an unqualified sufficient producer, unlike domain-specific mediated generation of pain/motion. This supplies actual authorial independent philosophical premises, not merely Mankdim's derivative summary.",
+      "critical_pressure": "The moral premise presupposes acts of lying caused in human bodies are morally attributable to their productive cause as 'God lies', which Ghazali/other opposing theologians would dispute by separating metaphysical origination and moral responsibility. Intent and behavior correlation with real capacity is meaningful but does not alone rule out complex co-causing external factors. Qadi's motives not 'tawallud' of will do not entail motives play no role: Qadi calls them 'dawaʿi' and admits they have explanatory appeal. The report of other scholars' views p12–14 is explicitly NOT Qadi's authored agreement. Only web HTML digital edited copy read, no p37–86 direct access, no physical images or independent review.",
+      "positive_appraisal": "Shows a distinct genuine early Arabic action-epistemology that uses moral accountability plus a test of causality as a source of agent individuation; directly pressures both strong occasionalist kasb and simple 'external stimulus mechanically causes all intentions' pictures.",
+      "revision_trigger": "Locate Qadi al-Mughni vol9 pp37–86 author sections with legal scanned paper or another continuous edited transcription; independently check at least Qadi p14 printed page and separate Abu Ali/Hashim quotations. Compare Ghazali al-Iqtisad distinction between creator and morally responsible subject on their strongest ground; evaluate qadi argument's divine moral premise instead of treating it as self-evident.",
+      "source_ids": [
+        "S76",
+        "S401",
+        "S402",
+        "S406",
+        "S410"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    }
+  ]
+}

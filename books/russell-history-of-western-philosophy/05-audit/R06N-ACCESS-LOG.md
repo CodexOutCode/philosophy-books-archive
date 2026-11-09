@@ -1,0 +1,8 @@
+# R06-N｜核读边界与止损（2026-11-09）
+
+- 2026-11-09 GitHub原Draft PR#41 HEAD `1c4976bcac68aca09d6e14352cdc57d6dd1dec38`，source_cards 411。R06-M已做Qadi真正原著S410《المغني》v9 p7/p148/p169目录与孤立作用分析。本轮试p37/p45/p64/p78全部`web.open`失败；**止损后转同卷实际可读原文**，没有用第三方脑补未读章节。
+- **S410实读成功的作者原书网页**：[p12](https://ablibrary.net/book_content/b/9450/12?lang=ar)、[p13](https://ablibrary.net/book_content/b/9450/13?lang=ar)报告作者之前诸学派分歧，包括Ṣalih Qubba“无阻碍火也可能不烧”（**转述不是Qadi自论**）；[p15–18](https://ablibrary.net/book_content/b/9450/15?lang=ar)作者意图与身体动作、恶行责任论证；[p20](https://ablibrary.net/book_content/b/9450/20?lang=ar)举重/两手合作；[p130–131](https://ablibrary.net/book_content/b/9450/130?lang=ar)结合`ta'lif`空间特例及愿望不是动机必然派生；[pp133–143](https://ablibrary.net/book_content/b/9450/135?lang=ar)中间**p132未读**，核信念与懊悔、真正原因的必要/充分条件和阻碍、方向`i'timad`与运动、师说和作者自判。各网站具开罗Dar al-Misriyya卷九170页；实体纸版影像未阅，未做古抄本对校。
+- **p14特殊界限**：[p14搜索全文快照](https://ablibrary.net/book_content/b/9450/14?lang=ar)可得，**web.open 403**；谈Abu Ali/Abu Hashim对死者先前能力和派生效力的转述；只作为`search_snapshot_read_only`。不将p14归为作者支持死射者或准确独立实体页验证。
+- **版本元数据**：[突尼斯国家图书馆《المغني》卷九馆藏](https://www.bibliotheque.nat.tn/BNT/doc/SYRACUSE/6164944)确认编辑`Tawfīq al-Ṭawīl / Saʿīd Zāyid`、开罗约1960年、该卷170页；这只证明卷的正式书目，不能推断已拿到原开罗印版纸页影图。另[2025公开新2012重编pdf汇总](https://sci-academy.net/4858/)仅定位，未拿到指定卷逐页目视，故不计来源新增或独立校异。
+- **研究增量**：只新增`R06N-C01`一项人行动意图＋道德恶归责＋意愿不能从动机机械生成的综合问题，其余对条件性因果+方向性结果的真正原作者论证回写旧`R06M-C01/C02`和旧`R06L-C02`、`R06K-C02`；来源S410已存在，**SOURCE总411不变**，R06共**33 provisional/0verified**。Russell1945首印、古手稿、完整p37–86、独立外部终审未得。
+- **GitHub纪律**：仅`books/russell-history-of-western-philosophy/`，不创建/启用/运行/触发Actions/CI，Draft PR#41不Ready不合并不force push。
