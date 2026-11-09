@@ -1,0 +1,47 @@
+{
+  "batch": "R06-O",
+  "schema_version": "0.1",
+  "status": "provisional_not_independently_reviewed",
+  "previous_r06_claims": 33,
+  "added_r06_claims": 2,
+  "total_r06_claims": 35,
+  "claims": [
+    {
+      "id": "R06O-C01",
+      "focus": "神能否使用真正派生因果而不沦为依赖工具或被原因控制？神意作用时点、结果同类/同一及习惯共现的区分",
+      "russell_locator": "S76 Russell A History of Western Philosophy BookII PartII ChX web witness, broad theology/transmission narrative but not Qadi/Juwayni textual quotation.",
+      "primary_locator": "S410 Qadi Abd al-Jabbar genuine al-Mughni vol9 original Arabic direct-read pp87–90,102–111, especially pp102–105 need of instruments vs mediator, p106–108 intention of delayed products and ability to block own mediator, p109 true generated cause vs usual co-occurrence, p110 Abu Hashim's two views and author's preference for second, p111 mediated public usefulness. S406 Juwayni al-Irshad p96 original Arabic question if object of power could directly occur rather than via cause and cause necessity renders human power redundant. S409 Mankdim separate commentary p262 on blockers.",
+      "strongest_reading": "Qadi argues real generative effects are conditional: a complete cause-receptivity-no-blocker ensemble produces outcome; mere customary sequences (news→knowledge, drink→intoxication, eating→satiety, injury→death) may vary in historically conceived conditions and are not automatically 'tawallud'. His position is NOT that divine power is limited: God can produce similar kinds of effects directly, has no instrumental need, can intend immediate linguistically specified actions at actual moment or deferred natural products at originating cause, and may prevent or allow His own generated effect. A UNIQUE causal token already tied to a particular mediator need not be directly realizable as the identical token by another causal path; p110 favors Abu Hashim's second solution. In p111 he gives reasons for mediators in supporting creatures' purposive navigational use, not God's deficiency. This answers a strong objection in Juwayni at the argument level, not in proven direct literary influence.",
+      "critical_pressure": "The same-kind vs same-token distinction risks becoming an ad hoc individuation rule unless 'this very effect' can be individuated independently of its causal history. The claim divine choice to block is compatible with conditional necessitation only if blocker is treated as a real new condition; when and why its possibility is included must be specified. Distinguishing habitual from true generated causes via 'always when no blockers' may beg the question by postulating missing blockers after any failure. Qadi chronologically predates Juwayni and did not write a reply to his book; other school opinions in p110 are explicitly quoted before his own preferred judgment. None of the webpages are physical scans.",
+      "positive_appraisal": "Actual new primary-text causal-theological solution beyond arrow anecdote, with distinctions between human and divine power and temporal intention; shows independent Arabic technical philosophy and tests the stronger side of Juwayni's case.",
+      "revision_trigger": "Examine the actual original al-Mughni vol9 pp64–86 continuous author text, find independent edited version of p109–111, and test in another theologian's original Arabic critique whether 'same-token by same mediator' is a real logical restriction or definition; compare natural habits Ghazali Iqtisad/Tahafut without conflating metaphysics.",
+      "source_ids": [
+        "S76",
+        "S397",
+        "S406",
+        "S409",
+        "S410"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R06O-C02",
+      "focus": "两个行动者在同一身体位置的作用能否并存？防止他人动作、胁迫他人动作与成为他人行为的作者是三件不同事情",
+      "russell_locator": "S76 Russell general BookII PartII ChX only, no original-specific attribution.",
+      "primary_locator": "S410 Qadi genuine al-Mughni v9 original Arabic p82–84 direct open, plus p85–86 cause and recipient conditions, cross S406 Juwayni al-Irshad p95 limitation of human created power to own locus; S402 Ghazali Iqtisad human action and kasb previous primary.",
+      "strongest_reading": "Qadi answers opponents who say allowing action outside one's bodily power locus would make any effect in Amr's body belong to Amr, or one numerical act belong to two causes. He distinguishes a distinct identical-kind movement attributed to Zayd from another produced by Amr at same locus, which can both be physically compatible, from truly contrary rest/motion at once, which cannot. He allows Zayd to PREVENT Amr's own motion by causing an incompatible state or removing a writing tool, but points out this does not thereby make Amr the AGENT of Zayd's chosen action, nor does giving Amr a tool itself make him act. Some moral good/evil evaluations are indexed to intentions and benefits of distinct agents even where motions are same-kind and locationally proximate.",
+      "critical_pressure": "His claim two numerically distinct coincident motions are metaphysically compossible presupposes a controversial accident ontology, and moral evaluation requires an independent theory of coercion, omission and intent; no inference that 'making Amr unable to act' equals 'Amr voluntarily refrained'. Pure ability to block can undermine practical agency while not creating a new author. Must distinguish one event with two causes versus two distinct coincident events; comparison to Ghazali 'one act two related powers' and Juwayni 'one act two originators' is not a claim they held the same movement individuation theory.",
+      "positive_appraisal": "Converts static metaphysical argument over 'one effect/two makers' into testable theory of intervention and interpersonal agency, genuinely distinct from divine mediation of R06O-C01 and from the dead-shooter temporal-delay card.",
+      "revision_trigger": "Seek another edited version of Qadi vol9 p82–84 and compare medieval philosophical treatment of coercion, physical inhibition and agents' normative attribution; examine whether p83 two similar movements represent the same observer-detectable action or two separate ontological accidents.",
+      "source_ids": [
+        "S76",
+        "S402",
+        "S406",
+        "S410"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    }
+  ]
+}
