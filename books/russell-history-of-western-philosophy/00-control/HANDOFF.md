@@ -1,17 +1,17 @@
-# 罗素《西方哲学史》断点｜R06-R 多因共作与数目同一结果（2026-11-09）
+# 罗素《西方哲学史》断点｜R06-S 同阶多因与结果数目同一（2026-11-10）
 
-私有仓库 [Draft PR#41](https://github.com/Urizums/edit-Philosophy-book-adaptation/pull/41)，分支 `research/russell-r00-r03-migration`。**仅改 `books/russell-history-of-western-philosophy/`，不Ready、不合并、不force push；绝不创建、启用、触发、运行任何Actions/CI。**
+私有仓库：[Draft PR #41](https://github.com/Urizums/edit-Philosophy-book-adaptation/pull/41)；分支 `research/russell-r00-r03-migration`。**仅更改`books/russell-history-of-western-philosophy/`，不Ready、不合并、不force push；绝不创建、启用、触发、运行任何GitHub Actions/CI。**
 
-## 本轮交付
+## 本轮实际增加的研究
 
-- [一手原文与论证](../02-annotations/R06-r-aristotle-aquinas-numerical-causal-identity.md)｜[三种“同一”矩阵](../03-comparisons/R06R-MULTICAUSE-TOKEN-IDENTITY-MATRIX.md)｜[新增唯一候选卡R06R-C01](../02-annotations/R06R-multilevel-token-causation-claims.json)｜[实读边界](../05-audit/R06R-ACCESS-LOG.md)。
-- **S413 Aristotle《物理学》II.3**：可读希腊文195a3–8说同一雕像有青铜/雕塑技艺等**不同类型原因**，195b7–9和195b20–29分辨“这尊雕像”与“雕像一般”，个别因应解释个别结果。不能误作“两个同阶生产者必共同创造同一个动作”。
-- **S414 Aquinas《神学大全》I q105 a5拉丁文**：arg2的`unus numero motus`是**反方问题**；作者在正文与ad2明确让受造物继续有真实作用，且`una et eadem actio`可以从第一与第二层级的行动者产生，**不能**由两个同一层级的行动者产生。拉丁网络编辑文本源自Leonine1889系，英译为辅助非第二手稿。
-- **独立增量**：法官《المغني》IX p110（旧S410）关心**更换因果路径后是否仍数目同一个结果**；Aquinas解决**同一现实行动的分层共作**；Aristotle解决**同一解释对象的多个因果类型**。三问不可代换。因果史若被写进个体身份定义，会循环；但单凭这条批评也尚无法确定跨情景个体同一规则。
-- **数量**：R06 **37→38张provisional/0verified**，source_cards **412→414**，只新增一张不同问题卡R06R-C01，旧卡不复计。既往R06-P/Q内容保留，未声称Russell书内提及这些具体引文。
+- **一位新作者、一份真实拉丁作者正文S415**：Francisco Suárez，1597《Disputationes metaphysicae》XXVI.III、IV、V；通过ScholaThomistica拉丁HTML直接读III §1、IV §§1–20、V §§1–31主要论证。不是纸本影印或手稿校读。
+- **R06S-C01同时性难题**：IV §9承认两项**同阶完整因**终止于同一个数目效果不构成逻辑矛盾；IV §§13–14说明若都实际完整，须是**两项独立完整行动**指向一个结果；IV §§17–20与V §29又认为**自然通常**同时共同作用时是**两项部分因**。绝对可能性、自然运作、个体结果不同问题。
+- **R06S-C02替换性难题**：V §1的**此灯／彼灯**数目同一光照反事实，§26一般倾向于可用不同数目的足够因**分别**实现数目同一效果，但非所有特定对象都有此性质；§27明确区分`quid possit fieri`（可以怎样发生）与`quid fiat`（实际会怎样发生），所以**没有**证明这次替换后就是同token。
+- **最强开放问题**：如何不预设真实产生路径地独立判断跨假设世界效果个体身份？维持旧S410 Qadi *al-Mughni* IX p110同类/`بعينه`争论，避免把Suárez晚期经院原文说成历史上直接回应Qadi；苏亚雷斯转述Ockham、Scotus、Cajetan等并非他们的一手。
+- **计数**：原R06 38→**40张provisional/0 verified**，source_cards 414→**415**；新增的是两个非同义的“同时/分别”问题卡而非两份重复原文。原Russell1945/1946首印、古典原印纸页/古稿、独立学术终审均未完成。
 
-## 明确的下一步 R06-S
+[详细论文](../02-annotations/R06-s-suarez-two-total-causes-and-counterfactual-numeric-identity.md)｜[多条件矩阵](../03-comparisons/R06S-SIMULTANEOUS-VS-DISJUNCT-CAUSE-MATRIX.md)｜[两候选卡](../02-annotations/R06S-suarez-numeric-effect-and-total-causes-claims.json)｜[实际阅读与限制](../05-audit/R06S-ACCESS-LOG.md)。
 
-寻找真正可直接阅读的第三方古典作者本人关于 **两个同一层级独立充分原因/替代因果路径和数目同一效果** 的正反论证；将“个体身份是否独立于生产原因”做成非循环的可证伪对照。没有新作者原典时**不增卡**，改推进R05或R07其他实证目标。勿重复火棉花或老失败馆藏。
+## 下一轮 R06-T
 
-未获取Russell1945/46纸本、Qadi阿文批判本纸页、Aristotle古抄本/OCT异文、Aquinas中世纪手稿和独立学者终审；新原典只代表可读网页文本，不能标成完整印本校勘。S413/414源码记录见 `01-sources/source_cards.json` 和 `01-sources/SOURCE-REGISTER.md`。不要运行CI，不给出“通过”的误导结论。
+优先寻找Ockham本人*Quodlibeta* I.1、*Reportatio* II qq12–13或IV q12**可直接阅读的真实拉丁语作者原文**，对比同阶完整因与效果个体化；不许以论文转引、Suárez所述`Ochamo`冒充奥卡姆已读。若文本受限，则转查Russell相关章节本身的批评/学术接受，不继续重复这一组灯光模拟例子。PR #41保持Draft，禁CI。
