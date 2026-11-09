@@ -1,14 +1,17 @@
-# 罗素《西方哲学史》断点｜R06-T 奥卡姆完整因的两定义与自然秩序限缩（2026-11-10）
+# 罗素《西方哲学史》断点｜R06-U 广角研究与FLOW扩展（2026-11-10）
 
-仓库 [原Draft PR#41](https://github.com/Urizums/edit-Philosophy-book-adaptation/pull/41)，分支`research/russell-r00-r03-migration`，仅改`books/russell-history-of-western-philosophy/`。**绝不合并、Ready、force push或创建/启用/触发/运行GitHub Actions/CI。**
+原私有[Draft PR#41](https://github.com/Urizums/edit-Philosophy-book-adaptation/pull/41)；分支`research/russell-r00-r03-migration`；仅在`books/russell-history-of-western-philosophy/`提交，**不Ready、不合并、不force push；不创建、启用、触发、运行Actions/CI**。
 
-## 本轮能真正独立证明什么
-1. **S416 Ockham直接拉丁作者文本已读**：1982 *Opera Theologica* VI，*Reportatio in III Sententiarum* q1 pp18–21的Scribd版编辑本OCR。先是Scotus同阶两`causa totalis`否定论证，后是Ockham以两太阳、两火、两个保持重物的人及双目的因反驳，确指向同一个`effectus numero`，21页本题结论是一个人性可和三神格有不同联合关系。现代编辑方括号、脚注和个别传本省略记号不能当作者本来用语，未做本书实物/古稿页图验收。
-2. **S417 可读二手印文中有精确作者引文**：Klocker1960 *The Thomist* p109脚注3引用`Quodlibeta I.1 (Argentine1491)`中`causa totalis`两义：充分原因可另有同样充分的同阶原因，排他不可替代的`causa praecisa`不可以同时有两项。1960论文PDF索引108已经真正截图目视，但**1491版奥卡姆原书叶仍未读**；Salamanca与ULiège官方馆藏数字扫描已定位。脚注`color`对现代学者引Wey1980版`calor`标为待校，不能虚称已发现印版异文。
-3. **真正的强反面限定**：1982 OTh VI p19**编辑注**引奥卡姆旧`In IV Sent., q10 J`“两个自然完整原因对同一效果不可能”，另S418 Brower-Toland2017公开预印全文独立讨论现代 OTh VII *Reportatio IV* q12 pp249–250及 OTh V *Reportatio II* qq12–13 pp288–289的自然因果特定性、神迹例外与文本表面不一致。**这两处奥卡姆新原典未直接打开**；旧题号映射未证。不能把现代学者的释义冒充Ockham最终自解。
-4. **真正的批评**：不许从“B在A不在时可以产E”推出“A现在不是原因”，这只是`充分`与`不可缺`混同；同时一个自然效果的数目身份是否“天生适于特定甲因”有更强形上学前提和潜在循环，需要回到原文本核定。苏亚雷斯晚期分离/同时模型继续作为独立对照，未证直接文学影响链。
+## 真正新贡献
 
-**产出**：[论证](../02-annotations/R06-t-ockham-total-cause-two-senses-and-internal-natural-causation-tension.md)｜[矩阵](../03-comparisons/R06T-OCKHAM-TWO-SENSES-NATURAL-MODAL-MATRIX.md)｜[两候选JSON](../02-annotations/R06T-ockham-totality-natural-causation-claims.json)｜[访问记录](../05-audit/R06T-ACCESS-LOG.md)；新源S416、S417、S418，R06 **40→42 provisional/0verified**，source_cards **415→418**。
+1. 新S419 Russell第二卷第十四章《Franciscan Schoolmen》[完整章节网络转录直接读](https://erenow.org/common/a-history-of-western-philosophy/45.php)，连第十章伊斯兰文化、十三章阿奎那，对Russell **尊重Occam逻辑和政治论证、赞成Moody反“经院哲学只是通向近代”的读法**给出正面评价；也打开其“完全民主的公会议”“奥卡姆后无伟大经院哲学家”等强概括的证据问题。
+2. 新S420英国学术院Ockham *Dialogus*原典[1 Dial 6 ch85](https://ockhamdialogus.net/t1d6f79to90.html)和[ch94](https://ockhamdialogus.net/t1d6g91to100.html)实际读拉丁与编辑英译：教会共同体与代表、平信徒、**女性条件参与而非现代无条件普选**，第86章弟子反对；注意Magister/Discipulus意见声部。新S421 SEP *Medieval Political Philosophy* §1/§12/§13作为现代解释，非古原稿。
+3. 把R06技术因果、Ockham教会政治、Russell社会史写法、R01序言与R07早期批评拉回同一分析空间：一个人的`causa totalis`技术论证**不等同**于政治权威，更不能因一个专论未覆盖就宣称通史失格。双向评价保留。
+4. 新卡R06U-C01（Russell实际Occam章和史学选择），R06U-C02（民主概括和Ockham政治原典）两张均provisional。R06 42→**44张/0 verified**；source_cards 418→**421**。
+5. [FLOW](FLOW.md)新增F7–F9：每轮“深钻一处/打开一面/回到全书/新枝延伸”、三轮复看覆盖、止损转向而非无限重复审计。新[HORIZON](HORIZON.md)是开放路线图，不增加审批。
 
-## 下一R06-U
-先实读**OTh VII(1984) IV q12 pp249–250**与**OTh V(1981) II qq12–13 pp288–289**的完整拉丁作者正文，核其自然因个体化是否真的化解早期两总因思维实验；查1491 Quodlibeta I.1页图及1980 Wey OTh IX p8解释`color/calor`问题。若无新增原典，即转回Russell可定位章节本身做历史批判，不重复扩卡。缺Russell1945/1946首印、作者新段和独立学术终审；不Ready、不合并、不跑CI。
+## 下一步 R06-V / R01 / R07
+
+从Russell的Book II Ch XIII或XIV **选一段真有史实—概念连接的正文**，做文本/制度/逻辑/史学评价四面检验，同时读Berlin1947相应中世纪批评，扩到R05逻辑或另一个中世纪跨文明政治论证。此为**实质交叉研究**，不只是又找一个火/灯光例子。原R06-U的OTh V pp288–289、OTh VII pp249–250仍没取得作者原文；有新材料才回到因果的数目同一争点。Russell1945/46实体页、Ockham古稿、独立学术终审都未完成；无需人为审批。
+
+[论文](../02-annotations/R06-u-russell-ockham-broad-historiography-and-dialogus.md)｜[矩阵](../03-comparisons/R06U-RUSSELL-OCKHAM-POLITICAL-CAUSAL-HISTORIOGRAPHY-MATRIX.md)｜[卡](../02-annotations/R06U-historiography-and-council-claims.json)｜[访问与局限](../05-audit/R06U-ACCESS-LOG.md)。
