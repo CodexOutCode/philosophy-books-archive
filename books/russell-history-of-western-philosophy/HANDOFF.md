@@ -363,3 +363,13 @@ S433 ESTC R2930独立书目证1690标题和1689 Aug23印刷许可，与旧R01早
 新增R05G-C01–04四卡，R05**25→29 provisional/0verified**，R06**仍55**，全来源438→**444**。[正文](02-annotations/R05-g-frege-russell-strawson-reference-debate.md)｜[矩阵](03-comparisons/R05G-REFERENCE-TRUTH-USE-TIMELINE-MATRIX.md)｜[卡](02-annotations/R05G-frege-russell-strawson-debate-claims.json)｜[实际阅读范围](05-audit/R05G-SOURCE-SCOPE.md)。
 
 **R05-H/R03下一主线**：Frege1892的`a=a/a=b`提及Kant“分析/综合”，Russell1945宣称逻辑主义击倒Kant算术先天综合；应拿Kant A/B本来想证明什么与现代形式还原进行真正分层，而非只钻某个不存在法国国王的句子。没有Frege1892最初期刊图片、Russell1945/46印本、学术独审。原私有PR#41保持Draft不合并禁CI，只改罗素目录。
+
+## R05-H × R03｜7＋5＝12的双版原典与逻辑主义自省（2026-11-10）
+
+按照F7从R05-G新切Kant/Frege/Russell算术基础：真正新读S445 Kant A1781“直观公理”A716有7+5=12，S446 Kant B1787导论B15–16再次用同例说明逐次直观综合；**不能说B版首次出现，更不能将纯直观等同经验手指归纳**。S447 Frege1884原德文《算术基础》§6检出Leibniz证明2+2=4暗藏结合律，§§87–89认为分析性可扩张知识、还肯定Kant几何成就；§90**明认1884未给出纯逻辑无缺口全证明**。S448 Russell1919作者《数理哲学导论》Ch XIII/XVII/XVIII直接读到无穷公理、可约性与`tautology`界定困难；网页底本是1920第二印、非1919纸首印。旧S439 Russell1945末章仍写Frege已`disproved Kant`、数学`merely verbal`；这是一项**需要收窄的哲学史总体判决**，并不取消其数论形式化的重大真实价值。
+
+[正文](02-annotations/R05-h-kant-frege-russell-arithmetic-epistemology.md)｜[跨版/跨理论矩阵](03-comparisons/R05H-KANT-FREGE-RUSSELL-FOUNDATIONS-MATRIX.md)｜[四卡](02-annotations/R05H-kant-frege-russell-analytic-arithmetic-claims.json)｜[访问边界](05-audit/R05H-SOURCE-SCOPE.md)。R05 **29→33 provisional/0verified**；R03原10、R06原55不动；总来源**444→448**，书内R03/R05研究入口已回链。
+
+[FLOW](00-control/FLOW.md)升级F14为“定义—形式证明—公理资格—知识论目标”的**可选**诊断，避免一个逻辑重写就宣布原历史哲学家所有问题已解决，也避免因原系统尚有公理缺口就抹去逻辑成果。[HORIZON](00-control/HORIZON.md)下一选**康德几何/空间与Russell1897/相对论**、**Russell事件本体论**或**科学和终极价值**中一条真原作者文本；有新Frege/PM原书再回数字问题，别无限刷同义卡。
+
+原Draft PR#41未合并、禁Actions/CI；旧原印/校勘/独审未完成。
