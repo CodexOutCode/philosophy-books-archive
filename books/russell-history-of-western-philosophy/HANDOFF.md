@@ -353,3 +353,13 @@ S433 ESTC R2930独立书目证1690标题和1689 Aug23印刷许可，与旧R01早
 [本轮论证](02-annotations/R06-x-filmer-locke-toleration-intertextual-history.md)｜[比较矩阵](03-comparisons/R06X-FILMER-LOCKE-TOLERATION-HISTORY-MATRIX.md)｜[三张JSON](02-annotations/R06X-filmer-toleration-russell-claims.json)｜[访问边界](05-audit/R06X-SOURCE-SCOPE.md)。R06 **52→55 provisional/0verified**，来源432→**438**。
 
 [FLOW](00-control/FLOW.md)新增F12「Russell—论敌—论敌的论敌/同作者另一篇」**可选**原典三角，对时代/翻译/论断条件保持清晰而非加审计。新[HORIZON](00-control/HORIZON.md)推荐R05/R03/R07新方向，洛克这一轮已充分，非取得1689拉丁原文/初印异文就不重复刷卡。仅罗素目录PR#41 Draft未合并，禁Actions/CI。Russell1945/46原印和独立学术终审仍blocked。
+
+## R05-G｜分析哲学自我编史 vs 真正四时点学术反论（2026-11-10）
+
+承接R06-X已完成的Filmer/Locke宽容研究，**主动轮换到R05**，不重复两总因或洛克卡。本轮S439直接读Russell《西方哲学史》结尾Ch XXXI对Carnap“所有哲学都是句法”论过强的承认、金山/Waverley与科学精确性的自我辩护；S440 **Frege1892原德文**有原刊页码25–50现代排印版直接读，并成功web screenshot索引0、7：晨星/昏星`Sinn/Bedeutung`、奥德修斯姓名指称与开普勒`vorausgesetzt`（**所指被预设不等同直接断言**）；S441 **Russell1905 *On Denoting*原刊印页PDF screenshot索引0/10原p488**真读描述词的量化重写、George IV与宽窄否定；S442 **Strawson1950 *On Referring*原刊PDF screenshot索引0/10原p329**，区分句型/使用/一次发话、普通空指称可真值空缺的意义；S443 **Russell1957本人原刊回应 *Mr Strawson on Referring* PDF截图索引0双页p385/386**，明确以`in1905`固定年份、Scott/Waverley与数学描述反问：指示词与描述词有不同逻辑问题，科学技术语言允许重新规约日常用词。S444 SEP专家只作独立现代综述。1950与1957均晚于Russell1945历史著作，不能用未来反例宣判1945当年刻意无视。
+
+**要保存双方强版**：Russell的逻辑真值条件/作用域有实质工具价值，Strawson的语用“是否成功说出有关对象的可判陈述”亦有独立思想价值；1957Russell的回应说明真实技术哲学争论不等于“一方已经自动被推翻”。**F13**加入论证目标是否一致（形式/发话/精确语言），不建立新审计或强制矩阵。
+
+新增R05G-C01–04四卡，R05**25→29 provisional/0verified**，R06**仍55**，全来源438→**444**。[正文](02-annotations/R05-g-frege-russell-strawson-reference-debate.md)｜[矩阵](03-comparisons/R05G-REFERENCE-TRUTH-USE-TIMELINE-MATRIX.md)｜[卡](02-annotations/R05G-frege-russell-strawson-debate-claims.json)｜[实际阅读范围](05-audit/R05G-SOURCE-SCOPE.md)。
+
+**R05-H/R03下一主线**：Frege1892的`a=a/a=b`提及Kant“分析/综合”，Russell1945宣称逻辑主义击倒Kant算术先天综合；应拿Kant A/B本来想证明什么与现代形式还原进行真正分层，而非只钻某个不存在法国国王的句子。没有Frege1892最初期刊图片、Russell1945/46印本、学术独审。原私有PR#41保持Draft不合并禁CI，只改罗素目录。
