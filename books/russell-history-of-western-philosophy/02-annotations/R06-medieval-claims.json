@@ -92,8 +92,8 @@
       "primary_locator": "SEP al-Ghazali S80 §3 Incoherence's twenty doctrines, §7 causality, discussion 17",
       "russell_summary": "罗素把安萨里描述为以启示中已具备全部必要真理为理由，反对一切自主思辨，并把其放进教义派压制哲学的叙事。",
       "strongest_reading": "安萨里的确严厉批判特定法拉西法形而上学主张，宗教与哲学间的政治冲突并非虚构。",
-      "primary_or_scholarly_check": "其二十项讨论检验‘这些学说已经达到证明’的认知声称；因果论第17讨论具有多种解释而非简单否认因果，也接受部分逻辑/心理学/物理学理论。 R06-G directly read al-Ghazali Tahafut XVII Arabic S394 and Ibn Rushd reply Arabic S395; al-Ghazali challenges the inference of necessity/sole efficacy from regular concomitance and offers two responses to Avicennan necessary emanation, while preserving predictable knowledge; this is not blanket rejection of all logic or science. R06-H Ghazali XX directly allows direct creation or mediated causes in a resurrection example (S397 p288), while Ibn Rushd author pp295/300 argues for natural dispositions that can be blocked and conditionally require external originating principle (S396); the historical content cannot be exhausted by blanket anti-philosophical orthodoxy.",
-      "critical_pressure": "从质疑哲学家的证明可靠性推到‘反对任何理性研究’属于对象范围跳跃；但不能反向宣称安萨里是现代意义的彻底世俗理性主义者。 Russell's own fourth-print transcription S76 p426 explicitly says Algazel held all necessary truth in the Qur'an/no independent speculation; that general formulation must be treated as Russell's evaluative compression, not verbatim translation of Tahafut XVII. The text's distinct epistemic/miracle argument is an independent counterexample. However it does not prove all of al-Ghazali's corpus embraces unconstrained rationalism. Ibn Rushd p294 also insists religious foundational premises should not be openly disputed by general audiences, a concrete limit to any easy portrayal as modern secular open inquiry; this does not negate his serious natural philosophy.",
+      "primary_or_scholarly_check": "其二十项讨论检验‘这些学说已经达到证明’的认知声称；因果论第17讨论具有多种解释而非简单否认因果，也接受部分逻辑/心理学/物理学理论。 R06-G directly read al-Ghazali Tahafut XVII Arabic S394 and Ibn Rushd reply Arabic S395; al-Ghazali challenges the inference of necessity/sole efficacy from regular concomitance and offers two responses to Avicennan necessary emanation, while preserving predictable knowledge; this is not blanket rejection of all logic or science. R06-H Ghazali XX directly allows direct creation or mediated causes in a resurrection example (S397 p288), while Ibn Rushd author pp295/300 argues for natural dispositions that can be blocked and conditionally require external originating principle (S396); the historical content cannot be exhausted by blanket anti-philosophical orthodoxy. R06-K firsthand separate Ghazali treatise al-Iqtisad S402 author Arabic opening four audiences, cosmic temporal-cause proof lines153–178, intricate designed-world capacity argument lines270–273, human two-power kasb/the generated act lines284–304, and conditional modal lines276–280. Direct original shows positive theological logic and real dispute with Ibn Rushd, not merely an instinctive ban on reason.",
+      "critical_pressure": "从质疑哲学家的证明可靠性推到‘反对任何理性研究’属于对象范围跳跃；但不能反向宣称安萨里是现代意义的彻底世俗理性主义者。 Russell's own fourth-print transcription S76 p426 explicitly says Algazel held all necessary truth in the Qur'an/no independent speculation; that general formulation must be treated as Russell's evaluative compression, not verbatim translation of Tahafut XVII. The text's distinct epistemic/miracle argument is an independent counterexample. However it does not prove all of al-Ghazali's corpus embraces unconstrained rationalism. Ibn Rushd p294 also insists religious foundational premises should not be openly disputed by general audiences, a concrete limit to any easy portrayal as modern secular open inquiry; this does not negate his serious natural philosophy. S404 Marmura1994 publisher abstract interprets al-Iqtisad this specific work as a stronger exclusive direct divine-causal doctrine, while S80 Griffel2026 SEP considers multiple explanatory causal accounts possible when comparing different Ghazali works. These are differences in textual scope/interpretation, not proof one academic source or author was wrong. His introduction also endorses violent coercion in particular cases; don't 'rescue' him by modernizing his normative attitude.",
       "positive_appraisal": "罗素准确指出与伊本·鲁世德之间有公开论战，为探讨哲学证明资格提供契机。",
       "revision_trigger": "下一轮对读《哲学家的矛盾》导言和讨论1、17阿拉伯原文/可信英译，核罗素引述是否经传二次误读。",
       "source_ids": [
@@ -102,11 +102,14 @@
         "S394",
         "S395",
         "S396",
-        "S397"
+        "S397",
+        "S402",
+        "S403",
+        "S404"
       ],
       "status": "provisional",
       "independent_review": false,
-      "last_targeted_review_batch": "R06-H"
+      "last_targeted_review_batch": "R06-K"
     },
     {
       "id": "R06-C06",

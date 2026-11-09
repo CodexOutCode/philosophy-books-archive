@@ -1,14 +1,15 @@
-# 罗素《西方哲学史》最新断点｜R06-J《الكشف》双重论证与条件性行动（2026-11-09）
+# 罗素《西方哲学史》最新断点｜R06-K安萨里另一部阿文原典对伊本·鲁世德提出真正反方（2026-11-09）
 
-原[Draft PR#41](https://github.com/Urizums/edit-Philosophy-book-adaptation/pull/41)，分支`research/russell-r00-r03-migration`。**只动books/russell-history-of-western-philosophy/；不得创建/启用/运行/触发GitHub Actions/CI，不Ready不合并，不force push**。
+原[Draft PR#41](https://github.com/Urizums/edit-Philosophy-book-adaptation/pull/41)｜分支`research/russell-r00-r03-migration`；**只改`books/russell-history-of-western-philosophy/`，禁止创建/启用/触发/运行GitHub Actions/CI，不Ready、不合并、不force push**。
 
-**成果直接入口**：[R06-J完整研究](../02-annotations/R06-j-kashf-proofs-causes-public-and-expert.md)｜[双方论证矩阵](../03-comparisons/R06J-PROVIDENCE-DEMONSTRATION-CAUSALITY-MATRIX.md)｜[新两张卡R06J-C01/C02](../02-annotations/R06J-primary-argument-claims.json)｜[本批访问边界](../05-audit/R06J-ACCESS-LOG.md)。
+**本轮实质成果**：
+[完整R06-K研究](../02-annotations/R06-k-ghazali-iqtisad-vs-averroes-causal-power.md)｜[推理/原因/模态矩阵](../03-comparisons/R06K-COSMOLOGY-KASB-MODAL-SCOPE-MATRIX.md)｜[两新卡](../02-annotations/R06K-ghazali-iqtisad-counterargument-claims.json)｜[真实阅读/访问边界](../05-audit/R06K-ACCESS-LOG.md)。
 
-**本轮真正跨过R06-I的下一步**：
-- S401 **伊本·鲁世德《الكشف عن مناهج الأدلة》阿文1998年al-Jābirī编订版数字转排**（卷首p3–4明确现代编辑、1998年3月贝鲁特出版，带注释与现代解释，不是手稿或纸本照片）是真实原作者文段可读的新源，**来源400→401，仅加一张来源卡**。读pp103–116/118–126：§69–84`دليل العناية`天意安排和`دليل الاختراع`创生，**专家和公众共用同两条论证**但专家以对自然内部原因与`برهان`增深；所攻Ashari原子、发生以及Juwayni任意可能世界论因前提未证/太复杂对公众不适用，显示“公众能受说服/专家能得证明”的两类检验均有实质操作。
-- pp113–114直接批Avicenna“本身可能/由他必然”，**R06C-C06已回写反方**，不能直接宣布它被推翻，因为这可能把`necessary conditioned on cause`换成`intrinsically necessary`，需明确模态条件。
-- pp186–194《定命》真正把**人的对立行动能力、外因配合、障碍消除、意欲被外界诱发、神知所有原因、自然物因果效力**绑到同一模型。说明为何他保留行动归责而不主张意愿不受影响；但如果一切形成意愿的原因固定，自由仍有哲学挑战（现代相容性类比）。R06H-C01已定向回写，R06J-C02新增具体责任/条件模型卡。
-- pp205–208**释经五类**（一字面＋四隐喻）：有些必须公开解释，有些限专家，有些依认知场景裁量；在p206正文甚至局部采用其常批评的Ghazali《فيصل التفرقة》方法。**R06I-C02已修正一律禁公开释经的过度泛化**，并记现代编者新增§372衔接句与长脚注不能作Ibn Rushd亲笔。
-- 本轮新增**R06J-C01两路论证与双受众证明判准**和**R06J-C02条件性行动与神知因果**，旧R06I-C01/C02、R06H-C01、R06C-C06、R06-C06实质修订。R06 **24→26张provisional/0verified**，R05仍25；旧S399 Adamson2023正式论文重读印332–337且截图PDF index10=印336成功，不重记成第二来源；编辑本和论文引用层级清楚。Russell1945/46初印、古阿拉伯手稿、独立专家内容终审未完成。
+- **S402直接读新一部安萨里作者阿语原典**《الاقتصاد في الاعتقاد》：前言四类受众+思辨神学共同体义务；第一部“世界有时间起点，每件始有需原因”证明造物者（行153–178）以及第二部“世界组织及人体器官精妙→造物者有能力”（行270–273）。**Ghazali本人也使用自然设计论据但结论不同**；旧S401 Ibn Rushd`العناية/الاختراع`是另一路证明造物者存在，双方证明不能混同，伊本·鲁世德对无始事件链前提的批评不因三段论形式自动胜出。
+- **S402重大新论证**：神力篇行284–304 Ghazali为人的选择与不自愿颤抖区别辩护，主张一个行动涉及**两种能力**但行动**仅由神有效创造**，人的能力与动作相关而不产生它，称`كسب`；也区分手/水所需必要空间条件与火棉花的习惯伴随，**不是“完全不懂自然规律”**。与旧S401伊本·鲁世德因果能力+外部条件的真实生成效力对立。新R06K-C02。
+- **R05/R06模态意外呼应**：Ghazali同书行278–282、S403现代编辑本Usul印p45区分**自身可能**、给定神意后的必然、若与神既有知识相矛盾则不可能，包含Zayd星期六会死的未来命题；和Avicenna的他因必要在形式上类似，却不是神学和宇宙生成理论相同。旧R06C-C06和R06H-C01已定向补正。
+- **S403** 现代编辑al-Khalili1424AH Dar al-Kutub数字原阿文印页（Usul p45/Ahlulbayt p8/20–21/26）**非多个独立古稿**。**S404** Marmura **1994** *Arabic Sciences and Philosophy* 4(2):279–315, Cambridge出版社**只有摘要/参考**，摘要主张《الاقتصاد》本篇严格直接神因与kasb；2008是上网日，不是初刊年。和旧S80 Griffel2026 SEP对作者跨作品更开放的中介因果观相互限定，不能把现代研究简化成两派谁已被终审驳倒。
+- **证据识别**：[现代2003 Enṣāf Ramaḍān讲解PDF](https://www.ghazali.org/books/iqtisad-ramadan.pdf) web截图index0成功确认`شرح وتحقيق وتعليق`，不能把现代讲解者的整理段落冒作Ghazali逐字原文。Wikisource原作者转录尚未对作者手稿或实体校本完成逐字校勘。
+- **真实推进**：来源S401→**S404**，新增两张独立R06K-C01/C02，旧R06J-C01/C02、R06I-C02、R06H-C01、R06C-C06、R06-C05定向补证；R06 A8+B3+C7+D2+G1+H1+I2+J2+K2＝**28张provisional/0verified**，R05仍25。Russell1945/46首印、古阿文手稿和专业独审未完成。
 
-**R06-K有意义的下一步**：以`العناية`前提的可接受性与严格论证标准、`التفصيل/التفضيل`编校字词和动作/条件论证桥梁为确切入口，优先取得另一位古典作者的**可直接读原文**来提供异议（如安萨里知识论/法拉比或经院原逻辑）并建立真实反驳；如果能合法获得1998版p122图页及另一版则对字形微校。避免反复数书目和同义候选卡，保持每轮真正研究/正反结论。
+**R06-L下一步**：优先直接读朱韦尼《الإرشاد》或《الشامل》阿语具体页中`مقدور بين قادرين`及`كسب`，用第三名古代作者检验安萨里的“能力关联而非产生”和伊本·鲁世德“条件自然实效”之间是否还有第三路径，不再循环同义棉花段。候选初定位[朱韦尼《الشامل》p193及202](https://ablibrary.net/book_content/b/9275/193?lang=ar)／[《الإرشاد》p80](https://ablibrary.net/book_content/b/9163/80?lang=ar)。另只在合法可读时研Marmura1994全文及Çubukçu/Atay1962 Ankara《الاقتصاد》pp80–99（其正式参考确定），不要把2003讲解PDF当底本。PR Draft禁CI。

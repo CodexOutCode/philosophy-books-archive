@@ -1,0 +1,50 @@
+{
+  "batch": "R06-K",
+  "schema_version": "0.1",
+  "status": "provisional_not_independently_reviewed",
+  "previous_r06_claims": 26,
+  "added_r06_claims": 2,
+  "total_r06_claims": 28,
+  "claims": [
+    {
+      "id": "R06K-C01",
+      "focus": "创造世界证明、自然秩序证能与伊本·鲁世德双路自然神学：不是设计论有无，而是不同结论与证明责任",
+      "russell_locator": "S76 Russell A History of Western Philosophy B2 PartII ChX third-party web transcription pages425–427 on Algazel/Averroes (not an Arabic-quote attribution).",
+      "primary_locator": "S402 direct Ghazali al-Iqtisad Arabic author main first part lines128–178 (three forms of proof + temporal genesis and cause) and lines270–273 (systematic arrangement of organs establishes divine ability). S403 al-Khalili2003–04 digitization printed pp20–26 controls temporal first premise. Cross S401 Ibn Rushd al-Kashf al-Jabiri1998 pp103–122 on atomism, infinite temporal movements, dalil al-inaya and dalil al-ikhtira. S80 SEP recent supporting nuanced historiography.",
+      "strongest_reading": "Ghazali first establishes a maker by a structured temporal-cosmological argument: the cosmos is originated, every originated thing needs a preferrer or cause, and causal regress terminates. Only afterward he infers the maker is powerful from coherent design, proportions and organs. Ibn Rushd's inaya/ikhtira use providential fitness and generation more directly for knowing God, while attacking Ghazali/Ashari assumptions (atomism, 'what never free of new events must itself have temporal beginning'). Both take organized nature seriously; the true dispute is evidence levels, what is inferable and whether the cosmos has a first temporal instant.",
+      "critical_pressure": "Even if each event in a sequence begins, it need not follow that an entire sequence has a first event; Ghazali supplies independent anti-infinite-past arguments, so one cannot pronounce a formal inference invalid without checking those. Conversely Ibn Rushd's 'fitness not accidental' may be a contestable premise; Ghazali's 'ordered production implies an able producer' is a different conclusion than an existence proof. Both can import the desired maker in definitions unless carefully separated. No historical proof Ibn Rushd had the very al-Iqtisad paragraph before him; this is direct comparison of surviving authored texts.",
+      "positive_appraisal": "Breaks anachronistic 'one design/nature philosopher versus one anti-scientific theologian' narrative and provides a sharp falsifiable standard for Russell’s compressed exposition.",
+      "revision_trigger": "Legally obtain printed Arabic Iqtisad critical edition Ankara1962 pp around proof sections and Ibn Rushd Kashf al-Jabiri1998 pp103–122 page photographs; independent modern scholar assesses whether Ghazali’s argument against beginningless succession in prelude really entails temporal origin. Compare Avicenna possibility/finitude without erasing distinctions.",
+      "source_ids": [
+        "S76",
+        "S80",
+        "S401",
+        "S402",
+        "S403"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R06K-C02",
+      "focus": "同一人类行动究竟由谁产生：安萨里kasb两种能力关系对伊本·鲁世德真实次级致因及神的预知",
+      "russell_locator": "S76 Russell B2 PartII ChX web witness; chapter lacks a faithful mutual presentation of al-Iqtisad-created power and al-Kashf internal/external enabling causes.",
+      "primary_locator": "S402 original Ghazali al-Iqtisad Arabic power chapter lines276–304: human voluntary vs trembling, two powers on one act, God alone creates act and human created power (kasb), movement of hand/bracelet/water and cotton/fire as concomitance rather than produced events; S403 Khalili edited witness p45 on relative possibilities. S401 Ibn Rushd al-Kashf p188–194 original al-Jabiri digitization on external causes and human power; S404 Marmura1994 publisher abstract focused interpretation; S80 SEP Griffel 2026 other Ghazali discussions qualifier.",
+      "strongest_reading": "Al-Ghazali rejects both denying human voluntary power and granting created human power independent production. God directly creates the willing body’s movement and co-created ability; human power relates to it but is not efficient maker. He calls relation acquisition (kasb). He also argues observed generation of movement in another thing is not sufficient to prove one created event produces another, while necessary conditions and custom-associated effects must be distinguished. Ibn Rushd's natural powers can genuinely affect a result if outside causes cooperate and impediments are absent, so natural and psychological causality is not just temporal coincidence, although not isolated self-sufficiency. Both accept accountable behavior and divine overarching causes but offer incompatible mechanisms.",
+      "critical_pressure": "The human power that has no efficient effect looks hard to distinguish from impotence even when distinct phenomenologically (al-Ghazali explicitly tackles this objection); Ibn Rushd’s own desires are triggered by antecedent conditions, pressuring moral alternative possibility. S404 Marmura's strict direct-cause reading is based on a publisher ABSTRACT; do not claim full article read or that it closes Griffel S80 debate about al-Ghazali's entire career. Relative necessity given divine willing or knowledge must not be conflated with absolute event necessity; shared modal vocabulary does not imply shared cosmology.",
+      "positive_appraisal": "A real precise cross-author objection about what 'capacity' and 'cause' mean, not a rhetorical triumph of science over religion; avoids erasing serious liability of each theory.",
+      "revision_trigger": "Get Marmura1994 full paper (including translation and critique of kasb) via legal library, then compare the editor's cited Ankara1962 Ghazali pp80–99; examine al-Juwayni al-Irshad original two-powers critique and Ibn Rushd al-Kashf human agency, especially whether efficacy of power has clear noncircular distinguishing tests.",
+      "source_ids": [
+        "S76",
+        "S80",
+        "S396",
+        "S401",
+        "S402",
+        "S403",
+        "S404"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    }
+  ]
+}

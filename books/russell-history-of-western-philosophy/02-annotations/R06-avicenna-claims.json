@@ -104,18 +104,20 @@
       "arabic_locator": "I.6 p51 S95",
       "russell_reading": "罗素极简篇幅省略可能/现实/原因区分。",
       "argument": "在其自身不能决定存在时，现实存在由进一步原因确定；相对该原因必然。",
-      "critical_pressure": "依赖强因果充足性前提，不可把可能误译成‘随机概率’。 R06-J substantial new directly read historical criticism: Ibn Rushd al-Kashf S401 pp113–114 §55–57 calls Ibn Sina's 'possible in itself, necessary through another' distinction unsatisfactory, asserting that intrinsically possible nature cannot become inherently necessary merely through its cause. We must distinguish Avicenna's conditional/causal necessity from intrinsic necessity before adopting either philosopher's verdict; otherwise risk a MODAL SCOPE equivocation in Ibn Rushd's objection. This is an actual Arabic intra-tradition dispute rather than evidence Ibn Sina was merely an Aristotle transmitter.",
+      "critical_pressure": "依赖强因果充足性前提，不可把可能误译成‘随机概率’。 R06-J substantial new directly read historical criticism: Ibn Rushd al-Kashf S401 pp113–114 §55–57 calls Ibn Sina's 'possible in itself, necessary through another' distinction unsatisfactory, asserting that intrinsically possible nature cannot become inherently necessary merely through its cause. We must distinguish Avicenna's conditional/causal necessity from intrinsic necessity before adopting either philosopher's verdict; otherwise risk a MODAL SCOPE equivocation in Ibn Rushd's objection. This is an actual Arabic intra-tradition dispute rather than evidence Ibn Sina was merely an Aristotle transmitter. R06-K surprising within-tradition control: al-Ghazali Iqtisad original Arabic S402 lines278–280 / edited S403 p45 explicitly states 'possible in itself' and 'necessary in view of eternal willing' despite rejecting philosophical necessary emanation. Relevance is only a shared modal distinction, not proof Ghazali accepts Avicenna's theory of necessary production or his distinction in the exact same chapter/terminology. Intensifies need to distinguish causal condition, modal scope and intrinsic nature in Ibn Rushd's criticism of Avicenna.",
       "positive_appraisal": "把模态地位与因果关系分层是值得保存的实质哲学。",
       "revision_trigger": "核I.6 p52–55和现代模态逻辑对比。",
       "source_ids": [
         "S76",
         "S95",
         "S97",
-        "S401"
+        "S401",
+        "S402",
+        "S403"
       ],
       "status": "provisional",
       "independent_review": false,
-      "last_targeted_review_batch": "R06-J"
+      "last_targeted_review_batch": "R06-K"
     },
     {
       "id": "R06C-C07",
