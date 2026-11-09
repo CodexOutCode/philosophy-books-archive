@@ -97,3 +97,14 @@ p291 no.289以两份**同质**物质微点A、B在同一距离同时具有相向
 **未完成**：两份历史印本关键页图目视（web PDF截图均因体积拒绝）；1780 no.178–179实际完整原文；Wolff《Cosmologia》§§313/318原文；康德1786原印关键页；Issue #73独立第一阶段审稿冻结。不得将任何一项写为通过。
 
 状态：HORVATH1772_INDUCTION_THIRD_LAW_DIRECT_DIGITAL / HORVATH1772_HORSE_EARTH_AND_STONE_EARTH / HORVATH1780_REACTION_NO_NATURAL_PRIORITY / HORVATH1780_PASSIVE_VIS_INERTIAE_REJECTED_PERSISTENCE_RETAINED / MAGNITUDE_Q_BRIDGE_NOT_PROVEN_FROM_NO_PRIORITY / 1780_1786_EVIDENCE_PRIORITY / NO_DIRECT_INFLUENCE_CLAIM / WOLFF_TARGET_UNREAD / ISSUE73_NONBLIND_ONLY / PR66_DRAFT_UNMERGED / NO_K127 / NO_ACTIONS_CI.
+
+---
+
+## 2026-11-10｜1780第64—171—179条：先前未读量值证明已核（非盲续接）
+
+**新完整专题：** [Horváth 1780 n.64→171→178–179 真实证明依赖](./issue73-horvath-1780-n64-n171-n179-proof-dependency-20261110.md)。已取得1780第四版官方整书原文OCR，连续阅读原印p50–51（n.64）、p153–156（n.171）、p164–170（n.176–179与Scholium）；入口 https://www.e-rara.ch/zuz/download/ftpack/plain/15199255 。**纠正前轮H1标记：n.178–179现已直接读到原始数字转录，不再是UNREAD；但原印页图、图形与公式排印仍未目视校验。**
+
+**关键因果链：** n.64借全体物质点同质、具有相同力曲线，明确提出同距两端真实受力等大反向；n.171据此证明内部作用不改变质心；n.178据质心不变导出质量反比的速度变化；n.179乘以质量得等量反向运动量变化，其后Scholium**亲自承认**质心证明还需要成对等力这一额外前提。该推导有实质物质理论资源，不应判作“无前提空洞偷换”；然而把力值等同移至n.64的同质性／力曲线前提，并不等于独立证明了所有真实作用都具备该幅度对称。
+
+**余项真边界：** 1772 Horváth《形而上学》n.145目标原文访问失败，不能凭其引用断言同质性有独立充分证明。2013年Ivica Martinović发表的会议摘要“THE RECEPTION OF BOŠKOVIĆ’S THEORY OF FORCES IN PHYSICA GENERALIS (TYRNAU, 1770) BY IVAN KRSTITELJ HORVATH”（会议材料印刷pp173–174）确认此思想在Bošković力点理论脉络下发展，但此为二手摘要，非n.145原文；不能据此推出康德1758/1786实际读过Horváth。Issue #73首轮审稿仍隔离，PR #66继续Draft，K127暂停、NO CI。
+
