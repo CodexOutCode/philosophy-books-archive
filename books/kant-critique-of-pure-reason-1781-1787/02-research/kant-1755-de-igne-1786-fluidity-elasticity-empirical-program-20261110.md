@@ -163,3 +163,9 @@ Michela Massimi发表文章(2011, 525–543)的公开预印本§§4–5认为Kan
 **FLOW只需加入一次轻量规则**：“写作年、发表年、接受可能性是三件事；几何/静力的可观察一致不能唯一确认微观介质；具体实验数据、模型预测、真实物质的本体地位分开，尤其近代流体的静态阈值与速度依赖阻力不同。”不创造额外审计清单。
 
 标签：DEIGNE1755_WRITTEN_FIRST_PUBLISHED1839 / AA_I_371_376_378_380_384_LATIN_DIRECT / Hales_1705_DE_LA_HIRE_AMONTONS_SOURCE_ANCHORS / HEAT_ETHER_HYPOTHESIS_NOT_CONFIRMED / AA_IV528_530_GERMAN_DIRECT / 1786_ORIGINAL_DERIVED_ELASTICITY / U_TUBE_VISCOUS_COUNTERDIAGNOSIS / EXPERIMENT_ONTOLOGY_DISTINCT / MASSIMI_2009_PREPRINT_TEXT_READ_PUBLISHED2011 / PRINT_FACSIMILE_UNCHECKED / NONBLIND_ONLY / PR66_DRAFT / NO_K127 / NO_ACTIONS_CI.
+
+---
+
+## 2026-11-10｜Hales1727实验原文已补读：旧缺口状态纠正
+
+本报告写成时把Hales1727《Vegetable Staticks》直接实验记录标为“待读”，当时属实；**后续新一轮已实际取得1727初版全文OCR，并视觉核查第六章印页p157、p160、p165**，原始比例、干鲜物质口径和仪器换算参见新[Hales1727 × Kant1755五比例实证核对](./kant-deigne-hales1727-gas-measurement-and-inferential-bridge-20261110.md)。鹿角33/241≈1/7；橡木30/(135-44)≈1/3（用干重，不能错用鲜重）；莱茵酒石144/443≈1/3；硝石空气估重约1/8；人体结石估重>1/2。**实验具体数值所在的p167–179/188–189仍仅OCR，未通过目标页印本视觉校验**。Hales p165已视觉证实直接引Newton《Opticks》Queries30/31；本轮不以此推定Kant1755《论火》在1839公开之前已被同时代引用。
