@@ -1,4 +1,4 @@
-# 唯一状态表（2026-11-09；R06-P真因果身份识别与盲人漏掉光照的反例）
+# 唯一状态表（2026-11-09；R06-R多因共作与数目同一个结果）
 
 状态词：`planned` / `in-progress` / `blocked` / `review` / `merged`。这里的“已备稿”不是“已远端提交”。
 
@@ -10,7 +10,7 @@
 | R03 | P0 | R03-B：对R03-C03作物自身致因的条件式分析；Russell1912原著已证是长期异议；Kant A19/B33、Bxxvi/B307与Oberst2015全文、Allison1978摘要对读 | `in-progress`（10张全provisional/0 verified；来源342；R03-C03已回写；S340和S341实读、S342仅摘要，A/B原印与Russell1945实体仍blocked） | 下轮优先R07真实第三位早期书评全文或R03另一新卡；若需重开R03-C03仅在取得Allison1978完整论证、A/B原印校记、Russell1945/46实页之后；Draft未合并/禁CI |
 | R04 | P0 | R04-F：原R04-C06引文真实来源链，Russell p763–764→WzM§943（1906扩编）→Ludovici1913英译→Nietzsche1885 Nachlass35[76]；后一引独立JGB1886§232；Zittel2021原论 | `in-progress`（8卡全部provisional/0verified；来源373→377） | C06停止同义重复；除非取得1885笔记亲笔、1901/1906初印、Russell1945初印或独审，否则转R05逻辑史/R06伊斯兰哲学原著；PR Draft、禁CI |
 | R05 | P1 | R05-E：Abelard《Dialectica》未来命题、神预知下的模态附着（原拉丁实读）；Buridan I.10 可见拉丁引文与Miquelanti现代时态语义比较（全文专家论文实读） | `in-progress`（A8+B6+C8+D1+E2＝**25张provisional/0verified**；来源定位382→384） | R05-F原完整Buridan van der Lecq1983 QSPH I.10仍未取得合法正文，已按交接转R06-D；待新权限再回测。Russell1945/46/古稿与独审仍blocked。Draft/禁CI |
-| R06 | P1 | R06-Q：新独立作者伊本·鲁世德《تهافت التهافت》第十七问题阿文pp290–292 S412，区分引安萨里与作者“قلت”；自然作用真实≠已知独立充分、必要/通常和完整知识理想分立 | `in-progress`（R06 **37张provisional/0verified**；source_cards **412**；仅新增Q-C01，旧p110同类/同token尚待证） | R06-R优先再找古典作者一手原文对同类型/同一个数目结果提出反证；Russell1945/46、实体伊本·鲁世德印本、古稿、独立学术终审未完成；Draft/禁CI |
+| R06 | P1 | R06-R：Aristotle《物理学》II.3 Greek 195a/195b 与 Aquinas《神学大全》I q105 a5 Latin原文直接对读：同一对象多类型原因、同一现实行动分层共作、替代因果路径下数目同一性须区分 | `in-progress`（R06 **38张provisional/0verified**；source_cards **414**；R06R-C01新增一张，S413–S414两新作者原典） | R06-S优先真正的古典原典关于两个同阶充分生产者／替代因果史中数目同一结果的独立论证；没有新原文就暂停扩卡；Russell1945/46实体、古稿、独立学术终审仍blocked；Draft PR#41/禁CI |
 | R07 | P1 | R07-H：从孔德《实证政治体系》1852卷II后世选编中直接读作者原语、成功图核选本编辑p51–54/58–59，和密尔1865直接对读精神/世俗权力、普遍教育及科研自由；原R07G-C03/R07D-C03已修 | `in-progress`（总来源356→357；R07仍29卡全provisional/0verified；不把教士精神权力误读为亲任政府，同时保留教育/舆论控制的风险；Comte某具体科研禁令仍待原印出处） | R07此题有闭环，下一批优先切换R04尼采或R05逻辑谱系一手争论；只在取得Comte科研禁令原段或Russell1946 UK初印/独立专家审读后重开此题；Draft、禁Actions/CI |
 | T01 | P1 | OCR、文本版本/页标双向索引和引用管理 | `planned` | 有权使用的底本文件、单次抽样人工验证 |
 | T02 | P2 | 章际论证网与可编辑源图 | `planned` | 累积 ≥3 个审定 dossier，非凭假设生成因果边 |
