@@ -289,3 +289,16 @@ R02-W优先查有独立校勘注释的OCT/Diès希腊版对应两处；如果拿
 **交付**：[正文](02-annotations/R06-s-suarez-two-total-causes-and-counterfactual-numeric-identity.md)｜[多层结论矩阵](03-comparisons/R06S-SIMULTANEOUS-VS-DISJUNCT-CAUSE-MATRIX.md)｜[两机器候选卡](02-annotations/R06S-suarez-numeric-effect-and-total-causes-claims.json)｜[访问范围与未做的校验](05-audit/R06S-ACCESS-LOG.md)｜[S415源记录](01-sources/source_cards.json)。R06 **38→40张provisional/0verified**；source_cards **414→415**；原PR#41继续Draft、不Ready、不合并、不触发Actions/CI。
 
 **R06-T更优方向**：追真正有拉丁原文的Ockham自身`causa totalis`与`idem effectus numero`表述，而不是把Suárez转引当Ockham独立一手；若合法文本仍难取，就转回Russell的实际相关章节逐句评析，停止以同一因果问题无谓扩卡。
+
+
+## R06-T｜奥卡姆本人“充分原因”与“自然双总因”的内部张力（2026-11-10）
+
+**真正新证据**：直接读奥卡姆第三卷《句集评注》第一问现代编辑拉丁文印p18–21，S416 [OTh VI 1982网页OCR](https://www.scribd.com/document/396750898/William-of-Ockham-Opera-Theologica-Vol-06)，而非只读Suárez或Wodeham转述。先明确标注Scotus反论（单一结果同阶不可有两个totalis）、再看奥卡姆反驳（两太阳、两火各自足够且同一个`effectus numero`，以及两个足以维持同一静止的人）；现代编辑的分节提示并非作者亲书，正文有传本`idem...numero`省略的校勘注。
+
+另S417 Klocker1960 *The Thomist* 23(1) **PDF印页109/索引108成功截图**，明确逐字引Ockham *Quodlibeta* I.1（据其称1491版）区分`causa totalis`一义是**充分**、二义是**不可缺少的praecisa**，只有第二义“两排他的总因”矛盾。**1491原书叶没有打开**，虽然Salamanca/ULiège馆藏目录确认数字扫描；1960 PDF脚注`color`与现代Wey1980被其他研究者转引的`calor`只是发现待证差异，不是已校定异文。
+
+**反向限制不可隐去**：S416 OTh VI p19**现代编辑脚注**引旧IV q10 J（1495 Lyon版）Ockham称两个自然总因产生同一效果不可能；S418 Brower-Toland2017 [可读全文预印](https://philarchive.org/archive/BROCAM-4)明确将现代原文定位 *Reportatio IV* q12 **OTh VII 249–250**，以及*II* qq12–13 **OTh V 288–289**，把神学绝对可能/实际自然因果的“适于源于特定因”分开。后两段本批**只读现代论文的精确引述与解释，没有读OTh VII/V原文**。旧1495 IV q10J与现代q12题号映射亦未证；不能在没读原典时宣布同一思想必然自相矛盾或者完全和解。
+
+本轮新R06T-C01/C02两张provisional：40→**42张、0 verified**；总源415→**418**。研究交付：[一手原文与限定正文](02-annotations/R06-t-ockham-total-cause-two-senses-and-internal-natural-causation-tension.md)｜[矩阵](03-comparisons/R06T-OCKHAM-TWO-SENSES-NATURAL-MODAL-MATRIX.md)｜[机器卡](02-annotations/R06T-ockham-totality-natural-causation-claims.json)｜[审实读边界](05-audit/R06T-ACCESS-LOG.md)。
+
+**R06-U实际任务**：拿到并逐字读 OTh VII(1984) IV q12 pp249–250、OTh V(1981) II qq12–13 pp288–289，独立对照旧1495 IV q10J；另争取1491 Quodlibeta I1原影印页/1980 Wey OTh IX p8一页以处理`color/calor`及完整原因上下文。若材料不通，转Russell印本章节实际批判，而不是重复刷理论卡。PR#41保留Draft，禁CI，不改其他分书、不合并。
