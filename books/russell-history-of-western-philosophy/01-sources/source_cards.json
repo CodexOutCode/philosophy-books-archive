@@ -3683,6 +3683,45 @@
       "read_scope": "2026-11-09 R06-L read Cambridge Core official abstract of Mokdad Arfa Mensia, 'Regards d’Ibn Rushd sur al-Juwaynī: questions de méthode', Arabic Sciences and Philosophy, published online 10 Aug2012 (print volume issue metadata as displayed); abstract studies relationship of kalam and falsafa, calls al-Juwayni al-Aqida al-Nizamiyya methodological evolution, notes Ibn Rushd al-Kashf critiques predication/creation, unity, human agency, and possible influence on al-Ghazali. No full paper, no specific Jaabiri page from it read. Interpretive competitor to simplistic 'entire school simply becomes another' narrative, not primary medieval evidence.",
       "supports": "Relevant specialized research context for the cross-author questions, and reason to examine genre, change and reception cautiously.",
       "does_not_support": "Direct full-text academic support for every claimed causality detail, proof that Ibn Rushd directly read al-Nizamiyya manuscript or borrowed its argument, chronology of specific revisions conclusively proven."
+    },
+    {
+      "id": "S409",
+      "type": "Mankdim_Sheshdiw_Taliq_Sharh_al_Usul_al_Khamsa_online_Arabic_attributed_to_Qadi_Abd_al_Jabbar",
+      "url": "https://ablibrary.net/book_content/b/9281/286?lang=ar",
+      "additional_urls": [
+        "https://ablibrary.net/book_content/b/9281/260?lang=ar",
+        "https://ablibrary.net/book_content/b/9281/261?lang=ar",
+        "https://ablibrary.net/book_content/b/9281/262?lang=ar",
+        "https://ablibrary.net/book_content/b/9281/253?lang=ar",
+        "https://ablibrary.net/book_content/b/9281/255?lang=ar",
+        "https://ablibrary.net/book_content/b/9281/287?lang=ar"
+      ],
+      "access": "DIRECT_ARABIC_CLASSICAL_COMMENTARY_DIGITIZED_TEXT_SITE_568_PAGE_PAGINATION_AUTHOR_MISATTRIBUTED_NO_PHYSICAL_FACSIMILE",
+      "read_scope": "2026-11-09 R06-M directly read classical Arabic digital commentary on five principles, site book9281 labels pages253,255–257,260,262–264,283,286–287; web search snapshot retrieved p261 in full enough to identify argument, but web.open p261 returned HTTP521, so not photographically/independently audited. Central p286 permits act/effect under earlier created power even after agent's present power ceases, shooter dying before arrow hits; p262 explicitly separates initial direct acts and downstream mediated effects and says blockers can stop downstream cause's producing effect; p260–261 classifies competing Mu'tazili naturalistic positions attributed to al-Jahiz, Ma'mar, Thumama and rejects exclusion of voluntary agency; p287 treats choosing not to act as grounds for blame/praise. Site mislabels author Qadi Abd al-Jabbar, whereas later philological consensus identifies text as Mankdim Sheshdiw's teaching/commentary (Ta'liq) of Qadi's lost Sharh (S411). Site labels 568 pages vs Abd al-Karim Uthman's 1965 829 printed pages: p286 refers to SITE PAGINATION, not unverified Cairo1965 printed p286.",
+      "supports": "Real direct historical Sunni-Mu'tazili controversy rejoinder in authorial Arabic commentary mediated by Mankdim, against Juwayni argument dead shooter; conditional actual agency under cause/obstacle and distinction direct/mediated; illustrates authorship attribution trap.",
+      "does_not_support": "Literal autograph quotation from Qadi Abd al-Jabbar, exact wording from his lost Sharh, 1965 printed p286 physically read, any medieval manuscript collated, modern full academic judgment."
+    },
+    {
+      "id": "S410",
+      "type": "Qadi_Abd_al_Jabbar_al_Mughni_volume_9_al_Tawlid_authentic_author_work_direct_Arabic_online_digitization",
+      "url": "https://ablibrary.net/book_content/b/9450/148?lang=ar",
+      "additional_urls": [
+        "https://ablibrary.net/book_content/b/9450/7?lang=ar",
+        "https://ablibrary.net/book_content/b/9450/169?lang=ar"
+      ],
+      "access": "DISTINCT_VERIFIABLE_GENUINE_QADI_AUTHOR_ARABIC_VOL9_DIGITAL_PAGE_READ_EXCERPT_NOT_PHYSICAL_PRINT_OR_MSS",
+      "read_scope": "2026-11-09 R06-M read authentic Qadi Abd al-Jabbar al-Mughni fi abwab al-tawhid wa'l-adl volume9 al-Tawlid, digital opening chapter index p7 on differentiated direct acts and effects outside locus of power, with editor's own correction notes, p148 actual author Arabic on arrow/stone and momentum-like ('i'timad') competing upward/downward derived effects, example numbers 1000→900→800 and blocking resultant forces; p169 table of contents clearly lists vol9 al-tawlid, chapters p11,15,25,37,64 etc. The content pages p37/64/11 when directly opened yielded inaccessible; did not claim to read full chapters. Bibliographic physical copy volume9 verified in other libraries; the site text p148 is NOT a photographic print page, and ancient source must not be equated word for word with Mankdim's paraphrase S409.",
+      "supports": "Primary author triangulation that Qadi himself systematically studied generated effects outside direct bodily capacity and mechanisms depending on opposing tendencies/obstacles, with vol9 provenance. Distinguishes genuine author's extant Mughni from Mankdim derivative commentary.",
+      "does_not_support": "That Qadi himself used exactly the living/dead shooter formulation now only read from Mankdim commentary p286; a modern physical critical edition fully checked, a scientific modern mechanics theory, entire volume9 text read."
+    },
+    {
+      "id": "S411",
+      "type": "Ansari_Thiele_2024_SSR_original_research_Mankdim_attribution_1965_misattribution",
+      "url": "https://brill.com/view/journals/ssr/8/1-2/article-p260_6.pdf",
+      "access": "FULL_OPEN_ACCESS_ACADEMIC_ARTICLE_TEXT_AVAILABLE_ONLY_INTRO_AND_BIBLIOGRAPHY_READ_PDF_WEB_SCREENSHOT_ATTEMPT_DISABLED_ERROR",
+      "read_scope": "2026-11-09 R06-M read Hassan Ansari and Jan Thiele 'A Twelfth-Century Controversy on Mankdim’s Ta'liq Sharh al-Usul al-khamsa...', Shii Studies Review 8 (2024), pp260–288, publisher PDF text opening pp260–262 and relevant bibliography pp287–288, web PDF screenshot index1 was attempted and returned DisabledError so NO VISUAL PAGE CHECK. Opening printed pp261–262 summarizes Daniel Gimaret1979 correction: widely circulated 1965 Abd al-Karim Uthman ed issued as Qadi Abd al-Jabbar Sharh al-Usul al-khamsa is actually Mankdim Sheshdiw (d ca1034) recension/lecture commentary of Qadi Abd al-Jabbar (d1025) own lost Sharh, ultimately on his five principles; bibliography identifies Mankdim Sharh ed Uthman Cairo 1965. Article notes source chain via students and later commentary, and does not claim all Mankdim paraphrase lines are literally Qadi's words. Cross independently Wilferd Madelung Iranica1982 updated2018 and Fatih Han Brill modern research text but no new source cards for same single provenance fact.",
+      "supports": "Critical authorship/provenance correction essential to R06-M, and methodological difference between lost original sharh, student lecture transcription and independent Qadi al-Mughni volume9, not just publisher metadata.",
+      "does_not_support": "Specific medieval manuscript for S409 p286 direct physical view, proof Qadi original Sharh wording at arrow passage, screenshot visually verified, all 2024 article pages read."
     }
   ]
 }

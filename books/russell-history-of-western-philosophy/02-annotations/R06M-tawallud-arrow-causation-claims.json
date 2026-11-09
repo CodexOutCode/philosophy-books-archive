@@ -1,0 +1,48 @@
+{
+  "batch": "R06-M",
+  "schema_version": "0.1",
+  "status": "provisional_not_independently_reviewed",
+  "previous_r06_claims": 30,
+  "added_r06_claims": 2,
+  "total_r06_claims": 32,
+  "claims": [
+    {
+      "id": "R06M-C01",
+      "focus": "射手死后箭仍造成伤害：朱韦尼《الإرشاد》与曼克迪姆《五原则释义》在行动现在时、过往能力及派生因果归属上的直接对答",
+      "russell_locator": "S76 Russell History of Western Philosophy Book II PartII Ch X web witness on Arabic-to-Latin transmission only, not Russell quoting either Arabic thinker.",
+      "primary_locator": "S406 Juwayni al-Irshad site p96 initial original Arabic; S409 Mankdim Ta'liq Sharh al-Usul al-Khamsa site p286, p262, p287 original Arabic via digitized 568-page text (NOT original Qadi autograph); S411 Ansari/Thiele2024 source history correction.",
+      "strongest_reading": "Juwayni p96 challenges Mu'tazili tawallud by presenting arrow shot before shooter dies and later inflicted mortal damage as absurdly an ongoing 'act of deceased'. Mankdim's Mu'tazili commentary p286 explicitly responds that ability may precede an act and may even vanish (including the actor dying) before an arrow causes the hit: present living capacity at the delayed outcome is NOT necessary to attribute mediated effect to earlier agent. Text p262 distinguishes effect via intermediate cause and blockers. Modern analytic disambiguation: agent's executing action at t0, transferred physical efficacy persisting t1, and liability/merit of downstream t2 must not be collapsed. The competing authors frame the SAME rare case with opposite commitments, allowing actual adjudicable philosophical disagreement.",
+      "critical_pressure": "Mankdim's argument must establish when the intermediate event remains an outcome of first choice rather than another cause and how distant long-term consequences are bounded, not merely use shooter intuitive example. Juwayni might be addressing strict present-tense fi'l rather than historical causal relation; his p96 also has two other substantive objections concerning necessary cause and divine power, not just the emotional example. Neither text is manuscript-verified or proof they read each other; Mankdim commentary is historically later than judge but earlier than Juwayni likely, not verified direct literary influence.",
+      "positive_appraisal": "First real direct classical counterargument closes previous 'no positive school original' research gap, and reveals why modern delayed-causation examples are not anachronistic inventions. Balanced recognition of theological and argumentative sophistication.",
+      "revision_trigger": "Obtain Qadi Mughnī volume9 full author sections pp37–86 and Mankdim 1965 829-page 1965 print to map digitized site p286; determine actual Mu'tazili causal limits for injury-years later; compare Juwayni original Irshad edition p96 physical text. Do not declare p286 original quotation by Qadi.",
+      "source_ids": [
+        "S76",
+        "S406",
+        "S409",
+        "S410",
+        "S411"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R06M-C02",
+      "focus": "派生因果并非绝对必然：障碍、原因与结果不同实体、当前意愿与外部自然过程的归属及原文作者学史校正",
+      "russell_locator": "S76 web Russell ChX general Arabic-philosophy characterization; this concerns a technically elaborate causal analysis that Russell's brief history does not develop.",
+      "primary_locator": "S409 Mankdim Ta'liq digitally paginated pp260–263 (opponent Jaḥiẓ, Maʿmar, Thumāma classified, non-equivalence of natural action/no agent vs voluntary downstream), p261 web search excerpt, p262 direct read 'a hindrance may prevent generated effect; direct and intermediate productions both attached to chooser'; p286–287 power pre-exists action and its loss before downstream hit; S410 authentic al-Qadi Mughnī vol9 al-Tawlīd (digital text p7, p148 and p169 contents) on obstructing/weakening generated upward momentum from opposing tendencies; S411 critical authorship provenance.",
+      "strongest_reading": "The Mu'tazili case rejects two easy extremes: (a) any effect following a cause is necessary in the unqualified sense and therefore outside voluntary agency, (b) every generated result is an event without responsible producer. It argues choices set initiating conditions, downstream effects are attributed through causal mediation, and an independently arriving blocker may cancel a result; p262 explicitly distinguishes a generated effect from the strict philosophical effect of a fully sufficient cause. A separate genuine Qadi treatise discusses effects in matter under opposing impulses and quantitative-like weakening; do NOT equate it with modern dynamical mechanics.",
+      "critical_pressure": "That choice first initiated a causal chain does not license assigning indefinitely remote results to chooser without considering interventions, independent agents, probability and responsibility. In the first commentary, actor/source may be a mediated para-commentator Mankdim rather than original Qadi; modern online 'author' labels persistently wrong. The direct Qadi Mughnī vol9 p148 demonstrates school causal analysis but not the identical shooter-dies sentence; the first printed Mankdim edition 1965 had 829 pages whereas site's repagination has 568, so page numbers cannot be silently substituted. Natural causality as self-sufficient ontology was itself disputed within Mu'tazili schools (pp260–261; Jahiz/Ma'mar/Thumama) and cannot be flattened into one movement.",
+      "positive_appraisal": "Technical original-language philosophical content within Islamic kalām on conditional causes, agency, natural powers and authorship; squarely challenges purely derivative-transmitter stereotypes while preserving Russell's narrative scope.",
+      "revision_trigger": "Read authentic Qadi al-Mughnī vol9 original pp37–64 legally with actual scan, and later critical 1965 Mankdim original printed image; test whether 'blockers' are random independent conditions or agent-controlled, and read explicit medieval limits on attribution of indirect harm. Prefer actual new original text over a new audit series.",
+      "source_ids": [
+        "S76",
+        "S406",
+        "S409",
+        "S410",
+        "S411"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    }
+  ]
+}

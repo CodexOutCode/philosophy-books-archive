@@ -32,7 +32,7 @@
       "russell_locator": "S76 Russell BookII/PartII/ChX unverified print web transcription; this is a new cross-author philosophical historiography case, not Russell's word-for-word original.",
       "primary_locator": "S406 al-Irshad Arabic paginated pp94–96, especially p95 pushed stone and p96 arrow continues after shooter's death; S407 al-Aqida al-Nizamiyya edited PDF author Arabic pp99–105 (printed text, no successful screenshot), editor foreword2003; S405 al-Shamil p62 & pp193/202; S408 Mensia2012 Cambridge official abstract; cross Ghazali Iqtisad S402 and Ibn Rushd al-Kashf S401.",
       "strongest_reading": "Al-Irshad first argues human capacity is not efficacy over displaced moving stone or generated consequences after death of shooter; it uses the death interval to claim posthumous harm cannot be the ongoing ACT of a dead producer. Later-attributed al-Aqida al-Nizamiyya explicitly says treating created human capacity as entirely effectless collapses the grounds for commands/reward/blame; it claims actions DO occur through created powers, while God creates powers, motives, enabling conditions, and knows actions. The contrast is strong at text level, and modern editor/scholar treat it as intellectual evolution rather than only stable school orthodoxy.",
-      "critical_pressure": "The after-death example equivocates between current action, enduring past causal efficacy and moral/legal responsibility, since a cause need not exist at the effect's time; Juwayni gives an argumentative challenge not a demonstration that delayed causation is impossible. Later position remains dependent on God for the very conditions and desires: effective capacity need not establish unconditioned libertarian freedom. Nizamiyya editorial PDF text layer web screenshots returned NO REFERER, so no false print-image verification, and editor's inference about chronological late stance is not independently dated by manuscripts. Mensia 2012 S408 is publisher abstract only; no complete external expert review.",
+      "critical_pressure": "The after-death example equivocates between current action, enduring past causal efficacy and moral/legal responsibility, since a cause need not exist at the effect's time; Juwayni gives an argumentative challenge not a demonstration that delayed causation is impossible. Later position remains dependent on God for the very conditions and desires: effective capacity need not establish unconditioned libertarian freedom. Nizamiyya editorial PDF text layer web screenshots returned NO REFERER, so no false print-image verification, and editor's inference about chronological late stance is not independently dated by manuscripts. Mensia 2012 S408 is publisher abstract only; no complete external expert review. R06-M directly obtains a genuine historical Mu'tazili rebuttal: Mankdim Sheshdiw's Ta'liq Sharh (S409 site's p286) explicitly admits shooter may die before arrow's delayed strike while holding earlier power accountable for mediated effect, with p262 distinguishing blockers from necessary-with-no-blocker effects; Juwayni al-Irshad p96 S406 instead treats attribution as absurd. This presents an explicit opposing SOURCE, not merely our modern causal intuition. But S409 has long been misattributed in 1965 print to Qadi Abd al-Jabbar: Ansari/Thiele2024 S411 confirm the text as Mankdim's derivative lecture paraphrase, so NEVER mark p286 as verbatim Qadi. Qadi genuine al-Mughni vol9 S410 supports the school background without certifying the identical dead-shooter phrasing.",
       "positive_appraisal": "Provides an actual reason internal kalam theorizing evolved under normative/causal pressure; independent philosophical criticism of delayed effects rather than copy-paste 'three school opinions' and refines the comparison with both Ghazali and Ibn Rushd.",
       "revision_trigger": "Visually collate legitimate 2003 Zubaydi Nizamiyya print pp99–105 and independent Arabic editions/al-Irshad original print; seek full Mensia2012 article, primary dated manuscript evidence to establish chronology, and a principled notion of distributed causal agency across temporal delay.",
       "source_ids": [
@@ -42,10 +42,15 @@
         "S405",
         "S406",
         "S407",
-        "S408"
+        "S408",
+        "S409",
+        "S410",
+        "S411"
       ],
       "status": "provisional",
-      "independent_review": false
+      "independent_review": false,
+      "last_targeted_review_batch": "R06-M",
+      "review_note": "Direct opponent p286 read, authorship corrected by 2024 critical study, not proof earlier Juwayni viewed this exact Ta'liq. Both texts remain provisional as physical editions uncollated."
     }
   ]
 }
