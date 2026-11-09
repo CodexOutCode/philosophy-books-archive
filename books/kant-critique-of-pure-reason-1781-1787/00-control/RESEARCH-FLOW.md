@@ -1,4 +1,4 @@
-# RESEARCH-FLOW｜《纯粹理性批判》原典研究执行流程 v1.6（v1.0核心规则兼容）
+# RESEARCH-FLOW｜《纯粹理性批判》原典研究执行流程 v1.7（v1.0核心规则兼容）
 
 **状态：** ACTIVE / OPERATIONAL SOP / v1.6 REVERSIBLE_INTERVENTION / HISTORICAL_MEASUREMENT_INFERENCE / EXPERIMENTAL_IDENTIFIABILITY / GDMN PHYSICAL-LAW BRIDGE  
 **建立：** 2026-11-04  
@@ -482,3 +482,32 @@ Hales1727的气体排水与估重非常扎实，却未穷尽“不同材料出�
 **有界下轮深轴**：Priestley1774真正区分多个“空气”种类的实验（尤其气体对燃烧、生命及植物的不同作用），或Black本人[Pg43–46]与Geoffroy亲和力表如何解决二组相互竞争的反应；不为比较而扩展全部18世纪化学年表。广轴继续Kant AA IV530/534的哲学结构及实验分类。两个分支不合并；非盲研究在research/issue73-nonblind-source-audit-20261105，**不能向Issue #73未冻结的独立首审提供**。不启动K127，PR #66仍Draft，绝不创建/启用/运行/触发Actions/CI。
 
 状态：FLOW_V1_6_REVERSIBLE_INTERVENTION / CHEMICAL_SPECIFICITY_OVER_RAW_GAS_QUANTITY / RESIDUAL_NOT_PERFECT_RECOVERY / OPERATIONAL_IDENTITY_NOT_MOLECULAR_IDENTITY / V1_5_MEASUREMENT_RETAINED / NO_EXTRA_APPROVAL / BLIND_SEPARATE / NO_ACTIONS_CI。
+
+---
+
+## 21. v1.7｜“版本时间轴—多指标验证—收集器选择性”的研究扩展（2026-11-10）
+
+继续v1.1深轴/广轴与五岛、v1.2 G-D-M-N、v1.3模型可思/现实、v1.4模型区分、v1.5仪器→换算→解释、v1.6可逆干预。**新增的是一条应由原典实质成果触发的研究逻辑，不增加审批，也不要求对所有旧报告重做新表。**
+
+### 21.1 同一个思想史事实可能有四种不同日期
+
+读自然科学原典，不要把**实际实验日、首次期刊报告、专书初版、第二版补记/后来的更完整发现**合并为一个日期。典型案例：Priestley1772年有亚硝气和植物恢复空气的实验/报告；1774伦敦第一卷初版仅能从本轮馆藏核版本、目录；我们**连续读到的是1775修订第二版**，其中作者自己明确说某项亚硝气反应的后续缓慢缩减**在第一次发表相关论文时尚未观察到**。因此绝对不能把1775补充的数字未经核对就指作1772实验最初文字或1774首印已含。后来所谓脱燃素空气1774年制取、1775年发表，不能倒装进1774第一卷既有论证。
+
+需要核跨版时优先抓真正改变理论认识的语句；没有目标旧版实质正文就标“METADATA_ONLY／UNVERIFIED_VARIANT”，不逐段制造虚构的异文表。**这也适用于康德A/B两版以及1755《论火》1839首刊的写作/传播区别。**
+
+### 21.2 一个“气体好坏”指标未必能代替另一个
+
+实验性状至少分开：**C燃烧、R呼吸、N亚硝气反应、S溶剂/化学吸收**。Priestley1775第二版补注说有气体可以使蜡烛烧得很好，却不能据此认定动物也能呼吸；植物恢复烛烧与腐败动物空气恢复也非每次同样成功。故研究不应把单一个C或N读数自动当成完整的“空气纯度”；要问所判断的**性质、实验条件、试剂的反应性**是否与目标一致。
+
+### 21.3 容器和收集液可能成为实验的主动筛子
+
+Priestley将碱性/酸性气体先保留在水银槽中，在水槽会被吸收。**观测不到某气体≠源物质未产生过该气体**，因为收集过程可将样品变成另一物或移入液相。遇到实验归纳证据，先辨析收集介质、装置漏气、溶解度、伴生气体；只有它们实质改变结论才详细展开，不另建官僚化“测量门”。
+
+### 21.4 强研究怎样继续扩展视野
+
+本轮非盲专题路径（不在PR #66此分支文件树内）：
+`research/issue73-nonblind-source-audit-20261105/books/kant-critique-of-pure-reason-1781-1787/02-research/kant-priestley-1774-1775-air-assays-vegetation-version-gates-20261110.md`。
+
+下一深轴优先Priestley1775**第二卷**脱燃素空气的燃烧、动物与亚硝气量度原典，要求区别1774实验发生与1775发表；广轴可转Ingenhousz1779日照/植物呼吸原典，或Kant1786 AA IV530/534化学规律的经验必要性。第一阶段Issue #73独立盲审不得预读此作者侧报告或研究FLOW的裁决部分；PR #66仍Draft，K127暂停，禁创建/运行/触发Actions/CI。
+
+状态：FLOW_V1_7_EVENT_PUBLICATION_REVISION / FUNCTIONAL_ASSAY_NON_EQUIVALENCE / COLLECTOR_SELECTION_BIAS / DEEP_AND_BROAD_CONTINUE / NO_EXTRA_APPROVAL / NONBLIND_QUARANTINE / NO_ACTIONS_CI。
