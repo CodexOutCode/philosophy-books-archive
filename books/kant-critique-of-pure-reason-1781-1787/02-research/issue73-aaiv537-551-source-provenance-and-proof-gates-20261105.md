@@ -2044,3 +2044,17 @@ books/kant-critique-of-pure-reason-1781-1787/02-research/issue73-aaiv539-541-wei
 **两个独立对照任务**：同一测试体换吸引源以测源强度；同一吸引源换称量物以测响应；自由二体互吸可测双方运动。前两种比值不能自动相互替换，第三种若预先把动量变化等量写入质量校准，就不可再假装严格无环证明了第三律。AA IV541“吸引者自己的速度正比于自己部分多寡”仍需固定控制条件并核查其具体可操作意义；Ellington/Friedman两译均保留这一难句，Bennett 2017附页将其列为释义困难，不足以凭现代物理直觉直接判康德错。
 
 **后续优先**：有新材料时实物复核1786初印本AA IV540–541或取得Carrier 2001完整付费研究章节后再审这个难句；没有新源勿机械重复同一反模型。Issue #73第一阶段审稿仍不可预读非盲研究；PR #66维持Draft、K127未启动、不运行或触发CI。
+
+
+---
+
+## 2026-11-09｜Duncan1984与Stan之争的双轴裁决：有真实动力≠等强已证
+
+**最新专题研究**：books/kant-critique-of-pure-reason-1781-1787/02-research/issue73-aaiv539-541-weighing-recoil-mass-independence-20261109.md 第七节，commit 7ba1b37ef6514d10a09dd3ff99aa67b44d1cb71b。读者直接在该文查看详细来源/论证；本处只保留防断点结论：
+
+- Duncan, “Inertia, the Communication of Motion, and Kant’s Third Law of Mechanics”**原刊1984**（并非Cambridge网站所示在线2022出版的新论文），出版社**只读摘要**：认为AA IV545–549碰撞分析实质上纯运动学、未纳入动力学因果机制。
+- Stan, “Rebellious Wolffian: Kant’s Philosophy of Mechanics in 1758”公开作者PDF的第16–21页**实际阅读解析文本**，注50–51直接点名反对Duncan：强调康德1758→1786中真实机械运动力及动力学力的连续性，以及反对把运动从A“倒入”B的transfusionism。该PDF截图403，不写“目视出版页”。
+- **必须双轴审理**：O，康德是否把真实动力、抵抗、吸引和机械运动力纳入理论？AA IV496/497/518/536/541的正面证据很强。Q，这些真实力前提是否已经在AA IV545–549**无环推出双方量值等同**？仍开放。不能从O肯定跳到Q通过，也不能从Q开放倒推O不存在。
+- Stan还指出18世纪康德在碰撞力的数学度量中采用过mv，而Newton的impressed force涉及动量变化；因此AA IV541的Kraft、bewegende Kraft、Wirkung不应不加语境全部等同现代F=dp/dt，更不能把数学上等mv的构造自动当成普遍真实等强的证明。
+- 新发现Carrier2001全文或许有Bielefeld PUB-ID 2457229机构记录，但机构页面Anubis阻挡，**尚未读正文**；1786原印仍未目视。不得用这两个缺源假证实结论。Issue #73独立盲审仍隔离未启动，PR #66继续Draft，PR #62冻结，K127暂停，禁止GitHub Actions/CI。
+
