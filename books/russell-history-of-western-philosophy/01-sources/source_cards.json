@@ -4127,6 +4127,49 @@
       "read_scope": "2026-11-10 R05-G read Stanford Encyclopedia of Philosophy Peter Frederick Strawson §2 (2023 revision) lines49–74, Russell quantificational uniqueness and ordinary use/identifying reference, 1950 Strawson main criticisms of existence asserted versus presupposed and reference failure; chapter notes debate whether ordinary-use reasons really demolish the formal analysis and later Strawson1964 nuances. Not equate survey with original authors.",
       "supports": "Independent nuanced academic interpretation that semantics and pragmatics aims may diverge, prevents simplistic Strawson-wins or Russell-wins conclusions.",
       "does_not_support": "Independent peer-review of project cards, exact printed primary quotations from original 1950 or 1957 without own checks."
+    },
+    {
+      "id": "S445",
+      "type": "Kant_Kritik_der_reinen_Vernunft_A_1781_original_German_derived_e_text_A716_arithmetic",
+      "url": "https://www.gutenberg.org/cache/epub/6342/pg6342-images.html",
+      "additional_urls": [
+        "https://kant.bbaw.de/de/abt-i/die-drei-kritiken",
+        "https://clarin.bbaw.de/de/objects/dta%3A575/"
+      ],
+      "access": "DIRECT_PRIMARY_KANT_1781_A_AUTHOR_GERMAN_TEXT_DERIVATIVE_GUTENBERG_FULL_TRANSCRIPTION_NOT_VISUAL_ORIGINAL_IMPRESSION",
+      "read_scope": "2026-11-10 R05-H directly read 1781 first-edition-derived German full e-text at section Transzendentale Analytik der Grundsätze / Axiome der Anschauung, text web lines874–891; traditional A716ff: 7+5=12 is synthetic not mere analysis, an individual Zahlformel not universal geometry axiom, mathematics' objective validity for phenomena through a priori synthesis. Project Gutenberg generated 2004/updated2020 from Projekt Gutenberg-DE, not original 1781 printed page image collated. BBAW official archive lists actual first edition digitization, but its image not inspected.",
+      "supports": "Independent actual 1781 A author passage has 7+5=12, not an exclusively 1787 B first-introduced illustration; A passage is linked to mathematical application to appearances.",
+      "does_not_support": "1781 physical imprint verified by page image, all A/B variants line-by-line collated, Kant empirical hand counting causes arithmetic necessary truths."
+    },
+    {
+      "id": "S446",
+      "type": "Kant_KrV_B_1787_Introduction_V_B15_B16_author_German_later_editorial_transcription",
+      "url": "https://projekt-gutenberg.org/authors/immanuel-kant/books/immanuel-kant-kritik-der-reinen-vernunft-2-auflage/chapter/10/",
+      "additional_urls": [
+        "https://kant.bbaw.de/de/abt-i/die-drei-kritiken"
+      ],
+      "access": "DIRECT_KANT_B1787_AUTHOR_GERMAN_TEXT_LATER_MEINER1990_EDITION_WEB_NOT_VISUAL_1787_FIRST_B_PRINT",
+      "read_scope": "2026-11-10 R05-H read B1787 Introduction V directly original German paraphrase 'Summe von 7 und 5' 7+5=12, distinction between analytic dissection and successive synthesis of five units using fingers/points pure intuition. Online edition identifies Felix Meiner Verlag 1990 as printed work; B15–16 standard page anchor supported via critical edition/modern English discussions. Not 1787 first B page-image verified.",
+      "supports": "B1787 more explicit systematic introductory synthesis-vs-analysis claim, pure mathematics a priori/non-empirical and constructive intuition even when using fingers as visualization aid.",
+      "does_not_support": "The only occurrence of 7+5 formula (already in A1781), Kant says arithmetic merely observes 5 fingers physically, original 1787 page image collation done."
+    },
+    {
+      "id": "S447",
+      "type": "Gottlob_Frege_Die_Grundlagen_der_Arithmetik_1884_original_German_full_transcription_sections_3_5_6_87_91",
+      "url": "https://www.gutenberg.org/files/48312/48312-h/48312-h.htm",
+      "access": "DIRECT_FREGE_1884_AUTHOR_ORIGINAL_GERMAN_COMPLETE_WORK_MODERN_PROJECT_GUTENBERG_TRANSCRIPTION_NOT_ORIGINAL_PRINT_FACSIMILE",
+      "read_scope": "2026-11-10 R05-H directly read complete relevant 1884 German Frege Foundations §§3,5,6,87–91 and preface. §5 attacks Kant treating each numerical formula unprovable, using 135664+37863=173527 and criticizes empirical fingers idea; §6 Leibniz apparent 2+2=4 proof conceals associative step a+(b+c)=(a+b)+c; §87 arithmetic analytic/logic extension; §88 analytic judgments can genuinely expand knowledge, concept definitions exceed trivial containment; §89 explicitly credits Kant analytical/synthetic distinction and geometry synthetic a priori; §90 candidly says only probability of analytic arithmetic because complete uninterrupted purely logical proof not delivered, §91 Begriffsschrift method to repair. Modern HTML e-text 2015/2024, author original text not physical 1884 original page collation.",
+      "supports": "Direct author-first primary Frege/Kant debate with proof-specific gap and Frege own research status, nuance on analytic informative and merits of Kant geometry.",
+      "does_not_support": "1884 Frege completely finished formal proofs of all arithmetic, original source 1884 print leaf scrutinized, Frege's philosophy identical to 1945 Russell verbal triviality."
+    },
+    {
+      "id": "S448",
+      "type": "Bertrand_Russell_Introduction_to_Mathematical_Philosophy_1919_author_English_corrected1920_second_printing_e_text",
+      "url": "https://courses.umass.edu/klement/imp/imp.html",
+      "access": "DIRECT_RUSSELL_ORIGINAL_1919_WORK_AUTHOR_ENGLISH_WEB_CORRECTED_EDITORIAL_TEXT_BASED_ON_1920_SECOND_PRINTING_NOT_1919_FIRST_IMPRESSION",
+      "read_scope": "2026-11-10 R05-H directly read Russell Introduction to Mathematical Philosophy Chapters XIII printed pp131–142 axiom of infinity and logical types, whether actual universe finite/infinitely many individuals not logical necessity, Ch XVII pp187–193 axiom of reducibility dubious basis and functions vs classes, Ch XVIII pp194–205 maths and logic; fully logical terms necessary but not sufficient for logical truth, no assured tautology definition; calls logicism powerful but many unsolved problems. Editor Klement2010 e-text explicitly based on 1920 second printing with corrections, not first 1919 impression.",
+      "supports": "Russell's own explicit qualified foundations and distinction between formal logical derivability and assertions about concrete world actual infinite individuals, including types/reducibility and logical truth definition limitations.",
+      "does_not_support": "Every abstract finite arithmetic formula needs a real infinite-world axiom, author thinks math-logic identity completely false, Russell1919 first printing checked or mathematical formal verification of Principia actual proof dependencies."
     }
   ]
 }
