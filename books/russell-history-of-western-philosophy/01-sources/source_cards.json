@@ -3886,6 +3886,51 @@
       "read_scope": "2026-11-10 R06-U direct read 2025 first-published Stanford Encyclopedia Medieval Political Philosophy sections 1 broad multi-religious medieval political thought, 12 Marsilius collective conciliar body, and 13 William Ockham on Franciscan poverty, limits to papal plenitude, early rights/consent frameworks, explicit differences from Marsilius, disputed inventor status for natural rights. Used as modern critical historiographical interpretation, not author-text evidence or independent modern peer review of this project's claim card.",
       "supports": "Independent contemporary contextual guardrails against translating late-medieval conciliar representation into full modern popular sovereignty, recognizes cross-Islamic/Jewish/Latin political philosophy and divergent theories.",
       "does_not_support": "Ockham's Dialogus direct lexical meaning, proof every figure influenced each other, Russell's exact first printing or scholarly final adjudication."
+    },
+    {
+      "id": "S422",
+      "type": "Russell_History_BookII_PartII_ChXIII_Thomas_Aquinas_primary_online_transcription",
+      "url": "https://erenow.org/common/a-history-of-western-philosophy/44.php",
+      "access": "DIRECT_RUSSELL_AUTHOR_CHAPTER_TEXT_WEB_TRANSCRIPTION_NOT_1945_OR_1946_PRINT_SCAN",
+      "read_scope": "2026-11-10 R06-V directly read Russell Ch XIII lines 26–42 Paris Averroists and double-truth label, philosophical criticism, rational/revelatory method; lines81–84 individual intellect; lines95–108 rational defense, church institution and Thomas historical assessment. Cross-checked parallel Ch XIV source existing S419. Web HTML not 1945/46 first print, no textual variant apparatus.",
+      "supports": "Russell's own nuanced yet sometimes universalizing history-to-concept chain, 1879 Leo XIII institutional claim and Latin Averroism subterfuge characterization.",
+      "does_not_support": "Double truth as demonstrably endorsed self-description by every Averroist; actual compliance of all Catholic philosophers 1879–1945; first-edition printing text or independent final academic validation."
+    },
+    {
+      "id": "S423",
+      "type": "Aquinas_De_unitate_intellectus_contra_Averroistas_proem_primary_Latin_parallel_English",
+      "url": "https://laydominicans.ca/aquinas/DeUnitateIntellectus.htm",
+      "access": "DIRECT_MEDIEVAL_AUTHOR_LATIN_EDITORIAL_WEB_WITH_PARALLEL_ENGLISH_NOT_MEDIEVAL_MANUSCRIPT_OR_FULL_BOOK_READ",
+      "read_scope": "2026-11-10 R06-V directly read Prooemium Latin/English opening lines21–29: Averroes's single possible intellect, its doctrinal implications, Aquinas expressly not only arguing it conflicts with faith but that it likewise conflicts with philosophy's principles; related explicit reference to Aristotle; later argument from 'hic homo singularis intelligit' located by web but not subjected to full textual and edition collation. The translation is same work not independent manuscript.",
+      "supports": "Aquinas's independent primary voice distinguishes theological objection and philosophical rebuttal to unicity of intellect; relevant to interpreting Russell Ch XIII as a genuine contextual bridge.",
+      "does_not_support": "All subsequent chapters of De unitate fully read; refutation philosophically successful; fidelity of every Latin Averroist self-position and manuscript variants verified."
+    },
+    {
+      "id": "S424",
+      "type": "Leo_XIII_Aeterni_Patris_1879_Vatican_official_encyclical_modern_English_primary_institutional_document",
+      "url": "https://www.vatican.va/content/leo-xiii/en/encyclicals/documents/hf_l-xiii_enc_04081879_aeterni-patris.html",
+      "access": "DIRECT_OFFICIAL_PAPAL_DOCUMENT_ENGLISH_WEB_TRANSLATION_NOT_1879_LATIN_FIRST_PRINT_OR_ACTUAL_CURRICULUM_SURVEY",
+      "read_scope": "2026-11-10 R06-V directly read §8 faith and philosophy authority, §§17–19 privileging Thomas and revival, §31 institutional exhortation to teach/refound universities with Thomism and explicitly exclude scholastic over-subtle, careless, implausible or post-discovery-incompatible positions; not a mandate every Thomas proposition be accepted unmodified. English official page not photograph of 1879 original Latin impression.",
+      "supports": "Normative pro-Thomist 1879 Church policy and its express selection of credible doctrines, calibrating Russell's absolute phrasing.",
+      "does_not_support": "Real-world compliance of every Catholic philosophy teacher or seminary, policies in effect at all times, unconstrained freedom to reject Thomism broadly."
+    },
+    {
+      "id": "S425",
+      "type": "Ann_Giletti_2021_Double_Truth_How_Are_We_To_Look_At_It_journal_abstract",
+      "url": "https://poj.peeters-leuven.be/content.php?id=3289285&journal_code=RTPM&url=article",
+      "access": "DIRECT_PUBLISHER_ABSTRACT_ONLY_NOT_FULL_SCHOLARLY_TEXT",
+      "read_scope": "2026-11-10 R06-V read publisher abstract only: article Recherches de Théologie et Philosophie Médiévales 88(1),89–141, 2021; notes traditional consensus rejecting incompatible two truths as held by late medieval scholastics and argues definition should be revised in light of 1277 condemnation and Aquinas 1270 to consider Boethius of Dacia and perhaps Siger; not read complete proof, quotations, or edition apparatus.",
+      "supports": "Existence of serious revisionist counterproposal to narrow double-truth historiographic consensus, requiring more careful definitions.",
+      "does_not_support": "That any specific historical author is proven to maintain two contradictory true theses, article's detailed evidentiary case independently scrutinized, full text read."
+    },
+    {
+      "id": "S426",
+      "type": "Luca_Maria_Bianchi_2017_Double_Truth_History_article_institutional_abstract",
+      "url": "https://air.unimi.it/handle/2434/525370",
+      "access": "DIRECT_ACADEMIC_INSTITUTIONAL_ARTICLE_ABSTRACT_ONLY_NOT_FULL_ARTICLE",
+      "read_scope": "2026-11-10 R06-V read University of Milan 2017 abstract for 'From Pope Urban VIII to Bishop Étienne Tempier: the strange history of the doctrine of double truth', Freiburger Zeitschrift für Philosophie und Theologie 64(1),9–26; distinguishes historical accusation of mutually contradictory philosophical and religious truths from contextual Latin thinkers' use of Aristotelian logical tools; argues construction of phantom doctrine in Latin theological polemic. Full open PDF metadata visible but paper's main argument not directly read this turn.",
+      "supports": "Distinct modern historical argument against taking 'double truth' as straightforward self-proclaimed doctrinal label of all 13th-c Latin Averroists.",
+      "does_not_support": "Covers each Parisian master's exact propositions, categorical proof the entire historical phenomenon is a myth, complete author article read."
     }
   ]
 }
