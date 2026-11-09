@@ -75,3 +75,19 @@
 - **返回R01或R06需新材料**：Locke1689拉丁Epistola段与Popple译差、Filmer原1680印页、Russell1945首印，或有具体文本传播的Bellarmine论文。没有则不要重复同一组政治论证。
 
 **仍blocked**：OTh V/VII的奥卡姆自然因果、Locke原拉丁稿/首印逐页、Russell1945/46、独立学术终审。Flow新增F12，为方法论延伸不是流程纪律加码。
+
+## R05-G扩展：形式逻辑与普通语言争论进入全书哲学史问题（2026-11-10）
+
+**已真正核读的论争链**：Frege **1892** 德文 *Über Sinn und Bedeutung*（同指不同认知意义、`vorausgesetzt`意义/指称）→Russell **1905** *On Denoting* 原刊扫描（唯一性/空指称/否定作用域）→Russell **1945**《西方哲学史》末章的简明史学自评→Strawson **1950** *On Referring* 印本扫描（句型、使用、发话及语用预设）→Russell **1957**本人 *Mr Strawson on Referring* 真正反击（描述与指示词、技术语与普通语言）。**这不是同一时期五名独立批评者**，有同一作者多次表达和1950/1957后续论争。[本轮论证](../02-annotations/R05-g-frege-russell-strawson-reference-debate.md)与[对读矩阵](../03-comparisons/R05G-REFERENCE-TRUTH-USE-TIMELINE-MATRIX.md)。
+ 
+**宏观研究价值**：Russell的哲学史不是只在外部评价其他思想家，还会把自己放进历史末章、提出一种哲学方法。要区分（A）形式工具究竟解决了什么（B）现实话语还有什么不同（C）作为史家罗素如何描述其发现（D）后来真实对手的承继/反对。强反例不代表他先前全部智识工作无效，形式工具成功也不取消普通使用问题。
+
+**新FLOW F13为论争目标对齐**：对`Scott exists`逻辑句法`bad syntax`不用普通英文语法的标准简单反证；Strawson1950对句子类型/实际言语行为的区别也不能因没有提出另一种一阶逻辑证明就称无价值。Frege1892可已有`vorausgesetzt`的思想，不能把语言预设全归1950首创。
+
+**研究窗口切换（避免无限重复同一个法国国王）**：
+- **R03/Kant**：Frege1892从`a=a/a=b`价值开始谈Kant分析/综合，Russell1945直称现代逻辑反证Kant算术先天综合。下一轮优先真实读Kant A/B作者第一手数学判断（另R03项目已积累，不凭间接综述）。
+- **R05-H另一种形式例**：新找到实际可读Frege 1879/1884德国原版公式，或Dedekind1888数无穷的德文原句，而不靠同一指称例继续刷卡。
+- **R07与R01回看**：Russell1957如何捍卫一种哲学家应有的求真精确语言，与1945末章价值/真理交叉研究；不把其高调批评另一个学者的修辞当该学者逻辑必错证明。
+- **旧R06必要保留**：Aquinas/Occam教会权力和Locke/Filmer出版文本已经独立保存，任有真实新原典可再回去，但下一轮优先跨不同研究面。
+
+**阻塞/未完**：Russell1945/46首印、Frege1892原期刊照片、Strawson1964后续论敌、学术独审。所有R05新增仍provisional，不升verified。PR#41保持Draft，禁止Actions/CI。
