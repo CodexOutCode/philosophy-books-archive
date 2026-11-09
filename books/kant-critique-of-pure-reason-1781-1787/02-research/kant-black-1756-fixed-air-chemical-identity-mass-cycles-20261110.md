@@ -138,3 +138,9 @@ Kant AA IV534（前轮已读）又声明实际引力和化学亲和的特殊规�
 FLOW添加**一条**有用的循环实验检验法：模型预测→操作导致性质/质量变化→逆操作能否复原→残差由哪个实际测量条件决定→是否排除另一个竞争模型。无新增审批，不为每轮机械添加无用表格。
 
 状态：BLACK1755_READ_1756_PRINT / 1756_ORIGINAL_SCAN_OCR_OPENING / 1890S_FAITHFUL_REPRINT_CONTINUOUS_READ / ORIGINAL_TARGET_FACSIMILE_BLOCKED_42MB / MAGNESIA_120_52_110 / CHALK_120_68_118 / CHEMICAL_PREDICTIONS_FIVE / FIXED_AIR_SPECIFICITY_RELATIVE_TO_COMMON_AIR / HALES_KANT_BLACK_PROVENANCE_SEPARATE / KANT1786_CHEMICAL_ACTION_BRIDGE / NONBLIND_ONLY / PR66_DRAFT / NO_K127 / NO_ACTIONS_CI.
+
+---
+
+## 2026-11-10｜后继原典已读：Priestley1774/1775操作性“空气种类”研究
+
+本报告最后列出的Priestley下一步现已推进为[Priestley第一卷的多指标气体判别、植物对照与收集介质](./kant-priestley-1774-1775-air-assays-vegetation-version-gates-20261110.md)。当轮已核1774首版**书目/目录**、直接读1775修订第二版**实际英文全文相关段落**，没有将后者冒称1774版视觉原印；1775第二卷脱燃素空气**尚未直接阅读**。Hales排水体积、Black逆向反应与Priestley亚硝气/植物/酸碱气反应形成连续但不同的实证任务；其用水/水银收集不同气体展示“实验仪器会筛选被观测材料”。影响链仍只限于已直接引文和有日期可证的思想史，不宣称Kant1786曾读Priestley。
