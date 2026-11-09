@@ -1,5 +1,8 @@
 # HANDOFF — 康德《纯粹理性批判》A/B 版工作台
 
+> **2026-11-10最新跨分支接续（非盲作者侧，勿交给Issue #73首审）：** RESEARCH-FLOW已升级v1.1（深轴主研究+广轴跨域扩展，五研究岛，拒绝同义审计）。K126作者研究依旧阶段性收束，不开K127。另在分支research/issue73-nonblind-source-audit-20261105形成1772/1780 Horváth与1763 Bošković的新原典研究，其中Bošković§74经验互反、§260等幅点对条件、§264–265宏观守恒推论和§545具体力律的必然性问题均为可持续新视角；这些**不在PR #66当前branch的文件树内**，不可称已经合并。下一深入主题为*Prolegomena*一般法则与MFNS具体力律的模态界限，横向联系点力/连续体材料本体。Issue #73没有真实第一阶段冻结，继续隔离；PR #66 Draft，不合并，不运行/创建/触发Actions/CI。
+
+
 最后更新：2026-11-04。**执行流程：** [RESEARCH-FLOW v1.0](./RESEARCH-FLOW.md)。较早Pilot B工作PR：[#40](https://github.com/Urizums/edit-Philosophy-book-adaptation/pull/40)（Draft，现场复读状态）；当前作者侧延续分支：research/kant-phase-ii-review-integration；当前Draft PR：[#66](https://github.com/Urizums/edit-Philosophy-book-adaptation/pull/66)（Open、未合并）。PR #62为Issue #59第一阶段冻结报告（仍Draft，不扩大覆盖范围）。独立审读轨道：[Issue #57](https://github.com/Urizums/edit-Philosophy-book-adaptation/issues/57)、[Issue #59](https://github.com/Urizums/edit-Philosophy-book-adaptation/issues/59)、[Issue #65](https://github.com/Urizums/edit-Philosophy-book-adaptation/issues/65)；原印页图专项：[Issue #60](https://github.com/Urizums/edit-Philosophy-book-adaptation/issues/60)。
 
 ## 当前状态摘要｜2026-11-04
