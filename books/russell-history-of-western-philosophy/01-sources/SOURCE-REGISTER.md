@@ -780,3 +780,12 @@ R06新R06M-C01/C02两张**不同**问题卡、旧R06L-C02及R06K-C02定向有内
 - **S421 现代独立史学**：[SEP *Medieval Political Philosophy* §1/§12/§13](https://plato.stanford.edu/entries/medieval-political/)的中世纪多文化政治思想、Marsilius与Occam差异、自然权利起源争议。现代学者解释不冒充作者原文。
 - **新卡**：R06U-C01（Russell认真写Occam、明确借Moody反对后世中心的时代错置，批其强终结判断须单测）及R06U-C02（Russell“完全民主”的有力简化，依Dialogus限制现代民主投射）。**R06 42→44 provisional/0verified，source_cards 418→421**，不重复增加两总因因果卡；OTh V/VII拉丁目标页仍blocked。
 - [正文](../02-annotations/R06-u-russell-ockham-broad-historiography-and-dialogus.md)｜[比较矩阵](../03-comparisons/R06U-RUSSELL-OCKHAM-POLITICAL-CAUSAL-HISTORIOGRAPHY-MATRIX.md)｜[原典阅读边界](../05-audit/R06U-ACCESS-LOG.md)｜[新FLOW视野](../00-control/HORIZON.md)。原Draft PR#41不Ready/不合并、禁Actions/CI。
+
+## R06-V（2026-11-10）｜历史背景如何真正进入哲学论证
+
+- **新S422 Russell**：[Book II Part II XIII《St Thomas Aquinas》](https://erenow.org/common/a-history-of-western-philosophy/44.php)实际读开头巴黎大学/单一理智/“double truth”与后段信仰—理性、个体理智及托马斯主义制度影响；第三方HTML非1945/46首印印页。
+- **新S423 Thomas独立原典**：[《De unitate intellectus contra Averroistas》序言拉丁/编辑英译](https://laydominicans.ca/aquinas/DeUnitateIntellectus.htm)，读开头说明不是**仅凭违反信仰**，仍须证明与**哲学原则**相冲突；英译属同一文本，非独立古抄本。后续整本未作古稿/文本校订。
+- **新S424 教廷官方制度原文**：[Leo XIII 1879《Aeterni Patris》](https://www.vatican.va/content/leo-xiii/en/encyclicals/documents/hf_l-xiii_enc_04081879_aeterni-patris.html) §8、§17–19、§31；恢复Thomas哲学明确倡议且§31排除不合后世发现/不可信/过度琐碎的立场，不得把“倡议”直接写成“所有学校每一命题均强制、且事实上都遵守”。
+- **S425、S426 不同现代学界摘要**：[Giletti2021期刊摘要](https://poj.peeters-leuven.be/content.php?id=3289285&journal_code=RTPM&url=article)要求重新界定“double truth”并重审部分拉丁作者；[Bianchi2017院校摘要](https://air.unimi.it/handle/2434/525370)强调它的谴责标签与历史构造；**两篇都没有读完整正文**，所以只是新研究方向，不定“史实真伪”的最后结论。
+- **旧S419与旧S205**复用：Russell Ch XIV Occam政治→逻辑有明确转场；[Berlin1947官方校排书评](https://berlin.wolf.ox.ac.uk/published_works/singles/ReviewofRussell.pdf) 的学术表达与历史背景脱节批评，PDF第2页已web screenshot目视，和旧S101是同一个评论作者，不增加独立见证计数。
+- **四张真正不同的候选卡**：R06V-C01哲学争点与制度触发、C02双重真理标签、C03 1879制度性倡议与逐条命题/实际课程分层、C04 Aquinas/Occam两章因果桥强度与Berlin解释。R06 **44→48张 provisional/0verified**；source_cards **421→426**，未改变旧卡验证等级。新[正文](../02-annotations/R06-v-aquinas-occam-historical-philosophical-bridges.md)、[矩阵](../03-comparisons/R06V-HISTORY-INSTITUTION-ARGUMENT-BRIDGE-MATRIX.md)、[阅读范围](../05-audit/R06V-SOURCE-SCOPE.md)。保持Draft PR#41，禁CI。
