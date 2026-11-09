@@ -143,3 +143,9 @@
 ## R01-F 新的直接作者文本证据（2026-10-30）
 
 [R01-F四卡](R01-tyrrell.md)已读Locke《政府论·**第一篇**》I §124（1824编辑本英文），证实原文确实援引1681《Patriarcha non Monarcha》处理王位继承的问题；S146核该书原件书目。它在证据链中支持**一段文本中该引述的后于1681**，而非证明两篇整体在1681写完。**第二篇**II §124是财产权保护命题，已给出防误引对照。2025作者接受稿的机构文件仍因下载超时未读，不能当其完整史学论证已经检验。
+
+## R01-E 后续研究发现｜R06-X回补“写作/许可”与论敌双原典（2026-11-10）
+
+原R01E对Russell《政府论》“写于1689–90”纠正仍成立；本轮R06-X用新S433 ESTC R2930初版书目实证书叶“Licensed Aug23 1689 J Fraser”和1690题名页，**但这仍不是初版全页直接核读或创作手稿日期**。更重要的是新S434 Filmer1680《Patriarcha》EEBO-TCP完整原作者与S435 Locke *First Treatise* Ch I/II后出编辑本都已读到，作者之间“人是否自然自由→父权/绝对王权”的真正对答，且Russell第三卷第十四章引Filmer“经院学者提高人民是为教皇”的指控。
+
+新S436《论宽容书简》1689 Popple首英语译文全文读到保护非基督徒与无神论/外国臣属社团例外；与Russell认识论Ch XIII/政治Ch XIV/影响Ch XV合看是独立的新的政治伦理研究线，不应把它算进**旧R01E卡已完成的数量**。完整交付见 [R06-X论文](R06-x-filmer-locke-toleration-intertextual-history.md) 和 [矩阵](../03-comparisons/R06X-FILMER-LOCKE-TOLERATION-HISTORY-MATRIX.md)。R01原有卡状态未因此升格verified；Goldie2026仍只读摘要，不虚报全文研究。
