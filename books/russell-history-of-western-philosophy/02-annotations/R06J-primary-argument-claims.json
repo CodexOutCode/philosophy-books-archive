@@ -1,0 +1,46 @@
+{
+  "batch": "R06-J",
+  "schema_version": "0.1",
+  "status": "provisional_not_independently_reviewed",
+  "previous_r06_claims": 24,
+  "added_r06_claims": 2,
+  "total_r06_claims": 26,
+  "claims": [
+    {
+      "id": "R06J-C01",
+      "focus": "《الكشف》天意安排与创生两路如何让公众与专家共享论据，但不共享证明深度：对神学前提有效性/可接受性的双重判准",
+      "russell_locator": "S76 Russell A History of Western Philosophy BookII PartII ChX web fourth-print p425–427, generic Ibn Rushd/commentary characterization and translation/Latin reception, not a direct quote from this Kashf section.",
+      "primary_locator": "S401 edited al-Jabiri1998 original Arabic online §§24–64 pp105–116, §§68–85 pp118–122, plus p125–126 on divine unity; S399 Peter Adamson2023 OA chapter pp332–337 modern genre argument, with PDF screenshot index10 of p336; S398 old Fasl al-Maqal Arabic witness.",
+      "strongest_reading": "Ibn Rushd criticizes Asharite atomism, world-contingency and ambiguity of 'never free from change is generated' as unsuitable both for demonstrative specialists and the public; then offers al-'inaya (providential fit) and al-ikhtira (generation/origination) with premise of benefit-designedness and origination as two Quranically natural routes. He explicitly says elite and masses share the same two paths; experts add understanding of nature, causes, and demonstrations, not a wholly separate object. Adamson's account of juridical dialectic is reinforced by this real use of widely accepted premises, while nothing proves every natural-theology premise already meets strict demonstrative first-principle conditions.",
+      "critical_pressure": "The claim that observed suitability for human beings cannot be accidental is itself substantive and contestable; inference from ordered nature to exactly one intended maker is not secured just by observed fit. 'Created object must have maker' may encode the proposed conclusion in the interpretation of 'created'. The original text is digitized 1998 edition (not manuscripts), and 'التفصيل' vs editor-reported 'التفضيل' on p122 requires cautious handling. This is NOT a definitive proof or refutation of God, and 'expert depth' is not equivalent to 'this very book gives complete natural-science demonstration'.",
+      "positive_appraisal": "Establishes a tangible original argument showing an Arabic philosopher deliberately engineering epistemic and pedagogic reasoning methods; allows simultaneous praise of Russell's translingual transmission account and correction of the purely derivative label.",
+      "revision_trigger": "Check a legitimate scanned 1998 al-Jabiri p122 and independent critical witnesses for 'التفصيل/التفضيل', compare Arabic al-Jabiri1997 quoted by Adamson and original Averroes Aristotelian Topics/Posterior Analytics criteria, test hidden premises of providential design without anachronistic modern statistics.",
+      "source_ids": [
+        "S76",
+        "S398",
+        "S399",
+        "S401"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R06J-C02",
+      "focus": "《الكشف》中人类行动的内在能力与外部条件/欲望成因和神的先知如何相容：反完全偶因论但不是无约束自由意志",
+      "russell_locator": "S76 Russell B2 PartII ChX web witness, Ibn Rushd's religious-philosophical originality underrepresented rather than explicit quoted mistake.",
+      "primary_locator": "S401 al-Jabiri1998 edited Arabic Ibn Rushd al-Kashf §§284–318 printed pp186–194, especially §§295,297–305,308–317. Cross R06-H original Ibn Rushd Tahafut reply S396 pp295/296/300; Ibn Sina possible-through-another issue also pp113–114 in S401.",
+      "strongest_reading": "He rejects both absolute human self-creation and absolute compulsion. Human capacities for opposites must combine with favorable external causes and absence of blockers; desires themselves follow imagined/assented external presentations. A sequence of natural internal/external reasons under divine providence fixes when action occurs; comprehensive divine knowledge of causes underwrites foreknowledge. Secondary causes retain reality/efficacy for accidents, while creation of substances belongs properly to God. This reveals a precise conditional model and conceptual consistency with his criticism that denying secondary causes undercuts knowledge.",
+      "critical_pressure": "If the antecedent causes also govern the rise of desire and stable action timing, how is responsibility more than causally conditioned 'compatibilist'-type agency? Modern term compatibilism is analytical analogy, not his self-designation. Divine knowledge that brings causes into being is not the same as neutral prediction, and may deepen modal pressure. His substance/accident distinction could be challenged on concrete biological transformation and must not be mechanically equated with Ghazali's separate options. Digitized text is 1998 edited Arabic not personally verified page photographs or all earlier codices.",
+      "positive_appraisal": "Direct cross-work verification tying R06-H natural causal powers to R05/R06 future contingent knowledge, resisting both cartoon fatalism and ahistorical claims of liberal free will.",
+      "revision_trigger": "Compare original Kashf chapter §299–317 across manuscripts, Tahafut XVII full critical Arabic and Ibn Rushd causes/foreknowledge analysis against scholar counter-interpretations; examine concept of divine causal knowledge vs real alternatives with explicit modalities.",
+      "source_ids": [
+        "S76",
+        "S396",
+        "S397",
+        "S401"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    }
+  ]
+}

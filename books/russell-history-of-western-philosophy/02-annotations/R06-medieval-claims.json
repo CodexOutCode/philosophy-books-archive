@@ -116,8 +116,8 @@
       "primary_locator": "Averroes Decisive Discourse public-domain early English S81 opening paragraphs on whether philosophy is permitted, commanded or obligatory; SEP Islamic context S84 R06-I S398 direct original-Arabic Decisive Treatise, S400 Butterworth numbered modern English witness, S399 Adamson2023 scholarly legal/dialectical interpretation.",
       "russell_summary": "罗素既指出伊本·鲁世德尊奉Aristotle，亦写到其哲学阐释与宗教寓意、进入拉丁欧洲后的影响。",
       "strongest_reading": "将其放在阿拉伯—拉丁经院对话中，确实抓到Averroism重要传播面向。",
-      "primary_or_scholarly_check": "《决定性论说》从伊斯兰法视角论证哲学反思何以被经文要求及何时可作寓意阐释，而不是仅消极向权威求生。 R06-I original-Arabic directly traces legal obligation to inspect beings and logical qiyas, permission to consult predecessors of other religions, conditional ta'wil on real demonstration, theoretical ijma difficulty, expert error tolerance, and strict prohibition on publicizing advanced meanings to lay people. Adamson2023 S399 interprets the legal tract's own arguments as deliberately dialectical toward jurists, not as formally apodeictic science.",
-      "critical_pressure": "把‘重视亚里士多德评注’推成‘缺乏独立法学/认识论论证’不足；但经典哲学与宗教的调和确有等级/精英知识讨论的张力。 The permission is conditional on qualification, and the right to publish interpretations is sharply restricted, including explicit heresy/unbelief language, not universal freedom of inquiry. The claim of nonconflict between true demonstration and revelation assumes the ability to distinguish a real proof and a truly binding interpretive boundary; Adamson's genre argument is disputed, does not establish secret doctrines, and does not erase restriction. Original Arabic online text is not verified against a scanned critical edition.",
+      "primary_or_scholarly_check": "《决定性论说》从伊斯兰法视角论证哲学反思何以被经文要求及何时可作寓意阐释，而不是仅消极向权威求生。 R06-I original-Arabic directly traces legal obligation to inspect beings and logical qiyas, permission to consult predecessors of other religions, conditional ta'wil on real demonstration, theoretical ijma difficulty, expert error tolerance, and strict prohibition on publicizing advanced meanings to lay people. Adamson2023 S399 interprets the legal tract's own arguments as deliberately dialectical toward jurists, not as formally apodeictic science. R06-J directly read named 1998 al-Jabiri edited Arabic al-Kashf S401: sections on two Quranically grounded routes of providential fit and origination (§§69–84), experts and publics share those routes at varying causal depths, Asharite premises fail both demonstrative and audience-acceptability tests, and later §§303–317 make natural causal powers part of a religious account of human volition and divine knowledge.",
+      "critical_pressure": "把‘重视亚里士多德评注’推成‘缺乏独立法学/认识论论证’不足；但经典哲学与宗教的调和确有等级/精英知识讨论的张力。 The permission is conditional on qualification, and the right to publish interpretations is sharply restricted, including explicit heresy/unbelief language, not universal freedom of inquiry. The claim of nonconflict between true demonstration and revelation assumes the ability to distinguish a real proof and a truly binding interpretive boundary; Adamson's genre argument is disputed, does not establish secret doctrines, and does not erase restriction. Original Arabic online text is not verified against a scanned critical edition. Such public-friendly premises can be contested as anthropocentric or unproven exclusivity of design inference; the 1998 edition's polemical subtitle and editorial glosses are NOT authorial statements. Directly read Arabic original sections here, not scanned author manuscripts.",
       "positive_appraisal": "罗素把知识传播、注释传统与宗教权威并写，可与原典第一段法学问题直接对照，变成更强分析。",
       "revision_trigger": "R06-I: directly collate Jaabiri1997 or Imara1972 Arabic edited paragraphs (legal qiyas/ijma/three audiences), independent Averroes Topics/Exposition to test Adamson dialectical genre thesis, and Russell1945/1946 print pages; R06I-C01/02 provide current structured follow-up.",
       "source_ids": [
@@ -126,11 +126,12 @@
         "S84",
         "S398",
         "S399",
-        "S400"
+        "S400",
+        "S401"
       ],
       "status": "provisional",
       "independent_review": false,
-      "last_targeted_review_batch": "R06-I"
+      "last_targeted_review_batch": "R06-J"
     },
     {
       "id": "R06-C07",

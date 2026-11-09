@@ -104,16 +104,18 @@
       "arabic_locator": "I.6 p51 S95",
       "russell_reading": "罗素极简篇幅省略可能/现实/原因区分。",
       "argument": "在其自身不能决定存在时，现实存在由进一步原因确定；相对该原因必然。",
-      "critical_pressure": "依赖强因果充足性前提，不可把可能误译成‘随机概率’。",
+      "critical_pressure": "依赖强因果充足性前提，不可把可能误译成‘随机概率’。 R06-J substantial new directly read historical criticism: Ibn Rushd al-Kashf S401 pp113–114 §55–57 calls Ibn Sina's 'possible in itself, necessary through another' distinction unsatisfactory, asserting that intrinsically possible nature cannot become inherently necessary merely through its cause. We must distinguish Avicenna's conditional/causal necessity from intrinsic necessity before adopting either philosopher's verdict; otherwise risk a MODAL SCOPE equivocation in Ibn Rushd's objection. This is an actual Arabic intra-tradition dispute rather than evidence Ibn Sina was merely an Aristotle transmitter.",
       "positive_appraisal": "把模态地位与因果关系分层是值得保存的实质哲学。",
       "revision_trigger": "核I.6 p52–55和现代模态逻辑对比。",
       "source_ids": [
         "S76",
         "S95",
-        "S97"
+        "S97",
+        "S401"
       ],
       "status": "provisional",
-      "independent_review": false
+      "independent_review": false,
+      "last_targeted_review_batch": "R06-J"
     },
     {
       "id": "R06C-C07",

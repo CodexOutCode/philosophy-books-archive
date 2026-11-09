@@ -3588,6 +3588,21 @@
       "read_scope": "2026-11-09 R06-I read Charles E. Butterworth, translated Decisive Treatise, Yale Iberian Connections hosted full PDF, selected numbered §§1–17, 27–37, 39–46 and 57–60; screenshot index0 shows translator and start/numbering. Confirms Arabic primary text on legality, non-Muslim Greek knowledge, theoretical ijma limits, three forms of assent, legal forgiveness for expert and restriction of advanced interpretations. More precise numbered segments than online Arabic text; however Yale PDF alone does not establish its printed edition or 2001 volume page images, so the host copy is identified by translator without claiming book autograph.",
       "supports": "Independently edited modern translation witness with stable section numbering to control Arabic online transcription and disambiguate quote/source boundaries; distinct from S81 1921 Jamil-ur-Rehman older partial English translation.",
       "does_not_support": "Original Arabic critical-edition text, first publication print authentication, proof exact Arabic phrase in ancient autograph, single scholarly consensus on correct modern interpretation."
+    },
+    {
+      "id": "S401",
+      "type": "Ibn_Rushd_al_Kashf_Jabiri_1998_Arabic_edited_text_with_scholarly_footnotes_digitized_Beirut",
+      "url": "https://ablibrary.net/book_content/b/9401/118?lang=ar",
+      "additional_urls": [
+        "https://ablibrary.net/book_content/b/9401/4?lang=ar",
+        "https://ablibrary.net/book_content/b/9401/122?lang=ar",
+        "https://ablibrary.net/book_content/b/9401/190?lang=ar",
+        "https://ablibrary.net/book_content/b/9401/205?lang=ar"
+      ],
+      "access": "FIRST_HAND_AUTHOR_ARABIC_IN_DIGITIZED_1998_AL_JABIRI_EDITION_WITH_APPARATUS_BUT_NO_FACSIMILE_SCAN_OR_CRITICAL_MANUSCRIPT_COLLATED_BY_US",
+      "read_scope": "2026-11-09 R06-J verified from digital book pages 3–4 that this volume is Muhammad Abid al-Jabiri's March1998 Beirut Markaz Dirasat al-Wahda al-Arabiyya edition with introductions, editorial subtitle, numbered paragraphs and notes. Read actual Ibn Rushd author text pp100,103–116 selected with critiques of Asharite atomism/jawhar fard, equivocation in 'what is never free from things that happen is itself originated', al-Juwayni 'any world arrangement possible' premise, Avicenna possible-by-itself necessary-by-another (pp112–114). Read author pp117–125 on Sufi method limitation, Quranic dalil al-inaya/dalil al-ikhtira p118–122 and experts/public same routes differing depth, p125–126 theological argument for unity; read pp186–195 on acquisition/predestination, inner powers vs external conditions, desires elicited by external imaginaries, divine all-causes-knowledge, creator of essences vs secondary causal influence on accidents, refutation of total cause denial; read pp205–208 closing five kinds of scriptural statements, when ta'wil mandatory/forbidden/conditioned, approving Ghazali's Faysal al-Tafriqa's five modes as helpful in a particular case. Important editorial notes: p122 'التفصيل' alternative 'التفضيل', p206 editorial insertion of 'أما الصنف الثالث ففي تأويله نظر' and long editor's quote from Ghazali; do NOT attribute editorial parentheticals or added headings as words of original Averroes. Modern scholarly Adamson2023 S399 full PDF revisited pp332–337 with successful screenshot index10 (printed336), index7 screenshot failed 503; this is already source S399 and not duplicated.",
+      "supports": "Direct original-Arabic written argument and limited edition-specific variants; demonstration vs public persuasive path distinction, internal natural-causal relation to fate and agency, and cross-author Ghazali uptake. The 1998 named editor and publisher are explicitly confirmed by bibliographic front matter.",
+      "does_not_support": "Direct physical or medieval Arabic manuscripts personally collated, original 1859/1901/1935 scans seen, word-for-word identity with Adamson-cited al-Jabiri1997, author quotation of the 1998 editor's modern polemical subtitle or square-bracket annotations, externally established correctness of natural theology or modern scientific claims."
     }
   ]
 }
