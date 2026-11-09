@@ -771,3 +771,12 @@ R06新R06M-C01/C02两张**不同**问题卡、旧R06L-C02及R06K-C02定向有内
 - **S418 独立现代全文作者研究**：Susan Brower-Toland 2017 *Causation and Mental Content: Against the Externalist Reading of Ockham*，[出版前作者全文](https://philarchive.org/archive/BROCAM-4)，读可解析文本pp13–14和注30–33；直指 *Reportatio IV* q12现代OTh VII pp249–250以及 *II* qq12–13现代OTh V pp288–289，解释自然个体结果的特定原因**可致性**、神迹例外与对早期文本“表面矛盾”的自觉化解。网页截图尝试403、**未真正读这两个OTh作者原文**；不能把Brower-Toland的解释写成Ockham逐字自述。
 - **R06增量**：R06T-C01 区分**充分原因**与**排他完整原因**并在OTh VI原文独立见到两个相同层级施因反论；R06T-C02保留第四卷对两个**自然**完整因的否定与该理论**内部张力**；R06 **40→42张均provisional/0verified**，来源卡 **415→418**。新内容不是第三轮转述苏亚雷斯。未Russell1945/46纸页、奥卡姆1491原印目标页、OTh V/VII直接原文与学术独审。原PR#41不Ready不合并，禁Actions/CI。
 - [完整分析](../02-annotations/R06-t-ockham-total-cause-two-senses-and-internal-natural-causation-tension.md)｜[界限矩阵](../03-comparisons/R06T-OCKHAM-TWO-SENSES-NATURAL-MODAL-MATRIX.md)｜[真正实读与未读日志](../05-audit/R06T-ACCESS-LOG.md)。
+
+
+## R06-U（2026-11-10）｜从因果窄题回到Russell原章，并用奥卡姆政治原典开阔研究
+
+- **S419 Russell原书Book II Part II Ch XIV《Franciscan Schoolmen》**：[整章第三方HTML](https://erenow.org/common/a-history-of-western-philosophy/45.php)真正顺读作者对Occam的历史、政治、逻辑、Moody观点、第 XIV 章末科学/经院史的连续叙述；跨章也读[Ch X伊斯兰文化](https://erenow.org/common/a-history-of-western-philosophy/41.php)和[Ch XIII阿奎那](https://erenow.org/common/a-history-of-western-philosophy/44.php)相关段落，后两条仍属同著同一类网络转录，不冒充独立1945见证。原Russell1945/46印页仍未实物校核。
+- **S420 奥卡姆《Dialogus》1 Dial 6**：英国学术院编辑项目拉丁原文与英译并列的[ch85](https://ockhamdialogus.net/t1d6f79to90.html)、[ch94](https://ockhamdialogus.net/t1d6g91to100.html)真正直接读；代表性公会议与信徒/女性有条件参与，弟子第86章反对。教师所报告的学说不必然等同作者最终一概支持，更不是现代普选。
+- **S421 现代独立史学**：[SEP *Medieval Political Philosophy* §1/§12/§13](https://plato.stanford.edu/entries/medieval-political/)的中世纪多文化政治思想、Marsilius与Occam差异、自然权利起源争议。现代学者解释不冒充作者原文。
+- **新卡**：R06U-C01（Russell认真写Occam、明确借Moody反对后世中心的时代错置，批其强终结判断须单测）及R06U-C02（Russell“完全民主”的有力简化，依Dialogus限制现代民主投射）。**R06 42→44 provisional/0verified，source_cards 418→421**，不重复增加两总因因果卡；OTh V/VII拉丁目标页仍blocked。
+- [正文](../02-annotations/R06-u-russell-ockham-broad-historiography-and-dialogus.md)｜[比较矩阵](../03-comparisons/R06U-RUSSELL-OCKHAM-POLITICAL-CAUSAL-HISTORIOGRAPHY-MATRIX.md)｜[原典阅读边界](../05-audit/R06U-ACCESS-LOG.md)｜[新FLOW视野](../00-control/HORIZON.md)。原Draft PR#41不Ready/不合并、禁Actions/CI。
