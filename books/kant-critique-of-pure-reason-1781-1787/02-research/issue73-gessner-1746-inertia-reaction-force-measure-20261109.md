@@ -64,3 +64,9 @@
 **下一步只在两种真实条件下继续本窄线**：①能直接拿到Wolff *Cosmologia* §313/318及机制原文，独立检验1746引文何处超出Wolff；②真正独立审稿者完成Issue #73阶段一并冻结原判断。否则以本篇作为非盲接受/思想史补证，继续等待有效新源，停止围绕同一个缺口复制同义反模型。
 
 状态：`GESSNER1746_PERIOD_PRINT_DIGITAL_TEXT_DIRECT_READ` / `ORIGINAL_PAGE_VISUAL_NOT_DONE` / `WOLFF_COSMOLOGIA_313_AND_318_NOT_VERIFIED` / `KANT_DIRECT_INFLUENCE_NOT_SHOWN` / `R_VS_Q_DISTINCTION_PRESERVED` / `ISSUE73_NONBLIND_ONLY` / `PR66_DRAFT` / `NO_K127` / `NO_ACTIONS_CI`.
+
+---
+
+## 2026-11-10｜续接专题：马车例的受力对象与杠杆等量式的证明前提
+
+已在[1746 Geßner 作用力对／杠杆平衡／碰撞的三层区分](./issue73-gessner-1746-pairwise-force-lever-versus-impact-20261110.md)完成下一步连续原文核读与论证分析。§XXII马拉车例必须分开马—车的一对互反作用力与地面—车的摩擦/滚动阻力；“反作用”在历史文本可能还有宽泛的阻力含义，不宜直接强行投射现代自由体图。§§XXIV、XXVIII中的Q:q=MC:mc与P:p=MC:mc及其**在相等前提下推出**的质量反比关系，不等于无条件证明两体自由碰撞中双方动量改变量相等；杠杆静力平衡给出同形公式须输入几何约束与力矩平衡，不能代替碰撞第三律。实际原页图和Wolff§§313/318原拉丁仍未目视/未读，保留非盲独立审稿隔离。
