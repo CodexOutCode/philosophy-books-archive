@@ -125,3 +125,65 @@ AA IV541所提的“吸引者由于被吸引者的抵抗而产生自有运动”
 **隔离与工程**：此为非盲作者侧材料，不可提供给Issue #73阶段一；PR #66继续Draft、不合并；K127不启动；不创建、启用、执行或触发GitHub Actions/CI。
 
 证据等级：AA1903_PRINT_P539_542_IMAGE_VISUAL / AA1786_FIRST_PRINT_NOT_VISUAL / KANT_540_DEFINITION_APPLICATION_READ / KANT_541_RECIPROCAL_RECOIL_DIRECT_TEXT / CARRIER2001_ABSTRACT_ONLY / ENGLISH_TRANSLATIONS_COMPARISON_NOT_TEXTUAL_COLLATION / SOURCE_RESPONSE_OPERATIONS_DISTINGUISHED / EQUAL_REACTION_PROOF_OPEN / NO_CI。
+
+
+---
+
+## 七、2026-11-09｜Duncan 1984与Stan的直接解释冲突：力的本体存在和等量数值证明必须分轴
+
+**本轮的真正新研究任务**：不是再做一个AA IV541反作用模型，而是阅读针对**同一个AA IV545–549碰撞论证**、结论相反的两位学者，并说明这一争议怎样改变我们对“称重—运动力—等量”的检验方法。特别注意：Stan 2013全文与其历史重构**已在主档J4章读过**，此处不重复；本次新阅读重点是Stan另一份可解析的著作章节对Duncan的点名反驳，以及Duncan的原始出版摘要。
+
+### 7.1 文献取得的确切等级和一项年代纠错
+
+- **Howard Duncan**, “Inertia, the Communication of Motion, and Kant's Third Law of Mechanics,” *Philosophy of Science* **51(1) (March 1984), 93–119**, DOI:10.1086/289166。出版社页：https://www.cambridge.org/core/journals/philosophy-of-science/article/abs/inertia-the-communication-of-motion-and-kants-third-law-of-mechanics/0BC21799DA46D14071E7203DA53E1F3F 。直接读取**出版社摘要和期卷页码**，没有阅读Duncan全文。出版社另显示“published online 01 April 2022”，只是**上线日期，原论著年份为1984**；不得当成2022年提出的新批评。标签：DUNCAN_1984_PUBLISHER_ABSTRACT_READ / DUNCAN_FULLTEXT_UNAVAILABLE。
+- **Marius Stan**, “Rebellious Wolffian: Kant’s Philosophy of Mechanics in 1758,” 公开作者章节全文PDF（可解析文本）https://philarchive.org/archive/STAKPO ，**定向读取其章节第16–21页**，尤其第17–19页及注50、51、52。该章节追溯1747/1758→1786并**直接点名反驳Duncan 1984**；网页PDF截图尝试403，登记STAN_CHAPTER_16_21_PARSED_TEXT_DIRECT_READ / TARGET_IMAGE_403，不能冒称已实物目视。
+- Stan, “Kant's Early Theory of Motion: Metaphysical Dynamics and Relativity,” *The Leibniz Review* **19 (2009), pp29–61**, 公开全文PDF：https://philarchive.org/archive/STAKET ，此次定向读取序言与注52（约印刷p57），也明确点名Duncan式“纯运动学”读法。注意此文章不是2022年论文，且其2009/2013研究已经是旧主档历史背景，不冒充本轮首次发现Stan。
+- Martin Carrier 2001 *Kant’s Mechanical Determination of Matter…*：正式机构归档记录在Bielefeld University PUB-ID 2457229，https://pub.uni-bielefeld.de/record/2457229 ；出版机构目录标有文件，但实际访问因Anubis访问限制被拒。故仅可升级为CARRIER_INSTITUTIONAL_FILE_RECORD_FOUND / FULLTEXT_NOT_READ；不能称作者正文支持下文两个轴的判断。
+
+### 7.2 两个解释确实针锋相对；但各自实际在争论什么？
+
+**Duncan（1984，仅据出版摘要）**：虽然康德在《自然科学》的Dynamik里以真实原初力来解释物质，到了Mechanik第三律及碰撞“运动传递”时却采取**纯运动学形式**，没有将动力学因果机制纳入具体解释；他从康德企图给运动传递提供可数学化框架的意图解释这种脱节。此为一项强烈的**论证方法层主张**，不是Duncan否认康德所有章节中的物理因果力存在。
+
+**Stan（所读章节pp17–19）**：反对把碰撞完全解为位置、速度的无因果关系。理由至少三项：
+1. 1758《运动与静止的新学说》（AA II17–20）已将真实的相互运动、运动力和碰撞有机联系；康德并不是到1786年突然将前者完全删去。
+2. 纯运动学的“一个物体把自身运动倒入另一个物体”会接近康德公开反对的transfusionism（仿佛运动像水一样从一个实体流进另一个），使其“机械运动力”概念成为多余物。
+3. 1786 AA IV536已经以“可动者作为可动者具有运动力”定义Mechanik的研究对象；AA IV545–549中具有真实互相作用的物体，并非只是两个几何点进行无因果的平移描述。
+
+Stan并**没有因此说**AA IV545的等量值桥梁在所有现代逻辑检验下都已经无环通过；他自身也强调**康德的第三律与牛顿的Lex tertia并非完全相同的陈述**，第19页注54–55还区分1786第一律“物质数量守恒”与真正的运动规律。这为双方提供了合理但较窄的折衷空间。
+
+### 7.3 新的双轴裁决：有动力因果实体不等于已证明数值相等
+
+与把Duncan和Stan强行排成非黑即白的单一判决不同，应将两个不同命题分轴：
+
+| 轴 | 要判断的精确内容 | 当前证据和有限结果 |
+|---|---|---|
+| **O：本体／解释轴** | 康德是否承认真实动力、排斥／吸引、机械运动力及碰撞中的实体因果？ | **肯定，有明确文本依据**：AA IV496、497、518、536、541（被吸引物抵抗造成吸引者运动）；Stan对早期思想连续性的证明为强有力竞争解释。一个不含任何因果能力的“纯几何康德”，忽略了出版正文。 |
+| **Q：量值／独立推导轴** | 从这些动力前提，是否能不预设等量规律而推出每一次相互作用的数值等同？ | **仍待证明**：AA IV514提早援用等量相互作用、IV541说明双向影响、IV545–547作反质量比和参照空间构造。证明真实力存在（O）并不自动提供数值相等的独立方程（Q）。 |
+
+这是对旧研究的实质纠偏：不能因Stan的O轴证据强，就径直宣布Q轴也“PASS”；反过来也不能因Q轴仍有缺口，便以Duncan摘要否认O轴中康德已经给出的真实力与阻抗说明。
+
+更精确的三种分辨判准：
+- **强证成**：作者可以由不包含第三律的物质概念、运动力及独立量度原则，推出所有相互作用中可比较的量值互反（O+Q）。
+- **条件性构造**：真实力作为存在前提；为构造碰撞，已给反质量比速度分配；从这种分配描述的模型中得到数值相等，但未证明现实各种真实力必依此分配（O成立、Q仍开放）。
+- **纯运动学弱读**：抛开抵抗、原初力、机械运动力，只将零总动量的质心坐标恒等式当成真实碰撞机制（与O轴已有的显式文本冲突，缺乏充分解释力）。
+
+### 7.4 对AA IV541难句的实际帮助：从现代量值误认回到Kant的“Kraft”历史语境
+
+Stan这份章节的另一个新收益在第17–18页：他追溯康德1747《论活力的真正估计》及1758《新运动学说》中的“运动力”概念，指出康德曾在相关数学力学场景用**m乘速度**作为力的度量（与莱布尼茨式mv平方的争论有关），这和牛顿作用在物体上引起**动量在时间中的变化**的力并不是未经限定的同一个量。
+
+因此在AA IV541“从真正吸引、反向运动推到间接机械称重”时，须同时避免两种现代翻译式偷换：
+- 不能看见“bewegende Kraft / Kraft / Wirkung”就一概直接当成现代瞬时Newtonian force F=d(mv)/dt；
+- 也不能见到Kant采用质量加权运动量（mv），就说他其实没有物理的因果动力能力。
+
+关键是作者对“主动移动能力”“双方运动份额”“吸引力强度”“量值等同”的**术语场景和所比较时段**是否相同。若比较的是动量交换，需要明确前后态；若比较的是持续相互作用力，需要明确时间和模型；若是相对运动表象中的等量“运动力”，应防止把它自动等同为所有种类的真实相互力值。
+
+这一层解释与本节7.3的双轴一起，正好给**AA IV541疑难比例句**增加真实历史语义限制：其吸引者反向获得运动与“双方真实因果作用存在”相容，但不能仅凭Kraft字面自动推出一条普遍的数值相等现代力律。
+
+### 7.5 最小验收与工程限制
+
+- 这轮**真正新增**：Duncan1984的原始摘要明确对立于Stan章节注50–51；后者给出康德1747/1758数学力学术语和反transfusionism逻辑；形成O/Q双轴，直接校正“动力学力存在”与“第三律数值证明”混淆。这不是重新追加一套同义质量测量反模型。
+- **还缺**：Duncan1984全文、Carrier2001全文（机构档案遭站点保护）、1786 Hartknoch原印AA IV540–541；也没有补上Issue #73第一阶段真实盲审。
+- **下轮建议**：如果取得Duncan全文，逐页审其是否实际否认O轴的因果力，还是只认为Q轴的定量论证采用运动学；如Carrier全文可取，专检“物质量从称重到碰撞”的独立性。不满足这些条件则不要仅为审计数量重复本小节。
+- **隔离**：非盲材料不能提前放给Issue #73第一阶段独立审稿者；PR #66保留Draft，PR #62不改，K127不启动，不创建、不启用、不触发、不运行任何GitHub Actions/CI。
+
+**状态**：DUNCAN_1984_ORIGINAL_YEAR_CONFIRMED / DUNCAN_ABSTRACT_ONLY / STAN_DIRECT_REPLY_CHAPTER_TEXT_READ / FORCE_ONTOLOGY_VS_EQUALITY_DERIVATION_TWO_AXIS / KRAFT_HISTORICAL_MEASUREMENT_NOT_NEWTONIAN_FORCE_IDENTICAL / CARRIER_BIELEFELD_RECORD_ONLY / NO_1786_FACSIMILE / NO_BLIND_REPORT / PR66_DRAFT / NO_CI。
