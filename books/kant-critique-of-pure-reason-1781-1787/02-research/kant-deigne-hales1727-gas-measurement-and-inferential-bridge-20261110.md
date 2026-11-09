@@ -111,3 +111,9 @@ Hales p168记一立方英寸普通空气约重2/7 grain（117 in³ ≈33 grain�
 FLOW建议只并入一次高价值习惯：**一手数据三步走“原始仪器读数→转换所用的假设/单位与样本分母→哲学/物质论的进一步解释”，以及三种视觉状态分别标**；无须再制造硬性的第二份来源审计或每轮必改控制文件。
 
 证据状态：HALES1727_FIRST_EDITION_VERIFIED / CHVI_P157_160_165_FACSIMILE_VISUAL_CHECKED / CHVI_EXPERIMENT_51_55_72_73_CALCULUS_OCR_DIRECT_ONLY / KANT_DEIGNE_FIVE_FRACTIONS_RECONSTRUCTED / OAK_DRY_MASS_DENOMINATOR_CRITICAL / NITRE_180_NOT_OCR_130 / VOLUME_TO_MASS_ASSUMES_AIR_DENSITY / THERMAL_EXPANSION_BLANK_CONTROL_REABSORPTION_READ / MODEL_NOT_COMPOSITION_PROVEN / ISSUE73_NONBLIND_ONLY / NO_K127 / PR66_DRAFT / NO_ACTIONS_CI.
+
+---
+
+## 2026-11-10｜后继原典已读：Black1756由量值到化学特异性
+
+上文“下轮深轴找Black1756或Priestley1774”的时间性开放任务，现已**真正取得并读到Black1756论文**，详见[Black1756固定空气的质量循环与选择亲和](./kant-black-1756-fixed-air-chemical-identity-mass-cycles-20261110.md)。首刊原书扫描1756爱丁堡卷II pp157–225已定位、OCR开篇实际读到，但42MB PDF截图受阻；具体全套实验以1890年代Alembic Club声明忠实重印的可读全文为正文见证，未完成1756原页目视。Black用白镁120→52→110、白垩120→68→118 grains和可逆性状/酸冒泡/选择吸收实验，实际拓宽Hales1727排水体积—估重的方法，**并未否认Hales的温胀控制、空白实验和气体洗涤等重要进展**。Black1756不能先于Kant1755年4月已提交的《论火》进入其成文研究；真正影响链另须一手传播证据。下一真实深轴Priestley多种气体功能鉴别；不重复做此条物种差异的同义概述。
