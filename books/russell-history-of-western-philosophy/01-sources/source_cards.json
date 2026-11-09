@@ -3778,6 +3778,30 @@
       "read_scope": "2026-11-09 R06-Q direct opened and read Ibn Rushd Tahafut al-Tahafut ch17 pp289–292, Dar al-Fikr Beirut 352-page online book. p289 to p290 before 'qult' is 'qala Abu Hamid' Ghazali quoted, NOT Ibn Rushd himself. p290 from 'qult': real efficient causes in sensible things do not imply self-sufficiency, whether they rely on an external completing cause is not self-evident and needs lengthy investigation. p291: specific natures and actions, but whether action is necessary or mostly/usually occurs or both is worthy of inquiry, and inhibiting relations may intervene. p292: complete knowledge of effects requires understanding causes; nevertheless human judgments may mistake merely probable matters for necessary ones; some causes depend on an external agent. Usul.ai fragment is same ancient work in different web pagination, not second independent manuscript. No historical manuscript, modern physical print photo, or critical editor variant apparatus examined.",
       "supports": "Independent medieval primary philosophical argument that ontic natural action, actual causal sufficiency, modal necessity/frequency, and epistemic completeness are distinct; original text author/opponent quotation attribution.",
       "does_not_support": "Proof all relevant enabling factors or blockers are identified; numeric individual-token vs same-kind effect resolved; full Russell 1945/1946 printed evidence or independent academic review."
+    },
+    {
+      "id": "S413",
+      "type": "Aristotle_Physics_II_3_primary_Greek_online_facing_English",
+      "url": "https://aristotle.johnhboyer.com/Phys/book/2/",
+      "additional_urls": [
+        "https://classics.mit.edu/Aristotle/physics.2.ii.html"
+      ],
+      "access": "DIRECT_ANCIENT_GREEK_TEXT_ONLINE_WITH_ENGLISH_FACING_NOT_CRITICAL_PRINT_SCAN",
+      "read_scope": "2026-11-09 R06-R directly read Physics II.3 Greek and adjacent English 195a3–8 'polla tou autou aitia' same statue different non-accidental kinds of cause bronze as matter, sculptural art as originating change; 195b7–9 individual 'this statue' contrasted with statue/image in general; 195b20–29 seek precise cause, generic effects with generic causes, particulars with particulars, potential/actual. MIT English text supports translation only, not second manuscript.",
+      "supports": "Aristotle primary text grounds multiplicity of explanation kinds of one object and matching particular effects to particular causes, without supposing two coequal efficient authors of numerically identical action.",
+      "does_not_support": "That replacing causal source in a counterfactual preserves numeric individual token, that all complete causes in any event have been individually inventoried, or Aristotle manuscript apparatus verified."
+    },
+    {
+      "id": "S414",
+      "type": "Thomas_Aquinas_Summa_Theologiae_I_q105_a5_primary_Latin_Corpus_Thomisticum",
+      "url": "https://www.corpusthomisticum.org/sth1103.html",
+      "additional_urls": [
+        "https://www.newadvent.org/summa/1105.htm"
+      ],
+      "access": "DIRECT_MEDIEVAL_AUTHOR_LATIN_ONLINE_EDITED_TEXT_LEONINE_1889_DERIVATION_NOT_MANUSCRIPT_IMAGE",
+      "read_scope": "2026-11-09 R06-R directly read Summa Theologiae prima pars q105 a5 arg2, respondeo, ad1/ad2/ad3 at Corpus Thomisticum. Arg2 'unus numero motus' is explicitly opposing objection; reply ad2 'una et eadem actio' from first and second agents but not two of the same order; body argues created agents retain proper operation. Site describes Leonine Rome 1889 editorial text revised by E Alarcon; English New Advent q105 translation supplementary same work, not independent medieval witness.",
+      "supports": "Aquinas author's precise layered co-causation of one numerically same action; distinction against two same-order agents and denial that creatures merely passive under direct divine causality.",
+      "does_not_support": "Independent equal-rank efficient causes each fully produces the same action, causal-path substitution preserves same token, manuscript-level variant collation, physical 1889 imprint or Russell first-edition reading."
     }
   ]
 }
