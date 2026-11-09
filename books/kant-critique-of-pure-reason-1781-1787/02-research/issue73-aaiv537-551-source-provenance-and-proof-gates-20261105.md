@@ -2170,3 +2170,16 @@ books/kant-critique-of-pure-reason-1781-1787/02-research/issue73-aaiv539-541-wei
 3. **康德最强正面**：[AA IV549作者长脚注](https://korpora.org/kant/aa04/549.html)与IV550:1–25强调原先静止的被撞物凭原初排斥力真正主动反向施力，拒绝运动/属性像水“倒入”另一物体。这使Kant AA IV536“机械力预设原初动力”有明确的碰撞物理机制，不是纯几何学；然而“真实双向作用”仍未自动证明“统一的数值强度”，Q轴待独立核实。
 4. **材料等级**：Stan2009公开PDF全文的目标文字已读，但PDF截图403；Wolff1731原书Google Books及ILIESI-CNR登记了1737修订本128,475词全文，**目标拉丁§§并未直接读取**；Wolff1746数学力学扫描36.72MB可定位但web大小限制未读§532–540。Howard2025 Kant-Studien 的“教科书Euler派不区分原初/衍生力，Kant回Leibniz/Wolff”仍**仅据摘要**，不得冒充原著论文全文；Erxleben1772原文片段可在BBAW读，但不能外推到所有力学法则。
 5. **只剩两项真正一手核验**：Wolff Cosmologia §§302–303/309/318/346的拉丁真文是否确立等量及其测量标准；Elementa Mechanicae §§532–540在哪一步预设动量守恒。若得不到目标原文，停止复制已有的质量/碰撞反例，转向整个Kant力学结构的综合研究。Issue #73独立首轮未经冻结不可读本文件，PR #66保持Draft，PR #62冻结，K127停止，禁止任何GitHub Actions/CI。
+
+
+---
+
+## 2026-11-09｜莱布尼茨—沃尔夫亲笔通信编刊转录：真实力不转移与度量前提
+
+**本轮真正新的一手研究**：books/kant-critique-of-pure-reason-1781-1787/02-research/issue73-wolff-1731-1746-impact-laws-rules-kant-vis-inertiae-20261109.md 新增§六，commit a8dc03668993ba620ab741d3974c2bee1cdfe3ae。请读此节完整来源等级，避免重复搜索与误归属。
+
+1. **直接读当事人信件转录**：Gerhardt1860编刊的莱布尼茨—沃尔夫书信印刷pp129–132，Wolff 1710-12-31信LX直接质疑碰撞中“一物失去的力恰由另一物获得”及活力怎样测量；Leibniz回信LXI明确写“vires non transire de corpore in corpus”，认为静止被撞球也从自身弹性施力，且反驳仅用速度和行程取代**完整时间条件**的运动力度量。另信LXVII pp139–140明确说反作用方向与施动相反，反应程度在抽象上“in se indefinita”，通过压缩和弹性恢复的真实情况定值。**这不是宣告莱布尼茨反对等量律**；他没有因此证明具体两向作用不等。
+2. **区别三层历史证据**：1738年Baumeister *Philosophia definitiva* p177 DCXX–DCXXIV的**搜索索引拉丁文**可读，运动定律是运动规则的上位原则，反作用是受作用者反向作用，DCXXIII只有方向相反而无aequalis；由于e-rara PDF链接误重定向到另一节，**该页图仍未目视**，也绝不能当作Wolff1731 §318亲自著文。Baumgarten *Metaphysica* §432拉丁正文确实可直接读。1770年d'Holbach脚注将“aequalis et contraria”引向Bilfinger *De Deo anima et mundo* §218；这是**跨作者历史转引**，并非Bilfinger §218本体逐页已读。不能一口咬定沃尔夫学派“只认方向而否认等量”。
+3. Newton1687原文第三律明确把双方力**等大且反向**并区别**等量动量变化与不等速度变化**；1726版推论III还把动量守恒从II+III推得。它为数量标准提供原典对照，不证明Wolff本人已经使用相同物理量。
+4. **两项既定原著校勘仍未完成**：Wolff *Cosmologia generalis* §§302–303/318/346，*Elementa Mechanicae* §§532–540的原拉丁目标页继续NOT_ORIGINAL_VERIFIED；Stan2009的这些节号仍是明确二手来源。1860书信PDF文本可读但web screenshot因10.6MB超限，莱布尼茨原笔迹未目视。
+5. **对康德最强新评价**：AA IV549–550拒绝运动从A直接移给B、被撞物凭自身原初排斥真正主动施反向力，这一结构与Leibniz回信有强文本近缘；但**尚不能证明康德直接读该信**，也未从历史传统自动获得“统一动力强度Q”的非循环证明。下一轮不堆模型，仅在能拿到Wolff§318/§532–540真文时继续本支线；否则做综合收束。Issue #73首轮盲审仍隔离未冻结，PR #66保持Draft，PR #62冻结，K127暂停，绝对不创建/运行/触发/启用Actions/CI。
