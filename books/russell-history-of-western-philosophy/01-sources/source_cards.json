@@ -3931,6 +3931,63 @@
       "read_scope": "2026-11-10 R06-V read University of Milan 2017 abstract for 'From Pope Urban VIII to Bishop Étienne Tempier: the strange history of the doctrine of double truth', Freiburger Zeitschrift für Philosophie und Theologie 64(1),9–26; distinguishes historical accusation of mutually contradictory philosophical and religious truths from contextual Latin thinkers' use of Aristotelian logical tools; argues construction of phantom doctrine in Latin theological polemic. Full open PDF metadata visible but paper's main argument not directly read this turn.",
       "supports": "Distinct modern historical argument against taking 'double truth' as straightforward self-proclaimed doctrinal label of all 13th-c Latin Averroists.",
       "does_not_support": "Covers each Parisian master's exact propositions, categorical proof the entire historical phenomenon is a myth, complete author article read."
+    },
+    {
+      "id": "S427",
+      "type": "Tempier_Paris_1277_219_condemned_articles_Latin_primary_online_bibliotheca_Augustana",
+      "url": "https://www.tha.de/~harsch/Chronologia/Lspost13/OpinionesDamnatae/opi_dtxt.html",
+      "access": "DIRECT_THIRTEENTH_CENTURY_INSTITUTIONAL_LATIN_PRIMARY_DOC_WEB_TRANSCRIPTION_NOT_MANUSCRIPT_OR_CRITICAL_COLLATION",
+      "read_scope": "2026-11-10 R06-W directly read opening Latin Tempier condemnation preface 'Dicunt...vera secundum philosophiam sed non secundum fidem catholicam quasi sint due contrarie veritates' and excommunication, list numbered XVII corrupt body cannot return same numerically, XVIII philosophical reason and resurrection, XXXII single numeric intellect. Site is online Latin text not verified critical edition leaf. Heading's Siger and Boethius attribution is editorial generic, not evidence every article directly authored by either.",
+      "supports": "What the condemning authority actually accused unnamed Parisian arts proponents of uttering, scope of institutional penalties, exact 'as if two contrary truths' wording, and same-number resurrection controversy.",
+      "does_not_support": "That Boethius or Siger authored or personally believed every condemned proposition, or all Latin 1277 manuscript variants collated."
+    },
+    {
+      "id": "S428",
+      "type": "Boethius_de_Dacia_De_aeternitate_mundi_primary_Latin_online_unspecified_edition",
+      "url": "https://la.wikisource.org/wiki/De_aeternitate_mundi_(Boethius_de_Dacia)",
+      "additional_urls": [
+        "https://ancientlibrary.net/boethius-of-dacia-de-aeternitate-mundi/"
+      ],
+      "access": "DIRECT_MEDIEVAL_AUTHOR_LATIN_WEB_TRANSCRIPTION_EDITION_UNKNOWN_NOT_CRITICAL_MANUSCRIPT_OR_PRINT_FACSIMILE",
+      "read_scope": "2026-11-10 R06-W read Latin §§1,7–13 of De aeternitate mundi, particularly §7 natural-science demonstration limited to natural causes, unqualified denial of creation judged false, §§12–13 returning same token in resurrection vs same species ('idem numero' and 'eandem in specie'), a higher cause allows possibility impossible by nature. Wikisource says editio incognita and derives from The Latin Library; another republish not independent manuscript, no edition collation.",
+      "supports": "Direct author statement that faith and natural philosophy are not asserting two contradictory absolute propositions, and numeric identity through causes is original medieval issue.",
+      "does_not_support": "Historical experimental proof resurrection occurs, claims of every arts master's belief, collated authoritative manuscripts, influence upon Ockham/Suarez."
+    },
+    {
+      "id": "S429",
+      "type": "SEP_Condemnation_of_1277_Modern_Research_revised2023",
+      "url": "https://plato.stanford.edu/entries/condemnation/",
+      "access": "DIRECT_MODERN_SCHOLARLY_BACKGROUND_NOT_INDEPENDENT_PRIMARY_LATIN_MANUSCRIPT",
+      "read_scope": "2026-11-10 R06-W read Stanford Encyclopedia of Philosophy Condemnation of 1277 updated Dec18 2023 §§1,3 on bishop's 219 articles and contested motivation/attribution; arts faculty propagators of ideas may not author them, historically some theses quotations of Aristotle/Arabic thought, Hissette limited tentative attributions. Supports separation of dissemination, origin and professed doctrine.",
+      "supports": "Scholarly caution against inferring condemned thesis origin or self-profession from bishop's polemical list; actual institutional act and uncertainties.",
+      "does_not_support": "Entire manuscript genealogy or definitive adjudication of every 219 proposition's author."
+    },
+    {
+      "id": "S430",
+      "type": "Russell_HWP_BookIII_PartI_ChXIV_Lockes_Political_Philosophy_author_web_transcription",
+      "url": "https://erenow.org/common/a-history-of-western-philosophy/60.php",
+      "access": "DIRECT_RUSSELL_AUTHOR_CHAPTER_HTML_TRANSCRIPTION_NOT_1945_FIRST_IMPRESSION_OR_1946_UK_PRINT",
+      "read_scope": "2026-11-10 R06-W read Russell Book III Part I Ch XIV 'Locke's Political Philosophy' beginning lines25-30 claims wrote treatises 1689 and 1690 after 1688 Revolution, passages on natural law/heritage 55–85, social contract, consent/majority and property at 130–160, long-run class/land property history 169–214. Context includes real argument about taxation and individual consent not only chronology.",
+      "supports": "Russell specific anachronistic work dating and positive evaluative analysis of Locke's consent, property, democracy and property-history interrelations.",
+      "does_not_support": "Russell 1945/46 printed edition checked or every chapter premise validated against Locke critical editions."
+    },
+    {
+      "id": "S431",
+      "type": "Locke_Second_Treatise_of_Government_author_English_edited_Gutenberg",
+      "url": "https://www.gutenberg.org/files/7370/7370-h/7370-h",
+      "access": "DIRECT_EARLY_MODERN_AUTHOR_WORK_ENGLISH_LATER_EDITORIAL_WEB_TRANSCRIPTION_NOT_1689_ORIGINAL_PRINT_SCAN",
+      "read_scope": "2026-11-10 R06-W read original Locke English paragraphs in Second Treatise §149–150 legislative fiduciary power and community reserve power conditional on breach and after dissolution, §§211–221 distinction society/government dissolution and trust violation. Text Gutenberg includes 1763 reprint title page and editorial note, site source 1980 C B Macpherson; cannot treat as first 1689 image.",
+      "supports": "Locke's constrained fiduciary/revolution political account and what Russell did/did not account for with majority taxation/consent.",
+      "does_not_support": "Precise first printed variants for Locke 1689/1690, manuscript writing dates directly observed, complete politics adequately analyzed."
+    },
+    {
+      "id": "S432",
+      "type": "Mark_Goldie_2026_Writing_and_Publishing_Two_Treatises_Oxford_chapter_abstract_only",
+      "url": "https://academic.oup.com/book/63006/chapter-abstract/565845810",
+      "access": "DIRECT_OXFORD_PUBLISHER_ABSTRACT_JUNE2026_NOT_FULL_BOOK_CHAPTER",
+      "read_scope": "2026-11-10 R06-W read Oxford 2026 Jun16 abstract Mark Goldie 'Writing and Publishing the Two Treatises of Government', pp83–108; explores distinction Laslett early composition c1680 vs Locke's authorial act of publication during 1689 post Revolution allegiance controversies, publisher Awnsham Churchill and licenser James Fraser. Only summary of these positions, NO full body or new primary archives read.",
+      "supports": "Modern specialist's explicit distinction early composition and political-context publication, making a correct double-stage historical-causal analysis necessary and qualifying Russell's post1688 dating.",
+      "does_not_support": "Page-level full academic arguments, independent firsthand archival inspection by this project, all questions of precise order of both treatises resolved."
     }
   ]
 }
