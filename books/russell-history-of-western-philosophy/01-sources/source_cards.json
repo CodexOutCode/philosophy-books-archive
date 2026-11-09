@@ -4058,6 +4058,75 @@
       "read_scope": "2026-11-10 R06-X direct read SEP John Locke §5 toleration/religious pluralism and Letters historical Dutch exile context, and Locke Political Philosophy §7 on church voluntary association vs civil obligations, note modern debate on Catholic and atheist exclusion and 1685 Epistola writing. Used as modern guide only, not early modern author original Latin and not independent scholar adjudication of project claims.",
       "supports": "Independent modern contextualization of coercion, religious conflict and historically contingent exclusions and interpretive ambiguities.",
       "does_not_support": "Every historical sect excluded equally, Locke's full original Latin directly read, source manuscripts or original 1689 book photographed."
+    },
+    {
+      "id": "S439",
+      "type": "Russell_HWP_BookIII_PartII_ChXXXI_Philosophy_of_Logical_Analysis_direct_author_HTML_transcript",
+      "url": "https://erenow.org/common/a-history-of-western-philosophy/77.php",
+      "access": "DIRECT_RUSSELL_BOOK_AUTHOR_WEB_HTML_CHAPTER_NOT_1945_US_OR_1946_UK_FIRST_PRINT_FACSIMILE",
+      "read_scope": "2026-11-10 R05-G directly read full Russell History III II XXXI last chapter HTML lines25–88 esp43–59 Carnap all-syntax overstatement, Scott exists as poor logical syntax, Scott/author Waverley, golden mountain and formal paraphrase, and lines75–88 technical science values and philosophical impartiality. Same underlying work as previous S49 and other web transcriptions, so NOT independent historical edition or separate authored source; improves clean chapter locator.",
+      "supports": "Original author's philosophy of analysis at 1945 book level, pedagogical content and acknowledged limits of Carnap universal syntax, cross-chapter method and precision.",
+      "does_not_support": "Russell first printed 1945/1946 textual collation, empirical statement ordinary natural language 'Scott exists' is grammatical nonsense, author read Strawson1950 in 1945."
+    },
+    {
+      "id": "S440",
+      "type": "Frege_Ueber_Sinn_und_Bedeutung_1892_primary_German_later_typeset_original_journal_pagination",
+      "url": "https://odysseetheater.org/ftp/bibliothek/Philosophie/Frege/Frege_Ueber_Sinn_und_Bedeutung.pdf",
+      "additional_urls": [
+        "https://www.deutschestextarchiv.de/frege_sinn_1892",
+        "https://plato.stanford.edu/entries/frege/catalog.html"
+      ],
+      "access": "DIRECT_FREGE_ORIGINAL_GERMAN_PRIMARY_TEXT_PDF_LATER_TYPOGRAPHIC_REPRINT_WITH_1892_PAGINATION_SCREENSHOTS_0_AND_7_NOT_FIRST_IMPRESSION_PAGE_PHOTOS",
+      "read_scope": "2026-11-10 R05-G read 1892 author German original journal pages [25]–[27] a=a vs a=b cognitive value and Sinn/Bedeutung Morning/Evening Star; [32]–[34] Odysseus name sense without assured reference; [39]–[41] Kepler name reference presupposed (vorausgesetzt) but not asserted, plus incomplete expressions; also screen PDF zero-index0 and7. Modern PDF transcribes the text, not 1892 journal first impression scan; independent translated versions not counted.",
+      "supports": "Original Frege distinctions among Sinn, Bedeutung, identity knowledge, no-reference sentences and explicit presupposed reference without direct assertion, challenging sloppy historical novelty narratives.",
+      "does_not_support": "Every manuscript or first printing variant verified, Frege equivalent to later Strawson speech-act theory, Frege influenced Strawson through proven textual citation solely from similarities."
+    },
+    {
+      "id": "S441",
+      "type": "Bertrand_Russell_1905_On_Denoting_Mind_original_print_scan_and_author_web_text",
+      "url": "https://www.uvm.edu/~lderosse/courses/lang/Russell%281905%29.pdf",
+      "additional_urls": [
+        "https://dhspriory.org/kenny/PhilTexts/Russell/Denoting.htm",
+        "https://academic.oup.com/mind/article-abstract/XIV/4/479/964157"
+      ],
+      "access": "DIRECT_AUTHOR_ORIGINAL_1905_JOURNAL_PAGE_SCAN_AND_FULL_HTML_AUTHOR_TEXT_SCREENSHOT_PDF_0_AND_10",
+      "read_scope": "2026-11-10 R05-G read Russell On Denoting original Mind NS 14(56) printed pp479–493, with original JSTOR page scan PDF: web screenshot cover index0 and original print p488 index10, webpage full article sections on emptiness/quantifier unique existence, Meinong/Frege challenge, Scott/Waverley cognitive identity, primary and secondary occurrences on null reference and not-bald example. PDF and HTML same 1905 author article, NOT two independent sources; former genuine period printing image.",
+      "supports": "Russell's original precise existence/uniqueness/predicate analysis, scope of negation and knowledge-by-description problem, historical interaction with Frege1892.",
+      "does_not_support": "All ordinary speakers assert existence/uniqueness in normal reference; full Russell1945 first impression textual collation, absolutely settles later Strawson pragmatics challenge."
+    },
+    {
+      "id": "S442",
+      "type": "P_F_Strawson_1950_On_Referring_Mind_original_journal_page_scan_Chicago",
+      "url": "https://semantics.uchicago.edu/kennedy/classes/f09/semprag1/strawson50.pdf",
+      "additional_urls": [
+        "https://academic.oup.com/mind/article-abstract/LIX/235/320/1045845",
+        "https://paperzz.com/doc/9295989/strawson-1950"
+      ],
+      "access": "DIRECT_POST_1945_RIVAL_AUTHOR_ORIGINAL_1950_MIND_JOURNAL_SCAN_PDF_SCREENSHOTS_0_AND_10",
+      "read_scope": "2026-11-10 R05-G read first-hand Strawson 1950 On Referring Mind 59(235) pp320–344 esp parts I–IV original printed pp320–334, distinctions sentence/expression, use, utterance p324–329, 1950 King of France p329–332, failure of intended reference neither true nor false, presuppose unique referent not asserting it, ordinary identifying use. Chicago PDF web screenshot index0 original JSTOR notice and index10 original printed p329 successful; other big fitelson PDF screenshot failed too large, so replaced it; later transcript not independent source.",
+      "supports": "Primary 1950 actual later criticism of Russell 1905; meaning/speaker-use/truth-value gap and ordinary-language evidence, developed after Russell1945.",
+      "does_not_support": "1950 arguments could have been read by Russell in1945, classical logical theory formally contradictory, all natural language use must necessarily be truth-valueless upon presupposition failure."
+    },
+    {
+      "id": "S443",
+      "type": "Russell_1957_Mr_Strawson_on_Referring_Mind_original_journal_page_scan_386_dual_column",
+      "url": "https://fitelson.org/proseminar/russell_on_strawson.pdf",
+      "additional_urls": [
+        "https://academic.oup.com/mind/article-abstract/LXVI/263/385/939032"
+      ],
+      "access": "DIRECT_RUSSELL_AUTHOR_REPLY_ORIGINAL_1957_JOURNAL_PRINT_PAGES_SCREENSHOT_PDF_0_WITH_TWO_COLUMN_OCR_WARNING",
+      "read_scope": "2026-11-10 R05-G directly read Russell published author rebuttal Mind 66(263) July1957 pp385–389. Screenshot index0 actually rendered printed pp385–386 side by side; OCR later pages p387–389 extracted with disrupted two-column ordering so reconstruct arguments with caution. Russell separates indexical 'present' from formal descriptions; offers 'in 1905', Scott/Waverley and non-indexical mathematical examples; quotes Human Knowledge1948 on demonstrative meaning, defends constructed exact scientific language, treats truth conditions as precise definitional choice. Publication metadata Oxford verifies July1957.",
+      "supports": "Actual author reply after Strawson 1950, showing meta-philosophical precision vs common-use issue and specific critique not admitted as complete defeat.",
+      "does_not_support": "Russell1945 pre-read Strawson1950, replacing indexical solves every ordinary-use presupposition problem, Russell verified all Strawson objections invalid."
+    },
+    {
+      "id": "S444",
+      "type": "SEP_Peter_F_Strawson_2023_revised_independent_academic_reference_section2",
+      "url": "https://plato.stanford.edu/entries/strawson/",
+      "access": "DIRECT_MODERN_SCHOLARLY_ANALYTICAL_SURVEY_TEXT_NOT_PRIMARY_OR_INDEPENDENT_REVIEW_OF_PROJECT",
+      "read_scope": "2026-11-10 R05-G read Stanford Encyclopedia of Philosophy Peter Frederick Strawson §2 (2023 revision) lines49–74, Russell quantificational uniqueness and ordinary use/identifying reference, 1950 Strawson main criticisms of existence asserted versus presupposed and reference failure; chapter notes debate whether ordinary-use reasons really demolish the formal analysis and later Strawson1964 nuances. Not equate survey with original authors.",
+      "supports": "Independent nuanced academic interpretation that semantics and pragmatics aims may diverge, prevents simplistic Strawson-wins or Russell-wins conclusions.",
+      "does_not_support": "Independent peer-review of project cards, exact printed primary quotations from original 1950 or 1957 without own checks."
     }
   ]
 }
