@@ -1,20 +1,22 @@
-# 罗素《西方哲学史》研究断点｜R05-I × R03：1897→1925→1945几何论的真实变迁（2026-11-10）
+# 罗素《西方哲学史》断点｜R05-J：“事件、心物与结构”的跨学科证成边界（2026-11-10）
 
-私有[原Draft PR #41](https://github.com/Urizums/edit-Philosophy-book-adaptation/pull/41)，分支 research/russell-r00-r03-migration。**只修改 books/russell-history-of-western-philosophy/，不Ready/不合并/不强推，不创建/启用/触发/运行GitHub Actions/CI。**
+原私有[Draft PR#41](https://github.com/Urizums/edit-Philosophy-book-adaptation/pull/41)，分支 research/russell-r00-r03-migration；只改 books/russell-history-of-western-philosophy/。**不Ready、不合并、不force push、不创建/启用/触发/运行任何GitHub Actions/CI。**
 
-## 本轮已完成的真正原典研究
+## 已直接阅读与最重要的新增内容
 
-- **旧S445新章节Kant A1781** [德文](https://www.gutenberg.org/cache/epub/6342/pg6342.html) A23–25空间先于外部经验、纯直观，何以能有几何与空间经验；**新S449 Kant B1787 AA III p54** [B41德文](https://korpora.org/kant/aa03/054.html) §3空间先验阐明，几何是先天综合、三维示例。现代学术转排非1781/1787原始印页。
-- **S450 Russell1897《An Essay on the Foundations of Geometry》** [完整作者英文](https://www.gutenberg.org/files/52091/52091-h/52091-h.htm) Ch I §§47–50、Ch II §§52–59、Ch III §§176–178、§209直接读：Russell早就认可非欧体系逻辑一致及欧氏特殊公设经验性，却**保留射影/均匀性/自由移动等为先天经验可能条件**；还强调把Kant的认识论问题和个人心理如何想象空间分开。不要误说Russell1897一贯坚持只有欧氏几何或已完全经验主义。现代电子文本非1897实体印页。
-- **S451 Einstein1921《Geometry and Experience》** [1922英文译本全文](https://mathshistory.st-andrews.ac.uk/Extras/Einstein_geometry/)实读公理形式/实践几何、近似刚体测量、与Poincaré约定论冲突；没有1921德语初版或双方互相读过特定文本的历史证据。
-- **S452 Russell1925《The A B C of Relativity》** [作者英文全文](https://www.gutenberg.org/files/67104/67104-h/67104-h.htm) Ch VII pp91–110、XII pp177–181：实际时空几何经验测量与非欧可能性、坐标与张量可消除语言差异、测量杆与光信号使实验和公理连接。不是1925原印照片，也不能把所有关于宇宙曲率的1925猜测当2026事实。
-- **S453 Russell1945 HWP Kant章** [Book III Part II Ch XX](https://erenow.org/common/a-history-of-western-philosophy/66.php) lines129–168：纯公理几何先天但非综合，实际物理几何综合但经验，进而断言Kant先验论证已被处置；这是有力科学贡献，但不能自动终结Kant关于空间表象/经验何以可能的认识论问题。1945平原/山谷心理想象例更须按Russell1897标准检视，同时§163–166的感觉空间/物理因果空间结构对应需要实际物理桥。第三方HTML非1945/46实体初印；与旧S24同本著作不算独立版证。
-- **S454 SEP Russell** [现代研究](https://plato.stanford.edu/entries/russell/)记1898结束早期唯心/Kant方法，**S455 SEP Kant空间时间**[现代研究](https://plato.stanford.edu/entries/kant-spacetime/)指出多个独立的空间认识论/本体论问题。二者用于史学背景，不冒充原作者或独立专家审本项目。
+1. **S456 Russell1914《Our Knowledge of the External World》** [1922再版文本](https://www.gutenberg.org/cache/epub/37090/pg37090-images.html)序言与Lectures III/IV：**Whitehead明确被作者亲自感谢**为“physics as construction rather than inference”、点/瞬间/物体贡献理论；1914序言所盼的*Principia Mathematica*第四卷后来没有出版（需保留已完成证明/拟议研究之别）。直接知觉和物理世界之间的逻辑构造仍需额外经验前提，而不是一切实在从感觉严格推得。
+2. **S457 James1904《Does 'Consciousness' Exist?》** [York大学原著文字转录](https://psychclassics.yorku.ca/James/consciousness.htm)：否定“意识作为独立实体”但保留**认识功能**，并在§V拒绝所谓普遍单一同质`stuff`。**S458 Whitehead1920《The Concept of Nature》** [全书作者英文](https://www.gutenberg.org/cache/epub/18835/pg18835-images.html)：events/objects、反自然二分，序言**具体批评Einstein广相的非均匀空间及光信号特殊位置**，说明合作/同题 ≠ 科学哲学处处同意。
+3. **S459 Russell1921《The Analysis of Mind》** [Gutenberg作者英文](https://www.gutenberg.org/cache/epub/2529/pg2529-images.html)序言/I/V/VIII/XV：直接认James影响，用感觉/意象及物理与心理因果/记忆性因果组织心物理论，明确心理规律能否归于生理仍**未知**。不能声称“意识体验不再存在”或“心理完全由物理推导已证”。
+4. **S460 Russell1927《The Analysis of Matter》** [完整数字文本](https://www.gutenberg.org/files/77427/77427-src/77427-src.htm) Preface/I/XX/XXIV/XXX/XXXVII/XXXVIII：**Ch XX p217知觉与未觉察外物因果连续性属于不可直接证明的解释假设**，**Ch XXIV p249复杂因果结构相似是一条暂准postulate**；因果线对信息传播能近似保持结构，物理学主要给结构而不能确定全部内在品质。真实科学工作和哲学附加假设须分开；作者序言坦承量子理论变动迅速。
+5. 旧S439 [Russell1945《西方哲学史》末章XXXI](https://erenow.org/common/a-history-of-western-philosophy/77.php) lines60–73直接复读“物质与心灵可整理成不同事件束、相对论/量子/心理学推动中性一元论”，**不是相对论自身严格蕴含某一唯一事件本体论**，且作者承认量子哲学未充分研究。物理/心理学成果值得正面评价，但归纳成功≠哲学结论逻辑必然。
+6. **S461 Newman1928 *Mind*原刊** [OUP原刊目录](https://academic.oup.com/mind/article-abstract/XXXVII/146/137/950641)只读书目信息，没有读原论文；**S462 Pashby2015草稿** [学术存档](https://philsci-archive.pitt.edu/11696/1/RussellResponseAPA.pdf)可抽取PDF文字、截图失败，作者标未经许可不可引用，内部只留路线不使用公开正式引用；**S463 Eilan2015** [大学摘要](https://wrap.warwick.ac.uk/id/eprint/87501/)只读摘要。相关“Newman是否彻底推翻Russell”**没有完成一手反方终审，更无完整现代共识证明**。
 
-本轮四个不同R05研究卡R05I-C01（1897早期部分先天论）、C02（Einstein和Russell实践测量/约定）、C03（1945强批康德的适用范围）、C04（1897/1945方法论与因果对应）。**R05 33→37 provisional/0verified，R03 10不变，R06 55不变；全来源448→455**。[论文](../02-annotations/R05-i-russell-1897-1925-1945-geometry-change.md)｜[矩阵](../03-comparisons/R05I-GEOMETRY-CHANGE-KANT-EINSTEIN-MATRIX.md)｜[卡](../02-annotations/R05I-geometry-kant-einstein-russell-claims.json)｜[证据边界](../05-audit/R05I-SOURCE-SCOPE.md)。R03/R05原入口及阅读路线均已回链。
+**实质贡献**：真正连接了“逻辑构造Whitehead亲自被Russell致谢”“James关于意识功能的真正限缩”“Russell1927亲称结构—因果推断为假设”的三个此前被压缩的环节。对Russell1945既肯定可读哲学史的贡献，又标出在形式物理与本体论之间不能自动省去的前提。还发现一个**历史反方**Newman1928可在1945前获知（不同于Strawson1950晚于HWP），但没有Russell实际回信稿不能判其“故意忽略”。
 
-## FLOW F15及下一轮
+[完整研究](../02-annotations/R05-j-russell-1914-1921-1927-event-mind-matter.md)｜[比较矩阵](../03-comparisons/R05J-EVENTS-MIND-STRUCTURE-INFERENCE-MATRIX.md)｜[4张JSON](../02-annotations/R05J-russell-events-neutral-monism-newman-claims.json)｜[实读日志](../05-audit/R05J-SOURCE-SCOPE.md)。
 
-[FLOW F15](FLOW.md)新增弹性研究法“哪些观点早晚连续—哪些改变—有无真正传播/思想转变中介—作者在晚期通史如何表达自己的过去”，不是评分/审计表；[HORIZON](HORIZON.md)已从几何扩到Russell物质/事件本体论、科学/终极价值，以及A/B版空间表象。
+## FLOW F16与新方向
 
-**下一R05-J**优先真正读Russell1914《Our Knowledge of the External World》、1921《Analysis of Mind》或1927《Analysis of Matter》之一，检验HWP末章把物质/心理描述成事件集合的理论与科学依据；也可开R07/R04科学-价值论线。不因再一个几何类比就无限增同义卡。无Kant A/B、Russell1897/1925/1945、Einstein1921初印印页、1898–1914转变本人体稿及独立学术终审，不升格verified。
+[FLOW F16](FLOW.md)把**数学/逻辑构造、外物经验假设、结构同一/同构的关系资格、心物理论本体论选择**按实际论证需用的层次分开，不搞全书机械审核；[HORIZON](HORIZON.md)同时连R03空间知识/R06因果身份/R07科学价值的新方向。
+
+R05 **37→41 provisional/0verified**，R03原10、R06原55不变，source_cards **455→463**。下一步建议从[Russell HWP末章](https://erenow.org/common/a-history-of-western-philosophy/77.php)关于**科学与终极伦理价值**进入R05-K/R07，以他伦理原著对读，主动切换不同领域；如获得Newman1928**真实论文全文**和Russell回信则可重开R05-J2独立技术深化。旧R06 OTh V/VII、历史实印本与独立学术终审仍未完成。Draft/禁CI不变。
