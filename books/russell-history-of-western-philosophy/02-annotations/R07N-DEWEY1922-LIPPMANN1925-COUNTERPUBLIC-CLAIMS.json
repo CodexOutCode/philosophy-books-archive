@@ -1,0 +1,50 @@
+{
+  "batch": "R05-Q × R07-N",
+  "schema_version": "0.1",
+  "status": "provisional_not_independently_reviewed",
+  "previous_r05_claims": 54,
+  "r05_added": 0,
+  "r05_total": 54,
+  "previous_r07_claims": 38,
+  "r07_added": 2,
+  "r07_total": 40,
+  "r01_unchanged": 202,
+  "r03_unchanged": 10,
+  "r06_unchanged": 55,
+  "claims": [
+    {
+      "id": "R07N-C01",
+      "focus": "Dewey's complete May3 1922 New Republic review of Lippmann Public Opinion is substantially appreciative of the original social psychology diagnosis and explicitly endorses organized expert social research; its serious disagreement is that scientific news research should enlighten public opinion and educational discussion, not principally furnish closet expertise to administrators.",
+      "russell_locator": "Russell1945 HWP Book I Plato and Book III Dewey actual author online text reused, no assertion that Russell1945 cited the 1922 review; old R05-Q Russell1940 text still inaccessible.",
+      "primary_locator": "S484 1922 New Republic Vol30 No387 issue microfilm OCR accessible entire Dewey review original printed pp286–288, especially print pp286–287 positive diagnosis, pp287–288 experts and last p288 news/science literary integration and public education. S482 Lippmann1922 original book chapters I and XXIV–XXVI prior direct read.",
+      "strongest_reading": "Lippmann's limits of public knowledge and Dewey's science/education agenda share strong premises; the dispute is how and to whom continuing knowledge should be publicly communicated and whether press is transformable.",
+      "critical_pressure": "The social-science-based journalism program has economic incentives and literacy constraints; Dewey has not demonstrated institutional feasibility, while Lippmann has not ruled it out; OCR noisy and original image PDF fetch failed.",
+      "positive_appraisal": "Resolves prior Schudson2008 summary into first-person original published precise praise and two concrete objections. Establishes true 1922 author-on-book review rather than broad all-or-nothing conflict caricature.",
+      "revision_trigger": "Visual collate periodical pp286–288 from microfilm scan/JPG and 2008 edited Middle Works, compare original Lippmann1922 positions without assuming Dewey's summary exhaustive.",
+      "source_ids": [
+        "S484",
+        "S482",
+        "S483"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R07N-C02",
+      "focus": "Lippmann1925 Phantom Public moves to a sharply bounded episodic public role based on detecting defective rules and testing likely correctors, including a genuine inquiry-test, interpretable amendable norms, and insider/bystander roles that vary by issue rather than fixed intellectual castes; the design remains vulnerable to who defines test validity and unseen victims' problems.",
+      "russell_locator": "Russell1945 HWP B1 PtII XIII/XIV political wisdom identification problem R02-L, independent conceptual comparison only, and Lippmann1922 S482 baseline.",
+      "primary_locator": "S485 Lippmann The Phantom Public 1925 Gutenberg2025 edition full original author text Parts I–II Ch III pp40–46, IX pp107–109, X pp110–114, XII pp130–142, XIII pp143–149. Original first print not facsimile. S484 Dewey1922 review original author's praise and worries (published before this 1925 book).",
+      "strongest_reading": "Democracy need not require every person learn all technical expertise; public can press for fair inquiry, transparent rule revision, and replacement of unaccountable officials under criteria Lippmann explicitly acknowledges as fallible. Insider/outsider classification is context-dependent, not birth-class sovereignty.",
+      "critical_pressure": "Procedural compliance can obscure real external harms; where all sides accept formal process the test says little about substantive truth; professional investigators defining needed tests can be captured; a scheme that waits for obvious failure may inadequately detect marginalized victim experiences.",
+      "positive_appraisal": "Reconstructs actual nonviolent, procedurally testable positive political theory and its own built-in admissions; avoids branding author anti-democrat solely from provocative title.",
+      "revision_trigger": "Directly read Dewey1925 Practical Democracy complete original, visual inspect Lippmann1925 Harcourt first print, study public inquiry procedural failures with grounded real policy evidence.",
+      "source_ids": [
+        "S485",
+        "S484",
+        "S477"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    }
+  ]
+}
