@@ -1758,3 +1758,9 @@ PR #66保持Open/Draft未合并；Issue #73首轮无人指派的审稿流程不�
 非盲独立研究最新主稿：`books/kant-critique-of-pure-reason-1781-1787/02-research/kant-cherubin-1679-optical-invention-priority-practice-vs-proposal-gallay-2021-20261111.md`，commit `4bcbb9b`；日内瓦大学官方公开Gallay2021整篇历史书章已读，现代印页41、43、51已PDF截图核，**不是1679初版印页图**。Gallay的注释精确锚定Chérubin1679同一本`Effets...`：**p343是玻璃不透/锡灰增重与拟议全瓶称重，pp364/400/402/404–407/411–412是望远镜实用性与发明权论辩。** Chérubin自己强调双眼仪器即使先有想法，仍应以是否真正做成、能否便携使用为发明功劳；Comiers1685给出几何会聚角和旧仪器实测反例。**其望远镜完成过实际制作不等于其化学称重也亲自做过**，后者仍缺数据。
 
 下一深轴首选1679原版**化学p343+与望远镜p400–407**两组原页及1777 Gobet p215，分别核`HYPOTHETICAL_VERBS`和`EXECUTED_VERBS/DATA`，并查版本删节；不再重复只有书目、无页面的搜索。广轴Guyton1778卷三p177、Lafont2016 p194–202、Smithsonian1630末张仍待原图。2023法国Giquello珍本图录还给出1679曾属Louvois的存世册及版次印张线索，但尚无正文目标扫描。PR #66 Draft未合并，Issue #73不得预读非盲报告，K127暂停，不启动Actions/CI。
+
+## 2026-11-11｜新断点：1683直接反驳舍吕班的原印已经实见
+
+最新**非盲**主文`books/kant-critique-of-pure-reason-1781-1787/02-research/kant-morhof-1683-direct-cherubin-glass-porosity-countermodel-guyton-1778-volume-audit-20261111.md`（最新commit `09806a9`，隔离分支`research/issue73-nonblind-source-audit-20261105`）。原始历史页图已从瑞士e-rara **目视1683 Morhof印页41—43、47—49**：他直接点名Chérubin1679玻璃论文，指出玻璃有孔不等于常态普通空气必然可渗入，玻璃腐蚀也不等于完好玻璃穿透。更重要的是他pp48—49所引Boyle的限缩已由**Boyle1673作者原文数字转录p68—71独立核实**：Boyle仅声称特殊受热情形某些`ponderable parts of Flame`穿透，并不认同汞/普通空气/许多化学液体易透；Boyle1673初版印页图仍未取得。**绝对无孔论证可能不足，不会使一个实验条件下可靠全瓶密封称重的设计自动无效。** 仍没有Chérubin1679自己已做全瓶前后称重的数字。
+
+书目新风险：Guyton1778`Élémens`的`III p177`（Beretta注68与Wellcome三卷本）与Tyburce2010的`IV p177`矛盾；未见1778原印p177，应优先核卷三，不虚构判断。下一实际任务从Chérubin1679 pp343+、Gobet1777 p215与Boyle1673 pp68–71原始图开始，实做当事人的限定语与时态比较；Lafont2016后页、Smithsonian Rey1630尾页继续挂起。此前Gallay2021望远镜研究仍有价值，但不得由同一个人完成过光学器械，推定他也完成化学称重。PR#66仍Open/Draft，Issue#73仍无真正盲审交付，K127暂停，不用Actions/CI。
