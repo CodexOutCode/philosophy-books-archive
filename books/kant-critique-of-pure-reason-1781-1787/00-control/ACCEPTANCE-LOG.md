@@ -1632,3 +1632,16 @@ G5扩展系统动量/能量守恒到唯一全局时标=尚缺独立时间切片�
 **两项可迁移有效方法已落实FLOW v1.18**：`PROPOSED_TEST / EXECUTED_MEASUREMENT / IDENTIFIED_CAUSE`分别验收；`NAME_SURVIVAL / LOCAL_PREDICTION / WHOLE_THEORY_TRUE`分别判断。并补充`AIR_AS_CARRIER` vs `AIR_AS_REACTANT`，以及实物书籍流转/缺页补抄/重印编纂的来源风险；无额外重复审批。
 
 **保留障碍**：Perrin1986完整手稿校编及巴黎Dossier1303未能取得全文/亲笔页；Perpignan MS61 fols100–104数字目标图仍未打开；1777 Gobet书尾Chérubin实页/1679首版书p343未核；Bayen1775 Rozier首刊和Rey1630初版目标页缺实际视觉；Issue #73第一阶段仍未独立审稿和通过，PR #66保持Open/Draft未合并、K127暂停，本轮未创建/触发/启用/运行Actions/CI。
+
+
+## 2026-11-11｜Davy1810–1811氯/盐酸源头反证与1777 Gobet数字本（非盲研究续接）
+
+**真正已提交的作者侧研究**：`books/kant-critique-of-pure-reason-1781-1787/02-research/kant-davy-1810-1811-chlorine-water-source-1777-gobet-and-distributed-credit-20261111.md`，在隔离的`research/issue73-nonblind-source-audit-20261105`，commit`18b64d43acfc51f2e4d9c60e62ccda6773bd4d37`，正文约9201字符；不在本PR #66正文文件树中，不供Issue #73第一阶段独立审稿人读取。
+
+**本轮新一手作者原文实读**：Davy1810/1811作者论文在1894 Alembic重印本印页27、37、40、60的实际页图；1810作者报告电/汞对一体积盐酸气体产生约0.5体积氢、钾对20体积产约9–11体积氢、其弟John Davy加热锡/锌产生约一半体积氢。与Gay-Lussac/Thénard研究并看，区分所得氧来自氯还是来自外加水/金属氧化物。1811原页明确提出按绿色命名`chlorine`，并说未来即使证成化合物名称仍不必改。把实做者、实验提议者、解释提出/捍卫者、编辑传播者分别记功。
+
+**文献版本分级**：皇家学会1810原初论文书目`Philosophical Transactions 100:231–257`、1811论文101:1–35可定位；本轮读到的是**1894选编的1810/1811作者文字，不是当年初刊页图**，编辑明确有省略段落，故不宣称全本原初印本校勘。苏黎世中央图书馆e-rara NP1683/Gobet1777（DOI`10.3931/e-rara-41988`）已定位整册影印，**没有成功直接目视Chérubin摘录内页**；1679初印p343+、1667 du Clos原档也仍缺视觉。不能把数字馆藏身份当作已实读指定页。
+
+**FLOW方法落实v1.19**：区分`OBSERVED_PRODUCT / INPUT_SOURCE_CONFIRMED`、`PROPOSED / EXECUTED / EXPLAINED / COMMUNICATED`、`THEORY_LADEN_NAME / THEORY_NEUTRAL_NAME`，以及`INITIAL_IMPRINT / LATER_EXCERPTED_AUTHOR_TEXT`。本轮确实提出来源归属和科学功劳多维新实证，而不是延伸纯审计。
+
+**下一研究切口**：原印页图取得时实做`1679 Chérubin → 1777 Gobet → 1923 Metzger`校勘；横向核Davy1810/1811初刊删节内容、John Davy1812光反应与Gay-Lussac/Thénard后续接受，严禁将“猜测可简单”冒充“完成单质论证”。PR #66仍Open/Draft、不合并，Issue #73仍未发生独立盲审通过，K127不启动，不创建/运行/触发/启用GitHub Actions/CI。
