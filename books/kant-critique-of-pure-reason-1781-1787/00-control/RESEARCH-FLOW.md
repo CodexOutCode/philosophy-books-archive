@@ -1,4 +1,4 @@
-# RESEARCH-FLOW｜《纯粹理性批判》原典研究执行流程 v1.22（v1.0核心规则兼容）
+# RESEARCH-FLOW｜《纯粹理性批判》原典研究执行流程 v1.23（v1.0核心规则兼容）
 
 **状态：** ACTIVE / OPERATIONAL SOP / v1.18 PROPOSED_VS_EXECUTED_NAME_VS_THEORY / v1.17 SEALED_PRIORITY_AND_EDITED_REPRINT / v1.16 NEGATIVE_DRAFT_EVIDENCE / v1.15 PUBLICATION_CLAIM_ARCHIVE_STATUS / v1.14 BLANK_INTERACTION_AND_ATTRIBUTION / v1.13 SOURCE_MODELS_DISCRIMINATING_MEASUREMENTS / v1.12 DATA_PROVENANCE_AND_EVIDENTIAL_DEPENDENCE / v1.11 PRIMARY_RECEPTION_AND_REPLICATION_ESTIMAND / v1.10 SPECIES_IDENTITY_AND_CAUSAL_INTERVENTIONS / v1.9 PUBLICATION_LAG_AND_MEASUREMENT / v1.8 NONLINEAR_DISCOVERY / v1.6 REVERSIBLE_INTERVENTION / HISTORICAL_MEASUREMENT_INFERENCE / EXPERIMENTAL_IDENTIFIABILITY / GDMN PHYSICAL-LAW BRIDGE  
 **建立：** 2026-11-04  
@@ -788,3 +788,18 @@ Lafont2016专业研究公开摘要（PMID29485777）明确将如今BIU Santé所
 同一篇公开研究还能精确指路**尚未直接看原印的页**：1679 pp343和400–412；`Journal des savants`1677-12-20 p249；Comiers1685-07 `Extraordinaire du Mercure galant` pp241–246；Chérubin1681 `Dissertation...` p32。可交叉对照Guyton1778第三卷p177的“正确先见/确证理论”争论，但目前并无影响传播证据，禁止伪造历史师承。
 
 **下一高收益动作**不是无界扩张望远镜史：先找1679珍本**两组原始页**p343与pp400–407（同书同版）及1777 Gobet Chérubin摘录p215，做严格动词时态及数据存在性核查；若不可达明确标原版图OPEN。广轴保留Guyton1778卷三p177、Lafont2016 pp194–202、Rey1630 Smithsonian末张未目视。K127仍暂停，PR #66 Open/Draft未合并，Issue #73独立盲审不受污染，禁Actions/CI。
+
+## 37. v1.23｜历史争论的一手反驳、通透性的介质和条件索引（2026-11-11）
+
+**确有一手原印新证**：本轮首次在Zentralbibliothek Zürich/e-rara实际**目视Morhof1683 `Stentor Hyaloklastēs` Cap.III的印页41/42/43/47/48/49**，并连续核读36—54页；他明确点名Chérubin《de l’imperméabilité du verre》并提出反论。原印图 https://www.e-rara.ch/download/pdf/11817167.pdf ，DOI https://doi.org/10.3931/e-rara-39842 。此前仅靠Gobet1777/Metzger1923确认这条争论的历史传承，现在新增**1683同代直接、公开且能视觉验证的反方文本**。非盲主稿 `books/kant-critique-of-pure-reason-1781-1787/02-research/kant-morhof-1683-direct-cherubin-glass-porosity-countermodel-guyton-1778-volume-audit-20261111.md` 在研究隔离分支，最新正文commit `09806a9`，不置入Issue #73独立盲审入口。
+
+**不做简单透/不透二分：**
+- `POROSITY`（微观结构有隙）不蕴含`SPECIFIC_MEDIUM_PASSES`（某介质穿透），更不蕴含`DETECTABLE_FLOW_AT_TEMPERATURE_PRESSURE_TIME`（特定条件可测流量）。
+- Morhof1683 pp41–43准确指出玻璃细丝弯曲/托里拆利管不见空气渗入不足证绝对无孔；但他自己的以太/微粒设想不能冒充现代实证。
+- p47第一人称报告玻璃被强试剂腐蚀，必须区别`CORROSION_OR_SURFACE_DAMAGE`与`PENETRATION_OF_INTACT_BARRIER`，不拿腐蚀当微孔透过的证明。
+- p48–49 Morhof引Boyle不认同普通空气、水银和多数化学液体都容易穿玻璃；这轮又通过1673 Boyle作者原文数字转录p68–71**直接核了其本人结论限制**，作者仅讨论某些被他视为`ponderable flame corpuscles`的物质，热状态可能改变结果，且银容器试验未完成。威斯康星大学1673原印书目身份已核 https://digital.library.wisc.edu/1711.dl/FGPCX5XSXWLX684 ，**其p68–71印页图本轮仍未目视**；作者文字转录 https://www.alchemy-texts.com/book/essays-of-the-strange-subtilty-great-efficacy-determinate-nature-of-effluviums/ 。不能由于Boyle自限论证就认可其火微粒实际致增重机理。
+- **核心证明任务重设**：Chérubin1679整瓶称重建议只需要该实验条件下可靠的`OPERATIONAL_SEAL`，不需要形而上学“玻璃绝对无孔”。此新方法并不改变他本人`PROPOSED_TEST`而非`EXECUTED_MEASUREMENT`的当前证据等级。
+
+**另见书目交叉纠错**：Beretta1993英文专业书印p21注68明确`Guyton 1778 vol.3 p177`；Wellcome官方馆藏列1777–1778为三卷；Tyburce2010法文文章脚注6却列`Tome IV p177`，卷号存在矛盾。不能编造原印页图来消除：`GUYTON_1778_P177_DIRECT_IMAGE_NOT_YET_READ`，下轮优先第三卷图，再判断另条引用是否误排或指另一版。Guyton1778能给Lavoisier归功，也不自动证明他当时已接受后者无燃素理论。
+
+**下一深轴**：Chérubin1679 p343—350、Gobet1777 p215及Boyle1673 p68—70原印图真正对读，尤其动作时态、全瓶前后质量表、温度/材质及具体粒子。横轴Guyton1778第三卷p177、Lafont2016 p194—202、Rey1630 Smithsonian末张仍开放。只在有**新原文**时才追加，不把书目登记当成果；K127暂停、PR#66 Draft未合并、Issue #73首轮不得提前接触作者材料、不创建/启用/触发或运行Actions/CI。
