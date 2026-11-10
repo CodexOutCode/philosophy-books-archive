@@ -1,6 +1,6 @@
-# RESEARCH-FLOW｜《纯粹理性批判》原典研究执行流程 v1.17（v1.0核心规则兼容）
+# RESEARCH-FLOW｜《纯粹理性批判》原典研究执行流程 v1.18（v1.0核心规则兼容）
 
-**状态：** ACTIVE / OPERATIONAL SOP / v1.17 SEALED_PRIORITY_AND_EDITED_REPRINT / v1.16 NEGATIVE_DRAFT_EVIDENCE / v1.15 PUBLICATION_CLAIM_ARCHIVE_STATUS / v1.14 BLANK_INTERACTION_AND_ATTRIBUTION / v1.13 SOURCE_MODELS_DISCRIMINATING_MEASUREMENTS / v1.12 DATA_PROVENANCE_AND_EVIDENTIAL_DEPENDENCE / v1.11 PRIMARY_RECEPTION_AND_REPLICATION_ESTIMAND / v1.10 SPECIES_IDENTITY_AND_CAUSAL_INTERVENTIONS / v1.9 PUBLICATION_LAG_AND_MEASUREMENT / v1.8 NONLINEAR_DISCOVERY / v1.6 REVERSIBLE_INTERVENTION / HISTORICAL_MEASUREMENT_INFERENCE / EXPERIMENTAL_IDENTIFIABILITY / GDMN PHYSICAL-LAW BRIDGE  
+**状态：** ACTIVE / OPERATIONAL SOP / v1.18 PROPOSED_VS_EXECUTED_NAME_VS_THEORY / v1.17 SEALED_PRIORITY_AND_EDITED_REPRINT / v1.16 NEGATIVE_DRAFT_EVIDENCE / v1.15 PUBLICATION_CLAIM_ARCHIVE_STATUS / v1.14 BLANK_INTERACTION_AND_ATTRIBUTION / v1.13 SOURCE_MODELS_DISCRIMINATING_MEASUREMENTS / v1.12 DATA_PROVENANCE_AND_EVIDENTIAL_DEPENDENCE / v1.11 PRIMARY_RECEPTION_AND_REPLICATION_ESTIMAND / v1.10 SPECIES_IDENTITY_AND_CAUSAL_INTERVENTIONS / v1.9 PUBLICATION_LAG_AND_MEASUREMENT / v1.8 NONLINEAR_DISCOVERY / v1.6 REVERSIBLE_INTERVENTION / HISTORICAL_MEASUREMENT_INFERENCE / EXPERIMENTAL_IDENTIFIABILITY / GDMN PHYSICAL-LAW BRIDGE  
 **建立：** 2026-11-04  
 **适用范围：** 本工作台所有A/B原典阅读、项目自译、论证重构、竞争解释、独立审读、原印页图核验、交付与断点续连。  
 **权威关系：** 本文件规定“每轮如何执行”；CHARTER规定研究原则和边界；PILOT-PLAN规定特定试验批次；TODO是唯一任务状态表；HANDOFF负责跨会话接续；ACCEPTANCE-LOG记录验收事实。发生冲突时，先保留原始记录，再由最新明确的版本/任务决策修订，不能静默覆盖历史结论。
@@ -696,3 +696,27 @@ Priestley将碱性/酸性气体先保留在水银槽中，在水槽会被吸收�
 **隔离与工程**：Issue #73首轮独立盲审禁止接触两份作者侧研究；PR #66继续Draft未合并，K127暂停；不创建、运行、启用或触发Actions/CI。
 
 状态：`FLOW_V1_17_SEALED_DEPOSIT_OPENED_READ_PUBLISHED / ARCHIVE_ID_DISTINCT / REPRINT_EDITORIAL_LAYER / BAYEN_VS_LAVOISIER_PRIORITY_LETTERS / DATA_RECORDERS_PROVENANCE / AUTHOR_NONBLIND_ONLY / NO_ACTIONS_CI`.
+
+## 32. v1.18｜提出实验与执行实验、名称存续与理论可靠性（2026-11-11）
+
+延续v1.17“封存/开启/宣读/印行及旧书重印编辑层”、v1.16“反例被删去时的草稿状态”、v1.13“竞争物质来源与判别测量”。本轮**实际新增两项可以改变研究结论的技巧**，不是再制造审批节点：
+
+**I. 严格分开`PROPOSED_DISCRIMINATING_TEST`、`ACTUALLY_EXECUTED_TEST`和`CHEMICAL_SOURCE_IDENTIFIED`。** Chérubin d’Orléans1679在反Boyle火物质透玻璃观点时，已经批评只称取出金属、提议称**整套封闭玻璃装置**煅烧前后质量及**开瓶后再称**；但本轮材料是Hélène Metzger1923经1777年Gobet所收摘录的原话转引，**未取得1679初版p343+和1777书尾段落目视，也没有Chérubin亲做配对称重的读数**。他本人还以开瓶后吸引空气湿分解释固体增重，不等同Lavoisier1774**密封煅烧时内部空气成分入固相**。一项正确的实验提议不等于得到了结果，一项有效判别仪器也不等于正确理解物种。
+
+**II. 分开`NAME_SURVIVAL`、`LOCALLY_VALID_PREDICTION`、`UNIVERSAL_THEORY_CORRECT`。** Lavoisier1789`Traité élémentaire`法文序言直接读到Condillac的`faits / idées / mots`三层逻辑与教材省略历史的自我辩护；氧的“acidifying principle”理论解释一些酸性氧化物，却不能推广到不含氧的HCl，后来Davy1810—11否定全称成酸命题，而氧的名字继续保留。**规范术语有用≠该术语内含理论永久为真**。这条可用于康德A/B版本翻译中避免将早期特殊经验学说静默现代化；不代表康德当时曾阅读上述文献。
+
+**新的实证来源轨迹**：
+- Samuel du Clos1667（Metzger1923转引旧学院记录）研究锑粉在聚光镜下煅烧，记载粒度与增重/反应速度差异，认为空气可以只是**携带含硫颗粒的媒介**（`AIR_CARRIER`），这不同于空气某组成部分直接**参与反应**（`AIR_REACTANT`）。旧1667学院会议原稿未亲见，不能将du Clos说成已证实现代氧化；
+- Olivier Lafont2016论文的**Persée印页193开头**直接引Bayen1775信：Bayen向de Villiers借Rey1630原书，借本缺p143–144，他获Capperonnier许可在王室图书馆补抄缺页。该学术论文其他194–202页本轮未见，不得据标题冒称亲自核到实物每个批注。**书籍传播包含残页补抄和机构合作，1777 Gobet编辑版不是透明的1630影印**；
+- Lavoisier1789法文序言还亲口承认省略学说史导致一些前人研究得不到妥善归功，并用适合初学者的清晰性解释取舍；与其承认Berthollet、Fourcroy等共享研究思想的语言并读，不能以教材表述的顺畅把长期研究历程重新写成某人独自发现一切。
+
+本轮两份真正新作者侧正文仅在未合并的隔离分支 `research/issue73-nonblind-source-audit-20261105`：
+- `books/kant-critique-of-pure-reason-1781-1787/02-research/kant-cherubin-1679-boyle-sealed-vessel-test-duclos-1667-prior-causal-models-20261111.md`；
+- `books/kant-critique-of-pure-reason-1781-1787/02-research/kant-bayen-1775-rey-copy-transmission-lavoisier-1789-language-acid-theory-survivals-20261111.md`。
+
+**下一深轴**先找1679 Chérubin原印p343+与1777 Gobet增录Chérubin的实际版面图，验证整瓶称重真为“拟议”还是有实施记录；并追1667 du Clos科学院实测记录。另一已有积压是Perrin1986`Isis`pp647–666和`Dossier1303`付费/档案网页无法访问，不应再靠重复检索“存在”充当研究。
+**下一广轴**可独立读Davy1810/11关于盐酸和氯的原始论文，与Lavoisier1789酸的全称断言做同一问题比较；或真正取得Bayen1775原刊、Gobet1777前言信及Lafont2016余页，用实物页图研究学术归属/编辑加入内容，不再人物排名。
+
+**不变化的工程边界**：Issue #73独立首轮不得预读这些非盲结论，PR #66仍Draft未合并，K127暂停，不创建/运行/启用/触发Actions/CI。
+
+状态：`FLOW_V1_18_TEST_PROPOSED_VS_EXECUTED / AIR_CARRIER_VS_REACTANT / NAME_SURVIVAL_VS_THEORY_TRUTH / BOOK_COPY_TRANSMISSION / NONBLIND_ONLY / NO_ACTIONS_CI`.
