@@ -1622,3 +1622,13 @@ G5扩展系统动量/能量守恒到唯一全局时标=尚缺独立时间切片�
 **FLOW v1.17实际新增**：给历史研究中的具体档案主张区别“封存时间/入馆登记/文书开启/学会宣读/公众刊行”；给再版作品区别原作者正文/后世编辑增注/同期来信/后世史学解释，并保留操作人和记录整理人的多作者来源。任务继续深广双轴，不增加审批及机械审计。
 
 **未完成/不能宣称**：1772/1775封存原件ARK实图、Perrin1986正文及Dossier1303真正草稿细节、1773年复活节准备稿确切是否宣读、1630 Rey初印对应页、1775 Bayen信原刊及1777重印前言信页、Perpignan MS61 fols100–104原手稿、Marie-Anne 1773实验簿亲笔页。Issue #73独立首轮未因本作者侧研究通过或授权预读；PR #66 Draft未合并、K127暂停，无Actions/CI创建/启用/运行/触发。
+
+## 2026-11-11｜Chérubin1679整瓶称重构想、Bayen残本补抄及1789教材方法（作者侧非盲）
+
+**真实新研究正文**（均提交独立非盲未合并分支`research/issue73-nonblind-source-audit-20261105`，不在PR #66研究正文树）：
+- `02-research/kant-cherubin-1679-boyle-sealed-vessel-test-duclos-1667-prior-causal-models-20261111.md`，commit `0c910b0`，约6824字符。直接精读Hélène Metzger1923法文历史学术章，内有**经1777 Gobet编辑Rey再版收录**Chérubin1679反Boyle摘录：Chérubin已明确**提出**封闭玻璃瓶整体前后和开瓶重称的实验思路（比Lavoisier1774早约95年）；但没有这位作者亲做全系称重的实际结果，且将固体增重归于开瓶后吸湿。另据Metzger转引1667旧科学院材料，Samuel du Clos锑粉聚光镜煅烧增重/粉度对照，猜测空气只负责**输送含硫颗粒**而非空气本身作为反应组分。原**1679书p343+、1777再版该摘录页、1667学院笔记**都没有直接视觉校勘，不把经1923二次史学转引的数据冒充原印目视。
+- `02-research/kant-bayen-1775-rey-copy-transmission-lavoisier-1789-language-acid-theory-survivals-20261111.md`，commit `e6e043b`，约6447字符。确实直接读Olivier Lafont2016在Persée**印页193开头**，内引Bayen1775信的de Villiers借得Rey1630原书**缺pp143–144**，再在王室图书馆经Capperonnier允许补抄；**未读Lafont论文其余194—202页，也未直接目视所述私人原书的旧笔迹**。直接连续读Lavoisier1789《Traité élémentaire》法文序言（Gutenberg和Wikisource原文转录）：作者自己承认为教学清晰省略前人学说史、影响同行贡献归属，援Condillac`事实—概念—词语`及与Berthollet、Fourcroy等长期共同工作观点；不能把教科书清晰的最后模型倒算成真实历史顺序。现代HCl不含氧对“氧为一切酸的成酸原则”全称假说构成反例，而“氧”名称保留；此现代知识经Yale公开课/科学哲学文献证实，**未直接核Davy1810原印实验**。
+
+**两项可迁移有效方法已落实FLOW v1.18**：`PROPOSED_TEST / EXECUTED_MEASUREMENT / IDENTIFIED_CAUSE`分别验收；`NAME_SURVIVAL / LOCAL_PREDICTION / WHOLE_THEORY_TRUE`分别判断。并补充`AIR_AS_CARRIER` vs `AIR_AS_REACTANT`，以及实物书籍流转/缺页补抄/重印编纂的来源风险；无额外重复审批。
+
+**保留障碍**：Perrin1986完整手稿校编及巴黎Dossier1303未能取得全文/亲笔页；Perpignan MS61 fols100–104数字目标图仍未打开；1777 Gobet书尾Chérubin实页/1679首版书p343未核；Bayen1775 Rozier首刊和Rey1630初版目标页缺实际视觉；Issue #73第一阶段仍未独立审稿和通过，PR #66保持Open/Draft未合并、K127暂停，本轮未创建/触发/启用/运行Actions/CI。
