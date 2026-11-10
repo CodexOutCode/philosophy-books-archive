@@ -1645,3 +1645,6 @@ G5扩展系统动量/能量守恒到唯一全局时标=尚缺独立时间切片�
 **FLOW方法落实v1.19**：区分`OBSERVED_PRODUCT / INPUT_SOURCE_CONFIRMED`、`PROPOSED / EXECUTED / EXPLAINED / COMMUNICATED`、`THEORY_LADEN_NAME / THEORY_NEUTRAL_NAME`，以及`INITIAL_IMPRINT / LATER_EXCERPTED_AUTHOR_TEXT`。本轮确实提出来源归属和科学功劳多维新实证，而不是延伸纯审计。
 
 **下一研究切口**：原印页图取得时实做`1679 Chérubin → 1777 Gobet → 1923 Metzger`校勘；横向核Davy1810/1811初刊删节内容、John Davy1812光反应与Gay-Lussac/Thénard后续接受，严禁将“猜测可简单”冒充“完成单质论证”。PR #66仍Open/Draft、不合并，Issue #73仍未发生独立盲审通过，K127不启动，不创建/运行/触发/启用GitHub Actions/CI。
+
+
+**同轮广轴加深（已远端提交）**：非盲研究主稿新增John Davy与John Murray 1811–1813论战章节，非盲分支commit`0a77ddda412fb2133cfafbbf78c8e881880980e7`；读Andrew Lacey公开学术作者稿关于Murray“结合水”的最强反解释、John Davy1812在爱丁堡公开展示及1813正式发表的真实时序。Lacey基于私人手稿的学术释读**不是我们本人目视手稿原页**，Murray反对在Davy自称争论结束后仍持续；来源：https://eprints.lancs.ac.uk/id/eprint/133844/1/New_Light_on_John_Davy_final_revised.pdf 。不新增盲审，也不启动Actions/CI。
