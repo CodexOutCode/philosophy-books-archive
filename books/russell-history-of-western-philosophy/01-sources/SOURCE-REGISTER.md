@@ -870,3 +870,11 @@ R06新R06M-C01/C02两张**不同**问题卡、旧R06L-C02及R06K-C02定向有内
 - **S471 Hume1751 *Enquiry Concerning the Principles of Morals***：[Hume Texts Online现代编校原作](https://davidhume.org/texts/m/full) 真正读Section I M1.3–1.7与Appendix I MApp1.2–1.10：理性查复杂事实/公共后果，人的情感使有益后果值得追求；不是情绪排除一切事实判断。未审1751/1777原印页，不虚构其直接历史影响Russell1954。
 
 **复用S466 SEP2026§9.4/10/11而非另注册同一页**，并保留S464/465原读范围。Perkins2012只有摘要且期刊full open403、McMaster原稿馆藏只在索引见编号而网页403，未登记成“已读正文”。新增3张R05L-C01–03 provisional，R05 **44→47**，source_cards **467→471**；R07=29、R03=10、R06=55均不改。[完整研究](../02-annotations/R05-l-1922-error-theory-santayana-1954-bridge.md)｜[矩阵](../03-comparisons/R05L-1910-1913-1922-1935-1954-ETHICS-TIMELINE-MATRIX.md)｜[访问失败](../05-audit/R05L-SOURCE-SCOPE.md)。PR Draft不Ready不合并不触发Actions/CI。
+
+## S472｜R05-M × R07-J 1954 Russell原书文本可读、Mill1865原著再核（2026-11-10）
+
+- **新S472 Russell1954 *Human Society in Ethics and Politics* 原书**：[第三方用户上传的公开网页1992 reprint显示文字](https://www.scribd.com/document/582884189/Human-Society-in-Ethics-and-Politics)，本轮**真正读作者本人的1954 Preface pp7–11、Part I IV pp51–59 / VIII pp100–109 / IX pp110–118 / X pp119–128、Part II VI pp208–211选段**，而非继续仅靠SEP摘要。网页开头明示1954首出版、1992 paperback及John G. Slater的**后加导论**；这三类话语不能混。1992版版权仍有效、用户上传授权无法独立确认，所以只记录定位与原创短分析，不向库复制正文；不是1954首印页图或逐字版本校勘。[1992 Routledge正版目录](https://www.routledge.com/x/x/p/book/9780415083003)、[1954 Wellcome馆藏](https://preview.wellcomecollection.org/works/a79f3ymr)只证明其版本/物理页信息，非已目视初印正文。上轮S470原“仅目录”保留历史快照，本轮新增S472记录访问突破。
+- **复用S355 Mill1865 *Auguste Comte and Positivism***：[Gutenberg作者原作](https://www.gutenberg.org/files/16833/16833-h/16833-h.htm)，本轮重读第一部约L389–410“专家知识值得信任但不应垄断教育与每个人具体义务”，第二部约L680–700 Comte的非行政精神权力、形式言论/出版权与组织化研究压制；来源卡S355追加本次确切阅读范围，不新建伪独立Mill来源。[Wellcome1865初印馆藏目录](https://wellcomecollection.org/works/e8p4rpaa)仅书目，未读取PDF页图，也未当Mill=Comte法文初本。
+- **旧S466 SEP2026**哲学史学者对Russell1954的研究可与新作者文对校，但“1954书出版后很快反悔”的作者书信未获得，留为二手线索。
+
+本批增[R05M-C01–03和R07J-C01共4张provisional](../02-annotations/R05M-1954-ethics-authority-mill-comte-claims.json)，R05 **47→50**、R07 **29→30**、source_cards **471→472**、R03=10/R06=55不变。[研究正文](../02-annotations/R05-m-1954-original-ethics-mill-expertise-authority.md)｜[矩阵](../03-comparisons/R05M-ETHICS-AUTHORITY-TECHNOLOGY-TRIANGLE.md)｜[访问日志](../05-audit/R05M-ACCESS-SCOPE.md)。本轮不修改非Russell路径、不运行/触发CI、PR Draft未合并。
