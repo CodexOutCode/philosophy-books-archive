@@ -852,3 +852,12 @@ R06新R06M-C01/C02两张**不同**问题卡、旧R06L-C02及R06K-C02定向有内
 - **旧S439《西方哲学史》末章**[HWP XXXI](https://erenow.org/common/a-history-of-western-philosophy/77.php) lines60–73复用真实Russell文本：物质/心灵是事件群，但量子哲学尚未充分发展；**同本书不新登记独立初印来源**。
 
 新增R05J-C01–04分别为Whitehead构造与PM IV、James/Russell中性心物差别、Russell1927科学假说与Newman边界、1945高度压缩与物理理论的本体论越界。R05 **37→41 provisional/0verified**，R03仍10/R06仍55；来源455→**463**。[正文](../02-annotations/R05-j-russell-1914-1921-1927-event-mind-matter.md)｜[跨领域矩阵](../03-comparisons/R05J-EVENTS-MIND-STRUCTURE-INFERENCE-MATRIX.md)｜[访问与不能声称](../05-audit/R05J-SOURCE-SCOPE.md)。原PR Draft未合并、不运行/触发Actions/CI。
+
+## S464–S467｜R05-K × R07 1910–1945科学价值/伦理史纵横（2026-11-10）
+
+- **S464 Russell1910《The Elements of Ethics》VI §§37–43** [可索引作者正文](https://fair-use.org/bertrand-russell/the-elements-of-ethics/section-vi)：§37、§39、§43直接读搜索索引段落；普通HTML网页抓取仅18行框架，所以此处明确是**检索结果的作者正文段落**，不是1910首印照片/章节整体页面审读。§37承认少数最终价值分歧论证无法消解，但多数争议可由更清晰思想克服；§43仍维护内在善/客观行动对错。
+- **S465 Russell1935《Religion and Science》Chapter IX《Science and Ethics》** [原作网页转录](https://russell-j.com/beginner/Religion_and_Science_1935-TEXT.HTM)真正读lines751–792及相关后续：自认非科学判词，先区分条件性手段/终极善；lines772–775对照Bentham与Nietzsche；lines775–792阐发道德愿望及政治/说教方式。网页存在OCR文字错，未与1935首印对校。
+- **S466 SEP《Russell's Moral Philosophy》2026-05-03修订** [学者全篇HTML](https://plato.stanford.edu/entries/russell-moral/)实际读提要与§8.2、§8.4–8.5重要选段：愿望式反驳争端消失有部分力量，但复杂条件句/嵌入表达的推理困难；1922/1954时段描述仅**二手学者叙述**，未读两份Russell原著。
+- **S467 Kant《道德形而上学奠基》1786第二版对应AA4:422/429** [Orr现代英文学生翻译数字页面](https://groundlaying.appspot.com/html/gms1786v_student_styled_white.html)直接看到**虚假偿还承诺**的实质，非德国原印图页或1785初版逐字校勘。对照旧S24/R03-C06与S111 Broad1947，不重复建R03卡。
+
+复用原HWP作者文本旧**S42 Nietzsche章、S24 Kant章、S439终章**；旧Nietzsche德文**S43、S362**；避免将同一作者文本不同托管站误算作独立初印见证。本次新建[R05K-C01–03](../02-annotations/R05K-ethics-science-values-claims.json)共3张provisional，R05 **41→44**，source_cards **463→467**，R03=10/R06=55/R07=29未升格。详[研究](../02-annotations/R05-k-ethics-science-ultimate-value-russell-nietzsche-kant.md)、[矩阵](../03-comparisons/R05K-VALUES-FACTS-PERSUASION-TIMELINE-MATRIX.md)、[访问限定](../05-audit/R05K-SOURCE-SCOPE.md)。PR#41 Draft，禁Actions/CI。
