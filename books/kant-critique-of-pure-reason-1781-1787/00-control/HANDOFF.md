@@ -1730,3 +1730,6 @@ G5扩展系统动量/能量守恒到唯一全局时标=尚缺独立时间切片�
 **原印深轴仍开放**：1777 Gobet经e-rara馆藏Zentralbibliothek Zürich NP1683确认数字化，DOI https://doi.org/10.3931/e-rara-41988 ，但Chérubin摘录目标内页未目视；1679 Chérubin *Effets…* p343+未目视；仅能保留`PROPOSED_EXPERIMENT, EXECUTED_NOT_FOUND`。下次应尝试逐页取得原印再裁决，不无收益地仅重复定位馆藏。**横向广轴**：Davy1810/1811初刊与1894选编异文及编辑删节、John Davy1812独立实验和1814法国化学家接受度。
 
 **工程纪律**：Issue #73第一阶段独立审查边界不变，K127暂停；PR #66 Draft未合并，禁止Actions/CI。
+
+
+**同轮后续研究补充**：非盲主稿commit `0a77ddda`增John Davy–Murray论战，使用Lacey学术原文作者稿（而非John手稿直接图像）。1811 Murray的“气体必须包含结合水”与Davy解释存在一定实验解释自由度；1812 John Davy更严格干燥/公众重演，1813论文发表，Murray未立即接受。下轮广轴优先Murray1811首刊及John1813本文，勿把1812实做倒算进1810历史论文。
