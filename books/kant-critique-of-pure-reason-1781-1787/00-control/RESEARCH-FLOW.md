@@ -720,3 +720,20 @@ Priestley将碱性/酸性气体先保留在水银槽中，在水槽会被吸收�
 **不变化的工程边界**：Issue #73独立首轮不得预读这些非盲结论，PR #66仍Draft未合并，K127暂停，不创建/运行/启用/触发Actions/CI。
 
 状态：`FLOW_V1_18_TEST_PROPOSED_VS_EXECUTED / AIR_CARRIER_VS_REACTANT / NAME_SURVIVAL_VS_THEORY_TRUTH / BOOK_COPY_TRANSMISSION / NONBLIND_ONLY / NO_ACTIONS_CI`.
+
+
+## 33. v1.19｜来源迁移实验证据、合作分工与理论中立命名（2026-11-11）
+
+继承v1.18将`PROPOSED / EXECUTED / CHEMICAL_CAUSE_IDENTIFIED`分开。这轮读到Davy1810/1811**一手作者论文在1894编辑重印本的真实印页27、37、40、60**，而非1810/1811初刊，且发现历史重印存在编辑省略，必须将`AUTHOR_TEXT_LATER_REPRINT_PARTIAL`与`FIRST_EDITION_VISUAL`严格区分。Gobet1777 e-rara官方数字版（Zentralbibliothek Zürich NP1683；https://doi.org/10.3931/e-rara-41988）**馆藏已定位，但Chérubin摘录目标页仍未目视**；不得把“找到数字化本”误报成“完成特定页异文校勘”。
+
+**实际推动论证的四层新方法，不加官僚式检查：**
+1. `PRODUCT_DETECTED / REAGENT_SOURCE_TRACKED`：实验生成氧/水不蕴含氯本身必含氧，可能由水或金属氧化物供氧。先列投入试剂中的可能来源，再根据干燥、替换、定量交叉等控制判别来源。Davy1810用此强烈挑战“氯是氧化盐酸”，并没有从有限分解失败推出形而上学绝对不可分。
+2. `HYPOTHESIS_SUGGESTED / EXPERIMENT_EXECUTED / EXPLANATION_DEFENDED / LATER_ACCEPTED`：Gay-Lussac/Thénard的实验与“氯可能单质”的候选解释、Humphry Davy的系统论证、John Davy实做加热锡锌盐酸实验及1812独立延续必须独立记功；Scheele的早期物种发现与现代化学身份判定亦不混同。
+3. `NAME_OWNING_THEORY / NAME_OPEN_TO_CORRECTION`：Davy1811原文重印印页60用显著绿色建议`chlorine`，并明确说即使未来证成化合物，这一不预置含氧组成的名字仍可保留。与Lavoisier1789`oxygen=成酸原则`的理论嵌名对比，但不声称名称中立等于无理论。
+4. `INITIAL_PRINT / LATER_SELECTED_REPRINT / PRINT_PAGE_READ / COMPLETE_TEXT`：1894 Alembic重印明确删掉1810原刊部分印页和1811原稿若干范围，所以只对已阅段作判断，不因“原作者文字已读”假称初刊全本逐句核校。相应Davy1810书目100:231–257／1811书目101:1–35与选编1894印页不能互换页码。
+
+**真正新增的正文研究**仅在非盲独立分支`research/issue73-nonblind-source-audit-20261105`：
+`books/kant-critique-of-pure-reason-1781-1787/02-research/kant-davy-1810-1811-chlorine-water-source-1777-gobet-and-distributed-credit-20261111.md`；提交`18b64d4`。
+**下一深轴**：先取1777 Gobet Chérubin段实际印页和1679原书p343+，查是否真有执行数据；未得图像则明示BLOCKED。**下一广轴**：1810/1811初刊与1894删节对照、John Davy1812与Gay-Lussac1814接受过程。避免机械地再写前人排名或以新名字触发新哲学证明编号。
+
+独立Issue #73第一阶段不得预读本非盲文件；K127依旧暂停，PR #66继续Open/Draft未合并，禁止创建/启用/运行/触发GitHub Actions/CI。
