@@ -1,25 +1,25 @@
-# 罗素《西方哲学史》断点｜R05-N × R07-K：孔德1852法文、密尔1859/1865与罗素1945（2026-11-10）
+# 罗素《西方哲学史》断点｜R05-O × R07-L：Dewey1916/1927/1938/1941与1940年巴恩斯历史课程链（2026-11-10）
 
-[同一私有Draft PR#41](https://github.com/Urizums/edit-Philosophy-book-adaptation/pull/41)，工作分支`research/russell-r00-r03-migration`。**只更动罗素分书，绝不创建/运行/启用/触发Actions/CI、不Ready、不合并、不force push。**
+[原私有Draft PR#41](https://github.com/Urizums/edit-Philosophy-book-adaptation/pull/41)，分支`research/russell-r00-r03-migration`，**只改罗素分书**。不Ready/合并/force push，**不创建、运行、启用或触发GitHub Actions/CI**。
 
-## 本批真正突破了哪个证据阻塞
-- **S473**：已经**直接读取并成功web截图**Comte1852《Catéchisme positiviste》法文作者文本的2002 UQAM数字重排PDF：P52→电子页53科学无益研究的纪律；P117→118单凭科研天才不得任教士；P125→126精神/世俗分权与精神权力统一教育；P131–132→132–133社会逐出与教士自身可受公众否认/替换；P149→150教士不任世俗命令、不逐私利、允许公开讨论却让受教育公众舆论排斥反论；P154→155非官方教育可参与公开考核但预期会被声望/资格上压制。这是真作者编排的`La Femme/Le Prêtre`对话体**2002重排版**，**并非1852首印照片**；不可把女方疑问、现代编者脚注当Comte本人直接断言。
-- **S474**：Comte1848《Discours sur l'ensemble du positivisme》的J. H. Bridges英译1908年再版作者正文，实际读自由教学与国家退出学校垄断、公众舆论的教义—接受者—哲学解释机关三要素；与1852法文独立作品形成**实质年代连续**，同时明记翻译/1908导论非1848法国实印。原1848法文首印依旧未获得可截图实页。
-- **S475**：Mill1859《论自由》ChV作者英文现代转录真读：**儿童教育普及义务、贫困补助与公共考试可以成立，但国家/教士独占教育导致同质化风险**；1859原版扫描PDF文字层可索引，但web截图尝试p191/p192均502，不能称图页已核。复用旧S355 Mill1865原著，未复制新伪来源。
-- **R05重返主书**：Russell1945 B1 PtII XIII/XIV原有数字转录再读，提出“谁能认证治理智慧，培训标准由谁制定”难题；比较Comte官方精神教育与公众意见是否互相认证，Mill多元独立教育能否提供现实外部挑战通道。**这里只是跨期概念对读，不声称Comte/Plato与Russell曾共同参加同一论争或作者之间直接影响已证。**
+## 本批确有新原典：不再长留Comte同一争论
+1. **S476 Dewey1916《Democracy and Education》ChVII §§2–3、ChVIII开头**：作者独立称赞Plato能力培养并直接指出“正义城邦才能教得正确，受正确教育者才能创造正义城邦”的教育—社会自证循环；与上轮Comte教士培养舆论、公众反证教士的制度风险是**研究者的结构比较**，非Dewey1916直接评论Comte。民主教育侧重经历互通/个人多样性，亦非价值中立。
+2. **S477 Dewey1927《The Public and Its Problems》ChIV及V/VI选段**：鞋匠知道修补技术、穿鞋人知道实际受伤处。Dewey明确反天真多数决、承认专家专门研究；公众经协商和少数表达形成问题资料，公开资料才可能真正纠错，权利不只投票时点。
+3. **S478 Dewey1938《Logic: The Theory of Inquiry》ChVI上下文**：本轮直接看第三方OCR原作者正文、说明要从**客观的问题情境、概念假说与可检观察**进入探究；Russell1945抽出一句“变局面为统一”便用砌砖/训兵反证，此处过于缩减。**第三方上传且OCR错字，1938首印未核**。
+4. **S479 Dewey1941《Propositions, Warranted Assertibility, and Truth》原刊正文第三方转录**：直接读作者对**Russell1940《An Inquiry into Meaning and Truth》**的真实反驳，准确区分假说工具/最终认定、解决客观问题/满足私人愿望；批Russell把其可错调查改成“我喜欢就是真的”。1941不是回应1945尚未出版的《西方哲学史》，而1945又写凯撒已发生的事实不能由未来喜好改变；双方都有剩余哲学压力。**1941原刊页面仍未图校**。
+5. **S480 McMaster罗素档案**：真正读Dewey1940-05-27致Russell原信**完整档案转录**与**独立策展解释**。信当面提供Barnes年薪$6,000、选题自由的工作机会；策展记录Russell1941受聘讲哲学史、部分成为1945通史素材。这是历史**真实中介B2**，不是Dewey代写Russell章/二人因为职业帮助便一致。档案手写图未逐张核。
+6. **Russell1945真实书内回读**：[HWP BookIII PtII ChXXX John Dewey](https://erenow.org/common/a-history-of-western-philosophy/76.php)整章，开头极高评价其品格/教育，后面强烈攻击“探究取代真理”；既有同书S24/原PDF，不注册另一份伪初印源。
 
-## 本轮新的判断，不做“孔德全坏/密尔全赢”投票
-Comte确实支持法律层面讨论自由、教士与行政分离、教士不得逐利以及公众可撤销其威望；但他又让教士负责教育/舆论并允许社会排斥、拒绝不够“有用”的科研，造成**“教育培养公众→公众赞同教育者→教育者继续掌管教育”**的可错但未被他充分排除的自证闭环。Comte P154也保留私立教育路径，不能说全部法律取缔；其`répression des puérilités scientifiques`语境是研究议程纪律，**不等于已核实刑法禁研条款**。Mill并不反教育与专家，反的是思想评断渠道单一。
+## 本轮核心推进
+可得新解释：**专家技术所知道的事实**、**受影响公众所知道的需求与困难**，都是政策知识中不可互相替代的资料；合理民主的认识价值并非“人头越多真理越多”。另一方面，科学研究中的`warranted assertion`不等于外部过去事件随主观满意度改变；但“截至此刻有充分理由认定”与“超越此刻证据仍真实”差异尚需评判。把Mill/Comte的学校自由问题提升到**信息如何进入专家调查**，避免复制“社会舆论可能压制异见”。
 
-## 本次交付及计数
-[完整研究](../02-annotations/R05-n-r07-k-comte-mill-education-public-opinion.md)｜[四张结构候选](../02-annotations/R05N-R07K-COMTE-MILL-EDUCATION-POLITICAL-WISDOM-CLAIMS.json)｜[四书多轴比较](../03-comparisons/R07K-SPIRITUAL-POWER-PUBLIC-OPINION-EDUCATION-MATRIX.md)｜[原文/截图/失败范围](../05-audit/R07K-SOURCE-SCOPE.md)。
+## 交付与计数
+[研究正文](../02-annotations/R05-o-r07-l-dewey-russell-inquiry-democracy-barnes.md)｜[R05两卡、R07两卡](../02-annotations/R05O-R07L-DEWEY-RUSSELL-TRUTH-DEMOCRACY-CLAIMS.json)｜[比较矩阵](../03-comparisons/R05O-R07L-DEWEY-EXPERTISE-TRUTH-BARNES-MATRIX.md)｜[访问边界](../05-audit/R05O-R07L-SOURCE-SCOPE.md)。
 
-R07 **30→33 provisional/0verified**；R05 **50→51 provisional/0verified**；R03 10/R06 55不变；全书source_cards **472→475**（S473–475）。FLOW新增F20，区分法定发言自由、社会接受条件、独立教育资源、真实纠错资格，属于弹性分析，不是新的审批流水线。
+R05 **51→53** provisional/0 verified，R07 **33→35** provisional/0 verified；R01=202、R03=10、R06=55旧计数不变；source_cards **475→480**（S476–S480）。FLOW新增F21“命题真实、证据根据、公众需求与历史实际中介”，只是研究工具，不是审批表。
 
-## 下一轮R05-O × R07-L（有新来源才开卡）
-- **实印校核**：1852《教理问答》法文初印实页、Comte《政治制度》II 1852对应初印差异、1848法文《Discours》原法文具体印页；若无图就不用编辑页冒充历史印本。
-- **1859密尔原书页图**：优先另合法图源核《On Liberty》ChV pp190–193原页；不重复截图失败的同一镜像。
-- **论证纵深**：研究**教育系统的证伪机制与退出/监督机制**，以公开制度、教师声望来源、教育供给、不同宗教观点的合法立场实证；同时可读Russell1945 柏拉图/康德的跨书陈述，避免连续三轮只研究孔德同句。
-- **长期广角**：转另一位古典/近代思想家的教育、言论、多样性原典，评估通史怎样从事实背景建成真实论证；**不为了给F21加字数重复当前“法定自由vs实际压制”**。
-
-未完成独立学术终审、Russell1945/1946原印，所有新卡provisional，不以机器路径验证替代内容终审。
+## 下一轮 R05-P × R07-M
+- 优先取得Russell1940《An Inquiry into Meaning and Truth》约pp401–408原作者论证，再把Dewey1941作者直接反驳逐条对应；无原文不重复写“他误解了杜威”。
+- 若继续探查历史学出版：McMaster1940信原页可见、1941 Barnes课堂速记原稿仍blocked；谨慎与R01原202张卡互相连接，不利用1940机会信假称1941课堂九册已看。
+- 新领域优先试**另一当事者的公共民主/教育原典或可用社会调查案例**；现代Maclean2025 Oxford章节与Latinov2026 OrganonF目前仅摘要，必须得全文才做其终审。
+- 保留Russell1945美国、1946英国初印，以及Dewey1938/1941原刊纸页校勘和独立学界终审为未完成，不重复同一网页无用审核。
