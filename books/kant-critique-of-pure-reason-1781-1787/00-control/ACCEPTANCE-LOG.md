@@ -1689,3 +1689,13 @@ G5扩展系统动量/能量守恒到唯一全局时标=尚缺独立时间切片�
 **本轮历史原始印页直接视觉突破**：e-rara Zürich Morhof1683单章历史原印图实际目视印页41/42/43及47/48/49，拉丁文直接点名`P. Cherubinus ... de l'imperméabilité du Verre`，明确挑战“玻璃可弯/气泵和托里拆利管不漏气→绝对无孔”的推理。Morhof自身p47`Ipsemet ... vidi`所报告为玻璃受强烈试剂腐蚀/损伤，**不是完好玻璃透过实验**；p48—49转引Boyle反对“汞/空气/化学液体都轻易透过”的推论。Boyle1673 *A Discovery of the Perviousness of Glass* 历史作者原文经数字转录实际读到p68—71，自行明确仅声称某些被其视为火焰有重微粒的特定条件可透，并自述银器实验未成，**本轮Boyle1673原版原印图仍未取得**。对实验方法真正新增`POROSITY / SPECIES_PERMEABILITY / DETECTABLE_LEAK / CORROSION`四种不等的许可，原印图与转录分级。
 
 **书目一致性新纠偏**：Guyton1778《Élémens》Beretta1993注68`vol.3 p177`，Wellcome正式三卷本；Tyburce2010脚注6竟`Tome IV p177`。这是待原1778具体原印页辨认的卷号冲突，而不是已经证明引用造假；不得把任何一版的二手英译抬为直接法文目视。PR#66仍Open/Draft、不合并，Issue#73首轮审稿人未因此指派或通过，K127暂停，禁创建/启用/触发/运行Actions/CI。
+
+## 2026-11-11｜Lavoisier1789热素/量热器边界及Guyton历史交流的非盲研究
+
+**新正文实交**：`books/kant-critique-of-pure-reason-1781-1787/02-research/kant-lavoisier-1789-caloric-operational-closure-calorimeter-guyton-theory-credit-20261111.md`，仅存在独立非盲分支`research/issue73-nonblind-source-audit-20261105`，commit`0f5f1cee87227e798450868e84ad59cf49d879cf`，约9090字符；PR#66作者分支只更新FLOW v1.24、HANDOFF、此验收记录，正文不进入Issue#73盲审第一轮许可材料。
+
+**真实原典进度**：Project Gutenberg 1789法文一手作者转录直接连续读原印卷I pp5—7、卷II pp387—402；**不是初印页图视觉**。p5—6`calorique`术语能表示非物质的排斥原因；p6—7又以微细物质普遍通过容器孔隙建模，保留“术语最低承诺/随后物理模型”差别，不草率宣布矛盾。量热器pp390—402明确中/外层融水分别出管、p393—394要求用外层灌水试验**中/外层串漏**、p395—396对外气流造成融冰作条件控制并声称约1/40精度、p396—399建造另一款具有**进排气管**的燃烧/呼吸热量试验装置，p400—402有真实数字但液体整表未齐。作者声称精度不是独立现代实验复核；热量交换≠物料质量泄漏；开放气路热量账≠封闭锡灰质量守恒实验。
+
+**新通信证据**：Scheler1985印页122借原信出版集具体引1774-01-19 Lavoisier赠书、1777-03-25 Guyton赠书；Beretta1993/2017引1787-03-04 Meusnier信显示两人已共同编命名而Guyton尚在转换理论立场。全部是**现代编辑/史学所引当事人文字**而非本轮原始信函亲笔页。提醒1778 Guyton即使给Lavoisier科学功劳，也不等于已接受其理论。
+
+**原定视觉缺口未被伪装为完成**：Gobet1777大型PDF fetch 400、Wellcome Guyton第三卷浏览无法抽取目标p177；Chérubin1679 p343、Boyle1673初印p68—70依旧未视觉核。下一步以Laplace/Lavoisier1780原刊量热器论文和Guyton1778 III p177为主，保留不等量边界。Issue#73仍独审未启动，K127暂停，PR#66 Draft未合并，禁Actions/CI。
