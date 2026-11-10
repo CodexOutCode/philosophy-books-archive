@@ -201,3 +201,17 @@
 3. **罗素通史方法**：R02政治智慧的史学推论和R07知识权威校验，未来可比较另一位教育/认识权威哲学家（Tocqueville、Dewey等）原典，不机械沿同一孔德词句重复。
 
 目前R05 **51 provisional/0verified**，R07 **33 provisional/0verified**，R03=10/R06=55，source_cards **475**；全部Draft禁Actions/CI未合并。详[全文研究](../02-annotations/R05-n-r07-k-comte-mill-education-public-opinion.md)。
+
+## R05-O × R07-L｜Dewey给哲学史研究开出三条真正新路（2026-11-10）
+
+**直接实读：**
+- 1916 Dewey [《Democracy and Education》ChVII](https://www.gutenberg.org/cache/epub/852/pg852-images.html)，其评Plato明确把“正义制度与正确教育如何互相产生”的循环写成真正哲学难题（S476），而非现代研究者新造。
+- 1927 [《The Public and Its Problems》ChIV](https://www.gutenberg.org/cache/epub/71000/pg71000-images.html)（S477）明确`穿鞋者感到哪里痛/专家知道怎么修`，公民不必自己研究每一门技术却有提供需求事实、参与后果检验的必要，反对天真多数投票主义。
+- 1938 [Dewey《Logic》ChVI](https://studylib.net/doc/27275776/book-logic--the-theory-of-inquiry-john-dewey-1938)（S478）第三方OCR真读客观问题情境、假说与观察事实，限缩Russell1945《Dewey》章砌砖/训兵和凯撒例的目标；1941 [Dewey正式回应Russell1940](https://paperzz.com/doc/9073350/journal-of-philosophy--inc.)（S479）真读作者发表的复杂反论，澄清“操作满足问题”不是“信念满足私人愿望”。**1941原著回应1940著作，不是1945的未刊历史书**；1960年代以后学界争论现在仅看过2025/2026摘要未进行全文终审。
+- **真正的历史形成链**：[McMaster May27 1940 Dewey→Russell原信公开完整转录](https://dearbertie.mcmaster.ca/letter/dewey)（S480），对Barnes每年$6,000可自由选题的机会，McMaster策展确认Russell1941哲学史课堂部分成为1945书。Dewey这一重要论敌也帮助产生这套课堂的**实际机会**，又不意味着对方参与代写他的史论。给R01/B2真正新传播桥而非多202张卡。
+
+**核心分析升级**：过去事实不应随未来社会满意度更改，`何时有证据说它是真的`也需要自然世界对问题调查的具体约束；二者不必直接互相取消。知识在民主中的流动亦不能只把专家视作事实生产者、公众视为被动接受者——受影响者的生活信息本身有调查价值。把此视角回输R02 Plato政治智慧筛选与R07 Comte教育/舆论及Mill对官方思想供给的限制。
+
+**F21轻量扩展**：事实是否发生、公共论断证据有无保障、受影响者是否能反馈真实情境、历史影响有没有信件与机构桥。无新原典则切换，不让研究堆成流程审核。正文见[研究](../02-annotations/R05-o-r07-l-dewey-russell-inquiry-democracy-barnes.md)。
+
+下一轮R05-P应实读Russell1940《An Inquiry into Meaning and Truth》对Dewey pp401–408，与Dewey1941原文逐项碰撞；同年McMaster Barnes原始课堂页仍需合法取得而不是用1940求职信代替。R05=53、R07=35、sources=480，全部provisional，Draft/禁CI不变。
