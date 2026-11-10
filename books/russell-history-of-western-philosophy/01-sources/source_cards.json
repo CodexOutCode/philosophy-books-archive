@@ -4415,6 +4415,45 @@
       "read_scope": "2026-11-10 R05-M actual direct browser reading of Russell author preface pp7–11 (HTML lines331–467), Part I ChIV Good and Bad pp51–59 (1658–1979), ChVIII Ethical Controversy pp100–109 (3385–3722), ChIX Is There Ethical Knowledge? pp110–118 (3725–4029), ChX Authority in Ethics pp119–128 (4030–4395), Part II ChVI Scientific Technique and the Future pp208–211 (7033–7140), selected substantive paragraphs not necessarily entire pages/other chapters. Website host labels 1954 original author with 1992 Routledge paperback and 1992 John G. Slater separately authored Introduction. Publisher official 1992 catalogue and Wellcome 1954 original catalogue separately establish versions; web transcript uploaded by third party copyright status unverified. Key original content: equal intensity desire satisfaction equal value, 12-chocolate giving example, compossible desires; four named approval/consequence/right definitions, conditional truth-aptness despite emotive basis; speaker-invariant ought across all sentient beings; scientific technique's outcomes depend on war or peace. No bulk copyrighted text copied into repo.",
       "supports": "Firsthand reading of actually accessible Russell author 1954 conceptual paragraphs, absent last round when publisher catalogue only accessible. Crucial separation of informational/empirical objectivity, public human/sentient interest and legitimacy to claim authority; historical 1992 reprint context.",
       "does_not_support": "Primary 1954 original impression verified, legality of third-party uploaded scan independently confirmed, full first-edition textual collation or source-independent academic content review; postpublication author recantation letters directly read; a published formal quantitative social welfare theorem."
+    },
+    {
+      "id": "S473",
+      "type": "Auguste_Comte_1852_Catechisme_Positiviste_original_author_French_dialogue_2002_UQAM_retypeset_1852_source_selected_pages_actual_PDF_visual_screenshots",
+      "url": "https://classiques.uqam.ca/classiques/Comte_auguste/catechisme_positiviste/catechisme_positiviste.pdf",
+      "additional_urls": [
+        "https://classiques.uqam.ca/classiques/Comte_auguste/catechisme_positiviste/catechisme_positiviste.html",
+        "https://classiques.uqam.ca/classiques/Comte_auguste/catechisme_positiviste/catechisme_preface.html"
+      ],
+      "access": "DIRECT_COMTE_ORIGINAL_AUTHOR_1852_FRENCH_DIALOGUE_MODERN_2002_PDF_RETYPESET_FULL_AVAILABLE_RELEVANT_PDF_SCREENSHOTS_SUCCEEDED_NOT_1852_FIRST_PRINT_PAGE_IMAGES",
+      "read_scope": "2026-11-10 R05-N R07-K direct read Comte French first-authored Catechisme positiviste 1852 as 2002 UQAM 190-page edited retyped PDF claiming original 1852 content. Text directly examined P52/p53 science research discipline 'répression' of frivolous inquiries; P117/p118 spiritual priest moral vs scientific aptitude; P125/p126 spiritual vs temporal, exclusive universal education; P131–132/p132–133 social excommunication, public sanction of priests, replacement of corrupt priesthood; P149/p150 priests cannot command or personally profit, free public exposition/discussion not legally banned, dissent checked through publicly educated opinion; P154/p155 recognized non-priest schooling and public religious testing open regardless training, but predicted reputational bias. Actual web screenshot success P52,P117,P125,P131,P132,P149,P154; PDF zero-index, page headers one larger, neither is original 1852 printed pagination. Dialog has fictional 'La Femme' and 'Le Prêtre' authored by Comte, 2002 editorial footnotes not Comte. Genuine original-author work but 2002 digital transcription not 1852 material facsimile.",
+      "supports": "Comte's internally combined program of non-temporal spiritual power, formal freedom of public debate, exclusive system-wide moral education, social exclusion, public resistance and some private education—strong positive and negative evidence needed for Mill1865 comparison. Scientific 'repression' has nonpenal disciplinary context, not automatic statutory bans.",
+      "does_not_support": "1852 physical original first printing visually collated; every Comte response is Comte's actual interlocutor's historical speech rather than author's staged dialogue; any enforceable legal sanction for 'frivolous' science verified; all positive priestly safeguards observed in actual society."
+    },
+    {
+      "id": "S474",
+      "type": "Auguste_Comte_1848_Discours_sur_ensemble_du_positivisme_original_work_in_JHBridges_English_translation_1908_reprint_modern_Gutenberg_transcript",
+      "url": "https://www.gutenberg.org/files/53799/53799-h/53799-h.htm",
+      "additional_urls": [
+        "https://www.loc.gov/item/11015833/",
+        "https://plato.stanford.edu/entries/comte/"
+      ],
+      "access": "DIRECT_AUTHOR_ARGUMENT_IN_ENGLISH_OLD_JH_BRIDGES_TRANSLATION_REPRINTED_1908_NOT_1848_FRENCH_AUTHOR_PRINT_OR_ORIGINAL_1908_PHOTO",
+      "read_scope": "2026-11-10 R07-K read substantial author translation sections 'Liberty should be extended to Education' around Gutenberg lines801–860, Public Opinion organized by principles, public body and philosophical organ around lines715–718,940–1004, public education as basis of opinion lines1124–1128. Original French book Discours sur l'ensemble du positivisme 1848, this web text J.H. Bridges English with 1908 Frederic Harrison introduction and later supplementary notes (those editorial voices are NOT Comte1848 author). First-impression 1848 French digitization catalogue LOC exists but direct open 403 and another 28MB PDF too large, no first-print French page screenshots. Author conceptual acceptance of free speech/state withdrawal from monopolizing schools and organized philosophical publicity already pre-1852, but French exact expressions not collated.",
+      "supports": "1848 original author theory in identifiable English translation establishes chronological persistence of formal freedoms and structured public opinion before 1852, separately from Mill1865 opponent descriptions.",
+      "does_not_support": "First-person French 1848 text exact word-for-word read, first printed 1848 page visualization, 1908 editorial introductory opinions Comte's own opinions, cause of Comte1852 specific changes established."
+    },
+    {
+      "id": "S475",
+      "type": "John_Stuart_Mill_1859_On_Liberty_Chapter_V_Applications_original_author_text_edited_wikisource_and_Gutenberg_first_print_pdf_text_not_visual",
+      "url": "https://en.wikisource.org/wiki/On_Liberty/Chapter_5",
+      "additional_urls": [
+        "https://www.gutenberg.org/cache/epub/34901/pg34901-images.html",
+        "https://www.davidmhart.com/liberty/EnglishClassicalLiberals/MilJS/1859_OnLiberty/Mill_OnLiberty1859_1sted.pdf"
+      ],
+      "access": "DIRECT_MILL1859_AUTHOR_ENGLISH_CHAPTER_V_MODERN_WIKISOURCE_GUTENBERG_FULL_TEXT_ORIGINAL_FIRST_ED_PDF_TEXT_OCR_PRESENT_BUT_WEB_SCREENSHOT_191_192_502_FAILED",
+      "read_scope": "2026-11-10 R07-K directly read Mill On Liberty 1859 Ch V 'Applications' passages parental duty to ensure education, State may require good education and subsidize fees for poor, State coercive provision versus State monopoly over teaching/curricula distinct, diversity of competing schools/teaching and standardized public examination with safeguards. Gutenberg and Wikisource original-author digital texts not 1859 first impression; an 1859 first-print scan text extracted in PDF by web but p191/192 screenshot attempts returned 502, so no first-print image examined. Mill1865 original work S355 separately in prior rounds and re-read for comparison.",
+      "supports": "Mill is not laissez-faire indifferent to children or hostile to all publicly required education: he separates compulsory broad education and public financing from state pedagogical monopoly. Supplies independent pre-1865 text basis for criticism of organized opinion authority regardless whether state or priesthood.",
+      "does_not_support": "1859 original edition page visually verified, state must never examine/finance/operate schools, entire Mill political philosophy authoritatively reviewed, institutional pluralism by itself guarantees truth or equal access."
     }
   ]
 }
