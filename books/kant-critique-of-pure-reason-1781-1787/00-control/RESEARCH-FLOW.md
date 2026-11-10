@@ -1,6 +1,6 @@
-# RESEARCH-FLOW｜《纯粹理性批判》原典研究执行流程 v1.7（v1.0核心规则兼容）
+# RESEARCH-FLOW｜《纯粹理性批判》原典研究执行流程 v1.8（v1.0核心规则兼容）
 
-**状态：** ACTIVE / OPERATIONAL SOP / v1.6 REVERSIBLE_INTERVENTION / HISTORICAL_MEASUREMENT_INFERENCE / EXPERIMENTAL_IDENTIFIABILITY / GDMN PHYSICAL-LAW BRIDGE  
+**状态：** ACTIVE / OPERATIONAL SOP / v1.8 NONLINEAR_DISCOVERY / v1.6 REVERSIBLE_INTERVENTION / HISTORICAL_MEASUREMENT_INFERENCE / EXPERIMENTAL_IDENTIFIABILITY / GDMN PHYSICAL-LAW BRIDGE  
 **建立：** 2026-11-04  
 **适用范围：** 本工作台所有A/B原典阅读、项目自译、论证重构、竞争解释、独立审读、原印页图核验、交付与断点续连。  
 **权威关系：** 本文件规定“每轮如何执行”；CHARTER规定研究原则和边界；PILOT-PLAN规定特定试验批次；TODO是唯一任务状态表；HANDOFF负责跨会话接续；ACCEPTANCE-LOG记录验收事实。发生冲突时，先保留原始记录，再由最新明确的版本/任务决策修订，不能静默覆盖历史结论。
@@ -511,3 +511,20 @@ Priestley将碱性/酸性气体先保留在水银槽中，在水槽会被吸收�
 下一深轴优先Priestley1775**第二卷**脱燃素空气的燃烧、动物与亚硝气量度原典，要求区别1774实验发生与1775发表；广轴可转Ingenhousz1779日照/植物呼吸原典，或Kant1786 AA IV530/534化学规律的经验必要性。第一阶段Issue #73独立盲审不得预读此作者侧报告或研究FLOW的裁决部分；PR #66仍Draft，K127暂停，禁创建/运行/触发Actions/CI。
 
 状态：FLOW_V1_7_EVENT_PUBLICATION_REVISION / FUNCTIONAL_ASSAY_NON_EQUIVALENCE / COLLECTOR_SELECTION_BIAS / DEEP_AND_BROAD_CONTINUE / NO_EXTRA_APPROVAL / NONBLIND_QUARANTINE / NO_ACTIONS_CI。
+
+## 22. v1.8｜异常—误归类—干预分离：保留科学认识的非线性历程（2026-11-10）
+
+继承v1.7版别、试验发生/发表时间、C燃烧/R呼吸/N亚硝气/S吸收指标不等价和深轴/广轴研究。基于Priestley1775第二卷（原著Section III可信英文摘录，未作1775原印逐页视觉校勘）的**一项实质方法升级**，不是新审批关卡：
+
+1. **不要把最终学说倒灌给发现当天。** 同一材料的生成、异常观察、首次猜想、交叉实验改判、发表时的回顾各自有时间。1774生成与1775逐步认识应分开。
+2. **把“错误中途站”保留下来。** 研究者可能在一种合格的代理测试下短暂把不同对象误判成同类。只有新的对照实验能够将它们区分；这种错误既不是要隐去的丑闻，也不自动证明原先一切测量无效。
+3. **可迁移的微流程为：** 惊异现象→候选同类解释→更换原料/材料来源→稳定性或化学反应干预→多指标交叉→暂定身份/机制。它描述可选研究路径而非必须勾选的表格；只记会改变结论的分叉。
+4. **同结果未必同物、同物未必同量度。** 记录哪些性质只由操作定义，哪些结论依赖共存杂质、试剂反应、水溶性、温压、动物个体差异、实验时长；历史“好几倍”不可直接变成现代分子摩尔分数。
+5. **可靠经验身份 ≠ 已证实的因果理论。** 允许分类、设备校准及可重复现象获得实质肯定，同时保留其燃素等机制性解释的开放或错误地位；对康德也区分对象经验统一条件、特殊经验规律、物质微观机制，彼此不相互替代。
+6. **广轴仍要保持。** 这次的深轴是Priestley1775第二卷实验，广轴安排Ingenhousz1779光照/植物原著或Lavoisier的独立氧化汞材料，不再同义重复K100–K126。只有真的取得原典文本才说“直接读”；馆藏标题/摘要只能标元数据级。
+
+**分支隔离：** 本轮非盲主稿位于 `research/issue73-nonblind-source-audit-20261105` 的
+`books/kant-critique-of-pure-reason-1781-1787/02-research/kant-priestley-1775-volume-ii-dephlogisticated-air-interpretation-20261110.md`。
+它不在当前PR #66研究分支中，也不能供Issue #73第一阶段独立盲审者预读。PR #66保持Draft，K127不启动；不创建/启用/运行/触发GitHub Actions/CI。
+
+状态：FLOW_V1_8_NONLINEAR_DISCOVERY / COUNTEREXAMPLE_TO_PROXY_IDENTITY / INTERVENTION_DISCRIMINATION / PHENOMENON_AND_THEORY_SEPARATE / DEEP_BROAD_ACTIVE / BLIND_REVIEW_QUARANTINE / NO_ACTIONS_CI。
