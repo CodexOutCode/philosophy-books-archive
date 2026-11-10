@@ -229,3 +229,15 @@
 **F22轻量透镜**：事件真实性、证据如何形成与分享、受影响者纠错、谁合法决策四层，既可回到Russell书内Plato/Dewey，也可扩到社会学/媒体研究真实公共事实案例；不补审计流水线。
 
 下轮R05-Q真读Norton美国页/UK相应章；R07-N直读Dewey1922/1925原书评或真实政策证据，切勿连续刷“媒体有偏见”。R05=54 R07=38，sources=483，全部provisional、Draft禁CI。
+
+## R05-Q × R07-N｜首次直读Dewey1922原刊书评，Lippmann1925让“公众”有程序性角色（2026-11-10）
+
+**重要原始文本突破**：S484 [Dewey *New Republic*1922-05-03《Public Opinion》](https://archive.org/stream/sim_new-republic_1922-05-03_30_387/sim_new-republic_1922-05-03_30_387_djvu.txt)终于取得当期整刊的**作者原文microfilm OCR印pp286–288**。Dewey一方面极肯定Lippmann对舆论受刻板印象/媒体事件影响的认知诊断，也承认专家统计和社会科学组织必要；另一面实际批评他把这些资料主要给政策行政者，过早放弃以**持续调查支持的新闻与面向公众的广泛教育**去改造民主信息。现代Schudson2008此前引述的“评论总体赞同但存在实质分歧”获得了**真正独立的当事人原文检验**，但OCR有错、PDF页图web下载500；不是已完成报纸印页校核。
+
+**新作者原作**：S485 [Lippmann1925 *The Phantom Public* Gutenberg #76966](https://www.gutenberg.org/cache/epub/76966/pg76966-images.html)于2025-10-02公布数字公版全文，本轮真正读IX章“现行规则有缺陷吗/谁最可能修正”、XII章“接受公开调查、解释、公开修正规则”和XIII章“公众用粗略程序指标抽样”，加III/X章公众角色随议题变化。这是作者实质制度建构，不是用标题推“公众不存在所以专家应独裁”。作者自己清楚承认程序测试无法解决所有事实分歧、人人能守程序也不一定正确；在无可用测试时会倡导旁观公众谨慎。**这是与Dewey1922“新闻教育优先”真正有目标差异的同题对照**。
+
+**返回R05罗素通史而非远离主项目**：1945 Russell HWP柏拉图XIII/XIV原已经问“如何识别真正懂治理之善的人、如何防滥权”，Lippmann1925给出一个候选的程序性鉴定思路；但“公众怎么可靠判断哪个程序开放且没有遗漏受害者”仍可能把贤人鉴定问题移到程序鉴定问题。是独立哲学对照，**不是Russell借鉴Lippmann的影响史**，故R05不硬加同义卡。
+
+**版本史阻塞精确化**：Russell1940英国Allen&Unwin第XXIII章起印p318，下一XXIV起p327（旧S481 Google Books书目），Norton美国445页含Dewey1941引p401/408，**完整两版1940作者正文至今未直读**；只保留索引任务，不谎称已终审Russell—Dewey1940/41论战。1925 Dewey《Practical Democracy》原刊 *New Republic*45 (Dec2):52–54仍受限，当前只可见整期与书目，**不是两篇书评都实读**。
+
+F23不强制审计：公众能否发现规则已伤人、调查如何让外部反馈改变指标、谁能批准复查而不靠政治/专业自证。此轮R05=54，R07=40，sources=485，全部provisional、Draft、禁CI。下轮取Russell1940完整XXIII及Dewey1925原书评或改走其他真新古典文献与当代政策调查案例。详[研究](../02-annotations/R05-q-r07-n-dewey1922-lippmann1925-primary-crossread.md)。
