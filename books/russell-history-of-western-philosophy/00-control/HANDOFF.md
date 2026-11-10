@@ -1,17 +1,20 @@
-# 罗素《西方哲学史》｜R05-H × R03研究断点（2026-11-10）
+# 罗素《西方哲学史》研究断点｜R05-I × R03：1897→1925→1945几何论的真实变迁（2026-11-10）
 
-私有仓库[原Draft PR #41](https://github.com/Urizums/edit-Philosophy-book-adaptation/pull/41)；分支`research/russell-r00-r03-migration`；仅更改`books/russell-history-of-western-philosophy/`。**PR维持Draft不合并、不force push；不创建、启用、触发、运行Actions/CI**。
+私有[原Draft PR #41](https://github.com/Urizums/edit-Philosophy-book-adaptation/pull/41)，分支 research/russell-r00-r03-migration。**只修改 books/russell-history-of-western-philosophy/，不Ready/不合并/不强推，不创建/启用/触发/运行GitHub Actions/CI。**
 
-## 本轮真实新读，不只是沿用旧R05-G的摹状词案例
+## 本轮已完成的真正原典研究
 
-- **S445** [Kant *KrV* A1781德文](https://www.gutenberg.org/cache/epub/6342/pg6342-images.html)直接读A版直观公理A716附近：**7+5=12原已存在于1781 A版**，其属综合数式，不是一般几何公理，还涉及数学如何适用于现象；并非B版首次新增。
-- **S446** [Kant B1787导论V B15–16德文](https://projekt-gutenberg.org/authors/immanuel-kant/books/immanuel-kant-kritik-der-reinen-vernunft-2-auflage/chapter/10/)实读概念中已有“相加”却未直接含“12”，逐次综合、手指/点是纯直观**帮助**非经验归纳。“A版A716与B版B15–16”是两种段落，不互相覆盖。
-- **S447** [Frege1884 *Die Grundlagen der Arithmetik* 原德文全文](https://www.gutenberg.org/files/48312/48312-h/48312-h.htm)实读§§3/5–6/87–91：§6精确指出Leibniz2+2=4暗用`a+(b+c)=(a+b)+c`、§88分析性仍能扩知识、§89仍称许Kant几何与分析/综合洞见，**§90承认1884尚欠完整纯逻辑证明链**。不能误判1884即已完成算术严密公理证明。
-- **S448** [Russell1919《Introduction to Mathematical Philosophy》](https://courses.umass.edu/klement/imp/imp.html)作者英文实际阅读Ch XIII无穷公理/真实世界个体数、Ch XVII可约性公理、Ch XVIII数学和逻辑与tautology定义问题；**网上Klement校订版依1920第二印，不是1919首印**。Russell虽保卫逻辑主义，也坦承公理基础未全部解决，不能从实际世界有限无穷问题倒推出每道有限抽象算式都要假定实在无穷个体。
-- 旧S439 [Russell1945《西方哲学史》末章](https://erenow.org/common/a-history-of-western-philosophy/77.php)直接复读`disproved Kant`及`merely verbal`、数字定义逻辑化对康德的挑战。**辩证评价**：真正的形式化成就应保留，但“已经完全推翻康德先天综合算术”跳过定义、证明完整、公理身份、知识适用目标四层。
+- **旧S445新章节Kant A1781** [德文](https://www.gutenberg.org/cache/epub/6342/pg6342.html) A23–25空间先于外部经验、纯直观，何以能有几何与空间经验；**新S449 Kant B1787 AA III p54** [B41德文](https://korpora.org/kant/aa03/054.html) §3空间先验阐明，几何是先天综合、三维示例。现代学术转排非1781/1787原始印页。
+- **S450 Russell1897《An Essay on the Foundations of Geometry》** [完整作者英文](https://www.gutenberg.org/files/52091/52091-h/52091-h.htm) Ch I §§47–50、Ch II §§52–59、Ch III §§176–178、§209直接读：Russell早就认可非欧体系逻辑一致及欧氏特殊公设经验性，却**保留射影/均匀性/自由移动等为先天经验可能条件**；还强调把Kant的认识论问题和个人心理如何想象空间分开。不要误说Russell1897一贯坚持只有欧氏几何或已完全经验主义。现代电子文本非1897实体印页。
+- **S451 Einstein1921《Geometry and Experience》** [1922英文译本全文](https://mathshistory.st-andrews.ac.uk/Extras/Einstein_geometry/)实读公理形式/实践几何、近似刚体测量、与Poincaré约定论冲突；没有1921德语初版或双方互相读过特定文本的历史证据。
+- **S452 Russell1925《The A B C of Relativity》** [作者英文全文](https://www.gutenberg.org/files/67104/67104-h/67104-h.htm) Ch VII pp91–110、XII pp177–181：实际时空几何经验测量与非欧可能性、坐标与张量可消除语言差异、测量杆与光信号使实验和公理连接。不是1925原印照片，也不能把所有关于宇宙曲率的1925猜测当2026事实。
+- **S453 Russell1945 HWP Kant章** [Book III Part II Ch XX](https://erenow.org/common/a-history-of-western-philosophy/66.php) lines129–168：纯公理几何先天但非综合，实际物理几何综合但经验，进而断言Kant先验论证已被处置；这是有力科学贡献，但不能自动终结Kant关于空间表象/经验何以可能的认识论问题。1945平原/山谷心理想象例更须按Russell1897标准检视，同时§163–166的感觉空间/物理因果空间结构对应需要实际物理桥。第三方HTML非1945/46实体初印；与旧S24同本著作不算独立版证。
+- **S454 SEP Russell** [现代研究](https://plato.stanford.edu/entries/russell/)记1898结束早期唯心/Kant方法，**S455 SEP Kant空间时间**[现代研究](https://plato.stanford.edu/entries/kant-spacetime/)指出多个独立的空间认识论/本体论问题。二者用于史学背景，不冒充原作者或独立专家审本项目。
 
-**研究材料**：[完整论文](../02-annotations/R05-h-kant-frege-russell-arithmetic-epistemology.md)｜[比较矩阵](../03-comparisons/R05H-KANT-FREGE-RUSSELL-FOUNDATIONS-MATRIX.md)｜[四JSON](../02-annotations/R05H-kant-frege-russell-analytic-arithmetic-claims.json)｜[来源边界](../05-audit/R05H-SOURCE-SCOPE.md)。新R05H-C01..C04，**R05 29→33张provisional/0verified**，R03原10张、R06原55张不增加，全书来源444→**448**。R03与R05研究入口已回链。历史首印图页、PM基础公理精确复算和独立专家审读仍blocked。
+本轮四个不同R05研究卡R05I-C01（1897早期部分先天论）、C02（Einstein和Russell实践测量/约定）、C03（1945强批康德的适用范围）、C04（1897/1945方法论与因果对应）。**R05 33→37 provisional/0verified，R03 10不变，R06 55不变；全来源448→455**。[论文](../02-annotations/R05-i-russell-1897-1925-1945-geometry-change.md)｜[矩阵](../03-comparisons/R05I-GEOMETRY-CHANGE-KANT-EINSTEIN-MATRIX.md)｜[卡](../02-annotations/R05I-geometry-kant-einstein-russell-claims.json)｜[证据边界](../05-audit/R05I-SOURCE-SCOPE.md)。R03/R05原入口及阅读路线均已回链。
 
-[FLOW](FLOW.md)新增**F14**：跨理论的“已驳倒”断言，按需要区分**标准或定义改变、推导是否真正严密完成、公理是否具有纯逻辑资格、认识论应用目标是否已回答**。择要应用，不变成额外审计。扩展[HORIZON](HORIZON.md)到康德几何/空间、Russell1914–27事件本体论、科学/终极价值的跨章研究。**下轮R05-I/R03-C优先换一道真正新的作者问题**，不再循环7+5算式；除非Frege1893/1903或PM实际证明获新原文。
+## FLOW F15及下一轮
 
-PR#41仍Draft，原稿未合并，禁Actions/CI。
+[FLOW F15](FLOW.md)新增弹性研究法“哪些观点早晚连续—哪些改变—有无真正传播/思想转变中介—作者在晚期通史如何表达自己的过去”，不是评分/审计表；[HORIZON](HORIZON.md)已从几何扩到Russell物质/事件本体论、科学/终极价值，以及A/B版空间表象。
+
+**下一R05-J**优先真正读Russell1914《Our Knowledge of the External World》、1921《Analysis of Mind》或1927《Analysis of Matter》之一，检验HWP末章把物质/心理描述成事件集合的理论与科学依据；也可开R07/R04科学-价值论线。不因再一个几何类比就无限增同义卡。无Kant A/B、Russell1897/1925/1945、Einstein1921初印印页、1898–1914转变本人体稿及独立学术终审，不升格verified。
