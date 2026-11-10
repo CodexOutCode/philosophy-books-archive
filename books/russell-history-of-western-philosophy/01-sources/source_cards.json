@@ -227,7 +227,7 @@
       "access": "selected_chapter_read_pdf_text_and_4_pages_visual",
       "supports": "Russell Book III, Part II, Ch. XX, printed-page labels 701–718 in third-party PDF derived with PDFCROWD; screenshots of converted PDF pages 464, 466, 467, 471",
       "does_not_support": "not a scan of first printing; no page-image authentication of 1945/1946; do not redistribute full copyrighted text",
-      "read_scope": "PDF pages 461–472 chapter text inspected through extraction, visually sampled 464/466/467/471; R07-E 2026-11-07 chapter-anchor extension to Locke XIII and XV, Rousseau XIX, same Russell derivative publication family as S11 and other online copies, not second author or independent first print.; R07-F 2026-11-07 inherited Russell online transcriptions checked Berkeley modern first-ed? not verifiable physical first impression; chapter Berkeley ~p647–655 discusses learned distance perception from experience and newly sighted blind. Same author work as S11, not independent ancient/original 1945 print witnesses.; R07-G 2026-11-07 same Russell work further read science rise c525 and Utilitarians c773-780, as well as intro general science authority and logical analysis conclusion, but underlying S11/S24 share same author/title, not independent first printing or UK1946 book proof."
+      "read_scope": "PDF pages 461–472 chapter text inspected through extraction, visually sampled 464/466/467/471; R07-E 2026-11-07 chapter-anchor extension to Locke XIII and XV, Rousseau XIX, same Russell derivative publication family as S11 and other online copies, not second author or independent first print.; R07-F 2026-11-07 inherited Russell online transcriptions checked Berkeley modern first-ed? not verifiable physical first impression; chapter Berkeley ~p647–655 discusses learned distance perception from experience and newly sighted blind. Same author work as S11, not independent ancient/original 1945 print witnesses.; R07-G 2026-11-07 same Russell work further read science rise c525 and Utilitarians c773-780, as well as intro general science authority and logical analysis conclusion, but underlying S11/S24 share same author/title, not independent first printing or UK1946 book proof.; 2026-11-10 R05-O original-author History John Dewey full chapter Book III Pt II XXX directly reread on erenow online (not 1945 print photograph): sympathetic opening, 1938 inquiry quote and drill-sergeant/bricklayer objection, Caesar past fact vs consequences, old industrial/social power conjecture and Dewey published protest. Same historical HWP work, not separate independent first impression."
     },
     {
       "id": "S25",
@@ -4454,6 +4454,64 @@
       "read_scope": "2026-11-10 R07-K directly read Mill On Liberty 1859 Ch V 'Applications' passages parental duty to ensure education, State may require good education and subsidize fees for poor, State coercive provision versus State monopoly over teaching/curricula distinct, diversity of competing schools/teaching and standardized public examination with safeguards. Gutenberg and Wikisource original-author digital texts not 1859 first impression; an 1859 first-print scan text extracted in PDF by web but p191/192 screenshot attempts returned 502, so no first-print image examined. Mill1865 original work S355 separately in prior rounds and re-read for comparison.",
       "supports": "Mill is not laissez-faire indifferent to children or hostile to all publicly required education: he separates compulsory broad education and public financing from state pedagogical monopoly. Supplies independent pre-1865 text basis for criticism of organized opinion authority regardless whether state or priesthood.",
       "does_not_support": "1859 original edition page visually verified, state must never examine/finance/operate schools, entire Mill political philosophy authoritatively reviewed, institutional pluralism by itself guarantees truth or equal access."
+    },
+    {
+      "id": "S476",
+      "type": "John_Dewey_1916_Democracy_and_Education_Chapter_VII_The_Democratic_Conception_in_Education_Plato_circle_and_VIII_author_public_domain_Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/852/pg852-images.html",
+      "additional_urls": [
+        "https://books.google.com/books/about/Democracy_and_Education.html?id=yGxIAAAAMAAJ"
+      ],
+      "access": "DIRECT_DEWEY_1916_AUTHOR_FULL_ORIGINAL_ENGLISH_CHAPTER_VII_SELECTED_VIII_AUTHOR_TEXT_PUBLIC_DOMAIN_2024_UPDATED_GUTENBERG_TRANSCRIPTION_NOT_1916_FIRST_PRINT_FACSIMILE",
+      "read_scope": "2026-11-10 R05-O R07-L original Dewey1916 Democracy and Education Project Gutenberg #852 ChVII §2 The Democratic Ideal and §3 The Platonic Educational Philosophy, especially web lines 636–688 on shared interests, vertical class hierarchy, Plato's positive pedagogic achievement and explicit just social order/just education 'hopeless circle'; ChVIII introduction on educational aims. Text is 1916 author content electronic transcription, not first-print page image or exhaustive whole 434pp book.",
+      "supports": "Strong independent author first-person 1916 explicit analysis of education/societal justice circularity and counterproposal variety of association, exchange of experience, developmental individual aptitudes, without claiming all Plato's theory worthless.",
+      "does_not_support": "All democratic education reforms guaranteed fair, Comte personally read Dewey1916 or Dewey1916 directly wrote about Comte1852, proof original 1916 print page collated."
+    },
+    {
+      "id": "S477",
+      "type": "John_Dewey_1927_The_Public_and_Its_Problems_author_public_domain_Gutenberg_1927_work_1954_reprint_metadata",
+      "url": "https://www.gutenberg.org/cache/epub/71000/pg71000-images.html",
+      "access": "DIRECT_DEWEY_AUTHOR_1927_ORIGINAL_ENGLISH_REPRINT_BASED_GUTENBERG_EBOOK_PUBLIC_DOMAIN_NOT_1927_HOLT_FIRST_PRINT_FACSIMILE",
+      "read_scope": "2026-11-10 R07-L read Dewey Public and Its Problems original author Gutenberg #71000 ChIV The Eclipse of the Public lines approx 880–917/print p202–211 expert oligarchy, actual user's shoe pinch, expert shoemaker knows remedy, majority-forming minority discussion, public investigations, information publication; related ChV community and ChVI social policies as revisable working hypotheses/operational observation. Transcript label Alan Swallow later reprint, 1927 Holt initial copyright renewed 1954, not full 1927 first print image. Distinguishes facts known by affected publics from skills of expert and requires consultation/data dissemination as epistemic ingredients not only political permission.",
+      "supports": "Dewey not anti-expertise or naive majority rule; effective democracy needs real issues reported by affected people, public conditions to weigh objective expert results and revise policies on evidence.",
+      "does_not_support": "A formal universally optimal democratic voting algorithm, experts never ought to be entrusted with any policy, everyone can perform technical investigations, Russell1945 historian quote from 1927 independently verified print."
+    },
+    {
+      "id": "S478",
+      "type": "John_Dewey_1938_Logic_The_Theory_of_Inquiry_original_author_Chapter_VI_public_third_party_Studylib_OCR",
+      "url": "https://studylib.net/doc/27275776/book-logic--the-theory-of-inquiry-john-dewey-1938",
+      "additional_urls": [
+        "https://ir.duls.du.ac.in/items/a7d9220b-917c-4d7b-8789-be694d834748/full"
+      ],
+      "access": "DIRECT_DEWEY_1938_AUTHOR_WORDS_VISIBLE_ON_USER_UPLOADED_OCR_TRANSCRIPTION_SELECTED_CHVI_AND_INTRO_NOT_1938_ORIGINAL_EDITION_OR_LICENSE_CLEARED",
+      "read_scope": "2026-11-10 R05-O directly read Dewey 1938 Logic source original author lines near web 3380–3560 ChVI pp104–114 definition of inquiry and explanation before/after: objective indeterminate/problematic situation, propositions/symbolic hypotheses, controlled operational observation, evidential factual constraints; intro circa lines437–455 on knowledge outcome of competent inquiry. Studylib user-uploaded OCR full book produces many severe character corruptions, so paraphrase only, no bulk reproduction; original 1938 Henry Holt print pdf not read. Delhi University academic library catalog confirms work/year/size, not direct book text.",
+      "supports": "Dewey's full theory is not unrestricted transformation of any material into any organized body, as Russell1945 examples may imply; actual meaning of warrant tied an independently problematic situation and observed conditions.",
+      "does_not_support": "Exact 1938 print words fully collated, any arbitrary desired outcome is certified true, philosophical objections to warranted assertion already resolved."
+    },
+    {
+      "id": "S479",
+      "type": "John_Dewey_1941_Propositions_Warranted_Assertibility_and_Truth_Journal_of_Philosophy_original_author_third_party_Paperzz_print_OCR_169_186",
+      "url": "https://paperzz.com/doc/9073350/journal-of-philosophy--inc.",
+      "additional_urls": [
+        "https://www.jstor.org/stable/2017978"
+      ],
+      "access": "DIRECT_DEWEY_ORIGINAL_1941_JOURNAL_ARTICLE_BODY_AUTHOR_WORDS_PUBLIC_THIRD_PARTY_PAPERZZ_OCR_NOT_FIRST_PRINT_VISUAL_VERIFIED_OR_REPUBLISHING_RIGHTS_CHECKED",
+      "read_scope": "2026-11-10 R05-O direct read published original author 1941 Journal of Philosophy 38(7) March27 169–186 via third-party OCR web text, introduction, I, III, IV, V, VI and ending. Explicit opponent Bertrand Russell 1940 An Inquiry into Meaning and Truth (NOT 1945 History): warranted assertibility definition of knowledge, hypotheses/propositions as inquiry means and completed judgments vs beliefs making holders happy, objective operational consequences satisfy determined problem, evidence about red-here and perception needing mediated causal/scientific analysis; generously credits Russell for sharpening causal event/proposition correspondence. OCR mangles many words, not 1941 print image or confirmed authorized reproduction; do not store long passages.",
+      "supports": "Historical actual published same-era Dewey rebuttal to 1940 Russell and specific corrections to 'success=pleasure' simplification, while retaining unsettled distinction warrant vs truth.",
+      "does_not_support": "Reply explicitly written to Russell 1945 future chapter, Russell definitely read/rejected 1941 essay, official 1941 journal print scanned/collated, contemporary victory proven."
+    },
+    {
+      "id": "S480",
+      "type": "McMaster_Bertrand_Russell_Archives_Dear_Bertie_John_Dewey_to_Bertrand_Russell_1940_05_27_primary_letter_full_transcription_and_editor_history_separate",
+      "url": "https://dearbertie.mcmaster.ca/letter/dewey",
+      "additional_urls": [
+        "https://bracers.mcmaster.ca/121470",
+        "https://bracers.mcmaster.ca/121550"
+      ],
+      "access": "DIRECT_PUBLIC_ARCHIVAL_PRIMARY_LETTER_FULL_TRANSCRIPTION_AND_INSTITUTIONAL_HISTORICAL_INTERPRETATION_DISTINCT_NOT_ORIGINAL_MANUSCRIPT_IMAGES_VIEWED",
+      "read_scope": "2026-11-10 R05-O directly read May27 1940 full John Dewey-to-Russell primary letter transcribed and distinct explanatory McMaster curator paragraphs: Dewey personally discussed Barnes financial/educational opportunity, offered $6000 yearly, no imposed topic; university archive curator documents Russell Barnes Foundation Jan1941 philosophy-history course partial contribution to 1945 HWP. Source McMaster Russell Archives Box6.32 File8. Original handwritten pages exist as View Image but not visually collated this turn. Other BRACERS 1940 letters Barnes topics and Dec opening listed only catalogue metadata, not full original manuscripts. Dewey support and Russell later critique are separable evidence.",
+      "supports": "Real dated direct textual communication and intermediary causal route to Russell 1941 lecture context and 1945 History, without deriving anyone's political psychology or historical-philosophy thesis from professional generosity.",
+      "does_not_support": "Dewey authored, edited or ordered Russell's Dewey chapter, entire nine-book Barnes shorthand file downloaded, the 1940 letter alone proving all 1945 text came from Barnes, firsthand original letter handwriting verified."
     }
   ]
 }
