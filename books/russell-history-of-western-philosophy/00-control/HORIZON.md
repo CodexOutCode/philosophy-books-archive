@@ -255,3 +255,15 @@ F23不强制审计：公众能否发现规则已伤人、调查如何让外部�
 **真实旧阻塞仍列**：Russell1940 UK XXIII p318–326 / US Norton p362/401/408从没本批读到完整原本；Dewey1925 *Practical Democracy*仅目录与SIU官方编年，IA microfilm不可访问，没读完整一手文字。留下一次精确后续而不无限重复卡点。
 
 **F24**是问题共同定义→可行选项创造→专业与社区共管→异议/合法性防线；不是新审批。状态R05=55、R07=43、sources=487，候选全provisional，Draft/禁CI。见[正文](../02-annotations/R05-r-r07-o-follett-addams-russell-democratic-knowledge.md)。
+
+## R05-S × R07-P｜Follett1924真的读到“专家/事实/共同调查”，Addams1894调查与Hull-House1895可视地图（2026-11-10）
+
+**新作者原典阅读**：[S488 Follett1924 *Creative Experience*](https://audeno.app/books/creative-experience/) ChI pp3–31、XI p197ff、XII p211ff三个作者全文现代免费转录真读＋引言。最重要的新机制不是“群众更懂”：化学家测量牛饲料营养含量、农民+专家共同测试适合牛群的混合配方、当事人择实际可承受的等价选项；雇主/雇员/公众三方共同记录衣服生活费、烟草价格5年平均从1866或1868起导致相异的证据图景。专家有用，但共同事实归纳需双方先参加且不能消除价值差异。XI/XII让民众参与政策生成，非“专家先拟好、群众点头”。作者也警告工会/合作社领导因自利脱离基层；直接在引言/第一章提到Lippmann，能做作者间真实引证线索，但不知道具体哪本/页，不得假称对Russell1945的直接历史传播。
+
+**真正独立的历史现实检验**：[S489 Jane Addams1894在Wisconsin State Conference正式发表的演讲](https://www.fromthepage.com/chajo/jane-addams-papers/1894-hullhouseascollegesettlement/display/35532323)由档案原稿转录真读p16–17“ward book”“wage and nationalities maps”“工人社科讨论”；[S490 Hull-House1895家庭周收入五档街区地图的历史原图](https://burnhamplan100.lib.uchicago.edu/newberryexhibit/images/reforming1-large.jpg)本轮确实视觉查看，IU原书1895馆藏书目可核多位女性/居住区研究者论文。地图是**家庭每周收入**、具体Polk–Twelfth/Halsted–Jefferson一角，不能冒称个体工资或Chicago全域随机平均；分类偏差/族裔标签政治性待查。**1893 Illinois工厂法先于1895成书，不可反向因果**。
+
+**研究者新识别的真人**：[S491 Jane Addams Papers Project年表](https://janeaddams.ramapo.edu/about-jane-addams/chronology/)核1902 Addams末章所述对立的19th Ward alderman为**Johnny Powers**，但一个历史人物的识别不能将1902其他匿名行为全部署给他；未有选举原始投票或1898期刊完整作者正文。
+
+**R05主书位置**：旧Russell1945 Plato XIII对普遍政治智慧不能等于技能/需要“最佳可得妥协”的批评和Follett1924事实共定形成正面互补：让人先充分认识同一现实，再承认无法消除的真正利益冲突。既不把科学预测当最终价值授权，也不假设参与后必能所有人一致。**F25**只有三个可选问：共同样本/单位、技术和生活经验各自资格、反馈与异议是否真正可使方案改变。已得原始地图视觉资料，比把十篇二手摘要反复剪成审计卡有意义。
+
+状态R05 **56**、R07 **46**全部provisional，source_cards **491**，R01=202 R03=10 R06=55不变。下一R05-T/R07-Q以独立1893–95政策/工厂记录与工资板会议档案为优先，若无则读原书内新的哲学史方法或1895原调查更多图而不再复制“合作好”。[正文](../02-annotations/R05-s-r07-p-follett1924-hullhouse1895-cooperative-facts.md)。
