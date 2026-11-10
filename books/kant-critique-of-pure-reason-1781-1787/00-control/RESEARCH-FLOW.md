@@ -1,4 +1,4 @@
-# RESEARCH-FLOW｜《纯粹理性批判》原典研究执行流程 v1.21（v1.0核心规则兼容）
+# RESEARCH-FLOW｜《纯粹理性批判》原典研究执行流程 v1.22（v1.0核心规则兼容）
 
 **状态：** ACTIVE / OPERATIONAL SOP / v1.18 PROPOSED_VS_EXECUTED_NAME_VS_THEORY / v1.17 SEALED_PRIORITY_AND_EDITED_REPRINT / v1.16 NEGATIVE_DRAFT_EVIDENCE / v1.15 PUBLICATION_CLAIM_ARCHIVE_STATUS / v1.14 BLANK_INTERACTION_AND_ATTRIBUTION / v1.13 SOURCE_MODELS_DISCRIMINATING_MEASUREMENTS / v1.12 DATA_PROVENANCE_AND_EVIDENTIAL_DEPENDENCE / v1.11 PRIMARY_RECEPTION_AND_REPLICATION_ESTIMAND / v1.10 SPECIES_IDENTITY_AND_CAUSAL_INTERVENTIONS / v1.9 PUBLICATION_LAG_AND_MEASUREMENT / v1.8 NONLINEAR_DISCOVERY / v1.6 REVERSIBLE_INTERVENTION / HISTORICAL_MEASUREMENT_INFERENCE / EXPERIMENTAL_IDENTIFIABILITY / GDMN PHYSICAL-LAW BRIDGE  
 **建立：** 2026-11-04  
@@ -771,3 +771,20 @@ Lafont2016专业研究公开摘要（PMID29485777）明确将如今BIU Santé所
 **下一高收益完整工作包**：优先拿1630 Smithsonian原印页141–末张＋1951 McKie原版影印，核143/[1]与Bayen缺143–144页；并争取1778 Guyton卷三p177法文原图、Lafont2016 p194–202实物鉴定、Daumas1953 p78–79。Chérubin1679初印p343+和1777 Gobet摘录p215依旧没有视觉验收，不能假装解决。
 
 **隔离**：非盲正文只在 `research/issue73-nonblind-source-audit-20261105`，PR #66仅同步FLOW v1.21、HANDOFF/验收；Issue #73独立首轮不可提前读本文，K127不启动，不合并Draft PR，不创建、启用、触发、运行GitHub Actions/CI。
+
+## 36. v1.22｜同一17世纪作者的“实作发明论”与拟议实验，不跨领域偷换（2026-11-11）
+
+**本轮新材料是整篇可核的2021年历史学术论文，而非又发现一条只有书名的入口**。Antoine Gallay, « De quelle nature est l’invention ? », *Produire du nouveau ?* (CNRS, 2021), pp.41–56，日内瓦大学开放出版版全文：https://access.archive-ouverte.unige.ch/access/metadata/753f61e7-5394-49e4-89e4-0454f0d08d1b/download 。本轮连续读完关键正文、注释和结论，且经Web PDF截图**目视其印页41、43和51**的现代学术排印与1677历史图版；这不等于目视被引的1679原始书页。主研究仅在非盲分支 `research/issue73-nonblind-source-audit-20261105`：
+`books/kant-critique-of-pure-reason-1781-1787/02-research/kant-cherubin-1679-optical-invention-priority-practice-vs-proposal-gallay-2021-20261111.md`（commit `4bcbb9b`），PR #66仍只同步流程/接力/验收，不纳入盲审阅读材料。
+
+**真正纠偏：此前Gobet1777转引Chérubin1679** `De l'imperméabilité du verre`（原书p343起）说明他曾提出**封闭全瓶前后/开瓶后重称**的判别方案，却没有找到由其本人执行的质量数据。这**同一本1679**`Effets de la force de la contiguïté des corps`在**pp364/400/402/404–407/411–412**还记其双筒望远镜的发明争论，Gallay给出精确一手引文锚：Chérubin主张首个真正实现**可用、可携、稳定**器械者可以是合法发明者，即使此前有人构想过双筒望远镜。其仪器在1677宫廷及瓦朗谢讷军中被使用的见证与1677图版存在；Comiers1685却以几何会聚角`1/6883度`和对早期器械的实测尝试否认新机制的必要性，进一步证明“运作、理论最优、谁最早”仍需分开。
+
+**保留四条活用而非机械审批的准则：**
+- `SAME_AUTHOR_DIFFERENT_PROJECT`：一个人有真实成功的光学器械≠他必然已经执行另一项金属煅烧整瓶实验；前者不能填补后者缺失的日志数字。
+- `CONCEPT_VS_FUNCTION`：更早有人提出望远镜概念、先画出可想装置、真正制成器械、实际在目标距离证明可用、数学上必要的创新，这五层不是同一功劳。
+- `PATRONAGE_VALIDATION_VS_CONTROLLED_TEST`：王室赞誉、历史版画、传播与赞助能证社会接收，却不自动证所有技术性能。亦不可把1677军中使用判成纯宣传、虚构无物：Gallay有独立支持来源。
+- `CONTESTED_CREDIT_CRITERION`：Chérubin本人主张的“实际实现优先于构想”是**争议中的当事人评价标准**，并非17世纪全社会已有明确共识，更不能直接作为现代化学史的唯一优先权法。
+
+同一篇公开研究还能精确指路**尚未直接看原印的页**：1679 pp343和400–412；`Journal des savants`1677-12-20 p249；Comiers1685-07 `Extraordinaire du Mercure galant` pp241–246；Chérubin1681 `Dissertation...` p32。可交叉对照Guyton1778第三卷p177的“正确先见/确证理论”争论，但目前并无影响传播证据，禁止伪造历史师承。
+
+**下一高收益动作**不是无界扩张望远镜史：先找1679珍本**两组原始页**p343与pp400–407（同书同版）及1777 Gobet Chérubin摘录p215，做严格动词时态及数据存在性核查；若不可达明确标原版图OPEN。广轴保留Guyton1778卷三p177、Lafont2016 pp194–202、Rey1630 Smithsonian末张未目视。K127仍暂停，PR #66 Open/Draft未合并，Issue #73独立盲审不受污染，禁Actions/CI。
