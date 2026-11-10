@@ -381,3 +381,13 @@ S433 ESTC R2930独立书目证1690标题和1689 Aug23印刷许可，与旧R01早
 [完整原著研究](02-annotations/R05-i-russell-1897-1925-1945-geometry-change.md)｜[比较矩阵](03-comparisons/R05I-GEOMETRY-CHANGE-KANT-EINSTEIN-MATRIX.md)｜[四卡JSON](02-annotations/R05I-geometry-kant-einstein-russell-claims.json)｜[原典范围](05-audit/R05I-SOURCE-SCOPE.md)。
 
 本轮R05 **33→37 provisional/0verified**，R03**10**及R06**55**不动，总来源**448→455**。[FLOW F15](00-control/FLOW.md)提出思想观点“连续/改变/中介/晚期回顾”弹性流程，不新增重复审批；[HORIZON](00-control/HORIZON.md)优先R05-J Russell1914/1921/1927事件与物质本体论或R07科学与价值，避免再刷几何同义题。原PR#41 Draft未合并，禁Actions/CI；初印页与独立学术终审仍缺。
+
+## R05-J｜四部罗素本人原著重建《西方哲学史》的“事件—心物—物质”提议（2026-11-10）
+
+新研究不是把R05-I的几何结论继续重复，而是直接读[Russell1914外物知识](https://www.gutenberg.org/cache/epub/37090/pg37090-images.html)（扉页为**1922重刊**，序言本人谢Whitehead的**逻辑构造而非推断**，期望PM第四卷，但该卷**没有出版**）、[James1904意识论文](https://psychclassics.yorku.ca/James/consciousness.htm)（否认意识独立质料但不否认认识功能；`pure experience`非全世界同质物理质料）、[Whitehead1920自然概念](https://www.gutenberg.org/cache/epub/18835/pg18835-images.html)（事件、可识别对象、自然二分，**对Einstein广义相对论也有异议**）、[Russell1921心灵分析](https://www.gutenberg.org/cache/epub/2529/pg2529-images.html)（感觉/意象与心理/物理因果、未完成生理还原）和[Russell1927物质分析](https://www.gutenberg.org/files/77427/77427-src/77427-src.htm)（Ch XX p217知觉—外部因果连续性**不是演绎证明而是经验工作假设**、Ch XXIV p249因果结构相似为**postulate**、Ch XXX因果线、XXXVII心物中性及结构/内在品质界限），最后复查Russell1945 [HWP末章](https://erenow.org/common/a-history-of-western-philosophy/77.php)。其事件本体论对知识与经验提供统一图景，却**不是相对论/量子力学单独演绎出来的唯一结论**，而且Russell本人在1945仍承认量子哲学未充分形成。
+
+[1928 Newman原刊](https://academic.oup.com/mind/article-abstract/XXXVII/146/137/950641)只读出版元数据，**未直接读论文原文**；Pashby2015非正式草稿PDF文字可取但截图失败且要求未经许可不可引用，Eilan2015仅学界摘要；相反研究路径需正式版本/作者原文后再定胜负。**不可判Russell1945蓄意忽略已确认正确反例**。
+
+[论文](02-annotations/R05-j-russell-1914-1921-1927-event-mind-matter.md)｜[矩阵](03-comparisons/R05J-EVENTS-MIND-STRUCTURE-INFERENCE-MATRIX.md)｜[四张JSON](02-annotations/R05J-russell-events-neutral-monism-newman-claims.json)｜[实读日志](05-audit/R05J-SOURCE-SCOPE.md)。R05 **37→41 provisional/0verified**，R03 10、R06 55不动，总来源**455→463**。
+
+[FLOW F16](00-control/FLOW.md)新增可选择的**逻辑构造/经验假设/结构关系的真实约束/心物本体论**区分，不增加审批与卡片滥增；[HORIZON](00-control/HORIZON.md)下一轮优先R05-K/R07 **科学与终极价值的伦理原著**，或真拿到Newman1928原文后重开另一条结构认识论研究。原PR#41保持Draft/未合并/禁ActionsCI、仅罗素目录；历史印本及独立学术审读仍待完成。
