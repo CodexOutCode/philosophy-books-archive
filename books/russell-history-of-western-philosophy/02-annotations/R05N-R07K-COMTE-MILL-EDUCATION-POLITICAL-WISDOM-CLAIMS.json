@@ -1,0 +1,85 @@
+{
+  "batch": "R05-N × R07-K",
+  "schema_version": "0.1",
+  "status": "provisional_not_independently_reviewed",
+  "r05_claims_previous": 50,
+  "r05_added": 1,
+  "r05_total": 51,
+  "r07_claims_previous": 30,
+  "r07_added": 3,
+  "r07_total": 33,
+  "r03_claims_unchanged": 10,
+  "r06_claims_unchanged": 55,
+  "claims": [
+    {
+      "id": "R07K-C01",
+      "focus": "Comte1852 French Catechism's dual power really grants spiritual authority exclusive systematic education and moral consultation while forbidding priestly command, wealth and temporal rule; public submission to education is not identical with administrative dictatorship.",
+      "russell_locator": "S472 Russell1954 Part I Ch X speaker invariance; Russell1945 B1 PartII XIII–XIV political wisdom selection, earlier R02-L source reused.",
+      "primary_locator": "S473 Comte Catéchisme positiviste 1852 modern edited PDF P125 printed p126 and P149 printed p150, page screenshots visually checked; S357 Comte Système de politique positive II 1852 previous excerpt, different author work; S355 Mill1865 Part I original critic.",
+      "strongest_reading": "Education and moral persuasion as alternatives to coercion and power accumulation are real positive checks, including financially disinterested priests and openness to consultation.",
+      "critical_pressure": "Exclusive pedagogical prestige plus supervision may secure effective worldview gatekeeping despite separation from temporal power, and public consent depends on its own formation.",
+      "positive_appraisal": "Corrects flattening portrayal of Comte as a police administrator while independently supporting Mill's social control concern.",
+      "revision_trigger": "Inspect original 1852 Catéchisme print pages and full original SPP II print, Comte manuscript marginalia if available; compare practical implementation history.",
+      "source_ids": [
+        "S473",
+        "S357",
+        "S355",
+        "S472"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R07K-C02",
+      "focus": "Comte1852 explicitly protects legal public discussion and allows alternative teaching and priestly accountability but reserves informal sanctions including social excommunication and expects trained public opinion to reject deviance; Mill1859 institutional educational diversity supplies a genuine contrast without rejecting compulsory basic education.",
+      "russell_locator": "Russell1945 B1 Plato XIII–XIV knowledge certification dilemma and Russell1954 ChX publicity neutrality, reused from prior direct readings.",
+      "primary_locator": "S473 Comte Catéchisme P131–132/p132–133 social excommunication, priests publicly answerable; P149/p150 free exposition/discussion, public opinion sanctions; P154/p155 alternative schools/public exams; S475 Mill On Liberty1859 ChV compulsory education vs state curriculum control; S355 Mill1865 Part I/II.",
+      "strongest_reading": "A non-coercive scheme that permits critics, outside schools and audience revocation is not a simple total legal ban; Mill accepts mandatory provision and reasonable expertise.",
+      "critical_pressure": "If the same authority trains the audience that legitimizes it, effective independent critical capacity/exit resources might be scarce, so permission to speak is weaker than institutional pluralism.",
+      "positive_appraisal": "Gives both Comte and Mill their most defensible versions and identifies the exact conditions under which their accounts could converge.",
+      "revision_trigger": "Read original 1852 print and Mill1859 first print image (screen502 this round) and independent historical evidence for actual competing education in positivist networks.",
+      "source_ids": [
+        "S473",
+        "S475",
+        "S355"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R07K-C03",
+      "focus": "Comte1848 original theory (English Bridges 1908 translated edition) already combines free speech/state withdrawal from education with future spiritually organized public opinion; Comte1852 p53 speaks of disciplinary suppression of frivolous scientific inquiries but does not specify a corresponding penal law; Mill1865 objection must be construed as institutional or reputational control not falsely proven criminal statute.",
+      "russell_locator": "Old R05-M scientific expertise/authority and R07-H Comte history bridged, no 1954 authored retroactive Comte citation.",
+      "primary_locator": "S474 Comte 1848 French original in later Bridges1908 English translation, sections Liberty extended Education, Organization Public Opinion; S473 Comte1852 Catechism PDF P52 printed p53 verified screenshot 'repression' context; S355 Mill1865 original essay criticizing restriction of idle scientific pursuits.",
+      "strongest_reading": "Comte does argue inquiry should be oriented toward humanity's moral and social aims rather than all-specialization; he also claims speech/discussion freedom and organized rational education, which may be taken seriously as internal safeguards.",
+      "critical_pressure": "The adjective puerile is assigned by a regime claiming shared doctrine authority; nonlegal disciplinary and reputational sanctions might seriously narrow useful unpopular research. The English translation is not a French first-print witness.",
+      "positive_appraisal": "Transforms a vague complaint 'Comte bans science' into an exact mechanism and historical 1848→1852 continuity with source-voice precision.",
+      "revision_trigger": "Locate and actually inspect 1848 French 399pp first printed page with corresponding passage and Comte SPP II original 1852 statute; compare nonlegal social costs to actual scientific history.",
+      "source_ids": [
+        "S474",
+        "S473",
+        "S355"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R05N-C01",
+      "focus": "Russell1945 Plato critique asks who can identify political wisdom and what constitution grants it power; Comte1852 offers no temporal commanding and public criticism yet centralizes moral education, which generates a potential 'authority forms public opinion that authorizes authority' circularity; Mill1859 responds through educational diversity and public scrutiny. This is researchers' cross-era conceptual comparison not a historical dialogue.",
+      "russell_locator": "Russell A History of Western Philosophy Book I Part II XIII Sources Plato Opinions and XIV Plato's Utopia, online third-party transcriptions old R02-L; Russell1954 Part I X S472 previously read, not projected back to 1945.",
+      "primary_locator": "S473 French Comte catechism actual author pages P125/149/131/132/154; S475 Mill On Liberty 1859 ChV direct author electronic text; S355 Mill1865; old R02-L Russell author dossier.",
+      "strongest_reading": "Russell never says majorities cannot err or that no expert knowledge exists: challenge is publicly identifiable wisdom plus trustworthy motives and institutions. Comte supplies some anticorruption mechanisms; Mill supplies minority educational pathways.",
+      "critical_pressure": "Need stronger comparative premises to infer democracy's superiority, and a philosophically meaningful self-confirmation loop doesn't automatically prove Comte's doctrine false or Mill's policies workable.",
+      "positive_appraisal": "Returns current cross-ethics research to Russell1945 original thesis with serious positive readings of Plato/Comte and precise institutional counterargument.",
+      "revision_trigger": "Independent revision of Plato Laws and Republic, Russell1945/46 printed pages, actual Comte/positivist educational practice and Mill1859 first print page.",
+      "source_ids": [
+        "S473",
+        "S475",
+        "S355",
+        "S472"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    }
+  ]
+}
