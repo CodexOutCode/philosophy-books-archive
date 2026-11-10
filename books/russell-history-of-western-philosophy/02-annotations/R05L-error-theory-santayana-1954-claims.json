@@ -1,0 +1,65 @@
+{
+  "batch": "R05-L × R07-I",
+  "schema_version": "0.1",
+  "status": "provisional_not_independently_reviewed",
+  "previous_r05_claims": 44,
+  "added_r05_claims": 3,
+  "total_r05_claims": 47,
+  "r07_claims_unchanged": 29,
+  "r03_claims_unchanged": 10,
+  "r06_claims_unchanged": 55,
+  "claims": [
+    {
+      "id": "R05L-C01",
+      "focus": "Russell's ~1922 Is There an Absolute Good? is a separate error theory retaining objectivist assertoric semantics and declaring ethical primary predications false, using the 1905 incomplete-symbols theory; it is not simply the 1935 optative noncognitivism.",
+      "russell_locator": "S468 Russell essay actual author text, later periodical printed pp148–149 under Ryan 144–148; 1922 draft not first-person manuscript photograph; S465 Russell1935 Religion and Science IX wishes.",
+      "primary_locator": "S468 Russell primary author full text in extracted print journal text, especially descriptive phrase and 'primary occurrence', emotions only genesis and five reasons for nonexistence; S466 scholarly 2026 SEP §10 independent author interpretation.",
+      "strongest_reading": "Meaningful complete ethical sentences may be false even without moral referent, in Russell's view analogous to 1905 non-denoting descriptions; the key historical shift is truth-apt error vs truth-inapt wish.",
+      "critical_pressure": "Distinct logical syntax and moral metaphysics: expression without referent doesn't alone prove absence of value property, plus scope restriction and unrestricted properties issue.",
+      "positive_appraisal": "Demonstrates genuine intellectual innovation and self-criticism in applying logical analysis outside mathematical denotation.",
+      "revision_trigger": "Collate original manuscript/Collected Papers 9 pp345–346 and 1905/1922 formal apparatus; printed-page image failed to display and issue year/meeting date remain contested.",
+      "source_ids": [
+        "S468",
+        "S465",
+        "S466"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R05L-C02",
+      "focus": "Russell1922's classification of approved versus disapproved exemplars lacks an established restriction on admissible properties; arbitrary disjunction may separate sets, and a move from primary good claims false to all ethical propositions false requires explicit negation/scope constraints.",
+      "russell_locator": "S468 Russell author pp148–149 'A,B,C' versus 'X,Y,Z' and primary occurrence; S466 modern scholar §10 also raises disjunctive properties and indexical relativism.",
+      "primary_locator": "S468 author actual quantified illustrative argument; S466 2026 SEP §10 critique of disjunctive predicates and disappearing disagreement.",
+      "strongest_reading": "Russell can plausibly disallow gerrymandered disjunctive/artificial predicates and intend 'all ethical' as a term for positive fundamental ascriptions; one should not ascribe to him ignorance of classical negation.",
+      "critical_pressure": "That rescue needs a defensible standard for genuinely explanatory value properties, which his short text does not fully supply; feelings as causal motivations do not prove that no truth-apt moral facts exist.",
+      "positive_appraisal": "Turns broad critique into testable semantics, property individuation and scope conditions; traces a live bridge to the project's 1905 descriptions research.",
+      "revision_trigger": "Check Russell original 1922 manuscript and other 1905–1927 writings on disjunctive facts, and counterarguments including full Perkins2012, before elevating criticism.",
+      "source_ids": [
+        "S468",
+        "S466"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R05L-C03",
+      "focus": "Santayana's 1913 primary critique of Russell1910 treats values as relative to natural interests rather than bare fleeting preference; accepts plurality of ends and criticism of Kant-only virtue, opposes hypostatized absolute good, and supplies actual historical opponent context for Russell1922/1935 without proving one direct causal argument.",
+      "russell_locator": "S464 Russell1910 Section VI selected indexed excerpts and S468 Russell1922 reaction to earlier Moorean outlook; S465 Russell1935 ultimate value distinction.",
+      "primary_locator": "S469 Santayana 1913 Winds of Doctrine ch IV §iv Hypostatic Ethics printed pp138–154 original author digital transcript, especially around pp143–146 relational left/right/up/down examples and natural interests; S468 Ryan editorial note citing later Russell's acknowledgment of reading Santayana.",
+      "strongest_reading": "Relational value can be causally rooted in stable constitutional interests, making Santayana's case richer than mere 'anything I enjoy is good'; 1913 criticism is real and targeted at Russell.",
+      "critical_pressure": "Direct author acknowledgment 'partly' mediated by Ryan does not establish an exact 1913 passage caused the 1922 incomplete-symbol analysis; Santayana may oversimplify how Russell1910 treats practical rational disagreement.",
+      "positive_appraisal": "Reconstructs a strong, contemporary opponent, respects both writers' partial agreement on means and plurality of values, and prevents a fabricated linear moral progress narrative.",
+      "revision_trigger": "Read Russell's later response to Santayana verbatim, contemporary correspondence 1913–16 and authorized 1954 author chapters; collate first print when feasible.",
+      "source_ids": [
+        "S469",
+        "S464",
+        "S468",
+        "S465",
+        "S466"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    }
+  ]
+}
