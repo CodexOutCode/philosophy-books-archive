@@ -1,20 +1,22 @@
-# 罗素《西方哲学史》｜R05-Q × R07-N：Dewey1922原刊直读 × Lippmann1925《幻影公众》直读（2026-11-10）
+# 罗素《西方哲学史》断点｜R05-R × R07-O：Follett1918创造性群体/专家协同 × Addams1902社会伦理（2026-11-10）
 
-[原私有Draft PR#41](https://github.com/Urizums/edit-Philosophy-book-adaptation/pull/41)，同分支`research/russell-r00-r03-migration`。**仅修改Russell分书。绝不新建/运行/启用/触发Actions/CI，不Ready、不合并、不force push。**
+[原私有Draft PR#41](https://github.com/Urizums/edit-Philosophy-book-adaptation/pull/41)，仍在 research/russell-r00-r03-migration。**仅修改Russell分书；不Ready、不合并、不force push；绝不创建/运行/启用/触发GitHub Actions/CI。**
 
-## 真正克服了一项上一轮阻塞
-- **S484 Dewey1922《Public Opinion》完整原刊作者书评真读**：Internet Archive *New Republic*1922-05-03 vol30 no387**整期microfilm OCR的印页286–288**，全文web约行4880–5385，结尾John Dewey署名。不是现代学者转述！作者极肯定Lippmann舆论/心理/新闻局限的揭示，明确也认可社会科学组织/专家研究；独立反对集中提供资料给行政首脑、过早放弃报纸，把**持续科学调查+事实新闻事件+可读的公众表达**放在真实大众教育优先目标。整期PDF下载因重定向500，本轮**没有逐张目视初印扫描图**；OCR有栏位和断字，保留版本待核。旧Unz书目只记286–287不全，原OCR到p288署名、UO目录也写286–288。
-- **S485 Lippmann1925《The Phantom Public》真读1925作者原作**：Gutenberg#76966于**2025-10-02**新增的公版完整数字键录，实读ChI–V、IX–XIII及XIV/XVI选段（印页40–46、107–114、130–149），不同于1922《Public Opinion》。明确公众只在关键时刻参政；`Ins`与旁观者`Outs`角色按议题变动而非固定智力阶级；第IX章公众需问(1)规则是否失效(2)谁有能力修复；第XII章提出接受调查、规则可公开解释/非暴力修订等**可操作测试**。作者同时承认：双方都同意公开调查时，测试无法识别谁的方案正确；专家可能假专家，制度不保证所有问题可解。
-- **论争图像纠正**：Dewey1922先赞心理诊断与专家信息，再对“研究服务行政者而非公众”提出精确异议；Lippmann1925发展成有限公众的程序检验论；旧S477 Dewey1927有公众受影响者经验、沟通与调查约束。并非“Dewey反专家”或“Lippmann只是一个精英统治教条”；亦非两人观点相同。**Dewey1925独立《Practical Democracy》原刊全文本轮仍不可访问**，虽有1925-12-02 *New Republic*45(574) pp52–54馆藏目录。严禁将Dewey1922评论当1925评论来引用。
-- **R05原Russell主书不另增同义卡**：Russell1945柏拉图XIII/XIV已提出“谁认证有广义政治智慧、谁制订训练准则、怎样防滥权？”；Lippmann1925将解答转成公众可用“接受调查/公开修正/可替换”的程序性测试，形成真实**异代概念对读**，不是已证Russell借鉴Lippmann。**Russell1940《An Inquiry into Meaning and Truth》XXIII英国p318–326、Norton美国p401/408仍没获得一手完整作者正文**；只核英美书目及GoogleBooks英版p318目录，不能说R05-Q两项都解决。
+## 本批真的获取的新原典
+- **S486 Mary Parker Follett1918《The New State》** [Gutenberg2024由IA图像键录](https://www.gutenberg.org/cache/epub/73755/pg73755-images.html)：直接读作者ChII/III集体构想p24–42（不是机械投票/加总/妥协，而是意见相互改变并可能生成新选项）；XVI p137–139又称个体无独立于社会的天赋权利，出现**群体整体压制少数意见**的严重理论张力；XXI p174–176明确专业行政能力与参与选民并重；XXVI p232–239提出婴儿卫生由外部专家+当地医生+母亲共同规划，和少年就业局/家长共同承担责任。Follett还举East Harlem邻里委员会与Dorchester母亲组织作为**她本人书中实际叙述**，本批**没有独立实证其成效**。**不是1918原印页图**。
+- **S487 Jane Addams1902《Democracy and Social Ethics》** [Gutenberg2005/2020公版](https://www.gutenberg.org/cache/epub/15487/pg15487-images.html)：真读作者II章慈善探访/工人集体互助，VI章末“善既为所有人享有也应所有人参与创造”，VII章反官僚清廉改革只盯程序、**也反政治机器借私人善行遮蔽社会性腐败**。Addams本人具有1902年代“primitive/simple-minded”描述移民的时代等级偏见，不能今天继续引用为有效的民族心理定论。**不是1902原印照片或独立田野史料**。
+- **回主书** [Russell1945 HWP柏拉图XIII](https://erenow.org/common/a-history-of-western-philosophy/14.php)：作者真写各阶层/国家利益常冲突，政治家要追求**最佳可得妥协**。与Follett II的非机械妥协可形成一条真正原文争点：如协同互动能生出C选项而原有调查只给A/B，原选择不是完备；**但真实资源冲突仍可能必须妥协**。旧Russell1954 S472已读同强度欲望满足/可共存欲望，动态偏好可以被改良的后果论吸收，故**不声称Follett已经逻辑证伪Russell**。
+- **旧卡点未解**：Russell1940《An Inquiry into Meaning and Truth》英国XXIII p318–326/美国Norton p362/401/408仍只有书志和Dewey1941对手转引；Dewey1925《Practical Democracy》*New Republic*45(574) p52–54仍仅目录/SIU编年，原期microfilm本轮打不开。没有虚构两个“原典已读”的突破。应**暂停反复刷新同一无效URL**。
 
-## 本轮交付
-[新研究正文](../02-annotations/R05-q-r07-n-dewey1922-lippmann1925-primary-crossread.md)｜[R07两张新候选卡](../02-annotations/R07N-DEWEY1922-LIPPMANN1925-COUNTERPUBLIC-CLAIMS.json)｜[1922/25/27对读矩阵](../03-comparisons/R07N-1922-1925-1927-EXPERTISE-REVIEW-MATRIX.md)｜[原刊OCR与失败项](../05-audit/R07N-SOURCE-SCOPE.md)。
+## 独立新方法与交付
+F24轻量论证透镜：**谁定义问题→讨论能否创造新的合理选项→技术责任与居民持续跟进如何共担→群体权威如何保护不愿同意的个人**。这不是每批再加四栏审批。Addams让本项目警惕社区关系好也可能造成腐败；Follett让本项目警惕集体创意不会自动保护独立权利。
 
-R05 **54张provisional不变**（本轮没有新Russell原篇）；R07 **38→40 provisional/0verified**；source_cards **483→485**（新S484/S485），R01=202、R03=10、R06=55不变。**F23**灵活透镜为“能看见故障、能验证调查制度、规则允许被证据纠错”，不设新审批或反复重打分。
+[本轮完整正文](../02-annotations/R05-r-r07-o-follett-addams-russell-democratic-knowledge.md)｜[1 R05 + 3 R07新卡](../02-annotations/R05R-R07O-FOLLETT-ADDAMS-RUSSELL-CLAIMS.json)｜[对照矩阵](../03-comparisons/R05R-R07O-COMPROMISE-INTEGRATION-CASE-MATRIX.md)｜[来源/失效说明](../05-audit/R05R-R07O-SOURCE-SCOPE.md)。
 
-## 下一R05-R × R07-O（有实质新证据才追加）
-1. 1940Russell **英国Allen&Unwin XXIII p318–326／美国Norton p362/401/408**：合法取正文与1941 Dewey正式回应逐段比，未取得就不能用对手转述升格。旧S481可定位双版本。
-2. **Dewey1925《Practical Democracy》原刊原文**：HathiTrust *New Republic* vol45 或可访问的独立微缩胶片，优先原印p52–54对`The Phantom Public`的具体异议；1922《Public Opinion》现在已读，不再重复刷同一评论。
-3. **真正广角**：追查1925Lippmann程序性公众检查能否通过现实研究/档案中“依法公开调查但实际忽略未登记受害者”的例子，或另一位当事人的民主/行政规制理论；如果找不到靠谱史例则换一条新原著，不重复“程序可能失灵”的审计句。
-4. 1945/46Russell首印页、1922报刊页图、1925Lippmann原印、1925Dewey书评与独立学者终审仍blocked。保持Draft、禁Actions/CI。
+R05 **54→55** provisional/0verified，R07 **40→43** provisional/0verified，source_cards **485→487**（新S486/S487）。R01=202、R03=10、R06=55不变。原PR继续Draft、未独立学术终审。
+
+## 下一轮 R05-S × R07-P
+1. 真正找到Russell1940 US/UK XXIII作者完整原文及Dewey1925原始完整书评后再改R05/R07对应旧卡，不以书目/二手转引冒充；先减少无效重复搜索。
+2. 如要展开Follett与Addams，把**独立的East Harlem妇女社区委员会/1902 Chicago city-ward政治改革材料**作为原始历史测试，而不是不断重述“参与好/专家坏”。
+3. 可实际阅读Follett1924《Creative Experience》中的integrative conflict与circular response新章节，核“创生方案”的必要条件和失败案例；再回Russell1945政治智慧和1954欲望形成，避免遗忘主书。
+4. 1918/1902作者首印照片、Russell1945/46原印和独立同行终审仍blocked，所有新增卡不得升verified。
