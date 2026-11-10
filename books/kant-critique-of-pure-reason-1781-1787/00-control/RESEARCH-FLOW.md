@@ -1,6 +1,6 @@
-# RESEARCH-FLOW｜《纯粹理性批判》原典研究执行流程 v1.16（v1.0核心规则兼容）
+# RESEARCH-FLOW｜《纯粹理性批判》原典研究执行流程 v1.17（v1.0核心规则兼容）
 
-**状态：** ACTIVE / OPERATIONAL SOP / v1.16 NEGATIVE_DRAFT_EVIDENCE / v1.15 PUBLICATION_CLAIM_ARCHIVE_STATUS / v1.14 BLANK_INTERACTION_AND_ATTRIBUTION / v1.13 SOURCE_MODELS_DISCRIMINATING_MEASUREMENTS / v1.12 DATA_PROVENANCE_AND_EVIDENTIAL_DEPENDENCE / v1.11 PRIMARY_RECEPTION_AND_REPLICATION_ESTIMAND / v1.10 SPECIES_IDENTITY_AND_CAUSAL_INTERVENTIONS / v1.9 PUBLICATION_LAG_AND_MEASUREMENT / v1.8 NONLINEAR_DISCOVERY / v1.6 REVERSIBLE_INTERVENTION / HISTORICAL_MEASUREMENT_INFERENCE / EXPERIMENTAL_IDENTIFIABILITY / GDMN PHYSICAL-LAW BRIDGE  
+**状态：** ACTIVE / OPERATIONAL SOP / v1.17 SEALED_PRIORITY_AND_EDITED_REPRINT / v1.16 NEGATIVE_DRAFT_EVIDENCE / v1.15 PUBLICATION_CLAIM_ARCHIVE_STATUS / v1.14 BLANK_INTERACTION_AND_ATTRIBUTION / v1.13 SOURCE_MODELS_DISCRIMINATING_MEASUREMENTS / v1.12 DATA_PROVENANCE_AND_EVIDENTIAL_DEPENDENCE / v1.11 PRIMARY_RECEPTION_AND_REPLICATION_ESTIMAND / v1.10 SPECIES_IDENTITY_AND_CAUSAL_INTERVENTIONS / v1.9 PUBLICATION_LAG_AND_MEASUREMENT / v1.8 NONLINEAR_DISCOVERY / v1.6 REVERSIBLE_INTERVENTION / HISTORICAL_MEASUREMENT_INFERENCE / EXPERIMENTAL_IDENTIFIABILITY / GDMN PHYSICAL-LAW BRIDGE  
 **建立：** 2026-11-04  
 **适用范围：** 本工作台所有A/B原典阅读、项目自译、论证重构、竞争解释、独立审读、原印页图核验、交付与断点续连。  
 **权威关系：** 本文件规定“每轮如何执行”；CHARTER规定研究原则和边界；PILOT-PLAN规定特定试验批次；TODO是唯一任务状态表；HANDOFF负责跨会话接续；ACCEPTANCE-LOG记录验收事实。发生冲突时，先保留原始记录，再由最新明确的版本/任务决策修订，不能静默覆盖历史结论。
@@ -676,3 +676,23 @@ Priestley将碱性/酸性气体先保留在水银槽中，在水槽会被吸收�
 **隔离/工程**：这份新作者侧结论不能让Issue #73第一阶段独立盲审者预读，PR #66保持Draft未合并，不启动K127，不创建/运行/触发/启用Actions/CI。
 
 状态：`FLOW_V1_16_PRIVATE_EXPERIMENT_DRAFT_REVISION_PUBLIC_CLAIM / NEGATIVE_EVIDENCE_SCOPE / PARIS_NOT_PERPIGNAN_ARCHIVES / 1774_YEARBOOK_PRINT_1778_BIBLIOGRAPHY / NO_ACTIONS_CI`。
+
+## 31. v1.17｜封存文书与公开证明、再版本的编辑层（2026-11-10）
+
+继承v1.16“原始实验→草稿删改→真正宣读/发表”及v1.12原始/处理/发布/推断分层。这轮真正取得两个历史研究新入口：法国科学院关于Lavoisier **1772/1775密封呈交件**的官方馆藏号与现代展示；以及1777 Gobet所编Rey1630著作的**法文实际印本指定页图**，并有Bayen1775的学术归属事件。新方法只需在同一个有争议的论题上区分几道不同证据门，**不增加重复审批**。
+
+- **封存优先权不是公开实验证明**。依具体档案`2D155`（1772关于硫磷燃烧）、`2D173`（1775年3月24日关于金属灰/新气体），分别追踪`WRITTEN/SEALED_DATE`、`ACADEMY_DEPOSIT`、`OPENED`、`ACADEMY_READING`、`PRINT_PUBLICATION`。官员封存可证明某时作者提出某命题，不代表当时公众见到实验细节或认可。1772密件据馆方说明于1773-05-05请求开启，但**不能因此宣称另一1773复活节草稿已按稿宣读**。
+- **关联档号不能糊成一卷**。科学院`Fonds Lavoisier, Dossier 1303`专指1772–1773煅烧手稿（Perrin1986编辑，论文只核到书目及外部注释，付费全文未得）；巴黎实验簿卷I/II（Holmes1998直接研究），与Perpignan`MS61`旧59（Yoshida1994所读fols100–104）皆不同文献对象。`2D155`/`2D173`虽有院方稳定ARK网址，但页面被站点防护阻断，**本轮只读官方介绍所引的原文摘录，没有直接目视密件全页**。官方网站正文与配图图注对1768/1772日期有明显冲突，优先明确记录`CAPTION_DATE_CONFLICT`并留待文物本身核实，勿默默裁决。
+- **旧论文重印不是时光静止**。1777 Ruault—Gobet巴黎再版Rey之1630《论锡铅煅烧增重》书，本轮已实际目视**1777印本**扉页和Essay VI印页21–22。标`REY_1630_BODY_REPRINTED_1777`；Gobet1777新注、重排、旧信、Bayen1775先行权公开信，是不同年代的编辑/传播层，不可倒灌成Rey1630原句。本轮**未视觉核1630原版Essay VI**，也未目视Bayen1775 Rozier原刊或1777再印前言相应页面。
+- **抢先提出、证据新增、再叙述是不同功劳**。Pierre **Bayen**1775写给Rozier的信曾公开要求恢复Jean Rey关于锡铅煅烧空气来源的历史地位，这是**不同于Lavoisier1774年12月给Rozier的Beccaria/Cigna先行实验更正**的另一事件。2024 Beretta对Bayen→1777 Gobet再版→Lavoisier约1792回应有学术原文和指引；Rey的先见不等于Lavoisier封闭全系称重的实证桥梁可被抹去。不得根据优先权更正单独断言某一作者整体理论抄袭。
+- **实验数据可有多位书写/保管参与者**。Antonelli2022/2023研究Marie-Anne Paulze-Lavoisier在1773实验簿索引、摘抄和整理中的贡献；这要求区分操作人、当日书写者、后补索引者、公开编辑。但该研究**并未直接证明某一1773‘例外’删改出自Paulze之手**，不可把一般参与自动归责具体笔迹或数字。
+
+**新非盲研究正文在单独未合并分支**`research/issue73-nonblind-source-audit-20261105`：
+1. `books/kant-critique-of-pure-reason-1781-1787/02-research/kant-lavoisier-1772-1775-sealed-priority-documents-perrin-1303-archive-handoffs-20261110.md`
+2. `books/kant-critique-of-pure-reason-1781-1787/02-research/kant-rey-bayen-lavoisier-1775-1793-priority-reprints-historical-narration-and-scientific-note-taking-20261110.md`
+
+**下一深轴**：凭法国科学院2D155/2D173与Dossier1303精准向档案原件/IIIF求页级查看（目前网页受阻）；优先拿Perrin1986 `Isis` 77(4):647–666全文并回对Holmes此前记录的草稿删句和学会宣读证据。**广轴**：尝试真正核1777 Rey-Gobet再版导言Bayen信 xiii–xiv及Rozier1775原刊/最早1790年代Lavoisier历史回应；或找到1773 Paulze写的实验簿索引真实影像，区别具体笔迹与史学推论。研究以实质材料推进，不用并排文件的存在充当原文已读。
+
+**隔离与工程**：Issue #73首轮独立盲审禁止接触两份作者侧研究；PR #66继续Draft未合并，K127暂停；不创建、运行、启用或触发Actions/CI。
+
+状态：`FLOW_V1_17_SEALED_DEPOSIT_OPENED_READ_PUBLISHED / ARCHIVE_ID_DISTINCT / REPRINT_EDITORIAL_LAYER / BAYEN_VS_LAVOISIER_PRIORITY_LETTERS / DATA_RECORDERS_PROVENANCE / AUTHOR_NONBLIND_ONLY / NO_ACTIONS_CI`.
