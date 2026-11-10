@@ -861,3 +861,12 @@ R06新R06M-C01/C02两张**不同**问题卡、旧R06L-C02及R06K-C02定向有内
 - **S467 Kant《道德形而上学奠基》1786第二版对应AA4:422/429** [Orr现代英文学生翻译数字页面](https://groundlaying.appspot.com/html/gms1786v_student_styled_white.html)直接看到**虚假偿还承诺**的实质，非德国原印图页或1785初版逐字校勘。对照旧S24/R03-C06与S111 Broad1947，不重复建R03卡。
 
 复用原HWP作者文本旧**S42 Nietzsche章、S24 Kant章、S439终章**；旧Nietzsche德文**S43、S362**；避免将同一作者文本不同托管站误算作独立初印见证。本次新建[R05K-C01–03](../02-annotations/R05K-ethics-science-values-claims.json)共3张provisional，R05 **41→44**，source_cards **463→467**，R03=10/R06=55/R07=29未升格。详[研究](../02-annotations/R05-k-ethics-science-ultimate-value-russell-nietzsche-kant.md)、[矩阵](../03-comparisons/R05K-VALUES-FACTS-PERSUASION-TIMELINE-MATRIX.md)、[访问限定](../05-audit/R05K-SOURCE-SCOPE.md)。PR#41 Draft，禁Actions/CI。
+
+## S468–S471｜R05-L × R07-I科学与价值项目的真正新原典（2026-11-10）
+
+- **S468 Russell1922《Is There an Absolute Good?》**：[McMaster *Russell* 六页原刊数字PDF](https://mulpress.mcmaster.ca/russelljournal/article/download/1679/1705/1995)，作者正文印页**148–149**本轮web文本完整实读；**Alan Ryan的1986–87导论144–148是编者文字，绝不算Russell1922本人话语**。论证用不完备符号、descriptive phrase、赞同/反对集合与Occam razor辩“善”无客观性质，含primary occurrence范围及五条理由。web PDF screenshot 0/1/2均返回访问拒绝，未肉眼核原刊页图；1922手稿未读。印本“Winter 1986–87”、PhilPapers目录1986、SEP文中1988未完成协调；Ryan推定会面约3月4日与SEP称3月14日不同，先维持日期不确定。
+- **S469 Santayana1913 *Winds of Doctrine* IV.iv “Hypostatic Ethics”**：[Gutenberg #17771](https://www.gutenberg.org/cache/epub/17771/pg17771-images.html)，原作者现代数字录全文§iv印页138–154实际读；既肯定Russell1910目的/手段，也以关系性质与自然利益反对超实体化的善。不是1913原印照片，也不能凭Ryan后来摘要认定某一论证直接造成Russell1922语义分析。
+- **S470 Russell1954《Human Society in Ethics and Politics》**：[Routledge目录](https://www.routledge.com/Human-Society-in-Ethics-and-Politics-1st-Edition/Russell/p/book/9780203864791)只读官方可检章节标题(4/8/9/10及第二部分科学技术)，出版/重刊版本元数据；未取得作者正文、直接open403。现代研究内容由旧S466 SEP2026 §11补读，不谎称1954原书独立检证。
+- **S471 Hume1751 *Enquiry Concerning the Principles of Morals***：[Hume Texts Online现代编校原作](https://davidhume.org/texts/m/full) 真正读Section I M1.3–1.7与Appendix I MApp1.2–1.10：理性查复杂事实/公共后果，人的情感使有益后果值得追求；不是情绪排除一切事实判断。未审1751/1777原印页，不虚构其直接历史影响Russell1954。
+
+**复用S466 SEP2026§9.4/10/11而非另注册同一页**，并保留S464/465原读范围。Perkins2012只有摘要且期刊full open403、McMaster原稿馆藏只在索引见编号而网页403，未登记成“已读正文”。新增3张R05L-C01–03 provisional，R05 **44→47**，source_cards **467→471**；R07=29、R03=10、R06=55均不改。[完整研究](../02-annotations/R05-l-1922-error-theory-santayana-1954-bridge.md)｜[矩阵](../03-comparisons/R05L-1910-1913-1922-1935-1954-ETHICS-TIMELINE-MATRIX.md)｜[访问失败](../05-audit/R05L-SOURCE-SCOPE.md)。PR Draft不Ready不合并不触发Actions/CI。
