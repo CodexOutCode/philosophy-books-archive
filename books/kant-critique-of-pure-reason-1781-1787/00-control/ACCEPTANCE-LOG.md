@@ -1648,3 +1648,14 @@ G5扩展系统动量/能量守恒到唯一全局时标=尚缺独立时间切片�
 
 
 **同轮广轴加深（已远端提交）**：非盲研究主稿新增John Davy与John Murray 1811–1813论战章节，非盲分支commit`0a77ddda412fb2133cfafbbf78c8e881880980e7`；读Andrew Lacey公开学术作者稿关于Murray“结合水”的最强反解释、John Davy1812在爱丁堡公开展示及1813正式发表的真实时序。Lacey基于私人手稿的学术释读**不是我们本人目视手稿原页**，Murray反对在Davy自称争论结束后仍持续；来源：https://eprints.lancs.ac.uk/id/eprint/133844/1/New_Light_on_John_Davy_final_revised.pdf 。不新增盲审，也不启动Actions/CI。
+## 2026-11-11｜Gobet1777编辑序言首次直接实读：底本de Villiers、Chérubin推荐者Rouelle le Cadet
+
+**新的非盲主稿实际提交**：`books/kant-critique-of-pure-reason-1781-1787/02-research/kant-gobet-1777-editorial-preface-rouelle-cherubin-bayen-rey-copy-provenance-20261111.md`，隔离分支`research/issue73-nonblind-source-audit-20261105`，commit `7f86f5fdde836fe174c4066b8d6418aa65fca5e8`，正文约9922字符；本PR #66不合并专题主稿，保持对Issue #73首阶段独立哲学审稿的材料隔离。
+
+**本轮真正新的一手历史编辑材料**：1777 Gobet序言独立PDF数字OCR https://www.e-rara.ch/download/pdf/12260590.pdf 实际读到印页xi—xii。Gobet当事人明确把排印Rey旧书的底本归于`M. de Villiers`，指为其提供使用；并点名`M. Rouelle le Cadet`是向他指出Chérubin文章的人。巴黎档案资料确认这是Hilaire-Marin Rouelle，不是其兄Guillaume-François。**PDF截图工具返回DisabledError，故没有原印页视觉验收**。
+
+**新实物书籍史联动**：Lafont2016专业文章 DOI`10.3406/pharm.2016.23127`，印页193实读及公开PubMed摘要（PMID29485777）声称BIU Santé现藏Rey一本旧书经其研究鉴定为Bayen1775借书、Gobet1777使用的**同一工作册**。但其余印页194—202的实物考证细节未阅，**本项目未亲核实物缺p143–144、旧藏书票/签名/批注**。将`EDITOR_PREFACE_1777`、`BAYEN_LETTER_1775`、`MODERN_PHYSICAL_IDENTIFICATION_2016`三种证据分开。
+
+**文献学核心新结论**：Metzger1923注55自己明确说对Chérubin1679的文本是根据**1777 Gobet摘录**，注58定位重称段在1777印页215；反事实/条件时态只能支持`CORRECT_CONTROL_SUGGESTED`，不能推出`WHOLE_VESSEL_WEIGHING_EXECUTED`。Gobet关于Chérubin“支持Rey”的评价不能证明两者化学机制相同；Rouelle只被证明“指出论文”，不是主持实验。1679初印p343+、1777摘录p215仍未目视，不能宣称异文完成。追加1688 Ducastin第二版作为待核备用见证，不冒充初版。
+
+**新增FLOW v1.20**，明确编者第一人称见证、引介资料者功劳、现代存世实物识别证据阶梯、反事实拟议实验及版本风险。下一完整研究单元：1777 p215/1679 p343真实扫描与Lafont印页194—202完整鉴定方法。PR #66仍Draft未合并，Issue #73首轮未获独立审稿通过，K127继续暂停；本轮禁止创建、启用、触发或运行Actions/CI。
