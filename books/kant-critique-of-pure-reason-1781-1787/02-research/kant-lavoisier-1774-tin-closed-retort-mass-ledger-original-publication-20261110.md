@@ -13,7 +13,7 @@
 **A. 作者的历史原文英文译本（本轮主证据）**：*Memoir on the Calcination of Tin in Closed Vessels and on the Cause of the Gain in Weight that this Metal Acquires in the Operation*，转载于 Thomas Aquinas College *An Introduction to the Atomic Theory*, 2017 revision，印页38–46；源自 Leicester & Klickstein 1952历史科学文献编辑系统。已**连续核读正文、称重表格与作者的错误/犹疑**，并实际用web PDF页图目视印页39、42、43、44、45（PDF页面index40/43/44/45/46）。不是法文初版印页逐字校勘：
 https://www.thomasaquinas.edu/sites/default/files/media/file/atomic-theory-manual-rev-2017.pdf
 
-**B. 旧稿出版索引**：1762/1862《Oeuvres de Lavoisier》卷II内容目录定位同篇pp105–121（该书实为**1862年**）；科学院1774年度 *Mémoires* 原文pp351–367，1774年11月11日公开宣读，书目单独标“1777-05-10正式递交待刊稿”。1774年度卷**有来源作1778实际刊行，也有教学编辑作1777**；目前未经原卷题名页和出版凭证独立目视，不得无条件定死具体印行年。1774是实验/宣读/卷面年，肯定**不是这份完整公开数据必然于1774年已印给公众**。
+**B. 旧稿出版索引**：1862年《Oeuvres de Lavoisier》卷II内容目录定位同篇pp105–121（该书实为**1862年**）；科学院1774年度 *Mémoires* 原文pp351–367，1774年11月11日公开宣读，书目单独标“1777-05-10正式递交待刊稿”。1774年度卷**有来源作1778实际刊行，也有教学编辑作1777**；目前未经原卷题名页和出版凭证独立目视，不得无条件定死具体印行年。1774是实验/宣读/卷面年，肯定**不是这份完整公开数据必然于1774年已印给公众**。
 - https://books.google.com/books/about/M%C3%A9moire_sur_la_calcination_de_l_%C3%A9tain.html?id=eW87QQAACAAJ
 - https://books.google.com/books?id=qbc-AAAAcAAJ
 - https://www.academieroyale.be/academie/documents/MS8VI_91921VANDEVELDE23377.pdf （Bibliography明确把1774年科学院年度卷列为Paris 1778）。
