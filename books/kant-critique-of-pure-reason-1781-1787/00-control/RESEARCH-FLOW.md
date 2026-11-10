@@ -1,6 +1,6 @@
-# RESEARCH-FLOW｜《纯粹理性批判》原典研究执行流程 v1.14（v1.0核心规则兼容）
+# RESEARCH-FLOW｜《纯粹理性批判》原典研究执行流程 v1.15（v1.0核心规则兼容）
 
-**状态：** ACTIVE / OPERATIONAL SOP / v1.14 BLANK_INTERACTION_AND_ATTRIBUTION / v1.13 SOURCE_MODELS_DISCRIMINATING_MEASUREMENTS / v1.12 DATA_PROVENANCE_AND_EVIDENTIAL_DEPENDENCE / v1.11 PRIMARY_RECEPTION_AND_REPLICATION_ESTIMAND / v1.10 SPECIES_IDENTITY_AND_CAUSAL_INTERVENTIONS / v1.9 PUBLICATION_LAG_AND_MEASUREMENT / v1.8 NONLINEAR_DISCOVERY / v1.6 REVERSIBLE_INTERVENTION / HISTORICAL_MEASUREMENT_INFERENCE / EXPERIMENTAL_IDENTIFIABILITY / GDMN PHYSICAL-LAW BRIDGE  
+**状态：** ACTIVE / OPERATIONAL SOP / v1.15 PUBLICATION_CLAIM_ARCHIVE_STATUS / v1.14 BLANK_INTERACTION_AND_ATTRIBUTION / v1.13 SOURCE_MODELS_DISCRIMINATING_MEASUREMENTS / v1.12 DATA_PROVENANCE_AND_EVIDENTIAL_DEPENDENCE / v1.11 PRIMARY_RECEPTION_AND_REPLICATION_ESTIMAND / v1.10 SPECIES_IDENTITY_AND_CAUSAL_INTERVENTIONS / v1.9 PUBLICATION_LAG_AND_MEASUREMENT / v1.8 NONLINEAR_DISCOVERY / v1.6 REVERSIBLE_INTERVENTION / HISTORICAL_MEASUREMENT_INFERENCE / EXPERIMENTAL_IDENTIFIABILITY / GDMN PHYSICAL-LAW BRIDGE  
 **建立：** 2026-11-04  
 **适用范围：** 本工作台所有A/B原典阅读、项目自译、论证重构、竞争解释、独立审读、原印页图核验、交付与断点续连。  
 **权威关系：** 本文件规定“每轮如何执行”；CHARTER规定研究原则和边界；PILOT-PLAN规定特定试验批次；TODO是唯一任务状态表；HANDOFF负责跨会话接续；ACCEPTANCE-LOG记录验收事实。发生冲突时，先保留原始记录，再由最新明确的版本/任务决策修订，不能静默覆盖历史结论。
@@ -639,3 +639,18 @@ Priestley将碱性/酸性气体先保留在水银槽中，在水槽会被吸收�
 **本轮隔离研究正文**：`research/issue73-nonblind-source-audit-20261105/books/kant-critique-of-pure-reason-1781-1787/02-research/kant-boyle-1673-glass-controls-lavoisier-1789-credit-rey-conservation-proof-20261110.md`。下一深轴优先取得Perpignan MS61 fols100–104与Lavoisier1774法文原刊目标页，或者读Boyle1673原印玻璃空白页面及Rey1630 Essay VI法文初印目标页；广轴展开1630守恒主张如何经过1884史学解释，避免把“谁先发现”沦为人物排名。第一阶段Issue #73独立盲审严禁预读本作者侧资料，PR #66仍Draft未合并，K127暂停，不创建/启用/触发/运行Actions/CI。
 
 状态：`FLOW_V1_14_BLANK_CONTROL_INTERACTION_LIMIT / MASS_LEDGER_IDENTIFIABILITY / PRINCIPLE_VS_MEASUREMENT_VS_THEORY / AUTHOR_NONBLIND_ONLY / NO_ACTIONS_CI`.
+
+## 29. v1.15｜发表状态、命题状态与数字档案的实际可读性（2026-11-10）
+
+继承v1.14空白对照的相互作用限制、v1.13来源竞争模型、v1.12原始/校正/发表数据分层。新规则来自Lavoisier1774年短篇/1777长篇的实际出版史、1774年底与Beccaria/Cigna先行成果的公开补注，及Perpignan市立馆2022年确认MS61数字化的官方记录；**不增加任何审批、查验表或需要签字的步骤**：
+
+1. **把文本所处的公开状态与其理论命题强度共同记录。** 实验时间→学会当场宣读→及时期刊短摘要→完整论文正式递交→迟刊学会官方卷→后世作者回顾；每一步可能只支持`POSSIBLE_MIXTURE`（空气可复合）或`SPECIFIC_GAS_IDENTIFIED`（某一气体被证明是组分）中不同的主张。1774年承认空气可能有多个部分，与1775年暂误把氧化汞逸出气理解为普通空气的较纯状态，不构成严格逻辑冲突；它们问的是**复合物的一般可能性**和**指定一次产气的身份**。不可把1774早期假说倒算成氧气完整发现，也不可把1775的中间错认倒算成1774没有相关前瞻。
+2. **纸面书目和数字化状态不是已阅手稿的证据。** Perpignan馆方2022官方介绍已确认MS61时期手稿和两本Lavoisier藏书数字化并在线可咨询；但未找到fols100–104图片深链时只可写`ARCHIVE_DIGITIZED_CONFIRMED / FOLIOS_NOT_OPENED`，绝不能写“已视觉核对实验日志”，也不能把Yoshida1994的原稿读数整理冒充我们自己抄录的天平原值。
+3. **有可复核先行权更正时优先看当事人的公开行为。** Lavoisier于1774-12-12写信给Rozier请求补注Beccaria/Cigna相关旧实验，Cornell Henry Guerlac旧印页166–167保留信件引文并追溯至1774 Rozier vol4 p452的实际刊发；这支持他当时在处理实验优先权，却不单独证明其整体理论必然来自Cigna。将`OBSERVATIONAL_PRIORITY`、`PUBLICATION/RECEPTION`和`EXPLANATORY_NOVELTY`分开，不替历史当事人杜撰不可见动机。
+4. **具体版别异文只有拿到两个原文目标片段才能宣布完成。** 本轮1774年空气混合的句子仍靠1890年史学文章经Berthelot转引英文版，且1774原初印法文页/1777递交长文/1774年度卷刊年1777或1778尚有差异。新材料到手才做真正逐句校勘，不要凭二手引语画假差异。
+
+新实质作者侧非盲报告在另一未合并分支`research/issue73-nonblind-source-audit-20261105`：`books/kant-critique-of-pure-reason-1781-1787/02-research/kant-lavoisier-1774-publication-gates-perpignan-ms61-digitization-priority-letters-20261110.md`（commit `2372408`）。下一深轴首选Perpinianum数字目录真实MS61图像ID与fols100–104、Rozier`Observations sur la physique`4(1774)p452附近原印及科学院1774卷pp351–367原印；广轴Beccaria/Cigna更早实验要连到机制差别和实际传播记录，不编“先驱排名”。
+
+**隔离**：Issue #73独立第一阶段盲审不得接触任何该作者侧研究和结论；PR #66保持Draft未合并，K127暂停，不触发、创建、启用或运行Actions/CI。
+
+状态：`FLOW_V1_15_PUBLICATION_STAGE_VS_CLAIM_STATUS / DIGITAL_ARCHIVE_DOES_NOT_EQUAL_PAGE_READ / CONTEMPORARY_PRIORITY_CORRECTION / DEEP_BROAD_CONTINUE / NONBLIND_QUARANTINE / NO_ACTIONS_CI`。
