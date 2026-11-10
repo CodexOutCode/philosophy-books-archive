@@ -213,3 +213,11 @@ C. D. Broad1947书评 p261（S111原刊扫描文本层）和 Anthony Gottlieb200
 已实读[Kant 1781 A版原德文数字转录](https://www.gutenberg.org/cache/epub/6342/pg6342-images.html)直观公理A716附近：**已有7+5=12**，数式虽综合却不是普遍几何公理；[Kant 1787 B版导论V B15–16](https://projekt-gutenberg.org/authors/immanuel-kant/books/immanuel-kant-kritik-der-reinen-vernunft-2-auflage/chapter/10/)更明确将“和的概念”与“逐次直观综合得12”区分，**手指辅助不等于经验归纳**。此处不再误写成B版首次加入该例子。
 
 新直接原典[Frege《算术基础》1884 §§5–6、87–91](https://www.gutenberg.org/files/48312/48312-h/48312-h.htm)：大数可证反论、莱布尼茨2+2=4暗用结合律、分析判断可以扩增知识、§90承认纯逻辑全链尚未完成；[Russell1919《数理哲学导论》](https://courses.umass.edu/klement/imp/imp.html) Ch XIII/XVII/XVIII仍有无穷、可约性及“何为逻辑真理”的基础问题。以此限定HWP1945“disproved Kant”强叙述，**同时保留严格逻辑化的重要成就**。所有网页为后世作者文本编辑/转录，未目视初印图页；本段只回链，不升格原R03十张卡。详[研究正文](R05-h-kant-frege-russell-arithmetic-epistemology.md)、[矩阵](../03-comparisons/R05H-KANT-FREGE-RUSSELL-FOUNDATIONS-MATRIX.md)。
+
+## R03 ↔ R05-I｜1897的罗素保留部分康德式空间先天条件（2026-11-10）
+
+这次直接读[Kant1781 A版论空间A23–25](https://www.gutenberg.org/cache/epub/6342/pg6342.html)与[Kant B1787空间先验阐明B41](https://korpora.org/kant/aa03/054.html)，确实有“空间是外部经验的可能条件”“几何先天地综合规定空间”的作者原文，而非仅抽象论欧氏几何。
+
+[ Russell1897《几何学基础论》 ](https://www.gutenberg.org/files/52091/52091-h/52091-h.htm) §52–59及§209直接读到：他**已经认可非欧几何逻辑可能性、欧氏平行公设等经验决定**，但仍捍卫射影几何、均匀性、自由移动等部分先天条件。因而[ Russell1925《相对论ABC》 ](https://www.gutenberg.org/files/67104/67104-h/67104-h.htm)及[1945 HWP康德章](https://erenow.org/common/a-history-of-western-philosophy/66.php)的观点不是从“欧氏几何必然”的简单一跳。另[Einstein1921《几何与经验》1922英译](https://mathshistory.st-andrews.ac.uk/Extras/Einstein_geometry/)讨论近似刚体/实践几何的实际测量桥。1945纯形式与经验几何二分是实质科学突破，但尚不能自动解决Kant空间经验可能性的一切先验问题；其平原/山谷想象比喻也应以1897“心理想象和知识论分开”标准独立评价。
+
+详细原典与限制见[新R05-I论文](R05-i-russell-1897-1925-1945-geometry-change.md)及[比较矩阵](../03-comparisons/R05I-GEOMETRY-CHANGE-KANT-EINSTEIN-MATRIX.md)。这只是**R03-C04/空间研究的新证据回链**，不重复新增或升级原R03十张provisional卡；康德原印页还未实体校勘。
