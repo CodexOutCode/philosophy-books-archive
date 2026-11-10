@@ -878,3 +878,12 @@ R06新R06M-C01/C02两张**不同**问题卡、旧R06L-C02及R06K-C02定向有内
 - **旧S466 SEP2026**哲学史学者对Russell1954的研究可与新作者文对校，但“1954书出版后很快反悔”的作者书信未获得，留为二手线索。
 
 本批增[R05M-C01–03和R07J-C01共4张provisional](../02-annotations/R05M-1954-ethics-authority-mill-comte-claims.json)，R05 **47→50**、R07 **29→30**、source_cards **471→472**、R03=10/R06=55不变。[研究正文](../02-annotations/R05-m-1954-original-ethics-mill-expertise-authority.md)｜[矩阵](../03-comparisons/R05M-ETHICS-AUTHORITY-TECHNOLOGY-TRIANGLE.md)｜[访问日志](../05-audit/R05M-ACCESS-SCOPE.md)。本轮不修改非Russell路径、不运行/触发CI、PR Draft未合并。
+
+## S473–S475｜R05-N × R07-K 法文孔德1852/英文密尔1859及1848互文（2026-11-10）
+
+- **S473 Comte《Catéchisme positiviste》1852法文原作者对话**：[UQAM 190页PDF](https://classiques.uqam.ca/classiques/Comte_auguste/catechisme_positiviste/catechisme_positiviste.pdf)据其编辑说明2002按1852原版重排。**真正阅读且截图成功P52、P117、P125、P131、P132、P149、P154（PDF零基索引，页眉数字均多1）**；P52/p53研究无益“repression”的课程纪律、P117/p118科学天才非必教士、P125/p126精神/世俗与统一教育、P131–132/p132–133社会逐出及可撤教士、P149/p150教士不命令/不逐私利与言论讨论法律自由＋受教育公众意见排斥、P154/p155非官方学校与公共考核。**不是1852历史初印照片**，对话`La Femme/Le Prêtre`与2002编辑脚注严格分开。不用单一`répression`就声称有具体刑法禁研。
+- **S474 Comte1848《Discours sur l'ensemble du positivisme》**：[Gutenberg J. H. Bridges英译1908再版](https://www.gutenberg.org/files/53799/53799-h/53799-h.htm)实际读`Liberty should be extended to Education`、公开讨论、公众意见的规范/民众认同/哲学解释机关3层；是1848作者思想在英译中真正可见，**不是1848法文初印一手原字词已阅**。Frederic Harrison1908导言不可当Comte本人说话；LOC1848法文影印链接403/超大，未完成原版截图。
+- **S475 Mill1859《On Liberty》第V章**：[Wikisource](https://en.wikisource.org/wiki/On_Liberty/Chapter_5)及[Gutenberg全文](https://www.gutenberg.org/cache/epub/34901/pg34901-images.html)真正读国家确保儿童教育、贫困公共补贴、可用公开考试但不应垄断教材/学校、保障教育多样性；[1859伦敦原版PDF](https://www.davidmhart.com/liberty/EnglishClassicalLiberals/MilJS/1859_OnLiberty/Mill_OnLiberty1859_1sted.pdf)可检文字层而web screenshot p191/p192返回502，未称首印图已核。
+- **复用而非虚增**旧S355 Mill1865两部分、旧S357 Comte1852《Système》PDF、旧S356 SEP2026、旧R02-L Russell1945章节和S472 Russell1954章节。Comte1852同一电子PDF多张截图只是一份书的数字见证，**不是7份原刊**。
+
+本轮新[R07K-C01–03＋R05N-C01四张provisional](../02-annotations/R05N-R07K-COMTE-MILL-EDUCATION-POLITICAL-WISDOM-CLAIMS.json)；R07 **30→33**、R05 **50→51**、全书source_cards **472→475**，R03=10/R06=55不变。见[全文](../02-annotations/R05-n-r07-k-comte-mill-education-public-opinion.md)、[比较矩阵](../03-comparisons/R07K-SPIRITUAL-POWER-PUBLIC-OPINION-EDUCATION-MATRIX.md)、[访问日志](../05-audit/R07K-SOURCE-SCOPE.md)。原PR保持Draft、不得启用/触发CI、不合并。
