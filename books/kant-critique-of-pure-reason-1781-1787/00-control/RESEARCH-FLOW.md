@@ -1,6 +1,6 @@
-# RESEARCH-FLOW｜《纯粹理性批判》原典研究执行流程 v1.15（v1.0核心规则兼容）
+# RESEARCH-FLOW｜《纯粹理性批判》原典研究执行流程 v1.16（v1.0核心规则兼容）
 
-**状态：** ACTIVE / OPERATIONAL SOP / v1.15 PUBLICATION_CLAIM_ARCHIVE_STATUS / v1.14 BLANK_INTERACTION_AND_ATTRIBUTION / v1.13 SOURCE_MODELS_DISCRIMINATING_MEASUREMENTS / v1.12 DATA_PROVENANCE_AND_EVIDENTIAL_DEPENDENCE / v1.11 PRIMARY_RECEPTION_AND_REPLICATION_ESTIMAND / v1.10 SPECIES_IDENTITY_AND_CAUSAL_INTERVENTIONS / v1.9 PUBLICATION_LAG_AND_MEASUREMENT / v1.8 NONLINEAR_DISCOVERY / v1.6 REVERSIBLE_INTERVENTION / HISTORICAL_MEASUREMENT_INFERENCE / EXPERIMENTAL_IDENTIFIABILITY / GDMN PHYSICAL-LAW BRIDGE  
+**状态：** ACTIVE / OPERATIONAL SOP / v1.16 NEGATIVE_DRAFT_EVIDENCE / v1.15 PUBLICATION_CLAIM_ARCHIVE_STATUS / v1.14 BLANK_INTERACTION_AND_ATTRIBUTION / v1.13 SOURCE_MODELS_DISCRIMINATING_MEASUREMENTS / v1.12 DATA_PROVENANCE_AND_EVIDENTIAL_DEPENDENCE / v1.11 PRIMARY_RECEPTION_AND_REPLICATION_ESTIMAND / v1.10 SPECIES_IDENTITY_AND_CAUSAL_INTERVENTIONS / v1.9 PUBLICATION_LAG_AND_MEASUREMENT / v1.8 NONLINEAR_DISCOVERY / v1.6 REVERSIBLE_INTERVENTION / HISTORICAL_MEASUREMENT_INFERENCE / EXPERIMENTAL_IDENTIFIABILITY / GDMN PHYSICAL-LAW BRIDGE  
 **建立：** 2026-11-04  
 **适用范围：** 本工作台所有A/B原典阅读、项目自译、论证重构、竞争解释、独立审读、原印页图核验、交付与断点续连。  
 **权威关系：** 本文件规定“每轮如何执行”；CHARTER规定研究原则和边界；PILOT-PLAN规定特定试验批次；TODO是唯一任务状态表；HANDOFF负责跨会话接续；ACCEPTANCE-LOG记录验收事实。发生冲突时，先保留原始记录，再由最新明确的版本/任务决策修订，不能静默覆盖历史结论。
@@ -654,3 +654,25 @@ Priestley将碱性/酸性气体先保留在水银槽中，在水槽会被吸收�
 **隔离**：Issue #73独立第一阶段盲审不得接触任何该作者侧研究和结论；PR #66保持Draft未合并，K127暂停，不触发、创建、启用或运行Actions/CI。
 
 状态：`FLOW_V1_15_PUBLICATION_STAGE_VS_CLAIM_STATUS / DIGITAL_ARCHIVE_DOES_NOT_EQUAL_PAGE_READ / CONTEMPORARY_PRIORITY_CORRECTION / DEEP_BROAD_CONTINUE / NONBLIND_QUARANTINE / NO_ACTIONS_CI`。
+
+## 30. v1.16｜被删的反例与从私人草稿到公众主张的证据门（2026-11-10）
+
+继续v1.15“实验/宣读/及时首刊/迟刊与命题状态分离”、v1.14交互空白、v1.12原始读数/处理/发表/推断。基于Frederic Lawrence Holmes对**1773年巴黎科学院Lavoisier实验记录第I/II卷及论文草稿**的具体学术释读，本轮只加一种真的方法：**要研究作者怎样改变确信程度，不能只看最后留下的句子，还要追踪删掉的反例和稿件究竟有没有公开。**
+
+**处理结构**：
+- `EXPERIMENT`：观察到什么、同一时段的异质指标是否相容？例如1773-03-29铅实验水位显示气体或减少，单独取出的铅却失重约半grain；挥发附壁、冷却及油层的气体吸收/释放尚未独立校正。水位不是固相质量的替代测量；
+- `DRAFT_REVISION`：作者对该失败如何在原稿里承认、改写、删去？Holmes追踪复活节预备稿中关于“例外”的句子从明确承认、改称“差异”直到删除，以及铅丹放气倍数由200/400附近收束成“至少300”的修辞改变，尚需巴黎手稿原图核；
+- `PUBLIC_RELEASE`：稿件**拟在科学院宣读**，不等于它**确实已宣读**，更不等于已经按原稿文本印发。必须独立验证会录和及时期刊；不要把1773预备稿误算为1775著名复活节论文或1774年锡煅烧正式刊行稿；
+- `COUNTEREXAMPLE_SCOPE`：炭单独产生气体否定“还原中全部逸出气体只能来自金属灰”这项排他断言，却不否定金属灰也参与反应；固体出现失重可以由蒸发挥发/壁面附着解释，故不是对所有空气固定机制的无条件反证。
+
+**不同档案集合严禁合并**：Holmes直接研究的法国科学院巴黎实验簿卷I/II及论文草稿，与Perpignan市立馆`MS61 (ancien 59)`1773-09至1774-03实验簿（Yoshida1994研究其fols100–104）不是同一个馆藏地点或同一原稿。我们本轮读的是**Holmes现代专业研究里的原始手稿转录/释读**，没有得到巴黎稿纸页图，更未打开佩皮尼昂MS61目标叶；状态`HISTORIAN_ARCHIVAL_TRANSCRIPTION_READ`不等于`ORIGINAL_MANUSCRIPT_VISUALLY_VERIFIED`。
+
+**版别年表更新**：ENCCRE科学院相关书目年表将《科学院回忆录》`1774`年度卷的**实际刊行列为1778年**，优于过去未经核实的1777/1778并列；仍可留待原卷题页最终确认。这不影响1774 Rozier及时短报与1777长论文递交是不同公开事件的事实。
+
+新实质报告存于另一隔离未合并分支`research/issue73-nonblind-source-audit-20261105`：
+`books/kant-critique-of-pure-reason-1781-1787/02-research/kant-lavoisier-1773-draft-revisions-negative-experiments-and-1778-publication-gates-20261110.md`。
+**下一深轴**应优先取得巴黎科学院Holmes所引草稿/实验簿编号、Perrin1986相关历史原文编辑，核实“例外”改删及1773会议真实宣读状态；持续尝试PerpiniaNum中MS61 fols100–104真正目标影像，勿拿巴黎稿代替。**下一广轴**把1773炭粉单独产气和水面油层误差对照Black1756固定空气身份及Priestley1775水/水银试验，不再重复前人排名。
+
+**隔离/工程**：这份新作者侧结论不能让Issue #73第一阶段独立盲审者预读，PR #66保持Draft未合并，不启动K127，不创建/运行/触发/启用Actions/CI。
+
+状态：`FLOW_V1_16_PRIVATE_EXPERIMENT_DRAFT_REVISION_PUBLIC_CLAIM / NEGATIVE_EVIDENCE_SCOPE / PARIS_NOT_PERPIGNAN_ARCHIVES / 1774_YEARBOOK_PRINT_1778_BIBLIOGRAPHY / NO_ACTIONS_CI`。
