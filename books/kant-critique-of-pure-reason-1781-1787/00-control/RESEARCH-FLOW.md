@@ -1,4 +1,4 @@
-# RESEARCH-FLOW｜《纯粹理性批判》原典研究执行流程 v1.20（v1.0核心规则兼容）
+# RESEARCH-FLOW｜《纯粹理性批判》原典研究执行流程 v1.21（v1.0核心规则兼容）
 
 **状态：** ACTIVE / OPERATIONAL SOP / v1.18 PROPOSED_VS_EXECUTED_NAME_VS_THEORY / v1.17 SEALED_PRIORITY_AND_EDITED_REPRINT / v1.16 NEGATIVE_DRAFT_EVIDENCE / v1.15 PUBLICATION_CLAIM_ARCHIVE_STATUS / v1.14 BLANK_INTERACTION_AND_ATTRIBUTION / v1.13 SOURCE_MODELS_DISCRIMINATING_MEASUREMENTS / v1.12 DATA_PROVENANCE_AND_EVIDENTIAL_DEPENDENCE / v1.11 PRIMARY_RECEPTION_AND_REPLICATION_ESTIMAND / v1.10 SPECIES_IDENTITY_AND_CAUSAL_INTERVENTIONS / v1.9 PUBLICATION_LAG_AND_MEASUREMENT / v1.8 NONLINEAR_DISCOVERY / v1.6 REVERSIBLE_INTERVENTION / HISTORICAL_MEASUREMENT_INFERENCE / EXPERIMENTAL_IDENTIFIABILITY / GDMN PHYSICAL-LAW BRIDGE  
 **建立：** 2026-11-04  
@@ -755,3 +755,19 @@ Lafont2016专业研究公开摘要（PMID29485777）明确将如今BIU Santé所
 重要新纠偏：Gobet序言称Chérubin是Rey理论的`confirmation`属于**编者的历史评价**，不意味着Chérubin的开瓶后吸湿模型与Rey的空气增重来源、Lavoisier的密闭期间氧结合机制相同。`EDITORIAL_CLASSIFICATION`≠`SAME_CHEMICAL_MECHANISM`。可调查的1688 Chérubin第二版是1679初版的**另一版次见证**，不得直接代替1679原印。
 
 **非盲研究原文唯一位置**：隔离分支 `research/issue73-nonblind-source-audit-20261105` / `books/kant-critique-of-pure-reason-1781-1787/02-research/kant-gobet-1777-editorial-preface-rouelle-cherubin-bayen-rey-copy-provenance-20261111.md`，commit `7f86f5f`。PR #66本分支只同步FLOW、HANDOFF和ACCEPTANCE，不合并非盲正文；Issue #73第一阶段不许预读作者侧分析。下一深轴只取1777 Gobet**印页215**及1679 Chérubin **p343+** 的具体可视图片做时态/动词比对；下一传播轴读Lafont2016 **194—202**与现存实物辨认指标。若图无法取得如实BLOCKED，不以查到馆藏重复计数。K127仍暂停，PR #66 Draft未合并，无Actions/CI。
+
+## 35. v1.21｜原版独立存世见证、历史影响与对人指控的证据层（2026-11-11）
+
+本轮新实证交付非盲研究 `books/kant-critique-of-pure-reason-1781-1787/02-research/kant-rey-1630-smithsonian-facsimile-guyton-1778-daumas-1953-priority-myths-20261111.md`（研究隔离分支commit `e2453d6`）。Smithsonian Libraries官方数字图书馆明确收录**1630 Bazas Guillaume Millanges**印本，实物著录**143,[1]页**，不是1777 Gobet重印/1951 McKie影印/1896 Grimaux重排；但原扫描阅读器当前拒绝访问，**1630正文末页未视觉核**。这使此前“1630全本只有142页”的未定义计量变得可疑，却**不等于证明Bayen残本末叶的印张结构**。出处：https://library.si.edu/digital-library/book/essaysdeieanreyd00reyj；馆藏DOI：https://doi.org/10.5479/sil.165180.39088012533261 。前轮1777 Gobet正文e-rara结构PDF可读部分旧文及大量编辑注释，但web screenshot接口因PDF大于服务限制而未能视觉核，不能升级为1777全书印页校勘。
+
+**只新增四项实用的历史证据区分，不增加虚假验收项目：**
+1. `FIRST_PRINT_IDENTIFIER / ORIGINAL_COPY_PHYSICAL_PAGINATION / PAGE_IMAGE_VISUALLY_OPENED`：只查到1630官藏本和143,[1]页的书目，不等于读到第143页和末张；若要解决Bayen缺143–144页，需1630 Smithsonian原页、Lafont2016现存工作本和1951 McKie影印对校。
+2. `EARLY_CORRECT_CLAIM / EXPERIMENTAL_PROOF / GENERALIZED_THEORY / REAL_HISTORICAL_INFLUENCE`：Guyton de Morveau1778同时代针对Rey/Lavoisier的区分，经Beretta1993第20–22页英译读到，原始《Élémens de chymie》卷三p177数字馆藏已定位但未见原页。书曾在1643/1662/1742/1766被引及某书目中出现，不等于它实质促成后世化学革命。
+3. `COMPETING_HISTORIOGRAPHICAL_JUDGMENT`：Daumas1953评McKie1951书评可读印页77，认为后人给Rey地位过高；这是竞争评价，不能冒充独立科学实验报告；印页78–79仍待读。
+4. `ANONYMOUS_NOTE / PROVEN_HARMFUL_ACTION`：1821 J. G. Children关于稀有重印的怀疑、Lafont2014摘要报告某旧书无署名铅笔注记声称Lavoisier销毁书，这些远不足以证明购买毁书或蓄意剽窃；没有购书证、销毁日志、同期目击或可靠署名通信，结论一律`UNSUBSTANTIATED`。史学归属批评可以继续，但禁止把负面传闻当学术裁决。
+
+**新增纠偏**：1908 Nature简短书评把Bayen找到Rey旧书的场景写作王室图书馆；Bayen1775自述（见Lafont2016 p193）明确借自de Villiers私人藏书、去王室馆只是补抄缺页。应按书籍具体身份而非后世简史重建来源。
+
+**下一高收益完整工作包**：优先拿1630 Smithsonian原印页141–末张＋1951 McKie原版影印，核143/[1]与Bayen缺143–144页；并争取1778 Guyton卷三p177法文原图、Lafont2016 p194–202实物鉴定、Daumas1953 p78–79。Chérubin1679初印p343+和1777 Gobet摘录p215依旧没有视觉验收，不能假装解决。
+
+**隔离**：非盲正文只在 `research/issue73-nonblind-source-audit-20261105`，PR #66仅同步FLOW v1.21、HANDOFF/验收；Issue #73独立首轮不可提前读本文，K127不启动，不合并Draft PR，不创建、启用、触发、运行GitHub Actions/CI。
