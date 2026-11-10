@@ -737,3 +737,6 @@ Priestley将碱性/酸性气体先保留在水银槽中，在水槽会被吸收�
 **下一深轴**：先取1777 Gobet Chérubin段实际印页和1679原书p343+，查是否真有执行数据；未得图像则明示BLOCKED。**下一广轴**：1810/1811初刊与1894删节对照、John Davy1812与Gay-Lussac1814接受过程。避免机械地再写前人排名或以新名字触发新哲学证明编号。
 
 独立Issue #73第一阶段不得预读本非盲文件；K127依旧暂停，PR #66继续Open/Draft未合并，禁止创建/启用/运行/触发GitHub Actions/CI。
+
+
+**v1.19补充（同轮广轴独立验证）：** Andrew Lacey现代学术作者稿连续实读John Davy–Murray 1811–13争论：不能将支持者称“the controversy is closed”当成反对者已认同，必须分别记`DATA_REPORTED`、`DEMONSTRATED_BEFORE_WITNESSES`、`RIVAL_ACCEPTANCE`与`LATER_CONSENSUS`。Murray的“盐酸气体含结合水”替代模型提示，若实验未独立排除水/氧杂质，理论竞争仍有解释自由度；John Davy1812公开重演、1813发表并不倒灌成Humphry1810已完成。来源作者稿：https://eprints.lancs.ac.uk/id/eprint/133844/1/New_Light_on_John_Davy_final_revised.pdf （未亲见John私人手稿或Murray1811初刊页）。
