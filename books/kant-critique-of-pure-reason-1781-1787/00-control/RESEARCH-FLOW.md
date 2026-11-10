@@ -1,4 +1,4 @@
-# RESEARCH-FLOW｜《纯粹理性批判》原典研究执行流程 v1.19（v1.0核心规则兼容）
+# RESEARCH-FLOW｜《纯粹理性批判》原典研究执行流程 v1.20（v1.0核心规则兼容）
 
 **状态：** ACTIVE / OPERATIONAL SOP / v1.18 PROPOSED_VS_EXECUTED_NAME_VS_THEORY / v1.17 SEALED_PRIORITY_AND_EDITED_REPRINT / v1.16 NEGATIVE_DRAFT_EVIDENCE / v1.15 PUBLICATION_CLAIM_ARCHIVE_STATUS / v1.14 BLANK_INTERACTION_AND_ATTRIBUTION / v1.13 SOURCE_MODELS_DISCRIMINATING_MEASUREMENTS / v1.12 DATA_PROVENANCE_AND_EVIDENTIAL_DEPENDENCE / v1.11 PRIMARY_RECEPTION_AND_REPLICATION_ESTIMAND / v1.10 SPECIES_IDENTITY_AND_CAUSAL_INTERVENTIONS / v1.9 PUBLICATION_LAG_AND_MEASUREMENT / v1.8 NONLINEAR_DISCOVERY / v1.6 REVERSIBLE_INTERVENTION / HISTORICAL_MEASUREMENT_INFERENCE / EXPERIMENTAL_IDENTIFIABILITY / GDMN PHYSICAL-LAW BRIDGE  
 **建立：** 2026-11-04  
@@ -740,3 +740,18 @@ Priestley将碱性/酸性气体先保留在水银槽中，在水槽会被吸收�
 
 
 **v1.19补充（同轮广轴独立验证）：** Andrew Lacey现代学术作者稿连续实读John Davy–Murray 1811–13争论：不能将支持者称“the controversy is closed”当成反对者已认同，必须分别记`DATA_REPORTED`、`DEMONSTRATED_BEFORE_WITNESSES`、`RIVAL_ACCEPTANCE`与`LATER_CONSENSUS`。Murray的“盐酸气体含结合水”替代模型提示，若实验未独立排除水/氧杂质，理论竞争仍有解释自由度；John Davy1812公开重演、1813发表并不倒灌成Humphry1810已完成。来源作者稿：https://eprints.lancs.ac.uk/id/eprint/133844/1/New_Light_on_John_Davy_final_revised.pdf （未亲见John私人手稿或Murray1811初刊页）。
+## 34. v1.20｜历史编辑当事人的版本线索与存世实物识别（2026-11-11）
+
+接续v1.19“历史重印原作者文字≠初刊完整页”及v1.18“拟议实验≠实际完成”。本轮**新取得的实证不是重复定位馆藏**：瑞士中央馆藏1777 Gobet编辑《Essays》的《Avertissement》PDF数字OCR直接读到**印页xi—xii**。编辑本人明确记述**de Villiers提供了本次排印所用Rey旧册**，而**Rouelle le Cadet（Hilaire-Marin Rouelle）向其指出Chérubin文章**。ZB Zürich NP 1683，https://www.e-rara.ch/download/pdf/12260590.pdf；截图请求被端点拒绝，故归`1777_EDITORS_PREFACE_OCR_READ / PRINT_PAGE_NOT_VISUALLY_CHECKED`，不是原印图亲核。
+
+Lafont2016专业研究公开摘要（PMID29485777）明确将如今BIU Santé所藏一本Rey1630实物鉴定为**Bayen1775借读、Gobet1777排印的同一册**；其经Persée可见印页193直接引Bayen原信述de Villiers借册缺p143–144、向Capperonnier借王室馆本补抄。但**我们尚未读Lafont印页194—202，也未亲核实物签名/笔迹**，只记`EXPERT_IDENTIFICATION_REPORTED`，不得改记独立馆藏实物审定。来源 https://pubmed.ncbi.nlm.nih.gov/29485777/、https://www.persee.fr/doc/pharm_0035-2349_2016_num_103_390_23127 。
+
+**以后同类工作直接应用四个研究许可证，不新增机械关卡**：
+1. `EDITOR_FIRST_PERSON_TESTIMONY`：1777当事人记述底本、协作者、编选缘由，仅支持编辑活动及来源，不支持其评价的科学真理性。
+2. `COLLABORATOR_DOCUMENT_FINDING`：某人**指出一篇旧论文**（Rouelle）也是历史贡献，但不能自动归为原著作者、实测执行者或理论影响者。
+3. `COPY_IDENTIFICATION_2016`：专业书籍实物鉴定可显著改变传播史证据，但须区别`ABSTRACT_ASSERTS`、`IDENTIFICATION_ARGUMENT_READ`和`MATERIAL_COPY_VISUALLY_COLLATED`；同一条历史链也可有多种版本材料。
+4. `PROPOSAL_CONDITIONAL_VERBS`：Metzger1923明确承认经Gobet1777摘录间接转引Chérubin1679（注55/58），所称整瓶重称及开瓶重称是条件/反事实句，不能把文本建议当作其完成实验数字。
+
+重要新纠偏：Gobet序言称Chérubin是Rey理论的`confirmation`属于**编者的历史评价**，不意味着Chérubin的开瓶后吸湿模型与Rey的空气增重来源、Lavoisier的密闭期间氧结合机制相同。`EDITORIAL_CLASSIFICATION`≠`SAME_CHEMICAL_MECHANISM`。可调查的1688 Chérubin第二版是1679初版的**另一版次见证**，不得直接代替1679原印。
+
+**非盲研究原文唯一位置**：隔离分支 `research/issue73-nonblind-source-audit-20261105` / `books/kant-critique-of-pure-reason-1781-1787/02-research/kant-gobet-1777-editorial-preface-rouelle-cherubin-bayen-rey-copy-provenance-20261111.md`，commit `7f86f5f`。PR #66本分支只同步FLOW、HANDOFF和ACCEPTANCE，不合并非盲正文；Issue #73第一阶段不许预读作者侧分析。下一深轴只取1777 Gobet**印页215**及1679 Chérubin **p343+** 的具体可视图片做时态/动词比对；下一传播轴读Lafont2016 **194—202**与现存实物辨认指标。若图无法取得如实BLOCKED，不以查到馆藏重复计数。K127仍暂停，PR #66 Draft未合并，无Actions/CI。
