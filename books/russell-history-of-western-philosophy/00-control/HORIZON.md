@@ -215,3 +215,17 @@
 **F21轻量扩展**：事实是否发生、公共论断证据有无保障、受影响者是否能反馈真实情境、历史影响有没有信件与机构桥。无新原典则切换，不让研究堆成流程审核。正文见[研究](../02-annotations/R05-o-r07-l-dewey-russell-inquiry-democracy-barnes.md)。
 
 下一轮R05-P应实读Russell1940《An Inquiry into Meaning and Truth》对Dewey pp401–408，与Dewey1941原文逐项碰撞；同年McMaster Barnes原始课堂页仍需合法取得而不是用1940求职信代替。R05=53、R07=35、sources=480，全部provisional，Draft/禁CI不变。
+
+## R05-P × R07-M｜从罗素真理批评到可被公众检验的社会事实（2026-11-10）
+
+**优先保存的真新信息**：Russell1940《An Inquiry into Meaning and Truth》UK Allen&Unwin352页、US Norton445页（S481官方/学界书志），Dewey1941真一手论文S479引用的`p362/p401/p408`不能指UK352页；研究**尚未**直接读Russell1940 XXIII全文，下一次必须精准找**美版p362/401/408**及英版XXIII。不能将Dewey的转引、Russell1945历史章节和1940原书等同。对对手更好的解释是分清`真实过去事实`、`怎样获得此断言的理由`、`何种操作在解决问题`的不同目标，而非机械判断“Russell无知/Dewey反事实”。
+
+**第二个真正独立原作者开题**：Lippmann1922 [*Public Opinion* 公版Gutenberg](https://www.gutenberg.org/cache/epub/6456/pg6456-images.html) S482真读I/XXIV/XXV–XXVI/XXVIII。通过世界与脑中映像错位、新闻事实与更广真相不同、信源可信度及组织化社会研究、公务统计制度信息交换/预判决策的原始论述，使R07从“专家是否有知识”打开到“我们通过怎样的机构使不可见社会问题获得可靠共同证据”。XXVIII原著引用Plato舵手难题，是Russell1945柏拉图批评的**独立同题**，不得称真实影响链已证。
+
+**反方也实质补进来**：Lippmann主张专业人员供信息而非简单掌权，同时警告资料机构可能官僚化；其模式有**研究框架/统计指标掌握权**的难题。Dewey1927被影响者知道哪里痛的原著可以反问：统计漏掉的人的经验如何真正进入公共证据/决策？单纯向学者公开数据是否就足够？
+
+**接受史避免二元戏剧**：Schudson2008 [IJOC原刊PDF](https://ijoc.org/index.php/ijoc/article/download/343/229/1549) S483真读选段且成功截图p0/p5，指出James Carey1980s–90s对Lippmann–Dewey的“反民主精英vs民主教育”对立概括存在严重时序/立场压缩。保留两人真实思想差异，并将**Dewey1922/1925原评未全文读**作为下一实证任务。此学术解释不作全学界定论。
+
+**F22轻量透镜**：事件真实性、证据如何形成与分享、受影响者纠错、谁合法决策四层，既可回到Russell书内Plato/Dewey，也可扩到社会学/媒体研究真实公共事实案例；不补审计流水线。
+
+下轮R05-Q真读Norton美国页/UK相应章；R07-N直读Dewey1922/1925原书评或真实政策证据，切勿连续刷“媒体有偏见”。R05=54 R07=38，sources=483，全部provisional、Draft禁CI。
