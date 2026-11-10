@@ -1681,3 +1681,11 @@ G5扩展系统动量/能量守恒到唯一全局时标=尚缺独立时间切片�
 **与本主线的正面修正**：旧研究经1777 Gobet/1923 Metzger所知Chérubin p343关于整瓶封闭称重仍是`PROPOSED_CONTROL`，本轮没有他自己执行的原始数字；现在知道**他在别的领域确有运作仪器及认为“可用才算发明”的自述**，但切忌从同一作者性格倒推已完成锡氧化实验。原著1679 p343/p400–412及1777 Gobet p215**仍未亲自目视原版图**，无法说解决了其时态/读数核心门槛。
 
 **新FLOW v1.22**严格区别同作者跨领域论证、实作装置、理论独特性、宫廷社会认可以及争议中的评价标准；不机械制造新的审查表。下一研究优先1679同书的化学p343与望远镜p400–407对校及1777摘录p215；原印不通，则Guyton1778卷三p177、Lafont2016后页和Smithsonian1630末页依旧高价值。Issue #73无人指派的独立审稿不因本研究而通过，K127暂停，PR #66 Draft不合并，无Actions/CI。
+
+## 2026-11-11｜Morhof1683玻璃孔隙反证与Boyle1673直接限缩，Guyton1778卷号冲突
+
+**隔离非盲正文实际提交**：`books/kant-critique-of-pure-reason-1781-1787/02-research/kant-morhof-1683-direct-cherubin-glass-porosity-countermodel-guyton-1778-volume-audit-20261111.md`，分支`research/issue73-nonblind-source-audit-20261105`；初稿`c7fd6ff`、加入Boyle1673本人作者原文后最终commit`09806a9bd6b8bdec11c983028ebd02707ac96c24`。不属于Issue#73独立意见，不合并进PR#66研究正文。
+
+**本轮历史原始印页直接视觉突破**：e-rara Zürich Morhof1683单章历史原印图实际目视印页41/42/43及47/48/49，拉丁文直接点名`P. Cherubinus ... de l'imperméabilité du Verre`，明确挑战“玻璃可弯/气泵和托里拆利管不漏气→绝对无孔”的推理。Morhof自身p47`Ipsemet ... vidi`所报告为玻璃受强烈试剂腐蚀/损伤，**不是完好玻璃透过实验**；p48—49转引Boyle反对“汞/空气/化学液体都轻易透过”的推论。Boyle1673 *A Discovery of the Perviousness of Glass* 历史作者原文经数字转录实际读到p68—71，自行明确仅声称某些被其视为火焰有重微粒的特定条件可透，并自述银器实验未成，**本轮Boyle1673原版原印图仍未取得**。对实验方法真正新增`POROSITY / SPECIES_PERMEABILITY / DETECTABLE_LEAK / CORROSION`四种不等的许可，原印图与转录分级。
+
+**书目一致性新纠偏**：Guyton1778《Élémens》Beretta1993注68`vol.3 p177`，Wellcome正式三卷本；Tyburce2010脚注6竟`Tome IV p177`。这是待原1778具体原印页辨认的卷号冲突，而不是已经证明引用造假；不得把任何一版的二手英译抬为直接法文目视。PR#66仍Open/Draft、不合并，Issue#73首轮审稿人未因此指派或通过，K127暂停，禁创建/启用/触发/运行Actions/CI。
