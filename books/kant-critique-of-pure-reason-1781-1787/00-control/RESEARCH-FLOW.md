@@ -1,4 +1,4 @@
-# RESEARCH-FLOW｜《纯粹理性批判》原典研究执行流程 v1.23（v1.0核心规则兼容）
+# RESEARCH-FLOW｜《纯粹理性批判》原典研究执行流程 v1.24（v1.0核心规则兼容）
 
 **状态：** ACTIVE / OPERATIONAL SOP / v1.18 PROPOSED_VS_EXECUTED_NAME_VS_THEORY / v1.17 SEALED_PRIORITY_AND_EDITED_REPRINT / v1.16 NEGATIVE_DRAFT_EVIDENCE / v1.15 PUBLICATION_CLAIM_ARCHIVE_STATUS / v1.14 BLANK_INTERACTION_AND_ATTRIBUTION / v1.13 SOURCE_MODELS_DISCRIMINATING_MEASUREMENTS / v1.12 DATA_PROVENANCE_AND_EVIDENTIAL_DEPENDENCE / v1.11 PRIMARY_RECEPTION_AND_REPLICATION_ESTIMAND / v1.10 SPECIES_IDENTITY_AND_CAUSAL_INTERVENTIONS / v1.9 PUBLICATION_LAG_AND_MEASUREMENT / v1.8 NONLINEAR_DISCOVERY / v1.6 REVERSIBLE_INTERVENTION / HISTORICAL_MEASUREMENT_INFERENCE / EXPERIMENTAL_IDENTIFIABILITY / GDMN PHYSICAL-LAW BRIDGE  
 **建立：** 2026-11-04  
@@ -803,3 +803,17 @@ Lafont2016专业研究公开摘要（PMID29485777）明确将如今BIU Santé所
 **另见书目交叉纠错**：Beretta1993英文专业书印p21注68明确`Guyton 1778 vol.3 p177`；Wellcome官方馆藏列1777–1778为三卷；Tyburce2010法文文章脚注6却列`Tome IV p177`，卷号存在矛盾。不能编造原印页图来消除：`GUYTON_1778_P177_DIRECT_IMAGE_NOT_YET_READ`，下轮优先第三卷图，再判断另条引用是否误排或指另一版。Guyton1778能给Lavoisier归功，也不自动证明他当时已接受后者无燃素理论。
 
 **下一深轴**：Chérubin1679 p343—350、Gobet1777 p215及Boyle1673 p68—70原印图真正对读，尤其动作时态、全瓶前后质量表、温度/材质及具体粒子。横轴Guyton1778第三卷p177、Lafont2016 p194—202、Rey1630 Smithsonian末张仍开放。只在有**新原文**时才追加，不把书目登记当成果；K127暂停、PR#66 Draft未合并、Issue #73首轮不得提前接触作者材料、不创建/启用/触发或运行Actions/CI。
+
+## 38. v1.24｜实验封闭性应按计量对象分型；“理论中立命名”≠“物理模型未承诺”（2026-11-11）
+
+**本轮具有实质连续作者原文，而不只是新文献书目**：Lavoisier1789《Traité élémentaire》法文一手作者文本的可靠历史数字转录，直接精读卷I p5—7、卷II p387—402：https://www.gutenberg.org/files/52489/52489-h/52489-h.htm 。这**不是1789 Cuchet原印页图目视**；相关现代/历史图像并未完成印字校勘。研究主稿已存隔离非盲分支`research/issue73-nonblind-source-audit-20261105`的`books/kant-critique-of-pure-reason-1781-1787/02-research/kant-lavoisier-1789-caloric-operational-closure-calorimeter-guyton-theory-credit-20261111.md`（commit`0f5f1ce`）；仅在PR #66同步SOP、验收、HANDOFF，不合并作者研究正文。
+
+**四个新增活用判别（不制造重复审批）**：
+1. `TERM_FUNCTIONAL_REFERENCE / MODEL_ONTOLOGY`分开：1789 p5—6称`calorique`可表示抽象排斥原因，未必是实体物质；p6—7又以能穿透一切容器的微细物质建模。**可容错的名称不等于后续物理学说不承诺某种机制**，也不应粗暴称这就是形式逻辑自相矛盾。
+2. `MASS_SYSTEM_BOUNDARY / HEAT_EXCHANGE_BOUNDARY / MELT_WATER_COLLECTION_BOUNDARY`分开：Lavoisier–Laplace冰量热器pp390—394外层冰拦环境热、中层冰为试样热效应代理，两层融水**必须分开排放**；原书印页393—394明确指令用外层充水做**隔层漏水测试**，否则测值不能归因于目标试样。**绝对无孔的形而上学主张**不是达到目标计量精度的必要条件。
+3. `OPEN_BUT_ACCOUNTED_GAS_FLOW / CLOSED_MATERIAL_BALANCE`分开：燃烧和呼吸专门用另一台量热器设置进排气通道，并使入气及出气的热效应计入适当冰层；**气体开放并不自动使热量实验失败，但这一开放式实验不能当封闭全物料称重**。
+4. `ERROR_NOTICED / CONTROL_INTRODUCED / ACCURACY_INDEPENDENTLY_VERIFIED`分开：1789 p395—396述外气流入造成额外融冰，在环境不高于冰点3—4度时声称比热精度`1/40`；此为**作者有条件的声称**非我们实测验收。pp400—402虽有具体数值，也承认部分液体结果表未齐，数字精度和全领域推广不同。
+
+**Guyton归功问题新证据**：Scheler1985 Persée**印页122实际读到**专业史学引1774-01-19 Lavoisier寄Guyton《Opuscules》、1777-03-25 Guyton回寄《Élémens》的**通信集定位**，不是本代理亲读两封原始手稿。1787-03-04 Lavoisier致Meusnier的信（由Beretta1993/2017学术研究引）说Guyton与他正共同改革命名，但当时尚未完全接受新理论；故`CREDIT_GIVEN ≠ THEORY_ADOPTED`，`COLLABORATION ≠ CONVERSION`。Guyton1778 III p177法文原图及`III vs IV`现代脚注冲突继续OPEN。
+
+**下一真正高收益任务**：1780 Laplace/Lavoisier原始量热器研究对1789转述的逐段版本核；Guyton1778卷III p177原印图、Chérubin1679 p343/1777 Gobet p215和Boyle1673 p68—70视觉校勘继续保留。**禁止把新研究写成K127启动、Issue#73独审结果或PR#66可合并授权。** 禁止Actions/CI。
