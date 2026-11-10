@@ -373,3 +373,11 @@ S433 ESTC R2930独立书目证1690标题和1689 Aug23印刷许可，与旧R01早
 [FLOW](00-control/FLOW.md)升级F14为“定义—形式证明—公理资格—知识论目标”的**可选**诊断，避免一个逻辑重写就宣布原历史哲学家所有问题已解决，也避免因原系统尚有公理缺口就抹去逻辑成果。[HORIZON](00-control/HORIZON.md)下一选**康德几何/空间与Russell1897/相对论**、**Russell事件本体论**或**科学和终极价值**中一条真原作者文本；有新Frege/PM原书再回数字问题，别无限刷同义卡。
 
 原Draft PR#41未合并、禁Actions/CI；旧原印/校勘/独审未完成。
+
+## R05-I × R03｜从1897几何先天论到相对论，纠正“罗素一夜改宗”的叙述（2026-11-10）
+
+本轮真正读了Kant A1781空间论（旧S445新范围）、B1787 B41 AA III德国学术版（S449），以及Russell1897《几何学基础论》（S450）**先已容许非欧几何自洽与欧氏公设经验性，却仍支持射影/自由移动的部分先天条件**；独立Einstein1921《几何与经验》1922英译（S451）说明纯公理系统必须由近似刚体、物理定律等经验桥联系实际；Russell1925《相对论ABC》（S452）强调真实物理空间测量和坐标规约，1945《HWP》Kant章（S453）明确以纯形式先天非综合/物理经验综合二分挑战Kant。这是重要科学哲学突破，**但不能直接宣布康德关于空间经验可能性的全部问题都已经证伪**。Russell1897强调认识论与心理想象应分开；1945阿尔卑斯山谷论无限空间是弱一点的修辞例，**但不是他全部几何批评**。S454 SEP Russell记1898哲学转向、S455 SEP Kant空间读本为现代解释，不能当本人历史原稿。真实历史版本和哲学演进仍有未解证据缺口。
+
+[完整原著研究](02-annotations/R05-i-russell-1897-1925-1945-geometry-change.md)｜[比较矩阵](03-comparisons/R05I-GEOMETRY-CHANGE-KANT-EINSTEIN-MATRIX.md)｜[四卡JSON](02-annotations/R05I-geometry-kant-einstein-russell-claims.json)｜[原典范围](05-audit/R05I-SOURCE-SCOPE.md)。
+
+本轮R05 **33→37 provisional/0verified**，R03**10**及R06**55**不动，总来源**448→455**。[FLOW F15](00-control/FLOW.md)提出思想观点“连续/改变/中介/晚期回顾”弹性流程，不新增重复审批；[HORIZON](00-control/HORIZON.md)优先R05-J Russell1914/1921/1927事件与物质本体论或R07科学与价值，避免再刷几何同义题。原PR#41 Draft未合并，禁Actions/CI；初印页与独立学术终审仍缺。
