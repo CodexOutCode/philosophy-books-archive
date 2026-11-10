@@ -4345,7 +4345,7 @@
       "type": "Stanford_Encyclopedia_Philosophy_Russells_Moral_Philosophy_revised_2026_05_03_modern_scholar_full_HTML_selected_sections",
       "url": "https://plato.stanford.edu/entries/russell-moral/",
       "access": "MODERN_SCHOLARLY_2026_REVISED_ENTRY_SELECTED_SECTIONS_DIRECT_HTML",
-      "read_scope": "2026-11-10 R05-K read entry overview and selected parts §§8.2 and 8.4–8.5 on Russell optatives, disappearing disagreement, and logical validity/embedded Geach problem; entry metadata confirms 2026-05-03 substantive revision and describes 1922 error theory and 1954 temporary reversion, neither Russell original item directly read this batch.",
+      "read_scope": "2026-11-10 R05-K read entry overview and selected parts §§8.2 and 8.4–8.5 on Russell optatives, disappearing disagreement, and logical validity/embedded Geach problem; entry metadata confirms 2026-05-03 substantive revision and describes 1922 error theory and 1954 temporary reversion, neither Russell original item directly read this batch.; 2026-11-10 R05-L additional direct reading of expert 2026 HTML §§9.4,10,11 on Russell's 1922 error theory, disjunctive predicate and disappearing disagreement objections, and 1954 approval-based quasi-naturalism / Hume-inspired 1954 summary. These are direct readings of SEP scholar's argument, NOT direct Russell 1954 book text.",
       "supports": "An actual informed specialist counterargument that later Russell's optative emotivism can answer some dispute objections yet faces complex conditional inference difficulties; historians find multiple ethical position changes.",
       "does_not_support": "Independent full editorial adjudication of Russell; firsthand Russell1922 manuscript or 1954 book; philosophical consensus that Russell's metaethics is entirely false."
     },
@@ -4357,6 +4357,37 @@
       "read_scope": "2026-11-10 R05-K directly checked English translation AA4:422 and AA4:429 fake/lying promise to repay and not merely borrowing. Also preface AA4:388 distinguishes empirical from purely rational moral philosophy. Not original 1785 or 1786 German facsimile or critical apparatus.",
       "supports": "Concrete author-grounded argument that Kant loan example hinges on knowingly deceptive promise and consent, allowing scholarly factual correction of Russell's broad paraphrase without settling all normative issues.",
       "does_not_support": "Kant's entire categorical imperative demonstrably valid or Russell1945 first edition page directly examined."
+    },
+    {
+      "id": "S468",
+      "type": "Bertrand_Russell_1922_Is_There_An_Absolute_Good_author_short_manuscript_edited_first_published_Russell_journal_1986_87_text_only",
+      "url": "https://mulpress.mcmaster.ca/russelljournal/article/download/1679/1705/1995",
+      "additional_urls": [
+        "https://philpapers.org/rec/RUSITA-7",
+        "https://doi.org/10.15173/russell.v6i2.1679"
+      ],
+      "access": "DIRECT_COMPLETE_RUSSELL_AUTHOR_PAPER_PRINTED_PAGES_148_149_FROM_PDF_TEXT_EXTRACTION_SCREENSHOTS_ATTEMPTED_0_1_2_AND_BLOCKED_NOT_ORIGINAL_1922_MANUSCRIPT",
+      "read_scope": "2026-11-10 R05-L actual author text of Bertrand Russell's ca.1922 Is There an Absolute Good? fully read PDF web extracted lines173–243, printed pp148–149, with separate actual read Alan Ryan critical editorial introduction pp144–148 and explicit not-1922-first-print temporal separation. Author explicitly introduces incomplete symbols/descriptive phrases, argues ethical judgments aim at objectivity but fail, defines 'good' in use from approved A/B/C and disapproved X/Y/Z, emotions only genesis not sentence meaning, primary occurrence is false, then five reasons including psychology, motivation, disagreement, Occam's razor. Web screenshot attempts at PDF page indices0,1,2 all Not Authorized; no visual printed-page verification. Ryan says early 1922 and meeting March4 probable not proven, SEP2026 suggests March14; printed issue labels Winter1986–87 and bibliographic year1986 against SEP '1988'.",
+      "supports": "Direct original-author full short ethical error-theory argument and exact logical form; editor's narrative separately attributed. A clear independent phase distinct from Russell1910 objective value and Russell1935 optative ethics; primary/reprinted distinction grounded.",
+      "does_not_support": "Original 1922 holograph manuscript visually read; publication definitely in 1988 vs issue Winter1986–87 resolved; exact meeting date; editor Alan Ryan's historical reconstruction actually Russell himself authored; proof ethical properties nonexistent."
+    },
+    {
+      "id": "S469",
+      "type": "George_Santayana_1913_Winds_of_Doctrine_IV_iv_Hypostatic_Ethics_original_author_English_Gutenberg_modern_electronic_transcription",
+      "url": "https://www.gutenberg.org/cache/epub/17771/pg17771-images.html",
+      "access": "DIRECT_COMPLETE_AUTHOR_SECTION_ORIGINAL_1913_WORK_MODERN_GUTENBERG_DIGITAL_TEXT_NOT_1913_FIRST_PRINT_PAGE_PHOTOGRAPH",
+      "read_scope": "2026-11-10 R05-L actual direct original-author work ch IV iv Hypostatic Ethics, Gutenberg lines702–760, printed pp138–154, including Santayana's actual pointed but partly favorable discussion of Russell1910 means, concrete plural ends, early anti-Kant argument, critique of intrinsic absolute good as hypostasis, left/right/up/down perspective relation, claims interests in natural constitution may differ from momentary desires. Russell1910 lines embedded in Santayana are quotations by a critic, not Russell first print verified.",
+      "supports": "Real contemporary philosophical opponent and conceptual contrast objective intrinsic good vs relational/natural interest without reducing ethics to momentary preference, along with means/ends distinction; context for later Russell reported partly affected by Santayana.",
+      "does_not_support": "Santayana's 1913 criticism is the complete or single decisive cause of Russell's 1922 formal semantic innovation; original 1913 printed sheet image seen; Russell1910 borrowed quotation checked against original impression."
+    },
+    {
+      "id": "S470",
+      "type": "Routledge_Bertrand_Russell_Human_Society_in_Ethics_and_Politics_original_1954_book_modern_reprint_official_chapter_table_of_contents_only",
+      "url": "https://www.routledge.com/Human-Society-in-Ethics-and-Politics-1st-Edition/Russell/p/book/9780203864791",
+      "access": "OFFICIAL_PUBLISHER_2009_DIGITAL_REPRINT_METADATA_AND_CHAPTER_LIST_SEARCH_RESULT_ONLY_NOT_1954_AUTHOR_BODY",
+      "read_scope": "2026-11-10 R05-L publisher current listing confirms original 1954 publication and named ethics chapters Good and Bad, Ethical Controversy, Is There Ethical Knowledge?, Authority in Ethics, plus Scientific Technique and the Future. Direct publisher page open returned HTTP403; metadata visible in web search only. Interpreting definitions/approval and ideal-spectator objections relies on separately read S466 2026 SEP original scholar prose §11, NOT Russell book first-hand.",
+      "supports": "Proper chapter targeting and edition metadata for future legally accessed 1954 original reading, plus grounded proposed R07 cross-branch to institutional education and science.",
+      "does_not_support": "Actual Russell1954 text directly read; claim 1954 author exactly worded SEP paraphrases; his supposed immediate recantation original correspondence read, or full scholarly review of 1954 book completed."
     }
   ]
 }
