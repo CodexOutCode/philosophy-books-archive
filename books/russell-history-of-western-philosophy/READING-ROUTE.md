@@ -61,3 +61,9 @@
 ## R05-H／R03｜7＋5＝12与逻辑主义，原作者真正怎么论证（2026-11-10）
 
 [完整R05-H研究](02-annotations/R05-h-kant-frege-russell-arithmetic-epistemology.md)对读Kant A1781/B1787原德文的同一数式不同语境、Frege1884§6隐含结合律与§90自认未完成严格证明、Russell1919本人承认的无穷/可约性公理和tautology问题，以及他1945通史末章的强得胜概括。[横向矩阵](03-comparisons/R05H-KANT-FREGE-RUSSELL-FOUNDATIONS-MATRIX.md)清楚分出定义变化、完整推导、基础公理和知识论问题。新[FLOW F14](00-control/FLOW.md)是灵活研究方法，非新审批；已回链R03/R05原资料，不重复增加R03卡。
+
+## R05-I / R03｜罗素1897—1945年空间哲学的连续与断裂（2026-11-10）
+
+[新研究论文](02-annotations/R05-i-russell-1897-1925-1945-geometry-change.md)：对读Russell1897 *Foundations of Geometry*（已容许非欧几何/实际欧氏公设经验性，又保留部分先天性）、1925 *ABC of Relativity*（测量、坐标规约）、1945《西方哲学史》Kant章（纯公理/物理几何二分），再与Kant A1781/B1787空间原德文及Einstein1921讲演1922英译对照。[四时点矩阵](03-comparisons/R05I-GEOMETRY-CHANGE-KANT-EINSTEIN-MATRIX.md)说明真正转变的是哪项先天条件，而非1925才第一次发现非欧几何。
+
+[FLOW F15](00-control/FLOW.md)建立可选的作者思想变迁研究方法：保留的观点、改变的观点、可证的历史中介、后来史学自我呈现。不追加新审批。R05本轮+4 provisional、R03与R06不增卡；后续主动转R05事件本体论/科学与价值，不无限刷几何同义题。
