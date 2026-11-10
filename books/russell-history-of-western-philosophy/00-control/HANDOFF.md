@@ -1,19 +1,25 @@
-# 罗素《西方哲学史》｜R05-L × R07-I断点（2026-11-10）
+# 罗素《西方哲学史》｜R05-M × R07-J断点：1954原著、密尔1865与专家权威（2026-11-10）
 
-[原私有Draft PR #41](https://github.com/Urizums/edit-Philosophy-book-adaptation/pull/41)，分支`research/russell-r00-r03-migration`。本批仅罗素分书文件。**严禁创建/运行/触发/启用GitHub Actions或CI；不Ready、不合并、不force push。**
+[同一个私有Draft PR #41](https://github.com/Urizums/edit-Philosophy-book-adaptation/pull/41)，分支`research/russell-r00-r03-migration`。**本轮仅罗素分书；不Ready、不合并、不force push、不创建、运行、触发或启用任何Actions/CI。**
 
-## 真实进展（更换了原典与论题，不重复R05-K）
-1. **新S468**：真正直接读Russell约1922《Is There an Absolute Good?》全篇，McMaster *Russell* 期刊**印页148–149可提取文字**；前置Alan Ryan1986–87编辑导论144–148**分清是编者而非作者**。原文用1905“不完备符号/摹状词”分析善，把价值句保留为声称客观事实却断为假，**不同于1935愿望表达论**。PDF截图尝试页0/1/2全403，未目视印页；1922手稿未取得。刊期“1986–87”/书目“1986”/SEP“1988”与可能3月4日/14日会议说有冲突，先分记不可硬判。
-2. **新S469**：真正读Santayana1913 *Winds of Doctrine* IV.iv “Hypostatic Ethics”原作者现代转录全核心：对Russell1910先正面赞成“行动为多样目的之手段”，再以左/右/上/下关系性挑战其绝对善；价值根基为自然结构性兴趣而非纯瞬时个人喜恶。Ryan引Russell后来自称Santayana有“部分”影响，**直接影响哪个技术步骤未证**。
-3. **新S471**：真正读Hume1751 *Enquiry Concerning Principles of Morals* §I和Appendix I（Hume Texts Online M1.3–1.7及MApp1.2–1.10）：理性查明复杂社会后果、同情/人类情感给予最终价值回应。是对“情感伦理=理性完全无效”的独立原著反证，可与R07公共教育/制度相连。
-4. **1954仍没得到完整作者正文**：新增S470出版社目录仅确定章节/版本路径，旧S466 SEP2026 §11学者原文直接重读但只算**二手对Russell1954**；作者的“赞同何者/谁的赞同/如何定义正当”和“出版后短期反悔”尚需全书和作者书信检验。别假装1954已读。
-5. **形式反论**：1922“被赞同对象共有、被反对对象没有的性质”若不限制属性族，可由人工析取性质实现；若限制，则需**补充分辨什么才是伦理属性的原则**。作者前面限定good的`primary occurrence`，后称`all ethical propositions false`，真值量词需查“肯定性主断言/否定”的作用域；不将可能的技术性争点写成罗素不懂否定。
+## 重大新读：上轮1954仅目录的阻塞被有限解除
+- **新S472**：实际获得Russell1954 *Human Society in Ethics and Politics* **1992 Routledge纸本再版的第三方网页展示文字**（非1954首印实页！）。本批直接读作者Preface pp7–11、I.IV pp51–59、I.VIII pp100–109、I.IX pp110–118、I.X pp119–128、II.VI pp208–211关键段。1992 John G. Slater导论与1954 Russell Preface清楚分开；网站用户上传，版本/转载许可不独立保证，**不可复制整书进repo**。版次由Routledge1992官方目录与Wellcome1954伦敦馆藏书目辅助确认；原印字词仍blocked。
+- **R05-C01**：同强度的欲望满足等权、十二巧克力分配、`compossible`共同可满足欲望，是Russell1954真正写出的独立伦理方案；它鼓励和平/合作，但**跨个人满足强度可比较、加总以及平等权重的价值理由仍需证明**，不能伪称“实验测出了普遍正义”。
+- **R05-C02**：第IX章p115–118对赞同/后果/正当/应当规定相互关联的定义，第X章p123–125明确“应当”意义不能因发话人不同而变化，扩展到全人类/有感受者；这建立**标准中立性**的目标，**不是**谁有真知识或谁合法统治的直接证明。
+- **R05-C03**：科学技术与未来（II.VI）将核科学和平利用与战争破坏相对照；技术改善手段不必改善社会目标，不能用作者对后果条件的分析反称其“科学决定终极善”。
 
-## 本轮交付
-[主研究](../02-annotations/R05-l-1922-error-theory-santayana-1954-bridge.md)｜[3卡JSON](../02-annotations/R05L-error-theory-santayana-1954-claims.json)｜[1910–1954+Hume比较矩阵](../03-comparisons/R05L-1910-1913-1922-1935-1954-ETHICS-TIMELINE-MATRIX.md)｜[访问日志](../05-audit/R05L-SOURCE-SCOPE.md)。
-R05 **44→47**张全部provisional/0verified；R03=10、R06=55、R07=29保持旧状态；source_cards **467→471**（S468–S471）。FLOW **F18** 增加“语义/本体/动机/历史传播”跨域越界检查，非新表单或审批。
+## R07-J新面：原始Mill1865不是全盘反专家
+- **旧S355新增本批实读范围**：Mill *Auguste Comte and Positivism* Part I Gutenberg L389–410严肃承认专家学识之重要、Comte促进广博教育的贡献；反对将统一教育、具体个人义务与研究价值判断交给一个有组织的“精神权力”。Part II约L680–700承认Comte计划存在形式言论自由与精神/世俗分离，却警告会从教育和声望上事实压制异议。其是**Mill评论Comte的作者原著**，不能冒充本批已重读Comte法文原书；不将精神权力说成正规军警/行政统治。
+- **原创跨作者判断**：判断标准不因发话人身份改变（Russell），不同于谁可靠掌握事实，更不同于谁被公共授权制订教育与制度（Mill）。这三个层次既相关又不能相互替换。是F19一次可选的方法增量，不新加审批链。
 
-## 下一轮R05-M × R07-J
-- **最高收益**：合法取得Russell1954 *Human Society in Ethics and Politics* 第一部第四、八、九、十章原作者全文或可核实页图；逐段检查SEP§11对同意、正确、准则和“若被接受便可成科学式真假”究竟引用是否忠实，别再只读同一摘要。找1954后Russell本人声明而非学者“几周后反悔”说法。
-- 若1954仍不能合法读，转读**Russell1905《On Denoting》原作明确的primary/secondary occurrence及空指称否定范围**，对照1922稿纸/Collected Papers 9正文；再从Hume176?（已完成§I/AppI）伸到Mill1865与Comte的科学伦理教育制度，用**新原典**反驳“科研专长就应控制终极价值”的政治跳跃。
-- 阻塞：1945/1946Russell初印、Santayana1913首印、1922稿纸与已获PDF原刊目视图、1954完整作者原著与亲笔改口信、独立学者终审。**不因机器检查合格把3新卡升级为verified**。
+## 交付
+[完整研究](../02-annotations/R05-m-1954-original-ethics-mill-expertise-authority.md)｜[R05三卡+R07一卡JSON](../02-annotations/R05M-1954-ethics-authority-mill-comte-claims.json)｜[1954×1865比较矩阵](../03-comparisons/R05M-ETHICS-AUTHORITY-TECHNOLOGY-TRIANGLE.md)｜[来源访问边界](../05-audit/R05M-ACCESS-SCOPE.md)。
+
+R05 **47→50**候选provisional/0verified；R07 **29→30**候选provisional/0verified，R03=10/R06=55不变；全书source_cards **471→472**（S472新增，旧S355定向重读，不重复造一条Mill来源）。改用F19三层：**准则无偏／认识可靠／制度授权**。
+
+## 下一轮触发（不继续机械重复1954第IV章）
+1. R05-N：**真正获得**Russell1954伦敦版实页/出版社授权数字正文对照本轮转排，或他的1954后本人回复/修正；在此之前不能确认先前SEP称“出版后很快放弃”是作者自述。可另转1945通史Plato统治知识问题的原句与1954普遍原则作内容对照。
+2. R07-K：直接读Comte法文1852–54权威/教育相应段来独立检验Mill1865第I/II部强判断；若访问受限，用Mill《论自由》1859的教育/同质化担忧原著与Russell1954 p123–125论证新的公共议题，不能只堆第二种转译书目。
+3. 长线新枝：偏好适应、欲望强度的跨人测量、集合选择中的公平和自由，优先有形式上真正新反例再建卡，别把后世新理论署名Russell本人。
+
+**仍未完成**：1954英国首印、1992转载授权/排印版本字差、1954后作者反悔信、Comte法文此处初印、Russell1945/46首印、独立同行终审。所有新增卡是`provisional`。
