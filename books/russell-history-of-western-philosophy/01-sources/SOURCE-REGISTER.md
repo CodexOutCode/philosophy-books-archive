@@ -828,3 +828,14 @@ R06新R06M-C01/C02两张**不同**问题卡、旧R06L-C02及R06K-C02定向有内
 - **S448 Russell1919作者原作全文真正读**：[《Introduction to Mathematical Philosophy》Klement校订网页](https://courses.umass.edu/klement/imp/imp.html) Ch XIII pp131–142无穷公理在真实世界的存在资格、Ch XVII pp187–193可约性公理可疑、Ch XVIII pp194–205逻辑/数学同源但逻辑常量条件**必要非充分**且tautology未完全定义。网页2010校正、底本1920**第二印**，不能当1919首印。
 - **旧S439 Russell1945通史**末章直接复读：`disproved Kant`、`merely verbal`为强修辞，需按“数学形式构造确有突破”与“公理资格及康德知识论是否全部已回答”双向评价；Russell1945/46原印未核，原R03已有康德相关卡不重复计数。
 - 新**R05H-C01–C04四条不同研究问题卡**：康德A/B同例不同场景、Frege技术缺口/证明状态、Frege信息丰富的分析vsRussell“仅言词”、Russell1919自省基础公理vs1945历史宣告；**R05 29→33 provisional/0verified，R03保持10，R06保持55，来源444→448**。[论文](../02-annotations/R05-h-kant-frege-russell-arithmetic-epistemology.md)｜[矩阵](../03-comparisons/R05H-KANT-FREGE-RUSSELL-FOUNDATIONS-MATRIX.md)｜[阅读边界](../05-audit/R05H-SOURCE-SCOPE.md)。原PR Draft不合并/禁CI。
+
+## R05-I（2026-11-10）｜1897的部分先天论、1921实践几何、1925测量与1945康德批评
+
+- **旧S445 Kant A1781空间段新范围**：[《KrV》A23–25“论空间”德文](https://www.gutenberg.org/cache/epub/6342/pg6342.html)实读表象空间先于外部经验、纯直观与几何可能性；同一旧来源新章节，**不重复注册**。
+- **S449 Kant B1787原德文**：[AA III p54，B41《空间的先验阐明》](https://korpora.org/kant/aa03/054.html)直接读§3 lines03–32，关于几何先天综合/纯直观/三维；学术文字转排非1787印页。
+- **S450 Russell1897《An Essay on the Foundations of Geometry》原作者英文**：[Gutenberg完整文本](https://www.gutenberg.org/files/52091/52091-h/52091-h.htm)实读前言、Ch I §§47–50、Ch II §§52–59、Ch III-B §§176–178、末§209。1897已懂非欧体系与欧氏特殊公设的经验性，**同时仍主张部分射影/空间外在性/自由移动为先天**；网页现代键录非初印视觉校勘。
+- **S451 Einstein1921《Geometry and Experience》**：[St Andrews1922英文翻译完整文本](https://mathshistory.st-andrews.ac.uk/Extras/Einstein_geometry/)实读纯形式/实践几何、近似刚体/物理杆尺、Poincaré规约方案；**未看德国1921作者原语**，亦无证据证明此文直接影响Russell1925每个步骤。
+- **S452 Russell1925《ABC of Relativity》**：[Gutenberg作者英文](https://www.gutenberg.org/files/67104/67104-h/67104-h.htm)Ch VII、XII实读非欧几何、测地线、实验测量、坐标规约、张量方法/光信号尺度；现代电子全文非原1925印本图。
+- **S453 Russell1945《HWP》康德章**：[Book III PtII Ch XX](https://erenow.org/common/a-history-of-western-philosophy/66.php) lines129–168实际读纯/实践几何明确二分、Königsberg/阿尔卑斯地貌例、知觉空间/物理原因结构映射。与旧S24同一作者同书，不是独立初印见证；**仍缺1945/46原页**。
+- **S454/S455现代背景**：[SEP Russell](https://plato.stanford.edu/entries/russell/)提1898离开唯心/Kant式方法；[SEP Kant空间时间](https://plato.stanford.edu/entries/kant-spacetime/)提不同本体/表象/认识论问题与B版论证。皆现代学术解释而非历史作者原文。
+- 四条新R05I-C01..04分属1897早期部分先天性、实践/公理几何测量与约定、1945批康德边界及作者早晚方法/因果结构。R05 **33→37 provisional/0verified**；R03保持10、R06保持55；总来源 **448→455**。[正文](../02-annotations/R05-i-russell-1897-1925-1945-geometry-change.md)｜[矩阵](../03-comparisons/R05I-GEOMETRY-CHANGE-KANT-EINSTEIN-MATRIX.md)｜[原典访问边界](../05-audit/R05I-SOURCE-SCOPE.md)。PR#41 Draft/禁ActionsCI。
