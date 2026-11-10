@@ -2,7 +2,7 @@
 
 日期：2026-11-10；接R05-M/R07-J。**本轮真正新原典**：Auguste Comte 1852《Catéchisme positiviste》作者法文对话体的2002数字排印（PDF正文直接读，**目视截图核页P52、P117、P125、P131、P132、P149、P154**；P是PDF索引，页面上印的页号比索引大1）；Comte1848《Discours sur l'ensemble du positivisme》由J. H. Bridges英译、后1908再版的正文；John Stuart Mill1859《On Liberty》第V章与1865《Auguste Comte and Positivism》原著英文。Russell1945《A History of Western Philosophy》B1 Part II XIII/XIV重新作原作者书内比较，Russell1954《Human Society》I.X只援用已知S472的旧读范围，不虚构当年对Comte/Plato曾有直接相互引文。
 
-本轮是**原文层争点实质推进**，不是“找书目→再审计”循环。全数暂定`provisional`；无1952原印（应该是**1852**）／1945原印实体校勘及独立学术终审。原PR#41继续Draft，不Ready、不合并、不运行/创建/启用/触发GitHub Actions/CI。
+本轮是**原文层争点实质推进**，不是“找书目→再审计”循环。全数暂定`provisional`；尚未完成1852年孔德原印／1945年罗素原印的实体校勘及独立学术终审。原PR#41继续Draft，不Ready、不合并、不运行/创建/启用/触发GitHub Actions/CI。
 
 ## 1. 最强的Comte：不是用警察直接统治的科学独裁论
 
