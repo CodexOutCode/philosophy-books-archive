@@ -1718,3 +1718,15 @@ G5扩展系统动量/能量守恒到唯一全局时标=尚缺独立时间切片�
 
 **工程状态：** PR #66保持Open/Draft、未合并；Issue #73保持Open、无受指派审稿人；无Actions/CI。下一接手Agent应优先验证盲审是否已真正开展，而不是继续编号式作者侧研究。
 
+
+
+## 2026-11-11｜化学史作者侧续接（不改变K126收束/Issue #73盲审）
+
+本轮非盲研究主稿：`research/issue73-nonblind-source-audit-20261105` 中
+`books/kant-critique-of-pure-reason-1781-1787/02-research/kant-davy-1810-1811-chlorine-water-source-1777-gobet-and-distributed-credit-20261111.md`（commit `18b64d4`）；本PR #66仅增RESEARCH-FLOW v1.19、ACCEPTANCE-LOG和此**链接接力**，不纳入专题研究正文，不让Issue #73首轮盲审提前看到作者侧分析。
+
+**已证新事实**：Davy1810/1811作者文字在1894历史选编重印本的印页27/37/40/60实图目视；其源头反证指向氧可能来自水/金属氧化物而不是氯气；电/汞、钾的定量氢气数据和弟弟John Davy锡/锌补充实验明确区分归功；1811根据绿色建议chlorine且主动容许未来元素假说被修订。1894重印有删节，**未取得1810/1811皇家学会原印全文的视觉核**。
+
+**原印深轴仍开放**：1777 Gobet经e-rara馆藏Zentralbibliothek Zürich NP1683确认数字化，DOI https://doi.org/10.3931/e-rara-41988 ，但Chérubin摘录目标内页未目视；1679 Chérubin *Effets…* p343+未目视；仅能保留`PROPOSED_EXPERIMENT, EXECUTED_NOT_FOUND`。下次应尝试逐页取得原印再裁决，不无收益地仅重复定位馆藏。**横向广轴**：Davy1810/1811初刊与1894选编异文及编辑删节、John Davy1812独立实验和1814法国化学家接受度。
+
+**工程纪律**：Issue #73第一阶段独立审查边界不变，K127暂停；PR #66 Draft未合并，禁止Actions/CI。
