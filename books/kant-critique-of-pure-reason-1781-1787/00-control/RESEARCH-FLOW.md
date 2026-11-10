@@ -1,6 +1,6 @@
-# RESEARCH-FLOW｜《纯粹理性批判》原典研究执行流程 v1.12（v1.0核心规则兼容）
+# RESEARCH-FLOW｜《纯粹理性批判》原典研究执行流程 v1.13（v1.0核心规则兼容）
 
-**状态：** ACTIVE / OPERATIONAL SOP / v1.12 DATA_PROVENANCE_AND_EVIDENTIAL_DEPENDENCE / v1.11 PRIMARY_RECEPTION_AND_REPLICATION_ESTIMAND / v1.10 SPECIES_IDENTITY_AND_CAUSAL_INTERVENTIONS / v1.9 PUBLICATION_LAG_AND_MEASUREMENT / v1.8 NONLINEAR_DISCOVERY / v1.6 REVERSIBLE_INTERVENTION / HISTORICAL_MEASUREMENT_INFERENCE / EXPERIMENTAL_IDENTIFIABILITY / GDMN PHYSICAL-LAW BRIDGE  
+**状态：** ACTIVE / OPERATIONAL SOP / v1.13 SOURCE_MODELS_DISCRIMINATING_MEASUREMENTS / v1.12 DATA_PROVENANCE_AND_EVIDENTIAL_DEPENDENCE / v1.11 PRIMARY_RECEPTION_AND_REPLICATION_ESTIMAND / v1.10 SPECIES_IDENTITY_AND_CAUSAL_INTERVENTIONS / v1.9 PUBLICATION_LAG_AND_MEASUREMENT / v1.8 NONLINEAR_DISCOVERY / v1.6 REVERSIBLE_INTERVENTION / HISTORICAL_MEASUREMENT_INFERENCE / EXPERIMENTAL_IDENTIFIABILITY / GDMN PHYSICAL-LAW BRIDGE  
 **建立：** 2026-11-04  
 **适用范围：** 本工作台所有A/B原典阅读、项目自译、论证重构、竞争解释、独立审读、原印页图核验、交付与断点续连。  
 **权威关系：** 本文件规定“每轮如何执行”；CHARTER规定研究原则和边界；PILOT-PLAN规定特定试验批次；TODO是唯一任务状态表；HANDOFF负责跨会话接续；ACCEPTANCE-LOG记录验收事实。发生冲突时，先保留原始记录，再由最新明确的版本/任务决策修订，不能静默覆盖历史结论。
@@ -605,3 +605,24 @@ Priestley将碱性/酸性气体先保留在水银槽中，在水槽会被吸收�
 下一**深轴**：找MS61 fols.100–104目标页影印，或科学院1774卷法文pp351–367原印+1774 Rozier摘要，区分实际读数/修正/文本发表；下一**广轴**：实读Boyle1673封瓶和玻璃可透实验、Jean Rey1630“空气增重”论证，避免重复“氧气发现年表”。
 
 研究正文不提供给Issue #73独立第一阶段审读者，PR #66继续Draft未合并，K127暂停，不创建、运行、触发或启用GitHub Actions/CI。状态：`FLOW_V1_12_RAW_CORRECTED_PUBLISHED_INFERRED / REPORTED_PRECISION_NOT_INSTRUMENT_PRECISION / EVIDENTIAL_DEPENDENCE_NOT_AUTOMATIC_CIRCULARITY / DEEP_BROAD_ACTIVE / NONBLIND_ONLY / NO_ACTIONS_CI`。
+
+## 27. v1.13｜同一观测的来源模型与独立判别测量（2026-11-10）
+
+在 v1.12“原始读数→处理值→发表值→结论”、v1.11“真实历史争论”、v1.10“理论身份修改”之后，本轮通过Jean Rey1630、Robert Boyle1673、Lavoisier1774**不同源物料假说**补充一项可迁移的论证技艺，不新增审批或模板：
+
+**面对相同实验数据，先问能有几种不同的物质来源；然后只补一条真正区分它们的独立测量。** 例如金属灰`Δm_solid>0`本身不足以判定额外物质从哪里来：
+- `H_AIR`：密封时原有气体进入金属；预测封闭总质量约不变、内部气体相应减重；
+- `H_FLAME`：有质量火微粒透壁进入且无别的补偿，预测封闭装置总质量净增；
+- `H_GLASS`：玻璃壁材料进入金属，预测固体增重而玻璃等质量失重、封闭总质量仍可能不变。
+
+所以即使一个容器密封前后`ΔM_closed≈0`，也只是反对**正净外来质量输入的强版本**，并未仅凭一条总质量排除内部`玻璃→金属`转移，更没有指定现代O₂的分子身份。若还需要独立排除玻璃来源，就必须测玻璃质量/成分或设计相应空白对照；若要区分空气组分，还需制备与气体性质实验。
+
+**对历史前人保留真实实验才干**：Rey1630不仅提出“增重来自空气”，其原文Essays XVII–XXV已逐项讨论烟灰、器壁、木炭挥发物、潮湿空气，且自己在铁厂热铁块上煅烧锡（Essay XXII），Essay XXV另**引用**Hamerus Poppius聚光镜锑实验（不得写成Rey亲做）；Boyle1673主篇Exp.IV/V已**密封**煅烧锡，Exp.V还记录开瓶时空气涌入，附篇pp60–62提“玻璃本身微粒”竞争假说并作不足以决定的空白玻璃试验。Lavoisier1774创新在**全系称重、开瓶补气、固相增重三类独立量并列**，不是首次想到密封或首次称金属灰。
+
+**证据边界**：本轮直接读的是Rey1630的**1895历史英语译本选择段**及Boyle1673**原文数字排版转录**，另据Smithsonian定位Rey1630法语初印馆藏、Wellcome确认Boyle1673原著书目。**未目视1630法文目标内页/1673英文原印全部页图**；Perpignan Lavoisier MS61 fols100–104尚无本轮可读影像。某些二手馆藏将Rey初版误写1680，必须对照初版1630书目和英译序言，而不是把元数据当真历史。
+
+**下一深轴**：找到Rey1630初印法文目标页，Boyle1673主篇Exp.IV/V及附篇玻璃控制的初印页，再试Perpignan MS61原手稿，优先把“玻璃/原气体/透壁火粒子”三个解释的**实际测量字段缺口**整理成一段原典论证，不做同义审计。下一广轴可阅读Boyle后附录对金属灰可还原性的论证，或从Rey火/重量概念连到早期机械论，而非继续罗列发现人名。
+
+**隔离**：正文只在 `research/issue73-nonblind-source-audit-20261105/books/kant-critique-of-pure-reason-1781-1787/02-research/kant-rey-1630-boyle-1673-lavoisier-1774-competing-mass-source-models-20261110.md`，不得交Issue #73第一阶段独立盲审；PR #66仍Draft未合并，K127暂停，未创建/启用/触发/运行任何Actions/CI。
+
+状态：`FLOW_V1_13_OBSERVATIONALLY_EQUIVALENT_SOURCE_MODELS / INDEPENDENT_DISCRIMINATING_MEASUREMENTS / HISTORICAL_EXPERIMENTAL_CREDIT_RETAINED / MANUSCRIPT_NOT_VISUAL / AUTHOR_NONBLIND_ONLY / NO_ACTIONS_CI`.
