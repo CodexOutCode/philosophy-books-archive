@@ -1,6 +1,6 @@
-# RESEARCH-FLOW｜《纯粹理性批判》原典研究执行流程 v1.13（v1.0核心规则兼容）
+# RESEARCH-FLOW｜《纯粹理性批判》原典研究执行流程 v1.14（v1.0核心规则兼容）
 
-**状态：** ACTIVE / OPERATIONAL SOP / v1.13 SOURCE_MODELS_DISCRIMINATING_MEASUREMENTS / v1.12 DATA_PROVENANCE_AND_EVIDENTIAL_DEPENDENCE / v1.11 PRIMARY_RECEPTION_AND_REPLICATION_ESTIMAND / v1.10 SPECIES_IDENTITY_AND_CAUSAL_INTERVENTIONS / v1.9 PUBLICATION_LAG_AND_MEASUREMENT / v1.8 NONLINEAR_DISCOVERY / v1.6 REVERSIBLE_INTERVENTION / HISTORICAL_MEASUREMENT_INFERENCE / EXPERIMENTAL_IDENTIFIABILITY / GDMN PHYSICAL-LAW BRIDGE  
+**状态：** ACTIVE / OPERATIONAL SOP / v1.14 BLANK_INTERACTION_AND_ATTRIBUTION / v1.13 SOURCE_MODELS_DISCRIMINATING_MEASUREMENTS / v1.12 DATA_PROVENANCE_AND_EVIDENTIAL_DEPENDENCE / v1.11 PRIMARY_RECEPTION_AND_REPLICATION_ESTIMAND / v1.10 SPECIES_IDENTITY_AND_CAUSAL_INTERVENTIONS / v1.9 PUBLICATION_LAG_AND_MEASUREMENT / v1.8 NONLINEAR_DISCOVERY / v1.6 REVERSIBLE_INTERVENTION / HISTORICAL_MEASUREMENT_INFERENCE / EXPERIMENTAL_IDENTIFIABILITY / GDMN PHYSICAL-LAW BRIDGE  
 **建立：** 2026-11-04  
 **适用范围：** 本工作台所有A/B原典阅读、项目自译、论证重构、竞争解释、独立审读、原印页图核验、交付与断点续连。  
 **权威关系：** 本文件规定“每轮如何执行”；CHARTER规定研究原则和边界；PILOT-PLAN规定特定试验批次；TODO是唯一任务状态表；HANDOFF负责跨会话接续；ACCEPTANCE-LOG记录验收事实。发生冲突时，先保留原始记录，再由最新明确的版本/任务决策修订，不能静默覆盖历史结论。
@@ -626,3 +626,16 @@ Priestley将碱性/酸性气体先保留在水银槽中，在水槽会被吸收�
 **隔离**：正文只在 `research/issue73-nonblind-source-audit-20261105/books/kant-critique-of-pure-reason-1781-1787/02-research/kant-rey-1630-boyle-1673-lavoisier-1774-competing-mass-source-models-20261110.md`，不得交Issue #73第一阶段独立盲审；PR #66仍Draft未合并，K127暂停，未创建/启用/触发/运行任何Actions/CI。
 
 状态：`FLOW_V1_13_OBSERVATIONALLY_EQUIVALENT_SOURCE_MODELS / INDEPENDENT_DISCRIMINATING_MEASUREMENTS / HISTORICAL_EXPERIMENTAL_CREDIT_RETAINED / MANUSCRIPT_NOT_VISUAL / AUTHOR_NONBLIND_ONLY / NO_ACTIONS_CI`.
+
+## 28. v1.14｜空白对照的相互作用限度与先有原理、后有独立检验（2026-11-10）
+
+继承v1.13“同一固相增重对应多种物质来源模型”、v1.12原始/校正/发表/推断分层与深广双轴。本轮实际读Boyle1673玻璃空瓶对照的原英语正文、Lavoisier1789原法文第二卷§VI及Meyerson1884对Rey1630 Essay VI的法文转引，新增的**唯一实质方法提升**是：**空白实验测量到的无变化，不一定能够排除实验组中因另一个反应物存在而发生的相互作用。**
+
+- Boyle原著1673附篇pp60–62真做过**两个空玻璃容器先后称重**，但本人说数据确定性很少，某一次曲颈瓶甚至貌似增重超过半grain；这一结果不是玻璃参与反应已被独立排除。即使在严格空瓶中`ΔW(blank)≈0`，也不能形式推出装有锡和其他反应物时`ΔW(tin)≈0`，除非有证据排除反应条件交互作用。
+- 用现代簿记符号：`ΔM_closed=ΔS_metal+ΔG_gas+ΔW_wall`。整体`ΔM≈0`与固相`ΔS>0`只给出`ΔG+ΔW=-ΔS`，不能单独唯一判别`H_air`、`H_wall`或混合模型；`H_fire`无其他补偿的外来**净**正质量输入可由整瓶称重反驳。要排除玻璃来源，须测玻璃壁自身/产品成分、构建**有锡存在的**壁材条件对照，而非重复无锡空白。
+- **实验首创≠新判别量度≠完整物种理论**。Lavoisier1789在*Traité élémentaire*第二卷§VI pp515–517**法文原著转录明确承认**密封曲颈瓶法的最初构想出自Boyle，同时坦言锡较成功、铅实验失败。Rey1630 Essay VI“形态变而仍保持原重量”的法文语句目前由**Meyerson1884史学文章直接引述**，还未目视1630初印；可认为早有一般守恒主张，不可说已经等同Lavoisier1774完整实验账本。
+- **报告历史研究必须区分作者自己的优先权归属，与我们关于后世实验精确性的评价。** 1789回忆不能被倒灌为1774当日就认识到氧气化学。Boyle空玻璃对照的不确定并不抹消他认真思考竞争机制的研究贡献。
+
+**本轮隔离研究正文**：`research/issue73-nonblind-source-audit-20261105/books/kant-critique-of-pure-reason-1781-1787/02-research/kant-boyle-1673-glass-controls-lavoisier-1789-credit-rey-conservation-proof-20261110.md`。下一深轴优先取得Perpignan MS61 fols100–104与Lavoisier1774法文原刊目标页，或者读Boyle1673原印玻璃空白页面及Rey1630 Essay VI法文初印目标页；广轴展开1630守恒主张如何经过1884史学解释，避免把“谁先发现”沦为人物排名。第一阶段Issue #73独立盲审严禁预读本作者侧资料，PR #66仍Draft未合并，K127暂停，不创建/启用/触发/运行Actions/CI。
+
+状态：`FLOW_V1_14_BLANK_CONTROL_INTERACTION_LIMIT / MASS_LEDGER_IDENTIFIABILITY / PRINCIPLE_VS_MEASUREMENT_VS_THEORY / AUTHOR_NONBLIND_ONLY / NO_ACTIONS_CI`.
