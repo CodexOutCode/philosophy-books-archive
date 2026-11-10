@@ -67,3 +67,9 @@
 [新研究论文](02-annotations/R05-i-russell-1897-1925-1945-geometry-change.md)：对读Russell1897 *Foundations of Geometry*（已容许非欧几何/实际欧氏公设经验性，又保留部分先天性）、1925 *ABC of Relativity*（测量、坐标规约）、1945《西方哲学史》Kant章（纯公理/物理几何二分），再与Kant A1781/B1787空间原德文及Einstein1921讲演1922英译对照。[四时点矩阵](03-comparisons/R05I-GEOMETRY-CHANGE-KANT-EINSTEIN-MATRIX.md)说明真正转变的是哪项先天条件，而非1925才第一次发现非欧几何。
 
 [FLOW F15](00-control/FLOW.md)建立可选的作者思想变迁研究方法：保留的观点、改变的观点、可证的历史中介、后来史学自我呈现。不追加新审批。R05本轮+4 provisional、R03与R06不增卡；后续主动转R05事件本体论/科学与价值，不无限刷几何同义题。
+
+## R05-J｜从逻辑构造到心物中性论与外物因果假说（2026-11-10）
+
+[完整跨时段正文](02-annotations/R05-j-russell-1914-1921-1927-event-mind-matter.md)直读Russell1914《外部世界知识》明确致谢Whitehead逻辑构造而非推断（所引PM第4卷**后来没有发表**）、James1904《意识存在吗》保留认识功能与非统一普遍质料、Whitehead1920《自然概念》事件/对象与对Einstein的实际争议、Russell1921《心灵分析》感觉/意象和记忆性因果、Russell1927《物质分析》Ch XX(p217)/XXIV(p249)/XXX/XXXVII**外物因果连续/结构相似为额外可错假设**，最后回读1945《西方哲学史》末章的事件/物质/心灵高度压缩表述。[比较矩阵](03-comparisons/R05J-EVENTS-MIND-STRUCTURE-INFERENCE-MATRIX.md)严格分构造、经验外推、信息结构和中性论。Newman1928论文**仅拿出版社题录而非全文**；现代草稿/摘要不作原著校验。
+
+新增[FLOW F16](00-control/FLOW.md)“物理科学建模→构造/经验前提→结构知识→哲学本体论”之分层，但没有新审批关口；[HORIZON](00-control/HORIZON.md)新增科学与终极价值的R07/R04分支及Newman一手原稿工作线。R05新增四张provisional（37→41），R03/R06均不增卡。
