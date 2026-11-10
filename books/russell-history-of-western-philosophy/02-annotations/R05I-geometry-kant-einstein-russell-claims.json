@@ -1,0 +1,89 @@
+{
+  "batch": "R05-I",
+  "schema_version": "0.1",
+  "status": "provisional_not_independently_reviewed",
+  "previous_r05_claims": 33,
+  "added_r05_claims": 4,
+  "total_r05_claims": 37,
+  "r03_claims_unchanged": 10,
+  "r06_claims_unchanged": 55,
+  "claims": [
+    {
+      "id": "R05I-C01",
+      "focus": "Russell 1897 already accepted coherent non-Euclidean alternatives and empirical Euclid-specific axioms while still arguing projective geometry and free mobility/homogeneity conditions are a priori; development to 1925 physics cannot be one-step story of suddenly discovering non-Euclid.",
+      "russell_locator": "S450 Foundations Geometry 1897 Ch I §§47–50, Ch II §§52–59, Ch III-B §177, conclusion §209; S453 HWP Kant chapter 1945 pure vs physical geometry.",
+      "primary_locator": "S450 Russell1897 original English Gutenberg transcription, S449 Kant B1787 B41 critical edition original German, prior S445 Kant A1781 space section; S454 modern Russell scholarship 1898 idealism break.",
+      "strongest_reading": "Russell accepted a plural set of consistent geometries and empirical Euclid-specific geometry long before Einstein, but retained special a priori conditions of geometric knowledge as such; this is genuine partial Kantian inheritance subject to later change.",
+      "critical_pressure": "Modern Russell biography locates 1898 turn but no first-hand letters studied; 1897 ebook is modern transcription not first print image. 1897 and 1925 precise definitions of a priori and measurement require matched comparison.",
+      "positive_appraisal": "Replaces oversimplified historical triumph narrative with real author development and fair credit for early epistemic precision.",
+      "revision_trigger": "Read Russell1898 and1914 author essays on geometry and matter, inspect 1897 original printed pages and later criticism.",
+      "source_ids": [
+        "S445",
+        "S449",
+        "S450",
+        "S452",
+        "S453",
+        "S454"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R05I-C02",
+      "focus": "Einstein 1921 and Russell 1925 distinguish formal geometry from physical measurement but show an empirical bridge requires approximate rigid bodies, physical light laws and coordinate conventions, not bare observations proving one uniquely canonical geometry.",
+      "russell_locator": "S452 Russell ABC Relativity 1925 Ch VII pp100–108 and Ch XII pp177–181, S453 1945 Kant chapter formal vs physical geometry.",
+      "primary_locator": "S451 Einstein Geometry and Experience 1921 MacTutor 1922 English published translation on axiomatic/practical geometry, rigid bodies and Poincare convention; S452 Russell1925 author's treatment tensors coordinates and measuring rods.",
+      "strongest_reading": "Logic of a formal geometry differs from empirical applicability; physical measurement is theory-laden and yet subject to constraint from observation; exact equivalences of coordinate expressions matter to physics.",
+      "critical_pressure": "No Einstein1921 German first print or Russell1925 original facsimile checked; similar themes do not demonstrate direct author influence. Pure conventionalism cannot dismiss distinct physically measured curvature.",
+      "positive_appraisal": "Integrates mathematical history with independent scientist source and scientific methodology as user requested broad view.",
+      "revision_trigger": "Read Poincare original 1902 Science et hypothèse and Einstein1921 German edition, compare modern philosophy of physical geometry.",
+      "source_ids": [
+        "S451",
+        "S452",
+        "S453",
+        "S455"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R05I-C03",
+      "focus": "Russell1945 pure axiomatic versus empirical physical geometry is a genuine objection to Kant's unconditional Euclidean synthetic a priori account but not without more philosophy a complete refutation of every transcendental account of why spatial cognition and mathematics-to-experience application are possible.",
+      "russell_locator": "S453 Russell HWP Kant lines129–168 esp160–162 on pure geometry a priori nonsynthetic, physical geometry empirical synthetic; says this disposes of transcendental argument.",
+      "primary_locator": "Prior S445 Kant A1781 spatial representation as prior to outer experience A23–25; S449 Kant B1787 original German AA III p54 §3 B41 pure intuition and geometry synthetic a priori; S450 Russell1897 careful treatment.",
+      "strongest_reading": "Modern formal logic and empirical spacetime geometry seriously challenge Kant's particular geometry-priority claims, and Russell offers accessible precise historical explanation. Distinct work remains to show how possible spatial perception is explained.",
+      "critical_pressure": "Kant has strong commitments to three-dimensional necessary geometry that modern science challenges; should not immunize original Kant via later neo-Kantian reinterpretation. Different issues require explicit argument not rhetorical victory alone.",
+      "positive_appraisal": "Protects both Russell's constructive intellectual history and independently worthwhile Kantian question.",
+      "revision_trigger": "Kant first edition actual page images, Russell1945 first edition and specialist debates; test changes in geometry and cognition.",
+      "source_ids": [
+        "S445",
+        "S449",
+        "S450",
+        "S453",
+        "S455"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R05I-C04",
+      "focus": "Russell1897 explicitly separates epistemic necessity from subjective image psychology, whereas Russell1945 offers a Königsberg plain/Alpine valley imaginative contrast against Kant's infinite given space, a weak stand-alone refutation, even though more rigorous Russell1945 geometrical and causal arguments remain; his claim about perception/cause spatial structural correspondence requires extra bridge.",
+      "russell_locator": "S450 Russell1897 Ch II §§52–54 separates epistemological a priori from psychological impressions; S453 Russell1945 Kant lines158–166 valley/flat landscape and inference from same-cause effect to spatial correspondence.",
+      "primary_locator": "S449 Kant B1787 AA III p54 B41 pure intuition not an empirical report of what mountain people imagine; S452 Russell1925 Ch XII physical conventions and representation; S455 SEP Kant spatial representation questions distinct.",
+      "strongest_reading": "The mountain story raises a real imaginative puzzle but cannot substitute for testing whether spatial representation is a condition of experience; apparent location correlation from cause/effect needs physical model assumptions beyond causal principle.",
+      "critical_pressure": "Do not use one rhetorical anecdote to dismiss all Russell1945 argument; the pure/physical geometry evidence is substantial and his causal model is an attempt at an explanation, even if incomplete.",
+      "positive_appraisal": "Internal consistency and epistemic-style comparison across author career joins R03 Kant and R05 physics, avoiding duplicate historical claims.",
+      "revision_trigger": "Read Russell1912/1927 physical events and causal structure directly and Kant A/B original images; independent judgment required.",
+      "source_ids": [
+        "S445",
+        "S449",
+        "S450",
+        "S452",
+        "S453",
+        "S455"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    }
+  ]
+}
