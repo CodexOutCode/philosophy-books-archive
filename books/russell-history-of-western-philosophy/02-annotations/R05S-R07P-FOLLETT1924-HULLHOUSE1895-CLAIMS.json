@@ -1,0 +1,82 @@
+{
+  "batch": "R05-S × R07-P",
+  "schema_version": "0.1",
+  "status": "provisional_not_independently_reviewed",
+  "previous_r05_claims": 55,
+  "added_r05_claims": 1,
+  "total_r05_claims": 56,
+  "previous_r07_claims": 43,
+  "added_r07_claims": 3,
+  "total_r07_claims": 46,
+  "r01_unchanged": 202,
+  "r03_unchanged": 10,
+  "r06_unchanged": 55,
+  "claims": [
+    {
+      "id": "R05S-C01",
+      "focus": "Russell1945 HWP Plato political wisdom vs specialized competence gains an important complementary primary-author Follett1924 method: accurate expert facts are indispensable but do not abolish legitimate divergent values; where disputed factual selection and contextual outcomes bear on compromise, jointly collected data plus affected users' feedback can avert false alternatives, without proving all conflicts integrable or refuting Russell's independence of truth.",
+      "russell_locator": "S291 Russell HWP1945 Book I PartII ChXIII, original author third-party web transcription reread for wisdom, specialty skills, best available political compromise; S472 1954 factual consequences vs values earlier studied, not 1954 first print reread this batch.",
+      "primary_locator": "S488 Follett Creative Experience 1924 original author modern chapter I pp3–31 black snake; employer/employee/public minimum wage clothing budgets, tobacco averaging starting 1866/1868, cow nutrition three roles; chapter XI and XII citizen involvement. S489 Addams1894 original field research contemporary report.",
+      "strongest_reading": "Public decisions benefit from reliable specialized science and genuine shared circumstances, but different needs and meaning of outcomes can remain legitimate; an expert cannot guarantee authoritative settlement by only producing more statistics.",
+      "critical_pressure": "Neither joint fact-finding nor cooperative experience is a valid proof that budget or value conflicts disappear; data window fairness requires independent standards and ongoing challenge; expert chemistry and community measurements are not interchangeable.",
+      "positive_appraisal": "Returns political-philosophy expansion to Russell main text, upgrades prior generic compromise/integration debate to a concrete epistemological error mechanism.",
+      "revision_trigger": "Inspect Russell1945/46 printed edition, 1924 Follett first-print pages and independent Boston wage-board records; check Russell1940 source blocked not implicitly known.",
+      "source_ids": [
+        "S291",
+        "S488",
+        "S489"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R07P-C01",
+      "focus": "Follett1924 ChI gives an unusually precise division of epistemic work: chemical nutrient percentages are expert lab facts, best cattle formula is expert plus farmer iterative observation, choice among equivalent feed schemes is locally situated; accurate facts alone don't make different ends unanimous, and jointly gathered minimum wage clothing budgets avoid adversarial sample selection.",
+      "russell_locator": "Russell1945 HWP specialized wisdom vs political wisdom S291, Russell1954 S472 instrumental-vs-value earlier comparison.",
+      "primary_locator": "S488 Follett1924 Creative Experience ChI printed pp3–31 (black snake, minimum wage board employers/employees/public joint clothing data and dates 1866/1868, dairy cow feed nutrient distinctions) direct author modern online chapter.",
+      "strongest_reading": "Science can constrain claims by public measurement while shared fact construction and contextual testing improve practical decisions; Follett herself explicitly values experts, not automatic democratic vote on protein percentages.",
+      "critical_pressure": "Author anecdotes not independently verified by Boston board minutes or tobacco archived data; other welfare or disease externalities can also require expert check even where farmers choose among nutritionally equivalent options.",
+      "positive_appraisal": "A genuinely differentiated positive research method rather than another subjective public-opinion statement.",
+      "revision_trigger": "Find original 1922 Boston minimum wage board clothing subcommittee minutes, archive tobacco price series and Follett1924 initial impression photos, calculate impact of window selection on same sample.",
+      "source_ids": [
+        "S488"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R07P-C02",
+      "focus": "Follett1924 ChXI/XII says citizen consent to an already finished expert-designed policy is insufficient for democratic government: citizens must contribute experiences as problems are framed and policies produced. She warns executives can acquire separate self-interested organizational solidarity, yet doesn't fully resolve how permanently dissenting minorities exit or seek external legal redress.",
+      "russell_locator": "Russell1945 political philosopher's specialized vs governing wisdom and 1954 impartial public valuation conceptual comparators, no historical direct transmission.",
+      "primary_locator": "S488 Follett1924 Creative Experience XI Consent Not the Technique of Democracy printed p197ff and XII A Participant Electorate printed p211ff true author full chapters direct read; S486 Follett1918 The New State Ch XVI independent rights denial previously read.",
+      "strongest_reading": "Genuine participation occurs while assembling facts and creating options, not merely after final policy formulation; experts and publics are mutually transformed in practical work; author already flags leadership decoupling from grassroots and crowd manipulation.",
+      "critical_pressure": "Participation doesn't guarantee informed consensus and 'state activity = our activity' can rationalize obligations without independent minority veto/court rights; process must include unseen stakeholders and public evaluation of outcomes.",
+      "positive_appraisal": "Nuanced self-critical development of Follett1918 theory rather than idealizing groups; available original examples of cooperative organization design.",
+      "revision_trigger": "Read Follett1924 remaining chapters particularly XVI jurisprudence with new substantive conditions, independent historical union governance cases and contemporary representation scholarship.",
+      "source_ids": [
+        "S488",
+        "S486"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R07P-C03",
+      "focus": "Contemporaneous Addams1894 report confirms Hull-House already maintained a ward book and conducted wage/nationality mapping, and the 1895 original Hull-House wage map actually visualizes household weekly earnings by local blocks; these establish institutional pre-1902 empirical inquiry, not proof of subsequent policy causation. Ramapo archival chronology separately ties Addams's 1902 ward confrontation to Johnny Powers but not each unnamed incident.",
+      "russell_locator": "S291 Russell1945 HWP Plato governance wisdom and expert limitation only structural comparison, no actual historical Russell reading Addams proven.",
+      "primary_locator": "S489 Addams1894 Wisconsin conference paper pp97–115 and dated Jane Addams Papers archive reel46_0636 transcript p16–17 describing two-year ward book sweatshops child labor unsanitary housing and Booth-style maps; S490 original1895 wages map visually seen on University Chicago archival educational site and IU Indianapolis original publication metadata (household weekly earnings); S491 Jane Addams Papers Project official editorial chronology identifies 1902 unsuccessful challenge to alderman Johnny Powers; S487 Addams1902 primary political reform chapter already read.",
+      "strongest_reading": "Public social inquiry needn't be invented by later post-1920 pundits: Hull-House contemporaneous actors actively produced household-based survey data and discussion forums while publishing maps and essays; later reform ethics can be read alongside ongoing empirical methods.",
+      "critical_pressure": "A wage map cannot establish causal poverty mechanisms or city-wide representative income, and map nationality categories can reproduce immigrant stereotyping; 1895 publication after 1893 factory law cannot be claimed to have caused the earlier legislation; Addams1894 record is a participant report not independent outcome evaluation.",
+      "positive_appraisal": "Provides direct historic material beyond Addams1902 anecdote and clear indicator / geography / sampling caveats, while correcting previously unnamed ward opponent through a separate institutional archival chronology.",
+      "revision_trigger": "Read full 1895 original text and all folded maps, identify data collection instruments and contemporaneous factory reports/legislative history; confirm original 1902 chapter person references vs Johnny Powers and inspect election records.",
+      "source_ids": [
+        "S489",
+        "S490",
+        "S491",
+        "S487"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    }
+  ]
+}
