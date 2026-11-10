@@ -4524,7 +4524,7 @@
         "https://books.google.com/books/about/An_Inquiry_Into_Meaning_and_Truth.html?id=AigNAQAAMAAJ"
       ],
       "access": "BIBLIOGRAPHIC_US_AND_UK_1940_EDITION_METADATA_AND_UK_CHAPTER_TITLE_INDEX_ONLY_RUSSELL_CHAPTER_XXIII_AUTHOR_FULL_TEXT_NOT_READ",
-      "read_scope": "2026-11-10 R05-P original-author book bibliographic version breakthrough: 1940 UK Allen and Unwin 352pg from Google Books book metadata, Russell UK contents and contemporary A.J.Ayer Nature 1941 review; 1940 New York W.W.Norton445pg from Japan NII catalogue and Russell research bibliography. UK table contents says ChXXIII 'Warranted Assertibility', but its full body not linked. Dewey1941 original article S479 footnotes p362/401/408 are impossible UK page references; likely US edition, NOT yet independently checked in US printed pages. Selective user PDF of other Russell paragraphs is not full 1940 author book. No first print facsimile or Russell XXIII fully directly read.",
+      "read_scope": "2026-11-10 R05-P original-author book bibliographic version breakthrough: 1940 UK Allen and Unwin 352pg from Google Books book metadata, Russell UK contents and contemporary A.J.Ayer Nature 1941 review; 1940 New York W.W.Norton445pg from Japan NII catalogue and Russell research bibliography. UK table contents says ChXXIII 'Warranted Assertibility', but its full body not linked. Dewey1941 original article S479 footnotes p362/401/408 are impossible UK page references; likely US edition, NOT yet independently checked in US printed pages. Selective user PDF of other Russell paragraphs is not full 1940 author book. No first print facsimile or Russell XXIII fully directly read.; 2026-11-10 R05-Q more precisely confirmed Allen and Unwin UK original ChXXIII starts at p318 according to Google Books digitized UK edition table (next ChXXIV p327), but still NO complete author chapter content read; US Norton445pp p401/408 absent.",
       "supports": "1940 edition variance and concrete source-critical solution to Dewey1941 p401/p408 reference mismatch; target of future legally licensed primary research.",
       "does_not_support": "Russell1940 original chapter full argument seen, exact US pp362/401/408 matched by eye, Dewey1941 all paraphrases faithful to entire author argument, independent academic final adjudication."
     },
@@ -4551,6 +4551,32 @@
       "read_scope": "2026-11-10 R07-M directly read Michael Schudson IJOC2008 pp1031–1036 including criticism of James Carey1982 versus1987/1990s narrations, specific Lippmann1922 experts gather information for policy representatives not command government, Lippmann-Dewey 1922/1925 Dewey generally favorable book reviews with differences, no verified public Lippmann replies, and selected later pages. Web screenshot of original publisher PDF pages zero-index0 and5 succeeded. IJOC publisher page date 2008 Sep22 verified. This is one serious specialist historical interpretation, not universally settled consensus and not substitute for Dewey original 1922/1925 reviews full read.",
       "supports": "Historiographical critique of binary Lippmann antidemocrat vs Dewey participatory democrat framing; highlights distinction between actual historical author exchange and later received 'debate' concept.",
       "does_not_support": "Dewey original 1922/1925 New Republic reviews directly read in this batch, every specialist agrees with Schudson, Lippmann and Dewey had no meaningful differences, Russell1940/Dewey1941 actual direct textual rebuttal is merely invented."
+    },
+    {
+      "id": "S484",
+      "type": "John_Dewey_1922_New_Republic_May3_review_Public_Opinion_by_Walter_Lippmann_original_journal_author_full_microfilm_OCR_print_pp286_288",
+      "url": "https://archive.org/stream/sim_new-republic_1922-05-03_30_387/sim_new-republic_1922-05-03_30_387_djvu.txt",
+      "additional_urls": [
+        "https://archive.org/details/sim_new-republic_1922-05-03_30_387",
+        "https://blogs.uoregon.edu/whatismedia/dewey-lippmann-bibliography/"
+      ],
+      "access": "DIRECT_COMPLETE_DEWEY1922_PRIMARY_JOURNAL_AUTHOR_REVIEW_FROM_ARCHIVED_WHOLE_ISSUE_MICROFILM_OCR_P286_288_NO_VISUAL_ORIGINAL_PAGE_SCREENSHOT_PDF_REDIRECT_500",
+      "read_scope": "2026-11-10 R07-N actual first-person Dewey 1922 Public Opinion review original The New Republic Vol30 issue387 date May3 1922 fully read in Internet Archive full issue scanned microfilm OCR near HTML lines4880–5385, printed pp286–288 with final signed John Dewey. p286 praises Lippmann original book distinctive brilliance and precise account stereotypes/news/limited public capacity; pp287-288 explicitly endorses organized expert scientific intelligence, criticizes mainly officials/admin as audience, urges combining ongoing social-science observations, real news events and literary presentation to educate the public; stresses public enlightenment priority. OCR contains columns interrupted by ads/noisy words but continuous argument+signed endpoint read. Click original archived PDF download 500 redirect denied, so NO actual print-page image screenshots; bibliographic Unz snippet pp286–287 apparently incomplete vs OCR p288 and university listing pp286–288. The work is direct 1922 opponent/near-contemporary authored published review not Schudson2008 summary and not Dewey1925 Practical Democracy.",
+      "supports": "Direct evidence Dewey1922 both praises Lippmann and criticizes his overnarrow institutional vision; explicitly accepts need for experts yet demands their results go first to fact-based news and broader public education rather than only cabinets. First-round issue text periodical archival OCR.",
+      "does_not_support": "1922 printed page photos individually inspected, every OCR line exact without collation, Dewey1925 New Republic separate review fully read, all expert-driven media policy can be financed and implemented, Dewey opposed experts altogether."
+    },
+    {
+      "id": "S485",
+      "type": "Walter_Lippmann_1925_The_Phantom_Public_Original_1925_English_full_author_ProjectGutenberg_76966_2025_ebook_substantive_ChI_V_IX_XIII_read",
+      "url": "https://www.gutenberg.org/cache/epub/76966/pg76966-images.html",
+      "additional_urls": [
+        "https://www.gutenberg.org/ebooks/76966",
+        "https://archive.org/details/phantompublic0000walt"
+      ],
+      "access": "DIRECT_FULL_LIPPMANN_AUTHOR_1925_PUBLIC_DOMAIN_TEXT_IN_GUTENBERG_2025_RELEASE_REAL_AUTHOR_ORIGINAL_SELECTED_CONTIGUOUS_CHAPTERS_NOT_1925_PHOTOGRAPH_OR_FIRST_EDITION_COLLATION",
+      "read_scope": "2026-11-10 R07-N actual direct author text Lippmann The Phantom Public (1925) Gutenberg #76966 first released Oct2 2025. Read Part I ChI–V esp changing insiders/outsiders pp40–46 and nonviolent episodic interventions; Part II ChIX pp107–109 two public questions defective rule and likely repair agency; ChX pp110–114 shifting public affiliation and discussion; ChXII pp130–142 test of accepting investigation even if experts not always correct, rules requiring interpretation/amendment and public reason; ChXIII pp143–149 narrow external sampling of reasonable rule procedures and limitations; Part III ChXIV/XVI selected anti-hypostatized collective will paragraphs. Own admissions: when all parties agree to inquiry this reveals no truth; no procedure can solve all problems; public may be best abstaining rather than making false omniscient rulings. Electronic text 2025 transcription original work 1925 Harcourt Brace, NOT first-edition print page images.",
+      "supports": "Lippmann1925 explicitly proposes limited, issue-relative public checking procedures rather than fixed biological intellectual ruling class; public may judge process when unable to assess all technical merits, while concrete oversight defects remain. Clearly advances Lippmann1922 beyond a book title.",
+      "does_not_support": "Dewey1925 author response to this book read, full first-print facsimile verified, democratic participation proven sufficient by these procedures, universal popular ignorance as settled empirical modern fact."
     }
   ]
 }
