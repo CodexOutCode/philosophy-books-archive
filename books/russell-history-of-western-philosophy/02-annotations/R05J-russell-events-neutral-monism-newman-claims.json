@@ -1,0 +1,86 @@
+{
+  "batch": "R05-J",
+  "schema_version": "0.1",
+  "status": "provisional_not_independently_reviewed",
+  "previous_r05_claims": 37,
+  "added_r05_claims": 4,
+  "total_r05_claims": 41,
+  "r03_claims_unchanged": 10,
+  "r06_claims_unchanged": 55,
+  "claims": [
+    {
+      "id": "R05J-C01",
+      "focus": "Russell 1914 explicitly credits Whitehead for physics-as-logical-construction (not inference) and predicts a fourth Principia Mathematica volume which never appeared; logical construction is a research method with explicit unsettled factual premises, not self-evident derivation of unseen external world.",
+      "russell_locator": "S456 Russell Our Knowledge of the External World 1914 preface and lectures III–IV, 1922 reissue transcription lines65–76,474–612; S439 HWP 1945 last chapter lines60–72 on events and matter bundles.",
+      "primary_locator": "S456 first-hand Russell author acknowledges Whitehead direct influence and incompleteness; S458 Whitehead 1920 Concept of Nature independent author on events and recognisable objects; S461/ S? PM vol4 nonpublication corroborated academic SEP Whitehead (not counted separate print source).",
+      "strongest_reading": "Russell1914's logical-construction program reduces unnecessary independent substances and owes technical philosophical direction to Whitehead; project explicitly tentative and reliant on sensory/event data and rules, not strictly deduced external existence.",
+      "critical_pressure": "The fact PM IV never published doesn't prove all subsequent Whitehead reconstruction efforts invalid; avoid treating 1920 Whitehead as text already read by Russell1914. Early Russell may rely on physical causal hypotheses despite construction rhetoric.",
+      "positive_appraisal": "Restores collaborator's documented contribution and Russell's explicit acknowledgment and modest research-status language, avoiding scientific-historical caricature.",
+      "revision_trigger": "Read Whitehead original 1919 Enquiry first printing and Russell1914 original first print, track notes on material things and specific causal assumptions.",
+      "source_ids": [
+        "S439",
+        "S456",
+        "S458"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R05J-C02",
+      "focus": "James 1904 denies consciousness as distinct ontological entity but retains knowing as a function and rejects one universal homogenous stuff; Russell1921 directly adopts a qualified neutral-monist view while retaining sensation/image and psychological/physical causal differences, so HWP1945 'mind and matter are event groupings' is a compression.",
+      "russell_locator": "S439 Russell HWP Book III PtII XXXI lines68–70 neutral monism as James-influenced psychology/physics convergence.",
+      "primary_locator": "S457 William James Does Consciousness Exist? 1904 original journal text modern transcript opening and sections I,V ('function' not entity, 'no general stuff'); S459 Russell Analysis of Mind1921 Lectures I,V,VIII,XV sensation/imagery mnemic causation, physics/psychology empirical difference and unsolved reduction.",
+      "strongest_reading": "Both reject a separate consciousness-substance and put knowing in relations/processes; Russell1921 still distinguishes images and causal regularities and admits uncertainty on whether psychological laws reduce to physiological. James's 'pure experience' is not universal same-quality material stuff.",
+      "critical_pressure": "Neutral ontology does not alone settle subjectivity, intentionality, memory, qualitative experience or physical completeness; don't claim Russell already proved specific neuronal substrate. Modern e-text not author's original first impression photograph.",
+      "positive_appraisal": "Preserves James primary philosophical achievement and Russell's sustained but non-identical response, gives HWP a genuine multi-author backbone rather than ex post label.",
+      "revision_trigger": "Read James 1912 collection editions, Russell later 1927/1940 exact revisions and contemporary critical philosophy of mind original sources.",
+      "source_ids": [
+        "S439",
+        "S457",
+        "S459",
+        "S460"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R05J-C03",
+      "focus": "Russell1927 explicitly describes external causal continuity and cause/percept structural similarity as empirical/convenience postulates not proofs; Newman1928 then objects that purely abstract structural claims might be trivial, but the objection's correct target and Russell's responses remain contested.",
+      "russell_locator": "S439 Russell HWP 1945 last chapter lines64–72 events, matter bundles and external causal chains summarized as scientific method.",
+      "primary_locator": "S460 Russell Analysis of Matter1927 chXX p216–217 causal continuity assumption not demonstrated, chXXIV p249 structural similarity taken for granted, chXXX causal lines approximate structural preservation, chXXXVII distinction intrinsic vs relational knowledge. S461 Newman1928 Mind publisher original bibliographic record only, NOT full paper read; S462 Pashby2015 publicly readable draft text but PDF screenshot unavailable / self-prohibits citation; S463 Eilan2015 Warwick academic abstract only on Newman critique.",
+      "strongest_reading": "1927 Russell explicitly admits the inference depends on empirical postulates, and its causal lines need approximate structure preservation; this remains a serious program whose strength depends on non-arbitrary, intelligible relations. Newman poses a genuine historical challenge to only-abstract-structure readings, potentially making the claim no more than cardinality/abstract isomorphism.",
+      "critical_pressure": "1928 Newman article itself was not available to directly read so do not claim first-hand its premises or Russell's written reply. Rival modern interpretations Pashby and Eilan not interchangeable or peer-reviewed by this project. Formal abstract triviality of existence-of-a-relation doesn't refute all versions with constrained relation contents, but those constraints themselves require justificatory grounding.",
+      "positive_appraisal": "A more substantial critic than simply asking if event language is fashionable, and explicit separation of logically arbitrary relations, causal law, measurement and philosophical ontology.",
+      "revision_trigger": "Obtain Newman1928 full original pages and Russell 1928 letter to Newman, then study real objection formally before verified claim or published verdict.",
+      "source_ids": [
+        "S439",
+        "S460",
+        "S461",
+        "S462",
+        "S463"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R05J-C04",
+      "focus": "HWP1945 'Einstein substituted events for particles, quantum mechanics reinforces, neutral monism' condenses Russell's own 1914/1921/1927 construction and postulate-laden epistemic project; relativity event coordinates and quantum discontinuity do not by themselves strictly entail a unique neutral-monist ontology, while HWP explicitly acknowledges quantum philosophy incompleteness.",
+      "russell_locator": "S439 HWP last chapter lines60–72 direct author online transcription of history publication1945; can't certify1945 physical first-print text.",
+      "primary_locator": "S456 Russell1914 logical construction and Whitehead influence; S457 James1904 mental functions; S458 Whitehead1920 events and Einstein disagreement; S459 Russell1921 sensation/imagery and psychology; S460 Russell1927 material causal hypothesis and quantum uncertainty; no independent 1945 first edition image.",
+      "strongest_reading": "Russell conveys legitimate modern formal physics/psychology impetus and a coherent program to demote permanent substances, but philosophical event ontology and mind-matter grouping need additional causal and knowledge assumptions which his own earlier books acknowledge; crucially he admits quantum philosophy underdeveloped.",
+      "critical_pressure": "Do not say relativity itself uniquely implies 'material particles are only arbitrary event bundles' or that quantum mechanics has disproved mind–matter distinction as a mathematical theorem. Equally do not dismiss program by invoking popular contemporary 'quantum consciousness'. Physical predictions and metaphysical economy differ.",
+      "positive_appraisal": "Returns to overall Russell History rather than isolated primary-text reading, preserving accessible explanatory merit while identifying true cross-disciplinary inference limits.",
+      "revision_trigger": "Compare Russell1945/46 printed pages and Einstein/Poincaré original relevant publications, check Russell1927 causality against latest documented primary physics and formal debates.",
+      "source_ids": [
+        "S439",
+        "S456",
+        "S457",
+        "S458",
+        "S459",
+        "S460"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    }
+  ]
+}
