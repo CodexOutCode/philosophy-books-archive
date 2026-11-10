@@ -182,3 +182,22 @@
 **大局**：研究不再停留于Russell1910/1922/1935学说标签，而有1954关于**群体协调、科学技术风险和社会制度**的真实原著进展；再返回他1945通史Plato专家治理、Nietzsche等级以及Kant普遍化的**书内具体论证**。F19只是三层可选论证透镜，避免形式审计泛滥。[正文](../02-annotations/R05-m-1954-original-ethics-mill-expertise-authority.md)。
 
 状态R05=50、R07=30张全部provisional；source_cards=472，R03/R06不变。最重要的下一触发是1954首印核页/作者自身回应、Comte原法文，而非继续自增同义卡。原PR Draft禁Actions/CI不合并。
+
+## R05-N × R07-K｜从孔德1852法文原作者到密尔1865与罗素1945的真实四方研究（2026-11-10）
+
+**直接新原典的真正收获**：S473 Comte1852《Catéchisme positiviste》2002 UQAM法文PDF**实际读取＋web真实截图P52/117/125/131/132/149/154**。看见其精神权力与行政分离、中心教育、教士脱财与可劝不可命令；同页真正支持自由公开讨论及法定不禁异见，同时允许经公众舆论排斥不合学说、社会性逐出。还在P154承认外校与公开考核制度及其声望差异，并允许公众判教士滥权。**2002数字重排不是1852原印纸页**；必须按女方/教士虚构声部与编辑注分层。
+
+**长线连续而非“1852突然独裁”**：S474 Comte1848《Discours》J.H.Bridges英译/1908再版（已读自由讲授、独立精神权力、公众舆论三条件）提前证明这套自由和道德集中的并行论题已存在；不对1848法文未直接阅读的原句定案。旧S357 *Système* II 1852编辑摘录提供另一作者原作同题旁证，不能当作同一部《教理问答》的原版照片。
+
+**真正的Mill反方**：新S475 Mill1859《On Liberty》ChV原作数字转录支持**强制普遍教育、给穷人公共补贴、透明考试、多家学校**，反对由一群当局组织思想同质性。旧S355 Mill1865《Auguste Comte and Positivism》承认孔德科学贡献和精神/世俗分开，批评一个声望权威控制教育、个人义务、科研议程。现在Comte1852反方实页可见，不能再称Comte要求`comprehensive legal gag`；也不能仅因他正式准言论而说Mill担忧失效。
+
+**R05主书再连接**：[Russell1945 B1 PtII XIII](https://erenow.org/common/a-history-of-western-philosophy/14.php)“广义政治智慧存在吗？谁鉴定其持有者？即使有，如何保证不滥用？”和[XIV](https://erenow.org/common/a-history-of-western-philosophy/15.php)对Plato《理想国》的教育/艺术严苛评判；与Comte教士—公众双向认证相对照，形成真正一项**从认识合法性到制度可纠错性**的新论证，而非认定Russell与Comte有直接的文本影响链。
+
+**F20轻量方法**：在争论思想自由与政治权威时，分开“法律不禁、实际能说、独立教育资源、有权纠正强者”四问。Comte self-confirming public opinion是待证机制假说，可由实际自由学校和公众对教士的真实历史反例推翻。既保存孔德的道德非暴力、反敛财与自我修正理念，也保存真实的同质化/社群排斥压力。
+
+**下一两轮有意义的新枝**：
+1. **印本**：Comte1852教理问答初印、1848原法文与Mill1859 ChV初印页（本轮PDF图502），排除2002注与作者文本混淆；
+2. **思想与政治**：研究Comte“自由学校的可持续条件”在真实当时教育制度中的实践；若只有重复书目则停；
+3. **罗素通史方法**：R02政治智慧的史学推论和R07知识权威校验，未来可比较另一位教育/认识权威哲学家（Tocqueville、Dewey等）原典，不机械沿同一孔德词句重复。
+
+目前R05 **51 provisional/0verified**，R07 **33 provisional/0verified**，R03=10/R06=55，source_cards **475**；全部Draft禁Actions/CI未合并。详[全文研究](../02-annotations/R05-n-r07-k-comte-mill-education-public-opinion.md)。
