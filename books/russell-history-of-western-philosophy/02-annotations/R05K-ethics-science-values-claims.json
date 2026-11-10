@@ -1,0 +1,68 @@
+{
+  "batch": "R05-K × R07",
+  "schema_version": "0.1",
+  "status": "provisional_not_independently_reviewed",
+  "previous_r05_claims": 41,
+  "added_r05_claims": 3,
+  "total_r05_claims": 44,
+  "r03_claims_unchanged": 10,
+  "r06_claims_unchanged": 55,
+  "r07_claims_unchanged": 29,
+  "claims": [
+    {
+      "id": "R05K-C01",
+      "focus": "1910 early Russell already grants some immediate ultimate value disagreements cannot be proved away, while treating intrinsic values and objective right acts as legitimate; 1935 shifts the semantic/epistemic status of intrinsic value toward optative noncognitivism. Not a sudden discovery that any value conflict can exist.",
+      "russell_locator": "S464 Elements of Ethics VI §§37–43 and S465 Religion and Science IX chapter opening plus 770–792 (web text transcription not first impression).",
+      "primary_locator": "Russell1910 §37 some immediate disagreements unprovable but most moral disputes remediable; §§39/43 objective right and intrinsic good; Russell1935 IX opening and Bentham/Nietzsche comparison, claims ultimate value outside knowledge.",
+      "strongest_reading": "Russell retained sharp attention to means, ends and empirical error across periods, while altering treatment of whether intrinsic values are truth-apt.",
+      "critical_pressure": "Inability of scientific proof does not entail no objective moral truths; dating and reasons for transition require direct 1913 letters/1922 text, not a too-neat switch from 1910 to 1935.",
+      "positive_appraisal": "Preserves intellectual development and self-criticism; early Russell had already seen the most serious obstacle.",
+      "revision_trigger": "Obtain Russell 1913 correspondence and 1922 Is There an Absolute Good, original first-impression collation and relevant expert critical replies.",
+      "source_ids": [
+        "S464",
+        "S465",
+        "S466"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R05K-C02",
+      "focus": "Russell1945 Nietzsche chapter distinguishes politically falsifiable consequences from final ethical disagreement, explicitly says his imagined Buddha's position cannot be proved scientifically; nevertheless 'complete absence of sympathy' may flatten Nietzsche BGE§225/GS§338, without erasing real hierarchical/exploitative norms.",
+      "russell_locator": "S42 Russell HWP Nietzsche chapter around last imagined Buddha dialogue; S465 Russell1935 IX Bentham/Nietzsche example already overt comparison.",
+      "primary_locator": "S43 Nietzsche JGB/BGE §225 and §§257–260 German modern retyped author text; S362 Gay Science §338; S42 Russell explicit self-limitation and political outcomes.",
+      "strongest_reading": "Mature Russell openly distinguishes empirical politics, philosophical argument and openly held compassionate ends, so sweeping 'incoherent hypocrite' accusations fail.",
+      "critical_pressure": "His Nietzsche-specific 'complete absence' description is stronger than the author's complex anti-pity arguments; political outcome claims must be separately demonstrated.",
+      "positive_appraisal": "A clear literary thought experiment with unusually candid value admission, while assigning a real ethical role to consequences.",
+      "revision_trigger": "First print Nietzsche 1886/Gay Science 1882 text collation and 1945/46 HWP witness plus individual claims' historical causal evidence.",
+      "source_ids": [
+        "S42",
+        "S43",
+        "S362",
+        "S465"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R05K-C03",
+      "focus": "The absence of scientific final-value proofs does not itself establish Russell1935 emotivist metaethics; complex ethical arguments and Kant text accuracy remain rationally assessable, even if ultimate objectives differ.",
+      "russell_locator": "S465 Religion and Science IX 'values outside knowledge' lines775–792; S439 HWP final XXXI objective scientific impartiality; S24 HWP Kant moral section loan example.",
+      "primary_locator": "S467 Kant Groundwork 1786 2nd-edition digitally translated AA4:422,429 false repayment promise, not every loan; S466 SEP Russell's Moral Philosophy 2026 §§8.2,8.4–8.5 and chronology; S111 prior Broad1947 reception.",
+      "strongest_reading": "Separate manuscript accuracy and factual inference from intrinsic commitments; Russell's optative framework can respond to some disappearance-of-dispute concerns by compatibility of wishes.",
+      "critical_pressure": "Embedded moral conditionals and objectivity-from-unprovability inference remain live philosophical objections; a Kant textual paraphrase can be wrong without Kant's universalization itself being sound.",
+      "positive_appraisal": "Explains why Russell could consistently make publicly accountable factual critiques and public advocacy; avoids treating neutrality of science as ethical quietism.",
+      "revision_trigger": "Read Russell1922/1954 source directly; compare original Kant1785/1786 German and 1945 printed Russell passage; independent specialist adjudication.",
+      "source_ids": [
+        "S465",
+        "S466",
+        "S467",
+        "S24",
+        "S439",
+        "S111"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    }
+  ]
+}
