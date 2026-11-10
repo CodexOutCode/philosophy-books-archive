@@ -1,0 +1,81 @@
+{
+  "batch": "R05-R × R07-O",
+  "schema_version": "0.1",
+  "status": "provisional_not_independently_reviewed",
+  "previous_r05_claims": 54,
+  "added_r05_claims": 1,
+  "total_r05_claims": 55,
+  "previous_r07_claims": 40,
+  "added_r07_claims": 3,
+  "total_r07_claims": 43,
+  "r01_unchanged": 202,
+  "r03_unchanged": 10,
+  "r06_unchanged": 55,
+  "claims": [
+    {
+      "id": "R05R-C01",
+      "focus": "Russell1945 HWP Plato XIII says modern statesmanship often needs best available compromises among class and national conflicts, while Follett1918 The New State II says deliberation should sometimes creatively integrate conflicting aims instead of merely splitting the difference; the two answer potentially different feasible-set cases and cannot be called direct historical rivals. Russell1954 desire satisfaction comparisons can accommodate endogenous preferences in a stronger outcome model, but fixed pre-deliberation choices may be incomplete.",
+      "russell_locator": "S291 Russell HWP1945 Book I Part II XIII source online full original author text, published reflow not original print; S472 Russell1954 Human Society I IV already direct read in prior round (reprint transcript), equal intensity satisfaction and compossible desires.",
+      "primary_locator": "S486 Follett1918 The New State original author ChII pp24–26, 1918 ChXXI pp174–176 and XXVI pp232–239, Gutenberg 2024 transcription; Russell 1945 HWP chapter XIII author's best available compromise wording.",
+      "strongest_reading": "Russell's conflict-aware compromise may be the honest best outcome under ineliminable scarcity. Follett's interactive option-creation reveals some conflicts only arise because political agenda and preferences are presumed fixed.",
+      "critical_pressure": "No universal guarantee creative integration exists, and Follett's organic group theory risks overriding persistent dissent; dynamic consequentialism might count new preferences, so philosophical counter is conditional rather than a direct refutation of Russell1954.",
+      "positive_appraisal": "New textual disagreement anchored in both primary authors' own phrases and an operational social-choice condition, not a generic 'Russell bad at democracy' judgment.",
+      "revision_trigger": "Compare Russell1945/1946 first print pages, Follett1918 original printed pp24–26/137–139, Russell1954 earlier/later treatment of preference formation, and independent participatory design evidence.",
+      "source_ids": [
+        "S486",
+        "S291",
+        "S472"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R07O-C01",
+      "focus": "Follett1918 develops a non-additive group concept formation theory in real committees: individual opinions are transformed by mutual encounter, not merely summed or bargained away; this can change the policy option set itself, a genuine alternative to voting over fixed expert-prepared outcomes.",
+      "russell_locator": "Russell1945 Plato XIII compromised interests, original R02-L; Russell1954 end-state desires S472 optional comparative target.",
+      "primary_locator": "S486 Follett The New State 1918 Ch II pp24–26 and Ch III pp33–42 author original 2024 Gutenberg electronic keyed edition.",
+      "strongest_reading": "Active participants can create designs none initially considered, and each member must contribute fully, including someone intimidated by greater expertise; compromise remains necessary when genuine trade-offs persist.",
+      "critical_pressure": "Group creativity has no guaranteed decision algorithm, discussion can reproduce hierarchy, resource constraints make some preferences incompatible. Follett's claims of non-additive 'whole' need operational tests.",
+      "positive_appraisal": "A positive collective knowledge-production model, distinct from Dewey1927 affected person's data and Lippmann1925 public procedure.",
+      "revision_trigger": "Independent records of actual 1918 group deliberations or intervention comparisons; Follett1924 Creative Experience author primary chapters.",
+      "source_ids": [
+        "S486",
+        "S477"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R07O-C02",
+      "focus": "Follett1918 argues administrative expertise and responsible electorate mutually necessary, supplies concrete health-service co-design by government specialists, local physicians and mothers, plus job placement/parents; but her theory also rejects rights independent of the whole, requiring serious minority-rights and exit critiques.",
+      "russell_locator": "S291 Russell1945 Plato institutional wisdom selection as separate conceptual comparator, not traced influence.",
+      "primary_locator": "S486 Follett1918 ChXXI pp174–176, ChXXVI pp232–239, especially p235–236 local milk and infant hygiene tripartite design, ChXVI pp137–139 group rights and freedom.",
+      "strongest_reading": "Combining expert epidemiology, local practice and users' knowledge can improve scope and follow-up without granting all actors identical technical expertise, while shared responsibility remains valuable.",
+      "critical_pressure": "The original text asserts expected results and describes East Harlem examples but no comparative impact evaluation is yet inspected; the organic whole may undervalue unconvinced minority and socioeconomic barriers to participation.",
+      "positive_appraisal": "Real implementable scheme rather than abstract admonition to 'consult stakeholders'; preserve both expertise and patient/community agency.",
+      "revision_trigger": "Read independent East Harlem Community Association, Boston mothers committee archival records, follow-up outcomes; Follett first print and independent legal pluralism theory.",
+      "source_ids": [
+        "S486",
+        "S475"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R07O-C03",
+      "focus": "Addams1902 Democracy and Social Ethics uses charity visitor and employer-worker episodes to show class-bound industrial virtues conceal mutual aid/union solidarity; political reform chapter demonstrates clean administrative procedures can miss neighborhood needs while corrupt ward politicians can perform real services without justifying corruption. Her paternalistic terms about immigrants require separate criticism.",
+      "russell_locator": "S291 Russell1945 Plato generalized political wisdom and conflicting interests; S472 Russell1954 value satisfaction and comparability, conceptual parallels only.",
+      "primary_locator": "S487 Jane Addams1902 Democracy and Social Ethics original author ChII Charitable Effort pp13ff, ChVI Educational Methods closing discussion, ChVII Political Reform pp221ff, Gutenberg2005/2020 public text.",
+      "strongest_reading": "Public value assessment and factual record must recognize social solidarity and lived needs rather than evaluating each person only by income or worker discipline; rule-of-law accountability and personal neighbor service both matter.",
+      "critical_pressure": "An intimate ward official can manipulate gratitude, promote particular favors and conceal public corruption; Addams herself uses 1902 cultural hierarchy language such as primitive/simple-minded, and individual anecdotes have not been independently corroborated.",
+      "positive_appraisal": "Historically grounded social ethics joins distributive fairness, citizens' interpretive agency and institutional integrity; counterpoint to both paternalistic philanthropy and machine politics apologetics.",
+      "revision_trigger": "Independent Hull-House field documents, 1902 printed edition scans and Chicago ward legislative/electoral records; assess current social research and avoid broad ethnic psychological generalization.",
+      "source_ids": [
+        "S487",
+        "S486"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    }
+  ]
+}
