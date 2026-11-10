@@ -1,6 +1,6 @@
-# RESEARCH-FLOW｜《纯粹理性批判》原典研究执行流程 v1.10（v1.0核心规则兼容）
+# RESEARCH-FLOW｜《纯粹理性批判》原典研究执行流程 v1.11（v1.0核心规则兼容）
 
-**状态：** ACTIVE / OPERATIONAL SOP / v1.10 SPECIES_IDENTITY_AND_CAUSAL_INTERVENTIONS / v1.9 PUBLICATION_LAG_AND_MEASUREMENT / v1.8 NONLINEAR_DISCOVERY / v1.6 REVERSIBLE_INTERVENTION / HISTORICAL_MEASUREMENT_INFERENCE / EXPERIMENTAL_IDENTIFIABILITY / GDMN PHYSICAL-LAW BRIDGE  
+**状态：** ACTIVE / OPERATIONAL SOP / v1.11 PRIMARY_RECEPTION_AND_REPLICATION_ESTIMAND / v1.10 SPECIES_IDENTITY_AND_CAUSAL_INTERVENTIONS / v1.9 PUBLICATION_LAG_AND_MEASUREMENT / v1.8 NONLINEAR_DISCOVERY / v1.6 REVERSIBLE_INTERVENTION / HISTORICAL_MEASUREMENT_INFERENCE / EXPERIMENTAL_IDENTIFIABILITY / GDMN PHYSICAL-LAW BRIDGE  
 **建立：** 2026-11-04  
 **适用范围：** 本工作台所有A/B原典阅读、项目自译、论证重构、竞争解释、独立审读、原印页图核验、交付与断点续连。  
 **权威关系：** 本文件规定“每轮如何执行”；CHARTER规定研究原则和边界；PILOT-PLAN规定特定试验批次；TODO是唯一任务状态表；HANDOFF负责跨会话接续；ACCEPTANCE-LOG记录验收事实。发生冲突时，先保留原始记录，再由最新明确的版本/任务决策修订，不能静默覆盖历史结论。
@@ -562,3 +562,22 @@ Priestley将碱性/酸性气体先保留在水银槽中，在水槽会被吸收�
 **边界**：非盲材料及作者结论不得提交给Issue #73第一阶段独立盲审，PR #66继续Draft未合并，不开K127，不创建/触发/运行/启用任何GitHub Actions/CI。
 
 状态：`FLOW_V1_10_SPECIES_IDENTITY_REVISION / PRESERVE_OBSERVATIONS / MECHANISM_TARGETED_INTERVENTIONS / TRANSLATION_VARIANTS_NOT_FACSIMILE / DEEP_BROAD_ACTIVE / AUTHOR_NONBLIND_ONLY / NO_ACTIONS_CI`。
+
+## 25. v1.11｜真实交锋文本与复现实验的同一性（2026-11-10）
+
+继承 v1.10 的物种理论身份变化、v1.9 的刊行滞后和全系统质量／气相体积区分、v1.8 的反常—干预框架，以及深轴／广轴的开放研究。**不增加审批或同义审计**。本轮实际读到 Scheele 1777 德文初版指定页的原印影像（未全卷目视），并目视 Lavoisier 对舍勒的法文原刊评论 pp396–408 中指定的十二页（未做全卷校勘），因此增补以下两个研究技巧：
+
+1. **优先利用历史当事人的真实互评，而非完全由现代作者虚构辩论。** 一旦原典作者对另一个研究者公开质疑，先确定其批评**精确针对哪项假说、仪器或量度**；例如 Lavoisier 的封闭容器全系称重，反驳的是 Scheele 的“有重量的物质穿过玻璃逸散”这一有界机制，而**不能直接反驳一切可能的热或燃烧理论**。同一篇文章在否定机制时仍肯定对手的多组实验，研究不能二选一地全盘褒贬。
+2. **复现实验必须比较同一个可测对象（estimand），不能只比两句话是否相反。** Scheele 1777 §93 的结论来自长期密封、初始败坏空气、取整瓶样品助燃检验；Ingenhousz 1779 的某些结果来自日照下绿色叶片的短时局部水中气泡收集。气体起始条件、植种与器官、光照、收集液、时间分辨率、短时局部释放和整瓶净交换若不对齐，正反结果不等价；应为这类“复制失败”设计一项可直接对接的实验，而非先宣判谁伪造或谁正确。
+3. **仪器反模型出自作者本人时应保留其思想价值。** Scheele §20–23 明确指出倒扣玻璃罩的水位上升可能来自热胀逐出空气与冷却补水，而非全部来自化学耗气；这在燃素机理被否定后仍是实质有效的实验方法贡献。具体适用范围需靠真实数据，不可夸成现代精密温压校正。
+4. **卷面年份与现实传播时间分开。** Lavoisier 直接评 Scheele 的文章收入题作1781年度的科学院《回忆录》，**该卷于1784年出版**；其 p396 提及1781年8月关于 Dietrich 舍勒法译的院内报告，但不能把院内报告、评论本文写作/宣读、正式印刷当作同一天。上轮1775 Rozier 首刊／1778修订的**法文初印页图仍未真正目视**，不可拿这次另一篇1781卷原文补充假装已完成前一任务。
+
+**本轮两份实质非盲正文（不在 PR #66 分支文件树）**：
+- `research/issue73-nonblind-source-audit-20261105/books/kant-critique-of-pure-reason-1781-1787/02-research/kant-scheele-1777-german-first-edition-air-fire-measurement-20261110.md`；
+- `research/issue73-nonblind-source-audit-20261105/books/kant-critique-of-pure-reason-1781-1787/02-research/kant-lavoisier-scheele-direct-critique-1781-volume-1784-print-primary-french-20261110.md`。
+
+**下一深轴**：对读 Scheele 原著 §§20–24、31、93 与 Lavoisier 法文 pp398–403 的实际量度／质疑，优先定位 Lavoisier 所引锡煅烧封闭实验的最早文字，建立物料与气体产物双账本。**广轴**：追踪 1781 年 Dietrich 译本如何影响法语受众的阅读，或比较 Scheele §93 与 Ingenhousz 1779 植物实验的真正可复现操作。1775/1778 拉瓦锡原始法文版别研究保持待目视，不重复创造异文结论。
+
+**边界**：Issue #73 第一阶段独立审稿不得预读本轮作者侧正文或流程裁决，PR #66 保持 Draft 未合并，K127 继续暂停；不创建、触发、运行或启用 Actions/CI。
+
+状态：`FLOW_V1_11_DIRECT_PRIMARY_RECEPTION / REPLICATION_ESTIMAND_ALIGNMENT / MASS_ESCAPE_HYPOTHESIS_BOUNDED_REBUTTAL / VOLUME_YEAR_VS_PUBLICATION_YEAR / AUTHOR_NONBLIND_ONLY / NO_ACTIONS_CI`.
