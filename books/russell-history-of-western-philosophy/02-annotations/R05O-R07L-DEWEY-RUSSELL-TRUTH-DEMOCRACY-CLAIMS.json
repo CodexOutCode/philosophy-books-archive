@@ -1,0 +1,84 @@
+{
+  "batch": "R05-O × R07-L",
+  "schema_version": "0.1",
+  "status": "provisional_not_independently_reviewed",
+  "r05_previous": 51,
+  "r05_added": 2,
+  "r05_total": 53,
+  "r07_previous": 33,
+  "r07_added": 2,
+  "r07_total": 35,
+  "r01_unchanged": 202,
+  "r03_unchanged": 10,
+  "r06_unchanged": 55,
+  "claims": [
+    {
+      "id": "R07L-C01",
+      "focus": "Dewey1916 Democracy and Education explicitly reconstructs Plato's circular dependence of a just society to form correct moral knowledge and correct moral knowledge to found a just society; Comte1852 institutionally comparable self-confirming educational/public-opinion mechanism should be tested as a structural risk rather than historical direct influence.",
+      "russell_locator": "Russell1945 A History B1 PtII XIII/XIV Plato political wisdom certification; R05-N existing cross-source argument.",
+      "primary_locator": "S476 Dewey1916 ChVII §3 'The Platonic Educational Philosophy' author original modern transcription, ChVII §2 and ChVIII start; S473 Comte1852 French PDF real author dialog; S475 Mill1859 ChV original author.",
+      "strongest_reading": "Dewey explicitly praises Plato for attention to education discovering individual abilities and recognizing institutional conditions, while warning static class assignment and restricted interchange prevent knowledge self-correction. Comte gives some independent checks absent in a simple Plato model.",
+      "critical_pressure": "Educational reciprocity under an official criterion might reinforce selection bias; analogy does not prove Comte's scheme historically failed, nor a particular democratic education succeeds automatically.",
+      "positive_appraisal": "Real independent 1916 primary philosophical predecessor identifies the same structure previously independently hypothesized, correcting any claim project first discovered the abstract philosophical cycle.",
+      "revision_trigger": "Read Plato original Greek sections in R02, 1916 original print pages and 1852 Comte first print to test exact comparison, plus independent school governance history.",
+      "source_ids": [
+        "S476",
+        "S473",
+        "S475"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R07L-C02",
+      "focus": "Dewey1927 The Public and Its Problems separates affected publics' experiential knowledge of actual troubles from technical experts' causal knowledge of remedies; democratic legitimacy also contributes irreplaceable factual input and correction, beyond mere electoral permission, yet requires robust investigation and minority pathways.",
+      "russell_locator": "Russell1945 Plato knowledge/gov distinction and 1954 ethics speaker neutrality (old HWP/S472), cross-era conceptual comparator only.",
+      "primary_locator": "S477 Dewey1927 ChIV The Eclipse of the Public pp205–210 original author modern Gutenberg transcript of shoe wearer/expert, expert oligarchy, public debate, minority ideas, inquiry/publishing; ChVI social policies as working hypotheses; S476 Dewey1916 ChVII.",
+      "strongest_reading": "Not anti-expert or naïve majority worship. Inquiry by experts and actual public feedback are complementary; the pre-vote conditions for becoming a majority matter more than bare head-count.",
+      "critical_pressure": "Stakeholders can misdiagnose technical causes and external harms; public opinion can be manipulated; institutional designs for sampling, conflict, and rights not fully specified by metaphor.",
+      "positive_appraisal": "Expands Comte/Mill conversation beyond publicity and institutional licenses to what facts about human needs are missing without affected people.",
+      "revision_trigger": "Read Dewey1927 first edition page image, add historically grounded applications of participatory inquiry and representative safeguards, compare rival expertise theorists.",
+      "source_ids": [
+        "S477",
+        "S476",
+        "S475"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R05O-C01",
+      "focus": "Russell1945 Dewey chapter's 'inquiry replaces truth' critique and examples of military drill, bricklaying, Caesar history and future satisfaction are substantive but may omit the objective problem constraints of Dewey1938 and conflates propositions as inquiry-tools with beliefs as pleasurable end-states, a misattribution explicitly rebutted by Dewey1941 replying to Russell1940 (not 1945).",
+      "russell_locator": "Old Russell HWP BookIII PtII XXX Dewey full chapter third-party author HTML, esp pp around quotes and examples; Russell1940 book unexamined this batch but 1941 opponent explicitly cites it.",
+      "primary_locator": "S478 Dewey1938 Logic ChVI definition contextual 'indeterminate situation' and 'operational observations', third-party OCR; S479 Dewey1941 Journal of Philosophy 38(7):169–186 original author third-party web transcript Introduction I/III/V/VI, differentiates problem-satisfaction from personal satisfaction and proposition vs judgment; S476 original 1916 context.",
+      "strongest_reading": "Russell insists historical events are not alterable by satisfaction, valuable objective truth constraint. Dewey requires observed problem conditions, instrumental tentative propositions and evidence-based warranted judgments, not arbitrary manipulation for private desire.",
+      "critical_pressure": "A proposition warranted now might later be false; warrant/meaning/truth remain distinct live issues; original printed 1938 and 1941 text not visually collated and prior Russell1940 precise passage not independently read.",
+      "positive_appraisal": "Restores the contemporary interlocutor's actually written response and valuable distinction between epistemic warrant and independent truth, allowing a two-sided philosophical critique rather than ideological caricature.",
+      "revision_trigger": "Read Russell1940 An Inquiry into Meaning and Truth relevant pp401–408 and publisher 1941 original print pages with images, and Dewey's actual 1938 book critical edition.",
+      "source_ids": [
+        "S478",
+        "S479",
+        "S476"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R05O-C02",
+      "focus": "Dewey's publicly transcribed 27 May 1940 letter directly offered Russell a Barnes Foundation academic opportunity with choice of topic and 6000 dollar salary; McMaster archival history documents consequent Russell 1941 philosophy lectures partly underlying his 1945 History, establishing concrete mediation of a former philosophical critic in the work's creation but not editorial control over Dewey chapter.",
+      "russell_locator": "Russell 1945 A History final Dewey chapter friendly first paragraph and contentious truth/industrialism criticism; R01 Barnes lectures existing research no original classroom leaves added.",
+      "primary_locator": "S480 McMaster Archives May27 1940 actual full Dewey-to-Russell letter public transcription separately from curatorial introduction; McMaster curator 1941 Barnes course/1945 partial book connection, catalog records Barnes letters only metadata.",
+      "strongest_reading": "Academic freedom engagement and real institutional help bridge public politics, professional survival and existence of courses that fed the book. Interpersonal disagreement coexist with substantial support; book shows respect and strong criticism.",
+      "critical_pressure": "No direct evidence Dewey prescribed or ghostwrote Russell History chapters, Russell accepted offer due exclusively to Dewey, or Russell read 1941 author's technical rebuttal; archived 1940 letter is not an analysis of pragmatism.",
+      "positive_appraisal": "Supplies rare B2 transmission/actual institution history not inferred by juxtaposition; anti-anecdote political-social context grounded in authentic contemporaneous correspondence.",
+      "revision_trigger": "Open original McMaster letter images and Russell 1941 Barnes lecture surviving pages and response letters; verify archive metadata, examine autograph/printed edition before first-print claims.",
+      "source_ids": [
+        "S480",
+        "S479",
+        "S477"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    }
+  ]
+}
