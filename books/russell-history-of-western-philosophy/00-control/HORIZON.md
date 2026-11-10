@@ -121,3 +121,21 @@
 4. **历史传播线**：若新拿Poincaré1902法文或Einstein1921德国初版，检验约定论/物理几何真实影响链，不凭年份先后画箭头。
 
 **阻塞**：Kant A/B历史印页、Russell1897/1925/1945初印实体页、Einstein1921原德文和1898–1914具体转变稿、独立学术终审。研究继续以原Russell通史为中心，R05新增4张，R03/R06旧卡不重复统计。新FLOW F15对观点变化做“连续—改变—中介—作者后来表述”的弹性追踪。
+
+## R05-J：逻辑构造—中性心物—因果传播—结构知识的长线研究图（2026-11-10）
+
+**真正得到的多作者原著联结**：
+- Russell1914 [外部世界知识](https://www.gutenberg.org/cache/epub/37090/pg37090-images.html)序言直接致谢Whitehead，说明外物的“构造而非推断”；与Whitehead1920 [自然概念](https://www.gutenberg.org/cache/epub/18835/pg18835-images.html)事件/可识别对象和“反自然二分”有历史文本桥，**却不能**把Whitehead对Einstein广相/非均匀空间的实际争议变成三人完全一致。
+- James1904 [意识存在吗](https://psychclassics.yorku.ca/James/consciousness.htm)否定独立意识质料，**保留认识功能、反对普遍同质的万物材料**；Russell1921 [心灵分析](https://www.gutenberg.org/cache/epub/2529/pg2529-images.html)承认感觉/意象与物理/心理的因果规则有相交却并非完全同一，心/物均是组织构造。
+- Russell1927 [物质分析](https://www.gutenberg.org/files/77427/77427-src/77427-src.htm)真读Ch XX p217/XXIV p249/XXX/XXXVII：从知觉扩展至独立外部因果事件和复杂因果结构相似是**可错假说**，有因果线稳定的信息传播价值，但不是由“一切有不同结果就有不同原因”自动严格证明空间同构。
+- Russell1945 [西方哲学史最后章](https://erenow.org/common/a-history-of-western-philosophy/77.php)对“物质是事件束、物理和心理趋向中性一元论”的历史叙述实际有上述原著来源，却经高度压缩；量子本体论并非直接实验定理。参[研究正文](../02-annotations/R05-j-russell-1914-1921-1927-event-mind-matter.md)。
+
+**真正的反例方向**：Newman1928 [Mind原刊书目](https://academic.oup.com/mind/article-abstract/XXXVII/146/137/950641)真实存在，反对纯抽象结构所能传递的实质知识；**还没有直接读1928原论文**。现代Pashby2015[非正式草稿](https://philsci-archive.pitt.edu/11696/1/RussellResponseAPA.pdf)（网页版PDF可抽文本、截图失败、本人标“不准无许可引用”）与Eilan2015[大学摘要](https://wrap.warwick.ac.uk/id/eprint/87501/)提供不同方向，不能说两者定下胜负或已经完成学术终审。优先拿Newman真正原刊全文/作者回信，若得不到先转新主题。
+
+**研究视野展开**：
+1. **R05-K×R07科学和价值**：Russell1945末章“科学研究不能规定最终价值”与其1927/1928伦理原著以及他对Nietzsche、Kant、社会政治的评论交叉。遵循F16“经验可证事实≠价值规范有无论据”，保持科学理论成就和伦理证成不同，不只做人格批评。
+2. **R05-J2结构实在论**：获取Newman1928 *Mind*原刊pp137–148、Russell本人回信/1940相关后续；重点核“仅域大小/纯关系重排”与“有经验约束的因果线/关系类型”区别。**不重复第N轮只谈物质是事件群**。
+3. **R03感知空间和外物关系**：Kant A/B空间作为经验条件与Russell1927知觉—物理空间结构映射/1925测量的差异，按跨作者原典真正比较，不把Kant条件当实验公理或Russell假设当已证定理。
+4. **R06因果命题身份**：从中世纪`causa totalis`回看Russell1921对单一具体原因的批评、1927半独立causal lines，不宣称直接历史传承无证。
+
+**扩展FLOW F16**：区别逻辑可构造对象、物理因果假设、结构信息的具体指称与心物理论的本体论选择；优先选择有真读新原典的侧枝而非重复审核。原PR Draft不合并禁Actions/CI，历史首印、独立学术终审仍blocked。
