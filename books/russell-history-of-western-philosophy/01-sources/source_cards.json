@@ -4237,6 +4237,90 @@
       "read_scope": "2026-11-10 R05-I read Stanford Encyclopedia Kant's Views on Space and Time revised April2022 introduction §§1–4 distinct space-time ontology, origin/content of spatial representation, transcendental arguments for geometrical cognition, historic Newton/Leibniz dispute and B1787 spatial transcendental exposition. Independent modern scholarship with explicit contested interpretations, not ancient author evidence.",
       "supports": "A defensible warning that the formal geometry vs physical empirical dichotomy does not exhaust Kant's distinct transcendental spatial cognition question, while Kant's specific Euclidean and three-dimensional assumptions remain historically substantive.",
       "does_not_support": "Every softened neo-Kantian reconstruction fully defended, any original manuscript collated or project final peer review performed."
+    },
+    {
+      "id": "S456",
+      "type": "Russell_1914_Our_Knowledge_of_External_World_author_original_work_1922_reissue_Gutenberg_transcription",
+      "url": "https://www.gutenberg.org/cache/epub/37090/pg37090-images.html",
+      "additional_urls": [
+        "https://plato.stanford.edu/entries/whitehead/"
+      ],
+      "access": "DIRECT_RUSSELL_AUTHOR_1914_ORIGINAL_WORK_IN_1922_REISSUE_LATER_TRANSCRIPTION_NOT_VISUAL_FIRST_1914_PRINT",
+      "read_scope": "2026-11-10 R05-J directly read online full author 1914 Russell Lowell lectures via 1922 London George Allen & Unwin reissued publication (cover says first Open Court1914; reissued1922), Preface lines65–76 credits Whitehead construction rather than inference, points instants and things, predicts PM vol4 and credits Wittgenstein unpublished pure logic, and Lectures III–IV about perspectives, sensibilia sense-data and constructing physics space/time/matter. Author admits construction not yet known in detail. Separate SEP Whitehead independently confirms proposed PM vol4 geometry never appeared, no claim of having read actual 1914 leaf.",
+      "supports": "Russell's explicit Whitehead influence as author self-witness and provisional logical-construction program, absence of independent derivation of all external existence.",
+      "does_not_support": "Planned Whitehead PM IV ever published or read 1914 first impression, absence of empirical assumptions, all proposed constructions proven."
+    },
+    {
+      "id": "S457",
+      "type": "William_James_1904_Does_Consciousness_Exist_author_primary_journal_text_York_classics_later_transcript",
+      "url": "https://psychclassics.yorku.ca/James/consciousness.htm",
+      "additional_urls": [
+        "https://www.jstor.org/stable/2011942"
+      ],
+      "access": "DIRECT_WILLIAM_JAMES_1904_AUTHOR_ENGLISH_ORIGINAL_JOURNAL_ARTICLE_TEXT_MODERN_YORK_UNIVERSITY_TRANSCRIPTION_NOT_ORIGINAL_JOURNAL_PAGE_IMAGE",
+      "read_scope": "2026-11-10 R05-J directly read William James Does 'Consciousness' Exist? 1904 Journal of Philosophy Psychology Scientific Methods Vol1 No18 pp477–491 full modern text; opening 'consciousness not a separate entity but a function knowing', §§I and V pure experience same occurrence can be both knower/known in different relational contexts, §V expressly 'there is no general stuff of which experience at large is made', not universal homogeneous substance. JSTOR publisher confirms 1904 historical metadata only, not scanned original page directly inspected.",
+      "supports": "James's actual qualified rejection of distinctive consciousness substance and preservation of knowing function, plural specific experienced natures, original later borrowed by Russell1921.",
+      "does_not_support": "Conscious experiences do not occur, all physical events have identical inner properties, James and Russell identical theories or exact original 1904 printed versions collated."
+    },
+    {
+      "id": "S458",
+      "type": "Whitehead_1920_The_Concept_of_Nature_original_author_English_modern_Gutenberg_transcription",
+      "url": "https://www.gutenberg.org/cache/epub/18835/pg18835-images.html",
+      "access": "DIRECT_WHITEHEAD_1920_AUTHOR_ENGLISH_FULL_WORK_MODERN_GUTENBERG_TRANSCRIPTION_NOT_PHYSICAL_FIRST_IMPRESSION",
+      "read_scope": "2026-11-10 R05-J directly read Whitehead 1920 The Concept of Nature Preface lines34–55 against bifurcation of nature, events/objects; Chapter II theories of bifurcation, Chapter VII objects enduring recognizable ingredient in unique events, Chapter IX fundamental event relations. Preface specifically criticizes Einstein's theory of nonuniform space and special role of light signals while acknowledging tensor relativity merits. His statements not identical to Russell1927's stimulus/percept causal reconstruction; Russell1914 acknowledgment predates 1920 book.",
+      "supports": "Independent collaborator author events/objects process construction and nonidentical approach to Einstein physics, contextualizes author-documented influence without fabricated agreement.",
+      "does_not_support": "Whitehead1920 directly supplied his as-yet-unwritten text to Russell1914 or agreed entirely with Einstein relativity and Russell1927/1945 neutral monism."
+    },
+    {
+      "id": "S459",
+      "type": "Russell_1921_The_Analysis_of_Mind_original_author_book_English_Gutenberg_full_transcription",
+      "url": "https://www.gutenberg.org/cache/epub/2529/pg2529-images.html",
+      "access": "DIRECT_RUSSELL_AUTHOR_1921_ORIGINAL_WORK_FULL_MODERN_DIGITAL_TEXT_NOT_1921_FIRST_IMPRESSION_FACSIMILE",
+      "read_scope": "2026-11-10 R05-J read original Russell 1921 Analysis of Mind Muirhead Library preface, Lectures I recent consciousness criticisms, V psychological and physical causal laws lines578–590, VIII sensations and images, XV conclusion lines1746–1865. Direct acknowledgement William James and American New Realists, sensations belong to both kinds of causal laws, images mnemonically caused, physics and psychology group same particulars in different relations, uncertainty whether psychological laws can be reduced to physiology, matter and mind constructions not primitive independent substances.",
+      "supports": "Russell1921 own nuanced neutral monism and distinction of subjective/image/physical/psychological causal laws; continuity with James while retaining empirical unknowns.",
+      "does_not_support": "Russell proved psychology fully reduced to physiology or destroyed the existence of conscious mental events, 1921 actual printed leaf variants collated."
+    },
+    {
+      "id": "S460",
+      "type": "Russell_1927_The_Analysis_of_Matter_original_author_US_UK_imprint_full_Gutenberg_source_transcription",
+      "url": "https://www.gutenberg.org/files/77427/77427-src/77427-src.htm",
+      "access": "DIRECT_RUSSELL_AUTHOR_1927_ORIGINAL_BOOK_TEXT_DIGITIZED_2025_GUTENBERG_WITH_PAGINATION_NOT_PERSONAL_FIRST_PRINT_IMAGE_COLLATION",
+      "read_scope": "2026-11-10 R05-J read Russell Analysis of Matter Preface 1927 quantum uncertainty and not professional physicist; Chapters I interpretation/formal and experiential premises, XX p216–217 causal continuity external events explicitly hypothesis cannot be demonstrated, XXIV p249 relation isomorphism/structural similarity assumed as empirical postulate not proved, XXX p313ff approximately semi-independent causal lines preserve information, XXXVII p382ff mental/physical grouping, XXXVIII p394–402 physics structural properties vs intrinsic and necessary assumptions. Project Gutenberg source transcription displays 1927 first imprint but researcher did not inspect full original historical printed leaf/variant collation.",
+      "supports": "Primary 1927 more conditional causal theory of perception and event ontology, epistemic limits of inferred extramental structure and contemporary quantum uncertainty.",
+      "does_not_support": "Causal/structural postulate already deductively established, physical phenomena independently prove neutral-monist ontology, all present-day physics truths known in1927, Newman1928 had been read in1927."
+    },
+    {
+      "id": "S461",
+      "type": "M_H_A_Newman_1928_Mr_Russells_Causal_Theory_of_Perception_Mind_original_publisher_bibliography_only",
+      "url": "https://academic.oup.com/mind/article-abstract/XXXVII/146/137/950641",
+      "additional_urls": [
+        "https://www.jstor.org/stable/2249202"
+      ],
+      "access": "ORIGINAL_1928_JOURNAL_PUBLISHER_METADATA_ONLY_ARTICLE_FULL_TEXT_NOT_DIRECTLY_READ",
+      "read_scope": "2026-11-10 R05-J original publisher catalogue verifies M.H.A. Newman I.—Mr Russell's Causal Theory of Perception, Mind 37(146) April1928 pages137–148 DOI10.1093/mind/XXXVII.146.137, source full text was inaccessible via web; secondary Pashby/Eilan separately read at unequal access levels for structure objection. NO Newman original article paragraphs or first print page screenshot available.",
+      "supports": "Historical existence and chronology of 1928 published critic (before Russell1945 but after Russell1927); a concrete target for future first-hand primary reading.",
+      "does_not_support": "Newman's exact premise arguments independently read or quoted, all reader's objections settled, any 1945 intentional suppression by Russell."
+    },
+    {
+      "id": "S462",
+      "type": "Thomas_Pashby_2015_Understanding_Russells_Response_to_Newman_nonfinal_draft_text_pdf_limited_use",
+      "url": "https://philsci-archive.pitt.edu/11696/1/RussellResponseAPA.pdf",
+      "access": "MODERN_ACADEMIC_PUBLIC_NONFINAL_DRAFT_EXTRACTED_PDF_TEXT_ONLY_SCREENSHOT_FAILED_DO_NOT_CITE_WITHOUT_AUTHOR_PERMISSION",
+      "read_scope": "2026-11-10 R05-J accessed web text extraction of Pashby 2015 original research draft pp1–4, summary opposing view that Russell's 1927 structure thesis was fully demolished; argues distinction pure abstract structural cardinality claim and structured relations anchored by perceptual intensional properties, and author’s separate Russell-Newman exchange. Attempted web screenshots of PDF p0/4 failed Request Rejected; PDF author says 'draft please do not cite without permission'. Use only as private research lead without verbatim quotations or public scholarly citation to draft; retrieve authorized final published version before public use.",
+      "supports": "Existence of one defensible rival interpretation of 1928 objection, keeping historical outcome provisional instead of mere Russell loses.",
+      "does_not_support": "Newman1928 author text directly read, authorized public full scholarly citation permission granted, author's draft arguments independently fully verified by this project."
+    },
+    {
+      "id": "S463",
+      "type": "Naomi_Eilan_A_Relational_Response_to_Newmans_Objection_2015_Warwick_repository_academic_abstract_only",
+      "url": "https://wrap.warwick.ac.uk/id/eprint/87501/",
+      "additional_urls": [
+        "https://onlinelibrary.wiley.com/doi/abs/10.1111/theo.12037"
+      ],
+      "access": "DIRECT_WARWICK_UNIVERSITY_MODERN_2015_PUBLISHED_PAPER_METADATA_AND_ABSTRACT_ONLY_NOT_FULL_AUTHOR_ARGUMENT",
+      "read_scope": "2026-11-10 R05-J read Warwick repository abstract and Wiley publisher indexing for Naomi Eilan A Relational Response to Newman's Objection to Russell's Causal Theory of Perception (2015) Theoria 81(1)4–26, published online2013; proposes extending Newman argument against causal theories of perception and a relational rather than causal response. Full accepted PDF linked but not directly read this turn.",
+      "supports": "Specialist alternate perspective emphasizing structural objection may extend to causal perception theories, demonstrates 1928 history is still an open debate.",
+      "does_not_support": "Newman primary text read, Eilan full argument directly reviewed, all Newman objections decisive or unanimously accepted."
     }
   ]
 }
