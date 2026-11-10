@@ -89,6 +89,25 @@ Beretta1993 *The Enlightenment of Matter* Chapter One（公开全文的**书印p
 
 **工程纪律**：只进入 `research/issue73-nonblind-source-audit-20261105` 分支；PR#66主作者分支只同步FLOW/HANDOFF/验收摘要。独立Issue#73盲审阅读材料不增加作者侧主文；不修改冻结PR、不合并、不运行/创建/启用/触发Actions/CI。
 
+
+## 5. 本轮追加：已经找到Boyle1673作者原文，核清Morhof的关键引述并修订反方模型
+
+经Newton Chymistry历史书目核定：Robert Boyle, *Essays of the Strange Subtilty, Great Efficacy, Determinate Nature of Effluviums*, 并附 *New Experiments to Make Fire and Flame Ponderable* 与 *A Discovery of the Perviousness of Glass to Ponderable Parts of Flame*, London: W. G. for M. Pitt, **1673**。高校古籍数字馆藏：https://digital.library.wisc.edu/1711.dl/FGPCX5XSXWLX684 ，书目交叉证实 https://newton.dlib.indiana.edu/bibliography 。
+
+**实际直接读到1673历史作者文本（现代平台转录，并非1673原印图）**：https://www.alchemy-texts.com/book/essays-of-the-strange-subtilty-great-efficacy-determinate-nature-of-effluviums/ ，专门附篇原作者印页**68—71**，实际连续阅读`A Discovery of the Perviousness of Glass`之附注/Corollary开头。高校原版书目确认1673出版物存在，但威斯康星图片阅读器在本轮拒绝请求，所以本证据为`BOYLE_1673_AUTHOR_TEXT_LATER_TRANSCRIPTION_READ`，**不是**`1673_FIRST_PRINT_PAGE_VISUALLY_VERIFIED`。
+
+**精确原文义读：** Boyle p68明确限定，其此前试验所得结论只涉及某些`ponderable parts of Flame`，并特意**不赞同**“普通空气、汞、各种化学液体都容易穿透玻璃”的断言，因为他专门作的实验与这些断言不符。其后p69以`strainer`（筛子）的类比区分粗粒和微粒通行，并在p69—70提出**高温可能拓宽玻璃可通行程度**的备择假说。p71又谨慎拒绝从玻璃直接推所有金属容器也可透这种粒子，承认未完成其银器试验。此种限制是作者本人主动写的，不是我们为他作的宽容解释。
+
+**由此能够正面验证Morhof1683 pp48—49在引用Boyle时的核心语义**：现代公开作者原文的可见句义确实与Morhof当时转引一致。特别有用的研究纠错是：**Boyle在化学史中并非无条件`GLASS_POROUS_TO_EVERYTHING`的简化立场**；他的特定说法是`MATERIAL_CLASS_SPECIFIC / HEAT_DEPENDENT / BOUNDED_BY_TESTS`。不过该解释本身（某种火焰微粒实际作为增重物质）仍未由现代源追踪实验支持，不能由于Boyle善于设定结论范围就顺便判其氧化机理正确。
+
+**三条更新后的可证史学命题**：
+1. `BOYLE_1673_SCOPE_SELF_LIMITATION_CONFIRMED_IN_AUTHOR_TEXT`：是；严格版次限定为现代历史原文转录。
+2. `MORHOF_1683_CORRECTLY_REPORTS_BOYLE_REJECTING_EASY_MERCURY_AIR_PENETRATION`：支持较强；莫尔霍夫原印p48–49已目视，Boyle作者文转录p68–69实际读到。尚待Boyle1673原印图并排字符审。
+3. `SAME_BARRIER_BEHAVIOR_FOR_FIRE_AIR_MERCURY`：否。不同介质/温度/压差的通过不能由一项观察外推，更不能从一个材料有孔便推出玻璃封闭称重实验一定失效。
+
+**与Chérubin的贡献评价**：即使他批评Boyle使用了过强的玻璃“绝对无孔”主张，仍不能因此取消其发现整体称重对照缺失的设计价值；只需要更严格区分`PHILOSOPHICAL_NOPOROSITY`、`PRACTICAL_SEAL_FOR_THIS_EXPERIMENT`和`EXECUTED_MASS_BALANCE`。**后者依然无Chérubin本人读数证据**。下一高收益史料是Boyle1673大学原印p68–70图、Chérubin1679 p343–350法文原印图，以及实际1777 Gobet p215。
+
+
 ## 来源链接
 1. Morhof1683 ZB Zürich实际原印p41–49：https://www.e-rara.ch/download/pdf/11817167.pdf ，总书 DOI https://doi.org/10.3931/e-rara-39842 。
 2. Beretta1993 Chapter One p21 note68：https://www.academia.edu/40727085/The_Enlightenment_of_Matter_The_Definition_of_Chemistry_from_Agricola_to_Lavoisier 。
