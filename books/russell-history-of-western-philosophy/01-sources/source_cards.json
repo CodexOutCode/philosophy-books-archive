@@ -4321,6 +4321,42 @@
       "read_scope": "2026-11-10 R05-J read Warwick repository abstract and Wiley publisher indexing for Naomi Eilan A Relational Response to Newman's Objection to Russell's Causal Theory of Perception (2015) Theoria 81(1)4–26, published online2013; proposes extending Newman argument against causal theories of perception and a relational rather than causal response. Full accepted PDF linked but not directly read this turn.",
       "supports": "Specialist alternate perspective emphasizing structural objection may extend to causal perception theories, demonstrates 1928 history is still an open debate.",
       "does_not_support": "Newman primary text read, Eilan full argument directly reviewed, all Newman objections decisive or unanimously accepted."
+    },
+    {
+      "id": "S464",
+      "type": "Bertrand_Russell_1910_The_Elements_of_Ethics_Section_VI_original_author_text_search_index_excerpt_not_first_print_page_image",
+      "url": "https://fair-use.org/bertrand-russell/the-elements-of-ethics/section-vi",
+      "access": "SEARCH_INDEXED_AUTHOR_TEXT_PARAGRAPHS_DIRECTLY_READ_WEB_HTML_VIEWER_ONLY_FRAMEWORK",
+      "read_scope": "2026-11-10 R05-K original author section VI indexed paragraphs §§37–43 read. §37 explicitly concedes some ultimate immediate intrinsic value disagreement cannot be proven away but most practical disagreements derive from mistakes; §§39/43 distinguish intrinsic good from objective right actions and encourage clearer thinking. Opening ordinary webpage fetch returned bare framework, so this is search-index-readable original author text, not personally viewed 1910 first print or guaranteed full page HTML.",
+      "supports": "1910 Russell accepted irreducible ultimate differences yet retained objective ethical theory and defended remediable moral disagreements; evidence against overly simple immediate switch narrative.",
+      "does_not_support": "Direct photograph or page verification of 1910 original impression; Russell already adopted 1935 emotivism or all value disputes demonstrably resolvable."
+    },
+    {
+      "id": "S465",
+      "type": "Bertrand_Russell_1935_Religion_and_Science_Chapter_IX_Science_and_Ethics_author_web_transcription",
+      "url": "https://russell-j.com/beginner/Religion_and_Science_1935-TEXT.HTM",
+      "access": "ORIGINAL_AUTHOR_WORK_MODERN_WEB_TRANSCRIPTION_CHAPTER_IX_DIRECT_SELECTED_TEXT",
+      "read_scope": "2026-11-10 R05-K directly read chapter 9 Science and Ethics web lines751–792 and relevant subsequent value/wishes material; distinction scientific methods for means and no scientific adjudication of ends; Bentham equal pleasure vs Nietzsche great man explicitly at lines770–775; ethical meanings as optative wishes and legislator/preacher at lines775–792. Source transcription includes OCR typographic defects; not 1935 first-impression scan.",
+      "supports": "Russell explicitly developed his noncognitivist position, acknowledged change in views and presented Bentham/Nietzsche disagreement before his 1945 HWP fictional Buddha/Nietzsche debate.",
+      "does_not_support": "Empirical demonstration that objective ethics cannot exist; original 1935 first printing exact collation; proof Russell never returned to different metaethical theory later."
+    },
+    {
+      "id": "S466",
+      "type": "Stanford_Encyclopedia_Philosophy_Russells_Moral_Philosophy_revised_2026_05_03_modern_scholar_full_HTML_selected_sections",
+      "url": "https://plato.stanford.edu/entries/russell-moral/",
+      "access": "MODERN_SCHOLARLY_2026_REVISED_ENTRY_SELECTED_SECTIONS_DIRECT_HTML",
+      "read_scope": "2026-11-10 R05-K read entry overview and selected parts §§8.2 and 8.4–8.5 on Russell optatives, disappearing disagreement, and logical validity/embedded Geach problem; entry metadata confirms 2026-05-03 substantive revision and describes 1922 error theory and 1954 temporary reversion, neither Russell original item directly read this batch.",
+      "supports": "An actual informed specialist counterargument that later Russell's optative emotivism can answer some dispute objections yet faces complex conditional inference difficulties; historians find multiple ethical position changes.",
+      "does_not_support": "Independent full editorial adjudication of Russell; firsthand Russell1922 manuscript or 1954 book; philosophical consensus that Russell's metaethics is entirely false."
+    },
+    {
+      "id": "S467",
+      "type": "Immanuel_Kant_Groundwork_GMS_1786_Second_Edition_English_Student_Translation_AA4_422_429_original_work_translation",
+      "url": "https://groundlaying.appspot.com/html/gms1786v_student_styled_white.html",
+      "access": "DIGITALLY_EDITED_ENGLISH_STUDENT_TRANSLATION_IDENTIFIED_1786_SECOND_EDITION_NOT_GERMAN_ORIGINAL_FIRST_PRINT",
+      "read_scope": "2026-11-10 R05-K directly checked English translation AA4:422 and AA4:429 fake/lying promise to repay and not merely borrowing. Also preface AA4:388 distinguishes empirical from purely rational moral philosophy. Not original 1785 or 1786 German facsimile or critical apparatus.",
+      "supports": "Concrete author-grounded argument that Kant loan example hinges on knowingly deceptive promise and consent, allowing scholarly factual correction of Russell's broad paraphrase without settling all normative issues.",
+      "does_not_support": "Kant's entire categorical imperative demonstrably valid or Russell1945 first edition page directly examined."
     }
   ]
 }
