@@ -1,0 +1,81 @@
+{
+  "batch": "R05-M × R07-J",
+  "schema_version": "0.1",
+  "status": "provisional_not_independently_reviewed",
+  "previous_r05_claims": 47,
+  "added_r05_claims": 3,
+  "total_r05_claims": 50,
+  "previous_r07_claims": 29,
+  "added_r07_claims": 1,
+  "total_r07_claims": 30,
+  "r03_claims_unchanged": 10,
+  "r06_claims_unchanged": 55,
+  "claims": [
+    {
+      "id": "R05M-C01",
+      "focus": "Russell1954 defines good via desire satisfaction and uses comparable intensity and compossibility to argue cooperation often raises total good; this is a substantive egalitarian valuation and interpersonal aggregation assumption, not scientific proof that every desire has cardinal comparable weight.",
+      "russell_locator": "S472 Russell Human Society 1992 web reflow of 1954 Part I IV printed pp51–59, especially pp55–56 equal-intensity desirers / twelve chocolates and pp58–59 compossible desires.",
+      "primary_locator": "S472 original-author selected text 1954 reprint and S466 SEP 2026 §11 historical analysis; S471 Hume 1751 reason and sentiment original author contrasting approach.",
+      "strongest_reading": "Cross-person equal treatment and synergy/peace intuitively improve real aggregate satisfactions; Russell explicitly qualifies peace/cooperation with exceptions and separates terminal value from instrumental value.",
+      "critical_pressure": "Intensity equalization, effects of socially adapted/forced preferences, and equal weighting among humans have independent normative and measurement requirements; formal compossibility alone neither guarantees just distribution nor global optimum.",
+      "positive_appraisal": "Restores Russell's explicit concrete allocation example and non-naive acknowledgment of instrumental dependence, avoiding slogan-only subjectivism critique.",
+      "revision_trigger": "Collate 1954 first printing pp51–59 and read contemporary decision-theory/social-choice critiques; identify evidence for non-arbitrary interpersonal valuations.",
+      "source_ids": [
+        "S472",
+        "S466",
+        "S471"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R05M-C02",
+      "focus": "Russell1954 IX proposes partly truth-apt ethical statements with formal definitions linking approval, beneficial predicted effects, and right action; X separately demands speaker-invariance, broader moral community and reference to all sentient beings. Valid conditional factual comparisons are not demonstrations of the chosen total-good standard's ultimate objectivity or political mandate.",
+      "russell_locator": "S472 Russell Human Society Part I VIII pp100–109, IX pp110–118 especially 115–118 and X pp119–128 especially 123–125; preface pp7–11 distinguishes motive and instrumental reason.",
+      "primary_locator": "S472 Russell original-author text 1992 reprint with 1954 chapters; S466 2026 specialist SEP §11 corroborates but does not replace original.",
+      "strongest_reading": "Ethics can contain empirically true or false evaluative claims under a publicly speaker-independent and consequence-sensitive rule even when emotions ground its meaning, giving real rational debate a role.",
+      "critical_pressure": "Definitions alone cannot authorize the norm they define; interests cannot be determined without factual/epistemic decisions; speaker-neutrality ≠ reliable knowledge ≠ legitimate authority. Post-1954 reversal relies on secondhand SEP, not letters.",
+      "positive_appraisal": "Russell explicitly addresses real authority conflicts instead of pretending the taste of one faction is objectively true, and goes beyond a majority-approval relativism to all sentient beings.",
+      "revision_trigger": "Compare authorized 1954 print to 1992 user-uploaded web transcription, and access postpublication authored retractions and ethically expert review.",
+      "source_ids": [
+        "S472",
+        "S466",
+        "S470"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R05M-C03",
+      "focus": "Russell1954 Part II chapter Scientific Technique and the Future recognizes peaceful nuclear science advantages and catastrophic outcomes under competitive militarized incentives, undermining a simple 'technical progress entails moral progress' reading; predictive examples are historical not contemporary empirical validation.",
+      "russell_locator": "S472 Part II Ch VI printed pp208–211 on atomic power, military competition, scientific techniques and social adaptation.",
+      "primary_locator": "S472 Russell reprint original author section and S355 Mill1865 Part I scientist/educational authority criticism as conceptual comparator.",
+      "strongest_reading": "Scientific advances are practically potent but their consequences depend on institutional alignment and human desires, a valuable internal bridge between Russell's metaethics and political history.",
+      "critical_pressure": "No causal quantitative forecast or contemporary historical success measure is provided here, and an author not claiming science decides ends should not be caricatured as one who once did.",
+      "positive_appraisal": "Preserves his positive account of medicine/energy alongside risks of weaponization and power rivalry.",
+      "revision_trigger": "Read Russell1954 first print/1955 revision and independent contemporaneous policy and scientific records before evaluating forecasts.",
+      "source_ids": [
+        "S472",
+        "S355"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R07J-C01",
+      "focus": "Mill1865 grants expert epistemic deference and praises Comte's scientific integration while warning that organized spiritual authority over curricula, individual duties and research agenda can yield unaccountable control even when excluded from temporal government; Russell1954 speaker-invariant universal ethical standard is not itself a democratic authorization mechanism.",
+      "russell_locator": "S472 Russell1954 Part I X pp119–128 'Authority in Ethics' speaker-invariance and all sentient being criterion; original R07-H Comte study explicitly separate.",
+      "primary_locator": "S355 Mill1865 original author Auguste Comte and Positivism Part I sections near paragraphs on spiritual power/deference and education, Part II later science freedom and intellectual domination; S472 Russell original-author comparative target.",
+      "strongest_reading": "Epistemic expertise matters and public education needs trained philosophers/scientists; Mill accurately registers Comte's formal spiritual/temporal separation, yet warns of de facto governance through monopoly of moral teaching and reputational pressure.",
+      "critical_pressure": "Mill's representation of Comte is itself an interpretative secondary witness to Comte; formal freedom of speech and printing in Comte design must be preserved; cannot claim Russell directly borrowed Mill's exact institution critique in 1954.",
+      "positive_appraisal": "A genuine original-author institutional counterargument to the move from objective criteria and technical knowledge to the entitlement to govern what others should believe.",
+      "revision_trigger": "Directly check corresponding Comte 1852-54 French and original first printing page, Russell1954 first print, Mill1865 print vs 2005 digitized English.",
+      "source_ids": [
+        "S355",
+        "S472"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    }
+  ]
+}
