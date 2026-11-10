@@ -1764,3 +1764,11 @@ PR #66保持Open/Draft未合并；Issue #73首轮无人指派的审稿流程不�
 最新**非盲**主文`books/kant-critique-of-pure-reason-1781-1787/02-research/kant-morhof-1683-direct-cherubin-glass-porosity-countermodel-guyton-1778-volume-audit-20261111.md`（最新commit `09806a9`，隔离分支`research/issue73-nonblind-source-audit-20261105`）。原始历史页图已从瑞士e-rara **目视1683 Morhof印页41—43、47—49**：他直接点名Chérubin1679玻璃论文，指出玻璃有孔不等于常态普通空气必然可渗入，玻璃腐蚀也不等于完好玻璃穿透。更重要的是他pp48—49所引Boyle的限缩已由**Boyle1673作者原文数字转录p68—71独立核实**：Boyle仅声称特殊受热情形某些`ponderable parts of Flame`穿透，并不认同汞/普通空气/许多化学液体易透；Boyle1673初版印页图仍未取得。**绝对无孔论证可能不足，不会使一个实验条件下可靠全瓶密封称重的设计自动无效。** 仍没有Chérubin1679自己已做全瓶前后称重的数字。
 
 书目新风险：Guyton1778`Élémens`的`III p177`（Beretta注68与Wellcome三卷本）与Tyburce2010的`IV p177`矛盾；未见1778原印p177，应优先核卷三，不虚构判断。下一实际任务从Chérubin1679 pp343+、Gobet1777 p215与Boyle1673 pp68–71原始图开始，实做当事人的限定语与时态比较；Lafont2016后页、Smithsonian Rey1630尾页继续挂起。此前Gallay2021望远镜研究仍有价值，但不得由同一个人完成过光学器械，推定他也完成化学称重。PR#66仍Open/Draft，Issue#73仍无真正盲审交付，K127暂停，不用Actions/CI。
+
+## 2026-11-11｜原典接力：热学开放、物料封闭与量热器检漏不再混算
+
+**主稿**：`books/kant-critique-of-pure-reason-1781-1787/02-research/kant-lavoisier-1789-caloric-operational-closure-calorimeter-guyton-theory-credit-20261111.md`，非盲分支`research/issue73-nonblind-source-audit-20261105`，commit `0f5f1ce`。完整读Lavoisier1789作者法文数字转录卷I p5—7／卷II p387—402；**1789初版目标印页图本轮未实际目视**。新发现作者p393—394直接要求中外层**注水检漏**、燃烧与呼吸的量热器在p396—399专门让气体流进流出且修正热量；不是所有实验都要求热量或物料零交换。p5—6`calorique`名称可指非物质排斥原因，而p7物理解释仍以可透所有容器的微细物质叙述。不可凭此声称`caloric`是真实现代粒子或锡灰密闭称重必漏物质。
+
+**新增广轴史料**：Scheler1985 Persée印页122对Guyton/Lavoisier1774/1777互寄书信有明确通信集日期与页码；1787-03-04 Meusnier信经Beretta1993/2017引显示双方在Guyton未完全改宗时已共同改革名称。`SCIENTIFIC_CREDIT`、`COLLABORATIVE_PUBLICATION`、`THEORY_ACCEPTANCE`需要分开。没有直接看到这些信件手稿页。
+
+**下一轮有价值的行动**：寻找1780 Laplace–Lavoisier冰量热器原始《Académie des sciences》论文并比较1789第二卷第三章的检漏与数据；如Guyton1778卷III p177原印图可用，则解前轮Beretta III vs Tyburce IV脚注问题。Chérubin1679原书p343／Gobet1777节录p215／Boyle1673初刊p68–70仍是实页障碍，避免又靠名字或馆藏著录当完成。K127暂停，Issue#73独立审稿不得读此非盲主稿，PR#66 Open/Draft不合并，无Actions/CI。
