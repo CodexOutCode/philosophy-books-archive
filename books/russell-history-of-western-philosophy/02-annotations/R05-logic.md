@@ -164,3 +164,9 @@
 旧R05-C04现得到真正新原典：Kant A1781 A716与B1787 B15–16两个不同位置的7+5=12；Frege1884《算术基础》§5反康德、§6揭Leibniz证明2+2=4未交代结合律、§88分析判断可扩知识、§89部分肯定Kant、§90自认完整逻辑证明未完成；Russell1919 Ch XIII/XVII/XVIII自己承认无穷公理/可约性/逻辑真理定义的实质困难。这不是断言Kant已赢回整个数学，也不是抹除Frege/Russell形式化成就；而是具体检验1945 HWP“disproved Kant”与“merely verbal”强措辞的成立范围。
 
 [新R05-H论文](R05-h-kant-frege-russell-arithmetic-epistemology.md)｜[四面矩阵](../03-comparisons/R05H-KANT-FREGE-RUSSELL-FOUNDATIONS-MATRIX.md)。R05新增四张provisional研究卡，原R05-C04保留其状态；R03交叉入口已回链。
+
+## R05-I｜从数学的知识论走向几何/科学：Russell1897、1925、1945如何改变立场（2026-11-10）
+
+新增对读[1897《几何学基础论》](https://www.gutenberg.org/files/52091/52091-h/52091-h.htm)的真实作者前言、Ch II、Ch III及结论：早已承认非欧几何可自洽、欧氏特殊公设须经验决定，同时仍认为射影/度量某些条件是先天必需；[1925《相对论ABC》](https://www.gutenberg.org/files/67104/67104-h/67104-h.htm) Ch VII/XII接受实际物理几何由测量决定，也承认坐标规约/张量语言与光、标准尺经验规律的互相解释；1945《西方哲学史》康德章第160–166行把纯公理几何/实践几何区分得非常清楚，但由此断言整个康德先验空间论证已解决有待限制。
+
+第三方原作者[Einstein1921《几何与经验》1922英译](https://mathshistory.st-andrews.ac.uk/Extras/Einstein_geometry/)对公理化与近似刚体的配合给出另一种证据，不能据此臆测作者之间直接师承。新[R05-I论文](R05-i-russell-1897-1925-1945-geometry-change.md)和[矩阵](../03-comparisons/R05I-GEOMETRY-CHANGE-KANT-EINSTEIN-MATRIX.md)也独立评估1897防心理想象与1945阿尔卑斯山谷譬喻间方法论变化。R05新增四张provisional（33→37）；R03旧十张/R06旧55张不增，所有初印历史校读欠缺。
