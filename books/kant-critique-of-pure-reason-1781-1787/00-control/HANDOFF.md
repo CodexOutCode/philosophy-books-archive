@@ -1742,3 +1742,13 @@ G5扩展系统动量/能量守恒到唯一全局时标=尚缺独立时间切片�
 **下一深轴**必须设法取得1777 Gobet节录Chérubin**印页215**及1679原著**p343+**的真正单页图片或独立结构PDF，用是否有实测数字、条件/过去时动词检验`PROPOSED`还是`EXECUTED`。引介者Rouelle不应被写成实验者。若目标影像无法访问，就报告BLOCKED，避免反复无效打开序言PDF。**另一有效路线**是Lafont2016完整印页194—202、藏本鉴定指标与1775 Bayen初刊；1688 Chérubin第二版可作不等同初版的备份文本见证。
 
 **工程边界**：PR #66继续Open/Draft、未合并；Issue #73独立第一阶段隔离不动；不创建/启用/触发/运行Actions/CI。
+
+## 2026-11-11｜新断点：Smithsonian1630原版、Rey先见与毁书传闻（非盲）
+
+本轮新研究文在`research/issue73-nonblind-source-audit-20261105`分支：`books/kant-critique-of-pure-reason-1781-1787/02-research/kant-rey-1630-smithsonian-facsimile-guyton-1778-daumas-1953-priority-myths-20261111.md`，commit `e2453d6`；PR #66只更新FLOW v1.21和本交接/验收，不把作者侧专题正文放入独立盲审入口。
+
+**最值得继续的新实证入口**：Smithsonian Libraries馆方正式1630 Bazas/Millanges原版数字本，物理著录143,[1]页；馆藏 https://library.si.edu/digital-library/book/essaysdeieanreyd00reyj 。网页读本被拒，**初版p143及无编号末页尚未目视**。拿到这两张图后才能检验Bayen所借残本缺143—144页是否真符合完整原版的末叶形制；不要用1777 Gobet文本代替原印。
+**另一真正高价值原页**：Guyton de Morveau等1778《Élémens de chymie》第三卷p177，Beretta1993全文第20–22页已间接英译引用；Wellcome有原始三卷数字版，原法文尚未目视。该1778文可把“Rey先见—Lavoisier理论增量”置入当年当事人公开争论，而非由我们代人宣判。还可继续Lafont2016 p194–202、Daumas1953 p78–79以及Chérubin1679 p343/1777 p215。
+**严重未证误区**：2014 Lafont摘要中的“Lavoisier毁掉Rey再版”是一个未署名铅笔注记的据说，1821 Children又有自己的稀有书传言；没有直接证据不可作为事实指控。1908 Nature对Bayen王室馆发现一书的简写，也不得压过1775原信实际提到的de Villiers借书和王室馆补页两次操作。
+
+PR #66保持Open/Draft未合并；Issue #73首轮无人指派的审稿流程不被本文污染；K127作者侧哲学线维持暂停；禁止Actions/CI。
