@@ -34,7 +34,7 @@ Smithsonian Libraries的官方数字藏书《Essays de Iean Rey, docteur en mede
 
 Beretta英译Guyton1778原话的核心论旨：虽然Rey更早意识到煅烧锡增重来自空气，但不能把一个正确见解直接算作成熟科学理论，后来的实验与系统论证才把尚未验证的意见变成有证明支持的命题。研究引用在Beretta中属**二手英译的1778当事人言论**；Beretta并非1778文本原作者。其判断代表Guyton在当时针对“拉瓦锡剽窃/丧失原创性”争论的**辩护立场**，而非中立法院终审。
 
-值得注意的真正升级：独立馆方**Wellcome Collection**已经把这套1777—1778三卷《Élémens》数字化，明确有第三卷，https://wellcomecollection.org/works/bhy92wsx ；Google Play Books也列1778卷三448页的可免费电子读物 https://play.google.com/store/books/details?id=BWUb19TUVSkC 。本轮**尚未直接目视第三卷印页177的法文原图**，所以暂记：
+值得注意的真正升级：独立馆方**Wellcome Collection**已经把这套1777—1778三卷《Élémens》数字化，**本轮直接进入馆方第三卷扫描阅读器**：https://wellcomecollection.org/works/bhy92wsx/items?manifest=2&shouldScrollToCanvas=true ，界面显示Copy 1 Volume 3、共480幅扫描；但目前未导航并目视印页177，所以不提升语句证据等级。Google Play Books也列1778卷三448页的可免费电子读物 https://play.google.com/store/books/details?id=BWUb19TUVSkC 。本轮**尚未直接目视第三卷印页177的法文原图**，所以暂记：
 - ORIGINAL_1778_VOLUME_III_P177_BIBLIOGRAPHICALLY_LOCATED；
 - CONTEMPORARY_GUYTON_QUOTE_VIA_BERETTA_1993_ENGLISH_TRANSLATION；
 - PRIMARY_1778_P177_FACSIMILE_NOT_YET_READ。
