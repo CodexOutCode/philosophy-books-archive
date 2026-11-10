@@ -124,6 +124,25 @@ Davy还尝试使氯气与氢气尽可能干燥、在常温下化合，反对把�
 - **广轴**：核1810–1811 *Phil. Trans.* 初刊全段并与1894选编删节比较；再读1812 John Davy光照CO+Cl₂实验及1814 Gay-Lussac在氯解释中的后续接受，把`ORIGINAL_PROPOSAL / DATA_OWNER / THEORY_ADOPTION / LATER_ACCEPTANCE`分开。避免只在同一位人物处无限延展。
 - **交接安全**：此文只保存在`research/issue73-nonblind-source-audit-20261105`非盲分支，不得供Issue #73第一阶段盲审者预先阅读；PR #66维持Open/Draft未合并，K127暂停，禁Actions/CI。
 
+
+## 8. 新广轴实读：John Davy独立辩论与Murray的最强替代理论
+
+本轮又直接读取Andrew Lacey, **“New Light on John Davy”**, Lancaster University作者稿公开PDF的引言、助研关系和**John Murray论战的连续论证段**（原稿约印页14–16），https://eprints.lancs.ac.uk/id/eprint/133844/1/New_Light_on_John_Davy_final_revised.pdf 。这是一份**现代档案史研究的作者公开稿**，引用了新发现的John Davy私人手稿和书信；**本轮没有直接目视这些18–19世纪手写原件，PDF目标页图工具未能显示，读的是检索出的出版页文字**。因此在证据账里属于`MODERN_ARCHIVAL_SCHOLARSHIP_TEXT_READ`而非`JOHN_DAVY_MANUSCRIPT_VISUAL`。
+
+真正新增的问题并非“谁先发现氯”，而是**怎么可能在既有实验数据面前，仍有一位合理对手坚持另一解释**。Edinburgh化学家**John Murray**（1778–1820，勿与同名出版商混）在1811/1812仍提出如下反模型：
+
+- 假定独立的盐酸气体含有作为本质组成的**结合水**，那么氯（其时`oxymuriatic acid`）和氢形成盐酸时，产物水可以说来自氯里原本所含的氧；这不是仅靠气体总体积一条事实就可直接驳倒。
+- 木炭在某些条件下不使氯如预期发生变化，也可以用“木炭未能提供形成盐酸所需水”的辅助假设解释，而不是承认氯无氧。重要的是把辅助假设摆到台面上，指出**同一阴性实验的不同预期条件**。
+- John Davy怀疑Murray气体**纯化和干燥不足**，因此将争论重新落在可检查的实验控制上。1812秋在爱丁堡College Laboratory，在多位科学家观察下使盐酸气与氨反应；其报告称只出现近乎不可见的微少露滴，反对产物必须显著含水的模型。完整实验结果后来以John署名文本发表于**1813年** *A Journal of Natural Philosophy, Chemistry, and the Arts* 34:68–72。
+
+这里务必区分`EXPERIMENT_DATE_1812`、`PUBLICATION_DATE_1813`、`REPORTED_BY_JOHN`、`ENDORSED_BY_HUMPHRY`。Humphry 1812-10-25信鼓励弟弟就Murray断言写短文，不能据此让Humphry自动占有John亲身操作和另文论辩的功劳。Lacey列出John在1811/1812于Nicholson期刊**多次正面回击Murray**，说明他不仅是1810兄长论文里一位“被提及的助手”。
+
+尤其不应把所谓“争论已结束”作为客观结论：Lacey指出那是Davy兄弟及其支持者的看法，**Murray其后继续提出反对意见**。由此新增方法`PARTICIPANTS_DECLARED_SETTLED` ≠ `RIVAL_ACCEPTED` ≠ `SCIENTIFIC_COMMUNITY_CONSENSUS`。科学证明、公开见证、竞争者接受、后来教科书定论具有不同时间索引。
+
+**与1790前历史线的互证，不是年代混同：** Chérubin正确建议未实际执行，Lavoisier建立密闭多时点称重；1810 Davy实际多路线分辨反应来源，但不同学派仍能用未独立鉴别的“结合水”作补充解释；John Davy于是将争论推进到明确可质疑的纯化条件和公开重演。四件事在历史细节上完全不同，但都是从`可能正确的解释`到`可挑战的分辨试验`再到`公开传播`的案例。
+
+未完成：尚未直接读Murray1811原刊全文及John1813实物印页，也未实核Lacey所引John私人笔记笔迹；所述学术史叙述不得冒充亲验历史材料。
+
 ## 主要资料链接（核查指路）
 
 - Davy 1810／1811本人作者文本的1894扫描重印：https://upload.wikimedia.org/wikipedia/commons/1/14/The_elementary_nature_of_chlorine_-_papers_%28IA_b21724908%29.pdf （尤其1894印页27、37、40、60；附编辑省略脚注）
