@@ -839,3 +839,16 @@ R06新R06M-C01/C02两张**不同**问题卡、旧R06L-C02及R06K-C02定向有内
 - **S453 Russell1945《HWP》康德章**：[Book III PtII Ch XX](https://erenow.org/common/a-history-of-western-philosophy/66.php) lines129–168实际读纯/实践几何明确二分、Königsberg/阿尔卑斯地貌例、知觉空间/物理原因结构映射。与旧S24同一作者同书，不是独立初印见证；**仍缺1945/46原页**。
 - **S454/S455现代背景**：[SEP Russell](https://plato.stanford.edu/entries/russell/)提1898离开唯心/Kant式方法；[SEP Kant空间时间](https://plato.stanford.edu/entries/kant-spacetime/)提不同本体/表象/认识论问题与B版论证。皆现代学术解释而非历史作者原文。
 - 四条新R05I-C01..04分属1897早期部分先天性、实践/公理几何测量与约定、1945批康德边界及作者早晚方法/因果结构。R05 **33→37 provisional/0verified**；R03保持10、R06保持55；总来源 **448→455**。[正文](../02-annotations/R05-i-russell-1897-1925-1945-geometry-change.md)｜[矩阵](../03-comparisons/R05I-GEOMETRY-CHANGE-KANT-EINSTEIN-MATRIX.md)｜[原典访问边界](../05-audit/R05I-SOURCE-SCOPE.md)。PR#41 Draft/禁ActionsCI。
+
+## R05-J（2026-11-10）｜Russell1914/1921/1927事件认识论、James/Whitehead独立原典、Newman边界
+
+- **S456 Russell1914《Our Knowledge of the External World》原作**[Gutenberg](https://www.gutenberg.org/cache/epub/37090/pg37090-images.html)真实直接读序言、Lecture III–IV，**网站扉页为1922重刊本**不是1914首版；作者直接把“世界是逻辑构造而非推断”的设计归功Whitehead、期待PM IV完成，但[SEP Whitehead](https://plato.stanford.edu/entries/whitehead/)核该卷**最终未出版**。
+- **S457 James1904《Does 'Consciousness' Exist?》一手英文本**[York大学心理经典资料库](https://psychclassics.yorku.ca/James/consciousness.htm)实读全篇开头/§I/§V：意识不是独立实体，**认识功能确实存在**；`pure experience`不是万物性质同质的唯一普遍质料。现代转录不是1904期刊原图。
+- **S458 Whitehead1920《The Concept of Nature》作者原英文**[Gutenberg](https://www.gutenberg.org/cache/epub/18835/pg18835-images.html)实际读序言/Ch II/VII/IX：事件与可识别对象、自然二分批评，**对Einstein非均匀空间/光信号特殊性有明示分歧**，和Russell1914作者明确致谢的直接文献接触不同。
+- **S459 Russell1921《The Analysis of Mind》**[Gutenberg](https://www.gutenberg.org/cache/epub/2529/pg2529-images.html)真正读序言、Lecture I/V/VIII/XV：引用James/美国现实派，中性事件、感觉/意象、mnemic causation和物理/心理因果律区分。**未证所有心理因果可以还原到物理或所有主观体验不存在**。
+- **S460 Russell1927《The Analysis of Matter》**[Gutenberg完整数字转录](https://www.gutenberg.org/files/77427/77427-src/77427-src.htm)实际读Preface、Ch I/XX/XXIV/XXX/XXXVII/XXXVIII：p217未见外物因果连续是**无法严格证明的科学假设**，p249结构相似公设被作者明确保留，causal lines相对独立保持知觉信息，末章区分物理形式结构和内在经验品质。非1927首印图片。
+- **S461 1928 Newman《Mr Russell's Causal Theory of Perception》**[OUP原刊元数据](https://academic.oup.com/mind/article-abstract/XXXVII/146/137/950641)只拿到*Mind* 37(146):137–148题录与日期，**从未在本批直接读原文正文**，不冒充“原刊已读”；未来须真正取得论文和Russell回信。
+- **S462 Pashby2015**[公开预印稿](https://philsci-archive.pitt.edu/11696/1/RussellResponseAPA.pdf)可抽文字p1–4、**PDF screenshot请求失败**，作者在稿内要求未经许可不得引用，当前只作研究内部方向提示、非正式发表可引用原典。**S463 Eilan2015**[Warwick仓储摘要](https://wrap.warwick.ac.uk/id/eprint/87501/)只读摘要；两者代表不同当代解释，绝不虚报全文/终审/一致结论。
+- **旧S439《西方哲学史》末章**[HWP XXXI](https://erenow.org/common/a-history-of-western-philosophy/77.php) lines60–73复用真实Russell文本：物质/心灵是事件群，但量子哲学尚未充分发展；**同本书不新登记独立初印来源**。
+
+新增R05J-C01–04分别为Whitehead构造与PM IV、James/Russell中性心物差别、Russell1927科学假说与Newman边界、1945高度压缩与物理理论的本体论越界。R05 **37→41 provisional/0verified**，R03仍10/R06仍55；来源455→**463**。[正文](../02-annotations/R05-j-russell-1914-1921-1927-event-mind-matter.md)｜[跨领域矩阵](../03-comparisons/R05J-EVENTS-MIND-STRUCTURE-INFERENCE-MATRIX.md)｜[访问与不能声称](../05-audit/R05J-SOURCE-SCOPE.md)。原PR Draft未合并、不运行/触发Actions/CI。
