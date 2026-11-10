@@ -1752,3 +1752,9 @@ G5扩展系统动量/能量守恒到唯一全局时标=尚缺独立时间切片�
 **严重未证误区**：2014 Lafont摘要中的“Lavoisier毁掉Rey再版”是一个未署名铅笔注记的据说，1821 Children又有自己的稀有书传言；没有直接证据不可作为事实指控。1908 Nature对Bayen王室馆发现一书的简写，也不得压过1775原信实际提到的de Villiers借书和王室馆补页两次操作。
 
 PR #66保持Open/Draft未合并；Issue #73首轮无人指派的审稿流程不被本文污染；K127作者侧哲学线维持暂停；禁止Actions/CI。
+
+## 2026-11-11｜本轮新断点：同一Chérubin1679著作“两种贡献标准”
+
+非盲独立研究最新主稿：`books/kant-critique-of-pure-reason-1781-1787/02-research/kant-cherubin-1679-optical-invention-priority-practice-vs-proposal-gallay-2021-20261111.md`，commit `4bcbb9b`；日内瓦大学官方公开Gallay2021整篇历史书章已读，现代印页41、43、51已PDF截图核，**不是1679初版印页图**。Gallay的注释精确锚定Chérubin1679同一本`Effets...`：**p343是玻璃不透/锡灰增重与拟议全瓶称重，pp364/400/402/404–407/411–412是望远镜实用性与发明权论辩。** Chérubin自己强调双眼仪器即使先有想法，仍应以是否真正做成、能否便携使用为发明功劳；Comiers1685给出几何会聚角和旧仪器实测反例。**其望远镜完成过实际制作不等于其化学称重也亲自做过**，后者仍缺数据。
+
+下一深轴首选1679原版**化学p343+与望远镜p400–407**两组原页及1777 Gobet p215，分别核`HYPOTHETICAL_VERBS`和`EXECUTED_VERBS/DATA`，并查版本删节；不再重复只有书目、无页面的搜索。广轴Guyton1778卷三p177、Lafont2016 p194–202、Smithsonian1630末张仍待原图。2023法国Giquello珍本图录还给出1679曾属Louvois的存世册及版次印张线索，但尚无正文目标扫描。PR #66 Draft未合并，Issue #73不得预读非盲报告，K127暂停，不启动Actions/CI。
