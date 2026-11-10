@@ -1,6 +1,6 @@
-# RESEARCH-FLOW｜《纯粹理性批判》原典研究执行流程 v1.8（v1.0核心规则兼容）
+# RESEARCH-FLOW｜《纯粹理性批判》原典研究执行流程 v1.9（v1.0核心规则兼容）
 
-**状态：** ACTIVE / OPERATIONAL SOP / v1.8 NONLINEAR_DISCOVERY / v1.6 REVERSIBLE_INTERVENTION / HISTORICAL_MEASUREMENT_INFERENCE / EXPERIMENTAL_IDENTIFIABILITY / GDMN PHYSICAL-LAW BRIDGE  
+**状态：** ACTIVE / OPERATIONAL SOP / v1.9 PUBLICATION_LAG_AND_MEASUREMENT / v1.8 NONLINEAR_DISCOVERY / v1.6 REVERSIBLE_INTERVENTION / HISTORICAL_MEASUREMENT_INFERENCE / EXPERIMENTAL_IDENTIFIABILITY / GDMN PHYSICAL-LAW BRIDGE  
 **建立：** 2026-11-04  
 **适用范围：** 本工作台所有A/B原典阅读、项目自译、论证重构、竞争解释、独立审读、原印页图核验、交付与断点续连。  
 **权威关系：** 本文件规定“每轮如何执行”；CHARTER规定研究原则和边界；PILOT-PLAN规定特定试验批次；TODO是唯一任务状态表；HANDOFF负责跨会话接续；ACCEPTANCE-LOG记录验收事实。发生冲突时，先保留原始记录，再由最新明确的版本/任务决策修订，不能静默覆盖历史结论。
@@ -528,3 +528,19 @@ Priestley将碱性/酸性气体先保留在水银槽中，在水槽会被吸收�
 它不在当前PR #66研究分支中，也不能供Issue #73第一阶段独立盲审者预读。PR #66保持Draft，K127不启动；不创建/启用/运行/触发GitHub Actions/CI。
 
 状态：FLOW_V1_8_NONLINEAR_DISCOVERY / COUNTEREXAMPLE_TO_PROXY_IDENTITY / INTERVENTION_DISCRIMINATION / PHENOMENON_AND_THEORY_SEPARATE / DEEP_BROAD_ACTIVE / BLIND_REVIEW_QUARANTINE / NO_ACTIONS_CI。
+
+## 23. v1.9｜出版滞后与修订状态、全系称重与气相体积的独立性（2026-11-10）
+
+延续v1.8的异常—误归类—干预分离、v1.7的事件/版本门和深广双轴。Priestley1775 vs Lavoisier1775/1777/1789实际对读后，只加入两项**能够改变研究判断**的通用准则，不增表格审批：
+
+**甲、五种互不替代的历史时间状态**：实验发生 → 及时首刊/公开宣读 → 延迟刊印（即使以旧年份为卷名）→ 作者正式修订 → 多年后的综合/回忆。Lavoisier1775年4月演讲、1775 Rozier首刊、题作科学院1775年度而1778才出版的修订本，和1777年演讲、1780刊行的《论燃烧》不能强行合一。未实际取得两个版本目标页正文，**只准说史学研究已确认修订，具体异文仍未核，严禁伪造对照行**。`FIRST_PRINT_NOT_READ` / `REVISION_HISTORIOGRAPHICALLY_GROUNDED` 要与 `PRIMARY_VARIANT_VERIFIED` 区分。
+
+**乙、反应计量须区分三个不同物理量**：封闭体系**总质量**、收集器**气相体积**、反应产物**物相与吸收液增重**。若炭燃烧形成继续保持气态的固定空气，气体总体积不明显下降不代表没有化学结合；若硫/磷产物凝聚，气相缩小也不能独立等同氧气分子浓度。每次只在这种区别会影响解释时记录，不扩张新仪器审批流程。量度的可靠性、物种分类和微观理论验证是三种不同完成度。
+
+**哲学/解释边界**：两位历史作者都有正面的理论：Priestley的燃素负荷，Lavoisier1777的“纯空气基质+火的物质作溶剂”，后者**不是现代热化学**。化学能取得可复核经验知识，不等于化学规律由康德的一般先验条件预先推得；Kant1786对“严格科学”的特殊标准也不等于否定全部化学。不要推定Kant阅读过这些文献。
+
+**非盲研究文档（未合并到PR #66正文树）**：
+`research/issue73-nonblind-source-audit-20261105/books/kant-critique-of-pure-reason-1781-1787/02-research/kant-priestley-lavoisier-1774-1789-oxygen-chemical-revolution-evidence-20261110.md`
+下一深轴直接对照**1775 Rozier Vol.5 pp429–434原初印正文与1778修订回忆录**；广轴阅读Ingenhousz1779植物在日照/暗处实验，或Scheele1777独立氧气文献。正文阅读优先，别重复写哲学流程表。Issue #73首轮不能接触此作者侧报告或FLOW裁决，PR #66保留Draft，不开启K127，不创建/运行/触发/启用Actions/CI。
+
+状态：FLOW_V1_9_DELAYED_PUBLICATION_AND_RETROSPECTIVE_REVISION / MASS_GAS_VOLUME_PHASE_DISTINCTION / THEORY_CONTINUITY / ACTIVE_DEEP_BROAD / BLIND_ISOLATION / NO_ACTIONS_CI。
