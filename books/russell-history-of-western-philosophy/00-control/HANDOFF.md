@@ -1,22 +1,19 @@
-# 罗素《西方哲学史》断点｜R05-J：“事件、心物与结构”的跨学科证成边界（2026-11-10）
+# 罗素《西方哲学史》断点｜R05-K × R07：科学不能确定终极价值，哲学史批评如何成立？（2026-11-10）
 
-原私有[Draft PR#41](https://github.com/Urizums/edit-Philosophy-book-adaptation/pull/41)，分支 research/russell-r00-r03-migration；只改 books/russell-history-of-western-philosophy/。**不Ready、不合并、不force push、不创建/启用/触发/运行任何GitHub Actions/CI。**
+[私有Draft PR #41](https://github.com/Urizums/edit-Philosophy-book-adaptation/pull/41)，工作分支`research/russell-r00-r03-migration`。**不Ready、不合并、不force push、不创建/启用/运行/触发任何 GitHub Actions/CI。**本次只改罗素分书。
 
-## 已直接阅读与最重要的新增内容
+## 本轮完成的“不同内容”，而不是重复R05-J
+- **S464 Russell1910《伦理学要素》VI §§37–43**：早年已承认极少数直接价值分歧无可证明，但主张多数争议可藉澄清事实/错误理论缓解；保留内在善与客观正确行动。**1910→1935并非首次发现分歧无法被证明，而是最终价值陈述的客观真值资格发生改变**。实际访问来自搜索索引段落，非首印照片。
+- **S465 Russell1935《宗教与科学》IX**：本人已经把Bentham平等计快乐和Nietzsche少数精英优先作为“科学无法判定哪一个终极善”的例子；现实政治手段、因果结果仍有证据问题。1945并非第一次提出尼采问题。
+- **1945 HWP Nietzsche章（旧S42）**：先给出现代贵族政治的可检验后果判断，后公开说明支持虚构佛陀不等于能够数学式证明终极价值。**Russell正面自限是真实的**。但其称Nietzsche“完全没有同情”需以既有德文S43 §225及S362 §338限缩，同时尊重Nietzsche §§257–260真实等级主张。
+- **Kant（旧S24，新增S467）**：《奠基》AA4:422和429的“虚假还款承诺”可纠Russell的“借钱”宽读。历史还原/事实错误可被学术评判，而不要求先证明康德终极伦理学无误。
+- **S466 2026-05-03改订SEP专论**：Russell的愿望式伦理语言能回应部分“道德争议消失”反例，但条件句中道德判断的有效逻辑以及“科学不可证明→无客观价值事实”依然成问题；1954反复仅现代学者研究摘要，不冒称亲读原著。
 
-1. **S456 Russell1914《Our Knowledge of the External World》** [1922再版文本](https://www.gutenberg.org/cache/epub/37090/pg37090-images.html)序言与Lectures III/IV：**Whitehead明确被作者亲自感谢**为“physics as construction rather than inference”、点/瞬间/物体贡献理论；1914序言所盼的*Principia Mathematica*第四卷后来没有出版（需保留已完成证明/拟议研究之别）。直接知觉和物理世界之间的逻辑构造仍需额外经验前提，而不是一切实在从感觉严格推得。
-2. **S457 James1904《Does 'Consciousness' Exist?》** [York大学原著文字转录](https://psychclassics.yorku.ca/James/consciousness.htm)：否定“意识作为独立实体”但保留**认识功能**，并在§V拒绝所谓普遍单一同质`stuff`。**S458 Whitehead1920《The Concept of Nature》** [全书作者英文](https://www.gutenberg.org/cache/epub/18835/pg18835-images.html)：events/objects、反自然二分，序言**具体批评Einstein广相的非均匀空间及光信号特殊位置**，说明合作/同题 ≠ 科学哲学处处同意。
-3. **S459 Russell1921《The Analysis of Mind》** [Gutenberg作者英文](https://www.gutenberg.org/cache/epub/2529/pg2529-images.html)序言/I/V/VIII/XV：直接认James影响，用感觉/意象及物理与心理因果/记忆性因果组织心物理论，明确心理规律能否归于生理仍**未知**。不能声称“意识体验不再存在”或“心理完全由物理推导已证”。
-4. **S460 Russell1927《The Analysis of Matter》** [完整数字文本](https://www.gutenberg.org/files/77427/77427-src/77427-src.htm) Preface/I/XX/XXIV/XXX/XXXVII/XXXVIII：**Ch XX p217知觉与未觉察外物因果连续性属于不可直接证明的解释假设**，**Ch XXIV p249复杂因果结构相似是一条暂准postulate**；因果线对信息传播能近似保持结构，物理学主要给结构而不能确定全部内在品质。真实科学工作和哲学附加假设须分开；作者序言坦承量子理论变动迅速。
-5. 旧S439 [Russell1945《西方哲学史》末章XXXI](https://erenow.org/common/a-history-of-western-philosophy/77.php) lines60–73直接复读“物质与心灵可整理成不同事件束、相对论/量子/心理学推动中性一元论”，**不是相对论自身严格蕴含某一唯一事件本体论**，且作者承认量子哲学未充分研究。物理/心理学成果值得正面评价，但归纳成功≠哲学结论逻辑必然。
-6. **S461 Newman1928 *Mind*原刊** [OUP原刊目录](https://academic.oup.com/mind/article-abstract/XXXVII/146/137/950641)只读书目信息，没有读原论文；**S462 Pashby2015草稿** [学术存档](https://philsci-archive.pitt.edu/11696/1/RussellResponseAPA.pdf)可抽取PDF文字、截图失败，作者标未经许可不可引用，内部只留路线不使用公开正式引用；**S463 Eilan2015** [大学摘要](https://wrap.warwick.ac.uk/id/eprint/87501/)只读摘要。相关“Newman是否彻底推翻Russell”**没有完成一手反方终审，更无完整现代共识证明**。
+## 累积与交付
+[R05-K完整研究](../02-annotations/R05-k-ethics-science-ultimate-value-russell-nietzsche-kant.md)｜[问题/人物/时代矩阵](../03-comparisons/R05K-VALUES-FACTS-PERSUASION-TIMELINE-MATRIX.md)｜[3新候选JSON](../02-annotations/R05K-ethics-science-values-claims.json)｜[访问边界](../05-audit/R05K-SOURCE-SCOPE.md)。
+R05 **41→44全部provisional/0verified**；R03=10、R06=55、R07=29不变；source_cards **463→467**，新增S464–467，HWP的旧章文本不注册假独立版。F17是轻量“事实性、工具性、终极规范性”论证资格分层，不设额外审批卡。
 
-**实质贡献**：真正连接了“逻辑构造Whitehead亲自被Russell致谢”“James关于意识功能的真正限缩”“Russell1927亲称结构—因果推断为假设”的三个此前被压缩的环节。对Russell1945既肯定可读哲学史的贡献，又标出在形式物理与本体论之间不能自动省去的前提。还发现一个**历史反方**Newman1928可在1945前获知（不同于Strawson1950晚于HWP），但没有Russell实际回信稿不能判其“故意忽略”。
+## 下一批可立刻开始的研究
+**R05-L/R07-I**优先合法获取并实读Russell1922《Is There an Absolute Good?》或1954 *Human Society in Ethics and Politics* 两者之一（可从SEP书目/学术版授权范围寻找），检验他是否重新把“善”视为真值命题；另以独立伦理理论反方检验1935从证据不决定终极价值推到价值无事实的论证。若原著短期不能拿到，则改走R07 Comte/Mill/Russell“科学教育能培养什么价值而不能证明什么价值”的公共制度比较，必须真读新原文才新增卡。不要再重复虚构佛陀文类审计。
 
-[完整研究](../02-annotations/R05-j-russell-1914-1921-1927-event-mind-matter.md)｜[比较矩阵](../03-comparisons/R05J-EVENTS-MIND-STRUCTURE-INFERENCE-MATRIX.md)｜[4张JSON](../02-annotations/R05J-russell-events-neutral-monism-newman-claims.json)｜[实读日志](../05-audit/R05J-SOURCE-SCOPE.md)。
-
-## FLOW F16与新方向
-
-[FLOW F16](FLOW.md)把**数学/逻辑构造、外物经验假设、结构同一/同构的关系资格、心物理论本体论选择**按实际论证需用的层次分开，不搞全书机械审核；[HORIZON](HORIZON.md)同时连R03空间知识/R06因果身份/R07科学价值的新方向。
-
-R05 **37→41 provisional/0verified**，R03原10、R06原55不变，source_cards **455→463**。下一步建议从[Russell HWP末章](https://erenow.org/common/a-history-of-western-philosophy/77.php)关于**科学与终极伦理价值**进入R05-K/R07，以他伦理原著对读，主动切换不同领域；如获得Newman1928**真实论文全文**和Russell回信则可重开R05-J2独立技术深化。旧R06 OTh V/VII、历史实印本与独立学术终审仍未完成。Draft/禁CI不变。
+**仍blocked**：Russell1910/1935/1945/1946首印页校、Kant1785德文初版、Nietzsche1882/1886原印、Russell1922/1954一手全文、独立学术终审。不要因已完成机器检查宣称这些问题解决。
