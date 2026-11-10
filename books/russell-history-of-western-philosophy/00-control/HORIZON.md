@@ -241,3 +241,17 @@
 **版本史阻塞精确化**：Russell1940英国Allen&Unwin第XXIII章起印p318，下一XXIV起p327（旧S481 Google Books书目），Norton美国445页含Dewey1941引p401/408，**完整两版1940作者正文至今未直读**；只保留索引任务，不谎称已终审Russell—Dewey1940/41论战。1925 Dewey《Practical Democracy》原刊 *New Republic*45 (Dec2):52–54仍受限，当前只可见整期与书目，**不是两篇书评都实读**。
 
 F23不强制审计：公众能否发现规则已伤人、调查如何让外部反馈改变指标、谁能批准复查而不靠政治/专业自证。此轮R05=54，R07=40，sources=485，全部provisional、Draft、禁CI。下轮取Russell1940完整XXIII及Dewey1925原书评或改走其他真新古典文献与当代政策调查案例。详[研究](../02-annotations/R05-q-r07-n-dewey1922-lippmann1925-primary-crossread.md)。
+
+## R05-R × R07-O｜从罗素“最佳可得妥协”到1902/1918参与生成新方案（2026-11-10）
+
+**全新原作者支线、真正不重复Lippmann–Dewey**：
+- [S486 Follett1918《The New State》公版作者原著](https://www.gutenberg.org/cache/epub/73755/pg73755-images.html)实读II/III p24–42：共同意见不等于投票加总/固定目标的折中，而由成员互相改变认识产生C选项；XXI p174–176坚称专业行政服务与积极选民并重；XXVI p232–239给出专家+地方医生+母亲共定婴儿卫生服务与岗位安置/家长协作；XVI p137–139又把个人权利融入群体整体，导致**少数人不赞同的权利怎样保持**的独立压力。
+- [S487 Jane Addams1902《Democracy and Social Ethics》公版作者原著](https://www.gutenberg.org/cache/epub/15487/pg15487-images.html)实读II Charity、VI教育末、VII政治改革：清廉专业慈善可能以工资/勤劳/行政流程排除互助与工会忠诚等社会伦理；但区议员帮助居民也可能掩护贪腐，Addams没有简单替机器政治开脱。**其1902对移民使用primitive等时代等级语汇需另作批判**。
+
+**返回Russell1945/1954**：1945 [Plato XIII](https://erenow.org/common/a-history-of-western-philosophy/14.php)明言敌对利益需“best available compromise”；Follett提醒“available”可能是政策参与渠道限定后的选项而非所有可行方案；Russell1954 S472比较同等强度愿望与compossible并非逻辑上必排除协商生成新偏好。研究者只提**条件式**：如果社会价值模型固定会前偏好/固定候选集，其最优判决可能漏掉C。公开调研、专家技术、当地受影响者与少数人异议权的结合才构成可继续测试的制度问题。不是给1918作者附会现代正式社会选择定理。
+
+**宽广而不片面的新检验**：Follett自身否定pre-social rights可能让集体压制异议；Addams同时批项目管理盲区和机器政治腐败。两人的历史案例目前仍是作者自述，需East Harlem社区会议/Chicago城市具体独立档案来核，不应把文学例证作外部因果实验。与旧Dewey1927社会事实来自受影响者、旧Lippmann1922统计资料如何记录、旧Mill1865科研权威可构成交叉研究网络。
+
+**真实旧阻塞仍列**：Russell1940 UK XXIII p318–326 / US Norton p362/401/408从没本批读到完整原本；Dewey1925 *Practical Democracy*仅目录与SIU官方编年，IA microfilm不可访问，没读完整一手文字。留下一次精确后续而不无限重复卡点。
+
+**F24**是问题共同定义→可行选项创造→专业与社区共管→异议/合法性防线；不是新审批。状态R05=55、R07=43、sources=487，候选全provisional，Draft/禁CI。见[正文](../02-annotations/R05-r-r07-o-follett-addams-russell-democratic-knowledge.md)。
