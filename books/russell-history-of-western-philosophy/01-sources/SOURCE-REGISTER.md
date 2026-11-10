@@ -898,3 +898,12 @@ R06新R06M-C01/C02两张**不同**问题卡、旧R06L-C02及R06K-C02定向有内
 - **旧S24 Russell HWP BookIII PtII XXX Dewey章** [作者网上转录](https://erenow.org/common/a-history-of-western-philosophy/76.php)本轮完整重读，S24 read_scope已追加，不伪造另一个1945首印来源。
 
 增[R07L-C01–02/R05O-C01–02四张provisional](../02-annotations/R05O-R07L-DEWEY-RUSSELL-TRUTH-DEMOCRACY-CLAIMS.json)，R07 **33→35**、R05 **51→53**、source_cards **475→480**；R01原202、R03原10/R06原55不动，亦无独立学术终审。全文见[正文](../02-annotations/R05-o-r07-l-dewey-russell-inquiry-democracy-barnes.md)｜[比较](../03-comparisons/R05O-R07L-DEWEY-EXPERTISE-TRUTH-BARNES-MATRIX.md)｜[源范围](../05-audit/R05O-R07L-SOURCE-SCOPE.md)。原PR仍Draft，绝不运行/触发CI。
+
+## S481–S483｜R05-P × R07-M：版本定位、Lippmann原文与Schudson2008接受史（2026-11-10）
+
+- **S481** [NII美国W.W.Norton1940书目](https://ci.nii.ac.jp/ncid/BA62100358.amp)记**445页**；[ditext英国版作者目录](https://www.ditext.com/russell/meaning/truth.html)、[Google Books](https://books.google.com/books/about/An_Inquiry_Into_Meaning_and_Truth.html?id=AigNAQAAMAAJ)与[1941同期A.J.Ayer书评](https://www.nature.com/articles/148206a0)共同确认英国Allen&Unwin1940 **352页**；[Russell书志](https://russell-j.com/R2-BK-11.HTM)并列两版。**这只是书目／英国版章节目录**，没有第XXIII章完整作者正文；旧S479 Dewey1941作者脚注明引Russell`p362/401/408`不可能是英国版页数，最可能美版待核。
+- **S482 Walter Lippmann1922《Public Opinion》** [Gutenberg #6456](https://www.gutenberg.org/cache/epub/6456/pg6456-images.html)原作者公版英文现代数字转录真正读ChI、XXIV、XXV/XXVI、XXVIII（电子行约123–150、1881–1903、1918–2045、2115–2138），外界与脑内世界、有来源的新闻与复杂真相、制度化记录和决策前专业分析、Plato真舵手如何识别问题。不是1922纸本照片，不夸大为已经核1922新闻事件史。
+- **S483 Michael Schudson2008《The “Lippmann-Dewey Debate” and the Invention of Walter Lippmann as an Anti-Democrat》** [期刊官方PDF](https://ijoc.org/index.php/ijoc/article/download/343/229/1549)确读pp1031–1036/后续选段，web**截图原PDF索引0、5成功**，作者真实以1982/1987/1990年代Carey传播史和1922 Lippmann书面观点指出“精英统治VS人民自治绝对二分”被放大。现代学者的一方解释，**非学界终审**；Dewey1922/25原两篇`New Republic`书评只核[俄勒冈大学书目](https://blogs.uoregon.edu/whatismedia/dewey-lippmann-bibliography/)没有直接阅读原刊正文。
+- **旧S479** Dewey1941真实作者原刊OCR本轮重新读p169–171、176–180、181–184原证与脚注；追加到旧卡`read_scope`，不再为同篇1941原作者文造一张“新来源”卡。
+
+新R05P-C01一张／R07M-C01–03三张，全部provisional；R05**53→54**、R07**35→38**、sources**480→483**；R01=202/R03=10/R06=55不变。[正文](../02-annotations/R05-p-r07-m-russell-dewey-lippmann-public-evidence.md)｜[矩阵](../03-comparisons/R05P-R07M-TRUTH-EVIDENCE-EXPERTISE-PUBLIC-MATRIX.md)｜[范围](../05-audit/R05P-R07M-SOURCE-SCOPE.md)。Draft/禁ActionsCI不变。
