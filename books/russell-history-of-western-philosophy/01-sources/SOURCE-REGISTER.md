@@ -907,3 +907,12 @@ R06新R06M-C01/C02两张**不同**问题卡、旧R06L-C02及R06K-C02定向有内
 - **旧S479** Dewey1941真实作者原刊OCR本轮重新读p169–171、176–180、181–184原证与脚注；追加到旧卡`read_scope`，不再为同篇1941原作者文造一张“新来源”卡。
 
 新R05P-C01一张／R07M-C01–03三张，全部provisional；R05**53→54**、R07**35→38**、sources**480→483**；R01=202/R03=10/R06=55不变。[正文](../02-annotations/R05-p-r07-m-russell-dewey-lippmann-public-evidence.md)｜[矩阵](../03-comparisons/R05P-R07M-TRUTH-EVIDENCE-EXPERTISE-PUBLIC-MATRIX.md)｜[范围](../05-audit/R05P-R07M-SOURCE-SCOPE.md)。Draft/禁ActionsCI不变。
+
+## S484–S485｜R05-Q × R07-N：当期原刊杜威1922与李普曼1925新公开原作（2026-11-10）
+
+- **S484 John Dewey1922《Public Opinion》书评**：[Internet Archive *New Republic*1922-05-03 Vol30 no387整期microfilm OCR](https://archive.org/stream/sim_new-republic_1922-05-03_30_387/sim_new-republic_1922-05-03_30_387_djvu.txt) 真正直接读原刊**印pp286–288**全部作者正文，网页约L4880–5385（有John Dewey署名），褒扬Lippmann对刻板印象/舆论难知事实的严密分析和专业事实机构；真正批评过度服务行政者、低估新闻与实证社会科学结合后教育公众的潜能。整期[Internet Archive归档入口](https://archive.org/details/sim_new-republic_1922-05-03_30_387)确列1940前原期/扫描性质；**原刊PDF web下载重定向500，未目视初印页图**，这只是由原刊扫描产生的OCR，可能栏位/拼写误。Unz页面一度列pp286–287不足，而本次原期OCR直到**p288**末尾署名且UO书目同列pp286–288，待页图最终校。
+- **S485 Walter Lippmann1925 *The Phantom Public***：[Gutenberg#76966](https://www.gutenberg.org/cache/epub/76966/pg76966-images.html) 2025-10-02发布的作者1925原作公版数字键录，真读ChI–V、IX–XIII与XIV/XVI选段。第IX章印p107–109主张公众问“规则有缺陷吗/谁修复”，第X/XIII章强调个人可在不同议题当内行或旁观者，公众依抽样程序介入，并非固定精英阶级独裁；第XII章印p131–139以公开接受调查、规则能按经验说明及修订为检验标准，作者**坦承专家可错、双方皆接受调查便不能凭程序判谁正确**。Gutenberg有印p#文字标记但不是1925 Harcourt原印实页摄影。
+
+**仍没有直接读到**：Dewey1925 *Practical Democracy*在*New Republic*45(574) 1925-12-02 pp52–54的**作者书评正文**；整期档案入口/Unz仅可核书目，HathiTrust另一卷可能可查，不能拿Dewey1922评论/现代学者引用代替。Russell1940两版XXIII原文也未取得（旧S481只更精准书目英版p318至326）。不要再为Lippmann1922旧书注册重复见证S482。
+
+本批只有两张[R07N新候选卡](../02-annotations/R07N-DEWEY1922-LIPPMANN1925-COUNTERPUBLIC-CLAIMS.json)，R07**38→40**，R05**54不变**，sources**483→485**，R01=202/R03=10/R06=55不变。[正文](../02-annotations/R05-q-r07-n-dewey1922-lippmann1925-primary-crossread.md)｜[矩阵](../03-comparisons/R07N-1922-1925-1927-EXPERTISE-REVIEW-MATRIX.md)｜[访问范围](../05-audit/R07N-SOURCE-SCOPE.md)。旧PR#41仅罗素分书、Draft、禁Actions/CI不合并。
