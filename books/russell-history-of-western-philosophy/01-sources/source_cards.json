@@ -4170,6 +4170,73 @@
       "read_scope": "2026-11-10 R05-H directly read Russell Introduction to Mathematical Philosophy Chapters XIII printed pp131–142 axiom of infinity and logical types, whether actual universe finite/infinitely many individuals not logical necessity, Ch XVII pp187–193 axiom of reducibility dubious basis and functions vs classes, Ch XVIII pp194–205 maths and logic; fully logical terms necessary but not sufficient for logical truth, no assured tautology definition; calls logicism powerful but many unsolved problems. Editor Klement2010 e-text explicitly based on 1920 second printing with corrections, not first 1919 impression.",
       "supports": "Russell's own explicit qualified foundations and distinction between formal logical derivability and assertions about concrete world actual infinite individuals, including types/reducibility and logical truth definition limitations.",
       "does_not_support": "Every abstract finite arithmetic formula needs a real infinite-world axiom, author thinks math-logic identity completely false, Russell1919 first printing checked or mathematical formal verification of Principia actual proof dependencies."
+    },
+    {
+      "id": "S449",
+      "type": "Kant_1787_KrV_B_space_transcendental_exposition_B41_Akademie_III_p54_German",
+      "url": "https://korpora.org/kant/aa03/054.html",
+      "access": "DIRECT_PRIMARY_KANT_1787_GERMAN_ACADEMY_EDITED_TEXT_B41_NOT_ORIGINAL_1787_PRINT_IMAGE",
+      "read_scope": "2026-11-10 R05-I read full AA III p54 §3 Transscendentale Erörterung des Begriffs vom Raume lines03–32, geometry synthetically but a priori determines spatial properties, requires pure intuition, three dimensions is apodictic example; Kant A1781 space text S445 previously registered reused not new source. This page is modern scholarly German text transcription, not original 1787 print leaves.",
+      "supports": "Kant's own B1787 spatial representation and synthetic a priori geometrical argument, its epistemic aim and historical Euclid/three-dimensional presupposition.",
+      "does_not_support": "That post-Einstein empirical physical space must have exactly three dimensions in same sense, Kant A/B original print images collated, all later interpretations refuted."
+    },
+    {
+      "id": "S450",
+      "type": "Bertrand_Russell_1897_An_Essay_on_the_Foundations_of_Geometry_primary_author_English_original_book_derived_transcription",
+      "url": "https://www.gutenberg.org/files/52091/52091-h/52091-h.htm",
+      "additional_urls": [
+        "https://www.gutenberg.org/ebooks/52091",
+        "https://www.si.edu/object/essay-foundations-geometry-bertrand-aw-russell%3Asiris_sil_1070276"
+      ],
+      "access": "DIRECT_RUSSELL_ORIGINAL_1897_BOOK_AUTHOR_TEXT_FULL_MODERN_DIGITIZATION_NOT_VISUAL_FIRST_IMPRESSION_PAGE_COLLATION",
+      "read_scope": "2026-11-10 R05-I directly read 1897 author preface, intro, Ch I §§47–50 non-Euclidean metageometry, Ch II §§52–59 Kant epistemology vs psychological subjectivity, Ch III-B §§176–178 metrical geometry free mobility/dimensional/Euclid special axioms, and conclusion §209. Holds projective/metrical baseline spatial conditions a priori but parallel postulate/three dimensions empirical; warns non-Euclidean consistency alone cannot disprove every Kant pure-intuition argument. PG transcription notes corrected printing errors, not original full page-image comparison.",
+      "supports": "Actual early Russell had nuanced partial transcendental prior and early non-Euclidean/metric empirical distinction before relativity, not a one-step change around Einstein.",
+      "does_not_support": "Russell1897 modern fully empirical geometry, he upheld all Kant claims, a particular 1898 conversion occasion proved, first printing page variants collated."
+    },
+    {
+      "id": "S451",
+      "type": "Albert_Einstein_1921_Geometrie_und_Erfahrung_1922_Methuen_English_translation_full_text_MacTutor",
+      "url": "https://mathshistory.st-andrews.ac.uk/Extras/Einstein_geometry/",
+      "access": "DIRECT_EINSTEIN_ORIGINAL_AUTHOR_1921_LECTURE_CONTENT_VIA_1922_ENGLISH_TRANSLATION_NOT_1921_GERMAN_PRINT",
+      "read_scope": "2026-11-10 R05-I read full St Andrews MacTutor translation of Einstein address 27 Jan 1921 Prussian Academy, English translation published Methuen1922, axiomatic geometry vs practical geometry, Euclidean empirical rigid measuring bodies and light, physically approximately rigid rods vary by temperature and force, Poincare conventional preference for simple Euclidean axioms and shifted physical laws. Content original Einstein work but precise English translation by later translator not author's original German diction.",
+      "supports": "Independent scientific author primary argument why formal axioms must be coordinated to physical rods/measurement and why conventions and physical assumptions matter.",
+      "does_not_support": "Albert Einstein personally borrowed this from Russell1897, physical geometry directly observable without models, actual perfectly rigid natural bodies, original 1921 German manuscript collated."
+    },
+    {
+      "id": "S452",
+      "type": "Bertrand_Russell_1925_The_ABC_of_Relativity_original_English_author_modern_Gutenberg_transcript",
+      "url": "https://www.gutenberg.org/files/67104/67104-h/67104-h.htm",
+      "access": "DIRECT_RUSSELL_AUTHOR_1925_ORIGINAL_ENGLISH_BOOK_WORK_DIGITAL_FULL_TEXT_NOT_PHOTOGRAPH_OF_1925_FIRST_EDITION",
+      "read_scope": "2026-11-10 R05-I read Russell 1925 The A B C of Relativity original English textbook Chapter VII 'Intervals in Space-Time' pp91–110 especially100–107 sphere geodesic analogy and empirical test non-Euclidean spacetime, Chapter XII 'Conventions and Natural Laws' pp177–181 on coordinate arbitrariness, tensor invariants, measuring sticks Lorentz contraction, Michelson-Morley and light paths, physics requires conventions + actual observed laws. PG modern e-text not first printed folio scan.",
+      "supports": "Russell's later scientific account empirical non-Euclidean physical geometry with necessary distinguishable coordinate conventions, a true methodological change since his 1897 a priori axioms.",
+      "does_not_support": "Every spacetime topology contemporarily verified, measurements eliminate need for conventional definitions/physical models, Russell1897 was wholly Euclidean apriorist."
+    },
+    {
+      "id": "S453",
+      "type": "Bertrand_Russell_HWP_BookIII_PartII_Chapter_XX_Kant_geometry_and_physical_space_author_third_party_HTML",
+      "url": "https://erenow.org/common/a-history-of-western-philosophy/66.php",
+      "access": "DIRECT_RUSSELL_1945_WORK_AUTHOR_HTML_CHAPTER_TRANSCRIPTION_NOT_1945_OR_1946_FIRST_PRINT_FACSIMILE_SAME_BOOK_AS_EXISTING_S24",
+      "read_scope": "2026-11-10 R05-I directly read Russell History Book III PtII Ch XX Kant lines129–168 especially 137–138 synthetic a priori geometry representation, 158–159 Königsberg plains vs Alps valley imagining infinite given space, 160–162 pure formal geometry a priori nonsynthetic vs empirical synthetic physical geometry as refutation, 163–166 perceptual/physical causal space structural mapping from same cause/same effect. New clean text locator but same HWP book as older S24, not independent manuscript/impression.",
+      "supports": "Russell's explicit 1945 explanatory split of pure and physical geometry and strong conclusion about Kant, his mountain illustration and inferred causal mapping of spaces.",
+      "does_not_support": "Russell first 1945 print wording independently established, all Kant transcendental questions thereby deductively resolved, perception/physical-space structural mapping solely follows from deterministic same-cause principle."
+    },
+    {
+      "id": "S454",
+      "type": "SEP_Bertrand_Russell_2024_2026_scholarly_overview_1898_abandoned_idealism",
+      "url": "https://plato.stanford.edu/entries/russell/",
+      "access": "DIRECT_MODERN_SCHOLARLY_BACKGROUND_NOT_RUSSELL_PRIMARY_CORRESPONDENCE_OR_INDEPENDENT_PROJECT_REVIEW",
+      "read_scope": "2026-11-10 R05-I read revised Stanford Encyclopedia Bertrand Russell overview on Russell's 1898 break with idealism/Kantian methodology and subsequent pluralistic realism/logical analysis, science and anti-psychologism; use only for explanatory timeline, not author primary text or proof exactly which event changed each geometric theorem.",
+      "supports": "Independent modern account identifying intermediate late-1898 epistemological transformation, countering direct Russell1897→Einstein1921 simplistic causation.",
+      "does_not_support": "First-hand 1898 author essay read, settled precise geometry transformation mechanism or independent academic final approval."
+    },
+    {
+      "id": "S455",
+      "type": "SEP_Kant_Views_on_Space_and_Time_revised2022_modern_scholarly_context",
+      "url": "https://plato.stanford.edu/entries/kant-spacetime/",
+      "access": "DIRECT_MODERN_SCHOLARLY_KANT_SPACE_HISTORY_BACKGROUND_NOT_1781_1787_ORIGINAL_GERMAN_OR_INDEPENDENT_REVIEW",
+      "read_scope": "2026-11-10 R05-I read Stanford Encyclopedia Kant's Views on Space and Time revised April2022 introduction §§1–4 distinct space-time ontology, origin/content of spatial representation, transcendental arguments for geometrical cognition, historic Newton/Leibniz dispute and B1787 spatial transcendental exposition. Independent modern scholarship with explicit contested interpretations, not ancient author evidence.",
+      "supports": "A defensible warning that the formal geometry vs physical empirical dichotomy does not exhaust Kant's distinct transcendental spatial cognition question, while Kant's specific Euclidean and three-dimensional assumptions remain historically substantive.",
+      "does_not_support": "Every softened neo-Kantian reconstruction fully defended, any original manuscript collated or project final peer review performed."
     }
   ]
 }
