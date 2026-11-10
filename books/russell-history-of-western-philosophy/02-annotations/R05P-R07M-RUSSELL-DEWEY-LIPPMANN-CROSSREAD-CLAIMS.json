@@ -1,0 +1,81 @@
+{
+  "batch": "R05-P × R07-M",
+  "schema_version": "0.1",
+  "status": "provisional_not_independently_reviewed",
+  "previous_r05_claims": 53,
+  "added_r05_claims": 1,
+  "total_r05_claims": 54,
+  "previous_r07_claims": 35,
+  "added_r07_claims": 3,
+  "total_r07_claims": 38,
+  "r01_claims_unchanged": 202,
+  "r03_claims_unchanged": 10,
+  "r06_claims_unchanged": 55,
+  "claims": [
+    {
+      "id": "R05P-C01",
+      "focus": "Dewey1941 author's footnotes quote Russell1940 pp362/401/408, impossible in UK Allen and Unwin 352pp and probably from US Norton445pp; Russell1940 chapterXXIII full first-person primary source has not yet been read. His robust objective truth worry and Dewey's observational/inquiry rebuttals cannot be adjudicated solely from one party's citations.",
+      "russell_locator": "Russell1940 An Inquiry into Meaning and Truth ChXXIII Warranted Assertibility; S481 UK/US book metadata only, no full chapter; Russell1945 HWP Dewey chapter old S24.",
+      "primary_locator": "S479 Dewey1941 Journal Philosophy 38(7):169–186 real primary author text quoted Russell p362/401/408; S481 UK Allen&Unwin 1940 352pp and US Norton1940 445pp catalog/index.",
+      "strongest_reading": "Russell's past fact independence and Dewey's objective evidential inquiry address legitimately different concerns; Russell's original missing pages are a real evidentiary condition.",
+      "critical_pressure": "Cannot claim original 1940 Russell XXIII first-hand read or exact textual victory for either; edition pagination mismatch and opponent excerpts can alter context.",
+      "positive_appraisal": "Identifies exact version to obtain rather than looping on generic quote summaries.",
+      "revision_trigger": "Legally read US Norton1940 362/401/408 and full XXIII, match UK chXXIII original pages, use original Dewey1941 print if accessible.",
+      "source_ids": [
+        "S481",
+        "S479"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R07M-C01",
+      "focus": "Lippmann1922 distinguishes outer world from circulating pictures and event news from full social truth; unreliable source attribution and access to systematic observable data are foundational conditions for democratically evaluating public facts.",
+      "russell_locator": "Russell1945 HWP Plato/Dewey knowledge evaluation as historical comparison, no traced direct author transmission.",
+      "primary_locator": "S482 Lippmann original 1922 Public Opinion chapters I and XXIV modern Gutenberg original English text, news vs truth, 'Lenin dead' source example and data-recording limits.",
+      "strongest_reading": "Information needs costly trustworthy channels and institutions; simple press freedom cannot spontaneously deliver fully organized social reality.",
+      "critical_pressure": "Lippmann may overstate news/truth separation; what data exist and which events count as relevant already depend on political choices.",
+      "positive_appraisal": "Gives a new factual informational layer beyond experts-versus-voters permissions.",
+      "revision_trigger": "Check Harcourt1922 first edition, actual archived war example and empirical press data, preserve source publication differences.",
+      "source_ids": [
+        "S482",
+        "S477"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R07M-C02",
+      "focus": "Lippmann1922 chapters XXV–XXVIII propose specialized bureaus forming usable evidence and sharing with democratic officials rather than experts wielding executive power, warn of bureaucracy, and independently restate Plato's unidentified true pilot problem long before Russell1945.",
+      "russell_locator": "Russell1945 HWP Book I Part II XIII/XIV Plato's political wisdom certification old R02-L, no historical direct author influence demonstrated.",
+      "primary_locator": "S482 Lippmann1922 original chapters XXV/XXVI on intelligence data prior to decisions and XXVIII on Plato's pilot; S483 Schudson2008 specialist counterreading of experts and representative democracy.",
+      "strongest_reading": "Competent researchers can systematically discover invisible public facts and circulate findings without alone deciding policy, while recognition of expertise in emergencies remains difficult.",
+      "critical_pressure": "Expert research taxonomy, funding and measurement values are not neutral; public and affected communities need ways to challenge missing variables.",
+      "positive_appraisal": "Restores Lippmann's explicit non-ruling expert ideal and its actually acknowledged institutional risks, not an anti-democracy caricature.",
+      "revision_trigger": "Read Lippmann1925 Phantom Public original, independent evidence about early public research bureaus, original 1922 print and scholar reply.",
+      "source_ids": [
+        "S482",
+        "S483"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    },
+    {
+      "id": "R07M-C03",
+      "focus": "Schudson2008 modern peer-reviewed full specialist text documents 1980s–1990s inflated image of Lippmann–Dewey as unambiguous adversaries, Dewey1922/1925 favorable reviews, and missing documented direct Lippmann rebuttal; cannot replace actual reviews or deny substantial public participation difference.",
+      "russell_locator": "Separate Russell1940/Dewey1941 is real explicit author-on-author exchange, do not confuse with later 'Lippmann–Dewey Debate' historiography.",
+      "primary_locator": "S483 Schudson2008 International Journal of Communication 2:1031–1042 original modern scholarly PDF selected p1031–1036 read with screenshots p0/p5 and later selected statements; S482 Lippmann1922 author primary; S477 Dewey1927 original prior reading. Dewey1922/25 New Republic reviews only catalogued, not primary reread.",
+      "strongest_reading": "A historiographical conflict label can exaggerate simple expert authoritarian vs participatory public dichotomy; expert evidence and independent scrutiny remain live tension.",
+      "critical_pressure": "Another scholar's corrective reading may itself underweight meaningful differences; no unanimous scholarly consensus and Dewey actual reviews must be inspected.",
+      "positive_appraisal": "Separates true historical two-way Russell-Dewey published 1940/41 polemic from partly constructed 1920s Lippmann-Dewey staged opposition.",
+      "revision_trigger": "Read Dewey actual New Republic 1922 30:286–288 and1925 45:52–54; compare Schudson2008 and independent counterresponse including Jansen2009 full.",
+      "source_ids": [
+        "S483",
+        "S482",
+        "S477"
+      ],
+      "status": "provisional",
+      "independent_review": false
+    }
+  ]
+}
