@@ -1,6 +1,6 @@
-# RESEARCH-FLOW｜《纯粹理性批判》原典研究执行流程 v1.11（v1.0核心规则兼容）
+# RESEARCH-FLOW｜《纯粹理性批判》原典研究执行流程 v1.12（v1.0核心规则兼容）
 
-**状态：** ACTIVE / OPERATIONAL SOP / v1.11 PRIMARY_RECEPTION_AND_REPLICATION_ESTIMAND / v1.10 SPECIES_IDENTITY_AND_CAUSAL_INTERVENTIONS / v1.9 PUBLICATION_LAG_AND_MEASUREMENT / v1.8 NONLINEAR_DISCOVERY / v1.6 REVERSIBLE_INTERVENTION / HISTORICAL_MEASUREMENT_INFERENCE / EXPERIMENTAL_IDENTIFIABILITY / GDMN PHYSICAL-LAW BRIDGE  
+**状态：** ACTIVE / OPERATIONAL SOP / v1.12 DATA_PROVENANCE_AND_EVIDENTIAL_DEPENDENCE / v1.11 PRIMARY_RECEPTION_AND_REPLICATION_ESTIMAND / v1.10 SPECIES_IDENTITY_AND_CAUSAL_INTERVENTIONS / v1.9 PUBLICATION_LAG_AND_MEASUREMENT / v1.8 NONLINEAR_DISCOVERY / v1.6 REVERSIBLE_INTERVENTION / HISTORICAL_MEASUREMENT_INFERENCE / EXPERIMENTAL_IDENTIFIABILITY / GDMN PHYSICAL-LAW BRIDGE  
 **建立：** 2026-11-04  
 **适用范围：** 本工作台所有A/B原典阅读、项目自译、论证重构、竞争解释、独立审读、原印页图核验、交付与断点续连。  
 **权威关系：** 本文件规定“每轮如何执行”；CHARTER规定研究原则和边界；PILOT-PLAN规定特定试验批次；TODO是唯一任务状态表；HANDOFF负责跨会话接续；ACCEPTANCE-LOG记录验收事实。发生冲突时，先保留原始记录，再由最新明确的版本/任务决策修订，不能静默覆盖历史结论。
@@ -581,3 +581,27 @@ Priestley将碱性/酸性气体先保留在水银槽中，在水槽会被吸收�
 **边界**：Issue #73 第一阶段独立审稿不得预读本轮作者侧正文或流程裁决，PR #66 保持 Draft 未合并，K127 继续暂停；不创建、触发、运行或启用 Actions/CI。
 
 状态：`FLOW_V1_11_DIRECT_PRIMARY_RECEPTION / REPLICATION_ESTIMAND_ALIGNMENT / MASS_ESCAPE_HYPOTHESIS_BOUNDED_REBUTTAL / VOLUME_YEAR_VS_PUBLICATION_YEAR / AUTHOR_NONBLIND_ONLY / NO_ACTIONS_CI`.
+
+## 26. v1.12｜原始读数与理论整理账本分层（2026-11-10）
+
+延续v1.11的历史当事人互评与复现实验同一对象、v1.10的理论身份异文、v1.9的出版滞后以及深轴/广轴。**只在实际研究需要时应用，不增审批、模板或重复审计。**
+
+本轮对Lavoisier 1774锡煅烧连续历史英译及其1774-02-14日志摘录、Akira Yoshida 1994对实验笔记MS61 fols.100–104的批评性研究进行跨层核读，形成新的四层转换：
+- **R｜RAW**：当天左右秤盘读数、密封/开瓶时条件、容器污染与粉末转移；
+- **C｜CORRECTED**：交换秤盘平均、对玻璃附壁与转移损失的估计、仪器和环境校准；
+- **P｜PUBLISHED**：正式报告中呈现的整齐质量关系及其实际刊行年代；
+- **I｜INFERRED**：由`气相→固相质量转移`上升到特殊物种组成或一般质量守恒解释。
+
+实例：43 cubic pouces第一瓶公开数值为密封前13 onces 1 gros 68.87 grains、煅烧后仍密封13 onces 1 gros 68.60、差**0.27 grain非精确零**；开瓶后恢复常压，与初始未排气基准相比净重多**3.13 grains**；锡+灰相对原8 onces净增**3.12 grains**。这两个末位差0.01不能自动当作天平能独立测到0.01 grain的证据。若用公开记录估气体总量21 grains，先加热排出5.63，则留存15.37，其中3.12约占20.3%；**不能倒过来当作现代O₂浓度精密实测**。
+
+最重要的限域判断：
+1. **修正后的数据等于独立证实的理论，是需要证明而非默认成立的。** 若按质量守恒预期修正附壁、遗失物，再用完全守恒作定律独立证明，可能存在认识论互依。但Yoshida的批评本轮仍为**学者对手稿的引用和论证**，并非我们直接目视MS61原稿；未独立认定欺诈或严格逻辑循环。
+2. **证据强度要对应命题**：封瓶总质量近似不变能强力反对*有可称重物质经玻璃壁加入且无其他补偿*的假说；但并不因此独立指定气体为现代O₂，也不证明所有燃烧/热学理论。
+3. **历史发表年不能由卷面年直觉代替**：1774-02实验、1774-11摘要/宣读、1777-05递交长论文、科学院1774卷后出刊行并不是一件事；同一卷出版年资料记1777/1778有差异，优先馆藏的真正印本题页，暂标`PRINT_YEAR_NEEDS_VOLUME_CHECK`。
+4. **科学史—康德桥梁只在论题角色相等时成立**：哲学中的质量/作用力证明前提，与化学中的称重修正都有证据依赖风险，但不是同一种循环；特殊化学反应规律不能由经验一般条件直接推出。
+
+**本轮真实正文**：隔离的非盲分支`research/issue73-nonblind-source-audit-20261105` 中
+`books/kant-critique-of-pure-reason-1781-1787/02-research/kant-lavoisier-1774-tin-closed-retort-mass-ledger-original-publication-20261110.md`。
+下一**深轴**：找MS61 fols.100–104目标页影印，或科学院1774卷法文pp351–367原印+1774 Rozier摘要，区分实际读数/修正/文本发表；下一**广轴**：实读Boyle1673封瓶和玻璃可透实验、Jean Rey1630“空气增重”论证，避免重复“氧气发现年表”。
+
+研究正文不提供给Issue #73独立第一阶段审读者，PR #66继续Draft未合并，K127暂停，不创建、运行、触发或启用GitHub Actions/CI。状态：`FLOW_V1_12_RAW_CORRECTED_PUBLISHED_INFERRED / REPORTED_PRECISION_NOT_INSTRUMENT_PRECISION / EVIDENTIAL_DEPENDENCE_NOT_AUTOMATIC_CIRCULARITY / DEEP_BROAD_ACTIVE / NONBLIND_ONLY / NO_ACTIONS_CI`。
