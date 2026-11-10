@@ -1733,3 +1733,12 @@ G5扩展系统动量/能量守恒到唯一全局时标=尚缺独立时间切片�
 
 
 **同轮后续研究补充**：非盲主稿commit `0a77ddda`增John Davy–Murray论战，使用Lacey学术原文作者稿（而非John手稿直接图像）。1811 Murray的“气体必须包含结合水”与Davy解释存在一定实验解释自由度；1812 John Davy更严格干燥/公众重演，1813论文发表，Murray未立即接受。下轮广轴优先Murray1811首刊及John1813本文，勿把1812实做倒算进1810历史论文。
+## 2026-11-11｜新接力：1777 Gobet编辑当事人证词与Bayen使用册鉴定（非盲）
+
+**实质研究正文只在非盲独立分支** `research/issue73-nonblind-source-audit-20261105`：`books/kant-critique-of-pure-reason-1781-1787/02-research/kant-gobet-1777-editorial-preface-rouelle-cherubin-bayen-rey-copy-provenance-20261111.md`，commit `7f86f5f`。本PR #66只更换FLOW至v1.20并同步本交接及验收，不把非盲研究主稿合并进独立盲审可见树。K127作者侧康德力学研究仍暂停。
+
+**新增的原典级别**：1777 Gobet《Avertissement》xi–xii的历史印本OCR确实读到：de Villiers旧册是1777排印用本；Rouelle le Cadet（Hilaire-Marin Rouelle）推荐Chérubin1679论文。1777序言原页截图端点目前不可用，**不是页图目视**。2016 Lafont专业论文PubMed摘要提出巴黎BIU Santé保存的实物就是Bayen/Gobet那一本，Persee印页193实读Bayen补抄143–144的书信引文；194—202鉴定细节及该旧册实物原页未读，故暂不自称完成馆藏鉴定。
+
+**下一深轴**必须设法取得1777 Gobet节录Chérubin**印页215**及1679原著**p343+**的真正单页图片或独立结构PDF，用是否有实测数字、条件/过去时动词检验`PROPOSED`还是`EXECUTED`。引介者Rouelle不应被写成实验者。若目标影像无法访问，就报告BLOCKED，避免反复无效打开序言PDF。**另一有效路线**是Lafont2016完整印页194—202、藏本鉴定指标与1775 Bayen初刊；1688 Chérubin第二版可作不等同初版的备份文本见证。
+
+**工程边界**：PR #66继续Open/Draft、未合并；Issue #73独立第一阶段隔离不动；不创建/启用/触发/运行Actions/CI。
