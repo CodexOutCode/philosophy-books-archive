@@ -887,3 +887,14 @@ R06新R06M-C01/C02两张**不同**问题卡、旧R06L-C02及R06K-C02定向有内
 - **复用而非虚增**旧S355 Mill1865两部分、旧S357 Comte1852《Système》PDF、旧S356 SEP2026、旧R02-L Russell1945章节和S472 Russell1954章节。Comte1852同一电子PDF多张截图只是一份书的数字见证，**不是7份原刊**。
 
 本轮新[R07K-C01–03＋R05N-C01四张provisional](../02-annotations/R05N-R07K-COMTE-MILL-EDUCATION-POLITICAL-WISDOM-CLAIMS.json)；R07 **30→33**、R05 **50→51**、全书source_cards **472→475**，R03=10/R06=55不变。见[全文](../02-annotations/R05-n-r07-k-comte-mill-education-public-opinion.md)、[比较矩阵](../03-comparisons/R07K-SPIRITUAL-POWER-PUBLIC-OPINION-EDUCATION-MATRIX.md)、[访问日志](../05-audit/R07K-SOURCE-SCOPE.md)。原PR保持Draft、不得启用/触发CI、不合并。
+
+## S476–S480｜R05-O × R07-L 杜威原著、1941直接反论与1940档案信（2026-11-10）
+
+- **S476 Dewey1916《Democracy and Education》** [Gutenberg](https://www.gutenberg.org/cache/epub/852/pg852-images.html) 真正读ChVII“民主社会/柏拉图教育”第2/3节和ChVIII导入，明确赞Plato教育发现才能，指出“正义社会先需正义教育、正义教育先需正义社会”的循环，强调跨群体共享经验与人的多样性。**非1916初印图片**，不能称Dewey1916直接读过Comte1852而评论。
+- **S477 Dewey1927《The Public and Its Problems》** [Gutenberg](https://www.gutenberg.org/cache/epub/71000/pg71000-images.html) 真正读ChIV p约205–210专家/穿鞋人/公众参与形成多数/信息传播，连ChV与ChVI政策作为可修正工作假设；非1927初版实页，不把受影响者需求资料当“全民有修鞋专业技能”。
+- **S478 Dewey1938《Logic: The Theory of Inquiry》** [第三方Studylib原作者OCR](https://studylib.net/doc/27275776/book-logic--the-theory-of-inquiry-john-dewey-1938) 真读ChVI定义前后p104–114和引言，对实际不确定局面、问题、观察资料、符号假说与操作结果限缩Russell“组织起来都叫探究”的表述；上传权限不确定、OCR明显错字，**没看1938纸面**。[Delhi University1938馆藏元数据](https://ir.duls.du.ac.in/items/a7d9220b-917c-4d7b-8789-be694d834748/full)仅目录。
+- **S479 Dewey1941《Propositions, Warranted Assertibility, and Truth》** [*Journal of Philosophy* 38(7):169–186第三方全文网页转录](https://paperzz.com/doc/9073350/journal-of-philosophy--inc.) 真读引言I、III、IV、V、VI及结尾：回应**Russell1940 *An Inquiry into Meaning and Truth***，非1945 HWP；明确`解决问题的客观条件`非私人的愿望满足，proposition是假说工具、judgment是有根据的研究完成，批Russell关于直接因果/基本命题的独立可查困难。第三方OCR有缺漏，1941原纸和版权许可未独立核验，不向库批量转录。
+- **S480 McMaster大学档案1940年5月27日 Dewey→Russell信** [档案主题页含原始信全文转录+编辑说明](https://dearbertie.mcmaster.ca/letter/dewey)，本轮两种声部分开直读；原信提供Barnes基金会$6,000年薪且讲授主题自由的实质机会，策展历史证据连接Russell1941 Barnes哲学史讲课及1945 HWP部分材料。**未逐眼核手写页**，同页McMaster历史研究者的介绍不是Dewey当时信的全部原话。BRACERS 121470/121550仅书目/档案摘要。
+- **旧S24 Russell HWP BookIII PtII XXX Dewey章** [作者网上转录](https://erenow.org/common/a-history-of-western-philosophy/76.php)本轮完整重读，S24 read_scope已追加，不伪造另一个1945首印来源。
+
+增[R07L-C01–02/R05O-C01–02四张provisional](../02-annotations/R05O-R07L-DEWEY-RUSSELL-TRUTH-DEMOCRACY-CLAIMS.json)，R07 **33→35**、R05 **51→53**、source_cards **475→480**；R01原202、R03原10/R06原55不动，亦无独立学术终审。全文见[正文](../02-annotations/R05-o-r07-l-dewey-russell-inquiry-democracy-barnes.md)｜[比较](../03-comparisons/R05O-R07L-DEWEY-EXPERTISE-TRUTH-BARNES-MATRIX.md)｜[源范围](../05-audit/R05O-R07L-SOURCE-SCOPE.md)。原PR仍Draft，绝不运行/触发CI。
