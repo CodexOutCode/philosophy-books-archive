@@ -4388,6 +4388,19 @@
       "read_scope": "2026-11-10 R05-L publisher current listing confirms original 1954 publication and named ethics chapters Good and Bad, Ethical Controversy, Is There Ethical Knowledge?, Authority in Ethics, plus Scientific Technique and the Future. Direct publisher page open returned HTTP403; metadata visible in web search only. Interpreting definitions/approval and ideal-spectator objections relies on separately read S466 2026 SEP original scholar prose §11, NOT Russell book first-hand.",
       "supports": "Proper chapter targeting and edition metadata for future legally accessed 1954 original reading, plus grounded proposed R07 cross-branch to institutional education and science.",
       "does_not_support": "Actual Russell1954 text directly read; claim 1954 author exactly worded SEP paraphrases; his supposed immediate recantation original correspondence read, or full scholarly review of 1954 book completed."
+    },
+    {
+      "id": "S471",
+      "type": "David_Hume_Enquiry_Concerning_Principles_of_Morals_1751_1777_edition_edited_davidhume_org_original_author_text",
+      "url": "https://davidhume.org/texts/m/full",
+      "additional_urls": [
+        "https://davidhume.org/texts/m/1",
+        "https://www.gutenberg.org/files/4320/4320-h/4320-h.htm"
+      ],
+      "access": "DIRECT_AUTHOR_ENGLISH_ORIGINAL_MODERN_CRITICAL_WEB_EDITED_PARAGRAPH_MARKED_TEXT_NOT_1751_OR_1777_IMPRESSION_PAGE_IMAGE",
+      "read_scope": "2026-11-10 R05-L × R07-I direct author reading Hume Moral Enquiry Section I M1.3–1.7, Hume Texts Online and Appendix I MApp1.2–1.10 (SBN 285–289) around reason/sentiment, disputed facts and justice's utility vs sentiment evaluating ends. Hume says reason participates in figuring consequences, judgement may involve many public factual complexities, but ultimate approbation requires humanity sentiment; Section I explicitly rejects reason alone or feeling alone as a description of most actual moral judgment. Originally 1751 work with 1777 text modern edited online, not first print physical page.",
+      "supports": "Real pre-Russell early author countermodel for linking causal reasoning, public institutions, and moral sentiments without treating emotional grounding as elimination of rational ethical investigation. Independent author counterweight to Russell1954 as paraphrased by SEP.",
+      "does_not_support": "Russell1954 original chapter read, a demonstrated direct influence from this precise Hume passage to Russell1954, 1751/1777 paper collation or proof all moral value objectivity impossible."
     }
   ]
 }
