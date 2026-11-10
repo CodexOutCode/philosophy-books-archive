@@ -916,3 +916,12 @@ R06新R06M-C01/C02两张**不同**问题卡、旧R06L-C02及R06K-C02定向有内
 **仍没有直接读到**：Dewey1925 *Practical Democracy*在*New Republic*45(574) 1925-12-02 pp52–54的**作者书评正文**；整期档案入口/Unz仅可核书目，HathiTrust另一卷可能可查，不能拿Dewey1922评论/现代学者引用代替。Russell1940两版XXIII原文也未取得（旧S481只更精准书目英版p318至326）。不要再为Lippmann1922旧书注册重复见证S482。
 
 本批只有两张[R07N新候选卡](../02-annotations/R07N-DEWEY1922-LIPPMANN1925-COUNTERPUBLIC-CLAIMS.json)，R07**38→40**，R05**54不变**，sources**483→485**，R01=202/R03=10/R06=55不变。[正文](../02-annotations/R05-q-r07-n-dewey1922-lippmann1925-primary-crossread.md)｜[矩阵](../03-comparisons/R07N-1922-1925-1927-EXPERTISE-REVIEW-MATRIX.md)｜[访问范围](../05-audit/R07N-SOURCE-SCOPE.md)。旧PR#41仅罗素分书、Draft、禁Actions/CI不合并。
+
+## S486–S487｜R05-R × R07-O 真读Follett1918、Addams1902两部新经典原作（2026-11-10）
+
+- **S486 Follett1918《The New State》** [Gutenberg#73755](https://www.gutenberg.org/cache/epub/73755/pg73755-images.html)于2024据Internet Archive原书图像制成作者原文键录。本批**直接读II/III p24–42、IV共感选段、XVI p137–139、XXI p174–176、XXV p229–231及XXVI p232–239**：非机械相加或按既有偏好妥协的群体创造；强调每人贡献、专家行政与公共选民均必要；母婴卫生外聘专家+地方医生+母亲共设计、就业局需要社区家长责任，称其书内East Harlem志愿母亲委员为成功例子；也直接声称无独立于群体的个人自然权利，有少数异议重大压力。**没有独立1918原印实页或案例效果研究**，[Follett Foundation书目](https://follettfdn.org/follett-writings/)确证1918原作和1924 Creative Experience是不同的书。
+- **S487 Jane Addams1902《Democracy and Social Ethics》** [Gutenberg#15487](https://www.gutenberg.org/cache/epub/15487/pg15487-images.html)2005初版/2020更新数字公版真读作者I末、II慈善探访/劳工团结、VI教育末及VII政治改革开头区议员具体经验；强调贫民互助等社会伦理不能只按工业收入评估、清廉改革者有与地方生活脱节风险，也明确批政治机器贪腐与选民私人忠诚掩盖社会不公；文本仍带`primitive/simple-minded`时代等级判断，不能重述为今天统计。未目视1902原初印图片、未核实际雇主/城市区议员独立档案；[UPenn元数据](https://onlinebooks.library.upenn.edu/webbin/book/lookupid?key=olbp33363)可做以后原印图路径。
+
+**回用而非虚增**：旧S291 Russell1945 HWP Plato XIII原作者数字转录本批重读“best available compromise”，与Follett创生对照；旧S472 Russell1954 Compossibility和同强度满足、S477 Dewey1927受影响者技术/生活不对称。1925 Dewey《Practical Democracy》本轮由Unz目录/SIU编年确证存在，但**仍未读全文**；1940 Russell XXIII依旧书目阻塞，均不登记伪“新一手已读”卡。
+
+新增[R05R-C01 + R07O-C01–03四张provisional](../02-annotations/R05R-R07O-FOLLETT-ADDAMS-RUSSELL-CLAIMS.json)；R05**54→55**、R07**40→43**、source_cards**485→487**，R01=202/R03=10/R06=55不动。[正文](../02-annotations/R05-r-r07-o-follett-addams-russell-democratic-knowledge.md)｜[矩阵](../03-comparisons/R05R-R07O-COMPROMISE-INTEGRATION-CASE-MATRIX.md)｜[访问范围](../05-audit/R05R-R07O-SOURCE-SCOPE.md)。原Draft PR不Ready/不合并/不运行ActionsCI。
