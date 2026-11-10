@@ -1,4 +1,4 @@
-# 唯一状态表（2026-11-10；R05-H×R03算术综合/分析，FLOW F14）
+# 唯一状态表（2026-11-10；R05-I作者几何思想变化、FLOW F15）
 
 状态词：`planned` / `in-progress` / `blocked` / `review` / `merged`。这里的“已备稿”不是“已远端提交”。
 
@@ -9,7 +9,7 @@
 | R02 | P0 | R02-AC：原R02-C05从“《蒂迈欧篇》19a反证杀婴”升级为检验跨篇共指/补充或冲突前提；Ferguson1916与Grube1927官方可见注释直接对读 | `in-progress`（27卡全部provisional/0 verified；来源337；原卡已修；2018考古定本第二章与Russell1945首印页被列为blocked，不能从目录强行解决） | 优先合法取得Ferguson/Grube完整主体、Adam原1902注、Plato460c批判校记或Russell1945/1946原页；若仍受限转R03/R07新主线，不再堆婴儿井元数据；PR继续Draft/禁Actions/CI |
 | R03 | P0 | R03-B：对R03-C03作物自身致因的条件式分析；Russell1912原著已证是长期异议；Kant A19/B33、Bxxvi/B307与Oberst2015全文、Allison1978摘要对读 | `in-progress`（10张全provisional/0 verified；来源342；R03-C03已回写；S340和S341实读、S342仅摘要，A/B原印与Russell1945实体仍blocked） | 下轮优先R07真实第三位早期书评全文或R03另一新卡；若需重开R03-C03仅在取得Allison1978完整论证、A/B原印校记、Russell1945/46实页之后；Draft未合并/禁CI |
 | R04 | P0 | R04-F：原R04-C06引文真实来源链，Russell p763–764→WzM§943（1906扩编）→Ludovici1913英译→Nietzsche1885 Nachlass35[76]；后一引独立JGB1886§232；Zittel2021原论 | `in-progress`（8卡全部provisional/0verified；来源373→377） | C06停止同义重复；除非取得1885笔记亲笔、1901/1906初印、Russell1945初印或独审，否则转R05逻辑史/R06伊斯兰哲学原著；PR Draft、禁CI |
-| R05 | P1 | R05-H×R03交叉：Kant A1781“直观公理”A716与B1787导论B15–16均有7+5=12但论证位置不同；Frege1884 §§5–6/87–91原德文，莱布尼茨证明隐藏结合律，§90承认纯逻辑完整证明链未完成；Russell1919本人讨论无穷/可约性公理和tautology定义问题，对照1945末章disproved Kant/merely verbal强判断；FLOW F14明确区分定义、证明、公理、知识论 | `in-progress`（R05 **33张provisional/0verified**，G29＋H4；R03原10、R06原55不增卡；全书来源 **448**） | 下一R05-I/R03-C换新真实原典与问题：几何/空间、罗素事件本体论或科学与伦理价值；若获Frege1893/1903或PM具体证明再回本题；Kant A/B与Russell1945首印、独立终审未完成；Draft/禁ActionsCI |
+| R05 | P1 | R05-I/R03空间与几何：真正对读Russell1897《几何学基础论》（非欧一致性/欧氏特殊公设经验性/保留部分先天条件）、Einstein1921《几何与经验》1922英译（实践几何与近似刚体）、Russell1925《相对论ABC》（物理测量/坐标规约）、HWP1945 Kant章与Kant A/B空间原德文（表象可能性和先天地位）；FLOW F15追踪同一作者连续/断裂/转变媒介 | `in-progress`（R05 **37张provisional/0verified**，前33＋I4；R03原10、R06原55均不增；全来源 **455**） | 下一R05-J优先真读Russell1914/1921/1927关于事件/物质本体论并与HWP末章比较，或R07科学与价值；有1898–1914本人几何转向稿才回本题。1945/46历史首印及独立终审仍blocked；PR#41 Draft不合并/禁ActionsCI |
 | R06 | P1 | R06-X：跨R01原著深读Filmer1680《Patriarcha》EEBO-TCP完整原拼写与Locke《First Treatise》Ch I/II的父权-王权辩论；Locke1689 Popple《Letter Concerning Toleration》首英译全文的信仰自由与无神论/外国主权例外；Russell B3 Ch XIII/XIV/XV三章对不专断→宽容→温和改革叙述；ESTC1690 R2930初版书目许可Aug23 1689非成书日期。FLOW延伸F12三角核读 | `in-progress`（R06 **55张provisional/0verified**；其批次截止时全书来源438；**当前全书来源444（R05-G新增6）**；新R06X-C01–C03三条独立跨域候选） | R06-Y已选择R05-G并真正完成逻辑语言论争研究；R06旧议题等待新的洛克/中世纪原印/原著证据，不能继续刷同一问题；只有获得Locke原拉丁与初印或新传播证据才回本题。Russell1945/46首印、历史原书全页及独立终审依然blocked；PR#41 Draft/禁ActionsCI |
 | R07 | P1 | R07-H：从孔德《实证政治体系》1852卷II后世选编中直接读作者原语、成功图核选本编辑p51–54/58–59，和密尔1865直接对读精神/世俗权力、普遍教育及科研自由；原R07G-C03/R07D-C03已修 | `in-progress`（总来源356→357；R07仍29卡全provisional/0verified；不把教士精神权力误读为亲任政府，同时保留教育/舆论控制的风险；Comte某具体科研禁令仍待原印出处） | R07此题有闭环，下一批优先切换R04尼采或R05逻辑谱系一手争论；只在取得Comte科研禁令原段或Russell1946 UK初印/独立专家审读后重开此题；Draft、禁Actions/CI |
 | T01 | P1 | OCR、文本版本/页标双向索引和引用管理 | `planned` | 有权使用的底本文件、单次抽样人工验证 |
