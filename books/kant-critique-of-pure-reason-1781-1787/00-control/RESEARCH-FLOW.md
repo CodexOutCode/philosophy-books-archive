@@ -1,6 +1,6 @@
-# RESEARCH-FLOW｜《纯粹理性批判》原典研究执行流程 v1.9（v1.0核心规则兼容）
+# RESEARCH-FLOW｜《纯粹理性批判》原典研究执行流程 v1.10（v1.0核心规则兼容）
 
-**状态：** ACTIVE / OPERATIONAL SOP / v1.9 PUBLICATION_LAG_AND_MEASUREMENT / v1.8 NONLINEAR_DISCOVERY / v1.6 REVERSIBLE_INTERVENTION / HISTORICAL_MEASUREMENT_INFERENCE / EXPERIMENTAL_IDENTIFIABILITY / GDMN PHYSICAL-LAW BRIDGE  
+**状态：** ACTIVE / OPERATIONAL SOP / v1.10 SPECIES_IDENTITY_AND_CAUSAL_INTERVENTIONS / v1.9 PUBLICATION_LAG_AND_MEASUREMENT / v1.8 NONLINEAR_DISCOVERY / v1.6 REVERSIBLE_INTERVENTION / HISTORICAL_MEASUREMENT_INFERENCE / EXPERIMENTAL_IDENTIFIABILITY / GDMN PHYSICAL-LAW BRIDGE  
 **建立：** 2026-11-04  
 **适用范围：** 本工作台所有A/B原典阅读、项目自译、论证重构、竞争解释、独立审读、原印页图核验、交付与断点续连。  
 **权威关系：** 本文件规定“每轮如何执行”；CHARTER规定研究原则和边界；PILOT-PLAN规定特定试验批次；TODO是唯一任务状态表；HANDOFF负责跨会话接续；ACCEPTANCE-LOG记录验收事实。发生冲突时，先保留原始记录，再由最新明确的版本/任务决策修订，不能静默覆盖历史结论。
@@ -544,3 +544,21 @@ Priestley将碱性/酸性气体先保留在水银槽中，在水槽会被吸收�
 下一深轴直接对照**1775 Rozier Vol.5 pp429–434原初印正文与1778修订回忆录**；广轴阅读Ingenhousz1779植物在日照/暗处实验，或Scheele1777独立氧气文献。正文阅读优先，别重复写哲学流程表。Issue #73首轮不能接触此作者侧报告或FLOW裁决，PR #66保留Draft，不开启K127，不创建/运行/触发/启用Actions/CI。
 
 状态：FLOW_V1_9_DELAYED_PUBLICATION_AND_RETROSPECTIVE_REVISION / MASS_GAS_VOLUME_PHASE_DISTINCTION / THEORY_CONTINUITY / ACTIVE_DEEP_BROAD / BLIND_ISOLATION / NO_ACTIONS_CI。
+
+## 24. v1.10｜理论身份转向与针对性竞争机制（2026-11-10）
+
+继承v1.9“实验/首刊/延迟刊行/修订分离”和“质量/体积/相态分开”、v1.8异常—误归类、v1.1深广双轴。这轮从Lavoisier1775与1778历史英译**具体九组差异**、Ingenhousz1779 Section I/II/IV/V/VI/VII英语原典**关键实验**归纳两条真正可迁移的方法；不要再增加机械审查步骤。
+
+**一：理论性异文要保留共同实验底稿。** 如果新旧作品的大部分仪器和数据相同、但结语由“大气全体只是状态不同”变为“大气中某个组分与金属结合”，研究成果应体现**模型的对象身份改变**，而非只写“术语润色”。须先记`OBSERVATION`，再记`SPECIES_IDENTITY_MODEL`及`MECHANISM`，并标注具体来源的**证据层次**。本轮Le Moyne网页1778正文译本与Conant(1957) 1775旧文的对照，足以标`ALIGNED_TRANSLATION_VARIANT`，**不**足以标`FRENCH_ORIGINAL_SCAN_VISUALLY_VERIFIED`。被删掉的一条亚硝气测试并不能单独证明原测量“虚假”或删除动机。
+
+**二：因果判别必须匹配真正的竞争机制。** Ingenhousz1779研究“日照使叶片产生更好空气”时，不仅比较有叶/无叶，还把炉热/日晒、暗处/有光、井水独自放气/活叶放气、挤压原存空气/活叶持续释气相互对照。结论比“日光下冒泡”更强，但不等于已证明现代光合作用完整组成机制。面对实验史或哲学强论证，问**哪一个替代机制在什么干预下失败？又有哪些未被排除？** 仅在能改变结论时才写反模型，不复刻审批清单。
+
+**两份最新非盲研究正文在另一未合并分支**`research/issue73-nonblind-source-audit-20261105`：
+- `books/kant-critique-of-pure-reason-1781-1787/02-research/kant-lavoisier-1775-1778-easter-memoir-verified-variant-matrix-20261110.md`（LV-01至LV-09，实验数据、法文原刊扫描入口及未目视限制）；
+- `books/kant-critique-of-pure-reason-1781-1787/02-research/kant-ingenhousz-1779-light-vs-heat-plant-air-interventions-20261110.md`（IG-01至IG-06，光照/热/水气泡/组织贮气竞争解释）。
+
+**下一深轴**：按1775 Rozier vol.5 pp429–433和1778 Académie pp520–526的**真正法文原印页图**目视核LV-01/04/06/09；若页面不可访问，就明确保留译本级成果，不伪装视觉校勘。**下一广轴**：优先与Scheele1777原典交叉检验多方独立发现/发表延迟，或读1779 Ingenhousz未摘录的Section III。别把1774—1789每轮都写成一个“发现氧气”的传记年表。
+
+**边界**：非盲材料及作者结论不得提交给Issue #73第一阶段独立盲审，PR #66继续Draft未合并，不开K127，不创建/触发/运行/启用任何GitHub Actions/CI。
+
+状态：`FLOW_V1_10_SPECIES_IDENTITY_REVISION / PRESERVE_OBSERVATIONS / MECHANISM_TARGETED_INTERVENTIONS / TRANSLATION_VARIANTS_NOT_FACSIMILE / DEEP_BROAD_ACTIVE / AUTHOR_NONBLIND_ONLY / NO_ACTIONS_CI`。
