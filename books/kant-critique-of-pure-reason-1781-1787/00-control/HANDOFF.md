@@ -1786,3 +1786,16 @@ PR #66保持Open/Draft未合并；Issue #73首轮无人指派的审稿流程不�
 继续保留Guyton1778 III p177、Chérubin1679 p343、1777 Gobet p215与Boyle1673 p68—70等直接原印视觉缺口。
 
 **工程冻结**：只同步FLOW v1.25及ACCEPTANCE/HANDOFF摘要到PR#66 Open/Draft，Issue#73首阶段不预读作者侧非盲文本，K127仍暂停，不创建/启用/触发或运行Actions/CI。
+
+## 2026-11-11｜新断点：1784气体比热真实续研与1803—1805未完成遗著传播史
+
+**唯一非盲主稿**：`books/kant-critique-of-pure-reason-1781-1787/02-research/kant-lavoisier-laplace-1784-gas-specific-heat-1793-manuscript-1803-1805-proof-history-20261111.md`，commit `fc8fd01`，分支`research/issue73-nonblind-source-audit-20261105`；PR#66只同步FLOW v1.26和交接、验收，绝不把作者侧主文放进Issue#73独立盲审第一阶段。
+
+**下轮必须带着明确页码推进**：
+1. `Mémoires de chimie`原版通常约1805、实际上自1793排印且1803已有Berthollet圈内引用，卷I **pp121—147，尤其pp136—137**。Morris1972报告1784-02通过气流量热测得生命空气比热约**0.65**，与Crawford先验高值相左；**此数据目前是专业史学引文而非我们读到原印数据表**。若原版获取困难，1862《Œuvres de Lavoisier》II **pp724—738**是第二见证，须说明印本层级。对测量流量、量纲、气体纯度、冰融水及Crawford实验归一化做实证，而不是空说“改变理论”。
+2. 1783独立原印和1784科学院`année1780` pp355—408（已找到Google Books原版数字册，页面脚本未打开）以及1789《Traité》p400—401的铁皮数据`7.7070319/78/1.109795`与`0.109985/0.110770`直接目视对校。**本轮未解决数值异文**。
+3. **1794-01-08国家档案F7 4770 dossier2**公文已由Duveen1959全文印页346真图目视（仅现代史学所刊档案转录，不是亲见档案），述Lavoisier本人取回准备印刷的物理化学论文和实验册。Berthollet1803《Statique chimique》是否具体引原版卷页须独立查。Duveen1959与Beretta2001对Séguin编辑贡献有**相反/不同重点**，Beretta目前仅全文摘要已读，不能宣布已分出高下。
+4. 1783 BnF小册封题“6月28日”；专业档案索引称科学院**18日与25日续读**，仍须原版扉页、PV卷102 fol104/144/146v印页核。别再写“只有18或28选一，另一个纯错”。
+5. Chérubin1679 p343、1777 Gobet p215、Guyton1778 III p177、Rey1630尾页、Boyle1673 p68仍悬挂为原始图目视门，勿因新支线而静默关闭。
+
+**工程硬限制不变**：PR #66 Open/Draft不合并、Issue #73未独立审核、K127不恢复、禁止 GitHub Actions/CI。
