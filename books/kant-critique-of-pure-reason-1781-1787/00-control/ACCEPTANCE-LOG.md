@@ -1737,3 +1737,13 @@ G5扩展系统动量/能量守恒到唯一全局时标=尚缺独立时间切片�
 **流通史新实证**：Beretta直接刊出1805 Pictet往返信摘录：杂志不介绍法文书+缺题名页/前言+不确定正式发行使Pictet拒绝刊评；后来寄日内瓦**24册**，1805年9月收到并分交多人。可区分`1803_early_access`、`1805_private_documented_distribution`、`commercial_publication_not_established`。1792—93拉瓦锡/Séguin热素及分子几何理论在Beretta全文已读为史学推论，原`Dossier Lavoisier 1260`手稿未见，不能夸大为本代理完成原档校勘。
 
 **显式留开的证据门**：1803卷I p151图、1805卷I pp136—137气体比热原始读数、Séguin汇编卷II p309、1802和1805信件手稿、1783/84/89铁皮数值、Guyton1778、Chérubin1679、Gobet1777均未被假装关闭。K127继续暂停、Issue#73独立盲审不受污染、PR#66 Draft未合并、无Actions/CI。
+
+## 2026-11-11｜原始1805 Gallica藏本、1803 Rumford竞争模型与Laplace两则注释验收
+
+**非盲新主稿完成并远端提交**：`books/kant-critique-of-pure-reason-1781-1787/02-research/kant-lavoisier-1805-original-gallica-and-berthollet-1803-rumford-laplace-heat-cross-model-20261111.md`，研究隔离分支`research/issue73-nonblind-source-audit-20261105`，commit `a1207b1c668a466d136c043032dd8a30efb54b6a`，约9419字符。
+
+**史料定位PASS，目标页实读BLOCKED**：BnF约1805原始`Mémoires de chimie`第一卷NUMM-1051310/ARK`bpt6k10513108`，第二卷NUMM-1051314/ARK`bpt6k1051314x`已由官方目录与实际跳转确认；与BnF1862《Œuvres》NUMM-86267不同。Gallica web 返回403，故`ORIGINAL_DIGITAL_COPY_IDENTIFIED`通过，`1805_I_P136_137_FACSIMILE`未通过。1803 Berthollet又定位到University of Toronto原版560页在Wikimedia Commons，25.97MB服务400；原卷I p151仍没有原印目视。
+
+**真正新学术证据**：Fox2005 PDF Web screenshot实际目视现代印页422（Berthollet1803卷I pp247—250）对Rumford1798炮筒钻削的比热反论：事后铜屑比热不变并不反证操作中存在暂时变化，`POSTSTATE`不排除`TRANSIENT`。不因此视热素理论获证。Laplace专业辞典1803c书目精确锁定Berthollet卷I pp245—247注5、pp522—523注18的**Laplace亲自贡献的气体压力/温度小论**，另Laplace全集XIV pp329—332；尚未实读1803初印这两组原页，历史相邻页不能自动假定两人面对面理论辩论。
+
+**显式未关闭**：Berthollet1803卷I p151 OCR`0,60`、1805遗著卷I p136—137`0.65`没有并排原印读数/单位；1783—1789铁皮`0.109985/0.110770`仍OPEN，不能宣布任何一项已校勘正确。下一回合先攻具体目标图，次攻1803 p245—250和p522—523。PR#66不合并主稿、Issue#73首轮盲审未受本研究影响、K127暂停、禁Actions/CI。
