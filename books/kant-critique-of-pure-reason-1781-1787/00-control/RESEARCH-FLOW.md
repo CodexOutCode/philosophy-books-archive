@@ -1,6 +1,6 @@
-# RESEARCH-FLOW｜《纯粹理性批判》原典研究执行流程 v1.27（v1.0核心规则兼容）
+# RESEARCH-FLOW｜《纯粹理性批判》原典研究执行流程 v1.28（v1.0核心规则兼容）
 
-**状态：** ACTIVE / OPERATIONAL SOP / CURRENT v1.27 ORIGINAL_PRINT_CITATIONS_EDITORIAL_CREDIT_DISTRIBUTION / v1.26 EXPERIMENT_WRITING_PRINTING_CIRCULATION_SPLITS / v1.25 PUBLICATION_DATES_EXECUTED_BLANKS_NUMERIC_VARIANTS / v1.24 EXPERIMENT_BOUNDARIES / v1.23 MEDIUM_SPECIFIC_PERMEABILITY / v1.22 INVENTION_VS_IMPLEMENTATION / v1.21 TEXT_AND_OBJECT_IDENTIFICATION / v1.20 EDITOR_TESTIMONY / v1.19 DISTRIBUTED_CREDIT / v1.18 PROPOSED_VS_EXECUTED_NAME_VS_THEORY / v1.17 SEALED_PRIORITY_AND_EDITED_REPRINT / v1.16 NEGATIVE_DRAFT_EVIDENCE / v1.15 PUBLICATION_CLAIM_ARCHIVE_STATUS / v1.14 BLANK_INTERACTION_AND_ATTRIBUTION / v1.13 SOURCE_MODELS_DISCRIMINATING_MEASUREMENTS / v1.12 DATA_PROVENANCE_AND_EVIDENTIAL_DEPENDENCE / v1.11 PRIMARY_RECEPTION_AND_REPLICATION_ESTIMAND / v1.10 SPECIES_IDENTITY_AND_CAUSAL_INTERVENTIONS / v1.9 PUBLICATION_LAG_AND_MEASUREMENT / v1.8 NONLINEAR_DISCOVERY / v1.6 REVERSIBLE_INTERVENTION / HISTORICAL_MEASUREMENT_INFERENCE / EXPERIMENTAL_IDENTIFIABILITY / GDMN PHYSICAL-LAW BRIDGE  
+**状态：** ACTIVE / OPERATIONAL SOP / CURRENT v1.28 FIRST_EDITION_FACSIMILE_AND_TRANSIENT_STATE / v1.27 ORIGINAL_PRINT_CITATIONS_EDITORIAL_CREDIT_DISTRIBUTION / v1.26 EXPERIMENT_WRITING_PRINTING_CIRCULATION_SPLITS / v1.25 PUBLICATION_DATES_EXECUTED_BLANKS_NUMERIC_VARIANTS / v1.24 EXPERIMENT_BOUNDARIES / v1.23 MEDIUM_SPECIFIC_PERMEABILITY / v1.22 INVENTION_VS_IMPLEMENTATION / v1.21 TEXT_AND_OBJECT_IDENTIFICATION / v1.20 EDITOR_TESTIMONY / v1.19 DISTRIBUTED_CREDIT / v1.18 PROPOSED_VS_EXECUTED_NAME_VS_THEORY / v1.17 SEALED_PRIORITY_AND_EDITED_REPRINT / v1.16 NEGATIVE_DRAFT_EVIDENCE / v1.15 PUBLICATION_CLAIM_ARCHIVE_STATUS / v1.14 BLANK_INTERACTION_AND_ATTRIBUTION / v1.13 SOURCE_MODELS_DISCRIMINATING_MEASUREMENTS / v1.12 DATA_PROVENANCE_AND_EVIDENTIAL_DEPENDENCE / v1.11 PRIMARY_RECEPTION_AND_REPLICATION_ESTIMAND / v1.10 SPECIES_IDENTITY_AND_CAUSAL_INTERVENTIONS / v1.9 PUBLICATION_LAG_AND_MEASUREMENT / v1.8 NONLINEAR_DISCOVERY / v1.6 REVERSIBLE_INTERVENTION / HISTORICAL_MEASUREMENT_INFERENCE / EXPERIMENTAL_IDENTIFIABILITY / GDMN PHYSICAL-LAW BRIDGE  
 **建立：** 2026-11-04  
 **适用范围：** 本工作台所有A/B原典阅读、项目自译、论证重构、竞争解释、独立审读、原印页图核验、交付与断点续连。  
 **权威关系：** 本文件规定“每轮如何执行”；CHARTER规定研究原则和边界；PILOT-PLAN规定特定试验批次；TODO是唯一任务状态表；HANDOFF负责跨会话接续；ACCEPTANCE-LOG记录验收事实。发生冲突时，先保留原始记录，再由最新明确的版本/任务决策修订，不能静默覆盖历史结论。
@@ -865,3 +865,17 @@ Lafont2016专业研究公开摘要（PMID29485777）明确将如今BIU Santé所
 **新科学来源思路**：Berthollet1803 II pp22—37谈水合成不同实验配置（Meusnier/Lavoisier vs Monge）、气体杂氮和CO₂、剩余氧氢、副产硝酸及热量融冰与辐射/汽化分流；精确说明`WATER_OBSERVED`不自动等于`CLOSED_MASS_AND_HEAT_LEDGER`。直接展示1803读者在**实质运用**未正式发行的论文，而不是只在交友名单上存在。
 
 **下一深轴只有两个优先页组**：`1805 Mémoires`第一卷pp136—137和`Berthollet1803`第一卷p151真图，判`0,60/0.65`的OCR/版本/数据基准；以及Séguin汇编II p309的原文。广轴再查1802 Delambre/Laplace信集VI p436、Pictet1805手稿、1783/1784/1789铁皮`0.109985/0.110770`原版图片、Guyton1778卷III p177、Chérubin1679 p343、Gobet1777 p215。**新正文只在非盲分支；PR #66保持Open/Draft不合并；Issue #73独立盲审材料继续隔离；K127暂停；禁止GitHub Actions/CI。**
+
+## 42. v1.28｜原印数字本“可定位≠可目视”、实验后状态≠全过程状态（2026-11-11）
+
+本轮实质正文`books/kant-critique-of-pure-reason-1781-1787/02-research/kant-lavoisier-1805-original-gallica-and-berthollet-1803-rumford-laplace-heat-cross-model-20261111.md`已独立提交到`research/issue73-nonblind-source-audit-20261105`（commit`a1207b1`），而PR #66只能同步本FLOW/HANDOFF/验收，不纳入非盲正文。
+
+**新增可准确复核的原版入口**：法国国家图书馆`Mémoires de chimie`原始两卷书目 https://catalogue.bnf.fr/ark:/12148/cb30756760v ；第一卷NUMM-1051310实际Gallica ARK`bpt6k10513108`、第二卷NUMM-1051314实际ARK`bpt6k1051314x`。它们不是1862《Œuvres》卷II NUMM-86267（https://catalogue.bnf.fr/ark:/12148/cb390381500）。**本轮Gallica原图403，不得将`ORIGINAL_COPY_DIGITIZED`提升为`P136_137_READ`**。另锁定多伦多大学原版1803 Berthollet卷I完整PDF https://commons.wikimedia.org/wiki/File:Essai_de_statique_chimique_(IA_essaidestatiquec01bert).pdf ，PDF 25.97MB导致网页工具400，仍没有p151视觉。
+
+**跨理论反例的新精确论文锚**：Robert Fox2005历史论文PDF印页**422已经Web截图目视**，其注22明确Berthollet1803卷I**pp247—250**回应Rumford1798黄铜钻屑“事后比热不变”的论断：即使受压时比热暂变，钻屑解压后也可能恢复，故`AFTER_EXPERIMENT_OBSERVATION`不能直接推出`TRANSIENT_STATE_UNCHANGED`。这只构成Rumford推论的**竞争反模型**，不等于热素实际存在或Berthollet亲自测到压缩瞬间比热。
+
+**同卷Laplace两则短文一手坐标**：`Complete Dictionary of Scientific Biography`对`[1803c]`精确记1803 Berthollet第一卷**pp245—247注5、pp522—523注18**（另见Laplace全集XIV pp329—332），讨论封闭气体压强与温度关系：https://mathshistory.st-andrews.ac.uk/DSB/Laplace.pdf 。这两项是**专业书目精确定位**，并未打开1803原印目标页；不能因其靠近Berthollet pp247—250就编造两人在相邻段互相应答。更深轴可比较`1783_ICE_CALORIMETRY`与`1803_GAS_PRESSURE_TEMPERATURE`研究论证转换，而不能把其直接说成现代公式在1803全部证明。
+
+**数值验收依旧开放，不得让新线遮蔽**：1803 Berthollet卷I p151 OCR候选`0,60`未目视；1784气体比热`0.65`仍由Morris1972据约1805卷I pp136—137间接引述，BnF原始图不可达；没有核参数、单位、气体参照，就不能宣布数值冲突或校改；先前铁皮`0.109985/0.110770`也尚缺1783/1784/1789原印对读。
+
+**唯一当轮有效下一步**：原始1805卷I pp136—137、Berthollet1803卷I p151的真正印页图；若仍不可达，次选同卷pp245—250和pp522—523，验证Berthollet/Rumford与Laplace短论、再查Séguin汇编卷II p309。旧案Chérubin1679 p343、Gobet1777 p215、Guyton1778 III p177依旧OPEN。Issue#73独审材料隔离，PR#66 Open/Draft不合并，K127暂停，禁止创建/启用/触发/运行Actions/CI。
