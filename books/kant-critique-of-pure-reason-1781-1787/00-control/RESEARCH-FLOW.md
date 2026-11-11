@@ -1,6 +1,6 @@
-# RESEARCH-FLOW｜《纯粹理性批判》原典研究执行流程 v1.25（v1.0核心规则兼容）
+# RESEARCH-FLOW｜《纯粹理性批判》原典研究执行流程 v1.26（v1.0核心规则兼容）
 
-**状态：** ACTIVE / OPERATIONAL SOP / CURRENT v1.25 PUBLICATION_DATES_EXECUTED_BLANKS_NUMERIC_VARIANTS / v1.24 EXPERIMENT_BOUNDARIES / v1.23 MEDIUM_SPECIFIC_PERMEABILITY / v1.22 INVENTION_VS_IMPLEMENTATION / v1.21 TEXT_AND_OBJECT_IDENTIFICATION / v1.20 EDITOR_TESTIMONY / v1.19 DISTRIBUTED_CREDIT / v1.18 PROPOSED_VS_EXECUTED_NAME_VS_THEORY / v1.17 SEALED_PRIORITY_AND_EDITED_REPRINT / v1.16 NEGATIVE_DRAFT_EVIDENCE / v1.15 PUBLICATION_CLAIM_ARCHIVE_STATUS / v1.14 BLANK_INTERACTION_AND_ATTRIBUTION / v1.13 SOURCE_MODELS_DISCRIMINATING_MEASUREMENTS / v1.12 DATA_PROVENANCE_AND_EVIDENTIAL_DEPENDENCE / v1.11 PRIMARY_RECEPTION_AND_REPLICATION_ESTIMAND / v1.10 SPECIES_IDENTITY_AND_CAUSAL_INTERVENTIONS / v1.9 PUBLICATION_LAG_AND_MEASUREMENT / v1.8 NONLINEAR_DISCOVERY / v1.6 REVERSIBLE_INTERVENTION / HISTORICAL_MEASUREMENT_INFERENCE / EXPERIMENTAL_IDENTIFIABILITY / GDMN PHYSICAL-LAW BRIDGE  
+**状态：** ACTIVE / OPERATIONAL SOP / CURRENT v1.26 EXPERIMENT_WRITING_PRINTING_CIRCULATION_SPLITS / v1.25 PUBLICATION_DATES_EXECUTED_BLANKS_NUMERIC_VARIANTS / v1.24 EXPERIMENT_BOUNDARIES / v1.23 MEDIUM_SPECIFIC_PERMEABILITY / v1.22 INVENTION_VS_IMPLEMENTATION / v1.21 TEXT_AND_OBJECT_IDENTIFICATION / v1.20 EDITOR_TESTIMONY / v1.19 DISTRIBUTED_CREDIT / v1.18 PROPOSED_VS_EXECUTED_NAME_VS_THEORY / v1.17 SEALED_PRIORITY_AND_EDITED_REPRINT / v1.16 NEGATIVE_DRAFT_EVIDENCE / v1.15 PUBLICATION_CLAIM_ARCHIVE_STATUS / v1.14 BLANK_INTERACTION_AND_ATTRIBUTION / v1.13 SOURCE_MODELS_DISCRIMINATING_MEASUREMENTS / v1.12 DATA_PROVENANCE_AND_EVIDENTIAL_DEPENDENCE / v1.11 PRIMARY_RECEPTION_AND_REPLICATION_ESTIMAND / v1.10 SPECIES_IDENTITY_AND_CAUSAL_INTERVENTIONS / v1.9 PUBLICATION_LAG_AND_MEASUREMENT / v1.8 NONLINEAR_DISCOVERY / v1.6 REVERSIBLE_INTERVENTION / HISTORICAL_MEASUREMENT_INFERENCE / EXPERIMENTAL_IDENTIFIABILITY / GDMN PHYSICAL-LAW BRIDGE  
 **建立：** 2026-11-04  
 **适用范围：** 本工作台所有A/B原典阅读、项目自译、论证重构、竞争解释、独立审读、原印页图核验、交付与断点续连。  
 **权威关系：** 本文件规定“每轮如何执行”；CHARTER规定研究原则和边界；PILOT-PLAN规定特定试验批次；TODO是唯一任务状态表；HANDOFF负责跨会话接续；ACCEPTANCE-LOG记录验收事实。发生冲突时，先保留原始记录，再由最新明确的版本/任务决策修订，不能静默覆盖历史结论。
@@ -833,3 +833,20 @@ Lafont2016专业研究公开摘要（PMID29485777）明确将如今BIU Santé所
 6. `IDEA_WILCKE_NE_WORKABLE_CALORIMETER`：1783历史作者论文在后来再印的脚注承认Wilcke1781提出融雪量热想法，两人改进外层冰层控制环境误差；但脚注何时进入1783/1784版仍需原印对照。发现优先、运行设计、执行质量、数学表达、传播历史不互相替代。
 
 **下一高收益实证**：停止重复浏览已核的馆藏标题，优先争取1783独立小册子与1784学院论文p355—408对应铁皮实验的**原印页图**，并核1789 p400—401（版本数值差异）；获取1783当时英文书评（PMC5545484）整篇原图及1781 Wilcke原文以判断传播和优先权。仍悬挂Guyton1778 III p177、Chérubin1679 p343、Gobet1777 p215、Boyle1673 p68—71的未完成视觉门。**非盲分析只在隔离分支；Issue#73首轮独审不可提前接触；PR#66继续Draft未合并，K127暂停，不创建/触发/运行Actions/CI。**
+
+## 40. v1.26｜跨版实验结果必须拆分发现、写作、校样、有限传播与正式发行（2026-11-11）
+
+**本轮实质新稿**：`books/kant-critique-of-pure-reason-1781-1787/02-research/kant-lavoisier-laplace-1784-gas-specific-heat-1793-manuscript-1803-1805-proof-history-20261111.md`，独立非盲研究分支`research/issue73-nonblind-source-audit-20261105`，commit `fc8fd01`，约10349字符。已有论文页图视觉核验：Duveen1959印页345—347所刊**1794年1月8日真实国家档案公文转录**；档案原件影像未核。并且找到真实1784科学院原印数字化Google Books卷册和p355索引，但**铁皮实验目标原页并未从脚本阅读器打开**。学术参考页图、初印原页与作者原始量测底稿须严守等级，不得以DIGITIZATION_LOCATED升级VISUAL_PRIMARY_PASSED。
+
+**创新不在“再找到1805书名”，而是明确发现一个先前研究缺失的实验/出版中间层：**
+1. `EXPERIMENT_PERFORMED_1783_84`：Lavoisier–Laplace在第一篇1783实验后继续第二冬量热并研究气体比热；Morris 1972 (BJHS) 注53/83定位先前第一论文有仪器方法却**未给气体比热数据**，后来作品约第一卷136—137页报告1784年2月`vital air`比热约**0.65**，与Crawford旧数据相冲突。现为`EXPERT_SECONDARY_P136_137`，**原始气体实验数据/单位/气流/冰量仍未核**，不转化成项目自有实测证明。
+2. `MEMOIR_DRAFTED_1793`：第三篇`Mémoire contenant les expériences faites sur la chaleur pendant l’hiver de 1783 à 1784`，历史馆藏约1805`Mémoires de chimie`卷I pp121—147，19世纪`Œuvres`卷II pp724—738。专业文献说写于1793，不能错写1784年当时已发表/可供整个学界引用。Morris/后续传记揭示其理论上的新数据，详细原稿未读。
+3. `PROOFS_PRINTED_BEFORE_1794`：Duveen1959专业史学**有真实国家档案F7 4770 dossier2**的1794-01-08文字转录，写Lavoisier本人取走供印刷的化学物理论文和实验记录；1959专业论文印页346已**Web screenshot目视**，**1794原档手稿图未核**。其与Séguin改校稿/印张的叙述是历史学家综合，档案文本本身未逐条证明所有具体校改。
+4. `CIRCULATION_BY_1803`：Duveen1959印页347脚注指出Berthollet1803`Statique chimique`早已按卷页引用未最终装订的《Mémoires》，仅能推**至少有限圈内先行流通**，不可推出1803全面公开发行。通常著录`1805`是大部分存卷装订/赠与年份，非最早印刷；整册无正式真题页且**不商业销售**。Grimaux1888书目有1806变体，须结合书物来判，不凭一印记当造假。
+5. `EDITORIAL_CREDIT_DISPUTE`：Duveen1959强调Marie-Anne Lavoisier最终赠阅整理贡献，但抑制Séguin“整体统筹”主张；Beretta2001正式专业论文摘要援引未发表新档案反过来主张Séguin编辑/科学组织贡献被低估。**Beretta全文pp327—356未读**，保持`COMPETING_HISTORIOGRAPHY`，不能宣称已解决归属。
+6. `ACADEMY_MINUTES_VS_PAMPHLET_TITLE`：1783 BnF小册书名写“28 June”，专业历史研究借院会记录定位**18 June**和**25 June continuation**；原初小册封面与会议簿尚未项目亲核，两个层面的日期不可混同，也不在此判印刷错字。1784年实际出版论文集自署`année1780`且pp355—408；封题年份仍不能提前实验发表。
+7. `ARITHMETIC_VARIANT_VS_INSTRUMENT_ERROR`：旧案铁皮共享输入`1.109795*60/(7.7070319*78)=~0.110767475`，1789法文转录0.110770、Laplace19世纪重印转录0.109985；新找到1784版数字化**并未成功查看目标页图**，所以版本差异维持`OPEN`。不能以仪器约1/40误差掩盖或解释**同一数学输入产生不同公布算数值**：先核公式、样本含器皿质量、校正和排印异文，再谈实验精度。
+
+**下一深轴**：实读《Mémoires de chimie》最初卷I pp121—147特别**pp136—137**，若只能拿到1862《Œuvres》II pp724—738需注明二次排印；核氧气`0.65`测量数据与Crawford基准是否可比。仍需原印1783首刊/1784院会/1789教材铁皮值三方目视。**广轴**：Beretta2001全文新档案、1794原文件图、Berthollet1803具体引文、Guyton1778III p177、Chérubin1679 p343和Gobet1777 p215，不再重复无效馆藏搜名。
+
+**保留原工程限制**：新正文仅非盲隔离分支，PR #66只同步FLOW v1.26/HANDOFF/ACCEPTANCE、不合并正文；Issue #73独立初审仍不能预读本件；K127暂停；任何GitHub Actions/CI不得创建、启用、触发或运行。
