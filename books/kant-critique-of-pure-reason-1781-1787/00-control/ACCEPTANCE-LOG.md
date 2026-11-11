@@ -1725,3 +1725,15 @@ G5扩展系统动量/能量守恒到唯一全局时标=尚缺独立时间切片�
 **未达成的核心否定性结论**：本轮Google Books已检索到确切1784科学院**原印卷册 p355起数字化**，但页图/下载受端点限制；仍无1783/1784/1789对应原印数值图，**0.109985 vs 0.110770**未能版本校勘解决。算术近1789，只说明算式吻合，不自动说明为什么早论文晚印有不同值。此缺口、Chérubin1679/Gobet1777/Guyton1778原印图均保持OPEN。
 
 **工序**：更新FLOW v1.26、HANDOFF，PR #66 Draft未合并，Issue #73首轮独立审稿未因本文完成，K127暂停，禁Actions/CI。
+
+## 2026-11-11｜1803 Berthollet实际原印三页和Beretta2001全文新证验收
+
+**非盲主稿已实交**：`books/kant-critique-of-pure-reason-1781-1787/02-research/kant-berthollet-1803-original-seguin-citations-beretta-2001-documents-lavoisier-1805-20261111.md`，分支`research/issue73-nonblind-source-audit-20261105`，commit`041df5734b88e08502c559439fb09ead0bd5325d`，约9224字符。PR#66同步FLOW v1.27与HANDOFF/本验收，不合并作者侧专题正文。
+
+**史料实质晋级**：已读Beretta2001《Annals of Science》58(4):327—356公开全文及正文注释（不再是单摘要）；且从ETH-Bibliothek Zürich Rar4811的1803 Firmin Didot《Essai de statique chimique》**真实原印图目视第一卷p153、第二卷p25和p37**。p153脚注`Mém. recueillis par Séguin, tom.II`；II p25脚注精确`Recueil de Mémoires, par Séguin, tom.II, p.309`；II p37又指`... tom.I`。这直接证成1803年Berthollet已能按卷页有效使用Séguin编的拉瓦锡遗著印片，不等于当时已商业发售或全欧洲都能读。第一卷p151 OCR有类似Séguin卷I及氧性气体比热`0,60`字样，但**页图反复超时，尚未可视**；1972 Morris转引约1805卷I p136—137的`0.65`同样未亲眼见该原印，故不宣称数值版本异文已过。
+
+**明确共同署名证据**：Beretta2001注59引用1802-04-11 Delambre/Laplace致Mme Lavoisier信（1997 `Correspondance VI p436`），认为Séguin/Lavoisier合作可证、Séguin前署或反映更积极撰写/实作，不支持无理由把署名改掉。原始信件/正式集页本轮没亲眼核。Beretta列其编合署12篇、1792末开始组织整套著作，与Duveen1959对谁主要编纂的旧评价形成可据具体文献讨论的竞争解释，不宣布最终裁决。
+
+**流通史新实证**：Beretta直接刊出1805 Pictet往返信摘录：杂志不介绍法文书+缺题名页/前言+不确定正式发行使Pictet拒绝刊评；后来寄日内瓦**24册**，1805年9月收到并分交多人。可区分`1803_early_access`、`1805_private_documented_distribution`、`commercial_publication_not_established`。1792—93拉瓦锡/Séguin热素及分子几何理论在Beretta全文已读为史学推论，原`Dossier Lavoisier 1260`手稿未见，不能夸大为本代理完成原档校勘。
+
+**显式留开的证据门**：1803卷I p151图、1805卷I pp136—137气体比热原始读数、Séguin汇编卷II p309、1802和1805信件手稿、1783/84/89铁皮数值、Guyton1778、Chérubin1679、Gobet1777均未被假装关闭。K127继续暂停、Issue#73独立盲审不受污染、PR#66 Draft未合并、无Actions/CI。
