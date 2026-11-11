@@ -1799,3 +1799,13 @@ PR #66保持Open/Draft未合并；Issue #73首轮无人指派的审稿流程不�
 5. Chérubin1679 p343、1777 Gobet p215、Guyton1778 III p177、Rey1630尾页、Boyle1673 p68仍悬挂为原始图目视门，勿因新支线而静默关闭。
 
 **工程硬限制不变**：PR #66 Open/Draft不合并、Issue #73未独立审核、K127不恢复、禁止 GitHub Actions/CI。
+
+## 2026-11-11｜接力新核心：1803原印已实证Séguin汇编被按卷页使用
+
+**非盲全文成果** `books/kant-critique-of-pure-reason-1781-1787/02-research/kant-berthollet-1803-original-seguin-citations-beretta-2001-documents-lavoisier-1805-20261111.md` commit `041df57`，位于隔离分支`research/issue73-nonblind-source-audit-20261105`；**PR#66主分支只有流程v1.27和HANDOFF/验收导航**。本轮Beretta2001已从摘要进入可读全文，具体确认1802-04-11 Delambre与Laplace对Séguin/Lavoisier呼吸研究共同署名意见，及1805年Pictet不刊评（因法文书、不规范半题/无前言）、24份日内瓦赠书的9月确认，均有Beretta的详细历史函件脚注，**未亲自核手稿**。
+
+**最强原印突破**：ETH官方e-rara https://doi.org/10.3931/e-rara-20614 的Berthollet1803《Essai de statique chimique》：第一卷热素章PDF https://www.e-rara.ch/download/pdf/6495543.pdf **原印p153 Web截图成功**，`Mém. recueillis par Séguin, tom.II`；第二卷章PDF https://www.e-rara.ch/download/pdf/6495571.pdf **p25及p37原印Web截图成功**，其中p25精确`Séguin, tom.II, p.309`、p37`Séguin, tom.I`。这说明1803已经能够引用未正式装订发行的论文汇编，而且有实质热学及气体污染内容，不仅认识作者。
+
+**真正关键待办**：第一卷**p151**同章OCR看似Laplace/Lavoisier氧性气体比热`0,60`并给Séguin第一卷注脚，可是原页图片截图重复超时；Morris1972又引约1805卷I **pp136—137**实验`0.65`，仍没有亲核原页、单位和入出气热账。下一轮优先拿这**三页原印**，别把疑似OCR差写成作者实验改变；并查Séguin汇编第二卷**p309**究竟哪篇报告，以对校1803原版p25引用。次优先是1802 Delambre/Laplace`Correspondance VI p436`、1805 Pictet`Papiers Rilliet`及1792—93`Dossier Lavoisier 1260`，若拿不到原稿就如实标二手；不要重复读Beretta简介。1783/84/89铁皮`0.109985/0.110770`、Guyton1778 III p177、Chérubin1679 p343、Gobet1777 p215仍OPEN。
+
+K127保持暂停；Issue#73首轮独立盲审不能接触作者侧研究；PR#66继续Open/Draft未合并；不创建、启用、触发或运行GitHub Actions/CI。
