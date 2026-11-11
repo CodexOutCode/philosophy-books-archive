@@ -1,4 +1,4 @@
-# RESEARCH-FLOW｜《纯粹理性批判》原典研究执行流程 v1.24（v1.0核心规则兼容）
+# RESEARCH-FLOW｜《纯粹理性批判》原典研究执行流程 v1.25（v1.0核心规则兼容）
 
 **状态：** ACTIVE / OPERATIONAL SOP / v1.18 PROPOSED_VS_EXECUTED_NAME_VS_THEORY / v1.17 SEALED_PRIORITY_AND_EDITED_REPRINT / v1.16 NEGATIVE_DRAFT_EVIDENCE / v1.15 PUBLICATION_CLAIM_ARCHIVE_STATUS / v1.14 BLANK_INTERACTION_AND_ATTRIBUTION / v1.13 SOURCE_MODELS_DISCRIMINATING_MEASUREMENTS / v1.12 DATA_PROVENANCE_AND_EVIDENTIAL_DEPENDENCE / v1.11 PRIMARY_RECEPTION_AND_REPLICATION_ESTIMAND / v1.10 SPECIES_IDENTITY_AND_CAUSAL_INTERVENTIONS / v1.9 PUBLICATION_LAG_AND_MEASUREMENT / v1.8 NONLINEAR_DISCOVERY / v1.6 REVERSIBLE_INTERVENTION / HISTORICAL_MEASUREMENT_INFERENCE / EXPERIMENTAL_IDENTIFIABILITY / GDMN PHYSICAL-LAW BRIDGE  
 **建立：** 2026-11-04  
@@ -817,3 +817,19 @@ Lafont2016专业研究公开摘要（PMID29485777）明确将如今BIU Santé所
 **Guyton归功问题新证据**：Scheler1985 Persée**印页122实际读到**专业史学引1774-01-19 Lavoisier寄Guyton《Opuscules》、1777-03-25 Guyton回寄《Élémens》的**通信集定位**，不是本代理亲读两封原始手稿。1787-03-04 Lavoisier致Meusnier的信（由Beretta1993/2017学术研究引）说Guyton与他正共同改革命名，但当时尚未完全接受新理论；故`CREDIT_GIVEN ≠ THEORY_ADOPTED`，`COLLABORATION ≠ CONVERSION`。Guyton1778 III p177法文原图及`III vs IV`现代脚注冲突继续OPEN。
 
 **下一真正高收益任务**：1780 Laplace/Lavoisier原始量热器研究对1789转述的逐段版本核；Guyton1778卷III p177原印图、Chérubin1679 p343/1777 Gobet p215和Boyle1673 p68—70视觉校勘继续保留。**禁止把新研究写成K127启动、Issue#73独审结果或PR#66可合并授权。** 禁止Actions/CI。
+
+## 39. v1.25｜论文年卷与实际出版分离、已执行空白对照、同一读数的版本数值验算（2026-11-11）
+
+**新增非盲实证主文**：`books/kant-critique-of-pure-reason-1781-1787/02-research/kant-lavoisier-laplace-1783-1784-1789-heat-memoir-blank-control-numeric-variant-20261111.md`（研究隔离分支`research/issue73-nonblind-source-audit-20261105`，commit`6259c26`），约10059字符。重点**真的读完了**Laplace《Mémoire sur la chaleur》四大部分的19世纪`Œuvres complètes`作者文字重印，不再只拿1789《Traité》仪器节作全研究的替身；但**1783年原始小册子和1784年学院版的原印页图仍未亲见**。主要作者原文：https://fr.wikisource.org/wiki/Œuvres_complètes_de_Laplace/Mémoire_sur_la_chaleur ，1789对照：https://www.gutenberg.org/files/52489/52489-h/52489-h.htm 。
+
+**最重要的史料纠错：** BnF著录的1783 **6月28日**宣读/56页独立小册子 `Mémoire sur la chaleur`（https://catalogue.bnf.fr/ark:/12148/cb30739046p），1784实际刊印的封题为**1780年科学院论文集pp355—408**，1789《Traité》p387把后者写`année1780`属于准确引年卷而非表示1780已发表。**19世纪全集脚注还写6月18日**，应记`JUNE18_VS_JUNE28_VARIANT`，不得擅自消除。
+
+**以五个具体防偷换判断贯通先前Chérubin1679/Boyle1673/Morhof1683研究：**
+1. `PUBLICATION_DATE_NE_COVER_YEAR`：实验年代、科学院宣读、先印小册、收编论文集、后印教程五层日期分别判断优先权与传播。
+2. `CONTROL_PROPOSED_NE_CONTROL_EXECUTED`：1783原研究第四部分确实报告两瓶碱液测呼吸`air fixe`，并重复**不放豚鼠**的空白对照；二瓶无净增重，第二瓶负4—5grains，是已执行的负对照。Chérubin1679“完整封瓶称重”尚无其本人原始读数，仍只属拟议。
+3. `BLANK_PASS_NE_ALL_BIAS_REMOVED`：动物呼气水汽、碱液蒸发、汞与动物皮毛交界的空气漏入，以及14—15度产气速率转用0度量热，均在1783原研究公开报告/讨论。这一套实际误差没有因为做过一次空白就自动闭合。
+4. `RELATIVE_MEASUREMENT_NE_ABSOLUTE_MODEL`：1783作者并列热流体与微粒运动、明说暂不决定；而绝对热的简化模型试算出现不一致甚至物理上不可能的负值，约1/40精度难以独立辨认。正确报告`HYPOTHESIS_NOT_DISCRIMINATED`，不能以有量热器和公式宣称理论已获证。
+5. `SAME_INPUTS_NUMERIC_VARIANT`：同组铁皮质量7.7070319/融冰1.109795/ΔT78，19世纪《Mémoire》转录表/result`0.109985`，1789教科书`0.110770`，独立十进制算术`1.109795*60/(7.7070319*78)=0.11076747477...`。说明1789结果在算术上更吻合，但**不证明1783作者原印错误或后世伪造**；须对1783首印、1784论文集及1789印页核数字和器皿/盖是否纳入质量。
+6. `IDEA_WILCKE_NE_WORKABLE_CALORIMETER`：1783历史作者论文在后来再印的脚注承认Wilcke1781提出融雪量热想法，两人改进外层冰层控制环境误差；但脚注何时进入1783/1784版仍需原印对照。发现优先、运行设计、执行质量、数学表达、传播历史不互相替代。
+
+**下一高收益实证**：停止重复浏览已核的馆藏标题，优先争取1783独立小册子与1784学院论文p355—408对应铁皮实验的**原印页图**，并核1789 p400—401（版本数值差异）；获取1783当时英文书评（PMC5545484）整篇原图及1781 Wilcke原文以判断传播和优先权。仍悬挂Guyton1778 III p177、Chérubin1679 p343、Gobet1777 p215、Boyle1673 p68—71的未完成视觉门。**非盲分析只在隔离分支；Issue#73首轮独审不可提前接触；PR#66继续Draft未合并，K127暂停，不创建/触发/运行Actions/CI。**
