@@ -1809,3 +1809,15 @@ PR #66保持Open/Draft未合并；Issue #73首轮无人指派的审稿流程不�
 **真正关键待办**：第一卷**p151**同章OCR看似Laplace/Lavoisier氧性气体比热`0,60`并给Séguin第一卷注脚，可是原页图片截图重复超时；Morris1972又引约1805卷I **pp136—137**实验`0.65`，仍没有亲核原页、单位和入出气热账。下一轮优先拿这**三页原印**，别把疑似OCR差写成作者实验改变；并查Séguin汇编第二卷**p309**究竟哪篇报告，以对校1803原版p25引用。次优先是1802 Delambre/Laplace`Correspondance VI p436`、1805 Pictet`Papiers Rilliet`及1792—93`Dossier Lavoisier 1260`，若拿不到原稿就如实标二手；不要重复读Beretta简介。1783/84/89铁皮`0.109985/0.110770`、Guyton1778 III p177、Chérubin1679 p343、Gobet1777 p215仍OPEN。
 
 K127保持暂停；Issue#73首轮独立盲审不能接触作者侧研究；PR#66继续Open/Draft未合并；不创建、启用、触发或运行GitHub Actions/CI。
+
+## 2026-11-11｜下一轮唯一主入口：BnF1805原版两个Gallica对象与1803 Berthollet pp245–250
+
+本轮主研究成果`books/kant-critique-of-pure-reason-1781-1787/02-research/kant-lavoisier-1805-original-gallica-and-berthollet-1803-rumford-laplace-heat-cross-model-20261111.md` commit `a1207b1` 只位于非盲分支`research/issue73-nonblind-source-audit-20261105`。
+
+**以前未有的两个准确数字化原件ID**：BnF原始遗著 https://catalogue.bnf.fr/ark:/12148/cb30756760v ；卷I **NUMM-1051310 / bpt6k10513108**（应找印页136—137）；卷II **NUMM-1051314 / bpt6k1051314x**（可找Séguin引用p309）。两卷已数字化但Gallica请求403，未目视任何目标页。1862《Œuvres》卷II **NUMM-86267**是不同的晚期重排、对应研究文约pp724—738。Berthollet1803卷I除ETH e-rara还有Toronto/Commons新原版，https://commons.wikimedia.org/wiki/File:Essai_de_statique_chimique_(IA_essaidestatiquec01bert).pdf ，PDF体量25.97MB触发网页400，未目视p151；不能因为新发现扫描入口就标数字异文解决。
+
+**第二条高收益的独立史学线**：Fox2005论文印页422已原版截图核，其脚注指1803 Berthollet卷I **pp247—250**回应Rumford1798比热论证：钻后比热相等不排除钻时短暂变化。Laplace科学传记专业书目`1803c`同书卷I **pp245—247注5，pp522—523注18**载其气体压温论，另《全集》XIV pp329—332。下轮若先拿到这些原页，核它们究竟如何相互关联，不能靠页码紧邻编造一次交流。Fox本人的解释是专业历史分析，1803直接原文仍开放。
+
+**状态不准美化**：1803 Berthollet p151历史OCR疑似`0,60`，Morris1972据1805原文pp136—137报`0.65`；两个数字页面没有原印视觉、同量纲与实验条件审计。铁皮`0.109985/0.110770`另为独立未结案；Chérubin1679 p343、Gobet1777 p215、Guyton1778 III p177继续OPEN。优先实图，禁止重复只查书名然后报完成。
+
+PR#66仅FLOW v1.28、HANDOFF、验收；Open/Draft不合并，Issue#73盲审未过，K127仍暂停，不使用GitHub Actions/CI。
