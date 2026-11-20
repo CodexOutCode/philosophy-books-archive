@@ -27,5 +27,8 @@
 | Gesuchtes | 所寻找者 | 与三元组有语境差别 |
 | Frager | 发问者 | 与Befragtes可同为存在者，但关系不同 |
 | Grund-Freilegung | 揭示根据／揭示根基（候选） | §2 P11的非演绎型任务，不能译成“已经证明了根据” |
+| Daßsein / Sosein | 存在这一事实／存在的具体方式（R06暂定） | §2 P02和P08已统一修正；不能仅把Daßsein理解成“有没有这件物品” |
+| positives Phänomen | 确实呈现、需要澄清的现象（R06释义） | §2 P05非“好事”，强调含混理解本身是可研究的现象 |
+| ontologisch / ontisch | 存在论的／存在者层面的（§3—§4待定） | §3与§4标题的优先性不同，不能都泛称“哲学更重要” |
 
 [§2问题三元组专项说明](R03-QUESTION-TRIAD.md)｜[R05八段试译校勘](../02-translation/INTRO-02-R05-P05-P12.md)。
