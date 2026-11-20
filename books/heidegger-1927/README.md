@@ -1,24 +1,29 @@
 # 《存在与时间》现代汉语译读与哲学论证研究
 
-原著：Martin Heidegger, *Sein und Zeit*（1927初刊；当前参照1967年第11版德文印本）。项目要解决的不是“把哲学腔换成口语腔”，而是：**读者可以连着读，理解论证的变化，又不会误以为译者自己添加的例子和结论就是原作。**
+原著：Martin Heidegger, *Sein und Zeit*（1927初刊；项目目前以1967年第11版德文影印作为可复核试译依据）。
 
-## 从正文读起
+**目标**：让读者可以像读一本正常中文书那样连着读，哲学难点保留，但不额外制造翻译腔。不可为了好懂而改写作者的前提、推断或谨慎语气。
 
-1. [§1 全节八个原书自然段｜R02现代汉语初译](02-translation/INTRO-01-R02-COMPLETE.md)：初译未独立审定。
-2. **[§2 前四个自然段｜R04真正连续译文](02-translation/INTRO-02-R04-P01-P04.md)**：从“问题怎样被提出”进入“提问、对象、目标”三者关系。
-3. [R04循环论证段译法测试与反驳分析](04-style-tests/R04-CIRCULARITY-AND-VOICE.md)：§2 P09—P12的**局部翻译实验 + 分析**，不是全文翻译。
-4. [§2全节原典12段索引](01-sources/R03-SECTION-02-ANCHORS.md) / [R04书页核对与进度](01-sources/R04-PARAGRAPH-AND-SCOPE-RECHECK.md) / [三元组术语](03-terms/R03-QUESTION-TRIAD.md)。
+## 直接阅读（R05）
 
-## 其他入口
+1. [导论 §1 全节八自然段中文初译（R02）](02-translation/INTRO-01-R02-COMPLETE.md)
+2. **[导论 §2 全节十二自然段连续中文初译（R05整合阅读版）](02-translation/INTRO-02-R05-COMPLETE-READER.md)** ——正文与解释分开，读者可以直接连读，不需按研究轮次翻找。
+3. [R05：§2后八段逐段试译与德文锚点](02-translation/INTRO-02-R05-P05-P12.md)｜[R04：§2前四段与注释](02-translation/INTRO-02-R04-P01-P04.md)
+4. [R05：语体与论证自审](04-style-tests/R05-EXACTNESS-AND-READABILITY.md)｜[§2德文12段定位](01-sources/R03-SECTION-02-ANCHORS.md)｜[问题三元组术语](03-terms/R03-QUESTION-TRIAD.md)
 
-[译风规范](00-control/STYLE_GUIDE.md)｜[术语总账](03-terms/TERMS.md)｜[底本](01-sources/SOURCE_POLICY.md)｜[工作流](00-control/FLOW.md)｜[接力说明](00-control/HANDOFF.md)｜[Issue #74](https://github.com/Urizums/edit-Philosophy-book-adaptation/issues/74)｜[Draft PR #75](https://github.com/Urizums/edit-Philosophy-book-adaptation/pull/75)
+## 项目控制与来源
 
-## 真实进度（别把研究和翻译混在一起）
+[中文语体](00-control/STYLE_GUIDE.md)｜[术语总表](03-terms/TERMS.md)｜[底本与版本](01-sources/SOURCE_POLICY.md)｜[FLOW](00-control/FLOW.md)｜[HANDOFF](00-control/HANDOFF.md)  
+[Issue #74](https://github.com/Urizums/edit-Philosophy-book-adaptation/issues/74)｜[Draft PR #75](https://github.com/Urizums/edit-Philosophy-book-adaptation/pull/75)
 
-- R00—R01：最早试译及语言研究。旧版错误地将转录换行视为自然段，已经更正，历史保留。
-- **R02**：根据1967印本页2—4的自然段版面，完成§1共8个原书自然段的中文**初译**（未审定）。
-- **R03**：对照1967印本§2页5—8，记录**12个自然段**与三个关键词；没有完成完整译文。
-- **R04**：复核§2的原文结构，写成**P01—P04四个连续自然段初译**；另研究P09—P12“循环论证”的局部句子和逻辑（**不计完整翻译覆盖**）。
-- 待办：§2 P05—P12逐段完整初译；§1/§2独立德文审校、1927初刊异文比较和真人中文盲读。
+## 本轮正确进度
 
-所有本轮修改只在`books/heidegger-1927/`，不触及其他哲学书籍；保持Draft PR，**不启用GitHub Actions/CI**。
+| 轮次 | 实质完成 | 未完成 |
+|---|---|---|
+| R00—R01 | 开头试译和语体实验，旧错段号留Git历史 | 旧“六段”不是原书自然段，R02已纠正 |
+| R02 | §1八个自然段**全节中文初译** | 独立德语审校和真人盲读 |
+| R03 | §2十二段德文定位、论证结构、术语研究 | 当轮未完成整节译文 |
+| R04 | §2 P01—P04 **四段连续初译** | 后八段当轮未译 |
+| **R05** | §2 P05—P12 **八段连续初译**，并整合成**全节十二段读者版**；译风和关键限定自审 | **独立逐句德语审校、1927初刊异文对校、真人中文盲读尚未进行** |
+
+**所有初译均非出版校定稿**；跨章节§15/§27的样张仍不能算连续翻译覆盖。R06优先§1—§2整体一致性与可读性复查，再考虑§3。仅在本书独立Draft PR内修改，不触碰《乌合之众》及其他哲学研究，不启用GitHub Actions/CI。
