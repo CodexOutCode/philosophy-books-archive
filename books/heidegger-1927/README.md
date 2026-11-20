@@ -1,29 +1,25 @@
 # 《存在与时间》现代汉语译读与哲学论证研究
 
-原著：Martin Heidegger, *Sein und Zeit*（1927初刊；项目目前以1967年第11版德文影印作为可复核试译依据）。
+原著：Martin Heidegger, *Sein und Zeit*（1927初刊；本项目目前对照1967年第11版德文影印）。**读者优先，意思不能乱改。** 保留值得思考的哲学难处，不用德语语序和“像AI写的一样”的句型额外增加门槛。
 
-**目标**：让读者可以像读一本正常中文书那样连着读，哲学难点保留，但不额外制造翻译腔。不可为了好懂而改写作者的前提、推断或谨慎语气。
+## 当前可直接连读（R06）
 
-## 直接阅读（R05）
+1. **[导论 §1：八自然段现代汉语初译（R06已回修）](02-translation/INTRO-01-R02-COMPLETE.md)**
+2. **[导论 §2：十二自然段连续中文初译（R06回修阅读版）](02-translation/INTRO-02-R05-COMPLETE-READER.md)**
+3. **[R06：12处实质编辑对照与仍未解决的争议](04-style-tests/R06-DIRECT-EDIT-LOG.md)**，§1四处、§2八处。都是正文真实改动，并非单独写了更多研究笔记。
+4. **[下一节§3：印本页8—11原典地图](01-sources/R06-SECTION-03-RESEARCH-MAP.md)**：9个暂定位自然段、科学基本概念与存在论优先性；**研究地图而不是翻译稿**。
 
-1. [导论 §1 全节八自然段中文初译（R02）](02-translation/INTRO-01-R02-COMPLETE.md)
-2. **[导论 §2 全节十二自然段连续中文初译（R05整合阅读版）](02-translation/INTRO-02-R05-COMPLETE-READER.md)** ——正文与解释分开，读者可以直接连读，不需按研究轮次翻找。
-3. [R05：§2后八段逐段试译与德文锚点](02-translation/INTRO-02-R05-P05-P12.md)｜[R04：§2前四段与注释](02-translation/INTRO-02-R04-P01-P04.md)
-4. [R05：语体与论证自审](04-style-tests/R05-EXACTNESS-AND-READABILITY.md)｜[§2德文12段定位](01-sources/R03-SECTION-02-ANCHORS.md)｜[问题三元组术语](03-terms/R03-QUESTION-TRIAD.md)
+## 原典、术语与接力
 
-## 项目控制与来源
-
-[中文语体](00-control/STYLE_GUIDE.md)｜[术语总表](03-terms/TERMS.md)｜[底本与版本](01-sources/SOURCE_POLICY.md)｜[FLOW](00-control/FLOW.md)｜[HANDOFF](00-control/HANDOFF.md)  
+[术语总账](03-terms/TERMS.md)｜[§2提问结构](03-terms/R03-QUESTION-TRIAD.md)｜[来源政策](01-sources/SOURCE_POLICY.md)｜[中文译风](00-control/STYLE_GUIDE.md)｜[FLOW](00-control/FLOW.md)｜[HANDOFF](00-control/HANDOFF.md)  
 [Issue #74](https://github.com/Urizums/edit-Philosophy-book-adaptation/issues/74)｜[Draft PR #75](https://github.com/Urizums/edit-Philosophy-book-adaptation/pull/75)
 
-## 本轮正确进度
+## 完成和未完成要分开
 
-| 轮次 | 实质完成 | 未完成 |
-|---|---|---|
-| R00—R01 | 开头试译和语体实验，旧错段号留Git历史 | 旧“六段”不是原书自然段，R02已纠正 |
-| R02 | §1八个自然段**全节中文初译** | 独立德语审校和真人盲读 |
-| R03 | §2十二段德文定位、论证结构、术语研究 | 当轮未完成整节译文 |
-| R04 | §2 P01—P04 **四段连续初译** | 后八段当轮未译 |
-| **R05** | §2 P05—P12 **八段连续初译**，并整合成**全节十二段读者版**；译风和关键限定自审 | **独立逐句德语审校、1927初刊异文对校、真人中文盲读尚未进行** |
+- **R00—R01**：早期试译及语体实验，曾错把转录换行当自然段；R02已纠正，Git历史保留。
+- **R02**：初译§1八个原书自然段（印本页2—4）。
+- **R03—R05**：逐段定位并初译§2十二自然段（印本页5—8），整合成无插讲解的连续读者版。
+- **R06**：直接对§1、§2正文做了**12个不同译法修正点**；同步改分段稿与整节稿。另确认§3研究范围、科学案例和§3/§4的边界，尚未正式初译§3。
+- **未完成**：独立德文逐句审校、1927初版异文对校、真人中文盲读；所以§1和§2只能算**初译**，不能算出版定稿。§15/§27跨章节样张仍不计原书连续翻译覆盖。
 
-**所有初译均非出版校定稿**；跨章节§15/§27的样张仍不能算连续翻译覆盖。R06优先§1—§2整体一致性与可读性复查，再考虑§3。仅在本书独立Draft PR内修改，不触碰《乌合之众》及其他哲学研究，不启用GitHub Actions/CI。
+**约束**：在独立分支的Draft PR审核，不并主干；不动勒庞、康德等其他书籍；不启用GitHub Actions/CI。
