@@ -1,28 +1,22 @@
 # 《存在与时间》现代汉语译读与哲学论证研究
 
-作者：马丁·海德格尔（Martin Heidegger）｜*Sein und Zeit*（1927初刊；当前参照1967年第11版扫描）。
+原著：Martin Heidegger, *Sein und Zeit*（1927初刊；当前研究以1967年第11版扫描为对照）。本项目目标：**像自然的现代中文书一样连着读，但绝不把作者的论证、限制和问题悄悄改掉**。
 
-> 目标：中文能够自然、连续地读下去，不在概念上胡乱替作者解释，也不把德文句式原封不动搬到中文里。正文应是真正的中文书，不是隔几句就停下来讲解的笔记。
+## 读者入口
 
-## 正式阅读入口：R02
+- [导论§1：八自然段中文初译（R02，待审）](02-translation/INTRO-01-R02-COMPLETE.md)
+- [导论§2：R03连贯研究导读与短句试译](04-style-tests/R03-SECTION-02-READER-LAB.md)——**不是整节翻译**，但可以先读懂作者从§1怎样走到§2
+- [§2的12自然段与德文来源锚点](01-sources/R03-SECTION-02-ANCHORS.md)
+- [§2“三种问法”术语抉择](03-terms/R03-QUESTION-TRIAD.md)
 
-**[导论 §1 全节八个原书自然段｜现代汉语初译](02-translation/INTRO-01-R02-COMPLETE.md)**
+## 方法与接力
 
-- **[R02 段落边界与1967版核对](01-sources/R02-PARAGRAPH-AUDIT.md)**：纠正R00—R01把转录换行误当自然段的问题，厘清卷首柏拉图244a与§1巨人之战246a两处来源。
-- **[R02 论证强度与中文语体审读](04-style-tests/R02-ARGUMENT-AND-VOICE.md)**：重点查三条成见是否既自然又未歪曲。
-- [R01跨章节压力测试（历史样张，已更正阅读路线）](04-style-tests/R01-STRESS-TEST.md)：§15、§27非连续片段不计翻译进度。
+[译风规范](00-control/STYLE_GUIDE.md)｜[术语总账](03-terms/TERMS.md)｜[底本与来源](01-sources/SOURCE_POLICY.md)｜[FLOW](00-control/FLOW.md)｜[HANDOFF](00-control/HANDOFF.md)｜[Issue #74](https://github.com/Urizums/edit-Philosophy-book-adaptation/issues/74)｜[Draft PR #75](https://github.com/Urizums/edit-Philosophy-book-adaptation/pull/75)
 
-## 术语、方法与项目接力
+## 分清已做和未做
 
-[术语表](03-terms/TERMS.md)｜[译风规范](00-control/STYLE_GUIDE.md)｜[来源政策](01-sources/SOURCE_POLICY.md)｜[FLOW](00-control/FLOW.md)｜[HANDOFF](00-control/HANDOFF.md)｜[Issue #74](https://github.com/Urizums/edit-Philosophy-book-adaptation/issues/74)｜[Draft PR #75](https://github.com/Urizums/edit-Philosophy-book-adaptation/pull/75)
+- **R00—R01**：早期试译、语言探索；旧文件误用转录换行作自然段，R02已更正并保留历史。
+- **R02**：以1967德文书页2—4为依据，§1八个原书自然段有了全节连续中文**初译**；尚未完成独立德国原文审校、1927初刊异文核查、真人读者盲读。
+- **R03**：已逐页阅读1967版**§2印本页5—8**，定位12个自然段，建立完整论证结构、Gefragtes/Befragtes/Erfragtes三元组、中文导读与极短试译样句。**§2正式逐句中文译文尚未完成，不可冒充已译。**
 
-## R02进度的准确含义
-
-- [x] 根据1967年扫描印本页2—4核对§1段落边界，共**8个自然段**；修正旧错号。
-- [x] 产出§1 **全节连续中文初译**，保留1—3条成见完整论证脉络。
-- [x] 区分原书例子、注释例子和擅增内容；复核希腊典故来源。
-- [ ] 尚未逐字对照1927初刊；1967印本也只是一次人工对读，不等于独立盲审。
-- [ ] 尚未让真实读者盲读/回述，也未审定希腊、拉丁引文的所有原始出处。
-- [ ] §2尚未正式译完；不能把R01跨章节样张算作完成章节。
-
-**注意**：旧的 `02-translation/INTRO-01-P01.md` 和 `INTRO-01-P02-P06.md` 已变成R01历史版本索引，**不再代表真实的原书自然段号**。Git 历史保留旧文。既有《乌合之众》等项目完全不动，所有更改只在独立分支，未启用Actions/CI。
+这个仓库的其他哲学项目不受影响；项目分支的更改由Draft PR审阅；不启用GitHub Actions/CI。
