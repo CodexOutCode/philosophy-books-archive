@@ -1,8 +1,8 @@
-# 《存在与时间》导论 §2｜十二个自然段连续中文初译（R05整合阅读版）
+# 《存在与时间》导论 §2｜十二个自然段连续中文初译（R06回修阅读版）
 
 **节题**：存在问题的形式结构
 
-**正文范围**：1967年 Max Niemeyer 德文第11版印本第5—8页；原书§2，从 `Die Frage nach dem Sinn von Sein soll gestellt werden` 至 `Wohl aber hat sich so etwas wie ein Vorrang des Daseins gemeldet`。依据影印版段首缩进，共**12个真实自然段**，这里完全不插入解释小标题和自创例子。译文独立写作，仍须德语校勘；非1927初刊逐字校定、非出版稿。
+**正文范围**：1967年 Max Niemeyer 德文第11版印本第5—8页；原书§2，从 `Die Frage nach dem Sinn von Sein soll gestellt werden` 至 `Wohl aber hat sich so etwas wie ein Vorrang des Daseins gemeldet`。依据影印版段首缩进，共**12个真实自然段**，这里完全不插入解释小标题和自创例子。R05首次整合，R06依据1967扫描本改了8处正文表述（对应分段草稿同步修改）；仍须独立德语校勘；非1927初刊逐字校定、非出版稿。
 
 **上节**：[§1八段初译](INTRO-01-R02-COMPLETE.md)  
 **底本**：[1967德文扫描PDF（印本页5—8；PDF页码从零起算17—20）](https://web.english.upenn.edu/~cavitch/pdf-library/Heidegger_Sein_und_Zeit.pdf)  
@@ -48,4 +48,4 @@
 
 ## 接续方向
 
-下一轮 **R06** 不宜马上无审校地铺开§3：先完整复读§1+§2，优先实改影响意思的3—5个问题，补一次独立德语抽核/可读性反馈（有实际观察再写）；之后以§3关于“存在问题的存在论优先性”作新试译。
+下一轮 **R07** 应优先对§1与§2的改动继续做独立德语复核与真实读者试读，并以§3第8—11页的科学基本概念、科学危机和存在论的基础性问题开展下一批翻译；研究预备稿见[§3入口](../01-sources/R06-SECTION-03-RESEARCH-MAP.md)。
