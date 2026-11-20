@@ -1,29 +1,32 @@
-# 接力入口｜《存在与时间》现代汉语译读
+# 接力｜《存在与时间》现代汉语译读（R02）
 
-**主任务**：[Issue #74](https://github.com/Urizums/edit-Philosophy-book-adaptation/issues/74) · **草稿审阅**：[PR #75](https://github.com/Urizums/edit-Philosophy-book-adaptation/pull/75)  
-**工作分支**：`work/heidegger-sein-und-zeit-modern-zh-2026-11-20` · **目录**：`books/heidegger-1927/`
+**仓库**：`Urizums/edit-Philosophy-book-adaptation`  
+**目录**：`books/heidegger-1927/`  
+**分支**：`work/heidegger-sein-und-zeit-modern-zh-2026-11-20`  
+**Issue**：[ #74 ](https://github.com/Urizums/edit-Philosophy-book-adaptation/issues/74) · **Draft PR**：[ #75 ](https://github.com/Urizums/edit-Philosophy-book-adaptation/pull/75)
 
-## 目前确实做了什么
+## 优先阅读，少走弯路
 
-- **R00**：建立目录、词表和 §1 P01 试译。
-- **R01**：根据用户“仍有一股味，单凭一段无法管中窥豹”的反馈，重新处理 P01 中文语体，新增**§1 P02—P06 的连续五段试译**。目前可连续阅读六段。
-- **R01附加**：另制 §1“无法定义”、§15锤子、§27常人的**非连续译风压力样张**，专门暴露易增译、易失真的地方；**不将其记作完整段落翻译覆盖**。
-- 新增 `00-control/STYLE_GUIDE.md`，将用户的“接地气一点，不要学究或AI模板腔”写成执行规则。
+1. **`02-translation/INTRO-01-R02-COMPLETE.md`**：导论§1全部8个自然段中文初译；第一入口。
+2. **`01-sources/R02-PARAGRAPH-AUDIT.md`**：R01错误自然段编号为何要纠正；书页2—4映射。
+3. **`04-style-tests/R02-ARGUMENT-AND-VOICE.md`** 与 `00-control/STYLE_GUIDE.md`：语言是否自然、论证有无改写。
+4. **`03-terms/TERMS.md`** 与 `01-sources/SOURCE_POLICY.md`：译名与版本边界。无需把全仓库的旧审计重新阅读一遍。
 
-## 接手时只读这些
+## 轮次记录
 
-1. `README.md` → `02-translation/INTRO-01-P01.md` → `02-translation/INTRO-01-P02-P06.md`（先连读，体会有没有连续性）
-2. `04-style-tests/R01-STRESS-TEST.md`（另看不同难度是否读着别扭）
-3. `00-control/STYLE_GUIDE.md` 和 `03-terms/TERMS.md`（风格、术语）
-4. 需要校勘时再打开 `01-sources/SOURCE_POLICY.md` 与 `00-control/FLOW.md`
+- **R00**：建立项目，试写§1开头。
+- **R01**：改进语体、写出德文转录的连续中文，错误地把**排版/转录换行**算作6个原书自然段；非连续§15、§27语言压力样张留存但不计连续覆盖。
+- **R02**：依据1967年第11版印本扫描页2—4，确认§1实为**8个自然段**；创作并提交**完整§1连续中文初译**；旧错号文件改为历史更正索引；记录引文/术语及翻译增减风险。R02为**初译完成，审定未完成**。
 
-## 下一轮 R02
+## 下一轮 R03（具体且轻量）
 
-1. **先处理 §1 三条成见，完成至少一个论证难段的正式逐句初译**：不可让生活例子混进原著译文。
-2. 审核 P01—P06：`Übermalungen` 的“涂抹/覆盖”力度、`Dogma` 的批评语气、P06“先问存在再解释古代存在论”的关系；补原典版本锚点与古希腊引文校正。
-3. 让初读者不看注释复述六段的发展脉络；若读者读不下去，抓具体句子修改，**不能虚报已经完成真人盲读**。
-4. 试点形成稳定文字感觉后继续原书顺序；跨章节样张继续只承担压力测试，不抢正式进度。
+1. 独立德语审校§1八段：对照1967版书页，优先 `Allgemeinheit/Gattung/transcendens`、`Einheit der Analogie`、`unbestimmte Unmittelbare`、`a priori`、`enti non additur aliqua natura`。记录实际遗漏或过译，别做空泛“合格打分”。
+2. 做一次**真实**中文读者盲读：“不看注释，说出三条成见各自为何不足以让我们不再追问存在。”有反馈再记，不伪造测试。
+3. 以§2第一完整原书自然段作下一章节试译，然后到“提问三元组”，保证德文术语可回溯。
+4. 继续核对1927初版与1967版差异，尤其引文、页数、标点和希腊字母；**1967版扫描只能证明自己这一版，不自动代表1927初刊**。
 
-## 避免重复错误
+## 禁止重复的问题
 
-保留“存在/存在者”区别；自然中文不等于删论证或一律变短句；有时作者自己绕，不要替他擅自变成简洁断言。避免每段“说白了、不是……而是……、这意味着”三连模板。**不启用 GitHub Actions/CI**；沿当前 Draft PR 审阅，暂不并主线。
+- 不要再根据网页版换行、句号或PDF文本抽取的行号计算原书自然段。
+- 不要因为用户希望接地气，就把自然理解难点变成一串“说白了”或强行添加“桌子、树木”之类原文没有的例子。
+- 不要将已译§1全节冒充已独立审核；不动既有《乌合之众》/康德目录；不启用Actions/CI；保持Draft审核。
