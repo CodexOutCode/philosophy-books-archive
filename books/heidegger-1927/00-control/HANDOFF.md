@@ -1,34 +1,28 @@
-# 接力｜《存在与时间》现代汉语译读（R04）
+# 《存在与时间》现代汉语译读｜R05交接
 
-仓库：`Urizums/edit-Philosophy-book-adaptation`  
-目录：`books/heidegger-1927/`  
-分支：`work/heidegger-sein-und-zeit-modern-zh-2026-11-20`  
-主任务：[Issue #74](https://github.com/Urizums/edit-Philosophy-book-adaptation/issues/74)；审阅：[Draft PR #75](https://github.com/Urizums/edit-Philosophy-book-adaptation/pull/75)。
+**仓库**：Urizums/edit-Philosophy-book-adaptation  
+**工作目录**：books/heidegger-1927/  
+**分支**：work/heidegger-sein-und-zeit-modern-zh-2026-11-20  
+**主任务**：[Issue #74](https://github.com/Urizums/edit-Philosophy-book-adaptation/issues/74)；**审阅**：[Draft PR #75](https://github.com/Urizums/edit-Philosophy-book-adaptation/pull/75)
 
-## 当前读者入口（只需看这些）
+## 当前真正读者版
 
-1. `README.md`：索引。
-2. `02-translation/INTRO-01-R02-COMPLETE.md`：§1八自然段中文初译。
-3. **`02-translation/INTRO-02-R04-P01-P04.md`：§2前四自然段连续初译，R04新增。**
-4. `04-style-tests/R04-CIRCULARITY-AND-VOICE.md`：§2结尾循环论证的局部短句试译与分析，**不等于完整翻译**。
-5. 需要时再看`01-sources/R04-PARAGRAPH-AND-SCOPE-RECHECK.md`与`03-terms/R03-QUESTION-TRIAD.md`。
+- §1：`02-translation/INTRO-01-R02-COMPLETE.md`，**8段全节中文初译**。
+- **§2：`02-translation/INTRO-02-R05-COMPLETE-READER.md`，12段全节连续中文初译**。由R04 P01—P04与R05 P05—P12构成，已经核对12段拼接，不在正文插解释段。
+- §2校勘与原段锚：`02-translation/INTRO-02-R04-P01-P04.md`、`02-translation/INTRO-02-R05-P05-P12.md` 和 `01-sources/R03-SECTION-02-ANCHORS.md`。
+- R05译风与哲学逻辑核查：`04-style-tests/R05-EXACTNESS-AND-READABILITY.md`；用`00-control/STYLE_GUIDE.md`作人话化约束。
 
-## 不要重复旧错误
+## 进度真相
 
-- R01错把网页转录换行当作真实段落；R02纠正，§1八段。
-- §2已核对1967年第11版印本页5—8，**12个自然段**，R04只正式初译其中P01—P04。没有“§2已翻译完”的事实。
-- §§15/27是跨章节样张，非连续正式翻译。
-- 任何通俗例子、背景解读与原文译文分开；每一句的限定、因果和术语可回原文检查。
-- 真人读者盲读、独立德语审校和1927初刊逐字异文对校尚未完成，**禁止暗示已验收**。
+R00—R01早期纯文本换行/段号错误已在R02纠正；R02的§1全节、R04+R05的§2全节都属于**中文初译覆盖**，并非独立德语审校已完成，更未拿到真实中文初读者结果。德文依据为1967年第11版扫描页2—8，不能假称已逐字核对1927初刊。§15、§27跨章节样张不计翻译覆盖。
 
-## R05 可以立即开展（无需无止境开会）
+## R06优先执行
 
-1. 以1967版印本**页5—8**继续 **§2 P05—P08**，先直接写连续、独立的现代汉语译文，再核对每段信息完整性；优先处理“模糊的存在理解”“存在者的存在并非又一个存在者”、以及“怎样正当地接近存在者”。
-2. 注意P07的“不要讲故事”并非禁讲故事，而是反对用另一存在者的来源替代“存在”问题；P08的多种存在方式不能统统翻成“不同东西”。
-3. 再译P09—P12真实连续正文，与R04现成局部实验对照。保留“预先理解≠预设结论”“指出根据≠演绎证明”“此在优先性尚待证明”。
-4. §1仍需独立德语复核／真实读者盲读，但不用等全部审完才继续§2；发现具体误差再改。
-5. R04中文正文有个需要具体核对的译点：P02 `freilegendes Bestimmen` 不宜写成无论事实的“作出明确判断”，可用“揭示并界定”；请据德文校定。
+1. **真正通读§1+§2**，至少抓3—5个具体中文卡顿或概念不精确之处，有针对性回修；不要再生成只有计划、没有改稿的轮次。
+2. 独立德文抽核重点：§1的`a priori`与“最普遍≠最清楚”；§2的`Daß- und Sosein`、`positives Phänomen`、`nicht ... Geschichte erzählen`、`steril`、`Grund-Freilegung`与末尾`weder...noch`。
+3. 若有真实读者反馈，检查能否不看注释复述§2的“先有模糊理解→向存在者追问→由发问者引向此在→面对循环异议→优先性尚待证明”。未实际测试不得写“读者已通过”。
+4. 在初译与校勘能稳定连读后，启动§3（存在问题的存在论优先性）**第一批连续自然段**。不得以§2结尾推断已证明“此在最重要”。
 
-## 交付方式
+## 工作边界
 
-一次只交付读者可直接读的正文、最关键的差异记录和下一棒；保持轻量。只改本书目录，不启用Actions/CI，不并main，不代他人合并现有PR。
+不触碰勒庞、康德等目录，不把研究导读冒充译文，不打开或开启GitHub Actions/CI，保持Draft，不擅合并主干。少做冗长审计，优先能看的中文正文。
