@@ -1,33 +1,32 @@
-# 《存在与时间》译读工作台｜R06接力
+# 《存在与时间》现代汉语译读｜R07接力
 
 **仓库**：`Urizums/edit-Philosophy-book-adaptation`  
 **目录**：`books/heidegger-1927/`  
 **分支**：`work/heidegger-sein-und-zeit-modern-zh-2026-11-20`  
-**Issue #74**：https://github.com/Urizums/edit-Philosophy-book-adaptation/issues/74  
-**Draft PR #75**：https://github.com/Urizums/edit-Philosophy-book-adaptation/pull/75
+**Issue**：[ #74 ](https://github.com/Urizums/edit-Philosophy-book-adaptation/issues/74)  
+**Draft PR**：[ #75 ](https://github.com/Urizums/edit-Philosophy-book-adaptation/pull/75)
 
-## 直接打开已有成果（少审计）
+## 首先读成品正文，不要重复研究
 
-- `02-translation/INTRO-01-R02-COMPLETE.md`：§1 八自然段现代中文初译，R06已改动四处实质句子。
-- `02-translation/INTRO-02-R05-COMPLETE-READER.md`：§2 十二自然段现代中文连续初译，R06已改动八处实质句子。
-- `04-style-tests/R06-DIRECT-EDIT-LOG.md`：修改前后的语义差异、德文风险与剩余问题，不要仅看当轮计划。
-- `01-sources/R06-SECTION-03-RESEARCH-MAP.md`：§3印本页8—11、9个暂拟自然段及科学基本概念路线，**不是§3已译**。
+- `02-translation/INTRO-01-R02-COMPLETE.md`：§1 **8段整节初译**，R06回修。
+- `02-translation/INTRO-02-R05-COMPLETE-READER.md`：§2 **12段整节初译**，R06回修。
+- **`02-translation/INTRO-03-R07-COMPLETE-READER.md`：§3 **9段整节初译**，本轮新增。**
+- §3校勘和德文对照：`02-translation/INTRO-03-R07-P01-P05.md`、`02-translation/INTRO-03-R07-P06-P09.md`。原文研究地图：`01-sources/R06-SECTION-03-RESEARCH-MAP.md`。
+- 术语主账：`03-terms/TERMS.md`；中文语体规则：`00-control/STYLE_GUIDE.md`。
 
-## 当前翻译进度
+## 这轮真做了什么
 
-- §1、§2均有**连续中文初译**；这不是德文独立审校通过，也没有真实中文盲读。
-- R01错段号由R02纠正；1967第11版用来对读，尚未逐字对照1927初版。
-- §3只完成原典结构/主题预备，**连续正式译文0段**。§15/§27历史样张仍不计覆盖。
-- 本轮§2修改同步覆盖R04分段文件、R05分段文件和R05整节阅读版，避免不同Agent读到前后矛盾的正文。
+R07直接核对 **1967年第11版德文印本第8—11页（PDF零起算20—23）**；§3共9个真实自然段，首5段跨到第10页，后4段到第11页且在§4标题前结束。**全部有连续中文初译**，包括跨页P05列举的数学基础危机、相对论、生物学机械论与生命论、历史研究和神学；P06“生产性的逻辑”、康德的先验逻辑；P07—P09存在论对具体科学的先行地位、存在问题对存在论本身的先行条件。合并为阅读版，没有把§4写进§3。
 
-## R07 具体下一棒
+此前§1、§2保持原有校订成果；R01旧错段号已有更正。§1—§3合计**29个原书自然段初译**。未独立校勘、未和1927初刊逐字核对、未做真人盲读，不允许将其称为定稿。
 
-1. 进入 §3 印本页8—9（暂定P01—P04），直接试译连续中文正文；勿用研究地图假充译文。§3问科学为何需要重新检查各自的基本概念，不是“哲学优于一切科学”。
-2. 把 §3 跨页P05例子核对清楚：数学的形式主义/直觉主义、物理的相对论、生物学、历史研究、神学；不能只写“各门科学都陷入危机”。
-3. 复查§1 P06 `a priori` 和§2 P05 `positives Phänomen`：本轮留住了精度，但仍有中文难懂的可能；有真人读者反馈才算真实体验验收。
-4. §3 `ontologisch` 与§4 `ontisch` 区别必须讲清；术语为文本服务，不强行先冻结全部译名。
-5. 继续保持Draft，别动已有勒庞/康德项目，别启用Actions/CI。
+## R08下一棒（优先实际翻译）
 
-## 当前较大的风险
+1. **§4《存在问题在存在者层面上的优先地位》**。先核对1967印本第11页§4标题起到§5标题止的实际自然段边界，再选3—6个自然段写连续中文。重点是 `Dasein`、`Existenz`、`existenziell`、`existenzial` 的区分，不要偷译为“人类价值高于万物”。
+2. 抽核§3 P05数学/物理/神学历史论述，注意“作者当年的表述”与“当代科学事实”分开；P06 `produktive Logik`、`apriorische Sachlogik`、P07非演绎的 `Genealogie` 也应审查。
+3. 优先真实改动中文里卡顿的句子，不要只创建越来越多的审计列表。别把导读变成正文，别用网络词或“说白了”。
+4. §3的科学例子如果需要背景说明，用脚注，不要改成作者没写的现代例子。真人读者反馈未实际发生时不可自称完成。
 
-R06编辑是真实文本修订，但只能算**译者对照和自审**。对1967版的局部对照不等于全文独立逐句审校，更不意味着已经解决1927原版版权/校勘问题。保持可回滚的Git历史与具体句子证据即可，不必启动复杂自动化审计。
+## 工作约束
+
+仅在当前工作分支和Draft PR内提交，不动已有勒庞/康德目录，不启用Actions/CI，不擅合并main。记录具体修改和必要原文锚即可，不要无限审批。
