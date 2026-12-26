@@ -1,0 +1,186 @@
+{
+  "nodes": [
+    {
+      "id": "N13-MEANING",
+      "type": "text",
+      "x": 0,
+      "y": 0,
+      "width": 380,
+      "height": 180,
+      "text": "真实意义未定义：两种解释选择\nB2C2-P006\n编辑分析，不是操纵指南"
+    },
+    {
+      "id": "N13-LINK",
+      "type": "text",
+      "x": 430,
+      "y": 0,
+      "width": 380,
+      "height": 180,
+      "text": "图像关联≠必要充分机制\nB2C2-P006\n编辑分析，不是操纵指南"
+    },
+    {
+      "id": "N13-SOMETIMES",
+      "type": "text",
+      "x": 860,
+      "y": 0,
+      "width": 380,
+      "height": 180,
+      "text": "有时最模糊，非普遍单调\nB2C2-P006\n编辑分析，不是操纵指南"
+    },
+    {
+      "id": "N13-MAGIC",
+      "type": "text",
+      "x": 0,
+      "y": 230,
+      "width": 380,
+      "height": 180,
+      "text": "仿佛全能与真正有效不同\nB2C2-P006\n编辑分析，不是操纵指南"
+    },
+    {
+      "id": "N13-DESIRE",
+      "type": "text",
+      "x": 430,
+      "y": 230,
+      "width": 380,
+      "height": 180,
+      "text": "共享词形可承载多样愿望\nB2C2-P006\n编辑分析，不是操纵指南"
+    },
+    {
+      "id": "N13-CERTAIN",
+      "type": "text",
+      "x": 860,
+      "y": 230,
+      "width": 380,
+      "height": 180,
+      "text": "某些词抗衡理性的范围\nB2C2-P007\n编辑分析，不是操纵指南"
+    },
+    {
+      "id": "N13-DISPLAY",
+      "type": "text",
+      "x": 0,
+      "y": 460,
+      "width": 380,
+      "height": 180,
+      "text": "敬意姿态≠内在批判消失\nB2C2-P007\n编辑分析，不是操纵指南"
+    },
+    {
+      "id": "N13-VAGUE",
+      "type": "text",
+      "x": 430,
+      "y": 460,
+      "width": 380,
+      "height": 180,
+      "text": "模糊增强说仍需独立指标\nB2C2-P007\n编辑分析，不是操纵指南"
+    },
+    {
+      "id": "N13-TIME",
+      "type": "text",
+      "x": 860,
+      "y": 460,
+      "width": 380,
+      "height": 180,
+      "text": "同词异时/异受众的理解\nB2C2-P008\n编辑分析，不是操纵指南"
+    },
+    {
+      "id": "N13-BUTTON",
+      "type": "text",
+      "x": 0,
+      "y": 690,
+      "width": 380,
+      "height": 180,
+      "text": "暂时触发比喻省略条件\nB2C2-P008\n编辑分析，不是操纵指南"
+    },
+    {
+      "id": "N13-FAILURE",
+      "type": "text",
+      "x": 430,
+      "y": 690,
+      "width": 380,
+      "height": 180,
+      "text": "并非全有唤图力；曾有效而后耗损\nB2C2-P009\n编辑分析，不是操纵指南"
+    },
+    {
+      "id": "N13-USER",
+      "type": "text",
+      "x": 860,
+      "y": 690,
+      "width": 380,
+      "height": 180,
+      "text": "听者效果转为使用者思考评价\nB2C2-P009\n编辑分析，不是操纵指南"
+    }
+  ],
+  "edges": [
+    {
+      "id": "N13-E01",
+      "fromNode": "N13-MEANING",
+      "toNode": "N13-LINK",
+      "label": "N13-E01 / 概念边界决定独立说法"
+    },
+    {
+      "id": "N13-E02",
+      "fromNode": "N13-LINK",
+      "toNode": "N13-SOMETIMES",
+      "label": "N13-E02 / 关联到比较须保量词"
+    },
+    {
+      "id": "N13-E03",
+      "fromNode": "N13-SOMETIMES",
+      "toNode": "N13-MAGIC",
+      "label": "N13-E03 / 作用与仿佛解决问题分层"
+    },
+    {
+      "id": "N13-E04",
+      "fromNode": "N13-MAGIC",
+      "toNode": "N13-DESIRE",
+      "label": "N13-E04 / 修辞转向愿望聚合"
+    },
+    {
+      "id": "N13-E05",
+      "fromNode": "N13-DESIRE",
+      "toNode": "N13-CERTAIN",
+      "label": "N13-E05 / 多种理解不等所有理性失效"
+    },
+    {
+      "id": "N13-E06",
+      "fromNode": "N13-CERTAIN",
+      "toNode": "N13-DISPLAY",
+      "label": "N13-E06 / 可见姿态不足证内在能力"
+    },
+    {
+      "id": "N13-E07",
+      "fromNode": "N13-DISPLAY",
+      "toNode": "N13-VAGUE",
+      "label": "N13-E07 / 神秘效果需独立识别"
+    },
+    {
+      "id": "N13-E08",
+      "fromNode": "N13-VAGUE",
+      "toNode": "N13-TIME",
+      "label": "N13-E08 / 效果受时间/受众解释约束"
+    },
+    {
+      "id": "N13-E09",
+      "fromNode": "N13-TIME",
+      "toNode": "N13-MEANING",
+      "label": "N13-E09 / 变义不等与所有意义无关"
+    },
+    {
+      "id": "N13-E10",
+      "fromNode": "N13-TIME",
+      "toNode": "N13-BUTTON",
+      "label": "N13-E10 / 暂时联系用按钮比喻"
+    },
+    {
+      "id": "N13-E11",
+      "fromNode": "N13-BUTTON",
+      "toNode": "N13-FAILURE",
+      "label": "N13-E11 / 紧邻明示无效/耗损"
+    },
+    {
+      "id": "N13-E12",
+      "fromNode": "N13-FAILURE",
+      "toNode": "N13-USER",
+      "label": "N13-E12 / 失唤起不自动证明使用者无思考"
+    }
+  ]
+}

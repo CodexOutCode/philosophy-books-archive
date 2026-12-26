@@ -1,0 +1,162 @@
+{
+  "nodes": [
+    {
+      "id": "N24-DOMINANCE",
+      "type": "text",
+      "x": 0,
+      "y": 0,
+      "width": 380,
+      "height": 180,
+      "text": "不占主导不等从无革命行为\nB1C2-P053"
+    },
+    {
+      "id": "N24-TIME",
+      "type": "text",
+      "x": 430,
+      "y": 0,
+      "width": 380,
+      "height": 180,
+      "text": "爆发短暂不独证后果短暂\nB1C2-P053"
+    },
+    {
+      "id": "N24-HEREDITY",
+      "type": "text",
+      "x": 860,
+      "y": 0,
+      "width": 380,
+      "height": 180,
+      "text": "无意识到遗传再到保守需桥梁\nB1C2-P053"
+    },
+    {
+      "id": "N24-SUBMISSION",
+      "type": "text",
+      "x": 0,
+      "y": 230,
+      "width": 380,
+      "height": 180,
+      "text": "厌倦无序不必自愿奴役\nB1C2-P053"
+    },
+    {
+      "id": "N24-EXAMPLE",
+      "type": "text",
+      "x": 430,
+      "y": 230,
+      "width": 380,
+      "height": 180,
+      "text": "个案叙述不独证全部群体\nB1C2-P053"
+    },
+    {
+      "id": "N24-SUBSTANCE",
+      "type": "text",
+      "x": 860,
+      "y": 230,
+      "width": 380,
+      "height": 180,
+      "text": "实质与回归须事前判准\nB1C2-P054"
+    },
+    {
+      "id": "N24-HIERARCHY",
+      "type": "text",
+      "x": 0,
+      "y": 460,
+      "width": 380,
+      "height": 180,
+      "text": "等级类比不代独立机制证据\nB1C2-P054"
+    },
+    {
+      "id": "N24-NOVELTY",
+      "type": "text",
+      "x": 430,
+      "y": 460,
+      "width": 380,
+      "height": 180,
+      "text": "反对变化不独证绝对恐惧\nB1C2-P054"
+    },
+    {
+      "id": "N24-COUNTERFACTUAL",
+      "type": "text",
+      "x": 860,
+      "y": 460,
+      "width": 380,
+      "height": 180,
+      "text": "不可能或巨大代价两路须保留\nB1C2-P054"
+    },
+    {
+      "id": "N24-VALUE",
+      "type": "text",
+      "x": 0,
+      "y": 690,
+      "width": 380,
+      "height": 180,
+      "text": "文明幸运评价依赖上句假设\nB1C2-P054"
+    }
+  ],
+  "edges": [
+    {
+      "id": "N24-E01",
+      "fromNode": "N24-DOMINANCE",
+      "toNode": "N24-TIME",
+      "label": "N24-E01 / 倾向占比与事件时长不同"
+    },
+    {
+      "id": "N24-E02",
+      "fromNode": "N24-TIME",
+      "toNode": "N24-SUBSTANCE",
+      "label": "N24-E02 / 短事件不能独证实质不变"
+    },
+    {
+      "id": "N24-E03",
+      "fromNode": "N24-HEREDITY",
+      "toNode": "N24-SUBSTANCE",
+      "label": "N24-E03 / 传承与必返不是同一事实"
+    },
+    {
+      "id": "N24-E04",
+      "fromNode": "N24-SUBMISSION",
+      "toNode": "N24-EXAMPLE",
+      "label": "N24-E04 / 例子须核人物时点和支持对象"
+    },
+    {
+      "id": "N24-E05",
+      "fromNode": "N24-EXAMPLE",
+      "toNode": "N24-DOMINANCE",
+      "label": "N24-E05 / 极端个案不自动覆盖全称"
+    },
+    {
+      "id": "N24-E06",
+      "fromNode": "N24-SUBSTANCE",
+      "toNode": "N24-HIERARCHY",
+      "label": "N24-E06 / 等级类比不能补实质定义"
+    },
+    {
+      "id": "N24-E07",
+      "fromNode": "N24-HIERARCHY",
+      "toNode": "N24-NOVELTY",
+      "label": "N24-E07 / 不可消除不是独立测量"
+    },
+    {
+      "id": "N24-E08",
+      "fromNode": "N24-NOVELTY",
+      "toNode": "N24-COUNTERFACTUAL",
+      "label": "N24-E08 / 全称恐惧不能直接证历史反事实"
+    },
+    {
+      "id": "N24-E09",
+      "fromNode": "N24-COUNTERFACTUAL",
+      "toNode": "N24-VALUE",
+      "label": "N24-E09 / 幸运评价不是独立反事实证据"
+    },
+    {
+      "id": "N24-E10",
+      "fromNode": "N24-VALUE",
+      "toNode": "N24-TIME",
+      "label": "N24-E10 / 先后顺序不决定反向条件结局"
+    },
+    {
+      "id": "N24-E11",
+      "fromNode": "N24-SUBSTANCE",
+      "toNode": "N24-COUNTERFACTUAL",
+      "label": "N24-E11 / 现实条件须先界定再推未发生世界"
+    }
+  ]
+}

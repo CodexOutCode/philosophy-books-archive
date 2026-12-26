@@ -1,0 +1,1870 @@
+{
+  "schema_version": "1.0",
+  "scope": "30 original claims with later evidence and selected-sentence dossiers; editorial relations, not a causal graph",
+  "nodes": [
+    {
+      "id": "LB-01",
+      "kind": "annotation",
+      "label": "“不依附学派”是否足以保证科学中立",
+      "anchors": [
+        "PREF-P004",
+        "PREF-P012"
+      ],
+      "verdict": "方法自述有价值；仅凭不依附学派不能保证中立，须逐命题核验。",
+      "path": "../02-annotations/annotations.json"
+    },
+    {
+      "id": "LB-02",
+      "kind": "annotation",
+      "label": "制度源于民族性，所以不能改变民族性？",
+      "anchors": [
+        "PREF-P006"
+      ],
+      "verdict": "强式结论未由前提推出；弱式路径依赖假说值得保留。",
+      "path": "../02-annotations/annotations.json"
+    },
+    {
+      "id": "LB-03",
+      "kind": "annotation",
+      "label": "社会复杂性与实践后果：合理警告如何变成保守结论",
+      "anchors": [
+        "PREF-P006",
+        "PREF-P007",
+        "PREF-P010"
+      ],
+      "verdict": "不确定性警告合理；单向保守政策推论不足。",
+      "path": "../02-annotations/annotations.json"
+    },
+    {
+      "id": "LB-04",
+      "kind": "annotation",
+      "label": "群体只会破坏，与群体创造语言是否矛盾",
+      "anchors": [
+        "INTRO-P014",
+        "INTRO-P017",
+        "PREF-P010",
+        "B3C5-P065",
+        "B3C5-P067"
+      ],
+      "verdict": "书末已有明确对象与时间分层线索，原疑点应部分收窄；导论破坏与序言文化创造的适用范围仍未完全澄清。",
+      "path": "../02-annotations/annotations.json"
+    },
+    {
+      "id": "LB-05",
+      "kind": "annotation",
+      "label": "心理群体不等于人群密度",
+      "anchors": [
+        "B1C1-P003",
+        "B1C1-P004",
+        "B1C1-P005",
+        "B1C1-P006"
+      ],
+      "verdict": "概念区分有启发性；心理统一与人格消失仍需分别证明。",
+      "path": "../02-annotations/annotations.json"
+    },
+    {
+      "id": "LB-06",
+      "kind": "annotation",
+      "label": "只选“完全组织”状态是否让统一规律不可反驳",
+      "anchors": [
+        "B1C1-P004",
+        "B1C1-P010",
+        "B1C1-P011"
+      ],
+      "verdict": "范围限制值得保留；经验规律与定义之间需进一步拆分。",
+      "path": "../02-annotations/annotations.json"
+    },
+    {
+      "id": "LB-07",
+      "kind": "annotation",
+      "label": "涌现类比能否证明单一“集体灵魂”",
+      "anchors": [
+        "B1C1-P013",
+        "B1C1-P014",
+        "B1C1-P020"
+      ],
+      "verdict": "涌现直觉可保留；类比不能承担机制证明。",
+      "path": "../02-annotations/annotations.json"
+    },
+    {
+      "id": "LB-08",
+      "kind": "annotation",
+      "label": "从共有普通品质推到智力必然下降",
+      "anchors": [
+        "B1C1-P004",
+        "B1C1-P011",
+        "B1C1-P017",
+        "B1C1-P018",
+        "B1C1-P019",
+        "B1C1-P020",
+        "B1C1-P030"
+      ],
+      "verdict": "全称降智缺少固定基线；互动既可改善也可失效，不能据窄任务裁定一切心理群体。",
+      "path": "../02-annotations/annotations.json"
+    },
+    {
+      "id": "LB-09",
+      "kind": "annotation",
+      "label": "匿名意味着责任完全消失？",
+      "anchors": [
+        "B1C1-P021",
+        "B1C1-P022",
+        "B1C1-P023",
+        "B1C1-P024"
+      ],
+      "verdict": "若干机制候选值得检验；匿名→完全无责任的必然链条不成立为已证推断。",
+      "path": "../02-annotations/annotations.json"
+    },
+    {
+      "id": "LB-10",
+      "kind": "annotation",
+      "label": "群体可更有德：不能用互助案例反驳作者未说的话",
+      "anchors": [
+        "INTRO-P017",
+        "B1C1-P029",
+        "B1C1-P030"
+      ],
+      "verdict": "道德双向性是原著确有的让步；机制解释仍待证，必须防稻草人。",
+      "path": "../02-annotations/annotations.json"
+    },
+    {
+      "id": "LB-11",
+      "kind": "annotation",
+      "label": "“女性、野蛮人和儿童”：等级预设如何代替解释",
+      "anchors": [
+        "B1C2-P004",
+        "B1C2-P012",
+        "B1C2-P033",
+        "B1C2-P040"
+      ],
+      "verdict": "类比中的等级前提和跨群体因果推断未获本书支持；可疑证词须个别核验，不据身份全盘排除。",
+      "path": "../02-annotations/annotations.json"
+    },
+    {
+      "id": "LB-12",
+      "kind": "annotation",
+      "label": "证人一致未必独立：最多人观察就最可疑吗",
+      "anchors": [
+        "B1C2-P017",
+        "B1C2-P023",
+        "B1C2-P024",
+        "B1C2-P025",
+        "B1C2-P026",
+        "B1C2-P034",
+        "B1C2-P035",
+        "B1C2-P036"
+      ],
+      "verdict": "证言依赖警告获有限实证适配；最多人观察最可疑及历史虚构总论仍无现有材料的充分支持。",
+      "path": "../02-annotations/annotations.json"
+    },
+    {
+      "id": "LB-13",
+      "kind": "annotation",
+      "label": "群体革命而保守：分层解释，还是把反例移到“表面”",
+      "anchors": [
+        "B1C2-P053",
+        "B1C2-P054",
+        "B2C1-P016",
+        "B2C1-P018",
+        "B2C4-P007"
+      ],
+      "verdict": "多时间尺度的解释有用；把一切实质变化排除在外的遗传决定论论证不足。",
+      "path": "../02-annotations/annotations.json"
+    },
+    {
+      "id": "LB-14",
+      "kind": "annotation",
+      "label": "鲜明形象胜过分散数字：有用的问题，不是“群体只看图像”",
+      "anchors": [
+        "B1C3-P016",
+        "B1C3-P018",
+        "B1C3-P023",
+        "B1C3-P027",
+        "B1C3-P028"
+      ],
+      "verdict": "值得保留的传播与注意假说；不能据此确立群体普遍无推理能力。",
+      "path": "../02-annotations/annotations.json",
+      "revision_path": "../02-annotations/revisions/N19-CLAIM-REVISIONS.json",
+      "revision_note": "N19逐句回看落实旧观点，保留前后记录"
+    },
+    {
+      "id": "LB-15",
+      "kind": "annotation",
+      "label": "把政治信念叫作“宗教”，解释了什么，又预设了什么",
+      "anchors": [
+        "B1C4-P004",
+        "B1C4-P005",
+        "B1C4-P007",
+        "B1C4-P008",
+        "B1C4-P012",
+        "B1C4-P013",
+        "B1C4-P014"
+      ],
+      "verdict": "相似性框架有启发；普遍化与单因解释没有被所举材料充分支持。",
+      "path": "../02-annotations/annotations.json"
+    },
+    {
+      "id": "LB-16",
+      "kind": "annotation",
+      "label": "远因与近因的区分可取，“种族灵魂”却承担了过多解释",
+      "anchors": [
+        "B2C1-P004",
+        "B2C1-P005",
+        "B2C1-P006",
+        "B2C1-P007",
+        "B2C1-P010",
+        "B2C1-P011",
+        "B3C5-P065"
+      ],
+      "verdict": "多层原因框架有贡献；“种族因素压倒其余一切”的排序未在本书建立。",
+      "path": "../02-annotations/annotations.json"
+    },
+    {
+      "id": "LB-17",
+      "kind": "annotation",
+      "label": "制度同名而结果不同，不能证明制度完全无效",
+      "anchors": [
+        "B2C1-P024",
+        "B2C1-P025",
+        "B2C1-P026",
+        "B2C1-P027",
+        "B2C1-P028",
+        "B2C1-P029"
+      ],
+      "verdict": "形式与实际的区分成立；零效应与必然内战等强结论超出比较例证。",
+      "path": "../02-annotations/annotations.json"
+    },
+    {
+      "id": "LB-18",
+      "kind": "annotation",
+      "label": "教育会增加犯罪？先问人数的分母和教育的类型",
+      "anchors": [
+        "B2C1-P030",
+        "B2C1-P031",
+        "B2C1-P032",
+        "B2C1-P033",
+        "B2C1-P034",
+        "B2C1-P035",
+        "B2C1-P042",
+        "B2C1-P046",
+        "B2C1-P054"
+      ],
+      "verdict": "反机械教学的论点值得保留；教育致罪和文凭必致反叛未由所列数据证明。",
+      "path": "../02-annotations/annotations.json"
+    },
+    {
+      "id": "LB-19",
+      "kind": "annotation",
+      "label": "词语的力量依赖语境，不等于与意义毫无关系",
+      "anchors": [
+        "B2C2-P005",
+        "B2C2-P006",
+        "B2C2-P008",
+        "B2C2-P009",
+        "B2C2-P010",
+        "B2C2-P013",
+        "B2C2-P014",
+        "B2C2-P015",
+        "B2C2-P017"
+      ],
+      "verdict": "语境化的词义分析有价值；词语力量与所有意义无关、改名即可可靠操纵的强式说法不足。",
+      "path": "../02-annotations/annotations.json"
+    },
+    {
+      "id": "LB-20",
+      "kind": "annotation",
+      "label": "经验能教会群体而推理全无作用：边界不能省略",
+      "anchors": [
+        "B1C3-P016",
+        "B1C3-P018",
+        "B2C2-P022",
+        "B2C2-P024",
+        "B2C2-P025",
+        "B2C2-P026",
+        "B2C2-P035"
+      ],
+      "verdict": "沟通需顾及情绪与学习条件的提醒可取；经验近乎唯一、逻辑推理零效应的普遍化未获充分支持。",
+      "path": "../02-annotations/annotations.json"
+    },
+    {
+      "id": "LB-21",
+      "kind": "annotation",
+      "label": "领袖也先被理念引领：不能把领导等同于群众天性求奴役",
+      "anchors": [
+        "B2C3-P004",
+        "B2C3-P005",
+        "B2C3-P006",
+        "B2C3-P007",
+        "B2C3-P008",
+        "B2C3-P011",
+        "B2C3-P012",
+        "B2C3-P013",
+        "B3C5-P022"
+      ],
+      "verdict": "对信念与组织的关注有益；群体普遍必需统领、天然渴望奴役未被给出的例证建立。",
+      "path": "../02-annotations/annotations.json"
+    },
+    {
+      "id": "LB-22",
+      "kind": "annotation",
+      "label": "断言、重复与传播：熟悉不等于证实，也不保证人人相信",
+      "anchors": [
+        "B2C3-P020",
+        "B2C3-P021",
+        "B2C3-P022",
+        "B2C3-P023",
+        "B2C3-P024",
+        "B2C3-P025",
+        "B2C3-P026",
+        "B2C3-P031"
+      ],
+      "verdict": "重复与来源问题是有价值的研究线索；无条件必信及跨现象统一机制未获证成。",
+      "path": "../02-annotations/annotations.json"
+    },
+    {
+      "id": "LB-23",
+      "kind": "annotation",
+      "label": "威望的解释力：不要用“能令人服从”解释“为何令人服从”",
+      "anchors": [
+        "B2C3-P034",
+        "B2C3-P035",
+        "B2C3-P036",
+        "B2C3-P037",
+        "B2C3-P038",
+        "B2C3-P039",
+        "B2C3-P049",
+        "B2C3-P051",
+        "B2C3-P054",
+        "B2C3-P055"
+      ],
+      "verdict": "概念区分及成功反馈有启发；威望不可讨论与支配万能论易循环，须增加独立指标。",
+      "path": "../02-annotations/annotations.json"
+    },
+    {
+      "id": "LB-24",
+      "kind": "annotation",
+      "label": "固定信念与流动意见：有层次的模型，也要允许变化真发生",
+      "anchors": [
+        "B2C4-P003",
+        "B2C4-P004",
+        "B2C4-P005",
+        "B2C4-P007",
+        "B2C4-P008",
+        "B2C4-P012",
+        "B2C4-P023",
+        "B2C4-P027",
+        "B2C4-P031",
+        "B2C4-P035",
+        "B2C4-P036"
+      ],
+      "verdict": "层次与时间尺度的划分可用；关于固定性、媒体单向反映及必然冷漠的总论证据不足。",
+      "path": "../02-annotations/annotations.json"
+    },
+    {
+      "id": "LB-25",
+      "kind": "annotation",
+      "label": "群体分类提供差异，不能又把差异全部交给“种族”",
+      "anchors": [
+        "B3C1-P003",
+        "B3C1-P005",
+        "B3C1-P006",
+        "B3C1-P010",
+        "B3C1-P013",
+        "B3C1-P014",
+        "B3C1-P015",
+        "B3C1-P016",
+        "B3C1-P017",
+        "B3C1-P018",
+        "B3C1-P019",
+        "B3C1-P020"
+      ],
+      "verdict": "有助于限定研究对象；分类不是优劣证明，责任程度与遗传排名仍需独立论证。",
+      "path": "../02-annotations/annotations.json"
+    },
+    {
+      "id": "LB-26",
+      "kind": "annotation",
+      "label": "“心理上不犯罪”混淆了自觉正当、意识与行为责任",
+      "anchors": [
+        "B3C2-P003",
+        "B3C2-P004",
+        "B3C2-P006",
+        "B3C2-P007",
+        "B3C2-P008",
+        "B3C2-P010",
+        "B3C2-P011",
+        "B3C2-P012",
+        "B3C2-P013",
+        "B3C2-P015",
+        "B3C2-P017"
+      ],
+      "verdict": "暴力与规范感并存的观察有价值；由此推出完全无意识、心理上非犯罪并不充分。",
+      "path": "../02-annotations/annotations.json"
+    },
+    {
+      "id": "LB-27",
+      "kind": "annotation",
+      "label": "陪审团的组成“无关紧要”？保留制衡理由，重审统计推论",
+      "anchors": [
+        "B3C1-P016",
+        "B3C1-P018",
+        "B3C1-P019",
+        "B3C3-P003",
+        "B3C3-P004",
+        "B3C3-P005",
+        "B3C3-P006",
+        "B3C3-P007",
+        "B3C3-P009",
+        "B3C3-P013",
+        "B3C3-P015",
+        "B3C3-P016"
+      ],
+      "verdict": "制衡与比较制度的理由有价值；组成完全无效和所有错案单向归责证据不足。",
+      "path": "../02-annotations/annotations.json"
+    },
+    {
+      "id": "LB-28",
+      "kind": "annotation",
+      "label": "选举操纵论不等于取消普选论",
+      "anchors": [
+        "B3C4-P003",
+        "B3C4-P005",
+        "B3C4-P006",
+        "B3C4-P007",
+        "B3C4-P008",
+        "B3C4-P011",
+        "B3C4-P018",
+        "B3C4-P021",
+        "B3C4-P024",
+        "B3C4-P025",
+        "B3C4-P026",
+        "B3C4-P027",
+        "B3C4-P028",
+        "B3C4-P029"
+      ],
+      "verdict": "实用保留与群众批评不必形式矛盾；其中等级前提、全称与当下不可撼动及唯时间论仍需独立论证。",
+      "path": "../02-annotations/annotations.json"
+    },
+    {
+      "id": "LB-29",
+      "kind": "annotation",
+      "label": "议会不是时刻都像群众：作者自己的重要限缩",
+      "anchors": [
+        "B3C5-P004",
+        "B3C5-P008",
+        "B3C5-P009",
+        "B3C5-P010",
+        "B3C5-P011",
+        "B3C5-P012",
+        "B3C5-P019",
+        "B3C5-P022",
+        "B3C5-P041",
+        "B3C5-P048",
+        "B3C5-P049",
+        "B3C5-P073"
+      ],
+      "verdict": "情境限定与现实制度比较应保留；用定义排除理性协作、把功归个体而过归群体会削弱理论。 稳定投票不能直接证明意见不变。",
+      "path": "../02-annotations/annotations.json",
+      "revision_path": "../02-annotations/revisions/N19-CLAIM-REVISIONS.json",
+      "revision_note": "N19逐句回看落实旧观点，保留前后记录"
+    },
+    {
+      "id": "LB-30",
+      "kind": "annotation",
+      "label": "议会支出与文明衰落：具体机制不能直接升格为命运",
+      "anchors": [
+        "B3C5-P049",
+        "B3C5-P050",
+        "B3C5-P051",
+        "B3C5-P052",
+        "B3C5-P053",
+        "B3C5-P056",
+        "B3C5-P057",
+        "B3C5-P058",
+        "B3C5-P059",
+        "B3C5-P060",
+        "B3C5-P065",
+        "B3C5-P068",
+        "B3C5-P070",
+        "B3C5-P072"
+      ],
+      "verdict": "局部制度机制有研究价值；不可据此确立支出必坏、法规必损自由及文明宿命论。",
+      "path": "../02-annotations/annotations.json"
+    },
+    {
+      "id": "M01",
+      "kind": "modern-evidence",
+      "label": "匿名与局部规范",
+      "url": "https://doi.org/10.1177/01461672012710001",
+      "path": "../01-sources/MODERN-EVIDENCE.md"
+    },
+    {
+      "id": "M02",
+      "kind": "modern-evidence",
+      "label": "爆炸幸存者的互助叙述",
+      "url": "https://doi.org/10.1177/028072700902700104",
+      "path": "../01-sources/MODERN-EVIDENCE.md"
+    },
+    {
+      "id": "M03",
+      "kind": "modern-evidence",
+      "label": "模拟疏散与身份条件",
+      "url": "https://doi.org/10.3758/BRM.41.3.957",
+      "path": "../01-sources/MODERN-EVIDENCE.md"
+    },
+    {
+      "id": "M04",
+      "kind": "modern-evidence",
+      "label": "代表性与魅力评价",
+      "url": "https://doi.org/10.1348/014466605X41986",
+      "path": "../01-sources/MODERN-EVIDENCE.md"
+    },
+    {
+      "id": "M05",
+      "kind": "modern-evidence",
+      "label": "重复与真确评分",
+      "url": "https://doi.org/10.1037/xge0000098",
+      "path": "../01-sources/MODERN-EVIDENCE.md"
+    },
+    {
+      "id": "M06",
+      "kind": "modern-evidence",
+      "label": "准确性焦点的边界",
+      "url": "https://doi.org/10.1016/j.cognition.2019.104054",
+      "path": "../01-sources/MODERN-EVIDENCE.md"
+    },
+    {
+      "id": "M07",
+      "kind": "modern-evidence",
+      "label": "讨论后跨视角信息混入",
+      "url": "https://doi.org/10.1002/acp.885",
+      "path": "../01-sources/N01-WITNESS-EVIDENCE.md"
+    },
+    {
+      "id": "M08",
+      "kind": "modern-evidence",
+      "label": "协作访谈与条件性纠错",
+      "url": "https://doi.org/10.1111/lcrp.12097",
+      "path": "../01-sources/N01-WITNESS-EVIDENCE.md"
+    },
+    {
+      "id": "M09",
+      "kind": "modern-evidence",
+      "label": "互动解题与名义最佳基线",
+      "url": "https://doi.org/10.1037/0022-3514.90.4.644",
+      "path": "../01-sources/N02-GROUP-EVIDENCE.md"
+    },
+    {
+      "id": "M10",
+      "kind": "modern-evidence",
+      "label": "共享/分散资料下的选择",
+      "url": "https://doi.org/10.1037/0022-3514.48.6.1467",
+      "path": "../01-sources/N02-GROUP-EVIDENCE.md"
+    },
+    {
+      "id": "D-N04-JURY",
+      "kind": "sentence-dossier",
+      "label": "陪审制度：连续4句",
+      "anchors": [
+        "B3C3-P016"
+      ],
+      "path": "../02-annotations/sentence-samples/N04-institution-units.json"
+    },
+    {
+      "id": "D-N04-SUFFRAGE",
+      "kind": "sentence-dossier",
+      "label": "普选保留：连续18句",
+      "anchors": [
+        "B3C4-P024",
+        "B3C4-P025",
+        "B3C4-P026"
+      ],
+      "path": "../02-annotations/sentence-samples/N04-institution-units.json"
+    },
+    {
+      "id": "D-N06-HIERARCHY",
+      "label": "连续14句：等级类比与举证豁免",
+      "kind": "close_reading",
+      "anchors": [
+        "B1C2-P003",
+        "B1C2-P004",
+        "B1C2-P005",
+        "B1C2-P006",
+        "B1C2-P007"
+      ],
+      "path": "02-annotations/sentence-samples/N06-hierarchy-units.json"
+    },
+    {
+      "id": "D-N07-OBSERVATION",
+      "label": "N07 / 观察故事到机制归因 / 20连续句",
+      "kind": "close_reading_dossier",
+      "anchors": [
+        "B1C2-P018",
+        "B1C2-P019",
+        "B1C2-P020",
+        "B1C2-P021",
+        "B1C2-P022",
+        "B1C2-P023",
+        "B1C2-P024"
+      ],
+      "source_id": "S01",
+      "path": "02-annotations/sentence-samples/N07-observation-reading.md"
+    },
+    {
+      "id": "D-N08-REPETITION",
+      "label": "N08 / 断言与重复条件 / 18连续句",
+      "kind": "close_reading_dossier",
+      "anchors": [
+        "B2C3-P021",
+        "B2C3-P022",
+        "B2C3-P023",
+        "B2C3-P024"
+      ],
+      "source_id": "S01",
+      "path": "02-annotations/sentence-samples/N08-repetition-reading.md",
+      "status": "editorial_close_reading_not_new_empirical_evidence",
+      "revision_trigger": "原文范围、独立复核及新比较证据可修订"
+    },
+    {
+      "id": "D-N09-PRESTIGE",
+      "label": "N09 / 威望定义和解释 / 15连续句",
+      "kind": "close_reading_dossier",
+      "anchors": [
+        "B2C3-P034",
+        "B2C3-P035",
+        "B2C3-P036",
+        "B2C3-P037"
+      ],
+      "source_id": "S01",
+      "status": "editorial_close_reading_not_new_empirical_evidence",
+      "revision_trigger": "原文定义或独立证据可修订",
+      "path": "02-annotations/sentence-samples/N09-prestige-reading.md"
+    },
+    {
+      "id": "D-N10-CLASSIFICATION",
+      "label": "N10 / 分类责任与范围 / 13连续句+原表",
+      "kind": "close_reading_dossier",
+      "anchors": [
+        "B3C1-P015",
+        "B3C1-P016",
+        "B3C1-P017",
+        "B3C1-P018",
+        "B3C1-P019",
+        "B3C1-P020"
+      ],
+      "source_id": "S01",
+      "status": "editorial_close_reading_not_new_empirical_evidence",
+      "revision_trigger": "原文/表或比较指标证据可修订",
+      "path": "02-annotations/sentence-samples/N10-classification-reading.md"
+    },
+    {
+      "id": "D-N11-RESPONSIBILITY",
+      "kind": "sentence_dossier",
+      "label": "命名、义务感与自动机前提：15句",
+      "anchors": [
+        "B3C2-P003",
+        "B3C2-P004",
+        "B3C2-P005",
+        "B3C2-P006",
+        "B3C2-P007",
+        "B3C2-P008"
+      ],
+      "path": "../02-annotations/sentence-samples/N11-responsibility-reading.md",
+      "status": "selected_text_analysis_not_full_book",
+      "revision_trigger": "核时间/意识状态/引用归属，保留多种解释"
+    },
+    {
+      "id": "D-N12-JURY-EVIDENCE",
+      "kind": "sentence_dossier",
+      "label": "陪审构成与解释竞争：16句+3引文单元",
+      "anchors": [
+        "B3C3-P003",
+        "B3C3-P004",
+        "B3C3-P005",
+        "B3C3-P006"
+      ],
+      "path": "../02-annotations/sentence-samples/N12-jury-evidence-reading.md",
+      "status": "selected_text_analysis_not_full_book",
+      "revision_trigger": "原始统计或引文核验可修订具体桥梁，不改强弱范围"
+    },
+    {
+      "id": "D-N13-WORD-MEANING",
+      "kind": "sentence_dossier",
+      "label": "词义/图像/失效条件：15完整句",
+      "anchors": [
+        "B2C2-P006",
+        "B2C2-P007",
+        "B2C2-P008",
+        "B2C2-P009"
+      ],
+      "path": "../02-annotations/sentence-samples/N13-word-meaning-reading.md",
+      "status": "selected_text_analysis_not_full_book",
+      "revision_trigger": "意义定义、条件与主体归属可修订，非操纵教程"
+    },
+    {
+      "id": "D-N14-REASONING",
+      "kind": "sentence_dossier",
+      "label": "推理命名/加工/影响：10句",
+      "anchors": [
+        "B1C3-P016",
+        "B1C3-P017",
+        "B1C3-P018"
+      ],
+      "path": "../02-annotations/sentence-samples/N14-reasoning-boundaries-reading.md",
+      "status": "selected_text_analysis_not_full_book",
+      "revision_trigger": "按命名与经验能力分层修订，保留未核故事边界"
+    },
+    {
+      "id": "D-N15-MORALITY",
+      "kind": "sentence_dossier",
+      "label": "道德定义、瞬时德行、文明反事实：11句",
+      "anchors": [
+        "B1C2-P055",
+        "B1C2-P060",
+        "B1C2-P061"
+      ],
+      "path": "../02-annotations/sentence-samples/N15-morality-conditions-reading.md",
+      "status": "selected_text_analysis_not_full_book",
+      "revision_trigger": "区分定义/频率/比较与规范条件，保留高尚行为承认"
+    },
+    {
+      "id": "D-N16-RELIGIOUS",
+      "kind": "sentence_dossier",
+      "label": "宗教形式、定义与必要性：10句",
+      "anchors": [
+        "B1C4-P004",
+        "B1C4-P005",
+        "B1C4-P006",
+        "B1C4-P007"
+      ],
+      "path": "../02-annotations/sentence-samples/N16-religious-form-reading.md",
+      "status": "selected_text_analysis_not_religious_group_diagnosis",
+      "revision_trigger": "区分扩展定义、经验必要性与同源解释，保留条件"
+    },
+    {
+      "id": "D-N17-THEATRE",
+      "kind": "sentence_dossier",
+      "label": "图像排他性与剧场识别：12句",
+      "anchors": [
+        "B1C3-P022",
+        "B1C3-P023"
+      ],
+      "path": "../02-annotations/sentence-samples/N17-theatre-recognition-reading.md",
+      "status": "selected_text_analysis_not_empirical_finding",
+      "revision_trigger": "信念、情绪、行动与时间条件分开，未核故事不当实验"
+    },
+    {
+      "id": "D-N18-DECLINE",
+      "kind": "sentence_dossier",
+      "label": "信念衰退与制度滞后：11句",
+      "anchors": [
+        "B2C4-P007",
+        "B2C4-P008",
+        "B2C4-P009"
+      ],
+      "path": "../02-annotations/sentence-samples/N18-belief-decline-reading.md",
+      "status": "selected_text_analysis_not_historical_verification",
+      "revision_trigger": "条件、观测指标与预测分开，保留近乎/完全与时间限制"
+    },
+    {
+      "id": "D-N19-PARLIAMENT",
+      "kind": "sentence_dossier",
+      "label": "议会边界、原注25与观点回修：11句",
+      "anchors": [
+        "B3C5-P008",
+        "B3C5-P009",
+        "B3C5-P010",
+        "B3C5-P011",
+        "B3C5-P012",
+        "B3C5-P073"
+      ],
+      "path": "../02-annotations/sentence-samples/N19-parliament-limits-reading.md",
+      "status": "selected_text_analysis_with_traced_claim_revision",
+      "revision_trigger": "意见/投票分层，原注不当总体实证，需修旧观点时同步"
+    },
+    {
+      "id": "D-N20-TECHNICAL",
+      "kind": "sentence_dossier",
+      "label": "技术法律与制度比较：12句",
+      "anchors": [
+        "B3C5-P048",
+        "B3C5-P049"
+      ],
+      "path": "../02-annotations/sentence-samples/N20-technical-institutions-reading.md",
+      "status": "selected_text_analysis",
+      "revision_trigger": "人员/心理状态/程序/制度比较分开，旧LB29范围保留"
+    },
+    {
+      "id": "D-N21-FEEDBACK",
+      "kind": "sentence_dossier",
+      "label": "两组7句：定义排除、领袖反馈与责任",
+      "anchors": [
+        "B3C5-P019",
+        "B3C5-P022"
+      ],
+      "path": "../02-annotations/sentence-samples/N21-leader-feedback-reading.md",
+      "status": "selected_text_analysis_two_separate_blocks",
+      "revision_trigger": "适用条件对齐再比，因果不代责任；不新增观点"
+    },
+    {
+      "id": "D-N22-EDUCATION",
+      "kind": "sentence_dossier",
+      "label": "教育用途、背诵与地位评价：12句",
+      "anchors": [
+        "B2C1-P032",
+        "B2C1-P033",
+        "B2C1-P034"
+      ],
+      "path": "../02-annotations/sentence-samples/N22-education-mobility-reading.md",
+      "status": "selected_text_analysis",
+      "revision_trigger": "认知/职业/政治不满/价值分层，旧统计局部开放"
+    },
+    {
+      "id": "D-N23-INSTITUTIONS",
+      "kind": "sentence_dossier",
+      "label": "制度生成、反馈与情境价值：12句",
+      "anchors": [
+        "B2C1-P024",
+        "B2C1-P025"
+      ],
+      "path": "../02-annotations/sentence-samples/N23-institution-origins-reading.md",
+      "status": "selected_text_analysis",
+      "revision_trigger": "联系旧LB02/LB17，不把既有反馈问题包装首次发现"
+    },
+    {
+      "id": "D-N24-REVOLUTION",
+      "kind": "sentence_dossier",
+      "label": "革命行动与保守实质：13句",
+      "anchors": [
+        "B1C2-P053",
+        "B1C2-P054"
+      ],
+      "path": "../02-annotations/sentence-samples/N24-revolution-conservatism-reading.md",
+      "status": "selected_text_analysis",
+      "revision_trigger": "回看LB13旧问题，强全称与反事实条件须可检验"
+    },
+    {
+      "id": "D-N25-COLLECTIVE",
+      "kind": "sentence_dossier",
+      "label": "整体性质与类比边界：7句",
+      "anchors": [
+        "B1C1-P012",
+        "B1C1-P013",
+        "B1C1-P014",
+        "B1C1-P015"
+      ],
+      "path": "../02-annotations/sentence-samples/N25-collective-analogy-reading.md",
+      "status": "selected_text_analysis",
+      "revision_trigger": "回看LB07旧问题，观察与原因/示例与证明不混同"
+    },
+    {
+      "id": "D-N26-UNCONSCIOUS",
+      "kind": "sentence_dossier",
+      "label": "无意识/遗传/共同品质：14句",
+      "anchors": [
+        "B1C1-P016",
+        "B1C1-P017",
+        "B1C1-P018"
+      ],
+      "path": "../02-annotations/sentence-samples/N26-unconscious-heredity-reading.md",
+      "status": "selected_text_analysis",
+      "revision_trigger": "回看LB08/N02旧问题，仅增句级原因链精度"
+    },
+    {
+      "id": "D-N27-FACTORS",
+      "kind": "sentence_dossier",
+      "label": "远因/近因/race优先：19句",
+      "anchors": [
+        "B2C1-P004",
+        "B2C1-P005",
+        "B2C1-P006",
+        "B2C1-P007",
+        "B2C1-P008",
+        "B2C1-P009",
+        "B2C1-P010",
+        "B2C1-P011"
+      ],
+      "path": "../02-annotations/sentence-samples/N27-remote-immediate-reading.md",
+      "status": "selected_text_analysis",
+      "revision_trigger": "回看LB16旧分析，新增句级范围/条件与跨书证成边界"
+    },
+    {
+      "id": "D-N28-LEADERSHIP",
+      "kind": "sentence_dossier",
+      "label": "信念/组织依赖/求奴役：26句",
+      "anchors": [
+        "B2C3-P008",
+        "B2C3-P009",
+        "B2C3-P010",
+        "B2C3-P011",
+        "B2C3-P012",
+        "B2C3-P013"
+      ],
+      "path": "../02-annotations/sentence-samples/N28-leadership-dependence-reading.md",
+      "status": "selected_text_analysis",
+      "revision_trigger": "若独立偏好、及时替代或自主协调证据改变类型/角色依赖/求奴役的桥接，则回修对应句析及LB21条件，不以阶段编号代判断。"
+    },
+    {
+      "id": "D-N29-ELECTION",
+      "kind": "sentence_dossier",
+      "label": "承诺/证据责任/监督：21句",
+      "anchors": [
+        "B3C4-P003",
+        "B3C4-P004",
+        "B3C4-P005",
+        "B3C4-P006",
+        "B3C4-P007",
+        "B3C4-P008"
+      ],
+      "path": "../02-annotations/sentence-samples/N29-election-promises-reading.md",
+      "status": "selected_text_analysis",
+      "revision_trigger": "若独立监督、责任约束或证据回应反例改变全称适用范围，回修对应句析及LB28条件并保旧记录。"
+    },
+    {
+      "id": "D-N30-FISCAL",
+      "kind": "sentence_dossier",
+      "label": "财政互惠/行政自由：30句",
+      "anchors": [
+        "B3C5-P050",
+        "B3C5-P051",
+        "B3C5-P052",
+        "B3C5-P053",
+        "B3C5-P054",
+        "B3C5-P055",
+        "B3C5-P056",
+        "B3C5-P057",
+        "B3C5-P058",
+        "B3C5-P059"
+      ],
+      "path": "../02-annotations/sentence-samples/N30-fiscal-administration-reading.md",
+      "status": "selected_text_analysis",
+      "revision_trigger": "若公共收益、真实问责或非政府补偿条件改变成本/依赖链，回修对应句析及LB30条件并保旧记录。"
+    },
+    {
+      "id": "D-N31-CYCLE",
+      "kind": "sentence_dossier",
+      "label": "文明周期/群体命名：37单位",
+      "anchors": [
+        "B3C5-P060",
+        "B3C5-P061",
+        "B3C5-P062",
+        "B3C5-P063",
+        "B3C5-P064",
+        "B3C5-P065",
+        "B3C5-P066",
+        "B3C5-P067",
+        "B3C5-P068",
+        "B3C5-P069",
+        "B3C5-P070",
+        "B3C5-P071",
+        "B3C5-P072"
+      ],
+      "path": "../02-annotations/sentence-samples/N31-civilisation-cycle-reading.md",
+      "status": "selected_text_analysis_with_LB04_revision",
+      "revision_trigger": "若独立文明定义、转型反例或创造/破坏明确范围改变结论，回修句册及LB30/LB04，保留原判断记录。"
+    },
+    {
+      "id": "D-N32-METHOD",
+      "kind": "sentence_dossier",
+      "label": "方法自述/对象范围：24句",
+      "anchors": [
+        "PREF-P004",
+        "PREF-P005",
+        "PREF-P012",
+        "B1C1-P003",
+        "B1C1-P004",
+        "B1C1-P005",
+        "B1C1-P006"
+      ],
+      "path": "../02-annotations/sentence-samples/N32-method-range-reading.md",
+      "status": "bounded_round_closing",
+      "revision_trigger": "若独立方法程序、对象判准或预测反例改变文本解释，修对应LB01/03/05；本轮关闭不等开放问题消失。"
+    }
+  ],
+  "edges": [
+    {
+      "source": "LB-01",
+      "target": "LB-06",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-02",
+      "target": "LB-03",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-02",
+      "target": "LB-20",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-03",
+      "target": "LB-04",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-04",
+      "target": "LB-10",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-05",
+      "target": "LB-06",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-05",
+      "target": "LB-07",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-06",
+      "target": "LB-08",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-07",
+      "target": "LB-08",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-07",
+      "target": "LB-09",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-08",
+      "target": "LB-10",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-09",
+      "target": "LB-10",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-08",
+      "target": "LB-11",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-11",
+      "target": "LB-12",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-11",
+      "target": "LB-16",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-09",
+      "target": "LB-12",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-02",
+      "target": "LB-13",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-03",
+      "target": "LB-13",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-13",
+      "target": "LB-24",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-08",
+      "target": "LB-14",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-14",
+      "target": "LB-19",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-14",
+      "target": "LB-20",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-15",
+      "target": "LB-21",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-15",
+      "target": "LB-24",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-15",
+      "target": "LB-26",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-03",
+      "target": "LB-16",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-13",
+      "target": "LB-16",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-16",
+      "target": "LB-30",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-02",
+      "target": "LB-17",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-03",
+      "target": "LB-17",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-16",
+      "target": "LB-17",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-17",
+      "target": "LB-30",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-11",
+      "target": "LB-18",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-16",
+      "target": "LB-18",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-17",
+      "target": "LB-18",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-17",
+      "target": "LB-19",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-19",
+      "target": "LB-22",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-19",
+      "target": "LB-28",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-12",
+      "target": "LB-20",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-19",
+      "target": "LB-20",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-21",
+      "target": "LB-22",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-21",
+      "target": "LB-23",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-21",
+      "target": "LB-29",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-12",
+      "target": "LB-22",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-22",
+      "target": "LB-24",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-19",
+      "target": "LB-23",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-22",
+      "target": "LB-23",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-23",
+      "target": "LB-29",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-16",
+      "target": "LB-24",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-05",
+      "target": "LB-25",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-09",
+      "target": "LB-25",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-11",
+      "target": "LB-25",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-16",
+      "target": "LB-25",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-25",
+      "target": "LB-27",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-25",
+      "target": "LB-29",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-09",
+      "target": "LB-26",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-10",
+      "target": "LB-26",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-21",
+      "target": "LB-26",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-08",
+      "target": "LB-27",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-17",
+      "target": "LB-27",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-27",
+      "target": "LB-28",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-27",
+      "target": "LB-29",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-08",
+      "target": "LB-28",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-21",
+      "target": "LB-28",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-28",
+      "target": "LB-29",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-05",
+      "target": "LB-29",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-06",
+      "target": "LB-29",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-08",
+      "target": "LB-29",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-02",
+      "target": "LB-30",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-03",
+      "target": "LB-30",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-24",
+      "target": "LB-30",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "LB-29",
+      "target": "LB-30",
+      "type": "reading-comparison",
+      "direction": "none",
+      "note": "主题/论证参照，不代表支持或因果。"
+    },
+    {
+      "source": "M01",
+      "target": "LB-09",
+      "type": "scope-limitation",
+      "direction": "forward",
+      "note": "具体操作化/外推边界见源卡与对照表，不代表整套理论的验证。"
+    },
+    {
+      "source": "M01",
+      "target": "LB-25",
+      "type": "mechanism-refinement",
+      "direction": "forward",
+      "note": "具体操作化/外推边界见源卡与对照表，不代表整套理论的验证。"
+    },
+    {
+      "source": "M02",
+      "target": "LB-10",
+      "type": "compatible-with-qualification",
+      "direction": "forward",
+      "note": "具体操作化/外推边界见源卡与对照表，不代表整套理论的验证。"
+    },
+    {
+      "source": "M03",
+      "target": "LB-10",
+      "type": "alternative-mechanism",
+      "direction": "forward",
+      "note": "具体操作化/外推边界见源卡与对照表，不代表整套理论的验证。"
+    },
+    {
+      "source": "M04",
+      "target": "LB-21",
+      "type": "limited-analogy",
+      "direction": "forward",
+      "note": "具体操作化/外推边界见源卡与对照表，不代表整套理论的验证。"
+    },
+    {
+      "source": "M04",
+      "target": "LB-23",
+      "type": "relational-refinement",
+      "direction": "forward",
+      "note": "具体操作化/外推边界见源卡与对照表，不代表整套理论的验证。"
+    },
+    {
+      "source": "M05",
+      "target": "LB-22",
+      "type": "narrow-support",
+      "direction": "forward",
+      "note": "具体操作化/外推边界见源卡与对照表，不代表整套理论的验证。"
+    },
+    {
+      "source": "M06",
+      "target": "LB-22",
+      "type": "boundary-condition",
+      "direction": "forward",
+      "note": "具体操作化/外推边界见源卡与对照表，不代表整套理论的验证。"
+    },
+    {
+      "source": "M07",
+      "target": "LB-12",
+      "type": "source-dependence",
+      "direction": "forward",
+      "note": "具体任务与结果边界见N01源卡；不是人数效应、现场幻觉或一般证词真伪的检验。"
+    },
+    {
+      "source": "M08",
+      "target": "LB-12",
+      "type": "error-correction-condition",
+      "direction": "forward",
+      "note": "具体任务与结果边界见N01源卡；不是人数效应、现场幻觉或一般证词真伪的检验。"
+    },
+    {
+      "source": "M09",
+      "target": "LB-08",
+      "type": "conditional-task-comparison",
+      "direction": "forward",
+      "note": "任务/基线方法参照，不直接验证心理群众或议会表现；详见N02源卡。"
+    },
+    {
+      "source": "M10",
+      "target": "LB-08",
+      "type": "information-distribution",
+      "direction": "forward",
+      "note": "任务/基线方法参照，不直接验证心理群众或议会表现；详见N02源卡。"
+    },
+    {
+      "source": "M09",
+      "target": "LB-29",
+      "type": "limited-method-reference",
+      "direction": "forward",
+      "note": "任务/基线方法参照，不直接验证心理群众或议会表现；详见N02源卡。"
+    },
+    {
+      "source": "M10",
+      "target": "LB-29",
+      "type": "limited-method-reference",
+      "direction": "forward",
+      "note": "任务/基线方法参照，不直接验证心理群众或议会表现；详见N02源卡。"
+    },
+    {
+      "source": "D-N04-JURY",
+      "target": "LB-27",
+      "type": "continuous-close-reading",
+      "direction": "forward",
+      "note": "原句/规范与事实层次分开，非新增经验验证；原22句与邻文见N04。"
+    },
+    {
+      "source": "D-N04-SUFFRAGE",
+      "target": "LB-28",
+      "type": "continuous-close-reading",
+      "direction": "forward",
+      "note": "原句/规范与事实层次分开，非新增经验验证；原22句与邻文见N04。"
+    },
+    {
+      "source": "D-N06-HIERARCHY",
+      "target": "LB-11",
+      "type": "deepens_sentence_precision_not_new_claim",
+      "anchors": [
+        "B1C2-P003",
+        "B1C2-P004",
+        "B1C2-P005",
+        "B1C2-P006",
+        "B1C2-P007"
+      ],
+      "source_id": "S01",
+      "status": "editorial_inference_not_empirical_causality"
+    },
+    {
+      "source": "D-N06-HIERARCHY",
+      "target": "LB-10",
+      "type": "preserves_positive_and_negative_outcomes",
+      "anchors": [
+        "B1C2-P003",
+        "B1C2-P004",
+        "B1C2-P005",
+        "B1C2-P006",
+        "B1C2-P007"
+      ],
+      "source_id": "S01",
+      "status": "editorial_inference_not_empirical_causality"
+    },
+    {
+      "id": "E-N07-LB12",
+      "source": "D-N07-OBSERVATION",
+      "target": "LB-12",
+      "type": "deepens_sentence_precision",
+      "anchors": [
+        "B1C2-P018",
+        "B1C2-P019",
+        "B1C2-P020",
+        "B1C2-P021",
+        "B1C2-P022",
+        "B1C2-P023",
+        "B1C2-P024"
+      ],
+      "source_id": "S01",
+      "status": "editorial_inference_not_empirical_causality"
+    },
+    {
+      "id": "E-N08-LB22",
+      "source": "D-N08-REPETITION",
+      "target": "LB-22",
+      "type": "deepens_sentence_precision",
+      "anchors": [
+        "B2C3-P021",
+        "B2C3-P022",
+        "B2C3-P023",
+        "B2C3-P024"
+      ],
+      "source_id": "S01",
+      "status": "editorial_inference_not_empirical_causality",
+      "revision_trigger": "若本细读未实质深化LB-22或原文归属变更，修订关联"
+    },
+    {
+      "id": "E-N09-LB23",
+      "source": "D-N09-PRESTIGE",
+      "target": "LB-23",
+      "type": "deepens_sentence_precision",
+      "anchors": [
+        "B2C3-P034",
+        "B2C3-P035",
+        "B2C3-P036",
+        "B2C3-P037"
+      ],
+      "source_id": "S01",
+      "status": "editorial_inference_not_empirical_causality",
+      "revision_trigger": "若未实质深化或归属改变，修订关联"
+    },
+    {
+      "id": "E-N10-LB25",
+      "source": "D-N10-CLASSIFICATION",
+      "target": "LB-25",
+      "type": "deepens_sentence_precision",
+      "anchors": [
+        "B3C1-P015",
+        "B3C1-P016",
+        "B3C1-P017",
+        "B3C1-P018",
+        "B3C1-P019",
+        "B3C1-P020"
+      ],
+      "source_id": "S01",
+      "status": "editorial_inference_not_empirical_causality",
+      "revision_trigger": "若未深化或归属改变，修订关联"
+    },
+    {
+      "id": "E-N11-LB26",
+      "source": "D-N11-RESPONSIBILITY",
+      "target": "LB-26",
+      "relation": "deepens_sentence_precision",
+      "revision_trigger": "不重算观点；按新证据修订具体解释",
+      "type": "sentence_precision"
+    },
+    {
+      "id": "E-N12-LB27",
+      "source": "D-N12-JURY-EVIDENCE",
+      "target": "LB-27",
+      "type": "sentence_precision",
+      "revision_trigger": "不重算观点，按独立证据修订解释"
+    },
+    {
+      "id": "E-N13-LB19",
+      "source": "D-N13-WORD-MEANING",
+      "target": "LB-19",
+      "type": "sentence_precision",
+      "revision_trigger": "新增精度非新增观点，保留原文限制"
+    },
+    {
+      "id": "E-N14-LB20",
+      "source": "D-N14-REASONING",
+      "target": "LB-20",
+      "type": "sentence_precision",
+      "revision_trigger": "新增精度非新增观点，相关LB14同需保留"
+    },
+    {
+      "id": "E-N15-LB10",
+      "source": "D-N15-MORALITY",
+      "target": "LB-10",
+      "type": "sentence_precision",
+      "revision_trigger": "新增精度非新增观点，不用存在互助反驳作者未说的只恶论"
+    },
+    {
+      "id": "E-N16-LB15",
+      "source": "D-N16-RELIGIOUS",
+      "target": "LB-15",
+      "type": "sentence_precision",
+      "revision_trigger": "旧LB15已有概括，增加精度不新增观点"
+    },
+    {
+      "id": "E-N17-LB14",
+      "source": "D-N17-THEATRE",
+      "target": "LB-14",
+      "type": "sentence_precision",
+      "revision_trigger": "旧LB14已有概括，增加精度不新增观点"
+    },
+    {
+      "id": "E-N18-LB24",
+      "source": "D-N18-DECLINE",
+      "target": "LB-24",
+      "type": "sentence_precision",
+      "revision_trigger": "旧LB13/LB24已有概括，新增精度非新观点"
+    },
+    {
+      "id": "E-N19-LB29",
+      "source": "D-N19-PARLIAMENT",
+      "target": "LB-29",
+      "type": "sentence_precision_and_revision",
+      "revision_trigger": "新增精度并回修旧观点，观点总数仍30"
+    },
+    {
+      "id": "E-N20-LB29",
+      "source": "D-N20-TECHNICAL",
+      "target": "LB-29",
+      "type": "sentence_precision",
+      "revision_trigger": "归因与条件深化，未新增观点"
+    },
+    {
+      "id": "E-N21-LB29",
+      "source": "D-N21-FEEDBACK",
+      "target": "LB-29",
+      "type": "sentence_precision",
+      "revision_trigger": "机制与责任分层，不重复计观点"
+    },
+    {
+      "id": "E-N22-LB18",
+      "source": "D-N22-EDUCATION",
+      "target": "LB-18",
+      "type": "sentence_precision",
+      "revision_trigger": "补精度不新增观点，无必要不改旧判断"
+    },
+    {
+      "id": "E-N23-LB17",
+      "source": "D-N23-INSTITUTIONS",
+      "target": "LB-17",
+      "type": "sentence_precision",
+      "revision_trigger": "来源/作用/评价边界精读，不新增观点"
+    },
+    {
+      "id": "E-N24-LB13",
+      "source": "D-N24-REVOLUTION",
+      "target": "LB-13",
+      "type": "sentence_precision",
+      "revision_trigger": "短时行为/长时结果/制度实质分层"
+    },
+    {
+      "id": "E-N25-LB07",
+      "source": "D-N25-COLLECTIVE",
+      "target": "LB-07",
+      "type": "sentence_precision",
+      "revision_trigger": "整体描述/机制与类比分层"
+    },
+    {
+      "id": "E-N26-LB08",
+      "source": "D-N26-UNCONSCIOUS",
+      "target": "LB-08",
+      "type": "sentence_precision",
+      "revision_trigger": "原因/范围/比较与推论分层"
+    },
+    {
+      "id": "E-N27-LB16",
+      "source": "D-N27-FACTORS",
+      "target": "LB-16",
+      "type": "sentence_precision",
+      "revision_trigger": "原文或被引证据改变时重核背景/触发/排序条件"
+    },
+    {
+      "id": "E-N28-LB21",
+      "source": "D-N28-LEADERSHIP",
+      "target": "LB-21",
+      "type": "sentence_precision",
+      "revision_trigger": "若已排除威慑和资源中断的领袖缺席证据支持角色依赖，或自主协调反例限制普遍依赖，重核本句册是否需实质修订LB21，保旧判定记录。"
+    },
+    {
+      "id": "E-N29-LB28",
+      "source": "D-N29-ELECTION",
+      "target": "LB-28",
+      "type": "sentence_precision",
+      "revision_trigger": "若原文话语归属或独立监督材料改变承诺/从不监督链，评估LB28是否需实质修订；制度保留不自动验证心理命题。"
+    },
+    {
+      "id": "E-N30-LB30",
+      "source": "D-N30-FISCAL",
+      "target": "LB-30",
+      "type": "sentence_precision",
+      "revision_trigger": "若原文自由指标或实际反例改变法规到能力全无的桥，评估LB30是否实质修订；批评强前提不否定所有行政风险。"
+    },
+    {
+      "id": "E-N31-LB30",
+      "source": "D-N31-CYCLE",
+      "target": "LB-30",
+      "type": "sentence_precision",
+      "revision_trigger": "若阶段指标和不衰败反例能独立界定，重核周期证据强度；目前不将局部机制提升必然律。"
+    },
+    {
+      "id": "E-N31-LB04",
+      "source": "D-N31-CYCLE",
+      "target": "LB-04",
+      "type": "evidence_based_revision",
+      "revision_trigger": "书末共同体/暂时态已触发部分修订；余创造/破坏范围若有明确限定，继续收窄而非重复称新发现。"
+    },
+    {
+      "id": "E-N32-LB01",
+      "source": "D-N32-METHOD",
+      "target": "LB-01",
+      "type": "sentence_precision",
+      "revision_trigger": "以方法证据与明确对象范围约束结论；若独立预测或文本限定改变判断，保留旧证据再修订。"
+    },
+    {
+      "id": "E-N32-LB03",
+      "source": "D-N32-METHOD",
+      "target": "LB-03",
+      "type": "sentence_precision",
+      "revision_trigger": "以方法证据与明确对象范围约束结论；若独立预测或文本限定改变判断，保留旧证据再修订。"
+    },
+    {
+      "id": "E-N32-LB05",
+      "source": "D-N32-METHOD",
+      "target": "LB-05",
+      "type": "sentence_precision",
+      "revision_trigger": "以方法证据与明确对象范围约束结论；若独立预测或文本限定改变判断，保留旧证据再修订。"
+    }
+  ]
+}

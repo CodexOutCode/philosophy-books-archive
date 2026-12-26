@@ -1,0 +1,23 @@
+digraph G {graph [rankdir=TB,bgcolor="white"];node [shape=box,style="rounded,filled",fillcolor="#eaf4f4",fontname="Noto Sans CJK SC"];edge [fontname="Noto Sans CJK SC",fontsize=10];
+"N29-SCOPE" [label="单一任务/部分特征不等同质心理\nB3C4-P003"];
+"N29-SUCCESS" [label="成功手法不能直接倒证心理\nB3C4-P004"];
+"N29-PRESTIGE" [label="必要/优先不等充分\nB3C4-P005,B3C4-P006,B3C4-P007"];
+"N29-CLASS" [label="少选同类不独证零威望\nB3C4-P006"];
+"N29-MEANS" [label="工具性建议不等规范许可\nB3C4-P007"];
+"N29-EVIDENCE" [label="指控反复不等罪行真实\nB3C4-P007"];
+"N29-ZERO" [label="论据回应不等机会必为零\nB3C4-P007"];
+"N29-MEDIUM" [label="口头/书面不同不等免问责\nB3C4-P008"];
+"N29-TIME" [label="即时效果不独证未来无约束\nB3C4-P008"];
+"N29-OVERSIGHT" [label="从未关心不等无法制裁\nB3C4-P008,B3C4-P024"];
+"N29-SCOPE" -> "N29-SUCCESS" [label="N29-E01"];
+"N29-SUCCESS" -> "N29-PRESTIGE" [label="N29-E02"];
+"N29-PRESTIGE" -> "N29-CLASS" [label="N29-E03"];
+"N29-CLASS" -> "N29-MEANS" [label="N29-E04"];
+"N29-MEANS" -> "N29-EVIDENCE" [label="N29-E05"];
+"N29-EVIDENCE" -> "N29-ZERO" [label="N29-E06"];
+"N29-ZERO" -> "N29-MEDIUM" [label="N29-E07"];
+"N29-MEDIUM" -> "N29-TIME" [label="N29-E08"];
+"N29-TIME" -> "N29-OVERSIGHT" [label="N29-E09"];
+"N29-OVERSIGHT" -> "N29-SUCCESS" [label="N29-E10"];
+"N29-MEANS" -> "N29-OVERSIGHT" [label="N29-E11"];
+}

@@ -1,0 +1,23 @@
+digraph G { graph [rankdir=TB,bgcolor="white"];node [shape=box,style="rounded,filled",fillcolor="#eaf4f4",fontname="Noto Sans CJK SC"];edge [fontname="Noto Sans CJK SC",fontsize=10];
+"N19-LIMIT" [label="作者明示议会暗示有界限\nB3C5-P008"];
+"N19-LOCAL" [label="地方议题意见绝对固定的强词\nB3C5-P009"];
+"N19-VOTE" [label="投票不变与意见不变不同层\nB3C5-P009"];
+"N19-PRIOR" [label="先前选民影响不等无意识被动\nB3C5-P009"];
+"N19-PARTIES" [label="多领袖有时同等、影响相反\nB3C5-P010"];
+"N19-HESITATE" [label="相反影响不自动等必然犹豫\nB3C5-P010"];
+"N19-AGG" [label="机构多议题不等个人同题矛盾\nB3C5-P011"];
+"N19-COND" [label="未有既定意见是作用前提\nB3C5-P012"];
+"N19-NOTE25" [label="原注：少数改意见、无一改投票\nB3C5-P073"];
+"N19-BRIDGE" [label="修订LB29，不能用行为代信念\nB3C5-P073"];
+"N19-LIMIT" -> "N19-LOCAL" [label="N19-E01"];
+"N19-LOCAL" -> "N19-VOTE" [label="N19-E02"];
+"N19-VOTE" -> "N19-PRIOR" [label="N19-E03"];
+"N19-PRIOR" -> "N19-NOTE25" [label="N19-E04"];
+"N19-NOTE25" -> "N19-BRIDGE" [label="N19-E05"];
+"N19-BRIDGE" -> "N19-LOCAL" [label="N19-E06"];
+"N19-LIMIT" -> "N19-PARTIES" [label="N19-E07"];
+"N19-PARTIES" -> "N19-HESITATE" [label="N19-E08"];
+"N19-HESITATE" -> "N19-AGG" [label="N19-E09"];
+"N19-AGG" -> "N19-COND" [label="N19-E10"];
+"N19-COND" -> "N19-PRIOR" [label="N19-E11"];
+}

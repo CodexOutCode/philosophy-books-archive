@@ -1,0 +1,54 @@
+{
+  "source_identifiers": {
+    "G01": "https://archive.org/details/parisquisouffre00guilgoog",
+    "G02": "https://education.persee.fr/doc/revpe_2021-4111_1890_num_16_1_7389_t1_0456_0000_1"
+  },
+  "rights": "Historical public-domain French source excerpts/images; credited to digitization collections; no modern translation reproduced",
+  "image_members": {
+    "guillot-leaf16.jpg": "BookReader JP2 member0016; title1890",
+    "guillot-leaf341.jpg": "member0341; blank image returned, NOT p314 proof",
+    "guillot-leaf342.jpg": "member0342; printed315"
+  },
+  "files": [
+    {
+      "path": "NUMERIC-CHECKS.json",
+      "sha256": "a8c5402c65ef8e37d834d1282e8cc87585e8bae830f3b4ecb4f50ee54a81008a",
+      "bytes": 1298
+    },
+    {
+      "path": "SOURCE-CHAIN.md",
+      "sha256": "e1ac67913f49faff388d027988ef06a8d57b17ac5b437248ac76ea1f08292ace",
+      "bytes": 8067
+    },
+    {
+      "path": "SOURCE-NETWORK.json",
+      "sha256": "4c487e41a8fcd4818873f01078fa58f921c124c2443eca40fd7dc6b509ec9b6f",
+      "bytes": 1299
+    },
+    {
+      "path": "dupuy-p456.jpg",
+      "sha256": "8ca26e1ceee42842a8093b845b38788556b4dbed819a7a93e661f8b7a9c93ba4",
+      "bytes": 243462
+    },
+    {
+      "path": "dupuy-p457.jpg",
+      "sha256": "98eac2390e7505fa10923506999554b0a92e4c03f07e80081de0573cf267ba7d",
+      "bytes": 257267
+    },
+    {
+      "path": "guillot-leaf16.jpg",
+      "sha256": "f89a349b2bf78298e42949ea13e693c465b5ffd106892bab9f6b77e754e1a625",
+      "bytes": 107265
+    },
+    {
+      "path": "guillot-leaf341.jpg",
+      "sha256": "25808d77882097487c6e655e9718db18d83988ed8a54966941171aa8681f1d6f",
+      "bytes": 36243
+    },
+    {
+      "path": "guillot-leaf342.jpg",
+      "sha256": "49338d9eb4a1135befa29ea1fdf9bbc2486cffc1465693ef107e99ace8b5ddf4",
+      "bytes": 280043
+    }
+  ]
+}

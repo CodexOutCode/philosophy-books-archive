@@ -1,0 +1,276 @@
+{
+  "title": "N13 词义、图像与失效条件",
+  "not_causal_estimates": true,
+  "nodes": [
+    {
+      "id": "N13-MEANING",
+      "label": "真实意义未定义：两种解释选择",
+      "kind": "definition",
+      "anchors": [
+        "B2C2-P006"
+      ],
+      "source_id": "S01",
+      "status": "editorial_reading_not_modern_effect_verification",
+      "revision_trigger": "明确意义定义、量词与独立效果指标后可修订，不预设全错或万能有效"
+    },
+    {
+      "id": "N13-LINK",
+      "label": "图像关联≠必要充分机制",
+      "kind": "inference",
+      "anchors": [
+        "B2C2-P006"
+      ],
+      "source_id": "S01",
+      "status": "editorial_reading_not_modern_effect_verification",
+      "revision_trigger": "明确意义定义、量词与独立效果指标后可修订，不预设全错或万能有效"
+    },
+    {
+      "id": "N13-SOMETIMES",
+      "label": "有时最模糊，非普遍单调",
+      "kind": "quantifier",
+      "anchors": [
+        "B2C2-P006"
+      ],
+      "source_id": "S01",
+      "status": "editorial_reading_not_modern_effect_verification",
+      "revision_trigger": "明确意义定义、量词与独立效果指标后可修订，不预设全错或万能有效"
+    },
+    {
+      "id": "N13-MAGIC",
+      "label": "仿佛全能与真正有效不同",
+      "kind": "rhetoric",
+      "anchors": [
+        "B2C2-P006"
+      ],
+      "source_id": "S01",
+      "status": "editorial_reading_not_modern_effect_verification",
+      "revision_trigger": "明确意义定义、量词与独立效果指标后可修订，不预设全错或万能有效"
+    },
+    {
+      "id": "N13-DESIRE",
+      "label": "共享词形可承载多样愿望",
+      "kind": "distinction",
+      "anchors": [
+        "B2C2-P006"
+      ],
+      "source_id": "S01",
+      "status": "editorial_reading_not_modern_effect_verification",
+      "revision_trigger": "明确意义定义、量词与独立效果指标后可修订，不预设全错或万能有效"
+    },
+    {
+      "id": "N13-CERTAIN",
+      "label": "某些词抗衡理性的范围",
+      "kind": "scope",
+      "anchors": [
+        "B2C2-P007"
+      ],
+      "source_id": "S01",
+      "status": "editorial_reading_not_modern_effect_verification",
+      "revision_trigger": "明确意义定义、量词与独立效果指标后可修订，不预设全错或万能有效"
+    },
+    {
+      "id": "N13-DISPLAY",
+      "label": "敬意姿态≠内在批判消失",
+      "kind": "evidence_gap",
+      "anchors": [
+        "B2C2-P007"
+      ],
+      "source_id": "S01",
+      "status": "editorial_reading_not_modern_effect_verification",
+      "revision_trigger": "明确意义定义、量词与独立效果指标后可修订，不预设全错或万能有效"
+    },
+    {
+      "id": "N13-VAGUE",
+      "label": "模糊增强说仍需独立指标",
+      "kind": "mechanism_claim",
+      "anchors": [
+        "B2C2-P007"
+      ],
+      "source_id": "S01",
+      "status": "editorial_reading_not_modern_effect_verification",
+      "revision_trigger": "明确意义定义、量词与独立效果指标后可修订，不预设全错或万能有效"
+    },
+    {
+      "id": "N13-TIME",
+      "label": "同词异时/异受众的理解",
+      "kind": "context",
+      "anchors": [
+        "B2C2-P008"
+      ],
+      "source_id": "S01",
+      "status": "editorial_reading_not_modern_effect_verification",
+      "revision_trigger": "明确意义定义、量词与独立效果指标后可修订，不预设全错或万能有效"
+    },
+    {
+      "id": "N13-BUTTON",
+      "label": "暂时触发比喻省略条件",
+      "kind": "analogy",
+      "anchors": [
+        "B2C2-P008"
+      ],
+      "source_id": "S01",
+      "status": "editorial_reading_not_modern_effect_verification",
+      "revision_trigger": "明确意义定义、量词与独立效果指标后可修订，不预设全错或万能有效"
+    },
+    {
+      "id": "N13-FAILURE",
+      "label": "并非全有唤图力；曾有效而后耗损",
+      "kind": "counterlimit",
+      "anchors": [
+        "B2C2-P009"
+      ],
+      "source_id": "S01",
+      "status": "editorial_reading_not_modern_effect_verification",
+      "revision_trigger": "明确意义定义、量词与独立效果指标后可修订，不预设全错或万能有效"
+    },
+    {
+      "id": "N13-USER",
+      "label": "听者效果转为使用者思考评价",
+      "kind": "subject_shift",
+      "anchors": [
+        "B2C2-P009"
+      ],
+      "source_id": "S01",
+      "status": "editorial_reading_not_modern_effect_verification",
+      "revision_trigger": "明确意义定义、量词与独立效果指标后可修订，不预设全错或万能有效"
+    }
+  ],
+  "edges": [
+    {
+      "id": "N13-E01",
+      "source": "N13-MEANING",
+      "target": "N13-LINK",
+      "relation": "概念边界决定独立说法",
+      "anchors": [
+        "B2C2-P006"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "根据原句和概念/结果区分修订，编辑箭头非实证因果"
+    },
+    {
+      "id": "N13-E02",
+      "source": "N13-LINK",
+      "target": "N13-SOMETIMES",
+      "relation": "关联到比较须保量词",
+      "anchors": [
+        "B2C2-P006"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "根据原句和概念/结果区分修订，编辑箭头非实证因果"
+    },
+    {
+      "id": "N13-E03",
+      "source": "N13-SOMETIMES",
+      "target": "N13-MAGIC",
+      "relation": "作用与仿佛解决问题分层",
+      "anchors": [
+        "B2C2-P006"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "根据原句和概念/结果区分修订，编辑箭头非实证因果"
+    },
+    {
+      "id": "N13-E04",
+      "source": "N13-MAGIC",
+      "target": "N13-DESIRE",
+      "relation": "修辞转向愿望聚合",
+      "anchors": [
+        "B2C2-P006"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "根据原句和概念/结果区分修订，编辑箭头非实证因果"
+    },
+    {
+      "id": "N13-E05",
+      "source": "N13-DESIRE",
+      "target": "N13-CERTAIN",
+      "relation": "多种理解不等所有理性失效",
+      "anchors": [
+        "B2C2-P006",
+        "B2C2-P007"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "根据原句和概念/结果区分修订，编辑箭头非实证因果"
+    },
+    {
+      "id": "N13-E06",
+      "source": "N13-CERTAIN",
+      "target": "N13-DISPLAY",
+      "relation": "可见姿态不足证内在能力",
+      "anchors": [
+        "B2C2-P007"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "根据原句和概念/结果区分修订，编辑箭头非实证因果"
+    },
+    {
+      "id": "N13-E07",
+      "source": "N13-DISPLAY",
+      "target": "N13-VAGUE",
+      "relation": "神秘效果需独立识别",
+      "anchors": [
+        "B2C2-P007"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "根据原句和概念/结果区分修订，编辑箭头非实证因果"
+    },
+    {
+      "id": "N13-E08",
+      "source": "N13-VAGUE",
+      "target": "N13-TIME",
+      "relation": "效果受时间/受众解释约束",
+      "anchors": [
+        "B2C2-P007",
+        "B2C2-P008"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "根据原句和概念/结果区分修订，编辑箭头非实证因果"
+    },
+    {
+      "id": "N13-E09",
+      "source": "N13-TIME",
+      "target": "N13-MEANING",
+      "relation": "变义不等与所有意义无关",
+      "anchors": [
+        "B2C2-P008",
+        "B2C2-P006"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "根据原句和概念/结果区分修订，编辑箭头非实证因果"
+    },
+    {
+      "id": "N13-E10",
+      "source": "N13-TIME",
+      "target": "N13-BUTTON",
+      "relation": "暂时联系用按钮比喻",
+      "anchors": [
+        "B2C2-P008"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "根据原句和概念/结果区分修订，编辑箭头非实证因果"
+    },
+    {
+      "id": "N13-E11",
+      "source": "N13-BUTTON",
+      "target": "N13-FAILURE",
+      "relation": "紧邻明示无效/耗损",
+      "anchors": [
+        "B2C2-P008",
+        "B2C2-P009"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "根据原句和概念/结果区分修订，编辑箭头非实证因果"
+    },
+    {
+      "id": "N13-E12",
+      "source": "N13-FAILURE",
+      "target": "N13-USER",
+      "relation": "失唤起不自动证明使用者无思考",
+      "anchors": [
+        "B2C2-P009"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "根据原句和概念/结果区分修订，编辑箭头非实证因果"
+    }
+  ]
+}

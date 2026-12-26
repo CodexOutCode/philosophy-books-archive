@@ -1,0 +1,172 @@
+{
+  "stage": "N31",
+  "baseline_main": "da0fb32ae27be8dd4978d07835d9a9ce78ea2523",
+  "reason": "P065/P067使共同体/暂时群体态成为明确文本证据，部分收窄LB04，非将其解释为彻底自洽",
+  "changed_claim_ids": [
+    "LB-04"
+  ],
+  "unchanged_claims_expected": 29,
+  "baseline_blobs": {
+    "books/le-bon-1895/02-annotations/01-foundations.md": "d7dd3411b19b1605db04c2fb26d076ffb3fcea73",
+    "books/le-bon-1895/02-annotations/annotations.json": "b4ed716df513054d629d26f408fd8f478b72ea9b",
+    "books/le-bon-1895/04-visuals/argument-network-complete.json": "1bc07684e59168c7c9bfc7ed39bb33be9945c4c3",
+    "books/le-bon-1895/04-visuals/claim-workbench.canvas": "dc5a41e4b1ffb47df7fc30b8dd0e7ee13531781f"
+  },
+  "claims": [
+    {
+      "id": "LB-04",
+      "before": {
+        "id": "LB-04",
+        "title": "群体只会破坏，与群体创造语言是否矛盾",
+        "anchors": [
+          "INTRO-P014",
+          "INTRO-P017",
+          "PREF-P010"
+        ],
+        "quote_fr": "Les foules n'ont de puissance que pour détruire.",
+        "translation_zh": "群体只有破坏的力量。（自译）",
+        "argument_reconstruction": "导论用文明由少数精英创造、群体使衰败文明瓦解支持破坏命题；序言却把语言及思想生长的土壤归于群体。",
+        "critical_annotation": "可见文本张力，但不能直接把两句剪贴成形式矛盾。最强善意解释是破坏指政治支配或行动群体，创造指长期文化积累；然而原文未在此明确标定量词和层次。导论又主动承认英雄和有德群体，故“他只看犯罪群体”是误读。",
+        "conditions_and_alternative": "若区分时间尺度、组织形态和创造的判准，可保留精英与集体相互依赖问题；若坚持同一对象的“只会破坏”，序言构成作者自己的限制证据。",
+        "verdict": "未经区分的全称命题与书内材料紧张；可通过缩窄范围修复而非自动成立。",
+        "confidence": "高：张力可定位；中：作者隐含对象是否不同。",
+        "related_claims": [
+          3,
+          10
+        ],
+        "primary_context": [
+          {
+            "id": "INTRO-P014",
+            "text": "Jusqu'ici ces grandes destructions de civilisations trop vieilles ont constitué le rôle le plus clair des foules. Ce n'est pas, en effet, d'aujourd'hui seulement que ce rôle apparaît dans le monde. L'histoire nous dit qu'au moment où les forces morales sur lesquelles reposait une civilisation ont perdu leur empire, la dissolution finale est effectuée par ces foules inconscientes et brutales assez justement qualifiées de barbares. Les civilisations n'ont été créées et guidées jusqu'ici que par une petite aristocratie intellectuelle, jamais par les foules. Les foules n'ont de puissance que pour détruire. Leur domination représente toujours une phase de barbarie. Une civilisation implique des règles fixes, une discipline, le passage de l'instinctif au rationnel, la prévoyance de l'avenir, un degré élevé de culture, conditions que les foules, abandonnées à elles-mêmes, se sont toujours montrées absolument incapables de réaliser. Par leur puissance uniquement destructive, elles agissent comme ces microbes qui activent la dissolution des corps débilités ou des cadavres. Quand l'édifice d'une civilisation est vermoulu, ce sont toujours les foules qui en amènent l'écroulement. C'est alors qu'apparaît leur principal rôle, et que, pour un instant, la philosophie du nombre semble la seule philosophie de l'histoire.",
+            "sha256": "c19471196d942a5a2d014475ae196637a78e1352f3250efb5ed774a6713dad66"
+          },
+          {
+            "id": "INTRO-P017",
+            "text": "Ces foules, dont on commence à tant parler, nous les connaissons bien peu. Les psychologues professionnels, ayant vécu loin d'elles, les ont toujours ignorées, et quand ils s'en sont occupés, dans ces derniers temps, ce n'a été qu'au point de vue des crimes qu'elles peuvent commettre. Sans doute il existe des foules criminelles, mais il existe aussi des foules vertueuses, des foules héroïques, et encore bien d'autres. Les crimes des foules ne constituent qu'un cas particulier de leur psychologie, et on ne connaît pas plus la constitution mentale des foules en étudiant seulement leurs crimes, qu'on ne connaîtrait celle d'un individu en décrivant seulement ses vices.",
+            "sha256": "31aae61155d693a2b6b52049662ab5839e4015e7e37e4059695c19f1fbfab7b2"
+          },
+          {
+            "id": "PREF-P010",
+            "text": "D'autres motifs encore contribuent à lui dicter cette réserve. La complexité des faits sociaux est telle qu'il est impossible de les embrasser dans leur ensemble, et de prévoir les effets de leur influence réciproque. Il semble aussi que derrière les faits visibles se cachent parfois des milliers de causes invisibles. Les phénomènes sociaux visibles paraissent être la résultante d'un immense travail inconscient, inaccessible le plus souvent à notre analyse. On peut comparer les phénomènes perceptibles aux vagues qui viennent traduire à la surface de l'océan les bouleversements souterrains dont il est le siège, et que nous ne connaissons pas. Observées dans la plupart de leurs actes, les foules font preuve le plus souvent d'une mentalité singulièrement inférieure; mais il est d'autres actes aussi où elles paraissent guidées par ces forces mystérieuses que les anciens appelaient destin, nature, providence, que nous appelons voix des morts, et dont nous ne saurions méconnaître la puissance, bien que nous ignorions leur [p. VI] essence. Il semblerait parfois que dans le sein des nations se trouvent des forces latentes qui les guident. Qu'y a-t-il, par exemple, de plus compliqué, de plus logique, de plus merveilleux qu'une langue? Et d'où sort cependant cette chose si bien organisée et si subtile, sinon de l'âme inconsciente des foules? Les académies les plus savantes, les grammairiens les plus estimés ne font qu'enregistrer péniblement les lois qui régissent ces langues, et seraient totalement incapables de les créer. Même pour les idées de génie des grands hommes, sommes-nous bien certains qu'elles soient exclusivement leur œuvre? Sans doute elles sont toujours créées par des esprits solitaires; mais les milliers de grains de poussière qui forment l'alluvion où ces idées ont germé, n'est-ce pas l'âme des foules qui les a formés?",
+            "sha256": "8e842979fd922d1201549a490b604ef76c92321536f56ed7e6a88d04180c7233"
+          }
+        ],
+        "source": "S01",
+        "review_status": "独立内容复核通过；已随PR #1/#2合并并核main",
+        "empirical_scope": "本条首先完成文本与论证审查；现代证据另列，未核材料不冒作实证裁决。",
+        "revision_trigger": "若作者在相关段明确区分文化共同体与行动群体、并分别限定创造和破坏的量词，应降低矛盾评价，改为范围澄清；若同一对象同一尺度仍两断言并立，则张力更强。",
+        "modern_sources": []
+      },
+      "after": {
+        "id": "LB-04",
+        "title": "群体只会破坏，与群体创造语言是否矛盾",
+        "anchors": [
+          "INTRO-P014",
+          "INTRO-P017",
+          "PREF-P010",
+          "B3C5-P065",
+          "B3C5-P067"
+        ],
+        "quote_fr": "Les foules n'ont de puissance que pour détruire.",
+        "translation_zh": "群体只有破坏的力量。（自译）",
+        "argument_reconstruction": "导论将衰败文明的最后瓦解归于群体，并说文明由少数精英创造；序言又把语言和思想生长的土壤归于群体。书末P065明确群体成为民族，P067明确同一共同体仍会在某些时刻成为群体，提供长期共同体与暂时群体态的书内区分。",
+        "critical_annotation": "可见文本张力，但不能把两句剪贴成形式矛盾。书末共同体/暂时群体态的区分已有明确文字，不再只是读者的善意补充。它支持按对象和时间尺度细分，却没有明确规定只有政治支配群体才会破坏，也没有把序言语言创造专门归给peuple而排除foule。因此它部分收窄原疑点，尚不能自动消除导论破坏全称与长期文化创造的范围张力。导论承认英雄和有德群体，不能说作者只看犯罪群体。",
+        "conditions_and_alternative": "先用P065/P067的明确区分辨别共同体、暂时群体态与组织条件，再分别核创造/破坏的量词及尺度；不能只靠改称民族就假定因果机制已证。若相关段确把不同作用限定到不同对象，可进一步收窄张力；若同对象同尺度仍排他并立，则需解释。",
+        "verdict": "书末已有明确对象与时间分层线索，原疑点应部分收窄；导论破坏与序言文化创造的适用范围仍未完全澄清。",
+        "confidence": "高：书末共同体与暂时群体态有明确区分；仍未定：该区分能否完整覆盖导论破坏及序言语言创造的范围。",
+        "related_claims": [
+          3,
+          10,
+          16,
+          30
+        ],
+        "primary_context": [
+          {
+            "id": "INTRO-P014",
+            "text": "Jusqu'ici ces grandes destructions de civilisations trop vieilles ont constitué le rôle le plus clair des foules. Ce n'est pas, en effet, d'aujourd'hui seulement que ce rôle apparaît dans le monde. L'histoire nous dit qu'au moment où les forces morales sur lesquelles reposait une civilisation ont perdu leur empire, la dissolution finale est effectuée par ces foules inconscientes et brutales assez justement qualifiées de barbares. Les civilisations n'ont été créées et guidées jusqu'ici que par une petite aristocratie intellectuelle, jamais par les foules. Les foules n'ont de puissance que pour détruire. Leur domination représente toujours une phase de barbarie. Une civilisation implique des règles fixes, une discipline, le passage de l'instinctif au rationnel, la prévoyance de l'avenir, un degré élevé de culture, conditions que les foules, abandonnées à elles-mêmes, se sont toujours montrées absolument incapables de réaliser. Par leur puissance uniquement destructive, elles agissent comme ces microbes qui activent la dissolution des corps débilités ou des cadavres. Quand l'édifice d'une civilisation est vermoulu, ce sont toujours les foules qui en amènent l'écroulement. C'est alors qu'apparaît leur principal rôle, et que, pour un instant, la philosophie du nombre semble la seule philosophie de l'histoire.",
+            "sha256": "c19471196d942a5a2d014475ae196637a78e1352f3250efb5ed774a6713dad66"
+          },
+          {
+            "id": "INTRO-P017",
+            "text": "Ces foules, dont on commence à tant parler, nous les connaissons bien peu. Les psychologues professionnels, ayant vécu loin d'elles, les ont toujours ignorées, et quand ils s'en sont occupés, dans ces derniers temps, ce n'a été qu'au point de vue des crimes qu'elles peuvent commettre. Sans doute il existe des foules criminelles, mais il existe aussi des foules vertueuses, des foules héroïques, et encore bien d'autres. Les crimes des foules ne constituent qu'un cas particulier de leur psychologie, et on ne connaît pas plus la constitution mentale des foules en étudiant seulement leurs crimes, qu'on ne connaîtrait celle d'un individu en décrivant seulement ses vices.",
+            "sha256": "31aae61155d693a2b6b52049662ab5839e4015e7e37e4059695c19f1fbfab7b2"
+          },
+          {
+            "id": "PREF-P010",
+            "text": "D'autres motifs encore contribuent à lui dicter cette réserve. La complexité des faits sociaux est telle qu'il est impossible de les embrasser dans leur ensemble, et de prévoir les effets de leur influence réciproque. Il semble aussi que derrière les faits visibles se cachent parfois des milliers de causes invisibles. Les phénomènes sociaux visibles paraissent être la résultante d'un immense travail inconscient, inaccessible le plus souvent à notre analyse. On peut comparer les phénomènes perceptibles aux vagues qui viennent traduire à la surface de l'océan les bouleversements souterrains dont il est le siège, et que nous ne connaissons pas. Observées dans la plupart de leurs actes, les foules font preuve le plus souvent d'une mentalité singulièrement inférieure; mais il est d'autres actes aussi où elles paraissent guidées par ces forces mystérieuses que les anciens appelaient destin, nature, providence, que nous appelons voix des morts, et dont nous ne saurions méconnaître la puissance, bien que nous ignorions leur [p. VI] essence. Il semblerait parfois que dans le sein des nations se trouvent des forces latentes qui les guident. Qu'y a-t-il, par exemple, de plus compliqué, de plus logique, de plus merveilleux qu'une langue? Et d'où sort cependant cette chose si bien organisée et si subtile, sinon de l'âme inconsciente des foules? Les académies les plus savantes, les grammairiens les plus estimés ne font qu'enregistrer péniblement les lois qui régissent ces langues, et seraient totalement incapables de les créer. Même pour les idées de génie des grands hommes, sommes-nous bien certains qu'elles soient exclusivement leur œuvre? Sans doute elles sont toujours créées par des esprits solitaires; mais les milliers de grains de poussière qui forment l'alluvion où ces idées ont germé, n'est-ce pas l'âme des foules qui les a formés?",
+            "sha256": "8e842979fd922d1201549a490b604ef76c92321536f56ed7e6a88d04180c7233"
+          },
+          {
+            "id": "B3C5-P065",
+            "text": "Puis le temps accomplit son œuvre. L'identité des milieux, la répétition des croisements, les nécessités d'une vie commune, agissent lentement. L'agglomération d'unités dissemblables commence à se fusionner et à former une race, c'est-à-dire un agrégat possédant des caractères et des sentiments communs, que l'hérédité va fixer de plus en plus. La foule est devenue un peuple, et ce peuple va pouvoir sortir de la barbarie.",
+            "sha256": "3c7bb7342e35b6b7469d2fcd0efea27261608c44c20bdbfcd1fde7f88a6c1293"
+          },
+          {
+            "id": "B3C5-P067",
+            "text": "C'est alors que peut naître une civilisation nouvelle avec ses institutions, ses croyances et ses arts. Entraînée par son rêve, la race acquerra successivement tout ce qui donne l'éclat, la force et la grandeur. Elle sera foule encore sans doute à certaines heures, mais alors, derrière les caractères mobiles et changeants des foules, se trouvera ce substratum solide, l'âme de la race, qui limite étroitement l'étendue des oscillations d'un peuple et règle le hasard.",
+            "sha256": "7352699bdada9b8d1f548430121bad045d7c29599969ed0a0624b92f3582cfc3"
+          }
+        ],
+        "source": "S01",
+        "review_status": "原条已随PR #1/#2合并；N31实质修订及验收见N31冻结审计/对应PR，不以旧验收代替新审。",
+        "empirical_scope": "本条首先完成文本与论证审查；现代证据另列，未核材料不冒作实证裁决。",
+        "revision_trigger": "若原文进一步明确哪类群体、何种时间尺度可创造或只能破坏，应继续缩小范围疑点；若同对象同尺度的排他断言仍与创造材料并立，则保留张力。现有书末分层已作为部分修订证据，不能重复当未来未出现条件。",
+        "modern_sources": []
+      }
+    }
+  ],
+  "markdown_section": {
+    "path": "02-annotations/01-foundations.md",
+    "before": "## LB-04 群体只会破坏，与群体创造语言是否矛盾\n\n原典：S01；INTRO-P014, INTRO-P017, PREF-P010\n\n> Les foules n'ont de puissance que pour détruire.\n\n自译：群体只有破坏的力量。（自译）\n\n**论证重构**：导论用文明由少数精英创造、群体使衰败文明瓦解支持破坏命题；序言却把语言及思想生长的土壤归于群体。\n\n**批注**：可见文本张力，但不能直接把两句剪贴成形式矛盾。最强善意解释是破坏指政治支配或行动群体，创造指长期文化积累；然而原文未在此明确标定量词和层次。导论又主动承认英雄和有德群体，故“他只看犯罪群体”是误读。\n\n**条件与更强替代解释**：若区分时间尺度、组织形态和创造的判准，可保留精英与集体相互依赖问题；若坚持同一对象的“只会破坏”，序言构成作者自己的限制证据。\n\n**暂定结论**：未经区分的全称命题与书内材料紧张；可通过缩窄范围修复而非自动成立。\n\n**信度**：高：张力可定位；中：作者隐含对象是否不同。\n\n**什么证据会改变判断**：若作者在相关段明确区分文化共同体与行动群体、并分别限定创造和破坏的量词，应降低矛盾评价，改为范围澄清；若同一对象同一尺度仍两断言并立，则张力更强。\n\n**相关条目**：LB-03, LB-10\n\n",
+    "after": "## LB-04 群体只会破坏，与群体创造语言是否矛盾\n\n原典：S01；INTRO-P014, INTRO-P017, PREF-P010, B3C5-P065, B3C5-P067\n\n> Les foules n'ont de puissance que pour détruire.\n\n自译：群体只有破坏的力量。（自译）\n\n**论证重构**：导论将衰败文明的最后瓦解归于群体，并说文明由少数精英创造；序言又把语言和思想生长的土壤归于群体。书末P065明确群体成为民族，P067明确同一共同体仍会在某些时刻成为群体，提供长期共同体与暂时群体态的书内区分。\n\n**批注**：可见文本张力，但不能把两句剪贴成形式矛盾。书末共同体/暂时群体态的区分已有明确文字，不再只是读者的善意补充。它支持按对象和时间尺度细分，却没有明确规定只有政治支配群体才会破坏，也没有把序言语言创造专门归给peuple而排除foule。因此它部分收窄原疑点，尚不能自动消除导论破坏全称与长期文化创造的范围张力。导论承认英雄和有德群体，不能说作者只看犯罪群体。\n\n**条件与更强替代解释**：先用P065/P067的明确区分辨别共同体、暂时群体态与组织条件，再分别核创造/破坏的量词及尺度；不能只靠改称民族就假定因果机制已证。若相关段确把不同作用限定到不同对象，可进一步收窄张力；若同对象同尺度仍排他并立，则需解释。\n\n**暂定结论**：书末已有明确对象与时间分层线索，原疑点应部分收窄；导论破坏与序言文化创造的适用范围仍未完全澄清。\n\n**信度**：高：书末共同体与暂时群体态有明确区分；仍未定：该区分能否完整覆盖导论破坏及序言语言创造的范围。\n\n**什么证据会改变判断**：若原文进一步明确哪类群体、何种时间尺度可创造或只能破坏，应继续缩小范围疑点；若同对象同尺度的排他断言仍与创造材料并立，则保留张力。现有书末分层已作为部分修订证据，不能重复当未来未出现条件。\n\n**相关条目**：LB-03, LB-10, LB-16, LB-30\n\n"
+  },
+  "main_graph_node": {
+    "before": {
+      "id": "LB-04",
+      "kind": "annotation",
+      "label": "群体只会破坏，与群体创造语言是否矛盾",
+      "anchors": [
+        "INTRO-P014",
+        "INTRO-P017",
+        "PREF-P010"
+      ],
+      "verdict": "未经区分的全称命题与书内材料紧张；可通过缩窄范围修复而非自动成立。",
+      "path": "../02-annotations/annotations.json"
+    },
+    "after": {
+      "id": "LB-04",
+      "kind": "annotation",
+      "label": "群体只会破坏，与群体创造语言是否矛盾",
+      "anchors": [
+        "INTRO-P014",
+        "INTRO-P017",
+        "PREF-P010",
+        "B3C5-P065",
+        "B3C5-P067"
+      ],
+      "verdict": "书末已有明确对象与时间分层线索，原疑点应部分收窄；导论破坏与序言文化创造的适用范围仍未完全澄清。",
+      "path": "../02-annotations/annotations.json"
+    }
+  },
+  "main_canvas_node": {
+    "before": {
+      "id": "LB-04",
+      "type": "text",
+      "x": 0,
+      "y": 900,
+      "width": 560,
+      "height": 250,
+      "text": "LB-04 群体只会破坏，与群体创造语言是否矛盾\n\n未经区分的全称命题与书内材料紧张；可通过缩窄范围修复而非自动成立。\n\n原典：INTRO-P014, INTRO-P017, PREF-P010\n\n详情：books/le-bon-1895/02-annotations/annotations.json"
+    },
+    "after": {
+      "id": "LB-04",
+      "type": "text",
+      "x": 0,
+      "y": 900,
+      "width": 560,
+      "height": 250,
+      "text": "LB-04 群体只会破坏，与群体创造语言是否矛盾\n\n书末已有明确对象与时间分层线索，原疑点应部分收窄；导论破坏与序言文化创造的适用范围仍未完全澄清。\n\n原典：INTRO-P014, INTRO-P017, PREF-P010, B3C5-P065, B3C5-P067\n\n详情：books/le-bon-1895/02-annotations/annotations.json"
+    }
+  },
+  "limits": "首轮PDF和历史审计不改；须逆应用本记录再剥N31新增才能还原基线，不能冒称主图仅追加。"
+}

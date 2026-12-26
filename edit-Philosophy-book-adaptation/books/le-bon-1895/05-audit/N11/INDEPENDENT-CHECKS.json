@@ -1,0 +1,1033 @@
+{
+  "scope": "Independent local source, sentence, aggregation, graph, PDF text and frozen-file audit; no remote verification or external peer-review claim",
+  "checked_at_utc": "2026-10-24T08:22:43.175089+00:00",
+  "source": {
+    "encoding": "ISO-8859-1",
+    "html_sha256": "46a176c2bb9bd69e058bc793fa83041d0a88dbd510854d78b5816ff07a7a4442",
+    "parsed_paragraphs": 533
+  },
+  "new_sentence_count": 15,
+  "sentence_checks": [
+    {
+      "id": "B3C2-P003-S01-e6b425928fe6",
+      "exact_html_span": true,
+      "sha_matches": true,
+      "id_suffix_matches": true,
+      "span": {
+        "start_inclusive": 0,
+        "end_exclusive": 198
+      }
+    },
+    {
+      "id": "B3C2-P003-S02-132435d23b01",
+      "exact_html_span": true,
+      "sha_matches": true,
+      "id_suffix_matches": true,
+      "span": {
+        "start_inclusive": 199,
+        "end_exclusive": 311
+      }
+    },
+    {
+      "id": "B3C2-P003-S03-a3382b7741d4",
+      "exact_html_span": true,
+      "sha_matches": true,
+      "id_suffix_matches": true,
+      "span": {
+        "start_inclusive": 312,
+        "end_exclusive": 553
+      }
+    },
+    {
+      "id": "B3C2-P004-S01-25eed18fa0cb",
+      "exact_html_span": true,
+      "sha_matches": true,
+      "id_suffix_matches": true,
+      "span": {
+        "start_inclusive": 0,
+        "end_exclusive": 220
+      }
+    },
+    {
+      "id": "B3C2-P005-S01-da15007f5125",
+      "exact_html_span": true,
+      "sha_matches": true,
+      "id_suffix_matches": true,
+      "span": {
+        "start_inclusive": 0,
+        "end_exclusive": 75
+      }
+    },
+    {
+      "id": "B3C2-P006-S01-c83ad8cbe9fd",
+      "exact_html_span": true,
+      "sha_matches": true,
+      "id_suffix_matches": true,
+      "span": {
+        "start_inclusive": 0,
+        "end_exclusive": 99
+      }
+    },
+    {
+      "id": "B3C2-P006-S02-3ccaa049876b",
+      "exact_html_span": true,
+      "sha_matches": true,
+      "id_suffix_matches": true,
+      "span": {
+        "start_inclusive": 100,
+        "end_exclusive": 218
+      }
+    },
+    {
+      "id": "B3C2-P006-S03-24376a6c4d55",
+      "exact_html_span": true,
+      "sha_matches": true,
+      "id_suffix_matches": true,
+      "span": {
+        "start_inclusive": 219,
+        "end_exclusive": 309
+      }
+    },
+    {
+      "id": "B3C2-P006-S04-1a0d55e5ca28",
+      "exact_html_span": true,
+      "sha_matches": true,
+      "id_suffix_matches": true,
+      "span": {
+        "start_inclusive": 310,
+        "end_exclusive": 386
+      }
+    },
+    {
+      "id": "B3C2-P006-S05-50bfa51c446d",
+      "exact_html_span": true,
+      "sha_matches": true,
+      "id_suffix_matches": true,
+      "span": {
+        "start_inclusive": 387,
+        "end_exclusive": 530
+      }
+    },
+    {
+      "id": "B3C2-P007-S01-32bcd88a33ee",
+      "exact_html_span": true,
+      "sha_matches": true,
+      "id_suffix_matches": true,
+      "span": {
+        "start_inclusive": 0,
+        "end_exclusive": 230
+      }
+    },
+    {
+      "id": "B3C2-P007-S02-bf36e9c5dc25",
+      "exact_html_span": true,
+      "sha_matches": true,
+      "id_suffix_matches": true,
+      "span": {
+        "start_inclusive": 231,
+        "end_exclusive": 486
+      }
+    },
+    {
+      "id": "B3C2-P008-S01-50cd589221e0",
+      "exact_html_span": true,
+      "sha_matches": true,
+      "id_suffix_matches": true,
+      "span": {
+        "start_inclusive": 0,
+        "end_exclusive": 54
+      }
+    },
+    {
+      "id": "B3C2-P008-S02-628a70a27abe",
+      "exact_html_span": true,
+      "sha_matches": true,
+      "id_suffix_matches": true,
+      "span": {
+        "start_inclusive": 55,
+        "end_exclusive": 295
+      }
+    },
+    {
+      "id": "B3C2-P008-S03-47adbc797da7",
+      "exact_html_span": true,
+      "sha_matches": true,
+      "id_suffix_matches": true,
+      "span": {
+        "start_inclusive": 296,
+        "end_exclusive": 385
+      }
+    }
+  ],
+  "paragraph_checks": [
+    {
+      "id": "B3C2-P003",
+      "count": 3,
+      "reconstructs_html_paragraph": true
+    },
+    {
+      "id": "B3C2-P004",
+      "count": 1,
+      "reconstructs_html_paragraph": true
+    },
+    {
+      "id": "B3C2-P005",
+      "count": 1,
+      "reconstructs_html_paragraph": true
+    },
+    {
+      "id": "B3C2-P006",
+      "count": 5,
+      "reconstructs_html_paragraph": true
+    },
+    {
+      "id": "B3C2-P007",
+      "count": 2,
+      "reconstructs_html_paragraph": true
+    },
+    {
+      "id": "B3C2-P008",
+      "count": 3,
+      "reconstructs_html_paragraph": true
+    }
+  ],
+  "context_checks": [
+    {
+      "id": "B3C2-P002",
+      "html_text_matches": true,
+      "sha_matches_index": true
+    },
+    {
+      "id": "B3C2-P003",
+      "html_text_matches": true,
+      "sha_matches_index": true
+    },
+    {
+      "id": "B3C2-P004",
+      "html_text_matches": true,
+      "sha_matches_index": true
+    },
+    {
+      "id": "B3C2-P005",
+      "html_text_matches": true,
+      "sha_matches_index": true
+    },
+    {
+      "id": "B3C2-P006",
+      "html_text_matches": true,
+      "sha_matches_index": true
+    },
+    {
+      "id": "B3C2-P007",
+      "html_text_matches": true,
+      "sha_matches_index": true
+    },
+    {
+      "id": "B3C2-P008",
+      "html_text_matches": true,
+      "sha_matches_index": true
+    },
+    {
+      "id": "B3C2-P009",
+      "html_text_matches": true,
+      "sha_matches_index": true
+    },
+    {
+      "id": "B3C2-P010",
+      "html_text_matches": true,
+      "sha_matches_index": true
+    },
+    {
+      "id": "B3C2-P011",
+      "html_text_matches": true,
+      "sha_matches_index": true
+    },
+    {
+      "id": "B3C2-P012",
+      "html_text_matches": true,
+      "sha_matches_index": true
+    },
+    {
+      "id": "B3C2-P013",
+      "html_text_matches": true,
+      "sha_matches_index": true
+    },
+    {
+      "id": "B3C2-P015",
+      "html_text_matches": true,
+      "sha_matches_index": true
+    },
+    {
+      "id": "B3C2-P017",
+      "html_text_matches": true,
+      "sha_matches_index": true
+    }
+  ],
+  "aggregate": {
+    "sets": [
+      {
+        "stage": "R03",
+        "actual_count": 11,
+        "recorded_count": 11,
+        "dossier_count": 3,
+        "file_sha_matches": true
+      },
+      {
+        "stage": "N04",
+        "actual_count": 22,
+        "recorded_count": 22,
+        "dossier_count": 2,
+        "file_sha_matches": true
+      },
+      {
+        "stage": "N06",
+        "actual_count": 14,
+        "recorded_count": 14,
+        "dossier_count": 1,
+        "file_sha_matches": true
+      },
+      {
+        "stage": "N07",
+        "actual_count": 20,
+        "recorded_count": 20,
+        "dossier_count": 1,
+        "file_sha_matches": true
+      },
+      {
+        "stage": "N08",
+        "actual_count": 18,
+        "recorded_count": 18,
+        "dossier_count": 1,
+        "file_sha_matches": true
+      },
+      {
+        "stage": "N09",
+        "actual_count": 15,
+        "recorded_count": 15,
+        "dossier_count": 1,
+        "file_sha_matches": true
+      },
+      {
+        "stage": "N10",
+        "actual_count": 13,
+        "recorded_count": 13,
+        "dossier_count": 1,
+        "file_sha_matches": true
+      },
+      {
+        "stage": "N11",
+        "actual_count": 15,
+        "recorded_count": 15,
+        "dossier_count": 1,
+        "file_sha_matches": true
+      }
+    ],
+    "old_count": 113,
+    "new_count": 15,
+    "total": 128,
+    "dossiers": 11,
+    "overlapping_sentence_hashes": [],
+    "overlapping_sentence_ids": [],
+    "full_book_coverage": false
+  },
+  "pdf_checks": [
+    {
+      "page": 1,
+      "nonempty": true,
+      "render_png_exists": true
+    },
+    {
+      "page": 2,
+      "nonempty": true,
+      "render_png_exists": true,
+      "sentence_id": "B3C2-P003-S01-e6b425928fe6",
+      "id_present": true,
+      "exact_french_ignoring_wrap": true,
+      "annotation_fields_present": {
+        "translation_zh": true,
+        "referents_zh": true,
+        "quantifiers_connectives_zh": true,
+        "inference_and_hidden_bridge_zh": true,
+        "descriptive_to_normative_zh": true,
+        "context_and_counterevidence_zh": true,
+        "modern_testability_zh": true
+      }
+    },
+    {
+      "page": 3,
+      "nonempty": true,
+      "render_png_exists": true,
+      "sentence_id": "B3C2-P003-S02-132435d23b01",
+      "id_present": true,
+      "exact_french_ignoring_wrap": true,
+      "annotation_fields_present": {
+        "translation_zh": true,
+        "referents_zh": true,
+        "quantifiers_connectives_zh": true,
+        "inference_and_hidden_bridge_zh": true,
+        "descriptive_to_normative_zh": true,
+        "context_and_counterevidence_zh": true,
+        "modern_testability_zh": true
+      }
+    },
+    {
+      "page": 4,
+      "nonempty": true,
+      "render_png_exists": true,
+      "sentence_id": "B3C2-P003-S03-a3382b7741d4",
+      "id_present": true,
+      "exact_french_ignoring_wrap": true,
+      "annotation_fields_present": {
+        "translation_zh": true,
+        "referents_zh": true,
+        "quantifiers_connectives_zh": true,
+        "inference_and_hidden_bridge_zh": true,
+        "descriptive_to_normative_zh": true,
+        "context_and_counterevidence_zh": true,
+        "modern_testability_zh": true
+      }
+    },
+    {
+      "page": 5,
+      "nonempty": true,
+      "render_png_exists": true,
+      "sentence_id": "B3C2-P004-S01-25eed18fa0cb",
+      "id_present": true,
+      "exact_french_ignoring_wrap": true,
+      "annotation_fields_present": {
+        "translation_zh": true,
+        "referents_zh": true,
+        "quantifiers_connectives_zh": true,
+        "inference_and_hidden_bridge_zh": true,
+        "descriptive_to_normative_zh": true,
+        "context_and_counterevidence_zh": true,
+        "modern_testability_zh": true
+      }
+    },
+    {
+      "page": 6,
+      "nonempty": true,
+      "render_png_exists": true,
+      "sentence_id": "B3C2-P005-S01-da15007f5125",
+      "id_present": true,
+      "exact_french_ignoring_wrap": true,
+      "annotation_fields_present": {
+        "translation_zh": true,
+        "referents_zh": true,
+        "quantifiers_connectives_zh": true,
+        "inference_and_hidden_bridge_zh": true,
+        "descriptive_to_normative_zh": true,
+        "context_and_counterevidence_zh": true,
+        "modern_testability_zh": true
+      }
+    },
+    {
+      "page": 7,
+      "nonempty": true,
+      "render_png_exists": true,
+      "sentence_id": "B3C2-P006-S01-c83ad8cbe9fd",
+      "id_present": true,
+      "exact_french_ignoring_wrap": true,
+      "annotation_fields_present": {
+        "translation_zh": true,
+        "referents_zh": true,
+        "quantifiers_connectives_zh": true,
+        "inference_and_hidden_bridge_zh": true,
+        "descriptive_to_normative_zh": true,
+        "context_and_counterevidence_zh": true,
+        "modern_testability_zh": true
+      }
+    },
+    {
+      "page": 8,
+      "nonempty": true,
+      "render_png_exists": true,
+      "sentence_id": "B3C2-P006-S02-3ccaa049876b",
+      "id_present": true,
+      "exact_french_ignoring_wrap": true,
+      "annotation_fields_present": {
+        "translation_zh": true,
+        "referents_zh": true,
+        "quantifiers_connectives_zh": true,
+        "inference_and_hidden_bridge_zh": true,
+        "descriptive_to_normative_zh": true,
+        "context_and_counterevidence_zh": true,
+        "modern_testability_zh": true
+      }
+    },
+    {
+      "page": 9,
+      "nonempty": true,
+      "render_png_exists": true,
+      "sentence_id": "B3C2-P006-S03-24376a6c4d55",
+      "id_present": true,
+      "exact_french_ignoring_wrap": true,
+      "annotation_fields_present": {
+        "translation_zh": true,
+        "referents_zh": true,
+        "quantifiers_connectives_zh": true,
+        "inference_and_hidden_bridge_zh": true,
+        "descriptive_to_normative_zh": true,
+        "context_and_counterevidence_zh": true,
+        "modern_testability_zh": true
+      }
+    },
+    {
+      "page": 10,
+      "nonempty": true,
+      "render_png_exists": true,
+      "sentence_id": "B3C2-P006-S04-1a0d55e5ca28",
+      "id_present": true,
+      "exact_french_ignoring_wrap": true,
+      "annotation_fields_present": {
+        "translation_zh": true,
+        "referents_zh": true,
+        "quantifiers_connectives_zh": true,
+        "inference_and_hidden_bridge_zh": true,
+        "descriptive_to_normative_zh": true,
+        "context_and_counterevidence_zh": true,
+        "modern_testability_zh": true
+      }
+    },
+    {
+      "page": 11,
+      "nonempty": true,
+      "render_png_exists": true,
+      "sentence_id": "B3C2-P006-S05-50bfa51c446d",
+      "id_present": true,
+      "exact_french_ignoring_wrap": true,
+      "annotation_fields_present": {
+        "translation_zh": true,
+        "referents_zh": true,
+        "quantifiers_connectives_zh": true,
+        "inference_and_hidden_bridge_zh": true,
+        "descriptive_to_normative_zh": true,
+        "context_and_counterevidence_zh": true,
+        "modern_testability_zh": true
+      }
+    },
+    {
+      "page": 12,
+      "nonempty": true,
+      "render_png_exists": true,
+      "sentence_id": "B3C2-P007-S01-32bcd88a33ee",
+      "id_present": true,
+      "exact_french_ignoring_wrap": true,
+      "annotation_fields_present": {
+        "translation_zh": true,
+        "referents_zh": true,
+        "quantifiers_connectives_zh": true,
+        "inference_and_hidden_bridge_zh": true,
+        "descriptive_to_normative_zh": true,
+        "context_and_counterevidence_zh": true,
+        "modern_testability_zh": true
+      }
+    },
+    {
+      "page": 13,
+      "nonempty": true,
+      "render_png_exists": true,
+      "sentence_id": "B3C2-P007-S02-bf36e9c5dc25",
+      "id_present": true,
+      "exact_french_ignoring_wrap": true,
+      "annotation_fields_present": {
+        "translation_zh": true,
+        "referents_zh": true,
+        "quantifiers_connectives_zh": true,
+        "inference_and_hidden_bridge_zh": true,
+        "descriptive_to_normative_zh": true,
+        "context_and_counterevidence_zh": true,
+        "modern_testability_zh": true
+      }
+    },
+    {
+      "page": 14,
+      "nonempty": true,
+      "render_png_exists": true,
+      "sentence_id": "B3C2-P008-S01-50cd589221e0",
+      "id_present": true,
+      "exact_french_ignoring_wrap": true,
+      "annotation_fields_present": {
+        "translation_zh": true,
+        "referents_zh": true,
+        "quantifiers_connectives_zh": true,
+        "inference_and_hidden_bridge_zh": true,
+        "descriptive_to_normative_zh": true,
+        "context_and_counterevidence_zh": true,
+        "modern_testability_zh": true
+      }
+    },
+    {
+      "page": 15,
+      "nonempty": true,
+      "render_png_exists": true,
+      "sentence_id": "B3C2-P008-S02-628a70a27abe",
+      "id_present": true,
+      "exact_french_ignoring_wrap": true,
+      "annotation_fields_present": {
+        "translation_zh": true,
+        "referents_zh": true,
+        "quantifiers_connectives_zh": true,
+        "inference_and_hidden_bridge_zh": true,
+        "descriptive_to_normative_zh": true,
+        "context_and_counterevidence_zh": true,
+        "modern_testability_zh": true
+      }
+    },
+    {
+      "page": 16,
+      "nonempty": true,
+      "render_png_exists": true,
+      "sentence_id": "B3C2-P008-S03-47adbc797da7",
+      "id_present": true,
+      "exact_french_ignoring_wrap": true,
+      "annotation_fields_present": {
+        "translation_zh": true,
+        "referents_zh": true,
+        "quantifiers_connectives_zh": true,
+        "inference_and_hidden_bridge_zh": true,
+        "descriptive_to_normative_zh": true,
+        "context_and_counterevidence_zh": true,
+        "modern_testability_zh": true
+      }
+    },
+    {
+      "page": 17,
+      "nonempty": true,
+      "render_png_exists": true
+    }
+  ],
+  "graph_checks": {
+    "nodes": 12,
+    "edges": 12,
+    "node_ids_unique": true,
+    "edge_ids_unique": true,
+    "not_causal_estimates": true,
+    "canvas_ids_match": true,
+    "canvas_edges_match": true,
+    "canvas_node_labels_match": true,
+    "all_endpoints_valid": true,
+    "all_anchors_valid": true,
+    "all_sources_and_revision_triggers": true,
+    "main_nodes": 48,
+    "main_edges": 95,
+    "main_n11_node": [
+      {
+        "id": "D-N11-RESPONSIBILITY",
+        "kind": "sentence_dossier",
+        "label": "命名、义务感与自动机前提：15句",
+        "anchors": [
+          "B3C2-P003",
+          "B3C2-P004",
+          "B3C2-P005",
+          "B3C2-P006",
+          "B3C2-P007",
+          "B3C2-P008"
+        ],
+        "path": "../02-annotations/sentence-samples/N11-responsibility-reading.md",
+        "status": "selected_text_analysis_not_full_book",
+        "revision_trigger": "核时间/意识状态/引用归属，保留多种解释"
+      }
+    ],
+    "main_n11_edge": [
+      {
+        "id": "E-N11-LB26",
+        "source": "D-N11-RESPONSIBILITY",
+        "target": "LB-26",
+        "relation": "deepens_sentence_precision",
+        "revision_trigger": "不重算观点；按新证据修订具体解释",
+        "type": "sentence_precision"
+      }
+    ],
+    "main_canvas_has_n11": true
+  },
+  "historical_guard": [
+    {
+      "path": "books/le-bon-1895/01-sources/classification-table.json",
+      "git_blob_matches_frozen_record": true
+    },
+    {
+      "path": "books/le-bon-1895/01-sources/paragraph-index.json",
+      "git_blob_matches_frozen_record": true
+    },
+    {
+      "path": "books/le-bon-1895/02-annotations/sentence-samples/N04-institution-reading.md",
+      "git_blob_matches_frozen_record": true
+    },
+    {
+      "path": "books/le-bon-1895/02-annotations/sentence-samples/N04-institution-units.json",
+      "git_blob_matches_frozen_record": true
+    },
+    {
+      "path": "books/le-bon-1895/02-annotations/sentence-samples/N06-hierarchy-reading.md",
+      "git_blob_matches_frozen_record": true
+    },
+    {
+      "path": "books/le-bon-1895/02-annotations/sentence-samples/N06-hierarchy-units.json",
+      "git_blob_matches_frozen_record": true
+    },
+    {
+      "path": "books/le-bon-1895/02-annotations/sentence-samples/N07-observation-reading.md",
+      "git_blob_matches_frozen_record": true
+    },
+    {
+      "path": "books/le-bon-1895/02-annotations/sentence-samples/N07-observation-units.json",
+      "git_blob_matches_frozen_record": true
+    },
+    {
+      "path": "books/le-bon-1895/02-annotations/sentence-samples/N08-repetition-reading.md",
+      "git_blob_matches_frozen_record": true
+    },
+    {
+      "path": "books/le-bon-1895/02-annotations/sentence-samples/N08-repetition-units.json",
+      "git_blob_matches_frozen_record": true
+    },
+    {
+      "path": "books/le-bon-1895/02-annotations/sentence-samples/N09-prestige-reading.md",
+      "git_blob_matches_frozen_record": true
+    },
+    {
+      "path": "books/le-bon-1895/02-annotations/sentence-samples/N09-prestige-units.json",
+      "git_blob_matches_frozen_record": true
+    },
+    {
+      "path": "books/le-bon-1895/02-annotations/sentence-samples/README.md",
+      "git_blob_matches_frozen_record": true
+    },
+    {
+      "path": "books/le-bon-1895/02-annotations/sentence-samples/sentence-units.json",
+      "git_blob_matches_frozen_record": true
+    },
+    {
+      "path": "books/le-bon-1895/04-visuals/N04-institution-close-reading.pdf",
+      "git_blob_matches_frozen_record": true
+    },
+    {
+      "path": "books/le-bon-1895/04-visuals/N06-hierarchy-reading.pdf",
+      "git_blob_matches_frozen_record": true
+    },
+    {
+      "path": "books/le-bon-1895/04-visuals/N07-observation-reading.pdf",
+      "git_blob_matches_frozen_record": true
+    },
+    {
+      "path": "books/le-bon-1895/04-visuals/N08-repetition-reading.pdf",
+      "git_blob_matches_frozen_record": true
+    },
+    {
+      "path": "books/le-bon-1895/04-visuals/N09-prestige-reading.pdf",
+      "git_blob_matches_frozen_record": true
+    },
+    {
+      "path": "books/le-bon-1895/04-visuals/annotated-reader-30.pdf",
+      "git_blob_matches_frozen_record": true
+    },
+    {
+      "path": "books/le-bon-1895/04-visuals/annotated-reader-first10.pdf",
+      "git_blob_matches_frozen_record": true
+    },
+    {
+      "path": "books/le-bon-1895/04-visuals/sentence-close-reading.pdf",
+      "git_blob_matches_frozen_record": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/CHECKS-01.json",
+      "git_blob_matches_frozen_record": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/CHECKS-02.json",
+      "git_blob_matches_frozen_record": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/CHECKS-INTEGRATION.json",
+      "git_blob_matches_frozen_record": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/CHECKS-N01.json",
+      "git_blob_matches_frozen_record": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N01-CHANGELOG.md",
+      "git_blob_matches_frozen_record": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N02/CHANGELOG.md",
+      "git_blob_matches_frozen_record": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N02/CHECKS.json",
+      "git_blob_matches_frozen_record": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N02/HISTORICAL-HASH-GUARD.json",
+      "git_blob_matches_frozen_record": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N02/INDEPENDENT-CHECKS.json",
+      "git_blob_matches_frozen_record": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N02/REVIEW.md",
+      "git_blob_matches_frozen_record": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N03/INTEGRATION.md",
+      "git_blob_matches_frozen_record": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N03/LATER-EDITION-REVIEW.md",
+      "git_blob_matches_frozen_record": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N03/PROGRESS-CORRECTION-REVIEW-ADDENDUM.md",
+      "git_blob_matches_frozen_record": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N03/PROGRESS-CORRECTION-REVIEW.md",
+      "git_blob_matches_frozen_record": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N04/CHANGELOG.md",
+      "git_blob_matches_frozen_record": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N04/DELIVERY-AUTHORIZATION-CHECK.md",
+      "git_blob_matches_frozen_record": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N04/GRAPH-CHECKS.json",
+      "git_blob_matches_frozen_record": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N04/INDEPENDENT-CHECKS.json",
+      "git_blob_matches_frozen_record": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N04/REVIEW.md",
+      "git_blob_matches_frozen_record": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N04/SENTENCE-CHECKS.json",
+      "git_blob_matches_frozen_record": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N05/APPENDIX-REVIEW.md",
+      "git_blob_matches_frozen_record": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N06/HISTORICAL-GUARD.json",
+      "git_blob_matches_frozen_record": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N06/INDEPENDENT-CHECKS.json",
+      "git_blob_matches_frozen_record": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N06/INDEPENDENT-REVIEW.md",
+      "git_blob_matches_frozen_record": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N06/INTEGRITY.json",
+      "git_blob_matches_frozen_record": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N06/SENTENCE-INTEGRITY.json",
+      "git_blob_matches_frozen_record": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N07/FINAL-SENTENCE-INTEGRITY.json",
+      "git_blob_matches_frozen_record": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N07/HISTORICAL-GUARD.json",
+      "git_blob_matches_frozen_record": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N07/INDEPENDENT-CHECKS.json",
+      "git_blob_matches_frozen_record": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N07/INDEPENDENT-REVIEW.md",
+      "git_blob_matches_frozen_record": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N07/INTEGRITY.json",
+      "git_blob_matches_frozen_record": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N07/SENTENCE-INTEGRITY.json",
+      "git_blob_matches_frozen_record": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N08/HISTORICAL-GUARD.json",
+      "git_blob_matches_frozen_record": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N08/INDEPENDENT-CHECKS.json",
+      "git_blob_matches_frozen_record": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N08/INDEPENDENT-REVIEW.md",
+      "git_blob_matches_frozen_record": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N08/INTEGRITY.json",
+      "git_blob_matches_frozen_record": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N08/SENTENCE-INTEGRITY.json",
+      "git_blob_matches_frozen_record": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N09/HISTORICAL-GUARD.json",
+      "git_blob_matches_frozen_record": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N09/INDEPENDENT-CHECKS.json",
+      "git_blob_matches_frozen_record": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N09/INDEPENDENT-REVIEW.md",
+      "git_blob_matches_frozen_record": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N09/INTEGRITY.json",
+      "git_blob_matches_frozen_record": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/N09/SENTENCE-INTEGRITY.json",
+      "git_blob_matches_frozen_record": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/REVIEW-01.md",
+      "git_blob_matches_frozen_record": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/REVIEW-02.md",
+      "git_blob_matches_frozen_record": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/REVIEW-INTEGRATION.md",
+      "git_blob_matches_frozen_record": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/REVIEW-MODERN.md",
+      "git_blob_matches_frozen_record": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/REVIEW-N01.md",
+      "git_blob_matches_frozen_record": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/REVIEW-SENTENCES.md",
+      "git_blob_matches_frozen_record": true
+    },
+    {
+      "path": "books/le-bon-1895/05-audit/VISUAL-02.md",
+      "git_blob_matches_frozen_record": true
+    },
+    {
+      "path": "00-control/N10-PLAN.md",
+      "sha256_matches_n10_review": true
+    },
+    {
+      "path": "01-sources/CHAPTERS.md",
+      "sha256_matches_n10_review": true
+    },
+    {
+      "path": "01-sources/N10-CLASSIFICATION-TABLE.json",
+      "sha256_matches_n10_review": true
+    },
+    {
+      "path": "01-sources/classification-table.json",
+      "sha256_matches_n10_review": true
+    },
+    {
+      "path": "02-annotations/sentence-samples/N10-classification-reading.md",
+      "sha256_matches_n10_review": true
+    },
+    {
+      "path": "02-annotations/sentence-samples/N10-classification-units.json",
+      "sha256_matches_n10_review": true
+    },
+    {
+      "path": "03-comparisons/N10-ARGUMENT-REVIEW.md",
+      "sha256_matches_n10_review": true
+    },
+    {
+      "path": "04-visuals/N10-argument-controls.canvas",
+      "sha256_matches_n10_review": true
+    },
+    {
+      "path": "04-visuals/N10-argument-controls.dot",
+      "sha256_matches_n10_review": true
+    },
+    {
+      "path": "04-visuals/N10-argument-controls.json",
+      "sha256_matches_n10_review": true
+    },
+    {
+      "path": "04-visuals/N10-argument-controls.svg",
+      "sha256_matches_n10_review": true
+    },
+    {
+      "path": "04-visuals/N10-classification-reading.pdf",
+      "sha256_matches_n10_review": true
+    }
+  ],
+  "reviewed_file_sha256": {
+    "00-control/HANDOFF.md": "2b53348e41d1f96b8d3d1431694b54e374909af1bba4c358cd10fede5b6866e5",
+    "00-control/N11-PLAN.md": "404eac488561f9e086ab3d4660ad779344ad43c1800f966c35fd2b5a4c3503db",
+    "00-control/TODO.md": "7a4bde105181654bf388ed4107f03a2119a268f2dace6329a1dbb6bcf2acec1b",
+    "01-sources/paragraph-index.json": "dd2cea3179de09c5f5e5cce2c919f38c390a168fa84b81e6e5e5631ada5c9c0d",
+    "02-annotations/sentence-samples/ALL-SAMPLES.json": "6f2b8dfd8799cd6b992ce27bbfe7ad4b2faabc9b5e05944b00d27267e544b1c2",
+    "02-annotations/sentence-samples/ALL-SAMPLES.md": "45a2b7866a1661eeb5a95f20f6362f7a2fa62f3370618223fb6f17d3fcedfb29",
+    "02-annotations/sentence-samples/N11-responsibility-reading.md": "b0084898e03b19e1939820dd02585612a0c3fefd314c0d5fd880669dfb18a73a",
+    "02-annotations/sentence-samples/N11-responsibility-units.json": "416b3558aa843428bb80ae92ef461b20f242003fedba62faa2cf2b1c70ced7e7",
+    "03-comparisons/N11-ARGUMENT-REVIEW.md": "deded32404a25881b41a634c0d72ba51a122fdf34d4cab6b6ca7dfd407dd37c1",
+    "04-visuals/N11-argument-controls.canvas": "3641ab8c84c6bc506a344ca88886f3f82a0d18ca9e605adfeb9eb149e1f88f50",
+    "04-visuals/N11-argument-controls.dot": "01a181fffc4997525b32ebb2412f91df32b17e60638396176df03d78b2401dd2",
+    "04-visuals/N11-argument-controls.json": "a8b1cfd28766ebf6446cff1e80506c88d9e8d79083cc101d928519f1d1bb1178",
+    "04-visuals/N11-argument-controls.svg": "34e9ac39da2ee222355be606e53b03e10014def970c8534f786b56a71b9bde7c",
+    "04-visuals/N11-responsibility-reading.pdf": "4b0b622438796f913bab6d1a3b364166a9c31845d1addadac90487be8c17d2d9",
+    "04-visuals/argument-network-complete.json": "85f885443282e20d0aa2e88878c926538da331ef0257c4948b2afe74a9e15ff7",
+    "04-visuals/claim-workbench.canvas": "49d5a81388cb6df0049dce37e2ef2d289caca07b53fc4af06a48f67354bd22f6",
+    "READING-ROUTE.md": "a0eca474f7f06c21020f8236c30f8cc21f44066af2755c3bf74d3ffc129f2d16",
+    "README.md": "ff6c484f5ad027f37de9f6804dda2c5d4fa9716b9eea2d2478d6eb0aa5fcff36",
+    "tools/render_responsibility_reader.py": "d4e92769112bf34755f30b47542d975f30cdb28871a1829a5bf97d7ef3a13afa",
+    "tools/validate_n11.py": "94f3a868906327b01ba3caf86081284892c9358b1c6f061c954d32b8493495a4",
+    "../../README.md": "304dc646e07c91365aa2e60ed376f26efe6b5d5d913de213bc7ee313189c7bbf"
+  },
+  "unresolved_blocking_findings": [],
+  "local_acceptance": {
+    "passed": true,
+    "local_score": 90,
+    "local_possible": 90,
+    "remote_possible": 10,
+    "remote_verified": false
+  },
+  "resolved_findings": [
+    "ALL-SAMPLES.md updated from 113 to 128 and includes N11",
+    "P005 referent narrowed to support-by-claim review",
+    "P008 mechanism distinguished from classification",
+    "P005 crimes retained as 罪行",
+    "Reading route has seven numbered subjects before synthesis"
+  ],
+  "visual_review": {
+    "all_17_pages_rendered_and_inspected": true,
+    "first_revision_changed_pages": [
+      6,
+      14
+    ],
+    "first_revision_changed_pages_reinspected": true,
+    "final_revision_changed_pages": [
+      6
+    ],
+    "final_revision_changed_page_reinspected": true,
+    "final_renders": "audit-render-final2",
+    "module_svg_rendered_and_inspected": true,
+    "pdf_sha256": "4b0b622438796f913bab6d1a3b364166a9c31845d1addadac90487be8c17d2d9",
+    "module_svg_sha256": "34e9ac39da2ee222355be606e53b03e10014def970c8534f786b56a71b9bde7c",
+    "limits": "PNG-level visual review; no user-device, print-proof or third-party Canvas application test."
+  }
+}

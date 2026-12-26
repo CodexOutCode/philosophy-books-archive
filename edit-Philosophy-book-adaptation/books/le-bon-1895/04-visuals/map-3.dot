@@ -1,0 +1,30 @@
+graph claims {
+graph [rankdir=LR,bgcolor="#f8fafc",pad=0.4,fontsize=22,fontname="Noto Sans CJK SC",label="阅读关联：LB-21 至 LB-30（非因果图）",labelloc=t];
+node [shape=box,style="rounded,filled",fillcolor="white",color="#0e7490",fontname="Noto Sans CJK SC",fontsize=13];
+edge [color="#94a3b8"];
+"LB-21" [label="LB-21\n领袖也先被理念引领：不能把领导等同于群众天性求奴役"];
+"LB-22" [label="LB-22\n断言、重复与传播：熟悉不等于证实，也不保证人人相信"];
+"LB-23" [label="LB-23\n威望的解释力：不要用“能令人服从”解释“为何令人服从”"];
+"LB-24" [label="LB-24\n固定信念与流动意见：有层次的模型，也要允许变化真发生"];
+"LB-25" [label="LB-25\n群体分类提供差异，不能又把差异全部交给“种族”"];
+"LB-26" [label="LB-26\n“心理上不犯罪”混淆了自觉正当、意识与行为责任"];
+"LB-27" [label="LB-27\n陪审团的组成“无关紧要”？保留制衡理由，重审统计推论"];
+"LB-28" [label="LB-28\n选举操纵论不等于取消普选论"];
+"LB-29" [label="LB-29\n议会不是时刻都像群众：作者自己的重要限缩"];
+"LB-30" [label="LB-30\n议会支出与文明衰落：具体机制不能直接升格为命运"];
+"LB-21" -- "LB-22";
+"LB-21" -- "LB-23";
+"LB-21" -- "LB-29";
+"LB-22" -- "LB-24";
+"LB-22" -- "LB-23";
+"LB-23" -- "LB-29";
+"LB-25" -- "LB-27";
+"LB-25" -- "LB-29";
+"LB-21" -- "LB-26";
+"LB-27" -- "LB-28";
+"LB-27" -- "LB-29";
+"LB-21" -- "LB-28";
+"LB-28" -- "LB-29";
+"LB-24" -- "LB-30";
+"LB-29" -- "LB-30";
+}

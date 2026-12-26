@@ -1,0 +1,186 @@
+{
+  "nodes": [
+    {
+      "id": "N08-TASK",
+      "type": "text",
+      "x": 0,
+      "y": 0,
+      "width": 380,
+      "height": 180,
+      "text": "任务切换：短时行动→信念\nB2C3-P020, B2C3-P021\n编辑关系非实证因果；非操纵指南"
+    },
+    {
+      "id": "N08-MAIN",
+      "type": "text",
+      "x": 430,
+      "y": 0,
+      "width": 380,
+      "height": 180,
+      "text": "主要三办法，不是只有\nB2C3-P021\n编辑关系非实证因果；非操纵指南"
+    },
+    {
+      "id": "N08-DURABLE",
+      "type": "text",
+      "x": 860,
+      "y": 0,
+      "width": 380,
+      "height": 180,
+      "text": "一旦产生才称持久\nB2C3-P021\n编辑关系非实证因果；非操纵指南"
+    },
+    {
+      "id": "N08-AUTH",
+      "type": "text",
+      "x": 0,
+      "y": 230,
+      "width": 380,
+      "height": 180,
+      "text": "越无证外观越权威：比较未给\nB2C3-P022\n编辑关系非实证因果；非操纵指南"
+    },
+    {
+      "id": "N08-NEC",
+      "type": "text",
+      "x": 430,
+      "y": 230,
+      "width": 380,
+      "height": 180,
+      "text": "重复被设必要条件，非充分\nB2C3-P023\n编辑关系非实证因果；非操纵指南"
+    },
+    {
+      "id": "N08-QUOTE",
+      "type": "text",
+      "x": 860,
+      "y": 230,
+      "width": 380,
+      "height": 180,
+      "text": "je crois：引语归属未定\nB2C3-P023\n编辑关系非实证因果；非操纵指南"
+    },
+    {
+      "id": "N08-PROOF",
+      "type": "text",
+      "x": 0,
+      "y": 460,
+      "width": 380,
+      "height": 180,
+      "text": "被当作已证明，不等于真证明\nB2C3-P023\n编辑关系非实证因果；非操纵指南"
+    },
+    {
+      "id": "N08-FORGET",
+      "type": "text",
+      "x": 430,
+      "y": 460,
+      "width": 380,
+      "height": 180,
+      "text": "来源遗忘≠多源归因\nB2C3-P024\n编辑关系非实证因果；非操纵指南"
+    },
+    {
+      "id": "N08-CERTAIN",
+      "type": "text",
+      "x": 860,
+      "y": 460,
+      "width": 380,
+      "height": 180,
+      "text": "巧克力例：确信，非客观最佳\nB2C3-P024\n编辑关系非实证因果；非操纵指南"
+    },
+    {
+      "id": "N08-INTENT",
+      "type": "text",
+      "x": 0,
+      "y": 690,
+      "width": 380,
+      "height": 180,
+      "text": "面粉例：想试用，非使用/治愈\nB2C3-P024\n编辑关系非实证因果；非操纵指南"
+    },
+    {
+      "id": "N08-COUNTER",
+      "type": "text",
+      "x": 430,
+      "y": 690,
+      "width": 380,
+      "height": 180,
+      "text": "反向意见例外，不保证准确\nB2C3-P024\n编辑关系非实证因果；非操纵指南"
+    },
+    {
+      "id": "N08-ONLY",
+      "type": "text",
+      "x": 860,
+      "y": 690,
+      "width": 380,
+      "height": 180,
+      "text": "只有两力能抗衡：排他未证\nB2C3-P024\n编辑关系非实证因果；非操纵指南"
+    }
+  ],
+  "edges": [
+    {
+      "id": "N08-E01",
+      "fromNode": "N08-TASK",
+      "toNode": "N08-MAIN",
+      "label": "N08-E01 / 先界定目标差别"
+    },
+    {
+      "id": "N08-E02",
+      "fromNode": "N08-MAIN",
+      "toNode": "N08-DURABLE",
+      "label": "N08-E02 / 成功后效果与成功概率不同"
+    },
+    {
+      "id": "N08-E03",
+      "fromNode": "N08-MAIN",
+      "toNode": "N08-AUTH",
+      "label": "N08-E03 / 作者转向无证断言权威"
+    },
+    {
+      "id": "N08-E04",
+      "fromNode": "N08-AUTH",
+      "toNode": "N08-NEC",
+      "label": "N08-E04 / 下段追加条件"
+    },
+    {
+      "id": "N08-E05",
+      "fromNode": "N08-QUOTE",
+      "toNode": "N08-NEC",
+      "label": "N08-E05 / 名言不能代验证"
+    },
+    {
+      "id": "N08-E06",
+      "fromNode": "N08-NEC",
+      "toNode": "N08-PROOF",
+      "label": "N08-E06 / 接触到证成感需桥梁"
+    },
+    {
+      "id": "N08-E07",
+      "fromNode": "N08-PROOF",
+      "toNode": "N08-FORGET",
+      "label": "N08-E07 / 被信与忘来源分开"
+    },
+    {
+      "id": "N08-E08",
+      "fromNode": "N08-FORGET",
+      "toNode": "N08-CERTAIN",
+      "label": "N08-E08 / 多来源归因是额外一步"
+    },
+    {
+      "id": "N08-E09",
+      "fromNode": "N08-CERTAIN",
+      "toNode": "N08-INTENT",
+      "label": "N08-E09 / 两个示例结果不同"
+    },
+    {
+      "id": "N08-E10",
+      "fromNode": "N08-COUNTER",
+      "toNode": "N08-CERTAIN",
+      "label": "N08-E10 / 例外限制结果推广"
+    },
+    {
+      "id": "N08-E11",
+      "fromNode": "N08-COUNTER",
+      "toNode": "N08-ONLY",
+      "label": "N08-E11 / 相抗例不足排除其他方式"
+    },
+    {
+      "id": "N08-E12",
+      "fromNode": "N08-MAIN",
+      "toNode": "N08-ONLY",
+      "label": "N08-E12 / 主要与只有强度不同"
+    }
+  ]
+}

@@ -1,0 +1,369 @@
+{
+  "schema_version": "1.0",
+  "title_zh": "词义、图像唤起与失效条件",
+  "source": {
+    "id": "S01",
+    "url": "https://www.gutenberg.org/files/24007/24007-h/24007-h.htm",
+    "kind": "法文电子转录；文本机制分析非现代因果实证/操纵指南"
+  },
+  "coverage": {
+    "new_complete_sentences": 15,
+    "previous_complete_sentences": 144,
+    "total_selected_complete_sentences": 159,
+    "full_book_coverage": false
+  },
+  "dossiers": [
+    {
+      "id": "N13-LB19-CONTINUOUS",
+      "parent_annotation_id": "LB-19",
+      "paragraph_anchors": [
+        "B2C2-P006",
+        "B2C2-P007",
+        "B2C2-P008",
+        "B2C2-P009"
+      ],
+      "paragraph_sha256_by_anchor": {
+        "B2C2-P006": "7ffd2944bbc2a065b740391b1fa6e7d347893f5b5c975c8d6f3c416c47c3db66",
+        "B2C2-P007": "0a68b3e2393293c0ab64c171daed70ccd2ed4373d8cde6edd84c2d87c3fc04cf",
+        "B2C2-P008": "36028f39eee12239c9fcbef4da71cd5be12911678271613d40db635257a630d5",
+        "B2C2-P009": "5e476e2c8a130bcc998eab6ffd011454b67a67208e895b6bfdf70aa5b173ff17"
+      },
+      "sentence_count": 15,
+      "sentences": [
+        {
+          "translation_zh": "词语的力量与它们唤起的图像相连，却完全独立于它们的真实意义。",
+          "referents_zh": "ils/leur均指词语；signification réelle的判准本句未定义，不替作者固定为唯一词典义或所有语义。",
+          "quantifiers_connectives_zh": "liée表示关联，未给必要且充分关系；tout à fait indépendante是强独立断言。",
+          "inference_and_hidden_bridge_zh": "若真实意义指固定字面/规定意义，强调听者联想有价值；若涵盖一切实际理解，图像与愿望也可能属意义，独立说法需澄清概念边界。",
+          "descriptive_to_normative_zh": "传播力量与命题真值/道德正当性分开，本句谈影响不自动证明内容真假。",
+          "context_and_counterevidence_zh": "旧LB19已有此张力；P013又要求理解词对群体当时的意义。可能是两种意义概念，也可能混用，不能未经定义就硬判矛盾。",
+          "modern_testability_zh": "分别测词形、情境理解、联想与结果；本轮不给现代因果证据，不把关联词直接改成充分条件。",
+          "sentence_id": "B2C2-P006-S01-f178822eaf74",
+          "paragraph_anchor": "B2C2-P006",
+          "ordinal_in_paragraph": 1,
+          "exact_text_fr": "La puissance des mots est liée aux images qu'ils évoquent et tout à fait indépendante de leur signification réelle.",
+          "sha256": "f178822eaf745234e95063b98f9ce5d2186a07f40171344dca521013c55e7a45",
+          "span_codepoints": {
+            "start_inclusive": 0,
+            "end_exclusive": 115
+          },
+          "source_id": "S01"
+        },
+        {
+          "translation_zh": "有时，恰恰是意义最不明确的那些词，具有最大的作用。",
+          "referents_zh": "ceux指词语；sens mal défini是定义不明确，不一定听者毫无理解。",
+          "quantifiers_connectives_zh": "parfois限制为有时；最不明确/最大作用是比较强度，不等越模糊在任何情形下越有效。",
+          "inference_and_hidden_bridge_zh": "可能有共同愿望投射等解释，但本句未识别机制；应问比较哪些词、受众和作用指标。",
+          "descriptive_to_normative_zh": "不能把此描述改写成模糊表达的现实操作建议。",
+          "context_and_counterevidence_zh": "P009承认有些词无法唤图或耗损，是不可删的失效条件。",
+          "modern_testability_zh": "可反例须针对适用范围；一个模糊词无效不反驳有时命题，却反驳从它擅自推出的普遍单调规律。",
+          "sentence_id": "B2C2-P006-S02-6710c1a8c91d",
+          "paragraph_anchor": "B2C2-P006",
+          "ordinal_in_paragraph": 2,
+          "exact_text_fr": "Ce sont parfois ceux dont le sens est le plus mal défini qui possèdent le plus d'action.",
+          "sha256": "6710c1a8c91d7b96ad24cb7ccb39192ea34e93756be51152838b134ab52b1b75",
+          "span_codepoints": {
+            "start_inclusive": 116,
+            "end_exclusive": 204
+          },
+          "source_id": "S01"
+        },
+        {
+          "translation_zh": "例如民主、社会主义、平等、自由等词，其意义如此含混，以至厚重的著作也不足以将它说明精确。",
+          "referents_zh": "这些词是作者举例，不等它们在每个研究领域都没有可定义用法；etc.,不拆句。",
+          "quantifiers_connectives_zh": "par exemple非穷尽；gros volumes ne suffisent是强修辞化评价，不是文献系统统计。",
+          "inference_and_hidden_bridge_zh": "争议、多义、抽象与完全不可定义不同；大量著作可以显示复杂性，不能单凭篇幅证明没有清晰局部定义。",
+          "descriptive_to_normative_zh": "本项目不因列举政治概念就接受作者对它们的价值排序，亦不从复杂性否认其规范价值。",
+          "context_and_counterevidence_zh": "紧接句谈仿佛包含一切问题解决方案，是接受效果；两层不能合为概念本身荒谬的证明。",
+          "modern_testability_zh": "需具体用法/语境/分歧类型，而非只数书厚度；不展开政治立场倡导或受众定向策略。",
+          "sentence_id": "B2C2-P006-S03-70b1a56ea463",
+          "paragraph_anchor": "B2C2-P006",
+          "ordinal_in_paragraph": 3,
+          "exact_text_fr": "Tels par exemple, les termes: démocratie, socialisme, égalité, liberté, etc., dont le sens est si vague que de gros volumes ne suffisent pas à le préciser.",
+          "sha256": "70b1a56ea4639f84df6cf5d679738d1f0bf8a0c87398e81aca334039191e62c5",
+          "span_codepoints": {
+            "start_inclusive": 205,
+            "end_exclusive": 360
+          },
+          "source_id": "S01"
+        },
+        {
+          "translation_zh": "然而，一种真正如魔法般的力量确实附着在它们简短的音节上，仿佛其中包含解决一切问题的办法。",
+          "referents_zh": "leurs回指词语；elles语法上回指brèves syllabes（简短音节），不能把两处代词合并成同一先行词。",
+          "quantifiers_connectives_zh": "il est certain强化作者对作用的确信；comme si限制后面全问题命题为效果比拟。",
+          "inference_and_hidden_bridge_zh": "简短语形与强期待可相伴，但魔法命名不是机制解释；需避免把修辞类比当超自然理论的字面主张。",
+          "descriptive_to_normative_zh": "传播效果被描述为强，不意味着相应主张在认识或道德上得到证成。",
+          "context_and_counterevidence_zh": "P006末句给愿望/希望的解释方向，比直接归因音节本身更具体，但仍待独立支持。",
+          "modern_testability_zh": "可分记忆、情感、信念和行为等结果；不可把这里作用一词自行量化为统一成功率。",
+          "sentence_id": "B2C2-P006-S04-ab6b7e808c68",
+          "paragraph_anchor": "B2C2-P006",
+          "ordinal_in_paragraph": 4,
+          "exact_text_fr": "Et pourtant il est certain qu'une puissance vraiment magique s'attache à leurs brèves syllabes, comme si elles contenaient la solution de tous les problèmes.",
+          "sha256": "ab6b7e808c68a18fca5462188359a1c4d6ad38d840a2d8c495574dfc2534ac34",
+          "span_codepoints": {
+            "start_inclusive": 361,
+            "end_exclusive": 518
+          },
+          "source_id": "S01"
+        },
+        {
+          "translation_zh": "它们汇集了最各不相同的无意识愿望，以及实现这些愿望的希望。",
+          "referents_zh": "Ils指所举词语；leur réalisation中的leur指愿望，不是词语被实施。",
+          "quantifiers_connectives_zh": "les plus diverses指高度多样，不能直接改成所有受众拥有完全同样愿望。",
+          "inference_and_hidden_bridge_zh": "多种愿望可由同一词承载，能解释共享符号不必共享具体理解；但无意识状态不能仅从表态相同推出。",
+          "descriptive_to_normative_zh": "作者描述愿望聚合，不等这些愿望都虚假或不正当。",
+          "context_and_counterevidence_zh": "这为P008同词异时异群体的图像差异留下空间；不能把群体效应偷换成语义统一。",
+          "modern_testability_zh": "需区分公开口号一致、私人理解相同与实际目标协调；三者可不同，仍是待检条件而非现代实证结论。",
+          "sentence_id": "B2C2-P006-S05-f158c3a91b44",
+          "paragraph_anchor": "B2C2-P006",
+          "ordinal_in_paragraph": 5,
+          "exact_text_fr": "Ils synthétisent les aspirations inconscientes les plus diverses et l'espoir de leur réalisation.",
+          "sha256": "f158c3a91b443ffbe11bf447f17b19e752b7e30d674308a4aaa72e6d49434ec0",
+          "span_codepoints": {
+            "start_inclusive": 519,
+            "end_exclusive": 616
+          },
+          "source_id": "S01"
+        },
+        {
+          "translation_zh": "理性和论证无法与某些词语、某些套语抗衡。",
+          "referents_zh": "certains mots/certaines formules只指某些，不是全部语言；raison/arguments是被对比的说服方式。",
+          "quantifiers_connectives_zh": "ne sauraient是强否定能力语气，certains限制对象；不扩为所有人永远无法理性思考。",
+          "inference_and_hidden_bridge_zh": "若指某情境下论证影响小，是经验比较；若指这些词前任何论证皆不可能有效，则需极强范围证据。本句未定时间/受众。",
+          "descriptive_to_normative_zh": "说服中胜负不等理由真假，不能从论证未奏效推出论证无效或应放弃理性。",
+          "context_and_counterevidence_zh": "下一句讲外在敬意，不能直接用其证明内在批判能力消失；N09已有表现/能力区分。",
+          "modern_testability_zh": "须明确抗衡指态度、行为还是推理能力；私下判断/延迟变化也会限制单次外在观察。",
+          "sentence_id": "B2C2-P007-S01-c13e5cec48a6",
+          "paragraph_anchor": "B2C2-P007",
+          "ordinal_in_paragraph": 1,
+          "exact_text_fr": "La raison et les arguments ne sauraient lutter contre certains mots et certaines formules.",
+          "sha256": "c13e5cec48a6a10cf5295f99915dacdb9355abc7876f46751fe53a8bec94f747",
+          "span_codepoints": {
+            "start_inclusive": 0,
+            "end_exclusive": 90
+          },
+          "source_id": "S01"
+        },
+        {
+          "translation_zh": "人们怀着肃穆在群众面前说出它们；一旦说出，面孔就变得恭敬，额头也低下来。",
+          "referents_zh": "On是不定说话者；les/ils指词语/套语；面孔/额头是叙述的可见表现，不等逐人内心记录。",
+          "quantifiers_connectives_zh": "dès que强调迅速相继，但相继本身不识别词音、仪式情境、身份或期待哪个起作用。",
+          "inference_and_hidden_bridge_zh": "仪式动作可以来自理解、礼节、压力或认同等过程；不能凭姿态独证暗示机制或反思完全瘫痪。",
+          "descriptive_to_normative_zh": "尊敬姿态与真实认可、正当性分开，不嘲笑具体信仰者。",
+          "context_and_counterevidence_zh": "P007第一句的理由无法抗衡是更强心理主张；该场景是说明，不是控制比较实验。",
+          "modern_testability_zh": "若核效果需可见行为与内部判断不同指标；本轮不提供如何制造这种场景的教程。",
+          "sentence_id": "B2C2-P007-S02-eba2234e89d4",
+          "paragraph_anchor": "B2C2-P007",
+          "ordinal_in_paragraph": 2,
+          "exact_text_fr": "On les prononce avec recueillement devant les foules; et, dès qu'ils ont été prononcés, les visages deviennent respectueux et les fronts s'inclinent.",
+          "sha256": "eba2234e89d4f8d965e30cd30dc25898b246bced2b8242f861b7447abd91811f",
+          "span_codepoints": {
+            "start_inclusive": 91,
+            "end_exclusive": 240
+          },
+          "source_id": "S01"
+        },
+        {
+          "translation_zh": "许多人把它们视为自然力量、超自然威能。",
+          "referents_zh": "Beaucoup省略的是人，les指词语/套语；不能把beaucoup误解为许多词本身在判断。",
+          "quantifiers_connectives_zh": "许多人不是所有人；comme式比拟的归属是他们的看法，不等本项目或作者承认超自然事实。",
+          "inference_and_hidden_bridge_zh": "受众可能把词物化、人格化或以强比喻表达敬意，但仅此句不能区分这些解释。",
+          "descriptive_to_normative_zh": "分析信念归属，不给特定群体贴超自然无知标签。",
+          "context_and_counterevidence_zh": "上一句外在敬意和本句内部归因不是同一证据，叙述者如何知道此看法仍待核。",
+          "modern_testability_zh": "需受众自述/行为语境等证据，不能由低头自动推得特定本体信念。",
+          "sentence_id": "B2C2-P007-S03-ab386c1ee993",
+          "paragraph_anchor": "B2C2-P007",
+          "ordinal_in_paragraph": 3,
+          "exact_text_fr": "Beaucoup les considèrent comme des forces de la nature, des puissances surnaturelles.",
+          "sha256": "ab386c1ee9933e0200607faad231a086896ccf4156e401b71510912a2d04187b",
+          "span_codepoints": {
+            "start_inclusive": 241,
+            "end_exclusive": 326
+          },
+          "source_id": "S01"
+        },
+        {
+          "translation_zh": "它们在心中唤起宏大而模糊的图像，而使图像朦胧的这种模糊性本身，又增强它们神秘的力量。",
+          "referents_zh": "Ils指词语；les在estompe中指图像；leur力量可读为词语的作用，图像为中介，指代层级不应抹平。",
+          "quantifiers_connectives_zh": "mais给反预期关系；augmente是增强说法，比parfois比较句更像机制断言，适用范围承接本段某些词而非一切。",
+          "inference_and_hidden_bridge_zh": "模糊性可能容多样投射，也可能降低理解/可信度；哪种方向成立取决于受众、任务和语境，原句未排除相反作用。",
+          "descriptive_to_normative_zh": "神秘是效果描述，不是无需证据的原因；不能以命名替代机制。",
+          "context_and_counterevidence_zh": "P009明确耗损/无唤起限制，阻止把这句抽成模糊必有效规律。",
+          "modern_testability_zh": "若能独立区分模糊程度和作用，才可检增强；同一个主观神秘评分不能兼作原因与结果。",
+          "sentence_id": "B2C2-P007-S04-4c62d0e4a561",
+          "paragraph_anchor": "B2C2-P007",
+          "ordinal_in_paragraph": 4,
+          "exact_text_fr": "Ils évoquent dans les âmes des images grandioses et vagues, mais le vague même qui les estompe augmente leur mystérieuse puissance.",
+          "sha256": "4c62d0e4a56174c6c1f3cab009da754b8b51f604e191423539b33993a83f11e8",
+          "span_codepoints": {
+            "start_inclusive": 327,
+            "end_exclusive": 458
+          },
+          "source_id": "S01"
+        },
+        {
+          "translation_zh": "它们是藏在圣所背后的神秘神祇，虔信者只有战栗着才会接近。",
+          "referents_zh": "Ils仍比喻词语/套语；tabernacle按中性宗教圣所意象译，不以本段证据把它唯一固定为某一宗教的幕帐或圣体龛。",
+          "quantifiers_connectives_zh": "ne...que限制比喻中接近方式；不是现实所有信徒的行为统计。",
+          "inference_and_hidden_bridge_zh": "神祇隐喻把敬畏/不可触及的印象汇合，能增强读者感受，但不能独立证明前面的心理机制。",
+          "descriptive_to_normative_zh": "区分作者的修辞与我们的判断，不将比喻当信仰群体事实评价。",
+          "context_and_counterevidence_zh": "与P006魔法、P007自然力等形成意象递进；这些不是三份相互独立经验数据。",
+          "modern_testability_zh": "若研究修辞接受要另有读者材料；此阶段仅解释原书如何让“神秘力量”具有感受性。",
+          "sentence_id": "B2C2-P007-S05-779e053b4416",
+          "paragraph_anchor": "B2C2-P007",
+          "ordinal_in_paragraph": 5,
+          "exact_text_fr": "Ils sont les divinités mystérieuses cachées derrière le tabernacle et dont le dévot ne s'approche qu'en tremblant.",
+          "sha256": "779e053b44162e7506044ac463576d6a8f0d4787245cc29438e1993d35aa506b",
+          "span_codepoints": {
+            "start_inclusive": 459,
+            "end_exclusive": 573
+          },
+          "source_id": "S01"
+        },
+        {
+          "translation_zh": "词语所唤起的图像既然独立于词的意义，便会在同样的套语之下，随着时代与民族而变化。",
+          "referents_zh": "leur sens回指词语意义；identité des formules是形式相同，不等意义或反应相同。",
+          "quantifiers_connectives_zh": "étant把独立性当背景前提，varient给变化；时代/群体并列，不能当随机分组。",
+          "inference_and_hidden_bridge_zh": "变化说明词形不足以唯一决定理解，但不必证明图像与一切意义独立；图像也可能是随语境变化的意义组成。",
+          "descriptive_to_normative_zh": "原文peuple按历史语境译民族，不据此自然化固定心理本质。",
+          "context_and_counterevidence_zh": "P010又把图像变化和附加意义变化并列；P013谈当时意义，支持区分固定词义与实际理解的解释选择。",
+          "modern_testability_zh": "需要固定词形但变语境/受众的比较来澄清，并另定意义概念；不能由变化推出全然无语义关系。",
+          "sentence_id": "B2C2-P008-S01-a29713fe9293",
+          "paragraph_anchor": "B2C2-P008",
+          "ordinal_in_paragraph": 1,
+          "exact_text_fr": "Les images évoquées par les mots étant indépendantes de leur sens, varient d'âge en âge, de peuple à peuple, sous l'identité des formules.",
+          "sha256": "a29713fe9293b2408c88cb356063db9a16bc460fe49b33402d0b465d15740adb",
+          "span_codepoints": {
+            "start_inclusive": 0,
+            "end_exclusive": 138
+          },
+          "source_id": "S01"
+        },
+        {
+          "translation_zh": "某些图像暂时依附于某些词：词不过是让它们出现的呼叫按钮。",
+          "referents_zh": "certaines images与certains mots成对而非一一永久对应；les指图像。",
+          "quantifiers_connectives_zh": "transitoirement明确暂时；ne...que把词比作触发器，不能硬读为无论语境必触发的充分条件。",
+          "inference_and_hidden_bridge_zh": "按钮比喻省略了习得、语境和受众差异，适合提示符号/联想区分但不足以给出完整心理过程。",
+          "descriptive_to_normative_zh": "不把这个比喻改成实际操控受众的按钮设计或操作方法。",
+          "context_and_counterevidence_zh": "P009立刻允许无唤起与磨损；这个相邻反限不是来自我们新发现的现代反例。",
+          "modern_testability_zh": "可在一定条件中检词与联想的联系，条件失配时不作失败者无理性诊断；暂时并不等都很短暂。",
+          "sentence_id": "B2C2-P008-S02-8949a90cb8d8",
+          "paragraph_anchor": "B2C2-P008",
+          "ordinal_in_paragraph": 2,
+          "exact_text_fr": "À certains mots s'attachent transitoirement certaines images: le mot n'est que le bouton d'appel qui les fait apparaître.",
+          "sha256": "8949a90cb8d893a94cc8648faec398326545e1968aee49e686cfce9583b8e518",
+          "span_codepoints": {
+            "start_inclusive": 139,
+            "end_exclusive": 260
+          },
+          "source_id": "S01"
+        },
+        {
+          "translation_zh": "并非所有词语和套语都有唤起图像的力量；有些曾经唤起图像，后来却耗损了，心中不再被唤起任何东西。",
+          "referents_zh": "il en est指其中一些词/套语；après en avoir évoqué的en指图像。",
+          "quantifiers_connectives_zh": "Tous...ne...pas是部分否定，不是所有词都无效；après给曾有→后无时间变化；plus rien强但在所述耗损类中。",
+          "inference_and_hidden_bridge_zh": "作者承认并非所有词都有唤图力，并说有些曾有效而后耗损；前一部分没有断言从最初就无效。不能以任一无效词直接推翻其有时/某些命题，耗损条件仍待说明。",
+          "descriptive_to_normative_zh": "耗损是作者解释标签，不等已实测的熟悉化或语义饱和机制，不能偷换现代术语。",
+          "context_and_counterevidence_zh": "把P006强独立/P007作用放回本句，理论不是最简单的任意口号永远有效。",
+          "modern_testability_zh": "若耗损只由失效来识别再解释失效，会有循环风险；需独立时间/语境指标才能预测而不事后重命名。",
+          "sentence_id": "B2C2-P009-S01-e9a8246933b4",
+          "paragraph_anchor": "B2C2-P009",
+          "ordinal_in_paragraph": 1,
+          "exact_text_fr": "Tous les mots et toutes les formules ne possèdent pas [p. 92] la puissance d'évoquer des images; et il en est qui, après en avoir évoqué, s'usent et ne réveillent plus rien dans l'esprit.",
+          "sha256": "e9a8246933b410284e0682da6ea111309e20510b333e4e27e3db4184d5bd4466",
+          "span_codepoints": {
+            "start_inclusive": 0,
+            "end_exclusive": 187
+          },
+          "source_id": "S01"
+        },
+        {
+          "translation_zh": "它们于是成为空洞的声音，其主要用处，是免去使用者思考的义务。",
+          "referents_zh": "Ils指前句失去唤起作用的词/套语；celui是使用者，未必是前段被打动的听者。",
+          "quantifiers_connectives_zh": "alors承接变化，principale是主要非唯一；义务是作者的规范性修辞。",
+          "inference_and_hidden_bridge_zh": "失去图像唤起并不自动证明使用者没思考；熟练惯用语也可服务沟通协调等功能，需区别空转与省力的判断。",
+          "descriptive_to_normative_zh": "从效果衰退转为贬评思考懒惰，描述/规范层发生转换；不替作者扩大到全部熟语使用者。",
+          "context_and_counterevidence_zh": "词对听者无旧联想，与使用者借公式回避论证是两个过程，本句连接需要证据。",
+          "modern_testability_zh": "需观察理解、解释能力和使用目的，而非只见熟语便推断缺乏思想。",
+          "sentence_id": "B2C2-P009-S02-3ad6e1e92ae7",
+          "paragraph_anchor": "B2C2-P009",
+          "ordinal_in_paragraph": 2,
+          "exact_text_fr": "Ils deviennent alors de vains sons, dont l'utilité principale est de dispenser celui qui les emploie de l'obligation de penser.",
+          "sha256": "3ad6e1e92ae7c14585bf979891c731ebf61dc3d062e360995aa5de866c122d75",
+          "span_codepoints": {
+            "start_inclusive": 188,
+            "end_exclusive": 315
+          },
+          "source_id": "S01"
+        },
+        {
+          "translation_zh": "只凭年轻时学到的一小套公式和陈词滥调，我们便有走过一生所需的一切，不必再费力思考任何事情。",
+          "referents_zh": "nous是作者将自己/读者纳入的泛称修辞，不是抽样结果；lieux communs此处带贬义。",
+          "quantifiers_connectives_zh": "tout ce qu’il faut、sur quoi que ce soit把无思考范围极化，宜识别讽刺/夸张而非不加判断地当终身认知实验结论。",
+          "inference_and_hidden_bridge_zh": "修辞提示惯性思维风险有价值；但生活依靠惯用表达不证明所有实际任务完全无思考，必要区分讽刺警告与经验全称。",
+          "descriptive_to_normative_zh": "自含nous不等作者谦逊已证，也不推其私人动机；分析措辞如何招读者反省。",
+          "context_and_counterevidence_zh": "从P006群众受词影响走到普遍使用者的思想习惯，研究对象扩大；需保留这种视角转换。",
+          "modern_testability_zh": "可对具体场景中的解释/纠错能力提出可检问题，但不据这一夸张句判断任何现实个人思想状态。",
+          "sentence_id": "B2C2-P009-S03-3f066c5c8a70",
+          "paragraph_anchor": "B2C2-P009",
+          "ordinal_in_paragraph": 3,
+          "exact_text_fr": "Avec un petit stock de formules et de lieux communs appris dans la jeunesse, nous possédons tout ce qu'il faut pour traverser la vie sans la fatigante nécessité d'avoir à réfléchir sur quoi que ce soit.",
+          "sha256": "3f066c5c8a7060edd878f963a769ec1312591813b72885a2cedd9f28791b8d78",
+          "span_codepoints": {
+            "start_inclusive": 316,
+            "end_exclusive": 518
+          },
+          "source_id": "S01"
+        }
+      ]
+    }
+  ],
+  "complete_context_paragraphs": [
+    {
+      "id": "B2C2-P005",
+      "text": "En étudiant l'imagination des foules, nous avons vu qu'elle est impressionnée surtout par des images. Ces images, on n'en dispose pas toujours, mais il est possible de les évoquer par l'emploi judicieux des mots et des formules. Maniés avec art, ils possèdent vraiment la puissance mystérieuse que leur attribuaient jadis les adeptes de la magie. Ils font naître dans l'âme des foules les plus formidables tempêtes, et savent aussi les calmer. On élèverait une pyramide beaucoup plus [p. 91] haute que celle du vieux Khéops avec les seuls ossements des hommes victimes de la puissance des mots et des formules.",
+      "sha256": "0d850372fd40b2e9d5859b13df12f5847e8d4f9c65d8cde8b7469dfb5f3703a5"
+    },
+    {
+      "id": "B2C2-P006",
+      "text": "La puissance des mots est liée aux images qu'ils évoquent et tout à fait indépendante de leur signification réelle. Ce sont parfois ceux dont le sens est le plus mal défini qui possèdent le plus d'action. Tels par exemple, les termes: démocratie, socialisme, égalité, liberté, etc., dont le sens est si vague que de gros volumes ne suffisent pas à le préciser. Et pourtant il est certain qu'une puissance vraiment magique s'attache à leurs brèves syllabes, comme si elles contenaient la solution de tous les problèmes. Ils synthétisent les aspirations inconscientes les plus diverses et l'espoir de leur réalisation.",
+      "sha256": "7ffd2944bbc2a065b740391b1fa6e7d347893f5b5c975c8d6f3c416c47c3db66"
+    },
+    {
+      "id": "B2C2-P007",
+      "text": "La raison et les arguments ne sauraient lutter contre certains mots et certaines formules. On les prononce avec recueillement devant les foules; et, dès qu'ils ont été prononcés, les visages deviennent respectueux et les fronts s'inclinent. Beaucoup les considèrent comme des forces de la nature, des puissances surnaturelles. Ils évoquent dans les âmes des images grandioses et vagues, mais le vague même qui les estompe augmente leur mystérieuse puissance. Ils sont les divinités mystérieuses cachées derrière le tabernacle et dont le dévot ne s'approche qu'en tremblant.",
+      "sha256": "0a68b3e2393293c0ab64c171daed70ccd2ed4373d8cde6edd84c2d87c3fc04cf"
+    },
+    {
+      "id": "B2C2-P008",
+      "text": "Les images évoquées par les mots étant indépendantes de leur sens, varient d'âge en âge, de peuple à peuple, sous l'identité des formules. À certains mots s'attachent transitoirement certaines images: le mot n'est que le bouton d'appel qui les fait apparaître.",
+      "sha256": "36028f39eee12239c9fcbef4da71cd5be12911678271613d40db635257a630d5"
+    },
+    {
+      "id": "B2C2-P009",
+      "text": "Tous les mots et toutes les formules ne possèdent pas [p. 92] la puissance d'évoquer des images; et il en est qui, après en avoir évoqué, s'usent et ne réveillent plus rien dans l'esprit. Ils deviennent alors de vains sons, dont l'utilité principale est de dispenser celui qui les emploie de l'obligation de penser. Avec un petit stock de formules et de lieux communs appris dans la jeunesse, nous possédons tout ce qu'il faut pour traverser la vie sans la fatigante nécessité d'avoir à réfléchir sur quoi que ce soit.",
+      "sha256": "5e476e2c8a130bcc998eab6ffd011454b67a67208e895b6bfdf70aa5b173ff17"
+    },
+    {
+      "id": "B2C2-P010",
+      "text": "Si l'on considère une langue déterminée, on voit que les mots dont elle se compose changent assez lentement dans le cours des âges; mais ce qui change sans cesse, ce sont les images qu'ils évoquent ou le sens qu'on y attache; et c'est pourquoi je suis arrivé, dans un autre ouvrage, à cette conclusion que la traduction complète d'une langue, surtout quand il s'agit de peuples morts, est chose totalement impossible. Que faisons-nous, en réalité, quand nous substituons un terme français à un terme latin, grec ou sanscrit, ou même quand nous cherchons à comprendre un livre écrit dans notre propre langue il y a deux ou trois siècles? Nous substituons simplement les images et les idées que la vie moderne a mises dans notre intelligence, aux notions et aux images absolument différentes que la vie ancienne avait fait naître dans l'âme de races soumises à des conditions d'existence sans analogie avec les nôtres. Quand les hommes de la Révolution croyaient copier les Grecs et les Romains, que faisaient-ils, sinon donner à des mots anciens un sens que ceux-ci n'eurent jamais. Quelle ressemblance pouvait-il exister entre les institutions des Grecs et celles que désignent de nos jours les mots correspondants? Qu'était alors une république, [p. 93] sinon une institution essentiellement aristocratique formée d'une réunion de petits despotes dominant une foule d'esclaves maintenus dans la plus absolue sujétion. Ces aristocraties communales, basées sur l'esclavage, n'auraient pu exister un instant sans lui.",
+      "sha256": "ea4272bd49ff2da4e75b0037376479e2b96d7554ec6b43f8eb86a2fa09f6b6d4"
+    },
+    {
+      "id": "B2C2-P011",
+      "text": "Et le mot liberté, que pouvait-il signifier de semblable à ce que nous comprenons aujourd'hui, à une époque où la possibilité de la liberté de penser n'était même pas soupçonnée, et où il n'y avait pas de forfait plus grand et plus rare que de discuter les dieux, les lois et les coutumes de la cité? Un mot comme celui de patrie, que signifiait-il dans l'âme d'un Athénien ou d'un Spartiate, sinon le culte d'Athènes ou de Sparte, et nullement celui de la Grèce, composée de cités rivales et toujours en guerre. Le même mot de patrie, quel sens avait-il chez les anciens Gaulois divisés en tribus rivales, de races, de langues et de religions différentes, que César vainquit facilement parce qu'il eut toujours parmi elles des alliées. Rome seule donna à la Gaule une patrie en lui donnant l'unité politique et religieuse. Sans même remonter si loin, et en reculant de deux siècles à peine, croit-on que le même mot de patrie était conçu comme aujourd'hui par des princes français, tels que le grand Condé, s'alliant à l'étranger contre leur souverain? Et le même mot encore n'avait-il pas un sens bien différent du sens moderne pour les émigrés, qui croyaient obéir aux lois de l'honneur en combattant la France, et qui à leur point de vue y obéissaient en effet, puisque la loi féodale liait le vassal au seigneur et non à la terre, et que là où était le souverain, là était la vraie patrie.",
+      "sha256": "6d797f6eb177423066a47bff85b3c676de196fc00ae968398c5813e8fecc04b9"
+    },
+    {
+      "id": "B2C2-P012",
+      "text": "Nombreux sont les mots dont le sens a ainsi profondément [p. 94] changé d'âge en âge, et que nous ne pouvons arriver à comprendre comme on les comprenait jadis qu'après un long effort. On a dit avec raison qu'il faut beaucoup de lecture pour arriver seulement à concevoir ce que signifiaient pour nos arrière-grands-pères des mots tels que le roi et la famille royale. Qu'est-ce alors pour des termes plus complexes encore?",
+      "sha256": "3594089a4001e774798cd1b8aea53850799ce9541454bf8df082b7dfdafc57d9"
+    },
+    {
+      "id": "B2C2-P013",
+      "text": "Les mots n'ont donc que des significations mobiles et transitoires, changeantes d'âge en âge et de peuple à peuple; et, quand nous voulons agir par eux, sur la foule, ce qu'il faut savoir, c'est le sens qu'ils ont pour elle à un moment donné, et non celui qu'ils eurent jadis ou qu'ils peuvent avoir pour des individus de constitution mentale différente.",
+      "sha256": "163d00ecb39ce27e8d94d1c228c2f347165c68f7882e66b28bc97f021c1268c9"
+    }
+  ],
+  "limits_zh": "保留parfois/certains/暂时/耗损，不把意义定义之争等同传播效果真假；不提供现实定向操纵指南。"
+}

@@ -1,0 +1,26 @@
+digraph G { graph [rankdir=TB,bgcolor="white"];node [shape=box,style="rounded,filled",fillcolor="#eaf4f4",fontname="Noto Sans CJK SC"];edge [fontname="Noto Sans CJK SC",fontsize=10];
+"N13-MEANING" [label="真实意义未定义：两种解释选择\nB2C2-P006"];
+"N13-LINK" [label="图像关联≠必要充分机制\nB2C2-P006"];
+"N13-SOMETIMES" [label="有时最模糊，非普遍单调\nB2C2-P006"];
+"N13-MAGIC" [label="仿佛全能与真正有效不同\nB2C2-P006"];
+"N13-DESIRE" [label="共享词形可承载多样愿望\nB2C2-P006"];
+"N13-CERTAIN" [label="某些词抗衡理性的范围\nB2C2-P007"];
+"N13-DISPLAY" [label="敬意姿态≠内在批判消失\nB2C2-P007"];
+"N13-VAGUE" [label="模糊增强说仍需独立指标\nB2C2-P007"];
+"N13-TIME" [label="同词异时/异受众的理解\nB2C2-P008"];
+"N13-BUTTON" [label="暂时触发比喻省略条件\nB2C2-P008"];
+"N13-FAILURE" [label="并非全有唤图力；曾有效而后耗损\nB2C2-P009"];
+"N13-USER" [label="听者效果转为使用者思考评价\nB2C2-P009"];
+"N13-MEANING" -> "N13-LINK" [label="N13-E01"];
+"N13-LINK" -> "N13-SOMETIMES" [label="N13-E02"];
+"N13-SOMETIMES" -> "N13-MAGIC" [label="N13-E03"];
+"N13-MAGIC" -> "N13-DESIRE" [label="N13-E04"];
+"N13-DESIRE" -> "N13-CERTAIN" [label="N13-E05"];
+"N13-CERTAIN" -> "N13-DISPLAY" [label="N13-E06"];
+"N13-DISPLAY" -> "N13-VAGUE" [label="N13-E07"];
+"N13-VAGUE" -> "N13-TIME" [label="N13-E08"];
+"N13-TIME" -> "N13-MEANING" [label="N13-E09"];
+"N13-TIME" -> "N13-BUTTON" [label="N13-E10"];
+"N13-BUTTON" -> "N13-FAILURE" [label="N13-E11"];
+"N13-FAILURE" -> "N13-USER" [label="N13-E12"];
+}

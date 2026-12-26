@@ -1,0 +1,186 @@
+{
+  "nodes": [
+    {
+      "id": "N11-PREMISE",
+      "type": "text",
+      "x": 0,
+      "y": 0,
+      "width": 380,
+      "height": 180,
+      "text": "兴奋后自动机：先置状态前提\nB3C2-P003\n编辑关系，非事件事实已核"
+    },
+    {
+      "id": "N11-NAME",
+      "type": "text",
+      "x": 430,
+      "y": 0,
+      "width": 380,
+      "height": 180,
+      "text": "似乎难称犯罪：心理命名\nB3C2-P003\n编辑关系，非事件事实已核"
+    },
+    {
+      "id": "N11-CUSTOM",
+      "type": "text",
+      "x": 860,
+      "y": 0,
+      "width": 380,
+      "height": 180,
+      "text": "保留旧术语不等赞成旧判准\nB3C2-P003\n编辑关系，非事件事实已核"
+    },
+    {
+      "id": "N11-ANALOGY",
+      "type": "text",
+      "x": 0,
+      "y": 230,
+      "width": 380,
+      "height": 180,
+      "text": "猛兽类比不替代人之能力证据\nB3C2-P003\n编辑关系，非事件事实已核"
+    },
+    {
+      "id": "N11-AFTER",
+      "type": "text",
+      "x": 430,
+      "y": 230,
+      "width": 380,
+      "height": 180,
+      "text": "事后义务信念≠当时无意识\nB3C2-P004\n编辑关系，非事件事实已核"
+    },
+    {
+      "id": "N11-HISTORY",
+      "type": "text",
+      "x": 860,
+      "y": 230,
+      "width": 380,
+      "height": 180,
+      "text": "历史故事被宣布为清楚证明\nB3C2-P005\n编辑关系，非事件事实已核"
+    },
+    {
+      "id": "N11-OPTIONS",
+      "type": "text",
+      "x": 0,
+      "y": 460,
+      "width": 380,
+      "height": 180,
+      "text": "不同建议/喝彩：非私人全体同意\nB3C2-P006\n编辑关系，非事件事实已核"
+    },
+    {
+      "id": "N11-JUDGE",
+      "type": "text",
+      "x": 430,
+      "y": 460,
+      "width": 380,
+      "height": 180,
+      "text": "判断/奖赏词：叙述层归因\nB3C2-P007\n编辑关系，非事件事实已核"
+    },
+    {
+      "id": "N11-ADAPT",
+      "type": "text",
+      "x": 860,
+      "y": 460,
+      "width": 380,
+      "height": 180,
+      "text": "工具调整≠充分反思自由\nB3C2-P007\n编辑关系，非事件事实已核"
+    },
+    {
+      "id": "N11-MECHANISM",
+      "type": "text",
+      "x": 0,
+      "y": 690,
+      "width": 380,
+      "height": 180,
+      "text": "作者宣告机制仍须桥接\nB3C2-P008\n编辑关系，非事件事实已核"
+    },
+    {
+      "id": "N11-NATURAL",
+      "type": "text",
+      "x": 430,
+      "y": 690,
+      "width": 380,
+      "height": 180,
+      "text": "自认正当/自然≠规范正当\nB3C2-P008\n编辑关系，非事件事实已核"
+    },
+    {
+      "id": "N11-LEGAL",
+      "type": "text",
+      "x": 860,
+      "y": 690,
+      "width": 380,
+      "height": 180,
+      "text": "心理分类与法律责任分层\nB3C2-P008\n编辑关系，非事件事实已核"
+    }
+  ],
+  "edges": [
+    {
+      "id": "N11-E01",
+      "fromNode": "N11-PREMISE",
+      "toNode": "N11-NAME",
+      "label": "N11-E01 / 前提强度决定分类推论"
+    },
+    {
+      "id": "N11-E02",
+      "fromNode": "N11-NAME",
+      "toNode": "N11-CUSTOM",
+      "label": "N11-E02 / 保留用语而拒心理判准"
+    },
+    {
+      "id": "N11-E03",
+      "fromNode": "N11-ANALOGY",
+      "toNode": "N11-NAME",
+      "label": "N11-E03 / 类比承担待证明桥梁"
+    },
+    {
+      "id": "N11-E04",
+      "fromNode": "N11-AFTER",
+      "toNode": "N11-PREMISE",
+      "label": "N11-E04 / 时间与概念不等价"
+    },
+    {
+      "id": "N11-E05",
+      "fromNode": "N11-HISTORY",
+      "toNode": "N11-OPTIONS",
+      "label": "N11-E05 / 故事作为例证进入"
+    },
+    {
+      "id": "N11-E06",
+      "fromNode": "N11-OPTIONS",
+      "toNode": "N11-JUDGE",
+      "label": "N11-E06 / 公共同意到个人判断尚有层级"
+    },
+    {
+      "id": "N11-E07",
+      "fromNode": "N11-JUDGE",
+      "toNode": "N11-ADAPT",
+      "label": "N11-E07 / 认知词与熟练调整需分别解释"
+    },
+    {
+      "id": "N11-E08",
+      "fromNode": "N11-ADAPT",
+      "toNode": "N11-PREMISE",
+      "label": "N11-E08 / 限制极强自动机解释但不单独反证"
+    },
+    {
+      "id": "N11-E09",
+      "fromNode": "N11-MECHANISM",
+      "toNode": "N11-PREMISE",
+      "label": "N11-E09 / 宣布清楚不能重复自证"
+    },
+    {
+      "id": "N11-E10",
+      "fromNode": "N11-MECHANISM",
+      "toNode": "N11-NATURAL",
+      "label": "N11-E10 / 解释自认正当不等赞同"
+    },
+    {
+      "id": "N11-E11",
+      "fromNode": "N11-NATURAL",
+      "toNode": "N11-LEGAL",
+      "label": "N11-E11 / 规范与心理命名不可混同"
+    },
+    {
+      "id": "N11-E12",
+      "fromNode": "N11-LEGAL",
+      "toNode": "N11-NAME",
+      "label": "N11-E12 / 章末回收命名策略"
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "nodes": [
+    {
+      "id": "N17-ONLY",
+      "type": "text",
+      "x": 0,
+      "y": 0,
+      "width": 380,
+      "height": 180,
+      "text": "只能图像思考→只受图像影响\nB1C3-P022\n信念/情绪/行动分层"
+    },
+    {
+      "id": "N17-OUTCOMES",
+      "type": "text",
+      "x": 430,
+      "y": 0,
+      "width": 380,
+      "height": 180,
+      "text": "恐惧/吸引/行动不是同一结果\nB1C3-P022\n信念/情绪/行动分层"
+    },
+    {
+      "id": "N17-THEATRE",
+      "type": "text",
+      "x": 860,
+      "y": 0,
+      "width": 380,
+      "height": 180,
+      "text": "混合媒介不能隔离唯一图像机制\nB1C3-P023\n信念/情绪/行动分层"
+    },
+    {
+      "id": "N17-BREAD",
+      "type": "text",
+      "x": 0,
+      "y": 230,
+      "width": 380,
+      "height": 180,
+      "text": "格言式历史背景不是需求普查\nB1C3-P023\n信念/情绪/行动分层"
+    },
+    {
+      "id": "N17-STRONGEST",
+      "type": "text",
+      "x": 430,
+      "y": 230,
+      "width": 380,
+      "height": 180,
+      "text": "跨类别最强需要比较尺度\nB1C3-P023\n信念/情绪/行动分层"
+    },
+    {
+      "id": "N17-KNOW",
+      "type": "text",
+      "x": 860,
+      "y": 230,
+      "width": 380,
+      "height": 180,
+      "text": "明知虚构可以与真实情绪共存\nB1C3-P023\n信念/情绪/行动分层"
+    },
+    {
+      "id": "N17-ACT",
+      "type": "text",
+      "x": 0,
+      "y": 460,
+      "width": 380,
+      "height": 180,
+      "text": "有时趋于行动不等必然已行动\nB1C3-P023\n信念/情绪/行动分层"
+    },
+    {
+      "id": "N17-STORY",
+      "type": "text",
+      "x": 430,
+      "y": 460,
+      "width": 380,
+      "height": 180,
+      "text": "故事多次讲述≠独立事件样本\nB1C3-P023\n信念/情绪/行动分层"
+    },
+    {
+      "id": "N17-INDEX",
+      "type": "text",
+      "x": 860,
+      "y": 460,
+      "width": 380,
+      "height": 180,
+      "text": "我认为是迹象：竞争解释仍开放\nB1C3-P023\n信念/情绪/行动分层"
+    },
+    {
+      "id": "N17-DIFFER",
+      "type": "text",
+      "x": 0,
+      "y": 690,
+      "width": 380,
+      "height": 180,
+      "text": "作用近似不直接证明信念混同\nB1C3-P023\n信念/情绪/行动分层"
+    }
+  ],
+  "edges": [
+    {
+      "id": "N17-E01",
+      "fromNode": "N17-ONLY",
+      "toNode": "N17-OUTCOMES",
+      "label": "N17-E01 / 能力前提与作用结果分层"
+    },
+    {
+      "id": "N17-E02",
+      "fromNode": "N17-OUTCOMES",
+      "toNode": "N17-THEATRE",
+      "label": "N17-E02 / 剧场混合输入不能识别排他性"
+    },
+    {
+      "id": "N17-E03",
+      "fromNode": "N17-THEATRE",
+      "toNode": "N17-BREAD",
+      "label": "N17-E03 / 历史背景非机制测量"
+    },
+    {
+      "id": "N17-E04",
+      "fromNode": "N17-BREAD",
+      "toNode": "N17-STRONGEST",
+      "label": "N17-E04 / 跨时代熟语不证明跨类别最强"
+    },
+    {
+      "id": "N17-E05",
+      "fromNode": "N17-STRONGEST",
+      "toNode": "N17-KNOW",
+      "label": "N17-E05 / 共同感动不等真假误认"
+    },
+    {
+      "id": "N17-E06",
+      "fromNode": "N17-KNOW",
+      "toNode": "N17-ACT",
+      "label": "N17-E06 / 识别与行为可能随条件变化"
+    },
+    {
+      "id": "N17-E07",
+      "fromNode": "N17-ACT",
+      "toNode": "N17-STORY",
+      "label": "N17-E07 / 有时倾向与转述事件分层"
+    },
+    {
+      "id": "N17-E08",
+      "fromNode": "N17-STORY",
+      "toNode": "N17-INDEX",
+      "label": "N17-E08 / 重复传述不提高独立证明力"
+    },
+    {
+      "id": "N17-E09",
+      "fromNode": "N17-INDEX",
+      "toNode": "N17-DIFFER",
+      "label": "N17-E09 / 机制解释需区分备选"
+    },
+    {
+      "id": "N17-E10",
+      "fromNode": "N17-DIFFER",
+      "toNode": "N17-KNOW",
+      "label": "N17-E10 / 相同反应可能保留信念区分"
+    },
+    {
+      "id": "N17-E11",
+      "fromNode": "N17-DIFFER",
+      "toNode": "N17-ONLY",
+      "label": "N17-E11 / 行为表现不能直接判能力上限"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+digraph G { graph [rankdir=TB,bgcolor="white"];node [shape=box,style="rounded,filled",fillcolor="#eaf4f4",fontname="Noto Sans CJK SC"];edge [fontname="Noto Sans CJK SC",fontsize=10];
+"N14-RESERVE" [label="不能绝对否认：保留两类可能\nB1C3-P016"];
+"N14-NAME" [label="逻辑标准收窄推理名称\nB1C3-P016"];
+"N14-ASSOC" [label="共同联想基础不定有效性\nB1C3-P017"];
+"N14-EXAMPLES" [label="故事的形式错误≠人群能力证据\nB1C3-P017"];
+"N14-GENERAL" [label="个案泛化与总体特征的桥\nB1C3-P018"];
+"N14-ONLY" [label="总采用/唯一有效是两强主张\nB1C3-P018"];
+"N14-ABILITY" [label="完全不理解不能靠命名证明\nB1C3-P018"];
+"N14-CONTEXT" [label="现场影响与书面论据评价\nB1C3-P018"];
+"N14-IMAGE" [label="唤起图像能力需独立识别\nB1C3-P018"];
+"N14-GOAL" [label="若成功则达目的，不等真/善\nB1C3-P018"];
+"N14-RESERVE" -> "N14-NAME" [label="N14-E01"];
+"N14-NAME" -> "N14-ASSOC" [label="N14-E02"];
+"N14-ASSOC" -> "N14-EXAMPLES" [label="N14-E03"];
+"N14-EXAMPLES" -> "N14-GENERAL" [label="N14-E04"];
+"N14-GENERAL" -> "N14-ONLY" [label="N14-E05"];
+"N14-ONLY" -> "N14-ABILITY" [label="N14-E06"];
+"N14-ABILITY" -> "N14-NAME" [label="N14-E07"];
+"N14-ABILITY" -> "N14-CONTEXT" [label="N14-E08"];
+"N14-CONTEXT" -> "N14-IMAGE" [label="N14-E09"];
+"N14-IMAGE" -> "N14-GOAL" [label="N14-E10"];
+"N14-GOAL" -> "N14-RESERVE" [label="N14-E11"];
+}

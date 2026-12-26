@@ -1,0 +1,86 @@
+{
+  "scope": "Book-internal interpretation; edges are not empirical causal estimates",
+  "nodes": [
+    {
+      "id": "jury",
+      "label": "陪审保留\n相对可说服与制衡",
+      "anchors": [
+        "B3C3-P015",
+        "B3C3-P016"
+      ],
+      "status": "normative-comparison"
+    },
+    {
+      "id": "jury-limit",
+      "label": "零机会/从不动摇\n未获统计核验",
+      "anchors": [
+        "B3C3-P016"
+      ],
+      "status": "unsupported-universal"
+    },
+    {
+      "id": "suffrage",
+      "label": "普选保留\n实践理由非权利平等论",
+      "anchors": [
+        "B3C4-P024",
+        "B3C4-P026"
+      ],
+      "status": "practical-position"
+    },
+    {
+      "id": "elitism",
+      "label": "精英等级/危险预测\n并未在保留中撤回",
+      "anchors": [
+        "B3C4-P025"
+      ],
+      "status": "premise-needs-evidence"
+    },
+    {
+      "id": "alternative",
+      "label": "作者断言：限制选举不改善\n且必增集团暴政（待证）",
+      "anchors": [
+        "B3C4-P028",
+        "B3C4-P029"
+      ],
+      "status": "contextual-comparison"
+    },
+    {
+      "id": "distinction",
+      "label": "评价维度不同可相容\n但相容不等于事实已证",
+      "anchors": [
+        "B3C3-P016",
+        "B3C4-P024",
+        "B3C4-P025",
+        "B3C4-P026"
+      ],
+      "status": "editorial-analysis"
+    }
+  ],
+  "edges": [
+    {
+      "source": "jury",
+      "target": "distinction",
+      "type": "relative-choice"
+    },
+    {
+      "source": "jury-limit",
+      "target": "jury",
+      "type": "qualify-premise"
+    },
+    {
+      "source": "suffrage",
+      "target": "distinction",
+      "type": "practical-not-epistemic"
+    },
+    {
+      "source": "elitism",
+      "target": "suffrage",
+      "type": "retained-tension-not-automatic-contradiction"
+    },
+    {
+      "source": "alternative",
+      "target": "suffrage",
+      "type": "additional-context"
+    }
+  ]
+}

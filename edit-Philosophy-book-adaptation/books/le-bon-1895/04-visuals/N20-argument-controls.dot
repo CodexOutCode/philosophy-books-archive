@@ -1,0 +1,23 @@
+digraph G {graph [rankdir=TB,bgcolor="white"];node [shape=box,style="rounded,filled",fillcolor="#eaf4f4",fontname="Noto Sans CJK SC"];edge [fontname="Noto Sans CJK SC",fontsize=10];
+"N20-TIME" [label="只有某些时刻是心理群体\nB3C5-P048"];
+"N20-PERSON" [label="保个人性：可有好技术法律\nB3C5-P048"];
+"N20-DRAFT" [label="一人起草不等程序零贡献\nB3C5-P048"];
+"N20-BEST" [label="最好需要独立比较标准\nB3C5-P048"];
+"N20-AMEND" [label="坏修订条件不等集体必坏\nB3C5-P048"];
+"N20-ALL" [label="处处时时较差：强普遍比较\nB3C5-P048"];
+"N20-EXPERT" [label="专家暂时领袖不独证作用机制\nB3C5-P048"];
+"N20-ONEWAY" [label="单向作用须排除反馈\nB3C5-P048"];
+"N20-INSTIT" [label="机构防专制价值与任务质量分层\nB3C5-P049"];
+"N20-ELITE" [label="至少对精英理想：视角范围\nB3C5-P049"];
+"N20-TIME" -> "N20-PERSON" [label="N20-E01"];
+"N20-PERSON" -> "N20-DRAFT" [label="N20-E02"];
+"N20-DRAFT" -> "N20-BEST" [label="N20-E03"];
+"N20-BEST" -> "N20-AMEND" [label="N20-E04"];
+"N20-AMEND" -> "N20-ALL" [label="N20-E05"];
+"N20-ALL" -> "N20-TIME" [label="N20-E06"];
+"N20-DRAFT" -> "N20-EXPERT" [label="N20-E07"];
+"N20-EXPERT" -> "N20-ONEWAY" [label="N20-E08"];
+"N20-ONEWAY" -> "N20-INSTIT" [label="N20-E09"];
+"N20-INSTIT" -> "N20-ELITE" [label="N20-E10"];
+"N20-ELITE" -> "N20-BEST" [label="N20-E11"];
+}

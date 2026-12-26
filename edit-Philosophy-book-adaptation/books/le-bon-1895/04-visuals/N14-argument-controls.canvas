@@ -1,0 +1,162 @@
+{
+  "nodes": [
+    {
+      "id": "N14-RESERVE",
+      "type": "text",
+      "x": 0,
+      "y": 0,
+      "width": 380,
+      "height": 180,
+      "text": "不能绝对否认：保留两类可能\nB1C3-P016\n文本分析，非人群能力诊断"
+    },
+    {
+      "id": "N14-NAME",
+      "type": "text",
+      "x": 430,
+      "y": 0,
+      "width": 380,
+      "height": 180,
+      "text": "逻辑标准收窄推理名称\nB1C3-P016\n文本分析，非人群能力诊断"
+    },
+    {
+      "id": "N14-ASSOC",
+      "type": "text",
+      "x": 860,
+      "y": 0,
+      "width": 380,
+      "height": 180,
+      "text": "共同联想基础不定有效性\nB1C3-P017\n文本分析，非人群能力诊断"
+    },
+    {
+      "id": "N14-EXAMPLES",
+      "type": "text",
+      "x": 0,
+      "y": 230,
+      "width": 380,
+      "height": 180,
+      "text": "故事的形式错误≠人群能力证据\nB1C3-P017\n文本分析，非人群能力诊断"
+    },
+    {
+      "id": "N14-GENERAL",
+      "type": "text",
+      "x": 430,
+      "y": 230,
+      "width": 380,
+      "height": 180,
+      "text": "个案泛化与总体特征的桥\nB1C3-P018\n文本分析，非人群能力诊断"
+    },
+    {
+      "id": "N14-ONLY",
+      "type": "text",
+      "x": 860,
+      "y": 230,
+      "width": 380,
+      "height": 180,
+      "text": "总采用/唯一有效是两强主张\nB1C3-P018\n文本分析，非人群能力诊断"
+    },
+    {
+      "id": "N14-ABILITY",
+      "type": "text",
+      "x": 0,
+      "y": 460,
+      "width": 380,
+      "height": 180,
+      "text": "完全不理解不能靠命名证明\nB1C3-P018\n文本分析，非人群能力诊断"
+    },
+    {
+      "id": "N14-CONTEXT",
+      "type": "text",
+      "x": 430,
+      "y": 460,
+      "width": 380,
+      "height": 180,
+      "text": "现场影响与书面论据评价\nB1C3-P018\n文本分析，非人群能力诊断"
+    },
+    {
+      "id": "N14-IMAGE",
+      "type": "text",
+      "x": 860,
+      "y": 460,
+      "width": 380,
+      "height": 180,
+      "text": "唤起图像能力需独立识别\nB1C3-P018\n文本分析，非人群能力诊断"
+    },
+    {
+      "id": "N14-GOAL",
+      "type": "text",
+      "x": 0,
+      "y": 690,
+      "width": 380,
+      "height": 180,
+      "text": "若成功则达目的，不等真/善\nB1C3-P018\n文本分析，非人群能力诊断"
+    }
+  ],
+  "edges": [
+    {
+      "id": "N14-E01",
+      "fromNode": "N14-RESERVE",
+      "toNode": "N14-NAME",
+      "label": "N14-E01 / 命名区分是可能一致解释"
+    },
+    {
+      "id": "N14-E02",
+      "fromNode": "N14-NAME",
+      "toNode": "N14-ASSOC",
+      "label": "N14-E02 / 共同加工仍可有规范差异"
+    },
+    {
+      "id": "N14-E03",
+      "fromNode": "N14-ASSOC",
+      "toNode": "N14-EXAMPLES",
+      "label": "N14-E03 / 例子说明需分相关属性"
+    },
+    {
+      "id": "N14-E04",
+      "fromNode": "N14-EXAMPLES",
+      "toNode": "N14-GENERAL",
+      "label": "N14-E04 / 由例到全类另需代表性"
+    },
+    {
+      "id": "N14-E05",
+      "fromNode": "N14-GENERAL",
+      "toNode": "N14-ONLY",
+      "label": "N14-E05 / 特征总结加强为排除性"
+    },
+    {
+      "id": "N14-E06",
+      "fromNode": "N14-ONLY",
+      "toNode": "N14-ABILITY",
+      "label": "N14-E06 / 策略选择不证明能力上限"
+    },
+    {
+      "id": "N14-E07",
+      "fromNode": "N14-ABILITY",
+      "toNode": "N14-NAME",
+      "label": "N14-E07 / 名称规则不能自证经验断言"
+    },
+    {
+      "id": "N14-E08",
+      "fromNode": "N14-ABILITY",
+      "toNode": "N14-CONTEXT",
+      "label": "N14-E08 / 影响大小与逻辑评价不同层"
+    },
+    {
+      "id": "N14-E09",
+      "fromNode": "N14-CONTEXT",
+      "toNode": "N14-IMAGE",
+      "label": "N14-E09 / 现场描述引入图像解释"
+    },
+    {
+      "id": "N14-E10",
+      "fromNode": "N14-IMAGE",
+      "toNode": "N14-GOAL",
+      "label": "N14-E10 / 条件成功不识别唯一机制"
+    },
+    {
+      "id": "N14-E11",
+      "fromNode": "N14-GOAL",
+      "toNode": "N14-RESERVE",
+      "label": "N14-E11 / 效果尺度不替真值或能力尺度"
+    }
+  ]
+}

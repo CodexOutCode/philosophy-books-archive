@@ -1,0 +1,431 @@
+{
+  "schema_version": "1.0",
+  "title_zh": "断言与重复：效果、证成和例外",
+  "source": {
+    "id": "S01",
+    "url": "https://www.gutenberg.org/files/24007/24007-h/24007-h.htm",
+    "kind": "法文电子转录暂用，不是现代已验证影响规律"
+  },
+  "coverage": {
+    "new_complete_sentences": 18,
+    "previous_complete_sentences": 67,
+    "total_selected_complete_sentences": 85,
+    "full_book_coverage": false
+  },
+  "dossiers": [
+    {
+      "id": "N08-LB22-CONTINUOUS",
+      "parent_annotation_id": "LB-22",
+      "paragraph_anchors": [
+        "B2C3-P021",
+        "B2C3-P022",
+        "B2C3-P023",
+        "B2C3-P024"
+      ],
+      "paragraph_sha256_by_anchor": {
+        "B2C3-P021": "912c61a6f9b3edf200479c81a427db0d53046a631c4794c8c1a3b9a73ecc92d3",
+        "B2C3-P022": "1afeba7d16eb34e1740b95c0f0c086fdbf15d511343e1c8dd95bcbd41bdc0841",
+        "B2C3-P023": "2aefd158b1438fd08cf821b8b1fd9a046131a115f8e56143d4e9a152f993ef53",
+        "B2C3-P024": "b433f38dd10cf24754585dd7a1660c506b4e4f522d7b99cafc1e22636f9814c6"
+      },
+      "sentence_count": 18,
+      "sentences": [
+        {
+          "translation_zh": "但若要使思想和信念进入群体的心中，例如现代社会理论，领袖所用的办法就不同了。",
+          "referents_zh": "Mais对照P020短时行动；différents所比较的是领袖办法，不是不同人群天生机制。",
+          "quantifiers_connectives_zh": "quand限定任务；例如社会理论不把范围限于政治，也不等于现代每种理论。",
+          "inference_and_hidden_bridge_zh": "作者先分短时行动与较持久信念；不能把前段快速示范的效果直接充当本段信念形成证据。",
+          "descriptive_to_normative_zh": "此处描述领袖作用，本项目分析其论证，不把它写成实施定向操纵建议。",
+          "context_and_counterevidence_zh": "P020还有预先条件和声望，P021并未重述，不可自动假定那些条件对新目标已消失。",
+          "modern_testability_zh": "分别定义行为、接受一个主张、稳定信念，避免用某一次行动替代持续相信。",
+          "sentence_id": "B2C3-P021-S01-12172d3dde69",
+          "paragraph_anchor": "B2C3-P021",
+          "ordinal_in_paragraph": 1,
+          "exact_text_fr": "Mais quand il s'agit de faire pénétrer des idées et des croyances dans l'esprit des foules—les théories sociales modernes, par exemple—les procédés des meneurs sont différents.",
+          "sha256": "12172d3dde6969df63613b75f09bf69a529dcc605dfa319d8aa4afb899993788",
+          "span_codepoints": {
+            "start_inclusive": 0,
+            "end_exclusive": 176
+          },
+          "source_id": "S01"
+        },
+        {
+          "translation_zh": "他们主要采用三种很明确的办法：断言、重复、传染。",
+          "referents_zh": "Ils指领袖；contagion为作者机制词，不表示已经证明与微生物传播同机制。",
+          "quantifiers_connectives_zh": "principalement是主要而非只有；后文seules更强，应保留层次差异。",
+          "inference_and_hidden_bridge_zh": "罗列三名称不提供操作定义或独立因果贡献，且三者可能重叠而非互斥过程。",
+          "descriptive_to_normative_zh": "对描述进行分类批评，不提供目标群体、投放或操作步骤。",
+          "context_and_counterevidence_zh": "P025的微生物/动物类比只作邻文，不在本轮延伸为疾病讨论。",
+          "modern_testability_zh": "问各变量如何分辨及何种观察可使某机制失效；名称本身不是可检验模型。",
+          "sentence_id": "B2C3-P021-S02-5fb0dd29895a",
+          "paragraph_anchor": "B2C3-P021",
+          "ordinal_in_paragraph": 2,
+          "exact_text_fr": "Ils ont principalement recours à trois procédés très nets: l'affirmation, la répétition, la contagion.",
+          "sha256": "5fb0dd29895a118eb9b8214453aaac364e5ab29adb8733fba770b1b29e4bb3a8",
+          "span_codepoints": {
+            "start_inclusive": 177,
+            "end_exclusive": 279
+          },
+          "source_id": "S01"
+        },
+        {
+          "translation_zh": "这些办法起作用相当缓慢，但其效果一旦产生，就非常持久。",
+          "referents_zh": "en回指三种办法；cette action继续总称，不是单独重复频次。",
+          "quantifiers_connectives_zh": "assez lente与fort durables无时长；une fois produits条件于效果已出现，不声称每次都成功。",
+          "inference_and_hidden_bridge_zh": "只对已成功者谈持久可能遗漏未形成或快速消退的情形；形成概率和形成后的保持是不同问题。",
+          "descriptive_to_normative_zh": "持久不等于正确或有价值，不能以稳定性代替真理判断。",
+          "context_and_counterevidence_zh": "后文反向报刊可干扰确信，提示持久需限定信息环境，不是不可改变。",
+          "modern_testability_zh": "定义测量时间、失访/失败样本及衰退；本段未给数据，不能替作者填定量规律。",
+          "sentence_id": "B2C3-P021-S03-c7b183192006",
+          "paragraph_anchor": "B2C3-P021",
+          "ordinal_in_paragraph": 3,
+          "exact_text_fr": "L'action en est assez lente, mais les effets de cette action une fois produits sont fort durables.",
+          "sha256": "c7b1831920068d6fcf389030ce3c5314a1e2c8434a9a2f572bbb4b6229a6ce39",
+          "span_codepoints": {
+            "start_inclusive": 280,
+            "end_exclusive": 378
+          },
+          "source_id": "S01"
+        },
+        {
+          "translation_zh": "不带任何推理和证据的简单断言，是让一种思想进入群体心中最可靠的办法之一。",
+          "referents_zh": "dégagée修饰断言；faire pénétrer可能是进入意识或被接受，尚未等同已成为确信。",
+          "quantifiers_connectives_zh": "un des plus sûrs是最高级之一；tout排除推理和证据，不是仅压缩篇幅。",
+          "inference_and_hidden_bridge_zh": "要支持最可靠，需要与有证据/推理的表达作可比比较；历史广告例本身不提供这种比较。",
+          "descriptive_to_normative_zh": "这是作者对影响手段的效力判断，不是本项目认可无证断言的规范建议。",
+          "context_and_counterevidence_zh": "P023追加必须重复，说明本句的可靠性并非无条件充分；不能截此句当万能效果定律。",
+          "modern_testability_zh": "固定来源信誉、内容与既有立场再比较结果；不把更易记住就当更相信。",
+          "sentence_id": "B2C3-P022-S01-dc4cf83ef63a",
+          "paragraph_anchor": "B2C3-P022",
+          "ordinal_in_paragraph": 1,
+          "exact_text_fr": "L'affirmation pure et simple, dégagée de tout raisonnement et de toute preuve, est un des plus sûrs moyens de faire pénétrer une idée dans l'esprit des foules.",
+          "sha256": "dc4cf83ef63a9f811a18358abb66f0d35586899cadb2775f547dc24458387f03",
+          "span_codepoints": {
+            "start_inclusive": 0,
+            "end_exclusive": 159
+          },
+          "source_id": "S01"
+        },
+        {
+          "translation_zh": "断言越简短，越没有任何证据和证明的外观，它就越具有权威。",
+          "referents_zh": "elle指断言；autorité为作者效果词，不能未经定义等同准确性或强制权力。",
+          "quantifiers_connectives_zh": "三重plus把简短和缺证明外观共同联系权威，未分别识别两因素。",
+          "inference_and_hidden_bridge_zh": "简短、来源地位、熟悉度与无证据可共变；缺证据未必是权威原因，例证不能拆开这些桥梁。",
+          "descriptive_to_normative_zh": "批判对象是无证据更权威的推广，不声称短句必然虚假或长证明必然有效。",
+          "context_and_counterevidence_zh": "P022首句去掉推理证据，本句又说无证明外观；实际无证据与呈现形式不同。",
+          "modern_testability_zh": "分别界定实际证据和表面线索，比较可识别而非混合操纵；本项目只给检验边界，不给真实影响方案。",
+          "sentence_id": "B2C3-P022-S02-fed68f8b0826",
+          "paragraph_anchor": "B2C3-P022",
+          "ordinal_in_paragraph": 2,
+          "exact_text_fr": "Plus l'affirmation est concise, plus elle est dépourvue de toute apparence de preuves et de démonstration, plus elle a d'autorité.",
+          "sha256": "fed68f8b082659e1ddc9b602d6004ac7ce144b57014590f4652b71c3fe21a770",
+          "span_codepoints": {
+            "start_inclusive": 160,
+            "end_exclusive": 290
+          },
+          "source_id": "S01"
+        },
+        {
+          "translation_zh": "各个时代的宗教书籍和法典，一向都采取简单断言的方式。",
+          "referents_zh": "codes为法典；书籍体裁被总称，不等于逐页内容同质。",
+          "quantifiers_connectives_zh": "tous les âges与toujours构成宽泛历史全称；simple也未明确是否允许解释或叙事。",
+          "inference_and_hidden_bridge_zh": "规范性条款本可直接规定行为，不以论证段形式出现并不自动无正当理由；宗教书籍内部也有多种文本功能，需逐项举证而非凭类型。",
+          "descriptive_to_normative_zh": "区分规范颁布、信仰表达与经验事实断言；不能用同一句式当作同一认识论地位。",
+          "context_and_counterevidence_zh": "该句被拿来支持传播效力，但体裁惯例不直接证明读者心理机制。",
+          "modern_testability_zh": "有限文本反例可限制字面全称；本轮不开展所有宗教/法律史穷查，也不提供现行法律意见。",
+          "sentence_id": "B2C3-P022-S03-405d86a0b7af",
+          "paragraph_anchor": "B2C3-P022",
+          "ordinal_in_paragraph": 3,
+          "exact_text_fr": "Les livres religieux et les codes de tous les âges ont toujours procédé par simple affirmation.",
+          "sha256": "405d86a0b7af2279754c435304f36db749f3295b6c41d2d3cfe408cf3b82ba0d",
+          "span_codepoints": {
+            "start_inclusive": 291,
+            "end_exclusive": 386
+          },
+          "source_id": "S01"
+        },
+        {
+          "translation_zh": "要为某种政治事业辩护的政治家，以及用广告推广产品的实业家，都知道断言的价值。",
+          "referents_zh": "savent为作者对实践者知识的归因；两个职业群体并无调查样本。",
+          "quantifiers_connectives_zh": "quelconque宽泛修饰政治事业；没有给多少人、哪些条件与失败例。",
+          "inference_and_hidden_bridge_zh": "实践者使用某方法不等于方法在可比条件下最有效；习惯、成本、制度环境也可能影响使用。",
+          "descriptive_to_normative_zh": "行业权威是一种修辞支持，不该替代结果证据；不以职业本身贬低或称恶意。",
+          "context_and_counterevidence_zh": "前面宗教/法典与这里政治/商业都是跨领域类比，需保留各自制度差异。",
+          "modern_testability_zh": "检验需可观察结果及替代解释，不能只搜成功广告充当普遍证明。",
+          "sentence_id": "B2C3-P022-S04-aff47a7954ff",
+          "paragraph_anchor": "B2C3-P022",
+          "ordinal_in_paragraph": 4,
+          "exact_text_fr": "Les hommes d'État appelés à défendre une cause politique quelconque, les industriels propageant leurs produits par l'annonce, savent la valeur de l'affirmation.",
+          "sha256": "aff47a7954ff0088f0a07993978ab37f79f99db868f158bdbef4b970da069bfc",
+          "span_codepoints": {
+            "start_inclusive": 387,
+            "end_exclusive": 547
+          },
+          "source_id": "S01"
+        },
+        {
+          "translation_zh": "不过，断言只有在不断重复、而且尽可能用同样措辞时，才有真正影响。",
+          "referents_zh": "affirmation为被重复主张；réelle的影响阈值未定义。",
+          "quantifiers_connectives_zh": "ne...que标必要条件而非充分；constamment强频率，le plus possible容许措辞不完全一致。",
+          "inference_and_hidden_bridge_zh": "不重复就没有真实影响的必要性强于重复有时增强效果；后者研究不能自动证前者。",
+          "descriptive_to_normative_zh": "不能将此转成频率建议或以效果目标替代批判阅读。",
+          "context_and_counterevidence_zh": "P022称最可靠之一，P023却加条件；可能是展开条件而非自相矛盾。",
+          "modern_testability_zh": "需要能区分单次有效、重复无效、重复反感的观察；本段未给确定阈值或剂量。",
+          "sentence_id": "B2C3-P023-S01-64d0489f78ce",
+          "paragraph_anchor": "B2C3-P023",
+          "ordinal_in_paragraph": 1,
+          "exact_text_fr": "L'affirmation n'a cependant d'influence réelle qu'à la condition d'être constamment répétée, et, le plus possible, dans les mêmes termes.",
+          "sha256": "64d0489f78ce39f08f0cd09e258c9d9b567a5cd1586c414bbfe21fecb213813c",
+          "span_codepoints": {
+            "start_inclusive": 0,
+            "end_exclusive": 137
+          },
+          "source_id": "S01"
+        },
+        {
+          "translation_zh": "我想，是拿破仑说过，真正重要的修辞手段只有一种，那就是重复。",
+          "referents_zh": "je crois表达作者对引语归属的不确定；qui a dit归属拿破仑，不能删其保留。",
+          "quantifiers_connectives_zh": "une seule是引语里的排他性修辞，不自动是研究结论。",
+          "inference_and_hidden_bridge_zh": "借名人说法为重复增权威不构成效果检验；引语真实性本轮未独立核查，必须保留归属未定。",
+          "descriptive_to_normative_zh": "作者对来源有保留是需要正面保留的谨慎，不能将本句说成装作已确证。",
+          "context_and_counterevidence_zh": "与P024来源逐渐被遗忘的说法形成可比较主题，但作者这里明确不确定，不能因此推其本人已被重复欺骗。",
+          "modern_testability_zh": "只检验本处确有je crois；未来若核引语需独立出处，不扩本轮为拿破仑语录考据。",
+          "sentence_id": "B2C3-P023-S02-2bb75bf4af1c",
+          "paragraph_anchor": "B2C3-P023",
+          "ordinal_in_paragraph": 2,
+          "exact_text_fr": "C'est Napoléon, je crois, qui a dit qu'il n'y a qu'une seule figure sérieuse de rhétorique, la répétition.",
+          "sha256": "2bb75bf4af1c3828c4d5d2c0409b905d45265a5c65e002893f1f26d850c1a920",
+          "span_codepoints": {
+            "start_inclusive": 138,
+            "end_exclusive": 244
+          },
+          "source_id": "S01"
+        },
+        {
+          "translation_zh": "被断言的事情，经重复在人的心中固定下来，最终被当作已经证明的真理接受。",
+          "referents_zh": "ils指前述心智/人们的接受；une vérité démontrée是被当作的地位，不是作者说重复真的证明命题。",
+          "quantifiers_connectives_zh": "arrive/finissent是过程结果语言，未列失败率或边界。",
+          "inference_and_hidden_bridge_zh": "从接触到固定再到视为已证，是多个层次；可记忆、可提取和相信并不等同。",
+          "descriptive_to_normative_zh": "此句可以读作警告证成被熟悉替代，不能误说作者在逻辑上认同重复等于证明。",
+          "context_and_counterevidence_zh": "与P024来源混淆及反向报道联读；现有LB-22已指出熟悉非证实，本轮新增逐句条件，不重算发现。",
+          "modern_testability_zh": "测区分识别、主观真判断、证据感与来源记忆，不能只一个总分就声称全机制已证。",
+          "sentence_id": "B2C3-P023-S03-6ec46bbe27fb",
+          "paragraph_anchor": "B2C3-P023",
+          "ordinal_in_paragraph": 3,
+          "exact_text_fr": "La chose affirmée arrive, par la répétition, à s'établir dans les esprits au point qu'ils finissent par l'accepter comme une vérité démontrée.",
+          "sha256": "6ec46bbe27fbe8ca4b8f928cc99768abca25f066567c44efbd3d5c6992cb0d1b",
+          "span_codepoints": {
+            "start_inclusive": 245,
+            "end_exclusive": 387
+          },
+          "source_id": "S01"
+        },
+        {
+          "translation_zh": "看到重复对最开明的头脑也多么有力，就容易理解它对群体的影响。",
+          "referents_zh": "On为泛指理解者；les plus éclairés与群体不是互斥样本类别。",
+          "quantifiers_connectives_zh": "à quel point强调程度，但没有估计；没有明确说人人同样受影响。",
+          "inference_and_hidden_bridge_zh": "从有学识者也受影响到群体有影响可提出可能性，不识别群体特有机制或人群间强度差。",
+          "descriptive_to_normative_zh": "不把这句过读成学识完全无关；本段没有重复P019的同样无能力措辞。",
+          "context_and_counterevidence_zh": "P021目标是信念；个体重复效应不必依赖现场聚集，可与作者跨媒介例子相容。",
+          "modern_testability_zh": "需区分个体效应、集体互动增量和任务相关知识；已有M05/M06不是全人群保证。",
+          "sentence_id": "B2C3-P024-S01-12568784285a",
+          "paragraph_anchor": "B2C3-P024",
+          "ordinal_in_paragraph": 1,
+          "exact_text_fr": "On comprend bien l'influence de la répétition sur les foules, en voyant à quel point elle est puissante sur les esprits les plus éclairés.",
+          "sha256": "12568784285ae613dd9053b05e179e529f3fe43ab84d337f6fb56891bc2d720c",
+          "span_codepoints": {
+            "start_inclusive": 0,
+            "end_exclusive": 138
+          },
+          "source_id": "S01"
+        },
+        {
+          "translation_zh": "这种力量来自反复出现的事情最终嵌入无意识的深层区域，而行动动机在那里形成。",
+          "referents_zh": "Cette puissance回指重复影响；où指所谓无意识深层区域，不是给出解剖位置。",
+          "quantifiers_connectives_zh": "vient de明确因果解释；finit par与s’incruster用过程/嵌入隐喻，未操作化。",
+          "inference_and_hidden_bridge_zh": "将效果命名为深层嵌入不独立证明机制；要区分可观察中介和比喻性解释，不能直接拿现代熟悉效应替代该无意识理论。",
+          "descriptive_to_normative_zh": "本项目不因术语古旧就自动判假，也不把隐喻当神经证据。",
+          "context_and_counterevidence_zh": "下一句转来源遗忘，是否由同一深层过程导致仍待桥接。",
+          "modern_testability_zh": "明确来源识别、熟悉、信念/行动等测量；没有机制指标时结论限于描述，不补脑区。",
+          "sentence_id": "B2C3-P024-S02-9605283de693",
+          "paragraph_anchor": "B2C3-P024",
+          "ordinal_in_paragraph": 2,
+          "exact_text_fr": "Cette puissance vient de ce que la chose répétée finit par s'incruster dans ces régions profondes de l'inconscient où s'élaborent les motifs de [p. 113] nos actions.",
+          "sha256": "9605283de693fa52237384721430d4851076396c4fdbdbed5dab3779f8a03856",
+          "span_codepoints": {
+            "start_inclusive": 139,
+            "end_exclusive": 304
+          },
+          "source_id": "S01"
+        },
+        {
+          "translation_zh": "过了一段时间，我们不再知道重复断言出自谁，并最终相信它。",
+          "referents_zh": "nous把作者和读者纳入一般人；auteur为断言来源，不一定单一真实创造者。",
+          "quantifiers_connectives_zh": "quelque temps没有时长；et连接两结果，不单靠语法证明遗忘必导致相信。",
+          "inference_and_hidden_bridge_zh": "来源遗忘可能影响证据评价，但记不起来源、错认多源和信念增加不是同一个变量；也可能忘来源却仍怀疑。",
+          "descriptive_to_normative_zh": "不能把普通遗忘道德化成愚蠢；应审计信息可追溯性而非贬低读者。",
+          "context_and_counterevidence_zh": "后文巧克力例显式写多处听到，是更具体的来源数量归因；“多源错觉”是本项目分析命名，非作者术语。",
+          "modern_testability_zh": "分别记录来源记忆准确性和真判断，并比较记得来源时的重复效应；不是以相关代因果。",
+          "sentence_id": "B2C3-P024-S03-3489301b0f25",
+          "paragraph_anchor": "B2C3-P024",
+          "ordinal_in_paragraph": 3,
+          "exact_text_fr": "Au bout de quelque temps, nous ne savons plus quel est l'auteur de l'assertion répétée, et nous finissons par y croire.",
+          "sha256": "3489301b0f250b242b66ec29cbf2d9972ec8ba9aae8bf55e629d25b481203726",
+          "span_codepoints": {
+            "start_inclusive": 305,
+            "end_exclusive": 424
+          },
+          "source_id": "S01"
+        },
+        {
+          "translation_zh": "广告惊人的力量由此而来。",
+          "referents_zh": "De là回指前面重复、无意识及来源遗忘的解释链。",
+          "quantifiers_connectives_zh": "étonnante为强度评价，无单位或比较基准。",
+          "inference_and_hidden_bridge_zh": "承接推论没有新增证据，若前面的机制桥未立，这个商业总体解释仍过宽。",
+          "descriptive_to_normative_zh": "这是对广告效果的作者判断，不是本项目宣传建议或广告伦理结论。",
+          "context_and_counterevidence_zh": "后面两个商品例一个讲确信、一个讲想试用，不能合成同一成功指标。",
+          "modern_testability_zh": "分清记忆、相信、意向和实际行为；存在广告不等于每一种效果成立。",
+          "sentence_id": "B2C3-P024-S04-cd509e69487f",
+          "paragraph_anchor": "B2C3-P024",
+          "ordinal_in_paragraph": 4,
+          "exact_text_fr": "De là la force étonnante de l'annonce.",
+          "sha256": "cd509e69487f7a59cfb2ce8a0219a0bd2d7694cb0a408532ff712f97a55b2c19",
+          "span_codepoints": {
+            "start_inclusive": 425,
+            "end_exclusive": 463
+          },
+          "source_id": "S01"
+        },
+        {
+          "translation_zh": "当我们读过一百次、一千次“最好的巧克力是X牌”时，就会以为曾从许多方面听过，并最终确信这一点。",
+          "referents_zh": "nous是假设式一般读者；X是占位，不是真实产品研究对象。",
+          "quantifiers_connectives_zh": "cent/mille为修辞数量，不能当剂量反应实验；quand未给何种人/信息环境。",
+          "inference_and_hidden_bridge_zh": "这里确实把重复接触误认多来源连到确信，可作机制假说；但没有比较同源标识、既有体验或反向信息。",
+          "descriptive_to_normative_zh": "这是原书示例，本项目不建议照做营销；“最好”本身依标准/偏好而异，非单一可直接证实事实。",
+          "context_and_counterevidence_zh": "作者从读到转听说多处，是来源归因的变化；不等于实际增加独立证据。",
+          "modern_testability_zh": "标明多源错觉为编辑分析名称；测来源数量归因与确信需独立指标，次数不是本项目推荐值。",
+          "sentence_id": "B2C3-P024-S05-261315908f7f",
+          "paragraph_anchor": "B2C3-P024",
+          "ordinal_in_paragraph": 5,
+          "exact_text_fr": "Quand nous avons lu cent fois, mille fois que le meilleur chocolat est le chocolat X, nous nous imaginons l'avoir entendu dire de bien des côtés, et nous finissons par en avoir la certitude.",
+          "sha256": "261315908f7fd61e747091acd8616b8f075b1463adc3122267a41340cb9d9e81",
+          "span_codepoints": {
+            "start_inclusive": 464,
+            "end_exclusive": 654
+          },
+          "source_id": "S01"
+        },
+        {
+          "translation_zh": "当我们读过一千次“Y面粉治好了最显赫人物最顽固的疾病”时，等自己患了类似疾病，就会终于想试一试。",
+          "referents_zh": "Y为原书假想产品；我们患病是例子条件，不是用户健康信息。",
+          "quantifiers_connectives_zh": "être tentés只是受诱惑/有意向，不等于真的购买、使用或治愈；le jour限定相关需求时点。",
+          "inference_and_hidden_bridge_zh": "名人、顽疾、重复与个人需求混在一例，不能单独归因重复；疗效从未在此得到证据。",
+          "descriptive_to_normative_zh": "这是批判广告推论的引文，不构成医疗建议或疗效认可；不面向现实易感群体制定宣传策略。",
+          "context_and_counterevidence_zh": "与上一句确信相比，这句只到试用意向，二者不可合并计广告有效。",
+          "modern_testability_zh": "研究可区分意向/行为和主张真实性；本项目不开展药物/治疗验证，不把该历史面粉当推荐。",
+          "sentence_id": "B2C3-P024-S06-23745c8e09e4",
+          "paragraph_anchor": "B2C3-P024",
+          "ordinal_in_paragraph": 6,
+          "exact_text_fr": "Quand nous avons lu mille fois que la farine Y a guéri les plus grands personnages des maladies les plus tenaces, nous finissons par être tentés de l'essayer le jour où nous sommes atteints d'une maladie du même genre.",
+          "sha256": "23745c8e09e4a678b8bbef339d43b969fcc4b1111a0dbcdd3e83c8fb89cdb4cc",
+          "span_codepoints": {
+            "start_inclusive": 655,
+            "end_exclusive": 873
+          },
+          "source_id": "S01"
+        },
+        {
+          "translation_zh": "如果我们总在同一家报纸读到A是十足恶棍、B是非常正直的人，最终就会被说服，除非我们也经常读另一家持相反意见、将两种评价对调的报纸。",
+          "referents_zh": "A/B为人物占位；同一家与另一家是信息来源关系，不是真实人物判断。",
+          "quantifiers_connectives_zh": "Si条件与à moins明确例外；souvent要求经常接触对立观点，不是偶遇一次必纠正。",
+          "inference_and_hidden_bridge_zh": "反向信息可能阻碍确信，但作者未证明它导向真相、两边抵消或长期不信；也未排除更信任某方的条件。",
+          "descriptive_to_normative_zh": "有对立报道不等于双方同样可靠；不能以意见平衡替代证据评价。",
+          "context_and_counterevidence_zh": "这项显式例外限制前句结果推广，必须与重复导致确信一起读，不称无条件操纵定律。",
+          "modern_testability_zh": "分别检验确信减弱、立场转向与准确性；不指导针对真实人群改变政治意见。",
+          "sentence_id": "B2C3-P024-S07-ae6acf39496c",
+          "paragraph_anchor": "B2C3-P024",
+          "ordinal_in_paragraph": 7,
+          "exact_text_fr": "Si nous lisons toujours dans le même journal que A est un parfait gredin et B un très honnête homme, nous finissons par en être convaincus, à moins, bien entendu, que nous ne lisions souvent un autre journal d'opinion contraire, où les deux qualificatifs soient inversés.",
+          "sha256": "ae6acf39496cd91c1955c032249232f8c55b8e4faa20e33983fa6637e5b61eac",
+          "span_codepoints": {
+            "start_inclusive": 874,
+            "end_exclusive": 1145
+          },
+          "source_id": "S01"
+        },
+        {
+          "translation_zh": "只有断言和重复，才强大到足以相互抗衡。",
+          "referents_zh": "se combattre指这些力量互相抗衡，不是物理冲突；不能直译为已经有效反驳事实。",
+          "quantifiers_connectives_zh": "seules排他，强于P021主要；assez puissantes把强度当门槛但无指标。",
+          "inference_and_hidden_bridge_zh": "看到相反断言相抗不证明证据、推理、直接经验或可信纠正都无效；从一个途径排除所有其他途径需额外证据。",
+          "descriptive_to_normative_zh": "作者描述影响竞争，不足以作规范结论“只应以谎抗谎”；本项目拒绝把它改成宣传操作手册。",
+          "context_and_counterevidence_zh": "P024明确例外有价值，但最后排他总结又扩大；是可识别推论不足，不必宣称形式矛盾。",
+          "modern_testability_zh": "先明确相抗结果和比较条件；其他方式有效可限制排他命题，不反过来否认重复在某些条件下有效。",
+          "sentence_id": "B2C3-P024-S08-020fb6d930cc",
+          "paragraph_anchor": "B2C3-P024",
+          "ordinal_in_paragraph": 8,
+          "exact_text_fr": "L'affirmation et la répétition sont seules assez puissantes pour pouvoir se combattre.",
+          "sha256": "020fb6d930ccb51dab956425ebf668a96e73fb389884601fcc0d3519a5f026c6",
+          "span_codepoints": {
+            "start_inclusive": 1146,
+            "end_exclusive": 1232
+          },
+          "source_id": "S01"
+        }
+      ]
+    }
+  ],
+  "complete_context_paragraphs": [
+    {
+      "id": "B2C3-P020",
+      "text": "Lorsqu'il s'agit d'entraîner une foule pour un instant, et de la déterminer à commettre un acte quelconque: piller un palais, se faire massacrer pour défendre une place forte ou une barricade, il faut agir sur elle par des suggestions rapides, dont la plus énergique est encore l'exemple; mais il faut alors que la foule soit déjà préparée par certaines circonstances, et surtout que celui [p. 112] qui veut l'entraîner possède la qualité que j'étudierai plus loin sous le nom de prestige.",
+      "sha256": "b94469bc6ba817bc713ef524ae23659c8dbc42ffda8d34422b63f955bbcb8437"
+    },
+    {
+      "id": "B2C3-P021",
+      "text": "Mais quand il s'agit de faire pénétrer des idées et des croyances dans l'esprit des foules—les théories sociales modernes, par exemple—les procédés des meneurs sont différents. Ils ont principalement recours à trois procédés très nets: l'affirmation, la répétition, la contagion. L'action en est assez lente, mais les effets de cette action une fois produits sont fort durables.",
+      "sha256": "912c61a6f9b3edf200479c81a427db0d53046a631c4794c8c1a3b9a73ecc92d3"
+    },
+    {
+      "id": "B2C3-P022",
+      "text": "L'affirmation pure et simple, dégagée de tout raisonnement et de toute preuve, est un des plus sûrs moyens de faire pénétrer une idée dans l'esprit des foules. Plus l'affirmation est concise, plus elle est dépourvue de toute apparence de preuves et de démonstration, plus elle a d'autorité. Les livres religieux et les codes de tous les âges ont toujours procédé par simple affirmation. Les hommes d'État appelés à défendre une cause politique quelconque, les industriels propageant leurs produits par l'annonce, savent la valeur de l'affirmation.",
+      "sha256": "1afeba7d16eb34e1740b95c0f0c086fdbf15d511343e1c8dd95bcbd41bdc0841"
+    },
+    {
+      "id": "B2C3-P023",
+      "text": "L'affirmation n'a cependant d'influence réelle qu'à la condition d'être constamment répétée, et, le plus possible, dans les mêmes termes. C'est Napoléon, je crois, qui a dit qu'il n'y a qu'une seule figure sérieuse de rhétorique, la répétition. La chose affirmée arrive, par la répétition, à s'établir dans les esprits au point qu'ils finissent par l'accepter comme une vérité démontrée.",
+      "sha256": "2aefd158b1438fd08cf821b8b1fd9a046131a115f8e56143d4e9a152f993ef53"
+    },
+    {
+      "id": "B2C3-P024",
+      "text": "On comprend bien l'influence de la répétition sur les foules, en voyant à quel point elle est puissante sur les esprits les plus éclairés. Cette puissance vient de ce que la chose répétée finit par s'incruster dans ces régions profondes de l'inconscient où s'élaborent les motifs de [p. 113] nos actions. Au bout de quelque temps, nous ne savons plus quel est l'auteur de l'assertion répétée, et nous finissons par y croire. De là la force étonnante de l'annonce. Quand nous avons lu cent fois, mille fois que le meilleur chocolat est le chocolat X, nous nous imaginons l'avoir entendu dire de bien des côtés, et nous finissons par en avoir la certitude. Quand nous avons lu mille fois que la farine Y a guéri les plus grands personnages des maladies les plus tenaces, nous finissons par être tentés de l'essayer le jour où nous sommes atteints d'une maladie du même genre. Si nous lisons toujours dans le même journal que A est un parfait gredin et B un très honnête homme, nous finissons par en être convaincus, à moins, bien entendu, que nous ne lisions souvent un autre journal d'opinion contraire, où les deux qualificatifs soient inversés. L'affirmation et la répétition sont seules assez puissantes pour pouvoir se combattre.",
+      "sha256": "b433f38dd10cf24754585dd7a1660c506b4e4f522d7b99cafc1e22636f9814c6"
+    },
+    {
+      "id": "B2C3-P025",
+      "text": "Lorsqu'une affirmation a été suffisamment répétée, et qu'il y a unanimité dans la répétition, comme cela est arrivé pour certaines entreprises financières célèbres assez riches pour acheter tous les concours, il se forme ce qu'on appelle un courant d'opinion et le puissant mécanisme de la contagion intervient. Dans les foules, les idées, les sentiments, les émotions, les croyances possèdent un pouvoir contagieux aussi intense que celui des microbes. Ce phénomène est très naturel puisqu'on l'observe chez les animaux eux-mêmes dès qu'il sont en foule. Le tic d'un cheval dans une écurie est bientôt imité par les autres chevaux de la même écurie. Une panique, un mouvement désordonné de quelques moutons s'étend bientôt à tout le troupeau. Chez l'homme en [p. 114] foule toutes les émotions sont très rapidement contagieuses, et c'est ce qui explique la soudaineté des paniques. Les désordres cérébraux, comme la folie, sont eux-mêmes contagieux. On sait combien est fréquente l'aliénation chez les médecins aliénistes. On a même cité récemment des formes de folie, l'agoraphobie par exemple, communiquées de l'homme aux animaux.",
+      "sha256": "17f2d30aea34739d0a198ac7d71736b372394db1b6ae9276b0f989c5997dbfa1"
+    },
+    {
+      "id": "B2C3-P026",
+      "text": "La contagion n'exige pas la présence simultanée d'individus sur un seul point; elle peut se faire à distance sous l'influence de certains événements qui orientent tous les esprits dans le même sens et leur donnent les caractères spéciaux aux foules, surtout quand les esprits sont préparés par les facteurs lointains que j'ai étudiés plus haut. C'est ainsi par exemple que l'explosion révolutionnaire de 1848, partie de Paris, s'étendit brusquement à une grande partie de l'Europe et ébranla plusieurs monarchies.",
+      "sha256": "6cc5a31065fec0bd4a228e9c0ca64479e2555b01f30fcc08058ae5be845c4eb9"
+    },
+    {
+      "id": "B2C3-P031",
+      "text": "C'est surtout par le mécanisme de la contagion, jamais par celui du raisonnement, que se propagent les opinions [p. 116] et les croyances des foules. C'est au cabaret, par affirmation, répétition et contagion que s'établissent les conceptions actuelles des ouvriers; et les croyances des foules de tous les âges ne se sont guère créées autrement. Renan compare avec justesse les premiers fondateurs du christianisme «aux ouvriers socialistes répandant leurs idées de cabaret en cabaret»; et Voltaire avait déjà fait observer à propos de la religion chrétienne que «la plus vile canaille l'avait seule embrassée pendant plus de cent ans».",
+      "sha256": "55c46d4694f741f4041bc605db5121f1b0e181b37488d79e878f21903c902890"
+    },
+    {
+      "id": "B2C3-P034",
+      "text": "Ce qui contribue surtout à donner aux idées propagées par l'affirmation, la répétition et la contagion, une puissance très grande, c'est qu'elles finissent par acquérir le pouvoir mystérieux nommé prestige.",
+      "sha256": "0e9ab6deefda7e91c05c40d8676ee4a72f111f002f8b57bddf01046f8b6bae0f"
+    },
+    {
+      "id": "B2C3-P039",
+      "text": "Le prestige dont je viens de parler est celui qu'exercent les personnes; on peut placer à côté le prestige qu'exercent les opinions, les œuvres littéraires ou artistiques, etc. Ce n'est le plus souvent que de la répétition accumulée. L'histoire, l'histoire littéraire et artistique surtout, n'étant que la répétition des mêmes jugements que personne n'essaie de contrôler, chacun finit par répéter ce qu'il a appris à l'école, et il y a des noms et des choses auxquels nul n'oserait toucher. Pour un lecteur moderne, la lecture d'Homère dégage un incontestable et immense ennui; mais qui oserait le dire? Le Parthénon, dans son état actuel, est une misérable ruine absolument dépourvue d'intérêt; mais il possède un tel prestige qu'on ne le voit plus tel qu'il est, mais bien avec tout son cortège de souvenirs historiques. Le propre du prestige est d'empêcher de voir les choses telles qu'elles sont et de paralyser tous nos jugements. Les foules [p. 120] toujours, les individus le plus souvent, ont besoin, sur tous les sujets, d'opinions toutes faites. Le succès de ces opinions est indépendant de la part de vérité ou d'erreur qu'elles contiennent; il dépend uniquement de leur prestige.",
+      "sha256": "821fc0465e2ac80544559ebbd5ea4d4a961c7522ecd54665fb112c8af0819d8c"
+    }
+  ],
+  "limits_zh": "只新增句级精度；je crois归属不确定保留；现代分析名不冒作者原词；不研究现实定向操纵。"
+}

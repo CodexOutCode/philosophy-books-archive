@@ -1,0 +1,310 @@
+{
+  "title": "N07 argument controls",
+  "not_causal_estimates": true,
+  "nodes": [
+    {
+      "id": "N07-MECH",
+      "label": "始终机制：限于这类集体幻觉",
+      "kind": "claim",
+      "anchors": [
+        "B1C2-P018"
+      ],
+      "source_id": "S01",
+      "status": "textual_or_editorial_not_independent_event_verification",
+      "revision_trigger": "新版本原文或独立过程材料可修订；未获资料不推私人动机"
+    },
+    {
+      "id": "N07-EQUAL",
+      "label": "群体条件下学识无关/同样无能力",
+      "kind": "claim",
+      "anchors": [
+        "B1C2-P019"
+      ],
+      "source_id": "S01",
+      "status": "textual_or_editorial_not_independent_event_verification",
+      "revision_trigger": "新版本原文或独立过程材料可修订；未获资料不推私人动机"
+    },
+    {
+      "id": "N07-PROOF",
+      "label": "彻底证明需多卷；这里只随举",
+      "kind": "evidence_scope",
+      "anchors": [
+        "B1C2-P020",
+        "B1C2-P021"
+      ],
+      "source_id": "S01",
+      "status": "textual_or_editorial_not_independent_event_verification",
+      "revision_trigger": "新版本原文或独立过程材料可修订；未获资料不推私人动机"
+    },
+    {
+      "id": "N07-TYPICAL",
+      "label": "成员多样被当典型理由",
+      "kind": "sampling",
+      "anchors": [
+        "B1C2-P022"
+      ],
+      "source_id": "S01",
+      "status": "textual_or_editorial_not_independent_event_verification",
+      "revision_trigger": "新版本原文或独立过程材料可修订；未获资料不推私人动机"
+    },
+    {
+      "id": "N07-CHAIN",
+      "label": "原书/再刊出处：非独立双证",
+      "kind": "source_chain",
+      "anchors": [
+        "B1C2-P022"
+      ],
+      "source_id": "S01",
+      "status": "textual_or_editorial_not_independent_event_verification",
+      "revision_trigger": "新版本原文或独立过程材料可修订；未获资料不推私人动机"
+    },
+    {
+      "id": "N07-EXPECT",
+      "label": "寻找失散舰：期待背景",
+      "kind": "narrated_condition",
+      "anchors": [
+        "B1C2-P023"
+      ],
+      "source_id": "S01",
+      "status": "textual_or_editorial_not_independent_event_verification",
+      "revision_trigger": "新版本原文或独立过程材料可修订；未获资料不推私人动机"
+    },
+    {
+      "id": "N07-SIGNAL",
+      "label": "瞭望报告先于共同注视",
+      "kind": "narrated_order",
+      "anchors": [
+        "B1C2-P023"
+      ],
+      "source_id": "S01",
+      "status": "textual_or_editorial_not_independent_event_verification",
+      "revision_trigger": "新版本原文或独立过程材料可修订；未获资料不推私人动机"
+    },
+    {
+      "id": "N07-SEEN",
+      "label": "所有人清楚所见：未有逐人原录",
+      "kind": "narrated_report",
+      "anchors": [
+        "B1C2-P023"
+      ],
+      "source_id": "S01",
+      "status": "textual_or_editorial_not_independent_event_verification",
+      "revision_trigger": "新版本原文或独立过程材料可修订；未获资料不推私人动机"
+    },
+    {
+      "id": "N07-SUBSET",
+      "label": "救援艇：人员子集和条件变化",
+      "kind": "boundary",
+      "anchors": [
+        "B1C2-P023"
+      ],
+      "source_id": "S01",
+      "status": "textual_or_editorial_not_independent_event_verification",
+      "revision_trigger": "新版本原文或独立过程材料可修订；未获资料不推私人动机"
+    },
+    {
+      "id": "N07-CORRECT",
+      "label": "到达后枝叶核验/误认消失",
+      "kind": "narrated_correction",
+      "anchors": [
+        "B1C2-P023"
+      ],
+      "source_id": "S01",
+      "status": "textual_or_editorial_not_independent_event_verification",
+      "revision_trigger": "新版本原文或独立过程材料可修订；未获资料不推私人动机"
+    },
+    {
+      "id": "N07-INFER",
+      "label": "期待+暗示+传染的解释归因",
+      "kind": "author_inference",
+      "anchors": [
+        "B1C2-P024"
+      ],
+      "source_id": "S01",
+      "status": "textual_or_editorial_not_independent_event_verification",
+      "revision_trigger": "新版本原文或独立过程材料可修订；未获资料不推私人动机"
+    },
+    {
+      "id": "N07-LIMIT",
+      "label": "不能加永久失能；先定义状态/时间",
+      "kind": "control",
+      "anchors": [
+        "B1C2-P019"
+      ],
+      "source_id": "S01",
+      "status": "textual_or_editorial_not_independent_event_verification",
+      "revision_trigger": "新版本原文或独立过程材料可修订；未获资料不推私人动机"
+    }
+  ],
+  "edges": [
+    {
+      "id": "N07-E01",
+      "source": "N07-MECH",
+      "target": "N07-EQUAL",
+      "label": "机制论转入个体差异排除",
+      "type": "editorial_argument_relation",
+      "anchors": [
+        "B1C2-P018"
+      ],
+      "source_id": "S01",
+      "status": "not_empirical_causality",
+      "revision_trigger": "依据原句条件和新的独立记录修订"
+    },
+    {
+      "id": "N07-E02",
+      "source": "N07-EQUAL",
+      "target": "N07-PROOF",
+      "label": "强断言待举证",
+      "type": "editorial_argument_relation",
+      "anchors": [
+        "B1C2-P019"
+      ],
+      "source_id": "S01",
+      "status": "not_empirical_causality",
+      "revision_trigger": "依据原句条件和新的独立记录修订"
+    },
+    {
+      "id": "N07-E03",
+      "source": "N07-PROOF",
+      "target": "N07-TYPICAL",
+      "label": "少数选例非总体频率",
+      "type": "editorial_argument_relation",
+      "anchors": [
+        "B1C2-P021"
+      ],
+      "source_id": "S01",
+      "status": "not_empirical_causality",
+      "revision_trigger": "依据原句条件和新的独立记录修订"
+    },
+    {
+      "id": "N07-E04",
+      "source": "N07-TYPICAL",
+      "target": "N07-CHAIN",
+      "label": "典型性与来源独立不同",
+      "type": "editorial_argument_relation",
+      "anchors": [
+        "B1C2-P022"
+      ],
+      "source_id": "S01",
+      "status": "not_empirical_causality",
+      "revision_trigger": "依据原句条件和新的独立记录修订"
+    },
+    {
+      "id": "N07-E05",
+      "source": "N07-CHAIN",
+      "target": "N07-EXPECT",
+      "label": "以下均为转述故事",
+      "type": "editorial_argument_relation",
+      "anchors": [
+        "B1C2-P022"
+      ],
+      "source_id": "S01",
+      "status": "not_empirical_causality",
+      "revision_trigger": "依据原句条件和新的独立记录修订"
+    },
+    {
+      "id": "N07-E06",
+      "source": "N07-EXPECT",
+      "target": "N07-SIGNAL",
+      "label": "叙事顺序，非因果识别",
+      "type": "editorial_argument_relation",
+      "anchors": [
+        "B1C2-P023"
+      ],
+      "source_id": "S01",
+      "status": "not_empirical_causality",
+      "revision_trigger": "依据原句条件和新的独立记录修订"
+    },
+    {
+      "id": "N07-E07",
+      "source": "N07-SIGNAL",
+      "target": "N07-SEEN",
+      "label": "提示先于注视",
+      "type": "editorial_argument_relation",
+      "anchors": [
+        "B1C2-P023"
+      ],
+      "source_id": "S01",
+      "status": "not_empirical_causality",
+      "revision_trigger": "依据原句条件和新的独立记录修订"
+    },
+    {
+      "id": "N07-E08",
+      "source": "N07-SEEN",
+      "target": "N07-SUBSET",
+      "label": "观察者集合缩小",
+      "type": "editorial_argument_relation",
+      "anchors": [
+        "B1C2-P023"
+      ],
+      "source_id": "S01",
+      "status": "not_empirical_causality",
+      "revision_trigger": "依据原句条件和新的独立记录修订"
+    },
+    {
+      "id": "N07-E09",
+      "source": "N07-SUBSET",
+      "target": "N07-CORRECT",
+      "label": "途中仍误认；到达后改判",
+      "type": "editorial_argument_relation",
+      "anchors": [
+        "B1C2-P023"
+      ],
+      "source_id": "S01",
+      "status": "not_empirical_causality",
+      "revision_trigger": "依据原句条件和新的独立记录修订"
+    },
+    {
+      "id": "N07-E10",
+      "source": "N07-SEEN",
+      "target": "N07-INFER",
+      "label": "作者据故事归机制",
+      "type": "editorial_argument_relation",
+      "anchors": [
+        "B1C2-P024"
+      ],
+      "source_id": "S01",
+      "status": "not_empirical_causality",
+      "revision_trigger": "依据原句条件和新的独立记录修订"
+    },
+    {
+      "id": "N07-E11",
+      "source": "N07-CORRECT",
+      "target": "N07-LIMIT",
+      "label": "校正限制强读法",
+      "type": "editorial_argument_relation",
+      "anchors": [
+        "B1C2-P023"
+      ],
+      "source_id": "S01",
+      "status": "not_empirical_causality",
+      "revision_trigger": "依据原句条件和新的独立记录修订"
+    },
+    {
+      "id": "N07-E12",
+      "source": "N07-EQUAL",
+      "target": "N07-LIMIT",
+      "label": "只写群体条件，未写永久",
+      "type": "editorial_argument_relation",
+      "anchors": [
+        "B1C2-P019"
+      ],
+      "source_id": "S01",
+      "status": "not_empirical_causality",
+      "revision_trigger": "依据原句条件和新的独立记录修订"
+    },
+    {
+      "id": "N07-E13",
+      "source": "N07-LIMIT",
+      "target": "N07-INFER",
+      "label": "对照替代机制与状态",
+      "type": "editorial_argument_relation",
+      "anchors": [
+        "B1C2-P024"
+      ],
+      "source_id": "S01",
+      "status": "not_empirical_causality",
+      "revision_trigger": "依据原句条件和新的独立记录修订"
+    }
+  ]
+}

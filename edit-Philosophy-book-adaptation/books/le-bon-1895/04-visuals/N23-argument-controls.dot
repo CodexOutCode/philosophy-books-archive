@@ -1,0 +1,23 @@
+digraph G {graph [rankdir=TB,bgcolor="white"];node [shape=box,style="rounded,filled",fillcolor="#eaf4f4",fontname="Noto Sans CJK SC"];edge [fontname="Noto Sans CJK SC",fontsize=10];
+"N23-BUNDLE" [label="制度补救/进步归因/法令改变不同命题\nB2C1-P024"];
+"N23-PROVE" [label="未说服与未证明不能互换\nB2C1-P025"];
+"N23-ORIGIN" [label="来自习俗不独证无反馈\nB2C1-P025"];
+"N23-CHOICE" [label="不随意选择不等完全无力\nB2C1-P025"];
+"N23-ANALOGY" [label="眼发颜色类比不能替制度机制\nB2C1-P025"];
+"N23-RACE" [label="生物/文化/历史概念不可偷换\nB2C1-P025"];
+"N23-EPOCH" [label="时代产物与塑造时代可共存\nB2C1-P025"];
+"N23-TIME" [label="世纪尺度须独立界定何谓改变\nB2C1-P025"];
+"N23-VALUE" [label="无内在普遍好坏不等作用为零\nB2C1-P025"];
+"N23-OTHER" [label="另民族的可能差异，非必败\nB2C1-P025"];
+"N23-BUNDLE" -> "N23-PROVE" [label="N23-E01"];
+"N23-PROVE" -> "N23-ORIGIN" [label="N23-E02"];
+"N23-ORIGIN" -> "N23-EPOCH" [label="N23-E03"];
+"N23-CHOICE" -> "N23-ANALOGY" [label="N23-E04"];
+"N23-ANALOGY" -> "N23-RACE" [label="N23-E05"];
+"N23-RACE" -> "N23-EPOCH" [label="N23-E06"];
+"N23-EPOCH" -> "N23-TIME" [label="N23-E07"];
+"N23-TIME" -> "N23-CHOICE" [label="N23-E08"];
+"N23-ORIGIN" -> "N23-VALUE" [label="N23-E09"];
+"N23-VALUE" -> "N23-OTHER" [label="N23-E10"];
+"N23-OTHER" -> "N23-BUNDLE" [label="N23-E11"];
+}

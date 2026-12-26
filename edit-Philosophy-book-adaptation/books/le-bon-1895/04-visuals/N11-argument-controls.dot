@@ -1,0 +1,26 @@
+digraph G { graph [rankdir=TB,bgcolor="white"];node [shape=box,style="rounded,filled",fillcolor="#eaf4f4",fontname="Noto Sans CJK SC"];edge [fontname="Noto Sans CJK SC",fontsize=10];
+"N11-PREMISE" [label="兴奋后自动机：先置状态前提\nB3C2-P003"];
+"N11-NAME" [label="似乎难称犯罪：心理命名\nB3C2-P003"];
+"N11-CUSTOM" [label="保留旧术语不等赞成旧判准\nB3C2-P003"];
+"N11-ANALOGY" [label="猛兽类比不替代人之能力证据\nB3C2-P003"];
+"N11-AFTER" [label="事后义务信念≠当时无意识\nB3C2-P004"];
+"N11-HISTORY" [label="历史故事被宣布为清楚证明\nB3C2-P005"];
+"N11-OPTIONS" [label="不同建议/喝彩：非私人全体同意\nB3C2-P006"];
+"N11-JUDGE" [label="判断/奖赏词：叙述层归因\nB3C2-P007"];
+"N11-ADAPT" [label="工具调整≠充分反思自由\nB3C2-P007"];
+"N11-MECHANISM" [label="作者宣告机制仍须桥接\nB3C2-P008"];
+"N11-NATURAL" [label="自认正当/自然≠规范正当\nB3C2-P008"];
+"N11-LEGAL" [label="心理分类与法律责任分层\nB3C2-P008"];
+"N11-PREMISE" -> "N11-NAME" [label="N11-E01"];
+"N11-NAME" -> "N11-CUSTOM" [label="N11-E02"];
+"N11-ANALOGY" -> "N11-NAME" [label="N11-E03"];
+"N11-AFTER" -> "N11-PREMISE" [label="N11-E04"];
+"N11-HISTORY" -> "N11-OPTIONS" [label="N11-E05"];
+"N11-OPTIONS" -> "N11-JUDGE" [label="N11-E06"];
+"N11-JUDGE" -> "N11-ADAPT" [label="N11-E07"];
+"N11-ADAPT" -> "N11-PREMISE" [label="N11-E08"];
+"N11-MECHANISM" -> "N11-PREMISE" [label="N11-E09"];
+"N11-MECHANISM" -> "N11-NATURAL" [label="N11-E10"];
+"N11-NATURAL" -> "N11-LEGAL" [label="N11-E11"];
+"N11-LEGAL" -> "N11-NAME" [label="N11-E12"];
+}

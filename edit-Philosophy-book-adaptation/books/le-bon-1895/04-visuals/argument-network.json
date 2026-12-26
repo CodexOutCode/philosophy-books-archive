@@ -1,0 +1,157 @@
+{
+  "note": "Reading/argument relations, not measured causal effects; first 10 claims only.",
+  "nodes": [
+    {
+      "id": "LB-01",
+      "label": "“不依附学派”是否足以保证科学中立",
+      "annotation_path": "../02-annotations/01-foundations.md",
+      "anchors": [
+        "PREF-P004",
+        "PREF-P012"
+      ]
+    },
+    {
+      "id": "LB-02",
+      "label": "制度源于民族性，所以不能改变民族性？",
+      "annotation_path": "../02-annotations/01-foundations.md",
+      "anchors": [
+        "PREF-P006"
+      ]
+    },
+    {
+      "id": "LB-03",
+      "label": "社会复杂性与实践后果：合理警告如何变成保守结论",
+      "annotation_path": "../02-annotations/01-foundations.md",
+      "anchors": [
+        "PREF-P006",
+        "PREF-P007",
+        "PREF-P010"
+      ]
+    },
+    {
+      "id": "LB-04",
+      "label": "群体只会破坏，与群体创造语言是否矛盾",
+      "annotation_path": "../02-annotations/01-foundations.md",
+      "anchors": [
+        "INTRO-P014",
+        "INTRO-P017",
+        "PREF-P010"
+      ]
+    },
+    {
+      "id": "LB-05",
+      "label": "心理群体不等于人群密度",
+      "annotation_path": "../02-annotations/01-foundations.md",
+      "anchors": [
+        "B1C1-P003",
+        "B1C1-P004",
+        "B1C1-P005",
+        "B1C1-P006"
+      ]
+    },
+    {
+      "id": "LB-06",
+      "label": "只选“完全组织”状态是否让统一规律不可反驳",
+      "annotation_path": "../02-annotations/01-foundations.md",
+      "anchors": [
+        "B1C1-P004",
+        "B1C1-P010",
+        "B1C1-P011"
+      ]
+    },
+    {
+      "id": "LB-07",
+      "label": "涌现类比能否证明单一“集体灵魂”",
+      "annotation_path": "../02-annotations/01-foundations.md",
+      "anchors": [
+        "B1C1-P013",
+        "B1C1-P014",
+        "B1C1-P020"
+      ]
+    },
+    {
+      "id": "LB-08",
+      "label": "从共有普通品质推到智力必然下降",
+      "annotation_path": "../02-annotations/01-foundations.md",
+      "anchors": [
+        "B1C1-P017",
+        "B1C1-P018",
+        "B1C1-P019",
+        "B1C1-P030"
+      ]
+    },
+    {
+      "id": "LB-09",
+      "label": "匿名意味着责任完全消失？",
+      "annotation_path": "../02-annotations/01-foundations.md",
+      "anchors": [
+        "B1C1-P021",
+        "B1C1-P022",
+        "B1C1-P023",
+        "B1C1-P024"
+      ]
+    },
+    {
+      "id": "LB-10",
+      "label": "群体可更有德：不能用互助案例反驳作者未说的话",
+      "annotation_path": "../02-annotations/01-foundations.md",
+      "anchors": [
+        "INTRO-P017",
+        "B1C1-P029",
+        "B1C1-P030"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "source": "LB-01",
+      "target": "LB-06",
+      "type": "method-test"
+    },
+    {
+      "source": "LB-02",
+      "target": "LB-03",
+      "type": "scope-revision"
+    },
+    {
+      "source": "LB-03",
+      "target": "LB-04",
+      "type": "scope-tension"
+    },
+    {
+      "source": "LB-04",
+      "target": "LB-10",
+      "type": "textual-qualification"
+    },
+    {
+      "source": "LB-05",
+      "target": "LB-06",
+      "type": "definition-scope"
+    },
+    {
+      "source": "LB-06",
+      "target": "LB-08",
+      "type": "testability"
+    },
+    {
+      "source": "LB-07",
+      "target": "LB-08",
+      "type": "argument-dependency"
+    },
+    {
+      "source": "LB-07",
+      "target": "LB-09",
+      "type": "mechanism-gap"
+    },
+    {
+      "source": "LB-09",
+      "target": "LB-10",
+      "type": "alternative-mechanism"
+    },
+    {
+      "source": "LB-08",
+      "target": "LB-10",
+      "type": "distinct-dimensions"
+    }
+  ]
+}

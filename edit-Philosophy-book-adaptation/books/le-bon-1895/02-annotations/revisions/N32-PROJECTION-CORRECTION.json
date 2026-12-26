@@ -1,0 +1,13 @@
+{
+  "stage": "N32",
+  "kind": "Markdown projection correction, not master claim verdict revision",
+  "path": "books/le-bon-1895/02-annotations/01-foundations.md",
+  "claim": "LB-05",
+  "reason": "LB05段落误附属于方法选择问题的重复改判条件；保留与主JSON一致的心理群体测量条件。",
+  "before_blob": "07ffe6fabc7a67560b274c9f842d39aceba69f2e",
+  "after_blob": "3379eeb7c8cd59a4a560407b77395a0e55a2b4e0",
+  "before_section": "## LB-05 心理群体不等于人群密度\n\n原典：S01；B1C1-P003, B1C1-P004, B1C1-P005, B1C1-P006\n\n> Mille individus accidentellement réunis sur une place publique sans aucun but déterminé, ne constituent nullement une foule au point de vue psychologique.\n\n自译：一千人偶然聚在广场上而无确定目的，并不构成心理学意义的群体。（自译）\n\n**论证重构**：作者区分日常集合与特定条件下心理统一的人群，并允许分散的人或少数人形成心理群体。\n\n**批注**：这比“人一多就必然愚蠢”的通俗转述严格。研究单位不是简单人数；但触发条件尚待说明，不能从观察到一致行动直接推断意识人格消失。少数与远距离例外也意味着实际人数不能作为理论唯一检验指标。\n\n**条件与更强替代解释**：可把共同事件、共享身份、互动方向当作候选变量，但不能宣称作者已提出现代社会认同理论。须独立测量心理群体形成与结果，避免用结果定义样本。\n\n**暂定结论**：概念区分有启发性；心理统一与人格消失仍需分别证明。\n\n**信度**：高：原文明示。\n\n**什么证据会改变判断**：若正文提供预先明确的选例规则、可重复测量或使作者撤回结论的反例记录，应上调其具体方法可信度；不以组织归属本身加减分。\n\n**什么证据会改变判断**：若存在不以一致行动为入组条件的心理群体测量，并预测出共处人数不能解释的结果，可加强概念效度；否则保留概念启发但不认作独立经验发现。\n\n**相关条目**：LB-06, LB-07\n\n",
+  "after_section": "## LB-05 心理群体不等于人群密度\n\n原典：S01；B1C1-P003, B1C1-P004, B1C1-P005, B1C1-P006\n\n> Mille individus accidentellement réunis sur une place publique sans aucun but déterminé, ne constituent nullement une foule au point de vue psychologique.\n\n自译：一千人偶然聚在广场上而无确定目的，并不构成心理学意义的群体。（自译）\n\n**论证重构**：作者区分日常集合与特定条件下心理统一的人群，并允许分散的人或少数人形成心理群体。\n\n**批注**：这比“人一多就必然愚蠢”的通俗转述严格。研究单位不是简单人数；但触发条件尚待说明，不能从观察到一致行动直接推断意识人格消失。少数与远距离例外也意味着实际人数不能作为理论唯一检验指标。\n\n**条件与更强替代解释**：可把共同事件、共享身份、互动方向当作候选变量，但不能宣称作者已提出现代社会认同理论。须独立测量心理群体形成与结果，避免用结果定义样本。\n\n**暂定结论**：概念区分有启发性；心理统一与人格消失仍需分别证明。\n\n**信度**：高：原文明示。\n\n**什么证据会改变判断**：若存在不以一致行动为入组条件的心理群体测量，并预测出共处人数不能解释的结果，可加强概念效度；否则保留概念启发但不认作独立经验发现。\n\n**相关条目**：LB-06, LB-07\n\n",
+  "master_annotations_unchanged": true,
+  "historical_snapshots_unchanged": true
+}

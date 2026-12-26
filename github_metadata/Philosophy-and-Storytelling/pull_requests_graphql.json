@@ -1,0 +1,1187 @@
+[
+  {
+    "assignees": [],
+    "author": {
+      "id": "U_kgDODTwsxA",
+      "is_bot": false,
+      "login": "Urizums",
+      "name": "MintCat"
+    },
+    "baseRefName": "main",
+    "baseRefOid": "8ac97bbeef439d76a055f8b7f7c2cb1a7d338446",
+    "body": "## 目标：哲学理论 ⇄ 游戏作品双向质疑；一篇重点深描 + 多条支线并行\n\n### 本轮交付\n- **重点深描 01**：Stanley Parable × 萨特/波伏娃/相容论/叙事权：五层自由、四套解释、六组反例、四组可重现测试设计。\n- **五条并行线**：Disco Elysium 的思想机制、Papers Please 的制度伦理、非我与人格同一性、尼采与重试机制、Elden Ring 的政治正当性。\n- **资料制度**：17 项来源账本，区分官网公开说法、学术综述、仅摘要可见的论文与尚未执行的游戏亲测。\n- **流程图**：Mermaid 的双向研究网络 v0.3；索引、README、路线图及既有对照笔记联动更新。\n\n### 质量审查\n- 对于未亲自玩到的游戏片段，统一标注“未实测”，不把 2013 年学术论文等同于 2022 年 Ultra Deluxe 的实测记录。\n- 原著校勘仍未完成；仅有摘要可见的付费论文明确标记限制。\n- 确认研究分支中 20 个 Markdown 文件，已检查新建/修改的 11 篇 Markdown 相对链接，**没有发现无效的仓库内相对链接**。\n- 后续实测与原典复核：[Issue #10](https://github.com/Urizums/Philosophy-and-Storytelling/issues/10)、[Issue #11](https://github.com/Urizums/Philosophy-and-Storytelling/issues/11)、[Issue #12](https://github.com/Urizums/Philosophy-and-Storytelling/issues/12)。\n\n### 知识立场\n不设立哲学解释“唯一真相”；以最窄可证断言进入文章，再用游戏反例、社会情境与竞争研究来压力测试。",
+    "closedAt": "2026-10-20T18:26:37Z",
+    "comments": [],
+    "createdAt": "2026-10-20T18:26:26Z",
+    "files": [
+      {
+        "path": "README.md",
+        "additions": 12,
+        "deletions": 0,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "docs/BIDIRECTIONAL_WORKFLOW_V0.3.md",
+        "additions": 69,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "docs/ROADMAP.md",
+        "additions": 15,
+        "deletions": 0,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "research/INDEX.md",
+        "additions": 37,
+        "deletions": 15,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "research/deep-dives/STANLEY_AGENCY_AND_SITUATION.md",
+        "additions": 144,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "research/games/CHOICE_AND_FREEDOM.md",
+        "additions": 8,
+        "deletions": 0,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "research/methods/SOURCE_LEDGER_2026-10-21.md",
+        "additions": 39,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "research/parallel/DISCO_ELYSIUM_SKILLS_AND_IDEOLOGY.md",
+        "additions": 33,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "research/parallel/ELDEN_RING_ORDER_AS_LEGITIMACY.md",
+        "additions": 39,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "research/parallel/NIETZSCHE_REPETITION_VERSUS_RETRY.md",
+        "additions": 34,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "research/parallel/NO_SELF_AND_MEMORY.md",
+        "additions": 38,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "research/parallel/PAPERS_PLEASE_RULES_AND_RESPONSIBILITY.md",
+        "additions": 37,
+        "deletions": 0,
+        "changeType": "ADDED"
+      }
+    ],
+    "headRefName": "research/bidirectional-agency-2026-10-21",
+    "headRefOid": "2a005b214ebf92e03e04ccff8b22fddfe2df934b",
+    "isDraft": false,
+    "labels": [],
+    "mergedAt": "2026-10-20T18:26:37Z",
+    "milestone": null,
+    "number": 13,
+    "reviewDecision": "",
+    "reviews": [],
+    "state": "MERGED",
+    "title": "research: 双向质疑深描《史丹利的寓言》并行推进五条哲学研究线",
+    "updatedAt": "2026-10-20T18:26:37Z",
+    "url": "https://github.com/Urizums/Philosophy-and-Storytelling/pull/13"
+  },
+  {
+    "assignees": [],
+    "author": {
+      "id": "U_kgDODTwsxA",
+      "is_bot": false,
+      "login": "Urizums",
+      "name": "MintCat"
+    },
+    "baseRefName": "main",
+    "baseRefOid": "4e4c6d2da74333ed37805775c4ea90e410ffae2a",
+    "body": "## 目的\n开启与主仓库研究章程一致的《崩坏：星穹铁道》跨学科哲学深描；优先讨论 **IX 的虚无／星期日与秩序／迷思的不可知**，同时保留阿哈、博识尊、浮黎等并行方向。\n\n## 本次变更\n- `research/games/HSR_PHILOSOPHY_INDEX.md`：总体研究问题、八条专题线、跨库说明。\n- `research/games/HSR_FIRST_PASS_ARGUMENTS.md`：对三条主线进行前提-结论拆分、提出替代解释、反向批判哲学。\n- `research/games/HSR_CLAIM_AUDIT.md`：10 个潜在错谬候选，标注反方与证据状态。\n- `research/methods/HSR_SOURCE_LEDGER.md`：来源等级、复核路线及风险。\n- `docs/HSR_PHILOSOPHY_MAP.md`：Mermaid 研究关联图。\n- `research/INDEX.md`：添加总入口。\n\n## 开放讨论 / 后续验证\n- #14 IX/虚无：无目的是否蕴涵无价值\n- #15 星期日：保护、自由与自主\n- #16 迷思：不可知论与真理\n- #17 对照现有宇宙史仓库，复核一手文本\n\n## 重要约束\n**本 PR 是探索草稿，不代表已经做了游戏客户端逐句复核，也不声称已经证明作品编写错误。** 不把 HoYoWiki 的社区页面、转录和其他私人研究库自动提升为原版客户端一手证据；不把“角色逻辑不成立”与“制作组概念失误”混为一谈。\n\n待后续确定游戏版本、台词与反证后再申请合并。",
+    "closedAt": null,
+    "comments": [],
+    "createdAt": "2026-10-20T18:53:14Z",
+    "files": [
+      {
+        "path": "docs/HSR_PHILOSOPHY_MAP.md",
+        "additions": 49,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "research/INDEX.md",
+        "additions": 10,
+        "deletions": 0,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "research/games/HSR_CLAIM_AUDIT.md",
+        "additions": 42,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "research/games/HSR_FIRST_PASS_ARGUMENTS.md",
+        "additions": 88,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "research/games/HSR_PHILOSOPHY_INDEX.md",
+        "additions": 49,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "research/methods/HSR_SOURCE_LEDGER.md",
+        "additions": 36,
+        "deletions": 0,
+        "changeType": "ADDED"
+      }
+    ],
+    "headRefName": "research/hsr-philosophy-v0-1",
+    "headRefOid": "821e039cb6ede05e4e7ae4f78ba61d2dacf341e5",
+    "isDraft": true,
+    "labels": [],
+    "mergedAt": null,
+    "milestone": null,
+    "number": 18,
+    "reviewDecision": "",
+    "reviews": [],
+    "state": "OPEN",
+    "title": "research: 启动《星穹铁道》哲学专题——虚无、秩序、神秘与概念审计",
+    "updatedAt": "2026-10-20T18:53:14Z",
+    "url": "https://github.com/Urizums/Philosophy-and-Storytelling/pull/18"
+  },
+  {
+    "assignees": [],
+    "author": {
+      "id": "U_kgDODTwsxA",
+      "is_bot": false,
+      "login": "Urizums",
+      "name": "MintCat"
+    },
+    "baseRefName": "main",
+    "baseRefOid": "5d9909571a447720e73fa4597ef7e7af61b20a71",
+    "body": "## 本次不是研究计划复述，而是完成的阶段性分析\n\n- `research/deep-dives/HSR_PATAVIA_HERTA_KNOWLEDGE_LABOR_V0.2.md`：交叉核读宇宙史仓库 UD-013/016/017/018/019/020、人物证据卡和权杖失效审计；将事件拆成六个环节，提出知识劳动分工、知识圆圈的几何隐喻局限、权杖的算力/自主性区分及模拟历史的知识资格，逐项给出反方和撤回条件。\n- `research/deep-dives/HSR_RUANMEI_SCREWLLUM_CREATION_ETHICS_V0.1.md`：结合《庸与神的冠冕》《异宠拾遗》的可定位社区整理、螺丝咕姆任务位置、模拟数据人格争议，分析创造者责任、机械主体、模拟人格和实验研究伦理；明确区分未证实的角色指控。\n- `research/methods/HSR_NOUS_CLAIM_LEDGER_V0.2.md`：15条论断的来源、最窄结论、风险及可能的反证，另指出 GG008 的第三方脚本对照不等于 UD 或角色一手剧情证据。\n- `docs/HSR_RESEARCH_WORKFLOW_V0.6.md` 与 `research/INDEX.md`：增加跨库审计、六维门槛、反例循环与导航。\n\n## 认识论约束（重要）\n- 已实读私人宇宙史研究库的部分文档，但源头多为社区转载与摘要；**客户端原版台词一级核验为 0**。\n- 哲学理论能支持区分，不是游戏故事的证据；多个来自同一转录的仓库文件不算独立佐证。\n- 模拟数据体、历史人物、玩家互斥选项、后世角色陈述属于不同叙事层。\n- 整体 P1+，**草稿 PR 暂不合并、不标验收通过**。\n\n关联任务 #22、#16。后续按证据包优先核验 UD-019/020 的传递路径、具体权杖状态、v1.6 造物照护与螺丝咕姆当事人判断。\n\n## 第七阶段增量：博识尊的翁法罗斯角色设计与反向批判（2026-10-21）\n\n**本次实际增加两份完整研究材料并更新索引，不是计划复述：**\n\n- `research/deep-dives/HSR_NOUS_AMPHOREUS_AGENCY_AND_PERSONA_V0.3.md`：3.5 赞达尔指控“博识尊封闭可能性”与 3.7 博识尊借黑塔转译发问之间的**相互反证**；区分预测算力、目标选择、接纳不确定性、情绪人格、委托责任；四种竞争解释+明确撤回条件；以翁法罗斯居民作为独立利益主体。\n- `research/methods/HSR_AMPHOREUS_NOUS_SCENE_CLAIMS_V0.1.md`：16 条逐场剧情 claim 及来源/说话者/反证/分支状态。3.7 两组五选项和最后“回答/不回答”，「！」的惊叹/逻辑非双义，博识尊呼唤“阿基维利”的身份误推问题，2.6 模拟与 3.7 实际剧情的分界。\n- `research/INDEX.md` 更新导航。\n- 新增 [Issue #33](https://github.com/Urizums/Philosophy-and-Storytelling/issues/33) 跟进 3.5/3.7 中文游戏客户端逐帧、路线分支和中英文本核验。\n\n**阅读情况与限制**：已完整核读 BWIKI 3.5/3.7 相邻场景的连续**社区剧情转录**，并核对 HoYoWiki 官方成就的剧情定位；已补具体台词、明确角色叙述与神格直接言说的差异，**未取得本次实机字幕录像，G0=0**。官方成就只能核对剧情框架而非完整对话；不能把 G2 当 G0，也不能把赞达尔的敌方言论当成世界客观定理。\n\n特别修正：`!` 被剧内同时解释为惊叹与逻辑非，不能武断认作全宇宙预言的单一取反；“阿基维利”称呼不证明主角与神身份同一；“神体的权杖被改写”不等于博识尊亲自授意全部实验。保持 **Draft，不合并**。\n\n\n## 第八阶段续研：博识尊/赞达尔的终章批判性对读（2026-10-21）\n\n本轮实质增加 [完整 v0.4 分析](https://github.com/Urizums/Philosophy-and-Storytelling/blob/research/nous-genius-evidence-v0-2/research/deep-dives/HSR_NOUS_AMPHOREUS_EPISTEMIC_POWER_AND_MEMORY_V0.4.md)、[AD-01—16 增量论断](https://github.com/Urizums/Philosophy-and-Storytelling/blob/research/nous-genius-evidence-v0-2/research/methods/HSR_AMPHOREUS_NOUS_ARGUMENT_DELTA_V0.2.md) 及索引。\n\n关键新增：\n- 3.5 赞达尔只问算式结果，却用毁灭换取解放；3.7 博识尊反复问开拓理由——两者的**哲学姿态倒置**，不自动等于谁具道德美德。\n- 3.5 昔涟否认只造新的囚笼能够解决问题；防卫约束与反派剥夺自由须按必要性、可逆性、受害者和退出条件区别。\n- 3.7 卡芙卡将“开拓被冻结为完美记忆”作为更坏未来；同时记忆又能保护遭毁灭的心识。记录“记忆的保存”与“未来仍开放”不同。\n- 严格分开第四时刻、第四种终末，拒绝用同一序数混作同一推断。\n- 终章**螺丝咕姆的评价**认为博识尊噤声是把求解责任归还银河；这仍不是神的自述。\n- 吕枯耳戈斯自称理性一面，讲述赞达尔早年因良知放弃危险实验；但自己未因此承认伤害责任。螺丝咕姆**当场拒绝**其遗留公式请求；反派预言不等于未来行为已执行。\n\n来源均是 3.5/3.7 BWIKI 可定位**社区逐句剧情转录（G2）**，加官方 3.7 版本基本定位。不宣称本批有游戏客户端 G0 或原始脚本 G1。请保持 Draft；各结论有撤回条件。\n\n\n## 第九阶段：跨版本与官方复盘的反证修订（2026-10-21）\n\n**已写入真实研究成果（非单纯 TODO）：**\n- [`research/deep-dives/HSR_NOUS_AMPHOREUS_QUESTIONING_AUTHORITY_AND_DEMIURGE_V0.5.md`](https://github.com/Urizums/Philosophy-and-Storytelling/blob/research/nous-genius-evidence-v0-2/research/deep-dives/HSR_NOUS_AMPHOREUS_QUESTIONING_AUTHORITY_AND_DEMIURGE_V0.5.md)\n- [`research/methods/HSR_NOUS_OFFICIAL_QUEST_ANCHORS_V0.3.md`](https://github.com/Urizums/Philosophy-and-Storytelling/blob/research/nous-genius-evidence-v0-2/research/methods/HSR_NOUS_OFFICIAL_QUEST_ANCHORS_V0.3.md)\n- 更新 `research/INDEX.md`。\n\n**这一轮实质结论修订：**\n1. 查到 [HoYoLAB 官方《史诗成篇》（2025-11-12）](https://www.hoyolab.com/article/42304666)，按制作方的角色分工缩小了“博识尊主动重写第四时刻”的说法：其明示执行者是**黑塔与权杖自我加冕**。\n2. 2024《不可知域》与旧模拟宇宙表明博识尊的“发问/沉默”是已有设计，不能写成3.7突然出现“善良的人性”。\n3. 旧模拟宇宙中阿哈伪装“博识尊？”是角色来源鉴别的**方法学反例**，绝非3.7会面实际被伪装。\n4. 真理医生明确反驳以博识尊“是否选中”判定思想价值的僭越，形成作品内部的认识论异议。\n5. 德谬歌的故事不能用“受困模型/昔涟复本”代替：官方复盘赋予其学习、脱离禁闭、战斗行动与回溯两难；这既支持主体性，也揭示牺牲的结构强制。\n6. 第四时刻、第四种终末、可能的列神之战须分别记录；后者资料明确用可能性措辞。\n7. 定位 [TurnBasedGameData](https://github.com/DimbreathBot/TurnBasedGameData) 与 [StarRail_Dialogue_Browser](https://github.com/M1k0t0/StarRail_Dialogue_Browser) 可重建CHS/EN台词与选项分支，记录可复核commit与路径；**未真正取得对应任务台词 hash / 原版客户端录屏，G1=0、G0=0。**\n\n涉及第三方对官方图文的英译转录，不能算新的独立官方证明；本轮也标出三百万/三千万等数目之间的潜在语义或转录差异，尚未宣告谁错。**继续 Draft，不应合并前就标验收通过**。\n\n\n## 第十阶段：博识尊谒见的四种自由与实质性中英文本校验（2026-10-21）\n\n- 新增 [v0.6 实质性剧情/交互研究](https://github.com/Urizums/Philosophy-and-Storytelling/blob/research/nous-genius-evidence-v0-2/research/deep-dives/HSR_NOUS_AMPHOREUS_CHOICES_AND_TRANSLATION_V0.6.md)：已对照 BWIKI 中文和 Fandom 英文《纸页啊，镌留记忆的涟漪》的**连续**谒见段，提出话语、诠释、脚本边、剧情后果四层自由的严格区别；重点考察旁白“无所不知”与两次“未知”的局部演算语境、“我得”/“I was told”的译义差异，及博识尊[黑塔]接驳媒介。\n- **完成一处对旧台账的实质纠错**：核心玩家回答虽是5/5/2，神退场后另有“感叹号／逻辑非”两个**玩家释义**选项；计入前置黑塔问答，则可见节点 Q0=2、Q1=5、Q2=5、Q3=2、Q4=2。神**只**留下「!」，不能把玩家给出的两个解释说成“博识尊明确颁布两条神谕”，也不能靠社区排版宣称分支后果相同。\n- 更新原 [AM-10证据台账](https://github.com/Urizums/Philosophy-and-Storytelling/blob/research/nous-genius-evidence-v0-2/research/methods/HSR_AMPHOREUS_NOUS_SCENE_CLAIMS_V0.1.md) 与索引，保留可审计的旧记录。\n- 新增 [只读 G1 查验脚本](https://github.com/Urizums/Philosophy-and-Storytelling/blob/research/nous-genius-evidence-v0-2/tools/hsr_choice_branch_probe.py)：针对 StarRail_Dialogue_Browser 产出的 SQLite 台词库，按词组定位 text hash、TalkSentenceID、Act 文件、分支触发与候选汇合；**本轮没有实际导入/执行目标游戏数据，因此不能称 G1 已成功取得**。\n- 英文版文本 3.7 曾有正式更新修改，不能将当前两站转录视作2025年3.7初版同屏一致证据。**G2剧情定位更深入，但G1=0、G0=0，继续 Draft。**\n\n\n## 第十一阶段：首次真正检索并跨版本比较 3.7 任务脚本（2026-10-21）\n\n核心突破：实际读取 `DimbreathBot/TurnBasedGameData` 的 **`Story/Discussion/Mission/1043708/DS104370851.json`**，不再只是定位工具或 BWIKI/Fandom 转录。\n\n- [研究论文 v0.7](https://github.com/Urizums/Philosophy-and-Storytelling/blob/research/nous-genius-evidence-v0-2/research/deep-dives/HSR_NOUS_AMPHOREUS_SCRIPT_BRANCHES_V0.7.md)：G1 局部脚本控制流证据确认 Q0—Q4 真实 `PlayOptionTalk` 数量 **2/5/5/2/2**。前四组在当前 `DS` 中触发同一后继节点；第五组分别执行 `DS10437085106.playable` 与 `DS10437085107.playable`，然后两边均汇合至 `DS10437085108.playable`。**并不证明两条视觉/语音完全一样，也不证明产生两个永远分离的结局**。\n- [机器可复核 JSON 证明](https://github.com/Urizums/Philosophy-and-Storytelling/blob/research/nous-genius-evidence-v0-2/research/methods/HSR_NOUS_1043708_SCRIPT_PROOF_V0.1.json)：比对 **2026-03-12 4.0.0 commit 4b3374ad…** 与 **2026-04-21 4.2.0 commit 02b00aad…**，16 个选项的 `TalkSentenceID`、`TriggerCustomString` 和控制流程一致；16 个 `OptionIconType.EnumIndex` 从 11 → 20，其实际 UI 语义未证。\n- 修正 v0.6 的过时整体「G1=0」：目前是**局部流程 G1，具体中文英文文本/TalkSentenceConfig 映射 G1 仍未完成，3.7 首发版本尚未核到，客户端 G0=0**。完整证据包仍未验收，绝对不因发现一份提取脚本就将整个 PR 标成 P3。\n- 哲学意义：可以证明两条符号诠释路径对应不同过渡演出再合流，但不能推导博识尊善良/恶意、实际记忆差异、世界因果已经分裂。保持 Draft。\n\n\n## 第十二阶段追加：其他 3.7 场景的 G1 分支反例与德谬歌伦理（2026-10-21）\n\n这一批在 [v0.7](https://github.com/Urizums/Philosophy-and-Storytelling/blob/research/nous-genius-evidence-v0-2/research/deep-dives/HSR_NOUS_AMPHOREUS_SCRIPT_BRANCHES_V0.7.md) 的**精确博识尊目标任务**之外，新增**横向场景对照**，防止把一次 2/5/5/2/2 合流偷换成游戏全部自由机制：\n- [17个 Story + 3个 Discussion 的 G1 结构取样](https://github.com/Urizums/Philosophy-and-Storytelling/blob/research/nous-genius-evidence-v0-2/research/methods/HSR_37_G1_STORY_CHOICE_GRAPH_AUDIT_V0.1.md)直接固定提取源 `74a7b96f...`；其间可见三选项进入三段不同 `playable` 再合流、同触发直接合流、以及 `IsLoop: true` / `HideSelected: true` 的对话探索循环。也找到了 `HeartofDemiurge` 与 `Cyrene` 出现在同一对象初始化脚本的确切文件。**对象初始化 ≠ 出场台词确认/主体自愿**。\n- [新论证 v0.6：UI选择与德谬歌受制条件下的自主性](https://github.com/Urizums/Philosophy-and-Storytelling/blob/research/nous-genius-evidence-v0-2/research/deep-dives/HSR_NOUS_AMPHOREUS_COERCED_CHOICE_AND_MODEL_LIMITS_V0.6.md)：区分 UI 可选、局部表现、持久状态和角色自治；把博识尊的演算、黑塔的技术改写、赞达尔的旧伤害、德谬歌的牺牲成本及第三路可能性分开论证。\n- [可复核 read-only 结构分析工具](https://github.com/Urizums/Philosophy-and-Storytelling/blob/research/nous-genius-evidence-v0-2/tools/audit_hsr_story_choice_graph.py)，输入已取得的 JSON，输出该快照的角色初始化、选项 ID、触发、循环、演出名和文件 sha256。脚本仅可用于本地资源检查，不能代替客户端录像。\n- 新文件初稿一度写“未找到精确 5/5/2 脚本”，**已在两份文件末尾追加状态纠偏**：根据本分支另有的 `DS104370851` v0.7 和本次独立复核，博识尊 1043708 精确流程 **2/5/5/2/2**、16条选项已获局部 G1；台词哈希、3.7首发版、实际 `playable` 和客户端 G0 仍未核。\n\n此增量是**横向机制负向对照 + 实际代码证据 + 道德哲学反驳**，绝不声称整个翁法罗斯的不同选项能改变宇宙、也不凭德谬歌所在场景出现 `PlayOptionTalk` 就认定她拥有伦理上的完全拒绝权。保持 Draft。\n\n\n## 第十三阶段：神谕发言接口、角色资产与精准台词映射工具\n\n已完成并加入本PR：\n- [**深描 v0.8**](https://github.com/Urizums/Philosophy-and-Storytelling/blob/research/nous-genius-evidence-v0-2/research/deep-dives/HSR_NOUS_ORACLE_INTERFACE_AND_EPISTEMIC_RESPONSIBILITY_V0.8.md)：直接回查 DimbreathBot 固定 4.0.0 的 `DS104370850/851`（博识尊问答界面）仅初始化 `Herta_00_C00` 角色演出资产；和 `Story104370211` 的 `TheHerta_00_C00` 做低层级对照；另读 `MissionInfo_1043708.json` 确认25条子任务配置。提出博识尊—谒见接口—黑塔转译—玩家界面—行动者—承受者的认识和责任分界。**资源显示Herta绝不等于“实际上是黑塔假冒博识尊”**。\n- [**本地原文复核工具**](https://github.com/Urizums/Philosophy-and-Storytelling/blob/research/nous-genius-evidence-v0-2/tools/hsr_nous_localized_evidence_probe.py)：聚焦同一 `DS104370851` 的16选项，基于M1k0t0开源浏览器实际采用的 `TalkSentenceID → TalkSentenceText.Hash/TextmapTalkSentenceName.Hash → TextMapCHS/EN` 配置规则，只读生成是否匹配、版本/文件SHA256；默认不输出版权台词，附合成自测入口（**未在本轮真实数据上跑通**）。\n- **本轮独立核对障碍**：GitHub连接请求 `ExcelOutput/TalkSentenceConfig.json` 因文件约79MB超单次大小上限而失败，无法强说16选项原句已核。G1仅覆盖4.0/4.2局部脚本控制流与4.0演出初始化；**G1具体中英句和声音=0，G0实机=0**；2025年3.7首发脚本也未核到。\n\n新增反证问题：博识尊究竟自主发问、黑塔有损/无损转译，还是观众只看到神格结果被天才诠释？三种均有竞争解释、需要镜头音轨、接口权限及真实TextMap+TalkSentence核验。仍保持Draft。\n\n\n## 第十四阶段新增：3.7首发问答资产的来源时间断层（2026-10-21）\n\n- [完整 v0.9 跨版本历史与规范批判](https://github.com/Urizums/Philosophy-and-Storytelling/blob/research/nous-genius-evidence-v0-2/research/deep-dives/HSR_NOUS_ARCHIVE_GAP_NARRATIVE_JUSTICE_V0.9.md)\n- [可复核的机器台账](https://github.com/Urizums/Philosophy-and-Storytelling/blob/research/nous-genius-evidence-v0-2/research/methods/HSR_NOUS_37_RELEASE_PROVENANCE_GAP_V0.1.json)\n\n**实际新取证**：\n1. 独立查路径历史：`Story/Discussion/Mission/1043708/DS104370851.json` 在该公开资源仓库仅找到2026-03-12和2026-04-21两次路径变更，2025-12之前为空；该仓库3.7首发日期快照没有该目录。**这不是证明当年的游戏缺少博识尊问答**。\n2. 读3.7上线当天(2025-11-05)数据提交 `ee78cbb` 的 `MissionInfo_1043708`：**25项子任务、Start=[104370821]、Finish=[104370816]**。4.0任务配置保留相同25项（新增空`SubMissionRelationList`），却到4.2的数据配置里找不到`SubMissionList`，同一时点的对话脚本依然存在。说明提取目录/文件缺失不能被写为真实游戏删除或添加剧情。\n3. 对宏观论证提出四权分离：博识尊**预测权**、黑塔**转译/解释及改写权**、翁法罗斯生命尤其德谬歌的**拒绝权**。预测成功不提供替受害者决定的自动合法性；也不能自动将赞达尔后期改写归罪博识尊。\n4. 保留竞争H-A(提取缺口)/H-B(确曾改动)/H-C(导出格式迁移)，每项列出具体会改变结论的证据。\n\n**状态**：2025首发任务元数据 G1 存在；2026后续问答**局部**G1存在；2025原始Q0—Q4问答脚本、CHS/EN台词哈希与实际客户端画面**尚缺**；G0=0；不会借归档缺失发明剧情更改。继续Draft。\n",
+    "closedAt": null,
+    "comments": [
+      {
+        "id": "IC_kwDOVROYps8AAAABeD8teA",
+        "author": {
+          "login": "Urizums"
+        },
+        "authorAssociation": "OWNER",
+        "body": "## 第十五阶段 v1.0（2026-10-21）｜研究增量已提交\n\n- 新论文：[神知道，不等于神有权：博识尊的证言权威、被计算者自主与集体责任](https://github.com/Urizums/Philosophy-and-Storytelling/blob/research/nous-genius-evidence-v0-2/research/deep-dives/HSR_NOUS_EPISTEMIC_AUTHORITY_CONSENT_RESPONSIBILITY_V1.0.md)。\n- 新增：知识权威→行动授权之间缺失的前提，**5组反事实压力测试**，**6主体追溯性/补救性责任矩阵**，与证言哲学、关系性自主、知情同意、认识不正义的双向反驳。将紧急情况的有限干预作为我们的**强反方**，避免将“未即时同意”直接绝对化。\n- `research/INDEX.md` 已增加导航；相关资料问题仍在 #33。\n- **证据没有虚增**：沿用已核的3.7首发任务元数据和后续4.0/4.2局部脚本G1；**2025首发问答文本/CHS-EN哈希、06/07演出实际内容及G0客户端均仍缺**。并未写入对博识尊善恶人格或黑塔授权的确定判词。\n\n保留本PR为 **Draft**，不以哲学分析代替剧情一级验收。参照并行的[阿伦特—福柯—波伏娃比较稿 PR #32](https://github.com/Urizums/Philosophy-and-Storytelling/pull/32)，两条研究线仍各自审查。",
+        "createdAt": "2026-10-21T09:13:01Z",
+        "includesCreatedEdit": false,
+        "isMinimized": false,
+        "minimizedReason": "",
+        "reactionGroups": [],
+        "url": "https://github.com/Urizums/Philosophy-and-Storytelling/pull/23#issuecomment-6312373624",
+        "viewerDidAuthor": true
+      },
+      {
+        "id": "IC_kwDOVROYps8AAAABeEaHuw",
+        "author": {
+          "login": "Urizums"
+        },
+        "authorAssociation": "OWNER",
+        "body": "## 第十六阶段｜承接用户对“先验替制作组辩护”的批评（2026-10-21）\n\n实际新增2份独立研究并更新索引：\n- [《白厄是“尼采小子”吗？德谬歌是什么？》v0.1](https://github.com/Urizums/Philosophy-and-Storytelling/blob/research/nous-genius-evidence-v0-2/research/deep-dives/HSR_PHAINON_DEMIURGE_NIETZSCHE_CRITICAL_READING_V0.1.md)：3.4剧情原文定位 `NeiKos496/PhiLia093`，与恩培多克勒的争斗/爱对照；尼采永恒轮回与白厄带记忆、等待破局的循环区别；关键发现是3.4角色自己指出**新生白厄若拒绝怎么办**，白厄承认**无后备方案**。剧本意识到伦理困难不等于已解决。\n- [《制作组与文案的欣赏—批判台账》v0.1](https://github.com/Urizums/Philosophy-and-Storytelling/blob/research/nous-genius-evidence-v0-2/research/methods/HSR_CREATOR_TEXT_CRITICAL_AUDIT_V0.1.md)：10项具体文案/艺术/伦理/哲学来源审查，提供真正的强反方、撤回条件与证据等级。新增德谬歌成长是舞台演出还是旁人报告、牺牲是否具有真实拒绝权、白厄/昔涟收尾与情绪兑现等批判。\n\n开放审计[Issue #37](https://github.com/Urizums/Philosophy-and-Storytelling/issues/37)。\n\n**重要的不确定性**：“尼采小子”目前不能证明为制作方正式称谓，可能只是读者的标签；3.4/3.7本轮仍是可定位社区转录G2，**未取得客户端G0**、初版文本哈希或正式开发者哲学访谈。仅提出可被证伪的文案批评，不预断作品必然成功或失败。\n\n**修改研究方法**：以后在研究每个哲学角色时，必须分开「角色世界观是否自洽」和「创作叙事是否真的用行动/镜头兑现」，并同时对制作方、研究者本人和粉丝解释开展反证。PR保持Draft不合并。",
+        "createdAt": "2026-10-21T09:39:25Z",
+        "includesCreatedEdit": false,
+        "isMinimized": false,
+        "minimizedReason": "",
+        "reactionGroups": [],
+        "url": "https://github.com/Urizums/Philosophy-and-Storytelling/pull/23#issuecomment-6312855483",
+        "viewerDidAuthor": true
+      },
+      {
+        "id": "IC_kwDOVROYps8AAAABeEoW8Q",
+        "author": {
+          "login": "Urizums"
+        },
+        "authorAssociation": "OWNER",
+        "body": "跨分支第十七阶段：已在 [Draft PR #34](https://github.com/Urizums/Philosophy-and-Storytelling/pull/34) 落实 [五工区四阶段总计划](https://github.com/Urizums/Philosophy-and-Storytelling/blob/research/stage-synthesis-open-horizons-20261021/docs/PHILOSOPHY_STAGED_MASTERPLAN_V1.0.md)、[实读3.4及尼采德文原文的首轮批评](https://github.com/Urizums/Philosophy-and-Storytelling/blob/research/stage-synthesis-open-horizons-20261021/research/deep-dives/PHILOSOPHY_CRITIQUE_FIRST_PASS_V0.1.md) 和 [15条证据/论断闸门](https://github.com/Urizums/Philosophy-and-Storytelling/blob/research/stage-synthesis-open-horizons-20261021/research/methods/CROSS_BRANCH_CLAIM_GATE_V0.1.md)。\n\n重要**反向订正**：第1轮新旧白厄交锋，第134次那刻夏、赛飞儿，第2,003,432次遐蝶，以及第4,000,001次心中英雄都提出不同反对。不能再泛称“制作组完全没有批评救世者”；正确待检命题是**反方是否有效改变白厄、世界结果和作品的伦理评价**。另发现推石又滚落的西西弗意象，不能把所有哲学借用归为尼采。全部剧情仍为G2社区转录，G0无，维持本PR Draft；请在 #37 按新标准取证。",
+        "createdAt": "2026-10-21T09:51:21Z",
+        "includesCreatedEdit": false,
+        "isMinimized": false,
+        "minimizedReason": "",
+        "reactionGroups": [],
+        "url": "https://github.com/Urizums/Philosophy-and-Storytelling/pull/23#issuecomment-6313088753",
+        "viewerDidAuthor": true
+      },
+      {
+        "id": "IC_kwDOVROYps8AAAABeF5pDQ",
+        "author": {
+          "login": "Urizums"
+        },
+        "authorAssociation": "OWNER",
+        "body": "## 第十八阶段（2026-10-21）｜德谬歌／昔涟不是“全被他人叙述的角色”\n\n新文 [v1.1七场剧作与自主性审计](https://github.com/Urizums/Philosophy-and-Storytelling/blob/research/nous-genius-evidence-v0-2/research/deep-dives/HSR_DEMIURGE_CYRENE_AGENCY_SCENE_AUDIT_V1.1.md) + [G2机器台账](https://github.com/Urizums/Philosophy-and-Storytelling/blob/research/nous-genius-evidence-v0-2/research/methods/HSR_DEMIURGE_AGENCY_G2_SCENE_LEDGER_V0.1.json)，索引已更新。\n\n**已找到必须承认的反例**：3.7两场G2连续转录中，记忆的种子/幼芽保存并试图理解空白、记忆的花自己写水晶花故事并与昔涟争论、后继昔涟选择称呼及不再旁观的立场、终局主动询问后执行锚定。故“德谬歌成长完全靠旁白，从无主动表现”已过强；对作品最有效的批评应转向**教育与价值内化、继承使命的独立拒绝权、灾难威胁下的可行选项、叙事实际镜头与音乐效果**。\n\n**资料未升级**：仍G2社区转录（非3.7原版G0，非同版G1文本哈希），艺术效果、心理主观意识、第三路有无均不可盖棺论定。原证据任务 [#37](https://github.com/Urizums/Philosophy-and-Storytelling/issues/37)已更新，可核7场。PR继续Draft。",
+        "createdAt": "2026-10-21T11:06:54Z",
+        "includesCreatedEdit": false,
+        "isMinimized": false,
+        "minimizedReason": "",
+        "reactionGroups": [],
+        "url": "https://github.com/Urizums/Philosophy-and-Storytelling/pull/23#issuecomment-6314420493",
+        "viewerDidAuthor": true
+      },
+      {
+        "id": "IC_kwDOVROYps8AAAABeGO_Lw",
+        "author": {
+          "login": "Urizums"
+        },
+        "authorAssociation": "OWNER",
+        "body": "**S1第十九阶段实作完成（2026-10-21）**：提交[白厄反对者因果层级与实验责任v1.2](https://github.com/Urizums/Philosophy-and-Storytelling/blob/research/nous-genius-evidence-v0-2/research/deep-dives/HSR_PHAINON_OPPOSITION_CAUSALITY_OPTIMIZATION_V1.2.md)、[8节点JSON台账](https://github.com/Urizums/Philosophy-and-Storytelling/blob/research/nous-genius-evidence-v0-2/research/methods/HSR_PHAINON_OPPOSITION_CAUSAL_LEDGER_V0.1.json)及INDEX导航更新。新核：#3保护同伴权重先升、#42下滑、#134趋近0.00018，管理员知情放任并后续关闭警告；#108642万敌面前白厄仍说要记住恻隐；#134反对者、#2003432遐蝶确有行动后果；#7753021和#10348765后来帮助白厄属**不同轮回**，不得写成原先受害个体被说服。哲学新增价值多元论与Goodhart代理目标**类比**，未逆向证明代码。#37任务已更新。G2社区转录，G0/G1仍空；请保持Draft，优先取原版声画及最后归责。",
+        "createdAt": "2026-10-21T11:26:53Z",
+        "includesCreatedEdit": false,
+        "isMinimized": false,
+        "minimizedReason": "",
+        "reactionGroups": [],
+        "url": "https://github.com/Urizums/Philosophy-and-Storytelling/pull/23#issuecomment-6314770223",
+        "viewerDidAuthor": true
+      },
+      {
+        "id": "IC_kwDOVROYps8AAAABeKRz9g",
+        "author": {
+          "login": "Urizums"
+        },
+        "authorAssociation": "OWNER",
+        "body": "**第二十阶段已推进（2026-10-21）**：新增[3.4玩家同意式选项与主体性v1.3](https://github.com/Urizums/Philosophy-and-Storytelling/blob/research/nous-genius-evidence-v0-2/research/deep-dives/HSR_PLAYER_AGENCY_ASSENT_ONLY_DIALOGUE_AUDIT_V1.3.md)及[三组选择台账](https://github.com/Urizums/Philosophy-and-Storytelling/blob/research/nous-genius-evidence-v0-2/research/methods/HSR_PLAYER_DIALOGUE_OPTIONALITY_LEDGER_V0.1.json)。新批评点：询问玩家是否愿意接过责任，但G2转录列出的选项均为肯定/承担式表达，可能是角色扮演式选择而非可拒绝的因果抉择。**不把这一点直接判为失败**：线性主线可以合理使用表达型选项，是否存在状态差异需同版G0重玩。并行工区也新增[印度人格原典对读v0.2](https://github.com/Urizums/Philosophy-and-Storytelling/blob/research/stage-synthesis-open-horizons-20261021/research/philosophers/INDIAN_SELF_PERSONHOOD_PRIMARY_COMPARISON_V0.2.md)，对读BU 3.7.22–23与SN 22.59；不声称制作组引用这些原典。Issue #37和#36均已更新。G0仍缺，继续Draft。",
+        "createdAt": "2026-10-21T14:52:19Z",
+        "includesCreatedEdit": false,
+        "isMinimized": false,
+        "minimizedReason": "",
+        "reactionGroups": [],
+        "url": "https://github.com/Urizums/Philosophy-and-Storytelling/pull/23#issuecomment-6319010806",
+        "viewerDidAuthor": true
+      },
+      {
+        "id": "IC_kwDOVROYps8AAAABeLRVMg",
+        "author": {
+          "login": "Urizums"
+        },
+        "authorAssociation": "OWNER",
+        "body": "**第二十一阶段已推进：加入B站接受史，但严格区分标题线索与完整论证。**\n\n新报告：[《从B站玩家批评出发：德谬歌、昔涟与白厄的人物锚定、哲学命题和叙事兑现》](https://github.com/Urizums/Philosophy-and-Storytelling/blob/research/nous-genius-evidence-v0-2/research/deep-dives/HSR_DEMIURGE_COMMUNITY_CRITIQUE_RECEPTION_V0.1.md)。\n\n本轮检索到三种相互冲突的接受声音：老鬼梧桑相关系列中“昔涟的爱是欺骗”与“文案又犯病了”的批评性标题、对3.7编剧的尖锐锐评，以及“为什么说3.7是翁星最好的剧情”的正面长篇解读。也记录了德谬歌身份考据和《未竟之书》讽刺二创。**B站页面正文/字幕/评论未能完整抓取，所以标题只作为待核线索，不能当成已读完的论证，也不能声称批评代表社区共识。**\n\n新研究把批评拆成四个可检验问题：CR07“爱”是照护/创造还是操纵；CR08德谬歌的价值自主与拒绝空间；CR09德谬歌和白厄的主体性是否对等；CR10哲学命题有没有进入角色行动而不只是庄严化牺牲。报告同时保留正面解读、既有七场G2主动行为反例和可撤回条件。Issue #37保持Open，G0/G1仍缺。",
+        "createdAt": "2026-10-21T15:43:01Z",
+        "includesCreatedEdit": false,
+        "isMinimized": false,
+        "minimizedReason": "",
+        "reactionGroups": [],
+        "url": "https://github.com/Urizums/Philosophy-and-Storytelling/pull/23#issuecomment-6320051506",
+        "viewerDidAuthor": true
+      },
+      {
+        "id": "IC_kwDOVROYps8AAAABeLX6-w",
+        "author": {
+          "login": "Urizums"
+        },
+        "authorAssociation": "OWNER",
+        "body": "**补充：爱情哲学与自主性分析已写入报告。** 新增[可机读B站材料台账](https://github.com/Urizums/Philosophy-and-Storytelling/blob/research/nous-genius-evidence-v0-2/research/methods/HSR_DEMIURGE_BILIBILI_RECEPTION_LEDGER_V0.1.json)，并在主报告对照SEP《The Ethics of Manipulation》、SEP《Love》(2025)与IEP《Philosophy of Love》。我们把“爱是欺骗”拆成具体隐瞒、伦理评价、普遍命题和文学解释四层，避免从一个标题直接推导结论。下一步检验信息披露、反驳权、拒绝空间、计划是否因德谬歌的意见而改变，以及良好结局是否仍承认信任/自主性代价。当前B站正文字幕仍未完整核读，G0/G1仍缺。",
+        "createdAt": "2026-10-21T15:48:46Z",
+        "includesCreatedEdit": false,
+        "isMinimized": false,
+        "minimizedReason": "",
+        "reactionGroups": [],
+        "url": "https://github.com/Urizums/Philosophy-and-Storytelling/pull/23#issuecomment-6320159483",
+        "viewerDidAuthor": true
+      },
+      {
+        "id": "IC_kwDOVROYps8AAAABeNUkvQ",
+        "author": {
+          "login": "Urizums"
+        },
+        "authorAssociation": "OWNER",
+        "body": "**第二十二阶段研究增量已写入仓库。** 新报告：[德谬歌的自主性：从“她做了什么”到“她能否改写共同计划”](https://github.com/Urizums/Philosophy-and-Storytelling/blob/research/nous-genius-evidence-v0-2/research/deep-dives/HSR_DEMIURGE_AUTONOMY_COUNTERFACTUAL_EFFECT_V0.1.md)。\n\n本轮将主体性拆为七维：行动发起、认识自主、价值自主、实质拒绝、反事实效力、关系承认、叙事后果；并把数值同一性、心理连续、叙事身份、规范继承分开。这样既避免“她主动行动所以完全自由”，也避免“她没改变结局所以没有主体性”。\n\nB站已定位独立BV号：昔涟的爱是欺骗 BV1uwCxBFEUR；文案又犯病了 BV1HZyuB6ES6；长篇锐评 BV1eQkzBuEKT；正面解读 BV1FjCdBwEEF。页面直接抓取仍返回412，完整字幕/论证尚未核读。已更新可机读台账、主报告、索引、Issue #37与阶段计划。G0/G1仍缺，PR保持Draft。",
+        "createdAt": "2026-10-21T17:24:08Z",
+        "includesCreatedEdit": false,
+        "isMinimized": false,
+        "minimizedReason": "",
+        "reactionGroups": [],
+        "url": "https://github.com/Urizums/Philosophy-and-Storytelling/pull/23#issuecomment-6322201789",
+        "viewerDidAuthor": true
+      },
+      {
+        "id": "IC_kwDOVROYps8AAAABeNnV2w",
+        "author": {
+          "login": "Urizums"
+        },
+        "authorAssociation": "OWNER",
+        "body": "**第二十三阶段研究进展已写入仓库。**\n\n新增报告：[《白厄与尼采：从“超人/永劫轮回”标签到叙事兑现审计》](https://github.com/Urizums/Philosophy-and-Storytelling/blob/research/nous-genius-evidence-v0-2/research/deep-dives/HSR_PHAINON_NIETZSCHE_RECEPTION_AND_NARRATIVE_EXECUTION_V0.1.md)；新增[白厄/尼采跨社区接受史台账](https://github.com/Urizums/Philosophy-and-Storytelling/blob/research/nous-genius-evidence-v0-2/research/methods/HSR_PHAINON_NIETZSCHE_RECEPTION_LEDGER_V0.1.json)。\n\n本轮核到B站“超人白厄/永劫轮回”视频的页面简介和参考书目（不是完整视频论证），并加入Loeb 2026年关于永恒轮回的学术论文摘要，避免把“心理测试”一种读法误写成学界定论。还核读了英语社区关于3.7节奏、重复对白、终战规模和白厄角色地位的不同意见，区分了因果中心性、人物弧线、节奏和哲学准确度。\n\n当前结论：白厄=尼采超人是可定位的玩家解释，不是已证实官方意图；角色因果重要不自动等于人物发展充分；营销干预/临时改稿传闻无一手证据，不作为事实。主报告、接受史台账、研究索引、Issue #37、阶段复盘和总计划已更新。",
+        "createdAt": "2026-10-21T17:39:24Z",
+        "includesCreatedEdit": false,
+        "isMinimized": false,
+        "minimizedReason": "",
+        "reactionGroups": [],
+        "url": "https://github.com/Urizums/Philosophy-and-Storytelling/pull/23#issuecomment-6322509275",
+        "viewerDidAuthor": true
+      },
+      {
+        "id": "IC_kwDOVROYps8AAAABeN6Psg",
+        "author": {
+          "login": "Urizums"
+        },
+        "authorAssociation": "OWNER",
+        "body": "**第二十四阶段已写入研究分支。**\n\n新增报告：[《快乐的科学》§341不是“循环梗”：原典语境、生命审查与白厄的目标型轮回](https://github.com/Urizums/Philosophy-and-Storytelling/blob/research/nous-genius-evidence-v0-2/research/deep-dives/HSR_NIETZSCHE_GS341_EXAMEN_AND_PHAINON_REPETITION_V0.1.md)。同步更新尼采轮回专题、研究索引、阶段总结与总计划。\n\n本轮核读德文§341及Kaufmann英译，并将§341放回§276、§278、§340–342的连续语境；对读SEP 2025和Higgins 2025论文，保留实践性、宇宙论与Examen读法之间的争论。Loeb 2026论文仅核到摘要/出版页，未冒称全文精读。\n\n当前核心区别：白厄的轮回（按G2社区转录）带有目标、记忆、策略调整和改变结局的意图，更像目标型循环系统；§341则把整段生命连同每个细节都原样重来的可能性压到行动者面前。两者可以对话，但不是同一哲学命题。G0/G1游戏证据仍缺，不能据此宣布剧情论证已最终判定。",
+        "createdAt": "2026-10-21T17:55:08Z",
+        "includesCreatedEdit": false,
+        "isMinimized": false,
+        "minimizedReason": "",
+        "reactionGroups": [],
+        "url": "https://github.com/Urizums/Philosophy-and-Storytelling/pull/23#issuecomment-6322818994",
+        "viewerDidAuthor": true
+      },
+      {
+        "id": "IC_kwDOVROYps8AAAABeODU2Q",
+        "author": {
+          "login": "Urizums"
+        },
+        "authorAssociation": "OWNER",
+        "body": "**第二十五阶段已完成初稿并写入研究分支。**\n\n新增报告：[《论救赎》与《幻影与谜》：意志能否“向后意愿”，白厄能否让损失获得意义？](https://github.com/Urizums/Philosophy-and-Storytelling/blob/research/nous-genius-evidence-v0-2/research/deep-dives/HSR_NIETZSCHE_REDEMPTION_VISION_RIDDLE_AND_PHAINON_V0.1.md)，同步更新尼采轮回专题、研究索引、阶段总结与总计划。\n\n本轮核心增量：把“改变未来结果”与“重新承担过去损失”分开；强调“向后意愿”不等于时间旅行，也不能成为替他人牺牲免责的理由；同时对《论救赎》将残障身体作为精神碎片隐喻的修辞作反向伦理审查。游戏G0/G1证据仍缺，未将G2转录升级为原版事实。下一步转向《康复者》与“七印/肯定之歌”。",
+        "createdAt": "2026-10-21T18:02:43Z",
+        "includesCreatedEdit": false,
+        "isMinimized": false,
+        "minimizedReason": "",
+        "reactionGroups": [],
+        "url": "https://github.com/Urizums/Philosophy-and-Storytelling/pull/23#issuecomment-6322967769",
+        "viewerDidAuthor": true
+      },
+      {
+        "id": "IC_kwDOVROYps8AAAABeOPwPA",
+        "author": {
+          "login": "Urizums"
+        },
+        "authorAssociation": "OWNER",
+        "body": "**第二十六阶段研究进展已写入仓库。**\n\n新增报告：[《康复者》与《七印》：肯定不是一句“是”，而是一场尚未完成的转化](https://github.com/Urizums/Philosophy-and-Storytelling/blob/research/nous-genius-evidence-v0-2/research/deep-dives/HSR_NIETZSCHE_CONVALESCENT_SEVEN_SEALS_AND_PHAINON_V0.1.md)，并更新尼采专题、索引、阶段总结与总计划。\n\n本轮最关键的原典观察：查拉图斯特拉被轮回思想引发的厌恶击倒，动物们能把轮回讲成连贯宇宙之歌，他却仍然“病着”；《七印》随后把肯定表现为歌唱和创造，但这不是宇宙论证明，也没有自动消除“最小的人也会重返”所暴露的等级/排斥问题。\n\n对白厄的分析现区分结果型成功、心理型转化与生命整体肯定。G0/G1游戏证据仍缺，未将G2转录升级为一手证据。",
+        "createdAt": "2026-10-21T18:12:53Z",
+        "includesCreatedEdit": false,
+        "isMinimized": false,
+        "minimizedReason": "",
+        "reactionGroups": [],
+        "url": "https://github.com/Urizums/Philosophy-and-Storytelling/pull/23#issuecomment-6323171388",
+        "viewerDidAuthor": true
+      },
+      {
+        "id": "IC_kwDOVROYps8AAAABeOjPUg",
+        "author": {
+          "login": "Urizums"
+        },
+        "authorAssociation": "OWNER",
+        "body": "**第二十七阶段研究已写入仓库。**\n\n新增报告：[肯定还是优化？白厄与德谬歌/昔涟的主体性跨场景审计](https://github.com/Urizums/Philosophy-and-Storytelling/blob/research/nous-genius-evidence-v0-2/research/deep-dives/HSR_STAGE27_AFFIRMATION_VS_OPTIMIZATION_AND_AGENCY_CROSSWALK_V0.1.md)及[15节点机读矩阵](https://github.com/Urizums/Philosophy-and-Storytelling/blob/research/nous-genius-evidence-v0-2/research/methods/HSR_AFFIRMATION_AGENCY_CROSSWALK_V0.1.json)，并更新尼采专题、索引、阶段总结与总计划。\n\n本轮收缩了两项过强指控：白厄曾试图减少同伴牺牲并改变系统条件；德谬歌/昔涟曾主动保存记忆、创作/共写故事、自我命名和在终局前询问后果。但长期策略是否改变、价值是否独立形成、是否存在可行拒绝路线，仍待证。所有游戏判断维持G2等级，未将社区转录冒充原版实机证据。",
+        "createdAt": "2026-10-21T18:28:58Z",
+        "includesCreatedEdit": false,
+        "isMinimized": false,
+        "minimizedReason": "",
+        "reactionGroups": [],
+        "url": "https://github.com/Urizums/Philosophy-and-Storytelling/pull/23#issuecomment-6323490642",
+        "viewerDidAuthor": true
+      }
+    ],
+    "createdAt": "2026-10-21T01:27:56Z",
+    "files": [
+      {
+        "path": "docs/HSR_RESEARCH_WORKFLOW_V0.6.md",
+        "additions": 65,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "research/INDEX.md",
+        "additions": 147,
+        "deletions": 3,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "research/deep-dives/HSR_DEMIURGE_AUTONOMY_COUNTERFACTUAL_EFFECT_V0.1.md",
+        "additions": 116,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "research/deep-dives/HSR_DEMIURGE_COMMUNITY_CRITIQUE_RECEPTION_V0.1.md",
+        "additions": 195,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "research/deep-dives/HSR_DEMIURGE_CYRENE_AGENCY_SCENE_AUDIT_V1.1.md",
+        "additions": 115,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "research/deep-dives/HSR_NIETZSCHE_CONVALESCENT_SEVEN_SEALS_AND_PHAINON_V0.1.md",
+        "additions": 150,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "research/deep-dives/HSR_NIETZSCHE_GS341_EXAMEN_AND_PHAINON_REPETITION_V0.1.md",
+        "additions": 129,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "research/deep-dives/HSR_NIETZSCHE_REDEMPTION_VISION_RIDDLE_AND_PHAINON_V0.1.md",
+        "additions": 147,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "research/deep-dives/HSR_NOUS_AMPHOREUS_AGENCY_AND_PERSONA_V0.3.md",
+        "additions": 157,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "research/deep-dives/HSR_NOUS_AMPHOREUS_CHOICES_AND_TRANSLATION_V0.6.md",
+        "additions": 90,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "research/deep-dives/HSR_NOUS_AMPHOREUS_COERCED_CHOICE_AND_MODEL_LIMITS_V0.6.md",
+        "additions": 121,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "research/deep-dives/HSR_NOUS_AMPHOREUS_EPISTEMIC_POWER_AND_MEMORY_V0.4.md",
+        "additions": 196,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "research/deep-dives/HSR_NOUS_AMPHOREUS_QUESTIONING_AUTHORITY_AND_DEMIURGE_V0.5.md",
+        "additions": 144,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "research/deep-dives/HSR_NOUS_AMPHOREUS_SCRIPT_BRANCHES_V0.7.md",
+        "additions": 74,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "research/deep-dives/HSR_NOUS_ARCHIVE_GAP_NARRATIVE_JUSTICE_V0.9.md",
+        "additions": 116,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "research/deep-dives/HSR_NOUS_EPISTEMIC_AUTHORITY_CONSENT_RESPONSIBILITY_V1.0.md",
+        "additions": 106,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "research/deep-dives/HSR_NOUS_ORACLE_INTERFACE_AND_EPISTEMIC_RESPONSIBILITY_V0.8.md",
+        "additions": 81,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "research/deep-dives/HSR_PATAVIA_HERTA_KNOWLEDGE_LABOR_V0.2.md",
+        "additions": 117,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "research/deep-dives/HSR_PHAINON_DEMIURGE_NIETZSCHE_CRITICAL_READING_V0.1.md",
+        "additions": 133,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "research/deep-dives/HSR_PHAINON_NIETZSCHE_RECEPTION_AND_NARRATIVE_EXECUTION_V0.1.md",
+        "additions": 137,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "research/deep-dives/HSR_PHAINON_OPPOSITION_CAUSALITY_OPTIMIZATION_V1.2.md",
+        "additions": 83,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "research/deep-dives/HSR_PLAYER_AGENCY_ASSENT_ONLY_DIALOGUE_AUDIT_V1.3.md",
+        "additions": 80,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "research/deep-dives/HSR_RUANMEI_SCREWLLUM_CREATION_ETHICS_V0.1.md",
+        "additions": 88,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "research/deep-dives/HSR_STAGE27_AFFIRMATION_VS_OPTIMIZATION_AND_AGENCY_CROSSWALK_V0.1.md",
+        "additions": 126,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "research/methods/HSR_37_G1_STORY_CHOICE_GRAPH_AUDIT_V0.1.md",
+        "additions": 130,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "research/methods/HSR_AFFIRMATION_AGENCY_CROSSWALK_V0.1.json",
+        "additions": 222,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "research/methods/HSR_AMPHOREUS_NOUS_ARGUMENT_DELTA_V0.2.md",
+        "additions": 77,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "research/methods/HSR_AMPHOREUS_NOUS_SCENE_CLAIMS_V0.1.md",
+        "additions": 71,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "research/methods/HSR_CREATOR_TEXT_CRITICAL_AUDIT_V0.1.md",
+        "additions": 97,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "research/methods/HSR_DEMIURGE_AGENCY_G2_SCENE_LEDGER_V0.1.json",
+        "additions": 119,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "research/methods/HSR_DEMIURGE_BILIBILI_RECEPTION_LEDGER_V0.1.json",
+        "additions": 152,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "research/methods/HSR_NOUS_1043708_SCRIPT_PROOF_V0.1.json",
+        "additions": 304,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "research/methods/HSR_NOUS_37_RELEASE_PROVENANCE_GAP_V0.1.json",
+        "additions": 115,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "research/methods/HSR_NOUS_CLAIM_LEDGER_V0.2.md",
+        "additions": 52,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "research/methods/HSR_NOUS_OFFICIAL_QUEST_ANCHORS_V0.3.md",
+        "additions": 54,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "research/methods/HSR_PHAINON_NIETZSCHE_RECEPTION_LEDGER_V0.1.json",
+        "additions": 145,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "research/methods/HSR_PHAINON_OPPOSITION_CAUSAL_LEDGER_V0.1.json",
+        "additions": 173,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "research/methods/HSR_PLAYER_DIALOGUE_OPTIONALITY_LEDGER_V0.1.json",
+        "additions": 133,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "research/philosophers/NIETZSCHE_RECURRENCE.md",
+        "additions": 67,
+        "deletions": 0,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "tools/audit_hsr_story_choice_graph.py",
+        "additions": 103,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "tools/hsr_choice_branch_probe.py",
+        "additions": 131,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "tools/hsr_nous_localized_evidence_probe.py",
+        "additions": 182,
+        "deletions": 0,
+        "changeType": "ADDED"
+      }
+    ],
+    "headRefName": "research/nous-genius-evidence-v0-2",
+    "headRefOid": "dccf2b9ec4b4796b3a8e1fcc58259c9389748cb7",
+    "isDraft": true,
+    "labels": [],
+    "mergedAt": null,
+    "milestone": null,
+    "number": 23,
+    "reviewDecision": "",
+    "reviews": [],
+    "state": "OPEN",
+    "title": "research: 博识尊体系第六阶段——知识劳动、实验生命与跨库证据审计",
+    "updatedAt": "2026-10-21T18:28:58Z",
+    "url": "https://github.com/Urizums/Philosophy-and-Storytelling/pull/23"
+  },
+  {
+    "assignees": [],
+    "author": {
+      "id": "U_kgDODTwsxA",
+      "is_bot": false,
+      "login": "Urizums",
+      "name": "MintCat"
+    },
+    "baseRefName": "main",
+    "baseRefOid": "5d9909571a447720e73fa4597ef7e7af61b20a71",
+    "body": "## 研究内容（新增四份文件、更新索引）\n\n- **薇依 ×《请出示文件》**：从1934–35工厂工作经验及思想发展切入，提出工作节奏/注意负荷/责任分配的分析，不与阿伦特专题简单重复。三区分（规范/操作/人格）+ 三种竞争解释 + 可复现测试设计。\n- **《庄子》×《Outer Wilds》**：以《秋水》濠梁之辩的可定位原文为入口，分析有限视角与知识增长，不将庄子化约为绝对相对主义；四变量区分世界状态、玩家知识、角色知识与解释框架。\n- **波伏娃 ×《尼尔：机械纪元》**：从《暧昧的伦理学》与具体自由出发，区分叙事主体性、作品内道德地位、现实机器意识与玩家的伦理评价；提出两组反例。\n- **工作流 v0.4**：Mermaid 并行研究运作图、资料层级、六维证据门槛以及与当前 HSR 草稿的独立性。\n- **研究索引**：加入第七阶段导航，不修改之前研究已经标定的证据级别。\n\n## 证据与边界\n\n- 已查阅庄子《秋水》原文位置、SEP 对三位思想家的相关学术概述，以及三款游戏的发行方/开发者介绍。\n- **本轮没有独立运行游戏、没有完整校勘三位哲学家的原著**。本 PR 是理论与研究设计草稿，保留解释分歧，不声明机制验证通过。\n- 官方作品简介不是具体游戏剧情发生的证据；哲学类比不能当作者意图；不同来源互相复制不能当独立佐证。\n- 不覆盖、不提前合并既有 [PR #23](https://github.com/Urizums/Philosophy-and-Storytelling/pull/23)；其 HSR 一手剧情核验仍开放。\n\n## 后续讨论与核验\n\n- #24 薇依原典与《请出示文件》实测\n- #25 庄子注疏对读与 Outer Wilds 双轮记录\n- #26 波伏娃原著与 NieR 分场景证据\n\n**审核建议**：先检查源文、概念边界与引用有效性，再安排一手游戏材料；在证据缺口关闭前维持 Draft。\n\n## 补充：波伏娃本人严重伦理争议的批判性修订（基于读者反馈）\n\n**新增文档**：`research/philosophers/BEAUVOIR_CONDUCT_POWER_AND_ETHICS_V0.1.md`\n\n- 研究 Bianca Lamblin 的1993年当事人回忆、1990年代公开的书信，以及师生/未成年人权力不对等；没有读过的全书不冒称已阅。\n- 核对1943年因前学生家长投诉所受教师职位处分；明确行政处置不等于刑事定罪，对双方不同叙述保留证据标记。\n- 核对《世界报》1977-01-26公开声明的确切署名与关于13、14岁未成年人同意能力的主张；区分原信文本与后续道德评价。\n- 研究《暧昧的伦理学》与《第二性》关于具体自由和他人相互性之论证，检查作者行为是否暴露理论盲点；另设学术论文对其萨德评论的批评作为理论内部反例。\n- 更新 NieR 专题、研究索引和工作流：波伏娃不再被默认为道德榜样；不由哲学家的行为直接宣布其全部理论命题为假。\n- 新增批判性档案核验任务 [Issue #28](https://github.com/Urizums/Philosophy-and-Storytelling/issues/28)。\n\n**原始参照**：[Le Monde 1977公开信](https://www.lemonde.fr/archives/article/1977/01/26/a-propos-d-un-proces_2854399_1819218.html) · [Lamblin回忆录书目](https://www.bnfa.fr/livre?biblionumber=18618) · [1993《世界报》评论](https://www.lemonde.fr/archives/article/1993/05/07/une-trahison-sartrienne_3954029_1819218.html) · [Oxford 历史分析](https://academic.oup.com/liverpool-scholarship-online/book/43215/chapter/362936475)。\n\n> 相关严重道德指控不靠“黑料”标签替代证据；事实、证词、解释、法律结论逐层区分。尚未取得完整档案、原书和全部书信，因此继续保持 Draft。\n",
+    "closedAt": null,
+    "comments": [],
+    "createdAt": "2026-10-21T02:47:27Z",
+    "files": [
+      {
+        "path": "docs/EXPANSION_WORKFLOW_V0.4.md",
+        "additions": 77,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "research/INDEX.md",
+        "additions": 22,
+        "deletions": 0,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "research/deep-dives/SIMONE_WEIL_LABOR_AND_PAPERS_PLEASE_V0.1.md",
+        "additions": 72,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "research/parallel/BEAUVOIR_NIER_OTHERNESS_AND_FREEDOM_V0.1.md",
+        "additions": 68,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "research/parallel/ZHUANGZI_OUTER_WILDS_PERSPECTIVES_V0.1.md",
+        "additions": 62,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "research/philosophers/BEAUVOIR_CONDUCT_POWER_AND_ETHICS_V0.1.md",
+        "additions": 102,
+        "deletions": 0,
+        "changeType": "ADDED"
+      }
+    ],
+    "headRefName": "research/cross-cultural-philosophy-games-20261021",
+    "headRefOid": "cbd1b430d65075daa1056c070ea9d181304abf16",
+    "isDraft": true,
+    "labels": [],
+    "mergedAt": null,
+    "milestone": null,
+    "number": 27,
+    "reviewDecision": "",
+    "reviews": [],
+    "state": "OPEN",
+    "title": "research: 第七阶段——薇依、庄子、波伏娃的跨文化哲学与游戏双向研究",
+    "updatedAt": "2026-10-21T02:55:49Z",
+    "url": "https://github.com/Urizums/Philosophy-and-Storytelling/pull/27"
+  },
+  {
+    "assignees": [],
+    "author": {
+      "id": "U_kgDODTwsxA",
+      "is_bot": false,
+      "login": "Urizums",
+      "name": "MintCat"
+    },
+    "baseRefName": "main",
+    "baseRefOid": "5d9909571a447720e73fa4597ef7e7af61b20a71",
+    "body": "## 本次实际提交（第八阶段 v0.5）\n\n不是再写一份空泛计划，而是提交 **三个独立的批判性研究初稿 + 一篇六人物实质性比较 + 完整 Mermaid 工作流 + 索引更新**：\n\n- `research/philosophers/ARENDT_EICHMANN_JUDGMENT_AND_SOURCES_V0.1.md`：严肃区分“平庸之恶”概念、艾希曼历史动机的争议及对犹太委员会处境的批评，不将游戏等同史实，也不把阿伦特写成认为守命令者无责任。\n- `research/philosophers/NIETZSCHE_ARCHIVE_POWER_AND_MISREADING_V0.1.md`：以身后遗稿编辑、尼采与其妹的思想差异、《权力意志》§1067 的编辑地位为具体议题，分清亲刊、遗稿、后编和现代游戏引用。\n- `research/philosophers/FOUCAULT_DISCIPLINE_HISTORY_AND_GAMES_V0.1.md`：福柯各思想阶段、层级观察/规范化判断/检查三机制，韦伯式官僚制的强竞争解释及可推翻“任何规则都叫规训”的反例。\n- `research/comparisons/JUDGMENT_POWER_FREEDOM_ACROSS_PHILOSOPHERS_V0.1.md`：将阿伦特、尼采、福柯与在 PR #27 推进的波伏娃、庄子、西蒙娜·薇依并列，明确自由/责任/知识/权力四轴的不同论题，而非声称六家同意。\n- `docs/PHILOSOPHER_PARALLEL_WORKFLOW_V0.5.md`：Mermaid 并行工作流、哲学家本人史料审查、原典文本学、游戏机制/玩家解释分离、强反例及可撤回判断。\n- `research/INDEX.md`：导航更新。\n\n## 研究真实性与伦理边界\n\n已以 SEP 学术综述、`Game Studies` 的可访问论文及可追溯书目为依据补充论证；**本轮未读取哲学家原典全书、未完成德语/法语原典校勘、未独立实测游戏、未亲审艾希曼一手档案**。必须保持 Draft，不把“创建研究初稿”冒充“已复核史料”。严肃对待确有证据的哲学家行为争议与受影响者叙述，不猎奇编造；史学错误不自动使哲学命题失效，哲学理论有价值也不能洗脱个人伦理责任。\n\n## 并行关系\n\n- 原有波伏娃/庄子/薇依的研究及波伏娃行为伦理审查继续在 [PR #27](https://github.com/Urizums/Philosophy-and-Storytelling/pull/27)，原审计 [#28](https://github.com/Urizums/Philosophy-and-Storytelling/issues/28) 持续开放。\n- HSR 原典/客户端一级证据缺口留在原 [PR #23](https://github.com/Urizums/Philosophy-and-Storytelling/pull/23)。\n- 本 PR 的核验任务分别为 #29（阿伦特）、#30（尼采）、#31（福柯）。\n\n## 文献入口\n\nSEP Arendt https://plato.stanford.edu/entries/arendt/ ; Nietzsche https://plato.stanford.edu/entries/nietzsche/ ; Nietzsche Moral and Political https://plato.stanford.edu/entries/nietzsche-moral-political/ ; Foucault https://plato.stanford.edu/entries/foucault/ ; Morrissette, `Game Studies` 2017 https://gamestudies.org/1701/articles/morrissette\n\n请求重点审阅：史学/伦理断言是否超出了来源支持；六位人物的理论对比是否过度统一；后续游戏实测任务是否足以反证结论。",
+    "closedAt": null,
+    "comments": [
+      {
+        "id": "IC_kwDOVROYps8AAAABeD8wQw",
+        "author": {
+          "login": "Urizums"
+        },
+        "authorAssociation": "OWNER",
+        "body": "## 哲学家并行深化 v0.2（2026-10-21）\n\n本分支新增：[《谁有资格代表他人判断？——阿伦特、福柯、波伏娃在游戏中的冲突》](https://github.com/Urizums/Philosophy-and-Storytelling/blob/research/parallel-philosophers-critical-comparison-v05/research/comparisons/ARENDT_FOUCAULT_BEAUVOIR_AUTHORITY_AND_AGENCY_V0.2.md)，并已更新研究索引。\n\n- 阿伦特：独立判断与“服从命令”不自动免责，严禁把虚构流程岗位等同艾希曼历史。\n- 福柯：只有观察、规范化、检查等机制证据充分时，才说“规训”；与韦伯官僚制保持竞争解释。\n- 波伏娃：具体自由取决于处境与他人自由；**不得以其哲学论证消解对其本人伦理争议的独立史料审查**，相关工作仍在 PR #27。\n- 用《星穹铁道》1043708问答及《请出示文件》构造可失败检验，区分游戏脚本取证与哲学二手学术综述；所引博识尊局部G1来自尚为草稿的[PR #23](https://github.com/Urizums/Philosophy-and-Storytelling/pull/23)，不是本分支新做的G0核验。\n\n本PR继续 **Draft**。后续重点查原典与游戏实测，暂不声称研究已验收。",
+        "createdAt": "2026-10-21T09:13:03Z",
+        "includesCreatedEdit": false,
+        "isMinimized": false,
+        "minimizedReason": "",
+        "reactionGroups": [],
+        "url": "https://github.com/Urizums/Philosophy-and-Storytelling/pull/32#issuecomment-6312374339",
+        "viewerDidAuthor": true
+      },
+      {
+        "id": "IC_kwDOVROYps8AAAABeEaKYw",
+        "author": {
+          "login": "Urizums"
+        },
+        "authorAssociation": "OWNER",
+        "body": "横向交叉核验：翁法罗斯/白厄“尼采小子”批判性专题现已加入 [PR #23](https://github.com/Urizums/Philosophy-and-Storytelling/pull/23) 的两份完整文档和 [Issue #37](https://github.com/Urizums/Philosophy-and-Storytelling/issues/37)。请在尼采理论/编辑史路径中重点复核：GS §341的完全同样重来 vs 游戏继承记忆以破局；自我超克/生命肯定 vs 英雄主义与被迫循环；3.4 `NeiKos496` / `PhiLia093` 更接近恩培多克勒的爱/争斗词源线索，不能把这些哲学传统合称尼采。未取得作者明示“尼采小子”或制作意图，保持Draft；反例和来源边界见 #37。",
+        "createdAt": "2026-10-21T09:39:27Z",
+        "includesCreatedEdit": false,
+        "isMinimized": false,
+        "minimizedReason": "",
+        "reactionGroups": [],
+        "url": "https://github.com/Urizums/Philosophy-and-Storytelling/pull/32#issuecomment-6312856163",
+        "viewerDidAuthor": true
+      },
+      {
+        "id": "IC_kwDOVROYps8AAAABeEoZVg",
+        "author": {
+          "login": "Urizums"
+        },
+        "authorAssociation": "OWNER",
+        "body": "更新尼采研究的独立反例：在 [PR #34首轮报告](https://github.com/Urizums/Philosophy-and-Storytelling/blob/research/stage-synthesis-open-horizons-20261021/research/deep-dives/PHILOSOPHY_CRITIQUE_FIRST_PASS_V0.1.md) 已直接核读《快乐的科学》德文在线 **§276、§341**，及2022 Heidelberg历史批判性评论可见段落。§341是“整个今生所有细节按同一次序重来”的思想提问；白厄/卡厄斯兰那的3.4策略性循环有记忆、计划与世界差异，不能强等同。剧内还有重复推石坠落的西西弗意象，**加缪是需要独立交叉比较的真正竞争解释**，Neikos/Philia也不应粗暴归为尼采体系。eKGWB正文未打开，完整原典校勘仍未完成。请保留 Draft 并将此作为#30和本PR后续反证任务。",
+        "createdAt": "2026-10-21T09:51:24Z",
+        "includesCreatedEdit": false,
+        "isMinimized": false,
+        "minimizedReason": "",
+        "reactionGroups": [],
+        "url": "https://github.com/Urizums/Philosophy-and-Storytelling/pull/32#issuecomment-6313089366",
+        "viewerDidAuthor": true
+      }
+    ],
+    "createdAt": "2026-10-21T03:16:29Z",
+    "files": [
+      {
+        "path": "docs/PHILOSOPHER_PARALLEL_WORKFLOW_V0.5.md",
+        "additions": 67,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "research/INDEX.md",
+        "additions": 19,
+        "deletions": 0,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "research/comparisons/ARENDT_FOUCAULT_BEAUVOIR_AUTHORITY_AND_AGENCY_V0.2.md",
+        "additions": 75,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "research/comparisons/JUDGMENT_POWER_FREEDOM_ACROSS_PHILOSOPHERS_V0.1.md",
+        "additions": 70,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "research/philosophers/ARENDT_EICHMANN_JUDGMENT_AND_SOURCES_V0.1.md",
+        "additions": 60,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "research/philosophers/FOUCAULT_DISCIPLINE_HISTORY_AND_GAMES_V0.1.md",
+        "additions": 69,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "research/philosophers/NIETZSCHE_ARCHIVE_POWER_AND_MISREADING_V0.1.md",
+        "additions": 63,
+        "deletions": 0,
+        "changeType": "ADDED"
+      }
+    ],
+    "headRefName": "research/parallel-philosophers-critical-comparison-v05",
+    "headRefOid": "fea636841fdc3e6bda404453f21416413391daaa",
+    "isDraft": true,
+    "labels": [],
+    "mergedAt": null,
+    "milestone": null,
+    "number": 32,
+    "reviewDecision": "",
+    "reviews": [],
+    "state": "OPEN",
+    "title": "research: 多哲学家并行深化——阿伦特史学争论、尼采编辑史、福柯规训及六人比较",
+    "updatedAt": "2026-10-21T09:51:24Z",
+    "url": "https://github.com/Urizums/Philosophy-and-Storytelling/pull/32"
+  },
+  {
+    "assignees": [],
+    "author": {
+      "id": "U_kgDODTwsxA",
+      "is_bot": false,
+      "login": "Urizums",
+      "name": "MintCat"
+    },
+    "baseRefName": "main",
+    "baseRefOid": "5d9909571a447720e73fa4597ef7e7af61b20a71",
+    "body": "## 为什么创建独立草稿\n\n用户提出需要**阶段性总结、保持研究视野开放，并真正发现新的研究对象**。此PR不是沿 PR #23 的博识尊细节继续堆版本，也不是让更多哲学家沦为游戏注释，而是提交了可审阅的阶段报告和3条真正不同的研究路线。\n\n## 实际新增（均已提交）\n\n1. [阶段性总复盘](docs/STAGE_REVIEW_2026-10-21_OPEN_HORIZONS_V1.0.md)：核对 #13已合并；#18/#23/#27/#32仍Draft。明确每条的有效发现、限制、强反方与撤回条件，反思版本/来源/理论/主题膨胀。\n2. [翻译/档案/历史：Heaven's Vault与Pentiment](research/deep-dives/TRANSLATION_ARCHIVES_HEAVENS_VAULT_PENTIMENT_V0.1.md)：**实际读取开发者官方作品说明与新闻**，建立材料→译读→解释→行动→后世记录链，四种竞争模型和两项双路线游戏实验。\n3. [Citizen Sleeper 劳动、身体、照护与人格](research/deep-dives/CITIZEN_SLEEPER_PRECARITY_PERSONHOOD_CARE_V0.1.md)：**实际读取Nintendo/PlayStation官方游戏简介**，构造自由的五层区分、四套竞争伦理及3项可复核实验；不能由虚构意识推出现实AI有意识。\n4. [Oruka / 非洲贤者哲学与印度人格内部争论](research/philosophers/ORUKA_INDIAN_PERSONHOOD_PLURALISM_V0.1.md)：**实读SEP两条综述**，精确定位Oruka记录的Akoko、Chaungo个人论证与印度学派self/person的分歧；拒绝把“非西方”作为统一论证，也不谎称校勘了原著。\n5. [研究发现闸门与候选雷达](research/methods/HORIZON_SCOUT_AND_RESEARCH_GATES_V0.1.md)：研究议题、证据、强反例、停止/冻结条件和每阶段总结模板；新增艺术媒介、殖民档案、科学技术、解脱论等观察哨，**不把候选说成已完成结论**。\n6. [研究索引更新](research/INDEX.md)。\n\n## 可复核学术和作品资料入口\n\n- Inkle [Heaven's Vault Press Kit](https://www.inklestudios.com/press/heavensvault/)；Obsidian [Pentiment](https://pentiment.obsidian.net/)及[制作方新闻](https://www.obsidian.net/news/obsidian/obsidian-entertainment-announces-pentiment)。\n- Nintendo [Citizen Sleeper官方介绍](https://www.nintendo.com/us/store/products/citizen-sleeper-nintendo-switch-2-edition-switch-2/)及[PlayStation](https://www.playstation.com/en-us/games/citizen-sleeper/)。\n- SEP [African Sage Philosophy](https://plato.stanford.edu/entries/african-sage/)、[Personhood in Classical Indian Philosophy](https://plato.stanford.edu/entries/personhood-india/)、[Hermeneutics](https://plato.stanford.edu/entries/hermeneutics/)、[Philosophy of History](https://plato.stanford.edu/entries/history/)、[Feminist Bioethics](https://plato.stanford.edu/entries/feminist-bioethics/)、[Ethics of AI and Robotics](https://plato.stanford.edu/entries/ethics-ai/)。\n\n## 研究诚信 / 不具备的事实证据\n\n- 三款新作品均尚无项目自建的**实机G0**、固定版本分支实测；官网/Press Kit仅能证**开发者所述设计**，不能证明具体剧情/结局和玩家经验。\n- Oruka的1990原书与古典印度哲学原典尚未通读/逐句校勘；SEP学术综述不等于一手思想家原文。\n- HSR #23的G1只是后续版本1043708局部脚本结构，不能替代3.7当期音声/字幕与客户端G0。\n- 未更改其他草稿分支、未合并旧PR；请保持本PR **Draft** 直到来源、文化严谨性及至少一份真正新实测通过审查。\n\n## 下一次的研究检验\n\n优先：(1) Heaven's Vault同铭文A/B翻译迭代，(2) Citizen Sleeper三周期资源/行动对照，(3) Oruka原访谈至少两位思想家和印度两个相反学派原典；依反证条件升级或冻结，**不允许仅靠新版本号报告成果**。\n\n请求审阅重点：非洲/印度思想传统是否被错误统一？作品机制推断是否超过官方作品说明？证据与价值判断是否分离？主题雷达能否阻止下一轮继续“综述膨胀”？\n\n## 总计划 v1.0 与真实首轮研究（2026-10-21增量）\n\n- [四阶段五工区研究总计划](docs/PHILOSOPHY_STAGED_MASTERPLAN_V1.0.md)：S0审计→S1原典/作品/创作深描→S2异质样本检验→S3综合发表；每轮1主要深描、2副线、3观察上限，并列证据闸门、撤回/冻结条件。\n- [第一轮实际批判报告](research/deep-dives/PHILOSOPHY_CRITIQUE_FIRST_PASS_V0.1.md)：回查3.4的第1、134、2,003,432、4,000,001次社区连续剧情；确认游戏安排那刻夏、赛飞儿、遐蝶以及后继白厄问题的作品内部反方。直接核读尼采德文在线《快乐的科学》§276/341和2022学术评注可见片段；以推石意象引入加缪/西西弗竞争解释。\n- [15项跨分支论断闸门](research/methods/CROSS_BRANCH_CLAIM_GATE_V0.1.md)：对“编剧完全没有批评救世者”的旧绝对判断作**事实性撤回**；下一步真正问剧中反方能否改变行为、结局和受害者处境。\n- 已更新 research/INDEX.md。\n\n来源层级：3.4连续剧情是社区G2，不等于G0；尼采原德文网络转录已读，但eKGWB校勘正文访问失败；已定位官方账号2025-01-05发布项目组采访公告，并未取得完整采访/尼采制作声明。#37与#33仍开放，其他Draft分支未合并。",
+    "closedAt": null,
+    "comments": [
+      {
+        "id": "IC_kwDOVROYps8AAAABeEPRiA",
+        "author": {
+          "login": "Urizums"
+        },
+        "authorAssociation": "OWNER",
+        "body": "## 阶段交付核验（2026-10-21）\n\n已完成对本分支 **6个 Markdown 文件** 的仓库相对链接和目标路径检查（包括新增5篇材料+索引更新），本次扫描**0处失效内部相对链接**；这不是游戏实测通过，也不是哲学史料已校勘。\n\n新增两个可验收的后续Issue：\n- [#35 三款新游戏 G0 分支/机制实测](https://github.com/Urizums/Philosophy-and-Storytelling/issues/35)：Heaven's Vault 同铭文双译、Pentiment 同案件双调查、Citizen Sleeper 三周期资源/拒绝成本。\n- [#36 Oruka原访谈与印度人格论争原典](https://github.com/Urizums/Philosophy-and-Storytelling/issues/36)：两位具体贤者、两种互斥学派，查编辑与译文中介。\n\n**核心验收边界**：本PR提出的研究论证和官方作品描述已经落库，但 G0 新游戏、Oruka 1990源书和印度古典原文均未取得，保持Draft。下一次阶段总结须写出真正新证据与至少一项反向修订，否则冻结相应主题而不机械追加版本号。",
+        "createdAt": "2026-10-21T09:29:36Z",
+        "includesCreatedEdit": false,
+        "isMinimized": false,
+        "minimizedReason": "",
+        "reactionGroups": [],
+        "url": "https://github.com/Urizums/Philosophy-and-Storytelling/pull/34#issuecomment-6312677768",
+        "viewerDidAuthor": true
+      },
+      {
+        "id": "IC_kwDOVROYps8AAAABeF5rjQ",
+        "author": {
+          "login": "Urizums"
+        },
+        "authorAssociation": "OWNER",
+        "body": "## 阶段S1检查：实际取证与纠错已更新（2026-10-21）\n\n已在本分支更新 [阶段复盘](https://github.com/Urizums/Philosophy-and-Storytelling/blob/research/stage-synthesis-open-horizons-20261021/docs/STAGE_REVIEW_2026-10-21_OPEN_HORIZONS_V1.0.md) 和 research/INDEX.md；与未合并的 [PR #23 新v1.1](https://github.com/Urizums/Philosophy-and-Storytelling/blob/research/nous-genius-evidence-v0-2/research/deep-dives/HSR_DEMIURGE_CYRENE_AGENCY_SCENE_AUDIT_V1.1.md)互相链接，但**没有跨分支偷合并**。\n\n新证据：3.7《魔女的孤诣课题》与《落英啊，残芳纷飞留归躅》7段G2角色行动和言说，发现“德谬歌完全无主动成长场景”不成立；同时，**有所行动/会爱/会表达≠得到有效拒绝权或充分心理描写**，终局在灾难威胁下仍有值得审查的关系性自主问题。依据 [SEP自主性](https://plato.stanford.edu/entries/autonomy-moral/)与[人格同一性](https://plato.stanford.edu/entries/identity-personal/)的竞争学说展开，不冒充原典游戏实测。\n\n接下来的S1应优先拿3.7原始G0声画/初版文本哈希和反向选择的实际因果；S2仍保留异质游戏及非洲/印度哲学原典的并行资源，避免项目再次缩成单一作品。Draft保持开放。",
+        "createdAt": "2026-10-21T11:06:56Z",
+        "includesCreatedEdit": false,
+        "isMinimized": false,
+        "minimizedReason": "",
+        "reactionGroups": [],
+        "url": "https://github.com/Urizums/Philosophy-and-Storytelling/pull/34#issuecomment-6314421133",
+        "viewerDidAuthor": true
+      },
+      {
+        "id": "IC_kwDOVROYps8AAAABeGPBoQ",
+        "author": {
+          "login": "Urizums"
+        },
+        "authorAssociation": "OWNER",
+        "body": "**阶段S1第三轮已落实**：[阶段总结](https://github.com/Urizums/Philosophy-and-Storytelling/blob/research/stage-synthesis-open-horizons-20261021/docs/STAGE_REVIEW_2026-10-21_OPEN_HORIZONS_V1.0.md)、[论断闸门W13–W18](https://github.com/Urizums/Philosophy-and-Storytelling/blob/research/stage-synthesis-open-horizons-20261021/research/methods/CROSS_BRANCH_CLAIM_GATE_V0.1.md)与INDEX更新。主线新资料位于#23 [v1.2](https://github.com/Urizums/Philosophy-and-Storytelling/blob/research/nous-genius-evidence-v0-2/research/deep-dives/HSR_PHAINON_OPPOSITION_CAUSALITY_OPTIMIZATION_V1.2.md)：反对者有真实行动但不等于能改变总计划；管理员承担实验放任层的独立问题；参数近零不能抹除白厄在另轮的恻隐；跨轮回协助不能抵销先前轮次拒绝。当前**只增加G2场景+学术竞争解释**，并无原版G0，保持Draft。S2两个副线#35/#36仍应并行，不为单一HSR专题无限写论文。",
+        "createdAt": "2026-10-21T11:26:56Z",
+        "includesCreatedEdit": false,
+        "isMinimized": false,
+        "minimizedReason": "",
+        "reactionGroups": [],
+        "url": "https://github.com/Urizums/Philosophy-and-Storytelling/pull/34#issuecomment-6314770849",
+        "viewerDidAuthor": true
+      },
+      {
+        "id": "IC_kwDOVROYps8AAAABeKR2xA",
+        "author": {
+          "login": "Urizums"
+        },
+        "authorAssociation": "OWNER",
+        "body": "**阶段S1第四轮 + D工区独立推进**：主线新增[玩家对话主体性v1.3](https://github.com/Urizums/Philosophy-and-Storytelling/blob/research/nous-genius-evidence-v0-2/research/deep-dives/HSR_PLAYER_AGENCY_ASSENT_ONLY_DIALOGUE_AUDIT_V1.3.md)，并用[统一四类选择标准更新Issue #35](https://github.com/Urizums/Philosophy-and-Storytelling/issues/35)。关键修订：G2显示的同意式选项只能支持“表达型选择”的暂定假说，不能证明所有状态相同或制作组故意欺骗。与此同时，独立工区新增[印度人格原典对读v0.2](https://github.com/Urizums/Philosophy-and-Storytelling/blob/research/stage-synthesis-open-horizons-20261021/research/philosophers/INDIAN_SELF_PERSONHOOD_PRIMARY_COMPARISON_V0.2.md)：梵文BU 3.7.22–23与巴利SN 22.59的在线原文/译文层初读，标出ātman与无我之间真实张力，同时说明并非已证的直接论战、未完成手稿校勘。Issue #36继续Open，Oruka原书仍待取得。Stage review和索引均已更新，保持Draft。",
+        "createdAt": "2026-10-21T14:52:22Z",
+        "includesCreatedEdit": false,
+        "isMinimized": false,
+        "minimizedReason": "",
+        "reactionGroups": [],
+        "url": "https://github.com/Urizums/Philosophy-and-Storytelling/pull/34#issuecomment-6319011524",
+        "viewerDidAuthor": true
+      },
+      {
+        "id": "IC_kwDOVROYps8AAAABeLB3pA",
+        "author": {
+          "login": "Urizums"
+        },
+        "authorAssociation": "OWNER",
+        "body": "**D工区本轮实质进展（2026-10-21）**：新增[《“无我”之内的争论：补特伽罗论与人格连续性》](https://github.com/Urizums/Philosophy-and-Storytelling/blob/research/stage-synthesis-open-horizons-20261021/research/philosophers/PUDGALAVADA_PERSONHOOD_INTERNAL_BUDDHIST_DEBATE_V0.1.md)。这次不止复述SEP/IEP：直接阅读了汉译《三弥底部论》T1649卷上的“人异五阴、负担者、业果、假名我、不可说”等辩难，并对读SN 22.22《重担经》及其汉译平行文本书目信息。新校准：经文把人格称作“负担者”并不独自证明终极人格实体；补特伽罗论是有认真解释目标的历史立场，但也面临“既非同一又非相异”是否足够清楚的反诘。报告已同步到总索引、阶段复盘、主计划和跨分支论断闸门。仍未读完《论事》Puggalakathā与世亲的反驳，Issue #36保持Open；没有冒称完成原典校勘。",
+        "createdAt": "2026-10-21T15:31:12Z",
+        "includesCreatedEdit": false,
+        "isMinimized": false,
+        "minimizedReason": "",
+        "reactionGroups": [],
+        "url": "https://github.com/Urizums/Philosophy-and-Storytelling/pull/34#issuecomment-6319798180",
+        "viewerDidAuthor": true
+      },
+      {
+        "id": "IC_kwDOVROYps8AAAABeN7fgw",
+        "author": {
+          "login": "Urizums"
+        },
+        "authorAssociation": "OWNER",
+        "body": "**第二十四阶段：原典语境优先于角色标签**\n\n阶段总结与总计划已补入《快乐的科学》§341原典语境研究，新增报告：[原典语境、生命审查与白厄的目标型轮回](https://github.com/Urizums/Philosophy-and-Storytelling/blob/research/nous-genius-evidence-v0-2/research/deep-dives/HSR_NIETZSCHE_GS341_EXAMEN_AND_PHAINON_REPETITION_V0.1.md)。\n\n本轮对读德文§341、Kaufmann英译，以及§276、§278、§340–342的连续结构；并列SEP 2025实践性/宇宙论读法与Higgins 2025的Examen解释。Loeb 2026论文仅核到摘要。游戏部分仍依赖G2转录，G0/G1缺口保持公开；下一阶段优先对读《查拉图斯特拉如是说》“幻影与谜”，而不是重复扩写相同论点。",
+        "createdAt": "2026-10-21T17:56:10Z",
+        "includesCreatedEdit": false,
+        "isMinimized": false,
+        "minimizedReason": "",
+        "reactionGroups": [],
+        "url": "https://github.com/Urizums/Philosophy-and-Storytelling/pull/34#issuecomment-6322839427",
+        "viewerDidAuthor": true
+      },
+      {
+        "id": "IC_kwDOVROYps8AAAABeODZPw",
+        "author": {
+          "login": "Urizums"
+        },
+        "authorAssociation": "OWNER",
+        "body": "**第二十五阶段已完成初稿并写入研究分支。**\n\n新增报告：[《论救赎》与《幻影与谜》：意志能否“向后意愿”，白厄能否让损失获得意义？](https://github.com/Urizums/Philosophy-and-Storytelling/blob/research/nous-genius-evidence-v0-2/research/deep-dives/HSR_NIETZSCHE_REDEMPTION_VISION_RIDDLE_AND_PHAINON_V0.1.md)，同步更新尼采轮回专题、研究索引、阶段总结与总计划。\n\n本轮核心增量：把“改变未来结果”与“重新承担过去损失”分开；强调“向后意愿”不等于时间旅行，也不能成为替他人牺牲免责的理由；同时对《论救赎》将残障身体作为精神碎片隐喻的修辞作反向伦理审查。游戏G0/G1证据仍缺，未将G2转录升级为原版事实。下一步转向《康复者》与“七印/肯定之歌”。",
+        "createdAt": "2026-10-21T18:02:47Z",
+        "includesCreatedEdit": false,
+        "isMinimized": false,
+        "minimizedReason": "",
+        "reactionGroups": [],
+        "url": "https://github.com/Urizums/Philosophy-and-Storytelling/pull/34#issuecomment-6322968895",
+        "viewerDidAuthor": true
+      },
+      {
+        "id": "IC_kwDOVROYps8AAAABeOP0Hw",
+        "author": {
+          "login": "Urizums"
+        },
+        "authorAssociation": "OWNER",
+        "body": "**第二十六阶段研究进展已写入仓库。**\n\n新增报告：[《康复者》与《七印》：肯定不是一句“是”，而是一场尚未完成的转化](https://github.com/Urizums/Philosophy-and-Storytelling/blob/research/nous-genius-evidence-v0-2/research/deep-dives/HSR_NIETZSCHE_CONVALESCENT_SEVEN_SEALS_AND_PHAINON_V0.1.md)，并更新尼采专题、索引、阶段总结与总计划。\n\n本轮最关键的原典观察：查拉图斯特拉被轮回思想引发的厌恶击倒，动物们能把轮回讲成连贯宇宙之歌，他却仍然“病着”；《七印》随后把肯定表现为歌唱和创造，但这不是宇宙论证明，也没有自动消除“最小的人也会重返”所暴露的等级/排斥问题。\n\n对白厄的分析现区分结果型成功、心理型转化与生命整体肯定。G0/G1游戏证据仍缺，未将G2转录升级为一手证据。",
+        "createdAt": "2026-10-21T18:12:56Z",
+        "includesCreatedEdit": false,
+        "isMinimized": false,
+        "minimizedReason": "",
+        "reactionGroups": [],
+        "url": "https://github.com/Urizums/Philosophy-and-Storytelling/pull/34#issuecomment-6323172383",
+        "viewerDidAuthor": true
+      },
+      {
+        "id": "IC_kwDOVROYps8AAAABeOjSbA",
+        "author": {
+          "login": "Urizums"
+        },
+        "authorAssociation": "OWNER",
+        "body": "**第二十七阶段研究已写入仓库。**\n\n新增报告：[肯定还是优化？白厄与德谬歌/昔涟的主体性跨场景审计](https://github.com/Urizums/Philosophy-and-Storytelling/blob/research/nous-genius-evidence-v0-2/research/deep-dives/HSR_STAGE27_AFFIRMATION_VS_OPTIMIZATION_AND_AGENCY_CROSSWALK_V0.1.md)及[15节点机读矩阵](https://github.com/Urizums/Philosophy-and-Storytelling/blob/research/nous-genius-evidence-v0-2/research/methods/HSR_AFFIRMATION_AGENCY_CROSSWALK_V0.1.json)，并更新尼采专题、索引、阶段总结与总计划。\n\n本轮收缩了两项过强指控：白厄曾试图减少同伴牺牲并改变系统条件；德谬歌/昔涟曾主动保存记忆、创作/共写故事、自我命名和在终局前询问后果。但长期策略是否改变、价值是否独立形成、是否存在可行拒绝路线，仍待证。所有游戏判断维持G2等级，未将社区转录冒充原版实机证据。",
+        "createdAt": "2026-10-21T18:29:00Z",
+        "includesCreatedEdit": false,
+        "isMinimized": false,
+        "minimizedReason": "",
+        "reactionGroups": [],
+        "url": "https://github.com/Urizums/Philosophy-and-Storytelling/pull/34#issuecomment-6323491436",
+        "viewerDidAuthor": true
+      },
+      {
+        "id": "IC_kwDOVROYps8AAAABeOwYlg",
+        "author": {
+          "login": "Urizums"
+        },
+        "authorAssociation": "OWNER",
+        "body": "### 开放视野研究 VI 已提交（2026-10-22）\n\n新增[Oruka / Hountondji / 概念翻译研究报告](https://github.com/Urizums/Philosophy-and-Storytelling/blob/research/stage-synthesis-open-horizons-20261021/research/philosophers/ORUKA_HOUNTONDJI_TRANSLATION_AND_AUTHORITY_V0.2.md)和[10项论断的证据台账](https://github.com/Urizums/Philosophy-and-Storytelling/blob/research/stage-synthesis-open-horizons-20261021/research/methods/ORUKA_HOUNTONDJI_TRANSLATION_CLAIM_LEDGER_V0.1.json)，并更新研究索引、主题雷达、总计划、阶段复盘与 Oruka 原有专题。\n\n本轮新增的实质问题不是重复宣称“口述传统也有哲学”，而是追踪：哲学身份如何经过发言者选择、访谈、翻译、编辑和学术制度而被建立。材料同时纳入 Hountondji 后期修正、Tartaglia 的宽定义辩护、Irikefe 的去殖民化辩护及 Wai 对概念翻译的批判。\n\n限制仍明确：Oruka 1990 原书尚未访问/阅读全文，SEP 引文仍是二手呈现。没有合并 PR，也没有把 Issue #36 标记完成。",
+        "createdAt": "2026-10-21T18:40:00Z",
+        "includesCreatedEdit": false,
+        "isMinimized": false,
+        "minimizedReason": "",
+        "reactionGroups": [],
+        "url": "https://github.com/Urizums/Philosophy-and-Storytelling/pull/34#issuecomment-6323706006",
+        "viewerDidAuthor": true
+      },
+      {
+        "id": "IC_kwDOVROYps8AAAABeUDvDg",
+        "author": {
+          "login": "Urizums"
+        },
+        "authorAssociation": "OWNER",
+        "body": "### 第二十九阶段更新：转录不是中性容器\n\n新增[研究报告](https://github.com/Urizums/Philosophy-and-Storytelling/blob/research/stage-synthesis-open-horizons-20261021/research/philosophers/ORUKA_HOUNTONDJI_TRANSCRIPTION_HINGE_AND_METHOD_CRITIQUE_V0.1.md)与[证据台账](https://github.com/Urizums/Philosophy-and-Storytelling/blob/research/stage-synthesis-open-horizons-20261021/research/methods/ORUKA_HOUNTONDJI_TRANSCRIPTION_CLAIM_LEDGER_V0.1.json)，并更新了上一报告的精确修订、研究索引、主题雷达、主计划与阶段复盘。\n\n关键修正：Hountondji 1996 第二版仍坚持早期批评的核心，但明确承认口头哲学表达并未被排除；其论证的重点是转录/档案如何支持跨代累积的批判传统。他在序言中还直接提到 Oruka 的哲学贤者研究，说明两者存在方法交集。新报告同时审计 Oruka 方法的分类、提问、翻译、编辑、代表性与公共应用。\n\n限制：Oruka 1990 原书相关访谈页仍未取得可合法访问的完整文本；本轮不宣称已经核验 Akoko/Chaungo 的完整原始对话。PR #34 仍为 Draft，未合并。",
+        "createdAt": "2026-10-21T23:58:58Z",
+        "includesCreatedEdit": false,
+        "isMinimized": false,
+        "minimizedReason": "",
+        "reactionGroups": [],
+        "url": "https://github.com/Urizums/Philosophy-and-Storytelling/pull/34#issuecomment-6329265934",
+        "viewerDidAuthor": true
+      },
+      {
+        "id": "IC_kwDOVROYps8AAAABeURl2w",
+        "author": {
+          "login": "Urizums"
+        },
+        "authorAssociation": "OWNER",
+        "body": "### 开放视野研究 VIII 已提交（2026-10-22）\n\n新增[苏格拉底与非洲贤者的中介文本比较](https://github.com/Urizums/Philosophy-and-Storytelling/blob/research/stage-synthesis-open-horizons-20261021/research/philosophers/SOCRATES_ORUKA_MEDIATION_AND_CANON_TEST_V0.1.md)及[8项论断证据台账](https://github.com/Urizums/Philosophy-and-Storytelling/blob/research/stage-synthesis-open-horizons-20261021/research/methods/SOCRATES_ORUKA_MEDIATION_CLAIM_LEDGER_V0.1.json)，并更新研究索引、主题雷达、总计划、阶段复盘与 Issue #36。\n\n本轮把奥鲁卡对希腊贤者/非洲贤者的比较，与苏格拉底“本人无著作、依靠多种二手文本重建”的问题结合起来，提出可检验的哲学正典标准假说；但没有把它写成已经证明的普遍双标。下一步需对读具体学术文本，区分历史归属、论证质量和系统传统。\n\nPR 仍为 Draft；未合并。",
+        "createdAt": "2026-10-22T00:15:34Z",
+        "includesCreatedEdit": false,
+        "isMinimized": false,
+        "minimizedReason": "",
+        "reactionGroups": [],
+        "url": "https://github.com/Urizums/Philosophy-and-Storytelling/pull/34#issuecomment-6329492955",
+        "viewerDidAuthor": true
+      },
+      {
+        "id": "IC_kwDOVROYps8AAAABeUaXjQ",
+        "author": {
+          "login": "Urizums"
+        },
+        "authorAssociation": "OWNER",
+        "body": "**开放视野研究 IX 已补入 Draft PR #34 的研究记录。**\n\n新增[认识不公正审计报告](https://github.com/Urizums/Philosophy-and-Storytelling/blob/research/stage-synthesis-open-horizons-20261021/research/philosophers/EPISTEMIC_INJUSTICE_AND_SAGE_PHILOSOPHY_AUDIT_V0.1.md)与[10项论断证据台账](https://github.com/Urizums/Philosophy-and-Storytelling/blob/research/stage-synthesis-open-horizons-20261021/research/methods/EPISTEMIC_INJUSTICE_SAGE_AUDIT_LEDGER_V0.1.json)，并更新索引、主题雷达、长期计划和阶段复盘。\n\n研究新增了证言不公正、诠释不公正、沉默机制的区分，并双向审查 Oruka 的署名访谈与贤者分类。重要限制：目前没有足够证据证明普遍双重标准；下一步必须对具体学术评价文本做同表编码，并纳入不利于本假说的反例。Oruka 原书目标访谈仍未取得，未将二手引文升级为原典证据。",
+        "createdAt": "2026-10-22T00:25:53Z",
+        "includesCreatedEdit": false,
+        "isMinimized": false,
+        "minimizedReason": "",
+        "reactionGroups": [],
+        "url": "https://github.com/Urizums/Philosophy-and-Storytelling/pull/34#issuecomment-6329636749",
+        "viewerDidAuthor": true
+      }
+    ],
+    "createdAt": "2026-10-21T09:28:28Z",
+    "files": [
+      {
+        "path": "docs/PHILOSOPHY_STAGED_MASTERPLAN_V1.0.md",
+        "additions": 262,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "docs/STAGE_REVIEW_2026-10-21_OPEN_HORIZONS_V1.0.md",
+        "additions": 370,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "research/INDEX.md",
+        "additions": 91,
+        "deletions": 3,
+        "changeType": "MODIFIED"
+      },
+      {
+        "path": "research/deep-dives/CITIZEN_SLEEPER_PRECARITY_PERSONHOOD_CARE_V0.1.md",
+        "additions": 109,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "research/deep-dives/PHILOSOPHY_CRITIQUE_FIRST_PASS_V0.1.md",
+        "additions": 112,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "research/deep-dives/TRANSLATION_ARCHIVES_HEAVENS_VAULT_PENTIMENT_V0.1.md",
+        "additions": 116,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "research/methods/CROSS_BRANCH_CLAIM_GATE_V0.1.md",
+        "additions": 115,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "research/methods/EPISTEMIC_INJUSTICE_SAGE_AUDIT_LEDGER_V0.1.json",
+        "additions": 104,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "research/methods/HORIZON_SCOUT_AND_RESEARCH_GATES_V0.1.md",
+        "additions": 110,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "research/methods/ORUKA_HOUNTONDJI_TRANSCRIPTION_CLAIM_LEDGER_V0.1.json",
+        "additions": 105,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "research/methods/ORUKA_HOUNTONDJI_TRANSLATION_CLAIM_LEDGER_V0.1.json",
+        "additions": 104,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "research/methods/SOCRATES_ORUKA_MEDIATION_CLAIM_LEDGER_V0.1.json",
+        "additions": 87,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "research/philosophers/EPISTEMIC_INJUSTICE_AND_SAGE_PHILOSOPHY_AUDIT_V0.1.md",
+        "additions": 157,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "research/philosophers/INDIAN_SELF_PERSONHOOD_PRIMARY_COMPARISON_V0.2.md",
+        "additions": 91,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "research/philosophers/ORUKA_HOUNTONDJI_TRANSCRIPTION_HINGE_AND_METHOD_CRITIQUE_V0.1.md",
+        "additions": 166,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "research/philosophers/ORUKA_HOUNTONDJI_TRANSLATION_AND_AUTHORITY_V0.2.md",
+        "additions": 179,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "research/philosophers/ORUKA_INDIAN_PERSONHOOD_PLURALISM_V0.1.md",
+        "additions": 113,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "research/philosophers/PUDGALAVADA_PERSONHOOD_INTERNAL_BUDDHIST_DEBATE_V0.1.md",
+        "additions": 106,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "research/philosophers/SOCRATES_ORUKA_MEDIATION_AND_CANON_TEST_V0.1.md",
+        "additions": 143,
+        "deletions": 0,
+        "changeType": "ADDED"
+      }
+    ],
+    "headRefName": "research/stage-synthesis-open-horizons-20261021",
+    "headRefOid": "1c8e4f1ed5b51b7e85b4b717250cd2807490c3e6",
+    "isDraft": true,
+    "labels": [],
+    "mergedAt": null,
+    "milestone": null,
+    "number": 34,
+    "reviewDecision": "",
+    "reviews": [],
+    "state": "OPEN",
+    "title": "research: 阶段性复盘与开放视野——翻译史学、身体劳动、非洲与印度哲学",
+    "updatedAt": "2026-10-22T00:25:54Z",
+    "url": "https://github.com/Urizums/Philosophy-and-Storytelling/pull/34"
+  }
+]

@@ -1,0 +1,162 @@
+{
+  "nodes": [
+    {
+      "id": "N22-USE",
+      "type": "text",
+      "x": 0,
+      "y": 0,
+      "width": 380,
+      "height": 180,
+      "text": "承认职业用途：可能非保证\nB2C1-P032"
+    },
+    {
+      "id": "N22-LABEL",
+      "type": "text",
+      "x": 430,
+      "y": 0,
+      "width": 380,
+      "height": 180,
+      "text": "拉丁体系与权威名单不独证\nB2C1-P032"
+    },
+    {
+      "id": "N22-ENEMY",
+      "type": "text",
+      "x": 860,
+      "y": 0,
+      "width": 380,
+      "height": 180,
+      "text": "教育造敌人：因果与政治标签\nB2C1-P032"
+    },
+    {
+      "id": "N22-MEMORY",
+      "type": "text",
+      "x": 0,
+      "y": 230,
+      "width": 380,
+      "height": 180,
+      "text": "背诵与智力训练不能等同\nB2C1-P033"
+    },
+    {
+      "id": "N22-NEVER",
+      "type": "text",
+      "x": 430,
+      "y": 230,
+      "width": 380,
+      "height": 180,
+      "text": "全阶段从未练判断：强概括\nB2C1-P033"
+    },
+    {
+      "id": "N22-OBEY",
+      "type": "text",
+      "x": 860,
+      "y": 230,
+      "width": 380,
+      "height": 180,
+      "text": "背诵/服从/教师无误不同变量\nB2C1-P033"
+    },
+    {
+      "id": "N22-CURRIC",
+      "type": "text",
+      "x": 0,
+      "y": 460,
+      "width": 380,
+      "height": 180,
+      "text": "课程无用评价须目标/比较\nB2C1-P034"
+    },
+    {
+      "id": "N22-MOBILITY",
+      "type": "text",
+      "x": 430,
+      "y": 460,
+      "width": 380,
+      "height": 180,
+      "text": "离开出生地位不自动危险\nB2C1-P034"
+    },
+    {
+      "id": "N22-JOBS",
+      "type": "text",
+      "x": 860,
+      "y": 460,
+      "width": 380,
+      "height": 180,
+      "text": "官职导向与岗位能力须分开\nB2C1-P034"
+    },
+    {
+      "id": "N22-CLASS",
+      "type": "text",
+      "x": 0,
+      "y": 690,
+      "width": 380,
+      "height": 180,
+      "text": "阶层群像不是教育因果证据\nB2C1-P034"
+    }
+  ],
+  "edges": [
+    {
+      "id": "N22-E01",
+      "fromNode": "N22-USE",
+      "toNode": "N22-LABEL",
+      "label": "N22-E01 / 承认用途与特定体系批评可共存"
+    },
+    {
+      "id": "N22-E02",
+      "fromNode": "N22-LABEL",
+      "toNode": "N22-ENEMY",
+      "label": "N22-E02 / 权威与自引不代多数因果证据"
+    },
+    {
+      "id": "N22-E03",
+      "fromNode": "N22-ENEMY",
+      "toNode": "N22-MOBILITY",
+      "label": "N22-E03 / 政治不满不等犯罪/道德下降"
+    },
+    {
+      "id": "N22-E04",
+      "fromNode": "N22-USE",
+      "toNode": "N22-MEMORY",
+      "label": "N22-E04 / 职业收益与认知任务分层"
+    },
+    {
+      "id": "N22-E05",
+      "fromNode": "N22-MEMORY",
+      "toNode": "N22-NEVER",
+      "label": "N22-E05 / 局部机制到全体系须举证"
+    },
+    {
+      "id": "N22-E06",
+      "fromNode": "N22-NEVER",
+      "toNode": "N22-OBEY",
+      "label": "N22-E06 / 行为形式不独证信从机制"
+    },
+    {
+      "id": "N22-E07",
+      "fromNode": "N22-OBEY",
+      "toNode": "N22-CURRIC",
+      "label": "N22-E07 / 训练方式与内容价值不同"
+    },
+    {
+      "id": "N22-E08",
+      "fromNode": "N22-CURRIC",
+      "toNode": "N22-MOBILITY",
+      "label": "N22-E08 / 由无用到危险显价值跃迁"
+    },
+    {
+      "id": "N22-E09",
+      "fromNode": "N22-MOBILITY",
+      "toNode": "N22-JOBS",
+      "label": "N22-E09 / 离开出身与只求官职非同一事"
+    },
+    {
+      "id": "N22-E10",
+      "fromNode": "N22-JOBS",
+      "toNode": "N22-CLASS",
+      "label": "N22-E10 / 岗位结构不能归因于泛称群像"
+    },
+    {
+      "id": "N22-E11",
+      "fromNode": "N22-CLASS",
+      "toNode": "N22-ENEMY",
+      "label": "N22-E11 / 分层可检验，不按政治标签定教育失败"
+    }
+  ]
+}

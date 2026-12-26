@@ -1,0 +1,21 @@
+{
+  "02-annotations/sentence-samples/N16-religious-form-units.json": "95873d5e5044b21d60e3b1c81271cfbaf56e9778e8aeaff8e8a9677304a01955",
+  "02-annotations/sentence-samples/N16-religious-form-reading.md": "9350ce28aef8afd9a97be8b31963ba3a1ad6d447f16b48e39ac33411a2e4f7c4",
+  "00-control/N16-PLAN.md": "d73500ef170dc8999a72c2974c62fc3362f5dca55c7ee5e6ddf985746ff1a673",
+  "03-comparisons/N16-ARGUMENT-REVIEW.md": "a26b80b6bff0170d09ae558cadac6355f7bb238cab76b9caa9ff43a08f27718c",
+  "04-visuals/N16-religious-form-reading.pdf": "c6a45de681a832c74e7020f316e3c0d099bc764bb715bc2073448ab1a8af4b2d",
+  "04-visuals/N16-argument-controls.json": "5ac8042187fa7d12d4635fbd393e56ae87f9409ef0e5f4b9ec21a8f4297c37f4",
+  "04-visuals/N16-argument-controls.canvas": "66fada4b1302b0b26ae373516dc2029de3ec50dd7c8454a87d77f6cbb126a535",
+  "04-visuals/N16-argument-controls.dot": "5087c082f15a6cd82f109663eb0f228d9e8970a877acdf805377dcd1dd6fc418",
+  "04-visuals/N16-argument-controls.svg": "558a791222f9ba1ce96145ba095a6f370806bd206f568a592cb2d2700dc367c4",
+  "04-visuals/argument-network-complete.json": "de9a23364cf726b39a35d4a54c4aae572adeaf605fff7cda29dcadec9311b789",
+  "04-visuals/claim-workbench.canvas": "20810bfd6e43be25418779300067df40681ec811dca99310e91a4ff4225ed7a4",
+  "02-annotations/sentence-samples/ALL-SAMPLES.json": "90727401cc6b1e1a35848153fc14e4512966705a8bce7fccc4eca4da8de45d1c",
+  "02-annotations/sentence-samples/ALL-SAMPLES.md": "2a93815aabf763c5909b57ba930dd43e3bc31e4299fec1a38070f4b6b45afa6d",
+  "READING-ROUTE.md": "eb32f6e326877b7f5ba650b4a09814617a25e7d6e9332553b0f74fb86d5c1807",
+  "00-control/TODO.md": "b22c26f307fc22681829caedc7ab2bc2ad31a80eb1941a8a5a3c919e55f78fe9",
+  "00-control/HANDOFF.md": "113269ae2e22c219cee43ef69d75603c422097e3fcbb9f860e2e082df891fb7d",
+  "tools/validate_n16.py": "e4a6515fb1fa26cf6a2249934e0370380bf186e70d7aeb84e300c346a2c23034",
+  "tools/validate.py": "b5722d4c5ca2574e5f12bea37ae679c91179b78ad92c98b70a3cbdf73a74d789",
+  "tools/render_religious_form_reader.py": "671e33988aa0aac61b67a545dc6967307a8fd8250ce264fde1f7c4662d4d8fbb"
+}

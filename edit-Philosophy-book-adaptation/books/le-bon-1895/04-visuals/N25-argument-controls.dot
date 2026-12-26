@@ -1,0 +1,23 @@
+digraph G {graph [rankdir=TB,bgcolor="white"];node [shape=box,style="rounded,filled",fillcolor="#eaf4f4",fontname="Noto Sans CJK SC"];edge [fontname="Noto Sans CJK SC",fontsize=10];
+"N25-SPECIAL" [label="共有/专属须独立比较条件\nB1C1-P012"];
+"N25-SELECT" [label="研究次序不等重要性已证\nB1C1-P012"];
+"N25-STATE" [label="转化条件不宜以结果循环定义\nB1C1-P013"];
+"N25-SOUL" [label="某种心灵的描述与因果用法分开\nB1C1-P013"];
+"N25-ACTION" [label="产生观念与转成行动不同\nB1C1-P013"];
+"N25-CELLS" [label="细胞示例不独证心理机制\nB1C1-P013"];
+"N25-CHEMISTRY" [label="化学组合不独证实际心理关系\nB1C1-P014"];
+"N25-AVERAGE" [label="非相加解释不等所有汇总无用\nB1C1-P014"];
+"N25-SPENCER" [label="对手归属未独核不先判错误\nB1C1-P014"];
+"N25-CAUSE" [label="观察差异与发现原因不同\nB1C1-P015"];
+"N25-SPECIAL" -> "N25-SELECT" [label="N25-E01"];
+"N25-SELECT" -> "N25-STATE" [label="N25-E02"];
+"N25-STATE" -> "N25-SOUL" [label="N25-E03"];
+"N25-SOUL" -> "N25-ACTION" [label="N25-E04"];
+"N25-ACTION" -> "N25-CELLS" [label="N25-E05"];
+"N25-CELLS" -> "N25-CHEMISTRY" [label="N25-E06"];
+"N25-CHEMISTRY" -> "N25-AVERAGE" [label="N25-E07"];
+"N25-SPENCER" -> "N25-AVERAGE" [label="N25-E08"];
+"N25-AVERAGE" -> "N25-CAUSE" [label="N25-E09"];
+"N25-CAUSE" -> "N25-SOUL" [label="N25-E10"];
+"N25-CAUSE" -> "N25-SPECIAL" [label="N25-E11"];
+}

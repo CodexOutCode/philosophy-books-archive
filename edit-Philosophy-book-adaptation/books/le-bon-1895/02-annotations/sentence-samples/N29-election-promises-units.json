@@ -1,0 +1,498 @@
+{
+  "schema_version": "1.0",
+  "title_zh": "选举承诺、无证指控与监督全称",
+  "source": {
+    "id": "S01",
+    "url": "https://www.gutenberg.org/files/24007/24007-h/24007-h.htm",
+    "kind": "公版法文电子转录；仅历史文本批评，非现实竞选策略"
+  },
+  "coverage": {
+    "new_complete_sentences": 21,
+    "previous_complete_sentences": 346,
+    "total_selected_complete_sentences": 367,
+    "full_book_coverage": false
+  },
+  "dossiers": [
+    {
+      "id": "N29-ELECTION-PROMISES",
+      "parent_annotation_id": "LB-28",
+      "related_annotation_ids": [
+        "LB-14",
+        "LB-19",
+        "LB-22",
+        "LB-23"
+      ],
+      "paragraph_anchors": [
+        "B3C4-P003",
+        "B3C4-P004",
+        "B3C4-P005",
+        "B3C4-P006",
+        "B3C4-P007",
+        "B3C4-P008"
+      ],
+      "paragraph_sha256_by_anchor": {
+        "B3C4-P003": "a3e61f0314a1e621d99140cda48c74ed615b8fa0856ef3522d7b204cd905ac0e",
+        "B3C4-P004": "529d4019919875da791187ede87858fee9aec50a0a22f0e251e8d5aba78fefcc",
+        "B3C4-P005": "c16411b729c87732f38063097fb55d9520382abbb086fad15311a0c1f8c39b1b",
+        "B3C4-P006": "5bbe4c37ee6b1deec640d435a97e07955c7e3a76f67b5d81e0c20c1cbce27fb7",
+        "B3C4-P007": "bf33c0a1064904be5ccff37a177fd06611f5b1b44356ab50eecf8cf53ae3f538",
+        "B3C4-P008": "473551962728ae2baf05d0bd9d054e31047432ef9f05faf00ebdc35f46d8d1c0"
+      },
+      "sentence_count": 21,
+      "sentences": [
+        {
+          "translation_zh": "选举群体是被召集来选出某些职务担任者的集合，属于异质群体。但它们只针对一项明确任务行动：从不同候选人中作选择，所以只能在其中观察到先前描述的部分特征。",
+          "referents_zh": "collectivités为制度性集合，c’est-à-dire给本章定义；elles指选举群体，非每个选民个体。",
+          "quantifiers_connectives_zh": "certaines fonctions限定职务；ne...que两次分别限制任务和可观察特征，不可改成所有群体属性齐备。",
+          "inference_and_hidden_bridge_zh": "共享一项选择任务不独证具有同一心理状态；作者自限只显部分特征，但从任务单一到可观察范围仍需说明。",
+          "descriptive_to_normative_zh": "将人列异质群体不自动贬低其政治权利，也不从心理描述直接推出应否保留投票。",
+          "context_and_counterevidence_zh": "N04读到作者后文保留普选，本段局部描述不能被替换为他主张取消制度。",
+          "modern_testability_zh": "区分登记选民、会议参与者、实际投票者和心理群体；任务共同不等过程同质。",
+          "sentence_id": "B3C4-P003-S01-7e8896d1509c",
+          "paragraph_anchor": "B3C4-P003",
+          "ordinal_in_paragraph": 1,
+          "exact_text_fr": "Les foules électorales, c'est-à-dire les collectivités appelées à élire les titulaires de certaines fonctions, constituent des foules hétérogènes; mais, comme elles n'agissent que sur un point bien déterminé: choisir entre divers candidats, on ne peut observer chez elles que quelques-uns des caractères précédemment décrits.",
+          "sha256": "7e8896d1509c7b78ebb7da133d212ee9a1b3d943054166dc56a23cfbcb12b0e9",
+          "span_codepoints": {
+            "start_inclusive": 0,
+            "end_exclusive": 325
+          },
+          "source_id": "S01"
+        },
+        {
+          "translation_zh": "他们主要表现出的群体特征，是推理能力低、缺乏批判精神、易激动、轻信和简单化。",
+          "referents_zh": "elles仍指选举群体；特征清单不是对每个成员逐项测得的结果。",
+          "quantifiers_connectives_zh": "surtout为主要，不是唯一；faible aptitude较弱，而absence更接近全无，强度不能混写。",
+          "inference_and_hidden_bridge_zh": "选择一组负面属性列举并非证明其发生频率或原因，且能力、倾向和结果是不同指标。",
+          "descriptive_to_normative_zh": "此为作者心理评价，不把它当现实选民天生低能或权利低等的事实。",
+          "context_and_counterevidence_zh": "前句只许部分特征，不能据此清单把第一卷所有属性一次带入；P004随后提出由成功手法倒推心理。",
+          "modern_testability_zh": "需要独立测推理/批判及情境，不能以不符合作者偏好的投票结果直接判轻信。",
+          "sentence_id": "B3C4-P003-S02-3b4e505a0079",
+          "paragraph_anchor": "B3C4-P003",
+          "ordinal_in_paragraph": 2,
+          "exact_text_fr": "Les caractères des foules qu'elles manifestent surtout, sont la faible aptitude au raisonnement, l'absence d'esprit critique, l'irritabilité, la crédulité et le simplisme.",
+          "sha256": "3b4e505a00790337e09fc6d6b4b7520790998915d710c5b071661532881608ea",
+          "span_codepoints": {
+            "start_inclusive": 326,
+            "end_exclusive": 497
+          },
+          "source_id": "S01"
+        },
+        {
+          "translation_zh": "在他们的决定中，还能发现领袖的影响，以及我们列举过的因素所起的作用：断言、重复、威望和传染。",
+          "referents_zh": "leurs décisions为选举群体决定，nous avons énumérés指前文机制清单。",
+          "quantifiers_connectives_zh": "aussi为此外，未在本句说全部原因只剩四项；influence/ rôle没有具体效应量。",
+          "inference_and_hidden_bridge_zh": "某因素出现与它导致决定不同；不同因素重叠时需说明其独立或交互作用。",
+          "descriptive_to_normative_zh": "承认影响存在不等认可欺骗、污蔑或取消成员责任；机制解释不是规范许可。",
+          "context_and_counterevidence_zh": "N08/N09已有断言重复/威望条件，本轮交叉应用而非重新宣称机制已获现代验证。",
+          "modern_testability_zh": "比较信息、制度选择及候选人条件，允许机制不生效的情况，不只挑符合例子。",
+          "sentence_id": "B3C4-P003-S03-a90589116baf",
+          "paragraph_anchor": "B3C4-P003",
+          "ordinal_in_paragraph": 3,
+          "exact_text_fr": "On découvre aussi dans leurs décisions l'influence des meneurs et le rôle des facteurs que nous avons énumérés: l'affirmation, la répétition, le prestige et la contagion.",
+          "sha256": "a90589116baffb3b63ea18b4b6b5a347ce541900635db1f833a85d01b8ef1188",
+          "span_codepoints": {
+            "start_inclusive": 498,
+            "end_exclusive": 668
+          },
+          "source_id": "S01"
+        },
+        {
+          "translation_zh": "作者说：让我们研究如何使他们受到诱惑。",
+          "referents_zh": "les指选举群体；séduit带吸引/诱惑语感，不等本项目赞成或执行。",
+          "quantifiers_connectives_zh": "Recherchons为作者向读者的研究邀请，后文转工具性语气，不宜全洗成被动描述。",
+          "inference_and_hidden_bridge_zh": "研究有效方式可以为心理解释提供材料，但不能据主题句直接认定所有手段有效。",
+          "descriptive_to_normative_zh": "这里开启带目的的考察；应辨作者分析口吻与后来具体建议，不臆测作者实际实施过。",
+          "context_and_counterevidence_zh": "P007/P008有明确应当/不必求证等表述，必须让读者看见而非只称中性规律。",
+          "modern_testability_zh": "本研究对象是论证与责任边界，不把原文整理成现实竞选操作教程。",
+          "sentence_id": "B3C4-P004-S01-163a3c44c492",
+          "paragraph_anchor": "B3C4-P004",
+          "ordinal_in_paragraph": 1,
+          "exact_text_fr": "[p. 162]Recherchons comment on les séduit.",
+          "sha256": "163a3c44c492aca395ececeebe591b31531c97c73ec15f6e554a64738b05380e",
+          "span_codepoints": {
+            "start_inclusive": 0,
+            "end_exclusive": 42
+          },
+          "source_id": "S01"
+        },
+        {
+          "translation_zh": "从那些最成功的手法中，他们的心理将会被清楚地推导出来。",
+          "referents_zh": "leur psychologie指选举群体心理；procédés是被认为最有效的方法。",
+          "quantifiers_connectives_zh": "réussissent le mieux取成功端，clairement表明确证信心，未说明失败端或比较基线。",
+          "inference_and_hidden_bridge_zh": "从成功结果倒推心理易有选择偏差与多重解释；制度、信息与候选优势也可能影响成功，不能自动排除。",
+          "descriptive_to_normative_zh": "成功不等正当；作者能解释效果也不因此获得使用有害手段的道德许可。",
+          "context_and_counterevidence_zh": "后文屡以必胜/无望断言回证心理，若成功标准与类型判定互相定义，会削弱检验。",
+          "modern_testability_zh": "须独立定义成功、心理指标及失败案例，不能只研究赢家后把共同特征当充分原因。",
+          "sentence_id": "B3C4-P004-S02-6e0513d7c339",
+          "paragraph_anchor": "B3C4-P004",
+          "ordinal_in_paragraph": 2,
+          "exact_text_fr": "Des procédés qui réussissent le mieux, leur psychologie se déduira clairement.",
+          "sha256": "6e0513d7c339dcc6893e7b89b793509489b777b88f2d510de214b4d2f82ef3da",
+          "span_codepoints": {
+            "start_inclusive": 43,
+            "end_exclusive": 121
+          },
+          "source_id": "S01"
+        },
+        {
+          "translation_zh": "候选人首先应具备的条件是威望。",
+          "referents_zh": "prestige接前章特殊概念，未必等专业能力或良好声誉；première为排序。",
+          "quantifiers_connectives_zh": "condition与première强调优先，但单句没有说拥有即足够取胜。",
+          "inference_and_hidden_bridge_zh": "解释首要条件需具体比较；随后P007明确不足，因此必要/优先与充分不应混作自相矛盾。",
+          "descriptive_to_normative_zh": "有威望可能影响选择，不证明有威望者应拥有职位或更正当。",
+          "context_and_counterevidence_zh": "N09已析威望定义及成败条件，本轮仅核其在选举链的限定作用。",
+          "modern_testability_zh": "先规定威望指标与选举条件，不能将当选本身反过来定义有威望。",
+          "sentence_id": "B3C4-P005-S01-63adc74fd20f",
+          "paragraph_anchor": "B3C4-P005",
+          "ordinal_in_paragraph": 1,
+          "exact_text_fr": "La première des conditions à posséder pour le candidat est le prestige.",
+          "sha256": "63adc74fd20f5181bbdff2a56cf64a63f77a6b255bf660a4a24f27cdee7c13c7",
+          "span_codepoints": {
+            "start_inclusive": 0,
+            "end_exclusive": 71
+          },
+          "source_id": "S01"
+        },
+        {
+          "translation_zh": "个人威望只能由财富的威望来替代。",
+          "referents_zh": "celui为财富带来的威望，不是说财富之外所有因素都没有影响。",
+          "quantifiers_connectives_zh": "ne...que把替代来源排他化；不能淡化为财富也是一项可能来源。",
+          "inference_and_hidden_bridge_zh": "候选人拥有不同资源可能产生类似效果，但只许一种替代来源需排除其他基础，原句未展示。",
+          "descriptive_to_normative_zh": "财富可替代不等财富赋予道德资格，也不能由此推现实选民皆唯利。",
+          "context_and_counterevidence_zh": "后文承认附带原因及不同选择动机；它们与威望条件的关系需要解释，不能自动归为同一种威望。",
+          "modern_testability_zh": "需独立识别不同来源及替代效果，避免所有有效特质事后被改名威望。",
+          "sentence_id": "B3C4-P005-S02-3c7e565a1298",
+          "paragraph_anchor": "B3C4-P005",
+          "ordinal_in_paragraph": 2,
+          "exact_text_fr": "Le prestige personnel ne peut être remplacé que par celui de la fortune.",
+          "sha256": "3c7e565a1298cc61256ff954a4a9780acc2f46db8fe4580de3d204e06c39eaad",
+          "span_codepoints": {
+            "start_inclusive": 72,
+            "end_exclusive": 144
+          },
+          "source_id": "S01"
+        },
+        {
+          "translation_zh": "才能，甚至天才，都算不上很重要的成功因素。",
+          "referents_zh": "succès在选举语境，éléments为影响因素；并非对才能的一般人生价值判决。",
+          "quantifiers_connectives_zh": "même加强对天才的排除，pas...bien sérieux不是严格零效应，不能译毫无作用。",
+          "inference_and_hidden_bridge_zh": "在特定选举中作用不大不等所有情境如此，尚需区别能力被知晓、被认可和能否进入选择。",
+          "descriptive_to_normative_zh": "选举效果与能力价值不同；不能因为不易当选就判知识没有公共意义。",
+          "context_and_counterevidence_zh": "P007威望不足说明作者也承认多因素，不应用本句倒读为他只承认一个原因。",
+          "modern_testability_zh": "比较能力信息是否可见及任务需要，区分无效与未被识别，不无据推现代普遍结论。",
+          "sentence_id": "B3C4-P005-S03-4e68fc8406a3",
+          "paragraph_anchor": "B3C4-P005",
+          "ordinal_in_paragraph": 3,
+          "exact_text_fr": "Le talent, le génie même ne sont pas des éléments bien sérieux de succès.",
+          "sha256": "4e68fc8406a349116c0385a455719ca828124fcca534ffca96b3500deccf79ff",
+          "span_codepoints": {
+            "start_inclusive": 145,
+            "end_exclusive": 218
+          },
+          "source_id": "S01"
+        },
+        {
+          "translation_zh": "候选人必须具有威望，也就是能够不经争论便使人接受他，这一点至关重要。",
+          "referents_zh": "c’est-à-dire把威望与无讨论确立自身连接，涉及作者的操作性定义。",
+          "quantifiers_connectives_zh": "nécessité、capitale强化必要/关键，sans discussion不能淡成讨论较少。",
+          "inference_and_hidden_bridge_zh": "若威望以无讨论服从来定义，再以威望解释服从，会有定义与因果分不开风险；须独立指标。",
+          "descriptive_to_normative_zh": "不经讨论的成功不能说明排除讨论正当；这句描述/强调的条件不同于民主审议应然。",
+          "context_and_counterevidence_zh": "N09原定义抑制批判与此相接，但不能因定义一致就认定实际因果已证。",
+          "modern_testability_zh": "分开事前名望、讨论是否发生、选择结果，避免事后以无争论获胜归威望。",
+          "sentence_id": "B3C4-P006-S01-b1adb731cbe1",
+          "paragraph_anchor": "B3C4-P006",
+          "ordinal_in_paragraph": 1,
+          "exact_text_fr": "Cette nécessité pour le candidat de posséder du prestige, c'est-à-dire de pouvoir s'imposer sans discussion, est capitale.",
+          "sha256": "b1adb731cbe1007e8a1c47c587cf49471bb5808368071539aeab5868466b5deb",
+          "span_codepoints": {
+            "start_inclusive": 0,
+            "end_exclusive": 122
+          },
+          "source_id": "S01"
+        },
+        {
+          "translation_zh": "如果多数由工人和农民组成的选民很少选出自己群体中的人作为代表，那是因为出自他们行列的人对他们没有任何威望。",
+          "referents_zh": "un des leurs为同一社会行列成员，原句把统计现象与原因联结，非本项目已核观察。",
+          "quantifiers_connectives_zh": "si rarement为很少而非从不，aucun prestige却作强零值归因。",
+          "inference_and_hidden_bridge_zh": "即使少选同类属实，也可能有候选供给、制度资格或资源差异；不能仅凭结果判毫无威望。",
+          "descriptive_to_normative_zh": "职业和阶层不直接决定智力、尊严或配得代表资格，作者的分类需历史化标注。",
+          "context_and_counterevidence_zh": "下一句承认偶有选同类，需解释这与必要威望如何相容，不能仅用例外都属附带原因免责。",
+          "modern_testability_zh": "实际样本和候选集合需另核，本轮不把十九世纪概括套当代选民。",
+          "sentence_id": "B3C4-P006-S02-9314116c84b2",
+          "paragraph_anchor": "B3C4-P006",
+          "ordinal_in_paragraph": 2,
+          "exact_text_fr": "Si les électeurs, dont la majorité est composée d'ouvriers et de paysans, choisissent si rarement un des leurs pour les représenter, c'est que les personnalités sorties de leurs rangs n'ont pour eux aucun prestige.",
+          "sha256": "9314116c84b20372008e70aaf615c3ceff848e7c8a66a0d06516f3f9ecafc224",
+          "span_codepoints": {
+            "start_inclusive": 123,
+            "end_exclusive": 337
+          },
+          "source_id": "S01"
+        },
+        {
+          "translation_zh": "当他们偶然选出自己的同等者时，往往是出于附带原因，例如为了抗衡某位显赫人物、某个他们日常依赖的强势雇主，并因此产生片刻成为其主人的幻觉。",
+          "referents_zh": "ils为选民，dont/duquel关系连接雇主与依赖；illusion是作者对主观控制感的判断。",
+          "quantifiers_connectives_zh": "par hasard、le plus souvent弱化例外常规性；par exemple仅举一类动机，非全部解释。",
+          "inference_and_hidden_bridge_zh": "抗衡雇主可以有真实策略目的，不必只是幻觉；将不合主要机制的选择都算附带会降低主命题可检验性。",
+          "descriptive_to_normative_zh": "作者把某种自主选择贬为幻觉，但是否真无影响须证，不能凭身份断其理性不存在。",
+          "context_and_counterevidence_zh": "本句说明作者留有不同选择动机，同时又维持威望核心；应检关系而非直接喊全部矛盾。",
+          "modern_testability_zh": "区分实际权力变化、表达抗议和心理满足，须独立材料而非由投票方向猜动机。",
+          "sentence_id": "B3C4-P006-S03-4d353c8af751",
+          "paragraph_anchor": "B3C4-P006",
+          "ordinal_in_paragraph": 3,
+          "exact_text_fr": "Quand, par hasard, ils nomment un de leurs égaux, c'est le plus souvent pour des raisons accessoires, par exemple pour contrecarrer un homme éminent, un patron puissant dans la dépendance duquel se trouve chaque jour l'électeur, et dont il a ainsi l'illusion de devenir pour un instant le maître.",
+          "sha256": "4d353c8af75104b6c38a7befdf4a8a0ac9b9aa9dd64485135d99c9075043907c",
+          "span_codepoints": {
+            "start_inclusive": 338,
+            "end_exclusive": 634
+          },
+          "source_id": "S01"
+        },
+        {
+          "translation_zh": "不过，拥有威望还不足以保证候选人成功。",
+          "referents_zh": "Mais转折接前面首要/必要威望，assurer为保证而非略提高概率。",
+          "quantifiers_connectives_zh": "ne suffit pas明确不充分，不能读作作者刚撤销威望可能必要。",
+          "inference_and_hidden_bridge_zh": "必要而不充分在逻辑上相容；批评应针对哪些追加条件及其证据，而非用此句造简单自相矛盾。",
+          "descriptive_to_normative_zh": "承认多条件不等认可后文具体建议的伦理性质。",
+          "context_and_counterevidence_zh": "接下来以迎合、夸张承诺及攻击作为追加路径，本文核其推论与规范跃迁而非替它优化。",
+          "modern_testability_zh": "分别测试必要性和充分性，不把例外成功条件无上限追加使理论永不败。",
+          "sentence_id": "B3C4-P007-S01-da69236446ea",
+          "paragraph_anchor": "B3C4-P007",
+          "ordinal_in_paragraph": 1,
+          "exact_text_fr": "Mais la possession du prestige ne suffit pas pour assurer au candidat le succès.",
+          "sha256": "da69236446eaf0cb8872bd1f9050f340ca79f6c8a88d434a328647de0dbdb082",
+          "span_codepoints": {
+            "start_inclusive": 0,
+            "end_exclusive": 80
+          },
+          "source_id": "S01"
+        },
+        {
+          "translation_zh": "选民要求自己的欲望和虚荣得到迎合；作者继而要求以极端奉承包围他，并毫不犹豫作出最离奇的许诺。",
+          "referents_zh": "前半L’électeur泛指选民，后半il faut是不定人称工具性要求；自译显式标作者语气以免看作本项目倡议。",
+          "quantifiers_connectives_zh": "tient à为偏好归属；les plus两次极化，不只是适度说服或一般政策承诺。",
+          "inference_and_hidden_bridge_zh": "从假定选民欲望到这些手段必需或有效有桥；效果即便存在，也不能自动成为应当使用的理由。",
+          "descriptive_to_normative_zh": "此处实际给工具性建议，不能伪称全是中性描述；可批评奉承/虚假许诺倾向，不据此推作者本人实施过。",
+          "context_and_counterevidence_zh": "P004以研究成功手法定框架，并不抹去本句应当语气；P008将转向后续责任回避。",
+          "modern_testability_zh": "可审支持材料及失败条件，但本研究不提供执行、优化或受众定向方案。",
+          "sentence_id": "B3C4-P007-S02-b2be3b0bd53d",
+          "paragraph_anchor": "B3C4-P007",
+          "ordinal_in_paragraph": 2,
+          "exact_text_fr": "L'électeur tient à ce qu'on flatte ses convoitises et ses vanités; il faut l'accabler des plus extravagantes flagorneries, ne pas hésiter à lui faire les plus fantastiques promesses.",
+          "sha256": "b2be3b0bd53d08ce21eb9155e76b8afc6a9e067cc9b25aadcb73126aa88b6a01",
+          "span_codepoints": {
+            "start_inclusive": 81,
+            "end_exclusive": 263
+          },
+          "source_id": "S01"
+        },
+        {
+          "translation_zh": "如果选民是工人，作者声称，对其雇主的辱骂与贬斥怎么多也不过分。",
+          "referents_zh": "S’il指选民身份条件，patrons为其雇主；不是一项关于所有现实工人偏好的已核事实。",
+          "quantifiers_connectives_zh": "on ne saurait trop是怎么也不嫌多的强工具性语气，不是只说偶有批评。",
+          "inference_and_hidden_bridge_zh": "从职业身份推固定偏好并无限提高攻击强度，缺少个体/情境和逆反可能的桥。",
+          "descriptive_to_normative_zh": "这是可指出的阶层刻板化与攻击性建议；并不等任何劳动关系批评都是辱骂或不正当。",
+          "context_and_counterevidence_zh": "本句是P007工具性建议的一部分，不能抽成中立社会描述，更不可转写成现实操作。",
+          "modern_testability_zh": "审查身份条件是否足以支撑结论，保留拒绝攻击、重视事实等反例，不输出定向话术。",
+          "sentence_id": "B3C4-P007-S03-4fd21dfd64bb",
+          "paragraph_anchor": "B3C4-P007",
+          "ordinal_in_paragraph": 3,
+          "exact_text_fr": "S'il est ouvrier, on ne saurait trop injurier et flétrir ses patrons.",
+          "sha256": "4fd21dfd64bb6e05b8f6e6fb1053e5d343cf73a7c5f23cdab61190dcdb113eaa",
+          "span_codepoints": {
+            "start_inclusive": 264,
+            "end_exclusive": 333
+          },
+          "source_id": "S01"
+        },
+        {
+          "translation_zh": "至于对立候选人，作者要求借断言、重复和传染把他压倒，宣称他是最坏的恶棍，而且人人都知道他犯过多项罪行。",
+          "referents_zh": "il faut tâcher是应当设法而非保证已成功；qu’il...为要散播的指控内容，不是此书已证某人有罪。",
+          "quantifiers_connectives_zh": "le dernier des gredins极端贬斥，personne n’ignore虚构或声称普遍知晓，需与事实证据分开。",
+          "inference_and_hidden_bridge_zh": "反复出现和被广泛相信不能使犯罪指控变真，也不能独证该办法必胜。",
+          "descriptive_to_normative_zh": "这是一项清晰的工具性攻击建议，紧接不必举证句，可据文本批评证据责任被悬置；不向现实人物复用。",
+          "context_and_counterevidence_zh": "N08断言重复理论是所引机制，但理论描述不为无证指控授予规范正当性。",
+          "modern_testability_zh": "只审论证和可证伪性，不生成现实选举负面话术，不将公众熟悉度当犯罪事实。",
+          "sentence_id": "B3C4-P007-S04-ae1084d3bc32",
+          "paragraph_anchor": "B3C4-P007",
+          "ordinal_in_paragraph": 4,
+          "exact_text_fr": "Quant au candidat adverse, il faut tâcher de l'écraser en établissant par affirmation, répétition et contagion qu'il est le dernier des gredins, et que personne n'ignore qu'il a commis plusieurs crimes.",
+          "sha256": "ae1084d3bc320d478ddbe2ca99f4ea50b4fa015a227c237dba7663518256d018",
+          "span_codepoints": {
+            "start_inclusive": 334,
+            "end_exclusive": 536
+          },
+          "source_id": "S01"
+        },
+        {
+          "translation_zh": "当然，作者说，连任何像证据的东西也无须寻找。",
+          "referents_zh": "省略结构Inutile...de chercher延续攻击建议，不是作者提供了证据后认为不必重复。",
+          "quantifiers_connectives_zh": "aucun semblant极端排除，bien entendu用当然强化无需证明的语气。",
+          "inference_and_hidden_bridge_zh": "若只是预测受众可能不要求证据，仍不等指控可靠；放弃求证更不能独证说服成功。",
+          "descriptive_to_normative_zh": "此句直接暴露工具有效与真实性义务的分离，批评有原文根据；不能进一步无证断言作者个人犯罪或恶意史实。",
+          "context_and_counterevidence_zh": "与前句罪行指控连读才见责任问题，孤引可能误以为他在别处讽刺；本段框架须整体保留。",
+          "modern_testability_zh": "读者应区分传播效果、事实核验和正当性三个问题；不将此作使用无证指控的指导。",
+          "sentence_id": "B3C4-P007-S05-1aaa1be06c99",
+          "paragraph_anchor": "B3C4-P007",
+          "ordinal_in_paragraph": 5,
+          "exact_text_fr": "Inutile, bien entendu, de chercher aucun semblant de preuve.",
+          "sha256": "1aaa1be06c990288b8cd6118f2f38830e8df8368a6e7b63f165888b7a819ad56",
+          "span_codepoints": {
+            "start_inclusive": 537,
+            "end_exclusive": 597
+          },
+          "source_id": "S01"
+        },
+        {
+          "translation_zh": "如果对手不熟悉群体心理，他便会试图用论据为自己辩解，而不是只用别的断言回应断言；从那时起，他就没有任何取胜机会。",
+          "referents_zh": "il为对手，不是所有使用论证的人；条件是作者所设不熟悉群体心理。",
+          "quantifiers_connectives_zh": "essaiera为试图，aucune chance为机会零值，比论据效果较弱强得多。",
+          "inference_and_hidden_bridge_zh": "用败者的不懂心理解释失败，再以选择论证判不懂，可能循环；有反证或情境变化的机会不能预先清零。",
+          "descriptive_to_normative_zh": "此句把不举证的竞争方式设为实用优选，但不能从胜率判断推出诚实辩解不应做。",
+          "context_and_counterevidence_zh": "P003只显部分属性的自限与这里零机会强结论需要对照；N14推理能力局部批评不可直接证此选举全称。",
+          "modern_testability_zh": "须看相似条件下有无成功的证据回应和失败的反断言，本轮不整理取胜策略。",
+          "sentence_id": "B3C4-P007-S06-9324789e889d",
+          "paragraph_anchor": "B3C4-P007",
+          "ordinal_in_paragraph": 6,
+          "exact_text_fr": "Si l'adversaire connaît mal la psychologie des foules, il essaiera de se justifier par des arguments, au lieu de se borner à répondre aux [p. 163] affirmations par d'autres affirmations; et il n'aura dès lors aucune chance de triompher.",
+          "sha256": "9324789e889df83fa734ca85a6d9c96e97eca7d0559e39b37485bd0c29ce5ef1",
+          "span_codepoints": {
+            "start_inclusive": 598,
+            "end_exclusive": 834
+          },
+          "source_id": "S01"
+        },
+        {
+          "translation_zh": "作者主张：候选人的书面纲领不应过于确定，因为对手以后可能据此反驳他；但其口头纲领则怎么夸大也不嫌过分。",
+          "referents_zh": "le lui opposer是后来拿纲领与候选人对质，不是文字物理阻碍；书面/口头对照是核心。",
+          "quantifiers_connectives_zh": "ne doit pas与ne saurait être trop呈不对称工具性要求；pourraient只是可能被追责。",
+          "inference_and_hidden_bridge_zh": "记录可能被拿来检验不独证口头承诺无法核对；媒介差别也不自动免除承诺责任。",
+          "descriptive_to_normative_zh": "给出的避免明确书面承诺理由是防对手追究，不能粉饰为单纯合理政策弹性；同时不推作者实际违诺史。",
+          "context_and_counterevidence_zh": "P007离奇许诺在此获得媒介/后果理由，后面将以选民从不监督为支撑，须连读。",
+          "modern_testability_zh": "需区分表达清晰、可存档与实际问责，允许口头记录和组织监督；不替候选人设计规避方法。",
+          "sentence_id": "B3C4-P008-S01-8c138df7417c",
+          "paragraph_anchor": "B3C4-P008",
+          "ordinal_in_paragraph": 1,
+          "exact_text_fr": "Le programme écrit du candidat ne doit pas être trop catégorique, parce que ses adversaires pourraient le lui opposer plus tard, mais son programme verbal ne saurait être trop excessif.",
+          "sha256": "8c138df7417ccd9ad687095b7df6e39e9e91948ce214db6d7b62bd7a17dae013",
+          "span_codepoints": {
+            "start_inclusive": 0,
+            "end_exclusive": 185
+          },
+          "source_id": "S01"
+        },
+        {
+          "translation_zh": "作者说：最重大的改革都可以毫无顾虑地许诺。",
+          "referents_zh": "réformes为所许改革，句中未给可行性、资源或兑现条件。",
+          "quantifiers_connectives_zh": "les plus considérables与sans crainte强扩张可许范围，不是只说有些大胆承诺可行。",
+          "inference_and_hidden_bridge_zh": "无顾虑源于假定效果/无后责，而非改革可实施的证据；承诺可说出与有能力实现不同。",
+          "descriptive_to_normative_zh": "能吸引支持不等应作明知无从兑现的承诺；本句应和前后证据责任整体评读。",
+          "context_and_counterevidence_zh": "下一句区分当下效果与未来责任，解释作者为何如此建议，但解释不等正当化。",
+          "modern_testability_zh": "可评价承诺、执行与监督之间的事实关系，不生成夸大承诺的现实清单。",
+          "sentence_id": "B3C4-P008-S02-c0afd5d49a7a",
+          "paragraph_anchor": "B3C4-P008",
+          "ordinal_in_paragraph": 2,
+          "exact_text_fr": "Les réformes les plus considérables peuvent être promises sans crainte.",
+          "sha256": "c0afd5d49a7afb45e5ccc03840b551ad9497bc5882c7c9cf908f5fb69362b208",
+          "span_codepoints": {
+            "start_inclusive": 186,
+            "end_exclusive": 257
+          },
+          "source_id": "S01"
+        },
+        {
+          "translation_zh": "在当下，这些夸大说法很有效；至于未来，它们则不产生任何约束。",
+          "referents_zh": "ces exagérations回指夸张许诺；elles n’engagent en rien含不带来承诺束缚之意，不只心理遗忘。",
+          "quantifiers_connectives_zh": "sur le moment与pour l’avenir分时间，beaucoup d’effet与en rien强度不对称。",
+          "inference_and_hidden_bridge_zh": "即时反应不证明未来完全无责任或后果；作者需说明是选民追究、政治制约还是其他约束，不能以一项缺失代表全部。",
+          "descriptive_to_normative_zh": "即使暂未受追责也不解除真实性与履约义务；效果、可逃后果与应当做不同。",
+          "context_and_counterevidence_zh": "下句仅谈选民是否关心兑现，论据范围比未来毫无约束更窄；不能自动包括媒体、对手或制度。",
+          "modern_testability_zh": "分别观察即时支持、后续记忆、可追索记录及约束，不把看不见的问责当永久不存在。",
+          "sentence_id": "B3C4-P008-S03-3e6665b7226e",
+          "paragraph_anchor": "B3C4-P008",
+          "ordinal_in_paragraph": 3,
+          "exact_text_fr": "Sur le moment, ces exagérations produisent beaucoup d'effet, et pour l'avenir elles n'engagent en rien.",
+          "sha256": "3e6665b7226e8952495c8badd1f84276397adf051beae98c8c2347a0cea9a84d",
+          "span_codepoints": {
+            "start_inclusive": 258,
+            "end_exclusive": 361
+          },
+          "source_id": "S01"
+        },
+        {
+          "translation_zh": "事实上，作者称这是恒常观察：选民从未关心过，当选者究竟在多大程度上遵循了那份曾被欢呼认可、并据称作为选举依据的政见宣言。",
+          "referents_zh": "profession de foi此处是政见宣言，不应直接译宗教信仰；l’élu与l’électeur区分当选者和选民。",
+          "quantifiers_connectives_zh": "observation constante、jamais作极强经验全称；jusqu’à quel point是兑现程度而非简单有无。",
+          "inference_and_hidden_bridge_zh": "未关心、不能核实、无法制裁是不同状态；只看到当选或未撤换不能推出从未监督。",
+          "descriptive_to_normative_zh": "这里批评的是有待证明的绝对无监督及其为脱责承诺服务，不是说每位选民事实上都认真监督。",
+          "context_and_counterevidence_zh": "N04作者仍保留普选是另一层制度取舍，不会自动证实此处心理全称，也不必因支持制度就使二者形式矛盾。",
+          "modern_testability_zh": "预先给观察范围和监督指标，允许追问兑现、公开记录、选举惩罚等反例修订；不把监督失败一律改叫从未关心。",
+          "sentence_id": "B3C4-P008-S04-deffce1b6b0f",
+          "paragraph_anchor": "B3C4-P008",
+          "ordinal_in_paragraph": 4,
+          "exact_text_fr": "Il est d'observation constante, en effet, que l'électeur ne s'est jamais préoccupé de savoir jusqu'à quel point l'élu a suivi la profession de foi acclamée, et sur laquelle l'élection est supposée avoir eu lieu.",
+          "sha256": "deffce1b6b0fc24492283b0c17bab662a7cac6d5c83b2e65a81371f6f71bd24f",
+          "span_codepoints": {
+            "start_inclusive": 362,
+            "end_exclusive": 573
+          },
+          "source_id": "S01"
+        }
+      ]
+    }
+  ],
+  "complete_context_paragraphs": [
+    {
+      "id": "B3C4-P003",
+      "text": "Les foules électorales, c'est-à-dire les collectivités appelées à élire les titulaires de certaines fonctions, constituent des foules hétérogènes; mais, comme elles n'agissent que sur un point bien déterminé: choisir entre divers candidats, on ne peut observer chez elles que quelques-uns des caractères précédemment décrits. Les caractères des foules qu'elles manifestent surtout, sont la faible aptitude au raisonnement, l'absence d'esprit critique, l'irritabilité, la crédulité et le simplisme. On découvre aussi dans leurs décisions l'influence des meneurs et le rôle des facteurs que nous avons énumérés: l'affirmation, la répétition, le prestige et la contagion.",
+      "sha256": "a3e61f0314a1e621d99140cda48c74ed615b8fa0856ef3522d7b204cd905ac0e"
+    },
+    {
+      "id": "B3C4-P004",
+      "text": "[p. 162]Recherchons comment on les séduit. Des procédés qui réussissent le mieux, leur psychologie se déduira clairement.",
+      "sha256": "529d4019919875da791187ede87858fee9aec50a0a22f0e251e8d5aba78fefcc"
+    },
+    {
+      "id": "B3C4-P005",
+      "text": "La première des conditions à posséder pour le candidat est le prestige. Le prestige personnel ne peut être remplacé que par celui de la fortune. Le talent, le génie même ne sont pas des éléments bien sérieux de succès.",
+      "sha256": "c16411b729c87732f38063097fb55d9520382abbb086fad15311a0c1f8c39b1b"
+    },
+    {
+      "id": "B3C4-P006",
+      "text": "Cette nécessité pour le candidat de posséder du prestige, c'est-à-dire de pouvoir s'imposer sans discussion, est capitale. Si les électeurs, dont la majorité est composée d'ouvriers et de paysans, choisissent si rarement un des leurs pour les représenter, c'est que les personnalités sorties de leurs rangs n'ont pour eux aucun prestige. Quand, par hasard, ils nomment un de leurs égaux, c'est le plus souvent pour des raisons accessoires, par exemple pour contrecarrer un homme éminent, un patron puissant dans la dépendance duquel se trouve chaque jour l'électeur, et dont il a ainsi l'illusion de devenir pour un instant le maître.",
+      "sha256": "5bbe4c37ee6b1deec640d435a97e07955c7e3a76f67b5d81e0c20c1cbce27fb7"
+    },
+    {
+      "id": "B3C4-P007",
+      "text": "Mais la possession du prestige ne suffit pas pour assurer au candidat le succès. L'électeur tient à ce qu'on flatte ses convoitises et ses vanités; il faut l'accabler des plus extravagantes flagorneries, ne pas hésiter à lui faire les plus fantastiques promesses. S'il est ouvrier, on ne saurait trop injurier et flétrir ses patrons. Quant au candidat adverse, il faut tâcher de l'écraser en établissant par affirmation, répétition et contagion qu'il est le dernier des gredins, et que personne n'ignore qu'il a commis plusieurs crimes. Inutile, bien entendu, de chercher aucun semblant de preuve. Si l'adversaire connaît mal la psychologie des foules, il essaiera de se justifier par des arguments, au lieu de se borner à répondre aux [p. 163] affirmations par d'autres affirmations; et il n'aura dès lors aucune chance de triompher.",
+      "sha256": "bf33c0a1064904be5ccff37a177fd06611f5b1b44356ab50eecf8cf53ae3f538"
+    },
+    {
+      "id": "B3C4-P008",
+      "text": "Le programme écrit du candidat ne doit pas être trop catégorique, parce que ses adversaires pourraient le lui opposer plus tard, mais son programme verbal ne saurait être trop excessif. Les réformes les plus considérables peuvent être promises sans crainte. Sur le moment, ces exagérations produisent beaucoup d'effet, et pour l'avenir elles n'engagent en rien. Il est d'observation constante, en effet, que l'électeur ne s'est jamais préoccupé de savoir jusqu'à quel point l'élu a suivi la profession de foi acclamée, et sur laquelle l'élection est supposée avoir eu lieu.",
+      "sha256": "473551962728ae2baf05d0bd9d054e31047432ef9f05faf00ebdc35f46d8d1c0"
+    },
+    {
+      "id": "B3C4-P009",
+      "text": "Nous reconnaissons ici tous les facteurs de persuasion que nous avons décrits. Nous allons les retrouver encore dans l'action des mots et des formules dont nous avons déjà montré le magique empire. L'orateur qui sait les manier conduit à volonté les foules où il veut. Des expressions telles que l'infâme capital, les vils exploiteurs, l'admirable ouvrier, la socialisation des richesses, etc., produisent toujours le même effet, bien qu'un peu usés déjà. Mais le candidat qui trouve une formule neuve, bien dépourvue de sens précis, et par conséquent pouvant répondre aux aspirations les plus diverses, obtient un succès infaillible. La sanglante révolution espagnole de 1873 a été faite avec un de ces mots magiques, au sens complexe, que chacun peut interpréter à sa façon. Un écrivain contemporain en a raconté la genèse en termes qui méritent d'être rapportés.",
+      "sha256": "00f55c8367851e22c00e16558c8c8afa7f46d4539f93117f1ca6e3b5e2eb6b29"
+    },
+    {
+      "id": "B3C4-P024",
+      "text": "Aussi ne tirerai-je de ce qui précède aucune conclusion contre le suffrage universel. Si j'avais à décider de son sort, je le conserverais tel qu'il est, pour des motifs pratiques qui découlent précisément de notre étude de la psychologie des foules, et que pour cette raison je vais exposer.",
+      "sha256": "280a3a03bf81488c7f6ca12a0fbf43134fcbe68cdedc29a34f79ab2db21683e4"
+    },
+    {
+      "id": "B3C4-P025",
+      "text": "Sans doute, les inconvénients du suffrage universel sont trop visibles pour être méconnus. On ne saurait contester que les civilisations ont été l'œuvre d'une petite minorité d'esprits supérieurs constituant la pointe d'une [p. 168] pyramide, dont les étages, s'élargissant à mesure que décroît la valeur mentale, représentent les couches profondes d'une nation. Ce n'est pas assurément du suffrage d'éléments inférieurs, n'ayant pour eux que le nombre, que la grandeur d'une civilisation peut dépendre. Sans doute encore les suffrages des foules sont souvent bien dangereux. Ils nous ont déjà coûté plusieurs invasions; et, avec le triomphe du socialisme, qu'ils préparent, il est probable que les fantaisies de la souveraineté populaire nous coûteront beaucoup plus cher encore.",
+      "sha256": "13e346fe83579f535195c650f76b46b09ab40c3a2359016d745e503700eefe84"
+    },
+    {
+      "id": "B3C4-P026",
+      "text": "Mais ces objections théoriquement excellentes perdent pratiquement toute force, si l'on veut se souvenir de la puissance invincible des idées transformées en dogmes. Le dogme de la souveraineté des foules est, au point de vue philosophique, aussi peu défendable que les dogmes religieux du moyen âge, mais il en a aujourd'hui l'absolue puissance. Il est donc aussi inattaquable que le furent jadis nos idées religieuses. Supposez un libre-penseur moderne, transporté par un pouvoir magique en plein moyen âge. Croyez-vous qu'après avoir constaté la puissance souveraine des idées religieuses qui régnaient alors il eût tenté de les combattre? Tombé dans les mains d'un juge voulant le faire brûler sous l'imputation d'avoir conclu un pacte avec le diable, ou d'avoir été au sabbat, eût-il songé à contester l'existence du diable et du sabbat? On ne discute pas plus avec les croyances des foules qu'avec les cyclones. Le dogme du suffrage universel possède aujourd'hui le pouvoir qu'eurent jadis les dogmes chrétiens. Orateurs et écrivains en parlent avec un respect et des adulations que n'a pas connus Louis XIV. Il faut donc se conduire [p. 169] à son égard comme à l'égard de tous les dogmes religieux. Le temps seul agit sur eux.",
+      "sha256": "65382fa00bca66616b470fced49660e72ef4bb63da882b0b0aa0580c499623b3"
+    }
+  ],
+  "limits_zh": "P003–008连续六段21句，P009及N04既读P024–026完整辅助不计新增。LB28旧段级批评/N04制度保留与N08/N09机制不重算。作者工具性建议、经验断言与规范正当分层，自译显式标作者以免误作本项目倡议；不提供现实选举操纵、攻击或规避问责策略。历史选民概括未作现代实证。"
+}

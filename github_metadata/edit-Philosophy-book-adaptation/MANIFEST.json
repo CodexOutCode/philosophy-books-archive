@@ -1,0 +1,20 @@
+{
+  "repository": "Urizums/edit-Philosophy-book-adaptation",
+  "visibility": "private",
+  "default_branch": "main",
+  "archived_at_utc": "2026-12-24T14:13:58.238925+00:00",
+  "total_commits_all_refs": 3427,
+  "commits_on_default_branch": 81,
+  "branch_count": 68,
+  "tag_count": 0,
+  "issue_count": 11,
+  "pull_request_count": 64,
+  "issue_comment_count": 144,
+  "pr_review_comment_count": 0,
+  "bundle_file": "edit-Philosophy-book-adaptation.bundle",
+  "bundle_sha256": "0781dd00b1d6ed924163c9c96789cdc2bf4e453e81a131e29c3a03e0a0fca5f1",
+  "metadata_refreshed_at_utc": "2026-12-24T14:15:33.748754+00:00",
+  "issue_comment_count_graphql": 29,
+  "pr_comment_count_graphql": 115,
+  "pr_review_count_graphql": 0
+}

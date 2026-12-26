@@ -1,0 +1,135 @@
+{
+  "nodes": [
+    {
+      "id": "N32-METHOD",
+      "type": "text",
+      "x": 0,
+      "y": 0,
+      "width": 380,
+      "height": 200,
+      "text": "自述科学方法不等已经执行\nPREF-P004"
+    },
+    {
+      "id": "N32-NEUTRAL",
+      "type": "text",
+      "x": 430,
+      "y": 0,
+      "width": 380,
+      "height": 200,
+      "text": "不依学派不保证无偏见\nPREF-P004"
+    },
+    {
+      "id": "N32-OBSERVE",
+      "type": "text",
+      "x": 860,
+      "y": 0,
+      "width": 380,
+      "height": 200,
+      "text": "可见事实与隐藏原因须分层\nPREF-P012"
+    },
+    {
+      "id": "N32-PRACTICAL",
+      "type": "text",
+      "x": 0,
+      "y": 250,
+      "width": 380,
+      "height": 200,
+      "text": "心理描述与制度风险是两层\nPREF-P005"
+    },
+    {
+      "id": "N32-DEFINITION",
+      "type": "text",
+      "x": 430,
+      "y": 250,
+      "width": 380,
+      "height": 200,
+      "text": "日常集合不等心理群体\nB1C1-P003,B1C1-P004"
+    },
+    {
+      "id": "N32-CIRCULAR",
+      "type": "text",
+      "x": 860,
+      "y": 250,
+      "width": 380,
+      "height": 200,
+      "text": "定义特征不能重复当发现\nB1C1-P004"
+    },
+    {
+      "id": "N32-COLOCATE",
+      "type": "text",
+      "x": 0,
+      "y": 500,
+      "width": 380,
+      "height": 200,
+      "text": "共处不是单独充分或总必要\nB1C1-P005,B1C1-P006"
+    },
+    {
+      "id": "N32-TIME",
+      "type": "text",
+      "x": 430,
+      "y": 500,
+      "width": 380,
+      "height": 200,
+      "text": "初始特征与完整组织态有别\nB1C1-P006,B1C1-P011"
+    },
+    {
+      "id": "N32-BOUNDARY",
+      "type": "text",
+      "x": 860,
+      "y": 500,
+      "width": 380,
+      "height": 200,
+      "text": "整个民族也须独立识别成员差异\nB1C1-P006,B3C5-P067"
+    }
+  ],
+  "edges": [
+    {
+      "id": "N32-E01",
+      "fromNode": "N32-METHOD",
+      "toNode": "N32-NEUTRAL",
+      "label": "N32-E01 / 程序证据不由身份替代"
+    },
+    {
+      "id": "N32-E02",
+      "fromNode": "N32-METHOD",
+      "toNode": "N32-OBSERVE",
+      "label": "N32-E02 / 按自述标准核推论"
+    },
+    {
+      "id": "N32-E03",
+      "fromNode": "N32-OBSERVE",
+      "toNode": "N32-PRACTICAL",
+      "label": "N32-E03 / 推论限度不独证不行动"
+    },
+    {
+      "id": "N32-E04",
+      "fromNode": "N32-DEFINITION",
+      "toNode": "N32-CIRCULAR",
+      "label": "N32-E04 / 名称不再充当独立证据"
+    },
+    {
+      "id": "N32-E05",
+      "fromNode": "N32-CIRCULAR",
+      "toNode": "N32-COLOCATE",
+      "label": "N32-E05 / 排除一个条件不证明另一机制"
+    },
+    {
+      "id": "N32-E06",
+      "fromNode": "N32-COLOCATE",
+      "toNode": "N32-TIME",
+      "label": "N32-E06 / 先行情绪限定立即行为预测"
+    },
+    {
+      "id": "N32-E07",
+      "fromNode": "N32-TIME",
+      "toNode": "N32-BOUNDARY",
+      "label": "N32-E07 / 群体态不等永恒共同体本性"
+    },
+    {
+      "id": "N32-E08",
+      "fromNode": "N32-BOUNDARY",
+      "toNode": "N32-DEFINITION",
+      "label": "N32-E08 / 对象外延须可独立判断"
+    }
+  ]
+}

@@ -1,0 +1,688 @@
+[
+  {
+    "assignees": [],
+    "author": {
+      "id": "U_kgDODTwsxA",
+      "is_bot": false,
+      "login": "Urizums",
+      "name": "MintCat"
+    },
+    "body": "# 接手任务：V1研究型中文精读本的独立审读、修订与可发布检查\n\n> **关联交付**：[A Draft PR #45](https://github.com/Urizums/edit-Philosophy-book-adaptation/pull/45)；主入口 `books/le-bon-1895/06-reader/README.md`、一文件全卷 `READER-V1.md`、`V1-EDITORIAL-AUDIT.md`、分章 `PILOT*.md`。本Issue用于**对已齐稿的V1作实际独立审校**，不是重做N01–N32，也不是新开无限史料挖掘。\n\n## 已有可复用成果\n\n- 1895原书结构PREF+INTRO+3卷13章，总共15个原书阅读单位；A已经交付16篇原创中文批评性精读（B1C2分上下两篇）、一文件全卷合辑、术语/证据等级表。\n- A分支已回读19份文档，309条Markdown内部相对链接目标路径均存在，合辑16篇源稿全文和blob SHA指纹均一致。**这些是作者侧静态验证，不是独立文学审校或历史真实性认证**。\n- B Draft [#46](https://github.com/Urizums/edit-Philosophy-book-adaptation/pull/46)、C Draft [#47](https://github.com/Urizums/edit-Philosophy-book-adaptation/pull/47)分别已有独立史学材料，**还没合并main，不应假装其相对链接在main存在**。\n\n## 直接执行步骤（无需逐步批准）\n\n- [ ] **从A分支完整通读 `READER-V1.md`**，每章至少标**一处具体、可定位的文字或论证改进**；对明显重复、模板化句式、衔接弱及概念切换分别列证据位置，不凭印象写“文风需提高”。\n- [ ] **各章至少核一条高风险原典命题**：回 [Gutenberg 1895法语转录](https://www.gutenberg.org/files/24007/24007-h/24007-h.htm)、对应N句册查原文量词、主语、时态与邻文；尤其重点审 **PREF方法自证、INTRO精英主义、B2C1种族因果、B2C3声望与重复、B3C2法律/心理“犯罪”、B3C3陪审引文、B3C4普选保留、B3C5议会仅部分时刻为群体/财政行政推论**。\n- [ ] 统一术语：`foule`心理群体 vs 政治群众、`race`/历史种族是19世纪问题术语、`caste`依上下文属职业/身份组织、`prestige`威望、主观责任感 vs 法律归责；避免把19世纪人群等级理论当作现代已证事实。\n- [ ] 对史例、统计、人物动机划分**原书叙述／后出转引／指定原印影像亲核／现代证据待验**；没有新材料就标限制，不无限检索；**绝不可宣称做过未做的影页检查或同行审稿**。\n- [ ] **实际修订分章源稿**，附`06-reader/V1-REVISION-LOG.md`逐章记录“原位置→问题→修改内容→原文/证据→未解决”；不可只交计划/审查话术。然后**重新生成`READER-V1.md`**，做全16章合辑源文一致性和相对链接静态检查。\n- [ ] 编辑后复核目录/章序，保留B1C2两篇分法、不增加原著章节；避免全文引入现代受版权保护译本；无法保证的原字或史实清楚注明。\n- [ ] 在A原PR或独立审稿PR里写出**真实审读结论、已改与未改项及是否建议A从Draft转Ready/合并**。**不能擅自合并其他Agent的B/C Draft或改主线N01–N32历史**。\n\n## 验收标准\n\n至少一轮全书独立通读，16篇各有可核查的反馈或实改；关键高风险命题每章至少1例，能定位法文原句/旧句册或明说缺失；修订日志逐篇有记录；源码与一文件全卷合辑一致、相对链接无新坏链；确认不误把“批评性中文精读”称为全文翻译或出版级原典校勘。\n\n**不允许创建、启用、触发、运行或重跑任何GitHub Actions/CI**（额度已经耗尽）。使用本地静态脚本、GitHub文件回读和人工审阅；不得写“CI passed”。如遇访问权限/原页不可见，记录已尝试来源与限制，继续推进有材料的稿件，不得凭缺图页无限停工。\n\n**停止条件**：提交实际修订文件+有界验收记录，并清楚列出出版排版/独立影印校勘等仍未解决项。项目本轮目标是得到**可信可读的V1**，不是扩成19世纪群体思想史百科全书。\n",
+    "closedAt": "2026-11-02T01:51:34Z",
+    "comments": [
+      {
+        "id": "IC_kwDOVVemXM8AAAABh2zu3w",
+        "author": {
+          "login": "Urizums"
+        },
+        "authorAssociation": "OWNER",
+        "body": "## Issue #50 独立审读交付记录（2026-11-02）\n\n**已执行并存GitHub**：先通读A #45 `READER-V1.md`，在读作者日志与工单前保存并提交[独立首轮意见](https://github.com/Urizums/edit-Philosophy-book-adaptation/blob/review/lebon-v1-independent-20261102/books/le-bon-1895/06-reader/V1-INDEPENDENT-FIRST-READ-20261102.md)；随后逐一核16篇高风险法文论断，复用N句册与B/C研究但不重做N01–N32。在独立分支 `review/lebon-v1-independent-20261102` 实改6篇正文，新增[每篇审读核查与修订日志](https://github.com/Urizums/edit-Philosophy-book-adaptation/blob/review/lebon-v1-independent-20261102/books/le-bon-1895/06-reader/V1-INDEPENDENT-ACCEPTANCE-20261102.md)；已[重新生成全卷合辑](https://github.com/Urizums/edit-Philosophy-book-adaptation/blob/review/lebon-v1-independent-20261102/books/le-bon-1895/06-reader/READER-V1.md)，63,706字符；16个章节块与源稿100%等价、16条源Git blob记录同步；23份Markdown独立静态检查358条相对内部链接，0缺失。原法文比对源为1895 Gutenberg转录；仅既有E/B专题见具体首印影像，不能虚报全卷原印逐页目检。\n\n**Issue验收意见**：16篇已交付不同审读者逐章反馈，其中6篇针对实证来源/章节衔接作实质文本修改，剩余10篇未发现须强行重写的确认性错误，保留合理限制。B #46与C #47有界证据级审查已记录，未替它们做无界史料搜索。\n\n**后续真正阻碍**：独立修订尚未并入作者PR #45/main；外部Webhook/CI管理配置不可核实，即使本仓树无workflows，也无法保证Merge不会触发外部CI，因此按指令不Ready、不合并。出版排版/版权、全1895原印逐字核对、旧史料断链不由本Issue自动关闭。**本阶段独立审读与静态交付可作为已完成证据，整合/出版另依权限和安全门禁处理**。未创建/启用/触发/运行GitHub Actions/CI。",
+        "createdAt": "2026-11-02T01:39:10Z",
+        "includesCreatedEdit": false,
+        "isMinimized": false,
+        "minimizedReason": "",
+        "reactionGroups": [],
+        "url": "https://github.com/Urizums/edit-Philosophy-book-adaptation/issues/50#issuecomment-6567030495",
+        "viewerDidAuthor": true
+      },
+      {
+        "id": "IC_kwDOVVemXM8AAAABh28YpQ",
+        "author": {
+          "login": "Urizums"
+        },
+        "authorAssociation": "OWNER",
+        "body": "## 《乌合之众》V1独立审读已实际整合入本PR分支（2026-11-02）\n\n**新head：[`64dea50a2db0`](https://github.com/Urizums/edit-Philosophy-book-adaptation/commit/64dea50a2db01056dc7b4207a55ac3308d5f550a)**。以GitHub比较确认旧head `68f10f9844e49e6c1e3dac217602168b27f6d3ec` → 独立审读 `f59d7f81e118a524e2cfe56310e12691b94b74a6` 为ahead 11、behind 0、只有10份 `06-reader/` 文件变更，随后以**非强制快进（expected SHA租约）**加入作者分支，并在单次更新提交中订正README、独立验收状态与作者修订日志。**本PR不再缺少独立审读改稿。**\n\n本轮从**PR #45最新head实际回读**验证：\n- 一文件全卷[READER-V1.md](https://github.com/Urizums/edit-Philosophy-book-adaptation/blob/64dea50a2db01056dc7b4207a55ac3308d5f550a/books/le-bon-1895/06-reader/READER-V1.md) **63,706字符**；\n- 16/16正文块与当前16源稿严格一致（仅Markdown标题降一级），16/16原稿blob SHA指纹完全吻合；\n- 23份读本Markdown **361条相对内部链接，0个缺失目标**；\n- #45相对main **23文件全为新增**，均在`books/le-bon-1895/06-reader/`；没有更改N01–N32与任何已冻结PDF；\n- 直接独立比对[Le Bon法文电子原文](https://www.gutenberg.org/files/24007/24007-h/24007-h.htm)的B1C1分散群体和B3C5议会“某些时刻”及“群体作品总劣”两处，均支持有界正文修订。法文转录核验不等于逐页1895原印目检。\n\n[独立先读意见](https://github.com/Urizums/edit-Philosophy-book-adaptation/blob/64dea50a2db01056dc7b4207a55ac3308d5f550a/books/le-bon-1895/06-reader/V1-INDEPENDENT-FIRST-READ-20261102.md)、[完整十六篇验收](https://github.com/Urizums/edit-Philosophy-book-adaptation/blob/64dea50a2db01056dc7b4207a55ac3308d5f550a/books/le-bon-1895/06-reader/V1-INDEPENDENT-ACCEPTANCE-20261102.md)、修订日志均在**本PR当前head**，不是另一个“未整合”分支。B #46/C #47仍独立Draft，读本所用研究边界不声称其已入main。\n\n**有界结论**：#45已具备独立审读所需的真实改稿和静态回归，内容适合作为研究型中文精读V1候选版本；并非法文全书翻译、原印逐页校勘或出版级终审。#45仍为**Draft、未合并**；虽然main/A/审读分支都没有`.github/workflows`，仍不能审定外部Webhook/CI管理设置，遵守用户禁令，**本轮未Ready、未Merge、未创建/启用/触发/运行任何Actions/CI**。",
+        "createdAt": "2026-11-02T01:51:18Z",
+        "includesCreatedEdit": false,
+        "isMinimized": false,
+        "minimizedReason": "",
+        "reactionGroups": [],
+        "url": "https://github.com/Urizums/edit-Philosophy-book-adaptation/issues/50#issuecomment-6567172261",
+        "viewerDidAuthor": true
+      }
+    ],
+    "createdAt": "2026-11-02T00:15:53Z",
+    "labels": [],
+    "milestone": null,
+    "number": 50,
+    "state": "CLOSED",
+    "stateReason": "COMPLETED",
+    "title": "[Le Bon V1][独立审读] 16篇精读全卷统稿、原文复核和合辑回归验收",
+    "updatedAt": "2026-11-02T01:51:34Z",
+    "url": "https://github.com/Urizums/edit-Philosophy-book-adaptation/issues/50"
+  },
+  {
+    "assignees": [],
+    "author": {
+      "id": "U_kgDODTwsxA",
+      "is_bot": false,
+      "login": "Urizums",
+      "name": "MintCat"
+    },
+    "body": "# 1787 B 原版《纯粹理性批判》目标原印页图核验（与现代转录严格隔离）\n\n## 任务目的\n\nPR #40的康德《纯粹理性批判》项目目前只有学院版德文转录校读和1787版标题页图；**1787原版目标正文原印页视觉核验为0**。请独立取得可以实际看见、核读的**1787年二版**印页照片/扫描，不得以馆藏目录、1790三版、1904学院版、现代重新排印/转录或OCR代替。\n\n## 优先顺序与最小范围\n\n- Bxxxix–xli（B版前言作者针对B275的*同版*修订说明）\n- B74（经验性感觉与对象的实际在场）\n- B156（内感官时间测度与外部变化）\n- B275–279（观念论驳斥，三个注与梦境再现）\n- B291–294（范畴客观实在性、内感官无持存直观、确认先前驳斥）\n\n## 已知来源及访问限制（不得冒充已完成）\n\n- [BBAW官方1787 B二版馆藏](https://kant.bbaw.de/de/abt-i/die-drei-kritiken)：FU Berlin藏本 `G 18 <2>`，正版 Riga Hartknoch 1787、XLIV+884。 [Digicat扫描入口](https://digilib.bbaw.de/digilib/jquery/digicat.html?fn=silo10/KANT/CrvB_1787/) 目前无JS环境只返回提示。可以在有实际图形浏览器的环境进一步访问。\n- [MaNDA 1787馆藏](https://mandadb.hu/tetel/95001/Critik_der_reinen_Vernunft)：Miskolc Evangelical church `N/II-62`，目标 PDF `https://mandadb.hu/dokumentum/164721/Critik_der_reinen_Vernunft.PDF`，此前返回 `application/octet-stream` 而非可直接核读页面。\n- [Google Books原1787候选](https://books.google.com/books?id=qZEPAAAAQAAJ)、对应 Internet Archive `bub_gb_qZEPAAAAQAAJ`：当前机器无法取得原印目标页。\n- [1790三版e-rara](https://www.e-rara.ch/zut/content/titleinfo/7834525)可作**异版旁证，不得代替1787原版**；Wikimedia的1781/1791/1794扫描亦不得代替。\n\n## 验收条件\n\n1. 每一成功页面须保留：图像实际可读的URL或经授权保存的原图路径、机构/馆藏号、**1787二版版次证据**、原印页号及对应B页码、图像目视的准确读文、与AA转录的差异。\n2. 对B275同版前言修改建议，不得标作1781→1787间的异文，也不能说已经替换正文；原印正文和前言建议应分别列出。\n3. 字词难认则标 `UNCLEAR`，失败则标 `BLOCKED`。不能用OCR、现代学院版或谷歌缩略图**冒充本人目视原印正文**。\n4. 交付单独证据表/研究日志、可复查来源以及具体未解问题；在独立分支创建Draft PR（或交原研究主代理审核路径）；不能直接合并PR #40。\n5. **禁止创建、启用、触发或运行GitHub Actions/CI。** 仅人工目视/本地结构检查。\n\n现有状态：[PR #40](https://github.com/Urizums/edit-Philosophy-book-adaptation/pull/40)，[证据/馆藏受阻附录](https://github.com/Urizums/edit-Philosophy-book-adaptation/blob/research/kant-critique-a-b-plan/books/kant-critique-of-pure-reason-1781-1787/00-control/MASTER-REVIEW-EVIDENCE-UPDATE-2026-11-02.md)。",
+    "closedAt": null,
+    "comments": [
+      {
+        "id": "IC_kwDOVVemXM8AAAABh3VAzg",
+        "author": {
+          "login": "Urizums"
+        },
+        "authorAssociation": "OWNER",
+        "body": "Issue #53 发现一条新候选，已提交独立 [Draft PR #55](https://github.com/Urizums/edit-Philosophy-book-adaptation/pull/55)（仅2文件、base为现有康德研究分支，不改PR #40）。俄罗斯国家图书馆 [目录记录 01004695644](https://search.rsl.ru/ru/record/01004695644) 的 MARC 245/246 写《Critik der practischen Vernunft》，但260/300写Riga Hartknoch **1787、XLIV+884页、第二版**，与真正1787《纯粹理性批判》B版篇幅年份吻合，却与1788《实践理性批判》292页不符。当前仅确认**目录元数据内部冲突**，原书物理身份和目录全书阅读器正文都未目视，严格标 `AMBIGUOUS_CANDIDATE / BODY_UNVIEWED`；不能算原印正文已看。PR#55提供完整馆藏号、两项交付和图像验收协议。请优先用实际图形浏览器打开该条目“Читать онлайн”，先核题名页，再核印页B74/B275/B279；不符合1787二版直接排除。MaNDA原1787 PDF仍因octet-stream / 网络访问限制未能可视核读。Issue保持OPEN，禁止Actions/CI。",
+        "createdAt": "2026-11-02T02:25:12Z",
+        "includesCreatedEdit": false,
+        "isMinimized": false,
+        "minimizedReason": "",
+        "reactionGroups": [],
+        "url": "https://github.com/Urizums/edit-Philosophy-book-adaptation/issues/53#issuecomment-6567575758",
+        "viewerDidAuthor": true
+      },
+      {
+        "id": "IC_kwDOVVemXM8AAAABh3YU1g",
+        "author": {
+          "login": "Urizums"
+        },
+        "authorAssociation": "OWNER",
+        "body": "**2026-11-02续核：PR #55已追加实质证据交叉检查（提交 `343fcc4`）。**\n\n- RSL [01004695644](https://search.rsl.ru/ru/record/01004695644) 245/246确实是`Critik der practischen Vernunft`，260/300却为1787、第二版、XLIV+884页；现进一步用[Indiana Lilly IUCAT 1426377](https://iucat.iu.edu/iub/1426377) 的1787原版独立实物目录（B2775 1787，xliv+884，21cm），以及BBAW馆目录交叉核对。**只能提高追索优先级，不升级实物身份确定性。**\n- [BSB 约1878 Kehrbach A/B异文整理本](https://www.digitale-sammlungen.de/de/details/bsb11173057) 可作为后期版本对照线索，但不是1787原印；[Wikisource印页275](https://de.wikisource.org/wiki/Seite:Kant_Critik_der_reinen_Vernunft_275.png)属于1781版，不能错充B275。两项已加入证据分级。\n- 1786旧书讯确有“实践理性批判将纳入《纯粹理性批判》新版”的史料线索（[Manchester年表](https://users.manchester.edu/facstaff/ssnaragon/kant/Helps/WritingsData.htm)），但其后于1788独立出版，**绝不**据此为RSL目录的1787题名异常作无证实解释。\n- PR#55现为2个文件（研究memo+3候选证据CSV），不改主PR#40、不接管Issue#54；没有取得任何合格1787 B版正文页图，**Issue#53保持Open**。工具确认运行工作流数仍须以具体HEAD再检，不触发/创建Actions/CI。",
+        "createdAt": "2026-11-02T02:29:46Z",
+        "includesCreatedEdit": false,
+        "isMinimized": false,
+        "minimizedReason": "",
+        "reactionGroups": [],
+        "url": "https://github.com/Urizums/edit-Philosophy-book-adaptation/issues/53#issuecomment-6567630038",
+        "viewerDidAuthor": true
+      },
+      {
+        "id": "IC_kwDOVVemXM8AAAABh3cxAA",
+        "author": {
+          "login": "Urizums"
+        },
+        "authorAssociation": "OWNER",
+        "body": "2026-11-02实测补充：已在 [Draft PR #55](https://github.com/Urizums/edit-Philosophy-book-adaptation/pull/55) 新增 [1787B原印入口访问与AA III193电子文本校验](https://github.com/Urizums/edit-Philosophy-book-adaptation/blob/research/kant-b1787-rsl-catalog-check-20261102/books/kant-critique-of-pure-reason-1781-1787/01-sources/b1787-body-image-access-and-aa193-text-integrity-20261102.md)。\n\n结果：BBAW FU Berlin 1787原印影像阅读器返回 `digicat doesn't work ... Javascript`；MaNDA原藏 N/II-62 PDF 请求在网页接口不可用，运行环境DNS失败；Google Books/IA卷 `qZEPAAAAQAAJ` 访问失败/超时；RSL 01004695644书名与1787版次页数冲突仍无原书题名页。因此**1787 B原版正文实际目视=0**，Issue保持OPEN，未伪造成功。\n\n真实新发现：Bonner Kant-Korpus [AA III193:22](https://www.korpora.org/kant/aa03/193.html) 网页显示 `mu`，而另一B版电子文本 [Gutenberg相应句](https://www.gutenberg.org/cache/epub/6343/pg6343-images.html)为`muß`；这是**数字转录完整性疑点**，不是已证明1787历史异文。另定位 [1904学院版第三卷真实印刷扫描](https://commons.wikimedia.org/wiki/File:Immanuel_Kant%27s_gesammelte_Schriften._Band_3..pdf) 601页PDF；其题名页图可查看，但目标纸面AA III193尚未核页（整卷PDF请求超过接口大小上限），绝不当成1787二版影印证据。禁止Actions/CI。",
+        "createdAt": "2026-11-02T02:35:54Z",
+        "includesCreatedEdit": false,
+        "isMinimized": false,
+        "minimizedReason": "",
+        "reactionGroups": [],
+        "url": "https://github.com/Urizums/edit-Philosophy-book-adaptation/issues/53#issuecomment-6567702784",
+        "viewerDidAuthor": true
+      },
+      {
+        "id": "IC_kwDOVVemXM8AAAABh3j7yg",
+        "author": {
+          "login": "Urizums"
+        },
+        "authorAssociation": "OWNER",
+        "body": "2026-11-02 增量实核已推入 [Draft PR #55](https://github.com/Urizums/edit-Philosophy-book-adaptation/pull/55)，不是仅更新计划。\n\n**证据**：[AA III193:22在线转录](https://www.korpora.org/kant/aa03/193.html)为`mu`；同页第13行`daß`、第32行`muß`正确显示，排除全页不支持ß。与之对照，[Project Gutenberg ebook #6343](https://www.gutenberg.org/cache/epub/6343/pg6343-images.html)和其来源链[Projekt Gutenberg DE](https://projekt-gutenberg.org/authors/immanuel-kant/books/immanuel-kant-kritik-der-reinen-vernunft-2-auflage/chapter/65/)为`muß`；两个Gutenberg网页共享传递链，Bonner单页与整卷也共享源，**不能当作4份独立印本投票**。\n\n**提交**：新增6行/9列`01-sources/aa-iii-193-line22-digital-witness-audit.csv`；已对先前图像/访问备忘录增加§6证人独立性及同页字形阳性对照，读回校验文件正确。1904学院版PDF**只可视题名页预览**，目标印页193仍未读；1787 B原版B279也仍0页目视，不能宣称历史异文成立。状态`POSSIBLE_DIGITAL_TRANSCRIPTION_OMISSION`，`AA1904_PRINT_VISUAL_UNVERIFIED`、`B1787_PRINT_VISUAL_BLOCKED`。Issue继续Open。未启用/触发/运行Actions/CI。",
+        "createdAt": "2026-11-02T02:45:53Z",
+        "includesCreatedEdit": false,
+        "isMinimized": false,
+        "minimizedReason": "",
+        "reactionGroups": [],
+        "url": "https://github.com/Urizums/edit-Philosophy-book-adaptation/issues/53#issuecomment-6567820234",
+        "viewerDidAuthor": true
+      },
+      {
+        "id": "IC_kwDOVVemXM8AAAABh30C_w",
+        "author": {
+          "login": "Urizums"
+        },
+        "authorAssociation": "OWNER",
+        "body": "**2026-11-02 新增来源学实核，Draft PR #55 更新至 `bfee93d`**（未合并，未触发任何Actions/CI）。\n\n新增 [AA III 印次与数字转录证据门研究](https://github.com/Urizums/edit-Philosophy-book-adaptation/blob/research/kant-b1787-rsl-catalog-check-20261102/books/kant-critique-of-pure-reason-1781-1787/01-sources/aa-iii-edition-provenance-gates-2026-11-02.md)，并将 `aa-iii-193-line22-digital-witness-audit.csv` 扩到 **11条**：独立编辑学来源[Manchester大学Kant资源页](https://users.manchester.edu/facstaff/ssnaragon/kant/Helps/KantsWritingsTranslationsLinks.htm)明确提示**Bonner转录尚未经proofreading，需核纸印AA**；[BBAW卷表](https://kant.bbaw.de/de/akademieausgabe/werke)确认AA III **1904初版、1911二版**，因此勿将其与1787原版或网络文字混成一个文本见证。\n\n新证人区分：1904[Commons整卷](https://commons.wikimedia.org/wiki/File:Immanuel_Kant%27s_gesammelte_Schriften._Band_3..pdf)首页题名可视但目标第193印页未核；另一[Google Play 1904藏本](https://play.google.com/store/books/details?id=6TRPAQAAMAAJ)只读书目(616电子页，不是Commons601页的直接序号映射)；[Internet Archive Duquesne/Gumberg 第III卷](https://archive.org/details/kantsgesammeltes03imma)记1910与官方1911二版年款待核题名页；外观相似的[Archive kantsgesammelte03kantgoog](https://archive.org/details/kantsgesammelte03kantgoog)实际是1969 Bonn索引资料而非AA III1904原印，已排除。\n\n**本轮没有取得1787 B279或1904 AA III印页193的可视正文，`mu`/`muß`仍只定为数字传播链差异，不能宣布已修复历史文本。** PR#55的5个变更文件全在康德01-sources，CSV 11条/9列/ID唯一，所有print visual flag=NO；Issue #53保持OPEN。Issue #54哲学盲审另行处理，不用这份非盲来源研究冒充验收。",
+        "createdAt": "2026-11-02T03:08:17Z",
+        "includesCreatedEdit": false,
+        "isMinimized": false,
+        "minimizedReason": "",
+        "reactionGroups": [],
+        "url": "https://github.com/Urizums/edit-Philosophy-book-adaptation/issues/53#issuecomment-6568084223",
+        "viewerDidAuthor": true
+      },
+      {
+        "id": "IC_kwDOVVemXM8AAAABh39yaQ",
+        "author": {
+          "login": "Urizums"
+        },
+        "authorAssociation": "OWNER",
+        "body": "**Issue #53 2026-11-02 本轮来源学实核**，改动已经推送 [Draft PR #55](https://github.com/Urizums/edit-Philosophy-book-adaptation/pull/55)，最新 HEAD `63977e5`；仍未合并、不触发Actions/CI。\n\n新增跨机构同ID档案矛盾：\n- [Theological Commons (Princeton Theological Seminary)](https://commons.ptsem.edu/id/kantsgesammeltes03imma) 对 Duquesne 的卷 III（对象ID **kantsgesammeltes03imma**）明确列 **1911年、616页**。\n- [Internet Archive 同一对象](https://archive.org/details/kantsgesammeltes03imma) 列 **1910年、620幅扫描**。不同机构登记不同年份，结合[BBAW AAIII二版年份1911](https://kant.bbaw.de/de/akademieausgabe/werke)，可将该来源提高至 `LIKELY_1911_SECOND_PRINT`，但**物理原书题名页尚未目视**，不能宣称1911已核定。\n- [BBAW学院版综览](https://kant.bbaw.de/de/akademieausgabe) 说二次印行有意更改正文者仅VI卷；[Manchester AA概览](https://users.manchester.edu/Facstaff/SSNaragon/Kant/Helps/AcadEd.htm) 警告二次重新排字引入校对错误。合理区分**有意修订**和**排字失误**，不假设AAIII 1904/1911字母必相同。\n- [Google Books新增的奥地利国家图书馆1904卷](https://books.google.com/books/about/Kant_s_gesammelte_Schriften.html?id=j4tLbMZu_TYC) 标2026-09-10数字化，提供另一真实1904印本的来源线索，**未看到印页193**。\n- Commons [1904学院版整卷](https://commons.wikimedia.org/wiki/File:Immanuel_Kant%27s_gesammelte_Schriften._Band_3..pdf) 第一印页标题缩图**确实看到**；11.55MB完整PDF在当前网页工具被上限拒绝，尝试逐页缩图未返回目标页；容器外网DNS失败。因此**1904纸印193、1911纸印193和1787 B279仍全部未读**，`mu`/`muß`只有数字转录差异结论。\n\n交付：更新 `aa-iii-edition-provenance-gates-2026-11-02.md` §V，`aa-iii-193-line22-digital-witness-audit.csv` 补至13行/9列、ID唯一、全员print-visual=NO。差分只有Kant/01-sources五文件，`ahead=11/behind=0`。**Issue #53继续OPEN；Issue #54独立哲学审稿、主PR #40均不变。**",
+        "createdAt": "2026-11-02T03:21:00Z",
+        "includesCreatedEdit": false,
+        "isMinimized": false,
+        "minimizedReason": "",
+        "reactionGroups": [],
+        "url": "https://github.com/Urizums/edit-Philosophy-book-adaptation/issues/53#issuecomment-6568243817",
+        "viewerDidAuthor": true
+      },
+      {
+        "id": "IC_kwDOVVemXM8AAAABh4GhPg",
+        "author": {
+          "login": "Urizums"
+        },
+        "authorAssociation": "OWNER",
+        "body": "本轮新增可核来源证据：Arthur Warda, *Die Druckschriften Immanuel Kants* (1919) [#59–64及#62脚注](https://users.manchester.edu/facstaff/ssnaragon/kant/helps/Warda1919.html) 明确 **1790年第三版#61（“Dritte verbesserte”）与#62（“Dritte unveränderte”）是同一正文印刷，仅更换题名页，#61为原题名印刷**。这不同于1787 B原版#60、也不同于1791 Frankfurt/Leipzig #63，不能把1790两个题名状态算作两份独立的B279印本文字证人。独立查实[ETH/e-rara 1790 “unveränderte”版本馆录 Rar 6368](https://www.e-rara.ch/zut/content/titleinfo/7834525)与[公开IIIF manifest](https://www.e-rara.ch/i3f/v20/7834525/manifest)；现仅确认目录和IIIF数据，可视正文B279仍**未取到**，并且1790始终不能代替1787 B原印核验。\n\n实质交付： [新历史版本审计文件](https://github.com/Urizums/edit-Philosophy-book-adaptation/blob/research/kant-b1787-rsl-catalog-check-20261102/books/kant-critique-of-pure-reason-1781-1787/01-sources/b1790-warda-61-62-print-state-control-2026-11-02.md)，入[Draft PR #55](https://github.com/Urizums/edit-Philosophy-book-adaptation/pull/55)，提交`1491415`，和父研究分支对比ahead=12/behind=0、6文件仅Kant/01-sources。1904印页193目标页仍受限（原PDF读取超限、本地DNS不可访问），1787 B275–279原印正文实际目视=0。Issue #53仍OPEN；主PR #40和Issue #54盲审不动；禁止运行/创建Actions/CI。",
+        "createdAt": "2026-11-02T03:32:08Z",
+        "includesCreatedEdit": false,
+        "isMinimized": false,
+        "minimizedReason": "",
+        "reactionGroups": [],
+        "url": "https://github.com/Urizums/edit-Philosophy-book-adaptation/issues/53#issuecomment-6568386878",
+        "viewerDidAuthor": true
+      },
+      {
+        "id": "IC_kwDOVVemXM8AAAABh5BgFg",
+        "author": {
+          "login": "Urizums"
+        },
+        "authorAssociation": "OWNER",
+        "body": "**2026-11-02 新增真正1787 B版实物正文照片，但仍不满足本 Issue 的目标页验收。**\n\n已将 [原始书商实拍图像、版本与目视等级证据报告](https://github.com/Urizums/edit-Philosophy-book-adaptation/blob/research/kant-b1787-rsl-catalog-check-20261102/books/kant-critique-of-pure-reason-1781-1787/01-sources/b1787-physical-book-body-photo-b355-b880-2026-11-02.md) 提交到独立 Draft PR #55；提交 `171dba3bf308ca4a368ac5da91f79089f531d7a8`。\n\n- Librairie Le Feu Follet 同一古籍条目实拍题名页明确可读 `1787 / Zweyte ... verbesserte Auflage`，与所展示的正文照片同件商品关联。\n- **实际目视 B355** 的页号、`Einleitung`、`Von der reinen Vernunft als dem Sitze des transscendentalen Scheins`、`Alle unsere Erkenntniß hebt von den Sinnen an`；B354部分遮挡；另有 B880 号可辨的斜拍正文照片。照片链接及范围在报告中，和数字转录对照严格区分。\n- 这是**书商实物照片，不是机构藏本的完整数字化，也不是目标页**。**本 Issue 1787 Bxxxix–xli、B74、B156、B275–279、B291–294 合格目视 = 0**，仍 `BLOCKED`。此前「B 原印正文 0」要限定为「目标正文 0」；不得利用 B355/B880 推断 AA III193:22 的 `mu`/`muß` 或 B279 的原字。\n- 本轮仅在 #55 分支新增一份 Kant/01-sources 证据 Markdown；已重新读回文件，PR #55 Open+Draft。与更新中的主研究父分支比较：新增文件无跨目录修改，但父分支当前相对该独立分支已前进（behind=7），**暂不合并**。\n- 不创建、启用、手动触发或运行 GitHub Actions/CI。独立哲学盲审 Issue #54 无改动。",
+        "createdAt": "2026-11-02T04:51:16Z",
+        "includesCreatedEdit": false,
+        "isMinimized": false,
+        "minimizedReason": "",
+        "reactionGroups": [],
+        "url": "https://github.com/Urizums/edit-Philosophy-book-adaptation/issues/53#issuecomment-6569353238",
+        "viewerDidAuthor": true
+      },
+      {
+        "id": "IC_kwDOVVemXM8AAAABh5E2kA",
+        "author": {
+          "login": "Urizums"
+        },
+        "authorAssociation": "OWNER",
+        "body": "**2026-11-02 原印来源学续核：两份1787二版独立藏本的精确归属、全文入口与目标页访问阻塞**\n\n已将 [科堡/根特两扫描链有界审计与逐页访问门](https://github.com/Urizums/edit-Philosophy-book-adaptation/blob/research/kant-b1787-rsl-catalog-check-20261102/books/kant-critique-of-pure-reason-1781-1787/01-sources/b1787-coburg-ghent-dual-scan-access-gates-2026-11-02.md) 推入独立 **Draft PR #55**，提交 `51c5885b6793c061e0d09bb76fb4d350578895f6`，并完成GitHub远端文件回读核验。\n\n- 主研究的 **KCPR-103** 已有科堡本的Google Books ID `1FfQpI2rW1kC`，因此此次**不是新藏本发现**。新核实的书目明确 `Original from ... (Coburg, Landesbibliothek)`、Hartknoch 1787、884页，2025-08-14数字化；与主研究 **KCPR-112/113** 的根特大学 `qZEPAAAAQAAJ`（2008数字化）为**不同实体来源**。请勿把“BSB提供数字化”误说成“实体实物归慕尼黑BSB”。\n- 科堡Google Books ID在一份其他版本列表中明确标为 **Full view 1787**，其阅读界面出现PDF与Plain text下载入口；本轮实际PDF、纯文本下载均被 **403** 拒绝，直接B279图像网址不可访问。**Full view界面≠已见原印纸页**。\n- 新风险：MDZ `bsb11916159` 虽也属于Coburg，但明确是 **1781初版、856页**（2025-08-13数字化），**绝对不能**充作2025-08-14的1787二版图像。\n- 1904学院版 Commons全卷PDF依旧超过网页读取接口限制，直接外部容器访问DNS失败；AA III纸印第193页 `mu`/`muß` 未能核验。\n- 因此本Issue **指定目标页Bxxxix–xli / B74 / B156 / B275–279 / B291–294 的合格原印目视仍为0**，保持OPEN/BLOCKED；无资格升级D65哲学证明门或将Bonner数字缺字升级为历史异文。\n- 仅有#55内Kant/01-sources一份新Markdown；#55对父研究分支当前ahead14/behind7，**保持 Draft不合并**。不创建、启用、触发或运行GitHub Actions/CI，Issue #54独立哲学盲审不改。",
+        "createdAt": "2026-11-02T04:55:56Z",
+        "includesCreatedEdit": false,
+        "isMinimized": false,
+        "minimizedReason": "",
+        "reactionGroups": [],
+        "url": "https://github.com/Urizums/edit-Philosophy-book-adaptation/issues/53#issuecomment-6569408144",
+        "viewerDidAuthor": true
+      },
+      {
+        "id": "IC_kwDOVVemXM8AAAABh5ObAg",
+        "author": {
+          "login": "Urizums"
+        },
+        "authorAssociation": "OWNER",
+        "body": "**2026-11-02 新增定点研究：1786–1787 二版修订史与 A279/B279 同页码误判**\n\n已将[新来源审计报告](https://github.com/Urizums/edit-Philosophy-book-adaptation/blob/research/kant-b1787-rsl-catalog-check-20261102/books/kant-critique-of-pure-reason-1781-1787/01-sources/b1786-1787-revision-chronology-and-a279-page-trap-2026-11-02.md)写入独立 Draft PR #55，提交 `275316c6397ffa5049f83a5f8202dcccd7370492`，远端文件已回读确认。\n\n1. [Manchester University Kant年表](https://users.manchester.edu/facstaff/ssnaragon/kant/Helps/WritingsData.htm)：1786-04-07致 Johann Bering 信谈新版大修却不改“本质”意图（年表引AA X441、Zweig1999），1786-11-21 *ALZ* 原出版宣传还设想纳入纯实践理性批判，1787-01-30 Hamann 致 Jacobi 书信转述1月初手稿寄出版商。**均是直接查阅现代年表中的书信/报纸引述，不冒称查到原书信印页或原报扫描**。这些只约束作者修订计划的时序，**不能**证明B275序言自释是哪份校样的确切日期，更不能证明B279某字形。\n2. [Wikisource页279](https://de.wikisource.org/wiki/Seite:Kant_Critik_der_reinen_Vernunft_279.png) 明确是**1781 A279**、讲`Amphibolie`，绝非1787 **B279** 的观念论驳斥注3；它虽是真实历史原印，拿同页码直接比对会造成严重错版。馆藏鉴定必须绑定`edition-year + edition-number + holding-copy + printed-page`。\n3. [Bonner AA III193](https://www.korpora.org/kant/aa03/193.html) 行22 `mu` /行32 `muß` 仍只有数字转录观察。Commons AA III1904整卷首页可视，但完整PDF超接口大小限制，**纸印193未见**；Google B279直达及IA Ghent扫描元数据接口亦未取得可视目标页。\n\n**结论**：目标Bxxxix–xli/B74/B156/B275–279/B291–294 = `BLOCKED`，AA1904纸印193 = `BLOCKED`，Issue继续Open；不要宣称原印已校或修正了历史原字。PR#55相对主研究分支当前ahead16/behind7，仍Open+Draft，不修改PR#40/Issue#54、不合并、不创建/启用/触发/运行GitHub Actions/CI。",
+        "createdAt": "2026-11-02T05:08:53Z",
+        "includesCreatedEdit": false,
+        "isMinimized": false,
+        "minimizedReason": "",
+        "reactionGroups": [],
+        "url": "https://github.com/Urizums/edit-Philosophy-book-adaptation/issues/53#issuecomment-6569564930",
+        "viewerDidAuthor": true
+      },
+      {
+        "id": "IC_kwDOVVemXM8AAAABh6Bfdw",
+        "author": {
+          "login": "Urizums"
+        },
+        "authorAssociation": "OWNER",
+        "body": "**2026-11-02 新交付：PDF原印页序人工定位工具 + 实测访问失败矩阵（非目标页验收）**\n\n本轮在独立 Draft PR #55 实际提交两文件：\n- [`tools/scan_contact_sheet.py`](https://github.com/Urizums/edit-Philosophy-book-adaptation/blob/research/kant-b1787-rsl-catalog-check-20261102/books/kant-critique-of-pure-reason-1781-1787/01-sources/tools/scan_contact_sheet.py) — commit `f9813e2e1485b9b6900ad034d1f2b48ec33b47bf`，把本地扫描PDF范围做成带**PDF scan序号**的图片接触表，并用`--select`导出220dpi单页。明确不跑OCR、不把PDF页数直接变成B原印页号。\n- [`b1787-aa1904-local-scan-recovery-gate-2026-11-02.md`](https://github.com/Urizums/edit-Philosophy-book-adaptation/blob/research/kant-b1787-rsl-catalog-check-20261102/books/kant-critique-of-pure-reason-1781-1787/01-sources/b1787-aa1904-local-scan-recovery-gate-2026-11-02.md) — commit `d43424a2445103dae707f327b5ab04bc62480e5d`，逐个登记1787 Ghent/IA、Coburg/Google、BBAW、MaNDA和1904 Commons AA III扫描入口的具体失败方式、验收字段、离线使用指令和禁止证据越级规则。\n\n**测试等级**：在离线容器用合成5页PDF实际执行同类工具逻辑并生成820×650的JPEG缩略索引和1100×1559的PNG选中页；编译检查通过。**该合成文件不是历史版康德作品，真实B279/AA III193原印PDF未下载/图像未验。** 本轮再次确认Commons 1904真实原文件大小11,554,406 bytes被网页读取器拒绝，容器外网DNS失败；IA scandata/metadata和B279 direct image当前通道不可访问。仅此前见到1904 PDF第1及第3页，不可升级目标193。\n\n另核来源学边界：Wirth (2022)可检索研究草稿自述引用原版时对拼字及标点现代化，不能充当外交式逐字原印见证；BBAW官方新编计划亦非已公开的1787 B279页图。\n\n**状态不变**：Issue #53指定1787 Bxxxix–xli/B74/B156/B275–279/B291–294 = `BLOCKED`；1904 AA III193 = `BLOCKED`；`mu`/`muß`仍只属数字转录差异。#55与主#40皆Draft，不能合并，#54哲学盲审未动。远端回读验证2文件，#55分支相对父研究分支 ahead18 / behind7，**11项变动全部处于 Kant/01-sources/**。未创建、启用、触发或运行GitHub Actions/CI。",
+        "createdAt": "2026-11-02T06:10:20Z",
+        "includesCreatedEdit": false,
+        "isMinimized": false,
+        "minimizedReason": "",
+        "reactionGroups": [],
+        "url": "https://github.com/Urizums/edit-Philosophy-book-adaptation/issues/53#issuecomment-6570401655",
+        "viewerDidAuthor": true
+      },
+      {
+        "id": "IC_kwDOVVemXM8AAAABh6SJeQ",
+        "author": {
+          "login": "Urizums"
+        },
+        "authorAssociation": "OWNER",
+        "body": "本轮增量：不再局限于下载整册PDF。查到 Digilib 官方文档的 `Scaler?fn=...&pn=...&dw=...&dh=...` 单张影像接口（[Scaler API](https://robcast.github.io/digilib/scaler-api.html)、[static image说明](https://robcast.github.io/digilib/client-integration.html)），针对BBAW已登记1787二版 `silo10/KANT/CrvB_1787/` 编写并推送 [`fetch_digilib.py`](https://github.com/Urizums/edit-Philosophy-book-adaptation/blob/research/kant-b1787-rsl-catalog-check-20261102/books/kant-critique-of-pure-reason-1781-1787/01-sources/tools/fetch_digilib.py)，commit `54c2af2c7e39a88a68e089f3c16e6d1389d47066`。可在有外网的机器按 `pn` 区间提取单图、校验MIME/图片尺寸并记录SHA256及访问失败，每张默认为 `UNVERIFIED_PRINT_PAGE`；**pn绝不是B版原印页号**。本地仅有同类脚本语法/CLI测试，**实际BBAW Scaler在当前网页工具访问失败，未取得目标真图**。1904 AAIII193及1787 B275–279继续 `BLOCKED`；#55保持Draft，#40及#54不动，不运行GitHub Actions/CI、不合并。",
+        "createdAt": "2026-11-02T06:29:00Z",
+        "includesCreatedEdit": false,
+        "isMinimized": false,
+        "minimizedReason": "",
+        "reactionGroups": [],
+        "url": "https://github.com/Urizums/edit-Philosophy-book-adaptation/issues/53#issuecomment-6570674553",
+        "viewerDidAuthor": true
+      },
+      {
+        "id": "IC_kwDOVVemXM8AAAABh7OqSA",
+        "author": {
+          "login": "Urizums"
+        },
+        "authorAssociation": "OWNER",
+        "body": "**2026-11-02 本轮实质纠错：上一版BBAW单页抓取器存在可复核的API错误，已修复（不等于原印页取得）。**\n\n- 独立文献证明 BBAW Digilib Scaler 官方实际上下文为 `/digitallibrary/servlet/Scaler`；原脚本错误写为 `/digilib/servlet/Scaler`。参照 [BBAW公开原1787馆藏](https://kant.bbaw.de/de/abt-i/die-drei-kritiken) 与同域历史档案的 [实用Scaler链接](https://callingchristians.com/wp-content/uploads/2020/11/the_insignificance_of_corrections_in_ear.pdf)。\n- [digilib官方Scaler API](https://robcast.github.io/digilib/scaler-api.html) 第54–55行明确 `cont` 是亮度对比度调节数值、`mo` 才是输出参数；原脚本 `cont=jpg` 无效。现使用 `mo=fit,jpg,errcode`，加入 `--dry-run`（构造URL而不联网）及pn从1起的边界检查。\n- 修改已提交 [`tools/fetch_digilib.py`](https://github.com/Urizums/edit-Philosophy-book-adaptation/blob/research/kant-b1787-rsl-catalog-check-20261102/books/kant-critique-of-pure-reason-1781-1787/01-sources/tools/fetch_digilib.py) `e3eeda88`；修正来源与阻塞范围已同步 [取证交接报告](https://github.com/Urizums/edit-Philosophy-book-adaptation/blob/research/kant-b1787-rsl-catalog-check-20261102/books/kant-critique-of-pure-reason-1781-1787/01-sources/b1787-aa1904-local-scan-recovery-gate-2026-11-02.md) `17d8df26`。两文件已在GitHub远端回读确认。\n- **纠正接口的pn=1和pn=335**本轮通过网页工具再次尝试，仍无法获得可见图像；并无真正1787 B275–279或1904 AA III193原印页可读，不存在字形核验PASS。脚本此次仅静态API修复，尚未成功对BBAW真实图像做联网端到端测试。\n- 当前 #55 相对父分支ahead21/behind7，12项文件均在Kant/01-sources。Issue #53继续OPEN，PR #55 Draft、主PR #40和Issue #54不改，不合并、不运行GitHub Actions/CI。",
+        "createdAt": "2026-11-02T07:34:43Z",
+        "includesCreatedEdit": false,
+        "isMinimized": false,
+        "minimizedReason": "",
+        "reactionGroups": [],
+        "url": "https://github.com/Urizums/edit-Philosophy-book-adaptation/issues/53#issuecomment-6571665992",
+        "viewerDidAuthor": true
+      },
+      {
+        "id": "IC_kwDOVVemXM8AAAABh7TybQ",
+        "author": {
+          "login": "Urizums"
+        },
+        "authorAssociation": "OWNER",
+        "body": "**2026-11-02 新增独立批判校勘证据：Timmermann 1998 实印编辑前言已目视，报告已推送PR #55**\n\n核查 [Felix Meiner 1998《Kritik der reinen Vernunft》Jens Timmermann编，PhB505](https://www.reuffel.de/annot/564C427C7C30383537666465616134396634393361393537356664633938646164343237617C7C504446.pdf?sq=4)，实际逐页用PDF页图核读其印页 **XV–XXII（PDF 0-based第15–22页）**。确认：(1) 主文以**哥廷根州立与大学图书馆藏1787 B版实物**为底本；(2) 编辑会把推测改字写入主文，在装置中注明，但**显然可改正的原版误印允许默改**；(3) 正字法系统现代化，标点亦容许校改；(4) A/B短异文及康德本人在1781年A本的手写改动（参照AA XXIII43ff）分层登记。这是**此前主来源登记表未出现的独立编纂依据**。\n\n研究及限度：[原印实物底本与现代编辑改动证据门报告](https://github.com/Urizums/edit-Philosophy-book-adaptation/blob/research/kant-b1787-rsl-catalog-check-20261102/books/kant-critique-of-pure-reason-1781-1787/01-sources/timmermann-1998-original-collation-editorial-intervention-gates-2026-11-02.md)；首次提交 `369c7762`，后续逐页截图升级 `b06efc0b`，已GitHub远端读回。\n\n**直接后果**：即使1998 Meiner正文显示`muß`，也**不能**只凭其判定1787 B279原纸印`muß`，因为该版允许默改；要读其**该处装置**并与1787原印B279、1904学院版实印193独立比较。眼下1998试阅只覆盖书前编例，**没有取得B279正文或该处校勘装置**。\n\n`Timmermann1998 editorial-policy=VISUAL_PASS`；`1787 B279=BLOCKED`，`AA1904 III193=BLOCKED`，`mu/ muß历史判定=OPEN`。PR #55 Draft、Issue #53 Open，不改#40/#54，不合并，不运行Actions/CI。",
+        "createdAt": "2026-11-02T07:40:09Z",
+        "includesCreatedEdit": false,
+        "isMinimized": false,
+        "minimizedReason": "",
+        "reactionGroups": [],
+        "url": "https://github.com/Urizums/edit-Philosophy-book-adaptation/issues/53#issuecomment-6571749997",
+        "viewerDidAuthor": true
+      },
+      {
+        "id": "IC_kwDOVVemXM8AAAABh7fS8Q",
+        "author": {
+          "login": "Urizums"
+        },
+        "authorAssociation": "OWNER",
+        "body": "**2026-11-02 新增法国国家图书馆 (BnF/Gallica) AA III历史扫描入口（纸印193仍未核）。**\n\n[UCSD哲学系 Kant online texts](https://philosophyfaculty.ucsd.edu/faculty/ctolley/texts/kant.html) 的 Akademie-Ausgabe Band III 实际链接 Gallica **ARK `bpt6k255390`**。本轮独立核读 [BnF官方Document API](https://api.bnf.fr/fr/api-document-de-gallica) 的 `Pagination`/ `OAIRecord` 及[官方IIIF API](https://api.bnf.fr/fr/api-iiif-de-recuperation-des-images-de-gallica) 的 Manifest/单页接口，提供**先题名页/印次、再映射印页193到扫描序号、最后逐字看第22行**的可验证步骤。\n\n实际直接访问 `Gallica IIIF manifest`、`Pagination` 和 `f200` 试探图均失败；Gallica原站返回403。由于另一二手论文把卷III误登记为「1900年」，**不允许假定这份BnF扫描是1904初版还是1911二印，必须等题名页**。Commons 1904整卷 PDF 仍超网页大小上限。因此 `AA III193 print=BLOCKED`、`1787 B279 print=BLOCKED`、`mu/ muß historical=OPEN`。\n\n报告已提交 [Gallica馆藏/分页/印次证据门](https://github.com/Urizums/edit-Philosophy-book-adaptation/blob/research/kant-b1787-rsl-catalog-check-20261102/books/kant-critique-of-pure-reason-1781-1787/01-sources/gallica-bnf-aa3-ark-bpt6k255390-print193-gate-2026-11-02.md)，commit `32a0e4556577c4665cecd2c039861002ef60914c`，GitHub远端回读确认。#55仍Draft，相对父研究分支ahead24/behind7；#40、#54不动，不合并，不触发Actions/CI。",
+        "createdAt": "2026-11-02T07:51:27Z",
+        "includesCreatedEdit": false,
+        "isMinimized": false,
+        "minimizedReason": "",
+        "reactionGroups": [],
+        "url": "https://github.com/Urizums/edit-Philosophy-book-adaptation/issues/53#issuecomment-6571938545",
+        "viewerDidAuthor": true
+      }
+    ],
+    "createdAt": "2026-11-02T02:00:25Z",
+    "labels": [],
+    "milestone": null,
+    "number": 53,
+    "state": "OPEN",
+    "stateReason": "",
+    "title": "[Kant CrPR] 1787 B 原印目标正文页图验收（B74/B156/B275/B279/B291）",
+    "updatedAt": "2026-11-02T07:51:27Z",
+    "url": "https://github.com/Urizums/edit-Philosophy-book-adaptation/issues/53"
+  },
+  {
+    "assignees": [],
+    "author": {
+      "id": "U_kgDODTwsxA",
+      "is_bot": false,
+      "login": "Urizums",
+      "name": "MintCat"
+    },
+    "body": "# 康德《纯粹理性批判》B275外物证明：独立哲学盲审（先冻结第一版判断）\n\n## 目的与严格盲审隔离\n\n对**1787 B275–279《观念论驳斥》**的独立非循环性进行真正外部/并行代理审稿。现有 [PR #40](https://github.com/Urizums/edit-Philosophy-book-adaptation/pull/40) 的 D55–D65由作者侧形成，尚无正式独立 Review；**不得假冒完成独立审查**。\n\n**第一阶段在冻结独立结论前严禁阅读**项目 `02-research/d55-*.md` 至 `d65-*.md`、`00-control/MASTER-REVIEW-D65.md`、`ACCEPTANCE-LOG.md`、研究论证图、已有PR讨论或审稿意见，以免判断受作者侧预设污染。仓库内只以本Issue列明原典作为开始；如先前已经读过作者研究必须标 `INDEPENDENCE_COMPROMISED`，不得继续称盲审。\n\n## 第一阶段原典与独立研究\n\n- 1787 B Preface Bxxxix–xli（作者同版B275修订提议）\n- B33–38、B67–76（内/外感官、感性接受性、对象在场）\n- B150–159（形象综合、内感官自我感发、`I think`与经验时间确定）\n- B224–256（第一、第二类比，持存者与客观时间先后）\n- B266–279（经验可能/现实公设、B275–279外物论证及三个注）\n- B291–294（关系范畴客观实在性、内感官无持存直观及“确认先前驳斥”）\n\n可使用[Bonner Kant-Korpus AA III原文入口](https://www.korpora.org/kant/pi2/3-test.htm)，注意它是**1904/1911学院版德文转录**，非1787原版实页图。独立选择至少两种互相竞争的学术解释；可从Heidemann2023 `Material Dependence and Kant’s Refutation of Idealism` [OA全文](https://link.springer.com/article/10.1007/s11245-022-09837-7)及Watt、Chignell、Dicker等开始，但必须明确各论文是全文、摘要还是无法访问，不能拿现代解释当原典。\n\n## 只审四个问题\n\n1. B275 的前提是裸 `I think`，还是**经验上已在时间中确定的内在存在T**？怀疑者是否必须认可T？\n2. 排除**纯内感官中持存时间标尺**的根据是否有效？强内钟与实际空间身体钟需区分。\n3. 从感性给予/外感官接受能力到**实际外在经验一般**是否非循环？B74“实际在场”是否偷预设结论？\n4. B291“范畴客观实在性”、B前言“外在直观客观实在性”和B279“具体外观token真实”能否区别，不作跨段同词偷换？\n\n## 验收与后续阶段\n\n- 第一阶段只依原典与**独立查找的学术资料**完成自己的书面审稿结论，并明确`PASS`/`FAIL`/`OPEN`及最强反对意见。独立结论先保存冻结记录（提交或带时间戳正文）。\n- **冻结之后才允许**读 PR #40 的作者研究/主代理接力文件，逐项核对两者一致处、错位处、被忽略的真正问题；提交可复核的原文位置与逐项修改建议。\n- 在独立分支提交审稿记录并开 Draft PR 或向主代理交文件；无需更改 PR #40 本体，不直接合并。若没有足够来源，应报告`BLOCKED`而非编造审稿通过。\n- 严禁创建、运行、启用、触发 GitHub Actions/CI。\n\n现有阶段记录在PR #40中，**只供冻结后的第二阶段**查阅。",
+    "closedAt": null,
+    "comments": [],
+    "createdAt": "2026-11-02T02:00:27Z",
+    "labels": [],
+    "milestone": null,
+    "number": 54,
+    "state": "OPEN",
+    "stateReason": "",
+    "title": "[Kant CrPR] B275《观念论驳斥》独立哲学盲审：先冻结判断再对照D65",
+    "updatedAt": "2026-11-02T02:00:27Z",
+    "url": "https://github.com/Urizums/edit-Philosophy-book-adaptation/issues/54"
+  },
+  {
+    "assignees": [],
+    "author": {
+      "id": "U_kgDODTwsxA",
+      "is_bot": false,
+      "login": "Urizums",
+      "name": "MintCat"
+    },
+    "body": "> **2026-11-02 新优先路径：先尝试BSB免费DaFo高分辨率页图**。根据[BSB/MDZ官方逐步指南](https://www.digitale-sammlungen.de/en/p/7455edd7-40d8-44ec-8314-6307884e71b2)，DaFo支持向用户免费提供某些现存数字藏本的300 ppi JPEG，下载菜单可以指定少量**扫描图序号范围**，并非必需申请付费旧书重扫。先打开[BSB1785藏本 bsb10926990](https://www.digitale-sammlungen.de/en/details/bsb10926990)，核实此对象的DaFo选项是否开放；在Viewer人工确认纸印p80/p83/p84对应的扫描image numbers，然后只选所需范围。申请需用户邮箱、人工验证码、邮件确认，**本Agent没有提交申请或付费、也未收到图片；该特定对象是否可通过DaFo下单尚待确认**。若不支持DaFo，再按本工单的故障反馈/付费单页重扫顺序继续。完整操作规程已提交[Agent B ACCESS-BLOCKERS.md](https://github.com/Urizums/edit-Philosophy-book-adaptation/blob/audit/agent-b-groundwork-1785-1786-print80-83-84-20261102/books/kant-groundwork-1785/06-independent-audits/agent-b-1785-1786-print80-83-84/ACCESS-BLOCKERS.md)。**无图片不得升级D3**。\n\n## 目标 / 真实阻塞\n在康德《道德形而上学奠基》（1785初版及1786作者第二版）**分别**得到原印p80、83、84的可辨字像素及原印页码；必须明确实物的版别、持有机构、原图/单页URI。现有独立[Agent B Draft PR #51](https://github.com/Urizums/edit-Philosophy-book-adaptation/pull/51)已核四处主异文的Stephen Orr数字转录D1，但六张目标**原印照片均未完成D3**。主研究[PR #38](https://github.com/Urizums/edit-Philosophy-book-adaptation/pull/38)最新版（核查于2026-11-02）主V表依旧A1 D3=0/9、A2=8/9；其中p80仍未验证。不得据PR#38有新提交就误报此项已经完成。\n\n这是**可执行的外部图像获取工单**，不是让另一个代理再写书目或研究计划。只有取得真实原印图才算完成，访问失败和图像未见不能关单。禁止创建、启用、触发或运行GitHub Actions／CI。\n\n## 渠道优先序：先现有扫描，再少量官方复制\n\n**A1 初版 1785：BSB**\n- [官方馆藏](https://www.digitale-sammlungen.de/en/details/bsb10926990)，Res/Ph.pr. 705，数字对象`bsb10926990`，本馆有152 scans。首先在**真正图形化浏览器**内尝试打开馆藏view、正式IIIF manifest并获取**原印p80／83／84**的真实单页导出图像URI（不能从扫描ID猜图片，不能把PDF页序当纸印页码）。\n- 如现有图无法打开，[MDZ FAQ](https://www.digitale-sammlungen.de/de/faq)说明可以报告出错对象并咨询`Dokumentlieferung Altes Buch`古籍单页重新数字化。德语询问稿已存[Agent B ACCESS-BLOCKERS](https://github.com/Urizums/edit-Philosophy-book-adaptation/blob/audit/agent-b-groundwork-1785-1786-print80-83-84-20261102/books/kant-groundwork-1785/06-independent-audits/agent-b-1785-1786-print80-83-84/ACCESS-BLOCKERS.md)。**未获授权不要自行提交付费订单或对外发送馆藏咨询**。\n\n**A2 第二版 1786：Paderborn**\n- [真实馆藏](https://digital.ub.uni-paderborn.de/eab/content/titleinfo/8074371)，真实[IIIF总manifest](https://digital.ub.uni-paderborn.de/i3f/v20/8074371/manifest)的Section II按序候选Canvas：p80 `8079002`、p83 `8079005`、p84 `8079006`。这些号码**只是manifest序列定位**；必须取得图片并实际目视纸页上的页码和Fraktur字形。\n- 全册PDF约40MB、分章PDF约18.9MB，在过去的网页截图工具中被拒绝；容器网络连续DNS错误。**不要把IIIF JSON或OCR当原图**。图形浏览器中的原始单页JPEG导出或馆藏复制链优先。\n\n**双版同馆备选：法国BnF**\n- A1 [1785 Res 8-R-42361](https://catalogue.bnf.fr/ark:/12148/cb326369696)\n- A2 [1786 Res R-11999](https://catalogue.bnf.fr/ark:/12148/cb30673081d)\n- [SINDBAD官方咨询](https://www.bnf.fr/fr/une-question-pensez-sindbad)可能酌情免费提供少量公有领域页面的临时照片；[完整法文八页请求草稿](https://github.com/Urizums/edit-Philosophy-book-adaptation/blob/audit/agent-b-groundwork-1785-1786-print80-83-84-20261102/books/kant-groundwork-1785/06-independent-audits/agent-b-1785-1786-print80-83-84/ROUND7-BNF-SINDBAD-EIGHT-PAGE-REQUEST-PACKET.md)已写明每版题名页+p80+p83+p84，共8页。**服务不是保证供图；此工单未发送任何请求，未付款。**\n\n## 收到图后的必须核查与逐字异文\n\n|印页行|1785 D1候选|1786 D1候选|必须核验|\n|---|---|---|---|\n|p80.7|`Maxime`|`Maxime`|区别1903 AA `Materie`：不是作者1785→1786修改|\n|p80.14|`als`|`aus`|原始字形与上一下行|\n|p83.23|`Dennoch`|`Demnach`|连接词字形和上下文|\n|p84.6|`auch äusserlich`|`äußerlich`|是否真删除`auch`，不要误读换行|\n|p84.13|`aller`|`aller`|与1903 AA `allen`区分|\n\n证据须对每个“物理藏本×印页”保存：`edition`、`holding`、`shelfmark`、`printed_page_visually_seen`、`image_url`或文件来源、`transcribed_reading`、`uncertain_glyphs`、`human_reviewer`、`checked_date`；不得重复计NYPL Google与其IA镜像为不同实物。任何没有实际图片的条目仍明确`BLOCKED`。\n\n## 关闭条件与安全\n- [ ] 有一版p80/p83/p84实际可读图：先记该版**单侧D3**，不得提前关闭全部工单。\n- [ ] 有两版六页图片、每处逐字人工复核、可从原机构重开，全部字段完整。\n- [ ] 经独立审稿确认差异及无法判读的字形；新报告先提交到独立PR#51，**不直接覆盖PR#38**。\n- [ ] 若需要馆藏付费或外发咨询，先取得用户明确许可。\n- [ ] **不要运行CI/Actions**。\n\n**本工单为持续的实物图像外部依赖，不是哲学证明研究或主PR#38的合并许可。**",
+    "closedAt": null,
+    "comments": [],
+    "createdAt": "2026-11-02T07:34:03Z",
+    "labels": [],
+    "milestone": null,
+    "number": 56,
+    "state": "OPEN",
+    "stateReason": "",
+    "title": "[Kant Groundwork][Agent B][EXTERNAL BLOCKED] 获取1785/1786原印p80、83、84共6张可核图像",
+    "updatedAt": "2026-11-02T07:40:11Z",
+    "url": "https://github.com/Urizums/edit-Philosophy-book-adaptation/issues/56"
+  },
+  {
+    "assignees": [],
+    "author": {
+      "id": "U_kgDODTwsxA",
+      "is_bot": false,
+      "login": "Urizums",
+      "name": "MintCat"
+    },
+    "body": "## 目标\n\n对 Pilot B 的 A/B 整合样稿做一次真正独立的内容审查。审查者不得参与本轮起草；先独立阅读原典与读本，形成第一轮判断，再阅读作者的论证图、交叉表和研究备忘录。不得以作者自查、结构检查或文件存在代替独立审查。\n\n## 盲审顺序（必须遵守）\n\n### 第一阶段：不看作者解释与修订日志\n\n先读原典和现有中文样稿，独立记录：\n1. A版：A98–A129，尤其A100–A114及A115–A129；按A版自身正式小节分界阅读。\n2. B版：§§15–27 / AA III 107–129；重点看§§16–21、§24–27。\n3. 两组局部读本：\n   - `books/kant-critique-of-pure-reason-1781-1787/02-annotations/pilot-b-a99-b160-apprehension-parallel-reader-v1.md`\n   - `books/kant-critique-of-pure-reason-1781-1787/02-annotations/pilot-b-a103-a107-b16-b20-reader-v1.md`\n   - `books/kant-critique-of-pure-reason-1781-1787/02-annotations/pilot-b-integrated-a-b-reader-v1.md`\n\n第一轮意见提交前，不阅读：\n- `02-research/pilot-b-integrated-mainline-proof-map.md`\n- `01-sources/pilot-b-integrated-mainline-crosswalk.csv`\n- 作者研究备忘录、交叉表修订记录及本Issue之后的作者解释。\n\n### 第二阶段：独立意见冻结后再读作者研究材料\n\n阅读：\n- `02-research/pilot-b-integrated-mainline-proof-map.md`\n- `01-sources/pilot-b-integrated-mainline-crosswalk.csv`\n- `02-research/pilot-b-argument-crosswalk.md`\n- `02-research/pilot-b-recognition-vs-b16-b20.md`\n- `02-research/pilot-b-reproduction-synthesis-vs-b24.md`\n- 相关译审账本与来源登记。\n\n对照第一轮意见，标明哪些判断被原典支持、哪些需要修订、哪些争议仍开放。\n\n## 必须审查的问题\n\n1. A110–114是否确属第二节第四小节，A115是否开启第三节？A115开头“将前节分开呈现的内容联合起来”的结构意义是否被正确理解？\n2. A115–119是否清楚地区分先天生产性想象力综合与依赖经验条件的再生综合？A100–102与A115–119的关系是否被读本准确呈现？\n3. A119–125的经验路线是否完整保留领会、再生、联想、亲和性、统觉、生产性想象力、认取与范畴之间的关系？是否存在省略或错误因果顺序？\n4. A103–109的认取是否被错误等同于统觉或判断？B §19判断、§20范畴推论是否被准确解释？\n5. A115–129与B §§15–20、§§21–27的多对多映射是否有原文根据？是否仍有过度映射或遗漏？\n6. B §21的证明边界、§24形象综合、§25自我认识限制、§26形式直观脚注及末段想象力双重依赖是否被准确处理？\n7. PB-01–PB-08证明义务是否覆盖了必要的推理桥梁？哪些属于康德明示，哪些是作者重构，哪些仍未证明？\n8. 中文译文的术语、否定、量词、模态、指代、脚注、段落衔接和可读性是否合格？给出具体行/段定位及修改建议。\n\n## 交付\n\n在独立第一轮结论冻结后，提交一份审查报告，至少包括：\n- 独立第一轮判断（先于阅读作者研究材料）；\n- 逐段译文问题表；\n- A/B功能映射的确认、修正与拒绝项；\n- 论证链的前提、隐含前提、桥梁、结论与适用范围；\n- 严重问题、一般问题、风格建议分级；\n- 对PB-01–PB-08逐项判定：通过/部分通过/不通过/证据不足；\n- 仍需原印页图核验的项目。\n\n不要只给总体评价；每个重大意见必须指向具体文本锚点。原典证据等级必须如实标记：A版Wikisource校对转录、B版AA学院版数字转录/Gutenberg 1787转录不能冒充B1787原印页图目视核验。\n\n## 操作边界\n\n- 不合并PR #40；保持Draft。\n- 禁止创建、启用、触发或运行GitHub Actions/CI。\n- 不静默修改作者读本；审查意见先独立交付，再由作者决定如何修订。\n- 不以二手文献摘要代替原典阅读。\n\n\n## 新增审读材料（2026-11-03）\n\n新增连续精读稿：`books/kant-critique-of-pure-reason-1781-1787/02-annotations/pilot-b-a110-a114-b18-b20-close-reading-v1.md`。第一阶段盲读时请将其作为局部译文样稿，与A版A110–114及B版§§18–20原文对照；仍须先形成独立意见，再读作者整合型proof map。重点额外检查：\n- A版经验联想（Association）与客观亲和性（Affinität）的区分；\n- B §18客观统觉统一与主观经验统一的派生关系；\n- B §19经验判断内容的偶然性与客观统一形式的区分，尤其“物体是重的”例子；\n- B §20推理链与§21所保留的感性给予问题。\n\n\n## 进一步的A/B不对称检查（2026-11-03）\n\n请额外检查A110–114与B §20是否被误当作同一种范畴推导。A110–114把范畴作为前文已引入的概念，重点论证经验统一、亲和性与客观有效性；B §20明示回引§10，把范畴定义为判断逻辑功能就给定直观杂多而言的规定。二者在客观有效性上有功能重叠，但范畴来源推导并不等价。请核对A/B各自上游章节，并在独立报告中指出这一映射是否成立。\n\n\n## 新增审读材料（2026-11-03｜A110–A129与B §§21–27）\n\n### 第一阶段：盲读材料增加\n- books/kant-critique-of-pure-reason-1781-1787/02-annotations/pilot-b-a110-a129-continuous-close-reading-v1.md\n\n第一阶段应阅读A版A110–A129原文与该连续中文精读，特别核查A110–114/A115的正式分节边界、A115–119自上而下路线、A119–125自下而上路线，以及A126–129对特殊经验规律的限制。第一轮意见冻结前，不得阅读下列作者审计材料。\n\n### 第二阶段：独立意见冻结后增加\n- books/kant-critique-of-pure-reason-1781-1787/02-research/pilot-b-b21-b27-proof-audit-v1.md\n- books/kant-critique-of-pure-reason-1781-1787/01-sources/pilot-b-a110-a129-b15-b27-paragraph-crosswalk-v1.csv\n\n第二阶段请重点裁决PB-09–PB-11：\n- §21星号脚注的直观统一是否预设范畴统一；\n- §24形象综合及想象力双重性质能否建立知性对感性的必要作用；\n- §26形式直观统一先于概念却预设非感官综合，是否存在循环或未说明的桥梁；\n- §26末段的双重依赖是否足以推出所有可能知觉就其联结而言处于范畴之下；\n- §27发生论是否只是排除替代方案，还是提供了足够的正面证明。\n\n新增文件都是作者侧工作稿，不能代替独立第一轮意见。B1787原印页图仍须单独验收；AA III和Gutenberg转录不得冒充1787 Hartknoch原印视觉证据。\n\n\n## 第二阶段补充｜B §§21–27连续读本与证明审计的分层\n\n新增作者侧连续中文精读：\n- books/kant-critique-of-pure-reason-1781-1787/02-annotations/pilot-b-b21-b27-continuous-close-reading-v1.md\n\n该读本已纳入Issue #59第一阶段材料。第一阶段审读者应只阅读原典与该连续中文读本，先冻结独立判断；不得提前阅读作者侧proof audit。第一阶段意见冻结后，第二阶段再结合：\n- pilot-b-b21-b27-proof-audit-v1.md；\n- pilot-b-b26-2026-pendlebury-imaginative-synthesis-review.md；\n- A/B段落级交叉表与主线proof map；\n逐项裁决PB-01–PB-11，特别是PB-05/06的M段/L段分工与非循环依赖桥梁。\n\n\n## 2026-11-03｜第二阶段已实际启动：PR #62冻结报告的原典复核与修订\n\n第一阶段报告PR #62已提交并冻结。作者侧已完成一轮第二阶段整合，报告文件：\n- books/kant-critique-of-pure-reason-1781-1787/02-reviews/phase-ii-independent-review-integration-v1.md\n\n本轮不是简单接受PR #62全部建议，而是逐条回到原典：\n- A117脚注补译；A125主句补足“我们置入/心灵本性原初置入”两种结构。\n- A127原印页图为“So übertrieben, so widersinnisch”；报告建议的“大胆而出人意料”不对应原文，已拒绝并润色原译。\n- A128才是“Summarische Vorstellung…”标题起始页；A129接正文，A130结束。已补齐A128–A130。\n- B §20显式回指§13，不是§10；B18–20读本、AB-01和PB-03已修正。\n- 新增B §15完整连续精读；B §§21–27读本补齐§24两条脚注、§26形式直观脚注、房屋例子后的B162脚注、§27脚注与“Kurzer Begriff”总结。\n\n**审查隔离边界：** PR #62的第一阶段意见保持冻结。本轮新增/修订的B §15与B §§21–27中文读本未列入PR #62实际材料清单，不能声称已经由其独立译审。已新建补充独立译审Issue #65，只让新审读者阅读B原典与两份中文读本，不开放作者proof audit和Phase II备忘录。\n\n**仍未通过：** PB-05/06的非循环证明桥梁仍OPEN；B1787原印页图B144–B169仍由Issue #60单独验收；AA III/Gutenberg转录不替代原印视觉核验。禁Actions/CI。\n\n\n### B §24补充修订（2026-11-03）\n\nB §§21–27连续读本又补入了此前遗漏的内感官/时间类比段：时间通过正在描绘的线来表象；内在知觉的时间位置和长度借助外部变化来确定；内感官中的主体只能作为受自身感发的现象被直观。两条§24脚注分别锚定到空间描绘运动与自我感发处。该补充已进入PR #66，并将由Issue #65的新独立审读者检查。\n\n\n### PB-05/06非循环桥梁模型（2026-11-03）\n\n新增作者侧模型：\nbooks/kant-critique-of-pure-reason-1781-1787/02-research/pilot-b-pb05-pb06-noncircular-bridge-model-v1.md\n\n模型贯通§15–20与§24–27，提出构成性/形式性、功能性、因果性三种依赖解释；将PB-06拆成06A–06D，集中审查B162“同一自发性”是否足以推出范畴具体规则形式、可能知觉为何必然要求统一领会、范畴是否穷尽对象知觉的综合统一，以及是否循环预设经验已经是范畴综合。\n\n当前结论：PB-05/06仍OPEN；不新增PB-12。该模型仅供第二阶段阅读，不进入Issue #65补充独立译审盲读材料。\n\n## 2026-11-03｜PB-05/06第二轮反模型压力测试\n\n第二阶段新增作者侧研究文件：\n- books/kant-critique-of-pure-reason-1781-1787/02-research/pilot-b-pb05-pb06-adversarial-countermodel-audit-v1.md\n\n本轮区分“同一自发性”的三层含义：能力/主体同一性、活动类型同一性、规则形式同一性；B162脚注支持前两项，但不能单独证明第三项。新增五类反模型，重点测试：\n- §18主观经验统一与客观统觉统一，防止把任何经验联想误当作对象知觉；\n- 先于概念的形式直观统一，防止把M段与L段混为一谈；\n- 前概念但统一的对象知觉，作为§20与§26衔接的最强反模型；\n- 同一自发性是否可能采用不同规则形式；\n- 因果性依赖是否被误读成心理学过程。\n\n当前判断：PB-05仍OPEN；PB-06A/C仍OPEN；PB-06B需把“可能知觉”限定为对象知觉/经验意识而非主观联想；PB-06D有非循环候选重构但仍需检验§21脚注的一般统觉关系。B164结论必须保留“就其结合而言”的范围限制。不新增PB-12。\n\n该文件只供Issue #57第二阶段阅读，不进入Issue #65补充译审盲读材料，也不回写PR #62冻结报告。禁Actions/CI。\n\n## 2026-11-03｜PB-06第三轮：生产性/再生想象与经验领会分层审计\n\n新增作者侧研究文件：\n- books/kant-critique-of-pure-reason-1781-1787/02-research/pilot-b-pb06-productive-reproductive-synthesis-dependence-audit-v1.md\n\n本轮发现B152明确区分生产性想象力的先验形象综合与再生想象力的经验联想；B160经验领会综合不能未经论证就等同于前者或后者。B162“同一自发性”如何覆盖不同综合层次、B164“依赖”是否足以传递具体范畴规则，仍是中心开放问题。\n\n新增来源：Sethi 2022、Indregard 2021。Sethi的再生联想/客观认取区分使CM-01重新开放；Indregard的前概念知性论提供另一条候选桥梁，但必须证明前概念活动与范畴功能同一。Pendlebury 2026的功能性依赖解释仍需证明非循环性与必然性。\n\nCM-03拆分为CM-03A（前概念空间/数量统一）与CM-03B（前概念客观关系统一）；新增CM-06（经验领会与再生联想不完全同一）和CM-07（数学范畴/关系范畴的构成性与规约性范围差异）。新增M-ID中间命题：B160经验领会是否必须实现先验形象综合所规定的同一统觉统一形式？M-ID仍OPEN。\n\nPB-06A CENTRAL_OPEN；PB-06B REOPENED/SCOPE_SPLIT；PB-06C OPEN/CATEGORY_SCOPE_REFINED；PB-06D CENTRAL_OPEN/M-ID_REQUIRED。PB-07文本断言明确但范围与证明效力有争议。不新增PB-12。\n\n本文件只供Issue #57第二阶段阅读，不进入Issue #65补充译审盲读材料，也不回写PR #62冻结报告。禁Actions/CI。\n\n## 2026-11-03｜连续原典研究：A97–A109 × B §§15–21\n\n新增连续精读文件：\n- books/kant-critique-of-pure-reason-1781-1787/02-annotations/pilot-b-a97-a109-b15-b21-continuous-reading-v1.md\n\n本轮以原典阅读为主体，完成14,036字符的连续研究，而非新增审计清单。A版从领会、再生、认取推进到先验统觉；B版从结合、自发性、先行统一推进到统觉、判断与范畴，并接入§24/§26。\n\n最重要的版本差异重构：A100–102在同一论述中既讨论经验联想，又追问使经验再现成为可能的纯粹先验根据；B§24把经验联想明确归于再生想象力，把先验规定感性的工作交给生产性想象力/形象综合。因此，A版“再生综合”与B版“再生想象力”不能直接按同一术语意义对齐。A版认取与B§19判断有功能连续性，但不可同义化。\n\nB §§20–21与§26构成两阶段证明：先从统觉与判断功能建立范畴适用，再说明感性杂多如何被给予、形象综合如何规定内感官、经验领会如何符合范畴。下一轮直接推进A115–129与B §§21–27，不重复本段。\n\nKCPR-166/167已登记；TODO新增K90；HANDOFF、ACCEPTANCE-LOG、proof map与整合读本已同步。该材料只供第二阶段阅读，不进入Issue #65补充译审盲读材料，不回写PR #62冻结报告。禁Actions/CI。",
+    "closedAt": null,
+    "comments": [
+      {
+        "id": "IC_kwDOVVemXM8AAAABiW7Kug",
+        "author": {
+          "login": "Urizums"
+        },
+        "authorAssociation": "OWNER",
+        "body": "## 下一轮已拆分启动（2026-11-03）\n\n为避免第一阶段盲审被作者侧分析污染，已建立两个独立执行入口：\n\n- **Issue #59｜第一阶段独立盲读：** https://github.com/Urizums/edit-Philosophy-book-adaptation/issues/59\n  - 只读A/B原典与中文样稿；\n  - 冻结独立意见前，禁止阅读本Issue、PR #40、proof map、B §§21–27审计和A/B交叉表；\n  - 尚未指派审稿人，故盲审尚未开始。\n- **Issue #60｜B1787原印页图核验（B144–B169）：** https://github.com/Urizums/edit-Philosophy-book-adaptation/issues/60\n  - 官方BBAW入口已确认1787 Hartknoch第二版、FU Berlin G 18 <2>藏本数字影像；\n  - 本轮文本工具无法执行JavaScript查看器，尚未目视任何目标页图；\n  - UQAM目录仅作B页码导航，不能替代原印页图。\n\nTODO新增K80/K81，K79改为两阶段总门。第一阶段报告冻结后，才由本Issue进入作者材料对照和PB-01–PB-11逐项裁决。PR #40继续Draft，不合并，不运行Actions/CI。",
+        "createdAt": "2026-11-03T10:04:38Z",
+        "includesCreatedEdit": false,
+        "isMinimized": false,
+        "minimizedReason": "",
+        "reactionGroups": [],
+        "url": "https://github.com/Urizums/edit-Philosophy-book-adaptation/issues/57#issuecomment-6600706746",
+        "viewerDidAuthor": true
+      },
+      {
+        "id": "IC_kwDOVVemXM8AAAABiXevGA",
+        "author": {
+          "login": "Urizums"
+        },
+        "authorAssociation": "OWNER",
+        "body": "## 第二阶段补充材料｜B §26的2026年新解释（2026-11-03）\n\n**仅在Issue #59第一阶段独立意见冻结后阅读。** 本评论及以下文件不得进入第一阶段盲读材料。\n\n新增作者侧研究文件：\n- books/kant-critique-of-pure-reason-1781-1787/02-research/pilot-b-b26-2026-pendlebury-imaginative-synthesis-review.md\n\n新增来源登记：\n- KCPR-159：Pendlebury 2026，BD2与想象力综合；\n- KCPR-160：Onof 2023，空间单一性、形式直观与B160–161脚注；\n- KCPR-161：Kim 2023，B版演绎证明结构的三任务解释。\n\n第二阶段请重点重审PB-05–PB-08：\n1. B160–161形式直观M段与B163–164想象力双重依赖L段在§26整体证明中各承担什么任务？\n2. §24 B151–152的先验形象综合能否说明经验性领会综合为何必然受范畴形式规制？\n3. “依赖”究竟是形式/构成性、功能性还是因果性？是否存在非循环桥梁？\n4. B164的全称结论是否严格限于“就其结合而言”？\n\n作者侧判断仍为OPEN：Pendlebury的解释有文本根据，但其本人也承认依赖关系未被康德充分解释；功能性说明是候选解释，不是已完成证明。Onof与Kim讨论的是不同问题层面，不能混成共识。\n\n该材料只供第二阶段对照，不修改第一阶段冻结意见，也不构成独立审查已发生的报告。",
+        "createdAt": "2026-11-03T10:34:06Z",
+        "includesCreatedEdit": false,
+        "isMinimized": false,
+        "minimizedReason": "",
+        "reactionGroups": [],
+        "url": "https://github.com/Urizums/edit-Philosophy-book-adaptation/issues/57#issuecomment-6601289496",
+        "viewerDidAuthor": true
+      },
+      {
+        "id": "IC_kwDOVVemXM8AAAABicAlIw",
+        "author": {
+          "login": "Urizums"
+        },
+        "authorAssociation": "OWNER",
+        "body": "K91作者侧连续论证整合已提交至PR #66分支。\n\n新增文件：\\`books/kant-critique-of-pure-reason-1781-1787/02-annotations/pilot-b-a115-a130-b21-b27-integrated-argument-v1.md\\`\n\n本文件将A115–119自上而下路线、A119–125自下而上路线、A125–130自然法则性与总结，与B §§21–27感性应用和发生论重新组织为一条多对多论证图。新增的主要开放桥梁是：可能经验意识归属→客观亲和性；B162同一自发性→范畴规则形式同一；B160形式直观→B163–164经验领会依赖。以上均未被宣布通过，PB-05/06与M-ID继续OPEN。\n\n本文件是作者侧第二阶段材料。请在独立审读意见冻结后再使用；不得将其提前放入Issue #65补充独立译审盲读材料，也不修改PR #62冻结报告。PR #66保持Draft；未调用Actions/CI工具。",
+        "createdAt": "2026-11-03T14:11:24Z",
+        "includesCreatedEdit": false,
+        "isMinimized": false,
+        "minimizedReason": "",
+        "reactionGroups": [],
+        "url": "https://github.com/Urizums/edit-Philosophy-book-adaptation/issues/57#issuecomment-6606038307",
+        "viewerDidAuthor": true
+      },
+      {
+        "id": "IC_kwDOVVemXM8AAAABioXdCQ",
+        "author": {
+          "login": "Urizums"
+        },
+        "authorAssociation": "OWNER",
+        "body": "## 2026-11-04 K92｜作者侧双桥梁实质成果已提交\n\n在PR #66的现有作者侧分支交付：`02-research/pilot-b-k92-affinity-category-double-bridge-20261104.md`。对应的AB-17/18/19、proof map §13及TODO/HANDOFF/验收日志已更新。\n\n**两项重要纠正：**\n1. A121–123的亲和性反证，从“可能属于一个意识”推到“贯通的客观可联结性”须区分A-OWN/A-SYN/A-AFF；A-GATE的非循环证明仍OPEN。\n2. B163–164明说一切可能知觉和可进入经验意识的现象，就其**联结而言**受范畴支配；不能将其缩成已经客观判断的知觉。M-ID-F（形式条件）与M-ID-R（构成性规则形式）必须分开，后者仍OPEN。\n\n已加入离散经验意识、前概念事件知觉、主观联想、同一能力不同规则等反模型，并分别给出康德式最强回应和当前待证缺口。请独立哲学审查者针对A-GATE、M-ID-R和B164的宽量词范围给出可反驳的独立判断。\n\n**盲审边界：** 本研究只能进入Issue #57已冻结独立意见之后的第二阶段；不要将K92及作者侧proof map提供给Issue #65的补充译审者。PR #62冻结意见不得回写；B1787原印页图仍未验收。禁止Actions/CI，PR #66仍Draft。",
+        "createdAt": "2026-11-04T00:21:41Z",
+        "includesCreatedEdit": false,
+        "isMinimized": false,
+        "minimizedReason": "",
+        "reactionGroups": [],
+        "url": "https://github.com/Urizums/edit-Philosophy-book-adaptation/issues/57#issuecomment-6618995977",
+        "viewerDidAuthor": true
+      },
+      {
+        "id": "IC_kwDOVVemXM8AAAABiogktg",
+        "author": {
+          "login": "Urizums"
+        },
+        "authorAssociation": "OWNER",
+        "body": "## K93实际研究与中文读本交付（2026-11-04）\n\n已向PR #66现有Draft分支提交：\n1. `02-research/pilot-b-k93-deduction-schematism-second-analogy-decision-v1.md`：8,598字符的有界哲学裁决；\n2. `02-annotations/pilot-b-b26-schematism-second-analogy-continuous-reader-bridge-v1.md`：3,463字符连续中文精读；B §26房屋、水冻结→图型法时间中介→第二类比房屋与船的客观先后。\n\n**新裁决（尚非独立盲审）：** A-GATE从表象归属走向客观亲和性可以获得强条件性重构，但不是形式逻辑上直接证明。M-ID-R在一般综合统一层次得到支持，但不能从M-ID-F直接推出所有个别范畴的具体应用充分性。应区分D：先验演绎的客观正当性、S：图型法的时间中介、P：经验原理中对象关系的规则规定。保留B §26“所有可能知觉”量词与“就其联结而言”限制。\n\n**证据边界：** 新登记KCPR-168只代表Gutenberg同一文本的新增阅读范围；KCPR-169对Allison 2015只阅读书籍/章节摘要，并未获得付费全文。B1787原印页图仍缺。主线proof map §14、TODO K93及HANDOFF/ACCEPTANCE-LOG已更新。\n\n现在应由**未参与作者侧研究的审查者**对上述先验推理提出真正独立的反对意见，而不是让我以已阅读作者研究的身份自称盲审。Issue #65独立补充译审仍不得读K93及任何作者审计文件；PR #62冻结意见不改，PR #66保持Draft，禁止Actions/CI。",
+        "createdAt": "2026-11-04T00:30:48Z",
+        "includesCreatedEdit": false,
+        "isMinimized": false,
+        "minimizedReason": "",
+        "reactionGroups": [],
+        "url": "https://github.com/Urizums/edit-Philosophy-book-adaptation/issues/57#issuecomment-6619145398",
+        "viewerDidAuthor": true
+      },
+      {
+        "id": "IC_kwDOVVemXM8AAAABiozKHg",
+        "author": {
+          "login": "Urizums"
+        },
+        "authorAssociation": "OWNER",
+        "body": "## K94｜图型法和第二类比已经转入实质连续精读（2026-11-04）\n\n作者侧已在 Draft PR #66 提交两份新中文读本：\n\n1. `02-annotations/pilot-b-schematism-b176-b187-anchored-close-reading-v1.md`（9,503字符，19节）：范畴与感性异质→先天时间图型→图型/图像→量、质、关系、模态四组图型→图型使范畴“实现”与“受限制”。\n2. `02-annotations/pilot-b-second-analogy-b232-b244-anchored-close-reading-v1.md`（7,652字符，16节）：变化与持存→两次知觉→房屋/船与主客观相继→事件的规则时间位置→归纳经验规律与先天因果形式的区别。\n\n两份合计17,155字符，不是所有德文句子的逐行完整翻译；B244以后第二类比余论仍未覆盖。相应修改已进入集成读本导航、K93有界修正、proof map §15、TODO K94、HANDOFF、验收日志。新来源KCPR-170/171为AA III电子文字转录，不是历史原印图；KCPR-172为Host 2025开放论文相关正文，KCPR-173为SEP二手参考。\n\n**新判断：** 图型法B185–187既实现又限制范畴意义，D/S/P不能过度切成三套无重叠机制。Host 2025提供B§24与图型法功能重叠的思想史竞争解释，但不能未经手稿核对当作确定文本史结论。第二类比房屋负担主客观观察顺序的对照，不与§26房屋的数量统一角色同义；船的事件顺序不可任意颠倒不等于录像/回忆的观看次序不可反转。\n\n请真正独立的哲学审读者后续评估上述推理和译文。本评论及K94文件只给Issue #57已冻结原初独立意见后的第二阶段，不能污染Issue #65的补充独立译审。PR #62冻结报告不得回写，B1787历史原印页图仍未验收。PR #66保持Draft，严禁Actions/CI。",
+        "createdAt": "2026-11-04T00:50:25Z",
+        "includesCreatedEdit": false,
+        "isMinimized": false,
+        "minimizedReason": "",
+        "reactionGroups": [],
+        "url": "https://github.com/Urizums/edit-Philosophy-book-adaptation/issues/57#issuecomment-6619449886",
+        "viewerDidAuthor": true
+      },
+      {
+        "id": "IC_kwDOVVemXM8AAAABio8Yvg",
+        "author": {
+          "login": "Urizums"
+        },
+        "authorAssociation": "OWNER",
+        "body": "## K95（2026-11-04）：《第二类比》后半段及整章精读正式交付\n\n已在PR #66现有Draft研究分支提交两项作者侧**实际正文**：\n1. 02-annotations/pilot-b-second-analogy-b244-b256-continuous-reading-v1.md：10,747字符，顺着B244–256研读因果同时性、炉子/室温、球与软垫、玻璃杯水面、作用—力—实体、状态变化和连续性、内感官和统觉收束。\n2. 02-annotations/pilot-b-second-analogy-b232-b256-integrated-reader-v2.md：16,992字符，把K94前段与K95后段整合为一篇可从B232读至B256的章节级阅读正文，附段落锚点、跨段转场和未解决论证问题。\n\n特别需要独立哲学审查两项：A. 原因与结果可以同时出现时，康德如何严格区分时间秩序（Zeitordnung）与经过时长（Zeitablauf）；B. 从时间与现象量的连续性到所有经验状态变化连续，是否具备充分且非循环的桥梁。旧的A-GATE/M-ID-R也不因此关闭。\n\n来源KCPR-174为Gutenberg同一B版电子转录新读段，KCPR-175是AA III175–180数字文字（不是B版原印页码）；B1787 Hartknoch原印仍未视觉验收。正文为锚点精读和重点句自主义译，不是全部德文句逐句完整自译，尚未经独立审稿。\n\n已更新集成读本导航、proof map §16、TODO K95、HANDOFF、ACCEPTANCE-LOG，并在远端复核两份新文件及CSV结构。下一主线：整章关键长句精校、随后第三类比的交互作用/同时性、与第一类比持存贯通。\n\n**严格隔离：** 此评论与K95文件仅供Issue #57已冻结原初独立意见之后的作者侧第二阶段；Issue #65补充独立译审只能阅读其指定B §15与B §§21–27原典/中文读本，冻结前不得看K95。PR #62冻结报告不得改写；PR #66保持Draft、未合并，禁止GitHub Actions/CI。",
+        "createdAt": "2026-11-04T01:00:34Z",
+        "includesCreatedEdit": false,
+        "isMinimized": false,
+        "minimizedReason": "",
+        "reactionGroups": [],
+        "url": "https://github.com/Urizums/edit-Philosophy-book-adaptation/issues/57#issuecomment-6619601086",
+        "viewerDidAuthor": true
+      },
+      {
+        "id": "IC_kwDOVVemXM8AAAABipRqeQ",
+        "author": {
+          "login": "Urizums"
+        },
+        "authorAssociation": "OWNER",
+        "body": "## K96实际交付：第三类比与第二类比德文句义精核（2026-11-04）\n\n已在现有Draft PR #66分支直接提交：\n1. `02-annotations/pilot-b-third-analogy-b256-b265-continuous-close-reading-v1.md`（9,626字符、21节）：第三类比B256–265连续精读，含1781版A211–215的功能对读；月亮/地球、主观观察可互换、绝对时间不可直接感知、完全孤立实体反设、communio/commercium、直接/间接相互作用和三类比总收束。\n2. `02-annotations/pilot-b-second-analogy-b232-b256-targeted-sentence-check-k96.md`（5,532字符）：德文句锚、项目自主义译、11个义群的精准纠错；第二类比整合V2已补入此核译入口。\n\n**核心哲学开放问题THIRD-BRIDGE：** S1观察次序可互换≠S2客观同时存在≠S3实体真实动力相互作用。康德对S2→S3有基于时间不可直观与孤立实体反设的论证，但排除非因果共享定时框架的充分性仍OPEN。不要把第三类比客观共存与第二类比的“原因与直接结果同时”混淆。\n\n**紧要文本差异：** AA III176德文数字文本用“aus der Handlung”，Gutenberg电子B版文本相应位置出现“aus der Behandlung”；尚未核历史原印页图，仅作为待查转录异文，不当作1787年印本错误。\n\n来源登记KCPR-176–180已更新：第三类比B版新读段仍是既有Gutenberg同一见证；AA III仅180/183/185直接核读选页，其他页用Gutenberg全文；A1781同样是电子转录；Guyer/Bennett仅公开章节摘要。TODO K96、HANDOFF、ACCEPTANCE-LOG、proof map §17、集成读本目录都已更新并远端回读。\n\n**隔离要求：** 这是作者侧Stage II资料，只能在本Issue相应第一阶段独立意见冻结后供独立研究者核查；Issue #65补充独立译审在冻结自身结论前不得查看K96及作者侧proof map。PR #62冻结报告不改。独立审稿、逐句全译与原印页图验收仍未完成。PR #66保持Draft，禁止Actions/CI，不合并。",
+        "createdAt": "2026-11-04T01:23:14Z",
+        "includesCreatedEdit": false,
+        "isMinimized": false,
+        "minimizedReason": "",
+        "reactionGroups": [],
+        "url": "https://github.com/Urizums/edit-Philosophy-book-adaptation/issues/57#issuecomment-6619949689",
+        "viewerDidAuthor": true
+      }
+    ],
+    "createdAt": "2026-11-03T02:40:49Z",
+    "labels": [],
+    "milestone": null,
+    "number": 57,
+    "state": "OPEN",
+    "stateReason": "",
+    "title": "Pilot B｜A/B整合读本与先验演绎论证链独立盲审",
+    "updatedAt": "2026-11-04T01:23:14Z",
+    "url": "https://github.com/Urizums/edit-Philosophy-book-adaptation/issues/57"
+  },
+  {
+    "assignees": [],
+    "author": {
+      "id": "U_kgDODTwsxA",
+      "is_bot": false,
+      "login": "Urizums",
+      "name": "MintCat"
+    },
+    "body": "## 任务目的\n\n对 Pilot B 的A/B中文读本进行真正独立的第一阶段盲读。审查者不得参与作者侧起草；本阶段只形成原典阅读判断，不接触作者的proof map、交叉表、论证审计或修订解释。\n\n## 只允许使用的材料\n\n### A版（1781）\n- A版原文 A98–A129。\n- Wikisource 原印页图 A110–A130（A110–A115、A116–A130），用于核对正式分节、页边标题、脚注、否定词、量词和关键句。\n- 现有A版样稿：\n  - \\`books/kant-critique-of-pure-reason-1781-1787/02-annotations/pilot-b-a110-a114-b18-b20-close-reading-v1.md\\`\n  - \\`books/kant-critique-of-pure-reason-1781-1787/02-annotations/pilot-b-a110-a129-continuous-close-reading-v1.md\\`\n\n### B版（1787）\n- B版原文 §§15–27；德文全文可从 Project Gutenberg 1787版读取，AA III数字转录可用于文本定位，但不得将其称为原印页图。\n- 现有B版样稿：\n  - \\`books/kant-critique-of-pure-reason-1781-1787/02-annotations/pilot-b-a99-b160-apprehension-parallel-reader-v1.md\\`\n  - \\`books/kant-critique-of-pure-reason-1781-1787/02-annotations/pilot-b-a103-a107-b16-b20-reader-v1.md\\`\n  - \\`books/kant-critique-of-pure-reason-1781-1787/02-annotations/pilot-b-integrated-a-b-reader-v1.md\\`\n\n### 原文入口\n- A版1781文本与页图：\\`https://de.wikisource.org/wiki/Critik_der_reinen_Vernunft_(1781)\\`\n- B版1787德文全文：\\`https://www.gutenberg.org/cache/epub/6343/pg6343.html\\`\n- B版AA III文本定位：\\`https://www.korpora.org/kant/aa03/\\`\n\n## 本阶段禁止阅读\n\n在第一轮意见冻结之前，不得打开或阅读：\n- Issue #57及其评论；\n- PR #40及其评论、diff、提交说明；\n- \\`pilot-b-integrated-mainline-proof-map.md\\`；\n- \\`pilot-b-integrated-mainline-crosswalk.csv\\`；\n- \\`pilot-b-argument-crosswalk.md\\`；\n- \\`pilot-b-recognition-vs-b16-b20.md\\`；\n- \\`pilot-b-reproduction-synthesis-vs-b24.md\\`；\n- \\`pilot-b-b21-b27-proof-audit-v1.md\\`；\n- \\`pilot-b-a110-a129-b15-b27-paragraph-crosswalk-v1.csv\\`；\n- 作者侧HANDOFF、TODO、ACCEPTANCE-LOG及其他审计结论。\n\n不要先看作者的判断再声称独立阅读。若不慎看到上述材料，必须在报告首页披露污染范围，不能继续标记为盲审。\n\n## 独立审查任务\n\n1. A110–114与A115的正式分节边界是否正确；A115开头的结构转换是否被读本准确呈现？\n2. A115–119中三种认识来源、纯粹统觉、生产性想象力与再生综合之间的关系是否准确？\n3. A119–125是否完整呈现领会、再生、联想、亲和性、统觉、生产性想象力、认取与范畴之间的关系？\n4. A126–129对自然一般法则性、知性立法及特殊经验规律的限制是否准确？\n5. B §§15–27的结构和各节证明任务是否被读本准确呈现？§21、§24、§25、§26、§27有无遗漏或误读？\n6. A/B之间哪些段落确有功能对应，哪些不应强行配对？先独立给出映射，不查看作者映射。\n7. 检查译文中的术语、否定、量词、模态、指代、脚注、句法和段落衔接；每个实质问题都给出原文锚点。\n8. 将康德明确陈述的内容、审查者自己的解释重构、尚未证明的桥梁分开。\n\n## 交付要求\n\n在单独分支提交一份第一阶段报告，至少包括：\n- 独立总体判断；\n- A版逐段译文问题表；\n- B版逐节译文/结构问题表；\n- 独立A/B功能映射；\n- 论证前提、桥梁、结论和范围的独立重构；\n- 严重问题、一般问题、风格建议分级；\n- 仍需原印页图核验的项目；\n- 阅读材料、版本、页码和证据等级说明。\n\n**第一阶段报告冻结后**，在本Issue评论中提交报告链接，并声明此前未阅读作者侧分析。届时才启动第二阶段对照；本Issue不要求也不允许提前阅读作者proof map。\n\n## 工程边界\n\n- 不修改作者现有读本。\n- 不合并PR #40。\n- 禁止创建、启用、触发或运行GitHub Actions/CI。\n- 不把AA III或Gutenberg转录冒充1787年Hartknoch原印页图。\n\n\n## 当前样稿所在位置\n\n样稿位于分支 \\`research/kant-critique-a-b-plan\\`。请只打开本Issue“只允许使用的材料”中列出的文件路径，不要浏览该分支其他研究文件或PR提交历史。第一阶段需读取的A110–A129连续稿为：\n\\`books/kant-critique-of-pure-reason-1781-1787/02-annotations/pilot-b-a110-a129-continuous-close-reading-v1.md\\`\n\n本Issue保持独立，不引用作者侧审计结论。若当前无法取得独立审稿人，请在Issue中明确报告阻塞，不要由作者侧起草者代替独立审稿。\n\n\n## 新增审读材料（2026-11-03｜B §§21–27连续中文精读）\n\n第一阶段请新增阅读：\n- books/kant-critique-of-pure-reason-1781-1787/02-annotations/pilot-b-b21-b27-continuous-close-reading-v1.md\n\n该稿为作者项目自译V1，连续覆盖B版§21注至§27。请逐段与AA III 115–129德文原典对照，重点检查：\n- §21对§20证明边界与感性给予缺口的说明，及星号脚注是否预设范畴统一；\n- §§22–23思考/认识区分、数学例子及范畴经验适用边界；\n- §24形象综合、生产性/再生性想象力、内感官自我感发；\n- §25“我思”与自我直观、自我认识的区别；\n- §26形式直观脚注、房屋/水冻结例子、B162“同一自发性”脚注、想象力双重依赖；\n- §27发生论与主观预成论批判。\n\n**第一阶段禁读边界不变：** 第一轮意见冻结前，仍不得阅读B §§21–27 proof audit、A/B交叉表、PB-05–PB-11作者侧裁决、Pendlebury 2026研究备忘录或PR #40。B1787原印页图未目视的事实须在审查报告中如实标记；AA III/Gutenberg不得冒充原印图像。\n\n\n## 冻结后材料边界说明（2026-11-03）\n\nPR #62第一阶段报告现已冻结，原始审查意见不回写、不覆盖。\n\n特别说明：后来新增的B §§21–27连续中文精读V1.1与B §15连续中文精读V1不在PR #62实际阅读材料清单中，因此不能称为已由第一阶段独立译审覆盖。两份读本的补充独立译审另设Issue #65：\nhttps://github.com/Urizums/edit-Philosophy-book-adaptation/issues/65\n\nIssue #65的审查者只读B原典与对应中文读本；不得先读作者proof audit、A/B交叉表、Pendlebury备忘录或Phase II整合报告。该补充审查不重开PR #62第一阶段。\n",
+    "closedAt": null,
+    "comments": [
+      {
+        "id": "IC_kwDOVVemXM8AAAABiXYgew",
+        "author": {
+          "login": "Urizums"
+        },
+        "authorAssociation": "OWNER",
+        "body": "## 第一阶段报告已冻结\n\n独立审查报告已提交至 Draft PR #62：\nhttps://github.com/Urizums/edit-Philosophy-book-adaptation/pull/62\n\n报告文件：`books/kant-critique-of-pure-reason-1781-1787/02-reviews/phase-i-independent-blind-review-issue59-v1.md`\n\n### 主要结论\n- A110–A114仍属于第二节第四小节；A115正式开启第三节，页图边界确认通过。\n- A版主干译文总体可靠，但A117脚注、A129开始并延续至A130的总结性论证未进入现有连续稿；A125–A126另有一个句法成分漏译。\n- B §20正文的明确括号回指是§13，不是§10；§15才明确提到§10的“统一范畴”。这是样稿中的一项可直接核对的文本错误。\n- §21脚注与§26形式直观脚注留下真实的证明桥梁问题；报告将其标为OPEN/PARTIAL，没有据此宣布整个演绎失败。\n- 已独立建立A/B多对多功能映射，并区分原文明示前提、审查者重构的隐含桥梁与未证明命题。\n\n### 盲审边界披露\n获准读取的整合读本末尾包含禁读作者侧材料的文件名/链接及一句简述；我只看到了这些元数据，没有打开或读取其正文。Issue #57及PR #40（含diff、历史和评论）均未访问。因此报告明确标记为LIMITED_METADATA_ONLY，不冒称零暴露盲审。\n\n未修改作者读本；未合并PR #40；未创建、启用、触发或运行Actions/CI。第一阶段现已冻结，等待主代理决定是否进入第二阶段。",
+        "createdAt": "2026-11-03T10:29:06Z",
+        "includesCreatedEdit": false,
+        "isMinimized": false,
+        "minimizedReason": "",
+        "reactionGroups": [],
+        "url": "https://github.com/Urizums/edit-Philosophy-book-adaptation/issues/59#issuecomment-6601187451",
+        "viewerDidAuthor": true
+      }
+    ],
+    "createdAt": "2026-11-03T10:03:15Z",
+    "labels": [],
+    "milestone": null,
+    "number": 59,
+    "state": "OPEN",
+    "stateReason": "",
+    "title": "Pilot B｜第一阶段：A/B原典与中文读本独立盲读",
+    "updatedAt": "2026-11-03T12:04:30Z",
+    "url": "https://github.com/Urizums/edit-Philosophy-book-adaptation/issues/59"
+  },
+  {
+    "assignees": [],
+    "author": {
+      "id": "U_kgDODTwsxA",
+      "is_bot": false,
+      "login": "Urizums",
+      "name": "MintCat"
+    },
+    "body": "## 目标\n\n完成B版1787年第二版《Critik der reinen Vernunft》原印正文页图的版本身份确认与定点视觉核验，优先覆盖先验演绎 §§21–27 对应的印刷页 B144–B169。\n\n此前项目已经读过AA III学院版转录和Gutenberg全文转录，但这两者不能替代1787年Hartknoch原印页图。项目已有KCPR-051记录官方扫描入口；本Issue是把目标页范围、逐页核验方法和证据记录固定下来，不预先宣称图像已经通过。\n\n## 官方影像入口\n\n- BBAW Kant-Edition说明页：\\`https://kant.bbaw.de/de/abt-i/die-drei-kritiken\\`\n- 1787年第二版数字影像查看器：\\`https://digilib.bbaw.de/digilib/jquery/digicat.html?fn=silo10/KANT/CrvB_1787/\\`\n\nBBAW说明页明确指出：影像所据为1787年Riga, J.F. Hartknoch第二版；数字影像来自柏林自由大学图书馆藏本，馆藏号 G 18 <2>。查看器依赖JavaScript；如无法访问，必须报告具体访问障碍，不得猜测图像文件名或扫描序号。\n\n## 目标印刷页与导航锚点\n\n先验演绎目标范围：B144–B169。以下分节起始页仅作为导航锚点，最终必须以原印图像上实际印刷页码确认：\n\n| 章节 | 预期印刷页锚点 |\n|---|---:|\n| §21 Anmerkung | B144 |\n| §22 | B146 |\n| §23 | B148 |\n| §24 | B150 |\n| §25 | B157 |\n| §26 | B159 |\n| §27 | B165 |\n| 下一编开始 | B169 |\n\n可用的二级导航目录：\\`https://classiques.uqam.ca/classiques/kant_emmanuel/Critique_de_la_raison_pure/Critique_de_la_raison_pure_sommaire.html\\`。该页面明确说明其B页码来自1787年第二版分页，但其德文底本使用Gutenberg文本，因此只能作为页码导航工具，不是原印证据。\n\n## 逐页核验任务\n\n1. 先查看影像中的题名页/版本信息，确认Riga、Johann Friedrich Hartknoch、1787、Zweyte hin und wieder verbesserte Auflage；记录影像所据馆藏信息。\n2. 找到并核验B144–B169的实际页图，至少逐页覆盖§21注、§22、§23、§24、§25、§26及其形式直观脚注、§27。\n3. 对照AA III转录与Gutenberg转录，逐项记录：\n   - 关键字词、否定词、量词、模态词；\n   - 句读、段落和脚注位置；\n   - 页码、跨页续接、页眉或版面标记；\n   - 是否存在转录差异、排印瑕疵或影像缺页。\n4. 优先仔细检查B160–B164的形式直观脚注及§26末段；不得仅凭二手引用作判断。\n5. 每条核验记录必须包含：印刷页码、图像/扫描序号、可复现的影像URL或永久标识、核验者、核验日期、差异描述、证据等级。\n6. 若查看器无法访问，交付一份明确的访问障碍记录及可用的替代官方馆藏请求路径；不得用1790、1791、1794或1795的近似版本替代1787第二版。\n\n## 交付\n\n在独立分支提交：\n- \\`B1787-B144-B169-facsimile-audit.md\\`；\n- 逐页核验CSV；\n- 版本身份与图像序号映射；\n- 对AA III/Gutenberg转录差异的清单；\n- 未取得页图或无法确认的有界缺口。\n\n## 停止条件与边界\n\n- 未实际打开并查看的页图，状态必须是 NOT_VISUALLY_CHECKED。\n- 不能把官方扫描入口存在写成目标页已检查。\n- 不能把AA III学院版或Gutenberg全文写成1787年原印图像。\n- 不修改作者现有正文，不合并PR #40。\n- 禁止创建、启用、触发或运行GitHub Actions/CI。\n\n\n## 2026-11-03｜新增扫描来源与访问审计交付\n\n除BBAW官方影像外，现已确认三条1787年第二版Google Books馆藏记录：\n\n1. **根特大学藏本**：https://books.google.com/books/about/Critik_der_reinen_Vernunft.html?id=qZEPAAAAQAAJ  \n   Edition 2；J. F. Hartknoch, 1787；884页；原始馆藏Ghent University；数字化日期2008-02-26。当前工具可读书目及题名页选页入口，但未取得目标内页图像。\n2. **巴伐利亚州立图书馆藏本**：https://books.google.com/books/about/Critik_der_reinen_Vernunft.html?id=1FfQpI2rW1kC  \n   Edition 2；Hartknoch, 1787；884页；原始馆藏Bavarian State Library；数字化日期2025-08-14。当前只取得书目和选页入口，目标内页图像未取得。\n3. **巴塞尔大学图书馆藏本**：https://books.google.com/books?id=Fa-LWPzjauQC  \n   Edition 2；Bey Johann Friedrich Hartknoch, 1787；304页；原始馆藏University Library Basel；数字化日期2024-04-22。目录链接包含第144页与第157页锚点，但304页记录的完整覆盖范围尚未确认。\n\n新增来源登记KCPR-155–157。注意：这三条记录目前均只是书目/页面入口证据，不等于目标页图已经被目视检查。\n\n### 当前交付\n\n- 独立分支：research/kant-b1787-facsimile-audit\n- 访问审计报告：books/kant-critique-of-pure-reason-1781-1787/02-research/B1787-B144-B169-facsimile-audit.md\n- 逐页矩阵：books/kant-critique-of-pure-reason-1781-1787/01-sources/B1787-B144-B169-page-visual-audit.csv\n- 逐页矩阵覆盖B144–B169共26行，9列，全部明确标记NOT_VISUALLY_CHECKED。\n- TODO K81与来源登记已更新。\n\n### 本轮结论\n\n1787版身份及多个馆藏数字化记录已找到；BBAW查看器仍因JavaScript访问障碍不可读取，Google Books目标内页图像也未由当前工具取得。故本次交付是有界访问障碍报告，不是原印逐页校勘通过。下一位具备正常桌面图像查看能力的审读者可从这些入口继续；不得推测扫描序号或把转录当作原印图像。\n\n\n## 2026-11-03补充｜AA III 124–128的脚注定位与转录差异\n\n进一步逐页核对AA III转录，确认：\n- AA III 124：§26标题及开头；\n- AA III 125行28–30：形式直观脚注；\n- AA III 126行37：另一条“同一自发性”脚注；\n- AA III 127：想象力双重依赖与特殊经验规律范围；\n- AA III 128：§27起始。\n\n因此，§26的两条脚注不能混为一谈。AA III页码不是1787原印B页码，不能直接换算。AA III与Gutenberg在历史拼写、大小写和标点上有若干转录差异，已整理在：\nbooks/kant-critique-of-pure-reason-1781-1787/02-research/B1787-AAIII-Gutenberg-section26-transcription-crosscheck.md\n\n逐页矩阵现在增加AA III分节定位列（26页、10列），但全部B144–B169仍标记NOT_VISUALLY_CHECKED。该交叉核对只定位转录差异，不判定原印异文。\n\n\n巴塞尔大学图书馆Google Books记录现在提供两个可直接测试的目录页入口：\n- B144导航：https://books.google.com/books?cad=2&id=Fa-LWPzjauQC&pg=PA144&source=gbs_toc_r\n- B157导航：https://books.google.com/books?cad=2&id=Fa-LWPzjauQC&pg=PA157&source=gbs_toc_r\n\n它们只是目录导航链接；是否能显示内页图像、是否覆盖B144–B169连续页，仍须由正常浏览器实际打开确认。\n\n\n## 新增图像访问核验（2026-11-03）\n\n对KCPR-157所登记的巴伐利亚州立图书馆2025年Google Books扫描再次测试：\n- 元数据确认：1787年第二版、Hartknoch、BSB馆藏、884页；\n- 预览只暴露书名页与选页732；\n- PDF下载端点返回403；\n- 纯文本端点也返回403；\n- B144–B169目标内页图仍未取得，未进行任何视觉验收。\n\n该路线的馆藏身份价值保留，但当前访问状态仍为BLOCKED。不得以书目信息、AA III或Gutenberg转录替代原印页图。\n",
+    "closedAt": null,
+    "comments": [
+      {
+        "id": "IC_kwDOVVemXM8AAAABiXRLhg",
+        "author": {
+          "login": "Urizums"
+        },
+        "authorAssociation": "OWNER",
+        "body": "## 部分交付已提交｜Draft PR #61\n\nPR：https://github.com/Urizums/edit-Philosophy-book-adaptation/pull/61\n\n新增：\n- 1787年第二版B144–B169来源与访问审计报告；\n- B144–B169逐页CSV矩阵（26页，全部NOT_VISUALLY_CHECKED）；\n- KCPR-155–157三条Google Books馆藏记录；\n- TODO K81、HANDOFF、ACCEPTANCE-LOG更新。\n\n本轮已把官方BBAW之外的根特大学、巴伐利亚州立图书馆和巴塞尔大学记录纳入来源清单，但没有取得目标内页图像。BBAW查看器仍需JavaScript，Google Books当前工具只取得书目/页面结构。故PR #61是有界访问障碍报告，不是逐页原印验收通过。\n\n请具备正常桌面图像访问能力的审读者继续核验B144–B169，尤其B159–B164形式直观脚注。",
+        "createdAt": "2026-11-03T10:22:57Z",
+        "includesCreatedEdit": false,
+        "isMinimized": false,
+        "minimizedReason": "",
+        "reactionGroups": [],
+        "url": "https://github.com/Urizums/edit-Philosophy-book-adaptation/issues/60#issuecomment-6601067398",
+        "viewerDidAuthor": true
+      }
+    ],
+    "createdAt": "2026-11-03T10:03:17Z",
+    "labels": [],
+    "milestone": null,
+    "number": 60,
+    "state": "OPEN",
+    "stateReason": "",
+    "title": "Pilot B｜1787年第二版原印页图核验（B144–B169）",
+    "updatedAt": "2026-11-03T12:15:45Z",
+    "url": "https://github.com/Urizums/edit-Philosophy-book-adaptation/issues/60"
+  },
+  {
+    "assignees": [],
+    "author": {
+      "id": "U_kgDODTwsxA",
+      "is_bot": false,
+      "login": "Urizums",
+      "name": "MintCat"
+    },
+    "body": "## 任务性质\n\n这是PR #62第一阶段独立报告冻结后的**补充译文审查**，不是重开或改写Issue #59第一阶段意见。\n\n需要独立审查者只检查两份后来新增/修订的作者侧中文读本：\n\n1. books/kant-critique-of-pure-reason-1781-1787/02-annotations/pilot-b-b15-close-reading-v1.md\n2. books/kant-critique-of-pure-reason-1781-1787/02-annotations/pilot-b-b21-b27-continuous-close-reading-v1.md\n\n## 盲审边界\n\n在第一版补充审查意见冻结之前：\n- 只读1787年B版原典§15、§21–27与上述两份中文读本；\n- 不阅读作者侧proof audit、A/B交叉表、PB-01–PB-11、Pendlebury 2026备忘录、Phase II整合报告、PR #40或PR #66；\n- 不接受作者侧解释作为原典证据；\n- 如需记录翻译选择，先写出原典依据与自己的判断，再标记不确定处。\n\n## 审查要求\n\n逐段核对：\n1. 漏译、误译、增译与句法主从关系；\n2. 否定、量词、模态、条件句、因果/根据关系；\n3. 关键术语：Verbindung、Synthesis、Einheit、Spontaneität、Apperzeption、Anschauung、Wahrnehmung、Einbildungskraft、formale Anschauung、Epigenesis、Präformationssystem；\n4. §15中先于结合概念的统一是否被误写成§10的“统一”范畴；\n5. §24两条脚注是否准确，特别是对象运动与空间描绘运动、注意活动与内感官自我感发；\n6. §26形式直观脚注、房屋例子后的B162同一自发性脚注、房屋/水冻结例子的顺序和位置；\n7. §27脚注与“Kurzer Begriff dieser Deduktion”总结是否完整、是否保留思维与对象认识的区分；\n8. 任何译文是否把康德的主张直接强化成已经成功的证明。\n\n## 来源与限制\n\n主底本为1787年第二版德文全文转录：\nhttps://www.gutenberg.org/cache/epub/6343/pg6343.html\n\n该转录不是Hartknoch原印页图。AA III可作为学术定位与文本交叉核对，但不能冒充1787原印视觉校勘。B144–B169原印页图仍由Issue #60单独验收。\n\n## 交付\n\n提交一份独立补充审查报告，逐段列出：\n- 原文锚点；\n- 当前中文；\n- 建议修订；\n- 理由；\n- 严重度（BLOCKER / MAJOR / MINOR / STYLE）；\n- 原典证据；\n- 尚无法裁决的问题。\n\n**先冻结独立审查意见，再允许阅读作者侧第二阶段材料。** 不创建、启用、触发或运行GitHub Actions/CI。\n\n## 本轮补充范围（2026-11-03）\n\nB §§21–27连续读本V1.1另补入§24关于时间线条表象、内在知觉时间位置及外感官/内感官类比的连续段落；请与§24两条脚注一并逐句核查。B162同一自发性脚注已移至房屋例子之后。\n\n## 新增盲读禁区（2026-11-03）\n\n补充审查意见冻结前，也不得阅读作者侧文件：\n- books/kant-critique-of-pure-reason-1781-1787/02-research/pilot-b-pb05-pb06-noncircular-bridge-model-v1.md\n\n该文件是作者侧证明重构，不能进入补充独立译审的原典+中文读本材料集。\n**新增第一阶段禁读：** `02-research/pilot-b-k106-mathematical-construction-space-time-and-modern-geometry.md`；K106写入的集成读本导航/主线proof map/HANDOFF均属作者侧研究，不在本Issue指定的两份译审样稿允许范围内。\n\n\n**K107新增第一阶段禁读（2026-11-04）：** `02-research/pilot-b-k107-formal-intuition-geometry-time-network.md`（作者侧B§26形式直观与第三类比论证研究，含Raysmith/Onof学术竞争结论及相对论反模型），以及其在`02-research/pilot-b-integrated-mainline-proof-map.md` §27、`02-annotations/pilot-b-integrated-a-b-reader-v1.md`中新添的作者侧导读内容和HANDOFF。指定独立原典/译文审稿人第一阶段必须先凭原典独立冻结意见，之后才能与这些作者研究材料核对。**不扩展**Issue #65原指定B§15与B§§21–27中文译文范围；不修改PR #62已冻结意见。\n\n\n**K108作者侧研究第一阶段禁读（2026-11-04）：** `books/kant-critique-of-pure-reason-1781-1787/02-research/pilot-b-k108-original-space-vs-figurative-synthesis-and-causal-network.md`。含Raysmith/Onof全文争论作者判断、B258–262光传播迟滞反模型与TIME-GATE的作者裁决。独立译审/哲学审稿人的第一阶段仅可读各自Issue既定原典/指定译文，须先冻结原创意见；同样禁止新增的proof map §28、集成读本K108注、HANDOFF中的作者判断。**不扩展该Issue第一阶段材料或任务范围**；PR #62冻结意见不改。\n\n\n**K109作者侧原典自译与论证研究第一阶段禁读（2026-11-04）：** `books/kant-critique-of-pure-reason-1781-1787/02-research/pilot-b-k109-third-analogy-light-and-retarded-signal-translation.md`。含B256–262作者侧连续句义自译、对Watkins/Al-Fadli/Bardon的对比及远隔同步判断。独立审读第一阶段必须先仅凭本Issue既定原典/译文冻结独立意见，不得提前阅读K109、proof map §29、集成读本K109注或HANDOFF/ACCEPTANCE中的作者侧结论。Issue #65原指定范围和PR #62已冻结报告均不修改。\n\n\n**K110作者侧研究第一阶段禁读（2026-11-04）：** `books/kant-critique-of-pure-reason-1781-1787/02-research/pilot-b-k110-mfns-action-reaction-and-distant-synchrony-audit.md`。另禁读主线proof map §30、集成读本K110作者侧导航、HANDOFF/ACCEPTANCE-LOG中的K110结论。包含AA IV508–550原典分析、Al-Fadli 2024瞬时配置数学批评及G1–G5非循环审查；请独立审读者先按本Issue原先限定原典与指定译稿形成并冻结第一轮独立意见，之后才可开放作者侧对照。**不改变本Issue原有审读范围和PR #62冻结报告。**\n\n\n**K111作者侧图形/力学论证第一阶段禁读（2026-11-05）：** `books/kant-critique-of-pure-reason-1781-1787/02-research/pilot-b-k111-mfns-original-figure-and-collision-countermodels.md`。内含1903学院版图形的作者侧核读、AA IV549弹性碰撞证据、K110明示勘误与K102 IP-EQ质量加权独立性评估；同时禁读proof map §31、集成读本K111作者导读和HANDOFF/ACCEPTANCE-LOG结论。请保持本Issue原有的允许材料范围，独立审读者应先不接触作者分析、独立形成并冻结第一阶段意见，再进入作者对照阶段。**不修改Issue #65专属审读任务内容或PR #62冻结报告。**\n\n\nK112说明：先保留现行盲审材料范围，作者侧K112正文、证明图谱与交接材料只供独立意见冻结后的对照阶段使用。\n\nK113续接说明：保留现有译审第一阶段范围，作者侧K113文件及证明图谱§33留待独立意见冻结后的第二阶段对照。\n\n**K114补充译审第一阶段隔离（2026-11-05）：** 审稿范围仍严格限于本Issue指定的B §15、B §§21–27原典及两份中文读本；第一轮独立译审意见冻结之前，不得阅读作者侧 `books/kant-critique-of-pure-reason-1781-1787/02-research/pilot-b-k114-contact-boundary-stress-vs-reaction-proof.md`、主线proof map §34、集成读本K114作者导读及HANDOFF/ACCEPTANCE-LOG相应结论。仅在冻结后进入作者侧第二阶段对照；不得改动PR #62冻结报告，也不因此扩展Issue #65的原定范围。\n",
+    "closedAt": null,
+    "comments": [],
+    "createdAt": "2026-11-03T12:02:00Z",
+    "labels": [
+      {
+        "id": "LA_kwDOVVemXM8AAAADA2ZiKQ",
+        "name": "research",
+        "description": "",
+        "color": "ededed"
+      },
+      {
+        "id": "LA_kwDOVVemXM8AAAADA2ZiKw",
+        "name": "review",
+        "description": "",
+        "color": "ededed"
+      }
+    ],
+    "milestone": null,
+    "number": 65,
+    "state": "OPEN",
+    "stateReason": "",
+    "title": "Pilot B｜补充独立译审：B §15与B §§21–27连续中文读本",
+    "updatedAt": "2026-11-04T19:14:19Z",
+    "url": "https://github.com/Urizums/edit-Philosophy-book-adaptation/issues/65"
+  },
+  {
+    "assignees": [],
+    "author": {
+      "id": "U_kgDODTwsxA",
+      "is_bot": false,
+      "login": "Urizums",
+      "name": "MintCat"
+    },
+    "body": "## 角色与任务\n\n邀请**未参与M3–M7作者侧写作/修订**的审读者，对当前新版中文精读做独立全文阅读。**本Issue目前是待领取的审读任务，不代表审读已经发生或已分配给任何人。**\n\n**唯一第一步入口**：[M7新版全卷READER-V1.md](https://github.com/Urizums/edit-Philosophy-book-adaptation/blob/review/lebon-M7-editorial-qa-20261104/books/le-bon-1895/06-reader/READER-V1.md)，及[不泄漏作者具体结论的审读说明](https://github.com/Urizums/edit-Philosophy-book-adaptation/blob/review/lebon-M7-editorial-qa-20261104/books/le-bon-1895/06-reader/M7-INDEPENDENT-READING-PACKET.md)。\n\n先从序言读到最后后记，形成**第一版独立意见**并提交到本Issue，记录实际读了哪些章节和对照了哪些原典/影印页。**在第一版提交之前不要查看**本轮作者侧`M7-CURRENT-EDITION-QA.md`、M3–M6研究报告、修订日志、CORE-TENSIONS-ATLAS、过往Issue #50的审稿意见或PR #71的评语；若早已看过须如实注明，不得自称盲审。\n\n提交内容至少涵盖：阅读性和叙事连续性、是否忠于1895法文原作者的强弱与自限、历史性的race/性别/等级表述是否获得现代评价分层、接受史是否混同出版先后与思想借用、书末与三卷之间有没有论证跳跃、需修事实错误与可有界保留缺口。给出准确章或段号，优先提供可直接替换的修订建议。\n\n## 第二阶段（首读报告提交之后）\n\n再核M7作者侧QA、M6证据整合账、X02（PR #46）/X03（PR #47）研究和现有修订日志。首读报告应当保留，不得为了符合作者既有观点而覆盖；可另发第二阶段复核。\n\n## 停止与限制\n\n本项目正文PR串为 #45→#67→#68→#69→#70→[作者侧M7修订PR #71](https://github.com/Urizums/edit-Philosophy-book-adaptation/pull/71)，全部保持Draft；Issue #50属于旧版审读。不能因为本文建立便声称新稿已完成独审。除非用户另行明确要求，不得自动Ready或Merge。\n\n**禁止**创建、启用、触发、重跑或运行GitHub Actions/CI；禁止改冻结N01–N32；历史史料缺口有界记录，不要求全部清零才形成一份可用的独立阅读意见。",
+    "closedAt": null,
+    "comments": [
+      {
+        "id": "IC_kwDOVVemXM8AAAABiq3ZfA",
+        "author": {
+          "login": "Urizums"
+        },
+        "authorAssociation": "OWNER",
+        "body": "## 人类独立首读执行卡（固定版本：M7当前稿）\n\n**推荐审读者**：未参与M3–M7作者侧写作、修订、PR讨论的人。项目负责人本人可以做读者体验验收，但因已参与项目讨论，不能把自己的阅读标为独立盲审；本轮作者代理也已经看过作者侧QA和修订记录，不能代替独立盲审。\n\n### 固定版本\n- 全卷：[`READER-V1.md`（commit `2c75cff63210f8c3af083d5686bb8637e5c3f644`）](https://github.com/Urizums/edit-Philosophy-book-adaptation/blob/2c75cff63210f8c3af083d5686bb8637e5c3f644/books/le-bon-1895/06-reader/READER-V1.md)\n- 无作者答案的说明：[M7-INDEPENDENT-READING-PACKET.md](https://github.com/Urizums/edit-Philosophy-book-adaptation/blob/2c75cff63210f8c3af083d5686bb8637e5c3f644/books/le-bon-1895/06-reader/M7-INDEPENDENT-READING-PACKET.md)\n- 首读报告提交位置：本Issue #72。\n\n### 首读TODO\n1. [ ] 记录开始时间、使用的commit、是否见过项目讨论/作者结论。\n2. [ ] 按顺序读完序言、导论、三卷正文（13章，第二章分上下篇）及最后研究性后记；不要只抽读。\n3. [ ] 读到疑点时先记章节/段落/原文位置，不急着查看作者的解释。\n4. [ ] 至少核三处高风险原文：标注实际读了法文原印页、法文电子转录、译文还是二手研究；不可把摘要说成全文。\n5. [ ] 检查开篇吸引力、全书叙事连续性、概念定义、原作者语气强弱、正面论证与反例、历史性race/性别/阶层断言的现代分层、思想史年代与影响链、结尾是否回答前文问题。\n6. [ ] 给每项发现标级：必修事实/引文错误；应改论证或阅读体验；可有界保留的史料缺口。\n7. [ ] 先提交第一版报告，再看作者QA、M3–M6报告、X02/X03、修订日志；第二阶段意见另行追加，不覆盖首读。\n8. [ ] 最终给出“需大修／需定向修改／可进入出版测试”之一，并说明读过的范围与未核项目。\n\n### 注意事项\n- 首读前不要打开PR #71的diff/讨论、`M7-CURRENT-EDITION-QA.md`、`M7-LINK-AND-CHRONOLOGY-AUDIT.md`、`V1-REVISION-LOG.md`、`CORE-TENSIONS-ATLAS.md`、M6证据整合账、旧Issue #50审稿意见。\n- 不要求把所有史料缺口清零；只把会改变核心判断、引文准确性或读者理解的缺口列为必修。\n- 不要为了“独立”而刻意反对作者；允许报告没有发现问题，但要说明检查范围。\n- 第一版提交前不要把读者之间的意见互相传播，以免彼此污染。\n- 不改冻结N01–N32；不运行或触发任何GitHub Actions/CI；不将Draft改Ready或合并main。\n\n**注意**：如果审读者此前已经看过作者侧材料，应如实标注为“知情审读”，仍然有价值，但不称盲审。",
+        "createdAt": "2026-11-04T03:19:38Z",
+        "includesCreatedEdit": false,
+        "isMinimized": false,
+        "minimizedReason": "",
+        "reactionGroups": [],
+        "url": "https://github.com/Urizums/edit-Philosophy-book-adaptation/issues/72#issuecomment-6621616508",
+        "viewerDidAuthor": true
+      }
+    ],
+    "createdAt": "2026-11-04T00:52:03Z",
+    "labels": [],
+    "milestone": null,
+    "number": 72,
+    "state": "OPEN",
+    "stateReason": "",
+    "title": "[Le Bon V1][M7] 新版全卷独立首读：先交未受作者修订记录影响的审稿意见",
+    "updatedAt": "2026-11-04T03:19:38Z",
+    "url": "https://github.com/Urizums/edit-Philosophy-book-adaptation/issues/72"
+  },
+  {
+    "assignees": [],
+    "author": {
+      "id": "U_kgDODTwsxA",
+      "is_bot": false,
+      "login": "Urizums",
+      "name": "MintCat"
+    },
+    "body": "## 身份和边界\n\n本Issue不是PR #66作者侧研究的延续写作，而是**新的独立审查轨道**，审稿人不得参与K97–K101的创作。目的是不依赖作者结论，评估康德1786《自然科学的形而上学初始根据》力学三法则的有效性，特别是质量—运动量度量的循环与作用反作用相等的证明。\n\n**本任务不属于Issue #65**（仅限B §15、B §§21–27的补充盲译），亦不修改PR #62已冻结第一阶段报告。\n\n## 第一阶段：严格独立原典先读（冻结前）\n\n允许：Bonner Kant-Korpus AA IV537–551德文数字原典；《纯粹理性批判》A/B版三条经验类比B224–265、B278脚注、B288–294必要原典（只为追溯源头，不提前接受作者评价）；必要的**自行独立检索**的学术全文，来源和真实阅读范围必须记明。\n\n禁止在第一阶段看：\n- `02-research/pilot-b-k101-mechanics-proof-chain-and-countermodels.md`\n- `02-research/pilot-b-k102-mass-measurement-vs-equal-reaction-proof.md`\n- `02-annotations/pilot-b-general-note-and-metaphysical-foundations-matter-realization-k100.md`\n- `02-research/pilot-b-integrated-mainline-proof-map.md`\n- PR #66讨论/作者侧HANDOFF/TODO/审计结论；\n- 任何「先给你作者答案」的历史报告。\n\n**需独立判断并提交冻结报告：**\n1. AA IV540的「定义／应用」解释是否充分避开物质量与运动量的恶性循环？\n2. AA IV541第一力学法则在一般实体持存前提上真正新增了哪些物质领域的量化规定？\n3. AA IV543「外部原因」是否只凭物质作为外感官对象的概念即可获得？对照惯性括注。\n4. AA IV544–547的相对运动、反质量比分配和运动量相等，能否非循环地推出等量作用—反作用？脚注是否提供真正独立理由？\n5. AA IV548–550对原初排斥/吸引、运动转移的批评能否补足实际动力因果机制？\n6. 若要反对，构造能够满足被接受前提但不满足目标结论的真正反模型；若赞成，明确哪条桥梁及其原典锚点完成证明。\n\n第一阶段报告给出句锚（AA IV页/行）、原文义译、P/IP/B/C、最强辩护和最强反例、通过/部分通过/失败/证据不足，并明确版本与数字转录等级。报告**先冻结**，不回写为作者判断。\n\n**新增长期盲审禁读文件：** `02-research/kant-natural-science-retrospective-critical-appraisal-k104.md`（作者侧现代科学负面评估；第一阶段绝对不能预读）。\n**新增长期盲审禁读文件：** `02-research/kant-natural-science-primary-text-audit-k105.md`（作者侧AA IV/AA V原典校正与自然科学批评；第一阶段绝对不能预读）。\n\n**新增第一阶段禁读：** `02-research/pilot-b-k106-mathematical-construction-space-time-and-modern-geometry.md`；以及K106作者侧proof map §26与HANDOFF（数学/几何/相对论作者研究，冻结独立意见后才能阅读）。\n\n## 第二阶段：对照与定向修订建议\n\n冻结后才允许读K100、K101、主线proof map及PR #66，逐条比较而不修改已冻结独立意见。特别核查MC-01、MC-08/09和三个反模型的充分性。补充提交「采纳/修正/拒绝/未决」对照表。\n\n## 交付、状态及验收\n\n- 当前状态：**UNASSIGNED / REVIEW_NOT_STARTED**；Issue创建本身不等于已有真实独立审稿。\n- 独立审读者完成两阶段后提供PR/文件入口、所读原典范围、实际独立结果与未解证据。\n- 1786原印影像未目视，不得用AA IV数字转录称校勘完成。\n- 不创建、启用、触发、运行GitHub Actions/CI；不合并任何Draft PR；不得污染Issue #65。\n\n\n**K107新增第一阶段禁读（2026-11-04）：** `02-research/pilot-b-k107-formal-intuition-geometry-time-network.md`（作者侧B§26形式直观与第三类比论证研究，含Raysmith/Onof学术竞争结论及相对论反模型），以及其在`02-research/pilot-b-integrated-mainline-proof-map.md` §27、`02-annotations/pilot-b-integrated-a-b-reader-v1.md`中新添的作者侧导读内容和HANDOFF。指定独立原典/译文审稿人第一阶段必须先凭原典独立冻结意见，之后才能与这些作者研究材料核对。**不扩展**Issue #65原指定B§15与B§§21–27中文译文范围；不修改PR #62已冻结意见。\n\n\n**K108作者侧研究第一阶段禁读（2026-11-04）：** `books/kant-critique-of-pure-reason-1781-1787/02-research/pilot-b-k108-original-space-vs-figurative-synthesis-and-causal-network.md`。含Raysmith/Onof全文争论作者判断、B258–262光传播迟滞反模型与TIME-GATE的作者裁决。独立译审/哲学审稿人的第一阶段仅可读各自Issue既定原典/指定译文，须先冻结原创意见；同样禁止新增的proof map §28、集成读本K108注、HANDOFF中的作者判断。**不扩展该Issue第一阶段材料或任务范围**；PR #62冻结意见不改。\n\n\n**K109作者侧原典自译与论证研究第一阶段禁读（2026-11-04）：** `books/kant-critique-of-pure-reason-1781-1787/02-research/pilot-b-k109-third-analogy-light-and-retarded-signal-translation.md`。含B256–262作者侧连续句义自译、对Watkins/Al-Fadli/Bardon的对比及远隔同步判断。独立审读第一阶段必须先仅凭本Issue既定原典/译文冻结独立意见，不得提前阅读K109、proof map §29、集成读本K109注或HANDOFF/ACCEPTANCE中的作者侧结论。Issue #65原指定范围和PR #62已冻结报告均不修改。\n\n\n**K110作者侧研究第一阶段禁读（2026-11-04）：** `books/kant-critique-of-pure-reason-1781-1787/02-research/pilot-b-k110-mfns-action-reaction-and-distant-synchrony-audit.md`。另禁读主线proof map §30、集成读本K110作者侧导航、HANDOFF/ACCEPTANCE-LOG中的K110结论。包含AA IV508–550原典分析、Al-Fadli 2024瞬时配置数学批评及G1–G5非循环审查；请独立审读者先按本Issue原先限定原典与指定译稿形成并冻结第一轮独立意见，之后才可开放作者侧对照。**不改变本Issue原有审读范围和PR #62冻结报告。**\n\n\n**K111作者侧图形/力学论证第一阶段禁读（2026-11-05）：** `books/kant-critique-of-pure-reason-1781-1787/02-research/pilot-b-k111-mfns-original-figure-and-collision-countermodels.md`。内含1903学院版图形的作者侧核读、AA IV549弹性碰撞证据、K110明示勘误与K102 IP-EQ质量加权独立性评估；同时禁读proof map §31、集成读本K111作者导读和HANDOFF/ACCEPTANCE-LOG结论。请保持本Issue原有的允许材料范围，独立审读者应先不接触作者分析、独立形成并冻结第一阶段意见，再进入作者对照阶段。**不修改Issue #65专属审读任务内容或PR #62冻结报告。**\n\n\nK112独立审稿隔离补充（2026-11-05）：第一阶段不要预读作者侧研究 `02-research/pilot-b-k112-dynamics-force-equality-to-mechanics-proof.md` 或 proof map §32、HANDOFF、验收中的相关结论。待独立意见冻结后才进入作者材料对照；原有允许材料及任务范围不变。\n\nK113续接限制：独立第一阶段请勿查阅作者侧文件 `02-research/pilot-b-k113-third-analogy-to-equal-force-axiom-independence.md`、proof map §33及相应HANDOFF结论；先冻结个人原典审读意见，再进入作者材料对照。\n\n**K114独立审稿第一阶段隔离（2026-11-05）：** 在审稿人只读获准原典、独立形成并冻结第一轮意见之前，不得预读作者侧文件 `books/kant-critique-of-pure-reason-1781-1787/02-research/pilot-b-k114-contact-boundary-stress-vs-reaction-proof.md`、作者侧主线proof map §34、集成读本K114导航及HANDOFF/ACCEPTANCE-LOG相关结论。冻结后的第二阶段方可对照；既有允许原典、独立审查要求和证据等级不变。K114作者侧研究不能冒充1786原印校勘或独立哲学审稿通过。\n\n\n**K115独立审稿第一阶段隔离（2026-11-05）：** 第一阶段独立审读者不得预读作者侧文件 `books/kant-critique-of-pure-reason-1781-1787/02-research/pilot-b-k115-mechanical-third-law-scope-cm-frame-oblique-rotation-audit.md`、proof map §35、集成读本K115导航及相应HANDOFF/ACCEPTANCE-LOG结论。必须先独立阅读获准原典、形成并冻结第一轮判断，再进入第二阶段作者材料对照；不得改变本Issue原有允许材料范围，也不得将作者侧研究冒充独立审稿通过。\n\n\n**K116独立审稿第一阶段隔离（2026-11-05）：** 第一阶段独立审读者不得预读作者侧文件 `books/kant-critique-of-pure-reason-1781-1787/02-research/pilot-b-k116-psr-reciprocity-equal-share-and-absolute-space-development-audit.md`、proof map §36、集成读本K116导航及相应HANDOFF/ACCEPTANCE-LOG结论。应先独立核读获准原典、形成并冻结自己的第一轮意见，再进入第二阶段作者材料对照；不得改变本Issue原有允许材料范围，也不得将作者侧研究冒充独立审稿通过。\n\n\n**K117独立审稿第一阶段隔离（2026-11-05）：** 第一阶段独立审读者不得预读作者侧文件 `books/kant-critique-of-pure-reason-1781-1787/02-research/pilot-b-k117-absolute-space-cosmic-centre-rotation-dependency-audit.md`、proof map §37、集成读本K117导航及相应HANDOFF/ACCEPTANCE-LOG结论。必须先独立核读获准原典并冻结第一阶段意见，再进入作者侧第二阶段对照；不扩大本Issue范围，不冒称作者研究为独审通过。\n\n\n**K118作者侧研究第一阶段禁读（2026-11-05）：** `books/kant-critique-of-pure-reason-1781-1787/02-research/pilot-b-k118-newton-corollaries-kant-reciprocity-and-global-com-audit.md`。另禁读主线proof map §38、集成读本K118导航、K118相关HANDOFF/ACCEPTANCE-LOG作者结论。第一阶段独立审稿人必须先按本Issue既定允许材料范围独立形成并冻结意见，再进入第二阶段作者材料对照；不得把作者侧K118研究算作独立审稿通过，也不改变本Issue原有任务范围。\n\n**K119作者侧研究第一阶段禁读（2026-11-05）：** 第一阶段独立审读者不得预读作者侧文件 books/kant-critique-of-pure-reason-1781-1787/02-research/pilot-b-k119-dynamics-action-reaction-solicitation-oblique-angular-momentum-separability-audit.md、主线proof map §39及K119相关HANDOFF/ACCEPTANCE-LOG作者侧结论。K119包含AA IV548–551动力学等量法则、Solicitation与Newton II、斜向运动合成、角动量条件推导及两体可分离性分析。请继续严格按本Issue原有允许材料范围独立阅读、形成并冻结第一阶段意见，再进入第二阶段作者材料对照；不得把K119作者侧成果算作独立审稿通过，也不扩大本Issue原有任务范围。\n\n**K120作者侧研究第一阶段禁读（2026-11-05）：** 第一阶段独立审读者不得预读作者侧文件 books/kant-critique-of-pure-reason-1781-1787/02-research/pilot-b-k120-independent-force-measure-and-solicitation-bridge-audit.md、主线proof map §40及K120相关HANDOFF/ACCEPTANCE-LOG作者侧结论。K120分析AA IV537–541、547–552的质量/运动量、称重、Sollicitation及Newton Definitions I–VIII/Law II量值结构。请继续严格按本Issue原有允许材料范围独立阅读、形成并冻结第一阶段意见，再进入第二阶段作者材料对照；不得把K120作者侧成果算作独立审稿通过，也不扩大本Issue原有任务范围。\n\n**K121作者侧研究第一阶段禁读（2026-11-05）：** 第一阶段独立审读者不得预读作者侧文件 books/kant-critique-of-pure-reason-1781-1787/02-research/pilot-b-k121-weighing-calibration-and-reciprocity-independence-audit.md、主线proof map §41及K121相关HANDOFF/ACCEPTANCE-LOG作者侧结论。K121分析AA IV540–541称重/天平校准、互惠抵抗、机械第三定律依赖，并对照Newton Definition I/VIII与Book II Prop XXIV、Book III Prop VI。请继续严格按本Issue原有允许材料范围独立阅读、形成并冻结第一阶段意见，再进入第二阶段作者材料对照；不得把K121作者侧成果算作独立审稿通过，也不扩大本Issue原有任务范围。\n\n**K122作者侧研究第一阶段禁读（2026-11-05）：** 第一阶段独立审读者不得预读作者侧文件 books/kant-critique-of-pure-reason-1781-1787/02-research/pilot-b-k122-third-law-proof-mass-ratio-independence-audit.md、主线proof map §42及K122相关HANDOFF/ACCEPTANCE-LOG作者侧结论。K122分析AA IV544–549第三机械定律证明，区分共同体原则、相对关系变化、绝对速度分配、等量反向运动量与力值等量；并对照Stan 2013、Watkins 1997/1998/2019、Messina 2022及Hellwag信。请继续严格按本Issue原有允许材料范围独立阅读、形成并冻结第一阶段意见，再进入第二阶段作者材料对照；不得把K122作者侧成果算作独立审稿通过，也不扩大本Issue原有任务范围。\n\n**K123作者侧研究第一阶段禁读（2026-11-05）：** 第一阶段独立审读者不得预读作者侧文件 books/kant-critique-of-pure-reason-1781-1787/02-research/pilot-b-k123-space-equitability-and-dynamical-equality-audit.md、主线proof map §43及K123相关HANDOFF/ACCEPTANCE-LOG作者侧结论。K123分析AA XI241–247 Hellwag/康德往返信、AA II133–135、CPR B293/AA III201、Prolegomena §38/AA IV320–322、RL AA VI232–233及Messina 2022空间均衡解释；区分第三类比、B293空间条件与1791信中的量值等同主张。请继续严格按本Issue原有允许材料范围独立阅读、形成并冻结第一阶段意见，再进入作者侧第二阶段对照；不得把K123作者侧成果算作独立审稿通过，也不扩大本Issue原有任务范围。\n\n**K124作者侧研究第一阶段禁读（2026-11-05）：** 第一阶段独立审读者不得预读作者侧文件 books/kant-critique-of-pure-reason-1781-1787/02-research/pilot-b-k124-third-law-proof-genealogy-1758-1791.md、主线proof map §44及K124相关HANDOFF/ACCEPTANCE-LOG作者侧结论。K124比较1758 AA II017–024、1763 AA II133–134及AA II179/195、1783 Prolegomena §58脚注AA IV357–358、1786 MAN AA IV480–482/544–550、1791 Hellwag信与1797 RL，并核对Stan 2013关于1758/1786连续性及适用范围的解释。请继续严格按本Issue原有允许材料范围独立阅读、形成并冻结第一阶段意见，再进入作者侧第二阶段对照；不得把K124作者侧成果算作独立审稿通过，也不扩大本Issue原有任务范围。\n\n**K125作者侧研究第一阶段禁读（2026-11-05）：** 第一阶段独立审读者不得预读books/kant-critique-of-pure-reason-1781-1787/02-research/pilot-b-k125-1768-1770-transition-to-pure-intuition.md、proof map §45及K125相关HANDOFF/ACCEPTANCE-LOG作者侧结论。本轮研究1768 AA II375–383的Lage/Gegend与不可重合对应物、1770《就职论文》§13–17空间纯粹直观/§16–17形式协调与真实实体交往的区分，并对照KrV A22/B37–A26/B42。继续按Issue原允许材料先独立阅读、冻结意见，再进入作者侧材料对照；不得将作者侧研究视为独立审稿完成。\n\n**K126作者侧阶段性收束与第一阶段禁读（2026-11-05）：** 第一阶段独立审读者不得预读作者侧文件 books/kant-critique-of-pure-reason-1781-1787/02-research/pilot-b-k126-formal-space-to-real-reciprocity-bridge-closure.md、proof map §46及K126相关HANDOFF/ACCEPTANCE-LOG中的作者侧结论。K126只在作者侧比较1770 §16–18、KrV B256–261第三类比、1786 AA IV544–549和1791 AA XI246–247的三层论证：空间形式、现象界真实相互作用、量值等量。作者侧线已阶段性收束、不再自动增加K127；**这不是独立审稿通过**。请严格维持本Issue原有第一阶段允许材料范围与先独立形成/冻结意见、再第二阶段对照作者材料的顺序，不扩大本Issue原先许可的阅读范围。\n",
+    "closedAt": null,
+    "comments": [
+      {
+        "id": "IC_kwDOVVemXM8AAAABjOEpRg",
+        "author": {
+          "login": "Urizums"
+        },
+        "authorAssociation": "OWNER",
+        "body": "## 2026-11-05｜Issue #73 独立盲审调度推进（协调记录，非独立审稿）\n\n**隔离的审稿人唯一入口**（不要把这个 Issue 或此协调评论发给第一阶段审稿人）：  \nhttps://github.com/Urizums/edit-Philosophy-book-adaptation/blob/review/issue73-phase1-blind-dispatch-20261105/books/kant-critique-of-pure-reason-1781-1787/02-reviews/issue73-phase1-independent-blind-dispatch-20261105.md\n\n### 已执行的仓库操作\n- 审稿分支 `review/issue73-phase1-blind-dispatch-20261105` 由 `main` 切出；对比 `main` 只新增上述一份无作者侧裁决的任务包。\n- 创建 `6f0da783`；页码与证据等级修正 `3dd89e04`；章节范围边界修正 `f9c6ea8f`。\n- A/B与AA III页码**不可等号互换**；AA电子转录不是原印目视。\n- 学院版《力学》章始于 AA IV536，下一章从554开始；Issue #73原授权537–551，不擅自扩容。若读至截断边界导致判断不充分，独立审稿人仅登记 `SCOPE_BOUNDARY_QUERY`，等待协调许可。\n- 实际提交后先冻结独立报告 SHA，再准入作者侧对照。当前 `REVIEWER_NOT_ASSIGNED / REVIEW_NOT_STARTED`，不可宣称独立审稿通过。\n- PR #66继续 Draft，未合并；K127不重启；不创建/启用/运行任何 Actions/CI。\n\n### 仅供协调者后续原印版别查证的外部来源候选（第一阶段审稿人禁止先读该段）\n1. Google Books 的 **1786 Hartknoch** 馆藏书目信息（BSB原藏）：https://books.google.ch/books?id=JbUBCWf9elwC 。该页面包含引向另一 `Full view - 1786` 条目，入口 https://books.google.ch/books?id=MnmcfItBLeMC 。**尚未目视目标书页**，状态：`CANDIDATE_1786_SCAN_UNVERIFIED`。\n2. Wikimedia Commons / Internet Archive `10043572bsb` 的书目明确写 **1787**（Riga: Hartknoch）。可供版别差异比照但**不得冒充1786原印**：https://commons.wikimedia.org/wiki/File:Metaphysische_Anfangsgr%C3%BCnde_der_Naturwissenschaft_(IA_10043572bsb).pdf 。\n\n**下一步主要任务：** 由权限合法且未读过作者材料的独立审稿者在隔离环境取得唯一任务包，完成原典核读、证据表和不可回写的首轮冻结报告；协调者核对隔离、证据、提交路径与冻结 SHA，之后进入作者成果逐项对照。\n\n---\n\n### 2026-11-05｜非盲协调者原典/版本核查补充（严格隔离）\n\n- 新增 [AA IV 537–551 全15页数字原典行锚、证明闸口和1786馆藏访问状态登记](https://github.com/Urizums/edit-Philosophy-book-adaptation/blob/research/issue73-nonblind-source-audit-20261105/books/kant-critique-of-pure-reason-1781-1787/02-research/issue73-aaiv537-551-source-provenance-and-proof-gates-20261105.md)，分支 `research/issue73-nonblind-source-audit-20261105`，提交 `a30111f63b8fec131c9fef46f28696583c7ebecd`。\n- 已打开逐页德文数字文本，区分 AA IV540循环回应、IV545–547主论证与脚注、IV548–550动力学说明；这些是**协调者的非盲研究**，绝非独立审稿人的冻结意见。\n- 追查到1786年的奥地利国家图书馆、巴伐利亚相关馆藏Google Books书目，以及法国国家图书馆的1786实物馆藏记录；Google Books的1786全文/PDF尝试得到 **403**，因此1786原印目标页图仍未目视，不升级证据等级。\n- **审稿第一阶段只能获发此前的独立题面直链**。本非盲文件、Issue协调记录、作者侧PR/研究结论均须在第一阶段报告真正冻结后才开放。\n- 独立审稿状态仍 `REVIEWER_NOT_ASSIGNED/REVIEW_NOT_STARTED`。未开启K127，PR #66仍Draft、不合并，未运行Actions/CI。\n\n---\n\n### 2026-11-05｜印刷页图与1786新馆藏核查（非盲、供协调者；勿作为第一阶段题面）\n\n- 非盲审计更新于 `research/issue73-nonblind-source-audit-20261105`，提交 `02994879436270ecf5a879869e0a1bd9aa994c9d`；在原有文件增加 F节，不启动K127，避免重复分散。\n- **实物印刷层级核查进展**：在1903年学院版数字PDF的实际页图中目视 AA IV 536、540、541、545、547，区分正文、跨页断句及547长脚注；证据等级严格为 `AA1903_PRINT_IMAGE_VISUALLY_CHECKED`，**并非1786初版目视**。\n- 新增1786年东京经济大学机构馆藏候选 `11150/1460`，索引列出 `00700000.pdf`（17.02MB）；当前访问502，标记 `PDF_LISTED/PAGE_UNVERIFIED/ACCESS_502`。优先追取原印目标页，而不是将1787版顶替。\n- 新增1909年Buek历史编辑校勘线索：1787同版年份存在不同排印形态；其转述的编辑判断需用印刷字形、装饰、断行、脚注与目标字句逐册独立核验。\n- **盲审隔离照旧**：第一阶段审稿人只收独立任务包入口，不收本Issue或上述协调者研究。Issue仍无审稿人/无冻结报告，PR #66仍 Draft，CI未运行。\n\n\n---\n\n### 2026-11-05｜第3轮非盲来源续查与形式反模型（非第一阶段审稿）\n- 已在原有 `research/issue73-nonblind-source-audit-20261105` 分支追加 G 节，commit `36310ccb635227139f4a6d667c4734f8869b66c4`；没有新增K编号、没有改变独立审稿任务包。\n- **1786原印扫描仍未获得**：东京经济大学 `11150/1460` 仍502；Google Books 1786“全文”条目文本/PDF实际403，EPUB到验证码页；不得把页面标签当作内页取证。\n- 补记1786 first edition拍卖书目与标题页照片（只可证明拍卖目录/题页线索，不能推断目标正文）。\n- 补记Wikimedia Commons 另有1787 Wellcome（`b28738615`）12.62MB/190页影印，但书脊侧多页裁切，另有BSB `10043572bsb` 1787高清候选。**本轮尚未完成两册目标页的逐页实物目视**，没有声称版别对勘已完成。\n- **新增可复现的有限数学测试**：在相对速度固定条件下，参考系变换 `v'_i=v_i-U` 不改变 `v'_A-v'_B`，但 `m_Av'_A+m_Bv'_B` 随U变化。单凭几何相对对称性无法挑出零总动量系；需额外质量独立度量与参考系选择理由。**这不是对第三力学法则本身的反驳**，并已明确区别 `p_A+p_B=0` 和 `Δp_A+Δp_B=0`，留待真实独立审稿人先形成自己的意见。\n- 继续双重隔离：原印页图取证尚未完成；第一阶段独立审稿未开始。PR #66 Draft/未合并，禁止Actions/CI。\n\n\n---\n\n### 2026-11-05｜新一轮量值桥梁测试（非盲；不得作为第一阶段审稿题面）\n\n- 已在现有非盲研究文件增加 **H节**：`research/issue73-nonblind-source-audit-20261105`，commit `ae72f9d2a7fff5f7583baf4741b24337e2f029cf`。\n- AA IV545先以关系互反提出等量运动分担，AA IV546以**反质量比**构造分配，AA IV546:33–36又援引“数学力学”已有推广；AA IV547脚注显式称双方吸引/排斥**等量、反向作用**。各环节现在按 `RELATION→MASS_WEIGHT→FORCE_EQUALITY` 分别标记其前提与需独立证明的桥梁，不能再把几何对称直接写成动量/力等同。\n- 新增比前轮“参考系速度U”更强的**条件反模型**：质量(1,3)，在只有相对位置r作为力律自变量的两体系统中，`(F_A,F_B)=(3kr,-3kr)`与`(2kr,-6kr)`有**完全相同的相对加速度`r''=-4kr`**，却分别满足/不满足`F_A+F_B=0`。因此弱义的“相对运动+双向因果影响”不足以推出力值等同；但如果康德还假定了强互惠/质心守恒，这个条件反例不推翻其完整版论证，必须检验那些额外前提的独立来源。\n- 新发现AA IV514:37–515:4 **更早提到相互作用等量法则**，所以不能断言全书没有前置依据；将核验其为既证结论还是提前使用的法则。此为**非盲协调侧外延来源**，第一阶段审稿不得读。\n- 1903学院版PDF页序84/86再目视；Wellcome 1787整册12.62MB超Web PDF载入限制，目标内页仍未检验；东京1786馆藏仍502。\n- 状态仍是 `INDEPENDENT_REVIEW_NOT_STARTED / 1786_FIRST_EDITION_TARGET_PAGES_BLOCKED`；第一阶段只交付独立题面分支，不交付本Issue或协调侧文件。PR #66 Draft不合并；不启用/执行Actions/CI；不启动K127。\n\n\n---\n\n### 2026-11-05｜AA IV514–515前置引用核查与547非循环桥梁（协调侧非盲）\n\n- 在现有`research/issue73-nonblind-source-audit-20261105`分支扩展研究报告 **I节**。主提交 `902d85ae16a188dee2130a6153894e98ad4d606d`，印刷页图回核补充 `5ae2d67f8cdce05d921d728b851b0b0c21dcc050`；未新建K编号，未改盲审任务包。\n- **原典关键更新：** AA IV514:37–515:4在动力学章节中**提前使用**“相互作用等量法则”，且AA IV515明确称其为**力学运动法则而非吸引力本身的比例法则**。1903学院版排印图像PDF页序53/54已目视对应。此处没有展示等量性的独立证明，所以标为 `EARLIER_APPLICATION_OR_PROLEPSIS`，不能用它直接关闭547的证明缺口。\n- AA IV497/508/511/512支持物质的运动力、原初吸引+排斥、物理接触的相互作用结构；AA IV518支持吸引能力随物质量变化；AA IV536–537明示机械法则以动力学法则为前提。**上述结论不能单凭自身推出两个物体所受力的量值等同。**\n- **补了最强正向辩护**：如独立增加封闭二体系统的共有势能`V(x_B-x_A)`及标准动力学变分方程，则有`F_A=+V'(r)`、`F_B=-V'(r)`。这说明旧H2反模型需要什么额外桥梁才会被排除；但这是现代形式的条件充足性证明，不能冒充康德已给出。\n- 二手交叉定位Stan 2013、Watkins 1998、2000/2001、2019及SEP；Stan/Watkins仅核对公开摘要或引言，**没有冒称全文审读**。下一步重点核实AA IV546“数学力学”引入的具体证明前提，并在原典里找真正独立的强量值桥梁。\n- 状态：`COORDINATOR_SOURCE_QA_PROGRESS`；`1786_INITIAL_PRINT_TARGET_PAGES=BLOCKED`；`INDEPENDENT_BLIND_REVIEW_NOT_STARTED`。本Issue和此非盲报告不可提前给第一阶段审稿人。PR #66保持Draft，不创建或运行Actions/CI。\n\n\n---\n\n### 2026-11-06｜AA IV546 数学力学导入与 Stan 2013 全文验收（协调侧非盲，不得下发给第一阶段审稿人）\n\n- 现有来源审计文件追加 **J节及J7补充**，研究分支 `research/issue73-nonblind-source-audit-20261105`，提交 `518d58174c0c3efc31089f24543700ac47da2e19`、`2b7861a3e301ae89eb0a352fd113d445fe6d8c1e`。只修改原有非盲报告，未新增K编号、未修改隔离盲审题面。\n- **AA IV546:32–37定向核读：** “wie die mathematische Mechanik lehrt”用于将静止目标的碰撞结果推广到运动目标，并随后延伸至牵引；没有明列所引数学命题的独立前提。其具体几何演算是**正面非弹性共同运动**的范例，不能自动充当弹性、斜向、旋转和一般吸引的完整证明。\n- **Newton《原理》运动定律推论III/IV：** Newton路径是 `Law III + Law II → directional momentum conservation → center-of-mass motion`，若把它反用来证明第三定律，须警惕循环；**不能因此断言康德必定引用这一路线**。\n- **Huygens 1669历史路线：** 在牛顿《原理》前已有碰撞、方向性动量守恒与质心运动的不同原理组合；目前根据George E. Smith (2006)的公开全文综述，尚未逐句读1669/1703原印。\n- **Stan 2013 完整PDF已取得、相关498–503页有针对性地阅读，501–503印刷页图目视**，不是仅有摘要。其解释：康德前提是莱布尼茨—赫尔曼—沃尔夫的非弹性碰撞传统，`moving force` 与Newton `impressed force`有区别，作用/反作用的物理量值和对斜向碰撞的扩展仍待证明。竞争性二手解释，不冒充独立审稿判决。\n- **历史新线索：** Stan 2013印刷497页注34记载 Hermann《Phoronomia》(1716) §§218/220以`vis viva`守恒为假设、动量守恒为定理，未使用其Reaction Principle；但**1716原典尚未直接校验**。下一轮应先找这两节原文再判，不能声称“能量守恒自动推出动量守恒”。\n- **前提透明的数值验算：** 对`m_A=1,m_B=3,u_A=4,u_B=0`，完全非弹性得碰后(1,1)、冲量(-3,+3)；弹性得碰后(-2,2)、冲量(-6,+6)。两结果都**在独立假定动量守恒后**计算，仅证明“后速相同”与“第三定律普遍成立”不能同义，并非独立证明守恒。\n- 1786初版目标内页仍未目视；Issue #73无指定独立审稿人/无冻结报告；PR #66仍Draft未合并；不创建/启用/运行Actions/CI。\n\n\n**1716赫尔曼原印定位补充（2026-11-06）**：在相同非盲研究文件J8补记 `f8a1b245d86ea41febc745f58ff3f2be4fc836ce`。独立找到ETH Zürich/e-rara 1716印本（Rar 5519）、德国GWLB的**莱布尼茨藏本，含读者边注及标记**（`Leibn. Marg. 182`）、Wellcome 1716公开数字本及Wikimedia Commons 428页扫描。**仅完成原印馆藏与扫描入口定位，§218/§220实际原印内页未目视，未证实Stan所述前提—定理序列**；下一轮按章节原印印刷页码及节号取证，勿把整书目录当作正文已验。\n\n\n---\n\n### 2026-11-06｜Hermann §§218–224 译注直读与§44前提回溯（协调侧非盲，勿发给第一阶段独立审稿）\n\n- 现有 `research/issue73-nonblind-source-audit-20261105` 分支的审计报告补记 **J9、J10**，提交 `19f9f2bb2bb2b905a64e5469d531643943399df0`、`b0a706314c8edd795cee23785acfd2809d0ab269`。\n- **关键进展：** 直接获得并用PDF截图检查Ian Bruce 2015完整译注（`Phoronomia` Book I Part II Ch VI）§§218–224。§218提出**弹性**碰撞的`absolute power`恒定**假设**；§220命题XXXVII则讨论**完全非弹性**正面碰撞后质心运动不变；§222才以§218假设推弹性碰撞的力/速度平方关系。因此不能直接写成`§218的弹性活力假设→§220非弹性动量守恒`。\n- **§220的实际证明风险**：用`A·AD±B·BD=(A+B)·CD`这样的方向性运动量合成关系确定碰后共同速度；而“共同黏连”本身并不逻辑蕴含这条碰撞守恒等式。应追溯这条**合成/守恒输入**的独立来源，不可仅凭章节将之标注为已证。\n- **§44已追踪**：通过同译者Book I Part I Chs1–2译注附拉丁重排原文，核对印刷页56–57的§44和图5；它是**静力学重心/重量×距离引理**，可定义质心质量加权关系，但不是撞击前后动量守恒的独立证明。\n- **§221斜向扩展**还依赖接触方向分解和无切向反作用的理想化；不能直接推为所有斜向、摩擦、旋转碰撞。\n- **证据等级明确保留**：这些是有原典译文/重排拉丁文的实际阅读，不等于1716原印§218–221目视；Stan 2013注34“守恒定理”作全章概述可留存，但若解释为一条无需前提的直接证明链便超出所见证据。\n- **待办**：1716原印页目标节真正目视；§220上游未明示运动量合成原理的追踪；再与康德AA IV546作用—反作用非循环桥梁比对。Issue #73独立审稿未接手、1786康德目标原印页仍受阻、PR #66保持Draft；不运行GitHub Actions/CI、不启动K127。\n\n\n---\n\n### 2026-11-06｜Hermann §220 拉丁重排与冲量等价性复核（协调侧非盲、严禁提供给第一阶段独立审稿人）\n\n- 同一研究分支 `research/issue73-nonblind-source-audit-20261105` 中的已有审计文件增加 **J11**，提交 `4af9b65bfc25a16be3f69971a53ed0031dbec1cc`。\n- **实质新证据**：目视2015年Ian Bruce整理的赫尔曼《Phoronomia》第六章重排拉丁文第229–231页（PDF页16–18），确认§218的弹性体绝对力守恒标为`HYPOTHESIS`，§220的非弹性体定理之证明则**先输入**`pro ratione inertiae materiae`的惯性比例和合成量值规则；原文自述 `quantitate motus aequali ... aggregato`。2015年的拉丁**重排**不是1716原印影像，不能作为原印校勘通过。\n- **数学更强结论（适用范围严格限于固定质量、封闭二体、完全非弹性黏合碰撞）**：令碰前`u_A,u_B`、碰后共同速度`w`，`(m_A+m_B)w=m_Au_A+m_Bu_B` 与 `m_A(w-u_A)=-m_B(w-u_B)` **互为等价式**。所以如果§220一开始即采用第一式/等价的惯性比例原则，它在此类碰撞中已承载“双方动量变化等量反向”的实质强度；不能把该代数操作算成从无关前提出发的独立证明。\n- **限制**：这种条件等价性不证明整套康德第三力学法则“循环已定案”；赫尔曼全书是否有独立动力学依据仍未穷尽检索，康德是否确曾直接引用赫尔曼此节也无直接证据。1716原印§218–221内页影像仍未目视。\n- 下一轮优先取1716原印目标页和赫尔曼惯性/动量合成的上游依据，之后与AA IV546数学导入逐条比对；依然不启动K127、不改PR #66、不运行Actions/CI。Issue #73独立盲审仍无指定审稿人，不能抢先宣称独立验收。\n\n\n---\n\n### 2026-11-06｜1716原印扫描OCR页码定位与§220拉丁校勘（非盲协调记录，第一阶段审稿不得预读）\n\n- 在原`research/issue73-nonblind-source-audit-20261105`分支同一研究文件中新增`J12`节（提交`47e0c11d774497d66a2cc36da582bb7d2f5c8bce`），不增加K编号。新获取1716年University of Michigan／Google原书扫描的Internet Archive OCR全文，而非译者重排文本本身： https://archive.org/stream/phoronomiasived01conggoog/phoronomiasived01conggoog_djvu.txt\n- **原印印刷页码文字定位**：§44第13–14页；§§217–219第112–113页；**§220第114页**；**§221第115页**；§222第115–116页。此处确定的是`1716_SCAN_DERIVED_OCR_PRINT_PAGINATION`；**没有成功打开1716原印目标扫描页图，所以仍非`ORIGINAL_PRINT_VISUALLY_CHECKED`**。\n- 将原扫描OCR与Ian Bruce 2015双语PDF拉丁重排的§220实际截图对照。两个来源均显示`pro ratione inertiae materiae`和黏连整体运动量等于碰前方向性运动量和/差的原则。该原则并非英文译者自造，但其**动力学独立依据还需查证**，§44静力学质心恒等式不能自行给出碰撞守恒。\n- 发现2015双语PDF拉丁重排`PROPOSITIO XXXVIII`段首有`211.`的**疑似排版错误**；同PDF英译对应`221.`，1716扫描OCR原书第115页亦记`221.`。分类`RETYPE_TYPO_CANDIDATE`，原印页图未目视。\n- 下一步只追1716原印**13–14／112–116页扫描影像（尤其114–115页、图48–49）**与§220上游惯性比例依据；独立审稿仍未启动，PR #66 Draft不合并，不启用或触发Actions/CI。\n\n\n---\n\n### 2026-11-06｜Hermann §11–12与附录378–379上游桥梁（非盲协调者记录；不得下发第一阶段审稿）\n\n- 原有`research/issue73-nonblind-source-audit-20261105`分支同一文件增加**K节/K5节**：提交`8528aa0ee04a86e46c412fd2c463471a8b088e8d`、`6037a675740e860d4ec9e2f5716e127b467a15d9`。无需新K编号，不改独立审稿任务包。\n- **新原印文本取证**：ETH Zurich/e-rara的1716《Phoronomia》`Praenotanda` PDF (1332471)原印第3页及`Appendix` PDF (1332499)原印第378–379页，均已读取扫描PDF可提取文本，并与Ian Bruce 2015拉丁重排/英译对照。**e-rara目标页截图请求超时，不能写成1716原印页图已目视**。\n- §11介绍 `vis inertiae` 为被动抵抗并据正面撞击说明不可忽略；§12**明确陈述**每一作用都有等量反向反作用。附录I又**明说作者自认法则由§11推出、在§12提出**。\n- 附录378–379明确区分物体所具有的总力与实际`actio`：后者是施动者实际用于克服受动者抗拒的部分；作用/反作用的量值等同被表述为**施动者失去多少、受动者获得多少**。这为§220所用的碰后运动量合成输入找到**文本上的明示上游原则**。\n- **关键哲学缺口仍开放**：`有抵抗/双向改变`并不凭自身严格推出`被转移量值相等`；赫尔曼已提出概念性辩护，但其是否为非循环的独立量值定理需继续验收。Stan 2017全文支持莱布尼茨式主动/被动区别，不能直接把赫尔曼`transferred force`归为现代瞬时牛顿力/冲量。\n- **工作边界**：这既不证实康德AA IV546直接调用Hermann，也不构成Issue #73独立审稿完成。Issue依旧没有审稿人冻结报告；PR #66继续Draft，K127不启动，Actions/CI不运行。\n\n\n---\n\n### 2026-11-07｜原印页图目视与等量概念—动量差异（非盲协调者；第一阶段独立审稿者不得预读）\n- 已将本轮真实取得的1716年原印扫描页图和论证辨析合并至既有非盲审计文件**L节**，分支 `research/issue73-nonblind-source-audit-20261105`，commit `9d3f423dc4b75071599c39fbaf16bf70d00a3fb3`；不增加K编号、不修改盲审题面。\n- 证据等级真实提升：**ETH Zürich／e-rara Rar 5519 的1716原印页3、4、378、379均已实际以PDF截图目视**。PDF分别为 `1332471.pdf` 0基p3/p4、`1332499.pdf` 0基p1/p2；此前“上述原印页图目视未完成”的历史说法现已过时。**原印第114–115页（§§220–221）仍未目视**。\n- p3的§§11–12：被动抵抗→提出作用反作用等量；§13–14开始区分力量的强度和物质量。p378–379附录：作者自认§12由§11引出，明确 `vis corporis≠actio`；后者为总力中实际用于克服抵抗的部分，并用施动者损失与受动者获得量解释等量。\n- **新增可复现的量值辨析测试**：质量1和3、碰前速度4和0、完全非弹性碰后共同速度1时，`Δp=(-3,+3)`，但`Δ(mv²)=(-15,+3)`，机械活力总量减少12。若直接把附录`virium`叫作双方全部`mv²`损益，就与非弹性案例冲突；然而作者可能只指“实际传递的作用份额”，所以这**不能作赫尔曼理论被否定的判决**。真正未闭合的是`actio/vis/quantitas motus/vis viva`之间的独立定义、测量与证明桥梁。\n- 重点后续为 `GATE-VIS-01` 四术语量值桥梁及 `GATE-SCAN-220` 原印p114–115/图48–49。**Issue #73无真实独立审稿冻结意见**；PR #66保持Draft，未运行或触发Actions/CI，K127暂停。\n\n\n---\n\n### 2026-11-07｜赫尔曼四量对照、回复系数连续谱和Kant三类等量（协调侧非盲；第一阶段独立审稿不得读）\n\n- 在唯一既有的非盲研究文件 `research/issue73-nonblind-source-audit-20261105` 中追加 **M节**，提交 `8b33a78e1a16893105e971cb47be3f82956dd451`。未添加新的K编号、未修改盲审题面。\n- **完成 GATE-VIS-01 的“术语核对”部分，但保留非循环量值桥梁开放**。追溯原印 §7–10 的`vis viva/vis mortua/solicitatio`，§11–12/附录的`vis inertiae/actio/reactio`，2015双语章VI §215–219的`vis absoluta`（重力下可上升高度、质量加权；弹性碰撞绝对力不变是§218**假设**），§220的方向性`quantitas motus`。这些不同术语不能不加定义等同于`F`、`∫Fdt`、`mv`、`mv²`。\n- 新增**弹性程度连续谱数学测试**：在现代模型、已给定动量守恒与回复系数`e∈[0,1]`、`m=(1,3),u=(4,0)`下，`v=(1-3e,1+e)`、`Δp=(-3(1+e),+3(1+e))`、`Σmv²=4+12e²`、相对初态的活力损失`12(1-e²)`。故方向性冲量互反与`vis absoluta/vis viva`的弹性守恒**不是同一假设**；不可反过来宣称“因为该模型动量守恒，所以已经独立证明康德第三定律”。\n- 对康德 AA IV545–547 分成**相对关系互反、动量变化互反、实际作用力瞬时互反**三个不同证明目标。赫尔曼的`actio`在语义与操作量值上均不能未经独立桥梁直接替换三者。\n- **取证界限**：原印1716 p3及附录pp378–379已用e-rara PDF截图真实目视；§§220–221的原印pp114–115与图48–49**仍未目视**。2015双语重排§218–221英译/拉丁页图已再次目视，不冒充原印。\n- Issue #73独立审稿仍无指定审稿人和冻结报告；PR #66依旧Draft未合并；K127暂停，禁止GitHub Actions/CI。\n\n\n---\n\n### 2026-11-07｜图版与正文的双轨原印校勘（非盲；第一阶段审稿人不得预读）\n- 既有分支`research/issue73-nonblind-source-audit-20261105`原文补充**N节**，提交`8f478b2cbb3d9adb4334e331a2b4a65aca1eee50`，不改盲审任务包、不增K编号。\n- **新证据**：1716年原书并非图48/49都印在正文第114–115页。GWLB莱布尼茨藏本`Leibn. Marg.182`明确编目**12张独立折叠图版No.1–12**及`In Figuris Supplenda`（图版补遗），Wellcome同版藏本亦著录12张折叠图版；2015年Ian Bruce称从根特馆藏图版资料重绘全部160幅图，并提醒原版排印/图示错误。**No.1–12是版张号、Fig48/49是单幅图号**，不得混同。尚未确认Fig48/49在哪一张折叠版、补遗是否涉及它们，不能虚报校勘完成。\n- 从而把此前`1716 original p114–115 and figs48–49`这一含混事项细分为 **T114/T115（文字+公式实际原印目视）、PL48/49（原印折叠版号及线条标注）、ERR（In Figuris Supplenda是否改图）** 三个独立取证门槛。2015重绘图只作为编辑见证。\n- GWLB`Praenotanda`阅览器入口页序29，推算p114可能在扫描页142，但**只是未经目视验证的页码偏移假设**，绝不登记为真实映射。本轮成功打开一个GWLB第434页单页PDF但截图仅为空白衬页，不是目标页。\n- 当前真实进展：书籍结构与校勘任务分流**完成**；1716原印正文114–115与具体图版补遗**未完成**。Issue #73仍未指派独立审稿人，PR #66保持Draft、未合并；不创建/执行GitHub Actions/CI，K127继续暂停。\n\n\n**第三定律三种表达的历史等价关系（新增N5补充）**：参照Stanford Encyclopedia《Newton's Principia》§5，牛顿在理论形成时将局部作用反作用、整体动量守恒、共同重心运动保持视为相关框架内的**逻辑等价**候选，最终采用局部力律，并将其余作为推论。因此，Hermann §220就算没有**点名**Reaction Principle，只要其合成动量或质心不变等式本身未从独立基础推出，也不能把“避开了定律名称”误认为“证明独立”。同一非盲文件N5已提交`2d7e84289f90e709676b14b3af1fd6d1e45e8981`；此是竞争性二手史学核对，**不是康德/赫尔曼本人已证的历史引用关系**。独立盲审隔离/PR #66 Draft/CI禁用不变。\n\n\n---\n\n### 2026-11-07｜§221斜向图式关键限定（协调侧非盲，勿污染独立审稿）\n- 本轮续查后在原非盲研究文件增加**O节**，分支`research/issue73-nonblind-source-audit-20261105`，提交`18ee083a2b2d9ce0b7e49bd0059b5dd961998877`。\n- **正文/图式的新解释更正**：再次截图核对Ian Bruce 2015双语重排中§220 Fig48和§221 Fig49；§221仅对沿**接触法向**的相对碰撞做非弹性合并，其**切向分量各自保留**，碰后两物体整体速度`Dα`与`Dβ`仍可不同，**不能写成二维完全黏连**。\n- 现代矢量推导明确分列`H-t: Δp_i^t=0`（§221光滑碰撞的独立前提）与`COMP-n: (m_A+m_B)w_n=m_Au_A^n+m_Bu_B^n`（§220输入）；**向量总动量守恒是两者共同的条件结果**，而非纯几何证明。示例`m=(1,3),u_A=(4,2),u_B=(0,-1)`，`v_A=(1,2),v_B=(1,-1)`，后速不同，动量变化`(-3,0),(+3,0)`。\n- 额外发现BEIC意大利1716原书数字馆藏`DIGITOOL101545`明确把`[Tabulae]`和`Errata corrige`分列；仅作为**独立馆藏候选**。目前1716原印正文p114–115、折叠图版Fig48/49、`In Figuris Supplenda`正文依然**未成功目视**，不得升级验收。\n- 独立审稿仍然先冻结再对照；PR #66保持Draft，K127暂停，GitHub Actions/CI不运行。\n\n\n---\n\n### 2026-11-07｜Poleni 1729 同时代引用Hermann p115的原印页图验收（非盲协调者，禁止第一阶段审稿人预读）\n\n- 已在同一非盲审计文件新增**P节**；分支 `research/issue73-nonblind-source-audit-20261105`，commit `80211020e33bc4b56a9ddd6134811bea02b5cd48`；未改盲审题面/既有PR。\n- **新的直接历史证据**：Giovanni Poleni，*Epistolarum mathematicarum fasciculus*（1729）相关书信§16，原印明确写`Hermannus in Phoronomia pag. 115`，同句还引用Johann Bernoulli (1727)、Christian Wolff《Mechanica》、G. J. 's Gravesande (1711)。该段在对比Newton/Leibniz物理力学、软物质压痕实验及碰撞定理的语境中。**本轮已实际打开并目视ETH e-rara原印单页影像** `https://www.e-rara.ch/zut/download/webcache/304/1259127`，并核对 `https://www.e-rara.ch/zut/content/pagetext/1259127` 的相关OCR；不是仅现代二手引用。整册原印PDF37MB无法在Web截图接口载入，不能把单叶验收误写为全册验收。\n- 此证据将`Hermann §221 1716碰撞论证在18世纪数学争论中真实流通`提升为**同时代文献直接指名页号**。但**未证明康德1786直接阅读Hermann §221**、未证明Poleni认可图49的全部条件、更未解决§220`COMP`非循环来源。\n- GWLB藏本结构的`In Figuris Supplenda`目录入口指向数字阅览页序431；第434页单页PDF这轮也**实际截图**，是空白衬页而非补遗。**原印正文114–115、图48/49原版折叠图与补遗文字仍未核验**，未虚报页图闭合。\n- 第一阶段独立审稿Issue #73仍无分配审稿人/冻结意见，PR #66继续Draft；不触发/运行Actions或CI，K127暂停。\n\n\n---\n\n### 2026-11-07｜1716图版补遗OCR实际内容已查（非盲协调记录；Issue #73第一阶段审稿禁止预读）\n- 现有`research/issue73-nonblind-source-audit-20261105`文件新增 **Q节**，提交 `b0ac20688ef4e5663d50e6b59635f744b8193deb`。仅补充源文证据，不动隔离盲审题面或其它PR。\n- **补遗内容首次真正读取**：另一本1716年Ghent University原藏本（Internet Archive `phoronomiasived00conggoog`）完整扫描OCR，在文本22542–22576行显示`In Figuris Supplenda`的具体条目，能辨认Fig.**33、41、117?、125?、133、138、140**（117/125因OCR失真只能暂定）。**该OCR段未列Fig48/49**；但这是`SCAN_DERIVED_OCR`，还没有原印补遗页图目视，所以不能宣布原版图48/49无任何错误。\n- 同一1716扫描OCR在§221文本7195–7247行明确引`Fig.49`，与2015重绘本中“切向分量不发生相互作用、只对法向作共同速度处理”的有限解释相合；§220内仍输入运动量合成关系，不因补遗暂未点名49而得到独立证明。\n- **收窄未完成事项**：GWLB的`In Figuris Supplenda`目录页仍无法以可读影像取得，1716原印正文114–115及Fig48/49折叠图版也尚未实物目视。更新为`ADDENDUM_LIST_READ_OCR / FIG48_49_NOT_LISTED_IN_OCR / ORIGINAL_PAGE_VISUAL_PENDING`，不再写“补遗内容完全未查”。\n- Issue #73第一阶段独立审稿仍未冻结，PR #66保持Draft；不运行GitHub Actions/CI，不启动K127。\n\n---\n\n### 2026-11-07｜ETH碰撞页IIIF精确映射与牛顿藏书H756（非盲协调记录，不得提供给第一阶段独立审稿人）\n- 既有非盲文件增加**R节**，分支 research/issue73-nonblind-source-audit-20261105，提交 690315b32010d2b476ae2a9551e644e8fb062c6d。\n- **真正已验证的原印资源ID**：ETH e-rara结构目录的1716第一卷第二节是 PDF **1332478**（原书pp50–124），折叠图版合辑是 PDF **1332503**；IIIF manifest https://www.e-rara.ch/i3f/v20/1071804/manifest 给出页级canvas，从已核实印刷p6=canvas 1071838和连续目录推导p114=**1071946**、p115=**1071947**。**但本轮不能打开目标两张图，因此映射仅能记作manifest序列推导，不可升级为原印目视。**PDF 1332478约15.86MB超网页PDF载入限制；图版分节PDF超时。官方参考 https://www.e-rara.ch/wiki/apiinfo。\n- **独立同时代藏书证据**：Oxford Newton Project依据Harrison 1978目录，其H756明确列1716 Hermann《Phoronomia》是Newton藏书之一，旧编目称该册**p113与p394有折角**；p113邻§218–219/§220碰撞段。**目录未证明是谁折角、也未证明Newton本人通读§220，更不证明Kant引过它。** 与P节Poleni 1729原印直接援引p115相区别。\n- 下一项行动仅限对已定位的canvas及折叠版/原印补遗影像目视；§220运动量守恒输入与AA IV546–547完整先天推导依旧未获独立证明。Issue #73第一阶段独立盲审仍未开始；PR #66保持Draft，不运行Actions/CI，不启动K127。\n---\n\n### 2026-11-07｜§221译者“物理上或许不可能”评论的有效性检验（非盲协调记录，第一阶段独立审稿不接收）\n- 仅在既有非盲研究分支 research/issue73-nonblind-source-audit-20261105 同一文件新增 **S节**，提交 b8587521f314e6e3f7e23407604c26de033aabd0；不改盲审材料/PR #66。\n- **原印取证状态无虚增**：ETH已定位的canvas 1071946/1071947和分节 PDF 1332478 / 1332503 本轮均遭网络访问错误/超时，原印1716目标页114–115/折叠图版未目视。\n- **真正新增内容**：2015 Ian Bruce Ch VI双语PDF的p3–5/18实际截图，确认译者在§221后的一段括号评论怀疑其“二维非弹性后切向仍相对运动”的物理可实现性。这是编者而非赫尔曼原典本人的判断。另实际截图MIT 16.07 Dynamics 2009讲义斜碰章节p10：光滑球法向冲量+切向速度各自保留是现代标准理想模型。\n- **新的一致性反例**：质量(1,3)，初速 uA=(4,2),uB=(0,-1)；无摩擦、法向e=0且**预先给定**法向动量守恒得到末速 vA=(1,2),vB=(1,-1)。动量总和始终(4,-1)，动能23/2→11/2。若接触瞬间中心相距d沿法向，碰后中心差(d,-3t)，t>0距离sqrt(d²+9t²)>d，**不穿透且能分离**，说明“法向完全非弹性但切向运动保留”不等于必然二维黏合，更不是普遍物理不可能。只在理想瞬时无摩擦球模型内成立，不能归因赫尔曼1716已经完整证明这个模型。\n- 因此§221的**条件性的数学推广具有合理物理实例**，但它使用§220原有法向动量合成原则，无法独立证明Kant AA IV546–547普遍等量反作用。Issue #73独立盲审仍待真人冻结，PR #66 Draft，不运行CI，不启动K127。\n---\n\n### 2026-11-07｜康德1758→1786作者内证明链与反惯性力连续性（非盲协调侧，禁止第一阶段审稿人预读）\n- 在现有 research/issue73-nonblind-source-audit-20261105 分支同一报告新增**T节**，提交 `6526a754bd7b5008d036b32d45e53ca3218c7fea`。这轮不再无意义地重复赫尔曼图版下载，直接审查Kant 1786 AA IV545–551的作者自身证明链。\n- **最重要的新原典**：1758《Neuer Lehrbegriff der Bewegung und Ruhe》[AA II18](https://korpora.org/kant/aa02/018.html)（首度直接逐行核读，超Issue首轮范围，仅非盲）明写质量3、2磅，5英尺/秒相对接近，因“没有理由多给任一方份额”而给速度2、3，方向性运动量3×2=2×3；[II19](https://korpora.org/kant/aa02/019.html)更明确给出反质量比分配公式，并列出“撞击作用与反作用等量”为第二推论。1786[IV545](https://korpora.org/kant/aa04/545.html)—[546](https://korpora.org/kant/aa04/546.html)重用这一几何分配核心。**明确证实作者内连续性，但不排除外来史学影响。**\n- **第二条连续性**：1758 [II20](https://korpora.org/kant/aa02/020.html)已经反对把反作用归因为特殊、天赋的“惯性力”（但允许它作为描述经验规律的简称）；1786 [IV550–551](https://korpora.org/kant/aa04/550.html)明确弃用`vis inertiae`，转而诉诸两物体原有的排斥/吸引力。这与Hermann1716 §§11–12以`vis inertiae materiae`作基础存在**概念张力**，不宜把Hermann的量值前提直接当作Kant已接受的独立证明。\n- **第三层解释**：1786 IV549–550不止求碰撞速度算式，更要说明“运动传递如何可能”（反对像液体倒杯子式的`Transfusion`），这是**构成性的/模态解释目标**；然而两体都有原始动力与关系互反并不自动证明`3v_A=2v_B`这样的量值规则和所有情形的瞬时力等量。分开验收`MODAL_COMMUNICATION`与`QUANT_EQUALITY`，不判整部康德力学失败，也不伪称已证完毕。\n- **核读等级**：直接读取1758 AA II18–20数码校本、1786 AA IV544–551数码原文，并用**1903学院版原印刷图**截图复核AA IV545–550对应PDF零基84–89页；这**不是1786初版页图**。2026年Falk Wunderlich的惯性论文只读公开摘要/可见片段，未见全文，不升级证据。\n- Issue #73独立第一阶段仍只允许AA IV537–551并需隔离真实审稿，1758新来源**不得预送**；PR #66保留Draft，PR #62不修改、K127暂停、不启用/触发/运行Actions/CI。\n---\n\n### 2026-11-07｜第三类比的量值桥梁与瞬时质心系检验（协调侧非盲，第一阶段独立审稿禁止预读）\n- 同一研究分支`research/issue73-nonblind-source-audit-20261105`中的既有非盲报告新增**U节**，提交`62a2d77924793559d3d37c53a31fe39adc0464a1`，无新任务卡、无CI。\n- **直接原典新发现**：[AA IV514:37–39](https://korpora.org/kant/aa04/514.html)在动力学章已提前引用“相互作用等量规律”决定逆物质量比的相对接近；[AA IV515:1–10](https://korpora.org/kant/aa04/515.html)当场区分`机械学上由吸引产生的运动规律`与`动力学上吸引力自身的比例`，并以磁铁加重木盒的实例提醒不能混同。应正面承认Kant有此区分意识，不再把他的论证简单写成“不懂不同物理量”。但515属于**援用规律，并非已完成第三法则的先行独立证明**。\n- **第三类比的最强解释**：《纯粹理性批判》A211/B256–260将`Gemeinschaft/commercium`限定为客观共在知识所需的**双方因果交往**；1786 AA IV545自己承认仍需证明`actio mutua`同时是`reactio`。原有吸引/排斥（AA IV536、IV550）可解释双方因果互动为何可能，却不自动给出数值相等。第三类比超独立盲审范围，只供协调侧冻结后比对。\n- **新可复算形式检验，不再重复旧反例**：任意定质量两体运动，定义`V=(m_A v_A+m_B v_B)/(m_A+m_B)`，**所有时刻**都有`m_A(v_A−V)=−m_B(v_B−V)`，包括质心实际加速的理论；而`(m_A+m_B)V'=F_A+F_B`（现代诊断）表明只有独立保证`V'=0`才得内部总力零。沿用H2中`m=(1,3), F_A=2kr,F_B=−6kr`的非等强模型，质心`V'=−kr`，瞬时等量的速度分配仍成立。故`等量质心系表述`与`实际封闭动量守恒`需要区分。\n- **对Kant最强公平辩护**：`absoluter Raum`可能被他视为具有先验必然性的物理分配框架，第三类比与原有动力可支持运动传递的模态解释；但必须显示其何以**非循环地确立一个不被内部作用加速的物理分配系**，否则从互反运动到量值等同仍是独立闸口。未宣称整体证明“已证循环”。\n- **证据级别**：Kant AA IV514–515、545–550数字原文实际核读；KrV第三类比读的是独立英文译本，未原文德语校勘；1786原印尚未目视。Issue #73没有受污染的首轮冻结报告/审稿人；PR #66保持Draft、不合并，K127不启动，不运行GitHub Actions/CI。",
+        "createdAt": "2026-11-05T12:56:05Z",
+        "includesCreatedEdit": true,
+        "isMinimized": false,
+        "minimizedReason": "",
+        "reactionGroups": [],
+        "url": "https://github.com/Urizums/edit-Philosophy-book-adaptation/issues/73#issuecomment-6658533702",
+        "viewerDidAuthor": true
+      }
+    ],
+    "createdAt": "2026-11-04T12:33:41Z",
+    "labels": [],
+    "milestone": null,
+    "number": 73,
+    "state": "OPEN",
+    "stateReason": "",
+    "title": "康德 MFNS 力学三法则｜AA IV537–551 独立哲学盲审与K101非循环桥梁验收",
+    "updatedAt": "2026-11-07T06:46:04Z",
+    "url": "https://github.com/Urizums/edit-Philosophy-book-adaptation/issues/73"
+  },
+  {
+    "assignees": [],
+    "author": {
+      "id": "U_kgDODTwsxA",
+      "is_bot": false,
+      "login": "Urizums",
+      "name": "MintCat"
+    },
+    "body": "## 目标\n在 `books/heidegger-1927/` 启动海德格尔《存在与时间》（Sein und Zeit）的独立现代汉语译读项目：先准确理解德文论证，再形成可连续阅读的现代中文正文，并提供独立的“人话解释”，**不得用通俗解释替代翻译**。\n\n## 第一阶段（轻量试点）\n- [ ] 原典与版本登记，区分1927初刊与后续再版，逐段来源可追溯；不仓储未核版权的全文\n- [ ] 定义 Sein / Seiendes / Dasein 等关键术语的暂用译法和争议\n- [ ] 完成导论 §1 首段试译，分开忠实译文、通俗说明和待核问题\n- [ ] 对照德文复核限定词、论证关系和术语一致性，形成审校结论\n- [ ] 通过试点后按§推进，保持每轮接力记录与覆盖状态\n\n## 边界\n采用独立分支与 Draft PR 审阅；暂不合并 main；不启用 GitHub Actions/CI；不复用未经核实的现成中文译本作原文；不宣称全书已译。既有《乌合之众》任务不变。\n\n## 验收标准\n阅读入口、底本登记、术语表、首段初译和接力清单均可打开；已翻译与待翻译范围清楚；一处问题可从中文回溯到德文原文位置。",
+    "closedAt": null,
+    "comments": [],
+    "createdAt": "2026-11-20T01:16:19Z",
+    "labels": [],
+    "milestone": null,
+    "number": 74,
+    "state": "OPEN",
+    "stateReason": "",
+    "title": "启动《存在与时间》现代汉语翻译：原典对读、术语与试译",
+    "updatedAt": "2026-11-20T01:16:19Z",
+    "url": "https://github.com/Urizums/edit-Philosophy-book-adaptation/issues/74"
+  }
+]

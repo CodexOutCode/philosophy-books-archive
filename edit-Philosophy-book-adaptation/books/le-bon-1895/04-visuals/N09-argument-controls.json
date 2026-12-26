@@ -1,0 +1,299 @@
+{
+  "title": "N09 argument controls",
+  "not_causal_estimates": true,
+  "nodes": [
+    {
+      "id": "N09-GAIN",
+      "label": "传播思想获得威望：新增解释层",
+      "kind": "explanatory_claim",
+      "anchors": [
+        "B2C3-P034"
+      ],
+      "source_id": "S01",
+      "status": "editorial_reading_not_independent_empirical_verification",
+      "revision_trigger": "原文条件或独立预测证据可修订，不由测量缺口推出全错"
+    },
+    {
+      "id": "N09-MAIN",
+      "label": "主要力量与不可抗拒的张力",
+      "kind": "quantifier",
+      "anchors": [
+        "B2C3-P035"
+      ],
+      "source_id": "S01",
+      "status": "editorial_reading_not_independent_empirical_verification",
+      "revision_trigger": "原文条件或独立预测证据可修订，不由测量缺口推出全错"
+    },
+    {
+      "id": "N09-DIFF",
+      "label": "定义困难≠概念无效",
+      "kind": "qualification",
+      "anchors": [
+        "B2C3-P035"
+      ],
+      "source_id": "S01",
+      "status": "editorial_reading_not_independent_empirical_verification",
+      "revision_trigger": "原文条件或独立预测证据可修订，不由测量缺口推出全错"
+    },
+    {
+      "id": "N09-EMOTION",
+      "label": "赞赏/恐惧可有、非必要",
+      "kind": "conceptual_distinction",
+      "anchors": [
+        "B2C3-P035"
+      ],
+      "source_id": "S01",
+      "status": "editorial_reading_not_independent_empirical_verification",
+      "revision_trigger": "原文条件或独立预测证据可修订，不由测量缺口推出全错"
+    },
+    {
+      "id": "N09-EXAMPLE",
+      "label": "死者/异文化例的受众边界",
+      "kind": "evidence_gap",
+      "anchors": [
+        "B2C3-P035"
+      ],
+      "source_id": "S01",
+      "status": "editorial_reading_not_independent_empirical_verification",
+      "revision_trigger": "原文条件或独立预测证据可修订，不由测量缺口推出全错"
+    },
+    {
+      "id": "N09-DEFINE",
+      "label": "定义为心智支配",
+      "kind": "definition",
+      "anchors": [
+        "B2C3-P036"
+      ],
+      "source_id": "S01",
+      "status": "editorial_reading_not_independent_empirical_verification",
+      "revision_trigger": "原文条件或独立预测证据可修订，不由测量缺口推出全错"
+    },
+    {
+      "id": "N09-CRITIC",
+      "label": "全部批判瘫痪：定义还是预测",
+      "kind": "operational_boundary",
+      "anchors": [
+        "B2C3-P036"
+      ],
+      "source_id": "S01",
+      "status": "editorial_reading_not_independent_empirical_verification",
+      "revision_trigger": "原文条件或独立预测证据可修订，不由测量缺口推出全错"
+    },
+    {
+      "id": "N09-ANALOGY",
+      "label": "催眠同类：类比未代机制",
+      "kind": "analogy",
+      "anchors": [
+        "B2C3-P036"
+      ],
+      "source_id": "S01",
+      "status": "editorial_reading_not_independent_empirical_verification",
+      "revision_trigger": "原文条件或独立预测证据可修订，不由测量缺口推出全错"
+    },
+    {
+      "id": "N09-NECESSARY",
+      "label": "无它不能统治：必要非充分",
+      "kind": "counterfactual",
+      "anchors": [
+        "B2C3-P036"
+      ],
+      "source_id": "S01",
+      "status": "editorial_reading_not_independent_empirical_verification",
+      "revision_trigger": "原文条件或独立预测证据可修订，不由测量缺口推出全错"
+    },
+    {
+      "id": "N09-TYPES",
+      "label": "主要两类，可以共存",
+      "kind": "typology",
+      "anchors": [
+        "B2C3-P037"
+      ],
+      "source_id": "S01",
+      "status": "editorial_reading_not_independent_empirical_verification",
+      "revision_trigger": "原文条件或独立预测证据可修订，不由测量缺口推出全错"
+    },
+    {
+      "id": "N09-ACQUIRED",
+      "label": "姓名/财富/名声：候选独立线索",
+      "kind": "indicator_candidate",
+      "anchors": [
+        "B2C3-P037"
+      ],
+      "source_id": "S01",
+      "status": "editorial_reading_not_independent_empirical_verification",
+      "revision_trigger": "原文条件或独立预测证据可修订，不由测量缺口推出全错"
+    },
+    {
+      "id": "N09-PERSONAL",
+      "label": "共存/强化/可无：个人性仍待界定",
+      "kind": "boundary",
+      "anchors": [
+        "B2C3-P037"
+      ],
+      "source_id": "S01",
+      "status": "editorial_reading_not_independent_empirical_verification",
+      "revision_trigger": "原文条件或独立预测证据可修订，不由测量缺口推出全错"
+    }
+  ],
+  "edges": [
+    {
+      "id": "N09-E01",
+      "source": "N09-GAIN",
+      "target": "N09-MAIN",
+      "label": "由传播转向一般支配",
+      "type": "editorial_argument_relation",
+      "anchors": [
+        "B2C3-P034",
+        "B2C3-P035"
+      ],
+      "source_id": "S01",
+      "status": "not_empirical_causality",
+      "revision_trigger": "以定义/预测区分及新独立比较材料修订"
+    },
+    {
+      "id": "N09-E02",
+      "source": "N09-MAIN",
+      "target": "N09-DIFF",
+      "label": "强主张仍需清晰对象",
+      "type": "editorial_argument_relation",
+      "anchors": [
+        "B2C3-P035"
+      ],
+      "source_id": "S01",
+      "status": "not_empirical_causality",
+      "revision_trigger": "以定义/预测区分及新独立比较材料修订"
+    },
+    {
+      "id": "N09-E03",
+      "source": "N09-DIFF",
+      "target": "N09-EMOTION",
+      "label": "排除简化为两种情感",
+      "type": "editorial_argument_relation",
+      "anchors": [
+        "B2C3-P035"
+      ],
+      "source_id": "S01",
+      "status": "not_empirical_causality",
+      "revision_trigger": "以定义/预测区分及新独立比较材料修订"
+    },
+    {
+      "id": "N09-E04",
+      "source": "N09-EMOTION",
+      "target": "N09-EXAMPLE",
+      "label": "示例未必成功排除情感",
+      "type": "editorial_argument_relation",
+      "anchors": [
+        "B2C3-P035"
+      ],
+      "source_id": "S01",
+      "status": "not_empirical_causality",
+      "revision_trigger": "以定义/预测区分及新独立比较材料修订"
+    },
+    {
+      "id": "N09-E05",
+      "source": "N09-DIFF",
+      "target": "N09-DEFINE",
+      "label": "后续给工作定义",
+      "type": "editorial_argument_relation",
+      "anchors": [
+        "B2C3-P035",
+        "B2C3-P036"
+      ],
+      "source_id": "S01",
+      "status": "not_empirical_causality",
+      "revision_trigger": "以定义/预测区分及新独立比较材料修订"
+    },
+    {
+      "id": "N09-E06",
+      "source": "N09-DEFINE",
+      "target": "N09-CRITIC",
+      "label": "效果回填定义有循环风险",
+      "type": "editorial_argument_relation",
+      "anchors": [
+        "B2C3-P036"
+      ],
+      "source_id": "S01",
+      "status": "not_empirical_causality",
+      "revision_trigger": "以定义/预测区分及新独立比较材料修订"
+    },
+    {
+      "id": "N09-E07",
+      "source": "N09-CRITIC",
+      "target": "N09-ANALOGY",
+      "label": "同类比拟非独立证明",
+      "type": "editorial_argument_relation",
+      "anchors": [
+        "B2C3-P036"
+      ],
+      "source_id": "S01",
+      "status": "not_empirical_causality",
+      "revision_trigger": "以定义/预测区分及新独立比较材料修订"
+    },
+    {
+      "id": "N09-E08",
+      "source": "N09-DEFINE",
+      "target": "N09-NECESSARY",
+      "label": "定义不能自动证必要性",
+      "type": "editorial_argument_relation",
+      "anchors": [
+        "B2C3-P036"
+      ],
+      "source_id": "S01",
+      "status": "not_empirical_causality",
+      "revision_trigger": "以定义/预测区分及新独立比较材料修订"
+    },
+    {
+      "id": "N09-E09",
+      "source": "N09-DEFINE",
+      "target": "N09-TYPES",
+      "label": "分类可增加分析价值",
+      "type": "editorial_argument_relation",
+      "anchors": [
+        "B2C3-P036",
+        "B2C3-P037"
+      ],
+      "source_id": "S01",
+      "status": "not_empirical_causality",
+      "revision_trigger": "以定义/预测区分及新独立比较材料修订"
+    },
+    {
+      "id": "N09-E10",
+      "source": "N09-TYPES",
+      "target": "N09-ACQUIRED",
+      "label": "社会标识可能独立测量",
+      "type": "editorial_argument_relation",
+      "anchors": [
+        "B2C3-P037"
+      ],
+      "source_id": "S01",
+      "status": "not_empirical_causality",
+      "revision_trigger": "以定义/预测区分及新独立比较材料修订"
+    },
+    {
+      "id": "N09-E11",
+      "source": "N09-TYPES",
+      "target": "N09-PERSONAL",
+      "label": "允许重叠与来源可分",
+      "type": "editorial_argument_relation",
+      "anchors": [
+        "B2C3-P037"
+      ],
+      "source_id": "S01",
+      "status": "not_empirical_causality",
+      "revision_trigger": "以定义/预测区分及新独立比较材料修订"
+    },
+    {
+      "id": "N09-E12",
+      "source": "N09-ACQUIRED",
+      "target": "N09-PERSONAL",
+      "label": "可能独立不等统计独立",
+      "type": "editorial_argument_relation",
+      "anchors": [
+        "B2C3-P037"
+      ],
+      "source_id": "S01",
+      "status": "not_empirical_causality",
+      "revision_trigger": "以定义/预测区分及新独立比较材料修订"
+    }
+  ]
+}

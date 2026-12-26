@@ -1,0 +1,241 @@
+{
+  "scope": "Selected complete-sentence close readings, not full-book sentence coverage",
+  "dossier_count": 35,
+  "complete_sentence_count": 458,
+  "full_book_sentence_coverage": false,
+  "sets": [
+    {
+      "stage": "R03",
+      "path": "sentence-units.json",
+      "reader": "../../04-visuals/sentence-close-reading.pdf",
+      "dossiers": 3,
+      "complete_sentences": 11,
+      "sha256": "e4d043de034c650c5e191cac9a1cccb2dfa2325ba0eff2b000fbad785c156d9c"
+    },
+    {
+      "stage": "N04",
+      "path": "N04-institution-units.json",
+      "reader": "../../04-visuals/N04-institution-close-reading.pdf",
+      "dossiers": 2,
+      "complete_sentences": 22,
+      "sha256": "cdf0538191a5edf9548e5fb956f865652b317d222addc16f8b0f58c1d6727601"
+    },
+    {
+      "stage": "N06",
+      "path": "N06-hierarchy-units.json",
+      "reader": "../../04-visuals/N06-hierarchy-reading.pdf",
+      "dossiers": 1,
+      "complete_sentences": 14,
+      "sha256": "855cde9e970796c27baa3f14b3d356b990fbdbd149475cde2ed5a37bfb9fbbb5"
+    },
+    {
+      "stage": "N07",
+      "path": "N07-observation-units.json",
+      "reader": "../../04-visuals/N07-observation-reading.pdf",
+      "dossiers": 1,
+      "complete_sentences": 20,
+      "sha256": "eeaedb804cda09c95deb0916b10b16bccc78cea1c47f15b1e427c559cbfd5eae"
+    },
+    {
+      "stage": "N08",
+      "path": "N08-repetition-units.json",
+      "reader": "../../04-visuals/N08-repetition-reading.pdf",
+      "dossiers": 1,
+      "complete_sentences": 18,
+      "sha256": "da680caaf0ff3fa169087fbc70061236940bf932f2e5fd65c5115f993ad1cead"
+    },
+    {
+      "stage": "N09",
+      "path": "N09-prestige-units.json",
+      "reader": "../../04-visuals/N09-prestige-reading.pdf",
+      "dossiers": 1,
+      "complete_sentences": 15,
+      "sha256": "2f51da6092115b8c4c013439ec8d6d43922e8077a0aa6605d0afcdd329cd593a"
+    },
+    {
+      "stage": "N10",
+      "path": "N10-classification-units.json",
+      "reader": "../../04-visuals/N10-classification-reading.pdf",
+      "dossiers": 1,
+      "complete_sentences": 13,
+      "sha256": "625a101ecefb52f1d8cf564ad7d5eafdc2a2e028dcf6ccb2781e3b3e13a1c6a7"
+    },
+    {
+      "stage": "N11",
+      "path": "N11-responsibility-units.json",
+      "reader": "../../04-visuals/N11-responsibility-reading.pdf",
+      "dossiers": 1,
+      "complete_sentences": 15,
+      "sha256": "416b3558aa843428bb80ae92ef461b20f242003fedba62faa2cf2b1c70ced7e7"
+    },
+    {
+      "stage": "N12",
+      "path": "N12-jury-evidence-units.json",
+      "reader": "../../04-visuals/N12-jury-evidence-reading.pdf",
+      "dossiers": 1,
+      "complete_sentences": 16,
+      "quoted_excerpt_segments_not_counted": 3,
+      "sha256": "be062c48c9d6ebe4bb7290a1c99a8939edbaef3c64b6022451c1736eca64fc72"
+    },
+    {
+      "stage": "N13",
+      "path": "N13-word-meaning-units.json",
+      "reader": "../../04-visuals/N13-word-meaning-reading.pdf",
+      "dossiers": 1,
+      "complete_sentences": 15,
+      "sha256": "b93968b3965acde70981f408703892b068b0c1a3138c35811ccc6ebea30581f1"
+    },
+    {
+      "stage": "N14",
+      "path": "N14-reasoning-boundaries-units.json",
+      "reader": "../../04-visuals/N14-reasoning-boundaries-reading.pdf",
+      "dossiers": 1,
+      "complete_sentences": 10,
+      "sha256": "512b36a3a226313f545b76944a6e5ea928ff2e55d8ccdba74d6d3442f1090997"
+    },
+    {
+      "stage": "N15",
+      "path": "N15-morality-conditions-units.json",
+      "reader": "../../04-visuals/N15-morality-conditions-reading.pdf",
+      "dossiers": 1,
+      "complete_sentences": 11,
+      "sha256": "5b6cd2d30d4011e0e9cc9d585259cc8ef1f6f0c85b2a684949aac37c03f52832"
+    },
+    {
+      "stage": "N16",
+      "path": "N16-religious-form-units.json",
+      "reader": "../../04-visuals/N16-religious-form-reading.pdf",
+      "dossiers": 1,
+      "complete_sentences": 10,
+      "sha256": "95873d5e5044b21d60e3b1c81271cfbaf56e9778e8aeaff8e8a9677304a01955"
+    },
+    {
+      "stage": "N17",
+      "path": "N17-theatre-recognition-units.json",
+      "reader": "../../04-visuals/N17-theatre-recognition-reading.pdf",
+      "dossiers": 1,
+      "complete_sentences": 12,
+      "sha256": "72cd7436563160d650409869e7ac3ef7f981bf366bbe31c018fe17d10aab54e5"
+    },
+    {
+      "stage": "N18",
+      "path": "N18-belief-decline-units.json",
+      "reader": "../../04-visuals/N18-belief-decline-reading.pdf",
+      "dossiers": 1,
+      "complete_sentences": 11,
+      "sha256": "07fd248575445dbad5913eb1f27fbf0cbab550a71b3fbbeadd2442abf3b648ce"
+    },
+    {
+      "stage": "N19",
+      "path": "N19-parliament-limits-units.json",
+      "reader": "../../04-visuals/N19-parliament-limits-reading.pdf",
+      "dossiers": 1,
+      "complete_sentences": 11,
+      "sha256": "38c164538592ba3bf871d8757438f05ab5d4c58bae07e5a94e155e10210cce4f"
+    },
+    {
+      "stage": "N20",
+      "path": "N20-technical-institutions-units.json",
+      "reader": "../../04-visuals/N20-technical-institutions-reading.pdf",
+      "dossiers": 1,
+      "complete_sentences": 12,
+      "sha256": "8a4d586c29304e4bd495b2b20a47726f8b46d494c777090c6f32724efdcfe029"
+    },
+    {
+      "stage": "N21",
+      "path": "N21-leader-feedback-units.json",
+      "reader": "../../04-visuals/N21-leader-feedback-reading.pdf",
+      "dossiers": 2,
+      "complete_sentences": 7,
+      "sha256": "044fb79b8181ab5bbc5388edac2529673c6cf71f0b728e44effdb24a15a5f897"
+    },
+    {
+      "stage": "N22",
+      "path": "N22-education-mobility-units.json",
+      "reader": "../../04-visuals/N22-education-mobility-reading.pdf",
+      "dossiers": 1,
+      "complete_sentences": 12,
+      "sha256": "7e9a0225cbabc790c56c9ea01061cb11ee35fd42fd9976ad78ed673a6d773583"
+    },
+    {
+      "stage": "N23",
+      "path": "N23-institution-origins-units.json",
+      "reader": "../../04-visuals/N23-institution-origins-reading.pdf",
+      "dossiers": 1,
+      "complete_sentences": 12,
+      "sha256": "94dbefe9923cbb6c653de4ac245bb5d0d1840c89b0f2741355f0d3e62f86f553"
+    },
+    {
+      "stage": "N24",
+      "path": "N24-revolution-conservatism-units.json",
+      "reader": "../../04-visuals/N24-revolution-conservatism-reading.pdf",
+      "dossiers": 1,
+      "complete_sentences": 13,
+      "sha256": "a83ea9b47336c6e199f053ada668eebda85409b5ec8de374c3057c85b1e013df"
+    },
+    {
+      "stage": "N25",
+      "path": "N25-collective-analogy-units.json",
+      "reader": "../../04-visuals/N25-collective-analogy-reading.pdf",
+      "dossiers": 1,
+      "complete_sentences": 7,
+      "sha256": "59bd2cef6594db1ab22a5d4128142224f7bb1c09468e33fa6a7c48383d8bfbcf"
+    },
+    {
+      "stage": "N26",
+      "path": "N26-unconscious-heredity-units.json",
+      "reader": "../../04-visuals/N26-unconscious-heredity-reading.pdf",
+      "dossiers": 1,
+      "complete_sentences": 14,
+      "sha256": "47605ed8211e23205f1d8c8f2448f26bd99de98fc97e6d2c9eb06268141a00e7"
+    },
+    {
+      "stage": "N27",
+      "path": "N27-remote-immediate-units.json",
+      "reader": "../../04-visuals/N27-remote-immediate-reading.pdf",
+      "dossiers": 1,
+      "complete_sentences": 19,
+      "sha256": "f0f0b9ceb02341558fe57b0b1dbdb229252f73121918611e79594f8e7c6b99f3"
+    },
+    {
+      "stage": "N28",
+      "path": "N28-leadership-dependence-units.json",
+      "reader": "../../04-visuals/N28-leadership-dependence-reading.pdf",
+      "dossiers": 1,
+      "complete_sentences": 26,
+      "sha256": "299a79269f69256b6aea09bc50ef419a975bc163f315a57a0ee571310cca5337"
+    },
+    {
+      "stage": "N29",
+      "path": "N29-election-promises-units.json",
+      "reader": "../../04-visuals/N29-election-promises-reading.pdf",
+      "dossiers": 1,
+      "complete_sentences": 21,
+      "sha256": "993a135129d8a8fcb4d656d8af857b681da03e4e9a3a8557a6fa71b948de314b"
+    },
+    {
+      "stage": "N30",
+      "path": "N30-fiscal-administration-units.json",
+      "reader": "../../04-visuals/N30-fiscal-administration-reading.pdf",
+      "dossiers": 1,
+      "complete_sentences": 30,
+      "sha256": "8b5d4b741fa45cabae16bb602d372e484a9efb00d7242ce464e57bdb9e83698d"
+    },
+    {
+      "stage": "N31",
+      "path": "N31-civilisation-cycle-units.json",
+      "reader": "../../04-visuals/N31-civilisation-cycle-reading.pdf",
+      "dossiers": 1,
+      "complete_sentences": 37,
+      "sha256": "f430450b85d1b3311daf7e7806e81e22a9b12261d713042934097e2ddaf5b4a6"
+    },
+    {
+      "stage": "N32",
+      "path": "N32-method-range-units.json",
+      "reader": "../../04-visuals/N32-method-range-reading.pdf",
+      "dossiers": 3,
+      "complete_sentences": 24,
+      "sha256": "bd71e82ab77c42b0beb48ec6937450eed8317290162dcef2b3b46167e5e7108e"
+    }
+  ]
+}

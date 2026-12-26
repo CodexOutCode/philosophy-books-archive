@@ -1,0 +1,283 @@
+{
+  "title": "N31 文明循环、共同理想与群体命名",
+  "not_causal_estimates": true,
+  "nodes": [
+    {
+      "id": "N31-LIMIT",
+      "label": "似乎/若干/截至目前仍有限定",
+      "kind": "argument_boundary",
+      "anchors": [
+        "B3C5-P060",
+        "B3C5-P061",
+        "INTRO-P015"
+      ],
+      "source_id": "S01",
+      "status": "historical_argument_not_verified_civilisation_law",
+      "revision_trigger": "若限定适用于整个预测，降低无条件读法；不能删限定后才批作者绝对化。"
+    },
+    {
+      "id": "N31-QUANTIFIER",
+      "label": "经常重演不等全部必然",
+      "kind": "argument_boundary",
+      "anchors": [
+        "B3C5-P061",
+        "B3C5-P068"
+      ],
+      "source_id": "S01",
+      "status": "historical_argument_not_verified_civilisation_law",
+      "revision_trigger": "若有明确样本范围及独立必然机制，才增强从频率到普遍阶段的桥。"
+    },
+    {
+      "id": "N31-CATEGORY",
+      "label": "共同体/暂时群体有明示分层",
+      "kind": "argument_boundary",
+      "anchors": [
+        "B3C5-P065",
+        "B3C5-P067"
+      ],
+      "source_id": "S01",
+      "status": "historical_argument_not_verified_civilisation_law",
+      "revision_trigger": "若创造/破坏也明确按同样对象和尺度限定，进一步收窄LB04范围张力。"
+    },
+    {
+      "id": "N31-HEREDITY",
+      "label": "环境共同性不自动遗传固定",
+      "kind": "argument_boundary",
+      "anchors": [
+        "B3C5-P065"
+      ],
+      "source_id": "S01",
+      "status": "historical_argument_not_verified_civilisation_law",
+      "revision_trigger": "若能区别社会传递与生物遗传且独立预测，再评固定机制；不能用历史同名词背书。"
+    },
+    {
+      "id": "N31-IDEAL",
+      "label": "不同结果的必要/充分不互逆",
+      "kind": "argument_boundary",
+      "anchors": [
+        "B3C5-P066",
+        "B3C5-P067"
+      ],
+      "source_id": "S01",
+      "status": "historical_argument_not_verified_civilisation_law",
+      "revision_trigger": "若不同理想或无单一理想也形成合作，应分别核脱离野蛮与同思同感两结果。"
+    },
+    {
+      "id": "N31-CREATION",
+      "label": "创造/破坏范围仍未全澄清",
+      "kind": "argument_boundary",
+      "anchors": [
+        "B3C5-P067",
+        "INTRO-P014",
+        "PREF-P010",
+        "INTRO-P017"
+      ],
+      "source_id": "S01",
+      "status": "historical_argument_not_verified_civilisation_law",
+      "revision_trigger": "若明确限定政治支配群体与文化创造主体，收窄余疑；不能只凭改名就宣已自洽。"
+    },
+    {
+      "id": "N31-DECAY",
+      "label": "不增长/衰老/毁灭不可同义",
+      "kind": "argument_boundary",
+      "anchors": [
+        "B3C5-P068",
+        "B3C5-P069"
+      ],
+      "source_id": "S01",
+      "status": "historical_argument_not_verified_civilisation_law",
+      "revision_trigger": "若停稳或理想转型后持续合作，限制不增长即衰败的必要进程。"
+    },
+    {
+      "id": "N31-INDIVIDUAL",
+      "label": "个人能力与集体协作可分",
+      "kind": "argument_boundary",
+      "anchors": [
+        "B3C5-P070"
+      ],
+      "source_id": "S01",
+      "status": "historical_argument_not_verified_civilisation_law",
+      "revision_trigger": "若各层指标分离解释并存，免造形式矛盾；原文未言智力导致利己，不能强加该因果。"
+    },
+    {
+      "id": "N31-INSTITUTION",
+      "label": "人工维系也是作用而非零效力",
+      "kind": "argument_boundary",
+      "anchors": [
+        "B3C5-P070",
+        "B3C5-P071"
+      ],
+      "source_id": "S01",
+      "status": "historical_argument_not_verified_civilisation_law",
+      "revision_trigger": "若制度调整维系持久协作，应缩窄只能暂时维持的断言；人工不等无价值。"
+    },
+    {
+      "id": "N31-CYCLE",
+      "label": "按结局定类会使循环免疫",
+      "kind": "argument_boundary",
+      "anchors": [
+        "B3C5-P071",
+        "B3C5-P072",
+        "INTRO-P015"
+      ],
+      "source_id": "S01",
+      "status": "historical_argument_not_verified_civilisation_law",
+      "revision_trigger": "若文明边界/理想强度能事先界定并容纳不衰败结果，才增强周期检验性。"
+    }
+  ],
+  "edges": [
+    {
+      "id": "N31-E01",
+      "source": "N31-LIMIT",
+      "target": "N31-QUANTIFIER",
+      "relation": "保限定再审量词跃迁",
+      "anchors": [
+        "B3C5-P060",
+        "B3C5-P061",
+        "INTRO-P015",
+        "B3C5-P068"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "若只是给历史倾向而非必然律，调整批评强度，但须回应强必然句。"
+    },
+    {
+      "id": "N31-E02",
+      "source": "N31-QUANTIFIER",
+      "target": "N31-CATEGORY",
+      "relation": "样本类别需独立定义",
+      "anchors": [
+        "B3C5-P061",
+        "B3C5-P068",
+        "B3C5-P065",
+        "B3C5-P067"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "若成功者称民族失败者称群体，则不能用此分组再证明两类命运。"
+    },
+    {
+      "id": "N31-E03",
+      "source": "N31-CATEGORY",
+      "target": "N31-HEREDITY",
+      "relation": "改名不等形成机制已证",
+      "anchors": [
+        "B3C5-P065",
+        "B3C5-P067"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "若共同性可由学习和组织维系，不直接认作遗传固定。"
+    },
+    {
+      "id": "N31-E04",
+      "source": "N31-HEREDITY",
+      "target": "N31-IDEAL",
+      "relation": "形成共同性与理想统一不同",
+      "anchors": [
+        "B3C5-P065",
+        "B3C5-P066",
+        "B3C5-P067"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "若共同生活未致思想一致，分别重核形成种类与全员统一条件。"
+    },
+    {
+      "id": "N31-E05",
+      "source": "N31-CATEGORY",
+      "target": "N31-CREATION",
+      "relation": "明确分层仅部分修复旧疑",
+      "anchors": [
+        "B3C5-P065",
+        "B3C5-P067",
+        "INTRO-P014",
+        "PREF-P010",
+        "INTRO-P017"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "若PREF010的foule未被作者划入不同主体，书末分层不能自动消除该处创造张力。"
+    },
+    {
+      "id": "N31-E06",
+      "source": "N31-IDEAL",
+      "target": "N31-DECAY",
+      "relation": "旧理想失去不等无替代理想",
+      "anchors": [
+        "B3C5-P066",
+        "B3C5-P067",
+        "B3C5-P068",
+        "B3C5-P069"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "若新理想保持合作，限制旧理想减弱到衰败的单一路径。"
+    },
+    {
+      "id": "N31-E07",
+      "source": "N31-DECAY",
+      "target": "N31-INDIVIDUAL",
+      "relation": "不同层衰弱不能混为智力衰减",
+      "anchors": [
+        "B3C5-P068",
+        "B3C5-P069",
+        "B3C5-P070"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "若个人智力增长同时协作下降，应找协调条件而非伪造逻辑矛盾。"
+    },
+    {
+      "id": "N31-E08",
+      "source": "N31-INDIVIDUAL",
+      "target": "N31-INSTITUTION",
+      "relation": "分歧不独证无法自治",
+      "anchors": [
+        "B3C5-P070",
+        "B3C5-P071"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "若多元制度允许利益协调，则收窄分歧到全面求指挥的桥。"
+    },
+    {
+      "id": "N31-E09",
+      "source": "N31-INSTITUTION",
+      "target": "N31-CYCLE",
+      "relation": "暂时维系须给时限",
+      "anchors": [
+        "B3C5-P070",
+        "B3C5-P071",
+        "B3C5-P072",
+        "INTRO-P015"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "若制度稳定超预设窗口，不能无限推迟崩塌以维持必然预测。"
+    },
+    {
+      "id": "N31-E10",
+      "source": "N31-CREATION",
+      "target": "N31-CYCLE",
+      "relation": "破坏角色与全文明周期不同",
+      "anchors": [
+        "B3C5-P067",
+        "INTRO-P014",
+        "PREF-P010",
+        "INTRO-P017",
+        "B3C5-P071",
+        "B3C5-P072",
+        "INTRO-P015"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "若群体只作末端触发，不得把它当整个衰败过程的充分原因。"
+    },
+    {
+      "id": "N31-E11",
+      "source": "N31-CYCLE",
+      "target": "N31-LIMIT",
+      "relation": "未来未知与强周期需并读",
+      "anchors": [
+        "B3C5-P071",
+        "B3C5-P072",
+        "INTRO-P015",
+        "B3C5-P060",
+        "B3C5-P061"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "若作者明确区分过去模型和未来预测，应保该界限；不据未知句抹去仍有的必然措辞。"
+    }
+  ]
+}

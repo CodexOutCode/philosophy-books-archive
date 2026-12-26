@@ -1,0 +1,121 @@
+[
+  {
+    "name": "main",
+    "commit": {
+      "sha": "5d9909571a447720e73fa4597ef7e7af61b20a71",
+      "url": "https://api.github.com/repos/Urizums/Philosophy-and-Storytelling/commits/5d9909571a447720e73fa4597ef7e7af61b20a71"
+    },
+    "protected": false,
+    "protection": {
+      "enabled": false,
+      "required_status_checks": {
+        "enforcement_level": "off",
+        "contexts": [],
+        "checks": []
+      }
+    },
+    "protection_url": "https://api.github.com/repos/Urizums/Philosophy-and-Storytelling/branches/main/protection"
+  },
+  {
+    "name": "research/bidirectional-agency-2026-10-21",
+    "commit": {
+      "sha": "2a005b214ebf92e03e04ccff8b22fddfe2df934b",
+      "url": "https://api.github.com/repos/Urizums/Philosophy-and-Storytelling/commits/2a005b214ebf92e03e04ccff8b22fddfe2df934b"
+    },
+    "protected": false,
+    "protection": {
+      "enabled": false,
+      "required_status_checks": {
+        "enforcement_level": "off",
+        "contexts": [],
+        "checks": []
+      }
+    },
+    "protection_url": "https://api.github.com/repos/Urizums/Philosophy-and-Storytelling/branches/research/bidirectional-agency-2026-10-21/protection"
+  },
+  {
+    "name": "research/cross-cultural-philosophy-games-20261021",
+    "commit": {
+      "sha": "cbd1b430d65075daa1056c070ea9d181304abf16",
+      "url": "https://api.github.com/repos/Urizums/Philosophy-and-Storytelling/commits/cbd1b430d65075daa1056c070ea9d181304abf16"
+    },
+    "protected": false,
+    "protection": {
+      "enabled": false,
+      "required_status_checks": {
+        "enforcement_level": "off",
+        "contexts": [],
+        "checks": []
+      }
+    },
+    "protection_url": "https://api.github.com/repos/Urizums/Philosophy-and-Storytelling/branches/research/cross-cultural-philosophy-games-20261021/protection"
+  },
+  {
+    "name": "research/hsr-philosophy-v0-1",
+    "commit": {
+      "sha": "821e039cb6ede05e4e7ae4f78ba61d2dacf341e5",
+      "url": "https://api.github.com/repos/Urizums/Philosophy-and-Storytelling/commits/821e039cb6ede05e4e7ae4f78ba61d2dacf341e5"
+    },
+    "protected": false,
+    "protection": {
+      "enabled": false,
+      "required_status_checks": {
+        "enforcement_level": "off",
+        "contexts": [],
+        "checks": []
+      }
+    },
+    "protection_url": "https://api.github.com/repos/Urizums/Philosophy-and-Storytelling/branches/research/hsr-philosophy-v0-1/protection"
+  },
+  {
+    "name": "research/nous-genius-evidence-v0-2",
+    "commit": {
+      "sha": "dccf2b9ec4b4796b3a8e1fcc58259c9389748cb7",
+      "url": "https://api.github.com/repos/Urizums/Philosophy-and-Storytelling/commits/dccf2b9ec4b4796b3a8e1fcc58259c9389748cb7"
+    },
+    "protected": false,
+    "protection": {
+      "enabled": false,
+      "required_status_checks": {
+        "enforcement_level": "off",
+        "contexts": [],
+        "checks": []
+      }
+    },
+    "protection_url": "https://api.github.com/repos/Urizums/Philosophy-and-Storytelling/branches/research/nous-genius-evidence-v0-2/protection"
+  },
+  {
+    "name": "research/parallel-philosophers-critical-comparison-v05",
+    "commit": {
+      "sha": "fea636841fdc3e6bda404453f21416413391daaa",
+      "url": "https://api.github.com/repos/Urizums/Philosophy-and-Storytelling/commits/fea636841fdc3e6bda404453f21416413391daaa"
+    },
+    "protected": false,
+    "protection": {
+      "enabled": false,
+      "required_status_checks": {
+        "enforcement_level": "off",
+        "contexts": [],
+        "checks": []
+      }
+    },
+    "protection_url": "https://api.github.com/repos/Urizums/Philosophy-and-Storytelling/branches/research/parallel-philosophers-critical-comparison-v05/protection"
+  },
+  {
+    "name": "research/stage-synthesis-open-horizons-20261021",
+    "commit": {
+      "sha": "1c8e4f1ed5b51b7e85b4b717250cd2807490c3e6",
+      "url": "https://api.github.com/repos/Urizums/Philosophy-and-Storytelling/commits/1c8e4f1ed5b51b7e85b4b717250cd2807490c3e6"
+    },
+    "protected": false,
+    "protection": {
+      "enabled": false,
+      "required_status_checks": {
+        "enforcement_level": "off",
+        "contexts": [],
+        "checks": []
+      }
+    },
+    "protection_url": "https://api.github.com/repos/Urizums/Philosophy-and-Storytelling/branches/research/stage-synthesis-open-horizons-20261021/protection"
+  }
+]

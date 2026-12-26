@@ -1,0 +1,20 @@
+{
+  "02-annotations/sentence-samples/N14-reasoning-boundaries-units.json": "512b36a3a226313f545b76944a6e5ea928ff2e55d8ccdba74d6d3442f1090997",
+  "02-annotations/sentence-samples/N14-reasoning-boundaries-reading.md": "0aa28afcdecd7f32b76a9a105fea578d87926fe793ce89c662cc28b72c7de76a",
+  "00-control/N14-PLAN.md": "146194d454a397155d282e323e4fbb103f4c58b7a261d8334f44d9bfa461f54a",
+  "03-comparisons/N14-ARGUMENT-REVIEW.md": "d2e5b89890e2f5237da2c206a1c2b10499a171f95aea5777ae159a41107ba7eb",
+  "04-visuals/N14-reasoning-boundaries-reading.pdf": "8132056581423731e88ee1e94146cfd7be3a3fe5287e62b7c6ba3a07db47021a",
+  "04-visuals/N14-argument-controls.json": "dce888139dd85dcb26ce44878f0ba77a66cccd567e32e2c8a80019a841da51cd",
+  "04-visuals/N14-argument-controls.canvas": "e52269dfcdf7876cf06e27409d7c53850b0e92de461ae3919d1c7afeb17b7162",
+  "04-visuals/N14-argument-controls.dot": "546fbab41b5ea835d41498ee4c75ec8d34d342a9308f909dfe60698d5e745a47",
+  "04-visuals/N14-argument-controls.svg": "2fb260f6423791f2b8aaca6eaf417d095b3128b380800536bb6bba6c94b8198f",
+  "04-visuals/argument-network-complete.json": "cb429d767e1c5e969a1e3413f8e418abd2641f4c1224074b7044cdcc2fa003ff",
+  "04-visuals/claim-workbench.canvas": "654a373bb9dd90449895d21bea8a0d1044318dc0a24c885aa5191a8f57fb4d46",
+  "02-annotations/sentence-samples/ALL-SAMPLES.json": "497707005964b7682481e585ecd4ebddd5af9614ccebbdf96d2846ad3ea81b40",
+  "02-annotations/sentence-samples/ALL-SAMPLES.md": "34d83db8fc10a806c834a37b3ba885375c803b4bea735e417978672dcd941ee0",
+  "READING-ROUTE.md": "c20e48287a4569fa2b6aed957f4e1551e238bc5f64fe2493afdb87608ab7927c",
+  "00-control/TODO.md": "141df767d36fe2fdd9aa9c53c8f40410df1d51f9030fdddd7d88f561811d46c9",
+  "00-control/HANDOFF.md": "6c6db1b39542dc033c003261e0a5b61cb6e36e19539f50d34adbefa0f4f9139d",
+  "tools/validate_n14.py": "35fc00effcf674f44b8ec21d0993d9570fab2e625de83197a45a0c022bf2a1de",
+  "tools/validate.py": "4a632fda14168259e9083a7650b8730aeaa16e7d89cde5c12e20b66f321bb4d9"
+}

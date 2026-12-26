@@ -1,0 +1,26 @@
+digraph G { rankdir=TB; graph [label="N06 编辑论证关系，非实证因果\n详见同名 JSON 原段锚与可撤销条件",labelloc="t",fontname="Noto Sans CJK SC",fontsize=14,bgcolor="white",pad="0.3",nodesep="0.3",ranksep="0.6"]; node [shape=box,style="rounded,filled",fillcolor="#eef6f7",fontname="Noto Sans CJK SC",fontsize=11]; edge [fontname="Noto Sans CJK SC",fontsize=9,color="#64748b"];
+"N06-OPEN" [label="篇章承诺：从概要进入细节\nB1C2-P003"];
+"N06-SIM" [label="声称若干负面特征相似\nB1C2-P004"];
+"N06-RANK" [label="预设女人/儿童/所谓野蛮人较低\nB1C2-P004"];
+"N06-DEFER" [label="举证超出范围；受众分组免证\nB1C2-P004"];
+"N06-MOST" [label="限定：大多数群体\nB1C2-P005"];
+"N06-UNC" [label="几乎完全无意识\nB1C2-P006"];
+"N06-NEURAL" [label="脊髓>大脑：行为到器官桥未证\nB1C2-P006"];
+"N06-ALL" [label="所有刺激/无反射控制能力\nB1C2-P006"];
+"N06-ISO" [label="孤立者不屈从：对照理想化\nB1C2-P006"];
+"N06-DUAL" [label="慷慨或残酷、英雄或怯懦\nB1C2-P007"];
+"N06-SELF" [label="总压倒自利/自保\nB1C2-P007"];
+"N06-TEST" [label="预定条件下拒绝/协商/纠错可限制强断言\nB1C2-P005,B1C2-P006,B1C2-P007"];
+"N06-OPEN" -> "N06-SIM" [label="引入"];
+"N06-SIM" -> "N06-RANK" [label="并置，不等于证明"];
+"N06-RANK" -> "N06-DEFER" [label="所需举证被推迟"];
+"N06-MOST" -> "N06-ALL" [label="范围张力，非自动形式矛盾"];
+"N06-UNC" -> "N06-NEURAL" [label="缺少定位桥"];
+"N06-NEURAL" -> "N06-RANK" [label="再作原始性类比"];
+"N06-NEURAL" -> "N06-ALL" [label="结构到能力跃迁"];
+"N06-ISO" -> "N06-ALL" [label="个体/群体二分"];
+"N06-DUAL" -> "N06-ALL" [label="道德方向不等于反思机制"];
+"N06-DUAL" -> "N06-SELF" [label="让步后强结论"];
+"N06-TEST" -> "N06-ALL" [label="可限制全称，尚未实施实验"];
+"N06-TEST" -> "N06-SELF" [label="可限制总是，非全部反驳"];
+}

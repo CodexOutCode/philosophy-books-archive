@@ -1,0 +1,23 @@
+digraph G {graph [rankdir=TB,bgcolor="white"];node [shape=box,style="rounded,filled",fillcolor="#eaf4f4",fontname="Noto Sans CJK SC"];edge [fontname="Noto Sans CJK SC",fontsize=10];
+"N28-TYPES" [label="非所有领袖深信，强度不等时长\nB2C3-P008"];
+"N28-FAITH" [label="先相信不独证影响机制或正当\nB2C3-P008,B2C3-P009"];
+"N28-SCALE" [label="移山/十倍/伟大类型须分层\nB2C3-P009,B2C3-P010"];
+"N28-ORGANIZATION" [label="非独处不自动等心理群体\nB2C3-P011,B2C3-P005"];
+"N28-SPECIALTY" [label="专长外判断不足不等不能处事\nB2C3-P011"];
+"N28-MEDIA" [label="报刊替代限制强个人不可缺\nB2C3-P011"];
+"N28-DESPOTISM" [label="权威与专制共现不独证唯一因果\nB2C3-P012,B2C3-P013"];
+"N28-REPLACEMENT" [label="未及时替代是组织条件\nB2C3-P013"];
+"N28-ARREST" [label="逮捕同时改变协调和风险\nB2C3-P013"];
+"N28-SERVITUDE" [label="服从/依赖不独证求奴役\nB2C3-P013,B3C5-P022"];
+"N28-TYPES" -> "N28-FAITH" [label="N28-E01"];
+"N28-FAITH" -> "N28-SCALE" [label="N28-E02"];
+"N28-SCALE" -> "N28-ORGANIZATION" [label="N28-E03"];
+"N28-ORGANIZATION" -> "N28-SPECIALTY" [label="N28-E04"];
+"N28-SPECIALTY" -> "N28-MEDIA" [label="N28-E05"];
+"N28-MEDIA" -> "N28-DESPOTISM" [label="N28-E06"];
+"N28-DESPOTISM" -> "N28-REPLACEMENT" [label="N28-E07"];
+"N28-REPLACEMENT" -> "N28-ARREST" [label="N28-E08"];
+"N28-ARREST" -> "N28-SERVITUDE" [label="N28-E09"];
+"N28-TYPES" -> "N28-DESPOTISM" [label="N28-E10"];
+"N28-SERVITUDE" -> "N28-FAITH" [label="N28-E11"];
+}

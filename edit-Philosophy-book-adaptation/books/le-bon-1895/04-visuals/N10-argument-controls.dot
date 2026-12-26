@@ -1,0 +1,26 @@
+digraph G { rankdir=TB; graph [label="N10 分类、责任感与范围\n编辑关系非实证因果；表行不计句数",labelloc="t",fontname="Noto Sans CJK SC",fontsize=14,bgcolor="white",pad="0.3",nodesep="0.3",ranksep="0.6"]; node [shape=box,style="rounded,filled",fillcolor="#eef6f7",fontname="Noto Sans CJK SC",fontsize=11]; edge [fontname="Noto Sans CJK SC",fontsize=9,color="#64748b"];
+"N10-IDENTITY" [label="匿名/非匿名：角色与程序可能混合\nB3C1-P015"];
+"N10-FEELING" [label="责任感为零：心理非法律责任\nB3C1-P015"];
+"N10-DIRECTION" [label="行动往往不同：常见非必然\nB3C1-P015"];
+"N10-TABLE" [label="原分类表：独立键，不重排段锚\nB3C1-T01"];
+"N10-HOMO" [label="同质依联结维度，非背景全同\nB3C1-P016,B3C1-P017"];
+"N10-SECT" [label="信念唯一联结：定义或事实？\nB3C1-P017"];
+"N10-RANK" [label="职业群体最高组织：量尺未给\nB3C1-P018"];
+"N10-BRIDGE" [label="同职业→教育环境大体相似\nB3C1-P018"];
+"N10-CLASS" [label="利益/生活习惯：类型可交叠\nB3C1-P019"];
+"N10-WORDS" [label="农民/农业例：保留词差\nB3C1-T01,B3C1-P019"];
+"N10-LIMIT" [label="本书限异质，另卷未核出版\nB3C1-P020"];
+"N10-TYPES" [label="后续选典型，非随机总体\nB3C1-P020"];
+"N10-IDENTITY" -> "N10-FEELING" [label="分类不独证心理零值"];
+"N10-FEELING" -> "N10-DIRECTION" [label="感受→行为需独立证据"];
+"N10-TABLE" -> "N10-IDENTITY" [label="表A补正文上下文"];
+"N10-TABLE" -> "N10-HOMO" [label="表B按共同联结细分"];
+"N10-HOMO" -> "N10-SECT" [label="同质性不是背景全同"];
+"N10-SECT" -> "N10-RANK" [label="第一级到最高级需标准"];
+"N10-RANK" -> "N10-BRIDGE" [label="职业共同不逻辑保证经历相近"];
+"N10-HOMO" -> "N10-CLASS" [label="第三类仍需交叠判准"];
+"N10-TABLE" -> "N10-WORDS" [label="表例词不擅自统一"];
+"N10-CLASS" -> "N10-WORDS" [label="正文农业与表农民范围待区分"];
+"N10-LIMIT" -> "N10-HOMO" [label="只简述，不普遍外推"];
+"N10-LIMIT" -> "N10-TYPES" [label="选型范围限制案例推广"];
+}

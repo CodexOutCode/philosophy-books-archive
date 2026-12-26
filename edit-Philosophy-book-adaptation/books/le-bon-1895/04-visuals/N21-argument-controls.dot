@@ -1,0 +1,19 @@
+digraph G {graph [rankdir=TB,bgcolor="white"];node [shape=box,style="rounded,filled",fillcolor="#eaf4f4",fontname="Noto Sans CJK SC"];edge [fontname="Noto Sans CJK SC",fontsize=10];
+"N21-FACT" [label="采事实拒解释：原则可行但需比较\nB3C5-P019"];
+"N21-DISMISS" [label="心理学低劣：评价不独证\nB3C5-P019"];
+"N21-EXCLUDE" [label="考虑服务即非群体：分类排除\nB3C5-P019"];
+"N21-ONLY" [label="威望作用不独证利益感谢全无\nB3C5-P019"];
+"N21-BLAME" [label="不要太责怪：因果与责任不同\nB3C5-P022"];
+"N21-FOLLOW" [label="影响很大部分来自跟随意见\nB3C5-P022"];
+"N21-RARE" [label="罕见/几乎保留例外\nB3C5-P022"];
+"N21-CONTEXT" [label="不同情境时间不直接判矛盾\nB3C5-P022"];
+"N21-FACT" -> "N21-DISMISS" [label="N21-E01"];
+"N21-DISMISS" -> "N21-EXCLUDE" [label="N21-E02"];
+"N21-EXCLUDE" -> "N21-ONLY" [label="N21-E03"];
+"N21-ONLY" -> "N21-FOLLOW" [label="N21-E04"];
+"N21-FOLLOW" -> "N21-BLAME" [label="N21-E05"];
+"N21-FOLLOW" -> "N21-RARE" [label="N21-E06"];
+"N21-RARE" -> "N21-CONTEXT" [label="N21-E07"];
+"N21-CONTEXT" -> "N21-ONLY" [label="N21-E08"];
+"N21-FACT" -> "N21-FOLLOW" [label="N21-E09"];
+}

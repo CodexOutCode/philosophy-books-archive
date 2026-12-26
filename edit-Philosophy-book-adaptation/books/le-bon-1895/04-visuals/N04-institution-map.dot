@@ -1,0 +1,16 @@
+digraph n04 {
+graph [rankdir=LR,bgcolor="#f8fafc",pad=0.5,nodesep=0.6,ranksep=0.9,fontname="Noto Sans CJK SC",fontsize=20,label="制度保留与心理批判：不能只摘支持句",labelloc=t];
+node [shape=box,style="rounded,filled",fillcolor="white",fontname="Noto Sans CJK SC",fontsize=14,color="#0e7490"];
+edge [fontname="Noto Sans CJK SC",fontsize=12,color="#64748b"];
+"jury" [label="陪审保留\n相对可说服与制衡"];
+"jury-limit" [label="零机会/从不动摇\n未获统计核验"];
+"suffrage" [label="普选保留\n实践理由非权利平等论"];
+"elitism" [label="精英等级/危险预测\n并未在保留中撤回"];
+"alternative" [label="作者断言：限制选举不改善\n且必增集团暴政（待证）"];
+"distinction" [label="评价维度不同可相容\n但相容不等于事实已证"];
+"jury" -> "distinction" [label="比较制度"];
+"jury-limit" -> "jury" [label="限制论据"];
+"suffrage" -> "distinction" [label="实践层次"];
+"elitism" -> "suffrage" [label="保留张力"];
+"alternative" -> "suffrage" [label="邻文补充"];
+}

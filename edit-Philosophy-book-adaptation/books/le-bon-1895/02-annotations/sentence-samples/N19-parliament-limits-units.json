@@ -1,0 +1,308 @@
+{
+  "schema_version": "1.0",
+  "title_zh": "议会影响的边界、意见与投票",
+  "source": {
+    "id": "S01",
+    "url": "https://www.gutenberg.org/files/24007/24007-h/24007-h.htm",
+    "kind": "公版法文电子转录；脚注引语和法案例子未独核"
+  },
+  "coverage": {
+    "new_complete_sentences": 11,
+    "previous_complete_sentences": 213,
+    "total_selected_complete_sentences": 224,
+    "full_book_coverage": false,
+    "footnote_context_not_added_to_sentence_count": 1
+  },
+  "dossiers": [
+    {
+      "id": "N19-LB29-PARLIAMENT",
+      "parent_annotation_id": "LB-29",
+      "related_annotation_ids": [
+        "LB-21"
+      ],
+      "paragraph_anchors": [
+        "B3C5-P008",
+        "B3C5-P009",
+        "B3C5-P010",
+        "B3C5-P011",
+        "B3C5-P012"
+      ],
+      "paragraph_sha256_by_anchor": {
+        "B3C5-P008": "abdab687523a050a9f1aa36d6c3629f575bd28644367a70e95c1fdae2206b793",
+        "B3C5-P009": "eb52c31068f65ab7a4b94b55331033b6a3d420138527f8b41b2081db309008e1",
+        "B3C5-P010": "8940ef718589886e0b9701f22cda4633261f5e2fcc51904f5b44514931143213",
+        "B3C5-P011": "45effbc2f68baef037924bde19719f4c38a8af5fef7ec0bab7bb2f9d3e7288fa",
+        "B3C5-P012": "3760ee8280ee28dbfa9f726f093360eb36dd1db25d34d0c34b1ac83f8c3d958d"
+      },
+      "sentence_count": 11,
+      "sentences": [
+        {
+          "translation_zh": "议会群体很容易受暗示；与所有群体一样，暗示来自拥有声望的领袖；但在议会里，暗示易感性有十分明确、值得指出的界限。",
+          "referents_zh": "la suggestion为影响过程；les meneurs是作者所说领袖，不自动等于正式职务；mais后仍谈议会。",
+          "quantifiers_connectives_zh": "très与comme pour toutes保留强一般化；mais同时明确例外条件，不可只引前半说全场无条件被支配。",
+          "inference_and_hidden_bridge_zh": "作者给的是有边界的影响模型；声望/领袖作为唯一来源的语气与后文选民的先前影响，还需区分不同来源和时间。",
+          "descriptive_to_normative_zh": "不能把此段当本项目对现代议会的实际诊断或政治说服方法。",
+          "context_and_counterevidence_zh": "P009–012具体展开界限，P013又说群众不能没有主人；需保留前后条件，不用最强一句包办所有情形。",
+          "modern_testability_zh": "独立识别声望、既有意见和影响结果，避免因某人胜出才定义他为有声望领袖。",
+          "sentence_id": "B3C5-P008-S01-abdab687523a",
+          "paragraph_anchor": "B3C5-P008",
+          "ordinal_in_paragraph": 1,
+          "exact_text_fr": "Les foules parlementaires sont très suggestibles; et, comme pour toutes les foules, la suggestion émane de meneurs possédant du prestige; mais, dans les assemblées parlementaires, la suggestibilité a des limites très nettes qu'il importe de marquer.",
+          "sha256": "abdab687523a050a9f1aa36d6c3629f575bd28644367a70e95c1fdae2206b793",
+          "span_codepoints": {
+            "start_inclusive": 0,
+            "end_exclusive": 249
+          },
+          "source_id": "S01"
+        },
+        {
+          "translation_zh": "在一切地方或区域利益问题上，议会每位成员都抱有固定、不可化解、任何论证都不能动摇的意见。",
+          "referents_zh": "chaque membre为每名议员；opinions是意见，不是原句已经等同的投票行为。",
+          "quantifiers_connectives_zh": "toutes/chaque/aucune是强全称；条件限定地方或区域利益议题，不应扩成所有问题。",
+          "inference_and_hidden_bridge_zh": "即使投票稳定，也不能直接推出内在意见不变；代表责任、承诺、权衡可能使二者分离，列为解释选择而非已证动机。",
+          "descriptive_to_normative_zh": "受地方利益约束不直接证明无理性，也不自动使每项投票正当；效果与伦理分开。",
+          "context_and_counterevidence_zh": "P073脚注所引议员承认少数演说曾改意见、无一改投票，对正文绝对意见固定的支持并不严密；引语本身未独核史实。",
+          "modern_testability_zh": "需分别观察意见、公开立场和投票，不拿一种测量替代其余，也不把脚注单人故事直接外推所有议员。",
+          "sentence_id": "B3C5-P009-S01-f128f50d571d",
+          "paragraph_anchor": "B3C5-P009",
+          "ordinal_in_paragraph": 1,
+          "exact_text_fr": "Sur toutes les questions d'intérêt local ou régional, chaque membre d'une assemblée a des opinions fixes, irréductibles, et qu'aucune argumentation ne pourrait ébranler.",
+          "sha256": "f128f50d571d375707421c0b59b51c93992a3133a0adcd32700b6b112afa8579",
+          "span_codepoints": {
+            "start_inclusive": 0,
+            "end_exclusive": 169
+          },
+          "source_id": "S01"
+        },
+        {
+          "translation_zh": "即使有德摩斯梯尼那样的才能，也无法改变一个议员在保护主义、自产原料蒸馏者的特权等问题上的投票，因为这些代表有影响力选民的要求。",
+          "referents_zh": "le vote明确是投票，不再是上一句意见；qui回指所举问题所承载的要求。bouilleurs de cru只作词义核查，不补1895税制事实。",
+          "quantifiers_connectives_zh": "n’arriverait pas是反事实强断言；telles que只是举例，不等这些问题只可能有地方意义。",
+          "inference_and_hidden_bridge_zh": "选民要求可解释投票约束的一个来源；但有影响选民的要求与议员心理暗示不是同一测量，仍可有责任、策略或真实认同等路径。",
+          "descriptive_to_normative_zh": "不以此教人定向操纵议员或选民，也不判断当代政策正误。",
+          "context_and_counterevidence_zh": "脚注把意见与投票分开，恰说明本句行为稳定不能无缝移作前句内心稳定证据；地方/一般议题分类本身还可能交叠。",
+          "modern_testability_zh": "须识别要求、意见与选择各自证据；修辞性最强演说家反事实不等真实比较实验。",
+          "sentence_id": "B3C5-P009-S02-738c682f1874",
+          "paragraph_anchor": "B3C5-P009",
+          "ordinal_in_paragraph": 2,
+          "exact_text_fr": "Le talent d'un Démosthène n'arriverait pas à changer le vote d'un député sur des questions telles que le protectionnisme ou le privilège des bouilleurs de cru, qui représentent des exigences d'électeurs influents.",
+          "sha256": "738c682f18747598eb45bee507393ea1ecfcebb8efe695ed7719a076075d9df4",
+          "span_codepoints": {
+            "start_inclusive": 170,
+            "end_exclusive": 383
+          },
+          "source_id": "S01"
+        },
+        {
+          "translation_zh": "这些选民先前的暗示影响足以抵消其他一切暗示，并使意见保持绝对固定〔原注25〕。",
+          "referents_zh": "ces électeurs指前句有影响力选民；antérieure标先前作用，25是脚注标记，不是数值结果。",
+          "quantifiers_connectives_zh": "assez...pour给充分强度，toutes与absolue排除例外；此前暗示不等本段已证明无意识过程。",
+          "inference_and_hidden_bridge_zh": "有多来源和不同时间的影响是可保留框架；但从抵消现场演说对投票的作用到意见绝对不动，仍缺变量桥。",
+          "descriptive_to_normative_zh": "履行代表承诺不必等于心理被动，反之也不能据替代解释就认定作者的影响完全不存在。",
+          "context_and_counterevidence_zh": "脚注的引语至多是作者采用的轶事；其少数意见改变与无投票改变，使“绝对意见固定”的表述需收紧，不能伪称引语已实证推翻理论。",
+          "modern_testability_zh": "分先前意见、后续信息及实际投票的变化；不要把任何稳定行为都回溯定义为先前暗示胜出。",
+          "sentence_id": "B3C5-P009-S03-24b8597bc4b6",
+          "paragraph_anchor": "B3C5-P009",
+          "ordinal_in_paragraph": 3,
+          "exact_text_fr": "La suggestion antérieure de ces électeurs est assez prépondérante pour annuler toutes les autres suggestions, et maintenir une fixité absolue d'opinion25.",
+          "sha256": "24b8597bc4b6c8208516c1f3fc42108525908797240e83541eed3e1c5f7f71f8",
+          "span_codepoints": {
+            "start_inclusive": 384,
+            "end_exclusive": 538
+          },
+          "source_id": "S01"
+        },
+        {
+          "translation_zh": "在一般问题上，如推翻内阁、设立税种等，意见就完全不再固定，领袖的暗示便能发挥作用，但方式并不完全像普通群体。",
+          "referents_zh": "questions générales是作者与地方问题的对分；les meneurs仍为影响来源，不代表所有议员必服同一人。",
+          "quantifiers_connectives_zh": "plus du tout强排除稳定；peuvent是可能，mais pas tout à fait保留情境差别。",
+          "inference_and_hidden_bridge_zh": "一般/地方分类需要独立界定，税收也可能牵涉地方利益；不可仅按是否改票来给问题分组以自证模型。",
+          "descriptive_to_normative_zh": "讨论制度影响不等给现实政治操作建议，也不预设所有改票都轻率。",
+          "context_and_counterevidence_zh": "后文多领袖、相反影响解释为何不像普通群体；应保留这一模型复杂度而不是把它压成单一蜂拥。",
+          "modern_testability_zh": "检验需分议题分类与立场变化，不替作者补出固定清单或把其历史举例当现代测量。",
+          "sentence_id": "B3C5-P010-S01-bc9ad4bf1e92",
+          "paragraph_anchor": "B3C5-P010",
+          "ordinal_in_paragraph": 1,
+          "exact_text_fr": "[p. 174]Sur des questions générales: renversement d'un ministère, établissement d'un impôt, etc., il n'y a plus du tout de fixité d'opinion, et les suggestions des meneurs peuvent agir, mais pas tout à fait comme dans une foule ordinaire.",
+          "sha256": "bc9ad4bf1e9295bea30ddc546db9b30b1d2ea1802c6f6c33646be5d5c5dbf4d3",
+          "span_codepoints": {
+            "start_inclusive": 0,
+            "end_exclusive": 238
+          },
+          "source_id": "S01"
+        },
+        {
+          "translation_zh": "每个党派都有自己的领袖，而这些领袖有时具有相等的影响力。",
+          "referents_zh": "qui指各党派领袖；égalité说影响力相等，不是人数或正式地位相等。",
+          "quantifiers_connectives_zh": "Chaque为全称，每党有领袖；parfois限定影响相等只在有时。",
+          "inference_and_hidden_bridge_zh": "多来源竞争可解释不同于单领袖场景的变化，但相等影响必须独立识别，不能仅由议员犹豫倒推出相等。",
+          "descriptive_to_normative_zh": "影响相等不直接意味着政治价值、知识或正当性相等。",
+          "context_and_counterevidence_zh": "下一句从相反影响推必然犹豫，需放回有时相等的情景，而不是把限定扩成所有议会始终如此。",
+          "modern_testability_zh": "明确影响的观察尺度，不用票数相等或一时犹豫直接替代所有心理机制。",
+          "sentence_id": "B3C5-P010-S02-f201ce165e2b",
+          "paragraph_anchor": "B3C5-P010",
+          "ordinal_in_paragraph": 2,
+          "exact_text_fr": "Chaque parti a ses meneurs, qui ont parfois une égale influence.",
+          "sha256": "f201ce165e2be26784f42b5fb535452ece66651cfb116c97283909355ed10819",
+          "span_codepoints": {
+            "start_inclusive": 239,
+            "end_exclusive": 303
+          },
+          "source_id": "S01"
+        },
+        {
+          "translation_zh": "由此，议员置身于相反暗示之间，并必然变得十分犹豫。",
+          "referents_zh": "Il en résulte回指前述多领袖及有时相等的作用；le député是作者概括对象，不是被识别的具体样本。",
+          "quantifiers_connectives_zh": "fatalement为强必然；contraires说方向相反，不按词义就保证力量相等或无法作决定。",
+          "inference_and_hidden_bridge_zh": "竞争影响可能导致犹豫，但也可能按原则、证据或承诺作选择；需区分解释可能性和必然性，不预设备选已被验证。",
+          "descriptive_to_normative_zh": "犹豫可以反映权衡，不自动等低智；坚定也不自动等理性。",
+          "context_and_counterevidence_zh": "前句parfois是关键条件，后句常见反向投票仍不能单独识别犹豫的来源。",
+          "modern_testability_zh": "先观察独立的意见冲突与决策过程，再看行为；不能只看改票就诊断被暗示。",
+          "sentence_id": "B3C5-P010-S03-535ea4b66cb0",
+          "paragraph_anchor": "B3C5-P010",
+          "ordinal_in_paragraph": 3,
+          "exact_text_fr": "Il en résulte que le député se trouve entre des suggestions contraires et devient fatalement très hésitant.",
+          "sha256": "535ea4b66cb01d66b60fbd4557d2ef6859c99e2eb4510c52bd329feb6e58ca42",
+          "span_codepoints": {
+            "start_inclusive": 304,
+            "end_exclusive": 411
+          },
+          "source_id": "S01"
+        },
+        {
+          "translation_zh": "所以，人们常见他相隔一刻钟便作出相反投票，给法律加入使之失效的条文：例如先取消实业家选择和解雇工人的权利，再用一项修正案几乎取消这个措施。",
+          "referents_zh": "le/on le指概括议员；un article/la loi、cette mesure层次不同，原文未指明具体法案或议事记录。",
+          "quantifiers_connectives_zh": "souvent为频率，à un quart d’heure为强时距描述；à peu près保留几乎，不译成完全取消。",
+          "inference_and_hidden_bridge_zh": "票面变化、条款相互抵消和内心摇摆不是同一事实；没有法案目标与修正过程，不能独证不理性，也不能反过来擅说必是合理妥协。",
+          "descriptive_to_normative_zh": "原文涉及劳动权利，但本轮不提供当代法律意见或政策价值裁决。",
+          "context_and_counterevidence_zh": "这是作者列例，未给可复查日期/条文，作为叙述证据分析；不扩法律史考据或虚称已验证具体失误。",
+          "modern_testability_zh": "需要程序、文本与前后方案信息才可判断改变含义；修辞中的频率/时间不当统计数据。",
+          "sentence_id": "B3C5-P010-S04-cb7071fe670e",
+          "paragraph_anchor": "B3C5-P010",
+          "ordinal_in_paragraph": 4,
+          "exact_text_fr": "C'est pourquoi on le voit souvent, à un quart d'heure de distance, voter de façon contraire, ajouter à une loi un article qui la détruit: ôter par exemple aux industriels le droit de choisir et de congédier leurs ouvriers, puis annuler à peu près cette mesure par un amendement.",
+          "sha256": "cb7071fe670edad9c6141e7596537348a2860c09f5f49ee69bf5d077b55c1c61",
+          "span_codepoints": {
+            "start_inclusive": 412,
+            "end_exclusive": 690
+          },
+          "source_id": "S01"
+        },
+        {
+          "translation_zh": "因此，每届立法期里，一个议院既有十分固定的意见，也有十分犹疑不定的意见。",
+          "referents_zh": "une Chambre为集体机构；同一机构的不同议题表现，不等每名议员在同一问题同时固定又摇摆。",
+          "quantifiers_connectives_zh": "à chaque législature为宽时间全称；d’autres明确另一部分意见。",
+          "inference_and_hidden_bridge_zh": "混合稳定与变动可与前述议题分层相容，不能只因同时出现两种形容词就断逻辑矛盾。",
+          "descriptive_to_normative_zh": "制度层面表态不能直接读成每人的内在心理，也不直接判整体制度优劣。",
+          "context_and_counterevidence_zh": "这是作者对模型复杂性的明示承认；仍要检查分类是否独立于结果而不是事后安排。",
+          "modern_testability_zh": "分别对议题、机构表决和个人意见定位，避免聚合层与个人层相互替代。",
+          "sentence_id": "B3C5-P011-S01-78c40d5a4be3",
+          "paragraph_anchor": "B3C5-P011",
+          "ordinal_in_paragraph": 1,
+          "exact_text_fr": "Et c'est pourquoi, à chaque législature, une Chambre a des opinions très fixes et d'autres opinions très indécises.",
+          "sha256": "78c40d5a4be3e2c671eb7e7f306f7e32fe7df90186f6eb40a6b515d7e9e247a2",
+          "span_codepoints": {
+            "start_inclusive": 0,
+            "end_exclusive": 115
+          },
+          "source_id": "S01"
+        },
+        {
+          "translation_zh": "归根结底，由于一般问题数量最多，犹豫便占了上风；选民带来的持续顾虑又维持这种犹豫，其潜在暗示总倾向于抵消领袖的影响。",
+          "referents_zh": "dont回指l’électeur，latent是潜在影响；不是说选民本人必须在场或直接发言。",
+          "quantifiers_connectives_zh": "les plus nombreuses从数量作推论；constante/toujours强，但tend仍是倾向，不等每次完全抵消。",
+          "inference_and_hidden_bridge_zh": "议题数量多不自动等决策重要性或心理时间占比大；选民影响与领袖作用可以竞争，但顾虑也可来自问责或价值权衡。",
+          "descriptive_to_normative_zh": "选民监督不天然就是不理性的恐惧，也不应因此抹掉可能的压力；本轮不判实际动机。",
+          "context_and_counterevidence_zh": "P009地方问题说先前影响完全取消其他暗示，此处一般问题说潜在影响倾向制衡：条件不同可以相容，不强抹差异。",
+          "modern_testability_zh": "需分别识别议题数量、权重、顾虑与影响路径；不把作者的多数议题概括当已完成议程统计。",
+          "sentence_id": "B3C5-P011-S02-b0b6e7388678",
+          "paragraph_anchor": "B3C5-P011",
+          "ordinal_in_paragraph": 2,
+          "exact_text_fr": "Au fond, les questions générales étant les plus nombreuses, c'est l'indécision qui domine, indécision entretenue par la crainte constante de l'électeur, dont la suggestion latente tend toujours à contre-balancer l'influence des meneurs.",
+          "sha256": "b0b6e738867893a2dc9334bffbc62b8173543e8bfbd8d030e239f971ebc373cb",
+          "span_codepoints": {
+            "start_inclusive": 116,
+            "end_exclusive": 352
+          },
+          "source_id": "S01"
+        },
+        {
+          "translation_zh": "不过，在那些议员尚无明确既定意见的众多讨论中，领袖终究才是真正的主导者。",
+          "referents_zh": "où限定讨论情境；les membres有无先前明确意见是前提，不是本项目已测的群体属性。",
+          "quantifiers_connectives_zh": "cependant回应竞争影响；en définitive/vrais maîtres强调主导，nombreuses不等全部。",
+          "inference_and_hidden_bridge_zh": "有无先前意见可作为影响作用的候选条件，但必须先识别，不能见领袖获胜就倒推议员原先没有意见。",
+          "descriptive_to_normative_zh": "主导者比喻不自动证明全部人天性求奴役，也不等现实治理中的合法权力归属。",
+          "context_and_counterevidence_zh": "P013紧接着再作群众不能无主人的强扩展，本句限定不能被后文吞掉；旧LB29总体制度优点仍保留。",
+          "modern_testability_zh": "区分提案、解释、协调、说服与盲从等路径；领袖作用存在并不独证作者所选心理机制。",
+          "sentence_id": "B3C5-P012-S01-3760ee8280ee",
+          "paragraph_anchor": "B3C5-P012",
+          "ordinal_in_paragraph": 1,
+          "exact_text_fr": "Ce sont cependant les meneurs qui sont en définitive les vrais maîtres dans les discussions nombreuses où les membres d'une assemblée n'ont pas d'opinions antérieures bien arrêtées.",
+          "sha256": "3760ee8280ee28dbfa9f726f093360eb36dd1db25d34d0c34b1ac83f8c3d958d",
+          "span_codepoints": {
+            "start_inclusive": 0,
+            "end_exclusive": 181
+          },
+          "source_id": "S01"
+        }
+      ]
+    }
+  ],
+  "complete_context_paragraphs": [
+    {
+      "id": "B3C5-P007",
+      "text": "Le type le plus parfait du simplisme des assemblées [p. 173] fut réalisé par les jacobins de notre grande Révolution. Tous dogmatiques et logiques, la cervelle pleine de généralités vagues, ils s'occupaient d'appliquer des principes fixes sans se soucier des événements; et on a pu dire avec raison qu'ils avaient traversé la Révolution sans la voir. Avec les dogmes très simples qui leur servaient de guide, ils s'imaginaient refaire une société de toutes pièces, et ramener une civilisation raffinée à une phase très antérieure de l'évolution sociale. Les moyens qu'ils employèrent pour réaliser leur rêve étaient également empreints d'un absolu simplisme. Ils se bornaient en effet, à détruire violemment ce qui les gênait. Tous, d'ailleurs, girondins, montagnards, thermidoriens, etc., étaient animés du même esprit.",
+      "sha256": "d4e149e2cd2dbff640387fee683d11d075aaf9987e136ef6d76da2ed098ede78"
+    },
+    {
+      "id": "B3C5-P008",
+      "text": "Les foules parlementaires sont très suggestibles; et, comme pour toutes les foules, la suggestion émane de meneurs possédant du prestige; mais, dans les assemblées parlementaires, la suggestibilité a des limites très nettes qu'il importe de marquer.",
+      "sha256": "abdab687523a050a9f1aa36d6c3629f575bd28644367a70e95c1fdae2206b793"
+    },
+    {
+      "id": "B3C5-P009",
+      "text": "Sur toutes les questions d'intérêt local ou régional, chaque membre d'une assemblée a des opinions fixes, irréductibles, et qu'aucune argumentation ne pourrait ébranler. Le talent d'un Démosthène n'arriverait pas à changer le vote d'un député sur des questions telles que le protectionnisme ou le privilège des bouilleurs de cru, qui représentent des exigences d'électeurs influents. La suggestion antérieure de ces électeurs est assez prépondérante pour annuler toutes les autres suggestions, et maintenir une fixité absolue d'opinion25.",
+      "sha256": "eb52c31068f65ab7a4b94b55331033b6a3d420138527f8b41b2081db309008e1"
+    },
+    {
+      "id": "B3C5-P010",
+      "text": "[p. 174]Sur des questions générales: renversement d'un ministère, établissement d'un impôt, etc., il n'y a plus du tout de fixité d'opinion, et les suggestions des meneurs peuvent agir, mais pas tout à fait comme dans une foule ordinaire. Chaque parti a ses meneurs, qui ont parfois une égale influence. Il en résulte que le député se trouve entre des suggestions contraires et devient fatalement très hésitant. C'est pourquoi on le voit souvent, à un quart d'heure de distance, voter de façon contraire, ajouter à une loi un article qui la détruit: ôter par exemple aux industriels le droit de choisir et de congédier leurs ouvriers, puis annuler à peu près cette mesure par un amendement.",
+      "sha256": "8940ef718589886e0b9701f22cda4633261f5e2fcc51904f5b44514931143213"
+    },
+    {
+      "id": "B3C5-P011",
+      "text": "Et c'est pourquoi, à chaque législature, une Chambre a des opinions très fixes et d'autres opinions très indécises. Au fond, les questions générales étant les plus nombreuses, c'est l'indécision qui domine, indécision entretenue par la crainte constante de l'électeur, dont la suggestion latente tend toujours à contre-balancer l'influence des meneurs.",
+      "sha256": "45effbc2f68baef037924bde19719f4c38a8af5fef7ec0bab7bb2f9d3e7288fa"
+    },
+    {
+      "id": "B3C5-P012",
+      "text": "Ce sont cependant les meneurs qui sont en définitive les vrais maîtres dans les discussions nombreuses où les membres d'une assemblée n'ont pas d'opinions antérieures bien arrêtées.",
+      "sha256": "3760ee8280ee28dbfa9f726f093360eb36dd1db25d34d0c34b1ac83f8c3d958d"
+    },
+    {
+      "id": "B3C5-P013",
+      "text": "La nécessité de ces meneurs est évidente puisque, sous le nom de chefs de groupes, on les retrouve dans les assemblées de tous les pays. Ils sont les vrais souverains d'une assemblée. Les hommes en foule ne sauraient se passer d'un maître. Et c'est pourquoi les [p. 175] votes d'une assemblée ne représentent généralement que les opinions d'une petite minorité.",
+      "sha256": "fab83a3ae5f72a7af8b2cf38078e076a913d187106edbcb9f4a3f573ab0a6e0f"
+    },
+    {
+      "id": "B3C5-P073",
+      "text": "25 C'est à ces opinions antérieurement fixées et rendues irréductibles par des nécessités électorales, que s'applique sans doute cette réflexion d'un vieux parlementaire anglais: «Depuis cinquante ans que je siège à Westminster, j'ai entendu des milliers de discours; il en est peu qui aient changé mon opinion; mais pas un seul n'a changé mon vote.»",
+      "sha256": "fc259d2e0ee7072adc3b9dde696c9deafae9429548f0b1f36f5681f47817daf8"
+    }
+  ],
+  "footnote_context": {
+    "anchor": "B3C5-P073",
+    "kind": "original_footnote_25_context_not_new_selected_sentence",
+    "text_fr": "25 C'est à ces opinions antérieurement fixées et rendues irréductibles par des nécessités électorales, que s'applique sans doute cette réflexion d'un vieux parlementaire anglais: «Depuis cinquante ans que je siège à Westminster, j'ai entendu des milliers de discours; il en est peu qui aient changé mon opinion; mais pas un seul n'a changé mon vote.»",
+    "translation_zh": "原注25：作者认为，那位英国老议员的感言适用于因选举需要而预先固定的意见：在威斯敏斯特任职五十年，听过数千次演说；其中少数改变过他的意见，却没有一次改变他的投票。（本项目自译，未核人物身份或引语真实性。）",
+    "analysis_zh": "正文从投票稳定滑向意见绝对不变；所引者却把少数意见改变与零投票改变分开。这个书内证据支持区分变量，不是历史统计/对全部议员的实证反证。sans doute为作者将引语适配本段的判断口吻，不添成独立核验。“少数”保留引语的模糊量词，不提供具体实例或精确数量；这里评的是支持范围，不据此宣判形式矛盾。",
+    "sha256": "fc259d2e0ee7072adc3b9dde696c9deafae9429548f0b1f36f5681f47817daf8"
+  },
+  "limits_zh": "五段11句，另脚注25全段辅助解读不另计句数；旧LB29本轮须同步修订，意见与投票不互换，不提供现实政治策略。",
+  "lexical_reference": {
+    "id": "LEX-N19-BOUILLEUR",
+    "url": "https://www.dictionnaire-academie.fr/article/A8B1138",
+    "work": "Dictionnaire de l’Académie française, 8e édition, bouilleur",
+    "use_zh": "仅支持自产原料蒸馏者这一词义，不支持1895或当前税制。官方条目的检索返回已读；直接打开本轮缓存失败，不假称完整页面抓取。"
+  }
+}

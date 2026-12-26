@@ -1,0 +1,546 @@
+[
+  {
+    "name": "agent/g-t01-t02-reader-regression-20261101",
+    "commit": {
+      "sha": "0c22deb214832b3ff3b01988312ee79292bbb64d",
+      "url": "https://api.github.com/repos/Urizums/edit-Philosophy-book-adaptation/commits/0c22deb214832b3ff3b01988312ee79292bbb64d"
+    },
+    "protected": false
+  },
+  {
+    "name": "agent/h-x06-svg-app-roundtrip-20261101",
+    "commit": {
+      "sha": "d9d63ac07e62aede507f651933e765534ed6c303",
+      "url": "https://api.github.com/repos/Urizums/edit-Philosophy-book-adaptation/commits/d9d63ac07e62aede507f651933e765534ed6c303"
+    },
+    "protected": false
+  },
+  {
+    "name": "audit/agent-b-groundwork-1785-1786-print80-83-84-20261102",
+    "commit": {
+      "sha": "b610e40775a8885e54dfa781bfddbe5f53898cf5",
+      "url": "https://api.github.com/repos/Urizums/edit-Philosophy-book-adaptation/commits/b610e40775a8885e54dfa781bfddbe5f53898cf5"
+    },
+    "protected": false
+  },
+  {
+    "name": "main",
+    "commit": {
+      "sha": "4c191c9f2f23b7007e1e030f0a180bfa53ef76b9",
+      "url": "https://api.github.com/repos/Urizums/edit-Philosophy-book-adaptation/commits/4c191c9f2f23b7007e1e030f0a180bfa53ef76b9"
+    },
+    "protected": false
+  },
+  {
+    "name": "plan/lebon-core-flow-20261103",
+    "commit": {
+      "sha": "852f9f36f4ae4cef66534cd0148bcf3d1c98061a",
+      "url": "https://api.github.com/repos/Urizums/edit-Philosophy-book-adaptation/commits/852f9f36f4ae4cef66534cd0148bcf3d1c98061a"
+    },
+    "protected": false
+  },
+  {
+    "name": "research/civilization-dual-reading-01",
+    "commit": {
+      "sha": "9e44a4a6ee0e846f69436924555f7606590ef5c8",
+      "url": "https://api.github.com/repos/Urizums/edit-Philosophy-book-adaptation/commits/9e44a4a6ee0e846f69436924555f7606590ef5c8"
+    },
+    "protected": false
+  },
+  {
+    "name": "research/foucault-discipline-plan-01",
+    "commit": {
+      "sha": "95eb2edb193a6e687f528fb8c44d580fac76f8e1",
+      "url": "https://api.github.com/repos/Urizums/edit-Philosophy-book-adaptation/commits/95eb2edb193a6e687f528fb8c44d580fac76f8e1"
+    },
+    "protected": false
+  },
+  {
+    "name": "research/issue73-nonblind-source-audit-20261105",
+    "commit": {
+      "sha": "a1207b1c668a466d136c043032dd8a30efb54b6a",
+      "url": "https://api.github.com/repos/Urizums/edit-Philosophy-book-adaptation/commits/a1207b1c668a466d136c043032dd8a30efb54b6a"
+    },
+    "protected": false
+  },
+  {
+    "name": "research/kant-b21-b27-continuous-reader",
+    "commit": {
+      "sha": "0b8bf6e1f9cb91c2bcfda0cdf28fa3c7271a6b10",
+      "url": "https://api.github.com/repos/Urizums/edit-Philosophy-book-adaptation/commits/0b8bf6e1f9cb91c2bcfda0cdf28fa3c7271a6b10"
+    },
+    "protected": false
+  },
+  {
+    "name": "research/kant-b26-2026-interpretive-review",
+    "commit": {
+      "sha": "106260608cf594b7469500f9ead0b9006060ce4b",
+      "url": "https://api.github.com/repos/Urizums/edit-Philosophy-book-adaptation/commits/106260608cf594b7469500f9ead0b9006060ce4b"
+    },
+    "protected": false
+  },
+  {
+    "name": "research/kant-b1787-facsimile-audit",
+    "commit": {
+      "sha": "6fb8ca6ebeb63a472342f33855fbc3a1f2d0e1b3",
+      "url": "https://api.github.com/repos/Urizums/edit-Philosophy-book-adaptation/commits/6fb8ca6ebeb63a472342f33855fbc3a1f2d0e1b3"
+    },
+    "protected": false
+  },
+  {
+    "name": "research/kant-b1787-rsl-catalog-check-20261102",
+    "commit": {
+      "sha": "32a0e4556577c4665cecd2c039861002ef60914c",
+      "url": "https://api.github.com/repos/Urizums/edit-Philosophy-book-adaptation/commits/32a0e4556577c4665cecd2c039861002ef60914c"
+    },
+    "protected": false
+  },
+  {
+    "name": "research/kant-critique-a-b-plan",
+    "commit": {
+      "sha": "abf527f7b266faff40ea52d8873ffa58ead9088b",
+      "url": "https://api.github.com/repos/Urizums/edit-Philosophy-book-adaptation/commits/abf527f7b266faff40ea52d8873ffa58ead9088b"
+    },
+    "protected": false
+  },
+  {
+    "name": "research/kant-groundwork-1785-plan",
+    "commit": {
+      "sha": "fb582820ad57f690456ccd17bba60b5137a1841f",
+      "url": "https://api.github.com/repos/Urizums/edit-Philosophy-book-adaptation/commits/fb582820ad57f690456ccd17bba60b5137a1841f"
+    },
+    "protected": false
+  },
+  {
+    "name": "research/kant-phase-ii-review-integration",
+    "commit": {
+      "sha": "a6faefeaa38b4fd4ad85978ed25f715facabcd87",
+      "url": "https://api.github.com/repos/Urizums/edit-Philosophy-book-adaptation/commits/a6faefeaa38b4fd4ad85978ed25f715facabcd87"
+    },
+    "protected": false
+  },
+  {
+    "name": "research/lebon-A-reader-20261101",
+    "commit": {
+      "sha": "0afc06f52e0adf650019ae64128f6f2d5a0dd37b",
+      "url": "https://api.github.com/repos/Urizums/edit-Philosophy-book-adaptation/commits/0afc06f52e0adf650019ae64128f6f2d5a0dd37b"
+    },
+    "protected": false
+  },
+  {
+    "name": "research/lebon-B-X02-history-20261101",
+    "commit": {
+      "sha": "02f956353ac0e24c582f7b481de1c7f6a5c9519d",
+      "url": "https://api.github.com/repos/Urizums/edit-Philosophy-book-adaptation/commits/02f956353ac0e24c582f7b481de1c7f6a5c9519d"
+    },
+    "protected": false
+  },
+  {
+    "name": "research/lebon-C-X03-reception-20261101",
+    "commit": {
+      "sha": "ff209f45a09816bf2c51d32d956f1ef359e23e39",
+      "url": "https://api.github.com/repos/Urizums/edit-Philosophy-book-adaptation/commits/ff209f45a09816bf2c51d32d956f1ef359e23e39"
+    },
+    "protected": false
+  },
+  {
+    "name": "research/lebon-D-evidence-triage-20261101",
+    "commit": {
+      "sha": "ab5b3b9337ee73048f6454793a8d285aa66efb10",
+      "url": "https://api.github.com/repos/Urizums/edit-Philosophy-book-adaptation/commits/ab5b3b9337ee73048f6454793a8d285aa66efb10"
+    },
+    "protected": false
+  },
+  {
+    "name": "research/lebon-E-first-edition-variants-20261101",
+    "commit": {
+      "sha": "996b81e8aa02919657d8116d958c662407ae85c2",
+      "url": "https://api.github.com/repos/Urizums/edit-Philosophy-book-adaptation/commits/996b81e8aa02919657d8116d958c662407ae85c2"
+    },
+    "protected": false
+  },
+  {
+    "name": "research/lebon-F-guillot-chain-20261101",
+    "commit": {
+      "sha": "c714bfd19509d7ea40f2816acb3d6bff4dfc9fea",
+      "url": "https://api.github.com/repos/Urizums/edit-Philosophy-book-adaptation/commits/c714bfd19509d7ea40f2816acb3d6bff4dfc9fea"
+    },
+    "protected": false
+  },
+  {
+    "name": "research/lebon-LB04-m4-20261104",
+    "commit": {
+      "sha": "fb3f28953f3409c83a9b287b9391d71e0c53baec",
+      "url": "https://api.github.com/repos/Urizums/edit-Philosophy-book-adaptation/commits/fb3f28953f3409c83a9b287b9391d71e0c53baec"
+    },
+    "protected": false
+  },
+  {
+    "name": "research/lebon-LB20-m3-20261103",
+    "commit": {
+      "sha": "d8dbdb7159bee61c82e627b818d17fe0f6f336be",
+      "url": "https://api.github.com/repos/Urizums/edit-Philosophy-book-adaptation/commits/d8dbdb7159bee61c82e627b818d17fe0f6f336be"
+    },
+    "protected": false
+  },
+  {
+    "name": "research/lebon-LB29-m5-20261104",
+    "commit": {
+      "sha": "058e7ee3bc44e7f895f4df9a5fb944002a689357",
+      "url": "https://api.github.com/repos/Urizums/edit-Philosophy-book-adaptation/commits/058e7ee3bc44e7f895f4df9a5fb944002a689357"
+    },
+    "protected": false
+  },
+  {
+    "name": "research/lebon-M6-fullbook-synthesis-20261104",
+    "commit": {
+      "sha": "86473f2fbc51c0fb0c715f9c86cccf6d9bcbe267",
+      "url": "https://api.github.com/repos/Urizums/edit-Philosophy-book-adaptation/commits/86473f2fbc51c0fb0c715f9c86cccf6d9bcbe267"
+    },
+    "protected": false
+  },
+  {
+    "name": "research/lebon-guillot-appendix",
+    "commit": {
+      "sha": "07f90c0d7ca4018573bd09878690965ea7faa482",
+      "url": "https://api.github.com/repos/Urizums/edit-Philosophy-book-adaptation/commits/07f90c0d7ca4018573bd09878690965ea7faa482"
+    },
+    "protected": false
+  },
+  {
+    "name": "research/lebon-n01-witness-dependence",
+    "commit": {
+      "sha": "1d950af9ff91eb8cbf509490403eeed75dac65bd",
+      "url": "https://api.github.com/repos/Urizums/edit-Philosophy-book-adaptation/commits/1d950af9ff91eb8cbf509490403eeed75dac65bd"
+    },
+    "protected": false
+  },
+  {
+    "name": "research/lebon-n02-group-task-baselines",
+    "commit": {
+      "sha": "efaa07e7e15bfdb31c9d83db069f82daac556d3f",
+      "url": "https://api.github.com/repos/Urizums/edit-Philosophy-book-adaptation/commits/efaa07e7e15bfdb31c9d83db069f82daac556d3f"
+    },
+    "protected": false
+  },
+  {
+    "name": "research/lebon-n03-later-edition-evidence",
+    "commit": {
+      "sha": "da2a4c2d93e1e7e9b29636b9a4642f674fe0322b",
+      "url": "https://api.github.com/repos/Urizums/edit-Philosophy-book-adaptation/commits/da2a4c2d93e1e7e9b29636b9a4642f674fe0322b"
+    },
+    "protected": false
+  },
+  {
+    "name": "research/lebon-n03-scope-correction",
+    "commit": {
+      "sha": "4585015d97873e93c954a9d73d6ced39e5cb6578",
+      "url": "https://api.github.com/repos/Urizums/edit-Philosophy-book-adaptation/commits/4585015d97873e93c954a9d73d6ced39e5cb6578"
+    },
+    "protected": false
+  },
+  {
+    "name": "research/lebon-n04-institution-sentences",
+    "commit": {
+      "sha": "369283dae11273dac6633c721074666aec0feff3",
+      "url": "https://api.github.com/repos/Urizums/edit-Philosophy-book-adaptation/commits/369283dae11273dac6633c721074666aec0feff3"
+    },
+    "protected": false
+  },
+  {
+    "name": "research/lebon-n06-hierarchy-reading",
+    "commit": {
+      "sha": "73887c1d9aaba071c50cf92736907c085642dd4d",
+      "url": "https://api.github.com/repos/Urizums/edit-Philosophy-book-adaptation/commits/73887c1d9aaba071c50cf92736907c085642dd4d"
+    },
+    "protected": false
+  },
+  {
+    "name": "research/lebon-n07-observation-reading",
+    "commit": {
+      "sha": "770c82214db740dd8f26e9c4c75a2deb2d8fc12f",
+      "url": "https://api.github.com/repos/Urizums/edit-Philosophy-book-adaptation/commits/770c82214db740dd8f26e9c4c75a2deb2d8fc12f"
+    },
+    "protected": false
+  },
+  {
+    "name": "research/lebon-n08-repetition-reading",
+    "commit": {
+      "sha": "a4003861602505326b9393539811d41e222149f1",
+      "url": "https://api.github.com/repos/Urizums/edit-Philosophy-book-adaptation/commits/a4003861602505326b9393539811d41e222149f1"
+    },
+    "protected": false
+  },
+  {
+    "name": "research/lebon-n09-prestige-route",
+    "commit": {
+      "sha": "4b8814219b2ef9056e6852e5c0a3ea781f3f8a5e",
+      "url": "https://api.github.com/repos/Urizums/edit-Philosophy-book-adaptation/commits/4b8814219b2ef9056e6852e5c0a3ea781f3f8a5e"
+    },
+    "protected": false
+  },
+  {
+    "name": "research/lebon-n10-classification-reading",
+    "commit": {
+      "sha": "5ed1ff4de550da7f0113465c2744487b21b92f85",
+      "url": "https://api.github.com/repos/Urizums/edit-Philosophy-book-adaptation/commits/5ed1ff4de550da7f0113465c2744487b21b92f85"
+    },
+    "protected": false
+  },
+  {
+    "name": "research/lebon-n11-responsibility-reading",
+    "commit": {
+      "sha": "be49bbf225c13305557b01f0d1cf9ba686d72cf6",
+      "url": "https://api.github.com/repos/Urizums/edit-Philosophy-book-adaptation/commits/be49bbf225c13305557b01f0d1cf9ba686d72cf6"
+    },
+    "protected": false
+  },
+  {
+    "name": "research/lebon-n12-jury-evidence",
+    "commit": {
+      "sha": "93291b95ba1f054919ee3dce099c15f42f7df290",
+      "url": "https://api.github.com/repos/Urizums/edit-Philosophy-book-adaptation/commits/93291b95ba1f054919ee3dce099c15f42f7df290"
+    },
+    "protected": false
+  },
+  {
+    "name": "research/lebon-n13-word-meaning",
+    "commit": {
+      "sha": "91fc8648c1295465e2c617da2f7ffa75e4a01b2d",
+      "url": "https://api.github.com/repos/Urizums/edit-Philosophy-book-adaptation/commits/91fc8648c1295465e2c617da2f7ffa75e4a01b2d"
+    },
+    "protected": false
+  },
+  {
+    "name": "research/lebon-n14-reasoning-boundaries",
+    "commit": {
+      "sha": "d6533856b087d6b9d9264d42b097ad2ede721eca",
+      "url": "https://api.github.com/repos/Urizums/edit-Philosophy-book-adaptation/commits/d6533856b087d6b9d9264d42b097ad2ede721eca"
+    },
+    "protected": false
+  },
+  {
+    "name": "research/lebon-n15-morality-conditions",
+    "commit": {
+      "sha": "0696eb4114af5191ef158b504f30cfe569b25539",
+      "url": "https://api.github.com/repos/Urizums/edit-Philosophy-book-adaptation/commits/0696eb4114af5191ef158b504f30cfe569b25539"
+    },
+    "protected": false
+  },
+  {
+    "name": "research/lebon-n16-religious-form",
+    "commit": {
+      "sha": "e3b26988f55d41af942eefafa1b7b0a38e22b159",
+      "url": "https://api.github.com/repos/Urizums/edit-Philosophy-book-adaptation/commits/e3b26988f55d41af942eefafa1b7b0a38e22b159"
+    },
+    "protected": false
+  },
+  {
+    "name": "research/lebon-n17-theatre-recognition",
+    "commit": {
+      "sha": "20f4938a4edd68c746a3e0d735041637d0f8168c",
+      "url": "https://api.github.com/repos/Urizums/edit-Philosophy-book-adaptation/commits/20f4938a4edd68c746a3e0d735041637d0f8168c"
+    },
+    "protected": false
+  },
+  {
+    "name": "research/lebon-n18-belief-decline",
+    "commit": {
+      "sha": "3713ef8f6ba7683ed922f38fe127e2a275267abe",
+      "url": "https://api.github.com/repos/Urizums/edit-Philosophy-book-adaptation/commits/3713ef8f6ba7683ed922f38fe127e2a275267abe"
+    },
+    "protected": false
+  },
+  {
+    "name": "research/lebon-n19-parliament-revisions",
+    "commit": {
+      "sha": "f0467b221086f62c62fea8928e6e53ca557c9e03",
+      "url": "https://api.github.com/repos/Urizums/edit-Philosophy-book-adaptation/commits/f0467b221086f62c62fea8928e6e53ca557c9e03"
+    },
+    "protected": false
+  },
+  {
+    "name": "research/lebon-n20-technical-institutions",
+    "commit": {
+      "sha": "202d9d3d60b68d435f89ad885a8a4ec3284cf4c8",
+      "url": "https://api.github.com/repos/Urizums/edit-Philosophy-book-adaptation/commits/202d9d3d60b68d435f89ad885a8a4ec3284cf4c8"
+    },
+    "protected": false
+  },
+  {
+    "name": "research/lebon-n21-leader-feedback",
+    "commit": {
+      "sha": "cd180ee8a9438d8c04c932dfe0fb73230241cc07",
+      "url": "https://api.github.com/repos/Urizums/edit-Philosophy-book-adaptation/commits/cd180ee8a9438d8c04c932dfe0fb73230241cc07"
+    },
+    "protected": false
+  },
+  {
+    "name": "research/lebon-n22-education-mobility",
+    "commit": {
+      "sha": "f7b42ad52dd5f1061df07e4f8218b80f50382188",
+      "url": "https://api.github.com/repos/Urizums/edit-Philosophy-book-adaptation/commits/f7b42ad52dd5f1061df07e4f8218b80f50382188"
+    },
+    "protected": false
+  },
+  {
+    "name": "research/lebon-n23-institution-origins",
+    "commit": {
+      "sha": "ef800745c18e7438e01bc5c78ed792c0fc6173de",
+      "url": "https://api.github.com/repos/Urizums/edit-Philosophy-book-adaptation/commits/ef800745c18e7438e01bc5c78ed792c0fc6173de"
+    },
+    "protected": false
+  },
+  {
+    "name": "research/lebon-n24-revolution-conservatism",
+    "commit": {
+      "sha": "37b465baf56afad883b8f30238cfe7004d304a1a",
+      "url": "https://api.github.com/repos/Urizums/edit-Philosophy-book-adaptation/commits/37b465baf56afad883b8f30238cfe7004d304a1a"
+    },
+    "protected": false
+  },
+  {
+    "name": "research/lebon-n25-collective-analogy",
+    "commit": {
+      "sha": "1e310488bc462f65067f55c48a17677b2b40a734",
+      "url": "https://api.github.com/repos/Urizums/edit-Philosophy-book-adaptation/commits/1e310488bc462f65067f55c48a17677b2b40a734"
+    },
+    "protected": false
+  },
+  {
+    "name": "research/lebon-r01-foundations",
+    "commit": {
+      "sha": "5b19856bb755b003359cdc846cc638feb3fc20ec",
+      "url": "https://api.github.com/repos/Urizums/edit-Philosophy-book-adaptation/commits/5b19856bb755b003359cdc846cc638feb3fc20ec"
+    },
+    "protected": false
+  },
+  {
+    "name": "research/lebon-r02-complete-claim-map",
+    "commit": {
+      "sha": "27dd1110e05666bea1e59c23e3fc9929579320bb",
+      "url": "https://api.github.com/repos/Urizums/edit-Philosophy-book-adaptation/commits/27dd1110e05666bea1e59c23e3fc9929579320bb"
+    },
+    "protected": false
+  },
+  {
+    "name": "research/lebon-r03-sentence-reading-handoff",
+    "commit": {
+      "sha": "9cc741f64afe5d1186962184d3d7ec2a239bc710",
+      "url": "https://api.github.com/repos/Urizums/edit-Philosophy-book-adaptation/commits/9cc741f64afe5d1186962184d3d7ec2a239bc710"
+    },
+    "protected": false
+  },
+  {
+    "name": "research/n26-unconscious-heredity-convergence",
+    "commit": {
+      "sha": "b01e1612ee8ed2a0f4855dcbc74667a5912a971a",
+      "url": "https://api.github.com/repos/Urizums/edit-Philosophy-book-adaptation/commits/b01e1612ee8ed2a0f4855dcbc74667a5912a971a"
+    },
+    "protected": false
+  },
+  {
+    "name": "research/n27-remote-immediate-factors",
+    "commit": {
+      "sha": "111f8875d62454e39d5b0eacaf34e80cb4d5fdbd",
+      "url": "https://api.github.com/repos/Urizums/edit-Philosophy-book-adaptation/commits/111f8875d62454e39d5b0eacaf34e80cb4d5fdbd"
+    },
+    "protected": false
+  },
+  {
+    "name": "research/n28-leadership-dependence",
+    "commit": {
+      "sha": "bf2c0bfedd4ec3673d3d801bfe23969db5e40fe8",
+      "url": "https://api.github.com/repos/Urizums/edit-Philosophy-book-adaptation/commits/bf2c0bfedd4ec3673d3d801bfe23969db5e40fe8"
+    },
+    "protected": false
+  },
+  {
+    "name": "research/n29-election-accountability",
+    "commit": {
+      "sha": "ee5d7b167440cebc2de31f45cb5b720df394c822",
+      "url": "https://api.github.com/repos/Urizums/edit-Philosophy-book-adaptation/commits/ee5d7b167440cebc2de31f45cb5b720df394c822"
+    },
+    "protected": false
+  },
+  {
+    "name": "research/n30-fiscal-liberty",
+    "commit": {
+      "sha": "dc7889979677fbcfb1b40a250e5800f6759ce238",
+      "url": "https://api.github.com/repos/Urizums/edit-Philosophy-book-adaptation/commits/dc7889979677fbcfb1b40a250e5800f6759ce238"
+    },
+    "protected": false
+  },
+  {
+    "name": "research/n31-civilisation-cycle",
+    "commit": {
+      "sha": "82aaf76e9473b5ce0b408489db09547c50c8e21a",
+      "url": "https://api.github.com/repos/Urizums/edit-Philosophy-book-adaptation/commits/82aaf76e9473b5ce0b408489db09547c50c8e21a"
+    },
+    "protected": false
+  },
+  {
+    "name": "research/n32-final-integration",
+    "commit": {
+      "sha": "ed6d0dae9588cbe17655aee2685e5ec4983ad281",
+      "url": "https://api.github.com/repos/Urizums/edit-Philosophy-book-adaptation/commits/ed6d0dae9588cbe17655aee2685e5ec4983ad281"
+    },
+    "protected": false
+  },
+  {
+    "name": "research/russell-r00-r03-migration",
+    "commit": {
+      "sha": "2b79f424722d41783c0d2e10f41e292d07f539c9",
+      "url": "https://api.github.com/repos/Urizums/edit-Philosophy-book-adaptation/commits/2b79f424722d41783c0d2e10f41e292d07f539c9"
+    },
+    "protected": false
+  },
+  {
+    "name": "review/issue59-independent-blind-review-v1",
+    "commit": {
+      "sha": "592289aee50032ea6232f121324c548551c627c8",
+      "url": "https://api.github.com/repos/Urizums/edit-Philosophy-book-adaptation/commits/592289aee50032ea6232f121324c548551c627c8"
+    },
+    "protected": false
+  },
+  {
+    "name": "review/issue73-phase1-blind-dispatch-20261105",
+    "commit": {
+      "sha": "f9c6ea8f426730e21e101b03b1c680840b564745",
+      "url": "https://api.github.com/repos/Urizums/edit-Philosophy-book-adaptation/commits/f9c6ea8f426730e21e101b03b1c680840b564745"
+    },
+    "protected": false
+  },
+  {
+    "name": "review/kant-groundwork-agent-a-blind-20261102",
+    "commit": {
+      "sha": "13eaae3d8bef499291572c693bc6a27d4aa052b2",
+      "url": "https://api.github.com/repos/Urizums/edit-Philosophy-book-adaptation/commits/13eaae3d8bef499291572c693bc6a27d4aa052b2"
+    },
+    "protected": false
+  },
+  {
+    "name": "review/lebon-M7-editorial-qa-20261104",
+    "commit": {
+      "sha": "2c75cff63210f8c3af083d5686bb8637e5c3f644",
+      "url": "https://api.github.com/repos/Urizums/edit-Philosophy-book-adaptation/commits/2c75cff63210f8c3af083d5686bb8637e5c3f644"
+    },
+    "protected": false
+  },
+  {
+    "name": "review/lebon-v1-independent-20261102",
+    "commit": {
+      "sha": "f59d7f81e118a524e2cfe56310e12691b94b74a6",
+      "url": "https://api.github.com/repos/Urizums/edit-Philosophy-book-adaptation/commits/f59d7f81e118a524e2cfe56310e12691b94b74a6"
+    },
+    "protected": false
+  },
+  {
+    "name": "work/heidegger-sein-und-zeit-modern-zh-2026-11-20",
+    "commit": {
+      "sha": "0fa73f83f25dfe6602bf90f416b8657681e1f2e2",
+      "url": "https://api.github.com/repos/Urizums/edit-Philosophy-book-adaptation/commits/0fa73f83f25dfe6602bf90f416b8657681e1f2e2"
+    },
+    "protected": false
+  }
+]

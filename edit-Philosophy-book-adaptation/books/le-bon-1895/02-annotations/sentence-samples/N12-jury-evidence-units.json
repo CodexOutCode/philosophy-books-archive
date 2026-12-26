@@ -1,0 +1,493 @@
+{
+  "schema_version": "1.1",
+  "title_zh": "陪审构成、裁决稳定与解释竞争",
+  "source": {
+    "id": "S01",
+    "url": "https://www.gutenberg.org/files/24007/24007-h/24007-h.htm",
+    "kind": "法文电子转录；引者回忆录/历史统计未独立核原，非现行法律意见"
+  },
+  "coverage": {
+    "new_complete_sentences": 16,
+    "quoted_excerpt_segments_not_counted": 3,
+    "previous_complete_sentences": 128,
+    "total_selected_complete_sentences": 144,
+    "full_book_coverage": false
+  },
+  "dossiers": [
+    {
+      "id": "N12-LB27-CONTINUOUS",
+      "parent_annotation_id": "LB-27",
+      "paragraph_anchors": [
+        "B3C3-P003",
+        "B3C3-P004",
+        "B3C3-P005",
+        "B3C3-P006"
+      ],
+      "paragraph_sha256_by_anchor": {
+        "B3C3-P003": "eb87932544d675e5f8a2c81391212868d88ced1e372b64157eb4803fc5866465",
+        "B3C3-P004": "a0b67065d3e80dd256358879bf9b5ff92a60d3f0eb7dd5ad6ff7319463f9e894",
+        "B3C3-P005": "71a9c021b1e8df48e3ed69133c3754f2aa7a4c5c2528768f62a3eb5c7d8b81f0",
+        "B3C3-P006": "9b28591bd609d8416870d9bcbffe665186fb24b9407220d86e8a0f926522ea33"
+      },
+      "sentence_count": 16,
+      "sentences": [
+        {
+          "translation_zh": "这里无法研究所有类别的陪审员，我只考察最重要的一类，即重罪法庭的陪审员。",
+          "referents_zh": "je是作者；celle回指catégorie；此处历史制度对象不能直接等同所有现代陪审制。",
+          "quantifiers_connectives_zh": "seulement限定研究范围；la plus importante是作者重要性排序，未给尺度。",
+          "inference_and_hidden_bridge_zh": "范围缩小有助明确对象，但后文如向所有群体推广仍需另举桥梁；不能因标题陪审团便当全制度样本。",
+          "descriptive_to_normative_zh": "重要性评价不等法律地位或现行制度排序。",
+          "context_and_counterevidence_zh": "P003后句将此类归入非匿名异质群体；与N10本书异质范围相接。",
+          "modern_testability_zh": "先保留对象/年代/程序边界；本轮不核现代制度，也不把范围声明当结论成立的证据。",
+          "sentence_id": "B3C3-P003-S01-cfaf0d8fcf3b",
+          "unit_type": "complete_sentence",
+          "paragraph_anchor": "B3C3-P003",
+          "ordinal_in_paragraph": 1,
+          "exact_text_fr": "Ne pouvant étudier ici toutes les catégories de jurés, j'examinerai seulement la plus importante, celle des jurés de cours d'assises.",
+          "sha256": "cfaf0d8fcf3bd565f1cdc64a71c66c106aa0a7ede0900064d28fc688c10435d4",
+          "span_codepoints": {
+            "start_inclusive": 0,
+            "end_exclusive": 133
+          },
+          "source_id": "S01"
+        },
+        {
+          "translation_zh": "这些陪审员构成非匿名异质群体的一个极好例子。",
+          "referents_zh": "Ces jurés指上一句所限重罪法庭陪审员，不是任意公民集会。",
+          "quantifiers_connectives_zh": "excellent是作者评价；non anonyme不等人人熟识或责任感必然充分。",
+          "inference_and_hidden_bridge_zh": "分类可帮助比较，却不能仅由类别名称推出其具体判断能力；异质与组织/匿名是不同维度。",
+          "descriptive_to_normative_zh": "不是给该制度贴优劣判决。",
+          "context_and_counterevidence_zh": "N10已辨心理责任感与分类；这里是分类如何进入个案分析的续接。",
+          "modern_testability_zh": "需独立说明背景差异与身份可识别条件，不能从作者命名反向证成所有属性。",
+          "sentence_id": "B3C3-P003-S02-572dd0c36569",
+          "unit_type": "complete_sentence",
+          "paragraph_anchor": "B3C3-P003",
+          "ordinal_in_paragraph": 2,
+          "exact_text_fr": "Ces jurés constituent un excellent exemple de foule hétérogène non anonyme.",
+          "sha256": "572dd0c36569942eabf21ea79bafebde51bf2c08605e5a79568ec92a10b45a59",
+          "span_codepoints": {
+            "start_inclusive": 134,
+            "end_exclusive": 209
+          },
+          "source_id": "S01"
+        },
+        {
+          "translation_zh": "我们在其中又见到易受暗示、无意识情感占优势、推理能力薄弱、领头者影响等特征。",
+          "referents_zh": "y指此类陪审员；retrouvons表示作者把前述特征再认出来。",
+          "quantifiers_connectives_zh": "列举有etc.，不是穷尽清单；prédominance/faible是相对强弱，不能都改成彻底消失。",
+          "inference_and_hidden_bridge_zh": "重新识别特征需要观察判准，否则分类与特征可能互相自证；这里未逐项给测量。",
+          "descriptive_to_normative_zh": "作者的认知评价不自动导向废制；N04保留制衡判断。",
+          "context_and_counterevidence_zh": "P004马上用成员水平和裁决相同支持弱智力作用，但这并不能逐一证明这里所有特征。",
+          "modern_testability_zh": "逐项区分易受影响、情感作用和推理能力，不能以同一总体裁决统计包办全部机制。",
+          "sentence_id": "B3C3-P003-S03-650237ec5298",
+          "unit_type": "complete_sentence",
+          "paragraph_anchor": "B3C3-P003",
+          "ordinal_in_paragraph": 3,
+          "exact_text_fr": "Nous y retrouvons la suggestibilité, la prédominance des sentiments inconscients, la faible aptitude au raisonnement, l'influence des meneurs, etc.",
+          "sha256": "650237ec5298632593413532da3aaa15168f42a8c7337956a085e5ebfea7b36d",
+          "span_codepoints": {
+            "start_inclusive": 210,
+            "end_exclusive": 357
+          },
+          "source_id": "S01"
+        },
+        {
+          "translation_zh": "研究他们时，我们将有机会看到一些有趣例子，显示不熟悉集体心理的人会犯何种错误。",
+          "referents_zh": "les指陪审员；personnes是未熟悉集体心理者，后文涉及律师/法官，不只陪审员。",
+          "quantifiers_connectives_zh": "peuvent是可能犯错；不能改成所有外行必错。",
+          "inference_and_hidden_bridge_zh": "预先以是否掌握作者理论划分理解者/误解者，会带来解释权不对称；但不能据一句直接断言理论不可反驳。",
+          "descriptive_to_normative_zh": "带有专家修辞，应看随后实证论证，而非猜作者私人动机。",
+          "context_and_counterevidence_zh": "P006拒引者解释、采其结论，将具体展示这种评价策略。",
+          "modern_testability_zh": "是否独立给出可检验理由决定批评有效性；身份标签本身不能完成反驳。",
+          "sentence_id": "B3C3-P003-S04-c8ae2b9c8415",
+          "unit_type": "complete_sentence",
+          "paragraph_anchor": "B3C3-P003",
+          "ordinal_in_paragraph": 4,
+          "exact_text_fr": "En les étudiant nous aurons l'occasion d'observer d'intéressants spécimens des erreurs que peuvent commettre les personnes non initiées à la psychologie des collectivités.",
+          "sha256": "c8ae2b9c8415315f112a9de29de3b1845266bdb0f4feaf5a91486053191cc3fd",
+          "span_codepoints": {
+            "start_inclusive": 358,
+            "end_exclusive": 529
+          },
+          "source_id": "S01"
+        },
+        {
+          "translation_zh": "陪审员首先给了我们一个极好例子，说明就决定而言，组成群体的各成员的心智水平并不很重要。",
+          "referents_zh": "au point de vue des décisions限定输出维度；niveau mental不是本文已测的智商变量。",
+          "quantifiers_connectives_zh": "faible importance是作用较小，并非本句已说严格零作用；tout d’abord是论述顺序。",
+          "inference_and_hidden_bridge_zh": "要论成员水平对决定的作用，须说明水平指标和决定指标；职业/学历分布不能无证等同个体能力。",
+          "descriptive_to_normative_zh": "这里分析认识推论，不据此建议现实陪审遴选。",
+          "context_and_counterevidence_zh": "下一句升级为aucun rôle，需要保留弱/强主张层次而非合并一句。",
+          "modern_testability_zh": "比较需区分组成变化、案类/程序变化及输出统计，不能仅凭宏观相似断言个体效应很小。",
+          "sentence_id": "B3C3-P004-S01-492edbf3976f",
+          "unit_type": "complete_sentence",
+          "paragraph_anchor": "B3C3-P004",
+          "ordinal_in_paragraph": 1,
+          "exact_text_fr": "Les jurés nous fournissent tout d'abord un excellent exemple de la faible importance que présente, au point de vue des décisions, le niveau mental des divers éléments composant une foule.",
+          "sha256": "492edbf3976f70ef113f25c1e78f59b5d874b57430afb400682d9b69ca6ea9c2",
+          "span_codepoints": {
+            "start_inclusive": 0,
+            "end_exclusive": 187
+          },
+          "source_id": "S01"
+        },
+        {
+          "translation_zh": "我们已经看到，审议性集会对并非完全技术性的问题发表意见时，智力不起任何作用；学者或艺术家只因聚集起来，在一般问题上的判断便与泥瓦匠或杂货商集会没有明显差异。",
+          "referents_zh": "Nous avons vu是回指旧论，不是新数据；intelligence和职业类别不是同一可观测量。",
+          "quantifiers_connectives_zh": "n’ayant pas...tout à fait technique保留问题条件；aucun rôle强于前句faible；sensiblement是明显程度，不等精确数值相同。",
+          "inference_and_hidden_bridge_zh": "从职业组总体判断近似到智力零作用，需要排除题型/信息/程序等解释；同时不能把这里非完全技术条件删掉，伪造任何专家任务都无用的命题。",
+          "descriptive_to_normative_zh": "职业对比有等级预设，不能本项目照收其能力排序。",
+          "context_and_counterevidence_zh": "N02已表明共同任务需定基线；此处只细读作者在陪审论中如何调用旧前提，不重算实验成果。",
+          "modern_testability_zh": "应分别检验作用量、比较精度和任务范围；有总体近似不等所有成员/案件结果相同。",
+          "sentence_id": "B3C3-P004-S02-77287232f843",
+          "unit_type": "complete_sentence",
+          "paragraph_anchor": "B3C3-P004",
+          "ordinal_in_paragraph": 2,
+          "exact_text_fr": "Nous avons vu que lorsqu'une assemblée délibérante est appelée à donner son opinion sur une question n'ayant pas un caractère tout [p. 154] à fait technique, l'intelligence ne joue aucun rôle; et qu'une réunion de savants ou d'artistes, par ce fait seul qu'ils sont réunis, n'a pas, sur des sujets généraux, des jugements sensiblement différents de ceux d'une assemblée de maçons ou d'épiciers.",
+          "sha256": "77287232f84399184f1cdeeb57ee12fc86dff25cb0081d05404889d42e89aa94",
+          "span_codepoints": {
+            "start_inclusive": 188,
+            "end_exclusive": 582
+          },
+          "source_id": "S01"
+        },
+        {
+          "translation_zh": "在若干时期，尤其1848年以前，行政机关仔细选择陪审员，从所谓受教育阶层，如教授、公务员、文人等人中招募。",
+          "referents_zh": "classes éclairées是作者的阶层称谓，自译不承认其天然智力优越；administration指该历史叙述中的机构。",
+          "quantifiers_connectives_zh": "à diverses époques和notamment不等所有1848年前始终同一程序；etc.是列举尾词。",
+          "inference_and_hidden_bridge_zh": "选拔慎重说明程序描述，不直接证明成员水平更高；需要区分教育、职位、选择标准与心理能力。",
+          "descriptive_to_normative_zh": "不把阶层标签当人群价值排序或现行资格意见。",
+          "context_and_counterevidence_zh": "下一句给当时构成；两句只是前后对照描述，尚非匹配比较设计。",
+          "modern_testability_zh": "历史制度与招募实际未独核，只分析作者以何种差异作代理指标，不扩招募史。",
+          "sentence_id": "B3C3-P004-S03-f9e80677c9ad",
+          "unit_type": "complete_sentence",
+          "paragraph_anchor": "B3C3-P004",
+          "ordinal_in_paragraph": 3,
+          "exact_text_fr": "À diverses époques, avant 1848 notamment, l'administration faisait un choix soigneux parmi les personnes appelées à composer le jury, et on les recrutait parmi les classes éclairées: professeurs, fonctionnaires, lettrés, etc.",
+          "sha256": "f9e80677c9ad95ef5b6c9587f849243951fe9780f7f6e2f6e857a40a9757aedd",
+          "span_codepoints": {
+            "start_inclusive": 583,
+            "end_exclusive": 808
+          },
+          "source_id": "S01"
+        },
+        {
+          "translation_zh": "而如今陪审员主要来自小商人、小业主和雇员。",
+          "referents_zh": "Aujourd’hui是作者写作时的现在，不是我们现在；petits patrons自译小业主，不等所有企业主。",
+          "quantifiers_connectives_zh": "surtout表示主要，不能说只由这些职业构成。",
+          "inference_and_hidden_bridge_zh": "职业构成变化可能真实但其与心智水平的映射待证；总体构成变化也可能同时伴其他条件变化。",
+          "descriptive_to_normative_zh": "不以职业轻视能力，分析原书选择的比较变量。",
+          "context_and_counterevidence_zh": "与上句比较年代不同，下一句却加强到无论构成如何，需审其适用范围。",
+          "modern_testability_zh": "需明确同类案、程序、时期及组内分布；这些是识别条件，不是本项目已取得数据。",
+          "sentence_id": "B3C3-P004-S04-1b5e42212ce7",
+          "unit_type": "complete_sentence",
+          "paragraph_anchor": "B3C3-P004",
+          "ordinal_in_paragraph": 4,
+          "exact_text_fr": "Aujourd'hui le jury se recrute surtout parmi les petits marchands, les petits patrons, les employés.",
+          "sha256": "1b5e42212ce788a8ba4e99e9bc5ff5a9ea2ae46aa8a1914006a40b48bbb8e46d",
+          "span_codepoints": {
+            "start_inclusive": 809,
+            "end_exclusive": 909
+          },
+          "source_id": "S01"
+        },
+        {
+          "translation_zh": "然而，令专门研究者大为惊讶的是，无论陪审团构成怎样，统计都证明他们的决定曾经相同。",
+          "referents_zh": "la statistique未在本段给表格/样本/指标；leurs指陪审团；这里是作者关于统计的陈述。",
+          "quantifiers_connectives_zh": "quelle qu’ait été为强范围；identiques未说明是总体比例、个案裁决还是判断内容，不应替作者补成某一现代指标。",
+          "inference_and_hidden_bridge_zh": "同样结果的统计描述不自动识别构成无效；更不能直接推出决定正确性一致。先问比较单位和统计精度。",
+          "descriptive_to_normative_zh": "不把声称统计证明当已核事实，也不因表未给就断言统计不存在。",
+          "context_and_counterevidence_zh": "P005引文提供“未变”的证言而不是本段显式数表；P006还把不变和不更好/更坏接在一起。",
+          "modern_testability_zh": "若获得定义清楚、可比且排除替代解释的数据可加强结论；现仅保留来源与识别缺口，不停止主体阅读。",
+          "sentence_id": "B3C3-P004-S05-39dd84b4e54d",
+          "unit_type": "complete_sentence",
+          "paragraph_anchor": "B3C3-P004",
+          "ordinal_in_paragraph": 5,
+          "exact_text_fr": "Or, au grand étonnement des écrivains spéciaux, quelle qu'ait été la composition des jurys, la statistique prouve que leurs décisions ont été identiques.",
+          "sha256": "39dd84b4e54dcb73d163b220ffb0a9490d697396b765ea803b706743c9b6b911",
+          "span_codepoints": {
+            "start_inclusive": 910,
+            "end_exclusive": 1063
+          },
+          "source_id": "S01"
+        },
+        {
+          "translation_zh": "连那些对陪审制度抱敌意的司法官，也不得不承认这一断言的准确性。",
+          "referents_zh": "eux-mêmes/si hostiles是作者对证言者立场的框定；cette assertion回指决定相同。",
+          "quantifiers_connectives_zh": "ont du reconnaître表示不得不承认的叙述口吻，不是本项目确认其被迫或一致立场。",
+          "inference_and_hidden_bridge_zh": "反立场证言可有修辞/证据价值，但独立性、代表性与掌握资料仍须核；立场相反不使证言自动正确。",
+          "descriptive_to_normative_zh": "不能以此给具体历史人物虚构动机；也不能把有偏见等同所有证言无价值。",
+          "context_and_counterevidence_zh": "下句给一名前庭长，单个引者不必代表所有司法官。",
+          "modern_testability_zh": "需分证言内容、立场归属及其原始资料；本轮不声称查过对方整本回忆录。",
+          "sentence_id": "B3C3-P004-S06-6d7950116e65",
+          "unit_type": "complete_sentence",
+          "paragraph_anchor": "B3C3-P004",
+          "ordinal_in_paragraph": 6,
+          "exact_text_fr": "Les magistrats eux-mêmes, si hostiles pourtant à l'institution du jury, ont du reconnaître l'exactitude de cette assertion.",
+          "sha256": "6d7950116e654e43f36c2c03d5d9e21dff34480424ab6fd11ceef70c529a5304",
+          "span_codepoints": {
+            "start_inclusive": 1064,
+            "end_exclusive": 1187
+          },
+          "source_id": "S01"
+        },
+        {
+          "translation_zh": "一位前重罪法庭庭长贝拉尔·德·格拉热在其《回忆录》中，是这样谈到此事的。",
+          "referents_zh": "M.是称谓缩写不另算句；书名Souvenirs仅按原书所引，不擅造完整书目信息。",
+          "quantifiers_connectives_zh": "un给一个署名例证，不等众多相互独立来源。",
+          "inference_and_hidden_bridge_zh": "有署名提高可追溯性，但引文真实性、裁剪完整性与论据本身可信度是不同验收。",
+          "descriptive_to_normative_zh": "不凭官职自动认定观点正确或错误。",
+          "context_and_counterevidence_zh": "P005原引文含两处省略号，不能假定完整原句/上下文全保留。",
+          "modern_testability_zh": "本阶段只确认LeBon如何引用，外部原书未读不冒充直接核证。",
+          "sentence_id": "B3C3-P004-S07-2a6b8b7b016e",
+          "unit_type": "complete_sentence",
+          "paragraph_anchor": "B3C3-P004",
+          "ordinal_in_paragraph": 7,
+          "exact_text_fr": "Voici comment s'exprime à ce sujet un ancien président de cour d'assises, M. Bérard des Glajeux, dans ses Souvenirs.",
+          "sha256": "2a6b8b7b016e8ddc697ff8f0acbad2e81feb0d3ae163c17cd88c6328b89df393",
+          "span_codepoints": {
+            "start_inclusive": 1188,
+            "end_exclusive": 1304
+          },
+          "source_id": "S01"
+        },
+        {
+          "translation_zh": "让我们保留刚才引文中十分正确的结论，而不要它那些十分薄弱的解释。",
+          "referents_zh": "conclusions主要是陪审精神/裁决未变，explications是角色融合、初任热忱与善意等；需避免把引者全盘否认。",
+          "quantifiers_connectives_zh": "très justes/très faibles是作者评价强度，没有自动提供理由。",
+          "inference_and_hidden_bridge_zh": "结论与解释可以证据上分离：观察可靠但机制欠证时，采结果拒机制合理；问题是这里是否分别交代支持和反驳，而不是此策略必错。",
+          "descriptive_to_normative_zh": "不因不同意解释便诊断人格恶意或不诚实；按论证负担评价。",
+          "context_and_counterevidence_zh": "后句诉诸心理学不熟悉，再给回避陪审员故事，须问该证据能否排除引者解释。",
+          "modern_testability_zh": "若两种机制都能预测结果稳定，就需区分性证据；这属于推理条件而非新实验证据。",
+          "sentence_id": "B3C3-P006-S01-5909029085b8",
+          "unit_type": "complete_sentence",
+          "paragraph_anchor": "B3C3-P006",
+          "ordinal_in_paragraph": 1,
+          "exact_text_fr": "Retenons du passage que je viens de citer les conclusions qui sont très justes, et non les explications qui sont très faibles.",
+          "sha256": "5909029085b8c9a806a4c003af796052d6f7d61606a1c304fb60ad9abe38d128",
+          "span_codepoints": {
+            "start_inclusive": 0,
+            "end_exclusive": 126
+          },
+          "source_id": "S01"
+        },
+        {
+          "translation_zh": "不必过分惊讶于这种薄弱，因为律师同司法官一样，似乎大多也不了解群体心理，因而不了解陪审员心理。",
+          "referents_zh": "cette faiblesse指解释薄弱；par conséquent由群体心理推陪审心理，依赖P003分类。",
+          "quantifiers_connectives_zh": "semble/le plus souvent保留似乎/大多；不能改成所有律师法官完全无知。",
+          "inference_and_hidden_bridge_zh": "理论知识欠缺若只以不接受作者解释来判，会有循环风险；但对相关知识的确切缺口本可独立评估。",
+          "descriptive_to_normative_zh": "这是理论资格评价，不是本项目对职业群体能力断言。",
+          "context_and_counterevidence_zh": "P003预设外行错误框架在此回收，后句必须提供独立而非同义证据。",
+          "modern_testability_zh": "要识别相关知识与实际解释缺陷，不能用职业或同意作者与否替代。",
+          "sentence_id": "B3C3-P006-S02-7396e7857fb4",
+          "unit_type": "complete_sentence",
+          "paragraph_anchor": "B3C3-P006",
+          "ordinal_in_paragraph": 2,
+          "exact_text_fr": "Il ne faut pas trop s'étonner de cette [p. 155] faiblesse, car la psychologie des foules, et par conséquent des jurés, semble avoir été le plus souvent aussi inconnue des avocats que des magistrats.",
+          "sha256": "7396e7857fb4758213ab3d5dd36d554cdd9df1af7d641d55df2fc8136464387d",
+          "span_codepoints": {
+            "start_inclusive": 127,
+            "end_exclusive": 325
+          },
+          "source_id": "S01"
+        },
+        {
+          "translation_zh": "我在刚提到的作者所记的这件事中找到证明：著名重罪辩护律师拉绍有系统地行使回避权，排除陪审团里所有聪明人。",
+          "referents_zh": "J’en指对前述缺乏群体心理理解的证明主张；材料仍来自同一引者，并非新增独立观察。",
+          "quantifiers_connectives_zh": "systématiquement/tous把策略描写得很强，intelligents的辨认标准未给。",
+          "inference_and_hidden_bridge_zh": "即使策略无用也不自动证明律师不懂全部群体心理；策略可能依据不同目标/信息。必须区分策略成败与知识状态。",
+          "descriptive_to_normative_zh": "只分析历史叙述，不向现实律师提供筛选或影响建议。",
+          "context_and_counterevidence_zh": "后句说经验显示无用，末句才给巴黎停止做法与裁决不变，需层层追证。",
+          "modern_testability_zh": "若要检验需策略执行、识别标准、目标与效果资料；不把名人例当控制实验。",
+          "sentence_id": "B3C3-P006-S03-39ec66c63eab",
+          "unit_type": "complete_sentence",
+          "paragraph_anchor": "B3C3-P006",
+          "ordinal_in_paragraph": 3,
+          "exact_text_fr": "J'en trouve la preuve dans ce fait rapporté par l'auteur cité à l'instant, qu'un des plus illustres avocats de cour d'assises, Lachaud, usait systématiquement de son droit de récusation à l'égard de tous les individus intelligents faisant partie du jury.",
+          "sha256": "39ec66c63eabfad85f82ccdf39c01fc71a8f2bd30c106dfb2ad3b099a04b4ba2",
+          "span_codepoints": {
+            "start_inclusive": 326,
+            "end_exclusive": 580
+          },
+          "source_id": "S01"
+        },
+        {
+          "translation_zh": "然而，经验，而且唯有经验，最终使人认识到这些回避完全无用。",
+          "referents_zh": "ces récusations指针对被认为聪明者的回避，不是所有回避权或每种回避理由。",
+          "quantifiers_connectives_zh": "l’expérience seule强调唯一认知来源；entière inutilité是零效用强断言。",
+          "inference_and_hidden_bridge_zh": "实践学习可有价值，但“经验”名称未说明比较设计；零效用取决于目标、样本与精度，不能由未见差别自动确立。",
+          "descriptive_to_normative_zh": "不推出现实应取消回避制度，也不以纯理论反对实践经验。",
+          "context_and_counterevidence_zh": "末句据停止做法/裁决未变证成；停止本身可能有多种原因，不能等同有效性实验。",
+          "modern_testability_zh": "需要明确收益指标及可检测效果界限；本轮不报告任何现代司法实验结果。",
+          "sentence_id": "B3C3-P006-S04-7d6f6dc9acaf",
+          "unit_type": "complete_sentence",
+          "paragraph_anchor": "B3C3-P006",
+          "ordinal_in_paragraph": 4,
+          "exact_text_fr": "Or, l'expérience—l'expérience seule—a fini par apprendre l'entière inutilité de ces récusations.",
+          "sha256": "7d6f6dc9acaff5e196ed7f23e4fc21b70ffe2d72e0572fe1f12635dd51411de0",
+          "span_codepoints": {
+            "start_inclusive": 581,
+            "end_exclusive": 677
+          },
+          "source_id": "S01"
+        },
+        {
+          "translation_zh": "其证明在于，如今至少在巴黎，检察机关与律师已完全放弃这种做法；而且，正如德·格拉热先生所说，裁决没有改变，“既不更好，也不更坏”。",
+          "referents_zh": "y指前述针对聪明者的回避；ils末尾引文回指verdicts；不得解释为所有回避都已废止。",
+          "quantifiers_connectives_zh": "à Paris du moins限定地点；entièrement限定停止程度；ni meilleurs ni pires谈评价，不同于仅有输出形式不变。",
+          "inference_and_hidden_bridge_zh": "停止实践与结果不变若有可比基线可提供线索；但不变的定义、正确性评价、同时变化和目标不明，不能直接推出完全无效。",
+          "descriptive_to_normative_zh": "现实司法结论不在本轮范围，作者描述不能当现行制度事实。",
+          "context_and_counterevidence_zh": "P004 identiques到本句quality评价的桥需明示；“同判决率”只是可能指标，不能擅称作者实际测了它。",
+          "modern_testability_zh": "将个案一致、总体分布、准确性/公正评价分开；不预设原作者用哪种统计，更不从未知补造数据。",
+          "sentence_id": "B3C3-P006-S05-a2631ce45ef9",
+          "unit_type": "complete_sentence",
+          "paragraph_anchor": "B3C3-P006",
+          "ordinal_in_paragraph": 5,
+          "exact_text_fr": "La preuve en est qu'aujourd'hui le ministère public et les avocats, à Paris du moins, y ont entièrement renoncé; et, comme le fait remarquer M. des Glajeux, les verdicts n'ont pas changé, «ils ne sont ni meilleurs ni pires».",
+          "sha256": "a2631ce45ef9169256efc82da8edf97c8c9191f4edf6178e2feda03f4994d8eb",
+          "span_codepoints": {
+            "start_inclusive": 678,
+            "end_exclusive": 902
+          },
+          "source_id": "S01"
+        }
+      ],
+      "quoted_excerpt_units": [
+        {
+          "translation_zh": "“如今陪审员的选择实际掌握在市政议员手中，他们依自己处境所带来的政治和选举考虑，随意接纳或排除人选……”",
+          "referents_zh": "这是LeBon引述他人之声，不直接改称LeBon亲历；qui回指conseillers municipaux，leur也指他们。",
+          "quantifiers_connectives_zh": "à leur gré为引者的强描述；结尾省略号保留，不补被删内容。",
+          "inference_and_hidden_bridge_zh": "选择过程受其他因素影响反而提示构成比较需控制筛选；但这里是引文证言，不是程序数据已核。",
+          "descriptive_to_normative_zh": "本单元为带省略号的引文片段，不算完整句覆盖。",
+          "context_and_counterevidence_zh": "接下片段谈职业，再到作者只采结论；不能把省略部分猜成对我们有利证据。",
+          "modern_testability_zh": "需原引文所在版本与上下文才能进一步判断裁剪影响，此缺口不扩成新溯源工程。",
+          "sentence_id": "B3C3-P005-Q01-cda4f5a84abb",
+          "unit_type": "quoted_excerpt_segment",
+          "paragraph_anchor": "B3C3-P005",
+          "ordinal_in_paragraph": 1,
+          "exact_text_fr": "«Aujourd'hui les choix du jury sont, en réalité, dans les mains des conseillers municipaux, qui admettent ou éliminent, à leur gré, suivant les préoccupations politiques et électorales inhérentes à leur situation...",
+          "sha256": "cda4f5a84abbbea9c8bc4368a6913b94fbe85fbccb80677fdb23bb248ead83a2",
+          "span_codepoints": {
+            "start_inclusive": 0,
+            "end_exclusive": 215
+          },
+          "source_id": "S01"
+        },
+        {
+          "translation_zh": "“入选者多数是较往昔所选者不那么显要的商人，以及某些行政部门的雇员……”",
+          "referents_zh": "élus在这里按被选入陪审者理解，不混成市政议员本身；moins importants比较商人地位/规模而非已测心智能力。",
+          "quantifiers_connectives_zh": "majorité是多数，certaines是某些；省略号不抹去不确定的引文连接。",
+          "inference_and_hidden_bridge_zh": "经济地位差异不能直接充当能力差异，且群体内部异质性仍可能很大。",
+          "descriptive_to_normative_zh": "不认可职业/财富排序即人格或判断力排序。",
+          "context_and_counterevidence_zh": "与LeBon P004职业对照相呼应，但来源不独立，不能当两份独立数据。",
+          "modern_testability_zh": "记为第二个引文片段，非完整句数；进一步需要招募总体而非一个人的概述。",
+          "sentence_id": "B3C3-P005-Q02-b89a8bfe319b",
+          "unit_type": "quoted_excerpt_segment",
+          "paragraph_anchor": "B3C3-P005",
+          "ordinal_in_paragraph": 2,
+          "exact_text_fr": "La majorité des élus se compose de commerçants moins importants qu'on ne les choisissait autrefois, et des employés de certaines administrations...",
+          "sha256": "b89a8bfe319b3e6199e3a3b14f091ba7978ed332262fd4bac866e3a79738f2d5",
+          "span_codepoints": {
+            "start_inclusive": 216,
+            "end_exclusive": 363
+          },
+          "source_id": "S01"
+        },
+        {
+          "translation_zh": "“各类意见和职业都融入裁判者角色，许多人有初任者的热忱，而最有善意的人也出现在最卑微的处境，因此陪审精神并未改变：他们的裁决仍然相同。”",
+          "referents_zh": "这仍是所引作者的解释；ses verdicts指陪审团，bonne volonté是意愿/善意，不是准确判断的同义词。",
+          "quantifiers_connectives_zh": "toutes两次为强概括；beaucoup非人人；冒号把精神与裁决相连，不能当现代统计定义。",
+          "inference_and_hidden_bridge_zh": "角色趋同、投入与善意是候选解释，不由这句证明；不过它们可与构成变化/输出稳定相容，不能仅因作者不接受就删掉。",
+          "descriptive_to_normative_zh": "该段虽末有句号，但接续省略引文，保守标引文单元不新增完整句覆盖。",
+          "context_and_counterevidence_zh": "P006将解释贬弱而采结论，下一步应看拒绝理由是否另有证据。",
+          "modern_testability_zh": "可分别操作化角色规范、努力、结果，检验机制差异；本轮不声称这些机制现代已证。",
+          "sentence_id": "B3C3-P005-Q03-a546546d5a24",
+          "unit_type": "quoted_excerpt_segment",
+          "paragraph_anchor": "B3C3-P005",
+          "ordinal_in_paragraph": 3,
+          "exact_text_fr": "Toutes les opinions se fondant avec toutes les professions dans le rôle de juge, beaucoup ayant l'ardeur des néophytes, et les hommes de meilleure volonté se rencontrant dans les situations les plus humbles, l'esprit du jury n'a pas changé: ses verdicts sont restés les mêmes.»",
+          "sha256": "a546546d5a24f7dc545b3a470f5378d96eb088c72baf396436859890b3e9688a",
+          "span_codepoints": {
+            "start_inclusive": 364,
+            "end_exclusive": 641
+          },
+          "source_id": "S01"
+        }
+      ],
+      "reading_order": [
+        "B3C3-P003-S01-cfaf0d8fcf3b",
+        "B3C3-P003-S02-572dd0c36569",
+        "B3C3-P003-S03-650237ec5298",
+        "B3C3-P003-S04-c8ae2b9c8415",
+        "B3C3-P004-S01-492edbf3976f",
+        "B3C3-P004-S02-77287232f843",
+        "B3C3-P004-S03-f9e80677c9ad",
+        "B3C3-P004-S04-1b5e42212ce7",
+        "B3C3-P004-S05-39dd84b4e54d",
+        "B3C3-P004-S06-6d7950116e65",
+        "B3C3-P004-S07-2a6b8b7b016e",
+        "B3C3-P005-Q01-cda4f5a84abb",
+        "B3C3-P005-Q02-b89a8bfe319b",
+        "B3C3-P005-Q03-a546546d5a24",
+        "B3C3-P006-S01-5909029085b8",
+        "B3C3-P006-S02-7396e7857fb4",
+        "B3C3-P006-S03-39ec66c63eab",
+        "B3C3-P006-S04-7d6f6dc9acaf",
+        "B3C3-P006-S05-a2631ce45ef9"
+      ]
+    }
+  ],
+  "complete_context_paragraphs": [
+    {
+      "id": "B3C3-P002",
+      "text": "Les jurés de cour d'assises.—Caractères généraux des jurys.—La statistique montre que leurs décisions sont indépendantes de leur composition.—Comment sont impressionnés les jurés.—Faible action du raisonnement.—Méthodes de persuasion des avocats célèbres.—Nature des crimes pour lesquels les jurés sont indulgents ou sévères.—Utilité de l'institution du jury et danger extrême que présenterait son remplacement par des magistrats.",
+      "sha256": "396290e2f9415c60a97512f215ef000eaad62f73b86fb44b3d5fe75d6e81c1d8"
+    },
+    {
+      "id": "B3C3-P003",
+      "text": "Ne pouvant étudier ici toutes les catégories de jurés, j'examinerai seulement la plus importante, celle des jurés de cours d'assises. Ces jurés constituent un excellent exemple de foule hétérogène non anonyme. Nous y retrouvons la suggestibilité, la prédominance des sentiments inconscients, la faible aptitude au raisonnement, l'influence des meneurs, etc. En les étudiant nous aurons l'occasion d'observer d'intéressants spécimens des erreurs que peuvent commettre les personnes non initiées à la psychologie des collectivités.",
+      "sha256": "eb87932544d675e5f8a2c81391212868d88ced1e372b64157eb4803fc5866465"
+    },
+    {
+      "id": "B3C3-P004",
+      "text": "Les jurés nous fournissent tout d'abord un excellent exemple de la faible importance que présente, au point de vue des décisions, le niveau mental des divers éléments composant une foule. Nous avons vu que lorsqu'une assemblée délibérante est appelée à donner son opinion sur une question n'ayant pas un caractère tout [p. 154] à fait technique, l'intelligence ne joue aucun rôle; et qu'une réunion de savants ou d'artistes, par ce fait seul qu'ils sont réunis, n'a pas, sur des sujets généraux, des jugements sensiblement différents de ceux d'une assemblée de maçons ou d'épiciers. À diverses époques, avant 1848 notamment, l'administration faisait un choix soigneux parmi les personnes appelées à composer le jury, et on les recrutait parmi les classes éclairées: professeurs, fonctionnaires, lettrés, etc. Aujourd'hui le jury se recrute surtout parmi les petits marchands, les petits patrons, les employés. Or, au grand étonnement des écrivains spéciaux, quelle qu'ait été la composition des jurys, la statistique prouve que leurs décisions ont été identiques. Les magistrats eux-mêmes, si hostiles pourtant à l'institution du jury, ont du reconnaître l'exactitude de cette assertion. Voici comment s'exprime à ce sujet un ancien président de cour d'assises, M. Bérard des Glajeux, dans ses Souvenirs.",
+      "sha256": "a0b67065d3e80dd256358879bf9b5ff92a60d3f0eb7dd5ad6ff7319463f9e894"
+    },
+    {
+      "id": "B3C3-P005",
+      "text": "«Aujourd'hui les choix du jury sont, en réalité, dans les mains des conseillers municipaux, qui admettent ou éliminent, à leur gré, suivant les préoccupations politiques et électorales inhérentes à leur situation... La majorité des élus se compose de commerçants moins importants qu'on ne les choisissait autrefois, et des employés de certaines administrations... Toutes les opinions se fondant avec toutes les professions dans le rôle de juge, beaucoup ayant l'ardeur des néophytes, et les hommes de meilleure volonté se rencontrant dans les situations les plus humbles, l'esprit du jury n'a pas changé: ses verdicts sont restés les mêmes.»",
+      "sha256": "71a9c021b1e8df48e3ed69133c3754f2aa7a4c5c2528768f62a3eb5c7d8b81f0"
+    },
+    {
+      "id": "B3C3-P006",
+      "text": "Retenons du passage que je viens de citer les conclusions qui sont très justes, et non les explications qui sont très faibles. Il ne faut pas trop s'étonner de cette [p. 155] faiblesse, car la psychologie des foules, et par conséquent des jurés, semble avoir été le plus souvent aussi inconnue des avocats que des magistrats. J'en trouve la preuve dans ce fait rapporté par l'auteur cité à l'instant, qu'un des plus illustres avocats de cour d'assises, Lachaud, usait systématiquement de son droit de récusation à l'égard de tous les individus intelligents faisant partie du jury. Or, l'expérience—l'expérience seule—a fini par apprendre l'entière inutilité de ces récusations. La preuve en est qu'aujourd'hui le ministère public et les avocats, à Paris du moins, y ont entièrement renoncé; et, comme le fait remarquer M. des Glajeux, les verdicts n'ont pas changé, «ils ne sont ni meilleurs ni pires».",
+      "sha256": "9b28591bd609d8416870d9bcbffe665186fb24b9407220d86e8a0f926522ea33"
+    },
+    {
+      "id": "B3C3-P007",
+      "text": "Comme toutes les foules, les jurés sont très fortement impressionnés par des sentiments et très faiblement par des raisonnements. «Ils ne résistent pas, écrit un avocat, à la vue d'une femme donnant à téter, ou à un défilé d'orphelins.» «Il suffit qu'une femme soit agréable, dit M. des Glajeux, pour obtenir la bienveillance du jury.»",
+      "sha256": "a3c0630f6da7f018ef75fc1ffddae605623ddfe8abf86b9b5be266720132c7a2"
+    },
+    {
+      "id": "B3C3-P008",
+      "text": "Impitoyables aux crimes qui semblent pouvoir les atteindre—et qui sont précisément d'ailleurs les plus redoutables pour la société—les jurés sont au contraire très indulgents pour les crimes dits passionnels. Ils sont rarement sévères pour l'infanticide des filles-mères, ni bien durs pour la fille abandonnée qui vitriolise un peu son séducteur, sentant fort bien d'instinct que ces crimes-là sont peu dangereux pour la société22, et que dans un [p. 156] pays où la loi ne protège pas les filles abandonnées, le crime de celle qui se venge est plus utile que nuisible, en intimidant d'avance les futurs séducteurs.",
+      "sha256": "4da1bc7a8463e7092cedefdcc62b9807d2c4827b8ff4b20902dcfac2deea51be"
+    },
+    {
+      "id": "B3C3-P009",
+      "text": "Les jurys, comme toutes les foules, sont fort éblouis par le prestige, et le président des Glajeux fait justement remarquer que, très démocratiques dans leur composition, ils sont très aristocratiques dans leurs affections: «Le nom, la naissance, la grande fortune, la renommée, l'assistance d'un avocat illustre, les choses qui distinguent et les choses qui reluisent forment un appoint très considérable dans la main des accusés.»",
+      "sha256": "3a4ff8e25a4d83feb3dc26a5a57394800841b31e4315f22d1a9cd6853997d40a"
+    },
+    {
+      "id": "B3C3-P015",
+      "text": "Plusieurs écrivains, et parmi eux de très distingués, ont fortement combattu dans ces derniers temps l'institution du jury, seule protection que nous ayons pourtant contre les erreurs vraiment bien fréquentes d'une caste sans contrôle23. Les uns voudraient un jury recruté seulement parmi les classes éclairées; mais nous avons déjà prouvé que, même dans ce cas, les décisions seront identiques à celles qui sont maintenant rendues. D'autres, se basant sur les erreurs commises par les [p. 159] jurés, voudraient supprimer ces derniers et les remplacer par des juges. Mais comment peuvent-ils oublier que ces erreurs tant reprochées au jury, ce sont des juges qui les ont d'abord commises, et que, quand l'accusé arrive devant le jury, il a été considéré comme coupable par plusieurs magistrats: le juge d'instruction, le procureur de la République et la chambre des mises en accusation. Et ne voit-on pas alors que, si l'accusé était définitivement jugé par des magistrats au lieu de l'être par des jurés, il perdrait sa seule chance d'être reconnu innocent. Les erreurs des jurés ont toujours été d'abord des erreurs de magistrats. C'est donc uniquement à ces derniers qu'il faut s'en prendre quand on voit des erreurs judiciaires particulièrement monstrueuses, comme la condamnation toute récente de ce docteur L... qui, poursuivi par un juge d'instruction véritablement par trop borné, sur la dénonciation d'une fille demi-idiote qui accusait ce médecin de l'avoir fait avorter pour 30 francs, aurait été envoyé au bagne sans l'explosion d'indignation publique qui le fit gracier immédiatement par le chef de l'État. L'honorabilité du condamné proclamée par tous ses concitoyens rendait évidente la grossièreté de l'erreur. Les magistrats la reconnaissaient eux-mêmes; et cependant, par esprit de caste, ils firent tout ce qu'ils purent pour empêcher la grâce d'être signée. Dans toutes les affaires analogues, entourées de détails techniques où il ne peut rien comprendre, le jury écoute naturellement le ministère public, se disant qu'après tout l'affaire a été instruite par des magistrats rompus à toutes les subtilités. Quels sont alors les auteurs véritables de l'erreur: les jurés ou les magistrats? Gardons précieusement le jury. Il constitue peut-être [p. 160] la seule catégorie de foule qu'aucune individualité ne saurait remplacer. Lui seul peut tempérer les duretés de la loi qui, égale pour tous, doit être aveugle en principe, et ne pas connaître les cas particuliers. Inaccessible à la pitié, et ne connaissant que le texte de la loi, le juge, avec sa dureté professionnelle, frapperait de la même peine le cambrioleur assassin et la fille pauvre que l'abandon de son séducteur et la misère ont conduite à l'infanticide; alors que le jury sent très bien d'instinct que la fille séduite est beaucoup moins coupable que le séducteur, qui, lui, cependant, échappe à la loi et qu'elle mérite toute son indulgence.",
+      "sha256": "fd81f8cf07776ba9a398ca0389035178b724ec1541e33450ac6f760799408af6"
+    },
+    {
+      "id": "B3C3-P016",
+      "text": "Sachant très bien ce qu'est la psychologie des castes, et ce qu'est aussi la psychologie des autres catégories de foules, je ne vois pas un seul cas où, accusé à tort d'un crime, je ne préférerais pas avoir affaire à des jurés plutôt qu'à des magistrats. J'aurais quelques chances d'être reconnu innocent avec les premiers, et pas une seule chance avec les seconds. Redoutons la puissance des foules, mais redoutons beaucoup plus encore la puissance de certaines castes. Les premières peuvent se laisser convaincre, les secondes ne fléchissent jamais.",
+      "sha256": "e6258a92550a84fe7cf371d7cec1f878aadf8b6cc6dbc06e6def76bea7246239"
+    }
+  ],
+  "limits_zh": "P005含原引文省略号，保守标三个引文片段不计完整句；同判决率只是潜在指标，不假称作者测得。"
+}

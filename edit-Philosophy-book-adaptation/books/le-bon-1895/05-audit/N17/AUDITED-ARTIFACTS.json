@@ -1,0 +1,21 @@
+{
+  "02-annotations/sentence-samples/N17-theatre-recognition-units.json": "72cd7436563160d650409869e7ac3ef7f981bf366bbe31c018fe17d10aab54e5",
+  "02-annotations/sentence-samples/N17-theatre-recognition-reading.md": "3d0fdd3cdaddcb8cc0a828d16dde4881eec84923dcd2c00e8639e7773ab5cdb0",
+  "00-control/N17-PLAN.md": "1470305f961d59b7baa82c7bba1eb015e6aab00bcd83bcd974d0b419fdf6c204",
+  "03-comparisons/N17-ARGUMENT-REVIEW.md": "b21b14d5cc4c17c309c8a943fa616fe8ea8c1d913fe7470348e11fa61853b801",
+  "04-visuals/N17-theatre-recognition-reading.pdf": "b5b5f4010d5a1022151dc04940104b001bb0730c9a29da1c0a17c31e8f40d7d6",
+  "04-visuals/N17-argument-controls.json": "6e5de90dbe2965b874c3f8977477ef104ad2834494c3d05b2de039efeac5f7dd",
+  "04-visuals/N17-argument-controls.canvas": "e3a145183d9182bd70b88b2a7dcd90de461bb9cdc4fa80b4efffcb312b48a0ee",
+  "04-visuals/N17-argument-controls.dot": "15b2c8a6bf2304026b452e18cc46e924a12ee905fe4b3bddbf65f92818dd50d8",
+  "04-visuals/N17-argument-controls.svg": "baa9fc5571be5b64bb2efe3a07fe94bbc0a148add8a7ba4c83a118b92e9fbbf7",
+  "04-visuals/argument-network-complete.json": "b9981ed549ca0c096e6d30de0527ba17e464edae040721daa50201c5b654a852",
+  "04-visuals/claim-workbench.canvas": "3f23ce8d42b34b7d45aa65a93fd65bf7ab40beb73a90abc4104500269d02a31b",
+  "02-annotations/sentence-samples/ALL-SAMPLES.json": "2f4ce9ed2bde7ac0ca13ff3e7f3d176c4a0a14f29b4c974f50d1c2648c9df655",
+  "02-annotations/sentence-samples/ALL-SAMPLES.md": "5561abc8917edeed225140a365b8fe03a81a2ff427bf08b9d14b88f0e8f21632",
+  "READING-ROUTE.md": "09baad02a8b621adddc43abc54bd86d88d7f1e51f98257be0d817680f269138d",
+  "00-control/TODO.md": "a1ef6d6fa1786690a21467e250650e73c5c475cfa3c0ead480c83448814cfe0e",
+  "00-control/HANDOFF.md": "053c8fffade8e7f4d141536f671d4cf2c491023b05a95852b50a4e5f6201540f",
+  "tools/validate_n17.py": "4f03d9957d54fe45e3d37066995adb1e66f14f26e1d9462c392a58a8a047751e",
+  "tools/validate.py": "06c9738b85ba82c725fb77dfdf70e08eead5c7045c437a13adb37a113ed2f6fb",
+  "tools/render_theatre_recognition_reader.py": "aad6789a04dac6a76b2706973e7a4dc672e95bb74101b67d52894919400f6ad7"
+}

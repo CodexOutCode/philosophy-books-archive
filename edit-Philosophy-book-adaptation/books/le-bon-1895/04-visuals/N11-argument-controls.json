@@ -1,0 +1,278 @@
+{
+  "title": "N11 命名、义务感与自动机前提",
+  "not_causal_estimates": true,
+  "nodes": [
+    {
+      "id": "N11-PREMISE",
+      "label": "兴奋后自动机：先置状态前提",
+      "kind": "premise",
+      "anchors": [
+        "B3C2-P003"
+      ],
+      "source_id": "S01",
+      "status": "editorial_reading_not_independent_event_verification",
+      "revision_trigger": "若原句条件、引文归属或独立意识状态证据改变，修订相应边界；不以故事动作直接裁定责任"
+    },
+    {
+      "id": "N11-NAME",
+      "label": "似乎难称犯罪：心理命名",
+      "kind": "classification",
+      "anchors": [
+        "B3C2-P003"
+      ],
+      "source_id": "S01",
+      "status": "editorial_reading_not_independent_event_verification",
+      "revision_trigger": "若原句条件、引文归属或独立意识状态证据改变，修订相应边界；不以故事动作直接裁定责任"
+    },
+    {
+      "id": "N11-CUSTOM",
+      "label": "保留旧术语不等赞成旧判准",
+      "kind": "terminology",
+      "anchors": [
+        "B3C2-P003"
+      ],
+      "source_id": "S01",
+      "status": "editorial_reading_not_independent_event_verification",
+      "revision_trigger": "若原句条件、引文归属或独立意识状态证据改变，修订相应边界；不以故事动作直接裁定责任"
+    },
+    {
+      "id": "N11-ANALOGY",
+      "label": "猛兽类比不替代人之能力证据",
+      "kind": "analogy",
+      "anchors": [
+        "B3C2-P003"
+      ],
+      "source_id": "S01",
+      "status": "editorial_reading_not_independent_event_verification",
+      "revision_trigger": "若原句条件、引文归属或独立意识状态证据改变，修订相应边界；不以故事动作直接裁定责任"
+    },
+    {
+      "id": "N11-AFTER",
+      "label": "事后义务信念≠当时无意识",
+      "kind": "temporal_boundary",
+      "anchors": [
+        "B3C2-P004"
+      ],
+      "source_id": "S01",
+      "status": "editorial_reading_not_independent_event_verification",
+      "revision_trigger": "若原句条件、引文归属或独立意识状态证据改变，修订相应边界；不以故事动作直接裁定责任"
+    },
+    {
+      "id": "N11-HISTORY",
+      "label": "历史故事被宣布为清楚证明",
+      "kind": "evidence_claim",
+      "anchors": [
+        "B3C2-P005"
+      ],
+      "source_id": "S01",
+      "status": "editorial_reading_not_independent_event_verification",
+      "revision_trigger": "若原句条件、引文归属或独立意识状态证据改变，修订相应边界；不以故事动作直接裁定责任"
+    },
+    {
+      "id": "N11-OPTIONS",
+      "label": "不同建议/喝彩：非私人全体同意",
+      "kind": "scope",
+      "anchors": [
+        "B3C2-P006"
+      ],
+      "source_id": "S01",
+      "status": "editorial_reading_not_independent_event_verification",
+      "revision_trigger": "若原句条件、引文归属或独立意识状态证据改变，修订相应边界；不以故事动作直接裁定责任"
+    },
+    {
+      "id": "N11-JUDGE",
+      "label": "判断/奖赏词：叙述层归因",
+      "kind": "attribution",
+      "anchors": [
+        "B3C2-P007"
+      ],
+      "source_id": "S01",
+      "status": "editorial_reading_not_independent_event_verification",
+      "revision_trigger": "若原句条件、引文归属或独立意识状态证据改变，修订相应边界；不以故事动作直接裁定责任"
+    },
+    {
+      "id": "N11-ADAPT",
+      "label": "工具调整≠充分反思自由",
+      "kind": "counterinterpretation",
+      "anchors": [
+        "B3C2-P007"
+      ],
+      "source_id": "S01",
+      "status": "editorial_reading_not_independent_event_verification",
+      "revision_trigger": "若原句条件、引文归属或独立意识状态证据改变，修订相应边界；不以故事动作直接裁定责任"
+    },
+    {
+      "id": "N11-MECHANISM",
+      "label": "作者宣告机制仍须桥接",
+      "kind": "inference",
+      "anchors": [
+        "B3C2-P008"
+      ],
+      "source_id": "S01",
+      "status": "editorial_reading_not_independent_event_verification",
+      "revision_trigger": "若原句条件、引文归属或独立意识状态证据改变，修订相应边界；不以故事动作直接裁定责任"
+    },
+    {
+      "id": "N11-NATURAL",
+      "label": "自认正当/自然≠规范正当",
+      "kind": "normative_boundary",
+      "anchors": [
+        "B3C2-P008"
+      ],
+      "source_id": "S01",
+      "status": "editorial_reading_not_independent_event_verification",
+      "revision_trigger": "若原句条件、引文归属或独立意识状态证据改变，修订相应边界；不以故事动作直接裁定责任"
+    },
+    {
+      "id": "N11-LEGAL",
+      "label": "心理分类与法律责任分层",
+      "kind": "conceptual_distinction",
+      "anchors": [
+        "B3C2-P008"
+      ],
+      "source_id": "S01",
+      "status": "editorial_reading_not_independent_event_verification",
+      "revision_trigger": "若原句条件、引文归属或独立意识状态证据改变，修订相应边界；不以故事动作直接裁定责任"
+    }
+  ],
+  "edges": [
+    {
+      "id": "N11-E01",
+      "source": "N11-PREMISE",
+      "target": "N11-NAME",
+      "relation": "前提强度决定分类推论",
+      "anchors": [
+        "B3C2-P003"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "核原句及前后条件，可删除或改向；编辑推论关系不是实证因果"
+    },
+    {
+      "id": "N11-E02",
+      "source": "N11-NAME",
+      "target": "N11-CUSTOM",
+      "relation": "保留用语而拒心理判准",
+      "anchors": [
+        "B3C2-P003"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "核原句及前后条件，可删除或改向；编辑推论关系不是实证因果"
+    },
+    {
+      "id": "N11-E03",
+      "source": "N11-ANALOGY",
+      "target": "N11-NAME",
+      "relation": "类比承担待证明桥梁",
+      "anchors": [
+        "B3C2-P003"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "核原句及前后条件，可删除或改向；编辑推论关系不是实证因果"
+    },
+    {
+      "id": "N11-E04",
+      "source": "N11-AFTER",
+      "target": "N11-PREMISE",
+      "relation": "时间与概念不等价",
+      "anchors": [
+        "B3C2-P004",
+        "B3C2-P003"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "核原句及前后条件，可删除或改向；编辑推论关系不是实证因果"
+    },
+    {
+      "id": "N11-E05",
+      "source": "N11-HISTORY",
+      "target": "N11-OPTIONS",
+      "relation": "故事作为例证进入",
+      "anchors": [
+        "B3C2-P005",
+        "B3C2-P006"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "核原句及前后条件，可删除或改向；编辑推论关系不是实证因果"
+    },
+    {
+      "id": "N11-E06",
+      "source": "N11-OPTIONS",
+      "target": "N11-JUDGE",
+      "relation": "公共同意到个人判断尚有层级",
+      "anchors": [
+        "B3C2-P006",
+        "B3C2-P007"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "核原句及前后条件，可删除或改向；编辑推论关系不是实证因果"
+    },
+    {
+      "id": "N11-E07",
+      "source": "N11-JUDGE",
+      "target": "N11-ADAPT",
+      "relation": "认知词与熟练调整需分别解释",
+      "anchors": [
+        "B3C2-P007"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "核原句及前后条件，可删除或改向；编辑推论关系不是实证因果"
+    },
+    {
+      "id": "N11-E08",
+      "source": "N11-ADAPT",
+      "target": "N11-PREMISE",
+      "relation": "限制极强自动机解释但不单独反证",
+      "anchors": [
+        "B3C2-P007",
+        "B3C2-P003"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "核原句及前后条件，可删除或改向；编辑推论关系不是实证因果"
+    },
+    {
+      "id": "N11-E09",
+      "source": "N11-MECHANISM",
+      "target": "N11-PREMISE",
+      "relation": "宣布清楚不能重复自证",
+      "anchors": [
+        "B3C2-P008",
+        "B3C2-P003"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "核原句及前后条件，可删除或改向；编辑推论关系不是实证因果"
+    },
+    {
+      "id": "N11-E10",
+      "source": "N11-MECHANISM",
+      "target": "N11-NATURAL",
+      "relation": "解释自认正当不等赞同",
+      "anchors": [
+        "B3C2-P008"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "核原句及前后条件，可删除或改向；编辑推论关系不是实证因果"
+    },
+    {
+      "id": "N11-E11",
+      "source": "N11-NATURAL",
+      "target": "N11-LEGAL",
+      "relation": "规范与心理命名不可混同",
+      "anchors": [
+        "B3C2-P008"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "核原句及前后条件，可删除或改向；编辑推论关系不是实证因果"
+    },
+    {
+      "id": "N11-E12",
+      "source": "N11-LEGAL",
+      "target": "N11-NAME",
+      "relation": "章末回收命名策略",
+      "anchors": [
+        "B3C2-P008",
+        "B3C2-P003"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "核原句及前后条件，可删除或改向；编辑推论关系不是实证因果"
+    }
+  ]
+}

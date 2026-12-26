@@ -1,0 +1,192 @@
+{
+  "nodes": [
+    {
+      "id": "N07-MECH",
+      "type": "text",
+      "x": 0,
+      "y": 0,
+      "width": 380,
+      "height": 180,
+      "text": "始终机制：限于这类集体幻觉\nB1C2-P018\n编辑论证关系，非实证因果"
+    },
+    {
+      "id": "N07-EQUAL",
+      "type": "text",
+      "x": 430,
+      "y": 0,
+      "width": 380,
+      "height": 180,
+      "text": "群体条件下学识无关/同样无能力\nB1C2-P019\n编辑论证关系，非实证因果"
+    },
+    {
+      "id": "N07-PROOF",
+      "type": "text",
+      "x": 860,
+      "y": 0,
+      "width": 380,
+      "height": 180,
+      "text": "彻底证明需多卷；这里只随举\nB1C2-P020, B1C2-P021\n编辑论证关系，非实证因果"
+    },
+    {
+      "id": "N07-TYPICAL",
+      "type": "text",
+      "x": 0,
+      "y": 230,
+      "width": 380,
+      "height": 180,
+      "text": "成员多样被当典型理由\nB1C2-P022\n编辑论证关系，非实证因果"
+    },
+    {
+      "id": "N07-CHAIN",
+      "type": "text",
+      "x": 430,
+      "y": 230,
+      "width": 380,
+      "height": 180,
+      "text": "原书/再刊出处：非独立双证\nB1C2-P022\n编辑论证关系，非实证因果"
+    },
+    {
+      "id": "N07-EXPECT",
+      "type": "text",
+      "x": 860,
+      "y": 230,
+      "width": 380,
+      "height": 180,
+      "text": "寻找失散舰：期待背景\nB1C2-P023\n编辑论证关系，非实证因果"
+    },
+    {
+      "id": "N07-SIGNAL",
+      "type": "text",
+      "x": 0,
+      "y": 460,
+      "width": 380,
+      "height": 180,
+      "text": "瞭望报告先于共同注视\nB1C2-P023\n编辑论证关系，非实证因果"
+    },
+    {
+      "id": "N07-SEEN",
+      "type": "text",
+      "x": 430,
+      "y": 460,
+      "width": 380,
+      "height": 180,
+      "text": "所有人清楚所见：未有逐人原录\nB1C2-P023\n编辑论证关系，非实证因果"
+    },
+    {
+      "id": "N07-SUBSET",
+      "type": "text",
+      "x": 860,
+      "y": 460,
+      "width": 380,
+      "height": 180,
+      "text": "救援艇：人员子集和条件变化\nB1C2-P023\n编辑论证关系，非实证因果"
+    },
+    {
+      "id": "N07-CORRECT",
+      "type": "text",
+      "x": 0,
+      "y": 690,
+      "width": 380,
+      "height": 180,
+      "text": "到达后枝叶核验/误认消失\nB1C2-P023\n编辑论证关系，非实证因果"
+    },
+    {
+      "id": "N07-INFER",
+      "type": "text",
+      "x": 430,
+      "y": 690,
+      "width": 380,
+      "height": 180,
+      "text": "期待+暗示+传染的解释归因\nB1C2-P024\n编辑论证关系，非实证因果"
+    },
+    {
+      "id": "N07-LIMIT",
+      "type": "text",
+      "x": 860,
+      "y": 690,
+      "width": 380,
+      "height": 180,
+      "text": "不能加永久失能；先定义状态/时间\nB1C2-P019\n编辑论证关系，非实证因果"
+    }
+  ],
+  "edges": [
+    {
+      "id": "N07-E01",
+      "fromNode": "N07-MECH",
+      "toNode": "N07-EQUAL",
+      "label": "N07-E01 / 机制论转入个体差异排除"
+    },
+    {
+      "id": "N07-E02",
+      "fromNode": "N07-EQUAL",
+      "toNode": "N07-PROOF",
+      "label": "N07-E02 / 强断言待举证"
+    },
+    {
+      "id": "N07-E03",
+      "fromNode": "N07-PROOF",
+      "toNode": "N07-TYPICAL",
+      "label": "N07-E03 / 少数选例非总体频率"
+    },
+    {
+      "id": "N07-E04",
+      "fromNode": "N07-TYPICAL",
+      "toNode": "N07-CHAIN",
+      "label": "N07-E04 / 典型性与来源独立不同"
+    },
+    {
+      "id": "N07-E05",
+      "fromNode": "N07-CHAIN",
+      "toNode": "N07-EXPECT",
+      "label": "N07-E05 / 以下均为转述故事"
+    },
+    {
+      "id": "N07-E06",
+      "fromNode": "N07-EXPECT",
+      "toNode": "N07-SIGNAL",
+      "label": "N07-E06 / 叙事顺序，非因果识别"
+    },
+    {
+      "id": "N07-E07",
+      "fromNode": "N07-SIGNAL",
+      "toNode": "N07-SEEN",
+      "label": "N07-E07 / 提示先于注视"
+    },
+    {
+      "id": "N07-E08",
+      "fromNode": "N07-SEEN",
+      "toNode": "N07-SUBSET",
+      "label": "N07-E08 / 观察者集合缩小"
+    },
+    {
+      "id": "N07-E09",
+      "fromNode": "N07-SUBSET",
+      "toNode": "N07-CORRECT",
+      "label": "N07-E09 / 途中仍误认；到达后改判"
+    },
+    {
+      "id": "N07-E10",
+      "fromNode": "N07-SEEN",
+      "toNode": "N07-INFER",
+      "label": "N07-E10 / 作者据故事归机制"
+    },
+    {
+      "id": "N07-E11",
+      "fromNode": "N07-CORRECT",
+      "toNode": "N07-LIMIT",
+      "label": "N07-E11 / 校正限制强读法"
+    },
+    {
+      "id": "N07-E12",
+      "fromNode": "N07-EQUAL",
+      "toNode": "N07-LIMIT",
+      "label": "N07-E12 / 只写群体条件，未写永久"
+    },
+    {
+      "id": "N07-E13",
+      "fromNode": "N07-LIMIT",
+      "toNode": "N07-INFER",
+      "label": "N07-E13 / 对照替代机制与状态"
+    }
+  ]
+}

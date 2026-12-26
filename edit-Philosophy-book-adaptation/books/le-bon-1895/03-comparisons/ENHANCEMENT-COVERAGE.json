@@ -1,0 +1,563 @@
+{
+  "snapshot": "N25 merged acceptance, not N26 draft completion",
+  "main": "92f27bed6dac4e7312559f53c95ac53b6d865e5b",
+  "pr": 29,
+  "acceptance_comment": 6385734886,
+  "selected_sentences": 287,
+  "dossiers": 26,
+  "all_thirty_primary_annotations": true,
+  "current_round_target": "N32; bounded estimate N31–N33, not indefinite extension",
+  "not_full_book_sentence_coverage": true,
+  "not_all_claims_modern_empirical_review": true,
+  "rows": [
+    {
+      "id": "LB-01",
+      "title": "“不依附学派”是否足以保证科学中立",
+      "primary_annotation_present": true,
+      "conditions_present": true,
+      "direct_sentence_dossiers": [],
+      "anchor_overlap_with_selected_paragraphs": [],
+      "modern_source_ids": [],
+      "remaining_core_batch": "N32",
+      "limits": "段级原典批注已具备；有句册或现代引用不等整条命题被经验验证/全章完成"
+    },
+    {
+      "id": "LB-02",
+      "title": "制度源于民族性，所以不能改变民族性？",
+      "primary_annotation_present": true,
+      "conditions_present": true,
+      "direct_sentence_dossiers": [
+        "R03"
+      ],
+      "anchor_overlap_with_selected_paragraphs": [
+        "PREF-P006"
+      ],
+      "modern_source_ids": [],
+      "remaining_core_batch": null,
+      "limits": "段级原典批注已具备；有句册或现代引用不等整条命题被经验验证/全章完成"
+    },
+    {
+      "id": "LB-03",
+      "title": "社会复杂性与实践后果：合理警告如何变成保守结论",
+      "primary_annotation_present": true,
+      "conditions_present": true,
+      "direct_sentence_dossiers": [],
+      "anchor_overlap_with_selected_paragraphs": [
+        "PREF-P006"
+      ],
+      "modern_source_ids": [],
+      "remaining_core_batch": "N32",
+      "limits": "段级原典批注已具备；有句册或现代引用不等整条命题被经验验证/全章完成"
+    },
+    {
+      "id": "LB-04",
+      "title": "群体只会破坏，与群体创造语言是否矛盾",
+      "primary_annotation_present": true,
+      "conditions_present": true,
+      "direct_sentence_dossiers": [],
+      "anchor_overlap_with_selected_paragraphs": [],
+      "modern_source_ids": [],
+      "remaining_core_batch": "N31/N32",
+      "limits": "段级原典批注已具备；有句册或现代引用不等整条命题被经验验证/全章完成"
+    },
+    {
+      "id": "LB-05",
+      "title": "心理群体不等于人群密度",
+      "primary_annotation_present": true,
+      "conditions_present": true,
+      "direct_sentence_dossiers": [],
+      "anchor_overlap_with_selected_paragraphs": [],
+      "modern_source_ids": [],
+      "remaining_core_batch": "N32",
+      "limits": "段级原典批注已具备；有句册或现代引用不等整条命题被经验验证/全章完成"
+    },
+    {
+      "id": "LB-06",
+      "title": "只选“完全组织”状态是否让统一规律不可反驳",
+      "primary_annotation_present": true,
+      "conditions_present": true,
+      "direct_sentence_dossiers": [
+        "R03"
+      ],
+      "anchor_overlap_with_selected_paragraphs": [
+        "B1C1-P011"
+      ],
+      "modern_source_ids": [],
+      "remaining_core_batch": null,
+      "limits": "段级原典批注已具备；有句册或现代引用不等整条命题被经验验证/全章完成"
+    },
+    {
+      "id": "LB-07",
+      "title": "涌现类比能否证明单一“集体灵魂”",
+      "primary_annotation_present": true,
+      "conditions_present": true,
+      "direct_sentence_dossiers": [
+        "N25"
+      ],
+      "anchor_overlap_with_selected_paragraphs": [
+        "B1C1-P013",
+        "B1C1-P014"
+      ],
+      "modern_source_ids": [],
+      "remaining_core_batch": null,
+      "limits": "段级原典批注已具备；有句册或现代引用不等整条命题被经验验证/全章完成"
+    },
+    {
+      "id": "LB-08",
+      "title": "从共有普通品质推到智力必然下降",
+      "primary_annotation_present": true,
+      "conditions_present": true,
+      "direct_sentence_dossiers": [],
+      "anchor_overlap_with_selected_paragraphs": [
+        "B1C1-P011"
+      ],
+      "modern_source_ids": [
+        "M09",
+        "M10"
+      ],
+      "remaining_core_batch": "N26",
+      "limits": "段级原典批注已具备；有句册或现代引用不等整条命题被经验验证/全章完成"
+    },
+    {
+      "id": "LB-09",
+      "title": "匿名意味着责任完全消失？",
+      "primary_annotation_present": true,
+      "conditions_present": true,
+      "direct_sentence_dossiers": [
+        "R03"
+      ],
+      "anchor_overlap_with_selected_paragraphs": [
+        "B1C1-P021"
+      ],
+      "modern_source_ids": [
+        "M01"
+      ],
+      "remaining_core_batch": null,
+      "limits": "段级原典批注已具备；有句册或现代引用不等整条命题被经验验证/全章完成"
+    },
+    {
+      "id": "LB-10",
+      "title": "群体可更有德：不能用互助案例反驳作者未说的话",
+      "primary_annotation_present": true,
+      "conditions_present": true,
+      "direct_sentence_dossiers": [
+        "N15"
+      ],
+      "anchor_overlap_with_selected_paragraphs": [],
+      "modern_source_ids": [
+        "M02",
+        "M03"
+      ],
+      "remaining_core_batch": null,
+      "limits": "段级原典批注已具备；有句册或现代引用不等整条命题被经验验证/全章完成"
+    },
+    {
+      "id": "LB-11",
+      "title": "“女性、野蛮人和儿童”：等级预设如何代替解释",
+      "primary_annotation_present": true,
+      "conditions_present": true,
+      "direct_sentence_dossiers": [
+        "N06"
+      ],
+      "anchor_overlap_with_selected_paragraphs": [
+        "B1C2-P004"
+      ],
+      "modern_source_ids": [],
+      "remaining_core_batch": null,
+      "limits": "段级原典批注已具备；有句册或现代引用不等整条命题被经验验证/全章完成"
+    },
+    {
+      "id": "LB-12",
+      "title": "证人一致未必独立：最多人观察就最可疑吗",
+      "primary_annotation_present": true,
+      "conditions_present": true,
+      "direct_sentence_dossiers": [
+        "N07"
+      ],
+      "anchor_overlap_with_selected_paragraphs": [
+        "B1C2-P023",
+        "B1C2-P024"
+      ],
+      "modern_source_ids": [
+        "M07",
+        "M08"
+      ],
+      "remaining_core_batch": null,
+      "limits": "段级原典批注已具备；有句册或现代引用不等整条命题被经验验证/全章完成"
+    },
+    {
+      "id": "LB-13",
+      "title": "群体革命而保守：分层解释，还是把反例移到“表面”",
+      "primary_annotation_present": true,
+      "conditions_present": true,
+      "direct_sentence_dossiers": [
+        "N24"
+      ],
+      "anchor_overlap_with_selected_paragraphs": [
+        "B1C2-P053",
+        "B1C2-P054",
+        "B2C4-P007"
+      ],
+      "modern_source_ids": [],
+      "remaining_core_batch": null,
+      "limits": "段级原典批注已具备；有句册或现代引用不等整条命题被经验验证/全章完成"
+    },
+    {
+      "id": "LB-14",
+      "title": "鲜明形象胜过分散数字：有用的问题，不是“群体只看图像”",
+      "primary_annotation_present": true,
+      "conditions_present": true,
+      "direct_sentence_dossiers": [
+        "N17"
+      ],
+      "anchor_overlap_with_selected_paragraphs": [
+        "B1C3-P016",
+        "B1C3-P018",
+        "B1C3-P023"
+      ],
+      "modern_source_ids": [],
+      "remaining_core_batch": null,
+      "limits": "段级原典批注已具备；有句册或现代引用不等整条命题被经验验证/全章完成"
+    },
+    {
+      "id": "LB-15",
+      "title": "把政治信念叫作“宗教”，解释了什么，又预设了什么",
+      "primary_annotation_present": true,
+      "conditions_present": true,
+      "direct_sentence_dossiers": [
+        "N16"
+      ],
+      "anchor_overlap_with_selected_paragraphs": [
+        "B1C4-P004",
+        "B1C4-P005",
+        "B1C4-P007"
+      ],
+      "modern_source_ids": [],
+      "remaining_core_batch": null,
+      "limits": "段级原典批注已具备；有句册或现代引用不等整条命题被经验验证/全章完成"
+    },
+    {
+      "id": "LB-16",
+      "title": "远因与近因的区分可取，“种族灵魂”却承担了过多解释",
+      "primary_annotation_present": true,
+      "conditions_present": true,
+      "direct_sentence_dossiers": [],
+      "anchor_overlap_with_selected_paragraphs": [],
+      "modern_source_ids": [],
+      "remaining_core_batch": "N27",
+      "limits": "段级原典批注已具备；有句册或现代引用不等整条命题被经验验证/全章完成"
+    },
+    {
+      "id": "LB-17",
+      "title": "制度同名而结果不同，不能证明制度完全无效",
+      "primary_annotation_present": true,
+      "conditions_present": true,
+      "direct_sentence_dossiers": [
+        "N23"
+      ],
+      "anchor_overlap_with_selected_paragraphs": [
+        "B2C1-P024",
+        "B2C1-P025"
+      ],
+      "modern_source_ids": [],
+      "remaining_core_batch": null,
+      "limits": "段级原典批注已具备；有句册或现代引用不等整条命题被经验验证/全章完成"
+    },
+    {
+      "id": "LB-18",
+      "title": "教育会增加犯罪？先问人数的分母和教育的类型",
+      "primary_annotation_present": true,
+      "conditions_present": true,
+      "direct_sentence_dossiers": [
+        "N22"
+      ],
+      "anchor_overlap_with_selected_paragraphs": [
+        "B2C1-P032",
+        "B2C1-P033",
+        "B2C1-P034"
+      ],
+      "modern_source_ids": [],
+      "remaining_core_batch": null,
+      "limits": "段级原典批注已具备；有句册或现代引用不等整条命题被经验验证/全章完成"
+    },
+    {
+      "id": "LB-19",
+      "title": "词语的力量依赖语境，不等于与意义毫无关系",
+      "primary_annotation_present": true,
+      "conditions_present": true,
+      "direct_sentence_dossiers": [
+        "N13"
+      ],
+      "anchor_overlap_with_selected_paragraphs": [
+        "B2C2-P006",
+        "B2C2-P008",
+        "B2C2-P009"
+      ],
+      "modern_source_ids": [],
+      "remaining_core_batch": null,
+      "limits": "段级原典批注已具备；有句册或现代引用不等整条命题被经验验证/全章完成"
+    },
+    {
+      "id": "LB-20",
+      "title": "经验能教会群体而推理全无作用：边界不能省略",
+      "primary_annotation_present": true,
+      "conditions_present": true,
+      "direct_sentence_dossiers": [
+        "N14"
+      ],
+      "anchor_overlap_with_selected_paragraphs": [
+        "B1C3-P016",
+        "B1C3-P018"
+      ],
+      "modern_source_ids": [],
+      "remaining_core_batch": null,
+      "limits": "段级原典批注已具备；有句册或现代引用不等整条命题被经验验证/全章完成"
+    },
+    {
+      "id": "LB-21",
+      "title": "领袖也先被理念引领：不能把领导等同于群众天性求奴役",
+      "primary_annotation_present": true,
+      "conditions_present": true,
+      "direct_sentence_dossiers": [],
+      "anchor_overlap_with_selected_paragraphs": [
+        "B3C5-P022"
+      ],
+      "modern_source_ids": [
+        "M04"
+      ],
+      "remaining_core_batch": "N28",
+      "limits": "段级原典批注已具备；有句册或现代引用不等整条命题被经验验证/全章完成"
+    },
+    {
+      "id": "LB-22",
+      "title": "断言、重复与传播：熟悉不等于证实，也不保证人人相信",
+      "primary_annotation_present": true,
+      "conditions_present": true,
+      "direct_sentence_dossiers": [
+        "N08"
+      ],
+      "anchor_overlap_with_selected_paragraphs": [
+        "B2C3-P021",
+        "B2C3-P022",
+        "B2C3-P023",
+        "B2C3-P024"
+      ],
+      "modern_source_ids": [
+        "M05",
+        "M06"
+      ],
+      "remaining_core_batch": null,
+      "limits": "段级原典批注已具备；有句册或现代引用不等整条命题被经验验证/全章完成"
+    },
+    {
+      "id": "LB-23",
+      "title": "威望的解释力：不要用“能令人服从”解释“为何令人服从”",
+      "primary_annotation_present": true,
+      "conditions_present": true,
+      "direct_sentence_dossiers": [
+        "N09"
+      ],
+      "anchor_overlap_with_selected_paragraphs": [
+        "B2C3-P034",
+        "B2C3-P035",
+        "B2C3-P036",
+        "B2C3-P037"
+      ],
+      "modern_source_ids": [
+        "M04"
+      ],
+      "remaining_core_batch": null,
+      "limits": "段级原典批注已具备；有句册或现代引用不等整条命题被经验验证/全章完成"
+    },
+    {
+      "id": "LB-24",
+      "title": "固定信念与流动意见：有层次的模型，也要允许变化真发生",
+      "primary_annotation_present": true,
+      "conditions_present": true,
+      "direct_sentence_dossiers": [
+        "N18"
+      ],
+      "anchor_overlap_with_selected_paragraphs": [
+        "B2C4-P007",
+        "B2C4-P008"
+      ],
+      "modern_source_ids": [],
+      "remaining_core_batch": null,
+      "limits": "段级原典批注已具备；有句册或现代引用不等整条命题被经验验证/全章完成"
+    },
+    {
+      "id": "LB-25",
+      "title": "群体分类提供差异，不能又把差异全部交给“种族”",
+      "primary_annotation_present": true,
+      "conditions_present": true,
+      "direct_sentence_dossiers": [
+        "N10"
+      ],
+      "anchor_overlap_with_selected_paragraphs": [
+        "B3C1-P015",
+        "B3C1-P016",
+        "B3C1-P017",
+        "B3C1-P018",
+        "B3C1-P019",
+        "B3C1-P020"
+      ],
+      "modern_source_ids": [
+        "M01"
+      ],
+      "remaining_core_batch": null,
+      "limits": "段级原典批注已具备；有句册或现代引用不等整条命题被经验验证/全章完成"
+    },
+    {
+      "id": "LB-26",
+      "title": "“心理上不犯罪”混淆了自觉正当、意识与行为责任",
+      "primary_annotation_present": true,
+      "conditions_present": true,
+      "direct_sentence_dossiers": [
+        "N11"
+      ],
+      "anchor_overlap_with_selected_paragraphs": [
+        "B3C2-P003",
+        "B3C2-P004",
+        "B3C2-P006",
+        "B3C2-P007",
+        "B3C2-P008"
+      ],
+      "modern_source_ids": [],
+      "remaining_core_batch": null,
+      "limits": "段级原典批注已具备；有句册或现代引用不等整条命题被经验验证/全章完成"
+    },
+    {
+      "id": "LB-27",
+      "title": "陪审团的组成“无关紧要”？保留制衡理由，重审统计推论",
+      "primary_annotation_present": true,
+      "conditions_present": true,
+      "direct_sentence_dossiers": [
+        "N04",
+        "N12"
+      ],
+      "anchor_overlap_with_selected_paragraphs": [
+        "B3C1-P016",
+        "B3C1-P018",
+        "B3C1-P019",
+        "B3C3-P003",
+        "B3C3-P004",
+        "B3C3-P006",
+        "B3C3-P016"
+      ],
+      "modern_source_ids": [],
+      "remaining_core_batch": null,
+      "limits": "段级原典批注已具备；有句册或现代引用不等整条命题被经验验证/全章完成"
+    },
+    {
+      "id": "LB-28",
+      "title": "选举操纵论不等于取消普选论",
+      "primary_annotation_present": true,
+      "conditions_present": true,
+      "direct_sentence_dossiers": [
+        "N04"
+      ],
+      "anchor_overlap_with_selected_paragraphs": [
+        "B3C4-P024",
+        "B3C4-P025",
+        "B3C4-P026"
+      ],
+      "modern_source_ids": [],
+      "remaining_core_batch": "N29",
+      "limits": "段级原典批注已具备；有句册或现代引用不等整条命题被经验验证/全章完成"
+    },
+    {
+      "id": "LB-29",
+      "title": "议会不是时刻都像群众：作者自己的重要限缩",
+      "primary_annotation_present": true,
+      "conditions_present": true,
+      "direct_sentence_dossiers": [
+        "N19",
+        "N20",
+        "N21"
+      ],
+      "anchor_overlap_with_selected_paragraphs": [
+        "B3C5-P008",
+        "B3C5-P009",
+        "B3C5-P010",
+        "B3C5-P011",
+        "B3C5-P012",
+        "B3C5-P019",
+        "B3C5-P022",
+        "B3C5-P048",
+        "B3C5-P049"
+      ],
+      "modern_source_ids": [
+        "M09",
+        "M10"
+      ],
+      "remaining_core_batch": null,
+      "limits": "段级原典批注已具备；有句册或现代引用不等整条命题被经验验证/全章完成"
+    },
+    {
+      "id": "LB-30",
+      "title": "议会支出与文明衰落：具体机制不能直接升格为命运",
+      "primary_annotation_present": true,
+      "conditions_present": true,
+      "direct_sentence_dossiers": [],
+      "anchor_overlap_with_selected_paragraphs": [
+        "B3C5-P049"
+      ],
+      "modern_source_ids": [],
+      "remaining_core_batch": "N30/N31",
+      "limits": "段级原典批注已具备；有句册或现代引用不等整条命题被经验验证/全章完成"
+    }
+  ],
+  "remaining_batches": [
+    {
+      "id": "N26",
+      "scope": "无意识/遗传/共同品质原因链；已有N02段级分析的句级精度",
+      "state": "draft_not_yet_accepted"
+    },
+    {
+      "id": "N27",
+      "scope": "远因/近因与race优先排序；LB16",
+      "state": "not_started"
+    },
+    {
+      "id": "N28",
+      "scope": "领袖先被信念引领、组织依赖与奴役推断；LB21",
+      "state": "not_started"
+    },
+    {
+      "id": "N29",
+      "scope": "选举许诺/监督全称与普选实用保留的连接；LB28",
+      "state": "not_started"
+    },
+    {
+      "id": "N30",
+      "scope": "财政互惠、成本收益与行政自由的具体链；LB30前部",
+      "state": "not_started"
+    },
+    {
+      "id": "N31",
+      "scope": "文明衰落周期与导论创造/破坏的范围比较；LB30后部/LB04",
+      "state": "not_started"
+    },
+    {
+      "id": "N32",
+      "scope": "序言方法承诺/心理群体论域与全30跨链统读；收尾整合验收",
+      "state": "not_started"
+    }
+  ],
+  "completion_gate": [
+    "必要核心链已有原文锚/上下文/推论与反例边界",
+    "真实可编辑证据图与统一阅读入口可达",
+    "独审纠错与原典/源层级核查完成",
+    "阶段PR正常合并并核main",
+    "明确未完成项转Backlog，本轮关闭不默认N34"
+  ],
+  "exclusions": [
+    "全书逐句全覆盖",
+    "全部30观点现代实证系统综述",
+    "N03初版争点和N05完整原始统计链",
+    "未提供中文版本/第35页定位",
+    "A111未唯一定位",
+    "T01旧路径与T02通用排版技术债全部清偿",
+    "第三方Canvas应用内导入验收"
+  ]
+}

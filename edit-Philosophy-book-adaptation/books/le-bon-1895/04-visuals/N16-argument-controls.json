@@ -1,0 +1,244 @@
+{
+  "title": "N16 宗教形式定义与必要性",
+  "not_causal_estimates": true,
+  "nodes": [
+    {
+      "id": "N16-OBS",
+      "label": "总有同一形式：观察主张另待证",
+      "kind": "observation_claim",
+      "anchors": [
+        "B1C4-P004"
+      ],
+      "source_id": "S01",
+      "status": "editorial_analysis_not_religious_group_diagnosis",
+      "revision_trigger": "根据作者条件、操作规则与独立证据修订；不把宽义标签泛化到现实宗教人群"
+    },
+    {
+      "id": "N16-NAME",
+      "label": "作者的扩展命名非日常唯一词义",
+      "kind": "definition",
+      "anchors": [
+        "B1C4-P004"
+      ],
+      "source_id": "S01",
+      "status": "editorial_analysis_not_religious_group_diagnosis",
+      "revision_trigger": "根据作者条件、操作规则与独立证据修订；不把宽义标签泛化到现实宗教人群"
+    },
+    {
+      "id": "N16-FEATURES",
+      "label": "联合特征足够，逐项必要性/阈值未明",
+      "kind": "feature_set",
+      "anchors": [
+        "B1C4-P005"
+      ],
+      "source_id": "S01",
+      "status": "editorial_analysis_not_religious_group_diagnosis",
+      "revision_trigger": "根据作者条件、操作规则与独立证据修订；不把宽义标签泛化到现实宗教人群"
+    },
+    {
+      "id": "N16-CONDITION",
+      "label": "跨对象分类须保留前述条件",
+      "kind": "conditional_definition",
+      "anchors": [
+        "B1C4-P005"
+      ],
+      "source_id": "S01",
+      "status": "editorial_analysis_not_religious_group_diagnosis",
+      "revision_trigger": "根据作者条件、操作规则与独立证据修订；不把宽义标签泛化到现实宗教人群"
+    },
+    {
+      "id": "N16-DEGREE",
+      "label": "相似形式不证明同等程度",
+      "kind": "comparison",
+      "anchors": [
+        "B1C4-P005"
+      ],
+      "source_id": "S01",
+      "status": "editorial_analysis_not_religious_group_diagnosis",
+      "revision_trigger": "根据作者条件、操作规则与独立证据修订；不把宽义标签泛化到现实宗教人群"
+    },
+    {
+      "id": "N16-POWER",
+      "label": "无意识赋权与反馈要独立识别",
+      "kind": "mechanism_claim",
+      "anchors": [
+        "B1C4-P005"
+      ],
+      "source_id": "S01",
+      "status": "editorial_analysis_not_religious_group_diagnosis",
+      "revision_trigger": "根据作者条件、操作规则与独立证据修订；不把宽义标签泛化到现实宗教人群"
+    },
+    {
+      "id": "N16-TOTAL",
+      "label": "三次全部：普通投入不等彻底顺服",
+      "kind": "scope",
+      "anchors": [
+        "B1C4-P006"
+      ],
+      "source_id": "S01",
+      "status": "editorial_analysis_not_religious_group_diagnosis",
+      "revision_trigger": "根据作者条件、操作规则与独立证据修订；不把宽义标签泛化到现实宗教人群"
+    },
+    {
+      "id": "N16-NECESSARY",
+      "label": "定义内必有与经验必要性分开",
+      "kind": "necessity",
+      "anchors": [
+        "B1C4-P007"
+      ],
+      "source_id": "S01",
+      "status": "editorial_analysis_not_religious_group_diagnosis",
+      "revision_trigger": "根据作者条件、操作规则与独立证据修订；不把宽义标签泛化到现实宗教人群"
+    },
+    {
+      "id": "N16-ALL",
+      "label": "所有被信念激起者：保留条件审泛化",
+      "kind": "generalization",
+      "anchors": [
+        "B1C4-P007"
+      ],
+      "source_id": "S01",
+      "status": "editorial_analysis_not_religious_group_diagnosis",
+      "revision_trigger": "根据作者条件、操作规则与独立证据修订；不把宽义标签泛化到现实宗教人群"
+    },
+    {
+      "id": "N16-SOURCE",
+      "label": "同一类别不自动证明同一原因",
+      "kind": "causal_bridge",
+      "anchors": [
+        "B1C4-P007"
+      ],
+      "source_id": "S01",
+      "status": "editorial_analysis_not_religious_group_diagnosis",
+      "revision_trigger": "根据作者条件、操作规则与独立证据修订；不把宽义标签泛化到现实宗教人群"
+    }
+  ],
+  "edges": [
+    {
+      "id": "N16-E01",
+      "source": "N16-OBS",
+      "target": "N16-NAME",
+      "relation": "命名不能反证观察为真",
+      "anchors": [
+        "B1C4-P004"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "箭头为可修订编辑关系，非实证因果或真实群体诊断"
+    },
+    {
+      "id": "N16-E02",
+      "source": "N16-NAME",
+      "target": "N16-FEATURES",
+      "relation": "按所列特征识别而非日常语感",
+      "anchors": [
+        "B1C4-P004",
+        "B1C4-P005"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "箭头为可修订编辑关系，非实证因果或真实群体诊断"
+    },
+    {
+      "id": "N16-E03",
+      "source": "N16-FEATURES",
+      "target": "N16-CONDITION",
+      "relation": "跨对象保留如果满足特征",
+      "anchors": [
+        "B1C4-P005"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "箭头为可修订编辑关系，非实证因果或真实群体诊断"
+    },
+    {
+      "id": "N16-E04",
+      "source": "N16-CONDITION",
+      "target": "N16-DEGREE",
+      "relation": "类别相同不推出程度相等",
+      "anchors": [
+        "B1C4-P005"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "箭头为可修订编辑关系，非实证因果或真实群体诊断"
+    },
+    {
+      "id": "N16-E05",
+      "source": "N16-DEGREE",
+      "target": "N16-POWER",
+      "relation": "赋权描述不独立测量程度",
+      "anchors": [
+        "B1C4-P005"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "箭头为可修订编辑关系，非实证因果或真实群体诊断"
+    },
+    {
+      "id": "N16-E06",
+      "source": "N16-POWER",
+      "target": "N16-TOTAL",
+      "relation": "行为与内心全部投入不同层",
+      "anchors": [
+        "B1C4-P005",
+        "B1C4-P006"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "箭头为可修订编辑关系，非实证因果或真实群体诊断"
+    },
+    {
+      "id": "N16-E07",
+      "source": "N16-TOTAL",
+      "target": "N16-NECESSARY",
+      "relation": "两套定义与必要条件需澄清",
+      "anchors": [
+        "B1C4-P006",
+        "B1C4-P007"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "箭头为可修订编辑关系，非实证因果或真实群体诊断"
+    },
+    {
+      "id": "N16-E08",
+      "source": "N16-NECESSARY",
+      "target": "N16-ALL",
+      "relation": "经验扩展不能靠定义免证",
+      "anchors": [
+        "B1C4-P007"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "箭头为可修订编辑关系，非实证因果或真实群体诊断"
+    },
+    {
+      "id": "N16-E09",
+      "source": "N16-ALL",
+      "target": "N16-SOURCE",
+      "relation": "历史例子不独自支持普遍同源",
+      "anchors": [
+        "B1C4-P007"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "箭头为可修订编辑关系，非实证因果或真实群体诊断"
+    },
+    {
+      "id": "N16-E10",
+      "source": "N16-SOURCE",
+      "target": "N16-FEATURES",
+      "relation": "同类特征与共同原因非同一命题",
+      "anchors": [
+        "B1C4-P007",
+        "B1C4-P005"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "箭头为可修订编辑关系，非实证因果或真实群体诊断"
+    },
+    {
+      "id": "N16-E11",
+      "source": "N16-CONDITION",
+      "target": "N16-NECESSARY",
+      "relation": "约定分类与实际规律分层",
+      "anchors": [
+        "B1C4-P005",
+        "B1C4-P007"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "箭头为可修订编辑关系，非实证因果或真实群体诊断"
+    }
+  ]
+}

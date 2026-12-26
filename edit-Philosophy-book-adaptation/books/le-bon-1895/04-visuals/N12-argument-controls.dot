@@ -1,0 +1,26 @@
+digraph G { graph [rankdir=TB,bgcolor="white"];node [shape=box,style="rounded,filled",fillcolor="#eaf4f4",fontname="Noto Sans CJK SC"];edge [fontname="Noto Sans CJK SC",fontsize=10];
+"N12-SCOPE" [label="只考察重罪法庭这一类\nB3C3-P003"];
+"N12-CLASS" [label="类别命名不能自证心理特征\nB3C3-P003"];
+"N12-WEAK" [label="影响小与零作用不是同强度\nB3C3-P004"];
+"N12-PROXY" [label="职业/阶层不能直接替代能力\nB3C3-P004"];
+"N12-COMPARE" [label="跨时期构成与结果：比较条件\nB3C3-P004"];
+"N12-IDENTICAL" [label="所谓相同：指标未定义\nB3C3-P004"];
+"N12-WITNESS" [label="反立场证言仍需来源独立性\nB3C3-P004"];
+"N12-VOICE" [label="省略引文中的角色/热忱解释\nB3C3-P005"];
+"N12-SELECT" [label="采结论拒解释可合理但须理由\nB3C3-P006"];
+"N12-EXPERT" [label="不同意解释≠无相关知识\nB3C3-P006"];
+"N12-PRACTICE" [label="放弃策略≠已证明零效用\nB3C3-P006"];
+"N12-QUALITY" [label="不变与不更好/坏需区分\nB3C3-P006"];
+"N12-SCOPE" -> "N12-CLASS" [label="N12-E01"];
+"N12-CLASS" -> "N12-WEAK" [label="N12-E02"];
+"N12-WEAK" -> "N12-PROXY" [label="N12-E03"];
+"N12-PROXY" -> "N12-COMPARE" [label="N12-E04"];
+"N12-COMPARE" -> "N12-IDENTICAL" [label="N12-E05"];
+"N12-IDENTICAL" -> "N12-WITNESS" [label="N12-E06"];
+"N12-WITNESS" -> "N12-VOICE" [label="N12-E07"];
+"N12-VOICE" -> "N12-SELECT" [label="N12-E08"];
+"N12-SELECT" -> "N12-EXPERT" [label="N12-E09"];
+"N12-EXPERT" -> "N12-PRACTICE" [label="N12-E10"];
+"N12-PRACTICE" -> "N12-QUALITY" [label="N12-E11"];
+"N12-QUALITY" -> "N12-IDENTICAL" [label="N12-E12"];
+}

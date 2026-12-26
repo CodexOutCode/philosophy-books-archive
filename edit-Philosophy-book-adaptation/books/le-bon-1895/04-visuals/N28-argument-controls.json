@@ -1,0 +1,260 @@
+{
+  "title": "N28 信念、组织依赖与求奴役推论",
+  "not_causal_estimates": true,
+  "nodes": [
+    {
+      "id": "N28-TYPES",
+      "label": "非所有领袖深信，强度不等时长",
+      "kind": "argument_boundary",
+      "anchors": [
+        "B2C3-P008"
+      ],
+      "source_id": "S01",
+      "status": "historical_text_analysis_not_modern_validation",
+      "revision_trigger": "若有事前类型标准和长期私利型影响，重核总短暂命题。"
+    },
+    {
+      "id": "N28-FAITH",
+      "label": "先相信不独证影响机制或正当",
+      "kind": "argument_boundary",
+      "anchors": [
+        "B2C3-P008",
+        "B2C3-P009"
+      ],
+      "source_id": "S01",
+      "status": "historical_text_analysis_not_modern_validation",
+      "revision_trigger": "若能区分信念、组织资源与成员回应的独立证据，调整因果归属。"
+    },
+    {
+      "id": "N28-SCALE",
+      "label": "移山/十倍/伟大类型须分层",
+      "kind": "argument_boundary",
+      "anchors": [
+        "B2C3-P009",
+        "B2C3-P010"
+      ],
+      "source_id": "S01",
+      "status": "historical_text_analysis_not_modern_validation",
+      "revision_trigger": "若实际指标/名录出现，区分修辞、定义和经验效应后再判断。"
+    },
+    {
+      "id": "N28-ORGANIZATION",
+      "label": "非独处不自动等心理群体",
+      "kind": "argument_boundary",
+      "anchors": [
+        "B2C3-P011",
+        "B2C3-P005"
+      ],
+      "source_id": "S01",
+      "status": "historical_text_analysis_not_modern_validation",
+      "revision_trigger": "若独立群体状态和组织条件证明角色普遍依赖，修订范围判断。"
+    },
+    {
+      "id": "N28-SPECIALTY",
+      "label": "专长外判断不足不等不能处事",
+      "kind": "argument_boundary",
+      "anchors": [
+        "B2C3-P011"
+      ],
+      "source_id": "S01",
+      "status": "historical_text_analysis_not_modern_validation",
+      "revision_trigger": "若测得信息/推理/行动能力关系，区分无知、依赖与完全不能。"
+    },
+    {
+      "id": "N28-MEDIA",
+      "label": "报刊替代限制强个人不可缺",
+      "kind": "argument_boundary",
+      "anchors": [
+        "B2C3-P011"
+      ],
+      "source_id": "S01",
+      "status": "historical_text_analysis_not_modern_validation",
+      "revision_trigger": "若比较显示个人与载体功能的替代限度，调整依赖对象界定。"
+    },
+    {
+      "id": "N28-DESPOTISM",
+      "label": "权威与专制共现不独证唯一因果",
+      "kind": "argument_boundary",
+      "anchors": [
+        "B2C3-P012",
+        "B2C3-P013"
+      ],
+      "source_id": "S01",
+      "status": "historical_text_analysis_not_modern_validation",
+      "revision_trigger": "若能独立区分授权、信任、资源和强制，重核权威来源。"
+    },
+    {
+      "id": "N28-REPLACEMENT",
+      "label": "未及时替代是组织条件",
+      "kind": "argument_boundary",
+      "anchors": [
+        "B2C3-P013"
+      ],
+      "source_id": "S01",
+      "status": "historical_text_analysis_not_modern_validation",
+      "revision_trigger": "若自主协调或替代组织可维持行动，限制绝对角色依赖。"
+    },
+    {
+      "id": "N28-ARREST",
+      "label": "逮捕同时改变协调和风险",
+      "kind": "argument_boundary",
+      "anchors": [
+        "B2C3-P013"
+      ],
+      "source_id": "S01",
+      "status": "historical_text_analysis_not_modern_validation",
+      "revision_trigger": "若独立时间线排除威慑/资源等变化，可加强缺席本身的解释。"
+    },
+    {
+      "id": "N28-SERVITUDE",
+      "label": "服从/依赖不独证求奴役",
+      "kind": "argument_boundary",
+      "anchors": [
+        "B2C3-P013",
+        "B3C5-P022"
+      ],
+      "source_id": "S01",
+      "status": "historical_text_analysis_not_modern_validation",
+      "revision_trigger": "若有可自由表达的偏好、退出与失败案例，重核动机及普遍性。"
+    }
+  ],
+  "edges": [
+    {
+      "id": "N28-E01",
+      "source": "N28-TYPES",
+      "target": "N28-FAITH",
+      "relation": "类型限定不能化约全部",
+      "anchors": [
+        "B2C3-P008",
+        "B2C3-P009"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "若独立材料显示某领袖兼具真信与私利，修订从类型到信念的单一对应，保混合动机。"
+    },
+    {
+      "id": "N28-E02",
+      "source": "N28-FAITH",
+      "target": "N28-SCALE",
+      "relation": "力量描述与量化分开",
+      "anchors": [
+        "B2C3-P008",
+        "B2C3-P009",
+        "B2C3-P010"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "若实际基线和量值支持十倍而非修辞，则调整信念力量与计量的关系；若无数据不加数值效应。"
+    },
+    {
+      "id": "N28-E03",
+      "source": "N28-SCALE",
+      "target": "N28-ORGANIZATION",
+      "relation": "罕见大领袖不代表所有集合",
+      "anchors": [
+        "B2C3-P009",
+        "B2C3-P010",
+        "B2C3-P011",
+        "B2C3-P005"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "若所称伟大者样本确能代表一般集合的组织条件，才加强由罕见大领袖到普遍组织依赖的外推。"
+    },
+    {
+      "id": "N28-E04",
+      "source": "N28-ORGANIZATION",
+      "target": "N28-SPECIALTY",
+      "relation": "集合到能力判断需桥",
+      "anchors": [
+        "B2C3-P011",
+        "B2C3-P005"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "若同一情境证据显示专长外知识不足者仍能自行指引，缩小非独处到不能自导的推论范围。"
+    },
+    {
+      "id": "N28-E05",
+      "source": "N28-SPECIALTY",
+      "target": "N28-MEDIA",
+      "relation": "指引功能容许不同载体",
+      "anchors": [
+        "B2C3-P011"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "若刊物提供信息而非替代判断，区分指导载体和自我指引，不把两种功能直接等同。"
+    },
+    {
+      "id": "N28-E06",
+      "source": "N28-MEDIA",
+      "target": "N28-DESPOTISM",
+      "relation": "功能替代不独证专制必要",
+      "anchors": [
+        "B2C3-P011",
+        "B2C3-P012",
+        "B2C3-P013"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "若媒介或其他无专制的安排实现同类指引，则削弱从功能需要到专制必要的连接。"
+    },
+    {
+      "id": "N28-E07",
+      "source": "N28-DESPOTISM",
+      "target": "N28-REPLACEMENT",
+      "relation": "权威来源与组织依赖分开",
+      "anchors": [
+        "B2C3-P012",
+        "B2C3-P013"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "若有自愿授权且能撤换的组织同样稳定，分开权威来源与专制/角色依赖，不以稳定证明暴政因果。"
+    },
+    {
+      "id": "N28-E08",
+      "source": "N28-REPLACEMENT",
+      "target": "N28-ARREST",
+      "relation": "失去且未换是复合条件",
+      "anchors": [
+        "B2C3-P013"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "若独立时间线显示已及时替代却仍停工，或未替代仍持续，则重核失去且未换的复合条件与逮捕例子对应。"
+    },
+    {
+      "id": "N28-E09",
+      "source": "N28-ARREST",
+      "target": "N28-SERVITUDE",
+      "relation": "个案行为不足直接推需要",
+      "anchors": [
+        "B2C3-P013",
+        "B3C5-P022"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "若有排除威慑、资源中断及退出受限后的独立偏好证据，再评价停工能否支持求奴役；仅停止不够。"
+    },
+    {
+      "id": "N28-E10",
+      "source": "N28-TYPES",
+      "target": "N28-DESPOTISM",
+      "relation": "不同类型不能统一单因",
+      "anchors": [
+        "B2C3-P008",
+        "B2C3-P012",
+        "B2C3-P013"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "若不同领袖类型在相同条件下权威来源不同，撤回将真信/私利统一归于专制的连结。"
+    },
+    {
+      "id": "N28-E11",
+      "source": "N28-SERVITUDE",
+      "target": "N28-FAITH",
+      "relation": "自己的梦想与外在主人不同",
+      "anchors": [
+        "B2C3-P013",
+        "B3C5-P022",
+        "B2C3-P008",
+        "B2C3-P009"
+      ],
+      "source_id": "S01",
+      "revision_trigger": "若证据区分对自选目标的坚持与对外在主人的服从且两者可分离，则拆开两种依附，不用同一奴隶比喻替代。"
+    }
+  ]
+}
